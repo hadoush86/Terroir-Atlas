@@ -103,7 +103,7 @@
     "why": "ambiguous: [13106, 13184]"
    }
   ],
-  "note": "Every variety the product specification permits. Which of them are the main grapes, and any blending rules, are not read from the specification yet.",
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -130,7 +130,15 @@
    "sauvignon-blanc": "Sauvignon",
    "syrah": "Syrah"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-RO-A1072",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-RO-A1072_sd0.txt."
+  }
  },
  "styles": {
   "eu_categories": [
@@ -155,7 +163,7 @@
  },
  "official_texts": {
   "wine": {
-   "text": "Analytical and organoleptic characteristics Analytical characteristics: -actual alcoholic strength: -min. 11% vol. for white and pink wines, if they will bear the traditional term D.O.C.-C.M.D.; -min. 12% vol. for red wines, if they will bear the traditional term D.O.C. - C.M.D.; -min. 12% vol. for white wines with sugar remnants, if they bear the traditional term D.O.C.-C.T.; -min. 13% vol. for dry and red white wines if they bear the traditional D.O.C.-C.T.. -min. 11% vol. for sweet wines if they bear the traditional term D.O.C.-C.I.B. -total acidity (tartaric acid): min 4.0 g / l -volatile acidity may not exceed: -18 milliequivalents per litre or 1.08 g / l for white and pink wines; -20 milliequivalents per litre or 1.2 g / l for red wines; -maximum 25 milliequivalents / litre if they bear the traditional term D.O.C.-C.T. or D.O.C.-C.I.B., if the wines have undergone a maturation period of at least two years....",
+   "text": "Analytical and organoleptic characteristics Analytical characteristics: -actual alcoholic strength: -min. 11% vol. for white and rosé wines, if they will bear the traditional term D.O.C.-C.M.D.; -min. 12% vol. for red wines, if they will bear the traditional term D.O.C. - C.M.D.; -min. 12% vol. for white wines with sugar remnants, if they bear the traditional term D.O.C.-C.T.; -min. 13% vol. for dry and red white wines if they bear the traditional D.O.C.-C.T.. -min. 11% vol. for sweet wines if they bear the traditional term D.O.C.-C.I.B. -total acidity (tartaric acid): min 4.0 g / l -volatile acidity may not exceed: -18 milliequivalents per litre or 1.08 g / l for white and rosé wines; -20 milliequivalents per litre or 1.2 g / l for red wines; -maximum 25 milliequivalents / litre if they bear the traditional term D.O.C.-C.T. or D.O.C.-C.I.B., if the wines have undergone a maturation period of at least two years....",
    "original": "Caracteristici analitice si organoleptice Caracteristici analitice: -tărie alcoolică dobândită: -min. 11% vol. pentru vinurile albe şi roze, dacă vor purta menţiunea tradiţională D.O.C.–C.M.D.; -min. 12% vol. pentru vinurile roşii, dacă vor purta menţiunea tradiţională D.O.C. – C.M.D.; -min. 12% vol. pentru vinurile albe cu rest de zahăr, dacă vor purta menţiunea tradiţională D.O.C.–C.T.; -min. 13% vol. pentru vinurile albe seci şi roşii dacă vor purta menţiunea tradiţională D.O.C.–C.T.. -min. 11% vol. pentru vinurile dulci dacă vor purta menţiunea tradiţională D.O.C.–C.I.B. -aciditate totală (acid tartric): min 4.0 g/l -aciditatea volatilă nu poate depăşi: -18 miliechivalenti pe litru sau 1,08 g/l, pentru vinurile albe şi roze; -20 miliechivalenti pe litru sau 1,2 g/l, pentru vinurile roşii; -maxim 25 miliechivalenţi/litru, dacă vor purta menţiunea tradiţională D.O.C.-C.T. sau D.O.C.-C.I.B., dacă vinurile au fost supuse unei perioade de maturare de cel puţin doi ani. …",
    "lang": "ro",
    "machine_translated": true,

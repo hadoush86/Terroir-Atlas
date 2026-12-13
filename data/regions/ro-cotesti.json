@@ -119,7 +119,7 @@
     "why": "ambiguous: [12246, 25546]"
    }
   ],
-  "note": "Every variety the product specification permits. Which of them are the main grapes, and any blending rules, are not read from the specification yet.",
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -154,7 +154,15 @@
    "syrah": "Syrah",
    "sarba": "Şarba"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-RO-A1577",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-RO-A1577_sd0.txt."
+  }
  },
  "styles": {
   "eu_categories": [
@@ -177,7 +185,7 @@
  },
  "official_texts": {
   "wine": {
-   "text": "Analytical and organoleptic characteristics of wine when put into consumption Analytical characteristics: Actual alcoholic strength: not less than 9% vol. Total alcoholic strength: not more than 15% vol. Non-reducing dry extract: minimum 15 g / l, Sulphur dioxide content, maximum: -150 mg / l for dry red wines; -200 mg / l for dry white and pink wines; -200 mg / l for red wines, the sugar content of which is equal to or greater than 5 g / l; -250 mg / l for white and pink wines, the sugar content of which is greater than or equal to 5 g / l. Volatile acidity: 1.18 milliequivalents / litre or 1.08 g / litre acetic acid, for white wines and roses2. 20 milliequivalents / litre or 1,20 g / litre acetic acid for red wines Total acidity: minimum 3.5 grams / litre or 46.6 milliequivalents per litre....",
+   "text": "Analytical and organoleptic characteristics of wine when put into consumption Analytical characteristics: Actual alcoholic strength: not less than 9% vol. Total alcoholic strength: not more than 15% vol. Non-reducing dry extract: minimum 15 g / l, Sulphur dioxide content, maximum: -150 mg / l for dry red wines; -200 mg / l for dry white and rosé wines; -200 mg / l for red wines, the sugar content of which is equal to or greater than 5 g / l; -250 mg / l for white and rosé wines, the sugar content of which is greater than or equal to 5 g / l. Volatile acidity: 1.18 milliequivalents / litre or 1.08 g / litre acetic acid, for white wines and roses2. 20 milliequivalents / litre or 1,20 g / litre acetic acid for red wines Total acidity: minimum 3.5 grams / litre or 46.6 milliequivalents per litre....",
    "original": "Caracteristici analitice şi organoleptice ale vinurilor la punerea în consum Caracteristici analitice: Tăria alcoolică dobândită : minim 9% vol. Tăria alcoolică totală: maxim 15% vol. Extractul sec nereducător: minim 15 g/l, Conţinutul de dioxid de sulf, maxim: -150 mg/l pentru vinuri roşii seci; -200 mg/l pentru vinuri albe şi roze seci; -200 mg/l pentru vinuri roşii, al căror conţinut în zaharuri este mai mare sau egal cu 5 g/l; -250 mg/l pentru vinuri albe şi roze, al căror conţinut în zaharuri este mai mare sau egal cu 5 g/l. Aciditatea volatilă: 1. 18 miliechivalenţi/litru sau 1,08 g/litru acid acetic, pentru vinurile albe si roze 2. 20 miliechivalenţi/litru sau 1,20 g/litru acid acetic, pentru vinurile roşii Aciditatea totală: minim 3,5 grame/litru sau 46,6 miliechivalenţi pe litru. …",
    "lang": "ro",
    "machine_translated": true,

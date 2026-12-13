@@ -144,7 +144,7 @@
     "why": "ambiguous homonym in VIVC: GEWUERZTRAMINER (12609); SAVAGNIN ROSE (10797)"
    }
   ],
-  "note": "Every variety the product specification permits. Which of them are the main grapes, and any blending rules, are not read from the specification yet.",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 12 names in that list could not be matched to a variety in the atlas: Weißer Burgunder, Blauer Spätburgunder, Blauer Frühburgunder, 08 Weißer Burgunder, 06 Ruländer, 05 Grüner Silvaner and others.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -153,6 +153,14 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-DE-A1275",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-DE-A1275_sd0.txt."
    }
   ],
   "spec_names": {
@@ -214,9 +222,89 @@
    "pinot-blanc": "Weißer Burgunder",
    "elbling-weiss": "Weißer Elbling",
    "chasselas-blanc": "Weißer Gutedel",
-   "riesling-weiss": "Weißer Riesling"
+   "riesling-weiss": "Weißer Riesling",
+   "chasselas-rose": "Roter Gutedel"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "riesling-weiss",
+   "chasselas-blanc",
+   "elbling-weiss",
+   "villaris",
+   "cabertin",
+   "cabernet-mitos",
+   "cabernet-jura",
+   "cabernet-dorsa",
+   "cabernet-dorio",
+   "cabernet-cortis",
+   "cabernet-blanc",
+   "zweigeltrebe-blau",
+   "schiava-grossa",
+   "silvaner-blau",
+   "portugieser-blau",
+   "blaufraenkisch",
+   "bacchus-weiss",
+   "auxerrois",
+   "andre",
+   "acolon",
+   "regent",
+   "pinot-meunier",
+   "kerner",
+   "dornfelder",
+   "mueller-thurgau-weiss",
+   "pinot-gris",
+   "muscat-a-petits-grains-blancs",
+   "faberrebe",
+   "dunkelfelder",
+   "domina",
+   "kernling",
+   "johanniter",
+   "huxelrebe",
+   "helios",
+   "veltliner-gruen",
+   "chardonnay-blanc",
+   "ortega",
+   "muscat-ottonel",
+   "muscaris",
+   "morio-muskat",
+   "merzling",
+   "merlot-noir",
+   "solaris",
+   "schoenburger",
+   "scheurebe",
+   "sauvignon-blanc",
+   "saphira",
+   "saint-laurent",
+   "riesling-rot",
+   "chasselas-rose",
+   "elbling-rot",
+   "rondo",
+   "rieslaner",
+   "pinotin",
+   "phoenix"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-DE-A1275",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-DE-A1275_sd0.txt."
+  },
+  "principal_unresolved": [
+   "Weißer Burgunder B",
+   "Blauer Spätburgunder N",
+   "Blauer Frühburgunder N",
+   "08 Weißer Burgunder",
+   "06 Ruländer",
+   "05 Grüner Silvaner",
+   "03 Blauer Spätburgunder",
+   "Hölder B",
+   "Grüner Silvaner B",
+   "Müllerrebe N",
+   "Roter Traminer Rs",
+   "Roter Muskateller"
+  ]
  },
  "styles": {
   "eu_categories": [

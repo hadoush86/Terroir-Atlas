@@ -51,7 +51,7 @@
    "portugieser-blau"
   ],
   "unresolved": [],
-  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
   "sources": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -60,8 +60,32 @@
     "accessed": "2026-12-12",
     "tier": "official",
     "note": "Text saved as pipeline/raw/specs/PGI-DE-A1290_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-DE-A1290",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-DE-A1290_sd0.txt."
    }
-  ]
+  ],
+  "principal": [
+   "regent",
+   "mueller-thurgau-weiss"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-DE-A1290",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-DE-A1290_sd0.txt."
+  },
+  "spec_names": {
+   "regent": "13 Regent",
+   "mueller-thurgau-weiss": "02 Müller Thurgau"
+  }
  },
  "location": {
   "boundary_file": "boundaries/de/de-mecklenburger-landwein.geojson",

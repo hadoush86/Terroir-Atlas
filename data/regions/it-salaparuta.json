@@ -147,7 +147,7 @@
     "why": "not found in VIVC"
    }
   ],
-  "note": "Every variety the product specification permits. Which of them are the main grapes, and any blending rules, are not read from the specification yet.",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 1 name in that list could not be matched to a variety in the atlas: ANSONICA O INZOLIA.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -156,6 +156,14 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A0795",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0795_sd0.txt."
    }
   ],
   "spec_names": {
@@ -214,9 +222,31 @@
    "vernaccia-di-san-gimignano": "Vernaccia Di S. Giminiano",
    "viognier": "Viognier",
    "mueller-thurgau-weiss": "Mueller Thurgau",
-   "muscat-of-alexandria": "Zibibbo"
+   "muscat-of-alexandria": "Zibibbo",
+   "cesanese-comune": "Cesanese Comune N"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "grillo",
+   "cesanese-comune",
+   "catarratto-bianco-lucido",
+   "catarratto-bianco-comune",
+   "merlot-noir",
+   "syrah",
+   "calabrese",
+   "cabernet-sauvignon"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A0795",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0795_sd0.txt."
+  },
+  "principal_unresolved": [
+   "ANSONICA O INZOLIA"
+  ]
  },
  "styles": {
   "eu_categories": [

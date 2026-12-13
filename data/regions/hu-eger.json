@@ -122,7 +122,7 @@
    "zweigeltrebe-blau"
   ],
   "unresolved": [],
-  "note": "Every variety the product specification permits. Which of them are the main grapes, and any blending rules, are not read from the specification yet.",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 7 names in that list could not be matched to a variety in the atlas: Cabernet sauv., Fűszeres tramini, Ezerfürtű, Cserszegi fűszeres, Sauvignon, Ügyiratszám: PDO-HU-A1328-AM02 and others.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -131,6 +131,14 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-HU-A1328",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-HU-A1328_sd0.txt."
    }
   ],
   "spec_names": {
@@ -180,9 +188,62 @@
    "zweigeltrebe-blau": "Zweigelt",
    "pecsi-szagos": "Zöld Szagos",
    "silvaner-gruen": "Zöld Szilváni",
-   "veltliner-gruen": "Zöld Veltelíni"
+   "veltliner-gruen": "Zöld Veltelíni",
+   "karat": "Karát"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "zweigeltrebe-blau",
+   "zenit",
+   "zengoe",
+   "zefir",
+   "viognier",
+   "cabernet-franc",
+   "bouvier",
+   "blauburger",
+   "biborkadarka",
+   "odesskii-chernyi",
+   "furmint",
+   "feteasca-regala",
+   "kerner",
+   "portugieser-blau",
+   "blaufraenkisch",
+   "karmin",
+   "karat",
+   "kadarka-kek",
+   "kabar",
+   "irsai-oliver",
+   "harslevelue",
+   "muscat-hamburg",
+   "gyoengyrizling",
+   "csoka-szoeloe",
+   "chardonnay-blanc",
+   "welschriesling",
+   "merlot-noir",
+   "medoc-noir",
+   "matrai-muskotaly",
+   "pinot-gris",
+   "riesling-weiss",
+   "pinot-noir",
+   "pinot-blanc"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-HU-A1328",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-HU-A1328_sd0.txt."
+  },
+  "principal_unresolved": [
+   "Cabernet sauv.",
+   "Fűszeres tramini",
+   "Ezerfürtű",
+   "Cserszegi fűszeres",
+   "Sauvignon",
+   "Ügyiratszám: PDO-HU-A1328-AM02",
+   "Ügyiratszám: PDO-HU-A1328-AM02"
+  ]
  },
  "styles": {
   "eu_categories": [

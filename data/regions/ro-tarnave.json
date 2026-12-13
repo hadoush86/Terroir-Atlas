@@ -93,7 +93,7 @@
    "welschriesling"
   ],
   "unresolved": [],
-  "note": "Every variety the product specification permits. Which of them are the main grapes, and any blending rules, are not read from the specification yet.",
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -115,7 +115,15 @@
    "welschriesling": "Riesling Italian",
    "sauvignon-blanc": "Sauvignon"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-RO-A0365",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-RO-A0365_sd0.txt."
+  }
  },
  "styles": {
   "eu_categories": [
@@ -140,7 +148,7 @@
  },
  "official_texts": {
   "wine": {
-   "text": "Analytical and organoleptic characteristics Analytical characteristics: The wines with D.O.C. \"Tarnavi\" must have the following composition characteristics: -actual alcoholic strength: minimum 11% vol; -total acidity (tartaric acid): minimum 4,5 g / l; -volatile acidity (acetic acid): -maximum 18 milliequivalents per litre for white and pink wines; -maximum 20 milliequivalents per litre for red wines; -non-reducing sec extract: minimum 17 g / l for white wines and 18 g / l for red wines; - total sugars, expressed as fructose and glucose, depending on the type of wine: - sec: maximum 4 g / l or 9 g / l, provided that the difference between the content in residual sugar and the total acidity expressed in grams of tartaric acid per litre is less than two; - demissec: maximum 12 g / l or 18 g / l, provided that the difference between the content in residual sugar and the total acidity expressed in grams of tartaric acid per litre is less than two; - semi-sweet: maximum 45 g / l, - sweet: minimum 45 g / l....",
+   "text": "Analytical and organoleptic characteristics Analytical characteristics: The wines with D.O.C. \"Tarnavi\" must have the following composition characteristics: -actual alcoholic strength: minimum 11% vol; -total acidity (tartaric acid): minimum 4,5 g / l; -volatile acidity (acetic acid): -maximum 18 milliequivalents per litre for white and rosé wines; -maximum 20 milliequivalents per litre for red wines; -non-reducing sec extract: minimum 17 g / l for white wines and 18 g / l for red wines; - total sugars, expressed as fructose and glucose, depending on the type of wine: - sec: maximum 4 g / l or 9 g / l, provided that the difference between the content in residual sugar and the total acidity expressed in grams of tartaric acid per litre is less than two; - demissec: maximum 12 g / l or 18 g / l, provided that the difference between the content in residual sugar and the total acidity expressed in grams of tartaric acid per litre is less than two; - semi-sweet: maximum 45 g / l, - sweet: minimum 45 g / l....",
    "original": "Caracteristici analitice şi organoleptice Caracteristici analitice: Vinurile cu D.O.C. “Târnave” trebuie să prezinte următoarele caracteristici de compoziţie: -tărie alcoolică dobândită: minim 11 % vol.; -aciditate totală (acid tartric ): minim 4,5 g/l; -aciditate volatilă (acid acetic ): -maxim 18 miliechivalenţi pe litru pentru vinurile albe şi roze; -maxim 20 de miliechivalenţi pe litru pentru vinurile roşii; -extract sec nereducător: minim 17 g/l la vinurile albe şi 18 g/l la vinurile roşii; -zaharuri totale, exprimate ca fructoză şi glucoză, în funcţie de tipul vinului: * sec: maxim 4 g/l sau 9 g/l, cu condiţia ca diferenţa dintre conţinutul în zahăr rezidual şi aciditatea totală exprimată în grame de acid tartric pe litru să fie mai mică decât doi; * demisec: maxim 12 g/l sau 18 g/l, cu condiţia ca diferenţa dintre conţinutul în zahăr rezidual şi aciditatea totală exprimată în grame de acid tartric pe litru să fie mai mică decât doi; * demidulce: maxim 45 g/l; * dulce: minim 45 g/l. …",
    "lang": "ro",
    "machine_translated": true,

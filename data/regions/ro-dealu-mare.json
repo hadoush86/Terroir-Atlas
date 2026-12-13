@@ -124,7 +124,7 @@
     "why": "ambiguous: [13106, 13184]"
    }
   ],
-  "note": "Every variety the product specification permits. Which of them are the main grapes, and any blending rules, are not read from the specification yet.",
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -147,7 +147,15 @@
    "welschriesling": "Riesling Italian",
    "sauvignon-blanc": "Sauvignon"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-RO-A1079",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-RO-A1079_sd0.txt."
+  }
  },
  "styles": {
   "eu_categories": [
@@ -172,7 +180,7 @@
  },
  "official_texts": {
   "wine": {
-   "text": "Analytical and organoleptic cracteries Analytical characteristics: -acquired alcoholic strength: minimum 11% vol.; -total acidity (tartaric acid): minimum 5.5 g / l in white and pink varieties and minimum 4,5 g / l in red varieties; -volatile acidity (acetic acid): 18 milliequivalents per litre or 1,08 g / l for white and rosé wines; 20 milliequivalents per litre or 1,2 g / l for red wines; non-reducing dry extract: minimum 16 g / l for white and pink wines and minimum 19 g / l for red wines. -total sulphur dioxide, maximum: -150 mg / l for dry red wines; -200 mg / l for dry white wines and dried rosses; -200 mg / l for red wines, whose sugar content is equal to or greater than 5 g / l; -250 mg / l for white wine and rosé, whose sugar content is greater than or equal to 5 g / l; -350 mg / l for white wines in the sub-designation Calustarian Valley - free sulphur dioxide: 20-60 mg / l, depending on the type of wine, thus - to dry red wines, 20-30 mg / l - to white wines and roses, 30mg -40 mg / l, respectively: 1. Royal girl Limpidity: clear, bright, crystalline. Colour: lemon-yellow, with green shades, can reach to golden-yellow. Smell: semi-aromatic, with a floral aroma, discreet, Taste: fresh and fruitful, sprinkler and restful, light. 2. White girl: Lympidity: clear, bright, crystalline....",
+   "text": "Analytical and organoleptic cracteries Analytical characteristics: -acquired alcoholic strength: minimum 11% vol.; -total acidity (tartaric acid): minimum 5.5 g / l in white and rosé varieties and minimum 4,5 g / l in red varieties; -volatile acidity (acetic acid): 18 milliequivalents per litre or 1,08 g / l for white and rosé wines; 20 milliequivalents per litre or 1,2 g / l for red wines; non-reducing dry extract: minimum 16 g / l for white and rosé wines and minimum 19 g / l for red wines. -total sulphur dioxide, maximum: -150 mg / l for dry red wines; -200 mg / l for dry white wines and dried rosses; -200 mg / l for red wines, whose sugar content is equal to or greater than 5 g / l; -250 mg / l for white wine and rosé, whose sugar content is greater than or equal to 5 g / l; -350 mg / l for white wines in the sub-designation Calustarian Valley - free sulphur dioxide: 20-60 mg / l, depending on the type of wine, thus - to dry red wines, 20-30 mg / l - to white wines and roses, 30mg -40 mg / l, respectively: 1. Royal girl Limpidity: clear, bright, crystalline. Colour: lemon-yellow, with green shades, can reach to golden-yellow. Smell: semi-aromatic, with a floral aroma, discreet, Taste: fresh and fruitful, sprinkler and restful, light. 2. White girl: Lympidity: clear, bright, crystalline....",
    "original": "Cracteristici analitice si organoleptice Caracteristici analitice: -tărie alcoolică dobândită: minim 11 % vol.; -aciditate totală (acid tartric): minim 5,5 g/l la soiurile albe şi roze şi minim 4,5 g/l la soiurile roşii ; -aciditate volatilă (acid acetic): 18 miliechivalenti pe litru sau 1,08 g/l, pentru vinurile albe şi roze; 20 miliechivalenti pe litru sau 1,2 g/l, pentru vinurile roşii; -extract sec nereducător : minim 16 g/l la vinurile albe şi roze şi minim 19 g/l la vinurile roşii. -dioxid de sulf total, maxim : -150 mg/l pentru vinuri roşii seci; -200 mg/l pentru vinuri albe şi roze seci; -200 mg/l pentru vinuri roşii, al căror conţinut în zaharuri este mai mare sau egal cu 5 g/l; -250 mg/l pentru vinuri albe şi roze, al căror conţinut în zaharuri este mai mare sau egal cu 5 g/l; -350 mg/l la vinurile albe din subdenumirea Valea Călugărească -dioxid de sulf liber : 20-60 mg/l, în funcţie de tipul de vin, astfel : -la vinurile roşii seci, 20-30 mg/l -la vinurile albe şi roze seci, 30-40 mg/l -la vinurile cu rest de zahăr, 50-60 mg/l Caracteristici organoleptice: 1.Feteasca regală Limpiditate: limpede, strălucitor, cristalin. Culoare: galben-limonie, cu nuanţe verzui, putând ajunge până la galben-auriu. Miros: semiaromat, cu o aromă florală, discretă, Gust: proaspăt şi fructuos, sprinţar şi odihnitor, lejer. 2.Fetească albă: Limpiditate: limpede, strălucitor, cristalin. …",
    "lang": "ro",
    "machine_translated": true,

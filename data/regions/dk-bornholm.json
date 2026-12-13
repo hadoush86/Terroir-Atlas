@@ -95,7 +95,7 @@
     "why": "no exact match to a VIVC prime name in the atlas grape list"
    }
   ],
-  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 7 names in that list could not be matched to a variety in the atlas: Frühburgunder, Madeleine Angevine 7672, Lucie/Lucy Kuhlmann, TEKNISK DOSSIER, Journalnummer: PGI-DK-A1249, Reform and others.",
   "sources": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -104,8 +104,95 @@
     "accessed": "2026-12-12",
     "tier": "official",
     "note": "Text saved as pipeline/raw/specs/PGI-DK-A1249_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-DK-A1249",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-DK-A1249_sd0.txt."
    }
-  ]
+  ],
+  "principal": [
+   "zala-gyoengye",
+   "villaris",
+   "cabernet-cortis",
+   "cabernet-carol",
+   "cabernet-cantor",
+   "bianca",
+   "baco-noir",
+   "acolon",
+   "johanniter",
+   "helios",
+   "chardonnay-blanc",
+   "castel-19637",
+   "ortega",
+   "orion",
+   "muscat-bleu",
+   "merzling",
+   "madeleine-sylvaner",
+   "leon-millot",
+   "pinot-noir",
+   "souvignier-gris",
+   "solaris",
+   "siegerrebe",
+   "sibera",
+   "rondo",
+   "riesling-weiss",
+   "regent",
+   "pinot-meunier",
+   "auxerrois",
+   "phoenix"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-DK-A1249",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-DK-A1249_sd0.txt."
+  },
+  "principal_unresolved": [
+   "Frühburgunder",
+   "Madeleine Angevine 7672",
+   "Lucie/Lucy Kuhlmann",
+   "TEKNISK DOSSIER",
+   "Journalnummer: PGI-DK-A1249",
+   "Reform",
+   "Précoce Noir"
+  ],
+  "spec_names": {
+   "zala-gyoengye": "Zalas Perle",
+   "villaris": "Villaris",
+   "cabernet-cortis": "Cabernet Cortis",
+   "cabernet-carol": "Cabernet Carol",
+   "cabernet-cantor": "Cabernet Cantor",
+   "bianca": "Bianca",
+   "baco-noir": "Baco Noir",
+   "acolon": "Acolon",
+   "johanniter": "Johanniter",
+   "helios": "Helios",
+   "chardonnay-blanc": "Chardonnay",
+   "castel-19637": "Castel 19637",
+   "ortega": "Ortega",
+   "orion": "Orion",
+   "muscat-bleu": "Muscat Bleu",
+   "merzling": "Merzling",
+   "madeleine-sylvaner": "Madeleine Sylvaner",
+   "leon-millot": "Léon Millot",
+   "pinot-noir": "Spätburgunder",
+   "souvignier-gris": "Souvignier gris",
+   "solaris": "Solaris",
+   "siegerrebe": "Siegerrebe",
+   "sibera": "Sibera",
+   "rondo": "Rondo",
+   "riesling-weiss": "Riesling",
+   "regent": "Regent",
+   "pinot-meunier": "Pinot Meunier",
+   "auxerrois": "Pinot Auxerrois",
+   "phoenix": "Phoenix"
+  }
  },
  "location": {
   "boundary_file": "boundaries/dk/dk-bornholm.geojson",

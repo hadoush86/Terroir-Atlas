@@ -96,7 +96,7 @@
     "why": "not found in VIVC"
    }
   ],
-  "note": "Every variety the product specification permits. Which of them are the main grapes, and any blending rules, are not read from the specification yet.",
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -124,7 +124,15 @@
    "sauvignon-blanc": "Sauvignon",
    "syrah": "Syrah"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-RO-A0028",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-RO-A0028_sd0.txt."
+  }
  },
  "styles": {
   "eu_categories": [
@@ -149,7 +157,7 @@
  },
  "official_texts": {
   "wine": {
-   "text": "Analytical and organoleptic characteristics Analytical characteristics: The wines with D.O.C. \"BANAT\" must have the following composition characteristics: -actual alcoholic strength: at least 11% by volume - total acidity (tartaric acid): at least 5,5 g / l in white varieties and at least 4,5 g / l in volatile red acidity (acetic acid): - 18 milliequivalents per litre or 1,08 g / l, for white wines and rosé; - 20 milliequivalents per litre or 1,2 g / l, for red wines; - 25 and 30 milliequivalents per litre respectively, depending on the use of traditional terms - non-reducing extract: at least 17 g / l - sulphur dioxide, maximum: 150 mg / l; - 200 mg / l for white wine and dried rosé; - 200 mg / l for red wine, the sugar content of which is equal to or greater than 5 g / l; - 250 mg / l for white and pink wine, the sugar content of which is equal to or greater than 5 g / l - free sulphur dioxide: 10-60 mg / l, depending on the type of wine, as follows: - in dry red wines, 10-20 mg / l - in white wines and dried rosses, 20-30 mg / l - in wines with residual sugars, 50-60 mg / l (where the sum of glucose + fructose is equal to or greater than or more than 5 mg / g), expressed as: - not more than 1,5 g / l for wines aged at least 2 years in vessels, - not more than 2 g / l for wines obtained by the addition of mus...",
+   "text": "Analytical and organoleptic characteristics Analytical characteristics: The wines with D.O.C. \"BANAT\" must have the following composition characteristics: -actual alcoholic strength: at least 11% by volume - total acidity (tartaric acid): at least 5,5 g / l in white varieties and at least 4,5 g / l in volatile red acidity (acetic acid): - 18 milliequivalents per litre or 1,08 g / l, for white wines and rosé; - 20 milliequivalents per litre or 1,2 g / l, for red wines; - 25 and 30 milliequivalents per litre respectively, depending on the use of traditional terms - non-reducing extract: at least 17 g / l - sulphur dioxide, maximum: 150 mg / l; - 200 mg / l for white wine and dried rosé; - 200 mg / l for red wine, the sugar content of which is equal to or greater than 5 g / l; - 250 mg / l for white and rosé wines, the sugar content of which is equal to or greater than 5 g / l - free sulphur dioxide: 10-60 mg / l, depending on the type of wine, as follows: - in dry red wines, 10-20 mg / l - in white wines and dried rosses, 20-30 mg / l - in wines with residual sugars, 50-60 mg / l (where the sum of glucose + fructose is equal to or greater than or more than 5 mg / g), expressed as: - not more than 1,5 g / l for wines aged at least 2 years in vessels, - not more than 2 g / l for wines obtained by the addition of mus...",
    "original": "Caracteristici analitice si organoleptice Caracteristici analitice: Vinurile cu D.O.C. “BANAT” trebuie să prezinte următoarele caracteristici de compoziţie : -tărie alcoolică dobândită: minim 11 % în volume -aciditate totală (acid tartric): minim 5,5 g/l la soiurile albe şi minim 4,5 g/l la soiurile roşii -aciditate volatilă (acid acetic): * 18 miliechivalenti pe litru sau 1,08 g/l, pentru vinurile albe şi roze; * 20 miliechivalenti pe litru sau 1,2 g/l, pentru vinurile roşii; * 25, respectiv 30 miliechivalenti pe litru, în funcţie de utilizarea menţiunilor tradiţionale -extract sec nereducător: minim 17 g/l -dioxid de sulf total, maxim : * 150 mg/l pentru vinuri roşii seci; * 200 mg/l pentru vinuri albe şi roze seci; * 200 mg/l pentru vinuri roşii, al căror conţinut în zaharuri este mai mare sau egal cu 5 g/l; * 250 mg/l pentru vinuri albe şi roze, al căror conţinut în zaharuri este mai mare sau egal cu 5 g/l -dioxid de sulf liber : 10-60 mg/l, în funcţie de tipul de vin, astfel : -la vinurile roşii seci, 10-20 mg/l -la vinurile albe şi roze seci, 20-30 mg/l -la vinurile cu rest de zaharuri, 50-60 mg/l (la care suma glucoză + fructoză este egala sau mai mare de 5 g/l) -sulfaţii, exprimaţi în sulfat de potasiu, maximum 1 g/l, cu următoarele excepţii: * maxim 1,5 g/l pentru vinurile cu învechire de cel puţin 2 ani în vase, * maxim 2 g/l pentru vinurile obţinute prin adaos de mus …",
    "lang": "ro",
    "machine_translated": true,

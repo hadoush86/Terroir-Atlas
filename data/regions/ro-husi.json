@@ -124,7 +124,7 @@
     "why": "ambiguous: [12246, 25546]"
    }
   ],
-  "note": "Every variety the product specification permits. Which of them are the main grapes, and any blending rules, are not read from the specification yet.",
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -168,7 +168,15 @@
    "zweigeltrebe-blau": "Zweigelt",
    "sarba": "Şarba"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-RO-A1583",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-RO-A1583_sd0.txt."
+  }
  },
  "styles": {
   "eu_categories": [
@@ -193,7 +201,7 @@
  },
  "official_texts": {
   "wine": {
-   "text": "Physiochemical and organoleptic characteristics Analytical characteristics: -actual alcoholic strength: not less than 10,5% vol; -total acidity (tartaric acid): not less than 4,5 g / l in white varieties and not less than 4.0 g / l in volatile red acidity (acetic acid): - 18 milliequivalents per litre or 1,08 g / l, for white wines and rosé; - 20 milliequivalents per litre or 1,2 g / l, for red wines; - 25 and 30 milliequivalents per litre respectively, depending on the use of traditional terms - non-reducing second extract: not less 17 g / l for white wines and 18g / l for tomatoes; - total sugars, glucose + fructose, g / l: depending on the type of wine; - total sulphur dioxide, maximum: - 150 mg / l for dry red wines; - 200 mg / l for white wines and dried rosses; - 200 mg / l for red wines, the sugar content of which is 5 g / l or greater; - 250 mg / l for white and pink wines, the sugar content of which is equal to or greater than 5 g / l - free sulphur dioxide: 10-60 mg / l, depending on the type of wine, thus: - to dry red wines, 10-20 mg / l - white wines and 30 mg / l - organic: Appearance: clear; Color: yellow-straw or intense yellow, without traces of oxidation; odour: typical musk flavor; Taste: fine, delicate, full, harmonious, with a pleasant rounding and velvety tone 2....",
+   "text": "Physiochemical and organoleptic characteristics Analytical characteristics: -actual alcoholic strength: not less than 10,5% vol; -total acidity (tartaric acid): not less than 4,5 g / l in white varieties and not less than 4.0 g / l in volatile red acidity (acetic acid): - 18 milliequivalents per litre or 1,08 g / l, for white wines and rosé; - 20 milliequivalents per litre or 1,2 g / l, for red wines; - 25 and 30 milliequivalents per litre respectively, depending on the use of traditional terms - non-reducing second extract: not less 17 g / l for white wines and 18g / l for tomatoes; - total sugars, glucose + fructose, g / l: depending on the type of wine; - total sulphur dioxide, maximum: - 150 mg / l for dry red wines; - 200 mg / l for white wines and dried rosses; - 200 mg / l for red wines, the sugar content of which is 5 g / l or greater; - 250 mg / l for white and rosé wines, the sugar content of which is equal to or greater than 5 g / l - free sulphur dioxide: 10-60 mg / l, depending on the type of wine, thus: - to dry red wines, 10-20 mg / l - white wines and 30 mg / l - organic: Appearance: clear; Color: yellow-straw or intense yellow, without traces of oxidation; odour: typical musk flavor; Taste: fine, delicate, full, harmonious, with a pleasant rounding and velvety tone 2....",
    "original": "Caracteristici fizico-chimioce şi organoleptice Caracteristici analitice: -tărie alcoolică dobândită: minim 10,5 % vol.; -aciditate totală (acid tartric): minim 4,5 g/l la soiurile albe şi minim 4,0 g/l la soiurile roşii -aciditate volatilă (acid acetic): * 18 miliechivalenti pe litru sau 1,08 g/l, pentru vinurile albe şi roze; * 20 miliechivalenti pe litru sau 1,2 g/l, pentru vinurile roşii; * 25, respectiv 30 miliechivalenti pe litru, în funcţie de utilizarea menţiunilor tradiţionale -extract sec nereducător: minim 17 g/l pentru vinuri albe şi 18g/l pentru vinuri roşii; -zaharuri totale, glucoză+fructoză, g/l: în funcţie de tipul vinului; -dioxid de sulf total, maxim : * 150 mg/l pentru vinuri roşii seci; * 200 mg/l pentru vinuri albe şi roze seci; * 200 mg/l pentru vinuri roşii, al căror conţinut în zaharuri este mai mare sau egal cu 5 g/l; * 250 mg/l pentru vinuri albe şi roze, al căror conţinut în zaharuri este mai mare sau egal cu 5 g/l -dioxid de sulf liber : 10-60 mg/l, în funcţie de tipul de vin, astfel : -la vinurile roşii seci, 10-20 mg/l -la vinurile albe şi roze seci, 20-30 mg/l Caracteristici organoleptice: Aspect: limpede; Culoare: galben-pai sau galben intens, fără urme de oxidare; Miros: aroma tipică de muscat; Gust:fin, delicat, plin, armonios, cu o plăcută rotunjime şi nuanţă de catifelare 2. …",
    "lang": "ro",
    "machine_translated": true,

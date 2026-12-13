@@ -77,7 +77,7 @@
     "why": "no exact match to a VIVC prime name in the atlas grape list"
    }
   ],
-  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 1 name in that list could not be matched to a variety in the atlas: BONARDA.",
   "sources": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -86,8 +86,89 @@
     "accessed": "2026-12-12",
     "tier": "official",
     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0523_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0523",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0523_sd0.txt."
    }
-  ]
+  ],
+  "principal": [
+   "canina-nera",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "bombino-bianco",
+   "barbera-nera",
+   "ancellotta",
+   "alicante-42205",
+   "fortana-nera",
+   "famoso",
+   "ciliegiolo",
+   "chardonnay-blanc",
+   "centesimino",
+   "negretto",
+   "muscat-a-petits-grains-blancs",
+   "merlot-noir",
+   "marzemino",
+   "malvasia-bianca",
+   "malbo-gentile",
+   "syrah",
+   "sauvignon-blanc",
+   "sangiovese",
+   "uva-longanesi",
+   "trebbiano-romagnolo",
+   "terrano",
+   "riesling-weiss",
+   "refosco-dal-peduncolo-rosso",
+   "raboso-veronese",
+   "pinot-noir",
+   "pinot-blanc"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-IT-A0523",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0523_sd0.txt."
+  },
+  "principal_unresolved": [
+   "BONARDA N."
+  ],
+  "spec_names": {
+   "canina-nera": "CANINA NERA N.",
+   "cabernet-sauvignon": "CABERNET SAUVIGNON N.",
+   "cabernet-franc": "CABERNET FRANC N.",
+   "bombino-bianco": "BOMBINO BIANCO B.",
+   "barbera-nera": "BARBERA N.",
+   "ancellotta": "ANCELLOTTA N.",
+   "alicante-42205": "ALICANTE N.",
+   "fortana-nera": "FORTANA N.",
+   "famoso": "Famoso B",
+   "ciliegiolo": "CILIEGIOLO N.",
+   "chardonnay-blanc": "Chardonnay B",
+   "centesimino": "CENTESIMINO N.",
+   "negretto": "NEGRETTO N.",
+   "muscat-a-petits-grains-blancs": "MOSCATO BIANCO B.",
+   "merlot-noir": "MERLOT N.",
+   "marzemino": "MARZEMINO N.",
+   "malvasia-bianca": "Malvasia Bianca B",
+   "malbo-gentile": "MALBO GENTILE N.",
+   "syrah": "SYRAH N.",
+   "sauvignon-blanc": "SAUVIGNON B.",
+   "sangiovese": "SANGIOVESE N.",
+   "uva-longanesi": "UVA LONGANESI N.",
+   "trebbiano-romagnolo": "TREBBIANO ROMAGNOLO B.",
+   "terrano": "TERRANO N.",
+   "riesling-weiss": "RIESLING B.",
+   "refosco-dal-peduncolo-rosso": "REFOSCO DAL PEDUNCOLO ROSSO N.",
+   "raboso-veronese": "RABOSO VERONESE N.",
+   "pinot-noir": "PINOT NERO N.",
+   "pinot-blanc": "PINOT BIANCO B."
+  }
  },
  "location": {
   "boundary_file": "boundaries/it/it-ravenna.geojson",

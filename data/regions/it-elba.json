@@ -179,7 +179,7 @@
     "why": "ambiguous: [12953, 12963, 22304, 22710, 25001]"
    }
   ],
-  "note": "Every variety the product specification permits. Which of them are the main grapes, and any blending rules, are not read from the specification yet.",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -188,6 +188,14 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A1519",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1519_sd0.txt."
    }
   ],
   "spec_names": {
@@ -274,9 +282,25 @@
    "monastrell": "Mourvedre",
    "mueller-thurgau-weiss": "Mueller Thurgau",
    "nocchianello-peloso-a-spiga-di-granturco": "Nocchianello Bianco",
-   "nocchianello-nero": "Nocchianello Nero"
+   "nocchianello-nero": "Nocchianello Nero",
+   "uva-tosca": "Uva Tosca N"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "vermentino",
+   "ansonica",
+   "muscat-a-petits-grains-blancs",
+   "sangiovese",
+   "uva-tosca"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A1519",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1519_sd0.txt."
+  }
  },
  "styles": {
   "eu_categories": [
@@ -318,7 +342,7 @@
    ]
   },
   "link": {
-   "text": "DOC Elba On Elba Island, the hilly viticulture extends from the sea level up to about 450 m of altitude. The soils are always poor of organic substance and suitable for the production of quality grapes that give the wines aromatic characteristics, structure and complexity. Viticulture dates back to the Etruscan-Roman period. The different types are obtained from vines that have better adapted to the geographical environment over the centuries: Trebbiano T., Vermentino, Ansonica and Moscato for white wines and Sangiovese for red and pink wines. Wine-growing is practised by medium-small companies that occupy the entire production chain, from vineyard to marketing.",
+   "text": "DOC Elba On Elba Island, the hilly viticulture extends from the sea level up to about 450 m of altitude. The soils are always poor of organic substance and suitable for the production of quality grapes that give the wines aromatic characteristics, structure and complexity. Viticulture dates back to the Etruscan-Roman period. The different types are obtained from vines that have better adapted to the geographical environment over the centuries: Trebbiano T., Vermentino, Ansonica and Moscato for white wines and Sangiovese for red and rosé wines. Wine-growing is practised by medium-small companies that occupy the entire production chain, from vineyard to marketing.",
    "original": "DOC Elba Sull’Isola d’Elba la viticoltura collinare si estende dal livello del mare sino a circa 450 m. di altitudine. I terreni sono sempre poveri di sostanza organica e adatti alla produzione di uve di qualità che conferiscono ai vini caratteristiche aromatiche, di struttura e complessità. La viticoltura risale al periodo etrusco-romano. Le diverse tipologie sono ottenute dai vitigni che nei secoli si sono meglio adattate all’ambiente geografico: Trebbiano T., Vermentino, Ansonica e Moscato per i vini bianchi e Sangiovese per i vini rossi e rosato. La vitivinicoltura è praticata da aziende medio-piccole che occupano tutta la filiera produttiva, dal vigneto alla commercializzazione.",
    "lang": "it",
    "machine_translated": true,

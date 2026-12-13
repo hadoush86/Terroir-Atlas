@@ -18,7 +18,7 @@ ROOT = Path(__file__).resolve().parents[2]
 SPECS, OUT, REG = ROOT / "pipeline/raw/specs", ROOT / "pipeline/raw/specs_en", ROOT / "data/regions"
 OUT.mkdir(exist_ok=True)
 LANG = {"AT": "de", "DE": "de", "LU": "de", "IT": "it", "FR": "fr", "GR": "el", "CY": "el", "PT": "pt", "RO": "ro", "HU": "hu",
-        "CZ": "cs", "SK": "sk", "SI": "sl", "BG": "bg", "NL": "nl", "DK": "da", "PL": "pl", "HR": None, "GB": "en", "MT": "en", "BE": None}
+        "CZ": "cs", "SK": "sk", "SI": "sl", "BG": "bg", "NL": "nl", "DK": "da", "PL": "pl", "HR": None, "GB": "en", "MT": "en", "BE": None, "ES": None}
 LIMIT = {"desc": 1400, "link": 2600}
 
 LINK = re.compile(r"LINK|LIEN|LEGAME|COLLEGAMENTO|ZUSAMMENHANG|RELA[ÇC][ÃA]O|LIGA[ÇC][ÃA]O|LEG[ĂA]TUR|Δ[ΕΈ]ΣΜ|ΣΥΝΔ[ΕΈ]Σ|KAPCSOLAT|"
@@ -73,6 +73,13 @@ def extract(f):
     return (clean(desc, LIMIT["desc"]) if desc else None), (clean(link, LIMIT["link"]) if link else None)
 
 
+def detect_es(t):
+    """Spanish single documents are in Spanish or (Catalonia, Balearics) Catalan."""
+    ca = len(re.findall(r"\b(els|amb|dels|vins|aquest|zona de producció)\b", t, re.I))
+    es = len(re.findall(r"\b(los|con|del|vinos|este|las)\b", t, re.I))
+    return "ca" if ca > es else "es"
+
+
 def detect_be(t):
     fr = len(re.findall(r"\b(le|la|les|des|et|du|vin)\b", t, re.I)); nl = len(re.findall(r"\b(de|het|een|van|en|wijn)\b", t, re.I))
     return "fr" if fr >= nl else "nl"
@@ -99,6 +106,8 @@ def work(f):
     lang = LANG.get(cc, "xx")
     if cc == "BE":
         lang = detect_be((desc or "") + (link or ""))
+    elif cc == "ES":
+        lang = detect_es((desc or "") + (link or ""))
     rec = {"file": f.name, "lang": {"HR": "hr"}.get(cc, lang), "desc": desc, "link": link,
            "desc_en": translate(desc, lang) if lang else None, "link_en": translate(link, lang) if lang else None,
            "translated": bool(lang and lang != "en")}
@@ -107,7 +116,7 @@ def work(f):
 
 
 LANGNAME = {"de": "German", "it": "Italian", "fr": "French", "el": "Greek", "pt": "Portuguese", "ro": "Romanian", "hu": "Hungarian", "cs": "Czech",
-            "sk": "Slovak", "sl": "Slovenian", "bg": "Bulgarian", "nl": "Dutch", "da": "Danish", "pl": "Polish", "hr": "Croatian", "en": "English"}
+            "sk": "Slovak", "sl": "Slovenian", "bg": "Bulgarian", "nl": "Dutch", "da": "Danish", "pl": "Polish", "hr": "Croatian", "en": "English", "es": "Spanish", "ca": "Catalan"}
 
 
 # Fixed renderings of wine terms the offline model gets wrong (applied to the English text only, whole words).
@@ -120,6 +129,8 @@ GLOSSARY = [(r"\bquiet (red|white|rosé|rosy|wines?)\b", r"still \1"), (r"\bQuie
 # a French term (blanc de blancs) that a cleanup would lose.
 GLOSSARY += [(r"•\s*·|·\s*•|••", "•"), (r"\bGenache N\b", "Grenache N"),
              (r"\ballows him to express his\b", "allows it to express its"), (r"\bgives him\b", "gives it")]
+# Spanish/Catalan: the model renders "rosados"/"rosats" as "pink"/"roses".
+GLOSSARY += [(r"\b[Pp]ink wines?\b", "rosé wines"), (r"\bRoses:", "Rosés:"), (r"\b(white|red) and pink\b", r"\1 and rosé")]
 KEEP_DOUBLE = {"white", "black", "red", "rosé"}
 
 

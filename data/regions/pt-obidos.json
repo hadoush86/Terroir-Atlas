@@ -125,7 +125,7 @@
     "why": "ambiguous homonym in VIVC: PALOMINO DE JEREZ (8887); PALOMINO FINO (8888)"
    }
   ],
-  "note": "Every variety the product specification permits. Which of them are the main grapes, and any blending rules, are not read from the specification yet.",
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -176,7 +176,15 @@
    "viosinho": "Viosinho",
    "vital": "Vital"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-PT-A1469",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-PT-A1469_sd0.txt."
+  }
  },
  "styles": {
   "eu_categories": [
@@ -199,7 +207,7 @@
  },
  "official_texts": {
   "wine": {
-   "text": "Óbidos sparkling wine and wine Analytical characteristics: The wines of the DO Óbidos must have an actual alcoholic strength of at least: Red wine – 12 % White and pink wine – 11% Sparkling wine – 11% vol. Organoleptic characteristics: The white DO Óbidos wines are citrus, fresh, aromatic and balanced while the red wines are opened with color, fruity, with a body and a very pleasant structure. The white sparkling wines show a citrus color, fine and persistent foam, fine and fruity aroma, highlighting the secondary aromas. As for aroma and flavor, the minimum requirements determine that there should be no defect. With regard to the aroma, the following are accepted as organoleptic descriptive: little aromatic (tints) or slight fruity (white) and no defects, aroma with a certain distinction, fine or typical and distinct or typical aroma intense. As regards taste, organoleptic descriptions are accepted: Simple Flavor of Attack - with slight imbalance (vestiges of tannin, acid) and balanced (perfect infusion) and Flavour Final Complex -taste with a certain distinction, without defects and some persistence, distinct flavor, without defects and with persistence, distinct flavor, without defects and very persistent and very distinct and very persistent flavor.",
+   "text": "Óbidos sparkling wine and wine Analytical characteristics: The wines of the DO Óbidos must have an actual alcoholic strength of at least: Red wine – 12 % White and rosé wines – 11% Sparkling wine – 11% vol. Organoleptic characteristics: The white DO Óbidos wines are citrus, fresh, aromatic and balanced while the red wines are opened with color, fruity, with a body and a very pleasant structure. The white sparkling wines show a citrus color, fine and persistent foam, fine and fruity aroma, highlighting the secondary aromas. As for aroma and flavor, the minimum requirements determine that there should be no defect. With regard to the aroma, the following are accepted as organoleptic descriptive: little aromatic (tints) or slight fruity (white) and no defects, aroma with a certain distinction, fine or typical and distinct or typical aroma intense. As regards taste, organoleptic descriptions are accepted: Simple Flavor of Attack - with slight imbalance (vestiges of tannin, acid) and balanced (perfect infusion) and Flavour Final Complex -taste with a certain distinction, without defects and some persistence, distinct flavor, without defects and with persistence, distinct flavor, without defects and very persistent and very distinct and very persistent flavor.",
    "original": "Vinho e vinho espumante DO Óbidos Características analíticas: Os vinhos da DO Óbidos devem apresentar um título alcoométrico volúmico adquirido mínimo de: Vinho tinto – 12 % Vinho branco e rosado – 11% Vinho espumante – 11% vol. Características organolépticas: Os vinhos DO Óbidos brancos são citrinos, frescos, aromáticos e equilibrados enquanto que os vinhos tintos são abertos de cor, frutados, com um corpo e uma estrutura bastante agradável. Os vinhos espumantes brancos mostram uma cor citrina, espuma fina e persistente, aroma fino e frutado, sobressaindo os aromas secundários. Quanto ao aroma e sabor, os requisitos mínimos determinam que devem ter ausência de defeito. No que concerne o aroma, são aceites como descritivos organolépticos os seguintes: pouco aromático (tintos) ou ligeiro frutado (brancos) e sem defeitos, aroma com certa distinção, fino ou típico e aroma distinto ou típico intenso. Relativamente ao sabor, são aceites como descritivos organolépticos: Sabor Simples de Ataque -com ligeiro desequilíbrio (vestígios de tanino, de ácido) e equilibrado (fusão perfeita) e Sabor Complexo Final -sabor com certa distinção, sem defeitos e alguma persistência, sabor distinto, sem defeitos e com persistência, sabor distinto, sem defeitos e muito persistente e sabor muito distinto e muito persistente.",
    "lang": "pt",
    "machine_translated": true,

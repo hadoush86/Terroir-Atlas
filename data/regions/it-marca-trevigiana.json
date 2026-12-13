@@ -81,7 +81,7 @@
     "why": "no exact match to a VIVC prime name in the atlas grape list"
    }
   ],
-  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 2 names in that list could not be matched to a variety in the atlas: Manzoni Rosa, RIESLING ITALICO.",
   "sources": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -90,8 +90,96 @@
     "accessed": "2026-12-12",
     "tier": "official",
     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0520_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0520",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0520_sd0.txt."
    }
-  ]
+  ],
+  "principal": [
+   "verduzzo-trevigiano",
+   "verduzzo-friulano",
+   "verdiso",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "glera",
+   "blaufraenkisch",
+   "manzoni-2-15",
+   "chardonnay-blanc",
+   "carmenere",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "merlot-noir",
+   "marzemino",
+   "marzemina-bianca",
+   "manzoni-moscato",
+   "manzoni-bianco",
+   "malvasia-istriana",
+   "cot",
+   "syrah",
+   "sauvignon-blanc",
+   "gewuerztraminer",
+   "friulano",
+   "riesling-weiss",
+   "refosco-dal-peduncolo-rosso",
+   "rebo",
+   "raboso-veronese",
+   "raboso-piave",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "verdot-petit"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-IT-A0520",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0520_sd0.txt."
+  },
+  "principal_unresolved": [
+   "Manzoni Rosa Rs",
+   "RIESLING ITALICO B."
+  ],
+  "spec_names": {
+   "verduzzo-trevigiano": "Verduzzo Trevigiano B",
+   "verduzzo-friulano": "Verduzzo Friulano B",
+   "verdiso": "Verdiso B",
+   "cabernet-sauvignon": "CABERNET SAUVIGNON N.",
+   "cabernet-franc": "CABERNET FRANC N.",
+   "glera": "Glera b, Glera lunga b.",
+   "blaufraenkisch": "FRANCONIA N.",
+   "manzoni-2-15": "INCROCIO MANZONI 2.15 N.",
+   "chardonnay-blanc": "Chardonnay",
+   "carmenere": "CARMENERE N.",
+   "mueller-thurgau-weiss": "MULLER THURGAU B.",
+   "muscat-a-petits-grains-blancs": "MOSCATO BIANCO B.",
+   "merlot-noir": "MERLOT N.",
+   "marzemino": "MARZEMINO N.",
+   "marzemina-bianca": "Marzemina Bianca B",
+   "manzoni-moscato": "Manzoni Moscato N",
+   "manzoni-bianco": "MANZONI BIANCO B.",
+   "malvasia-istriana": "MALVASIA ISTRIANA B.",
+   "cot": "Malbech N",
+   "syrah": "SYRAH N.",
+   "sauvignon-blanc": "SAUVIGNON B.",
+   "gewuerztraminer": "Traminer Aromatico Rs",
+   "friulano": "Tocai Friulano B",
+   "riesling-weiss": "RIESLING B.",
+   "refosco-dal-peduncolo-rosso": "REFOSCO DAL PEDUNCOLO ROSSO N.",
+   "rebo": "REBO",
+   "raboso-veronese": "RABOSO VERONESE N.",
+   "raboso-piave": "Raboso Piave N",
+   "pinot-noir": "PINOT NERO N.",
+   "pinot-gris": "PINOT GRIGIO G.",
+   "pinot-blanc": "PINOT BIANCO B.",
+   "verdot-petit": "PETIT VERDOT N."
+  }
  },
  "location": {
   "boundary_file": "boundaries/it/it-marca-trevigiana.geojson",

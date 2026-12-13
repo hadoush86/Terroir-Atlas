@@ -194,7 +194,7 @@
     "why": "ambiguous: [8864, 12628, 15684]"
    }
   ],
-  "note": "Every variety the product specification permits. Which of them are the main grapes, and any blending rules, are not read from the specification yet.",
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -286,7 +286,15 @@
    "vinhao": "Vinhão",
    "carrega-tinto": "Grossa"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-PT-A1544",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-PT-A1544_sd0.txt."
+  }
  },
  "styles": {
   "eu_categories": [
@@ -310,7 +318,7 @@
  },
  "official_texts": {
   "wine": {
-   "text": "Wine, sparkling wine and DoTejo liqueur wine Analytical characteristics: Wines with DO DoTejo must have a minimum alcoholic strength of: a) red and pink wine or rosé -11.5%vol b) white wine – 11%vol c) sparkling wine of quality – 10.5%vol d) liqueur wine – 17.5%vol Organoleptic characteristics: From an organoleptic point of view, wines must meet the appropriate requirements for colour, clarity, aroma and taste and must be clear or slightly opaline. Only slightly opaline wine is allowed when it is in storage or in other packaging, except bottled or packed wine. The white wine must have a colour between uncoloured citrus and gold. The red wine should be colored between the ruby and red red red red, evolving to its own color according to the harvest year, grenade and brownish. The rosé wine should be colored between the pink and the salmon. White, red and rosé wine should have a young fruity and/or floral flavour and aroma when new, evolving with age to more complex tertiary aromas, and with no marked defect.",
+   "text": "Wine, sparkling wine and DoTejo liqueur wine Analytical characteristics: Wines with DO DoTejo must have a minimum alcoholic strength of: a) red and rosé wines or rosé -11.5%vol b) white wine – 11%vol c) sparkling wine of quality – 10.5%vol d) liqueur wine – 17.5%vol Organoleptic characteristics: From an organoleptic point of view, wines must meet the appropriate requirements for colour, clarity, aroma and taste and must be clear or slightly opaline. Only slightly opaline wine is allowed when it is in storage or in other packaging, except bottled or packed wine. The white wine must have a colour between uncoloured citrus and gold. The red wine should be colored between the ruby and red red red red, evolving to its own color according to the harvest year, grenade and brownish. The rosé wine should be colored between the pink and the salmon. White, red and rosé wine should have a young fruity and/or floral flavour and aroma when new, evolving with age to more complex tertiary aromas, and with no marked defect.",
    "original": "Vinho, vinho espumante e vinho licoroso DO DoTejo Características analíticas: Os vinhos com DO DoTejo devem apresentar um Título Alcoométrico Adquirido Mínimo de: a) vinho tinto e rosado ou rosé -11,5%vol b) vinho branco – 11%vol c) vinho espumante de qualidade – 10,5%vol d) vinho licoroso – 17,5%vol Características organolépticas: Do ponto de vista organoléptico, os vinhos devem satisfazer os requisitos apropriados quanto à cor, à limpidez, ao aroma e ao sabor, devendo apresentar-se límpido ou ligeiramente opalino. Apenas é admitido que o vinho se apresente ligeiramente opalino quando este se encontrar em depósito ou em outro tipo de acondicionamento, exceptuando-se o vinho engarrafado ou embalado. O vinho branco deve apresentar cor entre citrino descorado e o dourado. O vinho tinto deve apresentar cor entre o rubi e vermelho retinto evoluindo para cor própria de acordo com o ano de colheita, granada e acastanhado. O vinho rosé deve apresentar cor entre o rosado e o salmão. O vinho branco, tinto e rosé deve apresentar aroma e sabor jovem frutado e/ou floral quando novo, evoluindo com a idade para aromas terciários mais complexos, e com ausência de defeito marcado.",
    "lang": "pt",
    "machine_translated": true,

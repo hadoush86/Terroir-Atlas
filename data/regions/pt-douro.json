@@ -430,7 +430,7 @@
     "why": "ambiguous: [5662, 17676]"
    }
   ],
-  "note": "Every variety the product specification permits. Which of them are the main grapes, and any blending rules, are not read from the specification yet.",
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -549,11 +549,19 @@
    "cinsaut": "S. Saul",
    "heunisch-weiss": "Valente"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-PT-A1539",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-PT-A1539_sd0.txt."
+  }
  },
  "official_texts": {
   "wine": {
-   "text": "Wine, sparkling wine and Douro liqueur wine Analytical characteristics: To be entitled to the designation of origin Douro wines must show: an actual alcoholic strength by volume of at least 10,5 % vol. for white and pink wines and 11,0 % vol. for red wines, with minimum (sensory) note compatible for good quality wine; an actual alcoholic strength by volume of at least 11,5 % vol. for white and pink wines and 12,0 % vol. for red wines, with minimum (sensory) note compatible for very good and high quality wine. Douro wine may, in addition to the terms white, red, pink or rosé, benefit from one of the following traditional terms: Mass wine, New and with indication of the year of Harvest, for wines with minimum proof note compatible for good quality wine; reserve, or translation thereof, for wines of one harvest white, red and pink, with organoleptic characteristics of very good quality of fine aroma and taste; late harvest or their translation into wine of a single harvest with organoleptic characteristics of very good quality of fine aroma and taste and where the overmaturation of the grapes from which it was produced is sensorially detected; Selected Harvest, Special Reserve and Large Wine Reserve, one harvest, white or red with characteristic ...",
+   "text": "Wine, sparkling wine and Douro liqueur wine Analytical characteristics: To be entitled to the designation of origin Douro wines must show: an actual alcoholic strength by volume of at least 10,5 % vol. for white and rosé wines and 11,0 % vol. for red wines, with minimum (sensory) note compatible for good quality wine; an actual alcoholic strength by volume of at least 11,5 % vol. for white and rosé wines and 12,0 % vol. for red wines, with minimum (sensory) note compatible for very good and high quality wine. Douro wine may, in addition to the terms white, red, pink or rosé, benefit from one of the following traditional terms: Mass wine, New and with indication of the year of Harvest, for wines with minimum proof note compatible for good quality wine; reserve, or translation thereof, for wines of one harvest white, red and rosé, with organoleptic characteristics of very good quality of fine aroma and taste; late harvest or their translation into wine of a single harvest with organoleptic characteristics of very good quality of fine aroma and taste and where the overmaturation of the grapes from which it was produced is sensorially detected; Selected Harvest, Special Reserve and Large Wine Reserve, one harvest, white or red with characteristic ...",
    "original": "Vinho, vinho espumante e vinho licoroso DO Douro Características analíticas: Para ter direito à denominação de origem Douro os vinhos deverão apresentar: Um título alcoométrico volúmico adquirido mínimo de 10,5 % vol. para os vinhos brancos e rosados e 11,0 % vol. para vinhos tintos, com nota de prova (sensorial) mínima compatível para vinho de boa qualidade; Um título alcoométrico volúmico adquirido mínimo de 11,5 % vol. para os vinhos brancos e rosados e 12,0 % vol. para vinhos tintos, com nota de prova (sensorial) mínima compatível para vinho de muito boa e elevada qualidade. O vinho do Douro pode beneficiar, além das menções branco, tinto, rosado ou rosé, de uma das seguintes menções tradicionais: Vinho de missa, Novo e com indicação do ano de Colheita, para os vinhos com nota de prova mínima compatível para vinho de boa qualidade; Reserva, ou respectiva tradução, para vinhos de uma só colheita brancos, tintos e rosados, com características organolépticas de muito boa qualidade de aroma e paladar finos; Colheita tardia ou respectiva tradução, para vinhos, de uma só colheita, com características organolépticas de muito boa qualidade de aroma e paladar finos e onde seja detectada sensorialmente a sobrematuração das uvas a partir do qual foi produzido; Colheita Seleccionada, Reserva Especial e Grande Reserva para vinhos, de uma só colheita, brancos ou tintos com característica …",
    "lang": "pt",
    "machine_translated": true,

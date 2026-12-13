@@ -52,7 +52,7 @@
     "why": "no exact match to a VIVC prime name in the atlas grape list"
    }
   ],
-  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 1 name in that list could not be matched to a variety in the atlas: BONARDA.",
   "sources": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -61,8 +61,39 @@
     "accessed": "2026-12-12",
     "tier": "official",
     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0532_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0532",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0532_sd0.txt."
    }
-  ]
+  ],
+  "principal": [
+   "muscat-a-petits-grains-blancs",
+   "malvasia-bianca",
+   "trebbiano-romagnolo",
+   "barbera-nera"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-IT-A0532",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0532_sd0.txt."
+  },
+  "principal_unresolved": [
+   "BONARDA N."
+  ],
+  "spec_names": {
+   "muscat-a-petits-grains-blancs": "MOSCATO BIANCO B.",
+   "malvasia-bianca": "Malvasia Bianca B",
+   "trebbiano-romagnolo": "Trebbiano Romagnolo B",
+   "barbera-nera": "Barbera"
+  }
  },
  "location": {
   "boundary_file": "boundaries/it/it-val-tidone.geojson",

@@ -70,7 +70,7 @@
     "why": "no exact match to a VIVC prime name in the atlas grape list"
    }
   ],
-  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 2 names in that list could not be matched to a variety in the atlas: Muskateller, Roter Vetliner.",
   "sources": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -79,8 +79,68 @@
     "accessed": "2026-12-12",
     "tier": "official",
     "note": "Text saved as pipeline/raw/specs/PGI-AT-A0213_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-AT-A0213",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-AT-A0213_sd0.txt."
    }
-  ]
+  ],
+  "principal": [
+   "zierfandler-rot",
+   "welschriesling",
+   "pinot-blanc",
+   "bouvier",
+   "blaufraenkisch",
+   "wildbacher-blau",
+   "pinot-noir",
+   "blauburger",
+   "pinot-gris",
+   "goldburger",
+   "furmint",
+   "veltliner-fruehrot",
+   "jubilaeumsrebe",
+   "neuburger",
+   "saint-laurent",
+   "rotgipfler",
+   "roesler",
+   "rathay"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-AT-A0213",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-AT-A0213_sd0.txt."
+  },
+  "principal_unresolved": [
+   "Muskateller B",
+   "Roter Vetliner B"
+  ],
+  "spec_names": {
+   "zierfandler-rot": "Zierfandler B",
+   "welschriesling": "Welschriesling",
+   "pinot-blanc": "Weißer Burgunder B",
+   "bouvier": "Bouvier B",
+   "blaufraenkisch": "Blaufränkisch N",
+   "wildbacher-blau": "Blauer Wildbacher N",
+   "pinot-noir": "Blauer Burgunder N",
+   "blauburger": "Blauburger N",
+   "pinot-gris": "Grauer Burgunder B",
+   "goldburger": "Goldburger B",
+   "furmint": "Furmint B",
+   "veltliner-fruehrot": "Frühroter Veltliner B",
+   "jubilaeumsrebe": "Jubiläumsrebe",
+   "neuburger": "Neuburger B",
+   "saint-laurent": "St. Laurent N",
+   "rotgipfler": "Rotgipfler B",
+   "roesler": "Roesler N",
+   "rathay": "Ráthay N"
+  }
  },
  "location": {
   "boundary_file": "boundaries/at/at-steirerland.geojson",

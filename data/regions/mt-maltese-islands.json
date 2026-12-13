@@ -140,7 +140,7 @@
     "why": "no exact match to a VIVC prime name in the atlas grape list"
    }
   ],
-  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
   "sources": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -149,8 +149,48 @@
     "accessed": "2026-12-12",
     "tier": "official",
     "note": "Text saved as pipeline/raw/specs/PGI-MT-A1631_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-MT-A1631",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-MT-A1631_sd0.txt."
    }
-  ]
+  ],
+  "principal": [
+   "sauvignon-blanc",
+   "vermentino",
+   "cabernet-franc",
+   "garnacha-tinta",
+   "cabernet-sauvignon",
+   "syrah",
+   "chardonnay-blanc",
+   "gellewza",
+   "merlot-noir",
+   "girgentina-blanche"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-MT-A1631",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-MT-A1631_sd0.txt."
+  },
+  "spec_names": {
+   "sauvignon-blanc": "10 Sauvignon blanc",
+   "vermentino": "09 Vermentino",
+   "cabernet-franc": "08 Cabernet Franc",
+   "garnacha-tinta": "07 Grenache",
+   "cabernet-sauvignon": "06 Cabernet Sauvignon",
+   "syrah": "05 Syrah",
+   "chardonnay-blanc": "04 Chardonnay",
+   "gellewza": "03 Gellewza",
+   "merlot-noir": "02 Merlot",
+   "girgentina-blanche": "01 Girgentina"
+  }
  },
  "location": {
   "boundary_file": "boundaries/mt/mt-maltese-islands.geojson",

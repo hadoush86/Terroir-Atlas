@@ -83,7 +83,7 @@
     "why": "no exact match to a VIVC prime name in the atlas grape list"
    }
   ],
-  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 2 names in that list could not be matched to a variety in the atlas: Viogner, RIESLING ITALICO.",
   "sources": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -92,8 +92,94 @@
     "accessed": "2026-12-12",
     "tier": "official",
     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0295_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0295",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0295_sd0.txt."
    }
-  ]
+  ],
+  "principal": [
+   "zweigeltrebe-blau",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "diolinoir",
+   "kerner",
+   "chardonnay-blanc",
+   "carmenere",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-roses",
+   "moscato-giallo",
+   "merlot-noir",
+   "malvasia-22968",
+   "lagrein",
+   "tannat",
+   "syrah",
+   "silvaner-gruen",
+   "schiava-grossa",
+   "schiava-grigia",
+   "schiava-gentile",
+   "sauvignon-blanc",
+   "veltliner-gruen",
+   "gewuerztraminer",
+   "teroldego",
+   "tempranillo-tinto",
+   "riesling-weiss",
+   "portugieser-blau",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "verdot-petit",
+   "manseng-petit-blanc"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-IT-A0295",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0295_sd0.txt."
+  },
+  "principal_unresolved": [
+   "Viogner B",
+   "RIESLING ITALICO B."
+  ],
+  "spec_names": {
+   "zweigeltrebe-blau": "Zweigelt",
+   "cabernet-sauvignon": "CABERNET SAUVIGNON N.",
+   "cabernet-franc": "CABERNET FRANC N.",
+   "diolinoir": "Diolinoir N",
+   "kerner": "Kerner",
+   "chardonnay-blanc": "Chardonnay",
+   "carmenere": "CARMENERE N.",
+   "mueller-thurgau-weiss": "MULLER THURGAU B.",
+   "muscat-a-petits-grains-roses": "MOSCATO ROSA Rs.",
+   "moscato-giallo": "MOSCATO GIALLO",
+   "merlot-noir": "MERLOT N.",
+   "malvasia-22968": "Malvasia N",
+   "lagrein": "Lagrein",
+   "tannat": "Tannat N",
+   "syrah": "SYRAH N.",
+   "silvaner-gruen": "Sylvaner Verde B",
+   "schiava-grossa": "SCHIAVA GROSSA",
+   "schiava-grigia": "SCHIAVA GRIGIA",
+   "schiava-gentile": "SCHIAVA GENTILE",
+   "sauvignon-blanc": "SAUVIGNON B.",
+   "veltliner-gruen": "Veltliner",
+   "gewuerztraminer": "TRAMINER AROMATICO",
+   "teroldego": "TEROLDEGO",
+   "tempranillo-tinto": "TEMPRANILLO N.",
+   "riesling-weiss": "RIESLING B.",
+   "portugieser-blau": "Portoghese N",
+   "pinot-noir": "PINOT NERO N.",
+   "pinot-gris": "PINOT GRIGIO G.",
+   "pinot-blanc": "PINOT BIANCO B.",
+   "verdot-petit": "PETIT VERDOT N.",
+   "manseng-petit-blanc": "Petit manseng"
+  }
  },
  "location": {
   "boundary_file": "boundaries/it/it-mitterberg.geojson",

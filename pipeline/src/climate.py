@@ -105,12 +105,33 @@ def _ncss_grid(var, year, bbox):
             time.sleep(10 * (attempt + 1))
     else:
         raise RuntimeError(f"TerraClimate NCSS failed for {var} {year}")
-    import netCDF4
+    try:
+        import netCDF4
+    except ImportError:  # no netCDF4 library: read the same file with GDAL's netCDF driver through rasterio
+        return _read_gdal(r.content, var)
     with netCDF4.Dataset("mem", memory=r.content) as ds:
         a = ds.variables[var][:]  # masked, scaled automatically
         lat = ds.variables["lat"][:]
         lon = ds.variables["lon"][:]
     return np.ma.filled(a.astype(np.float64), np.nan), np.asarray(lat), np.asarray(lon)
+
+
+def _read_gdal(content, var):
+    """Same output as the netCDF4 path: (time, lat, lon) float array with NaN for no data, scaled; lat/lon cell centres."""
+    import os, tempfile
+    fd, fn = tempfile.mkstemp(suffix=".nc")
+    try:
+        with os.fdopen(fd, "wb") as f:
+            f.write(content)
+        with rasterio.open(f'NETCDF:"{fn}":{var}') as ds:
+            a = ds.read(masked=True).astype(np.float64)
+            sc, off = np.array(ds.scales)[:, None, None], np.array(ds.offsets)[:, None, None]
+            t = ds.transform
+            lon = t.c + t.a * (np.arange(ds.width) + 0.5)
+            lat = t.f + t.e * (np.arange(ds.height) + 0.5)
+        return np.ma.filled(a * sc + off, np.nan), lat, lon
+    finally:
+        os.remove(fn)
 
 
 def _weights(band_mask, grid, lat, lon):

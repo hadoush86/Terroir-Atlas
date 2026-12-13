@@ -26,6 +26,7 @@ from pyproj import Transformer
 from rasterio.features import rasterize
 from shapely.geometry import mapping, shape
 from shapely.ops import transform as shp_transform, unary_union
+from shapely.validation import make_valid
 
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 import bake as B  # noqa: E402
@@ -45,7 +46,8 @@ def member_geoms(ids):
     out = {}
     for rid in ids:
         r = json.loads((DATA / "regions" / f"{rid}.json").read_text())
-        out[rid] = (r, shape(json.loads((DATA / r["location"]["boundary_file"]).read_text())["features"][0]["geometry"]))
+        g = shape(json.loads((DATA / r["location"]["boundary_file"]).read_text())["features"][0]["geometry"])
+        out[rid] = (r, g if g.is_valid else make_valid(g))  # some US AVA outlines self-intersect
     return out
 
 
@@ -215,7 +217,8 @@ def bake_tile(t, max_px, img_px):
     henc = TC.write_height(tmp / "height.webp", enc)  # exact MED-predictor form (tile_codec.py)
 
     c = union.representative_point()
-    img, imeta = B.bake_imagery(grid, c.y, img_px, per_tile_n=6)
+    # fewer scenes per Sentinel-2 square on very large tiles: each scene covers little of the tile, and time and disk grow with it
+    img, imeta = B.bake_imagery(grid, c.y, img_px, per_tile_n=6 if t["extent_km"] < 400 else 3)
     Image.fromarray(img).save(tmp / "image.webp", quality=74, method=6)
 
     wrb, props = B.soil_rasters(grid)

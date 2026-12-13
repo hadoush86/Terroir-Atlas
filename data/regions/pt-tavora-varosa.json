@@ -124,7 +124,7 @@
     "why": "ambiguous: [8864, 12628, 15684]"
    }
   ],
-  "note": "Every variety the product specification permits. Which of them are the main grapes, and any blending rules, are not read from the specification yet.",
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -166,7 +166,15 @@
    "viosinho": "Viosinho",
    "barca": "Barca"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-PT-A1541",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-PT-A1541_sd0.txt."
+  }
  },
  "styles": {
   "eu_categories": [
@@ -189,7 +197,7 @@
  },
  "official_texts": {
   "wine": {
-   "text": "Sparkling wines and wines with DO Távora-Varosa Analytical characteristics: Wines and sparkling wines with DO Távora-Varosa must have a minimum acquired alcoholic strength of: White and pink wine – 11,0% vol Organoleptic characteristics: From an organoleptic point of view, Távora-Varosa wines must meet the appropriate requirements for colour, clarity, aroma and taste. White and red wines should be clear or slightly opaline. White wine must be light citrus and light yellow. Red wine usually has open ruby color, which with aging evolves to a brownish tone. The wines in the Távora area are fresher than those in the Varosa area but naturally acidic. Whites are usually soft, very fresh, fruity with citrus aroma and flavor. The red wines are open, fresh, less full-bodied and little acidulos. Sparkling wines are easy to drink, evolve very well and have good longevity",
+   "text": "Sparkling wines and wines with DO Távora-Varosa Analytical characteristics: Wines and sparkling wines with DO Távora-Varosa must have a minimum acquired alcoholic strength of: White and rosé wines – 11,0% vol Organoleptic characteristics: From an organoleptic point of view, Távora-Varosa wines must meet the appropriate requirements for colour, clarity, aroma and taste. White and red wines should be clear or slightly opaline. White wine must be light citrus and light yellow. Red wine usually has open ruby color, which with aging evolves to a brownish tone. The wines in the Távora area are fresher than those in the Varosa area but naturally acidic. Whites are usually soft, very fresh, fruity with citrus aroma and flavor. The red wines are open, fresh, less full-bodied and little acidulos. Sparkling wines are easy to drink, evolve very well and have good longevity",
    "original": "Vinhos e vinhos espumantes com DO Távora-Varosa Características analíticas: Os vinhos e vinhos espumantes com DO Távora-Varosa devem ter um Título Alcoométrico Adquirido Mínimo de: a) Vinho tinto – 11,5%vol b) Vinho branco e rosado – 11,0%vol Características organolépticas: Do ponto de vista organoléptico, os vinhos Távora-Varosa devem satisfazer os requisitos apropriados quanto à cor, à limpidez, ao aroma e ao sabor. Os vinhos brancos e tintos devem apresentar-se límpidos ou ligeiramente opalinos. O vinho branco deve apresentar uma cor citrino clara e o amarelo claro. O vinho tinto apresenta geralmente a cor rubi aberta, que com o envelhecimento evolui para um tom acastanhado. Os vinhos da zona de Távora são mais frescos que os da zona de Varosa mas naturalmente ácidos. Os brancos são normalmente suaves, muito frescos, frutados com aroma e sabor citrinos. Os vinhos tintos são abertos, frescos, menos encorpados e pouco acídulos. Os vinhos espumantes são fáceis de beber, evoluem muito bem e têm boa longevidade",
    "lang": "pt",
    "machine_translated": true,

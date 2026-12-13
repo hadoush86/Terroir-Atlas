@@ -128,7 +128,7 @@
     "why": "colour mismatch"
    }
   ],
-  "note": "Every variety the product specification permits. Which of them are the main grapes, and any blending rules, are not read from the specification yet.",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -137,6 +137,14 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A0627",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0627_sd0.txt."
    }
   ],
   "spec_names": {
@@ -176,9 +184,59 @@
    "trebbiano-toscano": "Trebbiano Toscano",
    "verdicchio-bianco": "Verdicchio Bianco",
    "pecorello": "Pecorello",
-   "muscat-of-alexandria": "Zibibbo"
+   "muscat-of-alexandria": "Zibibbo",
+   "greco": "Greco B",
+   "gewuerztraminer": "TRAMINER AROMATICO Rs."
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "muscat-of-alexandria",
+   "verdicchio-bianco",
+   "calabrese",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "barbera-nera",
+   "ansonica",
+   "alicante-42205",
+   "aglianico",
+   "gaglioppo",
+   "guarnaccia",
+   "guardavalle",
+   "greco-nero",
+   "greco",
+   "chardonnay-blanc",
+   "castiglione",
+   "pecorello",
+   "nocera",
+   "nerello-mascalese",
+   "magliocco-dolce",
+   "muscat-a-petits-grains-blancs",
+   "montonico-bianco",
+   "montepulciano",
+   "merlot-noir",
+   "marsigliana-nera",
+   "manzoni-bianco",
+   "malvasia-nera-di-brindisi",
+   "magliocco-canino",
+   "syrah",
+   "semillon",
+   "sauvignon-blanc",
+   "sangiovese",
+   "trebbiano-toscano",
+   "gewuerztraminer",
+   "welschriesling",
+   "prunesta",
+   "pinot-blanc",
+   "verdot-petit"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A0627",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0627_sd0.txt."
+  }
  },
  "styles": {
   "eu_categories": [

@@ -93,7 +93,7 @@
     "why": "not found in VIVC"
    }
   ],
-  "note": "Every variety the product specification permits. Which of them are the main grapes, and any blending rules, are not read from the specification yet.",
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -118,7 +118,15 @@
    "sauvignon-blanc": "Sauvignon",
    "syrah": "Syrah"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-RO-A0282",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-RO-A0282_sd0.txt."
+  }
  },
  "styles": {
   "eu_categories": [
@@ -143,7 +151,7 @@
  },
  "official_texts": {
   "wine": {
-   "text": "Analytical and organoleptic characteristics Analytical characteristics: The wines with the D.O.C. \"SUNDAY\" must have the following composition characteristics: • Acquired alcoholic strength: min. 11% vol. in white wines D.O.C.-C.M.D.; min. 12% volume in red wines DO.C.-C.M.D min. 12% vol. White wines D.O.C. -C.T.; min. 12.5% vol red wines D.O.C.-C.T. • total sugars, g / l, (expressed as fructose and glucose), depending on the type of wine; • Total acidity (tartaric acid): minimum 3,5 g / l; • volatile acidity (acetic acid): i) 18 milliequivalents per litre or 1,08 g / l for white and rosé wines; ii) 20 milliequivalents per litre or 1,2 g / l for red wines; iii) 25 milliequivalents per litre, depending on the use of traditional terms; • non-reducing dry extract: minimum 17 g / l - D.O.C.-C.M.D., minimum 18g / l--D.O.C.-C.T. in white wines and minimum 22 g / l -D.O.C.-C.M.D., minimum 23g / l -D.O.C.-C.T. in red and pink wines; • total sulphur dioxide, maximum accepted: -150 mg / l for dry red wines; -200 mg / l for white and dry pink wines; -200 mg / l for red wines, whose sugar content is greater than or equal to 5 g / l; Too much free sulphur dioxide in red wines prevents malolactic fermentation. The wines with the D.O.C....",
+   "text": "Analytical and organoleptic characteristics Analytical characteristics: The wines with the D.O.C. \"SUNDAY\" must have the following composition characteristics: • Acquired alcoholic strength: min. 11% vol. in white wines D.O.C.-C.M.D.; min. 12% volume in red wines DO.C.-C.M.D min. 12% vol. White wines D.O.C. -C.T.; min. 12.5% vol red wines D.O.C.-C.T. • total sugars, g / l, (expressed as fructose and glucose), depending on the type of wine; • Total acidity (tartaric acid): minimum 3,5 g / l; • volatile acidity (acetic acid): i) 18 milliequivalents per litre or 1,08 g / l for white and rosé wines; ii) 20 milliequivalents per litre or 1,2 g / l for red wines; iii) 25 milliequivalents per litre, depending on the use of traditional terms; • non-reducing dry extract: minimum 17 g / l - D.O.C.-C.M.D., minimum 18g / l--D.O.C.-C.T. in white wines and minimum 22 g / l -D.O.C.-C.M.D., minimum 23g / l -D.O.C.-C.T. in red and rosé wines; • total sulphur dioxide, maximum accepted: -150 mg / l for dry red wines; -200 mg / l for white and dry rosé wines; -200 mg / l for red wines, whose sugar content is greater than or equal to 5 g / l; Too much free sulphur dioxide in red wines prevents malolactic fermentation. The wines with the D.O.C....",
    "original": "Caracteristici analitice si organoleptice Caracteristici analitice: Vinurile cu D.O.C. „SÂMBUREŞTI” trebuie să prezinte următoarele caracteristici de compoziţie: •tărie alcoolică dobândită: min. 11 % vol. la vinurile albe D.O.C.-C.M.D. ; min. 12% în volume la vinurile roşii DO.C.-C.M.D min. 12 % vol. vinuri albe D.O.C. –C.T.; min. 12,5 % vol vinuri rosii D.O.C.-C.T. •zaharuri totale, g/l, (exprimate ca fructoza si glucoza), în funcţie de tipul de vin; •aciditate totală (acid tartric): minim 3,5 g/l; •aciditate volatilă (acid acetic): i) 18 miliechivalenti pe litru sau 1,08 g/l, pentru vinurile albe şi roze; ii) 20 miliechivalenti pe litru sau 1,2 g/l, pentru vinurile roşii; iii) 25 miliechivalenti pe litru, în funcţie de utilizarea menţiunilor tradiţionale; •extract sec nereducător: minim 17 g/l – D.O.C.-C.M.D., minim 18g/l--D.O.C.-C.T. la vinurile albe şi minim 22 g/l –D.O.C.-C.M.D., minim 23g/l –D.O.C.-C.T. la vinurile roşii şi roze ; •dioxid de sulf total, maxim acceptat : -150 mg/l pentru vinuri roşii seci; -200 mg/l pentru vinuri albe şi roze seci; -200 mg/l pentru vinuri roşii, al căror conţinut în zaharuri este mai mare sau egal cu 5 g/l; -250 mg/l pentru vinuri albe şi roze, al căror conţinut în zaharuri este mai mare sau egal cu 5 g/l; Cantităţi prea mari de dioxid de sulf liber, în vinurile roşii, împiedică fermentaţia malolactică. Vinurile cu D.O.C. …",
    "lang": "ro",
    "machine_translated": true,

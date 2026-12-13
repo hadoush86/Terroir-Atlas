@@ -69,7 +69,7 @@
     "why": "no exact match to a VIVC prime name in the atlas grape list"
    }
   ],
-  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
   "sources": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -78,8 +78,72 @@
     "accessed": "2026-12-12",
     "tier": "official",
     "note": "Text saved as pipeline/raw/specs/PGI-BE-A0010_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-BE-A0010",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-BE-A0010_sd0.txt."
    }
-  ]
+  ],
+  "principal": [
+   "cabertin",
+   "cabernet-jura",
+   "bronner-17129",
+   "auxerrois",
+   "gewuerztraminer",
+   "gamay-noir",
+   "dornfelder",
+   "helios",
+   "chardonnay-blanc",
+   "mueller-thurgau-weiss",
+   "leon-millot",
+   "solaris",
+   "sirius",
+   "siegerrebe",
+   "saint-laurent",
+   "rondo",
+   "regent",
+   "pinotin",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "phoenix"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-BE-A0010",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-BE-A0010_sd0.txt."
+  },
+  "spec_names": {
+   "cabertin": "cabertin",
+   "cabernet-jura": "cabernet Jura",
+   "bronner-17129": "Bronner",
+   "auxerrois": "Auxerrois B",
+   "gewuerztraminer": "Gewürztraminer B",
+   "gamay-noir": "Gamay N",
+   "dornfelder": "Dornfelder N",
+   "helios": "helios",
+   "chardonnay-blanc": "Chardonnay B",
+   "mueller-thurgau-weiss": "Muller-Thurgau B",
+   "leon-millot": "léon-millot",
+   "solaris": "solaris",
+   "sirius": "sirius",
+   "siegerrebe": "sieger",
+   "saint-laurent": "saint laurent",
+   "rondo": "rondo",
+   "regent": "Regent N",
+   "pinotin": "pinotin",
+   "pinot-noir": "Pinot Noir N",
+   "pinot-gris": "Pinot Gris G",
+   "pinot-blanc": "Pinot Blanc B",
+   "phoenix": "phoenix"
+  }
  },
  "location": {
   "boundary_file": "boundaries/be/be-vin-de-pays-des-jardins-de-wallonie.geojson",

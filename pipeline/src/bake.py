@@ -236,7 +236,8 @@ def bake_imagery(grid, lat, img_px, per_tile_n=10, max_cloud=20):
     if n == 0:
         raise RuntimeError("no Sentinel-2 scenes usable")
     comp = np.zeros((3, h, w), dtype=np.float32)
-    strip = 256
+    # strip height from a memory budget (~1 GB per float block): very large tiles stack hundreds of scenes
+    strip = int(max(4, min(256, 1.0e9 / max(1, n * 3 * w * 4))))
     for y0 in range(0, h, strip):
         blk = mm[:n, :, y0:y0 + strip, :].astype(np.float32)
         blk[blk == 0] = np.nan

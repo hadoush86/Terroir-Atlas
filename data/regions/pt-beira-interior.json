@@ -139,7 +139,7 @@
     "why": "ambiguous: [12460, 15678, 15685]"
    }
   ],
-  "note": "Every variety the product specification permits. Which of them are the main grapes, and any blending rules, are not read from the specification yet.",
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -188,7 +188,15 @@
    "touriga-nacional": "Touriga Nacional",
    "trincadeira": "Trincadeira"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-PT-A1546",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-PT-A1546_sd0.txt."
+  }
  },
  "styles": {
   "eu_categories": [
@@ -212,7 +220,7 @@
  },
  "official_texts": {
   "wine": {
-   "text": "Wines and sparkling wines DO Beira Interior Analytical characteristics: DO Beira Interior wines other than claret must have an actual alcoholic strength of at least: Red wine — 12% vol.; (c) white and pink wine — 11% vol.; The wine DO Beira Interior red with the designation clarete must have an actual alcoholic strength of not more than 11.5% vol. Organoleptic characteristics: The wines entitled to DO Beira Interior have organoleptic characteristics that manifest themselves in white wines as wines of great aromatic exuberance and much freshness, while the red wines are more complex with aromas to spices and red fruits having great freshness that is given essentially due to the altitude at which these wines are produced. The sparkling wines reflect much freshness and have great aromatic exubrerance .",
+   "text": "Wines and sparkling wines DO Beira Interior Analytical characteristics: DO Beira Interior wines other than claret must have an actual alcoholic strength of at least: Red wine — 12% vol.; (c) white and rosé wines — 11% vol.; The wine DO Beira Interior red with the designation clarete must have an actual alcoholic strength of not more than 11.5% vol. Organoleptic characteristics: The wines entitled to DO Beira Interior have organoleptic characteristics that manifest themselves in white wines as wines of great aromatic exuberance and much freshness, while the red wines are more complex with aromas to spices and red fruits having great freshness that is given essentially due to the altitude at which these wines are produced. The sparkling wines reflect much freshness and have great aromatic exubrerance .",
    "original": "Vinhos e vinhos espumantes DO Beira Interior Características analíticas: Os vinhos DO Beira Interior, com excepção do clarete, devem apresentar um título alcoométrico volúmico adquirido mínimo de: a) Vinho tinto — 12% vol.; b) Vinho tinto com o designativo palhete ou palheto — 11,5% vol.; c) Vinho branco e rosado — 11% vol.; d) Vinho tinto com direito à menção «Selecção» — 13% vol.; e) Vinho branco com direito à menção «Selecção» — 12% vol.; f) Vinho espumante — 11% vol. O vinho DO Beira Interior tinto com o designativo clarete deve apresentar um título alcoométrico volúmico adquirido máximo de 11,5% vol. Características organolépticas: Os vinhos com direito à DO Beira Interior apresentam caracteristicas organolepticas que se manifestam, nos vinhos brancos como vinhos de grande exuberância aromática e muita frescura, enquanto que, os vinhos tintos são mais complexos com aromas a especiarias e frutos vermelhos tendo grande frescura que lhe é dada essencialmente devido à altitude a que estes vinhos são produzidos. Os vinhos espumantes reflectem muita frescura e apresentam grande exubrerancia arómatica .",
    "lang": "pt",
    "machine_translated": true,

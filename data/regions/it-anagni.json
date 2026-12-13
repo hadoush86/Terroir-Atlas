@@ -53,7 +53,7 @@
    "bellone"
   ],
   "unresolved": [],
-  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
   "sources": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -62,8 +62,48 @@
     "accessed": "2026-12-12",
     "tier": "official",
     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0765_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0765",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0765_sd0.txt."
    }
-  ]
+  ],
+  "principal": [
+   "passerina",
+   "merlot-noir",
+   "manzoni-bianco",
+   "malvasia-del-lazio",
+   "grechetto-bianco",
+   "chardonnay-blanc",
+   "cesanese-d-affile",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "bellone"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-IT-A0765",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0765_sd0.txt."
+  },
+  "spec_names": {
+   "passerina": "Passerina",
+   "merlot-noir": "MERLOT N.",
+   "manzoni-bianco": "MANZONI BIANCO B.",
+   "malvasia-del-lazio": "MALVASIA DEL LAZIO B.",
+   "grechetto-bianco": "GRECHETTO B.",
+   "chardonnay-blanc": "Chardonnay",
+   "cesanese-d-affile": "CESANESE D'AFFILE N",
+   "cabernet-sauvignon": "CABERNET SAUVIGNON N.",
+   "cabernet-franc": "CABERNET FRANC N.",
+   "bellone": "BELLONE B."
+  }
  },
  "location": {
   "boundary_file": "boundaries/it/it-anagni.geojson",

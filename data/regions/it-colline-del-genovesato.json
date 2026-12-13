@@ -81,7 +81,7 @@
     "why": "no exact match to a VIVC prime name in the atlas grape list"
    }
   ],
-  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 2 names in that list could not be matched to a variety in the atlas: Greco Bianco, Scimicià.",
   "sources": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -90,8 +90,84 @@
     "accessed": "2026-12-12",
     "tier": "official",
     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0361_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0361",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0361_sd0.txt."
    }
-  ]
+  ],
+  "principal": [
+   "vermentino",
+   "canaiolo-nero",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "bosco",
+   "genovese",
+   "barsaglina",
+   "barbera-bianca",
+   "alicante-42205",
+   "albarossa",
+   "albarola",
+   "albana-bianca",
+   "dolcetto",
+   "greco",
+   "ciliegiolo",
+   "muscat-a-petits-grains-blancs",
+   "merlot-noir",
+   "malvasia-bianca-lunga",
+   "lumassina",
+   "syrah",
+   "sauvignon-blanc",
+   "sangiovese",
+   "rossese-bianco",
+   "trebbiano-toscano",
+   "rollo",
+   "pollera-nera"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-IT-A0361",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0361_sd0.txt."
+  },
+  "principal_unresolved": [
+   "Greco Bianco",
+   "Scimicià B"
+  ],
+  "spec_names": {
+   "vermentino": "Vermentino B.",
+   "canaiolo-nero": "Canaiolo nero n.",
+   "cabernet-sauvignon": "Cabernet-Sauvignon N",
+   "cabernet-franc": "CABERNET FRANC N.",
+   "bosco": "Bosco B",
+   "genovese": "Bianchetta Genovese B",
+   "barsaglina": "Barsaglina N",
+   "barbera-bianca": "Barbera Bianca B",
+   "alicante-42205": "ALICANTE N.",
+   "albarossa": "Albarossa N",
+   "albarola": "Albarola B",
+   "albana-bianca": "ALBANA B.",
+   "dolcetto": "DOLCETTO N.",
+   "greco": "Greco B",
+   "ciliegiolo": "CILIEGIOLO N.",
+   "muscat-a-petits-grains-blancs": "MOSCATO BIANCO B.",
+   "merlot-noir": "MERLOT N.",
+   "malvasia-bianca-lunga": "MALVASIA BIANCA LUNGA B.",
+   "lumassina": "Lumassina B",
+   "syrah": "SYRAH N.",
+   "sauvignon-blanc": "SAUVIGNON B.",
+   "sangiovese": "SANGIOVESE N.",
+   "rossese-bianco": "Rossese Bianco B",
+   "trebbiano-toscano": "Trebbiano Toscano B",
+   "rollo": "Rollo B",
+   "pollera-nera": "Pollera Nera N"
+  }
  },
  "location": {
   "boundary_file": "boundaries/it/it-colline-del-genovesato.geojson",

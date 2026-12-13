@@ -47,7 +47,7 @@
    "riesling-weiss"
   ],
   "unresolved": [],
-  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
   "sources": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -56,8 +56,38 @@
     "accessed": "2026-12-12",
     "tier": "official",
     "note": "Text saved as pipeline/raw/specs/PGI-IT-A1317_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A1317",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A1317_sd0.txt."
    }
-  ]
+  ],
+  "principal": [
+   "manzoni-bianco",
+   "mueller-thurgau-weiss",
+   "merlot-noir",
+   "marzemino",
+   "riesling-weiss"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-IT-A1317",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A1317_sd0.txt."
+  },
+  "spec_names": {
+   "manzoni-bianco": "INCROCIO MANZONI 6.0.13 B.",
+   "mueller-thurgau-weiss": "MULLER THURGAU B.",
+   "merlot-noir": "MERLOT N.",
+   "marzemino": "MARZEMINO N.",
+   "riesling-weiss": "RIESLING B."
+  }
  },
  "location": {
   "boundary_file": "boundaries/it/it-valcamonica.geojson",

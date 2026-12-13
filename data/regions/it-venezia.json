@@ -168,7 +168,7 @@
     "why": "not found in VIVC"
    }
   ],
-  "note": "Every variety the product specification permits. Which of them are the main grapes, and any blending rules, are not read from the specification yet.",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -177,6 +177,14 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A0517",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0517_sd0.txt."
    }
   ],
   "spec_names": {
@@ -258,7 +266,27 @@
    "soreli": "Soreli",
    "souvignier-gris": "Souvignier Gris"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "verduzzo-trevigiano",
+   "verduzzo-friulano",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "glera",
+   "chardonnay-blanc",
+   "merlot-noir",
+   "raboso-veronese",
+   "raboso-piave",
+   "pinot-gris"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A0517",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0517_sd0.txt."
+  }
  },
  "styles": {
   "eu_categories": [
@@ -304,7 +332,7 @@
    ]
   },
   "link": {
-   "text": "Venice The territory on which the DOC “Venice” develops is able to determine peculiar characteristics in the different wines depending on the land of origin. The difference of soils allows to dedicate the most loose and rich soils to the white varieties to obtain greater fragrance and freshness; the wines thus obtained express fresh floral and fruity notes, also excellent for sparkling wine. The clay soils are intended for red berry vines to have red and pink wines with greater body and structure. The high mineral endowment of the clay soils allows to obtain wines with full taste thanks to good tanninity and an excellent acidic balance.",
+   "text": "Venice The territory on which the DOC “Venice” develops is able to determine peculiar characteristics in the different wines depending on the land of origin. The difference of soils allows to dedicate the most loose and rich soils to the white varieties to obtain greater fragrance and freshness; the wines thus obtained express fresh floral and fruity notes, also excellent for sparkling wine. The clay soils are intended for red berry vines to have red and rosé wines with greater body and structure. The high mineral endowment of the clay soils allows to obtain wines with full taste thanks to good tanninity and an excellent acidic balance.",
    "original": "Venezia Il territorio su cui si sviluppa la DOC “Venezia” è in grado di determinare caratteristiche peculiari nei diversi vini a seconda dei terreni di origine. La differenza di suoli permette infatti di dedicare i terreni più sciolti e ricchi di scheletro alle varietà bianche per ottenere maggiore fragranza e freschezza; i vini così ottenuti esprimono note fresche floreali e fruttate, eccellenti anche per la spumantizzazione. I terreni argillosi vengono destinati ai vitigni a bacca rossa per avere vini rossi e rosati a maggior corpo e struttura. L’elevata dotazione minerale dei terreni argillosi permette di ottenere vini dal gusto pieno grazie alla buona tannicità e un ottimo equilibrio acidico.",
    "lang": "it",
    "machine_translated": true,

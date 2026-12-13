@@ -155,7 +155,7 @@
     "why": "ambiguous: [1543, 2826, 3251, 3626, 3736, 12830, 19014]"
    }
   ],
-  "note": "Every variety the product specification permits. Which of them are the main grapes, and any blending rules, are not read from the specification yet.",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 2 names in that list could not be matched to a variety in the atlas: BONARDA, Sauvignon.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -164,6 +164,14 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A1189",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1189_sd0.txt."
    }
   ],
   "spec_names": {
@@ -234,9 +242,83 @@
    "malvasia-moscata": "Malvasia Moscata",
    "montanera": "Montanera",
    "mueller-thurgau-weiss": "Mueller Thurgau",
-   "ruche": "Ruche'"
+   "ruche": "Ruche'",
+   "pinot-gris": "Pinot Grigio G",
+   "aleatico": "Aleatico"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "viognier",
+   "vespolina",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "bussanello",
+   "persan",
+   "barbera-nera",
+   "baratuciat",
+   "avarengo",
+   "avana",
+   "arneis",
+   "ancellotta",
+   "gamba-rossa",
+   "gamay-noir",
+   "freisa",
+   "favorita",
+   "durasa",
+   "doux-d-henri",
+   "dolcetto",
+   "croatina",
+   "cortese",
+   "cornarea",
+   "ciliegiolo",
+   "chatus",
+   "chardonnay-blanc",
+   "pelaverga-piccolo",
+   "pelaverga",
+   "neretto-di-bairo",
+   "neretta-cuneese",
+   "ner-d-ala",
+   "nebbiolo",
+   "nascetta",
+   "mueller-thurgau-weiss",
+   "merlot-noir",
+   "manzoni-bianco",
+   "lambrusca-di-alessandria",
+   "syrah",
+   "silvaner-gruen",
+   "cellerina",
+   "rossese-bianco",
+   "uvalino",
+   "uva-rara",
+   "timorasso",
+   "teroldego",
+   "riesling-weiss",
+   "quagliano",
+   "plassa",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "verdot-petit",
+   "sangiovese",
+   "ruche",
+   "grignolino",
+   "erbaluce-bianca",
+   "barbera-bianca",
+   "aleatico",
+   "albarossa"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A1189",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1189_sd0.txt."
+  },
+  "principal_unresolved": [
+   "BONARDA N.",
+   "Sauvignon"
+  ]
  },
  "styles": {
   "eu_categories": [

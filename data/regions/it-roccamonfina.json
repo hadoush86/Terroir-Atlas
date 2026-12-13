@@ -58,7 +58,7 @@
     "why": "no exact match to a VIVC prime name in the atlas grape list"
    }
   ],
-  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
   "sources": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -67,8 +67,44 @@
     "accessed": "2026-12-12",
     "tier": "official",
     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0263_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0263",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0263_sd0.txt."
    }
-  ]
+  ],
+  "principal": [
+   "aglianico",
+   "fiano",
+   "falanghina-flegrea",
+   "greco",
+   "coda-di-volpe-bianca",
+   "sciascinoso",
+   "primitivo",
+   "piedirosso"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-IT-A0263",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0263_sd0.txt."
+  },
+  "spec_names": {
+   "aglianico": "Aglianico N",
+   "fiano": "Fiano B",
+   "falanghina-flegrea": "FALANGHINA B.",
+   "greco": "Greco B",
+   "coda-di-volpe-bianca": "CODA DI VOLPE",
+   "sciascinoso": "Sciascinoso N",
+   "primitivo": "PRIMITIVO N.",
+   "piedirosso": "PIEDIROSSO N."
+  }
  },
  "location": {
   "boundary_file": "boundaries/it/it-roccamonfina.geojson",

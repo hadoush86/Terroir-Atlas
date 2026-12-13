@@ -92,7 +92,7 @@
    "zweigeltrebe-blau"
   ],
   "unresolved": [],
-  "note": "Every variety the product specification permits. Which of them are the main grapes, and any blending rules, are not read from the specification yet.",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 2 names in that list could not be matched to a variety in the atlas: Cabernet sauv., Cserszegi fűszeres.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -101,8 +101,62 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-HU-A1507",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-HU-A1507_sd0.txt."
    }
-  ]
+  ],
+  "principal": [
+   "zweigeltrebe-blau",
+   "veltliner-gruen",
+   "cabernet-franc",
+   "furmint",
+   "ezerjo",
+   "blaufraenkisch",
+   "kadarka-kek",
+   "harslevelue",
+   "chasselas-blanc",
+   "chardonnay-blanc",
+   "welschriesling",
+   "merlot-noir",
+   "mueller-thurgau-weiss",
+   "riesling-weiss",
+   "pinot-noir"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-HU-A1507",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-HU-A1507_sd0.txt."
+  },
+  "principal_unresolved": [
+   "Cabernet sauv.",
+   "Cserszegi fűszeres"
+  ],
+  "spec_names": {
+   "zweigeltrebe-blau": "Zweigelt",
+   "veltliner-gruen": "Zöld veltelini",
+   "cabernet-franc": "Cabernet franc",
+   "furmint": "Furmint",
+   "ezerjo": "Ezerjó",
+   "blaufraenkisch": "Kékfrankos",
+   "kadarka-kek": "Kadarka",
+   "harslevelue": "Hárslevelű",
+   "chasselas-blanc": "Chasselas",
+   "chardonnay-blanc": "Chardonnay",
+   "welschriesling": "Olasz rizling",
+   "merlot-noir": "Merlot",
+   "mueller-thurgau-weiss": "Rizlingszilváni",
+   "riesling-weiss": "Rajnai rizling",
+   "pinot-noir": "Pinot noir"
+  }
  },
  "styles": {
   "eu_categories": [

@@ -168,7 +168,7 @@
     "why": "ambiguous: [8864, 12628, 15684]"
    }
   ],
-  "note": "Every variety the product specification permits. Which of them are the main grapes, and any blending rules, are not read from the specification yet.",
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -242,7 +242,15 @@
    "viosinho": "Viosinho",
    "primitivo": "Zinfandel"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-PT-A1542",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-PT-A1542_sd0.txt."
+  }
  },
  "styles": {
   "eu_categories": [
@@ -267,7 +275,7 @@
  },
  "official_texts": {
   "wine": {
-   "text": "Alentejo wines, sparkling wines and liqueur wines Analytical characteristics: Alentejo wines must have a minimum acquired alcoholic strength of: Red and pink wine – minimum 12% vol.; White wine - minimum of 11,5 % vol.; Sparkling wine - minimum of 11% vol.; Liqueur wine – minimum of 17.5% vol. Organoleptic characteristics: From an organoleptic point of view, wines must meet the appropriate requirements for colour, clarity, aroma and taste as defined in the ‘Minimum Organoleptic Requirements of the wine products of the Alentejo Region for obtaining and controlling the Alentejo Designation of Origin and Alentejo Geographical Indication. As for clarity, the wine should be clear or slightly opaline. Only slightly opaline wine is allowed when it is in storage or in other packaging, except bottled or packed wine. Liqueur wine should be clear. With regard to the colour, red wine must be coloured between ruby and red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red The rosé wine should be colored between the pink and the salmon. The white wine should be coloured between uncoloured and slightly golden citrus. ...",
+   "text": "Alentejo wines, sparkling wines and liqueur wines Analytical characteristics: Alentejo wines must have a minimum acquired alcoholic strength of: Red and rosé wines – minimum 12% vol.; White wine - minimum of 11,5 % vol.; Sparkling wine - minimum of 11% vol.; Liqueur wine – minimum of 17.5% vol. Organoleptic characteristics: From an organoleptic point of view, wines must meet the appropriate requirements for colour, clarity, aroma and taste as defined in the ‘Minimum Organoleptic Requirements of the wine products of the Alentejo Region for obtaining and controlling the Alentejo Designation of Origin and Alentejo Geographical Indication. As for clarity, the wine should be clear or slightly opaline. Only slightly opaline wine is allowed when it is in storage or in other packaging, except bottled or packed wine. Liqueur wine should be clear. With regard to the colour, red wine must be coloured between ruby and red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red The rosé wine should be colored between the pink and the salmon. The white wine should be coloured between uncoloured and slightly golden citrus. ...",
    "original": "Vinhos, vinhos espumantes e vinhos licorosos DO Alentejo Características analíticas: Os vinhos DO Alentejo devem ter um Título Alcoométrico Adquirido Mínimo de: Vinho tinto e rosado – mínimo de 12% vol.; Vinho branco -mínimo de 11,5 % vol.; Vinho espumante -mínimo de 11% vol.; Vinho licoroso – mínimo de 17,5% vol. Características organolépticas: Do ponto de vista organoléptico, os vinhos devem satisfazer os requisitos apropriados quanto à cor, à limpidez, ao aroma e ao sabor, definidos nos «Requisitos Organolépticos Mínimos dos produtos vínicos da Região do Alentejo para a obtenção e controlo da Denominação de Origem Alentejo e indicação Geográfica Alentejano. Quanto à limpidez, o vinho deve apresentar-se límpido ou ligeiramente opalino. Apenas é admitido que o vinho se apresente ligeiramente opalino quando este se encontrar em depósito ou em outro tipo de acondicionamento, exceptuando-se o vinho engarrafado ou embalado.O vinho licoroso deve apresentar-se límpido. Relativamente à cor, o vinho tinto deve apresentar cor entre o rubi e vermelho retinto evoluindo para cor própria de acordo com o ano de colheita, granada e acastanhado. O vinho rosé deve apresentar cor entre o rosado e o salmão. O vinho branco deve apresentar cor entre citrino descorado e ligeiramente dourado. …",
    "lang": "pt",
    "machine_translated": true,

@@ -109,5 +109,62 @@
     }
    ]
   }
+ },
+ "grapes": {
+  "permitted": [],
+  "unresolved": [],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-BG-A1538",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-BG-A1538_sd0.txt."
+   }
+  ],
+  "principal": [
+   "aligote",
+   "trebbiano-toscano",
+   "mavrud",
+   "siroka-melniska",
+   "kadarka-kek",
+   "chardonnay-blanc",
+   "muscat-ottonel",
+   "dimyat",
+   "misket-cherven",
+   "rkatsiteli",
+   "merlot-noir",
+   "cabernet-sauvignon",
+   "pamid"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-BG-A1538",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-BG-A1538_sd0.txt."
+  },
+  "principal_unresolved": [
+   "15 Траминер",
+   "13 Ризлинг"
+  ],
+  "spec_names": {
+   "aligote": "14 Алиготе",
+   "trebbiano-toscano": "12 Юни блан",
+   "mavrud": "11 Мавруд",
+   "siroka-melniska": "10 Широка мелнишка лоза",
+   "kadarka-kek": "09 Гъмза",
+   "chardonnay-blanc": "08 Шардоне",
+   "muscat-ottonel": "07 Мускат отонел",
+   "dimyat": "06 Димят",
+   "misket-cherven": "05 Мискет червен",
+   "rkatsiteli": "04 Ркацители",
+   "merlot-noir": "03 Мерло",
+   "cabernet-sauvignon": "02 Каберне совиньон",
+   "pamid": "01 Памид"
+  },
+  "note": "Main grapes as the single document lists them; the full permitted list is not in the sources loaded so far. 2 names in that list could not be matched to a variety in the atlas: 15 Траминер, 13 Ризлинг."
  }
 }

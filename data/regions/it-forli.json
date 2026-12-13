@@ -72,7 +72,7 @@
    "pinot-blanc"
   ],
   "unresolved": [],
-  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 1 name in that list could not be matched to a variety in the atlas: RIESLING ITALICO.",
   "sources": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -81,8 +81,87 @@
     "accessed": "2026-12-12",
     "tier": "official",
     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0512_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0512",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0512_sd0.txt."
    }
-  ]
+  ],
+  "principal": [
+   "canina-nera",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "bombino-bianco",
+   "barbera-nera",
+   "ancellotta",
+   "garganega",
+   "fortana-nera",
+   "ciliegiolo",
+   "chardonnay-blanc",
+   "centesimino",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "montu",
+   "merlot-noir",
+   "marzemino",
+   "manzoni-bianco",
+   "malvasia-bianca-di-candia",
+   "syrah",
+   "sauvignon-blanc",
+   "sangiovese",
+   "uva-longanesi",
+   "trebbiano-toscano",
+   "trebbiano-romagnolo",
+   "terrano",
+   "riesling-weiss",
+   "pinot-noir",
+   "pinot-blanc"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-IT-A0512",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0512_sd0.txt."
+  },
+  "principal_unresolved": [
+   "RIESLING ITALICO B."
+  ],
+  "spec_names": {
+   "canina-nera": "CANINA NERA N.",
+   "cabernet-sauvignon": "CABERNET SAUVIGNON N.",
+   "cabernet-franc": "CABERNET FRANC N.",
+   "bombino-bianco": "BOMBINO BIANCO B.",
+   "barbera-nera": "BARBERA N.",
+   "ancellotta": "ANCELLOTTA N.",
+   "garganega": "Garganega B",
+   "fortana-nera": "FORTANA N.",
+   "ciliegiolo": "CILIEGIOLO N.",
+   "chardonnay-blanc": "Chardonnay",
+   "centesimino": "CENTESIMINO N.",
+   "mueller-thurgau-weiss": "MULLER THURGAU B.",
+   "muscat-a-petits-grains-blancs": "MOSCATO BIANCO B.",
+   "montu": "MONTU' B.",
+   "merlot-noir": "MERLOT N.",
+   "marzemino": "MARZEMINO N.",
+   "manzoni-bianco": "MANZONI BIANCO B.",
+   "malvasia-bianca-di-candia": "MALVASIA BIANCA DI CANDIA",
+   "syrah": "SYRAH N.",
+   "sauvignon-blanc": "SAUVIGNON B.",
+   "sangiovese": "SANGIOVESE N.",
+   "uva-longanesi": "Uva Longanesi N",
+   "trebbiano-toscano": "TREBBIANO TOSCANO",
+   "trebbiano-romagnolo": "TREBBIANO ROMAGNOLO B.",
+   "terrano": "TERRANO N.",
+   "riesling-weiss": "RIESLING B.",
+   "pinot-noir": "PINOT NERO N.",
+   "pinot-blanc": "PINOT BIANCO B."
+  }
  },
  "location": {
   "boundary_file": "boundaries/it/it-forli.geojson",

@@ -158,7 +158,7 @@
     "why": "ambiguous: [10823, 10825]"
    }
   ],
-  "note": "Every variety the product specification permits. Which of them are the main grapes, and any blending rules, are not read from the specification yet.",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 1 name in that list could not be matched to a variety in the atlas: RIESLING ITALICO.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -167,6 +167,14 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A0754",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0754_sd0.txt."
    }
   ],
   "spec_names": {
@@ -228,9 +236,47 @@
    "iasma-eco-4": "Iasma Eco 4",
    "johanniter": "Johanniter",
    "solaris": "Solaris",
-   "souvignier-gris": "Souvignier Gris"
+   "souvignier-gris": "Souvignier Gris",
+   "muscat-a-petits-grains-roses": "MOSCATO ROSA Rs."
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "lambrusco-a-foglia-frastagliata",
+   "chardonnay-blanc",
+   "carmenere",
+   "nosiola",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-roses",
+   "moscato-giallo",
+   "merlot-noir",
+   "marzemino",
+   "manzoni-bianco",
+   "lagrein",
+   "schiava-grossa",
+   "schiava-grigia",
+   "schiava-gentile",
+   "sauvignon-blanc",
+   "gewuerztraminer",
+   "teroldego",
+   "riesling-weiss",
+   "rebo",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A0754",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0754_sd0.txt."
+  },
+  "principal_unresolved": [
+   "RIESLING ITALICO B."
+  ]
  },
  "styles": {
   "eu_categories": [

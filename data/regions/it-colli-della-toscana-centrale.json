@@ -67,7 +67,7 @@
     "why": "no exact match to a VIVC prime name in the atlas grape list"
    }
   ],
-  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 2 names in that list could not be matched to a variety in the atlas: Vernaccia di S Gimignano, Rieslin renano.",
   "sources": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -76,8 +76,62 @@
     "accessed": "2026-12-12",
     "tier": "official",
     "note": "Text saved as pipeline/raw/specs/PGI-IT-A1436_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A1436",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A1436_sd0.txt."
    }
-  ]
+  ],
+  "principal": [
+   "vermentino",
+   "canaiolo-nero",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "gamay-noir",
+   "ciliegiolo",
+   "chardonnay-blanc",
+   "merlot-noir",
+   "malvasia-bianca-lunga",
+   "syrah",
+   "sauvignon-blanc",
+   "trebbiano-toscano",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-IT-A1436",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A1436_sd0.txt."
+  },
+  "principal_unresolved": [
+   "Vernaccia di S Gimignano b.",
+   "Rieslin renano B."
+  ],
+  "spec_names": {
+   "vermentino": "Vermentino B",
+   "canaiolo-nero": "Canaiolo Nero N",
+   "cabernet-sauvignon": "CABERNET SAUVIGNON N.",
+   "cabernet-franc": "CABERNET FRANC N.",
+   "gamay-noir": "GAMAY N.",
+   "ciliegiolo": "Ciliegiolo N",
+   "chardonnay-blanc": "Chardonnay B",
+   "merlot-noir": "MERLOT N.",
+   "malvasia-bianca-lunga": "MALVASIA BIANCA LUNGA B.",
+   "syrah": "SYRAH N.",
+   "sauvignon-blanc": "Sauvignon B",
+   "trebbiano-toscano": "Trebbiano Toscano B",
+   "pinot-noir": "PINOT NERO N.",
+   "pinot-gris": "PINOT GRIGIO G.",
+   "pinot-blanc": "PINOT BIANCO B."
+  }
  },
  "location": {
   "boundary_file": "boundaries/it/it-colli-della-toscana-centrale.geojson",

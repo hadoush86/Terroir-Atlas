@@ -130,7 +130,7 @@
     "why": "no exact match to a VIVC prime name in the atlas grape list"
    }
   ],
-  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 3 names in that list could not be matched to a variety in the atlas: 08 Weißer Burgunder, 06 Ruländer, 03 Blauer Spätburgunder.",
   "sources": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -139,8 +139,49 @@
     "accessed": "2026-12-12",
     "tier": "official",
     "note": "Text saved as pipeline/raw/specs/PGI-DE-A1289_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-DE-A1289",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-DE-A1289_sd0.txt."
    }
-  ]
+  ],
+  "principal": [
+   "regent",
+   "blaufraenkisch",
+   "pinot-meunier",
+   "kerner",
+   "portugieser-blau",
+   "dornfelder",
+   "mueller-thurgau-weiss",
+   "riesling-weiss"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-DE-A1289",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-DE-A1289_sd0.txt."
+  },
+  "principal_unresolved": [
+   "08 Weißer Burgunder",
+   "06 Ruländer",
+   "03 Blauer Spätburgunder"
+  ],
+  "spec_names": {
+   "regent": "13 Regent",
+   "blaufraenkisch": "12 Blauer Limberger",
+   "pinot-meunier": "11 Schwarzriesling",
+   "kerner": "09 Kerner",
+   "portugieser-blau": "07 Blauer Portugieser",
+   "dornfelder": "04 Dornfelder",
+   "mueller-thurgau-weiss": "02 Müller Thurgau",
+   "riesling-weiss": "01 Weißer Riesling"
+  }
  },
  "location": {
   "boundary_file": "boundaries/de/de-landwein-der-saar.geojson",

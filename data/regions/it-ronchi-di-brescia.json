@@ -60,7 +60,7 @@
     "why": "no exact match to a VIVC prime name in the atlas grape list"
    }
   ],
-  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
   "sources": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -69,8 +69,54 @@
     "accessed": "2026-12-12",
     "tier": "official",
     "note": "Text saved as pipeline/raw/specs/PGI-IT-A1265_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A1265",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A1265_sd0.txt."
    }
-  ]
+  ],
+  "principal": [
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "barbera-nera",
+   "invernenga",
+   "terzi-1",
+   "chardonnay-blanc",
+   "merlot-noir",
+   "marzemino",
+   "schiava-grossa",
+   "sangiovese",
+   "trebbiano-toscano",
+   "verdicchio-bianco",
+   "pinot-blanc"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-IT-A1265",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A1265_sd0.txt."
+  },
+  "spec_names": {
+   "cabernet-sauvignon": "CABERNET SAUVIGNON N.",
+   "cabernet-franc": "CABERNET FRANC N.",
+   "barbera-nera": "BARBERA N.",
+   "invernenga": "INVERNENGA B.",
+   "terzi-1": "INCROCIO TERZI N.1 N.",
+   "chardonnay-blanc": "Chardonnay",
+   "merlot-noir": "MERLOT N.",
+   "marzemino": "MARZEMINO N.",
+   "schiava-grossa": "SCHIAVA",
+   "sangiovese": "SANGIOVESE N.",
+   "trebbiano-toscano": "TREBBIANO TOSCANO",
+   "verdicchio-bianco": "TREBBIANO DI SOAVE B.",
+   "pinot-blanc": "PINOT BIANCO B."
+  }
  },
  "location": {
   "boundary_file": "boundaries/it/it-ronchi-di-brescia.geojson",

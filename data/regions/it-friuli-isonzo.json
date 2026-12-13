@@ -109,7 +109,7 @@
     "why": "ambiguous: [8057, 8186]"
    }
   ],
-  "note": "Every variety the product specification permits. Which of them are the main grapes, and any blending rules, are not read from the specification yet.",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 1 name in that list could not be matched to a variety in the atlas: Riesling Italico.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -118,6 +118,14 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A0959",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0959_sd0.txt."
    }
   ],
   "spec_names": {
@@ -139,9 +147,42 @@
    "schioppettino": "Schioppettino",
    "friulano": "Tocai Friulano",
    "gewuerztraminer": "Traminer Aromatico",
-   "verduzzo-friulano": "Verduzzo Friulano"
+   "verduzzo-friulano": "Verduzzo Friulano",
+   "muscat-a-petits-grains-roses": "Moscato Rosa Rs"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "verduzzo-friulano",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "blaufraenkisch",
+   "chardonnay-blanc",
+   "muscat-a-petits-grains-roses",
+   "moscato-giallo",
+   "merlot-noir",
+   "malvasia-istriana",
+   "schioppettino",
+   "sauvignon-blanc",
+   "gewuerztraminer",
+   "friulano",
+   "riesling-weiss",
+   "refosco-dal-peduncolo-rosso",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "pignolo"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A0959",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0959_sd0.txt."
+  },
+  "principal_unresolved": [
+   "Riesling Italico B"
+  ]
  },
  "styles": {
   "eu_categories": [

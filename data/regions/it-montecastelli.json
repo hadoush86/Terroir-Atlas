@@ -52,7 +52,7 @@
    "trebbiano-toscano"
   ],
   "unresolved": [],
-  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
   "sources": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -61,8 +61,46 @@
     "accessed": "2026-12-12",
     "tier": "official",
     "note": "Text saved as pipeline/raw/specs/PGI-IT-A1438_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A1438",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A1438_sd0.txt."
    }
-  ]
+  ],
+  "principal": [
+   "vermentino",
+   "canaiolo-nero",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "ciliegiolo",
+   "merlot-noir",
+   "malvasia-bianca-lunga",
+   "sangiovese",
+   "trebbiano-toscano"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-IT-A1438",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A1438_sd0.txt."
+  },
+  "spec_names": {
+   "vermentino": "Vermentino B",
+   "canaiolo-nero": "Canaiolo Nero N",
+   "cabernet-sauvignon": "CABERNET SAUVIGNON N.",
+   "cabernet-franc": "CABERNET FRANC N.",
+   "ciliegiolo": "Ciliegiolo N",
+   "merlot-noir": "Merlot N",
+   "malvasia-bianca-lunga": "Malvasia Bianca Lunga B",
+   "sangiovese": "Sangiovese N",
+   "trebbiano-toscano": "Trebbiano Toscano B"
+  }
  },
  "location": {
   "boundary_file": "boundaries/it/it-montecastelli.geojson",

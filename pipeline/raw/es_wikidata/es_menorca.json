@@ -1,0 +1,18 @@
+{
+  "head" : {
+    "vars" : [ "item", "coord" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q52636"
+      },
+      "coord" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(4.083333333 39.966666666)"
+      }
+    } ]
+  }
+}

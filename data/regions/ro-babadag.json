@@ -104,7 +104,7 @@
     "why": "not found in VIVC"
    }
   ],
-  "note": "Every variety the product specification permits. Which of them are the main grapes, and any blending rules, are not read from the specification yet.",
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -129,7 +129,15 @@
    "welschriesling": "Riesling Italian",
    "sauvignon-blanc": "Sauvignon"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-RO-A1424",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-RO-A1424_sd0.txt."
+  }
  },
  "styles": {
   "eu_categories": [
@@ -154,7 +162,7 @@
  },
  "official_texts": {
   "wine": {
-   "text": "Analytical and organoleptic characteristics Analytical characteristics: -acquired alcoholic strength: minimum 11% vol.; -total acidity (tartaric acid): minimum 4,5 g / l; -volatile acidity (acetic acid): 0,6 g / l for white and pink wines and 0.8 g / l for red wines, -non-reducing dry extract: minimum 18 g / l for white wines and 22 g / l for red wines -total g / l, expressed as glucose and fructose, depending on the type of wine; -total sulphur dioxide, maximum: -150 mg / l for dry red wines; -200 mg / l for white wines and dried wines, expressed as a maximum content of 5 mg / g / l or more expressed as a maximum of glucose content, expressed as a maximum of 5 mg / l / l, expressed as a maximum of the sum of the maximum content of 100 mg / l / l, expressed in g / l, expressed in g / l, expressed in g / l, expressed in g, expressed in g / l / l, expressed in g / l, expressed in g / l, expressed in g / l, expressed in g, expressed in g in g in g, in g in g Organoleptic characteristics: 1. Muscat Ottonel Appearance: Crystal Limpede, Colour: from white-green to yellow-straw, The smell and flavor are mainly imprinted by terpenic alcohol called linalol, are specific to variety and area of provenance, without foreign odour, Taste: attractive, pleasant, in correlation with specific aroma, healthy wine, variety specific, area of provenance, without foreign taste. 2....",
+   "text": "Analytical and organoleptic characteristics Analytical characteristics: -acquired alcoholic strength: minimum 11% vol.; -total acidity (tartaric acid): minimum 4,5 g / l; -volatile acidity (acetic acid): 0,6 g / l for white and rosé wines and 0.8 g / l for red wines, -non-reducing dry extract: minimum 18 g / l for white wines and 22 g / l for red wines -total g / l, expressed as glucose and fructose, depending on the type of wine; -total sulphur dioxide, maximum: -150 mg / l for dry red wines; -200 mg / l for white wines and dried wines, expressed as a maximum content of 5 mg / g / l or more expressed as a maximum of glucose content, expressed as a maximum of 5 mg / l / l, expressed as a maximum of the sum of the maximum content of 100 mg / l / l, expressed in g / l, expressed in g / l, expressed in g / l, expressed in g, expressed in g / l / l, expressed in g / l, expressed in g / l, expressed in g / l, expressed in g, expressed in g in g in g, in g in g Organoleptic characteristics: 1. Muscat Ottonel Appearance: Crystal Limpede, Colour: from white-green to yellow-straw, The smell and flavor are mainly imprinted by terpenic alcohol called linalol, are specific to variety and area of provenance, without foreign odour, Taste: attractive, pleasant, in correlation with specific aroma, healthy wine, variety specific, area of provenance, without foreign taste. 2....",
    "original": "Caracteristici analitice si organoleptice Caracteristici analitice: -tărie alcoolică dobândită: minim 11 % vol.; -aciditate totală (acid tartric): minim 4,5 g/l; -aciditate volatilă (acid acetic): 0,6 g/l pentru vinurile albe si roze si 0,8 g/l pentru vinurile roșii, -extract sec nereducător: minim 18 g/l pentru vinuri albe şi 22 g/l pentru vinuri roşii -zaharuri totale g/l , exprimate ca glucoză şi fructoză, în funcţie de tipul vinului; -dioxid de sulf total, maxim : -150 mg/l pentru vinuri roşii seci; -200 mg/l pentru vinuri albe şi roze seci; -250 mg/l pentru vinurile albe al căror conţinut în zaharuri totale exprimate prin suma glucoză + fructoză este mai mare sau egal cu 5 g/l; -200 mg/l pentru vinurile rosii al caror continut in zaharuri totale exprimate ca glucoză şi fructoză este mai mare sau egal cu 5 g/l; Caracteristici organoleptice: 1. Muscat Ottonel Aspect : Limpede cristal, Culoare : de la alb-verzui pană la galben-pai, Mirosul si aroma sunt imprimate mai ales de alcoolul terpenic denumit linalol, sunt specifice soiului şi arealului de provenienţă, fără miros străin, Gust : atragător, plăcut, în corelare cu aroma specifică, de vin sănătos, specific soiului, ariei de provenienţă, fără gust străin. 2. …",
    "lang": "ro",
    "machine_translated": true,

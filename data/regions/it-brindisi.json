@@ -149,7 +149,7 @@
     "why": "not found in VIVC"
    }
   ],
-  "note": "Every variety the product specification permits. Which of them are the main grapes, and any blending rules, are not read from the specification yet.",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 1 name in that list could not be matched to a variety in the atlas: Sauvignon.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -158,6 +158,14 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A0543",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0543_sd0.txt."
    }
   ],
   "spec_names": {
@@ -216,7 +224,28 @@
    "verdicchio-bianco": "Verdicchio Bianco",
    "vermentino": "Vermentino"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "chardonnay-blanc",
+   "negro-amaro",
+   "malvasia-nera-di-brindisi",
+   "malvasia-bianca",
+   "susumaniello",
+   "sangiovese",
+   "montepulciano",
+   "fiano"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A0543",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0543_sd0.txt."
+  },
+  "principal_unresolved": [
+   "Sauvignon"
+  ]
  },
  "styles": {
   "eu_categories": [
@@ -259,7 +288,7 @@
    ]
   },
   "link": {
-   "text": "Brindisi DOC The origin of the DOC Brindisi is to be attributed to some historical producers present in the area of Municipalities of Brindisi and Mesagne, which already from the early years of the last century produced red and pink wines based on Negroamaro (Negroamaro) and Malvasia Nera. In 1976, thanks to the affirmation of these wines on national and international markets, the name Origine Brindisi was established. The name of this wine comes from the homonymous town of salento. The Negromaro has been introduced in the southern area of Puglia since the 6th century BC. The most used forms of breeding of the vineyards of the DOC Brindisi are the Apulian tree and the shore.",
+   "text": "Brindisi DOC The origin of the DOC Brindisi is to be attributed to some historical producers present in the area of Municipalities of Brindisi and Mesagne, which already from the early years of the last century produced red and rosé wines based on Negroamaro (Negroamaro) and Malvasia Nera. In 1976, thanks to the affirmation of these wines on national and international markets, the name Origine Brindisi was established. The name of this wine comes from the homonymous town of salento. The Negromaro has been introduced in the southern area of Puglia since the 6th century BC. The most used forms of breeding of the vineyards of the DOC Brindisi are the Apulian tree and the shore.",
    "original": "Brindisi DOC L'origine della DOC Brindisi è da attribuirsi ad alcuni produttori storici presenti nel comprensorio di Comuni di Brindisi e Mesagne, i quali già a partire dai primi anni del secolo scorso producevano vini rossi e rosati a base di Negroamaro (Negroamaro) e Malvasia Nera. Nel 1976, grazie anche all’affermazione di tali vini su mercati Nazionali e Internazionali, è stata istituita la denominazione di Origine Brindisi. Il nome di questo vino deriva dalla omonima città del salento. Il Negromaro é stato introdotto nell'area meridionale della Puglia sin dal VI secolo a.C. Le forme di allevamento dei vigneti della DOC Brindisi maggiormente utilizzate sono l'alberello pugliese e la spalliera.",
    "lang": "it",
    "machine_translated": true,

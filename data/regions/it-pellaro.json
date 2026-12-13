@@ -66,7 +66,7 @@
    "verdot-petit"
   ],
   "unresolved": [],
-  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
   "sources": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -75,8 +75,74 @@
     "accessed": "2026-12-12",
     "tier": "official",
     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0648_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0648",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0648_sd0.txt."
    }
-  ]
+  ],
+  "principal": [
+   "calabrese",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "barbera-nera",
+   "alicante-42205",
+   "aglianico",
+   "gaglioppo",
+   "greco-nero",
+   "castiglione",
+   "nocera",
+   "nerello-mascalese",
+   "magliocco-dolce",
+   "montonico-bianco",
+   "montepulciano",
+   "merlot-noir",
+   "marsigliana-nera",
+   "malvasia-nera-di-brindisi",
+   "magliocco-canino",
+   "syrah",
+   "sangiovese",
+   "gewuerztraminer",
+   "prunesta",
+   "verdot-petit"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-IT-A0648",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0648_sd0.txt."
+  },
+  "spec_names": {
+   "calabrese": "Calabrese N",
+   "cabernet-sauvignon": "CABERNET SAUVIGNON N.",
+   "cabernet-franc": "CABERNET FRANC N.",
+   "barbera-nera": "BARBERA N.",
+   "alicante-42205": "ALICANTE N.",
+   "aglianico": "AGLIANICO",
+   "gaglioppo": "Gaglioppo N",
+   "greco-nero": "Greco Nero",
+   "castiglione": "Castiglione N",
+   "nocera": "Nocera N",
+   "nerello-mascalese": "Nerello Mascalese N",
+   "magliocco-dolce": "Nerello Cappuccio",
+   "montonico-bianco": "Montonico Bianco B",
+   "montepulciano": "MONTEPULCIANO N.",
+   "merlot-noir": "MERLOT N.",
+   "marsigliana-nera": "Marsigliana Nera N",
+   "malvasia-nera-di-brindisi": "Malvasia Nera di Brindisi N",
+   "magliocco-canino": "Magliocco Canino N",
+   "syrah": "SYRAH N.",
+   "sangiovese": "SANGIOVESE N.",
+   "gewuerztraminer": "TRAMINER AROMATICO Rs.",
+   "prunesta": "Prunesta N",
+   "verdot-petit": "PETIT VERDOT N."
+  }
  },
  "location": {
   "boundary_file": "boundaries/it/it-pellaro.geojson",

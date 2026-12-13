@@ -73,7 +73,7 @@
     "why": "no exact match to a VIVC prime name in the atlas grape list"
    }
   ],
-  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
   "sources": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -82,8 +82,80 @@
     "accessed": "2026-12-12",
     "tier": "official",
     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0261_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0261",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0261_sd0.txt."
    }
-  ]
+  ],
+  "principal": [
+   "bombino-bianco",
+   "biancolella",
+   "ragusano",
+   "forastera",
+   "fiano",
+   "falanghina-flegrea",
+   "greco",
+   "coda-di-volpe-bianca",
+   "cesanese-comune",
+   "muscat-a-petits-grains-blancs",
+   "montonico-bianco",
+   "montepulciano",
+   "malvasia-22968",
+   "malvasia-bianca",
+   "sciascinoso",
+   "trebbiano-toscano",
+   "piedirosso",
+   "lagorthi",
+   "sangiovese",
+   "primitivo",
+   "merlot-noir",
+   "cabernet-sauvignon",
+   "barbera-nera",
+   "aleatico",
+   "aglianicone",
+   "aglianico"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-IT-A0261",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0261_sd0.txt."
+  },
+  "spec_names": {
+   "bombino-bianco": "BOMBINO BIANCO B.",
+   "biancolella": "Biancolella B",
+   "ragusano": "ASPRINIO BIANCO",
+   "forastera": "Forastera B",
+   "fiano": "FIANO B.",
+   "falanghina-flegrea": "FALANGHINA B.",
+   "greco": "Greco B",
+   "coda-di-volpe-bianca": "Coda di Volpe Bianca B",
+   "cesanese-comune": "CESANESE COMUNE N",
+   "muscat-a-petits-grains-blancs": "MOSCATO BIANCO B.",
+   "montonico-bianco": "Montonico Bianco B",
+   "montepulciano": "MONTEPULCIANO N.",
+   "malvasia-22968": "Malvasia N",
+   "malvasia-bianca": "Malvasia Bianca B",
+   "sciascinoso": "Sciascinoso N",
+   "trebbiano-toscano": "TREBBIANO TOSCANO",
+   "piedirosso": "PIEDIROSSO N.",
+   "lagorthi": "Verdeca",
+   "sangiovese": "Sangiovese",
+   "primitivo": "Primitivo",
+   "merlot-noir": "Merlot",
+   "cabernet-sauvignon": "Cabernet sauvignon",
+   "barbera-nera": "Barbera",
+   "aleatico": "Aleatico",
+   "aglianicone": "Aglianicone",
+   "aglianico": "Aglianico"
+  }
  },
  "location": {
   "boundary_file": "boundaries/it/it-paestum.geojson",

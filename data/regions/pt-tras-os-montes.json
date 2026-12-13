@@ -117,7 +117,7 @@
     "why": "ambiguous: [277, 1025, 8951, 12668, 15678, 17355]"
    }
   ],
-  "note": "Every variety the product specification permits. Which of them are the main grapes, and any blending rules, are not read from the specification yet.",
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -160,7 +160,15 @@
    "viosinho": "Viosinho",
    "mouraton": "Gorda"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-PT-A1466",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-PT-A1466_sd0.txt."
+  }
  },
  "styles": {
   "eu_categories": [
@@ -184,7 +192,7 @@
  },
  "official_texts": {
   "wine": {
-   "text": "Wine, sparkling wine and liqueur wine with DO Trás-os-Montes Analytical characteristics: Wines entitled to DO Trás-os-Montes must have an actual alcoholic strength of at least: Red wine – 11.5% vol.; White wine and pink wine or rosé – 11% vol.; Wine Sparkling – 10% vol., Wine Licoroso – 16.5% vol.. Organoleptic characteristics: Red wines are usually concentrated of color, with intense and complex fruity aromas, very structured and full-bodied, with tannins present but smooth, long and persistent end of mouth and with medium-high alcoholic levels. White wines normally have a citrus colour, with fresh and fruity aromas, on the palate they show correct fixed acidity and have medium-high alcoholic levels.",
+   "text": "Wine, sparkling wine and liqueur wine with DO Trás-os-Montes Analytical characteristics: Wines entitled to DO Trás-os-Montes must have an actual alcoholic strength of at least: Red wine – 11.5% vol.; White wine and rosé wines or rosé – 11% vol.; Wine Sparkling – 10% vol., Wine Licoroso – 16.5% vol.. Organoleptic characteristics: Red wines are usually concentrated of color, with intense and complex fruity aromas, very structured and full-bodied, with tannins present but smooth, long and persistent end of mouth and with medium-high alcoholic levels. White wines normally have a citrus colour, with fresh and fruity aromas, on the palate they show correct fixed acidity and have medium-high alcoholic levels.",
    "original": "Vinho, vinho espumante e vinho licoroso com DO Trás-os-Montes Características analíticas: Os vinhos com direito a DO Trás-os-Montes devem ter um título alcoométrico volúmico adquirido mínimo de: Vinho tinto – 11,5%vol.; Vinho branco e vinho rosado ou rosé – 11%vol.; Vinho Espumante – 10%vol., Vinho Licoroso – 16,5%vol.. Características organolépticas: Os vinhos tintos são geralmente concentrados de cor, com aromas frutados intensos e complexos, muito estruturados e encorpados, com taninos presentes mas suaves, final de boca longo e persistente e com teores alcoólicos medianamente elevados. Os vinhos brancos apresentam normalmente uma cor citrina, com aromas frescos e frutados, no paladar revelam acidez fixa correcta e apresentam teores alcoólicos medianamente elevados.",
    "lang": "pt",
    "machine_translated": true,

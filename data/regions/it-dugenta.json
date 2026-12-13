@@ -80,7 +80,7 @@
     "why": "no exact match to a VIVC prime name in the atlas grape list"
    }
   ],
-  "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
   "sources": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -89,8 +89,80 @@
     "accessed": "2026-12-12",
     "tier": "official",
     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0256_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0256",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0256_sd0.txt."
    }
-  ]
+  ],
+  "principal": [
+   "cabernet-sauvignon",
+   "biancolella",
+   "barbera-nera",
+   "ragusano",
+   "ancellotta",
+   "aleatico",
+   "aglianicone",
+   "aglianico",
+   "forastera",
+   "fiano",
+   "falanghina-flegrea",
+   "trebbiano-toscano",
+   "coda-di-volpe-bianca",
+   "chardonnay-blanc",
+   "muscat-a-petits-grains-blancs",
+   "montepulciano",
+   "merlot-noir",
+   "malvasia-bianca-di-candia",
+   "lambrusco-maestri",
+   "sciascinoso",
+   "sangiovese",
+   "lagorthi",
+   "uva-di-troia",
+   "primitivo",
+   "pinot-noir",
+   "piedirosso"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-IT-A0256",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0256_sd0.txt."
+  },
+  "spec_names": {
+   "cabernet-sauvignon": "CABERNET SAUVIGNON N.",
+   "biancolella": "Biancolella B",
+   "barbera-nera": "BARBERA N.",
+   "ragusano": "ASPRINIO BIANCO",
+   "ancellotta": "ANCELLOTTA N.",
+   "aleatico": "ALEATICO N.",
+   "aglianicone": "Aglianicone N",
+   "aglianico": "AGLIANICO",
+   "forastera": "Forastera B",
+   "fiano": "FIANO B.",
+   "falanghina-flegrea": "FALANGHINA B.",
+   "trebbiano-toscano": "Greco Bianco",
+   "coda-di-volpe-bianca": "CODA DI VOLPE",
+   "chardonnay-blanc": "Chardonnay B",
+   "muscat-a-petits-grains-blancs": "MOSCATO BIANCO B.",
+   "montepulciano": "MONTEPULCIANO N.",
+   "merlot-noir": "MERLOT N.",
+   "malvasia-bianca-di-candia": "MALVASIA BIANCA DI CANDIA",
+   "lambrusco-maestri": "LAMBRUSCO MAESTRI N.",
+   "sciascinoso": "Sciascinoso N",
+   "sangiovese": "SANGIOVESE N.",
+   "lagorthi": "Verdeca B",
+   "uva-di-troia": "Uva di Troia N",
+   "primitivo": "PRIMITIVO N.",
+   "pinot-noir": "PINOT NERO N.",
+   "piedirosso": "PIEDIROSSO N."
+  }
  },
  "location": {
   "boundary_file": "boundaries/it/it-dugenta.geojson",

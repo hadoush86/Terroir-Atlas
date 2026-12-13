@@ -112,7 +112,7 @@
     "why": "ambiguous homonym in VIVC: BUDAI ZOELD (881); BAKATOR BELYI (904)"
    }
   ],
-  "note": "Every variety the product specification permits. Which of them are the main grapes, and any blending rules, are not read from the specification yet.",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 4 names in that list could not be matched to a variety in the atlas: Ügyiratszám: PDO-HU-A1506-AM01, Cabernet sauv., Cserszegi fűszeres, Rózsakő.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -121,6 +121,14 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-HU-A1506",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-HU-A1506_sd0.txt."
    }
   ],
   "spec_names": {
@@ -144,9 +152,45 @@
    "vulcanus": "Vulcanus",
    "zefir": "Zefir",
    "zenit": "Zenit",
-   "zeusz": "Zeus"
+   "zeusz": "Zeus",
+   "budai-zoeld": "Budai"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "zeusz",
+   "zenit",
+   "zefir",
+   "vulcanus",
+   "cabernet-franc",
+   "budai-zoeld",
+   "furmint",
+   "keknyelue",
+   "blaufraenkisch",
+   "irsai-oliver",
+   "harslevelue",
+   "muscat-ottonel",
+   "welschriesling",
+   "nektar",
+   "pinot-gris",
+   "muscat-a-petits-grains-blancs",
+   "savagnin-blanc",
+   "riesling-weiss",
+   "pinot-noir"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-HU-A1506",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-HU-A1506_sd0.txt."
+  },
+  "principal_unresolved": [
+   "Ügyiratszám: PDO-HU-A1506-AM01",
+   "Cabernet sauv.",
+   "Cserszegi fűszeres",
+   "Rózsakő"
+  ]
  },
  "styles": {
   "eu_categories": [
