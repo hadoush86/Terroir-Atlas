@@ -344,11 +344,11 @@ function producerCard(p) {
   return `<li class="producer">${ph ? `<figure class="prod-pic">${pic}<figcaption>${ph.author ? `${esc(ph.author)} · ` : ''}
         ${ph.licence_url ? `<a href="${esc(ph.licence_url)}" rel="license noopener" target="_blank">${esc(ph.licence)}</a>` : esc(ph.licence)} ·
         <a href="${esc(ph.source_url)}" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>` : ''}
-    <b>${esc(p.name)}</b>${host ? ` · <a href="${esc(p.website)}" target="_blank" rel="noopener">${esc(host)}</a>` : ''}
+    <b>${esc(p.name)}</b>${host ? ` · <a class="prod-site" href="${esc(p.website)}" target="_blank" rel="noopener">${esc(host)}</a>` : ''}
     ${p.source ? `<br><span class="src">Listed by <a href="${esc(p.source.url)}" target="_blank" rel="noopener">${esc(p.source.publisher || p.source.title)}</a>${p.source.accessed ? `, checked ${esc(p.source.accessed)}` : ''}</span>` : ''}</li>`;
 }
 function winesBlock(w, gn, r) {
-  if (!w) return `<h2>Wines and producers</h2><p class="note">Wine styles and producers aren't added for this region yet. So far they cover about 200 of the best-known regions.</p>`;
+  if (!w) return `<h2>Wines and producers</h2><p class="note">Wine styles and producers aren't added for this region yet. More regions are being added.</p>`;
   const st = w.styles, pr = w.producers;
   const out = [];
   if (st?.list?.length) {

@@ -399,3 +399,4 @@ details.fold > summary { color: var(--accent); letter-spacing: .01em; }
 #sheet figure.prod-pic img { display: block; width: 120px; height: 90px; object-fit: cover; border-radius: var(--r-md); }
 #sheet figure.prod-pic figcaption { font-size: 10px; line-height: 1.3; color: var(--muted); margin-top: 3px; }
 #sheet figure.prod-pic figcaption a { color: var(--link); }
+#sheet li.producer a.prod-site { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 2px; }

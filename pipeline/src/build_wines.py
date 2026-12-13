@@ -2,7 +2,7 @@
 
 Inputs (copied from the research folder into pipeline/raw/wines/):
   styles/out*.json   styles and main grapes read from each EU single document
-  producers/*.json   producers confirmed on an official body's member list
+  producers*/*.json  producers confirmed on an official body's member list (passes 1 to 3)
   photos.json        free-licensed Commons photos found through Wikidata (optional)
 Outputs:
   data/wines/<region>.json  loaded when a region page opens
@@ -116,8 +116,8 @@ def main():
                 'sources': src}
 
     merged = {}  # region -> (producers, notes); second pass adds to the first, never repeats a name
-    for f in sorted(glob.glob(os.path.join(RAW, 'producers/*.json'))) + sorted(glob.glob(os.path.join(RAW, 'producers2/*.json'))):
-        second = '/producers2/' in f
+    for f in sorted(glob.glob(os.path.join(RAW, 'producers/*.json'))) + sorted(glob.glob(os.path.join(RAW, 'producers2/*.json'))) + sorted(glob.glob(os.path.join(RAW, 'producers3/*.json'))):
+        second = '/producers2/' in f or '/producers3/' in f
         for r in json.load(open(f)):
             rid = r['region_id']
             if rid in DROP or (rid.startswith(SKIP_PRODUCERS) and not (second and rid in KEEP_SECOND)): continue
