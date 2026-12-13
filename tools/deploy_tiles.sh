@@ -11,6 +11,9 @@ REMOTE="${TILES_REMOTE:-https://github.com/hadoush86/Terroir-Atlas-Tiles}"
 rm -rf "$OUT" && mkdir -p "$OUT/tiles"
 cd "$ROOT"
 python3 tools/tile_sites.py
+# the second-site tiles are not in git: a checkout without all of them would publish a site with tiles missing
+if ! python3 tools/tile_sites.py --missing >/dev/null; then
+  echo "This checkout lacks $(python3 tools/tile_sites.py --missing | wc -l) second-site tiles; not deploying the tile site." >&2; exit 1; fi
 python3 tools/tile_sites.py --remote | while read -r t; do [ -n "$t" ] || continue; cp -r "data/web/tiles/$t" "$OUT/tiles/"; done
 N=$(ls "$OUT/tiles" | wc -l)
 cat > "$OUT/index.html" <<EOF

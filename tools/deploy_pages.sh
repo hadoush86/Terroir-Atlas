@@ -13,6 +13,17 @@ cp -r data/web data/regions data/wines data/grapes data/boundaries data/countrie
 find "$OUT/data/web/tiles" -maxdepth 1 -name "*.partial" -exec rm -rf {} +   # tiles still being baked
 # tiles served by the second site (tools/deploy_tiles.sh) stay out of this one
 python3 tools/tile_sites.py --remote | while read -r t; do [ -n "$t" ] || continue; rm -rf "$OUT/data/web/tiles/$t"; done
+# every tile a region points to must be on this site or listed for the second site, or the app shows "did not load"
+python3 - "$OUT" <<'PY'
+import json, sys, pathlib
+out = pathlib.Path(sys.argv[1]); web = out / "data/web"
+remote = set(json.loads((web / "tile_sites.json").read_text())["remote"])
+ref = {r["tile"] for r in json.loads((web / "regions.json").read_text()) if r.get("tile")}
+lost = sorted(t for t in ref if t not in remote and not (web / "tiles" / t / "meta.json").exists())
+if lost:
+    sys.exit(f"{len(lost)} tiles are referenced but neither on this site nor on the second site, e.g. {lost[:5]}")
+print(f"tile check: {len(ref)} referenced tiles, {len(ref & remote)} on the second site, the rest here")
+PY
 touch "$OUT/.nojekyll"   # serve files as-is (no Jekyll processing)
 du -sh "$OUT"
 SIZE_MB=$(du -sm "$OUT" | cut -f1)
