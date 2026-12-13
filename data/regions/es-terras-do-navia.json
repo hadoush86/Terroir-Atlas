@@ -1,0 +1,43 @@
+{
+ "id": "es-terras-do-navia",
+ "name": {
+  "local": "Terras do Navia"
+ },
+ "country": "ES",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-ES-02787",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the date of the national recognition (Spanish or regional order) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2023-02-15"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-ES-02787 — Terras do Navia",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 18503"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "boundary",
+   "hierarchy",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ }
+}

@@ -14,10 +14,20 @@
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
   },
   "governing_body": null,
-  "eu_protection_date": "2004-04-14"
+  "eu_protection_date": "2004-04-14",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
  },
  "identity_sources": [
   {
@@ -124,7 +134,7 @@
     "why": "ambiguous: [1543, 2826, 3251, 3626, 3736, 12830, 19014]"
    }
   ],
-  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 1 name in that list could not be matched to a variety in the atlas: BONARDA.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -133,7 +143,83 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A1098",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1098_sd0.txt."
    }
+  ],
+  "spec_names": {
+   "albarossa": "Albarossa",
+   "ancellotta": "Ancellotta",
+   "avarengo": "Avarengo",
+   "barbera-nera": "Barbera",
+   "persan": "Becuet",
+   "brachetto": "Brachetto",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chatus": "Chatus",
+   "ciliegiolo": "Ciliegiolo",
+   "cornarea": "Cornarea",
+   "croatina": "Croatina",
+   "dolcetto": "Dolcetto",
+   "doux-d-henri": "Doux D'Henry",
+   "durasa": "Durasa",
+   "freisa": "Freisa",
+   "gamay-noir": "Gamay",
+   "gamba-rossa": "Gamba Rossa",
+   "grignolino": "Grignolino",
+   "lambrusca-di-alessandria": "Lambrusca Di Alessandria",
+   "malvasia-di-casorzo": "Malvasia Di Casorzo",
+   "malvasia-di-schierano": "Malvasia Di Schierano",
+   "malvasia-nera-lunga": "Malvasia Nera Lunga",
+   "merlot-noir": "Merlot",
+   "moscato-nero-di-acqui": "Moscato Nero Di Acqui",
+   "nebbiolo": "Nebbiolo",
+   "ner-d-ala": "Ner D'Ala",
+   "neretta-cuneese": "Neretta Cuneese",
+   "neretto-di-bairo": "Neretto Di Bairo",
+   "passau": "Passau",
+   "pelaverga": "Pelaverga",
+   "pelaverga-piccolo": "Pelaverga Piccolo",
+   "verdot-petit": "Petit Verdot",
+   "pinot-noir": "Pinot Nero",
+   "plassa": "Plassa",
+   "quagliano": "Quagliano",
+   "sangiovese": "Sangiovese",
+   "cellerina": "Slarina",
+   "syrah": "Syrah",
+   "teroldego": "Teroldego",
+   "uva-rara": "Uva Rara",
+   "uvalino": "Uvalino",
+   "vespolina": "Vespolina",
+   "avana": "Avana'",
+   "bragat-rosa": "Bragat Rosa",
+   "montanera": "Montanera",
+   "ruche": "Ruche'"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "barbera-nera",
+   "freisa",
+   "pelaverga",
+   "malvasia-nera-lunga",
+   "malvasia-di-schierano"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A1098",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1098_sd0.txt."
+  },
+  "principal_unresolved": [
+   "BONARDA N."
   ]
  },
  "styles": {
@@ -156,5 +242,41 @@
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
    }
   ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "COLLINA TORINESE Rosso, red novello,Barbera, Bonarda Short description textual color: ruby red more or less intense, with characteristic smell: vinosoe flavor: harmonious dry. minimum total volume alcoholic strength: 10.50% vol Extract not reducer minimum 18 g/l General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.5 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): COLLINA TORINESE Malvasia, Pelaverga or Cari Short description of the textual color red cerasolo, fragrant smell reminiscent of the grape at the origin and characteristic sweet taste and pleasant alcoholic title volume total minimum: 10,00% vol of which carried out at least 5.50% vol Extract not reducer minimum 15 g/l General analytical characteristics Total alcoholic strength maximum (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.5 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter):",
+   "original": "COLLINA TORINESE Rosso, rosso novello,Barbera, Bonarda Breve descrizione testuale colore:rosso rubino più o meno intenso, con caratteristico odore: vinosoe sapore: armonico asciutto. titolo alcolometrico volumico totale minimo: 10,50% vol Estratto non riduttore minimo 18 g/l Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): COLLINA TORINESE Malvasia, Pelaverga o Cari Breve descrizione testuale colore rosso cerasuolo, odore fragrante che ricorda l’uva all’origine e sapore caratteristico dolce e gradevole titolo alcolometrico volumico totale minimo: 10,00% vol di cui svolto almeno 5,50% vol Estratto non riduttore minimo 15 g/l Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro):",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1098",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1098_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "DOC Collina Torinese The environmental and crop conditions of the vineyards are the traditional ones with vineyards planted at a height not less than 180 meters. The reliefs of the Turin hill are like a set of more or less accentuated corrugations; this hill system is in fact a consequence of the hormonal pressures coming from the south-east along a floor represented by that which is along a plane represented by what is today the Padana plain. The particular characteristics of the soil and their orientation have allowed the cultivation of the vine since 700. Characteristic of this name the type Cari, light wine used traditionally on all occasions of celebration.",
+   "original": "DOC Collina Torinese Le condizioni ambientali e di coltura dei vigneti sono quelle tradizionali con vigneti impiantati ad altezza non inferiore ai 180 metri. I rilievi della collina torinese si presentano come un insieme di corrugamenti più o meno accentuati; tale sistema collinare è infatti conseguenza delle pressioni orogenetiche provenienti da sud-est lungo un piano rappresentato da quella che è lungo un piano rappresentato da quella che è oggi la pianura Padana. Le particolari caratteristiche dei terreni e il loro orientamento hanno permesso fin dal 700 la coltivazione della vite. Caratteristico di questa denominazione la tipologia Cari, vino leggero usato per tradizione in tutte le occasioni di festa.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1098",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1098_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
  }
 }

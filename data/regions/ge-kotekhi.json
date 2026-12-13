@@ -61,8 +61,113 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "boundary",
-   "all content groups"
+   "all content groups",
+   "legal boundary"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "rkatsiteli",
+   "saperavi"
+  ],
+  "unresolved": [],
+  "note": "Varieties named in the specification's section on vine varieties (shares and blending limits are in the text).",
+  "rule_text": "Rkatsiteli Saperavi",
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/20",
+    "title": "National Wine Agency of Georgia: product specification of Kotekhi (Download file)",
+    "publisher": "National Wine Agency of Georgia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   45.77898,
+   41.75289
+  ],
+  "bbox": [
+   45.75898,
+   41.73289,
+   45.79898,
+   41.77289
+  ],
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/20",
+    "title": "National Wine Agency of Georgia: product specification of Kotekhi (Download file)",
+    "publisher": "National Wine Agency of Georgia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   },
+   {
+    "url": "https://download.geonames.org/export/dump/GE.zip",
+    "title": "GeoNames gazetteer, Georgia (GE.zip)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-11",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the place the appellation is named after. The specification describes the area in words and cadastral references, not as a map, so there is no legal outline here."
+ },
+ "topography": {
+  "alt_min_m": 250,
+  "alt_max_m": 700,
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/20",
+    "title": "National Wine Agency of Georgia: product specification of Kotekhi (Download file)",
+    "publisher": "National Wine Agency of Georgia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "note": "Vineyard altitude range set by the specification."
+ },
+ "styles": {
+  "colours": [
+   "white",
+   "red"
+  ],
+  "types": [
+   {
+    "colour": "white",
+    "sweetness": "dry",
+    "sugar": "≤ 4 g/l"
+   },
+   {
+    "colour": "red",
+    "sweetness": "dry",
+    "sugar": "≤ 4 g/l"
+   }
+  ],
+  "rules": {
+   "min_alcohol": "10.5–12%",
+   "note": "The specification sets no maximum yield. It gives usual harvests of 9–10 t/ha for Rkatsiteli and 7–8 t/ha for Saperavi."
+  },
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/20",
+    "title": "Appellation of origin specification: Kotekhi",
+    "publisher": "National Wine Agency of Georgia (LEPL, Ministry of Environmental Protection and Agriculture)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "English specification (PDF on this page)."
+   },
+   {
+    "url": "https://www.gov.uk/protected-food-drink-names/kotexi-kotekhi",
+    "title": "კოტეხი Kotekhi: UK protected wine name and product specification",
+    "publisher": "Department for Environment, Food & Rural Affairs (UK GI register); Open Government Licence v3.0",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Same specification as protected in the UK under the UK-Georgia agreement; PDF: https://assets.publishing.service.gov.uk/media/641463b48fa8f555748bd171/Kotekhi_wine.pdf"
+   }
   ]
  }
 }

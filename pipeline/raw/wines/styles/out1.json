@@ -1,0 +1,965 @@
+[
+ {
+  "region_id": "fr-bordeaux",
+  "register_id": "PDO-FR-A0821",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/19750",
+  "source_title": "Single document for Bordeaux, EU register of geographical indications (eAmbrosia)",
+  "language": "fr",
+  "styles": [
+   {
+    "name": "Bordeaux rouge",
+    "name_en": "Red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Merlot",
+     "Cabernet-Sauvignon",
+     "Cabernet Franc",
+     "Petit Verdot",
+     "Cot"
+    ],
+    "grapes_rule": null,
+    "evidence": "Les vins rouges, dans lesquels le cépage merlot N est souvent majoritaire [...] l’association principale est celle du cépage merlot N avec le cépage cabernet-sauvignon N"
+   },
+   {
+    "name": "Bordeaux rosé",
+    "name_en": "Rosé",
+    "colour": "rose",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Les rosés sont obtenus principalement par saignée de cuves de cépages rouges avant fermentation ou après légère macération de quelques heures"
+   },
+   {
+    "name": "Bordeaux clairet",
+    "name_en": "Dark rosé",
+    "colour": "rose",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "L'AOC \"Bordeaux\" peut être complétée des mentions \"claret\" pour les vins rouges [...] et \"clairet\" pour les vins rosés foncés"
+   },
+   {
+    "name": "Bordeaux blanc",
+    "name_en": "Dry white",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Sauvignon",
+     "Sémillon",
+     "Muscadelle"
+    ],
+    "grapes_rule": null,
+    "evidence": "Les vins blancs secs issus du cépage sauvignon B sont très aromatiques [...] Le sémillon B apporte le volume et le gras, l’association de la muscadelle B confère des arômes fleuris."
+   },
+   {
+    "name": "Bordeaux blanc avec sucres fermentescibles",
+    "name_en": "White with residual sugar (over 5 and up to 60 g/l)",
+    "colour": "white",
+    "kinds": [
+     "still",
+     "sweet"
+    ],
+    "grapes": [
+     "Sémillon",
+     "Sauvignon"
+    ],
+    "grapes_rule": null,
+    "evidence": "Les vins blancs avec sucres fermentescibles sont structurés autour du sémillon B [...] qui peut être associé au sauvignon B"
+   }
+  ],
+  "main_grapes": [
+   "Muscadelle",
+   "Cot",
+   "Carmenere",
+   "Sauvignon Gris",
+   "Sauvignon",
+   "Ugni Blanc",
+   "Colombard",
+   "Cabernet-Sauvignon",
+   "Merlot",
+   "Merlot Blanc",
+   "Sémillon",
+   "Cabernet Franc",
+   "Petit Verdot"
+  ],
+  "styles_omitted": 0,
+  "note": "The document describes the usual grapes but sets no variety proportions. \"Claret\" is an optional label term for the red wines and \"Haut-Benauge\" an optional geographical name for the whites; neither is listed as a separate style. The variety section (6) lists these varieties, but the PDF layout mixes its sub-headings (main varieties / OIV list / other varieties), so the list may include more than the main varieties. Varieties in our data such as Marselan, Touriga Nacional, Arinarnoa, Castets, Liliorila and Alvarinho do not appear in this (2013) document."
+ },
+ {
+  "region_id": "fr-medoc",
+  "register_id": "PDO-FR-A0730",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/10321",
+  "source_title": "Single document for Médoc, EU register of geographical indications (eAmbrosia)",
+  "language": "fr",
+  "styles": [
+   {
+    "name": "Médoc",
+    "name_en": "Red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Cabernet-Sauvignon",
+     "Merlot",
+     "Cabernet Franc",
+     "Petit Verdot",
+     "Cot",
+     "Carmenère"
+    ],
+    "grapes_rule": null,
+    "evidence": "Les vins sont tanniques et principalement structurés à partir du cabernet-sauvignon N associé au merlot N et dans une moindre mesure au cabernet franc N et au petit verdot N"
+   }
+  ],
+  "main_grapes": [
+   "Cot",
+   "Carmenere",
+   "Cabernet-Sauvignon",
+   "Merlot",
+   "Cabernet Franc",
+   "Petit Verdot"
+  ],
+  "styles_omitted": 0,
+  "note": "The document describes the usual grapes but sets no variety proportions. The variety section (6) lists these varieties, but the PDF layout mixes its sub-headings (main varieties / OIV list / other varieties), so the list may include more than the main varieties."
+ },
+ {
+  "region_id": "fr-haut-medoc",
+  "register_id": "PDO-FR-A0710",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/10414",
+  "source_title": "Single document for Haut-Médoc, EU register of geographical indications (eAmbrosia)",
+  "language": "fr",
+  "styles": [
+   {
+    "name": "Haut-Médoc",
+    "name_en": "Red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Cabernet-Sauvignon",
+     "Merlot",
+     "Cabernet Franc",
+     "Petit Verdot",
+     "Cot",
+     "Carmenère"
+    ],
+    "grapes_rule": null,
+    "evidence": "Les vins sont de couleur intense, tanniques et sont issus généralement d’assemblage dans lesquels le cabernet-sauvignon N est souvent majoritaire."
+   }
+  ],
+  "main_grapes": [
+   "Cot",
+   "Carmenere",
+   "Cabernet-Sauvignon",
+   "Merlot",
+   "Cabernet Franc",
+   "Petit Verdot"
+  ],
+  "styles_omitted": 0,
+  "note": "The document describes the usual grapes but sets no variety proportions. The variety section (6) lists these varieties, but the PDF layout mixes its sub-headings (main varieties / OIV list / other varieties), so the list may include more than the main varieties."
+ },
+ {
+  "region_id": "fr-pauillac",
+  "register_id": "PDO-FR-A0713",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11335",
+  "source_title": "Single document for Pauillac, EU register of geographical indications (eAmbrosia)",
+  "language": "fr",
+  "styles": [
+   {
+    "name": "Pauillac",
+    "name_en": "Red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Cabernet-Sauvignon",
+     "Merlot",
+     "Cabernet Franc",
+     "Petit-Verdot"
+    ],
+    "grapes_rule": null,
+    "evidence": "Ces vins sont puissants et charpentés notamment grâce à l’assemblage où le cabernet-sauvignon N est particulièrement dominant."
+   }
+  ],
+  "main_grapes": [
+   "Cot",
+   "Carmenere",
+   "Cabernet-Sauvignon",
+   "Merlot",
+   "Cabernet Franc",
+   "Petit Verdot"
+  ],
+  "styles_omitted": 0,
+  "note": "The document describes the usual grapes but sets no variety proportions. The variety section (6) lists these varieties, but the PDF layout mixes its sub-headings (main varieties / OIV list / other varieties), so the list may include more than the main varieties."
+ },
+ {
+  "region_id": "fr-margaux",
+  "register_id": "PDO-FR-A0329",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/10732",
+  "source_title": "Single document for Margaux, EU register of geographical indications (eAmbrosia)",
+  "language": "fr",
+  "styles": [
+   {
+    "name": "Margaux",
+    "name_en": "Red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Cabernet-Sauvignon",
+     "Merlot",
+     "Cabernet Franc",
+     "Petit-Verdot"
+    ],
+    "grapes_rule": null,
+    "evidence": "Le cabernet-sauvignon N est le cépage roi du Médoc, il occupe près de 60 % des surfaces en vigne de l’appellation « Margaux »."
+   }
+  ],
+  "main_grapes": [
+   "Cot",
+   "Carmenere",
+   "Cabernet-Sauvignon",
+   "Merlot",
+   "Cabernet Franc",
+   "Petit Verdot"
+  ],
+  "styles_omitted": 0,
+  "note": "The document describes the usual grapes but sets no variety proportions. It notes that merlot rarely exceeds 30% of blends, as a description, not a rule. The variety section (6) lists these varieties, but the PDF layout mixes its sub-headings (main varieties / OIV list / other varieties), so the list may include more than the main varieties."
+ },
+ {
+  "region_id": "fr-saint-julien",
+  "register_id": "PDO-FR-A0500",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/10324",
+  "source_title": "Single document for Saint-Julien, EU register of geographical indications (eAmbrosia)",
+  "language": "fr",
+  "styles": [
+   {
+    "name": "Saint-Julien",
+    "name_en": "Red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Cabernet-Sauvignon",
+     "Merlot",
+     "Cabernet Franc",
+     "Petit-Verdot"
+    ],
+    "grapes_rule": null,
+    "evidence": "Ces vins allient finesse et puissance notamment grâce à la prédominance du cabernet-sauvignon N."
+   }
+  ],
+  "main_grapes": [
+   "Cot",
+   "Carmenere",
+   "Cabernet-Sauvignon",
+   "Merlot",
+   "Cabernet Franc",
+   "Petit Verdot"
+  ],
+  "styles_omitted": 0,
+  "note": "The document describes the usual grapes but sets no variety proportions. The variety section (6) lists these varieties, but the PDF layout mixes its sub-headings (main varieties / OIV list / other varieties), so the list may include more than the main varieties."
+ },
+ {
+  "region_id": "fr-saint-estephe",
+  "register_id": "PDO-FR-A0178",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11336",
+  "source_title": "Single document for Saint-Estèphe, EU register of geographical indications (eAmbrosia)",
+  "language": "fr",
+  "styles": [
+   {
+    "name": "Saint-Estèphe",
+    "name_en": "Red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Cabernet-Sauvignon",
+     "Merlot",
+     "Cabernet Franc",
+     "Petit-Verdot"
+    ],
+    "grapes_rule": null,
+    "evidence": "Ils sont le plus souvent issus d’assemblages où le cépage cabernet-sauvignon N est majoritaire."
+   }
+  ],
+  "main_grapes": [
+   "Cot",
+   "Carmenere",
+   "Cabernet-Sauvignon",
+   "Merlot",
+   "Cabernet Franc",
+   "Petit Verdot"
+  ],
+  "styles_omitted": 0,
+  "note": "The document describes the usual grapes but sets no variety proportions. The variety section (6) lists these varieties, but the PDF layout mixes its sub-headings (main varieties / OIV list / other varieties), so the list may include more than the main varieties."
+ },
+ {
+  "region_id": "fr-pessac-leognan",
+  "register_id": "PDO-FR-A0162",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/10551",
+  "source_title": "Single document for Pessac-Léognan, EU register of geographical indications (eAmbrosia)",
+  "language": "fr",
+  "styles": [
+   {
+    "name": "Pessac-Léognan rouge",
+    "name_en": "Red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Cabernet-Sauvignon",
+     "Merlot",
+     "Cabernet Franc",
+     "Cot",
+     "Petit Verdot",
+     "Carmenère"
+    ],
+    "grapes_rule": null,
+    "evidence": "Les vins rouges sont issus majoritairement du cépage cabernet-sauvignon N [...] souvent associé aux cépages merlot N et cabernet franc N"
+   },
+   {
+    "name": "Pessac-Léognan blanc",
+    "name_en": "Dry white",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Sauvignon",
+     "Sémillon",
+     "Sauvignon Gris",
+     "Muscadelle"
+    ],
+    "grapes_rule": null,
+    "evidence": "Les vins blancs secs, issus majoritairement des cépages sauvignon B et sémillon B [...] Associés dans des proportions diverses aux cépages sauvignon gris G ou muscadelle B"
+   }
+  ],
+  "main_grapes": [
+   "Muscadelle",
+   "Cot",
+   "Carmenere",
+   "Sauvignon Gris",
+   "Sauvignon",
+   "Cabernet-Sauvignon",
+   "Merlot",
+   "Sémillon",
+   "Cabernet Franc",
+   "Petit Verdot"
+  ],
+  "styles_omitted": 0,
+  "note": "The document describes the usual grapes but sets no variety proportions. The variety section (6) lists these varieties, but the PDF layout mixes its sub-headings (main varieties / OIV list / other varieties), so the list may include more than the main varieties."
+ },
+ {
+  "region_id": "fr-sauternes",
+  "register_id": "PDO-FR-A0819",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/25433",
+  "source_title": "Single document for Sauternes, EU register of geographical indications (eAmbrosia)",
+  "language": "fr",
+  "styles": [
+   {
+    "name": "Sauternes",
+    "name_en": "Sweet white from botrytised grapes (at least 45 g/l residual sugar)",
+    "colour": "white",
+    "kinds": [
+     "still",
+     "sweet",
+     "noble-rot"
+    ],
+    "grapes": [
+     "Semillon",
+     "Sauvignon gris",
+     "Sauvignon",
+     "Muscadelle"
+    ],
+    "grapes_rule": null,
+    "evidence": "Vin tranquille blanc avec sucres résiduels (teneur>ou=45g/l) issus de raisins botrytisés."
+   }
+  ],
+  "main_grapes": [
+   "Semillon",
+   "Sauvignon gris",
+   "Sauvignon",
+   "Muscadelle"
+  ],
+  "styles_omitted": 0,
+  "note": "Single style; the grapes are the document's main-variety list (section 6). The document gives no variety proportions."
+ },
+ {
+  "region_id": "fr-saint-emilion-grand-cru",
+  "register_id": "PDO-FR-A0993",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/10563",
+  "source_title": "Single document for Saint-Emilion Grand Cru, EU register of geographical indications (eAmbrosia)",
+  "language": "fr",
+  "styles": [
+   {
+    "name": "Saint-Emilion grand cru",
+    "name_en": "Red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Merlot",
+     "Cabernet Franc",
+     "Cabernet-Sauvignon"
+    ],
+    "grapes_rule": null,
+    "evidence": "Le cépage très largement majoritaire est le cépage merlot N. [...] Le cépage cabernet franc N donne au vin une finesse aromatique"
+   }
+  ],
+  "main_grapes": [
+   "Cot",
+   "Carmenere",
+   "Cabernet-Sauvignon",
+   "Merlot",
+   "Cabernet Franc",
+   "Petit Verdot"
+  ],
+  "styles_omitted": 0,
+  "note": "The document describes the usual grapes but sets no variety proportions. \"Grand cru classé\" and \"premier grand cru classé\" are estate classification terms, not separate styles. Wines are aged at least until 1 February of the second year after harvest. The variety section (6) lists these varieties, but the PDF layout mixes its sub-headings (main varieties / OIV list / other varieties), so the list may include more than the main varieties."
+ },
+ {
+  "region_id": "fr-pomerol",
+  "register_id": "PDO-FR-A0273",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/10737",
+  "source_title": "Single document for Pomerol, EU register of geographical indications (eAmbrosia)",
+  "language": "fr",
+  "styles": [
+   {
+    "name": "Pomerol",
+    "name_en": "Red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Merlot",
+     "Cabernet Franc",
+     "Cabernet-Sauvignon",
+     "Cot",
+     "Petit Verdot"
+    ],
+    "grapes_rule": null,
+    "evidence": "Le cépage merlot N, très largement majoritaire, confère aux vins des couleurs intenses"
+   }
+  ],
+  "main_grapes": [
+   "Cot",
+   "Cabernet-Sauvignon",
+   "Merlot",
+   "Cabernet Franc",
+   "Petit Verdot"
+  ],
+  "styles_omitted": 0,
+  "note": "The document describes the usual grapes but sets no variety proportions. The variety section (6) lists these varieties, but the PDF layout mixes its sub-headings (main varieties / OIV list / other varieties), so the list may include more than the main varieties."
+ },
+ {
+  "region_id": "fr-chablis",
+  "register_id": "PDO-FR-A0736",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/10322",
+  "source_title": "Single document for Chablis, EU register of geographical indications (eAmbrosia)",
+  "language": "fr",
+  "styles": [
+   {
+    "name": "Chablis",
+    "name_en": "Dry white",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Chardonnay"
+    ],
+    "grapes_rule": "Chardonnay only",
+    "evidence": "Les vins de « Chablis » sont issus du seul cépage chardonnay B"
+   },
+   {
+    "name": "Chablis premier cru",
+    "name_en": "Premier cru (from listed climats)",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Chardonnay"
+    ],
+    "grapes_rule": "Chardonnay only",
+    "evidence": "a) - Le nom de l'appellation d'origine contrôlée peut être complété par la mention traditionnelle « premier cru »."
+   }
+  ],
+  "main_grapes": [
+   "Chardonnay"
+  ],
+  "styles_omitted": 0,
+  "note": null
+ },
+ {
+  "region_id": "fr-gevrey-chambertin",
+  "register_id": "PDO-FR-A0168",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/10492",
+  "source_title": "Single document for Gevrey-Chambertin, EU register of geographical indications (eAmbrosia)",
+  "language": "fr",
+  "styles": [
+   {
+    "name": "Gevrey-Chambertin",
+    "name_en": "Red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Pinot Noir"
+    ],
+    "grapes_rule": null,
+    "evidence": "Les vignes sont conduites [...] avec des densités de plantation supérieures à 9000 pieds par hectare et un encépagement dominé par le cépage pinot noir N."
+   },
+   {
+    "name": "Gevrey-Chambertin premier cru",
+    "name_en": "Premier cru red (from listed climats)",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Pinot Noir"
+    ],
+    "grapes_rule": null,
+    "evidence": "Le nom de l’appellation d’origine contrôlée peut être complété par la mention traditionnelle « premier cru »."
+   }
+  ],
+  "main_grapes": [
+   "Chardonnay",
+   "Pinot Noir",
+   "Pinot Gris",
+   "Pinot Blanc"
+  ],
+  "styles_omitted": 0,
+  "note": "The document ties pinot noir to the vineyard (red wines only) but sets no variety proportions. The variety section (6) lists these varieties, but the PDF layout mixes its sub-headings (main varieties / OIV list / other varieties), so the list may include more than the main varieties."
+ },
+ {
+  "region_id": "fr-vosne-romanee",
+  "register_id": "PDO-FR-A0504",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/10749",
+  "source_title": "Single document for Vosne-Romanée, EU register of geographical indications (eAmbrosia)",
+  "language": "fr",
+  "styles": [
+   {
+    "name": "Vosne-Romanée",
+    "name_en": "Red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Pinot Noir"
+    ],
+    "grapes_rule": null,
+    "evidence": "L’appellation d’origine contrôlée « Vosne-Romanée » désigne des vins rouges. L’encépagement est dominé par un cépage bourguignon autochtone, le cépage pinot noir N."
+   },
+   {
+    "name": "Vosne-Romanée premier cru",
+    "name_en": "Premier cru red (from listed climats)",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Pinot Noir"
+    ],
+    "grapes_rule": null,
+    "evidence": "Le nom de l’appellation d’origine contrôlée peut être complété par la mention traditionnelle « premier cru »."
+   }
+  ],
+  "main_grapes": [
+   "Chardonnay",
+   "Pinot Noir",
+   "Pinot Gris",
+   "Pinot Blanc"
+  ],
+  "styles_omitted": 0,
+  "note": "The document ties pinot noir to the vineyard (red wines only) but sets no variety proportions. The variety section (6) lists these varieties, but the PDF layout mixes its sub-headings (main varieties / OIV list / other varieties), so the list may include more than the main varieties."
+ },
+ {
+  "region_id": "fr-chambolle-musigny",
+  "register_id": "PDO-FR-A1016",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/10724",
+  "source_title": "Single document for Chambolle-Musigny, EU register of geographical indications (eAmbrosia)",
+  "language": "fr",
+  "styles": [
+   {
+    "name": "Chambolle-Musigny",
+    "name_en": "Red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Pinot Noir"
+    ],
+    "grapes_rule": null,
+    "evidence": "Le cépage pinot noir N est le cépage principal."
+   },
+   {
+    "name": "Chambolle-Musigny premier cru",
+    "name_en": "Premier cru red (from listed climats)",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Pinot Noir"
+    ],
+    "grapes_rule": null,
+    "evidence": "Le nom de l’appellation d’origine contrôlée peut être complété par la mention traditionnelle « premier cru »."
+   }
+  ],
+  "main_grapes": [
+   "Chardonnay",
+   "Pinot Noir",
+   "Pinot Gris",
+   "Pinot Blanc"
+  ],
+  "styles_omitted": 0,
+  "note": "The document ties pinot noir to the vineyard (red wines only) but sets no variety proportions. The variety section (6) lists these varieties, but the PDF layout mixes its sub-headings (main varieties / OIV list / other varieties), so the list may include more than the main varieties."
+ },
+ {
+  "region_id": "fr-nuits-saint-georges",
+  "register_id": "PDO-FR-A0579",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/19868",
+  "source_title": "Single document for Nuits-Saint-Georges, EU register of geographical indications (eAmbrosia)",
+  "language": "fr",
+  "styles": [
+   {
+    "name": "Nuits-Saint-Georges rouge",
+    "name_en": "Red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Pinot Noir"
+    ],
+    "grapes_rule": null,
+    "evidence": "Cette situation constitue un site de choix où le cépage pinot noir N, cépage autochtone, peut exprimer pleinement son potentiel. Les vins rouges héritent de ce mésoclimat chaud"
+   },
+   {
+    "name": "Nuits-Saint-Georges blanc",
+    "name_en": "White",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Chardonnay"
+    ],
+    "grapes_rule": null,
+    "evidence": "Le chardonnay B, lui aussi originaire de Bourgogne, trouve sa place dans certaines situations aux sols plus marneux. [...] conférer aux vins blancs élégance et longévité."
+   },
+   {
+    "name": "Nuits-Saint-Georges premier cru",
+    "name_en": "Premier cru (from listed climats)",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Le nom de l’appellation d’origine contrôlée peut être complété par la mention traditionnelle « premier cru »."
+   }
+  ],
+  "main_grapes": [
+   "Chardonnay",
+   "Pinot Noir",
+   "Pinot Gris",
+   "Pinot Blanc"
+  ],
+  "styles_omitted": 0,
+  "note": "Pinot noir is the base of the vineyard; chardonnay is about 2% of plantings. No variety proportions are set, and the document does not say which colours the premier cru mention covers. The variety section (6) lists these varieties, but the PDF layout mixes its sub-headings (main varieties / OIV list / other varieties), so the list may include more than the main varieties."
+ },
+ {
+  "region_id": "fr-pommard",
+  "register_id": "PDO-FR-A0193",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11585",
+  "source_title": "Single document for Pommard, EU register of geographical indications (eAmbrosia)",
+  "language": "fr",
+  "styles": [
+   {
+    "name": "Pommard",
+    "name_en": "Red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Pinot Noir"
+    ],
+    "grapes_rule": null,
+    "evidence": "un encépagement reposant sur le cépage pinot noir N, cépage autochtone bourguignon."
+   },
+   {
+    "name": "Pommard premier cru",
+    "name_en": "Premier cru red (from listed climats)",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Pinot Noir"
+    ],
+    "grapes_rule": null,
+    "evidence": "Le nom de l'appellation d'origine contrôlée peut être complété par la mention traditionnelle « premier cru »."
+   }
+  ],
+  "main_grapes": [
+   "Chardonnay",
+   "Pinot Noir",
+   "Pinot Gris",
+   "Pinot Blanc"
+  ],
+  "styles_omitted": 0,
+  "note": "The document ties pinot noir to the vineyard (red wines only) but sets no variety proportions. The variety section (6) lists these varieties, but the PDF layout mixes its sub-headings (main varieties / OIV list / other varieties), so the list may include more than the main varieties."
+ },
+ {
+  "region_id": "fr-volnay",
+  "register_id": "PDO-FR-A0198",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11587",
+  "source_title": "Single document for Volnay, EU register of geographical indications (eAmbrosia)",
+  "language": "fr",
+  "styles": [
+   {
+    "name": "Volnay",
+    "name_en": "Red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Pinot Noir"
+    ],
+    "grapes_rule": null,
+    "evidence": "L’encépagement repose essentiellement sur le cépage pinot noir N."
+   },
+   {
+    "name": "Volnay premier cru",
+    "name_en": "Premier cru red (from listed climats)",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Pinot Noir"
+    ],
+    "grapes_rule": null,
+    "evidence": "Le nom de l'appellation d'origine contrôlée peut être complété par la mention traditionnelle « premier cru »."
+   }
+  ],
+  "main_grapes": [
+   "Chardonnay",
+   "Pinot Noir",
+   "Pinot Gris",
+   "Pinot Blanc"
+  ],
+  "styles_omitted": 0,
+  "note": "The document ties pinot noir to the vineyard (red wines only) but sets no variety proportions. The variety section (6) lists these varieties, but the PDF layout mixes its sub-headings (main varieties / OIV list / other varieties), so the list may include more than the main varieties."
+ },
+ {
+  "region_id": "fr-meursault",
+  "register_id": "PDO-FR-A1017",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/10771",
+  "source_title": "Single document for Meursault, EU register of geographical indications (eAmbrosia)",
+  "language": "fr",
+  "styles": [
+   {
+    "name": "Meursault blanc",
+    "name_en": "Dry white",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Chardonnay"
+    ],
+    "grapes_rule": null,
+    "evidence": "Les « Meursault » blancs se caractérisent au sein des vins de Bourgogne par cette expression complexe et capiteuse. [...] particulièrement favorable au cépage chardonnay B"
+   },
+   {
+    "name": "Meursault rouge",
+    "name_en": "Red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Bien qu’anecdotique, la production de vins rouges est, cependant, tout aussi originale."
+   },
+   {
+    "name": "Meursault premier cru",
+    "name_en": "Premier cru (from listed climats)",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Le nom de l'appellation d'origine contrôlée peut être complété par la mention traditionnelle « premier cru »."
+   }
+  ],
+  "main_grapes": [
+   "Chardonnay",
+   "Pinot Noir",
+   "Pinot Gris",
+   "Pinot Blanc"
+  ],
+  "styles_omitted": 0,
+  "note": "Red wines come from a few sites planted with black varieties ('cépages noirs'), which the document does not name. No variety proportions are set, and the document does not say which colours the premier cru mention covers. The variety section (6) lists these varieties, but the PDF layout mixes its sub-headings (main varieties / OIV list / other varieties), so the list may include more than the main varieties."
+ },
+ {
+  "region_id": "fr-puligny-montrachet",
+  "register_id": "PDO-FR-A0308",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11591",
+  "source_title": "Single document for Puligny-Montrachet, EU register of geographical indications (eAmbrosia)",
+  "language": "fr",
+  "styles": [
+   {
+    "name": "Puligny-Montrachet blanc",
+    "name_en": "Dry white",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Chardonnay"
+    ],
+    "grapes_rule": null,
+    "evidence": "Les vins blancs de « Puligny-Montrachet » sont parmi les « crus » les plus réputés de la « Côte de Beaune ». Ils sont la plus pure expression du cépage chardonnay B"
+   },
+   {
+    "name": "Puligny-Montrachet rouge",
+    "name_en": "Red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Les vins rouges, qui représentent une production plus confidentielle, sont néanmoins, eux aussi, bien représentatifs de leur origine."
+   },
+   {
+    "name": "Puligny-Montrachet premier cru",
+    "name_en": "Premier cru (from listed climats)",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Le nom de l'appellation d'origine contrôlée peut être complété par la mention traditionnelle « premier cru »."
+   }
+  ],
+  "main_grapes": [
+   "Chardonnay",
+   "Pinot Noir",
+   "Pinot Gris",
+   "Pinot Blanc"
+  ],
+  "styles_omitted": 0,
+  "note": "The vineyard rests on chardonnay and pinot noir (pinot noir about 1% of plantings), but the document does not tie a variety to the red wines explicitly. The name may also be followed by 'Côte de Beaune'. No variety proportions are set, and the document does not say which colours the premier cru mention covers. The variety section (6) lists these varieties, but the PDF layout mixes its sub-headings (main varieties / OIV list / other varieties), so the list may include more than the main varieties."
+ },
+ {
+  "region_id": "fr-chassagne-montrachet",
+  "register_id": "PDO-FR-A1021",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11332",
+  "source_title": "Single document for Chassagne-Montrachet, EU register of geographical indications (eAmbrosia)",
+  "language": "fr",
+  "styles": [
+   {
+    "name": "Chassagne-Montrachet blanc",
+    "name_en": "Dry white",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Les vins blancs sont corsés, puissants et gras. Ils expriment fréquemment des arômes d’amande, de miel et de fleurs blanches"
+   },
+   {
+    "name": "Chassagne-Montrachet rouge",
+    "name_en": "Red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Pinot Noir"
+    ],
+    "grapes_rule": null,
+    "evidence": "la production de vins rouges est pourtant bien développée. Le cépage pinot noir N représente près de 35 % de l'encépagement."
+   },
+   {
+    "name": "Chassagne-Montrachet premier cru",
+    "name_en": "Premier cru (from listed climats)",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Le nom de l'appellation d'origine contrôlée peut être complété par la mention traditionnelle « premier cru »."
+   }
+  ],
+  "main_grapes": [
+   "Chardonnay",
+   "Pinot Noir",
+   "Pinot Gris",
+   "Pinot Blanc"
+  ],
+  "styles_omitted": 0,
+  "note": "The vineyard rests on chardonnay and pinot noir (pinot noir about 35%), but the document does not tie chardonnay to the white wines explicitly. No variety proportions are set, and the document does not say which colours the premier cru mention covers. The variety section (6) lists these varieties, but the PDF layout mixes its sub-headings (main varieties / OIV list / other varieties), so the list may include more than the main varieties."
+ },
+ {
+  "region_id": "fr-corton-charlemagne",
+  "register_id": "PDO-FR-A0307",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/10678",
+  "source_title": "Single document for Corton-Charlemagne, EU register of geographical indications (eAmbrosia)",
+  "language": "fr",
+  "styles": [
+   {
+    "name": "Corton-Charlemagne",
+    "name_en": "Dry white (grand cru)",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Chardonnay"
+    ],
+    "grapes_rule": null,
+    "evidence": "Les vignes sont conduites [...] avec des densités de plantation supérieures à 9000 pieds par hectare, et un encépagement reposant sur le cépage chardonnay B."
+   }
+  ],
+  "main_grapes": [
+   "Chardonnay",
+   "Pinot Blanc"
+  ],
+  "styles_omitted": 0,
+  "note": "'Grand cru' is the traditional mention of the appellation itself, not a separate style. No variety proportions are set. The variety section (6) lists these varieties, but the PDF layout mixes its sub-headings (main varieties / OIV list / other varieties), so the list may include more than the main varieties."
+ }
+]

@@ -1,7 +1,7 @@
 """Build data/countries.json and pipeline/coverage_report.md from OIV statistics + the project brief.
 
 Coverage target = every country with a positive OIV value for wine production or vineyard surface area
-(1995-2025), united with the brief's minimum list. Only the USA, Spain and Australia may be excluded.
+(1995-2025), united with the brief's minimum list. Only Israel is excluded (owner request); the USA, Spain and Australia were added on 2026-12-13 by add_es_us_au.py.
 Exit code 1 if any required country is missing (used by the build).
 """
 import json
@@ -157,8 +157,13 @@ def main():
         elif o["wine"]:
             status = "wine"
             note = None if recent_wine else f"OIV wine production last recorded {max(o['wine'])}"
+        elif iso in CFG.get("producer_evidence", {}):
+            ev = CFG["producer_evidence"][iso]
+            status = "wine"
+            note = ("OIV records no wine production. Grape wine is made today by named producers: " + ev["producers"]
+                    + ". Confirmed from news, tourism and producer pages (secondary sources); no official statistics.")
         elif iso in brief:
-            status, note = "wine_unverified", "Named in the brief as wine-producing; OIV records no wine production. National source to be attached in Phase 4."
+            status, note = "wine_unverified", "Named in the brief as wine-producing; OIV records no wine production. No national source attached yet."
         else:
             status, note = "viticulture_only", "OIV records vineyard surface area but no wine production (vineyards are mainly table/dried grapes)."
         reg = CFG["registers"]
@@ -189,7 +194,34 @@ def main():
             rr = {"status": "official_loaded", "registers": ["National Wine Agency of Georgia: Protected Designations of Origin "
                   "(appellations of origin registered by Sakpatenti) - https://wine.gov.ge/En/Wine"],
                   "note": "33 appellations of origin (Sakpatenti Nos. 1-5, 787-799, 975-987, 989-990; No. 988 is not on the list). "
-                          "The 18 also protected in the UK are attached to their entries. Boundaries pending."}
+                          "The 18 also protected in the UK are attached to their entries. Locations are approximate "
+                          "(village hulls or points from the product specifications)."}
+        elif iso == "BR":
+            rr = {"status": "official_loaded", "registers": ["INPI registered geographical indications (technical sheets) - "
+                  "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/fichas-tecnicas-de-indicacoes-geograficas"],
+                  "note": "13 wine geographical indications (10 IP, 3 DO), found by reading all 173 INPI technical sheets. Outlines from "
+                          "IBGE municipal and district limits; authorised varieties from each Caderno de Especificações Técnicas."}
+        elif iso == "MD":
+            rr = {"status": "official_loaded", "registers": ["AGEPI national register of appellations of origin and geographical "
+                  "indications - http://www.db.agepi.md/GeogrIndications/SearchGI.aspx"],
+                  "note": "7 wine names: DOP Romăneşti, Ciumai, Dealul Craveţ, Tigheci; IGP Codru, Valul lui Traian, Ştefan Vodă "
+                          "(Divin IGP is a brandy). Grapes from the single documents; locations approximate."}
+        elif iso == "ZA":
+            rr = {"status": "official_partial", "registers": ["Production areas defined in terms of the Wine of Origin Scheme "
+                  "(Liquor Products Act 60 of 1989), February 2026 - published by Wines of South Africa (WOSA): "
+                  "https://www.wosa.co.za/The-Industry/Winegrowing-Areas/Winelands-of-South-Africa",
+                  "UK GI register (DEFRA), wine GIs protected in the UK"],
+                  "note": "Full Wine of Origin hierarchy: Greater Cape, 7 geographical units, Cape Coast, 6 regions, 32 districts and "
+                          "102 wards. Taken from the list as published by WOSA (a trade body, so labelled secondary): the "
+                          "official SAWIS site (sawis.co.za) is blocked from this environment. No official WO boundaries were "
+                          "reachable; units show a point at their namesake place (GeoNames) or the province outline, both approximate."}
+        elif iso == "TR":
+            rr = {"status": "official_loaded", "registers": ["TÜRKPATENT geographical indications register - https://ci.turkpatent.gov.tr/cografi-isaretler"],
+                  "note": "One Turkish wine geographical indication is registered: Avşa Adakarası Şarabı (mahreç işareti No 1735, 2025). "
+                          "The register's other wine names are foreign (Bordeaux, Douro, Champagne); its many grape GIs are table or "
+                          "drying grapes. Turkey's wider wine-growing areas (Thrace, the Aegean, Anatolia) have no legal definition."}
+        elif iso in CFG.get("no_appellation_law", {}):
+            rr = {"status": "none_exists", "note": CFG["no_appellation_law"][iso]}
         elif status == "viticulture_only":
             rr = {"status": "none_exists", "note": "No wine appellation system: OIV records no wine production."}
         else:
@@ -210,7 +242,10 @@ def main():
                     "vineyard_area_ha": latest(o["vine"], "ha")},
             "region_register": rr,
             "sources": [OIV_SRC, WD_SRC] + ([EAMB_SRC] if eamb_count.get(iso) else [])
-                       + ([dict(ov["source"], accessed=time.strftime("%Y-%m-%d"))] if ov else []),
+                       + ([dict(ov["source"], accessed=time.strftime("%Y-%m-%d"))] if ov else [])
+                       + [{"url": u, "title": f"Producer evidence: {CFG['producer_evidence'][iso]['producers']}", "publisher": pub,
+                           "accessed": "2026-12-12", "tier": "secondary"}
+                          for u, pub in (CFG.get("producer_evidence", {}).get(iso, {}).get("src") or [])],
         }
         if note:
             rec["status_note"] = note
@@ -244,7 +279,7 @@ def write_report(countries, oiv, oiv_positive, brief, excluded, aggregates, oiv_
          f"- **OIV basis:** OIV Statistical Database, *Wine — Production* and *Vineyard — Surface Area*, all countries, 1995–2025, "
          f"exported {OIV_META['accessed']} from {OIV_META['source']} (Power BI *Export data*). A country is in scope if OIV records a "
          "positive value for either variable in any year.",
-         "- **Brief minimum list** (section 3) is added on top. **Only the USA, Spain and Australia (and their territories) may be excluded.** "
+         "- **Brief minimum list** (section 3) is added on top. **Only Israel is excluded (owner request); the USA, Spain and Australia are added by add_es_us_au.py.** "
          "The build fails if any other in-scope country is missing, or if a US/ES/AU record exists.",
          "- OIV *vineyard surface area* includes table-grape and drying-grape vineyards. Countries with vineyard area but no wine "
          "production are kept as `viticulture_only`: listed and shown, without wine regions.",
@@ -263,7 +298,7 @@ def write_report(countries, oiv, oiv_positive, brief, excluded, aggregates, oiv_
           "|---|---|---|---|---|---|---|---|---|"]
     for c in sorted(countries, key=lambda c: c["name"]["en"]):
         o = c["oiv"]
-        national = c["region_register"].get("note") if c["iso2"] in ("AR", "CL", "GE", "CH", "KR", "ZA") else None  # national registers loaded, or a register note worth showing
+        national = c["region_register"].get("note") if c["iso2"] in ("AR", "CL", "GE", "CH", "KR", "ZA", "MD", "BR") else None  # national registers loaded, or a register note worth showing
         notes = "; ".join(x for x in [c.get("status_note"), national, ("overseas, shown with " + c["overseas_of"]) if c.get("overseas_of") else None,
                                       "political note" if c.get("political_note") else None] if x)
         L.append(f"| {c['iso2']} | {c['name']['en']} | {c['name']['local']} | `{c['status']}` | {fmt(o['wine_production_khl'])} | "

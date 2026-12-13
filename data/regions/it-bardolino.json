@@ -14,10 +14,20 @@
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
   },
   "governing_body": null,
-  "eu_protection_date": "1973-09-18"
+  "eu_protection_date": "1973-09-18",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
  },
  "identity_sources": [
   {
@@ -125,7 +135,7 @@
     "why": "ambiguous: [8448, 8449, 22682]"
    }
   ],
-  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -134,8 +144,81 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A0436",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0436_sd0.txt."
    }
-  ]
+  ],
+  "spec_names": {
+   "ancellotta": "Ancellotta",
+   "barbera-nera": "Barbera",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "lambrusco-del-casetta": "Casetta",
+   "corbina": "Corbina",
+   "corvina-veronese": "Corvina",
+   "corvinone-veronese": "Corvinone",
+   "croatina": "Croatina",
+   "dindarella": "Dindarella",
+   "forsellina": "Forsellina",
+   "gamay-noir": "Gamay",
+   "gosen": "Gosen",
+   "lagrein": "Lagrein",
+   "lambrusco-a-foglia-frastagliata": "Lambrusco A Foglia Frastagliata",
+   "marzemina-nera-bastarda": "Marzemina Grossa",
+   "marzemino": "Marzemino",
+   "merlot-noir": "Merlot",
+   "molinara": "Molinara",
+   "oseleta": "Oseleta",
+   "verdot-petit": "Petit Verdot",
+   "pinot-noir": "Pinot Nero",
+   "raboso-veronese": "Raboso Veronese",
+   "rebo": "Rebo",
+   "regent": "Regent",
+   "rondinella": "Rondinella",
+   "rossignola": "Rossignola",
+   "sangiovese": "Sangiovese",
+   "schiava-gentile": "Schiava Gentile",
+   "schiava-grigia": "Schiava Grigia",
+   "schiava-grossa": "Schiava Grossa",
+   "sennen": "Sennen",
+   "syrah": "Syrah",
+   "teroldego": "Teroldego",
+   "turchetta": "Turchetta",
+   "cabernet-carbon": "Cabernet Carbon",
+   "cabernet-cortis": "Cabernet Cortis",
+   "cabernet-eidos": "Cabernet Eidos",
+   "cabernet-volos": "Cabernet Volos",
+   "carmenere": "Carmenere",
+   "iasma-eco-1": "Iasma Eco 1",
+   "iasma-eco-2": "Iasma Eco 2",
+   "julius": "Julius",
+   "marselan": "Marselan",
+   "merlot-kanthus": "Merlot Kanthus",
+   "merlot-khorus": "Merlot Khorus",
+   "prior": "Prior",
+   "aspiran-bouschet": "Spigamonti"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "corvinone-veronese",
+   "corvina-veronese",
+   "molinara",
+   "rondinella"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A0436",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0436_sd0.txt."
+  }
  },
  "styles": {
   "eu_categories": [
@@ -158,5 +241,41 @@
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
    }
   ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Bardolino, Bardolino Classico, Novello, Classico Novello; Bardolino Chiaretto also in the versions Classico and Spumante Short text description The essential characteristics of “Bardolino” wines are freshness, the scents of small fruits and spices, the high drinkability and matching, the typical hint of “salatino” or salty. The Bardolino is a young wine, of brilliant ruby red color. The Chiaretto is the pink version with a characteristic bright pink colour; the smell recalls delicate aromas of small fruits of wood, with very thin spicy veins; the palate offers juicy sensations of small red fruit and youthful freshness. The sparkling version is obtained with natural fermentation methods. Volume alcoholic strength to 10.50 % vol.; non-reducer extract min. 16.0 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.5 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter):",
+   "original": "Bardolino, Bardolino Classico, Novello, Classico Novello; Bardolino Chiaretto anche nelle versioni Classico e Spumante Breve descrizione testuale Le caratteristiche essenziali dei vini “Bardolino” sono la freschezza, i profumi di piccoli frutti e spezie, l’elevata bevibilità e abbinabilità, il tipico sentore di “salatino” o salato. Il Bardolino è un vino giovane, di colore rosso rubino brillante. Il Chiaretto è la versione rosata dal caratteristico colore rosa brillante; all’olfatto, richiama delicati profumi di piccoli frutti di bosco, con sottilissime venature speziate; al palato offre succose sensazioni di piccolo frutto rosso e freschezza giovanile. La versione spumante è ottenuta con metodi a fermentazione naturale. Titolo alcolometrico volumico tot. min. 10,50 % vol.; estratto non riduttore min. 16,0 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro):",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0436",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0436_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Bardolino The happy exposure of the soils, the mild and airy climate of Lake Garda, contained summer rains and rational irrigations, a targeted wine management, lay the foundations for the optimal maturation of the Bardolino grapes, with the obtainment of wines with good phenolic maturation and strong fruity scents of strawberry and raspberry. The soils of moraine nature, of diversified structure and chemical composition not particularly rich, give Bardolino wines a fresh, juvenile, brioso character and a peculiar sapidity and salinity, characteristics recognized by the DOC in 1968, that differentiate Bardolino from similar wines obtained in neighboring areas.",
+   "original": "Bardolino La felice esposizione dei terreni, il clima mite e arieggiato del lago di Garda, piogge estive contenute e irrigazioni razionali, una mirata gestione viticola, pongono le basi per la maturazione ottimale delle uve del Bardolino, con l’ottenimento di vini con buona maturazione fenolica e spiccati sentori fruttati di fragola e di lampone. I suoli di natura morenica, di struttura diversificata e composizione chimica non particolarmente ricca, conferiscono ai vini Bardolino un carattere fresco, giovanile, brioso ed una peculiare sapidità e salinità, caratteristiche riconosciute dalla DOC nel 1968, che differenziano il Bardolino da vini simili ottenuti in zone limitrofe.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0436",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0436_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
  }
 }

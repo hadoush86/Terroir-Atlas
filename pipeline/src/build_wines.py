@@ -1,0 +1,157 @@
+"""Build the 'Wines and producers' data (13 Dec 2026).
+
+Inputs (copied from the research folder into pipeline/raw/wines/):
+  styles/out*.json   styles and main grapes read from each EU single document
+  producers/*.json   producers confirmed on an official body's member list
+  photos.json        free-licensed Commons photos found through Wikidata (optional)
+Outputs:
+  data/wines/<region>.json  loaded when a region page opens
+  data/web/wines.json       {region: {s: styles, p: producers}}
+"""
+import json, glob, os, re, shutil, unicodedata, ast
+
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+RAW = os.path.join(ROOT, 'pipeline/raw/wines')
+OUT = os.path.join(ROOT, 'data/wines')
+EU_PUB = 'European Commission, DG AGRI (eAmbrosia)'
+SKIP_PRODUCERS = ('ar-',)  # Argentina first pass: names came from rating sheets, not a member list
+KEEP_SECOND = ('ar-valle-de-uco',)
+DROP = {'fr-madiran'}  # second-pass source site's publisher could not be confirmed as the appellation body  # second pass used Bodegas de Argentina's member list
+GENERIC = 'Our pick of well-known producers here; each one is named on the official source shown under it.'
+SELECTION = {  # where the source does not itself tie the producer to this region
+    'za-': 'Wines of South Africa lists its members nationally, so placing these producers in this region is our own choice. Each one is on that list.',
+    'ge-': "Georgia's National Wine Agency confirms each of these is a registered wine company; that they make this appellation's wine is our own choice.",
+    'fr-chateau-chalon': "The Jura wine council's directory covers all Jura appellations; choosing these estates for Château-Chalon is our own choice.",
+    'fr-cote-rotie': "The appellation's own producer list gives surnames only; the full estate names are ours.",
+    'fr-bordeaux': 'The five red first growths of the 1855 classification, as Bordeaux-wide benchmarks. They also appear under their own communes.',
+    'cl-': 'Named on Wines of Chile\'s official Wine Regions Map for this valley.',
+}
+WIDER = 'Each one is named on the official source shown under it, but that source covers a wider area than this region, so placing them here is our own choice.'
+COLOUR_SUFFIX = re.compile(r'\s+(B|N|G|Rs|Gr|RG|Rg|b|n|g)$')
+NO_LINK = {'findling', 'nerello cappuccio', 'senator'}  # VIVC synonyms we could not confirm for these names
+KINDS = {'still', 'sparkling', 'semi-sparkling', 'fortified', 'sweet', 'dried-grape', 'late-harvest', 'noble-rot', 'flor', 'oxidative'}
+COLOURS = {'red', 'white', 'rose', 'orange'}
+
+GREEK = [('αυ', 'av'), ('ευ', 'ev'), ('ου', 'ou'), ('θ', 'th'), ('χ', 'ch'), ('ψ', 'ps')] + list(zip('αβγδεζηικλμνξοπρσςτυφω', 'avgdeziiklmnxoprsstyfo'))
+
+def norm(s):
+    s = COLOUR_SUFFIX.sub('', s.strip())
+    s = ''.join(c for c in unicodedata.normalize('NFD', s.lower()) if unicodedata.category(c) != 'Mn')
+    for a, b in GREEK: s = s.replace(a, b)
+    s = re.sub(r'[\-_’\'.]', ' ', s)
+    return re.sub(r'\s+', ' ', s).strip()
+
+def nice(s):
+    s = COLOUR_SUFFIX.sub('', s.strip())
+    return s.title() if s.isupper() else s
+
+PLAIN = {'red', 'white', 'rose', 'rosé', 'still', 'dry', 'wine', 'wines', 'and', 'sparkling', 'semi', 'sweet', 'fortified', 'orange'}
+
+def label(en, colour, kinds):
+    # drop an English label that only repeats the colour and kind tags shown beside it
+    if not en: return None
+    words = [w for w in re.split(r'[^a-zé]+', en.lower()) if w]
+    return None if all(w in PLAIN for w in words) else en
+
+def thumb(u):
+    # Commons now returns thumbs on thumb.wikimedia.org with tracking parameters; the same file is served from upload.wikimedia.org
+    return u and re.sub(r'^https://thumb\.wikimedia\.org/', 'https://upload.wikimedia.org/', u.split('?')[0])
+
+def tidy_note(t):
+    if not t: return None
+    keep = [x for x in re.split(r'(?<=\.)\s+', t) if not re.search(r'PDF|layout|section \(|sub-heading|pdftotext|single document in the EU register|main-variety list', x, re.I)]
+    t = ' '.join(keep).strip()
+    return t or None
+
+def main():
+    grapes = json.load(open(os.path.join(ROOT, 'data/web/grapes.json')))
+    gname = {}
+    syn = {}
+    for gid, v in grapes.items():
+        gname.setdefault(norm(v[0]), gid)
+        try:
+            d = json.load(open(os.path.join(ROOT, f'data/grapes/{gid}.json')))
+        except OSError:
+            continue
+        for n in [d.get('prime_name') or ''] + [x.get('name', '') for x in (d.get('synonyms') or []) if isinstance(x, dict) and x.get('search', True)]:
+            if n: syn.setdefault(norm(n), set()).add(gid)
+    for k, ids in syn.items():
+        if len(ids) == 1: gname.setdefault(k, next(iter(ids)))
+    photos = {}
+    if os.path.exists(os.path.join(RAW, 'photos.json')):
+        photos = {k: v for k, v in json.load(open(os.path.join(RAW, 'photos.json'))).items() if v}
+    data = {}
+
+    for f in sorted(glob.glob(os.path.join(RAW, 'styles/out*.json'))):
+        for r in json.load(open(f)):
+            rid = r['region_id']
+            reg = json.load(open(os.path.join(ROOT, f'data/regions/{rid}.json')))
+            local = {norm(v): k for k, v in ((reg.get('grapes') or {}).get('spec_names') or {}).items()}
+            def gref(n):
+                gid = None
+                for k in ([] if norm(n) in NO_LINK else [norm(n)] + [norm(x) for x in re.split(r'[,/]', n)]):
+                    gid = local.get(k) or gname.get(k)
+                    if gid: break
+                return {'id': gid, 'name': nice(n)}
+            note = r.get('note') or ''
+            st = []
+            for s in r.get('styles') or []:
+                st.append({'name': s['name'], 'name_en': label(s.get('name_en'), s.get('colour'), s.get('kinds')),
+                           'colour': s.get('colour') if s.get('colour') in COLOURS else None,
+                           'kinds': [k for k in s.get('kinds') or [] if k in KINDS],
+                           'grapes': [gref(g) for g in s.get('grapes') or []],
+                           'grapes_rule': s.get('grapes_rule')})
+            mixed = bool(re.search(r'mixes its sub-headings|PDF layout', note))
+            main_g = [] if mixed else [gref(g) for g in r.get('main_grapes') or []]
+            notes = [tidy_note(note)]
+            if r.get('styles_omitted'):
+                notes.append(f"The specification names about {r['styles_omitted']} more styles that are not listed here.")
+            if r.get('language') and r['language'] != 'en' and st:
+                notes.append('Style names are as the specification gives them; the English labels and grape rules are our translation.')
+            src = [{'url': r['source_url'], 'title': r.get('source_title') or 'Single document, EU register', 'publisher': EU_PUB,
+                    'accessed': '2026-12-13', 'tier': 'official'}] if r.get('source_url') else []
+            data.setdefault(rid, {})['styles'] = {
+                'list': st, 'main_grapes': main_g,
+                'note': ' '.join(x for x in notes if x) or ('No single document for this appellation in the EU register, so its styles are not listed here yet.' if not st else None),
+                'sources': src}
+
+    merged = {}  # region -> (producers, notes); second pass adds to the first, never repeats a name
+    for f in sorted(glob.glob(os.path.join(RAW, 'producers/*.json'))) + sorted(glob.glob(os.path.join(RAW, 'producers2/*.json'))):
+        second = '/producers2/' in f
+        for r in json.load(open(f)):
+            rid = r['region_id']
+            if rid in DROP or (rid.startswith(SKIP_PRODUCERS) and not (second and rid in KEEP_SECOND)): continue
+            ps, notes = merged.setdefault(rid, ([], []))
+            names = {norm(p['name']) for p in ps}
+            ps.extend(p for p in r.get('producers') or [] if norm(p['name']) not in names)
+            if r.get('producers') and r.get('note'): notes.append(r['note'])
+    for rid, (ps, notes) in merged.items():
+            if not ps: continue
+            r = {'producers': ps}
+            wider = any(re.search(r'\b(is|are) ours\b|our (own )?(choice|pick)|national|statewide|province-wide|not split by region|does not (mark|say)|covers (all|every|several)', n, re.I) for n in notes)
+            lst = []
+            for p in r['producers'][:5]:
+                ph = photos.get(f"{rid}|{p['name']}")
+                lst.append({'name': p['name'],
+                            'website': p['website'] if p.get('website') and p.get('website_checked') else None,
+                            'photo': ph and {'src': thumb(ph.get('src')), **{k: ph.get(k) for k in ('w', 'h', 'author', 'licence', 'licence_url', 'source_url')},
+                                             'alt': (ph.get('description') or '').split('\n')[0].strip() or f"Photo of {p['name']}"},
+                            'source': {'url': p['source_url'], 'title': p.get('source_title'), 'publisher': p.get('source_publisher'), 'accessed': p.get('accessed')}})
+            sel = GENERIC if rid == 'za-stellenbosch' else next((v for k, v in SELECTION.items() if rid == k or (k.endswith('-') and rid.startswith(k))), None)  # Stellenbosch has its own wine-route list
+            sel = sel or (WIDER if wider or rid in ('fr-corton-charlemagne', 'it-verdicchio-dei-castelli-di-jesi') else GENERIC)
+            data.setdefault(rid, {})['producers'] = {'list': lst, 'selection_note': sel,
+                'note': f'Only {len(lst)} could be confirmed on an official list so far.' if len(lst) < 5 else None}
+
+    shutil.rmtree(OUT, ignore_errors=True); os.makedirs(OUT)
+    index = {}
+    for rid, w in sorted(data.items()):
+        w = {'id': rid, **w}
+        json.dump(w, open(os.path.join(OUT, f'{rid}.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
+        index[rid] = {'s': len((w.get('styles') or {}).get('list') or []), 'p': len((w.get('producers') or {}).get('list') or [])}
+    json.dump(index, open(os.path.join(ROOT, 'data/web/wines.json'), 'w'), separators=(',', ':'))
+    print(len(index), 'regions;', sum(v['s'] > 0 for v in index.values()), 'with styles;', sum(v['p'] > 0 for v in index.values()),
+          'with producers;', sum(v['p'] for v in index.values()), 'producers;',
+          sum(1 for w in data.values() for p in (w.get('producers') or {}).get('list', []) if p['photo']), 'photos')
+
+if __name__ == '__main__':
+    main()

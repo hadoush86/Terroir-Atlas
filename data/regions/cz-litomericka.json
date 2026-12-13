@@ -14,7 +14,7 @@
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
   },
   "governing_body": null,
   "eu_protection_date": "2006-02-17"
@@ -117,7 +117,7 @@
     "why": "ambiguous: [10797, 12609]"
    }
   ],
-  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "note": "Every variety the product specification permits. Which of them are the main grapes, and any blending rules, are not read from the specification yet.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -127,7 +127,46 @@
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
    }
-  ]
+  ],
+  "spec_names": {
+   "agni": "Agni",
+   "odesskii-chernyi": "Alibernet",
+   "andre": "André",
+   "ariana": "Ariana",
+   "aurelius": "Aurelius",
+   "cabernet-moravia": "Cabernet Moravia",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "dornfelder": "Dornfelder",
+   "devin": "Dĕvín",
+   "blaufraenkisch": "Frankovka",
+   "fratava": "Fratava",
+   "hibernal": "Hibernal",
+   "irsai-oliver": "Irsai Oliver",
+   "kerner": "Kerner",
+   "lena": "Lena",
+   "merlot-noir": "Merlot",
+   "portugieser-blau": "Modrý Portugal",
+   "mopr": "Muškát Moravský",
+   "muscat-ottonel": "Muškát Ottonel",
+   "mueller-thurgau-weiss": "Müller Thurgau",
+   "neronet": "Neronet",
+   "neuburger": "Neuburské",
+   "palava": "Pálava",
+   "pinot-blanc": "Rulandské Bílé",
+   "pinot-noir": "Rulandské Modré",
+   "pinot-gris": "Rulandské Šedé",
+   "riesling-weiss": "Ryzlink Rýnský",
+   "welschriesling": "Ryzlink Vlašský",
+   "sauvignon-blanc": "Sauvignon",
+   "saint-laurent": "Svatovavřinecké",
+   "silvaner-gruen": "Sylvánské Zelené",
+   "veltliner-gruen": "Veltlínské Zelené",
+   "veltliner-fruehrot": "Veltlínské Červené Rané",
+   "veritas": "Veritas",
+   "zweigeltrebe-blau": "Zweigeltrebe"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
  },
  "styles": {
   "eu_categories": [
@@ -155,5 +194,24 @@
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
    }
   ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Liqueur wine Analytical characteristics Liqueur wine is a product which has an actual alcoholic strength of between 15 and 22% vol and a total alcoholic strength of at least 17% vol. The product must be obtained from grape must in fermentation or from wine for the addition of distillate from wine or from wine products and concentrated grape must. Liqueur wine may also be referred to as \"quality liqueur wine\" if it has been produced from grapes harvested in a vineyard suitable for quality wine of the specified regions which have been harvested in the same wine-growing region. The production of wine used in the production of quality liqueur wine must take place in the same wine-growing area where grapes have been harvested. Organoleptic characteristics: White liqueur wine White liqueur wine is characterized by fruity aromatic tones in the aroma and taste of wine. Fruit tones make the green apple, citrus fruit, raisins and honey tones. Aromatic tones in wine are affected by terroir conditions, especially climatic and soil conditions. In this type of wine there is often a higher content of residual sugar. The taste of wine is full, harmonious. The colour of the wine is yellow to golden. Pink liqueur wine Pink liqueur wine is a typical tone of matured forest fruit, especially forest strawberries and raspberries. The aromatic nature of the wine is related to the climatic conditions of the sub-region and in particular the duration of sunlight and the intensity of sunlight....",
+   "original": "Likérové víno Analytické vlastnosti Likérové víno je výrobek, který vykazuje skutečný obsah alkoholu v rozmezí 15-22 % objemových a celkový obsah alkoholu nejméně 17% objemových. Výrobek musí být získán z částečně zkvašeného hroznového moštu a nebo z vína za přídavku destilátu z vína nebo z produktů révy vinné a zahuštěného hroznového moštu. Likérové víno se může označit také jako „jakostní likérové víno“ jestliže bylo vyrobeno z vinných hroznů, sklizených na vinici vhodné pro jakostní víno stanovené oblasti, které byly sklizeny ve stejné vinařské oblasti. Výroba vína použitého k výrobě jakostního likérového vína musí proběhnout ve stejné vinařské oblasti, v níž byly sklizeny hrozny. Organoleptické vlastnosti: Bílé likérové víno Bílé likérové víno se vyznačuje ovocnými aromatickými tóny ve vůni a chuti vína. Z ovocných tóny jsou výrazné tóny zeleného jablka, citrusových plodů, hrozinek a medové tóny. Aromatické tóny ve víně jsou ovlivněné podmínkami terroir, zejména klimatickými a půdními podmínkami. V tomto typu vín se často objevuje vyšší obsah zbytkového cukru. Chuť vína je plná, harmonická. Barva vína je žlutá až zlatavá. Růžové likérové víno Růžové likérové víno je typické tóny vyzrálého lesního ovoce, zejména lesních jahod a malin. Aromatický charakter vína souvisí s klimatickými podmínkami podoblasti a zejména délce trvání slunečního svitu a intenzitě slunečního záření. …",
+   "lang": "cs",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-CZ-A0894",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-CZ-A0894_sd0.txt. Machine translation (Argos Translate, offline) of the official Czech text; the original is shown alongside."
+    }
+   ]
+  }
  }
 }

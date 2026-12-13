@@ -14,10 +14,20 @@
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
   },
   "governing_body": null,
-  "eu_protection_date": "2004-04-14"
+  "eu_protection_date": "2004-04-14",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
  },
  "identity_sources": [
   {
@@ -136,7 +146,7 @@
     "why": "not found in VIVC"
    }
   ],
-  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -145,8 +155,89 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A0798",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0798_sd0.txt."
    }
-  ]
+  ],
+  "spec_names": {
+   "aglianico": "Aglianico",
+   "albanello": "Albanello",
+   "alicante-henri-bouschet": "Alicante Bouschet",
+   "alicante-42205": "Alicante",
+   "ancellotta": "Ancellotta",
+   "ansonica": "Ansonica",
+   "barbera-nera": "Barbera",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "calabrese": "Calabrese",
+   "carignan-noir": "Carignano",
+   "carricante": "Carricante",
+   "catanese-nero": "Catanese Nero",
+   "catarratto-bianco-comune": "Catarratto Bianco Comune",
+   "catarratto-bianco-lucido": "Catarratto Bianco Lucido",
+   "chenin-blanc": "Chenin",
+   "ciliegiolo": "Ciliegiolo",
+   "planta-fina": "Damaschino",
+   "fiano": "Fiano",
+   "frappato-di-vittoria": "Frappato",
+   "gaglioppo": "Gaglioppo",
+   "glera": "Glera",
+   "garganega": "Grecanico Dorato",
+   "grillo": "Grillo",
+   "cot": "Malbech",
+   "malvasia-bianca": "Malvasia Bianca",
+   "malvasia-dubrovacka": "Malvasia Di Lipari",
+   "manzoni-bianco": "Manzoni Bianco",
+   "merlot-noir": "Merlot",
+   "mondeuse-noire": "Mondeuse",
+   "montepulciano": "Montepulciano",
+   "montonico-bianco": "Montonico Bianco",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "moscato-giallo": "Moscato Giallo",
+   "magliocco-dolce": "Nerello Cappuccio",
+   "nerello-mascalese": "Nerello Mascalese",
+   "nocera": "Nocera",
+   "perricone": "Perricone",
+   "manseng-petit-blanc": "Petit Manseng",
+   "verdot-petit": "Petit Verdot",
+   "pinot-blanc": "Pinot Bianco",
+   "pinot-noir": "Pinot Nero",
+   "riesling-weiss": "Riesling Renano",
+   "sangiovese": "Sangiovese",
+   "sauvignon-blanc": "Sauvignon",
+   "semillon": "Semillon",
+   "syrah": "Syrah",
+   "tannat": "Tannat",
+   "tempranillo-tinto": "Tempranillo",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "vermentino": "Vermentino",
+   "vernaccia-di-san-gimignano": "Vernaccia Di S. Giminiano",
+   "viognier": "Viognier",
+   "mueller-thurgau-weiss": "Mueller Thurgau",
+   "muscat-of-alexandria": "Zibibbo"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "catarratto-bianco-lucido",
+   "sangiovese",
+   "calabrese",
+   "cabernet-sauvignon",
+   "ansonica"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A0798",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0798_sd0.txt."
+  }
  },
  "styles": {
   "eu_categories": [
@@ -167,5 +258,41 @@
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
    }
   ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "“Santa Margherita di Belice” white, with the mention of the vine Catarratto, with the mention of the vine Grecanico. Short text description Color: glossy straw yellow or soft with green reflections; smell: delicate, fruity, characteristic, fragrant, fine, intense; taste: dry, harmonious, lively, fresh, full, characteristic, dry, with pleasant aromatic persistence. minimum total volume alcoholic strength: 10.50% vol extract not reducer minimum: 14.0 g/l General analytical characteristics Total maximum alcoholic strength (% vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.5 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): “Santa Margherita di Belice” with the mention of the vine Ansonica. Short text description Color: glossy straw yellow or soft with green reflections; smell: delicate, fruity, characteristic, fragrant, fine, intense; taste: dry, harmonious, lively, fresh, full, characteristic, dry, with pleasant aromatic persistence. ...",
+   "original": "“Santa Margherita di Belice” bianco, con la menzione del vitigno Catarratto, con la menzione del vitigno Grecanico. Breve descrizione testuale Colore: giallo paglierino lucido o tenue con riflessi verdognoli; odore: delicato, fruttato, caratteristico, fragrante, fine, intenso; sapore: secco, armonico, vivace, fresco, pieno, caratteristico, asciutto, con gradevole persistenza aromatica. titolo alcolometrico volumico totale minimo: 10,50% vol estratto non riduttore minimo: 14,0 g/l Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): “Santa Margherita di Belice” con la menzione del vitigno Ansonica. Breve descrizione testuale Colore: giallo paglierino lucido o tenue con riflessi verdognoli; odore: delicato, fruttato, caratteristico, fragrante, fine, intenso; sapore: secco, armonico, vivace, fresco, pieno, caratteristico, asciutto, con gradevole persistenza aromatica. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0798",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0798_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Santa Margerita di Belice The link with the geographical area delimited by the DOC “Santa Margherita di Belice” is compromised by the interaction between the environmental peculiarities (climbing area, landsliding and fertile, mild climate), the historical tradition and human factors (vitalizations, breeding forms, plant sets and traditional pruning systems), the practices related to the processing of wines, that are those consolidated in the area for the vines",
+   "original": "Santa Margerita di Belice Il legame con la zona geografica delimitata della DOC “Santa Margherita di Belice” è comprovato dall'interazione tra le peculiarità ambientali (zona collinare, terreni sgrondanti e fertili, clima mite), la tradizione storica e fattori umani (vitigni, forme di allevamento, sesti d’impianto e sistemi di potatura tradizionali), le pratiche relative all’elaborazione dei vini, che sono quelle consolidate in zona per la vinificazione in bianco e in rosso dei vini tranquilli, le tecniche produttive e la capacità imprenditoriale che permettono di ottenere le specifiche qualità delle tipologie dei vini DOC in questione.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0798",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0798_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
  }
 }

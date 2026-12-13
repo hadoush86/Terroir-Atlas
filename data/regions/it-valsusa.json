@@ -14,10 +14,20 @@
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
   },
   "governing_body": null,
-  "eu_protection_date": "2004-04-14"
+  "eu_protection_date": "2004-04-14",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
  },
  "identity_sources": [
   {
@@ -125,7 +135,7 @@
     "why": "ambiguous: [1543, 2826, 3251, 3626, 3736, 12830, 19014]"
    }
   ],
-  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -134,8 +144,81 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A1243",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1243_sd0.txt."
    }
-  ]
+  ],
+  "spec_names": {
+   "albarossa": "Albarossa",
+   "ancellotta": "Ancellotta",
+   "avana": "Avanà",
+   "avarengo": "Avarengo",
+   "baratuciat": "Baratuciat",
+   "barbera-nera": "Barbera",
+   "persan": "Becuet",
+   "brachetto": "Brachetto",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chatus": "Chatus",
+   "ciliegiolo": "Ciliegiolo",
+   "cornarea": "Cornarea",
+   "croatina": "Croatina",
+   "dolcetto": "Dolcetto",
+   "doux-d-henri": "Doux D'Henry",
+   "durasa": "Durasa",
+   "freisa": "Freisa",
+   "gamay-noir": "Gamay",
+   "gamba-rossa": "Gamba Rossa",
+   "grignolino": "Grignolino",
+   "lambrusca-di-alessandria": "Lambrusca Di Alessandria",
+   "malvasia-di-casorzo": "Malvasia Di Casorzo",
+   "malvasia-di-schierano": "Malvasia Di Schierano",
+   "malvasia-nera-lunga": "Malvasia Nera Lunga",
+   "merlot-noir": "Merlot",
+   "moscato-nero-di-acqui": "Moscato Nero Di Acqui",
+   "nebbiolo": "Nebbiolo",
+   "ner-d-ala": "Ner D'Ala",
+   "neretta-cuneese": "Neretta Cuneese",
+   "neretto-di-bairo": "Neretto Di Bairo",
+   "passau": "Passau",
+   "pelaverga": "Pelaverga",
+   "pelaverga-piccolo": "Pelaverga Piccolo",
+   "verdot-petit": "Petit Verdot",
+   "pinot-noir": "Pinot Nero",
+   "plassa": "Plassa",
+   "quagliano": "Quagliano",
+   "sangiovese": "Sangiovese",
+   "cellerina": "Slarina",
+   "syrah": "Syrah",
+   "teroldego": "Teroldego",
+   "uva-rara": "Uva Rara",
+   "uvalino": "Uvalino",
+   "vespolina": "Vespolina",
+   "bragat-rosa": "Bragat Rosa",
+   "montanera": "Montanera",
+   "ruche": "Ruche'"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "barbera-nera",
+   "avana",
+   "dolcetto",
+   "neretta-cuneese"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A1243",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1243_sd0.txt."
+  }
  },
  "styles": {
   "eu_categories": [
@@ -154,5 +237,41 @@
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
    }
   ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Brief description of the textual colour: ruby red more or less intense, sometimes with orange reflections; odor: intense, characteristic, vinous, with evident fruity notes; taste: dry, harmonious, acidulous, moderately tannic, sometimes with slight hint of wood; extract not reducer minimum 20,0 g/l. minimum total volume alcoholic strength: 11,00%vol General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 5.0 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter):",
+   "original": "Valsusa rosso anche novello Breve descrizione testuale colore: rosso rubino piu' o meno intenso, talvolta con riflessi aranciati; odore: intenso, caratteristico, vinoso, con evidenti note fruttate; sapore: asciutto, armonico, acidulo, moderatamente tannico, talvolta con lieve sentore di legno; estratto non riduttore minimo 20,0 g/l. titolo alcolometrico volumico complessivo minimo: 11,00%vol Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 5,0 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro):",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1243",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1243_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "DOC Valsusa The Susa Valley located in the western part of Piedmont has run EST – West, enjoys a precious microclimate sheltered from the cold winds of the North creating the optimal conditions to allow the cultivation of the vine over 850 meters high, unique condition in Piedmont. For the Chiomontina and Giaglionese community the cultivation of the vine has always been an important source of income with intense trade with France and the nearby city of Turin. A viticulture linked to tradition for geological and anthropic reasons but that is constantly renewed following the wine and wine innovations.",
+   "original": "DOC Valsusa La Valle di Susa situata nella parte occidentale del Piemonte ha decorso EST – Ovest, gode di un prezioso microclima al riparo dai venti freddi del Nord creando le condizioni ottimali per permettere la coltivazione della vite oltre gli 850 metri di altezza, condizione unica nel Piemonte. Per la comunità Chiomontina e Giaglionese la coltivazione della vite è sempre stata importante fonte di reddito con intensi scambi commerciali con la Francia e con la vicina città di Torino. Una viticoltura legata alla tradizione per motivi geologici e antropici ma che si rinnova costantemente seguendo le innovazioni viticole ed enologiche.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1243",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1243_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
  }
 }

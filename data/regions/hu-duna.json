@@ -17,7 +17,7 @@
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
   },
   "governing_body": null,
   "eu_protection_date": "2009-08-08"
@@ -110,7 +110,7 @@
     "why": "not found in VIVC"
    }
   ],
-  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 3 names in that list could not be matched to a variety in the atlas: Cabernet sauv., Ügyiratszám: PDO-HU-A1345-AM01, Cserszegi fűszeres.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -119,7 +119,76 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-HU-A1345",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-HU-A1345_sd0.txt."
    }
+  ],
+  "spec_names": {
+   "izsaki-sarfeher": "Arany Sárfehér",
+   "blauburger": "Blauburger",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "csaba-gyoengye": "Csabagyöngye",
+   "cserszegi-fueszeres": "Cserszegi Füszeres",
+   "ezerjo": "Ezerjó",
+   "muscat-hamburg": "Hamburgi Muskotály",
+   "irsai-oliver": "Irsai Oliver",
+   "kadarka-kek": "Kadarka",
+   "karat": "Karát",
+   "feteasca-regala": "Királyleányka",
+   "blaufraenkisch": "Kékfrankos",
+   "portugieser-blau": "Kékoportó",
+   "koevidinka": "Kövidinka",
+   "merlot-noir": "Merlot",
+   "nektar": "Nektár",
+   "welschriesling": "Olasz Rizling",
+   "muscat-ottonel": "Ottonel Muskotály",
+   "pinot-blanc": "Pinot Blanc",
+   "pinot-noir": "Pinot Noir",
+   "riesling-weiss": "Rajnai Rizling",
+   "mueller-thurgau-weiss": "Rizlingszilváni",
+   "sauvignon-blanc": "Sauvignon",
+   "pinot-gris": "Szürkebarát",
+   "savagnin-blanc": "Tramini",
+   "zefir": "Zefir",
+   "zweigeltrebe-blau": "Zweigelt",
+   "veltliner-gruen": "Zöld Veltelíni"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "zweigeltrebe-blau",
+   "veltliner-gruen",
+   "cabernet-franc",
+   "izsaki-sarfeher",
+   "ezerjo",
+   "blaufraenkisch",
+   "kadarka-kek",
+   "chardonnay-blanc",
+   "welschriesling",
+   "merlot-noir",
+   "mueller-thurgau-weiss",
+   "riesling-weiss",
+   "pinot-noir"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-HU-A1345",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-HU-A1345_sd0.txt."
+  },
+  "principal_unresolved": [
+   "Cabernet sauv.",
+   "Ügyiratszám: PDO-HU-A1345-AM01",
+   "Cserszegi fűszeres"
   ]
  },
  "styles": {
@@ -140,5 +209,41 @@
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
    }
   ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "White wines Short text description Fresh, fresh, fresh, medium-long taste, in the case of varietal tabor, fruit and flowers with fragrances, flavors, sugar content based on dry, semi-dry, semi-sweet or sweet wine. General analytical characteristics Maximum total alcoholic strength by weight: Minimum total 9 alcoholic strength (% w / w): Acid content in minimum total 3,5 tartaric acid (g / l): Maximum volatile acid content 16,67 (milliequivalents / litre): Maximum total sulphur dioxide content (mg / l): Rosenic wines Short description of Bessobol with fresh, sweet fruit odors, fruit flavours (raspberry, osipeach, cherry, currant, strawberries, etc.), possibly light wine with flowering flavourings, dry, semi-dry, f & eacute; des or sweet wine....",
+   "original": "Fehérborok Rövid szöveges leírás Friss, üde jellegu, közepesen hosszú ízu, fajtabor esetében a fajtára jellemzo gyümölcs és virág illatokkal, ízekkel, cukortartalma alapján száraz, félszáraz, félédes vagy édes bor. Általános analitikai jellemzők Maximális teljes alkoholtartalom (tömegszázalék): Minimális teljes 9 alkoholtartalom (tömegszázalék): Minimális teljes 3,5 borkősavtartalomban (g/l) kifejezve savtartalom: Maximális illósavtartalom 16,67 (milliekvivalens/liter): Maximális teljes kén-dioxid-tartalom (mg/l): Roséborok Rövid szöveges leírás Kékszolobol készült friss, üde gyümölcs illatokkal, gyümölcs ízekkel (málna, oszibarack, meggy, ribizli, szamóca stb.), esetleg virág aromákkal rendelkezo könnyed, élénk savakkal bíró friss bor, cukortartalma alapján száraz, félszáraz, f&eacute;lédes vagy édes bor. …",
+   "lang": "hu",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-HU-A1345",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-HU-A1345_sd0.txt. Machine translation (Argos Translate, offline) of the official Hungarian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Wine The environmental characteristics of the production site are essentially determined by the subterrestrial nature. The area has a large number of calcareous sand soils. Climate relations are defined by the continental climate. Consequently, the wines produced are usually of a rapid maturation, soft character and moderate alcoholic strength. Because of the ecological specificities, wine production is one of the most economical farming sectors in this region. During the production of wine, they aim to preserve the value of the grapes. Due to the climatic conditions and the characteristics of the sand soils, the general characteristic of wines is that they are elegant, fresh, fresh, and have a delicate acidity and have a medium long aftertaste.",
+   "original": "Bor A termőhely környezeti jellemzőit alapvetően az alföldi jelleg határozza meg. A terület zömén mésztartalmú homoktalajok találhatók. A klimatikus viszonyokat a kontinentális éghajlat határozza meg. Ebből következően a termelt borok általában gyorsan érnek, lágy karakterűek és mérsékelt alkoholtartalmúak. Az ökológiai sajátosságok miatt a szőlőtermesztés az egyik leggazdaságosabb művelési ág ezen a vidéken. A borkészítés során a szőlő értékeinek megőrzésére törekednek. A klimatikus viszonyok, valamint a homoktalajok sajátosságaiból adódóan a borok általános jellemzője, hogy elegáns megjelenésűek, frissek, üde jellegűek, finom savösszetételűek, közepesen hosszú utóízűek.",
+   "lang": "hu",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-HU-A1345",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-HU-A1345_sd0.txt. Machine translation (Argos Translate, offline) of the official Hungarian text; the original is shown alongside."
+    }
+   ]
+  }
  }
 }

@@ -17,10 +17,20 @@
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
   },
   "governing_body": null,
-  "eu_protection_date": "1982-12-31"
+  "eu_protection_date": "1982-12-31",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
  },
  "identity_sources": [
   {
@@ -132,7 +142,7 @@
     "why": "ambiguous: [121, 7136, 7271, 8086, 8478, 9557, 15675, 15685, 22902, 26671]"
    }
   ],
-  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 1 name in that list could not be matched to a variety in the atlas: Bovale Grande.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -141,7 +151,76 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A1167",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1167_sd0.txt."
    }
+  ],
+  "spec_names": {
+   "aglianico": "Aglianico",
+   "molinera": "Albaranzeuli Nero",
+   "alicante-henri-bouschet": "Alicante Bouschet",
+   "alicante-42205": "Alicante",
+   "ancellotta": "Ancellotta",
+   "barbera-nera": "Barbera",
+   "barbera-sarda": "Barbera Sarda",
+   "bombino-nero": "Bombino Nero",
+   "bovale": "Bovale",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "caddiu": "Caddiu",
+   "graciano": "Cagnulari",
+   "calabrese": "Calabrese",
+   "canaiolo-nero": "Canaiolo Nero",
+   "garnacha-tinta": "Cannonau",
+   "carignan-noir": "Carignano",
+   "croatina": "Croatina",
+   "dolcetto": "Dolcetto",
+   "gaglioppo": "Gaglioppo",
+   "cot": "Malbech",
+   "marzemino": "Marzemino",
+   "merlot-noir": "Merlot",
+   "monica-nera": "Monica",
+   "montepulciano": "Montepulciano",
+   "nebbiolo": "Nebbiolo",
+   "nieddera": "Nieddera",
+   "nieddu-mannu": "Nieddu Mannu",
+   "pascale-di-cagliari": "Pascale",
+   "pinot-noir": "Pinot Nero",
+   "primitivo": "Primitivo",
+   "refosco-dal-peduncolo-rosso": "Refosco Dal Peduncolo Rosso",
+   "sangiovese": "Sangiovese",
+   "syrah": "Syrah",
+   "teroldego": "Teroldego",
+   "fiudedda": "Fiudedda",
+   "giro-nero": "Giro'",
+   "gregu-nieddu": "Gregu Nieddu",
+   "medrulinu": "Medrulinu",
+   "nera-del-ponte": "Nera Del Ponte",
+   "sciaccarello": "Niedda Carta",
+   "nigheddu-polchinu": "Nigheddu Polchinu",
+   "procu-nieddu": "Procu Nieddu",
+   "saluda-e-passa": "Saluda E Passa"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "bovale"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A1167",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1167_sd0.txt."
+  },
+  "principal_unresolved": [
+   "Bovale Grande N"
   ]
  },
  "styles": {
@@ -162,5 +241,41 @@
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
    }
   ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Sample of Terralba or Terralba -category wine Short text description More or less light ruby red, intense ruby red. Intense smell. Dry taste, wise, full, characteristic. Minimum total volume alcoholic strength varies from 12 % vol. to 13 % vol. according to the types. Minimum non-reducer extract varies from 18 g/l to 26 g/l according to the types. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.5 grams per litre expressed in tartaric acid Maximum volatile acidity (in milliquivalents per liter): Maximum sulphur dioxide (in milligrams per liter):",
+   "original": "Campidano di Terralba o Terralba -categoria vino Breve descrizione testuale Colore rosso rubino più o meno chiaro, rosso rubino intenso. Odore intenso. Sapore asciutto, sapido, pieno, caratteristico. Titolo alcolometrico volumico totale minimo varia da 12 % vol. a 13 % vol. secondo le tipologie. Estratto non riduttore minimo varia da 18 g/l a 26 g/l secondo le tipologie. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro):",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1167",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1167_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Campidano di Terralba o Terralba Western center area of hill and plain of Sardinia. Complex substrates, alluvial, with sea sediment alternating with magmes and debris. The presence of viticulture dating back to the nuragic era. Typical Mediterranean climate, rainy winters, warm and dry summers. Common breeding forms: guyot and tree. Soleization, thermal excursions and solar radiation allow the regular maturation of the grapes and the exaltation of the aromas in the wine Typical wines with analytical and organoleptic characteristics, influenced by the geographical environment, the soils of origin and the human factor in the forms of breeding, techniques of processing grapes and processing wines.",
+   "original": "Campidano di Terralba o Terralba Zona centro occidentale di collina e pianura della Sardegna. Substrati complessi, alluvionali, con sedimenti marini alternati a magmi e detriti. La presenza della viticoltura risalente all’epoca nuragica. Clima mediterraneo tipico, inverni piovosi, estati calde e asciutte. Forme di allevamento più diffuse: guyot e alberello. Soleggiamento, escursioni termiche e radiazione solare consentono la maturazione regolare delle uve e l’esaltazione degli aromi nel vino Vini tipici con caratteristiche analitiche ed organolettiche proprie, influenzate dall’ambiente geografico, dai suoli di origine e dal fattore umano nelle forme di allevamento, tecniche di lavorazione uve ed elaborazione vini.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1167",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1167_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
  }
 }

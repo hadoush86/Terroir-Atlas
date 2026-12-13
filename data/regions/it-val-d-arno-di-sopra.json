@@ -17,13 +17,23 @@
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
   },
   "governing_body": null,
   "eu_protection_date": "2011-12-23",
   "other_register_ids": [
    "PDO-IT-A1497-AM03"
-  ]
+  ],
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
  },
  "identity_sources": [
   {
@@ -184,7 +194,7 @@
     "why": "ambiguous: [12953, 12963, 22304, 22710, 25001]"
    }
   ],
-  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -193,8 +203,127 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A1497",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1497_sd0.txt."
    }
-  ]
+  ],
+  "spec_names": {
+   "albana-bianca": "Albana",
+   "albarola": "Albarola",
+   "alicante-henri-bouschet": "Alicante Bouschet",
+   "alicante-42205": "Alicante",
+   "ancellotta": "Ancellotta",
+   "ansonica": "Ansonica",
+   "barbera-nera": "Barbera",
+   "barsaglina": "Barsaglina",
+   "biancone": "Biancone",
+   "bonamico": "Bonamico",
+   "bracciola-nera": "Bracciola Nera",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "calabrese": "Calabrese",
+   "caloria": "Caloria",
+   "canaiolo-nero": "Canaiolo Nero",
+   "canina-nera": "Canina Nera",
+   "carignan-noir": "Carignano",
+   "chardonnay-blanc": "Chardonnay",
+   "ciliegiolo": "Ciliegiolo",
+   "clairette-blanche": "Clairette",
+   "colombana-nera": "Colombana Nera",
+   "abrusco": "Colorino",
+   "durella": "Durella",
+   "fiano": "Fiano",
+   "foglia-tonda": "Foglia Tonda",
+   "gamay-noir": "Gamay",
+   "terzi-1": "Gratena",
+   "grechetto-bianco": "Grechetto",
+   "greco": "Greco",
+   "groppello-di-mocasina": "Groppello Di S. Stefano",
+   "groppello-gentile": "Groppello Gentile",
+   "bruni-54": "Incrocio Bruni 54",
+   "lambrusco-maestri": "Lambrusco Maestri",
+   "rollo": "Livornese Bianca",
+   "cot": "Malbech",
+   "malvasia-bianca-di-candia": "Malvasia Bianca Di Candia",
+   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
+   "malvasia-istriana": "Malvasia Istriana",
+   "malvasia-nera-di-brindisi": "Malvasia Nera Di Brindisi",
+   "sciaccarello": "Mammolo",
+   "manzoni-bianco": "Manzoni Bianco",
+   "marsanne": "Marsanne",
+   "mazzese": "Mazzese",
+   "merlese": "Merlese",
+   "merlot-noir": "Merlot",
+   "mondeuse-noire": "Mondeuse",
+   "montepulciano": "Montepulciano",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "orpicchio": "Orpicchio",
+   "manseng-petit-blanc": "Petit Manseng",
+   "pinot-blanc": "Pinot Bianco",
+   "pinot-noir": "Pinot Nero",
+   "pollera-nera": "Pollera Nera",
+   "sangiovese": "Prugnolo Gentile",
+   "rebo": "Rebo",
+   "refosco-dal-peduncolo-rosso": "Refosco Dal Peduncolo Rosso",
+   "welschriesling": "Riesling Italico",
+   "riesling-weiss": "Riesling Renano",
+   "roussanne": "Roussanne",
+   "roussin": "Roussin",
+   "sagrantino": "Sagrantino",
+   "maiolica": "Sanforte",
+   "sauvignon-blanc": "Sauvignon",
+   "schiava-gentile": "Schiava Gentile",
+   "semillon": "Semillon",
+   "syrah": "Syrah",
+   "tempranillo-tinto": "Tempranillo",
+   "teroldego": "Teroldego",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "verdea": "Verdea",
+   "verdicchio-bianco": "Verdicchio Bianco",
+   "vermentino": "Vermentino",
+   "vermentino-nero": "Vermentino Nero",
+   "vernaccia-di-san-gimignano": "Vernaccia Di S. Giminiano",
+   "viognier": "Viognier",
+   "carmenere": "Carmenere",
+   "cesanese-d-affile": "Cesanese D Affile",
+   "gralima": "Gralima",
+   "grand-noir": "Grand Noir",
+   "muscat-hamburg": "Moscato D Amburgo",
+   "monastrell": "Mourvedre",
+   "mueller-thurgau-weiss": "Mueller Thurgau",
+   "nocchianello-peloso-a-spiga-di-granturco": "Nocchianello Bianco",
+   "nocchianello-nero": "Nocchianello Nero"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "canaiolo-nero",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "ciliegiolo",
+   "chardonnay-blanc",
+   "merlot-noir",
+   "malvasia-nera-di-brindisi",
+   "malvasia-bianca-lunga",
+   "syrah",
+   "sauvignon-blanc",
+   "sangiovese",
+   "trebbiano-toscano",
+   "montepulciano"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A1497",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1497_sd0.txt."
+  }
  },
  "styles": {
   "eu_categories": [
@@ -217,5 +346,41 @@
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
    }
   ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Vald’Arno di Sopra or Valdarno di Sopra bianco, also with reference to Chardonnay and Sauvignon vines Short description of the text color: straw yellow more or less intense; smell: fine and delicate; intense, fruity and floral in Chardonnay wine; taste: dry, harmonious; Minimum total volume alcoholic strength (% vol)Bianco 11,50 Chardonnay and Sauvignon 12,00; Extract not reduced minimum (g/l)18,00 General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4,50 in grams per liter expressed in tartaric acid Maximum volatile acid 18,00 (in mln equivalents per liter): Maximum sulphur dioxide (in milligrams per liter): Vald’Arno di Sopra or Valdarno di Sopra quality white sparkling wine Short description of textual color: straw yellow; smell: fine, delicate; foam: fine and persistent taste: from extra-brut to demi-sec, fruity, harmonic, pleasant alcoholic strength total volume minimum (% vol) 11,00; extract not reducer minimum (g/l)18,00 Minimum actual alcoholic strength (% vol): Minimum total acidity: 5,00 in grams per liter expressed in tartaric acid Maximum volatile acid 18,00 (in milliquivalent per liter): Maximum sulphur dioxide...",
+   "original": "Vald’Arno di Sopra o Valdarno di Sopra bianco, anche con riferimento ai vitigni Chardonnay e Sauvignon Breve descrizione testuale colore: giallo paglierino più o meno intenso; odore: fine e delicato; intenso, fruttato e floreale nel vino Chardonnay; sapore: secco, armonico; Titolo alcolometrico volumico totale minimo (% vol)Bianco 11,50 Chardonnay e Sauvignon 12,00; Estratto non riduttore minimo (g/l)18,00 Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,50 in grammi per litro espresso in acido tartarico Acidità volatile massima 18,00 (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Vald’Arno di Sopra o Valdarno di Sopra bianco spumante di qualità Breve descrizione testuale colore: giallo paglierino; odore: fine, delicato; spuma: fine e persistente sapore: da extra-brut a demi-sec, fruttato, armonico, piacevole Titolo alcolometrico volumico totale minimo (% vol) 11,00; Estratto non riduttore minimo (g/l)18,00 Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 5,00 in grammi per litro espresso in acido tartarico Acidità volatile massima 18,00 (in milliequivalenti per litro): Tenore massimo di anidride solforosa  …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1497",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1497_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "DOC \"Val d'Arno di Sopra\" or \"Valdarno di Sopra\" The area enjoys special horographic and climatic conditions that, together with human intervention, give rise to wines of great quality. There are still evident traces of the Roman roads with the borders of the vineyards, first Etruscan, and the dry terraces of medieval times along the streets of the pilgrims to Rome. The ban (1716) of Cosimo III de' Medici indicated Vald’Arno as a quality wine production area. After the period of the oil, there was a great development with the experimentation of different and new vines. From the 70s of the 20th century, wines of recognized international excellence were born. This led to the birth of the name.",
+   "original": "DOC \"Val d'Arno di Sopra\" o \"Valdarno di Sopra\" La zona gode di particolari condizioni orografiche e climatiche che, unite all’intervento dell’uomo, danno origine a vini di grande qualità. Sono ancora evidenti i tracciati delle strade romane con accanto i confini delle vigne, prima etrusche, e i terrazzamenti a secco di epoca medievale lungo le vie dei pellegrini verso Roma. Il bando (1716) di Cosimo III de' Medici indicava il Vald’Arno come area di produzione di vino di qualità. Dopo il periodo dell’oidio, vi fu un grande sviluppo con la sperimentazione di diversi e nuovi vitigni. A partire dagli anni ’70 del XX sec. sono nati vini di riconosciuta eccellenza internazionale. Questo ha portato alla nascita della denominazione.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1497",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1497_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
  }
 }

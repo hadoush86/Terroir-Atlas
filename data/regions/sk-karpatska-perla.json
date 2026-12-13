@@ -14,7 +14,7 @@
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
   },
   "governing_body": null,
   "eu_protection_date": "2011-12-30"
@@ -107,7 +107,7 @@
     "why": "ambiguous: [10797, 12609]"
    }
   ],
-  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 1 name in that list could not be matched to a variety in the atlas: 10 Tramín červený.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -116,7 +116,70 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-SK-A1598",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-SK-A1598_sd0.txt."
    }
+  ],
+  "spec_names": {
+   "odesskii-chernyi": "Alibernet",
+   "andre": "André",
+   "aurelius": "Aurelius",
+   "bouvier": "Bouvierovo Hrozno",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "devin": "Devín",
+   "feteasca-alba": "Dievcie Hrozno",
+   "dunaj": "Dunaj",
+   "feteasca-regala": "Feteasca Regala",
+   "blaufraenkisch": "Frankovka Modra",
+   "irsai-oliver": "Irsai Oliver",
+   "portugieser-blau": "Modrý Portugal",
+   "mopr": "Muškát Moravský",
+   "muscat-ottonel": "Muškát Ottonel",
+   "mueller-thurgau-weiss": "Müller Thurgau",
+   "neronet": "Neronet",
+   "neuburger": "Neuburské",
+   "palava": "Pálava",
+   "riesling-weiss": "Rizling Rýnsky",
+   "welschriesling": "Rizling Vlasský",
+   "pinot-blanc": "Rulandské Biele",
+   "pinot-noir": "Rulandské Modré",
+   "pinot-gris": "Rulandské Šedé",
+   "sauvignon-blanc": "Sauvignon",
+   "silvaner-gruen": "Silvánske Zelené",
+   "saint-laurent": "Svatovavřinecké",
+   "veltliner-fruehrot": "Veltlínske Cervené Skoré",
+   "veltliner-gruen": "Veltlínské Zelené",
+   "zweigeltrebe-blau": "Zweigeltrebe"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "feteasca-alba",
+   "cabernet-sauvignon",
+   "riesling-weiss",
+   "pinot-blanc",
+   "saint-laurent",
+   "mueller-thurgau-weiss",
+   "blaufraenkisch",
+   "welschriesling",
+   "veltliner-gruen"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-SK-A1598",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-SK-A1598_sd0.txt."
+  },
+  "principal_unresolved": [
+   "10 Tramín červený"
   ]
  },
  "styles": {
@@ -137,5 +200,24 @@
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
    }
   ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Carpathian pearl Analytical characteristics: At normal pressure and temperature, a liquid mixture of water (at least 80% by volume), ethanol (at least 8% by volume) and other substances containing less than 1% by volume, in particular: glycerol, organic acids such as tartaric acid, lactic acid, succinic acid, unfermentable carbohydrates, minerals such as calcium, chlorides, magnesium, potassium, phosphates, sulphates, tanning and dyes, volatile acids (primarily acetic acid), nitrogen compounds, esters, aldehydes and higher alcohols (primarily n-propyl alcohol, isobutyl alcohol, isoamyl alcohol, amyl alcohol) and also trace amounts of vitamins (primarily thiamine, riboflavine, pyridoxine, pantothenic acid, nicotinic acid, vitamins C and P). For semi-sparkling wines, a solution containing dissolved carbon dioxide. The presence of larger live cultures of yeasts and bacteria is undesirable Organoleptic characteristics: Colour - depending on the variety: white wines - light shades of yellow and green, rosé wines - pink, orange-pink; red wines - red, red-violet, red-brown;",
+   "original": "Karpatská perla Analytické vlastnosti: Pri normálnom tlaku a teplote číra kvapalná zmes vody (najmenej 80% objemu), etanolu (najmenej 8% objemu) a ďalších látok s obsahom menej ako 1% objemu, najmä: glycerolu, organických kyselín ako kyselina vínna, kyselina mliečna, kyselina jantárová, neskvasiteľných sacharidov, minerálov ako vápnik, chloridy, horčík, draslík, fosfáty, sírany, trieslovín a farbív, prchavých kyselín (predovšetkým kyseliny octovej), dusíkatých zlúčenín, esterov, aldehydov a vyšších alkoholov (predovšetkým n-propylakohol, izobutylalkohol, izoamylalkohol, amylalkohol) a taktiež stopových množstiev vitamínov (najmä tiamínu, riboflavínu, pyridoxínu, kyseliny pantoténovej, kyseliny nikotínovej, vitamínov C a P). V prípade perlivých vín roztok s obsahom rozpusteného oxidu uhličitého. Prítomnosť väčších živých kultúr kvasiniek a baktérií je nežiaduca Organoleptické vlastnosti: Farba – v závislosti od odrody: biele vína – svetlé odtiene žltej a zelenej farby, ružové vína – ružová, oranžovoružová; červené vína – červená, červenofialová, červenohnedá;",
+   "lang": "sk",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-SK-A1598",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-SK-A1598_sd0.txt. Machine translation (Argos Translate, offline) of the official Slovak text; the original is shown alongside."
+    }
+   ]
+  }
  }
 }

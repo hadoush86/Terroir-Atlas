@@ -14,7 +14,7 @@
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
   },
   "governing_body": null,
   "eu_protection_date": "2006-01-26"
@@ -38,5 +38,254 @@
    "boundary",
    "all content groups"
   ]
+ },
+ "grapes": {
+  "permitted": [
+   "zweigeltrebe-blau",
+   "veltliner-gruen",
+   "zenit",
+   "cabernet-franc",
+   "bianca",
+   "generosa",
+   "ezerjo",
+   "ezerfuertue",
+   "feteasca-regala",
+   "portugieser-blau",
+   "blaufraenkisch",
+   "karat",
+   "kadarka-kek",
+   "irsai-oliver",
+   "harslevelue",
+   "cserszegi-fueszeres",
+   "chardonnay-blanc",
+   "welschriesling",
+   "nero",
+   "nektar",
+   "muscat-ottonel",
+   "merlot-noir",
+   "medina",
+   "koevidinka",
+   "pinot-gris",
+   "sauvignon-blanc",
+   "savagnin-blanc",
+   "mueller-thurgau-weiss",
+   "riesling-weiss",
+   "pozsonyi",
+   "pinot-noir",
+   "pinot-blanc"
+  ],
+  "unresolved": [
+   {
+    "name": "Zala gyöngye",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Cabernet sauv",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Aletta",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Csillám",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Orpheus",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Odüsszeusz",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Kunleány",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   },
+   {
+    "name": "Pölöskei muskotály",
+    "why": "no exact match to a VIVC prime name in the atlas grape list"
+   }
+  ],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 10 names in that list could not be matched to a variety in the atlas: Cabernet sauv., Ügyiratszám: PGI-HU-A1342-AM01, Aletta, Ezerfürtű, Csillám, Cserszegi fűszeres and others.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-HU-A1342",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-HU-A1342_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-HU-A1342",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-HU-A1342_sd0.txt."
+   }
+  ],
+  "principal": [
+   "zweigeltrebe-blau",
+   "veltliner-gruen",
+   "zenit",
+   "zala-gyoengye",
+   "cabernet-franc",
+   "bianca",
+   "generosa",
+   "ezerjo",
+   "feteasca-regala",
+   "portugieser-blau",
+   "blaufraenkisch",
+   "karat",
+   "kadarka-kek",
+   "jubileum-75",
+   "irsai-oliver",
+   "harslevelue",
+   "chardonnay-blanc",
+   "welschriesling",
+   "nero",
+   "nektar",
+   "muscat-ottonel",
+   "merlot-noir",
+   "medina",
+   "koevidinka",
+   "pinot-gris",
+   "sauvignon-blanc",
+   "savagnin-blanc",
+   "mueller-thurgau-weiss",
+   "riesling-weiss",
+   "pozsonyi",
+   "poeloeske-muskotaly",
+   "pinot-noir",
+   "pinot-blanc"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-HU-A1342",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-HU-A1342_sd0.txt."
+  },
+  "principal_unresolved": [
+   "Cabernet sauv.",
+   "Ügyiratszám: PGI-HU-A1342-AM01",
+   "Aletta",
+   "Ezerfürtű",
+   "Csillám",
+   "Cserszegi fűszeres",
+   "Orpheus",
+   "Odüsszeusz",
+   "Kunleány",
+   "Kunleány"
+  ],
+  "spec_names": {
+   "zweigeltrebe-blau": "Zweigelt",
+   "veltliner-gruen": "Zöld veltelini",
+   "zenit": "Zenit",
+   "zala-gyoengye": "Zala gyöngye",
+   "cabernet-franc": "Cabernet franc",
+   "bianca": "Bianca",
+   "generosa": "Generosa",
+   "ezerjo": "Ezerjó",
+   "feteasca-regala": "Királyleányka",
+   "portugieser-blau": "Kékoportó",
+   "blaufraenkisch": "Kékfrankos",
+   "karat": "Karát",
+   "kadarka-kek": "Kadarka",
+   "jubileum-75": "Jubileum 75",
+   "irsai-oliver": "Irsai Olivér",
+   "harslevelue": "Hárslevelű",
+   "chardonnay-blanc": "Chardonnay",
+   "welschriesling": "Olasz rizling",
+   "nero": "Néró",
+   "nektar": "Nektár",
+   "muscat-ottonel": "Muscat ottonel",
+   "merlot-noir": "Merlot",
+   "medina": "Medina",
+   "koevidinka": "Kövidinka",
+   "pinot-gris": "Szürkebarát",
+   "sauvignon-blanc": "Sauvignon blanc",
+   "savagnin-blanc": "Tramini",
+   "mueller-thurgau-weiss": "Rizlingszilváni",
+   "riesling-weiss": "Rajnai rizling",
+   "pozsonyi": "Pozsonyi fehér",
+   "poeloeske-muskotaly": "Pölöskei muskotály",
+   "pinot-noir": "Pinot noir",
+   "pinot-blanc": "Pinot blanc"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/hu/hu-duna-tisza-kozi.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   19.40864,
+   46.97844
+  ],
+  "bbox": [
+   18.68843,
+   45.90521,
+   21.02832,
+   48.05825
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (HU333 Csongrád, HU331 Bács-Kiskun, HU322 Jász-Nagykun-Szolnok, HU102 Pest). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-HU-A1342",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-HU-A1342_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2013, 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "White wines Short text description Fresh, fresh, fresh, medium-long, in the case of varietal powder, the fruit and flowers typical of the variety with smells and flavors. Dry, semi-dry, semi-sweet or sweet wine. General analytical characteristics Maximum total alcoholic strength by weight: Minimum total 8 alcoholic strength (% w / w): Acid content in minimum total 3,5 tartaric acid (g / l): Maximum volatile acid content 16,67 (milliequivalents / litre): Maximum total sulphur dioxide content (mg / l): Rosenic wines Short description of fresh, fresh, fresh fruit of blue grapes with odour of fruit (raspberries, peaches, sour cherries, currants, strawberries, etc.), or light wine with flower aromas, with vivid acids. Dry, semi-dry, semi-sweet or sweet wine. General analytical characteristics Maximum total alcoholic strength by weight: Minimum total 8 alcoholic strength (% w / w): Acid content in minimum total 3,5 tartaric acid (g / l): Maximum volatile acid content 13,33 (milliequivalents / litre): Maximum total sulphur dioxide content (mg / l): Siller wines Brief description For wood wines, typical odours, flavours, prepared acids, semi-separated wines, tempered wines on a basis of the mating rate of varieties, temperate wine. Dry, semi-dry, semi-sweet or sweet wine....",
+   "original": "Fehérborok Rövid szöveges leírás Friss, üde jellegű, közepesen hosszú ízű, fajtabor esetében a fajtára jellemző gyümölcs és virág illatokkal, ízekkel. Száraz, félszáraz, félédes vagy édes bor. Általános analitikai jellemzők Maximális teljes alkoholtartalom (tömegszázalék): Minimális teljes 8 alkoholtartalom (tömegszázalék): Minimális teljes 3,5 borkősavtartalomban (g/l) kifejezve savtartalom: Maximális illósavtartalom 16,67 (milliekvivalens/liter): Maximális teljes kén-dioxid-tartalom (mg/l): Roséborok Rövid szöveges leírás Kékszőlőből készült friss, üde gyümölcs illatokkal, gyümölcs ízekkel (málna, őszibarack, meggy, ribizli, szamóca stb.), esetleg virág aromákkal rendelkező könnyed, élénk savakkal bíró friss bor. Száraz, félszáraz, félédes vagy édes bor. Általános analitikai jellemzők Maximális teljes alkoholtartalom (tömegszázalék): Minimális teljes 8 alkoholtartalom (tömegszázalék): Minimális teljes 3,5 borkősavtartalomban (g/l) kifejezve savtartalom: Maximális illósavtartalom 13,33 (milliekvivalens/liter): Maximális teljes kén-dioxid-tartalom (mg/l): Sillerborok Rövid szöveges leírás Fajtaborok esetében a fajtára jellemző illatok, ízek, lekerekedett savakkal, házasított borok esetében a fajták házasítási arányától függő jelleggel, mérsékelt tannintartalommal, testességgel rendelkező borok. Száraz, félszáraz, félédes vagy édes bor. …",
+   "lang": "hu",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-HU-A1342",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-HU-A1342_sd0.txt. Machine translation (Argos Translate, offline) of the official Hungarian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Wine The environmental characteristics of the production site are essentially determined by the subterrestrial nature. The altitude in most areas is less than 150 m. The area has a large number of calcareous sand soils. The climate of the production site is defined by the continental climate. Due to the large geographical extent of the site, it has great traditions in the area of grape and wine culture. The ecological environment has a significant impact on the characteristics of wines, mainly due to sand soil. The wines of the place of production are mainly suitable for shorter maturation, each year they are rich in alcohol, usually light, with low acid content.",
+   "original": "Bor A termőhely környezeti jellemzőit alapvetően az alföldi jelleg határozza meg. A tengerszintfeletti magasság a területek többségén 150 m-nél kisebb. A terület zömén mésztartalmú homoktalajok találhatók. A termőhely klimatikus viszonyait a kontinentális éghajlat határozza meg. A termőhely nagy földrajzi kiterjedése miatt nagy hagyományokkal rendelkezik a szőlő és borkultúra területén. Az ökológiai környezet -elsősorban a homoktalajnak köszönhetően -jelentős hatással van a borok jellemzőire. A termőhely borai elsősorban rövidebb érlelésre alkalmasak, egyes évjáratokban alkoholban gazdagok, általában könnyűek, alacsony savtartalmuk.",
+   "lang": "hu",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-HU-A1342",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-HU-A1342_sd0.txt. Machine translation (Argos Translate, offline) of the official Hungarian text; the original is shown alongside."
+    }
+   ]
+  }
  }
 }

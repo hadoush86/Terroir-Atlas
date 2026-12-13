@@ -14,13 +14,23 @@
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
   },
   "governing_body": null,
   "eu_protection_date": "2006-02-17",
   "other_register_ids": [
    "PDO-IT-A0449-AM04"
-  ]
+  ],
+  "national_tier": "DOCG",
+  "tier_note": "Denominazione di origine controllata e garantita, Italy's top tier; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
  },
  "identity_sources": [
   {
@@ -85,7 +95,7 @@
    "sangiovese"
   ],
   "unresolved": [],
-  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -94,8 +104,33 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A0449",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0449_sd0.txt."
    }
-  ]
+  ],
+  "spec_names": {
+   "montepulciano": "Montepulciano",
+   "sangiovese": "Sangiovese"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "montepulciano",
+   "sangiovese"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A0449",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0449_sd0.txt."
+  }
  },
  "styles": {
   "eu_categories": [
@@ -116,5 +151,41 @@
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
    }
   ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Cònero Short text description The Cònero DOP wines are of ruby red colour; the smell is pleasing and vinous; the aroma is harmonious, dry and rich in body. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.50 in grams per litre expressed in tartaric acid Maximum volatile acidity (in mln) Maximum sulphur dioxide (in milligrams per liter):",
+   "original": "Cònero Breve descrizione testuale I vini Cònero DOP sono di colore rosso rubino; all'odore sono gradevoli e vinosi; al sapore armonici, asciutti e ricchi di corpo. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,50 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro):",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0449",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0449_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Cònero The influence of human factors in the production area of the DOP Cònero wine was fundamental in the ampelographic choice of the vines, in the evolution of techniques of cultivation of the vine and wine making, in fact; traces of viticulture and enology since the 10th century A.C. as testified in different ancient writings. The interaction of them with the unique and unique natural factors of the area characterized above all by the presence of Monte Cònero, where the Montepulciano and Sangiovese vineyards find their ideal area of cultivation and make the Cònero DOP wines have unique analytical and organoleptic characteristics and not reproducible in other places.",
+   "original": "Cònero L'influenza dei fattori umani nell'area di produzione del vino DOP Cònero è stata fondamentale nella scelta ampelografica dei vitigni, nell'evoluzione delle tecniche di coltivazione della vite e delle pratiche enologiche, infatti; si hanno tracce di viticoltura ed enologia sin dal X secolo A.C.come testimoniato in diversi scritti antichi.L'interazione di essi con i particolarissimi ed unici fattori naturali dell'area caratterizzati soprattutto dalla presenza del Monte Cònero, dove i vitigni Montepulciano e Sangiovese trovano il loro ideale areale di coltivazione e fanno si che i vini Cònero DOP abbiano caratteristiche analitiche ed organolettiche uniche e non riproducibili in altri luoghi.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0449",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0449_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
  }
 }

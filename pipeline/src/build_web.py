@@ -2,15 +2,16 @@
 
 - globe/bmng-july-{4096,2048}.jpg  NASA Blue Marble Next Generation, true colour, July 2004 (public domain).
 - countries.geojson   in-scope countries only (simplified Natural Earth 10m), with status. Excluded countries
-                      (US, ES, AU) are not drawn or listed at all.
+                      (US, ES, AU, IL) are not drawn or listed at all.
 - regions.json        one record per region: id, names, country, level, centroid, bbox, tile flag.
 - search.json         countries, regions (local, translit, alt names) and grapes (display + searchable VIVC synonyms).
-- tiles/<id>/         web tiles: height.webp (lossless, RGB-packed uint16 dm, exact in browsers), image.webp, soil.png,
+- tiles/<id>/         web tiles: height.webp (lossless, exact; encoding in tile_codec.py), image.webp, soil.png,
                       mask.png, vineyards.png, meta.json (trimmed). Max 2048 px heights and imagery.
 """
 import json
 import pathlib
 import shutil
+import sys
 import unicodedata
 
 import numpy as np
@@ -19,6 +20,9 @@ import shapefile
 import yaml
 from PIL import Image
 from shapely.geometry import mapping, shape
+
+sys.path.insert(0, str(pathlib.Path(__file__).parent))
+import tile_codec  # noqa: E402
 
 Image.MAX_IMAGE_PIXELS = None
 ROOT = pathlib.Path(__file__).resolve().parents[2]
@@ -53,22 +57,27 @@ def globe():
         "publisher": "NASA Earth Observatory (Reto Stöckli), public domain"}, indent=1))
 
 
+NO_WINE = ("viticulture_only", "historical_wine")  # no current wine production: kept in data/countries.json, left out of the app
+
+
 def countries():
-    cs = {c["iso2"]: c for c in json.loads((DATA / "countries.json").read_text())}
+    cs = {c["iso2"]: c for c in json.loads((DATA / "countries.json").read_text()) if c["status"] not in NO_WINE}
     r = shapefile.Reader(str(RAW / "ne" / "ne_10m_admin_0_countries.shp"))
-    feats, geoms = [], {}
+    feats, geoms, lab = [], {}, {}
     for sr in r.iterShapeRecords():
         d = sr.record.as_dict()
         iso = d["ISO_A2_EH"] if d["ISO_A2_EH"] not in ("-99", None) else d["ISO_A2"]
         if iso in EXCL or iso not in cs:
             continue
         g = shape(sr.shape.__geo_interface__).buffer(0)
+        if iso not in lab or g.area > lab[iso][0]:  # Natural Earth label point and rank of the main record
+            lab[iso] = (g.area, round(d["LABEL_X"], 2), round(d["LABEL_Y"], 2), d["LABELRANK"])
         geoms[iso] = geoms[iso].union(g) if iso in geoms else g
     for iso, g in geoms.items():
         c = cs[iso]
         g = g.simplify(0.03, preserve_topology=True)
         feats.append({"type": "Feature", "properties": {"iso": iso, "name": c["name"]["en"], "local": c["name"]["local"],
-                      "status": c["status"]}, "geometry": json.loads(json.dumps(mapping(g)), parse_float=lambda x: round(float(x), 3))})
+                      "status": c["status"], "lbl": list(lab[iso][1:])}, "geometry": json.loads(json.dumps(mapping(g)), parse_float=lambda x: round(float(x), 3))})
     missing = sorted(set(cs) - set(geoms))
     (WEB / "countries.geojson").write_text(json.dumps({"type": "FeatureCollection", "features": feats,
         "attribution": "Natural Earth (public domain)", "no_polygon": missing}, separators=(",", ":"), ensure_ascii=False))
@@ -80,6 +89,29 @@ def countries():
                     "oiv": c["oiv"], "sources": c["sources"]})
     (WEB / "countries.json").write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")))
     print("countries:", len(feats), "polygons; without NE polygon:", missing)
+    countries_q()
+
+
+def countries_q():
+    """countries.q.json: the same outlines as countries.geojson, as integer deltas in thousandths of a degree (the
+    geojson already rounds to 3 decimals, so this is exact). About 40 % smaller gzipped (audit item 12); the app
+    decodes it in globe.js (decodeCountries)."""
+    g = json.loads((WEB / "countries.geojson").read_text())
+
+    def enc(ring):
+        out, px, py = [], 0, 0
+        for x, y in ring:
+            ix, iy = round(x * 1000), round(y * 1000)
+            out += [ix - px, iy - py]
+            px, py = ix, iy
+        return out
+    feats = []
+    for f in g["features"]:
+        gm = f["geometry"]
+        polys = gm["coordinates"] if gm["type"] == "MultiPolygon" else [gm["coordinates"]]
+        feats.append({"p": f["properties"], "g": [[enc(r) for r in poly] for poly in polys]})
+    (WEB / "countries.q.json").write_text(json.dumps({"q": 1000, "f": feats, "attribution": g.get("attribution"),
+                                                      "no_polygon": g.get("no_polygon")}, separators=(",", ":"), ensure_ascii=False))
 
 
 def regions():
@@ -90,6 +122,9 @@ def regions():
         if t["id"] in built:
             for m in t["members"]:
                 tile_of[m] = t["id"]
+    for tid in sorted(built):  # members listed in the tile itself (incl. regions added to a built tile by reuse_tiles.py)
+        for m in json.loads((WEB / "tiles" / tid / "meta.json").read_text()).get("members", {}):
+            tile_of.setdefault(m, tid)
     for tid in built:  # single-region trial tiles
         tile_of.setdefault(tid, tid)
     out = []
@@ -238,6 +273,7 @@ def tiles():
         wm["files"] = {"height": "height.webp", "image": "image.webp", "soil": "soil.png",
                        **({"vineyards": "vineyards.png"} if (o / "vineyards.png").exists() else {})}
         (o / "meta.json").write_text(json.dumps(wm, ensure_ascii=False, separators=(",", ":")))
+        tile_codec.repack_tile(o)  # exact MED-predictor heights and palette layers (same pixels, smaller files)
         size = sum(p.stat().st_size for p in o.iterdir()) / 1e6
         print(f"web tile {d.name}: {wm['grid']['width']}x{wm['grid']['height']} @ {wm['grid']['res_m']} m, {size:.1f} MB")
 

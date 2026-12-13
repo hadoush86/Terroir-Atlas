@@ -14,10 +14,20 @@
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
   },
   "governing_body": null,
-  "eu_protection_date": "1996-11-15"
+  "eu_protection_date": "1996-11-15",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
  },
  "identity_sources": [
   {
@@ -131,7 +141,7 @@
     "why": "ambiguous: [224, 7266, 12628]"
    }
   ],
-  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 2 names in that list could not be matched to a variety in the atlas: BIANCAME, RIESLING ITALICO.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -140,7 +150,97 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A0458",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0458_sd0.txt."
    }
+  ],
+  "spec_names": {
+   "albana-bianca": "Albana",
+   "alicante-42205": "Alicante",
+   "ancellotta": "Ancellotta",
+   "barbera-nera": "Barbera",
+   "bombino-bianco": "Bombino Bianco",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "canaiolo-nero": "Canaiolo Nero",
+   "carignan-noir": "Carignano",
+   "chardonnay-blanc": "Chardonnay",
+   "ciliegiolo": "Ciliegiolo",
+   "abrusco": "Colorino",
+   "fiano": "Fiano",
+   "foglia-tonda": "Foglia Tonda",
+   "gaglioppo": "Gaglioppo",
+   "garganega": "Garganega",
+   "grechetto-bianco": "Grechetto",
+   "bruni-54": "Incrocio Bruni 54",
+   "lacrima": "Lacrima",
+   "maceratino": "Maceratino",
+   "maiolica": "Maiolica",
+   "malbo-gentile": "Malbo Gentile",
+   "malvasia-bianca-di-candia": "Malvasia Bianca Di Candia",
+   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
+   "manzoni-bianco": "Manzoni Bianco",
+   "merlot-noir": "Merlot",
+   "montepulciano": "Montepulciano",
+   "montonico-bianco": "Montonico Bianco",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "mostosa": "Mostosa",
+   "passerina": "Passerina",
+   "pecorino": "Pecorino",
+   "verdot-petit": "Petit Verdot",
+   "pinot-blanc": "Pinot Bianco",
+   "pinot-gris": "Pinot Grigio",
+   "pinot-noir": "Pinot Nero",
+   "rebo": "Rebo",
+   "refosco-dal-peduncolo-rosso": "Refosco Dal Peduncolo Rosso",
+   "welschriesling": "Riesling Italico",
+   "riesling-weiss": "Riesling Renano",
+   "sagrantino": "Sagrantino",
+   "sangiovese": "Sangiovese",
+   "sauvignon-blanc": "Sauvignon",
+   "syrah": "Syrah",
+   "teroldego": "Teroldego",
+   "terrano": "Terrano",
+   "friulano": "Tocai Friulano",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "verdicchio-bianco": "Verdicchio Bianco",
+   "vermentino": "Vermentino",
+   "prugnolino-medio": "Vernaccia Nera Grossa",
+   "vernaccia-nera": "Vernaccia Nera",
+   "famoso": "Famoso",
+   "garofanata": "Garofanata"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "verdicchio-bianco",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "chardonnay-blanc",
+   "merlot-noir",
+   "sauvignon-blanc",
+   "sangiovese",
+   "trebbiano-toscano",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A0458",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0458_sd0.txt."
+  },
+  "principal_unresolved": [
+   "BIANCAME B.",
+   "RIESLING ITALICO B."
   ]
  },
  "styles": {
@@ -163,5 +263,41 @@
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
    }
   ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Colli Pesaresi bianco Short text description The wines DOP Colli Pesaresi bianco, have a soft straw yellow colour at times with green reflections, characteristic and delicate smell, dry taste, pleasant and harmonious. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.50 in grams per litre expressed in tartaric acid Maximum volatile acidity (in mln) Maximum sulphur dioxide (in milligrams per liter): Colli Pesaresi Biancame Short text description The wines DOP Colli Pesaresi Biancame, have pale straw yellow color sometimes with green reflections, characteristic and delicate smell, fresh, pleasant and harmonious taste. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 5,00 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): Colli Pesaresi Trebbiano Short text description The wines DOP Colli Pesaresi Trebbiano, have straw yellow color, pleasant scent characteristic, dry taste, savory, harmonious. ...",
+   "original": "Colli Pesaresi bianco Breve descrizione testuale I Vini DOP Colli Pesaresi bianco, presentano colore giallo paglierino tenue talora con riflessi verdognoli, odore caratteristico e delicato, sapore secco, gradevole e armonico. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,50 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Colli Pesaresi Biancame Breve descrizione testuale I Vini DOP Colli Pesaresi Biancame, presentano colore giallo paglierino tenue talora con riflessi verdognoli, odore caratteristico e delicato, sapore fresco, gradevole e armonico. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 5,00 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Colli Pesaresi Trebbiano Breve descrizione testuale I Vini DOP Colli Pesaresi Trebbiano, presentano colore giallo paglierino, odore gradevole profumato caratteristico, sapore asciutto, sapido, armonico. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0458",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0458_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Pesaresi Hills The cultivation of vines, the production of wines and sparkling wines have very ancient origins, well documented by many writings of classical authors. Human influence was fundamental in the choice of vines to be cultivated and in the evolution of cultivation and winemaking techniques. The interaction of them with the particular climatic and environmental conditions give Pesaresi Dop wines unique peculiar characteristics.",
+   "original": "Colli Pesaresi La coltivazione della vite, la produzione dei vini e degli spumanti hanno origini antichissime, ben documentate da molti scritti di autori classici. L’influenza dell’uomo è stata fondamentale nella scelta del vitigni da coltivare e nell’evoluzione delle tecniche di coltivazione e di vinificazione. L’interazione di essi con le particolari condizioni climatiche ed ambientali conferiscono ai vini colli Pesaresi Dop caratteristiche peculiari uniche.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0458",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0458_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
  }
 }

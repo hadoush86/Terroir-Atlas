@@ -14,10 +14,20 @@
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
   },
   "governing_body": null,
-  "eu_protection_date": "1973-09-18"
+  "eu_protection_date": "1973-09-18",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
  },
  "identity_sources": [
   {
@@ -124,7 +134,7 @@
     "why": "ambiguous: [1543, 2826, 3251, 3626, 3736, 12830, 19014]"
    }
   ],
-  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -133,8 +143,77 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A1084",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1084_sd0.txt."
    }
-  ]
+  ],
+  "spec_names": {
+   "albarossa": "Albarossa",
+   "ancellotta": "Ancellotta",
+   "avana": "Avanà",
+   "avarengo": "Avarengo",
+   "barbera-nera": "Barbera",
+   "persan": "Becuet",
+   "brachetto": "Brachetto",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chatus": "Chatus",
+   "ciliegiolo": "Ciliegiolo",
+   "cornarea": "Cornarea",
+   "croatina": "Croatina",
+   "dolcetto": "Dolcetto",
+   "doux-d-henri": "Doux D'Henry",
+   "durasa": "Durasa",
+   "freisa": "Freisa",
+   "gamay-noir": "Gamay",
+   "gamba-rossa": "Gamba Rossa",
+   "grignolino": "Grignolino",
+   "lambrusca-di-alessandria": "Lambrusca Di Alessandria",
+   "malvasia-di-casorzo": "Malvasia Di Casorzo",
+   "malvasia-di-schierano": "Malvasia Di Schierano",
+   "malvasia-nera-lunga": "Malvasia Nera Lunga",
+   "merlot-noir": "Merlot",
+   "moscato-nero-di-acqui": "Moscato Nero Di Acqui",
+   "nebbiolo": "Nebbiolo",
+   "ner-d-ala": "Ner D'Ala",
+   "neretta-cuneese": "Neretta Cuneese",
+   "neretto-di-bairo": "Neretto Di Bairo",
+   "passau": "Passau",
+   "pelaverga": "Pelaverga",
+   "pelaverga-piccolo": "Pelaverga Piccolo",
+   "verdot-petit": "Petit Verdot",
+   "pinot-noir": "Pinot Nero",
+   "plassa": "Plassa",
+   "quagliano": "Quagliano",
+   "ruche": "Ruchè",
+   "sangiovese": "Sangiovese",
+   "cellerina": "Slarina",
+   "syrah": "Syrah",
+   "teroldego": "Teroldego",
+   "uva-rara": "Uva Rara",
+   "uvalino": "Uvalino",
+   "vespolina": "Vespolina",
+   "bragat-rosa": "Bragat Rosa",
+   "montanera": "Montanera"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "nebbiolo"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A1084",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1084_sd0.txt."
+  }
  },
  "styles": {
   "eu_categories": [
@@ -156,5 +235,41 @@
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
    }
   ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Carema and Carema Riserva Short description of textual color: ruby red tending to garnet; odor: fine and characteristic reminiscent of macerated rose; taste: soft, velvety, full-bodied volume alcoholic title minimum: 12,00% vol; extract not reducer minimum: 20,0 g/l; General analytical characteristics Total maximum alcoholic strength (in % vol): Alcoholic title 12,00 effective minimum (in % vol): Minimum total acidity: Maximum volatile acid (in milliquivalents per liter): Maximum sulphur dioxide (in milligrams per liter):",
+   "original": "Carema e Carema Riserva Breve descrizione testuale colore: rosso rubino tendente al granato; odore: fine e caratteristico che ricorda la rosa macerata; sapore: morbido, vellutato, corposo titolo alcolometrico volumico totale minimo: 12,00% vol; estratto non riduttore minimo: 20,0 g/l; Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico 12,00 effettivo minimo (in % vol): Acidità totale minima: Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro):",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1084",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1084_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "DOC Carema From the noble Piedmontese red berry grapes, the Nebbiolo in the local variety Picultener and Prugnet, you get this rare and charming wine. The cultivation is pergola constituted entirely by crosses of support in chestnut and the branches are tied on them to resist the strong winds of the valley. Its particular terraced culture with characteristic dry walls and stone pillars (topiun), as well as capturing the sun rays are a real architectural pride for these winemakers who hand down the constructive art from father to son.",
+   "original": "DOC Carema Dalla nobile uva a bacca rossa piemontese, il Nebbiolo nella varieta locale Picultener e Prugnet, si ottiene questo raro e fascinoso vino. La coltivazione è a pergola costituita interamente da traverse di supporto in castagno ed i tralci sono legati su di esse per resistere ai forti venti della valle.La sua particolare coltura a terrazzamenti con caratteristici muretti a secco e pilastri in pietra (topiun), oltre che catturare i raggi solari sono un vero e proprio vanto architettonico per questi vignaioli che si tramandano l’arte costruttiva da padre in figlio.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1084",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1084_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
  }
 }

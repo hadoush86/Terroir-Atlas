@@ -132,6 +132,23 @@ def bake_dem(grid):
                     used.append(name)
             except rasterio.errors.RasterioIOError:
                 missing.append(name)  # ocean tiles do not exist in the Copernicus DEM
+        # GLO-30's public release leaves out some land tiles (e.g. Armenia, Azerbaijan and their borders); GLO-90 has them.
+        # Fill only pixels still empty, so a missing 30 m tile over land never reads as sea level.
+        if glo == 30 and missing:
+            ninety = dict(dem_tiles(grid["bounds_ll"], 90))
+            for name in list(missing):
+                n90 = name.replace("_COG_10_", "_COG_30_")
+                try:
+                    with rasterio.open("/vsicurl/" + ninety[n90]) as s:
+                        tmp = np.full_like(dst, np.nan)
+                        reproject(rasterio.band(s, 1), tmp, dst_transform=grid["transform"], dst_crs=grid["crs"],
+                                  resampling=Resampling.bilinear, dst_nodata=np.nan)
+                        m = np.isfinite(tmp) & ~np.isfinite(dst)
+                        dst[m] = tmp[m]
+                        used.append(n90)
+                        missing.remove(name)
+                except (rasterio.errors.RasterioIOError, KeyError):
+                    pass
     sea = ~np.isfinite(dst)
     dst[sea] = 0.0
     return dst, glo, used, missing, float(sea.mean())
@@ -219,7 +236,8 @@ def bake_imagery(grid, lat, img_px, per_tile_n=10, max_cloud=20):
     if n == 0:
         raise RuntimeError("no Sentinel-2 scenes usable")
     comp = np.zeros((3, h, w), dtype=np.float32)
-    strip = 256
+    # strip height from a memory budget (~1 GB per float block): very large tiles stack hundreds of scenes
+    strip = int(max(4, min(256, 1.0e9 / max(1, n * 3 * w * 4))))
     for y0 in range(0, h, strip):
         blk = mm[:n, :, y0:y0 + strip, :].astype(np.float32)
         blk[blk == 0] = np.nan

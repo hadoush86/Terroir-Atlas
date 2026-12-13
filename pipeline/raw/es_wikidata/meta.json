@@ -1,0 +1,29 @@
+{
+ "es_muni.json": {
+  "url": "https://query.wikidata.org/sparql",
+  "query": "Spanish municipalities (instance of Q2074737) with coordinates (P625), labels in es/ca/gl/eu and province (P131)",
+  "publisher": "Wikidata (CC0)",
+  "accessed": "2026-12-13",
+  "note": "15 MB, not committed; re-run the query."
+ },
+ "es_wd.json": {
+  "url": "https://query.wikidata.org/sparql",
+  "query": "Items with an eAmbrosia GI id (P9854) in Spain, with coordinates where present",
+  "publisher": "Wikidata (CC0)",
+  "accessed": "2026-12-13"
+ },
+ "es_ine.json": {
+  "url": "https://query.wikidata.org/sparql",
+  "query": "Items with an INE municipality code (P772) and coordinates, labels in es and gl (two queries)",
+  "publisher": "Wikidata (CC0)",
+  "accessed": "2026-12-13",
+  "note": "Both queries hit the service's time limit, so the file holds the rows returned before that (about 25,800 Spanish and 9,200 Galician labels). Not committed."
+ },
+ "es_muni_regional.json": {
+  "url": "https://query.wikidata.org/sparql",
+  "query": "see es_muni_regional.rq (regional municipality classes, e.g. municipality of Catalonia)",
+  "publisher": "Wikidata (CC0)",
+  "accessed": "2026-12-13",
+  "note": "Not committed."
+ }
+}

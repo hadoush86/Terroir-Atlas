@@ -13,10 +13,11 @@ function steps() {
     { ill: '🌍', title: 'Explore the globe',
       body: `<div class="gest">
         <b aria-hidden="true">${t ? '☝️' : '🖱️'}</b><span>${t ? 'Drag with one finger' : 'Drag'} to turn the globe.</span>
-        <b aria-hidden="true">${t ? '🤏' : '⚙️'}</b><span>${t ? 'Pinch' : 'Scroll'} to zoom. Turning slows down as you get closer, so you can aim.</span>
-        <b aria-hidden="true">👆</b><span>${t ? 'Tap' : 'Click'} a country or a dot to fly there.</span></div>
-        <p>Dots: <b style="color:var(--accent)">gold</b> regions have 3D terrain; <b style="color:var(--wine)">pink</b> are protected appellations
-        (EU PDO, New Zealand GI); <b style="color:var(--link)">blue</b> are other official regions.</p>` },
+        <b aria-hidden="true">${t ? '🤏' : '🔍'}</b><span>Pinch or scroll to zoom. Turning slows down as you get closer, so you can aim.</span>
+        <b aria-hidden="true">👆</b><span>${t ? 'Tap' : 'Click'} a country or a marker to fly there.</span></div>
+        <p>From afar each country shows how many wine regions it has. Come closer and the markers appear:
+        <b style="color:var(--accent)">champagne</b> regions open in 3D; <b style="color:var(--wine)">rose</b> are protected appellations;
+        <b>silver</b> are other official regions. Sub-regions appear as you zoom in. Tap the ☆ on any page to keep it in your favourites.</p>` },
     { ill: '⛰️', title: 'Walk the terrain',
       body: `<div class="gest">
         <b aria-hidden="true">${t ? '☝️' : '🖱️'}</b><span>${t ? 'One finger' : 'Left-drag'} orbits around the vineyards.</span>
@@ -94,10 +95,14 @@ export function guideHTML() {
 
   <h2>Reading the globe</h2>
   <ul class="list">
-    <li><b style="color:var(--accent)">Gold dots</b>: regions with 3D terrain ready to open.</li>
-    <li><b style="color:var(--wine)">Pink dots</b>: protected appellations (EU PDO, New Zealand GI) without terrain yet.</li>
-    <li><b style="color:var(--link)">Blue dots</b>: other official regions and geographical indications.</li>
-    <li>Gold outlines: wine-producing countries. Grey: historical or vine-growing only. The United States, Spain and Australia are not covered by project rule.</li>
+    <li>From the whole-world view, the number beside each country is how many wine regions it has. Markers appear as you come closer.</li>
+    <li><b style="color:var(--accent)">Champagne markers</b>: regions with 3D terrain ready to open.</li>
+    <li><b style="color:var(--wine)">Rose markers</b>: protected appellations (EU PDO, New Zealand GI) without terrain yet.</li>
+    <li><b>Silver markers</b>: other official regions and geographical indications (for example US AVAs and Australian GIs).</li>
+    <li>Only the main regions show first; their sub-regions and villages appear as you zoom in, and a marker that would sit on a larger one waits until there is room.</li>
+    <li>Drag the globe: the spot under your finger follows it. Flick to let it glide.</li>
+    <li><b>☆ Favourites</b>: tap the star on a country, region or grape page; the star button at the top lists them. They stay on this device.</li>
+    <li>Gold outlines: wine-producing countries. Grey: historical or vine-growing only.</li>
   </ul>
 
   <h2>The 3D terrain</h2>
@@ -122,8 +127,11 @@ export function guideHTML() {
   </ul>
 
   <h2>Grapes</h2>
-  <p>Every grape page shows its origin, colour, parentage and synonyms from VIVC and the regions that permit it. Pictures come from Wikimedia Commons
-  under free licences; the caption names the author and licence. Many are the hand-coloured plates of Viala &amp; Vermorel's <i>Ampélographie</i> (1901–1910).</p>
+  <p>Every grape page shows its origin, colour, parentage and synonyms from VIVC and the regions that permit it. The picture is, in order of preference:
+  a reference photo from the JKI grapevine collection (the institute behind VIVC), a free photo from Wikimedia Commons, or a hand-coloured plate of
+  the variety itself: Viala &amp; Vermorel's <i>Ampélographie</i> (1901–1910), the Kreuzers' ampelographic drawings or the USDA pomological watercolours. The caption names the author and licence. Every picture was checked by eye. Where no free picture
+  of the variety itself exists yet, a drawing of a standard bunch in the variety's berry colour (from VIVC) is shown and captioned
+  as an illustration, not a photo.</p>
 
   <h2>Appearance and offline use</h2>
   <p>Settings offers Light, Dark or System (follows your device). Install the app from your browser's share or menu (on iPhone: Share, then Add to Home Screen);

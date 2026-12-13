@@ -14,10 +14,20 @@
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
   },
   "governing_body": null,
-  "eu_protection_date": "1999-02-19"
+  "eu_protection_date": "1999-02-19",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
  },
  "identity_sources": [
   {
@@ -138,7 +148,7 @@
     "why": "not found in VIVC"
    }
   ],
-  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 3 names in that list could not be matched to a variety in the atlas: CALABRESE O NERO D'AVOLA, ANSONICA O INZOLIA, MOSCATO BIANCO.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -147,7 +157,115 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A0801",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0801_sd0.txt."
    }
+  ],
+  "spec_names": {
+   "aglianico": "Aglianico",
+   "albanello": "Albanello",
+   "alicante-henri-bouschet": "Alicante Bouschet",
+   "alicante-42205": "Alicante",
+   "ancellotta": "Ancellotta",
+   "ansonica": "Ansonica",
+   "barbera-nera": "Barbera",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "calabrese": "Calabrese",
+   "carignan-noir": "Carignano",
+   "carricante": "Carricante",
+   "catanese-nero": "Catanese Nero",
+   "catarratto-bianco-comune": "Catarratto Bianco Comune",
+   "catarratto-bianco-lucido": "Catarratto Bianco Lucido",
+   "chardonnay-blanc": "Chardonnay",
+   "chenin-blanc": "Chenin",
+   "ciliegiolo": "Ciliegiolo",
+   "planta-fina": "Damaschino",
+   "fiano": "Fiano",
+   "frappato-di-vittoria": "Frappato",
+   "gaglioppo": "Gaglioppo",
+   "glera": "Glera",
+   "garganega": "Grecanico Dorato",
+   "grillo": "Grillo",
+   "cot": "Malbech",
+   "malvasia-bianca": "Malvasia Bianca",
+   "malvasia-dubrovacka": "Malvasia Di Lipari",
+   "manzoni-bianco": "Manzoni Bianco",
+   "merlot-noir": "Merlot",
+   "mondeuse-noire": "Mondeuse",
+   "montepulciano": "Montepulciano",
+   "montonico-bianco": "Montonico Bianco",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "moscato-giallo": "Moscato Giallo",
+   "mueller-thurgau-weiss": "Müller Thurgau",
+   "magliocco-dolce": "Nerello Cappuccio",
+   "nerello-mascalese": "Nerello Mascalese",
+   "nocera": "Nocera",
+   "perricone": "Perricone",
+   "manseng-petit-blanc": "Petit Manseng",
+   "verdot-petit": "Petit Verdot",
+   "pinot-blanc": "Pinot Bianco",
+   "pinot-gris": "Pinot Grigio",
+   "pinot-noir": "Pinot Nero",
+   "riesling-weiss": "Riesling Renano",
+   "sangiovese": "Sangiovese",
+   "sauvignon-blanc": "Sauvignon",
+   "semillon": "Semillon",
+   "syrah": "Syrah",
+   "tannat": "Tannat",
+   "tempranillo-tinto": "Tempranillo",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "vermentino": "Vermentino",
+   "vernaccia-di-san-gimignano": "Vernaccia Di S. Giminiano",
+   "viognier": "Viognier",
+   "muscat-of-alexandria": "Zibibbo"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "muscat-of-alexandria",
+   "viognier",
+   "cabernet-sauvignon",
+   "frappato-di-vittoria",
+   "fiano",
+   "grillo",
+   "planta-fina",
+   "catarratto-bianco-lucido",
+   "catarratto-bianco-comune",
+   "carricante",
+   "carignan-noir",
+   "nocera",
+   "nerello-mascalese",
+   "magliocco-dolce",
+   "mueller-thurgau-weiss",
+   "mondeuse-noire",
+   "syrah",
+   "sauvignon-blanc",
+   "pinot-noir",
+   "pinot-gris",
+   "perricone",
+   "merlot-noir",
+   "chardonnay-blanc",
+   "cabernet-franc",
+   "alicante-42205"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A0801",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0801_sd0.txt."
+  },
+  "principal_unresolved": [
+   "CALABRESE O NERO D'AVOLA",
+   "ANSONICA O INZOLIA",
+   "MOSCATO BIANCO B."
   ]
  },
  "styles": {
@@ -175,5 +293,41 @@
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
    }
   ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "\"Sicily\" white, Inzolia, Grillo, Chardonnay, Catarratto, Carricante, Grecanico, Fiano, Damaschino, Viogner, Muller Thurgau, Sauv Short description of the textual color: straw yellow more or less intense, sometimes with golden reflections or any green reflections; smell: fine, elegant, delicate, pleasing, intense, characteristic, fruity, sometimes with a slight hint. dry, wise, harmonious, full, pleasant, fresh, medium structure, intense, medium body. Total volume alcohol content minimum:11,50% vol. Extract does not reduce minimum 16.0 grams/liter. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.5 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): \"Sicily\" white late harvest Short description of textual color: from straw yellow to golden; smell: characteristic, delicate, persistent; taste: from dry to sweet, typical, harmonious. Total volume alcohol content minimum:15,00% vol. Non-reducer extract:22,0 grams/liter. ...",
+   "original": "\"Sicilia\" bianco, Inzolia, Grillo, Chardonnay, Catarratto, Carricante, Grecanico, Fiano, Damaschino, Viogner, Muller Thurgau, Sauv Breve descrizione testuale colore: giallo paglierino più o meno intenso, talvolta con riflessi dorati o eventuali riflessi verdolini; odore: fine, elegante, delicato, gradevole, intenso, caratteristico, fruttato, talvolta con lieve sentore floreale; sapore: secco, equilibrato, caratteristico. asciutto, sapido, armonico, pieno, gradevole, fresco, di media struttura, intenso,di medio corpo. Titolo alcolometrico volumico totale minimo:11,50% vol. Estratto non riduttore minimo:16,0 grammi/litro. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): \"Sicilia\" bianco vendemmia tardiva Breve descrizione testuale colore: dal giallo paglierino al dorato; odore: caratteristico, delicato, persistente; sapore: dal secco al dolce, tipico, armonico. Titolo alcolometrico volumico totale minimo:15,00% vol. Estratto non riduttore minimo:22,0 grammi/litro. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0801",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0801_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Sicily The link with the geographical area bordered by the DOC “Sicily” is characterized by the combination of the horographic characteristics where alternating flat areas, mainly along the coasts, to mountainous and hilly areas, to volcanic zone in the eastern part. Sicily is one of the regions where every people left important features in the current Sicilian varietal overview. The wine history of this territory is the fundamental evidence of the close connection and interaction between human factors and the quality and peculiar characteristics of DOC wines “Sicily” and wines fully reflect this connection.",
+   "original": "Sicilia Il legame con la zona geografica delimitata della DOC “Sicilia” è caratterizzato dal connubio delle caratteristiche orografiche dove si alternano zone pianeggianti, principalmente lungo le coste, a zone montuose e collinari, a zona vulcanica nella parte orientale. La Sicilia è una delle regioni dove ogni popolo ha lasciato importanti peculiarità nell’attuale panoramica varietale Siciliana. La storia vitivinicola di questo territorio, è la fondamentale prova della stretta connessione ed interazione esistente tra i fattori umani e la qualità e le peculiari caratteristiche dei vini della DOC “Sicilia” ed i vini riflettono pienamente tale connessione.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0801",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0801_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
  }
 }

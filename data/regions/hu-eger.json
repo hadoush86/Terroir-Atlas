@@ -17,7 +17,7 @@
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
   },
   "governing_body": null,
   "eu_protection_date": "2006-02-17"
@@ -122,7 +122,7 @@
    "zweigeltrebe-blau"
   ],
   "unresolved": [],
-  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 7 names in that list could not be matched to a variety in the atlas: Cabernet sauv., Fűszeres tramini, Ezerfürtű, Cserszegi fűszeres, Sauvignon, Ügyiratszám: PDO-HU-A1328-AM02 and others.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -131,7 +131,118 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-HU-A1328",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-HU-A1328_sd0.txt."
    }
+  ],
+  "spec_names": {
+   "odesskii-chernyi": "Alibernet",
+   "blauburger": "Blauburger",
+   "bouvier": "Bouvier",
+   "biborkadarka": "Bíbor Kadarka",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "chasselas-blanc": "Chasselas",
+   "cserszegi-fueszeres": "Cserszegi Füszeres",
+   "csoka-szoeloe": "Csókaszölö",
+   "ezerfuertue": "Ezerfürtü",
+   "furmint": "Furmint",
+   "gyoengyrizling": "Gyöngyrizling",
+   "muscat-hamburg": "Hamburgi Muskotály",
+   "harslevelue": "Hárslevelü",
+   "irsai-oliver": "Irsai Oliver",
+   "juhfark": "Juhfark",
+   "kabar": "Kabar",
+   "kadarka-kek": "Kadarka",
+   "kerner": "Kerner",
+   "feteasca-regala": "Királyleányka",
+   "karmin": "Kármin",
+   "blaufraenkisch": "Kékfrankos",
+   "portugieser-blau": "Kékoportó",
+   "medoc-noir": "Menoire",
+   "merlot-noir": "Merlot",
+   "matrai-muskotaly": "Mátrai Muskotály",
+   "honigler": "Mézes",
+   "welschriesling": "Olasz Rizling",
+   "muscat-ottonel": "Ottonel Muskotály",
+   "pinot-blanc": "Pinot Blanc",
+   "pinot-noir": "Pinot Noir",
+   "riesling-weiss": "Rajnai Rizling",
+   "mueller-thurgau-weiss": "Rizlingszilváni",
+   "sauvignon-blanc": "Sauvignon",
+   "syrah": "Syrah",
+   "pinot-gris": "Szürkebarát",
+   "muscat-a-petits-grains-blancs": "Sárga Muskotály",
+   "savagnin-blanc": "Tramini",
+   "viognier": "Viognier",
+   "zefir": "Zefir",
+   "zengoe": "Zengö",
+   "zenit": "Zenit",
+   "zweigeltrebe-blau": "Zweigelt",
+   "pecsi-szagos": "Zöld Szagos",
+   "silvaner-gruen": "Zöld Szilváni",
+   "veltliner-gruen": "Zöld Veltelíni",
+   "karat": "Karát"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "zweigeltrebe-blau",
+   "zenit",
+   "zengoe",
+   "zefir",
+   "viognier",
+   "cabernet-franc",
+   "bouvier",
+   "blauburger",
+   "biborkadarka",
+   "odesskii-chernyi",
+   "furmint",
+   "feteasca-regala",
+   "kerner",
+   "portugieser-blau",
+   "blaufraenkisch",
+   "karmin",
+   "karat",
+   "kadarka-kek",
+   "kabar",
+   "irsai-oliver",
+   "harslevelue",
+   "muscat-hamburg",
+   "gyoengyrizling",
+   "csoka-szoeloe",
+   "chardonnay-blanc",
+   "welschriesling",
+   "merlot-noir",
+   "medoc-noir",
+   "matrai-muskotaly",
+   "pinot-gris",
+   "riesling-weiss",
+   "pinot-noir",
+   "pinot-blanc"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-HU-A1328",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-HU-A1328_sd0.txt."
+  },
+  "principal_unresolved": [
+   "Cabernet sauv.",
+   "Fűszeres tramini",
+   "Ezerfürtű",
+   "Cserszegi fűszeres",
+   "Sauvignon",
+   "Ügyiratszám: PDO-HU-A1328-AM02",
+   "Ügyiratszám: PDO-HU-A1328-AM02"
   ]
  },
  "styles": {
@@ -153,5 +264,41 @@
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
    }
   ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Bicavér classicus Briefly description A dry red wine marriage from pomegranate red to deep ruby color, which has a rich spicy and fruit-characteristic fragrance and taste world, without a tannin emphasis. Both ageing and fresh fruit flavourings characterise wine, and their complexity is illustrated by the fact that no grape wine can have the character of a dominant mark typical of that wine. General analytical characteristics Maximum total alcoholic strength by weight: Minimum total alcoholic strength of 11,5% by weight: Acid content in minimum total 4,6 tartaric acid (g / l): Maximum volatile acid content of 20 (milliequivalents / litre): Maximum total sulphur dioxide content (mg / l): Muscat classicus Short description From a green white colour to yellow colour, fresh red wine with a characteristic musculature smell and flavour. Dry, semi-dry, semi-sweet or sweet wine....",
+   "original": "Bikavér classicus Rövid szöveges leírás Olyan gránátvörös színmélységtől a mély rubin színárnyalatig terjedő Kékfrankos alapú száraz vörösbor házasítás, amely gazdag fűszeres, valamint gyümölcs jelleget mutató illat-és íz világgal rendelkezik, tanninhangsúly nélkül. Az érlelési és a friss gyümölcsaromák egyaránt jellemzik a bort, komplexitását az is jól illusztrálja, hogy egyetlen szőlőfajta borának jellege sem lehet az adott borra jellemző uralkodó jegy. Általános analitikai jellemzők Maximális teljes alkoholtartalom (tömegszázalék): Minimális teljes 11,5 alkoholtartalom (tömegszázalék): Minimális teljes 4,6 borkősavtartalomban (g/l) kifejezve savtartalom: Maximális illósavtartalom 20 (milliekvivalens/liter): Maximális teljes kén-dioxid-tartalom (mg/l): Muskotály classicus Rövid szöveges leírás Olyan zöldes fehér színárnyalattól a zöldessárga, sárga színárnyalatig terjedő megjelenéssel rendelkező friss üde fehérbor amely, jellegzetes muskotály illattal és zamattal rendelkezik. Száraz, félszáraz, félédes, illetve édes bor. …",
+   "lang": "hu",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-HU-A1328",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-HU-A1328_sd0.txt. Machine translation (Argos Translate, offline) of the official Hungarian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "The Beech Mountains protect you from winter frosts. After the warm summer and autumn days, cool nights due to the \"mountain wind\" ensure that fine elegant acids and primary fruit flavourings remain in our vineyards. Eger wines have exciting acids, long flavors. The soil is well kept in water and the rainfall conditions allow the vine to develop free of stress and thus no immature acid due to the lack of water is produced in the wines. Traditions and this climate diversity require and justify the fact that a lot of vine varieties are grown in the wine region and produce a variety of wines.",
+   "original": "A Bükk-hegység véd a téli fagyoktól. A meleg nyári és őszi napok után a „hegyi szélnek” köszönhető hűvös éjszakák biztosítják szőlőinkben a finom elegáns savak és az elsődleges gyümölcsaromák megmaradását. Az egri borok izgalmas savakkal, hosszú ízekkel bírnak. A talaj jó vízháztartása és a csapadékviszonyoknak köszönhetően a szőlőnövény stresszhatásoktól mentesen fejlődik, így nem alakul ki a vízhiányra visszavezethető éretlen sav a borokban. A hagyományok és ez a klimatikus sokféleség kívánja meg és igazolja azt, hogy a borvidéken nagyon sok szőlőfajtát termesztenek, és sokféle borféleséget állítanak elő.",
+   "lang": "hu",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-HU-A1328",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-HU-A1328_sd0.txt. Machine translation (Argos Translate, offline) of the official Hungarian text; the original is shown alongside."
+    }
+   ]
+  }
  }
 }

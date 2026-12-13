@@ -1,0 +1,171 @@
+{
+ "id": "es-calzadilla",
+ "name": {
+  "local": "Calzadilla"
+ },
+ "country": "ES",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-ES-A0056",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the date of the national recognition (Spanish or regional order) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2011-07-19"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-ES-A0056 — Calzadilla",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7655"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "boundary",
+   "hierarchy",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Tinto wine\n\nBrief textual description They are exclusively dyed wines with high color intensity and high total polyphenols index. Wines with a high and medium-high cherry, living or dark color. Good aromatic or high intensity. Fromal flavors and, if applicable, fruit or frying of forest fruit. At mouth with polished and sometimes marked, unctuous, creamy tannins with high balance.\n\nGeneral analytics\n\n4.5 grams per liter expressed as tartaric acid Maximum Volatile Aidity (13.33)\n\nMinimum total diversity:\n\nTECHNICAL FUNCH\n\nmilliequivalents per litre): A maximum total of 150 sulfurous anhydride (millig per litre):",
+   "original": "Vino Tinto\n\nBreve descripción textual Son exclusivamente vinos tintos con gran intensidad de color y alto índice de polifenoles totales. Vinos en los que predomina el color cereza, vivo u oscuro, de capa media y media-alta. Buena intensidad aromática o intensidad alta. Aromas florales y en su caso a fruta o confitura de frutas del bosque. En boca con taninos pulidos y en ocasiones marcados, untuosos, cremosos con gran equilibrio.\n\nCaracterísticas analíticas generales Grado alcohólico 13 volumétrico total máximo (en % vol): Grado alcohólico volumétrico adquirido mínimo (en % vol):\n\n4,5 en gramos por litro expresado en ácido tartárico Acidez volátil máxima (en 13,33\n\nAcidez total mínima:\n\nFICHA TÉCNICA\n\nmiliequivalentes por litro): Contenido máximo total 150 de anhídrido sulfuroso (en miligramos por litro):",
+   "lang": "es",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-ES-A0056",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-ES-A0056_sd0.txt. Machine translation (Argos Translate, offline) of the official Spanish text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "The vineyard is at an high altitude (845-1.005 m), sometimes with steep slopes pronounced with the vineyard on slopes, terraces and banners that require an individual system of cross ponds to conduct the strains. The ground's highly tidal. The wines are of intense minerality, aromas to seawood, preservation of fruity flavors and vivid and intense colors even with the passing of time. The highly alkaline ground and the fresh area make the grapes mature slowly and homogenously with characteristic mineralization with an increased concentration of antocians and the components of taste and smell.",
+   "original": "El viñedo se encuentra a una elevada altitud (845-1.005 m),en ocasiones, en pendientes pronunciadas con el viñedo en laderas, terrazas y bancales que hace necesaria la disposición de un sistema individual de estacas en cruz para la conducción de las cepas.El suelo es altamente calizo. Los vinos son de intensa mineralidad, aromas a sotobosque, preservación de los aromas afrutados y colores vivos e intensos aún con el paso del tiempo. El suelo altamente alcalino y la zona fresca hacen que la uva madure lenta y homogéneamente con la mineralización característica, con una mayor concentración de antocianos y de los componentes del gusto y aroma.",
+   "lang": "es",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-ES-A0056",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-ES-A0056_sd0.txt. Machine translation (Argos Translate, offline) of the official Spanish text; the original is shown alongside."
+    }
+   ]
+  }
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-sauvignon",
+   "garnacha-tinta",
+   "syrah",
+   "tempranillo-tinto"
+  ],
+  "unresolved": [],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-ES-A0056",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Downloaded from https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/29578; text saved as pipeline/raw/specs/PDO-ES-A0056_sd0.txt."
+   }
+  ],
+  "spec_names": {
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "garnacha-tinta": "Garnacha Tinta",
+   "syrah": "Syrah",
+   "tempranillo-tinto": "Tempranillo"
+  },
+  "principal": [
+   "tempranillo-tinto",
+   "garnacha-tinta"
+  ],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits."
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 70.0,
+   "max_yield_kg_ha": 10000.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -2.68889,
+   40.1475
+  ],
+  "bbox": [
+   -2.71889,
+   40.1175,
+   -2.65889,
+   40.1775
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://query.wikidata.org/",
+    "title": "Wikidata: coordinates of Spanish municipalities",
+    "publisher": "Wikidata (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "secondary",
+    "note": "Saved as pipeline/raw/es_wikidata/es_muni.json, es_muni_regional.json and es_ine.json"
+   }
+  ],
+  "boundary_note": "Centre of the main cluster of the 1 municipalities placed from the product specification's list. This is a marker, not the boundary."
+ }
+}

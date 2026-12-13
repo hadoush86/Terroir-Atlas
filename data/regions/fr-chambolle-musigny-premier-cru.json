@@ -14,10 +14,12 @@
   "status": "national_only",
   "year_created": {
    "value": null,
-   "note": "Decree date to be sourced from the cahier des charges."
+   "note": "The decree date is in the cahier des charges, which has not been read for this area yet."
   },
   "governing_body": "INAO",
-  "status_note": "Complementary geographical name within the AOC Chambolle-Musigny"
+  "status_note": "Complementary geographical name within the AOC Chambolle-Musigny",
+  "national_tier": "Premier cru climat",
+  "tier_note": "Named as such in INAO's official name for it; legally a dénomination géographique complémentaire (DGC) of its AOC."
  },
  "identity_sources": [
   {
@@ -59,6 +61,26 @@
   "expert_reviewed": false,
   "missing": [
    "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "chardonnay-blanc",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir"
+  ],
+  "unresolved": [],
+  "note": "As permitted for Chambolle-Musigny: this complementary geographical name is governed by that appellation's product specification, which can restrict a named unit further (for example to one colour).",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
   ]
  }
 }

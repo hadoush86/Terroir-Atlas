@@ -1,0 +1,139 @@
+{
+ "id": "us-wild-horse-valley",
+ "name": {
+  "local": "Wild Horse Valley",
+  "en": "Wild Horse Valley"
+ },
+ "country": "US",
+ "parent": "us-napa-valley",
+ "children": [],
+ "classification": {
+  "scheme": "United States: American Viticultural Areas (27 CFR part 9)",
+  "level": "AVA",
+  "eu_type": null,
+  "register_id": "27 CFR § 9.124",
+  "status": "registered",
+  "year_created": {
+   "value": 1988,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    },
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.124",
+     "title": "27 CFR § 9.124 Wild Horse Valley",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    }
+   ],
+   "note": "The AVA took effect on 1988-12-30."
+  },
+  "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+  "also_within": [
+   "us-north-coast"
+  ],
+  "us_states": [
+   "CA"
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+   "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+   "accessed": "2026-12-13",
+   "tier": "scholarly",
+   "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+  },
+  {
+   "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.124",
+   "title": "27 CFR § 9.124 Wild Horse Valley",
+   "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/us/us-wild-horse-valley.geojson",
+  "boundary_source_tier": "scholarly",
+  "approx": false,
+  "resolution": "register_polygon",
+  "centroid": [
+   -122.19522,
+   38.29278
+  ],
+  "bbox": [
+   -122.21681,
+   38.25797,
+   -122.18087,
+   38.3346
+  ],
+  "sources": [
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly",
+    "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+   }
+  ],
+  "boundary_note": "Digitised by UC Davis from the boundary description in 27 CFR part 9. TTB's description and the USGS maps it names are the legal boundary."
+ },
+ "grapes": {
+  "permitted": [],
+  "unresolved": [],
+  "note": "An AVA sets no list of grape varieties. A wine labelled with the AVA's name must have at least 85% of its grapes grown inside the AVA, and must be fully finished in the State, or one of the States, where the AVA lies (27 CFR 4.25(e)(3)).",
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Electronic Code of Federal Regulations",
+    "accessed": "2026-12-13",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "boundary": {
+   "text": "(1) The beginning point is on the section line boundary between Section 33, Range 3 West, Township 6 North and Section 4, Range 3 West, Township 5 North, Mount Diablo Range and Meridian, marked with an elevation of 1,731 feet, which is a northwest corner of the boundary between Napa and Solano Counties. (2) From the beginning point, the boundary runs in a north-northeasterly direction approximately .9 mile to the summit of an unnamed hill having a marked elevation of 1,804 feet; (3) Then northeasterly approximately .7 mile to the summit of an unnamed hill having a marked elevation of 1,824 feet; (4) Then south-southeasterly approximately .6 mile to the summit of an unnamed hill having a marked elevation of 1,866 feet; (5) Then south-southeasterly approximately .5 mile to the summit of an unnamed hill having a marked elevation of 2,062 feet; (6) Then southerly approximately .7 mile to the summit of an unnamed hill having a marked elevation of 2,137 feet; (7) Then south-southeasterly approximately .4 mile to the summit of an unnamed hill having a marked elevation of 1,894 feet; (8) Then southerly approximately 2.3 miles to the midpoint of the section line boundary between Sections 15 and 22, Township 5 North, Range 3 West, Mount Diablo Range and Meridian; (9) Then southwesterly approximately 1.3 miles to the summit of an unnamed hill having a marked elevation of 1,593 feet; (10) Then west-northwesterly approximately 1.2 miles to the summit of an unnamed hill, on the Napa/Solano County boundary, having a marked elevation of 1,686 feet; (11) Then north-northeasterly approximately 1.5 miles to the summit of an unnamed hill having a marked elevation of 1,351 feet; (12) Then north-northeasterly approximately 1.2 miles to the summit of an unnamed hill having a marked elevation of 1,480 feet; and (13) Then north-northwesterly approximately 1.0 miles to the point of beginning.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.124",
+     "title": "27 CFR § 9.124 Wild Horse Valley",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    },
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    }
+   ]
+  }
+ }
+}

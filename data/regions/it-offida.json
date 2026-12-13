@@ -14,10 +14,20 @@
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
   },
   "governing_body": null,
-  "eu_protection_date": "2011-12-12"
+  "eu_protection_date": "2011-12-12",
+  "national_tier": "DOCG",
+  "tier_note": "Denominazione di origine controllata e garantita, Italy's top tier; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
  },
  "identity_sources": [
   {
@@ -129,7 +139,7 @@
     "why": "ambiguous: [224, 7266, 12628]"
    }
   ],
-  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -138,8 +148,84 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A0477",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0477_sd0.txt."
    }
-  ]
+  ],
+  "spec_names": {
+   "albana-bianca": "Albana",
+   "alicante-42205": "Alicante",
+   "ancellotta": "Ancellotta",
+   "barbera-nera": "Barbera",
+   "bombino-bianco": "Bombino Bianco",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "canaiolo-nero": "Canaiolo Nero",
+   "carignan-noir": "Carignano",
+   "ciliegiolo": "Ciliegiolo",
+   "abrusco": "Colorino",
+   "fiano": "Fiano",
+   "foglia-tonda": "Foglia Tonda",
+   "gaglioppo": "Gaglioppo",
+   "garganega": "Garganega",
+   "grechetto-bianco": "Grechetto",
+   "bruni-54": "Incrocio Bruni 54",
+   "lacrima": "Lacrima",
+   "maceratino": "Maceratino",
+   "maiolica": "Maiolica",
+   "malbo-gentile": "Malbo Gentile",
+   "malvasia-bianca-di-candia": "Malvasia Bianca Di Candia",
+   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
+   "manzoni-bianco": "Manzoni Bianco",
+   "merlot-noir": "Merlot",
+   "montepulciano": "Montepulciano",
+   "montonico-bianco": "Montonico Bianco",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "mostosa": "Mostosa",
+   "passerina": "Passerina",
+   "pecorino": "Pecorino",
+   "verdot-petit": "Petit Verdot",
+   "pinot-blanc": "Pinot Bianco",
+   "pinot-noir": "Pinot Nero",
+   "rebo": "Rebo",
+   "refosco-dal-peduncolo-rosso": "Refosco Dal Peduncolo Rosso",
+   "welschriesling": "Riesling Italico",
+   "riesling-weiss": "Riesling Renano",
+   "sagrantino": "Sagrantino",
+   "sangiovese": "Sangiovese",
+   "sauvignon-blanc": "Sauvignon",
+   "syrah": "Syrah",
+   "teroldego": "Teroldego",
+   "terrano": "Terrano",
+   "friulano": "Tocai Friulano",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "verdicchio-bianco": "Verdicchio Bianco",
+   "vermentino": "Vermentino",
+   "prugnolino-medio": "Vernaccia Nera Grossa",
+   "vernaccia-nera": "Vernaccia Nera",
+   "famoso": "Famoso",
+   "garofanata": "Garofanata"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "pecorino",
+   "passerina",
+   "montepulciano"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A0477",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0477_sd0.txt."
+  }
  },
  "styles": {
   "eu_categories": [
@@ -160,5 +246,41 @@
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
    }
   ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Offida Pecorino Short text description DOP Offida Pecorino wines are characterized by straw yellow color with greenish reflections, characteristic smell, with floral notes, pineapple fruit, hints of anise and sage, dry taste typical, characteristic, fresh, good acidity, mineral, sapido, persistent aftertaste. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.50 in grams per litre expressed in tartaric acid Maximum volatile acidity (in mln) Maximum sulphur dioxide (in milligrams per liter): Offida Passerina Short text description DOP Offida Passerina wines are characterized by straw yellow color with golden reflections; characteristic smell, pleasing, notes of yellow fruit; citrus scents; dry taste, typical, characteristic, fresh, mineral, persistent aftertaste. ...",
+   "original": "Offida Pecorino Breve descrizione testuale I vini DOP Offida Pecorino sono caratterizzati da colore giallo paglierino con riflessi verdognoli, olfatto caratteristico, gradevole, con note floreali, fruttate di ananas, sentori di anice e salvia, sapore secco tipico, caratteristico, fresco, buona acidità, minerale, sapido, retrogusto persistente. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,50 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Offida Passerina Breve descrizione testuale I vini DOP Offida Passerina sono caratterizzati da colore giallo paglierino con riflessi dorati; olfatto caratteristico, gradevole, note di frutta a polpa gialla; sentori agrumati; sapore secco, tipico, caratteristico, fresco, minerale, retrogusto persistente. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0477",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0477_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Over the centuries the vine has always been the characteristic culture of the territory. The incidence of human factors in the production area of the Offida DOP has influenced the definition of the ampelographic base, the evolution of agronomic techniques of cultivation and wine practices, which interact with the natural factors, such as the purely hilly orography, the exposure of the vineyards predominantly east-southeast, the soils of medium-massage tending to the clayey, the Mediterranean climate,",
+   "original": "Offida Nel corso dei secoli la vite è stata sempre la coltura caratterizzante del territorio. L’incidenza dei fattori umani nell’area di produzione dell’Offida DOP ha influenzato la definizione della base ampelografica, l’evoluzione delle tecniche agronomiche di coltivazione e le pratiche enologiche, che interagendo con i fattori naturali, quali l’orografia prettamente collinare, l’esposizione dei vigneti prevalentemente est-sud-est, i suoli di medio impasto tendente all’argilloso, il clima mediterraneo, fanno si che i vitigni Pecorino, Passerina e Montepulciano esprimano le proprie potenzialità qualitative conferendo ai vini Offida DOP caratteristiche peculiari uniche non riproducibili altrove.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0477",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0477_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
  }
 }

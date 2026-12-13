@@ -14,10 +14,20 @@
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
   },
   "governing_body": null,
-  "eu_protection_date": "1976-03-29"
+  "eu_protection_date": "1976-03-29",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
  },
  "identity_sources": [
   {
@@ -79,7 +89,7 @@
    "trebbiano-toscano"
   ],
   "unresolved": [],
-  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -88,8 +98,44 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A0694",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0694_sd0.txt."
    }
-  ]
+  ],
+  "spec_names": {
+   "bellone": "Bellone",
+   "bombino-bianco": "Bombino Bianco",
+   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
+   "malvasia-del-lazio": "Malvasia Del Lazio",
+   "malvasia-di-candia-aromatica": "Malvasia Di Candia Aromatica",
+   "trebbiano-giallo": "Trebbiano Giallo",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "malvasia-bianca-di-candia": "MALVASIA BIANCA DI CANDIA"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "bombino-bianco",
+   "bellone",
+   "malvasia-del-lazio",
+   "malvasia-bianca-lunga",
+   "malvasia-bianca-di-candia",
+   "trebbiano-toscano",
+   "trebbiano-giallo"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A0694",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0694_sd0.txt."
+  }
  },
  "styles": {
   "eu_categories": [
@@ -109,5 +155,41 @@
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
    }
   ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "White wine (also sketched), also Upper Short text description The wine has a more or less intense straw color; slightly aromatic, fine, characteristic smell; dry or slightly tanned flavor. Minimum total volume alcoholic strength: 11% vol. Minimum non-reducer extract: 16 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.5 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter):",
+   "original": "Vino bianco (anche abboccato), anche Superiore Breve descrizione testuale Il vino presenta un colore paglierino più o meno intenso; odore leggermente aromatico, fine, caratteristico; sapore asciutto o leggermente abboccato. Titolo alcolometrico volumico totale minimo: 11% vol. Estratto non riduttore minimo: 16 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro):",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0694",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0694_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "DOC \"Bianco Capena\" The softly hilly orography of the production area, with the soils of volcanic origins deriving from both tufa-ignimbritic and lava deposits, and the exposure to the west, contribute to determining an airy, luminous environment and with a soil naturally degrondante from the waste waters, particularly suited for the cultivation of vineyards. Started by the Etruscans viticulture over the centuries has maintained the role of princely culture of the territory, as evidenced by the Statutes of Castelnuovo emanated in 1548, up to current events. The interaction between natural and human factors has created the peculiar characteristics of the DOC “Bianco Capena”.",
+   "original": "DOC \"Bianco Capena\" L’orografia dolcemente collinare dell’areale di produzione, con i terreni di origini vulcanica derivanti da depositi vulcanici sia tufaceo-ignimbritici che lavici, e l’esposizione ad ovest, concorrono a determinare un ambiente arioso, luminoso e con un suolo naturalmente sgrondante dalle acque reflue, particolarmente vocato per la coltivazione dei vigneti. Iniziata dagli Etruschi la viticoltura nel corso dei secoli ha mantenuto il ruolo di coltura principe del territorio, come testimoniano gli Statuti di Castelnuovo emanati nel 1548, fino all’attualità. L’interazione esistente tra i fattori naturali ed umani concorre ha creare le peculiari caratteristiche dei vini della DOC “Bianco Capena”.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0694",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0694_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
  }
 }

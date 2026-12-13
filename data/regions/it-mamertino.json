@@ -17,10 +17,20 @@
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
   },
   "governing_body": null,
-  "eu_protection_date": "2006-02-17"
+  "eu_protection_date": "2006-02-17",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
  },
  "identity_sources": [
   {
@@ -139,7 +149,7 @@
     "why": "not found in VIVC"
    }
   ],
-  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -148,8 +158,90 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A0783",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0783_sd0.txt."
    }
-  ]
+  ],
+  "spec_names": {
+   "aglianico": "Aglianico",
+   "albanello": "Albanello",
+   "alicante-henri-bouschet": "Alicante Bouschet",
+   "alicante-42205": "Alicante",
+   "ancellotta": "Ancellotta",
+   "ansonica": "Ansonica",
+   "barbera-nera": "Barbera",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "calabrese": "Calabrese",
+   "carignan-noir": "Carignano",
+   "carricante": "Carricante",
+   "catanese-nero": "Catanese Nero",
+   "catarratto-bianco-comune": "Catarratto Bianco Comune",
+   "catarratto-bianco-lucido": "Catarratto Bianco Lucido",
+   "chenin-blanc": "Chenin",
+   "ciliegiolo": "Ciliegiolo",
+   "planta-fina": "Damaschino",
+   "fiano": "Fiano",
+   "frappato-di-vittoria": "Frappato",
+   "gaglioppo": "Gaglioppo",
+   "glera": "Glera",
+   "garganega": "Grecanico Dorato",
+   "grillo": "Grillo",
+   "cot": "Malbech",
+   "malvasia-bianca": "Malvasia Bianca",
+   "malvasia-dubrovacka": "Malvasia Di Lipari",
+   "manzoni-bianco": "Manzoni Bianco",
+   "merlot-noir": "Merlot",
+   "mondeuse-noire": "Mondeuse",
+   "montepulciano": "Montepulciano",
+   "montonico-bianco": "Montonico Bianco",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "moscato-giallo": "Moscato Giallo",
+   "magliocco-dolce": "Nerello Cappuccio",
+   "nerello-mascalese": "Nerello Mascalese",
+   "nocera": "Nocera",
+   "perricone": "Perricone",
+   "manseng-petit-blanc": "Petit Manseng",
+   "verdot-petit": "Petit Verdot",
+   "pinot-blanc": "Pinot Bianco",
+   "pinot-noir": "Pinot Nero",
+   "riesling-weiss": "Riesling Renano",
+   "sangiovese": "Sangiovese",
+   "sauvignon-blanc": "Sauvignon",
+   "semillon": "Semillon",
+   "syrah": "Syrah",
+   "tannat": "Tannat",
+   "tempranillo-tinto": "Tempranillo",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "vermentino": "Vermentino",
+   "vernaccia-di-san-gimignano": "Vernaccia Di S. Giminiano",
+   "viognier": "Viognier",
+   "mueller-thurgau-weiss": "Mueller Thurgau",
+   "muscat-of-alexandria": "Zibibbo"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "calabrese",
+   "grillo",
+   "catarratto-bianco-lucido",
+   "catarratto-bianco-comune",
+   "nocera",
+   "ansonica"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A0783",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0783_sd0.txt."
+  }
  },
  "styles": {
   "eu_categories": [
@@ -171,5 +263,41 @@
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
    }
   ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "“Mamertino di Milazzo” or “Mamertino” white, Grillo-Ansonica or Grillo-Inzolia or vice versa. Short text description Colour: more or less intense straw, sometimes with green reflections; smell: pleasing, fine, characteristic, more or less fruity, delicate; taste: dry, balanced, harmonious, fresh. Total volume alcohol content minimum:11,00% vol. Minimum non-reducer extract: 15.0 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 5 in grams per liter expressed in tartaric acid Maximum volatile acid (in milliquivalents per liter): Maximum sulphur dioxide (in milligrams per liter): “Mamertino di Milazzo” or “Mamertino” white reserve. Short text description Color: golden yellow more or less intense, sometimes with amber reflections; smell: ethereal, full, characteristic, sometimes more or less passito; taste: from dry, to sweet, pleasant, typical. Total volume alcoholic strength minimum:13,00% vol. Minimum non-reducer extract: 20.0 g/l. ...",
+   "original": "“Mamertino di Milazzo” o “Mamertino” bianco, Grillo-Ansonica o Grillo-Inzolia o viceversa. Breve descrizione testuale Colore: paglierino più o meno intenso, talvolta con riflessi verdolini; odore: gradevole, fine, caratteristico, più o meno fruttato,delicato; sapore: secco, equilibrato, armonico, fresco. Titolo alcolometrico volumico totale minimo:11,00% vol. Estratto non riduttore minimo: 15,0 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): “Mamertino di Milazzo” o “Mamertino” bianco riserva. Breve descrizione testuale Colore: giallo dorato più o meno intenso, talvolta con riflessi ambrati; odore: etereo, pieno, caratteristico, talvolta più o meno passito; sapore: dal secco, all’amabile al dolce, gradevole, tipico. Titolo alcolometrico volumico totale minimo:13,00% vol. Estratto non riduttore minimo: 20,0 g/l. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0783",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0783_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Mamertino di Milazzo or Mamertino The link with the geographical area delimited by the DOC “Mamertino di Milazzo” is compromised by the interaction between the environmental peculiarities (holiday, ventilated environment, clay component of the soils, mild climate, monthly and daily modest thermal excursion), the historical tradition and human factors (vines, breeding forms, plant sexes and systems of traditional pruning).",
+   "original": "Mamertino di Milazzo o Mamertino Il legame con la zona geografica delimitata della DOC “Mamertino di Milazzo” è comprovato dall'interazione tra le peculiarità ambientali (orografia collinare, ambiente ventilato, componente argillosa dei terreni, clima mite, escursione termica mensile e giornaliera modesta), la tradizione storica e fattori umani (vitigni, forme di allevamento, sesti d’impianto e sistemi di potatura tradizionali), le pratiche relative all’elaborazione dei vini (invecchiamento di almeno due anni per la tipologia riserva sia bianco che rosso) consolidate in zona, e le tecniche produttive che permettono di ottenere le specifiche qualità delle tipologie dei vini DOC in questione.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0783",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0783_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
  }
 }

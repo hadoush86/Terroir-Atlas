@@ -1,0 +1,65 @@
+{
+ "id": "au-the-peninsulas",
+ "name": {
+  "local": "The Peninsulas",
+  "en": "The Peninsulas"
+ },
+ "country": "AU",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "Australia: Register of Protected Geographical Indications and Other Terms (Wine Australia Act 2013)",
+  "level": "Zone",
+  "eu_type": null,
+  "status": "registered",
+  "year_created": {
+   "value": 1996,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://wineaustralia.com/labelling/register-of-protected-gis-and-other-terms/geographical-indications",
+     "title": "Register of Protected GIs and Other Terms: Australian geographical indications",
+     "publisher": "Wine Australia (Geographical Indications Committee register)",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Rows saved as pipeline/raw/au_gi/register.txt."
+    }
+   ],
+   "note": "Entered on the Register of Protected GIs on 1996-12-27."
+  },
+  "governing_body": "Geographical Indications Committee, Wine Australia"
+ },
+ "identity_sources": [
+  {
+   "url": "https://wineaustralia.com/labelling/register-of-protected-gis-and-other-terms/geographical-indications",
+   "title": "Register of Protected GIs and Other Terms: Australian geographical indications",
+   "publisher": "Wine Australia (Geographical Indications Committee register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Rows saved as pipeline/raw/au_gi/register.txt."
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "boundary",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "grapes": {
+  "permitted": [],
+  "unresolved": [],
+  "note": "An Australian GI sets no list of grape varieties. How much of a wine must come from the GI to use its name is set by the blending rules of the Wine Australia Regulations.",
+  "sources": [
+   {
+    "url": "https://www.wineaustralia.com/labelling/further-information/the-blending-rules",
+    "title": "The blending rules",
+    "publisher": "Wine Australia",
+    "accessed": "2026-12-13",
+    "tier": "official"
+   }
+  ]
+ }
+}

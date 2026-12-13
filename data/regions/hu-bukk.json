@@ -17,7 +17,7 @@
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
   },
   "governing_body": null,
   "eu_protection_date": "2007-05-10",
@@ -125,7 +125,7 @@
     "why": "not found in VIVC"
    }
   ],
-  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 7 names in that list could not be matched to a variety in the atlas: Cabernet sauv., Ezerfürtű, Cserszegi fűszeres, Csabagyöngye, Ügyiratszám: PDO-HU-A1500-AM01, Leányka and others.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -134,7 +134,100 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-HU-A1500",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-HU-A1500_sd0.txt."
    }
+  ],
+  "spec_names": {
+   "blauburger": "Blauburger",
+   "biborkadarka": "Bíbor Kadarka",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "chasselas-blanc": "Chasselas",
+   "csaba-gyoengye": "Csabagyöngye",
+   "cserszegi-fueszeres": "Cserszegi Füszeres",
+   "ezerfuertue": "Ezerfürtü",
+   "furmint": "Furmint",
+   "harslevelue": "Hárslevelü",
+   "irsai-oliver": "Irsai Oliver",
+   "kadarka-kek": "Kadarka",
+   "feteasca-regala": "Királyleányka",
+   "blaufraenkisch": "Kékfrankos",
+   "portugieser-blau": "Kékoportó",
+   "medoc-noir": "Menoire",
+   "merlot-noir": "Merlot",
+   "welschriesling": "Olasz Rizling",
+   "muscat-ottonel": "Ottonel Muskotály",
+   "pinot-blanc": "Pinot Blanc",
+   "pinot-noir": "Pinot Noir",
+   "mueller-thurgau-weiss": "Rizlingszilváni",
+   "sauvignon-blanc": "Sauvignon",
+   "semillon": "Semillon",
+   "syrah": "Syrah",
+   "pinot-gris": "Szürkebarát",
+   "muscat-a-petits-grains-blancs": "Sárga Muskotály",
+   "savagnin-blanc": "Tramini",
+   "turan": "Turán",
+   "zengoe": "Zengö",
+   "zenit": "Zenit",
+   "zweigeltrebe-blau": "Zweigelt",
+   "veltliner-gruen": "Zöld Veltelíni"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "zweigeltrebe-blau",
+   "veltliner-gruen",
+   "zenit",
+   "zengoe",
+   "cabernet-franc",
+   "blauburger",
+   "biborkadarka",
+   "furmint",
+   "feteasca-regala",
+   "portugieser-blau",
+   "blaufraenkisch",
+   "kadarka-kek",
+   "irsai-oliver",
+   "harslevelue",
+   "chasselas-blanc",
+   "chardonnay-blanc",
+   "muscat-ottonel",
+   "welschriesling",
+   "merlot-noir",
+   "medoc-noir",
+   "pinot-gris",
+   "syrah",
+   "semillon",
+   "muscat-a-petits-grains-blancs",
+   "turan",
+   "savagnin-blanc",
+   "mueller-thurgau-weiss",
+   "pinot-noir",
+   "pinot-blanc"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-HU-A1500",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-HU-A1500_sd0.txt."
+  },
+  "principal_unresolved": [
+   "Cabernet sauv.",
+   "Ezerfürtű",
+   "Cserszegi fűszeres",
+   "Csabagyöngye",
+   "Ügyiratszám: PDO-HU-A1500-AM01",
+   "Leányka",
+   "Sauvignon"
   ]
  },
  "styles": {
@@ -155,5 +248,41 @@
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
    }
   ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "white Short text description With fresh, fresh, fresh, fresh, long-tasting fruit and other aromas and flavors in the case of varietal powder. White wine can be produced in dry, semi-dry, semi-sweet and sweet categories. General analytical characteristics Maximum total alcoholic strength by weight: Minimum total 9 alcoholic strength (% w / w): acidity expressed as minimum total 4,6 tartaric acid content (g / l): Maximum volatile acid content 18 (milliequivalents / litre): Maximum total sulphur dioxide content (mg / l): rosé Short description of fresh, fresh fruit of blue grapes, fruit flavours (raspberries, peaches, sour cherries, currants, strawberries, etc.), light wine with flowering aromas, with a slight fruity....",
+   "original": "fehér Rövid szöveges leírás Friss, üde jellegű, hosszú ízű, fajtabor esetében a fajtára jellemző gyümölcs és egyéb illa-tokkal, ízekkel. Száraz, félszáraz, félédes és édes kategóriában is készíthető fehérbor. Általános analitikai jellemzők Maximális teljes alkoholtartalom (tömegszázalék): Minimális teljes 9 alkoholtartalom (tömegszázalék): Minimális teljes 4,6 borkősavtartalomban (g/l) kifejezve savtartalom: Maximális illósavtartalom 18 (milliekvivalens/liter): Maximális teljes kén-dioxid-tartalom (mg/l): rosé Rövid szöveges leírás Kékszőlőből készült friss, üde gyümölcs illatokkal, gyümölcs ízekkel (málna, őszibarack, meggy, ribizli, szamóca stb.), esetleg virág aromákkal rendelkező könnyed, élénk savakkal bíró friss bor, mérsékelt fanyarsággal. …",
+   "lang": "hu",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-HU-A1500",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-HU-A1500_sd0.txt. Machine translation (Argos Translate, offline) of the official Hungarian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "A relatively balanced climate on the hillsides and plateau at the foot of the East Bukk is produced from grapes with high Mustfos and vivid acids for the year. The cold north-east winds allow us to taste beautiful wine with acidity. During the harvest, the weather is usually shaped by an eastern anticyclone, which is why the crops often grow and exceed. High mustpoints are mainly due to this. The \"dyes' at the foot of Beech have a good water-holding capacity to promote balanced development of plants due to relatively low annual precipitation. The soil makes the boars\" graceful \"in addition to taste and aroma wealth.",
+   "original": "A Kelet-Bükk lábánál található domboldalakon és fennsíkokon viszonylag kiegyenlített klímán évről-évre magas mustfokokkal és élénk savakkal rendelkező szőlőből íz és zamatgazdag borok készülnek. A hideg Észak-keleti szelek hatására szép savgerincű borokat kóstolhatunk. Szüret idején rendszerint keleti anticiklon alakítja az időjárást, emiatt gyakran töpped és túlérik a termés. A magas mustfokok is elsősorban ennek köszönhetőek. A Bükk lábánál található „nyirok” talajok jó vízmegtartó képességgel bírnak, ami elősegíti a növények kiegyensúlyozott fejlődését a viszonylag alacsony éves csapadék miatt. A talaj hatására az íz és aroma-gazdagság mellett „földízűek” lesznek az óborok.",
+   "lang": "hu",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-HU-A1500",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-HU-A1500_sd0.txt. Machine translation (Argos Translate, offline) of the official Hungarian text; the original is shown alongside."
+    }
+   ]
+  }
  }
 }

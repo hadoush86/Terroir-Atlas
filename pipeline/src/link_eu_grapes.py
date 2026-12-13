@@ -298,8 +298,8 @@ def apply(rows, cache):
         linked += len(permitted)
         unres += len(unresolved)
         r["grapes"] = {"permitted": sorted(permitted), "unresolved": unresolved,
-                       "note": "All varieties permitted by the product specification (principal/secondary split and blending "
-                               "rules to be added from the specification text).", "sources": [SRC]}
+                       "note": "Every variety the product specification permits. Which of them are the main grapes, and any "
+                               "blending rules, are not read from the specification yet.", "sources": [SRC]}
         rules = {}
         y = num(row["Maximum_yield_hl"])
         if y is not None:

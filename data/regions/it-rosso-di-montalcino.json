@@ -14,10 +14,20 @@
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
   },
   "governing_body": null,
-  "eu_protection_date": "1996-11-15"
+  "eu_protection_date": "1996-11-15",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
  },
  "identity_sources": [
   {
@@ -73,7 +83,7 @@
    "sangiovese"
   ],
   "unresolved": [],
-  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -82,8 +92,31 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A1456",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1456_sd0.txt."
    }
-  ]
+  ],
+  "spec_names": {
+   "sangiovese": "Sangiovese"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "sangiovese"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A1456",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1456_sd0.txt."
+  }
  },
  "styles": {
   "eu_categories": [
@@ -105,5 +138,41 @@
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
    }
   ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "ROSSO DI MONTALCINO Short text description It is appreciated for its fragrance and freshness due to the fruity primary aromas and secondary aromas coming from fermentation. Easy to match and versatility features. It is a visually clear, brilliant wine, of intense ruby red colour. It has characteristic and intense aroma and dry, warm and pleasing tannic taste. It is accompanied by dishes with structured sauces and meats, cheeses and meats not too structured. It is served in large-shaped glasses and at a temperature of 16-18°C. Minimum total acometric title: 12,00% vol; total acidity minimum: 5,00g/l; extract not reducer minimum: 22,00 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 5,00 in grams per liter expressed in tartaric acid Maximum volatile acidity 20,00 (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter):",
+   "original": "ROSSO DI MONTALCINO Breve descrizione testuale E’ apprezzato per la sua fragranza e freschezza dovuta agli aromi primari fruttati e aromi secondari provenienti dalla fermentazione. Di facile abbinamento e caratteristiche di versatilità. E’ un vino visivamente limpido, brillante, di colore rosso rubino intenso. Ha profumo caratteristico ed intenso e sapore asciutto, caldo e gradevolmente tannico. Si accompagna a primi piatti con salse strutturate ed a salumi, formaggi e carni non troppo strutturate. Va servito in calici a forma ampia e ad una temperatura di 16-18°C. Titolo alcometrico volimico totale minimo: 12,00% vol; acidità totale minima: 5,00g/l; estratto non riduttore minimo: 22,00 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 5,00 in grammi per litro espresso in acido tartarico Acidità volatile massima 20,00 (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro):",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1456",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1456_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "ROSSO DI MONTALCINO> The pruning systems and the cultivation of the vineyard take into account the pedoclimatic environment and the scarcity of water reserves in the summer.The poor soils of organic substance, limestone and with water shortage, allow the Sangiovese vine to develop with contained vigory and consequently limited production. The grapes are the consequence of the behaviour of the Sangiovese vine during the vegetative phase. The poverty of soils, the lack of water, ventilation and the degree of insolation, allow to obtain grapes to a perfect state of maturation and healthy from the plant health point of view.",
+   "original": "ROSSO DI MONTALCINO> I sistemi di potatura e la coltivazione del vigneto tengono conto dell’ambiente pedoclimatico e della scarsità di riserve idriche nel periodo estivo.I terreni poveri di sostanza organica, calcarei e con carenza di acqua, consentono al vitigno Sangiovese di svilupparsi con vigoria contenuta e con conseguente limitata produzione. Le uve sono la conseguenza del comportamento del vitigno Sangiovese durante la fase vegetativa. La povertà dei terreni, la carenza di acqua, la ventilazione e il grado di insolazione, consentono di ottenere uve ad un perfetto stato di maturazione e sane dal punto di vista fitosanitario.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1456",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1456_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
  }
 }

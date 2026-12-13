@@ -14,10 +14,20 @@
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
   },
   "governing_body": null,
-  "eu_protection_date": "2011-12-21"
+  "eu_protection_date": "2011-12-21",
+  "national_tier": "DOCG",
+  "tier_note": "Denominazione di origine controllata e garantita, Italy's top tier; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
  },
  "identity_sources": [
   {
@@ -123,7 +133,7 @@
    "vermentino-nero"
   ],
   "unresolved": [],
-  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -132,8 +142,81 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A1246",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1246_sd0.txt."
    }
-  ]
+  ],
+  "spec_names": {
+   "alicante-henri-bouschet": "Alicante Bouschet",
+   "alicante-42205": "Alicante",
+   "ancellotta": "Ancellotta",
+   "barbera-nera": "Barbera",
+   "barsaglina": "Barsaglina",
+   "bonamico": "Bonamico",
+   "bracciola-nera": "Bracciola Nera",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "calabrese": "Calabrese",
+   "caloria": "Caloria",
+   "canaiolo-nero": "Canaiolo Nero",
+   "canina-nera": "Canina Nera",
+   "carignan-noir": "Carignano",
+   "ciliegiolo": "Ciliegiolo",
+   "colombana-nera": "Colombana Nera",
+   "abrusco": "Colorino",
+   "foglia-tonda": "Foglia Tonda",
+   "gamay-noir": "Gamay",
+   "terzi-1": "Gratena",
+   "groppello-di-mocasina": "Groppello Di S. Stefano",
+   "groppello-gentile": "Groppello Gentile",
+   "lambrusco-maestri": "Lambrusco Maestri",
+   "cot": "Malbech",
+   "malvasia-nera-di-brindisi": "Malvasia Nera Di Lecce",
+   "sciaccarello": "Mammolo",
+   "mazzese": "Mazzese",
+   "merlese": "Merlese",
+   "merlot-noir": "Merlot",
+   "mondeuse-noire": "Mondeuse",
+   "montepulciano": "Montepulciano",
+   "pinot-noir": "Pinot Nero",
+   "pollera-nera": "Pollera Nera",
+   "sangiovese": "Prugnolo Gentile",
+   "rebo": "Rebo",
+   "refosco-dal-peduncolo-rosso": "Refosco Dal Peduncolo Rosso",
+   "roussin": "Roussin",
+   "sagrantino": "Sagrantino",
+   "maiolica": "Sanforte",
+   "schiava-gentile": "Schiava Gentile",
+   "syrah": "Syrah",
+   "tempranillo-tinto": "Tempranillo",
+   "teroldego": "Teroldego",
+   "vermentino-nero": "Vermentino Nero",
+   "carmenere": "Carmenere",
+   "cesanese-d-affile": "Cesanese D Affile",
+   "gralima": "Gralima",
+   "grand-noir": "Grand Noir",
+   "muscat-hamburg": "Moscato D Amburgo",
+   "monastrell": "Mourvedre",
+   "nocchianello-nero": "Nocchianello Nero"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "sangiovese"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A1246",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1246_sd0.txt."
+  }
  },
  "styles": {
   "eu_categories": [
@@ -155,5 +238,41 @@
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
    }
   ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Montecucco Sangiovese also with the mention reserve Short text description Color: intense ruby red, tending to the garnet in the Reserve. Odor: fruity and characteristic; wide, vinous, elegant in the Reserve. Flavour: harmonious, dry, slightly tannic; full, dry, warm, elegant, with possible hint of wood in the Reserve. Title Total Volume Alcoholic Minimum: 13.00 % vol; reserve 13.50 % vol; Minimum non-reducer extract: 25,0 g/l; for mention reserve 26,0 g/l General analytical characteristics Total alcoholic strength (% vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4,50 in grams per liter expressed in tartaric acid Maximum volatile acidity 20,00 (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter):",
+   "original": "Montecucco Sangiovese anche con la menzione riserva Breve descrizione testuale Colore: rosso rubino intenso, tendente al granato nella Riserva. Odore: fruttato e caratteristico; ampio, vinoso, elegante nella Riserva. Sapore: armonico, asciutto, leggermente tannico; pieno, asciutto, caldo, elegante, con eventuale sentore di legno nella Riserva. Titolo Alcoolometrico volumico totale minimo: 13,00 % vol; per la menzione riserva 13,50 %vol; Estratto non riduttore minimo: 25,0 g/l; per la menzione riserva 26,0 g/l Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,50 in grammi per litro espresso in acido tartarico Acidità volatile massima 20,00 (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro):",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1246",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1246_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "DOCG Montecucco Sangiovese The territory is hilly and pedecollinary, the mild climate but sufficiently rainy and ventilated, with good daily thermal excursion; the soils are free and rich in skeletons, mostly deriving from the disintegration of sandstones and with high chemical and biological fertility. It is a wine area of great tradition, dating back to the Etruscans, ideal for the cultivation of the vine, raised to Guyot and spurred cord with high plant density. The prevailing, traditional variety of the territory is Sangiovese, which can express a strong characterization of wines, fruity and slightly tannic if young, of good structure, wide, full and elegant if older.",
+   "original": "DOCG Montecucco Sangiovese Il territorio è collinare e pedecollinare, il clima mite ma sufficientemente piovoso e ventilato, con buona escursione termica giornaliera; i terreni sono franchi e ricchi di scheletro, derivanti perlopiù dal disfacimento di rocce arenarie e con fertilità chimica e biologica elevata. È una zona viticola di grande tradizione, risalente agli Etruschi, ideale per la coltivazione della vite, allevata a Guyot e cordone speronato con elevate densità di impianto. La varietà prevalente, tradizionale del territorio, è il Sangiovese, che riesce a esprimere una forte caratterizzazione dei vini, fruttati e lievemente tannici se giovani, di buona struttura, ampi, pieni ed eleganti se più invecchiati.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1246",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1246_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
  }
 }

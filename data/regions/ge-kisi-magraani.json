@@ -53,8 +53,106 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "boundary",
-   "all content groups"
+   "all content groups",
+   "legal boundary"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "kisi"
+  ],
+  "unresolved": [],
+  "note": "Varieties named in the specification's section on vine varieties (shares and blending limits are in the text).",
+  "rule_text": "Wine \"Kisi Magraani\" shall be prepared only from the grapes of Kisi (synonym – Kisi Magraani). Usage of other varieties is prohibited at the winemaking.",
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/1026",
+    "title": "National Wine Agency of Georgia: product specification of Kisi Magraani (Download file)",
+    "publisher": "National Wine Agency of Georgia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/ge/ge-kisi-magraani.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   45.36163,
+   42.09405
+  ],
+  "bbox": [
+   45.30839,
+   42.0676,
+   45.40147,
+   42.11545
+  ],
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/1026",
+    "title": "National Wine Agency of Georgia: product specification of Kisi Magraani (Download file)",
+    "publisher": "National Wine Agency of Georgia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   },
+   {
+    "url": "https://download.geonames.org/export/dump/GE.zip",
+    "title": "GeoNames gazetteer, Georgia (GE.zip)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-11",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Centroid of the villages the specification lists (Magraani, Pichkhovani, Argokhi, Babaneuri). Outline: hull of the 4 villages the specification lists, widened by 1.5 km. Approximate, not the legal limit (described in words and cadastral references)."
+ },
+ "topography": {
+  "alt_min_m": 400,
+  "alt_max_m": 800,
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/1026",
+    "title": "National Wine Agency of Georgia: product specification of Kisi Magraani (Download file)",
+    "publisher": "National Wine Agency of Georgia",
+    "accessed": "2026-12-11",
+    "tier": "official"
+   }
+  ],
+  "note": "Vineyard altitude range set by the specification."
+ },
+ "styles": {
+  "colours": [
+   "white",
+   "orange"
+  ],
+  "types": [
+   {
+    "colour": "white",
+    "sweetness": "dry",
+    "sugar": "≤ 4 g/l"
+   },
+   {
+    "colour": "orange",
+    "sweetness": "dry",
+    "sugar": "≤ 4 g/l"
+   }
+  ],
+  "rules": {
+   "max_yield_kg_ha": 8000,
+   "max_wine_l_per_t": 650,
+   "min_alcohol": "white 11%, amber 12%",
+   "method": "Amber Kisi Magraani is fermented on its skins in qvevri at no more than 28 °C and stays on them until 1 February of the next year."
+  },
+  "sources": [
+   {
+    "url": "https://wine.gov.ge/En/Wine/1026",
+    "title": "Appellation of origin specification: Kisi Magraani",
+    "publisher": "National Wine Agency of Georgia (LEPL, Ministry of Environmental Protection and Agriculture)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "English specification (PDF on this page)."
+   }
   ]
  }
 }

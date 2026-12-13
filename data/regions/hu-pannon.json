@@ -14,7 +14,7 @@
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
   },
   "governing_body": null,
   "eu_protection_date": "2009-08-01"
@@ -115,7 +115,7 @@
     "why": "not found in VIVC"
    }
   ],
-  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 3 names in that list could not be matched to a variety in the atlas: Ügyiratszám: PDO-HU-A1380, Cabernet sauv., Cserszegi fűszeres.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -124,7 +124,83 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-HU-A1380",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-HU-A1380_sd0.txt."
    }
+  ],
+  "spec_names": {
+   "blauburger": "Blauburger",
+   "pinot-precoce-noir": "Blauer Frühburgunder",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "zierfandler-rot": "Cirfandli",
+   "csaba-gyoengye": "Csabagyöngye",
+   "cserszegi-fueszeres": "Cserszegi Füszeres",
+   "csomorika": "Csomorika",
+   "domina": "Domina",
+   "furmint": "Furmint",
+   "muscat-hamburg": "Hamburgi Muskotály",
+   "harslevelue": "Hárslevelü",
+   "irsai-oliver": "Irsai Oliver",
+   "juhfark": "Juhfark",
+   "kadarka-kek": "Kadarka",
+   "karat": "Karát",
+   "feteasca-regala": "Királyleányka",
+   "blaufraenkisch": "Kékfrankos",
+   "portugieser-blau": "Kékoportó",
+   "medoc-noir": "Menoire",
+   "merlot-noir": "Merlot",
+   "nektar": "Nektár",
+   "welschriesling": "Olasz Rizling",
+   "muscat-ottonel": "Ottonel Muskotály",
+   "pinot-blanc": "Pinot Blanc",
+   "pinot-noir": "Pinot Noir",
+   "riesling-weiss": "Rajnai Rizling",
+   "rubintos": "Rubintos",
+   "sauvignon-blanc": "Sauvignon",
+   "syrah": "Syrah",
+   "pinot-gris": "Szürkebarát",
+   "muscat-a-petits-grains-blancs": "Sárga Muskotály",
+   "savagnin-blanc": "Tramini",
+   "zefir": "Zefir",
+   "zenit": "Zenit",
+   "zweigeltrebe-blau": "Zweigelt",
+   "veltliner-gruen": "Zöld Veltelíni"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "zweigeltrebe-blau",
+   "pinot-noir",
+   "merlot-noir",
+   "blaufraenkisch",
+   "kadarka-kek",
+   "cabernet-franc",
+   "veltliner-gruen",
+   "riesling-weiss",
+   "welschriesling",
+   "harslevelue",
+   "furmint",
+   "chardonnay-blanc"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-HU-A1380",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-HU-A1380_sd0.txt."
+  },
+  "principal_unresolved": [
+   "Ügyiratszám: PDO-HU-A1380",
+   "Cabernet sauv.",
+   "Cserszegi fűszeres"
   ]
  },
  "styles": {

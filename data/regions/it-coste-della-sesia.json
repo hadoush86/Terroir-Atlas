@@ -14,10 +14,20 @@
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
   },
   "governing_body": null,
-  "eu_protection_date": "2004-04-14"
+  "eu_protection_date": "2004-04-14",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
  },
  "identity_sources": [
   {
@@ -125,7 +135,7 @@
     "why": "ambiguous: [1543, 2826, 3251, 3626, 3736, 12830, 19014]"
    }
   ],
-  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -134,8 +144,81 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A1138",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1138_sd0.txt."
    }
-  ]
+  ],
+  "spec_names": {
+   "albarossa": "Albarossa",
+   "ancellotta": "Ancellotta",
+   "avarengo": "Avarengo",
+   "barbera-nera": "Barbera",
+   "persan": "Becuet",
+   "brachetto": "Brachetto",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chatus": "Chatus",
+   "ciliegiolo": "Ciliegiolo",
+   "cornarea": "Cornarea",
+   "croatina": "Croatina",
+   "dolcetto": "Dolcetto",
+   "doux-d-henri": "Doux D'Henry",
+   "durasa": "Durasa",
+   "erbaluce-bianca": "Erbaluce",
+   "freisa": "Freisa",
+   "gamay-noir": "Gamay",
+   "gamba-rossa": "Gamba Rossa",
+   "grignolino": "Grignolino",
+   "lambrusca-di-alessandria": "Lambrusca Di Alessandria",
+   "malvasia-di-casorzo": "Malvasia Di Casorzo",
+   "malvasia-di-schierano": "Malvasia Di Schierano",
+   "malvasia-nera-lunga": "Malvasia Nera Lunga",
+   "merlot-noir": "Merlot",
+   "moscato-nero-di-acqui": "Moscato Nero Di Acqui",
+   "nebbiolo": "Nebbiolo",
+   "ner-d-ala": "Ner D'Ala",
+   "neretta-cuneese": "Neretta Cuneese",
+   "neretto-di-bairo": "Neretto Di Bairo",
+   "passau": "Passau",
+   "pelaverga": "Pelaverga",
+   "pelaverga-piccolo": "Pelaverga Piccolo",
+   "verdot-petit": "Petit Verdot",
+   "pinot-noir": "Pinot Nero",
+   "plassa": "Plassa",
+   "quagliano": "Quagliano",
+   "sangiovese": "Sangiovese",
+   "cellerina": "Slarina",
+   "syrah": "Syrah",
+   "teroldego": "Teroldego",
+   "uva-rara": "Uva Rara",
+   "uvalino": "Uvalino",
+   "vespolina": "Vespolina",
+   "avana": "Avana'",
+   "bragat-rosa": "Bragat Rosa",
+   "montanera": "Montanera",
+   "ruche": "Ruche'"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "vespolina",
+   "croatina",
+   "nebbiolo",
+   "erbaluce-bianca"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A1138",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1138_sd0.txt."
+  }
  },
  "styles": {
   "eu_categories": [
@@ -156,5 +239,41 @@
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
    }
   ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Costs of Red Sesia Short description textual color: intense ruby tending to orange when aged; odor: fine, intense, characteristic; taste: dry, harmonic, typical; alcoholic strength: minimum total volume: 11,00% vol; General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.5 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): Costs of Sesia Croatina Short description of the textual color: more or less intense red; odor: characteristic, intense; flavor: dry, balanced, of body; total volume alcoholic strength: 11,00% vol; General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.5 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): Costs of Sesia Vespolina Short description of the textual color: intense red; odor: characteristic, intense; taste: dry, harmonious, sometimes lively; alcoholic strength of minimum volume: 11,00% vol; General analytical characteristics Alcohol content ...",
+   "original": "Coste della Sesia Rosso Breve descrizione testuale colore: rubino intenso tendente all'aranciato se invecchiato; odore: fine, intenso, caratteristico; sapore: asciutto, armonico, tipico; titolo alcolometrico volumico totale minimo: 11,00% vol; Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Coste della Sesia Croatina Breve descrizione testuale colore: rosso più o meno intenso; odore: caratteristico, intenso; sapore: secco, equilibrato, di corpo; titolo alcolometrico volumico totale minimo: 11,00% vol; Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Coste della Sesia Vespolina Breve descrizione testuale colore: rosso intenso; odore: caratteristico, intenso; sapore: secco, armonico, talvolta vivace; titolo alcolometrico volumico totale minimo: 11,00% vol; Caratteristiche analitiche generali Titolo alcolometri …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1138",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1138_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "DOC Coste della Sesia The territories of the DOC Coste della Sesia, are included in the Sesia River basin and have a tradition and a consolidated reputation over the centuries.The territory is a composite area with important differences from a climatic and morphological point of view. A territory, therefore, where the promotion of wine is not an end to itself, but contributes to the overall valorisation of the territorial areas that fall under the doc and that around the wine, and near the wine has built its own history and its identity, with environmental value and landscape closely connected to it.",
+   "original": "DOC Coste della Sesia I territori della doc Coste della Sesia , sono compresi nel bacino del Fiume Sesia e vantano sicuramente una tradizione ed una fama consolidata nei secoli .Il territorio risulta essere un’area composita con importanti differenze da un punto di vista climatico e morfologico. Un territorio , quindi, dove la promozione vitivinicola non è fine a sé stessa, ma contribuisce alla valorizzazione complessiva degli ambiti territoriali che ricadono sotto la doc e che intorno al vino, e vicino al vino ha costruito la propria storia e la propria identità , con valenza ambientale e paesaggistica ad essa strettamente collegata.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1138",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1138_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
  }
 }

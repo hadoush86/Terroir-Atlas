@@ -14,10 +14,20 @@
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
   },
   "governing_body": null,
-  "eu_protection_date": "1981-06-11"
+  "eu_protection_date": "1981-06-11",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
  },
  "identity_sources": [
   {
@@ -172,7 +182,7 @@
     "why": "ambiguous: [12953, 12963, 22304, 22710, 25001]"
    }
   ],
-  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -181,8 +191,122 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A1488",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1488_sd0.txt."
    }
-  ]
+  ],
+  "spec_names": {
+   "albana-bianca": "Albana",
+   "albarola": "Albarola",
+   "alicante-henri-bouschet": "Alicante Bouschet",
+   "alicante-42205": "Alicante",
+   "ancellotta": "Ancellotta",
+   "ansonica": "Ansonica",
+   "barbera-nera": "Barbera",
+   "barsaglina": "Barsaglina",
+   "biancone": "Biancone",
+   "bonamico": "Bonamico",
+   "bracciola-nera": "Bracciola Nera",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "calabrese": "Calabrese",
+   "caloria": "Caloria",
+   "canaiolo-nero": "Canaiolo Nero",
+   "canina-nera": "Canina Nera",
+   "carignan-noir": "Carignano",
+   "chardonnay-blanc": "Chardonnay",
+   "ciliegiolo": "Ciliegiolo",
+   "clairette-blanche": "Clairette",
+   "colombana-nera": "Colombana Nera",
+   "abrusco": "Colorino",
+   "durella": "Durella",
+   "fiano": "Fiano",
+   "foglia-tonda": "Foglia Tonda",
+   "gamay-noir": "Gamay",
+   "terzi-1": "Gratena",
+   "grechetto-bianco": "Grechetto",
+   "greco": "Greco",
+   "groppello-di-mocasina": "Groppello Di S. Stefano",
+   "groppello-gentile": "Groppello Gentile",
+   "bruni-54": "Incrocio Bruni 54",
+   "lambrusco-maestri": "Lambrusco Maestri",
+   "rollo": "Livornese Bianca",
+   "cot": "Malbech",
+   "malvasia-bianca-di-candia": "Malvasia Bianca Di Candia",
+   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
+   "malvasia-istriana": "Malvasia Istriana",
+   "malvasia-nera-di-brindisi": "Malvasia Nera Di Brindisi",
+   "sciaccarello": "Mammolo",
+   "manzoni-bianco": "Manzoni Bianco",
+   "marsanne": "Marsanne",
+   "mazzese": "Mazzese",
+   "merlese": "Merlese",
+   "merlot-noir": "Merlot",
+   "mondeuse-noire": "Mondeuse",
+   "montepulciano": "Montepulciano",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "orpicchio": "Orpicchio",
+   "manseng-petit-blanc": "Petit Manseng",
+   "pinot-blanc": "Pinot Bianco",
+   "pinot-gris": "Pinot Grigio",
+   "pinot-noir": "Pinot Nero",
+   "pollera-nera": "Pollera Nera",
+   "sangiovese": "Prugnolo Gentile",
+   "rebo": "Rebo",
+   "refosco-dal-peduncolo-rosso": "Refosco Dal Peduncolo Rosso",
+   "welschriesling": "Riesling Italico",
+   "riesling-weiss": "Riesling Renano",
+   "roussanne": "Roussanne",
+   "roussin": "Roussin",
+   "sagrantino": "Sagrantino",
+   "maiolica": "Sanforte",
+   "sauvignon-blanc": "Sauvignon",
+   "schiava-gentile": "Schiava Gentile",
+   "semillon": "Semillon",
+   "syrah": "Syrah",
+   "tempranillo-tinto": "Tempranillo",
+   "teroldego": "Teroldego",
+   "gewuerztraminer": "Traminer Aromatico",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "verdea": "Verdea",
+   "verdicchio-bianco": "Verdicchio Bianco",
+   "vermentino": "Vermentino",
+   "vermentino-nero": "Vermentino Nero",
+   "vernaccia-di-san-gimignano": "Vernaccia Di S. Giminiano",
+   "viognier": "Viognier",
+   "carmenere": "Carmenere",
+   "cesanese-d-affile": "Cesanese D Affile",
+   "gralima": "Gralima",
+   "grand-noir": "Grand Noir",
+   "muscat-hamburg": "Moscato D Amburgo",
+   "monastrell": "Mourvedre",
+   "mueller-thurgau-weiss": "Mueller Thurgau",
+   "nocchianello-peloso-a-spiga-di-granturco": "Nocchianello Bianco",
+   "nocchianello-nero": "Nocchianello Nero"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "vermentino",
+   "chardonnay-blanc",
+   "malvasia-bianca-lunga",
+   "sauvignon-blanc",
+   "sangiovese",
+   "trebbiano-toscano"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A1488",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1488_sd0.txt."
+  }
  },
  "styles": {
   "eu_categories": [
@@ -204,5 +328,41 @@
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
    }
   ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "San Torpè bianco, also Chardonnay, Sauvignon, Vermentino, Trebbiano, Vin Santo and Vin Santo Riserva Short description of the text Color: straw yellow more or less intense and from gilded to amber intense for Vin Santo Odore: vinous, lively, characteristic and intense and ethereal for Vin Santo Sapore: dry, delicate, harmonious, dry typical of the vine; for Vin Santo with dry dessert Minimum total volume alcoholic strength (% vol):11,00 in white, even monovitine, 16,00 in Vin Santo; Minimum total acidity (g/l):4.50; Maximum volatile acidity (meq/l): 18,00 white, Vin Santo 30,00; Minimum non-reducer extract (g/l): 16,00 in white and monovitamin type, 23,00 in Vin Santo. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.50 in grams per litre expressed in tartaric acid Maximum volatile acidity (in mln) Maximum sulphur dioxide (in milligrams per liter): San Torpè rosato Short text description Color: from soft pink and pink waxysoil Odore: vinous, delicate with intense fruity notes Flavor: dry, fresh, harmonious. ...",
+   "original": "San Torpè bianco, anche Chardonnay, Sauvignon, Vermentino, Trebbiano, Vin Santo e Vin Santo Riserva Breve descrizione testuale Colore: giallo paglierino più o meno intenso e dal dorato all’ambrato intenso per il Vin Santo Odore: vinoso, vivace, caratteristico e intenso ed etereo per il Vin Santo Sapore: secco, delicato, armonico, asciutto tipico del vitigno; per il Vin Santo dal secco a dolce, caldo, vellutato. Titolo alcolometrico volumico totale minimo (% vol):11,00 nel bianco, anche monovitigno, 16,00 nel Vin Santo; Acidità totale minima (g/l):4,50; Acidità volatile massima (meq/l): bianco 18,00, Vin Santo 30,00; Estratto non riduttore minimo (g/l): 16,00 nella tipologia bianco e monovitigno, 23,00 nel Vin Santo. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,50 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): San Torpè rosato Breve descrizione testuale Colore: da rosa tenue e rosa cerasuolo Odore: vinoso, delicato con intense note fruttate Sapore: secco, fresco, armonico. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1488",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1488_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "San Torpè After the Second World War the producers understood the need to form a Consortium to give a name to their product and to regulate its characteristics: the name of San Torpè was chosen that was little known (and therefore did not identify in particular any area of the Province of Pisa) and evoked a very ancient area and devoted to the production of high quality wines. Iinfatti the Targioni Tozzetti Giovanni in his work “Relation of some trips made in Tuscany” (1763) reports that in the annual Camaldolesi the Curtis San Turpis in Sambla was donated to the monks of San Savino in the year 780. San Torpè was declared D.O.C in 1980 after a very long internship.",
+   "original": "San Torpè Dopo la seconda guerra mondiale i produttori compresero la necessità di costituirsi in Consorzio per dare un nome al loro prodotto e regolamentarne le caratteristiche: fu scelto il nome di San Torpè che era poco noto (e quindi non identificava in particolare alcuna zona della Provincia di Pisa) e evocava una zona antichissima e vocata alla produzione dei vini di elevata qualità. Iinfatti il Targioni Tozzetti Giovanni nella sua opera “Relazione di alcuni viaggi fatti in Toscana” (1763) riporta che negli annuali Camaldolesi la Curtis San Turpis in Sambla si trovava donata ai monaci di San Savino nell’anno 780. Il San Torpè dopo un lunghissimo tirocinio fu dichiarato D.O.C nel 1980.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1488",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1488_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
  }
 }

@@ -14,7 +14,7 @@
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
   },
   "governing_body": null,
   "eu_protection_date": "2013-07-01"
@@ -143,7 +143,7 @@
     "why": "ambiguous: [1929, 10790]"
    }
   ],
-  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "note": "Every variety the product specification permits. Which of them are the main grapes, and any blending rules, are not read from the specification yet.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -153,7 +153,56 @@
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
    }
-  ]
+  ],
+  "spec_names": {
+   "alicante-henri-bouschet": "Alicante Bouschet",
+   "blauburger": "Blauburger",
+   "portugieser-blau": "Blauer Portugieser",
+   "blaufraenkisch": "Blaufrankisch",
+   "bouvier": "Bouvier",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "dornfelder": "Dornfelder",
+   "furmint": "Furmint",
+   "gamay-noir": "Gamay",
+   "gewuerztraminer": "Gewürztraminer",
+   "kadarka-kek": "Kadarka",
+   "kavcina-crna": "Kavčina Crna",
+   "kerner": "Kerner",
+   "harslevelue": "Lipovina",
+   "manzoni-bianco": "Manzoni Bijeli",
+   "merlot-noir": "Merlot",
+   "morio-muskat": "Morio Muscat",
+   "moscato-giallo": "Moscato Giallo",
+   "mueller-thurgau-weiss": "Muller Thurgau",
+   "muscat-a-petits-grains-blancs": "Muscat Blanc",
+   "muscat-noir": "Muscat Noir",
+   "muscat-ottonel": "Muscat Ottonel",
+   "neuburger": "Neuburger",
+   "pinot-blanc": "Pinot Blanc",
+   "pinot-gris": "Pinot Gris",
+   "pinot-noir": "Pinot Noir",
+   "plavec-zuti": "Plavec Žuti",
+   "riesling-weiss": "Riesling",
+   "welschriesling": "Riesling Italico",
+   "rotgipfler": "Rotgipfler",
+   "saint-laurent": "Saint Laurent",
+   "savagnin-blanc": "Savagnin Blanc",
+   "semillon": "Semillon",
+   "silvaner-gruen": "Silvaner",
+   "syrah": "Syrah",
+   "zweigeltrebe-blau": "Zweigeltrebe",
+   "sipelj": "Šipelj",
+   "cabernet-cortis": "Cabernet Cortis",
+   "johanniter": "Johanniter",
+   "merzling": "Merzling",
+   "phoenix": "Phoenix",
+   "regent": "Regent",
+   "solaris": "Solaris",
+   "staufer": "Staufer"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
  },
  "styles": {
   "eu_categories": [
@@ -175,5 +224,41 @@
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
    }
   ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "ZOI – zaštićena oznaka izvornosti",
+   "original": null,
+   "lang": "hr",
+   "machine_translated": false,
+   "translated_by": null,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-HR-A1654",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-HR-A1654_sd0.txt. Official text in Croatian (no offline translation model for this language)."
+    }
+   ]
+  },
+  "link": {
+   "text": "ZOI „Plešivica“ obuhvaća prostor koji se nalazi od državne granice sa Slovenijom i južno od rijeke Save (od njena ulaska u Hrvatsku do Ježdovca), zapadno od pravca Ježdovec-Rakov Potok i dalje (preko mjesta Horvati, Donja Zdenčina, Štarjak, Lipnica, Sučelnica i Petrovac) do Lasinja, te sjeverno od pravca rijeka Kupa, Donja Kupčina, Zorkovac, Tomašnica-Mrzljak. Najveći dio površina pod vinogradima nalazi se na jedinstvenim vinogradarskim amfiteatarskim položajima na jugoistočnim obroncima Žumberka i Plešivice. Na ovom području početkom miocena formirana je zapadna obala Savskog tercijarnog bazena. Vinogradi se danas nalaze na antropogenom tlu kojem je u podlozi plitki neogenski sedimenti (karbonati, pijesci i glinasto-laporasti talozi). Ovakva geološka građa i pedološka podloga pogodovala je razvoju vinogradarstva. Iako tla u smislu plodnosti nisu svrstana u najvišu kategoriju, dobrog su kapaciteta za vodu, što uz južne i jugozapadne ekspozicije terena s čak 1900 sunčanih sati godišnje, sumom efektivnih temperatura tijekom vegetacije od 1250 do 1450 ºC i godišnjom količinom oborina od oko 1070 mm, od čega >55% padne u toku vegetacije, čini vrlo pogodne uvjete za vinogradarstvo. Prosječna suma efektivnih temperatura omogućava dozrijevanje sorata II. i III. epohe. Vino: Ekološki čimbenici, izbor sortimenta, te odgovarajuća tehnologija proizvodnje grožđa, osiguravaju visoki potencijal za proizvodnju vina vrhunske kakvoće. Kontinentalna klima s visokim dnevnim i nižim noćnim temperaturama u vrijeme prije berbe grožđa pogoduje proizvodnji svježih, pitkih vina s dobrim sadržajem i sastavom kiselina, izraženih voćnih i cvjetnih primarnih aroma. Tipična su dva vinska stila: prvi, koji karakteriziraju mlada, svježa, živahna vina, te drugi, koji karakteriziraju jednako osvježavajuća vina ali s puno više intenziteta, mineralnosti i slojevitosti, te s potencijalom za odležavanje. Bijela vina su najzastupljenija na ovom području, najčešće se proizvode kao monosortna od Stvoreno dana 02-08-2016 11:15:13 Postojeći nazivi vina – Tehnička dokumentacija 7 /10 sorata Graševina, Rizling rajnski, Kraljevina, Chardonnay, Ranfol, Silvanac zeleni, Pinot sivi i Sauvignon, skladna su, blago aromatična i nerijetko kisela, svježa i pitka. Od bijelih sorata treba istaknuti Sauvignon i Rajnski rizling koji u ovoj regiji na siromašnijim tlima daju svježa vina intenzivnog teka koja uglavnom nisu odležavana u hrastovima bačvama, zbog čega su zadržale primarni sortni karakter. Graševina i Silvanac iz ove regije. također daju prepoznatljiva svježa, lagana vina bogatija kiselinama. …",
+   "original": null,
+   "lang": "hr",
+   "machine_translated": false,
+   "translated_by": null,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-HR-A1654",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-HR-A1654_sd0.txt. Official text in Croatian (no offline translation model for this language)."
+    }
+   ]
+  }
  }
 }

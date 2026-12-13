@@ -14,10 +14,20 @@
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
   },
   "governing_body": null,
-  "eu_protection_date": "2011-12-13"
+  "eu_protection_date": "2011-12-13",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
  },
  "identity_sources": [
   {
@@ -104,7 +114,7 @@
     "why": "not found in VIVC"
    }
   ],
-  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -113,8 +123,57 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A0557",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0557_sd0.txt."
    }
-  ]
+  ],
+  "spec_names": {
+   "aglianico": "Aglianico",
+   "aglianicone": "Aglianicone",
+   "barbera-nera": "Barbera",
+   "bombino-nero": "Bombino Nero",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "calabrese": "Calabrese",
+   "lacrima": "Lacrima",
+   "lambrusco-maestri": "Lambrusco Maestri",
+   "cot": "Malbech",
+   "malvasia-nera-di-basilicata": "Malvasia Nera Di Basilicata",
+   "malvasia-nera-di-brindisi": "Malvasia Nera Di Brindisi",
+   "merlot-noir": "Merlot",
+   "montepulciano": "Montepulciano",
+   "negro-amaro": "Negro Amaro",
+   "notardomenico": "Notardomenico",
+   "cinsaut": "Ottavianello",
+   "verdot-petit": "Petit Verdot",
+   "piedirosso": "Piedirosso",
+   "pinot-noir": "Pinot Nero",
+   "primitivo": "Primitivo",
+   "refosco-dal-peduncolo-rosso": "Refosco Dal Peduncolo Rosso",
+   "sangiovese": "Sangiovese",
+   "somarello-rosso": "Somarello Rosso",
+   "susumaniello": "Susumaniello",
+   "syrah": "Syrah",
+   "uva-di-troia": "Uva Di Troia"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "negro-amaro"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A0557",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0557_sd0.txt."
+  }
  },
  "styles": {
   "eu_categories": [
@@ -138,5 +197,41 @@
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
    }
   ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "(1) DOP “Negroamaro Terra d’Otranto” Red Short text description Color: ruby red more or less intense with any reflections tending to garnet with ageing. Odor: pleasant, intense. Flavor: full, harmonious; Total volume alcohol content minimum 12.50% vol. Extract not reduced minimum:24,0 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.5 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum amount of total sulphur dioxide (in milligrams per liter): (1) DOP “Negroamaro di Terra d’Otranto” Rosato Short text description Color: pinky more or less intense. Odor: delicate, fruity. Taste: full, harmonious, lively. Total volume alcohol content minimum 12,00% vol. Extract not reduced minimum:20,0 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 5 in grams per liter expressed in tartaric acid Maximum volatile acid (in milliquivalents per liter): Total sulphur dioxide (in milligrams per liter): (4) PDO “Negroamaro di Terra d’Otranto” Rosato Spumante Short text description Spuma: fine and persistent. ...",
+   "original": "(1) DOP “Negroamaro Terra d’Otranto” Rosso Breve descrizione testuale Colore: rosso rubino più o meno intenso con eventuali riflessi tendenti al granato con l'invecchiamento. Odore: gradevole, intenso. Sapore: pieno, armonico; Titolo alcolometrico volumico totale minimo:12,50% vol. Estratto non riduttore minimo:24,0 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): (1) DOP “Negroamaro di Terra d’Otranto” Rosato Breve descrizione testuale Colore: rosato più o meno intenso. Odore: delicato, fruttato. Sapore: pieno, armonico, vivace. Titolo alcolometrico volumico totale minimo:12,00% vol. Estratto non riduttore minimo:20,0 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): (4) DOP “Negroamaro di Terra d’Otranto” Rosato Spumante Breve descrizione testuale Spuma: fine e persistente. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0557",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0557_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "DOC \"Negroamaro di Terra d'Otranto\" The area of vines for the production of DOP wines \"Negroamaro di terra d'Otranto\" is the area of the Jonian arch. The village is varied; from the Salento peninsula with limestone reliefs, to the red and sandy lands of the toast and taranthin, from deep to little deep. The tree-lined and slender sets contribute to giving wine the peculiar qualities, as well as the human factor, which in the centuries of history has, with the experience and technological research refined and optimized wine production. The climate is Mediterranean with warm summers and mild winter; the annual rainfall is around 650 mm..",
+   "original": "DOC \"Negroamaro di Terra d'Otranto\" L’areale dei vitigni atti all’ottenimento dei vini DOP “Negroamaro di terra d’Otranto” è il comprensorio dell’arco jonico. Il paeseggio si presenta vario; dalla penisola salentina con rilievi calcarei, alle terre rosse e sabbiose del brindisino e tarantino, da profondi a poco profondi. I sesti di impianto ad alberello e spalliera contribuiscono a conferire al vino le peculiari qualità, nonché il fattore umano, che nei secoli di storia ha, con l’esperienza e la ricerca tecnologica affinato ed ottimizzato la produzione vitivinicola. Il clima, è di tipo mediterraneo con estati caldi ed inverno miti; la piovosità annuale si attesta attorno 650 mm..",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0557",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0557_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
  }
 }

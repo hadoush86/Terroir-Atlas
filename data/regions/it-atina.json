@@ -14,10 +14,20 @@
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
   },
   "governing_body": null,
-  "eu_protection_date": "2004-04-14"
+  "eu_protection_date": "2004-04-14",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
  },
  "identity_sources": [
   {
@@ -157,7 +167,7 @@
     "why": "ambiguous: [12953, 12963, 22304, 22710, 25001]"
    }
   ],
-  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -166,8 +176,98 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A0692",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0692_sd0.txt."
    }
-  ]
+  ],
+  "spec_names": {
+   "abbuoto": "Abbuoto",
+   "aglianico": "Aglianico",
+   "alicante-42205": "Alicante",
+   "ancellotta": "Ancellotta",
+   "barbera-nera": "Barbera",
+   "bellone": "Bellone",
+   "biancolella": "Biancolella",
+   "bombino-bianco": "Bombino Bianco",
+   "bombino-nero": "Bombino Nero",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "calabrese": "Calabrese",
+   "canaiolo-nero": "Canaiolo Nero",
+   "capolongo": "Capolongo",
+   "carignan-noir": "Carignano",
+   "cesanese-comune": "Cesanese Comune",
+   "ciliegiolo": "Ciliegiolo",
+   "fiano": "Fiano",
+   "forastera": "Forastera",
+   "grechetto-bianco": "Grechetto",
+   "grechetto-rosso": "Grechetto Rosso",
+   "greco": "Greco",
+   "guarnaccia": "Guarnaccia",
+   "lambrusco-maestri": "Lambrusco Maestri",
+   "malvasia-bianca-di-candia": "Malvasia Bianca Di Candia",
+   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
+   "malvasia-del-lazio": "Malvasia Del Lazio",
+   "manzoni-bianco": "Manzoni Bianco",
+   "maturano-bianco": "Maturano",
+   "merlot-noir": "Merlot",
+   "montepulciano": "Montepulciano",
+   "montonico-bianco": "Montonico Bianco",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "moscato-di-terracina": "Moscato Di Terracina",
+   "moscato-giallo": "Moscato Giallo",
+   "mostosa": "Mostosa",
+   "nero-buono-di-cori": "Nero Buono",
+   "sciascinoso": "Olivella Nera",
+   "pampanaro": "Pampanaro",
+   "passerina": "Passerina",
+   "pecorino": "Pecorino",
+   "manseng-petit-blanc": "Petit Manseng",
+   "verdot-petit": "Petit Verdot",
+   "piedirosso": "Piedirosso",
+   "pinot-blanc": "Pinot Bianco",
+   "pinot-noir": "Pinot Nero",
+   "primitivo": "Primitivo",
+   "welschriesling": "Riesling Italico",
+   "riesling-weiss": "Riesling Renano",
+   "sangiovese": "Sangiovese",
+   "sauvignon-blanc": "Sauvignon",
+   "semillon": "Semillon",
+   "syrah": "Syrah",
+   "tannat": "Tannat",
+   "tempranillo-tinto": "Tempranillo",
+   "friulano": "Tocai Friulano",
+   "verdicchio-bianco": "Trebbiano Di Soave",
+   "trebbiano-giallo": "Trebbiano Giallo",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "vermentino": "Vermentino",
+   "vernaccia-di-san-gimignano": "Vernaccia Di S. Giminiano",
+   "viognier": "Viognier",
+   "cesanese-d-affile": "Cesanese D Affile",
+   "cesenese-nero": "Cesenese Nero"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "merlot-noir",
+   "syrah",
+   "semillon"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A0692",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0692_sd0.txt."
+  }
  },
  "styles": {
   "eu_categories": [
@@ -189,5 +289,41 @@
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
    }
   ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Red wine (also reserve), also with the specification of Cabernet grape, also reserve Short text description The wine has a more or less intense red color tending to garnet with ageing; fruity smell, characteristic of the base vine; harmonious, full, dry taste, sometimes herbaceous. Minimum total volume alcoholic strength: 12.50% vol. Extract not reducer minimum:20 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 5 in grams per liter expressed in tartaric acid Maximum volatile acid (in milliquivalents per liter): Maximum amount of sulphur dioxide (in milligrams per liter): white wine with the specification of the Semillon grape Short text description The wine has a more or less intense straw yellow color; delicate smell with floral and fruity notes; dry taste, savoury, soft, persistent Total minimum volume alcoholic strength: 11.0% vol. Extract not reduced minimum:18 g/l. ...",
+   "original": "Vino rosso (anche riserva), anche con la specifica del vitigno Cabernet, anche riserva Breve descrizione testuale Il vino presenta un colore rosso più o meno intenso tendente al granato con l’invecchiamento; odore fruttato, caratteristico del vitigno base; sapore armonico, pieno, asciutto, talvolta erbaceo. Titolo alcolometrico volumico totale minimo: 12,50% vol. Estratto non riduttore minimo:20 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): vino bianco con la specifica del vitigno Semillon Breve descrizione testuale Il vino presenta un colore giallo paglierino più o meno intenso; odore delicato con note floreali e fruttate; sapore secco, sapido, morbido, persistente Titolo alcolometrico volumico totale minimo: 11,0% vol. Estratto non riduttore minimo:18 g/l. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0692",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0692_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "DOC \"Atina\" The territory mainly pedomontano-collinare, with marnous calcareous soils with abundant skeleton, and the exposure oriented towards west, southwest, contribute to determining an airy, luminous and with a soil naturally degrown from the waste waters, particularly suited for the cultivation of vineyards. The millenary wine history referred to the land of the ancient “Sannio”, from the Romans, to the Middle Ages, until today, attested by numerous documents including Castrucci in 1632, is the general and fundamental evidence of the close connection between natural and human factors with the quality and peculiar characteristics of the wines of the DOC “Atina”.",
+   "original": "DOC \"Atina\" Il territorio prevalentemente pedomontano-collinare, con terreni calcarei marnosi con abbondante scheletro, e l’esposizione orientata verso ovest, sudovest, concorrono a determinare un ambiente arioso, luminoso e con un suolo naturalmente sgrondante dalle acque reflue, particolarmente vocato per la coltivazione dei vigneti. La millenaria storia vitivinicola riferita alla terra dell’antico “Sannio”, dai Romani, al medioevo, fino ai giorni nostri, attestata da numerosi documenti tra cui il Castrucci nel 1632, è la generale e fondamentale prova della stretta connessione esistente tra i fattori naturali e umani con la qualità e le peculiari caratteristiche dei vini della DOC “Atina”.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0692",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0692_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
  }
 }

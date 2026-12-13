@@ -1,0 +1,136 @@
+{
+ "id": "us-tualatin-hills",
+ "name": {
+  "local": "Tualatin Hills",
+  "en": "Tualatin Hills"
+ },
+ "country": "US",
+ "parent": "us-willamette-valley",
+ "children": [],
+ "classification": {
+  "scheme": "United States: American Viticultural Areas (27 CFR part 9)",
+  "level": "AVA",
+  "eu_type": null,
+  "register_id": "27 CFR § 9.268",
+  "status": "registered",
+  "year_created": {
+   "value": 2020,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    },
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.268",
+     "title": "27 CFR § 9.268 Tualatin Hills",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    }
+   ],
+   "note": "The AVA took effect on 2020-07-06."
+  },
+  "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+  "us_states": [
+   "OR"
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+   "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+   "accessed": "2026-12-13",
+   "tier": "scholarly",
+   "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+  },
+  {
+   "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.268",
+   "title": "27 CFR § 9.268 Tualatin Hills",
+   "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/us/us-tualatin-hills.geojson",
+  "boundary_source_tier": "scholarly",
+  "approx": false,
+  "resolution": "register_polygon",
+  "centroid": [
+   -123.14319,
+   45.59778
+  ],
+  "bbox": [
+   -123.38121,
+   45.43347,
+   -122.86261,
+   45.76716
+  ],
+  "sources": [
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly",
+    "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+   }
+  ],
+  "boundary_note": "Digitised by UC Davis from the boundary description in 27 CFR part 9. TTB's description and the USGS maps it names are the legal boundary."
+ },
+ "grapes": {
+  "permitted": [],
+  "unresolved": [],
+  "note": "An AVA sets no list of grape varieties. A wine labelled with the AVA's name must have at least 85% of its grapes grown inside the AVA, and must be fully finished in the State, or one of the States, where the AVA lies (27 CFR 4.25(e)(3)).",
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Electronic Code of Federal Regulations",
+    "accessed": "2026-12-13",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "boundary": {
+   "text": "Boundary. The Tualatin Hills viticultural area is located in Clackamas, Multnomah and Washington Counties, in Oregon. The boundary of the Tualatin Hills viticultural area is as described below:\n\n(1) The beginning point is on the Dixie Mountain map at the intersection of North West Skyline Boulevard and North West Moreland Road. From the beginning point, proceed southwesterly along North West Moreland Road for approximately 1.3 miles to road's intersection with the Multnomah-Washington County line; then\n\n(2) Proceed south along the Multnomah-Washington County for approximately 1.2 miles to the county line's intersection with the 1,000-foot elevation contour; then\n\n(3) Proceed northwesterly along the 1,000-foot elevation contour, crossing onto the Vancouver map and continuing generally southwesterly along the meandering 1,000-foot elevation contour to its intersection with the Washington-Yamhill County line; then\n\n(4) Proceed east along the Washington-Yamhill County line, crossing onto the Gaston map, to the intersection of the county line with NW South Road; then\n\n(5) Proceed northeast along NW South Road to its intersection with SW South Road; then\n\n(6) Proceed northeasterly along SW South Road to its intersection with the 200-foot elevation contour; then\n\n(7) Proceed easterly along the 200-foot elevation contour for approximately 1.9 miles to its intersection with East Main Street/SW Gaston Road in the village of Gaston; then\n\n(8) Proceed south, then east along SW Gaston Road for approximately 0.9 mile, crossing onto the Laurelwood map, to the road's intersection with the 240-foot contour line just south of an unnamed road known locally as SW Dixon Mill Road; then\n\n(9) Proceed north along the meandering 240-foot elevation contour for approximately 5 miles to its intersection with SW Sandstrom Road; then\n\n(10) Proceed west along SW Sandstrom Road for approximately 0.15 mile to its third crossing of the 200-foot elevation contour; then\n\n(11) Proceed northwesterly and then northeasterly along the meandering 200-foot contour line for approximately 2.9 miles to its intersection with an unnamed road known locally as SW Fern Hill Road, north of an unnamed road known locally as SW Blooming Fern Hill Road; then\n\n(12) Proceed north along SW Fern Hill Road for approximately 1.2 miles, crossing onto the Forest Grove map, to the road's intersection with Oregon Highway 47; then\n\n(13) Proceed northerly along Oregon Highway 47 for approximately 7.6 miles to its intersection with Oregon Highway 6/NW Wilson River Highway; then\n\n(14) Proceed east along Oregon Highway 6/NW Wilson River Highway for approximately 2.5 miles to its intersection with Sunset Highway; then\n\n(15) Proceed southeast along Sunset Highway for approximately 2.3 miles to its intersection with the railroad tracks; then\n\n(16) Proceed east along the railroad tracks, crossing onto the Hillsboro map, to the intersection of the railroad tracks and an unnamed road known locally as NW Dick Road; then\n\n(17) Proceed south along NW Dick Road for approximately 0.3 mile to its intersection with NW Phillips Road; then\n\n(18) Proceed east along NW Phillips Road for approximately 1.2 miles, crossing onto the Linnton map, to the road's intersection with an unnamed road known locally as NW Old Cornelius Pass Road; then\n\n(19) Proceed northeast along NW Old Cornelius Pass Road to its intersection with NW Skyline Boulevard Road; then\n\n(20) Proceed north and west along NW Skyline Boulevard for approximately 10.5 miles, crossing over the northeast corner of the Hillsboro map and onto the Dixie Mountain map and then returning to the beginning point.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.268",
+     "title": "27 CFR § 9.268 Tualatin Hills",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    },
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    }
+   ]
+  }
+ }
+}

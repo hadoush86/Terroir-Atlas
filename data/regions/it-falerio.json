@@ -14,10 +14,20 @@
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
   },
   "governing_body": null,
-  "eu_protection_date": "2006-02-17"
+  "eu_protection_date": "2006-02-17",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
  },
  "identity_sources": [
   {
@@ -102,7 +112,7 @@
     "why": "ambiguous: [224, 7266, 12628]"
    }
   ],
-  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -111,8 +121,57 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A0433",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0433_sd0.txt."
    }
-  ]
+  ],
+  "spec_names": {
+   "albana-bianca": "Albana",
+   "bombino-bianco": "Bombino Bianco",
+   "fiano": "Fiano",
+   "garganega": "Garganega",
+   "grechetto-bianco": "Grechetto",
+   "bruni-54": "Incrocio Bruni 54",
+   "maceratino": "Maceratino",
+   "malvasia-bianca-di-candia": "Malvasia Bianca Di Candia",
+   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
+   "manzoni-bianco": "Manzoni Bianco",
+   "montonico-bianco": "Montonico Bianco",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "mostosa": "Mostosa",
+   "passerina": "Passerina",
+   "pecorino": "Pecorino",
+   "pinot-blanc": "Pinot Bianco",
+   "welschriesling": "Riesling Italico",
+   "riesling-weiss": "Riesling Renano",
+   "sauvignon-blanc": "Sauvignon",
+   "friulano": "Tocai Friulano",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "verdicchio-bianco": "Verdicchio Bianco",
+   "vermentino": "Vermentino",
+   "famoso": "Famoso",
+   "garofanata": "Garofanata"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "pecorino",
+   "passerina",
+   "trebbiano-toscano"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A0433",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0433_sd0.txt."
+  }
  },
  "styles": {
   "eu_categories": [
@@ -133,5 +192,41 @@
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
    }
   ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Falerio Short text description DOP Falerio wines have straw yellow color, floral notes and yellow fruit are found in the aroma, fresh harmonies with a quite persistent aftertaste. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.50 in grams per litre expressed in tartaric acid Maximum volatile acidity (in mln) Maximum sulphur dioxide (in milligrams per liter): Falerio Pecorino Short text description The wines DOP Falerio Pecorino have straw yellow color with greenish reflections, the smell is found scents of white flowers, notes of pineapple, anise and sage, to taste are fresh harmonies, sapids and minerals, with a very persistent aftertaste. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.50 in grams per litre expressed in tartaric acid Maximum volatile acidity (in mln) Maximum sulphur dioxide (in milligrams per liter):",
+   "original": "Falerio Breve descrizione testuale I vini DOP Falerio presentano colore giallo paglierino, all'olfatto si riscontrano note floreali e di frutta a polpa gialla, al gusto sono armonici freschi con un retrogusto abbastanza persistente. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,50 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Falerio Pecorino Breve descrizione testuale I vini DOP Falerio Pecorino presentano colore giallo paglierino con riflessi verdognoli, all'olfatto si riscontrano sentori di fiori bianchi, note di ananas, anice e salvia, al gusto sono armonici freschi, sapidi e minerali,con un retrogusto molto persistente. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,50 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro):",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0433",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0433_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Falerio The millenary history of the Falerio is already written in the name that derives from the ancient city of Faleria that became Falerio Picenus, today Falerone. The incidence of human factors over time has had fundamental influence on the definition of the ampelographic base, on the evolution of breeding forms, pruning systems and on wine practices that interact with the interaction of the natural factors characteristic of the territory make the wines DOP Falerio present unique and analytical characteristics that make them unique and not imitable.",
+   "original": "Falerio La millenaria storia del Falerio è già scritta nel nome che deriva dall’antica città di Faleria diventata poi Falerio Picenus, oggi Falerone. L'incidenza dei fattori umani nel corso del tempo ha avuto fondamentale influenza sulla definizione della base ampelografica, sull'evoluzione delle forme di allevamento, dei sistemi di potatura e sulle pratiche enologiche che interagendo all'interazione dei fattori naturali caratteristici del territorio fanno si che i vini DOP Falerio presentino caratteristiche organolettiche e analitiche distinguibili che li rendono unici e non imitabili.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0433",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0433_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
  }
 }

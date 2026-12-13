@@ -14,10 +14,20 @@
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
   },
   "governing_body": null,
-  "eu_protection_date": "1996-11-15"
+  "eu_protection_date": "1996-11-15",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
  },
  "identity_sources": [
   {
@@ -86,7 +96,7 @@
    "verduzzo-friulano"
   ],
   "unresolved": [],
-  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -95,8 +105,57 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A0954",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0954_sd0.txt."
    }
-  ]
+  ],
+  "spec_names": {
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "carmenere": "Carmenère",
+   "chardonnay-blanc": "Chardonnay",
+   "merlot-noir": "Merlot",
+   "pinot-blanc": "Pinot Bianco",
+   "pinot-gris": "Pinot Grigio",
+   "pinot-noir": "Pinot Nero",
+   "refosco-dal-peduncolo-rosso": "Refosco Dal Peduncolo Rosso",
+   "riesling-weiss": "Riesling Renano",
+   "sauvignon-blanc": "Sauvignon",
+   "friulano": "Tocai Friulano",
+   "gewuerztraminer": "Traminer Aromatico",
+   "verduzzo-friulano": "Verduzzo Friulano"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "verduzzo-friulano",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "friulano",
+   "chardonnay-blanc",
+   "carmenere",
+   "merlot-noir",
+   "sauvignon-blanc",
+   "gewuerztraminer",
+   "riesling-weiss",
+   "refosco-dal-peduncolo-rosso",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A0954",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0954_sd0.txt."
+  }
  },
  "styles": {
   "eu_categories": [
@@ -121,5 +180,41 @@
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
    }
   ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "“Friuli” Grave Cabernet also in the upper type: Short description of the total volume alcohol content minimum : 10.50%, 11.50% for the \"superior\"; total acidity minimum : 4.0 g/l; extract not reduced minimum : 18.0 g/l. colour: ruby red more or less intense, tending to garnet if aged; odor: pleasant, characteristic, sometimes herbaceous; flavor: harmonic, dry or tanned; General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: Maximum volatile acid (in milliquivalents per liter): Maximum sulphur dioxide (in milligrams per liter): “Friuli” Grave Cabernet franc also in the upper type: Short description of the total volume alcohol content minimum : 10.50%, 11.50% for the \"superior\"; total acidity minimum : 4.0 g/l; extract not reduced minimum : 18.0 g/l. ...",
+   "original": "“Friuli” Grave Cabernet anche nella tipologia superiore: Breve descrizione testuale titolo alcolometrico volumico totale minimo : 10,50%, 11,50% per il “superiore”; acidità totale minima : 4,0 g/l; estratto non riduttore minimo : 18,0 g/l. colore : rosso rubino più o meno intenso, tendente al granato se invecchiato; odore : gradevole, caratteristico, talvolta erbaceo; sapore : armonico, asciutto o abboccato; Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): “Friuli” Grave Cabernet franc anche nella tipologia superiore: Breve descrizione testuale titolo alcolometrico volumico totale minimo : 10,50%, 11,50% per il “superiore”; acidità totale minima : 4,0 g/l; estratto non riduttore minimo : 18,0 g/l. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0954",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0954_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "\"Friuli Grave\" The high Friulian plain is characterized by a wide area formed by the floods of the rivers Meduna, Cellina and Tagliamento that have deposited enormous quantities of calcareous-dolomitic material torn to the mountain by the violence of the waters and dragged downstream along their alveo. The mountains shelter it from the cold winds coming from the north while the beneficial effect of the Adriatic Sea has competition to create a climate particularly suitable for the cultivation of the vines. The soil, characterized by a large rocky surface, enhances the thermal excursion between day and night thus favoring grapes with a marked endowment",
+   "original": "\"Friuli Grave\" L’alta pianura friulana è caratterizzata da un’ampia zona formata dalle alluvioni dei fiumi Meduna, Cellina e Tagliamento che hanno depositato enormi quantitativi di materiale calcareo-dolomitico strappati alla montagna dalla violenza delle acque e trascinati a valle lungo il loro alveo. Le montagne la riparano dai venti freddi provenienti dal nord mentre l’effetto benefico del mare Adriatico ha concorso alla creazione di un clima particolarmente adatto alla coltivazione delle vite. Il terreno, caratterizzato da un’ampia superficie sassosa, esalta l’escursione termica tra il giorno e la notte favorendo così uve con una spiccata dotazione",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0954",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0954_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
  }
 }

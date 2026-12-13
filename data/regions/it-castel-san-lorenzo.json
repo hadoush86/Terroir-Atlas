@@ -14,10 +14,20 @@
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
   },
   "governing_body": null,
-  "eu_protection_date": "1996-11-15"
+  "eu_protection_date": "1996-11-15",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
  },
  "identity_sources": [
   {
@@ -155,7 +165,7 @@
     "why": "ambiguous: [121, 7136, 7271, 8086, 8478, 9557, 15675, 15685, 22902, 26671]"
    }
   ],
-  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -164,8 +174,101 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A0242",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0242_sd0.txt."
    }
-  ]
+  ],
+  "spec_names": {
+   "aglianico": "Aglianico",
+   "aglianicone": "Aglianicone",
+   "molinera": "Albaranzeuli Nero",
+   "alicante-henri-bouschet": "Alicante Bouschet",
+   "alicante-42205": "Alicante",
+   "ancellotta": "Ancellotta",
+   "ragusano": "Asprinio Bianco",
+   "barbera-nera": "Barbera",
+   "barbera-sarda": "Barbera Sarda",
+   "biancolella": "Biancolella",
+   "bombino-bianco": "Bombino Bianco",
+   "bombino-nero": "Bombino Nero",
+   "bovale": "Bovale",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "caddiu": "Caddiu",
+   "graciano": "Cagnulari",
+   "calabrese": "Calabrese",
+   "canaiolo-nero": "Canaiolo Nero",
+   "garnacha-tinta": "Cannonau",
+   "carignan-noir": "Carignano",
+   "cesanese-comune": "Cesanese Comune",
+   "coda-di-volpe-bianca": "Coda Di Volpe Bianca",
+   "croatina": "Croatina",
+   "dolcetto": "Dolcetto",
+   "fenile": "Fenile",
+   "fiano": "Fiano",
+   "forastera": "Forastera",
+   "gaglioppo": "Gaglioppo",
+   "ginestra": "Ginestra",
+   "greco": "Greco",
+   "cot": "Malbech",
+   "malvasia-bianca": "Malvasia Bianca",
+   "marzemino": "Marzemino",
+   "merlot-noir": "Merlot",
+   "monica-nera": "Monica",
+   "montepulciano": "Montepulciano",
+   "montonico-bianco": "Montonico Bianco",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "nebbiolo": "Nebbiolo",
+   "nieddera": "Nieddera",
+   "nieddu-mannu": "Nieddu Mannu",
+   "pascale-di-cagliari": "Pascale",
+   "pepella": "Pepella",
+   "piedirosso": "Piedirosso",
+   "pinot-noir": "Pinot Nero",
+   "primitivo": "Primitivo",
+   "refosco-dal-peduncolo-rosso": "Refosco Dal Peduncolo Rosso",
+   "ripolo": "Ripolo",
+   "sangiovese": "Sangiovese",
+   "sciascinoso": "Sciascinoso",
+   "syrah": "Syrah",
+   "teroldego": "Teroldego",
+   "tintore": "Tintore",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "tronto": "Tronto",
+   "lagorthi": "Verdeca",
+   "fiudedda": "Fiudedda",
+   "giro-nero": "Giro'",
+   "gregu-nieddu": "Gregu Nieddu",
+   "medrulinu": "Medrulinu",
+   "nera-del-ponte": "Nera Del Ponte",
+   "sciaccarello": "Niedda Carta",
+   "nigheddu-polchinu": "Nigheddu Polchinu",
+   "procu-nieddu": "Procu Nieddu",
+   "saluda-e-passa": "Saluda E Passa"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "barbera-nera",
+   "aglianicone",
+   "muscat-a-petits-grains-blancs",
+   "malvasia-bianca",
+   "sangiovese",
+   "trebbiano-toscano"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A0242",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0242_sd0.txt."
+  }
  },
  "styles": {
   "eu_categories": [
@@ -186,5 +289,41 @@
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
    }
   ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "«Castel San Lorenzo» Rosso: Brief description textual title alcoholic total volume minimum: 11.50% vol; total acidity minimum: 5.5 g/l; extract not reducer minimum: 19.0 g/l. color: ruby more or less intense; smell: vinous, characteristic, sometimes fruity; taste: dry, slightly acidic, rightly tannic, harmonious; General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: Maximum volatile acid (in milliquivalents per liter): Maximum sulphur dioxide (in milligrams per liter): «Castel San Lorenzo» Rosato: Brief description textual title alcoholic total volume minimum: 11.50% vol; total acidity minimum: 5,0 g/l; extract not reducer minimum: 17.0 g/l. ...",
+   "original": "«Castel San Lorenzo» Rosso: Breve descrizione testuale titolo alcolometrico volumico totale minimo: 11,50% vol; acidità totale minima: 5,5 g/l; estratto non riduttore minimo: 19,0 g/l. colore: rubino più o meno intenso; odore: vinoso, caratteristico, a volte fruttato; sapore: secco, leggermente acidulo, giustamente tannico, armonico; Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): «Castel San Lorenzo» Rosato: Breve descrizione testuale titolo alcolometrico volumico totale minimo: 11,50% vol; acidità totale minima: 5,0 g/l; estratto non riduttore minimo: 17,0 g/l. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0242",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0242_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Castel San Lorenzo The historians from the 18th century claim that the rational diffusion of the vine on the hills of the Valley of Calore. This area embraces a series of municipalities whose inhabitants have a centuries-old vocation: the cultivation of the vine. A vocation that must be more and more valued, as they must be exalted and appreciated the laboriousness, culture the historical and rural traditions of a population that has been able to shape their lives by taking the opportunities that historical events have offered over the years. The wines are balanced in all types, both taste and smell where the prevailing aromas typical of mainly native vines are found.",
+   "original": "Castel San Lorenzo Gli storici risalenti al 18° secolo affermano che la diffusione razionale della vite sulle colline della Valle del Calore. Tale zona abbraccia una serie di comuni i cui abitanti hanno una secolare vocazione: la coltivazione della vite. Una vocazione che va sempre più valorizzata, così come vanno esaltate ed apprezzate la laboriosità, la cultura le tradizioni storiche e rurali di una popolazione che ha saputo plasmare la propria vita cogliendo le opportunità che le vicende storiche hanno offerto nel corso degli anni. I vini si presentano equilibrati in tutte le tipologie sia al sapore, all’odore ove si riscontrano aromi prevalenti tipici dei vitigni prevalentemente autoctoni.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0242",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0242_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
  }
 }

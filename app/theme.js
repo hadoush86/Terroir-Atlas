@@ -16,7 +16,7 @@ function apply() {
   const t = resolvedTheme();
   document.documentElement.dataset.theme = t;
   const meta = document.querySelector('meta[name="theme-color"]');
-  if (meta) meta.content = t === 'dark' ? '#0b0f14' : '#e9eef4';
+  if (meta) meta.content = t === 'dark' ? '#07080c' : '#f2eee7';
   listeners.forEach(f => f(t));
 }
 export function setTheme(pref) {
@@ -28,4 +28,4 @@ mq.addEventListener?.('change', () => { if (themePref() === 'system') apply(); }
 apply();
 
 /** Scene colours per appearance (the 3D background behind the globe and the terrain). */
-export const sceneBg = () => (isDark() ? 0x0b0f14 : 0xd9e2ec);
+export const sceneBg = () => (isDark() ? 0x07080c : 0xe4ddd2);

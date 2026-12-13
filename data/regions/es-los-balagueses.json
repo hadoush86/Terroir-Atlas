@@ -1,0 +1,176 @@
+{
+ "id": "es-los-balagueses",
+ "name": {
+  "local": "Los Balagueses"
+ },
+ "country": "ES",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-ES-A0941",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the date of the national recognition (Spanish or regional order) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2011-12-19"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-ES-A0941 — Los Balagueses",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6285"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "boundary",
+   "hierarchy",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Red wine\n\nBrief textual description high cape, picotta cherry color. Intensive notes of mature grapes, blackberry, raspberry and pune in harmony with apex and oak quality. At the mouth there are structure but velvety and mature tannins with a long and fresh end. For the actual alcoholic strength a tolerance of more / less 1,5% is permitted Volatile acidity allows a tolerance of more / less 3,33 mEq / l\n\nGeneral analytics\n\n13.5\n\nTECHNICAL FUNCH\n\nminimum actual volume (as% vol): 5 grams per litre expressed as tartaric acid Maximum volatile acidity (as 10 milliequivalents per litre):\n\nMinimum total diversity:\n\nMaximum total content 60 sulfurous anhydride (millig per litre): White wine\n\nBrief textual description Clean, bright, light yellow. The nose is fresh, with an exotic and white fruit flavour, pineapple and mango....",
+   "original": "Vino tinto\n\nBreve descripción textual Capa alta, color cereza picota. Notas intensas de uva madura, mora, frambuesa y ciruela en armonía con sotobosque y calidad de roble. En boca hay estructura pero aterciopelado y taninos maduros con un final largo y fresco. Para el grado alcohólico adquirido se permite una tolerancia de más/menos 1,5% Para la acidez volátil se permite una tolerancia de más/menos 3,33 mEq/l\n\nCaracterísticas analíticas generales Grado alcohólico volumétrico total máximo (en % vol): Grado alcohólico\n\n13,5\n\nFICHA TÉCNICA\n\nvolumétrico adquirido mínimo (en % vol): 5 en gramos por litro expresado en ácido tartárico Acidez volátil máxima (en 10 miliequivalentes por litro):\n\nAcidez total mínima:\n\nContenido máximo total 60 de anhídrido sulfuroso (en miligramos por litro): Vino blanco\n\nBreve descripción textual Límpido, brillante, amarillo pajizo. En nariz es fresco, aromas a fruta blanca y exótica, piña, mango. …",
+   "lang": "es",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-ES-A0941",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-ES-A0941_sd0.txt. Machine translation (Argos Translate, offline) of the official Spanish text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "The vineyard is situated in an area with a slope that, as well as promoting water drainage and participating in the development of the roots in depth, optimizes the exposure of the plant to the sun, which is favourable to the maturation of the grapes and to a high production of polyphenols that later participate in the color and body of the wines. The natural environment with the vegetation of forests surrounding the farm helps with the organic cultivation of the vine, as they are a source of a varied microfauna that facilitates pollination, promotes soil aireation and participates in regulating predators of the vine and grapes without using pesticides. The vegetation surrounding the plots is a natural barrier",
+   "original": "El viñedo se sitúa en una zona con pendiente que, además de favorecer el drenaje del agua y participar al desarrollo de las raíces en profundidad,optimiza la exposición de la planta al sol, lo cual es favorable a la maduración de la uva y a una producción elevada de polifenoles que participan luego en el color y cuerpo de los vinos.El entorno natural, con la vegetación de bosques que rodean la finca ayuda al cultivo ecológico de la vid,ya que son fuente de una microfauna variada que facilita la polinización, favorece la aireación del suelo y participa en la regulación de los depredadores de la vid y de la uva sin utilizar pesticidas.La vegetación que rodea las parcelas es una barrera natural",
+   "lang": "es",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-ES-A0941",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-ES-A0941_sd0.txt. Machine translation (Argos Translate, offline) of the official Spanish text; the original is shown alongside."
+    }
+   ]
+  }
+ },
+ "grapes": {
+  "permitted": [
+   "alicante-henri-bouschet",
+   "chardonnay-blanc",
+   "merlot-noir",
+   "sauvignon-blanc",
+   "syrah",
+   "tempranillo-tinto"
+  ],
+  "unresolved": [],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-ES-A0941",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Downloaded from https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/28806; text saved as pipeline/raw/specs/PDO-ES-A0941_sd0.txt."
+   }
+  ],
+  "spec_names": {
+   "chardonnay-blanc": "Chardonnay",
+   "merlot-noir": "Merlot",
+   "sauvignon-blanc": "Sauvignon Blanc",
+   "syrah": "Syrah",
+   "tempranillo-tinto": "Tempranillo",
+   "alicante-henri-bouschet": "Garnacha Tintorera"
+  },
+  "principal": [
+   "syrah",
+   "alicante-henri-bouschet",
+   "chardonnay-blanc"
+  ],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits."
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 61.2,
+   "max_yield_kg_ha": 9000.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -1.10231,
+   39.48854
+  ],
+  "bbox": [
+   -1.13231,
+   39.45854,
+   -1.07231,
+   39.51854
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://query.wikidata.org/",
+    "title": "Wikidata: coordinates of Spanish municipalities",
+    "publisher": "Wikidata (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "secondary",
+    "note": "Saved as pipeline/raw/es_wikidata/es_muni.json, es_muni_regional.json and es_ine.json"
+   }
+  ],
+  "boundary_note": "Centre of the main cluster of the 1 municipalities placed from the product specification's list. This is a marker, not the boundary."
+ }
+}

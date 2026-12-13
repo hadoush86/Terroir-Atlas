@@ -14,10 +14,20 @@
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
   },
   "governing_body": null,
-  "eu_protection_date": "1982-12-31"
+  "eu_protection_date": "1982-12-31",
+  "national_tier": "DOCG",
+  "tier_note": "Denominazione di origine controllata e garantita, Italy's top tier; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
  },
  "identity_sources": [
   {
@@ -76,7 +86,7 @@
    "trebbiano-toscano"
   ],
   "unresolved": [],
-  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -85,8 +95,37 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A0232",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0232_sd0.txt."
    }
-  ]
+  ],
+  "spec_names": {
+   "coda-di-volpe-bianca": "Coda Di Volpe Bianca",
+   "fiano": "Fiano",
+   "greco": "Greco",
+   "trebbiano-toscano": "Trebbiano Toscano"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "fiano",
+   "greco",
+   "coda-di-volpe-bianca",
+   "trebbiano-toscano"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A0232",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0232_sd0.txt."
+  }
  },
  "styles": {
   "eu_categories": [
@@ -107,5 +146,41 @@
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
    }
   ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "\"Fiano di Avellino\" White Short description of the textual color: straw yellow more or less intense; odor: pleasant, intense, fine, characteristic; taste: fresh, harmonic; volume alcoholic strength minimum: 11.50% vol; extract not reducer minimum: 16.0 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 5.0 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter):",
+   "original": "\"Fiano di Avellino\" Bianco Breve descrizione testuale colore: giallo paglierino più o meno intenso; odore: gradevole, intenso, fine, caratteristico; sapore: fresco, armonico; titolo alcolometrico volumico totale minimo: 11,50% vol; estratto non riduttore minimo: 16,0 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 5,0 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro):",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0232",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0232_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Fiano di Avellino The territory is located north of Avellino and extends to the borders of the province of Benevento. The current production area in its current conformation was described in 1642 by the historian Fra’ Scipione Bellabona in the “Raguagli della città di Avellino”. Testimony of the constant presence of the vine as an economic support of the local populations is given by the bibliography that deals with the social and economic evolution of the area during the Middle Ages and the nineteenth century. The School propulsor of socio-economic progress will bring the Avellinese wine chain to become one of the first Italian provinces for production and export of wine.",
+   "original": "Fiano di Avellino Il territorio è ubicato a nord di Avellino e si estende fino ai confini della provincia di Benevento.L’attuale zona di produzione nella sua attuale conformazione fu così già descritta nel 1642 dallo storico Fra’ Scipione Bellabona nei “Raguagli della città di Avellino”. Testimonianza della presenza costante della vite quale sostentamento economico delle popolazioni locali è data dalla bibliografia che tratta dell’evoluzione sociale ed economica dell’area nel periodo a cavallo del medioevo e l’ottocento. La Scuola propulsore del progresso socio-economico porterà la filiera vitivinicola Avellinese a divenire uno delle prime provincie italiane per produzione ed esportazioni di vino.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0232",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0232_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
  }
 }

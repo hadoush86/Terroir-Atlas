@@ -77,7 +77,7 @@ Screenshots: `tests/screenshots/phase5/`.
 
 - **Guide**: a five-card tour on first launch, shown once per device and replayable from Settings. A full "How to use" page is at `#/help` and linked from the home sheet. The wording adapts to touch or mouse.
 - **Settings** (the ••• button): Appearance (System, Light, Dark), quick tour, full guide, and About with data credits. Sources added: Chile BCN, Argentina IGN/INV, swisstopo/BLW, Georgia NWA, Wikimedia Commons.
-- **Grape pictures**: 482 of 1,764 grapes have one.
+- **Grape pictures** (first pass; see the update below): 482 of 1,764 grapes had one.
   - Pictures come from Wikidata (variety items with a VIVC number and an image), checked against Commons for licence: 347 photos and 135 illustrations, mostly Viala & Vermorel *Ampélographie* plates.
   - Every caption names the author and licence and links to the Commons file page.
   - 23 Wikidata images were excluded by hand because they don't show the variety (wine glasses, stamps, castles, vineyard landscapes, other varieties). Reasons are in `pipeline/src/grape_images.py`.
@@ -96,3 +96,89 @@ Screenshots: `tests/screenshots/phase5/`.
   - Fallbacks: solid panels with Reduce Transparency, stronger edges with Increase Contrast.
   - This is a web approximation of Apple's Liquid Glass. Real refraction and lensing are not available to web pages.
 - **Tests added**: tour (shown, 5 steps, remembered, not reshown), full guide, grape picture with licence and credit (Wikimedia served from a local stand-in), switching appearance through Settings, and WCAG AA contrast in both light and dark on 5 routes.
+
+## After Phase 6: grape pictures, Georgia specifications, Moldova register
+
+- **Grape pictures, second pass: 531 of 1,782 grapes** have a freely licensed picture (396 photos, 135 illustrations). Sources, in order of preference:
+  1. JKI grapevine collection reference photos (VIVC, on Commons): 59. A cluster photographed in the field is preferred over a lab shot or a whole plant.
+  2. Wikidata variety image: 430.
+  3. Wikipedia article image, hand-checked: 30.
+  4. Viala & Vermorel *Ampélographie* plates (1901–1910), matched to the variety by hand: 12.
+- **Every other grape** shows a generic cluster drawing, made for the app (CC0) and tinted to the VIVC berry colour. Its caption says plainly that it is not that variety.
+  - Commons full-text search is effectively closed to this environment ("too busy" and rate limits), so only batch APIs were used. Varieties pictured on Commons but not linked from Wikidata may still be missed.
+  - The 18 Georgian and Moldovan varieties added in this pass have no picture yet.
+- **Georgia, specifications**: all 33 product specifications parsed (30 in English, plus 4 in Georgian for pages without an English file). Results:
+  - Permitted grapes, linked to VIVC.
+  - Vineyard altitude, where the specification sets one.
+  - A location for every appellation: 19 approximate outlines (hull of the listed villages, widened by 1.5 km) and 14 points.
+  - Not linked to a grape:
+    - Mujuretuli: VIVC treats it as a synonym of Aleksandrouli, while Georgian law names two varieties.
+    - Kabistoni and Dzelshavi: ambiguous names.
+    - Chitistvala and Kakhuri Mtsvivani: no VIVC match.
+  - **Kvareli and Kindzmarauli** state 41.50°N in their specifications, 50–58 km from the villages they list. That is probably a typo; their points use the villages instead.
+- **Moldova, national register** (AGEPI database of appellations of origin and geographical indications, read with a headless browser):
+  - Seven wine names are protected. Their single documents are saved in `pipeline/raw/md_agepi/`.
+    - DOP: Romăneşti DO-1, Ciumai DO-7, Dealul Craveţ DO-14, **Tigheci DO-16** (registered 13 Apr 2026; new to the app, under Valul lui Traian).
+    - IGP: Codru IG-1, Valul lui Traian IG-3, Ştefan Vodă IG-4.
+  - Excluded:
+    - Divin IG-2 (brandy) and Nistreni DO-15 (fruit spirit): not wine.
+    - Taraclia, Aligote de Taraclia and Chardonnay de Taraclia (refused) and Mereni (withdrawn): never protected.
+  - Permitted grapes come from each single document; 12 Moldovan and ex-Soviet crossings were added to the grape list from VIVC. "Traminer roz/rosé" is left unlinked because VIVC gives it as a synonym of both Gewürztraminer and Savagnin Rose. Ciumai has no single document in the register, so it has no grape list.
+  - All locations are approximate:
+    - Valul lui Traian and Ştefan Vodă: the districts the register names (Natural Earth). For Valul lui Traian these total about 5,700 km², matching the register's 570,000 ha. Ştefan Vodă's registered area is only 10,000 ha, so its outline is the containing districts.
+    - Codru: hull of its 15 named wine centres.
+    - Tigheci: hull of 90 of its 91 listed localities (Bulgărica is not in GeoNames).
+    - Ciumai: hull of its 4 villages.
+    - Romăneşti and Dealul Craveţ: points (2 villages each).
+- **Brazil, INPI register**: all 173 of INPI's technical sheets for registered geographical indications were downloaded and filtered by product, so none is missed by name.
+  - **13 are wine** (10 IP, 3 DO), up from the single EU-protected Vale dos Vinhedos.
+    - IP: Vale dos Vinhedos (2002), Pinto Bandeira, Altos Montes, Monte Belo, Farroupilha, Campanha Gaúcha, Vinhos de Altitude de Santa Catarina, Vale do São Francisco, Bituruna, Vinhos de Inverno Sul de Minas.
+    - DO: Vale dos Vinhedos (2012), Vales da Uva Goethe, Altos de Pinto Bandeira.
+  - Outlines come from IBGE's official municipal and district limits.
+    - Santa Catarina, Vale do São Francisco and Bituruna are exact: their legal limits *are* municipal limits. Their areas match the stated ones within 1%.
+    - Campanha Gaúcha is drawn from the municipalities and districts it names (43,326 km² against 44,365 km² stated). Two districts it includes only in part are left out.
+    - The rest are approximate.
+      - Their legal limits follow watersheds, altitude or a field survey.
+      - Where the sheet gives extreme coordinates, the named municipalities are clipped to that box.
+      - These outlines are 2–3 times larger than the legal area, and each note gives both areas.
+  - Permitted varieties are set in each IG's *Caderno de Especificações Técnicas* (linked on its page) and are not parsed yet.
+- **South Africa, Wine of Origin scheme**:
+  - The official SAWIS site (sawis.co.za) is still blocked: it serves an incomplete TLS certificate chain, and the network proxy refuses it. Also unreachable: nda.gov.za, dalrrd.gov.za, daff.gov.za, wsb.org.za and wineandspiritboard.co.za. gov.za is reachable, but its search needs JavaScript.
+  - Source used instead: *Production areas defined in terms of the Wine of Origin Scheme* (February 2026), the official list of WO units, as published by Wines of South Africa (WOSA), the industry's trade body. It is labelled **secondary** for that reason.
+  - Loaded: the full hierarchy of 149 units (Greater Cape; 7 geographical units; Cape Coast; 6 regions; 32 districts; 102 wards). That matches WOSA's own count of 32 districts and some 102 wards. 98 units match WO names already in the UK register; 51 are new.
+  - Four UK-protected names are not in the February 2026 list: Boberg, Cape Point, Stilbaai East and Tygerberg. They are kept, with a note saying so.
+  - No official WO boundaries were reachable, so all locations are approximate:
+    - The 7 geographical units use province outlines (Natural Earth).
+    - 63 of 140 regions, districts and wards have a point at the place they are named after (GeoNames, CC BY 4.0). A point is used only if it is in the right province and near its parent's point.
+    - The remaining 77 units have no location yet.
+  - The estate-units list (May 2026) was downloaded but is not used.
+- **Not reached**:
+  - Moldova's ONVV site (onvv.md) is unreachable from this environment (proxy: connect unreachable). Nothing was taken from it.
+  - Uruguay: not started. INAVI's regional zoning is not a GI register, and there is no INPI-style list to read.
+- Suite after Georgia, Moldova, Brazil and the grape pictures: 188/188 passed at all 4 viewports. It was re-run on one viewport with Tigheci, Romăneşti, Vale dos Vinhedos and Campanha Gaúcha added to the fixed sample: all passed.
+- **Countries without wine removed from the app**: the 11 countries where OIV records vineyards but no wine production (Afghanistan, Bahrain, Grenada, Honduras, Kuwait, Libya, Pakistan, Qatar, Saudi Arabia, United Arab Emirates, Yemen) and Iran (historical wine culture only; commercial wine is prohibited) no longer appear on the globe, in the country list or in search. Their records stay in `data/countries.json` to show they were checked. 99 countries remain. The 26 countries the brief names as wine-producing but OIV does not record (for example Ireland, Sweden, Norway, Kenya, Vietnam) are kept, marked "wine (unverified)".
+- **Country names on the globe**: names sit at Natural Earth's label points. Larger countries show first, and more appear as you zoom in. Names on the far side of the globe, or overlapping a larger country's name, are hidden. The selected country's name is shown in gold.
+
+## Feel, favourites and more verified data
+
+- **Globe motion**: one-finger drag now keeps the touched spot under the finger at any zoom, as in map apps, instead of turning at a fixed rate. A flick glides on with a time-based slowdown (about a quarter of a second). The terrain view's controls are stepped at a fixed 60 Hz, so a flick travels the same distance on a 30, 60 or 120 Hz screen. Uneven refresh rates were the likely cause of the motion feeling different on a phone.
+- **Markers**: the flat dots are now small glowing markers with a thin dark edge (gold = 3D terrain, pink = protected appellation, blue = other). From afar only top-level regions show; sub-regions and premiers crus appear as you zoom in. The sun follows the viewer, there is a faint starfield in dark mode, and the app opens with a sweep in from the Atlantic. Page content eases in.
+- **Favourites**: a star on every country, region and grape page; a star button in the top bar lists them, and the home page shows the latest five. They are stored on the device only.
+- **EU PGIs** (382 with a single document on file): main grape varieties from section 6 of each eAmbrosia single document (339 regions). Names are matched only to the verified EU name list or an exact VIVC prime name; 2,373 names stay unmatched, mostly varieties not in the atlas grape list or ambiguous names. Locations: 377 PGIs are drawn as the NUTS areas their single document names (GISCO NUTS, matched by code and name across the 2006–2021 versions). All are marked approximate, because the demarcated area can be smaller. Three codes did not match a NUTS version (Dealurile Olteniei RO415, Dealurile Munteniei RO313, Tejo PT185), and Bergamasca lists no NUTS area.
+- **French premiers crus and other DGCs** (915): they take the permitted varieties of their parent appellation, whose specification governs them. A note says so, and that the specification can restrict a named unit further.
+- **Brazil**: authorised varieties for all 13 wine GIs, from Art. 2 or Art. 6 of each INPI Caderno. Five were text PDFs; eight were scans, read by OCR and checked by eye. 181 names were mapped by hand to VIVC grapes; 17 are left unmatched with a reason, for example Brazilian Moscato Branco, Peverella, Goethe Primo, and the generic "Malvasias".
+
+## Official texts, every listed country confirmed, the Middle East
+
+- **Israel excluded** by project rule at the owner's request, like the USA, Spain and Australia: not drawn, listed or searched. No grape in the atlas has Israel as its origin.
+- **Countries named in the brief without OIV wine data**: all 26 were checked on the web on 2026-12-12. Every one has named producers making grape wine today, for example Lusca (Ireland), Arilds Vingård (Sweden), Hatten Wines (Bali), Stone Castle (Kosovo) and Bodegas Pomar (Venezuela). So none was removed. Each is now plain "wine", with a note naming the producers and two secondary sources (news, tourism or trade pages). OIV still records no production for them.
+- **Middle East**:
+  - No Middle East country outside Turkey has a wine appellation law that could be reached.
+  - Lebanon (Bekaa Valley, Batroun, Mount Lebanon, Jezzine), Jordan (Mafraq, Madaba, Jerash), Palestine (Cremisan near Bethlehem, Taybeh), Syria (Domaine de Bargylus, Jebel al-Ansariyeh), Egypt (Alexandria hinterland, Beni Hasan, Luxor) and Iraq (Shaqlawa) now have wine-growing areas. They come from secondary sources (encyclopedia, news), carry the status "unregulated", and are shown as approximate GeoNames points with Arabic and English names.
+  - **Turkey**: the TÜRKPATENT GI register (reachable) holds one Turkish wine GI, *Avşa Adakarası Şarabı* (mahreç işareti No 1735, 2025, Avşa island). It is added with its official description, translated from Turkish by the assistant (the offline translation was unusable) and labelled as such. The register's many "… Üzümü" grape GIs are table or drying grapes and are left out.
+- **The wine and the place (official texts)**:
+  - For EU appellations with a single document on file, section 2 (description of the wine) and the "link with the geographical area" section (history, land, people) are shown.
+  - They are machine-translated offline with Argos Translate. They are labelled as machine translations, with the original text one tap away. English translations from EUR-Lex were not reachable: it answers automated requests with a bot challenge.
+  - Croatian has no offline model, so Croatian texts are shown in Croatian.
+  - The old "Phase 4 / lead wine authority" placeholders are gone. Where no official text exists, the panel says so in one line.
+  - **Food pairings** and sommelier notes have no official or openly licensed source, so they are not shown rather than written by hand.

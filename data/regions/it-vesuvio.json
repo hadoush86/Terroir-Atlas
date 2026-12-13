@@ -14,10 +14,20 @@
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
   },
   "governing_body": null,
-  "eu_protection_date": "1996-11-15"
+  "eu_protection_date": "1996-11-15",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
  },
  "identity_sources": [
   {
@@ -83,7 +93,7 @@
     "why": "ambiguous homonym in VIVC: FALANGHINA BENEVENTANA (24584); FALANGHINA FLEGREA (4049)"
    }
   ],
-  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -92,8 +102,43 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A0252",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0252_sd0.txt."
    }
-  ]
+  ],
+  "spec_names": {
+   "aglianico": "Aglianico",
+   "coda-di-volpe-bianca": "Coda Di Volpe Bianca",
+   "greco": "Greco",
+   "piedirosso": "Piedirosso",
+   "sciascinoso": "Sciascinoso",
+   "lagorthi": "Verdeca",
+   "falanghina-flegrea": "FALANGHINA B."
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "aglianico",
+   "falanghina-flegrea",
+   "greco",
+   "coda-di-volpe-bianca",
+   "sciascinoso",
+   "lagorthi",
+   "piedirosso"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A0252",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0252_sd0.txt."
+  }
  },
  "styles": {
   "eu_categories": [
@@ -116,5 +161,41 @@
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
    }
   ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "\"Vesuvio\" white also liqueur and sparkling Short description textual title alcoholic total minimum volume: 11,00% vol; total acidity minimum: 4,5 g/l; extract not reducer minimum: 15.0 g/l; colour: pale straw yellow; perfume: vinous, pleasing; taste: dry, slightly acidic; General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: Maximum volatile acid (in milliquivalents per liter): Maximum sulphur dioxide (in milligrams per liter): Red Vesuvius: Brief description textual title alcoholic total volume minimum: 10.50% vol; total acidity minimum: 5.0 g/l; extract not reduced minimum: 18.0 g/l; color: ruby red more or less intense; perfume: pleasingly vinous; taste: dry, harmonious; General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: Maximum volatile acid (in milliquivalents per liter): Maximum sulphur dioxide (in milligrams per liter): Rose Vesuvius: Brief description textual title alcoholic total volume minimum: 10.50% vol; total acidity minimum: 5.0 g/l; extract not reduced minimum: 18.0 g/l; color: pinkish more or less intense; perfume: pleasantly fruity; taste: dry ...",
+   "original": "\"Vesuvio\" bianco anche liquoroso e spumante Breve descrizione testuale titolo alcolometrico volumico totale minimo: 11,00% vol; acidità totale minima: 4,5 g/l; estratto non riduttore minimo: 15,0 g/l; colore: giallo paglierino tenue; profumo: vinoso, gradevole; sapore: secco, leggermente acidulo; Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Vesuvio rosso: Breve descrizione testuale titolo alcolometrico volumico totale minimo: 10,50% vol; acidità totale minima: 5,0 g/l; estratto non riduttore minimo: 18,0 g/l; colore: rosso rubino più o meno intenso; profumo: gradevolmente vinoso; sapore: asciutto, armonico; Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Vesuvio rosato: Breve descrizione testuale titolo alcolometrico volumico totale minimo: 10,50% vol; acidità totale minima: 5,0 g/l; estratto non riduttore minimo: 18,0 g/l; colore: rosato più o meno intenso; profumo: gradevolmente fruttato; sapore: asciutt …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0252",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0252_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Vesuvius The vesuvian viticulture is ancient. Many Latin poets, said of the preferences that the Romans fed for Vesuvius wines. Foxtail is described by V. Semmola, 1844 while the Piedirosso by Pliny. The vines are cultivated in soils rich in natural and well exposed slopes. Lacrima Christi is the most famous and most quoted wine in enological literature. It is said that a piece of Paradise prevailed in the Gulf of Naples when Lucifer was thrown away. Christ mourned and where his tears fell, vines whose wine was called Lacryma Christi were born. The orography of the territory and the exposure of the vineyards determine a ventilated, bright and favorable environment.",
+   "original": "Vesuvio La viticoltura vesuviana è antica. Tanti poeti latini, dicevano delle preferenze che i Romani nutrivano per i vini del Vesuvio. La Coda di volpe viene descritto da V. Semmola, 1844 mentre il Piedirosso da Plinio. Le viti sono coltivate in terreni ricchi di declivi naturali e ben esposti. Il Lacrima Christi è il vino più famoso e più citato nella letteratura enologica. Si narra che un pezzo di Paradiso precipitò nel golfo di Napoli quando Lucifero ne fu scacciato. Cristo addolorato pianse e dove caddero le sue lacrime, nacquero delle viti il cui vino si chiamò Lacryma Christi. L’orografia del territorio e l’esposizione dei vigneti determinano un ambiente ventilato, luminoso e favorevole.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0252",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0252_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
  }
 }

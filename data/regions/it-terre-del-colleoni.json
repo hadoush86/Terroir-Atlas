@@ -17,10 +17,20 @@
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
   },
   "governing_body": null,
-  "eu_protection_date": "2011-12-21"
+  "eu_protection_date": "2011-12-21",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
  },
  "identity_sources": [
   {
@@ -200,7 +210,7 @@
     "why": "ambiguous: [10823, 10825]"
    }
   ],
-  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -209,8 +219,141 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A1358",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1358_sd0.txt."
    }
-  ]
+  ],
+  "spec_names": {
+   "ancellotta": "Ancellotta",
+   "barbera-nera": "Barbera",
+   "bussanello": "Bussanello",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "cortese": "Cortese",
+   "corvina-veronese": "Corvina",
+   "croatina": "Croatina",
+   "dolcetto": "Dolcetto",
+   "erbaluce-bianca": "Erbaluce",
+   "erbamat": "Erbamat",
+   "schiava-lombarda": "Erbanno",
+   "fortana-nera": "Fortana",
+   "blaufraenkisch": "Franconia",
+   "freisa": "Freisa",
+   "garganega": "Garganega",
+   "groppello-di-mocasina": "Groppello Di Mocasina",
+   "groppello-gentile": "Groppello Gentile",
+   "invernenga": "Invernenga",
+   "kerner": "Kerner",
+   "lagrein": "Lagrein",
+   "lambrusco-di-sorbara": "Lambrusco Di Sorbara",
+   "lambrusco-grasparossa": "Lambrusco Grasparossa",
+   "lambrusco-maestri": "Lambrusco Maestri",
+   "lambrusco-marani": "Lambrusco Marani",
+   "lambrusco-salamino": "Lambrusco Salamino",
+   "lambrusco-viadanese": "Lambrusco Viadanese",
+   "maiolina": "Maiolina",
+   "malvasia-bianca-di-candia": "Malvasia Bianca Di Candia",
+   "malvasia-di-candia-aromatica": "Malvasia Di Candia Aromatica",
+   "manzoni-bianco": "Manzoni Bianco",
+   "marzemino": "Marzemino",
+   "merlot-noir": "Merlot",
+   "pinot-meunier": "Meunier",
+   "molinara": "Molinara",
+   "montepulciano": "Montepulciano",
+   "moradella": "Moradella",
+   "mornasca": "Mornasca",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "moscato-di-scanzo": "Moscato Di Scanzo",
+   "moscato-giallo": "Moscato Giallo",
+   "nebbiolo": "Nebbiolo",
+   "verdot-petit": "Petit Verdot",
+   "pignola-valtellinese": "Pignola",
+   "pinot-blanc": "Pinot Bianco",
+   "pinot-gris": "Pinot Grigio",
+   "pinot-noir": "Pinot Nero",
+   "raboso-veronese": "Raboso Veronese",
+   "rebo": "Rebo",
+   "welschriesling": "Riesling Italico",
+   "riesling-weiss": "Riesling Renano",
+   "rondinella": "Rondinella",
+   "sangiovese": "Sangiovese",
+   "sauvignon-blanc": "Sauvignon",
+   "schiava-gentile": "Schiava Gentile",
+   "schiava-grigia": "Schiava Grigia",
+   "schiava-grossa": "Schiava Grossa",
+   "corbeau": "Serbina",
+   "syrah": "Syrah",
+   "teroldego": "Teroldego",
+   "timorasso": "Timorasso",
+   "friulano": "Tocai Friulano",
+   "gewuerztraminer": "Traminer Aromatico",
+   "verdicchio-bianco": "Trebbiano Di Soave",
+   "trebbiano-giallo": "Trebbiano Giallo",
+   "trebbiano-romagnolo": "Trebbiano Romagnolo",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "uva-rara": "Uva Rara",
+   "veltliner-gruen": "Veltliner",
+   "verdea": "Verdea",
+   "verdese": "Verdese",
+   "vespolina": "Vespolina",
+   "bellagna": "Bellagna",
+   "cabernet-carbon": "Cabernet Carbon",
+   "cabernet-cortis": "Cabernet Cortis",
+   "cabernet-eidos": "Cabernet Eidos",
+   "cabernet-volos": "Cabernet Volos",
+   "carmenere": "Carmenere",
+   "fleurtai": "Fleurtai",
+   "helios": "Helios",
+   "iasma-eco-1": "Iasma Eco 1",
+   "iasma-eco-2": "Iasma Eco 2",
+   "iasma-eco-3": "Iasma Eco 3",
+   "iasma-eco-4": "Iasma Eco 4",
+   "terzi-1": "Incrocio Terzi N.1",
+   "johanniter": "Johanniter",
+   "julius": "Julius",
+   "brugnara": "Merera",
+   "merlot-kanthus": "Merlot Kanthus",
+   "mueller-thurgau-weiss": "Mueller Thurgau",
+   "muscaris": "Muscaris",
+   "prior": "Prior",
+   "rossola-nera": "Rossola Nera",
+   "sauvignon-kretos": "Sauvignon Kretos",
+   "sauvignon-nepis": "Sauvignon Nepis",
+   "sauvignon-rytos": "Sauvignon Rytos",
+   "solaris": "Solaris",
+   "soreli": "Soreli",
+   "souvignier-gris": "Souvignier Gris"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "cabernet-sauvignon",
+   "blaufraenkisch",
+   "terzi-1",
+   "manzoni-bianco",
+   "chardonnay-blanc",
+   "moscato-giallo",
+   "merlot-noir",
+   "marzemino",
+   "schiava-grossa",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A1358",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1358_sd0.txt."
+  }
  },
  "styles": {
   "eu_categories": [
@@ -234,5 +377,41 @@
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
    }
   ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "DOP Terre del Colleoni or Colleoni with indication of white berry vine, sparkling and sparkling Short text description White wine obtained from vocate varieties and long cultivated in the province of Bergamo. The color is intense straw yellow, the smell offers typical and characteristic aromas that pass from floral, vegetable, to ripe fruity, dry and harmonious taste, fresh. In the type sparkling wine has fine and persistent perlage, it has straw yellow color with brilliant golden reflections. The aroma is mild and complex, with elegant and mature fruity and floral aromas; the taste is from extra brut to dry, harmonious and balanced. The wines can also be processed in the sparkling version. Minimum total volume alcoholic strength: 11% vol; Minimum non-reducer extract: 15 g/l. ...",
+   "original": "DOP Terre del Colleoni o Colleoni con indicazione di vitigno a bacca bianca, frizzante e spumante Breve descrizione testuale Vino bianco ottenuto da varietà vocate e da tempo coltivate in provincia di Bergamo. Il colore è giallo paglierino intenso, l’olfatto offre profumi tipici e caratteristici che passano dal floreale, al vegetale, al fruttato maturo, sapore secco e armonico, fresco. Nella tipologia spumante il vino ha perlage fine e persistente, si presenta di colore giallo paglierino con riflessi dorati brillanti. L’olfatto è lieve e complesso, con profumi eleganti e maturi fruttati e floreali; il sapore è da extra brut a secco, armonico ed equilibrato. I vini possono essere elaborati anche nella versione frizzante. Titolo alcolometrico volumico totale minimo: 11% vol; Estratto non riduttore minimo: 15 g/l. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1358",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1358_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "DOC Terre di Colleoni or Colleoni The area has peculiar climatic and pedolgic conditions that characterize a terrarium mainly hill-pedecollinare with clay or clay-calcareous soils typical of the mother rocks. The deposit and the exposizone allow to obtain grapes from the optimal maturation for the varieties indicated. The millenary history in the production of wine of great quality in these areas, which gave birth to the conductor Bartolomeo Colleoni, winds through the numerous chronicles that tell of wines renowned since the fifteenth century. The deep-rooted culture of wine and the desire to improve, promoted interest in wine production that boasts international successes.",
+   "original": "DOC Terre di Colleoni o Colleoni L’area presenta peculiari condizioni climatiche e pedolgiche che caratterizzano un terriorio prevalentemente collinare-pedecollinare con suoli scisto argillosi o argillo-calcarei tipici delle delle rocce madri. La giacitura e l’esposizone permettono di ottenere uve dalla maturazione ottimale per le varietà indicate. La storia millenaira nella produzione di vino di grande qualità in queste aree, che diedero i natali al condottiero Bartolomeo Colleoni, si snoda attraverso le numerose cronache che narrano di vini rinomati sin dal XV secolo. La radicata cultura del vino e il desiderio di migliorare, ha promosso l’interesse attorno alla produzione enologica che vanta successi internazionali.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1358",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1358_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
  }
 }

@@ -14,7 +14,7 @@
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
   },
   "governing_body": null,
   "eu_protection_date": "1999-02-19"
@@ -38,5 +38,219 @@
    "boundary",
    "all content groups"
   ]
+ },
+ "grapes": {
+  "permitted": [
+   "muscat-of-alexandria",
+   "verdicchio-bianco",
+   "calabrese",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "barbera-nera",
+   "ansonica",
+   "aglianico",
+   "gaglioppo",
+   "guarnaccia",
+   "guardavalle",
+   "greco-nero",
+   "greco",
+   "chardonnay-blanc",
+   "castiglione",
+   "pecorello",
+   "nocera",
+   "nerello-mascalese",
+   "magliocco-dolce",
+   "muscat-a-petits-grains-blancs",
+   "montonico-bianco",
+   "merlot-noir",
+   "marsigliana-nera",
+   "manzoni-bianco",
+   "malvasia-nera-di-brindisi",
+   "malvasia-bianca",
+   "magliocco-canino",
+   "syrah",
+   "semillon",
+   "sauvignon-blanc",
+   "sangiovese",
+   "trebbiano-toscano",
+   "gewuerztraminer",
+   "welschriesling",
+   "prunesta",
+   "pinot-blanc"
+  ],
+  "unresolved": [],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0644",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0644_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0644",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0644_sd0.txt."
+   }
+  ],
+  "principal": [
+   "muscat-of-alexandria",
+   "verdicchio-bianco",
+   "calabrese",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "barbera-nera",
+   "ansonica",
+   "aglianico",
+   "gaglioppo",
+   "guarnaccia",
+   "guardavalle",
+   "greco-nero",
+   "greco",
+   "chardonnay-blanc",
+   "castiglione",
+   "pecorello",
+   "nocera",
+   "nerello-mascalese",
+   "magliocco-dolce",
+   "muscat-a-petits-grains-blancs",
+   "montonico-bianco",
+   "merlot-noir",
+   "marsigliana-nera",
+   "manzoni-bianco",
+   "malvasia-nera-di-brindisi",
+   "malvasia-bianca",
+   "magliocco-canino",
+   "syrah",
+   "semillon",
+   "sauvignon-blanc",
+   "sangiovese",
+   "trebbiano-toscano",
+   "gewuerztraminer",
+   "welschriesling",
+   "prunesta",
+   "pinot-blanc"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-IT-A0644",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0644_sd0.txt."
+  },
+  "spec_names": {
+   "muscat-of-alexandria": "Zibibbo",
+   "verdicchio-bianco": "VERDICCHIO BIANCO B.",
+   "calabrese": "Calabrese N",
+   "cabernet-sauvignon": "CABERNET SAUVIGNON N.",
+   "cabernet-franc": "CABERNET FRANC N.",
+   "barbera-nera": "BARBERA N.",
+   "ansonica": "Ansonica B",
+   "aglianico": "AGLIANICO",
+   "gaglioppo": "Gaglioppo N",
+   "guarnaccia": "Guarnaccia B",
+   "guardavalle": "Guardavalle B",
+   "greco-nero": "Greco Nero",
+   "greco": "Greco B",
+   "chardonnay-blanc": "Chardonnay",
+   "castiglione": "Castiglione N",
+   "pecorello": "Pecorello N",
+   "nocera": "Nocera N",
+   "nerello-mascalese": "Nerello Mascalese N",
+   "magliocco-dolce": "Nerello Cappuccio",
+   "muscat-a-petits-grains-blancs": "MOSCATO BIANCO B.",
+   "montonico-bianco": "Montonico Bianco B",
+   "merlot-noir": "MERLOT N.",
+   "marsigliana-nera": "Marsigliana Nera N",
+   "manzoni-bianco": "MANZONI BIANCO B.",
+   "malvasia-nera-di-brindisi": "Malvasia Nera di Brindisi N",
+   "malvasia-bianca": "Malvasia Bianca B",
+   "magliocco-canino": "Magliocco Canino N",
+   "syrah": "SYRAH N.",
+   "semillon": "SEMILLON B.",
+   "sauvignon-blanc": "SAUVIGNON B.",
+   "sangiovese": "SANGIOVESE N.",
+   "trebbiano-toscano": "TREBBIANO TOSCANO",
+   "gewuerztraminer": "TRAMINER AROMATICO Rs.",
+   "welschriesling": "RIESLING ITALICO B.",
+   "prunesta": "Prunesta N",
+   "pinot-blanc": "Pinot Bianco B"
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-locride.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   15.96429,
+   38.23614
+  ],
+  "bbox": [
+   15.63222,
+   37.91655,
+   16.58208,
+   38.57103
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITF65 Reggio di Calabria). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0644",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0644_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2021)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "«Locride» White Short description textual title alcoholic total volume minimum: 10.50% vol; total acidity minimum: 5.0 g/l; extract not reduced minimum: 14,0 g/l; color: straw yellow; smell: intense, characteristic; taste: fresh, savory. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: Maximum volatile acid (in milliquivalents per liter): Maximum sulphur dioxide (in milligrams per liter): «Locride» Montonico passito Brief description textual title alcoholic total volume minimum: 15,00 % vol; total acidity minimum: 4.5 g/l; extract not reduced minimum: 24,0 g/l; color: intense straw yellow, sometimes amber; smell: intense, characteristic of the vine; taste: sweet, fine, delicate. ...",
+   "original": "«Locride» Bianco Breve descrizione testuale titolo alcolometrico volumico totale minimo: 10,50% vol; acidità totale minima: 5,0 g/l; estratto non riduttore minimo: 14,0 g/l; colore: giallo paglierino; odore: intenso, caratteristico; sapore: fresco, sapido. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): «Locride» Montonico passito Breve descrizione testuale titolo alcolometrico volumico totale minimo: 15,00 % vol; acidità totale minima: 4,5 g/l; estratto non riduttore minimo: 24,0 g/l; colore: giallo paglierino intenso, talvolta ambrato; odore: intenso, caratteristico del vitigno; sapore: dolce, fine, delicato. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0644",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0644_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Wine IGP Locride extends from the Middle Ion to the mass of Aspromonte. The vines are cultivated in the middle and high hill of the territory of reference and was already present in the very remote era, surely brought by the colonizers of Magna Grecia who founded Locri Epizefiri, today Locri. All wines have chemical-physical characteristics balanced in all types, while the flavor and smell are typical of the vines.",
+   "original": "Vino IGP Locride si estende dal medio ionio sino al massiccio dell’Aspromonte. Le viti sono coltivate nella media e alta collina del territorio di riferimento ed era presente già in epoca remotissima, sicuramente portata dai colonizzatori della Magna Grecia che fondarono Locri Epizefiri, l'odierna Locri. Tutti i vini presentano caratteristiche chimico-fisiche equilibrate in tutte le tipologie, mentre al sapore e all’odore si riscontrano aromi prevalenti tipici dei vitigni.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0644",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0644_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
  }
 }

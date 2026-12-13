@@ -1,0 +1,138 @@
+{
+ "id": "us-west-sonoma-coast",
+ "name": {
+  "local": "West Sonoma Coast",
+  "en": "West Sonoma Coast"
+ },
+ "country": "US",
+ "parent": null,
+ "children": [
+  "us-fort-ross-seaview"
+ ],
+ "classification": {
+  "scheme": "United States: American Viticultural Areas (27 CFR part 9)",
+  "level": "AVA",
+  "eu_type": null,
+  "register_id": "27 CFR § 9.283",
+  "status": "registered",
+  "year_created": {
+   "value": 2022,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    },
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.283",
+     "title": "27 CFR § 9.283 West Sonoma Coast",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    }
+   ],
+   "note": "The AVA took effect on 2022-05-23."
+  },
+  "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+  "us_states": [
+   "CA"
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+   "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+   "accessed": "2026-12-13",
+   "tier": "scholarly",
+   "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+  },
+  {
+   "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.283",
+   "title": "27 CFR § 9.283 West Sonoma Coast",
+   "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/us/us-west-sonoma-coast.geojson",
+  "boundary_source_tier": "scholarly",
+  "approx": false,
+  "resolution": "register_polygon",
+  "centroid": [
+   -123.20988,
+   38.55232
+  ],
+  "bbox": [
+   -123.53375,
+   38.33517,
+   -122.83322,
+   38.77893
+  ],
+  "sources": [
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly",
+    "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+   }
+  ],
+  "boundary_note": "Digitised by UC Davis from the boundary description in 27 CFR part 9. TTB's description and the USGS maps it names are the legal boundary."
+ },
+ "grapes": {
+  "permitted": [],
+  "unresolved": [],
+  "note": "An AVA sets no list of grape varieties. A wine labelled with the AVA's name must have at least 85% of its grapes grown inside the AVA, and must be fully finished in the State, or one of the States, where the AVA lies (27 CFR 4.25(e)(3)).",
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Electronic Code of Federal Regulations",
+    "accessed": "2026-12-13",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "boundary": {
+   "text": "(1) The beginning point is on the McGuire Ridge map at the intersection of the Sonoma County/Mendocino County boundary and the northwest corner of section 29, T11N/R14W. From the beginning point, proceed southeast in a straight line for 0.4 mile to an unnamed hilltop with a marked elevation of 820 feet in section 29, T11N/R14W; then \n\n(2) Proceed southeast in a straight line for 1.4 miles to the intersection of the eastern boundary of section 32 and the 800-foot elevation contour, T11N/R14W; then \n\n(3) Proceed southeast along the 800-foot elevation contour for 3.1 miles, crossing onto the Stewarts Point map, to its intersection with the northern boundary of section 3, T10N/R14W; then \n\n(4) Proceed east along the northern boundary of section 3 and then along the northern boundary of section 2 for a total of 0.8 mile to the intersection of the northern boundary of section 2 and the 600-foot elevation contour, T10N, R14W; then \n\n(5) Proceed generally southeast along the 600-foot elevation contour for 3.3 miles, crossing onto the Annapolis map, to its intersection with the northern boundary of section 12, T10N/R14W; then \n\n(6) Proceed east along the northern boundary of section 12, T10N/R14W, for 0.1 mile to its intersection with the 600-foot elevation contour; then \n\n(7) Proceed north then generally east along the meandering 600-foot elevation contour for 4.8 miles to its sixth intersection with the northern boundary of section 7, T10N/R13W; then \n\n(8) Continue northeasterly along the 600-ft elevation contour for an additional 3 miles to its intersection with Springs Creek in section 5, T10N/R13W; then \n\n(9) Proceed southeasterly along Springs Creek for 1 mile to its intersection with the northern boundary of section 9, T10N/R13W; then \n\n(10) Proceed east along the northern boundary of section 9 for 0.42 mile to its intersection with an unnamed, intermittent tributary of Grasshopper Creek; then \n\n(11) Proceed southwest along the unnamed, intermittent tributary of Grasshopper Creek for 0.63 mile to its intersection with the main stem of Grasshopper Creek in section 9, T10N/R13W; then \n\n(12) Proceed generally west along the main stem of Grasshopper Creek to its intersection with the eastern boundary of section 7, T10N/R13W; then \n\n(13) Proceed south along the eastern boundary of section 7 for 0.17 mile; then \n\n(14) Proceed in a straight line southeast for 1.6 miles to the intersection of the eastern boundary of section 17, T10N/R13W, and the 800-foot elevation contour; then \n\n(15) Proceed southeast along the 800-foot elevation contour for 2.6 miles to its intersection with an unnamed, unimproved road near the 862-foot benchmark in section 21, T10N/R13W; then \n\n(16) Proceed southeast in a straight line for 0.2 mile to the intersection of the 600-foot elevation contour and an intermittent stream in section 28, T10N/R13W; then \n\n(17) Proceed south along the 600-foot elevation contour for 1.7 miles to its intersection with the eastern boundary of section 33, T10N/R13W; then \n\n(18) Proceed southeast in a straight line for 0.5 mile to the intersection of an unnamed light-duty road known locally as Skaggs Springs Road and an unnamed, unimproved road near the Mendosoma Fire Station in section 34, T10N/R13W; then \n\n(19) Proceed southeast along the unnamed, unimproved road for total of 5.9 miles as it follows Skyline Ridge and crosses onto the Tombs Creek map, back onto the Annapolis map, then back on to the Tombs Creek map, to the second intersection of the road with the 1,200-foot elevation contour in section 13, T9N/R13W; then \n\n(20) Proceed southeast along the 1,200-foot elevation contour for 0.6 mile to the intersection with Allen Creek in section 18, T9N/R12W; then \n\n(21) Proceed north along Allen Creek for 0.2 mile to the intersection with the 920-foot elevation contour in section 18, T9N/R12W; then \n\n(22) Proceed east and then southeast along the meandering 920-foot elevation contour, crossing onto the Fort Ross map, then onto the Tombs Creek map, and then back onto the Fort Ross map, to the intersection of the elevation contour with Jim Creek in section 21, T9N/R12W; then \n\n(23) Proceed southeast along Jim Creek for 0.7 mile to the intersection of the creek with the northern boundary of section 27, T9N, R12W; then \n\n(24) Proceed east along the northern boundary of section 27 for 0.5 mile to the northeast corner of section 27; then \n\n(25) Proceed south along the eastern boundaries of sections 27, 34, 3, 10, 15, and 22 for 5.1 miles to the intersection of the eastern boundary of section 22 and Fort Ross Road, T9N/R12W; then \n\n(26) Proceed east along Fort Ross Road for approximately 262 feet to the intersection of the road with the middle branch of Russian Gulch Creek in section 23, T8N/R12W; then \n\n(27) Proceed south along the middle branch of Russian Gulch Creek for 1.2 miles to the intersection with the 920-foot elevation contour in section 26, T8N/R12W; then \n\n(28) Proceed southeast in a straight line for 2 miles, crossing onto the Cazadero map, to the summit of Pole Mountain in section 30, T8N/R11W; then \n\n(29) Proceed southeast in a straight line for 4.7 miles, crossing onto the Duncans Mills map, to the confluence of Austin Creek and the Russian River, T7N/R11W; then \n\n(30) Proceed generally east (upstream) along the Russian River for 3.1 miles to the intersection of the Russian River and the Bohemian Highway in section 7, T7N/R10W; then \n\n(31) Proceed southeast along the Bohemian Highway for a total of 10.1 miles, crossing onto the Camp Meeker map and through the towns of Camp Meeker and Occidental, then crossing onto the Valley Ford map and through the town of Freestone, to the intersection of the Bohemian Highway and an unnamed medium-duty road known locally as Bodega Road near benchmark (BM) 214 in section 12, T6N/R10W; then \n\n(32) Proceed northeast along Bodega Road for 0.9 mile, crossing onto the Camp Meeker map, to the intersection of the road with an unnamed light-duty road known locally as Barnett Valley Road north of the marked 486-foot elevation point in the Cañada de Jonive land grant, T6N/R10W; then \n\n(33) Proceed south then east along Barnett Valley Road for 2.2 miles, crossing onto the Valley Ford map and then onto the Two Rock map, to the intersection of Bennett Valley Road with Burnside Road in section 17, T6N/R9W; then \n\n(34) Proceed southeast along Burnside Road for 3.2 miles to its intersection with the 400-foot elevation contour just north of an unnamed light duty road known locally as Bloomfield Road in the Cañada de Pogolimi land grant, T5N/R9W; then \n\n(35) Proceed west along the 400-foot elevation contour for 6.7 miles, crossing onto the Valley Ford map, to the intersection of the elevation contour with an unimproved road, Cañada de Pogolimi land grant, T6N/R9W; then \n\n(36) Proceed northwest then southwest along the unnamed, unimproved road for 0.9 mile to its terminus, Cañada de Pogolimi land grant, T6N/R9W; then \n\n(37) Proceed northwest in a straight line for 0.1 mile to the marked 448-foot summit of an unnamed hilltop, Cañada de Pogolimi land grant, T6N/R10W; then \n\n(38) Proceed northwest in a straight line for 0.6 mile to the 61-foot benchmark along an unnamed secondary highway known locally as Freestone Valley Ford Road, Cañada de Pogolimi land grant, T6N/R10W; then \n\n(39) Proceed west-northwest in a straight line for 0.8 mile to VABM 724 in the Estero Americano land grant, T6N/R10W; then \n\n(40) Proceed west in a straight line for 1.0 mile to the intersection of Salmon Creek and an intermittent stream, Estero Americano land grant, T6N/R10W; then \n\n(41) Proceed west (downstream) along Salmon Creek for 9.6 miles, crossing onto the Bodega Head map, to the mouth of the creek at the Pacific Ocean; then \n\n(42) Proceed north along the Pacific coastline for 51.4 miles, crossing over the Duncan Mills, Arched Rock, Fort Ross, Plantation, and Stewarts Point maps and onto the Gualala map to the intersection of the coastline with the Sonoma County/Mendocino County line; then \n\n(43) Proceed east along the Sonoma County/Mendocino County line for 5.6 miles, crossing onto the McGuire Ridge map, and returning to the beginning point, T11N, R14W.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.283",
+     "title": "27 CFR § 9.283 West Sonoma Coast",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    },
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    }
+   ]
+  }
+ }
+}

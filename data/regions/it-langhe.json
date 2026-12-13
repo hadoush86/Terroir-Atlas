@@ -14,10 +14,20 @@
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
   },
   "governing_body": null,
-  "eu_protection_date": "1996-11-15"
+  "eu_protection_date": "1996-11-15",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
  },
  "identity_sources": [
   {
@@ -145,7 +155,7 @@
     "why": "ambiguous: [1543, 2826, 3251, 3626, 3736, 12830, 19014]"
    }
   ],
-  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 2 names in that list could not be matched to a variety in the atlas: BONARDA, Sauvignon.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -154,7 +164,160 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A1189",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1189_sd0.txt."
    }
+  ],
+  "spec_names": {
+   "albarossa": "Albarossa",
+   "ancellotta": "Ancellotta",
+   "arneis": "Arneis",
+   "avarengo": "Avarengo",
+   "baratuciat": "Baratuciat",
+   "barbera-bianca": "Barbera Bianca",
+   "barbera-nera": "Barbera",
+   "persan": "Becuet",
+   "brachetto": "Brachetto",
+   "bussanello": "Bussanello",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "chatus": "Chatus",
+   "ciliegiolo": "Ciliegiolo",
+   "cornarea": "Cornarea",
+   "cortese": "Cortese",
+   "croatina": "Croatina",
+   "dolcetto": "Dolcetto",
+   "doux-d-henri": "Doux D'Henry",
+   "durasa": "Durasa",
+   "erbaluce-bianca": "Erbaluce",
+   "favorita": "Favorita",
+   "freisa": "Freisa",
+   "gamay-noir": "Gamay",
+   "gamba-rossa": "Gamba Rossa",
+   "grignolino": "Grignolino",
+   "lambrusca-di-alessandria": "Lambrusca Di Alessandria",
+   "malvasia-di-casorzo": "Malvasia Di Casorzo",
+   "malvasia-di-schierano": "Malvasia Di Schierano",
+   "malvasia-nera-lunga": "Malvasia Nera Lunga",
+   "manzoni-bianco": "Manzoni Bianco",
+   "merlot-noir": "Merlot",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "moscato-nero-di-acqui": "Moscato Nero Di Acqui",
+   "nascetta": "Nascetta",
+   "nebbiolo": "Nebbiolo",
+   "ner-d-ala": "Ner D'Ala",
+   "neretta-cuneese": "Neretta Cuneese",
+   "neretto-di-bairo": "Neretto Di Bairo",
+   "passau": "Passau",
+   "pelaverga": "Pelaverga",
+   "pelaverga-piccolo": "Pelaverga Piccolo",
+   "verdot-petit": "Petit Verdot",
+   "pinot-blanc": "Pinot Bianco",
+   "pinot-noir": "Pinot Nero",
+   "plassa": "Plassa",
+   "quagliano": "Quagliano",
+   "welschriesling": "Riesling Italico",
+   "riesling-weiss": "Riesling Renano",
+   "rossese-bianco": "Rossese Bianco",
+   "sangiovese": "Sangiovese",
+   "sauvignon-blanc": "Sauvignon",
+   "cellerina": "Slarina",
+   "silvaner-gruen": "Sylvaner Verde",
+   "syrah": "Syrah",
+   "teroldego": "Teroldego",
+   "timorasso": "Timorasso",
+   "uva-rara": "Uva Rara",
+   "uvalino": "Uvalino",
+   "vespolina": "Vespolina",
+   "viognier": "Viognier",
+   "avana": "Avana'",
+   "bragat-rosa": "Bragat Rosa",
+   "malvasia-moscata": "Malvasia Moscata",
+   "montanera": "Montanera",
+   "mueller-thurgau-weiss": "Mueller Thurgau",
+   "ruche": "Ruche'",
+   "pinot-gris": "Pinot Grigio G",
+   "aleatico": "Aleatico"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "viognier",
+   "vespolina",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "bussanello",
+   "persan",
+   "barbera-nera",
+   "baratuciat",
+   "avarengo",
+   "avana",
+   "arneis",
+   "ancellotta",
+   "gamba-rossa",
+   "gamay-noir",
+   "freisa",
+   "favorita",
+   "durasa",
+   "doux-d-henri",
+   "dolcetto",
+   "croatina",
+   "cortese",
+   "cornarea",
+   "ciliegiolo",
+   "chatus",
+   "chardonnay-blanc",
+   "pelaverga-piccolo",
+   "pelaverga",
+   "neretto-di-bairo",
+   "neretta-cuneese",
+   "ner-d-ala",
+   "nebbiolo",
+   "nascetta",
+   "mueller-thurgau-weiss",
+   "merlot-noir",
+   "manzoni-bianco",
+   "lambrusca-di-alessandria",
+   "syrah",
+   "silvaner-gruen",
+   "cellerina",
+   "rossese-bianco",
+   "uvalino",
+   "uva-rara",
+   "timorasso",
+   "teroldego",
+   "riesling-weiss",
+   "quagliano",
+   "plassa",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "verdot-petit",
+   "sangiovese",
+   "ruche",
+   "grignolino",
+   "erbaluce-bianca",
+   "barbera-bianca",
+   "aleatico",
+   "albarossa"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A1189",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1189_sd0.txt."
+  },
+  "principal_unresolved": [
+   "BONARDA N.",
+   "Sauvignon"
   ]
  },
  "styles": {
@@ -177,5 +340,41 @@
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
    }
   ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Langhe Bianco, also with indication of vines Arneis,Chardonnay,Favorita Short text description Langhe is a territory that inside it possesses a variety of soils not common in any other Italian wine range and perhaps in the world. It is the only disciplinary of the area with a wide ampelographic base, in fact there are all the vines traditionally cultivated in the area. The DOC Langhe was born in 1994 with the intention to bring together the different geological and climatic realities that make this territory unique. Color: straw yellow more or less intense; Odore: delicate, intense fine with possible wood scents; Taste: Dry, delicate, harmonic, sometimes lively Total minimum volume alcoholic strength: 10,5 %vol. Extract not reducer minimum 14 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.5 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): Langhe Nascetta,Nascetta di Novello,Riesling,Rossese bianco,Sauvignon Short text description Langhe is a territory that within it possesses a variety of soils not common in any other Italian wine range and perhaps in the world. ...",
+   "original": "Langhe Bianco,anche con indicazione di vitigno Arneis,Chardonnay,Favorita Breve descrizione testuale Langhe è un territorio che al suo interno possiede una varietà di suoli non comune in nessun altro areale viticolo italiano e forse nel mondo. E’ l’unico disciplinare della zona con base ampelografica “ampia”, infatti sono presenti tutti i vitigni tradizionalmente coltivati nella zona. La DOC Langhe nasce nel 1994 con l’intento di riunire le diverse realtà geologiche e climatiche che rendono unico questo territorio. Colore: giallo paglierino più o meno intenso; Odore: delicato, fine intenso con eventuali sentori di legno; Sapore: Asciutto, delicato, armonico, talvolta vivace Titolo alcolometrico volumico totale minimo: 10,5 %vol. Estratto non riduttore minimo:14 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Langhe Nascetta,Nascetta di Novello,Riesling,Rossese bianco,Sauvignon Breve descrizione testuale Langhe è un territorio che al suo interno possiede una varietà di suoli non comune in nessun altro areale viticolo italiano e forse nel mondo. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1189",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1189_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "DOC Langhe The name Langhe is of a territorial type and derives its justification from that wise traditional practice that brings the winemakers of Langa and Roero to select in the vineyard production according to the quality of the grapes. The Langhe Denomination fully summarizes the wine vocation of the territory, extremely varied and dynamic, which represents and is why in its interior we find different varieties and many types of wines. Langhe is a territory that in its interior possesses a variety of soils and pedo-climatic environments not common in any other Italian vine range and perhaps of the world.",
+   "original": "DOC Langhe La denominazione Langhe è di tipo territoriale e trae la sua giustificazione da quella saggia pratica tradizionale che porta i viticoltori di Langa e Roero a selezionare nel vigneto la produzione a seconda della qualità dell’uva. La Denominazione Langhe riassume a pieno la vocazione vitivinicola del territorio, estremamente vario e dinamico, che rappresenta ed è per questo che al suo interno troviamo diversi vitigni e molte tipologie di vini. Langhe è un territorio che al suo interno possiede una varietà di suoli e di ambienti pedo-climatici non comune in nessun altro areale viticolo italiano e forse del mondo.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1189",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1189_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
  }
 }

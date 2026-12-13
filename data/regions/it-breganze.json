@@ -14,10 +14,20 @@
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
   },
   "governing_body": null,
-  "eu_protection_date": "1973-09-18"
+  "eu_protection_date": "1973-09-18",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
  },
  "identity_sources": [
   {
@@ -154,7 +164,7 @@
     "why": "ambiguous: [8448, 8449, 22682]"
    }
   ],
-  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -163,8 +173,114 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A0439",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0439_sd0.txt."
    }
-  ]
+  ],
+  "spec_names": {
+   "ancellotta": "Ancellotta",
+   "barbera-nera": "Barbera",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "cavrara": "Cavrara",
+   "chardonnay-blanc": "Chardonnay",
+   "ciliegiolo": "Ciliegiolo",
+   "corbina": "Corbina",
+   "durella": "Durella",
+   "freisa": "Freisa",
+   "garganega": "Garganega",
+   "glera": "Glera",
+   "goldtraminer": "Goldtraminer",
+   "grapariol": "Grapariol",
+   "groppello-gentile": "Groppello Gentile",
+   "dorona-veneziana": "Incrocio Bianco Fedit 51 C.S.G.",
+   "lagrein": "Lagrein",
+   "malvasia-istriana": "Malvasia Istriana",
+   "manzoni-bianco": "Manzoni Bianco",
+   "marzemina-bianca": "Marzemina Bianca",
+   "marzemina-nera-bastarda": "Marzemina Grossa",
+   "marzemino": "Marzemino",
+   "merlot-noir": "Merlot",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "moscato-giallo": "Moscato Giallo",
+   "verdot-petit": "Petit Verdot",
+   "pinot-blanc": "Pinot Bianco",
+   "pinot-gris": "Pinot Grigio",
+   "pinot-noir": "Pinot Nero",
+   "raboso-veronese": "Raboso Veronese",
+   "rebo": "Rebo",
+   "refosco-dal-peduncolo-rosso": "Refosco Dal Peduncolo Rosso",
+   "regent": "Regent",
+   "welschriesling": "Riesling Italico",
+   "riesling-weiss": "Riesling Renano",
+   "rossignola": "Rossignola",
+   "sauvignon-blanc": "Sauvignon",
+   "semillon": "Semillon",
+   "syrah": "Syrah",
+   "teroldego": "Teroldego",
+   "friulano": "Tocai Friulano",
+   "garnacha-tinta": "Tocai Rosso",
+   "gewuerztraminer": "Traminer Aromatico",
+   "verdicchio-bianco": "Trebbiano Di Soave",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "turchetta": "Turchetta",
+   "vespaiola": "Vespaiola",
+   "viognier": "Viognier",
+   "cabernet-carbon": "Cabernet Carbon",
+   "cabernet-cortis": "Cabernet Cortis",
+   "cabernet-eidos": "Cabernet Eidos",
+   "cabernet-volos": "Cabernet Volos",
+   "carmenere": "Carmenere",
+   "fleurtai": "Fleurtai",
+   "bela-dinka": "Glera Lunga",
+   "cruara": "Gruaja",
+   "helios": "Helios",
+   "johanniter": "Johanniter",
+   "julius": "Julius",
+   "marselan": "Marselan",
+   "merlot-kanthus": "Merlot Kanthus",
+   "merlot-khorus": "Merlot Khorus",
+   "mueller-thurgau-weiss": "Mueller Thurgau",
+   "muscaris": "Muscaris",
+   "palava": "Palava",
+   "pedevenda": "Pedevenda",
+   "prior": "Prior",
+   "sauvignon-kretos": "Sauvignon Kretos",
+   "sauvignon-nepis": "Sauvignon Nepis",
+   "sauvignon-rytos": "Sauvignon Rytos",
+   "solaris": "Solaris",
+   "soreli": "Soreli",
+   "souvignier-gris": "Souvignier Gris"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "vespaiola",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "chardonnay-blanc",
+   "carmenere",
+   "merlot-noir",
+   "marzemino",
+   "sauvignon-blanc",
+   "friulano",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A0439",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0439_sd0.txt."
+  }
  },
  "styles": {
   "eu_categories": [
@@ -184,5 +300,41 @@
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
    }
   ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "White, Tai, Pinot b, Pinot g, Vespaiolo, Chardonnay, Sauvignon, all also in \"superiore\" version; Sparkling Vespaiolo. The white wines of the name are characterized by characteristics of minerality, rotondity, freshness, delicate and fruity aromas. Total alcoholic strength minimum 11.0 %; the extract does not reduce minimum 15.0 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 5.0 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): \"Breganze\": Torcolato, Torcolato. Short text description Wine at D.O.C. Breganze Torcolato is distinguished by intense aromas, characteristic of honey and passita grapes, a sweet, harmonious, velvety taste. Total alcoholic strength minimum 14.0 %; the extract does not reduce minimum 25.0 g/l. ...",
+   "original": "Bianco, Tai, Pinot b, Pinot g, Vespaiolo, Chardonnay, Sauvignon, tutti anche in versione \"superiore\"; Vespaiolo spumante. Breve descrizione testuale I vini bianchi della denominazione si contraddistinguono per caratteristiche di mineralità, rotondità, freschezza, profumi delicati e fruttati. Titolo alcolometrico volumico totale minimo 11,0 %; l’estratto non riduttore minimo 15,0 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 5,0 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): \"Breganze\": Torcolato, Torcolato riserva. Breve descrizione testuale Il vino a D.O.C. Breganze Torcolato si distingue per profumi intensi, caratteristici di miele e uva passita, sapore da abboccato a dolce, armonico, vellutato, deciso. Titolo alcolometrico volumico totale minimo 14,0 %; l’estratto non riduttore minimo 25,0 g/l. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0439",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0439_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Breganze The volcanic nature of the soils is reflected in white wines with mineral characteristics and in red a good structure with mineral notes. The climate with non-afose hot summers, cadenzate rainfall and good thermal changes encourage the formation of aromatic precursors and floral and fruity aromas in white wines; in red fruity and spicy notes. The low rainfall in summer, favors the formation of sprinkling and healthy grapes that give particularly concentrated quality wines, intense structure and body.",
+   "original": "Breganze La natura vulcanica dei suoli si riflette nei vini bianchi con caratteristiche di mineralità e nei rossi una buona struttura con note minerali. Il clima con estati calde non afose, precipitazioni cadenzate e buoni sbalzi termici favoriscono nei vini bianchi la formazione di precursori aromatici e dei profumi floreali e fruttati; nei rossi note fruttate e speziate. La scarsa piovosità in estate, favorisce la formazione di grappoli d’uva spargoli e sani che danno vini di qualità particolarmente concentrati, intensi di struttura e corpo.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0439",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0439_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
  }
 }

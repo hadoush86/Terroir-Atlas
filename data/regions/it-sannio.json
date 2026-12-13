@@ -14,10 +14,20 @@
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
   },
   "governing_body": null,
-  "eu_protection_date": "2004-04-14"
+  "eu_protection_date": "2004-04-14",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
  },
  "identity_sources": [
   {
@@ -101,7 +111,7 @@
     "why": "ambiguous homonym in VIVC: FALANGHINA BENEVENTANA (24584); FALANGHINA FLEGREA (4049)"
    }
   ],
-  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -110,8 +120,65 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A0281",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0281_sd0.txt."
    }
-  ]
+  ],
+  "spec_names": {
+   "aglianico": "Aglianico",
+   "aglianicone": "Aglianicone",
+   "ancellotta": "Ancellotta",
+   "ragusano": "Asprinio Bianco",
+   "barbera-nera": "Barbera",
+   "biancolella": "Biancolella",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "coda-di-volpe-bianca": "Coda Di Volpe Bianca",
+   "fiano": "Fiano",
+   "forastera": "Forastera",
+   "greco": "Greco",
+   "lambrusco-maestri": "Lambrusco Maestri",
+   "malvasia-bianca-di-candia": "Malvasia Bianca Di Candia",
+   "merlot-noir": "Merlot",
+   "montepulciano": "Montepulciano",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "piedirosso": "Piedirosso",
+   "pinot-noir": "Pinot Nero",
+   "primitivo": "Primitivo",
+   "sangiovese": "Sangiovese",
+   "sciascinoso": "Sciascinoso",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "uva-di-troia": "Uva Di Troia",
+   "lagorthi": "Verdeca",
+   "falanghina-flegrea": "FALANGHINA B."
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "barbera-nera",
+   "aglianico",
+   "fiano",
+   "falanghina-flegrea",
+   "trebbiano-toscano",
+   "coda-di-volpe-bianca",
+   "muscat-a-petits-grains-blancs",
+   "malvasia-bianca-di-candia",
+   "sciascinoso",
+   "sangiovese",
+   "piedirosso"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A0281",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0281_sd0.txt."
+  }
  },
  "styles": {
   "eu_categories": [
@@ -137,5 +204,41 @@
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
    }
   ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Sannio Bianco Brief text description In the categories and types of sparkling, sparkling, quality sparkling wine, quality sparkling wine, classic method, also with the specification of Coda di Volpe, Fiano, Greco, Moscato vines. Fine and persistent foam in sparkling wines. Straw yellow color more or less intense, golden in the passiti. Fruity odor, floral, intense in the steps. Dry taste, fresh, balanced, sweet in the steps. In relation to the possible preservation in wooden containers, the taste of wines may be slightly woody. Total minimum volume alcoholic strength of 10.50% vol to 16.50 % vol. Minimum total acidity from 4.5 to 5.0 g/l. Non-reducer extract from 14 to 20 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: Maximum volatile acid (in milliquivalents per liter): Maximum sulphur dioxide (in milligrams per liter): The categories and types described above with the specification of one of the following subzones: I. «Guardia Sanframondi o Guardiolo» II. “Sant’Agata dei Goti” III. «Solopaca» IV. «Solopaca Classico» V. 'Taburno' Fine and persistent foam in sparkling wines. Straw yellow color more or less intense, golden in the passiti. ...",
+   "original": "Sannio Bianco Breve descrizione testuale Nelle categorie e tipologie frizzante, spumante, spumante di qualità,spumante di qualità metodo Classico, passito, classico, anche con la specificazione dei vitigni Coda di Volpe, Fiano, Greco, Moscato. Spuma fine e persistente negli spumanti. Colore giallo paglierino più o meno intenso, dorato nei passiti. Odore fruttato, floreale, intenso nei passiti. Sapore secco, fresco, equilibrato, dolce nei passiti. In relazione alla eventuale conservazione in recipienti di legno il sapore dei vini può rilevare lieve sentore legnoso. Titolo alcolometrico volumico totale minimo da 10,50% vol a 16,50 % vol. Acidità totale minima da 4,5 a 5,0 g/l. Estratto non riduttore minimo da 14 a 20 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Sannio Bianco Breve descrizione testuale Le categorie e tipologie sopra descritte con la specificazione di una delle seguenti sottozone: I. «Guardia Sanframondi o Guardiolo» II. «Sant’Agata dei Goti» III. «Solopaca» IV. «Solopaca Classico» V. «Taburno» Spuma fine e persistente negli spumanti. Colore giallo paglierino più o meno intenso, dorato nei passiti. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0281",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0281_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Sannio The hilly and mountainous orography of the production area and the prevailing exposure of the vineyards oriented to the south, southeast, contribute to determining an environment favorable to the completion of all the vegeto-productive functions of the plant. The millenary wine history of the province of Benevento, attested by numerous documents, is proof of the close connection and interaction between human factors and the peculiar qualities of the territory and the vines from which the Sannio wine is obtained, which has chemical-physical characteristics balanced in all types, while the flavor and smell are found prevalent aromas typical of the vines.",
+   "original": "Sannio L’orografia collinare e montuosa del territorio di produzione e l'esposizione prevalente dei vigneti orientati a sud, sud-est, concorrono a determinare un ambiente favorevole all'espletamento di tutte le funzioni vegeto-produttive della pianta. La millenaria storia vitivinicola della provincia di Benevento, attestata da numerosi documenti, è la prova della stretta connessione e interazione esistente tra i fattori umani e le qualità peculiari del territorio e dei vitigni dai quali si ottiene il vino Sannio, che presenta caratteristiche chimico-fisiche equilibrate in tutte le tipologie, mentre al sapore e all'odore si riscontrano aromi prevalenti tipici dei vitigni.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0281",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0281_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
  }
 }

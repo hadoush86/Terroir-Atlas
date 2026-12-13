@@ -22,10 +22,24 @@
         "eu_type": {"enum": ["PDO", "PGI", null]},
         "register_id": {"type": "string", "description": "Official register number, e.g. PDO-FR-A0994, IPONZ IP 1007"},
         "other_register_ids": {"type": "array", "items": {"type": "string"}, "description": "Further dossiers for the same name (e.g. Romanian PDOs registered once per wine category)"},
+        "eu_register_id": {"type": "string", "description": "eAmbrosia file number of a non-EU GI also protected in the EU"},
+        "eu_note": {"type": "string"},
+        "us_states": {"type": "array", "items": {"type": "string"}, "description": "US state codes the AVA lies in"},
+        "also_within": {"type": "array", "items": {"type": "string"}, "description": "Other parent areas, when the source lists more than one"},
+        "zone_as_listed": {"type": "string", "description": "Zone or state as the Australian register lists it"},
+        "level_note": {"type": "string"},
         "eu_protection_date": {"type": "string", "format": "date", "description": "Date of EU protection in eAmbrosia; NOT the national creation date"},
         "cross_border": {"type": "array", "items": {"type": "string"}},
         "status_note": {"type": "string"},
-        "status": {"enum": ["registered", "applied", "published", "national_only", "private_classification"]},
+        "national_tier": {"type": "string", "description": "National quality tier where the level alone hides it, e.g. Premier cru climat for a Burgundy DGC"},
+        "tier_note": {"type": "string"},
+        "national_tier_source": {"type": "object", "description": "Official list that gives the national tier"},
+        "label_term": {"type": "object", "required": ["term", "note", "sources"], "properties": {"term": {"type": "string"}, "note": {"type": "string"}, "sources": {"$ref": "common.schema.json#/$defs/sources"}}},
+        "climats": {"type": "array", "items": {"type": "object", "required": ["name"], "properties": {"name": {"type": "string"}, "inao": {"type": "string"}, "region": {"type": "string"}}}},
+        "climats_sources": {"$ref": "common.schema.json#/$defs/sources"},
+        "name_check": {"type": "string"},
+        "name_check_source": {"type": "object"},
+        "status": {"enum": ["registered", "applied", "published", "national_only", "private_classification", "unregulated"], "description": "unregulated = wine-growing area or producer site in a country with no wine appellation law, named in secondary sources"},
         "year_created": {"$ref": "common.schema.json#/$defs/measured"},
         "spec_version": {"type": "object", "required": ["text", "sources"], "properties": {"text": {"type": "string"}, "year": {"type": "integer"}, "note": {"type": "string"}, "sources": {"$ref": "common.schema.json#/$defs/sources"}}},
         "governing_body": {"type": ["string", "null"]},
@@ -40,8 +54,8 @@
       "required": ["sources"],
       "properties": {
         "boundary_file": {"type": ["string", "null"]},
-        "boundary_source_tier": {"enum": ["official", "scholarly_municipal", "osm_wikidata", "approx"],
-          "description": "official = register geodata; scholarly_municipal = peer-reviewed reconstruction from the municipality list in the official specification (Candiago et al. 2022)"},
+        "boundary_source_tier": {"enum": ["official", "scholarly", "scholarly_municipal", "osm_wikidata", "approx"],
+          "description": "official = register geodata; scholarly = digitised by a research group from the official boundary description (UC Davis AVA project); scholarly_municipal = peer-reviewed reconstruction from the municipality list in the official specification (Candiago et al. 2022)"},
         "resolution": {"enum": ["parcel", "municipality", "register_polygon", "approx"]},
         "boundary_note": {"type": "string"},
         "approx": {"type": "boolean"},
@@ -57,6 +71,10 @@
       "required": ["sources"],
       "properties": {
         "principal": {"type": "array", "items": {"type": "string", "description": "grape id"}},
+        "roles": {"type": "array", "description": "Grape roles per wine as the French cahier des charges lists them (fr_cahier_rules.py)", "items": {"type": "object", "required": ["wine"], "properties": {"wine": {"type": "string", "description": "the cahier's own words"}, "wine_en": {"type": ["string", "null"]}, "principal": {"$ref": "#/$defs/grapeRefs"}, "complementary": {"$ref": "#/$defs/grapeRefs"}, "accessory": {"$ref": "#/$defs/grapeRefs"}, "other": {"$ref": "#/$defs/grapeRefs"}}}},
+        "roles_source": {"$ref": "common.schema.json#/$defs/source"}, "roles_version": {"type": ["string", "null"]},
+        "roles_not_in_version": {"type": "array", "items": {"type": "string"}, "description": "permitted ids not named in the roles read from the cahier"},
+        "proportion_rules": {"type": "object", "required": ["text", "lang"], "properties": {"text": {"type": "string"}, "lang": {"type": "string"}}},
         "secondary": {"type": "array", "items": {"type": "string"}},
         "plantings": {"type": "array", "items": {"type": "object", "required": ["grape"], "properties": {"grape": {"type": "string"}, "area_ha": {"type": "number"}, "share_pct": {"type": "number"}, "year": {"type": "integer"}}}},
         "blending_rules": {"type": "string"},
@@ -71,14 +89,24 @@
         "sparkling": {"type": "array", "items": {"enum": ["traditional", "tank", "ancestral", "transfer", "carbonation"]}},
         "fortified": {"type": "boolean"},
         "sweet": {"type": "array", "items": {"enum": ["botrytis", "passito", "icewine", "late_harvest", "fortified_sweet", "vin_de_paille", "other"]}},
+        "types": {"type": "array", "description": "Wine types as the national specification names them (colour plus sweetness or style), sugar in g/l as written", "items": {"type": "object", "required": ["colour"], "properties": {"colour": {"enum": ["red", "white", "rose", "orange"]}, "sweetness": {"type": "string"}, "sugar": {"type": "string"}}}},
         "rules": {
           "type": "object",
           "properties": {
+            "yields": {"type": "array", "description": "Base yield (rendement) and ceiling (rendement butoir) per wine, from the cahier des charges", "items": {"type": "object", "required": ["wine", "base_hl_ha", "ceiling_hl_ha"], "properties": {"wine": {"type": "string"}, "wine_en": {"type": ["string", "null"]}, "base_hl_ha": {"type": "number"}, "ceiling_hl_ha": {"type": "number"}}}},
+            "yields_source": {"$ref": "common.schema.json#/$defs/source"}, "irrigation_rule": {"enum": ["prohibited", "may_be_authorised_D645-5"]}, "irrigation_source": {"$ref": "common.schema.json#/$defs/source"},
             "min_alcohol_pct": {"type": ["number", "null"]},
             "max_yield_hl_ha": {"type": ["number", "null"]},
             "ageing": {"type": "array", "items": {"type": "object", "required": ["term", "rule"], "properties": {"term": {"type": "string"}, "rule": {"type": "string"}}}},
             "must_weight": {"type": "array", "items": {"type": "object", "required": ["term", "value", "unit"], "properties": {"term": {"type": "string"}, "value": {"type": "number"}, "unit": {"enum": ["Oechsle", "KMW", "Baume", "g/L sugar", "% potential alcohol"]}}}},
-            "harvest": {"type": "string"}
+            "harvest": {"type": "string"},
+            "max_yield_kg_ha": {"type": ["number", "null"]},
+            "max_yield_by_variety": {"type": "array", "items": {"type": "object", "required": ["variety", "kg_ha"], "properties": {"variety": {"type": "string"}, "kg_ha": {"type": "number"}}}},
+            "max_wine_l_per_t": {"type": "number"},
+            "max_wine_l_per_ha": {"type": "number"},
+            "min_alcohol": {"type": "string", "description": "Minimum alcohol as the specification states it, per type where it differs"},
+            "method": {"type": "string"},
+            "note": {"type": "string"}
           }
         },
         "sources": {"$ref": "common.schema.json#/$defs/sources"}
@@ -125,6 +153,11 @@
     "highlights": {"type": "object", "required": ["sources"], "properties": {"styles": {"type": "array", "items": {"type": "string"}}, "sites": {"type": "array", "items": {"type": "string"}}, "producers": {"type": "array", "items": {"type": "string"}, "description": "Only where central to regional identity"}, "sources": {"$ref": "common.schema.json#/$defs/sources"}}},
     "food": {"type": "object", "required": ["sources"], "properties": {"local": {"type": "array", "items": {"type": "string"}}, "sources": {"$ref": "common.schema.json#/$defs/sources"}}},
     "sommelier": {"$ref": "sommelier.schema.json"},
+    "official_texts": {
+      "type": "object", "additionalProperties": false,
+      "description": "Passages from the official product specification: wine = description of the wine(s); link = link with the geographical area (history, land, people); boundary = the legal boundary description (US AVAs, 27 CFR part 9). Shown as published, translated to English when not in English.",
+      "properties": {"wine": {"$ref": "#/$defs/officialText"}, "link": {"$ref": "#/$defs/officialText"}, "boundary": {"$ref": "#/$defs/officialText"}}
+    },
     "completeness": {
       "type": "object",
       "required": ["phase", "expert_reviewed"],
@@ -137,6 +170,18 @@
     }
   },
   "$defs": {
+    "grapeRefs": {"type": "array", "items": {"type": "object", "required": ["name"], "properties": {"name": {"type": "string"}, "id": {"type": "string"}}}},
+    "officialText": {
+      "type": "object", "required": ["text", "lang", "machine_translated", "sources"], "additionalProperties": false,
+      "properties": {
+        "text": {"type": "string", "description": "English text (a translation unless lang is en)"},
+        "original": {"type": ["string", "null"], "description": "The official text in its original language"},
+        "lang": {"type": "string", "description": "ISO 639-1 code of the official text"},
+        "machine_translated": {"type": "boolean"},
+        "translated_by": {"enum": ["argos", "assistant", null], "description": "argos = Argos Translate offline model; assistant = translated by the AI assistant that built the dataset"},
+        "sources": {"$ref": "common.schema.json#/$defs/sources"}
+      }
+    },
     "soilUnit": {
       "type": "object",
       "required": ["plain"],

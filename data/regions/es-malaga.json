@@ -1,0 +1,187 @@
+{
+ "id": "es-malaga",
+ "name": {
+  "local": "Málaga"
+ },
+ "country": "ES",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-ES-A1481",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the date of the national recognition (Spanish or regional order) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1986-06-13"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-ES-A1481 — Málaga",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7135"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "boundary",
+   "hierarchy",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Dry white wine\n\nA brief textual description of a yellow to amber color with an old age, with a powerful, round and dry smell at mouth with an alcoholic degree obtained exclusively by natural fermentation and with no artificial increase in its degree\n\nGeneral analytical characteristics Maximum total alcoholic strength (as% vol): Minimum actual alcoholic strength (as% vol): Minimum total acidity: Maximum volatile diversity (as% vol)\n\nTECHNICAL FUNCH\n\nmilliequivalents per liter): Maximum total sulfurous anhydride content (milligrams per liter): Liquor wine\n\nBrief textual description Dry: light, bright, with the characteristic color of its traditional reference or term, with an intense and characteristic nose with a clear but integrated and fine alcohol and with a light and dry mouth with fair acidity and with a powerful, warm and persistent acidity. Sweet: light, bright, with the characteristic color of its traditional name or term and with an intense nose, with clear but integrated but melous and complex alcohol and with an entrance into a sweet or very sweet mouth, just, powerful, unctuous and very persistent acidity....",
+   "original": "Vino blanco seco\n\nBreve descripción textual De color amarillo a ámbar según vejez, de aroma penetrante, potente, redondo y seco en boca, con un grado alcohólico que se obtiene exclusivamente por fermentación natural, sin ningún aumento artificial de su graduación\n\nCaracterísticas analíticas generales Grado alcohólico volumétrico total máximo (en % vol): Grado alcohólico volumétrico adquirido mínimo (en % vol): Acidez total mínima: Acidez volátil máxima (en\n\nFICHA TÉCNICA\n\nmiliequivalentes por litro): Contenido máximo total de anhídrido sulfuroso (en miligramos por litro): Vino de licor\n\nBreve descripción textual Seco: límpido, brillante, con el color característico de su mención o término tradicional; en nariz intenso y característico, con el alcohol patente pero integrado, fino; en boca puede resultar seco o levemente dulce, con acidez justa, resultando potente, cálido y persistente. Dulce: límpido, brillante, con el color característico de su mención o término tradicional; en nariz intenso, alcohol patente pero integrado, meloso, complejo; entrada en boca dulce o muy dulce, acidez justa, potente, untuoso, muy persistente. …",
+   "lang": "es",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-ES-A1481",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-ES-A1481_sd0.txt. Machine translation (Argos Translate, offline) of the official Spanish text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "The knowledge about how to make Málaga's wine growers (from the Phoenics, wine has been a strategic product in the area), with its export tradition, its traditional practices as the art of assembly and ageing, are determinant in the peculiarity of its wines. The Mediterranean climate with high insolation, with its mountainous topography, its proximity to the Sea and its transition to the Atlantic, allows us to get high-grader wine by natural fermentation and to achieve different options of overmaturation, such as the asoleum of the grapes, and with its characteristic characteristics of its sweet and overmattered and passified grapes and its liqueur wines (dry and sweet).",
+   "original": "El saber hacer de los vitivinicultores de la DOP Málaga (desde los fenicios, el vino ha sido producto estratégico en la zona), con su tradición exportadora, sus prácticas tradicionales como el arte del ensamblaje y del envejecimiento, son determinantes en la tipicidad de sus vinos. El clima Mediterráneo, con elevada insolación, matizado por la topografía montañosa, proximidad al Mar y transición atlántica, permite obtener vino de alta graduación por fermentación natural, y realizar distintas opciones de sobremaduración, como el asoleo de la uva, originando las características propias de sus vinos dulces de uvas sobremaduradas y de uvas pasificadas, y de sus vinos de licor (secos y dulces).",
+   "lang": "es",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-ES-A1481",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-ES-A1481_sd0.txt. Machine translation (Argos Translate, offline) of the official Spanish text; the original is shown alongside."
+    }
+   ]
+  }
+ },
+ "grapes": {
+  "permitted": [
+   "airen",
+   "doradilla",
+   "muscat-of-alexandria",
+   "pedro-ximenez",
+   "rome-16035"
+  ],
+  "unresolved": [
+   {
+    "name": "Lairén B",
+    "why": "ambiguous: [157, 10690, 22710]"
+   },
+   {
+    "name": "Moscatel De Grano Menudo B",
+    "why": "not found in VIVC"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-ES-A1481",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Downloaded from https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/27145; text saved as pipeline/raw/specs/PDO-ES-A1481_sd0.txt."
+   }
+  ],
+  "spec_names": {
+   "airen": "Airén",
+   "doradilla": "Doradilla",
+   "muscat-of-alexandria": "Moscatel De Alejandria",
+   "pedro-ximenez": "Pedro Ximénez",
+   "rome-16035": "Rome"
+  },
+  "principal": [
+   "rome-16035",
+   "pedro-ximenez",
+   "muscat-of-alexandria",
+   "doradilla"
+  ],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits."
+ },
+ "styles": {
+  "eu_categories": [
+   "Liqueur Wine",
+   "Wine",
+   "Wine From Raisined Grapes",
+   "Wine Of Overripe Grapes"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 12000.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -4.29891,
+   36.90377
+  ],
+  "bbox": [
+   -5.37243,
+   36.3477,
+   -3.84902,
+   37.29716
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://query.wikidata.org/",
+    "title": "Wikidata: coordinates of Spanish municipalities",
+    "publisher": "Wikidata (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "secondary",
+    "note": "Saved as pipeline/raw/es_wikidata/es_muni.json, es_muni_regional.json and es_ine.json"
+   }
+  ],
+  "boundary_note": "Centre of the main cluster of the 67 municipalities placed from the product specification's list. This is a marker, not the boundary."
+ }
+}

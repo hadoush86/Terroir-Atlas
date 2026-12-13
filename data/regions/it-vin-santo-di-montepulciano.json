@@ -14,10 +14,20 @@
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
   },
   "governing_body": null,
-  "eu_protection_date": "2004-04-14"
+  "eu_protection_date": "2004-04-14",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
  },
  "identity_sources": [
   {
@@ -169,7 +179,7 @@
     "why": "ambiguous: [12953, 12963, 22304, 22710, 25001]"
    }
   ],
-  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -178,8 +188,117 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A1515",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1515_sd0.txt."
    }
-  ]
+  ],
+  "spec_names": {
+   "albana-bianca": "Albana",
+   "albarola": "Albarola",
+   "alicante-henri-bouschet": "Alicante Bouschet",
+   "alicante-42205": "Alicante",
+   "ancellotta": "Ancellotta",
+   "ansonica": "Ansonica",
+   "barbera-nera": "Barbera",
+   "barsaglina": "Barsaglina",
+   "biancone": "Biancone",
+   "bonamico": "Bonamico",
+   "bracciola-nera": "Bracciola Nera",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "calabrese": "Calabrese",
+   "caloria": "Caloria",
+   "canaiolo-nero": "Canaiolo Nero",
+   "canina-nera": "Canina Nera",
+   "carignan-noir": "Carignano",
+   "ciliegiolo": "Ciliegiolo",
+   "clairette-blanche": "Clairette",
+   "colombana-nera": "Colombana Nera",
+   "abrusco": "Colorino",
+   "durella": "Durella",
+   "fiano": "Fiano",
+   "foglia-tonda": "Foglia Tonda",
+   "gamay-noir": "Gamay",
+   "terzi-1": "Gratena",
+   "grechetto-bianco": "Grechetto",
+   "greco": "Greco",
+   "groppello-di-mocasina": "Groppello Di S. Stefano",
+   "groppello-gentile": "Groppello Gentile",
+   "bruni-54": "Incrocio Bruni 54",
+   "lambrusco-maestri": "Lambrusco Maestri",
+   "rollo": "Livornese Bianca",
+   "cot": "Malbech",
+   "malvasia-bianca-di-candia": "Malvasia Bianca Di Candia",
+   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
+   "malvasia-istriana": "Malvasia Istriana",
+   "malvasia-nera-di-brindisi": "Malvasia Nera Di Brindisi",
+   "sciaccarello": "Mammolo",
+   "manzoni-bianco": "Manzoni Bianco",
+   "marsanne": "Marsanne",
+   "mazzese": "Mazzese",
+   "merlese": "Merlese",
+   "merlot-noir": "Merlot",
+   "mondeuse-noire": "Mondeuse",
+   "montepulciano": "Montepulciano",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "orpicchio": "Orpicchio",
+   "manseng-petit-blanc": "Petit Manseng",
+   "pinot-blanc": "Pinot Bianco",
+   "pinot-noir": "Pinot Nero",
+   "pollera-nera": "Pollera Nera",
+   "sangiovese": "Prugnolo Gentile",
+   "rebo": "Rebo",
+   "refosco-dal-peduncolo-rosso": "Refosco Dal Peduncolo Rosso",
+   "welschriesling": "Riesling Italico",
+   "riesling-weiss": "Riesling Renano",
+   "roussanne": "Roussanne",
+   "roussin": "Roussin",
+   "sagrantino": "Sagrantino",
+   "maiolica": "Sanforte",
+   "sauvignon-blanc": "Sauvignon",
+   "schiava-gentile": "Schiava Gentile",
+   "semillon": "Semillon",
+   "syrah": "Syrah",
+   "tempranillo-tinto": "Tempranillo",
+   "teroldego": "Teroldego",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "verdea": "Verdea",
+   "verdicchio-bianco": "Verdicchio Bianco",
+   "vermentino": "Vermentino",
+   "vermentino-nero": "Vermentino Nero",
+   "vernaccia-di-san-gimignano": "Vernaccia Di S. Giminiano",
+   "viognier": "Viognier",
+   "carmenere": "Carmenere",
+   "cesanese-d-affile": "Cesanese D Affile",
+   "gralima": "Gralima",
+   "grand-noir": "Grand Noir",
+   "muscat-hamburg": "Moscato D Amburgo",
+   "monastrell": "Mourvedre",
+   "mueller-thurgau-weiss": "Mueller Thurgau",
+   "nocchianello-peloso-a-spiga-di-granturco": "Nocchianello Bianco",
+   "nocchianello-nero": "Nocchianello Nero"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "grechetto-bianco",
+   "malvasia-bianca-lunga",
+   "sangiovese",
+   "trebbiano-toscano"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A1515",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1515_sd0.txt."
+  }
  },
  "styles": {
   "eu_categories": [
@@ -200,5 +319,41 @@
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
    }
   ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Vin Santo di Montepulciano Short description of the textual color: from golden yellow to intense amber; smell: intense ethereal scent characteristic of ripe fruit; taste: wide and velvety, with intense roundness. minimum total volume alcoholic strength: 17.00% vol of which at least 2,00% vol to be carried out; extract not reduced minimum: 20.0 g/l; minimum total acidity: 4.5 g/l; volatile acidity: maximum 40 ml per litre; The Vin Santo di Montepulciano DOC, in all types, must have a minimum alcoholic strength 12,00% vol. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4,50 in grams per liter expressed in tartaric acid Maximum volatile acidity 40 (in mln equivalent per liter): Maximum sulphur dioxide (in milligrams per liter): Vin Santo di Montepulciano Riserva Short description of the textual color: from golden yellow to amber more or less intense in relation to its sugar concentration; odor: intense ethereal aroma characteristic of ripe fruit; taste: wide and velvety, with intense roundness; alcoholic strength total minimum: 20,00% vol of which minimum 3,50 % vol to be carried out; extract not reduced minimum: 22.0 g/l; minimum total acidity: 4.5 g/l; volatile acidity: maximum 40 ml per litre; ...",
+   "original": "Vin Santo di Montepulciano Breve descrizione testuale colore: dal giallo dorato all'ambrato intenso; odore: profumo intenso etereo caratteristico di frutta matura; sapore: ampio e vellutato, con intensa rotondità. titolo alcolometrico volumico totale minimo: 17,00% vol di cui almeno 2,00% vol da svolgere; estratto non riduttore minimo: 20,0 g/l; acidità totale minima: 4,5 g/l; acidità volatile: massimo 40 milliequivalenti per litro; Il Vin Santo di Montepulciano DOC, in tutte le tipologie, dovrà avere un titolo di alcol svolto minimo 12,00% vol. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,50 in grammi per litro espresso in acido tartarico Acidità volatile massima 40 (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Vin Santo di Montepulciano Riserva Breve descrizione testuale colore: dal giallo dorato all'ambrato più o meno intenso in relazione alla sua concentrazione zuccherina; odore: profumo intenso etereo caratteristico di frutta matura; sapore: ampio e vellutato, con intensa rotondità; titolo alcolometrico volumico totale minimo: 20,00% vol di cui minimo 3,50 % vol da svolgere; estratto non riduttore minimo: 22,0 g/l; acidità totale minima: 4,5 g/l; acidità volatile: massimo 40 milliequivalenti per litro;  …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1515",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1515_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "DOC \"Vin Santo di montepulciano\" The roots of viticulture and enology are an integral part of the territory, culture, history, economy and local traditions of Montepulciano. The production of grapes from Vin Santo has always reserved the vineyards with the best exhibitions in order to allow an optimal maturation, to which will be followed a collection in selection and a prolonged drying of the grapes. Vin Santo, while representing a wine of niche and commercially not relevant for the quantities produced and the costs of high production, is still a product that allows to combine tradition, culture, wine prestige and image of the territory of Montepulciano.",
+   "original": "DOC \"Vin Santo di montepulciano\" Le radici della viticoltura e dell’enologia sono parte integrante del territorio, della cultura, della storia, dell’economia e delle tradizioni locali di Montepulciano. Alla produzione di uve da Vin Santo sono da sempre riservati i vigneti con le migliori esposizioni in modo da permettere una maturazione ottimale, alla quale farà seguito una raccolta in selezione ed un appassimento prolungato delle uve. Il Vin Santo, pur rappresentando un vino di nicchia e commercialmente poco rilevante per le quantità prodotte ed i costi di produzione elevati, è tuttora un prodotto che consente di coniugare tradizione, cultura, prestigio enologico ed immagine del territorio di Montepulciano.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1515",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1515_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
  }
 }

@@ -1,0 +1,136 @@
+{
+ "id": "us-west-elks",
+ "name": {
+  "local": "West Elks",
+  "en": "West Elks"
+ },
+ "country": "US",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "United States: American Viticultural Areas (27 CFR part 9)",
+  "level": "AVA",
+  "eu_type": null,
+  "register_id": "27 CFR § 9.172",
+  "status": "registered",
+  "year_created": {
+   "value": 2001,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    },
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.172",
+     "title": "27 CFR § 9.172 West Elks",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    }
+   ],
+   "note": "The AVA took effect on 2001-05-07."
+  },
+  "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+  "us_states": [
+   "CO"
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+   "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+   "accessed": "2026-12-13",
+   "tier": "scholarly",
+   "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+  },
+  {
+   "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.172",
+   "title": "27 CFR § 9.172 West Elks",
+   "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/us/us-west-elks.geojson",
+  "boundary_source_tier": "scholarly",
+  "approx": false,
+  "resolution": "register_polygon",
+  "centroid": [
+   -107.69717,
+   38.83153
+  ],
+  "bbox": [
+   -107.82213,
+   38.76796,
+   -107.52498,
+   38.92518
+  ],
+  "sources": [
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly",
+    "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+   }
+  ],
+  "boundary_note": "Digitised by UC Davis from the boundary description in 27 CFR part 9. TTB's description and the USGS maps it names are the legal boundary."
+ },
+ "grapes": {
+  "permitted": [],
+  "unresolved": [],
+  "note": "An AVA sets no list of grape varieties. A wine labelled with the AVA's name must have at least 85% of its grapes grown inside the AVA, and must be fully finished in the State, or one of the States, where the AVA lies (27 CFR 4.25(e)(3)).",
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Electronic Code of Federal Regulations",
+    "accessed": "2026-12-13",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "boundary": {
+   "text": "The West Elks viticultural area is located in eastern Delta County, Colorado. The beginning point is found\nin the ‘‘Bowie Quadrangle’’ U.S.G.S. map at the 1⁄4 corner common to Sections 19 and 20, Township 13 South, Range 91 West (T.13 S., R. 91 W.);(1) The boundary proceeds east following the center subdivision lines of Sections 20 and 21 to its intersection with Colorado Highway 133;\n(2) Then northeasterly following Colorado Highway 133 to its intersection with the N-S center subdivision line of Section 14, T. 13 S., R. 91 W., near Juanita Junction;\n(3) Then south following the center subdivision line to its intersection with the North Fork of the Gunnison River;\n(4) Then southwesterly following the North Fork of the Gunnison River to its intersection with the Stewart Ditch in the extreme southern part of Section 15, T. 13 S., R. 91 W.;\n(5) Then southwesterly following the Stewart Ditch to its intersection with the section line common to Sections 21 and 28, T. 13 S., R. 91 W.;\n(6) Then east following the section line common to Sections 21 and 28 to its intersection with the 6000 foot contour;\n(7) Then southerly following the 6000 foot contour to its second intersection with the section line common to Sections 3 and 4, T. 14 S., R. 91 W., located on the Paonia, Colo. U.S.G.S. map;\n(8) Then south following the section line common to Sections 3 and 4 to its intersection with the 6200 foot contour;\n(9) Then southerly following the 6200 foot contour to its intersection with the section line common to Sections 16 and 17, T. 14 S., R. 91 W.;\n(10) Then south following the section line common to Sections 16 and 17 to the point of intersection of Sections 16, 17, 20 and 21;\n(11) Then west following the section line common to Sections 17 and 20 to the point of intersection of Sections 17, 18, 19 and 20;\n(12) Then south following the section line common to Sections 19 and 20 to the N1/16 corner common to Sections 19 and 20;\n(13) Then west following the subdivision line across Section 19 to the N1/16 corner common to Section 19, T. 14 S., R. 91 W. and Section 24, T, 14 S., R. 92 W.;\n(14) Then south following the range line between R. 91 W. and R. 92 W. to the point of intersection between Sections 19 and 30, T. 14 S., R. 91 W. and Sections 24 and 25, T. 14 S., R. 92 W.;\n(15) Then west following the section line common to Sections 24 and 25 to the point of intersection between Sections 23, 24, 25 and 26, located on the Hotchkiss, Colo. U.S.G.S. map;\n(16) Then south following the section line common to Sections 25 and 26 to the point of intersection between Sections 25, 26, 35 and 36;\n(17) Then west following the section lines common to Sections 26 and 35 and Sections 27 and 34 to the point of intersection between Sections 27, 28, 33 and 34;\n(18) Then south following the section line common to Sections 33 and 34 to the point of intersection between Sections 33 and 34, T. 14 S., R. 92 W. and Sections 3 and 4, T. 15 S., R. 92 W.;\n(19) Then west following the township line between T. 14 S. and T. 15 S. approximately three miles to the point of intersection between Section 31, T. 14 S., R. 92 W., Section 6, T. 15 S., R. 92 W., Section 1, T. 15 S., R. 93 W., and Section 36, T. 14 S., R. 93 W.;\n(20) Then south following the range line between R. 92 W. and R. 93 W. to the point of intersection between Sections 6 and 7, T. 15 S., R. 92 W. and Sections 1 and 12, T. 15 S., R. 93 W.;\n(21) Then west following the section lines common to Sections 1 and 12 and Sections 2 and 11 to its intersection with the North Fork of the Gunnison River, located on the Lazear, Colo. U.S.G.S. map;\n(22) Then westerly following the North Fork of the Gunnison River to its intersection with Big Gulch in the extreme northeastern corner of Section 6, T. 15 S., R. 93 W.;\n(23) Then northerly following Big Gulch to its intersection with the section line common to Sections 17 and 18, T. 14 S., R. 93 W.;\n(24) Then north following the section lines common to Sections 17 and 18, Sections 7 and 8, and Sections 5 and 6 to the point of intersection between Sections 5 and 6, T. 14 S., R. 93 W. and Sections 31 and 32, T. 13 S., R. 93 W.;\n(25) Then east following the township line between T. 13 S. and T. 14 S. approximately two miles to the point of intersection between Sections 3 and 4, T. 14 S., R. 93 W. and Sections 33 and 34, T. 13 S., R. 93 W.;\n(26) Then south following the section line common to Sections 3 and 4 to the point of intersection between Sections 3, 4, 9 and 10;\n(27) Then east following the section lines for approximately 6 miles to the point of intersection between Sections 3, 4, 9 and 10, T. 14 S., R. 92 W., located on the Hotchkiss, Colo. U.S.G.S. map;\n(28) Then north following the section line common to Sections 3 and 4 to the point of intersection between Sections 3 and 4, T. 14 S., R. 92 W. and Sections 33 and 34, T. 13 S., R. 92 W.;\n(29) Then east following the township line between T. 13 S. and T. 14 S. to its intersection with the Fire Mountain Canal in the southwestern corner of Section 35, T. 13 S., R. 92 W.;\n(30) Then northeasterly following the Fire Mountain Canal through the extreme northwest corner of the Paonia, Colo. U.S.G.S. map to its intersection with the section line common to Sections 29 and 30, T. 13 S., R. 91 W., located on the Bowie, Colo. U.S.G.S. map;\n(31) Then north following the section lines common to Sections 29 and 30 and Sections 19 and 20 to the corner common to Sections 19 and 20, the point of beginning.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.172",
+     "title": "27 CFR § 9.172 West Elks",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    },
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    }
+   ]
+  }
+ }
+}

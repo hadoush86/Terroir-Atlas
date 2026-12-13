@@ -1,0 +1,145 @@
+{
+ "id": "us-northern-sonoma",
+ "name": {
+  "local": "Northern Sonoma",
+  "en": "Northern Sonoma"
+ },
+ "country": "US",
+ "parent": "us-north-coast",
+ "children": [
+  "us-alexander-valley",
+  "us-chalk-hill",
+  "us-green-valley-of-russian-river-valley",
+  "us-knights-valley",
+  "us-pine-mountain-cloverdale-peak",
+  "us-rockpile",
+  "us-russian-river-valley",
+  "us-sonoma-coast"
+ ],
+ "classification": {
+  "scheme": "United States: American Viticultural Areas (27 CFR part 9)",
+  "level": "AVA",
+  "eu_type": null,
+  "register_id": "27 CFR § 9.70",
+  "status": "registered",
+  "year_created": {
+   "value": 1985,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    },
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.70",
+     "title": "27 CFR § 9.70 Northern Sonoma",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    }
+   ],
+   "note": "The AVA took effect on 1985-06-17."
+  },
+  "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+  "us_states": [
+   "CA"
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+   "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+   "accessed": "2026-12-13",
+   "tier": "scholarly",
+   "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+  },
+  {
+   "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.70",
+   "title": "27 CFR § 9.70 Northern Sonoma",
+   "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/us/us-northern-sonoma.geojson",
+  "boundary_source_tier": "scholarly",
+  "approx": false,
+  "resolution": "register_polygon",
+  "centroid": [
+   -122.88452,
+   38.58353
+  ],
+  "bbox": [
+   -123.13257,
+   38.30056,
+   -122.62326,
+   38.85277
+  ],
+  "sources": [
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly",
+    "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+   }
+  ],
+  "boundary_note": "Digitised by UC Davis from the boundary description in 27 CFR part 9. TTB's description and the USGS maps it names are the legal boundary."
+ },
+ "grapes": {
+  "permitted": [],
+  "unresolved": [],
+  "note": "An AVA sets no list of grape varieties. A wine labelled with the AVA's name must have at least 85% of its grapes grown inside the AVA, and must be fully finished in the State, or one of the States, where the AVA lies (27 CFR 4.25(e)(3)).",
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Electronic Code of Federal Regulations",
+    "accessed": "2026-12-13",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "boundary": {
+   "text": "The Northern Sonoma viticultural area is located in Sonoma County, California. The boundary description includes (in parentheses) the local names of roads that are not identified by name on the map.\n\n(1) The beginning point is on the Sonoma County, map in the town of Monte Rio at the intersection of the Russian River and a secondary highway (Bohemian Highway);\n\n(2) The boundary follows this secondary highway (Bohemian Highway), southeasterly parallel to Dutch Bill Creek, through the towns of Camp Meeker, Occidental, and Freestone, and then northeasterly to its intersection with an unnamed secondary highway designated as State Highway 12 (Bodega Road) at BM 214, as shown on the Valley Ford map.\n\n(3) The boundary follows Bodega Road northeasterly 0.9 miles on the Valley Ford map; then onto the Camp Meeker map to its intersection, at BM 486, with Jonive Road to the north and an unnamed light duty road to the south (Barnett Valley Road), Township 6 North, Range 9 West, on the Camp Meeker map.\n\n(4) The boundary follows Barnett Valley Road south 2.2 miles, then east crossing over the Valley Ford map and onto the Two Rock map, to Barnett Valley Road's intersection with Burnside Road, section 17, Township 6 North, Range 9 West.\n\n(5) The boundary follows Burnside Road southeast 3.3 miles to Burnside Road's intersection with an unnamed medium duty road at BM 375, Township 6 North, Range 9 West.\n\n(6) The boundary follows a straight line southeast 0.6 mile to an unnamed 610-foot elevation peak, 1.5 miles southwest of Canfield School, Township 6 North, Range 9 West.\n\n(7) The boundary follows a straight line east-southeast 0.75 mile to an unnamed 641-foot elevation peak 1.4 miles south-southwest of Canfield School, Township 6 North, Range 9 West.\n\n(8) The boundary follows a straight line northeast 0.85 mile to its intersection with an unnamed intermittent stream and Canfield Road; then continues on the straight line northeast 0.3 mile to the line's intersection with the common Ranges 8 and 9 line, just west of an unnamed unimproved dirt road, Township 6 North.\n\n(9) The boundary follows a straight line southeast 0.5 mile, crossing over the end of an unnamed, unimproved dirt road to an unnamed 524-foot elevation peak, Township 6 North, Range 8 West.\n\n(10) The boundary follows a straight line southeast 0.75 mile to the intersection of an unnamed unimproved dirt road (leading to four barn-like structures) and an unnamed medium-duty road (Roblar Road), Township 6 North, Range 8 West.\n\n(11) The boundary follows a straight line south 0.5 mile to an unnamed 678-foot elevation peak, Township 6 North, Range 8 West.\n\n(12) The boundary follows a straight line east-southeast 0.8 mile to an unnamed peak with a 599-foot elevation, Township 5 North, Range 8 West.\n\n(13) The boundary follows a straight line east-southeast 0.7 mile to an unnamed peak with a 604-foot elevation, Township 5 North, Range 8 West.\n\n(14) The boundary follows a straight line east-southeast 0.9 mile, onto the Cotati map, to the intersection of a short, unnamed light-duty road leading past a group of barn-like structures and Meacham Road, Township 5 North, Range 8 West.\n\n(15) The boundary follows Meacham Road north-northeast 0.75 mile to Meacham Road's intersection with Stony Point Road, Township 5 North, Range 8 West.\n\n(16) The boundary follows Stony Point Road southeast 1.1 miles to the point where the 200-foot elevation contour line intersects Stony Point Road, Township 5 North, Range 8 West.\n\n(17) The boundary follows a straight line north-northeast 0.5 mile to the point where an unnamed intermittent stream intersects U.S. 101, Township 5 North, Range 8 West.\n\n(18) The boundary follows U.S. Route 101 north 4.25 miles to the point where Santa Rosa Avenue exits U.S. Route 101 to the east (approximately 0.5 mile north of the Wilfred Avenue overpass) Township 6 North, Range 8 West.\n\n(19) The boundary follows Santa Rosa Avenue north 1.1 miles to its intersection with Todd Road, crossing on to the Santa Rosa map, Township 6 North, Range 8 West.\n\n(20) The boundary follows Santa Rosa Avenue generally north 5.8 miles, eventually becoming Mendocino Avenue, to Santa Rosa Avenue's intersection with an unnamed secondary road (Bicentennial Way), 0.3 mile north-northwest of BM 161 on Mendocino Avenue, section 11, Township 7 North, Range 8 West.\n\n(21) The boundary follows a straight line north 2.5 miles crossing over the 906-foot elevation peak in section 35, T8N, R8W, crossing onto the Mark West Springs map, to the line's intersection with Mark West Springs Road and the meandering 280-foot elevation line in section 26, Township 6 North, Range 8 West.\n\n(22) The boundary follows the unnamed secondary highway, Mark West Springs Road, on the Sonoma County map, generally north and east, eventually turning into Porter Road and then to Petrified Forest Road, passing BM 545, the town of Mark West Springs, BM 495, and the Petrified Forest area, to Petrified Forest Road's intersection with the Sonoma County-Napa County line.\n\n(23) The boundary follows the Sonoma County-Napa County line northerly to the Sonoma County-Lake County line.\n\n(24) The boundary follows the Sonoma County-Lake County line northwesterly to the section line on the north side of Section 11, Township 10 North, Range 8 West.\n\n(25) The boundary follows this section line west to the northwest corner of Section 9, Township 10 North, Range 8, West.\n\n(26) The boundary follows the section line south to the southwest corner of Section 4, Township 9 North, Range 8, West.\n\n(27) The boundary proceeds northerly along the western lines of section 4, of Township 9 North, Range 8 West, and sections 33, 28, 21, 16, and 9 of Township 10 North, Range 8 West of the Jimtown Quadrangle map.\n\n(28) The boundary proceeds westerly along the northern lines of sections 8 and 7, Township 10 North, Range 8 West and section 12, Township 10 North, Range 9 West to the southeastern corner of section 2, Township 10 North, Range 9 West.\n\n(29) The boundary proceeds northwesterly in a straight line to the eastern line of section 3 at 38 degrees 45 minutes latitude, Township 10 North, Range 9 West.\n\n(30) The boundary proceeds westerly along latitude line 38 degrees 45 minutes to the point lying at 122 degrees 52 minutes 30 seconds longitude.\n\n(31) The boundary proceeds northwesterly in a straight line to the southeast corner of section 4, Township 11 North, Range 10 West, on the Asti, Quadrangle map.\n\n(32) The boundary proceeds northeasterly in a straight line to the southeast corner of section 34, Township 12 North, Range 10 West.\n\n(33) The boundary proceeds north along the east boundary of section 34, Township 12 North, Range 10 West on the U.S.G.S. Topographical Map of Sonoma County, California, to the Sonoma County-Mendocino County line.\n\n(34) The boundary proceeds along the Sonoma County-Mendocino County line west then south to the southwest corner of section 34, Township 12 North, Range 11 West.\n\n(35) The boundary proceeds in a straight line east southeasterly to the southeast corner of section 2, Township 11 North, Range 11 West.\n\n(36) The boundary proceeds in a straight line south southeasterly to the southeast corner of section 24, Township 11 North, Range 11 West.\n\n(37) The boundary proceeds in a straight line southeasterly across sections 30, 31, and 32 in Township 11 North, Range 10 West, to the point at 38 degrees 45 minutes North latitude parallel and 123 degrees 00 minutes East longitude in section 5, Township 10 North, Range 10 West.\n\n(38) The boundary proceeds along this latitude parallel west to the west line of section 5, Township 10 North, Range 11 West.\n\n(39) The boundary proceeds along the section line south to the southeast corner of section 18, Township 9 North, Range 11 West.\n\n(40) The boundary proceeds in a straight line southwesterly approximately 5 miles to the peak of Big Oat Mountain, elevation 1,404 feet.\n\n(41) The boundary proceeds in a straight line southerly approximately 23⁄4 miles to the peak of Pole Mountain, elevation 2,204 feet.\n\n(42) The boundary proceeds in a straight line southeasterly approximately 43⁄4 miles to the confluence of Austin Creek and the Russian River.\n\n(43) The boundary proceeds along the Russian River northeasterly, then southeasterly to the beginning point.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.70",
+     "title": "27 CFR § 9.70 Northern Sonoma",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    },
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    }
+   ]
+  }
+ }
+}

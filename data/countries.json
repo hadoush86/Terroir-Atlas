@@ -1,59 +1,5 @@
 [
  {
-  "id": "ae",
-  "iso2": "AE",
-  "name": {
-   "local": "الإمارات العربية المتحدة",
-   "en": "United Arab Emirates"
-  },
-  "status": "viticulture_only",
-  "world": "new",
-  "oiv": {
-   "listed": true,
-   "oiv_name": "United Arab Emirates",
-   "wine_production_khl": {
-    "value": null,
-    "note": "No positive value in the OIV database 1995-2025"
-   },
-   "vineyard_area_ha": {
-    "value": 15.0,
-    "unit": "ha",
-    "year": 2025,
-    "sources": [
-     {
-      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-      "title": "OIV Statistical Database (wine production, vineyard surface area)",
-      "publisher": "International Organisation of Vine and Wine (OIV)",
-      "accessed": "2026-12-10",
-      "tier": "official"
-     }
-    ]
-   }
-  },
-  "region_register": {
-   "status": "none_exists",
-   "note": "No wine appellation system: OIV records no wine production."
-  },
-  "sources": [
-   {
-    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-    "title": "OIV Statistical Database (wine production, vineyard surface area)",
-    "publisher": "International Organisation of Vine and Wine (OIV)",
-    "accessed": "2026-12-10",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.wikidata.org/wiki/Property:P1705",
-    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
-    "publisher": "Wikidata",
-    "accessed": "2026-12-10",
-    "tier": "secondary",
-    "note": "Used only for the endonym display name"
-   }
-  ],
-  "status_note": "OIV records vineyard surface area but no wine production (vineyards are mainly table/dried grapes)."
- },
- {
   "id": "af",
   "iso2": "AF",
   "name": {
@@ -174,19 +120,19 @@
   ]
  },
  {
-  "id": "am",
-  "iso2": "AM",
+  "id": "dz",
+  "iso2": "DZ",
   "name": {
-   "local": "Հայաստան",
-   "en": "Armenia"
+   "local": "الجزائر",
+   "en": "Algeria"
   },
   "status": "wine",
   "world": "old",
   "oiv": {
    "listed": true,
-   "oiv_name": "Armenia",
+   "oiv_name": "Algeria",
    "wine_production_khl": {
-    "value": 127.0,
+    "value": 180.0,
     "unit": "1000 hl",
     "year": 2024,
     "sources": [
@@ -200,7 +146,7 @@
     ]
    },
    "vineyard_area_ha": {
-    "value": 15463.0,
+    "value": 67541.0,
     "unit": "ha",
     "year": 2025,
     "sources": [
@@ -299,6 +245,114 @@
     "accessed": "2026-12-10",
     "tier": "secondary",
     "note": "Used only for the endonym display name"
+   }
+  ]
+ },
+ {
+  "id": "am",
+  "iso2": "AM",
+  "name": {
+   "local": "Հայաստան",
+   "en": "Armenia"
+  },
+  "status": "wine",
+  "world": "old",
+  "oiv": {
+   "listed": true,
+   "oiv_name": "Armenia",
+   "wine_production_khl": {
+    "value": 127.0,
+    "unit": "1000 hl",
+    "year": 2024,
+    "sources": [
+     {
+      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+      "title": "OIV Statistical Database (wine production, vineyard surface area)",
+      "publisher": "International Organisation of Vine and Wine (OIV)",
+      "accessed": "2026-12-10",
+      "tier": "official"
+     }
+    ]
+   },
+   "vineyard_area_ha": {
+    "value": 15463.0,
+    "unit": "ha",
+    "year": 2025,
+    "sources": [
+     {
+      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+      "title": "OIV Statistical Database (wine production, vineyard surface area)",
+      "publisher": "International Organisation of Vine and Wine (OIV)",
+      "accessed": "2026-12-10",
+      "tier": "official"
+     }
+    ]
+   }
+  },
+  "region_register": {
+   "status": "pending",
+   "note": "National register or regulator; Wikipedia/Wikidata only as flagged secondary source when no official register exists"
+  },
+  "sources": [
+   {
+    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+    "title": "OIV Statistical Database (wine production, vineyard surface area)",
+    "publisher": "International Organisation of Vine and Wine (OIV)",
+    "accessed": "2026-12-10",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Property:P1705",
+    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
+    "publisher": "Wikidata",
+    "accessed": "2026-12-10",
+    "tier": "secondary",
+    "note": "Used only for the endonym display name"
+   }
+  ]
+ },
+ {
+  "id": "au",
+  "iso2": "AU",
+  "name": {
+   "local": "Australia",
+   "en": "Australia"
+  },
+  "status": "wine",
+  "world": "new",
+  "oiv": {
+   "listed": true,
+   "oiv_name": "Australia",
+   "wine_production_khl": {
+    "value": null,
+    "note": "No positive value in the OIV database"
+   },
+   "vineyard_area_ha": {
+    "value": null,
+    "note": "No positive value in the OIV database"
+   }
+  },
+  "region_register": {
+   "status": "official_loaded",
+   "registers": [
+    "Wine Australia Register of Protected GIs and Other Terms - https://wineaustralia.com/labelling/register-of-protected-gis-and-other-terms/geographical-indications"
+   ],
+   "note": "All registered GIs: states, zones, regions and sub-regions. Tasmania is a State GI with no regions of its own."
+  },
+  "sources": [
+   {
+    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+    "title": "OIV Statistical Database (wine production, vineyard surface area)",
+    "publisher": "International Organisation of Vine and Wine (OIV)",
+    "accessed": "2026-12-10",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "title": "Natural Earth 1:10m Admin 0 countries",
+    "publisher": "Natural Earth (public domain)",
+    "accessed": "2026-12-13",
+    "tier": "reference"
    }
   ]
  },
@@ -438,19 +492,73 @@
   ]
  },
  {
-  "id": "ba",
-  "iso2": "BA",
+  "id": "bh",
+  "iso2": "BH",
   "name": {
-   "local": "Босна и Херцеговина / Bosna i Hercegovina",
-   "en": "Bosnia and Herzegovina"
+   "local": "البحرين",
+   "en": "Bahrain"
+  },
+  "status": "viticulture_only",
+  "world": "new",
+  "oiv": {
+   "listed": true,
+   "oiv_name": "Bahrain",
+   "wine_production_khl": {
+    "value": null,
+    "note": "No positive value in the OIV database 1995-2025"
+   },
+   "vineyard_area_ha": {
+    "value": 54.0,
+    "unit": "ha",
+    "year": 2025,
+    "sources": [
+     {
+      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+      "title": "OIV Statistical Database (wine production, vineyard surface area)",
+      "publisher": "International Organisation of Vine and Wine (OIV)",
+      "accessed": "2026-12-10",
+      "tier": "official"
+     }
+    ]
+   }
+  },
+  "region_register": {
+   "status": "none_exists",
+   "note": "No wine appellation system: OIV records no wine production."
+  },
+  "sources": [
+   {
+    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+    "title": "OIV Statistical Database (wine production, vineyard surface area)",
+    "publisher": "International Organisation of Vine and Wine (OIV)",
+    "accessed": "2026-12-10",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Property:P1705",
+    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
+    "publisher": "Wikidata",
+    "accessed": "2026-12-10",
+    "tier": "secondary",
+    "note": "Used only for the endonym display name"
+   }
+  ],
+  "status_note": "OIV records vineyard surface area but no wine production (vineyards are mainly table/dried grapes)."
+ },
+ {
+  "id": "by",
+  "iso2": "BY",
+  "name": {
+   "local": "Беларусь",
+   "en": "Belarus"
   },
   "status": "wine",
   "world": "old",
   "oiv": {
    "listed": true,
-   "oiv_name": "Bosnia and Herzegovina",
+   "oiv_name": "Belarus",
    "wine_production_khl": {
-    "value": 67.0,
+    "value": 304.0,
     "unit": "1000 hl",
     "year": 2024,
     "sources": [
@@ -464,7 +572,7 @@
     ]
    },
    "vineyard_area_ha": {
-    "value": 3419.0,
+    "value": 9059.0,
     "unit": "ha",
     "year": 2025,
     "sources": [
@@ -573,132 +681,6 @@
   ]
  },
  {
-  "id": "bg",
-  "iso2": "BG",
-  "name": {
-   "local": "България",
-   "en": "Bulgaria"
-  },
-  "status": "wine",
-  "world": "old",
-  "oiv": {
-   "listed": true,
-   "oiv_name": "Bulgaria",
-   "wine_production_khl": {
-    "value": 639.0,
-    "unit": "1000 hl",
-    "year": 2025,
-    "sources": [
-     {
-      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-      "title": "OIV Statistical Database (wine production, vineyard surface area)",
-      "publisher": "International Organisation of Vine and Wine (OIV)",
-      "accessed": "2026-12-10",
-      "tier": "official"
-     }
-    ]
-   },
-   "vineyard_area_ha": {
-    "value": 57660.0,
-    "unit": "ha",
-    "year": 2025,
-    "sources": [
-     {
-      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-      "title": "OIV Statistical Database (wine production, vineyard surface area)",
-      "publisher": "International Organisation of Vine and Wine (OIV)",
-      "accessed": "2026-12-10",
-      "tier": "official"
-     }
-    ]
-   }
-  },
-  "region_register": {
-   "status": "official_loaded",
-   "registers": [
-    "EU eAmbrosia register of geographical indications (wine) - https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/"
-   ]
-  },
-  "sources": [
-   {
-    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-    "title": "OIV Statistical Database (wine production, vineyard surface area)",
-    "publisher": "International Organisation of Vine and Wine (OIV)",
-    "accessed": "2026-12-10",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.wikidata.org/wiki/Property:P1705",
-    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
-    "publisher": "Wikidata",
-    "accessed": "2026-12-10",
-    "tier": "secondary",
-    "note": "Used only for the endonym display name"
-   },
-   {
-    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-    "title": "eAmbrosia - EU geographical indications register (wine)",
-    "publisher": "European Commission, DG AGRI",
-    "accessed": "2026-12-10",
-    "tier": "official"
-   }
-  ]
- },
- {
-  "id": "bh",
-  "iso2": "BH",
-  "name": {
-   "local": "البحرين",
-   "en": "Bahrain"
-  },
-  "status": "viticulture_only",
-  "world": "new",
-  "oiv": {
-   "listed": true,
-   "oiv_name": "Bahrain",
-   "wine_production_khl": {
-    "value": null,
-    "note": "No positive value in the OIV database 1995-2025"
-   },
-   "vineyard_area_ha": {
-    "value": 54.0,
-    "unit": "ha",
-    "year": 2025,
-    "sources": [
-     {
-      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-      "title": "OIV Statistical Database (wine production, vineyard surface area)",
-      "publisher": "International Organisation of Vine and Wine (OIV)",
-      "accessed": "2026-12-10",
-      "tier": "official"
-     }
-    ]
-   }
-  },
-  "region_register": {
-   "status": "none_exists",
-   "note": "No wine appellation system: OIV records no wine production."
-  },
-  "sources": [
-   {
-    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-    "title": "OIV Statistical Database (wine production, vineyard surface area)",
-    "publisher": "International Organisation of Vine and Wine (OIV)",
-    "accessed": "2026-12-10",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.wikidata.org/wiki/Property:P1705",
-    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
-    "publisher": "Wikidata",
-    "accessed": "2026-12-10",
-    "tier": "secondary",
-    "note": "Used only for the endonym display name"
-   }
-  ],
-  "status_note": "OIV records vineyard surface area but no wine production (vineyards are mainly table/dried grapes)."
- },
- {
   "id": "bo",
   "iso2": "BO",
   "name": {
@@ -726,6 +708,69 @@
    },
    "vineyard_area_ha": {
     "value": 3739.0,
+    "unit": "ha",
+    "year": 2025,
+    "sources": [
+     {
+      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+      "title": "OIV Statistical Database (wine production, vineyard surface area)",
+      "publisher": "International Organisation of Vine and Wine (OIV)",
+      "accessed": "2026-12-10",
+      "tier": "official"
+     }
+    ]
+   }
+  },
+  "region_register": {
+   "status": "pending",
+   "note": "National register or regulator; Wikipedia/Wikidata only as flagged secondary source when no official register exists"
+  },
+  "sources": [
+   {
+    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+    "title": "OIV Statistical Database (wine production, vineyard surface area)",
+    "publisher": "International Organisation of Vine and Wine (OIV)",
+    "accessed": "2026-12-10",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Property:P1705",
+    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
+    "publisher": "Wikidata",
+    "accessed": "2026-12-10",
+    "tier": "secondary",
+    "note": "Used only for the endonym display name"
+   }
+  ]
+ },
+ {
+  "id": "ba",
+  "iso2": "BA",
+  "name": {
+   "local": "Босна и Херцеговина / Bosna i Hercegovina",
+   "en": "Bosnia and Herzegovina"
+  },
+  "status": "wine",
+  "world": "old",
+  "oiv": {
+   "listed": true,
+   "oiv_name": "Bosnia and Herzegovina",
+   "wine_production_khl": {
+    "value": 67.0,
+    "unit": "1000 hl",
+    "year": 2024,
+    "sources": [
+     {
+      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+      "title": "OIV Statistical Database (wine production, vineyard surface area)",
+      "publisher": "International Organisation of Vine and Wine (OIV)",
+      "accessed": "2026-12-10",
+      "tier": "official"
+     }
+    ]
+   },
+   "vineyard_area_ha": {
+    "value": 3419.0,
     "unit": "ha",
     "year": 2025,
     "sources": [
@@ -803,8 +848,80 @@
    }
   },
   "region_register": {
-   "status": "official_partial",
-   "note": "National register or regulator; Wikipedia/Wikidata only as flagged secondary source when no official register exists (eAmbrosia already lists 1 of its wine GIs protected in the EU)",
+   "status": "official_loaded",
+   "registers": [
+    "INPI registered geographical indications (technical sheets) - https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/fichas-tecnicas-de-indicacoes-geograficas"
+   ],
+   "note": "13 wine geographical indications (10 IP, 3 DO), found by reading all 173 INPI technical sheets. Outlines from IBGE municipal and district limits; authorised varieties from each Caderno de Especificações Técnicas."
+  },
+  "sources": [
+   {
+    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+    "title": "OIV Statistical Database (wine production, vineyard surface area)",
+    "publisher": "International Organisation of Vine and Wine (OIV)",
+    "accessed": "2026-12-10",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Property:P1705",
+    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
+    "publisher": "Wikidata",
+    "accessed": "2026-12-10",
+    "tier": "secondary",
+    "note": "Used only for the endonym display name"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia - EU geographical indications register (wine)",
+    "publisher": "European Commission, DG AGRI",
+    "accessed": "2026-12-10",
+    "tier": "official"
+   }
+  ]
+ },
+ {
+  "id": "bg",
+  "iso2": "BG",
+  "name": {
+   "local": "България",
+   "en": "Bulgaria"
+  },
+  "status": "wine",
+  "world": "old",
+  "oiv": {
+   "listed": true,
+   "oiv_name": "Bulgaria",
+   "wine_production_khl": {
+    "value": 639.0,
+    "unit": "1000 hl",
+    "year": 2025,
+    "sources": [
+     {
+      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+      "title": "OIV Statistical Database (wine production, vineyard surface area)",
+      "publisher": "International Organisation of Vine and Wine (OIV)",
+      "accessed": "2026-12-10",
+      "tier": "official"
+     }
+    ]
+   },
+   "vineyard_area_ha": {
+    "value": 57660.0,
+    "unit": "ha",
+    "year": 2025,
+    "sources": [
+     {
+      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+      "title": "OIV Statistical Database (wine production, vineyard surface area)",
+      "publisher": "International Organisation of Vine and Wine (OIV)",
+      "accessed": "2026-12-10",
+      "tier": "official"
+     }
+    ]
+   }
+  },
+  "region_register": {
+   "status": "official_loaded",
    "registers": [
     "EU eAmbrosia register of geographical indications (wine) - https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/"
    ]
@@ -835,44 +952,24 @@
   ]
  },
  {
-  "id": "by",
-  "iso2": "BY",
+  "id": "kh",
+  "iso2": "KH",
   "name": {
-   "local": "Беларусь",
-   "en": "Belarus"
+   "local": "កម្ពុជា",
+   "en": "Cambodia"
   },
   "status": "wine",
-  "world": "old",
+  "world": "new",
   "oiv": {
    "listed": true,
-   "oiv_name": "Belarus",
+   "oiv_name": "Cambodia",
    "wine_production_khl": {
-    "value": 304.0,
-    "unit": "1000 hl",
-    "year": 2024,
-    "sources": [
-     {
-      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-      "title": "OIV Statistical Database (wine production, vineyard surface area)",
-      "publisher": "International Organisation of Vine and Wine (OIV)",
-      "accessed": "2026-12-10",
-      "tier": "official"
-     }
-    ]
+    "value": null,
+    "note": "No positive value in the OIV database 1995-2025"
    },
    "vineyard_area_ha": {
-    "value": 9059.0,
-    "unit": "ha",
-    "year": 2025,
-    "sources": [
-     {
-      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-      "title": "OIV Statistical Database (wine production, vineyard surface area)",
-      "publisher": "International Organisation of Vine and Wine (OIV)",
-      "accessed": "2026-12-10",
-      "tier": "official"
-     }
-    ]
+    "value": null,
+    "note": "No positive value in the OIV database 1995-2025"
    }
   },
   "region_register": {
@@ -894,8 +991,23 @@
     "accessed": "2026-12-10",
     "tier": "secondary",
     "note": "Used only for the endonym display name"
+   },
+   {
+    "url": "https://www.phnompenhpost.com/lifestyle/wine-tasting-among-rice-paddies",
+    "title": "Producer evidence: Prasat Phnom Banan winery, Battambang",
+    "publisher": "Phnom Penh Post",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://www.lonelyplanet.com/pois/1381040",
+    "title": "Producer evidence: Prasat Phnom Banan winery, Battambang",
+    "publisher": "Lonely Planet",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
    }
-  ]
+  ],
+  "status_note": "OIV records no wine production. Grape wine is made today by named producers: Prasat Phnom Banan winery, Battambang. Confirmed from news, tourism and producer pages (secondary sources); no official statistics."
  },
  {
   "id": "ca",
@@ -944,72 +1056,6 @@
     "UK GI register (DEFRA), wine GIs protected in the UK"
    ],
    "note": "7 wine GIs as protected in the UK (trade agreements). VQA Ontario Regulation 406/00 (DVAs), BC Wine Authority (GIs and sub-GIs), Nova Scotia, Québec IGP"
-  },
-  "sources": [
-   {
-    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-    "title": "OIV Statistical Database (wine production, vineyard surface area)",
-    "publisher": "International Organisation of Vine and Wine (OIV)",
-    "accessed": "2026-12-10",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.wikidata.org/wiki/Property:P1705",
-    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
-    "publisher": "Wikidata",
-    "accessed": "2026-12-10",
-    "tier": "secondary",
-    "note": "Used only for the endonym display name"
-   }
-  ]
- },
- {
-  "id": "ch",
-  "iso2": "CH",
-  "name": {
-   "local": "Schweiz / Suisse / Svizzera / Svizra",
-   "en": "Switzerland"
-  },
-  "status": "wine",
-  "world": "old",
-  "oiv": {
-   "listed": true,
-   "oiv_name": "Switzerland",
-   "wine_production_khl": {
-    "value": 820.0,
-    "unit": "1000 hl",
-    "year": 2025,
-    "sources": [
-     {
-      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-      "title": "OIV Statistical Database (wine production, vineyard surface area)",
-      "publisher": "International Organisation of Vine and Wine (OIV)",
-      "accessed": "2026-12-10",
-      "tier": "official"
-     }
-    ]
-   },
-   "vineyard_area_ha": {
-    "value": 15570.0,
-    "unit": "ha",
-    "year": 2025,
-    "sources": [
-     {
-      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-      "title": "OIV Statistical Database (wine production, vineyard surface area)",
-      "publisher": "International Organisation of Vine and Wine (OIV)",
-      "accessed": "2026-12-10",
-      "tier": "official"
-     }
-    ]
-   }
-  },
-  "region_register": {
-   "status": "official_loaded",
-   "registers": [
-    "OFAG/BLW: Répertoire suisse des appellations d'origine contrôlée (AOC), situation au 1er janvier 2026 (Art. 25 Ordonnance sur le vin, RS 916.140)"
-   ],
-   "note": "63 AOCs (cantonal, regional, local). 32 further names protected in the UK (Neuchâtel commune designations, traditional names such as Fendant or Dôle) are kept and labelled as not separate AOCs. Boundaries pending."
   },
   "sources": [
    {
@@ -1232,6 +1278,78 @@
   ]
  },
  {
+  "id": "hr",
+  "iso2": "HR",
+  "name": {
+   "local": "Hrvatska",
+   "en": "Croatia"
+  },
+  "status": "wine",
+  "world": "old",
+  "oiv": {
+   "listed": true,
+   "oiv_name": "Croatia",
+   "wine_production_khl": {
+    "value": 699.0,
+    "unit": "1000 hl",
+    "year": 2025,
+    "sources": [
+     {
+      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+      "title": "OIV Statistical Database (wine production, vineyard surface area)",
+      "publisher": "International Organisation of Vine and Wine (OIV)",
+      "accessed": "2026-12-10",
+      "tier": "official"
+     }
+    ]
+   },
+   "vineyard_area_ha": {
+    "value": 21433.0,
+    "unit": "ha",
+    "year": 2025,
+    "sources": [
+     {
+      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+      "title": "OIV Statistical Database (wine production, vineyard surface area)",
+      "publisher": "International Organisation of Vine and Wine (OIV)",
+      "accessed": "2026-12-10",
+      "tier": "official"
+     }
+    ]
+   }
+  },
+  "region_register": {
+   "status": "official_loaded",
+   "registers": [
+    "EU eAmbrosia register of geographical indications (wine) - https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/"
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+    "title": "OIV Statistical Database (wine production, vineyard surface area)",
+    "publisher": "International Organisation of Vine and Wine (OIV)",
+    "accessed": "2026-12-10",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Property:P1705",
+    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
+    "publisher": "Wikidata",
+    "accessed": "2026-12-10",
+    "tier": "secondary",
+    "note": "Used only for the endonym display name"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia - EU geographical indications register (wine)",
+    "publisher": "European Commission, DG AGRI",
+    "accessed": "2026-12-10",
+    "tier": "official"
+   }
+  ]
+ },
+ {
   "id": "cu",
   "iso2": "CU",
   "name": {
@@ -1293,50 +1411,6 @@
     "note": "Used only for the endonym display name"
    }
   ]
- },
- {
-  "id": "cv",
-  "iso2": "CV",
-  "name": {
-   "local": "Cabo Verde / Kabu Verdi",
-   "en": "Republic of Cabo Verde"
-  },
-  "status": "wine_unverified",
-  "world": "new",
-  "oiv": {
-   "listed": true,
-   "oiv_name": "Cabo Verde",
-   "wine_production_khl": {
-    "value": null,
-    "note": "No positive value in the OIV database 1995-2025"
-   },
-   "vineyard_area_ha": {
-    "value": null,
-    "note": "No positive value in the OIV database 1995-2025"
-   }
-  },
-  "region_register": {
-   "status": "pending",
-   "note": "National register or regulator; Wikipedia/Wikidata only as flagged secondary source when no official register exists"
-  },
-  "sources": [
-   {
-    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-    "title": "OIV Statistical Database (wine production, vineyard surface area)",
-    "publisher": "International Organisation of Vine and Wine (OIV)",
-    "accessed": "2026-12-10",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.wikidata.org/wiki/Property:P1705",
-    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
-    "publisher": "Wikidata",
-    "accessed": "2026-12-10",
-    "tier": "secondary",
-    "note": "Used only for the endonym display name"
-   }
-  ],
-  "status_note": "Named in the brief as wine-producing; OIV records no wine production. National source to be attached in Phase 4."
  },
  {
   "id": "cy",
@@ -1483,78 +1557,6 @@
   ]
  },
  {
-  "id": "de",
-  "iso2": "DE",
-  "name": {
-   "local": "Deutschland",
-   "en": "Germany"
-  },
-  "status": "wine",
-  "world": "old",
-  "oiv": {
-   "listed": true,
-   "oiv_name": "Germany",
-   "wine_production_khl": {
-    "value": 7550.0,
-    "unit": "1000 hl",
-    "year": 2025,
-    "sources": [
-     {
-      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-      "title": "OIV Statistical Database (wine production, vineyard surface area)",
-      "publisher": "International Organisation of Vine and Wine (OIV)",
-      "accessed": "2026-12-10",
-      "tier": "official"
-     }
-    ]
-   },
-   "vineyard_area_ha": {
-    "value": 101965.0,
-    "unit": "ha",
-    "year": 2025,
-    "sources": [
-     {
-      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-      "title": "OIV Statistical Database (wine production, vineyard surface area)",
-      "publisher": "International Organisation of Vine and Wine (OIV)",
-      "accessed": "2026-12-10",
-      "tier": "official"
-     }
-    ]
-   }
-  },
-  "region_register": {
-   "status": "official_loaded",
-   "registers": [
-    "EU eAmbrosia register of geographical indications (wine) - https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/"
-   ]
-  },
-  "sources": [
-   {
-    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-    "title": "OIV Statistical Database (wine production, vineyard surface area)",
-    "publisher": "International Organisation of Vine and Wine (OIV)",
-    "accessed": "2026-12-10",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.wikidata.org/wiki/Property:P1705",
-    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
-    "publisher": "Wikidata",
-    "accessed": "2026-12-10",
-    "tier": "secondary",
-    "note": "Used only for the endonym display name"
-   },
-   {
-    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-    "title": "eAmbrosia - EU geographical indications register (wine)",
-    "publisher": "European Commission, DG AGRI",
-    "accessed": "2026-12-10",
-    "tier": "official"
-   }
-  ]
- },
- {
   "id": "dk",
   "iso2": "DK",
   "name": {
@@ -1623,7 +1625,7 @@
    "local": "República Dominicana",
    "en": "Dominican Republic"
   },
-  "status": "wine_unverified",
+  "status": "wine",
   "world": "new",
   "oiv": {
    "listed": true,
@@ -1656,72 +1658,23 @@
     "accessed": "2026-12-10",
     "tier": "secondary",
     "note": "Used only for the endonym display name"
+   },
+   {
+    "url": "https://caribjournal.com/2013/08/26/wine-tourism-in-the-dominican-republic",
+    "title": "Producer evidence: Ocoa Bay winery, Azua province",
+    "publisher": "Caribbean Journal",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://epicureandculture.com/ocoa-bay/",
+    "title": "Producer evidence: Ocoa Bay winery, Azua province",
+    "publisher": "Epicure & Culture",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
    }
   ],
-  "status_note": "Named in the brief as wine-producing; OIV records no wine production. National source to be attached in Phase 4."
- },
- {
-  "id": "dz",
-  "iso2": "DZ",
-  "name": {
-   "local": "الجزائر",
-   "en": "Algeria"
-  },
-  "status": "wine",
-  "world": "old",
-  "oiv": {
-   "listed": true,
-   "oiv_name": "Algeria",
-   "wine_production_khl": {
-    "value": 180.0,
-    "unit": "1000 hl",
-    "year": 2024,
-    "sources": [
-     {
-      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-      "title": "OIV Statistical Database (wine production, vineyard surface area)",
-      "publisher": "International Organisation of Vine and Wine (OIV)",
-      "accessed": "2026-12-10",
-      "tier": "official"
-     }
-    ]
-   },
-   "vineyard_area_ha": {
-    "value": 67541.0,
-    "unit": "ha",
-    "year": 2025,
-    "sources": [
-     {
-      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-      "title": "OIV Statistical Database (wine production, vineyard surface area)",
-      "publisher": "International Organisation of Vine and Wine (OIV)",
-      "accessed": "2026-12-10",
-      "tier": "official"
-     }
-    ]
-   }
-  },
-  "region_register": {
-   "status": "pending",
-   "note": "National register or regulator; Wikipedia/Wikidata only as flagged secondary source when no official register exists"
-  },
-  "sources": [
-   {
-    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-    "title": "OIV Statistical Database (wine production, vineyard surface area)",
-    "publisher": "International Organisation of Vine and Wine (OIV)",
-    "accessed": "2026-12-10",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.wikidata.org/wiki/Property:P1705",
-    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
-    "publisher": "Wikidata",
-    "accessed": "2026-12-10",
-    "tier": "secondary",
-    "note": "Used only for the endonym display name"
-   }
-  ]
+  "status_note": "OIV records no wine production. Grape wine is made today by named producers: Ocoa Bay winery, Azua province. Confirmed from news, tourism and producer pages (secondary sources); no official statistics."
  },
  {
   "id": "ec",
@@ -1730,7 +1683,7 @@
    "local": "Ecuador",
    "en": "Ecuador"
   },
-  "status": "wine_unverified",
+  "status": "wine",
   "world": "new",
   "oiv": {
    "listed": true,
@@ -1773,65 +1726,23 @@
     "accessed": "2026-12-10",
     "tier": "secondary",
     "note": "Used only for the endonym display name"
+   },
+   {
+    "url": "https://www.bkwine.com/features/wine-regions/wineries-in-ecuador/",
+    "title": "Producer evidence: Dos Hemisferios (Guayas coast) and other vineyards",
+    "publisher": "BKWine Magazine",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://primicias.ec/noticias/el-chat/tres-vinedos-mitad-mundo-vinos-ecuador",
+    "title": "Producer evidence: Dos Hemisferios (Guayas coast) and other vineyards",
+    "publisher": "Primicias",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
    }
   ],
-  "status_note": "Named in the brief as wine-producing; OIV records no wine production. National source to be attached in Phase 4."
- },
- {
-  "id": "ee",
-  "iso2": "EE",
-  "name": {
-   "local": "Eesti",
-   "en": "Estonia"
-  },
-  "status": "wine",
-  "world": "old",
-  "oiv": {
-   "listed": true,
-   "oiv_name": "Estonia",
-   "wine_production_khl": {
-    "value": 10.0,
-    "unit": "1000 hl",
-    "year": 2025,
-    "sources": [
-     {
-      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-      "title": "OIV Statistical Database (wine production, vineyard surface area)",
-      "publisher": "International Organisation of Vine and Wine (OIV)",
-      "accessed": "2026-12-10",
-      "tier": "official"
-     }
-    ]
-   },
-   "vineyard_area_ha": {
-    "value": null,
-    "note": "No positive value in the OIV database 1995-2025"
-   }
-  },
-  "region_register": {
-   "status": "none_exists",
-   "registers": [
-    "EU eAmbrosia register of geographical indications (wine) - https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/"
-   ],
-   "note": "Checked: no wine PDO/PGI registered for this member state in eAmbrosia."
-  },
-  "sources": [
-   {
-    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-    "title": "OIV Statistical Database (wine production, vineyard surface area)",
-    "publisher": "International Organisation of Vine and Wine (OIV)",
-    "accessed": "2026-12-10",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.wikidata.org/wiki/Property:P1705",
-    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
-    "publisher": "Wikidata",
-    "accessed": "2026-12-10",
-    "tier": "secondary",
-    "note": "Used only for the endonym display name"
-   }
-  ]
+  "status_note": "OIV records no wine production. Grape wine is made today by named producers: Dos Hemisferios (Guayas coast) and other vineyards. Confirmed from news, tourism and producer pages (secondary sources); no official statistics."
  },
  {
   "id": "eg",
@@ -1875,8 +1786,64 @@
    }
   },
   "region_register": {
-   "status": "pending",
-   "note": "National register or regulator; Wikipedia/Wikidata only as flagged secondary source when no official register exists"
+   "status": "none_exists",
+   "note": "No wine appellation law. 3 vineyard areas (Alexandria hinterland, Beni Hasan in the Nile valley, Luxor), from secondary sources, shown as approximate points."
+  },
+  "sources": [
+   {
+    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+    "title": "OIV Statistical Database (wine production, vineyard surface area)",
+    "publisher": "International Organisation of Vine and Wine (OIV)",
+    "accessed": "2026-12-10",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Property:P1705",
+    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
+    "publisher": "Wikidata",
+    "accessed": "2026-12-10",
+    "tier": "secondary",
+    "note": "Used only for the endonym display name"
+   }
+  ]
+ },
+ {
+  "id": "ee",
+  "iso2": "EE",
+  "name": {
+   "local": "Eesti",
+   "en": "Estonia"
+  },
+  "status": "wine",
+  "world": "old",
+  "oiv": {
+   "listed": true,
+   "oiv_name": "Estonia",
+   "wine_production_khl": {
+    "value": 10.0,
+    "unit": "1000 hl",
+    "year": 2025,
+    "sources": [
+     {
+      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+      "title": "OIV Statistical Database (wine production, vineyard surface area)",
+      "publisher": "International Organisation of Vine and Wine (OIV)",
+      "accessed": "2026-12-10",
+      "tier": "official"
+     }
+    ]
+   },
+   "vineyard_area_ha": {
+    "value": null,
+    "note": "No positive value in the OIV database 1995-2025"
+   }
+  },
+  "region_register": {
+   "status": "none_exists",
+   "registers": [
+    "EU eAmbrosia register of geographical indications (wine) - https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/"
+   ],
+   "note": "Checked: no wine PDO/PGI registered for this member state in eAmbrosia."
   },
   "sources": [
    {
@@ -2032,19 +1999,78 @@
   ]
  },
  {
-  "id": "gb",
-  "iso2": "GB",
+  "id": "pf",
+  "iso2": "PF",
   "name": {
-   "local": "United Kingdom",
-   "en": "United Kingdom"
+   "local": "Polynésie française",
+   "en": "French Polynesia"
+  },
+  "status": "wine",
+  "world": "new",
+  "oiv": {
+   "listed": true,
+   "oiv_name": "French Polynesia",
+   "wine_production_khl": {
+    "value": null,
+    "note": "No positive value in the OIV database 1995-2025"
+   },
+   "vineyard_area_ha": {
+    "value": null,
+    "note": "No positive value in the OIV database 1995-2025"
+   }
+  },
+  "region_register": {
+   "status": "pending",
+   "note": "National register or regulator; Wikipedia/Wikidata only as flagged secondary source when no official register exists"
+  },
+  "sources": [
+   {
+    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+    "title": "OIV Statistical Database (wine production, vineyard surface area)",
+    "publisher": "International Organisation of Vine and Wine (OIV)",
+    "accessed": "2026-12-10",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Property:P1705",
+    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
+    "publisher": "Wikidata",
+    "accessed": "2026-12-10",
+    "tier": "secondary",
+    "note": "Used only for the endonym display name"
+   },
+   {
+    "url": "https://www.jancisrobinson.com/articles/the-vines-of-polynesia",
+    "title": "Producer evidence: Vin de Tahiti (Domaine Dominique Auroy), Rangiroa",
+    "publisher": "JancisRobinson.com",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://www.tahititourisme.com/taste-the-wine-and-rum-of-rangiroa/",
+    "title": "Producer evidence: Vin de Tahiti (Domaine Dominique Auroy), Rangiroa",
+    "publisher": "Tahiti Tourisme",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
+   }
+  ],
+  "status_note": "OIV records no wine production. Grape wine is made today by named producers: Vin de Tahiti (Domaine Dominique Auroy), Rangiroa. Confirmed from news, tourism and producer pages (secondary sources); no official statistics.",
+  "overseas_of": "FR"
+ },
+ {
+  "id": "ge",
+  "iso2": "GE",
+  "name": {
+   "local": "საქართველო",
+   "en": "Georgia"
   },
   "status": "wine",
   "world": "old",
   "oiv": {
    "listed": true,
-   "oiv_name": "United Kingdom",
+   "oiv_name": "Georgia",
    "wine_production_khl": {
-    "value": 124.0,
+    "value": 2562.0,
     "unit": "1000 hl",
     "year": 2025,
     "sources": [
@@ -2058,7 +2084,7 @@
     ]
    },
    "vineyard_area_ha": {
-    "value": 4890.0,
+    "value": 49570.0,
     "unit": "ha",
     "year": 2025,
     "sources": [
@@ -2073,11 +2099,148 @@
    }
   },
   "region_register": {
-   "status": "official_partial",
+   "status": "official_loaded",
+   "registers": [
+    "National Wine Agency of Georgia: Protected Designations of Origin (appellations of origin registered by Sakpatenti) - https://wine.gov.ge/En/Wine"
+   ],
+   "note": "33 appellations of origin (Sakpatenti Nos. 1-5, 787-799, 975-987, 989-990; No. 988 is not on the list). The 18 also protected in the UK are attached to their entries. Locations are approximate (village hulls or points from the product specifications)."
+  },
+  "sources": [
+   {
+    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+    "title": "OIV Statistical Database (wine production, vineyard surface area)",
+    "publisher": "International Organisation of Vine and Wine (OIV)",
+    "accessed": "2026-12-10",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Property:P1705",
+    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
+    "publisher": "Wikidata",
+    "accessed": "2026-12-10",
+    "tier": "secondary",
+    "note": "Used only for the endonym display name"
+   }
+  ]
+ },
+ {
+  "id": "de",
+  "iso2": "DE",
+  "name": {
+   "local": "Deutschland",
+   "en": "Germany"
+  },
+  "status": "wine",
+  "world": "old",
+  "oiv": {
+   "listed": true,
+   "oiv_name": "Germany",
+   "wine_production_khl": {
+    "value": 7550.0,
+    "unit": "1000 hl",
+    "year": 2025,
+    "sources": [
+     {
+      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+      "title": "OIV Statistical Database (wine production, vineyard surface area)",
+      "publisher": "International Organisation of Vine and Wine (OIV)",
+      "accessed": "2026-12-10",
+      "tier": "official"
+     }
+    ]
+   },
+   "vineyard_area_ha": {
+    "value": 101965.0,
+    "unit": "ha",
+    "year": 2025,
+    "sources": [
+     {
+      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+      "title": "OIV Statistical Database (wine production, vineyard surface area)",
+      "publisher": "International Organisation of Vine and Wine (OIV)",
+      "accessed": "2026-12-10",
+      "tier": "official"
+     }
+    ]
+   }
+  },
+  "region_register": {
+   "status": "official_loaded",
    "registers": [
     "EU eAmbrosia register of geographical indications (wine) - https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/"
-   ],
-   "note": "UK GI register (DEFRA, post-Brexit UK GI scheme); eAmbrosia still lists pre-2021 UK registrations"
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+    "title": "OIV Statistical Database (wine production, vineyard surface area)",
+    "publisher": "International Organisation of Vine and Wine (OIV)",
+    "accessed": "2026-12-10",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Property:P1705",
+    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
+    "publisher": "Wikidata",
+    "accessed": "2026-12-10",
+    "tier": "secondary",
+    "note": "Used only for the endonym display name"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia - EU geographical indications register (wine)",
+    "publisher": "European Commission, DG AGRI",
+    "accessed": "2026-12-10",
+    "tier": "official"
+   }
+  ]
+ },
+ {
+  "id": "gr",
+  "iso2": "GR",
+  "name": {
+   "local": "Ελλάδα",
+   "en": "Greece"
+  },
+  "status": "wine",
+  "world": "old",
+  "oiv": {
+   "listed": true,
+   "oiv_name": "Greece",
+   "wine_production_khl": {
+    "value": 1618.0,
+    "unit": "1000 hl",
+    "year": 2025,
+    "sources": [
+     {
+      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+      "title": "OIV Statistical Database (wine production, vineyard surface area)",
+      "publisher": "International Organisation of Vine and Wine (OIV)",
+      "accessed": "2026-12-10",
+      "tier": "official"
+     }
+    ]
+   },
+   "vineyard_area_ha": {
+    "value": 92833.0,
+    "unit": "ha",
+    "year": 2025,
+    "sources": [
+     {
+      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+      "title": "OIV Statistical Database (wine production, vineyard surface area)",
+      "publisher": "International Organisation of Vine and Wine (OIV)",
+      "accessed": "2026-12-10",
+      "tier": "official"
+     }
+    ]
+   }
+  },
+  "region_register": {
+   "status": "official_loaded",
+   "registers": [
+    "EU eAmbrosia register of geographical indications (wine) - https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/"
+   ]
   },
   "sources": [
    {
@@ -2159,151 +2322,13 @@
   "status_note": "OIV records vineyard surface area but no wine production (vineyards are mainly table/dried grapes)."
  },
  {
-  "id": "ge",
-  "iso2": "GE",
-  "name": {
-   "local": "საქართველო",
-   "en": "Georgia"
-  },
-  "status": "wine",
-  "world": "old",
-  "oiv": {
-   "listed": true,
-   "oiv_name": "Georgia",
-   "wine_production_khl": {
-    "value": 2562.0,
-    "unit": "1000 hl",
-    "year": 2025,
-    "sources": [
-     {
-      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-      "title": "OIV Statistical Database (wine production, vineyard surface area)",
-      "publisher": "International Organisation of Vine and Wine (OIV)",
-      "accessed": "2026-12-10",
-      "tier": "official"
-     }
-    ]
-   },
-   "vineyard_area_ha": {
-    "value": 49570.0,
-    "unit": "ha",
-    "year": 2025,
-    "sources": [
-     {
-      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-      "title": "OIV Statistical Database (wine production, vineyard surface area)",
-      "publisher": "International Organisation of Vine and Wine (OIV)",
-      "accessed": "2026-12-10",
-      "tier": "official"
-     }
-    ]
-   }
-  },
-  "region_register": {
-   "status": "official_loaded",
-   "registers": [
-    "National Wine Agency of Georgia: Protected Designations of Origin (appellations of origin registered by Sakpatenti) - https://wine.gov.ge/En/Wine"
-   ],
-   "note": "33 appellations of origin (Sakpatenti Nos. 1-5, 787-799, 975-987, 989-990; No. 988 is not on the list). The 18 also protected in the UK are attached to their entries. Boundaries pending."
-  },
-  "sources": [
-   {
-    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-    "title": "OIV Statistical Database (wine production, vineyard surface area)",
-    "publisher": "International Organisation of Vine and Wine (OIV)",
-    "accessed": "2026-12-10",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.wikidata.org/wiki/Property:P1705",
-    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
-    "publisher": "Wikidata",
-    "accessed": "2026-12-10",
-    "tier": "secondary",
-    "note": "Used only for the endonym display name"
-   }
-  ]
- },
- {
-  "id": "gr",
-  "iso2": "GR",
-  "name": {
-   "local": "Ελλάδα",
-   "en": "Greece"
-  },
-  "status": "wine",
-  "world": "old",
-  "oiv": {
-   "listed": true,
-   "oiv_name": "Greece",
-   "wine_production_khl": {
-    "value": 1618.0,
-    "unit": "1000 hl",
-    "year": 2025,
-    "sources": [
-     {
-      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-      "title": "OIV Statistical Database (wine production, vineyard surface area)",
-      "publisher": "International Organisation of Vine and Wine (OIV)",
-      "accessed": "2026-12-10",
-      "tier": "official"
-     }
-    ]
-   },
-   "vineyard_area_ha": {
-    "value": 92833.0,
-    "unit": "ha",
-    "year": 2025,
-    "sources": [
-     {
-      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-      "title": "OIV Statistical Database (wine production, vineyard surface area)",
-      "publisher": "International Organisation of Vine and Wine (OIV)",
-      "accessed": "2026-12-10",
-      "tier": "official"
-     }
-    ]
-   }
-  },
-  "region_register": {
-   "status": "official_loaded",
-   "registers": [
-    "EU eAmbrosia register of geographical indications (wine) - https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/"
-   ]
-  },
-  "sources": [
-   {
-    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-    "title": "OIV Statistical Database (wine production, vineyard surface area)",
-    "publisher": "International Organisation of Vine and Wine (OIV)",
-    "accessed": "2026-12-10",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.wikidata.org/wiki/Property:P1705",
-    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
-    "publisher": "Wikidata",
-    "accessed": "2026-12-10",
-    "tier": "secondary",
-    "note": "Used only for the endonym display name"
-   },
-   {
-    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-    "title": "eAmbrosia - EU geographical indications register (wine)",
-    "publisher": "European Commission, DG AGRI",
-    "accessed": "2026-12-10",
-    "tier": "official"
-   }
-  ]
- },
- {
   "id": "gt",
   "iso2": "GT",
   "name": {
    "local": "Guatemala",
    "en": "Guatemala"
   },
-  "status": "wine_unverified",
+  "status": "wine",
   "world": "new",
   "oiv": {
    "listed": false,
@@ -2335,9 +2360,23 @@
     "accessed": "2026-12-10",
     "tier": "secondary",
     "note": "Used only for the endonym display name"
+   },
+   {
+    "url": "https://www.revuemag.com/tag/chateau-defay/",
+    "title": "Producer evidence: Château DeFay, near Antigua Guatemala",
+    "publisher": "Revue Magazine",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://lexpert.ca/archive/guatemalas-only-winery/349594",
+    "title": "Producer evidence: Château DeFay, near Antigua Guatemala",
+    "publisher": "Lexpert",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
    }
   ],
-  "status_note": "Named in the brief as wine-producing; OIV records no wine production. National source to be attached in Phase 4."
+  "status_note": "OIV records no wine production. Grape wine is made today by named producers: Château DeFay, near Antigua Guatemala. Confirmed from news, tourism and producer pages (secondary sources); no official statistics."
  },
  {
   "id": "hn",
@@ -2392,78 +2431,6 @@
    }
   ],
   "status_note": "OIV records vineyard surface area but no wine production (vineyards are mainly table/dried grapes)."
- },
- {
-  "id": "hr",
-  "iso2": "HR",
-  "name": {
-   "local": "Hrvatska",
-   "en": "Croatia"
-  },
-  "status": "wine",
-  "world": "old",
-  "oiv": {
-   "listed": true,
-   "oiv_name": "Croatia",
-   "wine_production_khl": {
-    "value": 699.0,
-    "unit": "1000 hl",
-    "year": 2025,
-    "sources": [
-     {
-      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-      "title": "OIV Statistical Database (wine production, vineyard surface area)",
-      "publisher": "International Organisation of Vine and Wine (OIV)",
-      "accessed": "2026-12-10",
-      "tier": "official"
-     }
-    ]
-   },
-   "vineyard_area_ha": {
-    "value": 21433.0,
-    "unit": "ha",
-    "year": 2025,
-    "sources": [
-     {
-      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-      "title": "OIV Statistical Database (wine production, vineyard surface area)",
-      "publisher": "International Organisation of Vine and Wine (OIV)",
-      "accessed": "2026-12-10",
-      "tier": "official"
-     }
-    ]
-   }
-  },
-  "region_register": {
-   "status": "official_loaded",
-   "registers": [
-    "EU eAmbrosia register of geographical indications (wine) - https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/"
-   ]
-  },
-  "sources": [
-   {
-    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-    "title": "OIV Statistical Database (wine production, vineyard surface area)",
-    "publisher": "International Organisation of Vine and Wine (OIV)",
-    "accessed": "2026-12-10",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.wikidata.org/wiki/Property:P1705",
-    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
-    "publisher": "Wikidata",
-    "accessed": "2026-12-10",
-    "tier": "secondary",
-    "note": "Used only for the endonym display name"
-   },
-   {
-    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-    "title": "eAmbrosia - EU geographical indications register (wine)",
-    "publisher": "European Commission, DG AGRI",
-    "accessed": "2026-12-10",
-    "tier": "official"
-   }
-  ]
  },
  {
   "id": "hu",
@@ -2538,161 +2505,6 @@
   ]
  },
  {
-  "id": "id",
-  "iso2": "ID",
-  "name": {
-   "local": "Indonesia",
-   "en": "Indonesia"
-  },
-  "status": "wine_unverified",
-  "world": "new",
-  "oiv": {
-   "listed": true,
-   "oiv_name": "Indonesia",
-   "wine_production_khl": {
-    "value": null,
-    "note": "No positive value in the OIV database 1995-2025"
-   },
-   "vineyard_area_ha": {
-    "value": null,
-    "note": "No positive value in the OIV database 1995-2025"
-   }
-  },
-  "region_register": {
-   "status": "pending",
-   "note": "National register or regulator; Wikipedia/Wikidata only as flagged secondary source when no official register exists"
-  },
-  "sources": [
-   {
-    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-    "title": "OIV Statistical Database (wine production, vineyard surface area)",
-    "publisher": "International Organisation of Vine and Wine (OIV)",
-    "accessed": "2026-12-10",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.wikidata.org/wiki/Property:P1705",
-    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
-    "publisher": "Wikidata",
-    "accessed": "2026-12-10",
-    "tier": "secondary",
-    "note": "Used only for the endonym display name"
-   }
-  ],
-  "status_note": "Named in the brief as wine-producing; OIV records no wine production. National source to be attached in Phase 4."
- },
- {
-  "id": "ie",
-  "iso2": "IE",
-  "name": {
-   "local": "Ireland / Éire",
-   "en": "Ireland"
-  },
-  "status": "wine_unverified",
-  "world": "old",
-  "oiv": {
-   "listed": true,
-   "oiv_name": "Ireland",
-   "wine_production_khl": {
-    "value": null,
-    "note": "No positive value in the OIV database 1995-2025"
-   },
-   "vineyard_area_ha": {
-    "value": null,
-    "note": "No positive value in the OIV database 1995-2025"
-   }
-  },
-  "region_register": {
-   "status": "none_exists",
-   "registers": [
-    "EU eAmbrosia register of geographical indications (wine) - https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/"
-   ],
-   "note": "Checked: no wine PDO/PGI registered for this member state in eAmbrosia."
-  },
-  "sources": [
-   {
-    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-    "title": "OIV Statistical Database (wine production, vineyard surface area)",
-    "publisher": "International Organisation of Vine and Wine (OIV)",
-    "accessed": "2026-12-10",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.wikidata.org/wiki/Property:P1705",
-    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
-    "publisher": "Wikidata",
-    "accessed": "2026-12-10",
-    "tier": "secondary",
-    "note": "Used only for the endonym display name"
-   }
-  ],
-  "status_note": "Named in the brief as wine-producing; OIV records no wine production. National source to be attached in Phase 4."
- },
- {
-  "id": "il",
-  "iso2": "IL",
-  "name": {
-   "local": "ישראל",
-   "en": "Israel"
-  },
-  "status": "wine",
-  "world": "old",
-  "oiv": {
-   "listed": true,
-   "oiv_name": "Israel",
-   "wine_production_khl": {
-    "value": 400.0,
-    "unit": "1000 hl",
-    "year": 2024,
-    "sources": [
-     {
-      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-      "title": "OIV Statistical Database (wine production, vineyard surface area)",
-      "publisher": "International Organisation of Vine and Wine (OIV)",
-      "accessed": "2026-12-10",
-      "tier": "official"
-     }
-    ]
-   },
-   "vineyard_area_ha": {
-    "value": 9009.0,
-    "unit": "ha",
-    "year": 2025,
-    "sources": [
-     {
-      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-      "title": "OIV Statistical Database (wine production, vineyard surface area)",
-      "publisher": "International Organisation of Vine and Wine (OIV)",
-      "accessed": "2026-12-10",
-      "tier": "official"
-     }
-    ]
-   }
-  },
-  "region_register": {
-   "status": "pending",
-   "note": "National register or regulator; Wikipedia/Wikidata only as flagged secondary source when no official register exists"
-  },
-  "sources": [
-   {
-    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-    "title": "OIV Statistical Database (wine production, vineyard surface area)",
-    "publisher": "International Organisation of Vine and Wine (OIV)",
-    "accessed": "2026-12-10",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.wikidata.org/wiki/Property:P1705",
-    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
-    "publisher": "Wikidata",
-    "accessed": "2026-12-10",
-    "tier": "secondary",
-    "note": "Used only for the endonym display name"
-   }
-  ],
-  "political_note": "The Galilee/Golan Heights wine area appears in Israeli wine regulations and is administered by Israel. Under international law the Golan Heights are generally regarded as Syrian territory occupied since 1967; Israel's 1981 annexation is recognised by very few states. The app records this note and takes no position."
- },
- {
   "id": "in",
   "iso2": "IN",
   "name": {
@@ -2756,34 +2568,24 @@
   ]
  },
  {
-  "id": "iq",
-  "iso2": "IQ",
+  "id": "id",
+  "iso2": "ID",
   "name": {
-   "local": "العراق / Iraq",
-   "en": "Iraq"
+   "local": "Indonesia",
+   "en": "Indonesia"
   },
-  "status": "wine_unverified",
-  "world": "old",
+  "status": "wine",
+  "world": "new",
   "oiv": {
    "listed": true,
-   "oiv_name": "Iraq",
+   "oiv_name": "Indonesia",
    "wine_production_khl": {
     "value": null,
     "note": "No positive value in the OIV database 1995-2025"
    },
    "vineyard_area_ha": {
-    "value": 16951.0,
-    "unit": "ha",
-    "year": 2025,
-    "sources": [
-     {
-      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-      "title": "OIV Statistical Database (wine production, vineyard surface area)",
-      "publisher": "International Organisation of Vine and Wine (OIV)",
-      "accessed": "2026-12-10",
-      "tier": "official"
-     }
-    ]
+    "value": null,
+    "note": "No positive value in the OIV database 1995-2025"
    }
   },
   "region_register": {
@@ -2805,9 +2607,23 @@
     "accessed": "2026-12-10",
     "tier": "secondary",
     "note": "Used only for the endonym display name"
+   },
+   {
+    "url": "https://whatsnewindonesia.com/bali/discover-north-balis-hidden-gem-hatten-wines-vineyard",
+    "title": "Producer evidence: Hatten Wines, Bali (vineyards in north Bali)",
+    "publisher": "What's New Indonesia",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://www.thejakartapost.com/news/2012/10/14/a-sip-bali-wines.html",
+    "title": "Producer evidence: Hatten Wines, Bali (vineyards in north Bali)",
+    "publisher": "The Jakarta Post",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
    }
   ],
-  "status_note": "Named in the brief as wine-producing; OIV records no wine production. National source to be attached in Phase 4."
+  "status_note": "OIV records no wine production. Grape wine is made today by named producers: Hatten Wines, Bali (vineyards in north Bali). Confirmed from news, tourism and producer pages (secondary sources); no official statistics."
  },
  {
   "id": "ir",
@@ -2862,6 +2678,135 @@
    }
   ],
   "status_note": "Brief: historical viticulture only. OIV records a large vineyard area (table and dried grapes); commercial wine production is prohibited under current law."
+ },
+ {
+  "id": "iq",
+  "iso2": "IQ",
+  "name": {
+   "local": "العراق / Iraq",
+   "en": "Iraq"
+  },
+  "status": "wine",
+  "world": "old",
+  "oiv": {
+   "listed": true,
+   "oiv_name": "Iraq",
+   "wine_production_khl": {
+    "value": null,
+    "note": "No positive value in the OIV database 1995-2025"
+   },
+   "vineyard_area_ha": {
+    "value": 16951.0,
+    "unit": "ha",
+    "year": 2025,
+    "sources": [
+     {
+      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+      "title": "OIV Statistical Database (wine production, vineyard surface area)",
+      "publisher": "International Organisation of Vine and Wine (OIV)",
+      "accessed": "2026-12-10",
+      "tier": "official"
+     }
+    ]
+   }
+  },
+  "region_register": {
+   "status": "none_exists",
+   "note": "No wine appellation law. 1 producer area in the Kurdistan Region (Shaqlawa), from secondary sources, shown as an approximate point."
+  },
+  "sources": [
+   {
+    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+    "title": "OIV Statistical Database (wine production, vineyard surface area)",
+    "publisher": "International Organisation of Vine and Wine (OIV)",
+    "accessed": "2026-12-10",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Property:P1705",
+    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
+    "publisher": "Wikidata",
+    "accessed": "2026-12-10",
+    "tier": "secondary",
+    "note": "Used only for the endonym display name"
+   },
+   {
+    "url": "https://www.voanews.com/a/meet-kurdistan-s-queen-of-winemaking-/7031217.html",
+    "title": "Producer evidence: Small producers in the Kurdistan Region (e.g. Shaqlawa)",
+    "publisher": "Voice of America",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://kurdistanchronicle.com/b/2661",
+    "title": "Producer evidence: Small producers in the Kurdistan Region (e.g. Shaqlawa)",
+    "publisher": "Kurdistan Chronicle",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
+   }
+  ],
+  "status_note": "OIV records no wine production. Grape wine is made today by named producers: Small producers in the Kurdistan Region (e.g. Shaqlawa). Confirmed from news, tourism and producer pages (secondary sources); no official statistics."
+ },
+ {
+  "id": "ie",
+  "iso2": "IE",
+  "name": {
+   "local": "Ireland / Éire",
+   "en": "Ireland"
+  },
+  "status": "wine",
+  "world": "old",
+  "oiv": {
+   "listed": true,
+   "oiv_name": "Ireland",
+   "wine_production_khl": {
+    "value": null,
+    "note": "No positive value in the OIV database 1995-2025"
+   },
+   "vineyard_area_ha": {
+    "value": null,
+    "note": "No positive value in the OIV database 1995-2025"
+   }
+  },
+  "region_register": {
+   "status": "none_exists",
+   "registers": [
+    "EU eAmbrosia register of geographical indications (wine) - https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/"
+   ],
+   "note": "Checked: no wine PDO/PGI registered for this member state in eAmbrosia."
+  },
+  "sources": [
+   {
+    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+    "title": "OIV Statistical Database (wine production, vineyard surface area)",
+    "publisher": "International Organisation of Vine and Wine (OIV)",
+    "accessed": "2026-12-10",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Property:P1705",
+    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
+    "publisher": "Wikidata",
+    "accessed": "2026-12-10",
+    "tier": "secondary",
+    "note": "Used only for the endonym display name"
+   },
+   {
+    "url": "https://www.farmersjournal.ie/food/news/grapevine-this-co-dublin-farmer-has-set-the-standard-for-irish-viticulture-790711",
+    "title": "Producer evidence: Lusca vineyard, Lusk, Co. Dublin",
+    "publisher": "Irish Farmers Journal",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://www.irishexaminer.com/food/arid-41917096.html",
+    "title": "Producer evidence: Lusca vineyard, Lusk, Co. Dublin",
+    "publisher": "Irish Examiner",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
+   }
+  ],
+  "status_note": "OIV records no wine production. Grape wine is made today by named producers: Lusca vineyard, Lusk, Co. Dublin. Confirmed from news, tourism and producer pages (secondary sources); no official statistics."
  },
  {
   "id": "it",
@@ -2936,60 +2881,6 @@
   ]
  },
  {
-  "id": "jo",
-  "iso2": "JO",
-  "name": {
-   "local": "الأردن",
-   "en": "Jordan"
-  },
-  "status": "wine_unverified",
-  "world": "old",
-  "oiv": {
-   "listed": true,
-   "oiv_name": "Jordan",
-   "wine_production_khl": {
-    "value": null,
-    "note": "No positive value in the OIV database 1995-2025"
-   },
-   "vineyard_area_ha": {
-    "value": 3502.0,
-    "unit": "ha",
-    "year": 2025,
-    "sources": [
-     {
-      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-      "title": "OIV Statistical Database (wine production, vineyard surface area)",
-      "publisher": "International Organisation of Vine and Wine (OIV)",
-      "accessed": "2026-12-10",
-      "tier": "official"
-     }
-    ]
-   }
-  },
-  "region_register": {
-   "status": "pending",
-   "note": "National register or regulator; Wikipedia/Wikidata only as flagged secondary source when no official register exists"
-  },
-  "sources": [
-   {
-    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-    "title": "OIV Statistical Database (wine production, vineyard surface area)",
-    "publisher": "International Organisation of Vine and Wine (OIV)",
-    "accessed": "2026-12-10",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.wikidata.org/wiki/Property:P1705",
-    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
-    "publisher": "Wikidata",
-    "accessed": "2026-12-10",
-    "tier": "secondary",
-    "note": "Used only for the endonym display name"
-   }
-  ],
-  "status_note": "Named in the brief as wine-producing; OIV records no wine production. National source to be attached in Phase 4."
- },
- {
   "id": "jp",
   "iso2": "JP",
   "name": {
@@ -3056,228 +2947,23 @@
   ]
  },
  {
-  "id": "ke",
-  "iso2": "KE",
+  "id": "jo",
+  "iso2": "JO",
   "name": {
-   "local": "Kenya",
-   "en": "Kenya"
-  },
-  "status": "wine_unverified",
-  "world": "new",
-  "oiv": {
-   "listed": true,
-   "oiv_name": "Kenya",
-   "wine_production_khl": {
-    "value": null,
-    "note": "No positive value in the OIV database 1995-2025"
-   },
-   "vineyard_area_ha": {
-    "value": null,
-    "note": "No positive value in the OIV database 1995-2025"
-   }
-  },
-  "region_register": {
-   "status": "pending",
-   "note": "National register or regulator; Wikipedia/Wikidata only as flagged secondary source when no official register exists"
-  },
-  "sources": [
-   {
-    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-    "title": "OIV Statistical Database (wine production, vineyard surface area)",
-    "publisher": "International Organisation of Vine and Wine (OIV)",
-    "accessed": "2026-12-10",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.wikidata.org/wiki/Property:P1705",
-    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
-    "publisher": "Wikidata",
-    "accessed": "2026-12-10",
-    "tier": "secondary",
-    "note": "Used only for the endonym display name"
-   }
-  ],
-  "status_note": "Named in the brief as wine-producing; OIV records no wine production. National source to be attached in Phase 4."
- },
- {
-  "id": "kg",
-  "iso2": "KG",
-  "name": {
-   "local": "Кыргызстан",
-   "en": "Kyrgyzstan"
+   "local": "الأردن",
+   "en": "Jordan"
   },
   "status": "wine",
-  "world": "new",
+  "world": "old",
   "oiv": {
    "listed": true,
-   "oiv_name": "Kyrgyzstan",
-   "wine_production_khl": {
-    "value": 30.0,
-    "unit": "1000 hl",
-    "year": 2024,
-    "sources": [
-     {
-      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-      "title": "OIV Statistical Database (wine production, vineyard surface area)",
-      "publisher": "International Organisation of Vine and Wine (OIV)",
-      "accessed": "2026-12-10",
-      "tier": "official"
-     }
-    ]
-   },
-   "vineyard_area_ha": {
-    "value": 2843.0,
-    "unit": "ha",
-    "year": 2025,
-    "sources": [
-     {
-      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-      "title": "OIV Statistical Database (wine production, vineyard surface area)",
-      "publisher": "International Organisation of Vine and Wine (OIV)",
-      "accessed": "2026-12-10",
-      "tier": "official"
-     }
-    ]
-   }
-  },
-  "region_register": {
-   "status": "pending",
-   "note": "National register or regulator; Wikipedia/Wikidata only as flagged secondary source when no official register exists"
-  },
-  "sources": [
-   {
-    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-    "title": "OIV Statistical Database (wine production, vineyard surface area)",
-    "publisher": "International Organisation of Vine and Wine (OIV)",
-    "accessed": "2026-12-10",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.wikidata.org/wiki/Property:P1705",
-    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
-    "publisher": "Wikidata",
-    "accessed": "2026-12-10",
-    "tier": "secondary",
-    "note": "Used only for the endonym display name"
-   }
-  ]
- },
- {
-  "id": "kh",
-  "iso2": "KH",
-  "name": {
-   "local": "កម្ពុជា",
-   "en": "Cambodia"
-  },
-  "status": "wine_unverified",
-  "world": "new",
-  "oiv": {
-   "listed": true,
-   "oiv_name": "Cambodia",
+   "oiv_name": "Jordan",
    "wine_production_khl": {
     "value": null,
     "note": "No positive value in the OIV database 1995-2025"
    },
    "vineyard_area_ha": {
-    "value": null,
-    "note": "No positive value in the OIV database 1995-2025"
-   }
-  },
-  "region_register": {
-   "status": "pending",
-   "note": "National register or regulator; Wikipedia/Wikidata only as flagged secondary source when no official register exists"
-  },
-  "sources": [
-   {
-    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-    "title": "OIV Statistical Database (wine production, vineyard surface area)",
-    "publisher": "International Organisation of Vine and Wine (OIV)",
-    "accessed": "2026-12-10",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.wikidata.org/wiki/Property:P1705",
-    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
-    "publisher": "Wikidata",
-    "accessed": "2026-12-10",
-    "tier": "secondary",
-    "note": "Used only for the endonym display name"
-   }
-  ],
-  "status_note": "Named in the brief as wine-producing; OIV records no wine production. National source to be attached in Phase 4."
- },
- {
-  "id": "kr",
-  "iso2": "KR",
-  "name": {
-   "local": "대한민국",
-   "en": "Republic of Korea"
-  },
-  "status": "wine_unverified",
-  "world": "new",
-  "oiv": {
-   "listed": true,
-   "oiv_name": "Korea (the Republic of)",
-   "wine_production_khl": {
-    "value": null,
-    "note": "No positive value in the OIV database 1995-2025"
-   },
-   "vineyard_area_ha": {
-    "value": 15908.0,
-    "unit": "ha",
-    "year": 2025,
-    "sources": [
-     {
-      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-      "title": "OIV Statistical Database (wine production, vineyard surface area)",
-      "publisher": "International Organisation of Vine and Wine (OIV)",
-      "accessed": "2026-12-10",
-      "tier": "official"
-     }
-    ]
-   }
-  },
-  "region_register": {
-   "status": "pending",
-   "note": "National register or regulator; Wikipedia/Wikidata only as flagged secondary source when no official register exists. The only Korean GI in the UK 'wines' register (Gochang bokbunja-ju) is a black-raspberry wine, not grape wine, and is excluded."
-  },
-  "sources": [
-   {
-    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-    "title": "OIV Statistical Database (wine production, vineyard surface area)",
-    "publisher": "International Organisation of Vine and Wine (OIV)",
-    "accessed": "2026-12-10",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.wikidata.org/wiki/Property:P1705",
-    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
-    "publisher": "Wikidata",
-    "accessed": "2026-12-10",
-    "tier": "secondary",
-    "note": "Used only for the endonym display name"
-   }
-  ],
-  "status_note": "Named in the brief as wine-producing; OIV records no wine production. National source to be attached in Phase 4."
- },
- {
-  "id": "kw",
-  "iso2": "KW",
-  "name": {
-   "local": "الكويت",
-   "en": "Kuwait"
-  },
-  "status": "viticulture_only",
-  "world": "new",
-  "oiv": {
-   "listed": true,
-   "oiv_name": "Kuwait",
-   "wine_production_khl": {
-    "value": null,
-    "note": "No positive value in the OIV database 1995-2025"
-   },
-   "vineyard_area_ha": {
-    "value": 23.0,
+    "value": 3502.0,
     "unit": "ha",
     "year": 2025,
     "sources": [
@@ -3293,7 +2979,7 @@
   },
   "region_register": {
    "status": "none_exists",
-   "note": "No wine appellation system: OIV records no wine production."
+   "note": "No wine appellation law. 3 vineyard areas of the two commercial wineries (Mafraq, Madaba, Jerash), from secondary sources, shown as approximate points."
   },
   "sources": [
    {
@@ -3310,9 +2996,23 @@
     "accessed": "2026-12-10",
     "tier": "secondary",
     "note": "Used only for the endonym display name"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Jordanian_wine",
+    "title": "Producer evidence: Zumot (Saint George) and Haddad (Jordan River, Mount Nebo); vineyards at Mafraq and Madaba",
+    "publisher": "Wikipedia",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://www.timesofisrael.com/from-bible-to-revival-meet-jordans-desert-winemakers/",
+    "title": "Producer evidence: Zumot (Saint George) and Haddad (Jordan River, Mount Nebo); vineyards at Mafraq and Madaba",
+    "publisher": "The Times of Israel (AFP)",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
    }
   ],
-  "status_note": "OIV records vineyard surface area but no wine production (vineyards are mainly table/dried grapes)."
+  "status_note": "OIV records no wine production. Grape wine is made today by named producers: Zumot (Saint George) and Haddad (Jordan River, Mount Nebo); vineyards at Mafraq and Madaba. Confirmed from news, tourism and producer pages (secondary sources); no official statistics."
  },
  {
   "id": "kz",
@@ -3378,6 +3078,295 @@
   ]
  },
  {
+  "id": "ke",
+  "iso2": "KE",
+  "name": {
+   "local": "Kenya",
+   "en": "Kenya"
+  },
+  "status": "wine",
+  "world": "new",
+  "oiv": {
+   "listed": true,
+   "oiv_name": "Kenya",
+   "wine_production_khl": {
+    "value": null,
+    "note": "No positive value in the OIV database 1995-2025"
+   },
+   "vineyard_area_ha": {
+    "value": null,
+    "note": "No positive value in the OIV database 1995-2025"
+   }
+  },
+  "region_register": {
+   "status": "pending",
+   "note": "National register or regulator; Wikipedia/Wikidata only as flagged secondary source when no official register exists"
+  },
+  "sources": [
+   {
+    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+    "title": "OIV Statistical Database (wine production, vineyard surface area)",
+    "publisher": "International Organisation of Vine and Wine (OIV)",
+    "accessed": "2026-12-10",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Property:P1705",
+    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
+    "publisher": "Wikidata",
+    "accessed": "2026-12-10",
+    "tier": "secondary",
+    "note": "Used only for the endonym display name"
+   },
+   {
+    "url": "https://www.businessdailyafrica.com/bd/lifestyle/kenya-makes-its-mark-in-wine-making-market--2003276",
+    "title": "Producer evidence: Leleshwa (Rift Valley Winery), Naivasha",
+    "publisher": "Business Daily Africa",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://theeastafrican.co.ke/tea/magazine/drink-eat-and-be-merry-at-leleshwa-1411622",
+    "title": "Producer evidence: Leleshwa (Rift Valley Winery), Naivasha",
+    "publisher": "The East African",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
+   }
+  ],
+  "status_note": "OIV records no wine production. Grape wine is made today by named producers: Leleshwa (Rift Valley Winery), Naivasha. Confirmed from news, tourism and producer pages (secondary sources); no official statistics."
+ },
+ {
+  "id": "xk",
+  "iso2": "XK",
+  "name": {
+   "local": "Kosovë / Косово",
+   "en": "Kosovo"
+  },
+  "status": "wine",
+  "world": "old",
+  "oiv": {
+   "listed": false,
+   "wine_production_khl": {
+    "value": null,
+    "note": "No positive value in the OIV database 1995-2025"
+   },
+   "vineyard_area_ha": {
+    "value": null,
+    "note": "No positive value in the OIV database 1995-2025"
+   }
+  },
+  "region_register": {
+   "status": "pending",
+   "note": "National register or regulator; Wikipedia/Wikidata only as flagged secondary source when no official register exists"
+  },
+  "sources": [
+   {
+    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+    "title": "OIV Statistical Database (wine production, vineyard surface area)",
+    "publisher": "International Organisation of Vine and Wine (OIV)",
+    "accessed": "2026-12-10",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Property:P1705",
+    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
+    "publisher": "Wikidata",
+    "accessed": "2026-12-10",
+    "tier": "secondary",
+    "note": "Used only for the endonym display name"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Stone_Castle_(Kosovan_winery)",
+    "title": "Producer evidence: Stone Castle and others, Rahovec valley",
+    "publisher": "Wikipedia",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://theworld.org/stories/2013/08/15/kosovo-trying-cultivate-reputation-burgeoning-wine-making-location",
+    "title": "Producer evidence: Stone Castle and others, Rahovec valley",
+    "publisher": "The World (PRI)",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
+   }
+  ],
+  "status_note": "OIV records no wine production. Grape wine is made today by named producers: Stone Castle and others, Rahovec valley. Confirmed from news, tourism and producer pages (secondary sources); no official statistics.",
+  "political_note": "Kosovo declared independence in 2008; recognised by many but not all UN member states. Not listed separately in OIV statistics."
+ },
+ {
+  "id": "kw",
+  "iso2": "KW",
+  "name": {
+   "local": "الكويت",
+   "en": "Kuwait"
+  },
+  "status": "viticulture_only",
+  "world": "new",
+  "oiv": {
+   "listed": true,
+   "oiv_name": "Kuwait",
+   "wine_production_khl": {
+    "value": null,
+    "note": "No positive value in the OIV database 1995-2025"
+   },
+   "vineyard_area_ha": {
+    "value": 23.0,
+    "unit": "ha",
+    "year": 2025,
+    "sources": [
+     {
+      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+      "title": "OIV Statistical Database (wine production, vineyard surface area)",
+      "publisher": "International Organisation of Vine and Wine (OIV)",
+      "accessed": "2026-12-10",
+      "tier": "official"
+     }
+    ]
+   }
+  },
+  "region_register": {
+   "status": "none_exists",
+   "note": "No wine appellation system: OIV records no wine production."
+  },
+  "sources": [
+   {
+    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+    "title": "OIV Statistical Database (wine production, vineyard surface area)",
+    "publisher": "International Organisation of Vine and Wine (OIV)",
+    "accessed": "2026-12-10",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Property:P1705",
+    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
+    "publisher": "Wikidata",
+    "accessed": "2026-12-10",
+    "tier": "secondary",
+    "note": "Used only for the endonym display name"
+   }
+  ],
+  "status_note": "OIV records vineyard surface area but no wine production (vineyards are mainly table/dried grapes)."
+ },
+ {
+  "id": "kg",
+  "iso2": "KG",
+  "name": {
+   "local": "Кыргызстан",
+   "en": "Kyrgyzstan"
+  },
+  "status": "wine",
+  "world": "new",
+  "oiv": {
+   "listed": true,
+   "oiv_name": "Kyrgyzstan",
+   "wine_production_khl": {
+    "value": 30.0,
+    "unit": "1000 hl",
+    "year": 2024,
+    "sources": [
+     {
+      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+      "title": "OIV Statistical Database (wine production, vineyard surface area)",
+      "publisher": "International Organisation of Vine and Wine (OIV)",
+      "accessed": "2026-12-10",
+      "tier": "official"
+     }
+    ]
+   },
+   "vineyard_area_ha": {
+    "value": 2843.0,
+    "unit": "ha",
+    "year": 2025,
+    "sources": [
+     {
+      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+      "title": "OIV Statistical Database (wine production, vineyard surface area)",
+      "publisher": "International Organisation of Vine and Wine (OIV)",
+      "accessed": "2026-12-10",
+      "tier": "official"
+     }
+    ]
+   }
+  },
+  "region_register": {
+   "status": "pending",
+   "note": "National register or regulator; Wikipedia/Wikidata only as flagged secondary source when no official register exists"
+  },
+  "sources": [
+   {
+    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+    "title": "OIV Statistical Database (wine production, vineyard surface area)",
+    "publisher": "International Organisation of Vine and Wine (OIV)",
+    "accessed": "2026-12-10",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Property:P1705",
+    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
+    "publisher": "Wikidata",
+    "accessed": "2026-12-10",
+    "tier": "secondary",
+    "note": "Used only for the endonym display name"
+   }
+  ]
+ },
+ {
+  "id": "lv",
+  "iso2": "LV",
+  "name": {
+   "local": "Latvija",
+   "en": "Latvia"
+  },
+  "status": "wine",
+  "world": "old",
+  "oiv": {
+   "listed": true,
+   "oiv_name": "Latvia",
+   "wine_production_khl": {
+    "value": 24.0,
+    "unit": "1000 hl",
+    "year": 2025,
+    "sources": [
+     {
+      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+      "title": "OIV Statistical Database (wine production, vineyard surface area)",
+      "publisher": "International Organisation of Vine and Wine (OIV)",
+      "accessed": "2026-12-10",
+      "tier": "official"
+     }
+    ]
+   },
+   "vineyard_area_ha": {
+    "value": null,
+    "note": "No positive value in the OIV database 1995-2025"
+   }
+  },
+  "region_register": {
+   "status": "none_exists",
+   "registers": [
+    "EU eAmbrosia register of geographical indications (wine) - https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/"
+   ],
+   "note": "Checked: no wine PDO/PGI registered for this member state in eAmbrosia."
+  },
+  "sources": [
+   {
+    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+    "title": "OIV Statistical Database (wine production, vineyard surface area)",
+    "publisher": "International Organisation of Vine and Wine (OIV)",
+    "accessed": "2026-12-10",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Property:P1705",
+    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
+    "publisher": "Wikidata",
+    "accessed": "2026-12-10",
+    "tier": "secondary",
+    "note": "Used only for the endonym display name"
+   }
+  ]
+ },
+ {
   "id": "lb",
   "iso2": "LB",
   "name": {
@@ -3419,8 +3408,8 @@
    }
   },
   "region_register": {
-   "status": "pending",
-   "note": "National register or regulator; Wikipedia/Wikidata only as flagged secondary source when no official register exists"
+   "status": "none_exists",
+   "note": "No wine appellation law: the Union Vinicole du Liban (1997) is a producers' association without regulatory power. 4 wine-growing areas named in secondary sources (Bekaa Valley, Batroun, Mount Lebanon, Jezzine) are shown as approximate points."
   },
   "sources": [
    {
@@ -3441,13 +3430,67 @@
   ]
  },
  {
+  "id": "ly",
+  "iso2": "LY",
+  "name": {
+   "local": "ليبيا",
+   "en": "Libya"
+  },
+  "status": "viticulture_only",
+  "world": "old",
+  "oiv": {
+   "listed": true,
+   "oiv_name": "Libya",
+   "wine_production_khl": {
+    "value": null,
+    "note": "No positive value in the OIV database 1995-2025"
+   },
+   "vineyard_area_ha": {
+    "value": 8542.0,
+    "unit": "ha",
+    "year": 2025,
+    "sources": [
+     {
+      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+      "title": "OIV Statistical Database (wine production, vineyard surface area)",
+      "publisher": "International Organisation of Vine and Wine (OIV)",
+      "accessed": "2026-12-10",
+      "tier": "official"
+     }
+    ]
+   }
+  },
+  "region_register": {
+   "status": "none_exists",
+   "note": "No wine appellation system: OIV records no wine production."
+  },
+  "sources": [
+   {
+    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+    "title": "OIV Statistical Database (wine production, vineyard surface area)",
+    "publisher": "International Organisation of Vine and Wine (OIV)",
+    "accessed": "2026-12-10",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Property:P1705",
+    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
+    "publisher": "Wikidata",
+    "accessed": "2026-12-10",
+    "tier": "secondary",
+    "note": "Used only for the endonym display name"
+   }
+  ],
+  "status_note": "OIV records vineyard surface area but no wine production (vineyards are mainly table/dried grapes)."
+ },
+ {
   "id": "li",
   "iso2": "LI",
   "name": {
    "local": "Liechtenstein",
    "en": "Liechtenstein"
   },
-  "status": "wine_unverified",
+  "status": "wine",
   "world": "old",
   "oiv": {
    "listed": true,
@@ -3483,9 +3526,23 @@
     "accessed": "2026-12-10",
     "tier": "secondary",
     "note": "Used only for the endonym display name"
+   },
+   {
+    "url": "https://www.falstaff.com/en/wineries/hofkellerei-domaene-vaduz-stiftung-fuerst-liechtenstein",
+    "title": "Producer evidence: Hofkellerei des Fürsten von Liechtenstein (Herawingert, Vaduz) and other growers",
+    "publisher": "Falstaff",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://tourismus.li/index.php?id=590&L=1",
+    "title": "Producer evidence: Hofkellerei des Fürsten von Liechtenstein (Herawingert, Vaduz) and other growers",
+    "publisher": "Liechtenstein Marketing",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
    }
   ],
-  "status_note": "Named in the brief as wine-producing; OIV records no wine production. National source to be attached in Phase 4."
+  "status_note": "OIV records no wine production. Grape wine is made today by named producers: Hofkellerei des Fürsten von Liechtenstein (Herawingert, Vaduz) and other growers. Confirmed from news, tourism and producer pages (secondary sources); no official statistics."
  },
  {
   "id": "lt",
@@ -3626,308 +3683,6 @@
   ]
  },
  {
-  "id": "lv",
-  "iso2": "LV",
-  "name": {
-   "local": "Latvija",
-   "en": "Latvia"
-  },
-  "status": "wine",
-  "world": "old",
-  "oiv": {
-   "listed": true,
-   "oiv_name": "Latvia",
-   "wine_production_khl": {
-    "value": 24.0,
-    "unit": "1000 hl",
-    "year": 2025,
-    "sources": [
-     {
-      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-      "title": "OIV Statistical Database (wine production, vineyard surface area)",
-      "publisher": "International Organisation of Vine and Wine (OIV)",
-      "accessed": "2026-12-10",
-      "tier": "official"
-     }
-    ]
-   },
-   "vineyard_area_ha": {
-    "value": null,
-    "note": "No positive value in the OIV database 1995-2025"
-   }
-  },
-  "region_register": {
-   "status": "none_exists",
-   "registers": [
-    "EU eAmbrosia register of geographical indications (wine) - https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/"
-   ],
-   "note": "Checked: no wine PDO/PGI registered for this member state in eAmbrosia."
-  },
-  "sources": [
-   {
-    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-    "title": "OIV Statistical Database (wine production, vineyard surface area)",
-    "publisher": "International Organisation of Vine and Wine (OIV)",
-    "accessed": "2026-12-10",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.wikidata.org/wiki/Property:P1705",
-    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
-    "publisher": "Wikidata",
-    "accessed": "2026-12-10",
-    "tier": "secondary",
-    "note": "Used only for the endonym display name"
-   }
-  ]
- },
- {
-  "id": "ly",
-  "iso2": "LY",
-  "name": {
-   "local": "ليبيا",
-   "en": "Libya"
-  },
-  "status": "viticulture_only",
-  "world": "old",
-  "oiv": {
-   "listed": true,
-   "oiv_name": "Libya",
-   "wine_production_khl": {
-    "value": null,
-    "note": "No positive value in the OIV database 1995-2025"
-   },
-   "vineyard_area_ha": {
-    "value": 8542.0,
-    "unit": "ha",
-    "year": 2025,
-    "sources": [
-     {
-      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-      "title": "OIV Statistical Database (wine production, vineyard surface area)",
-      "publisher": "International Organisation of Vine and Wine (OIV)",
-      "accessed": "2026-12-10",
-      "tier": "official"
-     }
-    ]
-   }
-  },
-  "region_register": {
-   "status": "none_exists",
-   "note": "No wine appellation system: OIV records no wine production."
-  },
-  "sources": [
-   {
-    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-    "title": "OIV Statistical Database (wine production, vineyard surface area)",
-    "publisher": "International Organisation of Vine and Wine (OIV)",
-    "accessed": "2026-12-10",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.wikidata.org/wiki/Property:P1705",
-    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
-    "publisher": "Wikidata",
-    "accessed": "2026-12-10",
-    "tier": "secondary",
-    "note": "Used only for the endonym display name"
-   }
-  ],
-  "status_note": "OIV records vineyard surface area but no wine production (vineyards are mainly table/dried grapes)."
- },
- {
-  "id": "ma",
-  "iso2": "MA",
-  "name": {
-   "local": "ⵍⵎⵖⵔⵉⴱ / المغرب",
-   "en": "Morocco"
-  },
-  "status": "wine",
-  "world": "old",
-  "oiv": {
-   "listed": true,
-   "oiv_name": "Morocco",
-   "wine_production_khl": {
-    "value": 431.0,
-    "unit": "1000 hl",
-    "year": 2024,
-    "sources": [
-     {
-      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-      "title": "OIV Statistical Database (wine production, vineyard surface area)",
-      "publisher": "International Organisation of Vine and Wine (OIV)",
-      "accessed": "2026-12-10",
-      "tier": "official"
-     }
-    ]
-   },
-   "vineyard_area_ha": {
-    "value": 43034.0,
-    "unit": "ha",
-    "year": 2025,
-    "sources": [
-     {
-      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-      "title": "OIV Statistical Database (wine production, vineyard surface area)",
-      "publisher": "International Organisation of Vine and Wine (OIV)",
-      "accessed": "2026-12-10",
-      "tier": "official"
-     }
-    ]
-   }
-  },
-  "region_register": {
-   "status": "pending",
-   "note": "National register or regulator; Wikipedia/Wikidata only as flagged secondary source when no official register exists"
-  },
-  "sources": [
-   {
-    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-    "title": "OIV Statistical Database (wine production, vineyard surface area)",
-    "publisher": "International Organisation of Vine and Wine (OIV)",
-    "accessed": "2026-12-10",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.wikidata.org/wiki/Property:P1705",
-    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
-    "publisher": "Wikidata",
-    "accessed": "2026-12-10",
-    "tier": "secondary",
-    "note": "Used only for the endonym display name"
-   }
-  ]
- },
- {
-  "id": "md",
-  "iso2": "MD",
-  "name": {
-   "local": "Republica Moldova",
-   "en": "Moldova"
-  },
-  "status": "wine",
-  "world": "old",
-  "oiv": {
-   "listed": true,
-   "oiv_name": "Moldova",
-   "wine_production_khl": {
-    "value": 1785.0,
-    "unit": "1000 hl",
-    "year": 2025,
-    "sources": [
-     {
-      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-      "title": "OIV Statistical Database (wine production, vineyard surface area)",
-      "publisher": "International Organisation of Vine and Wine (OIV)",
-      "accessed": "2026-12-10",
-      "tier": "official"
-     }
-    ]
-   },
-   "vineyard_area_ha": {
-    "value": 109700.0,
-    "unit": "ha",
-    "year": 2025,
-    "sources": [
-     {
-      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-      "title": "OIV Statistical Database (wine production, vineyard surface area)",
-      "publisher": "International Organisation of Vine and Wine (OIV)",
-      "accessed": "2026-12-10",
-      "tier": "official"
-     }
-    ]
-   }
-  },
-  "region_register": {
-   "status": "official_partial",
-   "registers": [
-    "UK GI register (DEFRA), wine GIs protected in the UK"
-   ],
-   "note": "6 wine GIs as protected in the UK (trade agreements). ONVV / AGEPI PGI register (Codru, Ștefan Vodă, Valul lui Traian, Divin)"
-  },
-  "sources": [
-   {
-    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-    "title": "OIV Statistical Database (wine production, vineyard surface area)",
-    "publisher": "International Organisation of Vine and Wine (OIV)",
-    "accessed": "2026-12-10",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.wikidata.org/wiki/Property:P1705",
-    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
-    "publisher": "Wikidata",
-    "accessed": "2026-12-10",
-    "tier": "secondary",
-    "note": "Used only for the endonym display name"
-   }
-  ]
- },
- {
-  "id": "me",
-  "iso2": "ME",
-  "name": {
-   "local": "Montenegro",
-   "en": "Montenegro"
-  },
-  "status": "wine",
-  "world": "old",
-  "oiv": {
-   "listed": true,
-   "oiv_name": "Montenegro",
-   "wine_production_khl": {
-    "value": 101.0,
-    "unit": "1000 hl",
-    "year": 2024,
-    "sources": [
-     {
-      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-      "title": "OIV Statistical Database (wine production, vineyard surface area)",
-      "publisher": "International Organisation of Vine and Wine (OIV)",
-      "accessed": "2026-12-10",
-      "tier": "official"
-     }
-    ]
-   },
-   "vineyard_area_ha": {
-    "value": 2561.0,
-    "unit": "ha",
-    "year": 2025,
-    "sources": [
-     {
-      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-      "title": "OIV Statistical Database (wine production, vineyard surface area)",
-      "publisher": "International Organisation of Vine and Wine (OIV)",
-      "accessed": "2026-12-10",
-      "tier": "official"
-     }
-    ]
-   }
-  },
-  "region_register": {
-   "status": "pending",
-   "note": "National register or regulator; Wikipedia/Wikidata only as flagged secondary source when no official register exists"
-  },
-  "sources": [
-   {
-    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-    "title": "OIV Statistical Database (wine production, vineyard surface area)",
-    "publisher": "International Organisation of Vine and Wine (OIV)",
-    "accessed": "2026-12-10",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.wikidata.org/wiki/Property:P1705",
-    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
-    "publisher": "Wikidata",
-    "accessed": "2026-12-10",
-    "tier": "secondary",
-    "note": "Used only for the endonym display name"
-   }
-  ]
- },
- {
   "id": "mg",
   "iso2": "MG",
   "name": {
@@ -3966,173 +3721,6 @@
       "tier": "official"
      }
     ]
-   }
-  },
-  "region_register": {
-   "status": "pending",
-   "note": "National register or regulator; Wikipedia/Wikidata only as flagged secondary source when no official register exists"
-  },
-  "sources": [
-   {
-    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-    "title": "OIV Statistical Database (wine production, vineyard surface area)",
-    "publisher": "International Organisation of Vine and Wine (OIV)",
-    "accessed": "2026-12-10",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.wikidata.org/wiki/Property:P1705",
-    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
-    "publisher": "Wikidata",
-    "accessed": "2026-12-10",
-    "tier": "secondary",
-    "note": "Used only for the endonym display name"
-   }
-  ]
- },
- {
-  "id": "mk",
-  "iso2": "MK",
-  "name": {
-   "local": "Северна Македонија / Maqedonia e Veriut",
-   "en": "North Macedonia"
-  },
-  "status": "wine",
-  "world": "old",
-  "oiv": {
-   "listed": true,
-   "oiv_name": "Republic of North Macedonia",
-   "wine_production_khl": {
-    "value": 867.0,
-    "unit": "1000 hl",
-    "year": 2024,
-    "sources": [
-     {
-      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-      "title": "OIV Statistical Database (wine production, vineyard surface area)",
-      "publisher": "International Organisation of Vine and Wine (OIV)",
-      "accessed": "2026-12-10",
-      "tier": "official"
-     }
-    ]
-   },
-   "vineyard_area_ha": {
-    "value": 23149.0,
-    "unit": "ha",
-    "year": 2025,
-    "sources": [
-     {
-      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-      "title": "OIV Statistical Database (wine production, vineyard surface area)",
-      "publisher": "International Organisation of Vine and Wine (OIV)",
-      "accessed": "2026-12-10",
-      "tier": "official"
-     }
-    ]
-   }
-  },
-  "region_register": {
-   "status": "pending",
-   "note": "National register or regulator; Wikipedia/Wikidata only as flagged secondary source when no official register exists"
-  },
-  "sources": [
-   {
-    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-    "title": "OIV Statistical Database (wine production, vineyard surface area)",
-    "publisher": "International Organisation of Vine and Wine (OIV)",
-    "accessed": "2026-12-10",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.wikidata.org/wiki/Property:P1705",
-    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
-    "publisher": "Wikidata",
-    "accessed": "2026-12-10",
-    "tier": "secondary",
-    "note": "Used only for the endonym display name"
-   },
-   {
-    "url": "https://treaties.un.org/Pages/showDetails.aspx?objid=0800000280514bb9",
-    "title": "Final Agreement for the settlement of the differences ... (Prespa Agreement), in force 12 Feb 2019",
-    "publisher": "United Nations Treaty Collection",
-    "tier": "official",
-    "accessed": "2026-12-11"
-   }
-  ]
- },
- {
-  "id": "mm",
-  "iso2": "MM",
-  "name": {
-   "local": "မြန်မာ",
-   "en": "Myanmar"
-  },
-  "status": "wine_unverified",
-  "world": "new",
-  "oiv": {
-   "listed": true,
-   "oiv_name": "Myanmar",
-   "wine_production_khl": {
-    "value": null,
-    "note": "No positive value in the OIV database 1995-2025"
-   },
-   "vineyard_area_ha": {
-    "value": null,
-    "note": "No positive value in the OIV database 1995-2025"
-   }
-  },
-  "region_register": {
-   "status": "pending",
-   "note": "National register or regulator; Wikipedia/Wikidata only as flagged secondary source when no official register exists"
-  },
-  "sources": [
-   {
-    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-    "title": "OIV Statistical Database (wine production, vineyard surface area)",
-    "publisher": "International Organisation of Vine and Wine (OIV)",
-    "accessed": "2026-12-10",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.wikidata.org/wiki/Property:P1705",
-    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
-    "publisher": "Wikidata",
-    "accessed": "2026-12-10",
-    "tier": "secondary",
-    "note": "Used only for the endonym display name"
-   }
-  ],
-  "status_note": "Named in the brief as wine-producing; OIV records no wine production. National source to be attached in Phase 4."
- },
- {
-  "id": "mn",
-  "iso2": "MN",
-  "name": {
-   "local": "Монгол Улс",
-   "en": "Mongolia"
-  },
-  "status": "wine",
-  "world": "new",
-  "oiv": {
-   "listed": true,
-   "oiv_name": "Mongolia",
-   "wine_production_khl": {
-    "value": 3.0,
-    "unit": "1000 hl",
-    "year": 2024,
-    "sources": [
-     {
-      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-      "title": "OIV Statistical Database (wine production, vineyard surface area)",
-      "publisher": "International Organisation of Vine and Wine (OIV)",
-      "accessed": "2026-12-10",
-      "tier": "official"
-     }
-    ]
-   },
-   "vineyard_area_ha": {
-    "value": null,
-    "note": "No positive value in the OIV database 1995-2025"
    }
   },
   "region_register": {
@@ -4346,13 +3934,316 @@
   ]
  },
  {
+  "id": "md",
+  "iso2": "MD",
+  "name": {
+   "local": "Republica Moldova",
+   "en": "Moldova"
+  },
+  "status": "wine",
+  "world": "old",
+  "oiv": {
+   "listed": true,
+   "oiv_name": "Moldova",
+   "wine_production_khl": {
+    "value": 1785.0,
+    "unit": "1000 hl",
+    "year": 2025,
+    "sources": [
+     {
+      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+      "title": "OIV Statistical Database (wine production, vineyard surface area)",
+      "publisher": "International Organisation of Vine and Wine (OIV)",
+      "accessed": "2026-12-10",
+      "tier": "official"
+     }
+    ]
+   },
+   "vineyard_area_ha": {
+    "value": 109700.0,
+    "unit": "ha",
+    "year": 2025,
+    "sources": [
+     {
+      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+      "title": "OIV Statistical Database (wine production, vineyard surface area)",
+      "publisher": "International Organisation of Vine and Wine (OIV)",
+      "accessed": "2026-12-10",
+      "tier": "official"
+     }
+    ]
+   }
+  },
+  "region_register": {
+   "status": "official_loaded",
+   "registers": [
+    "AGEPI national register of appellations of origin and geographical indications - http://www.db.agepi.md/GeogrIndications/SearchGI.aspx"
+   ],
+   "note": "7 wine names: DOP Romăneşti, Ciumai, Dealul Craveţ, Tigheci; IGP Codru, Valul lui Traian, Ştefan Vodă (Divin IGP is a brandy). Grapes from the single documents; locations approximate."
+  },
+  "sources": [
+   {
+    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+    "title": "OIV Statistical Database (wine production, vineyard surface area)",
+    "publisher": "International Organisation of Vine and Wine (OIV)",
+    "accessed": "2026-12-10",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Property:P1705",
+    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
+    "publisher": "Wikidata",
+    "accessed": "2026-12-10",
+    "tier": "secondary",
+    "note": "Used only for the endonym display name"
+   }
+  ]
+ },
+ {
+  "id": "mn",
+  "iso2": "MN",
+  "name": {
+   "local": "Монгол Улс",
+   "en": "Mongolia"
+  },
+  "status": "wine",
+  "world": "new",
+  "oiv": {
+   "listed": true,
+   "oiv_name": "Mongolia",
+   "wine_production_khl": {
+    "value": 3.0,
+    "unit": "1000 hl",
+    "year": 2024,
+    "sources": [
+     {
+      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+      "title": "OIV Statistical Database (wine production, vineyard surface area)",
+      "publisher": "International Organisation of Vine and Wine (OIV)",
+      "accessed": "2026-12-10",
+      "tier": "official"
+     }
+    ]
+   },
+   "vineyard_area_ha": {
+    "value": null,
+    "note": "No positive value in the OIV database 1995-2025"
+   }
+  },
+  "region_register": {
+   "status": "pending",
+   "note": "National register or regulator; Wikipedia/Wikidata only as flagged secondary source when no official register exists"
+  },
+  "sources": [
+   {
+    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+    "title": "OIV Statistical Database (wine production, vineyard surface area)",
+    "publisher": "International Organisation of Vine and Wine (OIV)",
+    "accessed": "2026-12-10",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Property:P1705",
+    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
+    "publisher": "Wikidata",
+    "accessed": "2026-12-10",
+    "tier": "secondary",
+    "note": "Used only for the endonym display name"
+   }
+  ]
+ },
+ {
+  "id": "me",
+  "iso2": "ME",
+  "name": {
+   "local": "Montenegro",
+   "en": "Montenegro"
+  },
+  "status": "wine",
+  "world": "old",
+  "oiv": {
+   "listed": true,
+   "oiv_name": "Montenegro",
+   "wine_production_khl": {
+    "value": 101.0,
+    "unit": "1000 hl",
+    "year": 2024,
+    "sources": [
+     {
+      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+      "title": "OIV Statistical Database (wine production, vineyard surface area)",
+      "publisher": "International Organisation of Vine and Wine (OIV)",
+      "accessed": "2026-12-10",
+      "tier": "official"
+     }
+    ]
+   },
+   "vineyard_area_ha": {
+    "value": 2561.0,
+    "unit": "ha",
+    "year": 2025,
+    "sources": [
+     {
+      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+      "title": "OIV Statistical Database (wine production, vineyard surface area)",
+      "publisher": "International Organisation of Vine and Wine (OIV)",
+      "accessed": "2026-12-10",
+      "tier": "official"
+     }
+    ]
+   }
+  },
+  "region_register": {
+   "status": "pending",
+   "note": "National register or regulator; Wikipedia/Wikidata only as flagged secondary source when no official register exists"
+  },
+  "sources": [
+   {
+    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+    "title": "OIV Statistical Database (wine production, vineyard surface area)",
+    "publisher": "International Organisation of Vine and Wine (OIV)",
+    "accessed": "2026-12-10",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Property:P1705",
+    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
+    "publisher": "Wikidata",
+    "accessed": "2026-12-10",
+    "tier": "secondary",
+    "note": "Used only for the endonym display name"
+   }
+  ]
+ },
+ {
+  "id": "ma",
+  "iso2": "MA",
+  "name": {
+   "local": "ⵍⵎⵖⵔⵉⴱ / المغرب",
+   "en": "Morocco"
+  },
+  "status": "wine",
+  "world": "old",
+  "oiv": {
+   "listed": true,
+   "oiv_name": "Morocco",
+   "wine_production_khl": {
+    "value": 431.0,
+    "unit": "1000 hl",
+    "year": 2024,
+    "sources": [
+     {
+      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+      "title": "OIV Statistical Database (wine production, vineyard surface area)",
+      "publisher": "International Organisation of Vine and Wine (OIV)",
+      "accessed": "2026-12-10",
+      "tier": "official"
+     }
+    ]
+   },
+   "vineyard_area_ha": {
+    "value": 43034.0,
+    "unit": "ha",
+    "year": 2025,
+    "sources": [
+     {
+      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+      "title": "OIV Statistical Database (wine production, vineyard surface area)",
+      "publisher": "International Organisation of Vine and Wine (OIV)",
+      "accessed": "2026-12-10",
+      "tier": "official"
+     }
+    ]
+   }
+  },
+  "region_register": {
+   "status": "pending",
+   "note": "National register or regulator; Wikipedia/Wikidata only as flagged secondary source when no official register exists"
+  },
+  "sources": [
+   {
+    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+    "title": "OIV Statistical Database (wine production, vineyard surface area)",
+    "publisher": "International Organisation of Vine and Wine (OIV)",
+    "accessed": "2026-12-10",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Property:P1705",
+    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
+    "publisher": "Wikidata",
+    "accessed": "2026-12-10",
+    "tier": "secondary",
+    "note": "Used only for the endonym display name"
+   }
+  ]
+ },
+ {
+  "id": "mm",
+  "iso2": "MM",
+  "name": {
+   "local": "မြန်မာ",
+   "en": "Myanmar"
+  },
+  "status": "wine",
+  "world": "new",
+  "oiv": {
+   "listed": true,
+   "oiv_name": "Myanmar",
+   "wine_production_khl": {
+    "value": null,
+    "note": "No positive value in the OIV database 1995-2025"
+   },
+   "vineyard_area_ha": {
+    "value": null,
+    "note": "No positive value in the OIV database 1995-2025"
+   }
+  },
+  "region_register": {
+   "status": "pending",
+   "note": "National register or regulator; Wikipedia/Wikidata only as flagged secondary source when no official register exists"
+  },
+  "sources": [
+   {
+    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+    "title": "OIV Statistical Database (wine production, vineyard surface area)",
+    "publisher": "International Organisation of Vine and Wine (OIV)",
+    "accessed": "2026-12-10",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Property:P1705",
+    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
+    "publisher": "Wikidata",
+    "accessed": "2026-12-10",
+    "tier": "secondary",
+    "note": "Used only for the endonym display name"
+   },
+   {
+    "url": "https://www.frontiermyanmar.net/en/winemakers-in-the-hills/",
+    "title": "Producer evidence: Red Mountain Estate (Nyaungshwe) and Aythaya (Taunggyi), Shan State",
+    "publisher": "Frontier Myanmar",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://www.irrawaddy.com/burma/magazine-culture/growing-grapes-golden-land.html",
+    "title": "Producer evidence: Red Mountain Estate (Nyaungshwe) and Aythaya (Taunggyi), Shan State",
+    "publisher": "The Irrawaddy",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
+   }
+  ],
+  "status_note": "OIV records no wine production. Grape wine is made today by named producers: Red Mountain Estate (Nyaungshwe) and Aythaya (Taunggyi), Shan State. Confirmed from news, tourism and producer pages (secondary sources); no official statistics."
+ },
+ {
   "id": "na",
   "iso2": "NA",
   "name": {
    "local": "Namibia",
    "en": "Namibia"
   },
-  "status": "wine_unverified",
+  "status": "wine",
   "world": "new",
   "oiv": {
    "listed": true,
@@ -4395,9 +4286,23 @@
     "accessed": "2026-12-10",
     "tier": "secondary",
     "note": "Used only for the endonym display name"
+   },
+   {
+    "url": "https://www.namibian.com.na/arid-south-produces-world-class-wine/",
+    "title": "Producer evidence: Neuras (Hardap) and Kristall Kellerei (Omaruru)",
+    "publisher": "The Namibian",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://www.lonelyplanet.com/points-of-interest/kristall-kellerei-winery/1345746",
+    "title": "Producer evidence: Neuras (Hardap) and Kristall Kellerei (Omaruru)",
+    "publisher": "Lonely Planet",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
    }
   ],
-  "status_note": "Named in the brief as wine-producing; OIV records no wine production. National source to be attached in Phase 4."
+  "status_note": "OIV records no wine production. Grape wine is made today by named producers: Neuras (Hardap) and Kristall Kellerei (Omaruru). Confirmed from news, tourism and producer pages (secondary sources); no official statistics."
  },
  {
   "id": "nl",
@@ -4472,50 +4377,6 @@
   ]
  },
  {
-  "id": "no",
-  "iso2": "NO",
-  "name": {
-   "local": "Noreg / Norge",
-   "en": "Norway"
-  },
-  "status": "wine_unverified",
-  "world": "old",
-  "oiv": {
-   "listed": true,
-   "oiv_name": "Norway",
-   "wine_production_khl": {
-    "value": null,
-    "note": "No positive value in the OIV database 1995-2025"
-   },
-   "vineyard_area_ha": {
-    "value": null,
-    "note": "No positive value in the OIV database 1995-2025"
-   }
-  },
-  "region_register": {
-   "status": "pending",
-   "note": "National register or regulator; Wikipedia/Wikidata only as flagged secondary source when no official register exists"
-  },
-  "sources": [
-   {
-    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-    "title": "OIV Statistical Database (wine production, vineyard surface area)",
-    "publisher": "International Organisation of Vine and Wine (OIV)",
-    "accessed": "2026-12-10",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.wikidata.org/wiki/Property:P1705",
-    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
-    "publisher": "Wikidata",
-    "accessed": "2026-12-10",
-    "tier": "secondary",
-    "note": "Used only for the endonym display name"
-   }
-  ],
-  "status_note": "Named in the brief as wine-producing; OIV records no wine production. National source to be attached in Phase 4."
- },
- {
   "id": "nz",
   "iso2": "NZ",
   "name": {
@@ -4581,6 +4442,257 @@
   ]
  },
  {
+  "id": "mk",
+  "iso2": "MK",
+  "name": {
+   "local": "Северна Македонија / Maqedonia e Veriut",
+   "en": "North Macedonia"
+  },
+  "status": "wine",
+  "world": "old",
+  "oiv": {
+   "listed": true,
+   "oiv_name": "Republic of North Macedonia",
+   "wine_production_khl": {
+    "value": 867.0,
+    "unit": "1000 hl",
+    "year": 2024,
+    "sources": [
+     {
+      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+      "title": "OIV Statistical Database (wine production, vineyard surface area)",
+      "publisher": "International Organisation of Vine and Wine (OIV)",
+      "accessed": "2026-12-10",
+      "tier": "official"
+     }
+    ]
+   },
+   "vineyard_area_ha": {
+    "value": 23149.0,
+    "unit": "ha",
+    "year": 2025,
+    "sources": [
+     {
+      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+      "title": "OIV Statistical Database (wine production, vineyard surface area)",
+      "publisher": "International Organisation of Vine and Wine (OIV)",
+      "accessed": "2026-12-10",
+      "tier": "official"
+     }
+    ]
+   }
+  },
+  "region_register": {
+   "status": "pending",
+   "note": "National register or regulator; Wikipedia/Wikidata only as flagged secondary source when no official register exists"
+  },
+  "sources": [
+   {
+    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+    "title": "OIV Statistical Database (wine production, vineyard surface area)",
+    "publisher": "International Organisation of Vine and Wine (OIV)",
+    "accessed": "2026-12-10",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Property:P1705",
+    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
+    "publisher": "Wikidata",
+    "accessed": "2026-12-10",
+    "tier": "secondary",
+    "note": "Used only for the endonym display name"
+   },
+   {
+    "url": "https://treaties.un.org/Pages/showDetails.aspx?objid=0800000280514bb9",
+    "title": "Final Agreement for the settlement of the differences ... (Prespa Agreement), in force 12 Feb 2019",
+    "publisher": "United Nations Treaty Collection",
+    "tier": "official",
+    "accessed": "2026-12-12"
+   }
+  ]
+ },
+ {
+  "id": "no",
+  "iso2": "NO",
+  "name": {
+   "local": "Noreg / Norge",
+   "en": "Norway"
+  },
+  "status": "wine",
+  "world": "old",
+  "oiv": {
+   "listed": true,
+   "oiv_name": "Norway",
+   "wine_production_khl": {
+    "value": null,
+    "note": "No positive value in the OIV database 1995-2025"
+   },
+   "vineyard_area_ha": {
+    "value": null,
+    "note": "No positive value in the OIV database 1995-2025"
+   }
+  },
+  "region_register": {
+   "status": "pending",
+   "note": "National register or regulator; Wikipedia/Wikidata only as flagged secondary source when no official register exists"
+  },
+  "sources": [
+   {
+    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+    "title": "OIV Statistical Database (wine production, vineyard surface area)",
+    "publisher": "International Organisation of Vine and Wine (OIV)",
+    "accessed": "2026-12-10",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Property:P1705",
+    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
+    "publisher": "Wikidata",
+    "accessed": "2026-12-10",
+    "tier": "secondary",
+    "note": "Used only for the endonym display name"
+   },
+   {
+    "url": "https://www.visittelemark.com/accommodation/lerkekaasa-vineyard-p545723",
+    "title": "Producer evidence: Lerkekåsa (Gvarv, Telemark), Baldervoll (Sogndal)",
+    "publisher": "Visit Telemark",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://www.hanen.no/en/bedrift/baldervoll-frukt-og-vingard/",
+    "title": "Producer evidence: Lerkekåsa (Gvarv, Telemark), Baldervoll (Sogndal)",
+    "publisher": "HANEN",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
+   }
+  ],
+  "status_note": "OIV records no wine production. Grape wine is made today by named producers: Lerkekåsa (Gvarv, Telemark), Baldervoll (Sogndal). Confirmed from news, tourism and producer pages (secondary sources); no official statistics."
+ },
+ {
+  "id": "pk",
+  "iso2": "PK",
+  "name": {
+   "local": "Pakistan / پاکستان",
+   "en": "Pakistan"
+  },
+  "status": "viticulture_only",
+  "world": "new",
+  "oiv": {
+   "listed": true,
+   "oiv_name": "Pakistan",
+   "wine_production_khl": {
+    "value": null,
+    "note": "No positive value in the OIV database 1995-2025"
+   },
+   "vineyard_area_ha": {
+    "value": 16340.0,
+    "unit": "ha",
+    "year": 2025,
+    "sources": [
+     {
+      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+      "title": "OIV Statistical Database (wine production, vineyard surface area)",
+      "publisher": "International Organisation of Vine and Wine (OIV)",
+      "accessed": "2026-12-10",
+      "tier": "official"
+     }
+    ]
+   }
+  },
+  "region_register": {
+   "status": "none_exists",
+   "note": "No wine appellation system: OIV records no wine production."
+  },
+  "sources": [
+   {
+    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+    "title": "OIV Statistical Database (wine production, vineyard surface area)",
+    "publisher": "International Organisation of Vine and Wine (OIV)",
+    "accessed": "2026-12-10",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Property:P1705",
+    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
+    "publisher": "Wikidata",
+    "accessed": "2026-12-10",
+    "tier": "secondary",
+    "note": "Used only for the endonym display name"
+   }
+  ],
+  "status_note": "OIV records vineyard surface area but no wine production (vineyards are mainly table/dried grapes)."
+ },
+ {
+  "id": "ps",
+  "iso2": "PS",
+  "name": {
+   "local": "دولة فلسطين",
+   "en": "Palestine"
+  },
+  "status": "wine",
+  "world": "old",
+  "oiv": {
+   "listed": true,
+   "oiv_name": "State of Palestine",
+   "wine_production_khl": {
+    "value": null,
+    "note": "No positive value in the OIV database 1995-2025"
+   },
+   "vineyard_area_ha": {
+    "value": 3470.0,
+    "unit": "ha",
+    "year": 2025,
+    "sources": [
+     {
+      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+      "title": "OIV Statistical Database (wine production, vineyard surface area)",
+      "publisher": "International Organisation of Vine and Wine (OIV)",
+      "accessed": "2026-12-10",
+      "tier": "official"
+     }
+    ]
+   }
+  },
+  "region_register": {
+   "status": "none_exists",
+   "note": "No wine appellation law. 2 producer sites (Cremisan near Bethlehem, Taybeh), from secondary sources, shown as approximate points."
+  },
+  "sources": [
+   {
+    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+    "title": "OIV Statistical Database (wine production, vineyard surface area)",
+    "publisher": "International Organisation of Vine and Wine (OIV)",
+    "accessed": "2026-12-10",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Property:P1705",
+    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
+    "publisher": "Wikidata",
+    "accessed": "2026-12-10",
+    "tier": "secondary",
+    "note": "Used only for the endonym display name"
+   },
+   {
+    "url": "https://ps.boell.org/en/2021/08/21/wine-palestine",
+    "title": "Producer evidence: Cremisan (Salesian monastery, Beit Jala near Bethlehem, since 1885) and Taybeh Winery (Taybeh, Ramallah)",
+    "publisher": "Heinrich Böll Stiftung Palestine",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Palestinian_wine",
+    "title": "Producer evidence: Cremisan (Salesian monastery, Beit Jala near Bethlehem, since 1885) and Taybeh Winery (Taybeh, Ramallah)",
+    "publisher": "Wikipedia",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
+   }
+  ],
+  "status_note": "OIV records no wine production. Grape wine is made today by named producers: Cremisan (Salesian monastery, Beit Jala near Bethlehem, since 1885) and Taybeh Winery (Taybeh, Ramallah). Confirmed from news, tourism and producer pages (secondary sources); no official statistics.",
+  "political_note": "State of Palestine; OIV lists it as 'State of Palestine'. Viticulture in Bethlehem governorate (Cremisan) and Ramallah governorate (Taybeh)."
+ },
+ {
   "id": "pa",
   "iso2": "PA",
   "name": {
@@ -4609,6 +4721,69 @@
    "vineyard_area_ha": {
     "value": null,
     "note": "No positive value in the OIV database 1995-2025"
+   }
+  },
+  "region_register": {
+   "status": "pending",
+   "note": "National register or regulator; Wikipedia/Wikidata only as flagged secondary source when no official register exists"
+  },
+  "sources": [
+   {
+    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+    "title": "OIV Statistical Database (wine production, vineyard surface area)",
+    "publisher": "International Organisation of Vine and Wine (OIV)",
+    "accessed": "2026-12-10",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Property:P1705",
+    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
+    "publisher": "Wikidata",
+    "accessed": "2026-12-10",
+    "tier": "secondary",
+    "note": "Used only for the endonym display name"
+   }
+  ]
+ },
+ {
+  "id": "py",
+  "iso2": "PY",
+  "name": {
+   "local": "Paraguái / Paraguay",
+   "en": "Paraguay"
+  },
+  "status": "wine",
+  "world": "new",
+  "oiv": {
+   "listed": true,
+   "oiv_name": "Paraguay",
+   "wine_production_khl": {
+    "value": 18.0,
+    "unit": "1000 hl",
+    "year": 2025,
+    "sources": [
+     {
+      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+      "title": "OIV Statistical Database (wine production, vineyard surface area)",
+      "publisher": "International Organisation of Vine and Wine (OIV)",
+      "accessed": "2026-12-10",
+      "tier": "official"
+     }
+    ]
+   },
+   "vineyard_area_ha": {
+    "value": 147.0,
+    "unit": "ha",
+    "year": 2025,
+    "sources": [
+     {
+      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+      "title": "OIV Statistical Database (wine production, vineyard surface area)",
+      "publisher": "International Organisation of Vine and Wine (OIV)",
+      "accessed": "2026-12-10",
+      "tier": "official"
+     }
+    ]
    }
   },
   "region_register": {
@@ -4697,58 +4872,13 @@
   ]
  },
  {
-  "id": "pf",
-  "iso2": "PF",
-  "name": {
-   "local": "Polynésie française",
-   "en": "French Polynesia"
-  },
-  "status": "wine_unverified",
-  "world": "new",
-  "oiv": {
-   "listed": true,
-   "oiv_name": "French Polynesia",
-   "wine_production_khl": {
-    "value": null,
-    "note": "No positive value in the OIV database 1995-2025"
-   },
-   "vineyard_area_ha": {
-    "value": null,
-    "note": "No positive value in the OIV database 1995-2025"
-   }
-  },
-  "region_register": {
-   "status": "pending",
-   "note": "National register or regulator; Wikipedia/Wikidata only as flagged secondary source when no official register exists"
-  },
-  "sources": [
-   {
-    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-    "title": "OIV Statistical Database (wine production, vineyard surface area)",
-    "publisher": "International Organisation of Vine and Wine (OIV)",
-    "accessed": "2026-12-10",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.wikidata.org/wiki/Property:P1705",
-    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
-    "publisher": "Wikidata",
-    "accessed": "2026-12-10",
-    "tier": "secondary",
-    "note": "Used only for the endonym display name"
-   }
-  ],
-  "status_note": "Named in the brief as wine-producing; OIV records no wine production. National source to be attached in Phase 4.",
-  "overseas_of": "FR"
- },
- {
   "id": "ph",
   "iso2": "PH",
   "name": {
    "local": "Philippines",
    "en": "Philippines"
   },
-  "status": "wine_unverified",
+  "status": "wine",
   "world": "new",
   "oiv": {
    "listed": true,
@@ -4791,63 +4921,23 @@
     "accessed": "2026-12-10",
     "tier": "secondary",
     "note": "Used only for the endonym display name"
-   }
-  ],
-  "status_note": "Named in the brief as wine-producing; OIV records no wine production. National source to be attached in Phase 4."
- },
- {
-  "id": "pk",
-  "iso2": "PK",
-  "name": {
-   "local": "Pakistan / پاکستان",
-   "en": "Pakistan"
-  },
-  "status": "viticulture_only",
-  "world": "new",
-  "oiv": {
-   "listed": true,
-   "oiv_name": "Pakistan",
-   "wine_production_khl": {
-    "value": null,
-    "note": "No positive value in the OIV database 1995-2025"
-   },
-   "vineyard_area_ha": {
-    "value": 16340.0,
-    "unit": "ha",
-    "year": 2025,
-    "sources": [
-     {
-      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-      "title": "OIV Statistical Database (wine production, vineyard surface area)",
-      "publisher": "International Organisation of Vine and Wine (OIV)",
-      "accessed": "2026-12-10",
-      "tier": "official"
-     }
-    ]
-   }
-  },
-  "region_register": {
-   "status": "none_exists",
-   "note": "No wine appellation system: OIV records no wine production."
-  },
-  "sources": [
-   {
-    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-    "title": "OIV Statistical Database (wine production, vineyard surface area)",
-    "publisher": "International Organisation of Vine and Wine (OIV)",
-    "accessed": "2026-12-10",
-    "tier": "official"
    },
    {
-    "url": "https://www.wikidata.org/wiki/Property:P1705",
-    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
-    "publisher": "Wikidata",
-    "accessed": "2026-12-10",
-    "tier": "secondary",
-    "note": "Used only for the endonym display name"
+    "url": "https://primer.com.ph/travel/2017/10/29/gapuz-grapes-farms-grape-picking-under-the-sun/",
+    "title": "Producer evidence: Gapuz Grapes Farm, Bauang, La Union (grape wine on sale)",
+    "publisher": "Primer",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://www.klook.com/en-PH/blog/exploring-grape-farms-la-union",
+    "title": "Producer evidence: Gapuz Grapes Farm, Bauang, La Union (grape wine on sale)",
+    "publisher": "Klook",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
    }
   ],
-  "status_note": "OIV records vineyard surface area but no wine production (vineyards are mainly table/dried grapes)."
+  "status_note": "OIV records no wine production. Grape wine is made today by named producers: Gapuz Grapes Farm, Bauang, La Union (grape wine on sale). Confirmed from news, tourism and producer pages (secondary sources); no official statistics."
  },
  {
   "id": "pl",
@@ -4904,61 +4994,6 @@
     "note": "Used only for the endonym display name"
    }
   ]
- },
- {
-  "id": "ps",
-  "iso2": "PS",
-  "name": {
-   "local": "دولة فلسطين",
-   "en": "Palestine"
-  },
-  "status": "wine_unverified",
-  "world": "old",
-  "oiv": {
-   "listed": true,
-   "oiv_name": "State of Palestine",
-   "wine_production_khl": {
-    "value": null,
-    "note": "No positive value in the OIV database 1995-2025"
-   },
-   "vineyard_area_ha": {
-    "value": 3470.0,
-    "unit": "ha",
-    "year": 2025,
-    "sources": [
-     {
-      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-      "title": "OIV Statistical Database (wine production, vineyard surface area)",
-      "publisher": "International Organisation of Vine and Wine (OIV)",
-      "accessed": "2026-12-10",
-      "tier": "official"
-     }
-    ]
-   }
-  },
-  "region_register": {
-   "status": "pending",
-   "note": "National register or regulator; Wikipedia/Wikidata only as flagged secondary source when no official register exists"
-  },
-  "sources": [
-   {
-    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-    "title": "OIV Statistical Database (wine production, vineyard surface area)",
-    "publisher": "International Organisation of Vine and Wine (OIV)",
-    "accessed": "2026-12-10",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.wikidata.org/wiki/Property:P1705",
-    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
-    "publisher": "Wikidata",
-    "accessed": "2026-12-10",
-    "tier": "secondary",
-    "note": "Used only for the endonym display name"
-   }
-  ],
-  "status_note": "Named in the brief as wine-producing; OIV records no wine production. National source to be attached in Phase 4.",
-  "political_note": "State of Palestine; OIV lists it as 'State of Palestine'. Viticulture in Bethlehem governorate (Cremisan) and Ramallah governorate (Taybeh)."
  },
  {
   "id": "pt",
@@ -5033,69 +5068,6 @@
   ]
  },
  {
-  "id": "py",
-  "iso2": "PY",
-  "name": {
-   "local": "Paraguái / Paraguay",
-   "en": "Paraguay"
-  },
-  "status": "wine",
-  "world": "new",
-  "oiv": {
-   "listed": true,
-   "oiv_name": "Paraguay",
-   "wine_production_khl": {
-    "value": 18.0,
-    "unit": "1000 hl",
-    "year": 2025,
-    "sources": [
-     {
-      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-      "title": "OIV Statistical Database (wine production, vineyard surface area)",
-      "publisher": "International Organisation of Vine and Wine (OIV)",
-      "accessed": "2026-12-10",
-      "tier": "official"
-     }
-    ]
-   },
-   "vineyard_area_ha": {
-    "value": 147.0,
-    "unit": "ha",
-    "year": 2025,
-    "sources": [
-     {
-      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-      "title": "OIV Statistical Database (wine production, vineyard surface area)",
-      "publisher": "International Organisation of Vine and Wine (OIV)",
-      "accessed": "2026-12-10",
-      "tier": "official"
-     }
-    ]
-   }
-  },
-  "region_register": {
-   "status": "pending",
-   "note": "National register or regulator; Wikipedia/Wikidata only as flagged secondary source when no official register exists"
-  },
-  "sources": [
-   {
-    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-    "title": "OIV Statistical Database (wine production, vineyard surface area)",
-    "publisher": "International Organisation of Vine and Wine (OIV)",
-    "accessed": "2026-12-10",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.wikidata.org/wiki/Property:P1705",
-    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
-    "publisher": "Wikidata",
-    "accessed": "2026-12-10",
-    "tier": "secondary",
-    "note": "Used only for the endonym display name"
-   }
-  ]
- },
- {
   "id": "qa",
   "iso2": "QA",
   "name": {
@@ -5150,34 +5122,24 @@
   "status_note": "OIV records vineyard surface area but no wine production (vineyards are mainly table/dried grapes)."
  },
  {
-  "id": "re",
-  "iso2": "RE",
+  "id": "cv",
+  "iso2": "CV",
   "name": {
-   "local": "La Réunion",
-   "en": "Réunion"
+   "local": "Cabo Verde / Kabu Verdi",
+   "en": "Republic of Cabo Verde"
   },
-  "status": "wine_unverified",
+  "status": "wine",
   "world": "new",
   "oiv": {
    "listed": true,
-   "oiv_name": "Reunion island",
+   "oiv_name": "Cabo Verde",
    "wine_production_khl": {
     "value": null,
     "note": "No positive value in the OIV database 1995-2025"
    },
    "vineyard_area_ha": {
-    "value": 41.0,
-    "unit": "ha",
-    "year": 2025,
-    "sources": [
-     {
-      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-      "title": "OIV Statistical Database (wine production, vineyard surface area)",
-      "publisher": "International Organisation of Vine and Wine (OIV)",
-      "accessed": "2026-12-10",
-      "tier": "official"
-     }
-    ]
+    "value": null,
+    "note": "No positive value in the OIV database 1995-2025"
    }
   },
   "region_register": {
@@ -5199,10 +5161,91 @@
     "accessed": "2026-12-10",
     "tier": "secondary",
     "note": "Used only for the endonym display name"
+   },
+   {
+    "url": "https://www.lonelyplanet.com/points-of-interest/cha-vinho-do-fogo/1555431",
+    "title": "Producer evidence: Chã das Caldeiras cooperative (Vinho do Fogo), Fogo island",
+    "publisher": "Lonely Planet",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://punchdrink.com/news/cape-verde-volcano-destroys-island-countrys-historic-vineyards/",
+    "title": "Producer evidence: Chã das Caldeiras cooperative (Vinho do Fogo), Fogo island",
+    "publisher": "PUNCH",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
    }
   ],
-  "status_note": "Named in the brief as wine-producing; OIV records no wine production. National source to be attached in Phase 4.",
-  "overseas_of": "FR"
+  "status_note": "OIV records no wine production. Grape wine is made today by named producers: Chã das Caldeiras cooperative (Vinho do Fogo), Fogo island. Confirmed from news, tourism and producer pages (secondary sources); no official statistics."
+ },
+ {
+  "id": "kr",
+  "iso2": "KR",
+  "name": {
+   "local": "대한민국",
+   "en": "Republic of Korea"
+  },
+  "status": "wine",
+  "world": "new",
+  "oiv": {
+   "listed": true,
+   "oiv_name": "Korea (the Republic of)",
+   "wine_production_khl": {
+    "value": null,
+    "note": "No positive value in the OIV database 1995-2025"
+   },
+   "vineyard_area_ha": {
+    "value": 15908.0,
+    "unit": "ha",
+    "year": 2025,
+    "sources": [
+     {
+      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+      "title": "OIV Statistical Database (wine production, vineyard surface area)",
+      "publisher": "International Organisation of Vine and Wine (OIV)",
+      "accessed": "2026-12-10",
+      "tier": "official"
+     }
+    ]
+   }
+  },
+  "region_register": {
+   "status": "pending",
+   "note": "National register or regulator; Wikipedia/Wikidata only as flagged secondary source when no official register exists. The only Korean GI in the UK 'wines' register (Gochang bokbunja-ju) is a black-raspberry wine, not grape wine, and is excluded."
+  },
+  "sources": [
+   {
+    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+    "title": "OIV Statistical Database (wine production, vineyard surface area)",
+    "publisher": "International Organisation of Vine and Wine (OIV)",
+    "accessed": "2026-12-10",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Property:P1705",
+    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
+    "publisher": "Wikidata",
+    "accessed": "2026-12-10",
+    "tier": "secondary",
+    "note": "Used only for the endonym display name"
+   },
+   {
+    "url": "https://www.koreajoongangdaily.com/lifestyle/taking-a-stroll-through-koreas-wine-country/11886245",
+    "title": "Producer evidence: Yeongdong wine area (many small wineries)",
+    "publisher": "Korea JoongAng Daily",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://www.koreatimes.co.kr/www/culture/2020/09/703_296584.html",
+    "title": "Producer evidence: Yeongdong wine area (many small wineries)",
+    "publisher": "The Korea Times",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
+   }
+  ],
+  "status_note": "OIV records no wine production. Grape wine is made today by named producers: Yeongdong wine area (many small wineries). Confirmed from news, tourism and producer pages (secondary sources); no official statistics."
  },
  {
   "id": "ro",
@@ -5277,72 +5320,6 @@
   ]
  },
  {
-  "id": "rs",
-  "iso2": "RS",
-  "name": {
-   "local": "Србија",
-   "en": "Serbia"
-  },
-  "status": "wine",
-  "world": "old",
-  "oiv": {
-   "listed": true,
-   "oiv_name": "Serbia",
-   "wine_production_khl": {
-    "value": 508.0,
-    "unit": "1000 hl",
-    "year": 2025,
-    "sources": [
-     {
-      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-      "title": "OIV Statistical Database (wine production, vineyard surface area)",
-      "publisher": "International Organisation of Vine and Wine (OIV)",
-      "accessed": "2026-12-10",
-      "tier": "official"
-     }
-    ]
-   },
-   "vineyard_area_ha": {
-    "value": 18201.0,
-    "unit": "ha",
-    "year": 2025,
-    "sources": [
-     {
-      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-      "title": "OIV Statistical Database (wine production, vineyard surface area)",
-      "publisher": "International Organisation of Vine and Wine (OIV)",
-      "accessed": "2026-12-10",
-      "tier": "official"
-     }
-    ]
-   }
-  },
-  "region_register": {
-   "status": "official_partial",
-   "registers": [
-    "UK GI register (DEFRA), wine GIs protected in the UK"
-   ],
-   "note": "81 wine GIs as protected in the UK (trade agreements). National register or regulator; Wikipedia/Wikidata only as flagged secondary source when no official register exists"
-  },
-  "sources": [
-   {
-    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-    "title": "OIV Statistical Database (wine production, vineyard surface area)",
-    "publisher": "International Organisation of Vine and Wine (OIV)",
-    "accessed": "2026-12-10",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.wikidata.org/wiki/Property:P1705",
-    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
-    "publisher": "Wikidata",
-    "accessed": "2026-12-10",
-    "tier": "secondary",
-    "note": "Used only for the endonym display name"
-   }
-  ]
- },
- {
   "id": "ru",
   "iso2": "RU",
   "name": {
@@ -5406,6 +5383,133 @@
   ]
  },
  {
+  "id": "re",
+  "iso2": "RE",
+  "name": {
+   "local": "La Réunion",
+   "en": "Réunion"
+  },
+  "status": "wine",
+  "world": "new",
+  "oiv": {
+   "listed": true,
+   "oiv_name": "Reunion island",
+   "wine_production_khl": {
+    "value": null,
+    "note": "No positive value in the OIV database 1995-2025"
+   },
+   "vineyard_area_ha": {
+    "value": 41.0,
+    "unit": "ha",
+    "year": 2025,
+    "sources": [
+     {
+      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+      "title": "OIV Statistical Database (wine production, vineyard surface area)",
+      "publisher": "International Organisation of Vine and Wine (OIV)",
+      "accessed": "2026-12-10",
+      "tier": "official"
+     }
+    ]
+   }
+  },
+  "region_register": {
+   "status": "pending",
+   "note": "National register or regulator; Wikipedia/Wikidata only as flagged secondary source when no official register exists"
+  },
+  "sources": [
+   {
+    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+    "title": "OIV Statistical Database (wine production, vineyard surface area)",
+    "publisher": "International Organisation of Vine and Wine (OIV)",
+    "accessed": "2026-12-10",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Property:P1705",
+    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
+    "publisher": "Wikidata",
+    "accessed": "2026-12-10",
+    "tier": "secondary",
+    "note": "Used only for the endonym display name"
+   },
+   {
+    "url": "https://en.reunion.fr/discover/gastronomy/drinks/the-main-local-drinks/cilaos-wine/",
+    "title": "Producer evidence: Chai de Cilaos cooperative, Cirque de Cilaos",
+    "publisher": "Île de La Réunion Tourisme",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://www.thedrinksbusiness.com/2014/04/reunion-island-a-french-wine-discovery/",
+    "title": "Producer evidence: Chai de Cilaos cooperative, Cirque de Cilaos",
+    "publisher": "The Drinks Business",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
+   }
+  ],
+  "status_note": "OIV records no wine production. Grape wine is made today by named producers: Chai de Cilaos cooperative, Cirque de Cilaos. Confirmed from news, tourism and producer pages (secondary sources); no official statistics.",
+  "overseas_of": "FR"
+ },
+ {
+  "id": "sm",
+  "iso2": "SM",
+  "name": {
+   "local": "San Marino",
+   "en": "San Marino"
+  },
+  "status": "wine",
+  "world": "old",
+  "oiv": {
+   "listed": true,
+   "oiv_name": "San Marino",
+   "wine_production_khl": {
+    "value": null,
+    "note": "No positive value in the OIV database 1995-2025"
+   },
+   "vineyard_area_ha": {
+    "value": null,
+    "note": "No positive value in the OIV database 1995-2025"
+   }
+  },
+  "region_register": {
+   "status": "pending",
+   "note": "National register or regulator; Wikipedia/Wikidata only as flagged secondary source when no official register exists"
+  },
+  "sources": [
+   {
+    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+    "title": "OIV Statistical Database (wine production, vineyard surface area)",
+    "publisher": "International Organisation of Vine and Wine (OIV)",
+    "accessed": "2026-12-10",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Property:P1705",
+    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
+    "publisher": "Wikidata",
+    "accessed": "2026-12-10",
+    "tier": "secondary",
+    "note": "Used only for the endonym display name"
+   },
+   {
+    "url": "https://glossary.wein.plus/san-marino",
+    "title": "Producer evidence: Cantina San Marino (Consorzio Vini Tipici di San Marino)",
+    "publisher": "wein.plus",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://bottleofitaly.com/en/cantine/consorzio-dei-vini-tipici-di-san-marino",
+    "title": "Producer evidence: Cantina San Marino (Consorzio Vini Tipici di San Marino)",
+    "publisher": "Bottle of Italy",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
+   }
+  ],
+  "status_note": "OIV records no wine production. Grape wine is made today by named producers: Cantina San Marino (Consorzio Vini Tipici di San Marino). Confirmed from news, tourism and producer pages (secondary sources); no official statistics."
+ },
+ {
   "id": "sa",
   "iso2": "SA",
   "name": {
@@ -5460,76 +5564,19 @@
   "status_note": "OIV records vineyard surface area but no wine production (vineyards are mainly table/dried grapes)."
  },
  {
-  "id": "se",
-  "iso2": "SE",
+  "id": "rs",
+  "iso2": "RS",
   "name": {
-   "local": "Sverige",
-   "en": "Sweden"
-  },
-  "status": "wine_unverified",
-  "world": "old",
-  "oiv": {
-   "listed": true,
-   "oiv_name": "Sweden",
-   "wine_production_khl": {
-    "value": null,
-    "note": "No positive value in the OIV database 1995-2025"
-   },
-   "vineyard_area_ha": {
-    "value": 150.0,
-    "unit": "ha",
-    "year": 2025,
-    "sources": [
-     {
-      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-      "title": "OIV Statistical Database (wine production, vineyard surface area)",
-      "publisher": "International Organisation of Vine and Wine (OIV)",
-      "accessed": "2026-12-10",
-      "tier": "official"
-     }
-    ]
-   }
-  },
-  "region_register": {
-   "status": "none_exists",
-   "registers": [
-    "EU eAmbrosia register of geographical indications (wine) - https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/"
-   ],
-   "note": "Checked: no wine PDO/PGI registered for this member state in eAmbrosia."
-  },
-  "sources": [
-   {
-    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-    "title": "OIV Statistical Database (wine production, vineyard surface area)",
-    "publisher": "International Organisation of Vine and Wine (OIV)",
-    "accessed": "2026-12-10",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.wikidata.org/wiki/Property:P1705",
-    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
-    "publisher": "Wikidata",
-    "accessed": "2026-12-10",
-    "tier": "secondary",
-    "note": "Used only for the endonym display name"
-   }
-  ],
-  "status_note": "Named in the brief as wine-producing; OIV records no wine production. National source to be attached in Phase 4."
- },
- {
-  "id": "si",
-  "iso2": "SI",
-  "name": {
-   "local": "Slovenija",
-   "en": "Slovenia"
+   "local": "Србија",
+   "en": "Serbia"
   },
   "status": "wine",
   "world": "old",
   "oiv": {
    "listed": true,
-   "oiv_name": "Slovenia",
+   "oiv_name": "Serbia",
    "wine_production_khl": {
-    "value": 485.0,
+    "value": 508.0,
     "unit": "1000 hl",
     "year": 2025,
     "sources": [
@@ -5543,7 +5590,7 @@
     ]
    },
    "vineyard_area_ha": {
-    "value": 14131.0,
+    "value": 18201.0,
     "unit": "ha",
     "year": 2025,
     "sources": [
@@ -5558,10 +5605,11 @@
    }
   },
   "region_register": {
-   "status": "official_loaded",
+   "status": "official_partial",
    "registers": [
-    "EU eAmbrosia register of geographical indications (wine) - https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/"
-   ]
+    "UK GI register (DEFRA), wine GIs protected in the UK"
+   ],
+   "note": "81 wine GIs as protected in the UK (trade agreements). National register or regulator; Wikipedia/Wikidata only as flagged secondary source when no official register exists"
   },
   "sources": [
    {
@@ -5578,13 +5626,6 @@
     "accessed": "2026-12-10",
     "tier": "secondary",
     "note": "Used only for the endonym display name"
-   },
-   {
-    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-    "title": "eAmbrosia - EU geographical indications register (wine)",
-    "publisher": "European Commission, DG AGRI",
-    "accessed": "2026-12-10",
-    "tier": "official"
    }
   ]
  },
@@ -5661,29 +5702,125 @@
   ]
  },
  {
-  "id": "sm",
-  "iso2": "SM",
+  "id": "si",
+  "iso2": "SI",
   "name": {
-   "local": "San Marino",
-   "en": "San Marino"
+   "local": "Slovenija",
+   "en": "Slovenia"
   },
-  "status": "wine_unverified",
+  "status": "wine",
   "world": "old",
   "oiv": {
    "listed": true,
-   "oiv_name": "San Marino",
+   "oiv_name": "Slovenia",
    "wine_production_khl": {
-    "value": null,
-    "note": "No positive value in the OIV database 1995-2025"
+    "value": 485.0,
+    "unit": "1000 hl",
+    "year": 2025,
+    "sources": [
+     {
+      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+      "title": "OIV Statistical Database (wine production, vineyard surface area)",
+      "publisher": "International Organisation of Vine and Wine (OIV)",
+      "accessed": "2026-12-10",
+      "tier": "official"
+     }
+    ]
    },
    "vineyard_area_ha": {
-    "value": null,
-    "note": "No positive value in the OIV database 1995-2025"
+    "value": 14131.0,
+    "unit": "ha",
+    "year": 2025,
+    "sources": [
+     {
+      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+      "title": "OIV Statistical Database (wine production, vineyard surface area)",
+      "publisher": "International Organisation of Vine and Wine (OIV)",
+      "accessed": "2026-12-10",
+      "tier": "official"
+     }
+    ]
    }
   },
   "region_register": {
-   "status": "pending",
-   "note": "National register or regulator; Wikipedia/Wikidata only as flagged secondary source when no official register exists"
+   "status": "official_loaded",
+   "registers": [
+    "EU eAmbrosia register of geographical indications (wine) - https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/"
+   ]
+  },
+  "sources": [
+   {
+    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+    "title": "OIV Statistical Database (wine production, vineyard surface area)",
+    "publisher": "International Organisation of Vine and Wine (OIV)",
+    "accessed": "2026-12-10",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Property:P1705",
+    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
+    "publisher": "Wikidata",
+    "accessed": "2026-12-10",
+    "tier": "secondary",
+    "note": "Used only for the endonym display name"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia - EU geographical indications register (wine)",
+    "publisher": "European Commission, DG AGRI",
+    "accessed": "2026-12-10",
+    "tier": "official"
+   }
+  ]
+ },
+ {
+  "id": "za",
+  "iso2": "ZA",
+  "name": {
+   "local": "South Africa / Suid-Afrika",
+   "en": "South Africa"
+  },
+  "status": "wine",
+  "world": "new",
+  "oiv": {
+   "listed": true,
+   "oiv_name": "South Africa",
+   "wine_production_khl": {
+    "value": 10204.0,
+    "unit": "1000 hl",
+    "year": 2025,
+    "sources": [
+     {
+      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+      "title": "OIV Statistical Database (wine production, vineyard surface area)",
+      "publisher": "International Organisation of Vine and Wine (OIV)",
+      "accessed": "2026-12-10",
+      "tier": "official"
+     }
+    ]
+   },
+   "vineyard_area_ha": {
+    "value": 108820.0,
+    "unit": "ha",
+    "year": 2025,
+    "sources": [
+     {
+      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+      "title": "OIV Statistical Database (wine production, vineyard surface area)",
+      "publisher": "International Organisation of Vine and Wine (OIV)",
+      "accessed": "2026-12-10",
+      "tier": "official"
+     }
+    ]
+   }
+  },
+  "region_register": {
+   "status": "official_partial",
+   "registers": [
+    "Production areas defined in terms of the Wine of Origin Scheme (Liquor Products Act 60 of 1989), February 2026 - published by Wines of South Africa (WOSA): https://www.wosa.co.za/The-Industry/Winegrowing-Areas/Winelands-of-South-Africa",
+    "UK GI register (DEFRA), wine GIs protected in the UK"
+   ],
+   "note": "Full Wine of Origin hierarchy: Greater Cape, 7 geographical units, Cape Coast, 6 regions, 32 districts and 102 wards. Taken from the list as published by WOSA (a trade body, so labelled secondary): the official SAWIS site (sawis.co.za) is blocked from this environment. No official WO boundaries were reachable; units show a point at their namesake place (GeoNames) or the province outline, both approximate."
   },
   "sources": [
    {
@@ -5701,8 +5838,189 @@
     "tier": "secondary",
     "note": "Used only for the endonym display name"
    }
+  ]
+ },
+ {
+  "id": "es",
+  "iso2": "ES",
+  "name": {
+   "local": "España",
+   "en": "Spain"
+  },
+  "status": "wine",
+  "world": "old",
+  "oiv": {
+   "listed": true,
+   "oiv_name": "Spain",
+   "wine_production_khl": {
+    "value": null,
+    "note": "No positive value in the OIV database"
+   },
+   "vineyard_area_ha": {
+    "value": null,
+    "note": "No positive value in the OIV database"
+   }
+  },
+  "region_register": {
+   "status": "official_loaded",
+   "registers": [
+    "eAmbrosia (EU register of geographical indications) - https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/"
+   ],
+   "note": "EU-registered PDOs and PGIs. Spanish quality tiers inside a PDO (Vino de Pago, Calificada) are not split out yet."
+  },
+  "sources": [
+   {
+    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+    "title": "OIV Statistical Database (wine production, vineyard surface area)",
+    "publisher": "International Organisation of Vine and Wine (OIV)",
+    "accessed": "2026-12-10",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "title": "Natural Earth 1:10m Admin 0 countries",
+    "publisher": "Natural Earth (public domain)",
+    "accessed": "2026-12-13",
+    "tier": "reference"
+   }
+  ]
+ },
+ {
+  "id": "se",
+  "iso2": "SE",
+  "name": {
+   "local": "Sverige",
+   "en": "Sweden"
+  },
+  "status": "wine",
+  "world": "old",
+  "oiv": {
+   "listed": true,
+   "oiv_name": "Sweden",
+   "wine_production_khl": {
+    "value": null,
+    "note": "No positive value in the OIV database 1995-2025"
+   },
+   "vineyard_area_ha": {
+    "value": 150.0,
+    "unit": "ha",
+    "year": 2025,
+    "sources": [
+     {
+      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+      "title": "OIV Statistical Database (wine production, vineyard surface area)",
+      "publisher": "International Organisation of Vine and Wine (OIV)",
+      "accessed": "2026-12-10",
+      "tier": "official"
+     }
+    ]
+   }
+  },
+  "region_register": {
+   "status": "none_exists",
+   "registers": [
+    "EU eAmbrosia register of geographical indications (wine) - https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/"
+   ],
+   "note": "Checked: no wine PDO/PGI registered for this member state in eAmbrosia."
+  },
+  "sources": [
+   {
+    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+    "title": "OIV Statistical Database (wine production, vineyard surface area)",
+    "publisher": "International Organisation of Vine and Wine (OIV)",
+    "accessed": "2026-12-10",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Property:P1705",
+    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
+    "publisher": "Wikidata",
+    "accessed": "2026-12-10",
+    "tier": "secondary",
+    "note": "Used only for the endonym display name"
+   },
+   {
+    "url": "https://www.jancisrobinson.com/articles/wine-scene-sweden",
+    "title": "Producer evidence: About 50-70 commercial vineyards, mostly in Skåne (e.g. Arilds Vingård)",
+    "publisher": "JancisRobinson.com",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://visitsweden.com/what-to-do/food-drink/swedish-wine-and-vineyards/",
+    "title": "Producer evidence: About 50-70 commercial vineyards, mostly in Skåne (e.g. Arilds Vingård)",
+    "publisher": "Visit Sweden",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
+   }
   ],
-  "status_note": "Named in the brief as wine-producing; OIV records no wine production. National source to be attached in Phase 4."
+  "status_note": "OIV records no wine production. Grape wine is made today by named producers: About 50-70 commercial vineyards, mostly in Skåne (e.g. Arilds Vingård). Confirmed from news, tourism and producer pages (secondary sources); no official statistics."
+ },
+ {
+  "id": "ch",
+  "iso2": "CH",
+  "name": {
+   "local": "Schweiz / Suisse / Svizzera / Svizra",
+   "en": "Switzerland"
+  },
+  "status": "wine",
+  "world": "old",
+  "oiv": {
+   "listed": true,
+   "oiv_name": "Switzerland",
+   "wine_production_khl": {
+    "value": 820.0,
+    "unit": "1000 hl",
+    "year": 2025,
+    "sources": [
+     {
+      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+      "title": "OIV Statistical Database (wine production, vineyard surface area)",
+      "publisher": "International Organisation of Vine and Wine (OIV)",
+      "accessed": "2026-12-10",
+      "tier": "official"
+     }
+    ]
+   },
+   "vineyard_area_ha": {
+    "value": 15570.0,
+    "unit": "ha",
+    "year": 2025,
+    "sources": [
+     {
+      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+      "title": "OIV Statistical Database (wine production, vineyard surface area)",
+      "publisher": "International Organisation of Vine and Wine (OIV)",
+      "accessed": "2026-12-10",
+      "tier": "official"
+     }
+    ]
+   }
+  },
+  "region_register": {
+   "status": "official_loaded",
+   "registers": [
+    "OFAG/BLW: Répertoire suisse des appellations d'origine contrôlée (AOC), situation au 1er janvier 2026 (Art. 25 Ordonnance sur le vin, RS 916.140)"
+   ],
+   "note": "63 AOCs (cantonal, regional, local). 32 further names protected in the UK (Neuchâtel commune designations, traditional names such as Fendant or Dôle) are kept and labelled as not separate AOCs. Boundaries pending."
+  },
+  "sources": [
+   {
+    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+    "title": "OIV Statistical Database (wine production, vineyard surface area)",
+    "publisher": "International Organisation of Vine and Wine (OIV)",
+    "accessed": "2026-12-10",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Property:P1705",
+    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
+    "publisher": "Wikidata",
+    "accessed": "2026-12-10",
+    "tier": "secondary",
+    "note": "Used only for the endonym display name"
+   }
+  ]
  },
  {
   "id": "sy",
@@ -5746,8 +6064,8 @@
    }
   },
   "region_register": {
-   "status": "pending",
-   "note": "National register or regulator; Wikipedia/Wikidata only as flagged secondary source when no official register exists"
+   "status": "none_exists",
+   "note": "No wine appellation law. The only commercial vineyard as of 2023 (Domaine de Bargylus, Jebel al-Ansariyeh near Latakia), from secondary sources, shown as an approximate point."
   },
   "sources": [
    {
@@ -5768,33 +6086,23 @@
   ]
  },
  {
-  "id": "th",
-  "iso2": "TH",
+  "id": "tw",
+  "iso2": "TW",
   "name": {
-   "local": "ประเทศไทย",
-   "en": "Thailand"
+   "local": "中華民國",
+   "en": "Taiwan"
   },
   "status": "wine",
   "world": "new",
   "oiv": {
    "listed": true,
-   "oiv_name": "Thailand",
+   "oiv_name": "China, Taiwan Province of",
    "wine_production_khl": {
-    "value": 5.0,
-    "unit": "1000 hl",
-    "year": 2024,
-    "sources": [
-     {
-      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-      "title": "OIV Statistical Database (wine production, vineyard surface area)",
-      "publisher": "International Organisation of Vine and Wine (OIV)",
-      "accessed": "2026-12-10",
-      "tier": "official"
-     }
-    ]
+    "value": null,
+    "note": "No positive value in the OIV database 1995-2025"
    },
    "vineyard_area_ha": {
-    "value": 5293.0,
+    "value": 2362.0,
     "unit": "ha",
     "year": 2025,
     "sources": [
@@ -5827,8 +6135,24 @@
     "accessed": "2026-12-10",
     "tier": "secondary",
     "note": "Used only for the endonym display name"
+   },
+   {
+    "url": "https://www.guildsomm.com/public_content/features/articles/b/leona-de-pasquale/posts/taiwan-wine",
+    "title": "Producer evidence: Weightstone Vineyard Estate (Puli, Nantou; growers in Changhua)",
+    "publisher": "GuildSomm",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Taiwanese_wine",
+    "title": "Producer evidence: Weightstone Vineyard Estate (Puli, Nantou; growers in Changhua)",
+    "publisher": "Wikipedia",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
    }
-  ]
+  ],
+  "status_note": "OIV records no wine production. Grape wine is made today by named producers: Weightstone Vineyard Estate (Puli, Nantou; growers in Changhua). Confirmed from news, tourism and producer pages (secondary sources); no official statistics.",
+  "political_note": "Listed by OIV as 'China, Taiwan Province of'. Shown under the code TW without a position on status."
  },
  {
   "id": "tj",
@@ -5894,19 +6218,87 @@
   ]
  },
  {
-  "id": "tm",
-  "iso2": "TM",
+  "id": "tz",
+  "iso2": "TZ",
   "name": {
-   "local": "Türkmenistan",
-   "en": "Turkmenistan"
+   "local": "Tanzania",
+   "en": "Tanzania"
   },
   "status": "wine",
   "world": "new",
   "oiv": {
    "listed": true,
-   "oiv_name": "Turkmenistan",
+   "oiv_name": "Tanzania, the United Republic of",
    "wine_production_khl": {
-    "value": 516.0,
+    "value": null,
+    "note": "No positive value in the OIV database 1995-2025"
+   },
+   "vineyard_area_ha": {
+    "value": 2829.0,
+    "unit": "ha",
+    "year": 2025,
+    "sources": [
+     {
+      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+      "title": "OIV Statistical Database (wine production, vineyard surface area)",
+      "publisher": "International Organisation of Vine and Wine (OIV)",
+      "accessed": "2026-12-10",
+      "tier": "official"
+     }
+    ]
+   }
+  },
+  "region_register": {
+   "status": "pending",
+   "note": "National register or regulator; Wikipedia/Wikidata only as flagged secondary source when no official register exists"
+  },
+  "sources": [
+   {
+    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+    "title": "OIV Statistical Database (wine production, vineyard surface area)",
+    "publisher": "International Organisation of Vine and Wine (OIV)",
+    "accessed": "2026-12-10",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Property:P1705",
+    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
+    "publisher": "Wikidata",
+    "accessed": "2026-12-10",
+    "tier": "secondary",
+    "note": "Used only for the endonym display name"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Tanzanian_wine",
+    "title": "Producer evidence: Dodoma Wine Company and others around Dodoma (Makutupora)",
+    "publisher": "Wikipedia",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://dailynews.co.tz/from-five-acres-to-thriving-vineyard/",
+    "title": "Producer evidence: Dodoma Wine Company and others around Dodoma (Makutupora)",
+    "publisher": "Daily News (Tanzania)",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
+   }
+  ],
+  "status_note": "OIV records no wine production. Grape wine is made today by named producers: Dodoma Wine Company and others around Dodoma (Makutupora). Confirmed from news, tourism and producer pages (secondary sources); no official statistics."
+ },
+ {
+  "id": "th",
+  "iso2": "TH",
+  "name": {
+   "local": "ประเทศไทย",
+   "en": "Thailand"
+  },
+  "status": "wine",
+  "world": "new",
+  "oiv": {
+   "listed": true,
+   "oiv_name": "Thailand",
+   "wine_production_khl": {
+    "value": 5.0,
     "unit": "1000 hl",
     "year": 2024,
     "sources": [
@@ -5920,7 +6312,7 @@
     ]
    },
    "vineyard_area_ha": {
-    "value": 21495.0,
+    "value": 5293.0,
     "unit": "ha",
     "year": 2025,
     "sources": [
@@ -6061,8 +6453,11 @@
    }
   },
   "region_register": {
-   "status": "pending",
-   "note": "National register or regulator; Wikipedia/Wikidata only as flagged secondary source when no official register exists"
+   "status": "official_loaded",
+   "registers": [
+    "TÜRKPATENT geographical indications register - https://ci.turkpatent.gov.tr/cografi-isaretler"
+   ],
+   "note": "One Turkish wine geographical indication is registered: Avşa Adakarası Şarabı (mahreç işareti No 1735, 2025). The register's other wine names are foreign (Bordeaux, Douro, Champagne); its many grape GIs are table or drying grapes. Turkey's wider wine-growing areas (Thrace, the Aegean, Anatolia) have no legal definition."
   },
   "sources": [
    {
@@ -6083,23 +6478,33 @@
   ]
  },
  {
-  "id": "tw",
-  "iso2": "TW",
+  "id": "tm",
+  "iso2": "TM",
   "name": {
-   "local": "中華民國",
-   "en": "Taiwan"
+   "local": "Türkmenistan",
+   "en": "Turkmenistan"
   },
-  "status": "wine_unverified",
+  "status": "wine",
   "world": "new",
   "oiv": {
    "listed": true,
-   "oiv_name": "China, Taiwan Province of",
+   "oiv_name": "Turkmenistan",
    "wine_production_khl": {
-    "value": null,
-    "note": "No positive value in the OIV database 1995-2025"
+    "value": 516.0,
+    "unit": "1000 hl",
+    "year": 2024,
+    "sources": [
+     {
+      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+      "title": "OIV Statistical Database (wine production, vineyard surface area)",
+      "publisher": "International Organisation of Vine and Wine (OIV)",
+      "accessed": "2026-12-10",
+      "tier": "official"
+     }
+    ]
    },
    "vineyard_area_ha": {
-    "value": 2362.0,
+    "value": 21495.0,
     "unit": "ha",
     "year": 2025,
     "sources": [
@@ -6133,63 +6538,7 @@
     "tier": "secondary",
     "note": "Used only for the endonym display name"
    }
-  ],
-  "status_note": "Named in the brief as wine-producing; OIV records no wine production. National source to be attached in Phase 4.",
-  "political_note": "Listed by OIV as 'China, Taiwan Province of'. Shown under the code TW without a position on status."
- },
- {
-  "id": "tz",
-  "iso2": "TZ",
-  "name": {
-   "local": "Tanzania",
-   "en": "Tanzania"
-  },
-  "status": "wine_unverified",
-  "world": "new",
-  "oiv": {
-   "listed": true,
-   "oiv_name": "Tanzania, the United Republic of",
-   "wine_production_khl": {
-    "value": null,
-    "note": "No positive value in the OIV database 1995-2025"
-   },
-   "vineyard_area_ha": {
-    "value": 2829.0,
-    "unit": "ha",
-    "year": 2025,
-    "sources": [
-     {
-      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-      "title": "OIV Statistical Database (wine production, vineyard surface area)",
-      "publisher": "International Organisation of Vine and Wine (OIV)",
-      "accessed": "2026-12-10",
-      "tier": "official"
-     }
-    ]
-   }
-  },
-  "region_register": {
-   "status": "pending",
-   "note": "National register or regulator; Wikipedia/Wikidata only as flagged secondary source when no official register exists"
-  },
-  "sources": [
-   {
-    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-    "title": "OIV Statistical Database (wine production, vineyard surface area)",
-    "publisher": "International Organisation of Vine and Wine (OIV)",
-    "accessed": "2026-12-10",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.wikidata.org/wiki/Property:P1705",
-    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
-    "publisher": "Wikidata",
-    "accessed": "2026-12-10",
-    "tier": "secondary",
-    "note": "Used only for the endonym display name"
-   }
-  ],
-  "status_note": "Named in the brief as wine-producing; OIV records no wine production. National source to be attached in Phase 4."
+  ]
  },
  {
   "id": "ua",
@@ -6251,6 +6600,179 @@
     "accessed": "2026-12-10",
     "tier": "secondary",
     "note": "Used only for the endonym display name"
+   }
+  ]
+ },
+ {
+  "id": "ae",
+  "iso2": "AE",
+  "name": {
+   "local": "الإمارات العربية المتحدة",
+   "en": "United Arab Emirates"
+  },
+  "status": "viticulture_only",
+  "world": "new",
+  "oiv": {
+   "listed": true,
+   "oiv_name": "United Arab Emirates",
+   "wine_production_khl": {
+    "value": null,
+    "note": "No positive value in the OIV database 1995-2025"
+   },
+   "vineyard_area_ha": {
+    "value": 15.0,
+    "unit": "ha",
+    "year": 2025,
+    "sources": [
+     {
+      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+      "title": "OIV Statistical Database (wine production, vineyard surface area)",
+      "publisher": "International Organisation of Vine and Wine (OIV)",
+      "accessed": "2026-12-10",
+      "tier": "official"
+     }
+    ]
+   }
+  },
+  "region_register": {
+   "status": "none_exists",
+   "note": "No wine appellation system: OIV records no wine production."
+  },
+  "sources": [
+   {
+    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+    "title": "OIV Statistical Database (wine production, vineyard surface area)",
+    "publisher": "International Organisation of Vine and Wine (OIV)",
+    "accessed": "2026-12-10",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Property:P1705",
+    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
+    "publisher": "Wikidata",
+    "accessed": "2026-12-10",
+    "tier": "secondary",
+    "note": "Used only for the endonym display name"
+   }
+  ],
+  "status_note": "OIV records vineyard surface area but no wine production (vineyards are mainly table/dried grapes)."
+ },
+ {
+  "id": "gb",
+  "iso2": "GB",
+  "name": {
+   "local": "United Kingdom",
+   "en": "United Kingdom"
+  },
+  "status": "wine",
+  "world": "old",
+  "oiv": {
+   "listed": true,
+   "oiv_name": "United Kingdom",
+   "wine_production_khl": {
+    "value": 124.0,
+    "unit": "1000 hl",
+    "year": 2025,
+    "sources": [
+     {
+      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+      "title": "OIV Statistical Database (wine production, vineyard surface area)",
+      "publisher": "International Organisation of Vine and Wine (OIV)",
+      "accessed": "2026-12-10",
+      "tier": "official"
+     }
+    ]
+   },
+   "vineyard_area_ha": {
+    "value": 4890.0,
+    "unit": "ha",
+    "year": 2025,
+    "sources": [
+     {
+      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+      "title": "OIV Statistical Database (wine production, vineyard surface area)",
+      "publisher": "International Organisation of Vine and Wine (OIV)",
+      "accessed": "2026-12-10",
+      "tier": "official"
+     }
+    ]
+   }
+  },
+  "region_register": {
+   "status": "official_partial",
+   "registers": [
+    "EU eAmbrosia register of geographical indications (wine) - https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/"
+   ],
+   "note": "UK GI register (DEFRA, post-Brexit UK GI scheme); eAmbrosia still lists pre-2021 UK registrations"
+  },
+  "sources": [
+   {
+    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+    "title": "OIV Statistical Database (wine production, vineyard surface area)",
+    "publisher": "International Organisation of Vine and Wine (OIV)",
+    "accessed": "2026-12-10",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Property:P1705",
+    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
+    "publisher": "Wikidata",
+    "accessed": "2026-12-10",
+    "tier": "secondary",
+    "note": "Used only for the endonym display name"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia - EU geographical indications register (wine)",
+    "publisher": "European Commission, DG AGRI",
+    "accessed": "2026-12-10",
+    "tier": "official"
+   }
+  ]
+ },
+ {
+  "id": "us",
+  "iso2": "US",
+  "name": {
+   "local": "United States",
+   "en": "United States"
+  },
+  "status": "wine",
+  "world": "new",
+  "oiv": {
+   "listed": true,
+   "oiv_name": "United States of America",
+   "wine_production_khl": {
+    "value": null,
+    "note": "No positive value in the OIV database"
+   },
+   "vineyard_area_ha": {
+    "value": null,
+    "note": "No positive value in the OIV database"
+   }
+  },
+  "region_register": {
+   "status": "official_loaded",
+   "registers": [
+    "TTB American Viticultural Areas (27 CFR part 9) - https://www.ttb.gov/wine/american-viticultural-area-ava",
+    "UC Davis AVA Digitizing Project (boundaries) - https://github.com/UCDavisLibrary/ava"
+   ],
+   "note": "American Viticultural Areas only; state and county appellations are not listed."
+  },
+  "sources": [
+   {
+    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
+    "title": "OIV Statistical Database (wine production, vineyard surface area)",
+    "publisher": "International Organisation of Vine and Wine (OIV)",
+    "accessed": "2026-12-10",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/",
+    "title": "Natural Earth 1:10m Admin 0 countries",
+    "publisher": "Natural Earth (public domain)",
+    "accessed": "2026-12-13",
+    "tier": "reference"
    }
   ]
  },
@@ -6387,7 +6909,7 @@
    "local": "Venezuela",
    "en": "Venezuela"
   },
-  "status": "wine_unverified",
+  "status": "wine",
   "world": "new",
   "oiv": {
    "listed": true,
@@ -6430,9 +6952,23 @@
     "accessed": "2026-12-10",
     "tier": "secondary",
     "note": "Used only for the endonym display name"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Bodegas_Pomar,_C.A.",
+    "title": "Producer evidence: Bodegas Pomar, Carora (vineyards at Altagracia, Lara)",
+    "publisher": "Wikipedia",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://eldiario.com/2023/11/24/carora-cobija-proyecto-de-vinos-en-venezuela/",
+    "title": "Producer evidence: Bodegas Pomar, Carora (vineyards at Altagracia, Lara)",
+    "publisher": "El Diario",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
    }
   ],
-  "status_note": "Named in the brief as wine-producing; OIV records no wine production. National source to be attached in Phase 4."
+  "status_note": "OIV records no wine production. Grape wine is made today by named producers: Bodegas Pomar, Carora (vineyards at Altagracia, Lara). Confirmed from news, tourism and producer pages (secondary sources); no official statistics."
  },
  {
   "id": "vn",
@@ -6441,7 +6977,7 @@
    "local": "Việt Nam",
    "en": "Vietnam"
   },
-  "status": "wine_unverified",
+  "status": "wine",
   "world": "new",
   "oiv": {
    "listed": true,
@@ -6484,53 +7020,23 @@
     "accessed": "2026-12-10",
     "tier": "secondary",
     "note": "Used only for the endonym display name"
-   }
-  ],
-  "status_note": "Named in the brief as wine-producing; OIV records no wine production. National source to be attached in Phase 4."
- },
- {
-  "id": "xk",
-  "iso2": "XK",
-  "name": {
-   "local": "Kosovë / Косово",
-   "en": "Kosovo"
-  },
-  "status": "wine_unverified",
-  "world": "old",
-  "oiv": {
-   "listed": false,
-   "wine_production_khl": {
-    "value": null,
-    "note": "No positive value in the OIV database 1995-2025"
-   },
-   "vineyard_area_ha": {
-    "value": null,
-    "note": "No positive value in the OIV database 1995-2025"
-   }
-  },
-  "region_register": {
-   "status": "pending",
-   "note": "National register or regulator; Wikipedia/Wikidata only as flagged secondary source when no official register exists"
-  },
-  "sources": [
-   {
-    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-    "title": "OIV Statistical Database (wine production, vineyard surface area)",
-    "publisher": "International Organisation of Vine and Wine (OIV)",
-    "accessed": "2026-12-10",
-    "tier": "official"
    },
    {
-    "url": "https://www.wikidata.org/wiki/Property:P1705",
-    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
-    "publisher": "Wikidata",
-    "accessed": "2026-12-10",
-    "tier": "secondary",
-    "note": "Used only for the endonym display name"
+    "url": "https://www.jancisrobinson.com/articles/why-bother-making-wine-vietnam-or-indeed-anywhere",
+    "title": "Producer evidence: Ladofoods (Vang Dalat, Chateau Dalat), Da Lat; vineyards in Ninh Thuan",
+    "publisher": "JancisRobinson.com",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://www.winetourism.com/winery/ladora-winery/",
+    "title": "Producer evidence: Ladofoods (Vang Dalat, Chateau Dalat), Da Lat; vineyards in Ninh Thuan",
+    "publisher": "WineTourism.com",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
    }
   ],
-  "status_note": "Named in the brief as wine-producing; OIV records no wine production. National source to be attached in Phase 4.",
-  "political_note": "Kosovo declared independence in 2008; recognised by many but not all UN member states. Not listed separately in OIV statistics."
+  "status_note": "OIV records no wine production. Grape wine is made today by named producers: Ladofoods (Vang Dalat, Chateau Dalat), Da Lat; vineyards in Ninh Thuan. Confirmed from news, tourism and producer pages (secondary sources); no official statistics."
  },
  {
   "id": "ye",
@@ -6585,72 +7091,6 @@
    }
   ],
   "status_note": "OIV records vineyard surface area but no wine production (vineyards are mainly table/dried grapes)."
- },
- {
-  "id": "za",
-  "iso2": "ZA",
-  "name": {
-   "local": "South Africa / Suid-Afrika",
-   "en": "South Africa"
-  },
-  "status": "wine",
-  "world": "new",
-  "oiv": {
-   "listed": true,
-   "oiv_name": "South Africa",
-   "wine_production_khl": {
-    "value": 10204.0,
-    "unit": "1000 hl",
-    "year": 2025,
-    "sources": [
-     {
-      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-      "title": "OIV Statistical Database (wine production, vineyard surface area)",
-      "publisher": "International Organisation of Vine and Wine (OIV)",
-      "accessed": "2026-12-10",
-      "tier": "official"
-     }
-    ]
-   },
-   "vineyard_area_ha": {
-    "value": 108820.0,
-    "unit": "ha",
-    "year": 2025,
-    "sources": [
-     {
-      "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-      "title": "OIV Statistical Database (wine production, vineyard surface area)",
-      "publisher": "International Organisation of Vine and Wine (OIV)",
-      "accessed": "2026-12-10",
-      "tier": "official"
-     }
-    ]
-   }
-  },
-  "region_register": {
-   "status": "official_partial",
-   "registers": [
-    "UK GI register (DEFRA), wine GIs protected in the UK"
-   ],
-   "note": "102 wine GIs as protected in the UK (trade agreements). Wine of Origin scheme, Wine and Spirit Board / SAWIS. Blocked: sawis.co.za serves an incomplete TLS certificate chain and this environment's network proxy refuses it, so the national WO hierarchy (regions, districts, wards) is not loaded; only the UK-protected WO names are shown."
-  },
-  "sources": [
-   {
-    "url": "https://www.oiv.int/what-we-do/data-discovery-report",
-    "title": "OIV Statistical Database (wine production, vineyard surface area)",
-    "publisher": "International Organisation of Vine and Wine (OIV)",
-    "accessed": "2026-12-10",
-    "tier": "official"
-   },
-   {
-    "url": "https://www.wikidata.org/wiki/Property:P1705",
-    "title": "Wikidata native label (P1705) by ISO 3166-1 code",
-    "publisher": "Wikidata",
-    "accessed": "2026-12-10",
-    "tier": "secondary",
-    "note": "Used only for the endonym display name"
-   }
-  ]
  },
  {
   "id": "zw",

@@ -14,7 +14,7 @@
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
   },
   "governing_body": null,
   "eu_protection_date": "2011-12-29"
@@ -167,7 +167,7 @@
     "why": "ambiguous: [3626, 7921, 9987, 9989, 12374, 25285]"
    }
   ],
-  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -177,7 +177,96 @@
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
    }
-  ]
+  ],
+  "spec_names": {
+   "acolon": "Acolon",
+   "albalonga": "Albalonga",
+   "alvarinho": "Albariño",
+   "arbane": "Arbane",
+   "auxerrois": "Auxerrois",
+   "bacchus-weiss": "Bacchus",
+   "blauburger": "Blauburger",
+   "portugieser-blau": "Blauer Portugieser",
+   "schiava-grossa": "Blauer Trollinger",
+   "zweigeltrebe-blau": "Blauer Zweigelt",
+   "blaufraenkisch": "Blaufrankisch",
+   "bolero": "Bolero",
+   "cabernet-blanc": "Cabernet Blanc",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "cascade": "Cascade",
+   "chardonnay-blanc": "Chardonnay",
+   "chasselas-blanc": "Chasselas",
+   "comtessa": "Comtessa",
+   "dalkauer": "Dalkauer",
+   "dornfelder": "Dornfelder",
+   "dunkelfelder": "Dunkelfelder",
+   "ehrenfelser": "Ehrenfelser",
+   "lambrusco-a-foglia-frastagliata": "Enantio",
+   "faberrebe": "Faberrebe",
+   "felicia": "Felicia",
+   "bouvier": "Findling",
+   "gamaret": "Gamaret",
+   "gamay-noir": "Gamay",
+   "garanoir": "Garanoir",
+   "gewuerztraminer": "Gewürztraminer",
+   "veltliner-gruen": "Grüner Veltliner",
+   "gutenborner": "Gutenborner",
+   "heroldrebe": "Heroldrebe",
+   "huxelrebe": "Huxelrebe",
+   "johanniter": "Johanniter",
+   "jubilaeumsrebe": "Jubiläumsrebe",
+   "kanzler": "Kanzler",
+   "kerner": "Kerner",
+   "kernling": "Kernling",
+   "madeleine-angevine": "Madeleine Angevine",
+   "madeleine-sylvaner": "Madeleine Sylvaner",
+   "marechal-foch": "Maréchal Foch",
+   "merlot-noir": "Merlot",
+   "merzling": "Merzling",
+   "monarch": "Monarch",
+   "muscat-noir": "Muscat",
+   "mueller-thurgau-weiss": "Müller Thurgau",
+   "nobling": "Nobling",
+   "optima": "Optima",
+   "orion": "Orion",
+   "ortega": "Ortega",
+   "perle": "Perle",
+   "meslier-petit": "Petit Meslier",
+   "pinot-blanc": "Pinot Blanc",
+   "pinot-gris": "Pinot Gris",
+   "pinot-meunier": "Pinot Meunier",
+   "pinot-noir": "Pinot Noir",
+   "pinot-precoce-noir": "Pinot Noir Precoce",
+   "regent": "Regent",
+   "regner": "Regner",
+   "reichensteiner": "Reichensteiner",
+   "riesling-weiss": "Riesling",
+   "rondo": "Rondo",
+   "veltliner-rot": "Roter Veltliner",
+   "sauvignon-blanc": "Sauvignon Blanc",
+   "sauvignon-gris": "Sauvignon Gris",
+   "scheurebe": "Scheurebe",
+   "schoenburger": "Schönburger",
+   "fruehgipfler": "Senator",
+   "siegerrebe": "Siegerrebe",
+   "sirius": "Sirius",
+   "solaris": "Solaris",
+   "savagnin-blanc": "Traminer",
+   "villaris": "Villaris",
+   "elbling-weiss": "Weißer Elbling",
+   "wuerzer": "Würzer",
+   "zala-gyoengye": "Zalagyöngye"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-GB-A1585",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-GB-A1585_sd0.txt."
+  }
  },
  "styles": {
   "eu_categories": [
@@ -197,5 +286,41 @@
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
    }
   ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "PDO Still Wine Analytic characteristics: Analytical Specification for Still Wine (PDO) 1. Actual and Total Alcoholic Strengths A minimum of 8.5% actual alcoholic strength and 9% for enriched wines. Total alcoholic strength must not exceed 15%. 2. Reducing Sugars No parameters set: for information only. 3. pH No parameters set: for information only. 4. Total Acidity A minimum of 4g/l expressed as tartaric acid. 5. Volatile Acidity A maximum of: 1.08mg per litre in white and rosé wines 1.2mg per litre in red wine 6. Total Sulphur Dioxide The maximum Total Sulphur Dioxide is: For wines with sugar levels below 5g per litre; 150mg per litre for red wine 200mg per litre for white and rosé wines For wines with sugar levels above 5g per litre; 200mg per litre for red wines 250mg per litre for white and rosé wines For wines with sugar levels above 45g per litre; 300mg per litre 7. Free Sulphur Dioxide A maximum of 45mg/l for dry wines as defined in Part B, Annex XIV, of Regulation 607/2009. A maximum of 60mg/l for other wines. …",
+   "original": null,
+   "lang": "en",
+   "machine_translated": false,
+   "translated_by": null,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-GB-A1585",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-GB-A1585_sd0.txt. Official text in English"
+    }
+   ]
+  },
+  "link": {
+   "text": "Details of the geographical area: Wines produced in England are made from grapes grown close to the limit for viticulture. All vineyards are positioned at above 49.9 degrees north leading to long daylight hours in the growing season. The climate is temperate with few summer days above 30°C. The diurnal temperature range is high. [ Details of the product: These wines are made from a wide range of grape varieties including lesser known varieties, many of which are highly aromatic. These wines are typified by high acidity for the styles of wine produced. . Causal interaction: The northerly latitude of the vineyards in this PDO creates the long growing season and long daylight hours that are key to the development of strong aromatic flavours. It permits the use of a broad range of grape varieties whilst maintaining the fundamental characteristics that arise from England’s extreme latitude. The moderate temperatures lead to crisp acidity.",
+   "original": null,
+   "lang": "en",
+   "machine_translated": false,
+   "translated_by": null,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-GB-A1585",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-GB-A1585_sd0.txt. Official text in English"
+    }
+   ]
+  }
  }
 }

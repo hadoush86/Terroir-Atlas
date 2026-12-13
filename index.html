@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#0b0f14">
+<meta name="theme-color" content="#07080c">
 <meta name="color-scheme" content="light dark">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -11,7 +11,7 @@
 <script>/* appearance before first paint: stored choice, else the device setting */
 (function(){var p='system';try{p=localStorage.getItem('ta-theme')||'system'}catch(e){}
 var t=p==='system'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):p;
-document.documentElement.dataset.theme=t;document.querySelector('meta[name=theme-color]').content=t==='dark'?'#0b0f14':'#e9eef4';})();</script>
+document.documentElement.dataset.theme=t;document.querySelector('meta[name=theme-color]').content=t==='dark'?'#07080c':'#f2eee7';})();</script>
 <meta name="description" content="Terroir Atlas: the world's wine regions on real 3D terrain, with sourced data on grapes, soils, climate and wine law.">
 <title>Terroir Atlas</title>
 <link rel="manifest" href="manifest.webmanifest">
@@ -31,15 +31,19 @@ document.documentElement.dataset.theme=t;document.querySelector('meta[name=theme
              aria-controls="results" aria-autocomplete="list" aria-expanded="false">
       <ul id="results" role="listbox" aria-label="Search results" hidden></ul>
     </div>
+    <button id="btn-fav" class="icon-btn" aria-label="Favourites"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 17l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span id="fav-badge" class="dot-badge" hidden></span></button>
     <button id="btn-filter" class="icon-btn" aria-label="Filter and compare regions"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M3 5h18l-7 8v5l-4 2v-7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span id="f-badge" class="dot-badge" hidden></span></button>
     <button id="btn-about" class="icon-btn" aria-label="Settings, guide and credits"><svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true"><circle cx="5" cy="12" r="1.9" fill="currentColor"/><circle cx="12" cy="12" r="1.9" fill="currentColor"/><circle cx="19" cy="12" r="1.9" fill="currentColor"/></svg></button>
   </header>
 
   <main id="stage" aria-label="Map">
-    <canvas id="gl" tabindex="0" aria-label="3D map. Drag to rotate, pinch or scroll to zoom."></canvas>
+    <canvas id="gl" tabindex="0" aria-label="3D map. Drag or use the arrow keys to rotate, pinch, scroll or press plus and minus to zoom, Enter opens what is in the centre."></canvas>
+    <div id="clabels" aria-hidden="true"></div>
+    <div id="rlabels" aria-hidden="true"></div>
     <div id="labels" aria-hidden="true"></div>
     <ul id="pins" class="sr-only" aria-label="Map pins"></ul>
     <div id="toolbar" role="toolbar" aria-label="Map layers" hidden>
+      <button class="chip up" id="btn-up" type="button">‹ Country</button>
       <button class="chip" data-layer="soil" aria-pressed="false">Soil</button>
       <button class="chip" data-layer="vineyards" aria-pressed="true">Vineyards</button>
       <button class="chip" data-layer="slope" aria-pressed="false">Slope</button>

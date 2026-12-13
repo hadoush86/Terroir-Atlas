@@ -17,7 +17,7 @@
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
   },
   "governing_body": null,
   "eu_protection_date": "2006-02-17"
@@ -109,7 +109,7 @@
     "why": "not found in VIVC"
    }
   ],
-  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 4 names in that list could not be matched to a variety in the atlas: Cabernet sauv., Cserszegi fűszeres, Leányka, Sauvignon.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -118,7 +118,84 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-HU-A1368",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-HU-A1368_sd0.txt."
    }
+  ],
+  "spec_names": {
+   "blauburger": "Blauburger",
+   "biborkadarka": "Bíbor Kadarka",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "chasselas-blanc": "Chasselas",
+   "cserszegi-fueszeres": "Cserszegi Füszeres",
+   "furmint": "Furmint",
+   "harslevelue": "Hárslevelü",
+   "irsai-oliver": "Irsai Oliver",
+   "kadarka-kek": "Kadarka",
+   "feteasca-regala": "Királyleányka",
+   "blaufraenkisch": "Kékfrankos",
+   "merlot-noir": "Merlot",
+   "welschriesling": "Olasz Rizling",
+   "muscat-ottonel": "Ottonel Muskotály",
+   "pinot-blanc": "Pinot Blanc",
+   "pinot-noir": "Pinot Noir",
+   "riesling-weiss": "Rajnai Rizling",
+   "mueller-thurgau-weiss": "Rizlingszilváni",
+   "sauvignon-blanc": "Sauvignon",
+   "syrah": "Syrah",
+   "pinot-gris": "Szürkebarát",
+   "muscat-a-petits-grains-blancs": "Sárga Muskotály",
+   "savagnin-blanc": "Tramini",
+   "turan": "Turán",
+   "zenit": "Zenit",
+   "zweigeltrebe-blau": "Zweigelt",
+   "veltliner-gruen": "Zöld Veltelíni"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "zweigeltrebe-blau",
+   "veltliner-gruen",
+   "zenit",
+   "cabernet-franc",
+   "blauburger",
+   "blaufraenkisch",
+   "kadarka-kek",
+   "irsai-oliver",
+   "harslevelue",
+   "chardonnay-blanc",
+   "muscat-ottonel",
+   "welschriesling",
+   "merlot-noir",
+   "pinot-gris",
+   "syrah",
+   "muscat-a-petits-grains-blancs",
+   "savagnin-blanc",
+   "mueller-thurgau-weiss",
+   "riesling-weiss",
+   "pinot-noir",
+   "pinot-blanc"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-HU-A1368",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-HU-A1368_sd0.txt."
+  },
+  "principal_unresolved": [
+   "Cabernet sauv.",
+   "Cserszegi fűszeres",
+   "Leányka",
+   "Sauvignon"
   ]
  },
  "styles": {
@@ -140,5 +217,41 @@
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
    }
   ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "White variety and cuvé Short text description Blond green - pale straw yellow - stronger straw - straw yellow, no oak aromas, soft acid and low alcohol wines with fresh, fruity and sometimes citrus characters. General analytical characteristics Maximum total alcoholic strength by weight: Minimum total alcoholic strength 9,5% by weight: acidity expressed as minimum total 4 tartaric acid content (g / l): Maximum volatile acid content 18 (milliequivalents / litre): Maximum total sulphur dioxide content (mg / l): Rosé variety and cuvé Short description of pale pink - pink - pale violet colour, light vivid acidity, extremely fruity odour with aroma, scent and taste with no traces of barrel maturation. Their consumption time with the harvest is one year and a half. General analytical characteristics Maximum total alcoholic strength by weight: Of an alcoholic strength by volume of 9,5% vol or higher: Minimum total 4 tartaric acid content (g / l) acidity: Maximum volatile acid content 18 (milliequivalents / litre): Maximum total sulphur dioxide content (mg / l): Red variety and cuvée Short text description Powerful rubin - dark rubin, intense fruity, often spicy odour aromatic, full-flavoured, partial or minimum wooden-barrel maturing wines with no predominant oak taste....",
+   "original": "Fehér fajta és küvé Rövid szöveges leírás Halványzöld -halvány szalmasárga – erőteljesebb szalmasárga – szalmasárga színű, tölgyfás aromák nélküli, gyakranlágy savú és alacsony alkohol tartalmú borok, friss, gyümölcsös és esetenként citrusos karakterrel. Általános analitikai jellemzők Maximális teljes alkoholtartalom (tömegszázalék): Minimális teljes 9,5 alkoholtartalom (tömegszázalék): Minimális teljes 4 borkősavtartalomban (g/l) kifejezve savtartalom: Maximális illósavtartalom 18 (milliekvivalens/liter): Maximális teljes kén-dioxid-tartalom (mg/l): Rozé fajta és küvé Rövid szöveges leírás Halvány rózsaszín – rózsaszín – halvány ibolya színű, könnyed élénk savérzető, rendkívül gyümölcsös illat aromájú, a hordós érlelés nyomait nélkülöző illat-és íz világgal. Fogyasztási idejük a szürettel számított egy – másfél év. Általános analitikai jellemzők Maximális teljes alkoholtartalom (tömegszázalék): Minimális teljes 9,5 alkoholtartalom (tömegszázalék): Minimális teljes 4 borkősavtartalomban (g/l) kifejezve savtartalom: Maximális illósavtartalom 18 (milliekvivalens/liter): Maximális teljes kén-dioxid-tartalom (mg/l): Vörös fajta és küvé Rövid szöveges leírás Erőteljesebb rubin – sötét rubin színű, intenzív gyümölcsös, gyakran fűszeres illat aromájú, telt ízű, részleges vagy minimális fa hordós érlelésű borok, melyekben a tölgyfa íz nem uralkodó. …",
+   "lang": "hu",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-HU-A1368",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-HU-A1368_sd0.txt. Machine translation (Argos Translate, offline) of the official Hungarian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "The Mátra wine region is well known among consumers, based mainly on lighter, fruity and fragrant muscatular wines. From a market perspective, the wines here are characterised by a good price / value ratio. The impact of the human factors in the production site is expressed in the following areas: · conscious design of the variety structure that fits the potential of ecological conditions (traditional and new varieties) ● the development of vine and wine technology that fits ecological and partly market specificities ● the establishment of the plant and integration structure compatible with ecological and market specificities",
+   "original": "A Mátrai borvidék ismertsége a fogyasztók körében nagy, amit elsősorban a könnyedebb, gyümölcsös, illetve illatos, muskotályos borokkal alapozott meg. Piaci szempontból az itteni borokat jó ár/érték arány jellemzi. A termőhely humán tényezőinek hatása az alábbi területeken nyilvánul meg: ●az ökológiai viszonyok potenciáljához illeszkedő fajtaszerkezet tudatos kialakítása (hagyományos és új fajták) ●az ökológiai és részben piaci sajátosságokhoz illeszkedő szőlészeti és borászati technológia kialakítása ●az ökológiai és piaci sajátosságokhoz illeszkedő üzemi és integrációs szerkezet kialakítása",
+   "lang": "hu",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-HU-A1368",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-HU-A1368_sd0.txt. Machine translation (Argos Translate, offline) of the official Hungarian text; the original is shown alongside."
+    }
+   ]
+  }
  }
 }

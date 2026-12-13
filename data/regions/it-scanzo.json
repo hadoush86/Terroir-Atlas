@@ -17,10 +17,20 @@
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
   },
   "governing_body": null,
-  "eu_protection_date": "2004-04-14"
+  "eu_protection_date": "2004-04-14",
+  "national_tier": "DOCG",
+  "tier_note": "Denominazione di origine controllata e garantita, Italy's top tier; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
  },
  "identity_sources": [
   {
@@ -76,7 +86,7 @@
    "moscato-di-scanzo"
   ],
   "unresolved": [],
-  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -85,8 +95,31 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A0949",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0949_sd0.txt."
    }
-  ]
+  ],
+  "spec_names": {
+   "moscato-di-scanzo": "Moscato Di Scanzo"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "moscato-di-scanzo"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A0949",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0949_sd0.txt."
+  }
  },
  "styles": {
   "eu_categories": [
@@ -108,5 +141,41 @@
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
    }
   ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Scanzo or Moscato di Scanzo Short text description The Moscato di Scanzo must respond at the moment of the input to consumption to the following characteristics; ruby red color, more or less intense, which can tend to cerasool with garnet reflections; odor:delicate, intense, persistent, characteristic; taste: sweet, pleasing, harmonious, with slight aftertaste of almond; Minimum total volume alcoholic strength: 17% vol; Minimum non-reducer extract: 24 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength 14 (% vol): Minimum total acidity: 4.5 in grams per liter expressed in acid Minimum total acidity: tartaric Maximum volatile acidity (in milliquivalents per liter): Maximum sulphur dioxide (in milligrams per liter):",
+   "original": "Scanzo o Moscato di Scanzo Breve descrizione testuale Il Moscato di Scanzo deve rispondere all’atto dell’immissione al consumo alle seguenti caratteristiche; colore rosso rubino, più o meno intenso, che può tendere al cerasuolo con riflessi granati; odore:delicato,intenso,persistente,caratteristico; sapore:dolce, gradevole, armonico,con leggero retrogusto di mandorla; Titolo alcolometrico volumico totale minimo: 17% vol; Estratto non riduttore minimo: 24 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico 14 effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido Acidità totale minima: tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro):",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0949",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0949_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Scanzo or Moscato di Scanzo The hills of Scanzorosciate boast an ancient wine tradition witnessed by history. Production takes place in a very small area and on hills with slopes ranging from a minimum of 50% to 100% except for some rare exceptions, it is on these slopes that have always been worked. The depth of the cultivated soil is minimal, under there is only martenous rock called Sass de la Luna. The weather conditions are very similar to those of the Mediterranean. Thinking about the agricultural tradition of Scanzorosciate means undoubtedly thinking about the Moscato di Scanzo.",
+   "original": "Scanzo o Moscato di Scanzo Le colline di Scanzorosciate vantano una tradizione vitivinicola antica testimoniata dalla storia. La produzione avviene in una zona molto piccola e su colli con pendenze che oscillano da un minimo del 50% al 100% salvo alcune rare eccezioni, è su questi erti pendii che da sempre si lavora. La profondità del terreno coltivato è minima, sotto vi è solo roccia marnosa chiamata Sass de la Luna. Le condizioni climatiche scanzesi sono molto simili a quelle del Mediterraneo. Pensare alla tradizione agricola di Scanzorosciate significa senza dubbio pensare al Moscato di Scanzo.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0949",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0949_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
  }
 }

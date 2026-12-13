@@ -14,7 +14,7 @@
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
   },
   "governing_body": null,
   "eu_protection_date": "1973-09-18"
@@ -87,7 +87,7 @@
    "silvaner-gruen"
   ],
   "unresolved": [],
-  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -96,8 +96,59 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-LU-A0452",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-LU-A0452_sd0.txt."
    }
-  ]
+  ],
+  "spec_names": {
+   "auxerrois": "Auxerrois",
+   "chardonnay-blanc": "Chardonnay",
+   "dakapo": "Dakapo",
+   "elbling-weiss": "Elbling",
+   "gamay-noir": "Gamay",
+   "gewuerztraminer": "Gewürztraminer",
+   "muscat-ottonel": "Muscat Ottonel",
+   "pinot-blanc": "Pinot Blanc",
+   "pinot-gris": "Pinot Gris",
+   "pinot-noir": "Pinot Noir",
+   "pinot-precoce-noir": "Pinot Noir Precoce",
+   "riesling-weiss": "Riesling",
+   "mueller-thurgau-weiss": "Rivaner",
+   "saint-laurent": "Saint Laurent",
+   "silvaner-gruen": "Sylvaner"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "silvaner-gruen",
+   "saint-laurent",
+   "mueller-thurgau-weiss",
+   "riesling-weiss",
+   "pinot-precoce-noir",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "muscat-ottonel",
+   "gewuerztraminer",
+   "gamay-noir",
+   "elbling-weiss",
+   "dakapo",
+   "chardonnay-blanc",
+   "auxerrois"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-LU-A0452",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-LU-A0452_sd0.txt."
+  }
  },
  "styles": {
   "eu_categories": [
@@ -117,5 +168,41 @@
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
    }
   ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Vins de l'AOP Moselle Luxembourgeoise -Vins blancs Description textuelle concise L'acidité des vins de l'AOP Moselle Luxembourgeoise varie selon le cépage et se situe normalement entre 5g/l – 9g/l (exprimé en acide tartrique). La majorité des vins blancs luxembourgeois contient entre 5g-12g de sucres résiduels par litre et présente un taux d’alcool entre 11 % vol et 13 % vol. Les coteaux de la Moselle luxembourgeoise offrent de bonnes conditions de maturation pour les cépages blancs. Ces cépages vinifiés en mono cépage trouvent ainsi leur pleine expression et donnent des vins vifs et racés (issus p. ex. de l’elbling, du pinot blanc et du riesling) ou plus ronds et aromatiques de bonne expression (à base de rivaner, d’auxerrois et de pinot gris). Caractéristiques analytiques générales Titre alcoométrique total maximum (en % du volume) Titre alcoométrique acquis minimal (en % du volume) Acidité totale minimal Acidité volatile maximum (en milliéquivalents par litre) Teneur maximum en anhydride sulfureux total (en milligrammes par litre) Vins de l'AOP Moselle Luxembourgeoise -Vins rouges/rosés Description textuelle concise Les vins rouges sont issus du Pinot noir, Pinot noir précoce, St Laurent et Gamay. Leur acidité est généralement plus basse que celle du vin blanc et se situe entre 4 g/l et 6 g/l. ...",
+   "original": "Vins de l'AOP Moselle Luxembourgeoise -Vins blancs Description textuelle concise L’acidité des vins de l’AOP Moselle Luxembourgeoise varie selon le cépage et se situe normalement entre 5g/l – 9g/l (exprimé en acide tartrique). La majorité des vins blancs luxembourgeois contient entre 5g-12g de sucres résiduels par litre et présente un taux d’alcool entre 11 % vol et 13 % vol. Les coteaux de la Moselle luxembourgeoise offrent de bonnes conditions de maturation pour les cépages blancs. Ces cépages vinifiés en mono cépage trouvent ainsi leur pleine expression et donnent des vins vifs et racés (issus p. ex. de l’elbling, du pinot blanc et du riesling) ou plus ronds et aromatiques de bonne expression (à base de rivaner, d’auxerrois et de pinot gris). Caractéristiques analytiques générales Titre alcoométrique total maximal (en % du volume) Titre alcoométrique acquis minimal (en % du volume) Acidité totale minimale Acidité volatile maximale (en milliéquivalents par litre) Teneur maximale en anhydride sulfureux total (en milligrammes par litre) Vins de l'AOP Moselle Luxembourgeoise -Vins rouges/rosés Description textuelle concise Les vins rouges sont issus du Pinot noir, Pinot noir précoce, St. Laurent et Gamay. Leur acidité est généralement plus basse que celle du vin blanc et se situe entre 4 g/l et 6 g/l. …",
+   "lang": "de",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-LU-A0452",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-LU-A0452_sd0.txt. Machine translation (Argos Translate, offline) of the official German text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "La surface occupée par le vignoble se compose d'un sol dont les origines diverses remontent à l'époque géologique Trias. Plus de la moitié des vignes exploitées, principalement dans le Canton de Remich, bénéficie de sols profonds. Ici l'alliance du gypse et des marnes keupériennes permet de produire des vins harmonieusement ronds et plus moelleux. L'autre partie se situe dans le Canton de Grevenmacher. Un en déblais d'érosion, que sillonnent des couches imperméables, off calcaire conchylien qui confère aux vins un caractère plus dur en leur jeunesse, pour par la suite en faire des vins de races remarquables.",
+   "original": "La surface occupée par le vignoble se compose d'un sol dont les origines diverses remontent à l'époque géologique Trias. Plus de la moitié des vignes exploitées, principalement dans le Canton de Remich, bénéficie de sols profonds. Ici l'alliance du gypse et des marnes keupériennes permet de produire des vins harmonieusement ronds et plus moelleux. L'autre partie se situe dans le Canton de Grevenmacher. Un sol en déblais d'érosion, que sillonnent des couches imperméables, offre son calcaire conchylien qui confère aux vins un caractère plus dur en leur jeunesse, pour par la suite en faire des vins de races remarquables.",
+   "lang": "de",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-LU-A0452",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-LU-A0452_sd0.txt. Machine translation (Argos Translate, offline) of the official German text; the original is shown alongside."
+    }
+   ]
+  }
  }
 }

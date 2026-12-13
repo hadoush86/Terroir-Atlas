@@ -17,10 +17,20 @@
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
   },
   "governing_body": null,
-  "eu_protection_date": "2009-08-08"
+  "eu_protection_date": "2009-08-08",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
  },
  "identity_sources": [
   {
@@ -127,7 +137,7 @@
     "why": "ambiguous: [12953, 12963, 22304, 22710, 25001]"
    }
   ],
-  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -136,8 +146,65 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A0761",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0761_sd0.txt."
    }
-  ]
+  ],
+  "spec_names": {
+   "bellone": "Bellone",
+   "biancolella": "Biancolella",
+   "bombino-bianco": "Bombino Bianco",
+   "capolongo": "Capolongo",
+   "fiano": "Fiano",
+   "forastera": "Forastera",
+   "grechetto-bianco": "Grechetto",
+   "greco": "Greco",
+   "guarnaccia": "Guarnaccia",
+   "malvasia-bianca-di-candia": "Malvasia Bianca Di Candia",
+   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
+   "malvasia-del-lazio": "Malvasia Del Lazio",
+   "manzoni-bianco": "Manzoni Bianco",
+   "maturano-bianco": "Maturano",
+   "montonico-bianco": "Montonico Bianco",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "moscato-di-terracina": "Moscato Di Terracina",
+   "moscato-giallo": "Moscato Giallo",
+   "mostosa": "Mostosa",
+   "pampanaro": "Pampanaro",
+   "passerina": "Passerina",
+   "pecorino": "Pecorino",
+   "manseng-petit-blanc": "Petit Manseng",
+   "pinot-blanc": "Pinot Bianco",
+   "welschriesling": "Riesling Italico",
+   "riesling-weiss": "Riesling Renano",
+   "sauvignon-blanc": "Sauvignon",
+   "semillon": "Semillon",
+   "friulano": "Tocai Friulano",
+   "verdicchio-bianco": "Trebbiano Di Soave",
+   "trebbiano-giallo": "Trebbiano Giallo",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "vermentino": "Vermentino",
+   "vernaccia-di-san-gimignano": "Vernaccia Di S. Giminiano",
+   "viognier": "Viognier"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "moscato-di-terracina"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A0761",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0761_sd0.txt."
+  }
  },
  "styles": {
   "eu_categories": [
@@ -160,5 +227,41 @@
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
    }
   ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "White wine (also friendly) Short text description Wine presents: Color: from straw to slightly gilded Odore: fragrant, characteristic\"; intense in the type \"amabile\" Flavour: from dry, aromatic typical of the vine to amiable, pleasant and characteristic alcoholic strength total minimum: 11.50% vol. Extract not reducer minimum:20 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 5 in grams per liter expressed in tartaric acid Maximum volatile acid (in milliquivalents per liter): Maximum sulphur dioxide (in milligrams per liter): White Wine Passed Short text description Wine presents: Color: golden yellow with amber reflections; Odore: characteristic; Taste: sweet, pleasant, velvety. Minimum total volume alcoholic strength: 15.50% vol. Extract not reducer minimum:25 g/l. ...",
+   "original": "Vino bianco (anche amabile) Breve descrizione testuale Il vino presenta: Colore: dal paglierino al lievemente dorato Odore: fragrante, caratteristico”; intenso nella tipologia “amabile” Sapore: da asciutto, aromatico tipico del vitigno ad amabile, gradevole e caratteristico Titolo alcolometrico volumico totale minimo: 11,50% vol. Estratto non riduttore minimo:20 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Vino bianco passito Breve descrizione testuale Il vino presenta: Colore: giallo dorato con riflessi ambrati; Odore: caratteristico; Sapore: dolce, gradevole, vellutato. Titolo alcolometrico volumico totale minimo: 15,50% vol. Estratto non riduttore minimo:25 g/l. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0761",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0761_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "DOC \"Terracina\" or \"Moscato di Terracina\" The flat or softly hilly spelling of the production area, with soils consisting of alternations of sandy, sandy-argillous levels known as Duna Antica, and the exposure to the west, contribute to determining an airy, luminous environment that with a soil naturally dripping from the waste waters is particularly suitable for the cultivation of vineyards. The millenary wine history traceable to the ancient Greek colonies of “Amyclae” and “Anxur”, passing through the Romans, until today, is the general and fundamental proof of the close connection and interaction between human factors and the quality and the peculiar characteristics of DOC wine “Terracina”",
+   "original": "DOC \"Terracina\" o \"Moscato di Terracina\" L’orografia pianeggiante o dolcemente collinare dell’areale di produzione, con terreni costituiti da alternanze di livelli sabbiosi, sabbioso-argillosi noti come Duna Antica, e l’esposizione ad ovest, concorrono a determinare un ambiente arioso, luminoso che con un suolo naturalmente sgrondante dalle acque reflue è particolarmente vocato per la coltivazione dei vigneti. La millenaria storia vitivinicola riconducibile alle antiche colonie greche di “Amyclae” e “Anxur”, passando per i Romani, fino ai giorni nostri, è la generale e fondamentale prova della stretta connessione ed interazione esistente tra i fattori umani e la qualità e le peculiari caratteristiche del vino DOC “Terracina”",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0761",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0761_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
  }
 }

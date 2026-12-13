@@ -1,0 +1,136 @@
+{
+ "id": "us-royal-slope",
+ "name": {
+  "local": "Royal Slope",
+  "en": "Royal Slope"
+ },
+ "country": "US",
+ "parent": "us-columbia-valley",
+ "children": [],
+ "classification": {
+  "scheme": "United States: American Viticultural Areas (27 CFR part 9)",
+  "level": "AVA",
+  "eu_type": null,
+  "register_id": "27 CFR § 9.271",
+  "status": "registered",
+  "year_created": {
+   "value": 2020,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    },
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.271",
+     "title": "27 CFR § 9.271 Royal Slope",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    }
+   ],
+   "note": "The AVA took effect on 2020-10-02."
+  },
+  "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+  "us_states": [
+   "WA"
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+   "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+   "accessed": "2026-12-13",
+   "tier": "scholarly",
+   "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+  },
+  {
+   "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.271",
+   "title": "27 CFR § 9.271 Royal Slope",
+   "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/us/us-royal-slope.geojson",
+  "boundary_source_tier": "scholarly",
+  "approx": false,
+  "resolution": "register_polygon",
+  "centroid": [
+   -119.64896,
+   46.91745
+  ],
+  "bbox": [
+   -119.97989,
+   46.82917,
+   -119.28988,
+   46.99739
+  ],
+  "sources": [
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly",
+    "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+   }
+  ],
+  "boundary_note": "Digitised by UC Davis from the boundary description in 27 CFR part 9. TTB's description and the USGS maps it names are the legal boundary."
+ },
+ "grapes": {
+  "permitted": [],
+  "unresolved": [],
+  "note": "An AVA sets no list of grape varieties. A wine labelled with the AVA's name must have at least 85% of its grapes grown inside the AVA, and must be fully finished in the State, or one of the States, where the AVA lies (27 CFR 4.25(e)(3)).",
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Electronic Code of Federal Regulations",
+    "accessed": "2026-12-13",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "boundary": {
+   "text": "(1) The point of the beginning is on the Priest Rapids map at the intersection of the 250 meter elevation contour and the northern boundary of Section 8, T17N/R23E. From the beginning point, proceed east for approximately 7 miles along the northern boundaries of Sections 8, 9, 10, 11, and 12, T17N/R23E, and Sections 7 and 8, T17N/R24E to the northeast corner of Section 8, T17N/R24E; then\n(2) Proceed south for approximately 1 mile along the eastern boundary of Section 8 to the southeast corner of Section 8, T17N/R24 E; then\n\n(3) Proceed east for approximately 4 miles along the southern boundaries of Sections 9, 10, 11, and 12, T17N/R24E, to the southeastern corner of Section 12, T17N/R24E; then\n\n(4) Proceed north for approximately 1.8 miles along the eastern boundaries of Sections 12 and 1, T17N/R24E, to the intersection of the eastern boundary of Section 1 and the southern boundary of the Desert Unit of the Columbia Basin State Wildlife Area; then\n\n(5) Proceed easterly for approximately 20 miles along the boundary of the Desert Unit of the Columbia Basin State Wildlife Area to the intersection of the wildlife area boundary with O'Sullivan Dam Road/State Highway 262; then\n\n(6) Proceed east for approximately 1.5 miles along O'Sullivan Dam Road/State Highway 262 to the intersection of the road with an unnamed road known locally as H Road SE; then\n\n(7) Proceed southeasterly for approximately 1.6 miles along H Road SE to the intersection of the road with the southern boundary of Section 16, T17N/R28E; then\n\n(8) Proceed east for approximately 0.4 mile along the southern boundary of Section 16 to the intersection of the southeastern corner of Section 16, T17N/R28E, and the western boundary of the Columbia National Wildlife Refuge; then\n\n(9) Proceed southerly, then southwesterly, for approximately 8 miles along the western boundary of the Columbia National Wildlife Refuge and the concurrent western boundary of the Goose Lakes Unit of the Columbia Basin State Wildlife Area to the intersection of the wildlife refuge boundary with the eastern boundary of Section 14, T16N/R27E; then\n\n(10) Proceed south along the eastern boundaries of Sections 14, 23, 26, and 35, T16N/R27E, to the intersection of the eastern boundary of Section 35 with State Highway 26; then\n\n(11) Proceed northwesterly for approximately 3 miles along State Highway 26 to the intersection of the highway with the 250-meter elevation contour in the southwest corner of Section 21, T16/R27E; then\n\n(12) Proceed westerly for approximately 28 miles along the 250-meter elevation contour to the intersection of the elevation contour with the eastern boundary of Section 26, T16N/R23E; then\n\n(13) Proceed north for approximately 1,100 feet along the eastern boundary of Section 26 to the northeast corner of Section 26, T16N/R23E; then\n\n(14) Proceed west for 1 mile along the northern boundary of Section 26, T16N/R23E, to the intersection with the Start Printed Page 54494eastern boundary of Section 22, T16N/R23E; then\n\n(15) Proceed north for 1 mile along the eastern boundary of Section 22 to the northern boundary of Section 22, T16N/R23E; then\n\n(16) Proceed west for approximately 1.05 miles along the northern boundary of Section 22, T16N/R23E, to the intersection of the section boundary with the 250-meter elevation contour; then\n\n(17) Proceed northerly for approximately 10 miles along the 250-meter elevation contour to return to the beginning point.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.271",
+     "title": "27 CFR § 9.271 Royal Slope",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    },
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    }
+   ]
+  }
+ }
+}

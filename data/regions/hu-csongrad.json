@@ -17,7 +17,7 @@
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
   },
   "governing_body": null,
   "eu_protection_date": "2006-02-17"
@@ -76,7 +76,7 @@
    "harslevelue"
   ],
   "unresolved": [],
-  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 5 names in that list could not be matched to a variety in the atlas: Cabernet sauv., Ezerfürtű, Ügyiratszám: PDO-HU-A1383-AM01, Cserszegi fűszeres, Tramini.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -85,7 +85,73 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-HU-A1383",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-HU-A1383_sd0.txt."
    }
+  ],
+  "spec_names": {
+   "harslevelue": "Hárslevelü",
+   "zweigeltrebe-blau": "Zweigelt",
+   "veltliner-gruen": "Zöld veltelini",
+   "cabernet-franc": "Cabernet franc",
+   "generosa": "Generosa",
+   "portugieser-blau": "Kékoportó",
+   "blaufraenkisch": "Kékfrankos",
+   "kadarka-kek": "Kadarka",
+   "irsai-oliver": "Irsai Olivér",
+   "chardonnay-blanc": "Chardonnay",
+   "welschriesling": "Olasz rizling",
+   "muscat-ottonel": "Muscat ottonel",
+   "koevidinka": "Kövidinka",
+   "pinot-gris": "Szürkebarát",
+   "sauvignon-blanc": "Sauvignon blanc",
+   "mueller-thurgau-weiss": "Rizlingszilváni",
+   "riesling-weiss": "Rajnai rizling",
+   "pozsonyi": "Pozsonyi fehér",
+   "pinot-noir": "Pinot noir"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "zweigeltrebe-blau",
+   "veltliner-gruen",
+   "cabernet-franc",
+   "generosa",
+   "portugieser-blau",
+   "blaufraenkisch",
+   "kadarka-kek",
+   "irsai-oliver",
+   "harslevelue",
+   "chardonnay-blanc",
+   "welschriesling",
+   "muscat-ottonel",
+   "koevidinka",
+   "pinot-gris",
+   "sauvignon-blanc",
+   "mueller-thurgau-weiss",
+   "riesling-weiss",
+   "pozsonyi",
+   "pinot-noir"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-HU-A1383",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-HU-A1383_sd0.txt."
+  },
+  "principal_unresolved": [
+   "Cabernet sauv.",
+   "Ezerfürtű",
+   "Ügyiratszám: PDO-HU-A1383-AM01",
+   "Cserszegi fűszeres",
+   "Tramini"
   ]
  },
  "styles": {
@@ -106,5 +172,41 @@
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
    }
   ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "FEDERBOR Short text description Green - pale straw yellow - straw-yellow, fresh, white wines with no traces of barrel maturation with a primary aroma tone. Their defining mark is the spicy, flowery or fruity smell. Dry, semi-sweet or sweet white wines. General analytical characteristics Maximum total alcoholic strength by weight: Minimum total 9 alcoholic strength (% w / w): Acid content in minimum total 3,5 tartaric acid (g / l): Maximum volatile acid content 18 (milliequivalents / litre): Maximum total sulphur dioxide content (mg / l): ROFERBOR Brief description Light, pink, light, low acidity, low-fruity, low-fruity, low-fruity fragrance with no traces of barrel maturation. General analytical characteristics Maximum total alcoholic strength by weight: Minimum total 9 alcoholic strength (% w / w): Acid content in minimum total 3,5 tartaric acid (g / l): Maximum volatile acid content 18 (milliequivalents / litre): Maximum total sulphur dioxide content (mg / l): VÖRBOR Short description Blond rubin - more powerful ruby - ruby - simple, fruity, minimum oak wood and tannin aroma red wines, with a low acid content per case in the wine region and a medium alcoholic content for short term....",
+   "original": "FEHÉRBOR Rövid szöveges leírás Zöld -halvány szalmasárga -szalmasárga színű, üde, fehérborok, a hordós érlelés nyomait nélkülöző illat-és ízvilággal, primer aromahangsúllyal. Meghatározó jegyük a fűszeres, virágos vagy gyümölcsös illat. Száraz, félédes vagy édes fehérborok. Általános analitikai jellemzők Maximális teljes alkoholtartalom (tömegszázalék): Minimális teljes 9 alkoholtartalom (tömegszázalék): Minimális teljes 3,5 borkősavtartalomban (g/l) kifejezve savtartalom: Maximális illósavtartalom 18 (milliekvivalens/liter): Maximális teljes kén-dioxid-tartalom (mg/l): ROSÉBOR Rövid szöveges leírás Világos, rózsaszínű, könnyed, alacsony savérzető, visszafogott gyümölcsös illataromájú, a hordós érlelés nyomait nélkülöző illat-és ízvilággal. Általános analitikai jellemzők Maximális teljes alkoholtartalom (tömegszázalék): Minimális teljes 9 alkoholtartalom (tömegszázalék): Minimális teljes 3,5 borkősavtartalomban (g/l) kifejezve savtartalom: Maximális illósavtartalom 18 (milliekvivalens/liter): Maximális teljes kén-dioxid-tartalom (mg/l): VÖRÖSBOR Rövid szöveges leírás Halvány rubin – erőteljesebb rubin – rubin színű egyszerű, gyümölcsös, minimális tölgyfa és tannin aromájú vörösborok, a borvidékre jellemző esetenkénti alacsony savtartalommal, rövid határidejű fogyasztásra elkészítve, közepes alkoholtartalommal. …",
+   "lang": "hu",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-HU-A1383",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-HU-A1383_sd0.txt. Machine translation (Argos Translate, offline) of the official Hungarian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Wine The environmental characteristics of the production site are essentially determined by the flat, subterrestrial character, and by the rivers across the area and by their tributaries. In the production site, the characteristics are mainly the molten sand soils on the casting soil. The ecological environment allows for the production of light, moderate acid, softer wines, moderately rich in alcohol, which are rich in flavour and smell intense. Producers consciously adapted the variety structure to the ecological environment. In addition to traditional winemaking technology in the wine region, the use of reducing technology adapted to market needs, which allows the production of more succulent and fragrant wines, will be involved.",
+   "original": "Bor A termőhely környezeti jellemzőit alapvetően a sík, alföldi jelleg, és a térséget átszelő folyók, illetve ezek mellékfolyói határozzák meg. A termőhelyen főként az öntés talajon található lepelhomoktalajok a jellemzők. Az ökológiai környezet a könnyű, mérsékelt savtartalmú, lágyabb, alkoholban mérsékelten gazdag borok készítését teszi lehetővé, amelyek zamatban gazdagok, illatuk intenzív. A termelők a fajtaszerkezetet tudatosan az ökológiai környezethez igazították. A borvidéken a hagyományos borkészítés technológiája mellett szerepet kap a piaci igényekhez igazodó, azt kiszolgáló reduktív technológia alkalmazása, amely a zamatosabb, illatban gazdagabb borok készítését teszi lehetővé.",
+   "lang": "hu",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-HU-A1383",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-HU-A1383_sd0.txt. Machine translation (Argos Translate, offline) of the official Hungarian text; the original is shown alongside."
+    }
+   ]
+  }
  }
 }

@@ -14,7 +14,7 @@
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
   },
   "governing_body": null,
   "eu_protection_date": "1973-09-18",
@@ -213,7 +213,7 @@
   ],
   "note": {
    "beginner": "The Mosel is a narrow river valley cut into slate, with very steep vineyards. Its wines show ripe-fruit and floral aromas with a fine acid structure, and range from dry to nobly sweet.",
-   "expert": "The specification ties quality to slope: the highest solar radiation falls on the Steil- and Steilstlagen above an incised Devonian slate valley, at a growing-season mean of only 14.1 °C. Prädikat thresholds for Riesling (Kabinett 73°, Spätlese 80°, Auslese 88° Oechsle) are lower than for 'other white varieties', which reflects Riesling's place here. The single document's word 'mineralität' is a tasting descriptor; a direct soil-to-glass transfer is not established."
+   "expert": "The specification ties quality to slope: the highest solar radiation falls on the Steil- and Steilstlagen (steep and steepest sites) above an incised Devonian slate valley, at a growing-season mean of only 14.1 °C. Prädikat thresholds for Riesling (Kabinett 73°, Spätlese 80°, Auslese 88° Oechsle) are lower than for 'other white varieties', which reflects Riesling's place here. The single document's word 'mineralität' is a tasting descriptor; a direct soil-to-glass transfer is not established."
   },
   "sources": [
    {
@@ -268,7 +268,7 @@
      "unit": "Oechsle"
     },
     {
-     "term": "Kabinett (Riesling; Elbling 70)",
+     "term": "Kabinett (Riesling and every other variety except Elbling, which needs 70)",
      "value": 73,
      "unit": "Oechsle"
     },
@@ -431,7 +431,7 @@
     "why": "ambiguous homonym in VIVC: GEWUERZTRAMINER (12609); SAVAGNIN ROSE (10797)"
    }
   ],
-  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 3 names in that list could not be matched to a variety in the atlas: 08 Weißer Burgunder, 06 Ruländer, 03 Blauer Spätburgunder.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -440,7 +440,139 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-DE-A1270",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-DE-A1270_sd0.txt."
    }
+  ],
+  "spec_names": {
+   "accent": "Accent",
+   "acolon": "Acolon",
+   "arnsburger": "Arnsburger",
+   "auxerrois": "Auxerrois",
+   "bacchus-weiss": "Bacchus",
+   "pinot-precoce-noir": "Blauer Frühburgunder",
+   "blaufraenkisch": "Blauer Limberger",
+   "portugieser-blau": "Blauer Portugieser",
+   "pinot-noir": "Blauer Spätburgunder",
+   "bolero": "Bolero",
+   "cabernet-blanc": "Cabernet Blanc",
+   "cabernet-cortis": "Cabernet Cortis",
+   "cabernet-cubin": "Cabernet Cubin",
+   "cabernet-dorio": "Cabernet Dorio",
+   "cabernet-dorsa": "Cabernet Dorsa",
+   "cabernet-mitos": "Cabernet Mitos",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "dakapo": "Dakapo",
+   "domina": "Domina",
+   "dornfelder": "Dornfelder",
+   "dunkelfelder": "Dunkelfelder",
+   "ehrenbreitsteiner": "Ehrenbreitsteiner",
+   "ehrenfelser": "Ehrenfelser",
+   "faberrebe": "Faberrebe",
+   "bouvier": "Findling",
+   "muscat-a-petits-grains-blancs": "Gelber Muskateller",
+   "goldriesling": "Goldriesling",
+   "veltliner-gruen": "Grüner Veltliner",
+   "huxelrebe": "Huxelrebe",
+   "johanniter": "Johanniter",
+   "juwel": "Juwel",
+   "kerner": "Kerner",
+   "kernling": "Kernling",
+   "merlot-noir": "Merlot",
+   "merzling": "Merzling",
+   "morio-muskat": "Morio Muskat",
+   "muscat-ottonel": "Muskat Ottonel",
+   "mueller-thurgau-weiss": "Müller Thurgau",
+   "pinot-meunier": "Müllerrebe",
+   "ortega": "Ortega",
+   "perle": "Perle",
+   "phoenix": "Phoenix",
+   "prinzipal": "Prinzipal",
+   "prior": "Prior",
+   "regent": "Regent",
+   "regner": "Regner",
+   "reichensteiner": "Reichensteiner",
+   "rieslaner": "Rieslaner",
+   "rondo": "Rondo",
+   "elbling-rot": "Roter Elbling",
+   "rubinet": "Rubinet",
+   "pinot-gris": "Ruländer",
+   "saint-laurent": "Saint Laurent",
+   "saphira": "Saphira",
+   "sauvignon-blanc": "Sauvignon Blanc",
+   "scheurebe": "Scheurebe",
+   "schoenburger": "Schönburger",
+   "solaris": "Solaris",
+   "syrah": "Syrah",
+   "pinot-blanc": "Weißer Burgunder",
+   "elbling-weiss": "Weißer Elbling",
+   "riesling-weiss": "Weißer Riesling",
+   "optima": "Optima"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "regent",
+   "kerner",
+   "portugieser-blau",
+   "dornfelder",
+   "mueller-thurgau-weiss",
+   "riesling-weiss"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-DE-A1270",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-DE-A1270_sd0.txt."
+  },
+  "principal_unresolved": [
+   "08 Weißer Burgunder",
+   "06 Ruländer",
+   "03 Blauer Spätburgunder"
   ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Analytical values listed below, which are to be determined on the basis of a physical and chemical analysis in accordance with Article 26 of Regulation (EC) No 607/2009, are mandatory minimum values which have to be achieved for the wine varieties indicated in order to be able to use the designation: • Existing alcohol content of at least 5.5% vol. 7.0%vol for quality wine • Total alcoholic strength after enrichment max. 15% vol • Total sugar content according to Part A + B of Annex XIV to Regulation (EC) No 607/2009 Without prejudice to the conditions of use mentioned above in Part A of Annex XIV, the sugar content may not differ by more than 3 g/l and from Part B by more than 1 g/l from the indication on the label of the product. ...",
+   "original": "Analysemerkmale: 2.1. Analytisch Nachfolgend aufgeführte Analysewerte, die anhand einer physikalischen und chemischen Analyse gemäß Artikel 26 der VO (EG) Nr. 607/2009 zu ermitteln sind, sind verbindlich vorgegebene Mindestwerte, die bei den angegebenen Weinsorten erreicht werden müssen, um die Bezeichnung verwenden zu dürfen: •· Vorhandener Alkoholgehalt von mindestens 5,5%vol bei Beerenauslese etc. bzw. 7,0%vol bei Qualitätswein •· Gesamtalkoholgehalt nach Anreicherung max. 15%vol •· Gesamtzuckergehalt gemäß Anhang XIV Teil A +B der VO (EG) Nr. 607/2009 Unbeschadet der u. g. Verwendungsbedingungen in Anhang XIV Teil A darf der Zuckergehalt um nicht mehr als 3g/l und von Teil B um nicht mehr als 1g/l von der Angabe auf dem Etikett des Erzeugnisses abweichen. …",
+   "lang": "de",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-DE-A1270",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-DE-A1270_sd0.txt. Machine translation (Argos Translate, offline) of the official German text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Geographical area details 8.1. Geographical conditions 8.1.1. Landscape and morphology The Mosel wine-growing region, whose vineyards are predominantly located along the Mosel River and its tributaries Saar and Ruwer stretches over several natural units. From southwest to northeast are to be distinguished: the Obermosel (Perl to Konz), the Trier valley expansion (Konz to Schweich), the Mittelmosel (Schweich to Moselkern) and the Lower Mosel valley (Moselkern to Koblenz). Morphologically, the Moselle can be roughly divided into two sections. In the natural units Obermosel and Trierer valley expansion, the Moselle winds in the rather soft Mesozoic rocks (Buntsandstein, Muschelkalk and Keuper) of the Trier Bay. On the other hand, the river meanders in the natural spatial units of Central and Lower Mosel in a narrow Kerbtal valley cut into Devonian rocks of the Rhine shale mountains. On Mosel, Saar and Ruwer you will find vineyards at altitudes of about 65 to 375 m above NN. On average, the vineyards are located at a height of 180 m above NN. The vineyards are mainly (50%) exposed to SE-S-SW, the vineyards show an average exposure of 195° (SSW) relative to the entire growing area. 8.1.2. Geology In the Mosel wine region, Devonian rocks dominate by far. At the time of Devon, sediments were deposited in a sea basin. Near the coast these were sands, in the coastal distance Silte and Tone. In the Carboniferous Mountains, these now solidified deposits were unfolded into a mountain range (\"Rhine Shale Mountains\"). Today, in the areas where Devonian rocks stand, we find mainly quartzite sandstones, quartzites and (clay) slate. In the Buntsandstein deposited in the area of today's Trier Bay river and wind deposits, which today appear as sandstones. In the following periods – mussel lime and Keuper – calcareous marine deposits formed in the area of Trier Bay. Only in the area of the Obermosel are rocks of Keuper and mussel limestone found 8.2. Natural influences The weather data is an annual average with daily average temperatures of 9.7° C, in the growing season itself the average temperature is 14.1° C. Annual precipitation averages 760 mm, with 60 % of precipitation falling during the growing season. On average, the vines receive a direct solar radiation of 652,000 Wh/m during the 2 growing season. ...",
+   "original": "Angaben zum geografischen Gebiet 8.1. Geografische Verhältnisse 8.1.1. Landschaft und Morphologie Das Weinbaugebiet Mosel, dessen Weinberge überwiegend entlang des Flusses Mosel liegen und seine Nebenflüsse Saar und Ruwer erstreckt sich über mehrere naturräumliche Einheiten. Von Südwest nach Nordost sind zu unterscheiden: die Obermosel (Perl bis Konz), die Trierer Talweitung (Konz bis Schweich), die Mittelmosel (Schweich bis Moselkern) und das Untere Moseltal (Moselkern bis Koblenz). Morphologisch kann man die Mosel grob in zwei Abschnitte untergliedern. In den naturräumlichen Einheiten Obermosel und Trierer Talweitung windet sich die Mosel in den recht weichen mesozoischen Gesteinen (Buntsandstein, Muschelkalk und Keuper) der Trierer Bucht. Dagegen mäandriert der Fluss in den naturräumlichen Einheiten Mittel-und Untermosel in einem in devonische Gesteine des Rheinischen Schiefergebirges eingeschnittenen engen Kerbtal. An Mosel, Saar und Ruwer findet man weinbaulich genutzte Flächen in Höhen von etwa 65 bis 375 m über NN. Im Durchschnitt befinden sich die Rebflächen in einer Höhe von 180 m über NN. Die Weinberge sind hauptsächlich (zu 50%) SE-S-SW exponiert, bezogen auf das gesamte Anbaugebiet zeigen die Rebflächen eine durchschnittliche Exposition von 195° (SSW). 8.1.2. Geologie Im Weinbaugebiet Mosel dominieren bei Weitem devonische Gesteine. Zur Zeit des Devons lagerten sich in einem Meeresbecken Sedimente ab. In Küstennähe waren dies Sande, in Küstenferne Silte und Tone. Im Karbon wurden diese mittlerweile verfestigten Ablagerungen zu einem Gebirge („Rheinisches Schiefergebirge“) aufgefaltet. Heute finden wir in den Bereichen in denen devonische Gesteine anstehen hauptsächlich quarzitische Sandsteine, Quarzite und (Ton-) Schiefer. Im Buntsandstein lagerten sich im Bereich der heutigen Trierer Bucht Fluss-und Windablagerungen ab, die heute als Sandsteine in Erscheinung treten. In den folgenden Zeitabschnitten – Muschelkalk und Keuper – bildeten sich im Bereich der Trierer Bucht kalkhaltige Meeresablagerungen. Nur im Bereich der Obermosel sind Gesteine aus Keuper und Muschelkalk zu finden 8.2. Natürliche Einflüsse Die Wetterdaten stellen sich im Jahresmittel mit Tagesdurchschnittstemperaturen von 9,7° C, in der Vegetationsperiode selbst beträgt die Durchschnittstemperatur 14,1 ° C. Die Jahresniederschlagsmenge liegt durchschnittlich bei 760 mm, wobei 60 % der Niederschläge in der Vegetationsperiode fallen. Im Schnitt erhalten die Reben während der 2 Vegetationsperiode eine direkte solare Einstrahlung von 652.000 Wh/m . …",
+   "lang": "de",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-DE-A1270",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-DE-A1270_sd0.txt. Machine translation (Argos Translate, offline) of the official German text; the original is shown alongside."
+    }
+   ]
+  }
  }
 }

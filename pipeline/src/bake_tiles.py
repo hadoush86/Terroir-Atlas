@@ -26,14 +26,17 @@ from pyproj import Transformer
 from rasterio.features import rasterize
 from shapely.geometry import mapping, shape
 from shapely.ops import transform as shp_transform, unary_union
+from shapely.validation import make_valid
 
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 import bake as B  # noqa: E402
 import climate as C  # noqa: E402
+import tile_codec as TC  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 DATA = ROOT / "data"
 WEB = DATA / "web" / "tiles"
+RAW = ROOT / "pipeline" / "raw"
 LOG = ROOT / "pipeline" / "bake_log.jsonl"
 TODAY = time.strftime("%Y-%m-%d")
 HEIGHT_STEP_DM = 10
@@ -43,7 +46,8 @@ def member_geoms(ids):
     out = {}
     for rid in ids:
         r = json.loads((DATA / "regions" / f"{rid}.json").read_text())
-        out[rid] = (r, shape(json.loads((DATA / r["location"]["boundary_file"]).read_text())["features"][0]["geometry"]))
+        g = shape(json.loads((DATA / r["location"]["boundary_file"]).read_text())["features"][0]["geometry"])
+        out[rid] = (r, g if g.is_valid else make_valid(g))  # some US AVA outlines self-intersect
     return out
 
 
@@ -120,8 +124,7 @@ def refresh_vineyards(tid):
     from pyproj import CRS
     grid = {"crs": CRS.from_string(meta["crs"]), "transform": from_origin(x0, y1, res, res), "width": W, "height": H, "res": res,
             "bounds_ll": tuple(meta["bounds"]), "bounds_utm": (x0, y0, x1, y1)}
-    a = np.array(Image.open(d / meta["files"]["height"]).convert("RGB")).astype(np.float64)
-    dem = ((a[..., 0] * 256 + a[..., 1]) * meta.get("height_step_dm", 1) + meta["base_dm"]) / 10.0
+    dem = TC.read_dem(d, meta)
     mem = member_geoms(list(meta["members"]))
     union = unary_union([g for _, g in mem.values()])
     fwd = Transformer.from_crs(4326, grid["crs"], always_xy=True).transform
@@ -132,7 +135,7 @@ def refresh_vineyards(tid):
         return False, (vy_info or {}).get("error", "no parcels")
     vmask = rasterize([(mapping(shp_transform(fwd, p)), 1) for p in polys if not p.is_empty], out_shape=(H, W),
                       transform=grid["transform"], fill=0, dtype=np.uint8, all_touched=True).astype(bool)
-    Image.fromarray((vmask & umask).astype(np.uint8) * 255).save(d / "vineyards.png", optimize=True)
+    TC.save_layer(d / "vineyards.png", (vmask & umask).astype(np.uint8) * 255)
     members, chf_used = compute_members(mem, grid, dem, umask, vmask, vy_info, union.representative_point().y,
                                         old=meta["members"])
     meta["members"], meta["vineyards"] = members, vy_info
@@ -165,6 +168,9 @@ def redo_imagery(tid, img_px):
     (d / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, separators=(",", ":")))
 
 
+SKIP_VINEYARDS = False
+
+
 def bake_tile(t, max_px, img_px):
     t0 = time.time()
     tid = t["id"]
@@ -183,28 +189,52 @@ def bake_tile(t, max_px, img_px):
     umask = member_mask(union)
 
     dem, glo, used, missing, sea = B.bake_dem(grid)
+    if missing and umask.any() and (dem[umask] == 0.0).mean() > 0.01:
+        # A tile can be absent for two reasons. Copernicus publishes no tile that is all ocean: its own tile lists
+        # (tileList.txt of the GLO-30 and GLO-90 buckets, fetched 12 Dec 2026) leave those out, and sea level there is
+        # what the DEM itself gives the sea. Any other absent tile is land that failed to load, and sea level there
+        # would be invented terrain, so the bake stops.
+        listed = set()
+        for g_ in (30, 90):
+            lf = RAW / "bakecache" / f"copdem_{g_}_tileList.txt"
+            if not lf.exists():
+                try:
+                    import requests
+                    r = requests.get(f"https://copernicus-dem-{g_}m.s3.amazonaws.com/tileList.txt", timeout=60,
+                                     headers={"User-Agent": "TerroirAtlas-pipeline/0.1 (open-data research)"})
+                    r.raise_for_status()
+                    lf.parent.mkdir(parents=True, exist_ok=True)
+                    lf.write_text(r.text)
+                except Exception:
+                    pass  # no list: every absent square counts as land and the bake stops, as before
+            listed |= set(lf.read_text().split()) if lf.exists() else set()
+        land = [m for m in missing if not listed or m in listed or m.replace("_COG_10_", "_COG_30_") in listed]
+        if land:
+            raise RuntimeError(f"no DEM data over the appellation (absent tiles {land}); not baking a flat tile")
     base_dm = int(np.floor(dem.min() * 10))
     step = HEIGHT_STEP_DM  # 1 m steps: far below the DEM's own vertical accuracy (~2-4 m), much smaller files
     enc = np.clip(np.round((dem * 10 - base_dm) / step), 0, 65535).astype(np.uint16)
-    rgb = np.zeros((*enc.shape, 3), np.uint8)
-    rgb[..., 0], rgb[..., 1] = enc >> 8, enc & 255
-    Image.fromarray(rgb, "RGB").save(tmp / "height.webp", lossless=True, method=6, quality=100)
+    henc = TC.write_height(tmp / "height.webp", enc)  # exact MED-predictor form (tile_codec.py)
 
     c = union.representative_point()
-    img, imeta = B.bake_imagery(grid, c.y, img_px, per_tile_n=6)
+    # fewer scenes per Sentinel-2 square on very large tiles: each scene covers little of the tile, and time and disk grow with it
+    img, imeta = B.bake_imagery(grid, c.y, img_px, per_tile_n=6 if t["extent_km"] < 400 else 3)
     Image.fromarray(img).save(tmp / "image.webp", quality=74, method=6)
 
     wrb, props = B.soil_rasters(grid)
-    Image.fromarray(B.soil_rgba(wrb)).save(tmp / "soil.png", optimize=True)
+    TC.save_layer(tmp / "soil.png", B.soil_rgba(wrb))
 
-    polys, vy_info = B.fetch_vineyards(tuple(union.bounds))
+    if SKIP_VINEYARDS:  # OSM layer left for a later --refresh-vineyards run (the error key marks it for that)
+        polys, vy_info = None, {"error": "not fetched in this batch (Overpass unreachable from the build machine); refresh with --refresh-vineyards"}
+    else:
+        polys, vy_info = B.fetch_vineyards(tuple(union.bounds))
     vmask = np.zeros_like(umask)
     if polys:
         shapes = [(mapping(shp_transform(fwd, p)), 1) for p in polys if not p.is_empty]
         if shapes:
             vmask = rasterize(shapes, out_shape=umask.shape, transform=grid["transform"], fill=0, dtype=np.uint8,
                               all_touched=True).astype(bool)
-        Image.fromarray((vmask & umask).astype(np.uint8) * 255).save(tmp / "vineyards.png", optimize=True)
+        TC.save_layer(tmp / "vineyards.png", (vmask & umask).astype(np.uint8) * 255)
     elif polys is None:
         vy_info = {**(vy_info or {}), "error": (vy_info or {}).get("error", "Overpass unreachable")}
 
@@ -216,9 +246,9 @@ def bake_tile(t, max_px, img_px):
         "grid": {"width": grid["width"], "height": grid["height"], "res_m": grid["res"]},
         "exaggeration": B.choose_exaggeration(float(dem.max() - dem.min()), span), "base_dm": base_dm, "sea_level_dm": -base_dm,
         "z_range_m": [round(float(dem.min()), 1), round(float(dem.max()), 1)],
-        "height_encoding": "lossless WebP RGB: elevation_dm = (R*256 + G) * height_step_dm + base_dm",
-        "height_step_dm": step,
-        "dem": {"product": f"Copernicus GLO-{glo}", "tiles": used, "absent_tiles_ocean": missing},
+        **henc, "height_step_dm": step,
+        "dem": {"product": f"Copernicus GLO-{glo}" + (" (GLO-90 where GLO-30 has no public tile)" if any("_COG_30_" in u for u in used) and glo == 30 else ""),
+                "tiles": used, "absent_tiles_ocean": missing},
         "imagery": {"product": "Sentinel-2 L2A", **{k: imeta[k] for k in ("date_range", "n_used", "mgrs_tiles", "holes_pct")},
                     "composite": "per-pixel median of SCL-masked TCI scenes, common percentile stretch"},
         "soil": {"legend": B.soil_legend(wrb)},
@@ -263,12 +293,20 @@ def main():
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--only", nargs="*")
     ap.add_argument("--skip-country", nargs="*", default=[])
+    ap.add_argument("--skip-tile", nargs="*", default=[], help="leave these tile ids out (e.g. one too large to bake in one go)")
+    ap.add_argument("--max-extent-km", type=float, default=None, help="skip tiles wider than this (bake those with fewer workers: they need several GB of memory each)")
+    ap.add_argument("--min-extent-km", type=float, default=None, help="only tiles at least this wide")
     ap.add_argument("--country", nargs="*", default=[], help="bake only these countries")
+    ap.add_argument("--skip-vineyards", action="store_true", help="bake without the OSM vineyard layer (marked for --refresh-vineyards)")
     ap.add_argument("--refresh-vineyards", action="store_true", help="re-fetch OSM for baked tiles that have no vineyard layer")
     ap.add_argument("--redo-imagery", nargs="*", help="rebuild the imagery of these baked tiles (or all batch tiles if none given)")
     ap.add_argument("--worker", default="1", help="label of this worker in the pool (logs only)")
+    ap.add_argument("--max-site-mb", type=int, default=0,
+                    help="stop claiming new tiles once the deployed site (as tools/deploy_pages.sh assembles it) would reach this size")
     ap.add_argument("--shard", default="0/1", help="i/n: bake only every n-th tile starting at i (parallel workers)")
     a = ap.parse_args()
+    global SKIP_VINEYARDS
+    SKIP_VINEYARDS = a.skip_vineyards
     if a.redo_imagery is not None:
         ids = a.redo_imagery or sorted(p.name for p in WEB.iterdir() if p.name.startswith("t-") and not p.name.endswith(".partial")
                                        and (p / "meta.json").exists() and "rebuilt_at" not in json.loads((p / "meta.json").read_text())["imagery"])
@@ -298,10 +336,17 @@ def main():
             continue
         if a.only and t["id"] not in a.only:
             continue
+        if t["id"] in a.skip_tile:
+            continue
+        if (a.max_extent_km and t["extent_km"] > a.max_extent_km) or (a.min_extent_km and t["extent_km"] < a.min_extent_km):
+            continue
         if t["country"] in a.skip_country or (a.country and t["country"] not in a.country):
             continue
         if t.get("baked_trial") or (WEB / t["id"] / "meta.json").exists():
             continue
+        if a.max_site_mb and site_mb() >= a.max_site_mb:
+            print(f"site is {site_mb()} MB, at the --max-site-mb {a.max_site_mb} cap: stopping", flush=True)
+            break
         # a tile that already failed during this pool run (another worker) is left for an explicit --only retry
         if t["id"] in failed_since(RUN_START):
             continue
@@ -334,6 +379,16 @@ def main():
         done += 1
         if a.limit and done >= a.limit:
             break
+
+
+def site_mb():
+    """Size in MB of what tools/deploy_pages.sh copies, plus 2 MB per tile being baked right now (in-flight work)."""
+    import subprocess
+    parts = ["index.html", "manifest.webmanifest", "sw.js", "app", "vendor", "icons", "data/web", "data/regions", "data/grapes",
+             "data/boundaries", "data/countries.json"]
+    out = subprocess.run(["du", "-smc", *[str(ROOT / p) for p in parts]], capture_output=True, text=True).stdout
+    total = int(out.strip().splitlines()[-1].split()[0])
+    return total + 2 * len(list(WEB.glob("*.partial")))
 
 
 if __name__ == "__main__":

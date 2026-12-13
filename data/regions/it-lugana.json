@@ -14,10 +14,20 @@
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
   },
   "governing_body": null,
-  "eu_protection_date": "1973-09-18"
+  "eu_protection_date": "1973-09-18",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
  },
  "identity_sources": [
   {
@@ -126,7 +136,7 @@
     "why": "ambiguous: [17116, 17129]"
    }
   ],
-  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -135,8 +145,79 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A1322",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1322_sd0.txt."
    }
-  ]
+  ],
+  "spec_names": {
+   "bianchetta-trevigiana": "Bianchetta Trevigiana",
+   "bussanello": "Bussanello",
+   "cortese": "Cortese",
+   "durella": "Durella",
+   "erbaluce-bianca": "Erbaluce",
+   "erbamat": "Erbamat",
+   "garganega": "Garganega",
+   "goldtraminer": "Goldtraminer",
+   "grapariol": "Grapariol",
+   "invernenga": "Invernenga",
+   "kerner": "Kerner",
+   "malvasia-bianca-di-candia": "Malvasia Bianca Di Candia",
+   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
+   "malvasia-di-candia-aromatica": "Malvasia Di Candia Aromatica",
+   "malvasia-istriana": "Malvasia Istriana",
+   "manzoni-bianco": "Manzoni Bianco",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "moscato-giallo": "Moscato Giallo",
+   "nosiola": "Nosiola",
+   "pinot-blanc": "Pinot Bianco",
+   "welschriesling": "Riesling Italico",
+   "riesling-weiss": "Riesling Renano",
+   "sauvignon-blanc": "Sauvignon",
+   "semillon": "Semillon",
+   "silvaner-gruen": "Sylvaner Verde",
+   "timorasso": "Timorasso",
+   "friulano": "Tocai Friulano",
+   "verdicchio-bianco": "Trebbiano Di Soave",
+   "trebbiano-giallo": "Trebbiano Giallo",
+   "trebbiano-romagnolo": "Trebbiano Romagnolo",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "veltliner-gruen": "Veltliner",
+   "verdea": "Verdea",
+   "verdese": "Verdese",
+   "viognier": "Viognier",
+   "fleurtai": "Fleurtai",
+   "helios": "Helios",
+   "iasma-eco-3": "Iasma Eco 3",
+   "iasma-eco-4": "Iasma Eco 4",
+   "johanniter": "Johanniter",
+   "mueller-thurgau-weiss": "Mueller Thurgau",
+   "muscaris": "Muscaris",
+   "palava": "Palava",
+   "sauvignon-kretos": "Sauvignon Kretos",
+   "sauvignon-nepis": "Sauvignon Nepis",
+   "sauvignon-rytos": "Sauvignon Rytos",
+   "solaris": "Solaris",
+   "soreli": "Soreli",
+   "souvignier-gris": "Souvignier Gris"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "verdicchio-bianco"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A1322",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1322_sd0.txt."
+  }
  },
  "styles": {
   "eu_categories": [
@@ -159,5 +240,41 @@
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
    }
   ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Lugana, Lugana Superiore, Lugana Riserva, Lugana Vendemmia Tardiva, Lugana Spumante Short text description The wines have a greenish straw yellow color with a slightly golden yellow tendency with aging. Delicate, pleasant fragrance, characteristic with floral notes and almond, citrus fruits, hazelnut, focaia stone and balsamic. Fresh taste, soft, harmonious, garbate, sapid of mineral matrix, with possible perception of wood. Minimum total volume alcoholic strength: 11% vol; Extract not reduced minimum: 15 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.5 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter):",
+   "original": "Lugana, Lugana Superiore, Lugana Riserva, Lugana Vendemmia Tardiva, Lugana Spumante Breve descrizione testuale I vini hanno colore dal giallo paglierino verdolino con tendenza al giallo leggermente dorato con l’invecchiamento. Profumo delicato, gradevole, caratteristico con note floreali e di mandorla, agrume, nocciola, pietra focaia e balsamico. Sapore fresco, morbido, armonico, garbato, sapido di matrice minerale, con eventuale percezione di legno. Titolo alcolometrico volumico totale minimo: 11% vol; Estratto non riduttore minimo: 15 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro):",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1322",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1322_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Lugana, Lugana Superiore, Lugana Riserva, Lugana Vendemmia Tardiva and Lugana Spumante The almost homogeneous pedological characteristics, mainly flat territory of calcareous clay nature. The microclimate of Lake Garda, \"climate nucleus\" perfect to care and enhance the peculiarities of a particular grape such as Turbiana. Human factors with varietal composition where Turbiana grape must be present for at least 90%. The care of the territory and the vineyards with the traditional processing called “baulatura” that favors the draining of meteoric waters. Lugana, 5 municipal administrations, 2 provinces, 2 regions, one diocese. People, today different, but with ancient common origins that value and ennoble this territory.",
+   "original": "Lugana, Lugana Superiore, Lugana Riserva, Lugana Vendemmia Tardiva e Lugana Spumante Le caratteristiche pedologiche pressoché omogenee, territorio prevalentemente pianeggiante di natura argilloso calcarea. Il microclima del Lago di Garda, “culla climatica” perfetta per accudire e valorizzare le peculiarità di un’uva particolare come la Turbiana. I fattori umani con la composizione varietale dove l’uva Turbiana deve essere presente per almeno il 90%. La cura del territorio e dei vigneti con la tradizionale lavorazione detta “baulatura” che favorisce lo sgrondo delle acque meteoriche. Il Lugana, 5 amministrazioni comunali, 2 provice, 2 regioni, un’unica diocesi. Genti, oggi diverse, ma con antiche origini comuni che valorizzano e nobilitano questo territorio.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1322",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1322_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
  }
 }

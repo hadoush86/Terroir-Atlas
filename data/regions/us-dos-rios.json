@@ -1,0 +1,136 @@
+{
+ "id": "us-dos-rios",
+ "name": {
+  "local": "Dos Rios",
+  "en": "Dos Rios"
+ },
+ "country": "US",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "United States: American Viticultural Areas (27 CFR part 9)",
+  "level": "AVA",
+  "eu_type": null,
+  "register_id": "27 CFR § 9.175",
+  "status": "registered",
+  "year_created": {
+   "value": 2005,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    },
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.175",
+     "title": "27 CFR § 9.175 Dos Rios",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    }
+   ],
+   "note": "The AVA took effect on 2005-11-14."
+  },
+  "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+  "us_states": [
+   "CA"
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+   "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+   "accessed": "2026-12-13",
+   "tier": "scholarly",
+   "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+  },
+  {
+   "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.175",
+   "title": "27 CFR § 9.175 Dos Rios",
+   "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/us/us-dos-rios.geojson",
+  "boundary_source_tier": "scholarly",
+  "approx": false,
+  "resolution": "register_polygon",
+  "centroid": [
+   -123.3532,
+   39.72798
+  ],
+  "bbox": [
+   -123.4232,
+   39.67096,
+   -123.26738,
+   39.80368
+  ],
+  "sources": [
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly",
+    "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+   }
+  ],
+  "boundary_note": "Digitised by UC Davis from the boundary description in 27 CFR part 9. TTB's description and the USGS maps it names are the legal boundary."
+ },
+ "grapes": {
+  "permitted": [],
+  "unresolved": [],
+  "note": "An AVA sets no list of grape varieties. A wine labelled with the AVA's name must have at least 85% of its grapes grown inside the AVA, and must be fully finished in the State, or one of the States, where the AVA lies (27 CFR 4.25(e)(3)).",
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Electronic Code of Federal Regulations",
+    "accessed": "2026-12-13",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "boundary": {
+   "text": "(1) Beginning in the northwestern quarter of the Dos Rios map in section 32, T22N, R13W, at the intersection of the 2,000-foot contour line and Poonkinny Road, proceed southerly and then easterly along the meandering 2,000-foot contour line to its intersection with the eastern boundary of section 2, T21N, R13W, immediately south of State Route 162 (Dos Rios Quadrangle); then (2) Proceed straight south along the section line, crossing the Middle Fork of the Eel River, to the southeast corner of section 11, T21N, R13W (Dos Rios Quadrangle); then (3) Proceed 0.9 mile straight west along the southern boundary of section 11 to its intersection with the 2,000-foot elevation line, T21N, R13W (Dos Rios Quadrangle); then (4) Proceed northerly then westerly along the meandering 2,000-foot contour line, crossing Big Water Canyon, Doghouse Creek, and Eastman Creek, to the contour line&#39;s intersection with the southern boundary of section 17, T21N, R13W (Dos Rios Quadrangle); then (5) Proceed 2.1 miles straight west along the section line, crossing the Eel River, to the section line&#39;s intersection with the 2,000-foot contour line along the southern boundary of section 18, T21N, R13W (Dos Rios Quadrangle); then (6) Proceed northerly along the meandering 2,000-foot contour line, crossing between the Dos Rios and Laytonville maps (passing around the Sims 2208 benchmark near the southeast corner of section 36, T22N, R14W), and, returning to the Laytonville map, continue westerly to the contour line&#39;s intersection with the southwest corner of section 36, T22N, R14W, at Windy Point (Laytonville Quadrangle); then (7) Proceed 1.2 miles straight north along the section line to its intersection with the 2,000-foot elevation line, section 25, T22N, R14W (Laytonville Quadrangle); then (8) Proceed northerly along the meandering 2,000-foot elevation, crossing between the Laytonville and Iron Peak maps, and, returning to the Iron Peak map, continue along the contour line to its intersection with the western boundary of section 14 immediately south of an unnamed unimproved road, T22N, R14W (Iron Peak Quadrangle); then (9) Proceed straight north along the section line to the southeast corner of section 3, T22N, R14W (Iron Peak Quadrangle); then (10) Proceed straight west along the section line to the southwest corner of section 3, T22N, R14W (Iron Peak Quadrangle); then (11) Proceed straight north along the section line to the northwest corner of section 3, T22N, R14W (Iron Peak Quadrangle); then (12) Proceed straight east along the section line, crossing the Eel River, to the northeast corner of section 2, which coincides with the Round Valley Indian Reservation&#39;s southern boundary, T22N, R14W (Iron Peak Quadrangle); then (13) Proceed straight south along the section line to the southeast corner of section 2, T22N, R14W (Iron Peak Quadrangle); then (14) Proceed 0.3 mile straight east to the section line&#39;s intersection with the 2,000-foot elevation line along the northern boundary of section 12, T22N, R14W, west of Eberle Ridge, (Iron Peak Quadrangle); and (15) Proceed generally southeast along the meandering 2,000-foot elevation, crossing onto the Covelo West map and continuing southerly along the 2,000-foot contour line from Stoner Creek in section 18, T22N, R13W, and, returning to the Dos Rios map, continue southeasterly along the 2,000-foot contour line (crossing Goforth and Poonkinny Creeks), to the beginning point at the contour line&#39;s intersection with Poonkinny Road.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.175",
+     "title": "27 CFR § 9.175 Dos Rios",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    },
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    }
+   ]
+  }
+ }
+}

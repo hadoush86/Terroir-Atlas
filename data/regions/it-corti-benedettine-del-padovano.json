@@ -14,10 +14,20 @@
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; to be sourced from the national register in Phase 4."
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
   },
   "governing_body": null,
-  "eu_protection_date": "2006-02-17"
+  "eu_protection_date": "2006-02-17",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
  },
  "identity_sources": [
   {
@@ -143,7 +153,7 @@
     "why": "ambiguous: [17116, 17129]"
    }
   ],
-  "note": "All varieties permitted by the product specification (principal/secondary split and blending rules to be added from the specification text).",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -152,8 +162,108 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A0456",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0456_sd0.txt."
    }
-  ]
+  ],
+  "spec_names": {
+   "ancellotta": "Ancellotta",
+   "barbera-nera": "Barbera",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "carmenere": "Carmenère",
+   "cavrara": "Cavrara",
+   "chardonnay-blanc": "Chardonnay",
+   "corbina": "Corbina",
+   "blaufraenkisch": "Franconia",
+   "garganega": "Garganega",
+   "glera": "Glera",
+   "grapariol": "Grapariol",
+   "dorona-veneziana": "Incrocio Bianco Fedit 51 C.S.G.",
+   "cot": "Malbech",
+   "malvasia-istriana": "Malvasia Istriana",
+   "manzoni-bianco": "Manzoni Bianco",
+   "manzoni-moscato": "Manzoni Moscato",
+   "marzemina-bianca": "Marzemina Bianca",
+   "marzemina-nera-bastarda": "Marzemina Grossa",
+   "marzemino": "Marzemino",
+   "merlot-noir": "Merlot",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "moscato-giallo": "Moscato Giallo",
+   "verdot-petit": "Petit Verdot",
+   "pinella": "Pinella",
+   "pinot-blanc": "Pinot Bianco",
+   "pinot-gris": "Pinot Grigio",
+   "pinot-noir": "Pinot Nero",
+   "raboso-piave": "Raboso Piave",
+   "raboso-veronese": "Raboso Veronese",
+   "refosco-dal-peduncolo-rosso": "Refosco Dal Peduncolo Rosso",
+   "regent": "Regent",
+   "welschriesling": "Riesling Italico",
+   "riesling-weiss": "Riesling Renano",
+   "sauvignon-blanc": "Sauvignon",
+   "semillon": "Semillon",
+   "syrah": "Syrah",
+   "friulano": "Tocai Friulano",
+   "garnacha-tinta": "Tocai Rosso",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "turchetta": "Turchetta",
+   "verduzzo-friulano": "Verduzzo Friulano",
+   "verduzzo-trevigiano": "Verduzzo Trevigiano",
+   "viognier": "Viognier",
+   "cabernet-carbon": "Cabernet Carbon",
+   "cabernet-cortis": "Cabernet Cortis",
+   "cabernet-eidos": "Cabernet Eidos",
+   "cabernet-volos": "Cabernet Volos",
+   "fleurtai": "Fleurtai",
+   "bela-dinka": "Glera Lunga",
+   "helios": "Helios",
+   "johanniter": "Johanniter",
+   "julius": "Julius",
+   "marselan": "Marselan",
+   "merlot-kanthus": "Merlot Kanthus",
+   "merlot-khorus": "Merlot Khorus",
+   "mueller-thurgau-weiss": "Mueller Thurgau",
+   "muscaris": "Muscaris",
+   "palava": "Palava",
+   "prior": "Prior",
+   "sauvignon-kretos": "Sauvignon Kretos",
+   "sauvignon-nepis": "Sauvignon Nepis",
+   "sauvignon-rytos": "Sauvignon Rytos",
+   "solaris": "Solaris",
+   "soreli": "Soreli",
+   "souvignier-gris": "Souvignier Gris"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "chardonnay-blanc",
+   "carmenere",
+   "moscato-giallo",
+   "merlot-noir",
+   "sauvignon-blanc",
+   "friulano",
+   "refosco-dal-peduncolo-rosso",
+   "raboso-veronese",
+   "raboso-piave",
+   "pinot-gris",
+   "pinot-blanc"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A0456",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0456_sd0.txt."
+  }
  },
  "styles": {
   "eu_categories": [
@@ -177,5 +287,41 @@
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
    }
   ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Red, Rose, Merlot, Cabernet, Cabernet Sauvignon, Raboso, Raboso passito, Refosco peduncolo rosso, Novello. Short text description The red wines, some also in a reserved version, have a colour from ruby red in young people, to garnet red with ageing. The smell is intense and, depending on the vine, they can present scents ranging from licorice to black pepper. The taste is dry and intense, with a characteristic velvety taste with excellent sapidity. Total alcoholic strength minimum 11,00 % vol, extract not reduced minimum 17.0 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.5 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): White, Pinot Blanc, Pinot Grigio, Chardonnay, Chardonnay sparkling, Chardonnay, Sauvignon, Tai, Moscato sparkling wine. Short text description White wines are characterized by a straw yellow to greenish colour in the first months of life and this shade tends to fade with ageing. The perfume can be delicate to intense; the aged wines have notes of dried and ripe fruit. ...",
+   "original": "Rosso, Rosato, Merlot, Cabernet, Cabernet Sauvignon, Raboso, Raboso passito, Refosco peduncolo rosso, Novello. Breve descrizione testuale II vini rossi, taluni anche in versione riserva, presentano un colore dal rosso rubino nei giovani, al rosso granato con l’invecchiamento. All’olfatto risultano intensi e, a seconda del vitigno, possono presentare profumi che variano dalla liquirizia al pepe nero. Al sapore sono asciutti e intensi, con un caratteristico sapore vellutato con una eccellente sapidità. Titolo alcolometrico volumico totale minimo 11,00 % vol, estratto non riduttore minimo 17,0 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Bianco, Pinot bianco, Pinot grigio, Chardonnay, Chardonnay spumante, Chardonnay frizzante, Sauvignon, Tai, Moscato spumante. Breve descrizione testuale I vini bianchi sono caratterizzati da un colore da giallo paglierino a verdognolo nei primi mesi di vita e tale sfumatura tende a svanire con l’invecchiamento. Il profumo può essere dal delicato all’intenso; i vini più invecchiati presentano note di frutta secca e matura. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0456",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0456_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Benedictine Courts of Padua The homogeneous soils of alluvial origin, are very fertile, rich in organic substances and minerals; they determine young wines rich in sugars with high softness and structure, while the rotondity is obtained with the maturation and aging in barriques. The Mediterranean climate guarantees, both in white and red wines, an excellent phenological maturation enhancing aromas and smells of all kinds. Late harvests produce structured, consistent and fragrant wines suitable for long aging in barriques. The air of the area, not far from the sea, prevents the stagnation of moisture, reducing the incidence of molds and diseases on the grapes destined for drying.",
+   "original": "Corti benedettine del Padovano I terreni omogenei di origine alluvionale, sono molto fertili, ricchi di sostanze organiche e minerali; determinano vini giovani ricchi di zuccheri con elevata morbidezza e struttura, mentre la rotondità si ottiene con la maturazione e l’affinamento in barrique. Il clima mediterraneo, garantisce, sia nei vini bianchi che in quelli rossi, un’ottima maturazione fenologica esaltando profumi e odori di ogni genere. Con vendemmie tardive si realizzano vini strutturati, consistenti e profumati adatti ad un lungo invecchiamento in barriques. L’aria della zona, non distante dal mare, impedisce il ristagno dell’umidità, riducendo l’incidenza di muffe e malattie sull’uva destinata ad appassimento.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0456",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0456_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
  }
 }
