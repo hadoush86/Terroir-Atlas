@@ -1,0 +1,6 @@
+SELECT DISTINCT ?item ?name ?coord ?prov WHERE {
+  VALUES ?cls { wd:Q33146843 wd:Q2471024 wd:Q3578062 wd:Q15078955 wd:Q1203424 }
+  ?item wdt:P31 ?cls ; wdt:P625 ?coord .
+  OPTIONAL { ?item wdt:P131 ?prov }
+  ?item rdfs:label ?name . FILTER(LANG(?name) IN ("es","ca","gl","eu"))
+}

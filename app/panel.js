@@ -10,12 +10,14 @@ const STATUS_TXT = {
 };
 const NO_GRAPES = '<p class="note">No permitted-variety list for this area in the sources loaded so far.</p>';
 const NO_TEXT = '<p class="note">No official description of this area is available yet. Texts here come only from the official product specification (the EU single document) or from reviewed sources; nothing is written by hand.</p>';
-const LANG_EN = { de: 'German', it: 'Italian', fr: 'French', el: 'Greek', pt: 'Portuguese', ro: 'Romanian', hu: 'Hungarian', cs: 'Czech', sk: 'Slovak', sl: 'Slovenian', bg: 'Bulgarian', nl: 'Dutch', da: 'Danish', pl: 'Polish', es: 'Spanish', sv: 'Swedish', lt: 'Lithuanian', et: 'Estonian', lv: 'Latvian', hr: 'Croatian', tr: 'Turkish', en: 'English' };
+const REG_TXT = { official_loaded: 'official register loaded', official_partial: 'official register partly loaded', none_exists: 'no national register exists', pending: 'national register not loaded yet' };
+const LANG_EN = { ca: 'Catalan', gl: 'Galician', eu: 'Basque', de: 'German', it: 'Italian', fr: 'French', el: 'Greek', pt: 'Portuguese', ro: 'Romanian', hu: 'Hungarian', cs: 'Czech', sk: 'Slovak', sl: 'Slovenian', bg: 'Bulgarian', nl: 'Dutch', da: 'Danish', pl: 'Polish', es: 'Spanish', sv: 'Swedish', lt: 'Lithuanian', et: 'Estonian', lv: 'Latvian', hr: 'Croatian', tr: 'Turkish', en: 'English' };
 function officialText(t) {
   const paras = t.text.split(/\n\n+/).map(x => `<p>${esc(x)}</p>`).join('');
   const lang = LANG_EN[t.lang] || t.lang;
   return `${paras}${t.machine_translated ? `<p class="note">${t.translated_by === 'assistant' ? `Translated from the official ${esc(lang)} text by the AI assistant that built this dataset` : `Machine translation (offline) of the official ${esc(lang)} text; wording may be awkward`}. The original is authoritative.</p>
-    <details class="orig"><summary>Original ${esc(lang)} text</summary>${t.original.split(/\n\n+/).map(x => `<p lang="${esc(t.lang)}">${esc(x)}</p>`).join('')}</details>` : ''}${srcList(t.sources)}`;
+    <details class="orig"><summary>Original ${esc(lang)} text</summary>${t.original.split(/\n\n+/).map(x => `<p lang="${esc(t.lang)}">${esc(x)}</p>`).join('')}</details>`
+    : t.lang && t.lang !== 'en' ? `<p class="note">The official ${esc(lang)} text, as published. No English translation yet.</p>` : ''}${srcList(t.sources)}`;
 }
 
 // Plain words for codes (audit item 4); the code stays in a tooltip. Class bounds are the published definitions:
@@ -81,7 +83,7 @@ export async function countrySheet(iso) {
     <p class="note beginner-only">The OIV vineyard area includes table and drying grapes, not only wine grapes.</p>
     <h2>Wine regions (${list.length})</h2>
     ${list.length ? list.map(r => regionButton(r)).join('') : '<p class="note">' + esc(c.register?.note || 'No regions loaded yet.') + '</p>'}
-    <p class="note expert-only">Register status: <b>${esc(c.register.status)}</b>${c.register.note ? ' · ' + esc(c.register.note) : ''}</p>
+    <p class="note expert-only">Register status: <b>${esc(REG_TXT[c.register.status] || c.register.status)}</b>${c.register.note && !/^National register or regulator/.test(c.register.note) ? ' · ' + esc(c.register.note) : ''}</p>
     ${srcList(c.sources)}`;
 }
 
@@ -195,6 +197,8 @@ export function tierLabel(cl, country) {
   if (cl.national_tier_source && lv === cl.national_tier && cl.eu_type) return `${lv} (EU ${cl.eu_type})`;
   if (lv !== cl.level) return lv === 'AOC/AOP' ? 'AOC/AOP (EU protected designation of origin)' : lv;
   if (cl.national_tier) return cl.national_tier + (cl.eu_type && cl.eu_type !== cl.national_tier ? ` (EU ${cl.eu_type})` : '');
+  if (cl.level === 'AVA') return 'American Viticultural Area (AVA)';
+  if (country === 'AU') return `Australian geographical indication (${cl.level.toLowerCase()})`;
   return cl.level === 'PDO' || cl.level === 'PGI' ? `${cl.level === 'PDO' ? 'Protected designation of origin' : 'Protected geographical indication'} (${cl.level})` : cl.level;
 }
 
@@ -204,7 +208,9 @@ const grapeNames = () => (grapeNamesP ||= getJSON('data/web/grapes.json'));
 function grapeBlock(r, gn = {}) {
   const g = r.grapes, st = r.styles;
   if (!g && !st) return `<h2>Grapes, styles and rules</h2>${NO_GRAPES}`;
-  return `${g ? `<h2>Permitted grapes${g.permitted ? ` (${g.permitted.length})` : ''}</h2>` : ''}
+  const gname = x => g.spec_names?.[x] || gn[x]?.[0] || x.replace(/-\d+$/, '').replace(/-/g, ' ');
+  return `${g ? `<h2>${g.permitted?.length ? `Permitted grapes (${g.permitted.length})` : g.principal?.length ? 'Main grapes' : 'Grapes'}</h2>` : ''}
+    ${!g?.permitted?.length && g?.principal?.length ? `<p>${g.principal.map(x => `<a class="link" href="#/g/${esc(x)}">${esc(gname(x))}</a>`).join(', ')}</p>` : ''}
     ${g?.permitted?.length ? `<p>${g.permitted.map(x => [x, g.spec_names?.[x] || gn[x]?.[0] || x.replace(/-\d+$/, '').replace(/-/g, ' '), gn[x]?.[0]])
       .sort((a, b) => a[1].localeCompare(b[1]))
       .map(([x, n, intl]) => `<a class="link" href="#/g/${esc(x)}">${esc(n)}</a>${intl && !sameName(intl, n) ? ` <span class="src">(${esc(intl)})</span>` : ''}`).join(', ')}</p>
@@ -256,6 +262,8 @@ function contentBlocks(r, opt = {}) {
   const ot = r.official_texts;
   if (off && ot?.wine) out.push(`<h2>The wine (official description)</h2>${officialText(ot.wine)}`);
   if (off && ot?.link) out.push(`<h2>Link to the place: history and land (official)</h2>${officialText(ot.link)}`);
+  if (off && ot?.boundary) out.push(`<h2>Official boundary${r.classification?.register_id ? ` (${esc(r.classification.register_id)})` : ''}</h2>
+    <details class="fold"><summary>Read the legal boundary description</summary>${officialText(ot.boundary)}</details>`);
   if (opt.only) return out.join('');
   if (somm && sm?.note) out.push(`<h2>Sommelier's note</h2><p class="beginner-only">${esc(sm.note.beginner)}</p><p class="expert-only">${esc(sm.note.expert)}</p>`);
   if (so?.main) out.push(`<h2>Soils and geology</h2><ul class="list">${[...so.main, ...(so.secondary || [])].map(u =>
@@ -322,7 +330,7 @@ export async function regionSheet(id, meta) {
       ${r.name.alt?.length ? '<br>Also: ' + r.name.alt.map(esc).join(', ') : ''}</p>
     <div class="tags">${cl.register_id ? `<span class="tag">${esc(cl.register_id)}</span>` : ''}<span class="tag">${esc(statusLabel(cl.status))}</span>
       ${cl.eu_protection_date ? `<span class="tag">EU protection ${esc(cl.eu_protection_date)}</span>` : ''}
-      ${loc.boundary_source_tier ? `<span class="tag ${loc.boundary_source_tier === 'official' ? '' : 'warn'}">boundary: ${esc(loc.boundary_source_tier.replace('_', ' '))}</span>` : '<span class="tag warn">no boundary yet</span>'}</div>
+      ${loc.boundary_source_tier === 'approx' && !loc.boundary_file ? '<span class="tag warn">approximate position, no boundary yet</span>' : loc.boundary_source_tier ? `<span class="tag ${loc.boundary_source_tier === 'official' ? '' : 'warn'}">boundary: ${esc(loc.boundary_source_tier.replace('_', ' '))}</span>` : '<span class="tag warn">no boundary yet</span>'}</div>
     ${r.political_note ? `<p class="note">${esc(r.political_note)}</p>` : ''}
     ${cl.status === 'unregulated' && cl.status_note ? `<p class="note">${esc(cl.status_note)}</p>` : ''}
     ${loc.boundary_note ? `<p class="note">${esc(loc.boundary_note)}</p>` : ''}
@@ -339,7 +347,7 @@ export async function regionSheet(id, meta) {
       ${grapeBlock(r, gn)}
       ${contentBlocks(r, { official: false, somm: false })}
       ${meta ? `<details class="fold"><summary>Show the data (modelled climate, terrain and soil)</summary>${memberBlocks(id, meta)}</details>` : memberBlocks(id, meta)}
-      ${r.official_texts?.wine || r.official_texts?.link ? `<details class="fold"><summary>Show the official text</summary>${contentBlocks(r, { official: true, only: true })}</details>` : ''}
+      ${r.official_texts?.wine || r.official_texts?.link || r.official_texts?.boundary ? `<details class="fold"><summary>Show the official text</summary>${contentBlocks(r, { official: true, only: true })}</details>` : ''}
     </div>
     <div class="expert-only">
       ${memberBlocks(id, meta)}
@@ -348,7 +356,7 @@ export async function regionSheet(id, meta) {
     </div>
     <h2>Identity sources</h2>${srcList(r.identity_sources)}
     ${meta ? srcList(meta.sources) : ''}
-    <p class="note expert-only">National creation date: ${cl.year_created?.value ?? 'not yet sourced'}${cl.year_created?.note ? ' (' + esc(cl.year_created.note) + ')' : ''}.</p>`;
+    <p class="note expert-only">${cl.year_created?.value != null ? `Established: ${cl.year_created.value}.` : 'Year established: not in the sources loaded so far.'}${cl.year_created?.note ? ' ' + esc(cl.year_created.note) : ''}</p>`;
 }
 
 /** Appellations permitting a grape, grouped by country name with counts; the grape's home country first, then by size.
@@ -429,7 +437,7 @@ export function legendHTML(layers, meta) {
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v8-11';
+export const APP_VERSION = 'ta-v9-0';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]
@@ -442,7 +450,7 @@ export function aboutHTML(themePref = 'system') {
   <div class="btn-row"><button class="btn" data-guide="tour">Show the quick tour</button><a class="btn" href="#/help" data-guide="full" style="display:inline-grid;place-items:center;text-decoration:none;color:inherit">Full guide</a></div>
   <h2>About Terroir Atlas</h2>
   <p>The world's wine regions on real terrain: Copernicus elevation under Sentinel-2 true-colour imagery. Every fact links to its source.
-  The United States, Spain, Australia and Israel are excluded by project rule; grapes that originate there still appear with their true origin.</p>
+  Israel is not covered, at the project owner's request; grapes that originate there still appear with their true origin.</p>
   <h2>Data and licences</h2><ul class="list">
   <li>Copernicus DEM GLO-30/GLO-90 © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA.</li>
   <li>Contains modified Copernicus Sentinel data (Sentinel-2 L2A), via Earth Search (Element 84) on AWS Open Data.</li>

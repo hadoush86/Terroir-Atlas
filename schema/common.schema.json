@@ -62,7 +62,7 @@
       "required": ["sources"],
       "properties": {"sources": {"$ref": "#/$defs/sources"}}
     },
-    "isoCountry": {"type": "string", "pattern": "^[A-Z]{2}$|^XK$|^PS$", "not": {"enum": ["US", "ES", "AU"]}},
+    "isoCountry": {"type": "string", "pattern": "^[A-Z]{2}$|^XK$|^PS$", "not": {"enum": ["IL"]}},
     "bbox": {"type": "array", "items": {"type": "number"}, "minItems": 4, "maxItems": 4, "description": "[west, south, east, north] in EPSG:4326"}
   }
 }

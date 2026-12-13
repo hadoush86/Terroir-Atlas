@@ -1,0 +1,169 @@
+{
+ "id": "es-prado-de-irache",
+ "name": {
+  "local": "Prado de Irache"
+ },
+ "country": "ES",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-ES-A0182",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the date of the national recognition (Spanish or regional order) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2009-08-01"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-ES-A0182 — Prado de Irache",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5012"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "boundary",
+   "hierarchy",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Vinos tintos secos\n\nBreve descripción textual Color vivo e intenso, límpido, brillante, desde colores rojos púrpura con tonos violáceos hasta cereza. En nariz son afrutados, francos y con gran intensidad aromática, complejos y sin defectos ni desviaciones aromáticas. En boca son estructurados, frescos, francos, intensos y sabrosos. El post-gusto es persistente y limpio. Los vinos envejecidos tendrán un color desde rojo granate a rojo rubíteja y la acidez volátil máxima será de 15 mEq/l\n\nCaracterísticas analíticas generales Grado alcohólico volumétrico total máximo (en % vol): Grado alcohólico volumétrico adquirido mínimo (en % vol):\n\n3,7 en gramos por litro expresado en ácido tartárico Acidez volátil máxima (en 11,67\n\nAcidez total mínima:\n\nFICHA TÉCNICA\n\nmiliequivalentes por litro): Contenido máximo total de anhídrido sulfuroso (en miligramos por litro):",
+   "original": "Vinos tintos secos\n\nBreve descripción textual Color vivo e intenso, límpido, brillante, desde colores rojos púrpura con tonos violáceos hasta cereza. En nariz son afrutados, francos y con gran intensidad aromática, complejos y sin defectos ni desviaciones aromáticas. En boca son estructurados, frescos, francos, intensos y sabrosos. El post-gusto es persistente y limpio. Los vinos envejecidos tendrán un color desde rojo granate a rojo rubíteja y la acidez volátil máxima será de 15 mEq/l\n\nCaracterísticas analíticas generales Grado alcohólico volumétrico total máximo (en % vol): Grado alcohólico volumétrico adquirido mínimo (en % vol):\n\n3,7 en gramos por litro expresado en ácido tartárico Acidez volátil máxima (en 11,67\n\nAcidez total mínima:\n\nFICHA TÉCNICA\n\nmiliequivalentes por litro): Contenido máximo total de anhídrido sulfuroso (en miligramos por litro):",
+   "lang": "es",
+   "machine_translated": false,
+   "translated_by": null,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-ES-A0182",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Downloaded from https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/27380; text saved as pipeline/raw/specs/PDO-ES-A0182_sd0.txt."
+    }
+   ]
+  },
+  "link": {
+   "text": "El clima, caracterizado por una pluviometría media 600mm, una insolación media de unas 2.200 horas al año y con viento frío y seco del norte, favorece una uva sana y de calidad. El fuerte salto térmico entre el día y la noche al final del ciclo vegetativo permiten el desarrollo de un correcto proceso de maduración. Los suelos sueltos, permeables, medianamente profundos, pedregosos. Tienen bajo contenido en materia orgánica y alto en carbonatos, y textura franca o franco-arcillo-arenosa. La combinación de ambos factores permite obtener vinos tintos muy aromáticos, con buena acidez, grado alcohólico medio, coloraciones intensas y sabores afrutados.",
+   "original": "El clima, caracterizado por una pluviometría media 600mm, una insolación media de unas 2.200 horas al año y con viento frío y seco del norte, favorece una uva sana y de calidad. El fuerte salto térmico entre el día y la noche al final del ciclo vegetativo permiten el desarrollo de un correcto proceso de maduración. Los suelos sueltos, permeables, medianamente profundos, pedregosos. Tienen bajo contenido en materia orgánica y alto en carbonatos, y textura franca o franco-arcillo-arenosa. La combinación de ambos factores permite obtener vinos tintos muy aromáticos, con buena acidez, grado alcohólico medio, coloraciones intensas y sabores afrutados.",
+   "lang": "es",
+   "machine_translated": false,
+   "translated_by": null,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-ES-A0182",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Downloaded from https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/27380; text saved as pipeline/raw/specs/PDO-ES-A0182_sd0.txt."
+    }
+   ]
+  }
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-sauvignon",
+   "carignan-noir",
+   "garnacha-tinta",
+   "graciano",
+   "merlot-noir",
+   "tempranillo-tinto"
+  ],
+  "unresolved": [],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-ES-A0182",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Downloaded from https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/27380; text saved as pipeline/raw/specs/PDO-ES-A0182_sd0.txt."
+   }
+  ],
+  "spec_names": {
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "garnacha-tinta": "Garnacha Tinta",
+   "graciano": "Graciano",
+   "carignan-noir": "Mazuela",
+   "merlot-noir": "Merlot",
+   "tempranillo-tinto": "Tempranillo"
+  },
+  "principal": [
+   "cabernet-sauvignon",
+   "tempranillo-tinto",
+   "merlot-noir"
+  ],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits."
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 50.4,
+   "max_yield_kg_ha": 7200.0,
+   "min_planting_density_vines_ha": 2500.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -2.04436,
+   42.65067
+  ],
+  "bbox": [
+   -2.34436,
+   42.35067,
+   -1.74436,
+   42.95067
+  ],
+  "sources": [
+   {
+    "url": "https://www.wikidata.org/wiki/Q378265",
+    "title": "Wikidata Q378265: Prado de Irache",
+    "publisher": "Wikidata (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Coordinate that Wikidata gives for this geographical indication. This is a marker, not the boundary."
+ }
+}

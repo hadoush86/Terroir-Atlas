@@ -136,7 +136,7 @@ def main():
         rec = {"id": cid, "name": {"local": d}, "country": "FR", "parent": parent, "children": [],
                "classification": {"scheme": "French AOC (INAO)", "level": "Dénomination géographique complémentaire (DGC)",
                                   "eu_type": None, "register_id": f"INAO denom {d}", "status": "national_only",
-                                  "year_created": {"value": None, "note": "Decree date to be sourced from the cahier des charges."},
+                                  "year_created": {"value": None, "note": "The decree date is in the cahier des charges, which has not been read for this area yet."},
                                   "governing_body": "INAO",
                                   "status_note": f"Complementary geographical name within the AOC {app_of_denom[d]}"},
                "identity_sources": [SRC],

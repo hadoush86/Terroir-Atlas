@@ -310,10 +310,81 @@ details.fold > summary { cursor: pointer; min-height: var(--tap); display: flex;
 @media (max-width: 560px) { #entry .seal { width: 62px; height: 62px; right: -6px; top: -26px; } #entry .seal b { font-size: 12px; } }
 @media (prefers-reduced-motion: reduce) { #entry { display: none; } }
 details.fold details.more > summary { cursor: pointer; min-height: var(--tap); display: flex; align-items: center; color: var(--link); }
-/* note that four wine countries are left out by choice (shown over the globe only) */
-#mapnote { position: absolute; left: calc(12px + var(--safe-l)); bottom: calc(10px + var(--safe-b)); max-width: min(360px, 60vw); margin: 0;
-  font-size: 12px; line-height: 1.35; color: #e6e9ee; text-shadow: 0 1px 2px #000; pointer-events: none; opacity: .9; }
-#app:not(.level-globe) #mapnote { display: none; }
-@media (max-width: 719px) { #mapnote { bottom: auto; top: calc(var(--top) + var(--safe-t) + 8px); max-width: 70vw; } }
-#app.no-gl #mapnote { display: none; }
 #sheet h3 { font-size: 14px; margin: 12px 0 4px; }
+
+/* ================================================================ v9 look: "cellar" theme
+   An original, quiet premium style: deep ink background, warm ivory text, champagne accent, burgundy for actions,
+   a serif for names and titles, small tracked capitals for section headings, and frosted labels on the globe. */
+:root {
+  --bg: #07080c; --text: #f3eee6; --muted: #aaa39a; --line: rgba(255, 244, 225, .12);
+  --fill: rgba(255, 244, 225, .05); --fill-2: rgba(255, 244, 225, .10);
+  --glass: rgba(17, 16, 21, .70); --glass-strong: rgba(15, 14, 19, .90); --glass-edge: rgba(255, 240, 215, .13);
+  --glass-hi: rgba(255, 245, 228, .16); --glass-shadow: 0 18px 48px rgba(0, 0, 0, .5), 0 2px 6px rgba(0, 0, 0, .3);
+  --accent: #e4c483; --accent-fill: #e4c483; --on-accent: #1d1508; --wine: #9b2c4b; --link: #ecd3a0;
+  --seg-thumb: #3a3740; --warn: #eba66a; --scrim: rgba(4, 4, 8, .62);
+  --serif: "New York", "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  --r-lg: 22px; --r-md: 14px;
+}
+:root[data-theme="light"] {
+  --bg: #f2eee7; --text: #1e1b18; --muted: #6a635b; --line: rgba(40, 30, 20, .13);
+  --fill: rgba(40, 30, 20, .045); --fill-2: rgba(40, 30, 20, .085);
+  --glass: rgba(251, 249, 245, .78); --glass-strong: rgba(252, 250, 247, .94); --glass-edge: rgba(255, 255, 255, .9);
+  --glass-hi: rgba(255, 255, 255, .95); --glass-shadow: 0 18px 44px rgba(60, 40, 20, .16), 0 2px 6px rgba(60, 40, 20, .08);
+  --accent: #85601c; --accent-fill: #d8b46a; --on-accent: #1d1508; --wine: #8a2843; --link: #7a4a12;
+  --seg-thumb: #ffffff; --warn: #9a4a00; --scrim: rgba(30, 24, 18, .32);
+}
+html, body { letter-spacing: -.003em; }
+::selection { background: rgba(228, 196, 131, .35); }
+
+/* titles in a serif, section headings as small tracked capitals with a fine rule */
+#sheet h1, #tour h1, dialog h1 { font-family: var(--serif); font-weight: 600; letter-spacing: -.012em; }
+#sheet h1 { font-size: 27px; line-height: 1.15; margin: 6px 0 4px; }
+#sheet h2, dialog h2 { font: 650 11.5px/1.3 -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", Roboto, sans-serif;
+  text-transform: uppercase; letter-spacing: .16em; color: var(--accent); margin: 22px 0 8px; display: flex; align-items: center; gap: 10px; }
+#sheet h2::after, dialog h2::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, var(--line), transparent); }
+#sheet h3 { font-family: var(--serif); font-weight: 600; font-size: 16px; }
+#sheet .sub { font-size: 14px; }
+#sheet .tag { background: transparent; border-color: var(--line); color: var(--muted); letter-spacing: .02em; }
+#sheet .note { border-left: 2px solid var(--accent); opacity: .92; }
+#sheet .rowbtn { border-radius: 14px; border-color: var(--line); background: var(--fill);
+  transition: background .2s, border-color .2s, transform .2s var(--ease); }
+#sheet .rowbtn:hover { border-color: rgba(228, 196, 131, .45); background: var(--fill-2); }
+#sheet .rowbtn:active { transform: scale(.985); }
+details.fold { border-top-color: var(--line); }
+details.fold > summary { color: var(--accent); letter-spacing: .01em; }
+#mode { background: var(--fill); border: 1px solid var(--line); }
+#mode button[aria-checked="true"], .seg button[aria-checked="true"] { background: var(--seg-thumb); box-shadow: 0 4px 14px rgba(0, 0, 0, .25); }
+
+/* buttons and chips */
+.btn.primary { background: linear-gradient(180deg, #b23a5c, var(--wine)); box-shadow: 0 6px 18px rgba(155, 44, 75, .35); }
+.chip { font-weight: 550; letter-spacing: .01em; }
+.chip[aria-pressed="true"], .chip.sm[aria-pressed="true"] { background: linear-gradient(180deg, #efd59f, var(--accent-fill)); }
+.icon-btn { color: var(--text); }
+#q { font-size: 15px; }
+#results .k { letter-spacing: .14em; font-size: 10.5px; }
+#results .t { font-family: var(--serif); font-size: 16px; font-weight: 600; }
+.dot-badge { background: var(--wine); color: #fff; }
+.fav-star.on { color: var(--accent-fill); }
+#tour .dots i.on { background: var(--accent-fill); }
+
+/* country names on the globe: tracked capitals with a small count of wine areas */
+#clabels .clbl { display: flex; align-items: center; gap: 6px; font-size: 10.5px; font-weight: 650; letter-spacing: .2em;
+  text-transform: uppercase; color: rgba(255, 250, 240, .9);
+  text-shadow: 0 0 6px rgba(0, 0, 0, .9), 0 1px 2px rgba(0, 0, 0, .9); }
+#clabels .clbl .ct { font-size: 9.5px; letter-spacing: .04em; font-weight: 700; color: #1d1508; background: rgba(228, 196, 131, .92);
+  padding: 1px 6px; border-radius: 999px; text-shadow: none; box-shadow: 0 1px 4px rgba(0, 0, 0, .45); }
+#clabels .clbl.on { font-size: 12px; color: var(--accent-fill); }
+#clabels .clbl.on .ct { background: #fff3da; }
+
+/* wine area names: frosted pills, so a name reads on any part of the map */
+#rlabels .rlbl { padding: 3px 9px 3px 8px; border-radius: 999px; font-size: 11.5px; font-weight: 600; letter-spacing: .01em;
+  color: #fbf2de; text-shadow: none; background: rgba(14, 12, 18, .62); border: 1px solid rgba(255, 240, 215, .16);
+  -webkit-backdrop-filter: blur(10px) saturate(160%); backdrop-filter: blur(10px) saturate(160%);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, .35); }
+#rlabels .rlbl.sub { font-weight: 500; color: #eee4d0; background: rgba(14, 12, 18, .5); font-size: 11px; }
+#labels .lbl { font-family: var(--serif); font-weight: 600; letter-spacing: .01em; }
+@media (prefers-reduced-transparency: reduce) { #rlabels .rlbl { background: rgba(14, 12, 18, .9); -webkit-backdrop-filter: none; backdrop-filter: none; } }
+
+/* map legend and status */
+.legend { letter-spacing: .01em; }
+#status { font-family: var(--serif); font-size: 16px; letter-spacing: .01em; }

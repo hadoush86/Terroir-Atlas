@@ -1,0 +1,136 @@
+{
+ "id": "us-rocky-reach",
+ "name": {
+  "local": "Rocky Reach",
+  "en": "Rocky Reach"
+ },
+ "country": "US",
+ "parent": "us-columbia-valley",
+ "children": [],
+ "classification": {
+  "scheme": "United States: American Viticultural Areas (27 CFR part 9)",
+  "level": "AVA",
+  "eu_type": null,
+  "register_id": "27 CFR § 9.287",
+  "status": "registered",
+  "year_created": {
+   "value": 2022,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    },
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.287",
+     "title": "27 CFR § 9.287 Rocky Reach",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    }
+   ],
+   "note": "The AVA took effect on 2022-06-03."
+  },
+  "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+  "us_states": [
+   "WA"
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+   "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+   "accessed": "2026-12-13",
+   "tier": "scholarly",
+   "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+  },
+  {
+   "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.287",
+   "title": "27 CFR § 9.287 Rocky Reach",
+   "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/us/us-rocky-reach.geojson",
+  "boundary_source_tier": "scholarly",
+  "approx": false,
+  "resolution": "register_polygon",
+  "centroid": [
+   -120.19485,
+   47.67658
+  ],
+  "bbox": [
+   -120.32486,
+   47.47881,
+   -120.00711,
+   47.79896
+  ],
+  "sources": [
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly",
+    "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+   }
+  ],
+  "boundary_note": "Digitised by UC Davis from the boundary description in 27 CFR part 9. TTB's description and the USGS maps it names are the legal boundary."
+ },
+ "grapes": {
+  "permitted": [],
+  "unresolved": [],
+  "note": "An AVA sets no list of grape varieties. A wine labelled with the AVA's name must have at least 85% of its grapes grown inside the AVA, and must be fully finished in the State, or one of the States, where the AVA lies (27 CFR 4.25(e)(3)).",
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Electronic Code of Federal Regulations",
+    "accessed": "2026-12-13",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "boundary": {
+   "text": "(1) The beginning point is on the Wenatchee map at the intersection of the 1,200-foot elevation contour and the western boundary of section 15, T23N/R20E. From the beginning point, proceed northeast along the 1,200-foot elevation contour, crossing over the Rocky Reach Dam map and onto the northwest corner of the Orondo map; then \n\n(2) Continue northeasterly, then southwesterly along the 1,200-foot elevation contour, crossing back onto the Rocky Reach Dam map and continuing southwesterly along the 1,200-foot elevation contour to its intersection with the unnamed creek flowing from Spencer Lake; then \n\n(3) Proceed northeasterly along the 1,200-foot elevation contour, crossing over the unnamed creek and continuing across the southeastern corner of the Ardenvoir map and onto the Entiat map; then \n\n(4) Continue northeasterly then westerly along the 1,200-foot elevation contour, crossing back onto the Ardenvoir map, and continuing along the elevation contour to its intersection with the R20E/R21E boundary, which is concurrent with the western boundary of section 18, T25N/R21E; then \n\n(5) Proceed north along the R20E/R21E boundary, crossing over the Entiat River and the Entiat Ditch, to the intersection of the range boundary and the 1,200-foot elevation contour; then \n\n(6) Proceed easterly along the 1,200-foot elevation contour, crossing onto the Winesap map, and continuing northeasterly along the 1,200-foot elevation contour to its intersection with the boundary between sections 11 and 12, T26N/R21E; then \n\n(7) Proceed north along the boundary between sections 11 and 12 for approximately 300 feet to its intersection with the 1,400-foot elevation contour; then \n\n(8) Proceed northeast, then south, then easterly along the 1,400-foot elevation contour, crossing Knapp Coulee and onto the Chelan map, and continuing east along the 1,400-foot elevation contour to its intersection with the northern boundary of section 1, T26N/R22E; then \n\n(9) Proceed south-southeasterly in a straight line, crossing the Columbia River, to the intersection of the 1,600-foot elevation contour and the R22E/R23E boundary; then \n\n(10) Proceed generally westerly along the 1,600-foot elevation contour, crossing over the southeastern corner of the Winesap map and onto the Entiat map, and continuing southwesterly along the 1,600-foot elevation contour to its intersection with an unnamed stream in section 35, T26N/R21E; then \n\n(11) Proceed westerly (downstream) along the unnamed stream for 0.45 mile to its intersection with the 1,200-foot elevation contour; then \n\n(12) Proceed southerly along the 1,200-foot elevation contour, crossing over the Orondo map and onto the Wenatchee map to the intersection of the elevation contour with the southern boundary of section 14, T23N/R20E; then \n\n(13) Proceed west-northwest in a straight line for 1.47 miles, crossing the Columbia River, to the beginning point.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.287",
+     "title": "27 CFR § 9.287 Rocky Reach",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    },
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    }
+   ]
+  }
+ }
+}

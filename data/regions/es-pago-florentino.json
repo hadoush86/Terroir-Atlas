@@ -1,0 +1,168 @@
+{
+ "id": "es-pago-florentino",
+ "name": {
+  "local": "Pago Florentino"
+ },
+ "country": "ES",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-ES-A0057",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the date of the national recognition (Spanish or regional order) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2009-08-01"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-ES-A0057 — Pago Florentino",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7656"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "boundary",
+   "hierarchy",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Vino Tinto\n\nBreve descripción textual Vino tinto que procede al menos del 90% de la variedad tempranillo. Es un vino profundo y vivo, de color rojo muy oscuro con ribetes violáceos. En la nariz es fresco y directo con aromas a frutas muy maduras ensambladas con torrefactos variados y recuerdos minerales. En boca es potente y lleno, aparecen frutas, como en nariz, completado por la vainilla y suave canela además de sensaciones balsámicas y aterciopeladas. Graso y carnoso muy expresivo y largo al final.\n\nCaracterísticas analíticas generales Grado alcohólico 13 volumétrico total máximo (en % vol): Grado alcohólico volumétrico adquirido mínimo (en % vol):\n\nAcidez total mínima:\n\n4 en gramos por litro expresado en ácido tartárico\n\nFICHA TÉCNICA\n\nAcidez volátil máxima (en 16,7 miliequivalentes por litro): Contenido máximo total 120 de anhídrido sulfuroso (en miligramos por litro):",
+   "original": "Vino Tinto\n\nBreve descripción textual Vino tinto que procede al menos del 90% de la variedad tempranillo. Es un vino profundo y vivo, de color rojo muy oscuro con ribetes violáceos. En la nariz es fresco y directo con aromas a frutas muy maduras ensambladas con torrefactos variados y recuerdos minerales. En boca es potente y lleno, aparecen frutas, como en nariz, completado por la vainilla y suave canela además de sensaciones balsámicas y aterciopeladas. Graso y carnoso muy expresivo y largo al final.\n\nCaracterísticas analíticas generales Grado alcohólico 13 volumétrico total máximo (en % vol): Grado alcohólico volumétrico adquirido mínimo (en % vol):\n\nAcidez total mínima:\n\n4 en gramos por litro expresado en ácido tartárico\n\nFICHA TÉCNICA\n\nAcidez volátil máxima (en 16,7 miliequivalentes por litro): Contenido máximo total 120 de anhídrido sulfuroso (en miligramos por litro):",
+   "lang": "es",
+   "machine_translated": false,
+   "translated_by": null,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-ES-A0057",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Downloaded from https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/29728; text saved as pipeline/raw/specs/PDO-ES-A0057_sd0.txt."
+    }
+   ]
+  },
+  "link": {
+   "text": "El viñedo está en las faldas de la Sierra de Malagón, orientadas al sur y protegidas de los vientos del norte, por tanto ubicada en solana y junto a las lagunas naturales de Nava Grande y Nava En medio. La orientación y las condiciones climáticas hacen que la variedad tempranillo sea particularmente precoz. Esta peculiaridad hacen que la uva madura antes, lo que provoca que la vendimia comience quince días antes que en los viñedos de su entorno. El vino se caracteriza principalmente por su color profundo y rojo muy oscuro, y de aromas a frutas muy maduras. La orientación y la influencia de las lagunas produce unos aromas a fruta muy madura y una sensación de frescura en boca genuina.",
+   "original": "El viñedo está en las faldas de la Sierra de Malagón, orientadas al sur y protegidas de los vientos del norte, por tanto ubicada en solana y junto a las lagunas naturales de Nava Grande y Nava En medio. La orientación y las condiciones climáticas hacen que la variedad tempranillo sea particularmente precoz. Esta peculiaridad hacen que la uva madura antes, lo que provoca que la vendimia comience quince días antes que en los viñedos de su entorno. El vino se caracteriza principalmente por su color profundo y rojo muy oscuro, y de aromas a frutas muy maduras. La orientación y la influencia de las lagunas produce unos aromas a fruta muy madura y una sensación de frescura en boca genuina.",
+   "lang": "es",
+   "machine_translated": false,
+   "translated_by": null,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-ES-A0057",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Downloaded from https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/29728; text saved as pipeline/raw/specs/PDO-ES-A0057_sd0.txt."
+    }
+   ]
+  }
+ },
+ "grapes": {
+  "permitted": [
+   "syrah",
+   "tempranillo-tinto",
+   "verdot-petit"
+  ],
+  "unresolved": [],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-ES-A0057",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Downloaded from https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/29728; text saved as pipeline/raw/specs/PDO-ES-A0057_sd0.txt."
+   }
+  ],
+  "spec_names": {
+   "verdot-petit": "Petit Verdot",
+   "syrah": "Syrah",
+   "tempranillo-tinto": "Tempranillo"
+  },
+  "principal": [
+   "tempranillo-tinto"
+  ],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits."
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 70.0,
+   "max_yield_kg_ha": 10000.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -3.85472,
+   39.17167
+  ],
+  "bbox": [
+   -3.88472,
+   39.14167,
+   -3.82472,
+   39.20167
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://query.wikidata.org/",
+    "title": "Wikidata: coordinates of Spanish municipalities",
+    "publisher": "Wikidata (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "secondary",
+    "note": "Saved as pipeline/raw/es_wikidata/es_muni.json, es_muni_regional.json and es_ine.json"
+   }
+  ],
+  "boundary_note": "Centre of the main cluster of the 1 municipalities placed from the product specification's list. This is a marker, not the boundary."
+ }
+}

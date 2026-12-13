@@ -1,0 +1,136 @@
+{
+ "id": "us-fredericksburg-in-the-texas-hill-country",
+ "name": {
+  "local": "Fredericksburg in the Texas Hill Country",
+  "en": "Fredericksburg in the Texas Hill Country"
+ },
+ "country": "US",
+ "parent": "us-texas-hill-country",
+ "children": [],
+ "classification": {
+  "scheme": "United States: American Viticultural Areas (27 CFR part 9)",
+  "level": "AVA",
+  "eu_type": null,
+  "register_id": "27 CFR § 9.125",
+  "status": "registered",
+  "year_created": {
+   "value": 1988,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    },
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.125",
+     "title": "27 CFR § 9.125 Fredericksburg in the Texas Hill Country",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    }
+   ],
+   "note": "The AVA took effect on 1988-12-22."
+  },
+  "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+  "us_states": [
+   "TX"
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+   "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+   "accessed": "2026-12-13",
+   "tier": "scholarly",
+   "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+  },
+  {
+   "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.125",
+   "title": "27 CFR § 9.125 Fredericksburg in the Texas Hill Country",
+   "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/us/us-fredericksburg-in-the-texas-hill-country.geojson",
+  "boundary_source_tier": "scholarly",
+  "approx": false,
+  "resolution": "register_polygon",
+  "centroid": [
+   -98.844,
+   30.25882
+  ],
+  "bbox": [
+   -98.97698,
+   30.17044,
+   -98.73729,
+   30.35913
+  ],
+  "sources": [
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly",
+    "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+   }
+  ],
+  "boundary_note": "Digitised by UC Davis from the boundary description in 27 CFR part 9. TTB's description and the USGS maps it names are the legal boundary."
+ },
+ "grapes": {
+  "permitted": [],
+  "unresolved": [],
+  "note": "An AVA sets no list of grape varieties. A wine labelled with the AVA's name must have at least 85% of its grapes grown inside the AVA, and must be fully finished in the State, or one of the States, where the AVA lies (27 CFR 4.25(e)(3)).",
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Electronic Code of Federal Regulations",
+    "accessed": "2026-12-13",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "boundary": {
+   "text": "(1) From the beginning point, the boundary proceeds on Jung Road in a northwesterly direction across the Pedernales River. (2) Then northwesterly approximately 1 mile along Jung Road as it parallels the Pedernales River. (3) Then north along Jung Road approximately 3.9 miles to a point where Jung Road meets a medium-duty road known locally as Texas Ranch Road 2721. (4) Then westerly approximately .1 mile on Texas Ranch Road 2721 to a point where it meets a medium-duty road known locally as Texas Ranch Road 1631. (5) Then northeasterly along Texas Ranch Road 1631 approximately 1 mile to a point where Texas Ranch Road 1631 crosses the 1,800 foot contour line. (6) Then northwesterly in a meandering manner along the 1,800-foot contour line to the point where the 1,800-foot contour line crosses State Route 16. (7) Then in a generally westerly direction along the 1,800-foot contour line to the point where the 1,800-foot contour line crosses State Route 965. (8) Then in a northwesterly and then generally a southeasterly direction along the 1,800-foot contour line to a point where the 1,800-foot contour line goes just south of the Kordzik Hills approximately 1 mile due east of the city of Fredericksburg. (9) Then continuing on the 1,800-foot contour line in a generally northwesterly, southerly, and again northwesterly direction to the point where the 1,800-foot contour line crosses Loudon Road approximately 4 miles northwest of Fredericksburg. (10) Then continuing on the 1,800-foot contour line in a northwesterly, then generally a southeasterly, westerly and finally a southerly direction to a point where the 1,800-foot contour line crosses a light-duty road known locally as Hayden Ranch Road about 50 yards north of Texas Ranch Road 2093. (11) Then 50 yards south on Hayden Ranch Road to Texas Ranch Road 2093 and then east on Texas Ranch Road 2093 approximately .15 mile to an unimproved, southbound, gravel and dirt county road known locally as Beverly Gold&#39;s Road. (12) Then approximately 2.6 miles south on Beverly Gold&#39;s Road to a point where it joins Texas State Route 16. (13) Then approximately 1.5 miles northeast on State Route 16 to a light-duty county road known locally as Bear Creek Road. (14) Then approximately 1 mile in a southeasterly, northeasterly, and then a southerly direction along Bear Creek Road to the point where the road crosses the 1,700-foot contour line. (15) Then in a generally easterly direction for approximately 10 miles along the 1,700-foot contour line to a point where the 1,700-foot contour line crosses Texas Ranch Road 1376. (16) Then approximately 3.1 miles southeast along Texas Ranch Road 1376 to a light-duty road at Luckenbach known locally both as Kunz-Klien Road and Luckenbach Road. (17) Then approximately 1.3 miles in a generally northeasterly and then an easterly direction along Luckenbach Road and continuing along Luckenbach Road in a northerly direction about 2.5 miles to the point where Luckenbach Road joins U.S. Route 290. (18) Then west approximately .2 mile on U.S. Route 290 to the intersection with Jung Road, the point of beginning.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.125",
+     "title": "27 CFR § 9.125 Fredericksburg in the Texas Hill Country",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    },
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    }
+   ]
+  }
+ }
+}

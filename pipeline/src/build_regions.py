@@ -74,8 +74,8 @@ def eu_records():
         iso = isos[0]
         cls = {"scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)", "level": r["geographicalIndicatorTypeCode"],
                "eu_type": r["geographicalIndicatorTypeCode"], "register_id": r["fileName"], "status": st,
-               "year_created": {"value": None, "note": "National creation date (e.g. AOC/DOC decree) not in eAmbrosia; "
-                                                        "to be sourced from the national register in Phase 4."},
+               "year_created": {"value": None, "note": "The EU register gives only the date of EU protection; the national creation date "
+                                                        "(e.g. the AOC or DOC decree) is not in the sources loaded so far."},
                "governing_body": None}
         rec = {"id": f"{iso.lower()}-{slug(tr or parts[0])}", "name": n, "country": iso, "parent": None, "children": [],
                "classification": cls, "identity_sources": [eamb_source(r)],
@@ -125,7 +125,7 @@ def nz_records():
                                   "governing_body": "IPONZ (register); NZ Winegrowers (industry body)"},
                "identity_sources": [src],
                "completeness": {"phase": "index", "expert_reviewed": False,
-                                "missing": ["hierarchy (derive from official boundaries in Phase 2)", "boundary", "all content groups"]},
+                                "missing": ["hierarchy", "boundary", "all content groups"]},
                "_region_label": d.get("Region 1")}
         recs.append(rec)
     return recs
@@ -174,7 +174,7 @@ def uk_records(existing_names):
                      "children": [],
                      "classification": {"scheme": "As protected in the UK GI register", "level": level, "eu_type": None,
                                         "register_id": "UK " + row["link"].rsplit("/", 1)[-1], "status": status,
-                                        "year_created": {"value": None, "note": "National creation date to be sourced from the national register."},
+                                        "year_created": {"value": None, "note": "The national creation date is not in the sources loaded so far."},
                                         "governing_body": None,
                                         **({"status_note": f"UK registration {row['date_registration']}"} if row.get("date_registration") else {})},
                      "identity_sources": [src],

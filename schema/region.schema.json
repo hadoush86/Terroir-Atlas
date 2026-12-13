@@ -22,6 +22,12 @@
         "eu_type": {"enum": ["PDO", "PGI", null]},
         "register_id": {"type": "string", "description": "Official register number, e.g. PDO-FR-A0994, IPONZ IP 1007"},
         "other_register_ids": {"type": "array", "items": {"type": "string"}, "description": "Further dossiers for the same name (e.g. Romanian PDOs registered once per wine category)"},
+        "eu_register_id": {"type": "string", "description": "eAmbrosia file number of a non-EU GI also protected in the EU"},
+        "eu_note": {"type": "string"},
+        "us_states": {"type": "array", "items": {"type": "string"}, "description": "US state codes the AVA lies in"},
+        "also_within": {"type": "array", "items": {"type": "string"}, "description": "Other parent areas, when the source lists more than one"},
+        "zone_as_listed": {"type": "string", "description": "Zone or state as the Australian register lists it"},
+        "level_note": {"type": "string"},
         "eu_protection_date": {"type": "string", "format": "date", "description": "Date of EU protection in eAmbrosia; NOT the national creation date"},
         "cross_border": {"type": "array", "items": {"type": "string"}},
         "status_note": {"type": "string"},
@@ -48,8 +54,8 @@
       "required": ["sources"],
       "properties": {
         "boundary_file": {"type": ["string", "null"]},
-        "boundary_source_tier": {"enum": ["official", "scholarly_municipal", "osm_wikidata", "approx"],
-          "description": "official = register geodata; scholarly_municipal = peer-reviewed reconstruction from the municipality list in the official specification (Candiago et al. 2022)"},
+        "boundary_source_tier": {"enum": ["official", "scholarly", "scholarly_municipal", "osm_wikidata", "approx"],
+          "description": "official = register geodata; scholarly = digitised by a research group from the official boundary description (UC Davis AVA project); scholarly_municipal = peer-reviewed reconstruction from the municipality list in the official specification (Candiago et al. 2022)"},
         "resolution": {"enum": ["parcel", "municipality", "register_polygon", "approx"]},
         "boundary_note": {"type": "string"},
         "approx": {"type": "boolean"},
@@ -149,8 +155,8 @@
     "sommelier": {"$ref": "sommelier.schema.json"},
     "official_texts": {
       "type": "object", "additionalProperties": false,
-      "description": "Passages from the official product specification: wine = description of the wine(s); link = link with the geographical area (history, land, people). Shown as published, translated to English when not in English.",
-      "properties": {"wine": {"$ref": "#/$defs/officialText"}, "link": {"$ref": "#/$defs/officialText"}}
+      "description": "Passages from the official product specification: wine = description of the wine(s); link = link with the geographical area (history, land, people); boundary = the legal boundary description (US AVAs, 27 CFR part 9). Shown as published, translated to English when not in English.",
+      "properties": {"wine": {"$ref": "#/$defs/officialText"}, "link": {"$ref": "#/$defs/officialText"}, "boundary": {"$ref": "#/$defs/officialText"}}
     },
     "completeness": {
       "type": "object",

@@ -3,8 +3,15 @@
 Mobile-first web app showing the world's wine-producing countries and regions on real 3D terrain
 (Sentinel-2 true colour over Copernicus DEM), with sourced data on grapes, soils, climate and wine law.
 
-**Excluded by project rule:** United States, Spain, Australia and Israel (all states, regions and territories). Grapes that
-originate there still appear in the grape encyclopedia with their true origin.
+**Excluded at the project owner's request:** Israel (all regions and territories). Grapes that originate there still
+appear in the grape encyclopedia with their true origin.
+
+**United States, Spain and Australia** (added December 2026, `pipeline/src/add_es_us_au.py`):
+- USA: American Viticultural Areas with boundaries from the UC Davis AVA project (polygons digitised from 27 CFR part 9).
+- Spain: wine PDOs and PGIs from the EU eAmbrosia register, permitted grapes from Candiago et al. (2022), main grapes and
+  official text from each area's single document; markers placed from each area's municipality list (Wikidata).
+- Australia: Wine Australia's register of protected geographical indications (zones, regions, sub-regions);
+  markers for regions and sub-regions from Wikidata, no boundaries yet.
 
 ## Layout
 - `schema/`: JSON Schemas (country, region, grape, sommelier layer, terrain tile meta). Every fact group needs `sources[]`.

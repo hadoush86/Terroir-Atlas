@@ -1,0 +1,139 @@
+{
+ "id": "us-atlas-peak",
+ "name": {
+  "local": "Atlas Peak",
+  "en": "Atlas Peak"
+ },
+ "country": "US",
+ "parent": "us-napa-valley",
+ "children": [],
+ "classification": {
+  "scheme": "United States: American Viticultural Areas (27 CFR part 9)",
+  "level": "AVA",
+  "eu_type": null,
+  "register_id": "27 CFR § 9.140",
+  "status": "registered",
+  "year_created": {
+   "value": 1992,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    },
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.140",
+     "title": "27 CFR § 9.140 Atlas Peak",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    }
+   ],
+   "note": "The AVA took effect on 1992-02-24."
+  },
+  "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+  "also_within": [
+   "us-north-coast"
+  ],
+  "us_states": [
+   "CA"
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+   "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+   "accessed": "2026-12-13",
+   "tier": "scholarly",
+   "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+  },
+  {
+   "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.140",
+   "title": "27 CFR § 9.140 Atlas Peak",
+   "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/us/us-atlas-peak.geojson",
+  "boundary_source_tier": "scholarly",
+  "approx": false,
+  "resolution": "register_polygon",
+  "centroid": [
+   -122.26135,
+   38.42421
+  ],
+  "bbox": [
+   -122.3161,
+   38.37675,
+   -122.21049,
+   38.4692
+  ],
+  "sources": [
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly",
+    "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+   }
+  ],
+  "boundary_note": "Digitised by UC Davis from the boundary description in 27 CFR part 9. TTB's description and the USGS maps it names are the legal boundary."
+ },
+ "grapes": {
+  "permitted": [],
+  "unresolved": [],
+  "note": "An AVA sets no list of grape varieties. A wine labelled with the AVA's name must have at least 85% of its grapes grown inside the AVA, and must be fully finished in the State, or one of the States, where the AVA lies (27 CFR 4.25(e)(3)).",
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Electronic Code of Federal Regulations",
+    "accessed": "2026-12-13",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "boundary": {
+   "text": "(1) From the beginning point, the boundary proceeds south in a straight line approximately 0.5 miles, to the highest point of an unnamed peak of 1443 feet elevation on the boundary of sections 21 and 28, T. 7 N., R. 4 W.; (2) Then southeast in a straight line approximately one mile to an unnamed pass with an elevation of 1485 feet, located on Soda Canyon Road; (3) Then easterly in a straight line approximately 0.5 miles to an unnamed peak of 2135 feet elevation; (4) Then in a generally southeasterly direction, as a series of five straight lines connecting the highest points of unnamed peaks with elevations of 1778, 2102, 1942, 1871 and 1840 feet, ending in the center of section 2, T. 6 N., R. 4 W.; (5) Then southeast in a straight line approximately 1.8 miles to the highest point of an unnamed peak of 1268 feet elevation in section 12, T. 6 N., R. 4 W. on the Capell Valley U.S.G.S. map; (6) Then east-southeast in a straight line approximately 1.1 miles to the point where an unnamed tributary stream enters Milliken Creek, immediately south of the Milliken Reservoir in section 7, T. 6 N., R. 3 W.; (7) Then following the unnamed stream east-northeast approximately 0.5 miles to its source; (8) Then northeast in a straight line approximately 0.5 miles, through the highest point of an unnamed peak of 1846 feet elevation, to the 1600 foot contour line in the eastern portion of section 8, T. 6 N., R. 3 W.; (9) Then following the 1600 foot contour line generally north and west for approximately 10 miles, to the point of intersection with the boundary line between sections 12 and 13, T. 7 N., R. 4 W. on the Yountville U.S.G.S. map; (10) Then following the section boundary line west approximately 1.1 miles to the intersection with an unnamed, unimproved road; (11) Then northwest in a straight line approximately 0.7 miles to the highest point of an unnamed peak of 2114 feet elevation, located in section 10, T. N., R. 4 W.; (12) Then northwest in a straight line approximately 0.7 miles to the highest point of an unnamed peak of 2023 feet elevation, located in section 10, T. N., R. 4 W.; (13) Then southwest in a straight line approximately 2.2 miles to Haystack (peak), the point of beginning.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.140",
+     "title": "27 CFR § 9.140 Atlas Peak",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    },
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    }
+   ]
+  }
+ }
+}

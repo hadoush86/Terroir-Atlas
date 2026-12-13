@@ -24,7 +24,7 @@ OUT.mkdir(parents=True, exist_ok=True)
 API = "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api"
 UA = {"User-Agent": "TerroirAtlas-pipeline/0.1 (open-data research)"}
 TODAY = time.strftime("%Y-%m-%d")
-EXCL = {"es", "us", "au"}
+EXCL = {"il"}  # US, ES, AU added 2026-12-13
 
 
 def get(url, **kw):

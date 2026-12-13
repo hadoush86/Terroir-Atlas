@@ -22,7 +22,7 @@ LANG = {"AT": "de", "DE": "de", "LU": "de", "IT": "it", "FR": "fr", "GR": "el", 
 LIMIT = {"desc": 1400, "link": 2600}
 
 LINK = re.compile(r"LINK|LIEN|LEGAME|COLLEGAMENTO|ZUSAMMENHANG|RELA[ÇC][ÃA]O|LIGA[ÇC][ÃA]O|LEG[ĂA]TUR|Δ[ΕΈ]ΣΜ|ΣΥΝΔ[ΕΈ]Σ|KAPCSOLAT|"
-                  r"VAZBA|VAZB|S[ÚU]VISLOS|POVEZAN|ВРЪЗКА|VERBAND|SAMENHANG|FORBINDELSE|ZWI[ĄA]ZEK|VEZ", re.I)
+                  r"VAZBA|VAZB|S[ÚU]VISLOS|V[ÍI]NCULO|POVEZAN|ВРЪЗКА|VERBAND|SAMENHANG|FORBINDELSE|ZWI[ĄA]ZEK|VEZ", re.I)
 DESC = re.compile(r"DESCRI|BESCHREIB|ΠΕΡΙΓΡΑΦ|LE[ÍI]R[ÁA]S|POPIS|OPIS|ОПИСАНИЕ|BESCHRIJVING|BESKRIVELSE|DESCRIEREA|DESCRIÇÃO", re.I)
 NOISE = re.compile(r"(P[DG][OI]-[A-Z]{2}-[A-Z0-9]+|Ref\. Ares|^\d+\s*/\s*\d+$|TECHNISCHE UNTERLAGE|FASCICOLO TECNICO|DOSSIER TECHNIQUE|"
                    r"TECHNICAL FILE|ΤΕΧΝΙΚ[ΟΌ]Σ Φ[ΑΆ]ΚΕΛΟΣ|PROCESSO T[ÉE]CNICO|DOSAR TEHNIC|M[ŰU]SZAKI DOKUMENT|TECHNICK[ÁA] DOKUMENTACE|"

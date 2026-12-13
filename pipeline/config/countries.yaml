@@ -1,13 +1,11 @@
 # Country configuration for Terroir Atlas.
-# Hard rule: the United States (US), Spain (ES), Australia (AU) and Israel (IL), including all their territories, are excluded
-# (Israel added at the owner's request, 2026-12-12).
+# Excluded: Israel (IL), at the owner's request (2026-12-12).
+# The United States, Spain and Australia were excluded by the original brief and were added at the owner's request on
+# 2026-12-13 (pipeline/src/add_es_us_au.py).
 
 excluded:
-  US: "Excluded by project rule (United States, incl. all states and territories)"
-  ES: "Excluded by project rule (Spain, incl. Canary Islands, Balearics, Ceuta, Melilla)"
-  AU: "Excluded by project rule (Australia, incl. all states, GI zones/regions/subregions and external territories)"
   IL: "Excluded by project rule (Israel), added at the project owner's request on 2026-12-12"
-# US/ES territories that OIV or Natural Earth may list separately (also excluded):
+# Overseas territories that OIV or Natural Earth may list separately (no wine register; kept out of the country list):
 excluded_territories: [PR, GU, VI, AS, MP, UM, NF, CX, CC, HM]
 
 # OIV database country names -> ISO 3166-1 alpha-2 (for names that do not match Natural Earth/Wikidata directly).

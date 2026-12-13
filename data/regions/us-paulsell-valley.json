@@ -1,0 +1,136 @@
+{
+ "id": "us-paulsell-valley",
+ "name": {
+  "local": "Paulsell Valley",
+  "en": "Paulsell Valley"
+ },
+ "country": "US",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "United States: American Viticultural Areas (27 CFR part 9)",
+  "level": "AVA",
+  "eu_type": null,
+  "register_id": "27 CFR § 9.285",
+  "status": "registered",
+  "year_created": {
+   "value": 2022,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    },
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.285",
+     "title": "27 CFR § 9.285 Paulsell Valley",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    }
+   ],
+   "note": "The AVA took effect on 2022-06-03."
+  },
+  "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+  "us_states": [
+   "CA"
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+   "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+   "accessed": "2026-12-13",
+   "tier": "scholarly",
+   "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+  },
+  {
+   "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.285",
+   "title": "27 CFR § 9.285 Paulsell Valley",
+   "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/us/us-paulsell-valley.geojson",
+  "boundary_source_tier": "scholarly",
+  "approx": false,
+  "resolution": "register_polygon",
+  "centroid": [
+   -120.66115,
+   37.73413
+  ],
+  "bbox": [
+   -120.73482,
+   37.64556,
+   -120.59178,
+   37.81587
+  ],
+  "sources": [
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly",
+    "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+   }
+  ],
+  "boundary_note": "Digitised by UC Davis from the boundary description in 27 CFR part 9. TTB's description and the USGS maps it names are the legal boundary."
+ },
+ "grapes": {
+  "permitted": [],
+  "unresolved": [],
+  "note": "An AVA sets no list of grape varieties. A wine labelled with the AVA's name must have at least 85% of its grapes grown inside the AVA, and must be fully finished in the State, or one of the States, where the AVA lies (27 CFR 4.25(e)(3)).",
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Electronic Code of Federal Regulations",
+    "accessed": "2026-12-13",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "boundary": {
+   "text": "(1) The beginning point is on the Knights Ferry map at the intersection of Willms Road, Kennedy Road/Sonora Road, and State Highway 108/State Highway 120. From the beginning point, proceed southeasterly along Willms Road for 7.2 miles, crossing over the Keystone map and onto the Cooperstown map, to the intersection of Willms Road and Warnerville Road at the Warnerville Cemetery; then \n\n(2) Proceed west, then south along Warnerville Road for a total of 0.5 mile to its intersection with Crabtree Road at the railroad tracks west of the town of Warnerville; then \n\n(3) Proceed in a southerly direction along Crabtree Road for 6.7 miles to its intersection with the canal known locally as the Modesto Main Canal; then \n\n(4) Proceed westerly along the canal, crossing onto the Paulsell map, and continuing along the canal for a total of 1.6 miles to the Modesto Reservoir; then \n\n(5) Proceed along the eastern shore, then northern shore, of the Modesto Reservoir for 12.9 miles to the fifth intersection of the shore with an unnamed, intermittent creek at the northernmost point of the reservoir; then \n\n(6) Proceed southwesterly in a straight line to the northern terminus of Reservoir Road; then \n\n(7) Proceed south-southwest along Reservoir Road for 2.2 miles to its intersection with the 200-foot elevation contour; then \n\n(8) Proceed northwest in a straight line for 1.2 miles to the intersection of Hazeldean Road and Tim Bell Road; then \n\n(9) Proceed north along Tim Bell Road for 3.1 miles to its intersection with Claribel Road south of the town of Paulsell; then \n\n(10) Proceed west along Claribel Road for 2.4 miles, crossing Cashman Creek, to the intersection of the road with the 260-foot elevation contour; then \n\n(11) Proceed north in a straight line for 2 miles to the intersection of Warnerville Road and the 300-foot elevation contour east of Cashman Creek; then \n\n(12) Proceed northeast in a straight line, crossing onto the Knights Ferry map and continuing for a total of 1.1 miles to the intersection of Fogarty Road and a railroad track; then \n\n(13) Proceed east in a straight line for 0.9 mile to Paulsell Lateral; then \n\n(14) Proceed northerly along Paulsell Lateral for 2.4 miles to its intersection with Cashman Creek; then \n\n(15) Proceed northwest in a straight line for 1.3 miles to State Highway 108/State Highway 120; then \n\n(16) Proceed northeast in a straight line for 2.4 miles to the third intersection of State Highway 108/State Highway 120 with the 300-foot elevation contour; then \n\n(17) Proceed southeast along State Highway 108/State Highway 120 for 1 mile to its intersection with the 260-foot elevation contour; then \n\n(18) Proceed northeasterly along the 260-elevation contour for 1.4 miles to its intersection with Sonora Road southeast of Knights Ferry; then \n\n(19) Proceed southeast along Sonora Road for 0.1 mile to its intersection with Kennedy Road; then \n\n(20) Proceed northeast, then east, then south along Kennedy Road/Sonora Road for 0.4 mile, returning to the beginning point.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.285",
+     "title": "27 CFR § 9.285 Paulsell Valley",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    },
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    }
+   ]
+  }
+ }
+}

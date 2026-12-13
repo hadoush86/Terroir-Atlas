@@ -1,0 +1,140 @@
+{
+ "id": "us-san-ysidro-district",
+ "name": {
+  "local": "San Ysidro District",
+  "en": "San Ysidro District"
+ },
+ "country": "US",
+ "parent": "us-central-coast",
+ "children": [],
+ "classification": {
+  "scheme": "United States: American Viticultural Areas (27 CFR part 9)",
+  "level": "AVA",
+  "eu_type": null,
+  "register_id": "27 CFR § 9.130",
+  "status": "registered",
+  "year_created": {
+   "value": 1990,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    },
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.130",
+     "title": "27 CFR § 9.130 San Ysidro District",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    }
+   ],
+   "note": "The AVA took effect on 1990-12-17."
+  },
+  "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+  "also_within": [
+   "us-san-francisco-bay",
+   "us-santa-clara-valley"
+  ],
+  "us_states": [
+   "CA"
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+   "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+   "accessed": "2026-12-13",
+   "tier": "scholarly",
+   "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+  },
+  {
+   "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.130",
+   "title": "27 CFR § 9.130 San Ysidro District",
+   "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/us/us-san-ysidro-district.geojson",
+  "boundary_source_tier": "scholarly",
+  "approx": false,
+  "resolution": "register_polygon",
+  "centroid": [
+   -121.49364,
+   37.00563
+  ],
+  "bbox": [
+   -121.51598,
+   36.98323,
+   -121.46584,
+   37.03198
+  ],
+  "sources": [
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly",
+    "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+   }
+  ],
+  "boundary_note": "Digitised by UC Davis from the boundary description in 27 CFR part 9. TTB's description and the USGS maps it names are the legal boundary."
+ },
+ "grapes": {
+  "permitted": [],
+  "unresolved": [],
+  "note": "An AVA sets no list of grape varieties. A wine labelled with the AVA's name must have at least 85% of its grapes grown inside the AVA, and must be fully finished in the State, or one of the States, where the AVA lies (27 CFR 4.25(e)(3)).",
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Electronic Code of Federal Regulations",
+    "accessed": "2026-12-13",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "boundary": {
+   "text": "(1) The beginning point is the intersection of California State Highway 152 and Ferguson Road with an un-named wash, or intermittent stream, on the Gilroy, Calif., U.S.G.S. map; (2) From the beginning point, the boundary follows the wash northeast as it runs co-incident with the old Grant boundary for approximately 3,800 feet; (3) The boundary then follows the wash when it diverges from the old Grant boundary and continues approximately 2,300 feet in a northeasterly direction, crosses and recrosses Crews Road, then follows the wash southeast until the wash turns northeast in section 35, T.10S., R.4E., on the Gilroy Hot Springs, Calif., map; (4) The boundary then diverges from the wash, continuing in a straight line in a southeasterly direction, across an unimproved road, until it intersects with the 600 foot contour line. (5) The boundary then proceeds in a straight line at about the 600 foot elevation in a southeasterly direction until it meets the minor northerly drainage of the San Ysidro Creek; (6) The boundary then follows the minor northerly drainage of San Ysidro Creek southeast for approximately 2,000 feet to the seasonal pond adjacent to Canada Road; (7) From the seasonal pond, the boundary follows the southerly drainage of San Ysidro Creek for about 1,300 feet until it reaches the southwest corner of section 36, T.10S., R.4E.; (8) The boundary then continues in a straight line in a southerly direction across Canada Road for approximately 900 feet until it intersects with the 600 foot contour line; (9) The boundary follows the 600 foot contour line for approximately 6,000 feet in a generally southeasterly direction, diverges from the contour line and continues southeast another 1,200 feet until it meets an unimproved road near the north end of a seasonal pond on the San Felipe, Calif., U.S.G.S. map; (10) The boundary follows the unimproved road to Bench Mark 160 at Highway 152. (11) The boundary then follows Highway 152 in a northwesterly direction across the northeast corner of the Chittenden, Calif., U.S.G.S. map, and back to the beginning point at the junction of Ferguson Road and Highway 152.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.130",
+     "title": "27 CFR § 9.130 San Ysidro District",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    },
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    }
+   ]
+  }
+ }
+}

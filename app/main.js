@@ -250,15 +250,15 @@ async function showGlobe() {
   // counted from the region list, so the number is right without the globe too (it read 0 on devices without WebGL)
   const n3d = (await getJSON('data/web/regions.json')).filter(r => r.tile).length;
   setSheet(`<h1>Terroir Atlas</h1><p class="sub">Wine regions on real terrain: satellite imagery over Copernicus elevation.</p>
-    <p class="beginner-only">Tap a country or a dot on the globe, or search for a region, village or grape (synonyms work, e.g. Cannonau or Kékfrankos).
-    ${globe ? `Gold dots open in 3D: ${n3d} regions so far.` : `${n3d} regions have 3D terrain on devices that can show it.`}</p>
+    <p class="beginner-only">Tap a country or a marker on the globe, or search for a region, village or grape (synonyms work, e.g. Cannonau or Kékfrankos).
+    ${globe ? `Come closer to see the regions. Champagne-coloured markers open in 3D: ${n3d} regions so far.` : `${n3d} regions have 3D terrain on devices that can show it.`}</p>
     <p><a class="rowbtn" href="#/help" style="text-decoration:none">New here? <b>How to use the atlas</b> ›</a></p>
     ${Fav.list().length ? `<h2>Your favourites</h2>${Fav.rows(Fav.list().slice(0, 5))}${Fav.list().length > 5 ? `<a class="link" href="#/fav">All ${Fav.list().length} favourites ›</a>` : ''}` : ''}
     <h2>Start with a classic</h2>
     ${['de-mosel', 'pt-douro', 'nz-central-otago'].map(id => `<button class="rowbtn" data-go="#/r/${id}">${id.split('-').slice(1).join(' ').replace(/\b\w/g, c => c.toUpperCase())}</button>`).join('')}
     <h2>Countries (${wine.length})</h2>
     ${wine.sort((a, b) => a.name.localeCompare(b.name)).map(c => `<button class="rowbtn" data-go="#/c/${c.iso}">${esc(c.name)} <span class="src">${esc(c.local)}</span></button>`).join('')}
-    <p class="note">The United States, Spain, Australia and Israel are excluded by project rule.</p>`, 'Terroir Atlas');
+`, 'Terroir Atlas');
   setPins(globe ? (await getJSON('data/web/countries.json')).map(c => ({ href: `#/c/${c.iso}`, label: c.name })) : []);
   crumbs([]);
   const dist = Math.max(camera.position.length(), 2.8);
@@ -442,11 +442,16 @@ function placeLabels() {
 let cLabels = [];
 function buildCountryLabels() {
   const box = $('#clabels'); box.innerHTML = ''; box.hidden = false; // measured while shown
+  const count = new Map();
+  for (const r of globe.regions) if (r.xy) count.set(r.c, (count.get(r.c) || 0) + 1);
   cLabels = globe.countries.filter(f => f.properties.lbl).map(f => {
-    const [lon, lat, rank] = f.properties.lbl, el = document.createElement('div');
-    el.className = 'clbl'; el.textContent = f.properties.name; box.appendChild(el);
-    return { el, rank, iso: f.properties.iso, pos: ll2v(lon, lat, 1.003), w: el.offsetWidth, h: el.offsetHeight };
-  }).sort((a, b) => a.rank - b.rank || b.w - a.w);
+    const [lon, lat, rank] = f.properties.lbl, el = document.createElement('div'), n = count.get(f.properties.iso) || 0;
+    el.className = 'clbl';
+    el.innerHTML = `<span class="nm">${esc(f.properties.name)}</span>${n ? `<span class="ct">${n.toLocaleString('en')}</span>` : ''}`;
+    el.title = n ? `${f.properties.name}: ${n} wine regions` : f.properties.name;
+    box.appendChild(el);
+    return { el, rank, n, iso: f.properties.iso, pos: ll2v(lon, lat, 1.003), w: el.offsetWidth, h: el.offsetHeight };
+  }).sort((a, b) => (b.n > 0) - (a.n > 0) || a.rank - b.rank || b.n - a.n);
   box.hidden = state.level === 'region';
 }
 function placeCountryLabels() {
@@ -459,7 +464,7 @@ function placeCountryLabels() {
   const eye = camera.position.clone().normalize(), placed = [];
   for (const l of cLabels) {
     const sel = l.iso === state.country;
-    let vis = (sel || l.rank <= maxRank) && l.pos.clone().normalize().dot(eye) > 0.35;
+    let vis = (sel || l.rank <= maxRank || l.n >= 5) && l.pos.clone().normalize().dot(eye) > 0.35;
     let x = 0, y = 0;
     if (vis) {
       v.copy(l.pos).project(camera);
@@ -495,7 +500,7 @@ function placeRegionLabels(placed) {
   for (const i of rOrder) {
     if (shown.size >= max) break;
     const r = regs[i];
-    if (globe.filterIds ? !globe.filterIds.has(r.id) : !globe.dotShown(i, d)) continue;
+    if (!globe.dotVisible(i)) continue;
     if (globe.filterIds && d > 1.9 && depth[i] > .5 && !state.country) continue;
     if (depth[i] > minDepthOK) continue;
     if (state.country && r.c !== state.country && d < 2.2) continue;

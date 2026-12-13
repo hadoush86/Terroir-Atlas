@@ -1,0 +1,141 @@
+{
+ "id": "us-pine-mountain-cloverdale-peak",
+ "name": {
+  "local": "Pine Mountain-Cloverdale Peak",
+  "en": "Pine Mountain-Cloverdale Peak"
+ },
+ "country": "US",
+ "parent": "us-north-coast",
+ "children": [
+  "us-alexander-valley"
+ ],
+ "classification": {
+  "scheme": "United States: American Viticultural Areas (27 CFR part 9)",
+  "level": "AVA",
+  "eu_type": null,
+  "register_id": "27 CFR § 9.220",
+  "status": "registered",
+  "year_created": {
+   "value": 2011,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    },
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.220",
+     "title": "27 CFR § 9.220 Pine Mountain-Cloverdale Peak",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    }
+   ],
+   "note": "The AVA took effect on 2011-11-28."
+  },
+  "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+  "also_within": [
+   "us-northern-sonoma"
+  ],
+  "us_states": [
+   "CA"
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+   "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+   "accessed": "2026-12-13",
+   "tier": "scholarly",
+   "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+  },
+  {
+   "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.220",
+   "title": "27 CFR § 9.220 Pine Mountain-Cloverdale Peak",
+   "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/us/us-pine-mountain-cloverdale-peak.geojson",
+  "boundary_source_tier": "scholarly",
+  "approx": false,
+  "resolution": "register_polygon",
+  "centroid": [
+   -122.97207,
+   38.85553
+  ],
+  "bbox": [
+   -123.00668,
+   38.83441,
+   -122.9399,
+   38.8789
+  ],
+  "sources": [
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly",
+    "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+   }
+  ],
+  "boundary_note": "Digitised by UC Davis from the boundary description in 27 CFR part 9. TTB's description and the USGS maps it names are the legal boundary."
+ },
+ "grapes": {
+  "permitted": [],
+  "unresolved": [],
+  "note": "An AVA sets no list of grape varieties. A wine labelled with the AVA's name must have at least 85% of its grapes grown inside the AVA, and must be fully finished in the State, or one of the States, where the AVA lies (27 CFR 4.25(e)(3)).",
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Electronic Code of Federal Regulations",
+    "accessed": "2026-12-13",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "boundary": {
+   "text": "(1) The beginning point is on the Asti map at the intersection of Pine Mountain Road and the Sonoma-Mendocino County line, section 35, T12N, R10W. From the beginning point, proceed southwesterly on Pine Mountain Road to its intersection with a light duty road known locally as Green Road, section 33, T12N, R10W; then (2) Proceed northerly on Green Road approximately 500 feet to its first intersection with the 1,600-foot contour line, section 33, T12N, R10W; then (3) Proceed northwesterly along the meandering 1,600-foot contour line, crossing onto the Cloverdale map in section 32, T12N, R10W, and continue to the contour line&#39;s intersection with the eastern boundary line of section 31, T12N, R10W; then (4) Proceed straight north along the eastern boundary line of section 31, crossing the Sonoma-Mendocino line, to the boundary line&#39;s intersection with the 1,600-foot contour line on the west side of Section 29, T12N, R10W; then (5) Proceed northeasterly along the meandering 1,600-foot contour line to its intersection with the intermittent Ash Creek, section 29, T12N, R10W; then (6) Proceed northeasterly in a straight line, crossing onto the Asti map, to the unnamed 2,769-foot peak located south of Salty Spring Creek, section 20, T12N, R10W; then (7) Continue northeasterly in a straight line, crossing onto the Highland Springs map, to the unnamed 2,792-foot peak in the northeast quadrant of section 21, T12N, R10W; then (8) Proceed east-southeasterly in a straight line, crossing onto the Asti map, to the unnamed 2,198-foot peak in section 23, T12N, R10W; and then (9) Proceed south-southeasterly in a straight line, returning to the beginning point.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.220",
+     "title": "27 CFR § 9.220 Pine Mountain-Cloverdale Peak",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    },
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    }
+   ]
+  }
+ }
+}

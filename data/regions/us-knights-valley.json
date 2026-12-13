@@ -1,0 +1,139 @@
+{
+ "id": "us-knights-valley",
+ "name": {
+  "local": "Knights Valley",
+  "en": "Knights Valley"
+ },
+ "country": "US",
+ "parent": "us-north-coast",
+ "children": [],
+ "classification": {
+  "scheme": "United States: American Viticultural Areas (27 CFR part 9)",
+  "level": "AVA",
+  "eu_type": null,
+  "register_id": "27 CFR § 9.76",
+  "status": "registered",
+  "year_created": {
+   "value": 1983,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    },
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.76",
+     "title": "27 CFR § 9.76 Knights Valley",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    }
+   ],
+   "note": "The AVA took effect on 1983-11-21."
+  },
+  "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+  "also_within": [
+   "us-northern-sonoma"
+  ],
+  "us_states": [
+   "CA"
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+   "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+   "accessed": "2026-12-13",
+   "tier": "scholarly",
+   "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+  },
+  {
+   "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.76",
+   "title": "27 CFR § 9.76 Knights Valley",
+   "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/us/us-knights-valley.geojson",
+  "boundary_source_tier": "scholarly",
+  "approx": false,
+  "resolution": "register_polygon",
+  "centroid": [
+   -122.69197,
+   38.65659
+  ],
+  "bbox": [
+   -122.7611,
+   38.56128,
+   -122.62311,
+   38.73606
+  ],
+  "sources": [
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly",
+    "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+   }
+  ],
+  "boundary_note": "Digitised by UC Davis from the boundary description in 27 CFR part 9. TTB's description and the USGS maps it names are the legal boundary."
+ },
+ "grapes": {
+  "permitted": [],
+  "unresolved": [],
+  "note": "An AVA sets no list of grape varieties. A wine labelled with the AVA's name must have at least 85% of its grapes grown inside the AVA, and must be fully finished in the State, or one of the States, where the AVA lies (27 CFR 4.25(e)(3)).",
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Electronic Code of Federal Regulations",
+    "accessed": "2026-12-13",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "boundary": {
+   "text": "(1) Westerly along the north line of Sections 11, 10, and 9, T. 10 N., R. 8 W. to the northwest corner of Section 9 on the “Jimtown Quadrangle” map; (2) Then southerly along the west line of Sections 9, 16, 21, 28, and 33, T. 10 N., R. 8 W., continuing along the west line of Section 4, T. 9 N., R. 8 W. to the southwest corner thereof; (3) Then easterly along the south line of Section 4 to the southeast corner thereof on the “Mount St. Helena Quadrangle” map; (4) Then southerly along the west line of Sections 10, 15, and 22, T. 9 N., R. 8 W. to the point of intersection with Franz Creek in Section 22 on the “Mark West Springs Quadrangle” map; (5) Then easterly along Franz Creek approximately 14,000 feet to the centerline of Franz Valley Road; (6) Then southerly along the centerline of Franz Valley Road to the point of intersection with the west line of Section 6, T. 8 N., R. 7 W.; (7) Then southerly along the west line of Section 6 to the southwest corner thereof; (8) Then easterly along the south line of Sections 6, 5, and 4, T. 8 N., R. 7 W. to the southeast corner of Section 4; (9) Then northerly along the east line of Section 4 to the point of intersection with the Sonoma/Napa County line; (10) Then northerly along the meanders of the Sonoma/Napa County line on the “Mark West Springs Quadrangle,” “Detert Reservoir Quadrangle,” and “Mount St. Helena Quadrangle” maps to the point of intersection with the Lake County line on the “Mount St. Helena Quadrangle” map; (11) Then northerly along the meanders of the Sonoma/Lake County line on the “Mount St. Helena Quadrangle” and “Detert Reservoir Quadrangle” maps to the point of beginning.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.76",
+     "title": "27 CFR § 9.76 Knights Valley",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    },
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    }
+   ]
+  }
+ }
+}

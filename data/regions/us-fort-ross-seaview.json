@@ -1,0 +1,139 @@
+{
+ "id": "us-fort-ross-seaview",
+ "name": {
+  "local": "Fort Ross-Seaview",
+  "en": "Fort Ross-Seaview"
+ },
+ "country": "US",
+ "parent": "us-north-coast",
+ "children": [],
+ "classification": {
+  "scheme": "United States: American Viticultural Areas (27 CFR part 9)",
+  "level": "AVA",
+  "eu_type": null,
+  "register_id": "27 CFR § 9.221",
+  "status": "registered",
+  "year_created": {
+   "value": 2011,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    },
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.221",
+     "title": "27 CFR § 9.221 Fort Ross-Seaview",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    }
+   ],
+   "note": "The AVA took effect on 2011-12-14."
+  },
+  "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+  "also_within": [
+   "us-sonoma-coast"
+  ],
+  "us_states": [
+   "CA"
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+   "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+   "accessed": "2026-12-13",
+   "tier": "scholarly",
+   "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+  },
+  {
+   "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.221",
+   "title": "27 CFR § 9.221 Fort Ross-Seaview",
+   "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/us/us-fort-ross-seaview.geojson",
+  "boundary_source_tier": "scholarly",
+  "approx": false,
+  "resolution": "register_polygon",
+  "centroid": [
+   -123.23125,
+   38.58232
+  ],
+  "bbox": [
+   -123.34902,
+   38.48794,
+   -123.15462,
+   38.64775
+  ],
+  "sources": [
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly",
+    "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+   }
+  ],
+  "boundary_note": "Digitised by UC Davis from the boundary description in 27 CFR part 9. TTB's description and the USGS maps it names are the legal boundary."
+ },
+ "grapes": {
+  "permitted": [],
+  "unresolved": [],
+  "note": "An AVA sets no list of grape varieties. A wine labelled with the AVA's name must have at least 85% of its grapes grown inside the AVA, and must be fully finished in the State, or one of the States, where the AVA lies (27 CFR 4.25(e)(3)).",
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Electronic Code of Federal Regulations",
+    "accessed": "2026-12-13",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "boundary": {
+   "text": "(1) The beginning point is on the Arched Rock map at the intersection of the 920-foot elevation line and Meyers Grade Road, T8N, R12W. From the beginning point, proceed northwest on Meyers Grade Road approximately 4.3 miles, on to the Fort Ross map, to the intersection of Meyers Grade Road with Seaview and Fort Ross Roads, T8N, R12W; then (2) Proceed northwest on Seaview Road approximately 6.4 miles, on to the Plantation map, to the intersection of Seaview Road with Kruse Ranch and Hauser Bridge Roads in the southeast corner of section 28, T9N, R13W; then (3) Proceed west on Kruse Ranch Road approximately 0.2 mile to the intersection of Kruse Ranch Road with the 920-foot elevation line, T9N, R13W; then (4) Proceed generally north then east along the 920-foot elevation line approximately 2.2 miles to the intersection of the elevation line with Hauser Bridge Road, section 27, T9N, R13W; then (5) Proceed east on Hauser Bridge Road approximately 1.5 miles to the intersection of Hauser Bridge Road with the 920-foot elevation line, section 23, T9N, R13W; then (6) Proceed generally northwest then east along the 920-foot elevation line, on to the Annapolis map, approximately 7.8 miles to the intersection of the elevation line with an unnamed, unimproved road that forks to the south from Tin Barn Road, section 8, T9N, R13W; then (7) Proceed east then north along the unnamed, unimproved road to the intersection of that road with Tin Barn Road, section 8, T9N, R13W; then (8) Proceed east in a straight line approximately 1.55 miles to Haupt Creek, section 10, T9N, R13W; then (9) Proceed generally southeast along Haupt Creek approximately 1.2 miles to the western boundary of section 11, T9N, R13W; then (10) Proceed straight north along the western boundary of section 11 approximately 0.9 mile to the northwest corner of section 11 (near Buck Spring), T9N, R13W; then (11) Proceed straight east along the northern boundary of section 11 and then along the northern boundary of section 12 approximately 1.1 miles to the intersection of the section 12 northern boundary with an unnamed, unimproved road along Skyline Ridge, section 12, T9N, R13W; (12) Proceed generally southeast along the unnamed, unimproved road, on to the Tombs Creek map, approximately 1.3 miles to the intersection of that road with the 1,200-foot elevation line, section 13, T9N, R13W; then (13) Proceed generally southeast along the 1,200-foot elevation line approximately 0.6 mile to the intersection of that elevation line with Allen Creek, section 18, T9N, R12W; then (14) Proceed generally north along Allen Creek approximately 0.2 mile to the intersection of Allen Creek with the 920-foot elevation line, section 18, T9N, R12W; then (15) Proceed generally east and then southeast along the meandering 920-foot elevation line, on to the Fort Ross map, to the intersection of that elevation line with Jim Creek, section 21, T9N, R12W; then (16) Proceed generally southeast along Jim Creek approximately 0.7 mile to the northern boundary of section 27, T9N, R12W; then (17) Proceed east along the northern boundary of section 27, T9N, R12W, to the northeast corner of section 27; then (18) Proceed south along the eastern boundaries of sections 27 and 34, T9N, R12W, and continue south along the eastern boundaries of sections 3, 10, 15, and 22, T8N, R12W, to Fort Ross Road; then (19) Proceed east along Fort Ross Road to the intersection of Fort Ross Road with the Middle Branch of Russian Gulch Creek, and then proceed south along that creek for approximately 1.2 miles to the intersection of that creek with the 920-foot elevation line, section 26, T8N, R12W; then (20) Proceed generally south along the meandering 920-foot elevation line approximately 8.1 miles, passing back and forth on the Fort Ross and Arched Rock maps as the 920-foot elevation line meanders north then south around the West Branch of Russian Gulch, returning to the beginning point, T8N, R12W.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.221",
+     "title": "27 CFR § 9.221 Fort Ross-Seaview",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    },
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    }
+   ]
+  }
+ }
+}

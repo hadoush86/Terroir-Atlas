@@ -1,7 +1,7 @@
 """Build data/countries.json and pipeline/coverage_report.md from OIV statistics + the project brief.
 
 Coverage target = every country with a positive OIV value for wine production or vineyard surface area
-(1995-2025), united with the brief's minimum list. Only the USA, Spain, Australia and Israel may be excluded.
+(1995-2025), united with the brief's minimum list. Only Israel is excluded (owner request); the USA, Spain and Australia were added on 2026-12-13 by add_es_us_au.py.
 Exit code 1 if any required country is missing (used by the build).
 """
 import json
@@ -163,7 +163,7 @@ def main():
             note = ("OIV records no wine production. Grape wine is made today by named producers: " + ev["producers"]
                     + ". Confirmed from news, tourism and producer pages (secondary sources); no official statistics.")
         elif iso in brief:
-            status, note = "wine_unverified", "Named in the brief as wine-producing; OIV records no wine production. National source to be attached in Phase 4."
+            status, note = "wine_unverified", "Named in the brief as wine-producing; OIV records no wine production. No national source attached yet."
         else:
             status, note = "viticulture_only", "OIV records vineyard surface area but no wine production (vineyards are mainly table/dried grapes)."
         reg = CFG["registers"]
@@ -279,7 +279,7 @@ def write_report(countries, oiv, oiv_positive, brief, excluded, aggregates, oiv_
          f"- **OIV basis:** OIV Statistical Database, *Wine — Production* and *Vineyard — Surface Area*, all countries, 1995–2025, "
          f"exported {OIV_META['accessed']} from {OIV_META['source']} (Power BI *Export data*). A country is in scope if OIV records a "
          "positive value for either variable in any year.",
-         "- **Brief minimum list** (section 3) is added on top. **Only the USA, Spain, Australia and Israel (and their territories) may be excluded.** "
+         "- **Brief minimum list** (section 3) is added on top. **Only Israel is excluded (owner request); the USA, Spain and Australia are added by add_es_us_au.py.** "
          "The build fails if any other in-scope country is missing, or if a US/ES/AU record exists.",
          "- OIV *vineyard surface area* includes table-grape and drying-grape vineyards. Countries with vineyard area but no wine "
          "production are kept as `viticulture_only`: listed and shown, without wine regions.",

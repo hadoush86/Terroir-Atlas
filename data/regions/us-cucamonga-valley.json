@@ -1,0 +1,136 @@
+{
+ "id": "us-cucamonga-valley",
+ "name": {
+  "local": "Cucamonga Valley",
+  "en": "Cucamonga Valley"
+ },
+ "country": "US",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "United States: American Viticultural Areas (27 CFR part 9)",
+  "level": "AVA",
+  "eu_type": null,
+  "register_id": "27 CFR § 9.150",
+  "status": "registered",
+  "year_created": {
+   "value": 1995,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    },
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.150",
+     "title": "27 CFR § 9.150 Cucamonga Valley",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    }
+   ],
+   "note": "The AVA took effect on 1995-05-01."
+  },
+  "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+  "us_states": [
+   "CA"
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+   "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+   "accessed": "2026-12-13",
+   "tier": "scholarly",
+   "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+  },
+  {
+   "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.150",
+   "title": "27 CFR § 9.150 Cucamonga Valley",
+   "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/us/us-cucamonga-valley.geojson",
+  "boundary_source_tier": "scholarly",
+  "approx": false,
+  "resolution": "register_polygon",
+  "centroid": [
+   -117.51006,
+   34.07404
+  ],
+  "bbox": [
+   -117.65113,
+   33.92097,
+   -117.30311,
+   34.18709
+  ],
+  "sources": [
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly",
+    "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+   }
+  ],
+  "boundary_note": "Digitised by UC Davis from the boundary description in 27 CFR part 9. TTB's description and the USGS maps it names are the legal boundary."
+ },
+ "grapes": {
+  "permitted": [],
+  "unresolved": [],
+  "note": "An AVA sets no list of grape varieties. A wine labelled with the AVA's name must have at least 85% of its grapes grown inside the AVA, and must be fully finished in the State, or one of the States, where the AVA lies (27 CFR 4.25(e)(3)).",
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Electronic Code of Federal Regulations",
+    "accessed": "2026-12-13",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "boundary": {
+   "text": "(1) The beginning point is the intersection of Euclid Avenue and 24th Street on the Mt. Baldy, Calif. U.S.G.S. map; (2) From the beginning point, the boundary follows 24th Street east for approximately 0.3 mile, until it reaches the intersection of 24th Street with two unnamed light-duty streets to the north; (3) The boundary then diverges from 24th Street and goes straight north for approximately 0.3 mile, until it reaches the 2,000 foot contour line; (4) The boundary then follows the 2,000 foot contour line in a generally easterly direction across the Cucamonga Peak, Calif., U.S.G.S. map and onto the Devore, Calif., U.S.G.S. map until it reaches Lytle Creek Wash; (5) The boundary follows the intermittent stream in Lytle Creek Wash in a southeasterly direction to the end of the intermittent stream on the Devore, Calif., U.S.G.S. map; (6) The boundary then continues through Lytle Creek Wash, proceeding southeast in a straight line from the end of the intermittent stream, across the southwest corner of the San Bernardino North, Calif., U.S.G.S. map and onto the San Bernardino, South, Calif., U.S.G.S. map, to the northernmost point of the flood control basin at the end of the Lytle Creek Wash, a distance of approximately 4.3 miles; (7) The boundary then proceeds in a straight line south-southeast across the flood control basin to the point where Lytle Creek Channel exits the basin; (8) The boundary continues along Lytle Creek Channel until it empties into Warm Creek; (9) The boundary then follows Warm Creek until it meets the Santa Ana River; (10) The boundary then follows the western edge of the Santa Ana River in a generally southwesterly direction until it meets the San Bernardino—Riverside County line; (11) The boundary follows the county line west, crossing onto the Guasti, Calif., U.S.G.S. map, until it reaches the unnamed channel between Etiwanda and Mulberry Avenues (identified by the petitioner as Etiwanda Creek Channel); (12) The boundary then follows Etiwanda Creek Channel in a southerly direction until it parallels Bain Street; (13) The boundary then diverges from Etiwanda Creek Channel and follows Bain Street south until it ends at Limonite Avenue in the northeast corner of the Corona North, Calif., U.S.G.S. map; (14) The boundary then continues south in a straight line until it reaches the northern shore of the Santa Ana River; (15) The boundary then follows the north shore of the Santa Ana River until it intersects the 560 foot contour line in Section 1 T3S/R7W; (16) The boundary then follows the 560  contour line to the north of the Santa Ana River in a generally westerly direction until it reaches Euclid Avenue on the Prado Dam, Calif., U.S.G.S. map; (17) The boundary then follows Euclid Avenue north to the point of beginning.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.150",
+     "title": "27 CFR § 9.150 Cucamonga Valley",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    },
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    }
+   ]
+  }
+ }
+}

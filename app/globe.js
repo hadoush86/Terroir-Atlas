@@ -55,7 +55,7 @@ export class Globe {
     const atm = new THREE.Mesh(new THREE.SphereGeometry(R * 1.025, 64, 32), new THREE.ShaderMaterial({
       transparent: true, side: THREE.BackSide, depthWrite: false,
       vertexShader: 'varying vec3 n; void main(){ n = normalize(normalMatrix*normal); gl_Position = projectionMatrix*modelViewMatrix*vec4(position,1.); }',
-      fragmentShader: 'varying vec3 n; void main(){ float i = pow(0.75 - dot(n, vec3(0,0,1.)), 3.); gl_FragColor = vec4(.45,.65,1.,1.)*i*.9; }' }));
+      fragmentShader: 'varying vec3 n; void main(){ float i = pow(0.75 - dot(n, vec3(0,0,1.)), 3.); gl_FragColor = vec4(.56,.68,.95,1.)*i*.8; }' }));
     this.group.add(atm);
     // stars behind the globe (dark appearance only): fixed random field, tiny and dim so the globe stays the subject
     const N = 1600, sp = new Float32Array(N * 3), sz = new Float32Array(N);
@@ -97,49 +97,55 @@ export class Globe {
     }
   }
 
-  /** Region markers as soft points of light (additive glow, like towns seen at night) instead of flat dots.
-   *  Top-level regions show from afar; sub-regions fade in as you zoom (depth 1 below ~1.9 R, depth 2+ below ~1.45 R),
-   *  so the world view is not a carpet of overlapping markers. 3D-ready regions are gold. */
+  /** Region markers: small crisp "map pins" (a light ring around a coloured core, a faint dark halo for contrast on
+   *  pale ground), no glow. From the whole-world view there are no markers at all, only a count beside each country
+   *  name (main.js); markers fade in as you come closer. Top-level regions first, sub-regions as you zoom further in
+   *  (depth 1 below ~1.9 R, depth 2+ below ~1.45 R), and markers that would sit on top of a more senior one are left
+   *  out until there is room (declutter(), run when the camera moves), so the map never turns into a carpet of dots.
+   *  Colours: champagne = opens in 3D, rose = protected designation of origin, silver = other. */
   buildDots() {
     const pts = this.regions.filter(r => r.xy);
     const byId = new Map(this.regions.map(r => [r.id, r]));
     const depthOf = r => { let n = 0, p = r.parent; while (p && n < 4) { n++; p = byId.get(p)?.parent; } return n; };
     const pos = new Float32Array(pts.length * 3), col = new Float32Array(pts.length * 3), size = new Float32Array(pts.length);
-    const depth = new Float32Array(pts.length), ring = new Float32Array(pts.length);
-    const cTile = new THREE.Color(0xffd27a), cPdo = new THREE.Color(0xff5e8a), cOther = new THREE.Color(0xa9d0ff);
+    const depth = new Float32Array(pts.length), hide = new Float32Array(pts.length);
+    const cTile = new THREE.Color(0xf1d08e), cPdo = new THREE.Color(0xe07a96), cOther = new THREE.Color(0xc3cfdc);
     pts.forEach((r, i) => {
       const v = ll2v(r.xy[0], r.xy[1], R * 1.003); pos.set([v.x, v.y, v.z], i * 3);
       const c = r.tile ? cTile : (r.eu === 'PDO' || r.c === 'NZ') ? cPdo : cOther; col.set([c.r, c.g, c.b], i * 3);
-      size[i] = r.tile ? 13 : 10; depth[i] = depthOf(r); ring[i] = r.tile ? 1 : 0;
+      depth[i] = depthOf(r); size[i] = (r.tile ? 11 : 9) * (depth[i] > .5 ? .82 : 1);
     });
     this.dotDepth = depth;
+    // declutter priority: senior (shallower) first, then 3D-ready, then regions with more sub-regions, then by name
+    this.dotOrder = pts.map((r, i) => i).sort((a, b) => depth[a] - depth[b] || (pts[b].tile ? 1 : 0) - (pts[a].tile ? 1 : 0)
+      || (pts[b].kids?.length || 0) - (pts[a].kids?.length || 0) || (pts[a].tr || pts[a].local).localeCompare(pts[b].tr || pts[b].local));
     const g = new THREE.BufferGeometry();
     g.setAttribute('position', new THREE.BufferAttribute(pos, 3));
     g.setAttribute('color', new THREE.BufferAttribute(col, 3));
     g.setAttribute('size', new THREE.BufferAttribute(size, 1));
     g.setAttribute('depth', new THREE.BufferAttribute(depth, 1));
-    g.setAttribute('ring', new THREE.BufferAttribute(ring, 1));
-    this.dotUniforms = { pr: { value: this.renderer.getPixelRatio() }, dist: { value: 3 } };
+    g.setAttribute('hide', new THREE.BufferAttribute(hide, 1));
+    this.dotUniforms = { pr: { value: this.renderer.getPixelRatio() }, dist: { value: 3 }, filtered: { value: 0 } };
     const mat = new THREE.ShaderMaterial({
       uniforms: this.dotUniforms,
       vertexColors: true, transparent: true, depthTest: true, depthWrite: false,
-      vertexShader: `attribute float size; attribute float depth; attribute float ring; uniform float pr; uniform float dist;
-        varying vec3 vC; varying float vA; varying float vRing;
-        void main(){ vC = color; vRing = ring; vec4 mv = modelViewMatrix*vec4(position,1.);
+      vertexShader: `attribute float size; attribute float depth; attribute float hide; uniform float pr; uniform float dist; uniform float filtered;
+        varying vec3 vC; varying float vA;
+        void main(){ vC = color; vec4 mv = modelViewMatrix*vec4(position,1.);
           vec3 wp = (modelMatrix*vec4(position,1.)).xyz;
           float face = dot(normalize(wp), normalize(cameraPosition - wp));
-          float lod = depth < .5 ? 1. : depth < 1.5 ? smoothstep(2.0, 1.75, dist) : smoothstep(1.5, 1.35, dist);
-          vA = smoothstep(.02, .22, face) * lod;
-          float zoom = clamp(.55/(dist-.92), .35, 1.25);
-          gl_PointSize = size*pr*zoom*(depth > .5 ? .8 : 1.)*step(.001, vA); gl_Position = projectionMatrix*mv; }`,
-      fragmentShader: `varying vec3 vC; varying float vA; varying float vRing;
+          float lod = filtered > .5 ? 1. : (depth < .5 ? smoothstep(2.75, 2.4, dist) : depth < 1.5 ? smoothstep(2.0, 1.75, dist) : smoothstep(1.5, 1.35, dist));
+          vA = smoothstep(.05, .25, face) * lod * (1. - hide);
+          float zoom = clamp(.5/(dist-.95), .7, 1.25);
+          gl_PointSize = size*pr*zoom*step(.001, vA); gl_Position = projectionMatrix*mv; }`,
+      fragmentShader: `varying vec3 vC; varying float vA;
         void main(){ vec2 p = gl_PointCoord-.5; float d = length(p)*2.; if (d > 1.) discard;
-          // jewel marker: bright fill with a light centre, a thin dark edge for contrast on pale ground, a soft glow
-          float fill = smoothstep(.40,.33,d), edge = smoothstep(.50,.42,d) - fill, glow = exp(-d*d*7.)*.32;
-          float rng = 0.; // (3D-ready regions are told apart by colour; a ring added clutter)
-          vec3 c = mix(vC, vec3(1.), smoothstep(.25,.0,d)*.45);
-          vec3 col = c*fill + vec3(.06,.05,.08)*edge + vC*(1.-fill-edge)*(glow+rng);
-          float a = clamp(fill + edge*.7 + (1.-fill-edge)*max(glow, rng), 0., 1.);
+          float aa = fwidth(d) * 1.2;
+          float core = 1. - smoothstep(.46 - aa, .46 + aa, d);
+          float ring = (1. - smoothstep(.70 - aa, .70 + aa, d)) - core;
+          float halo = (1. - smoothstep(.86, 1., d)) - core - ring;
+          vec3 col = vC*core + vec3(1.)*ring*.96 + vec3(.04,.03,.06)*max(halo, 0.);
+          float a = core + ring*.95 + max(halo, 0.)*.38;
           gl_FragColor = vec4(col/max(a,.001), a*vA); }` });
     this.dots = new THREE.Points(g, mat);
     this.dots.renderOrder = 2;
@@ -151,13 +157,50 @@ export class Globe {
   /** Called every frame before rendering: level of detail and marker size follow the camera altitude. */
   tick(camera) {
     if (this.stars) this.stars.visible = document.documentElement.dataset.theme !== 'light';
-    if (this.dotUniforms) { this.dotUniforms.dist.value = camera.position.length(); this.dotUniforms.pr.value = this.renderer.getPixelRatio(); }
+    if (this.dotUniforms) {
+      this.dotUniforms.dist.value = camera.position.length(); this.dotUniforms.pr.value = this.renderer.getPixelRatio();
+      this.dotUniforms.filtered.value = this.filterIds ? 1 : 0;
+    }
     // keep the sun over the viewer's shoulder so the side you look at is always lit
     this.sun.position.copy(camera.position).normalize().multiplyScalar(5).add(new THREE.Vector3(0, 1.2, 0));
+    this.declutter(camera);
+  }
+
+  /** Hide markers that would overlap a more senior one on screen (greedy, in dotOrder; 11 CSS px apart). */
+  declutter(camera) {
+    if (!this.dots) return;
+    const key = camera.position.toArray().map(x => x.toFixed(4)).join() + (this._fv || 0)
+      + this.renderer.domElement.clientWidth;
+    if (key === this._dkey) return;
+    this._dkey = key;
+    const pos = this.dots.geometry.attributes.position, hide = this.dots.geometry.attributes.hide;
+    const W = this.renderer.domElement.clientWidth, H = this.renderer.domElement.clientHeight, dist = camera.position.length();
+    const camDir = camera.position.clone().normalize(), v = new THREE.Vector3(), cell = 11, grid = new Map();
+    const zoom = THREE.MathUtils.clamp(.5 / (dist - .95), .7, 1.25);
+    for (const i of this.dotOrder) {
+      hide.array[i] = 1;
+      if (this.filterIds ? !this.filterIds.has(this.dotRegions[i].id) : !this.dotShown(i, dist)) continue;
+      v.fromBufferAttribute(pos, i);
+      if (v.x * camDir.x + v.y * camDir.y + v.z * camDir.z < 0.05) continue;
+      v.project(camera);
+      const x = (v.x + 1) / 2 * W, y = (1 - v.y) / 2 * H;
+      if (x < -20 || y < -20 || x > W + 20 || y > H + 20) continue;
+      const gx = Math.floor(x / cell), gy = Math.floor(y / cell), rad = this.baseSize[i] * zoom * .5 + 4;
+      let clash = false;
+      for (let a = gx - 2; a <= gx + 2 && !clash; a++) for (let b = gy - 2; b <= gy + 2 && !clash; b++) {
+        for (const q of grid.get(a * 100003 + b) || []) if (Math.hypot(q[0] - x, q[1] - y) < rad + q[2]) { clash = true; break; }
+      }
+      if (clash) continue;
+      hide.array[i] = 0;
+      const k = gx * 100003 + gy; (grid.get(k) || grid.set(k, []).get(k)).push([x, y, rad]);
+    }
+    hide.needsUpdate = true;
   }
 
   /** Same level-of-detail rule as the shader: is marker i shown at this altitude? */
-  dotShown(i, dist) { const d = this.dotDepth[i]; return d < .5 || (d < 1.5 ? dist < 1.9 : dist < 1.45); }
+  dotShown(i, dist) { const d = this.dotDepth[i]; return d < .5 ? dist < 2.6 : d < 1.5 ? dist < 1.9 : dist < 1.45; }
+  /** Shown and not hidden by the declutter pass (what the reader actually sees). */
+  dotVisible(i) { return this.dots && this.dots.geometry.attributes.hide.array[i] === 0; }
 
   /** Pick a region dot (screen distance) or a country (point-in-polygon on the hit lon/lat). */
   pick(ndc, camera, px) {
@@ -173,7 +216,7 @@ export class Globe {
       v.fromBufferAttribute(pos, i);
       if (v.clone().normalize().dot(camDir) < 0.15) continue;
       if (this.filterIds && !this.filterIds.has(this.dotRegions[i].id)) continue;
-      if (!this.filterIds && !this.dotShown(i, camera.position.length())) continue;
+      if (!this.dotVisible(i)) continue;
       v.project(camera);
       const dx = (v.x + 1) / 2 * W - sx, dy = (1 - v.y) / 2 * H - sy, d = Math.hypot(dx, dy);
       if (d < bd) { bd = d; best = this.dotRegions[i]; }
@@ -192,10 +235,10 @@ export class Globe {
     this.dotRegions.forEach((r, i) => {
       const on = !ids || ids.has(r.id);
       for (let k = 0; k < 3; k++) c.array[i * 3 + k] = on ? this.baseCol[i * 3 + k] : 0.32;
-      s.array[i] = !ids ? this.baseSize[i] : on ? Math.max(9, this.baseSize[i]) : 3;
+      s.array[i] = !ids ? this.baseSize[i] : on ? Math.max(9, this.baseSize[i]) : 0;
     });
     c.needsUpdate = s.needsUpdate = true;
-    this.filterIds = ids;
+    this.filterIds = ids; this._fv = (this._fv || 0) + 1;
     this.onChange?.();
   }
 

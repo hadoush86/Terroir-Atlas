@@ -1,0 +1,139 @@
+{
+ "id": "us-goose-gap",
+ "name": {
+  "local": "Goose Gap",
+  "en": "Goose Gap"
+ },
+ "country": "US",
+ "parent": "us-columbia-valley",
+ "children": [],
+ "classification": {
+  "scheme": "United States: American Viticultural Areas (27 CFR part 9)",
+  "level": "AVA",
+  "eu_type": null,
+  "register_id": "27 CFR § 9.277",
+  "status": "registered",
+  "year_created": {
+   "value": 2021,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    },
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.277",
+     "title": "27 CFR § 9.277 Goose Gap",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    }
+   ],
+   "note": "The AVA took effect on 2021-08-02."
+  },
+  "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+  "also_within": [
+   "us-yakima-valley"
+  ],
+  "us_states": [
+   "WA"
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+   "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+   "accessed": "2026-12-13",
+   "tier": "scholarly",
+   "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+  },
+  {
+   "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.277",
+   "title": "27 CFR § 9.277 Goose Gap",
+   "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/us/us-goose-gap.geojson",
+  "boundary_source_tier": "scholarly",
+  "approx": false,
+  "resolution": "register_polygon",
+  "centroid": [
+   -119.39993,
+   46.24308
+  ],
+  "bbox": [
+   -119.46596,
+   46.21422,
+   -119.34465,
+   46.2715
+  ],
+  "sources": [
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly",
+    "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+   }
+  ],
+  "boundary_note": "Digitised by UC Davis from the boundary description in 27 CFR part 9. TTB's description and the USGS maps it names are the legal boundary."
+ },
+ "grapes": {
+  "permitted": [],
+  "unresolved": [],
+  "note": "An AVA sets no list of grape varieties. A wine labelled with the AVA's name must have at least 85% of its grapes grown inside the AVA, and must be fully finished in the State, or one of the States, where the AVA lies (27 CFR 4.25(e)(3)).",
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Electronic Code of Federal Regulations",
+    "accessed": "2026-12-13",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "boundary": {
+   "text": "The Goose Gap viticultural area is located in Benton County, Washington. The boundary of the Goose Gap viticultural area is as described in paragraphs (c)(1) through (12) of this section: \n\n(1) The beginning point is on the Benton City map at the intersection of Sections 10, 11, 15, and 14, T9N/R27E. From the beginning point, proceed southwesterly in a straight line for approximately 250 feet to the 700-foot elevation contour in Section 15, T9N/R27E; then \n\n(2) Proceed southwesterly along the 700-ft elevation contour to its westernmost point in Section 15, T9N/R27E; then \n\n(3) Proceed southwesterly in a straight line to intersection of the 700-foot elevation contour and an unnamed intermittent stream in Section 16, T9N/R27E; then \n\n(4) Proceed southwesterly along the unnamed intermittent stream to its intersection with the 600-foot elevation contour in Section 20, T9N/R27E; then \n\n(5) Proceed south, then southwesterly along the 600-foot elevation contour, crossing onto the Webber Canyon map, for a total of approximately 3 miles to the intersection of the 600-foot elevation contour and the western boundary of Section 27, T9N/R27E; then \n\n(6) Proceed south along the western boundary of Section 27 to its intersection with the railroad tracks; then \n\n(7) Proceed southeasterly along the railroad tracks, crossing onto the Badger Mountain map, and continuing along the railroad tracks for a total of approximately 3 miles to the intersection of the railroad tracks with Dallas Road in Section 36, T9N/R27E; then \n\n(8) Proceed east, then north along Dallas Road for approximately 2 miles to its intersection with Interstate 182 in Section 20, T9N/R28E; then \n\n(9) Proceed west along Interstate 182 and onto the ramp to Interstate 82, and continue northwesterly along Interstate 82, crossing over the southwestern corner of the Richland map and onto the Benton City map, to the intersection of Interstate 82 and an intermittent stream in Section 13, T9N/R27E; then \n\n(10) Proceed northwesterly along the intermittent stream to its intersection with E. Kennedy Road NE in Section 13, T9N/R27E; then \n\n(11) Proceed north in a straight line to the northern boundary of Section 13, T9N/R27E; then \n\n(12) Proceed westerly along the northern boundaries of Sections 13 and 14, returning to the beginning point.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.277",
+     "title": "27 CFR § 9.277 Goose Gap",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    },
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    }
+   ]
+  }
+ }
+}

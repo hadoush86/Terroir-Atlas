@@ -1,0 +1,141 @@
+{
+ "id": "us-upper-mississippi-river-valley",
+ "name": {
+  "local": "Upper Mississippi River Valley",
+  "en": "Upper Mississippi River Valley"
+ },
+ "country": "US",
+ "parent": null,
+ "children": [
+  "us-lake-wisconsin"
+ ],
+ "classification": {
+  "scheme": "United States: American Viticultural Areas (27 CFR part 9)",
+  "level": "AVA",
+  "eu_type": null,
+  "register_id": "27 CFR § 9.216",
+  "status": "registered",
+  "year_created": {
+   "value": 2009,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    },
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.216",
+     "title": "27 CFR § 9.216 Upper Mississippi River Valley",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    }
+   ],
+   "note": "The AVA took effect on 2009-07-22."
+  },
+  "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+  "us_states": [
+   "IL",
+   "IA",
+   "MN",
+   "WI"
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+   "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+   "accessed": "2026-12-13",
+   "tier": "scholarly",
+   "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+  },
+  {
+   "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.216",
+   "title": "27 CFR § 9.216 Upper Mississippi River Valley",
+   "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/us/us-upper-mississippi-river-valley.geojson",
+  "boundary_source_tier": "scholarly",
+  "approx": false,
+  "resolution": "register_polygon",
+  "centroid": [
+   -91.06835,
+   43.20788
+  ],
+  "bbox": [
+   -93.03865,
+   41.53418,
+   -88.9607,
+   44.97014
+  ],
+  "sources": [
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly",
+    "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+   }
+  ],
+  "boundary_note": "Digitised by UC Davis from the boundary description in 27 CFR part 9. TTB's description and the USGS maps it names are the legal boundary."
+ },
+ "grapes": {
+  "permitted": [],
+  "unresolved": [],
+  "note": "An AVA sets no list of grape varieties. A wine labelled with the AVA's name must have at least 85% of its grapes grown inside the AVA, and must be fully finished in the State, or one of the States, where the AVA lies (27 CFR 4.25(e)(3)).",
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Electronic Code of Federal Regulations",
+    "accessed": "2026-12-13",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "boundary": {
+   "text": "(1) The beginning point is on the State of Minnesota map at the intersection of Interstate Highways 94 and 494 (beltway), east of St. Paul at Oakbury in Washington County. From the beginning point, proceed east on Interstate 94, crossing over Lake St. Croix and onto the State of Wisconsin map at St. Croix County, and then continuing through Dunn County to Eau Claire County, to the intersection of Interstate Highway 94 with Wisconsin State Highway 85, southwest of the City of Eau Claire; then (2) Proceed northeast on Wisconsin State Highway 85 toward the City of Eau Claire to U.S. Highway 12; then (3) Proceed southeast on U.S. Highway 12 into Jackson County and passing through Clark County, to Interstate Highway 94 at Black River Falls; then (4) Proceed southeast on Interstate Highway 94 into Monroe County to Interstate Highway 90, east of the Fort McCoy Military Reservation; then (5) Proceed southeast on Interstate Highway 90 through Juneau, Sauk, Columbia, Dane, and Rock Counties, crossing onto the State of Illinois map at Winnebago County to U.S. Highway 20 at Cherry Valley; then (6) Proceed west on U.S. Highway 20 to Illinois State Highway 2, west of the Rock River; then (7) Proceed southwest on Illinois State Highway 2, passing through Ogle County and into Lee County, to Illinois State Highway 26 at Dixon; then (8) Proceed south on Illinois State Highway 26 to Illinois State Highway 5 (which has been redesignated as Interstate Highway 88 on contemporary maps of Illinois); then (9) Proceed southwest on Illinois State Highway 5 (Interstate Highway 88), passing through Whiteside County and into Rock Island County, to Interstate Highway 80 at Barstow; then (10) Proceed generally northwest on Interstate Highway 80, crossing the Mississippi River, onto the State of Iowa map at Scott County, and continuing west-northwest through Cedar County and into Johnson County to the intersection of Interstate Highways 80 and 380 at Tiffin; then (11) Proceed north-northwest on Interstate Highway 380 into Linn County and Cedar Rapids on the State of Iowa map. Then using the Anamosa map, followed by the Marshalltown map, follow Interstate Highway 380, labeled “Under Construction” on the Anamosa map, northwest through Benton and Buchanan Counties to Black Hawk County, to U.S. Highway 20, southeast of Waterloo and Raymond; then (12) Using the State of Iowa map, proceed west-northwest on U.S. Highway 20 to Waterloo and U.S. Highway 63; then (13) Proceed north on U.S. Highway 63 through Bremer, Chicksaw, and Howard Counties, skirting the Upper Iowa River at Chester, and crossing onto the State of Minnesota map at Fillmore County, to Minnesota State Highway 56; then (14) Proceed northwest and northerly on Minnesota State Highway 56 through Mower, Dodge, and Goodhue Counties to Dakota County, where it joins with State Highway 52 on commercial maps, to Interstate Highway 494 (beltway), south of St. Paul; then (15) Follow Interstate Highway 494 (beltway) northeast into Washington County, returning to the beginning point.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.216",
+     "title": "27 CFR § 9.216 Upper Mississippi River Valley",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    },
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    }
+   ]
+  }
+ }
+}
