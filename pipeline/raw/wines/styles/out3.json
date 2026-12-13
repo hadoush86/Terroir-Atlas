@@ -1,0 +1,1538 @@
+[
+ {
+  "region_id": "fr-saumur-champigny",
+  "register_id": "PDO-FR-A0147",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/10407",
+  "source_title": "Single document for Saumur-Champigny, EU register of geographical indications (eAmbrosia)",
+  "language": "fr",
+  "styles": [
+   {
+    "name": "Saumur-Champigny",
+    "name_en": "Red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Cabernet-Sauvignon",
+     "Cabernet Franc",
+     "Pineau d'Aunis"
+    ],
+    "grapes_rule": null,
+    "evidence": "Les vins sont des vins tranquilles rouges dont les principales caractéristiques analytiques sont les suivantes"
+   }
+  ],
+  "main_grapes": [
+   "Cabernet-Sauvignon",
+   "Cabernet Franc",
+   "Pineau d'Aunis"
+  ],
+  "styles_omitted": 0,
+  "note": "Only one style (still red); grapes listed are the document's main varieties, which therefore apply to it. No blend percentages are given."
+ },
+ {
+  "region_id": "fr-alsace",
+  "register_id": "PDO-FR-A1101",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/10476",
+  "source_title": "Single document for Alsace, EU register of geographical indications (eAmbrosia)",
+  "language": "fr",
+  "styles": [
+   {
+    "name": "Alsace / Vin d'Alsace blanc",
+    "name_en": "White",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Les vins sont des vins tranquilles blancs, rosés et rouges. [...] Les vins blancs tranquilles constituent la grande majorité de la production."
+   },
+   {
+    "name": "Alsace / Vin d'Alsace rosé",
+    "name_en": "Rosé",
+    "colour": "rose",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "pinot noir"
+    ],
+    "grapes_rule": "Pinot Noir only",
+    "evidence": "Le vignoble produit également des vins rouges et rosés issus du seul cépage pinot noir N."
+   },
+   {
+    "name": "Alsace / Vin d'Alsace rouge",
+    "name_en": "Red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "pinot noir"
+    ],
+    "grapes_rule": "Pinot Noir only",
+    "evidence": "Le vignoble produit également des vins rouges et rosés issus du seul cépage pinot noir N."
+   },
+   {
+    "name": "Edelzwicker",
+    "name_en": "White blend of varieties (no variety named on label)",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "En Alsace, ces vins sont dénommés historiquement « zwicker » (assemblage). [...] vins « Edelzwicker », dénomination en usage"
+   },
+   {
+    "name": "Clairet / Schillerwein",
+    "name_en": "Light, fresh red or rosé",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "pinot noir"
+    ],
+    "grapes_rule": "Pinot Noir only",
+    "evidence": "des vins rouges ou rosés frais, fruités et légers pouvant être dénommés Pinot noir, « clairet » ou « Schillerwein »."
+   },
+   {
+    "name": "Vendanges tardives",
+    "name_en": "Late harvest",
+    "colour": "white",
+    "kinds": [
+     "still",
+     "late-harvest"
+    ],
+    "grapes": [
+     "gewurztraminer",
+     "muscat à petits grains",
+     "muscat ottonel",
+     "pinot gris",
+     "riesling"
+    ],
+    "grapes_rule": "Only Gewurztraminer, Muscat (petits grains white or pink), Muscat Ottonel, Pinot Gris or Riesling; the variety must be named",
+    "evidence": "Ces mentions sont réservées aux cépages gewurztraminer Rs, muscat à petits grains B, muscat à petits grains Rs, muscat ottonel B, pinot gris G, riesling B"
+   },
+   {
+    "name": "Sélection de grains nobles",
+    "name_en": "Selection of noble-rot grapes",
+    "colour": "white",
+    "kinds": [
+     "still",
+     "noble-rot"
+    ],
+    "grapes": [
+     "gewurztraminer",
+     "muscat à petits grains",
+     "muscat ottonel",
+     "pinot gris",
+     "riesling"
+    ],
+    "grapes_rule": "Only Gewurztraminer, Muscat (petits grains white or pink), Muscat Ottonel, Pinot Gris or Riesling; the variety must be named",
+    "evidence": "Les vins bénéficiant de la mention «sélection de grains nobles» sont des vins plus concentrés, puissants, présentant souvent des arômes de pâte de fruits."
+   }
+  ],
+  "main_grapes": [
+   "Muscat à Petits Grains Roses",
+   "Muscat Ottonel",
+   "Muscat à Petits Grains Blancs",
+   "Chasselas Rose",
+   "Riesling",
+   "Chasselas",
+   "Gewürztraminer",
+   "Savagnin Rose",
+   "Sylvaner",
+   "Pinot Noir",
+   "Pinot Gris",
+   "Pinot Blanc",
+   "Auxerrois"
+  ],
+  "styles_omitted": 0,
+  "note": "Varietal names (Riesling, Gewurztraminer, Pinot gris, Sylvaner, etc.) are 'dénominations en usage' added to the name, not separate styles; wines so labelled come exclusively from that variety. White style's varieties are not listed per style. Vendanges tardives and Sélection de grains nobles need at least 18 months' élevage and a vintage; their colour is inferred (red/rosé are Pinot noir only). Complementary geographic names and lieux-dits are not listed as styles."
+ },
+ {
+  "region_id": "fr-bandol",
+  "register_id": "PDO-FR-A0485",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/10478",
+  "source_title": "Single document for Bandol, EU register of geographical indications (eAmbrosia)",
+  "language": "fr",
+  "styles": [
+   {
+    "name": "Bandol rouge",
+    "name_en": "Red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "mourvèdre"
+    ],
+    "grapes_rule": "At least 50% Mourvèdre",
+    "evidence": "Le cépage mourvèdre N, qui doit être présent à 50 % minimum dans l’assemblage, leur donne leurs caractéristiques"
+   },
+   {
+    "name": "Bandol rosé",
+    "name_en": "Rosé",
+    "colour": "rose",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "mourvèdre"
+    ],
+    "grapes_rule": "At least 20% Mourvèdre",
+    "evidence": "Le cépage mourvèdre N obligatoirement présent (minimum 20%, souvent 30% à 40%), confère à ces vins une structure spécifique"
+   },
+   {
+    "name": "Bandol blanc",
+    "name_en": "White",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "clairette"
+    ],
+    "grapes_rule": "At least 50% Clairette",
+    "evidence": "Les vins blancs, élaborés principalement à partir du cépage clairette B (50% minimum), présentent une robe jaune paille claire"
+   }
+  ],
+  "main_grapes": [
+   "Vermentino",
+   "Bourboulenc",
+   "Mourvedre",
+   "Grenache",
+   "Sauvignon",
+   "Cinsaut",
+   "Clairette",
+   "Ugni Blanc",
+   "Syrah",
+   "Sémillon",
+   "Marsanne",
+   "Carignan"
+  ],
+  "styles_omitted": 0,
+  "note": "Reds develop for 18 months in wood. The document gives only the minimum share of the lead variety for each colour; other varieties per colour are not listed. Main-grape list taken from section 6, whose sub-lists are merged in the text layout."
+ },
+ {
+  "region_id": "fr-cotes-de-provence",
+  "register_id": "PDO-FR-A0392",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/10618",
+  "source_title": "Single document for Côtes de Provence, EU register of geographical indications (eAmbrosia)",
+  "language": "fr",
+  "styles": [
+   {
+    "name": "Côtes de Provence rosé",
+    "name_en": "Rosé",
+    "colour": "rose",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Les vins rosés offrent une robe rose pâle."
+   },
+   {
+    "name": "Côtes de Provence rouge",
+    "name_en": "Red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Les vins rouges, de couleur sombre, couvrent deux types : - des vins rouges fruités, issus de cuvaison courte [...] - des vins rouges de longue garde"
+   },
+   {
+    "name": "Côtes de Provence blanc",
+    "name_en": "White, dry",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Les vins blancs, secs, présentent une robe jaune à reflets verts, brillante et limpide"
+   },
+   {
+    "name": "Côtes de Provence Sainte-Victoire rosé",
+    "name_en": "Rosé from the Sainte-Victoire sub-area",
+    "colour": "rose",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "cinsault",
+     "grenache",
+     "syrah"
+    ],
+    "grapes_rule": "Blend dominated by Cinsault, Grenache and Syrah",
+    "evidence": "Les vins rosés, fruit d’un assemblage dominé par les cépages cinsault N, grenache N et syrah N présentent une robe rose framboise claire"
+   },
+   {
+    "name": "Côtes de Provence Sainte-Victoire rouge",
+    "name_en": "Red from the Sainte-Victoire sub-area",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "grenache",
+     "syrah",
+     "cabernet-sauvignon"
+    ],
+    "grapes_rule": "Blend dominated by Grenache and Syrah, with a small share of Cabernet-Sauvignon",
+    "evidence": "Les vins rouges, issus d’un assemblage où dominent les cépages grenache N et syrah N, associés à une faible part de cépage cabernet-sauvignon N"
+   },
+   {
+    "name": "Côtes de Provence Fréjus rosé",
+    "name_en": "Rosé from the Fréjus sub-area",
+    "colour": "rose",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "grenache",
+     "mourvèdre",
+     "tibouren"
+    ],
+    "grapes_rule": "Blend dominated by Grenache, Mourvèdre and Tibouren",
+    "evidence": "Issus d’un assemblage où dominent les cépages grenache N, mourvèdre N et tibouren N, les vins rosés, à la robe rose pâle et saumonée"
+   },
+   {
+    "name": "Côtes de Provence Fréjus rouge",
+    "name_en": "Red from the Fréjus sub-area",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "grenache",
+     "syrah"
+    ],
+    "grapes_rule": "Grenache and Syrah in the majority",
+    "evidence": "les vins rouges, nés d’un assemblage où les cépages grenache N et syrah N sont majoritaires, présentent une robe rouge grenat peu soutenue"
+   },
+   {
+    "name": "Côtes de Provence La Londe rosé",
+    "name_en": "Rosé from the La Londe sub-area",
+    "colour": "rose",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "grenache",
+     "cinsault"
+    ],
+    "grapes_rule": "Mainly Grenache with Cinsault",
+    "evidence": "reposant majoritairement sur l’association des cépages grenache N et cinsault N pour la production des vins rosés"
+   },
+   {
+    "name": "Côtes de Provence La Londe rouge",
+    "name_en": "Red from the La Londe sub-area",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "grenache",
+     "mourvèdre",
+     "syrah"
+    ],
+    "grapes_rule": "Grenache, Mourvèdre and Syrah",
+    "evidence": "sur la complémentarité des cépages grenache N, mourvèdre N et syrah N pour la production des vins rouges"
+   }
+  ],
+  "main_grapes": [
+   "Vermentino",
+   "Mourvedre",
+   "Grenache",
+   "Tibouren",
+   "Cinsaut",
+   "Clairette",
+   "Ugni Blanc",
+   "Syrah",
+   "Cabernet-Sauvignon",
+   "Sémillon",
+   "Barbaroux",
+   "Calitor",
+   "Carignan"
+  ],
+  "styles_omitted": 0,
+  "note": "The document does not say which varieties the base white, rosé and red use. The sub-area names Sainte-Victoire, Fréjus and La Londe apply only to reds and rosés. 'Cru classé' is a listed traditional term, not a style. Main-grape list taken from section 6, whose sub-lists are merged in the text layout."
+ },
+ {
+  "region_id": "fr-cahors",
+  "register_id": "PDO-FR-A0302",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/10332",
+  "source_title": "Single document for Cahors, EU register of geographical indications (eAmbrosia)",
+  "language": "fr",
+  "styles": [
+   {
+    "name": "Cahors",
+    "name_en": "Red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "cot"
+    ],
+    "grapes_rule": "Côt very much in the majority",
+    "evidence": "Les vins sont des vins rouges tranquilles. [...] Le cépage cot N est très majoritairement présent dans ces vins."
+   }
+  ],
+  "main_grapes": [
+   "Cot",
+   "Merlot",
+   "Tannat"
+  ],
+  "styles_omitted": 0,
+  "note": "Only one style (still red). No exact percentage is given for Côt; Merlot and Tannat are listed as main varieties."
+ },
+ {
+  "region_id": "fr-madiran",
+  "register_id": "PDO-FR-A0687",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/10730",
+  "source_title": "Single document for Madiran, EU register of geographical indications (eAmbrosia)",
+  "language": "fr",
+  "styles": [
+   {
+    "name": "Madiran",
+    "name_en": "Red, dry",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "tannat",
+     "cabernet franc",
+     "cabernet-sauvignon",
+     "fer"
+    ],
+    "grapes_rule": "Blend mostly of Tannat, with Cabernet Franc, Cabernet-Sauvignon and Fer",
+    "evidence": "Les vins de cette appellation sont des vins d’assemblage issus majoritairement du cépage tannat N. Il est associé avec du cabernet franc N, cabernet-sauvignon N et du fer N."
+   }
+  ],
+  "main_grapes": [
+   "Fer",
+   "Cabernet-Sauvignon",
+   "Cabernet Franc",
+   "Tannat"
+  ],
+  "styles_omitted": 0,
+  "note": "Only one style (dry still red). No exact percentages are given."
+ },
+ {
+  "region_id": "fr-jurancon",
+  "register_id": "PDO-FR-A0827",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/26365",
+  "source_title": "Single document for Jurançon, EU register of geographical indications (eAmbrosia)",
+  "language": "fr",
+  "styles": [
+   {
+    "name": "Jurançon sec",
+    "name_en": "White, dry",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "vins tranquilles blancs secs [...] le TAVT ne dépasse pas, après enrichissement, 14 % pour les vins AOC « Jurançon » suivie de la mention « sec »"
+   },
+   {
+    "name": "Jurançon",
+    "name_en": "White with residual sugar (over 40 g/l)",
+    "colour": "white",
+    "kinds": [
+     "still",
+     "sweet"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Vins tranquilles blancs avec sucres fermentescibles [...] TAVNM :14%.Teneur en sucre fermentescibles > à 40 g/l"
+   },
+   {
+    "name": "Jurançon vendanges tardives",
+    "name_en": "Late harvest",
+    "colour": "white",
+    "kinds": [
+     "still",
+     "late-harvest"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Les vins susceptibles de bénéficier de la mention « vendanges tardives » ne font l’objet d’aucun enri-chissement."
+   }
+  ],
+  "main_grapes": [
+   "Petit Manseng",
+   "Gros Manseng"
+  ],
+  "styles_omitted": 0,
+  "note": "The document does not say which varieties each style uses. The 'vendanges tardives' mention needs a vintage and no enrichment; its sugar level is not stated separately. Sweet wines come from successive pickings of overripe or raisined grapes."
+ },
+ {
+  "region_id": "fr-chateau-chalon",
+  "register_id": "PDO-FR-A0187",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11579",
+  "source_title": "Single document for Château-Chalon, EU register of geographical indications (eAmbrosia)",
+  "language": "fr",
+  "styles": [
+   {
+    "name": "Château-Chalon (vin jaune)",
+    "name_en": "Dry white \"vin jaune\", aged at least 6 years in oak under a veil of yeast",
+    "colour": "white",
+    "kinds": [
+     "still",
+     "flor",
+     "oxidative"
+    ],
+    "grapes": [
+     "savagnin"
+    ],
+    "grapes_rule": "Savagnin only",
+    "evidence": "Le vin est un vin blanc sec tranquille qui bénéficie de la mention traditionnelle \"vin jaune\"."
+   }
+  ],
+  "main_grapes": [
+   "Savagnin Blanc"
+  ],
+  "styles_omitted": 0,
+  "note": "Only one style. Ageing of at least 6 years in oak under a yeast veil without topping up is stated in the link section; sold in the 62 cl 'Clavelin' bottle."
+ },
+ {
+  "region_id": "fr-arbois",
+  "register_id": "PDO-FR-A0994",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/10542",
+  "source_title": "Single document for Arbois, EU register of geographical indications (eAmbrosia)",
+  "language": "fr",
+  "styles": [
+   {
+    "name": "Arbois blanc",
+    "name_en": "White, dry",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "les vins sont des vins secs tranquilles blancs, rouges et rosés. [...] Les vins blancs expriment beaucoup de fraîcheur"
+   },
+   {
+    "name": "Arbois rouge",
+    "name_en": "Red, dry",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "poulsard",
+     "pinot noir",
+     "trousseau"
+    ],
+    "grapes_rule": null,
+    "evidence": "Le cépage poulsard N, à partir duquel ils sont élaborés [...] Avec le cépage pinot noir N, la robe est plus foncée [...] Avec le cépage trousseau N, les vins sont plus tanniques"
+   },
+   {
+    "name": "Arbois rosé",
+    "name_en": "Rosé, dry",
+    "colour": "rose",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "poulsard",
+     "pinot noir",
+     "trousseau"
+    ],
+    "grapes_rule": null,
+    "evidence": "Les vins rouges ou rosés offrent une grande complexité aromatique. Le cépage poulsard N, à partir duquel ils sont élaborés"
+   },
+   {
+    "name": "Arbois vin jaune",
+    "name_en": "Dry white aged at least 6 years in oak under a veil of yeast",
+    "colour": "white",
+    "kinds": [
+     "still",
+     "flor",
+     "oxidative"
+    ],
+    "grapes": [
+     "savagnin"
+    ],
+    "grapes_rule": "Savagnin only",
+    "evidence": "sélection du cépage savagnin B [...] vinifié en vin blanc sec. Ce vin est ensuite élevé, non ouillé, pendant une durée minimale de 6 ans en fût de chêne."
+   },
+   {
+    "name": "Arbois vin de paille",
+    "name_en": "Sweet wine from grapes dried for at least six weeks",
+    "colour": null,
+    "kinds": [
+     "still",
+     "sweet",
+     "dried-grape"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Le vin bénéficiant de la mention traditionnelle « vin de paille » est un vin doux qui développe des arômes de fruits confits"
+   }
+  ],
+  "main_grapes": [
+   "Chardonnay",
+   "Trousseau",
+   "Savagnin Blanc",
+   "Pinot Noir",
+   "Poulsard"
+  ],
+  "styles_omitted": 0,
+  "note": "The document does not give varieties for the white or the vin de paille, nor percentages for red/rosé (varieties for red/rosé come from the tasting description). Vin de paille is aged until 15 November of the third year after harvest, at least 18 months in wood. The complementary geographic name 'Pupillin' and a 'mousseux' label line are mentioned but not described as styles."
+ },
+ {
+  "region_id": "fr-banyuls",
+  "register_id": "PDO-FR-A0672",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11634",
+  "source_title": "Single document for Banyuls, EU register of geographical indications (eAmbrosia)",
+  "language": "fr",
+  "styles": [
+   {
+    "name": "Banyuls rimage",
+    "name_en": "Red fortified sweet wine, young, aged in reductive conditions until at least 1 May after harvest (3 months in bottle)",
+    "colour": "red",
+    "kinds": [
+     "fortified",
+     "sweet"
+    ],
+    "grapes": [
+     "grenache"
+    ],
+    "grapes_rule": "Made from Grenache",
+    "evidence": "« rimage » (« vin de l’année » en langue catalane), pour les vins rouges élaborés à partir du cépage grenache N"
+   },
+   {
+    "name": "Banyuls blanc",
+    "name_en": "White fortified sweet wine, young",
+    "colour": "white",
+    "kinds": [
+     "fortified",
+     "sweet"
+    ],
+    "grapes": [],
+    "grapes_rule": "From white or grey varieties",
+    "evidence": "« blanc », pour les vins produits, à partir de cépages blancs ou gris, selon la même méthode d’élaboration que les vins bénéficiant de la mention « rimage »"
+   },
+   {
+    "name": "Banyuls rosé",
+    "name_en": "Rosé fortified sweet wine, young",
+    "colour": "rose",
+    "kinds": [
+     "fortified",
+     "sweet"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "« rosé », pour les vins conditionnés au plus tard le 31 décembre de l’année suivant celle de la récolte."
+   },
+   {
+    "name": "Banyuls ambré",
+    "name_en": "Amber fortified sweet wine, oxidatively aged until at least 1 March of the third year",
+    "colour": null,
+    "kinds": [
+     "fortified",
+     "sweet",
+     "oxidative"
+    ],
+    "grapes": [],
+    "grapes_rule": "From white or grey varieties",
+    "evidence": "« ambré », pour les vins produits à partir de cépages blancs ou gris"
+   },
+   {
+    "name": "Banyuls traditionnel",
+    "name_en": "Fortified sweet wine, oxidatively aged until at least 1 March of the third year",
+    "colour": "red",
+    "kinds": [
+     "fortified",
+     "sweet",
+     "oxidative"
+    ],
+    "grapes": [
+     "grenache"
+    ],
+    "grapes_rule": "Mainly Grenache",
+    "evidence": "« traditionnel», pour les vins produits essentiellement à partir du cépage grenache N."
+   },
+   {
+    "name": "Banyuls hors d’âge",
+    "name_en": "Ambré or traditionnel aged at least 5 years",
+    "colour": null,
+    "kinds": [
+     "fortified",
+     "sweet",
+     "oxidative"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Lorsqu’ils font l’objet d’un élevage d’au moins 5 ans, ils bénéficient de la mention « hors d’âge »."
+   },
+   {
+    "name": "Banyuls rancio",
+    "name_en": "Ambré or traditionnel with rancio character",
+    "colour": null,
+    "kinds": [
+     "fortified",
+     "sweet",
+     "oxidative"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "« rancio » pour les vins doux naturels bénéficiant des mentions « ambré » ou « traditionnel », bénéficiant ou non de la mention « hors d’âge »"
+   }
+  ],
+  "main_grapes": [
+   "Vermentino",
+   "Counoise",
+   "Mourvedre",
+   "Muscat d'Alexandrie",
+   "Muscat à Petits Grains Blancs",
+   "Grenache",
+   "Grenache Gris",
+   "Grenache Blanc",
+   "Cinsaut",
+   "Roussanne",
+   "Tourbat",
+   "Syrah",
+   "Marsanne",
+   "Carignan Blanc",
+   "Macabeu",
+   "Carignan"
+  ],
+  "styles_omitted": 0,
+  "note": "All wines are vins doux naturels (fortified by mutage, at least 45 g/l sugar). Colour of 'traditionnel' is inferred from Grenache N and its colour-intensity minimum; 'ambré', 'hors d’âge' and 'rancio' colours are not stated. A label line mentions 'Grand Cru' but the document does not describe it. Main-grape list taken from section 6, whose sub-lists are merged in the text layout."
+ },
+ {
+  "region_id": "fr-pic-saint-loup",
+  "register_id": "PDO-FR-02354",
+  "source_url": null,
+  "source_title": null,
+  "language": null,
+  "styles": [],
+  "main_grapes": [],
+  "styles_omitted": 0,
+  "note": "No single document in the EU register."
+ },
+ {
+  "region_id": "it-barolo",
+  "register_id": "PDO-IT-A1389",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/32340",
+  "source_title": "Single document for Barolo, EU register of geographical indications (eAmbrosia)",
+  "language": "it",
+  "styles": [
+   {
+    "name": "Barolo",
+    "name_en": "Red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Nebbiolo"
+    ],
+    "grapes_rule": "Made from Nebbiolo",
+    "evidence": "Il Vino Barolo Dop è un vino rosso ottenuto dalla vinificazione delle uve Nebbiolo."
+   },
+   {
+    "name": "Barolo Riserva",
+    "name_en": "Red, reserve (ageing period not stated)",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Nebbiolo"
+    ],
+    "grapes_rule": "Made from Nebbiolo",
+    "evidence": "Barolo anche riserva e con menzione geografica aggiuntiva e/o vigna"
+   }
+  ],
+  "main_grapes": [
+   "Nebbiolo"
+  ],
+  "styles_omitted": 0,
+  "note": "The document does not state the ageing periods for Barolo or Riserva. Additional geographic mentions and 'vigna' are labelling options, not styles."
+ },
+ {
+  "region_id": "it-barbaresco",
+  "register_id": "PDO-IT-A1399",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/32331",
+  "source_title": "Single document for Barbaresco, EU register of geographical indications (eAmbrosia)",
+  "language": "it",
+  "styles": [
+   {
+    "name": "Barbaresco",
+    "name_en": "Red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Nebbiolo"
+    ],
+    "grapes_rule": "100% Nebbiolo",
+    "evidence": "Il Vino Barbaresco Dop è un vino rosso ottenuto dalla vinificazione delle uve Nebbiolo. [...] Il Barbaresco è ottenuto da nebbiolo in purezza"
+   },
+   {
+    "name": "Barbaresco Riserva",
+    "name_en": "Red, reserve (ageing period not stated)",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Nebbiolo"
+    ],
+    "grapes_rule": "100% Nebbiolo",
+    "evidence": "Barbaresco anche riserva e con menzione geografica aggiuntiva e/o vigna"
+   }
+  ],
+  "main_grapes": [
+   "Nebbiolo"
+  ],
+  "styles_omitted": 0,
+  "note": "The document does not state the ageing periods. Additional geographic mentions and 'vigna' are labelling options, not styles."
+ },
+ {
+  "region_id": "it-brunello-di-montalcino",
+  "register_id": "PDO-IT-A1199",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/25790",
+  "source_title": "Single document for Brunello di Montalcino, EU register of geographical indications (eAmbrosia)",
+  "language": "it",
+  "styles": [
+   {
+    "name": "Brunello di Montalcino",
+    "name_en": "Red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Sangiovese"
+    ],
+    "grapes_rule": null,
+    "evidence": "Limpido, brillante, di colore rubino intenso tendente al granato con l’invecchiamento"
+   },
+   {
+    "name": "Brunello di Montalcino Riserva",
+    "name_en": "Red, reserve (ageing period not stated)",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Sangiovese"
+    ],
+    "grapes_rule": null,
+    "evidence": "3. MENZIONI TRADIZIONALI [...] b. Punto b) Riserva"
+   }
+  ],
+  "main_grapes": [
+   "Sangiovese"
+  ],
+  "styles_omitted": 0,
+  "note": "Sangiovese is the only main variety listed, but no percentage rule is given. Riserva appears only as a listed traditional term, with no description or ageing period."
+ },
+ {
+  "region_id": "it-chianti-classico",
+  "register_id": "PDO-IT-A1235",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/24072",
+  "source_title": "Single document for Chianti Classico, EU register of geographical indications (eAmbrosia)",
+  "language": "it",
+  "styles": [
+   {
+    "name": "Chianti Classico",
+    "name_en": "Red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Sangiovese"
+    ],
+    "grapes_rule": null,
+    "evidence": "colore: rosso rubino più o meno intenso; odore: intenso, floreale, caratteristico"
+   },
+   {
+    "name": "Chianti Classico Riserva",
+    "name_en": "Red, reserve (ageing period not stated)",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Sangiovese"
+    ],
+    "grapes_rule": null,
+    "evidence": "Chianti Classico con la menzione Riserva [...] colore: rosso rubino intenso, tendente al granato con l’invecchiamento"
+   },
+   {
+    "name": "Chianti Classico Gran Selezione",
+    "name_en": "Red, top tier from the bottler's own vineyards",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Sangiovese"
+    ],
+    "grapes_rule": null,
+    "evidence": "Il vino Chianti Classico Gran Selezione deve essere ottenuto esclusivamente dalla vinificazione delle uve prodotte dai vigneti condotti dall’azienda imbottigliatrice."
+   }
+  ],
+  "main_grapes": [
+   "Sangiovese"
+  ],
+  "styles_omitted": 0,
+  "note": "Sangiovese is the only main variety listed and is called the prevailing variety; no percentage rule or ageing periods are given."
+ },
+ {
+  "region_id": "it-chianti",
+  "register_id": "PDO-IT-A1228",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/28773",
+  "source_title": "Single document for Chianti, EU register of geographical indications (eAmbrosia)",
+  "language": "it",
+  "styles": [
+   {
+    "name": "Chianti",
+    "name_en": "Red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Sangiovese"
+    ],
+    "grapes_rule": "Sangiovese is the main variety; white varieties at most 10%",
+    "evidence": "Colore: rubino vivace tendente al granata con l’invecchiamento; Odore: intensamente vinoso"
+   },
+   {
+    "name": "Chianti Riserva",
+    "name_en": "Red, reserve (longer ageing; period not stated)",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Sangiovese"
+    ],
+    "grapes_rule": "Sangiovese is the main variety; white varieties at most 10%",
+    "evidence": "LA MENZIONE RISERVA DEVE SOTTOSTARE AD UN PERIODO DI INVECCHIAMENTO ULTERIORE STABILITO DAL DISCIPLINARE."
+   },
+   {
+    "name": "Chianti Superiore",
+    "name_en": "Red, superiore (lower yield)",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Sangiovese"
+    ],
+    "grapes_rule": "Sangiovese is the main variety; white varieties at most 10%",
+    "evidence": "CHIANTI “SUPERIORE” [...] Estratto non riduttore minimo (g/l): 21,0"
+   },
+   {
+    "name": "Chianti Colli Aretini",
+    "name_en": "Red from the Colli Aretini sub-zone",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Sangiovese"
+    ],
+    "grapes_rule": "Sangiovese is the main variety; white varieties at most 10%",
+    "evidence": "CHIANTI sottozona “COLLI ARETINI”"
+   },
+   {
+    "name": "Chianti Colli Fiorentini",
+    "name_en": "Red from the Colli Fiorentini sub-zone",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Sangiovese"
+    ],
+    "grapes_rule": "Sangiovese is the main variety; white varieties at most 10%",
+    "evidence": "CHIANTI sottozona “COLLI FIORENTINI”"
+   },
+   {
+    "name": "Chianti Colli Senesi",
+    "name_en": "Red from the Colli Senesi sub-zone",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Sangiovese"
+    ],
+    "grapes_rule": "Sangiovese is the main variety; white varieties at most 10%",
+    "evidence": "CHIANTI sottozona “COLLI SENESI”"
+   },
+   {
+    "name": "Chianti Colline Pisane",
+    "name_en": "Red from the Colline Pisane sub-zone",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Sangiovese"
+    ],
+    "grapes_rule": "Sangiovese is the main variety; white varieties at most 10%",
+    "evidence": "CHIANTI sottozona “COLLINE PISANE”"
+   },
+   {
+    "name": "Chianti Montalbano",
+    "name_en": "Red from the Montalbano sub-zone",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Sangiovese"
+    ],
+    "grapes_rule": "Sangiovese is the main variety; white varieties at most 10%",
+    "evidence": "CHIANTI sottozona “MONTALBANO”"
+   },
+   {
+    "name": "Chianti Montespertoli",
+    "name_en": "Red from the Montespertoli sub-zone",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Sangiovese"
+    ],
+    "grapes_rule": "Sangiovese is the main variety; white varieties at most 10%",
+    "evidence": "CHIANTI sottozona “MONTESPERTOLI”"
+   },
+   {
+    "name": "Chianti Rufina",
+    "name_en": "Red from the Rufina sub-zone",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Sangiovese"
+    ],
+    "grapes_rule": "Sangiovese is the main variety; white varieties at most 10%",
+    "evidence": "CHIANTI sottozona “RUFINA”"
+   }
+  ],
+  "main_grapes": [
+   "Sangiovese"
+  ],
+  "styles_omitted": 0,
+  "note": "Each sub-zone may also carry the Riserva mention. The 10% white-variety cap is stated in the link section for Chianti as a whole; other permitted red varieties are not named. The 'governo all'uso toscano' refermentation is allowed."
+ },
+ {
+  "region_id": "it-vino-nobile-di-montepulciano",
+  "register_id": "PDO-IT-A1308",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/27791",
+  "source_title": "Single document for Vino Nobile di Montepulciano, EU register of geographical indications (eAmbrosia)",
+  "language": "it",
+  "styles": [
+   {
+    "name": "Vino Nobile di Montepulciano",
+    "name_en": "Red, aged at least 2 years (at least 1 in wood)",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Sangiovese"
+    ],
+    "grapes_rule": null,
+    "evidence": "deve essere sottoposto ad un periodo di maturazione di almeno due anni, di cui almeno 1 in contenitori di legno."
+   },
+   {
+    "name": "Vino Nobile di Montepulciano Riserva",
+    "name_en": "Red, aged at least 3 years (6 months in bottle)",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Sangiovese"
+    ],
+    "grapes_rule": null,
+    "evidence": "sottoposto ad un periodo di maturazione di almeno 3 anni di cui 6 mesi di affinamento in bottiglia, può portare in etichetta la qualificazione “riserva”."
+   }
+  ],
+  "main_grapes": [
+   "Sangiovese"
+  ],
+  "styles_omitted": 0,
+  "note": "Sangiovese is the only main variety listed; no percentage rule is given."
+ },
+ {
+  "region_id": "it-bolgheri",
+  "register_id": "PDO-IT-A1348",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/27707",
+  "source_title": "Single document for Bolgheri, EU register of geographical indications (eAmbrosia)",
+  "language": "it",
+  "styles": [
+   {
+    "name": "Bolgheri Bianco",
+    "name_en": "White",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Bolgheri Bianco [...] Colore: giallo paglierino. Odore: fine, delicato. Sapore: secco, armonico, sapido."
+   },
+   {
+    "name": "Bolgheri Vermentino",
+    "name_en": "White, Vermentino",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Vermentino"
+    ],
+    "grapes_rule": null,
+    "evidence": "Bolgheri Vermentino [...] Colore: giallo paglierino. Odore: delicato, caratteristico."
+   },
+   {
+    "name": "Bolgheri Sauvignon",
+    "name_en": "White, Sauvignon",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Sauvignon"
+    ],
+    "grapes_rule": null,
+    "evidence": "Bolgheri Sauvignon [...] Odore: delicato, caratteristico, leggermente aromatico."
+   },
+   {
+    "name": "Bolgheri Rosato",
+    "name_en": "Rosé",
+    "colour": "rose",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Bolgheri Rosato [...] Colore: rosato. Odore: vinoso di profumo delicato."
+   },
+   {
+    "name": "Bolgheri Rosso",
+    "name_en": "Red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Bolgheri Rosso [...] Colore: da rosso rubino a granato. Odore: intensamente vinoso."
+   },
+   {
+    "name": "Bolgheri Rosso Superiore",
+    "name_en": "Red, superiore (lower yield)",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Bolgheri Rosso Superiore e Bolgheri con menzione di vigna [...] Colore: rosso rubino intenso o granato."
+   }
+  ],
+  "main_grapes": [
+   "Vermentino",
+   "Cabernet-Sauvignon",
+   "Cabernet Franc",
+   "Merlot",
+   "Syrah",
+   "Sauvignon",
+   "Sangiovese",
+   "Trebbiano Toscano"
+  ],
+  "styles_omitted": 0,
+  "note": "The document lists main varieties but not which varieties or percentages each style uses (Vermentino and Sauvignon styles are named after the variety). 'Bolgheri con menzione di vigna' shares the Superiore description and is not listed separately."
+ },
+ {
+  "region_id": "it-amarone-della-valpolicella",
+  "register_id": "PDO-IT-A0435",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/21833",
+  "source_title": "Single document for Amarone della Valpolicella, EU register of geographical indications (eAmbrosia)",
+  "language": "it",
+  "styles": [
+   {
+    "name": "Amarone della Valpolicella",
+    "name_en": "Dry red from grapes dried 100-120 days",
+    "colour": "red",
+    "kinds": [
+     "still",
+     "dried-grape"
+    ],
+    "grapes": [
+     "Corvina",
+     "Corvinone",
+     "Rondinella"
+    ],
+    "grapes_rule": "Corvina, Corvinone and Rondinella; up to 25% other red varieties allowed in Verona province (max 15% non-aromatic reds, max 10% each)",
+    "evidence": "Vino secco ottenuto da uve appassite nei fruttai per 100-120 giorni, che permettono di ottenere un vino di grande longevità."
+   },
+   {
+    "name": "Amarone della Valpolicella Classico",
+    "name_en": "Dry red from dried grapes, Classico zone",
+    "colour": "red",
+    "kinds": [
+     "still",
+     "dried-grape"
+    ],
+    "grapes": [
+     "Corvina",
+     "Corvinone",
+     "Rondinella"
+    ],
+    "grapes_rule": "Corvina, Corvinone and Rondinella; up to 25% other red varieties allowed in Verona province (max 15% non-aromatic reds, max 10% each)",
+    "evidence": "“Amarone della Valpolicella”, anche nelle seguenti versioni: Classico, Valpantena, Riserva, Classico Riserva, Valpantena Riserva."
+   },
+   {
+    "name": "Amarone della Valpolicella Valpantena",
+    "name_en": "Dry red from dried grapes, Valpantena zone",
+    "colour": "red",
+    "kinds": [
+     "still",
+     "dried-grape"
+    ],
+    "grapes": [
+     "Corvina",
+     "Corvinone",
+     "Rondinella"
+    ],
+    "grapes_rule": "Corvina, Corvinone and Rondinella; up to 25% other red varieties allowed in Verona province (max 15% non-aromatic reds, max 10% each)",
+    "evidence": "“Amarone della Valpolicella”, anche nelle seguenti versioni: Classico, Valpantena, Riserva, Classico Riserva, Valpantena Riserva."
+   },
+   {
+    "name": "Amarone della Valpolicella Riserva",
+    "name_en": "Dry red from dried grapes, reserve (ageing period not stated)",
+    "colour": "red",
+    "kinds": [
+     "still",
+     "dried-grape"
+    ],
+    "grapes": [
+     "Corvina",
+     "Corvinone",
+     "Rondinella"
+    ],
+    "grapes_rule": "Corvina, Corvinone and Rondinella; up to 25% other red varieties allowed in Verona province (max 15% non-aromatic reds, max 10% each)",
+    "evidence": "“Amarone della Valpolicella”, anche nelle seguenti versioni: Classico, Valpantena, Riserva, Classico Riserva, Valpantena Riserva."
+   },
+   {
+    "name": "Amarone della Valpolicella Classico Riserva",
+    "name_en": "Classico zone, reserve (ageing period not stated)",
+    "colour": "red",
+    "kinds": [
+     "still",
+     "dried-grape"
+    ],
+    "grapes": [
+     "Corvina",
+     "Corvinone",
+     "Rondinella"
+    ],
+    "grapes_rule": "Corvina, Corvinone and Rondinella; up to 25% other red varieties allowed in Verona province (max 15% non-aromatic reds, max 10% each)",
+    "evidence": "“Amarone della Valpolicella”, anche nelle seguenti versioni: Classico, Valpantena, Riserva, Classico Riserva, Valpantena Riserva."
+   },
+   {
+    "name": "Amarone della Valpolicella Valpantena Riserva",
+    "name_en": "Valpantena zone, reserve (ageing period not stated)",
+    "colour": "red",
+    "kinds": [
+     "still",
+     "dried-grape"
+    ],
+    "grapes": [
+     "Corvina",
+     "Corvinone",
+     "Rondinella"
+    ],
+    "grapes_rule": "Corvina, Corvinone and Rondinella; up to 25% other red varieties allowed in Verona province (max 15% non-aromatic reds, max 10% each)",
+    "evidence": "“Amarone della Valpolicella”, anche nelle seguenti versioni: Classico, Valpantena, Riserva, Classico Riserva, Valpantena Riserva."
+   }
+  ],
+  "main_grapes": [
+   "Corvinone",
+   "Corvina",
+   "Rondinella"
+  ],
+  "styles_omitted": 0,
+  "note": "The document does not give minimum shares for Corvina, Corvinone and Rondinella, nor the Riserva ageing period."
+ },
+ {
+  "region_id": "it-valpolicella",
+  "register_id": "PDO-IT-A0442",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/21823",
+  "source_title": "Single document for Valpolicella, EU register of geographical indications (eAmbrosia)",
+  "language": "it",
+  "styles": [
+   {
+    "name": "Valpolicella",
+    "name_en": "Red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Corvina",
+     "Corvinone",
+     "Rondinella"
+    ],
+    "grapes_rule": "Corvina, Corvinone and Rondinella; up to 25% other red varieties allowed in Verona province (max 15% non-aromatic reds, max 10% each)",
+    "evidence": "Il “Valpolicella” dell’annata è un vino giovane, fine dal colore rosso rubino, dal profumo vinoso, sottile, con toni di ciliegia e rosa"
+   },
+   {
+    "name": "Valpolicella Superiore",
+    "name_en": "Red, superiore",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Corvina",
+     "Corvinone",
+     "Rondinella"
+    ],
+    "grapes_rule": "Corvina, Corvinone and Rondinella; up to 25% other red varieties allowed in Verona province (max 15% non-aromatic reds, max 10% each)",
+    "evidence": "“Valpolicella”, anche nelle versioni superiore, Valpantena, Valpantena superiore, classico, classico superiore."
+   },
+   {
+    "name": "Valpolicella Valpantena",
+    "name_en": "Red, Valpantena zone",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Corvina",
+     "Corvinone",
+     "Rondinella"
+    ],
+    "grapes_rule": "Corvina, Corvinone and Rondinella; up to 25% other red varieties allowed in Verona province (max 15% non-aromatic reds, max 10% each)",
+    "evidence": "“Valpolicella”, anche nelle versioni superiore, Valpantena, Valpantena superiore, classico, classico superiore."
+   },
+   {
+    "name": "Valpolicella Valpantena Superiore",
+    "name_en": "Red, Valpantena zone, superiore",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Corvina",
+     "Corvinone",
+     "Rondinella"
+    ],
+    "grapes_rule": "Corvina, Corvinone and Rondinella; up to 25% other red varieties allowed in Verona province (max 15% non-aromatic reds, max 10% each)",
+    "evidence": "“Valpolicella”, anche nelle versioni superiore, Valpantena, Valpantena superiore, classico, classico superiore."
+   },
+   {
+    "name": "Valpolicella Classico",
+    "name_en": "Red, Classico zone",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Corvina",
+     "Corvinone",
+     "Rondinella"
+    ],
+    "grapes_rule": "Corvina, Corvinone and Rondinella; up to 25% other red varieties allowed in Verona province (max 15% non-aromatic reds, max 10% each)",
+    "evidence": "“Valpolicella”, anche nelle versioni superiore, Valpantena, Valpantena superiore, classico, classico superiore."
+   },
+   {
+    "name": "Valpolicella Classico Superiore",
+    "name_en": "Red, Classico zone, superiore",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Corvina",
+     "Corvinone",
+     "Rondinella"
+    ],
+    "grapes_rule": "Corvina, Corvinone and Rondinella; up to 25% other red varieties allowed in Verona province (max 15% non-aromatic reds, max 10% each)",
+    "evidence": "“Valpolicella”, anche nelle versioni superiore, Valpantena, Valpantena superiore, classico, classico superiore."
+   }
+  ],
+  "main_grapes": [
+   "Corvinone",
+   "Corvina",
+   "Rondinella"
+  ],
+  "styles_omitted": 0,
+  "note": "The document does not give minimum shares for Corvina, Corvinone and Rondinella, nor what 'superiore' requires."
+ },
+ {
+  "region_id": "it-soave",
+  "register_id": "PDO-IT-A0472",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/22723",
+  "source_title": "Single document for Soave, EU register of geographical indications (eAmbrosia)",
+  "language": "it",
+  "styles": [
+   {
+    "name": "Soave",
+    "name_en": "White",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "I vini presentano un colore giallo paglierino, a volte intenso con possibili riflessi verdi e oro"
+   },
+   {
+    "name": "Soave Classico",
+    "name_en": "White, Classico zone (Soave and Monteforte)",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Soave, anche nelle versioni Classico, Colli Scaligeri, spumante."
+   },
+   {
+    "name": "Soave Colli Scaligeri",
+    "name_en": "White, Colli Scaligeri zone",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Soave, anche nelle versioni Classico, Colli Scaligeri, spumante."
+   },
+   {
+    "name": "Soave spumante",
+    "name_en": "White sparkling",
+    "colour": "white",
+    "kinds": [
+     "sparkling"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Soave, anche nelle versioni Classico, Colli Scaligeri, spumante."
+   }
+  ],
+  "main_grapes": [
+   "Garganega",
+   "Chardonnay",
+   "Trebbiano di Soave"
+  ],
+  "styles_omitted": 0,
+  "note": "The document lists main varieties but not which varieties or percentages each style uses."
+ },
+ {
+  "region_id": "it-conegliano-valdobbiadene-prosecco",
+  "register_id": "PDO-IT-A0515",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/21924",
+  "source_title": "Single document for Conegliano Valdobbiadene - Prosecco, EU register of geographical indications (eAmbrosia)",
+  "language": "it",
+  "styles": [
+   {
+    "name": "Conegliano Valdobbiadene – Prosecco",
+    "name_en": "White (still)",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Glera"
+    ],
+    "grapes_rule": null,
+    "evidence": "Il Conegliano Valdobbiadene-Prosecco è un vino dal colore giallo paglierino più o meno intenso, brillante, dal profumo vinoso, fresco"
+   },
+   {
+    "name": "Conegliano Valdobbiadene – Prosecco frizzante",
+    "name_en": "Semi-sparkling white",
+    "colour": "white",
+    "kinds": [
+     "semi-sparkling"
+    ],
+    "grapes": [
+     "Glera"
+    ],
+    "grapes_rule": null,
+    "evidence": "La versione frizzante con rifermentazione sui lieviti, può avere leggeri sentori di crosta di pane e lievito."
+   },
+   {
+    "name": "Conegliano Valdobbiadene – Prosecco spumante superiore",
+    "name_en": "Sparkling white",
+    "colour": "white",
+    "kinds": [
+     "sparkling"
+    ],
+    "grapes": [
+     "Glera",
+     "Pinots",
+     "Chardonnay"
+    ],
+    "grapes_rule": "Glera; base wine may include up to 15% Pinot and/or Chardonnay wine",
+    "evidence": "è consentita la tradizionale pratica dell’uso di vino delle varietà Pinots e/o Chardonnay, in quantità non superiore al 15% del volume totale."
+   },
+   {
+    "name": "Conegliano Valdobbiadene – Prosecco Superiore di Cartizze",
+    "name_en": "Sparkling white from the Cartizze sub-zone",
+    "colour": "white",
+    "kinds": [
+     "sparkling"
+    ],
+    "grapes": [
+     "Glera",
+     "Pinots",
+     "Chardonnay"
+    ],
+    "grapes_rule": "Glera; base wine may include up to 15% Pinot and/or Chardonnay wine",
+    "evidence": "Il Superiore di Cartizze è lo spumante ottenuto in una ristretta sottozona dotato di un perlage molto fine"
+   },
+   {
+    "name": "Conegliano Valdobbiadene – Prosecco Rive",
+    "name_en": "Sparkling white from a named commune or hamlet",
+    "colour": "white",
+    "kinds": [
+     "sparkling"
+    ],
+    "grapes": [
+     "Glera",
+     "Pinots",
+     "Chardonnay"
+    ],
+    "grapes_rule": "Glera; base wine may include up to 15% Pinot and/or Chardonnay wine",
+    "evidence": "Nella designazione e presentazione del vino spumante è consentito fare riferimento a Comuni o frazioni [...] accompagnato dalla menzione “Rive”"
+   }
+  ],
+  "main_grapes": [
+   "Glera"
+  ],
+  "styles_omitted": 0,
+  "note": "Glera is the only main variety listed; no percentage rule for Glera is given. The registered categories include aromatic quality sparkling wine, but the document does not describe a separate aromatic style."
+ }
+]

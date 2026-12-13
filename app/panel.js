@@ -318,8 +318,55 @@ function contentBlocks(r, opt = {}) {
   return out.join('');
 }
 
+
+// ---- Wines and producers (13 Dec 2026, owner request): one small file per region, data/wines/<id>.json, fetched only
+// when that region's page opens; data/web/wines.json lists which regions have one. Built by pipeline/src/build_wines.py.
+let winesIndexP = null;
+const winesIndex = () => (winesIndexP ||= getJSON('data/web/wines.json').catch(() => ({})));
+async function wineData(id) {
+  const ix = await winesIndex();
+  return ix[id] ? getJSON(`data/wines/${id}.json`).catch(() => null) : null;
+}
+const KIND_WORD = { still: 'Still', sparkling: 'Sparkling', 'semi-sparkling': 'Semi-sparkling', fortified: 'Fortified', sweet: 'Sweet',
+  'dried-grape': 'From dried grapes', 'late-harvest': 'Late harvest', 'noble-rot': 'Botrytis (noble rot)', flor: 'Aged under flor', oxidative: 'Oxidative ageing' };
+function styleLine(x, gn) {
+  const tags = [x.colour && (COLOUR_WORD[x.colour] || x.colour), ...(x.kinds || []).map(k => KIND_WORD[k] || k)].filter(Boolean);
+  const grapes = x.grapes?.length ? x.grapes.map(gr => gr.id ? `<a class="link" href="#/g/${esc(gr.id)}">${esc(gr.name)}</a>` : esc(gr.name)).join(', ') : '';
+  return `<li><b>${esc(x.name)}</b>${x.name_en ? ` <span class="src">(${esc(x.name_en)})</span>` : ''}${tags.length ? ` · ${tags.map(esc).join(', ')}` : ''}
+    ${x.grapes_rule ? `<br><span class="wine-grapes">${esc(x.grapes_rule)}</span>` : grapes ? `<br><span class="wine-grapes">${grapes}</span>` : ''}
+    ${x.note ? `<br><span class="src">${esc(x.note)}</span>` : ''}</li>`;
+}
+function producerCard(p) {
+  const host = p.website ? (() => { try { return new URL(p.website).hostname.replace(/^www\./, ''); } catch { return null; } })() : null;
+  const ph = p.photo;
+  const pic = ph ? `<img src="${esc(ph.src)}" width="${ph.w || 120}" height="${ph.h || 90}" loading="lazy" decoding="async" referrerpolicy="no-referrer"
+      alt="${esc(ph.alt || 'Photo of ' + p.name)}" onerror="this.closest('.prod-pic').hidden=true">` : '';
+  return `<li class="producer">${ph ? `<figure class="prod-pic">${pic}<figcaption>${ph.author ? `${esc(ph.author)} · ` : ''}
+        ${ph.licence_url ? `<a href="${esc(ph.licence_url)}" rel="license noopener" target="_blank">${esc(ph.licence)}</a>` : esc(ph.licence)} ·
+        <a href="${esc(ph.source_url)}" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>` : ''}
+    <b>${esc(p.name)}</b>${host ? ` · <a href="${esc(p.website)}" target="_blank" rel="noopener">${esc(host)}</a>` : ''}
+    ${p.source ? `<br><span class="src">Listed by <a href="${esc(p.source.url)}" target="_blank" rel="noopener">${esc(p.source.publisher || p.source.title)}</a>${p.source.accessed ? `, checked ${esc(p.source.accessed)}` : ''}</span>` : ''}</li>`;
+}
+function winesBlock(w, gn, r) {
+  if (!w) return '';
+  const st = w.styles, pr = w.producers;
+  const out = [];
+  if (st?.list?.length) {
+    out.push(`<h2>Wines of this appellation</h2><ul class="list wines">${st.list.map(x => styleLine(x, gn)).join('')}</ul>
+      ${st.main_grapes?.length && !r?.grapes?.principal?.length ? `<p><b>Main grapes:</b> ${st.main_grapes.map(gr => gr.id ? `<a class="link" href="#/g/${esc(gr.id)}">${esc(gr.name)}</a>` : esc(gr.name)).join(', ')}</p>` : ''}
+      ${st.note ? `<p class="note">${esc(st.note)}</p>` : ''}${srcList(st.sources)}`);
+  } else if (st?.note) out.push(`<h2>Wines of this appellation</h2><p class="note">${esc(st.note)}</p>${srcList(st.sources)}`);
+  if (pr?.list?.length) {
+    out.push(`<h2>Producers to know (${pr.list.length})</h2><ul class="list producers">${pr.list.map(producerCard).join('')}</ul>
+      <p class="note">${esc(pr.selection_note || 'Our pick of well-known producers here; each one is named on the official source shown under it.')}</p>
+      ${pr.note ? `<p class="note">${esc(pr.note)}</p>` : ''}`);
+  } else if (pr?.note) out.push(`<h2>Producers to know</h2><p class="note">${esc(pr.note)}</p>`);
+  return out.join('');
+}
+
 export async function regionSheet(id, meta) {
-  const [r, rs, cs, gn] = await Promise.all([getJSON(`data/regions/${id}.json`), regions(), countries(), grapeNames()]);
+  const [r, rs, cs, gn, w] = await Promise.all([getJSON(`data/regions/${id}.json`), regions(), countries(), grapeNames(), wineData(id)]);
+  const wb = winesBlock(w, gn, r);  // main grapes from the region record take precedence (shown in the glance block)
   const c = cs.find(x => x.iso === r.country);
   const cl = r.classification;
   const name = r.name.translit || r.name.local;
@@ -344,6 +391,7 @@ export async function regionSheet(id, meta) {
     ${cl.name_check ? `<p class="note expert-only">${esc(cl.name_check)}</p>${srcList([cl.name_check_source])}` : ''}
     <div class="beginner-only">
       ${glanceBlock(r, c, gn)}
+      ${wb}
       ${grapeBlock(r, gn)}
       ${contentBlocks(r, { official: false, somm: false })}
       ${meta ? `<details class="fold"><summary>Show the data (modelled climate, terrain and soil)</summary>${memberBlocks(id, meta)}</details>` : memberBlocks(id, meta)}
@@ -351,6 +399,7 @@ export async function regionSheet(id, meta) {
     </div>
     <div class="expert-only">
       ${memberBlocks(id, meta)}
+      ${wb}
       ${grapeBlock(r, gn)}
       ${contentBlocks(r)}
     </div>

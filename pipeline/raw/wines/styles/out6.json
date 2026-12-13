@@ -1,0 +1,2919 @@
+[
+ {
+  "region_id": "de-rheingau",
+  "register_id": "PDO-DE-A1273",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11677",
+  "source_title": "Single document for Rheingau, EU register of geographical indications (eAmbrosia)",
+  "language": "de",
+  "styles": [
+   {
+    "name": "Weißwein",
+    "name_en": "White wine",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Weißweine zeigen hellgrüne bis gelbliche Farbtöne und weisen oft Pfirsich-, Aprikosen- oder Zitrusaromen auf."
+   },
+   {
+    "name": "Rotwein",
+    "name_en": "Red wine",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Rotweine sind von hell- bis dunkelroter Farbe und werden durch Kirscharomen oder den Aromen dunkler Beerenfrüchte geprägt."
+   },
+   {
+    "name": "Roséwein",
+    "name_en": "Rosé wine",
+    "colour": "rose",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Weißherbste und Roséweine sind von heller bis blassroter Farbe, ihre Aromen erinnern meist an rötliche Beerenfrüchte."
+   },
+   {
+    "name": "Weißherbst",
+    "name_en": "Weissherbst (pale rosé-type wine)",
+    "colour": "rose",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Weißherbste und Roséweine sind von heller bis blassroter Farbe"
+   },
+   {
+    "name": "Qualitätswein",
+    "name_en": "Quality wine (may be enriched up to 15% vol)",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Qualitätsweine dürfen auf bis zu 15 % vol Gesamtalkohol angereichert werden."
+   },
+   {
+    "name": "Prädikatswein",
+    "name_en": "Quality wine with a Prädikat (no enrichment allowed)",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Prädikatsweine dürfen nicht angereichert werden."
+   },
+   {
+    "name": "Kabinett",
+    "name_en": "Prädikat level, min. 75 °Oe (white varieties)",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "5.1.2.1. Kabinett Weißweinsorten 9,8 75°"
+   },
+   {
+    "name": "Spätlese",
+    "name_en": "Late harvest, min. 85 °Oe (white varieties)",
+    "colour": null,
+    "kinds": [
+     "still",
+     "late-harvest"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "5.1.2.2. Spätlese Weißweinsorten 11,4 85°"
+   },
+   {
+    "name": "Auslese",
+    "name_en": "Selected harvest, min. 95 °Oe (Riesling)",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "5.1.2.3. Auslese Weißweinsorten: Riesling 13,0 95°"
+   },
+   {
+    "name": "Beerenauslese",
+    "name_en": "Selected berries, min. 125 °Oe",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "5.1.2.4. Beerenauslese Alle Rebsorten 17,7 125°"
+   },
+   {
+    "name": "Trockenbeerenauslese",
+    "name_en": "Selected dried berries, min. 150 °Oe",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "5.1.2.5. Trockenbeerenauslese Alle Rebsorten 21,5 150°"
+   },
+   {
+    "name": "Eiswein",
+    "name_en": "Ice wine, min. 125 °Oe",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "5.1.2.6. Eiswein Alle Rebsorten 17,7 125°"
+   },
+   {
+    "name": "Sekt b.A. (Sekt bestimmter Anbaugebiete)",
+    "name_en": "Quality sparkling wine; bottle-fermented versions at least 9 months on lees",
+    "colour": null,
+    "kinds": [
+     "sparkling"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Diese kann im Tankverfahren oder nach der traditionellen Flaschengärung erfolgen. Bei Letzterem muss das Erzeugnis mindestens 9 Monate mit der Hefe auf der Flasche reifen."
+   },
+   {
+    "name": "Winzersekt",
+    "name_en": "Grower's quality sparkling wine",
+    "colour": null,
+    "kinds": [
+     "sparkling"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Winzersekt (**)"
+   },
+   {
+    "name": "Qualitätsperlwein",
+    "name_en": "Quality semi-sparkling wine",
+    "colour": null,
+    "kinds": [
+     "semi-sparkling"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Die Herstellung erfolgt durch eine zweite Gärung oder dem Zusatz von endogener Kohlensäure."
+   }
+  ],
+  "main_grapes": [
+   "Weißer Riesling",
+   "Müller Thurgau",
+   "Blauer Spätburgunder",
+   "Dornfelder",
+   "Grüner Silvaner",
+   "Ruländer",
+   "Blauer Portugieser",
+   "Weißer Burgunder",
+   "Kerner",
+   "Blauer Trollinger",
+   "Schwarzriesling",
+   "Blauer Limberger",
+   "Regent",
+   "Gutedel"
+  ],
+  "styles_omitted": 0,
+  "note": "The document sets minimum must weights by variety or variety group for each quality level but does not tie particular varieties to the styles; Prädikat levels are defined by must weight. About 85% of the area is planted with white varieties (2010)."
+ },
+ {
+  "region_id": "de-pfalz",
+  "register_id": "PDO-DE-A1272",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11676",
+  "source_title": "Single document for Pfalz, EU register of geographical indications (eAmbrosia)",
+  "language": "de",
+  "styles": [
+   {
+    "name": "Weißwein",
+    "name_en": "White wine",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Bei Weißweinen nimmt man eine deutliche Fruchtbetonung mit den vorherrschenden Attributen Apfel, Pfirsich, Muskat- und Rosenduft"
+   },
+   {
+    "name": "Rotwein",
+    "name_en": "Red wine",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Die Rotweine sind je nach Rebsorte von den Fruchtaromen Kirschen, Erdbeeren, Brombeeren, Cassis und Holunder geprägt."
+   },
+   {
+    "name": "Roséwein",
+    "name_en": "Rosé wine",
+    "colour": "rose",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": "Pressed pale from red varieties",
+    "evidence": "Der Roséwein wird aus roten Rebsorten hell gekeltert. Er ist von heller bis blassroter Farbe."
+   },
+   {
+    "name": "Weissherbst",
+    "name_en": "Weissherbst (traditional term; not described)",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Weissherbst"
+   },
+   {
+    "name": "Qualitätswein",
+    "name_en": "Quality wine (may be enriched up to 15% vol)",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Qualitätsweine dürfen auf bis zu 15%vol enthaltener Alkohol angereichert werden."
+   },
+   {
+    "name": "Kabinett",
+    "name_en": "Prädikat level, min. 73 °Oe (Müller-Thurgau, Riesling, Silvaner)",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "5.1.2.1. Kabinett Rebsorten Müller-Thurgau, Riesling und Silvaner 9,5%vol / (73° Öchsle)"
+   },
+   {
+    "name": "Spätlese",
+    "name_en": "Late harvest, min. 85 °Oe (Riesling)",
+    "colour": null,
+    "kinds": [
+     "still",
+     "late-harvest"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "5.1.2.2. Spätlese Rebsorte, Riesling 11,4%vol / (85° Öchsle)"
+   },
+   {
+    "name": "Auslese",
+    "name_en": "Selected harvest, min. 92 °Oe (Riesling)",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "5.1.2.3. Auslese Rebsorte Riesling 12,5%vol / (92° Öchsle)"
+   },
+   {
+    "name": "Beerenauslese",
+    "name_en": "Selected berries, min. 120 °Oe",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "5.1.2.4. Beerenauslese alle Rebsorten 16,9%vol / (120° Öchsle)"
+   },
+   {
+    "name": "Trockenbeerenauslese",
+    "name_en": "Selected dried berries, min. 150 °Oe",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "5.1.2.5. Trockenbeerenauslese alle Rebsorten 21,5%vol / (150° Öchsle)"
+   },
+   {
+    "name": "Eiswein",
+    "name_en": "Ice wine, min. 120 °Oe",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "5.1.2.6. Eiswein alle Rebsorten 16,9%vol / (120° Öchsle)"
+   },
+   {
+    "name": "Sekt b.A. (Sekt bestimmter Anbaugebiete)",
+    "name_en": "Quality sparkling wine",
+    "colour": null,
+    "kinds": [
+     "sparkling"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Sekt b.A. (Sekt bestimmter Anbaugebiete) (**)"
+   },
+   {
+    "name": "Qualitätsperlwein",
+    "name_en": "Quality semi-sparkling wine",
+    "colour": null,
+    "kinds": [
+     "semi-sparkling"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Qualitätsperlwein (**)"
+   },
+   {
+    "name": "Riesling-Hochgewächs",
+    "name_en": "Riesling-Hochgewächs (traditional term; not described)",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Riesling"
+    ],
+    "grapes_rule": null,
+    "evidence": "Riesling-Hochgewächs (*)"
+   },
+   {
+    "name": "Classic",
+    "name_en": "Classic (traditional term; not described)",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Classic"
+   }
+  ],
+  "main_grapes": [
+   "Weißer Riesling",
+   "Müller Thurgau",
+   "Blauer Spätburgunder",
+   "Dornfelder",
+   "Grüner Silvaner",
+   "Ruländer",
+   "Blauer Portugieser",
+   "Weißer Burgunder",
+   "Kerner",
+   "Blauer Trollinger",
+   "Schwarzriesling",
+   "Blauer Limberger",
+   "Regent",
+   "Gutedel"
+  ],
+  "styles_omitted": 5,
+  "note": "The document sets minimum must weights by variety or variety group for each quality level but does not tie particular varieties to the styles; Prädikat levels are defined by must weight. Omitted styles: Prädikatswein (umbrella term), Winzersekt, Crémant, Liebfrau(en)milch, Federweisser. Riesling-Hochgewächs, Classic and Weissherbst are only listed as traditional terms. About 60% white wine."
+ },
+ {
+  "region_id": "de-nahe",
+  "register_id": "PDO-DE-A1271",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11675",
+  "source_title": "Single document for Nahe, EU register of geographical indications (eAmbrosia)",
+  "language": "de",
+  "styles": [
+   {
+    "name": "Weißwein",
+    "name_en": "White wine",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Die Weißweine der Nahe haben Pfirsich-Aprikosen-Nuancen mit markanten Fruchtsäuren"
+   },
+   {
+    "name": "Rotwein",
+    "name_en": "Red wine",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Die Rotweine der Nahe sind in der Farbe hell- bis dunkelrot. Die Fruchtaromen erinnern an Kirsche, Trockenfrüchte und Blaubeeren."
+   },
+   {
+    "name": "Roséwein",
+    "name_en": "Rosé wine",
+    "colour": "rose",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": "Pressed pale from red varieties",
+    "evidence": "Der Roséwein wird aus roten Rebsorten hell gekeltert. Er ist von heller bis blassroter Farbe."
+   },
+   {
+    "name": "Weissherbst",
+    "name_en": "Weissherbst (traditional term; not described)",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Weissherbst"
+   },
+   {
+    "name": "Qualitätswein",
+    "name_en": "Quality wine (may be enriched up to 15% vol)",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Qualitätsweine dürfen auf bis zu 15%vol enthaltener Alkohol angereichert werden."
+   },
+   {
+    "name": "Kabinett",
+    "name_en": "Prädikat level, min. 73 °Oe",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "5.1.2.1. Kabinett alle Rebsorten 9,5%vol / (73° Öchsle)"
+   },
+   {
+    "name": "Spätlese",
+    "name_en": "Late harvest, min. 78 °Oe (Riesling)",
+    "colour": null,
+    "kinds": [
+     "still",
+     "late-harvest"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "5.1.2.2. Spätlese Rebsorte Riesling 10,3%vol / (78° Öchsle)"
+   },
+   {
+    "name": "Auslese",
+    "name_en": "Selected harvest, min. 85 °Oe (Riesling)",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "5.1.2.3. Auslese Rebsorte, Riesling 11,4%vol / (85° Öchsle)"
+   },
+   {
+    "name": "Beerenauslese",
+    "name_en": "Selected berries, min. 120 °Oe",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "5.1.2.4. Beerenauslese alle Rebsorten 16,9%vol / (120° Öchsle)"
+   },
+   {
+    "name": "Trockenbeerenauslese",
+    "name_en": "Selected dried berries, min. 150 °Oe",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "5.1.2.5. Trockenbeerenauslese alle Rebsorten 21,5%vol / (150° Öchsle)"
+   },
+   {
+    "name": "Eiswein",
+    "name_en": "Ice wine, min. 120 °Oe",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "5.1.2.6. Eiswein alle Rebsorten 16,9%vol / (120° Öchsle)"
+   },
+   {
+    "name": "Sekt b.A. (Sekt bestimmter Anbaugebiete)",
+    "name_en": "Quality sparkling wine",
+    "colour": null,
+    "kinds": [
+     "sparkling"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Sekt b.A. (Sekt bestimmter Anbaugebiete) (**)"
+   },
+   {
+    "name": "Winzersekt",
+    "name_en": "Grower's quality sparkling wine",
+    "colour": null,
+    "kinds": [
+     "sparkling"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Winzersekt (**)"
+   },
+   {
+    "name": "Qualitätsperlwein",
+    "name_en": "Quality semi-sparkling wine",
+    "colour": null,
+    "kinds": [
+     "semi-sparkling"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Qualitätsperlwein (**)"
+   },
+   {
+    "name": "Classic",
+    "name_en": "Classic (traditional term; not described)",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Classic"
+   }
+  ],
+  "main_grapes": [
+   "Weißer Riesling",
+   "Müller Thurgau",
+   "Blauer Spätburgunder",
+   "Dornfelder",
+   "Grüner Silvaner",
+   "Ruländer",
+   "Blauer Portugieser",
+   "Weißer Burgunder",
+   "Kerner",
+   "Schwarzriesling",
+   "Blauer Limberger",
+   "Regent"
+  ],
+  "styles_omitted": 1,
+  "note": "The document sets minimum must weights by variety or variety group for each quality level but does not tie particular varieties to the styles; Prädikat levels are defined by must weight. Omitted: Prädikatswein (umbrella term). Weissherbst and Classic are only listed as traditional terms."
+ },
+ {
+  "region_id": "de-rheinhessen",
+  "register_id": "PDO-DE-A1274",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/10866",
+  "source_title": "Single document for Rheinhessen, EU register of geographical indications (eAmbrosia)",
+  "language": "de",
+  "styles": [
+   {
+    "name": "Weißwein",
+    "name_en": "White wine",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Bei Weißweinen: liegen deutliche Fruchtnoten vor nach Apfel, Pfirsich, Grapefruit, sowie exotische Aromen wie Maracuja und Ananas"
+   },
+   {
+    "name": "Rotwein",
+    "name_en": "Red wine",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Die Rotweine aus Rheinhessen sind je nach Rebsorte von den Fruchtaromen Cassis, Brombeeren, Kirschen und Erdbeere geprägt."
+   },
+   {
+    "name": "Roséwein",
+    "name_en": "Rosé wine",
+    "colour": "rose",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": "Pressed pale from red varieties",
+    "evidence": "Der Roséwein aus Rheinhessen wird aus roten Rebsorten hell gekeltert. Er ist von heller bis blassroter Farbe."
+   },
+   {
+    "name": "Weissherbst",
+    "name_en": "Weissherbst (traditional term; not described)",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Weissherbst"
+   },
+   {
+    "name": "Qualitätswein",
+    "name_en": "Quality wine (may be enriched up to 15% vol)",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Qualitätsweine dürfen auf bis zu 15%vol enthaltener Alkohol angereichert werden."
+   },
+   {
+    "name": "Kabinett",
+    "name_en": "Prädikat level, min. 73 °Oe (Müller-Thurgau, Riesling, Silvaner)",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "5.1.2.1. Kabinett Rebsorten Müller-Thurgau, Riesling und Silvaner 9,5%vol / (73° Öchsle)"
+   },
+   {
+    "name": "Spätlese",
+    "name_en": "Late harvest, min. 85 °Oe (Riesling, Silvaner)",
+    "colour": null,
+    "kinds": [
+     "still",
+     "late-harvest"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "5.1.2.2. Spätlese Rebsorten Riesling und Silvaner 11,4%vol / (85° Öchsle)"
+   },
+   {
+    "name": "Auslese",
+    "name_en": "Selected harvest, min. 92 °Oe (Riesling)",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "5.1.2.3. Auslese Rebsorte Riesling 12,5%vol / (92° Öchsle)"
+   },
+   {
+    "name": "Beerenauslese",
+    "name_en": "Selected berries, min. 120 °Oe",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "5.1.2.4. Beerenauslese alle Rebsorten 16,9%vol / (120° Öchsle)"
+   },
+   {
+    "name": "Trockenbeerenauslese",
+    "name_en": "Selected dried berries, min. 150 °Oe",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "5.1.2.5. Trockenbeerenauslese alle Rebsorten 21,5%vol / (150° Öchsle)"
+   },
+   {
+    "name": "Eiswein",
+    "name_en": "Ice wine, min. 120 °Oe",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "5.1.2.6. Eiswein alle Rebsorten 16,9%vol / (120° Öchsle)"
+   },
+   {
+    "name": "Sekt b.A. (Sekt bestimmter Anbaugebiete)",
+    "name_en": "Quality sparkling wine",
+    "colour": null,
+    "kinds": [
+     "sparkling"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Sekt b.A. (Sekt bestimmter Anbaugebiete) (**)"
+   },
+   {
+    "name": "Crémant",
+    "name_en": "Crémant (sparkling; not further described)",
+    "colour": null,
+    "kinds": [
+     "sparkling"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "können zur Herstellung von Qualitätsperlwein b. A., Sekt b.A. und Crémant verwendet werden."
+   },
+   {
+    "name": "Qualitätsperlwein",
+    "name_en": "Quality semi-sparkling wine",
+    "colour": null,
+    "kinds": [
+     "semi-sparkling"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Qualitätsperlwein (**)"
+   },
+   {
+    "name": "Classic",
+    "name_en": "Classic (traditional term; not described)",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Classic"
+   }
+  ],
+  "main_grapes": [
+   "Weißer Riesling",
+   "Müller Thurgau",
+   "Blauer Spätburgunder",
+   "Dornfelder",
+   "Grüner Silvaner",
+   "Ruländer",
+   "Blauer Portugieser",
+   "Weißer Burgunder",
+   "Kerner",
+   "Blauer Trollinger",
+   "Schwarzriesling",
+   "Blauer Limberger",
+   "Regent",
+   "Gutedel"
+  ],
+  "styles_omitted": 2,
+  "note": "The document sets minimum must weights by variety or variety group for each quality level but does not tie particular varieties to the styles; Prädikat levels are defined by must weight. Omitted: Prädikatswein (umbrella term), Winzersekt. About 69% white and 31% rosé/red wine."
+ },
+ {
+  "region_id": "de-franken",
+  "register_id": "PDO-DE-A1267",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11164",
+  "source_title": "Single document for Franken, EU register of geographical indications (eAmbrosia)",
+  "language": "de",
+  "styles": [
+   {
+    "name": "Weißwein",
+    "name_en": "White wine",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Das Farbspektrum der fränkischen Weißweine reicht von gelbgrün bis goldgelb."
+   },
+   {
+    "name": "Rotwein",
+    "name_en": "Red wine",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Die Rotweine sind vor allem geprägt von eleganten feinfruchtigen Aromen und einer samtigen Struktur mit dezenten Tanninen."
+   },
+   {
+    "name": "Roséwein (Rosé, Weißherbst)",
+    "name_en": "Rosé wine, incl. Weissherbst",
+    "colour": "rose",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": "Weißherbst: from a single red variety, at least 95% pale-pressed must",
+    "evidence": "Die Bezeichnung Weißherbst darf nur für einen Wein verwendet werden, wenn er aus einer einzigen roten Rebsorte und zu mindestens 95 % aus hell gekeltertem Most hergestellt worden ist."
+   },
+   {
+    "name": "Blanc de Noirs",
+    "name_en": "White wine from red grapes",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": "Only red varieties",
+    "evidence": "Ein Blanc de Noirs wird ausschließlich aus roten Rebsorten hergestellt und weist eine weißweinähnliche Farbe ohne rote Farbeindrücke auf."
+   },
+   {
+    "name": "Rotling",
+    "name_en": "Pale red blend of white and red grapes",
+    "colour": "rose",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": "Blend of white and red grapes (also as mash)",
+    "evidence": "Die Bezeichnung Rotling darf nur verwendet werden für einen Wein von blass- bis hellroter Farbe, der durch Verschneiden von Weißweintrauben, auch gemaischt, mit Rotweintrauben"
+   },
+   {
+    "name": "Qualitätswein",
+    "name_en": "Quality wine, min. 63 °Oe (72 °Oe for Bocksbeutel)",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Für alle Rebsorten 8,0 63 Für Bocksbeutelweine 9,4 72"
+   },
+   {
+    "name": "Kabinett",
+    "name_en": "Prädikat level, min. 78 °Oe (Riesling, Silvaner)",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "a) Kabinett Riesling, Silvaner 10,3 78"
+   },
+   {
+    "name": "Spätlese",
+    "name_en": "Late harvest, min. 87 °Oe (Riesling, Silvaner)",
+    "colour": null,
+    "kinds": [
+     "still",
+     "late-harvest"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "b) Spätlese Riesling, Silvaner 11,7 87"
+   },
+   {
+    "name": "Auslese",
+    "name_en": "Selected harvest, min. 100 °Oe",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "c) Auslese alle Rebsorten 13,8 100"
+   },
+   {
+    "name": "Beerenauslese",
+    "name_en": "Selected berries, min. 125 °Oe",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "alle Rebsorten 17,7 125"
+   },
+   {
+    "name": "Trockenbeerenauslese",
+    "name_en": "Selected dried berries, min. 150 °Oe",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "e) Trockenbeerenauslese alle Rebsorten 21,5 150"
+   },
+   {
+    "name": "Eiswein",
+    "name_en": "Ice wine, min. 125 °Oe",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "f) Eiswein alle Rebsorten 17,7 125"
+   },
+   {
+    "name": "Sekt b.A. (Sekt bestimmter Anbaugebiete)",
+    "name_en": "Quality sparkling wine",
+    "colour": null,
+    "kinds": [
+     "sparkling"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Fränkische Qualitätsschaumweine erscheinen fein schäumend mit eleganter Perlage."
+   },
+   {
+    "name": "Qualitätsperlwein",
+    "name_en": "Quality semi-sparkling wine",
+    "colour": null,
+    "kinds": [
+     "semi-sparkling"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Fränkischer Perlwein erscheint feinperlig."
+   },
+   {
+    "name": "Qualitätslikörwein",
+    "name_en": "Quality liqueur wine (15–22% vol); white or red, sometimes oak-aged",
+    "colour": null,
+    "kinds": [
+     "fortified"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Aus weißen Trauben hergestellter Likörwein erscheint blass hell bis bernsteinfarben im Glas."
+   }
+  ],
+  "main_grapes": [
+   "Weißer Riesling",
+   "Müller Thurgau",
+   "Blauer Spätburgunder",
+   "Dornfelder",
+   "Grüner Silvaner",
+   "Ruländer",
+   "Blauer Portugieser",
+   "Weißer Burgunder",
+   "Kerner",
+   "Blauer Trollinger",
+   "Schwarzriesling",
+   "Blauer Limberger",
+   "Regent",
+   "Gutedel"
+  ],
+  "styles_omitted": 4,
+  "note": "The document sets minimum must weights by variety or variety group for each quality level but does not tie particular varieties to the styles; Prädikat levels are defined by must weight. Omitted: Prädikatswein (umbrella term), Winzersekt, Fränkischer Federweißer (partially fermented must), Classic. Mixing white and red grapes is allowed only for Rotling."
+ },
+ {
+  "region_id": "de-baden",
+  "register_id": "PDO-DE-A1264",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11162",
+  "source_title": "Single document for Baden, EU register of geographical indications (eAmbrosia)",
+  "language": "de",
+  "styles": [
+   {
+    "name": "Weißer Wein",
+    "name_en": "White wine",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Weißer Wein, Qualitätsschaumwein und Perlwein: - klar; Qualitätsperlwein b.A. und Sekt b.A. feinperlig bzw. feinperlig schäumend, - mehr oder weniger hellgelblich"
+   },
+   {
+    "name": "Roter Wein",
+    "name_en": "Red wine",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Roter Wein, Qualitätsschaumwein und Perlwein: - klar; Qualitätsperlwein b.A. und Sekt b.A. feinperlig bzw. feinperlig schäumend, - mittleres bis dunkles Rot"
+   },
+   {
+    "name": "Roséfarbener Wein",
+    "name_en": "Rosé wine (incl. Weissherbst and Blanc de Noirs)",
+    "colour": "rose",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "helles Rosa bis helles Rot, ggf. mit rotgoldenen oder bläulichen Tönen; Weißherbste können auch weißweinfarben sein; Blanc de Noirs weißweinfarben"
+   },
+   {
+    "name": "Weißherbst",
+    "name_en": "Weissherbst (white-wine coloured to light red)",
+    "colour": "rose",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Weißherbst: klar; Qualitätsperlwein b.A. und Sekt b.A. feinperlig bzw. feinperlig schäumend weißweinfarben über helles Rosa bis helles Rot"
+   },
+   {
+    "name": "Rotling",
+    "name_en": "Rotling (light pink to light red)",
+    "colour": "rose",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Rotling - Wein, Qualitätsschaumwein und Perlwein"
+   },
+   {
+    "name": "Badisch Rotgold",
+    "name_en": "Rotling-type wine of Grauburgunder and Spätburgunder",
+    "colour": "rose",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Grauburgunder",
+     "Spätburgunder"
+    ],
+    "grapes_rule": "Grauburgunder and Spätburgunder (both named on the label)",
+    "evidence": "Badisch Rotgold mit den Zusatzangaben Grauburgunder und Spätburgunder"
+   },
+   {
+    "name": "Affentaler",
+    "name_en": "Spätburgunder red wine",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Spätburgunder"
+    ],
+    "grapes_rule": "Spätburgunder",
+    "evidence": "Affentaler: - Spätburgunder Rotwein, klar"
+   },
+   {
+    "name": "Riesling-Hochgewächs",
+    "name_en": "Single-variety Riesling with higher minimum natural alcohol",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Riesling"
+    ],
+    "grapes_rule": "100% Riesling",
+    "evidence": "Rebsortenreine Rieslingweine mit einem höheren natürlichen Mindestalkoholgehalt"
+   },
+   {
+    "name": "Kabinett",
+    "name_en": "Prädikat level (minimum must weight set per variety)",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "die Prädikatsweine Kabinett, Spätlese oder Auslese müssen mindestens 7 %vol vorhandenen Alkohol"
+   },
+   {
+    "name": "Spätlese",
+    "name_en": "Late harvest (minimum must weight set per variety)",
+    "colour": null,
+    "kinds": [
+     "still",
+     "late-harvest"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "die Prädikatsweine Kabinett, Spätlese oder Auslese müssen mindestens 7 %vol vorhandenen Alkohol"
+   },
+   {
+    "name": "Auslese",
+    "name_en": "Selected harvest (minimum must weight set per variety)",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "die Prädikatsweine Kabinett, Spätlese oder Auslese müssen mindestens 7 %vol vorhandenen Alkohol"
+   },
+   {
+    "name": "Beerenauslese",
+    "name_en": "Selected berries, min. 128 °Oe (most Bereiche)",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "die Prädikatsweine Beerenauslese, Trockenbeerenauslese und Eiswein müssen mindestens 5,5 %vol vorhandenen Alkohol aufweisen."
+   },
+   {
+    "name": "Trockenbeerenauslese",
+    "name_en": "Selected dried berries, min. 154 °Oe (most Bereiche)",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "die Prädikatsweine Beerenauslese, Trockenbeerenauslese und Eiswein müssen mindestens 5,5 %vol vorhandenen Alkohol aufweisen."
+   },
+   {
+    "name": "Eiswein",
+    "name_en": "Ice wine, min. 128 °Oe (most Bereiche)",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "die Prädikatsweine Beerenauslese, Trockenbeerenauslese und Eiswein müssen mindestens 5,5 %vol vorhandenen Alkohol aufweisen."
+   },
+   {
+    "name": "Sekt b.A. (Sekt bestimmter Anbaugebiete)",
+    "name_en": "Quality sparkling wine, min. 10% vol",
+    "colour": null,
+    "kinds": [
+     "sparkling"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "b) Sekt b.A.: mindestens 10 %vol"
+   }
+  ],
+  "main_grapes": [
+   "Weißer Riesling",
+   "Müller Thurgau",
+   "Blauer Spätburgunder",
+   "Dornfelder",
+   "Grüner Silvaner",
+   "Ruländer",
+   "Blauer Portugieser",
+   "Weißer Burgunder",
+   "Kerner",
+   "Blauer Trollinger",
+   "Schwarzriesling",
+   "Blauer Limberger",
+   "Regent",
+   "Gutedel"
+  ],
+  "styles_omitted": 10,
+  "note": "The document sets minimum must weights by variety or variety group for each quality level but does not tie particular varieties to the styles; Prädikat levels are defined by must weight. Omitted: Ehrentrudis (Spätburgunder Weißherbst from Tuniberg), Blanc de Noirs, Classic (white or red, regional varieties only), Federweißer, Qualitätslikörwein, Qualitätswein, Prädikatswein, Winzersekt, Qualitätsperlwein, Crémant."
+ },
+ {
+  "region_id": "at-wachau",
+  "register_id": "PDO-AT-A0205",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/10573",
+  "source_title": "Single document for Wachau, EU register of geographical indications (eAmbrosia)",
+  "language": "de",
+  "styles": [
+   {
+    "name": "Weißwein",
+    "name_en": "White wine",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Grüner Veltliner",
+     "Rheinriesling"
+    ],
+    "grapes_rule": "Main varieties Grüner Veltliner and Rheinriesling (no share fixed)",
+    "evidence": "In der Wachau werden vorwiegend Weißweine (ca. 85% der Weinbaufläche) erzeugt, die Hauptsorten sind Grüner Veltliner und Rheinriesling."
+   },
+   {
+    "name": "Rotwein",
+    "name_en": "Red wine",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Zweigelt"
+    ],
+    "grapes_rule": "Zweigelt dominates (no share fixed)",
+    "evidence": "Bei Rotwein dominiert die Sorte Zweigelt, ebenfalls in trockener und fruchtiger Ausprägung."
+   },
+   {
+    "name": "Qualitätswein",
+    "name_en": "Quality wine, min. 15 °KMW (9.5% vol potential)",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "\"Wachau\" wird in erster Linie als „Qualitätswein\" produziert"
+   },
+   {
+    "name": "Kabinett",
+    "name_en": "Kabinett (Kabinettwein); details in the product specification",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Kabinettwein Kabinett"
+   },
+   {
+    "name": "Spätlese",
+    "name_en": "Late harvest (Spätlesewein); details in the product specification",
+    "colour": null,
+    "kinds": [
+     "still",
+     "late-harvest"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Spätlesewein Spätlese"
+   },
+   {
+    "name": "Auslese",
+    "name_en": "Selected harvest (Auslesewein)",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Auslesewein Auslese"
+   },
+   {
+    "name": "Beerenauslese",
+    "name_en": "Selected berries (Beerenauslesewein)",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Beerenauslesewein Beerenauslese"
+   },
+   {
+    "name": "Ausbruch",
+    "name_en": "Ausbruch (Ausbruchwein); not described in the document",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Ausbruchwein Ausbruch"
+   },
+   {
+    "name": "Trockenbeerenauslese",
+    "name_en": "Selected dried berries",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Trockenbeerenauslese"
+   },
+   {
+    "name": "Eiswein",
+    "name_en": "Ice wine",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Eiswein"
+   },
+   {
+    "name": "Strohwein",
+    "name_en": "Straw wine",
+    "colour": null,
+    "kinds": [
+     "still",
+     "dried-grape"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Strohwein"
+   },
+   {
+    "name": "Schilfwein",
+    "name_en": "Reed wine",
+    "colour": null,
+    "kinds": [
+     "still",
+     "dried-grape"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Schilfwein"
+   },
+   {
+    "name": "Qualitätsschaumwein",
+    "name_en": "Quality sparkling wine",
+    "colour": null,
+    "kinds": [
+     "sparkling"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "5. Qualitätsschaumwein"
+   },
+   {
+    "name": "Reserve",
+    "name_en": "Reserve (not described in the document)",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Reserve"
+   },
+   {
+    "name": "Classic (Klassik)",
+    "name_en": "Classic (not described in the document)",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Classic Klassik"
+   }
+  ],
+  "main_grapes": [
+   "Grüner Veltliner"
+  ],
+  "styles_omitted": 7,
+  "note": "Most traditional terms are only listed; the document refers to the product specification for their rules and does not tie varieties to them. Omitted: Gemischter Satz, Heuriger, Bergwein, Jubiläumswein, Auswahl, Ausstich, Prädikatswein."
+ },
+ {
+  "region_id": "at-kamptal",
+  "register_id": "PDO-AT-A0209",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11382",
+  "source_title": "Single document for Kamptal, EU register of geographical indications (eAmbrosia)",
+  "language": "de",
+  "styles": [
+   {
+    "name": "Kamptal DAC",
+    "name_en": "Districtus Austriae Controllatus wine; labelled at 12.0 or 12.5% vol",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Grüner Veltliner",
+     "Riesling"
+    ],
+    "grapes_rule": "Only Grüner Veltliner or Riesling",
+    "evidence": "Die Ursprungsbezeichung Kamptal darf nur für Weine der Sorte Grüner Veltliner oder Riesling verwendet werden."
+   },
+   {
+    "name": "Reserve",
+    "name_en": "Reserve: powerful style, sometimes with light botrytis and oak notes",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Grüner Veltliner",
+     "Riesling"
+    ],
+    "grapes_rule": "Only Grüner Veltliner or Riesling",
+    "evidence": "Beim Reserve Ausbau der Weine haben diese eine kräftige Stilistik und eine ausgeprägte Sortenaromatik."
+   }
+  ],
+  "main_grapes": [
+   "Grüner Veltliner"
+  ],
+  "styles_omitted": 0,
+  "note": "The document does not state the colour; the two permitted varieties are described separately."
+ },
+ {
+  "region_id": "at-kremstal",
+  "register_id": "PDO-AT-A0208",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11380",
+  "source_title": "Single document for Kremstal, EU register of geographical indications (eAmbrosia)",
+  "language": "de",
+  "styles": [
+   {
+    "name": "Kremstal DAC",
+    "name_en": "Districtus Austriae Controllatus wine; labelled at 12.0 or 12.5% vol",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Grüner Veltliner",
+     "Riesling"
+    ],
+    "grapes_rule": "Only Grüner Veltliner or Riesling",
+    "evidence": "Die Ursprungsbezeichung Kremstal darf nur für Weine der Sorte Grüner Veltliner oder der Sorte Riesling"
+   },
+   {
+    "name": "Reserve",
+    "name_en": "Reserve: powerful style, sometimes with light botrytis and oak notes",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Grüner Veltliner",
+     "Riesling"
+    ],
+    "grapes_rule": "Only Grüner Veltliner or Riesling",
+    "evidence": "Beim Reserve Ausbau der Weine haben diese eine kräftige Stilistik und eine ausgeprägte Sortenaromatik."
+   }
+  ],
+  "main_grapes": [
+   "Grüner Veltliner"
+  ],
+  "styles_omitted": 0,
+  "note": "The document does not state the colour; the two permitted varieties are described separately. Its causal-link text also mentions red wines from the area, which the DAC rules do not cover."
+ },
+ {
+  "region_id": "at-neusiedlersee",
+  "register_id": "PDO-AT-A0219",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/10377",
+  "source_title": "Single document for Neusiedlersee, EU register of geographical indications (eAmbrosia)",
+  "language": "de",
+  "styles": [
+   {
+    "name": "Weißwein",
+    "name_en": "White wine",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Welschriesling"
+    ],
+    "grapes_rule": "Welschriesling is the main variety (no share fixed)",
+    "evidence": "Die Hauptsorte bei den Weißweinen ist der Welschriesling."
+   },
+   {
+    "name": "Rotwein",
+    "name_en": "Red wine",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Zweigelt"
+    ],
+    "grapes_rule": "Zweigelt dominates (no share fixed)",
+    "evidence": "Bei Rotwein dominiert die Sorte Zweigelt, in klassisch ausgebauter, fruchtiger Ausprägung oder als kraftvoller, dichter Rotwein."
+   },
+   {
+    "name": "Qualitätswein",
+    "name_en": "Quality wine, min. 15 °KMW (9.5% vol potential)",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "\"Neusiedlersee\" wird in erster Linie als „Qualitätswein\" produziert"
+   },
+   {
+    "name": "Kabinett",
+    "name_en": "Kabinett (Kabinettwein); details in the product specification",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Kabinettwein Kabinett"
+   },
+   {
+    "name": "Spätlese",
+    "name_en": "Late harvest (Spätlesewein); details in the product specification",
+    "colour": null,
+    "kinds": [
+     "still",
+     "late-harvest"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Spätlesewein Spätlese"
+   },
+   {
+    "name": "Auslese",
+    "name_en": "Selected harvest (Auslesewein)",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Auslesewein Auslese"
+   },
+   {
+    "name": "Beerenauslese",
+    "name_en": "Selected berries (Beerenauslesewein)",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Beerenauslesewein Beerenauslese"
+   },
+   {
+    "name": "Ausbruch",
+    "name_en": "Ausbruch (Ausbruchwein); not described in the document",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Ausbruchwein Ausbruch"
+   },
+   {
+    "name": "Trockenbeerenauslese",
+    "name_en": "Selected dried berries",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Trockenbeerenauslese"
+   },
+   {
+    "name": "Eiswein",
+    "name_en": "Ice wine",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Eiswein"
+   },
+   {
+    "name": "Strohwein",
+    "name_en": "Straw wine",
+    "colour": null,
+    "kinds": [
+     "still",
+     "dried-grape"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Strohwein"
+   },
+   {
+    "name": "Schilfwein",
+    "name_en": "Reed wine",
+    "colour": null,
+    "kinds": [
+     "still",
+     "dried-grape"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Schilfwein"
+   },
+   {
+    "name": "Qualitätsschaumwein",
+    "name_en": "Quality sparkling wine",
+    "colour": null,
+    "kinds": [
+     "sparkling"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "5. Qualitätsschaumwein"
+   },
+   {
+    "name": "Reserve",
+    "name_en": "Reserve (not described in the document)",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Reserve"
+   },
+   {
+    "name": "Classic (Klassik)",
+    "name_en": "Classic (not described in the document)",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Classic Klassik"
+   }
+  ],
+  "main_grapes": [
+   "Welschriesling",
+   "Zweigelt"
+  ],
+  "styles_omitted": 7,
+  "note": "Most traditional terms are only listed; the document refers to the product specification for their rules and does not tie varieties to them. Omitted: Gemischter Satz, Heuriger, Bergwein, Jubiläumswein, Auswahl, Ausstich, Prädikatswein."
+ },
+ {
+  "region_id": "at-wien",
+  "register_id": "PDO-AT-A0235",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11499",
+  "source_title": "Single document for Wien, EU register of geographical indications (eAmbrosia)",
+  "language": "de",
+  "styles": [
+   {
+    "name": "Weißwein",
+    "name_en": "White wine",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Im Weinbaugebiet Wien wird hauptsächlich Weißwein produziert."
+   },
+   {
+    "name": "Rotwein",
+    "name_en": "Red wine",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Die Schwarzerdeböden im Süden von Wien sind für die Produktion von kräftigen Weißweinen und opulenten Rotweinen geeignet."
+   },
+   {
+    "name": "Gemischter Satz",
+    "name_en": "Field blend: several varieties planted and processed together",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": "Several varieties planted together in the vineyard and processed together",
+    "evidence": "Hierfür werden im Weingarten verschiedene Rebsorten gemeinsam ausgepflanzt und auch gemeinsam verarbeitet."
+   },
+   {
+    "name": "Qualitätswein",
+    "name_en": "Quality wine, min. 15 °KMW (9.5% vol potential)",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "\"Wien\" wird in erster Linie als „Qualitätswein\" produziert"
+   },
+   {
+    "name": "Kabinett",
+    "name_en": "Kabinett (Kabinettwein); details in the product specification",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Kabinettwein Kabinett"
+   },
+   {
+    "name": "Spätlese",
+    "name_en": "Late harvest (Spätlesewein); details in the product specification",
+    "colour": null,
+    "kinds": [
+     "still",
+     "late-harvest"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Spätlesewein Spätlese"
+   },
+   {
+    "name": "Auslese",
+    "name_en": "Selected harvest (Auslesewein)",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Auslesewein Auslese"
+   },
+   {
+    "name": "Beerenauslese",
+    "name_en": "Selected berries (Beerenauslesewein)",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Beerenauslesewein Beerenauslese"
+   },
+   {
+    "name": "Ausbruch",
+    "name_en": "Ausbruch (Ausbruchwein); not described in the document",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Ausbruchwein Ausbruch"
+   },
+   {
+    "name": "Trockenbeerenauslese",
+    "name_en": "Selected dried berries",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Trockenbeerenauslese"
+   },
+   {
+    "name": "Eiswein",
+    "name_en": "Ice wine",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Eiswein"
+   },
+   {
+    "name": "Strohwein",
+    "name_en": "Straw wine",
+    "colour": null,
+    "kinds": [
+     "still",
+     "dried-grape"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Strohwein"
+   },
+   {
+    "name": "Schilfwein",
+    "name_en": "Reed wine",
+    "colour": null,
+    "kinds": [
+     "still",
+     "dried-grape"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Schilfwein"
+   },
+   {
+    "name": "Qualitätsschaumwein",
+    "name_en": "Quality sparkling wine",
+    "colour": null,
+    "kinds": [
+     "sparkling"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "5. Qualitätsschaumwein"
+   },
+   {
+    "name": "Reserve",
+    "name_en": "Reserve (not described in the document)",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Reserve"
+   }
+  ],
+  "main_grapes": [
+   "Grüner Veltliner"
+  ],
+  "styles_omitted": 7,
+  "note": "Most traditional terms are only listed; the document refers to the product specification for their rules and does not tie varieties to them. Omitted: Classic (Klassik), Heuriger, Bergwein, Jubiläumswein, Auswahl, Ausstich, Prädikatswein."
+ },
+ {
+  "region_id": "at-sudsteiermark",
+  "register_id": "PDO-AT-A0228",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11012",
+  "source_title": "Single document for Südsteiermark, EU register of geographical indications (eAmbrosia)",
+  "language": "de",
+  "styles": [
+   {
+    "name": "Weißwein",
+    "name_en": "White wine",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Im Weinbaugebiet Südsteiermark wird hauptsächlich Weißwein produziert."
+   },
+   {
+    "name": "Schilcher",
+    "name_en": "Schilcher (traditional term; not described)",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Schilcher"
+   },
+   {
+    "name": "Qualitätswein",
+    "name_en": "Quality wine, min. 15 °KMW (9.5% vol potential)",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "\"Südsteiermark\" wird in erster Linie als „Qualitätswein\" produziert"
+   },
+   {
+    "name": "Kabinett",
+    "name_en": "Kabinett (Kabinettwein); details in the product specification",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Kabinettwein Kabinett"
+   },
+   {
+    "name": "Spätlese",
+    "name_en": "Late harvest (Spätlesewein); details in the product specification",
+    "colour": null,
+    "kinds": [
+     "still",
+     "late-harvest"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Spätlesewein Spätlese"
+   },
+   {
+    "name": "Auslese",
+    "name_en": "Selected harvest (Auslesewein)",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Auslesewein Auslese"
+   },
+   {
+    "name": "Beerenauslese",
+    "name_en": "Selected berries (Beerenauslesewein)",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Beerenauslesewein Beerenauslese"
+   },
+   {
+    "name": "Ausbruch",
+    "name_en": "Ausbruch (Ausbruchwein); not described in the document",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Ausbruchwein Ausbruch"
+   },
+   {
+    "name": "Trockenbeerenauslese",
+    "name_en": "Selected dried berries",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Trockenbeerenauslese"
+   },
+   {
+    "name": "Eiswein",
+    "name_en": "Ice wine",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Eiswein"
+   },
+   {
+    "name": "Strohwein",
+    "name_en": "Straw wine",
+    "colour": null,
+    "kinds": [
+     "still",
+     "dried-grape"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Strohwein"
+   },
+   {
+    "name": "Schilfwein",
+    "name_en": "Reed wine",
+    "colour": null,
+    "kinds": [
+     "still",
+     "dried-grape"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Schilfwein"
+   },
+   {
+    "name": "Qualitätsschaumwein",
+    "name_en": "Quality sparkling wine",
+    "colour": null,
+    "kinds": [
+     "sparkling"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "5. Qualitätsschaumwein"
+   },
+   {
+    "name": "Reserve",
+    "name_en": "Reserve (not described in the document)",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Reserve"
+   },
+   {
+    "name": "Classic (Klassik)",
+    "name_en": "Classic (not described in the document)",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Classic Klassik"
+   }
+  ],
+  "main_grapes": [
+   "Grüner Veltliner"
+  ],
+  "styles_omitted": 7,
+  "note": "Most traditional terms are only listed; the document refers to the product specification for their rules and does not tie varieties to them. Omitted: Gemischter Satz, Heuriger, Bergwein, Jubiläumswein, Auswahl, Ausstich, Prädikatswein. The main-variety inventory shows only Grüner Veltliner, as the text was extracted."
+ },
+ {
+  "region_id": "hu-tokaj",
+  "register_id": "PDO-HU-A1254",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/22833",
+  "source_title": "Single document for Tokaj, EU register of geographical indications (eAmbrosia)",
+  "language": "hu",
+  "styles": [
+   {
+    "name": "Eszencia",
+    "name_en": "Essence: free-run juice of botrytised berries, minimally fermented",
+    "colour": "white",
+    "kinds": [
+     "still",
+     "sweet",
+     "noble-rot"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "tőkén aszúsodott és szüretkor külön szedett szőlőbogyókból préselés nélkül, saját súlyának nyomására kiszivárgott, mustból minimális erjedés útján keletkező"
+   },
+   {
+    "name": "Aszúeszencia",
+    "name_en": "Aszú essence, aged at least 3 years (2 in wood)",
+    "colour": "white",
+    "kinds": [
+     "still",
+     "sweet",
+     "noble-rot"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "gyakran kiemelkedő magas, természetes cukortartalom, mineralitással és aszalt gyümölcs jelllegge. Édes olajosság, finom savak."
+   },
+   {
+    "name": "Aszú (3)(4)(5)(6) puttonyos",
+    "name_en": "Aszú, 3–6 puttonyos: aszú berries soaked in must or wine; aged at least 3 years (2 in wood)",
+    "colour": "white",
+    "kinds": [
+     "still",
+     "sweet",
+     "noble-rot"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Puttonyszám emelkedésével arányosan növekvő édes olajosság, finom savak."
+   },
+   {
+    "name": "Szamorodni",
+    "name_en": "Whole bunches incl. botrytised berries; dry (aged under yeast film) or sweet; at least 2 years (1 in wood)",
+    "colour": "white",
+    "kinds": [
+     "still",
+     "noble-rot",
+     "sweet",
+     "flor"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "az aszúsodott és egészséges szőlőbogyókat is tartalmazó, válogatás nélkül szedett szőlőfürtök feldolgozásával"
+   },
+   {
+    "name": "Fordítás",
+    "name_en": "Must or wine poured over pressed aszú paste; dry or sweet; at least 2 years (1 in wood)",
+    "colour": "white",
+    "kinds": [
+     "still",
+     "noble-rot",
+     "sweet"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "a kipréselt aszútészta felöntése azonos évjáratú musttal, részben erjedt szőlőmusttal, még erjedésben lévő újborral vagy borral"
+   },
+   {
+    "name": "Máslás",
+    "name_en": "Must poured over aszú or szamorodni lees; dry or sweet; at least 2 years (1 in wood)",
+    "colour": "white",
+    "kinds": [
+     "still",
+     "noble-rot",
+     "sweet"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "az aszúbor vagy a szamorodni seprőjének felöntése azonos évjáratú musttal, részben erjedt szőlőmusttal, még erjedésben lévő újborral"
+   },
+   {
+    "name": "Késői szüretelésű bor",
+    "name_en": "Late-harvest wine from shrivelled, sometimes botrytised grapes",
+    "colour": "white",
+    "kinds": [
+     "still",
+     "late-harvest"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "az elsődleges szőlőaromák illatösszetevői keverednek a töppedt, időnként botrytiszes szőlő aromáival"
+   },
+   {
+    "name": "Fehér",
+    "name_en": "White wine",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Színe: világos zöldessárga árnyalattól az aranysárgáig;"
+   },
+   {
+    "name": "Pezsgő",
+    "name_en": "Sparkling wine; at least 6 months (tank) or 9 months in bottle at the producer",
+    "colour": null,
+    "kinds": [
+     "sparkling"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Palackban történő CO2 képződéssel járó erjesztés esetén: minimum 9 hónapig palackban kell érlelni"
+   }
+  ],
+  "main_grapes": [
+   "Furmint",
+   "Hárslevelű"
+  ],
+  "styles_omitted": 0,
+  "note": "The document marks Furmint and Hárslevelű as main varieties (Zéta, Kabar, Kövérszőlő and Sárgamuskotály as other) but does not tie varieties to styles. Colour is described as golden yellow to amber for the botrytis styles. Aszúeszencia may also be labelled Vinum Tokajense Passum."
+ },
+ {
+  "region_id": "hu-villany",
+  "register_id": "PDO-HU-A1381",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11797",
+  "source_title": "Single document for Villány, EU register of geographical indications (eAmbrosia)",
+  "language": "hu",
+  "styles": [
+   {
+    "name": "fehér",
+    "name_en": "White wine",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": "Not labelled by variety",
+    "evidence": "fehér színe fehértől az aranysárgáig változhat, zöldes és sárgás árnyalatokkal."
+   },
+   {
+    "name": "rozé",
+    "name_en": "Rosé wine",
+    "colour": "rose",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": "Not labelled by variety",
+    "evidence": "rozé színe halvány hagymahéjtól a világospirosig változhat. Friss, gyümölcsös zamatú, üde, könnyed borok."
+   },
+   {
+    "name": "vörös",
+    "name_en": "Red wine",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": "Not labelled by variety",
+    "evidence": "vörös színe halvány pirostól mélyvörösig változhat, testesek, komplex ízvilágúak"
+   },
+   {
+    "name": "classicus fehér",
+    "name_en": "Classicus white (lower yields, no sweetening)",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Chardonnay",
+     "Hárslevelű",
+     "Királyleányka",
+     "Olasz rizling",
+     "Ottonel muskotály",
+     "Rajnai rizling",
+     "Sauvignon blanc",
+     "Sárga muskotály",
+     "Tramini",
+     "Zöld veltelini"
+    ],
+    "grapes_rule": "Only these 10 varieties may appear as varietal wines; other permitted varieties only in blends",
+    "evidence": "Villányi classicus fehérborok esetében a borkészítéshez felhasznált fajták közül csak:"
+   },
+   {
+    "name": "classicus rozé",
+    "name_en": "Classicus rosé (no sweetening)",
+    "colour": "rose",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": "Any permitted variety; may be labelled by variety",
+    "evidence": "classicus rozé színe halvány hagymahéjtól a világospirosig változhat."
+   },
+   {
+    "name": "classicus vörös",
+    "name_en": "Classicus red (no sweetening)",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": "Any permitted variety; may be labelled by variety",
+    "evidence": "classicus vörös Színe a világos rubintól a mélyvörösig változhat."
+   },
+   {
+    "name": "prémium fehér",
+    "name_en": "Premium white, oak-aged character, no sweetening",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": "Named varieties must make up 100% (single variety or cuvée)",
+    "evidence": "prémium fehér Színe a világossárgától az aranyig terjedhet."
+   },
+   {
+    "name": "prémium vörös",
+    "name_en": "Premium red, at least 1 year in barrel (6 months for varietal Kadarka or Portugieser)",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": "Named varieties must make up 100% (single variety or cuvée)",
+    "evidence": "legalább 1 évig fahordóban kell érlelni. Kadarka, valamint Portugieser fajtafeltüntetéssel megkülönböztetett Villányi prémium borok esetében legalább 6 hónapig"
+   },
+   {
+    "name": "siller",
+    "name_en": "Siller: between rosé and red in character",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Kadarka",
+     "Kékfrankos"
+    ],
+    "grapes_rule": "Only varieties permitted for red wine; historically mainly Kadarka, now also French varieties and Kékfrankos",
+    "evidence": "A siller borok jellegüket tekintve a rozé és a vörösborok között találhatók."
+   },
+   {
+    "name": "késői szüretelésű bor",
+    "name_en": "Late-harvest wine",
+    "colour": null,
+    "kinds": [
+     "still",
+     "late-harvest"
+    ],
+    "grapes": [
+     "Hárslevelű",
+     "Tramini",
+     "Ottonel muskotály",
+     "Olaszrizling",
+     "Rajnai rizling",
+     "Sárga muskotály"
+    ],
+    "grapes_rule": "Varietal late-harvest wines only from these six varieties",
+    "evidence": "Késői szüretelésű borok esetében Hárslevelű, Tramini, Ottonel muskotály, Olaszrizling, Rajnai rizling, Sárga muskotály fajtából készülhet fajtafeltüntetéssel"
+   }
+  ],
+  "main_grapes": [
+   "Chardonnay",
+   "Cserszegi fűszeres",
+   "Hárslevelű",
+   "Olasz rizling",
+   "Rajnai rizling",
+   "Rizlingszilváni",
+   "Zöld veltelini",
+   "Cabernet franc",
+   "Cabernet sauv.",
+   "Kadarka",
+   "Kékfrankos",
+   "Merlot",
+   "Pinot noir",
+   "Zweigelt"
+  ],
+  "styles_omitted": 0,
+  "note": "Semi-dry, semi-sweet and sweet wines may only be made from Hárslevelű, Ottonel muskotály, Olasz rizling, Rajnai rizling, Sárga muskotály or Tramini. For prémium wines the document sets minimum sugar levels per variety. The main-variety list was reconstructed from reversed PDF text; its boundary with the other lists is not fully certain."
+ },
+ {
+  "region_id": "gr-santorini",
+  "register_id": "PDO-GR-A1065",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/10656",
+  "source_title": "Single document for Σαντορίνη, EU register of geographical indications (eAmbrosia)",
+  "language": "el",
+  "styles": [
+   {
+    "name": "Οίνος Λευκός Ξηρός",
+    "name_en": "Dry white wine",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Ασύρτικο",
+     "Αηδάνι",
+     "Αθήρι"
+    ],
+    "grapes_rule": "At least 75% Assyrtiko, the rest Aidani and Athiri",
+    "evidence": "ο λευκός ξηρός ΠΟΠ Σαντορίνη παράγεται από την ποικιλία Ασύρτικο σε ποσοστό τουλάχιστον 75% , το δε υπόλοιπο ποσοστό από τις ποικιλίες Αηδάνι και Αθήρι."
+   },
+   {
+    "name": "Επιλεγμένος (Réserve)",
+    "name_en": "Dry white aged at least 1 year (6 months in oak, 3 in bottle)",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Ασύρτικο",
+     "Αηδάνι",
+     "Αθήρι"
+    ],
+    "grapes_rule": "As dry white: at least 75% Assyrtiko, rest Aidani and Athiri",
+    "evidence": "οι οίνοι να έχουν ένα ελάχιστο χρόνο συνολικής παλαίωσης ένα (1) έτος , εκ των οποίων τουλάχιστον έξι (6) μήνες σε δρύινα βαρέλια"
+   },
+   {
+    "name": "Ειδικά Επιλεγμένος (Grande Réserve)",
+    "name_en": "Dry white aged at least 2 years (12 months in oak, 6 in bottle)",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Ασύρτικο",
+     "Αηδάνι",
+     "Αθήρι"
+    ],
+    "grapes_rule": "As dry white: at least 75% Assyrtiko, rest Aidani and Athiri",
+    "evidence": "ελάχιστο χρόνο συνολικής παλαίωσης δύο [2] έτη, εκ των οποίων τουλάχιστον δώδεκα (12) μήνες σε δρύινα βαρέλια και έξι (6) μήνες σε φιάλες."
+   },
+   {
+    "name": "Οίνος Λευκός Φυσικώς Γλυκύς Λιαστός (Vinsanto)",
+    "name_en": "Naturally sweet white from sun-dried grapes; at least 24 months oxidative ageing in oak",
+    "colour": "white",
+    "kinds": [
+     "still",
+     "sweet",
+     "dried-grape",
+     "oxidative"
+    ],
+    "grapes": [
+     "Ασύρτικο",
+     "Αηδάνι",
+     "Αθήρι",
+     "Γαϊδουριά",
+     "Κατσανό",
+     "Μοσχάτο λευκό",
+     "Μονεμβασιά",
+     "Πλατάνι",
+     "Ποταμίσι",
+     "Ροδίτης"
+    ],
+    "grapes_rule": "At least 51% Assyrtiko, rest Aidani and Athiri, plus small amounts of Gaidouria, Katsano, white Moschato, Monemvasia, Platani, Potamisi and Roditis",
+    "evidence": "Ο λευκός φυσικώς γλυκύς Λιαστός ΠΟΠ Σαντορίνη παράγεται από σταφύλια της ποικιλίας Ασύρτικο τουλάχιστον κατά 51%"
+   },
+   {
+    "name": "Οίνος Λικέρ Από Λιασμένα Σταφύλια (Vinsanto)",
+    "name_en": "Liqueur (fortified) wine from sun-dried grapes; at least 24 months oxidative ageing in oak",
+    "colour": null,
+    "kinds": [
+     "fortified",
+     "dried-grape",
+     "oxidative"
+    ],
+    "grapes": [
+     "Ασύρτικο",
+     "Αηδάνι",
+     "Αθήρι",
+     "Γαϊδουριά",
+     "Κατσανό",
+     "Μοσχάτο λευκό",
+     "Μονεμβασιά",
+     "Πλατάνι",
+     "Ποταμίσι",
+     "Ροδίτης"
+    ],
+    "grapes_rule": "Made from the naturally sweet sun-dried wine; any added must comes from the same varieties",
+    "evidence": "Οίνος λικέρ λιαστός ΠΟΠ Σαντορίνη παράγεται από τον φυσικώς γλυκύ λιαστό οίνο με προσθήκη"
+   },
+   {
+    "name": "Νυχτέρι",
+    "name_en": "Nykteri (traditional term; not described in the document)",
+    "colour": null,
+    "kinds": [],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Νυχτέρι"
+   }
+  ],
+  "main_grapes": [
+   "ASSYRTIKO",
+   "RODITIS"
+  ],
+  "styles_omitted": 0,
+  "note": "Vinsanto covers both the naturally sweet sun-dried wine and the liqueur wine. Nykteri is only listed as a traditional term. The main-variety inventory reads \"07. ASSYRTIKO, 02. RODITIS\" as extracted."
+ },
+ {
+  "region_id": "gr-naousa",
+  "register_id": "PDO-GR-A1610",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11098",
+  "source_title": "Single document for Νάουσα, EU register of geographical indications (eAmbrosia)",
+  "language": "el",
+  "styles": [
+   {
+    "name": "Οίνος Ερυθρός Ξηρός",
+    "name_en": "Dry red wine",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Ξινόμαυρο"
+    ],
+    "grapes_rule": "Xinomavro (the only variety listed; no share stated)",
+    "evidence": "Όψη: έντονο κόκκινο, ρουμπινί έως και βαθυκόκκινο χρώμα, καστανές ανταύγειες στην παλαίωση"
+   },
+   {
+    "name": "Οίνος Ερυθρός Ημίξηρος",
+    "name_en": "Semi-dry red (4.5–17.5 g/l sugar)",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Ξινόμαυρο"
+    ],
+    "grapes_rule": "Xinomavro (the only variety listed; no share stated)",
+    "evidence": "Περιεκτικότητα σε ολικά σάκχαρα : : 4,5 – 17,5 g/l"
+   },
+   {
+    "name": "Οίνος Ερυθρός Ημίγλυκος",
+    "name_en": "Semi-sweet red (17.5–45 g/l sugar)",
+    "colour": "red",
+    "kinds": [
+     "still",
+     "sweet"
+    ],
+    "grapes": [
+     "Ξινόμαυρο"
+    ],
+    "grapes_rule": "Xinomavro (the only variety listed; no share stated)",
+    "evidence": "Περιεκτικότητα σε ολικά σάκχαρα : 17,5 – 45,0 g/l"
+   },
+   {
+    "name": "Επιλεγμένος (Réserve)",
+    "name_en": "Dry red aged at least 2 years (12 months in oak, 6 in bottle)",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Ξινόμαυρο"
+    ],
+    "grapes_rule": "Xinomavro (the only variety listed; no share stated)",
+    "evidence": "να έχουν ελάχιστο χρόνο συνολικής παλαίωσης δυο (2) έτη , εκ των οποίων τουλάχιστον δώδεκα (12) μήνες σε δρύινα βαρέλια και έξι (6) μήνες σε φιάλες"
+   },
+   {
+    "name": "Ειδικά Επιλεγμένος (Grande Réserve)",
+    "name_en": "Dry red aged at least 4 years (18 months in oak, 18 in bottle)",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Ξινόμαυρο"
+    ],
+    "grapes_rule": "Xinomavro (the only variety listed; no share stated)",
+    "evidence": "να έχουν ελάχιστο χρόνο συνολικής παλαίωσης τέσσερα [4] έτη, εκ των οποίων τουλάχιστον δεκαοκτώ (18) μήνες σε δρύινα βαρέλια"
+   }
+  ],
+  "main_grapes": [
+   "XINOMAVRO"
+  ],
+  "styles_omitted": 0,
+  "note": "The document lists only Xinomavro and gives no percentage rule. \"Παλαιωθείς επιλεγμένος\" is listed as a traditional term without a definition and is not included."
+ },
+ {
+  "region_id": "gr-nemea",
+  "register_id": "PDO-GR-A1573",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/10693",
+  "source_title": "Single document for Νεμέα, EU register of geographical indications (eAmbrosia)",
+  "language": "el",
+  "styles": [
+   {
+    "name": "Οίνος Ερυθρός Ξηρός",
+    "name_en": "Dry red wine",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Αγιωργίτικο"
+    ],
+    "grapes_rule": "Agiorgitiko (the only variety listed; no share stated)",
+    "evidence": "Οσμή: αναπτυγμένο και σύνθετο με πολυπλοκότητα χαρακτηριστική των οίνων που προέρχονται από την ποικιλία Αγιωργίτικο."
+   },
+   {
+    "name": "Οίνος Ερυθρός Ημίγλυκος",
+    "name_en": "Semi-sweet red (17.5–45 g/l sugar)",
+    "colour": "red",
+    "kinds": [
+     "still",
+     "sweet"
+    ],
+    "grapes": [
+     "Αγιωργίτικο"
+    ],
+    "grapes_rule": "Agiorgitiko (the only variety listed; no share stated)",
+    "evidence": "Οι ερυθροί ημίγλυκοι οίνοι Π.Ο.Π .Νεμέα (Nemea) παράγονται είτε με διακοπή της ζύμωσης είτε με προσθήκη στο ξηρό οίνο"
+   },
+   {
+    "name": "Επιλεγμένος (Réserve)",
+    "name_en": "Dry red aged at least 2 years (12 months in oak, 6 in bottle)",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Αγιωργίτικο"
+    ],
+    "grapes_rule": "Agiorgitiko (the only variety listed; no share stated)",
+    "evidence": "να έχουν ελάχιστο χρόνο συνολικής παλαίωσης δυο (2) έτη , εκ των οποίων τουλάχιστον δώδεκα (12) μήνες σε δρύινα βαρέλια και έξι (6) μήνες σε φιάλες"
+   },
+   {
+    "name": "Ειδικά Επιλεγμένος (Grande Réserve)",
+    "name_en": "Dry red aged at least 4 years (18 months in oak, 18 in bottle)",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Αγιωργίτικο"
+    ],
+    "grapes_rule": "Agiorgitiko (the only variety listed; no share stated)",
+    "evidence": "να έχουν ελάχιστο χρόνο συνολικής παλαίωσης τέσσερα [4] έτη, εκ των οποίων τουλάχιστον δεκαοκτώ (18) μήνες σε δρύινα βαρέλια"
+   },
+   {
+    "name": "Οίνος Ερυθρός Γλυκύς (Vin Doux)",
+    "name_en": "Sweet red liqueur wine: grape spirit added to the must before fermentation",
+    "colour": "red",
+    "kinds": [
+     "fortified",
+     "sweet"
+    ],
+    "grapes": [
+     "Αγιωργίτικο"
+    ],
+    "grapes_rule": "Agiorgitiko (the only variety listed; no share stated)",
+    "evidence": "Οι ερυθροί γλυκείς οίνοι (Vin Doux) Π.Ο.Π. Νεμέα (Nemea) παράγονται με την προσθήκη στο γλεύκος, πριν την έναρξη της αλκοολικής ζύμωσης"
+   },
+   {
+    "name": "Οίνος Γλυκύς Φυσικός (Vin Doux Naturel)",
+    "name_en": "Vin doux naturel: grape spirit added during fermentation",
+    "colour": "red",
+    "kinds": [
+     "fortified",
+     "sweet"
+    ],
+    "grapes": [
+     "Αγιωργίτικο"
+    ],
+    "grapes_rule": "Agiorgitiko (the only variety listed; no share stated)",
+    "evidence": "Ο οίνος φυσικός γλυκύς (Vin doux naturel) παράγεται με την προσθήκη κατά την διάρκεια της ζύμωσης αλκοόλης αμπελοοινικής προέλευσης"
+   },
+   {
+    "name": "Οίνος Φυσικώς Γλυκύς (Vin naturellement doux)",
+    "name_en": "Naturally sweet red from sun- or shade-dried grapes, nothing added",
+    "colour": "red",
+    "kinds": [
+     "still",
+     "sweet",
+     "dried-grape"
+    ],
+    "grapes": [
+     "Αγιωργίτικο"
+    ],
+    "grapes_rule": "Agiorgitiko (the only variety listed; no share stated)",
+    "evidence": "παράγεται από σταφύλια που έχουν αφεθεί στον ήλιο ή υπό σκιάν προς μερική αφυδάτωση."
+   }
+  ],
+  "main_grapes": [
+   "AGIORGITIKO"
+  ],
+  "styles_omitted": 0,
+  "note": "The document lists only Agiorgitiko and gives no percentage rule. Traditional terms such as \"Παλαιωθείς επιλεγμένος\" and \"Ορεινός αμπελώνας\" are listed without definitions and are not included."
+ },
+ {
+  "region_id": "si-goriska-brda",
+  "register_id": "PDO-SI-A0270",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/15961",
+  "source_title": "Single document for Goriška Brda, EU register of geographical indications (eAmbrosia)",
+  "language": "sl",
+  "styles": [
+   {
+    "name": "Bela vina",
+    "name_en": "White wines",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "rebula",
+     "malvazija",
+     "sauvignon",
+     "chardonnay",
+     "beli pinot",
+     "zeleni sauvignon",
+     "sivi pinot",
+     "rumeni muškat",
+     "briška glera",
+     "prosecco",
+     "verduc",
+     "pikolit",
+     "poljšakica",
+     "klarnica",
+     "pergolin"
+    ],
+    "grapes_rule": "Any of the 15 listed white varieties",
+    "evidence": "Prideluje se lahko 15 belih: rebula, malvazija, sauvignon, chardonnay, beli pinot, zeleni sauvignon, sivi pinot, rumeni muškat, briška glera, prosecco"
+   },
+   {
+    "name": "Rose vina",
+    "name_en": "Rosé wines",
+    "colour": "rose",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Vsebnost pepela mora znašati najmanj 1,2 g/ l za bela, 1,4 g/l za rose in 1,6 g/l za rdeča vina."
+   },
+   {
+    "name": "Rdeča vina",
+    "name_en": "Red wines",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "merlot",
+     "modri pinot",
+     "cabernet sauvignon",
+     "barbera",
+     "refošk",
+     "cabernet franc",
+     "syrah",
+     "gamay",
+     "pokalca"
+    ],
+    "grapes_rule": "Any of the 9 listed red varieties",
+    "evidence": "9 rdečih sort vinske trte: merlot, modri pinot, cabernet sauvignon, barbera, refošk, cabernet franc, syrah, gamay, pokalca."
+   },
+   {
+    "name": "Vina iz sušenega grozdja",
+    "name_en": "Wines from straw-dried grapes, with residual sugar, aged 2–4 years in wood",
+    "colour": "white",
+    "kinds": [
+     "still",
+     "dried-grape",
+     "sweet"
+    ],
+    "grapes": [
+     "rebula",
+     "chardonnay"
+    ],
+    "grapes_rule": "Some varieties, e.g. rebula and chardonnay (no closed list)",
+    "evidence": "nekatere sorte (rebula, chardonnay) v optimalni dozorelosti poberejo in sušijo na slami. Pridelajo se posebna vina – vina iz sušenega grozdja."
+   },
+   {
+    "name": "Peneče vino",
+    "name_en": "Sparkling wine (white base wine)",
+    "colour": "white",
+    "kinds": [
+     "sparkling"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "vino, ki je osnova za belo peneče vino, izrazito sadno in sveže ter zelo primerno za pridelavo odličnih penečih vin"
+   },
+   {
+    "name": "Penina",
+    "name_en": "Penina (traditional term for sparkling wine)",
+    "colour": null,
+    "kinds": [
+     "sparkling"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Penina"
+   },
+   {
+    "name": "Vrhunsko vino z zaščitenim geografskim poreklom (vrhunsko vino ZGP)",
+    "name_en": "Top-quality wine with PDO",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Vrhunsko vino z zaščitenim geografskim poreklom (vrhunsko vino ZGP)"
+   },
+   {
+    "name": "Kakovostno vino z zaščitenim geografskim poreklom (kakovostno vino ZGP)",
+    "name_en": "Quality wine with PDO",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Kakovostno vino z zaščitenim geografskim poreklom (kakovostno vino ZGP)"
+   },
+   {
+    "name": "Vrhunsko peneče vino z zaščitenim geografskim poreklom (Vrhunsko peneče vino ZGP)",
+    "name_en": "Top-quality sparkling wine with PDO",
+    "colour": null,
+    "kinds": [
+     "sparkling"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Vrhunsko peneče vino z zaščitenim geografskim poreklom (Vrhunsko peneče vino ZGP)"
+   },
+   {
+    "name": "Kakovostno peneče vino z zaščitenim geografskim poreklom",
+    "name_en": "Quality sparkling wine with PDO",
+    "colour": null,
+    "kinds": [
+     "sparkling"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Kakovostno peneče vino z zaščitenim geografskim poreklom"
+   }
+  ],
+  "main_grapes": [
+   "Chardonnay",
+   "Refošk",
+   "Sauvignon",
+   "Merlot",
+   "Rebula",
+   "Malvazija",
+   "Beli pinot",
+   "Sivi pinot",
+   "Rumeni muškat",
+   "Cabernet sauvignon"
+  ],
+  "styles_omitted": 0,
+  "note": "The document gives no variety rule for rosé or sparkling wines. The quality terms (vrhunsko/kakovostno vino ZGP, Penina) are only listed."
+ },
+ {
+  "region_id": "gb-english",
+  "register_id": "PDO-GB-A1585",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11845",
+  "source_title": "Single document for English, EU register of geographical indications (eAmbrosia)",
+  "language": "en",
+  "styles": [
+   {
+    "name": "PDO Still Wine (white)",
+    "name_en": "White still wine",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "A maximum of: 1.08mg per litre in white and rosé wines"
+   },
+   {
+    "name": "PDO Still Wine (rosé)",
+    "name_en": "Rosé still wine",
+    "colour": "rose",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "200mg per litre for white and rosé wines"
+   },
+   {
+    "name": "PDO Still Wine (red)",
+    "name_en": "Red still wine",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "1.2mg per litre in red wine"
+   },
+   {
+    "name": "PDO Quality Sparkling Wine",
+    "name_en": "Quality sparkling wine with second fermentation in bottle",
+    "colour": null,
+    "kinds": [
+     "sparkling"
+    ],
+    "grapes": [
+     "Chardonnay",
+     "Pinot Noir",
+     "Pinot Noir Précoce",
+     "Pinot Meunier",
+     "Pinot Blanc",
+     "Pinot Gris"
+    ],
+    "grapes_rule": "Only Chardonnay, Pinot Noir, Pinot Noir Précoce, Pinot Meunier, Pinot Blanc and Pinot Gris",
+    "evidence": "VINE VARIETIES : English Quality Sparkling Wines shall be made from the following vine varieties:"
+   }
+  ],
+  "main_grapes": [
+   "Acolon",
+   "Albalonga",
+   "Albarino",
+   "Arbane",
+   "Auxerrois",
+   "Bacchus",
+   "Black Hamburg",
+   "Blau Portugueser",
+   "Blauburger",
+   "Blaufrankisch",
+   "Bolero",
+   "Cabernet Blanc",
+   "Cabernet Franc",
+   "Cabernet Sauvignon",
+   "Cascade",
+   "Chardonnay",
+   "Chasselas",
+   "Comtessa",
+   "Dalkauer",
+   "Dornfelder",
+   "Dunkelfelder",
+   "Ehrenfelser",
+   "Elbling White",
+   "Enantio",
+   "Faber",
+   "Faberrebe",
+   "Felicia",
+   "Findling",
+   "Fruhburgunder (Pinot Noir Precoce)",
+   "Gagarin Blue",
+   "Gamaret",
+   "Gamay",
+   "Garanoir",
+   "Gewurztraminer",
+   "Gruner Veltliner",
+   "Gutenborner",
+   "Heroldrebe",
+   "Huxelrebe",
+   "Johanniter",
+   "Jubilaumsrebe",
+   "Kanzler",
+   "Kekfrankos",
+   "Kerner",
+   "Kernling",
+   "Madeleine Angevine",
+   "Madeleine Sylvaner",
+   "Malbec",
+   "Marechal Foch",
+   "Merlot",
+   "Merzling",
+   "Monarch",
+   "Muller Thurgau",
+   "Muscat",
+   "Regent",
+   "Regner",
+   "Reichensteiner",
+   "Riesling",
+   "Rondo",
+   "Roter Veltliner",
+   "Rulander (Synonyms: Pinot Gris, Pinot Grigio)",
+   "Nobling",
+   "Optima",
+   "Orion",
+   "Ortega",
+   "Perle",
+   "Petit Meslier",
+   "Phoenix",
+   "Pinot Blanc",
+   "Pinot Meunier",
+   "Pinot Noir",
+   "Refosco",
+   "Traminer",
+   "Villaris",
+   "Wrotham Pinot",
+   "Wurzer",
+   "Zala Gyongye",
+   "Zweigeltrebe",
+   "Sauvignon Blanc",
+   "Sauvignon Gris",
+   "Scheurebe",
+   "Schonburger",
+   "Senator",
+   "Siegerrebe",
+   "Sirius",
+   "Solaris"
+  ],
+  "styles_omitted": 0,
+  "note": "Still wines may use a wide range of varieties; the document gives no per-colour variety rule. The single long variety list under section 6 is treated as the main-variety inventory, though the extracted layout does not show its subsection clearly."
+ },
+ {
+  "region_id": "us-napa-valley",
+  "register_id": "PDO-US-17738",
+  "source_url": null,
+  "source_title": null,
+  "language": null,
+  "styles": [],
+  "main_grapes": [],
+  "styles_omitted": 0,
+  "note": "No single document in the EU register."
+ },
+ {
+  "region_id": "us-willamette-valley",
+  "register_id": "PGI-US-02439",
+  "source_url": null,
+  "source_title": null,
+  "language": null,
+  "styles": [],
+  "main_grapes": [],
+  "styles_omitted": 0,
+  "note": "No single document in the EU register."
+ }
+]
