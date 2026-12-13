@@ -348,7 +348,7 @@ function producerCard(p) {
     ${p.source ? `<br><span class="src">Listed by <a href="${esc(p.source.url)}" target="_blank" rel="noopener">${esc(p.source.publisher || p.source.title)}</a>${p.source.accessed ? `, checked ${esc(p.source.accessed)}` : ''}</span>` : ''}</li>`;
 }
 function winesBlock(w, gn, r) {
-  if (!w) return '';
+  if (!w) return `<h2>Wines and producers</h2><p class="note">Wine styles and producers aren't added for this region yet. So far they cover about 200 of the best-known regions.</p>`;
   const st = w.styles, pr = w.producers;
   const out = [];
   if (st?.list?.length) {
@@ -486,7 +486,7 @@ export function legendHTML(layers, meta) {
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v9-6';
+export const APP_VERSION = 'ta-v9-7';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]

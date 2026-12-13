@@ -24,7 +24,7 @@ for (const id of [...Object.keys(index), 'fr-cotes-du-jura', 'pt-tejo']) {
   const want = index[id];
   const ws = (beg.match(/<ul class="list wines">([\s\S]*?)<\/ul>/) || [, ''])[1];
   got.s = count(ws, /<li>/g);
-  if (!want) { if (/Wines of this appellation|Producers to know/.test(html)) bad.push(id + ': block shown without data'); continue; }
+  if (!want) { if (/Wines of this appellation|Producers to know/.test(html) || !/aren't added for this region yet/.test(beg)) bad.push(id + ': no-data note missing or block shown without data'); continue; }
   if (got.s !== want.s || got.p !== want.p) bad.push(`${id}: ${got.s}/${want.s} styles, ${got.p}/${want.p} producers`);
   for (const m of beg.matchAll(/href="#\/g\/([^"]+)"/g)) { links++; if (!grapes[m[1]]) bad.push(`${id}: grape link to unknown ${m[1]}`); }
   if (/undefined|null<|\[object/.test(beg)) bad.push(id + ': stray undefined/null in HTML');
