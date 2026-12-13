@@ -14,7 +14,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 RAW = os.path.join(ROOT, 'pipeline/raw/wines')
 OUT = os.path.join(ROOT, 'data/wines')
 EU_PUB = 'European Commission, DG AGRI (eAmbrosia)'
-SKIP_PRODUCERS = ('ar-',)  # Argentina: names came from rating sheets, not a member list
+SKIP_PRODUCERS = ('ar-',)  # Argentina first pass: names came from rating sheets, not a member list
+KEEP_SECOND = ('ar-valle-de-uco',)
+DROP = {'fr-madiran'}  # second-pass source site's publisher could not be confirmed as the appellation body  # second pass used Bodegas de Argentina's member list
 GENERIC = 'Our pick of well-known producers here; each one is named on the official source shown under it.'
 SELECTION = {  # where the source does not itself tie the producer to this region
     'za-': 'Wines of South Africa lists its members nationally, so placing these producers in this region is our own choice. Each one is on that list.',
@@ -24,6 +26,7 @@ SELECTION = {  # where the source does not itself tie the producer to this regio
     'fr-bordeaux': 'The five red first growths of the 1855 classification, as Bordeaux-wide benchmarks. They also appear under their own communes.',
     'cl-': 'Named on Wines of Chile\'s official Wine Regions Map for this valley.',
 }
+WIDER = 'Each one is named on the official source shown under it, but that source covers a wider area than this region, so placing them here is our own choice.'
 COLOUR_SUFFIX = re.compile(r'\s+(B|N|G|Rs|Gr|RG|Rg|b|n|g)$')
 NO_LINK = {'findling', 'nerello cappuccio', 'senator'}  # VIVC synonyms we could not confirm for these names
 KINDS = {'still', 'sparkling', 'semi-sparkling', 'fortified', 'sweet', 'dried-grape', 'late-harvest', 'noble-rot', 'flor', 'oxidative'}
@@ -112,10 +115,20 @@ def main():
                 'note': ' '.join(x for x in notes if x) or ('No single document for this appellation in the EU register, so its styles are not listed here yet.' if not st else None),
                 'sources': src}
 
-    for f in sorted(glob.glob(os.path.join(RAW, 'producers/*.json'))):
+    merged = {}  # region -> (producers, notes); second pass adds to the first, never repeats a name
+    for f in sorted(glob.glob(os.path.join(RAW, 'producers/*.json'))) + sorted(glob.glob(os.path.join(RAW, 'producers2/*.json'))):
+        second = '/producers2/' in f
         for r in json.load(open(f)):
             rid = r['region_id']
-            if rid.startswith(SKIP_PRODUCERS) or not r.get('producers'): continue
+            if rid in DROP or (rid.startswith(SKIP_PRODUCERS) and not (second and rid in KEEP_SECOND)): continue
+            ps, notes = merged.setdefault(rid, ([], []))
+            names = {norm(p['name']) for p in ps}
+            ps.extend(p for p in r.get('producers') or [] if norm(p['name']) not in names)
+            if r.get('producers') and r.get('note'): notes.append(r['note'])
+    for rid, (ps, notes) in merged.items():
+            if not ps: continue
+            r = {'producers': ps}
+            wider = any(re.search(r'\b(is|are) ours\b|our (own )?(choice|pick)|national|statewide|province-wide|not split by region|does not (mark|say)|covers (all|every|several)', n, re.I) for n in notes)
             lst = []
             for p in r['producers'][:5]:
                 ph = photos.get(f"{rid}|{p['name']}")
@@ -124,7 +137,8 @@ def main():
                             'photo': ph and {'src': thumb(ph.get('src')), **{k: ph.get(k) for k in ('w', 'h', 'author', 'licence', 'licence_url', 'source_url')},
                                              'alt': (ph.get('description') or '').split('\n')[0].strip() or f"Photo of {p['name']}"},
                             'source': {'url': p['source_url'], 'title': p.get('source_title'), 'publisher': p.get('source_publisher'), 'accessed': p.get('accessed')}})
-            sel = GENERIC if rid == 'za-stellenbosch' else next((v for k, v in SELECTION.items() if rid == k or (k.endswith('-') and rid.startswith(k))), GENERIC)  # Stellenbosch has its own wine-route list
+            sel = GENERIC if rid == 'za-stellenbosch' else next((v for k, v in SELECTION.items() if rid == k or (k.endswith('-') and rid.startswith(k))), None)  # Stellenbosch has its own wine-route list
+            sel = sel or (WIDER if wider or rid in ('fr-corton-charlemagne', 'it-verdicchio-dei-castelli-di-jesi') else GENERIC)
             data.setdefault(rid, {})['producers'] = {'list': lst, 'selection_note': sel,
                 'note': f'Only {len(lst)} could be confirmed on an official list so far.' if len(lst) < 5 else None}
 
