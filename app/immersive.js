@@ -202,9 +202,13 @@ function realSegs() {
 let lastMin = Math.min(innerWidth, innerHeight);
 function foldWatch() {
   const s = realSegs()?.slice(0, 2).sort((a, b) => a.y - b.y);
-  const stand = !on && !!s && Math.abs(s[0].y - s[1].y) > Math.abs(s[0].x - s[1].x);
+  // Settings > Stand view (look.js): Auto follows the fold, On also uses it on any wide screen, Off never
+  let pref = 'auto'; try { pref = JSON.parse(localStorage.getItem('ta-look') || '{}').stand || 'auto'; } catch (e) { /* default */ }
+  const fold = !on && !!s && Math.abs(s[0].y - s[1].y) > Math.abs(s[0].x - s[1].x);
+  const flat = !on && !fold && pref === 'on' && innerWidth > innerHeight && innerHeight >= 500;
+  const stand = pref !== 'off' && (fold || flat);
   document.body.classList.toggle('stand', stand);
-  if (stand) document.documentElement.style.setProperty('--hinge', `${Math.round((s[0].y + s[0].h + s[1].y) / 2)}px`);
+  if (stand) document.documentElement.style.setProperty('--hinge', `${fold ? Math.round((s[0].y + s[0].h + s[1].y) / 2) : Math.round(innerHeight * .52)}px`);
   // unfold: the screen grows from phone size to unfolded size, and the map opens from the fold line
   const m = Math.min(innerWidth, innerHeight);
   if (lastMin < 560 && m >= 560 && !reducedMotion()) {
@@ -216,4 +220,5 @@ function foldWatch() {
   lastMin = m;
 }
 addEventListener('resize', () => setTimeout(foldWatch, 60));
+addEventListener('ta:look', () => foldWatch());
 try { navigator.devicePosture?.addEventListener('change', foldWatch); } catch (e) { /* none */ }

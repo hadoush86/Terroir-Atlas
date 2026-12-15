@@ -1,0 +1,350 @@
+/* Terroir Atlas v10.4 look: the Holo Atlas design language (title block, glass tool rail, round photos, tile settings,
+ * stand view and unfold reveal). It sits beside main.js and follows the page from the outside: the route (location.hash),
+ * the breadcrumbs main.js writes and the sheet. The styles are in look.css. */
+import { getJSON, esc, reducedMotion } from './util.js';
+import { localClock, timeZone } from './light.js';
+import { themePref, setTheme } from './theme.js';
+
+const $ = s => document.querySelector(s);
+const root = document.documentElement, body = document.body, app = $('#app'), stage = $('#stage'), sheet = $('#sheet');
+
+// ---------------------------------------------------------------- settings (kept on this device)
+const K = 'ta-look', D = { rest: 0, wake: 0, clear: 0, clock: 1, stand: 'auto', iris: 1 };
+const S = { ...D };
+try { Object.assign(S, JSON.parse(localStorage.getItem(K) || '{}')); } catch (e) { /* defaults */ }
+const save = () => { try { localStorage.setItem(K, JSON.stringify(S)); } catch (e) { /* private mode */ } };
+function applySettings() {
+  body.classList.toggle('clear', !!S.clear);
+  body.classList.toggle('no-clock', !S.clock);
+  body.classList.toggle('no-reveal', !S.iris);
+  wake(); idle();
+  dispatchEvent(new CustomEvent('ta:look', { detail: { ...S } })); // the stand view re-reads its setting (immersive.js)
+}
+
+// ---------------------------------------------------------------- data
+let REG = null, BY = null, CN = null, TILED = null, FACE = null;
+async function data() {
+  if (REG) return;
+  const [regs, cs] = await Promise.all([getJSON('data/web/regions.json'), getJSON('data/web/countries.json')]);
+  REG = regs; BY = new Map(regs.map(r => [r.id, r])); CN = new Map(cs.map(c => [c.iso, c]));
+  TILED = new Map();
+  for (const r of regs) if (r.tile) { if (!TILED.has(r.c)) TILED.set(r.c, []); TILED.get(r.c).push(r); }
+  for (const l of TILED.values()) l.sort((a, b) => a.rk - b.rk); // largest areas first
+  // each country's photo: the top-level area with the most areas in 3D inside it
+  FACE = new Map([...TILED].map(([iso, l]) => [iso, l.slice(0, 40).reduce((m, r) => kidsTiled(r) > kidsTiled(m) ? r : m, l[0]).tile]));
+}
+const nameOf = r => r.tr || r.local;
+const thumb = t => t ? `data/web/thumbs/${t}.webp` : '';
+const fmt = n => Number(n).toLocaleString('en');
+function centre(iso) {
+  const l = (TILED.get(iso) || []).concat(REG.filter(r => r.c === iso && r.xy && !r.tile).slice(0, 20)).filter(r => r.xy);
+  if (!l.length) return null;
+  return [l.reduce((s, r) => s + r.xy[0], 0) / l.length, l.reduce((s, r) => s + r.xy[1], 0) / l.length];
+}
+const kidsTiled = r => (r.kids || []).filter(k => BY.get(k)?.tile).length;
+
+// ---------------------------------------------------------------- where we are
+function where() {
+  const h = location.hash || '#/';
+  const m = h.match(/^#\/(c|r|g)\/(.+)$/);
+  if (m) return { kind: m[1], id: decodeURIComponent(m[2]) };
+  if (h === '#/' || h === '#') return { kind: 'globe' };
+  return { kind: 'page', id: h };
+}
+
+// ---------------------------------------------------------------- title block over the map
+const hero = Object.assign(document.createElement('header'), { id: 'hero' });
+hero.setAttribute('aria-hidden', 'true'); // the sheet carries the same title for assistive technology
+stage.appendChild(hero);
+let place = null; // { iso, lon, lat, name } for the clock
+let heroKey = '';
+function eyebrow(parts) {
+  return `<p class="eb"><i></i>${parts.map(([t, h]) => h ? `<a href="${h}" tabindex="-1">${esc(t)}</a>` : `<span>${esc(t)}</span>`).join('<span class="sep">·</span>')}</p>`;
+}
+function sheetTitle() {
+  const h = $('#sheet-body h1'); if (!h) return '';
+  const c = h.cloneNode(true); c.querySelectorAll('button').forEach(b => b.remove());
+  return c.textContent.trim();
+}
+async function renderHero() {
+  await data();
+  const w = where();
+  let html = '', key = '';
+  place = null;
+  if (w.kind === 'globe') {
+    key = 'globe';
+    html = eyebrow([['Terroir Atlas']]) + `<h2>The world of wine</h2><p class="sub">${CN.size} countries, ${fmt(REG.length)} wine areas, ${fmt([...TILED.values()].reduce((s, l) => s + l.length, 0))} in 3D</p>`;
+  } else if (w.kind === 'c') {
+    const c = CN.get(w.id); if (!c) return;
+    key = 'c' + w.id;
+    const n = REG.filter(r => r.c === w.id).length, n3 = (TILED.get(w.id) || []).length;
+    const xy = centre(w.id); if (xy) place = { iso: w.id, lon: xy[0], lat: xy[1], name: c.name };
+    html = eyebrow([['Terroir Atlas', '#/'], ...(c.local && c.local !== c.name ? [[c.local]] : [])]) + `<h2>${esc(c.name)}</h2>
+      <p class="sub">${fmt(n)} wine area${n === 1 ? '' : 's'}${n3 ? `, ${fmt(n3)} in 3D` : ''}</p>${place ? '<p class="lt"></p>' : ''}`;
+  } else if (w.kind === 'r') {
+    const r = BY.get(w.id); if (!r) return;
+    key = 'r' + w.id;
+    const chain = []; for (let p = BY.get(r.parent); p && chain.length < 3; p = BY.get(p.parent)) chain.unshift([nameOf(p), `#/r/${p.id}`]);
+    const c = CN.get(r.c);
+    if (r.xy) place = { iso: r.c, lon: r.xy[0], lat: r.xy[1], name: nameOf(r) };
+    const sub = [r.lvl, r.en && r.en !== nameOf(r) ? r.en : null, r.alt && r.alt !== nameOf(r) ? r.alt : null].filter(Boolean).slice(0, 2).join(' · ');
+    html = eyebrow([[c?.name || r.c, `#/c/${r.c}`], ...chain]) + `<h2>${esc(nameOf(r))}</h2>${sub ? `<p class="sub">${esc(sub)}</p>` : ''}${place ? '<p class="lt"></p>' : ''}`;
+  } else {
+    const t = sheetTitle() || document.title.replace(/ · Terroir Atlas$/, '');
+    key = 'p' + w.id + t;
+    const kind = w.kind === 'g' ? 'Grape' : w.id === '#/fav' ? 'Your list' : w.id === '#/f' ? 'Find' : w.id === '#/x' ? 'Side by side' : w.id === '#/help' ? 'Guide' : '';
+    html = eyebrow([['Terroir Atlas', '#/'], ...(kind ? [[kind]] : [])]) + `<h2>${esc(t || 'Terroir Atlas')}</h2>`;
+  }
+  if (key !== heroKey) {
+    heroKey = key; hero.innerHTML = html;
+    hero.classList.remove('swap'); void hero.offsetWidth; if (!reducedMotion()) hero.classList.add('swap');
+  }
+  tick(); measure();
+  renderPlaces(w); railState(w);
+}
+function tick() {
+  const lt = hero.querySelector('.lt');
+  if (lt && place) {
+    const k = localClock(place.iso, place.lon, place.lat);
+    lt.innerHTML = `${k.exact ? 'Local time' : 'Sun time'} <b>${k.text}</b>`;
+  }
+  stand();
+}
+setInterval(tick, 15000);
+function measure() {
+  const b = hero.offsetTop + hero.offsetHeight + 14;
+  root.style.setProperty('--hero-b', `${Math.round(b)}px`);
+}
+
+$('#toolbar').classList.add('gl');
+// ---------------------------------------------------------------- one glass tool rail
+const rail = Object.assign(document.createElement('div'), { id: 'rail', className: 'gl' });
+rail.setAttribute('role', 'toolbar'); rail.setAttribute('aria-label', 'Tools'); rail.setAttribute('aria-orientation', 'vertical');
+stage.appendChild(rail);
+const win = $('#btn-window');
+if (win) { win.className = 'icon-btn'; win.setAttribute('title', 'Window view'); }
+const about = $('#btn-about');
+about.innerHTML = '<svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2.2"/><circle cx="9" cy="17" r="2.2"/></svg>';
+about.setAttribute('aria-label', 'Settings, guide and credits'); about.title = 'Settings';
+$('#btn-fav').title = 'Favourites'; $('#btn-filter').title = 'Find and compare';
+rail.append($('#btn-fav'), $('#btn-filter'));
+if (win) rail.append(document.createElement('hr'), win);
+rail.append(document.createElement('hr'), about);
+rail.querySelectorAll('hr')[1].className = 'always';
+function railState(w) {
+  $('#btn-fav').toggleAttribute('aria-current', false); $('#btn-filter').toggleAttribute('aria-current', false);
+  if (w.id === '#/fav') $('#btn-fav').setAttribute('aria-current', 'page');
+  if (w.id === '#/f' || w.id === '#/x') $('#btn-filter').setAttribute('aria-current', 'page');
+}
+
+// ---------------------------------------------------------------- places as round photos
+const dock = Object.assign(document.createElement('div'), { id: 'dock' });
+dock.innerHTML = '<nav id="places" class="gl" aria-label="Places"></nav>';
+stage.appendChild(dock);
+const places = dock.firstChild;
+let placesKey = '';
+function item(o) {
+  const img = o.img ? `<img src="${thumb(o.img)}" alt="" loading="lazy" decoding="async">` : `<i class="ph" aria-hidden="true">${esc((o.label || '?').trim()[0] || '?')}</i>`;
+  return `<a href="${o.href}"${o.cur ? ' aria-current="page"' : ''} class="${o.ov ? 'ov' : ''}" title="${esc(o.title || o.label)}">${img}${o.n ? `<i class="n" aria-label="${o.n} areas">${o.n}</i>` : ''}<span>${esc(o.label)}</span></a>`;
+}
+const regItem = (r, cur) => item({ href: `#/r/${r.id}`, img: r.tile, label: nameOf(r), cur, n: kidsTiled(r) || 0, ov: kidsTiled(r) > 0, title: `${nameOf(r)}, ${r.lvl}` });
+function renderPlaces(w) {
+  const key = w.kind === 'globe' ? 'g' : w.kind === 'c' ? 'c' + w.id : w.kind === 'r' ? 'r' + w.id : 'p';
+  if (key === placesKey) return; placesKey = key;
+  let html = '';
+  if (w.kind === 'globe') {
+    html = [...TILED.entries()].sort((a, b) => b[1].length - a[1].length)
+      .map(([iso, l]) => item({ href: `#/c/${iso}`, img: FACE.get(iso), label: CN.get(iso)?.name || iso, n: l.length, ov: true })).join('');
+  } else if (w.kind === 'c' || w.kind === 'r') {
+    const r = w.kind === 'r' ? BY.get(w.id) : null, iso = r ? r.c : w.id, l = TILED.get(iso) || [];
+    const top = l.filter(x => !x.parent || !BY.get(x.parent)?.tile);
+    html = item({ href: `#/c/${iso}`, img: FACE.get(iso), label: CN.get(iso)?.name || iso, cur: !r, ov: true, n: l.length });
+    if (!r) html += (top.length ? '<i class="gap" aria-hidden="true"></i>' : '') + top.slice(0, 48).map(x => regItem(x)).join('');
+    else {
+      const par = BY.get(r.parent);
+      if (par) html += '<i class="gap" aria-hidden="true"></i>' + regItem(par);
+      html += (par ? '' : '<i class="gap" aria-hidden="true"></i>') + regItem(r, true);
+      const kids = (r.kids || []).map(k => BY.get(k)).filter(k => k?.tile).sort((a, b) => a.rk - b.rk);
+      if (kids.length) html += `<div class="kids" role="group" aria-label="Inside ${esc(nameOf(r))}">${kids.slice(0, 30).map(k => regItem(k)).join('')}</div>`;
+      const sibs = (par ? (par.kids || []).map(k => BY.get(k)) : top).filter(x => x?.tile && x.id !== r.id).sort((a, b) => a.rk - b.rk);
+      if (sibs.length) html += '<i class="gap" aria-hidden="true"></i>' + sibs.slice(0, 30).map(x => regItem(x)).join('');
+    }
+  }
+  places.innerHTML = html;
+  dock.hidden = !html;
+  requestAnimationFrame(() => {
+    const cur = places.querySelector('[aria-current="page"]');
+    places.scrollLeft = cur ? cur.offsetLeft - (places.clientWidth - cur.offsetWidth) / 2 : 0;
+    edges(); placeDock();
+  });
+}
+places.addEventListener('error', e => {
+  const im = e.target; if (im.tagName !== 'IMG') return;
+  const ph = document.createElement('i'); ph.className = 'ph'; ph.setAttribute('aria-hidden', 'true');
+  ph.textContent = (im.parentElement.textContent.trim()[0] || '?'); im.replaceWith(ph);
+}, true);
+function edges() {
+  const o = places.scrollWidth > places.clientWidth + 2;
+  places.classList.toggle('ovl', o && places.scrollLeft > 4);
+  places.classList.toggle('ovr', o && places.scrollLeft < places.scrollWidth - places.clientWidth - 4);
+}
+places.addEventListener('scroll', edges, { passive: true });
+// a mouse wheel scrolls the strip sideways
+places.addEventListener('wheel', e => { if (Math.abs(e.deltaY) > Math.abs(e.deltaX)) { places.scrollLeft += e.deltaY; e.preventDefault(); } }, { passive: false });
+
+/** On phones the photos float just above the bottom sheet, and step aside when the sheet is pulled up. */
+function placeDock() {
+  const st = stage.getBoundingClientRect(), sr = sheet.getBoundingClientRect();
+  const overlay = getComputedStyle(sheet).position === 'fixed' && !body.classList.contains('stand');
+  const b = overlay ? Math.max(12, Math.round(st.bottom - sr.top + 10)) : 12;
+  root.style.setProperty('--dock-b', `${b}px`);
+  const tall = overlay && (sheet.classList.contains('expanded') || sr.top - st.top < hero.offsetTop + hero.offsetHeight + dock.offsetHeight + 20);
+  dock.classList.toggle('off', tall);
+  root.style.setProperty('--dock-h', `${dock.hidden ? 0 : dock.offsetHeight}px`);
+  edges();
+}
+let follow = 0;
+function followSheet() { // track the sheet while it animates between heights
+  const t0 = performance.now(); cancelAnimationFrame(follow);
+  const step = () => { placeDock(); if (performance.now() - t0 < 600) follow = requestAnimationFrame(step); };
+  step();
+}
+new ResizeObserver(followSheet).observe(sheet);
+new MutationObserver(followSheet).observe(sheet, { attributes: true, attributeFilter: ['class'] });
+addEventListener('resize', () => { measure(); followSheet(); });
+
+// ---------------------------------------------------------------- follow the page
+let pend = 0;
+const refresh = () => { cancelAnimationFrame(pend); pend = requestAnimationFrame(() => renderHero().catch(e => console.warn('look', e))); };
+addEventListener('hashchange', refresh);
+new MutationObserver(refresh).observe($('#crumbs'), { childList: true });
+new MutationObserver(() => { if (where().kind === 'page' || where().kind === 'g') refresh(); }).observe($('#sheet-body'), { childList: true });
+document.fonts?.ready.then(() => { measure(); placeDock(); });
+refresh();
+
+// ---------------------------------------------------------------- the glass catches the light where the pointer is
+let lp = 0;
+addEventListener('pointermove', e => {
+  if (lp) return;
+  lp = requestAnimationFrame(() => {
+    lp = 0;
+    const x = e.clientX / innerWidth, y = e.clientY / innerHeight;
+    root.style.setProperty('--lx', `${Math.round(x * 100)}%`); root.style.setProperty('--ly', `${Math.round(y * 100)}%`);
+    root.style.setProperty('--la', `${Math.round(Math.atan2(y - .5, x - .5) * 180 / Math.PI + 90)}deg`);
+  });
+}, { passive: true });
+
+// ---------------------------------------------------------------- hide controls when the map is left alone
+let idleT = 0;
+function idle() {
+  clearTimeout(idleT); body.classList.remove('idle');
+  if (!S.rest) return;
+  idleT = setTimeout(() => { if (!document.querySelector('dialog[open]') && !body.classList.contains('immersive')) body.classList.add('idle'); }, 7000);
+}
+for (const ev of ['pointerdown', 'pointermove', 'keydown', 'wheel', 'touchstart']) addEventListener(ev, () => { if (S.rest) idle(); }, { passive: true });
+
+// ---------------------------------------------------------------- keep the screen on
+let lock = null;
+async function wake() {
+  const want = !!S.wake && document.visibilityState === 'visible';
+  try {
+    if (want && !lock && navigator.wakeLock) { lock = await navigator.wakeLock.request('screen'); lock.addEventListener('release', () => { lock = null; }); }
+    else if (!want && lock) { await lock.release(); lock = null; }
+  } catch (e) { lock = null; }
+}
+document.addEventListener('visibilitychange', wake);
+
+// ---------------------------------------------------------------- stand view: a clock card on the flat half
+const sc = Object.assign(document.createElement('section'), { id: 'standC' });
+sc.setAttribute('aria-label', 'Local time');
+body.appendChild(sc);
+function stand() {
+  if (!body.classList.contains('stand')) return;
+  const p = place;
+  const tz = p ? timeZone(p.iso, p.lon, p.lat) : undefined;
+  const k = p ? localClock(p.iso, p.lon, p.lat) : { text: new Intl.DateTimeFormat('en-GB', { hour: '2-digit', minute: '2-digit' }).format(new Date()), exact: true };
+  let day = '';
+  try { day = new Intl.DateTimeFormat('en-GB', { weekday: 'long', day: 'numeric', month: 'long', ...(tz ? { timeZone: tz } : {}) }).format(new Date()); } catch (e) { /* zone */ }
+  sc.innerHTML = `<p class="eb">${p ? (k.exact ? 'Local time' : 'Sun time') : 'Your time'}${p && CN.get(p.iso) ? ` · ${esc(CN.get(p.iso).name)}` : ''}</p>
+    <div class="tm">${k.text}</div><p class="pl2">${esc(p ? p.name : 'Terroir Atlas')}</p><p class="dt">${esc(day)}</p>`;
+}
+new MutationObserver(() => { stand(); measure(); followSheet(); }).observe(body, { attributes: true, attributeFilter: ['class'] });
+
+// ---------------------------------------------------------------- unfold reveal: the place opens as a round photo
+const iris = Object.assign(document.createElement('div'), { id: 'iris' });
+iris.setAttribute('aria-hidden', 'true');
+body.appendChild(iris);
+let irisT = 0;
+new MutationObserver(() => {
+  if (!stage.classList.contains('unfold') || !S.iris || reducedMotion() || !REG) return;
+  const w = where();
+  const r = w.kind === 'r' ? BY.get(w.id) : null, iso = r ? r.c : w.kind === 'c' ? w.id : null;
+  const t = r?.tile || (iso && FACE.get(iso)); if (!t) return;
+  iris.innerHTML = `<figure><img src="${thumb(t)}" alt=""></figure><div class="it"><p class="eb">${esc(r ? CN.get(r.c)?.name || '' : 'Terroir Atlas')}</p><h2>${esc(r ? nameOf(r) : CN.get(iso)?.name || '')}</h2></div>`;
+  iris.classList.remove('on'); void iris.offsetWidth; iris.classList.add('on');
+  clearTimeout(irisT); irisT = setTimeout(() => iris.classList.remove('on'), 2000);
+}).observe(stage, { attributes: true, attributeFilter: ['class'] });
+
+// ---------------------------------------------------------------- Settings: a sheet of tiles
+const IC = {
+  look: '<path d="M12 3a9 9 0 1 0 0 18z" fill="currentColor"/><circle cx="12" cy="12" r="9"/>',
+  mode: '<path d="M4 6.5C6.5 5 9.5 5 12 6.5 14.5 5 17.5 5 20 6.5V18c-2.5-1.5-5.5-1.5-8 0-2.5-1.5-5.5-1.5-8 0z"/><path d="M12 6.5V18"/>',
+  rest: '<path d="M2.5 12s3.5-6.5 9.5-6.5S21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="2.8"/><path d="M4 20 20 4"/>',
+  wake: '<circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/>',
+  clear: '<rect x="3.5" y="5" width="17" height="14" rx="4"/><path d="M7 15l4-6M11 16l5-7"/>',
+  clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/>',
+  stand: '<path d="M5 3.5h14v9H5z"/><path d="M3 20.5 5 12.5h14l2 8z"/>',
+  iris: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 3v4.5M21 12h-4.5M12 21v-4.5M3 12h4.5"/>',
+};
+const NOTE = {
+  look: 'Appearance: System follows your device; Light and Dark stay as chosen.',
+  mode: 'Learning mode: Beginner explains terms as you go; Expert shows the full detail.',
+  rest: 'Hide controls: after a few seconds without a touch, the tools fade so the map fills the screen. Touch to bring them back.',
+  wake: 'Keep screen on: the screen stays awake while the atlas is open.',
+  clear: 'Clear glass: thinner glass, so more of the map shows through.',
+  clock: 'Local time: the time where the region is, under its name.',
+  stand: 'Stand view: half open like a small laptop, the map on the upright half, the time and details on the flat half. On uses it on any wide screen.',
+  iris: 'Unfold reveal: when you open a foldable phone, the place opens as a round photo.',
+};
+const mode = () => app.classList.contains('mode-expert') ? 'expert' : 'beginner';
+function tile(k, label, val, pressed) {
+  return `<button class="tile" type="button" data-look="${k}"${pressed == null ? '' : ` aria-pressed="${pressed}"`}>
+    <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${IC[k]}</svg>
+    <b>${label}</b><small>${val}</small></button>`;
+}
+function tilesHTML() {
+  const tp = themePref(), cap = s => s[0].toUpperCase() + s.slice(1);
+  const onoff = v => v ? 'On' : 'Off';
+  return `<div class="settiles">
+    <p class="eb">Reading</p><div class="tiles">
+      ${tile('look', 'Appearance', cap(tp), null)}${tile('mode', 'Learning mode', cap(mode()), null)}</div>
+    <p class="eb">Screen</p><div class="tiles">
+      ${tile('rest', 'Hide controls', onoff(S.rest), !!S.rest)}${tile('wake', 'Keep screen on', navigator.wakeLock ? onoff(S.wake) : 'Not on this device', !!S.wake)}
+      ${tile('clear', 'Clear glass', onoff(S.clear), !!S.clear)}${tile('clock', 'Local time', onoff(S.clock), !!S.clock)}</div>
+    <p class="eb">Fold</p><div class="tiles">
+      ${tile('stand', 'Stand view', cap(S.stand), S.stand !== 'off')}${tile('iris', 'Unfold reveal', onoff(S.iris), !!S.iris)}</div>
+    <p class="note" aria-live="polite"></p></div>`;
+}
+function injectTiles() {
+  const ab = $('#about-body'); if (!ab || ab.querySelector('.settiles')) return;
+  const h = ab.querySelector('#about-title'); if (!h) return;
+  h.insertAdjacentHTML('beforebegin', '<p class="eb top">Terroir Atlas</p>');
+  h.insertAdjacentHTML('afterend', tilesHTML());
+}
+new MutationObserver(injectTiles).observe($('#about-body'), { childList: true });
+$('#about-body').addEventListener('click', e => {
+  const b = e.target.closest('[data-look]'); if (!b) return;
+  const k = b.dataset.look;
+  if (k === 'look') { const o = ['system', 'light', 'dark']; setTheme(o[(o.indexOf(themePref()) + 1) % 3]); }
+  else if (k === 'mode') document.querySelector(`#mode [data-mode="${mode() === 'expert' ? 'beginner' : 'expert'}"]`)?.click();
+  else if (k === 'stand') S.stand = { auto: 'on', on: 'off', off: 'auto' }[S.stand] || 'auto';
+  else S[k] = S[k] ? 0 : 1;
+  save(); applySettings();
+  const wrap = b.closest('.settiles'), fresh = document.createElement('div'); fresh.innerHTML = tilesHTML();
+  wrap.replaceWith(fresh.firstElementChild);
+  const nb = $(`#about-body [data-look="${k}"]`); nb?.focus();
+  const note = $('#about-body .settiles .note'); if (note) note.textContent = NOTE[k];
+  navigator.vibrate?.(8);
+});
+
+applySettings();
