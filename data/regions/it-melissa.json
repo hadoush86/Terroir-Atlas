@@ -82,7 +82,6 @@
   "permitted": [
    "gaglioppo",
    "greco-nero",
-   "malvasia-bianca",
    "trebbiano-toscano"
   ],
   "unresolved": [
@@ -91,7 +90,7 @@
     "why": "ambiguous: [224, 4201, 4968, 5096, 7266, 9071, 12628, 27238]"
    }
   ],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also names Malvasia bianca without saying which variety, so it could not be matched to one grape. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -108,12 +107,19 @@
     "accessed": "2026-12-13",
     "tier": "official",
     "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0619_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
    }
   ],
   "spec_names": {
    "gaglioppo": "Gaglioppo",
    "greco-nero": "Greco Nero",
-   "malvasia-bianca": "Malvasia Bianca",
    "trebbiano-toscano": "Trebbiano Toscano"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
@@ -130,6 +136,10 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0619_sd0.txt."
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 Base ampelografica 1. I vini a denominazione di origine controllata “Melissa” devono essere ottenuti da uve provenienti da vigneti aventi nell’ambito aziendale le seguenti composizioni ampelografiche: Melissa bianco: Greco bianco dall’80 al 95%; Trebbiano toscano, Malvasia bianca, da soli o congiuntamente dal 5% al 20%. Melissa rosso: Gaglioppo dal 75 al 95%; Greco nero, Greco bianco, Trebbiano toscano e Malvasia bianca, da soli o congiuntamente dal 5% al 25%.",
+   "lang": "it"
   }
  },
  "styles": {

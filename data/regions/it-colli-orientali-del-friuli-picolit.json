@@ -80,40 +80,10 @@
  },
  "grapes": {
   "permitted": [
-   "cividin-bianco",
-   "fleurtai",
-   "friulano",
-   "garganega",
-   "glera",
-   "malvasia-bianca-lunga",
-   "malvasia-di-candia-aromatica",
-   "malvasia-istriana",
-   "manzoni-bianco",
-   "moscato-giallo",
-   "mueller-thurgau-weiss",
-   "palava",
-   "picolit",
-   "pinot-blanc",
-   "ribolla-gialla",
-   "riesling-weiss",
-   "sauvignon-blanc",
-   "sauvignon-kretos",
-   "sauvignon-nepis",
-   "sauvignon-rytos",
-   "sciaglin",
-   "semillon",
-   "silvaner-gruen",
-   "soreli",
-   "ucelut",
-   "verdiso",
-   "verduzzo-friulano",
-   "verduzzo-trevigiano",
-   "viognier",
-   "welschriesling",
-   "vitovska"
+   "picolit"
   ],
   "unresolved": [],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Friuli Venezia Giulia in a minor share, which are not listed here. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -130,40 +100,18 @@
     "accessed": "2026-12-13",
     "tier": "official",
     "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0938_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
    }
   ],
   "spec_names": {
-   "cividin-bianco": "Cividin",
-   "garganega": "Garganega",
-   "glera": "Glera",
-   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
-   "malvasia-di-candia-aromatica": "Malvasia Di Candia Aromatica",
-   "malvasia-istriana": "Malvasia Istriana",
-   "manzoni-bianco": "Manzoni Bianco",
-   "moscato-giallo": "Moscato Giallo",
-   "picolit": "Picolit",
-   "pinot-blanc": "Pinot Bianco",
-   "welschriesling": "Riesling Italico",
-   "riesling-weiss": "Riesling Renano",
-   "sauvignon-blanc": "Sauvignon",
-   "sciaglin": "Sciaglin",
-   "semillon": "Semillon",
-   "silvaner-gruen": "Sylvaner Verde",
-   "friulano": "Tocai Friulano",
-   "ucelut": "Ucelut",
-   "verdiso": "Verdiso",
-   "verduzzo-friulano": "Verduzzo Friulano",
-   "verduzzo-trevigiano": "Verduzzo Trevigiano",
-   "viognier": "Viognier",
-   "fleurtai": "Fleurtai",
-   "mueller-thurgau-weiss": "Mueller Thurgau",
-   "palava": "Palava",
-   "ribolla-gialla": "Ribuele",
-   "sauvignon-kretos": "Sauvignon Kretos",
-   "sauvignon-nepis": "Sauvignon Nepis",
-   "sauvignon-rytos": "Sauvignon Rytos",
-   "soreli": "Soreli",
-   "vitovska": "Vitouska B"
+   "picolit": "Picolit"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [
@@ -176,6 +124,10 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0938_sd0.txt."
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 Base ampelografica 1. La denominazione di origine controllata e garantita «Colli Orientali del Friuli Picolit» e' riservata al vino ottenuto esclusivamente da uve del vitigno «Picolit» provenienti da vitigni aventi, in ambito aziendale, la seguente composizione ampelografica: Picolit per almeno l'85%. 2. Possono concorrere alla produzione di detto vino anche le uve di vitigni a bacca bianca idonee alla coltivazione nella Regione autonoma Friuli-Venezia Giulia in misura non superiore al 15% con esclusione del vitigno Traminer aromatico.(allegato 1).",
+   "lang": "it"
   }
  },
  "styles": {

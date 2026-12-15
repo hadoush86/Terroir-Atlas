@@ -83,43 +83,15 @@
  },
  "grapes": {
   "permitted": [
-   "abrusco",
-   "aglianico",
    "aleatico",
-   "alicante-42205",
-   "barbera-nera",
    "cabernet-franc",
    "cabernet-sauvignon",
-   "calabrese",
    "canaiolo-nero",
-   "carignan-noir",
-   "cesanese-comune",
-   "cesanese-d-affile",
    "ciliegiolo",
-   "cot",
-   "dolcetto",
-   "foglia-tonda",
-   "gaglioppo",
-   "gamay-noir",
-   "grechetto-rosso",
-   "lacrima",
-   "maiolica",
-   "marselan",
    "merlot-noir",
    "montepulciano",
-   "nebbiolo",
    "pinot-noir",
-   "primitivo",
-   "rebo",
-   "refosco-dal-peduncolo-rosso",
-   "sagrantino",
-   "sangiovese",
-   "sciaccarello",
-   "syrah",
-   "tannat",
-   "teroldego",
-   "verdot-petit",
-   "vernaccia-nera"
+   "sangiovese"
   ],
   "unresolved": [
    {
@@ -127,7 +99,7 @@
     "why": "ambiguous: [121, 7136, 7271, 8086, 8478, 9557, 15675, 15685, 22902, 26671]"
    }
   ],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Umbria in a minor share, which are not listed here. It also names Cabernet without saying which variety, so it could not be matched to one grape. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -144,46 +116,26 @@
     "accessed": "2026-12-13",
     "tier": "official",
     "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0847_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
    }
   ],
   "spec_names": {
-   "aglianico": "Aglianico",
-   "alicante-42205": "Alicante",
    "aleatico": "Aléatico",
-   "barbera-nera": "Barbera",
    "cabernet-franc": "Cabernet Franc",
    "cabernet-sauvignon": "Cabernet Sauvignon",
-   "calabrese": "Calabrese",
    "canaiolo-nero": "Canaiolo Nero",
-   "carignan-noir": "Carignano",
-   "cesanese-comune": "Cesanese Comune",
    "ciliegiolo": "Ciliegiolo",
-   "abrusco": "Colorino",
-   "dolcetto": "Dolcetto",
-   "foglia-tonda": "Foglia Tonda",
-   "gaglioppo": "Gaglioppo",
-   "gamay-noir": "Gamay",
-   "grechetto-rosso": "Grechetto Rosso",
-   "lacrima": "Lacrima",
-   "maiolica": "Maiolica",
-   "cot": "Malbech",
-   "sciaccarello": "Mammolo",
    "merlot-noir": "Merlot",
    "montepulciano": "Montepulciano",
-   "nebbiolo": "Nebbiolo",
-   "verdot-petit": "Petit Verdot",
    "pinot-noir": "Pinot Nero",
-   "primitivo": "Primitivo",
-   "sangiovese": "Prugnolo Gentile",
-   "rebo": "Rebo",
-   "refosco-dal-peduncolo-rosso": "Refosco Dal Peduncolo Rosso",
-   "sagrantino": "Sagrantino",
-   "syrah": "Syrah",
-   "tannat": "Tannat",
-   "teroldego": "Teroldego",
-   "vernaccia-nera": "Vernaccia Nera",
-   "cesanese-d-affile": "Cesanese D Affile",
-   "marselan": "Marselan"
+   "sangiovese": "Prugnolo Gentile"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [
@@ -204,6 +156,10 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0847_sd0.txt."
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 Base ampelografica I vini a denominazione di origine controllata “Rosso Orvietano” o “Orvietano Rosso” devono essere ottenuti dalle uve prodotte dai vigneti aventi, nell’ambito aziendale, la seguente composizione ampelografica. Per la tipologia “Rosso Orvietano” o “Orvietano Rosso”: Aleatico, Cabernet Franc, Cabernet Sauvignon, Canaiolo R., Ciliegiolo, Merlot, Montepulciano, Pinot Nero, Sangiovese, da soli o congiuntamente per almeno il 70%. 1 Possono concorrere alla produzione di detto vino altri vitigni a bacca di colore analogo idonei alla coltivazione per la regione Umbria, da soli o congiuntamente nella misura massima del 30%, iscritti nel registro nazionale delle varietà di vite per uve da vino approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. I vini a denominazione di origine controllata “Rosso Orvietano” o “Orvietano Rosso” con la specificazione di uno dei vitigni indicati all’ art. 1, devono essere ottenuti dalle uve provenienti dai corrispondenti vitigni presenti, nell’ambito aziendale, per almeno l’85%. Possono concorrere alla produzione dei predetti vini altri vitigni a bacca di colore analogo idonei alla coltivazione per la regione Umbria, da soli o congiuntamente nella misura massima del 15%. Per la produzione del vino Cabernet possono concorrere, congiuntamente o disgiuntamente, le uve delle varietà di vitigno Cabernet franc e Cabernet sauvignon.",
+   "lang": "it"
   }
  },
  "styles": {

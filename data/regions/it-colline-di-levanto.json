@@ -80,38 +80,14 @@
  },
  "grapes": {
   "permitted": [
-   "albana-bianca",
    "albarola",
-   "albarossa",
-   "alicante-42205",
-   "barbera-nera",
-   "barsaglina",
    "bosco",
-   "cabernet-franc",
-   "cabernet-sauvignon",
-   "canaiolo-nero",
    "ciliegiolo",
-   "dolcetto",
-   "genovese",
-   "greco",
-   "lumassina",
-   "malvasia-bianca-lunga",
-   "merlot-noir",
-   "muscat-a-petits-grains-blancs",
-   "pollera-nera",
-   "rollo",
-   "rossese-bianco",
-   "ruzzese",
    "sangiovese",
-   "sauvignon-blanc",
-   "syrah",
-   "tibouren",
-   "trebbiano-toscano",
-   "vermentino",
-   "vermentino-nero"
+   "vermentino"
   ],
   "unresolved": [],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Liguria in a minor share, which are not listed here. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -128,38 +104,22 @@
     "accessed": "2026-12-13",
     "tier": "official",
     "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0354_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
    }
   ],
   "spec_names": {
-   "albana-bianca": "Albana",
    "albarola": "Albarola",
-   "albarossa": "Albarossa",
-   "alicante-42205": "Alicante",
-   "barbera-nera": "Barbera",
-   "barsaglina": "Barsaglina",
    "bosco": "Bosco",
-   "cabernet-franc": "Cabernet Franc",
-   "cabernet-sauvignon": "Cabernet Sauvignon",
-   "canaiolo-nero": "Canaiolo Nero",
    "ciliegiolo": "Ciliegiolo",
-   "dolcetto": "Dolcetto",
-   "greco": "Greco",
-   "lumassina": "Lumassina",
-   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
-   "merlot-noir": "Merlot",
-   "muscat-a-petits-grains-blancs": "Moscato Bianco",
    "vermentino": "Pigato",
-   "pollera-nera": "Pollera Nera",
-   "rollo": "Rollo",
-   "rossese-bianco": "Rossese Bianco",
-   "tibouren": "Rossese",
-   "sangiovese": "Sangiovese",
-   "sauvignon-blanc": "Sauvignon",
-   "syrah": "Syrah",
-   "trebbiano-toscano": "Trebbiano Toscano",
-   "vermentino-nero": "Vermentino Nero",
-   "ruzzese": "Ruzzese",
-   "genovese": "Scimiscia'"
+   "sangiovese": "Sangiovese"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [
@@ -176,6 +136,10 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0354_sd0.txt."
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 Base ampelografica I vini della Denominazione di Origine Controllata “Riviera Ligure di Ponente” devono essere ottenuti dalle uve provenienti da vitigni inseriti tra quelli “idonei alla coltivazione” per la Regione Liguria iscritti nel Registro Nazionale delle varieta' di vite per le uve da vino approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. La denominazione di origine controllata “Colline di Levanto” è riservata ai vini ottenuti dalle uve provenienti dai vigneti aventi nell'ambito aziendale, la seguente composizione dei vitigni: “Colline di Levanto” bianco: Vermentino: minimo 40%; Albarola: minimo 20%; Bosco: minimo 5%; 1 possono concorrere alla produzione di detto vino, fino ad un massimo del 35%, altri vitigni a bacca bianca, idonei alla coltivazione nell’ambito della Regione Liguria, iscritti nel Registro Nazionale delle varietà di vite per uve da vino approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. “Colline di Levanto” Vermentino: Vermentino: minimo 85%; possono concorrere altri vitigni a bacca analoga, idonei alla coltivazione dalla Regione Liguria, fino ad un massimo del 15%. “Colline di Levanto” rosso e novello: Sangiovese: minimo 30%; Ciliegiolo: minimo 20%; possono concorrere alla produzione di detto vino, fino ad un massimo del 50%, altri vitigni a bacca rossa, idonei alla coltivazione nell’ambito della Regione Liguria, iscritti nel Registro Nazionale delle varietà di vite per uve da vino approvato con D.M. 7 maggio e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare.",
+   "lang": "it"
   }
  },
  "styles": {

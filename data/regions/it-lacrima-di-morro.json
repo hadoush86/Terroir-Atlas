@@ -83,36 +83,10 @@
  },
  "grapes": {
   "permitted": [
-   "abrusco",
-   "alicante-42205",
-   "ancellotta",
-   "barbera-nera",
-   "cabernet-franc",
-   "cabernet-sauvignon",
-   "canaiolo-nero",
-   "carignan-noir",
-   "ciliegiolo",
-   "foglia-tonda",
-   "gaglioppo",
-   "lacrima",
-   "maiolica",
-   "malbo-gentile",
-   "merlot-noir",
-   "montepulciano",
-   "pinot-noir",
-   "prugnolino-medio",
-   "rebo",
-   "refosco-dal-peduncolo-rosso",
-   "sagrantino",
-   "sangiovese",
-   "syrah",
-   "teroldego",
-   "terrano",
-   "verdot-petit",
-   "vernaccia-nera"
+   "lacrima"
   ],
   "unresolved": [],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Marche in a minor share, which are not listed here. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -129,36 +103,18 @@
     "accessed": "2026-12-13",
     "tier": "official",
     "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0431_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
    }
   ],
   "spec_names": {
-   "alicante-42205": "Alicante",
-   "ancellotta": "Ancellotta",
-   "barbera-nera": "Barbera",
-   "cabernet-franc": "Cabernet Franc",
-   "cabernet-sauvignon": "Cabernet Sauvignon",
-   "canaiolo-nero": "Canaiolo Nero",
-   "carignan-noir": "Carignano",
-   "ciliegiolo": "Ciliegiolo",
-   "abrusco": "Colorino",
-   "foglia-tonda": "Foglia Tonda",
-   "gaglioppo": "Gaglioppo",
-   "lacrima": "Lacrima",
-   "maiolica": "Maiolica",
-   "malbo-gentile": "Malbo Gentile",
-   "merlot-noir": "Merlot",
-   "montepulciano": "Montepulciano",
-   "verdot-petit": "Petit Verdot",
-   "pinot-noir": "Pinot Nero",
-   "rebo": "Rebo",
-   "refosco-dal-peduncolo-rosso": "Refosco Dal Peduncolo Rosso",
-   "sagrantino": "Sagrantino",
-   "sangiovese": "Sangiovese",
-   "syrah": "Syrah",
-   "teroldego": "Teroldego",
-   "terrano": "Terrano",
-   "prugnolino-medio": "Vernaccia Nera Grossa",
-   "vernaccia-nera": "Vernaccia Nera"
+   "lacrima": "Lacrima"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [
@@ -171,6 +127,10 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0431_sd0.txt."
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 Base ampelografica I vini a denominazione d'origine controllata «Lacrima di Morro» o «Lacrima di Morro d'Alba» devono essere ottenuti dalle uve provenienti da vigneti aventi, nell'ambito aziendale, la seguente composizione ampelografica: «Lacrima di Morro» o «Lacrima di Morro d'Alba» (anche nella tipologia superiore e passito): Lacrima minimo 85%, possono concorrere alla produzione di detto vino altri vitigni a bacca nera, non aromatizzati, idonei alla coltivazione nella regione Marche fino ad un massimo del 15%.",
+   "lang": "it"
   }
  },
  "styles": {

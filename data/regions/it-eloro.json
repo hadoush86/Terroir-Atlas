@@ -80,39 +80,11 @@
  },
  "grapes": {
   "permitted": [
-   "aglianico",
-   "alicante-42205",
-   "alicante-henri-bouschet",
-   "ancellotta",
-   "ansonica",
-   "barbera-nera",
-   "cabernet-franc",
-   "cabernet-sauvignon",
-   "calabrese",
-   "carignan-noir",
-   "catanese-nero",
-   "catarratto-bianco-comune",
-   "ciliegiolo",
-   "cot",
    "frappato-di-vittoria",
-   "gaglioppo",
-   "magliocco-dolce",
-   "merlot-noir",
-   "mondeuse-noire",
-   "montepulciano",
-   "nerello-mascalese",
-   "nocera",
-   "perricone",
-   "pinot-noir",
-   "sangiovese",
-   "syrah",
-   "tannat",
-   "tempranillo-tinto",
-   "verdot-petit",
-   "korinthiaki-mavro"
+   "perricone"
   ],
   "unresolved": [],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 1 name in that list could not be matched to a variety in the atlas: CALABRESE O NERO D'AVOLA.",
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Sicilia in a minor share, which are not listed here. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -129,39 +101,19 @@
     "accessed": "2026-12-13",
     "tier": "official",
     "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0778_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
    }
   ],
   "spec_names": {
-   "aglianico": "Aglianico",
-   "alicante-henri-bouschet": "Alicante Bouschet",
-   "alicante-42205": "Alicante",
-   "ancellotta": "Ancellotta",
-   "ansonica": "Ansonica",
-   "barbera-nera": "Barbera",
-   "cabernet-franc": "Cabernet Franc",
-   "cabernet-sauvignon": "Cabernet Sauvignon",
-   "calabrese": "Calabrese",
-   "carignan-noir": "Carignano",
-   "catanese-nero": "Catanese Nero",
-   "catarratto-bianco-comune": "Catarratto Bianco Comune",
-   "ciliegiolo": "Ciliegiolo",
    "frappato-di-vittoria": "Frappato",
-   "gaglioppo": "Gaglioppo",
-   "cot": "Malbech",
-   "merlot-noir": "Merlot",
-   "mondeuse-noire": "Mondeuse",
-   "montepulciano": "Montepulciano",
-   "magliocco-dolce": "Nerello Cappuccio",
-   "nerello-mascalese": "Nerello Mascalese",
-   "nocera": "Nocera",
-   "perricone": "Perricone",
-   "verdot-petit": "Petit Verdot",
-   "pinot-noir": "Pinot Nero",
-   "sangiovese": "Sangiovese",
-   "syrah": "Syrah",
-   "tannat": "Tannat",
-   "tempranillo-tinto": "Tempranillo",
-   "korinthiaki-mavro": "Corinto Nero N"
+   "perricone": "Perricone"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [
@@ -178,7 +130,11 @@
   },
   "principal_unresolved": [
    "CALABRESE O NERO D'AVOLA"
-  ]
+  ],
+  "proportion_rules": {
+   "text": "Articolo 2 Base ampelografica La denominazione di origine controllata “Eloro” è riservata ai vini rossi e rosati, ottenuti da uve provenienti da vigneti aventi, nell’ambito aziendale, almeno il 90% dei vitigni Nero d’Avola, Frappato e Pignatello, da soli o congiuntamente. Possono concorrere le uve provenienti da altri vitigni idonei alla coltivazione nella regione Sicilia. La denominazione di origine controllata “Eloro” può essere seguita da una specificazione dei seguenti vitigni: Nero d’Avola, Frappato e Pignatello, se i vini sono ottenuti da uve provenienti per almeno il 90% dal corrispondente vitigno. Possono concorrere le uve provenienti da altri vitigni, purché idonei alla coltivazione nella regione Sicilia. La denominazione di origine controllata “Eloro” con la menzione della sottozona “Pachino” è riservata al vino rosso ottenuto da uve provenienti per almeno l’80% dal vitigno Nero d’Avola e per la rimanente percentuale da uve provenienti dai vitigni Frappato e/o Pignatello. 1",
+   "lang": "it"
+  }
  },
  "styles": {
   "eu_categories": [

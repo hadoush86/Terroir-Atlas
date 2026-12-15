@@ -80,7 +80,6 @@
  },
  "grapes": {
   "permitted": [
-   "bianco-d-alessano",
    "bombino-nero",
    "chardonnay-blanc",
    "malvasia-bianca-lunga",
@@ -94,7 +93,7 @@
    "trebbiano-toscano"
   ],
   "unresolved": [],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -111,10 +110,17 @@
     "accessed": "2026-12-13",
     "tier": "official",
     "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0551_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
    }
   ],
   "spec_names": {
-   "bianco-d-alessano": "Bianco D'Alessano",
    "bombino-nero": "Bombino Nero",
    "chardonnay-blanc": "Chardonnay",
    "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
@@ -149,6 +155,10 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0551_sd0.txt."
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 Base ampelografica I vini DOC “Lizzano” devono essere ottenuti da uve provenienti da vigneti aventi, nell’ambito aziendale, la seguente composizione varietale: “Lizzano” Rosso e Rosato: Negroamaro dal 60 all’80%, Montepulciano, Sangiovese, Bombino nero, Pinot nero, da soli o congiuntamente sino ad un massimo del 40%. Possono inoltre concorrere le uve dei vitigni: Malvasia nera di Brindisi e/o di Lecce fino ad un massimo del 10%. “Lizzano” Bianco: Trebbiano toscano dal 40 al 60% Chardonnay e/o Pinot bianco almeno il 30%. Possono inoltre concorrere le uve presenti nei vigneti dei vitigni: Malvasia lunga bianca massimo 10%, Sauvignon e/o Bianco d’Alessano con un massimo del 25%. 1 “Lizzano” Negroamaro: Negroamaro minimo 85%. Possono inoltre concorrere le uve dei vitigni: Malvasia nera di Brindisi e/o di Lecce, Montepulciano, Sangiovese, Pinot nero, da soli o congiuntamente fino ad un massimo del 15%. “Lizzano” Malvasia Nera: Malvasia nera di Brindisi e/o di Lecce almeno 85%. Possono inoltre concorrere le uve dei vitigni: Negroamaro, Montepulciano, Sangiovese, Pinot nero, da soli o congiuntamente fino ad massimo del 15%.",
+   "lang": "it"
   }
  },
  "styles": {

@@ -83,38 +83,10 @@
  },
  "grapes": {
   "permitted": [
-   "ancellotta",
-   "barbera-nera",
-   "cabernet-carbon",
-   "cabernet-cortis",
-   "cabernet-eidos",
-   "cabernet-franc",
-   "cabernet-sauvignon",
-   "cabernet-volos",
-   "carmenere",
-   "cavrara",
-   "corbina",
-   "cot",
-   "julius",
-   "manzoni-moscato",
-   "marselan",
-   "marzemina-nera-bastarda",
-   "marzemino",
-   "merlot-kanthus",
-   "merlot-khorus",
-   "merlot-noir",
-   "pinot-noir",
-   "prior",
-   "raboso-piave",
-   "raboso-veronese",
-   "refosco-dal-peduncolo-rosso",
-   "regent",
-   "syrah",
-   "turchetta",
-   "verdot-petit"
+   "raboso-piave"
   ],
   "unresolved": [],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in the province of Padova in a minor share, which are not listed here. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -131,38 +103,18 @@
     "accessed": "2026-12-13",
     "tier": "official",
     "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0467_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
    }
   ],
   "spec_names": {
-   "ancellotta": "Ancellotta",
-   "barbera-nera": "Barbera",
-   "cabernet-franc": "Cabernet Franc",
-   "cabernet-sauvignon": "Cabernet Sauvignon",
-   "cavrara": "Cavrara",
-   "corbina": "Corbina",
-   "cot": "Malbech",
-   "manzoni-moscato": "Manzoni Moscato",
-   "marzemina-nera-bastarda": "Marzemina Grossa",
-   "marzemino": "Marzemino",
-   "merlot-noir": "Merlot",
-   "verdot-petit": "Petit Verdot",
-   "pinot-noir": "Pinot Nero",
-   "raboso-piave": "Raboso Piave",
-   "raboso-veronese": "Raboso Veronese",
-   "refosco-dal-peduncolo-rosso": "Refosco Dal Peduncolo Rosso",
-   "regent": "Regent",
-   "syrah": "Syrah",
-   "turchetta": "Turchetta",
-   "cabernet-carbon": "Cabernet Carbon",
-   "cabernet-cortis": "Cabernet Cortis",
-   "cabernet-eidos": "Cabernet Eidos",
-   "cabernet-volos": "Cabernet Volos",
-   "carmenere": "Carmenere",
-   "julius": "Julius",
-   "marselan": "Marselan",
-   "merlot-kanthus": "Merlot Kanthus",
-   "merlot-khorus": "Merlot Khorus",
-   "prior": "Prior"
+   "raboso-piave": "Raboso Piave"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [
@@ -175,6 +127,10 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0467_sd0.txt."
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 1. I vini della denominazione di origine controllata e garantita “Bagnoli Friularo” o \"Friularo di Bagnoli\", devono essere ottenuti dalle uve provenienti dai vigneti aventi, in ambito aziendale, la seguente composizione ampelografica: - Raboso Piave in misura non inferiore al 90%. - altri vitigni a frutto a bacca rossa, idonei alla coltivazione nella provincia di Padova, in misura non superiore al 10%.",
+   "lang": "it"
   }
  },
  "styles": {

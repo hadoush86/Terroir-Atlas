@@ -109,7 +109,7 @@
     "why": "ambiguous: [8057, 8186]"
    }
   ],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 1 name in that list could not be matched to a variety in the atlas: Riesling Italico.",
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also names Cabernet, Malvasia, Moscato rosa and Riesling without saying which variety, so they could not be matched to one grape. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -126,6 +126,14 @@
     "accessed": "2026-12-13",
     "tier": "official",
     "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0959_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
    }
   ],
   "spec_names": {
@@ -147,8 +155,7 @@
    "schioppettino": "Schioppettino",
    "friulano": "Tocai Friulano",
    "gewuerztraminer": "Traminer Aromatico",
-   "verduzzo-friulano": "Verduzzo Friulano",
-   "muscat-a-petits-grains-roses": "Moscato Rosa Rs"
+   "verduzzo-friulano": "Verduzzo Friulano"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [
@@ -182,7 +189,11 @@
   },
   "principal_unresolved": [
    "Riesling Italico B"
-  ]
+  ],
+  "proportion_rules": {
+   "text": "Articolo 2 Base ampelografica La denominazione di origine controllata «Friuli Isonzo» o «Isonzo del Friuli» con la specificazione di una delle seguenti indicazioni di vitigno: Chardonnay; Malvasia (da Malvasia istriana); Moscato giallo; Pinot bianco Pinot grigio; Riesling (da Riesling renano); Riesling italico; Sauvignon; Friulano; Traminer aromatico; Verduzzo friulano; Cabernet (da Cabernet franc e/o Cabernet sauvignon); Cabernet franc; Cabernet sauvignon; Franconia; Merlot; Moscato rosa; Pignolo; Pinot nero; Refosco dal peduncolo rosso; Schioppettino, e' riservata ai vini ottenuti dalle uve dei vigneti costituiti dai corrispondenti vitigni. La denominazione di origine controllata «Friuli Isonzo» o «Isonzo del Friuli» seguita dalla specificazione «bianco» e' riservata ai vini ottenuti da uve a bacca bianca e relativi mosti e vini, elencati nel precedente elenco di indicazioni di vitigno, esclusa la varieta' «Moscato giallo». La denominazione di origine controllata «Friuli Isonzo» o «Isonzo del Friuli» seguita dalla specificazione «rosso» e riservata al vino ottenuto dalle uve di vitigni a bacca rossa e relativi mosti e vini, elencati nel precedente elenco di indicazioni di vitigno, esclusa la varieta' «Moscato rosa». La denominazione di origine controllata «Friuli Isonzo» o «Isonzo del Friuli», seguita dalla specificazione «rosato» e' riservata al vino ottenuto dalle uve di vitigni a bacca rossa, elencati nel precedente elenco di indicazioni di vitigno esclusa la varieta' «Moscato rosa» o dalla vinificazione di un coacervo di uve rosse e bianche anche separatamente, escluse le varieta' aromatiche. Nella produzione del vino a denominazione di origine controllata «Friuli Isonzo» o «Isonzo del Friuli» Cabernet possono concorrere, disgiuntamente o congiuntamente, le uve dei vitigni Cabernet franc e Cabernet sauvignon. La denominazione di origine controllata «Friuli Isonzo» o «Isonzo del Friuli» seguita dalla specificazione «vendemmia tardiva» e' riservata al vino ottenuto dalle uve di Friulano, Sauvignon, Verduzzo friulano, Pinot bianco, Chardonnay, Malvasia istriana, vinificate in purezza o in uvaggio tra loro dopo aver subito un appassimento naturale e vendemmiate tardivamente. Nella tipologia Chardonnay «spumante» e' consentita l'aggiunta di uve di Pinot nero, aventi diritto alla denominazione di cui all'art. 1, fino ad un massimo del 15 % del totale. 3",
+   "lang": "it"
+  }
  },
  "styles": {
   "eu_categories": [

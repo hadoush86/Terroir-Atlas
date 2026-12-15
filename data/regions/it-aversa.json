@@ -80,27 +80,7 @@
  },
  "grapes": {
   "permitted": [
-   "bellone",
-   "biancolella",
-   "bombino-bianco",
-   "caprettone",
-   "catalanesca",
-   "coda-di-volpe-bianca",
-   "fiano",
-   "forastera",
-   "greco",
-   "lagorthi",
-   "montonico-bianco",
-   "muscat-a-petits-grains-blancs",
-   "pallagrello-bianco",
-   "pinot-blanc",
-   "ragusano",
-   "riesling-weiss",
-   "san-lunardo",
-   "silvaner-gruen",
-   "trebbiano-toscano",
-   "veltliner-gruen",
-   "welschriesling"
+   "ragusano"
   ],
   "unresolved": [
    {
@@ -108,7 +88,7 @@
     "why": "ambiguous homonym in VIVC: FALANGHINA BENEVENTANA (24584); FALANGHINA FLEGREA (4049)"
    }
   ],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in the provinces of Caserta and Napoli in a minor share, which are not listed here. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -125,30 +105,18 @@
     "accessed": "2026-12-13",
     "tier": "official",
     "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0238_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
    }
   ],
   "spec_names": {
-   "ragusano": "Asprinio Bianco",
-   "bellone": "Bellone",
-   "biancolella": "Biancolella",
-   "bombino-bianco": "Bombino Bianco",
-   "coda-di-volpe-bianca": "Coda Di Volpe Bianca",
-   "fiano": "Fiano",
-   "forastera": "Forastera",
-   "greco": "Greco",
-   "montonico-bianco": "Montonico Bianco",
-   "muscat-a-petits-grains-blancs": "Moscato Bianco",
-   "pallagrello-bianco": "Pallagrello Bianco",
-   "pinot-blanc": "Pinot Bianco",
-   "welschriesling": "Riesling Italico",
-   "riesling-weiss": "Riesling Renano",
-   "silvaner-gruen": "Sylvaner Verde",
-   "trebbiano-toscano": "Trebbiano Toscano",
-   "veltliner-gruen": "Veltliner",
-   "lagorthi": "Verdeca",
-   "caprettone": "Caprettone",
-   "catalanesca": "Catalanesca",
-   "san-lunardo": "S. Lunardo"
+   "ragusano": "Asprinio Bianco"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [
@@ -161,6 +129,10 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0238_sd0.txt."
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 Base ampelografica Il vino a denominazione di origine controllata “Aversa” Asprinio deve essere ottenuto da uve provenienti da vigneti aventi, in ambito aziendale, la seguente composizione varietale: Asprinio minimo 85%; Possono concorrere alla produzione di detto vino le uve di altri vitigni a bacca bianca, non aromatici, idonei alla coltivazione per le rispettive province di Caserta e di Napoli, da soli o congiuntamente, fino ad un massimo del 15%. Il vino a denominazione di origine controllata “Aversa” Asprinio spumante deve essere ottenuto da uve provenienti da vigneti aventi, in ambito aziendale, la seguente composizione varietale: Asprinio minimo 100%; 1",
+   "lang": "it"
   }
  },
  "styles": {

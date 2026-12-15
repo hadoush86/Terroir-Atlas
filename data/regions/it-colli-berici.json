@@ -95,7 +95,7 @@
    "sauvignon-blanc"
   ],
   "unresolved": [],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in the province of Vicenza in a minor share, which are not listed here. It also names Cabernet without saying which variety, so it could not be matched to one grape. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -112,6 +112,14 @@
     "accessed": "2026-12-13",
     "tier": "official",
     "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0450_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
    }
   ],
   "spec_names": {
@@ -152,6 +160,10 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0450_sd0.txt."
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 Base ampelografica 1. I vini a denominazione di origine controllata “Colli Berici” con uno dei seguenti riferimenti Tai (da uve Tocai friulano), Garganego/a (da uve Garganega), Sauvignon, Pinot bianco, Pinot nero, Pinot grigio, Chardonnay, Manzoni bianco, Merlot, Tai rosso (da uve Tocai rosso), Cabernet Sauvignon, Cabernet Franc e Carmenère, devono essere ottenuti da uve provenienti dai corrispondenti vitigni per almeno l’85%. Possono concorrere, fino a un massimo del 15%, le uve di altri vitigni di colore analogo, idonei alla coltivazione per la provincia di Vicenza. 2. Per la produzione del vino Cabernet possono concorrere, congiuntamente o disgiuntamente, le uve delle varietà Cabernet Franc, Cabernet Sauvignon e Carmenère. 3. Il vino a denominazione di origine controllata “Colli Berici” bianco (anche in versione superiore, spumante e passito) è ottenuto dalle uve, dai mosti e dai vini, delle seguenti varietà, provenienti dai vigneti di un unico ambito aziendale, nella seguente composizione: - Garganega per almeno il 30% fino ad un massino del 60%; - Sauvignon dal 20% al 50%; - altre varietà a bacca bianca, non aromatiche, provenienti da varietà autorizzate alla coltivazione per la provincia di Vicenza, fino ad un massimo del 50%. 4. Il vino a denominazione di origine controllata \"Colli Berici\" spumante (metodo classico) è ottenuto da uve, delle seguenti varietà, provenienti dai vigneti di un unico ambito aziendale, nella seguente composizione: - Chardonnay per almeno il 50%; - Pinot bianco, Pinot nero, congiuntamente o disgiuntamente fino a un massimo del 50%. 5. Il vino a denominazione di origine controllata “Colli Berici” rosso (anche in versione superiore e riserva) è ottenuto dalle uve, dai mosti e dai vini delle seguenti varietà, provenienti dai vigneti di un unico ambito aziendale, nella seguente composizione: - Merlot per almeno il 50% fino ad un massimo del 65%; - Tai Rosso almeno il 20%; - Pinot nero, Cabernet Franc, Cabernet Sauvignon e Carmenère congiuntamente o disgiuntamente fino ad un massimo del 30%. - altre uve a bacca rossa diverse dalle precedenti, non aromatiche, provenienti da varietà autorizzate alla coltivazione per la provincia di Vicenza, fino al 15%. 6. I vini a denominazione di origine controllata “Colli Berici Barbarano” rosso o “Colli Berici Barbarano” (anche in versione riserva e spumante) devono essere ottenuti dalle uve Tai rosso (Tocai rosso) provenienti dai vigneti di un unico ambito aziendale ubicati nei territori di cui all’articolo 3 lettera B). 7. La base ampelografica dei vigneti già iscritti allo schedario viticolo della D.O.C. dei vini «Colli Berici» per le tipologie “rosso” e “bianco”, di cui al disciplinare da ultimo modificato con il DM 07.03.2014, deve essere adeguata alle disposizioni di cui ai commi 3 e 5 entro la decima vendemmia riferita alla data di entrata in vigore del presente disciplinare di produzione. 2",
+   "lang": "it"
   }
  },
  "styles": {

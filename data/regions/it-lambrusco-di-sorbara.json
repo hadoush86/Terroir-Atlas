@@ -80,20 +80,11 @@
  },
  "grapes": {
   "permitted": [
-   "lambrusca-di-alessandria",
-   "lambrusco-a-foglia-frastagliata",
-   "lambrusco-barghi",
    "lambrusco-di-sorbara",
-   "lambrusco-grasparossa",
-   "lambrusco-maestri",
-   "lambrusco-marani",
-   "lambrusco-montericco",
-   "lambrusco-oliva",
-   "lambrusco-salamino",
-   "lambrusco-viadanese"
+   "lambrusco-salamino"
   ],
   "unresolved": [],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -110,20 +101,19 @@
     "accessed": "2026-12-13",
     "tier": "official",
     "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0332_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
    }
   ],
   "spec_names": {
-   "lambrusca-di-alessandria": "Lambrusca Di Alessandria",
-   "lambrusco-a-foglia-frastagliata": "Lambrusco A Foglia Frastagliata",
-   "lambrusco-barghi": "Lambrusco Barghi",
    "lambrusco-di-sorbara": "Lambrusco Di Sorbara",
-   "lambrusco-grasparossa": "Lambrusco Grasparossa",
-   "lambrusco-maestri": "Lambrusco Maestri",
-   "lambrusco-marani": "Lambrusco Marani",
-   "lambrusco-montericco": "Lambrusco Montericco",
-   "lambrusco-oliva": "Lambrusco Oliva",
-   "lambrusco-salamino": "Lambrusco Salamino",
-   "lambrusco-viadanese": "Lambrusco Viadanese"
+   "lambrusco-salamino": "Lambrusco Salamino"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [
@@ -137,6 +127,10 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0332_sd0.txt."
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 Base ampelografica La denominazione di origine controllata «Lambrusco di Sorbara» è riservata ai vini spumanti e ai vini frizzanti ottenuti dalle uve provenienti dai vigneti aventi, in ambito aziendale, la seguente composizione 1 Ministero dell'agricoltura, della sovranità alimentare e delle foreste DIPARTIMENTO DELLA SOVRANITA’ ALIMENTARE E DELL’IPPICA DIREZIONE GENERALE PER LA PROMOZIONE DELLA QUALITÀ AGROALIMENTARE UFFICIO PQA I ampelografica: Lambrusco di Sorbara: minimo 60%, Lambrusco Salamino: massimo 40%; altri Lambruschi, da soli o congiuntamente fino a un massimo del 15%.",
+   "lang": "it"
   }
  },
  "styles": {

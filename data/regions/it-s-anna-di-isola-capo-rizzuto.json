@@ -82,8 +82,6 @@
   "permitted": [
    "gaglioppo",
    "magliocco-dolce",
-   "malvasia-bianca",
-   "malvasia-nera-di-brindisi",
    "nerello-mascalese",
    "nocera"
   ],
@@ -97,7 +95,7 @@
     "why": "ambiguous: [7264, 7271, 7272, 7273, 9557, 41789]"
    }
   ],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 1 name in that list could not be matched to a variety in the atlas: Greco Bianco.",
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also names Greco bianco, Malvasia bianca and Malvasia nera without saying which variety, so they could not be matched to one grape. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -114,12 +112,18 @@
     "accessed": "2026-12-13",
     "tier": "official",
     "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0629_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
    }
   ],
   "spec_names": {
    "gaglioppo": "Gaglioppo",
-   "malvasia-bianca": "Malvasia Bianca",
-   "malvasia-nera-di-brindisi": "Malvasia Nera Di Brindisi",
    "magliocco-dolce": "Nerello Cappuccio",
    "nerello-mascalese": "Nerello Mascalese",
    "nocera": "Nocera"
@@ -143,7 +147,11 @@
   },
   "principal_unresolved": [
    "Greco Bianco"
-  ]
+  ],
+  "proportion_rules": {
+   "text": "Articolo 2 Base ampelografica 1. I vini a denominazione di origine controllata “S. Anna di Isola Capo Rizzuto”, rosso e rosato, devono essere ottenuti da uve provenienti da vigneti aventi nell’ambito aziendale le seguenti composizioni ampelografiche: Gaglioppo dal 40% al 60% ; Nocera, Nerello mascalese, Nerello cappuccio, Malvasia nera, Malvasia bianca e Greco bianco da soli o congiuntamente, dal 40% al 60% con una presenza massima dei vitigni a bacca bianca non superiore al 35% del totale.",
+   "lang": "it"
+  }
  },
  "styles": {
   "eu_categories": [

@@ -81,29 +81,14 @@
  "grapes": {
   "permitted": [
    "aglianico",
-   "aglianicone",
-   "ancellotta",
    "barbera-nera",
-   "biancolella",
-   "cabernet-sauvignon",
    "coda-di-volpe-bianca",
    "fiano",
-   "forastera",
-   "greco",
-   "lagorthi",
-   "lambrusco-maestri",
    "malvasia-bianca-di-candia",
-   "merlot-noir",
-   "montepulciano",
-   "muscat-a-petits-grains-blancs",
    "piedirosso",
-   "pinot-noir",
-   "primitivo",
-   "ragusano",
    "sangiovese",
    "sciascinoso",
-   "trebbiano-toscano",
-   "uva-di-troia"
+   "trebbiano-toscano"
   ],
   "unresolved": [
    {
@@ -111,7 +96,7 @@
     "why": "ambiguous homonym in VIVC: FALANGHINA BENEVENTANA (24584); FALANGHINA FLEGREA (4049)"
    }
   ],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in the province of Benevento in a minor share, which are not listed here. It also names Falanghina, Greco and Moscato without saying which variety, so they could not be matched to one grape. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -128,34 +113,26 @@
     "accessed": "2026-12-13",
     "tier": "official",
     "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0281_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
    }
   ],
   "spec_names": {
    "aglianico": "Aglianico",
-   "aglianicone": "Aglianicone",
-   "ancellotta": "Ancellotta",
-   "ragusano": "Asprinio Bianco",
    "barbera-nera": "Barbera",
-   "biancolella": "Biancolella",
-   "cabernet-sauvignon": "Cabernet Sauvignon",
    "coda-di-volpe-bianca": "Coda Di Volpe Bianca",
    "fiano": "Fiano",
-   "forastera": "Forastera",
-   "greco": "Greco",
-   "lambrusco-maestri": "Lambrusco Maestri",
    "malvasia-bianca-di-candia": "Malvasia Bianca Di Candia",
-   "merlot-noir": "Merlot",
-   "montepulciano": "Montepulciano",
-   "muscat-a-petits-grains-blancs": "Moscato Bianco",
    "piedirosso": "Piedirosso",
-   "pinot-noir": "Pinot Nero",
-   "primitivo": "Primitivo",
    "sangiovese": "Sangiovese",
    "sciascinoso": "Sciascinoso",
-   "trebbiano-toscano": "Trebbiano Toscano",
-   "uva-di-troia": "Uva Di Troia",
-   "lagorthi": "Verdeca",
-   "falanghina-flegrea": "FALANGHINA B."
+   "trebbiano-toscano": "Trebbiano Toscano"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [
@@ -178,6 +155,10 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0281_sd0.txt."
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 Base ampelografica 2.1) Le denominazioni d'origine controllata di cui all'art. 1 sono riservate ai vini, con o senza specificazione della sottozona, ottenuti da uve provenienti da vigneti aventi, nell’ambito aziendale, la seguente composizione varietale: « Sannio » bianco, bianco frizzante: Trebbiano toscano e Malvasia (bianca di Candia), da soli o congiuntamente, minimo 50%; per la restante parte possono concorrere altri vitigni a bacca bianca idonei alla coltivazione nell’ambito della provincia di Benevento, da soli o congiuntamente fino ad un massimo del 50%, iscritti nel registro nazionale delle varietà di vite per uve da vino approvato con D.M. 7 maggio 2004, pubblicato nella Gazzetta Ufficiale n° 242 del 14 ottobre 2004, e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. «Sannio» rosso, rosso superiore, rosso riserva, rosso frizzante, rosato, rosato frizzante, novello: Sangiovese: min. 50%; per la restante parte possono concorrere altri vitigni a bacca nera idonei alla coltivazione nell’ambito della provincia di Benevento, da soli o congiuntamente fino ad un massimo del 50%, iscritti nel registro nazionale delle varietà di vite per uve da vino approvato con D.M. 7 maggio 2004, pubblicato nella Gazzetta Ufficiale n° 242 del 14 ottobre 2004, e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. 2.2) La denominazione di origine controllata «Sannio» seguita dalla specificazione di vitigno e tipologia, con o senza specificazione della sottozona : Coda di volpe, Coda di volpe Passito, Coda di volpe spumante e spumante di qualità, Fiano, Fiano Passito, Fiano spumante e spumante di qualità, Greco, Greco Passito, Greco spumante e spumante di qualità, Moscato, Moscato Passito, Moscato spumante e spumante di qualità, Aglianico, Aglianico riserva, Aglianico Passito, Aglianico novello, Aglianico spumante e spumante di qualità, Aglianico rosato, Aglianico spumante e spumante di qualità rosato, Barbera, Barbera Passito, Barbera spumante e spumante di qualità, Piedirosso, Piedirosso Passito, Piedirosso spumante e spumante di qualità, Sciascinoso, Sciascinoso Passito, Sciascinoso spumante e spumante di qualità, è riservata ai vini ottenuti da uve provenienti da vigneti composti, nell’ambito aziendale, dal rispettivo vitigno per almeno l’85%; per la restante parte possono concorrere alla produzione di detti vini, da sole o congiuntamente, le uve a bacca di colore analogo provenienti da vitigni idonei alla coltivazione nell’ambito della provincia di Benevento, da soli o congiuntamente fino ad un massimo del 15%. 2.3) «Sannio» Aglianico-Piedirosso e Aglianico-Piedirosso rosato, con o senza specificazione della sottozona: Aglianico e Piedirosso congiuntamente, purché la varietà minoritaria sia presente per almeno il 40 %. 2.4) La denominazione di origine controllata «Sannio», seguita dalla specificazione del vitigno e dalla menzione spumante e spumante di qualità, con o senza specificazione della sottozona, è riservata al vino spumante e spumante di qualità ottenuto, con il metodo della rifermentazione in autoclave. 2.5) La denominazione di origine controllata «Sannio», seguita dalla specificazione del vitigno e dalla menzione spumante di qualità metodo classico, con o senza specificazione della sottozona, è riservata al vino spumante di qualità ottenuto, con il metodo della rifermentazione in bottiglia. 2.6) La denominazione di origine controllata «Sannio», seguita dalla menzione spumante e spumante di qualità, con o senza specificazione della sottozona, è riservata al vino spumante ottenuto, con il metodo di rifermentazione in autoclave da uve provenienti da vigneti composti, nell’ambito aziendale, dai vitigni Aglianico e/o Falanghina, da soli o congiuntamente, minimo 70%; per la restante parte possono concorrere alla produzione di detti vini, da sole o congiuntamente, le uve provenienti da vitigni idonei alla coltivazione nell’ambito della provincia di Benevento, da soli o congiuntamente fino ad un massimo del 30% ed iscritti nel Registro Nazionale delle varietà di vite per uve da vino, approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. 2.7) La denominazione di origine controllata «Sannio», seguita dalla menzione spumante di qualità metodo classico, con o senza specificazione della sottozona, è riservata al vino spumante ottenuto, con il metodo della rifermentazione in bottiglia, da uve provenienti da vigneti composti, nell’ambito aziendale, dai vitigni Aglianico e/o Falanghina, da soli o congiuntamente, minimo 70%; per la restante parte possono concorrere alla produzione di detti vini, da sole o congiuntamente, le uve a bacca di colore analogo provenienti da vitigni idonei alla coltivazione nell’ambito della provincia di Benevento, da soli o congiuntamente fino ad un massimo del 30% ed iscritti nel Registro Nazionale delle varietà di vite per uve da vino, approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare.",
+   "lang": "it"
   }
  },
  "styles": {

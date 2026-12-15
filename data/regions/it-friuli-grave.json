@@ -96,7 +96,7 @@
    "verduzzo-friulano"
   ],
   "unresolved": [],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also names Cabernet and Riesling without saying which variety, so they could not be matched to one grape. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -113,6 +113,14 @@
     "accessed": "2026-12-13",
     "tier": "official",
     "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0954_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
    }
   ],
   "spec_names": {
@@ -155,6 +163,10 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0954_sd0.txt."
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 Base ampelografica La denominazione di origine controllata “Friuli” Grave con la specificazione di una delle seguenti indicazioni di vitigno: - Chardonnay anche nelle tipologie frizzante, spumante e superiore; - Pinot bianco anche nelle tipologie frizzante, spumante e superiore; - Pinot grigio anche nella tipologia superiore; - Riesling (da Riesling renano) anche nella tipologia superiore; - Sauvignon anche nella tipologia superiore; - Friulano anche nella tipologia superiore; - Traminer aromatico anche nella tipologia superiore; - Verduzzo friulano anche nelle tipologie frizzante e superiore; 2 - Cabernet (da Cabernet franc e/o Cabernet sauvignon e/o Carmenere) anche nella tipologia superiore; - Cabernet franc anche nella tipologia superiore; - Cabernet sauvignon anche nella tipologia superiore; - Merlot anche nella tipologia superiore; - Pinot nero anche nelle tipologie superiore e Spumante; - Refosco dal peduncolo rosso anche nella tipologia superiore; è riservata ai vini provenienti dalle uve dei corrispondenti vitigni per un minimo del 95%, salvo quanto previsto dall’art. 5 relativo al “taglio migliorativo”. La denominazione di origine controllata “Friuli” Grave seguita dalla specificazione “Bianco” è riservata ai vini ottenuti da uve delle varietà a bacca bianca previste dal disciplinare di produzione, con esclusione del Traminer aromatico. La denominazione di origine controllata “Friuli” Grave seguita dalla specificazione “Rosso” è riservata ai vini ottenuti da uve delle varietà a bacca nera previste dal disciplinare di produzione. La denominazione di origine controllata “Friuli” Grave seguita dalla specificazione “Rosato” è riservata ai vini ottenuti dalle uve a bacca nera previste dal disciplinare di produzione. La denominazione di origine controllata “Friuli” Grave seguita dalla specificazione “Novello” è riservata al vino ottenuto con uve, mosti delle varietà a bacca nera previste dal disciplinare di produzione. Nella produzione del vino a denominazione di origine controllata “Friuli” Grave Cabernet possono concorrere, congiuntamente o disgiuntamente, le uve delle tipologie Cabernet franc, Cabernet sauvignon e Carmenere.",
+   "lang": "it"
   }
  },
  "styles": {

@@ -80,34 +80,11 @@
  },
  "grapes": {
   "permitted": [
-   "albana-bianca",
-   "albarola",
-   "ansonica",
-   "biancone",
-   "clairette-blanche",
-   "durella",
-   "fiano",
-   "grechetto-bianco",
-   "greco",
-   "malvasia-bianca-lunga",
-   "manseng-petit-blanc",
-   "manzoni-bianco",
-   "marsanne",
-   "nocchianello-peloso-a-spiga-di-granturco",
-   "orpicchio",
-   "pinot-blanc",
-   "riesling-weiss",
-   "rollo",
-   "roussanne",
    "sauvignon-blanc",
-   "semillon",
-   "trebbiano-toscano",
-   "verdea",
-   "verdicchio-bianco",
-   "vermentino",
    "vernaccia-di-san-gimignano",
-   "viognier",
-   "welschriesling"
+   "bruni-54",
+   "malvasia-istriana",
+   "mueller-thurgau-weiss"
   ],
   "unresolved": [
    {
@@ -119,7 +96,7 @@
     "why": "ambiguous: [12953, 12963, 22304, 22710, 25001]"
    }
   ],
-  "note": "Every variety the product specification permits. Which of them are the main grapes, and any blending rules, are not read from the specification yet.",
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Toscana in a minor share, which are not listed here. It also names Malvasia, Riesling and Traminer without saying which variety, so they could not be matched to one grape. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -128,39 +105,25 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
    }
   ],
   "spec_names": {
-   "albana-bianca": "Albana",
-   "albarola": "Albarola",
-   "ansonica": "Ansonica",
-   "biancone": "Biancone",
-   "clairette-blanche": "Clairette",
-   "durella": "Durella",
-   "fiano": "Fiano",
-   "grechetto-bianco": "Grechetto",
-   "greco": "Greco",
-   "rollo": "Livornese Bianca",
-   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
-   "manzoni-bianco": "Manzoni Bianco",
-   "marsanne": "Marsanne",
-   "orpicchio": "Orpicchio",
-   "manseng-petit-blanc": "Petit Manseng",
-   "pinot-blanc": "Pinot Bianco",
-   "welschriesling": "Riesling Italico",
-   "riesling-weiss": "Riesling Renano",
-   "roussanne": "Roussanne",
    "sauvignon-blanc": "Sauvignon",
-   "semillon": "Semillon",
-   "trebbiano-toscano": "Trebbiano Toscano",
-   "verdea": "Verdea",
-   "verdicchio-bianco": "Verdicchio Bianco",
-   "vermentino": "Vermentino",
-   "vernaccia-di-san-gimignano": "Vernaccia Di S. Giminiano",
-   "viognier": "Viognier",
-   "nocchianello-peloso-a-spiga-di-granturco": "Nocchianello Bianco"
+   "vernaccia-di-san-gimignano": "Vernaccia Di S. Giminiano"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "proportion_rules": {
+   "text": "Articolo 2 (Base ampelografica) 2.1 Il vino a DOCG “Vernaccia di San Gimignano” deve essere ottenuto dalle uve provenienti dai vigneti costituiti dal vitigno Vernaccia di San Gimignano. 2.2 Possono concorrere altri vitigni a bacca bianca non aromatici idonei alla coltivazione per la Regione Toscana, fino ad un massimo del 15%. Non è consentito l’impiego dei seguenti vitigni: Traminer, Moscato bianco, Muller Thurgau, Malvasia di Candia, Malvasia Istriana, Incrocio Bruni 54. I vitigni Sauvignon blanc e Riesling possono concorrere, in ogni caso, nella misura massima, da soli o congiuntamente, del 10%.",
+   "lang": "it"
+  }
  },
  "styles": {
   "eu_categories": [

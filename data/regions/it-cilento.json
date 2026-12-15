@@ -81,36 +81,11 @@
  "grapes": {
   "permitted": [
    "aglianico",
-   "aglianicone",
-   "ancellotta",
-   "barbera-nera",
-   "biancolella",
-   "bombino-bianco",
-   "cabernet-sauvignon",
-   "cesanese-comune",
-   "coda-di-volpe-bianca",
-   "fenile",
    "fiano",
-   "forastera",
-   "ginestra",
-   "greco",
-   "lagorthi",
-   "malvasia-bianca",
-   "merlot-noir",
-   "montepulciano",
-   "montonico-bianco",
-   "muscat-a-petits-grains-blancs",
-   "pepella",
    "piedirosso",
-   "pinot-noir",
    "primitivo",
-   "ragusano",
-   "ripolo",
    "sangiovese",
-   "sciascinoso",
-   "tintore",
-   "trebbiano-toscano",
-   "tronto"
+   "trebbiano-toscano"
   ],
   "unresolved": [
    {
@@ -122,7 +97,7 @@
     "why": "ambiguous: [121, 7136, 7271, 8086, 8478, 9557, 15675, 15685, 22902, 26671]"
    }
   ],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in the province of Salerno in a minor share, which are not listed here. It also names Malvasia bianca without saying which variety, so it could not be matched to one grape. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -139,40 +114,23 @@
     "accessed": "2026-12-13",
     "tier": "official",
     "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0243_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
    }
   ],
   "spec_names": {
    "aglianico": "Aglianico",
-   "aglianicone": "Aglianicone",
-   "ancellotta": "Ancellotta",
-   "ragusano": "Asprinio Bianco",
-   "barbera-nera": "Barbera",
-   "biancolella": "Biancolella",
-   "bombino-bianco": "Bombino Bianco",
-   "cabernet-sauvignon": "Cabernet Sauvignon",
-   "cesanese-comune": "Cesanese Comune",
-   "coda-di-volpe-bianca": "Coda Di Volpe Bianca",
-   "fenile": "Fenile",
    "fiano": "Fiano",
-   "forastera": "Forastera",
-   "ginestra": "Ginestra",
-   "greco": "Greco",
-   "malvasia-bianca": "Malvasia Bianca",
-   "merlot-noir": "Merlot",
-   "montepulciano": "Montepulciano",
-   "montonico-bianco": "Montonico Bianco",
-   "muscat-a-petits-grains-blancs": "Moscato Bianco",
-   "pepella": "Pepella",
    "piedirosso": "Piedirosso",
-   "pinot-noir": "Pinot Nero",
    "primitivo": "Primitivo",
-   "ripolo": "Ripolo",
    "sangiovese": "Sangiovese",
-   "sciascinoso": "Sciascinoso",
-   "tintore": "Tintore",
-   "trebbiano-toscano": "Trebbiano Toscano",
-   "tronto": "Tronto",
-   "lagorthi": "Verdeca"
+   "trebbiano-toscano": "Trebbiano Toscano"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [
@@ -190,6 +148,10 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0243_sd0.txt."
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 Base ampelografica Il vino DOC “Cilento” rosso deve essere ottenuto dalle uve provenienti dai seguenti vitigni: Aglianico: 60-75%; Piedirosso e/o Primitivo: 15-20%; Possono concorrere alla produzione di detto vino le uve delle varietà di vitigni idonei alla coltivazione in provincia di Salerno presenti fino a un massimo del 25%. Il vino DOC “Cilento” rosato deve essere ottenuto dalle uve provenienti dai seguenti vitigni: Sangiovese: 70-80%; Aglianico: 10-15%; Primitivo e/o Piedirosso: 10-15%. Possono concorrere alla produzione di detto vino anche le uve delle varietà di vitigni idonei alla coltivazione in provincia di Salerno da soli o congiuntamente presenti nei vigneti fino a un massimo del 10%. 1 Il vino DOC “Cilento” bianco deve essere ottenuto dalle uve provenienti dai seguenti vitigni: Fiano: 60-65%; Trebbiano toscano: 20-30%; Greco bianco e/o Malvasia bianca: 10-15%. Possono concorrere alla produzione di detto vino le uve delle varietà di vitigni idonei alla coltivazione in provincia di Salerno da soli o congiuntamente presenti nei vigneti fino a un massimo del 10%. Il vino DOC “Cilento” Aglianico deve essere ottenuto dalle uve provenienti dai vigneti costituiti dal vitigno Aglianico per almeno l’85%. Possono concorrere alla produzione di detto vino le uve delle varietà di vitigni a bacca nera idonei alla coltivazione in provincia di Salerno da soli o congiuntamente presenti nei vigneti fino a un massimo del 15%. Il vino DOC “Cilento” Fiano deve essere ottenuto dalle uve provenienti dai vigneti costituiti dal vitigno Fiano per almeno l’85%. Possono concorrere alla produzione di detto vino le uve delle varietà di vitigni a bacca bianca non aromatici idonei alla coltivazione in provincia di Salerno da soli o congiuntamente presenti nei vigneti fino a un massimo del 15%. Per le varietà complementari si intendono quelle iscritte nel registro nazionale delle varietà di vite per uve da vino approvato con D.M. 7 maggio 2004, pubblicato nella Gazzetta Ufficiale n° 242 del 14 ottobre 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare.",
+   "lang": "it"
   }
  },
  "styles": {

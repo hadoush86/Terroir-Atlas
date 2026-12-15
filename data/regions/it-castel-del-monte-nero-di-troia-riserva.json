@@ -80,33 +80,7 @@
  },
  "grapes": {
   "permitted": [
-   "aglianico",
-   "aglianicone",
-   "barbera-nera",
-   "bombino-nero",
-   "cabernet-franc",
-   "cabernet-sauvignon",
-   "calabrese",
-   "cinsaut",
-   "cot",
-   "lacrima",
-   "lambrusco-maestri",
-   "malvasia-nera-di-basilicata",
-   "malvasia-nera-di-brindisi",
-   "merlot-noir",
-   "montepulciano",
-   "negro-amaro",
-   "notardomenico",
-   "piedirosso",
-   "pinot-noir",
-   "primitivo",
-   "refosco-dal-peduncolo-rosso",
-   "sangiovese",
-   "somarello-rosso",
-   "susumaniello",
-   "syrah",
-   "uva-di-troia",
-   "verdot-petit"
+   "uva-di-troia"
   ],
   "unresolved": [
    {
@@ -114,7 +88,7 @@
     "why": "not found in VIVC"
    }
   ],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Puglia in a minor share, which are not listed here. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -131,35 +105,17 @@
     "accessed": "2026-12-13",
     "tier": "official",
     "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0538_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
    }
   ],
   "spec_names": {
-   "aglianico": "Aglianico",
-   "aglianicone": "Aglianicone",
-   "barbera-nera": "Barbera",
-   "bombino-nero": "Bombino Nero",
-   "cabernet-franc": "Cabernet Franc",
-   "cabernet-sauvignon": "Cabernet Sauvignon",
-   "calabrese": "Calabrese",
-   "lacrima": "Lacrima",
-   "lambrusco-maestri": "Lambrusco Maestri",
-   "cot": "Malbech",
-   "malvasia-nera-di-basilicata": "Malvasia Nera Di Basilicata",
-   "malvasia-nera-di-brindisi": "Malvasia Nera Di Brindisi",
-   "merlot-noir": "Merlot",
-   "montepulciano": "Montepulciano",
-   "negro-amaro": "Negro Amaro",
-   "notardomenico": "Notardomenico",
-   "cinsaut": "Ottavianello",
-   "verdot-petit": "Petit Verdot",
-   "piedirosso": "Piedirosso",
-   "pinot-noir": "Pinot Nero",
-   "primitivo": "Primitivo",
-   "refosco-dal-peduncolo-rosso": "Refosco Dal Peduncolo Rosso",
-   "sangiovese": "Sangiovese",
-   "somarello-rosso": "Somarello Rosso",
-   "susumaniello": "Susumaniello",
-   "syrah": "Syrah",
    "uva-di-troia": "Uva Di Troia"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
@@ -173,6 +129,10 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0538_sd0.txt."
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 Base ampelografia Il vino a denominazione di origine controllata e garantita “Castel del Monte Nero di Troia Riserva” deve essere ottenuto da uve prodotte dai vigneti aventi nell’ambito aziendale, la seguente composizione ampelografica: Nero di Troia minimo 90%; Possono concorrere alla produzione di detto vino, da sole o congiuntamente, nella misura massima del 10%, anche le uve di altri vitigni a bacca nera non aromatici, idonei alla coltivazione nella regione Puglia per la zona di produzione omogenea “Murgia Centrale”.",
+   "lang": "it"
   }
  },
  "styles": {

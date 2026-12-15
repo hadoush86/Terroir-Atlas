@@ -80,32 +80,7 @@
  },
  "grapes": {
   "permitted": [
-   "aglianico",
-   "aglianicone",
-   "barbera-nera",
-   "bombino-nero",
-   "cabernet-franc",
-   "cabernet-sauvignon",
-   "calabrese",
-   "cinsaut",
-   "cot",
-   "lacrima",
-   "lambrusco-maestri",
-   "malvasia-nera-di-basilicata",
-   "malvasia-nera-di-brindisi",
-   "merlot-noir",
-   "montepulciano",
-   "negro-amaro",
-   "notardomenico",
-   "piedirosso",
-   "pinot-noir",
-   "primitivo",
-   "refosco-dal-peduncolo-rosso",
-   "sangiovese",
-   "susumaniello",
-   "syrah",
-   "uva-di-troia",
-   "verdot-petit"
+   "primitivo"
   ],
   "unresolved": [
    {
@@ -113,7 +88,7 @@
     "why": "not found in VIVC"
    }
   ],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in the province of Taranto in a minor share, which are not listed here. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -130,35 +105,18 @@
     "accessed": "2026-12-13",
     "tier": "official",
     "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0565_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
    }
   ],
   "spec_names": {
-   "aglianico": "Aglianico",
-   "aglianicone": "Aglianicone",
-   "barbera-nera": "Barbera",
-   "bombino-nero": "Bombino Nero",
-   "cabernet-franc": "Cabernet Franc",
-   "cabernet-sauvignon": "Cabernet Sauvignon",
-   "calabrese": "Calabrese",
-   "lacrima": "Lacrima",
-   "lambrusco-maestri": "Lambrusco Maestri",
-   "cot": "Malbech",
-   "malvasia-nera-di-basilicata": "Malvasia Nera Di Basilicata",
-   "malvasia-nera-di-brindisi": "Malvasia Nera Di Brindisi",
-   "merlot-noir": "Merlot",
-   "montepulciano": "Montepulciano",
-   "negro-amaro": "Negro Amaro",
-   "notardomenico": "Notardomenico",
-   "cinsaut": "Ottavianello",
-   "verdot-petit": "Petit Verdot",
-   "piedirosso": "Piedirosso",
-   "pinot-noir": "Pinot Nero",
-   "primitivo": "Primitivo",
-   "refosco-dal-peduncolo-rosso": "Refosco Dal Peduncolo Rosso",
-   "sangiovese": "Sangiovese",
-   "susumaniello": "Susumaniello",
-   "syrah": "Syrah",
-   "uva-di-troia": "Uva Di Troia"
+   "primitivo": "Primitivo"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [
@@ -171,6 +129,10 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0565_sd0.txt."
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 Base ampelografica 1. I vini della Denominazione di Origine Controllata \"Primitivo di Manduria\" devono essere ottenuti dalle uve provenienti dai vigneti aventi, nell'ambito aziendale, la seguente composizione ampelografia: Primitivo: minimo 85%. Possono concorrere, da sole o congiuntamente, alla produzione dei suddetti vini, le uve dei vitigni a bacca nera non aromatici, idonei alla coltivazione nelle province di Taranto e Brindisi, fino a un massimo del 15%. 1",
+   "lang": "it"
   }
  },
  "styles": {

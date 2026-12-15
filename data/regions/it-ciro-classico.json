@@ -48,5 +48,26 @@
    "boundary",
    "all content groups"
   ]
+ },
+ "grapes": {
+  "permitted": [
+   "gaglioppo",
+   "greco-nero"
+  ],
+  "proportion_rules": {
+   "text": "Articolo 2 Base ampelografica 2.1 Il vino a denominazione di origine controllata e garantita “Cirò Classico” deve essere ottenuto da uve provenienti da vigneti aventi nell’ambito aziendale, la seguente composizione ampelografica: Gaglioppo min. 90% possono concorrere, da sole o congiuntamente fino ad un massimo del 10%, le uve a bacca rossa provenienti dalle varietà Magliocco e Greco Nero.",
+   "lang": "it"
+  },
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. Main grapes as the single document lists them.",
+  "sources": [
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
+   }
+  ]
  }
 }

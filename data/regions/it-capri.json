@@ -80,21 +80,8 @@
  },
  "grapes": {
   "permitted": [
-   "aglianico",
-   "aglianicone",
-   "alicante-42205",
-   "ancellotta",
-   "barbera-nera",
    "biancolella",
-   "cabernet-sauvignon",
-   "greco",
-   "merlot-noir",
-   "montepulciano",
-   "piedirosso",
-   "pinot-noir",
-   "primitivo",
-   "sangiovese",
-   "sciascinoso"
+   "piedirosso"
   ],
   "unresolved": [
    {
@@ -102,7 +89,7 @@
     "why": "ambiguous homonym in VIVC: FALANGHINA BENEVENTANA (24584); FALANGHINA FLEGREA (4049)"
    }
   ],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in the province of Napoli in a minor share, which are not listed here. It also names Falanghina and Greco without saying which variety, so they could not be matched to one grape. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -119,25 +106,19 @@
     "accessed": "2026-12-13",
     "tier": "official",
     "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0240_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
    }
   ],
   "spec_names": {
-   "aglianico": "Aglianico",
-   "aglianicone": "Aglianicone",
-   "alicante-42205": "Alicante",
-   "ancellotta": "Ancellotta",
-   "barbera-nera": "Barbera",
    "biancolella": "Biancolella",
-   "cabernet-sauvignon": "Cabernet Sauvignon",
-   "greco": "Greco",
-   "merlot-noir": "Merlot",
-   "montepulciano": "Montepulciano",
-   "sciascinoso": "Olivella Nera",
-   "piedirosso": "Piedirosso",
-   "pinot-noir": "Pinot Nero",
-   "primitivo": "Primitivo",
-   "sangiovese": "Sangiovese",
-   "falanghina-flegrea": "FALANGHINA B."
+   "piedirosso": "Piedirosso"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [
@@ -152,6 +133,10 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0240_sd0.txt."
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 Base ampelografica La Denominazione di Origine Controllata “Capri” Bianco è riservata ai vini provenienti da vigneti composti, nell’ambito aziendale dai vitigni Falanghina e Greco minimo 80% (Falanghina minimo 50%). Possono concorrere alla produzione di detto vino anche le uve provenienti dal vitigno Biancolella idonei alla coltivazione per la provincia di Napoli, fino ad un massimo del 20% ed iscritti nel registro nazionale delle varietà di vite per uve da vino approvato con D.M. 7 maggio 2004, pubblicato nella Gazzetta Ufficiale n° 242 del 14 ottobre 2004, e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. La Denominazione di Origine Controllata “Capri” rosso è riservata ai vini provenienti da vigneti composti, nell’ambito aziendale dai vitigni Piedirosso minimo 80%. Possono concorre alla produzione di detto vino anche le uve a bacca nera, idonei alla coltivazione per la provincia di Napoli, da sole o congiuntamente fino ad un massimo del 20% ed iscritti nel registro nazionale delle varietà di vite per uve da vino approvato con D.M. 7 maggio 2004, pubblicato nella Gazzetta Ufficiale n° 242 del 14 ottobre 2004, e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare.",
+   "lang": "it"
   }
  },
  "styles": {

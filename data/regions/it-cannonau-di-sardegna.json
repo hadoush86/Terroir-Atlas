@@ -80,50 +80,7 @@
  },
  "grapes": {
   "permitted": [
-   "aglianico",
-   "alicante-42205",
-   "alicante-henri-bouschet",
-   "ancellotta",
-   "barbera-nera",
-   "barbera-sarda",
-   "bombino-nero",
-   "bovale",
-   "cabernet-franc",
-   "cabernet-sauvignon",
-   "caddiu",
-   "calabrese",
-   "canaiolo-nero",
-   "carignan-noir",
-   "cot",
-   "croatina",
-   "dolcetto",
-   "fiudedda",
-   "gaglioppo",
-   "garnacha-tinta",
-   "giro-nero",
-   "graciano",
-   "gregu-nieddu",
-   "marzemino",
-   "medrulinu",
-   "merlot-noir",
-   "molinera",
-   "monica-nera",
-   "montepulciano",
-   "nebbiolo",
-   "nera-del-ponte",
-   "nieddera",
-   "nieddu-mannu",
-   "nigheddu-polchinu",
-   "pascale-di-cagliari",
-   "pinot-noir",
-   "primitivo",
-   "procu-nieddu",
-   "refosco-dal-peduncolo-rosso",
-   "saluda-e-passa",
-   "sangiovese",
-   "sciaccarello",
-   "syrah",
-   "teroldego"
+   "garnacha-tinta"
   ],
   "unresolved": [
    {
@@ -139,7 +96,7 @@
     "why": "ambiguous: [121, 7136, 7271, 8086, 8478, 9557, 15675, 15685, 22902, 26671]"
    }
   ],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Sardegna in a minor share, which are not listed here. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -156,53 +113,18 @@
     "accessed": "2026-12-13",
     "tier": "official",
     "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1099_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
    }
   ],
   "spec_names": {
-   "aglianico": "Aglianico",
-   "molinera": "Albaranzeuli Nero",
-   "alicante-henri-bouschet": "Alicante Bouschet",
-   "alicante-42205": "Alicante",
-   "ancellotta": "Ancellotta",
-   "barbera-nera": "Barbera",
-   "barbera-sarda": "Barbera Sarda",
-   "bombino-nero": "Bombino Nero",
-   "bovale": "Bovale",
-   "cabernet-franc": "Cabernet Franc",
-   "cabernet-sauvignon": "Cabernet Sauvignon",
-   "caddiu": "Caddiu",
-   "graciano": "Cagnulari",
-   "calabrese": "Calabrese",
-   "canaiolo-nero": "Canaiolo Nero",
-   "garnacha-tinta": "Cannonau",
-   "carignan-noir": "Carignano",
-   "croatina": "Croatina",
-   "dolcetto": "Dolcetto",
-   "gaglioppo": "Gaglioppo",
-   "giro-nero": "Girò",
-   "cot": "Malbech",
-   "marzemino": "Marzemino",
-   "merlot-noir": "Merlot",
-   "monica-nera": "Monica",
-   "montepulciano": "Montepulciano",
-   "nebbiolo": "Nebbiolo",
-   "nieddera": "Nieddera",
-   "nieddu-mannu": "Nieddu Mannu",
-   "pascale-di-cagliari": "Pascale",
-   "pinot-noir": "Pinot Nero",
-   "primitivo": "Primitivo",
-   "refosco-dal-peduncolo-rosso": "Refosco Dal Peduncolo Rosso",
-   "sangiovese": "Sangiovese",
-   "syrah": "Syrah",
-   "teroldego": "Teroldego",
-   "fiudedda": "Fiudedda",
-   "gregu-nieddu": "Gregu Nieddu",
-   "medrulinu": "Medrulinu",
-   "nera-del-ponte": "Nera Del Ponte",
-   "sciaccarello": "Niedda Carta",
-   "nigheddu-polchinu": "Nigheddu Polchinu",
-   "procu-nieddu": "Procu Nieddu",
-   "saluda-e-passa": "Saluda E Passa"
+   "garnacha-tinta": "Cannonau"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [
@@ -215,6 +137,10 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1099_sd0.txt."
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 Base ampelografica I vini a denominazione di origine controllata “Cannonau di Sardegna” devono essere ottenuti dalle uve prodotte dai vigneti aventi, nell’ambito aziendale, la seguente composizione ampelografica: Cannonau: minimo 85%; 1 possono concorrere altri vitigni di uve a bacca nera, non aromatici, idonei alla coltivazione nella regione Sardegna, iscritti nel registro nazionale delle varietà di vite per uve da vino approvato con D.M. 7 maggio 2004 e successivi aggiornamenti. presenti nei vigneti fino ad un massimo del 15%. I vini a denominazione di origine controllata “Cannonau di Sardegna” aventi la specificazione “classico” devono essere ottenuti dalle uve prodotte dai vigneti aventi, nell’ambito aziendale, la seguente composizione ampelografica: Cannonau: minimo 90%; possono concorrere altri vitigni di uve a bacca nera, non aromatici, idonei alla coltivazione nella regione Sardegna, iscritti nel registro nazionale delle varietà di vite per uve da vino approvato con D.M. 7 maggio 2004 e successivi aggiornamenti presenti nei vigneti fino ad un massimo del 10%.",
+   "lang": "it"
   }
  },
  "styles": {

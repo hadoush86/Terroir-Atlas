@@ -83,24 +83,10 @@
  },
  "grapes": {
   "permitted": [
-   "albarossa",
-   "alicante-42205",
-   "barbera-nera",
-   "barsaglina",
-   "cabernet-franc",
-   "cabernet-sauvignon",
-   "canaiolo-nero",
-   "ciliegiolo",
-   "dolcetto",
-   "merlot-noir",
-   "pollera-nera",
-   "sangiovese",
-   "syrah",
-   "tibouren",
-   "vermentino-nero"
+   "dolcetto"
   ],
   "unresolved": [],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -117,24 +103,18 @@
     "accessed": "2026-12-13",
     "tier": "official",
     "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0356_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
    }
   ],
   "spec_names": {
-   "albarossa": "Albarossa",
-   "alicante-42205": "Alicante",
-   "barbera-nera": "Barbera",
-   "barsaglina": "Barsaglina",
-   "cabernet-franc": "Cabernet Franc",
-   "cabernet-sauvignon": "Cabernet Sauvignon",
-   "canaiolo-nero": "Canaiolo Nero",
-   "ciliegiolo": "Ciliegiolo",
-   "dolcetto": "Dolcetto",
-   "merlot-noir": "Merlot",
-   "pollera-nera": "Pollera Nera",
-   "tibouren": "Rossese",
-   "sangiovese": "Sangiovese",
-   "syrah": "Syrah",
-   "vermentino-nero": "Vermentino Nero"
+   "dolcetto": "Dolcetto"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [
@@ -147,6 +127,10 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0356_sd0.txt."
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 Base ampelografica I vini rossi e «sciac-tra» a denominazione di origine controllata «Pornassio» od «Ormeasco di Pornassio» devono essere ottenuti dalle uve prodotte dai vigneti di vitigno Ormeasco o Dolcetto aventi, nell'ambito aziendale la seguente composizione ampelografica: Ormeasco o Dolcetto percentualmente non inferiore al 95%. Per il complessivo rimanente possono concorrere, fino ad un massimo del 5%, le uve di vitigni a bacca di colore analogo non aromatici, da soli o congiuntamente, comunque inseriti tra quelli “idonei alla coltivazione” per la Regione Liguria.",
+   "lang": "it"
   }
  },
  "styles": {

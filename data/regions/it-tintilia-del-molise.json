@@ -80,21 +80,7 @@
  },
  "grapes": {
   "permitted": [
-   "aglianico",
-   "barbera-nera",
-   "cabernet-franc",
-   "cabernet-sauvignon",
-   "ciliegiolo",
-   "merlot-noir",
-   "montepulciano",
-   "moscato-nero-di-acqui",
-   "negro-amaro",
-   "pinot-noir",
-   "primitivo",
-   "sagrantino",
-   "sangiovese",
-   "syrah",
-   "verdot-petit"
+   "tintilia-del-molise"
   ],
   "unresolved": [
    {
@@ -102,7 +88,7 @@
     "why": "ambiguous homonym in VIVC: CARIGNAN NOIR (2098); TINTILIA DEL MOLISE (26012)"
    }
   ],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in the province of Campobasso in a minor share, which are not listed here. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -119,24 +105,17 @@
     "accessed": "2026-12-13",
     "tier": "official",
     "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0677_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
    }
   ],
   "spec_names": {
-   "aglianico": "Aglianico",
-   "barbera-nera": "Barbera",
-   "cabernet-franc": "Cabernet Franc",
-   "cabernet-sauvignon": "Cabernet Sauvignon",
-   "ciliegiolo": "Ciliegiolo",
-   "merlot-noir": "Merlot",
-   "montepulciano": "Montepulciano",
-   "moscato-nero-di-acqui": "Moscato Nero Di Acqui",
-   "negro-amaro": "Negro Amaro",
-   "verdot-petit": "Petit Verdot",
-   "pinot-noir": "Pinot Nero",
-   "primitivo": "Primitivo",
-   "sagrantino": "Sagrantino",
-   "sangiovese": "Sangiovese",
-   "syrah": "Syrah",
    "tintilia-del-molise": "TINTILIA"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
@@ -150,6 +129,10 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0677_sd0.txt."
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 Base ampelografica 1. I vini a Denominazione di Origine Controllata “Tintilia del Molise” devono essere ottenuti da uve provenienti da vigneti costituiti, nell’ambito aziendale, per almeno il 95% dal vitigno Tintilia. 1 Possono concorrere alla produzione di detti vini anche le uve di altri vitigni non aromatici idonei alla coltivazione nelle province di Campobasso ed Isernia, presenti nei vigneti in ambito aziendale, da soli o congiuntamente, fino a un massimo del 5%. .",
+   "lang": "it"
   }
  },
  "styles": {

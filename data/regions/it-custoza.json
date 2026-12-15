@@ -84,14 +84,13 @@
    "cortese",
    "friulano",
    "garganega",
-   "malvasia-bianca",
    "manzoni-bianco",
    "pinot-blanc",
    "trebbiano-toscano",
    "welschriesling"
   ],
   "unresolved": [],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also names Malvasia and Riesling without saying which variety, so they could not be matched to one grape. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -108,19 +107,25 @@
     "accessed": "2026-12-13",
     "tier": "official",
     "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0468_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
    }
   ],
   "spec_names": {
    "chardonnay-blanc": "Chardonnay",
    "cortese": "Cortese",
    "garganega": "Garganega",
-   "malvasia-bianca": "Malvasia Bianca",
    "manzoni-bianco": "Manzoni Bianco",
    "pinot-blanc": "Pinot Bianco",
    "welschriesling": "Riesling Italico",
    "friulano": "Tocai Friulano",
-   "trebbiano-toscano": "Trebbiano Toscano",
-   "malvasia-bianca-lunga": "MALVASIA BIANCA LUNGA B."
+   "trebbiano-toscano": "Trebbiano Toscano"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [
@@ -141,6 +146,10 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0468_sd0.txt."
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 Il vino a denominazione di origine controllata «Custoza» di cui all’art. 1 devono essere ottenuti dalle uve provenienti dai vigneti aventi, nell'ambito aziendale, la seguente composizione ampelografica: Bianca Fernanda (sinonimo di Cortese B.), Garganega, Trebbiano toscano e Tocai Friulano B., da soli o congiuntamente per un minimo del 70% di cui ciascun singolo vitigno non può superare un massimo del 45%. Possono altresì concorrere alla produzione di detti vini fino ad un massimo del 30% le uve provenienti dai seguenti vitigni a bacca bianca: Malvasia, Riesling (Riesling italico e/o Riesling renano), Pinot bianco, Chardonnay e Incrocio Manzoni 6.013 da soli o congiuntamente.",
+   "lang": "it"
   }
  },
  "styles": {

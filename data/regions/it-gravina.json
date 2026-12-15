@@ -81,21 +81,17 @@
  "grapes": {
   "permitted": [
    "aglianico",
-   "bianco-d-alessano",
    "cabernet-sauvignon",
    "chardonnay-blanc",
    "fiano",
-   "greco",
    "lagorthi",
-   "malvasia-bianca",
-   "malvasia-bianca-lunga",
    "merlot-noir",
    "montepulciano",
    "primitivo",
    "uva-di-troia"
   ],
   "unresolved": [],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also names Greco and Malvasia bianca without saying which variety, so they could not be matched to one grape. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -112,17 +108,21 @@
     "accessed": "2026-12-13",
     "tier": "official",
     "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0550_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
    }
   ],
   "spec_names": {
    "aglianico": "Aglianico",
-   "bianco-d-alessano": "Bianco D'Alessano",
    "cabernet-sauvignon": "Cabernet Sauvignon",
    "chardonnay-blanc": "Chardonnay",
    "fiano": "Fiano",
-   "greco": "Greco",
-   "malvasia-bianca": "Malvasia Bianca",
-   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
    "merlot-noir": "Merlot",
    "montepulciano": "Montepulciano",
    "primitivo": "Primitivo",
@@ -152,6 +152,10 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0550_sd0.txt."
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 Base ampelografica I vini a denominazione di origine controllata “Gravina” devono essere ottenuti dalle uve provenienti dai vigneti aventi, nell’ambito aziendale, la composizione ampelografica appresso specificata: Gravina “bianco”, anche nella tipologia “Gravina” spumante: Greco almeno 50%; Malvasia Bianca e/o Bianca Lunga almeno 20%. Possono concorrere alla produzione di detto vino le uve provenienti dalle varietà di Fiano, Verdeca, Bianco di Alessano e Chardonnay per non oltre il 30%. Gravina “rosso” e “Gravina” “rosato”: Montepulciano almeno 40% Primitivo almeno 20%. Possono concorrere alla produzione di detti vini le uve provenienti dalle varietà di Aglianico, Uva di Troia, Merlot e Cabernet Sauvignon per non oltre il 30%. Gravina “Passito” Malvasia 100%. 1",
+   "lang": "it"
   }
  },
  "styles": {

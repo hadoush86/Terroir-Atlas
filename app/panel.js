@@ -217,6 +217,7 @@ function grapeBlock(r, gn = {}) {
       ${g.spec_names ? '<p class="note">Names as written in the product specification; the international variety name follows in brackets where it differs.</p>' : ''}` : ''}
     ${g?.unresolved?.length ? `<p class="note expert-only">Not yet matched to VIVC: ${g.unresolved.map(u => esc(u.name)).join(', ')}</p>` : ''}
     ${grapeRoles(g)}
+    ${g?.proportion_rules?.lang === 'it' ? `<details class="expert-only"><summary>Grape rules, in the disciplinare's Italian (article 2)</summary><p class="note">${esc(g.proportion_rules.text)}</p></details>` : ''}
     ${g?.note && !g?.roles ? `<p class="note">${esc(g.note)}</p>` : ''}
     ${keyRules(r)}
     ${srcList((g?.sources || []).concat(st?.sources || [], g?.roles_source ? [g.roles_source] : [], st?.rules?.yields_source ? [st.rules.yields_source] : [],
@@ -232,7 +233,7 @@ function grapeRoles(g) {
     .map(([k, lab]) => `${lab} ${names(x[k])}`).join('; ')}</li>`).join('')}</ul>
     ${g.roles_not_in_version?.length ? `<p class="note">Also permitted (role not read from this cahier): ${g.roles_not_in_version.map(id => `<a class="link" href="#/g/${esc(id)}">${esc(g.spec_names?.[id] || id.replace(/-\d+$/, '').replace(/-/g, ' '))}</a>`).join(', ')}.</p>` : ''}
     <p class="note">As the cahier des charges${g.roles_version ? ` homologated on ${esc(g.roles_version)}` : ''} lists them; later amendments may differ. Accessory varieties may only make up a minor share of the vineyard or blend.</p>
-    ${g.proportion_rules ? `<p class="note expert-only">Proportion rules, in the cahier's French: ${esc(g.proportion_rules.text)}</p>` : ''}`;
+    ${g.proportion_rules && g.proportion_rules.lang !== 'it' ? `<p class="note expert-only">Proportion rules, in the cahier's French: ${esc(g.proportion_rules.text)}</p>` : ''}`;
 }
 function yieldRows(ru) {
   return `<dt>Yield</dt><dd>${ru.yields.map(y => `${esc(wineLabel(y.wine_en, y.wine))}: ${y.base_hl_ha} hl/ha${y.ceiling_hl_ha !== y.base_hl_ha ? `, ceiling ${y.ceiling_hl_ha}` : ' (no higher ceiling)'}`).join('; ')}
@@ -364,6 +365,13 @@ function winesBlock(w, gn, r) {
   return out.join('');
 }
 
+// French wine basins (bassins viticoles), annex of Décret n° 2008-1359; codes from data/derived/fr_basins.json
+const FR_BASINS = {
+  'alsace-est': 'Alsace Est', 'aquitaine': 'Aquitaine', 'bourgogne-beaujolais-savoie-jura': 'Bourgogne – Beaujolais – Savoie – Jura',
+  'champagne': 'Champagne', 'charentes-cognac': 'Charentes – Cognac', 'corse': 'Corse', 'languedoc-roussillon': 'Languedoc-Roussillon',
+  'sud-ouest': 'Sud-Ouest', 'val-de-loire-centre': 'Val de Loire – Centre', 'vallee-du-rhone-provence': 'Vallée du Rhône – Provence',
+};
+
 export async function regionSheet(id, meta) {
   const [r, rs, cs, gn, w] = await Promise.all([getJSON(`data/regions/${id}.json`), regions(), countries(), grapeNames(), wineData(id)]);
   const wb = winesBlock(w, gn, r);  // main grapes from the region record take precedence (shown in the glance block)
@@ -386,6 +394,7 @@ export async function regionSheet(id, meta) {
     ${loc.boundary_warning ? `<p class="flag">${esc(loc.boundary_warning)}</p>` : ''}
     ${parent ? `<p>Part of ${regionButton(parent)}</p>` : ''}
     ${kids.length ? `<h2>Sub-regions</h2>${kids.map(k => regionButton(k)).join('')}` : ''}
+    ${me?.bs?.length ? `<p>Wine basin: ${me.bs.map(b => esc(FR_BASINS[b] || b)).join(' and ')}</p><p class="note expert-only">Under the annex of Décret n° 2008-1359 (Journal officiel, 20 December 2008), placed from the départements and cantons the area covers.</p>` : ''}
     ${inside ? `<p>Lies within the official area of ${regionButton(inside)}</p>` : ''}
     ${inner.length ? `<h2>Appellations within this area (${inner.length})</h2>${inner.map(k => regionButton(k)).join('')}
       <p class="note">Found by comparing the officially delimited areas; each is a separate appellation, not a legal sub-region.</p>` : ''}
@@ -501,7 +510,7 @@ function legendBase(layers, meta) {
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v10-4';
+export const APP_VERSION = 'ta-v10-5';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]

@@ -80,39 +80,7 @@
  },
  "grapes": {
   "permitted": [
-   "albana-bianca",
-   "albarola",
-   "ansonica",
-   "biancone",
-   "bruni-54",
-   "clairette-blanche",
-   "durella",
-   "fiano",
-   "grechetto-bianco",
-   "greco",
-   "malvasia-bianca-di-candia",
-   "malvasia-bianca-lunga",
-   "malvasia-istriana",
-   "manseng-petit-blanc",
-   "manzoni-bianco",
-   "marsanne",
-   "mueller-thurgau-weiss",
-   "muscat-a-petits-grains-blancs",
-   "nocchianello-peloso-a-spiga-di-granturco",
-   "orpicchio",
-   "pinot-blanc",
-   "riesling-weiss",
-   "rollo",
-   "roussanne",
-   "sauvignon-blanc",
-   "semillon",
-   "trebbiano-toscano",
-   "verdea",
-   "verdicchio-bianco",
-   "vermentino",
-   "vernaccia-di-san-gimignano",
-   "viognier",
-   "welschriesling"
+   "trebbiano-toscano"
   ],
   "unresolved": [
    {
@@ -124,7 +92,7 @@
     "why": "ambiguous: [12953, 12963, 22304, 22710, 25001]"
    }
   ],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Toscana in a minor share, which are not listed here. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -141,42 +109,18 @@
     "accessed": "2026-12-13",
     "tier": "official",
     "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1337_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
    }
   ],
   "spec_names": {
-   "albana-bianca": "Albana",
-   "albarola": "Albarola",
-   "ansonica": "Ansonica",
-   "biancone": "Biancone",
-   "clairette-blanche": "Clairette",
-   "durella": "Durella",
-   "fiano": "Fiano",
-   "grechetto-bianco": "Grechetto",
-   "greco": "Greco",
-   "bruni-54": "Incrocio Bruni 54",
-   "rollo": "Livornese Bianca",
-   "malvasia-bianca-di-candia": "Malvasia Bianca Di Candia",
-   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
-   "malvasia-istriana": "Malvasia Istriana",
-   "manzoni-bianco": "Manzoni Bianco",
-   "marsanne": "Marsanne",
-   "muscat-a-petits-grains-blancs": "Moscato Bianco",
-   "orpicchio": "Orpicchio",
-   "manseng-petit-blanc": "Petit Manseng",
-   "pinot-blanc": "Pinot Bianco",
-   "welschriesling": "Riesling Italico",
-   "riesling-weiss": "Riesling Renano",
-   "roussanne": "Roussanne",
-   "sauvignon-blanc": "Sauvignon",
-   "semillon": "Semillon",
-   "trebbiano-toscano": "Trebbiano Toscano",
-   "verdea": "Verdea",
-   "verdicchio-bianco": "Verdicchio Bianco",
-   "vermentino": "Vermentino",
-   "vernaccia-di-san-gimignano": "Vernaccia Di S. Giminiano",
-   "viognier": "Viognier",
-   "mueller-thurgau-weiss": "Mueller Thurgau",
-   "nocchianello-peloso-a-spiga-di-granturco": "Nocchianello Bianco"
+   "trebbiano-toscano": "Trebbiano Toscano"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [
@@ -189,6 +133,10 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1337_sd0.txt."
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 (Base ampelografica) 2.1 I vini di cui all’articolo 1 devono essere ottenuti dalle uve prodotte dai vigneti aventi, nell’ambito aziendale, la seguente composizione ampelografica: per la tipologia Bianco: Trebbiano Toscano minimo 60% ; possono concorrere alla produzione di detto vino, per un massimo del 40 %, le uve dei vitigni a bacca bianca, da soli o congiuntamente, idonei alla coltivazione nella Regione Toscana iscritti nel registro nazionale delle varietà di vite per uve da vino approvato con D.M. 7 maggio 2004, pubblicato nella Gazzetta Ufficiale n° 242 del 14 ottobre 2004, e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. Per la tipologia Vin Santo: Trebbiano Toscano minimo 60% ; possono concorrere alla produzione di detto vino, per un massimo del 40 %, le uve dei vitigni a bacca bianca, da soli o congiuntamente, ad esclusione del Moscato Bianco, idonei alla coltivazione nella Regione Toscana iscritti nel registro nazionale delle varietà di vite per uve da vino approvato 1 con D.M. 7 maggio 2004, pubblicato nella Gazzetta Ufficiale n° 242 del 14 ottobre 2004, e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare.",
+   "lang": "it"
   }
  },
  "styles": {

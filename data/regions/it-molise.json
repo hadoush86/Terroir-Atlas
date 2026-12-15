@@ -84,38 +84,17 @@
  "grapes": {
   "permitted": [
    "aglianico",
-   "barbera-nera",
-   "bombino-bianco",
-   "cabernet-franc",
    "cabernet-sauvignon",
    "chardonnay-blanc",
-   "ciliegiolo",
    "fiano",
-   "garganega",
-   "greco",
-   "malvasia-bianca-di-candia",
-   "malvasia-di-candia-aromatica",
    "merlot-noir",
    "montepulciano",
-   "moscato-giallo",
-   "moscato-nero-di-acqui",
    "muscat-a-petits-grains-blancs",
-   "negro-amaro",
    "pinot-blanc",
    "pinot-gris",
    "pinot-noir",
-   "primitivo",
-   "riesling-weiss",
-   "sagrantino",
    "sangiovese",
-   "sauvignon-blanc",
-   "syrah",
-   "trebbiano-modenese",
-   "trebbiano-romagnolo",
-   "trebbiano-toscano",
-   "verdicchio-bianco",
-   "verdot-petit",
-   "welschriesling"
+   "sauvignon-blanc"
   ],
   "unresolved": [
    {
@@ -127,7 +106,7 @@
     "why": "ambiguous homonym in VIVC: CARIGNAN NOIR (2098); TINTILIA DEL MOLISE (26012)"
    }
   ],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 1 name in that list could not be matched to a variety in the atlas: MOSCATO BIANCO.",
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Molise in a minor share, which are not listed here. It also names Falanghina, Greco bianco, Malvasia, Moscato and Trebbiano without saying which variety, so they could not be matched to one grape. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -144,43 +123,29 @@
     "accessed": "2026-12-13",
     "tier": "official",
     "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0575_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
    }
   ],
   "spec_names": {
    "aglianico": "Aglianico",
-   "barbera-nera": "Barbera",
-   "bombino-bianco": "Bombino Bianco",
-   "cabernet-franc": "Cabernet Franc",
    "cabernet-sauvignon": "Cabernet Sauvignon",
    "chardonnay-blanc": "Chardonnay",
-   "ciliegiolo": "Ciliegiolo",
    "fiano": "Fiano",
-   "garganega": "Garganega",
-   "greco": "Greco",
-   "malvasia-bianca-di-candia": "Malvasia Bianca Di Candia",
-   "malvasia-di-candia-aromatica": "Malvasia Di Candia Aromatica",
    "merlot-noir": "Merlot",
    "montepulciano": "Montepulciano",
    "muscat-a-petits-grains-blancs": "Moscato Bianco",
-   "moscato-giallo": "Moscato Giallo",
-   "moscato-nero-di-acqui": "Moscato Nero Di Acqui",
-   "negro-amaro": "Negro Amaro",
-   "verdot-petit": "Petit Verdot",
    "pinot-blanc": "Pinot Bianco",
    "pinot-gris": "Pinot Grigio",
    "pinot-noir": "Pinot Nero",
-   "primitivo": "Primitivo",
-   "welschriesling": "Riesling Italico",
-   "riesling-weiss": "Riesling Renano",
-   "sagrantino": "Sagrantino",
    "sangiovese": "Sangiovese",
-   "sauvignon-blanc": "Sauvignon",
-   "syrah": "Syrah",
-   "trebbiano-modenese": "Trebbiano Modenese",
-   "trebbiano-romagnolo": "Trebbiano Romagnolo",
-   "trebbiano-toscano": "Trebbiano Toscano",
-   "verdicchio-bianco": "Verdicchio Bianco",
-   "falanghina-flegrea": "FALANGHINA B."
+   "sauvignon-blanc": "Sauvignon"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [
@@ -213,7 +178,11 @@
   },
   "principal_unresolved": [
    "MOSCATO BIANCO B."
-  ]
+  ],
+  "proportion_rules": {
+   "text": "Articolo 2 Base ampelografica I vini a Denominazione di Origine Controllata “Molise” o “del Molise” devono essere ottenuti dalle uve provenienti dai vigneti aventi nell’ambito aziendale, le seguenti composizioni ampelografiche: “Molise” Rosso o Rosso “del Molise” anche nella tipologia Rosato, Novello, Riserva e Rosso Spumante di qualità: Montepulciano per almeno l’85%. Possono concorrere alla produzione di detto vino le uve a bacca di colore analogo, provenienti da altri vigneti idonei alla coltivazione nella regione Molise, in misura non superiore al 15%. “Molise” o “del Molise” Aglianico e Aglianico riserva: Aglianico per almeno l’85%. Possono concorrere alla produzione di detto vino le uve a bacca di colore analogo, provenienti da altri vigneti idonei alla coltivazione nella regione Molise, in misura non superiore al 15%. “Molise” o “del Molise” Cabernet Sauvignon: Cabernet Sauvignon per almeno l’85%. Possono concorrere alla produzione di detto vino le uve a bacca di colore analogo, provenienti da altri vigneti idonei alla coltivazione nella regione Molise, in misura non superiore al 15%. “Molise” o “del Molise” Sangiovese: Sangiovese per almeno l’85%. Possono concorrere alla produzione di detto vino le uve a bacca di colore analogo, provenienti da altri vigneti idonei alla coltivazione nella regione Molise, in misura non superiore al 15%. Molise” o “del Molise” Merlot, anche nelle tipologie Merlot Novello e Merlot frizzante: Merlot per almeno l’85%. Possono concorrere alla produzione di detto vino le uve a bacca di colore analogo, provenienti da altri vigneti idonei alla coltivazione nella regione Molise, in misura non superiore al 15%. “Molise” o “del Molise” Pinot nero: Pinot nero per almeno l’85%. Possono concorrere alla produzione di detto vino le uve a bacca di colore analogo, provenienti da altri vigneti idonei alla coltivazione nella regione Molise, in misura non superiore al 15%. “Molise” o “del Molise” Pinot grigio, anche nelle tipologie Pinot grigio frizzante e Pinot grigio spumante di qualità: Pinot grigio per almeno l’85%. Possono concorrere alla produzione di detto vino le uve a bacca di colore analogo, provenienti da altri vigneti idonei alla coltivazione nella regione Molise, in misura non superiore al 15%. “Molise” o “del Molise” Pinot bianco, anche nelle tipologie, Pinot bianco spumante di qualità e Pinot bianco Frizzante: Pinot bianco per almeno l’85%. Possono concorrere alla produzione di detto vino le uve a bacca di colore analogo, provenienti da altri vigneti idonei alla coltivazione nella regione Molise, in misura non superiore al 15%. “Molise” o “del Molise” Chardonnay, anche nelle tipologie Chardonnay frizzante e Chardonnay spumante di qualità: Chardonnay per almeno l’85%. Possono concorrere alla produzione di detto vino le uve a bacca di colore analogo, provenienti da altri vigneti idonei alla coltivazione nella regione Molise, in misura non superiore al 15%. 2 “Molise” o “del Molise” Falanghina, anche nelle tipologie Falanghina spumante di qualità e Falanghina passito: Falanghina per almeno l’85%. Possono concorrere alla produzione di detto vino le uve a bacca di colore analogo, provenienti da altri vigneti idonei alla coltivazione nella regione Molise, in misura non superiore al 15%. “Molise” o “del Molise” Fiano, anche nelle tipologie Fiano Frizzante e Fiano Spumante di qualità: Fiano per almeno l’85%. Possono concorrere alla produzione di detto vino le uve a bacca di colore analogo, provenienti da altri vigneti idonei alla coltivazione nella regione Molise, in misura non superiore al 15%. “Molise” o “del Molise” Greco Bianco: Greco Bianco per almeno l’85%. Possono concorrere alla produzione di detto vino le uve a bacca di colore analogo, provenienti da altri vigneti idonei alla coltivazione nella regione Molise, in misura non superiore al 15%. “Molise” o “del Molise” Malvasia, anche nelle tipologie Malvasia frizzante e Malvasia spumante di qualità: Malvasia per almeno l’85%. Possono concorrere alla produzione di detto vino le uve a bacca di colore analogo, provenienti da altri vigneti idonei alla coltivazione nella regione Molise, in misura non superiore al 15%. “Molise” o “del Molise” Moscato bianco, anche nelle tipologie Moscato bianco spumante di qualità, Moscato bianco frizzante e Moscato bianco passito: Moscato bianco per almeno l’85%. Possono concorrere alla produzione di detto vino le uve a bacca di colore analogo, provenienti da altri vigneti idonei alla coltivazione nella regione Molise, in misura non superiore al 15%. “Molise” o “del Molise” Sauvignon: Sauvignon per almeno l’85%. Possono concorrere alla produzione di detto vino le uve a bacca di colore analogo, provenienti da altri vigneti idonei alla coltivazione nella regione Molise, in misura non superiore al 15%. “Molise” o “del Molise” Trebbiano: Trebbiano per almeno l’85%. Possono concorrere alla produzione di detto vino le uve a bacca di colore analogo, provenienti da altri vigneti idonei alla coltivazione nella regione Molise, in misura non superiore al 15%. “Molise” o “del Molise” Bianco spumante di qualità: Chardonnay e/o Pinot bianco e/o Pinot grigio e/o Moscato e/o Falanghina e/o Montepulciano (vinificato in bianco) e/o Fiano e/o Malvasia per almeno il 50%. Possono concorrere alla produzione di detto vino altri vitigni a bacca di colore analogo,provenienti da altri vigneti idonei alla coltivazione nella regione Molise, in misura non superiore al 50%. ed iscritti nel Registro Nazionale delle varietà di vite per uve da vino, approvato con D.M. 7 maggio e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare.. “Molise” o “del Molise” Rosato spumante di qualità: Chardonnay e/o Pinot bianco e/o Pinot grigio e/o Moscato e/o Falanghina e/o Montepulciano e/o Fiano e/o Malvasia per almeno il 50%. Possono concorrere alla produzione di detto vino altri vitigni a bacca di colore analogo, provenienti da altri vigneti idonei alla coltivazione nella regione Molise, in misura non superiore al 50%. ed iscritti nel Registro Nazionale delle varietà di vite per uve da vino, approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. 3",
+   "lang": "it"
+  }
  },
  "styles": {
   "eu_categories": [

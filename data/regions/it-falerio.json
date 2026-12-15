@@ -80,31 +80,9 @@
  },
  "grapes": {
   "permitted": [
-   "albana-bianca",
-   "bombino-bianco",
-   "bruni-54",
-   "famoso",
-   "fiano",
-   "friulano",
-   "garganega",
-   "garofanata",
-   "grechetto-bianco",
-   "maceratino",
-   "malvasia-bianca-di-candia",
-   "malvasia-bianca-lunga",
-   "manzoni-bianco",
-   "montonico-bianco",
-   "mostosa",
-   "muscat-a-petits-grains-blancs",
    "passerina",
    "pecorino",
-   "pinot-blanc",
-   "riesling-weiss",
-   "sauvignon-blanc",
-   "trebbiano-toscano",
-   "verdicchio-bianco",
-   "vermentino",
-   "welschriesling"
+   "trebbiano-toscano"
   ],
   "unresolved": [
    {
@@ -112,7 +90,7 @@
     "why": "ambiguous: [224, 7266, 12628]"
    }
   ],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Marche in a minor share, which are not listed here. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -129,34 +107,20 @@
     "accessed": "2026-12-13",
     "tier": "official",
     "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0433_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
    }
   ],
   "spec_names": {
-   "albana-bianca": "Albana",
-   "bombino-bianco": "Bombino Bianco",
-   "fiano": "Fiano",
-   "garganega": "Garganega",
-   "grechetto-bianco": "Grechetto",
-   "bruni-54": "Incrocio Bruni 54",
-   "maceratino": "Maceratino",
-   "malvasia-bianca-di-candia": "Malvasia Bianca Di Candia",
-   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
-   "manzoni-bianco": "Manzoni Bianco",
-   "montonico-bianco": "Montonico Bianco",
-   "muscat-a-petits-grains-blancs": "Moscato Bianco",
-   "mostosa": "Mostosa",
    "passerina": "Passerina",
    "pecorino": "Pecorino",
-   "pinot-blanc": "Pinot Bianco",
-   "welschriesling": "Riesling Italico",
-   "riesling-weiss": "Riesling Renano",
-   "sauvignon-blanc": "Sauvignon",
-   "friulano": "Tocai Friulano",
-   "trebbiano-toscano": "Trebbiano Toscano",
-   "verdicchio-bianco": "Verdicchio Bianco",
-   "vermentino": "Vermentino",
-   "famoso": "Famoso",
-   "garofanata": "Garofanata"
+   "trebbiano-toscano": "Trebbiano Toscano"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [
@@ -171,6 +135,10 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0433_sd0.txt."
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 Base ampelografica Il vino a denominazione di origine controllata «Falerio» deve essere ottenuto dalle uve provenienti da vigneti, aventi nell'ambito aziendale, la seguente composizione varietale: Trebbiano toscano dal 20 al 50%; Passerina dal 10 al 30%; Pecorino dal 10 al 30%. Possono concorrere da soli o congiuntamente, fino ad un massimo del 20% tutti gli altri vitigni non aromatici, a bacca bianca, idonei alla coltivazione nella Regione Marche. Il vino a denominazione di origine controllata «Falerio» Pecorino deve essere ottenuto dalle uve provenienti da vigneti, aventi nell'ambito aziendale, la seguente composizione varietale: Pecorino: minimo 85%. Possono concorrere da soli o congiuntamente, fino ad un massimo del 15% tutti gli altri vitigni non aromatici, a bacca bianca, idonei alla coltivazione nella Regione Marche.",
+   "lang": "it"
   }
  },
  "styles": {

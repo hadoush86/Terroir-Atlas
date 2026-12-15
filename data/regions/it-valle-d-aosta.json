@@ -84,41 +84,23 @@
  "grapes": {
   "permitted": [
    "agostenga",
-   "bonda",
-   "cabernet-sauvignon",
    "chardonnay-blanc",
-   "cornalin-d-aoste",
-   "crovassa",
-   "diolinoir",
-   "dolcetto",
-   "erbaluce-bianca",
-   "freisa",
    "fumin",
    "gamaret",
    "gamay-noir",
-   "garanoir",
    "gewuerztraminer",
-   "manzoni-bianco",
-   "marsanne",
    "mayolet",
    "merlot-noir",
    "mueller-thurgau-weiss",
    "muscat-a-petits-grains-blancs",
    "nebbiolo",
-   "ner-d-ala",
-   "neyret",
    "petit-rouge",
    "pinot-blanc",
    "pinot-gris",
    "pinot-noir",
    "premetta",
-   "roussanne",
-   "roussin",
-   "sauvignon-blanc",
    "syrah",
-   "verdot-petit",
    "vien-de-nus",
-   "viognier",
    "vuillermin"
   ],
   "unresolved": [
@@ -131,7 +113,7 @@
     "why": "ambiguous: [664, 11805]"
    }
   ],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Valle d'Aosta in a minor share, which are not listed here. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -148,47 +130,36 @@
     "accessed": "2026-12-13",
     "tier": "official",
     "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0296_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
    }
   ],
   "spec_names": {
-   "bonda": "Bonda",
-   "cabernet-sauvignon": "Cabernet Sauvignon",
    "chardonnay-blanc": "Chardonnay",
-   "crovassa": "Crovassa",
-   "diolinoir": "Diolinoir",
-   "dolcetto": "Dolcetto",
-   "erbaluce-bianca": "Erbaluce",
-   "freisa": "Freisa",
    "fumin": "Fumin",
    "gamaret": "Gamaret",
    "gamay-noir": "Gamay",
-   "manzoni-bianco": "Manzoni Bianco",
-   "marsanne": "Marsanne",
    "mayolet": "Mayolet",
    "merlot-noir": "Merlot",
    "muscat-a-petits-grains-blancs": "Moscato Bianco",
    "nebbiolo": "Nebbiolo",
-   "ner-d-ala": "Ner D'Ala",
-   "neyret": "Neyret",
    "petit-rouge": "Petit Rouge",
-   "verdot-petit": "Petit Verdot",
    "pinot-blanc": "Pinot Bianco",
    "pinot-gris": "Pinot Grigio",
    "pinot-noir": "Pinot Nero",
    "premetta": "Prié Rouge",
-   "roussanne": "Roussanne",
-   "roussin": "Roussin",
-   "sauvignon-blanc": "Sauvignon",
    "syrah": "Syrah",
    "gewuerztraminer": "Traminer Aromatico",
    "vien-de-nus": "Vien De Nus",
-   "viognier": "Viognier",
    "vuillermin": "Vuillermin",
-   "cornalin-d-aoste": "Cornallin",
-   "garanoir": "Garanoir",
    "mueller-thurgau-weiss": "Mueller Thurgau",
-   "agostenga": "Prie Blanc",
-   "arvine-petite": "Petite Arvine B"
+   "agostenga": "Prie Blanc"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [
@@ -220,6 +191,10 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0296_sd0.txt."
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 (Base ampelografica) 1) La denominazione di origine controllata \"Valle d'Aosta\" o \"Vallée d'Aoste\", accompagnata da una delle seguenti specificazioni di vitigno: Müller Thurgau; Gamay; Pinot nero o Pinot noir; Pinot grigio o Pinot gris; Pinot bianco o Pinot blanc; Chardonnay; Mayolet; Petite Arvine; Merlot; Fumin; Syrah; Cornalin; Nebbiolo; Petit rouge; Prëmetta; Moscato bianco o Muscat petit grain; Traminer aromatico o Gewürztraminer; Gamaret; Vuillermin deve essere ottenuta dalle uve prodotte dai vigneti compresi nella zona delimitata dal’art. 3 comma 1 e 2 aventi, nell’ambito aziendale, la composizione ampelografica dei corrispondenti vitigni per almeno l’85%. Possono concorrere fino ad un massimo del 15 % le uve dei vitigni a bacca di colore analogo, idonei alla coltivazione nella Regione Autonoma Valle d'Aosta. 2) La denominazione di origine controllata \"Valle d'Aosta \" o \"Vallée d'Aoste\" Donnas è riservata al vino ottenuto dalle uve provenienti dai vigneti composti a livello aziendale dal vitigno Nebbiolo per almeno l'85%, della zona delimitata all'art. 3, comma 3. Possono inoltre concorrere le uve di altri vitigni a bacca rossa idonei alla coltivazione nella Regione Autonoma Valle d'Aosta presenti nei vigneti fino ad un massimo del 15%. 3) La denominazione di origine controllata \"Valle d'Aosta\" o \"Vallée d'Aoste\" Arnad- Montjovet è riservata al vino ottenuto dalle uve provenienti dai vigneti composti in ambito aziendale dal vitigno Nebbiolo per almeno il 70%, della zona delimitata all'art. 3, comma 4. Possono inoltre concorrere le uve di altri vitigni a bacca rossa idonei alla coltivazione nella Regione Autonoma Valle d'Aosta presenti nei vigneti fino ad un massimo del 30% ed iscritti nel Registro Nazionale delle varietà di vite per uve da vino, approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. 4) a) La denominazione di origine controllata \"Valle d'Aosta \" o \"Vallée d'Aoste\" Chambave, è riservata al vino ottenuto dalle uve provenienti dai vigneti della zona delimitata all'art. 3 comma 5, composti in ambito aziendale dal vitigno Petit Rouge per almeno il 70%. Possono inoltre concorrere le uve di altri vitigni a bacca rossa, idonei alla coltivazione nella Regione Autonoma Valle d'Aosta, presenti nei vigneti fino ad un massimo del 30% ed iscritti 2 nel Registro Nazionale delle varietà di vite per uve da vino, approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. b) La denominazione di origine controllata \"Valle d'Aosta\" o \"Vallée d'Aoste\" Chambave Muscat è riservata ai vini ottenuti dalle uve provenienti dai vigneti composti dal vitigno Moscato bianco della zona delimitata all'art. 3, comma 5. 5) a) La denominazione di origine controllata \"Valle d'Aosta\" o \"Vallée d'Aoste\", Nus è riservata al vino ottenuto dalle uve provenienti dai vigneti della zona delimitata all'art. 3, comma 6, composti in ambito aziendale dai seguenti vitigni: Vien de Nus e Petit Rouge per almeno il 70% di cui almeno 40% di Vien de Nus. Possono inoltre concorrere le uve di altri vitigni a bacca rossa idonei alla coltivazione nella Regione Autonoma Valle d'Aosta presenti nei vigneti fino ad un massimo del 30% ed iscritti nel Registro Nazionale delle varietà di vite per uve da vino, approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. b) La denominazione di origine controllata \"Valle d'Aosta\" o \"Vallée d'Aoste\" Nus Malvoisie, è riservata al vino ottenuto dalle uve provenienti dai vigneti composti dal vitigno Pinot grigio, della zona delimitata all'art. 3, comma 6. 6) La denominazione di origine controllata \"Valle d'Aosta \" o \"Vallée d'Aoste\" Torrette è riservata al vino ottenuto dalle uve provenienti dai vigneti composti in ambito aziendale dal vitigno Petit Rouge per almeno il 70%, della zona delimitata all'art. 3, comma 7. Possono inoltre concorrere le uve di altri vitigni a bacca rossa idonei alla coltivazione nella Regione Autonoma Valle d'Aosta presenti nei vigneti fino ad un massimo del 30% ed iscritti nel Registro Nazionale delle varietà di vite per uve da vino, approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. 7) La denominazione di origine controllata \"Valle d'Aosta\" o \"Vallée d'Aoste\" Enfer d'Arvier è riservata al vino ottenuto dalle uve provenienti dai vigneti composti in ambito aziendale dal vitigno Petit Rouge per almeno l'85%, della zona delimitata all'art. 3, comma 8. Possono inoltre concorrere le uve di altri vitigni a bacca rossa idonei alla coltivazione nella Regione Autonoma Valle d'Aosta presenti nei vigneti fino ad un massimo del 15%. 8) La denominazione di origine controllata \"Valle d'Aosta\" o \"Vallée d'Aoste\" Blanc de Morgex et de La Salle è riservata al vino ottenuto dalle uve provenienti dal vitigno Prié blanc della zona delimitata all'art. 3, comma 9. 9) La denominazione di origine controllata “Valle d’Aosta” o “Vallée d’Aoste” seguita da una indicazione di colore, bianco o blanc, rosso o rouge, rosato o rosé può essere rivendicata dagli iscritti allo schedario viticolo di una denominazione di cui al presente articolo per designare i vini bianchi, rossi o rosati provenienti dalle uve aventi le caratteristiche minime previste dall’art. 6, indicando tale scelta all’atto della denuncia delle uve. 10) La denominazione di origine controllata “Valle d’Aosta” o “Vallée d’Aoste” seguita dalla indicazione di passito o flétri può essere rivendicata dagli iscritti allo schedario viticolo di una denominazione di cui al presente articolo per designare i vini passiti provenienti dalle uve a bacca bianca o rosata aventi le caratteristiche minime previste dall’art. 6, indicando tale scelta all’atto della denuncia delle uve. 3",
+   "lang": "it"
   }
  },
  "styles": {

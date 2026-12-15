@@ -80,39 +80,7 @@
  },
  "grapes": {
   "permitted": [
-   "albana-bianca",
-   "bellone",
-   "bombino-bianco",
-   "bruni-54",
-   "fiano",
-   "friulano",
-   "garganega",
-   "grechetto-bianco",
-   "greco",
-   "maceratino",
-   "malvasia-bianca-di-candia",
-   "malvasia-bianca-lunga",
-   "malvasia-del-lazio",
-   "manzoni-bianco",
-   "montonico-bianco",
-   "mostosa",
-   "mueller-thurgau-weiss",
-   "muscat-a-petits-grains-blancs",
-   "passerina",
-   "pecorino",
-   "pinot-blanc",
-   "riesling-weiss",
-   "sauvignon-blanc",
-   "semillon",
-   "silvaner-gruen",
-   "trebbiano-giallo",
-   "trebbiano-spoletino",
-   "trebbiano-toscano",
-   "verdicchio-bianco",
-   "vermentino",
-   "vernaccia-di-san-gimignano",
-   "viognier",
-   "welschriesling"
+   "trebbiano-spoletino"
   ],
   "unresolved": [
    {
@@ -136,7 +104,7 @@
     "why": "ambiguous: [12953, 12963, 22304, 22710, 25001]"
    }
   ],
-  "note": "Every variety the product specification permits. Which of them are the main grapes, and any blending rules, are not read from the specification yet.",
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Umbria in a minor share, which are not listed here. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -145,44 +113,24 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
    }
   ],
   "spec_names": {
-   "albana-bianca": "Albana",
-   "bellone": "Bellone",
-   "bombino-bianco": "Bombino Bianco",
-   "fiano": "Fiano",
-   "garganega": "Garganega",
-   "grechetto-bianco": "Grechetto",
-   "greco": "Greco",
-   "bruni-54": "Incrocio Bruni 54",
-   "maceratino": "Maceratino",
-   "malvasia-bianca-di-candia": "Malvasia Bianca Di Candia",
-   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
-   "malvasia-del-lazio": "Malvasia Del Lazio",
-   "manzoni-bianco": "Manzoni Bianco",
-   "montonico-bianco": "Montonico Bianco",
-   "muscat-a-petits-grains-blancs": "Moscato Bianco",
-   "mostosa": "Mostosa",
-   "passerina": "Passerina",
-   "pecorino": "Pecorino",
-   "pinot-blanc": "Pinot Bianco",
-   "welschriesling": "Riesling Italico",
-   "riesling-weiss": "Riesling Renano",
-   "sauvignon-blanc": "Sauvignon",
-   "semillon": "Semillon",
-   "silvaner-gruen": "Sylvaner Verde",
-   "friulano": "Tocai Friulano",
-   "trebbiano-giallo": "Trebbiano Giallo",
-   "trebbiano-spoletino": "Trebbiano Spoletino",
-   "trebbiano-toscano": "Trebbiano Toscano",
-   "verdicchio-bianco": "Verdicchio Bianco",
-   "vermentino": "Vermentino",
-   "vernaccia-di-san-gimignano": "Vernaccia Di S. Giminiano",
-   "viognier": "Viognier",
-   "mueller-thurgau-weiss": "Mueller Thurgau"
+   "trebbiano-spoletino": "Trebbiano Spoletino"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "proportion_rules": {
+   "text": "Articolo 2 Base ampelografica La denominazione di origine controllata “Spoleto”, è riservata ai vini ottenuti dalle uve provenienti dai vigneti aventi, nell’ambito aziendale, la seguente composizione ampelografica: “Spoleto” Trebbiano spoletino: Trebbiano Spoletino: minimo 85%. Altri vitigni a bacca bianca, non aromatici, idonei alla coltivazione per la Regione dell’Umbria fino ad un massimo del 15%. “Spoleto” Trebbiano spoletino riserva: Trebbiano Spoletino: minimo 85%. Altri vitigni a bacca bianca, non aromatici, idonei alla coltivazione per la Regione dell’Umbria fino ad un massimo del 15%. “Spoleto” Trebbiano spoletino spumante: Trebbiano Spoletino: minimo 85% Altri vitigni a bacca bianca, non aromatici, idonei alla coltivazione per la Regione dell’Umbria fino ad un massimo del 15%. “Spoleto” Trebbiano spoletino passito: Trebbiano Spoletino: minimo 85% Altri vitigni a bacca bianca, non aromatici, idonei alla coltivazione per la Regione dell’Umbria fino ad un massimo del 15%.",
+   "lang": "it"
+  }
  },
  "styles": {
   "eu_categories": [

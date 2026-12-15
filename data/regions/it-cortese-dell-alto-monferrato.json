@@ -80,29 +80,10 @@
  },
  "grapes": {
   "permitted": [
-   "arneis",
-   "baratuciat",
-   "barbera-bianca",
-   "bussanello",
-   "cortese",
-   "erbaluce-bianca",
-   "favorita",
-   "malvasia-moscata",
-   "manzoni-bianco",
-   "mueller-thurgau-weiss",
-   "muscat-a-petits-grains-blancs",
-   "nascetta",
-   "pinot-blanc",
-   "riesling-weiss",
-   "rossese-bianco",
-   "sauvignon-blanc",
-   "silvaner-gruen",
-   "timorasso",
-   "viognier",
-   "welschriesling"
+   "cortese"
   ],
   "unresolved": [],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Piemonte in a minor share, which are not listed here. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -119,29 +100,18 @@
     "accessed": "2026-12-13",
     "tier": "official",
     "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1111_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
    }
   ],
   "spec_names": {
-   "arneis": "Arneis",
-   "baratuciat": "Baratuciat",
-   "barbera-bianca": "Barbera Bianca",
-   "bussanello": "Bussanello",
-   "cortese": "Cortese",
-   "erbaluce-bianca": "Erbaluce",
-   "favorita": "Favorita",
-   "manzoni-bianco": "Manzoni Bianco",
-   "muscat-a-petits-grains-blancs": "Moscato Bianco",
-   "nascetta": "Nascetta",
-   "pinot-blanc": "Pinot Bianco",
-   "welschriesling": "Riesling Italico",
-   "riesling-weiss": "Riesling Renano",
-   "rossese-bianco": "Rossese Bianco",
-   "sauvignon-blanc": "Sauvignon",
-   "silvaner-gruen": "Sylvaner Verde",
-   "timorasso": "Timorasso",
-   "viognier": "Viognier",
-   "malvasia-moscata": "Malvasia Moscata",
-   "mueller-thurgau-weiss": "Mueller Thurgau"
+   "cortese": "Cortese"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [
@@ -154,6 +124,10 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1111_sd0.txt."
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 Base ampelografia Il vino a denominazione di origine controllata \"Cortese dell'Alto Monferrato\" deve essere ottenuto dalle uve del vitigno \"Cortese\". Possono inoltre concorrere, congiuntamente o disgiuntamente, le uve provenienti da vitigni a bacca bianca non aromatici idonei alla coltivazione nella Regione Piemonte fino ad un massimo del 15%.",
+   "lang": "it"
   }
  },
  "styles": {

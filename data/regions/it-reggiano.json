@@ -96,10 +96,11 @@
    "malbo-gentile",
    "marzemino",
    "merlot-noir",
-   "sangiovese"
+   "sangiovese",
+   "lambrusco-benetti"
   ],
   "unresolved": [],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also names Lambrusco without saying which variety, so it could not be matched to one grape. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -116,6 +117,14 @@
     "accessed": "2026-12-13",
     "tier": "official",
     "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0351_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
    }
   ],
   "spec_names": {
@@ -164,6 +173,10 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0351_sd0.txt."
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 Base ampelografica La denominazione di origine controllata “Reggiano”, seguita da una delle specificazioni di cui appresso, è riservata ai vini e ai mosti parzialmente fermentati ottenuti da uve provenienti dai vigneti aventi in ambito aziendale la seguente composizione ampelografica: “Reggiano” Lambrusco (anche nelle tipologie frizzante, spumante VSQ e novello): Lambrusco Marani, Lambrusco salamino, Lambrusco Montericco, Lambrusco Maestri, Lambrusco di Sorbara, Lambrusco grasparossa, Lambrusco Viadanese, Lambrusco oliva, Lambrusco Barghi, Lambrusco Benetti, Lambrusco del Pellegrino congiuntamente o disgiuntamente, in misura non inferiore all’85%; per il complessivo rimanente possono concorrere, da sole o congiuntamente, le uve provenienti dai vitigni Ancellotta, Malbo gentile, Lambrusco a foglia frastagliata, Fogarina. “Reggiano” Lambrusco Salamino (anche nella tipologia frizzante): Lambrusco salamino in misura non inferiore all’85%; per il complessivo rimanente possono concorrere, da sole o congiuntamente, le uve provenienti dai vitigni Ancellotta, Lambrusco Marani, Lambrusco di Sorbara e Malbo gentile. “Reggiano” Fogarina (anche nelle tipologie frizzante, spumante VSQ, novello e passito): Fogarina in misura non inferiore all’85%; per il complessivo rimanente possono concorrere, da sole o congiuntamente, le uve provenienti dai vitigni Ancellotta, Fortana, Lambrusco Marani, Lambrusco salamino, Lambrusco Montericco, Lambrusco Maestri, Lambrusco di Sorbara, Lambrusco grasparossa, Lambrusco Viadanese, Lambrusco oliva, Lambrusco Barghi, Lambrusco a foglia frastagliata, Lambrusco Benetti, Lambrusco del pellegrino, Malbo gentile. “Reggiano” Rosso (anche nella tipologia frizzante e novello): Ancellotta dal 30% al 60%; per il complessivo rimanente possono concorrere, da sole o congiuntamente, le uve provenienti dai vitigni Lambrusco salamino, Lambrusco Marani, Lambrusco di Sorbara, Malbo gentile, Lambrusco Maestri, Lambrusco grasparossa, Sangiovese, Merlot, Cabernet sauvignon, Marzemino, Lambrusco oliva, Lambrusco Viadanese, Lambrusco a foglia frastagliata, Lambrusco Barghi, Lambrusco Benetti, Lambrusco del Pellegrino, Lambrusco Montericco, Fogarina. “Reggiano” Bianco spumante: Lambrusco Marani, Lambrusco Maestri, Lambrusco salamino, Lambrusco Montericco, Lambrusco di Sorbara e Malbo gentile congiuntamente o disgiuntamente per il 100%. Le uve a bacca rossa devono essere vinificate in bianco.",
+   "lang": "it"
   }
  },
  "styles": {
