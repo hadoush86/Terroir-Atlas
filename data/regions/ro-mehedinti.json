@@ -192,5 +192,49 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Marcelan R"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Tămâioasă Românească"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "D.O.C.-C.T."
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2007-05-10; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [
+   {
+    "what": "Grapes named for a wine but missing from the permitted list",
+    "names": [
+     "vinuri albe: Riesling",
+     "vinuri albe: Tămâioasă Românească",
+     "vinuri roşii: Marcelan",
+     "D.O.C.-C.T.: Tămâioasă Românească",
+     "D.O.C.-C.T.: Marcelan",
+     "D.O.C.-C.I.B.: Tămâioasă Românească"
+    ],
+    "why": "The wine's own rules name them, but the area's permitted list comes from another copy of the rules; one of the two is probably older."
+   }
+  ],
+  "checked": "2026-12-15"
  }
 }

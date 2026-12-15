@@ -80,38 +80,14 @@
  },
  "grapes": {
   "permitted": [
+   "grechetto-bianco",
    "grechetto-rosso",
    "sagrantino",
    "sangiovese",
    "trebbiano-spoletino"
   ],
-  "unresolved": [
-   {
-    "name": "Biancame B",
-    "why": "ambiguous: [224, 7266, 12628]"
-   },
-   {
-    "name": "Canaiolo Bianco B",
-    "why": "ambiguous homonym in VIVC: VERNACCIA DI SAN GIMIGNANO (12998); CARGARELLO (2092)"
-   },
-   {
-    "name": "Falanghina B",
-    "why": "ambiguous homonym in VIVC: FALANGHINA BENEVENTANA (24584); FALANGHINA FLEGREA (4049)"
-   },
-   {
-    "name": "Greco Bianco",
-    "why": "ambiguous: [224, 4201, 4968, 5096, 7266, 9071, 12628, 27238]"
-   },
-   {
-    "name": "Malvasia N",
-    "why": "ambiguous: [121, 7136, 7271, 8086, 8478, 9557, 15675, 15685, 22902, 26671]"
-   },
-   {
-    "name": "Verdello B",
-    "why": "ambiguous: [12953, 12963, 22304, 22710, 25001]"
-   }
-  ],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Umbria in a minor share, which are not listed here. It also names Grechetto without saying which variety, so it could not be matched to one grape. Main grapes as the single document lists them.",
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Umbria in a minor share, which are not listed here. It names Grechetto without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -139,6 +115,7 @@
    }
   ],
   "spec_names": {
+   "grechetto-bianco": "Grechetto",
    "grechetto-rosso": "Grechetto Rosso",
    "sangiovese": "Prugnolo Gentile",
    "sagrantino": "Sagrantino",
@@ -158,6 +135,9 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0845_sd0.txt."
+  },
+  "named_as": {
+   "grechetto-bianco": "Grechetto"
   },
   "proportion_rules": {
    "text": "Articolo 2 Base ampelografica La denominazione “Montefalco”, seguita dalla specificazione bianco, Grechetto, rosso, rosso riserva, è riservata ai vini ottenuti dalle uve prodotte dai vigneti aventi, nell’ambito aziendale, la seguente composizione ampelografica: “Montefalco” bianco: Trebbiano spoletino: non inferiore al 50%. Possono concorrere alla produzione di detto vino le uve a bacca bianca, non aromatiche, provenienti da altri vitigni idonei alla coltivazione nella Regione Umbria e riportati nell’allegato 1 del presente disciplinare. “Montefalco” Grechetto: Grechetto non inferiore all’85%. Possono concorrere alla produzione di detto vino le uve a bacca bianca, non aromatiche, provenienti da altri vitigni idonei alla coltivazione nell’ambito della Regione Umbria. “Montefalco” rosso e “Montefalco” rosso riserva: Sangiovese: dal 60 al 80%; Sagrantino: dal 10 al 25%. Possono concorrere alla produzione di detto vino le uve a bacca rossa, non aromatiche, provenienti da altri vitigni idonei alla coltivazione nell’ambito della Regione Umbria e riportati nell’allegato 1 del presente disciplinare.",
@@ -218,5 +198,15 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1981-06-11; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

@@ -56,14 +56,10 @@
    "pinot-noir",
    "pinot-gris",
    "pinot-blanc",
-   "riesling-weiss"
+   "riesling-weiss",
+   "vernaccia-di-san-gimignano"
   ],
-  "unresolved": [
-   {
-    "name": "Vernaccia di S Gimignano",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   }
-  ],
+  "unresolved": [],
   "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 2 names in that list could not be matched to a variety in the atlas: Vernaccia di S Gimignano, Rieslin renano.",
   "sources": [
    {
@@ -128,7 +124,8 @@
    "pinot-noir": "PINOT NERO N.",
    "pinot-gris": "PINOT GRIGIO G.",
    "pinot-blanc": "PINOT BIANCO B.",
-   "riesling-weiss": "Rieslin renano"
+   "riesling-weiss": "Rieslin renano",
+   "vernaccia-di-san-gimignano": "Vernaccia di S Gimignano"
   }
  },
  "location": {
@@ -200,5 +197,23 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Vernaccia di S Gimignano b.",
+     "Rieslin renano"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

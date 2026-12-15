@@ -84,10 +84,11 @@
    "erbaluce-bianca",
    "freisa",
    "nebbiolo",
-   "uva-rara"
+   "uva-rara",
+   "bonarda-piemontese"
   ],
   "unresolved": [],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Piemonte in a minor share, which are not listed here. It also names Bonarda without saying which variety, so it could not be matched to one grape. Main grapes as the single document lists them.",
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Piemonte in a minor share, which are not listed here. It names Bonarda without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -119,7 +120,8 @@
    "erbaluce-bianca": "Erbaluce",
    "freisa": "Freisa",
    "nebbiolo": "Nebbiolo",
-   "uva-rara": "Uva Rara"
+   "uva-rara": "Uva Rara",
+   "bonarda-piemontese": "Bonarda N"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [
@@ -141,6 +143,9 @@
   "principal_unresolved": [
    "BONARDA N."
   ],
+  "named_as": {
+   "bonarda-piemontese": "Bonarda"
+  },
   "proportion_rules": {
    "text": "Articolo 2 Base ampelografica 1. La denominazione di origine controllata “Canavese” senza alcuna specificazione è riservata ai vini rosso, rosso novello, rosato, rosato spumante ottenuti da uve provenienti da vigneti aventi in ambito aziendale la seguente composizione ampelografica: Nebbiolo, Barbera, Uva Rara (detta Bonarda di Cavaglià), Bonarda, Freisa, Neretto, da soli o congiuntamente minimo 60%. Possono concorrere alla produzione di detti vini, fino ad un massimo del 40%, altri vitigni non aromatici idonei alla coltivazione nella regione Piemonte iscritti nel registro nazionale della varietà di vite per uve da vino approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. 2. La denominazione di origine controllata “Canavese” senza alcuna specificazione è riservata al vino bianco e bianco spumante ottenuto da uve provenienti da vigneti aventi in ambito aziendale la seguente composizione ampelografica: 100% Erbaluce. 3. La denominazione di origine controllata “Canavese” con la specificazione di uno dei seguenti vitigni: Nebbiolo Barbera è riservata ai vini ottenuti dalle uve provenienti dai vigneti costituiti per almeno l'85% dai corrispondenti vitigni. Possono concorrere per un massimo del 15% alla produzione di detti vini le uve provenienti dai vitigni a bacca di colore analogo non aromatici idonei alla coltivazione nella regione Piemonte iscritti nel registro nazionale della varietà di vite per uve da vino approvato con D.M. 7 maggio 2004 e successivi aggiornamenti.",
    "lang": "it"
@@ -202,5 +207,30 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "BONARDA"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-14; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [
+   {
+    "what": "Grapes named for a wine but missing from the permitted list",
+    "names": [
+     "Canavese Rosso: Croatina"
+    ],
+    "why": "The wine's own rules name them, but the area's permitted list comes from another copy of the rules; one of the two is probably older."
+   }
+  ],
+  "checked": "2026-12-15"
  }
 }

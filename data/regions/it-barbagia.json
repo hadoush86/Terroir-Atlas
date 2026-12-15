@@ -115,24 +115,21 @@
    "albaranzeuli-bianco",
    "alicante-henri-bouschet",
    "calabrese",
-   "ansonica"
+   "ansonica",
+   "vernaccia-di-san-gimignano"
   ],
   "unresolved": [
    {
     "name": "Greco Bianco",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Vernaccia di S Gimignano",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "fits more than one variety in VIVC"
    },
    {
     "name": "Bovale Grande",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "fits more than one variety in VIVC"
    },
    {
     "name": "Caricagiola",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "fits more than one variety in VIVC"
    }
   ],
   "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 5 names in that list could not be matched to a variety in the atlas: Greco Bianco, CALABRESE O NERO D'AVOLA, ANSONICA O INZOLIA, Vernaccia di S Gimignano, RIESLING ITALICO.",
@@ -275,7 +272,8 @@
    "riesling-weiss": "RIESLING B.",
    "refosco-dal-peduncolo-rosso": "REFOSCO DAL PEDUNCOLO ROSSO N.",
    "calabrese": "CALABRESE O NERO D'AVOLA",
-   "ansonica": "ANSONICA O INZOLIA"
+   "ansonica": "ANSONICA O INZOLIA",
+   "vernaccia-di-san-gimignano": "Vernaccia di S Gimignano"
   }
  },
  "location": {
@@ -347,5 +345,42 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Greco Bianco",
+     "Bovale Grande",
+     "Caricagiola"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Greco Bianco",
+     "CALABRESE O NERO D'AVOLA",
+     "ANSONICA O INZOLIA",
+     "Vernaccia di S Gimignano b.",
+     "RIESLING ITALICO"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "Barbagia con la specificazione del nome del vitigno"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

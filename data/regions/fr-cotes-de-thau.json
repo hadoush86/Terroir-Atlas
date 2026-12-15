@@ -162,15 +162,15 @@
   "unresolved": [
    {
     "name": "Valerien",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "not in VIVC"
    },
    {
     "name": "Lival",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "not in VIVC"
    },
    {
     "name": "Picardan",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "fits more than one variety in VIVC"
    }
   ],
   "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
@@ -267,5 +267,37 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Valerien",
+     "Lival"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Picardan"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "Côtes de Thau mousseux de qualité"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1978-03-17; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

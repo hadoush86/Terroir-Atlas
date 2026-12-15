@@ -38,5 +38,49 @@
    "boundary",
    "all content groups"
   ]
+ },
+ "grapes": {
+  "permitted": [
+   "chardonnay-blanc",
+   "pinot-noir",
+   "pinot-meunier",
+   "arbane",
+   "pinot-gris",
+   "pinot-blanc",
+   "meslier-petit",
+   "pinot-precoce-noir"
+  ],
+  "unresolved": [],
+  "spec_names": {
+   "chardonnay-blanc": "Chardonnay",
+   "pinot-noir": "Pinot Noir",
+   "pinot-meunier": "Pinot Meunier",
+   "arbane": "Arbanne",
+   "pinot-gris": "Pinot Gris",
+   "pinot-blanc": "Pinot Blanc",
+   "meslier-petit": "Petit Meslier",
+   "pinot-precoce-noir": "Pinot Noir Précoce"
+  },
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia product specification PDO-GB-02365",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Grape varieties section; text saved as pipeline/raw/specs/PDO-GB-02365_sd0.txt."
+   }
+  ],
+  "note": "Every variety the product specification names in its grape section; it singles out no main variety."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2025-01-31; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

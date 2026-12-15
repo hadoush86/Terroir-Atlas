@@ -82,27 +82,25 @@
   "permitted": [
    "cabernet-sauvignon",
    "chardonnay-blanc",
+   "grechetto-bianco",
+   "malvasia-bianca-di-candia",
+   "malvasia-bianca-lunga",
+   "malvasia-istriana",
+   "malvasia-nera-di-brindisi",
    "merlot-noir",
    "sangiovese",
    "sauvignon-blanc",
    "syrah",
-   "trebbiano-toscano"
+   "trebbiano-toscano",
+   "malvasia-22968"
   ],
   "unresolved": [
-   {
-    "name": "Canaiolo Bianco B",
-    "why": "ambiguous homonym in VIVC: VERNACCIA DI SAN GIMIGNANO (12998); CARGARELLO (2092)"
-   },
-   {
-    "name": "Verdello B",
-    "why": "ambiguous: [12953, 12963, 22304, 22710, 25001]"
-   },
    {
     "name": "Malvasia Nera N",
     "why": "ambiguous: [7264, 7271, 7272, 7273, 9557, 41789]"
    }
   ],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Toscana in a minor share, which are not listed here. It also names Grechetto, Malvasia bianca and Malvasia nera without saying which variety, so they could not be matched to one grape. Main grapes as the single document lists them.",
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Toscana in a minor share, which are not listed here. It names Grechetto, Malvasia bianca and Malvasia nera without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -132,11 +130,17 @@
   "spec_names": {
    "cabernet-sauvignon": "Cabernet Sauvignon",
    "chardonnay-blanc": "Chardonnay",
+   "grechetto-bianco": "Grechetto",
+   "malvasia-bianca-di-candia": "Malvasia Bianca Di Candia",
+   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
+   "malvasia-istriana": "Malvasia Istriana",
+   "malvasia-nera-di-brindisi": "Malvasia Nera Di Brindisi",
    "merlot-noir": "Merlot",
    "sangiovese": "Prugnolo Gentile",
    "sauvignon-blanc": "Sauvignon",
    "syrah": "Syrah",
-   "trebbiano-toscano": "Trebbiano Toscano"
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "malvasia-22968": "Malvasia N"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [
@@ -162,6 +166,14 @@
   "principal_unresolved": [
    "CABERNET SOUVIGNON B"
   ],
+  "named_as": {
+   "grechetto-bianco": "Grechetto",
+   "malvasia-22968": "Malvasia bianca",
+   "malvasia-bianca-di-candia": "Malvasia bianca",
+   "malvasia-bianca-lunga": "Malvasia bianca",
+   "malvasia-istriana": "Malvasia bianca",
+   "malvasia-nera-di-brindisi": "Malvasia nera"
+  },
   "proportion_rules": {
    "text": "Articolo 2 (Base ampelografia) 2.1 I vini a denominazione di origine controllata \"Cortona\" devono essere ottenuti dalle uve prodotte dai vigneti aventi, nell'ambito aziendale, la seguente composizione ampelografica: \"Cortona\" Rosso Syrah dal 50% al 60%, Merlot dal 10% al 20%, possono inoltre concorrere alla produzione di detto vino le uve provenienti da altri vitigni, a bacca di colore analogo, non aromatiche, idonei alla coltivazione nell’ambito della regione Toscana, fino ad un massimo del 30%. 1 \"Cortona\" Chardonnay Chardonnay: minimo 85%, possono inoltre concorrere alla produzione di detto vino le uve provenienti da altri Vitigni, a bacca di colore analogo, non aromatiche, idonei alla coltivazione nella Regione Toscana, fino ad un massimo del 15%. \"Cortona\" Grechetto Grechetto: minimo 85%, possono inoltre concorrere alla produzione di detto vino le uve provenienti da altri Vitigni, a bacca di colore analogo, non aromatiche, idonei alla coltivazione nella Regione Toscana, fino ad un massimo del 15%. \"Cortona\" Sauvignon Sauvignon: minimo 85%, possono inoltre concorrere alla produzione di detto vino le uve provenienti da altri Vitigni, a bacca di colore analogo, non aromatiche, idonei alla coltivazione nella Regione Toscana, fino ad un massimo del 15%. \"Cortona\" Cabernet Sauvignon e \"Cortona\" Cabernet Sauvignon Riserva Cabernet Sauvignon: minimo 85%, possono inoltre concorrere alla produzione di detto vino le uve provenienti da altri vitigni, a bacca di colore analogo, non aromatiche, idonei alla coltivazione nella Regione Toscana, fino ad un massimo del 15%. \"Cortona\" Merlot e \"Cortona\" Merlot Riserva Merlot: minimo 85%, possono inoltre concorrere alla produzione di detto vino le uve provenienti da altri vitigni, a bacca di colore analogo, non aromatiche, idonei alla coltivazione nella Regione Toscana, fino ad un massimo del 15%. \"Cortona\" Sangiovese e \"Cortona\" Sangiovese Riserva Sangiovese: minimo 85%, possono inoltre concorrere alla produzione di detto vino le uve provenienti da altri vitigni, a bacca di colore analogo, non aromatiche, idonei alla coltivazione nella Regione Toscana, fino ad un massimo del 15%. \"Cortona\" Syrah e \"Cortona\" Syrah Riserva Syrah: minimo 85%, possono inoltre concorrere alla produzione di detto vino le uve provenienti da altri vitigni, a bacca di colore analogo, non aromatiche, idonei alla coltivazione nella Regione, fino ad un massimo del 15%. \"Cortona\" Vin Santo e “Cortona” Vin Santo Riserva Trebbiano toscano, Grechetto e Malvasia bianca : da soli o congiuntamente minimo 70%, può inoltre concorrere alla produzione di detto vino uve provenienti da il Vitigno a bacca rossa Sangiovese vinificato in bianco previsto per la produzione dei vini “Cortona” fino ad un massimo del 30%. \"Cortona\" Vin Santo Occhio di Pernice Sangiovese, Malvasia nera: da soli o congiuntamente al 100%. 2.2 Si riportano, all’allegato 1, i vitigni complementari che possono concorrere alla produzione dei vini a DOC “Cortona”, iscritti nel Registro nazionale delle varietà di vite per uve da vino, approvato con D.M. 7 maggio 2004 (pubblicato sulla Gazzetta Ufficiale n. 242 del 14 ottobre 2004 e successivi aggiornamenti. 2",
    "lang": "it"
@@ -223,5 +235,36 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Malvasia Nera"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "CABERNET SOUVIGNON"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "Cortona Vin Santo Occhio di Pernice"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-14; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

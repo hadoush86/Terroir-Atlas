@@ -45,52 +45,49 @@
    "mavrodaphni",
    "robola",
    "asproudes",
-   "lagorthi"
+   "lagorthi",
+   "malvasia-bianca-lunga"
   ],
   "unresolved": [
    {
     "name": "Moschatela",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "not in VIVC"
    },
    {
     "name": "Mygdali",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "not in VIVC"
    },
    {
     "name": "Skylopnichtis",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "not in VIVC"
    },
    {
     "name": "Skiadopoulo",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "not in VIVC"
    },
    {
     "name": "Korithi",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "not in VIVC"
    },
    {
     "name": "Katsakoulias",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "not in VIVC"
    },
    {
     "name": "Koutsoubeli",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "not in VIVC"
    },
    {
     "name": "Avgoustiatis",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "not in VIVC"
    },
    {
     "name": "Goustolidi",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "not in VIVC"
    },
    {
     "name": "Violento",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Pavlos",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "not in VIVC"
    }
   ],
   "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
@@ -111,6 +108,9 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-GR-A0945_sd0.txt."
+  },
+  "spec_names": {
+   "malvasia-bianca-lunga": "Pavlos"
   }
  },
  "location": {
@@ -182,5 +182,31 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Moschatela",
+     "Mygdali",
+     "Skylopnichtis",
+     "Skiadopoulo",
+     "Korithi",
+     "Katsakoulias",
+     "Koutsoubeli",
+     "Avgoustiatis",
+     "Goustolidi",
+     "Violento"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2011-12-19; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

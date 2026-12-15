@@ -216,5 +216,31 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "Траминер: Траминер"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2007-05-10; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [
+   {
+    "what": "Grapes named for a wine but missing from the permitted list",
+    "names": [
+     "Ризлинг италиански: Ризлинг италиански",
+     "Тамянка: Тамянка"
+    ],
+    "why": "The wine's own rules name them, but the area's permitted list comes from another copy of the rules; one of the two is probably older."
+   }
+  ],
+  "checked": "2026-12-15"
  }
 }

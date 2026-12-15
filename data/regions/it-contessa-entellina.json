@@ -82,6 +82,8 @@
   "permitted": [
    "ansonica",
    "calabrese",
+   "catarratto-bianco-comune",
+   "catarratto-bianco-lucido",
    "chardonnay-blanc",
    "fiano",
    "garganega",
@@ -91,13 +93,8 @@
    "syrah",
    "viognier"
   ],
-  "unresolved": [
-   {
-    "name": "Minnella Bianca B",
-    "why": "not found in VIVC"
-   }
-  ],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Sicilia in a minor share, which are not listed here. Main grapes as the single document lists them.",
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Sicilia in a minor share, which are not listed here. It names Catarratto without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -127,6 +124,8 @@
   "spec_names": {
    "ansonica": "Ansonica",
    "calabrese": "Calabrese",
+   "catarratto-bianco-comune": "Catarratto Bianco Comune",
+   "catarratto-bianco-lucido": "Catarratto Bianco Lucido",
    "chardonnay-blanc": "Chardonnay",
    "fiano": "Fiano",
    "garganega": "Grecanico Dorato",
@@ -160,6 +159,10 @@
    "CALABRESE O NERO D'AVOLA",
    "ANSONICA O INZOLIA"
   ],
+  "named_as": {
+   "catarratto-bianco-comune": "Catarratto",
+   "catarratto-bianco-lucido": "Catarratto"
+  },
   "proportion_rules": {
    "text": "Articolo 2 Base ampelografica La denominazione di origine controllata “Contessa Entellina” bianco, rosso e rosato e vendemmia tardiva, è riservata ai vini ottenuti dalle uve provenienti da vigneti aventi nell'ambito aziendale la seguente composizione ampelografica: “Contessa Entellina” bianco: Ansonica (o Inzolia) non meno del 50% la restante percentuale deve essere rappresentata dai vitigni a bacca bianca, presenti in ambito aziendale, idonei alla coltivazione nella regione Sicilia, iscritti nel registro nazionale delle varietà di vite per uve da vino approvato, con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. La denominazione di origine controllata “Contessa Entellina”, con la menzione di uno dei seguenti vitigni, “Chardonnay”, “Grecanico”, “Sauvignon”, “Ansonica”, “Catarratto”, “Fiano”, “Viognier” è riservata ai vini ottenuti da uve provenienti da vigneti costituiti per almeno l'85% dal corrispondente vitigno. Possono concorrere altri vitigni idonei alla coltivazione nella regione Sicilia, come sopra specificato, presenti in ambito aziendale, fino a un massimo del 15%. La denominazione di origine controllata “Contessa Entellina”, con la menzione di due dei seguenti vitigni, “Chardonnay”, “Grecanico”, “Sauvignon”, “Ansonica”, “Catarratto”, “Fiano”, “Viognier” è riservata ai vini ottenuti da uve provenienti da vigneti, presenti in ambito aziendale, costituiti per il 100% dai corrispondenti vitigni e la varietà minoritaria deve essere presente per almeno il 15%. “Contessa Entellina” rosso e rosato: Nero d'Avola (o Calabrese) e/o Syrah, non meno del 50%, la restante percentuale deve essere rappresentata da vitigni presenti nell'ambito aziendale, a bacca nera, non aromatici, idonei alla coltivazione nella regione Sicilia, come sopra specificato. La denominazione di origini controllata “Contessa Entellina”, con la menzione di uno dei seguenti vitigni “Nero d'Avola”, “Syrah”, “Cabertnet Sauvignon”, “Pinot nero” e “Merlot” è riservata ai vini ottenuti da uve provenienti da vigneti costituiti per almeno l'85% dal corrispondente vitigno. Possono concorrere altri vitigni a bacca nera, idonei alla coltivazione nella regione Sicilia, come sopra specificato, presenti in ambito aziendale, fino a un massimo del 15%. La denominazione di origini controllata “Contessa Entellina”, con la menzione di due dei seguenti vitigni “Nero d'Avola”, “Syrah”, “Cabertnet Sauvignon”, “Pinot nero” e “Merlot” è riservata ai vini ottenuti da uve provenienti da vigneti, presenti in ambito aziendale, costituiti per il 100% dai corrispondenti vitigni e la varietà minoritaria deve essere presente per almeno il 15%. “Contessa Entellina” vendemmia tardiva: Ansonica (o Inzolia) non meno del 50%, la restante percentuale deve essere rappresentata dai vitigni a bacca bianca, presenti in ambito aziendale, idonei alla coltivazione nella regione Sicilia, come sopra specificato.",
    "lang": "it"
@@ -220,5 +223,30 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "CALABRESE O NERO D'AVOLA",
+     "ANSONICA O INZOLIA"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "Contessa Entellina Catarratto: Catarratto"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1996-11-15; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

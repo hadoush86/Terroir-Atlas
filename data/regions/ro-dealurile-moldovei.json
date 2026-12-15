@@ -108,5 +108,188 @@
     }
    ]
   }
+ },
+ "grapes": {
+  "permitted": [
+   "tamaioasa-bucuresti",
+   "pinot-gris",
+   "feteasca-neagra",
+   "babeasca-neagra",
+   "muscat-ottonel",
+   "cabernet-sauvignon",
+   "aligote",
+   "merlot-noir",
+   "feteasca-regala",
+   "feteasca-alba",
+   "plavaie",
+   "grasa-de-cotnari",
+   "furmint",
+   "codana",
+   "donaris",
+   "francuse",
+   "portugieser-blau",
+   "arcas",
+   "babeasca-gris",
+   "chardonnay-blanc",
+   "aromat-de-iasi",
+   "rkatsiteli",
+   "kadarka-kek",
+   "riesling-weiss",
+   "welschriesling",
+   "galbena-de-odobesti",
+   "crimposie",
+   "crimposie-selectionata",
+   "golia-23549",
+   "negru-aromat",
+   "sarba"
+  ],
+  "unresolved": [
+   {
+    "name": "Sauvignon",
+    "why": "the single document names it, but it fits no single variety in the atlas grape list"
+   },
+   {
+    "name": "Traminer aromat",
+    "why": "the single document names it, but it fits no single variety in the atlas grape list"
+   },
+   {
+    "name": "Ozana",
+    "why": "the single document names it, but it fits no single variety in the atlas grape list"
+   },
+   {
+    "name": "Traminer Roz",
+    "why": "the single document names it, but it fits no single variety in the atlas grape list"
+   },
+   {
+    "name": "Unirea",
+    "why": "the single document names it, but it fits no single variety in the atlas grape list"
+   },
+   {
+    "name": "Balada",
+    "why": "the single document names it, but it fits no single variety in the atlas grape list"
+   },
+   {
+    "name": "Raluca",
+    "why": "the single document names it, but it fits no single variety in the atlas grape list"
+   },
+   {
+    "name": "Burgund Mare",
+    "why": "the single document names it, but it fits no single variety in the atlas grape list"
+   },
+   {
+    "name": "Busuioaca de Bohotin",
+    "why": "the single document names it, but it fits no single variety in the atlas grape list"
+   }
+  ],
+  "spec_names": {
+   "tamaioasa-bucuresti": "Tamâioasă românească",
+   "pinot-gris": "Pinot gris",
+   "feteasca-neagra": "Fetească neagră",
+   "babeasca-neagra": "Băbească neagră",
+   "muscat-ottonel": "Muscat Ottonel",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "aligote": "Aligoté",
+   "merlot-noir": "Merlot",
+   "feteasca-regala": "Fetească regală",
+   "feteasca-alba": "Fetească albă",
+   "plavaie": "Plavaie",
+   "grasa-de-cotnari": "Grasa de Cotnari",
+   "furmint": "Furmint B",
+   "codana": "Codana",
+   "donaris": "Donaris",
+   "francuse": "Francusa",
+   "portugieser-blau": "Portugais Bleu N",
+   "arcas": "Arcas",
+   "babeasca-gris": "Babeasca Gri",
+   "chardonnay-blanc": "Chardonnay B",
+   "aromat-de-iasi": "Aromat de Iasi",
+   "rkatsiteli": "Rkatiteli",
+   "kadarka-kek": "Cadarca",
+   "riesling-weiss": "Riesling de Rhin",
+   "welschriesling": "Riesling Italian",
+   "galbena-de-odobesti": "Zghihara de Husi",
+   "crimposie": "Crâmposie",
+   "crimposie-selectionata": "Crâmposie selectionata",
+   "golia-23549": "Golia",
+   "negru-aromat": "Negru Aromat",
+   "sarba": "Şarba"
+  },
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-RO-A1591",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Section 6 (wine grape varieties); text saved as pipeline/raw/specs/PGI-RO-A1591_sd0.txt."
+   }
+  ],
+  "principal": [
+   "tamaioasa-bucuresti",
+   "pinot-gris",
+   "feteasca-neagra",
+   "babeasca-neagra",
+   "muscat-ottonel",
+   "cabernet-sauvignon",
+   "aligote",
+   "merlot-noir",
+   "feteasca-regala",
+   "feteasca-alba"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-RO-A1591",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-15",
+   "tier": "official",
+   "note": "Section 6 (wine grape varieties); text saved as pipeline/raw/specs/PGI-RO-A1591_sd0.txt."
+  },
+  "note": "Every variety the single document names in its grape section, with its main varieties shown first. 9 names in that list could not be matched to a single variety in the atlas."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Sauvignon",
+     "Traminer aromat",
+     "Ozana",
+     "Traminer Roz",
+     "Unirea",
+     "Balada",
+     "Raluca",
+     "Burgund Mare",
+     "Busuioaca de Bohotin"
+    ],
+    "why": "The official document names it, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "Vin alb: Traminer roz",
+     "Vin alb: Ozana",
+     "Vin alb: Raluca",
+     "Vin alb: Unirea",
+     "Vin roşu: Balada"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2007-04-28; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [
+   {
+    "what": "Grapes named for a wine but missing from the permitted list",
+    "names": [
+     "Vin alb: Sauvignon",
+     "Vin roşu: Pinot noir",
+     "Vin roşu: Burgund mare"
+    ],
+    "why": "The wine's own rules name them, but the area's permitted list comes from another copy of the rules; one of the two is probably older."
+   }
+  ],
+  "checked": "2026-12-15"
  }
 }

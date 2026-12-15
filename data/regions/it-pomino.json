@@ -86,19 +86,11 @@
    "pinot-gris",
    "pinot-noir",
    "sangiovese",
-   "sauvignon-blanc"
+   "sauvignon-blanc",
+   "trebbiano-toscano"
   ],
-  "unresolved": [
-   {
-    "name": "Canaiolo Bianco B",
-    "why": "ambiguous homonym in VIVC: VERNACCIA DI SAN GIMIGNANO (12998); CARGARELLO (2092)"
-   },
-   {
-    "name": "Verdello B",
-    "why": "ambiguous: [12953, 12963, 22304, 22710, 25001]"
-   }
-  ],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Toscana in a minor share, which are not listed here. It also names Trebbiano without saying which variety, so it could not be matched to one grape. Main grapes as the single document lists them.",
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Toscana in a minor share, which are not listed here. It names Trebbiano without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -132,7 +124,8 @@
    "pinot-gris": "Pinot Grigio",
    "pinot-noir": "Pinot Nero",
    "sangiovese": "Prugnolo Gentile",
-   "sauvignon-blanc": "Sauvignon"
+   "sauvignon-blanc": "Sauvignon",
+   "trebbiano-toscano": "Trebbiano Toscano"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [
@@ -152,6 +145,9 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1453_sd0.txt."
+  },
+  "named_as": {
+   "trebbiano-toscano": "Trebbiano"
   },
   "proportion_rules": {
    "text": "Articolo 2 (Base ampelografica) 2.1 I vini di cui all’articolo 1 devono essere ottenuti dalle uve prodotte dai vigneti aventi, nell’ambito aziendale, la seguente composizione ampelografica: “Pomino” Bianco, “Pomino” Bianco riserva, “Pomino” Bianco Vendemmia tardiva: Pinot bianco, Pinot grigio e Chardonnay da soli o congiuntamente: minimo 70%. Possono concorrere alla produzione di detti vini le uve di altri vitigni a frutto bianco idonei alla coltivazione nell’ambito della Regione Toscana per un massimo del 30 % del totale delle viti. 1 “Pomino” Vin santo: Pinot bianco, Pinot grigio, Chardonnay e Trebbiano da soli o congiuntamente: minimo 70%. Possono concorrere alla produzione di detti vini le uve di altri vitigni a frutto bianco idonei alla coltivazione nell’ambito della Regione Toscana per un massimo del 30 % del totale delle viti. “Pomino” Rosso, “Pomino” Rosso riserva, “Pomino” Rosso vendemmia tardiva, “Pomino” Vin Santo Occhio di Pernice: Sangiovese minimo: 50%; Pinot Nero e Merlot da soli o congiuntamente fino ad un massimo del 50%. Possono concorrere alla produzione delle sopra citate tipologie le uve delle varietà di vitigni a frutto rosso idonei alla coltivazione nell’ambito della Regione Toscana, per un massimo del 25% del totale delle viti. “Pomino” Chardonnay: Chardonnay minimo: 85%. Possono concorrere alla produzione di detto vino le uve delle varietà di vitigni a frutto bianco idonei alla coltivazione nell’ambito della Regione Toscana, da soli o congiuntamente per un massimo del 15% del totale delle viti. “Pomino” Sauvignon: Sauvignon minimo: 85%. Possono concorrere alla produzione di detto vino le uve delle varietà di vitigni a frutto bianco idonei alla coltivazione nell’ambito della Regione Toscana, da soli o congiuntamente per un massimo del del 15% del totale delle viti. “Pomino” Pinot Nero: Pinot Nero minimo: 85%. Possono concorrere alla produzione di detto vino le uve delle varietà di vitigni a frutto rosso idonei alla coltivazione nell’ambito della Regione Toscana, da soli o congiuntamente per un massimo del 15% del totale delle viti. “Pomino” Merlot: Merlot minimo: 85%, Possono concorrere alla produzione di detto vino le uve delle varietà di vitigni a frutto rosso idonei alla coltivazione nell’ambito della Regione Toscana, da soli o congiuntamente per un massimo del 15% del totale delle viti. “Pomino” Spumante bianco e rosato (anche riserva): Chardonnay, Pinot bianco e Pinot nero da soli o congiuntamente: minimo 70%. Possono concorrere alla produzione di detti vini le uve di altri vitigni a frutto bianco idonei alla coltivazione nell’ambito della Regione Toscana per un massimo del 30 % del totale delle viti. 2.2 I vitigni idonei alla coltivazione nella Regione Toscana, come sopra richiamato, sono quelli iscritti nel Registro Nazionale delle varietà di vite per uve da vino approvato con Decreto Ministeriale 7 maggio 2004, pubblicato nella Gazzetta Ufficiale n°242 del 14 ottobre 2004, e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare.",
@@ -215,5 +211,15 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1996-11-15; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

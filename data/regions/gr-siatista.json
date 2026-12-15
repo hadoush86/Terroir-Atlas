@@ -44,24 +44,21 @@
   "permitted": [
    "gewuerztraminer",
    "merlot-noir",
-   "cinsaut"
+   "cinsaut",
+   "sevka"
   ],
   "unresolved": [
    {
     "name": "Batiki",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "not in VIVC"
    },
    {
     "name": "Moschomavro",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Chondromavro",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "not in VIVC"
    },
    {
     "name": "Priknadi",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "not in VIVC"
    }
   ],
   "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
@@ -82,6 +79,9 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-GR-A1326_sd0.txt."
+  },
+  "spec_names": {
+   "sevka": "Chondromavro"
   }
  },
  "location": {
@@ -153,5 +153,31 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Batiki",
+     "Moschomavro",
+     "Priknadi"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "Οίνος Λιαστός"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2007-04-28; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

@@ -62,5 +62,20 @@
    }
   ],
   "boundary_note": "Union of the official BCN comuna polygons named in the decree's legal limit. The decree lists Licantén as an area of the Valle del Teno zone, but the comuna of Licantén is not in Teno's comuna list, so this outline lies outside its parent. Drawn as the decree says."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "Chile's wine zones (Decreto 464) certify where the grapes were grown; an area has no grape list of its own (the national list of varieties applies)."
+   }
+  ],
+  "checks": [
+   {
+    "what": "Boundary against Valle del Teno",
+    "why": "About 3% of this area's mapped boundary lies inside Valle del Teno, which is listed as its parent. Areas drawn under separate official rules can cross each other's lines, so this need not be an error, but with so little overlap the parent link may be out of date."
+   }
+  ],
+  "checked": "2026-12-15"
  }
 }

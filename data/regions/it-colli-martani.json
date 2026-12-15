@@ -82,42 +82,28 @@
   "permitted": [
    "cabernet-sauvignon",
    "chardonnay-blanc",
+   "grechetto-bianco",
+   "grechetto-rosso",
    "malvasia-bianca-di-candia",
    "malvasia-bianca-lunga",
    "merlot-noir",
    "pinot-noir",
    "sangiovese",
    "sauvignon-blanc",
+   "trebbiano-giallo",
+   "trebbiano-spoletino",
    "trebbiano-toscano",
-   "vernaccia-nera"
+   "vernaccia-di-san-gimignano",
+   "vernaccia-nera",
+   "welschriesling"
   ],
   "unresolved": [
    {
-    "name": "Biancame B",
-    "why": "ambiguous: [224, 7266, 12628]"
-   },
-   {
-    "name": "Canaiolo Bianco B",
-    "why": "ambiguous homonym in VIVC: VERNACCIA DI SAN GIMIGNANO (12998); CARGARELLO (2092)"
-   },
-   {
-    "name": "Falanghina B",
-    "why": "ambiguous homonym in VIVC: FALANGHINA BENEVENTANA (24584); FALANGHINA FLEGREA (4049)"
-   },
-   {
-    "name": "Greco Bianco",
-    "why": "ambiguous: [224, 4201, 4968, 5096, 7266, 9071, 12628, 27238]"
-   },
-   {
     "name": "Malvasia N",
     "why": "ambiguous: [121, 7136, 7271, 8086, 8478, 9557, 15675, 15685, 22902, 26671]"
-   },
-   {
-    "name": "Verdello B",
-    "why": "ambiguous: [12953, 12963, 22304, 22710, 25001]"
    }
   ],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Umbria in a minor share, which are not listed here. It also names Grechetto, Riesling, Trebbiano and Vernaccia without saying which variety, so they could not be matched to one grape. Main grapes as the single document lists them.",
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Umbria in a minor share, which are not listed here. It names Grechetto, Trebbiano and Vernaccia without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -147,13 +133,19 @@
   "spec_names": {
    "cabernet-sauvignon": "Cabernet Sauvignon",
    "chardonnay-blanc": "Chardonnay",
+   "grechetto-bianco": "Grechetto",
+   "grechetto-rosso": "Grechetto Rosso",
    "malvasia-bianca-di-candia": "Malvasia Bianca Di Candia",
    "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
    "merlot-noir": "Merlot",
    "pinot-noir": "Pinot Nero",
    "sangiovese": "Prugnolo Gentile",
+   "welschriesling": "Riesling Italico",
    "sauvignon-blanc": "Sauvignon",
+   "trebbiano-giallo": "Trebbiano Giallo",
+   "trebbiano-spoletino": "Trebbiano Spoletino",
    "trebbiano-toscano": "Trebbiano Toscano",
+   "vernaccia-di-san-gimignano": "Vernaccia Di S. Giminiano",
    "vernaccia-nera": "Vernaccia Nera"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
@@ -179,6 +171,13 @@
   "principal_unresolved": [
    "Sauvignon"
   ],
+  "named_as": {
+   "grechetto-bianco": "Grechetto",
+   "grechetto-rosso": "Grechetto",
+   "trebbiano-giallo": "Trebbiano",
+   "trebbiano-spoletino": "Trebbiano",
+   "vernaccia-di-san-gimignano": "Vernaccia"
+  },
   "proportion_rules": {
    "text": "Articolo 2 Base ampelografica La denominazione di origine controllata «Colli Martani» con la specificazione di uno dei seguenti vitigni: Trebbiano; Grechetto; Sangiovese; Cabernet sauvignon; Merlot; Sauvignon; Chardonnay; Riesling; 1 Vernaccia è riservata ai vini ottenuti da uve provenienti dai vigneti aventi nell’ambito aziendale, la seguente composizione ampelografica: «Colli Martani» Trebbiano: Trebbiano Toscano: minimo 85%; Possono concorrere alla produzione di detto vino altri vitigni a bacca bianca non aromatici idonei alla coltivazione nella Regione Umbria, fino ad un massimo del 15%. Le uve derivanti dai vitigni Malvasia Bianca di Candia e Malvasia Bianca Lunga, da soli o congiuntamente, non devono superare il 10% del totale complessivo dei vitigni complementari. «Colli Martani» Grechetto e «Colli Martani» Grechetto di Todi: Grechetto: minimo 85%; Possono concorrere alla produzione di detto vino altri vitigni a bacca bianca non aromatici idonei alla coltivazione nella Regione Umbria, fino ad un massimo del 15%. Le uve derivanti dai vitigni Malvasia Bianca di Candia e Malvasia Bianca Lunga, da soli o congiuntamente, non devono superare il 10% del totale complessivo dei vitigni complementari. «Colli Martani» Sangiovese: Sangiovese: minimo 85%; Possono concorrere alla produzione di detto vino altri vitigni a bacca nera idonei alla coltivazione nella Regione Umbria, fino ad un massimo del 15%. «Colli Martani» Cabernet Sauvignon: Cabernet Sauvignon: minimo 85%; Possono concorrere alla produzione di detto vino altri vitigni a bacca nera idonei alla coltivazione nella Regione Umbria, fino ad un massimo del 15%. «Colli Martani» Merlot anche nella tipologia Riserva: Merlot: minimo 85%; Possono concorrere alla produzione di detto vino altri vitigni a bacca nera idonei alla coltivazione nella Regione Umbria, fino ad un massimo del 15%. «Colli Martani» Sauvignon: Sauvignon: minimo 85%; Possono concorrere alla produzione di detto vino altri vitigni a bacca bianca idonei alla coltivazione nella Regione Umbria, fino ad un massimo del 15%. Le uve derivanti dai vitigni Malvasia Bianca di Candia e Malvasia Bianca Lunga, da soli o congiuntamente, non devono superare il 10% del totale complessivo dei vitigni complementari. «Colli Martani» Chardonnay: Chardonnay: minimo 85%; Possono concorrere alla produzione di detto vino altri vitigni a bacca bianca non aromatici idonei alla coltivazione nella Regione Umbria, fino ad un massimo del 15%. Le uve derivanti dai vitigni Malvasia Bianca di Candia e Malvasia Bianca Lunga, da soli o congiuntamente, non devono superare il 10% del totale complessivo dei vitigni complementari. «Colli Martani» Riesling: Riesling: minimo 85%; Possono concorrere alla produzione di detto vino altri vitigni a bacca bianca non aromatici idonei alla coltivazione nella Regione Umbria, fino ad un massimo del 15%. 2 Le uve derivanti dai vitigni Malvasia Bianca di Candia e Malvasia Bianca Lunga, da soli o congiuntamente, non devono superare il 10% del totale complessivo dei vitigni complementari. «Colli Martani» bianco: Trebbiano Toscano: minimo 50%; Possono concorrere alla produzione di detto vino altri vitigni a bacca bianca non aromatici idonei alla coltivazione nella Regione Umbria, fino ad un massimo del 50% ed iscritti nel Registro Nazionale delle varietà di vite per uve da vino, approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. Le uve derivanti dai vitigni Malvasia Bianca di Candia e Malvasia Bianca Lunga, da soli o congiuntamente, non devono superare il 10% del totale complessivo dei vitigni complementari. «Colli Martani» rosso: Sangiovese: minimo 50%; Possono concorrere alla produzione di detto vino altri vitigni a bacca nera idonei alla coltivazione nella Regione Umbria, fino ad un massimo del 50% ed iscritti nel Registro Nazionale delle varietà di vite per uve da vino, approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. «Colli Martani» spumante: Grechetto, Chardonnay, Pinot Nero, da soli o congiuntamente: minimo 50%; Possono concorrere alla produzione di detto vino altri vitigni a bacca bianca idonei alla coltivazione nella Regione Umbria, fino ad un massimo del 50% ed iscritti nel Registro Nazionale delle varietà di vite per uve da vino, approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. Le uve derivanti dai vitigni Malvasia Bianca di Candia e Malvasia Bianca Lunga, da soli o congiuntamente, non devono superare il 10% del totale complessivo dei vitigni complementari. «Colli Martani» Vernaccia: Vernaccia nera: minimo 85% Possono concorrere alla produzione di detto vino altri vitigni idonei alla coltivazione nella Regione Umbria, fino ad un massimo del 15%. Il vino «Colli Martani» Grechetto, può essere designato con il riferimento geografico di «Todi», qualora ottenuto esclusivamente da uve prodotte nella rispettiva zona ricadente nel comune di Todi, indicata nel successivo art. 3. Il vino «Colli Martani» Vernaccia può essere designato con il riferimento geografico di «Cannara», qualora ottenuto esclusivamente da uve prodotte nella rispettiva zona ricadente nel comune di Cannara indicata nel successivo art. 3.",
    "lang": "it"
@@ -240,5 +239,44 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Malvasia"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Sauvignon"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "Colli Martani Vernaccia"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "Colli Martani Trebbiano: Trebbiano",
+     "Colli Martani Vernaccia: Vernaccia"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1996-11-15; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

@@ -82,30 +82,24 @@
   "permitted": [
    "chardonnay-blanc",
    "cococciola",
+   "gewuerztraminer",
+   "malvasia-bianca-di-candia",
+   "malvasia-bianca-lunga",
+   "malvasia-del-lazio",
+   "malvasia-istriana",
    "montepulciano",
    "montonico-bianco",
+   "muscat-a-petits-grains-blancs",
    "passerina",
    "pecorino",
    "pinot-noir",
    "sauvignon-blanc",
    "trebbiano-abruzzese",
-   "trebbiano-toscano"
+   "trebbiano-toscano",
+   "welschriesling"
   ],
-  "unresolved": [
-   {
-    "name": "Biancame B",
-    "why": "ambiguous: [224, 7266, 12628]"
-   },
-   {
-    "name": "Falanghina B",
-    "why": "ambiguous homonym in VIVC: FALANGHINA BENEVENTANA (24584); FALANGHINA FLEGREA (4049)"
-   },
-   {
-    "name": "Regina B",
-    "why": "ambiguous homonym in VIVC: BERMESTIA BIANCA (1178); AFUS ALI (122)"
-   }
-  ],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Abruzzo in a minor share, which are not listed here. It also names Malvasia, Moscato, Riesling and Traminer without saying which variety, so they could not be matched to one grape. Main grapes as the single document lists them.",
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Abruzzo in a minor share, which are not listed here. It names Malvasia and Moscato without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -135,12 +129,19 @@
   "spec_names": {
    "chardonnay-blanc": "Chardonnay",
    "cococciola": "Cococciola",
+   "malvasia-bianca-di-candia": "Malvasia Bianca Di Candia",
+   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
+   "malvasia-del-lazio": "Malvasia Del Lazio",
+   "malvasia-istriana": "Malvasia Istriana",
    "montepulciano": "Montepulciano",
    "montonico-bianco": "Montonico Bianco",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
    "passerina": "Passerina",
    "pecorino": "Pecorino",
    "pinot-noir": "Pinot Nero",
+   "welschriesling": "Riesling Italico",
    "sauvignon-blanc": "Sauvignon",
+   "gewuerztraminer": "Traminer Aromatico",
    "trebbiano-abruzzese": "Trebbiano Abruzzese",
    "trebbiano-toscano": "Trebbiano Toscano"
   },
@@ -175,6 +176,13 @@
   "principal_unresolved": [
    "Riesling Italico B"
   ],
+  "named_as": {
+   "malvasia-bianca-di-candia": "Malvasia",
+   "malvasia-bianca-lunga": "Malvasia",
+   "malvasia-del-lazio": "Malvasia",
+   "malvasia-istriana": "Malvasia",
+   "muscat-a-petits-grains-blancs": "Moscato"
+  },
   "proportion_rules": {
    "text": "Articolo 2 Base ampelografica I vini della denominazione di origine controllata “Abruzzo” devono essere ottenuti dalle uve provenienti dai vigneti aventi, nell’ambito aziendale, la seguente composizione varietale: “Abruzzo” bianco: Trebbiano abruzzese e/o toscano: minimo 85%; possono concorrere le uve di altri vitigni a bacca bianca anche aromatici e a bacca nera non aromatici vinificati in bianco idonei alla coltivazione per la regione Abruzzo, da sole o congiuntamente, fino ad un massimo del 15%, ad eccezione dei vitigni aromatici che possono concorrere complessivamente nella misura massima del 10%; “Abruzzo” rosso: Montepulciano: minimo 85%; possono concorrere le uve di altri vitigni a bacca nera non aromatici idonei alla coltivazione per la regione Abruzzo, da sole o congiuntamente, fino ad un massimo del 15%; 2 Abruzzo” rosato: Montepulciano: minimo 85%; possono concorrere le uve di altri vitigni a bacca bianca anche aromatici e a bacca nera non aromatici idonei alla coltivazione per la regione Abruzzo, da sole o congiuntamente, fino ad un massimo del 15% ad eccezione dei vitigni aromatici che potranno concorrere complessivamente nella misura massima del 10%; “Abruzzo” passito bianco: Malvasia, Moscato, Passerina, Pecorino, Riesling, Sauvignon, Traminer, Trebbiano abruzzese e/o Trebbiano toscano, da soli o congiuntamente: minimo 60%; possono concorrere le uve di altri vitigni idonei alla coltivazione per la regione Abruzzo, da sole o congiuntamente, fino ad un massimo del 40%; “Abruzzo” passito rosso: Montepulciano: minimo 85%; possono concorrere le uve di altri vitigni idonei alla coltivazione nell’ambito della regione Abruzzo, da sole o congiuntamente, fino ad un massimo del 15%; “Abruzzo” spumante bianco: Trebbiano abruzzese e/o Trebbiano toscano, Chardonnay, Cococciola, Montonico, Passerina, Pecorino, Pinot nero da soli o congiuntamente: minimo 60%; possono concorrere le uve di altri vitigni a bacca bianca anche aromatici e a bacca nera non aromatici vinificati in bianco idonei alla coltivazione per la regione Abruzzo, da sole o congiuntamente, fino ad un massimo del 40% ad eccezione dei vitigni aromatici che potranno concorrere complessivamente nella misura massima del 10%; “Abruzzo” spumante rosé: Montepulciano, Pinot nero da soli o congiuntamente: minimo 60%; possono concorrere le uve di altri vitigni a bacca bianca e a bacca nera non aromatici idonei alla coltivazione per la regione Abruzzo, da sole o congiuntamente, fino ad un massimo del 40% ad eccezione dei vitigni aromatici che potranno concorrere complessivamente nella misura massima del 10%; I vini e i vini spumanti a denominazione di origine controllata “Abruzzo” con le specificazioni aggiuntive del nome di uno dei vitigni ed eventuali menzioni aggiuntive di cui all’art. 1, devono essere ottenuti da uve provenienti da vigneti costituiti in ambito aziendale per almeno l’85% dal corrispondente vitigno; possono concorrere altri vitigni, a bacca di colore analogo, idonei alla coltivazione per la regione Abruzzo fino ad un massimo del 15%. La denominazione di origine controllata “Abruzzo” con la specificazione di due vitigni a bacca di colore analogo compresi fra quelli di cui all’articolo 1, comma 1, è consentita a condizione che: - il vino derivi esclusivamente da uve prodotte dai vitigni ai quali si vuole fare riferimento; - l’indicazione in etichetta dei vitigni deve avvenire in ordine decrescente rispetto all’effettivo apporto delle uve da essi ottenute e in caratteri della stessa dimensione e colore; - il quantitativo di uva prodotta per il vitigno presente nella misura minore deve essere comunque superiore al 15% del totale.",
    "lang": "it"
@@ -239,5 +247,29 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Riesling Italico"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "Abruzzo Malvasia - Abruzzo Malvasia superiore: Malvasia"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2011-12-16; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

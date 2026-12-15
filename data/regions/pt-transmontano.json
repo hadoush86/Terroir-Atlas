@@ -98,36 +98,29 @@
    "meslier-saint-francois",
    "moscatel-galego-branco",
    "trousseau-noir",
-   "palomino-fino"
+   "palomino-fino",
+   "jampal"
   ],
   "unresolved": [
    {
-    "name": "Pinheira Branca",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
     "name": "Branda",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "not in VIVC"
    },
    {
     "name": "Gouveio Roxo",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "not in VIVC"
    },
    {
     "name": "Dorinto",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "not in VIVC"
    },
    {
     "name": "Donzelinho Roxo",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Mourisco Branco",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "not in VIVC"
    },
    {
     "name": "Moscatel Galego Tinto",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "not in VIVC"
    }
   ],
   "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
@@ -153,7 +146,9 @@
    "trousseau-noir": "Bastardo",
    "palomino-fino": "Malvasia Rei",
    "siria": "Dona Branca",
-   "vinhao": "Sousao"
+   "vinhao": "Sousao",
+   "jampal": "Pinheira Branca",
+   "trincadeira": "Mourisco Branco"
   }
  },
  "location": {
@@ -225,5 +220,26 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Branda",
+     "Gouveio Roxo",
+     "Dorinto",
+     "Donzelinho Roxo",
+     "Moscatel Galego Tinto"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2007-04-28; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

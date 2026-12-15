@@ -251,5 +251,46 @@
    }
   ],
   "boundary_note": "Centre of the main cluster of the 84 municipalities placed from the product specification's list (3 names could not be placed). This is a marker, not the boundary."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Bastardo Negro",
+     "Forastera Blanca",
+     "Moscatel Negro",
+     "Tintilla",
+     "Torrontés",
+     "Verdello"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Malvasía Rosada"
+    ],
+    "why": "The name fits a variety in VIVC, but its berry colour differs from the colour the rules give."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "Vino de aguja gasificado"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2011-12-23; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [
+   {
+    "what": "Minimum planting density",
+    "why": "400 vines per hectare is far below most European rules. Shown as the specification gives it."
+   }
+  ],
+  "checked": "2026-12-15"
  }
 }

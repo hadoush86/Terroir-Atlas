@@ -54,7 +54,7 @@
   "unresolved": [
    {
     "name": "Verdello",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "fits more than one variety in VIVC"
    }
   ],
   "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 1 name in that list could not be matched to a variety in the atlas: Verdello.",
@@ -179,5 +179,47 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Verdello"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Verdello"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "Val di Magra Bianco: Verdello",
+     "Val di Magra Rosato: Verdello"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [
+   {
+    "what": "Grapes named for a wine but missing from the permitted list",
+    "names": [
+     "Val di Magra Bianco: Groppello",
+     "Val di Magra Rosso: Groppello",
+     "Val di Magra Rosato: Groppello"
+    ],
+    "why": "The wine's own rules name them, but the area's permitted list comes from another copy of the rules; one of the two is probably older."
+   }
+  ],
+  "checked": "2026-12-15"
  }
 }

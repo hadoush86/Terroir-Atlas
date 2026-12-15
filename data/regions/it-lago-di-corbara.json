@@ -82,39 +82,16 @@
   "permitted": [
    "cabernet-sauvignon",
    "chardonnay-blanc",
+   "grechetto-bianco",
+   "grechetto-rosso",
    "merlot-noir",
    "pinot-noir",
    "sangiovese",
    "sauvignon-blanc",
    "vermentino"
   ],
-  "unresolved": [
-   {
-    "name": "Biancame B",
-    "why": "ambiguous: [224, 7266, 12628]"
-   },
-   {
-    "name": "Canaiolo Bianco B",
-    "why": "ambiguous homonym in VIVC: VERNACCIA DI SAN GIMIGNANO (12998); CARGARELLO (2092)"
-   },
-   {
-    "name": "Falanghina B",
-    "why": "ambiguous homonym in VIVC: FALANGHINA BENEVENTANA (24584); FALANGHINA FLEGREA (4049)"
-   },
-   {
-    "name": "Greco Bianco",
-    "why": "ambiguous: [224, 4201, 4968, 5096, 7266, 9071, 12628, 27238]"
-   },
-   {
-    "name": "Malvasia N",
-    "why": "ambiguous: [121, 7136, 7271, 8086, 8478, 9557, 15675, 15685, 22902, 26671]"
-   },
-   {
-    "name": "Verdello B",
-    "why": "ambiguous: [12953, 12963, 22304, 22710, 25001]"
-   }
-  ],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Umbria in a minor share, which are not listed here. It also names Grechetto without saying which variety, so it could not be matched to one grape. Main grapes as the single document lists them.",
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Umbria in a minor share, which are not listed here. It names Grechetto without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -144,6 +121,8 @@
   "spec_names": {
    "cabernet-sauvignon": "Cabernet Sauvignon",
    "chardonnay-blanc": "Chardonnay",
+   "grechetto-bianco": "Grechetto",
+   "grechetto-rosso": "Grechetto Rosso",
    "merlot-noir": "Merlot",
    "pinot-noir": "Pinot Nero",
    "sangiovese": "Prugnolo Gentile",
@@ -171,6 +150,10 @@
   "principal_unresolved": [
    "Sauvignon"
   ],
+  "named_as": {
+   "grechetto-bianco": "Grechetto",
+   "grechetto-rosso": "Grechetto"
+  },
   "proportion_rules": {
    "text": "Articolo 2 Base ampelografica I vini a denominazione di origine controllata \"Lago di Corbara\" devono essere ottenuti dalle uve provenienti dai vigneti aventi nell'ambito aziendale, le seguenti composizioni ampelografiche: \"Lago di Corbara\" rosso e rosso riserva: Cabernet sauvignon, Merlot, Pinot nero e Sangiovese da soli o congiuntamente per almeno il 70%. Possono concorrere alla produzione di detto vino, fino ad un massimo del 30%, le uve a bacca rossa provenienti da altri vitigni non aromatici idonei alla coltivazione per la Regione Umbria ed iscritti nel Registro Nazionale delle varietà di vite per uve da vino, approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. 1 \"Lago di Corbara\" Cabernet sauvignon e Cabernet sauvignon riserva: Cabernet Sauvignon minimo 85%. Possono concorrere alla produzione di detto vino, fino ad un massimo del 15% le uve a bacca rossa provenienti da altri vitigni non aromatici idonei alla coltivazione per la Regione Umbria \"Lago di Corbara\" Merlot e Merlot riserva: Merlot minimo 85%. Possono concorrere alla produzione di detto vino, fino ad un massimo del 15% le uve a bacca rossa provenienti da altri vitigni non aromatici idonei alla coltivazione per la Regione Umbria \"Lago di Corbara\" Pinot nero e Pinot nero riserva: Pinot nero minimo 85%. Possono concorrere alla produzione di detto vino, fino ad un massimo del 15% le uve a bacca rossa provenienti da altri vitigni non aromatici idonei alla coltivazione per la Regione Umbria \"Lago di Corbara\" Sangiovese e Sangiovese riserva: Sangiovese minimo85%. Possono concorrere alla produzione di detto vino, fino ad un massimo del 15% le uve a bacca rossa provenienti da altri vitigni non aromatici idonei alla coltivazione per la Regione Umbria \"Lago di Corbara\" bianco e bianco riserva: Grechetto e Sauvignon per almeno il 60%. Possono concorrere alla produzione di detto vino, fino ad un massimo del 40% le uve a bacca bianca provenienti da altri vitigni non aromatici idonei alla coltivazione per la Regione Umbria ed iscritti nel Registro Nazionale delle varietà di vite per uve da vino, approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. \"Lago di Corbara\" Vermentino e Vermentino riserva: Vermentino nella misura minima dell' 85%. Possono concorrere alla produzione di detto vino, fino ad un massimo del 15% le uve a bacca bianca provenienti da altri vitigni non aromatici idonei alla coltivazione per la Regione Umbria \"Lago di Corbara\" Grechetto e Grechetto riserva: Grechetto nella misura minima dell' 85%. Possono concorrere alla produzione di detto vino, fino ad un massimo del 15% le uve a bacca bianca provenienti da altri vitigni non aromatici idonei alla coltivazione per la Regione Umbria \"Lago di Corbara\" Chardonnay e Chardonnay riserva: Chardonnay nella misura minima dell' 85%. Possono concorrere alla produzione di detto vino, fino ad un massimo del 15% le uve a bacca bianca provenienti da altri vitigni non aromatici idonei alla coltivazione per la Regione Umbria \"Lago di Corbara\" Sauvignon e Sauvignon riserva: Sauvignon nella misura minima dell' 85%. Possono concorrere alla produzione di detto vino, fino ad un massimo del 15% le uve a bacca bianca provenienti da altri vitigni non aromatici idonei alla coltivazione per la Regione Umbria \"Lago di Corbara\" Vendemmia Tardiva: Grechetto e Sauvignon per almeno il 60%. Possono concorrere alla produzione di detto vino, fino ad un massimo del 40% le uve a bacca bianca provenienti da altri vitigni non aromatici idonei alla coltivazione per la Regione Umbria 2 ed iscritti nel Registro Nazionale delle varietà di vite per uve da vino, approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. \"Lago di Corbara\" passito e passito riserva: Grechetto e Sauvignon per almeno il 60%. Possono concorrere alla produzione di detto vino, fino ad un massimo del 40% le uve a bacca bianca provenienti da altri vitigni non aromatici idonei alla coltivazione per la Regione Umbria ed iscritti nel Registro Nazionale delle varietà di vite per uve da vino, approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare.",
    "lang": "it"
@@ -230,5 +213,22 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Sauvignon"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

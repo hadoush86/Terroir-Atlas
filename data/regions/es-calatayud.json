@@ -195,5 +195,26 @@
    }
   ],
   "boundary_note": "Centre of the main cluster of the 46 municipalities placed from the product specification's list. This is a marker, not the boundary."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Wine colour",
+    "names": [
+     "Vino naturalmente dulce",
+     "Vino de vendimia tardía",
+     "Vino de aguja",
+     "Vino espumoso de calidad",
+     "Vinos blancos y tintos de licor"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1992-06-20; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

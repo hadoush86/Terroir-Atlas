@@ -347,5 +347,57 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Bílý Portugal",
+     "Mladen",
+     "Modrava",
+     "Ranuše Muškátová",
+     "Rulenka",
+     "Ryzlink Buketový"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Damascenka",
+     "Veltlínské Červenobílé"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Sylvánské zelené (syn. Sylvánské, Grüner Silvaner)",
+     "smyslu článku 120A NR č.1234/2007",
+     "14 Tramín červený",
+     "08 Sauvignon",
+     "Tramín Cervený"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2006-02-17; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [
+   {
+    "what": "Varieties that are not pure Vitis vinifera",
+    "names": [
+     "Cerason",
+     "Erilon",
+     "Kofranka",
+     "Sevar"
+    ],
+    "why": "VIVC classes them as crosses with other vine species; the rules for this name permit them."
+   }
+  ],
+  "checked": "2026-12-15"
  }
 }

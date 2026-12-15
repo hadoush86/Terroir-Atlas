@@ -91,10 +91,11 @@
    "pinot-gris",
    "raboso-piave",
    "raboso-veronese",
+   "refosco-dal-peduncolo-rosso",
    "sauvignon-blanc"
   ],
   "unresolved": [],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also names Cabernet, Moscato and Refosco without saying which variety, so they could not be matched to one grape. Main grapes as the single document lists them.",
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It names Refosco without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -132,6 +133,7 @@
    "pinot-gris": "Pinot Grigio",
    "raboso-piave": "Raboso Piave",
    "raboso-veronese": "Raboso Veronese",
+   "refosco-dal-peduncolo-rosso": "Refosco Dal Peduncolo Rosso",
    "sauvignon-blanc": "Sauvignon",
    "friulano": "Tocai Friulano"
   },
@@ -158,6 +160,9 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0456_sd0.txt."
+  },
+  "named_as": {
+   "refosco-dal-peduncolo-rosso": "Refosco"
   },
   "proportion_rules": {
    "text": "Articolo 2 Base ampelografica I vini a denominazione di origine controllata «Corti Benedettine del Padovano» con uno dei seguenti riferimenti Pinot bianco, Pinot grigio, Chardonnay, Sauvignon, Tai, Merlot, Cabernet (da Cabernet franc e/o Cabernet Sauvignon e/o Carmenère), Cabernet Sauvignon, Raboso (da Raboso Piave e/o Raboso veronese) e Refosco d.p.r., devono essere ottenuti da uve provenienti da vigneti coltivati, in àmbito aziendale, con i corrispondenti vitigni per almeno l'85%. Possono concorrere, fino a un massimo del 15%, le uve di altri vitigni di colore analogo, non aromatiche, ammessi alla coltivazione per le province di Padova e Venezia I vigneti delle varietà Cabernet franc, Cabernet Sauvignon, Carmenère, Raboso Piave e Raboso veronese devono essere registrati allo schedario viticolo distinti per ciascuna varietà. Il vino a denominazione di origine controllata «Corti Benedettine del Padovano», seguito dalla specificazione «bianco», è ottenuto dalle uve, dai mosti e dai vini, delle seguenti varietà, provenienti dai vigneti di un unico ambito aziendale, idonei alla produzione dei vini di cui al comma 1, nella seguente composizione: Tocai friulano per almeno il 50%, altre varietà a bacca bianca, congiuntamente o disgiuntamente, non aromatiche, elencate al precedente comma 1, fino ad un massimo del 50%. Il vino a denominazione di origine controllata «Corti Benedettine del Padovano», seguito o meno dalla specificazione «Rosso», è ottenuto dalle uve, dai mosti e dai vini, delle seguenti varietà, provenienti dai vigneti di un unico ambito aziendale, idonei alla produzione dei vini di cui al comma 1, nella seguente composizione: Merlot dal 60 al 70%, Raboso Piave e/o Veronese in misura non inferiore al 10%, altre varietà a bacca rossa, congiuntamente o disgiuntamente, non aromatiche, elencate al precedente comma 1, fino ad un massimo del 30%. Il vino a denominazione di origine controllata «Corti Benedettine del Padovano» Moscato spumante o spumante è ottenuto da uve provenienti da vigneti coltivati, in ambito aziendale, con il vitigno Moscato giallo per almeno il 95%, per la rimanente parte possono concorre le uve a bacca bianca, ammessi alla coltivazione per le province nel cui territorio ricade il vigneto in misura non superiore al 5% del totale delle viti idonee alla produzione, come risulta nello Schedario viticolo Veneto. Il vino a denominazione di origine controllata «Corti Benedettine del Padovano» Passito è ottenuto dalle uve, dai mosti e dai vini, delle seguenti varietà, provenienti dai vigneti di un unico ambito aziendale, idonei alla produzione dei vini di cui i al comma 1, nella seguente composizione: Moscato Giallo non meno del 70%; altre varietà a bacca bianca, congiuntamente o disgiuntamente elencate al precedente comma 1, fino a un massimo del 30%.",
@@ -222,5 +227,23 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "Corti Benedettine del Padovano Cabernet: Cabernet",
+     "Corti Benedettine del Padovano Tai: Tai"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2006-02-17; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

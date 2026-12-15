@@ -84,16 +84,7 @@
    "montepulciano",
    "trebbiano-toscano"
   ],
-  "unresolved": [
-   {
-    "name": "Falanghina B",
-    "why": "ambiguous homonym in VIVC: FALANGHINA BENEVENTANA (24584); FALANGHINA FLEGREA (4049)"
-   },
-   {
-    "name": "Tintilia N",
-    "why": "ambiguous homonym in VIVC: CARIGNAN NOIR (2098); TINTILIA DEL MOLISE (26012)"
-   }
-  ],
+  "unresolved": [],
   "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Molise in a minor share, which are not listed here. Main grapes as the single document lists them.",
   "sources": [
    {
@@ -199,5 +190,15 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1996-11-15; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

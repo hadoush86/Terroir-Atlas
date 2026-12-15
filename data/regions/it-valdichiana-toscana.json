@@ -83,6 +83,7 @@
    "cabernet-franc",
    "cabernet-sauvignon",
    "chardonnay-blanc",
+   "grechetto-bianco",
    "malvasia-bianca-di-candia",
    "malvasia-bianca-lunga",
    "malvasia-istriana",
@@ -93,17 +94,8 @@
    "syrah",
    "trebbiano-toscano"
   ],
-  "unresolved": [
-   {
-    "name": "Canaiolo Bianco B",
-    "why": "ambiguous homonym in VIVC: VERNACCIA DI SAN GIMIGNANO (12998); CARGARELLO (2092)"
-   },
-   {
-    "name": "Verdello B",
-    "why": "ambiguous: [12953, 12963, 22304, 22710, 25001]"
-   }
-  ],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Toscana in a minor share, which are not listed here. It also names Cabernet and Grechetto without saying which variety, so they could not be matched to one grape. Main grapes as the single document lists them.",
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Toscana in a minor share, which are not listed here. It names Grechetto without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -134,6 +126,7 @@
    "cabernet-franc": "Cabernet Franc",
    "cabernet-sauvignon": "Cabernet Sauvignon",
    "chardonnay-blanc": "Chardonnay",
+   "grechetto-bianco": "Grechetto",
    "malvasia-bianca-di-candia": "Malvasia Bianca Di Candia",
    "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
    "malvasia-istriana": "Malvasia Istriana",
@@ -167,6 +160,9 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1510_sd0.txt."
+  },
+  "named_as": {
+   "grechetto-bianco": "Grechetto"
   },
   "proportion_rules": {
    "text": "Articolo 2 (Base ampelografica) 2.1 I vini a denominazione di origine controllata «Valdichiana toscana» devono essere ottenuti da uve provenienti da vigneti aventi nell’ambito aziendale la seguente composizione ampelografica: Bianco o Bianco vergine, Spumante e Frizzante: Trebbiano toscano min. 20%; Chardonnay, Pinot bianco, Grechetto, Pinot grigio, da soli o congiuntamente, fino all’80%. Possono concorrere alla produzione di detto vino altri vitigni a bacca bianca, idonei alla coltivazione nell’ambito della regione Toscana fino ad un massimo del 15%. 1 Chardonnay: Chardonnay minimo 85%. Possono concorrere alla produzione di detti vini altri vitigni a bacca bianca idonei alla coltivazione nell’ambito della regione Toscana fino ad un massimo del 15%. Grechetto: Grechetto minimo: 85%. Possono concorrere alla produzione di detti vini altri vitigni a bacca bianca idonei alla coltivazione nell’ambito della regione Toscana fino ad un massimo del 15%. Rosso e Rosato: Sangiovese minimo 50%; Cabernet (Cabernet franc e Cabernet sauvignon), Merlot, Sirah da soli o congiuntamente massimo 50%. Possono concorrere alla produzione di detti vini altri vitigni a bacca rossa idonei alla coltivazione nell’ambito della regione Toscana fino ad un massimo del 15%. Sangiovese: Sangiovese minimo 85%. Possono concorrere alla produzione di detti vini altri vitigni a bacca rossa idonei alla coltivazione nell’ambito della regione Toscana fino ad un massimo del 15%. Vin Santo anche con la menzione riserva: Trebbiano toscano e Malvasia bianca (Malvasia Bianca di Candia, Malvasia Bianca lunga, Malvasia istriana)da soli o congiuntamente minimo 50%. Possono concorrere alla produzione di detti vini altri vitigni a bacca bianca idonei alla coltivazione nell’ambito della regione Toscana fino ad un massimo del 50%. 2.2 Si riportano nell'allegato 1 i vitigni complementari che possono concorrere alla produzione dei vini sopra indicati, iscritti nel Registro nazionale delle varietà di vite per uve da vino approvato con D.M. 7 maggio 2004 (pubblicato sulla G.U. n. 242 del 14 ottobre 2004 e successivi aggiornamenti.",
@@ -231,5 +227,15 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2011-12-23; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

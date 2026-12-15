@@ -80,7 +80,9 @@
  },
  "grapes": {
   "permitted": [
+   "ansonica",
    "cabernet-sauvignon",
+   "calabrese",
    "chardonnay-blanc",
    "garganega",
    "grillo",
@@ -92,12 +94,7 @@
    "sauvignon-blanc",
    "syrah"
   ],
-  "unresolved": [
-   {
-    "name": "Minnella Bianca B",
-    "why": "not found in VIVC"
-   }
-  ],
+  "unresolved": [],
   "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Sicilia in a minor share, which are not listed here. Main grapes as the single document lists them.",
   "sources": [
    {
@@ -126,7 +123,9 @@
    }
   ],
   "spec_names": {
+   "ansonica": "Ansonica",
    "cabernet-sauvignon": "Cabernet Sauvignon",
+   "calabrese": "Calabrese",
    "chardonnay-blanc": "Chardonnay",
    "planta-fina": "Damaschino",
    "garganega": "Grecanico Dorato",
@@ -223,5 +222,23 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "CALABRESE O NERO D'AVOLA",
+     "ANSONICA O INZOLIA"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

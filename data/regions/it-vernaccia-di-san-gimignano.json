@@ -80,23 +80,17 @@
  },
  "grapes": {
   "permitted": [
+   "malvasia-bianca-lunga",
    "sauvignon-blanc",
    "vernaccia-di-san-gimignano",
+   "welschriesling",
    "bruni-54",
    "malvasia-istriana",
-   "mueller-thurgau-weiss"
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs"
   ],
-  "unresolved": [
-   {
-    "name": "Canaiolo Bianco B",
-    "why": "ambiguous homonym in VIVC: VERNACCIA DI SAN GIMIGNANO (12998); CARGARELLO (2092)"
-   },
-   {
-    "name": "Verdello B",
-    "why": "ambiguous: [12953, 12963, 22304, 22710, 25001]"
-   }
-  ],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Toscana in a minor share, which are not listed here. It also names Malvasia, Moscato bianco, Riesling and Traminer without saying which variety, so they could not be matched to one grape. Main grapes as the single document lists them.",
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Toscana in a minor share, which are not listed here. It also names Traminer without saying which variety, so it could not be matched to one grape. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -116,6 +110,8 @@
    }
   ],
   "spec_names": {
+   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
+   "welschriesling": "Riesling Italico",
    "sauvignon-blanc": "Sauvignon",
    "vernaccia-di-san-gimignano": "Vernaccia Di S. Giminiano"
   },
@@ -180,5 +176,15 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

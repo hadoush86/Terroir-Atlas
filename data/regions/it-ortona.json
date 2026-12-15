@@ -83,20 +83,7 @@
    "montepulciano",
    "trebbiano-abruzzese"
   ],
-  "unresolved": [
-   {
-    "name": "Biancame B",
-    "why": "ambiguous: [224, 7266, 12628]"
-   },
-   {
-    "name": "Falanghina B",
-    "why": "ambiguous homonym in VIVC: FALANGHINA BENEVENTANA (24584); FALANGHINA FLEGREA (4049)"
-   },
-   {
-    "name": "Regina B",
-    "why": "ambiguous homonym in VIVC: BERMESTIA BIANCA (1178); AFUS ALI (122)"
-   }
-  ],
+  "unresolved": [],
   "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Abruzzo in a minor share, which are not listed here. Main grapes as the single document lists them.",
   "sources": [
    {
@@ -203,5 +190,15 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2011-12-21; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

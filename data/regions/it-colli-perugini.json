@@ -81,6 +81,8 @@
  "grapes": {
   "permitted": [
    "chardonnay-blanc",
+   "grechetto-bianco",
+   "grechetto-rosso",
    "pinot-blanc",
    "pinot-gris",
    "pinot-noir",
@@ -88,33 +90,8 @@
    "trebbiano-toscano",
    "vermentino"
   ],
-  "unresolved": [
-   {
-    "name": "Biancame B",
-    "why": "ambiguous: [224, 7266, 12628]"
-   },
-   {
-    "name": "Canaiolo Bianco B",
-    "why": "ambiguous homonym in VIVC: VERNACCIA DI SAN GIMIGNANO (12998); CARGARELLO (2092)"
-   },
-   {
-    "name": "Falanghina B",
-    "why": "ambiguous homonym in VIVC: FALANGHINA BENEVENTANA (24584); FALANGHINA FLEGREA (4049)"
-   },
-   {
-    "name": "Greco Bianco",
-    "why": "ambiguous: [224, 4201, 4968, 5096, 7266, 9071, 12628, 27238]"
-   },
-   {
-    "name": "Malvasia N",
-    "why": "ambiguous: [121, 7136, 7271, 8086, 8478, 9557, 15675, 15685, 22902, 26671]"
-   },
-   {
-    "name": "Verdello B",
-    "why": "ambiguous: [12953, 12963, 22304, 22710, 25001]"
-   }
-  ],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Umbria in a minor share, which are not listed here. It also names Grechetto without saying which variety, so it could not be matched to one grape. Main grapes as the single document lists them.",
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Umbria in a minor share, which are not listed here. It names Grechetto without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -143,6 +120,8 @@
   ],
   "spec_names": {
    "chardonnay-blanc": "Chardonnay",
+   "grechetto-bianco": "Grechetto",
+   "grechetto-rosso": "Grechetto Rosso",
    "pinot-blanc": "Pinot Bianco",
    "pinot-gris": "Pinot Grigio",
    "pinot-noir": "Pinot Nero",
@@ -170,6 +149,10 @@
   "principal_unresolved": [
    "CABERNET SOUVIGNON B"
   ],
+  "named_as": {
+   "grechetto-bianco": "Grechetto",
+   "grechetto-rosso": "Grechetto"
+  },
   "proportion_rules": {
    "text": "Articolo 2 Base ampelografica Il vino “Colli Perugini” bianco e vino santo o vin santo deve essere ottenuto dalle uve provenienti dai vigneti aventi nell’ambito aziendale la seguente composizione ampelografica: Trebbiano Toscano almeno 50%. Possono concorrere alla produzione di detto vino altri vitigni a bacca bianca idonei alla coltivazione nella Regione Umbria, fino ad un massimo del 50% con un limite massimo del 10% per le Malvasie ed iscritti nel Registro Nazionale delle varietà di vite per uve da vino, approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. Il vino “Colli Perugini” spumante deve essere ottenuto dalle uve provenienti dai vitigni Grechetto, Chardonnay, Pinot bianco, Pinot nero e Pinot grigio da soli o congiuntamente, per almeno l’80%. Possono concorrere alla produzione di detto vino altri vitigni a bacca bianca idonei alla coltivazione 1 nella Regione Umbria, fino ad un massimo del 20% ed iscritti nel Registro Nazionale delle varietà di vite per uve da vino, approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. I vini “Colli Perugini” rosso, rosato e novello debbono essere ottenuti dalle uve provenienti dai vigneti aventi nell’ambito aziendale la seguente composizione ampelografica: Sangiovese almeno 50%. Possono concorrere alla produzione di detto vino altri vitigni a bacca nera idonei alla coltivazione nella Regione Umbria, fino ad un massimo del 50% ed iscritti nel Registro Nazionale delle varietà di vite per uve da vino, approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. I vini con riferimento al nome di vitigno, di cui all’art. 2, debbono essere ottenuti da vigneti in cui il vitigno sia rappresentato almeno per l’85% mentre i vitigni complementari nelle rispettive tipologie bianchi e neri non debbono superare il 15% e comprendono quelli ammessi alla coltivazione.",
    "lang": "it"
@@ -231,5 +214,37 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "CABERNET SOUVIGNON"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "Colli Perugini Novello",
+     "Colli Perugini Vin Santo"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "Colli Perugini Cabernet: Cabernet"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1982-12-31; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

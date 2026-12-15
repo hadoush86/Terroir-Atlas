@@ -93,13 +93,8 @@
    "sauvignon-blanc",
    "vespaiola"
   ],
-  "unresolved": [
-   {
-    "name": "Negrara N",
-    "why": "ambiguous: [8448, 8449, 22682]"
-   }
-  ],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also names Cabernet without saying which variety, so it could not be matched to one grape. Main grapes as the single document lists them.",
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -222,5 +217,31 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Wine colour",
+    "names": [
+     "Breganze Torcolato",
+     "Breganze Torcolato riserva"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "Breganze Tai: Tai",
+     "Breganze Cabernet: Cabernet"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

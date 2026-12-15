@@ -81,21 +81,15 @@
  "grapes": {
   "permitted": [
    "grechetto-bianco",
+   "malvasia-bianca-di-candia",
+   "malvasia-bianca-lunga",
+   "malvasia-istriana",
    "montepulciano",
    "sangiovese",
    "trebbiano-toscano"
   ],
-  "unresolved": [
-   {
-    "name": "Canaiolo Bianco B",
-    "why": "ambiguous homonym in VIVC: VERNACCIA DI SAN GIMIGNANO (12998); CARGARELLO (2092)"
-   },
-   {
-    "name": "Verdello B",
-    "why": "ambiguous: [12953, 12963, 22304, 22710, 25001]"
-   }
-  ],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Toscana in a minor share, which are not listed here. It also names Malvasia bianca without saying which variety, so it could not be matched to one grape. Main grapes as the single document lists them.",
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Toscana in a minor share, which are not listed here. It names Malvasia bianca without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -124,6 +118,9 @@
   ],
   "spec_names": {
    "grechetto-bianco": "Grechetto",
+   "malvasia-bianca-di-candia": "Malvasia Bianca Di Candia",
+   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
+   "malvasia-istriana": "Malvasia Istriana",
    "montepulciano": "Montepulciano",
    "sangiovese": "Prugnolo Gentile",
    "trebbiano-toscano": "Trebbiano Toscano"
@@ -142,6 +139,11 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1515_sd0.txt."
+  },
+  "named_as": {
+   "malvasia-bianca-di-candia": "Malvasia bianca",
+   "malvasia-bianca-lunga": "Malvasia bianca",
+   "malvasia-istriana": "Malvasia bianca"
   },
   "proportion_rules": {
    "text": "Articolo 2 (Base ampelografica) 2.1 La denominazione di origine controllata \"Vin Santo di Montepulciano\" e le sue specificazioni \"riserva\" e \"occhio di pernice\" sono riservate ai vini ottenuti dalle uve provenienti dai vigneti aventi, nell'ambito aziendale, la seguente composizione varietale: \"Vin Santo di Montepulciano\",\"Vin Santo di Montepulciano\" riserva: 1 Malvasia bianca, Grechetto bianco (localmente detto Pulcinculo), Trebbiano toscano, da soli o congiuntamente minimo 70%. Possono concorrere altri vitigni complementari a bacca bianca per un massimo del 30% idonei alla coltivazione nella Regione Toscana. Sono esclusi i vitigni aromatici. \"Vin Santo di Montepulciano\" Occhio di pernice: Sangiovese (denominato a Montepulciano Prugnolo Gentile) minimo 50%; altri vitigni idonei alla coltivazione nella Regione Toscana da soli o congiuntamente fino ad un massimo del 50%. 2.2 I vitigni idonei alla coltivazione nella Regione Toscana, come sopra richiamato, sono quelli iscritti nel registro nazionale delle varietà di vite per uve da vino approvato con D.M. 7 maggio 2004, pubblicato nella Gazzetta Ufficiale n° 242 del 14 ottobre 2004, e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare.",
@@ -203,5 +205,27 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Wine colour",
+    "names": [
+     "Vin Santo di Montepulciano Occhio di Pernice"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-14; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [
+   {
+    "what": "Yield in litres compared with grapes",
+    "why": "35 hl of wine from 10,000 kg of grapes per hectare is about 35 litres per 100 kg, far below the usual 60 to 75, because the grapes are dried before pressing. Shown as the specification gives it."
+   }
+  ],
+  "checked": "2026-12-15"
  }
 }

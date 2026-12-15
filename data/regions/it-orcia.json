@@ -85,25 +85,18 @@
    "ciliegiolo",
    "foglia-tonda",
    "malvasia-bianca-lunga",
+   "malvasia-nera-di-brindisi",
    "montepulciano",
    "sangiovese",
    "trebbiano-toscano"
   ],
   "unresolved": [
    {
-    "name": "Canaiolo Bianco B",
-    "why": "ambiguous homonym in VIVC: VERNACCIA DI SAN GIMIGNANO (12998); CARGARELLO (2092)"
-   },
-   {
-    "name": "Verdello B",
-    "why": "ambiguous: [12953, 12963, 22304, 22710, 25001]"
-   },
-   {
     "name": "Malvasia Nera N",
     "why": "ambiguous: [7264, 7271, 7272, 7273, 9557, 41789]"
    }
   ],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Toscana in a minor share, which are not listed here. It also names Malvasia nera without saying which variety, so it could not be matched to one grape. Main grapes as the single document lists them.",
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Toscana in a minor share, which are not listed here. It names Malvasia nera without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -136,6 +129,7 @@
    "abrusco": "Colorino",
    "foglia-tonda": "Foglia Tonda",
    "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
+   "malvasia-nera-di-brindisi": "Malvasia Nera Di Brindisi",
    "montepulciano": "Montepulciano",
    "sangiovese": "Prugnolo Gentile",
    "trebbiano-toscano": "Trebbiano Toscano"
@@ -153,6 +147,9 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1442_sd0.txt."
+  },
+  "named_as": {
+   "malvasia-nera-di-brindisi": "Malvasia nera"
   },
   "proportion_rules": {
    "text": "Articolo 2 (Base ampelografia) 2.1 La denominazione «Orcia» senza altra indicazione è riservata al vino rosso, anche con la menzione «riserva», ottenuto da uve provenienti da vigneti aventi, nell’ambito aziendale, la seguente composizione ampelografica: Sangiovese: minimo 60%; possono concorrere alla produzione di detto vino, fino a un massimo del 40%, le uve non aromatiche provenienti da altri vitigni idonei alla coltivazione nell’ambito della Regione Toscana, a condizione che le uve a bacca bianca non superino il 10%. 2.2 La denominazione «Orcia» seguita dalle specificazioni rosato, bianco, Sangiovese, Sangiovese riserva e Vinsanto è riservata ai vini ottenuti dalle uve prodotte dai vigneti aventi, nell’ambito aziendale, la seguente composizione ampelografica: 1 «Orcia» rosato: Sangiovese: minimo 60%; possono concorrere alla produzione di detto vino, fino a un massimo del 40%, le uve non aromatiche provenienti da altri vitigni idonei alla coltivazione nell’ambito della Regione Toscana, a condizione che le uve a bacca bianca non superino il 10%; «Orcia» bianco: Trebbiano toscano: minimo 50%; possono concorrere alla produzione di detto vino, fino a un massimo del 50%, le uve a bacca bianca, non aromatiche, provenienti da altri vitigni idonei alla coltivazione nell’ambito della Regione Toscana; «Orcia» Sangiovese e «Orcia» Sangiovese riserva: Sangiovese: minimo 90%; possono concorrere alla produzione di detto vino, da sole o congiuntamente, fino ad un massimo del 10%, le uve provenienti dalle varietà Canaiolo nero, Colorino, Ciliegiolo, Foglia tonda, Pugnitello e Malvasia nera; «Orcia» Vinsanto o Vin Santo: Trebbiano toscano e Malvasia bianca lunga: da soli o congiuntamente minimo 50%; possono concorrere alla produzione di detto vino, fino a un massimo del 50%, le uve a bacca bianca provenienti da altri vitigni idonei alla coltivazione nell’ambito della Regione Toscana. Si riportano nell’allegato 1 i vitigni complementari che possono essere utilizzati per la produzione dei vini a DOC Orcia iscritti nel Registro Nazionale delle varietà di vite per uve da vino approvato con D.M. 7 maggio 2004 pubblicato nella Gazzetta Ufficiale n. 242 del 14 ottobre 2004, e successivi aggiornamenti.",
@@ -215,5 +212,29 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Malvasia Nera"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "\"Orcia\" Vin Santo"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

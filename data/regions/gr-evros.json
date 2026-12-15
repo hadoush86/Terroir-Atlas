@@ -55,28 +55,18 @@
    "dimyat",
    "pamid",
    "sevka",
-   "garnacha-tinta"
+   "garnacha-tinta",
+   "keratuda",
+   "prokupac"
   ],
   "unresolved": [
    {
-    "name": "Mavroudi",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
     "name": "Moschomavro",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Keratsouda",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Karnachalades",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "not in VIVC"
    },
    {
     "name": "Bogialamades",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "not in VIVC"
    }
   ],
   "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
@@ -102,7 +92,9 @@
    "dimyat": "Zoumiatiko",
    "pamid": "Pamidi",
    "sevka": "Sefka",
-   "garnacha-tinta": "Grenache Rouge"
+   "garnacha-tinta": "Grenache Rouge",
+   "keratuda": "Keratsouda",
+   "prokupac": "Karnachalades"
   }
  },
  "location": {
@@ -174,5 +166,30 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Moschomavro",
+     "Bogialamades"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "Οίνος λικέρ"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2011-12-20; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

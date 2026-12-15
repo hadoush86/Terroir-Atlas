@@ -84,19 +84,11 @@
    "merlot-noir",
    "sangiovese",
    "syrah",
+   "trebbiano-toscano",
    "vermentino"
   ],
-  "unresolved": [
-   {
-    "name": "Canaiolo Bianco B",
-    "why": "ambiguous homonym in VIVC: VERNACCIA DI SAN GIMIGNANO (12998); CARGARELLO (2092)"
-   },
-   {
-    "name": "Verdello B",
-    "why": "ambiguous: [12953, 12963, 22304, 22710, 25001]"
-   }
-  ],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Toscana in a minor share, which are not listed here. It also names Trebbiano without saying which variety, so it could not be matched to one grape. Main grapes as the single document lists them.",
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Toscana in a minor share, which are not listed here. It names Trebbiano without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -128,6 +120,7 @@
    "merlot-noir": "Merlot",
    "sangiovese": "Prugnolo Gentile",
    "syrah": "Syrah",
+   "trebbiano-toscano": "Trebbiano Toscano",
    "vermentino": "Vermentino"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
@@ -146,6 +139,9 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1491_sd0.txt."
+  },
+  "named_as": {
+   "trebbiano-toscano": "Trebbiano"
   },
   "proportion_rules": {
    "text": "Articolo 2 (Base ampelografica) 2.1 I vini a denominazione di origine controllata “Terratico di Bibbona” devono essere ottenuti esclusivamente dalle uve provenienti dalle zone di produzione del successivo articolo 3, da vigneti che, nell’ambito aziendale, abbiano le seguenti composizioni ampelografiche: 1 Terratico di Bibbona bianco: Vermentino: minimo 50%; possono concorrere alla produzione altri vitigni a bacca bianca, ad esclusione del Traminer aromatico, idonei alla coltivazione per la regione Toscana da soli o congiuntamente fino ad un massimo del 50%. Terratico di Bibbona rosso, rosso superiore e rosato: Sangiovese: minimo 35%, Merlot: minimo 35%, possono concorrere alla produzione, altri vitigni a bacca nera, , idonei alla coltivazione per la regione Toscana, da soli o congiuntamente, fino ad un massimo del 30%. I vini a denominazione di origine controllata “Terratico di Bibbona” con le seguenti specificazioni di vitigno: Trebbiano; Vermentino; Sangiovese; Merlot; Cabernet sauvignon; Syrah; devono essere ottenuti da uve dei vitigni corrispondenti, per almeno l’85%. Possono concorrere altri vitigni a bacca dello stesso colore di quello del vitigno specificato in etichetta, ad esclusione del Traminer aromatico, idonei alla coltivazione per la Regione Toscana, fino ad un massimo del 15%. 2.1 Si riportano nell'allegato 1 i vitigni complementari che possono concorrere alla produzione dei vini sopra indicati, iscritti nel Registro nazionale delle varietà di vite per uve da vino approvato con D.M. 7 maggio 2004 (pubblicato sulla G.U. n. 242 del 14 ottobre 2004), e successivi aggiornamenti.",
@@ -208,5 +204,15 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2009-08-08; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

@@ -119,19 +119,19 @@
   "unresolved": [
    {
     "name": "Viktória gyöngye",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "not in VIVC"
    },
    {
     "name": "Leányka",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "not in VIVC"
    },
    {
     "name": "Korona",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "not in VIVC"
    },
    {
     "name": "Piros veltelíni",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "fits more than one variety in VIVC"
    }
   ],
   "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 15 names in that list could not be matched to a variety in the atlas: Zöld szagos, Viktória gyöngye, Cabernet sauv., Blauer Frühburgunder, Alicante boushet, Ezerfürtű and others.",
@@ -384,5 +384,51 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Viktória gyöngye",
+     "Leányka",
+     "Korona"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Piros veltelíni"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Zöld szagos",
+     "Viktória gyöngye",
+     "Cabernet sauv.",
+     "Blauer Frühburgunder",
+     "Alicante boushet",
+     "Ezerfürtű",
+     "Cserszegi fűszeres",
+     "Csabagyöngye",
+     "Leányka",
+     "Korona",
+     "Ügyiratszám: PGI-HU-A1508-AM01",
+     "Rózsakő",
+     "Rozália",
+     "Piros veltelíni"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2007-04-28; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

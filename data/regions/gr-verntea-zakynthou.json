@@ -48,40 +48,37 @@
    "robola",
    "lagorthi",
    "malagouzia",
-   "verdea"
+   "verdea",
+   "malvasia-bianca-lunga"
   ],
   "unresolved": [
    {
     "name": "Moschatela",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "not in VIVC"
    },
    {
     "name": "Mygdali",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "not in VIVC"
    },
    {
     "name": "Kakotrygis",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "not in VIVC"
    },
    {
     "name": "Skiadopoulo",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "not in VIVC"
    },
    {
     "name": "Zakynthino",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "not in VIVC"
    },
    {
     "name": "Goustolidi",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Pavlos",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "not in VIVC"
    },
    {
     "name": "Chlores",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "not in VIVC"
    }
   ],
   "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
@@ -104,7 +101,8 @@
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-GR-A1050_sd0.txt."
   },
   "spec_names": {
-   "verdea": "Vardea"
+   "verdea": "Vardea",
+   "malvasia-bianca-lunga": "Pavlos"
   }
  },
  "location": {
@@ -176,5 +174,35 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Moschatela",
+     "Mygdali",
+     "Kakotrygis",
+     "Skiadopoulo",
+     "Zakynthino",
+     "Goustolidi",
+     "Chlores"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "Οίνος λευκός ξηρός: Σκιαδόπουλο"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2009-08-01; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

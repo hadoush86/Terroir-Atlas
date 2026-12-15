@@ -86,33 +86,18 @@
    "garganega",
    "manzoni-bianco",
    "merlot-noir",
+   "pignoletto",
    "pinot-blanc",
-   "pinot-noir",
    "riesling-weiss",
    "sangiovese",
    "trebbiano-romagnolo",
    "uva-longanesi",
-   "welschriesling"
+   "welschriesling",
+   "chardonnay-blanc",
+   "pinot-gris"
   ],
-  "unresolved": [
-   {
-    "name": "Biancame B",
-    "why": "ambiguous: [224, 7266, 12628]"
-   },
-   {
-    "name": "Bonarda N",
-    "why": "ambiguous: [1543, 2826, 3251, 3626, 3736, 12830, 19014]"
-   },
-   {
-    "name": "Spergola B",
-    "why": "ambiguous: [8075, 10790, 12997]"
-   },
-   {
-    "name": "Uva Del Tunde' N",
-    "why": "not found in VIVC"
-   }
-  ],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Emilia-Romagna in a minor share, which are not listed here. It also names Grechetto gentile and Trebbiano without saying which variety, so they could not be matched to one grape. Main grapes as the single document lists them.",
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Emilia-Romagna in a minor share, which are not listed here. It names Grechetto gentile without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -145,8 +130,8 @@
    "garganega": "Garganega",
    "manzoni-bianco": "Manzoni Bianco",
    "merlot-noir": "Merlot",
+   "pignoletto": "Pignoletto",
    "pinot-blanc": "Pinot Bianco",
-   "pinot-noir": "Pinot Nero",
    "welschriesling": "Riesling Italico",
    "riesling-weiss": "Riesling Renano",
    "sangiovese": "Sangiovese",
@@ -169,6 +154,9 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0507_sd0.txt."
+  },
+  "named_as": {
+   "pignoletto": "Grechetto gentile"
   },
   "proportion_rules": {
    "text": "Articolo 2 Base ampelografica 2.1. I vini di cui all’art. 1 devono essere ottenuti dalle uve prodotte dai vigneti aventi, nell’ambito aziendale, la seguente composizione ampelografica: “Romagna” Albana Spumante: - Albana: minimo 95%; - possono concorrere, fino ad un massimo del 5%, altri vitigni a bacca bianca idonei alla coltivazione per la regione Emilia-Romagna. “Romagna” Bianco anche Frizzante: - Trebbiano romagnolo minimo 70%; - possono concorrere alla produzione di detto vino i vitigni Albana, Chardonnay, Pinot bianco, Pinot grigio, Bombino bianco, Garganega, Grechetto gentile, Riesling renano, Riesling italico, Sangiovese, da soli o congiuntamente, fino ad un massimo del 30%, nonché i vitigni Manzoni bianco, fino ad un massimo del 10%, e Famoso, fino ad un massimo del 5%. “Romagna” Bianco spumante e Bianco spumante di qualità: - Trebbiano romagnolo minimo 70%; - possono concorrere alla produzione di detto vino i vitigni Albana, Chardonnay, Pinot bianco, Pinot grigio, Bombino bianco, Garganega, Grechetto gentile, Riesling renano, Riesling italico, Sangiovese, da soli o congiuntamente, fino ad un massimo del 30%, nonché il vitigno Manzoni bianco fino ad un massimo del 10% e Famoso fino ad un massimo del 5%. “Romagna” Rosato anche Frizzante: - Sangiovese minimo 70%; - possono concorrere alla produzione di detto vino i vitigni Albana, Chardonnay, Pinot bianco, Pinot grigio, Bombino bianco, Garganega, Grechetto gentile, Riesling renano, Riesling italico, Merlot e Uva Longanesi, da soli o congiuntamente, fino ad un massimo del 30%, nonché i vitigni Manzoni bianco, fino ad un massimo del 10%, e Famoso, fino ad un massimo del 5%. 2 “Romagna” Rosato spumante e Rosato spumante di qualità: - Sangiovese minimo 70%; - possono concorrere alla produzione di detto vino i vitigni Albana, Chardonnay, Pinot bianco, Pinot grigio, Bombino bianco, Garganega, Grechetto gentile, Riesling renano, Riesling italico, Merlot e Uva Longanesi, da soli o congiuntamente, fino ad un massimo del 30 %, nonché il vitigno Manzoni bianco fino ad un massimo del 10% e Famoso fino ad un massimo del 5%. “Romagna” Rosso: - Sangiovese minimo 70%; - possono concorrere alla produzione di detto vino tutti i vitigni a bacca di colore analogo non aromatici, idonei alla coltivazione in regione Emilia-Romagna, fino ad un massimo del 30%. “Romagna” Cagnina: - Cagnina: minimo 85%; - possono concorrere, fino ad un massimo del 15%, altri vitigni a bacca nera idonei alla coltivazione per la regione Emilia-Romagna. “Romagna” Pagadebit: - Bombino bianco: minimo 85%; - possono concorrere, fino ad un massimo del 15%, altri vitigni a bacca bianca idonei alla coltivazione per la regione Emilia-Romagna. “Romagna” Sangiovese: - Sangiovese: minimo 85%; - possono concorrere, fino ad un massimo del 15%, altri vitigni a bacca nera idonei alla coltivazione per la regione Emilia-Romagna. “Romagna” Trebbiano: - Trebbiano romagnolo: minimo 85%; - possono concorrere, fino ad un massimo del 15%, altri vitigni a bacca bianca idonei alla coltivazione per la regione Emilia-Romagna.",
@@ -233,5 +221,15 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2011-12-13; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

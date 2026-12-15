@@ -257,5 +257,26 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2011-12-21; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [
+   {
+    "what": "Varieties that are not pure Vitis vinifera",
+    "names": [
+     "Cerason",
+     "Erilon",
+     "Kofranka",
+     "Sevar"
+    ],
+    "why": "VIVC classes them as crosses with other vine species; the rules for this name permit them."
+   }
+  ],
+  "checked": "2026-12-15"
  }
 }

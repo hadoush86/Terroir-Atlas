@@ -85,12 +85,7 @@
   "permitted": [
    "cesanese-comune"
   ],
-  "unresolved": [
-   {
-    "name": "Lecinaro N",
-    "why": "ambiguous: [23025, 24864]"
-   }
-  ],
+  "unresolved": [],
   "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Lazio in a minor share, which are not listed here. Main grapes as the single document lists them.",
   "sources": [
    {
@@ -195,5 +190,15 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

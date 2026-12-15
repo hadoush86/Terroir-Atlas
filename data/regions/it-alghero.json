@@ -80,6 +80,8 @@
  },
  "grapes": {
   "permitted": [
+   "cabernet-franc",
+   "cabernet-sauvignon",
    "chardonnay-blanc",
    "graciano",
    "merlot-noir",
@@ -88,29 +90,8 @@
    "tourbat",
    "vermentino"
   ],
-  "unresolved": [
-   {
-    "name": "Bovale Grande N",
-    "why": "ambiguous homonym in VIVC: CARIGNAN NOIR (2098); NIEDDU MANNU (8546)"
-   },
-   {
-    "name": "Caricagiola N",
-    "why": "ambiguous: [761, 8951]"
-   },
-   {
-    "name": "Falanghina B",
-    "why": "ambiguous homonym in VIVC: FALANGHINA BENEVENTANA (24584); FALANGHINA FLEGREA (4049)"
-   },
-   {
-    "name": "Malvasia N",
-    "why": "ambiguous: [121, 7136, 7271, 8086, 8478, 9557, 15675, 15685, 22902, 26671]"
-   },
-   {
-    "name": "Aniga Bragia B",
-    "why": "colour mismatch"
-   }
-  ],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Sardegna in a minor share, which are not listed here. It also names Cabernet without saying which variety, so it could not be matched to one grape. Main grapes as the single document lists them.",
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Sardegna in a minor share, which are not listed here. It names Cabernet without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -138,6 +119,8 @@
    }
   ],
   "spec_names": {
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
    "graciano": "Cagnulari",
    "chardonnay-blanc": "Chardonnay",
    "merlot-noir": "Merlot",
@@ -239,6 +222,10 @@
    "Caricagiola N",
    "RIESLING ITALICO B."
   ],
+  "named_as": {
+   "cabernet-franc": "Cabernet",
+   "cabernet-sauvignon": "Cabernet"
+  },
   "proportion_rules": {
    "text": "Articolo 2 Base ampelografica La denominazione di origine controllata «Alghero», seguita o no dalle specificazioni bianco, rosato o rosso, è riservata ai vini bianchi, rosati o rossi ottenuti da uve provenienti da vigneti composti, nell'ambito della denominazione, da uno o più vitigni idonei alla coltivazione per la regione Sardegna iscritti nel registro nazionale delle varietà di vite per uve da vino approvato con D.M. 7 maggio 2004 e successivi aggiornamenti (allegato 1), con l'esclusione dei vitigni aromatici. La denominazione «Alghero» seguita da una delle seguenti specificazioni: Torbato; Sauvignon; Chardonnay; Cabernet; Merlot; Sangiovese; Cagnulari o Cagniulari; Vermentino, è riservata ai vini ottenuti da uve provenienti da vigneti composti nell'ambito della denominazione per almeno l'85% dai corrispondenti vitigni. Possono concorrere alla produzione dei detti vini, da sole o congiuntamente, anche le uve provenienti da altri vitigni idonei alla coltivazione per la regione Sardegna purché non superino il 15% del totale. Il vino a denominazione d'origine controllata «Alghero» bianco può essere prodotto anche nelle tipologie frizzante, spumante e passito. Il vino a denominazione d'origine controllata «Alghero» rosato può essere prodotto anche nella tipologia frizzante. Il vino a denominazione d'origine controllata «Alghero» rosso, può essere prodotto anche nelle tipologie novello, liquoroso e riserva. I vini a denominazione d'origine controllata «Alghero» Cabernet, «Alghero» Merlot ed «Alghero» Cagnulari possono essere prodotti anche nella tipologia riserva. Il vino a denominazione d'origine controllata «Alghero» Torbato può essere prodotto nella tipologia spumante. Il vino a denominazione d'origine controllata «Alghero» Chardonnay può essere prodotto anche nella tipologia spumante. Il vino a denominazione d'origine controllata «Alghero» Vermentino può essere prodotto solo nella tipologia frizzante. I vini ottenuti da vigneti iscritti allo schedario dei vigneti DOC Alghero Vermentino, possono in alternativa, previa comunicazione agli organi competenti, essere utilizzati per la produzione dei vini «Vermentino di Sardegna» DOC. 2",
    "lang": "it"
@@ -304,5 +291,28 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Vernaccia di S Gimignano b.",
+     "CALABRESE O NERO D'AVOLA",
+     "Bovale Grande",
+     "ANSONICA O INZOLIA",
+     "Greco Bianco",
+     "Caricagiola",
+     "RIESLING ITALICO"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-14; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

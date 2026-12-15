@@ -83,6 +83,8 @@
    "cabernet-franc",
    "cabernet-sauvignon",
    "canaiolo-nero",
+   "malvasia-bianca-lunga",
+   "malvasia-nera-di-brindisi",
    "sangiovese",
    "trebbiano-toscano"
   ],
@@ -92,7 +94,7 @@
     "why": "ambiguous homonym in VIVC: VERNACCIA DI SAN GIMIGNANO (12998); CARGARELLO (2092)"
    }
   ],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Toscana in a minor share, which are not listed here. It also names Malvasia without saying which variety, so it could not be matched to one grape. Main grapes as the single document lists them.",
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Toscana in a minor share, which are not listed here. It names Malvasia without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -123,6 +125,8 @@
    "cabernet-franc": "Cabernet Franc",
    "cabernet-sauvignon": "Cabernet Sauvignon",
    "canaiolo-nero": "Canaiolo Nero",
+   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
+   "malvasia-nera-di-brindisi": "Malvasia Nera Di Brindisi",
    "sangiovese": "Prugnolo Gentile",
    "trebbiano-toscano": "Trebbiano Toscano"
   },
@@ -143,6 +147,10 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1325_sd0.txt."
+  },
+  "named_as": {
+   "malvasia-bianca-lunga": "Malvasia",
+   "malvasia-nera-di-brindisi": "Malvasia"
   },
   "proportion_rules": {
    "text": "Articolo 2 (Base ampelografica) 2.1 La denominazione di origine controllata “Barco Reale di Carmignano” è riservata ai vini ottenuti dalle uve provenienti dai vigneti aventi, nell’ambito aziendale, la seguente composizione ampelografica: “Barco Reale di Carmignano” e “Barco Reale di Carmignano” Rosato Sangiovese minimo 50%; Canaiolo nero fino al 20%; Cabernet Franc e Cabernet Sauvignon, da soli o congiuntamente dal 10 al 20%; Trebbiano toscano, Canaiolo bianco e Malvasia da soli o congiuntamente fino al massimo del 10%. Possono concorrere alla produzione di detto vino le uve di altri vitigni a bacca rossa, idonei alla coltivazione nell’ambito della Regione Toscana, fino ad un massimo del 10% del totale. 1 2.2 Si riportano nell’allegato n. 1 i vitigni complementari che possono concorrere alla produzione dei vini sopra indicati, iscritti nel Registro nazionale delle varietà di vite per uve da vino approvato con D.M. 7 maggio 2004 (pubblicato dalla G.U. n. 242 del 14 ottobre 2004), e successivi aggiornamenti.",
@@ -205,5 +213,22 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Canaiolo Bianco"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

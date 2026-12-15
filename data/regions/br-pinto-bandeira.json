@@ -142,5 +142,27 @@
     "note": "Text in pipeline/raw/br_inpi/cadernos/br-pinto-bandeira.txt (OCR for scanned files)."
    }
   ]
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Malvasia de Candia",
+     "Moscato Branco",
+     "Peverella"
+    ],
+    "why": "No variety in the atlas grape list goes by this name."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Moscatel Nazareno"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

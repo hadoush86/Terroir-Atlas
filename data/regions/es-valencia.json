@@ -258,5 +258,40 @@
    }
   ],
   "boundary_note": "Centre of the main cluster of the 127 municipalities placed from the product specification's list (4 names could not be placed). This is a marker, not the boundary."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Mandó"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "Vino con mención de crianza, reserva y gran reserva",
+     "Vino de licor blanco, rosado y tinto",
+     "Vino espumoso aromático de calidad blanco, rosado y tinto",
+     "Vino de aguja blanco, rosado y tinto",
+     "Petit Valencia"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "Vino de licor blanco, rosado y tinto: Moscatel"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1986-06-13; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

@@ -48,5 +48,39 @@
    "boundary",
    "all content groups"
   ]
+ },
+ "grapes": {
+  "unresolved": [],
+  "principal": [
+   "montepulciano"
+  ],
+  "permitted": [
+   "montepulciano"
+  ],
+  "proportion_rules": {
+   "text": "Articolo 2 Base ampelografica La Denominazione di Origine Controllata e Garantita “Casauria” è riservata al vino ottenuto dalle uve provenienti da vigneti che nell'ambito aziendale risultano composti dal vitigno Montepulciano almeno per un minimo del 90%; possono concorrere alla produzione di detto vino le uve di altri vitigni a bacca nera non aromatici, idonei alla coltivazione nella regione Abruzzo, fino ad un massimo del 10%.",
+   "lang": "it"
+  },
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. Article 2 names Montepulciano, at least 90%. It also allows other varieties authorised for cultivation in Abruzzo in a minor share, which are not listed here. Main grape as article 2 names it.",
+  "sources": [
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
+   }
+  ]
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2025-11-11; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

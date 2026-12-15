@@ -207,15 +207,15 @@ const grapeNames = () => (grapeNamesP ||= getJSON('data/web/grapes.json'));
 
 function grapeBlock(r, gn = {}) {
   const g = r.grapes, st = r.styles;
-  if (!g && !st) return `<h2>Grapes, styles and rules</h2>${NO_GRAPES}`;
+  const why = r.gaps?.items?.find(x => x.what === 'Grape varieties')?.why;
+  if (!g && !st) return `<h2>Grapes, styles and rules</h2>${why ? `<p class="note">${esc(why)}</p>` : NO_GRAPES}`;
   const gname = x => g.spec_names?.[x] || gn[x]?.[0] || x.replace(/-\d+$/, '').replace(/-/g, ' ');
   return `${g ? `<h2>${g.permitted?.length ? `Permitted grapes (${g.permitted.length})` : g.principal?.length ? 'Main grapes' : 'Grapes'}</h2>` : ''}
     ${!g?.permitted?.length && g?.principal?.length ? `<p>${g.principal.map(x => `<a class="link" href="#/g/${esc(x)}">${esc(gname(x))}</a>`).join(', ')}</p>` : ''}
     ${g?.permitted?.length ? `<p>${g.permitted.map(x => [x, g.spec_names?.[x] || gn[x]?.[0] || x.replace(/-\d+$/, '').replace(/-/g, ' '), gn[x]?.[0]])
       .sort((a, b) => a[1].localeCompare(b[1]))
-      .map(([x, n, intl]) => `<a class="link" href="#/g/${esc(x)}">${esc(n)}</a>${intl && !sameName(intl, n) ? ` <span class="src">(${esc(intl)})</span>` : ''}`).join(', ')}</p>
+      .map(([x, n, intl]) => `<a class="link" href="#/g/${esc(x)}">${esc(n)}</a>${intl && !sameName(intl, n) ? ` <span class="src">(${esc(intl)})</span>` : ''}${g.named_as?.[x] && !sameName(g.named_as[x], n) ? ` <span class="src">(named in the rules as ${esc(g.named_as[x])})</span>` : ''}`).join(', ')}</p>
       ${g.spec_names ? '<p class="note">Names as written in the product specification; the international variety name follows in brackets where it differs.</p>' : ''}` : ''}
-    ${g?.unresolved?.length ? `<p class="note expert-only">Not yet matched to VIVC: ${g.unresolved.map(u => esc(u.name)).join(', ')}</p>` : ''}
     ${grapeRoles(g)}
     ${g?.proportion_rules?.lang === 'it' ? `<details class="expert-only"><summary>Grape rules, in the disciplinare's Italian (article 2)</summary><p class="note">${esc(g.proportion_rules.text)}</p></details>` : ''}
     ${g?.note && !g?.roles ? `<p class="note">${esc(g.note)}</p>` : ''}
@@ -331,7 +331,7 @@ async function wineData(id) {
 const KIND_WORD = { still: 'Still', sparkling: 'Sparkling', 'semi-sparkling': 'Semi-sparkling', fortified: 'Fortified', sweet: 'Sweet',
   'dried-grape': 'From dried grapes', 'late-harvest': 'Late harvest', 'noble-rot': 'Botrytis (noble rot)', flor: 'Aged under flor', oxidative: 'Oxidative ageing' };
 function styleLine(x, gn) {
-  const tags = [x.colour && (COLOUR_WORD[x.colour] || x.colour), ...(x.kinds || []).map(k => KIND_WORD[k] || k)].filter(Boolean);
+  const tags = [x.colour && (COLOUR_WORD[x.colour] || x.colour) + (x.colour_basis === 'grapes' ? ' (the rules name only white grapes)' : ''), ...(x.kinds || []).map(k => KIND_WORD[k] || k)].filter(Boolean);
   const grapes = x.grapes?.length ? x.grapes.map(gr => gr.id ? `<a class="link" href="#/g/${esc(gr.id)}">${esc(gr.name)}</a>` : esc(gr.name)).join(', ') : '';
   return `<li><b>${esc(x.name)}</b>${x.name_en ? ` <span class="src">(${esc(x.name_en)})</span>` : ''}${tags.length ? ` · ${tags.map(esc).join(', ')}` : ''}
     ${x.grapes_rule ? `<br><span class="wine-grapes">${esc(x.grapes_rule)}</span>` : grapes ? `<br><span class="wine-grapes">${grapes}</span>` : ''}
@@ -419,7 +419,19 @@ export async function regionSheet(id, meta) {
     </div>
     <h2>Identity sources</h2>${srcList(r.identity_sources)}
     ${meta ? srcList(meta.sources) : ''}
-    <p class="note expert-only">${cl.year_created?.value != null ? `Established: ${cl.year_created.value}.` : 'Year established: not in the sources loaded so far.'}${cl.year_created?.note ? ' ' + esc(cl.year_created.note) : ''}</p>`;
+    ${cl.year_created?.value != null ? `<p class="note">Established: ${cl.year_created.value}.${cl.year_created?.note ? ' ' + esc(cl.year_created.note) : ''}</p>` : ''}
+    ${gapsBlock(r.gaps)}`;
+}
+
+// What the page does not have, and why; and figures shown as the source gives them although they look unusual.
+// Written by pipeline/src/data_gaps.py (wine data audit, 15 Dec 2026). Shown to everyone, folded.
+function gapsBlock(gp) {
+  if (!gp || !(gp.items?.length || gp.checks?.length)) return '';
+  const li = x => `<li><b>${esc(x.what)}</b>${x.names?.length ? `: ${x.names.map(esc).join(', ')}` : ''}<br><span class="src">${esc(x.why)}</span></li>`;
+  return `<details class="fold gaps"><summary>Missing or unusual, and why (${(gp.items?.length || 0) + (gp.checks?.length || 0)})</summary>
+    ${gp.items?.length ? `<ul class="list">${gp.items.map(li).join('')}</ul>` : ''}
+    ${gp.checks?.length ? `<h3>Shown as the official source gives it</h3><ul class="list">${gp.checks.map(li).join('')}</ul>` : ''}
+    <p class="note">Checked on ${esc(gp.checked)}. Nothing missing is filled in by guesswork.</p></details>`;
 }
 
 /** Appellations permitting a grape, grouped by country name with counts; the grape's home country first, then by size.
@@ -472,7 +484,7 @@ export async function grapeSheet(id) {
   const pics = await getJSON(`data/web/grape_images/${grapeBucket(id)}.json`).catch(() => ({})); // one small file per first letter (audit 12)
   return `<h1>${esc(g.display_name)}</h1><p class="sub">VIVC prime name ${esc(titleCase(g.prime_name))} · VIVC ${g.vivc}</p>
     ${grapePic(pics[id], g.display_name, g.berry_colour, g.berry_colour_search)}
-    <div class="tags"><span class="tag">${esc(g.berry_colour || 'colour ?')}</span><span class="tag">${esc(g.species_class || 'species ?')}</span>
+    <div class="tags"><span class="tag">${esc(g.berry_colour || 'berry colour not recorded in VIVC')}</span><span class="tag">${esc(g.species_class || 'species not recorded in VIVC')}</span>
       ${g.utilization ? `<span class="tag">${esc(g.utilization.toLowerCase())}</span>` : ''}</div>
     <h2>Origin</h2>
     <dl><dt>Country/area</dt><dd>${esc(o.country ? o.country.charAt(0) + o.country.slice(1).toLowerCase() : 'not recorded')}</dd>
@@ -510,7 +522,7 @@ function legendBase(layers, meta) {
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v10-6';
+export const APP_VERSION = 'ta-v10-7';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]

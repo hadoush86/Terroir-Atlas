@@ -87,24 +87,21 @@
    "pinot-blanc",
    "verdot-petit",
    "viognier",
-   "negro-amaro"
+   "negro-amaro",
+   "falanghina-flegrea"
   ],
   "unresolved": [
    {
     "name": "CABERNET SOUVIGNON",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Falanghina",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "not in VIVC"
    },
    {
     "name": "Greco Bianco",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "fits more than one variety in VIVC"
    },
    {
     "name": "Negroamaro Precoce",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "not in VIVC"
    }
   ],
   "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 6 names in that list could not be matched to a variety in the atlas: Viogner, CABERNET SOUVIGNON, ANSONICA O INZOLIA, Greco Bianco, Negroamaro Precoce, MOSCATO BIANCO.",
@@ -313,5 +310,49 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "CABERNET SOUVIGNON",
+     "Negroamaro Precoce"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Greco Bianco"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Viogner",
+     "CABERNET SOUVIGNON",
+     "ANSONICA O INZOLIA",
+     "Greco Bianco",
+     "Negroamaro Precoce",
+     "MOSCATO BIANCO"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "Basilicata con la specificazione del nome del vitigno"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

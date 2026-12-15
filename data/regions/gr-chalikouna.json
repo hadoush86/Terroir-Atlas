@@ -109,5 +109,54 @@
     }
    ]
   }
+ },
+ "grapes": {
+  "permitted": [],
+  "unresolved": [
+   {
+    "name": "Kakotrygis",
+    "why": "the single document names it, but it fits no single variety in the atlas grape list"
+   }
+  ],
+  "spec_names": {},
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A0832",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Section 6 (wine grape varieties); text saved as pipeline/raw/specs/PGI-GR-A0832_sd0.txt."
+   }
+  ],
+  "note": "Every variety the single document names in its grape section; it singles out no main variety. 1 name in that list could not be matched to a single variety in the atlas."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "The official document names grape varieties, but none of them could be matched to one variety in the atlas grape list; their names are listed below."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Kakotrygis"
+    ],
+    "why": "The official document names it, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "Οίνος λευκός ξηρός: κακοτρύγης"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-16; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

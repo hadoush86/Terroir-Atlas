@@ -82,6 +82,8 @@
   "permitted": [
    "cabernet-sauvignon",
    "chardonnay-blanc",
+   "grechetto-bianco",
+   "grechetto-rosso",
    "merlot-noir",
    "pinot-gris",
    "pinot-noir",
@@ -90,33 +92,8 @@
    "vermentino",
    "welschriesling"
   ],
-  "unresolved": [
-   {
-    "name": "Biancame B",
-    "why": "ambiguous: [224, 7266, 12628]"
-   },
-   {
-    "name": "Canaiolo Bianco B",
-    "why": "ambiguous homonym in VIVC: VERNACCIA DI SAN GIMIGNANO (12998); CARGARELLO (2092)"
-   },
-   {
-    "name": "Falanghina B",
-    "why": "ambiguous homonym in VIVC: FALANGHINA BENEVENTANA (24584); FALANGHINA FLEGREA (4049)"
-   },
-   {
-    "name": "Greco Bianco",
-    "why": "ambiguous: [224, 4201, 4968, 5096, 7266, 9071, 12628, 27238]"
-   },
-   {
-    "name": "Malvasia N",
-    "why": "ambiguous: [121, 7136, 7271, 8086, 8478, 9557, 15675, 15685, 22902, 26671]"
-   },
-   {
-    "name": "Verdello B",
-    "why": "ambiguous: [12953, 12963, 22304, 22710, 25001]"
-   }
-  ],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Umbria in a minor share, which are not listed here. It also names Grechetto without saying which variety, so it could not be matched to one grape. Main grapes as the single document lists them.",
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Umbria in a minor share, which are not listed here. It names Grechetto without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -146,6 +123,8 @@
   "spec_names": {
    "cabernet-sauvignon": "Cabernet Sauvignon",
    "chardonnay-blanc": "Chardonnay",
+   "grechetto-bianco": "Grechetto",
+   "grechetto-rosso": "Grechetto Rosso",
    "merlot-noir": "Merlot",
    "pinot-gris": "Pinot Grigio",
    "pinot-noir": "Pinot Nero",
@@ -175,6 +154,10 @@
   "principal_unresolved": [
    "RIESLING ITALICO B."
   ],
+  "named_as": {
+   "grechetto-bianco": "Grechetto",
+   "grechetto-rosso": "Grechetto"
+  },
   "proportion_rules": {
    "text": "Articolo 2 Base ampelografica I vini a denominazione di origine controllata “Torgiano” debbono essere ottenuti dalle uve prodotte nella zona di produzione, così come delimitata nel successivo articolo 3, rispettando, nell’ambito aziendale, la seguente composizione ampelografica: Bianco di Torgiano Trebbiano Toscano: dal 20% al 70%; possono concorrere alla produzione di detto vino altri vitigni a bacca bianca, non aromatici, idonei alla coltivazione per la Regione Umbria fino ad un massimo dell’80%, iscritti nel Registro Nazionale delle varietà di vite per le uve da vino approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. Rosso di Torgiano e Rosato di Torgiano Sangiovese: dal 50% al 100%; possono inoltre concorrere alla produzione di detto vino altri vitigni a bacca rossa, non aromatici, idonei alla coltivazione per la Regione Umbria fino ad un massimo del 50%, iscritti nel Registro Nazionale delle varietà di vite per le uve da vino approvato con D.M. 7 Maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. Merlot di Torgiano Merlot: dall’85% al 100%; possono inoltre concorrere alla produzione di detto vino le uve a bacca rossa idonee alla coltivazione per la Regione Umbria, fino ad un massimo del 15%. Chardonnay di Torgiano Chardonnay: dall’85% al 100%. Possono inoltre concorrere alla produzione di detto vino le uve a bacca bianca, non aromatiche, idonee alla coltivazione per la Regione Umbria, fino ad un massimo del 15%. Pinot Grigio di Torgiano Pinot grigio: dall’85% al 100%; possono inoltre concorrere alla produzione di detto vino le uve a bacca bianca, non aromatiche, idonee alla coltivazione per la Regione Umbria, fino ad un massimo del 15%. Riesling italico di Torgiano Riesling Italico: dall’85% al 100%; possono inoltre concorrere alla produzione di detto vino le uve a bacca bianca, non aromatiche, idonee alla coltivazione per la Regione Umbria, fino ad un massimo del 15%. Cabernet Sauvignon di Torgiano Cabernet sauvignon: dall’85% al 100%; possono inoltre concorrere alla produzione di detto vino le uve a bacca rossa idonee alla coltivazione per la Regione Umbria, fino ad un massimo del 15%. Pinot nero di Torgiano Pinot Nero: dall’85% al 100%; possono inoltre concorrere alla produzione di detto vino le uve a bacca rossa idonee alla coltivazione per la Regione Umbria, fino ad un massimo del 15%. Torgiano Spumante: Chardonnay, Pinot grigio, Pinot nero, Vermentino, Grechetto da soli o congiuntamente minimo 70; possono inoltre concorrere alla produzione di detto vino le uve dei vitigni a bacca bianca non aromatiche idonee alla coltivazione per la Regione Umbria, fino ad un massimo del 30%, iscritti nel Registro nazionale delle varietà di vite per le uve da vino approvato con D.M. 7 maggio 2004 e successivi aggiornamenti riportati nell’allegato 1 del presente disciplinare. Torgiano Spumante Rosè: Sangiovese minimo 50%; possono inoltre concorrere alla produzione di detto vino le uve dei vitigni a bacca bianca e/o rossa non aromatiche idonei alla coltivazione per la Regione Umbria fino ad un massimo del 50% iscritti nel Registro nazionale delle varietà di vite per le uve da vino approvato con D.M. 7 maggio 2004 e successivi aggiornamenti riportati nell’allegato 1 del presente disciplinare. Torgiano Vendemmia Tardiva Chardonnay: minimo il 50%; possono inoltre concorrere alla produzione di detto vini altri vitigni a bacca bianca, non aromatici, idonei alla coltivazione per la Regione Umbria fino ad un massimo del 50%, iscritti nel Registro Nazionale delle varietà di vite per le uve da vino approvato con D.M. 7 Maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. Torgiano Vin Santo: Trebbiano Toscano: dal 20% al 70%, Sangiovese massimo: 10%; possono inoltre concorrere alla produzione di detto vini altri vitigni a bacca bianca, non aromatici, idonei alla coltivazione per la Regione Umbria fino ad un massimo dell’80%, iscritti nel Registro Nazionale delle varietà di vite per le uve da vino approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare.",
    "lang": "it"
@@ -236,5 +219,30 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "RIESLING ITALICO"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [
+   {
+    "what": "Grapes named for a wine but missing from the permitted list",
+    "names": [
+     "Bianco di Torgiano: Riesling"
+    ],
+    "why": "The wine's own rules name them, but the area's permitted list comes from another copy of the rules; one of the two is probably older."
+   }
+  ],
+  "checked": "2026-12-15"
  }
 }

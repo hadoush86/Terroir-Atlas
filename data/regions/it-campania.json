@@ -96,12 +96,7 @@
    "pinot-blanc",
    "piedirosso"
   ],
-  "unresolved": [
-   {
-    "name": "Greco Bianco",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   }
-  ],
+  "unresolved": [],
   "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 1 name in that list could not be matched to a variety in the atlas: Riesling Italico.",
   "sources": [
    {
@@ -314,5 +309,29 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Riesling Italico"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "\"Campania\" con specificazione del vitigno"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2008-03-12; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

@@ -108,5 +108,117 @@
     }
    ]
   }
+ },
+ "grapes": {
+  "permitted": [
+   "feteasca-neagra",
+   "muscat-ottonel",
+   "cabernet-sauvignon",
+   "merlot-noir",
+   "feteasca-regala",
+   "feteasca-alba",
+   "pinot-gris",
+   "alicante-henri-bouschet",
+   "slankamenka-bela",
+   "chardonnay-blanc",
+   "syrah",
+   "kadarka-kek",
+   "riesling-weiss",
+   "welschriesling",
+   "pinot-noir"
+  ],
+  "unresolved": [
+   {
+    "name": "Sauvignon",
+    "why": "the single document names it, but it fits no single variety in the atlas grape list"
+   },
+   {
+    "name": "Traminer Roz",
+    "why": "the single document names it, but it fits no single variety in the atlas grape list"
+   },
+   {
+    "name": "Burgund Mare",
+    "why": "the single document names it, but it fits no single variety in the atlas grape list"
+   }
+  ],
+  "spec_names": {
+   "feteasca-neagra": "Fetească neagră",
+   "muscat-ottonel": "Muscat Ottonel",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "merlot-noir": "Merlot",
+   "feteasca-regala": "Fetească regală",
+   "feteasca-alba": "Fetească albă",
+   "pinot-gris": "Pinot Gris G",
+   "alicante-henri-bouschet": "Alicante Bouschet",
+   "slankamenka-bela": "Majarca Alba",
+   "chardonnay-blanc": "Chardonnay B",
+   "syrah": "Syrah N",
+   "kadarka-kek": "Cadarca",
+   "riesling-weiss": "Riesling de Rhin",
+   "welschriesling": "Riesling Italian",
+   "pinot-noir": "Pinot Noir N"
+  },
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-RO-A0032",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Section 6 (wine grape varieties); text saved as pipeline/raw/specs/PGI-RO-A0032_sd0.txt."
+   }
+  ],
+  "principal": [
+   "feteasca-neagra",
+   "muscat-ottonel",
+   "cabernet-sauvignon",
+   "merlot-noir",
+   "feteasca-regala",
+   "feteasca-alba"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-RO-A0032",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-15",
+   "tier": "official",
+   "note": "Section 6 (wine grape varieties); text saved as pipeline/raw/specs/PGI-RO-A0032_sd0.txt."
+  },
+  "note": "Every variety the single document names in its grape section, with its main varieties shown first. 3 names in that list could not be matched to a single variety in the atlas."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Sauvignon",
+     "Traminer Roz",
+     "Burgund Mare"
+    ],
+    "why": "The official document names it, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "vin alb: Traminer roz"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2007-04-28; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [
+   {
+    "what": "Grapes named for a wine but missing from the permitted list",
+    "names": [
+     "vin alb: Sauvignon blanc",
+     "vin roşu: Burgund mare"
+    ],
+    "why": "The wine's own rules name them, but the area's permitted list comes from another copy of the rules; one of the two is probably older."
+   }
+  ],
+  "checked": "2026-12-15"
  }
 }

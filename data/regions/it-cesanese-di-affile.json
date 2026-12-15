@@ -83,96 +83,10 @@
  },
  "grapes": {
   "permitted": [
-   "ancellotta",
-   "bellone",
-   "biancolella",
-   "blaufraenkisch",
-   "bombino-bianco",
-   "cabernet-eidos",
-   "cabernet-franc",
-   "cabernet-sauvignon",
-   "cabernet-volos",
-   "capolongo",
-   "carmenere",
-   "cesanese-d-affile",
-   "cianorie",
-   "cordenossa",
-   "cot",
-   "fiano",
-   "forastera",
-   "forzarin",
-   "friulano",
-   "gamay-noir",
-   "grechetto-bianco",
-   "greco",
-   "guarnaccia",
-   "julius",
-   "lambrusco-maestri",
-   "malvasia-bianca-di-candia",
-   "malvasia-bianca-lunga",
-   "malvasia-del-lazio",
-   "manseng-petit-blanc",
-   "manzoni-bianco",
-   "marzemino",
-   "maturano-bianco",
-   "merlot-kanthus",
-   "merlot-khorus",
-   "merlot-noir",
-   "montonico-bianco",
-   "moscato-di-terracina",
-   "moscato-giallo",
-   "mostosa",
-   "muscat-a-petits-grains-blancs",
-   "pampanaro",
-   "passerina",
-   "pecorino",
-   "pignolo",
-   "pinot-blanc",
-   "pinot-noir",
-   "raboso-piave",
-   "raboso-veronese",
-   "rebo",
-   "refosco-dal-peduncolo-rosso",
-   "refosco-nostrano",
-   "riesling-weiss",
-   "sauvignon-blanc",
-   "schioppettino",
-   "semillon",
-   "tazzelenghe",
-   "terrano",
-   "trebbiano-giallo",
-   "trebbiano-toscano",
-   "verdicchio-bianco",
-   "verdot-petit",
-   "vermentino",
-   "vernaccia-di-san-gimignano",
-   "viognier",
-   "welschriesling",
-   "piccola-nera"
+   "cesanese-d-affile"
   ],
-  "unresolved": [
-   {
-    "name": "Canaiolo Bianco B",
-    "why": "ambiguous homonym in VIVC: VERNACCIA DI SAN GIMIGNANO (12998); CARGARELLO (2092)"
-   },
-   {
-    "name": "Falanghina B",
-    "why": "ambiguous homonym in VIVC: FALANGHINA BENEVENTANA (24584); FALANGHINA FLEGREA (4049)"
-   },
-   {
-    "name": "Greco Bianco",
-    "why": "ambiguous: [224, 4201, 4968, 5096, 7266, 9071, 12628, 27238]"
-   },
-   {
-    "name": "Piculit-Neri N",
-    "why": "not found in VIVC"
-   },
-   {
-    "name": "Verdello B",
-    "why": "ambiguous: [12953, 12963, 22304, 22710, 25001]"
-   }
-  ],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Lazio in a minor share, which are not listed here. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -189,75 +103,18 @@
     "accessed": "2026-12-13",
     "tier": "official",
     "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0698_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
    }
   ],
   "spec_names": {
-   "ancellotta": "Ancellotta",
-   "bellone": "Bellone",
-   "biancolella": "Biancolella",
-   "bombino-bianco": "Bombino Bianco",
-   "cabernet-franc": "Cabernet Franc",
-   "cabernet-sauvignon": "Cabernet Sauvignon",
-   "capolongo": "Capolongo",
-   "cesanese-d-affile": "Cesanese D'Affile",
-   "cianorie": "Cjanorie",
-   "cordenossa": "Cordenossa",
-   "fiano": "Fiano",
-   "forastera": "Forastera",
-   "forzarin": "Forgiarin",
-   "blaufraenkisch": "Franconia",
-   "gamay-noir": "Gamay",
-   "grechetto-bianco": "Grechetto",
-   "greco": "Greco",
-   "guarnaccia": "Guarnaccia",
-   "lambrusco-maestri": "Lambrusco Maestri",
-   "cot": "Malbech",
-   "malvasia-bianca-di-candia": "Malvasia Bianca Di Candia",
-   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
-   "malvasia-del-lazio": "Malvasia Del Lazio",
-   "manzoni-bianco": "Manzoni Bianco",
-   "marzemino": "Marzemino",
-   "maturano-bianco": "Maturano",
-   "merlot-noir": "Merlot",
-   "montonico-bianco": "Montonico Bianco",
-   "muscat-a-petits-grains-blancs": "Moscato Bianco",
-   "moscato-di-terracina": "Moscato Di Terracina",
-   "moscato-giallo": "Moscato Giallo",
-   "mostosa": "Mostosa",
-   "pampanaro": "Pampanaro",
-   "passerina": "Passerina",
-   "pecorino": "Pecorino",
-   "manseng-petit-blanc": "Petit Manseng",
-   "verdot-petit": "Petit Verdot",
-   "pignolo": "Pignolo",
-   "pinot-blanc": "Pinot Bianco",
-   "pinot-noir": "Pinot Nero",
-   "raboso-piave": "Raboso Piave",
-   "raboso-veronese": "Raboso Veronese",
-   "rebo": "Rebo",
-   "refosco-dal-peduncolo-rosso": "Refosco Dal Peduncolo Rosso",
-   "refosco-nostrano": "Refosco Nostrano",
-   "welschriesling": "Riesling Italico",
-   "riesling-weiss": "Riesling Renano",
-   "sauvignon-blanc": "Sauvignon",
-   "schioppettino": "Schioppettino",
-   "semillon": "Semillon",
-   "tazzelenghe": "Tazzelenghe",
-   "terrano": "Terrano",
-   "friulano": "Tocai Friulano",
-   "verdicchio-bianco": "Trebbiano Di Soave",
-   "trebbiano-giallo": "Trebbiano Giallo",
-   "trebbiano-toscano": "Trebbiano Toscano",
-   "vermentino": "Vermentino",
-   "vernaccia-di-san-gimignano": "Vernaccia Di S. Giminiano",
-   "viognier": "Viognier",
-   "cabernet-eidos": "Cabernet Eidos",
-   "cabernet-volos": "Cabernet Volos",
-   "carmenere": "Carmenere",
-   "julius": "Julius",
-   "merlot-kanthus": "Merlot Kanthus",
-   "merlot-khorus": "Merlot Khorus",
-   "piccola-nera": "Piccola Nera N"
+   "cesanese-d-affile": "Cesanese D'Affile"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [
@@ -270,6 +127,10 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0698_sd0.txt."
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 Base ampelografica Il vino \"Cesanese di Affile\" o \"Affile\" deve essere ottenuto dalle uve prodotte dai vigneti aventi, nell'ambito aziendale, la seguente composizione ampelografica: Cesanese di Affile per non meno del 90%; altri vitigni a bacca rossa idonei alla coltivazione per la Regione Lazio per non più del 10%. La base ampelografica dei vigneti, già iscritti allo schedario viticolo della denominazione di origine controllata \"Cesanese di Affile\" o \"Affile\", deve essere adeguata, entro la decima vendemmia successiva alla data di pubblicazione del presente disciplinare di produzione. Sino alla scadenza, indicata nel precedente comma, i vigneti di cui sopra, iscritti a titolo transitorio allo schedario viticolo della denominazione di origine controllata dei vini \"Cesanese di Affile” o \"Affile\", potranno usufruire della denominazione medesima. 1",
+   "lang": "it"
   }
  },
  "styles": {
@@ -329,5 +190,15 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

@@ -88,24 +88,12 @@
    "merlot-noir",
    "rondinella",
    "trebbiano-giallo",
+   "trebbiano-romagnolo",
    "trebbiano-toscano",
    "verdicchio-bianco"
   ],
-  "unresolved": [
-   {
-    "name": "Bonarda N",
-    "why": "ambiguous: [1543, 2826, 3251, 3626, 3736, 12830, 19014]"
-   },
-   {
-    "name": "Negrara N",
-    "why": "ambiguous: [8448, 8449, 22682]"
-   },
-   {
-    "name": "Schiava N",
-    "why": "ambiguous: [10823, 10825]"
-   }
-  ],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Lombardia in a minor share, which are not listed here. It also names Cabernet and Trebbiano without saying which variety, so they could not be matched to one grape. Main grapes as the single document lists them.",
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Lombardia in a minor share, which are not listed here. It names Trebbiano without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -141,6 +129,7 @@
    "rondinella": "Rondinella",
    "verdicchio-bianco": "Trebbiano Di Soave",
    "trebbiano-giallo": "Trebbiano Giallo",
+   "trebbiano-romagnolo": "Trebbiano Romagnolo",
    "trebbiano-toscano": "Trebbiano Toscano",
    "carmenere": "Carmenere"
   },
@@ -172,6 +161,9 @@
    "NEGRARA N.",
    "RIESLING ITALICO B."
   ],
+  "named_as": {
+   "trebbiano-romagnolo": "Trebbiano"
+  },
   "proportion_rules": {
    "text": "Articolo 2 Base ampelografica 1. I vini a denominazione di origine controllata “Garda Colli Mantovani” bianco anche passito, vendemmia tardiva e riserva devono essere ottenuti dalle uve provenienti da vigneti, aventi in ambito aziendale, la seguente composizione ampelografica: Garganega: massimo: 40% Trebbiano (Trebbiano di Soave o Turbiana e/o Trebbiano giallo, e/o Trebbiano toscano) e/o Chardonnay da soli o congiuntamente fino ad un massimo del 60% Possono concorrere alla produzione di detti vini le uve provenienti da altri vitigni, anche aromatici a bacca bianca o a bacca nera vinificati in bianco, idonei alla coltivazione nella Regione Lombardia fino ad un massimo del 20%. I vitigni aromatici non possono superare il 5%. 2. I vini a denominazione di origine controllata “Garda Colli Mantovani” rosso anche superiore e riserva, Chiaretto devono essere ottenuti dalle uve provenienti dai seguenti vitigni: 1 Cabernet (Cabernet franc e/o Cabernet sauvignon e/o Carmenère), Merlot, Rondinella da soli o congiuntamente per almeno l’85%. Possono concorrere alla produzione di detto vino le uve provenienti da altri vitigni, a bacca nera non aromatici, idonei alla coltivazione nella Regione Lombardia, fino ad un massimo del 15%.",
    "lang": "it"
@@ -233,5 +225,30 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "NEGRARA",
+     "RIESLING ITALICO"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "Garda Colli Mantovani Cabernet: Cabernet"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-14; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

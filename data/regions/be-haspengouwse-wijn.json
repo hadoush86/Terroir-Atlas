@@ -184,5 +184,27 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Wine types",
+    "why": "The document covers only the category 'wine' and names no colours or sub-types; it describes the wines only as complex, rich and mineral with sufficient acidity. Yield is 55 hl/ha, or 80 hl/ha for Müller-Thurgau, Kerner, Ortega, Bacchus, Würzer and Dornfelder."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-14; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [
+   {
+    "what": "Varieties that are not pure Vitis vinifera",
+    "names": [
+     "Bianca"
+    ],
+    "why": "VIVC classes them as crosses with other vine species; the rules for this name permit them."
+   }
+  ],
+  "checked": "2026-12-15"
  }
 }

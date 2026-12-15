@@ -97,27 +97,14 @@
    "lambrusco-salamino",
    "lambrusco-viadanese",
    "malbo-gentile",
-   "montu"
+   "montu",
+   "pignoletto",
+   "trebbiano-modenese",
+   "trebbiano-romagnolo",
+   "trebbiano-toscano"
   ],
-  "unresolved": [
-   {
-    "name": "Biancame B",
-    "why": "ambiguous: [224, 7266, 12628]"
-   },
-   {
-    "name": "Bonarda N",
-    "why": "ambiguous: [1543, 2826, 3251, 3626, 3736, 12830, 19014]"
-   },
-   {
-    "name": "Spergola B",
-    "why": "ambiguous: [8075, 10790, 12997]"
-   },
-   {
-    "name": "Uva Del Tunde' N",
-    "why": "not found in VIVC"
-   }
-  ],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Emilia-Romagna in a minor share, which are not listed here. It also names Grechetto gentile, Lambrusco and Trebbiano without saying which variety, so they could not be matched to one grape. Main grapes as the single document lists them.",
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Emilia-Romagna in a minor share, which are not listed here. It names Grechetto gentile and Trebbiano without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -159,6 +146,10 @@
    "lambrusco-viadanese": "Lambrusco Viadanese",
    "malbo-gentile": "Malbo Gentile",
    "montu": "Montù",
+   "pignoletto": "Pignoletto",
+   "trebbiano-modenese": "Trebbiano Modenese",
+   "trebbiano-romagnolo": "Trebbiano Romagnolo",
+   "trebbiano-toscano": "Trebbiano Toscano",
    "lambrusco-benetti": "Lambrusco Benetti"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
@@ -189,6 +180,12 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0347_sd0.txt."
+  },
+  "named_as": {
+   "pignoletto": "Grechetto gentile",
+   "trebbiano-modenese": "Trebbiano",
+   "trebbiano-romagnolo": "Trebbiano",
+   "trebbiano-toscano": "Trebbiano"
   },
   "proportion_rules": {
    "text": "Articolo 2 Base ampelografica 1 Ministero dell'agricoltura, della sovranità alimentare e delle foreste DIPARTIMENTO DELLA SOVRANITA’ ALIMENTARE E DELL’IPPICA DIREZIONE GENERALE PER LA PROMOZIONE DELLA QUALITÀ AGROALIMENTARE UFFICIO PQA I I vini a denominazione di origine controllata \"Modena\" o \"di Modena\" devono essere ottenuti dalle uve prodotte dai vigneti aventi, nell'ambito aziendale, la seguente composizione ampelografica: Lambrusco - vitigni: Lambrusco Grasparossa, Lambrusco Salamino, Lambrusco di Sorbara, Lambrusco Marani, Lambrusco Maestri, Lambrusco Montericco, Lambrusco Oliva, Lambrusco a foglia frastagliata, Lambrusco Viadanese, Lambrusco Barghi, Lambrusco Benetti, Lambrusco del Pellegrino da soli o congiuntamente, nella misura minima dell'85%. Possono concorrere, da sole o congiuntamente, le uve provenienti dai vitigni Ancellotta, Malbo gentile, Fortana, fino a un massimo del 15%; Bianco - vitigni: Montuni, Grechetto gentile, Trebbiano (tutte le varietà e cloni idonei alla coltivazione nella regione Emilia Romagna), da soli o congiuntamente, nella misura minima dell'85%. Possono concorrere altri vitigni a bacca bianca, non aromatici, idonei alla coltivazione per la regione Emilia- Romagna, fino a un massimo del 15%; Rosso, Rosato - vitigni: Lambrusco Grasparossa, Lambrusco Salamino, Lambrusco di Sorbara, Lambrusco Marani, Lambrusco Maestri, Lambrusco Montericco, Lambrusco Oliva, Lambrusco a foglia frastagliata, Lambrusco Viadanese, Lambrusco Barghi, Lambrusco Benetti, Lambrusco del Pellegrino, minimo 85%; per il complessivo rimanente possono concorrere, da sole o congiuntamente, le uve di altri vitigni a bacca nera idonei alla coltivazione per la regione Emilia-Romagna.",
@@ -252,5 +249,23 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Wine colour",
+    "names": [
+     "Modena spumante o di Modena spumante",
+     "Modena frizzante o di Modena frizzante"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

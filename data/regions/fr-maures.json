@@ -231,76 +231,47 @@
    "tressot-noir",
    "camaralet",
    "malingre-precoce",
-   "palomino-fino"
+   "palomino-fino",
+   "bukettrebe",
+   "servant",
+   "alvarega",
+   "beclan-petit",
+   "planta-fina",
+   "honigler",
+   "bachet-noir"
   ],
   "unresolved": [
    {
     "name": "Muscat Cendré",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "not in VIVC"
    },
    {
     "name": "Muresconu",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "fits more than one variety in VIVC"
    },
    {
     "name": "Noir Fleurien",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "not in VIVC"
    },
    {
     "name": "Pagadebiti",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Bouquettraube",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "fits more than one variety in VIVC"
    },
    {
     "name": "Oberlin",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Bouteillan",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "not in VIVC"
    },
    {
     "name": "Riminèse",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Gros Vert",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Carcajolo Blanc",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "fits more than one variety in VIVC"
    },
    {
     "name": "Rosé du Var",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "not in VIVC"
    },
    {
     "name": "Grassen",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Béclan",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Mayorquin",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Bequignol",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Precoce Bousquet",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Bachet",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "not in VIVC"
    },
    {
     "name": "Durif",
@@ -308,7 +279,7 @@
    },
    {
     "name": "Picardan",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "fits more than one variety in VIVC"
    }
   ],
   "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
@@ -336,7 +307,16 @@
    "tressot-noir": "Tressot",
    "camaralet": "Camaralet de Lasseube",
    "malingre-precoce": "Precoce de Malingre",
-   "palomino-fino": "Listán"
+   "palomino-fino": "Listán",
+   "bukettrebe": "Bouquettraube",
+   "calitor-noir": "Bouteillan",
+   "servant": "Gros Vert",
+   "alvarega": "Carcajolo Blanc",
+   "beclan-petit": "Béclan",
+   "planta-fina": "Mayorquin",
+   "fer": "Bequignol",
+   "honigler": "Precoce Bousquet",
+   "bachet-noir": "Bachet"
   }
  },
  "location": {
@@ -408,5 +388,45 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Muscat Cendré",
+     "Noir Fleurien",
+     "Oberlin",
+     "Rosé du Var",
+     "Grassen"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Muresconu",
+     "Pagadebiti",
+     "Riminèse",
+     "Durif",
+     "Picardan"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "Maures mousseux de qualité",
+     "Maures primeur"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1978-03-17; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

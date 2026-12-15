@@ -82,6 +82,8 @@
   "permitted": [
    "gaglioppo",
    "magliocco-dolce",
+   "malvasia-bianca",
+   "malvasia-nera-di-brindisi",
    "nerello-mascalese",
    "nocera"
   ],
@@ -95,7 +97,7 @@
     "why": "ambiguous: [7264, 7271, 7272, 7273, 9557, 41789]"
    }
   ],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also names Greco bianco, Malvasia bianca and Malvasia nera without saying which variety, so they could not be matched to one grape. Main grapes as the single document lists them.",
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It names Malvasia bianca and Malvasia nera without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. It also names Greco bianco without saying which variety, so it could not be matched to one grape. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -124,6 +126,8 @@
   ],
   "spec_names": {
    "gaglioppo": "Gaglioppo",
+   "malvasia-bianca": "Malvasia Bianca",
+   "malvasia-nera-di-brindisi": "Malvasia Nera Di Brindisi",
    "magliocco-dolce": "Nerello Cappuccio",
    "nerello-mascalese": "Nerello Mascalese",
    "nocera": "Nocera"
@@ -148,6 +152,10 @@
   "principal_unresolved": [
    "Greco Bianco"
   ],
+  "named_as": {
+   "malvasia-bianca": "Malvasia bianca",
+   "malvasia-nera-di-brindisi": "Malvasia nera"
+  },
   "proportion_rules": {
    "text": "Articolo 2 Base ampelografica 1. I vini a denominazione di origine controllata “S. Anna di Isola Capo Rizzuto”, rosso e rosato, devono essere ottenuti da uve provenienti da vigneti aventi nell’ambito aziendale le seguenti composizioni ampelografiche: Gaglioppo dal 40% al 60% ; Nocera, Nerello mascalese, Nerello cappuccio, Malvasia nera, Malvasia bianca e Greco bianco da soli o congiuntamente, dal 40% al 60% con una presenza massima dei vitigni a bacca bianca non superiore al 35% del totale.",
    "lang": "it"
@@ -207,5 +215,30 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Greco Bianco",
+     "Malvasia Nera"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Greco Bianco"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1981-06-11; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

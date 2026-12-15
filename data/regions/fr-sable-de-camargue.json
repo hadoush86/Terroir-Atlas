@@ -65,5 +65,23 @@
    }
   ],
   "boundary_note": "Official INAO parcel-level delimitation (areas where the AOC may be produced), dissolved from the published parcels."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "The EU register (eAmbrosia) holds no single document or product specification file for this name, and the national copy of the rules could not be reached from here."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2023-10-18; that is the register's date, often later than the name's own history."
+   },
+   {
+    "what": "Wine basin",
+    "why": "In Gard, Lot-et-Garonne and Isère the annex names whole 2008 cantons whose communes are not on file here; areas mostly in those cantons are left without a basin rather than guessed."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

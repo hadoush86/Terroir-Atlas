@@ -83,6 +83,7 @@
  },
  "grapes": {
   "permitted": [
+   "albarola",
    "ciliegiolo",
    "dolcetto",
    "genovese",
@@ -118,6 +119,7 @@
    }
   ],
   "spec_names": {
+   "albarola": "Albarola",
    "ciliegiolo": "Ciliegiolo",
    "dolcetto": "Dolcetto",
    "muscat-a-petits-grains-blancs": "Moscato Bianco",
@@ -204,5 +206,22 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Scimicià"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2011-12-09; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

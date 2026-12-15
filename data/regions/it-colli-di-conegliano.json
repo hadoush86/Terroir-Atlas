@@ -90,12 +90,14 @@
    "marzemino",
    "merlot-noir",
    "pinot-blanc",
+   "refosco-dal-peduncolo-rosso",
    "riesling-weiss",
    "sauvignon-blanc",
-   "verdiso"
+   "verdiso",
+   "welschriesling"
   ],
   "unresolved": [],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in the province of Treviso in a minor share, which are not listed here. It also names Refosco and Riesling without saying which variety, so they could not be matched to one grape. Main grapes as the single document lists them.",
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in the province of Treviso in a minor share, which are not listed here. It names Refosco without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -133,6 +135,8 @@
    "marzemino": "Marzemino",
    "merlot-noir": "Merlot",
    "pinot-blanc": "Pinot Bianco",
+   "refosco-dal-peduncolo-rosso": "Refosco Dal Peduncolo Rosso",
+   "welschriesling": "Riesling Italico",
    "riesling-weiss": "Riesling Renano",
    "sauvignon-blanc": "Sauvignon",
    "verdiso": "Verdiso"
@@ -161,6 +165,9 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0453_sd0.txt."
+  },
+  "named_as": {
+   "refosco-dal-peduncolo-rosso": "Refosco"
   },
   "proportion_rules": {
    "text": "Articolo 2 Base ampelografica La denominazione di origine controllata e garantita “Colli di Conegliano” senza altra qualificazione è riservata al vino bianco ottenuto dalle uve provenienti unicamente dai vitigni delle seguenti varietà presenti nei vigneti in ambito aziendale nelle seguenti proporzioni: - Manzoni bianco (I. M. 6.0.13): min. 30%; - Pinot Bianco e/o Chardonnay: min. 30%; - possono concorrere, inoltre, le uve della varietà Sauvignon e/o Riesling (Riesling renano) nella misura massima del 10% ; La denominazione di origine controllata e garantita “Colli di Conegliano” accompagnata obbligatoriamente dalla specificazione tipologica “rosso” è riservata al vino ottenuto dalle uve 1 provenienti unicamente dai vitigni delle seguenti varietà presenti in ambito aziendale nelle seguenti proporzioni: - Cabernet franc, Cabernet sauvignon, Marzemino e Merlot in misura non inferiore al 10% per ciascuna varietà. Il Merlot non può superare in ogni caso il limite massimo del 40%; - possono concorrere inoltre, nella misura massima del 20 % le uve della varietà Incrocio Manzoni 2.15 e/o Refosco p.r.; La denominazione di origine controllata e garantita “Colli di Conegliano” Refrontolo è riservata al vino rosso e rosso passito ottenuto con le uve provenienti dai vitigni delle seguenti varietà presenti nei vigneti in ambito aziendale, nelle seguenti proporzioni, e ubicati all’interno del territorio di cui al successivo art. 3, lettera C): - Marzemino minimo 95%; possono concorrere, inoltre, nella misura massima del 5% le uve provenienti da vitigni a bacca rossa, non aromatici, idonei alla coltivazione nella provincia di Treviso iscritti nel Registro Nazionale delle varietà di vite per uve da vino approvato con D.M. 7 maggio 2004, pubblicato nella Gazzetta Ufficiale n. 242 del 14 ottobre 2004, da ultimo aggiornato con DM 22 aprile 2011, pubblicato nella Gazzetta Ufficiale n. 170 del 23 luglio 2011. La denominazione di origine controllata e garantita “Colli di Conegliano” Torchiato di Fregona è riservata al vino passito bianco ottenuto con le uve provenienti dai vitigni delle seguenti varietà presenti nei vigneti in ambito aziendale nelle seguenti proporzioni e ubicati all’interno del territorio di cui al successivo art. 3, lettera B): - Glera, minimo 30%; - Verdiso, minimo 20%; - Boschera, minimo 25%; - possono concorrere, inoltre, nella misura massima del 15% le uve provenienti da vitigni a bacca bianca, non aromatici, idonei alla coltivazione per la provincia di Treviso, come sopra identificati. -",
@@ -222,5 +229,15 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1996-11-15; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

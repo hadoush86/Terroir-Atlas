@@ -26,6 +26,12 @@ $PY pipeline/src/add_es_us_au.py          # USA (UC Davis AVAs), Spain (eAmbrosi
 $PY pipeline/src/audit_fixes.py            # December 2026 audit: grape-name matches, text scraps, AVA hierarchy, impossible yields (pipeline/config/audit_fixes.json)
 $PY pipeline/src/fr_basins.py              # French wine basins from the annex of Décret n° 2008-1359 (pipeline/config/fr_basins.json)
 $PY pipeline/src/it_disciplinari.py        # Italian DOC/DOCG grapes trimmed to article 2 of each disciplinare (pipeline/raw/it_disciplinari/art2.json)
+$PY pipeline/src/hr_wine_texts.py          # Croatia: wine descriptions from section 4 of the single documents (pipeline/raw/hr_sd)
+$PY pipeline/src/sd_grape_lists.py         # grape lists read from section 6 of EU single documents where none was loaded (pipeline/raw/specs)
+$PY pipeline/src/unresolved_synonyms.py    # unmatched grape names linked through VIVC synonyms when only one variety fits
+$PY pipeline/src/relink_grapes.py          # grape pages: region back-links rebuilt from the region files
+$PY pipeline/src/build_wines.py            # wine types and producers per region (pipeline/raw/wines)
+$PY pipeline/src/data_gaps.py              # 'Missing or unusual, and why' notes per region (needs data/wines)
 $PY pipeline/src/plan_tiles.py
 $PY pipeline/src/build_web.py
 $PY pipeline/checks/run_checks.py

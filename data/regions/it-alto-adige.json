@@ -110,25 +110,20 @@
    "pinot-noir",
    "portugieser-blau",
    "sauvignon-blanc",
+   "schiava-gentile",
+   "schiava-grigia",
+   "schiava-grossa",
    "silvaner-gruen",
    "veltliner-gruen",
    "welschriesling"
   ],
   "unresolved": [
    {
-    "name": "Malvasia N",
-    "why": "ambiguous: [121, 7136, 7271, 8086, 8478, 9557, 15675, 15685, 22902, 26671]"
-   },
-   {
-    "name": "Moscato Rosa Rs",
-    "why": "ambiguous: [8057, 8186]"
-   },
-   {
     "name": "Schiava N",
     "why": "ambiguous: [10823, 10825]"
    }
   ],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in the region in a minor share, which are not listed here. It also names Cabernet, Riesling and Schiava without saying which variety, so they could not be matched to one grape. Main grapes as the single document lists them.",
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in the region in a minor share, which are not listed here. It names Schiava without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -169,6 +164,9 @@
    "portugieser-blau": "Portoghese",
    "welschriesling": "Riesling Italico",
    "sauvignon-blanc": "Sauvignon",
+   "schiava-gentile": "Schiava Gentile",
+   "schiava-grigia": "Schiava Grigia",
+   "schiava-grossa": "Schiava Grossa",
    "silvaner-gruen": "Sylvaner Verde",
    "gewuerztraminer": "Traminer Aromatico",
    "veltliner-gruen": "Veltliner",
@@ -209,6 +207,11 @@
   "principal_unresolved": [
    "RIESLING ITALICO B."
   ],
+  "named_as": {
+   "schiava-gentile": "Schiava",
+   "schiava-grigia": "Schiava",
+   "schiava-grossa": "Schiava"
+  },
   "proportion_rules": {
    "text": "Articolo 2 Base ampelografica La denominazione di origine controllata di cui all'art. 1 è riservata ai vini ottenuti dalle uve provenienti dai vigneti aventi, in ambito aziendale, la seguente composizione varietale: 2.1. «Alto Adige» o «dell'Alto Adige», in lingua tedesca “Südtirol” o “Südtiroler” senza sottozona di cui all'art. 1: a) con la specificazione di uno dei vitigni di cui all’Art. 1 (anche nella tipologia passito o vendemmia tardiva o riserva) è riservata ai vini ottenuti dalle uve provenienti dei vigneti aventi in ambito aziendale almeno l’85% dei corrispondenti vitigni. Possono concorrere, fino a un massimo del 15%, le uve di altri vitigni a bacca di colore analogo idonei alla coltivazione nella Provincia autonoma di Bolzano. b) con la specificazione di due vitigni (Cabernet-Merlot, Cabernet-Lagrein, Merlot-Lagrein): vigneti che possono concorrere congiuntamente alla produzione dei mosti e dei vini. Entrambe le varietà devono essere presenti per oltre il 15% del totale. In etichetta il vitigno preponderante precede l'altro ed entrambi sono riportati in caratteri uguali e sulla stessa riga, utilizzando il sinonimo Cabernet per il Cabernet Franc e il Cabernet Sauvignon; c) spumante a fermentazione in bottiglia: uve Pinot Bianco e/o Pinot Nero e/o Chardonnay, iscritti allo Schedario. Per il tipo «rosè» il Pinot Nero deve essere presente per almeno il 20%; d) bianco, in lingua tedesca «Weiss», senza menzione del vitigno, anche nella tipologia passito o vendemmia tardiva o riserva: Chardonnay e/o Pinot Bianco e/o Pinot Grigio e/o Müller Thurgau e/o Sauvignon, e/o Riesling e/o Silvaner e/o Traminer Aromatico e/o Kerner da soli o congiuntamente per almeno 80 %. Per la restante parte possono concorrere i vitigni a bacca bianca idonei alla coltivazione nella Provincia autonoma di Bolzano. e) passito con la specificazione di due vitigni: Chardonnay e/o Pinot Bianco e/o Pinot Grigio devono essere presenti due di tali varietà ed entrambe devono essere presenti per oltre il 15% del totale; f) con la specificazione di due vitigni (Chardonnay-Pinot Bianco, Chardonnay-Pinot Grigio, Pinot Bianco-Pinot Grigio): vigneti che possono concorrere congiuntamente alla produzione dei mosti e dei vini. Entrambe le varietà devono essere presenti per oltre il 15% del totale. g) Rosso, in lingua tedesca «Rot», senza menzione del vitigno, anche riserva: Schiava e/o Lagrein e/o Pinot Nero e/o Merlot e/o Cabernet da soli o congiuntamente per almeno 80 %. Per la restante parte possono concorrere i vitigni a bacca rossa idonei alla coltivazione nella Provincia autonoma di Bolzano. 4 2.2. “Alto Adige Colli di Bolzano” in lingua tedesca “Südtirol Bozner Leiten”; “Alto Adige Meranese di Collina” o “Alto Adige Meranese” in lingua tedesca “Südtirol Meraner” o “Meraner Hügel”, “Meranese Burgraviato” in lingua tedesca Meraner Burggräfler; “Alto Adige Santa Maddalena” in lingua tedesca “Südtirol St. Magdalener”: vigneti con almeno l'85% di vitigni Schiave. Per la differenza fino al 15% è consentita la presenza di altri vitigni a frutto di colore analogo e idonei alla coltivazione nella Provincia autonoma di Bolzano; 2.3. «Alto Adige» «Terlano» in lingua tedesca “Südtirol Terlaner”: a) con specificazione di vitigno: vigneti costituiti per almeno l'85% dai vitigni della varietà specificata (Pinot Bianco, Chardonnay, Riesling Italico, Riesling, Sauvignon, Sylvaner, Müller Thurgau, Pinot Grigio). Possono essere presenti nei vigneti, per la differenza fino al 15% altri vitigni a frutto di colore analogo e idonei alla coltivazione nella Provincia autonoma di Bolzano; b) senza specificazione di vitigno: vigneti con Pinot Bianco e/o Chardonnay non meno del 50% e per la restante percentuale, congiuntamente o disgiuntamente da: Riesling Italico, Riesling, Sauvignon, Sylvaner, Müller Thurgau e Pinot Grigio, che possono concorrere alla produzione dei mosti e dei vini. E' ammessa la presenza di altri vitigni a frutto di colore analogo e idonei alla coltivazione per la Provincia autonoma di Bolzano, nella misura massima del 15%; 2.4. «Alto Adige» «Valle Isarco»: in lingua tedesca “Südtirol Eisacktaler”: a) con specificazione di vitigno: vigneti costituiti per almeno l'85% dai vitigni della varietà specificata (Traminer Aromatico, Pinot Grigio, Veltliner, Sylvaner, Müller Thurgau, Kerner, Riesling, Pinot Bianco, Chardonnay, Sauvignon). Possono essere presenti nei vigneti, per la differenza fino al 15% altri vitigni a frutto di colore analogo e idonei alla coltivazione per la provincia autonoma di Bolzano; b) bianco, in lingua tedesca «Weiss», senza menzione del vitigno, anche riserva: Müller Thurgau e/o Silvaner e/o Veltliner e/o Riesling almeno 65 %. Per la restante parte possono concorrere i seguenti vitigni a bacca bianca idonei per la sottozona Valle Isarco: Pinot Grigio, Kerner, Pinot Bianco, Chardonnay, Sauvignon. c) per i vini designati «Alto Adige Valle Isarco Klausner Laitacher» le uve devono provenire da vigneti costituiti dai vitigni Schiava e/o Portoghese e/o Lagrein e/o Pinot Nero, situati nei comuni di Barbiano, Chiusa, Velturno e Villandro; 2.5. «Alto Adige» «Valle Venosta» in lingua tedesca “Südtirol Vinschgau” con la menzione obbligatoria del vitigno: Chardonnay, Kerner, Müller Thurgau, Pinot Bianco, Pinot Grigio, Riesling, Traminer Aromatico, Sauvignon, Pinot Nero, Schiava: vigneti costituiti per almeno l'85% dai corrispondenti vitigni. Per il restante 15% possono essere presenti altri vitigni a frutto di colore analogo e idonei alla coltivazione per la provincia autonoma di Bolzano; 2.6. Se la denominazione di origine controllata di cui all’art. 1 è seguita da una delle seguenti “unità geografiche aggiuntive”, come definite nell’ art. 7.2, la base ampelografica definita per ciascuna tipologia di vino nel presente articolo 2, è limitata ai seguenti vitigni, sia per quanto riguarda la varietà́ principale che anche per quanto riguarda eventuali varietà complementari: Nel comune di Aldino: - Aldein-Aich: vitigni Pinot Bianco, Pinot Nero; Nel comune di Appiano: 5 - Eppan Berg: vitigni Pinot Bianco, Chardonnay, Pinot Grigio, Sauvignon, Pinot Nero; - Eppan-Berg-Schulthaus: vitigno Pinot Bianco; - Montiggl: vitigni Sauvignon, Chardonnay, Riesling, Pinot Bianco, Pinot Grigio; - Girlan: vitigni Pinot Bianco, Chardonnay, Sauvignon, Pinot Nero, Schiava; - Girlan-Gschleier: vitigno Schiava; - Kreit: vitigni Pinot Bianco, Chardonnay, Sauvignon, Pinot Grigio, Pinot Nero; - St. Anna: vitigni Pinot Bianco, Pinot Grigio, Chardonnay, Sauvignon, Pinot Nero; - Maderneid: vitigni Chardonnay, Sauvignon, Pinot Grigio, Pinot Nero, Merlot; - Missian: vitigni Pinot Bianco, Chardonnay, Sauvignon, Schiava; - Paulsner Feld: vitigni Pinot Grigio, Sauvignon, Traminer Aromatico, Pinot Nero, Merlot; - Huberfeld: vitigni: Chardonnay, Schiava, Lagrein, Merlot, Cabernet; Nel comune di Bolzano: - Gries: vitigni Lagrein, Merlot, Cabernet; - Gries-Moritzing: vitigno Lagrein; - St. Justina: vitigni Schiava, Lagrein; - Rentsch: vitigni Schiava, Lagrein; - Prazöll: vitigni Schiava, Lagrein; - Kampenn: vitigni Sauvignon, Chardonnay, Schiava, Kerner; - Kampill: vitigni Cabernet, Lagrein, Chardonnay; Nei comuni di Bolzano e Renon: - Leitach: vitigni Schiava, Lagrein; - St. Peter: vitigni Schiava, Lagrein, Sauvignon; Nei comuni di Bressanone, Naz Sciaves e Varna: - Brixner: vitigni Kerner, Silvaner, Riesling e Veltliner; Nel comune di Caldaro: - Plantaditsch: vitigni Schiava, Chardonnay, Merlot; - Wadleith: vitigni Chardonnay, Pinot Grigio, Sauvignon, Lagrein, Cabernet; - St. Josef: vitigni Schiava, Cabernet, Merlot, Lagrein; - Barleit: vitigni Sauvignon, Traminer Aromatico, Chardonnay, Schiava e Pinot Nero; - St. Nikolaus: vitigni Sauvignon, Pinot Bianco, Pinot Nero; - Planitzing: vitigni Sauvignon, Pinot Bianco, Pinot Nero; - Dorf: vitigni Chardonnay, Pinot Grigio, Pinot Nero; - Altenburg: vitigni Pinot Bianco, Chardonnay, Pinot Nero; - Mezzan: vitigno Pinot Nero; Nei comuni di Caldaro e Vadena: - Feld: vitigni Lagrein, Cabernet, Merlot, Schiava, Moscato Giallo; Nel comune di Castelbello-Ciardes: - Kastelbeller: vitigni Pinot Bianco, Riesling, Pinot Nero; - Kastelbell-Juvaler: vitigno Riesling; Nel comune di Chiusa: - Frag: vitigno Pinot Grigio; - Pardell: vitigni Müller Thurgau, Sylvaner e Kerner; Nel comune di Cornedo: - Karneid: Vitigni: Sauvignon, Kerner, Pinot Bianco, Chardonnay, Pinot Grigio; 6 Nel comune di Cortaccia: - Graun: vitigno Müller Thurgau; - Penon: vitigni Pinot Bianco, Pinot Grigio, Sauvignon; - Penon – Kofl: vitigno Sauvignon; - Penon – Hofstatt: vitigno Pinot Bianco; - Rain: vitigni Traminer Aromatico, Sauvignon, Pinot Grigio; - Brenntal: vitigni Traminer Aromatico, Merlot, Cabernet; - Frauenrigl: vitigni Traminer Aromatico, Cabernet, Merlot; - Entiklar: vitigni Chardonnay, Cabernet, Merlot; - Eggen: vitigni Chardonnay, Cabernet, Schiava; - Milla: vitigni Chardonnay, Cabernet, Merlot; Nel comune di Cortina s.s.d.v.: - Giatl: vitigni Chardonnay, Pinot Grigio; Nel comune di Egna: - Griesfeld: vitigno Lagrein; - Mazon: vitigno Pinot Nero; Nei comuni di Egna e Montagna: - Lehen: vitigni Chardonnay, Traminer Aromatico, Lagrein; Nel comune di Funes: - Nafen: vitigno Kerner; Nel comune di Lagundo: - Rosengarten: vitigno Schiava; Nel comune di Magrè: - Margreid-Leiten: vitigni Chardonnay, Traminer Aromatico, Cabernet, Merlot, Schiava; - Kreuzweg: vitigni Chardonnay, Pinot Grigio, Cabernet, Merlot; - Punggl: vitigni Chardonnay, Pinot Grigio, Merlot; - Unterfennberg-Hofstatt: vitigno Müller Thurgau; Nei comuni di Meltina e Terlano: - Vorberg: vitigni Pinot Bianco, Sauvignon, Chardonnay; Nel comune di Merano: - Labers: vitigni Pinot Bianco, Sauvignon, Pinot Nero; - Freiberg: vitigni Pinot Bianco, Sauvignon, Pinot Nero; - Küchelberg: vitigno Schiava; Nel comune di Montagna: - Kalditsch: vitigno Pinot Nero; - Pinzon-Gebach: vitigno Sauvignon; - Pinzon: vitigni Pinot Bianco, Sauvignon, Pinot Nero; - Glen: vitigno Pinot Nero; Nei comuni di Nalles e Tesimo: - Sirmian: vitigni Pinot Bianco, Chardonnay, Sauvignon; 7 Nel comune di Naturno: - Naturnser: vitigni Pinot Bianco, Riesling, Pinot Nero; Nel comune di Ora: - Furggl: vitigni Chardonnay, Pinot Grigio, Lagrein; - Kiechelberg: vitigni Chardonnay, Pinot Grigio, Pinot Nero; Nel comune di Parcines: - Partschinser: vitigni Pinot Bianco, Riesling, Pinot Nero; Nel comune di Renon: - Ritten: vitigni Pinot Bianco, Chardonnay, Sauvignon, Pinot Nero; Nel comune di Salorno: - Salurn-Pfatten: vitigni Chardonnay, Pinot Grigio; - Buchholz: vitigni Pinot Bianco, Chardonnay, Pinot Nero; Nel comune di Silandro: - Vetzaner: vitigni Pinot Bianco, Riesling, Pinot Nero; Nel comune di Terlano: - Siebeneich: vitigni, Cabernet, Lagrein, Merlot, Sauvignon, Chardonnay; - Klaus: vitigno Sauvignon; - Kreuth: vitigni Chardonnay, Pinot Bianco, Sauvignon; Nel comune di Termeno: - Söll: vitigni Traminer Aromatico, Pinot Bianco, Pinot Grigio, Chardonnay; - Tramin-Söll: vitigno Traminer Aromatico; - Putznai: vitigni Lagrein, Cabernet, Schiava; - St. Jacob: vitigni Traminer Aromatico, Merlot; - Tramin-St. Jacob: vitigno Traminer Aromatico; - Steinacker: vitigni Chardonnay, Lagrein, Merlot - Plon: vitigni Traminer Aromatico, Chardonnay; - Tramin-Plon: vitigno Traminer Aromatico; - Rungg: vitigni Traminer Aromatico, Merlot, Cabernet; - Tramin-Rungg: vitigno Traminer Aromatico. Nel comune di Tirolo: - Tirol: vitigni Pinot Bianco, Sauvignon, Pinot Nero; Nel comune di Velturno: - Schrambach: vitigno Sylvaner; Nel comune di Villandro: - Sauders: vitigno Veltliner. Salvo l’indicazione delle unità geografiche aggiuntive nel contesto della descrizione del vino, l’uso dell’unità geografica aggiuntiva deve essere accompagnato sempre dal pittogramma come descritto nell’ Allegato 1. 8",
    "lang": "it"
@@ -272,5 +275,50 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Schiava"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "RIESLING ITALICO"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "Alto Adige vendemmia tardiva",
+     "Alto Adige Bianco passito / Alto Adige passito",
+     "Alto Adige Pinot Nero",
+     "Alto Adige Lagrein",
+     "Alto Adige Schiava",
+     "Alto Adige Pinot grigio",
+     "Alto Adige Traminer aromatico"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "Alto Adige Moscato rosa passito: Moscato rosa",
+     "Alto Adige Schiava: Schiava"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1976-03-29; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

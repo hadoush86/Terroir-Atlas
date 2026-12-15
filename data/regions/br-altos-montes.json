@@ -138,5 +138,33 @@
     "note": "Text in pipeline/raw/br_inpi/cadernos/br-altos-montes.txt (OCR for scanned files)."
    }
   ]
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Refosco"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Malvasia de Candia",
+     "Moscato Branco"
+    ],
+    "why": "No variety in the atlas grape list goes by this name."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Malvasias"
+    ],
+    "why": "The rules name a group of varieties, not one variety."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

@@ -101,16 +101,7 @@
    "trebbiano-toscano",
    "semillon"
   ],
-  "unresolved": [
-   {
-    "name": "Mourisco",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Diagalves",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   }
-  ],
+  "unresolved": [],
   "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
   "sources": [
    {
@@ -206,5 +197,15 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

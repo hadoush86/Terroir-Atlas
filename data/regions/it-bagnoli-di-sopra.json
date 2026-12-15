@@ -94,11 +94,12 @@
    "merlot-noir",
    "raboso-piave",
    "raboso-veronese",
+   "refosco-dal-peduncolo-rosso",
    "sauvignon-blanc",
    "turchetta"
   ],
   "unresolved": [],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in the province of Padova in a minor share, which are not listed here. It also names Cabernet and Refosco without saying which variety, so they could not be matched to one grape. Main grapes as the single document lists them.",
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in the province of Padova in a minor share, which are not listed here. It names Refosco without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -136,6 +137,7 @@
    "merlot-noir": "Merlot",
    "raboso-piave": "Raboso Piave",
    "raboso-veronese": "Raboso Veronese",
+   "refosco-dal-peduncolo-rosso": "Refosco Dal Peduncolo Rosso",
    "sauvignon-blanc": "Sauvignon",
    "friulano": "Tocai Friulano",
    "turchetta": "Turchetta"
@@ -162,6 +164,9 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0466_sd0.txt."
+  },
+  "named_as": {
+   "refosco-dal-peduncolo-rosso": "Refosco"
   },
   "proportion_rules": {
    "text": "Articolo 2 1. I vini a denominazione di origine controllata «Bagnoli di Sopra» o «Bagnoli» con uno dei seguenti riferimenti: Merlot, Cabernet (Cabernet franc, Cabernet sauvignon e Carmenère), Cabernet sauvignon, Cabernet franc, Carmenère, Turchetta, Refosco p.r., Marzemina bianca, Corbina e Cavrara devono essere ottenuti da uve provenienti in ambito aziendale dai corrispondenti vitigni per almeno l’85%. Possono concorrere, fino a un massimo del 15%, le uve di altri vitigni di colore analogo, idonei alla coltivazione per la provincia di Padova. 2. Il vino a denominazione di origine controllata «Bagnoli di Sopra» o «Bagnoli» rosso è ottenuto da uve delle seguenti varietà, provenienti dai vigneti di ambito aziendale, idonei alla produzione dei vini di cui all’articolo 1, per la seguente composizione: - Merlot: 15% - 60%; - Cabernet Franc e/o Carmenere e/o Cabernet Sauvignon in misura non inferiore al 25%; - Raboso Piave e/o Raboso veronese fino al massimo del 15%. 3. La denominazione «Bagnoli di Sopra» o «Bagnoli» rosato è ottenuto dalle uve, delle seguenti varietà, provenienti dai vigneti di un unico ambito aziendale, nella seguente composizione: Raboso Piave e/o Raboso veronese in misura non inferiore al 50%; Merlot fino ad un massimo del 40%. 4. Possono inoltre concorrere, da sole o congiuntamente, le uve di altri vitigni idonei alla coltivazione nella provincia di Padova, presenti nei vigneti, in ambito aziendale, in misura non superiore al 10% del totale delle viti. 5. Il vino a denominazione di origine controllata «Bagnoli di Sopra» o «Bagnoli» bianco è ottenuto dalle uve, delle seguenti varietà, provenienti dai vigneti di ambito aziendale, nella seguente composizione: - Chardonnay in misura non inferiore al 30%; - Tocai friulano e/o Sauvignon in misura non inferiore al 20%; - Raboso Piave e/o Raboso veronese (vinificate in bianco) in misura non inferiore al 10%. - altre varietà di colore bianco, idonee alla coltivazione per la provincia di Padova fino a un massimo del 15%. 6. Il vino a denominazione di origine controllata «Bagnoli di Sopra» o «Bagnoli» spumante è ottenuto dalle uve, delle seguenti varietà, provenienti dai vigneti in ambito aziendale, nella seguente composizione: - Raboso Piave in misura non inferiore al 90%. - altre varietà a bacca rossa, idonee alla coltivazione per la provincia di Padova fino a un massimo del un massimo del 10%. 7. Il vino a denominazione di origine controllata «Bagnoli di Sopra» o «Bagnoli» Vin da Viajo è ottenuto dalle uve, delle seguenti varietà, provenienti dai vigneti in ambito aziendale, nella seguente composizione: - Raboso Piave in misura non inferiore al 90%. - altre varietà a bacca rossa, da sole o congiuntamente, idonee alla coltivazione per la provincia di Padova fino a un massimo del 10%.",
@@ -226,5 +231,22 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "Bagnoli di Sopra Cabernet: Cabernet"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-14; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

@@ -176,5 +176,20 @@
    }
   ],
   "boundary_note": "Centre of the main cluster of the 61 municipalities placed from the product specification's list. This is a marker, not the boundary."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-16; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [
+   {
+    "what": "Minimum planting density",
+    "why": "900 vines per hectare is far below most European rules. Shown as the specification gives it."
+   }
+  ],
+  "checked": "2026-12-15"
  }
 }

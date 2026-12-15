@@ -221,5 +221,24 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "Benevento Bianco: Malvasia (Bianca di Candia)",
+     "Benevento Bianco Frizzante: Malvasia (Bianca di Candia)",
+     "Benevento Bianco Passito: Malvasia (Bianca di Candia)"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2006-01-26; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

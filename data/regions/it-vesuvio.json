@@ -82,10 +82,12 @@
   "permitted": [
    "aglianico",
    "coda-di-volpe-bianca",
+   "greco",
    "piedirosso",
    "sciascinoso",
    "aspiran-bouschet",
-   "caprettone"
+   "caprettone",
+   "falanghina-flegrea"
   ],
   "unresolved": [
    {
@@ -93,7 +95,7 @@
     "why": "ambiguous homonym in VIVC: FALANGHINA BENEVENTANA (24584); FALANGHINA FLEGREA (4049)"
    }
   ],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in the province of Napoli in a minor share, which are not listed here. It also names Falanghina and Greco without saying which variety, so they could not be matched to one grape. Main grapes as the single document lists them.",
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in the province of Napoli in a minor share, which are not listed here. It names Falanghina and Greco without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -123,8 +125,10 @@
   "spec_names": {
    "aglianico": "Aglianico",
    "coda-di-volpe-bianca": "Coda Di Volpe Bianca",
+   "greco": "Greco",
    "piedirosso": "Piedirosso",
-   "sciascinoso": "Sciascinoso"
+   "sciascinoso": "Sciascinoso",
+   "falanghina-flegrea": "FALANGHINA B."
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [
@@ -143,6 +147,10 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0252_sd0.txt."
+  },
+  "named_as": {
+   "falanghina-flegrea": "Falanghina",
+   "greco": "Greco"
   },
   "proportion_rules": {
    "text": "Articolo 2 Base ampelografica 1. I vini a denominazione di origine controllata «Vesuvio», devono essere ottenuti dalle uve prodotte da vigneti aventi nell’ambito aziendale la seguente composizione ampelografica: • “Vesuvio” bianco, “Vesuvio” Lacryma Christi bianco, “Vesuvio” Lacryma Christi bianco superiore, “Vesuvio” Lacryma Christi bianco liquoroso e “Vesuvio” Lacryma Christi bianco Passito: Caprettone e/o Coda di Volpe minimo 45%, Falanghina e/o Greco massimo 35%, possono concorrere altri vitigni di analogo colore idonei alla coltivazione nella provincia di Napoli per un massimo del 20%. • “Vesuvio” bianco spumante e “Vesuvio” Lacryma Christi bianco spumante VS e VSQ: Caprettone e/o Coda di Volpe minimo 45%, Falanghina e/o Greco massimo 35%, possono concorrere altri vitigni, idonei alla coltivazione nella provincia di Napoli per un massimo del 20% vinificati in bianco. • “Vesuvio” rosso, “Vesuvio” rosato e “Vesuvio” rosato spumante VS e VSQ – “Vesuvio” Lacryma Christi rosso, “Vesuvio” Lacryma Christi rosso superiore, “Vesuvio” Lacryma Christi rosso riserva, “Vesuvio” Lacryma Christi rosato, “Vesuvio” Lacryma Christi rosato o rosè spumante VS e VSQ: Piedirosso minimo 50%, Sciascinoso Olivella e/o Aglianico massimo 30%, possono concorrere altri vitigni di analogo colore idonei alla coltivazione nella provincia di Napoli per un massimo del 20%. • “Vesuvio” Falanghina e “Vesuvio” Falanghina spumante VS e VSQ: Falanghina, minimo 85%; possono concorrere altri vitigni a bacca bianca, idonei per la provincia di Napoli, fino ad un massimo del 15%. • “Vesuvio” Caprettone e “Vesuvio” Caprettone spumante VS e VSQ: Caprettone, minimo 85%; possono concorrere altri vitigni a bacca bianca, non aromatici, idonei per la provincia di Napoli, fino ad un massimo del 15%. • “Vesuvio” Piedirosso, “Vesuvio” Piedirosso rosato o rosè, “Vesuvio” Piedirosso rosato o rosè spumante VS e VSQ: Piedirosso, minimo 85%; possono concorrere altri vitigni di analogo colore, idonei per la provincia di Napoli, fino ad un massimo del 15%. • “Vesuvio” Aglianico, “Vesuvio” Aglianico rosato o rosè, “Vesuvio” Aglianico rosato o rosè spumante VS e VSQ: Aglianico, minimo 85%; possono concorrere altri vitigni a bacca nera, idonei per la provincia di Napoli, fino ad un massimo del 15%. 2. La base ampelografica dei vigneti già idonei, deve essere adeguata entro la decima vendemmia riferita alla data di approvazione del presente disciplinare di produzione.",
@@ -206,5 +214,22 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Falanghina"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1996-11-15; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

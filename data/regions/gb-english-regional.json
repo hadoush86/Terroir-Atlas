@@ -108,5 +108,265 @@
     }
    ]
   }
+ },
+ "grapes": {
+  "permitted": [
+   "acolon",
+   "albalonga",
+   "alvarinho",
+   "arbane",
+   "auxerrois",
+   "blauburger",
+   "blaufraenkisch",
+   "bolero",
+   "cabernet-blanc",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "cascade",
+   "chardonnay-blanc",
+   "chasselas-blanc",
+   "comtessa",
+   "chambourcin",
+   "dalkauer",
+   "dornfelder",
+   "dunkelfelder",
+   "ehrenfelser",
+   "lambrusco-a-foglia-frastagliata",
+   "faberrebe",
+   "felicia",
+   "bouvier",
+   "marechal-foch",
+   "pinot-precoce-noir",
+   "gamaret",
+   "gamay-noir",
+   "garanoir",
+   "gewuerztraminer",
+   "veltliner-gruen",
+   "gutenborner",
+   "leon-millot",
+   "madeleine-angevine",
+   "madeleine-sylvaner",
+   "cot",
+   "merlot-noir",
+   "merzling",
+   "monarch",
+   "mueller-thurgau-weiss",
+   "heroldrebe",
+   "huxelrebe",
+   "johanniter",
+   "jubilaeumsrebe",
+   "kanzler",
+   "kerner",
+   "kernling",
+   "nobling",
+   "optima",
+   "orion",
+   "ortega",
+   "perle",
+   "meslier-petit",
+   "phoenix",
+   "pinot-meunier",
+   "pinot-noir",
+   "regent",
+   "regner",
+   "reichensteiner",
+   "riesling-weiss",
+   "rondo",
+   "veltliner-rot",
+   "pinot-gris",
+   "sauvignon-blanc",
+   "sauvignon-gris",
+   "scheurebe",
+   "schoenburger",
+   "fruehgipfler",
+   "seyval-blanc",
+   "siegerrebe",
+   "sirius",
+   "solaris",
+   "villaris",
+   "wuerzer",
+   "zala-gyoengye",
+   "zweigeltrebe-blau"
+  ],
+  "unresolved": [
+   {
+    "name": "Bacchus",
+    "why": "the single document names it, but it fits no single variety in the atlas grape list"
+   },
+   {
+    "name": "Hamburg Blau Portugueser",
+    "why": "the single document names it, but it fits no single variety in the atlas grape list"
+   },
+   {
+    "name": "Elbling White",
+    "why": "the single document names it, but it fits no single variety in the atlas grape list"
+   },
+   {
+    "name": "Fruhburgunder",
+    "why": "the single document names it, but it fits no single variety in the atlas grape list"
+   },
+   {
+    "name": "Gagarin Blue",
+    "why": "the single document names it, but it fits no single variety in the atlas grape list"
+   },
+   {
+    "name": "Muscat",
+    "why": "the single document names it, but it fits no single variety in the atlas grape list"
+   },
+   {
+    "name": "Pinot",
+    "why": "the single document names it, but it fits no single variety in the atlas grape list"
+   },
+   {
+    "name": "Refosco",
+    "why": "the single document names it, but it fits no single variety in the atlas grape list"
+   },
+   {
+    "name": "Veltliner",
+    "why": "the single document names it, but it fits no single variety in the atlas grape list"
+   },
+   {
+    "name": "Rulander",
+    "why": "the single document names it, but it fits no single variety in the atlas grape list"
+   },
+   {
+    "name": "Pinot Grigio",
+    "why": "the single document names it, but it fits no single variety in the atlas grape list"
+   },
+   {
+    "name": "Traminer",
+    "why": "the single document names it, but it fits no single variety in the atlas grape list"
+   },
+   {
+    "name": "Triomphe",
+    "why": "the single document names it, but it fits no single variety in the atlas grape list"
+   }
+  ],
+  "spec_names": {
+   "acolon": "Acolon",
+   "albalonga": "Albalonga",
+   "alvarinho": "Albarino",
+   "arbane": "Arbane",
+   "auxerrois": "Auxerrois",
+   "blauburger": "Blauburger",
+   "blaufraenkisch": "Blaufrankisch",
+   "bolero": "Bolero",
+   "cabernet-blanc": "Cabernet Blanc",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "cascade": "Cascade",
+   "chardonnay-blanc": "Chardonnay",
+   "chasselas-blanc": "Chasselas",
+   "comtessa": "Comtessa",
+   "chambourcin": "Chambourcin",
+   "dalkauer": "Dalkauer",
+   "dornfelder": "Dornfelder",
+   "dunkelfelder": "Dunkelfelder",
+   "ehrenfelser": "Ehrenfelser",
+   "lambrusco-a-foglia-frastagliata": "Enantio",
+   "faberrebe": "Faber",
+   "felicia": "Felicia",
+   "bouvier": "Findling",
+   "marechal-foch": "Foch",
+   "pinot-precoce-noir": "Pinot Noir Precoce",
+   "gamaret": "Gamaret",
+   "gamay-noir": "Gamay",
+   "garanoir": "Garanoir",
+   "gewuerztraminer": "Gewurztraminer",
+   "veltliner-gruen": "Gruner Veltliner",
+   "gutenborner": "Gutenborner",
+   "leon-millot": "Leon Millot",
+   "madeleine-angevine": "Madeleine Angevine",
+   "madeleine-sylvaner": "Madeleine Sylvaner",
+   "cot": "Malbec",
+   "merlot-noir": "Merlot",
+   "merzling": "Merzling",
+   "monarch": "Monarch",
+   "mueller-thurgau-weiss": "Muller Thurgau",
+   "heroldrebe": "Heroldrebe",
+   "huxelrebe": "Huxelrebe",
+   "johanniter": "Johanniter",
+   "jubilaeumsrebe": "Jubilaumsrebe",
+   "kanzler": "Kanzler",
+   "kerner": "Kerner",
+   "kernling": "Kernling",
+   "nobling": "Nobling",
+   "optima": "Optima",
+   "orion": "Orion",
+   "ortega": "Ortega",
+   "perle": "Perle",
+   "meslier-petit": "Petit Meslier",
+   "phoenix": "Phoenix",
+   "pinot-meunier": "Pinot Meunier",
+   "pinot-noir": "Pinot Noir",
+   "regent": "Regent",
+   "regner": "Regner",
+   "reichensteiner": "Reichensteiner",
+   "riesling-weiss": "Riesling",
+   "rondo": "Rondo",
+   "veltliner-rot": "Roter",
+   "pinot-gris": "Pinot Gris",
+   "sauvignon-blanc": "Sauvignon Blanc",
+   "sauvignon-gris": "Sauvignon Gris",
+   "scheurebe": "Scheurebe",
+   "schoenburger": "Schonburger",
+   "fruehgipfler": "Senator",
+   "seyval-blanc": "Seyval Blanc",
+   "siegerrebe": "Siegerrebe",
+   "sirius": "Sirius",
+   "solaris": "Solaris",
+   "villaris": "Villaris",
+   "wuerzer": "Wurzer",
+   "zala-gyoengye": "Zala Gyongye",
+   "zweigeltrebe-blau": "Zweigeltrebe"
+  },
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GB-A1589",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Section 6 (wine grape varieties); text saved as pipeline/raw/specs/PGI-GB-A1589_sd0.txt."
+   }
+  ],
+  "note": "Every variety the single document names in its grape section; it singles out no main variety. 13 names in that list could not be matched to a single variety in the atlas."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Bacchus",
+     "Hamburg Blau Portugueser",
+     "Elbling White",
+     "Fruhburgunder",
+     "Gagarin Blue",
+     "Muscat",
+     "Pinot",
+     "Refosco",
+     "Veltliner",
+     "Rulander",
+     "Pinot Grigio",
+     "Traminer",
+     "Triomphe"
+    ],
+    "why": "The official document names it, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "English Regional Wine",
+     "English Regional Quality Sparkling Wine"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2011-12-29; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

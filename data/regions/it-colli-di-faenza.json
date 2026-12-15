@@ -85,13 +85,14 @@
    "chardonnay-blanc",
    "ciliegiolo",
    "merlot-noir",
+   "pignoletto",
    "pinot-blanc",
    "sangiovese",
    "sauvignon-blanc",
    "trebbiano-romagnolo"
   ],
   "unresolved": [],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also names Grechetto gentile and Trebbiano without saying which variety, so they could not be matched to one grape. Main grapes as the single document lists them.",
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It names Grechetto gentile without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -124,6 +125,7 @@
    "chardonnay-blanc": "Chardonnay",
    "ciliegiolo": "Ciliegiolo",
    "merlot-noir": "Merlot",
+   "pignoletto": "Pignoletto",
    "pinot-blanc": "Pinot Bianco",
    "sangiovese": "Sangiovese",
    "sauvignon-blanc": "Sauvignon",
@@ -149,6 +151,9 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0291_sd0.txt."
+  },
+  "named_as": {
+   "pignoletto": "Grechetto gentile"
   },
   "proportion_rules": {
    "text": "Articolo 2 Base ampelografica La denominazione di origine controllata \" Colli di Faenza \", accompagnata obbligatoriamente da una delle specificazioni di cui appresso, é riservata ai vini ottenuti da uve di vitigni, idonei alla 1 coltivazione in Emilia–Romagna , provenienti da vigneti aventi, nell’ambito aziendale, la seguente composizione ampelografica: “Colli di Faenza” bianco. Vitigno Chardonnay dal 40% al 60%; per il complessivo rimanente concorrono i seguenti vitigni, presenti nell’ambito aziendale, da soli o congiuntamente: Grechetto gentile, Pinot bianco, Sauvignon bianco e Trebbiano Romagnolo dal 60% al 40%. “Colli di Faenza” rosso. Vitigno Cabernet Sauvignon dal 40% al 60%; per il complessivo rimanente concorrono i seguenti vitigni, presenti nell'ambito aziendale, da soli o congiuntamente: Ancellotta, Ciliegiolo, Merlot e Sangiovese dal 60% al 40%. “Colli di Faenza” Pinot bianco. Vitigno Pinot bianco 100%. “Colli di Faenza” Sangiovese. Vitigno Sangiovese 100%. “Colli di Faenza” Trebbiano. Vitigno Trebbiano Romagnolo 100%.",
@@ -211,5 +216,15 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-14; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

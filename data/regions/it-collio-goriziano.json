@@ -89,6 +89,8 @@
    "chardonnay-blanc",
    "friulano",
    "gewuerztraminer",
+   "malvasia-bianca-lunga",
+   "malvasia-di-candia-aromatica",
    "malvasia-istriana",
    "merlot-noir",
    "mueller-thurgau-weiss",
@@ -101,13 +103,8 @@
    "sauvignon-blanc",
    "welschriesling"
   ],
-  "unresolved": [
-   {
-    "name": "Piculit-Neri N",
-    "why": "not found in VIVC"
-   }
-  ],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also names Cabernet, Malvasia and Riesling without saying which variety, so they could not be matched to one grape. Main grapes as the single document lists them.",
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It names Malvasia without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -138,6 +135,8 @@
    "cabernet-franc": "Cabernet Franc",
    "cabernet-sauvignon": "Cabernet Sauvignon",
    "chardonnay-blanc": "Chardonnay",
+   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
+   "malvasia-di-candia-aromatica": "Malvasia Di Candia Aromatica",
    "malvasia-istriana": "Malvasia Istriana",
    "merlot-noir": "Merlot",
    "picolit": "Picolit",
@@ -183,6 +182,10 @@
   "principal_unresolved": [
    "RIESLING ITALICO B."
   ],
+  "named_as": {
+   "malvasia-bianca-lunga": "Malvasia",
+   "malvasia-di-candia-aromatica": "Malvasia"
+  },
   "proportion_rules": {
    "text": "Articolo 2 Base ampelografica 1. La denominazione di origine controllata \"CoIlio Goriziano\" o \"Collio\", con la specificazione di uno dei seguenti vitigni: Chardonnay; Malvasia (da Malvasia istriana b.); Muller Thurgau; Picolit; Pinot bianco; Pinot grigio; Ribolla o Ribolla gialla; Riesling (da Riesling renano); Riesling italico; Sauvignon; Friulano (da Tocai friulano); Traminer aromatico; Cabernet franc; Cabernet sauvignon; Merlot; Pinot nero; e' riservata ai vini ottenuti dalle uve provenienti dai vigneti aventi, in ambito aziendale, almeno 1'85% dei corrispondenti vitigni. Possono concorrere, fino ad un massimo del 15%, anche altre uve provenienti dai vitigni con bacca di colore analogo, di cui al comma 1 del presente articolo. 2. La specificazione \"Cabernet\" e' riservata ai vini ottenuti da uve provenienti dai vitigni Cabernet franc e/o Cabernet Sauvignon e/o Carmenere. 3. La denominazione di origine controllata Collio Goriziano\" o \"Collio\", con la specificazione bianco o rosso, e' riservata ai vini bianchi o rossi, ottenuti da uve provenienti dai vigneti composti, in ambito aziendale, da una o piu' varieta' del corrispondente colore tra i vitigni di cui al primo comma, fatta eccezione per i vitigni aromatici Muller Thurgau e Traminer aromatico, i quali non possono superare il 15% del totale.",
    "lang": "it"
@@ -243,5 +246,29 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "RIESLING ITALICO"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "Collio Goriziano o Collio Malvasia: Malvasia"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

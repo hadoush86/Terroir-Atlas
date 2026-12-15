@@ -82,18 +82,14 @@
   "permitted": [
    "ansonica",
    "cabernet-sauvignon",
+   "calabrese",
+   "catarratto-bianco-comune",
    "catarratto-bianco-lucido",
    "garganega",
-   "sangiovese",
-   "catarratto-bianco-comune"
+   "sangiovese"
   ],
-  "unresolved": [
-   {
-    "name": "Minnella Bianca B",
-    "why": "not found in VIVC"
-   }
-  ],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Sicilia in a minor share, which are not listed here. Main grapes as the single document lists them.",
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Sicilia in a minor share, which are not listed here. It names Catarratto without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -123,6 +119,8 @@
   "spec_names": {
    "ansonica": "Ansonica",
    "cabernet-sauvignon": "Cabernet Sauvignon",
+   "calabrese": "Calabrese",
+   "catarratto-bianco-comune": "Catarratto Bianco Comune",
    "catarratto-bianco-lucido": "Catarratto Bianco Lucido",
    "garganega": "Grecanico Dorato",
    "sangiovese": "Sangiovese"
@@ -142,6 +140,9 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0798_sd0.txt."
+  },
+  "named_as": {
+   "catarratto-bianco-comune": "Catarratto"
   },
   "proportion_rules": {
    "text": "Articolo 2 Base ampelografica La denominazione di origine controllata <<Santa Margherita di Belice>> è riservata ai vini ottenuti dai vigneti aventi nell’ambito aziendale la seguente composizione ampelografica: <<Santa Margherita di Belice>> bianco: Ansonica dal 30% al 50%; Grecanico e Catarratto bianco lucido (da soli o congiuntamente) dal 50% al 70%. Possono concorrere alla produzione di detto vino le uve provenienti da altri vitigni a bacca bianca, presenti nel vigneto, idonei alla coltivazione nella regione Sicilia fino ad un massimo del 15%. La denominazione di origine controllata <<Santa Margherita di Belice>> con la menzione di uno dei seguenti vitigni:<<Catarratto – Grecanico – Ansonica>> è riservata ai vini ottenuti da almeno l'85% di uve provenienti dai suddetti vitigni. Possono concorrere alla produzione di detto vino le uve provenienti da altri vitigni a bacca bianca, presenti nel vigneto, idonei alla coltivazione nella regione Sicilia, fino a un massimo del 15%. La denominazione di origine controllata <<Santa Margherita di Belice>> rosso: Nero d’Avola dal 20% al 50%; 1 Sangiovese e Cabernet sauvignon (da soli o congiuntamente) dal 50% all’80%. Possono concorrere alla produzione di detto vino le uve provenienti da altri vitigni a bacca rossa, presenti nel vigneto, idonei alla coltivazione nella regione Sicilia, fino a un massimo del 15%.",
@@ -203,5 +204,22 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "Santa Margherita di Belice Catarratto: Catarratto"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-14; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

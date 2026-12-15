@@ -42,5 +42,35 @@
    "boundary",
    "all content groups"
   ]
+ },
+ "grapes": {
+  "permitted": [
+   "merlot-noir"
+  ],
+  "unresolved": [],
+  "spec_names": {
+   "merlot-noir": "Vidal"
+  },
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia summary sheet PGI-CN-2715",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Grape varieties section; text saved as pipeline/raw/specs/PGI-CN-2715_sd0.txt."
+   }
+  ],
+  "note": "Every variety the summary sheet names in its grape section; it singles out no main variety."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2021-03-01; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

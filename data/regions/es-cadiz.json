@@ -110,5 +110,108 @@
    }
   ],
   "boundary_note": "Centre of the main cluster of the 14 municipalities placed from the single document's list of municipalities (2 names could not be placed). This is a marker, not the boundary."
+ },
+ "grapes": {
+  "permitted": [
+   "chardonnay-blanc",
+   "montua",
+   "muscat-of-alexandria",
+   "verdejo-blanco",
+   "merlot-noir",
+   "syrah",
+   "cabernet-sauvignon",
+   "viura",
+   "monastrell",
+   "garnacha-tinta",
+   "tempranillo-tinto",
+   "verdot-petit",
+   "sauvignon-blanc",
+   "perruno",
+   "palomino-fino",
+   "pedro-ximenez",
+   "riesling-weiss",
+   "cabernet-franc",
+   "mollar-cano",
+   "graciano",
+   "garrido-fino"
+  ],
+  "unresolved": [
+   {
+    "name": "PEDRO XIMENET",
+    "why": "the single document names it, but it fits no single variety in the atlas grape list"
+   }
+  ],
+  "spec_names": {
+   "chardonnay-blanc": "CHARDONNAY",
+   "montua": "CHELVA",
+   "muscat-of-alexandria": "MOSCATEL DE ALEJANDRIA",
+   "verdejo-blanco": "VERDEJO BLANCO",
+   "merlot-noir": "MERLOT",
+   "syrah": "SYRAH",
+   "cabernet-sauvignon": "CABERNET SAUVIGNON",
+   "viura": "MACABEO",
+   "monastrell": "MONASTRELL",
+   "garnacha-tinta": "GARNACHA TINTA",
+   "tempranillo-tinto": "TEMPRANILLO",
+   "verdot-petit": "Petit Verdot N",
+   "sauvignon-blanc": "Sauvignon Blanc B",
+   "perruno": "Perruno B",
+   "palomino-fino": "Palomino B",
+   "pedro-ximenez": "Pedro Ximenez B",
+   "riesling-weiss": "Riesling B",
+   "cabernet-franc": "Cabernet Franc N",
+   "mollar-cano": "Mollar Cano N",
+   "graciano": "Graciano N",
+   "garrido-fino": "Garrido Fino B"
+  },
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-ES-A1405",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Section 6 (wine grape varieties); text saved as pipeline/raw/specs/PGI-ES-A1405_sd0.txt."
+   }
+  ],
+  "principal": [
+   "chardonnay-blanc",
+   "montua",
+   "muscat-of-alexandria",
+   "verdejo-blanco",
+   "merlot-noir",
+   "syrah",
+   "cabernet-sauvignon",
+   "viura",
+   "monastrell",
+   "garnacha-tinta",
+   "tempranillo-tinto"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-ES-A1405",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-15",
+   "tier": "official",
+   "note": "Section 6 (wine grape varieties); text saved as pipeline/raw/specs/PGI-ES-A1405_sd0.txt."
+  },
+  "note": "Every variety the single document names in its grape section, with its main varieties shown first. 1 name in that list could not be matched to a single variety in the atlas."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "PEDRO XIMENET"
+    ],
+    "why": "The official document names it, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

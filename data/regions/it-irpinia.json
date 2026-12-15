@@ -83,8 +83,10 @@
    "aglianico",
    "coda-di-volpe-bianca",
    "fiano",
+   "greco",
    "piedirosso",
-   "sciascinoso"
+   "sciascinoso",
+   "falanghina-flegrea"
   ],
   "unresolved": [
    {
@@ -92,7 +94,7 @@
     "why": "ambiguous homonym in VIVC: FALANGHINA BENEVENTANA (24584); FALANGHINA FLEGREA (4049)"
    }
   ],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in the province of Avellino in a minor share, which are not listed here. It also names Falanghina and Greco without saying which variety, so they could not be matched to one grape. Main grapes as the single document lists them.",
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in the province of Avellino in a minor share, which are not listed here. It names Falanghina and Greco without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -123,8 +125,10 @@
    "aglianico": "Aglianico",
    "coda-di-volpe-bianca": "Coda Di Volpe Bianca",
    "fiano": "Fiano",
+   "greco": "Greco",
    "piedirosso": "Piedirosso",
-   "sciascinoso": "Sciascinoso"
+   "sciascinoso": "Sciascinoso",
+   "falanghina-flegrea": "FALANGHINA B."
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [
@@ -143,6 +147,10 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0279_sd0.txt."
+  },
+  "named_as": {
+   "falanghina-flegrea": "Falanghina",
+   "greco": "Greco"
   },
   "proportion_rules": {
    "text": "Articolo 2 Base ampelografica La Denominazione di Origine Controllata “Irpinia”, è riservata ai vini ottenuti da uve provenienti da vigneti aventi, nell'ambito aziendale, la seguente composizione varietale: «Irpinia» senza specificazione della sottozona: «Irpinia» Bianco: Fiano e Greco, da soli o congiuntamente minimo 50%; possono concorrere, per la eventuale restante percentuale, altri vitigni a bacca bianca non aromatici congiuntamente o disgiuntamente, inclusi tra le varietà idonee alla coltivazione nella provincia di Avellino. «Irpinia» Bianco Spumante: Fiano e Greco, da soli o congiuntamente minimo 50%; possono concorrere, per la eventuale restante percentuale, tutti i vitigni a bacca bianca congiuntamente o disgiuntamente, inclusi tra le varietà idonee alla coltivazione nella provincia di Avellino «Irpinia» Rosso, Rosato, Novello: Aglianico minimo 50%; possono concorrere per la eventuale restante percentuale, altri vitigni a bacca nera non aromatici congiuntamente o disgiuntamente, inclusi tra le varietà idonee alla coltivazione nella provincia di Avellino. «Irpinia» Rosso Spumante, Rosato Spumante: Aglianico minimo 50%; possono concorrere, per la eventuale restante percentuale, tutti i vitigni a bacca rossa congiuntamente o disgiuntamente, inclusi tra le varietà idonee alla coltivazione nella provincia di Avellino. «Irpinia» con la specificazione di uno dei seguenti vitigni: Aglianico, Coda di volpe, Falanghina, Fiano, Greco, Piedirosso e Sciascinoso minimo 85% del corrispondente vitigno; ; per la restante parte possono concorrere, fino al 15%, altri vitigni a bacca di colore analogo, congiuntamente o disgiuntamente, inclusi tra le varietà idonee alla coltivazione nella provincia di Avellino. «Irpinia» spumante con la specificazione di uno dei seguenti vitigni: Falanghina, Fiano, Greco, Aglianico: il vitigno oggetto di specificazione deve essere presente almeno per l'85%; 2 possono concorrere, per la eventuale restante percentuale, altri vitigni, a bacca di analogo colore del vitigno oggetto di specificazione, non aromatici, congiuntamente o disgiuntamente, inclusi tra le varietà idonee alla coltivazione nella provincia di Avellino nella percentuale massima del 15%; «Irpinia» Aglianico vinificato in bianco, anche Spumante: Aglianico minimo 85%; possono concorrere, per la eventuale restante percentuale, altri vitigni a bacca bianca non aromatici congiuntamente o disgiuntamente, inclusi tra le varietà idonee alla coltivazione nella provincia di Avellino nella percentuale massima del 15%. «Irpinia» passito con la specificazione di uno dei seguenti vitigni: Fiano, Greco, Falanghina, Aglianico; il vitigno oggetto di specificazione deve essere presente minimo per l'85%; possono concorrere, per la eventuale restante percentuale, altri vitigni, congiuntamente o disgiuntamente, di analogo colore del vitigno oggetto di specificazione, non aromatici, inclusi tra le varietà idonee alla coltivazione per la provincia di Avellino nella percentuale massima del 15%; «Irpinia» Aglianico liquoroso: Aglianico minimo 85%; possono concorrere, per la eventuale restante percentuale, altri vitigni a bacca nera non aromatici congiuntamente o disgiuntamente, inclusi tra le varietà idonee alla coltivazione per la regione Campania e la provincia di Avellino nella percentuale massima del 15%. Per i vini a Denominazione di Origine Controllata «Irpinia» con la specificazione della sottozona di cui al precedente art. 1: «Irpinia» Campi Taurasini: Aglianico minimo 85%; per la restante parte possono concorrere, fino al 15%, altri vitigni a bacca nera non aromatici, congiuntamente o disgiuntamente, inclusi tra le varietà idonee alla coltivazione per la regione Campania e la provincia di Avellino;",
@@ -208,5 +216,22 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Falanghina"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-16; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

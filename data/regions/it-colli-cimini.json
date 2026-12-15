@@ -102,28 +102,17 @@
    "pinot-blanc",
    "verdot-petit",
    "manseng-petit-blanc",
-   "viognier"
+   "viognier",
+   "vernaccia-di-san-gimignano"
   ],
   "unresolved": [
    {
-    "name": "Vernaccia di S Gimignano",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "VERDELLO",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Greco Bianco",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
     "name": "Moscato Rosa",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "fits more than one variety in VIVC"
    },
    {
     "name": "Lecinaro",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "not in VIVC"
    }
   ],
   "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 6 names in that list could not be matched to a variety in the atlas: Viogner, Vernaccia di S Gimignano, Moscato Rosa, MOSCATO BIANCO, Lecinaro, RIESLING ITALICO.",
@@ -358,5 +347,41 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Moscato Rosa"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Lecinaro"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Viogner",
+     "Vernaccia di S Gimignano b.",
+     "Moscato Rosa",
+     "MOSCATO BIANCO",
+     "Lecinaro n.",
+     "RIESLING ITALICO"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

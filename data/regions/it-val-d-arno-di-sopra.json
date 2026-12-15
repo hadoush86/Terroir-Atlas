@@ -101,6 +101,7 @@
    "ciliegiolo",
    "foglia-tonda",
    "malvasia-bianca-lunga",
+   "malvasia-nera-di-brindisi",
    "merlot-noir",
    "montepulciano",
    "orpicchio",
@@ -110,17 +111,8 @@
    "syrah",
    "trebbiano-toscano"
   ],
-  "unresolved": [
-   {
-    "name": "Canaiolo Bianco B",
-    "why": "ambiguous homonym in VIVC: VERNACCIA DI SAN GIMIGNANO (12998); CARGARELLO (2092)"
-   },
-   {
-    "name": "Verdello B",
-    "why": "ambiguous: [12953, 12963, 22304, 22710, 25001]"
-   }
-  ],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Toscana in a minor share, which are not listed here. It also names Malvasia nera and Trebbiano without saying which variety, so they could not be matched to one grape. Main grapes as the single document lists them.",
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Toscana in a minor share, which are not listed here. It names Malvasia nera without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -155,6 +147,7 @@
    "ciliegiolo": "Ciliegiolo",
    "foglia-tonda": "Foglia Tonda",
    "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
+   "malvasia-nera-di-brindisi": "Malvasia Nera Di Brindisi",
    "merlot-noir": "Merlot",
    "montepulciano": "Montepulciano",
    "orpicchio": "Orpicchio",
@@ -187,6 +180,9 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1497_sd0.txt."
+  },
+  "named_as": {
+   "malvasia-nera-di-brindisi": "Malvasia nera"
   },
   "proportion_rules": {
    "text": "Articolo 2 (Base ampelografia) 2.1 I vini della denominazione di origine controllata “Val d’Arno di Sopra” o “Valdarno di Sopra” devono essere ottenuti dalle uve prodotte dai vigneti aventi, nell'ambito aziendale, la seguente composizione ampelografica: “Val d’Arno di Sopra” o “Valdarno di Sopra” Bianco: Chardonnay dal 40% all’80% e da Trebbiano Toscano e/o Malvasia Bianca Lunga fino ad un massimo del 50% e/o Sauvignon fino ad un massimo del 10%. Possono concorrere alla produzione di detto vino altri vitigni a bacca bianca, fino ad un massimo del 30%, idonei alla coltivazione nell’ambito della Regione Toscana. “Val d’Arno di Sopra” o “Valdarno di Sopra” Rosso: Merlot dal 40% all’80%, e/o Sangiovese e/o Cabernet Sauvignon e/o Syrah e/o Cabernet Franc fino ad un massimo del 50%. Possono concorrere alla produzione di detto vino altri vitigni a bacca rossa, fino ad un massimo del 30%, idonei alla coltivazione nell’ambito della Regione Toscana. “Val d’Arno di Sopra” o “Valdarno di Sopra” Rosato Spumante di qualità: Sangiovese minimo 85%. Possono concorrere alla produzione di detto vino altri vitigni a bacca rossa, fino ad un massimo del 15%, idonei alla coltivazione nell’ambito della Regione Toscana. I vini bianchi, rossi e rosati “Val d’Arno di Sopra” o “Valdarno di Sopra” con le seguenti specificazioni: Chardonnay Sauvignon Malvasia Bianca Lunga Orpicchio Trebbiano (da Trebbiano Toscano) Sangiovese Sangiovese rosato Cabernet Sauvignon Cabernet Franc Cabernet Franc rosato Merlot Syrah Malvasia nera Canaiolo nero Ciliegiolo Pinot Nero Pugnitello Pugnitello rosato Foglia Tonda devono essere ottenuti, per almeno l'85%, da uno dei sopracitati vitigni. Possono concorrere alla produzione di detti vini altri vitigni a bacca di colore analogo, idonei alla coltivazione per la Regione Toscana per un massimo del 15%. 2 “Val d’Arno di Sopra” o “Valdarno di Sopra” Vendemmia Tardiva bianca: Malvasia Bianca Lunga e/o Trebbiano Toscano e/o Sauvignon per almeno il 40%. Possono concorrere alla produzione di detto vino, altri vitigni a bacca bianca, fino ad un massimo del 30%, idonei alla coltivazione per la Regione Toscana. “Val d’Arno di Sopra” o “Valdarno di Sopra” Vendemmia Tardiva nera: Sangiovese e/o Canaiolo Nero e/o Syrah per almeno il 40%. Possono concorrere alla produzione di detto vino, altri vitigni a bacca nera, fino ad un massimo del 30%, idonei alla coltivazione per la Regione Toscana. “Val d’Arno di Sopra” o “Valdarno di Sopra” Vin Santo Malvasia Bianca Lunga e/o Trebbiano Toscano per almeno il 60%. Possono concorrere alla produzione di detto vino, altri vitigni a bacca bianca, fino ad un massimo del 40%, idonei alla coltivazione per la Regione Toscana. “Val d’Arno di Sopra” o “Valdarno di Sopra” Vin Santo Occhio di Pernice Sangiovese minimo 80%. Possono concorrere alla produzione di detto vino, altri vitigni a bacca bianca e/o nera, fino ad un massimo del 20%, idonei alla coltivazione per la Regione Toscana.",
@@ -250,5 +246,15 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2011-12-23; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

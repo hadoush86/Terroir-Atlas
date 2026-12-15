@@ -246,5 +246,43 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "10 Tramín červený"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "Víno CHOP",
+     "Akostné víno",
+     "Akostné víno s prívlastkom kabinetné",
+     "Akostné víno s prívlastkom neskorý zber",
+     "Akostné víno s prívlastkom výber z hrozna",
+     "Akostné víno s prívlastkom bobuľový výber",
+     "Akostné víno s prívlastkom hrozienkový výber",
+     "Akostné víno s prívlastkom cibébový / botrytický výber",
+     "Akostné víno s prívlastkom ľadové víno",
+     "Akostné víno s prívlastkom slamové víno",
+     "Likérové víno",
+     "Sekt V.O.",
+     "Pestovateľský sekt",
+     "Odrodové víno",
+     "Značkové víno"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2006-02-17; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

@@ -77,14 +77,10 @@
    "pinot-gris",
    "pinot-blanc",
    "verdot-petit",
-   "negro-amaro"
+   "negro-amaro",
+   "tintilia-del-molise"
   ],
-  "unresolved": [
-   {
-    "name": "TINTILIA",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   }
-  ],
+  "unresolved": [],
   "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 3 names in that list could not be matched to a variety in the atlas: MOSCATO BIANCO, MALVASIA ROSA, RIESLING ITALICO.",
   "sources": [
    {
@@ -259,5 +255,24 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "MOSCATO BIANCO",
+     "MALVASIA ROSA",
+     "RIESLING ITALICO"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

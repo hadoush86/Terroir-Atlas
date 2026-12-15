@@ -84,19 +84,11 @@
    "canaiolo-nero",
    "malvasia-bianca-lunga",
    "merlot-noir",
-   "sangiovese"
+   "sangiovese",
+   "trebbiano-toscano"
   ],
-  "unresolved": [
-   {
-    "name": "Canaiolo Bianco B",
-    "why": "ambiguous homonym in VIVC: VERNACCIA DI SAN GIMIGNANO (12998); CARGARELLO (2092)"
-   },
-   {
-    "name": "Verdello B",
-    "why": "ambiguous: [12953, 12963, 22304, 22710, 25001]"
-   }
-  ],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Toscana in a minor share, which are not listed here. It also names Trebbiano without saying which variety, so it could not be matched to one grape. Main grapes as the single document lists them.",
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Toscana in a minor share, which are not listed here. It names Trebbiano without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -128,7 +120,8 @@
    "canaiolo-nero": "Canaiolo Nero",
    "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
    "merlot-noir": "Merlot",
-   "sangiovese": "Prugnolo Gentile"
+   "sangiovese": "Prugnolo Gentile",
+   "trebbiano-toscano": "Trebbiano Toscano"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [
@@ -146,6 +139,9 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1400_sd0.txt."
+  },
+  "named_as": {
+   "trebbiano-toscano": "Trebbiano"
   },
   "proportion_rules": {
    "text": "Articolo 2 (Base ampelografia) 2.1 I vini a denominazione di origine controllata « Grance Senesi » devono essere ottenuti dalle uve prodotte dai vigneti aventi, nell’ambito aziendale, la seguente composizione ampelografica: “ Grance Senesi “ Rosso - “ Grance Senesi “ Rosso riserva: Sangiovese : minimo 60% Possono concorrere alla produzione di detto vino, fino ad un massimo del 40%, le uve a bacca rossa provenienti da altri vitigni idonei alla coltivazione per la regione Toscana. “ Grance Senesi “ Bianco: Trebbiano, Malvasia Bianca Lunga da soli o congiuntamente minimo: 60% 1 Possono concorrere alla produzione di detto vino, fino ad un massimo del 40%, le uve a bacca bianca provenienti da altri vitigni idonei alla coltivazione nella regione Toscana. “ Grance Senesi “ Passito Trebbiano, Malvasia Bianca Lunga da soli o congiuntamente minimo: 60% . Possono concorrere alla produzione di detto vino, fino ad un massimo del 40%, le uve a bacca bianca provenienti da altri vitigni idonei alla coltivazione nella regione Toscana. “ Grance Senesi “ Vendemmia Tardiva: Trebbiano, Malvasia Bianca Lunga da soli o congiuntamente minimo: 60% Possono concorrere alla produzione di detto vino, fino ad un massimo del 40%, le uve a bacca bianca provenienti da altri vitigni idonei alla coltivazione nella regione Toscana. La denominazione di origine controllata Grance Senesi, seguita dalle seguenti specificazioni: “Canaiolo “, “Sangiovese “, “Merlot “, “Cabernet” Sauvignon, “ Malvasia Bianca Lunga “, è riservata a vini ottenuti da uve provenienti da questi singoli vitigni per almeno l’85%. Possono concorrere alla produzione di detti vini le uve dei vitigni a bacca di colore analogo idonei alla coltivazione nella regione Toscana fino ad un massimo del 15%. 2.2 Si riportano nell'allegato 1 i vitigni complementari che possono concorrere alla produzione dei vini sopra indicati, iscritti nel Registro nazionale delle varietà di vite per uve da vino approvato con D.M. 7 maggio 2004 (pubblicato sulla G.U. n. 242 del 14 ottobre 2004), e successivi aggiornamenti",
@@ -208,5 +204,15 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2011-12-22; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

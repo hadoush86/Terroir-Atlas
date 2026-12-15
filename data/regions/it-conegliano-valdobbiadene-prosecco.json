@@ -89,6 +89,9 @@
    "glera",
    "perera-gialla",
    "verdiso",
+   "chardonnay-blanc",
+   "pinot-blanc",
+   "pinot-gris",
    "pinot-noir"
   ],
   "unresolved": [],
@@ -202,5 +205,24 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "Conegliano Valdobbiadene – Prosecco spumante superiore: Pinots",
+     "Conegliano Valdobbiadene – Prosecco Superiore di Cartizze: Pinots",
+     "Conegliano Valdobbiadene – Prosecco Rive: Pinots"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

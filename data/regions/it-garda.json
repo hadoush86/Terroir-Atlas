@@ -98,25 +98,14 @@
    "rebo",
    "riesling-weiss",
    "sauvignon-blanc",
+   "trebbiano-giallo",
+   "trebbiano-romagnolo",
    "trebbiano-toscano",
    "verdicchio-bianco",
    "welschriesling"
   ],
-  "unresolved": [
-   {
-    "name": "Bonarda N",
-    "why": "ambiguous: [1543, 2826, 3251, 3626, 3736, 12830, 19014]"
-   },
-   {
-    "name": "Negrara N",
-    "why": "ambiguous: [8448, 8449, 22682]"
-   },
-   {
-    "name": "Schiava N",
-    "why": "ambiguous: [10823, 10825]"
-   }
-  ],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Lombardia and the province of Verona in a minor share, which are not listed here. It also names Cabernet, Riesling and Trebbiano without saying which variety, so they could not be matched to one grape. Main grapes as the single document lists them.",
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Lombardia and the province of Verona in a minor share, which are not listed here. It names Trebbiano without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -162,6 +151,8 @@
    "sauvignon-blanc": "Sauvignon",
    "friulano": "Tocai Friulano",
    "verdicchio-bianco": "Trebbiano Di Soave",
+   "trebbiano-giallo": "Trebbiano Giallo",
+   "trebbiano-romagnolo": "Trebbiano Romagnolo",
    "trebbiano-toscano": "Trebbiano Toscano",
    "carmenere": "Carmenere",
    "mueller-thurgau-weiss": "Mueller Thurgau"
@@ -199,6 +190,10 @@
   "principal_unresolved": [
    "RIESLING ITALICO B."
   ],
+  "named_as": {
+   "trebbiano-giallo": "Trebbiano",
+   "trebbiano-romagnolo": "Trebbiano"
+  },
   "proportion_rules": {
    "text": "Articolo 2 Base Ampelografica 1. La denominazione di origine controllata «Garda», con la specificazione di uno dei seguenti vitigni: Garganega; Pinot bianco; Pinot grigio; Chardonnay; Riesling (Riesling Italico e/o Riesling Renano); Cortese; Sauvignon; Müller Thurgau; 2 Cabernet (Cabernet Sauvignon e/o Cabernet franc e/o Carmenère); Cabernet Sauvignon; Merlot; Pinot nero; Marzemino; Corvina; Rebo; è riservata ai vini ottenuti in ambito aziendale dalle uve dei vigneti costituiti per almeno l’85% dai corrispondenti vitigni. Possono concorrere alla produzione di detti vini inoltre, le uve provenienti da altri vitigni a bacca di colore analogo, idonei alla coltivazione nella Regione Lombardia e nella provincia di Verona, fino a un massimo del 15%. 2. I vini a denominazione di origine controllata «Garda» bianco (anche in versione spumante, frizzante e passito) sono ottenuti dalle uve prodotte dai vigneti aventi, nell'ambito aziendale la seguente composizione ampelografica: Garganega e/o Trebbiano (Trebbiano di Soave e/o Trebbiano Toscano) e/o Chardonnay e/o Pinot grigio e/o Cortese (Bianca Fernanda) e/o Tocai friulano, da soli o congiuntamente per almeno il 50%. Per la rimanente parte possono concorrere le uve provenienti dai vitigni a bacca bianca non aromatici e/o bacca nera vinificati in bianco, idonei alla coltivazione nella Regione Lombardia e nella provincia di Verona. 3. I vini a denominazione di origine controllata «Garda», rosso e rosato o rosé sono ottenuti dalle uve prodotte dai vigneti aventi, nell'ambito aziendale la seguente composizione ampelografica: Corvina e/o Corvinone e/o Merlot e/o Cabernet sauvignon e/o Cabernet franc e/o Carmenère e/o Pinot nero, da soli o congiuntamente per almeno il 50%. Per la rimanente parte possono concorrere alla produzione di detti vini le uve provenienti dai vitigni a bacca nera non aromatici e a bacca bianca non aromatici, quest’ultimi fino ad un massimo del 15%, idonei alla coltivazione nella Regione Lombardia e nella provincia di Verona.",
    "lang": "it"
@@ -262,5 +257,22 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "RIESLING ITALICO"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-14; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

@@ -86,6 +86,7 @@
    "gaglioppo",
    "greco-nero",
    "magliocco-dolce",
+   "malvasia-bianca",
    "montonico-bianco",
    "trebbiano-toscano"
   ],
@@ -95,7 +96,7 @@
     "why": "ambiguous: [224, 4201, 4968, 5096, 7266, 9071, 12628, 27238]"
    }
   ],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Calabria in a minor share, which are not listed here. It also names Malvasia bianca without saying which variety, so it could not be matched to one grape. Main grapes as the single document lists them.",
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Calabria in a minor share, which are not listed here. It names Malvasia bianca without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -128,6 +129,7 @@
    "chardonnay-blanc": "Chardonnay",
    "gaglioppo": "Gaglioppo",
    "greco-nero": "Greco Nero",
+   "malvasia-bianca": "Malvasia Bianca",
    "montonico-bianco": "Montonico Bianco",
    "magliocco-dolce": "Nerello Cappuccio",
    "trebbiano-toscano": "Trebbiano Toscano"
@@ -153,6 +155,9 @@
   "principal_unresolved": [
    "Greco Bianco"
   ],
+  "named_as": {
+   "malvasia-bianca": "Malvasia bianca"
+  },
   "proportion_rules": {
    "text": "Articolo 2 Base ampelografica 1. I vini a Denominazione di Origine Controllata “Savuto” devono essere ottenuti dalle uve provenienti da vigneti aventi, nell’ambito aziendale, la seguente composizione ampelografia: “Savuto” bianco: - Montonico: fino ad un massimo del 40%; - Chardonnay: fino ad un massimo del 30%; - Greco bianco: fino ad un massimo del 20%; - Malvasia bianca: fino ad un massimo del 10%; - possono concorrere altri vitigni a bacca bianca, idonei alla coltivazione per la Regione Calabria, fino al massimo del 45%. 1 “Savuto” rosso e rosato: - Gaglioppo (localmente noto come Arvino): fino ad un massimo del 45%; - Aglianico fino ad un massimo del 45% - Greco nero, Nerello cappuccio, da soli o congiuntamente, fino ad un massimo del 10%; - possono concorrere altri vitigni a bacca nera, idonei alla coltivazione per la Regione Calabria, fino ad un massimo del 45%. 2. I vitigni idonei alla coltivazione nella Regione Calabria, come sopra richiamato, sono quelli iscritti nel registro nazionale delle varietà di vite per uve da vino approvato con D.M. 7 maggio 2004, pubblicato nella Gazzetta Ufficiale n. 242 del 14 ottobre 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare.",
    "lang": "it"
@@ -213,5 +218,29 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Greco Bianco"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Greco Bianco"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1976-03-29; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

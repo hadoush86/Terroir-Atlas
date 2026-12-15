@@ -80,7 +80,8 @@
  },
  "grapes": {
   "permitted": [
-   "aglianico"
+   "aglianico",
+   "falanghina-flegrea"
   ],
   "unresolved": [
    {
@@ -88,7 +89,7 @@
     "why": "ambiguous homonym in VIVC: FALANGHINA BENEVENTANA (24584); FALANGHINA FLEGREA (4049)"
    }
   ],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Campania in a minor share, which are not listed here. It also names Falanghina without saying which variety, so it could not be matched to one grape. Main grapes as the single document lists them.",
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Campania in a minor share, which are not listed here. It names Falanghina without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -116,7 +117,8 @@
    }
   ],
   "spec_names": {
-   "aglianico": "Aglianico"
+   "aglianico": "Aglianico",
+   "falanghina-flegrea": "FALANGHINA B."
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [
@@ -130,6 +132,9 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0250_sd0.txt."
+  },
+  "named_as": {
+   "falanghina-flegrea": "Falanghina"
   },
   "proportion_rules": {
    "text": "Articolo 2 Base ampelografia 1. Il vino a denominazione di origine controllata “Galluccio” deve essere ottenuto esclusivamente mediante vinificazione delle uve prodotte nella zona di produzione delimitata nel successivo art. 3 e provenienti da vigneti che, nell’ambito aziendale, abbiano le seguenti composizioni ampelografiche: “Galluccio” bianco Falanghina minimo 70% Possono concorrere alla produzione di detto vino, da soli o congiuntamente, altri vitigni a bacca bianca, non aromatici, idonei e/o in osservazione, ammessi alla coltivazione nella Provincia di Caserta, fino ad un massimo del 30%. “Galluccio” rosso e rosato Aglianico minimo 70% Possono concorrere alla produzione di detti vini, da soli o congiuntamente, altri vitigni a bacca rossa, non aromatici, idonei e/o in osservazione, ammessi alla coltivazione nella provincia di Caserta, fino ad un massimo del 30%. 1 I vini ad a DOP “Galluccio” bianchi, rossi e rosati devono essere ottenuti da uve provenienti da vigneti composti, nell'ambito aziendale, da uno o più vitigni inclusi tra quelli idonei alla coltivazione per i rispettivi bacini viticoli e unità amministrative della regione Campania iscritti nel registro nazionale delle varietà di vite per uve da vino approvato con D.M. 7 maggio 2004, pubblicato nella Gazzetta Ufficiale n° 242 del 14 ottobre 2004, e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare.",
@@ -192,5 +197,22 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Falanghina"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

@@ -80,6 +80,7 @@
  },
  "grapes": {
   "permitted": [
+   "abrusco",
    "cabernet-franc",
    "cabernet-sauvignon",
    "canaiolo-nero",
@@ -88,10 +89,13 @@
    "montepulciano",
    "pinot-noir",
    "sangiovese",
+   "syrah",
+   "chardonnay-blanc",
    "malvasia-bianca-lunga",
+   "pinot-gris",
+   "sauvignon-blanc",
    "trebbiano-toscano",
-   "vernaccia-di-san-gimignano",
-   "syrah"
+   "vernaccia-di-san-gimignano"
   ],
   "unresolved": [],
   "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Toscana in a minor share, which are not listed here. Main grapes as the single document lists them.",
@@ -126,10 +130,12 @@
    "cabernet-sauvignon": "Cabernet Sauvignon",
    "canaiolo-nero": "Canaiolo Nero",
    "ciliegiolo": "Ciliegiolo",
+   "abrusco": "Colorino",
    "merlot-noir": "Merlot",
    "montepulciano": "Montepulciano",
    "pinot-noir": "Pinot Nero",
-   "sangiovese": "Prugnolo Gentile"
+   "sangiovese": "Prugnolo Gentile",
+   "syrah": "Syrah"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [
@@ -204,5 +210,15 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

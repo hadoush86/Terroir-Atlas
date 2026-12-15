@@ -204,19 +204,19 @@
  },
  "official_texts": {
   "wine": {
-   "text": "ZOI – zaštićena oznaka izvornosti",
-   "original": null,
+   "text": "Quality wine with controlled geographical origin and premium wine with controlled geographical origin (white wine)\n\nDepending on site, microclimate, variety, and how the grapes are processed, vinified and matured, white wines of normal harvest from the Dalmatinska zagora subregion reach the market crystal clear, in lighter shades of yellow to golden yellow. Wines of medium alcohol, with delicate and neutral aromas, predominate.\n\nQuality wine with controlled geographical origin and premium wine with controlled geographical origin (red wine):\n\nDepending on site, microclimate, variety, and how the grapes are processed, vinified and matured, red wines of normal harvest reach the market clear; wines of bluish-red to ruby-red colour predominate, harmonious, easy to drink, full-flavoured, with rich aromas and balanced tannin ripeness.\n\nQuality wine with controlled geographical origin and premium wine with controlled geographical origin (dessert wine)\n\nWhite wines. Dessert wines are made by a special method of processing overripe or dried grapes.\n\nThey are of more intense shades of yellow, higher in alcohol, and complex and rich on nose and palate.\n\nRed wines. Dessert wines are made by a special method of processing overripe or dried grapes. They are higher in alcohol, and complex and rich on nose and palate.\n\nLiqueur wine. Liqueur wines, whose style and quality-defining characteristics depend on the varieties and the production technology, made with concentrated must and wine distillate, carry the marks of both ripe grapes and the particular production methods. They range from less sweet to very sweet wines, with a pronounced alcoholic note on nose and palate and a rich, clean taste.\n\nPremium sparkling wine. Sparkling wines are marked by pronounced typical freshness and attractive perlage. As they are mostly made from blends of varieties, their aroma and taste are complex and attractive.\n\nQuality semi-sparkling (biser) wine. Semi-sparkling wines are marked by pronounced typical freshness and attractive perlage. As they are mostly made from blends of varieties, their aroma and taste are complex and attractive.",
+   "original": "Kvalitetno vino s kontroliranim zemljopisnim podrijetlom i Vrhunsko vino s kontroliranim zemljopisnim podrijetlom (bijelo vino)\n\nOvisno o položaju, mikroklimatskim uvjetima, sorti, načinu prerade grožđa, vinifikacije i dozrijevanja, bijela vina redovite berbe podregije Dalmatinska zagora na tržište dolaze kao kristalno bistra, svjetlijih nijansi žute do zlatno žute boje. Prevladavaju srednje alkoholna vina, nježnih i neutralnih aroma.\n\nKvalitetno vino s kontroliranim zemljopisnim podrijetlom i Vrhunsko vino s kontroliranim zemljopisnim podrijetlom (crno vino):\n\nOvisno o položaju, mikroklimatskim uvjetima, sorti, načinu prerade grožđa, vinifikacije i dozrijevanja, crna vina redovite berbe na tržište dolaze kao bistra, a prevladavaju vina modro crvene do rubinsko crvene boje, skladna, pitka, punog okusa, bogatih aroma i uravnoteženog intenziteta zrelosti tanina.\n\nKvalitetno vino s kontroliranim zemljopisnim podrijetlom i Vrhunsko vino s kontroliranim zemljopisnim podrijetlom (Desertno vino)\n\nBijela vina Desertna vina dobivena su posebnim načinom prerade prezrelog ili prosušenog grožđa.\n\nIntenzivnijih su nijansi žute boje, jače su alkoholna, te kompleksnog i bogatog mirisa i okusa.\n\nCrna vina Desertna vina, dobivena su posebnim načinom prerade prezrelog ili prosušenog grožđa. Jače su alkoholna, te kompleksnog i bogatog mirisa i okusa.\n\nLikersko vino Likerska vina, stilom i svojstvima koja određuju kakvoću, ovisno o sortimentu i tehnologiji proizvodnje, uz upotrebu koncentriranog mošta i vinskog destilata, nose obilježja i zrelog grožđa i specifičnosti tehnoloških postupaka. Mogu varirati od manje do izrazito slatkih vina, s naglašenom alkoholnom mirisnom i okusnom notom, bogatog, čistog okusa.\n\nVrhunsko pjenušavo vino Pjenušava vina odlikuju se izraženom tipičnom svježinom i privlačnim perlanjem. Budući da se uglavnom proizvode od mješavina sorata, kompleksnog su i privlačnog mirisa i okusa.\n\nKvalitetno biser vino Biser vina odlikuju se izraženom tipičnom svježinom i privlačnim perlanjem. Budući da se uglavnom proizvode od mješavina sorata, kompleksnog su i privlačnog mirisa i okusa.",
    "lang": "hr",
-   "machine_translated": false,
-   "translated_by": null,
+   "machine_translated": true,
+   "translated_by": "assistant",
    "sources": [
     {
-     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-     "title": "eAmbrosia single document PDO-HR-A1648",
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/gi-applications/id/14955",
+     "title": "eAmbrosia single document PDO-HR-A1648, section 4 (description of the wines)",
      "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
-     "accessed": "2026-12-12",
+     "accessed": "2026-12-15",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PDO-HR-A1648_sd0.txt. Official text in Croatian (no offline translation model for this language)."
+     "note": "Section text saved in pipeline/raw/hr_sd/hr_wine_desc.json; analytical tables left out."
     }
    ]
   },
@@ -237,5 +237,39 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Debit",
+     "Svrdlovina Crna"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Trnjak"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "Likersko vino",
+     "Vrhunsko pjenušavo vino",
+     "Kvalitetno biser vino"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2013-07-01; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

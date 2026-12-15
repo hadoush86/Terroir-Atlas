@@ -81,6 +81,7 @@
  "grapes": {
   "permitted": [
    "aglianico",
+   "cabernet-franc",
    "cabernet-sauvignon",
    "calabrese",
    "chardonnay-blanc",
@@ -88,6 +89,7 @@
    "greco-nero",
    "guarnaccia",
    "magliocco-dolce",
+   "malvasia-bianca",
    "merlot-noir",
    "montonico-bianco",
    "pecorello",
@@ -105,7 +107,7 @@
     "why": "colour mismatch"
    }
   ],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Calabria in a minor share, which are not listed here. It also names Cabernet and Malvasia bianca without saying which variety, so they could not be matched to one grape. Main grapes as the single document lists them.",
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Calabria in a minor share, which are not listed here. It names Cabernet and Malvasia bianca without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -134,12 +136,14 @@
   ],
   "spec_names": {
    "aglianico": "Aglianico",
+   "cabernet-franc": "Cabernet Franc",
    "cabernet-sauvignon": "Cabernet Sauvignon",
    "calabrese": "Calabrese",
    "chardonnay-blanc": "Chardonnay",
    "gaglioppo": "Gaglioppo",
    "greco-nero": "Greco Nero",
    "guarnaccia": "Guarnaccia",
+   "malvasia-bianca": "Malvasia Bianca",
    "merlot-noir": "Merlot",
    "montonico-bianco": "Montonico Bianco",
    "magliocco-dolce": "Nerello Cappuccio",
@@ -195,6 +199,10 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0627_sd0.txt."
+  },
+  "named_as": {
+   "cabernet-franc": "Cabernet",
+   "malvasia-bianca": "Malvasia bianca"
   },
   "proportion_rules": {
    "text": "Articolo 2 Base ampelografica La Denominazione di Origine Controllata “Terre di Cosenza” è riservata ai vini ottenuti da uve provenienti da vigneti aventi, in ambito aziendale, la seguente composizione ampelografica: “Terre di Cosenza” rosso: Magliocco ( localmente detto anche Magliocco Dolce o Arvino o Mantonico nero o Lacrima o Guarnaccia nera): minimo 60%; possono concorrere alla produzione di detto vino le uve di altri vitigni a bacca nera, idonei alla coltivazione nella Regione Calabria, iscritti nel Registro Nazionale delle varietà di vite per uve da vino approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare fino ad un massimo del 40%. “Terre di Cosenza” rosato: Greco nero, Magliocco, Gaglioppo, Aglianico, Calabrese, da soli o congiuntamente, nella percentuale minima dell’60%; possono concorrere altri vitigni, fra quelli idonei alla coltivazione nella Regione Calabria, iscritti nel Registro Nazionale delle varietà di vite per uve da vino approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare, fino a un massimo del 40%. “Terre di Cosenza” bianco: Greco bianco, Guarnaccia bianca, Pecorello, Montonico (localmente Mantonico), da soli o congiuntamente, nella percentuale minima del 60 %; possono concorrere altri vitigni a bacca bianca fra quelli idonei alla coltivazione nella Regione Calabria, iscritti nel Registro Nazionale delle varietà di vite per uve da vino approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare, fino a un massimo del 40%. “Terre di Cosenza” bianco spumante: Mantonico minimo 60%. possono concorrere altri vitigni a bacca bianca fra quelli idonei alla coltivazione nella Regione Calabria, iscritti nel Registro Nazionale delle varietà di vite per uve da vino approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare, fino a un massimo del 40%. “Terre di Cosenza” spumante rosè: Mantonico minimo 60%. 2 possono concorrere, da soli o congiuntamente i seguenti vitigni a bacca nera: greco nero, magliocco, gaglioppo aglianico e calabrese fino a un massimo del 40%. “Terre di Cosenza” Magliocco: Magliocco (localmente detto anche Magliocco Dolce o Arvino o Mantonico nero o Lacrima o Guarnaccia nera), minimo 85%; possono concorrere, Greco nero, Gaglioppo, Aglianico, Calabrese, da soli o congiuntamente, nella misura massima del 15%. Tale tipologia deve, obbligatoriamente, fare specifico riferimento alla sottozona e/o alla vigna dalla quale provengono le uve, e rispondere ai requisiti di produzione specificati nei successivi articoli 4 e 6. La denominazione “Terre di Cosenza”, con la specificazione di una delle seguenti indicazioni di vitigno: Greco bianco; Guarnaccia bianca; Malvasia bianca; Montonico bianco (localmente detto Mantonico); Pecorello; Chardonnay; Gaglioppo; Greco nero; Aglianico; Calabrese; Cabernet sauvignon e/o Cabernet; Merlot; Sangiovese, è riservata ai vini ottenuti da uve provenienti da vigneti composti, nell’ambito aziendale, per almeno l’85% dal corrispondente vitigno. Possono concorrere alla produzione di detti vini anche le uve dei vitigni a bacca di colore analogo, idonei alla coltivazione per la regione Calabria e presenti nei vigneti in misura non superiore al 15% del totale.",
@@ -258,5 +266,36 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Greco Bianco"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Pecorello"
+    ],
+    "why": "The name fits a variety in VIVC, but its berry colour differs from the colour the rules give."
+   },
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "Terre di Cosenza Greco bianco: Greco bianco"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2011-12-14; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

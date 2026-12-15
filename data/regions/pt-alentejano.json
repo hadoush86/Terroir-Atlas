@@ -100,16 +100,7 @@
    "palomino-fino",
    "trebbiano-toscano"
   ],
-  "unresolved": [
-   {
-    "name": "Diagalves",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Mourisco Branco",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   }
-  ],
+  "unresolved": [],
   "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
   "sources": [
    {
@@ -131,7 +122,8 @@
   },
   "spec_names": {
    "palomino-fino": "Perrum",
-   "trebbiano-toscano": "Talia"
+   "trebbiano-toscano": "Talia",
+   "trincadeira": "Mourisco Branco"
   }
  },
  "location": {
@@ -203,5 +195,22 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Wine colour",
+    "names": [
+     "Vinho espumante"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-16; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

@@ -167,9 +167,19 @@
         "reviewed_on": {"type": "string", "format": "date"},
         "missing": {"type": "array", "items": {"type": "string"}}
       }
+    },
+    "gaps": {
+      "type": "object", "required": ["items", "checks", "checked"], "additionalProperties": false,
+      "description": "Shown on the page as 'Missing or unusual, and why' (pipeline/src/data_gaps.py): items = what is missing and why; checks = values shown as the official source gives them although they look unusual.",
+      "properties": {
+        "items": {"type": "array", "items": {"$ref": "#/$defs/gapNote"}},
+        "checks": {"type": "array", "items": {"$ref": "#/$defs/gapNote"}},
+        "checked": {"type": "string", "format": "date"}
+      }
     }
   },
   "$defs": {
+    "gapNote": {"type": "object", "required": ["what", "why"], "additionalProperties": false, "properties": {"what": {"type": "string"}, "why": {"type": "string"}, "names": {"type": "array", "items": {"type": "string"}}}},
     "grapeRefs": {"type": "array", "items": {"type": "object", "required": ["name"], "properties": {"name": {"type": "string"}, "id": {"type": "string"}}}},
     "officialText": {
       "type": "object", "required": ["text", "lang", "machine_translated", "sources"], "additionalProperties": false,

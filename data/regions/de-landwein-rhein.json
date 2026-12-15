@@ -162,24 +162,21 @@
    "chasselas-rose",
    "muscat-hamburg",
    "savagnin-rose",
-   "veltliner-fruehrot"
+   "veltliner-fruehrot",
+   "orleans-gelb"
   ],
   "unresolved": [
    {
     "name": "Färbertraube",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Orleans",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "not in VIVC"
    },
    {
     "name": "Roter Räuschling",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "not in VIVC"
    },
    {
     "name": "Blauer Elbling",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "not in VIVC"
    }
   ],
   "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 5 names in that list could not be matched to a variety in the atlas: 08 Weißer Burgunder, 06 Ruländer, 05 Grüner Silvaner, 03 Blauer Spätburgunder, 01 Weißer Riesling.",
@@ -241,7 +238,8 @@
    "chasselas-rose": "Roter Gutedel",
    "muscat-hamburg": "Muskat Hamburg",
    "savagnin-rose": "Roter Traminer",
-   "veltliner-fruehrot": "Früher Roter Malvasier"
+   "veltliner-fruehrot": "Früher Roter Malvasier",
+   "orleans-gelb": "Orleans"
   }
  },
  "location": {
@@ -313,5 +311,35 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Färbertraube",
+     "Roter Räuschling",
+     "Blauer Elbling"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "08 Weißer Burgunder",
+     "06 Ruländer",
+     "05 Grüner Silvaner",
+     "03 Blauer Spätburgunder",
+     "01 Weißer Riesling"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2009-08-01; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

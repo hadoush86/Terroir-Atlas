@@ -93,27 +93,19 @@
    "pinot-blanc",
    "pinot-gris",
    "pinot-noir",
-   "sauvignon-blanc"
+   "sauvignon-blanc",
+   "schiava-gentile",
+   "schiava-grigia",
+   "schiava-grossa",
+   "schiava-lombarda"
   ],
   "unresolved": [
-   {
-    "name": "Bonarda N",
-    "why": "ambiguous: [1543, 2826, 3251, 3626, 3736, 12830, 19014]"
-   },
-   {
-    "name": "Moscato Rosa Rs",
-    "why": "ambiguous: [8057, 8186]"
-   },
-   {
-    "name": "Negrara N",
-    "why": "ambiguous: [8448, 8449, 22682]"
-   },
    {
     "name": "Schiava N",
     "why": "ambiguous: [10823, 10825]"
    }
   ],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Lombardia in a minor share, which are not listed here. It also names Schiava without saying which variety, so it could not be matched to one grape. Main grapes as the single document lists them.",
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Lombardia in a minor share, which are not listed here. It names Schiava without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -143,6 +135,7 @@
   "spec_names": {
    "cabernet-sauvignon": "Cabernet Sauvignon",
    "chardonnay-blanc": "Chardonnay",
+   "schiava-lombarda": "Erbanno",
    "blaufraenkisch": "Franconia",
    "manzoni-bianco": "Manzoni Bianco",
    "marzemino": "Marzemino",
@@ -151,7 +144,10 @@
    "pinot-blanc": "Pinot Bianco",
    "pinot-gris": "Pinot Grigio",
    "pinot-noir": "Pinot Nero",
-   "sauvignon-blanc": "Sauvignon"
+   "sauvignon-blanc": "Sauvignon",
+   "schiava-gentile": "Schiava Gentile",
+   "schiava-grigia": "Schiava Grigia",
+   "schiava-grossa": "Schiava Grossa"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [
@@ -175,6 +171,12 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1358_sd0.txt."
+  },
+  "named_as": {
+   "schiava-gentile": "Schiava",
+   "schiava-grigia": "Schiava",
+   "schiava-grossa": "Schiava",
+   "schiava-lombarda": "Schiava"
   },
   "proportion_rules": {
    "text": "Articolo 2 Base ampelografica [1] I vini a denominazione di origine controllata “Terre del Colleoni” o “Colleoni” devono essere ottenuti esclusivamente mediante la vinificazione delle uve prodotte da vigneti situati nella zona indicata nel successivo art. 3 e che, nell’ambito aziendale presentino la seguente composizione ampelografica: 1 - “Terre del Colleoni” o “Colleoni” Pinot Bianco Pinot bianco per almeno ‘85% ; altri vitigni a bacca bianca, idonei alla coltivazione per la Regione Lombardia, fino ad un massimo del 15%. - “Terre del Colleoni” o “Colleoni” Chardonnay Chardonnay per almeno ‘85% ; altri vitigni a bacca bianca, idonei alla coltivazione per la Regione Lombardia, fino ad un massimo del 15%. - “Terre del Colleoni” o “Colleoni” Incrocio Manzoni Incrocio Manzoni per almeno ‘85% ; altri vitigni a bacca bianca, idonei alla coltivazione per la Regione Lombardia, fino ad un massimo del 15%. - “Terre del Colleoni” o “Colleoni” Moscato Giallo Moscato Giallo per almeno ‘85% ; altri vitigni a bacca bianca, idonei alla coltivazione per la Regione Lombardia, fino ad un massimo del 15%. - “Terre del Colleoni” o “Colleoni” Pinot Grigio Pinot Grigio per almeno ‘85% ; altri vitigni a bacca bianca, idonei alla coltivazione per la Regione Lombardia, fino ad un massimo del 15%. - “Terre del Colleoni” o “Colleoni”Schiava Schiava per almeno 85%; altri vitigni a bacca rossa idonei alla coltivazione per la Regione Lombardia, presenti nei vigneti fino a un massimo del 15%. - “Terre del Colleoni” o “Colleoni”Merlot Merlot per almeno 85%; altri vitigni a bacca rossa idonei alla coltivazione per la Regione Lombardia, presenti nei vigneti fino a un massimo del 15%. - “Terre del Colleoni” o “Colleoni”Cabernet Sauvignon Cabernet Sauvignon per almeno 85%; altri vitigni a bacca rossa idonei alla coltivazione per la Regione Lombardia, presenti nei vigneti fino a un massimo del 15%. - “Terre del Colleoni” o “Colleoni”Franconia Franconia per almeno 85%; altri vitigni a bacca rossa idonei alla coltivazione per la Regione Lombardia, presenti nei vigneti fino a un massimo del 15%. - “Terre del Colleoni” o “Colleoni”Incrocio Terzi Incrocio Terzi per almeno 85%; altri vitigni a bacca rossa idonei alla coltivazione per la Regione Lombardia, presenti nei vigneti fino a un massimo del 15%. - “Terre del Colleoni” o “Colleoni”Marzemino Marzemino per almeno 85%; altri vitigni a bacca rossa idonei alla coltivazione per la Regione Lombardia, presenti nei vigneti fino a un massimo del 15%. [2] La denominazione di origine controllata “Terre dei Colleoni” o “Colleoni” tipologia Spumante è riservata i vini ottenuti dalle uve dei vitigni Chardonnay e/o Pinot bianco e/o Pinot nero e/o Incrocio Manzoni e/o Pinot Grigio. [3] I vini ottenuti dalle uve dei vigneti iscritti allo schedario viticolo “Terre del Colleoni” Moscato Giallo o “Colleoni” Moscato Giallo possono essere elaborati nella versione passito. [4] La denominazione di origine controllata “Terre dei Colleoni” o “Colleoni” tipologia novello è riservata i vini ottenuti dalle uve dei vitigni a bacca rossa ad esclusione dei vitigni Schiava e Marzemino. .",
@@ -239,5 +241,32 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Schiava"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "Terre del Colleoni Incrocio Manzoni: Incrocio Manzoni",
+     "Terre del Colleoni Schiava: Schiava",
+     "Terre del Colleoni Cabernet: Cabernet",
+     "Terre del Colleoni Incrocio Terzi: Incrocio Terzi"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2011-12-21; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

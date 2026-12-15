@@ -84,5 +84,20 @@
    }
   ],
   "boundary_note": "Union of the official BCN comuna polygons named in the decree's legal limit. The decree adds the comunas of Chillán Viejo and Ñiquén to this area, but neither is in the comuna list of its parent Valle del Itata, so about a third of this outline lies outside the parent. Drawn as the decree says."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "Chile's wine zones (Decreto 464) certify where the grapes were grown; an area has no grape list of its own (the national list of varieties applies)."
+   }
+  ],
+  "checks": [
+   {
+    "what": "Boundary against Valle del Itata",
+    "why": "About 71% of this area's mapped boundary lies inside Valle del Itata, which is listed as its parent. Areas drawn under separate official rules can cross each other's lines, so this need not be an error."
+   }
+  ],
+  "checked": "2026-12-15"
  }
 }

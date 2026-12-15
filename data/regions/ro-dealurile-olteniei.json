@@ -74,5 +74,142 @@
     }
    ]
   }
+ },
+ "grapes": {
+  "permitted": [
+   "tamaioasa-bucuresti",
+   "pinot-gris",
+   "feteasca-neagra",
+   "babeasca-neagra",
+   "muscat-ottonel",
+   "cabernet-sauvignon",
+   "merlot-noir",
+   "feteasca-regala",
+   "feteasca-alba",
+   "sangiovese",
+   "primitivo",
+   "dornfelder",
+   "chardonnay-blanc",
+   "cabernet-franc",
+   "syrah",
+   "riesling-weiss",
+   "welschriesling",
+   "crimposie-selectionata",
+   "pinot-noir",
+   "novac",
+   "negru-de-dragasani",
+   "viognier",
+   "touriga-nacional",
+   "touriga-franca"
+  ],
+  "unresolved": [
+   {
+    "name": "Sauvignon",
+    "why": "the single document names it, but it fits no single variety in the atlas grape list"
+   },
+   {
+    "name": "Burgund Mare",
+    "why": "the single document names it, but it fits no single variety in the atlas grape list"
+   },
+   {
+    "name": "Tamâioasa roza",
+    "why": "the single document names it, but it fits no single variety in the atlas grape list"
+   },
+   {
+    "name": "Marcelan",
+    "why": "the single document names it, but it fits no single variety in the atlas grape list"
+   },
+   {
+    "name": "Ugni Blanc",
+    "why": "the single document names it, but it fits no single variety in the atlas grape list"
+   }
+  ],
+  "spec_names": {
+   "tamaioasa-bucuresti": "Tamâioasă românească",
+   "pinot-gris": "Pinot gris",
+   "feteasca-neagra": "Fetească neagră",
+   "babeasca-neagra": "Băbească neagră",
+   "muscat-ottonel": "Muscat Ottonel",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "merlot-noir": "Merlot",
+   "feteasca-regala": "Fetească regală",
+   "feteasca-alba": "Fetească albă",
+   "sangiovese": "Sangiovese N",
+   "primitivo": "Zinfandel",
+   "dornfelder": "Dornfelder N",
+   "chardonnay-blanc": "Chardonnay B",
+   "cabernet-franc": "Cabernet Franc N",
+   "syrah": "Syrah N",
+   "riesling-weiss": "Riesling de Rhin",
+   "welschriesling": "Riesling Italian",
+   "crimposie-selectionata": "Crâmposie selectionata",
+   "pinot-noir": "Pinot Noir N",
+   "novac": "Novac",
+   "negru-de-dragasani": "Negru de Dragasani",
+   "viognier": "Viognier",
+   "touriga-nacional": "Touriga Nacional",
+   "touriga-franca": "Touriga Franca"
+  },
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-RO-A1095",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Section 6 (wine grape varieties); text saved as pipeline/raw/specs/PGI-RO-A1095_sd0.txt."
+   }
+  ],
+  "principal": [
+   "tamaioasa-bucuresti",
+   "pinot-gris",
+   "feteasca-neagra",
+   "babeasca-neagra",
+   "muscat-ottonel",
+   "cabernet-sauvignon",
+   "merlot-noir",
+   "feteasca-regala",
+   "feteasca-alba"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-RO-A1095",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-15",
+   "tier": "official",
+   "note": "Section 6 (wine grape varieties); text saved as pipeline/raw/specs/PGI-RO-A1095_sd0.txt."
+  },
+  "note": "Every variety the single document names in its grape section, with its main varieties shown first. 5 names in that list could not be matched to a single variety in the atlas."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Sauvignon",
+     "Burgund Mare",
+     "Tamâioasa roza",
+     "Marcelan",
+     "Ugni Blanc"
+    ],
+    "why": "The official document names it, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2007-04-28; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [
+   {
+    "what": "Grapes named for a wine but missing from the permitted list",
+    "names": [
+     "Vin alb: Sauvignon",
+     "Vin roşu: Marcelan",
+     "Vin roşu: Burgund Mare"
+    ],
+    "why": "The wine's own rules name them, but the area's permitted list comes from another copy of the rules; one of the two is probably older."
+   }
+  ],
+  "checked": "2026-12-15"
  }
 }

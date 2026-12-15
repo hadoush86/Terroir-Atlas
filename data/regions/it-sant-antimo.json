@@ -83,6 +83,7 @@
    "cabernet-sauvignon",
    "chardonnay-blanc",
    "malvasia-bianca-lunga",
+   "malvasia-nera-di-brindisi",
    "merlot-noir",
    "pinot-gris",
    "pinot-noir",
@@ -90,17 +91,8 @@
    "sauvignon-blanc",
    "trebbiano-toscano"
   ],
-  "unresolved": [
-   {
-    "name": "Canaiolo Bianco B",
-    "why": "ambiguous homonym in VIVC: VERNACCIA DI SAN GIMIGNANO (12998); CARGARELLO (2092)"
-   },
-   {
-    "name": "Verdello B",
-    "why": "ambiguous: [12953, 12963, 22304, 22710, 25001]"
-   }
-  ],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Toscana in a minor share, which are not listed here. It also names Malvasia nera without saying which variety, so it could not be matched to one grape. Main grapes as the single document lists them.",
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Toscana in a minor share, which are not listed here. It names Malvasia nera without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -131,6 +123,7 @@
    "cabernet-sauvignon": "Cabernet Sauvignon",
    "chardonnay-blanc": "Chardonnay",
    "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
+   "malvasia-nera-di-brindisi": "Malvasia Nera Di Brindisi",
    "merlot-noir": "Merlot",
    "pinot-gris": "Pinot Grigio",
    "pinot-noir": "Pinot Nero",
@@ -233,6 +226,9 @@
    "Roussane B",
    "Riesling Italico B"
   ],
+  "named_as": {
+   "malvasia-nera-di-brindisi": "Malvasia nera"
+  },
   "proportion_rules": {
    "text": "Articolo 2 (Base ampelografica) 2.1 La denominazione di origine controllata “Sant’Antimo” Rosso è riservata al vino ottenuto dalle uve dei vitigni a bacca rossa idonei alla coltivazione nell’ambito della Regione Toscana. 2.2. La denominazione di origine controllata “Sant’Antimo” Bianco è riservata al vino ottenuto dalle uve dei vitigni a bacca bianca idonei alla coltivazione nell’ambito della Regione Toscana. 2.3 La denominazione di origine controllata “Sant’Antimo” Vin Santo è riservata al vino ottenuto dalle uve provenienti dai vigneti aventi nell’ambito aziendale, la composizione ampelografica appresso specificata: Trebbiano toscano e Malvasia bianca lunga, da soli o congiuntamente, minimo 70%. Possono concorrere altri vitigni idonei alla coltivazione nell’ambito della Regione Toscana per non oltre il 30%. 2.4 La denominazione di origine controllata “Sant’Antimo” Vin Santo Occhio di Pernice è riservata al vino ottenuto dalle uve provenienti dai vigneti aventi nell’ambito aziendale, la composizione ampelografica appresso specificata: Sangiovese dal 50 al 70%, Malvasia nera dal 30 al 50%. 1 Possono concorrere altri vitigni a bacca rossa idonei alla coltivazione nell’ambito della Regione Toscana per non oltre il 30%. 2.5 Per le tipologie “Sant’Antimo” Vin Santo e “Sant’Antimo” Vin Santo Occhio di Pernice è prevista la menzione riserva. 2.6 La denominazione di origine controllata “Sant’Antimo” seguita dalle seguenti specificazioni: “Chardonnay”, “Sauvignon”, “Pinot Grigio”, “Pinot nero”, “Cabernet Sauvignon”, “Merlot”, è riservata ai vini ottenuti dalle uve provenienti dai vigneti composti dai corrispondenti vitigni per almeno l’85%. Possono concorrere alla produzione di detti vini le uve dei vitigni a bacca di colore analogo idonei alla coltivazione nell’ambito della Regione Toscana fino ad un massimo del 15%. 2.7 Il vino rosso DOC “Sant’Antimo” può utilizzare in etichetta la menzione “Novello”, se prodotto nel rispetto delle vigenti normative per i vini novelli. 2.8 Si riportano nell'allegato n. 1 i vitigni che possono concorrere alla produzione dei vini sopra indicati, iscritti nel Registro nazionale delle varietà di vite per uve da vino approvato con D.M. 7 maggio 2004 (pubblicato sulla G.U. n. 242 del 14 ottobre 2004), e successivi aggiornamenti.",
    "lang": "it"
@@ -294,5 +290,32 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Vernaccia di S. Giminiano",
+     "Roussane",
+     "Riesling Italico"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "Sant'Antimo Vin Santo Occhio di Pernice",
+     "Sant'Antimo Vin Santo Occhio di Pernice Riserva"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-14; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

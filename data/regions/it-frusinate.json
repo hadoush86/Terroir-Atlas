@@ -107,32 +107,13 @@
    "capolongo",
    "maturano-bianco",
    "pampanaro",
-   "viognier"
+   "viognier",
+   "vernaccia-di-san-gimignano"
   ],
   "unresolved": [
    {
-    "name": "Greco Bianco",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Vernaccia di S Gimignano",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "VERDELLO",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Canaiolo Bianco",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
     "name": "Lecinaro",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Rosciola",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "not in VIVC"
    }
   ],
   "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 3 names in that list could not be matched to a variety in the atlas: MOSCATO BIANCO, Vernaccia di S Gimignano, RIESLING ITALICO.",
@@ -264,7 +245,8 @@
    "sauvignon-blanc": "SAUVIGNON B.",
    "sangiovese": "SANGIOVESE N.",
    "riesling-weiss": "RIESLING B.",
-   "viognier": "Viogner"
+   "viognier": "Viogner",
+   "vernaccia-di-san-gimignano": "Vernaccia di S Gimignano"
   }
  },
  "location": {
@@ -336,5 +318,38 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Lecinaro"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "MOSCATO BIANCO",
+     "Vernaccia di S Gimignano b.",
+     "RIESLING ITALICO"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "«Frusinate» o «del Frusinate» con la specificazione del/i nome/i del/i vitigno/i"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

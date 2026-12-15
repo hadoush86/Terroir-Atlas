@@ -80,31 +80,13 @@
  },
  "grapes": {
   "permitted": [
-   "ciliegiolo"
+   "ciliegiolo",
+   "malvasia-bianca-di-candia",
+   "malvasia-bianca-lunga",
+   "malvasia-del-lazio"
   ],
-  "unresolved": [
-   {
-    "name": "Canaiolo Bianco B",
-    "why": "ambiguous homonym in VIVC: VERNACCIA DI SAN GIMIGNANO (12998); CARGARELLO (2092)"
-   },
-   {
-    "name": "Falanghina B",
-    "why": "ambiguous homonym in VIVC: FALANGHINA BENEVENTANA (24584); FALANGHINA FLEGREA (4049)"
-   },
-   {
-    "name": "Greco Bianco",
-    "why": "ambiguous: [224, 4201, 4968, 5096, 7266, 9071, 12628, 27238]"
-   },
-   {
-    "name": "Lecinaro N",
-    "why": "ambiguous: [23025, 24864]"
-   },
-   {
-    "name": "Verdello B",
-    "why": "ambiguous: [12953, 12963, 22304, 22710, 25001]"
-   }
-  ],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Lazio in a minor share, which are not listed here. It also names Malvasia without saying which variety, so it could not be matched to one grape. Main grapes as the single document lists them.",
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Lazio in a minor share, which are not listed here. It names Malvasia without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -132,7 +114,10 @@
    }
   ],
   "spec_names": {
-   "ciliegiolo": "Ciliegiolo"
+   "ciliegiolo": "Ciliegiolo",
+   "malvasia-bianca-di-candia": "Malvasia Bianca Di Candia",
+   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
+   "malvasia-del-lazio": "Malvasia Del Lazio"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [
@@ -146,6 +131,11 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0751_sd0.txt."
+  },
+  "named_as": {
+   "malvasia-bianca-di-candia": "Malvasia",
+   "malvasia-bianca-lunga": "Malvasia",
+   "malvasia-del-lazio": "Malvasia"
   },
   "proportion_rules": {
    "text": "Articolo 2 Base ampelografica I vini a denominazione di origine controllata «Genazzano» devono essere ottenuti dalle uve provenienti dai vigneti aventi nell'ambito aziendale la percentuale varietale appresso indicata: Genazzano bianco: Malvasia di Candia: minimo 85%; altri vitigni a bacca bianca idonei alla coltivazione per la Regione Lazio, da soli o congiuntamente, fino ad un massimo del 15%. Genazzano rosso: Ciliegiolo: minimo 85%; altri vitigni a bacca rossa idonei alla coltivazione per la Regione Lazio, da soli o congiuntamente, fino ad un massimo del 15%. La base ampelografica dei vigneti, già iscritti allo schedario viticolo della denominazione di origine controllata \"Genazzano\", deve essere adeguata, entro la decima vendemmia successiva alla data di pubblicazione del presente disciplinare di produzione. 1 Sino alla scadenza, indicata nel precedente comma, i vigneti di cui sopra, iscritti a titolo transitorio allo schedario viticolo della denominazione di origine controllata dei vini «Genazzano», potranno usufruire della denominazione medesima.",
@@ -205,5 +195,15 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1996-11-15; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

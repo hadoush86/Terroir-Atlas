@@ -85,7 +85,10 @@
    "chardonnay-blanc",
    "cortese",
    "croatina",
+   "malvasia-bianca-di-candia",
    "malvasia-di-candia-aromatica",
+   "moscato-di-scanzo",
+   "moscato-giallo",
    "muscat-a-petits-grains-blancs",
    "pinot-blanc",
    "pinot-gris",
@@ -95,21 +98,8 @@
    "vespolina",
    "welschriesling"
   ],
-  "unresolved": [
-   {
-    "name": "Bonarda N",
-    "why": "ambiguous: [1543, 2826, 3251, 3626, 3736, 12830, 19014]"
-   },
-   {
-    "name": "Negrara N",
-    "why": "ambiguous: [8448, 8449, 22682]"
-   },
-   {
-    "name": "Schiava N",
-    "why": "ambiguous: [10823, 10825]"
-   }
-  ],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Lombardia in a minor share, which are not listed here. It also names Malvasia, Moscato and Riesling without saying which variety, so they could not be matched to one grape. Main grapes as the single document lists them.",
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Lombardia in a minor share, which are not listed here. It names Malvasia and Moscato without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -142,8 +132,11 @@
    "chardonnay-blanc": "Chardonnay",
    "cortese": "Cortese",
    "croatina": "Croatina",
+   "malvasia-bianca-di-candia": "Malvasia Bianca Di Candia",
    "malvasia-di-candia-aromatica": "Malvasia Di Candia Aromatica",
    "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "moscato-di-scanzo": "Moscato Di Scanzo",
+   "moscato-giallo": "Moscato Giallo",
    "pinot-blanc": "Pinot Bianco",
    "pinot-gris": "Pinot Grigio",
    "pinot-noir": "Pinot Nero",
@@ -180,6 +173,11 @@
    "MOSCATO BIANCO B.",
    "RIESLING ITALICO B."
   ],
+  "named_as": {
+   "malvasia-bianca-di-candia": "Malvasia",
+   "moscato-di-scanzo": "Moscato",
+   "moscato-giallo": "Moscato"
+  },
   "proportion_rules": {
    "text": "Articolo 2 Base ampelografica I vini di cui all’art. 1 devono essere ottenuti dalle uve prodotte dai vigneti aventi, nell’ambito aziendale, la seguente composizione ampelografica: 1) Rosso; 2) Rosso riserva; 3) Rosato; 4) Rosato frizzante: - Barbera: dal 25% al 65%; - Croatina: dal 25% al 65%; - Uva rara, Ughetta (Vespolina) e Pinot nero: fino a un massimo del 45%; - altri vitigni a bacca rossa, non aromatici, idonei alla coltivazione nella Regione Lombardia: congiuntamente o disgiuntamente, fino a un massimo del 15%. 5) Bianco: - Riesling e/o Riesling italico: minimo 60%; - Pinot nero o altri vitigni a bacca bianca, non aromatici, idonei alla coltivazione nella Regione Lombardia, fino ad un massimo del 40% ed iscritti nel Registro Nazionale delle varietà di vite per uve da vino, approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. 6) Barbera; 7) Barbera frizzante; 8) Barbera riserva: - Barbera: dall’85% al 100%; - altri vitigni a bacca rossa, non aromatici, idonei alla coltivazione nella Regione Lombardia: congiuntamente o disgiuntamente, fino a un massimo del 15%. 9) Riesling; 10) Riesling frizzante; 11) Riesling spumante; 2 12) Riesling superiore; 13) Riesling riserva: - Riesling e/o Riesling italico: minimo 85%; - Pinot nero, Pinot grigio e Pinot bianco: congiuntamente o disgiuntamente, fino a un massimo del 15%; 14) Cortese; 15) Cortese frizzante; 16) Cortese spumante: - Cortese: minimo 85%; - Altri vitigni a bacca bianca, non aromatici, idonei alla coltivazione nella Regione Lombardia: congiuntamente o disgiuntamente, fino a un massimo del 15%. 17) Moscato; 18) Moscato frizzante; 19) Moscato spumate; 20) Moscato passito; 21) Moscato liquoroso: - Moscato bianco: minimo 85%; - Malvasia di Candia aromatica: massimo 15%. 22) Malvasia; 23) Malvasia frizzante; 24) Malvasia spumante: - Malvasia di Candia aromatica: minimo 85%; - altri vitigni a bacca bianca, idonei alla coltivazione nella Regione Lombardia: fino a un massimo del 15%. 25) Pinot nero (vinificato in bianco); 26) Pinot nero (vinificato in bianco) frizzante; 27) Pinot nero (vinificato in bianco) spumate; 28) Pinot nero (vinificato in rosato); 29) Pinot nero (vinificato in rosato) frizzante; 30) Pinot nero (vinificato in rosato) spumate: - Pinot nero: minimo 85%; - Pinot grigio, Pinot bianco e Chardonnay: congiuntamente o disgiuntamente, fino a un massimo del 15%; 31) Chardonnay; 32) Chardonnay frizzante; 33) Chardonnay spumante: - Chardonnay: minimo 85%; - altri vitigni a bacca bianca, non aromatici, idonei alla coltivazione nella Regione Lombardia: congiuntamente o disgiuntamente, fino a un massimo del 15%; 34) Sauvignon; 35) Sauvignon spumante: - Sauvignon: minimo 85%; - altri vitigni a bacca bianca, non aromatici, idonei alla coltivazione nella Regione Lombardia: congiuntamente o disgiuntamente, fino a un massimo del 15%; 36) Cabernet sauvignon: - Cabernet sauvignon: minimo 85%; - altri vitigni a bacca rossa, non aromatici, idonei alla coltivazione nella Regione Lombardia: congiuntamente o disgiuntamente, fino a un massimo del 15%. 3",
    "lang": "it"
@@ -247,5 +245,33 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "MOSCATO BIANCO",
+     "RIESLING ITALICO"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "Oltrepò Pavese Malvasia: Malvasia",
+     "Oltrepò Pavese Moscato: Moscato",
+     "Oltrepò Pavese Moscato passito: Moscato",
+     "Oltrepò Pavese Moscato liquoroso: Moscato"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

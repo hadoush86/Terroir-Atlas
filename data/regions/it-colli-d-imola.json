@@ -85,27 +85,12 @@
    "cabernet-sauvignon",
    "chardonnay-blanc",
    "sangiovese",
-   "trebbiano-romagnolo"
+   "trebbiano-modenese",
+   "trebbiano-romagnolo",
+   "trebbiano-toscano"
   ],
-  "unresolved": [
-   {
-    "name": "Biancame B",
-    "why": "ambiguous: [224, 7266, 12628]"
-   },
-   {
-    "name": "Bonarda N",
-    "why": "ambiguous: [1543, 2826, 3251, 3626, 3736, 12830, 19014]"
-   },
-   {
-    "name": "Spergola B",
-    "why": "ambiguous: [8075, 10790, 12997]"
-   },
-   {
-    "name": "Uva Del Tunde' N",
-    "why": "not found in VIVC"
-   }
-  ],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Emilia-Romagna in a minor share, which are not listed here. It also names Trebbiano without saying which variety, so it could not be matched to one grape. Main grapes as the single document lists them.",
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Emilia-Romagna in a minor share, which are not listed here. It names Trebbiano without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -138,7 +123,9 @@
    "cabernet-sauvignon": "Cabernet Sauvignon",
    "chardonnay-blanc": "Chardonnay",
    "sangiovese": "Sangiovese",
-   "trebbiano-romagnolo": "Trebbiano Romagnolo"
+   "trebbiano-modenese": "Trebbiano Modenese",
+   "trebbiano-romagnolo": "Trebbiano Romagnolo",
+   "trebbiano-toscano": "Trebbiano Toscano"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [
@@ -156,6 +143,10 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0290_sd0.txt."
+  },
+  "named_as": {
+   "trebbiano-modenese": "Trebbiano",
+   "trebbiano-toscano": "Trebbiano"
   },
   "proportion_rules": {
    "text": "Articolo 2 Base ampelografica I Vini a denominazione di origine controllata “COLLI D’IMOLA” rosso, anche nelle tipologie novello e riserva, e bianco, anche nelle tipologie frizzante e superiore, devono essere ottenuti da uve provenienti da vigneti composti, nell’ambito aziendale, da uno o più vitigni a bacca di colore analogo, non aromatici, idonei alla coltivazione in Emilia-Romagna, iscritti nel registro nazionale delle varietà di vite per uve da vino approvato con DM 7 maggio 2004, pubblicato nella Gazzetta Ufficiale n 242 del 14 ottobre 2004, e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. La denominazione di origine controllata “COLLI D’IMOLA” seguita da una delle seguenti specificazioni: Sangiovese, Cabernet Sauvignon, Barbera, Trebbiano (da Trebbiano Romagnolo), 1 Chardonnay, é riservata ai vini ottenuti da uve provenienti da vigneti composti, nell’ambito aziendale per almeno l’85% dal corrispondente vitigno. Possono concorrere alla produzione di detti vini, da sole o congiuntamente, anche le uve, a bacca di colore analogo, provenienti dai vitigni idonei alla coltivazione in Emilia-Romagna, fino ad un massimo del 15%. I vini “COLLI D’IMOLA” bianco, “COLLI D’IMOLA” Trebbiano, “COLLI D’IMOLA” Chardonnay e “COLLI D’IMOLA” Barbera, possono essere prodotti nella tipologia “frizzante”. I vini “COLLI D’IMOLA” rosso, “COLLI D’IMOLA” Sangiovese, “COLLI D’IMOLA” Cabernet Sauvignon possono essere prodotti nella tipologia “riserva”. Fanno parte dell’albo dei vigneti del vino a DOC “COLLI D’IMOLA”, senz’altra specificazione, i vigneti iscritti agli albi dei vini a DOC: “COLLI D’IMOLA SANGIOVESE” “COLLI D’IMOLA CABERNET SAUVIGNON” “COLLI D’IMOLA BARBERA” “COLLI D’IMOLA TREBBIANO” “COLLI D’IMOLA CHARDONNAY” Fanno parte dell’albo dei vigneti del vino a DOC “COLLI D’IMOLA”, senz’altra specificazione, i vigneti iscritti all’albo del vino a DOCG “Albana di Romagna”, ubicati nella zona di produzione di cui al successivo articolo 3 sempreché rispondenti ai requisiti del presente disciplinare. Fanno parte dell’albo dei vigneti del vino a DOC “COLLI D’IMOLA”, con le specificazioni di cui appresso, i vigneti iscritti agli albi dei vini a DOC rispettivamente indicati, sempreché ubicati nella zona di produzione di cui al successivo art. 3 e rispondenti ai requisiti del presente disciplinare: “COLLI D’IMOLA” Sangiovese: vino a DOC Sangiovese di Romagna; “COLLI D’IMOLA” Trebbiano: vino a DOC Trebbiano di Romagna.",
@@ -219,5 +210,22 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "Colli d’Imola Trebbiano: Trebbiano"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-14; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

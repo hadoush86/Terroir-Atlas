@@ -81,35 +81,16 @@
  "grapes": {
   "permitted": [
    "cesanese-comune",
+   "malvasia-bianca-di-candia",
+   "malvasia-bianca-lunga",
    "malvasia-del-lazio",
    "montepulciano",
    "sangiovese",
    "trebbiano-giallo",
    "trebbiano-toscano"
   ],
-  "unresolved": [
-   {
-    "name": "Canaiolo Bianco B",
-    "why": "ambiguous homonym in VIVC: VERNACCIA DI SAN GIMIGNANO (12998); CARGARELLO (2092)"
-   },
-   {
-    "name": "Falanghina B",
-    "why": "ambiguous homonym in VIVC: FALANGHINA BENEVENTANA (24584); FALANGHINA FLEGREA (4049)"
-   },
-   {
-    "name": "Greco Bianco",
-    "why": "ambiguous: [224, 4201, 4968, 5096, 7266, 9071, 12628, 27238]"
-   },
-   {
-    "name": "Lecinaro N",
-    "why": "ambiguous: [23025, 24864]"
-   },
-   {
-    "name": "Verdello B",
-    "why": "ambiguous: [12953, 12963, 22304, 22710, 25001]"
-   }
-  ],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Lazio in a minor share, which are not listed here. It also names Malvasia without saying which variety, so it could not be matched to one grape. Main grapes as the single document lists them.",
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Lazio in a minor share, which are not listed here. It names Malvasia without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -138,6 +119,8 @@
   ],
   "spec_names": {
    "cesanese-comune": "Cesanese Comune",
+   "malvasia-bianca-di-candia": "Malvasia Bianca Di Candia",
+   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
    "malvasia-del-lazio": "Malvasia Del Lazio",
    "montepulciano": "Montepulciano",
    "sangiovese": "Sangiovese",
@@ -161,6 +144,10 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0760_sd0.txt."
+  },
+  "named_as": {
+   "malvasia-bianca-di-candia": "Malvasia",
+   "malvasia-bianca-lunga": "Malvasia"
   },
   "proportion_rules": {
    "text": "Articolo 2 Base ampelografica I vini a denominazione di origine controllata «Tarquinia» devono essere ottenuti esclusivamente mediante la vinificazione delle uve prodotte da vigneti situati nella zona indicata nel successivo art. 3 e che, nell’ambito aziendale, abbiano la seguente composizione ampelografica: «Tarquinia» bianco: Trebbiano toscano (localmente detto Procanico) e Trebbiano giallo, da soli e congiuntamente, almeno per il 50%; Malvasia di Candia e Malvasia del Lazio, da soli o congiuntamente, fino ad un massimo del 35%. Possono concorrere alla produzione di detto vino anche le uve a bacca bianca provenienti da vitigni - ad eccezione del Pinot grigio - idonei alla coltivazione per la Regione Lazio, iscritti nel registro nazionale delle varietà di vite per uve da vino approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare fino ad un massimo del 30%. 1 «Tarquinia» rosso: Sangiovese e Montepulciano congiuntamente in misura non inferiore al 60%, con un minimo di presenza dell’uno o dell’altro vitigno non inferiore al 25%. Cesanese comune fino al 25%. Possono concorrere alla produzione di detto vino anche le uve a bacca rossa provenienti da vitigni, idonei alla coltivazione per la Regione Lazio, iscritti nel registro nazionale delle varietà di vite per uve da vino approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare, da soli o congiuntamente, fino ad un massimo del 30%.",
@@ -223,5 +210,15 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2006-02-17; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

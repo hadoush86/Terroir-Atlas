@@ -209,5 +209,71 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Traminer Roz"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "D.O.C.-C.T.",
+     "D.O.C.-C.I.B."
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "Vin alb: Traminer roz",
+     "Vin alb: Trebbiano",
+     "Vin roze: Busuioacă de Bohotin",
+     "D.O.C.-C.T.: Traminer roz",
+     "D.O.C.-C.T.: Trebbiano",
+     "D.O.C.-C.T.: Busuioacă de Bohotin",
+     "D.O.C.-C.I.B.: Busuioacă de Bohotin",
+     "D.O.C.-C.I.B.: Traminer"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2007-05-10; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [
+   {
+    "what": "Grapes named for a wine but missing from the permitted list",
+    "names": [
+     "Vin alb: Aligoté",
+     "Vin alb: Tămâioasă romănească",
+     "Vin alb: Muscat Ottonel",
+     "Vin alb: Grasă de Cotnari",
+     "Vin alb: Crâmpoşie selecţionată",
+     "Vin alb: Nebbiolo",
+     "Vin roşu: Cabernet Sauvignon",
+     "Vin roşu: Fetească neagră",
+     "Vin roşu: Syrah",
+     "Vin roşu: Novac",
+     "Vin roşu: Negru de Drăgăşani",
+     "Vin roşu: Negru aromat",
+     "Vin roşu: Cabernet franc",
+     "Vin roşu: Sangiovese",
+     "Vin roşu: Băbească neagră",
+     "Vin roşu: Barbera",
+     "Vin roşu: Petit verdot",
+     "Vin roşu: Mourvedre",
+     "Vin roşu: Grenache",
+     "D.O.C.-C.T.: Aligoté"
+    ],
+    "why": "The wine's own rules name them, but the area's permitted list comes from another copy of the rules; one of the two is probably older."
+   }
+  ],
+  "checked": "2026-12-15"
  }
 }

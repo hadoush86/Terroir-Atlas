@@ -82,6 +82,8 @@
   "permitted": [
    "ansonica",
    "chardonnay-blanc",
+   "grechetto-bianco",
+   "greco",
    "malvasia-bianca-lunga",
    "pinot-blanc",
    "sauvignon-blanc",
@@ -91,15 +93,11 @@
   ],
   "unresolved": [
    {
-    "name": "Canaiolo Bianco B",
-    "why": "ambiguous homonym in VIVC: VERNACCIA DI SAN GIMIGNANO (12998); CARGARELLO (2092)"
-   },
-   {
     "name": "Verdello B",
     "why": "ambiguous: [12953, 12963, 22304, 22710, 25001]"
    }
   ],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Toscana in a minor share, which are not listed here. It also names Grechetto and Greco without saying which variety, so they could not be matched to one grape. Main grapes as the single document lists them.",
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Toscana in a minor share, which are not listed here. It names Grechetto and Greco without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -129,6 +127,8 @@
   "spec_names": {
    "ansonica": "Ansonica",
    "chardonnay-blanc": "Chardonnay",
+   "grechetto-bianco": "Grechetto",
+   "greco": "Greco",
    "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
    "pinot-blanc": "Pinot Bianco",
    "welschriesling": "Riesling Italico",
@@ -160,6 +160,10 @@
   "principal_unresolved": [
    "Riesling Italico B"
   ],
+  "named_as": {
+   "grechetto-bianco": "Grechetto",
+   "greco": "Greco"
+  },
   "proportion_rules": {
    "text": "Articolo 2 (Base ampelografica) 2.1 I vini a denominazione di origine controllata «Bianco di Pitigliano» devono essere ottenuti dalle uve provenienti da vigneti aventi, nell’ambito aziendale, la seguente composizione ampelografica: «Bianco di Pitigliano», «Bianco di Pitigliano» superiore e «Bianco di Pitigliano» spumante: Trebbiano toscano dal 40% al 100%; 1 Greco, Malvasia bianca lunga, Verdello, Grechetto, Ansonica, Chardonnay, Sauvignon, Viognier, Pinot bianco e Riesling italico, da soli o congiuntamente, da 0 a 60%. Possono concorrere alla produzione di detti vini, fino a un massimo del 15%, le uve a bacca bianca provenienti da altri vitigni idonei alla coltivazione per la regione Toscana. «Bianco di Pitigliano» Vin Santo: Trebbiano toscano dal 40% al 100%; Greco, Malvasia bianca lunga, Verdello, Grechetto, Ansonica, Chardonnay, Sauvignon, Viognier, Pinot bianco e Riesling italico, da soli o congiuntamente, da 0 a 60%. Possono concorrere alla produzione di detti vini, fino a un massimo del 15%, le uve a bacca bianca provenienti da altri vitigni idonei alla coltivazione per la regione Toscana. 2.2 I vitigni idonei alla coltivazione per la Regione Toscana, citati al precedente comma 1, sono quelli iscritti nel Registro Nazionale delle varietà di vite per uve da vino approvato con D.M. 7 maggio 2004, pubblicato nella Gazzetta Ufficiale n. 242 del 14 ottobre 2004, e successivi aggiornamenti, il cui elenco completo è riportato nell’allegato 1 al presente disciplinare.",
    "lang": "it"
@@ -222,5 +226,39 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Verdello"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Riesling Italico"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "Bianco di Pitigliano: Verdello",
+     "Bianco di Pitigliano Superiore: Verdello",
+     "Bianco di Pitigliano Vin Santo: Verdello",
+     "Bianco di Pitigliano Spumante: Verdello"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

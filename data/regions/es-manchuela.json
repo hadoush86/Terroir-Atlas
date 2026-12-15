@@ -216,5 +216,23 @@
    }
   ],
   "boundary_note": "Centre of the main cluster of the 69 municipalities placed from the product specification's list (1 names could not be placed). This is a marker, not the boundary."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Wine colour",
+    "names": [
+     "Vino Blanco, Blanco Fermentado en Barrica y Rosados, semisecos, semidulces y dulces",
+     "Vino Espumoso blancos y rosados"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2006-02-17; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

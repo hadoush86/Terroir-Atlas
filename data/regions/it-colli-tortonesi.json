@@ -94,6 +94,7 @@
    "grignolino",
    "lambrusca-di-alessandria",
    "merlot-noir",
+   "moscato-nero-di-acqui",
    "mueller-thurgau-weiss",
    "muscat-a-petits-grains-blancs",
    "nebbiolo",
@@ -109,7 +110,7 @@
    "bonarda-piemontese"
   ],
   "unresolved": [],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Piemonte in a minor share, which are not listed here. It also names Moscato without saying which variety, so it could not be matched to one grape. Main grapes as the single document lists them.",
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Piemonte in a minor share, which are not listed here. It names Moscato without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -152,6 +153,7 @@
    "lambrusca-di-alessandria": "Lambrusca Di Alessandria",
    "merlot-noir": "Merlot",
    "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "moscato-nero-di-acqui": "Moscato Nero Di Acqui",
    "nebbiolo": "Nebbiolo",
    "pinot-blanc": "Pinot Bianco",
    "pinot-gris": "Pinot Grigio",
@@ -205,6 +207,9 @@
    "Rieslin renano B.",
    "Sauvignon"
   ],
+  "named_as": {
+   "moscato-nero-di-acqui": "Moscato"
+  },
   "proportion_rules": {
    "text": "Articolo 2 Base ampelografica 1. La denominazione di origine controllata «Colli Tortonesi» con la specificazione Bianco e Bianco frizzante e' riservata ai vini ottenuti da uve, non aromatiche, provenienti dai vigneti aventi in ambito aziendale la seguente composizione ampelografica: Cortese e/o Favorita e/o Muller Thurgau e/o Pinot bianco e/o Pinot grigio e/o Riesling italico e/o Riesling Renano B. e/o Barbera bianca e/o Chardonnay e/o Sauvignon e/o Sylvaner verde e/o Timorasso. 2.La denominazione di origine controllata «Colli Tortonesi» seguita dalla indicazione «Rosso», “Rosso Frizzante” e «Novello» e' riservata ai vini ottenuti da uve a bacca nera, non aromatiche, provenienti dai seguenti vitigni, presenti in ambito aziendale: Aleatico e/o Barbera e/o Bonarda piemontese e/o Dolcetto e/o Freisa e/o Grignolino e/o Pinot nero e/o Cabernet franc e/o Cabernet Sauvignon e/o Croatina e/o Lambrusca di Alessandria e/o Merlot e/o Nebbiolo e/o Sangiovese. 3.La denominazione di origine controllata «Colli Tortonesi» seguita dalla indicazione «Chiaretto» e “Chiaretto Frizzante” e' riservata ai vini ottenuti da uve a bacca nera provenienti dai seguenti vitigni, presenti in ambito aziendale: Aleatico e/o Barbera e/o Bonarda piemontese e/o Dolcetto e/o Freisa e/o Grignolino e/o Pinot nero e/o Cabernet franc e/o Cabernet Sauvignon e/o Croatina e/o Lambrusca di Alessandria e/o Merlot e/o Nebbiolo e/o Sangiovese. 4.La denominazione di origine controllata «Colli Tortonesi» seguita da una delle specificazioni di cui appresso, e' riservata ai vini ottenuti da uve di vigneti aventi, in ambito aziendale, la seguente composizione ampelografica: 2 Barbera, Barbera Superiore e Barbera Riserva: Barbera almeno 85%; possono concorrere fino ad un massimo del 15% altri vitigni a bacca nera, non aromatici, idonei alla coltivazione nella regione Piemonte. Dolcetto e Dolcetto Novello: Dolcetto almeno 85%; possono concorrere altri vitigni a bacca nera, non aromatici, idonei alla coltivazione nella regione Piemonte, fino ad un massimo del 15% Cortese, Cortese frizzante,Cortese spumante e Cortese Riserva: Cortese da 95% a 100%; possono concorrere, fino ad un massimo del 5%, altri vitigni a bacca bianca, non aromatici, idonei alla coltivazione nella regione Piemonte Croatina e Croatina Riserva: Croatina almeno 85%; possono concorrere altri vitigni a bacca nera, non aromatici, idonei alla coltivazione nella regione Piemonte, fino ad un massimo del 15% Timorasso e Timorasso Riserva: Timorasso almeno 95%; possono concorrere, fino ad un massimo del 5%, altri vitigni a bacca bianca non aromatici, idonei coltivazione nella regione Piemonte . Moscato bianco: Vitigno Moscato: 100 %; Favorita: Favorita almeno 85%; possono concorrere, fino ad un massimo del 15%, altri vitigni a bacca bianca non aromatici idonei alla coltivazione nella regione Piemonte . Freisa: Vitigno almeno Freisa 85%; possono concorrere, fino ad un massimo del 15%, altri vitigni a bacca nera, non aromatici, idonei alla coltivazione nella regione Piemonte.",
    "lang": "it"
@@ -267,5 +272,25 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Bonarda",
+     "RIESLING ITALICO",
+     "Rieslin renano",
+     "Sauvignon"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1976-03-29; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

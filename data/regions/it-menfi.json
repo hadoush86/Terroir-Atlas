@@ -83,8 +83,12 @@
    "aglianico",
    "alicante-42205",
    "alicante-henri-bouschet",
+   "ansonica",
    "cabernet-franc",
    "cabernet-sauvignon",
+   "calabrese",
+   "catarratto-bianco-comune",
+   "catarratto-bianco-lucido",
    "chardonnay-blanc",
    "chenin-blanc",
    "fiano",
@@ -104,13 +108,8 @@
    "vermentino",
    "viognier"
   ],
-  "unresolved": [
-   {
-    "name": "Minnella Bianca B",
-    "why": "not found in VIVC"
-   }
-  ],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Sicilia in a minor share, which are not listed here. Main grapes as the single document lists them.",
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Sicilia in a minor share, which are not listed here. It names Catarratto without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -141,8 +140,12 @@
    "aglianico": "Aglianico",
    "alicante-henri-bouschet": "Alicante Bouschet",
    "alicante-42205": "Alicante",
+   "ansonica": "Ansonica",
    "cabernet-franc": "Cabernet Franc",
    "cabernet-sauvignon": "Cabernet Sauvignon",
+   "calabrese": "Calabrese",
+   "catarratto-bianco-comune": "Catarratto Bianco Comune",
+   "catarratto-bianco-lucido": "Catarratto Bianco Lucido",
    "chardonnay-blanc": "Chardonnay",
    "chenin-blanc": "Chenin",
    "planta-fina": "Damaschino",
@@ -185,6 +188,10 @@
   "principal_unresolved": [
    "ANSONICA O INZOLIA"
   ],
+  "named_as": {
+   "catarratto-bianco-comune": "Catarratto",
+   "catarratto-bianco-lucido": "Catarratto"
+  },
   "proportion_rules": {
    "text": "Articolo 2 Base ampelografica 1. I vini della Denominazione di Origine Controllata “Menfi” devono essere ottenuti dalle uve prodotte dai vigneti, aventi, nell' ambito aziendale, la seguente composizione ampelografica: Menfi bianco, anche nella tipologia vendemmia tardiva, passito e superiore: Inzolia, Chardonnay, Catarratto, Grillo, Grecanico, da soli o congiuntamente, per almeno il 60%; -possono concorrere alla produzione di detti vini sino ad un massimo del 40% altri vitigni a bacca bianca, , idonei alla coltivazione nella regione Sicilia, iscritti nel registro nazionale delle varietà di vite per uve da vino approvato, con D.M. 7 maggio 2004, e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. Menfi rosso, Rosso Riserva, Rosato e Passito: Nero d’Avola, Perricone, Merlot, Syrah, Cabernet Sauvignon, Nerello mascalese, Alicante e Alicante Bouschet da soli o congiuntamente per almeno il 60%; - possono concorrere alla produzione di detto vino sino ad un massimo del 40% altri vitigni a bacca nera, idonei alla coltivazione nella regione Sicilia, come sopra specificato. -Menfi spumante bianco - Catarratto, Inzolia, Chardonnay, Grecanico, Grillo, da soli o congiuntamente, per almeno il 60%; - possono concorrere alla produzione di detto vino sino ad un massimo del 40% altri vitigni a bacca bianca (o rossa e nera vinificata in bianco), idonei alla coltivazione nella Regione Sicilia, come sopra specificato. -Menfi spumante rosato: 2 Nerello Mascalese, Nero d’Avola, Pinot Nero e Frappato, da soli o congiuntamente, per almeno l’85%; - possono concorrere alla produzione di detto vino fino ad un massimo del 15% altri vitigni a bacca nera, idonei alla coltivazione nella Regione Sicilia, come sopra specificato. - Menfi con la specificazione di uno dei seguenti vitigni: Inzolia; Grillo; Chardonnay; Catarratto; Grecanico; Fiano; Damaschino; Viognier; Sauvignon; Pinot grigio; Vermentino; Chenin Blanc; Moscato Bianco; Nero d’Avola; Perricone; Frappato; Nerello Mascalese; Cabernet Franc; Merlot; Cabernet Sauvignon; Syrah; Pinot Nero; Alicante; Alicante Bouschet; Aglianico; Petit Verdot : per almeno l’85% del corrispondente vitigno; - possono concorrere alla produzione di detto vino sino ad un massimo del 15% altri vitigni a bacca di colore analogo, idonei alla coltivazione nella regione Sicilia, come sopra specificato. La denominazione di origine controllata “Menfi” con la specificazione di due vitigni a bacca di colore analogo compresi fra quelli di cui all’articolo 1, comma 1, è consentita a condizione che: - il vino derivi esclusivamente da uve prodotte dai vitigni ai quali si vuole fare riferimento; - l’indicazione dei vitigni deve avvenire in ordine decrescente rispetto all’effettivo apporto delle uve da essi ottenute e in caratteri della stessa dimensione; - il quantitativo di uva prodotta per il vitigno presente nella misura minore deve essere comunque non inferiore al 15% del totale.",
    "lang": "it"
@@ -248,5 +255,22 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "ANSONICA O INZOLIA"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-14; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

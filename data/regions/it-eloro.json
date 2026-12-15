@@ -80,6 +80,7 @@
  },
  "grapes": {
   "permitted": [
+   "calabrese",
    "frappato-di-vittoria",
    "perricone"
   ],
@@ -112,6 +113,7 @@
    }
   ],
   "spec_names": {
+   "calabrese": "Calabrese",
    "frappato-di-vittoria": "Frappato",
    "perricone": "Perricone"
   },
@@ -191,5 +193,22 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "CALABRESE O NERO D'AVOLA"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1996-11-15; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

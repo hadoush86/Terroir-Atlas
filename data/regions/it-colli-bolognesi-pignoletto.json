@@ -82,18 +82,10 @@
   "permitted": [
    "pignoletto",
    "pinot-blanc",
+   "pinot-gris",
    "pinot-noir"
   ],
-  "unresolved": [
-   {
-    "name": "Biancame B",
-    "why": "ambiguous: [224, 7266, 12628]"
-   },
-   {
-    "name": "Spergola B",
-    "why": "ambiguous: [8075, 10790, 12997]"
-   }
-  ],
+  "unresolved": [],
   "note": "Permitted grapes are the varieties article 2 of the disciplinare names. Main grapes as the single document lists them.",
   "sources": [
    {
@@ -198,5 +190,15 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-14; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

@@ -82,6 +82,9 @@
   "permitted": [
    "chardonnay-blanc",
    "fiano",
+   "malvasia-bianca",
+   "malvasia-bianca-di-candia",
+   "malvasia-bianca-lunga",
    "malvasia-nera-di-brindisi",
    "montepulciano",
    "negro-amaro",
@@ -89,21 +92,8 @@
    "sauvignon-blanc",
    "susumaniello"
   ],
-  "unresolved": [
-   {
-    "name": "Falanghina B",
-    "why": "ambiguous homonym in VIVC: FALANGHINA BENEVENTANA (24584); FALANGHINA FLEGREA (4049)"
-   },
-   {
-    "name": "Greco Bianco",
-    "why": "ambiguous: [224, 4201, 4968, 5096, 7266, 9071, 12628, 27238]"
-   },
-   {
-    "name": "Negroamaro Precoce N",
-    "why": "not found in VIVC"
-   }
-  ],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Puglia in a minor share, which are not listed here. It also names Malvasia bianca without saying which variety, so it could not be matched to one grape. Main grapes as the single document lists them.",
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Puglia in a minor share, which are not listed here. It names Malvasia bianca without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -133,6 +123,9 @@
   "spec_names": {
    "chardonnay-blanc": "Chardonnay",
    "fiano": "Fiano",
+   "malvasia-bianca": "Malvasia Bianca",
+   "malvasia-bianca-di-candia": "Malvasia Bianca Di Candia",
+   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
    "malvasia-nera-di-brindisi": "Malvasia Nera Di Brindisi",
    "montepulciano": "Montepulciano",
    "negro-amaro": "Negro Amaro",
@@ -162,6 +155,11 @@
   "principal_unresolved": [
    "Sauvignon"
   ],
+  "named_as": {
+   "malvasia-bianca": "Malvasia bianca",
+   "malvasia-bianca-di-candia": "Malvasia bianca",
+   "malvasia-bianca-lunga": "Malvasia bianca"
+  },
   "proportion_rules": {
    "text": "Articolo 2 Base ampelografica I vini a denominazione di origine controllata «Brindisi» devono essere ottenuti dalle uve prodotte dai vigneti aventi, nell'ambito aziendale, la seguente composizione ampelografia: «Brindisi» Rosso e Rosato, minimo 70% Negroamaro; possono concorrere alla produzione di detti vini anche le uve provenienti dai vitigni Malvasia nera di Brindisi. Susumaniello, Montepulciano, Sangiovese e le uve di altri vitigni a bacca nera idonei alla 1 coltivazione nella Regione Puglia per la zona di produzione omogenea \"Salento-Arco Ionico\" - iscritti nel registro nazionale delle varietà di vite per uve da vino approvato, con D.M. 7 maggio 2004, pubblicato nella Gazzetta Ufficiale n. 242 del 14 ottobre 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare - da sole o congiuntamente, nella misura massima del 30% . «Brindisi» Negroamaro o Negro amaro, Rosso e Rosato, minimo 85% Negroamaro; possono concorrere alla produzione di detti vini, da sole o congiuntamente, anche le uve di altri vitigni a bacca nera idonei alla coltivazione nella Regione Puglia per la zona di produzione omogenea \"Salento-Arco Ionico\", nella misura massima del 15% come sopra identificati. «Brindisi» Susumaniello, minimo 85% Susumaniello; possono concorrere alla produzione di detti vini, da sole o congiuntamente, anche le uve di altri vitigni a bacca nera idonei alla coltivazione nella Regione Puglia per la zona di produzione omogenea \"Salento-Arco Ionico\", nella misura massima del 15% come sopra identificali. «Brindisi» Bianco, minimo 80% Chardonnay, Malvasia bianca, da sole o congiuntamente: possono concorrere alla produzione di detti vini, da sole o congiuntamente, anche lesive di altri vitigni a bacca bianca idonei alla coltivazione nella Regione Puglia per la zona di produzione omogenea \"Salento-Arco Ionico\", - iscritti nel registro nazionale delle varietà di vite per uve da vino approvato, con D.M. 7 maggio 2004, pubblicato nella Gazzetta Ufficiale n. 242 del 14 ottobre 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare nella misura massima del 20% come sopra identificati, ad esclusione dei moscati. «Brindisi» Chardonnay, minimo 90% Chardonnay; possono concorrere alla produzione di detti vini, da sole o congiuntamente, anche le uve di altri vitigni a bacca bianca idonei alla coltivazione nella Regione Puglia per la zona di produzione omogenea \"Salento-Arco Ionico\", nella misura del 10%, come sopra identificati, ad esclusione dei moscati. «Brindisi» Malvasia bianca, minimo 90% Malvasia bianca; possono concorrere alla produzione di detti vini, da sole o congiuntamente, anche le uve di altri vitigni a bacca bianca idonei alla coltivazione nella Regione Puglia per la zona di produzione omogenea \"Salento-Arco Ionico\", nella misura del 10%, come sopra identificati, ad esclusione dei moscati. «Brindisi» Fiano, minimo 90% Fiano; possono concorrere alla produzione di detti vini, da sole o congiuntamente, anche le uve di altri vitigni a bacca bianca idonei alla coltivazione nella Regione Puglia per la zona di produzione omogenea \"Salento-Arco Ionico\", nella misura del 10% ad esclusione dei moscati. «Brindisi» Sauvignon, minimo 90% Sauvignon; possono concorrere alla produzione di detti vini, da sole o congiuntamente, anche le uve di altri vitigni a bacca bianca idonei alla coltivazione nella Regione Puglia per la zona di produzione omogenea \"Salento- Arco Ionico\", nella misura del 10%, come sopra identificati, ad esclusione dei moscati.",
    "lang": "it"
@@ -224,5 +222,22 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Sauvignon"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1981-06-11; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

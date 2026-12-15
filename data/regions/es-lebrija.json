@@ -176,5 +176,25 @@
    }
   ],
   "boundary_note": "Centre of the main cluster of the 2 municipalities placed from the product specification's list. This is a marker, not the boundary."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Wine colour",
+    "names": [
+     "Lebrija Old Vino Seco",
+     "Vino generoso de licor (Lebrija Old Dulce)",
+     "Vino dulce natural",
+     "Mistela"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2009-08-01; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

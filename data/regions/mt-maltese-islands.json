@@ -87,44 +87,31 @@
    "viognier",
    "cot",
    "negro-amaro",
-   "verdicchio-bianco"
+   "verdicchio-bianco",
+   "garganega",
+   "trebbiano-toscano",
+   "muscat-fleur-d-oranger"
   ],
   "unresolved": [
    {
     "name": "Catarratto",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "not in VIVC"
    },
    {
     "name": "Falanghino",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Grecanico",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "not in VIVC"
    },
    {
     "name": "Greco bianco",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "fits more than one variety in VIVC"
    },
    {
     "name": "Greco di Tufo",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Lambrusco",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "not in VIVC"
    },
    {
     "name": "Malvasia nera",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Montonico",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Moscato fior d'arancio",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "not in VIVC"
    }
   ],
   "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
@@ -179,7 +166,11 @@
    "girgentina-blanche": "01 Girgentina",
    "cot": "Malbec",
    "negro-amaro": "Negroamaro",
-   "verdicchio-bianco": "Verdicchio"
+   "verdicchio-bianco": "Verdicchio",
+   "garganega": "Grecanico",
+   "sangiovese": "Lambrusco",
+   "trebbiano-toscano": "Montonico",
+   "muscat-fleur-d-oranger": "Moscato fior d'arancio"
   }
  },
  "location": {
@@ -251,5 +242,41 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Catarratto",
+     "Falanghino",
+     "Greco di Tufo",
+     "Malvasia nera"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Greco bianco"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "Novello",
+     "Frizzante",
+     "Liqueur Wine"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2009-08-08; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

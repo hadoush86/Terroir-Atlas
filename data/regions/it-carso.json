@@ -86,7 +86,10 @@
    "cabernet-franc",
    "cabernet-sauvignon",
    "chardonnay-blanc",
+   "gewuerztraminer",
    "glera",
+   "malvasia-bianca-lunga",
+   "malvasia-di-candia-aromatica",
    "malvasia-istriana",
    "merlot-noir",
    "pinot-gris",
@@ -96,7 +99,7 @@
    "vitovska"
   ],
   "unresolved": [],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in the provinces of Trieste and Gorizia in a minor share, which are not listed here. It also names Malvasia and Traminer without saying which variety, so they could not be matched to one grape. Main grapes as the single document lists them.",
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in the provinces of Trieste and Gorizia in a minor share, which are not listed here. It names Malvasia without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -128,12 +131,15 @@
    "cabernet-sauvignon": "Cabernet Sauvignon",
    "chardonnay-blanc": "Chardonnay",
    "glera": "Glera",
+   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
+   "malvasia-di-candia-aromatica": "Malvasia Di Candia Aromatica",
    "malvasia-istriana": "Malvasia Istriana",
    "merlot-noir": "Merlot",
    "pinot-gris": "Pinot Grigio",
    "refosco-dal-peduncolo-rosso": "Refosco Dal Peduncolo Rosso",
    "sauvignon-blanc": "Sauvignon",
    "terrano": "Terrano",
+   "gewuerztraminer": "Traminer Aromatico",
    "vitovska": "Vitouska B"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
@@ -158,6 +164,10 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0910_sd0.txt."
+  },
+  "named_as": {
+   "malvasia-bianca-lunga": "Malvasia",
+   "malvasia-di-candia-aromatica": "Malvasia"
   },
   "proportion_rules": {
    "text": "Articolo 2 (Base ampelografia) 1. La denominazione di origine controllata di cui all'articolo 1 è riservata ai vini ottenuti da uve di vigneti aventi, in ambito aziendale, la seguente composizione ampelografica: “Carso” o “Carso - Kras” con uno dei seguenti riferimenti di vitigno: Chardonnay, Glera, Malvasia (da Malvasia istriana), Pinot grigio, Sauvignon, Traminer, Vitouska, Cabernet franc, Cabernet sauvignon, Merlot, Refosco dal peduncolo rosso e Terrano anche con la specificazione “ Classico”, devono essere ottenuti dalle uve provenienti dai corrispondenti vitigni presenti per almeno l’85%; per la restante parte possono concorrere, fino a un massimo del 15% le uve di altri vitigni a bacca di colore analogo, non aromatiche, idonei alla coltivazione per le province di Trieste e di Gorizia. (Allegato 1) 2. Il vino a denominazione di origine controllata “Carso” o “Carso - Kras”, con o senza la qualificazione “Rosso” è riservata al vino ottenuto, in ambito aziendale, dalle uve provenienti dai vigneti composti per almeno il 70% dal vitigno Terrano; per la restante parte possono concorrere alla produzione di detto vino le uve provenienti dai vitigni a bacca rossa, idonei alla coltivazione per le province di Trieste e di Gorizia, da soli o congiuntamente, presenti nei vigneti fino ad un massimo del 30%. (Allegato 2)",
@@ -220,5 +230,22 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "“Carso” o “Carso – Kras” Traminer: Traminer"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

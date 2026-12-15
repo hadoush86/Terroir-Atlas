@@ -87,6 +87,9 @@
    "dolcetto",
    "doux-d-henri",
    "freisa",
+   "malvasia-di-casorzo",
+   "malvasia-di-schierano",
+   "malvasia-nera-lunga",
    "nebbiolo",
    "persan",
    "bonarda-piemontese",
@@ -95,7 +98,7 @@
    "verdesse"
   ],
   "unresolved": [],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Piemonte in a minor share, which are not listed here. It also names Bonarda and Malvasia without saying which variety, so they could not be matched to one grape. Main grapes as the single document lists them.",
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Piemonte in a minor share, which are not listed here. It names Malvasia without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -131,6 +134,9 @@
    "dolcetto": "Dolcetto",
    "doux-d-henri": "Doux D'Henry",
    "freisa": "Freisa",
+   "malvasia-di-casorzo": "Malvasia Di Casorzo",
+   "malvasia-di-schierano": "Malvasia Di Schierano",
+   "malvasia-nera-lunga": "Malvasia Nera Lunga",
    "nebbiolo": "Nebbiolo",
    "bonarda-piemontese": "Bonarda N"
   },
@@ -156,6 +162,11 @@
   "principal_unresolved": [
    "BONARDA N."
   ],
+  "named_as": {
+   "malvasia-di-casorzo": "Malvasia",
+   "malvasia-di-schierano": "Malvasia",
+   "malvasia-nera-lunga": "Malvasia"
+  },
   "proportion_rules": {
    "text": "Articolo 2 Base ampelografia La denominazione di origine controllata “Pinerolese”, è riservata ai vini rossi e rosati ottenuti da uve provenienti da vigneti aventi nell'ambito aziendale la seguente composizione ampelografica: Barbera, Bonarda, Nebbiolo, Chatus da soli o congiuntamente minimo 50%. Possono concorrere alla produzione di detti vini altri vitigni a bacca rossa non aromatici idonei alla coltivazione per la regione Piemonte fino ad un massimo del 50%. La denominazione di origine controllata “Pinerolese” seguita da una delle specificazioni di cui appresso, è riservata ai vini ottenuti da uve di vigneti aventi, in ambito aziendale, rispettivamente, la seguente composizione: Barbera: per almeno l’85% Barbera; per il complessivo rimanente possono concorrere i vitigni a bacca di colore analogo idonei alla coltivazione per la regione Piemonte; Bonarda: per almeno l’85% Bonarda Piemontese, per il complessivo rimanente possono concorrere i vitigni a bacca di colore analogo idonei alla coltivazione per la regione Piemonte; Freisa: per almeno l’85% Freisa, per il complessivo rimanente possono concorrere i vitigni a bacca di colore analogo idonei alla coltivazione per la regione Piemonte; Dolcetto: per almeno l’85% Dolcetto, per il complessivo rimanente possono concorrere i vitigni a bacca di colore analogo idonei alla coltivazione per la regione Piemonte; Doux d'Henry: per almeno l’85% Doux d'Henry, per il complessivo rimanente possono concorrere i vitigni a bacca di colore analogo idonei alla coltivazione per la regione Piemonte. Nebbiolo: per almeno il 90% Nebbiolo, per il complessivo rimanente possono concorrere i vitigni a bacca di colore analogo, non aromatici, idonei alla coltivazione per la regione Piemonte; Malvasia: Malvasia Moscata e Malvasia di Candia Aromatica, da soli o congiuntamente, per almeno l’85%; per il complessivo rimanente possono concorrere i vitigni a bacca di colore analogo idonei alla coltivazione per la Regione Piemonte; Bian ver: per almeno l’85% Bian Ver, per il complessivo rimanente possono concorrere i vitigni a bacca di colore analogo, non aromatici, idonei alla coltivazione per la Regione Piemonte La tipologia “Pinerolese” Ramie è riservata al vino rosso ottenuto dalle uve provenienti dai vigneti aventi nell’ambito aziendale limitatamente ai vigneti ricadenti nella tipologia “Pinerolese” Ramie la seguente composizione: Avanà Avarengo, Chatus, Becuet, congiuntamente minimo 60%. Possono concorrere alla produzione di detto vino altri vitigni a bacca di colore analogo non aromatici da soli o congiuntamente per un massimo del 40% idonei alla coltivazione per la regione Piemonte. .",
    "lang": "it"
@@ -214,5 +225,22 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "BONARDA"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-14; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

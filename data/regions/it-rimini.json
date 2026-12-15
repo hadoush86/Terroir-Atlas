@@ -90,27 +90,18 @@
    "rebo",
    "sangiovese",
    "syrah",
+   "trebbiano-modenese",
+   "trebbiano-romagnolo",
+   "trebbiano-toscano",
    "verdot-petit"
   ],
   "unresolved": [
    {
     "name": "Biancame B",
     "why": "ambiguous: [224, 7266, 12628]"
-   },
-   {
-    "name": "Bonarda N",
-    "why": "ambiguous: [1543, 2826, 3251, 3626, 3736, 12830, 19014]"
-   },
-   {
-    "name": "Spergola B",
-    "why": "ambiguous: [8075, 10790, 12997]"
-   },
-   {
-    "name": "Uva Del Tunde' N",
-    "why": "not found in VIVC"
    }
   ],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Emilia-Romagna in a minor share, which are not listed here. It also names Trebbiano without saying which variety, so it could not be matched to one grape. Main grapes as the single document lists them.",
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Emilia-Romagna in a minor share, which are not listed here. It names Trebbiano without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -148,7 +139,10 @@
    "pignoletto": "Pignoletto",
    "rebo": "Rebo",
    "sangiovese": "Sangiovese",
-   "syrah": "Syrah"
+   "syrah": "Syrah",
+   "trebbiano-modenese": "Trebbiano Modenese",
+   "trebbiano-romagnolo": "Trebbiano Romagnolo",
+   "trebbiano-toscano": "Trebbiano Toscano"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [
@@ -180,6 +174,11 @@
    "BIANCAME B.",
    "RIESLING ITALICO B."
   ],
+  "named_as": {
+   "trebbiano-modenese": "Trebbiano",
+   "trebbiano-romagnolo": "Trebbiano",
+   "trebbiano-toscano": "Trebbiano"
+  },
   "proportion_rules": {
    "text": "Articolo 2 Base ampelografica La denominazione di origine controllata “Rimini”, accompagnata facoltativamente dal riferimento ai colori rosso e bianco, ed obbligatoriamente da una delle specificazioni di cui appresso, è riservata ai vini ottenuti da uve di vitigni, idonei alla coltivazione in regione Emilia Romagna provenienti da vigneti, aventi nell'ambito aziendale, la seguente composizione ampelografica: “Rimini” rosso (anche nella tipologia riserva): Sangiovese minimo 30%; Cabernet franc, Cabernet Sauvignon, Merlot e Syrah da 0 a 60%; possono concorrere alla produzione di detti vini, da soli o congiuntamente, i vitigni Alicante, Montepulciano, Petit Verdot e Rebo fino ad un massimo del 10%. “Rimini” bianco: Trebbiano: minimo 30 %; Bombino bianco e Sangiovese vinificato in bianco da 0 a 60%; possono inoltre concorrere alla produzione di detto vino altri vitigni a bacca bianca, idonei alla coltivazione nella Regione EmiliaRomagna, da soli o congiuntamente, per un massimo del 10%. “Rimini” Cabernet Sauvignon (anche nella tipologia riserva): Vitigno Cabernet Sauvignon n.: minimo 85%; possono inoltre concorrere alla produzione di detto vino altri vitigni a bacca di colore analogo, presenti in ambito aziendale e idonei alla coltivazione in regione EmiliaRomagna, fino ad un massimo del 15%. “Rimini” Biancame: Biancame b.: minimo 85%; possono inoltre concorrere alla produzione di detto vino altri vitigni a bacca di colore bianco, presenti in ambito aziendale e idonei alla coltivazione in regione Emilia Romagna, fino ad un massimo del 15%. “Rimini” Rebola secco: Grechetto Gentile: minimo 85%; possono inoltre concorrere altri vitigni con uve a bacca bianca, idonei alla coltivazione per la Regione Emilia Romagna, presenti nei vigneti da soli o congiuntamente fino ad un massimo del 15%. “Rimini” Rebola passito: Grechetto Gentile: minimo 85%; possono inoltre concorrere altri vitigni con uve a bacca bianca, idonei alla coltivazione per la Regione Emilia Romagna, presenti nei vigneti da soli o congiuntamente fino ad un massimo del 15%. “Rimini” Sangiovese (anche nelle tipologie superiore e riserva): Vitigno Sangiovese: minimo 85%; possono inoltre concorrere alla produzione di detto vino altri vitigni con uve a bacca rossa, idonei alla coltivazione per la Regione Emilia Romagna, presenti nei vigneti da soli o congiuntamente fino ad un massimo del 15%. 2",
    "lang": "it"
@@ -241,5 +240,37 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Biancame"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "BIANCAME",
+     "RIESLING ITALICO"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "Colli di Rimini Biancame: Biancame"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-14; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

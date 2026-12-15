@@ -80,6 +80,7 @@
  },
  "grapes": {
   "permitted": [
+   "bianco-d-alessano",
    "bombino-nero",
    "chardonnay-blanc",
    "malvasia-bianca-lunga",
@@ -121,6 +122,7 @@
    }
   ],
   "spec_names": {
+   "bianco-d-alessano": "Bianco D'Alessano",
    "bombino-nero": "Bombino Nero",
    "chardonnay-blanc": "Chardonnay",
    "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
@@ -218,5 +220,15 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1996-11-15; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

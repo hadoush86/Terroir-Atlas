@@ -85,6 +85,7 @@
   "permitted": [
    "agostenga",
    "chardonnay-blanc",
+   "cornalin-d-aoste",
    "fumin",
    "gamaret",
    "gamay-noir",
@@ -101,13 +102,10 @@
    "premetta",
    "syrah",
    "vien-de-nus",
-   "vuillermin"
+   "vuillermin",
+   "arvine-petite"
   ],
   "unresolved": [
-   {
-    "name": "Cornallin Rs",
-    "why": "colour mismatch"
-   },
    {
     "name": "Petite Arvine B",
     "why": "ambiguous: [664, 11805]"
@@ -158,8 +156,10 @@
    "gewuerztraminer": "Traminer Aromatico",
    "vien-de-nus": "Vien De Nus",
    "vuillermin": "Vuillermin",
+   "cornalin-d-aoste": "Cornallin",
    "mueller-thurgau-weiss": "Mueller Thurgau",
-   "agostenga": "Prie Blanc"
+   "agostenga": "Prie Blanc",
+   "arvine-petite": "Petite Arvine B"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [
@@ -251,5 +251,29 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Petite Arvine"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "\"Valle d'Aosta\" o \"Vallée d'Aoste” Nus Malvoisie passito o flétri: Malvoisie"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

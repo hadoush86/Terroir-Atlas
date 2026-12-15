@@ -85,6 +85,7 @@
    "chardonnay-blanc",
    "friulano",
    "gewuerztraminer",
+   "malvasia-di-candia-aromatica",
    "malvasia-istriana",
    "merlot-noir",
    "pinot-blanc",
@@ -93,13 +94,8 @@
    "sauvignon-blanc",
    "verduzzo-friulano"
   ],
-  "unresolved": [
-   {
-    "name": "Piculit-Neri N",
-    "why": "not found in VIVC"
-   }
-  ],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in the province of Udine in a minor share, which are not listed here. It also names Malvasia without saying which variety, so it could not be matched to one grape. Main grapes as the single document lists them.",
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in the province of Udine in a minor share, which are not listed here. It names Malvasia without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -130,6 +126,7 @@
    "cabernet-franc": "Cabernet Franc",
    "cabernet-sauvignon": "Cabernet Sauvignon",
    "chardonnay-blanc": "Chardonnay",
+   "malvasia-di-candia-aromatica": "Malvasia Di Candia Aromatica",
    "malvasia-istriana": "Malvasia Istriana",
    "merlot-noir": "Merlot",
    "pinot-blanc": "Pinot Bianco",
@@ -162,6 +159,9 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0905_sd0.txt."
+  },
+  "named_as": {
+   "malvasia-di-candia-aromatica": "Malvasia"
   },
   "proportion_rules": {
    "text": "Articolo 2 1. La denominazione di origine controllata «Friuli-Annia», con la specificazione di uno dei seguenti vitigni: Merlot Cabernet franc Cabernet Sauvignon Refosco dal peduncolo rosso Friulano Pinot bianco Pinot grigio Verduzzo friulano Traminer aromatico Sauvignon Chardonnay Malvasia (da Malvasia istriana) è riservata ai vini ottenuti dalle uve provenienti, per almeno il 90%, dai corrispondenti 1 vitigni. Possono concorrere alla produzione di detti vini, in misura non superiore al 10%, anche uve di corrispondente colore provenienti da vitigni idonei alla coltivazione per la provincia di Udine. 2. La denominazione «Friuli-Annia», seguita dalla qualificazione «Rosato», è riservata al vino proveniente dalle uve a bacca rossa previste al comma 1 del presente articolo, ottenuto da una spremitura soffice, con breve periodo di macerazione sulle vinacce, al fine di assicurare al vino la dovuta tonalità di colore. 2 3. La denominazione «Friuli-Annia» senza altre specificazioni, è riservata ai vini «Bianco» e «Rosso» ottenuti da uve e mosti provenienti da vigneti composti nell'ambito aziendale da una o più varietà tra i vitigni di cui al presente articolo, con esclusione di quelli a bacca aromatica.",
@@ -227,5 +227,22 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "Friuli Annia Malvasia: Malvasia"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-14; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

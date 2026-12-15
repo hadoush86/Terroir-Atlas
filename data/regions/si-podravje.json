@@ -63,14 +63,10 @@
    "bouvier",
    "zweigeltrebe-blau",
    "gamay-noir",
-   "ranfol-beli"
+   "ranfol-beli",
+   "koelner-blau"
   ],
-  "unresolved": [
-   {
-    "name": "Žametovka",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   }
-  ],
+  "unresolved": [],
   "note": "Main wine grape varieties as listed in section 6 of the single document; the full product specification can permit further varieties.",
   "sources": [
    {
@@ -81,7 +77,10 @@
     "tier": "official",
     "note": "Text saved as pipeline/raw/specs/PGI-SI-A0995_sd0.txt."
    }
-  ]
+  ],
+  "spec_names": {
+   "koelner-blau": "Žametovka"
+  }
  },
  "location": {
   "boundary_file": "boundaries/si/si-podravje.geojson",
@@ -152,5 +151,30 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Wine colour",
+    "names": [
+     "Mlado vino"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "Belo vino: ranina",
+     "Belo vino: traminec"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2006-01-26; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

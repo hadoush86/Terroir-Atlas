@@ -83,10 +83,13 @@
  },
  "grapes": {
   "permitted": [
+   "calabrese",
+   "catarratto-bianco-comune",
+   "catarratto-bianco-lucido",
    "perricone"
   ],
   "unresolved": [],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Sicilia in a minor share, which are not listed here. Main grapes as the single document lists them.",
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Sicilia in a minor share, which are not listed here. It names Catarratto without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -114,7 +117,10 @@
    }
   ],
   "spec_names": {
-   "perricone": "Perricone"
+   "catarratto-bianco-comune": "Catarratto Bianco Comune",
+   "catarratto-bianco-lucido": "Catarratto Bianco Lucido",
+   "perricone": "Perricone",
+   "calabrese": "Nero D'Avola"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [
@@ -144,6 +150,10 @@
    "spumanti di qualità)",
    "spumanti di qualità)"
   ],
+  "named_as": {
+   "catarratto-bianco-comune": "Catarratto",
+   "catarratto-bianco-lucido": "Catarratto"
+  },
   "proportion_rules": {
    "text": "Articolo 2 Base ampelografica La denominazione di origine controllata “Contea di Sclafani” o “Valledolmo-Contea di Sclafani” è riservata al vino rosso o bianco ottenuto da uve provenienti da vigneti aventi nell’ambito aziendale la seguente composizione ampelografica: - “Contea di Sclafani” o “Valledolmo-Contea di Sclafani” bianco, anche riserva e vendemmia tardiva: Catarratto almeno 95%; possono concorrere alla produzione di detto vino per la restante percentuale le uve di altri vitigni, presenti in ambito aziendale, idonei alla coltivazione nella Regione Sicilia, iscritti nel registro nazionale delle varietà di vite per uve da vino approvato, con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. - “Contea di Sclafani” o “Valledolmo-Contea di Sclafani” rosso, anche riserva e vendemmia tardiva: Nero d’Avola da 0 a 100% e Perricone da 0 a100%.",
    "lang": "it"
@@ -205,5 +215,42 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "CALABRESE O NERO D'AVOLA",
+     "ANSONICA O INZOLIA",
+     "Sauvignon",
+     "qualità)",
+     "spumanti di qualità)"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "Contea di Sclafani Catarratto: Catarratto"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-14; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [
+   {
+    "what": "Grapes named for a wine but missing from the permitted list",
+    "names": [
+     "Contea di Sclafani Ansonica o Insolia: Ansonica",
+     "Contea di Sclafani Ansonica o Insolia: Insolia"
+    ],
+    "why": "The wine's own rules name them, but the area's permitted list comes from another copy of the rules; one of the two is probably older."
+   }
+  ],
+  "checked": "2026-12-15"
  }
 }

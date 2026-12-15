@@ -80,11 +80,7 @@
   "unresolved": [
    {
     "name": "Traminer Roz",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Oporto",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "fits more than one variety in VIVC"
    }
   ],
   "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
@@ -146,5 +142,49 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Traminer Roz"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "Vin alb: Traminer roz",
+     "Vin alb: Trebbiano",
+     "Vin roze: Busuioacă de Bohotin"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2007-04-28; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [
+   {
+    "what": "Grapes named for a wine but missing from the permitted list",
+    "names": [
+     "Vin alb: Fetească regală",
+     "Vin alb: Fetească albă",
+     "Vin alb: Sauvignon blanc",
+     "Vin alb: Pinot gris",
+     "Vin alb: Aligoté",
+     "Vin alb: Tămâioasă romănească",
+     "Vin alb: Muscat Ottonel",
+     "Vin alb: Crâmpoşie selectionată",
+     "Vin roşu: Cabernet Sauvignon",
+     "Vin roşu: Merlot",
+     "Vin roşu: Fetească neagră"
+    ],
+    "why": "The wine's own rules name them, but the area's permitted list comes from another copy of the rules; one of the two is probably older."
+   }
+  ],
+  "checked": "2026-12-15"
  }
 }

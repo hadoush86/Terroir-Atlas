@@ -137,5 +137,26 @@
    }
   ],
   "boundary_note": "Centre of the main cluster of the 6 municipalities placed from the single document's list of municipalities (3 names could not be placed). This is a marker, not the boundary."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-16; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [
+   {
+    "what": "Grapes named for a wine but missing from the permitted list",
+    "names": [
+     "Vinos Blancos: Godello",
+     "Vinos Blancos: Agudelo",
+     "Vinos Blancos Monovarietales: Godello",
+     "Vinos Blancos Monovarietales: Agudelo"
+    ],
+    "why": "The wine's own rules name them, but the area's permitted list comes from another copy of the rules; one of the two is probably older."
+   }
+  ],
+  "checked": "2026-12-15"
  }
 }

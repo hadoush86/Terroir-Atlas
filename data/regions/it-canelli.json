@@ -48,5 +48,36 @@
    "boundary",
    "all content groups"
   ]
+ },
+ "grapes": {
+  "unresolved": [],
+  "permitted": [
+   "muscat-a-petits-grains-blancs"
+  ],
+  "proportion_rules": {
+   "text": "Articolo 2 Base Ampelografica I vini di cui all’art. 1 devono essere ottenuti da uve provenienti da vigneti composti, in ambito aziendale, esclusivamente dal vitigno Moscato Bianco.",
+   "lang": "it"
+  },
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. Main grapes as the single document lists them.",
+  "sources": [
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
+   }
+  ]
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2023-06-30; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

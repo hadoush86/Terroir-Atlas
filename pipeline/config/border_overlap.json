@@ -1,0 +1,55 @@
+{
+ "note": "Share of each area's mapped boundary that lies inside the boundary of the area listed as its parent, measured on 15 Dec 2026 by rasterising both boundary files at 0.001 degree (pipeline audit). Only cases under 90% are listed; 349 parent pairs were checked.",
+ "cases": [
+  {
+   "id": "cl-licanten",
+   "parent": "cl-valle-del-teno",
+   "share_inside": 0.029
+  },
+  {
+   "id": "cl-chillan",
+   "parent": "cl-valle-del-itata",
+   "share_inside": 0.709
+  },
+  {
+   "id": "us-el-dorado",
+   "parent": "us-sierra-foothills",
+   "share_inside": 0.768
+  },
+  {
+   "id": "us-swan-creek",
+   "parent": "us-yadkin-valley",
+   "share_inside": 0.753
+  },
+  {
+   "id": "us-mendocino-ridge",
+   "parent": "us-mendocino",
+   "share_inside": 0.047
+  },
+  {
+   "id": "us-los-carneros",
+   "parent": "us-napa-valley",
+   "share_inside": 0.406
+  },
+  {
+   "id": "us-high-valley",
+   "parent": "us-clear-lake",
+   "share_inside": 0.788
+  },
+  {
+   "id": "us-red-hill-douglas-county-oregon",
+   "parent": "us-southern-oregon",
+   "share_inside": 0.785
+  },
+  {
+   "id": "us-wild-horse-valley",
+   "parent": "us-napa-valley",
+   "share_inside": 0.434
+  },
+  {
+   "id": "us-cole-ranch",
+   "parent": "us-mendocino",
+   "share_inside": 0.753
+  }
+ ]
+}

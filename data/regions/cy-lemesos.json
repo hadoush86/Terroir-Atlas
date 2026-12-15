@@ -84,27 +84,23 @@
   "unresolved": [
    {
     "name": "ΕΓΙΑΤ",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "not in VIVC"
    },
    {
     "name": "ΛΕΥΚΑΔΑ",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "not in VIVC"
    },
    {
     "name": "ΟΦΘΑΛΜΟ",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "not in VIVC"
    },
    {
     "name": "ΜΑΛΑΓΑ",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "not in VIVC"
    },
    {
     "name": "Cinsault Vrai",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Moschato Samou",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "not in VIVC"
    }
   ],
   "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 15 names in that list could not be matched to a variety in the atlas: ΣΟΒΙΝΙΟΝ, ΣΕΜΙΓΙΟΝ, ΜΕΡΛΟ ΝΟΥΑΡ, ΕΓΙΑΤ, ΛΕΥΚΑΔΑ, ΑΛΙΚΑΝΤΕ ΜΠΟΥΣΙ and others.",
@@ -177,7 +173,8 @@
    "cabernet-franc": "ΚΑΠΕΡΝΕ ΦΡΑΝ",
    "mauro": "ΝΤΟΠΙΟ ΜΑΥΡΟ",
    "assyrtiko": "Asyrtiko",
-   "muscat-hamburg": "Black Muscat"
+   "muscat-hamburg": "Black Muscat",
+   "muscat-a-petits-grains-blancs": "Moschato Samou"
   }
  },
  "location": {
@@ -249,5 +246,54 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "ΕΓΙΑΤ",
+     "ΛΕΥΚΑΔΑ",
+     "ΟΦΘΑΛΜΟ",
+     "ΜΑΛΑΓΑ",
+     "Cinsault Vrai"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "ΣΟΒΙΝΙΟΝ",
+     "ΣΕΜΙΓΙΟΝ",
+     "ΜΕΡΛΟ ΝΟΥΑΡ",
+     "ΕΓΙΑΤ",
+     "ΛΕΥΚΑΔΑ",
+     "ΑΛΙΚΑΝΤΕ ΜΠΟΥΣΙ",
+     "ΚΡΕΝΑΣ ΝΟΥΑΡ",
+     "ΣΙΑΡΤΟΝΕΥ",
+     "ΜΑΡΑΘΕΥΤΙΚΟ",
+     "ΣΙΗΡΑΖ",
+     "ΜΑΛΑΓΑ",
+     "ΚΑΠΕΡΝΕ ΣΩΒΙΝΙΟ",
+     "ΚΑΠΕΡΝΕ ΦΡΑΝ",
+     "ΚΑΡΙΝΙΑΝ ΝΟΥΑΡ",
+     "ΝΤΟΠΙΟ ΜΑΥΡΟ"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "Οίνος από λιαστά σταφύλια"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2006-01-26; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

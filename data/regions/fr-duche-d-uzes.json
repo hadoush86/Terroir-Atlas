@@ -74,5 +74,67 @@
     }
    ]
   }
+ },
+ "grapes": {
+  "permitted": [
+   "vermentino",
+   "monastrell",
+   "viognier",
+   "garnacha-tinta",
+   "garnacha-blanca",
+   "cinsaut",
+   "clairette-blanche",
+   "roussanne",
+   "syrah",
+   "marsanne",
+   "carignan-noir"
+  ],
+  "unresolved": [
+   {
+    "name": "Ugni Blanc",
+    "why": "the single document names it, but it fits no single variety in the atlas grape list"
+   }
+  ],
+  "spec_names": {
+   "vermentino": "Vermentino B",
+   "monastrell": "Mourvedre N",
+   "viognier": "Viognier B",
+   "garnacha-tinta": "Grenache N",
+   "garnacha-blanca": "Grenache Blanc",
+   "cinsaut": "Cinsaut N",
+   "clairette-blanche": "Clairette B",
+   "roussanne": "Roussanne B",
+   "syrah": "Syrah N",
+   "marsanne": "Marsanne B",
+   "carignan-noir": "Carignan N"
+  },
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-FR-A1165",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Section 6 (wine grape varieties); text saved as pipeline/raw/specs/PDO-FR-A1165_sd0.txt."
+   }
+  ],
+  "note": "Every variety the single document names in its grape section; it singles out no main variety. 1 name in that list could not be matched to a single variety in the atlas."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Ugni Blanc"
+    ],
+    "why": "The official document names it, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-16; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

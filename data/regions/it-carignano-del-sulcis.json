@@ -82,20 +82,7 @@
   "permitted": [
    "carignan-noir"
   ],
-  "unresolved": [
-   {
-    "name": "Bovale Grande N",
-    "why": "ambiguous homonym in VIVC: CARIGNAN NOIR (2098); NIEDDU MANNU (8546)"
-   },
-   {
-    "name": "Caricagiola N",
-    "why": "ambiguous: [761, 8951]"
-   },
-   {
-    "name": "Malvasia N",
-    "why": "ambiguous: [121, 7136, 7271, 8086, 8478, 9557, 15675, 15685, 22902, 26671]"
-   }
-  ],
+  "unresolved": [],
   "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Sardegna in a minor share, which are not listed here. Main grapes as the single document lists them.",
   "sources": [
    {
@@ -199,5 +186,15 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1996-11-15; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

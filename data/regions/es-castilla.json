@@ -143,5 +143,25 @@
    }
   ],
   "boundary_note": "The single document's area is Castilla-La Mancha; the marker is Wikidata's coordinate for Castilla-La Mancha. This is a marker, not the boundary."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Wine colour",
+    "names": [
+     "Vino de aguja",
+     "Vino espumoso",
+     "Vino de licor",
+     "Vino de uva sobremadurada"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-16; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

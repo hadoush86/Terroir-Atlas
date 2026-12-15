@@ -80,19 +80,18 @@
  },
  "grapes": {
   "permitted": [
+   "ansonica",
    "cabernet-sauvignon",
+   "calabrese",
+   "catarratto-bianco-comune",
+   "catarratto-bianco-lucido",
    "chardonnay-blanc",
    "garganega",
    "merlot-noir",
    "sangiovese"
   ],
-  "unresolved": [
-   {
-    "name": "Minnella Bianca B",
-    "why": "not found in VIVC"
-   }
-  ],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Sicilia in a minor share, which are not listed here. Main grapes as the single document lists them.",
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Sicilia in a minor share, which are not listed here. It names Catarratto without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -120,7 +119,11 @@
    }
   ],
   "spec_names": {
+   "ansonica": "Ansonica",
    "cabernet-sauvignon": "Cabernet Sauvignon",
+   "calabrese": "Calabrese",
+   "catarratto-bianco-comune": "Catarratto Bianco Comune",
+   "catarratto-bianco-lucido": "Catarratto Bianco Lucido",
    "chardonnay-blanc": "Chardonnay",
    "garganega": "Grecanico Dorato",
    "merlot-noir": "Merlot",
@@ -147,6 +150,10 @@
   "principal_unresolved": [
    "ANSONICA O INZOLIA"
   ],
+  "named_as": {
+   "catarratto-bianco-comune": "Catarratto",
+   "catarratto-bianco-lucido": "Catarratto"
+  },
   "proportion_rules": {
    "text": "Articolo 2 Base ampelografica La denominazione di origine controllata <<Sciacca>> e' riservata ai vini bianchi, rossi e rosati ottenuti dalle uve di vitigni provenienti dai vigneti aventi, nell'ambito aziendale, la seguente composizione ampelografica: a) <<Sciacca>> bianco: Inzolia - Grecanico - Chardonnay - Catarratto lucido, per almeno il 70% 1 congiuntamente o disgiuntamente. Possono inoltre concorrere per la restante parte le uve provenienti da varieta' a bacca bianca non aromatiche, idonee alla coltivazione nella regione Sicilia, iscritte nel registro nazionale delle varietà di vite per uve da vino approvato, con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. b) la denominazione di origine controllata <<Sciacca>>, con la menzione di uno dei seguenti vitigni: Grecanico, Inzolia, Chardonnay, e' riservata ai vini ottenuti da uve provenienti dai vigneti costituiti per almeno l'85% dal corrispondente vitigno. Possono concorrere per la restante parte le uve provenienti da varieta' a bacca bianca non aromatiche, idonee alla coltivazione nella regione Sicilia, come sopra specificato. c) la denominazione di origine controllata \"Sciacca\", con la menzione della sottozona Rayana obbligatoriamente preceduta dalla tipologia riserva e' consentita ai soli vini bianchi ottenuti dai vigneti nell'ambito aziendale composti da almeno l'80% di Catarratto lucido e Inzolia congiuntamente o disgiuntamente. Possono inoltre concorrere per la restante parte le uve provenienti da varieta' a bacca bianca, non aromatiche, idonee alla coltivazione nella regione Sicilia, come sopra specificato. d) <<Sciacca>> rosso: Merlot - Cabernet Sauvignon - Nero d'Avola - Sangiovese, per almeno il 70% congiuntamente o disgiuntamente. Possono inoltre concorrere per la restante parte le uve provenienti da varieta' a bacca rossa non aromatiche, idonee alla coltivazione nella regione Sicilia, come sopra specificato. e) la denominazione di origine controllata <<Sciacca>> rosso con la menzione di uno dei seguenti vitigni: Merlot - Cabernet Sauvignon - Nero d'Avola - Sangiovese, e' riservata ai vini ottenuti da uve provenienti dai vigneti costituiti per almeno l'85% dal corrispondente vitigno. Possono inoltre concorrere per la restante parte le uve provenienti da varieta' a bacca rossa non aromatiche, idonee alla coltivazione nella regione Sicilia, come sopra specificato. f) la denominazione di origine controllata <<Sciacca>> rosso riserva e' consentita ai soli vini rossi ottenuti dalle uve provenienti dai vigneti nell'ambito aziendale, composti da almeno il 70% di Merlot,Cabernet Sauvignon, Nero d'Avola, Sangiovese congiuntamente o disgiuntamente. Possono inoltre concorrere per la restante parte le uve provenienti da varieta' a bacca rossa non aromatiche, idonee alla coltivazione nella regione Sicilia, come sopra specificato. g) la denominazione di origine controllata <<Sciacca>> rosato e' riservata, per almeno il 70%, ai vini prodotti esclusivamente con la vinificazione in bianco dei vitigni prescritti per il vino a denominazione di origine controllata <<Sciacca>> rosso, o con mostificazione contemporanea delle uve bianche e rosse prescritte per i vini a denominazione di origine controllata <<Sciacca>> bianco e rosso. Possono inoltre concorrere per la restante parte le uve provenienti da varieta' a bacca rossa non aromatiche, idonee alla coltivazione nella regione Sicilia, come sopra specificato.",
    "lang": "it"
@@ -207,5 +214,22 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "ANSONICA O INZOLIA"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

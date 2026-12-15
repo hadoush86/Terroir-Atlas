@@ -82,8 +82,10 @@
   "permitted": [
    "aglianico",
    "biancolella",
+   "greco",
    "piedirosso",
-   "sciascinoso"
+   "sciascinoso",
+   "falanghina-flegrea"
   ],
   "unresolved": [
    {
@@ -91,7 +93,7 @@
     "why": "ambiguous homonym in VIVC: FALANGHINA BENEVENTANA (24584); FALANGHINA FLEGREA (4049)"
    }
   ],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also names Falanghina and Greco bianco without saying which variety, so they could not be matched to one grape. Main grapes as the single document lists them.",
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It names Falanghina and Greco bianco without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -121,8 +123,10 @@
   "spec_names": {
    "aglianico": "Aglianico",
    "biancolella": "Biancolella",
+   "greco": "Greco",
    "sciascinoso": "Olivella Nera",
-   "piedirosso": "Piedirosso"
+   "piedirosso": "Piedirosso",
+   "falanghina-flegrea": "FALANGHINA B."
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [
@@ -140,6 +144,10 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0280_sd0.txt."
+  },
+  "named_as": {
+   "falanghina-flegrea": "Falanghina",
+   "greco": "Greco bianco"
   },
   "proportion_rules": {
    "text": "Articolo 2 Base ampelografica I vini a DOC “Penisola Sorrentina”, accompagnata o meno dall’indicazione di una sottozona, devono essere ottenuti dalle uve prodotte nella zona o sottozna di produzione delimitata nel successivo articolo 3 e provenienti da vigneti che, nell’ambito aziendale, abbiano le seguenti composizioni ampelografiche: “Penisola Sorrentina” bianco e bianco sottozona “Sorrento” Falanghina e/o Biancolella e/o Greco bianco minimo 60%. Con una presenza di Falanghina minima del 40%. Possono concorrere altri vitigni a bacca bianca non aromatici idonei o consigliati per la provincia di Napoli fino ad un massimo del 40% ed iscritti nel Registro Nazionale delle varietà di vite per uve da 1 vino, approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. “Penisola Sorrentina” rosso e rosso sottozona “Sorrento” e “Penisola Sorrentina” rosso frizzante e rosso frizzante sottozone “Gragnano” e “Lettere” (Piedirosso (localmente detto Pér’ e palummo) e/o Sciascinoso (localmente detto Olivella) e/o Aglianico minimo 60%. Con una presenza di Piedirosso minima del 40%. Possono concorrere altri vitigni a bacca nera non aromatici idonei o consigliati per la provincia di Napoli fino ad un massimo del 40% ed iscritti nel Registro Nazionale delle varietà di vite per uve da vino, approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare.",
@@ -202,5 +210,22 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Falanghina"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1996-11-15; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

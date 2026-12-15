@@ -82,13 +82,15 @@
   "permitted": [
    "ansonica",
    "calabrese",
+   "catarratto-bianco-comune",
+   "catarratto-bianco-lucido",
    "grillo",
    "nerello-mascalese",
    "perricone",
    "planta-fina"
   ],
   "unresolved": [],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. Main grapes as the single document lists them.",
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It names Catarratto without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -118,6 +120,8 @@
   "spec_names": {
    "ansonica": "Ansonica",
    "calabrese": "Calabrese",
+   "catarratto-bianco-comune": "Catarratto Bianco Comune",
+   "catarratto-bianco-lucido": "Catarratto Bianco Lucido",
    "planta-fina": "Damaschino",
    "grillo": "Grillo",
    "nerello-mascalese": "Nerello Mascalese",
@@ -144,6 +148,10 @@
    "spumanti di qualità)",
    "spumanti di qualità)"
   ],
+  "named_as": {
+   "catarratto-bianco-comune": "Catarratto",
+   "catarratto-bianco-lucido": "Catarratto"
+  },
   "proportion_rules": {
    "text": "Articolo 2 Base ampelografica dei vigneti I vini di cui al precedente art. 1 devono provenire dalle uve dei vitigni aventi, nell’ambito aziendale, la seguente composizione varietale: a) per i Marsala oro ed ambra: vitigni “Grillo” e/o “Catarratto” (tutte le varietà e tutti i cloni), e/o “Ansonica” (detto localmente “Inzolia”), e/o “Damaschino”; b) Per i Marsala rubino: vitigni “Perricone” (localmente chiamato “Pignatello”) e/o “Calabrese” (localmente chiamato “Nero d’Avola”) e/o “Nerello mascalese”. Possono concorrere fino al 30% delle uve impegnate in totale, le uve a bacca bianca provenienti dai vigneti di cui al precedente punto a).",
    "lang": "it"
@@ -203,5 +211,24 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "CALABRESE O NERO D'AVOLA",
+     "ANSONICA O INZOLIA",
+     "spumanti di qualità)"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

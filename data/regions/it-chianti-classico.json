@@ -94,12 +94,13 @@
    "ciliegiolo",
    "foglia-tonda",
    "maiolica",
+   "malvasia-nera-di-brindisi",
    "montepulciano",
    "sangiovese",
    "sciaccarello"
   ],
   "unresolved": [],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Toscana in a minor share, which are not listed here. It also names Malvasia nera without saying which variety, so it could not be matched to one grape. Main grapes as the single document lists them.",
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Toscana in a minor share, which are not listed here. It names Malvasia nera without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -131,6 +132,7 @@
    "ciliegiolo": "Ciliegiolo",
    "abrusco": "Colorino",
    "foglia-tonda": "Foglia Tonda",
+   "malvasia-nera-di-brindisi": "Malvasia Nera Di Brindisi",
    "sciaccarello": "Mammolo",
    "montepulciano": "Montepulciano",
    "sangiovese": "Prugnolo Gentile",
@@ -147,6 +149,9 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1235_sd0.txt."
+  },
+  "named_as": {
+   "malvasia-nera-di-brindisi": "Malvasia nera"
   },
   "proportion_rules": {
    "text": "Articolo 2 Base ampelografica 1. Il vino \"Chianti Classico\" ed il vino Chianti Classico con menzione Riserva devono essere ottenuti da uve prodotte nella zona di produzione delimitata dal successivo art. 3 e provenienti da vigneti aventi, nell'ambito aziendale, la seguente composizione ampelografica: - Sangiovese dall’80% fino al 100%; Possono inoltre concorrere alla produzione di detti vini le uve a bacca rossa provenienti da vitigni idonei alla coltivazione nella Regione Toscana nella misura massima del 20% della superficie iscritta. Tali vitigni, iscritti nel Registro Nazionale delle varietà di vite per uve da vino, approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, sono riportati nell’allegato 1 del presente disciplinare. 2. Il vino “Chianti Classico” con menzione Gran Selezione deve essere ottenuto da uve prodotte nella zona di produzione delimitata dal successivo art. 3 e provenienti da vigneti aventi, nell'ambito aziendale, la seguente composizione ampelografica: - Sangiovese dal 90% fino al 100%. Possono inoltre concorrere alla produzione di detto vino le uve dei vitigni Colorino, Canaiolo, Ciliegiolo, Mammolo, Pugnitello, Malvasia Nera, Foglia Tonda, Sanforte, insieme o disgiuntamente nella misura massima del 10% della superficie iscritta. 3. Le disposizioni di cui al punto 2 entrano in vigore a partire dalla 5^ vendemmia successiva alla data di approvazione della presente modifica del disciplinare. Fino a tale data sono da ritenere idonei alla produzione del vino Chianti Classico Gran Selezione anche i vigneti conformi al comma 1.",
@@ -209,5 +214,15 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-14; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

@@ -82,27 +82,17 @@
   "permitted": [
    "chardonnay-blanc",
    "fiano",
+   "malvasia-bianca",
+   "malvasia-bianca-di-candia",
+   "malvasia-bianca-lunga",
    "malvasia-nera-di-brindisi",
    "montepulciano",
    "negro-amaro",
    "sangiovese",
    "vermentino"
   ],
-  "unresolved": [
-   {
-    "name": "Falanghina B",
-    "why": "ambiguous homonym in VIVC: FALANGHINA BENEVENTANA (24584); FALANGHINA FLEGREA (4049)"
-   },
-   {
-    "name": "Greco Bianco",
-    "why": "ambiguous: [224, 4201, 4968, 5096, 7266, 9071, 12628, 27238]"
-   },
-   {
-    "name": "Negroamaro Precoce N",
-    "why": "not found in VIVC"
-   }
-  ],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Puglia in a minor share, which are not listed here. It also names Malvasia bianca without saying which variety, so it could not be matched to one grape. Main grapes as the single document lists them.",
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Puglia in a minor share, which are not listed here. It names Malvasia bianca without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -132,6 +122,9 @@
   "spec_names": {
    "chardonnay-blanc": "Chardonnay",
    "fiano": "Fiano",
+   "malvasia-bianca": "Malvasia Bianca",
+   "malvasia-bianca-di-candia": "Malvasia Bianca Di Candia",
+   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
    "malvasia-nera-di-brindisi": "Malvasia Nera Di Brindisi",
    "montepulciano": "Montepulciano",
    "negro-amaro": "Negro Amaro",
@@ -156,6 +149,11 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0563_sd0.txt."
+  },
+  "named_as": {
+   "malvasia-bianca": "Malvasia bianca",
+   "malvasia-bianca-di-candia": "Malvasia bianca",
+   "malvasia-bianca-lunga": "Malvasia bianca"
   },
   "proportion_rules": {
    "text": "Articolo 2 Base ampelografia a) La denominazione di origine controllata “Leverano” Rosso, Novello e Rosato è riservata ai vini ottenuti dalle uve provenienti dai vigneti aventi nell’ambito aziendale la seguente composizione ampelografica: 1 Negroamaro almeno 50%; Malvasia nera di Lecce, Montepulciano e Sangiovese da soli o congiuntamente fino ad un massimo del 40%. Possono concorrere alla produzione di detti vini, da sole o congiuntamente, fino ad un massimo del 30%, anche le uve di altri vitigni a bacca nera idonei alla coltivazione nella regione Puglia per la zona di produzione omogenea “Salento-Arco Ionico” - iscritti nel registro nazionale delle varietà di vite per uve da vino approvato, con D.M. 7 maggio 2004 e successivi aggiornamenti riportati nell’allegato 1 del presente disciplinare. b) La denominazione di origine controllata “Leverano” Bianco, “Leverano” Bianco Passito e “Leverano” Dolce Naturale è riservata ai vini ottenuti dalle uve provenienti dai vigneti aventi, nell'ambito aziendale, la seguente composizione ampelografica: Malvasia bianca almeno 50%; Vermentino fino a un massimo del 40%. c) I vini a denominazione di origine controllata “Leverano” con una delle seguenti specificazioni: Chardonnay Fiano Malvasia bianca devono essere ottenuti dalla vinificazione delle uve provenienti dai vigneti composti dai corrispondenti vitigni per almeno il 85%. Possono concorrere alla produzione di detti vini (di cui al punto b e c ), da sole o congiuntamente, anche le uve di altri vitigni a bacca bianca presenti in ambito aziendale, fino ad un massimo del 15% della superficie iscritta allo Schedario viticolo, idonei alla coltivazione nella regione Puglia per la zona di produzione omogenea “Salento-Arco Ionico” come sopra identificati, con esclusione del Moscato bianco e Moscatello selvatico b. d) La denominazione di origine controllata “Leverano” Negroamaro o Negramaro Rosso e “Leverano” Negroamaro o Negramaro rosato è riservata ai vini ottenuti dalla vinificazione delle uve provenienti dai vigneti costituiti, nell'ambito aziendale, per almeno l'85% dalla corrispondente varietà di vitigno: Possono concorrere alla produzione di detti vini, da sole o congiuntamente, anche le uve di altri vitigni a bacca nera, fino ad un massimo del 15%, idonei alla coltivazione nella regione Puglia per la zona di produzione omogenea “Salento-Arco Ionico” come sopra identificati. e) La denominazione di origine controllata “Leverano” Negroamaro o Negramaro Rosso con la specificazione “Superiore”, è riservata ai vini ottenuti dalla vinificazione delle uve provenienti dai vigneti composti nell’ambito aziendale, dal vitigno Negroamaro per almeno il 90%. Possono concorrere alla produzione di detti vini, da sole o congiuntamente, fino ad un massimo del 10% anche le uve di altri vitigni a bacca nera idonei alla coltivazione nella regione Puglia per la zona di produzione omogenea “Salento-Arco Ionico” come sopra identificati.",
@@ -217,5 +215,15 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1981-06-11; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

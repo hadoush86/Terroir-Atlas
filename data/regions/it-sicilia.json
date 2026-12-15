@@ -81,11 +81,16 @@
  "grapes": {
   "permitted": [
    "alicante-42205",
+   "ansonica",
    "cabernet-franc",
    "cabernet-sauvignon",
+   "calabrese",
    "carignan-noir",
    "carricante",
+   "catarratto-bianco-comune",
+   "catarratto-bianco-lucido",
    "chardonnay-blanc",
+   "fiano",
    "frappato-di-vittoria",
    "garganega",
    "grillo",
@@ -107,16 +112,10 @@
    "verdot-petit",
    "vermentino",
    "viognier",
-   "peurion",
-   "fiano"
+   "peurion"
   ],
-  "unresolved": [
-   {
-    "name": "Minnella Bianca B",
-    "why": "not found in VIVC"
-   }
-  ],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Sicilia in a minor share, which are not listed here. Main grapes as the single document lists them.",
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Sicilia in a minor share, which are not listed here. It names Catarratto without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -145,12 +144,17 @@
   ],
   "spec_names": {
    "alicante-42205": "Alicante",
+   "ansonica": "Ansonica",
    "cabernet-franc": "Cabernet Franc",
    "cabernet-sauvignon": "Cabernet Sauvignon",
+   "calabrese": "Calabrese",
    "carignan-noir": "Carignano",
    "carricante": "Carricante",
+   "catarratto-bianco-comune": "Catarratto Bianco Comune",
+   "catarratto-bianco-lucido": "Catarratto Bianco Lucido",
    "chardonnay-blanc": "Chardonnay",
    "planta-fina": "Damaschino",
+   "fiano": "Fiano",
    "frappato-di-vittoria": "Frappato",
    "garganega": "Grecanico Dorato",
    "grillo": "Grillo",
@@ -213,6 +217,10 @@
    "ANSONICA O INZOLIA",
    "MOSCATO BIANCO B."
   ],
+  "named_as": {
+   "catarratto-bianco-comune": "Catarratto",
+   "catarratto-bianco-lucido": "Catarratto"
+  },
   "proportion_rules": {
    "text": "Articolo 2 Base ampelografia 1. I vini della denominazione di origine controllata «Sicilia» devono essere ottenuti dalle uve prodotte dai vigneti aventi, nell'ambito aziendale, la seguente composizione ampelografica: bianco, anche passito, vendemmia tardiva, superiore e riserva: - Insolia, Catarratto, Grillo, Grecanico, Chardonnay, Viognier e Sauvignon da soli o congiuntamente, per almeno il 50%; - Possono concorrere per la restante parte altri vitigni a bacca bianca, idonei alla coltivazione nella regione Sicilia; rosso, anche vendemmia tardiva, passito e riserva: - Nero d’Avola, Frappato, Nerello mascalese Perricone, Syrah, Merlot, Cabernet Sauvignon e Nerello Cappuccio, da soli o congiuntamente, per almeno il 50%; - Possono concorrere per la restante parte altri vitigni a bacca nera, idonei alla coltivazione nella regione Sicilia; rosato: - Nero d’Avola, Frappato, Nerello mascalese, Perricone, Syrah, Merlot, Cabernet Sauvignon, Nerello Cappuccio e Nocera da soli o congiuntamente, per almeno il 50%; - Possono concorrere per la restante parte altri vitigni a bacca nera, idonei alla coltivazione nella regione Sicilia; - Possono altresì concorrere alla produzione di detto vino per un massimo del 15%, le uve provenienti dai vitigni a bacca bianca non aromatici, idonei alla coltivazione nella regione Sicilia. Spumante bianco: - Catarratto, Inzolia, Chardonnay, Grecanico, Grillo, Carricante, Pinot nero, Nerello Mascalese, Moscato bianco e Zibibbo, da soli o congiuntamente, per almeno il 50%; - Possono concorrere per la restante parte altri vitigni a bacca bianca idonei alla coltivazione nella regione Sicilia; Spumante rosato: - Nerello Mascalese, Nero d’Avola, Pinot nero, Frappato, Merlot, Cabernet Sauvignon, Nerello Cappuccio e Nocera da soli o congiuntamente, per almeno il 50%; - Possono concorrere per la restante parte altri vitigni a bacca nera, idonei alla coltivazione nella regione Sicilia; - Possono altresì concorrere alla produzione di detto vino per un massimo del 15%, le uve provenienti dai vitigni a bacca bianca non aromatici, idonei alla coltivazione nella regione Sicilia. 2. La denominazione di origine controllata «Sicilia» con le seguenti specificazioni di vitigno: -Inzolia, Grillo, Chardonnay, Catarratto, Carricante, Grecanico, Fiano, Damaschino, Viogner, Muller Thurgau, Sauvignon blanc, Pinot grigio, Moscato bianco, Vermentino, Zibibbo, Nero d’Avola, Perricone, Nerello cappuccio, Frappato, Nerello mascalese, Cabernet franc, Merlot, Cabernet sauvignon, Syrah, Pinot nero, Nocera, Mondeuse, Carignano, Alicante, Petit Verdot e Sangiovese, è riservata ai vini ottenuti da uve di vigneti composti dai corrispondenti vitigni per almeno l’85%. - Possono concorrere, per la restante parte altri vitigni, a bacca di colore analogo, idonei alla coltivazione nella regione Sicilia. 3 3. La denominazione di origine controllata «Sicilia» con la specificazione di due vitigni a bacca di colore analogo compresi fra quelli di cui all’articolo 1, comma 2, ivi compreso il vitigno Zibibbo, e con l’esclusione degli altri vitigni aromatici, è consentita a condizione che: - il vino derivi esclusivamente da uve prodotte dai vitigni ai quali si vuole fare riferimento; - l’indicazione dei vitigni deve avvenire in ordine decrescente rispetto all’effettivo apporto delle uve da essi ottenute e in caratteri della stessa dimensione e colore; - il quantitativo di uva prodotta per il vitigno presente nella misura minore deve essere comunque superiore al 15% del totale.",
    "lang": "it"
@@ -279,5 +287,31 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "CALABRESE O NERO D'AVOLA",
+     "ANSONICA O INZOLIA",
+     "MOSCATO BIANCO"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "Sicilia Catarratto: Catarratto"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

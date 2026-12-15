@@ -100,48 +100,41 @@
    "portugieser-grau",
    "veltliner-fruehrot",
    "savagnin-blanc",
-   "prachttraube"
+   "prachttraube",
+   "bicane"
   ],
   "unresolved": [
    {
     "name": "Veltlínské červené rané (syn. Malvasier",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "not in VIVC"
    },
    {
     "name": "Sylvánské zelené (syn. Sylvánské",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "not in VIVC"
    },
    {
     "name": "Bílý Portugal",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Damascenka",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "not in VIVC"
    },
    {
     "name": "Modrava",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "not in VIVC"
    },
    {
     "name": "Mladen",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "not in VIVC"
    },
    {
     "name": "Ryzlink buketový",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "not in VIVC"
    },
    {
     "name": "Rulenka",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Veltlínské červenobílé",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "not in VIVC"
    },
    {
     "name": "Ranuše muškátová",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
+    "why": "not in VIVC"
    }
   ],
   "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 9 names in that list could not be matched to a variety in the atlas: Sylvánské zelené (syn. Sylvánské, Grüner Silvaner), smyslu článku 120A NR č.1234/2007, Bílý Portugal, 08 Sauvignon, Modrava, Mladen and others.",
@@ -362,5 +355,44 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Veltlínské červené rané (syn. Malvasier",
+     "Sylvánské zelené (syn. Sylvánské",
+     "Bílý Portugal",
+     "Modrava",
+     "Mladen",
+     "Ryzlink buketový",
+     "Rulenka",
+     "Ranuše muškátová"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Sylvánské zelené (syn. Sylvánské, Grüner Silvaner)",
+     "smyslu článku 120A NR č.1234/2007",
+     "Bílý Portugal",
+     "08 Sauvignon",
+     "Modrava",
+     "Mladen",
+     "Ryzlink buketový",
+     "Rulenka",
+     "Ranuše muškátová"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2006-01-26; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

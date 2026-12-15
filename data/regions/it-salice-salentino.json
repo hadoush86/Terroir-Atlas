@@ -84,25 +84,14 @@
    "chardonnay-blanc",
    "fiano",
    "lagorthi",
+   "malvasia-nera-di-basilicata",
+   "malvasia-nera-di-brindisi",
    "negro-amaro",
    "pinot-blanc",
    "primitivo"
   ],
-  "unresolved": [
-   {
-    "name": "Falanghina B",
-    "why": "ambiguous homonym in VIVC: FALANGHINA BENEVENTANA (24584); FALANGHINA FLEGREA (4049)"
-   },
-   {
-    "name": "Greco Bianco",
-    "why": "ambiguous: [224, 4201, 4968, 5096, 7266, 9071, 12628, 27238]"
-   },
-   {
-    "name": "Negroamaro Precoce N",
-    "why": "not found in VIVC"
-   }
-  ],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Puglia in a minor share, which are not listed here. It also names Malvasia nera without saying which variety, so it could not be matched to one grape. Main grapes as the single document lists them.",
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Puglia in a minor share, which are not listed here. It names Malvasia nera without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -133,6 +122,8 @@
    "aleatico": "Aléatico",
    "chardonnay-blanc": "Chardonnay",
    "fiano": "Fiano",
+   "malvasia-nera-di-basilicata": "Malvasia Nera Di Basilicata",
+   "malvasia-nera-di-brindisi": "Malvasia Nera Di Brindisi",
    "negro-amaro": "Negro Amaro",
    "lagorthi": "Pampanuto",
    "pinot-blanc": "Pinot Bianco",
@@ -153,6 +144,10 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0567_sd0.txt."
+  },
+  "named_as": {
+   "malvasia-nera-di-basilicata": "Malvasia nera",
+   "malvasia-nera-di-brindisi": "Malvasia nera"
   },
   "proportion_rules": {
    "text": "Articolo 2 Base ampelografica 1 a) La denominazione di origine controllata \"Salice Salentino\" rosso e rosato senza alcuna specificazione di vitigno è riservata ai vini ottenuti dalla vinificazione delle uve provenienti dai vigneti composti in ambito aziendale dal vitigno Negroamaro per almeno l’85%. Possono concorrere alla produzione di detti vini, da sole o congiuntamente, anche le uve di altri vitigni a bacca nera idonei alla coltivazione nella Regione Puglia per la zona di produzione presenti in ambito aziendale, nella misura massima del 15%. b) La denominazione di origine controllata “Salice Salentino” Aleatico dolce e dolce liquoroso è riservata ai vini ottenuti dalla vinificazione delle uve provenienti dai vigneti composti dal vitigno Aleatico per almeno l'85%. Possono concorrere alla produzione di detto vino, da sole o congiuntamente, le uve provenienti dai vitigni Negroamaro, Malvasia nera e Primitivo, presenti in ambito aziendale, fino a un massimo complessivo del 15%. c) La denominazione di origine controllata \"Salice Salentino\" bianco senza alcuna specificazione di vitigno è riservata ai vini ottenuti dalla vinificazione delle uve provenienti dai vigneti composti in ambito aziendale dal vitigno Chardonnay, Pinot bianco, Fiano, Verdeca, da soli o congiuntamente per almeno il 70%. Possono concorrere alla produzione di detti vini, da sole o congiuntamente, anche le uve di altri vitigni a bacca bianca, idonei alla coltivazione nella Regione Puglia per la zona di produzione, presenti in ambito aziendale, fino ad un massimo del 30%. d) I vini a denominazione di origine controllata \"Salice Salentino\" bianco con una delle seguenti specificazioni: Chardonnay Fiano Pinot Bianco Verdeca devono essere ottenuti dalla vinificazione delle uve provenienti dai vigneti composti dai corrispondenti vitigni per almeno l’85%. Possono concorrere alla produzione di detti vini, da sole o congiuntamente, anche le uve di altri vitigni a bacca bianca, idonei alla coltivazione nella Regione Puglia per la zona di produzione, presenti in ambito aziendale, fino ad un massimo del 15%. e) I vini a denominazione di origine controllata \"Salice Salentino\" rosso e rosato con la seguente Specificazione: Negroamaro o Negro amaro devono essere ottenuti dalla vinificazione delle uve provenienti dai vigneti composti dal vitigno Negroamaro per almeno il 90%. Possono concorrere alla produzione di detti vini, da sole o congiuntamente, anche le uve di altri vitigni a bacca nera idonei alla coltivazione nella Regione Puglia per la zona di produzione presenti in ambito aziendale, nella misura massima del 10%. f) La denominazione di origine controllata “Salice Salentino” Rosso con la menzione “Superiore” deve essere ottenuta dal vitigno Negroamaro per almeno il 90%. Possono concorrere alla produzione di detti vini, da sole o congiuntamente, anche le uve di altri vitigni a bacca nera idonei alla coltivazione nella Regione Puglia per la zona di produzione, presenti in ambito aziendale, nella misura massima del 10%.",
@@ -217,5 +212,15 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1982-12-31; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

@@ -109,5 +109,56 @@
     }
    ]
   }
+ },
+ "grapes": {
+  "permitted": [
+   "roditis",
+   "savvatiano"
+  ],
+  "unresolved": [],
+  "spec_names": {
+   "roditis": "RODITIS",
+   "savvatiano": "SAVATIANO"
+  },
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-GR-A1004",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Section 6 (wine grape varieties); text saved as pipeline/raw/specs/PGI-GR-A1004_sd0.txt."
+   }
+  ],
+  "principal": [
+   "roditis",
+   "savvatiano"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-GR-A1004",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-15",
+   "tier": "official",
+   "note": "Section 6 (wine grape varieties); text saved as pipeline/raw/specs/PGI-GR-A1004_sd0.txt."
+  },
+  "note": "Every variety the single document names in its grape section, with its main varieties shown first."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Wine colour",
+    "names": [
+     "Ρετσίνα νεαρή / Ρετσίνα Φρέσκια"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-16; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

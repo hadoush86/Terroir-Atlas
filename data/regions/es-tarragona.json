@@ -205,5 +205,28 @@
    }
   ],
   "boundary_note": "Centre of the main cluster of the 73 municipalities placed from the product specification's list (1 names could not be placed). This is a marker, not the boundary."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Wine colour",
+    "names": [
+     "Vino espumoso de calidad",
+     "Mistela",
+     "Moscatel",
+     "Garnacha",
+     "Vimblanc",
+     "Rancio",
+     "Vino de aguja"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1986-06-13; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

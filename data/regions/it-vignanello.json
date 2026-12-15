@@ -81,6 +81,7 @@
  "grapes": {
   "permitted": [
    "ciliegiolo",
+   "greco",
    "malvasia-bianca-di-candia",
    "malvasia-bianca-lunga",
    "sangiovese",
@@ -89,27 +90,11 @@
   ],
   "unresolved": [
    {
-    "name": "Canaiolo Bianco B",
-    "why": "ambiguous homonym in VIVC: VERNACCIA DI SAN GIMIGNANO (12998); CARGARELLO (2092)"
-   },
-   {
-    "name": "Falanghina B",
-    "why": "ambiguous homonym in VIVC: FALANGHINA BENEVENTANA (24584); FALANGHINA FLEGREA (4049)"
-   },
-   {
     "name": "Greco Bianco",
     "why": "ambiguous: [224, 4201, 4968, 5096, 7266, 9071, 12628, 27238]"
-   },
-   {
-    "name": "Lecinaro N",
-    "why": "ambiguous: [23025, 24864]"
-   },
-   {
-    "name": "Verdello B",
-    "why": "ambiguous: [12953, 12963, 22304, 22710, 25001]"
    }
   ],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Lazio in a minor share, which are not listed here. It also names Greco without saying which variety, so it could not be matched to one grape. Main grapes as the single document lists them.",
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Lazio in a minor share, which are not listed here. It names Greco without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -138,6 +123,7 @@
   ],
   "spec_names": {
    "ciliegiolo": "Ciliegiolo",
+   "greco": "Greco",
    "malvasia-bianca-di-candia": "Malvasia Bianca Di Candia",
    "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
    "sangiovese": "Sangiovese",
@@ -161,6 +147,9 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0763_sd0.txt."
+  },
+  "named_as": {
+   "greco": "Greco"
   },
   "proportion_rules": {
    "text": "Articolo 2 Base ampelografica I vini «Vignanello» devono essere ottenuti esclusivamente mediante vinificazione delle uve provenienti dalla zona di produzione indicata nel successivo art. 3 da vigneti che, all’interno del complesso aziendale, abbiano la seguente composizione ampelografica: a) Bianco e Bianco vendemmia tardiva: - Trebbiano toscano e/o Trebbiano giallo: minimo 70%; - Malvasia bianca di Candia e/o Malvasia del Chianti: massimo 30%, 1 possono concorrere i vitigni idonei alla coltivazione per la Regione Lazio, iscritti nel registro nazionale delle varietà di vite per uve da vino approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare, fino ad un massimo del 15%. b) Rosso: - Sangiovese: minimo 50%; - Ciliegiolo: massimo 40%, possono concorrere i vitigni idonei alla coltivazione per la Regione Lazio, iscritti nel registro nazionale delle varietà di vite per uve da vino approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare, fino ad un massimo del 20%. c) Greco e Greco vendemmia tardiva: - Greco: minimo 85%, - possono concorrere altri vitigni a bacca bianca idonei alla coltivazione per la Regione Lazio, fino ad un massimo del 15%. La base ampelografica dei vigneti già iscritti nello schedario viticolo della D.O.C. dei vini «Vignanello» deve essere adeguata entro la decima vendemmia riferita alla data di approvazione del disciplinare di produzione. Sino alla scadenza, indicata nel precedente comma, i vigneti di cui sopra, iscritti a titolo transitorio allo schedario viticolo della denominazione di origine controllata dei vini «Vignanello», potranno usufruire della denominazione medesima.",
@@ -222,5 +211,22 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Greco Bianco"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1996-11-15; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }

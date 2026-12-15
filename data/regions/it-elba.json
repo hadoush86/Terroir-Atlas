@@ -81,21 +81,13 @@
  "grapes": {
   "permitted": [
    "ansonica",
+   "muscat-a-petits-grains-blancs",
    "sangiovese",
    "trebbiano-toscano",
    "vermentino"
   ],
-  "unresolved": [
-   {
-    "name": "Canaiolo Bianco B",
-    "why": "ambiguous homonym in VIVC: VERNACCIA DI SAN GIMIGNANO (12998); CARGARELLO (2092)"
-   },
-   {
-    "name": "Verdello B",
-    "why": "ambiguous: [12953, 12963, 22304, 22710, 25001]"
-   }
-  ],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Toscana in a minor share, which are not listed here. It also names Moscato and Trebbiano without saying which variety, so they could not be matched to one grape. Main grapes as the single document lists them.",
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Toscana in a minor share, which are not listed here. It names Moscato without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -124,6 +116,7 @@
   ],
   "spec_names": {
    "ansonica": "Ansonica",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
    "sangiovese": "Prugnolo Gentile",
    "trebbiano-toscano": "Trebbiano Toscano",
    "vermentino": "Vermentino"
@@ -143,6 +136,9 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1519_sd0.txt."
+  },
+  "named_as": {
+   "muscat-a-petits-grains-blancs": "Moscato"
   },
   "proportion_rules": {
    "text": "Articolo 2 (Base ampelografica dei vini) 1. I vini della denominazione di origine controllata “Elba” devono essere ottenuti da uve provenienti dai vitigni presenti nell’ambito aziendale nelle proporzioni di seguito indicate: Rosso, Rosso riserva: Sangiovese almeno il 60%; altri vitigni a bacca rossa idonei alla coltivazione nella regione Toscana, da soli o congiuntamente, fino ad un massimo del 40% iscritti nel 1 Registro Nazionale delle varietà di vite per uve da vino, approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. Rosato e Vin santo occhio di pernice: Sangiovese almeno il 60%; altri vitigni a bacca rossa idonei alla coltivazione nella regione Toscana, da soli o congiuntamente, fino ad un massimo del 40%, sono ammessi anche vitigni a bacca bianca fino ad un massimo del 20%, iscritti nel Registro Nazionale delle varietà di vite per uve da vino, approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. Sangiovese (o Sangioveto): Sangiovese almeno per l’85%; possono concorrere altri vitigni con uve a bacca rossa, idonei alla coltivazione nella regione Toscana, fino ad un massimo del 15% . Bianco, Bianco Spumante e Vin santo: Trebbiano toscano dal 10 al 70%, Ansonica e/o Vermentino dal 10 al 70%; possono concorrere altri vitigni idonei alla coltivazione nella regione Toscana con uve a bacca bianca fino ad un massimo del 30% iscritti nel Registro Nazionale delle varietà di vite per uve da vino, approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. Ansonica e Ansonica passito: Ansonica almeno per l’85%; altri vitigni a bacca bianca idonei alla coltivazione nella regione Toscana fino ad un massimo del 15% . Vermentino: Vermentino almeno per l’85%; altri vitigni a bacca bianca idonei alla coltivazione nella regione Toscana fino ad un massimo del 15%. Trebbiano (o Procanico): Trebbiano toscano almeno per l’85%; altri vitigni a bacca bianca idonei alla coltivazione nella regione Toscana fino ad un massimo del 15%. Moscato Passito: Moscato 100%. Bianco Passito: Ansonica, Moscato, Trebbiano toscano, Vermentino da soli o congiuntamente per almeno il 70%; possono concorrere altri vitigni con uve a bacca bianca idonei alla coltivazione nella regione Toscana fino ad un massimo del 30% iscritti nel Registro Nazionale delle varietà di vite per uve da vino, approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare.",
@@ -205,5 +201,15 @@
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
  }
 }
