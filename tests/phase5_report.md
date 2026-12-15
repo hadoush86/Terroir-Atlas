@@ -197,4 +197,8 @@ Screenshots: `tests/screenshots/phase5/`.
   - faolex.fao.org returned 403;
   - franceagrimer returned 503.
   No unofficial basin list was used in its place.
-- **Checks:** data checks (`--skip-boundaries`): ALL PASSED. App suite (iphone-se): times out at the `#/help` guide step. The same timeout happens on the branch without these changes, so it is an earlier break and is still open.
+- **Checks:** data checks (`--skip-boundaries`): ALL PASSED. App suite (iphone-se), on branch `claude/labels-terrain-fix`:
+  - Fixed: the run stopped at the grape page. Since the audit fix b73fea93 the tab title is the grape's name ("Pinot noir"), but the test still waited for the slug ("pinot-noir").
+  - Fixed: regions whose terrain is on the second site now load. The test fetches tiles that are missing from the checkout from the second site.
+  - Still failing (3), from the glass/effects styling: dark theme "Vineyards" chip contrast 1.11; "Rose markers" in the guide 2.61; the elevation profile panel overlaps the sheet or toolbar.
+- **Regression found and fixed:** the ta-v9-10 data rebuild ran from a checkout without the second-site tiles. It dropped the `tile` link of 757 regions (2,931 → 2,174), so those regions lost 3D terrain on ta-v9-10 and ta-v9-11. `build_web.regions()` now keeps every assignment to a tile listed in `data/web/tile_sites.json`, from the tile plan and from the previous `regions.json`. 2,931 regions are back, identical to before.
