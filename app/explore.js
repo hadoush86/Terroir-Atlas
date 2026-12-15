@@ -2,6 +2,7 @@
 // compare view (2-3 regions) and the elevation-profile chart. Facets come from data/web/facets.json (build_web.py):
 // climate, soil and altitude exist only where a terrain tile has been baked; nothing is estimated for the rest.
 import { getJSON, esc, norm, fmt } from './util.js';
+import { sommData, cmpShares, cmpLadder, cmpTaste } from './somm.js';
 
 // WRB reference soil groups gathered into a few plain families for the filter (audit item 4); the WRB name stays
 // beside each group so nothing is hidden.
@@ -146,7 +147,8 @@ export function toggleCompare(id) {
 export async function compareSheet(ids) {
   const { facets, regs, grapes } = await loadFacets();
   const recs = await Promise.all(ids.map(id => getJSON(`data/regions/${id}.json`).catch(() => null)));
-  const R = ids.map((id, i) => ({ id, r: regs.find(x => x.id === id), f: facets[id] || {}, rec: recs[i] })).filter(x => x.r);
+  const sds = await Promise.all(ids.map(id => sommData(id).catch(() => null)));
+  const R = ids.map((id, i) => ({ id, r: regs.find(x => x.id === id), f: facets[id] || {}, rec: recs[i], s: sds[i] })).filter(x => x.r);
   if (R.length < 2) return `<h1>Compare</h1><p>Add two or three regions with the <b>Compare</b> button on a region page.</p>
     ${R.map(x => `<button class="rowbtn" data-go="#/r/${esc(x.id)}">${esc(x.r.tr || x.r.local)}</button>`).join('')}`;
   const rules = x => x.rec?.styles?.rules || {};
@@ -158,7 +160,11 @@ export async function compareSheet(ids) {
     ['Altitude (mean)', x => x.f.alt != null ? `${fmt(x.f.alt)} m <span class="src">${x.f.alt_src === 'vineyards' ? 'vineyards' : 'whole area'}</span>` : '—'],
     ['Slope (mean)', x => x.f.slope != null ? `${fmt(x.f.slope, 1)}°` : '—'], ['Dominant soil (WRB)', x => esc(x.f.soil || '—')],
     ['Max yield', x => rules(x).max_yield_hl_ha ? `${rules(x).max_yield_hl_ha} hl/ha` : rules(x).max_yield_kg_ha ? `${fmt(rules(x).max_yield_kg_ha)} kg/ha` : '—'],
+    ['Min. density', x => rules(x).min_planting_density_vines_ha ? `${fmt(rules(x).min_planting_density_vines_ha)} vines/ha` : '—'],
     ['Min. alcohol', x => rules(x).min_alcohol_pct ? `${rules(x).min_alcohol_pct} %` : '—'],
+    ['Grape shares', x => cmpShares(x.s)],
+    ['Ageing and ripeness', x => cmpLadder(x.s)],
+    ['Tasting (specification)', x => cmpTaste(x.s)],
     ['Permitted grapes', x => x.f.g ? `${x.f.g.length}: ${x.f.g.slice(0, 6).map(g => esc(grapes[g]?.[0] || g)).join(', ')}${x.f.g.length > 6 ? '…' : ''}` : '—'],
     ['Categories', x => esc((x.f.cat || []).join(', ') || '—')],
   ];
@@ -171,7 +177,8 @@ export async function compareSheet(ids) {
     <tbody>${rows.map(([t, fn]) => `<tr><th scope="row">${t}</th>${R.map(x => `<td>${fn(x)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>
   ${shared.size ? `<p><b>Grapes permitted in all:</b> ${[...shared].map(g => esc(grapes[g]?.[0] || g)).join(', ')}</p>` : ''}
   <p class="note">Climate, soil and terrain are shown only where terrain has been baked; a dash means not yet known.
-   Yields and alcohol are the legal limits from the product specification, not typical practice.</p>`;
+   Yields, density, alcohol, shares and ageing are the legal limits from the product specification, not typical practice;
+   tasting words are the specification's own.</p>`;
 }
 
 // ---------------------------------------------------------------- elevation profile

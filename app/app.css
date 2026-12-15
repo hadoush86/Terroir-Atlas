@@ -489,3 +489,24 @@ body.immersive-idle #immersive::before { opacity: .6; }
 body.stand #app { bottom: auto; height: var(--hinge); }
 body.stand #sheet { position: fixed !important; top: calc(var(--hinge) + 8px); bottom: calc(6px + var(--safe-b)); left: calc(6px + var(--safe-l));
   right: calc(6px + var(--safe-r)); width: auto; height: auto !important; max-height: none; }
+
+/* Sommelier layer from the official specifications (app/somm.js) */
+#sheet h3 { font-size: 13.5px; margin: 14px 0 4px; letter-spacing: .01em; }
+#sheet ul.wines-taste > li { margin: 0 0 10px; }
+#sheet dl.taste { margin: 2px 0 0; font-size: 13.5px; }
+#sheet dl.taste dt { color: var(--muted); }
+#sheet details.quote > summary { cursor: pointer; font-size: 12px; color: var(--link); min-height: 28px; display: flex; align-items: center; }
+#sheet details.quote p { margin: 2px 0 6px; font-style: italic; }
+#sheet ul.shares > li { margin: 0 0 12px; }
+#sheet ul.bars { list-style: none; padding: 0; margin: 4px 0; }
+#sheet ul.bars > li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 10px; align-items: baseline; margin: 0 0 6px; }
+#sheet ul.bars .pct { font-variant-numeric: tabular-nums; font-size: 13px; }
+#sheet ul.bars .bar { grid-column: 1 / -1; position: relative; height: 5px; border-radius: 3px; background: var(--line); overflow: hidden; margin-top: 3px; }
+#sheet ul.bars .bar i { position: absolute; top: 0; bottom: 0; background: color-mix(in srgb, var(--accent-fill) 45%, transparent); }
+#sheet ul.bars .bar b { position: absolute; top: 0; bottom: 0; left: 0 !important; background: var(--accent-fill); }
+#sheet ol.ladder { list-style: none; padding: 0 0 0 14px; margin: 6px 0; border-left: 2px solid var(--accent-fill); }
+#sheet ol.ladder > li { position: relative; margin: 0 0 12px; padding-left: 4px; }
+#sheet ol.ladder > li::before { content: ''; position: absolute; left: -21px; top: 5px; width: 10px; height: 10px; border-radius: 50%; background: var(--accent-fill); box-shadow: 0 0 0 3px var(--bg); }
+#sheet ol.ladder dl { font-size: 13px; margin-top: 2px; }
+#sheet ol.ladder dt { color: var(--muted); }
+#sheet dl.vintages { grid-template-columns: 3.5em minmax(0, 1fr); font-variant-numeric: tabular-nums; }

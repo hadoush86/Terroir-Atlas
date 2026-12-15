@@ -4,7 +4,8 @@ import { OrbitControls } from '../vendor/three/OrbitControls.js';
 import { Globe, ll2v } from './globe.js';
 import { TileLRU } from './terrain.js';
 import * as Search from './search.js';
-import { countrySheet, regionSheet, grapeSheet, legendHTML, aboutHTML, APP_VERSION } from './panel.js';
+import { countrySheet, regionSheet, grapeSheet, legendHTML, aboutHTML, APP_VERSION, regionLinks } from './panel.js';
+import * as Somm from './somm.js';
 import { getJSON, esc, makeUTM, reducedMotion, tileBase } from './util.js';
 import { themePref, setTheme, onTheme, sceneBg } from './theme.js';
 import { maybeTour, startTour, guideHTML } from './guide.js';
@@ -864,7 +865,7 @@ async function renderFilter() {
   $('#f-badge').hidden = !n; $('#f-badge').textContent = n || '';
   if (location.hash !== '#/f') return;
   const y = sheetBody.scrollTop;
-  setSheet(`${X.compareList().length ? `<p><a class="link" href="#/x">Compare ${X.compareList().length} saved region(s)</a></p>` : ''}` + await X.filterSheet(), 'Filter');
+  setSheet(`${X.compareList().length ? `<p><a class="link" href="#/x">Compare ${X.compareList().length} saved region(s)</a></p>` : ''}<p><a class="link" href="#/fam">Grape families: Muscat, Malvasia, Pinot and more</a></p>` + await X.filterSheet(), 'Filter');
   sheetBody.scrollTop = y;
   X.bindFilter(sheetBody, grapes, renderFilter);
 }
@@ -908,6 +909,18 @@ async function route() {
       endProfile(); leaveTerrain();
       setSheet(Fav.favSheet(), 'Favourites'); crumbs([['Favourites', h]]);
       sheet.classList.remove('expanded', 'collapsed'); // phones: pages open at half height (audit item 13)
+      return;
+    }
+    if (h === '#/fam' || h.startsWith('#/fam/')) {
+      endProfile(); leaveTerrain();
+      const fid = h === '#/fam' ? null : decodeURIComponent(h.slice(6));
+      const html = fid ? await Somm.familySheet(fid, regionLinks) : await Somm.familiesSheet();
+      if (seq !== routeSeq) return;
+      if (!html) { location.replace('#/fam'); return; }
+      const fname = fid ? (html.match(/<h1[^>]*>([^<]*)<\/h1>/) || [, fid])[1].replace(/&amp;/g, '&') : 'Grape families';
+      setSheet(html, fname);
+      sheet.classList.remove('expanded', 'collapsed'); // phones: pages open at half height (audit item 13)
+      crumbs(fid ? [['Grape families', '#/fam'], [fname, h]] : [['Grape families', h]]);
       return;
     }
     if (h === '#/f' || h === '#/x') {

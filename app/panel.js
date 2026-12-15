@@ -1,6 +1,7 @@
 // Info sheets (level 4). Only data from the pipeline is shown; nothing is filled in by hand.
 import { getJSON, esc, fmt, srcList } from './util.js';
 import { SLOPE_STOPS, ASPECT_COLS } from './terrain.js';
+import { sommData, sommBlock, familyLink, vintageBlock } from './somm.js';
 
 const STATUS_TXT = {
   wine: 'Wine-producing country.',
@@ -373,7 +374,7 @@ const FR_BASINS = {
 };
 
 export async function regionSheet(id, meta) {
-  const [r, rs, cs, gn, w] = await Promise.all([getJSON(`data/regions/${id}.json`), regions(), countries(), grapeNames(), wineData(id)]);
+  const [r, rs, cs, gn, w, sd, vb] = await Promise.all([getJSON(`data/regions/${id}.json`), regions(), countries(), grapeNames(), wineData(id), sommData(id), vintageBlock(id).catch(() => '')]);
   const wb = winesBlock(w, gn, r);  // main grapes from the region record take precedence (shown in the glance block)
   const c = cs.find(x => x.iso === r.country);
   const cl = r.classification;
@@ -406,7 +407,9 @@ export async function regionSheet(id, meta) {
     <div class="beginner-only">
       ${glanceBlock(r, c, gn)}
       ${wb}
+      ${sommBlock(sd, r, gn, { beginner: true })}
       ${grapeBlock(r, gn)}
+      ${vb}
       ${contentBlocks(r, { official: false, somm: false })}
       ${meta ? `<details class="fold"><summary>Show the data (modelled climate, terrain and soil)</summary>${memberBlocks(id, meta)}</details>` : memberBlocks(id, meta)}
       ${r.official_texts?.wine || r.official_texts?.link || r.official_texts?.boundary ? `<details class="fold"><summary>Show the official text</summary>${contentBlocks(r, { official: true, only: true })}</details>` : ''}
@@ -415,6 +418,8 @@ export async function regionSheet(id, meta) {
       ${memberBlocks(id, meta)}
       ${wb}
       ${grapeBlock(r, gn)}
+      ${sommBlock(sd, r, gn)}
+      ${vb}
       ${contentBlocks(r)}
     </div>
     <h2>Identity sources</h2>${srcList(r.identity_sources)}
@@ -436,7 +441,7 @@ function gapsBlock(gp) {
 
 /** Appellations permitting a grape, grouped by country name with counts; the grape's home country first, then by size.
  *  Each group is folded; long groups show the first 30 and keep the rest behind "Show all". */
-async function regionLinks(ids, home) {
+export async function regionLinks(ids, home) {
   const [rs, cs] = await Promise.all([regions(), countries()]);
   const by = new Map(rs.map(r => [r.id, r])), cname = new Map(cs.map(c => [c.iso, c.name]));
   const groups = {};
@@ -496,6 +501,7 @@ export async function grapeSheet(id) {
     <p class="beginner-only">${syn.slice(0, 12).map(s => esc(titleCase(s.name))).join(', ')}${syn.length > 12 ? '…' : ''}</p>
     <p class="expert-only">${syn.map(s => esc(titleCase(s.name))).join(', ')}</p>
     ${conf.length ? `<p class="flag expert-only">Excluded from search (name of a different variety in VIVC): ${conf.map(s => esc(titleCase(s.name))).join(', ')}</p>` : ''}
+    ${await familyLink(id).catch(() => '')}
     <h2>Where it grows (${g.regions.length} appellations permit it)</h2>
     ${g.regions.length ? (await regionLinks(g.regions, o.country)) : '<p class="note">No appellation in the loaded registers lists this variety yet.</p>'}
     <p class="note">From the permitted-variety lists of product specifications: EU PDOs (Candiago et al. 2022) and PGIs (main varieties in their eAmbrosia single documents), Georgia (National Wine Agency), Moldova (AGEPI) and Brazil (INPI Cadernos); premiers crus and other French named units take their appellation's list.</p>
@@ -522,7 +528,7 @@ function legendBase(layers, meta) {
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v10-9';
+export const APP_VERSION = 'ta-v10-10';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]
