@@ -28,6 +28,10 @@ FAMILY_WORDS = ['malvasia', 'moscato', 'trebbiano', 'lambrusco', 'greco', 'verna
                 'pinot', 'riesling', 'traminer', 'falanghina', 'tocai', 'bonarda']
 SHADES = {'bianco', 'bianca', 'nero', 'nera', 'rosso', 'rossa', 'rosa', 'grigio', 'giallo', 'gialla', 'aromatico', 'aromatica', 'gentile', 'puntinata'}
 STYLE_WORDS = {'occhio di pernice', 'vin santo', 'vinsanto', 'passito', 'recioto', 'amarone'}
+FILE_ALIASES = {'Casavecchia di Pontelatone': 'Casavecchia di Pomtelatone', 'Cinque Terre': 'Cinque Terre e Cinque Terre Sciacchetrà',
+                'Colli Etruschi Viterbesi': 'Colli Etruschi Viterbese o Tuscia', 'Piave Malanotte': 'Piave Malanotte Malanotte del Piave disciplinare',
+                'Ruchè di Castagnole Monferrato': 'Ruchè di Castagnole MonferratoDOCG disciplinare di produzione',
+                'Sangue di Giuda': "Sangue di Giuda dell'Oltrepò Pavese"}
 REGIONS = ['Valle d\'Aosta', 'Piemonte', 'Lombardia', 'Trentino', 'Alto Adige', 'Veneto', 'Friuli Venezia Giulia', 'Liguria',
            'Emilia-Romagna', 'Toscana', 'Umbria', 'Marche', 'Lazio', 'Abruzzo', 'Molise', 'Campania', 'Puglia', 'Basilicata',
            'Calabria', 'Sicilia', 'Sardegna']
@@ -125,6 +129,8 @@ def main():
     fkeys = {}
     for f in raw:
         for k in file_keys(f): fkeys.setdefault(k, f)
+    for name, f in FILE_ALIASES.items():  # archive file names with a typo or extra words
+        if f in raw: fkeys.setdefault(key(name), f)
     report = {'_about': 'Italian DOC/DOCG permitted grapes trimmed to article 2 of each disciplinare (pipeline/src/it_disciplinari.py).',
               'source': SRC, 'trimmed': {}, 'not_matched': [], 'skipped': {}}
     for path in sorted(glob.glob(os.path.join(RD, 'it-*.json'))):
