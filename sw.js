@@ -1,10 +1,10 @@
 // Terroir Atlas service worker: precache the app shell and the first view; cache viewed regions (tiles, region JSON) on first use.
-const VERSION = 'ta-v10-3';
+const VERSION = 'ta-v10-4';
 // Code is fetched with cache: 'reload' so an update never stores stale files. Data files for the first view are added
 // with the default cache mode, so the copy the page just downloaded is reused from the HTTP cache instead of being
 // downloaded a second time (audit item 12: the first visit no longer downloads ~2 MB twice).
 const SHELL = ['./', 'index.html', 'app/app.css', 'app/main.js', 'app/globe.js', 'app/terrain.js', 'app/panel.js', 'app/search.js',
-  'app/util.js', 'app/fx.js', 'app/immersive.js', 'app/light.js', 'app/ambient.js', 'vendor/three/lines/LineSegments2.js', 'vendor/three/lines/LineSegmentsGeometry.js', 'vendor/three/lines/LineMaterial.js', 'app/entry.js', 'app/explore.js', 'app/favs.js', 'app/theme.js', 'app/guide.js', 'manifest.webmanifest'];
+  'app/util.js', 'app/fx.js', 'app/immersive.js', 'app/light.js', 'app/ambient.js', 'vendor/three/lines/LineSegments2.js', 'vendor/three/lines/LineSegmentsGeometry.js', 'vendor/three/lines/LineMaterial.js', 'app/entry.js', 'app/explore.js', 'app/favs.js', 'app/theme.js', 'app/guide.js', 'app/look.js', 'app/look.css', 'app/fonts/cormorant-garamond-500-latin.woff2', 'app/fonts/cormorant-garamond-500i-latin.woff2', 'manifest.webmanifest'];
 // three.js and the icon never change between releases, so they take the HTTP-cache path too.
 const FIRST_VIEW = ['vendor/three/three.module.min.js', 'vendor/three/OrbitControls.js', 'icons/icon-192.png', 'data/web/countries.json', 'data/web/countries.q.json', 'data/web/regions.json', 'data/web/globe/bmng-july-2048.jpg'];
 self.addEventListener('install', e => e.waitUntil(caches.open(VERSION).then(c => Promise.all([
