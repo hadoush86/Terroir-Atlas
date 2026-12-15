@@ -31,7 +31,8 @@ ROOT = Path(__file__).resolve().parents[2]
 REG, DATA = ROOT / "data/regions", ROOT / "data"
 OK_TIERS = {"official", "scholarly_municipal", "register_polygon"}
 STYLE = re.compile(r"^(crémant|cremant|rosé|rose|mousseux|vin mousseux|clairette|fine|marc|eau-de-vie|pommeau|cidre|"
-                   r"vin de liqueur|vin doux|vino spumante|spumante|sekt|vin de paille|petit)\b|passe-tout-grains", re.I)
+                   r"vin de liqueur|vin doux|vino spumante|spumante|sekt|vin de paille|petit)\b|passe-tout-grains|"
+                   r"\b(mousseux|spumante|sekt|crémant|cremant|frizzante|cerasuolo|semidano|novello|passito|liquoroso)\b", re.I)
 
 
 def grape_words():
