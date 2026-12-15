@@ -189,6 +189,12 @@ def main():
             data.setdefault(rid, {})['producers'] = {'list': lst, 'selection_note': sel,
                 'note': f'Only {len(lst)} could be confirmed on an official list so far.' if len(lst) < 5 else None}
 
+    # December 2026 audit: say plainly where no official producer list could be found (pipeline/config/audit_fixes.json)
+    for rid, why in json.load(open(os.path.join(ROOT, 'pipeline/config/audit_fixes.json'))).get('producers_not_available', {}).items():
+        if rid.startswith('_') or (data.get(rid, {}).get('producers') or {}).get('list'):
+            continue
+        data.setdefault(rid, {})['producers'] = {'list': [], 'note': why}
+
     shutil.rmtree(OUT, ignore_errors=True); os.makedirs(OUT)
     index = {}
     for rid, w in sorted(data.items()):

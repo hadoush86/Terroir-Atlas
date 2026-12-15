@@ -1,0 +1,4029 @@
+{
+ "_about": "Wine basin(s) of each French area under the annex of Décret n° 2008-1359 (see pipeline/src/fr_basins.py).",
+ "source": {
+  "url": "https://www-rec.franceagrimer.fr/content/download/5981/document/1251.pdf",
+  "title": "Décret n° 2008-1359 du 18 décembre 2008 relatif aux conseils de bassin viticole, annexe (JORF du 20 décembre 2008)",
+  "publisher": "Journal officiel de la République française (copy hosted by FranceAgriMer)",
+  "accessed": "2026-12-15",
+  "tier": "official"
+ },
+ "basins": {
+  "alsace-est": "Alsace Est",
+  "aquitaine": "Aquitaine",
+  "bourgogne-beaujolais-savoie-jura": "Bourgogne – Beaujolais – Savoie – Jura",
+  "champagne": "Champagne",
+  "charentes-cognac": "Charentes – Cognac",
+  "corse": "Corse",
+  "languedoc-roussillon": "Languedoc-Roussillon",
+  "sud-ouest": "Sud-Ouest",
+  "val-de-loire-centre": "Val de Loire – Centre",
+  "vallee-du-rhone-provence": "Vallée du Rhône – Provence"
+ },
+ "regions": {
+  "fr-ajaccio": [
+   "corse"
+  ],
+  "fr-aloxe-corton-premier-cru-clos-des-marechaudes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-aloxe-corton-premier-cru-clos-du-chapitre": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-aloxe-corton-premier-cru-la-coutiere": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-aloxe-corton-premier-cru-la-marechaude": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-aloxe-corton-premier-cru-la-toppe-au-vert": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-aloxe-corton-premier-cru-les-chaillots-blanc": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-aloxe-corton-premier-cru-les-fournieres": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-aloxe-corton-premier-cru-les-guerets": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-aloxe-corton-premier-cru-les-marechaudes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-aloxe-corton-premier-cru-les-moutottes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-aloxe-corton-premier-cru-les-paulands": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-aloxe-corton-premier-cru-les-petites-folieres": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-aloxe-corton-premier-cru-les-valozieres": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-aloxe-corton-premier-cru-les-vercots": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-aloxe-corton-premier-cru": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-aloxe-corton": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-alpes-de-haute-provence": [
+   "vallee-du-rhone-provence"
+  ],
+  "fr-alpes-maritimes": [
+   "vallee-du-rhone-provence"
+  ],
+  "fr-alpilles": [
+   "vallee-du-rhone-provence"
+  ],
+  "fr-alsace-bergheim": [
+   "alsace-est"
+  ],
+  "fr-alsace-blienschwiller": [
+   "alsace-est"
+  ],
+  "fr-alsace-cote-de-rouffach": [
+   "alsace-est"
+  ],
+  "fr-alsace-coteaux-du-haut-koenigsbourg": [
+   "alsace-est"
+  ],
+  "fr-alsace-cotes-de-barr": [
+   "alsace-est"
+  ],
+  "fr-alsace-grand-cru-altenberg-de-bergbieten": [
+   "alsace-est"
+  ],
+  "fr-alsace-grand-cru-altenberg-de-bergheim": [
+   "alsace-est"
+  ],
+  "fr-alsace-grand-cru-altenberg-de-wolxheim": [
+   "alsace-est"
+  ],
+  "fr-alsace-grand-cru-brand": [
+   "alsace-est"
+  ],
+  "fr-alsace-grand-cru-bruderthal": [
+   "alsace-est"
+  ],
+  "fr-alsace-grand-cru-eichberg": [
+   "alsace-est"
+  ],
+  "fr-alsace-grand-cru-engelberg": [
+   "alsace-est"
+  ],
+  "fr-alsace-grand-cru-florimont": [
+   "alsace-est"
+  ],
+  "fr-alsace-grand-cru-frankstein": [
+   "alsace-est"
+  ],
+  "fr-alsace-grand-cru-froehn": [
+   "alsace-est"
+  ],
+  "fr-alsace-grand-cru-furstentum": [
+   "alsace-est"
+  ],
+  "fr-alsace-grand-cru-geisberg": [
+   "alsace-est"
+  ],
+  "fr-alsace-grand-cru-gloeckelberg": [
+   "alsace-est"
+  ],
+  "fr-alsace-grand-cru-goldert": [
+   "alsace-est"
+  ],
+  "fr-alsace-grand-cru-hatschbourg": [
+   "alsace-est"
+  ],
+  "fr-alsace-grand-cru-hengst": [
+   "alsace-est"
+  ],
+  "fr-alsace-grand-cru-kaefferkopf": [
+   "alsace-est"
+  ],
+  "fr-alsace-grand-cru-kanzlerberg": [
+   "alsace-est"
+  ],
+  "fr-alsace-grand-cru-kastelberg": [
+   "alsace-est"
+  ],
+  "fr-alsace-grand-cru-kessler": [
+   "alsace-est"
+  ],
+  "fr-alsace-grand-cru-kirchberg-de-barr": [
+   "alsace-est"
+  ],
+  "fr-alsace-grand-cru-kirchberg-de-ribeauville": [
+   "alsace-est"
+  ],
+  "fr-alsace-grand-cru-kitterle": [
+   "alsace-est"
+  ],
+  "fr-alsace-grand-cru-mambourg": [
+   "alsace-est"
+  ],
+  "fr-alsace-grand-cru-mandelberg": [
+   "alsace-est"
+  ],
+  "fr-alsace-grand-cru-marckrain": [
+   "alsace-est"
+  ],
+  "fr-alsace-grand-cru-moenchberg": [
+   "alsace-est"
+  ],
+  "fr-alsace-grand-cru-muenchberg": [
+   "alsace-est"
+  ],
+  "fr-alsace-grand-cru-ollwiller": [
+   "alsace-est"
+  ],
+  "fr-alsace-grand-cru-osterberg": [
+   "alsace-est"
+  ],
+  "fr-alsace-grand-cru-pfersigberg": [
+   "alsace-est"
+  ],
+  "fr-alsace-grand-cru-pfingstberg": [
+   "alsace-est"
+  ],
+  "fr-alsace-grand-cru-praelatenberg": [
+   "alsace-est"
+  ],
+  "fr-alsace-grand-cru-rangen": [
+   "alsace-est"
+  ],
+  "fr-alsace-grand-cru-rosacker": [
+   "alsace-est"
+  ],
+  "fr-alsace-grand-cru-saering": [
+   "alsace-est"
+  ],
+  "fr-alsace-grand-cru-schlossberg": [
+   "alsace-est"
+  ],
+  "fr-alsace-grand-cru-schoenenbourg": [
+   "alsace-est"
+  ],
+  "fr-alsace-grand-cru-sommerberg": [
+   "alsace-est"
+  ],
+  "fr-alsace-grand-cru-sonnenglanz": [
+   "alsace-est"
+  ],
+  "fr-alsace-grand-cru-spiegel": [
+   "alsace-est"
+  ],
+  "fr-alsace-grand-cru-sporen": [
+   "alsace-est"
+  ],
+  "fr-alsace-grand-cru-steinert": [
+   "alsace-est"
+  ],
+  "fr-alsace-grand-cru-steingrubler": [
+   "alsace-est"
+  ],
+  "fr-alsace-grand-cru-steinklotz": [
+   "alsace-est"
+  ],
+  "fr-alsace-grand-cru-vorbourg": [
+   "alsace-est"
+  ],
+  "fr-alsace-grand-cru-wiebelsberg": [
+   "alsace-est"
+  ],
+  "fr-alsace-grand-cru-wineck-schlossberg": [
+   "alsace-est"
+  ],
+  "fr-alsace-grand-cru-winzenberg": [
+   "alsace-est"
+  ],
+  "fr-alsace-grand-cru-zinnkoepfle": [
+   "alsace-est"
+  ],
+  "fr-alsace-grand-cru-zotzenberg": [
+   "alsace-est"
+  ],
+  "fr-alsace-klevener-de-heiligenstein": [
+   "alsace-est"
+  ],
+  "fr-alsace-ottrott": [
+   "alsace-est"
+  ],
+  "fr-alsace-rodern": [
+   "alsace-est"
+  ],
+  "fr-alsace-saint-hippolyte": [
+   "alsace-est"
+  ],
+  "fr-alsace-scherwiller": [
+   "alsace-est"
+  ],
+  "fr-alsace-val-saint-gregoire": [
+   "alsace-est"
+  ],
+  "fr-alsace-vallee-noble": [
+   "alsace-est"
+  ],
+  "fr-alsace-wolxheim": [
+   "alsace-est"
+  ],
+  "fr-alsace": [
+   "alsace-est"
+  ],
+  "fr-anjou-brissac": [
+   "val-de-loire-centre"
+  ],
+  "fr-anjou-coteaux-de-la-loire": [
+   "val-de-loire-centre"
+  ],
+  "fr-anjou-villages": [
+   "val-de-loire-centre"
+  ],
+  "fr-anjou": [
+   "val-de-loire-centre"
+  ],
+  "fr-arbois-pupillin": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-arbois": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-ariege": [
+   "sud-ouest"
+  ],
+  "fr-atlantique": [
+   "aquitaine",
+   "charentes-cognac"
+  ],
+  "fr-aude": [
+   "languedoc-roussillon"
+  ],
+  "fr-auxey-duresses-ou-auxey-duresses-cote-de-beaune": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-auxey-duresses-premier-cru-bas-des-duresses": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-auxey-duresses-premier-cru-climat-du-val": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-auxey-duresses-premier-cru-clos-du-val": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-auxey-duresses-premier-cru-la-chapelle": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-auxey-duresses-premier-cru-les-breterins": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-auxey-duresses-premier-cru-les-duresses": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-auxey-duresses-premier-cru-les-ecussaux": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-auxey-duresses-premier-cru-les-grands-champs": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-auxey-duresses-premier-cru-reugne": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-auxey-duresses-premier-cru": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-auxey-duresses": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-aveyron": [
+   "sud-ouest"
+  ],
+  "fr-bandol": [
+   "vallee-du-rhone-provence"
+  ],
+  "fr-banyuls-grand-cru": [
+   "languedoc-roussillon"
+  ],
+  "fr-banyuls": [
+   "languedoc-roussillon"
+  ],
+  "fr-barsac": [
+   "aquitaine"
+  ],
+  "fr-batard-montrachet": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-bearn": [
+   "sud-ouest"
+  ],
+  "fr-beaujolais-beaujeu": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaujolais-blace": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaujolais-cercie": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaujolais-charentay": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaujolais-denice": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaujolais-emeringes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaujolais-jullie": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaujolais-la-chapelle-de-guinchay": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaujolais-lancie": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaujolais-lantignie": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaujolais-le-perreon": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaujolais-les-ardillats": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaujolais-leynes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaujolais-marchampt": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaujolais-montmelas-saint-sorlin": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaujolais-odenas": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaujolais-pruzilly": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaujolais-quincie-en-beaujolais": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaujolais-rivolet": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaujolais-romaneche-thorins": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaujolais-saint-didier-sur-beaujeu": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaujolais-saint-etienne-des-oullieres": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaujolais-saint-etienne-la-varenne": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaujolais-saint-julien": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaujolais-saint-lager": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaujolais-salles-arbuissonnas-en-beaujolais": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaujolais-vaux-en-beaujolais": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaujolais-vauxrenard": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaujolais-villages": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaujolais": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaumes-de-venise": [
+   "vallee-du-rhone-provence"
+  ],
+  "fr-beaune-premier-cru-a-l-ecu": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaune-premier-cru-aux-coucherias": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaune-premier-cru-aux-cras": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaune-premier-cru-belissand": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaune-premier-cru-blanches-fleurs": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaune-premier-cru-champs-pimont": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaune-premier-cru-clos-de-l-ecu": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaune-premier-cru-clos-de-la-feguine": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaune-premier-cru-clos-de-la-mousse": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaune-premier-cru-clos-des-avaux": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaune-premier-cru-clos-des-ursules": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaune-premier-cru-clos-du-roi": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaune-premier-cru-clos-saint-landry": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaune-premier-cru-en-genet": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaune-premier-cru-en-l-orme": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaune-premier-cru-la-mignotte": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaune-premier-cru-le-bas-des-teurons": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaune-premier-cru-le-clos-des-mouches": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaune-premier-cru-les-aigrots": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaune-premier-cru-les-avaux": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaune-premier-cru-les-boucherottes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaune-premier-cru-les-bressandes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaune-premier-cru-les-cents-vignes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaune-premier-cru-les-chouacheux": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaune-premier-cru-les-epenotes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaune-premier-cru-les-feves": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaune-premier-cru-les-greves": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaune-premier-cru-les-marconnets": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaune-premier-cru-les-montrevenots": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaune-premier-cru-les-perrieres": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaune-premier-cru-les-reverses": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaune-premier-cru-les-sceaux": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaune-premier-cru-les-seurey": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaune-premier-cru-les-sizies": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaune-premier-cru-les-teurons": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaune-premier-cru-les-toussaints": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaune-premier-cru-les-tuvilains": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaune-premier-cru-les-vignes-franches": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaune-premier-cru-montee-rouge": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaune-premier-cru-pertuisots": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaune-premier-cru-sur-les-greves-clos-saint-anne": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaune-premier-cru-sur-les-greves": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaune-premier-cru": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-beaune": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-bellet": [
+   "vallee-du-rhone-provence"
+  ],
+  "fr-bergerac": [
+   "aquitaine"
+  ],
+  "fr-bienvenues-batard-montrachet": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-blagny-premier-cru-hameau-de-blagny": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-blagny-premier-cru-la-garenne-ou-sur-la-garenne": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-blagny-premier-cru-la-jeunellotte": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-blagny-premier-cru-la-piece-sous-le-bois": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-blagny-premier-cru-sous-blagny": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-blagny-premier-cru-sous-le-dos-d-ane": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-blagny-premier-cru-sous-le-puits": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-blagny-premier-cru": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-blagny": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-blaye": [
+   "aquitaine"
+  ],
+  "fr-bonnes-mares": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-bonnezeaux": [
+   "val-de-loire-centre"
+  ],
+  "fr-bordeaux-haut-benauge": [
+   "aquitaine"
+  ],
+  "fr-bordeaux-superieur": [
+   "aquitaine"
+  ],
+  "fr-bordeaux": [
+   "aquitaine"
+  ],
+  "fr-bourg": [
+   "aquitaine"
+  ],
+  "fr-bourgogne-aligote": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-bourgogne-chitry": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-bourgogne-cote-chalonnaise": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-bourgogne-cote-d-or": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-bourgogne-cote-saint-jacques": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-bourgogne-cotes-d-auxerre": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-bourgogne-cotes-du-couchois": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-bourgogne-coulanges-la-vineuse": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-bourgogne-epineuil": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-bourgogne-hautes-cotes-de-beaune": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-bourgogne-hautes-cotes-de-nuits": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-bourgogne-la-chapelle-notre-dame": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-bourgogne-le-chapitre": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-bourgogne-montrecul-ou-montre-cul-ou-en-montre-cul": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-bourgogne-mousseux": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-bourgogne-passe-tout-grains": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-bourgogne-tonnerre": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-bourgogne": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-bourgueil": [
+   "val-de-loire-centre"
+  ],
+  "fr-boutenac": [
+   "languedoc-roussillon"
+  ],
+  "fr-bouzeron": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-brouilly": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-brulhois": [
+   "sud-ouest"
+  ],
+  "fr-bugey-cerdon": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-bugey-manicle": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-bugey-montagnieu": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-bugey": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-cabardes": [
+   "languedoc-roussillon"
+  ],
+  "fr-cabernet-d-anjou": [
+   "val-de-loire-centre"
+  ],
+  "fr-cabernet-de-saumur": [
+   "val-de-loire-centre"
+  ],
+  "fr-cadillac": [
+   "aquitaine"
+  ],
+  "fr-cahors": [
+   "sud-ouest"
+  ],
+  "fr-cairanne": [
+   "vallee-du-rhone-provence"
+  ],
+  "fr-canon-fronsac": [
+   "aquitaine"
+  ],
+  "fr-cassis": [
+   "vallee-du-rhone-provence"
+  ],
+  "fr-cerons": [
+   "aquitaine"
+  ],
+  "fr-chablis-grand-cru-blanchot": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chablis-grand-cru-bougros": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chablis-grand-cru-grenouilles": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chablis-grand-cru-les-clos": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chablis-grand-cru-preuses": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chablis-grand-cru-valmur": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chablis-grand-cru-vaudesir": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chablis-grand-cru": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chablis-premier-cru-chaume-de-talvat": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chablis-premier-cru-cote-de-jouan": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chablis-premier-cru-fourchaume": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chablis-premier-cru-les-beauregards": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chablis-premier-cru-les-fourneaux": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chablis-premier-cru-mont-de-milieu": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chablis-premier-cru-vaucoupin": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chablis-premier-cru-vaugiraut": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chablis-premier-cru-vaupulent": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chablis-premier-cru-vosgros": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chablis-premier-cru": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chablis": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chambertin-clos-de-beze": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chambertin": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chambolle-musigny-premier-cru-aux-beaux-bruns": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chambolle-musigny-premier-cru-aux-combottes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chambolle-musigny-premier-cru-aux-echanges": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chambolle-musigny-premier-cru-derriere-la-grange": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chambolle-musigny-premier-cru-la-combe-d-orveau": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chambolle-musigny-premier-cru-les-amoureuses": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chambolle-musigny-premier-cru-les-baudes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chambolle-musigny-premier-cru-les-borniques": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chambolle-musigny-premier-cru-les-carrieres": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chambolle-musigny-premier-cru-les-chabiots": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chambolle-musigny-premier-cru-les-charmes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chambolle-musigny-premier-cru-les-chatelots": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chambolle-musigny-premier-cru-les-combottes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chambolle-musigny-premier-cru-les-cras": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chambolle-musigny-premier-cru-les-feusselottes-ou-les-feusselotes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chambolle-musigny-premier-cru-les-fuees": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chambolle-musigny-premier-cru-les-groseilles": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chambolle-musigny-premier-cru-les-gruenchers": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chambolle-musigny-premier-cru-les-hauts-doix": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chambolle-musigny-premier-cru-les-lavrottes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chambolle-musigny-premier-cru-les-noirots": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chambolle-musigny-premier-cru-les-plantes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chambolle-musigny-premier-cru-les-sentiers": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chambolle-musigny-premier-cru-les-veroilles": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chambolle-musigny-premier-cru": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chambolle-musigny": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-champagne": [
+   "champagne"
+  ],
+  "fr-chapelle-chambertin": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-charentais": [
+   "charentes-cognac"
+  ],
+  "fr-charlemagne": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-charmes-chambertin": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chassagne-montrachet-premier-cru-abbaye-de-morgeot": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chassagne-montrachet-premier-cru-blanchot-dessus": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chassagne-montrachet-premier-cru-bois-de-chassagne": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chassagne-montrachet-premier-cru-cailleret": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chassagne-montrachet-premier-cru-champs-jendreau": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chassagne-montrachet-premier-cru-chassagne-du-clos-saint-jean": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chassagne-montrachet-premier-cru-chassagne": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chassagne-montrachet-premier-cru-clos-chareau": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chassagne-montrachet-premier-cru-clos-pitois": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chassagne-montrachet-premier-cru-clos-saint-jean": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chassagne-montrachet-premier-cru-dent-de-chien": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chassagne-montrachet-premier-cru-en-cailleret": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chassagne-montrachet-premier-cru-en-remilly": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chassagne-montrachet-premier-cru-en-virondot": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chassagne-montrachet-premier-cru-ez-crets": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chassagne-montrachet-premier-cru-ez-crottes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chassagne-montrachet-premier-cru-francemont": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chassagne-montrachet-premier-cru-guerchere": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chassagne-montrachet-premier-cru-la-boudriotte": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chassagne-montrachet-premier-cru-la-cardeuse": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chassagne-montrachet-premier-cru-la-chapelle": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chassagne-montrachet-premier-cru-la-grande-borne": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chassagne-montrachet-premier-cru-la-grande-montagne": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chassagne-montrachet-premier-cru-la-maltroie": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chassagne-montrachet-premier-cru-la-romanee": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chassagne-montrachet-premier-cru-la-roquemaure": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chassagne-montrachet-premier-cru-les-baudines": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chassagne-montrachet-premier-cru-les-boirettes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chassagne-montrachet-premier-cru-les-bondues": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chassagne-montrachet-premier-cru-les-brussonnes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chassagne-montrachet-premier-cru-les-champs-gain": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chassagne-montrachet-premier-cru-les-chaumees": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chassagne-montrachet-premier-cru-les-chaumes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chassagne-montrachet-premier-cru-les-chenevottes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chassagne-montrachet-premier-cru-les-combards": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chassagne-montrachet-premier-cru-les-commes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chassagne-montrachet-premier-cru-les-embazees": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chassagne-montrachet-premier-cru-les-fairendes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chassagne-montrachet-premier-cru-les-grandes-ruchottes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chassagne-montrachet-premier-cru-les-grands-clos": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chassagne-montrachet-premier-cru-les-macherelles": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chassagne-montrachet-premier-cru-les-murees": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chassagne-montrachet-premier-cru-les-pasquelles": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chassagne-montrachet-premier-cru-les-petites-fairendes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chassagne-montrachet-premier-cru-les-petits-clos": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chassagne-montrachet-premier-cru-les-places": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chassagne-montrachet-premier-cru-les-rebichets": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chassagne-montrachet-premier-cru-les-vergers": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chassagne-montrachet-premier-cru-morgeot": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chassagne-montrachet-premier-cru-petingeret": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chassagne-montrachet-premier-cru-tete-du-clos": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chassagne-montrachet-premier-cru-tonton-marcel": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chassagne-montrachet-premier-cru-vide-bourse": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chassagne-montrachet-premier-cru-vigne-blanche": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chassagne-montrachet-premier-cru-vigne-derriere": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chassagne-montrachet-premier-cru": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chassagne-montrachet": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chateau-chalon": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chateau-grillet": [
+   "vallee-du-rhone-provence"
+  ],
+  "fr-chateaumeillant": [
+   "val-de-loire-centre"
+  ],
+  "fr-chateauneuf-du-pape": [
+   "vallee-du-rhone-provence"
+  ],
+  "fr-chatillon-en-diois": [
+   "vallee-du-rhone-provence"
+  ],
+  "fr-chenas": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chevalier-montrachet": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-cheverny": [
+   "val-de-loire-centre"
+  ],
+  "fr-chinon": [
+   "val-de-loire-centre"
+  ],
+  "fr-chiroubles": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chorey-les-beaune-ou-chorey-les-beaune-cote-de-beaune": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-chorey-les-beaune": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-clairette-de-die": [
+   "vallee-du-rhone-provence"
+  ],
+  "fr-clairette-du-languedoc-adissan": [
+   "languedoc-roussillon"
+  ],
+  "fr-clairette-du-languedoc-aspiran": [
+   "languedoc-roussillon"
+  ],
+  "fr-clairette-du-languedoc-cabrieres": [
+   "languedoc-roussillon"
+  ],
+  "fr-clairette-du-languedoc-ceyras": [
+   "languedoc-roussillon"
+  ],
+  "fr-clairette-du-languedoc-fontes": [
+   "languedoc-roussillon"
+  ],
+  "fr-clairette-du-languedoc-le-bosc": [
+   "languedoc-roussillon"
+  ],
+  "fr-clairette-du-languedoc-lieuran-cabrieres": [
+   "languedoc-roussillon"
+  ],
+  "fr-clairette-du-languedoc-nizas": [
+   "languedoc-roussillon"
+  ],
+  "fr-clairette-du-languedoc-paulhan": [
+   "languedoc-roussillon"
+  ],
+  "fr-clairette-du-languedoc-peret": [
+   "languedoc-roussillon"
+  ],
+  "fr-clairette-du-languedoc-saint-andre-de-sangonis": [
+   "languedoc-roussillon"
+  ],
+  "fr-clairette-du-languedoc": [
+   "languedoc-roussillon"
+  ],
+  "fr-clos-de-la-roche": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-clos-de-tart": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-clos-de-vougeot": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-clos-des-lambrays": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-clos-saint-denis": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-collioure": [
+   "languedoc-roussillon"
+  ],
+  "fr-comte-tolosan": [
+   "sud-ouest"
+  ],
+  "fr-comtes-rhodaniens": [
+   "bourgogne-beaujolais-savoie-jura",
+   "vallee-du-rhone-provence"
+  ],
+  "fr-condrieu": [
+   "vallee-du-rhone-provence"
+  ],
+  "fr-corbieres": [
+   "languedoc-roussillon"
+  ],
+  "fr-cornas": [
+   "vallee-du-rhone-provence"
+  ],
+  "fr-corse": [
+   "corse"
+  ],
+  "fr-corton-basses-mourottes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-corton-charlemagne": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-corton-clos-des-meix": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-corton-hautes-mourottes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-corton-la-toppe-au-vert": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-corton-la-vigne-au-saint": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-corton-le-clos-du-roi": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-corton-le-corton": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-corton-le-meix-lallemand": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-corton-le-rognet-et-corton": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-corton-les-bressandes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-corton-les-carrieres": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-corton-les-chaumes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-corton-les-combes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-corton-les-fietres": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-corton-les-grandes-lolieres": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-corton-les-greves": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-corton-les-languettes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-corton-les-marechaudes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-corton-les-moutottes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-corton-les-paulands": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-corton-les-perrieres": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-corton-les-pougets": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-corton-les-renardes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-corton-les-vergennes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-corton": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-cote-de-beaune-villages": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-cote-de-beaune": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-cote-de-brouilly": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-cote-de-nuits-villages": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-cote-roannaise": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-cote-rotie": [
+   "vallee-du-rhone-provence"
+  ],
+  "fr-cote-vermeille": [
+   "languedoc-roussillon"
+  ],
+  "fr-coteaux-bourguignons": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-coteaux-champenois": [
+   "champagne"
+  ],
+  "fr-coteaux-d-aix-en-provence": [
+   "vallee-du-rhone-provence"
+  ],
+  "fr-coteaux-d-ancenis": [
+   "val-de-loire-centre"
+  ],
+  "fr-coteaux-d-enserune": [
+   "languedoc-roussillon"
+  ],
+  "fr-coteaux-de-beziers": [
+   "languedoc-roussillon"
+  ],
+  "fr-coteaux-de-coiffy": [
+   "champagne"
+  ],
+  "fr-coteaux-de-die": [
+   "vallee-du-rhone-provence"
+  ],
+  "fr-coteaux-de-glanes": [
+   "sud-ouest"
+  ],
+  "fr-coteaux-de-l-ain": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-coteaux-de-l-aubance": [
+   "val-de-loire-centre"
+  ],
+  "fr-coteaux-de-l-auxois": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-coteaux-de-peyriac": [
+   "languedoc-roussillon"
+  ],
+  "fr-coteaux-de-saumur": [
+   "val-de-loire-centre"
+  ],
+  "fr-coteaux-de-tannay": [
+   "val-de-loire-centre"
+  ],
+  "fr-coteaux-du-cher-et-de-l-arnon": [
+   "val-de-loire-centre"
+  ],
+  "fr-coteaux-du-giennois": [
+   "val-de-loire-centre"
+  ],
+  "fr-coteaux-du-layon-beaulieu-sur-layon-ou-beaulieu": [
+   "val-de-loire-centre"
+  ],
+  "fr-coteaux-du-layon-faye-d-anjou-ou-faye": [
+   "val-de-loire-centre"
+  ],
+  "fr-coteaux-du-layon-premier-cru-chaume": [
+   "val-de-loire-centre"
+  ],
+  "fr-coteaux-du-layon-rablay-sur-layon-ou-rablay": [
+   "val-de-loire-centre"
+  ],
+  "fr-coteaux-du-layon-rochefort-sur-loire-ou-rochefort": [
+   "val-de-loire-centre"
+  ],
+  "fr-coteaux-du-layon-saint-aubin-de-luigne-ou-saint-aubin": [
+   "val-de-loire-centre"
+  ],
+  "fr-coteaux-du-layon-saint-lambert-du-lattay-ou-saint-lambert": [
+   "val-de-loire-centre"
+  ],
+  "fr-coteaux-du-layon": [
+   "val-de-loire-centre"
+  ],
+  "fr-coteaux-du-loir": [
+   "val-de-loire-centre"
+  ],
+  "fr-coteaux-du-lyonnais": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-coteaux-du-quercy": [
+   "sud-ouest"
+  ],
+  "fr-coteaux-du-vendomois": [
+   "val-de-loire-centre"
+  ],
+  "fr-coteaux-varois-en-provence": [
+   "vallee-du-rhone-provence"
+  ],
+  "fr-cotes-catalanes": [
+   "languedoc-roussillon"
+  ],
+  "fr-cotes-d-auvergne-boudes": [
+   "val-de-loire-centre"
+  ],
+  "fr-cotes-d-auvergne-chanturgue": [
+   "val-de-loire-centre"
+  ],
+  "fr-cotes-d-auvergne-chateaugay": [
+   "val-de-loire-centre"
+  ],
+  "fr-cotes-d-auvergne-corent": [
+   "val-de-loire-centre"
+  ],
+  "fr-cotes-d-auvergne-madargues": [
+   "val-de-loire-centre"
+  ],
+  "fr-cotes-d-auvergne": [
+   "val-de-loire-centre"
+  ],
+  "fr-cotes-de-bergerac": [
+   "aquitaine"
+  ],
+  "fr-cotes-de-blaye": [
+   "aquitaine"
+  ],
+  "fr-cotes-de-bordeaux-blaye": [
+   "aquitaine"
+  ],
+  "fr-cotes-de-bordeaux-cadillac": [
+   "aquitaine"
+  ],
+  "fr-cotes-de-bordeaux-castillon": [
+   "aquitaine"
+  ],
+  "fr-cotes-de-bordeaux-francs": [
+   "aquitaine"
+  ],
+  "fr-cotes-de-bordeaux-saint-macaire": [
+   "aquitaine"
+  ],
+  "fr-cotes-de-bordeaux": [
+   "aquitaine"
+  ],
+  "fr-cotes-de-duras": [
+   "aquitaine"
+  ],
+  "fr-cotes-de-gascogne": [
+   "sud-ouest"
+  ],
+  "fr-cotes-de-la-charite": [
+   "val-de-loire-centre"
+  ],
+  "fr-cotes-de-meuse": [
+   "alsace-est"
+  ],
+  "fr-cotes-de-millau": [
+   "sud-ouest"
+  ],
+  "fr-cotes-de-montravel": [
+   "aquitaine"
+  ],
+  "fr-cotes-de-provence-la-londe": [
+   "vallee-du-rhone-provence"
+  ],
+  "fr-cotes-de-provence-sainte-victoire": [
+   "vallee-du-rhone-provence"
+  ],
+  "fr-cotes-de-provence": [
+   "vallee-du-rhone-provence"
+  ],
+  "fr-cotes-de-thau": [
+   "languedoc-roussillon"
+  ],
+  "fr-cotes-de-thongue": [
+   "languedoc-roussillon"
+  ],
+  "fr-cotes-de-toul": [
+   "alsace-est"
+  ],
+  "fr-cotes-du-forez": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-cotes-du-jura": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-cotes-du-lot": [
+   "sud-ouest"
+  ],
+  "fr-cotes-du-marmandais": [
+   "aquitaine"
+  ],
+  "fr-cotes-du-rhone-villages-gadagne": [
+   "vallee-du-rhone-provence"
+  ],
+  "fr-cotes-du-rhone-villages-massif-d-uchaux": [
+   "vallee-du-rhone-provence"
+  ],
+  "fr-cotes-du-rhone-villages-nyons": [
+   "vallee-du-rhone-provence"
+  ],
+  "fr-cotes-du-rhone-villages-plan-de-dieu": [
+   "vallee-du-rhone-provence"
+  ],
+  "fr-cotes-du-rhone-villages-puymeras": [
+   "vallee-du-rhone-provence"
+  ],
+  "fr-cotes-du-rhone-villages-roaix": [
+   "vallee-du-rhone-provence"
+  ],
+  "fr-cotes-du-rhone-villages-rochegude": [
+   "vallee-du-rhone-provence"
+  ],
+  "fr-cotes-du-rhone-villages-rousset-les-vignes": [
+   "vallee-du-rhone-provence"
+  ],
+  "fr-cotes-du-rhone-villages-sablet": [
+   "vallee-du-rhone-provence"
+  ],
+  "fr-cotes-du-rhone-villages-saint-andeol": [
+   "vallee-du-rhone-provence"
+  ],
+  "fr-cotes-du-rhone-villages-saint-maurice": [
+   "vallee-du-rhone-provence"
+  ],
+  "fr-cotes-du-rhone-villages-saint-pantaleon-les-vignes": [
+   "vallee-du-rhone-provence"
+  ],
+  "fr-cotes-du-rhone-villages-sainte-cecile": [
+   "vallee-du-rhone-provence"
+  ],
+  "fr-cotes-du-rhone-villages-seguret": [
+   "vallee-du-rhone-provence"
+  ],
+  "fr-cotes-du-rhone-villages-suze-la-rousse": [
+   "vallee-du-rhone-provence"
+  ],
+  "fr-cotes-du-rhone-villages-vaison-la-romaine": [
+   "vallee-du-rhone-provence"
+  ],
+  "fr-cotes-du-rhone-villages-valreas": [
+   "vallee-du-rhone-provence"
+  ],
+  "fr-cotes-du-rhone": [
+   "vallee-du-rhone-provence"
+  ],
+  "fr-cotes-du-roussillon-villages-caramany": [
+   "languedoc-roussillon"
+  ],
+  "fr-cotes-du-roussillon-villages-les-aspres": [
+   "languedoc-roussillon"
+  ],
+  "fr-cotes-du-roussillon-villages-lesquerde": [
+   "languedoc-roussillon"
+  ],
+  "fr-cotes-du-roussillon-villages-tautavel": [
+   "languedoc-roussillon"
+  ],
+  "fr-cotes-du-roussillon-villages": [
+   "languedoc-roussillon"
+  ],
+  "fr-cotes-du-roussillon": [
+   "languedoc-roussillon"
+  ],
+  "fr-cotes-du-tarn": [
+   "sud-ouest"
+  ],
+  "fr-cotes-du-vivarais": [
+   "vallee-du-rhone-provence"
+  ],
+  "fr-coulee-de-serrant": [
+   "val-de-loire-centre"
+  ],
+  "fr-cour-cheverny": [
+   "val-de-loire-centre"
+  ],
+  "fr-cremant-d-alsace": [
+   "alsace-est"
+  ],
+  "fr-cremant-de-bordeaux": [
+   "aquitaine"
+  ],
+  "fr-cremant-de-bourgogne": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-cremant-de-die": [
+   "vallee-du-rhone-provence"
+  ],
+  "fr-cremant-de-limoux": [
+   "languedoc-roussillon"
+  ],
+  "fr-cremant-de-loire": [
+   "val-de-loire-centre"
+  ],
+  "fr-cremant-du-jura": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-criots-batard-montrachet": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-crozes-hermitage": [
+   "vallee-du-rhone-provence"
+  ],
+  "fr-echezeaux": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-entraygues-le-fel": [
+   "sud-ouest"
+  ],
+  "fr-entre-deux-mers-haut-benauge": [
+   "aquitaine"
+  ],
+  "fr-entre-deux-mers": [
+   "aquitaine"
+  ],
+  "fr-estaing": [
+   "sud-ouest"
+  ],
+  "fr-faugeres": [
+   "languedoc-roussillon"
+  ],
+  "fr-fiefs-vendeens": [
+   "val-de-loire-centre"
+  ],
+  "fr-fitou": [
+   "languedoc-roussillon"
+  ],
+  "fr-fixin-premier-cru-arvelets": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-fixin-premier-cru-clos-de-la-perriere": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-fixin-premier-cru-clos-du-chapitre": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-fixin-premier-cru-clos-napoleon": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-fixin-premier-cru-hervelets": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-fixin-premier-cru-les-meix-bas": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-fixin-premier-cru": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-fixin": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-fleurie": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-floc-de-gascogne": [
+   "sud-ouest"
+  ],
+  "fr-franche-comte": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-fronsac": [
+   "aquitaine"
+  ],
+  "fr-fronton": [
+   "sud-ouest"
+  ],
+  "fr-gaillac-premieres-cotes": [
+   "sud-ouest"
+  ],
+  "fr-gaillac": [
+   "sud-ouest"
+  ],
+  "fr-gers": [
+   "sud-ouest"
+  ],
+  "fr-gevrey-chambertin-premier-cru-au-closeau": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-gevrey-chambertin-premier-cru-aux-combottes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-gevrey-chambertin-premier-cru-bel-air": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-gevrey-chambertin-premier-cru-champeaux": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-gevrey-chambertin-premier-cru-champonnet": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-gevrey-chambertin-premier-cru-cherbaudes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-gevrey-chambertin-premier-cru-clos-des-varoilles": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-gevrey-chambertin-premier-cru-clos-du-chapitre": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-gevrey-chambertin-premier-cru-clos-prieur": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-gevrey-chambertin-premier-cru-clos-saint-jacques": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-gevrey-chambertin-premier-cru-combe-au-moine": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-gevrey-chambertin-premier-cru-craipillot": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-gevrey-chambertin-premier-cru-en-ergot": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-gevrey-chambertin-premier-cru-estournelles-saint-jacques": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-gevrey-chambertin-premier-cru-fonteny": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-gevrey-chambertin-premier-cru-issarts": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-gevrey-chambertin-premier-cru-la-bossiere": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-gevrey-chambertin-premier-cru-la-perriere": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-gevrey-chambertin-premier-cru-la-romanee": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-gevrey-chambertin-premier-cru-lavaut-saint-jacques": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-gevrey-chambertin-premier-cru-les-cazetiers": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-gevrey-chambertin-premier-cru-les-corbeaux": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-gevrey-chambertin-premier-cru-les-goulots": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-gevrey-chambertin-premier-cru-petite-chapelle": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-gevrey-chambertin-premier-cru-petits-cazetiers": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-gevrey-chambertin-premier-cru-poissenot": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-gevrey-chambertin-premier-cru": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-gevrey-chambertin": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-gigondas": [
+   "vallee-du-rhone-provence"
+  ],
+  "fr-givry-premier-cru-a-vigne-rouge": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-givry-premier-cru-champ-nalot": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-givry-premier-cru-clos-charle": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-givry-premier-cru-clos-de-la-baraude": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-givry-premier-cru-clos-du-cellier-aux-moines": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-givry-premier-cru-clos-du-cras-long": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-givry-premier-cru-clos-du-vernoy": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-givry-premier-cru-clos-jus": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-givry-premier-cru-clos-marceaux": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-givry-premier-cru-clos-marole": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-givry-premier-cru-clos-saint-paul": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-givry-premier-cru-clos-saint-pierre": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-givry-premier-cru-clos-salomon": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-givry-premier-cru-crausot": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-givry-premier-cru-cremillons": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-givry-premier-cru-en-choue": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-givry-premier-cru-en-veau": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-givry-premier-cru-la-brulee": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-givry-premier-cru-la-grande-berge": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-givry-premier-cru-la-matrosse": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-givry-premier-cru-la-petite-berge": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-givry-premier-cru-la-plante": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-givry-premier-cru-le-champ-lalot": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-givry-premier-cru-le-medenchot": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-givry-premier-cru-le-paradis": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-givry-premier-cru-le-petit-pretan": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-givry-premier-cru-le-pied-de-chaume": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-givry-premier-cru-le-pied-du-clou": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-givry-premier-cru-le-vigron": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-givry-premier-cru-les-bois-chevaux": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-givry-premier-cru-les-bois-gautiers": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-givry-premier-cru-les-combes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-givry-premier-cru-les-galaffres": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-givry-premier-cru-les-grandes-vignes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-givry-premier-cru-les-grands-pretans": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-givry-premier-cru-petit-marole": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-givry-premier-cru-servoisine": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-givry-premier-cru": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-givry": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-grand-roussillon": [
+   "languedoc-roussillon"
+  ],
+  "fr-grands-echezeaux": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-graves-de-vayres": [
+   "aquitaine"
+  ],
+  "fr-graves": [
+   "aquitaine"
+  ],
+  "fr-gres-de-montpellier": [
+   "languedoc-roussillon"
+  ],
+  "fr-grignan-les-adhemar": [
+   "vallee-du-rhone-provence"
+  ],
+  "fr-griotte-chambertin": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-gros-plant-du-pays-nantais": [
+   "val-de-loire-centre"
+  ],
+  "fr-haut-medoc": [
+   "aquitaine"
+  ],
+  "fr-haut-montravel": [
+   "aquitaine"
+  ],
+  "fr-haut-poitou": [
+   "val-de-loire-centre"
+  ],
+  "fr-haute-marne": [
+   "champagne"
+  ],
+  "fr-haute-vallee-de-l-aude": [
+   "languedoc-roussillon"
+  ],
+  "fr-haute-vallee-de-l-orb": [
+   "languedoc-roussillon"
+  ],
+  "fr-hautes-alpes": [
+   "vallee-du-rhone-provence"
+  ],
+  "fr-hermitage": [
+   "vallee-du-rhone-provence"
+  ],
+  "fr-ile-de-beaute": [
+   "corse"
+  ],
+  "fr-irancy": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-irouleguy": [
+   "sud-ouest"
+  ],
+  "fr-jasnieres": [
+   "val-de-loire-centre"
+  ],
+  "fr-julienas": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-jurancon": [
+   "sud-ouest"
+  ],
+  "fr-l-etoile": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-la-clape": [
+   "languedoc-roussillon"
+  ],
+  "fr-la-grande-rue": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-la-liviniere": [
+   "languedoc-roussillon"
+  ],
+  "fr-la-romanee": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-la-tache": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-ladoix-ou-ladoix-cote-de-beaune": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-ladoix-premier-cru-basses-mourottes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-ladoix-premier-cru-bois-roussot": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-ladoix-premier-cru-en-naget": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-ladoix-premier-cru-hautes-mourottes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-ladoix-premier-cru-la-corvee": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-ladoix-premier-cru-la-micaude": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-ladoix-premier-cru-le-clou-d-orge": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-ladoix-premier-cru-le-rognet-et-corton": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-ladoix-premier-cru-les-buis": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-ladoix-premier-cru-les-grechons-et-foutrieres": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-ladoix-premier-cru-les-joyeuses": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-ladoix-premier-cru": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-ladoix": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-lalande-de-pomerol": [
+   "aquitaine"
+  ],
+  "fr-landes": [
+   "sud-ouest"
+  ],
+  "fr-languedoc-blanc": [
+   "languedoc-roussillon"
+  ],
+  "fr-languedoc-cabrieres": [
+   "languedoc-roussillon"
+  ],
+  "fr-languedoc-la-mejanelle": [
+   "languedoc-roussillon"
+  ],
+  "fr-languedoc-quatourze": [
+   "languedoc-roussillon"
+  ],
+  "fr-languedoc-rouge-et-rose": [
+   "languedoc-roussillon"
+  ],
+  "fr-languedoc-saint-christol": [
+   "languedoc-roussillon"
+  ],
+  "fr-languedoc-saint-drezery": [
+   "languedoc-roussillon"
+  ],
+  "fr-languedoc-saint-georges-d-orques": [
+   "languedoc-roussillon"
+  ],
+  "fr-languedoc-saint-saturnin": [
+   "languedoc-roussillon"
+  ],
+  "fr-languedoc": [
+   "languedoc-roussillon"
+  ],
+  "fr-latricieres-chambertin": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-lavilledieu": [
+   "sud-ouest"
+  ],
+  "fr-le-pays-cathare": [
+   "languedoc-roussillon",
+   "sud-ouest"
+  ],
+  "fr-les-baux-de-provence": [
+   "vallee-du-rhone-provence"
+  ],
+  "fr-limoux": [
+   "languedoc-roussillon"
+  ],
+  "fr-listrac-medoc": [
+   "aquitaine"
+  ],
+  "fr-loupiac": [
+   "aquitaine"
+  ],
+  "fr-luberon": [
+   "vallee-du-rhone-provence"
+  ],
+  "fr-lussac-saint-emilion": [
+   "aquitaine"
+  ],
+  "fr-macon-aze-rouge-exclusif": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-macon-aze": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-macon-bray-rouge-exclusif": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-macon-bray": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-macon-burgy": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-macon-bussieres": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-macon-chaintre-rouge-exclusif": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-macon-chaintre": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-macon-chardonnay": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-macon-charnay-les-macon": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-macon-cruzille-rouge-exclusif": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-macon-cruzille": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-macon-davaye": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-macon-fuisse-blanc-exclusif": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-macon-fuisse": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-macon-ige": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-macon-la-roche-vineuse-rouge-exclusif": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-macon-la-roche-vineuse": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-macon-loche": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-macon-lugny-rouge-exclusif": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-macon-lugny": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-macon-mancey-rouge-exclusif": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-macon-mancey": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-macon-milly-lamartine-rouge-exclusif": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-macon-milly-lamartine": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-macon-montbellet": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-macon-peronne": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-macon-pierreclos": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-macon-prisse-rouge-exclusif": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-macon-prisse": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-macon-saint-gengoux-le-national-rouge-exclusif": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-macon-saint-gengoux-le-national": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-macon-serrieres": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-macon-solutre-pouilly": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-macon-uchizy": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-macon-vergisson": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-macon-verze": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-macon-villages-blanc": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-macon-villages": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-macon-vinzelles": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-macon": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-macvin-du-jura": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-madiran": [
+   "sud-ouest"
+  ],
+  "fr-malepere": [
+   "languedoc-roussillon"
+  ],
+  "fr-maranges-ou-maranges-cote-de-beaune": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-maranges-premier-cru-clos-de-la-boutiere": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-maranges-premier-cru-clos-de-la-fussiere": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-maranges-premier-cru-la-fussiere": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-maranges-premier-cru-le-clos-des-loyeres": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-maranges-premier-cru-le-clos-des-rois": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-maranges-premier-cru-le-croix-moines": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-maranges-premier-cru-les-clos-roussots": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-maranges-premier-cru": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-maranges": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-marcillac": [
+   "sud-ouest"
+  ],
+  "fr-margaux": [
+   "aquitaine"
+  ],
+  "fr-marsannay-rose": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-marsannay-rouge-et-blanc": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-marsannay": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-maures": [
+   "vallee-du-rhone-provence"
+  ],
+  "fr-maury": [
+   "languedoc-roussillon"
+  ],
+  "fr-mazis-chambertin": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-mazoyeres-chambertin": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-mediterranee": [
+   "corse"
+  ],
+  "fr-medoc": [
+   "aquitaine"
+  ],
+  "fr-menetou-salon": [
+   "val-de-loire-centre"
+  ],
+  "fr-mercurey-premier-cru-clos-de-paradis": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-mercurey-premier-cru-clos-des-barraults": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-mercurey-premier-cru-clos-des-grands-voyens": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-mercurey-premier-cru-clos-des-montaigus": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-mercurey-premier-cru-clos-des-myglands": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-mercurey-premier-cru-clos-du-chateau-de-montaigu": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-mercurey-premier-cru-clos-marcilly": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-mercurey-premier-cru-clos-tonnerre": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-mercurey-premier-cru-clos-voyens": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-mercurey-premier-cru-grand-clos-fortoul": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-mercurey-premier-cru-grifferes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-mercurey-premier-cru-la-bondue": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-mercurey-premier-cru-la-cailloute": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-mercurey-premier-cru-la-chassiere": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-mercurey-premier-cru-la-levriere": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-mercurey-premier-cru-la-mission": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-mercurey-premier-cru-le-clos-du-roy": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-mercurey-premier-cru-le-clos-l-eveque": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-mercurey-premier-cru-les-byots": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-mercurey-premier-cru-les-champs-martin": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-mercurey-premier-cru-les-combins": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-mercurey-premier-cru-les-crets": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-mercurey-premier-cru-les-croichots": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-mercurey-premier-cru-les-fourneaux": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-mercurey-premier-cru-les-montaigus": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-mercurey-premier-cru-les-naugues": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-mercurey-premier-cru-les-puillets": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-mercurey-premier-cru-les-ruelles": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-mercurey-premier-cru-les-saumonts": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-mercurey-premier-cru-les-vasees": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-mercurey-premier-cru-les-velley": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-mercurey-premier-cru-sazenay": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-mercurey-premier-cru": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-mercurey": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-meursault-ou-meursault-cote-de-beaune": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-meursault-premier-cru-blagny": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-meursault-premier-cru-charmes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-meursault-premier-cru-clos-des-perrieres": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-meursault-premier-cru-genevrieres": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-meursault-premier-cru-la-jeunellotte": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-meursault-premier-cru-la-piece-sous-le-bois": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-meursault-premier-cru-le-porusot": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-meursault-premier-cru-les-boucheres": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-meursault-premier-cru-les-caillerets": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-meursault-premier-cru-les-cras": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-meursault-premier-cru-les-gouttes-d-or": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-meursault-premier-cru-les-plures": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-meursault-premier-cru-les-ravelles": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-meursault-premier-cru-les-santenots-blancs": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-meursault-premier-cru-les-santenots-du-milieu": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-meursault-premier-cru-perrieres": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-meursault-premier-cru-porusot": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-meursault-premier-cru-sous-blagny": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-meursault-premier-cru-sous-le-dos-d-ane": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-meursault-premier-cru": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-meursault": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-minervois": [
+   "languedoc-roussillon"
+  ],
+  "fr-monbazillac": [
+   "aquitaine"
+  ],
+  "fr-mont-caume": [
+   "vallee-du-rhone-provence"
+  ],
+  "fr-montagne-saint-emilion": [
+   "aquitaine"
+  ],
+  "fr-montagny-premier-cru-champ-toizeau": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-montagny-premier-cru-chazelle": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-montagny-premier-cru-cornevent": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-montagny-premier-cru-creux-de-beaux-champs": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-montagny-premier-cru-l-epaule": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-montagny-premier-cru-la-condemine-du-vieux-chateau": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-montagny-premier-cru-la-grande-piece": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-montagny-premier-cru-la-moulliere": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-montagny-premier-cru-le-clos-chaudron": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-montagny-premier-cru-le-cloux": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-montagny-premier-cru-le-clouzot": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-montagny-premier-cru-le-vieux-chateau": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-montagny-premier-cru-les-bassets": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-montagny-premier-cru-les-beaux-champs": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-montagny-premier-cru-les-bonneveaux": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-montagny-premier-cru-les-bordes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-montagny-premier-cru-les-bouchots": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-montagny-premier-cru-les-burnins": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-montagny-premier-cru-les-chaniots": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-montagny-premier-cru-les-chaumelottes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-montagny-premier-cru-les-coeres": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-montagny-premier-cru-les-combes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-montagny-premier-cru-les-coudrettes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-montagny-premier-cru-les-craboulettes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-montagny-premier-cru-les-garcheres": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-montagny-premier-cru-les-gouresses": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-montagny-premier-cru-les-jardins": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-montagny-premier-cru-les-las": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-montagny-premier-cru-les-macles": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-montagny-premier-cru-les-maroques": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-montagny-premier-cru-les-paquiers": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-montagny-premier-cru-les-perrieres": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-montagny-premier-cru-les-pidances": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-montagny-premier-cru-les-platieres": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-montagny-premier-cru-les-resses": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-montagny-premier-cru-les-treufferes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-montagny-premier-cru-les-vignes-derriere": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-montagny-premier-cru-les-vignes-des-pres": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-montagny-premier-cru-les-vignes-longues": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-montagny-premier-cru-mont-laurent": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-montagny-premier-cru-montcuchot": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-montagny-premier-cru-montorge": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-montagny-premier-cru-saint-ytages": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-montagny-premier-cru-sainte-morille": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-montagny-premier-cru-sous-les-feilles": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-montagny-premier-cru-vigne-du-soleil": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-montagny-premier-cru-vignes-couland": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-montagny-premier-cru-vignes-saint-pierre": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-montagny-premier-cru-vignes-sur-le-cloux": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-montagny-premier-cru": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-montagny": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-monthelie-premier-cru-clos-des-toisieres": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-monthelie-premier-cru-la-taupine": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-monthelie-premier-cru-le-cas-rougeot": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-monthelie-premier-cru-le-chateau-gaillard": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-monthelie-premier-cru-le-clos-gauthey": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-monthelie-premier-cru-le-clou-des-chenes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-monthelie-premier-cru-le-meix-bataille": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-monthelie-premier-cru-le-village": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-monthelie-premier-cru-les-barbieres": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-monthelie-premier-cru-les-champs-fulliots": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-monthelie-premier-cru-les-clous": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-monthelie-premier-cru-les-duresses": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-monthelie-premier-cru-les-riottes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-monthelie-premier-cru-les-vignes-rondes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-monthelie-premier-cru-sur-la-velle": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-monthelie-premier-cru": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-monthelie": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-montlouis-sur-loire": [
+   "val-de-loire-centre"
+  ],
+  "fr-montrachet": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-montravel": [
+   "aquitaine"
+  ],
+  "fr-morey-saint-denis-premier-cru-aux-charmes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-morey-saint-denis-premier-cru-aux-cheseaux": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-morey-saint-denis-premier-cru-clos-baulet": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-morey-saint-denis-premier-cru-clos-des-ormes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-morey-saint-denis-premier-cru-clos-sorbe": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-morey-saint-denis-premier-cru-cote-rotie": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-morey-saint-denis-premier-cru-la-bussiere": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-morey-saint-denis-premier-cru-la-riotte": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-morey-saint-denis-premier-cru-le-village": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-morey-saint-denis-premier-cru-les-blanchards": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-morey-saint-denis-premier-cru-les-chaffots": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-morey-saint-denis-premier-cru-les-charrieres": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-morey-saint-denis-premier-cru-les-chenevery": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-morey-saint-denis-premier-cru-les-faconnieres": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-morey-saint-denis-premier-cru-les-genavrieres": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-morey-saint-denis-premier-cru-les-gruenchers": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-morey-saint-denis-premier-cru-les-millandes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-morey-saint-denis-premier-cru-les-ruchots": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-morey-saint-denis-premier-cru-les-sorbes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-morey-saint-denis-premier-cru-monts-luisants": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-morey-saint-denis-premier-cru": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-morey-saint-denis": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-morgon": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-moselle": [
+   "alsace-est"
+  ],
+  "fr-moulin-a-vent": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-moulis": [
+   "aquitaine"
+  ],
+  "fr-muscadet-coteaux-de-la-loire": [
+   "val-de-loire-centre"
+  ],
+  "fr-muscadet-cotes-de-grandlieu": [
+   "val-de-loire-centre"
+  ],
+  "fr-muscadet-sevre-et-maine-clisson": [
+   "val-de-loire-centre"
+  ],
+  "fr-muscadet-sevre-et-maine-gorges": [
+   "val-de-loire-centre"
+  ],
+  "fr-muscadet-sevre-et-maine-le-pallet": [
+   "val-de-loire-centre"
+  ],
+  "fr-muscadet-sevre-et-maine": [
+   "val-de-loire-centre"
+  ],
+  "fr-muscadet": [
+   "val-de-loire-centre"
+  ],
+  "fr-muscat-de-beaumes-de-venise": [
+   "vallee-du-rhone-provence"
+  ],
+  "fr-muscat-de-frontignan": [
+   "languedoc-roussillon"
+  ],
+  "fr-muscat-de-lunel": [
+   "languedoc-roussillon"
+  ],
+  "fr-muscat-de-mireval": [
+   "languedoc-roussillon"
+  ],
+  "fr-muscat-de-rivesaltes": [
+   "languedoc-roussillon"
+  ],
+  "fr-muscat-de-saint-jean-de-minervois": [
+   "languedoc-roussillon"
+  ],
+  "fr-muscat-du-cap-corse": [
+   "corse"
+  ],
+  "fr-musigny": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-nuits-saint-georges-premier-cru-aux-argillas": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-nuits-saint-georges-premier-cru-aux-boudots": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-nuits-saint-georges-premier-cru-aux-bousselots": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-nuits-saint-georges-premier-cru-aux-chaignots": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-nuits-saint-georges-premier-cru-aux-champs-perdrix": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-nuits-saint-georges-premier-cru-aux-cras": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-nuits-saint-georges-premier-cru-aux-murgers": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-nuits-saint-georges-premier-cru-aux-perdrix": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-nuits-saint-georges-premier-cru-aux-thorey": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-nuits-saint-georges-premier-cru-aux-vignerondes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-nuits-saint-georges-premier-cru-chaines-carteaux": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-nuits-saint-georges-premier-cru-chateau-gris": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-nuits-saint-georges-premier-cru-clos-arlot": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-nuits-saint-georges-premier-cru-clos-de-la-marechale": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-nuits-saint-georges-premier-cru-clos-des-argillieres": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-nuits-saint-georges-premier-cru-clos-des-corvees-pagets": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-nuits-saint-georges-premier-cru-clos-des-corvees": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-nuits-saint-georges-premier-cru-clos-des-forets-saint-georges": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-nuits-saint-georges-premier-cru-clos-des-grandes-vignes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-nuits-saint-georges-premier-cru-clos-des-porrets-saint-georges": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-nuits-saint-georges-premier-cru-clos-saint-marc": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-nuits-saint-georges-premier-cru-en-la-perriere-noblot": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-nuits-saint-georges-premier-cru-la-richemone": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-nuits-saint-georges-premier-cru-les-argillieres": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-nuits-saint-georges-premier-cru-les-cailles": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-nuits-saint-georges-premier-cru-les-chaboeufs": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-nuits-saint-georges-premier-cru-les-crots": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-nuits-saint-georges-premier-cru-les-damodes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-nuits-saint-georges-premier-cru-les-didiers": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-nuits-saint-georges-premier-cru-les-hauts-pruliers": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-nuits-saint-georges-premier-cru-les-perrieres": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-nuits-saint-georges-premier-cru-les-porrets-saint-georges": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-nuits-saint-georges-premier-cru-les-poulettes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-nuits-saint-georges-premier-cru-les-proces": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-nuits-saint-georges-premier-cru-les-pruliers": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-nuits-saint-georges-premier-cru-les-saints-georges": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-nuits-saint-georges-premier-cru-les-terres-blanches": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-nuits-saint-georges-premier-cru-les-vallerots": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-nuits-saint-georges-premier-cru-les-vaucrains": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-nuits-saint-georges-premier-cru-ronciere": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-nuits-saint-georges-premier-cru-rue-de-chaux": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-nuits-saint-georges-premier-cru": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-nuits-saint-georges": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-orleans-clery": [
+   "val-de-loire-centre"
+  ],
+  "fr-orleans": [
+   "val-de-loire-centre"
+  ],
+  "fr-pacherenc-du-vic-bilh": [
+   "sud-ouest"
+  ],
+  "fr-palette": [
+   "vallee-du-rhone-provence"
+  ],
+  "fr-patrimonio": [
+   "corse"
+  ],
+  "fr-pauillac": [
+   "aquitaine"
+  ],
+  "fr-pays-d-herault": [
+   "languedoc-roussillon"
+  ],
+  "fr-pays-d-oc": [
+   "languedoc-roussillon"
+  ],
+  "fr-pays-des-bouches-du-rhone": [
+   "vallee-du-rhone-provence"
+  ],
+  "fr-pecharmant": [
+   "aquitaine"
+  ],
+  "fr-perigord": [
+   "aquitaine",
+   "sud-ouest"
+  ],
+  "fr-pernand-vergelesses-premier-cru-clos-berthet": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pernand-vergelesses-premier-cru-creux-de-la-net": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pernand-vergelesses-premier-cru-en-caradeux": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pernand-vergelesses-premier-cru-ile-des-vergelesses": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pernand-vergelesses-premier-cru-les-fichots": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pernand-vergelesses-premier-cru-sous-fretille": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pernand-vergelesses-premier-cru-vergelesses": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pernand-vergelesses-premier-cru-village-de-pernand": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pernand-vergelesses-premier-cru": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pernand-vergelesses": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pessac-leognan": [
+   "aquitaine"
+  ],
+  "fr-petit-chablis": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pic-saint-loup": [
+   "languedoc-roussillon"
+  ],
+  "fr-picpoul-de-pinet": [
+   "languedoc-roussillon"
+  ],
+  "fr-pierrevert": [
+   "vallee-du-rhone-provence"
+  ],
+  "fr-pineau-des-charentes": [
+   "charentes-cognac"
+  ],
+  "fr-pomerol": [
+   "aquitaine"
+  ],
+  "fr-pommard-premier-cru-clos-blanc": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pommard-premier-cru-clos-de-la-commaraine": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pommard-premier-cru-clos-de-verger": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pommard-premier-cru-clos-des-epeneaux": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pommard-premier-cru-derriere-saint-jean": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pommard-premier-cru-en-largilliere": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pommard-premier-cru-la-chaniere": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pommard-premier-cru-la-platiere": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pommard-premier-cru-la-refene": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pommard-premier-cru-le-clos-micot": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pommard-premier-cru-le-village": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pommard-premier-cru-les-arvelets": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pommard-premier-cru-les-bertins": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pommard-premier-cru-les-boucherottes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pommard-premier-cru-les-chanlins-bas": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pommard-premier-cru-les-chaponnieres": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pommard-premier-cru-les-charmots": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pommard-premier-cru-les-combes-dessus": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pommard-premier-cru-les-croix-noires": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pommard-premier-cru-les-fremiers": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pommard-premier-cru-les-grands-epenots": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pommard-premier-cru-les-jarolieres": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pommard-premier-cru-les-petits-epenots": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pommard-premier-cru-les-pezerolles": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pommard-premier-cru-les-poutures": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pommard-premier-cru-les-rugiens-bas": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pommard-premier-cru-les-rugiens-hauts": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pommard-premier-cru-les-saussilles": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pommard-premier-cru": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pommard": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pouilly-fuisse-complete-par-une-denomination-de-climat": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pouilly-fuisse-premier-cru-au-vignerais": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pouilly-fuisse-premier-cru-aux-bouthieres": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pouilly-fuisse-premier-cru-aux-chailloux": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pouilly-fuisse-premier-cru-aux-quarts": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pouilly-fuisse-premier-cru-en-france": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pouilly-fuisse-premier-cru-en-servy": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pouilly-fuisse-premier-cru-la-frerie": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pouilly-fuisse-premier-cru-la-marechaude": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pouilly-fuisse-premier-cru-le-clos-de-monsieur-noly": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pouilly-fuisse-premier-cru-le-clos-de-solutre": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pouilly-fuisse-premier-cru-le-clos-reyssier": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pouilly-fuisse-premier-cru-le-clos": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pouilly-fuisse-premier-cru-les-brules": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pouilly-fuisse-premier-cru-les-chevrieres": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pouilly-fuisse-premier-cru-les-crays": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pouilly-fuisse-premier-cru-les-menetrieres": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pouilly-fuisse-premier-cru-les-perrieres": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pouilly-fuisse-premier-cru-les-reisses": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pouilly-fuisse-premier-cru-les-vignes-blanches": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pouilly-fuisse-premier-cru-pouilly": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pouilly-fuisse-premier-cru-sur-la-roche": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pouilly-fuisse-premier-cru-vers-cras": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pouilly-fuisse-premier-cru": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pouilly-fuisse": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pouilly-fume": [
+   "val-de-loire-centre"
+  ],
+  "fr-pouilly-loche-premier-cru-les-mures": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pouilly-loche-premier-cru": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pouilly-loche": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pouilly-sur-loire": [
+   "val-de-loire-centre"
+  ],
+  "fr-pouilly-vinzelles-premier-cru-les-longeays": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pouilly-vinzelles-premier-cru-les-petaux": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pouilly-vinzelles-premier-cru-les-quarts": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pouilly-vinzelles-premier-cru": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-pouilly-vinzelles": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-premieres-cotes-de-bordeaux": [
+   "aquitaine"
+  ],
+  "fr-puisseguin-saint-emilion": [
+   "aquitaine"
+  ],
+  "fr-puligny-montrachet-ou-puligny-montrachet-cote-de-beaune": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-puligny-montrachet-premier-cru-champ-canet": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-puligny-montrachet-premier-cru-champ-gain": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-puligny-montrachet-premier-cru-clavaillon": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-puligny-montrachet-premier-cru-clos-de-la-garenne": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-puligny-montrachet-premier-cru-clos-de-la-mouchere": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-puligny-montrachet-premier-cru-hameau-de-blagny": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-puligny-montrachet-premier-cru-la-garenne": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-puligny-montrachet-premier-cru-la-truffiere": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-puligny-montrachet-premier-cru-le-cailleret": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-puligny-montrachet-premier-cru-les-chalumaux": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-puligny-montrachet-premier-cru-les-combettes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-puligny-montrachet-premier-cru-les-demoiselles": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-puligny-montrachet-premier-cru-les-folatieres": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-puligny-montrachet-premier-cru-les-perrieres": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-puligny-montrachet-premier-cru-les-pucelles": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-puligny-montrachet-premier-cru-les-referts": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-puligny-montrachet-premier-cru-sous-le-puits": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-puligny-montrachet-premier-cru": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-puligny-montrachet": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-puy-de-dome": [
+   "val-de-loire-centre"
+  ],
+  "fr-quarts-de-chaume": [
+   "val-de-loire-centre"
+  ],
+  "fr-quincy": [
+   "val-de-loire-centre"
+  ],
+  "fr-rasteau": [
+   "vallee-du-rhone-provence"
+  ],
+  "fr-regnie": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-reuilly": [
+   "val-de-loire-centre"
+  ],
+  "fr-richebourg": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-rivesaltes": [
+   "languedoc-roussillon"
+  ],
+  "fr-romanee-conti": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-romanee-saint-vivant": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-rose-d-anjou": [
+   "val-de-loire-centre"
+  ],
+  "fr-rose-de-loire": [
+   "val-de-loire-centre"
+  ],
+  "fr-rose-des-riceys": [
+   "champagne"
+  ],
+  "fr-rosette": [
+   "aquitaine"
+  ],
+  "fr-roussette-de-savoie-frangy": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-roussette-de-savoie-marestel": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-roussette-de-savoie-monterminod": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-roussette-de-savoie-monthoux": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-roussette-de-savoie": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-roussette-du-bugey-montagnieu": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-roussette-du-bugey-virieu-le-grand": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-roussette-du-bugey": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-ruchottes-chambertin": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-rully-premier-cru-agneux": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-rully-premier-cru-champs-cloux": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-rully-premier-cru-chapitre": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-rully-premier-cru-clos-du-chaigne": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-rully-premier-cru-clos-st-jacques": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-rully-premier-cru-cloux": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-rully-premier-cru-gresigny": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-rully-premier-cru-la-bressande": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-rully-premier-cru-la-fosse": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-rully-premier-cru-la-pucelle": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-rully-premier-cru-la-renarde": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-rully-premier-cru-le-meix-cadot": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-rully-premier-cru-le-meix-caillet": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-rully-premier-cru-les-pierres": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-rully-premier-cru-margotes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-rully-premier-cru-marissou": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-rully-premier-cru-molesme": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-rully-premier-cru-montpalais": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-rully-premier-cru-pillot": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-rully-premier-cru-preaux": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-rully-premier-cru-rabource": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-rully-premier-cru-raclot": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-rully-premier-cru-vauvry": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-rully-premier-cru": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-rully": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-saint-amour": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-saint-aubin-ou-saint-aubin-cote-de-beaune": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-saint-aubin-premier-cru-bas-de-vermarain-a-l-est": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-saint-aubin-premier-cru-derriere-chez-edouard": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-saint-aubin-premier-cru-derriere-la-tour": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-saint-aubin-premier-cru-echaille": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-saint-aubin-premier-cru-en-creot": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-saint-aubin-premier-cru-en-la-ranche": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-saint-aubin-premier-cru-en-montceau": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-saint-aubin-premier-cru-en-remilly": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-saint-aubin-premier-cru-en-vollon-a-l-est": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-saint-aubin-premier-cru-es-champs": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-saint-aubin-premier-cru-la-chateniere": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-saint-aubin-premier-cru-le-bas-de-gamay-a-l-est": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-saint-aubin-premier-cru-le-charmois": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-saint-aubin-premier-cru-le-puits": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-saint-aubin-premier-cru-les-castets": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-saint-aubin-premier-cru-les-champlots": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-saint-aubin-premier-cru-les-combes-au-sud": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-saint-aubin-premier-cru-les-combes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-saint-aubin-premier-cru-les-cortons": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-saint-aubin-premier-cru-les-frionnes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-saint-aubin-premier-cru-les-murgers-des-dents-de-chien": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-saint-aubin-premier-cru-les-perrieres": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-saint-aubin-premier-cru-les-travers-de-marinot": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-saint-aubin-premier-cru-marinot": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-saint-aubin-premier-cru-pitangeret": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-saint-aubin-premier-cru-sous-roche-dumay": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-saint-aubin-premier-cru-sur-gamay": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-saint-aubin-premier-cru-sur-le-sentier-du-clou": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-saint-aubin-premier-cru-vignes-moingeon": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-saint-aubin-premier-cru-village": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-saint-aubin-premier-cru": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-saint-aubin": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-saint-bris": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-saint-chinian-berlou": [
+   "languedoc-roussillon"
+  ],
+  "fr-saint-chinian-roquebrun": [
+   "languedoc-roussillon"
+  ],
+  "fr-saint-chinian": [
+   "languedoc-roussillon"
+  ],
+  "fr-saint-emilion-grand-cru": [
+   "aquitaine"
+  ],
+  "fr-saint-emilion": [
+   "aquitaine"
+  ],
+  "fr-saint-estephe": [
+   "aquitaine"
+  ],
+  "fr-saint-georges-saint-emilion": [
+   "aquitaine"
+  ],
+  "fr-saint-joseph": [
+   "vallee-du-rhone-provence"
+  ],
+  "fr-saint-julien": [
+   "aquitaine"
+  ],
+  "fr-saint-mont": [
+   "sud-ouest"
+  ],
+  "fr-saint-nicolas-de-bourgueil": [
+   "val-de-loire-centre"
+  ],
+  "fr-saint-peray": [
+   "vallee-du-rhone-provence"
+  ],
+  "fr-saint-pourcain": [
+   "val-de-loire-centre"
+  ],
+  "fr-saint-romain-ou-saint-romain-cote-de-beaune": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-saint-romain": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-saint-sardos": [
+   "sud-ouest"
+  ],
+  "fr-saint-veran": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-sainte-croix-du-mont": [
+   "aquitaine"
+  ],
+  "fr-sainte-foy-bordeaux": [
+   "aquitaine"
+  ],
+  "fr-sainte-marie-la-blanche": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-sancerre": [
+   "val-de-loire-centre"
+  ],
+  "fr-santenay-ou-santenay-cote-de-beaune": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-santenay-premier-cru-beauregard": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-santenay-premier-cru-beaurepaire": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-santenay-premier-cru-clos-de-tavannes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-santenay-premier-cru-clos-des-mouches": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-santenay-premier-cru-clos-faubard": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-santenay-premier-cru-clos-rousseau": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-santenay-premier-cru-grand-clos-rousseau": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-santenay-premier-cru-la-comme": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-santenay-premier-cru-la-maladiere": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-santenay-premier-cru-les-gravieres-clos-de-tavannes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-santenay-premier-cru-les-gravieres": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-santenay-premier-cru-passetemps": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-santenay-premier-cru": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-santenay": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-saone-et-loire": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-saumur-champigny": [
+   "val-de-loire-centre"
+  ],
+  "fr-saumur-mousseux": [
+   "val-de-loire-centre"
+  ],
+  "fr-saumur": [
+   "val-de-loire-centre"
+  ],
+  "fr-saussignac": [
+   "aquitaine"
+  ],
+  "fr-sauternes": [
+   "aquitaine"
+  ],
+  "fr-savennieres-roche-aux-moines": [
+   "val-de-loire-centre"
+  ],
+  "fr-savennieres": [
+   "val-de-loire-centre"
+  ],
+  "fr-savigny-les-beaune-ou-savigny-les-beaune-cote-de-beaune": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-savigny-les-beaune-premier-cru-aux-clous": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-savigny-les-beaune-premier-cru-aux-fourneaux": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-savigny-les-beaune-premier-cru-aux-gravains": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-savigny-les-beaune-premier-cru-aux-guettes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-savigny-les-beaune-premier-cru-aux-serpentieres": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-savigny-les-beaune-premier-cru-basses-vergelesses": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-savigny-les-beaune-premier-cru-bataillere": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-savigny-les-beaune-premier-cru-champ-chevrey": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-savigny-les-beaune-premier-cru-la-dominode": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-savigny-les-beaune-premier-cru-les-charnieres": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-savigny-les-beaune-premier-cru-les-hauts-jarrons": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-savigny-les-beaune-premier-cru-les-hauts-marconnets": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-savigny-les-beaune-premier-cru-les-jarrons": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-savigny-les-beaune-premier-cru-les-lavieres": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-savigny-les-beaune-premier-cru-les-marconnets": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-savigny-les-beaune-premier-cru-les-narbantons": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-savigny-les-beaune-premier-cru-les-peuillets": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-savigny-les-beaune-premier-cru-les-rouvrettes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-savigny-les-beaune-premier-cru-les-talmettes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-savigny-les-beaune-premier-cru-les-vergelesses": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-savigny-les-beaune-premier-cru-petits-godeaux": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-savigny-les-beaune-premier-cru-redrescul": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-savigny-les-beaune-premier-cru": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-savigny-les-beaune": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-seyssel": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-terrasses-du-larzac": [
+   "languedoc-roussillon"
+  ],
+  "fr-touraine-amboise": [
+   "val-de-loire-centre"
+  ],
+  "fr-touraine-azay-le-rideau": [
+   "val-de-loire-centre"
+  ],
+  "fr-touraine-chenonceaux": [
+   "val-de-loire-centre"
+  ],
+  "fr-touraine-mesland": [
+   "val-de-loire-centre"
+  ],
+  "fr-touraine-noble-joue": [
+   "val-de-loire-centre"
+  ],
+  "fr-touraine-oisly": [
+   "val-de-loire-centre"
+  ],
+  "fr-touraine": [
+   "val-de-loire-centre"
+  ],
+  "fr-tursan": [
+   "sud-ouest"
+  ],
+  "fr-urfe": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-vacqueyras": [
+   "vallee-du-rhone-provence"
+  ],
+  "fr-val-de-loire": [
+   "val-de-loire-centre"
+  ],
+  "fr-valencay": [
+   "val-de-loire-centre"
+  ],
+  "fr-vallee-du-paradis": [
+   "languedoc-roussillon"
+  ],
+  "fr-vallee-du-torgan": [
+   "languedoc-roussillon"
+  ],
+  "fr-var": [
+   "vallee-du-rhone-provence"
+  ],
+  "fr-vaucluse": [
+   "vallee-du-rhone-provence"
+  ],
+  "fr-ventoux": [
+   "vallee-du-rhone-provence"
+  ],
+  "fr-vezelay": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-vicomte-d-aumelas": [
+   "languedoc-roussillon"
+  ],
+  "fr-vin-de-corse-calvi-ou-corse-calvi": [
+   "corse"
+  ],
+  "fr-vin-de-corse-coteaux-du-cap-corse-ou-corse-coteaux-du-cap-corse": [
+   "corse"
+  ],
+  "fr-vin-de-corse-ou-corse-figari": [
+   "corse"
+  ],
+  "fr-vin-de-corse-porto-vecchio-ou-corse-porto-vecchio": [
+   "corse"
+  ],
+  "fr-vin-de-corse-sartene-ou-corse-sartene": [
+   "corse"
+  ],
+  "fr-vin-de-savoie-abymes-ou-les-abymes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-vin-de-savoie-apremont": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-vin-de-savoie-arbin": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-vin-de-savoie-ayze": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-vin-de-savoie-chautagne": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-vin-de-savoie-chignin-bergeron": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-vin-de-savoie-chignin": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-vin-de-savoie-crepy": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-vin-de-savoie-cruet": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-vin-de-savoie-jongieux": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-vin-de-savoie-marignan": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-vin-de-savoie-marin": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-vin-de-savoie-montmelian": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-vin-de-savoie-ripaille": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-vin-de-savoie-saint-jean-de-la-porte": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-vin-de-savoie-saint-jeoire-prieure": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-vin-de-savoie": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-vin-des-allobroges": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-vinsobres": [
+   "vallee-du-rhone-provence"
+  ],
+  "fr-vire-clesse-complete-par-une-denomination-de-climat": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-vire-clesse": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-volnay-premier-cru-carelle-sous-la-chapelle": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-volnay-premier-cru-champans": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-volnay-premier-cru-clos-de-l-audignac": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-volnay-premier-cru-clos-de-la-barre": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-volnay-premier-cru-clos-de-la-bousse-d-or": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-volnay-premier-cru-clos-de-la-cave-des-ducs": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-volnay-premier-cru-clos-de-la-chapelle": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-volnay-premier-cru-clos-de-la-rougeotte": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-volnay-premier-cru-clos-des-60-ouvrees": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-volnay-premier-cru-clos-des-chenes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-volnay-premier-cru-clos-des-ducs": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-volnay-premier-cru-clos-du-chateau-des-ducs": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-volnay-premier-cru-clos-du-verseuil": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-volnay-premier-cru-en-chevret": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-volnay-premier-cru-fremiets-clos-de-la-rougeotte": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-volnay-premier-cru-fremiets": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-volnay-premier-cru-la-gigotte": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-volnay-premier-cru-lassolle": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-volnay-premier-cru-le-ronceret": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-volnay-premier-cru-le-village": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-volnay-premier-cru-les-angles": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-volnay-premier-cru-les-brouillards": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-volnay-premier-cru-les-caillerets": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-volnay-premier-cru-les-lurets": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-volnay-premier-cru-les-mitans": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-volnay-premier-cru-pitures-dessus": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-volnay-premier-cru-robardelle": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-volnay-premier-cru-santenots": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-volnay-premier-cru-taille-pieds": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-volnay-premier-cru": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-volnay": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-vosne-romanee-premier-cru-au-dessus-des-malconsorts": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-vosne-romanee-premier-cru-aux-brulees": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-vosne-romanee-premier-cru-aux-malconsorts": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-vosne-romanee-premier-cru-aux-raignots": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-vosne-romanee-premier-cru-clos-des-reas": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-vosne-romanee-premier-cru-cros-parantoux": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-vosne-romanee-premier-cru-en-orveaux": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-vosne-romanee-premier-cru-la-croix-rameau": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-vosne-romanee-premier-cru-les-beaux-monts": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-vosne-romanee-premier-cru-les-chaumes": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-vosne-romanee-premier-cru-les-gaudichots": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-vosne-romanee-premier-cru-les-petis-monts": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-vosne-romanee-premier-cru-les-rouges": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-vosne-romanee-premier-cru-les-suchots": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-vosne-romanee-premier-cru": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-vosne-romanee": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-vougeot-premier-cru-clos-de-la-perriere": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-vougeot-premier-cru-le-clos-blanc": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-vougeot-premier-cru-les-cras": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-vougeot-premier-cru-les-petits-vougeots": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-vougeot-premier-cru": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-vougeot": [
+   "bourgogne-beaujolais-savoie-jura"
+  ],
+  "fr-vouvray": [
+   "val-de-loire-centre"
+  ],
+  "fr-yonne": [
+   "bourgogne-beaujolais-savoie-jura"
+  ]
+ },
+ "unplaced": [
+  "fr-agenais",
+  "fr-ardeche",
+  "fr-buzet",
+  "fr-cevennes",
+  "fr-clairette-de-bellegarde",
+  "fr-collines-rhodaniennes",
+  "fr-costieres-de-nimes",
+  "fr-coteaux-du-pont-du-gard",
+  "fr-cotes-du-rhone-villages",
+  "fr-cotes-du-rhone-villages-chusclan",
+  "fr-cotes-du-rhone-villages-saint-gervais",
+  "fr-cotes-du-rhone-villages-signargues",
+  "fr-gard",
+  "fr-isere",
+  "fr-laudun",
+  "fr-lirac",
+  "fr-sable-de-camargue",
+  "fr-saint-guilhem-le-desert",
+  "fr-tavel",
+  "fr-thezac-perricard"
+ ],
+ "unplaced_note": "In Gard, Lot-et-Garonne and Isère the annex names whole 2008 cantons whose communes are not on file here; areas mostly in those cantons are left without a basin rather than guessed."
+}
