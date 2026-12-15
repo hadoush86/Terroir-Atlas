@@ -34,6 +34,16 @@ MASAF = {'url': 'https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPag
 EAMB = {'url': 'https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/',
         'publisher': 'European Commission, eAmbrosia (EU geographical indications register)'}
 
+# Values the reading inferred rather than found in the text (its own notes say so): dropped, so only stated rules show.
+INFERRED = {
+    'it-brunello-di-montalcino': [('Riserva', ('min_natural_alcohol', 'min_total_alcohol'))],
+    'it-casteggio': [('Riserva', ('wood_months', 'bottle_months'))],
+    'it-san-severo': [('Uva di Troia Riserva', ('release',))],
+    'it-colli-martani': [('Riserva', ('counted_from',))],
+    'it-lago-di-caldaro': [('classico superiore', ('min_natural_alcohol',))],
+}
+SHARE_BASIS_INFERRED = {'pt-bucelas'}
+
 COLOURS = {'white', 'red', 'rose'}
 KINDS = {'still', 'sparkling', 'semi-sparkling', 'dried-grape', 'fortified', 'sweet', 'late-harvest'}
 ROLES = {'principal', 'complementary', 'accessory'}
@@ -155,6 +165,15 @@ def main():
         wines = [w for w in (clean_wine(w) for w in it.get('wines') or []) if w]
         shares = [x for x in (clean_share(x) for x in it.get('shares') or []) if x]
         ladder = [x for x in (clean_step(x, country) for x in it.get('ladder') or []) if x]
+        for term, fields in INFERRED.get(rid, []):
+            for x in ladder:
+                if term in x['term']:
+                    for f in fields:
+                        x.pop(f, None)
+        ladder = [x for x in ladder if len(x) > 2]
+        if rid in SHARE_BASIS_INFERRED:
+            for x in shares:
+                x.pop('basis', None)
         if country == 'hu' and re.search(r'tömeg|mass', it.get('notes') or '', re.I):
             for x in ladder:  # the Hungarian single document states these as per cent by mass (tömegszázalék)
                 if 'min_total_alcohol' in x:
@@ -172,7 +191,10 @@ def main():
         if pair: rec['pairings'] = pair
         if shares: rec['shares'] = shares
         if ladder: rec['ladder'] = ladder
-        if s(it.get('notes'), 600): rec['notes'] = s(it.get('notes'), 600)
+        notes = it.get('notes') or ''
+        if rid in INFERRED or rid in SHARE_BASIS_INFERRED:  # the sentence that told of the dropped inference
+            notes = ' '.join(x for x in re.split(r'(?<=\.)\s+', notes) if not re.search(r'assum|infer', x, re.I))
+        if s(notes, 600): rec['notes'] = s(notes, 600)
         with open(os.path.join(OUT, rid + '.json'), 'w') as fh:
             json.dump(rec, fh, ensure_ascii=False, separators=(',', ':'))
         flags = ('t' if wines else '') + ('s' if shares else '') + ('l' if ladder else '') + ('p' if pair else '')
