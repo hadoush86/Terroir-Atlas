@@ -52,7 +52,10 @@ GRAPES = None
 def named_for_grape(name):
     global GRAPES
     GRAPES = GRAPES or grape_words()
-    return re.split(r"[\s'’-]+", name.lower())[0] in GRAPES  # grape-named appellations start with the variety
+    w = re.split(r"[\s'’-]+", name.lower())
+    # grape-named appellations start or end with the variety (Barbera d'Alba; Bourgogne aligoté, Romagna Albana);
+    # "rayon" (district, as in Chernomorski rayon) is also the first word of the grape Rayon d'Or
+    return w[0] in GRAPES or (w[-1] in GRAPES and w[-1] != "rayon")
 
 
 def load():
