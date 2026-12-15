@@ -27,10 +27,13 @@ SELECTION = {  # where the source does not itself tie the producer to this regio
     'cl-': 'Named on Wines of Chile\'s official Wine Regions Map for this valley.',
 }
 WIDER = 'Each one is named on the official source shown under it, but that source covers a wider area than this region, so placing them here is our own choice.'
-COLOUR_SUFFIX = re.compile(r'\s+(B|N|G|Rs|Gr|RG|Rg|b|n|g)$')
+COLOUR_SUFFIX = re.compile(r'\s+(B|N|G|Rs|Gr|RG|Rg|b|n|g)\.?$')
 NO_LINK = {'findling', 'nerello cappuccio', 'senator'}  # VIVC synonyms we could not confirm for these names
 KINDS = {'still', 'sparkling', 'semi-sparkling', 'fortified', 'sweet', 'dried-grape', 'late-harvest', 'noble-rot', 'flor', 'oxidative'}
 COLOURS = {'red', 'white', 'rose', 'orange'}
+WANT = {'B': {'blanc'}, 'N': {'noir'}, 'G': {'gris', 'rose'}, 'Gr': {'gris', 'rose'}, 'Rs': {'rose', 'rouge', 'gris'}, 'Rg': {'rouge', 'rose', 'gris'}}
+COLWORD = {'B': ['blanc', 'bianco', 'blanca', 'weiss'], 'N': ['noir', 'nero', 'tinto', 'negro'], 'G': ['gris', 'grigio'], 'Gr': ['gris', 'grigio'],
+           'Rs': ['roses', 'rose', 'rouges', 'rouge'], 'Rg': ['rouges', 'rouge', 'roses', 'rose']}
 
 GREEK = [('αυ', 'av'), ('ευ', 'ev'), ('ου', 'ou'), ('θ', 'th'), ('χ', 'ch'), ('ψ', 'ps')] + list(zip('αβγδεζηικλμνξοπρσςτυφω', 'avgdeziiklmnxoprsstyfo'))
 
@@ -137,6 +140,16 @@ def main():
                     elif not gid:
                         gid = gname.get(k) or (family(k, colour) if k not in NO_FAMILY else None)
                     if gid: break
+                m = re.search(r'\s(B|N|G|Gr|Rs|Rg|RG)\.?$', n.strip())
+                if gid and m and gidx.get(gid, {}).get('colour') not in WANT[m.group(1).capitalize()]:
+                    # the colour letter after the name ("grenache B", "pinot N") names another berry colour than the
+                    # grape found: take the variety of that colour, or leave the name unlinked (audit 15 Dec 2026)
+                    want, base = WANT[m.group(1).capitalize()], norm(n)
+                    named = [gname.get(norm(base + ' ' + w)) or local.get(norm(base + ' ' + w)) for w in COLWORD[m.group(1).capitalize()]]
+                    named = [c for c in named if c and gidx.get(c, {}).get('colour') in want]
+                    alt = list(dict.fromkeys(c for c in sorted(syn.get(base, ())) if gidx.get(c, {}).get('colour') in want))
+                    # the variety named with the colour word (Rs = roses, Rg = rouges in the French register), else one synonym
+                    gid = named[0] if named else (alt[0] if len(alt) == 1 else None)
                 return {'id': gid, 'name': nice(n)}
             note = r.get('note') or ''
             st = []
@@ -146,6 +159,10 @@ def main():
                            'kinds': [k for k in s.get('kinds') or [] if k in KINDS],
                            'grapes': [gref(g, s.get('colour')) for g in s.get('grapes') or []],
                            'grapes_rule': s.get('grapes_rule')})
+                x = st[-1]  # no colour in the source, but every grape it names is white-berried: a white wine (audit 15 Dec 2026)
+                if not x['colour'] and x['grapes'] and all(g['id'] and gidx.get(g['id'], {}).get('colour') == 'blanc' for g in x['grapes']) \
+                        and not re.search(r'(?i)ros[eéè]|rosado|rosato|roze|rouge|rosso|tinto|rot|red|schiller|clarete', s['name'] + ' ' + (s.get('name_en') or '')):
+                    x['colour'], x['colour_basis'] = 'white', 'grapes'
             mixed = bool(re.search(r'mixes its sub-headings|PDF layout', note))
             many = len(r.get('main_grapes') or []) > 20  # a long list is the full permitted list, not the main grapes
             main_g = [] if mixed or many else [gref(g) for g in r.get('main_grapes') or []]
