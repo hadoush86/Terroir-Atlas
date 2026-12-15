@@ -127,6 +127,19 @@ def regions():
             tile_of.setdefault(m, tid)
     for tid in built:  # single-region trial tiles
         tile_of.setdefault(tid, tid)
+    # Tiles on the second site (tools/tile_sites.py) are not in git, so a checkout without them would drop those regions'
+    # terrain (15 Dec 2026: a rebuild from such a checkout left 757 regions without 3D). Keep every assignment to a listed
+    # second-site tile: from the tile plan, and from the regions.json already built (members added by reuse_tiles.py).
+    ts = WEB / "tile_sites.json"
+    remote = set(json.loads(ts.read_text()).get("remote", [])) if ts.exists() else set()
+    for t in plan:
+        if t["id"] in remote:
+            for m in t["members"]:
+                tile_of.setdefault(m, t["id"])
+    prev_f = WEB / "regions.json"
+    for r in (json.loads(prev_f.read_text()) if prev_f.exists() else []):
+        if r.get("tile") in remote:
+            tile_of.setdefault(r["id"], r["tile"])
     nest_f = DATA / "derived" / "area_nesting.json"  # appellation areas lying inside a broader one (area_nesting.py)
     nest = json.loads(nest_f.read_text())["nesting"] if nest_f.exists() else {}
     out = []
