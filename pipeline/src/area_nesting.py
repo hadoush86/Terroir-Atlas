@@ -13,7 +13,9 @@ Rules:
   - only regions without a legal parent, with a boundary from official, register or scholarly municipal geodata
     (not approximate outlines), and not spirits regions
   - a container is in the same country and of the same EU type (PDO in PDO, PGI in PGI; non-EU with non-EU)
-  - containers named for a style rather than a place (Crémant de ..., Rosé de ..., ...) are not used
+  - containers named for a style or a grape rather than a place are not used (Crémant de ..., Rosé de ...,
+    Bourgogne Passe-tout-grains, Petit Chablis, Barbera d'Alba, Vermentino di Sardegna ...): a grape name is any
+    first word of the appellation that is the first word (5+ letters) of a grape display name in the atlas grape list
   - at least 90 % of the inner area must lie inside the container, and the container must be at least 1.15 times larger
   - the smallest such container is kept, so chains form (Pauillac -> Haut-Médoc -> Médoc -> Bordeaux)
 
@@ -29,7 +31,27 @@ ROOT = Path(__file__).resolve().parents[2]
 REG, DATA = ROOT / "data/regions", ROOT / "data"
 OK_TIERS = {"official", "scholarly_municipal", "register_polygon"}
 STYLE = re.compile(r"^(crémant|cremant|rosé|rose|mousseux|vin mousseux|clairette|fine|marc|eau-de-vie|pommeau|cidre|"
-                   r"vin de liqueur|vin doux|vino spumante|spumante|sekt|vin de paille)\b", re.I)
+                   r"vin de liqueur|vin doux|vino spumante|spumante|sekt|vin de paille|petit)\b|passe-tout-grains", re.I)
+
+
+def grape_words():
+    words = set()
+    for g in json.loads((DATA / "grapes" / "index.json").read_text()):
+        for n in (g.get("name"),):
+            w = re.split(r"[\s'’-]+", (n or "").lower())[0]
+            if len(w) >= 5:
+                words.add(w)
+    # grapes named after a place that is also an appellation (Bourgogne Gros, Chernomorski Briliant / Eleksir)
+    return words - {"bourgogne", "chernomorski"}
+
+
+GRAPES = None
+
+
+def named_for_grape(name):
+    global GRAPES
+    GRAPES = GRAPES or grape_words()
+    return re.split(r"[\s'’-]+", name.lower())[0] in GRAPES  # grape-named appellations start with the variety
 
 
 def load():
@@ -70,7 +92,7 @@ def main():
         best = None
         for j in tree.query(r["g"]):
             c = regs[j]
-            if j == i or c["c"] != r["c"] or c["eu"] != r["eu"] or STYLE.match(c["name"]) or c["a"] < 1.15 * r["a"]:
+            if j == i or c["c"] != r["c"] or c["eu"] != r["eu"] or STYLE.search(c["name"]) or named_for_grape(c["name"]) or c["a"] < 1.15 * r["a"]:
                 continue
             share = r["g"].intersection(c["g"]).area / r["a"]
             if share >= 0.9 and (best is None or c["a"] < regs[best[0]]["a"]):
