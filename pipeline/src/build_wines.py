@@ -64,6 +64,9 @@ def tidy_note(t):
     if not t: return None
     out, cut, head = [], False, False
     for x in re.split(r'(?<=\.)\s+', t):
+        if re.search(r'trimmed|full (single )?documents?|specs-sd|sd0|on disk', x, re.I):
+            if re.search(r'no full|not on disk|no copy|not available', x, re.I): cut = True
+            continue
         if CUT.search(x): cut = True; continue
         if HEAD.search(x): head = True; continue
         if re.search(r'PDF|layout|section \(|sub-heading|pdftotext|single document in the EU register|main-variety list|OIV-list|sd_text|official_wine_text', x, re.I): continue
