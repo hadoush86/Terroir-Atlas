@@ -13,6 +13,7 @@ import * as Fav from './favs.js';
 import { startEntry, cancelEntry, stampCode, stampYear } from './entry.js';
 import * as FX from './fx.js';
 import { isDark } from './theme.js';
+import * as Win from './immersive.js';
 
 const $ = s => document.querySelector(s);
 const app = $('#app'), canvas = $('#gl'), sheetBody = $('#sheet-body'), statusEl = $('#status');
@@ -86,6 +87,8 @@ function loop(t) {
     ctlAcc = Math.min(ctlAcc + (t - ctlLast), 100); ctlLast = t;
     while (ctlAcc >= 16.67) { if (controls.update()) state.dirty = true; ctlAcc -= 16.67; }
   }
+  const win = Win.on && state.level === 'region' && state.terrainScene;
+  if (win && Win.frame(t)) state.dirty = true;
   if (!state.dirty) { last = t; return; }
   state.dirty = false;
   const scene = state.level === 'region' && state.terrainScene ? state.terrainScene : globe?.scene;
@@ -95,7 +98,7 @@ function loop(t) {
   const tm = scene === globe?.scene ? THREE.NoToneMapping : THREE.ACESFilmicToneMapping;
   if (renderer.toneMapping !== tm) renderer.toneMapping = tm;
   renderer.render(scene, camera);
-  placeLabels();
+  if (!win) placeLabels();
   placeRegionLabels(placeCountryLabels());
   // adaptive pixel ratio: if frames are slow while interacting, step resolution down (never below 1)
   const dt = t - last; last = t;
@@ -250,6 +253,7 @@ async function initGlobe() {
 
 async function showGlobe() {
   endProfile();
+  Win.setRegion(null);
   state.level = 'globe'; state.country = null; state.region = null;
   app.className = app.className.replace(/level-\w+/, 'level-globe');
   globe?.setHighlight(null);
@@ -278,6 +282,7 @@ async function showGlobe() {
 }
 
 async function showCountry(iso) {
+  Win.setRegion(null);
   endProfile();
   state.level = 'country'; state.country = iso; state.region = null;
   app.className = app.className.replace(/level-\w+/, 'level-country');
@@ -301,6 +306,7 @@ async function showCountry(iso) {
 async function countryName(iso) { return (await getJSON('data/web/countries.json')).find(c => c.iso === iso)?.name || iso; }
 async function showRegion(id) {
   endProfile();
+  Win.setRegion(null);
   const regs = await getJSON('data/web/regions.json');
   const r = regs.find(x => x.id === id);
   if (!r) return showGlobe();
@@ -449,6 +455,8 @@ async function buildTerrainScene(tile, r, regs, keepView = false) {
     camera.position.sub(tgt).multiplyScalar(1.3).add(tgt); camera.position.y += dist * 0.25; controls.update();
     fly(end, tgt, 1500, true);
   }
+  // the window view (immersive.js) works on this scene
+  Win.setRegion({ scene, tile, mesh, st, hemi, sun, pal, sd, span, zc, r, fitDist: dist, land, country: await countryName(r.c) });
 }
 
 // ---------------------------------------------------------------- labels and accessible pins
@@ -819,6 +827,7 @@ $('#btn-filter').addEventListener('click', () => { location.hash = location.hash
 
 /** Back from a 3D terrain to the globe without a flight (filter, compare and grape pages). */
 function leaveTerrain() {
+  Win.setRegion(null);
   if (state.level !== 'region' || !controls) return;
   state.level = 'globe'; app.className = app.className.replace(/level-\w+/, 'level-globe');
   $('#toolbar').hidden = true; $('#legend').hidden = true; clearLabels(); globeLimits();
@@ -893,10 +902,14 @@ window.addEventListener('hashchange', route);
     statusEl.textContent = 'This device cannot show the 3D globe. Country and region pages still work.';
     setTimeout(() => { if (!statusEl.classList.contains('err')) statusEl.textContent = ''; }, 6000);
   }
+  if (renderer) Win.init({ renderer: () => renderer, camera, controls: () => controls, canvas, fly: (p, t, ms) => fly(p, t, ms, true),
+    onChange: () => { frameVisible(); requestRender(); },
+    onUnfold: () => { if (state.level === 'region' && state.land && !reducedMotion()) { FX.rise(state.land, 1100); requestRender(); } } });
+  $('#btn-window').addEventListener('click', () => Win.enter());
   requestAnimationFrame(loop);
   await route();
   maybeTour();
-  window.__ta = { state, camera };
+  window.__ta = { state, camera, Win };
   if ('serviceWorker' in navigator && location.protocol !== 'file:') {
     // a new release takes over on its own: the new service worker activates at once (sw.js), and this page reloads
     // when it takes control, so nobody keeps running the previous version's code until a second refresh

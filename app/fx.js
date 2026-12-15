@@ -239,13 +239,20 @@ export function stage(scene, tile, mesh, pal, span) {
   const sky = new THREE.Mesh(new THREE.SphereGeometry(span * 5, 48, 24), new THREE.ShaderMaterial({
     side: THREE.BackSide, depthWrite: false, fog: false,
     uniforms: { uZ: { value: new THREE.Color(pal.zenith) }, uH: { value: new THREE.Color(pal.horizon) }, uG: { value: new THREE.Color(pal.glow) },
-      uF: { value: new THREE.Color(pal.floor) }, uSun: { value: new THREE.Vector3() } },
+      uF: { value: new THREE.Color(pal.floor) }, uSun: { value: new THREE.Vector3() }, uStars: { value: pal.stars || 0 } },
     vertexShader: 'varying vec3 vD; void main(){ vD = position; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.); }',
-    fragmentShader: `uniform vec3 uZ, uH, uG, uF, uSun; varying vec3 vD;
+    fragmentShader: `uniform vec3 uZ, uH, uG, uF, uSun; uniform float uStars; varying vec3 vD;
+      float hs(vec3 p){ p = fract(p * .3183099 + .1); p *= 17.; return fract(p.x * p.y * p.z * (p.x + p.y + p.z)); }
       void main(){ vec3 d = normalize(vD); float y = d.y;
         vec3 c = y > 0. ? mix(uH, uZ, pow(clamp(y, 0., 1.), .55)) : mix(uH, uF, smoothstep(0., .08, -y));
         float s = max(dot(d, normalize(uSun)), 0.); c += uG * (pow(s, 6.) * .35 + pow(s, 64.) * .5) * smoothstep(-.05, .2, y + .1);
-        gl_FragColor = vec4(c, 1.); }` }));
+        if (uStars > 0. && y > 0.) { vec3 q = d * 260.; vec3 i = floor(q); float r = hs(i);
+          float st = step(.9965, r) * smoothstep(.5, .1, length(fract(q) - .5)) * (.4 + .6 * hs(i + 7.));
+          c += vec3(.92, .95, 1.) * st * uStars * smoothstep(0., .25, y); }
+        gl_FragColor = vec4(c, 1.);
+        #include <tonemapping_fragment>
+        #include <colorspace_fragment>
+      }` }));
   sky.renderOrder = -10; sky.userData.sky = true; scene.add(sky);
   scene.fog = new THREE.Fog(pal.horizon, span * 1.3, span * 5.2);
   // floor: a wide plane under the block with a soft contact shadow, fading into the haze
@@ -283,7 +290,7 @@ diffuseColor.rgb *= .86 + .14 * sin(vY / uB * 6.283 * 7.) * sin(vY / uB * 6.283 
     sh.uniforms.uB = { value: Math.max(1, span * 0.05) };
   };
   const walls = new THREE.Mesh(wg, wm); grp.add(walls);
-  return { grp, sky, base };
+  return { grp, sky, base, floor, shadow };
 }
 
 /** The terrain block rises out of the ground (scale.y 0 -> 1) with an ease-out; then onDone. */

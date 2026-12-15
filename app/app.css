@@ -423,3 +423,51 @@ details.fold > summary { color: var(--accent); letter-spacing: .01em; }
 @media (prefers-reduced-transparency: reduce) {
   #sheet, .chip, #topbar .icon-btn, #q, .badge, .legend { background: var(--glass-strong); -webkit-backdrop-filter: none; backdrop-filter: none; }
 }
+
+/* ================================================================ v10 window view (15 Dec 2026, app/immersive.js)
+   A region seen at eye level in its own light. While it is open the app's bars step aside: a slim glass rail of icons on
+   the right edge and a serif caption bottom-left. The controls fade after a few seconds without a touch; a tap brings
+   them back. */
+.window-chip { display: inline-flex; align-items: center; gap: 7px; font-weight: 600; }
+.window-chip svg { color: var(--accent); }
+@media (max-width: 520px) { .window-chip { padding-inline: 12px; } .window-chip .lbl { display: none; } }
+body.immersive #topbar, body.immersive #toolbar, body.immersive #sheet, body.immersive #legend, body.immersive #labels,
+body.immersive #clabels, body.immersive #rlabels, body.immersive #profile { display: none !important; }
+#immersive { position: absolute; inset: 0; z-index: 15; pointer-events: none; color: #fbf7ef; }
+#immersive[hidden] { display: none; }
+#immersive > * { pointer-events: auto; }
+#immersive::before { content: ''; position: absolute; inset: auto 0 0 0; height: 30%; pointer-events: none;
+  background: linear-gradient(0deg, rgba(8, 6, 4, .34), rgba(8, 6, 4, 0)); transition: opacity .8s; }
+#immersive .glass { background: rgba(18, 15, 12, .42); border: .5px solid rgba(255, 244, 222, .22);
+  -webkit-backdrop-filter: blur(26px) saturate(170%); backdrop-filter: blur(26px) saturate(170%);
+  box-shadow: inset 0 1px 0 rgba(255, 250, 238, .26), 0 14px 40px rgba(0, 0, 0, .35); }
+#immersive .rail { position: absolute; right: calc(12px + var(--safe-r)); top: 50%; transform: translateY(-50%);
+  display: flex; flex-direction: column; gap: 2px; padding: 6px; border-radius: 999px; transition: opacity .7s, transform .7s; }
+#immersive .rail button { width: 46px; height: 46px; border-radius: 50%; border: 0; background: none; color: inherit; cursor: pointer;
+  display: grid; place-items: center; }
+#immersive .rail button svg { width: 22px; height: 22px; }
+#immersive .rail button:hover { background: rgba(255, 250, 238, .14); }
+#immersive .rail button:focus-visible { outline: 2px solid #f6d58a; outline-offset: 1px; }
+#immersive .rail button[aria-pressed="true"] { color: #f6d58a; }
+#immersive .cap { position: absolute; left: calc(22px + var(--safe-l)); bottom: calc(22px + var(--safe-b)); right: 90px; pointer-events: none;
+  text-shadow: 0 1px 14px rgba(0, 0, 0, .45); transition: opacity .9s; animation: ta-cap 1.6s .5s cubic-bezier(.2, .7, .2, 1) both; }
+@keyframes ta-cap { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+#immersive .cap .eb { margin: 0 0 6px; font: 600 10.5px/1.2 -apple-system, system-ui, sans-serif; letter-spacing: .26em; text-transform: uppercase; opacity: .82; }
+#immersive .cap h2 { margin: 0; font: 400 clamp(30px, 7.4vw, 56px)/1.02 var(--serif); letter-spacing: .005em; }
+#immersive .cap .tm { margin: 8px 0 0; font-size: 13.5px; opacity: .88; font-variant-numeric: tabular-nums; letter-spacing: .02em; }
+#immersive .toast { position: absolute; left: 50%; top: calc(18px + var(--safe-t)); transform: translate(-50%, -8px); margin: 0;
+  padding: 8px 14px; border-radius: 999px; font-size: 13px; background: rgba(18, 15, 12, .5); opacity: 0; pointer-events: none;
+  -webkit-backdrop-filter: blur(20px); backdrop-filter: blur(20px); transition: opacity .3s, transform .3s; }
+#immersive .toast.on { opacity: 1; transform: translate(-50%, 0); }
+body.immersive-idle #immersive .rail { opacity: 0; transform: translate(14px, -50%); pointer-events: none; }
+body.immersive-idle #immersive .cap { opacity: .62; }
+body.immersive-idle #immersive::before { opacity: .6; }
+@media (prefers-reduced-motion: reduce) { #immersive .rail, #immersive .cap, #immersive .toast { transition: none; animation: none; } }
+
+/* unfolding a foldable: the map opens from the fold line */
+#stage.unfold #gl { animation: ta-unfold 1.05s cubic-bezier(.2, .75, .2, 1) both; }
+@keyframes ta-unfold { from { clip-path: inset(0 50% 0 50%); filter: brightness(1.6); } to { clip-path: inset(0 0 0 0); filter: none; } }
+/* half-open like a small laptop (when the browser reports the fold): the map above the fold, the details below it */
+body.stand #app { bottom: auto; height: var(--hinge); }
+body.stand #sheet { position: fixed !important; top: calc(var(--hinge) + 8px); bottom: calc(6px + var(--safe-b)); left: calc(6px + var(--safe-l));
+  right: calc(6px + var(--safe-r)); width: auto; height: auto !important; max-height: none; }
