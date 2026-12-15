@@ -371,6 +371,8 @@ export async function regionSheet(id, meta) {
   const cl = r.classification;
   const name = r.name.translit || r.name.local;
   const kids = rs.filter(x => x.parent === id), parent = r.parent ? rs.find(x => x.id === r.parent) : null;
+  // geographic nesting of official areas (not a legal parent): the broader appellation this one lies in, and those inside it
+  const me = rs.find(x => x.id === id), inside = me?.in ? rs.find(x => x.id === me.in) : null, inner = rs.filter(x => x.in === id);
   const loc = r.location || {};
   return `<h1>${esc(name)}</h1>
     <p class="sub">${r.name.translit ? esc(r.name.local) + ' · ' : r.name.en && !sameName(r.name.en, name) ? esc(r.name.en) + ' · ' : ''}${esc(levelLabel(cl, r.country))} · <a class="link" href="#/c/${esc(r.country)}">${esc(c?.name || r.country)}</a>
@@ -384,6 +386,9 @@ export async function regionSheet(id, meta) {
     ${loc.boundary_warning ? `<p class="flag">${esc(loc.boundary_warning)}</p>` : ''}
     ${parent ? `<p>Part of ${regionButton(parent)}</p>` : ''}
     ${kids.length ? `<h2>Sub-regions</h2>${kids.map(k => regionButton(k)).join('')}` : ''}
+    ${inside ? `<p>Lies within the official area of ${regionButton(inside)}</p>` : ''}
+    ${inner.length ? `<h2>Appellations within this area (${inner.length})</h2>${inner.map(k => regionButton(k)).join('')}
+      <p class="note">Found by comparing the officially delimited areas; each is a separate appellation, not a legal sub-region.</p>` : ''}
     ${cl.climats?.length ? `<h2>Premier cru climats (${cl.climats.length})</h2><p>${cl.climats.map(x => x.region ? `<a class="link" href="#/r/${esc(x.region)}">${esc(x.name)}</a>` : esc(x.name)).join(', ')}</p>
       <p class="note">Linked names have their own page with INAO's parcel boundary; the others are named in INAO's register but have no separate boundary here yet.</p>${srcList(cl.climats_sources)}` : ''}
     ${cl.tier_note ? `<p class="note expert-only">${esc(cl.tier_note)}</p>${cl.national_tier_source ? `<div class="expert-only">${srcList([cl.national_tier_source])}</div>` : ''}` : ''}

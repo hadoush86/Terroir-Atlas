@@ -127,6 +127,8 @@ def regions():
             tile_of.setdefault(m, tid)
     for tid in built:  # single-region trial tiles
         tile_of.setdefault(tid, tid)
+    nest_f = DATA / "derived" / "area_nesting.json"  # appellation areas lying inside a broader one (area_nesting.py)
+    nest = json.loads(nest_f.read_text())["nesting"] if nest_f.exists() else {}
     out = []
     for f in sorted((DATA / "regions").glob("*.json")):
         if f.name == "index.json":
@@ -140,7 +142,20 @@ def regions():
                     "eu": r["classification"].get("eu_type"), "st": r["classification"]["status"],
                     "parent": r.get("parent"), "kids": r.get("children") or [],
                     "xy": loc.get("centroid"), "bbox": loc.get("bbox"), "bsrc": loc.get("boundary_source_tier"),
-                    "tile": tile_of.get(r["id"])})
+                    "tile": tile_of.get(r["id"]), **({"in": nest[r["id"]]["within"]} if r["id"] in nest else {})})
+    # label rank on the map, per country: PDOs and national appellations before PGIs, place names before appellations
+    # named for a grape or a style (area_nesting rules), plain names before quality tiers (Supérieur, Classico, ...),
+    # then the larger area first (bbox, cos-latitude corrected)
+    import math, re, area_nesting as an
+
+    def rank_key(x):
+        b = x["bbox"]
+        area = (b[2] - b[0]) * (b[3] - b[1]) * math.cos(math.radians((b[1] + b[3]) / 2)) if b else 0
+        name = x["tr"] or x["local"]
+        tier = bool(re.search(r"\b(sup[ée]rieur|superiore|classico|riserva|villages|grand cru|premier cru|reserva)\b", name, re.I))
+        return (x["eu"] == "PGI", bool(an.STYLE.search(name)) or an.named_for_grape(name), tier, -area)
+    for i, x in enumerate(sorted(out, key=rank_key)):
+        x["rk"] = i
     (WEB / "regions.json").write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")))
     print("regions:", len(out), "with centroid:", sum(1 for x in out if x["xy"]), "with tile:", sum(1 for x in out if x["tile"]))
     return out

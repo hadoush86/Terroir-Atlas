@@ -57,10 +57,20 @@ def thumb(u):
     # Commons now returns thumbs on thumb.wikimedia.org with tracking parameters; the same file is served from upload.wikimedia.org
     return u and re.sub(r'^https://thumb\.wikimedia\.org/', 'https://upload.wikimedia.org/', u.split('?')[0])
 
+CUT = re.compile(r'saved (single-document )?text|\[\.\.\.\]|breaks? off|cut (off|short)|is cut|stops (part|in|at|inside|before)|incomplete|truncat|text ends', re.I)
+HEAD = re.compile(r'main.variety heading|main_grapes|main-grape list|heading .{0,40}empty|empty .{0,30}heading', re.I)
+
 def tidy_note(t):
     if not t: return None
-    keep = [x for x in re.split(r'(?<=\.)\s+', t) if not re.search(r'PDF|layout|section \(|sub-heading|pdftotext|single document in the EU register|main-variety list', x, re.I)]
-    t = ' '.join(keep).strip()
+    out, cut, head = [], False, False
+    for x in re.split(r'(?<=\.)\s+', t):
+        if CUT.search(x): cut = True; continue
+        if HEAD.search(x): head = True; continue
+        if re.search(r'PDF|layout|section \(|sub-heading|pdftotext|single document in the EU register|main-variety list|OIV-list|sd_text|official_wine_text', x, re.I): continue
+        out.append(x)
+    if head: out.append('The document gives no separate list of main grapes.')
+    if cut: out.append('Our copy of the document is incomplete, so some styles or grapes may be missing here.')
+    t = ' '.join(out).strip()
     return t or None
 
 def main():
@@ -102,7 +112,8 @@ def main():
                            'grapes': [gref(g) for g in s.get('grapes') or []],
                            'grapes_rule': s.get('grapes_rule')})
             mixed = bool(re.search(r'mixes its sub-headings|PDF layout', note))
-            main_g = [] if mixed else [gref(g) for g in r.get('main_grapes') or []]
+            many = len(r.get('main_grapes') or []) > 20  # a long list is the full permitted list, not the main grapes
+            main_g = [] if mixed or many else [gref(g) for g in r.get('main_grapes') or []]
             notes = [tidy_note(note)]
             if r.get('styles_omitted'):
                 notes.append(f"The specification names about {r['styles_omitted']} more styles that are not listed here.")
