@@ -1,0 +1,3982 @@
+[
+ {
+  "region_id": "it-colli-di-parma",
+  "register_id": "PDO-IT-A0292",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/33072",
+  "source_title": "Single document for Colli di Parma, EU register of geographical indications (eAmbrosia)",
+  "language": "it",
+  "styles": [
+   {
+    "name": "Colli di Parma Rosso",
+    "name_en": "Red, also lightly sparkling",
+    "colour": "red",
+    "kinds": [
+     "still",
+     "semi-sparkling"
+    ],
+    "grapes": [
+     "Barbera",
+     "Bonarda"
+    ],
+    "grapes_rule": "60-75% Barbera and 25-40% Bonarda",
+    "evidence": "Ricavato da uve Barbera e Bonarda in percentuali 60/75 e 40/25 con fermentazione naturale. Può essere anche frizzante."
+   },
+   {
+    "name": "Colli di Parma Malvasia",
+    "name_en": "White, still, lightly sparkling or sparkling, dry to sweet",
+    "colour": "white",
+    "kinds": [
+     "still",
+     "semi-sparkling",
+     "sparkling",
+     "sweet"
+    ],
+    "grapes": [
+     "Malvasia aromatica di Candia",
+     "moscato"
+    ],
+    "grapes_rule": "Malvasia aromatica di Candia, with up to 15% Moscato",
+    "evidence": "Ricavato da uve Malvasia aromatica di Candia con la possibilità di aggiunta di uve moscato max 15%; può essere anche frizzante e spumante"
+   },
+   {
+    "name": "Colli di Parma Sauvignon",
+    "name_en": "White, also lightly sparkling",
+    "colour": "white",
+    "kinds": [
+     "still",
+     "semi-sparkling"
+    ],
+    "grapes": [
+     "Sauvignon"
+    ],
+    "grapes_rule": "95% Sauvignon, up to 5% other non-aromatic white grapes",
+    "evidence": "Ricavato da uve Sauvignon al 95% con possibilità aggiunta di uve a bacca bianca non aromatiche presenti in azienda max 5%; anche frizzante"
+   },
+   {
+    "name": "Colli di Parma Sauvignon Spumante",
+    "name_en": "Sparkling white, brut nature to demi-sec",
+    "colour": "white",
+    "kinds": [
+     "sparkling"
+    ],
+    "grapes": [
+     "Sauvignon"
+    ],
+    "grapes_rule": "95% Sauvignon, up to 5% other non-aromatic white grapes",
+    "evidence": "Ricavato da uve Sauvignon al 95% ... da brut nature a semi-dec, con retrogusto amarognolo, armonico; perlage fine e persistente."
+   },
+   {
+    "name": "Colli di Parma Chardonnay",
+    "name_en": "White, still, lightly sparkling or sparkling",
+    "colour": "white",
+    "kinds": [
+     "still",
+     "semi-sparkling",
+     "sparkling"
+    ],
+    "grapes": [
+     "Chardonnay"
+    ],
+    "grapes_rule": "95% Chardonnay, up to 5% other non-aromatic white grapes",
+    "evidence": "Ricavato da uve Chardonnay al 95% con possibilità di aggiunta di uve a bacca bianca non aromatiche presenti in azienda max 5%; anche frizzante e spumante."
+   },
+   {
+    "name": "Colli di Parma Pinot Bianco",
+    "name_en": "White, still, lightly sparkling or sparkling",
+    "colour": "white",
+    "kinds": [
+     "still",
+     "semi-sparkling",
+     "sparkling"
+    ],
+    "grapes": [
+     "Pinot bianco"
+    ],
+    "grapes_rule": "95% Pinot Bianco, up to 5% other non-aromatic white grapes",
+    "evidence": "Ricavato da uve Pinot bianco al 95% con possibilità di aggiunta di uve a bacca bianca non aromatiche presenti in azienda max 5%; anche frizzante e spumante."
+   },
+   {
+    "name": "Colli di Parma Pinot Grigio",
+    "name_en": "White",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Pinot grigio"
+    ],
+    "grapes_rule": "95% Pinot Grigio, up to 5% other non-aromatic white grapes",
+    "evidence": "Ricavato da uve Pinot grigio al 95% con possibilità di aggiunta di uve a bacca bianca non aromatiche presenti in azienda max 5%"
+   },
+   {
+    "name": "Colli di Parma Spumante",
+    "name_en": "Sparkling, straw-yellow to pale pink, brut nature to demi-sec",
+    "colour": null,
+    "kinds": [
+     "sparkling"
+    ],
+    "grapes": [
+     "Pinot Nero",
+     "Chardonnay",
+     "Pinot Bianco"
+    ],
+    "grapes_rule": "Pinot Nero, Chardonnay and Pinot Bianco, alone or together in any proportion",
+    "evidence": "Ricavato da uve aziendali da sole o congiuntamente nelle percentuali da 0% a 100% di Pinot Nero, Chardonnay e Pinot Bianco; colore da paglierino a rosato"
+   },
+   {
+    "name": "Colli di Parma Pinot Nero",
+    "name_en": "Red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Pinot nero"
+    ],
+    "grapes_rule": "85-100% Pinot Nero, up to 15% other black grapes except Lambrusco",
+    "evidence": "Ricavato da uve Pinot nero con percentuale da 85% a 100% con eventuale aggiunta di max 15% di uve nere con esclusione del Lambrusco."
+   },
+   {
+    "name": "Colli di Parma Merlot",
+    "name_en": "Red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Merlot"
+    ],
+    "grapes_rule": "85-100% Merlot, up to 15% other black grapes except Lambrusco",
+    "evidence": "Ricavato da uve Merlot con percentuale da 85% a 100% con eventuale aggiunta di max 15% di uve nere con esclusione del Lambrusco."
+   }
+  ],
+  "main_grapes": [],
+  "styles_omitted": 0,
+  "note": "Colli di Parma makes a Barbera–Bonarda red, an aromatic Malvasia from dry to sweet, a white-to-pale-pink sparkling blend and a range of single-variety wines, several of them also lightly sparkling or sparkling. The list of wines described here may not be complete, and the main grape varieties are not given here."
+ },
+ {
+  "region_id": "it-colli-di-salerno",
+  "register_id": "PGI-IT-A0255",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/26655",
+  "source_title": "Single document for Colli di Salerno, EU register of geographical indications (eAmbrosia)",
+  "language": "it",
+  "styles": [
+   {
+    "name": "Colli di Salerno Bianco",
+    "name_en": "White, also lightly sparkling or off-dry",
+    "colour": "white",
+    "kinds": [
+     "still",
+     "semi-sparkling"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "I vini bianchi rossi e rosati possono essere prodotti anche nella versione frizzante e amabile"
+   },
+   {
+    "name": "Colli di Salerno Rosato",
+    "name_en": "Rosé, also lightly sparkling or off-dry",
+    "colour": "rose",
+    "kinds": [
+     "still",
+     "semi-sparkling"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "I vini bianchi rossi e rosati possono essere prodotti anche nella versione frizzante e amabile ... rosa tenue più o meno intenso"
+   },
+   {
+    "name": "Colli di Salerno Rosso",
+    "name_en": "Red, also lightly sparkling or off-dry",
+    "colour": "red",
+    "kinds": [
+     "still",
+     "semi-sparkling"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "I vini bianchi rossi e rosati possono essere prodotti anche nella versione frizzante e amabile ... rosso rubino più o meno intenso."
+   },
+   {
+    "name": "Colli di Salerno Rosso Novello",
+    "name_en": "Young red (novello)",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "i bianchi e i rossi anche nella versione passito ed i rossi anche novello."
+   },
+   {
+    "name": "Colli di Salerno Passito Bianco",
+    "name_en": "White from dried grapes",
+    "colour": "white",
+    "kinds": [
+     "still",
+     "dried-grape"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "i bianchi e i rossi anche nella versione passito"
+   },
+   {
+    "name": "Colli di Salerno Passito Rosso",
+    "name_en": "Red from dried grapes",
+    "colour": "red",
+    "kinds": [
+     "still",
+     "dried-grape"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "i bianchi e i rossi anche nella versione passito"
+   }
+  ],
+  "main_grapes": [
+   "BOMBINO BIANCO B.",
+   "Biancolella B",
+   "ASPRINIO BIANCO",
+   "Forastera B",
+   "FIANO B.",
+   "FALANGHINA B.",
+   "Greco B",
+   "Coda di Volpe Bianca B",
+   "CESANESE COMUNE N",
+   "MOSCATO BIANCO B.",
+   "Montonico Bianco B",
+   "Malvasia N",
+   "Malvasia Bianca B",
+   "Sciascinoso N",
+   "TREBBIANO TOSCANO",
+   "PIEDIROSSO N.",
+   "Verdeca",
+   "Sangiovese",
+   "Primitivo",
+   "Montepulciano",
+   "Merlot",
+   "Cabernet sauvignon",
+   "Barbera",
+   "Aleatico",
+   "Aglianicone",
+   "Aglianico"
+  ],
+  "styles_omitted": 0,
+  "note": "Colli di Salerno is a regional wine from the whole province of Salerno, made as white, rosé and red, from dry to sweet, also lightly sparkling or off-dry, plus passito whites and reds and a novello red. Wines may also be labelled Aglianico, Barbera, Coda di Volpe, Falanghina, Fiano, Greco, Moscato, Piedirosso, Primitivo or Sciascinoso, but the share of the named grape, and the grapes in the blended wines, are not stated."
+ },
+ {
+  "region_id": "it-colli-di-scandiano-e-di-canossa",
+  "register_id": "PDO-IT-A0305",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/22751",
+  "source_title": "Single document for Colli di Scandiano e di Canossa, EU register of geographical indications (eAmbrosia)",
+  "language": "it",
+  "styles": [
+   {
+    "name": "Colli di Scandiano e di Canossa Bianco",
+    "name_en": "White",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "tipologie: Sauvignon, Pinot, Chardonnay, Malvasia, Spergola, Lambrusco, ... Cabernet Sauvignon, rosso, bianco e bianco classico. ... Da secco a dolce."
+   },
+   {
+    "name": "Colli di Scandiano e di Canossa Bianco Classico",
+    "name_en": "White, Classico",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "tipologie: Sauvignon, Pinot, Chardonnay, Malvasia, Spergola, Lambrusco, ... Cabernet Sauvignon, rosso, bianco e bianco classico."
+   },
+   {
+    "name": "Colli di Scandiano e di Canossa Rosso",
+    "name_en": "Red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "tipologie: Sauvignon, Pinot, Chardonnay, Malvasia, Spergola, Lambrusco, ... Cabernet Sauvignon, rosso, bianco e bianco classico."
+   },
+   {
+    "name": "Colli di Scandiano e di Canossa Novello",
+    "name_en": "Young red (novello)",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Nelle tipologie novello il colore è rosso, il profumo è vinoso con sentori tipici della macerazione carbonica delle uve, a volte vivace."
+   },
+   {
+    "name": "Colli di Scandiano e di Canossa Frizzante",
+    "name_en": "Lightly sparkling, white or red, dry to sweet",
+    "colour": null,
+    "kinds": [
+     "semi-sparkling"
+    ],
+    "grapes": [
+     "Sauvignon",
+     "Pinot",
+     "Chardonnay",
+     "Malvasia",
+     "Spergola",
+     "Lambrusco",
+     "Lambrusco Montericco",
+     "Lambrusco Grasparossa",
+     "Malbo Gentile",
+     "Marzemino"
+    ],
+    "grapes_rule": null,
+    "evidence": "ottenuti ricorrendo esclusivamente alla pratica della rifermentazione naturale. Spuma vivace ed evanescente ... Da secco a dolce."
+   },
+   {
+    "name": "Colli di Scandiano e di Canossa Spumante",
+    "name_en": "Sparkling, mostly white (Pinot may be pink), dry to sweet",
+    "colour": null,
+    "kinds": [
+     "sparkling"
+    ],
+    "grapes": [
+     "Pinot",
+     "Chardonnay",
+     "Malvasia",
+     "Spergola"
+    ],
+    "grapes_rule": null,
+    "evidence": "Le diverse tipologie Pinot, Chardonnay, Malvasia, Spergola e bianco spumante presentano tutte spuma fine e persistente"
+   },
+   {
+    "name": "Colli di Scandiano e di Canossa Passito",
+    "name_en": "Sweet wine from dried grapes, white, rosé or red",
+    "colour": null,
+    "kinds": [
+     "still",
+     "dried-grape",
+     "sweet"
+    ],
+    "grapes": [
+     "Sauvignon",
+     "Spergola",
+     "Malvasia",
+     "Malbo Gentile",
+     "Marzemino"
+    ],
+    "grapes_rule": null,
+    "evidence": "Le tipologie Sauvignon, Spergola e Malvasia presentano un colore giallo dorato ... Malbo Gentile e Marzemino, di colore rosato o rosso"
+   },
+   {
+    "name": "Colli di Scandiano e di Canossa Mosto di uve parzialmente fermentato",
+    "name_en": "Partially fermented grape must, sweet and low in alcohol",
+    "colour": null,
+    "kinds": [
+     "sweet"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "si estrinsecano principalmente in una ridotta gradazione alcolica, una buona freschezza ... Dal caratteristico gusto dolce."
+   }
+  ],
+  "main_grapes": [
+   "CABERNET SAUVIGNON N.",
+   "ANCELLOTTA N.",
+   "CROATINA N.",
+   "Chardonnay",
+   "MERLOT N.",
+   "MARZEMINO N.",
+   "MALVASIA DI CANDIA AROMATICA B",
+   "MALVASIA BIANCA DI CANDIA",
+   "MALBO GENTILE N.",
+   "LAMBRUSCO SALAMINO N.",
+   "LAMBRUSCO MONTERICCO N.",
+   "LAMBRUSCO MARANI N.",
+   "LAMBRUSCO MAESTRI N.",
+   "LAMBRUSCO GRASPAROSSA N.",
+   "SPERGOLA B.",
+   "SGAVETTA N.",
+   "SAUVIGNON B.",
+   "SANGIOVESE N.",
+   "TREBBIANO ROMAGNOLO B.",
+   "PINOT NERO N.",
+   "PINOT GRIGIO G.",
+   "PINOT BIANCO B."
+  ],
+  "styles_omitted": 0,
+  "note": "Colli di Scandiano e di Canossa covers white (also Classico), red and novello wines, lightly sparkling and sparkling wines made only by natural refermentation, sweet wines from dried grapes and a sweet partially fermented must, ranging from dry to sweet. Most wines may also carry a grape name, such as Sauvignon, Pinot, Chardonnay, Malvasia, Spergola, Lambrusco, Lambrusco Montericco, Lambrusco Grasparossa, Malbo Gentile, Marzemino or Cabernet Sauvignon, but the share of the named grape, and the grapes used for the blended wines, are not stated."
+ },
+ {
+  "region_id": "it-colli-etruschi-viterbesi",
+  "register_id": "PDO-IT-A0703",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/25456",
+  "source_title": "Single document for Colli Etruschi Viterbesi, EU register of geographical indications (eAmbrosia)",
+  "language": "it",
+  "styles": [
+   {
+    "name": "Colli Etruschi Viterbesi Bianco",
+    "name_en": "White, dry or off-dry, also lightly sparkling",
+    "colour": "white",
+    "kinds": [
+     "still",
+     "semi-sparkling"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Vino bianco (anche amabile e frizzante) ... Sapore: secco o amabile, armonico, caratteristico"
+   },
+   {
+    "name": "Colli Etruschi Viterbesi Procanico",
+    "name_en": "White, also lightly sparkling",
+    "colour": "white",
+    "kinds": [
+     "still",
+     "semi-sparkling"
+    ],
+    "grapes": [
+     "Procanico"
+    ],
+    "grapes_rule": null,
+    "evidence": "con la speficica del vitigno “Procanico” (anche frizzante) ... tendente al chiaro nella tipologia “Procanico”"
+   },
+   {
+    "name": "Colli Etruschi Viterbesi Grechetto",
+    "name_en": "White, also lightly sparkling",
+    "colour": "white",
+    "kinds": [
+     "still",
+     "semi-sparkling"
+    ],
+    "grapes": [
+     "Grechetto"
+    ],
+    "grapes_rule": null,
+    "evidence": "“Grechetto” (anche frizzante) ... secco, vellutato, fruttato, caratteristico, talvolta con retrogusto leggermente amarognolo nella tipologia “Grechetto”"
+   },
+   {
+    "name": "Colli Etruschi Viterbesi Rossetto",
+    "name_en": "White, dry or off-dry",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Rossetto"
+    ],
+    "grapes_rule": null,
+    "evidence": "Vino bianco con la speficica del vitigno “Rossetto” (anche amabile) ... finemente aromatico nella tipologia “Rossetto”"
+   },
+   {
+    "name": "Colli Etruschi Viterbesi Moscatello",
+    "name_en": "Aromatic white, dry or off-dry, also lightly sparkling",
+    "colour": "white",
+    "kinds": [
+     "still",
+     "semi-sparkling"
+    ],
+    "grapes": [
+     "Moscatello"
+    ],
+    "grapes_rule": null,
+    "evidence": "“Moscatello” (anche amabile, frizzante e passito) ... profumo caratteristico dell'uva moscato, con sentore muschiato"
+   },
+   {
+    "name": "Colli Etruschi Viterbesi Moscatello Passito",
+    "name_en": "Amber white from dried grapes",
+    "colour": "white",
+    "kinds": [
+     "still",
+     "dried-grape"
+    ],
+    "grapes": [
+     "Moscatello"
+    ],
+    "grapes_rule": null,
+    "evidence": "tendente all'ambrato più o meno intenso nella tipologia “Moscatello” passito"
+   },
+   {
+    "name": "Colli Etruschi Viterbesi Rosso",
+    "name_en": "Red, dry or off-dry, also lightly sparkling",
+    "colour": "red",
+    "kinds": [
+     "still",
+     "semi-sparkling"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Vino rosso (anche amabile, frizzante e novello) ... Sapore: secco o amabile, pieno, armonico"
+   },
+   {
+    "name": "Colli Etruschi Viterbesi Rosso Novello",
+    "name_en": "Young red (novello)",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "fresco, equilibrato, rotondo e talvolta vivace nella tipologia “novello”"
+   },
+   {
+    "name": "Colli Etruschi Viterbesi Sangiovese",
+    "name_en": "Red, dry or off-dry, also lightly sparkling",
+    "colour": "red",
+    "kinds": [
+     "still",
+     "semi-sparkling"
+    ],
+    "grapes": [
+     "Sangiovese"
+    ],
+    "grapes_rule": null,
+    "evidence": "con la specifica del vitigno “Sangiovese” (anche amabile e frizzante) ... con buona struttura e persistenza nella tipologia “Sangiovese”"
+   },
+   {
+    "name": "Colli Etruschi Viterbesi Greghetto",
+    "name_en": "Red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Greghetto"
+    ],
+    "grapes_rule": null,
+    "evidence": "Vino rosso con la specifica del vitigno “Greghetto” ... secco, sapido, armonico, persistente nella tipologia “Greghetto”"
+   },
+   {
+    "name": "Colli Etruschi Viterbesi Violone",
+    "name_en": "Red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Violone"
+    ],
+    "grapes_rule": null,
+    "evidence": "con retrogusto di marasca nella tipologia “Violone”"
+   },
+   {
+    "name": "Colli Etruschi Viterbesi Canaiolo",
+    "name_en": "Red, dry or off-dry",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Canaiolo"
+    ],
+    "grapes_rule": null,
+    "evidence": "“Canaiolo” (anche amabile) ... più o meno tannico, nella tipologia “Violone” e “Canaiolo”"
+   },
+   {
+    "name": "Colli Etruschi Viterbesi Merlot",
+    "name_en": "Red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Merlot"
+    ],
+    "grapes_rule": null,
+    "evidence": "morbido, giustamente tannico, con leggero retrogusto erbaceo nella tipologia “Merlot”"
+   },
+   {
+    "name": "Colli Etruschi Viterbesi Rosato",
+    "name_en": "Rosé, dry or off-dry, also lightly sparkling",
+    "colour": "rose",
+    "kinds": [
+     "still",
+     "semi-sparkling"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Vino rosato (anche amabile e frizzante) ... Colore: rosa più o meno intenso talvolta con riflessi violacei"
+   },
+   {
+    "name": "Colli Etruschi Viterbesi Sangiovese Rosato",
+    "name_en": "Rosé, dry or off-dry, also lightly sparkling",
+    "colour": "rose",
+    "kinds": [
+     "still",
+     "semi-sparkling"
+    ],
+    "grapes": [
+     "Sangiovese"
+    ],
+    "grapes_rule": null,
+    "evidence": "con la specifica del vitigno “Sangiovese” rosato (anche amabile e frizzante)"
+   }
+  ],
+  "main_grapes": [
+   "Canaiolo nero n.",
+   "GRECHETTO B.",
+   "Grechetto Rosso N",
+   "MOSCATO BIANCO B.",
+   "MONTEPULCIANO N.",
+   "MERLOT N.",
+   "MALVASIA DEL LAZIO B.",
+   "MALVASIA BIANCA LUNGA B.",
+   "SANGIOVESE N.",
+   "TREBBIANO TOSCANO",
+   "TREBBIANO GIALLO B."
+  ],
+  "styles_omitted": 0,
+  "note": "Colli Etruschi Viterbesi, also sold as Tuscia, comes from the volcanic hills of northern Lazio around Viterbo. It covers white, red and rosé blends, a novello red, a Moscatello passito and wines named after local grapes such as Procanico, Grechetto, Rossetto, Moscatello, Greghetto, Violone and Canaiolo. The share of the named grape, and the grapes in the blended wines, are not stated."
+ },
+ {
+  "region_id": "it-colli-euganei-fior-d-arancio",
+  "register_id": "PDO-IT-A0455",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/22376",
+  "source_title": "Single document for Colli Euganei Fior d'Arancio, EU register of geographical indications (eAmbrosia)",
+  "language": "it",
+  "styles": [
+   {
+    "name": "Colli Euganei Fior d'Arancio",
+    "name_en": "Aromatic white, dry to sweet",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Sono caratterizzati da un colore paglierino più o meno intenso ... L’odore è aromatico, complesso. Il sapore da secco a dolce nella versione fermo"
+   },
+   {
+    "name": "Colli Euganei Fior d'Arancio Spumante",
+    "name_en": "Sweet aromatic sparkling white",
+    "colour": "white",
+    "kinds": [
+     "sparkling",
+     "sweet"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "anche nelle versioni spumante e passito ... dolce nella versione spumante e passito."
+   },
+   {
+    "name": "Colli Euganei Fior d'Arancio Passito",
+    "name_en": "Sweet white from dried grapes",
+    "colour": "white",
+    "kinds": [
+     "still",
+     "dried-grape",
+     "sweet"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "da giallo paglierino e giallo dorato, talvolta ambrato, nella versione passito ... dolce nella versione spumante e passito."
+   }
+  ],
+  "main_grapes": [
+   "MOSCATO GIALLO"
+  ],
+  "styles_omitted": 0,
+  "note": "Colli Euganei Fior d'Arancio, also sold as Fior d'Arancio Colli Euganei, is an aromatic white from the volcanic Euganean Hills near Padua, made still (dry to sweet), as a sweet sparkling wine and as a sweet passito. Moscato Giallo is the only main grape, but its required share is not stated. Depending on soil and exposure the wines show citrus, peach, banana, pineapple, wisteria, rose, linden and honey notes."
+ },
+ {
+  "region_id": "it-colli-euganei",
+  "register_id": "PDO-IT-A0454",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/22368",
+  "source_title": "Single document for Colli Euganei, EU register of geographical indications (eAmbrosia)",
+  "language": "it",
+  "styles": [
+   {
+    "name": "Colli Euganei Bianco",
+    "name_en": "White, dry to off-dry, also lightly sparkling or sparkling",
+    "colour": "white",
+    "kinds": [
+     "still",
+     "semi-sparkling",
+     "sparkling"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "I vini bianchi della denominazione, taluni in versione frizzante e/o spumante ... il sapore da secco ad abboccato, talvolta anche amabile o dolce"
+   },
+   {
+    "name": "Colli Euganei Rosso",
+    "name_en": "Red, dry to off-dry",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "I vini rossi sono caratterizzati da un colore rosso rubino più o meno intenso con riflessi violacei ... il sapore può essere da secco ad abboccato, di corpo"
+   },
+   {
+    "name": "Colli Euganei Rosso Riserva",
+    "name_en": "Red, Riserva",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Raboso, Rosso, Cabernet, Cabernet franc, Carménère, Cabernet Sauvignon, Merlot, tutti anche in versione riserva"
+   },
+   {
+    "name": "Colli Euganei Moscato",
+    "name_en": "Aromatic white, dry to sweet",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Moscato bianco",
+     "Moscato giallo"
+    ],
+    "grapes_rule": null,
+    "evidence": "Moscato ... il profumo intenso, caratteristico; il sapore da secco a dolce, caratteristico."
+   },
+   {
+    "name": "Colli Euganei Moscato Spumante",
+    "name_en": "Sweet aromatic sparkling white",
+    "colour": "white",
+    "kinds": [
+     "sparkling",
+     "sweet"
+    ],
+    "grapes": [
+     "Moscato"
+    ],
+    "grapes_rule": null,
+    "evidence": "Nella versione spumante, il sapore può essere da brut nature a dry, mentre nel Moscato spumante é dolce."
+   },
+   {
+    "name": "Colli Euganei Serprino",
+    "name_en": "White",
+    "colour": "white",
+    "kinds": [
+     "still",
+     "semi-sparkling"
+    ],
+    "grapes": [
+     "Glera"
+    ],
+    "grapes_rule": "Made from Glera",
+    "evidence": "Serprino (da Glera), Raboso veronese, Raboso piave."
+   },
+   {
+    "name": "Colli Euganei Tai",
+    "name_en": "White",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Tai"
+    ],
+    "grapes_rule": null,
+    "evidence": "Bianco, Serprino, Tai, Chardonnay, Pinello, Moscato spumante, Garganega, Sauvignon, Manzoni bianco, Pinot bianco."
+   },
+   {
+    "name": "Colli Euganei Garganega",
+    "name_en": "White",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Garganega"
+    ],
+    "grapes_rule": null,
+    "evidence": "Bianco, Serprino, Tai, Chardonnay, Pinello, Moscato spumante, Garganega, Sauvignon, Manzoni bianco, Pinot bianco."
+   },
+   {
+    "name": "Colli Euganei Pinello",
+    "name_en": "White",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Pinella"
+    ],
+    "grapes_rule": null,
+    "evidence": "Bianco, Serprino, Tai, Chardonnay, Pinello, Moscato spumante, Garganega, Sauvignon, Manzoni bianco, Pinot bianco."
+   },
+   {
+    "name": "Colli Euganei Chardonnay",
+    "name_en": "White",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Chardonnay"
+    ],
+    "grapes_rule": null,
+    "evidence": "Bianco, Serprino, Tai, Chardonnay, Pinello, Moscato spumante, Garganega, Sauvignon, Manzoni bianco, Pinot bianco."
+   },
+   {
+    "name": "Colli Euganei Pinot bianco",
+    "name_en": "White",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Pinot bianco"
+    ],
+    "grapes_rule": null,
+    "evidence": "Bianco, Serprino, Tai, Chardonnay, Pinello, Moscato spumante, Garganega, Sauvignon, Manzoni bianco, Pinot bianco."
+   },
+   {
+    "name": "Colli Euganei Sauvignon",
+    "name_en": "White",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Sauvignon"
+    ],
+    "grapes_rule": null,
+    "evidence": "Bianco, Serprino, Tai, Chardonnay, Pinello, Moscato spumante, Garganega, Sauvignon, Manzoni bianco, Pinot bianco."
+   },
+   {
+    "name": "Colli Euganei Manzoni bianco",
+    "name_en": "White",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Manzoni bianco"
+    ],
+    "grapes_rule": null,
+    "evidence": "Bianco, Serprino, Tai, Chardonnay, Pinello, Moscato spumante, Garganega, Sauvignon, Manzoni bianco, Pinot bianco."
+   },
+   {
+    "name": "Colli Euganei Raboso",
+    "name_en": "Red, also Riserva",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Raboso piave",
+     "Raboso veronese"
+    ],
+    "grapes_rule": null,
+    "evidence": "Raboso, Rosso, Cabernet, ... Merlot, tutti anche in versione riserva ... Raboso piave, Raboso veronese"
+   },
+   {
+    "name": "Colli Euganei Merlot",
+    "name_en": "Red, also Riserva",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Merlot"
+    ],
+    "grapes_rule": null,
+    "evidence": "Raboso, Rosso, Cabernet, Cabernet franc, Carménère, Cabernet Sauvignon, Merlot, tutti anche in versione riserva; Merlot novello."
+   }
+  ],
+  "main_grapes": [
+   "CABERNET SAUVIGNON N.",
+   "CABERNET FRANC N.",
+   "GARGANEGA B.",
+   "Chardonnay",
+   "CARMENERE N.",
+   "MOSCATO GIALLO",
+   "MOSCATO BIANCO B.",
+   "MERLOT N.",
+   "MANZONI BIANCO B.",
+   "SAUVIGNON B.",
+   "Tocai Friulano B",
+   "RABOSO VERONESE N.",
+   "Raboso Piave N",
+   "PINOT BIANCO B.",
+   "Pinella B"
+  ],
+  "styles_omitted": 11,
+  "note": "Colli Euganei, from the volcanic hills south-west of Padua, makes many whites (some lightly sparkling or sparkling, from brut nature to sweet), an aromatic Moscato, and reds that range from dry to off-dry. The wines left out here are Cabernet, Cabernet Franc, Carménère, Cabernet Sauvignon and Merlot Novello, and the Riserva versions of the varietal reds. The share of the named grape in varietal wines, the grapes in the blended white and red, and the Riserva ageing period are not stated."
+ },
+ {
+  "region_id": "it-colli-lanuvini",
+  "register_id": "PDO-IT-A0704",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/25303",
+  "source_title": "Single document for Colli Lanuvini, EU register of geographical indications (eAmbrosia)",
+  "language": "it",
+  "styles": [
+   {
+    "name": "Colli Lanuvini Bianco",
+    "name_en": "White, dry or off-dry",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Vino bianco, anche superiore e spumante ... Sapore: secco (o amabile), sapido di giusto corpo armonico"
+   },
+   {
+    "name": "Colli Lanuvini Bianco Superiore",
+    "name_en": "White, Superiore, with a hint of wood",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "vellutato con sentore di legno nella tipologia “superiore”"
+   },
+   {
+    "name": "Colli Lanuvini Bianco Spumante",
+    "name_en": "Sparkling white, dry to sweet",
+    "colour": "white",
+    "kinds": [
+     "sparkling"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "secco o abboccato o amabile o dolce nella tipologia “spumante” Spuma: fine e persistente nella tipologia “spumante”"
+   },
+   {
+    "name": "Colli Lanuvini Rosso",
+    "name_en": "Red, dry or off-dry",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Vino rosso, anche superiore e riserva ... Sapore: secco (o amabile), sapido di giusto corpo armonico, vellutato"
+   },
+   {
+    "name": "Colli Lanuvini Rosso Superiore",
+    "name_en": "Red, Superiore, with a hint of wood",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "con sentori di legno nella tipologia “superiore” e “riserva”."
+   },
+   {
+    "name": "Colli Lanuvini Rosso Riserva",
+    "name_en": "Red, aged at least 24 months (at least 6 in bottle)",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Colli Lanuvini Riserva ... Periodo di invecchiamento minimo di mesi 24, di cui almeno 6 in bottiglia"
+   }
+  ],
+  "main_grapes": [
+   "VERDICCHIO BIANCO B.",
+   "MONTEPULCIANO N.",
+   "MERLOT N.",
+   "MALVASIA DEL LAZIO B.",
+   "MALVASIA BIANCA DI CANDIA",
+   "SANGIOVESE N.",
+   "TREBBIANO TOSCANO",
+   "TREBBIANO GIALLO B."
+  ],
+  "styles_omitted": 0,
+  "note": "Colli Lanuvini comes from the volcanic western slopes of the Alban Hills, around Genzano and Lanuvio south of Rome. It makes a white (also Superiore and sparkling) and a red (also Superiore and Riserva). Which of the main grapes go into the white and the red, and in what share, is not stated."
+ },
+ {
+  "region_id": "it-colli-maceratesi",
+  "register_id": "PDO-IT-A0443",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/24892",
+  "source_title": "Single document for Colli Maceratesi, EU register of geographical indications (eAmbrosia)",
+  "language": "it",
+  "styles": [
+   {
+    "name": "Colli Maceratesi bianco",
+    "name_en": "Dry white",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "I vini Colli Maceratesi bianco DOP presentano colore giallo paglierino tenue, odore delicato, gradevole, sapore secco e armonico."
+   },
+   {
+    "name": "Colli Maceratesi bianco passito",
+    "name_en": "Sweet white from dried grapes",
+    "colour": "white",
+    "kinds": [
+     "still",
+     "dried-grape",
+     "sweet"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "colore paglierino – ambrato più o meno carico, odore caratteristico dell'appassimento, etereo, intenso, sapore dolce, armonico, vellutato."
+   },
+   {
+    "name": "Colli Maceratesi bianco spumante",
+    "name_en": "Dry sparkling white",
+    "colour": "white",
+    "kinds": [
+     "sparkling"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "colore giallo paglierino tenue, odore gradevole, lievemente fruttato, sapore asciutto, gradevolmente acidulo, spuma fine e persistente."
+   },
+   {
+    "name": "Colli Maceratesi Ribona",
+    "name_en": "Dry white",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Ribona"
+    ],
+    "grapes_rule": null,
+    "evidence": "I vini DOP Colli Maceratesi Ribona presentano colore giallo paglierino con riflessi dorati, odore caratteristico, gradevole, sapore secco, sapido e armonico."
+   },
+   {
+    "name": "Colli Maceratesi Ribona passito",
+    "name_en": "Sweet white from dried grapes",
+    "colour": "white",
+    "kinds": [
+     "still",
+     "dried-grape",
+     "sweet"
+    ],
+    "grapes": [
+     "Ribona"
+    ],
+    "grapes_rule": null,
+    "evidence": "Colli Maceratesi Ribona passito, presentano colore paglierino – ambrato più o meno carico ... sapore dolce, armonico, vellutato."
+   },
+   {
+    "name": "Colli Maceratesi Ribona spumante",
+    "name_en": "Dry sparkling white",
+    "colour": "white",
+    "kinds": [
+     "sparkling"
+    ],
+    "grapes": [
+     "Ribona"
+    ],
+    "grapes_rule": null,
+    "evidence": "Colli Maceratesi Ribona spumante presentano colore giallo paglierino tenue ... sapore asciutto, gradevolmente acidulo, spuma fine e persistente"
+   },
+   {
+    "name": "Colli Maceratesi Rosso",
+    "name_en": "Dry red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "I vini DOP Colli Maceratesi Rosso presentano colore rosso rubino, odore caratteristico, intenso, sapore secco, armonico."
+   },
+   {
+    "name": "Colli Maceratesi Rosso novello",
+    "name_en": "Young red (novello)",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Colli Maceratesi Rosso novello presentano colore rosso rubino, odore fragrante, fine caratteristico, sapore morbido, armonico, vellutato."
+   },
+   {
+    "name": "Colli Maceratesi Rosso riserva",
+    "name_en": "Red, Riserva",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Colli Maceratesi Rosso riserva presentano colore rosso rubino tendente al granato con l'invecchiamento, odore gradevole, complesso, leggermente etereo"
+   },
+   {
+    "name": "Colli Maceratesi Sangiovese",
+    "name_en": "Dry red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Sangiovese"
+    ],
+    "grapes_rule": null,
+    "evidence": "I vini DOP Colli Maceratesi Sangiovese presentano colore rosso rubino, odore caratteristico, intenso, sapore secco, armonico."
+   }
+  ],
+  "main_grapes": [
+   "Vernaccia Nera N",
+   "VERDICCHIO BIANCO B.",
+   "CABERNET SAUVIGNON N.",
+   "CABERNET FRANC N.",
+   "GRECHETTO B.",
+   "Incrocio Bruni 54 B",
+   "CILIEGIOLO N.",
+   "Chardonnay",
+   "Pecorino B",
+   "MONTEPULCIANO N.",
+   "MERLOT N.",
+   "MALVASIA BIANCA LUNGA B.",
+   "Maceratino B",
+   "Lacrima N",
+   "SAUVIGNON B.",
+   "SANGIOVESE N.",
+   "TREBBIANO TOSCANO"
+  ],
+  "styles_omitted": 0,
+  "note": "Colli Maceratesi, from the province of Macerata and Loreto in the Marche, makes a white and a Ribona white, each also sparkling and as a sweet passito, plus a red, a novello and a Riserva red, and a Sangiovese. Sparkling wine and passito have long been made here. The share of the named grape, the grapes in the blended wines and the Riserva ageing period are not stated."
+ },
+ {
+  "region_id": "it-colli-martani",
+  "register_id": "PDO-IT-A0842",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/23307",
+  "source_title": "Single document for Colli Martani, EU register of geographical indications (eAmbrosia)",
+  "language": "it",
+  "styles": [
+   {
+    "name": "Colli Martani Bianco",
+    "name_en": "Dry white",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Trebbiano Toscano",
+     "Grechetto"
+    ],
+    "grapes_rule": "Based mainly on Trebbiano Toscano and Grechetto",
+    "evidence": "I vini bianchi ... sono incentrati sull’ uso delle uve autoctone Trebbiano Toscano e Grechetto"
+   },
+   {
+    "name": "Colli Martani Trebbiano",
+    "name_en": "Dry white",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Trebbiano"
+    ],
+    "grapes_rule": null,
+    "evidence": "Colli Martani Bianco, Trebbiano, Spumante"
+   },
+   {
+    "name": "Colli Martani Grechetto",
+    "name_en": "Dry white",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Grechetto"
+    ],
+    "grapes_rule": null,
+    "evidence": "Colli Martani Grechetto, Sangiovese, Cabernet Sauvignon, Sauvignon, Chardonnay, Riesling"
+   },
+   {
+    "name": "Colli Martani Chardonnay",
+    "name_en": "Dry white",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Chardonnay"
+    ],
+    "grapes_rule": null,
+    "evidence": "Colli Martani Grechetto, Sangiovese, Cabernet Sauvignon, Sauvignon, Chardonnay, Riesling"
+   },
+   {
+    "name": "Colli Martani Sauvignon",
+    "name_en": "Dry white",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Sauvignon"
+    ],
+    "grapes_rule": null,
+    "evidence": "Colli Martani Grechetto, Sangiovese, Cabernet Sauvignon, Sauvignon, Chardonnay, Riesling"
+   },
+   {
+    "name": "Colli Martani Riesling",
+    "name_en": "Dry white",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Riesling"
+    ],
+    "grapes_rule": null,
+    "evidence": "Colli Martani Grechetto, Sangiovese, Cabernet Sauvignon, Sauvignon, Chardonnay, Riesling"
+   },
+   {
+    "name": "Colli Martani Spumante",
+    "name_en": "Dry sparkling white",
+    "colour": "white",
+    "kinds": [
+     "sparkling"
+    ],
+    "grapes": [
+     "Grechetto",
+     "Chardonnay",
+     "Pinot Nero"
+    ],
+    "grapes_rule": "Grechetto, Chardonnay and Pinot Nero alone or together; up to 50% other white grapes, with Malvasia no more than 10% of these",
+    "evidence": "Grechetto, Chardonnay, Pinot Nero da soli o congiuntamente. Possono concorrere ... altri vitigni a bacca bianca ... fino ad un massimo del 50%."
+   },
+   {
+    "name": "Colli Martani Rosso",
+    "name_en": "Dry red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "colore: rosso rubino sgargiante con unghia purpurea ... sapore: asciutto, corposo, armonico, intenso e persistente"
+   },
+   {
+    "name": "Colli Martani Sangiovese",
+    "name_en": "Dry red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Sangiovese"
+    ],
+    "grapes_rule": null,
+    "evidence": "Colli Martani Grechetto, Sangiovese, Cabernet Sauvignon, Sauvignon, Chardonnay, Riesling"
+   },
+   {
+    "name": "Colli Martani Cabernet Sauvignon",
+    "name_en": "Dry red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Cabernet Sauvignon"
+    ],
+    "grapes_rule": null,
+    "evidence": "Colli Martani Grechetto, Sangiovese, Cabernet Sauvignon, Sauvignon, Chardonnay, Riesling"
+   },
+   {
+    "name": "Colli Martani Merlot",
+    "name_en": "Dry red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Merlot"
+    ],
+    "grapes_rule": null,
+    "evidence": "Colli Martani Rosso, Merlot"
+   },
+   {
+    "name": "Colli Martani Vernaccia",
+    "name_en": null,
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Vernaccia"
+    ],
+    "grapes_rule": null,
+    "evidence": "Colli Martani Vernaccia"
+   }
+  ],
+  "main_grapes": [
+   "GRECHETTO B.",
+   "Chardonnay",
+   "TREBBIANO TOSCANO",
+   "RIESLING B.",
+   "PINOT NERO N.",
+   "Vernaccia nera",
+   "Sauvignon",
+   "Sangiovese",
+   "Merlot",
+   "Cabernet sauvignon"
+  ],
+  "styles_omitted": 0,
+  "note": "Colli Martani comes from the slopes of the Monti Martani in central Umbria, around Todi, Montefalco and Spoleto. The dry whites centre on the local Trebbiano Toscano and Grechetto; a Superiore white is also mentioned but not described. The reds are bright ruby with cherry, raspberry, sweet spice and chocolate notes. The share of the named grape in varietal wines is not stated, and the Vernaccia wine is not described."
+ },
+ {
+  "region_id": "it-colli-orientali-del-friuli-picolit",
+  "register_id": "PDO-IT-A0938",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/28428",
+  "source_title": "Single document for Colli Orientali del Friuli Picolit, EU register of geographical indications (eAmbrosia)",
+  "language": "it",
+  "styles": [
+   {
+    "name": "Colli Orientali del Friuli Picolit",
+    "name_en": "Golden sweet or medium-sweet white",
+    "colour": "white",
+    "kinds": [
+     "still",
+     "sweet"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "colore: giallo dorato più o meno intenso; odore: intenso, talvolta di vino passito ... sapore: amabile o dolce, caldo, armonico"
+   },
+   {
+    "name": "Colli Orientali del Friuli Picolit sottozona Cialla",
+    "name_en": "Golden sweet or medium-sweet white from the Cialla subzone",
+    "colour": "white",
+    "kinds": [
+     "still",
+     "sweet"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "\"Colli Orientali del Friuli Picolit\" sottozona \"Cialla\" ... sapore: amabile o dolce, caldo, armonico, delicato, con eventuale sentore di legno."
+   }
+  ],
+  "main_grapes": [
+   "PICOLIT"
+  ],
+  "styles_omitted": 0,
+  "note": "Picolit is a golden, warm, medium-sweet to sweet white from the hills of eastern Friuli, sometimes with a raisined-wine character and a light touch of wood; it needs at least 15% alcohol, and 16% from the small Cialla subzone in the north of Prepotto. Picolit is the only main grape, but its required share is not stated."
+ },
+ {
+  "region_id": "it-colli-perugini",
+  "register_id": "PDO-IT-A0843",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/23321",
+  "source_title": "Single document for Colli Perugini, EU register of geographical indications (eAmbrosia)",
+  "language": "it",
+  "styles": [
+   {
+    "name": "Colli Perugini Bianco",
+    "name_en": "Dry white",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Grechetto",
+     "Trebbiano Toscano"
+    ],
+    "grapes_rule": "Based mainly on Grechetto and Trebbiano Toscano",
+    "evidence": "I vini bianchi sono incentrati sull’ uso delle uve autoctone Grechetto e Trebbiano Toscano"
+   },
+   {
+    "name": "Colli Perugini Rosso",
+    "name_en": "Dry red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "colore: rosso rubino più o meno intenso; odore: vinoso, delicato ... sapore: asciutto, sapido, di buon corpo."
+   },
+   {
+    "name": "Colli Perugini Rosato",
+    "name_en": "Rosé",
+    "colour": "rose",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Colli Perugini bianco, rosso, rosato, novello e con riferimento ai seguenti vitigni: Grechetto, Pinot grigio, Trebbiano, Cabernet"
+   },
+   {
+    "name": "Colli Perugini Novello",
+    "name_en": "Young wine (novello)",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Colli Perugini bianco, rosso, rosato, novello e con riferimento ai seguenti vitigni: Grechetto, Pinot grigio, Trebbiano, Cabernet"
+   },
+   {
+    "name": "Colli Perugini Grechetto",
+    "name_en": "White",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Grechetto"
+    ],
+    "grapes_rule": null,
+    "evidence": "con riferimento ai seguenti vitigni: Grechetto, Pinot grigio, Trebbiano, Cabernet"
+   },
+   {
+    "name": "Colli Perugini Pinot grigio",
+    "name_en": "White",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Pinot grigio"
+    ],
+    "grapes_rule": null,
+    "evidence": "con riferimento ai seguenti vitigni: Grechetto, Pinot grigio, Trebbiano, Cabernet"
+   },
+   {
+    "name": "Colli Perugini Trebbiano",
+    "name_en": "White",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Trebbiano"
+    ],
+    "grapes_rule": null,
+    "evidence": "con riferimento ai seguenti vitigni: Grechetto, Pinot grigio, Trebbiano, Cabernet"
+   },
+   {
+    "name": "Colli Perugini Chardonnay",
+    "name_en": "White",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Chardonnay"
+    ],
+    "grapes_rule": null,
+    "evidence": "Colli Perugini Chardonnay, Spumante"
+   },
+   {
+    "name": "Colli Perugini Cabernet",
+    "name_en": "Red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Cabernet"
+    ],
+    "grapes_rule": null,
+    "evidence": "con riferimento ai seguenti vitigni: Grechetto, Pinot grigio, Trebbiano, Cabernet"
+   },
+   {
+    "name": "Colli Perugini Spumante",
+    "name_en": "Dry sparkling white",
+    "colour": "white",
+    "kinds": [
+     "sparkling"
+    ],
+    "grapes": [
+     "Grechetto",
+     "Chardonnay",
+     "Pinot bianco",
+     "Pinot nero",
+     "Pinot grigio"
+    ],
+    "grapes_rule": "At least 80% Grechetto, Chardonnay, Pinot Bianco, Pinot Nero and Pinot Grigio, alone or together; up to 20% other white grapes",
+    "evidence": "Grechetto, Chardonnay, Pinot bianco, Pinot nero e Pinot grigio da soli o congiuntamente, per almeno l’ 80%."
+   },
+   {
+    "name": "Colli Perugini Vin Santo",
+    "name_en": null,
+    "colour": null,
+    "kinds": [],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Colli Perugini Vin Santo o Vino Santo"
+   }
+  ],
+  "main_grapes": [
+   "CABERNET SOUVIGNON B",
+   "GRECHETTO B.",
+   "Chardonnay",
+   "MERLOT N.",
+   "TREBBIANO TOSCANO",
+   "PINOT GRIGIO G.",
+   "Sangiovese"
+  ],
+  "styles_omitted": 0,
+  "note": "Colli Perugini comes from the hills south of Perugia. The whites centre on the local Grechetto and Trebbiano Toscano, with jasmine, white peach and apple and a mineral touch, while the sparkling wine favours international grapes. The reds show cherry, raspberry, sweet spice and chocolate. The rosé, novello, varietal wines and Vin Santo (also called Vino Santo) are named but not described, and the share of the named grape is not stated."
+ },
+ {
+  "region_id": "it-colli-pesaresi",
+  "register_id": "PDO-IT-A0458",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/25080",
+  "source_title": "Single document for Colli Pesaresi, EU register of geographical indications (eAmbrosia)",
+  "language": "it",
+  "styles": [
+   {
+    "name": "Colli Pesaresi bianco",
+    "name_en": "Dry white",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "I Vini DOP Colli Pesaresi bianco, presentano colore giallo paglierino tenue talora con riflessi verdognoli, odore caratteristico e delicato, sapore secco"
+   },
+   {
+    "name": "Colli Pesaresi Biancame",
+    "name_en": "White",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Biancame"
+    ],
+    "grapes_rule": null,
+    "evidence": "I Vini DOP Colli Pesaresi Biancame, presentano colore giallo paglierino tenue talora con riflessi verdognoli ... sapore fresco, gradevole e armonico."
+   },
+   {
+    "name": "Colli Pesaresi Trebbiano",
+    "name_en": "Dry white",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Trebbiano"
+    ],
+    "grapes_rule": null,
+    "evidence": "I Vini DOP Colli Pesaresi Trebbiano, presentano colore giallo paglierino, odore gradevole profumato caratteristico, sapore asciutto, sapido, armonico."
+   },
+   {
+    "name": "Colli Pesaresi rosso",
+    "name_en": "Dry red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "I Vini DOP Colli Pesaresi rosso, presentano colore rosso rubino più o meno intenso, odore caratteristico, vinoso, sapore gradevolmente asciutto, armonico."
+   },
+   {
+    "name": "Colli Pesaresi rosato o rosè",
+    "name_en": "Dry rosé",
+    "colour": "rose",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "I Vini DOP Colli Pesaresi rosato o rosè, presentano colore rosato più o meno intenso, odore caratteristico, vinoso, sapore armonico gradevolmente asciutto."
+   },
+   {
+    "name": "Colli Pesaresi Sangiovese",
+    "name_en": "Dry red, also Riserva",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Sangiovese"
+    ],
+    "grapes_rule": null,
+    "evidence": "Colli Pesaresi Sangiovese (anche nella tipologia riserva) ... colore rosso granato più o meno carico con riflessi violacei"
+   },
+   {
+    "name": "Colli Pesaresi Sangiovese novello",
+    "name_en": "Young red (novello)",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Sangiovese"
+    ],
+    "grapes_rule": null,
+    "evidence": "I Vini DOP Colli Pesaresi Sangiovese novello, presentano colore rosso rubino odore intenso e fruttato, sapore asciutto, armonico, equilibrato rotondo, vivace."
+   },
+   {
+    "name": "Colli Pesaresi Spumante",
+    "name_en": "Sparkling white, extra brut to demi-sec",
+    "colour": "white",
+    "kinds": [
+     "sparkling"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "I Vini DOP Colli Pesaresi Spumante, presentano colore paglierino tenue ... sapore da extra brut a demi-sec, sapido fresco, fine e armonico."
+   },
+   {
+    "name": "Colli Pesaresi Focara rosso",
+    "name_en": "Dry red from the Focara subzone, also Riserva",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Colli Pesaresi Focara rosso (anche nella tipologia riserva) ... sapore asciutto, armonico, giustamente tannico."
+   },
+   {
+    "name": "Colli Pesaresi Focara Pinot nero",
+    "name_en": "Dry red from the Focara subzone, also Riserva",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Pinot nero"
+    ],
+    "grapes_rule": null,
+    "evidence": "Colli Pesaresi Focara Pinot nero (anche nella tipologia riserva) ... colore rosso granato più o meno carico"
+   },
+   {
+    "name": "Colli Pesaresi Roncaglia bianco",
+    "name_en": "Dry white from the Roncaglia subzone, also Riserva",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Colli Pesaresi Roncaglia bianco (anche nella tipologia riserva) ... sapore asciutto, sapido, armonico."
+   },
+   {
+    "name": "Colli Pesaresi Roncaglia Pinot nero vinificato in bianco",
+    "name_en": "Dry white made from Pinot Nero, Roncaglia subzone, also Riserva",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Pinot nero"
+    ],
+    "grapes_rule": null,
+    "evidence": "Colli Pesaresi Roncaglia Pinot nero vinificato in bianco ... colore giallo paglierino più o meno intenso con eventuali riflessi ramati"
+   },
+   {
+    "name": "Colli Pesaresi Parco Naturale Monte San Bartolo Sangiovese",
+    "name_en": "Dry red from the Monte San Bartolo park subzone, also Riserva",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Sangiovese"
+    ],
+    "grapes_rule": null,
+    "evidence": "Colli Pesaresi Parco Naturale Monte San Bartolo Sangiovese (anche nella tipologia riserva)"
+   },
+   {
+    "name": "Colli Pesaresi Parco Naturale Monte San Bartolo Cabernet sauvignon",
+    "name_en": "Dry red from the Monte San Bartolo park subzone, also Riserva",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Cabernet sauvignon"
+    ],
+    "grapes_rule": null,
+    "evidence": "Colli Pesaresi Parco Naturale Monte San Bartolo Cabernet Sauvignon, presentano colore rosso rubino, odore intenso leggermente erbaceo"
+   }
+  ],
+  "main_grapes": [
+   "VERDICCHIO BIANCO B.",
+   "CABERNET SAUVIGNON N.",
+   "CABERNET FRANC N.",
+   "BIANCAME B.",
+   "Chardonnay",
+   "MERLOT N.",
+   "SAUVIGNON B.",
+   "SANGIOVESE N.",
+   "TREBBIANO TOSCANO",
+   "RIESLING ITALICO B.",
+   "PINOT NERO N.",
+   "PINOT GRIGIO G.",
+   "PINOT BIANCO B."
+  ],
+  "styles_omitted": 0,
+  "note": "Colli Pesaresi, from 37 communes in the province of Pesaro and Urbino, makes dry whites, reds and rosés, a Sangiovese novello, a sparkling white, and wines from the Focara, Roncaglia and Monte San Bartolo natural park subzones, several of them also as Riserva. The share of the named grape, the grapes in the blended wines and the Riserva ageing periods are not stated, and the list of wines described here may not be complete."
+ },
+ {
+  "region_id": "it-colli-piacentini",
+  "register_id": "PDO-IT-A0312",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/22871",
+  "source_title": "Single document for Colli Piacentini, EU register of geographical indications (eAmbrosia)",
+  "language": "it",
+  "styles": [
+   {
+    "name": "Colli Piacentini",
+    "name_en": "Still wine, red, copper-tinged or white",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "colore rosso rubino a ramato ma anche da giallo paglierino a giallo dorato; odore fine, caratteristico, vinoso"
+   },
+   {
+    "name": "Colli Piacentini frizzante",
+    "name_en": "Lightly sparkling, red or white",
+    "colour": null,
+    "kinds": [
+     "semi-sparkling"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "colore rosso ma anche da giallo paglierino a giallo dorato ... i vini bianchi aromatici ed i vini rossi leggermente tannici; spuma evanescente."
+   },
+   {
+    "name": "Colli Piacentini spumante",
+    "name_en": "Sparkling, red, rosé or white, brut to sweet",
+    "colour": null,
+    "kinds": [
+     "sparkling"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "colore rosso ma anche rosato, ma anche da giallo paglierino a giallo dorato ... sapore brut o secco o abboccato ma anche dolce"
+   },
+   {
+    "name": "Colli Piacentini passito",
+    "name_en": "Sweet aromatic white from dried grapes",
+    "colour": "white",
+    "kinds": [
+     "still",
+     "dried-grape",
+     "sweet"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "colore da giallo paglierino, dorato; odore intenso, caratteristico, aromatico; sapore dolce, morbido, aromatico, intenso, tranquillo."
+   },
+   {
+    "name": "Colli Piacentini vin santo",
+    "name_en": "Vin Santo, golden to amber, usually sweet",
+    "colour": "white",
+    "kinds": [
+     "still",
+     "sweet"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "colore da giallo paglierino o ambrato, dorato ... sapore dolce in alcuni casi anche secco, morbido, aromatico"
+   }
+  ],
+  "main_grapes": [
+   "CABERNET SAUVIGNON N.",
+   "Bervedino B",
+   "CROATINA N.",
+   "Chardonnay B",
+   "Ortrugo B",
+   "MOSCATO BIANCO B.",
+   "MELARA B.",
+   "MARSANNE B.",
+   "Malvasia di Candia Aromatica B",
+   "SANTA MARIA B.",
+   "TREBBIANO ROMAGNOLO B.",
+   "PINOT NERO N.",
+   "PINOT GRIGIO G.",
+   "Sauvignon",
+   "Barbera"
+  ],
+  "styles_omitted": 0,
+  "note": "Colli Piacentini, from the hills of the province of Piacenza, is described only in broad groups: still and lightly sparkling wines in red, copper-tinged and white, sparkling wines from brut to sweet in all three colours, a sweet aromatic passito and a Vin Santo that is usually sweet but sometimes dry, with at least 16% alcohol. The individual wines within each group, and which grapes each uses, are not stated."
+ },
+ {
+  "region_id": "it-colli-romagna-centrale",
+  "register_id": "PDO-IT-A0318",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/22920",
+  "source_title": "Single document for Colli Romagna centrale, EU register of geographical indications (eAmbrosia)",
+  "language": "it",
+  "styles": [
+   {
+    "name": "Colli Romagna Centrale bianco",
+    "name_en": "Dry white, also Riserva",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Colli Romagna Centrale vino bianco anche riserva ... si contraddistingue per un sapore asciutto e sapido"
+   },
+   {
+    "name": "Colli Romagna Centrale rosso",
+    "name_en": "Dry red, also Riserva",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Colli Romagna Centrale vino rosso anche riserva ... intenso color rosso rubino, a volte con sfumature violacee, tendente al granato"
+   },
+   {
+    "name": "Colli Romagna Centrale Chardonnay",
+    "name_en": "Dry white",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Chardonnay"
+    ],
+    "grapes_rule": null,
+    "evidence": "Colli Romagna Chardonnay"
+   },
+   {
+    "name": "Colli Romagna Centrale Trebbiano",
+    "name_en": "Dry white",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Trebbiano"
+    ],
+    "grapes_rule": null,
+    "evidence": "Colli Romagna Centrale Trebbiano"
+   },
+   {
+    "name": "Colli Romagna Centrale Cabernet Sauvignon",
+    "name_en": "Dry red, also Riserva",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Cabernet Sauvignon"
+    ],
+    "grapes_rule": null,
+    "evidence": "Colli Romagna Cabernet Sauvignon (anche riserva)"
+   },
+   {
+    "name": "Colli Romagna Centrale Sangiovese",
+    "name_en": "Dry red, also Riserva",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Sangiovese"
+    ],
+    "grapes_rule": null,
+    "evidence": "Colli Romagna Centrale Sangiovese (anche riserva)"
+   }
+  ],
+  "main_grapes": [
+   "CABERNET SAUVIGNON N.",
+   "BOMBINO BIANCO B.",
+   "BARBERA N.",
+   "Chardonnay",
+   "MONTEPULCIANO N.",
+   "SAUVIGNON B.",
+   "SANGIOVESE N.",
+   "TREBBIANO ROMAGNOLO B.",
+   "PINOT BIANCO B."
+  ],
+  "styles_omitted": 0,
+  "note": "Colli Romagna Centrale comes from the hills of Forlì-Cesena. The whites are fresh, fruity and savoury; the reds are deep ruby, with herbaceous and violet notes, good structure and light tannins that can be lifted by wood ageing. Sangiovese, Trebbiano and Bombino Bianco are the traditional grapes, with Cabernet Sauvignon, Merlot, Chardonnay, Pinot Bianco and Sauvignon added more recently. The share of the named grape, the grapes in the blended wines and the Riserva ageing period are not stated."
+ },
+ {
+  "region_id": "it-colli-tortonesi",
+  "register_id": "PDO-IT-A1097",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/28254",
+  "source_title": "Single document for Colli Tortonesi, EU register of geographical indications (eAmbrosia)",
+  "language": "it",
+  "styles": [
+   {
+    "name": "Colli Tortonesi rosso",
+    "name_en": "Dry red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Caratterizzati da un colore rosso rubino, talvolta tendente al granato od al violaceo ... da un sapore secco, asciutto, fresco ed armonico"
+   },
+   {
+    "name": "Colli Tortonesi bianco",
+    "name_en": "Dry white",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Caratteristiche comuni sono: colore giallo paglierino, più o meno inteso, odore delicato, gradevole e persistente, sapore secco e fresco."
+   },
+   {
+    "name": "Colli Tortonesi Chiaretto",
+    "name_en": "Pale red to rosé",
+    "colour": "rose",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Colli Tortonesi bianco,rosso,Chiaretto anche frizzanti"
+   },
+   {
+    "name": "Colli Tortonesi rosso frizzante",
+    "name_en": "Dry lightly sparkling red",
+    "colour": "red",
+    "kinds": [
+     "semi-sparkling"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Colli Tortonesi rosso frizzante ,Chiaretto frizzante ... spuma : fine ed evanescente ... sapore: asciutto, armonico"
+   },
+   {
+    "name": "Colli Tortonesi Chiaretto frizzante",
+    "name_en": "Dry lightly sparkling rosé to light red",
+    "colour": "rose",
+    "kinds": [
+     "semi-sparkling"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "colore:Rosso o dal rosato al rosso rubino chiaro per il Chiaretto"
+   },
+   {
+    "name": "Colli Tortonesi bianco frizzante",
+    "name_en": "Dry lightly sparkling white",
+    "colour": "white",
+    "kinds": [
+     "semi-sparkling"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Colli Tortonesi biancofrizzante ... spuma : fine ed evanescente colore: giallo paglierino più o meno intenso ... sapore: fresco, secco"
+   },
+   {
+    "name": "Colli Tortonesi Cortese",
+    "name_en": "White",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Cortese"
+    ],
+    "grapes_rule": null,
+    "evidence": "Colli Tortonesi Cortese,Favorita,Spumante"
+   },
+   {
+    "name": "Colli Tortonesi Cortese frizzante",
+    "name_en": "Dry lightly sparkling white",
+    "colour": "white",
+    "kinds": [
+     "semi-sparkling"
+    ],
+    "grapes": [
+     "Cortese"
+    ],
+    "grapes_rule": null,
+    "evidence": "Colli TortonesiCortese frizzante ... spuma : fine ed evanescente colore: giallo paglierino più o meno intenso ... sapore: fresco, secco"
+   },
+   {
+    "name": "Colli Tortonesi Cortese Spumante",
+    "name_en": "Sparkling white, extra brut to extra dry",
+    "colour": "white",
+    "kinds": [
+     "sparkling"
+    ],
+    "grapes": [
+     "Cortese"
+    ],
+    "grapes_rule": null,
+    "evidence": "Colli Tortonesi Cortese Spumante ... sapore: da extra brut a extra dry, fresco, leggero, armonico"
+   },
+   {
+    "name": "Colli Tortonesi Timorasso",
+    "name_en": "White",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Timorasso"
+    ],
+    "grapes_rule": null,
+    "evidence": "Predisposizione all’invecchiamento anche per i bianchi, in particolare per il Timorasso"
+   },
+   {
+    "name": "Colli Tortonesi Barbera",
+    "name_en": "Red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Barbera"
+    ],
+    "grapes_rule": null,
+    "evidence": "Colli Tortonesi Barbera,Dolcetto,Moscato,Freisa"
+   },
+   {
+    "name": "Colli Tortonesi Barbera superiore",
+    "name_en": "Red, Superiore",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Barbera"
+    ],
+    "grapes_rule": null,
+    "evidence": "Colli Tortonesi Barbera superiore"
+   },
+   {
+    "name": "Colli Tortonesi Dolcetto",
+    "name_en": "Red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Dolcetto"
+    ],
+    "grapes_rule": null,
+    "evidence": "Colli Tortonesi Barbera,Dolcetto,Moscato,Freisa"
+   },
+   {
+    "name": "Colli Tortonesi Freisa",
+    "name_en": "Red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Freisa"
+    ],
+    "grapes_rule": null,
+    "evidence": "Colli Tortonesi Barbera,Dolcetto,Moscato,Freisa"
+   },
+   {
+    "name": "Colli Tortonesi Croatina",
+    "name_en": "Red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Croatina"
+    ],
+    "grapes_rule": null,
+    "evidence": "Colli Tortonesi Croatina"
+   }
+  ],
+  "main_grapes": [
+   "Cabernet-Sauvignon N",
+   "Cabernet Franc N",
+   "Bonarda N",
+   "Freisa N",
+   "Favorita B",
+   "Dolcetto N",
+   "Grignolino N",
+   "Croatina N",
+   "Cortese B",
+   "Nebbiolo N",
+   "Muller-Thurgau B",
+   "Moscato Bianco B",
+   "Merlot N",
+   "Lambrusca di Alessandria N",
+   "Sylvaner Verde B",
+   "Sangiovese N",
+   "Timorasso B",
+   "RIESLING ITALICO B.",
+   "Pinot Nero N",
+   "Pinot Grigio G",
+   "Pinot Bianco B",
+   "Sauvignon",
+   "Chardonnay",
+   "Barbera Bianca",
+   "Barbera",
+   "Aleatico"
+  ],
+  "styles_omitted": 2,
+  "note": "Colli Tortonesi comes from 47 communes in the hills of south-eastern Piedmont near Tortona. Its clay-marl soils give all the wines a marked savoury character; the reds are built to age, and among the whites Timorasso especially so. The wines left out here are Favorita and Moscato. The share of the named grape and the grapes in the blended wines are not stated, and the varietal wines other than Cortese are named but not described."
+ },
+ {
+  "region_id": "it-colli-trevigiani",
+  "register_id": "PGI-IT-A0518",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/23802",
+  "source_title": "Single document for Colli Trevigiani, EU register of geographical indications (eAmbrosia)",
+  "language": "it",
+  "styles": [
+   {
+    "name": "Colli Trevigiani Bianco",
+    "name_en": "White, dry or off-dry",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Bianco, Bianco frizzante, anche con il nome del vitigno ... possono risultare amabili o asciutti, armonici"
+   },
+   {
+    "name": "Colli Trevigiani Bianco frizzante",
+    "name_en": "Lightly sparkling white",
+    "colour": "white",
+    "kinds": [
+     "semi-sparkling"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Bianco, Bianco frizzante, anche con il nome del vitigno"
+   },
+   {
+    "name": "Colli Trevigiani Rosato",
+    "name_en": "Rosé",
+    "colour": "rose",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Il colore del rosato può essere più o meno intenso; il profumo è generalmente fruttato; il sapore sapido e con un buon equilibrio."
+   },
+   {
+    "name": "Colli Trevigiani Rosato frizzante",
+    "name_en": "Lightly sparkling rosé",
+    "colour": "rose",
+    "kinds": [
+     "semi-sparkling"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Rosato, Rosato frizzante, anche con il nome del vitigno"
+   },
+   {
+    "name": "Colli Trevigiani Rosso",
+    "name_en": "Red, dry or off-dry",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "I vini rossi presentano un colore dal rosso tenue al rosso rubino, al rosso granato ... caratteristiche dall’amabile all’asciutto"
+   },
+   {
+    "name": "Colli Trevigiani Rosso frizzante",
+    "name_en": "Lightly sparkling red",
+    "colour": "red",
+    "kinds": [
+     "semi-sparkling"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Rosso, Rosso frizzante, Novello, anche con il nome del vitigno"
+   },
+   {
+    "name": "Colli Trevigiani Novello",
+    "name_en": "Young red (novello)",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Rosso, Rosso frizzante, Novello, anche con il nome del vitigno"
+   }
+  ],
+  "main_grapes": [
+   "Wildbacher N",
+   "Verduzzo Trevigiano B",
+   "Verduzzo Friulano B",
+   "Verdiso B",
+   "CABERNET SAUVIGNON N.",
+   "CABERNET FRANC N.",
+   "Boschera B",
+   "Bianchetta Trevigiana B",
+   "FRANCONIA N.",
+   "Flavis B",
+   "Fertilia N",
+   "Italica B",
+   "INCROCIO MANZONI 2.15 N.",
+   "Carmenere N",
+   "Perera B",
+   "Nigra N",
+   "MULLER THURGAU B.",
+   "MOSCATO BIANCO B.",
+   "MERLOT N.",
+   "MARZEMINO N.",
+   "Marzemina Bianca B",
+   "Manzoni Rosa Rs",
+   "Manzoni Moscato N",
+   "MANZONI BIANCO B.",
+   "MALVASIA ISTRIANA B.",
+   "Malbech N",
+   "LAMBRUSCO DI SORBARA N.",
+   "SYRAH N.",
+   "SAUVIGNON B.",
+   "TRAMINER AROMATICO",
+   "Tocai Rosso N",
+   "Tocai Friulano B",
+   "RIESLING ITALICO B.",
+   "RIESLING B.",
+   "REFOSCO DAL PEDUNCOLO ROSSO N.",
+   "REBO",
+   "RABOSO VERONESE N.",
+   "Raboso Piave N",
+   "Prodest N",
+   "PINOT NERO N.",
+   "PINOT GRIGIO G.",
+   "PINOT BIANCO B.",
+   "PETIT VERDOT N.",
+   "Chardonnay",
+   "Barbera",
+   "Ancellotta"
+  ],
+  "styles_omitted": 0,
+  "note": "Colli Trevigiani is a regional wine from the hills of 40 communes in the province of Treviso, made as white, rosé and red, each also lightly sparkling, plus a novello red, ranging from dry to off-dry. Each may carry a grape name, and the varieties named for labels include Manzoni Bianco, the Pinots, Chardonnay, Riesling, Sauvignon, Traminer, Boschera, Bianchetta, Verdiso, Verduzzo, Glera, Tai, Raboso, Refosco, Wildbacher, Marzemino and Syrah. The list of main grapes is very long and in practice covers most varieties allowed; the share of the named grape and the grapes in the blended wines are not stated. Ancellotta is allowed only for sparkling wines."
+ },
+ {
+  "region_id": "it-collina-del-milanese",
+  "register_id": "PGI-IT-A1053",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/27239",
+  "source_title": "Single document for Collina del Milanese, EU register of geographical indications (eAmbrosia)",
+  "language": "it",
+  "styles": [
+   {
+    "name": "Collina del Milanese rosso",
+    "name_en": "Red, dry or off-dry",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "La tipologia rosso fermo, frizzante e novello ha colore rosso rubino di varia intensità ... Il sapore per tutte le tipologie è asciutto o abboccato"
+   },
+   {
+    "name": "Collina del Milanese rosso frizzante",
+    "name_en": "Lightly sparkling red",
+    "colour": "red",
+    "kinds": [
+     "semi-sparkling"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "La tipologia rosso fermo, frizzante e novello ha colore rosso rubino di varia intensità e odore vinoso caratteristico"
+   },
+   {
+    "name": "Collina del Milanese rosso novello",
+    "name_en": "Young red (novello)",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "La tipologia rosso fermo, frizzante e novello ha colore rosso rubino di varia intensità"
+   },
+   {
+    "name": "Collina del Milanese rosato",
+    "name_en": "Rosé, dry or off-dry",
+    "colour": "rose",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "nella tipologia rosato il colore è rosa di varia intensità e l'odore vinoso, floreale."
+   },
+   {
+    "name": "Collina del Milanese bianco",
+    "name_en": "White, sometimes off-dry",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "La tipologia bianco ha colore paglierino più o meno intenso, odore delicato e caratteristico sapore armonico talvolta abboccato"
+   },
+   {
+    "name": "Collina del Milanese bianco frizzante",
+    "name_en": "Lightly sparkling white",
+    "colour": "white",
+    "kinds": [
+     "semi-sparkling"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Con la specificazione del vitigno Bianco, Bianco Frizzante, Rosso, Rosso Frizzante"
+   },
+   {
+    "name": "Collina del Milanese passito",
+    "name_en": "Sweet golden white from dried grapes",
+    "colour": "white",
+    "kinds": [
+     "still",
+     "dried-grape",
+     "sweet"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "La tipologia passito ha colore giallo dorato di varia intensità o leggermente ambrato odore aromatico delicato sapore dolce armonico vellutato."
+   }
+  ],
+  "main_grapes": [
+   "VESPOLINA N.",
+   "VERDESE B.",
+   "CABERNET SAUVIGNON N.",
+   "CABERNET FRANC N.",
+   "BUSSANELLO",
+   "BONARDA N.",
+   "BARBERA N.",
+   "ANCELLOTTA N.",
+   "GARGANEGA B.",
+   "FREISA N.",
+   "FRANCONIA N.",
+   "FORTANA N.",
+   "ERBALUCE B.",
+   "DOLCETTO N.",
+   "Kerner",
+   "INVERNENGA B.",
+   "INCROCIO TERZI N.1 N.",
+   "INCROCIO MANZONI 6.0.13 B.",
+   "GROPPELLO GENTILE N.",
+   "Groppello di S. Stefano N",
+   "GROPPELLO DI MOCASINA N.",
+   "CROATINA N.",
+   "CORVINA N.",
+   "CORTESE B.",
+   "Chardonnay",
+   "CARMENERE N.",
+   "NEGRARA N.",
+   "NEBBIOLO N.",
+   "MULLER THURGAU B.",
+   "MOSCATO ROSA Rs.",
+   "MOSCATO GIALLO",
+   "MOSCATO DI SCANZO N.",
+   "MOSCATO BIANCO B.",
+   "MONTEPULCIANO N.",
+   "MOLINARA N.",
+   "MEUNIER N.",
+   "MERLOT N.",
+   "MARZEMINO N.",
+   "MALVASIA DI CANDIA AROMATICA B",
+   "MALVASIA BIANCA DI CANDIA",
+   "LAMBRUSCO VIADANESE N.",
+   "LAMBRUSCO SALAMINO N.",
+   "LAMBRUSCO MARANI N.",
+   "LAMBRUSCO MAESTRI N.",
+   "LAMBRUSCO GRASPAROSSA N.",
+   "LAMBRUSCO DI SORBARA N.",
+   "Lagrein",
+   "SYRAH N.",
+   "SCHIAVA GROSSA",
+   "SCHIAVA GRIGIA",
+   "SCHIAVA GENTILE",
+   "SCHIAVA",
+   "SAUVIGNON B.",
+   "SANGIOVESE N.",
+   "ROSSOLA NERA N.",
+   "VERDEA B.",
+   "Veltliner",
+   "UVA RARA N.",
+   "TREBBIANO TOSCANO",
+   "TREBBIANO ROMAGNOLO B.",
+   "TREBBIANO GIALLO B.",
+   "TREBBIANO DI SOAVE B.",
+   "TRAMINER AROMATICO Rs.",
+   "Tocai Friulano B",
+   "Timorasso B",
+   "TEROLDEGO",
+   "RONDINELLA N.",
+   "RIESLING ITALICO B.",
+   "RIESLING B.",
+   "REBO",
+   "RABOSO VERONESE N.",
+   "PINOT NERO N.",
+   "PINOT GRIGIO G.",
+   "PINOT BIANCO B.",
+   "Pignola N",
+   "PETIT VERDOT N."
+  ],
+  "styles_omitted": 0,
+  "note": "Collina del Milanese is a regional wine from the hills around San Colombano al Lambro, on the borders of the Milan, Lodi and Pavia provinces, made as red (also lightly sparkling and novello), rosé, white (also lightly sparkling) and a sweet golden passito. The reds, rosés and whites range from dry to off-dry and may also carry a grape name. The list of main grapes is very long and in practice covers most varieties allowed; which grapes go into each wine is not stated."
+ },
+ {
+  "region_id": "it-collina-torinese",
+  "register_id": "PDO-IT-A1098",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/28164",
+  "source_title": "Single document for Collina Torinese, EU register of geographical indications (eAmbrosia)",
+  "language": "it",
+  "styles": [
+   {
+    "name": "Collina Torinese Rosso",
+    "name_en": "Dry red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "COLLINA TORINESE Rosso, rosso novello,Barbera, Bonarda ... colore:rosso rubino più o meno intenso ... sapore: armonico asciutto."
+   },
+   {
+    "name": "Collina Torinese Rosso Novello",
+    "name_en": "Young dry red (novello)",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "COLLINA TORINESE Rosso, rosso novello,Barbera, Bonarda ... sapore: armonico asciutto."
+   },
+   {
+    "name": "Collina Torinese Barbera",
+    "name_en": "Dry red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Barbera"
+    ],
+    "grapes_rule": null,
+    "evidence": "COLLINA TORINESE Rosso, rosso novello,Barbera, Bonarda ... colore:rosso rubino più o meno intenso"
+   },
+   {
+    "name": "Collina Torinese Bonarda",
+    "name_en": "Dry red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Bonarda"
+    ],
+    "grapes_rule": null,
+    "evidence": "COLLINA TORINESE Rosso, rosso novello,Barbera, Bonarda ... colore:rosso rubino più o meno intenso"
+   },
+   {
+    "name": "Collina Torinese Malvasia",
+    "name_en": "Sweet light cherry-red",
+    "colour": "red",
+    "kinds": [
+     "still",
+     "sweet"
+    ],
+    "grapes": [
+     "Malvasia"
+    ],
+    "grapes_rule": null,
+    "evidence": "COLLINA TORINESE Malvasia, Pelaverga o Cari ... colore rosso cerasuolo, odore fragrante che ricorda l’uva all’origine e sapore caratteristico dolce"
+   },
+   {
+    "name": "Collina Torinese Pelaverga o Cari",
+    "name_en": "Sweet light cherry-red",
+    "colour": "red",
+    "kinds": [
+     "still",
+     "sweet"
+    ],
+    "grapes": [
+     "Pelaverga"
+    ],
+    "grapes_rule": null,
+    "evidence": "COLLINA TORINESE Malvasia, Pelaverga o Cari ... colore rosso cerasuolo ... sapore caratteristico dolce e gradevole"
+   }
+  ],
+  "main_grapes": [
+   "BONARDA N.",
+   "BARBERA N.",
+   "FREISA N.",
+   "Pelaverga N",
+   "Malvasia Nera Lunga N",
+   "Malvasia di Schierano N"
+  ],
+  "styles_omitted": 0,
+  "note": "Collina Torinese comes from 28 hill communes south of Turin. Its dry reds are ruby and vinous, while the Malvasia and the Pelaverga, also called Cari, are light cherry-red, fragrant and sweet, with as little as 5.5% alcohol actually fermented. Cari is a traditional light festive wine of the area. The share of the named grape and the grapes in the plain red are not stated."
+ },
+ {
+  "region_id": "it-colline-del-genovesato",
+  "register_id": "PGI-IT-A0361",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/27469",
+  "source_title": "Single document for Colline del Genovesato, EU register of geographical indications (eAmbrosia)",
+  "language": "it",
+  "styles": [
+   {
+    "name": "Colline del Genovesato Bianco",
+    "name_en": "Fresh white",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Colline del Genovesato Bianco ... Colore: giallo più o meno intenso profumo: delicato sapore: fresco"
+   },
+   {
+    "name": "Colline del Genovesato Bianco frizzante",
+    "name_en": "Lightly sparkling white",
+    "colour": "white",
+    "kinds": [
+     "semi-sparkling"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Colline del Genovesato Bianco frizzante ... Colore: giallo più o meno intenso profumo: delicato sapore: fresco ed equilibrato"
+   },
+   {
+    "name": "Colline del Genovesato Rosato",
+    "name_en": "Fresh rosé",
+    "colour": "rose",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Colline del Genovesato Rosato ... Colore: rosato profumo: delicato sapore: fresco"
+   },
+   {
+    "name": "Colline del Genovesato Rosato frizzante",
+    "name_en": "Lightly sparkling rosé",
+    "colour": "rose",
+    "kinds": [
+     "semi-sparkling"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Colline del Genovesato Rosato frizzante ... Colore: rosato profumo: delicato sapore: fresco e delicato"
+   },
+   {
+    "name": "Colline del Genovesato Rosso",
+    "name_en": "Red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Colline del Genovesato Rosso ... Colore: rosso più o meno intenso profumo: delicato sapore: equilibrato"
+   },
+   {
+    "name": "Colline del Genovesato Rosso Frizzante",
+    "name_en": "Lightly sparkling red",
+    "colour": "red",
+    "kinds": [
+     "semi-sparkling"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Colline del Genovesato Rosso Frizzante ... Colore: rosso più o meno intenso"
+   },
+   {
+    "name": "Colline del Genovesato Rosso novello",
+    "name_en": "Young red (novello)",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Colline del Genovesato Rosso novello ... Colore: rubino profumo: vinoso sapore: fresco ed equilibrato"
+   },
+   {
+    "name": "Colline del Genovesato Rosso passito",
+    "name_en": "Red from dried grapes",
+    "colour": "red",
+    "kinds": [
+     "still",
+     "dried-grape"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Colline del Genovesato Rosso passito ... Colore: rubino profumo: intenso e persistente ... minimo 16,50% vol"
+   }
+  ],
+  "main_grapes": [
+   "Vermentino B.",
+   "Canaiolo nero n.",
+   "CABERNET SAUVIGNON N.",
+   "CABERNET FRANC N.",
+   "Bosco B",
+   "Bianchetta Genovese B",
+   "Barsaglina N",
+   "Barbera Bianca B",
+   "ALICANTE N.",
+   "Albarossa N",
+   "Albarola B",
+   "ALBANA B.",
+   "DOLCETTO N.",
+   "Greco Bianco",
+   "CILIEGIOLO N.",
+   "MOSCATO BIANCO B.",
+   "MERLOT N.",
+   "MALVASIA BIANCA LUNGA B.",
+   "Lumassina B",
+   "SYRAH N.",
+   "Scimicià B",
+   "SAUVIGNON B.",
+   "SANGIOVESE N.",
+   "Rossese Bianco B",
+   "TREBBIANO TOSCANO",
+   "Rollo B",
+   "Pollera Nera N",
+   "Pigato B"
+  ],
+  "styles_omitted": 0,
+  "note": "Colline del Genovesato is a regional wine from the hills of the province of Genoa, from the coast up to 1,200 metres, where Benedictine monks are credited with spreading the vine. It is made as white, rosé and red, each also lightly sparkling, plus a novello red and a red passito with at least 16.5% alcohol; the sweetness of the passito is not described. Which grapes go into each wine is not stated."
+ },
+ {
+  "region_id": "it-colline-di-levanto",
+  "register_id": "PDO-IT-A0354",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/28090",
+  "source_title": "Single document for Colline di Levanto, EU register of geographical indications (eAmbrosia)",
+  "language": "it",
+  "styles": [
+   {
+    "name": "Colline di Levanto bianco",
+    "name_en": "Dry white",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Di colore giallo paglierino più o meno intenso, odore delicato, persistente, caratteristico, sapore secco, sapito, armonico"
+   },
+   {
+    "name": "Colline di Levanto vermentino",
+    "name_en": "Dry white",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "vermentino"
+    ],
+    "grapes_rule": null,
+    "evidence": "Di colore giallo paglierino, odore intenso, caratteristico, fruttato, sapore armonico asciutto, delicatamente mandorlato"
+   },
+   {
+    "name": "Colline di Levanto rosso",
+    "name_en": "Dry red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Colore rosso rubino più o meno intenso, odore delicato, persistente, sapore asciutto, delicato, armonico, di medio corpo"
+   },
+   {
+    "name": "Colline di Levanto novello",
+    "name_en": "Young red (novello)",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Colore rosso rubino più o meno intenso, odore vinoso, intenso, fruttato, sapore sapito, armonico"
+   }
+  ],
+  "main_grapes": [
+   "Vermentino B.",
+   "Bosco B",
+   "Albarola B",
+   "Ciliegiolo N",
+   "SANGIOVESE N."
+  ],
+  "styles_omitted": 0,
+  "note": "Colline di Levanto comes from coastal hills around Levanto, Bonassola, Framura and Deiva Marina, next to the Cinque Terre, where vines have been grown since the 6th–5th centuries BC. It makes a dry white, a fruity Vermentino with a delicate almond note, a medium-bodied red and a novello. The share of Vermentino and the grapes in the blended wines are not stated."
+ },
+ {
+  "region_id": "it-colline-joniche-tarantine",
+  "register_id": "PDO-IT-A0546",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/24058",
+  "source_title": "Single document for Colline Joniche Tarantine, EU register of geographical indications (eAmbrosia)",
+  "language": "it",
+  "styles": [
+   {
+    "name": "Colline Joniche Tarantine Bianco",
+    "name_en": "Dry white",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Colore: paglierino più o meno intenso; Odore: delicato, gradevole; Sapore: asciutto, fresco"
+   },
+   {
+    "name": "Colline Joniche Tarantine Bianco Spumante",
+    "name_en": "Dry sparkling white",
+    "colour": "white",
+    "kinds": [
+     "sparkling"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Bianco Spumante ... Spuma: fine persistente; Colore: paglierino più o meno intenso Odore: delicato, fruttato; Sapore: fresco, asciutto."
+   },
+   {
+    "name": "Colline Joniche Tarantine verdeca",
+    "name_en": "White",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "verdeca"
+    ],
+    "grapes_rule": null,
+    "evidence": "Colore: paglierino più o meno intenso talvolta con riflessi verdolini; Odore: armonico più o meno fruttato caratteristico"
+   },
+   {
+    "name": "Colline Joniche Tarantine Rosato",
+    "name_en": "Dry rosé",
+    "colour": "rose",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Colore: rosa più o meno intenso; Odore: fruttato, delicato, gradevole; Sapore: fresco, asciutto, armonico"
+   },
+   {
+    "name": "Colline Joniche Tarantine Rosso",
+    "name_en": "Dry red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Colore: rubino più o meno intenso, tendente al granato con l’invecchiamento ... Sapore: asciutto, di corpo, giustamente tannico"
+   },
+   {
+    "name": "Colline Joniche Tarantine Novello",
+    "name_en": "Young red (novello)",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Colore: rubino più o meno intenso, tendente al violaceo ... Sapore: armonico, rotondo, fruttato, caratteristico"
+   },
+   {
+    "name": "Colline Joniche Tarantine Rosso Superiore",
+    "name_en": "Dry red, Superiore",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Rosso Superiore ... Sapore: asciutto, di corpo, giustamente tannico, armonico; Estratto non riduttore minimo:24,0 g/l."
+   },
+   {
+    "name": "Colline Joniche Tarantine Primitivo",
+    "name_en": "Red, sometimes slightly sweet",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Primitivo"
+    ],
+    "grapes_rule": null,
+    "evidence": "talvolta leggermente amabile e in tal caso il contenuto zuccherino non deve superare i 15,0 g/l"
+   },
+   {
+    "name": "Colline Joniche Tarantine Primitivo Superiore",
+    "name_en": "Dry red, Superiore",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Primitivo"
+    ],
+    "grapes_rule": null,
+    "evidence": "Primitivo Superiore ... Sapore: asciutto, di corpo, giustamente tannico, armonico"
+   },
+   {
+    "name": "Colline Joniche Tarantine Primitivo Liquoroso secco",
+    "name_en": "Dry fortified red",
+    "colour": "red",
+    "kinds": [
+     "fortified"
+    ],
+    "grapes": [
+     "Primitivo"
+    ],
+    "grapes_rule": null,
+    "evidence": "Primitivo Liquoroso secco ... Colore: granato più o meno intenso, tendente all’arancione ... almeno 16,00 % vol e un massimo di zucchieri residui 35 gr/l."
+   },
+   {
+    "name": "Colline Joniche Tarantine Primitivo Liquoroso dolce naturale",
+    "name_en": "Sweet fortified red",
+    "colour": "red",
+    "kinds": [
+     "fortified",
+     "sweet"
+    ],
+    "grapes": [
+     "Primitivo"
+    ],
+    "grapes_rule": null,
+    "evidence": "Primitivo Liquoroso dolce naturale ... Sapore: tipico, armonico, pieno, dolce. almeno 15,00 % vol e un massimo di zucchieri residui 50 gr/l."
+   }
+  ],
+  "main_grapes": [
+   "CABERNET SAUVIGNON N.",
+   "Verdeca",
+   "Primitivo",
+   "Chardonnay"
+  ],
+  "styles_omitted": 0,
+  "note": "Colline Joniche Tarantine comes from the red limestone soils of the Murgia hills near Taranto in Puglia. It makes dry whites, rosés and reds, a sparkling white, a novello, a Verdeca and several Primitivo wines, from a dry red to dry and sweet fortified versions with up to 50 g/l of sugar. The share of the named grape and the grapes in the blended wines are not stated, and the list of wines described here may not be complete."
+ },
+ {
+  "region_id": "it-colline-lucchesi",
+  "register_id": "PDO-IT-A1387",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/28411",
+  "source_title": "Single document for Colline Lucchesi, EU register of geographical indications (eAmbrosia)",
+  "language": "it",
+  "styles": [
+   {
+    "name": "Colline Lucchesi rosso",
+    "name_en": "Dry red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "colore: rosso rubino brillante, tendente al granato se invecchiato; ... sapore: asciutto, armonico, morbido, vivace solo se dell'annata"
+   },
+   {
+    "name": "Colline Lucchesi Rosso Riserva",
+    "name_en": "Dry red, Riserva",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Colline Lucchesi Rosso Riserva ... titolo alcolometrico volumico totale minimo: 11,50% vol ... colore: rosso rubino brillante"
+   },
+   {
+    "name": "Colline Lucchesi Sangiovese",
+    "name_en": "Dry red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Sangiovese"
+    ],
+    "grapes_rule": null,
+    "evidence": "Colline Lucchesi Sangiovese ... colore: rosso rubino, granato se invecchiato; odore: caratteristico e gradevole; sapore: asciutto ed armonico"
+   },
+   {
+    "name": "Colline Lucchesi Sangiovese Riserva",
+    "name_en": "Dry red, Riserva",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Sangiovese"
+    ],
+    "grapes_rule": null,
+    "evidence": "Colline Lucchesi Sangiovese Riserva ... titolo alcolometrico volumico totale minimo: 12,00% vol"
+   },
+   {
+    "name": "Colline Lucchesi Merlot",
+    "name_en": "Dry red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Merlot"
+    ],
+    "grapes_rule": null,
+    "evidence": "Colline Lucchesi\" rosso anche con la menzione Riserva e con l’indicazione del vitigno Sangiovese e Merlot"
+   },
+   {
+    "name": "Colline Lucchesi Merlot Riserva",
+    "name_en": "Full, dry red, Riserva",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Merlot"
+    ],
+    "grapes_rule": null,
+    "evidence": "Colline Lucchesi Merlot Riserva ... colore: rosso rubino, con tendenza al granato se invecchiato; ... sapore: pieno, asciutto"
+   },
+   {
+    "name": "Colline Lucchesi Bianco",
+    "name_en": "Dry white",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Colline Lucchesi Bianco ... colore: paglierino più o meno intenso; odore: delicato, gradevole, caratteristico; sapore: asciutto, delicato, armonico"
+   },
+   {
+    "name": "Colline Lucchesi Sauvignon",
+    "name_en": "Dry white",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Sauvignon"
+    ],
+    "grapes_rule": null,
+    "evidence": "Colline Lucchesi Sauvignon ... colore: dal paglierino al dorato chiaro; odore: delicato, quasi aromatico; sapore: asciutto, vellutato, gradevole"
+   },
+   {
+    "name": "Colline Lucchesi Vermentino",
+    "name_en": "Soft, fruity white",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Vermentino"
+    ],
+    "grapes_rule": null,
+    "evidence": "intenso e delicato nella tipologia Colline Lucchesi Vermentino ... morbido e fruttato nella tipologia Colline Lucchesi Vermentino."
+   },
+   {
+    "name": "Colline Lucchesi Vin Santo Secco",
+    "name_en": "Dry Vin Santo",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Colline Lucchesi Vin Santo Secco ... minimo: 16,00% vol ... colore: giallo dorato intenso tendente all'ambrato ... sapore: asciutto, vellutato"
+   },
+   {
+    "name": "Colline Lucchesi Vin Santo Amabile",
+    "name_en": "Sweet Vin Santo",
+    "colour": "white",
+    "kinds": [
+     "still",
+     "sweet"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Colline Lucchesi Vin Santo Amabile ... colore: giallo dorato intenso tendente all'ambrato ... sapore: piacevolmente dolce di passito"
+   },
+   {
+    "name": "Colline Lucchesi Vin Santo Occhio di Pernice",
+    "name_en": "Sweet pink Vin Santo",
+    "colour": "rose",
+    "kinds": [
+     "still",
+     "sweet"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Vin Santo Occhio di Pernice ... colore: dal rosa pallido al rosa intenso con riflessi granati; odore: intenso caratteristico; sapore: dolce, morbido, vellutato"
+   }
+  ],
+  "main_grapes": [
+   "Vermentino B",
+   "Canaiolo Nero N",
+   "GRECHETTO B.",
+   "Greco B",
+   "CILIEGIOLO N.",
+   "Chardonnay B",
+   "Merlot N",
+   "Malvasia Bianca B",
+   "SYRAH N.",
+   "SAUVIGNON B.",
+   "Sangiovese N",
+   "Trebbiano Toscano B"
+  ],
+  "styles_omitted": 0,
+  "note": "Colline Lucchesi comes from the hills around Lucca, Capannori and Porcari in northern Tuscany, between the Apennines and the sea, where vineyards share the mid-slopes with olive groves. It makes dry reds (also Riserva, and as Sangiovese and Merlot), dry whites including Sauvignon and Vermentino, and golden-amber Vin Santo, dry or sweet, plus a sweet pink Occhio di Pernice. The share of the named grape, the grapes in the blended wines and the Riserva ageing period are not stated, and the list of wines described here may not be complete."
+ },
+ {
+  "region_id": "it-colline-novaresi",
+  "register_id": "PDO-IT-A1100",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/28187",
+  "source_title": "Single document for Colline Novaresi, EU register of geographical indications (eAmbrosia)",
+  "language": "it",
+  "styles": [
+   {
+    "name": "Colline Novaresi rosso",
+    "name_en": "Red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Rosso: colore rosso più o meno intenso, profumo intenso e sapore armonico e pieno"
+   },
+   {
+    "name": "Colline Novaresi novello",
+    "name_en": "Young wine (novello), pink to red",
+    "colour": null,
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Novello: da rosato a rosso più o meno intenso profumo delicato e fruttato, sapore armonico e intenso"
+   },
+   {
+    "name": "Colline Novaresi Nebbiolo",
+    "name_en": "Red, sometimes pinkish",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Nebbiolo"
+    ],
+    "grapes_rule": null,
+    "evidence": "Nebbiolo: colore rosso più o meno intenso, talvolta rosato, dal caratteristico profumo intenso e sapore tipico e armonnico"
+   },
+   {
+    "name": "Colline Novaresi Vespolina",
+    "name_en": "Dry red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Vespolina"
+    ],
+    "grapes_rule": null,
+    "evidence": "Vespolina: colore più o meno intenso e profumo vinoso e fruttato sapore asciutto e armonico"
+   },
+   {
+    "name": "Colline Novaresi Uva Rara",
+    "name_en": "Red, sometimes lively",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Uva Rara"
+    ],
+    "grapes_rule": null,
+    "evidence": "Uva Rara: colore rubino più o meno intenso , profumo vinoso e sapore armonico talvolta vivace"
+   },
+   {
+    "name": "Colline Novaresi Barbera",
+    "name_en": "Dry red, sometimes lively",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Barbera"
+    ],
+    "grapes_rule": null,
+    "evidence": "Barbera: colore rosso rubino e profumo vinoso, sapore asciutto e talvolta vivace"
+   },
+   {
+    "name": "Colline Novaresi Croatina",
+    "name_en": "Red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Croatina"
+    ],
+    "grapes_rule": null,
+    "evidence": "Colline Novaresi rosso,novello,Nebbiolo,Vespolina,Uva Rara,Barbera,Croatina"
+   },
+   {
+    "name": "Colline Novaresi Bianco",
+    "name_en": "White with a slightly bitter finish",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Bianco: colore giallo paglierino più o meno intenso profumo fragrante e delicato, sapore leggermente amarognolo, talvolta vivace"
+   },
+   {
+    "name": "Colline Novaresi Rosato",
+    "name_en": "Rosé",
+    "colour": "rose",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "COLLINE NOVARESI Rosato e Rosato Novello ... colore:rosa più o meno intenso odore :intenso sapore: armonico e intenso"
+   },
+   {
+    "name": "Colline Novaresi Rosato Novello",
+    "name_en": "Young rosé (novello)",
+    "colour": "rose",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "COLLINE NOVARESI Rosato e Rosato Novello"
+   }
+  ],
+  "main_grapes": [
+   "Vespolina N",
+   "Barbera N",
+   "Erbaluce B",
+   "CROATINA N.",
+   "NEBBIOLO N.",
+   "Uva Rara N"
+  ],
+  "styles_omitted": 0,
+  "note": "Colline Novaresi comes from 26 communes in the province of Novara in northern Piedmont, between the Sesia and Ticino rivers, on moraine and alluvial soils in sight of Monte Rosa. It makes a red, a white with a slightly bitter finish, rosés and novellos, and reds named after Nebbiolo, Vespolina, Uva Rara, Barbera and Croatina. The share of the named grape and the grapes in the blended wines are not stated."
+ },
+ {
+  "region_id": "it-colline-saluzzesi",
+  "register_id": "PDO-IT-A1106",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/29287",
+  "source_title": "Single document for Colline Saluzzesi, EU register of geographical indications (eAmbrosia)",
+  "language": "it",
+  "styles": [
+   {
+    "name": "Colline Saluzzesi rosso",
+    "name_en": "Fresh, dry, fruity red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "colore : rosso rubino; odore: fruttato. vinoso, intenso caratteristico; sapore: fresco, secco, fruttato intenso, caratteristico"
+   },
+   {
+    "name": "Colline Saluzzesi Barbera",
+    "name_en": "Dry red, also with a vineyard name",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Barbera"
+    ],
+    "grapes_rule": null,
+    "evidence": "Colline Saluzzesi Barbera,Chatus anche con menzione vigna ... sapore: asciutto, armonico, vellutato, leggermente tannico"
+   },
+   {
+    "name": "Colline Saluzzesi Chatus",
+    "name_en": "Dry red, also with a vineyard name",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Chatus"
+    ],
+    "grapes_rule": null,
+    "evidence": "Colline Saluzzesi Barbera,Chatus anche con menzione vigna ... sapore: asciutto, armonico, vellutato, leggermente tannico"
+   },
+   {
+    "name": "Colline Saluzzesi Pelaverga",
+    "name_en": "Light red, dry or off-dry",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Pelaverga"
+    ],
+    "grapes_rule": null,
+    "evidence": "colore: rosso rubino tenue o rosato ... delicatamente fruttato con sentore di ciliegia e lampone, speziato ... sapore: secco, armonico morbido. Nel tipo amabile"
+   },
+   {
+    "name": "Colline Saluzzesi Pelaverga rosato",
+    "name_en": "Rosé, dry or off-dry",
+    "colour": "rose",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Pelaverga"
+    ],
+    "grapes_rule": null,
+    "evidence": "Colline Saluzzesi Pelaverga, Colline Saluzzesi Pelaverga rosato ... colore: rosso rubino tenue o rosato più o meno intenso"
+   },
+   {
+    "name": "Colline Saluzzesi Quagliano",
+    "name_en": "Sweet light red",
+    "colour": "red",
+    "kinds": [
+     "still",
+     "sweet"
+    ],
+    "grapes": [
+     "Quagliano"
+    ],
+    "grapes_rule": null,
+    "evidence": "colore: rosso tenue ... sapore : amabile e gradevolmente dolce, di medio corpo, fruttato, talvolta vivace"
+   },
+   {
+    "name": "Colline Saluzzesi Quagliano spumante",
+    "name_en": "Sweet sparkling light red",
+    "colour": "red",
+    "kinds": [
+     "sparkling",
+     "sweet"
+    ],
+    "grapes": [
+     "Quagliano"
+    ],
+    "grapes_rule": null,
+    "evidence": "Quagliano spumante ... spuma : fine e persistente ; colore: rosso tenue tendente al violaceo ... sapore : gradevolmente dolce"
+   }
+  ],
+  "main_grapes": [
+   "BARBERA N.",
+   "Chatus N",
+   "Pelaverga N",
+   "Quagliano N"
+  ],
+  "styles_omitted": 0,
+  "note": "Colline Saluzzesi comes from 14 communes around Saluzzo in the province of Cuneo, on slightly acidic foothill soils that give fresh, fine wines with delicate fruit and floral aromas. Pelaverga shows cherry, raspberry and spice; Quagliano is a sweet, violet-scented light red, also sparkling. The share of the named grape and the grapes in the plain red are not stated."
+ },
+ {
+  "region_id": "it-colline-savonesi",
+  "register_id": "PGI-IT-A0362",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/28322",
+  "source_title": "Single document for Colline Savonesi, EU register of geographical indications (eAmbrosia)",
+  "language": "it",
+  "styles": [
+   {
+    "name": "Colline Savonesi bianco",
+    "name_en": "Fresh white",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Colline Savonesi bianco ... Colore: giallo più o meno intenso Profumo: delicato Sapore: fresco ed equilibrato"
+   },
+   {
+    "name": "Colline Savonesi bianco frizzante",
+    "name_en": "Lightly sparkling white",
+    "colour": "white",
+    "kinds": [
+     "semi-sparkling"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Colline Savonesi bianco frizzante ... Colore: giallo più o meno intenso Profumo: delicato Sapore: fresco ed equilibrato"
+   },
+   {
+    "name": "Colline Savonesi bianco passito",
+    "name_en": "Golden white from dried grapes",
+    "colour": "white",
+    "kinds": [
+     "still",
+     "dried-grape"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Colline Savonesi bianco passito ... Colore: giallo dorato Profumo: intenso e persistente Sapore: equilibrato e persistente"
+   },
+   {
+    "name": "Colline Savonesi Lumassina",
+    "name_en": "Fresh, herbaceous white",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Lumassina"
+    ],
+    "grapes_rule": null,
+    "evidence": "Colline Savonesi Lumassina ... Colore: giallo più o meno intenso con riflessi verdognoli Profumo: fresco delicato ed erbaceo"
+   },
+   {
+    "name": "Colline Savonesi rosato",
+    "name_en": "Fresh rosé",
+    "colour": "rose",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Colline Savonesi rosato ... Colore: rosato Profumo: delicato Sapore: fresco ed equilibrato"
+   },
+   {
+    "name": "Colline Savonesi rosso",
+    "name_en": "Red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Colline Savonesi rosso ... Colore: rosso più o meno intenso Profumo: delicato Sapore: equilibrato"
+   },
+   {
+    "name": "Colline Savonesi rosso novello",
+    "name_en": "Young red (novello)",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Colline Savonesi rosso novello ... Colore: rubino più o meno carico Profumo: vinoso Sapore: fresco ed equilibrato"
+   }
+  ],
+  "main_grapes": [
+   "Lumassina B",
+   "Alicante"
+  ],
+  "styles_omitted": 0,
+  "note": "Colline Savonesi is a regional wine from the hills of the province of Savona in Liguria, where sailors and merchants are credited with bringing in vines and dry-stone terracing from the early Middle Ages. It is made as white (also lightly sparkling and as a golden passito), rosé, red, novello and a fresh, herbaceous Lumassina. The sweetness of the passito is not described, and which grapes go into the blended wines is not stated."
+ },
+ {
+  "region_id": "it-colline-teramane-montepulciano-d-abruzzo",
+  "register_id": "PDO-IT-A0876",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/25664",
+  "source_title": "Single document for Colline Teramane Montepulciano d’Abruzzo, EU register of geographical indications (eAmbrosia)",
+  "language": "it",
+  "styles": [
+   {
+    "name": "Montepulciano d’Abruzzo Colline Teramane",
+    "name_en": "Dry, full-bodied red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Colore: rosso rubino intenso con lievi sfumature violacee, tendenti al granato con l'invecchiamento; ... Sapore: asciutto, pieno, robusto, armonico e vellutato"
+   },
+   {
+    "name": "Montepulciano d’Abruzzo Colline Teramane riserva",
+    "name_en": "Dry, full-bodied red, Riserva",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Montepulciano d’Abruzzo Colline Teramane e Montepulciano d’Abruzzo Colline Teramane riserva"
+   }
+  ],
+  "main_grapes": [
+   "MONTEPULCIANO N.",
+   "Sangiovese N"
+  ],
+  "styles_omitted": 0,
+  "note": "Montepulciano d'Abruzzo Colline Teramane is a deep ruby, robust and velvety red from the hills of the province of Teramo, between the Adriatic and the Gran Sasso and Laga mountains, also made as a Riserva. Montepulciano and Sangiovese are the main grapes, but their shares and the Riserva ageing period are not stated."
+ },
+ {
+  "region_id": "it-conero",
+  "register_id": "PDO-IT-A0449",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/23597",
+  "source_title": "Single document for Cònero, EU register of geographical indications (eAmbrosia)",
+  "language": "it",
+  "styles": [
+   {
+    "name": "Cònero",
+    "name_en": "Dry, full-bodied red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "I vini Cònero DOP sono di colore rosso rubino; all'odore sono gradevoli e vinosi; al sapore armonici, asciutti e ricchi di corpo."
+   }
+  ],
+  "main_grapes": [
+   "MONTEPULCIANO N.",
+   "SANGIOVESE N."
+  ],
+  "styles_omitted": 0,
+  "note": "Cònero is a single dry, full-bodied ruby red from the slopes of Monte Cònero around Ancona, where Montepulciano and Sangiovese are said to find their ideal home. The share of each grape is not stated."
+ },
+ {
+  "region_id": "it-conselvano",
+  "register_id": "PGI-IT-A0519",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/23784",
+  "source_title": "Single document for Conselvano, EU register of geographical indications (eAmbrosia)",
+  "language": "it",
+  "styles": [
+   {
+    "name": "Conselvano Bianco",
+    "name_en": "White",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "I vini bianchi si caratterizzano per la complessità dei profumi ... un’eccellente sapidità con un finale fresco e vivace."
+   },
+   {
+    "name": "Conselvano Bianco frizzante",
+    "name_en": "Lightly sparkling white",
+    "colour": "white",
+    "kinds": [
+     "semi-sparkling"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Bianco, Bianco frizzante, anche con specificazione del vitigno."
+   },
+   {
+    "name": "Conselvano Rosato",
+    "name_en": "Rosé, off-dry to dry",
+    "colour": "rose",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Essi si caratterizzano per un colore rosato più o meno intenso ... un sapore tendenzialmente dall’amabile all’asciutto"
+   },
+   {
+    "name": "Conselvano Rosato frizzante",
+    "name_en": "Lightly sparkling rosé",
+    "colour": "rose",
+    "kinds": [
+     "semi-sparkling"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Rosato, Rosato frizzante, anche con specificazione del vitigno."
+   },
+   {
+    "name": "Conselvano Rosso",
+    "name_en": "Red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "I vini rossi presentano un colore dal chiaro al rubino al rosso granato con riflessi violacei"
+   },
+   {
+    "name": "Conselvano Rosso frizzante",
+    "name_en": "Lightly sparkling red",
+    "colour": "red",
+    "kinds": [
+     "semi-sparkling"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Rosso, Rosso frizzante, Novello, anche con specificazione del vitigno."
+   },
+   {
+    "name": "Conselvano Novello",
+    "name_en": "Young red (novello)",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Rosso, Rosso frizzante, Novello, anche con specificazione del vitigno."
+   }
+  ],
+  "main_grapes": [
+   "CABERNET SAUVIGNON N.",
+   "CABERNET FRANC N.",
+   "Incrocio Bianco Fedit 51 C.S.G. B",
+   "Chardonnay",
+   "CARMENERE N.",
+   "Moscato Giallo B",
+   "Moscato Bianco B",
+   "Merlot N",
+   "Marzemino N",
+   "Marzemina Bianca B",
+   "Manzoni Rosa Rs",
+   "Manzoni Moscato N",
+   "MANZONI BIANCO B.",
+   "MALVASIA ISTRIANA B.",
+   "Syrah N",
+   "Sauvignon B",
+   "TREBBIANO TOSCANO",
+   "Tocai Friulano B",
+   "Riesling Italico B",
+   "Riesling B",
+   "Refosco dal Peduncolo Rosso N",
+   "Raboso Veronese N",
+   "Raboso Piave N",
+   "Pinot Nero N",
+   "Pinot Grigio G",
+   "Pinot Bianco B",
+   "Pinella B",
+   "Petit Verdot N",
+   "Barbera"
+  ],
+  "styles_omitted": 0,
+  "note": "Conselvano is a regional wine from the plain south of Padua around Conselve, made as white, rosé and red, each also lightly sparkling, plus a novello red; each may carry a grape name. Local grapes such as Raboso Piave, Refosco dal Peduncolo Rosso, Tai and the Moscatos grow alongside international ones, with reds planted on clay and whites on sandier soils. The list of main grapes is very long and in practice covers most varieties allowed; the share of the named grape and the grapes in the blended wines are not stated."
+ },
+ {
+  "region_id": "it-contea-di-sclafani",
+  "register_id": "PDO-IT-A0775",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/23881",
+  "source_title": "Single document for Contea di Sclafani, EU register of geographical indications (eAmbrosia)",
+  "language": "it",
+  "styles": [
+   {
+    "name": "Contea di Sclafani Rosso",
+    "name_en": "Dry red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Colore: rosso rubino, più o meno carico ... Sapore: asciutto, armonico, ricco di struttura, elegante, fruttato"
+   },
+   {
+    "name": "Contea di Sclafani Riserva",
+    "name_en": "Red, Riserva, also with a grape name",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "“Contea di Sclafani” Riserva con o senza riferimento al nome di vitigno. ... Colore: dal rosso rubino carico al granato"
+   },
+   {
+    "name": "Contea di Sclafani Novello",
+    "name_en": "Young red (novello)",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "“Contea di Sclafani” Sangiovese e Novello. ... Colore: rosso rubino, più o meno carico"
+   },
+   {
+    "name": "Contea di Sclafani Nero d’Avola o Calabrese",
+    "name_en": "Dry red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Nero d’Avola",
+     "Calabrese"
+    ],
+    "grapes_rule": null,
+    "evidence": "“Contea di Sclafani” Rosso, Nerello Mascalese, Perricone, Nero d’Avola o Calabrese, Cabernet Sauvignon, Pinot Nero, Syrah, Merlot"
+   },
+   {
+    "name": "Contea di Sclafani Perricone",
+    "name_en": "Dry red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Perricone"
+    ],
+    "grapes_rule": null,
+    "evidence": "“Contea di Sclafani” Rosso, Nerello Mascalese, Perricone, Nero d’Avola o Calabrese, Cabernet Sauvignon, Pinot Nero, Syrah, Merlot"
+   },
+   {
+    "name": "Contea di Sclafani Nerello Mascalese",
+    "name_en": "Dry red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Nerello Mascalese"
+    ],
+    "grapes_rule": null,
+    "evidence": "“Contea di Sclafani” Rosso, Nerello Mascalese, Perricone, Nero d’Avola o Calabrese, Cabernet Sauvignon, Pinot Nero, Syrah, Merlot"
+   },
+   {
+    "name": "Contea di Sclafani Rosato",
+    "name_en": "Fresh rosé",
+    "colour": "rose",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Colore: rosato tenue più o meno carico; Odore: gradevole, fine, fruttato, fragrante; Sapore: delicato, armonico, fresco, vivace."
+   },
+   {
+    "name": "Contea di Sclafani Bianco",
+    "name_en": "Dry white",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Colore: giallo paglierino più o meno intenso, talvolta con riflessi verdognoli ... sapido, asciutto, caratteristico con retrogusto a volte amarognolo"
+   },
+   {
+    "name": "Contea di Sclafani Ansonica o Insolia",
+    "name_en": "Dry white",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Ansonica",
+     "Insolia"
+    ],
+    "grapes_rule": null,
+    "evidence": "“Contea di Sclafani” Bianco, Ansonica o Insolia, Catarratto, Grecanico, Grillo, Chardonnay, Pinot Bianco, Sauvignon."
+   },
+   {
+    "name": "Contea di Sclafani Catarratto",
+    "name_en": "Dry white",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Catarratto"
+    ],
+    "grapes_rule": null,
+    "evidence": "“Contea di Sclafani” Bianco, Ansonica o Insolia, Catarratto, Grecanico, Grillo, Chardonnay, Pinot Bianco, Sauvignon."
+   },
+   {
+    "name": "Contea di Sclafani Grillo",
+    "name_en": "Dry white",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Grillo"
+    ],
+    "grapes_rule": null,
+    "evidence": "“Contea di Sclafani” Bianco, Ansonica o Insolia, Catarratto, Grecanico, Grillo, Chardonnay, Pinot Bianco, Sauvignon."
+   },
+   {
+    "name": "Contea di Sclafani Spumante bianco",
+    "name_en": "Sparkling white, also with a grape name",
+    "colour": "white",
+    "kinds": [
+     "sparkling"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "“Contea di Sclafani” Spumante bianco o rosato con o senza riferimento al nome di vitigno. ... Colore: paglierino più o meno intenso o rosato tenue"
+   },
+   {
+    "name": "Contea di Sclafani Spumante rosato",
+    "name_en": "Sparkling rosé, also with a grape name",
+    "colour": "rose",
+    "kinds": [
+     "sparkling"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "“Contea di Sclafani” Spumante bianco o rosato con o senza riferimento al nome di vitigno. ... o rosato tenue"
+   },
+   {
+    "name": "Contea di Sclafani Dolce",
+    "name_en": "Sweet white",
+    "colour": "white",
+    "kinds": [
+     "still",
+     "sweet"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "“Contea di Sclafani” Dolce ... Colore: paglierino intenso; Odore: caratteristico, intenso; Sapore: vellutato, armonico."
+   },
+   {
+    "name": "Contea di Sclafani Dolce Vendemmia Tardiva",
+    "name_en": "Sweet late-harvest white",
+    "colour": "white",
+    "kinds": [
+     "still",
+     "sweet",
+     "late-harvest"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "“Contea di Sclafani” Dolce Vendemmia Tardiva ... Colore: dal paglierino intenso all’ambrato; odore: caratteristico, intenso, persistente"
+   }
+  ],
+  "main_grapes": [
+   "CALABRESE O NERO D'AVOLA",
+   "CABERNET SAUVIGNON N.",
+   "ANSONICA O INZOLIA",
+   "GRILLO",
+   "Nerello Mascalese N",
+   "Perricone N",
+   "Syrah",
+   "Sauvignon",
+   "Sangiovese",
+   "Pinot nero",
+   "Pinot bianco",
+   "Merlot",
+   "Grecanico",
+   "Chardonnay",
+   "Catarratto bianco lucido",
+   "Catarratto bianco comune"
+  ],
+  "styles_omitted": 9,
+  "note": "Contea di Sclafani, also called Valledolmo-Contea di Sclafani, comes from the hills of inland Sicily where the Palermo, Caltanissetta and Agrigento provinces meet; vine growing here is recorded from the 1300s. It covers dry reds, whites and rosés, Riserva and novello reds, sparkling white and rosé, a sweet white and a sweet late-harvest wine, and many single-variety wines. The varietal wines left out here are Cabernet Sauvignon, Pinot Nero, Syrah, Merlot, Sangiovese, Grecanico, Chardonnay, Pinot Bianco and Sauvignon. The share of the named grape and the grapes in the blended wines are not stated. Pinot Nero, Pinot Bianco, Grecanico and the Catarratto varieties are listed as allowed only for sparkling wines."
+ },
+ {
+  "region_id": "it-contessa-entellina",
+  "register_id": "PDO-IT-A0776",
+  "source_url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/23891",
+  "source_title": "Single document for Contessa Entellina, EU register of geographical indications (eAmbrosia)",
+  "language": "it",
+  "styles": [
+   {
+    "name": "Contessa Entellina bianco",
+    "name_en": "Dry white",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Colore: paglierino più o meno intenso, talvolta con riflessi verdolini; odore: delicato, fruttato, caratteristico; sapore: secco, vivace, fresco"
+   },
+   {
+    "name": "Contessa Entellina Ansonica",
+    "name_en": "Dry white",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Ansonica"
+    ],
+    "grapes_rule": null,
+    "evidence": "“Contessa Entellina” bianco, Grecanico, Chardonnay,Sauvignon, Ansonica, Catarratto, Fiano, Viognier."
+   },
+   {
+    "name": "Contessa Entellina Catarratto",
+    "name_en": "Dry white",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Catarratto"
+    ],
+    "grapes_rule": null,
+    "evidence": "“Contessa Entellina” bianco, Grecanico, Chardonnay,Sauvignon, Ansonica, Catarratto, Fiano, Viognier."
+   },
+   {
+    "name": "Contessa Entellina Grecanico",
+    "name_en": "Dry white",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Grecanico"
+    ],
+    "grapes_rule": null,
+    "evidence": "“Contessa Entellina” bianco, Grecanico, Chardonnay,Sauvignon, Ansonica, Catarratto, Fiano, Viognier."
+   },
+   {
+    "name": "Contessa Entellina Chardonnay",
+    "name_en": "Dry white",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Chardonnay"
+    ],
+    "grapes_rule": null,
+    "evidence": "“Contessa Entellina” bianco, Grecanico, Chardonnay,Sauvignon, Ansonica, Catarratto, Fiano, Viognier."
+   },
+   {
+    "name": "Contessa Entellina Sauvignon",
+    "name_en": "Dry white",
+    "colour": "white",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Sauvignon"
+    ],
+    "grapes_rule": null,
+    "evidence": "“Contessa Entellina” bianco, Grecanico, Chardonnay,Sauvignon, Ansonica, Catarratto, Fiano, Viognier."
+   },
+   {
+    "name": "Contessa Entellina rosso",
+    "name_en": "Dry red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Colore: rosso rubino tendente al granato se invecchiato; odore: vinoso, caratteristico, intenso; sapore: asciutto, rotondo, armonico, vellutato, corposo"
+   },
+   {
+    "name": "Contessa Entellina rosso riserva",
+    "name_en": "Dry red, aged at least 2 years",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "“Contessa Entellina” rosso ... rosso riserva ... invecchiamento di almeno due anni per la tipologia riserva"
+   },
+   {
+    "name": "Contessa Entellina Nero d’Avola",
+    "name_en": "Dry red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Nero d’Avola"
+    ],
+    "grapes_rule": null,
+    "evidence": "“Contessa Entellina” rosso,Cabernet Sauvignon, Merlot, Pinot nero, Nero d’Avola, Syrah, rosso riserva."
+   },
+   {
+    "name": "Contessa Entellina Cabernet Sauvignon",
+    "name_en": "Dry red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Cabernet Sauvignon"
+    ],
+    "grapes_rule": null,
+    "evidence": "“Contessa Entellina” rosso,Cabernet Sauvignon, Merlot, Pinot nero, Nero d’Avola, Syrah, rosso riserva."
+   },
+   {
+    "name": "Contessa Entellina Merlot",
+    "name_en": "Dry red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Merlot"
+    ],
+    "grapes_rule": null,
+    "evidence": "“Contessa Entellina” rosso,Cabernet Sauvignon, Merlot, Pinot nero, Nero d’Avola, Syrah, rosso riserva."
+   },
+   {
+    "name": "Contessa Entellina Pinot nero",
+    "name_en": "Dry red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Pinot nero"
+    ],
+    "grapes_rule": null,
+    "evidence": "“Contessa Entellina” rosso,Cabernet Sauvignon, Merlot, Pinot nero, Nero d’Avola, Syrah, rosso riserva."
+   },
+   {
+    "name": "Contessa Entellina Syrah",
+    "name_en": "Dry red",
+    "colour": "red",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [
+     "Syrah"
+    ],
+    "grapes_rule": null,
+    "evidence": "“Contessa Entellina” rosso,Cabernet Sauvignon, Merlot, Pinot nero, Nero d’Avola, Syrah, rosso riserva."
+   },
+   {
+    "name": "Contessa Entellina rosato",
+    "name_en": "Dry rosé",
+    "colour": "rose",
+    "kinds": [
+     "still"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "Colore: rosato talvolta con riflessi aranciati; odore: fine, caratteristico, intenso; sapore: asciutto, fragrante, vellutato."
+   },
+   {
+    "name": "Contessa Entellina vendemmia tardiva",
+    "name_en": "Late-harvest white, dry to sweet",
+    "colour": "white",
+    "kinds": [
+     "still",
+     "late-harvest",
+     "sweet"
+    ],
+    "grapes": [],
+    "grapes_rule": null,
+    "evidence": "“Contessa Entellina” vendemmia tardiva. ... Colore: paglierino carico tendente al dorato; ... sapore: dal secco al dolce, morbido, vellutato."
+   }
+  ],
+  "main_grapes": [
+   "Viogner B",
+   "CALABRESE O NERO D'AVOLA",
+   "ANSONICA O INZOLIA",
+   "Chardonnay",
+   "CATARRATTO BIANCO COMUNE",
+   "MERLOT N.",
+   "SYRAH N.",
+   "SAUVIGNON B.",
+   "PINOT NERO N.",
+   "Grecanico",
+   "Fiano",
+   "Cabernet sauvignon"
+  ],
+  "styles_omitted": 2,
+  "note": "Contessa Entellina comes from the single commune of that name in the hills of the province of Palermo in Sicily. It makes fresh dry whites, round, velvety reds (the Riserva aged at least two years), a dry rosé with orange glints and a golden late-harvest wine from dry to sweet, plus many single-variety wines. The varietal wines left out here are Fiano and Viognier. The share of the named grape and the grapes in the blended wines are not stated."
+ }
+]
