@@ -303,7 +303,7 @@ const NOTE = {
   wake: 'Keep screen on: the screen stays awake while the atlas is open.',
   clear: 'Clear glass: thinner glass, so more of the map shows through.',
   clock: 'Local time: the time where the region is, under its name.',
-  stand: 'Stand view: half open like a small laptop, the map on the upright half, the time and details on the flat half. On uses it on any wide screen.',
+  stand: 'Stand view: half open like a small laptop, the map on the upright half, the time and details on the flat half. Auto needs the browser to report the fold (Chrome on Android does, Safari does not), so on iPhone choose On: it then uses any wide screen.',
   iris: 'Unfold reveal: when you open a foldable phone, the place opens as a round photo.',
 };
 const mode = () => app.classList.contains('mode-expert') ? 'expert' : 'beginner';

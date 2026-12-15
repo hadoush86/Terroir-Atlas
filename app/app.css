@@ -363,7 +363,11 @@ details.fold > summary { color: var(--accent); letter-spacing: .01em; }
 .chip { font-weight: 550; letter-spacing: .01em; }
 .chip[aria-pressed="true"], .chip.sm[aria-pressed="true"] { background: linear-gradient(180deg, #efd59f, var(--accent-fill)) var(--accent-fill); }
 .icon-btn { color: var(--text); }
-#q { font-size: 15px; }
+/* 16px or more: iPhone Safari zooms the whole page into any smaller text field and leaves it zoomed (device test, 15 Dec) */
+#q { font-size: 16px; }
+@media (pointer: coarse) {
+  input:not([type="range"]):not([type="checkbox"]):not([type="radio"]), select, textarea { font-size: max(16px, 1em); }
+}
 #results .k { letter-spacing: .14em; font-size: 10.5px; }
 #results .t { font-family: var(--serif); font-size: 16px; font-weight: 600; }
 .dot-badge { background: var(--wine); color: #fff; }
@@ -456,7 +460,10 @@ body.immersive #clabels, body.immersive #rlabels, body.immersive #profile { disp
 #immersive .rail button svg { width: 22px; height: 22px; }
 #immersive .rail button:hover { background: rgba(255, 250, 238, .14); }
 #immersive .rail button:focus-visible { outline: 2px solid #f6d58a; outline-offset: 1px; }
-#immersive .rail button[aria-pressed="true"] { color: #f6d58a; }
+/* on and off must look different at a glance (device test, 15 Dec): on is a gold disc with a dark icon, off a plain icon */
+#immersive .rail button[aria-pressed="false"] { opacity: .72; }
+#immersive .rail button[aria-pressed="true"] { color: #1d1609; background: #f6d58a; box-shadow: 0 0 0 1px rgba(246, 213, 138, .5), 0 4px 14px rgba(0, 0, 0, .3); opacity: 1; }
+#immersive .rail button[aria-pressed="true"]:hover { background: #fbe2a6; }
 #immersive .cap { position: absolute; left: calc(22px + var(--safe-l)); bottom: calc(22px + var(--safe-b)); right: 90px; pointer-events: none;
   text-shadow: 0 1px 14px rgba(0, 0, 0, .45); transition: opacity .9s; animation: ta-cap 1.6s .5s cubic-bezier(.2, .7, .2, 1) both; }
 @keyframes ta-cap { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }

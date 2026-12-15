@@ -4,7 +4,7 @@ import { OrbitControls } from '../vendor/three/OrbitControls.js';
 import { Globe, ll2v } from './globe.js';
 import { TileLRU } from './terrain.js';
 import * as Search from './search.js';
-import { countrySheet, regionSheet, grapeSheet, legendHTML, aboutHTML } from './panel.js';
+import { countrySheet, regionSheet, grapeSheet, legendHTML, aboutHTML, APP_VERSION } from './panel.js';
 import { getJSON, esc, makeUTM, reducedMotion, tileBase } from './util.js';
 import { themePref, setTheme, onTheme, sceneBg } from './theme.js';
 import { maybeTour, startTour, guideHTML } from './guide.js';
@@ -492,6 +492,24 @@ function buildCountryLabels() {
   }).sort((a, b) => (b.n > 0) - (a.n > 0) || a.rank - b.rank || b.n - a.n);
   box.hidden = state.level === 'region';
 }
+// the title block over the map (look.js #hero): names under its text are left out, so the two never print on top of
+// each other (device test, 15 Dec: 'The world of wine' over the globe's labels, 'Riesling' over United Kingdom)
+let heroRects = [], heroAt = 0;
+function titleRects() {
+  const now = performance.now();
+  if (now - heroAt < 200) return heroRects;
+  heroAt = now; heroRects = [];
+  const hero = document.getElementById('hero');
+  if (!hero || hero.hidden || getComputedStyle(hero).opacity === '0') return heroRects;
+  const c = canvas.getBoundingClientRect(), rg = document.createRange();
+  for (const el of hero.children) {
+    if (getComputedStyle(el).display === 'none') continue;
+    rg.selectNodeContents(el);
+    for (const b of rg.getClientRects()) if (b.width && b.height)
+      heroRects.push([b.left - c.left - 6, b.top - c.top - 4, b.right - c.left + 6, b.bottom - c.top + 4]);
+  }
+  return heroRects;
+}
 function placeCountryLabels() {
   const box = $('#clabels');
   if (!cLabels.length) return;
@@ -499,7 +517,7 @@ function placeCountryLabels() {
   box.hidden = false;
   const W = canvas.clientWidth, H = canvas.clientHeight, v = new THREE.Vector3();
   const d = camera.position.length(), maxRank = d > 3.2 ? 3 : d > 2.4 ? 4 : d > 1.7 ? 6 : 10;
-  const eye = camera.position.clone().normalize(), placed = [];
+  const eye = camera.position.clone().normalize(), title = titleRects(), placed = [...title];
   for (const l of cLabels) {
     const sel = l.iso === state.country;
     let vis = (sel || l.rank <= maxRank || l.n >= 5) && l.pos.clone().normalize().dot(eye) > 0.35;
@@ -508,7 +526,8 @@ function placeCountryLabels() {
       v.copy(l.pos).project(camera);
       x = (v.x + 1) / 2 * W; y = (1 - v.y) / 2 * H;
       const r = [x - l.w / 2 - 4, y - l.h / 2 - 2, x + l.w / 2 + 4, y + l.h / 2 + 2];
-      vis = r[2] > 0 && r[0] < W && r[3] > 0 && r[1] < H && (sel || !placed.some(p => r[0] < p[2] && r[2] > p[0] && r[1] < p[3] && r[3] > p[1]));
+      const hit = p => r[0] < p[2] && r[2] > p[0] && r[1] < p[3] && r[3] > p[1];
+      vis = r[2] > 0 && r[0] < W && r[3] > 0 && r[1] < H && !title.some(hit) && (sel || !placed.some(hit));
       if (vis) placed.push(r);
     }
     l.el.style.display = vis ? '' : 'none';
@@ -904,7 +923,22 @@ async function route() {
     else if (kind === 'g') {
       endProfile(); leaveTerrain();
       const g = decodeURIComponent(id);
-      const gh = await grapeSheet(g);
+      let gh;
+      try { gh = await grapeSheet(g); } catch (err) {
+        if (!/HTTP 404/.test(err?.message || '')) throw err;
+        // a link to a grape id that does not exist (e.g. #/g/riesling): go to the grape it plainly means, or say so
+        // and offer the nearest names, instead of blaming the connection (device test, 15 Dec)
+        await Search.load().catch(() => {});
+        if (seq !== routeSeq) return;
+        const hits = Search.query(g.replace(/[-_]+/g, ' '), 30).filter(x => x.k === 'grape').slice(0, 6);
+        if (hits[0] && hits[0].score >= 80 && !(hits[1] && hits[1].score >= hits[0].score - 2)) { location.replace(`#/g/${hits[0].id}`); return; }
+        setSheet(`<h1>No grape page called “${esc(g)}”</h1>
+          <p>${hits.length ? 'These grapes have a similar name:' : 'Try the search box above, which also knows synonyms.'}</p>
+          ${hits.length ? `<ul class="list">${hits.map(x => `<li><a class="link" href="#/g/${encodeURIComponent(x.id)}">${esc(x.t)}</a> <span class="note">${esc(x.s || '')}</span></li>`).join('')}</ul>` : ''}`, 'Grape not found');
+        sheet.classList.remove('expanded', 'collapsed');
+        crumbs([['Grapes', '#/f'], ['Not found', h]]);
+        return;
+      }
       if (seq !== routeSeq) return;
       // the display name, not the slug, in the tab title, favourites and crumb (audit item 8)
       const gname = (gh.match(/<h1[^>]*>([^<]*)<\/h1>/) || [, g])[1].replace(/&amp;/g, '&');
@@ -928,6 +962,9 @@ window.addEventListener('hashchange', route);
 
 // ---------------------------------------------------------------- boot
 (async () => {
+  // the welcome tour opens with the page, before the globe's data has loaded, so it never appears a moment later
+  // under a first tap (device test, 15 Dec); its steps do not need the globe
+  try { maybeTour(); } catch (e) { console.warn('Tour', e); }
   try {
     await initGlobe();
   } catch (e) {
@@ -942,8 +979,7 @@ window.addEventListener('hashchange', route);
     onUnfold: () => { if (state.level === 'region' && state.land && !reducedMotion()) { FX.rise(state.land, 1100); requestRender(); } } });
   $('#btn-window').addEventListener('click', () => Win.enter());
   requestAnimationFrame(loop);
-  // the welcome tour opens at once: after the intro flight (about 3 s) a first tap on the globe could land on it instead
-  const first = route(); maybeTour(); await first;
+  await route();
   window.__ta = { state, camera, Win, get globe() { return globe; } };
   if ('serviceWorker' in navigator && location.protocol !== 'file:') {
     // a new release takes over on its own: the new service worker activates at once (sw.js), and this page reloads
@@ -955,7 +991,24 @@ window.addEventListener('hashchange', route);
       reloading = true; location.reload();
     });
     navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then(reg => {
-      document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') reg.update().catch(() => {}); });
+      // version.json is always read from the network (sw.js: .json is network first). When it names a newer release,
+      // ask for the new service worker; if it has not taken over 15 s later, clear the stored copies and reload once.
+      let pending = false;
+      const check = () => fetch('version.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(v => {
+        if (!v?.version || v.version === APP_VERSION || pending) return;
+        pending = true; reg.update().catch(() => {});
+        setTimeout(async () => {
+          if (reloading || sessionStorage.getItem('ta-fresh') === v.version) return;
+          sessionStorage.setItem('ta-fresh', v.version); reloading = true;
+          try {
+            await Promise.all((await caches.keys()).map(k => caches.delete(k)));
+            await Promise.all((await navigator.serviceWorker.getRegistrations()).map(r => r.unregister()));
+          } catch (e) { /* reload anyway */ }
+          location.reload();
+        }, 15000);
+      }).catch(() => {});
+      check(); setInterval(() => { reg.update().catch(() => {}); check(); }, 30 * 60 * 1000);
+      document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') { reg.update().catch(() => {}); check(); } });
     }).catch(() => {});
   }
 })();

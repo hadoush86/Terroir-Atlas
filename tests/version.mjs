@@ -6,6 +6,8 @@ const sw = await readFile(new URL('sw.js', root), 'utf8'), panel = await readFil
   main = await readFile(new URL('app/main.js', root), 'utf8');
 const a = sw.match(/const VERSION = '([^']+)'/)?.[1], b = panel.match(/APP_VERSION = '([^']+)'/)?.[1];
 const fail = [];
+let file = null; try { file = JSON.parse(await readFile(new URL('version.json', root), 'utf8')).version; } catch (e) { /* missing */ }
+if (file !== a) fail.push(`version.json ${file} differs from sw.js VERSION ${a} (returning visitors compare it to the running release)`);
 if (!a || a !== b) fail.push(`sw.js VERSION ${a} differs from APP_VERSION ${b}`);
 if (!/skipWaiting\(\)/.test(sw) || !/clients\.claim\(\)/.test(sw)) fail.push('sw.js must skipWaiting and clients.claim');
 if (!/controllerchange/.test(main)) fail.push('main.js must reload on controllerchange');

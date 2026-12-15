@@ -153,6 +153,12 @@ body.no-clock #hero .lt { display: none; }
 
 /* legend and profile sit clear of the photo strip */
 .legend { bottom: calc(var(--dock-h, 0px) + var(--dock-b) + 8px) !important; }
+/* the key would show above the search bar behind a page pulled up to full height (device test, 15 Dec) */
+body:has(#sheet.expanded) #legend { visibility: hidden; }
+/* the strip behind the iPhone status bar and Dynamic Island takes the page colour of the chosen theme: Safari tints
+   that strip from a fixed element at the top of the page (device test, 15 Dec: stayed light in dark mode) */
+#statusTint { position: fixed; z-index: 60; top: 0; left: 0; right: 0; height: env(safe-area-inset-top, 0px); background: var(--bg); pointer-events: none; }
+body.immersive #statusTint { display: none; }
 
 /* ---------------------------------------------------------------- hide controls when the map is left alone */
 #rail, #dock, #toolbar, #hero .eb, #hero .sub, #hero .lt, #stage::before { transition: opacity .7s ease; }

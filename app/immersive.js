@@ -199,25 +199,34 @@ function realSegs() {
   return null;
 }
 /** Stand view: half-open like a small laptop (hinge across the screen), the map above the fold and details below it. */
-let lastMin = Math.min(innerWidth, innerHeight);
+let lastMin = Math.min(innerWidth, innerHeight), lastW = innerWidth, lastH = innerHeight;
+const coarse = () => matchMedia('(pointer: coarse)').matches;
+/** Safari reports no fold, so an unfold is read from the size alone: on a touch screen the short side and the area grow
+ *  and the width changes a lot. Turning the phone keeps the short side, and the keyboard changes only the height. */
+function unfolded(w, h) {
+  const m = Math.min(w, h);
+  if (lastMin < 560 && m >= 560) return true;
+  return coarse() && m >= lastMin * 1.15 && w * h >= lastW * lastH * 1.05 && Math.abs(w - lastW) >= lastW * .25;
+}
 function foldWatch() {
   const s = realSegs()?.slice(0, 2).sort((a, b) => a.y - b.y);
   // Settings > Stand view (look.js): Auto follows the fold, On also uses it on any wide screen, Off never
   let pref = 'auto'; try { pref = JSON.parse(localStorage.getItem('ta-look') || '{}').stand || 'auto'; } catch (e) { /* default */ }
   const fold = !on && !!s && Math.abs(s[0].y - s[1].y) > Math.abs(s[0].x - s[1].x);
-  const flat = !on && !fold && pref === 'on' && innerWidth > innerHeight && innerHeight >= 500;
+  // Safari tells the page nothing about the hinge, so On is the way to get it there: any wide screen at least 440 px tall
+  const flat = !on && !fold && pref === 'on' && innerWidth > innerHeight && innerHeight >= 440;
   const stand = pref !== 'off' && (fold || flat);
   document.body.classList.toggle('stand', stand);
   if (stand) document.documentElement.style.setProperty('--hinge', `${fold ? Math.round((s[0].y + s[0].h + s[1].y) / 2) : Math.round(innerHeight * .52)}px`);
   // unfold: the screen grows from phone size to unfolded size, and the map opens from the fold line
   const m = Math.min(innerWidth, innerHeight);
-  if (lastMin < 560 && m >= 560 && !reducedMotion()) {
+  if (unfolded(innerWidth, innerHeight) && !reducedMotion()) {
     const st = document.getElementById('stage');
     st.classList.remove('unfold'); void st.offsetWidth; st.classList.add('unfold');
     setTimeout(() => st.classList.remove('unfold'), 1200);
     opts?.onUnfold?.();
   }
-  lastMin = m;
+  lastMin = m; lastW = innerWidth; lastH = innerHeight;
 }
 addEventListener('resize', () => setTimeout(foldWatch, 60));
 addEventListener('ta:look', () => foldWatch());
