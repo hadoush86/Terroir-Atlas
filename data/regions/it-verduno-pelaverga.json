@@ -129,14 +129,10 @@
    "uva-rara",
    "uvalino",
    "verdot-petit",
-   "vespolina"
+   "vespolina",
+   "bonarda-piemontese"
   ],
-  "unresolved": [
-   {
-    "name": "Bonarda N",
-    "why": "ambiguous: [1543, 2826, 3251, 3626, 3736, 12830, 19014]"
-   }
-  ],
+  "unresolved": [],
   "note": "Every variety the product specification permits. Which of them are the main grapes, and any blending rules, are not read from the specification yet.",
   "sources": [
    {
@@ -195,7 +191,8 @@
    "avana": "Avana'",
    "bragat-rosa": "Bragat Rosa",
    "montanera": "Montanera",
-   "ruche": "Ruche'"
+   "ruche": "Ruche'",
+   "bonarda-piemontese": "Bonarda N"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
  },
@@ -204,7 +201,6 @@
    "Wine"
   ],
   "rules": {
-   "max_yield_hl_ha": 8.1,
    "max_yield_kg_ha": 9000.0,
    "min_planting_density_vines_ha": 3300.0
   },
@@ -215,7 +211,7 @@
     "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
     "accessed": "2026-12-11",
     "tier": "scholarly",
-    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected. The dataset's hl/ha figure (8.1) is left out because its hl/ha and kg/ha cannot both be right"
    }
   ]
  },

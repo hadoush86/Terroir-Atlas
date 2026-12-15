@@ -125,22 +125,12 @@
    "silvaner-gruen",
    "solaris",
    "veltliner-gruen",
-   "wuerzer"
+   "wuerzer",
+   "veltliner-fruehrot",
+   "chasselas-rose",
+   "savagnin-rose"
   ],
-  "unresolved": [
-   {
-    "name": "Früher Roter Malvasier N",
-    "why": "colour mismatch"
-   },
-   {
-    "name": "Roter Gutedel Rs",
-    "why": "ambiguous: [2493, 17272]"
-   },
-   {
-    "name": "Roter Traminer Rs",
-    "why": "ambiguous homonym in VIVC: GEWUERZTRAMINER (12609); SAVAGNIN ROSE (10797)"
-   }
-  ],
+  "unresolved": [],
   "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 4 names in that list could not be matched to a variety in the atlas: 08 Weißer Burgunder, 06 Ruländer, 05 Grüner Silvaner, 03 Blauer Spätburgunder.",
   "sources": [
    {
@@ -216,7 +206,10 @@
    "chasselas-blanc": "Weißer Gutedel",
    "riesling-weiss": "Weißer Riesling",
    "wuerzer": "Würzer",
-   "optima": "Optima"
+   "optima": "Optima",
+   "veltliner-fruehrot": "Früher Roter Malvasier N",
+   "chasselas-rose": "Roter Gutedel Rs",
+   "savagnin-rose": "Roter Traminer Rs"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [

@@ -63,7 +63,11 @@
    "trebbiano-toscano",
    "mandilaria",
    "kydonitsa",
-   "malagouzia"
+   "malagouzia",
+   "viognier",
+   "monemvassia",
+   "arinto",
+   "garnacha-tinta"
   ],
   "unresolved": [
    {
@@ -72,10 +76,6 @@
    },
    {
     "name": "Mavroudia",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Viogner",
     "why": "no exact match to a VIVC prime name in the atlas grape list"
    },
    {
@@ -91,19 +91,11 @@
     "why": "no exact match to a VIVC prime name in the atlas grape list"
    },
    {
-    "name": "Monemvasia",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
     "name": "Fokiano",
     "why": "no exact match to a VIVC prime name in the atlas grape list"
    },
    {
     "name": "Volitsa Mavri",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Arintho",
     "why": "no exact match to a VIVC prime name in the atlas grape list"
    },
    {
@@ -132,10 +124,6 @@
    },
    {
     "name": "Avgoustiatis",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Grenache Rouge",
     "why": "no exact match to a VIVC prime name in the atlas grape list"
    },
    {
@@ -169,6 +157,12 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-GR-A1606_sd0.txt."
+  },
+  "spec_names": {
+   "viognier": "Viogner",
+   "monemvassia": "Monemvasia",
+   "arinto": "Arintho",
+   "garnacha-tinta": "Grenache Rouge"
   }
  },
  "location": {

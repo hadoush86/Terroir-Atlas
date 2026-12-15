@@ -81,13 +81,11 @@
    "riesling-weiss",
    "sauvignon-blanc",
    "syrah",
-   "welschriesling"
+   "welschriesling",
+   "feteasca-neagra",
+   "viognier"
   ],
   "unresolved": [
-   {
-    "name": "Fetească Neagrăn",
-    "why": "not found in VIVC"
-   },
    {
     "name": "Marcelan R",
     "why": "not found in VIVC"
@@ -99,10 +97,6 @@
    {
     "name": "Tămâioasă Roză Rs",
     "why": "not found in VIVC"
-   },
-   {
-    "name": "Viogner B",
-    "why": "ambiguous: [13106, 13184]"
    }
   ],
   "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
@@ -128,7 +122,9 @@
    "riesling-weiss": "Riesling De Rhin",
    "welschriesling": "Riesling Italian",
    "sauvignon-blanc": "Sauvignon",
-   "syrah": "Syrah"
+   "syrah": "Syrah",
+   "feteasca-neagra": "Fetească Neagrăn",
+   "viognier": "Viogner B"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal_source": {

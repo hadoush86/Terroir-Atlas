@@ -108,20 +108,14 @@
    "pinot-noir",
    "riesling-weiss",
    "sauvignon-blanc",
-   "welschriesling"
+   "welschriesling",
+   "blaufraenkisch",
+   "viognier"
   ],
   "unresolved": [
    {
-    "name": "Burgund Mare N",
-    "why": "ambiguous: [1459, 9279]"
-   },
-   {
     "name": "Traminer Roz Rs",
     "why": "ambiguous: [10797, 12609]"
-   },
-   {
-    "name": "Viogner B",
-    "why": "ambiguous: [13106, 13184]"
    }
   ],
   "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
@@ -145,7 +139,9 @@
    "pinot-noir": "Pinot Noir",
    "riesling-weiss": "Riesling De Rhin",
    "welschriesling": "Riesling Italian",
-   "sauvignon-blanc": "Sauvignon"
+   "sauvignon-blanc": "Sauvignon",
+   "blaufraenkisch": "Burgund Mare N",
+   "viognier": "Viogner B"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal_source": {

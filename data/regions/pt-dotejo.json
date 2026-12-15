@@ -158,13 +158,13 @@
    "trincadeira-das-pratas",
    "valbom",
    "verdot-petit",
-   "vinhao"
+   "vinhao",
+   "trousseau-noir",
+   "palomino-fino",
+   "mollar-cano",
+   "trebbiano-toscano"
   ],
   "unresolved": [
-   {
-    "name": "Bastardo N",
-    "why": "ambiguous: [277, 1025, 8951, 12668, 15678, 17355]"
-   },
    {
     "name": "Bonvedro N",
     "why": "ambiguous homonym in VIVC: MONVEDRO DE SINES (26254); PARRALETA (8951)"
@@ -176,22 +176,6 @@
    {
     "name": "Malvasia B",
     "why": "ambiguous: [107, 213, 2473, 2742, 5082, 5648, 7256, 7266, 7269, 9927, 12231, 12628, 12989, 13127, 15162, 15674, 15676, 17676, 17689, 22730, 22968, 23555, 40880]"
-   },
-   {
-    "name": "Malvasia Rei B",
-    "why": "ambiguous homonym in VIVC: PALOMINO DE JEREZ (8887); PALOMINO FINO (8888)"
-   },
-   {
-    "name": "Negra Mole N",
-    "why": "ambiguous homonym in VIVC: NEGRU MOALE (8464); MOLLAR CANO (7901); MOLAR (15678)"
-   },
-   {
-    "name": "Tinta Negra N",
-    "why": "ambiguous homonym in VIVC: MOLLAR CANO (7901); MOLAR (15678)"
-   },
-   {
-    "name": "Tália B",
-    "why": "ambiguous: [8864, 12628, 15684]"
    }
   ],
   "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
@@ -284,7 +268,11 @@
    "trincadeira": "Trincadeira",
    "valbom": "Valbom",
    "vinhao": "Vinhão",
-   "carrega-tinto": "Grossa"
+   "carrega-tinto": "Grossa",
+   "trousseau-noir": "Bastardo N",
+   "palomino-fino": "Malvasia Rei B",
+   "mollar-cano": "Negra Mole N",
+   "trebbiano-toscano": "Tália B"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal_source": {

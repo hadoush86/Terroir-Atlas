@@ -81,17 +81,11 @@
    "pinot-noir",
    "sauvignon-blanc",
    "syrah",
-   "welschriesling"
+   "welschriesling",
+   "blaufraenkisch",
+   "feteasca-neagra"
   ],
   "unresolved": [
-   {
-    "name": "Burgund Mare N",
-    "why": "ambiguous: [1459, 9279]"
-   },
-   {
-    "name": "Fetească Neagrăn",
-    "why": "not found in VIVC"
-   },
    {
     "name": "Traminer Roz Rs",
     "why": "ambiguous: [10797, 12609]"
@@ -129,7 +123,9 @@
    "welschriesling": "Riesling Italian",
    "sauvignon-blanc": "Sauvignon",
    "syrah": "Syrah",
-   "riesling-weiss": "Riesling de Rhin"
+   "riesling-weiss": "Riesling de Rhin",
+   "blaufraenkisch": "Burgund Mare N",
+   "feteasca-neagra": "Fetească Neagrăn"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [

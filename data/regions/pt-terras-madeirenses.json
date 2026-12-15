@@ -61,22 +61,12 @@
    "chardonnay-blanc",
    "tinta-barroca",
    "malvasia-di-sardegna-rosada",
-   "deliciosa"
+   "deliciosa",
+   "trousseau-noir",
+   "trebbiano-toscano",
+   "mollar-cano"
   ],
-  "unresolved": [
-   {
-    "name": "Bastardo",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Talia",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Tinta Negra",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   }
-  ],
+  "unresolved": [],
   "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
   "sources": [
    {
@@ -95,6 +85,11 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-PT-A0040_sd0.txt."
+  },
+  "spec_names": {
+   "trousseau-noir": "Bastardo",
+   "trebbiano-toscano": "Talia",
+   "mollar-cano": "Tinta Negra"
   }
  },
  "location": {

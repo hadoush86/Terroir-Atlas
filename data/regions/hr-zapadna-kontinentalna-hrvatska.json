@@ -123,20 +123,15 @@
    "syrah",
    "welschriesling",
    "zacretska-belina",
-   "zweigeltrebe-blau"
+   "zweigeltrebe-blau",
+   "kraljevina",
+   "veltliner-gruen",
+   "sauvignon-blanc"
   ],
   "unresolved": [
    {
     "name": "Gamay Teinturier N",
     "why": "ambiguous: [4380, 4382]"
-   },
-   {
-    "name": "Kraljevina Crvena Rs",
-    "why": "ambiguous: [9625, 24904]"
-   },
-   {
-    "name": "Veltliner Grüner B",
-    "why": "ambiguous: [12886, 12930]"
    },
    {
     "name": "Veltliner Roter Rs",
@@ -157,10 +152,6 @@
    {
     "name": "Modra Kosovina",
     "why": "ambiguous homonym in VIVC: ZIMMETTRAUBE BLAU (24493); ZIMMETTRAUBE BLAUSCHWARZ (17807)"
-   },
-   {
-    "name": "Sauvignon",
-    "why": "ambiguous: [1929, 10790]"
    }
   ],
   "note": "Every variety the product specification permits. Which of them are the main grapes, and any blending rules, are not read from the specification yet.",
@@ -228,7 +219,10 @@
    "solaris": "Solaris",
    "heunisch-weiss": "Stara Hrvatska Belina",
    "staufer": "Staufer",
-   "zacretska-belina": "Svetokriška Belina"
+   "zacretska-belina": "Svetokriška Belina",
+   "kraljevina": "Kraljevina Crvena Rs",
+   "veltliner-gruen": "Veltliner Grüner B",
+   "sauvignon-blanc": "Sauvignon"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
  },

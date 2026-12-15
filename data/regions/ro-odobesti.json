@@ -99,19 +99,14 @@
    "semillon",
    "syrah",
    "welschriesling",
-   "zweigeltrebe-blau"
+   "zweigeltrebe-blau",
+   "babeasca-gris",
+   "feteasca-neagra",
+   "gewuerztraminer"
   ],
   "unresolved": [
    {
-    "name": "Băbeasacă Gri G",
-    "why": "not found in VIVC"
-   },
-   {
     "name": "Băbeasacă Neagră N",
-    "why": "not found in VIVC"
-   },
-   {
-    "name": "Fetească Neagrăn",
     "why": "not found in VIVC"
    },
    {
@@ -125,10 +120,6 @@
    {
     "name": "Tămâioasă Românească B",
     "why": "ambiguous: [12246, 25546]"
-   },
-   {
-    "name": "Traminer Aromat",
-    "why": "not found in VIVC"
    }
   ],
   "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
@@ -172,7 +163,10 @@
    "semillon": "Semillon",
    "syrah": "Syrah",
    "zweigeltrebe-blau": "Zweigelt",
-   "sarba": "Şarba"
+   "sarba": "Şarba",
+   "babeasca-gris": "Băbeasacă Gri G",
+   "feteasca-neagra": "Fetească Neagrăn",
+   "gewuerztraminer": "Traminer Aromat"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal_source": {

@@ -107,7 +107,9 @@
    "verduzzo-friulano",
    "viognier",
    "welschriesling",
-   "zweigeltrebe-blau"
+   "zweigeltrebe-blau",
+   "cot",
+   "sauvignon-blanc"
   ],
   "unresolved": [
    {
@@ -115,16 +117,8 @@
     "why": "ambiguous: [4380, 4382]"
    },
    {
-    "name": "Malbec N",
-    "why": "ambiguous: [2889, 5073]"
-   },
-   {
     "name": "Štajerska Belina B",
     "why": "ambiguous: [5374, 9908]"
-   },
-   {
-    "name": "Sauvignon",
-    "why": "ambiguous: [1929, 10790]"
    }
   ],
   "note": "Every variety the product specification permits. Which of them are the main grapes, and any blending rules, are not read from the specification yet.",
@@ -176,7 +170,9 @@
    "syrah": "Syrah",
    "verduzzo-friulano": "Verduzzo Friulano",
    "viognier": "Viognier",
-   "zweigeltrebe-blau": "Zweigeltrebe"
+   "zweigeltrebe-blau": "Zweigeltrebe",
+   "cot": "Malbec N",
+   "sauvignon-blanc": "Sauvignon"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
  },

@@ -314,7 +314,6 @@
    "Wine"
   ],
   "rules": {
-   "max_yield_hl_ha": 6635.0,
    "max_yield_kg_ha": 11500.0,
    "min_planting_density_vines_ha": 3000.0,
    "irrigation": "allowed"
@@ -326,7 +325,7 @@
     "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
     "accessed": "2026-12-11",
     "tier": "scholarly",
-    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected. The dataset's hl/ha figure (6635) is left out because its hl/ha and kg/ha cannot both be right"
    }
   ]
  },

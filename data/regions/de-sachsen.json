@@ -124,18 +124,11 @@
    "solaris",
    "veltliner-gruen",
    "zala-gyoengye",
-   "zweigeltrebe-blau"
+   "zweigeltrebe-blau",
+   "muscat-a-petits-grains-rouges",
+   "savagnin-rose"
   ],
-  "unresolved": [
-   {
-    "name": "Roter Muskateller Rg",
-    "why": "ambiguous: [8186, 8248, 12931]"
-   },
-   {
-    "name": "Roter Traminer Rs",
-    "why": "ambiguous homonym in VIVC: GEWUERZTRAMINER (12609); SAVAGNIN ROSE (10797)"
-   }
-  ],
+  "unresolved": [],
   "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 4 names in that list could not be matched to a variety in the atlas: 08 Weißer Burgunder, 06 Ruländer, 05 Grüner Silvaner, 03 Blauer Spätburgunder.",
   "sources": [
    {
@@ -210,7 +203,9 @@
    "pinot-blanc": "Weißer Burgunder",
    "elbling-weiss": "Weißer Elbling",
    "chasselas-blanc": "Weißer Gutedel",
-   "riesling-weiss": "Weißer Riesling"
+   "riesling-weiss": "Weißer Riesling",
+   "muscat-a-petits-grains-rouges": "Roter Muskateller Rg",
+   "savagnin-rose": "Roter Traminer Rs"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [

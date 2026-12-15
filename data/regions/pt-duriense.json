@@ -249,13 +249,14 @@
    "muscat-a-petits-grains-rouges",
    "muscat-of-alexandria",
    "praca",
-   "barcelo"
+   "barcelo",
+   "palomino-fino",
+   "bouschet-petit",
+   "trousseau-noir",
+   "trebbiano-toscano",
+   "mollar-cano"
   ],
   "unresolved": [
-   {
-    "name": "Perrum",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
    {
     "name": "Bonvedro",
     "why": "no exact match to a VIVC prime name in the atlas grape list"
@@ -266,10 +267,6 @@
    },
    {
     "name": "Boal Barreiro",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Petit Bouschet",
     "why": "no exact match to a VIVC prime name in the atlas grape list"
    },
    {
@@ -294,10 +291,6 @@
    },
    {
     "name": "Bastardo Branco",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Bastardo",
     "why": "no exact match to a VIVC prime name in the atlas grape list"
    },
    {
@@ -341,10 +334,6 @@
     "why": "no exact match to a VIVC prime name in the atlas grape list"
    },
    {
-    "name": "Malvasia Rei",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
     "name": "Malvasia Romana",
     "why": "no exact match to a VIVC prime name in the atlas grape list"
    },
@@ -354,14 +343,6 @@
    },
    {
     "name": "Melhorio",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Ramisco Tinto",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Talia",
     "why": "no exact match to a VIVC prime name in the atlas grape list"
    },
    {
@@ -517,10 +498,6 @@
     "why": "no exact match to a VIVC prime name in the atlas grape list"
    },
    {
-    "name": "Tinta",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
     "name": "Uva Salsa",
     "why": "no exact match to a VIVC prime name in the atlas grape list"
    },
@@ -570,10 +547,6 @@
    },
    {
     "name": "Uva Cavaco",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Tinta Negra",
     "why": "no exact match to a VIVC prime name in the atlas grape list"
    },
    {
@@ -657,23 +630,7 @@
     "why": "no exact match to a VIVC prime name in the atlas grape list"
    },
    {
-    "name": "Negra Mole",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Dona Branca",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Sousao",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
     "name": "Diagalves",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Semilao",
     "why": "no exact match to a VIVC prime name in the atlas grape list"
    },
    {
@@ -743,6 +700,17 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-PT-A0124_sd0.txt."
+  },
+  "spec_names": {
+   "palomino-fino": "Perrum",
+   "bouschet-petit": "Petit Bouschet",
+   "trousseau-noir": "Bastardo",
+   "ramisco": "Ramisco Tinto",
+   "trebbiano-toscano": "Talia",
+   "mollar-cano": "Tinta Negra",
+   "siria": "Dona Branca",
+   "vinhao": "Sousao",
+   "semillon": "Semilao"
   }
  },
  "location": {

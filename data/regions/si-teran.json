@@ -69,13 +69,10 @@
   "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
  },
  "grapes": {
-  "permitted": [],
-  "unresolved": [
-   {
-    "name": "Refošk N",
-    "why": "ambiguous: [9987, 12374, 25285]"
-   }
+  "permitted": [
+   "refosco-dal-peduncolo-rosso"
   ],
+  "unresolved": [],
   "note": "Every variety the product specification permits. Which of them are the main grapes, and any blending rules, are not read from the specification yet.",
   "sources": [
    {
@@ -86,7 +83,10 @@
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
    }
-  ]
+  ],
+  "spec_names": {
+   "refosco-dal-peduncolo-rosso": "Refošk N"
+  }
  },
  "styles": {
   "eu_categories": [

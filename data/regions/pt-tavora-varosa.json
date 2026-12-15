@@ -108,22 +108,12 @@
    "trincadeira",
    "verdelho-branco",
    "vinhao",
-   "viosinho"
+   "viosinho",
+   "trousseau-noir",
+   "palomino-fino",
+   "trebbiano-toscano"
   ],
-  "unresolved": [
-   {
-    "name": "Bastardo N",
-    "why": "ambiguous: [277, 1025, 8951, 12668, 15678, 17355]"
-   },
-   {
-    "name": "Malvasia Rei B",
-    "why": "ambiguous homonym in VIVC: PALOMINO DE JEREZ (8887); PALOMINO FINO (8888)"
-   },
-   {
-    "name": "Tália B",
-    "why": "ambiguous: [8864, 12628, 15684]"
-   }
-  ],
+  "unresolved": [],
   "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
   "sources": [
    {
@@ -164,7 +154,10 @@
    "verdelho-branco": "Verdelho",
    "vinhao": "Vinhão",
    "viosinho": "Viosinho",
-   "barca": "Barca"
+   "barca": "Barca",
+   "trousseau-noir": "Bastardo N",
+   "palomino-fino": "Malvasia Rei B",
+   "trebbiano-toscano": "Tália B"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal_source": {

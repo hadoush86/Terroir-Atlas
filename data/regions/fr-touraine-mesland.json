@@ -76,14 +76,10 @@
    "pinot-meunier",
    "pinot-noir",
    "sauvignon-blanc",
-   "sauvignon-gris"
+   "sauvignon-gris",
+   "arbois-blanc"
   ],
-  "unresolved": [
-   {
-    "name": "Orbois B",
-    "why": "ambiguous: [562, 7675]"
-   }
-  ],
+  "unresolved": [],
   "note": "As permitted for Touraine: this complementary geographical name is governed by that appellation's product specification, which can restrict a named unit further (for example to one colour).",
   "sources": [
    {
@@ -94,6 +90,9 @@
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
    }
-  ]
+  ],
+  "spec_names": {
+   "arbois-blanc": "Orbois B"
+  }
  }
 }

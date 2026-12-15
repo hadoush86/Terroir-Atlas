@@ -23,6 +23,7 @@ $PY pipeline/src/fr_cahier_rules.py        # France: base/ceiling yields, grape 
 $PY pipeline/src/rule_notes.py            # conditions on yields and density from single documents
 $PY pipeline/src/apply_content.py           # reviewed expert content (pipeline/content/*.json)
 $PY pipeline/src/add_es_us_au.py          # USA (UC Davis AVAs), Spain (eAmbrosia, Candiago, single documents), Australia (Wine Australia register)
+$PY pipeline/src/audit_fixes.py            # December 2026 audit: grape-name matches, text scraps, AVA hierarchy, impossible yields (pipeline/config/audit_fixes.json)
 $PY pipeline/src/plan_tiles.py
 $PY pipeline/src/build_web.py
 $PY pipeline/checks/run_checks.py

@@ -57,13 +57,12 @@
    "pinot-noir",
    "negru-aromat",
    "mustoasa-de-maderat",
-   "sarba"
+   "sarba",
+   "gewuerztraminer",
+   "babeasca-gris",
+   "blaufraenkisch"
   ],
   "unresolved": [
-   {
-    "name": "Traminer aromat",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
    {
     "name": "Traminer Roz",
     "why": "no exact match to a VIVC prime name in the atlas grape list"
@@ -73,15 +72,7 @@
     "why": "no exact match to a VIVC prime name in the atlas grape list"
    },
    {
-    "name": "Babeasca Gri",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
     "name": "Miorita",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Burgund Mare",
     "why": "no exact match to a VIVC prime name in the atlas grape list"
    },
    {
@@ -107,6 +98,11 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-RO-A1582_sd0.txt."
+  },
+  "spec_names": {
+   "gewuerztraminer": "Traminer aromat",
+   "babeasca-gris": "Babeasca Gri",
+   "blaufraenkisch": "Burgund Mare"
   }
  },
  "location": {

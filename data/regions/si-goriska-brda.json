@@ -87,7 +87,11 @@
    "sauvignon-blanc",
    "schioppettino",
    "syrah",
-   "viognier"
+   "viognier",
+   "picolit",
+   "ribolla-gialla",
+   "refosco-dal-peduncolo-rosso",
+   "friulano"
   ],
   "unresolved": [
    {
@@ -95,24 +99,8 @@
     "why": "ambiguous: [7266, 7269]"
    },
    {
-    "name": "Pikolit B",
-    "why": "ambiguous: [9236, 16421]"
-   },
-   {
-    "name": "Rebula B",
-    "why": "ambiguous homonym in VIVC: ZUPLJANKA (13480); RIBOLLA GIALLA (10054)"
-   },
-   {
-    "name": "Refošk N",
-    "why": "ambiguous: [9987, 12374, 25285]"
-   },
-   {
     "name": "Verduc B",
     "why": "ambiguous: [12976, 12977]"
-   },
-   {
-    "name": "Zeleni Sauvignon B",
-    "why": "ambiguous: [10790, 12543]"
    }
   ],
   "note": "Every variety the product specification permits. Which of them are the main grapes, and any blending rules, are not read from the specification yet.",
@@ -144,7 +132,11 @@
    "sauvignon-blanc": "Sauvignon",
    "pinot-gris": "Sivi Pinot",
    "syrah": "Syrah",
-   "viognier": "Viognier"
+   "viognier": "Viognier",
+   "picolit": "Pikolit B",
+   "ribolla-gialla": "Rebula B",
+   "refosco-dal-peduncolo-rosso": "Refošk N",
+   "friulano": "Zeleni Sauvignon B"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
  },

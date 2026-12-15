@@ -140,7 +140,9 @@
    "verdot-petit",
    "vermentino",
    "viognier",
-   "viosinho"
+   "viosinho",
+   "palomino-fino",
+   "trebbiano-toscano"
   ],
   "unresolved": [
    {
@@ -148,24 +150,12 @@
     "why": "ambiguous: [2520, 8888]"
    },
    {
-    "name": "Malvasia Rei B",
-    "why": "ambiguous homonym in VIVC: PALOMINO DE JEREZ (8887); PALOMINO FINO (8888)"
-   },
-   {
     "name": "Mourisco Branco B",
     "why": "ambiguous: [5335, 5648]"
    },
    {
-    "name": "Perrum B",
-    "why": "ambiguous homonym in VIVC: PERRUM BRANCO (9183); PALOMINO FINO (8888)"
-   },
-   {
     "name": "Tinta Grossa N",
     "why": "ambiguous: [1225, 2125, 8086, 8951, 12462, 14149]"
-   },
-   {
-    "name": "Tália B",
-    "why": "ambiguous: [8864, 12628, 15684]"
    }
   ],
   "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
@@ -240,7 +230,9 @@
    "vermentino": "Vermentino",
    "viognier": "Viognier",
    "viosinho": "Viosinho",
-   "primitivo": "Zinfandel"
+   "primitivo": "Zinfandel",
+   "palomino-fino": "Malvasia Rei B",
+   "trebbiano-toscano": "Tália B"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal_source": {

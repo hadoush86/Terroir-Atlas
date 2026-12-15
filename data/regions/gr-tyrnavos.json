@@ -50,19 +50,13 @@
    "syrah",
    "limniona",
    "trebbiano-toscano",
-   "viura"
+   "viura",
+   "muscat-hamburg",
+   "garnacha-tinta"
   ],
   "unresolved": [
    {
     "name": "Batiki",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Moschato Amvourgou",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Grenache Rouge",
     "why": "no exact match to a VIVC prime name in the atlas grape list"
    }
   ],
@@ -84,6 +78,10 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-GR-A0122_sd0.txt."
+  },
+  "spec_names": {
+   "muscat-hamburg": "Moschato Amvourgou",
+   "garnacha-tinta": "Grenache Rouge"
   }
  },
  "location": {

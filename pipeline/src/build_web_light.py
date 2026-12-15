@@ -6,13 +6,13 @@ import sys
 import types
 
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
-for name in ("shapely", "shapely.geometry", "shapefile"):
+for name in ("shapely", "shapely.geometry", "shapely.strtree", "shapely.validation", "shapefile"):
     if name not in sys.modules:
         try:
             __import__(name)
         except ImportError:
             m = types.ModuleType(name)
-            m.mapping = m.shape = None
+            m.mapping = m.shape = m.STRtree = m.make_valid = None
             sys.modules[name] = m
 import build_web as bw  # noqa: E402
 

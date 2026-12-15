@@ -48,19 +48,13 @@
    "chardonnay-blanc",
    "carignan-noir",
    "lagorthi",
-   "trebbiano-toscano"
+   "trebbiano-toscano",
+   "arinto",
+   "garnacha-tinta"
   ],
   "unresolved": [
    {
     "name": "Fokiano",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Arintho",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Grenache Rouge",
     "why": "no exact match to a VIVC prime name in the atlas grape list"
    }
   ],
@@ -82,6 +76,10 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-GR-A1009_sd0.txt."
+  },
+  "spec_names": {
+   "arinto": "Arintho",
+   "garnacha-tinta": "Grenache Rouge"
   }
  },
  "location": {

@@ -233,15 +233,19 @@
    "aspiran-blanc",
    "aspiran-gris",
    "aspiran-noir",
-   "verdelho-branco"
+   "verdelho-branco",
+   "arbois-blanc",
+   "braquet-noir",
+   "gamay-teinturier-freaux",
+   "tressot-noir",
+   "camaralet",
+   "malingre-precoce",
+   "palomino-fino",
+   "arvine-petite"
   ],
   "unresolved": [
    {
     "name": "Muscat Cendré",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Orbois",
     "why": "no exact match to a VIVC prime name in the atlas grape list"
    },
    {
@@ -261,10 +265,6 @@
     "why": "no exact match to a VIVC prime name in the atlas grape list"
    },
    {
-    "name": "Brachet",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
     "name": "Bouteillan",
     "why": "no exact match to a VIVC prime name in the atlas grape list"
    },
@@ -278,14 +278,6 @@
    },
    {
     "name": "Rosé du Var",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Gamay Freaux",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Tressot",
     "why": "no exact match to a VIVC prime name in the atlas grape list"
    },
    {
@@ -305,31 +297,11 @@
     "why": "no exact match to a VIVC prime name in the atlas grape list"
    },
    {
-    "name": "Plant Droit",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Camaralet de Lasseube",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
     "name": "Precoce Bousquet",
     "why": "no exact match to a VIVC prime name in the atlas grape list"
    },
    {
-    "name": "Precoce de Malingre",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
     "name": "Bachet",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Listán",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Arvine",
     "why": "no exact match to a VIVC prime name in the atlas grape list"
    },
    {
@@ -341,19 +313,11 @@
     "why": "no exact match to a VIVC prime name in the atlas grape list"
    },
    {
-    "name": "Mecle",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
     "name": "Mornen",
     "why": "no exact match to a VIVC prime name in the atlas grape list"
    },
    {
     "name": "Picardan",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Plant de",
     "why": "no exact match to a VIVC prime name in the atlas grape list"
    },
    {
@@ -379,6 +343,17 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-FR-A1221_sd0.txt."
+  },
+  "spec_names": {
+   "arbois-blanc": "Orbois",
+   "braquet-noir": "Brachet",
+   "gamay-teinturier-freaux": "Gamay Freaux",
+   "tressot-noir": "Tressot",
+   "camaralet": "Camaralet de Lasseube",
+   "malingre-precoce": "Precoce de Malingre",
+   "palomino-fino": "Listán",
+   "arvine-petite": "Arvine",
+   "poulsard-noir": "Mecle"
   }
  },
  "location": {

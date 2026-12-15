@@ -72,7 +72,9 @@
    "sibera",
    "siegerrebe",
    "zala-gyoengye",
-   "rondo"
+   "rondo",
+   "pinot-precoce-noir",
+   "auxerrois"
   ],
   "unresolved": [
    {
@@ -80,19 +82,7 @@
     "why": "no exact match to a VIVC prime name in the atlas grape list"
    },
    {
-    "name": "Frühburgunder",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Spätburgunder",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
     "name": "Précoce Noir",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Pinot Auxerrois",
     "why": "no exact match to a VIVC prime name in the atlas grape list"
    },
    {
@@ -110,7 +100,12 @@
     "tier": "official",
     "note": "Text saved as pipeline/raw/specs/PGI-DK-A1245_sd0.txt."
    }
-  ]
+  ],
+  "spec_names": {
+   "pinot-precoce-noir": "Frühburgunder",
+   "pinot-noir": "Spätburgunder",
+   "auxerrois": "Pinot Auxerrois"
+  }
  },
  "location": {
   "boundary_file": "boundaries/dk/dk-sjaelland.geojson",

@@ -188,15 +188,17 @@
    "plant-de-brunel",
    "aspiran-blanc",
    "aspiran-gris",
-   "aspiran-noir"
+   "aspiran-noir",
+   "arbois-blanc",
+   "seyval-blanc",
+   "gamay-teinturier-freaux",
+   "tressot-noir",
+   "malingre-precoce",
+   "palomino-fino"
   ],
   "unresolved": [
    {
     "name": "Muscat Cendré",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Orbois",
     "why": "no exact match to a VIVC prime name in the atlas grape list"
    },
    {
@@ -209,10 +211,6 @@
    },
    {
     "name": "Pagadebiti",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Seyval",
     "why": "no exact match to a VIVC prime name in the atlas grape list"
    },
    {
@@ -236,31 +234,11 @@
     "why": "no exact match to a VIVC prime name in the atlas grape list"
    },
    {
-    "name": "Gamay Freaux",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Tressot",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Plant Droit",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
     "name": "Lival",
     "why": "no exact match to a VIVC prime name in the atlas grape list"
    },
    {
     "name": "Precoce Bousquet",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Precoce de Malingre",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Listán",
     "why": "no exact match to a VIVC prime name in the atlas grape list"
    },
    {
@@ -286,6 +264,14 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-FR-A1198_sd0.txt."
+  },
+  "spec_names": {
+   "arbois-blanc": "Orbois",
+   "seyval-blanc": "Seyval",
+   "gamay-teinturier-freaux": "Gamay Freaux",
+   "tressot-noir": "Tressot",
+   "malingre-precoce": "Precoce de Malingre",
+   "palomino-fino": "Listán"
   }
  },
  "location": {

@@ -80,14 +80,10 @@
  },
  "grapes": {
   "permitted": [
-   "chenin-blanc"
+   "chenin-blanc",
+   "arbois-blanc"
   ],
-  "unresolved": [
-   {
-    "name": "Orbois B",
-    "why": "ambiguous: [562, 7675]"
-   }
-  ],
+  "unresolved": [],
   "note": "Every variety the product specification permits. The main grapes, and any accessory grapes and blending rules, are read from the official specification and shown below.",
   "sources": [
    {
@@ -100,7 +96,8 @@
    }
   ],
   "spec_names": {
-   "chenin-blanc": "Chenin"
+   "chenin-blanc": "Chenin",
+   "arbois-blanc": "Orbois B"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "roles": [

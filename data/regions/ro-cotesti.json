@@ -91,23 +91,14 @@
    "sarba",
    "sauvignon-blanc",
    "syrah",
-   "welschriesling"
+   "welschriesling",
+   "blaufraenkisch",
+   "babeasca-gris",
+   "feteasca-neagra"
   ],
   "unresolved": [
    {
-    "name": "Burgund Mare N",
-    "why": "ambiguous: [1459, 9279]"
-   },
-   {
-    "name": "Băbeasacă Gri G",
-    "why": "not found in VIVC"
-   },
-   {
     "name": "Băbeasacă Neagră N",
-    "why": "not found in VIVC"
-   },
-   {
-    "name": "Fetească Neagrăn",
     "why": "not found in VIVC"
    },
    {
@@ -152,7 +143,10 @@
    "welschriesling": "Riesling Italian",
    "sauvignon-blanc": "Sauvignon",
    "syrah": "Syrah",
-   "sarba": "Şarba"
+   "sarba": "Şarba",
+   "blaufraenkisch": "Burgund Mare N",
+   "babeasca-gris": "Băbeasacă Gri G",
+   "feteasca-neagra": "Fetească Neagrăn"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal_source": {

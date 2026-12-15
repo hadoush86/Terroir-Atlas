@@ -65,7 +65,13 @@
    "cabernet-franc",
    "semillon",
    "barbera-nera",
-   "montepulciano"
+   "montepulciano",
+   "garnacha-tinta",
+   "sevka",
+   "pamid",
+   "muscat-of-alexandria",
+   "dimyat",
+   "viognier"
   ],
   "unresolved": [
    {
@@ -74,10 +80,6 @@
    },
    {
     "name": "Chondromavro",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Grenache Rouge",
     "why": "no exact match to a VIVC prime name in the atlas grape list"
    },
    {
@@ -93,23 +95,7 @@
     "why": "no exact match to a VIVC prime name in the atlas grape list"
    },
    {
-    "name": "Sefka",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Pamidi",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
     "name": "Moschomavro",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Moschato Alexandrias",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Zoumiatiko",
     "why": "no exact match to a VIVC prime name in the atlas grape list"
    },
    {
@@ -118,10 +104,6 @@
    },
    {
     "name": "Agoumastos",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Viogner",
     "why": "no exact match to a VIVC prime name in the atlas grape list"
    }
   ],
@@ -143,6 +125,14 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-GR-A1616_sd0.txt."
+  },
+  "spec_names": {
+   "garnacha-tinta": "Grenache Rouge",
+   "sevka": "Sefka",
+   "pamid": "Pamidi",
+   "muscat-of-alexandria": "Moschato Alexandrias",
+   "dimyat": "Zoumiatiko",
+   "viognier": "Viogner"
   }
  },
  "location": {

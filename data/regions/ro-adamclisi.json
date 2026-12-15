@@ -74,14 +74,10 @@
    "chardonnay-blanc",
    "pinot-noir",
    "sauvignon-blanc",
-   "syrah"
+   "syrah",
+   "feteasca-neagra"
   ],
-  "unresolved": [
-   {
-    "name": "Fetească Neagrăn",
-    "why": "not found in VIVC"
-   }
-  ],
+  "unresolved": [],
   "note": "Every variety the product specification permits. Which of them are the main grapes, and any blending rules, are not read from the specification yet.",
   "sources": [
    {
@@ -98,7 +94,8 @@
    "chardonnay-blanc": "Chardonnay",
    "pinot-noir": "Pinot Noir",
    "sauvignon-blanc": "Sauvignon",
-   "syrah": "Syrah"
+   "syrah": "Syrah",
+   "feteasca-neagra": "Fetească Neagrăn"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
  },
@@ -107,7 +104,6 @@
    "Wine"
   ],
   "rules": {
-   "max_yield_hl_ha": 70.0,
    "max_yield_kg_ha": 7000.0,
    "min_planting_density_vines_ha": 3500.0,
    "irrigation": "allowed"
@@ -119,7 +115,7 @@
     "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
     "accessed": "2026-12-11",
     "tier": "scholarly",
-    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected. The dataset's hl/ha figure (70) is left out because its hl/ha and kg/ha cannot both be right"
    }
   ]
  }

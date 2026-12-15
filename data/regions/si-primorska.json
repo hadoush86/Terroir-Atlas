@@ -61,23 +61,15 @@
    "zelen",
    "pinella",
    "gamay-noir",
-   "cabernet-franc"
+   "cabernet-franc",
+   "ribolla-gialla",
+   "refosco-dal-peduncolo-rosso",
+   "friulano",
+   "picolit"
   ],
   "unresolved": [
    {
     "name": "Malvazija",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Rebula",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Refošk",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "vino",
     "why": "no exact match to a VIVC prime name in the atlas grape list"
    },
    {
@@ -86,14 +78,6 @@
    },
    {
     "name": "Cipro",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Zeleni Sauvignon",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Pikolit",
     "why": "no exact match to a VIVC prime name in the atlas grape list"
    },
    {
@@ -115,7 +99,13 @@
     "tier": "official",
     "note": "Text saved as pipeline/raw/specs/PGI-SI-A1094_sd0.txt."
    }
-  ]
+  ],
+  "spec_names": {
+   "ribolla-gialla": "Rebula",
+   "refosco-dal-peduncolo-rosso": "Refošk",
+   "friulano": "Zeleni Sauvignon",
+   "picolit": "Pikolit"
+  }
  },
  "location": {
   "boundary_file": "boundaries/si/si-primorska.geojson",

@@ -47,19 +47,13 @@
    "monastrell",
    "chardonnay-blanc",
    "limnio",
-   "syrah"
+   "syrah",
+   "muscat-of-alexandria",
+   "garnacha-tinta"
   ],
   "unresolved": [
    {
     "name": "Mavroudi",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Moschato Alexandrias",
-    "why": "no exact match to a VIVC prime name in the atlas grape list"
-   },
-   {
-    "name": "Grenache Rouge",
     "why": "no exact match to a VIVC prime name in the atlas grape list"
    }
   ],
@@ -81,6 +75,10 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-GR-A0423_sd0.txt."
+  },
+  "spec_names": {
+   "muscat-of-alexandria": "Moschato Alexandrias",
+   "garnacha-tinta": "Grenache Rouge"
   }
  },
  "location": {

@@ -70,13 +70,10 @@
   "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
  },
  "grapes": {
-  "permitted": [],
-  "unresolved": [
-   {
-    "name": "Moschato Alexandreias B",
-    "why": "not found in VIVC"
-   }
+  "permitted": [
+   "muscat-of-alexandria"
   ],
+  "unresolved": [],
   "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
   "sources": [
    {
@@ -95,6 +92,9 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-GR-A1432_sd0.txt."
+  },
+  "spec_names": {
+   "muscat-of-alexandria": "Moschato Alexandreias B"
   }
  },
  "styles": {
@@ -103,7 +103,6 @@
    "Wine From Raisined Grapes"
   ],
   "rules": {
-   "max_yield_hl_ha": 114.4,
    "max_yield_kg_ha": 12000.0,
    "irrigation": "prohibited"
   },
@@ -114,7 +113,7 @@
     "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
     "accessed": "2026-12-11",
     "tier": "scholarly",
-    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected. The dataset's hl/ha figure (114.4) is left out because its hl/ha and kg/ha cannot both be right"
    }
   ]
  },

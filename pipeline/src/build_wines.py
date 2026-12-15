@@ -90,6 +90,21 @@ def main():
             if n: syn.setdefault(norm(n), set()).add(gid)
     for k, ids in syn.items():
         if len(ids) == 1: gname.setdefault(k, next(iter(ids)))
+    # names the December 2026 audit matched to a grape (spellings, transliterations, VIVC synonyms)
+    fix = json.load(open(os.path.join(ROOT, 'pipeline/config/audit_fixes.json')))
+    for k, v in fix['aliases'].items():
+        if os.path.exists(os.path.join(ROOT, f'data/grapes/{v}.json')): gname.setdefault(norm(k), v)
+    scoped = {norm(k): v for k, v in fix['scoped_aliases'].items()}
+    style_fix = {k: v for k, v in fix['style_grape_fixes'].items() if not k.startswith('_')}
+    gidx = {g['id']: g for g in json.load(open(os.path.join(ROOT, 'data/grapes/index.json')))}
+    FAMILY = set(fix['generic_style_names']['names'])  # family names that mean different grapes in different places
+    NO_FAMILY = set(fix['generic_style_names']['never_guess'])
+    extra = {}
+    for fam, ids in fix['generic_style_names']['members'].items():
+        for g in ids: extra.setdefault(g, set()).add(fam)
+    def fam_names(gid):
+        g = gidx.get(gid) or {}
+        return {norm(x) for x in [g.get('name') or '', g.get('prime') or ''] if x} | extra.get(gid, set())
     photos = {}
     if os.path.exists(os.path.join(RAW, 'photos.json')):
         photos = {k: v for k, v in json.load(open(os.path.join(RAW, 'photos.json'))).items() if v}
@@ -100,10 +115,27 @@ def main():
             rid = r['region_id']
             reg = json.load(open(os.path.join(ROOT, f'data/regions/{rid}.json')))
             local = {norm(v): k for k, v in ((reg.get('grapes') or {}).get('spec_names') or {}).items()}
-            def gref(n):
+            perm = [g for g in ((reg.get('grapes') or {}).get('permitted') or []) if g in gidx]
+            def family(k, colour):
+                # a family name (Malvasia, Moscato, Groppello) that fits exactly one grape this region permits,
+                # by the grape's own name or the family members the audit lists
+                c = [g for g in perm if any(x == k or x.startswith(k + ' ') for x in fam_names(g))]
+                if colour in ('red', 'rose'):
+                    c = [g for g in c if gidx[g].get('colour') != 'blanc'] or c
+                elif colour == 'white':
+                    c = [g for g in c if gidx[g].get('colour') != 'noir']
+                return c[0] if len(c) == 1 else None
+            def gref(n, colour=None):
+                if f'{rid}|{norm(n)}' in style_fix:
+                    return {'id': style_fix[f'{rid}|{norm(n)}'], 'name': nice(n)}
                 gid = None
                 for k in ([] if norm(n) in NO_LINK else [norm(n)] + [norm(x) for x in re.split(r'[,/]', n)]):
-                    gid = local.get(k) or gname.get(k)
+                    sc = scoped.get(k)
+                    gid = local.get(k) or (sc['grape'] if sc and rid.startswith(tuple(sc['region_prefixes'])) else None)
+                    if not gid and k in FAMILY:
+                        gid = family(k, colour)  # never the namesake grape from another country
+                    elif not gid:
+                        gid = gname.get(k) or (family(k, colour) if k not in NO_FAMILY else None)
                     if gid: break
                 return {'id': gid, 'name': nice(n)}
             note = r.get('note') or ''
@@ -112,7 +144,7 @@ def main():
                 st.append({'name': s['name'], 'name_en': label(s.get('name_en'), s.get('colour'), s.get('kinds')),
                            'colour': s.get('colour') if s.get('colour') in COLOURS else None,
                            'kinds': [k for k in s.get('kinds') or [] if k in KINDS],
-                           'grapes': [gref(g) for g in s.get('grapes') or []],
+                           'grapes': [gref(g, s.get('colour')) for g in s.get('grapes') or []],
                            'grapes_rule': s.get('grapes_rule')})
             mixed = bool(re.search(r'mixes its sub-headings|PDF layout', note))
             many = len(r.get('main_grapes') or []) > 20  # a long list is the full permitted list, not the main grapes

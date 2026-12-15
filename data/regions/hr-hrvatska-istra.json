@@ -99,7 +99,10 @@
    "verdot-petit",
    "verduzzo-friulano",
    "viognier",
-   "zlahtina"
+   "zlahtina",
+   "croatina",
+   "sauvignon-blanc",
+   "friulano"
   ],
   "unresolved": [
    {
@@ -109,18 +112,6 @@
    {
     "name": "Refosco N",
     "why": "ambiguous: [3626, 7921, 9987, 9989, 12374, 25285]"
-   },
-   {
-    "name": "Croatina Crna",
-    "why": "not found in VIVC"
-   },
-   {
-    "name": "Sauvignon",
-    "why": "ambiguous: [1929, 10790]"
-   },
-   {
-    "name": "Sauvignonasse",
-    "why": "ambiguous: [10790, 12543]"
    }
   ],
   "note": "Every variety the product specification permits. Which of them are the main grapes, and any blending rules, are not read from the specification yet.",
@@ -164,7 +155,10 @@
    "verduzzo-friulano": "Verduzzo Friulano",
    "viognier": "Viognier",
    "zlahtina": "Žlahtina",
-   "tempranillo-tinto": "Tempranillo"
+   "tempranillo-tinto": "Tempranillo",
+   "croatina": "Croatina Crna",
+   "sauvignon-blanc": "Sauvignon",
+   "friulano": "Sauvignonasse"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
  },
