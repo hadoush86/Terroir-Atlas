@@ -334,6 +334,9 @@ details.fold details.more > summary { cursor: pointer; min-height: var(--tap); d
   --seg-thumb: #ffffff; --warn: #9a4a00; --scrim: rgba(30, 24, 18, .32);
 }
 html, body { letter-spacing: -.003em; }
+/* wine-coloured key text: a lighter rose on the dark theme so it stays readable (WCAG AA) */
+.key-wine { color: #e8869f; }
+:root[data-theme="light"] .key-wine { color: var(--wine); }
 ::selection { background: rgba(228, 196, 131, .35); }
 
 /* titles in a serif, section headings as small tracked capitals with a fine rule */
@@ -358,7 +361,7 @@ details.fold > summary { color: var(--accent); letter-spacing: .01em; }
 /* buttons and chips */
 .btn.primary { background: linear-gradient(180deg, #b23a5c, var(--wine)); box-shadow: 0 6px 18px rgba(155, 44, 75, .35); }
 .chip { font-weight: 550; letter-spacing: .01em; }
-.chip[aria-pressed="true"], .chip.sm[aria-pressed="true"] { background: linear-gradient(180deg, #efd59f, var(--accent-fill)); }
+.chip[aria-pressed="true"], .chip.sm[aria-pressed="true"] { background: linear-gradient(180deg, #efd59f, var(--accent-fill)) var(--accent-fill); }
 .icon-btn { color: var(--text); }
 #q { font-size: 15px; }
 #results .k { letter-spacing: .14em; font-size: 10.5px; }
@@ -407,8 +410,13 @@ details.fold > summary { color: var(--accent); letter-spacing: .01em; }
    a top specular edge and a soft inner rim. Text sits on a tint dense enough to keep 4.5:1 contrast on any imagery. */
 :root { --pane: rgba(16, 14, 19, .58); --pane-hi: rgba(255, 246, 230, .10); }
 :root[data-theme="light"] { --pane: rgba(250, 247, 241, .66); --pane-hi: rgba(255, 255, 255, .55); }
-@media (min-width: 720px) and (min-aspect-ratio: 3/4) { #stage { grid-column: 1 / -1; } #sheet { z-index: 20; } }
-@media (max-height: 480px) and (orientation: landscape) { #stage { grid-column: 1 / -1; } #sheet { z-index: 20; } }
+@media (min-width: 720px) and (min-aspect-ratio: 3/4) { #stage { grid-column: 1 / -1; } #sheet { z-index: 20; }
+  /* the map runs under the side panel, so the map's toolbar stops at the panel's edge */
+  #toolbar { right: calc(max(320px, 38%) + 18px + var(--safe-r)); }
+  .profile { right: calc(max(320px, 38%) + 18px + var(--safe-r)); width: min(360px, calc(62% - 38px)); } }
+@media (max-height: 480px) and (orientation: landscape) { #stage { grid-column: 1 / -1; } #sheet { z-index: 20; }
+  #toolbar { right: calc(max(280px, 42%) + 16px + var(--safe-r)); }
+  .profile { right: calc(max(280px, 42%) + 16px + var(--safe-r)); width: min(360px, calc(58% - 36px)); } }
 #sheet {
   background: linear-gradient(180deg, var(--pane-hi), rgba(255, 255, 255, 0) 120px), var(--pane);
   -webkit-backdrop-filter: blur(34px) saturate(190%) brightness(1.04); backdrop-filter: blur(34px) saturate(190%) brightness(1.04);

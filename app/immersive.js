@@ -92,7 +92,7 @@ function windowPose() {
       need = Math.max(need, (groundAt(x, z) + span * 0.01 - y) / (1 - k)); }
     if (need <= 0) break; pos.y += need;
   }
-  tgt.y = pos.y - Math.hypot(pos.x - tgt.x, pos.z - tgt.z) * Math.tan(6 * PI / 180);
+  tgt.y = pos.y - Math.hypot(pos.x - tgt.x, pos.z - tgt.z) * Math.tan((cam.aspect > 1 ? 10 : 6) * PI / 180); // wide screens look a little lower
   return { pos, tgt };
 }
 

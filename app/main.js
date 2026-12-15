@@ -774,10 +774,20 @@ document.addEventListener('click', e => { if (!e.target.closest('#search')) { re
 // ---------------------------------------------------------------- elevation profile (tap two points on the terrain)
 const profEl = $('#profile'), profBody = $('#profile-body');
 let profGroup = null;
+/** The profile card sits just under the map's toolbar, however many rows the toolbar wraps to (clear of the legend
+ *  in the bottom corner and of the side panel or bottom sheet). */
+function placeProfile() {
+  if (profEl.hidden) return;
+  profEl.style.bottom = 'auto';
+  const tb = $('#toolbar')?.getBoundingClientRect(), par = profEl.offsetParent?.getBoundingClientRect();
+  if (tb && par && tb.height) profEl.style.top = `${Math.round(tb.bottom - par.top + 8)}px`;
+}
+addEventListener('resize', placeProfile);
 function startProfile() {
   state.tool = 'profile'; state.prof = [];
   document.querySelector('[data-tool="profile"]').setAttribute('aria-pressed', 'true');
   profEl.hidden = false; profBody.innerHTML = '<p>Tap two points on the terrain to draw an elevation profile.</p>';
+  placeProfile();
 }
 function endProfile() {
   state.tool = null; state.prof = [];
@@ -920,7 +930,7 @@ window.addEventListener('hashchange', route);
   requestAnimationFrame(loop);
   await route();
   maybeTour();
-  window.__ta = { state, camera, Win };
+  window.__ta = { state, camera, Win, get globe() { return globe; } };
   if ('serviceWorker' in navigator && location.protocol !== 'file:') {
     // a new release takes over on its own: the new service worker activates at once (sw.js), and this page reloads
     // when it takes control, so nobody keeps running the previous version's code until a second refresh

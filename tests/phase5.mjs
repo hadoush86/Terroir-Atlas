@@ -124,7 +124,8 @@ for (const [name, w, h] of VIEWPORTS) {
     const pb0 = await box('#profile'), tbb = await box('#toolbar'), shb = await box('#sheet');
     const top = Math.max(cv.y, (tbb ? tbb.y + tbb.height : 0), (pb0 && pb0.y < cv.y + cv.height / 2 ? pb0.y + pb0.height : 0)) + 10;
     const bottom = Math.min(cv.y + cv.height, shb && shb.x < cv.x + cv.width / 2 && shb.y > top ? shb.y : cv.y + cv.height, pb0 && pb0.y >= cv.y + cv.height / 2 ? pb0.y : 1e9) - 10;
-    const tap = async (fx, fy) => { const x = cv.x + cv.width * fx, y = top + (bottom - top) * fy; await page.mouse.move(x, y); await page.mouse.down(); await page.mouse.up(); };
+    const right = shb && shb.x > cv.x + cv.width / 2 && shb.y < top ? shb.x - 10 : cv.x + cv.width; // side panel on the right: tap left of it
+    const tap = async (fx, fy) => { const x = cv.x + (right - cv.x) * fx, y = top + (bottom - top) * fy; await page.mouse.move(x, y); await page.mouse.down(); await page.mouse.up(); };
     await tap(0.3, 0.3); await page.waitForTimeout(300); await tap(0.6, 0.6); await page.waitForTimeout(600);
     const svg = await page.locator('#profile svg').count();
     check(svg === 1, 'elevation profile: two taps draw a profile chart');

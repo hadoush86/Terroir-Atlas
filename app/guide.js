@@ -97,7 +97,7 @@ export function guideHTML() {
   <ul class="list">
     <li>From the whole-world view, the number beside each country is how many wine regions it has. Markers appear as you come closer.</li>
     <li><b style="color:var(--accent)">Champagne markers</b>: regions with 3D terrain ready to open.</li>
-    <li><b style="color:var(--wine)">Rose markers</b>: protected appellations (EU PDO, New Zealand GI) without terrain yet.</li>
+    <li><b class="key-wine">Rose markers</b>: protected appellations (EU PDO, New Zealand GI) without terrain yet.</li>
     <li><b>Silver markers</b>: other official regions and geographical indications (for example US AVAs and Australian GIs).</li>
     <li>Only the main regions show first; their sub-regions and villages appear as you zoom in, and a marker that would sit on a larger one waits until there is room.</li>
     <li>Drag the globe: the spot under your finger follows it. Flick to let it glide.</li>
