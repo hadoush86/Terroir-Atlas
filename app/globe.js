@@ -106,7 +106,10 @@ export class Globe {
   buildDots() {
     const pts = this.regions.filter(r => r.xy);
     const byId = new Map(this.regions.map(r => [r.id, r]));
-    const depthOf = r => { let n = 0, p = r.parent; while (p && n < 4) { n++; p = byId.get(p)?.parent; } return n; };
+    // depth = legal parent chain, or for appellations with no legal parent, the chain of broader appellations whose
+    // official area contains theirs (r.in; e.g. Pauillac in Haut-Médoc in Médoc in Bordeaux)
+    const up = r => r.parent || r.in;
+    const depthOf = r => { let n = 0, p = up(r); while (p && n < 4) { n++; p = up(byId.get(p) || {}); } return n; };
     const pos = new Float32Array(pts.length * 3), col = new Float32Array(pts.length * 3), size = new Float32Array(pts.length);
     const depth = new Float32Array(pts.length), hide = new Float32Array(pts.length);
     const cTile = new THREE.Color(0xf1d08e), cPdo = new THREE.Color(0xe07a96), cOther = new THREE.Color(0xc3cfdc);

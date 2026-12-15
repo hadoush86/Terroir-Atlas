@@ -521,8 +521,12 @@ function placeRegionLabels(placed) {
   box.hidden = false;
   const regs = globe.dotRegions, depth = globe.dotDepth;
   if (!rPos) rPos = regs.map(r => ll2v(r.xy[0], r.xy[1], 1.003));
-  if (!rOrder) rOrder = regs.map((r, i) => i).sort((a, b) => depth[a] - depth[b] || (regs[b].tile ? 1 : 0) - (regs[a].tile ? 1 : 0)
-    || (regs[b].kids?.length || 0) - (regs[a].kids?.length || 0) || (regs[a].tr || regs[a].local).localeCompare(regs[b].tr || regs[b].local));
+  if (!rOrder) {
+    // broad appellations first: those with the most legal sub-regions or appellations lying inside their area
+    const nIn = new Map(); for (const r of regs) if (r.in) nIn.set(r.in, (nIn.get(r.in) || 0) + 1);
+    const n = r => (r.kids?.length || 0) + (nIn.get(r.id) || 0);
+    rOrder = regs.map((r, i) => i).sort((a, b) => depth[a] - depth[b] || n(regs[b]) - n(regs[a]) || (regs[b].tile ? 1 : 0) - (regs[a].tile ? 1 : 0) || (regs[a].tr || regs[a].local).localeCompare(regs[b].tr || regs[b].local));
+  }
   const W = canvas.clientWidth, H = canvas.clientHeight, v = new THREE.Vector3(), eye = camera.position.clone().normalize();
   const max = W < 600 ? 14 : 28, shown = new Set();
   // the overview of the whole globe stays clean: top-level names only once you are over a country
