@@ -521,8 +521,13 @@ function placeRegionLabels(placed) {
   box.hidden = false;
   const regs = globe.dotRegions, depth = globe.dotDepth;
   if (!rPos) rPos = regs.map(r => ll2v(r.xy[0], r.xy[1], 1.003));
-  if (!rOrder) rOrder = regs.map((r, i) => i).sort((a, b) => depth[a] - depth[b] || (regs[b].tile ? 1 : 0) - (regs[a].tile ? 1 : 0)
-    || (regs[b].kids?.length || 0) - (regs[a].kids?.length || 0) || (regs[a].tr || regs[a].local).localeCompare(regs[b].tr || regs[b].local));
+  if (!rOrder) {
+    // broad appellations first: rk from build_web (PDO before PGI, place names before grape/style names, larger area
+    // first), then those with the most legal sub-regions or appellations lying inside their area
+    const nIn = new Map(); for (const r of regs) if (r.in) nIn.set(r.in, (nIn.get(r.in) || 0) + 1);
+    const n = r => (r.kids?.length || 0) + (nIn.get(r.id) || 0);
+    rOrder = regs.map((r, i) => i).sort((a, b) => depth[a] - depth[b] || (regs[a].rk ?? 1e9) - (regs[b].rk ?? 1e9) || n(regs[b]) - n(regs[a]) || (regs[b].tile ? 1 : 0) - (regs[a].tile ? 1 : 0) || (regs[a].tr || regs[a].local).localeCompare(regs[b].tr || regs[b].local));
+  }
   const W = canvas.clientWidth, H = canvas.clientHeight, v = new THREE.Vector3(), eye = camera.position.clone().normalize();
   const max = W < 600 ? 14 : 28, shown = new Set();
   // the overview of the whole globe stays clean: top-level names only once you are over a country
@@ -544,12 +549,18 @@ function placeRegionLabels(placed) {
       el.className = 'rlbl' + (depth[i] > .5 ? ' sub' : ''); el.textContent = r.tr || r.local; box.appendChild(el);
       l = { el, w: el.offsetWidth, h: el.offsetHeight }; rEls.set(i, l);
     }
-    // to the right of the marker, vertically centred on it
-    const rect = [x + 7, y - l.h / 2 - 1, x + 9 + l.w, y + l.h / 2 + 1];
-    if (rect[2] > W || rect[0] < 0 || rect[1] < 0 || rect[3] > H) continue;
-    if (placed.some(q => rect[0] < q[2] && rect[2] > q[0] && rect[1] < q[3] && rect[3] > q[1])) continue;
-    placed.push(rect); shown.add(i);
-    l.el.style.transform = `translate(${x + 8}px, ${y - l.h / 2}px)`;
+    // right of the marker if there is room, else left, above or below it
+    const spots = [[x + 8, y - l.h / 2], [x - 8 - l.w, y - l.h / 2], [x - l.w / 2, y - 8 - l.h], [x - l.w / 2, y + 8]];
+    let at = null;
+    for (const [sx, sy] of spots) {
+      const rect = [sx - 1, sy - 1, sx + l.w + 1, sy + l.h + 1];
+      if (rect[2] > W || rect[0] < 0 || rect[1] < 0 || rect[3] > H) continue;
+      if (placed.some(q => rect[0] < q[2] && rect[2] > q[0] && rect[1] < q[3] && rect[3] > q[1])) continue;
+      at = [sx, sy, rect]; break;
+    }
+    if (!at) continue;
+    placed.push(at[2]); shown.add(i);
+    l.el.style.transform = `translate(${at[0]}px, ${at[1]}px)`;
   }
   for (const [i, l] of rEls) l.el.style.display = shown.has(i) ? '' : 'none';
 }
