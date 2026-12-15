@@ -254,7 +254,7 @@ async function initGlobe() {
 async function showGlobe() {
   endProfile();
   Win.setRegion(null);
-  state.level = 'globe'; state.country = null; state.region = null;
+  state.level = 'globe'; state.country = null; state.region = null; dropTerrain();
   app.className = app.className.replace(/level-\w+/, 'level-globe');
   globe?.setHighlight(null);
   globeLimits(); controls?.target.set(0, 0, 0);
@@ -284,7 +284,7 @@ async function showGlobe() {
 async function showCountry(iso) {
   Win.setRegion(null);
   endProfile();
-  state.level = 'country'; state.country = iso; state.region = null;
+  state.level = 'country'; state.country = iso; state.region = null; dropTerrain();
   app.className = app.className.replace(/level-\w+/, 'level-country');
   $('#toolbar').hidden = true; $('#legend').hidden = true; clearLabels();
   globeLimits(); globe?.setHighlight(iso);
@@ -311,7 +311,7 @@ async function showRegion(id) {
   const r = regs.find(x => x.id === id);
   if (!r) return showGlobe();
   const cn = await countryName(r.c);
-  state.region = id; state.country = r.c;
+  state.region = id; state.country = r.c; dropTerrain();
   // wine-label entry effect while the camera flies in (needs the 3D view; off under reduced motion)
   let fx = null;
   if (renderer && r.xy) {
@@ -728,11 +728,16 @@ document.addEventListener('click', e => {
 onTheme(() => {
   if (globe) globe.scene.background = new THREE.Color(sceneBg());
   // the terrain's sky, haze and light follow the appearance: rebuild the open region's scene
-  if (state.terrainScene && state.tile && state.region) {
-    const c = camera.position.clone(), tg = controls.target.clone(), id = state.region;
-    getJSON('data/web/regions.json').then(regs => { const r = regs.find(x => x.id === id);
-      if (r && state.region === id && state.tile) return buildTerrainScene(state.tile, r, regs, true); })
-      .then(() => { camera.position.copy(c); controls.target.copy(tg); controls.update(); requestRender(); });
+  // only while the 3D terrain is actually on screen: after a grape, filter or other page the old region's tile and scene
+  // used to be left behind, and rebuilding them put the terrain's camera and limits on the globe (the globe vanished)
+  const open = () => state.level === 'region' && state.terrainScene && state.tile && state.region;
+  if (open()) {
+    const c = camera.position.clone(), tg = controls.target.clone(), id = state.region, tile = state.tile;
+    getJSON('data/web/regions.json').then(async regs => { const r = regs.find(x => x.id === id);
+      if (!r || !open() || state.region !== id || state.tile !== tile) return;
+      await buildTerrainScene(tile, r, regs, true);
+      if (!open() || state.region !== id) return;
+      camera.position.copy(c); controls.target.copy(tg); controls.update(); requestRender(); }).catch(() => {});
   }
   requestRender();
 });
@@ -846,9 +851,18 @@ async function renderFilter() {
 }
 $('#btn-filter').addEventListener('click', () => { location.hash = location.hash === '#/f' ? '#/' : '#/f'; });
 
+/** The open region's 3D scene is no longer shown: drop the references so no handler works on it. */
+function dropTerrain() { state.terrainScene = null; state.tile = null; state.land = null; }
+
 /** Back from a 3D terrain to the globe without a flight (filter, compare and grape pages). */
 function leaveTerrain() {
   Win.setRegion(null);
+  // forget the region: a region still loading stops (it checks state.region), and nothing later mistakes the old
+  // tile and scene for an open one (the theme switch did, and the globe disappeared)
+  // a flight still running (the arrival settle on the terrain, or the flight in while a region loads) would carry
+  // on moving the camera after we reset it, leaving the globe far out of view
+  if (state.level === 'region' || state.region) cancelAnim();
+  state.region = null; dropTerrain();
   if (state.level !== 'region' || !controls) return;
   state.level = 'globe'; app.className = app.className.replace(/level-\w+/, 'level-globe');
   $('#toolbar').hidden = true; $('#legend').hidden = true; clearLabels(); globeLimits();
@@ -888,7 +902,7 @@ async function route() {
     if (kind === 'c') await showCountry(decodeURIComponent(id));
     else if (kind === 'r') await showRegion(decodeURIComponent(id));
     else if (kind === 'g') {
-      leaveTerrain();
+      endProfile(); leaveTerrain();
       const g = decodeURIComponent(id);
       const gh = await grapeSheet(g);
       if (seq !== routeSeq) return;
@@ -928,8 +942,8 @@ window.addEventListener('hashchange', route);
     onUnfold: () => { if (state.level === 'region' && state.land && !reducedMotion()) { FX.rise(state.land, 1100); requestRender(); } } });
   $('#btn-window').addEventListener('click', () => Win.enter());
   requestAnimationFrame(loop);
-  await route();
-  maybeTour();
+  // the welcome tour opens at once: after the intro flight (about 3 s) a first tap on the globe could land on it instead
+  const first = route(); maybeTour(); await first;
   window.__ta = { state, camera, Win, get globe() { return globe; } };
   if ('serviceWorker' in navigator && location.protocol !== 'file:') {
     // a new release takes over on its own: the new service worker activates at once (sw.js), and this page reloads
