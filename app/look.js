@@ -22,10 +22,12 @@ function applySettings() {
 }
 
 // ---------------------------------------------------------------- data
-let REG = null, BY = null, CN = null, TILED = null, FACE = null;
+let REG = null, BY = null, CN = null, TILED = null, FACE = null, LAND = {};
 async function data() {
   if (REG) return;
-  const [regs, cs] = await Promise.all([getJSON('data/web/regions.json'), getJSON('data/web/countries.json')]);
+  const [regs, cs, land] = await Promise.all([getJSON('data/web/regions.json'), getJSON('data/web/countries.json'),
+    getJSON('data/web/badges.json').catch(() => ({}))]);
+  LAND = land?.countries || {};
   REG = regs; BY = new Map(regs.map(r => [r.id, r])); CN = new Map(cs.map(c => [c.iso, c]));
   TILED = new Map();
   for (const r of regs) if (r.tile) { if (!TILED.has(r.c)) TILED.set(r.c, []); TILED.get(r.c).push(r); }
@@ -35,6 +37,9 @@ async function data() {
 }
 const nameOf = r => r.tr || r.local;
 const thumb = t => t ? `data/web/thumbs/${t}.webp` : '';
+// a country's badge: its landmark photo (data/web/badges.json, v10.12), else the satellite crop of its main area
+const cImg = iso => LAND[iso] ? `data/web/badges/${LAND[iso].file}` : thumb(FACE.get(iso));
+const cTitle = iso => LAND[iso] ? `${CN.get(iso)?.name || iso}: ${LAND[iso].landmark}` : '';
 const fmt = n => Number(n).toLocaleString('en');
 function centre(iso) {
   const l = (TILED.get(iso) || []).concat(REG.filter(r => r.c === iso && r.xy && !r.tile).slice(0, 20)).filter(r => r.xy);
@@ -144,7 +149,8 @@ stage.appendChild(dock);
 const places = dock.firstChild;
 let placesKey = '';
 function item(o) {
-  const img = o.img ? `<img src="${thumb(o.img)}" alt="" loading="lazy" decoding="async">` : `<i class="ph" aria-hidden="true">${esc((o.label || '?').trim()[0] || '?')}</i>`;
+  const src = o.src || thumb(o.img);
+  const img = src ? `<img src="${src}" alt="" loading="lazy" decoding="async">` : `<i class="ph" aria-hidden="true">${esc((o.label || '?').trim()[0] || '?')}</i>`;
   return `<a href="${o.href}"${o.cur ? ' aria-current="page"' : ''} class="${o.ov ? 'ov' : ''}" title="${esc(o.title || o.label)}">${img}${o.n ? `<i class="n" aria-label="${o.n} areas">${o.n}</i>` : ''}<span>${esc(o.label)}</span></a>`;
 }
 const regItem = (r, cur) => item({ href: `#/r/${r.id}`, img: r.tile, label: nameOf(r), cur, n: kidsTiled(r) || 0, ov: kidsTiled(r) > 0, title: `${nameOf(r)}, ${r.lvl}` });
@@ -154,11 +160,11 @@ function renderPlaces(w) {
   let html = '';
   if (w.kind === 'globe') {
     html = [...TILED.entries()].sort((a, b) => b[1].length - a[1].length)
-      .map(([iso, l]) => item({ href: `#/c/${iso}`, img: FACE.get(iso), label: CN.get(iso)?.name || iso, n: l.length, ov: true })).join('');
+      .map(([iso, l]) => item({ href: `#/c/${iso}`, src: cImg(iso), label: CN.get(iso)?.name || iso, title: cTitle(iso), n: l.length, ov: true })).join('');
   } else if (w.kind === 'c' || w.kind === 'r') {
     const r = w.kind === 'r' ? BY.get(w.id) : null, iso = r ? r.c : w.id, l = TILED.get(iso) || [];
     const top = l.filter(x => !x.parent || !BY.get(x.parent)?.tile);
-    html = item({ href: `#/c/${iso}`, img: FACE.get(iso), label: CN.get(iso)?.name || iso, cur: !r, ov: true, n: l.length });
+    html = item({ href: `#/c/${iso}`, src: cImg(iso), label: CN.get(iso)?.name || iso, title: cTitle(iso), cur: !r, ov: true, n: l.length });
     if (!r) html += (top.length ? '<i class="gap" aria-hidden="true"></i>' : '') + top.slice(0, 48).map(x => regItem(x)).join('');
     else {
       const par = BY.get(r.parent);
@@ -219,6 +225,17 @@ const refresh = () => { cancelAnimationFrame(pend); pend = requestAnimationFrame
 addEventListener('hashchange', refresh);
 new MutationObserver(refresh).observe($('#crumbs'), { childList: true });
 new MutationObserver(() => { if (where().kind === 'page' || where().kind === 'g') refresh(); }).observe($('#sheet-body'), { childList: true });
+// Settings > Data and licences: one credit line per country photo (author, licence, source page)
+async function badgeCredits() {
+  const li = document.getElementById('badge-credits'); if (!li || li.dataset.done) return;
+  li.dataset.done = '1'; await data();
+  const rows = Object.entries(LAND).sort((a, b) => (CN.get(a[0])?.name || a[0]).localeCompare(CN.get(b[0])?.name || b[0]));
+  if (!rows.length) return;
+  li.insertAdjacentHTML('beforeend', `<details><summary>Photo credits (${rows.length})</summary><ul class="list">${rows.map(([iso, b]) =>
+    `<li>${esc(CN.get(iso)?.name || iso)}, ${esc(b.landmark)}: ${esc(b.author)}, ${b.licence_url ? `<a href="${esc(b.licence_url)}" target="_blank" rel="noopener">${esc(b.licence)}</a>` : esc(b.licence)},
+    <a href="${esc(b.source)}" target="_blank" rel="noopener">Wikimedia Commons</a></li>`).join('')}</ul></details>`);
+}
+new MutationObserver(() => { badgeCredits().catch(() => {}); }).observe($('#about-body'), { childList: true });
 document.fonts?.ready.then(() => { measure(); placeDock(); });
 refresh();
 
@@ -279,8 +296,8 @@ new MutationObserver(() => {
   if (!stage.classList.contains('unfold') || !S.iris || reducedMotion() || !REG) return;
   const w = where();
   const r = w.kind === 'r' ? BY.get(w.id) : null, iso = r ? r.c : w.kind === 'c' ? w.id : null;
-  const t = r?.tile || (iso && FACE.get(iso)); if (!t) return;
-  iris.innerHTML = `<figure><img src="${thumb(t)}" alt=""></figure><div class="it"><p class="eb">${esc(r ? CN.get(r.c)?.name || '' : 'Terroir Atlas')}</p><h2>${esc(r ? nameOf(r) : CN.get(iso)?.name || '')}</h2></div>`;
+  const src = r?.tile ? thumb(r.tile) : iso ? cImg(iso) : ''; if (!src) return;
+  iris.innerHTML = `<figure><img src="${src}" alt=""></figure><div class="it"><p class="eb">${esc(r ? CN.get(r.c)?.name || '' : 'Terroir Atlas')}</p><h2>${esc(r ? nameOf(r) : CN.get(iso)?.name || '')}</h2></div>`;
   iris.classList.remove('on'); void iris.offsetWidth; iris.classList.add('on');
   clearTimeout(irisT); irisT = setTimeout(() => iris.classList.remove('on'), 2000);
 }).observe(stage, { attributes: true, attributeFilter: ['class'] });

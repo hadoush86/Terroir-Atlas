@@ -528,7 +528,7 @@ function legendBase(layers, meta) {
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v10-11';
+export const APP_VERSION = 'ta-v10-12';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]
@@ -561,6 +561,7 @@ export function aboutHTML(themePref = 'system') {
   images found through Wikidata (CC0) and loaded from Wikimedia's servers when you open a grape. Some are reference photos from the JKI grapevine collection (VIVC); many are plates from Viala &amp; Vermorel, <i>Ampélographie</i> (1901–1910, public domain); a few are the Kreuzers' ampelographic drawings or USDA pomological watercolours (public domain).
   Every picture was checked by eye. Where no free picture of the variety itself exists, a drawing made for this app (CC0) shows
   a standard bunch in the berry colour VIVC gives, captioned as an illustration.</li>
+  <li id="badge-credits">Country photos in the round badges: landmark photos from Wikimedia Commons, each under its own free licence, cropped for this app.</li>
   <li>Window view: sun position from the low-precision formulas of the Astronomical Almanac. Ambient sound is made in the browser,
   with no recordings.</li></ul>
   <p class="note">Boundaries marked "scholarly municipal" are reconstructed from municipality lists and can be larger than the legal area.
