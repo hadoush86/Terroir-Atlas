@@ -1,0 +1,486 @@
+[
+ {
+  "id": "it-vin-santo-di-montepulciano",
+  "wines": [
+   {
+    "name": "Vin Santo di Montepulciano",
+    "name_en": "Vin Santo",
+    "colour": "white",
+    "kind": "dried-grape",
+    "appearance": "golden yellow to deep amber",
+    "nose": "intense, ethereal scent, characteristic of ripe fruit",
+    "palate": "broad and velvety, with intense roundness",
+    "src": "colore: dal giallo dorato all'ambrato intenso; odore: profumo intenso etereo caratteristico di frutta matura; sapore: ampio e vellutato, con intensa rotondità."
+   },
+   {
+    "name": "Vin Santo di Montepulciano riserva",
+    "name_en": "Vin Santo, Riserva",
+    "colour": "white",
+    "kind": "dried-grape",
+    "appearance": "golden yellow to amber, more or less intense according to its sugar concentration",
+    "nose": "intense, ethereal scent, characteristic of ripe fruit",
+    "palate": "broad and velvety, with intense roundness",
+    "src": "colore: dal giallo dorato all'ambrato più o meno intenso in relazione alla sua concentrazione zuccherina; odore: profumo intenso etereo caratteristico di frutta matura; sapore: ampio e vellutato, con intensa rotondità;"
+   },
+   {
+    "name": "Vin Santo di Montepulciano Occhio di pernice",
+    "name_en": "Vin Santo, Occhio di Pernice",
+    "colour": null,
+    "kind": "dried-grape",
+    "appearance": "between amber and topaz with a broad reddish rim that turns brown with age; consistency in relation to its sugar concentration",
+    "nose": "intense, rich, complex scent of ripe fruit and other nuances",
+    "palate": "fine, persistent, with a sweet aftertaste",
+    "src": "colore: tra ambrato e topazio con ampia unghia rossiccia che si fa marrone con l'età e consistenza in relazione alla sua concentrazione zuccherina; odore: profumo intenso, ricco, complesso, di frutta matura e altre sfumature; sapore: fine, persistente, con retrogusto dolce;"
+   }
+  ],
+  "summary": "Vin Santo from dried grapes, golden yellow to amber, with an intense, ethereal scent of ripe fruit and a broad, velvety, round palate; the Occhio di Pernice shows a reddish rim and a sweet finish. Wood ageing runs three to six years.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "Vin Santo di Montepulciano, Vin Santo di Montepulciano riserva",
+    "grapes": [
+     {
+      "name": "Malvasia bianca",
+      "min": null,
+      "max": null,
+      "role": "principal"
+     },
+     {
+      "name": "Grechetto bianco (localmente detto Pulcinculo)",
+      "min": null,
+      "max": null,
+      "role": "principal"
+     },
+     {
+      "name": "Trebbiano toscano",
+      "min": null,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "Malvasia bianca, Grechetto bianco and Trebbiano toscano, alone or together, at least 70%; other complementary white-berried varieties suitable for Tuscany up to 30%; aromatic varieties excluded",
+    "basis": "vineyard",
+    "src": "Malvasia bianca, Grechetto bianco (localmente detto Pulcinculo), Trebbiano toscano, da soli o congiuntamente minimo 70%. Possono concorrere altri vitigni complementari a bacca bianca per un massimo del 30% idonei alla coltivazione nella Regione Toscana. Sono esclusi i vitigni aromatici."
+   },
+   {
+    "wine": "Vin Santo di Montepulciano Occhio di pernice",
+    "grapes": [
+     {
+      "name": "Sangiovese (denominato a Montepulciano Prugnolo Gentile)",
+      "min": 50,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "other varieties suitable for cultivation in Tuscany, alone or together, up to 50%",
+    "basis": "vineyard",
+    "src": "Sangiovese (denominato a Montepulciano Prugnolo Gentile) minimo 50%; altri vitigni idonei alla coltivazione nella Regione Toscana da soli o congiuntamente fino ad un massimo del 50%."
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Vin Santo di Montepulciano",
+    "min_natural_alcohol": null,
+    "min_must_weight": null,
+    "min_total_alcohol": 17.0,
+    "min_ageing_months": 36,
+    "wood_months": 36,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "il periodo di invecchiamento minimo in legno dovrà essere di anni tre per il \"Vin Santo di Montepulciano\" ... titolo alcolometrico volumico totale minimo: 17,00% vol di cui almeno 2,00% vol da svolgere"
+   },
+   {
+    "term": "Riserva",
+    "min_natural_alcohol": null,
+    "min_must_weight": null,
+    "min_total_alcohol": 20.0,
+    "min_ageing_months": 60,
+    "wood_months": 60,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "anni cinque per il \"Vin Santo di Montepulciano\" Riserva ... titolo alcolometrico volumico totale minimo: 20,00% vol di cui minimo 3,50 % vol da svolgere"
+   },
+   {
+    "term": "Occhio di pernice",
+    "min_natural_alcohol": null,
+    "min_must_weight": null,
+    "min_total_alcohol": 21.0,
+    "min_ageing_months": 72,
+    "wood_months": 72,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "anni sei per il \"Vin Santo di Montepulciano\" Occhio di pernice ... titolo alcolometrico volumico totale minimo: 21,00% vol di cui minimo 4,00% vol da svolgere"
+   }
+  ],
+  "notes": "Sugar content after drying must reach at least 28% (Vin Santo) and 33% (Riserva and Occhio di Pernice); stated as a percentage, not g/l, so not put in min_must_weight. Grapes may not be crushed before 1 December of the harvest year (Vin Santo) or 1 January of the following year (Riserva, Occhio di Pernice). Wood vessels: max 300 l, 125 l and 75 l respectively. All types need at least 12% vol actual alcohol. Ageing is stated only as minimum time in wood, with no start date; total ageing set equal to it. Occhio di Pernice colour left null (Sangiovese-based, amber-topaz with reddish rim; text does not call it rosé)."
+ },
+ {
+  "id": "it-vino-nobile-di-montepulciano",
+  "wines": [
+   {
+    "name": "Vino Nobile di Montepulciano",
+    "name_en": "Red",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby red tending to garnet with ageing",
+    "nose": "intense, ethereal, characteristic scent",
+    "palate": "dry, balanced and persistent, with a possible hint of wood",
+    "src": "colore: rosso rubino tendente al granato con l’invecchiamento; odore: profumo intenso, etereo, caratteristico; sapore: asciutto, equilibrato e persistente, con possibile sentore di legno;"
+   },
+   {
+    "name": "Vino Nobile di Montepulciano menzione \"Pieve\"",
+    "name_en": "Red, Pieve",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby red tending to garnet with ageing",
+    "nose": "intense, ethereal, characteristic scent",
+    "palate": "dry, balanced and persistent, with a possible slight hint of wood",
+    "src": "colore: rosso rubino tendente al granato con l’invecchiamento; odore: profumo intenso, etereo, caratteristico; sapore: asciutto, equilibrato e persistente con possibile lieve sentore di legno;"
+   }
+  ],
+  "summary": "Sangiovese-led red, ruby turning garnet with age, with an intense, ethereal nose and a dry, balanced, persistent palate that may show a touch of wood. Two years' maturation minimum, three for Riserva and Pieve.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "Vino Nobile di Montepulciano",
+    "grapes": [
+     {
+      "name": "Sangiovese (denominato localmente a prugnolo gentile)",
+      "min": 70,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "complementary varieties suitable for cultivation in Tuscany up to 30%, with white-berried varieties not exceeding 5%; aromatic varieties excluded except Malvasia Bianca Lunga",
+    "basis": "vineyard",
+    "src": "Sangiovese (denominato localmente a prugnolo gentile): minimo 70%. Possono inoltre concorrere fino ad un massimo del 30%, i vitigni complementari idonei alla coltivazione nella Regione Toscana, ... purché la percentuale dei vitigni a bacca bianca non superi il 5%."
+   },
+   {
+    "wine": "Vino Nobile di Montepulciano menzione \"Pieve\"",
+    "grapes": [
+     {
+      "name": "Sangiovese (denominato localmente a Prugnolo gentile)",
+      "min": 85,
+      "max": null,
+      "role": "principal"
+     },
+     {
+      "name": "Canaiolo nero",
+      "min": null,
+      "max": null,
+      "role": "complementary"
+     },
+     {
+      "name": "Ciliegiolo nero",
+      "min": null,
+      "max": null,
+      "role": "complementary"
+     },
+     {
+      "name": "Mammolo nero",
+      "min": null,
+      "max": null,
+      "role": "complementary"
+     },
+     {
+      "name": "Colorino nero",
+      "min": null,
+      "max": 5,
+      "role": "complementary"
+     }
+    ],
+    "others": "the listed complementary varieties up to 15% together (Colorino nero max 5%)",
+    "basis": "vineyard",
+    "src": "Sangiovese (denominato localmente a Prugnolo gentile): minimo 85%. Possono inoltre concorrere fino ad un massimo del 15%, i seguenti vitigni complementari: Canaiolo nero, Ciliegiolo nero, Mammolo nero, Colorino nero (solo per quest’ultimo max 5%.)"
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Vino Nobile di Montepulciano",
+    "min_natural_alcohol": 12.0,
+    "min_must_weight": null,
+    "min_total_alcohol": 12.5,
+    "min_ageing_months": 24,
+    "wood_months": 12,
+    "bottle_months": null,
+    "counted_from": "1 January after the harvest",
+    "release": "not before completing two years of maturation counted from 1 January of the year after the harvest",
+    "src": "deve essere sottoposto ad un periodo di maturazione di almeno due anni, a partire dal 1° gennaio successivo alla vendemmia. ... 1) 24 mesi di maturazione in legno; 2) 18 mesi minimo ... in legno ...; 3) 12 mesi minimo in legno più 6 mesi minimo in bottiglia"
+   },
+   {
+    "term": "Riserva",
+    "min_natural_alcohol": 12.5,
+    "min_must_weight": null,
+    "min_total_alcohol": 13.0,
+    "min_ageing_months": 36,
+    "wood_months": 12,
+    "bottle_months": 6,
+    "counted_from": "1 January of the year after the harvest",
+    "release": null,
+    "src": "derivante da uve aventi un titolo alcolometrico volumico minimo naturale di 12,50% vol. e sottoposto ad un periodo di maturazione di almeno 3 anni di cui 6 mesi di affinamento in bottiglia, può portare in etichetta la menzione “riserva”"
+   },
+   {
+    "term": "Pieve",
+    "min_natural_alcohol": 13.0,
+    "min_must_weight": null,
+    "min_total_alcohol": 13.0,
+    "min_ageing_months": 36,
+    "wood_months": 12,
+    "bottle_months": 12,
+    "counted_from": "1 January after the harvest",
+    "release": null,
+    "src": "deve essere sottoposto ad un periodo di maturazione di almeno tre anni, a partire dal 1° gennaio successivo alla vendemmia. Entro questo periodo i vini devono essere sottoposti a minimo 12 mesi di maturazione in contenitori di legno e minimo 12 mesi di affinamento in bottiglia."
+   }
+  ],
+  "notes": "Base wine wood minimum depends on producer's option: 24 months wood; or 18 months wood; or 12 months wood plus 6 months bottle; wood_months gives the lowest (12). Riserva keeps the same minimum wood periods. Pieve vineyards must be at least 15 years old; Pieve yield max 7 t/ha (base 8 t/ha). Riserva has no separate tasting description in the extract."
+ },
+ {
+  "id": "it-vittoria",
+  "wines": [
+   {
+    "name": "Vittoria Rosso",
+    "name_en": "Red",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "red, from ruby to cherry",
+    "nose": "from floral to fruity, sometimes with a hint of dried fruit/nuts",
+    "palate": "dry, warm, full-bodied, soft",
+    "src": "colore: rosso da rubino a ciliegia; odore: dal floreale al fruttato talvolta con sentore di frutta secca; sapore: secco, caldo, di corpo, morbido;"
+   },
+   {
+    "name": "Vittoria Calabrese o Nero d'Avola",
+    "name_en": "Red, Nero d'Avola",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby red, sometimes with violet tints",
+    "nose": "from floral to fruity, characteristic",
+    "palate": "dry, warm, robust, soft",
+    "src": "colore: rosso rubino, talvolta con riflessi violacei; odore: dal floreale al fruttato, caratteristico; sapore: secco, caldo, robusto, morbido;"
+   },
+   {
+    "name": "Vittoria Frappato",
+    "name_en": "Red, Frappato",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby red, more or less intense",
+    "nose": "intense, from fruity to floral",
+    "palate": "dry, properly tannic, characteristic",
+    "src": "colore: rosso rubino piu' o meno intenso; odore: intenso dal fruttato al floreale; sapore: asciutto, giustamente tannico, caratteristico;"
+   },
+   {
+    "name": "Vittoria Ansonica o Inzolia o Insolia",
+    "name_en": "White, Ansonica/Inzolia",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow, more or less intense",
+    "nose": "fruity, delicate",
+    "palate": "dry, characteristic",
+    "src": "colore: giallo paglierino piu' o meno intenso; odore: fruttato, delicato; sapore: secco, caratteristico;"
+   },
+   {
+    "name": "Vittoria Novello",
+    "name_en": "Red, Novello",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby red, more or less intense, sometimes with violet tints",
+    "nose": "from floral to fruity",
+    "palate": "soft, vinous, fragrant",
+    "src": "colore: rosso rubino piu' o meno intenso talvolta con riflessi violacei; odore: dal floreale al fruttato; sapore: morbido, vinoso, fragrante;"
+   }
+  ],
+  "summary": "Dry, warm, soft reds from Nero d'Avola and Frappato, ruby to cherry with floral to fruity aromas; the Frappato is properly tannic, the Novello soft and vinous, and the Ansonica white is fruity and delicate.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "Vittoria Rosso",
+    "grapes": [
+     {
+      "name": "Calabrese o Nero d'Avola",
+      "min": 50,
+      "max": 70,
+      "role": null
+     },
+     {
+      "name": "Frappato",
+      "min": 30,
+      "max": 50,
+      "role": null
+     }
+    ],
+    "others": null,
+    "basis": "vineyard",
+    "src": "«Vittoria» Rosso: dal 50% al 70% di Calabrese o Nero d'Avola e dal 30% al 50% di Frappato;"
+   },
+   {
+    "wine": "Vittoria Calabrese o Nero d'Avola",
+    "grapes": [
+     {
+      "name": "Calabrese o Nero d'Avola",
+      "min": 85,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "other non-aromatic black-berried varieties suitable for cultivation in Sicily, max 15%",
+    "basis": "vineyard",
+    "src": "«Vittoria» Calabrese o Nero d'Avola: Calabrese o Nero d'Avola minimo 85%, altri vitigni a bacca nera, non aromatici, idonei alla coltivazione nella Regione Sicilia, massimo 15%;"
+   },
+   {
+    "wine": "Vittoria Frappato",
+    "grapes": [
+     {
+      "name": "Frappato",
+      "min": 85,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "other non-aromatic black-berried varieties suitable for cultivation in Sicily, max 15%",
+    "basis": "vineyard",
+    "src": "«Vittoria» Frappato: Frappato minimo 85%, altri vitigni a bacca nera, non aromatici, idonei alla coltivazione nella Regione Sicilia, massimo 15%;"
+   },
+   {
+    "wine": "Vittoria Ansonica o Inzolia o Insolia",
+    "grapes": [
+     {
+      "name": "Ansonica o Inzolia o Insolia",
+      "min": 85,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "other white-berried varieties suitable for cultivation in Sicily, max 15%",
+    "basis": "vineyard",
+    "src": "«Vittoria» Ansonica o Inzolia o Insolia: Ansonica o Inzolia o Insolia minimo 85%, altri vitigni a bacca bianca idonei alla coltivazione nella Regione Sicilia, massimo 15%;"
+   },
+   {
+    "wine": "Vittoria Novello",
+    "grapes": [
+     {
+      "name": "Calabrese o Nero d'Avola",
+      "min": null,
+      "max": null,
+      "role": "principal"
+     },
+     {
+      "name": "Frappato",
+      "min": null,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "Calabrese/Nero d'Avola and/or Frappato at least 80% together; other black-berried varieties suitable for cultivation in Sicily, max 20%",
+    "basis": "vineyard",
+    "src": "«Vittoria» Novello: Calabrese o Nero d'Avola e/o Frappato minimo 80%, altri vitigni a bacca nera idonei alla coltivazione nella Regione Sicilia ... massimo 20%."
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Vittoria Rosso",
+    "min_natural_alcohol": 12.0,
+    "min_must_weight": null,
+    "min_total_alcohol": 12.0,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": "not before 30 March of the year after the harvest",
+    "src": "un titolo alcolometrico volumico naturale minimo di 12,00% vol per i tipi rossi ... «Vittoria» Rosso non prima del 30 marzo dell'anno successivo alla vendemmia;"
+   },
+   {
+    "term": "Vittoria Calabrese o Nero d'Avola",
+    "min_natural_alcohol": 12.0,
+    "min_must_weight": null,
+    "min_total_alcohol": 12.0,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": "not before 1 June of the year after the harvest",
+    "src": "un titolo alcolometrico volumico naturale minimo di 12,00% vol per i tipi rossi ... «Vittoria» Calabrese o Nero d'Avola non prima del 1° giugno dell'anno successivo alla vendemmia."
+   }
+  ],
+  "notes": "Vittoria has no quality levels (no Superiore/Riserva); the two rungs are wine types that carry release dates. Frappato needs 12.00% vol natural and 12.00% total; Ansonica/Inzolia/Insolia and Novello 11.50% natural and 11.50% total, with no release date stated. 'frutta secca' may mean dried fruit or nuts. Yield 10 t/ha; minimum 4000 vines/ha for new plantings."
+ },
+ {
+  "id": "it-zagarolo",
+  "wines": [
+   {
+    "name": "Zagarolo",
+    "name_en": "White",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow, more or less intense",
+    "nose": "vinous, delicate, pleasant",
+    "palate": "dry (or medium-sweet), soft, characteristic, harmonious",
+    "src": "colore: giallo paglierino più o meno intenso; odore: vinoso, delicato, gradevole; sapore: secco (o amabile), morbido, caratteristico, armonico;"
+   }
+  ],
+  "summary": "A straw-yellow white from Malvasia and Trebbiano, vinous, delicate and pleasant on the nose, soft and harmonious on the palate, made dry or amabile; a Superiore needs 12.5% vol.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "Zagarolo",
+    "grapes": [
+     {
+      "name": "Malvasia (bianca di Candia e puntinata)",
+      "min": null,
+      "max": 70,
+      "role": null
+     },
+     {
+      "name": "Trebbiano (toscano, verde e giallo)",
+      "min": 30,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Bellone",
+      "min": null,
+      "max": null,
+      "role": "complementary"
+     },
+     {
+      "name": "Bombino",
+      "min": null,
+      "max": null,
+      "role": "complementary"
+     }
+    ],
+    "others": "Bellone and Bombino white grapes may contribute, up to 10% of the total vines together",
+    "basis": "vineyard",
+    "src": "Malvasia (bianca di Candia e puntinata) fino ad un massimo del 70%; Trebbiano (toscano, verde e giallo) in misura non inferiore al 30%. Possono concorrere ... Bellone e Bombino, presenti nei vigneti fino ad un massimo del 10% del totale delle viti esistenti."
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Zagarolo",
+    "min_natural_alcohol": null,
+    "min_must_weight": null,
+    "min_total_alcohol": 11.5,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "titolo alcolometrico volumico totale minimo: 11,50% vol (12,50% vol per il Superiore);"
+   },
+   {
+    "term": "Superiore",
+    "min_natural_alcohol": null,
+    "min_must_weight": null,
+    "min_total_alcohol": 12.5,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "titolo alcolometrico volumico totale minimo: 11,50% vol (12,50% vol per il Superiore);"
+   }
+  ],
+  "notes": "The art4 extract is cut off before the minimum natural alcohol values, so min_natural_alcohol is null. Vineyards between 100 and 400 m a.s.l. Bellone/Bombino limit is 10% of all vines in the vineyard."
+ }
+]

@@ -1,0 +1,2802 @@
+[
+ {
+  "id": "it-elba",
+  "wines": [
+   {
+    "name": "Elba Bianco",
+    "name_en": "White",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "from straw yellow to pale straw",
+    "nose": "delicate, more or less fruity",
+    "palate": "dry and harmonious",
+    "src": "colore: da giallo paglierino a paglierino scarico; odore: delicato più o meno fruttato; sapore: secco ed armonico;"
+   },
+   {
+    "name": "Elba Bianco Spumante",
+    "name_en": "White, sparkling",
+    "colour": "white",
+    "kind": "sparkling",
+    "appearance": "straw, more or less intense; fine and persistent perlage",
+    "nose": "delicate, subtle (aroma)",
+    "palate": "dry, harmonious",
+    "src": "colore: paglierino più o meno intenso; perlage: fine e persistente; aroma: delicato, tenue; sapore: secco, armonico;"
+   },
+   {
+    "name": "Elba Ansonica",
+    "name_en": "Ansonica (white)",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "from pale straw to straw",
+    "nose": "delicate and characteristic",
+    "palate": "dry, harmonious",
+    "src": "colore: da paglierino scarico a paglierino; odore: delicato e caratteristico; sapore: secco, armonico"
+   },
+   {
+    "name": "Elba Vermentino",
+    "name_en": "Vermentino (white)",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "from pale straw to straw",
+    "nose": "delicate and fruity",
+    "palate": "dry and harmonious",
+    "src": "colore: da paglierino scarico a paglierino; odore: delicato e fruttato; sapore: secco e armonico;"
+   },
+   {
+    "name": "Elba Trebbiano (o Elba Procanico)",
+    "name_en": "Trebbiano / Procanico (white)",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "from pale straw to straw",
+    "nose": "delicate, more or less fruity",
+    "palate": "dry and harmonious",
+    "src": "colore: da paglierino scarico a paglierino odore: delicato, più o meno fruttato sapore: secco e armonico"
+   },
+   {
+    "name": "Elba Rosso",
+    "name_en": "Red",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby red",
+    "nose": "vinous, delicate",
+    "palate": "dry, harmonious",
+    "src": "colore: rosso rubino; odore: vinoso, delicato; sapore: asciutto, armonico;"
+   },
+   {
+    "name": "Elba Rosso riserva",
+    "name_en": "Red, Riserva",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "from intense ruby red to garnet",
+    "nose": "vinous, delicate",
+    "palate": "dry, harmonious, good body",
+    "src": "colore: da rosso rubino intenso a granato; odore: vinoso, delicato; sapore: asciutto, armonico, di buon corpo;"
+   },
+   {
+    "name": "Elba Sangiovese (o Elba Sangioveto)",
+    "name_en": "Sangiovese (red)",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby red",
+    "nose": "vinous, fine, characteristic",
+    "palate": "dry, harmonious",
+    "src": "colore: rosso rubino; odore: vinoso, fine, caratteristico; sapore: asciutto, armonico;"
+   },
+   {
+    "name": "Elba Rosato",
+    "name_en": "Rosé",
+    "colour": "rose",
+    "kind": "still",
+    "appearance": "rosé, more or less intense",
+    "nose": "delicate, more or less fruity",
+    "palate": "fresh, dry and harmonious",
+    "src": "colore: rosato più o meno intenso; odore: delicato, più o meno fruttato; sapore: fresco, secco e armonico;"
+   },
+   {
+    "name": "Elba Moscato Passito",
+    "name_en": "Moscato, passito",
+    "colour": "white",
+    "kind": "dried-grape",
+    "appearance": "from straw to amber",
+    "nose": "intense, characteristic",
+    "palate": "harmonious, from medium-sweet to sweet",
+    "src": "colore: dal paglierino all’ambrato; odore: intenso, caratteristico; sapore: armonico, dall’amabile al dolce;"
+   },
+   {
+    "name": "Elba Ansonica Passito",
+    "name_en": "Ansonica, passito",
+    "colour": "white",
+    "kind": "dried-grape",
+    "appearance": "from straw to amber",
+    "nose": "ethereal, intense and characteristic",
+    "palate": "harmonious, from medium-sweet to sweet",
+    "src": "colore: dal paglierino all’ambrato; odore: etereo, intenso e caratteristico; sapore: armonico, dall’amabile al dolce;"
+   },
+   {
+    "name": "Elba Bianco Passito",
+    "name_en": "White, passito",
+    "colour": "white",
+    "kind": "dried-grape",
+    "appearance": "from straw yellow to amber",
+    "nose": "ethereal, intense, characteristic",
+    "palate": "harmonious, velvety",
+    "src": "colore: dal giallo paglierino all’ambrato odore: etereo, intenso, caratteristico; sapore: armonico, vellutato;"
+   },
+   {
+    "name": "Elba Vin santo",
+    "name_en": "Vin Santo",
+    "colour": "white",
+    "kind": "dried-grape",
+    "appearance": "from straw yellow to golden, to intense amber",
+    "nose": "ethereal, intense, characteristic",
+    "palate": "harmonious, velvety and round",
+    "src": "colore: dal giallo paglierino al dorato, all’ambrato intenso; odore: etereo, intenso, caratteristico; sapore: armonico, vellutato e rotondo;"
+   },
+   {
+    "name": "Elba Vin santo occhio di pernice",
+    "name_en": "Vin Santo Occhio di Pernice",
+    "colour": "rose",
+    "kind": "dried-grape",
+    "appearance": "from intense pink to pale pink",
+    "nose": "warm, intense",
+    "palate": "sweet, soft, velvety and round",
+    "src": "colore: da rosa intenso a rosa pallido; odore: caldo, intenso; sapore: dolce, morbido, vellutato e rotondo;"
+   }
+  ],
+  "summary": "Elba whites are straw-coloured, delicate and dry; reds ruby, vinous and harmonious, the Riserva garnet-tinged with good body after 24 months' ageing. Passito wines and wood-aged Vin Santo run from straw to amber, ethereal and velvety, often medium-sweet to sweet.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "Rosso, Rosso riserva",
+    "grapes": [
+     {
+      "name": "Sangiovese",
+      "min": 60,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "other red varieties suitable for cultivation in Tuscany, alone or together, up to 40%",
+    "basis": "vineyard",
+    "src": "Rosso, Rosso riserva: Sangiovese almeno il 60%; altri vitigni a bacca rossa idonei alla coltivazione nella regione Toscana, da soli o congiuntamente, fino ad un massimo del 40%"
+   },
+   {
+    "wine": "Rosato, Vin santo occhio di pernice",
+    "grapes": [
+     {
+      "name": "Sangiovese",
+      "min": 60,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "other red varieties suitable in Tuscany, alone or together, up to 40%; white varieties also allowed up to 20%",
+    "basis": "vineyard",
+    "src": "Rosato e Vin santo occhio di pernice: Sangiovese almeno il 60%; altri vitigni a bacca rossa idonei alla coltivazione nella regione Toscana, da soli o congiuntamente, fino ad un massimo del 40%, sono ammessi anche vitigni a bacca bianca fino ad un massimo del 20%"
+   },
+   {
+    "wine": "Sangiovese (o Sangioveto)",
+    "grapes": [
+     {
+      "name": "Sangiovese",
+      "min": 85,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "other red varieties suitable in Tuscany, up to 15%",
+    "basis": "vineyard",
+    "src": "Sangiovese (o Sangioveto): Sangiovese almeno per l’85%; possono concorrere altri vitigni con uve a bacca rossa, idonei alla coltivazione nella regione Toscana, fino ad un massimo del 15% ."
+   },
+   {
+    "wine": "Bianco, Bianco Spumante, Vin santo",
+    "grapes": [
+     {
+      "name": "Trebbiano toscano",
+      "min": 10,
+      "max": 70,
+      "role": "principal"
+     },
+     {
+      "name": "Ansonica e/o Vermentino",
+      "min": 10,
+      "max": 70,
+      "role": "principal"
+     }
+    ],
+    "others": "other white varieties suitable in Tuscany, up to 30%",
+    "basis": "vineyard",
+    "src": "Bianco, Bianco Spumante e Vin santo: Trebbiano toscano dal 10 al 70%, Ansonica e/o Vermentino dal 10 al 70%; possono concorrere altri vitigni idonei alla coltivazione nella regione Toscana con uve a bacca bianca fino ad un massimo del 30%"
+   },
+   {
+    "wine": "Ansonica, Ansonica passito",
+    "grapes": [
+     {
+      "name": "Ansonica",
+      "min": 85,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "other white varieties suitable in Tuscany, up to 15%",
+    "basis": "vineyard",
+    "src": "Ansonica e Ansonica passito: Ansonica almeno per l’85%; altri vitigni a bacca bianca idonei alla coltivazione nella regione Toscana fino ad un massimo del 15% ."
+   },
+   {
+    "wine": "Vermentino",
+    "grapes": [
+     {
+      "name": "Vermentino",
+      "min": 85,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "other white varieties suitable in Tuscany, up to 15%",
+    "basis": "vineyard",
+    "src": "Vermentino: Vermentino almeno per l’85%; altri vitigni a bacca bianca idonei alla coltivazione nella regione Toscana fino ad un massimo del 15%."
+   },
+   {
+    "wine": "Trebbiano (o Procanico)",
+    "grapes": [
+     {
+      "name": "Trebbiano toscano",
+      "min": 85,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "other white varieties suitable in Tuscany, up to 15%",
+    "basis": "vineyard",
+    "src": "Trebbiano (o Procanico): Trebbiano toscano almeno per l’85%; altri vitigni a bacca bianca idonei alla coltivazione nella regione Toscana fino ad un massimo del 15%."
+   },
+   {
+    "wine": "Moscato Passito",
+    "grapes": [
+     {
+      "name": "Moscato",
+      "min": 100,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": null,
+    "basis": "vineyard",
+    "src": "Moscato Passito: Moscato 100%."
+   },
+   {
+    "wine": "Bianco Passito",
+    "grapes": [
+     {
+      "name": "Ansonica, Moscato, Trebbiano toscano, Vermentino, alone or together",
+      "min": 70,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "other white varieties suitable in Tuscany, up to 30%",
+    "basis": "vineyard",
+    "src": "Bianco Passito: Ansonica, Moscato, Trebbiano toscano, Vermentino da soli o congiuntamente per almeno il 70%; possono concorrere altri vitigni con uve a bacca bianca idonei alla coltivazione nella regione Toscana fino ad un massimo del 30%"
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Rosso",
+    "min_natural_alcohol": null,
+    "min_must_weight": null,
+    "min_total_alcohol": 11.5,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Elba Rosso colore: rosso rubino; ... titolo alcol. vol. totale minimo: 11,50 % vol;"
+   },
+   {
+    "term": "Rosso riserva",
+    "min_natural_alcohol": null,
+    "min_must_weight": null,
+    "min_total_alcohol": 12.5,
+    "min_ageing_months": 24,
+    "wood_months": 12,
+    "bottle_months": null,
+    "counted_from": "1 November of the harvest year",
+    "release": null,
+    "src": "Il vino “Elba” Rosso sottoposto ad un periodo di invecchiamento obbligatorio non inferiore a 24 mesi dei quali almeno 12 in recipienti di legno, può portare in designazione la manzione “riserva”. Il periodo di invecchiamento decorre dal 1° novembre dell’anno di produzione delle uve."
+   },
+   {
+    "term": "Vin santo / Vin santo occhio di pernice",
+    "min_natural_alcohol": null,
+    "min_must_weight": null,
+    "min_total_alcohol": 16.0,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": "not before 1 November of the third year after the harvest",
+    "src": "l’immissione al consumo non può avvenire prima del 1° novembre del terzo anno successivo a quello di produzione delle uve; ... titolo alcolometrico volumico totale minimo del 16,00 % vol."
+   }
+  ],
+  "notes": "No art4 extract, so no natural-alcohol minimums for grapes. Vin Santo: grapes pressed between 1 November and 31 March, dried to at least 26.5% sugar, kept and aged in wood of max 5 hl. Passito grapes dried at least 10 days to min 30% sugar. Vin santo occhio di pernice colour set to rose from its pink description. Vintage mandatory on all labels."
+ },
+ {
+  "id": "it-elba-aleatico-passito",
+  "wines": [
+   {
+    "name": "Elba Aleatico Passito (Aleatico Passito dell'Elba)",
+    "name_en": "Aleatico, passito (sweet red)",
+    "colour": "red",
+    "kind": "dried-grape",
+    "appearance": "deep ruby red, sometimes with violet tints, turning garnet with ageing",
+    "nose": "intense, characteristic",
+    "palate": "sweet, full-bodied, harmonious",
+    "src": "colore: rosso rubino carico, talvolta con riflessi violacei e tendente al granato con l’invecchiamento; odore: intenso, caratteristico; sapore: dolce, di corpo, armonico;"
+   }
+  ],
+  "summary": "Elba Aleatico Passito is a sweet red from dried Aleatico grapes: deep ruby with violet glints turning garnet with age, intense and characteristic on the nose, full-bodied and harmonious.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "Elba Aleatico Passito",
+    "grapes": [
+     {
+      "name": "Aleatico",
+      "min": 100,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": null,
+    "basis": "vineyard",
+    "src": "deve essere ottenuto dalle uve provenienti dai vigneti costituiti dal vitigno Aleatico."
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Elba Aleatico Passito",
+    "min_natural_alcohol": 11.5,
+    "min_must_weight": null,
+    "min_total_alcohol": 19.0,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": "from 1 March of the year after production",
+    "src": "titolo alcolometrico volumico naturale minimo del 11,50%. ... L’immissione al consumo può essere effettuata a partire dal 1° Marzo dell’anno successivo a quello di produzione. ... titolo alcolometrico totale minimo: 19,00% di cui almeno 12,00% svolto;"
+   }
+  ],
+  "notes": "Grapes dried at least 10 days to a minimum 30% sugar content; at least 12.00% actual alcohol. Shares: text says vineyards made up of Aleatico (no percentage stated; recorded as 100). Vintage mandatory."
+ },
+ {
+  "id": "it-eloro",
+  "wines": [
+   {
+    "name": "Eloro rosso",
+    "name_en": "Red",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby red, more or less intense, sometimes with violet or garnet tints",
+    "nose": "clean, robust, slightly ethereal",
+    "palate": "savoury, properly tannic, with a pleasantly dry, slightly bitter, slightly fresh aftertaste",
+    "src": "colore: rosso rubino più o meno intenso, talvolta con riflessi violetti o granati; odore: franco, robusto, leggermente etereo; sapore: sapido, giustamente tannico con retrogusto gradevolmente asciutto, amarognolo, leggermente fresco;"
+   },
+   {
+    "name": "Eloro rosato",
+    "name_en": "Rosé",
+    "colour": "rose",
+    "kind": "still",
+    "appearance": "grey-pink (occhio di pernice), more or less intense, with garnet tints",
+    "nose": "delicate, with a fruit aroma",
+    "palate": "fruity, characteristic, velvety, slightly tart",
+    "src": "colore: rosa grigio (occhio di pernice) più o meno intenso, con riflessi granati; odore: delicato, con aroma di frutta; sapore: fruttato, caratteristico, vellutato, leggermente acidulo;"
+   },
+   {
+    "name": "Eloro Nero d'Avola",
+    "name_en": "Nero d'Avola (red)",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "red, more or less intense",
+    "nose": "vinous, characteristic",
+    "palate": "dry, typical",
+    "src": "colore: rosso più o meno intenso; odore: vinoso, caratteristico; sapore: secco, tipico;"
+   },
+   {
+    "name": "Eloro Frappato",
+    "name_en": "Frappato (red)",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "red, more or less intense",
+    "nose": "characteristic, intense",
+    "palate": "dry, harmonious, typical",
+    "src": "colore: rosso più o meno intenso; odore: caratteristico, intenso; sapore: asciutto, armonico, tipico;"
+   },
+   {
+    "name": "Eloro Pignatello",
+    "name_en": "Pignatello (red)",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "red, more or less intense",
+    "nose": "delicately vinous, characteristic",
+    "palate": "typical, dry, pleasant",
+    "src": "colore: rosso più o meno intenso; odore: delicatamente vinoso, caratteristico; sapore: tipico, asciutto, gradevole;"
+   },
+   {
+    "name": "Eloro Pachino",
+    "name_en": "Pachino subzone (red)",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "intense garnet ruby red with brick-red tints after ageing",
+    "nose": "intense, musky perfume, generous",
+    "palate": "full-bodied, tannic, with a velvety aftertaste, robust",
+    "src": "colore: rosso rubino granato intenso con riflessi rosso mattone dopo l’invecchiamento; odore: intenso, profumo muschiato, generoso; sapore: di corpo, tannico, con retrogusto vellutato, robusto;"
+   }
+  ],
+  "summary": "Eloro reds are ruby, robust and savoury with fair tannin and a dry, slightly bitter finish; the Pachino subzone wine is deeper, musky and full-bodied, turning brick-red with age. The rosé is a grey-pink occhio di pernice, fruity and velvety.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "rossi e rosati",
+    "grapes": [
+     {
+      "name": "Nero d'Avola, Frappato e Pignatello, alone or together",
+      "min": 90,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "other varieties suitable for cultivation in Sicily",
+    "basis": "vineyard",
+    "src": "ottenuti da uve provenienti da vigneti aventi, nell’ambito aziendale, almeno il 90% dei vitigni Nero d’Avola, Frappato e Pignatello, da soli o congiuntamente. Possono concorrere le uve provenienti da altri vitigni idonei alla coltivazione nella regione Sicilia."
+   },
+   {
+    "wine": "varietal wines (Nero d'Avola, Frappato, Pignatello)",
+    "grapes": [
+     {
+      "name": "named variety",
+      "min": 90,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "other varieties suitable for cultivation in Sicily",
+    "basis": "vineyard",
+    "src": "se i vini sono ottenuti da uve provenienti per almeno il 90% dal corrispondente vitigno. Possono concorrere le uve provenienti da altri vitigni, purché idonei alla coltivazione nella regione Sicilia."
+   },
+   {
+    "wine": "Pachino",
+    "grapes": [
+     {
+      "name": "Nero d'Avola",
+      "min": 80,
+      "max": null,
+      "role": "principal"
+     },
+     {
+      "name": "Frappato e/o Pignatello",
+      "min": null,
+      "max": null,
+      "role": "complementary"
+     }
+    ],
+    "others": "remainder from Frappato and/or Pignatello",
+    "basis": "vineyard",
+    "src": "riservata al vino rosso ottenuto da uve provenienti per almeno l’80% dal vitigno Nero d’Avola e per la rimanente percentuale da uve provenienti dai vitigni Frappato e/o Pignatello."
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Eloro rosato",
+    "min_natural_alcohol": 11.0,
+    "min_must_weight": null,
+    "min_total_alcohol": 11.5,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "dell’11,00% vol per i vini rosati ... “Eloro” rosato ... titolo alcolometrico volumico totale minimo: 11,50% vol;"
+   },
+   {
+    "term": "Eloro rosso",
+    "min_natural_alcohol": 11.5,
+    "min_must_weight": null,
+    "min_total_alcohol": 12.0,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "dell’11,50% vol per i vini rossi ... “Eloro” rosso ... titolo alcolometrico volumico totale minimo: 12,00% vol;"
+   },
+   {
+    "term": "Eloro Pachino",
+    "min_natural_alcohol": 12.0,
+    "min_must_weight": null,
+    "min_total_alcohol": 12.0,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": "not before 1 April of the year after the harvest",
+    "src": "del 12,00% vol per il vino “Eloro” con la menzione della sottozona Pachino. ... non può essere immesso al consumo prima del 1° aprile dell’anno successivo a quello di produzione delle uve"
+   },
+   {
+    "term": "Eloro Pachino riserva",
+    "min_natural_alcohol": 12.0,
+    "min_must_weight": null,
+    "min_total_alcohol": null,
+    "min_ageing_months": 24,
+    "wood_months": 6,
+    "bottle_months": null,
+    "counted_from": "15 October of the harvest year",
+    "release": null,
+    "src": "può essere qualificato come “riserva” se sottoposto ad un periodo minimo di invecchiamento della durata di due anni a partire dal 15 ottobre dell’anno della vendemmia, di cui almeno sei mesi in botti di legno."
+   }
+  ],
+  "notes": "Riserva applies only to the Pachino subzone wine. Text gives no separate total alcohol for Pachino riserva."
+ },
+ {
+  "id": "it-emilia-romagna",
+  "wines": [
+   {
+    "name": "Emilia-Romagna Pignoletto",
+    "name_en": "Pignoletto (white)",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow, more or less intense, sometimes with greenish tints",
+    "nose": "floral of white flowers, sometimes hawthorn or jasmine, fine",
+    "palate": "from dry to medium-dry, fruity of ripe yellow fruit (pear, apple), harmonious, sometimes slightly bitter",
+    "src": "colore: giallo paglierino più o meno intenso, talvolta con riflessi verdognoli; odore: floreale di fiori bianchi, talvolta biancospino o gelsomino, fine; sapore: da secco ad abboccato, fruttato di frutta gialla matura (pera, mela), armonico, talvolta leggermente amarognolo;"
+   },
+   {
+    "name": "Emilia-Romagna Pignoletto frizzante",
+    "name_en": "Pignoletto, semi-sparkling",
+    "colour": "white",
+    "kind": "semi-sparkling",
+    "appearance": "straw yellow, more or less intense; fine, fleeting mousse",
+    "nose": "floral of white flowers, sometimes hawthorn or jasmine, slightly aromatic",
+    "palate": "from dry to medium-dry, fruity of slightly unripe yellow fruit (apple), harmonious, sometimes slightly bitter",
+    "src": "spuma: fine ed evanescente; colore: giallo paglierino più o meno intenso; odore: floreale di fiori bianchi, talvolta biancospino o gelsomino, leggermente aromatico; sapore: da secco ad abboccato, fruttato di frutta gialla poco matura (mela), armonico, talvolta leggermente amarognolo;"
+   },
+   {
+    "name": "Emilia-Romagna Pignoletto spumante (VS e VSQ)",
+    "name_en": "Pignoletto, sparkling",
+    "colour": "white",
+    "kind": "sparkling",
+    "appearance": "straw yellow, more or less intense; fine, persistent mousse",
+    "nose": "floral of white flowers, sometimes hawthorn or jasmine, slightly aromatic",
+    "palate": "savoury, fruity of slightly unripe yellow fruit (apple), harmonious, from brut nature to dry",
+    "src": "spuma: fine e persistente; colore: giallo paglierino più o meno intenso; odore: floreale di fiori bianchi, talvolta biancospino o gelsomino, leggermente aromatico; sapore: sapido, fruttato di frutta gialla poco matura (mela), armonico, da brut nature a dry;"
+   },
+   {
+    "name": "Emilia-Romagna Pignoletto passito",
+    "name_en": "Pignoletto, passito",
+    "colour": "white",
+    "kind": "dried-grape",
+    "appearance": "golden yellow, turning amber with ageing",
+    "nose": "fine, intense, floral of white flowers, sometimes hawthorn, with possible notes of almond and yellow pepper, delicate",
+    "palate": "from medium-sweet to sweet, soft, fruity of ripe yellow fruit (pear, apple)",
+    "src": "colore: giallo dorato tendente all’ambrato con l’invecchiamento; odore: fine, intenso, floreale di fiori bianchi, talvolta biancospino, con eventuali note di mandorla e peperone giallo, delicato; sapore: da amabile a dolce, morbido, fruttato di frutta gialla matura (pera, mela);"
+   },
+   {
+    "name": "Emilia-Romagna Pignoletto vendemmia tardiva",
+    "name_en": "Pignoletto, late harvest",
+    "colour": "white",
+    "kind": "late-harvest",
+    "appearance": "golden yellow, turning amber with ageing",
+    "nose": "intense, floral of white flowers, sometimes hawthorn, with possible notes of almond and yellow pepper",
+    "palate": "from medium-sweet to sweet, fruity of ripe yellow fruit (pear, apple), soft, delicate",
+    "src": "colore: giallo dorato tendente all’ambrato con l’invecchiamento; odore: intenso, floreale di fiori bianchi, talvolta biancospino, con eventuali note di mandorla e peperone giallo; sapore: da amabile a dolce, fruttato di frutta gialla matura (pera, mela), morbido, delicato;"
+   }
+  ],
+  "summary": "Emilia-Romagna is a Pignoletto denomination: straw-yellow whites with white-flower, hawthorn or jasmine notes and pear-apple fruit, dry to medium-dry and sometimes slightly bitter, in still, frizzante and spumante forms, plus golden, medium-sweet to sweet passito and late-harvest wines.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "all wines",
+    "grapes": [
+     {
+      "name": "Pignoletto",
+      "min": 85,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "other varieties of similar berry colour suitable in Emilia-Romagna, alone or together, up to 15%; within this 15%, Pinot nero and/or Pinot grigio vinified as white",
+    "basis": "vineyard",
+    "src": "devono essere ottenuti da uve provenienti da vigneti costituiti dal vitigno Pignoletto almeno per l’85%. Possono concorrere ... le uve dei vitigni a bacca di colore analogo, idonei alla coltivazione nella regione Emilia-Romagna ... fino ad un massimo del 15%"
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Pignoletto",
+    "min_natural_alcohol": 9.0,
+    "min_must_weight": null,
+    "min_total_alcohol": 10.5,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "non deve essere superiore a 21 t/ha ed il rispettivo titolo alcolometrico volumico naturale minimo deve essere del 9% vol. ... “Emilia-Romagna” Pignoletto ... titolo alcolometrico volumico totale minimo: 10,5% vol;"
+   },
+   {
+    "term": "Pignoletto vendemmia tardiva",
+    "min_natural_alcohol": 14.0,
+    "min_must_weight": null,
+    "min_total_alcohol": 14.0,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Al termine dell’appassimento dette uve devono assicurare un titolo alcolometrico volumico naturale minimo di 14% vol ... titolo alcolometrico volumico totale minimo: 14% vol di cui almeno 12% vol effettivo;"
+   },
+   {
+    "term": "Pignoletto passito",
+    "min_natural_alcohol": 15.0,
+    "min_must_weight": null,
+    "min_total_alcohol": 15.0,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Al termine dell’appassimento dette uve devono assicurare un titolo alcolometrico volumico naturale minimo di 15% vol ... titolo alcolometrico volumico totale minimo: 15% vol di cui almeno 12% vol effettivo;"
+   }
+  ],
+  "notes": "Natural-alcohol figures for passito (15%) and late harvest (14%) apply after drying/overripening. Frizzante made by bottle refermentation may be hazy and must be labelled 'rifermentazione in bottiglia'. Wood storage may give a slight hint of wood. No ageing or release rules in the extract."
+ },
+ {
+  "id": "it-epomeo",
+  "wines": [
+   {
+    "name": "Epomeo bianco",
+    "name_en": "White",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow, more or less intense",
+    "nose": "fruity, floral",
+    "palate": "dry, balanced",
+    "src": "colore: giallo paglierino più o meno intenso; odore: fruttato, floreale; sapore: secco, equilibrato;"
+   },
+   {
+    "name": "Epomeo rosso",
+    "name_en": "Red",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby red, more or less intense",
+    "nose": "floral, fruity",
+    "palate": "dry, balanced",
+    "src": "colore: rosso rubino più o meno intenso; odore: floreale, fruttato; sapore: secco, equilibrato;"
+   },
+   {
+    "name": "Epomeo rosato",
+    "name_en": "Rosé",
+    "colour": "rose",
+    "kind": "still",
+    "appearance": "pink, more or less intense",
+    "nose": "floral, characteristic",
+    "palate": "dry, balanced, sometimes medium-sweet",
+    "src": "colore: rosa più o meno intenso; odore: floreale, caratteristico; sapore: secco, equilibrato, a volte amabile;"
+   },
+   {
+    "name": "Epomeo Passito a bacca bianca",
+    "name_en": "White, passito",
+    "colour": "white",
+    "kind": "dried-grape",
+    "appearance": "characteristic of the source variety",
+    "nose": "intense, characteristic, floral, fruity",
+    "palate": "medium-sweet or sweet, full-bodied, harmonious, characteristic of the source variety",
+    "src": "colore: caratteristico del vitigno di provenienza; odore: intenso, caratteristico, floreale, fruttato; sapore: amabile o dolce, di corpo, armonico, caratteristico del vitigno di provenienza;"
+   },
+   {
+    "name": "Epomeo Passito a bacca nera",
+    "name_en": "Red, passito",
+    "colour": "red",
+    "kind": "dried-grape",
+    "appearance": "characteristic of the source variety",
+    "nose": "intense, characteristic, floral, fruity",
+    "palate": "medium-sweet or sweet, full-bodied, harmonious, characteristic of the source variety",
+    "src": "colore: caratteristico del vitigno di provenienza; odore: intenso, caratteristico, floreale, fruttato; sapore: amabile o dolce, di corpo, armonico, caratteristico del vitigno di provenienza;"
+   }
+  ],
+  "summary": "Epomeo wines are dry and balanced with floral and fruity aromas: straw-yellow whites, ruby reds and pink rosés (sometimes medium-sweet), plus intense, full-bodied passito wines that are medium-sweet or sweet.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "all wines",
+    "grapes": [],
+    "others": "one or more varieties of similar berry colour suitable for the province of Naples (listed in annex 1)",
+    "basis": "vineyard",
+    "src": "devono essere ottenuti da uve provenienti da vigneti composti, nell’ambito aziendale, da uno o più vitigni a bacca di colore analogo, idonei per la provincia di Napoli"
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Epomeo bianco",
+    "min_natural_alcohol": 9.0,
+    "min_must_weight": null,
+    "min_total_alcohol": 10.0,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "“Epomeo” bianco 9,00% vol; ... “Epomeo” bianco ... titolo alcolometrico volume totale minimo: 10,00% vol;"
+   },
+   {
+    "term": "Epomeo rosso / rosato",
+    "min_natural_alcohol": 9.0,
+    "min_must_weight": null,
+    "min_total_alcohol": 10.5,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "“Epomeo” rosso 9,00% vol; “Epomeo” rosato 9,00% vol; ... titolo alcolometrico volume totale minimo: 10,50% vol;"
+   },
+   {
+    "term": "Epomeo passito",
+    "min_natural_alcohol": 14.0,
+    "min_must_weight": null,
+    "min_total_alcohol": 15.0,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "“Epomeo” passito 14,00 vol. ... titolo alcolometrico volumico totale minimo: 15,00% vol;"
+   }
+  ],
+  "notes": "IGT; no varietal percentages in the extract. Novello 11.00% vol total; frizzante and amabile white 10.00%, red/rosé 10.50%. Riserva, superiore etc. prohibited. No ageing rules."
+ },
+ {
+  "id": "it-erbaluce-di-caluso",
+  "wines": [
+   {
+    "name": "Erbaluce di Caluso (Caluso)",
+    "name_en": "White",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow",
+    "nose": "vinous, fine, characteristic",
+    "palate": "dry, fresh, characteristic",
+    "src": "colore: giallo paglierino; odore: vinoso, fine, caratteristico; sapore: secco, fresco, caratteristico;"
+   },
+   {
+    "name": "Erbaluce di Caluso spumante",
+    "name_en": "White, sparkling",
+    "colour": "white",
+    "kind": "sparkling",
+    "appearance": "straw yellow; fine, persistent mousse",
+    "nose": "delicate, characteristic",
+    "palate": "fresh, fruity, characteristic",
+    "src": "spuma: fine e persistente; colore: giallo paglierino; odore: delicato, caratteristico; sapore: fresco, fruttato, caratteristico;"
+   },
+   {
+    "name": "Erbaluce di Caluso passito",
+    "name_en": "Passito (sweet white)",
+    "colour": "white",
+    "kind": "dried-grape",
+    "appearance": "from golden yellow to dark amber",
+    "nose": "delicate, characteristic",
+    "palate": "sweet, harmonious, full, velvety",
+    "src": "colore: dal giallo oro all’ambrato scuro; odore: delicato, caratteristico; sapore: dolce, armonico, pieno, vellutato;"
+   },
+   {
+    "name": "Erbaluce di Caluso passito riserva",
+    "name_en": "Passito Riserva (sweet white)",
+    "colour": "white",
+    "kind": "dried-grape",
+    "appearance": "from golden yellow to dark amber",
+    "nose": "intense, characteristic",
+    "palate": "sweet, harmonious, full, velvety",
+    "src": "colore: dal giallo oro all'ambrato scuro; odore: intenso, caratteristico; sapore: dolce, armonico, pieno, vellutato;"
+   }
+  ],
+  "summary": "Erbaluce di Caluso is a straw-yellow, fine and vinous white, dry and fresh, with a fresh, fruity spumante; the passito and passito riserva run from gold to dark amber, sweet, full and velvety, sometimes with a hint of wood.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "all wines",
+    "grapes": [
+     {
+      "name": "Erbaluce",
+      "min": 100,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": null,
+    "basis": "vineyard",
+    "src": "devono essere prodotti con uve provenienti dai vigneti composti in ambito aziendale esclusivamente dal vitigno Erbaluce."
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Erbaluce di Caluso spumante",
+    "min_natural_alcohol": 9.5,
+    "min_must_weight": null,
+    "min_total_alcohol": 11.5,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "\"Erbaluce di Caluso\" spumante o \"Caluso\" spumante 11,00 9,50% Vol. ... titolo alcolometrico volumico totale minimo: 11,50% Vol.;"
+   },
+   {
+    "term": "Erbaluce di Caluso",
+    "min_natural_alcohol": 10.0,
+    "min_must_weight": null,
+    "min_total_alcohol": 11.0,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "\"Erbaluce di Caluso\" o \"Caluso\" 11,00 10,00% Vol. ... titolo alcolometrico volumico totale minimo: 11,00% Vol.;"
+   },
+   {
+    "term": "Erbaluce di Caluso vigna",
+    "min_natural_alcohol": 11.0,
+    "min_must_weight": null,
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Tit.alcol.min. naturale % ... dal 7° anno 9,90 11,00"
+   },
+   {
+    "term": "Erbaluce di Caluso passito",
+    "min_natural_alcohol": 10.0,
+    "min_must_weight": null,
+    "min_total_alcohol": 17.0,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "\"Erbaluce di Caluso\" passito o \"Caluso\" passito 11,00 10,00% Vol. ... titolo alcolometrico volumico totale minimo: 17,00% Vol.; zuccheri residui : minimo 70,0 g/l;"
+   },
+   {
+    "term": "Erbaluce di Caluso passito riserva",
+    "min_natural_alcohol": 10.0,
+    "min_must_weight": null,
+    "min_total_alcohol": 17.0,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "\"Erbaluce di Caluso\" passito riserva o \"Caluso\" passito riserva 11,00 10,00% Vol. ... titolo alcolometrico volumico totale minimo: 17,00% Vol.;"
+   }
+  ],
+  "notes": "The art5 extract is cut off: it says ageing is mandatory for passito but the period and release dates are not in the given text. Spumante max 12.0 g/l natural residual sugar; passito min 70.0 g/l residual sugar. Vigna wines need vineyards at least 3 years old and 11.00% natural alcohol."
+ },
+ {
+  "id": "it-erice",
+  "wines": [
+   {
+    "name": "Erice Bianco",
+    "name_en": "White",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow with greenish tints",
+    "nose": "delicate, fragrant",
+    "palate": "dry, harmonious, lively",
+    "src": "colore: giallo paglierino con riflessi verdognoli; odore: delicato, fragrante; sapore: secco, armonico, vivace;"
+   },
+   {
+    "name": "Erice Grecanico",
+    "name_en": "Grecanico (white)",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw, more or less deep, with greenish tints",
+    "nose": "delicate, pleasant, more or less fruity",
+    "palate": "dry, full, typical",
+    "src": "colore: paglierino piu' o meno carico con riflessi verdolini; odore: delicato, gradevole piu' o meno fruttato; sapore: secco, pieno, tipico;"
+   },
+   {
+    "name": "Erice Chardonnay",
+    "name_en": "Chardonnay (white)",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow with golden tints",
+    "nose": "characteristic",
+    "palate": "fruity, harmonious, soft",
+    "src": "colore: giallo paglierino con riflessi dorati; odore: caratteristico; sapore: fruttato, armonico, morbido;"
+   },
+   {
+    "name": "Erice Muller Thurgau",
+    "name_en": "Müller-Thurgau (white)",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow with golden tints",
+    "nose": "characteristic, aromatic",
+    "palate": "dry, fruity, harmonious, soft",
+    "src": "colore: giallo paglierino con riflessi dorati; odore: caratteristico, aromatico; sapore: secco, fruttato, armonico, morbido;"
+   },
+   {
+    "name": "Erice Sauvignon",
+    "name_en": "Sauvignon (white)",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow with golden tints",
+    "nose": "characteristic",
+    "palate": "dry, fruity, harmonious, soft",
+    "src": "colore: giallo paglierino con riflessi dorati; odore: caratteristico; sapore: secco, fruttato, armonico, morbido;"
+   },
+   {
+    "name": "Erice Ansonica o Insolia",
+    "name_en": "Ansonica / Insolia (white)",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow with greenish tints",
+    "nose": "delicate",
+    "palate": "dry, harmonious with good persistence",
+    "src": "colore: giallo paglierino con riflessi verdognoli; odore: delicato; sapore: secco, armonico con buona persistenza;"
+   },
+   {
+    "name": "Erice Grillo",
+    "name_en": "Grillo (white)",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow with golden tints",
+    "nose": "intense, delicate",
+    "palate": "dry, fruity, harmonious with good persistence",
+    "src": "colore: giallo paglierino con riflessi dorati; odore: intenso, delicato; sapore: secco, fruttato, armonico con buona persistenza;"
+   },
+   {
+    "name": "Erice Catarratto",
+    "name_en": "Catarratto (white)",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow with greenish tints",
+    "nose": "delicate",
+    "palate": "dry, harmonious with good persistence",
+    "src": "colore: giallo paglierino con riflessi verdognoli; odore: delicato; sapore: secco, armonico con buona persistenza;"
+   },
+   {
+    "name": "Erice Moscato",
+    "name_en": "Moscato (white)",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow with golden tints",
+    "nose": "aromatic, characteristic",
+    "palate": "aromatic, harmonious with good persistence",
+    "src": "colore: giallo paglierino con riflessi dorati; odore: aromatico caratteristico; sapore: aromatico, armonico con buona persistenza;"
+   },
+   {
+    "name": "Erice Spumante Dolce",
+    "name_en": "Sparkling, sweet",
+    "colour": "white",
+    "kind": "sparkling",
+    "appearance": "straw yellow; fine, persistent mousse",
+    "nose": "aromatic, characteristic",
+    "palate": "aromatic, harmonious with good persistence",
+    "src": "spuma: fine e persistente; colore: giallo paglierino; odore: aromatico, caratteristico; sapore: aromatico, armonico con buona persistenza;"
+   },
+   {
+    "name": "Erice Spumante Brut",
+    "name_en": "Sparkling, brut",
+    "colour": "white",
+    "kind": "sparkling",
+    "appearance": "straw yellow; fine, persistent mousse",
+    "nose": "characteristic with a delicate hint of yeast",
+    "palate": "fresh with good persistence",
+    "src": "spuma: fine e persistente; colore: giallo paglierino; odore: caratteristico con delicato sentore di lievito; sapore: fresco con buona persistenza;"
+   },
+   {
+    "name": "Erice Rosso",
+    "name_en": "Red",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "intense ruby red",
+    "nose": "characteristic",
+    "palate": "dry, moderately tannic",
+    "src": "colore: rosso rubino intenso; odore: caratteristico; sapore: asciutto, moderatamente tannico;"
+   },
+   {
+    "name": "Erice Calabrese o Nero d'Avola",
+    "name_en": "Nero d'Avola (red)",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "intense ruby red",
+    "nose": "delicate, characteristic",
+    "palate": "dry, full, moderately tannic",
+    "src": "colore: rosso rubino intenso; odore: delicato, caratteristico; sapore: secco, pieno, moderatamente tannico;"
+   },
+   {
+    "name": "Erice Frappato",
+    "name_en": "Frappato (red)",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby, more or less intense",
+    "nose": "characteristic, pleasant",
+    "palate": "dry, slightly tannic, harmonious",
+    "src": "colore: rubino piu' o meno intenso; odore: caratteristico, gradevole; sapore: secco, lievemente tannico, armonico;"
+   },
+   {
+    "name": "Erice Perricone o Pignatello",
+    "name_en": "Perricone / Pignatello (red)",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "intense ruby red",
+    "nose": "vinous, characteristic",
+    "palate": "dry, harmonious, slightly tannic",
+    "src": "colore: rosso rubino intenso; odore: vinoso, caratteristico; sapore: secco, armonico leggermente tannico;"
+   },
+   {
+    "name": "Erice Cabernet Sauvignon",
+    "name_en": "Cabernet Sauvignon (red)",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "intense ruby red",
+    "nose": "ethereal, pleasant, slightly herbaceous",
+    "palate": "dry, harmonious",
+    "src": "colore: rosso rubino intenso; odore: etereo, gradevole, leggermente erbaceo; sapore: secco, armonico;"
+   },
+   {
+    "name": "Erice Merlot",
+    "name_en": "Merlot (red)",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "intense ruby red",
+    "nose": "characteristic",
+    "palate": "full, pleasant",
+    "src": "colore: rosso rubino intenso; odore: caratteristico; sapore: pieno, gradevole;"
+   },
+   {
+    "name": "Erice Syrah",
+    "name_en": "Syrah (red)",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby red",
+    "nose": "delicate, characteristic, pleasant",
+    "palate": "dry, pleasantly tannic",
+    "src": "colore: rosso rubino; odore: delicato, caratteristico, gradevole; sapore: secco, piacevolmente tannico;"
+   },
+   {
+    "name": "Erice Rosso Riserva",
+    "name_en": "Red, Riserva",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "intense ruby red with orange tints",
+    "nose": "complex, ethereal, fine",
+    "palate": "dry, moderately tannic",
+    "src": "colore: rosso rubino intenso con riflessi aranciati; odore: complesso, etereo, fine; sapore: asciutto, moderatamente tannico;"
+   },
+   {
+    "name": "Erice Passito",
+    "name_en": "Passito (sweet white)",
+    "colour": "white",
+    "kind": "dried-grape",
+    "appearance": "from straw to golden",
+    "nose": "characteristic, persistent",
+    "palate": "sweet, harmonious",
+    "src": "colore: da paglierino a dorato; odore: caratteristico, persistente; sapore: dolce, armonico;"
+   },
+   {
+    "name": "Erice Vendemmia tardiva Zibibbo",
+    "name_en": "Zibibbo, late harvest",
+    "colour": "white",
+    "kind": "late-harvest",
+    "appearance": "from straw to golden",
+    "nose": "characteristic, persistent",
+    "palate": "sweet, harmonious",
+    "src": "colore: da paglierino a dorato; odore: caratteristico, persistente; sapore: dolce, armonico;"
+   },
+   {
+    "name": "Erice Vendemmia tardiva Sauvignon",
+    "name_en": "Sauvignon, late harvest",
+    "colour": "white",
+    "kind": "late-harvest",
+    "appearance": "from straw yellow to deep golden",
+    "nose": "characteristic, persistent",
+    "palate": "sweet, balanced",
+    "src": "colore: da giallo paglierino al dorato carico; odore: caratteristico, persistente; sapore: dolce, equilibrato;"
+   }
+  ],
+  "summary": "Erice whites are straw yellow with green or golden glints, delicate and dry with good persistence; reds are intense ruby, dry and moderately tannic, the Riserva complex and ethereal with orange tints after two years. Sweet passito, late-harvest and aromatic spumante dolce complete the range.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "Bianco",
+    "grapes": [
+     {
+      "name": "Catarratti",
+      "min": 60,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "other non-aromatic white varieties suitable in Sicily, up to 40%",
+    "basis": "vineyard",
+    "src": "«Erice» Bianco: Catarratti: minimo 60%. Possono concorrere alla produzione di detto vino le uve di altri vitigni a bacca bianca non aromatici, idonei, alla coltivazione nella regione Sicilia ... fino ad un massimo del 40%."
+   },
+   {
+    "wine": "white varietal wines (Chardonnay, Muller Thurgau, Sauvignon, Ansonica/Inzolia, Grecanico, Grillo, Catarratti, Moscato di Alessandria/Zibibbo)",
+    "grapes": [
+     {
+      "name": "named variety",
+      "min": 85,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "other varieties suitable for cultivation in Sicily, up to 15%",
+    "basis": "vineyard",
+    "src": "e' riservata ai vini ottenuti da uve provenienti da vigneti costituiti per almeno l'85% dal corrispondente vitigno. Possono concorrere alla produzione di detti vini altri vitigni idonei alla coltivazione nella regione Sicilia, come sopra specificato, fino ad un massimo del 15%."
+   },
+   {
+    "wine": "Vendemmia Tardiva Zibibbo",
+    "grapes": [
+     {
+      "name": "Moscato di Alessandria o Zibibbo",
+      "min": 95,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "other varieties suitable for cultivation in Sicily, up to 5%",
+    "basis": "vineyard",
+    "src": "«Erice» Vendemmia Tardiva Zibibbo: Moscato di Alessandria o Zibibbo minimo 95%. ... fino ad un massimo del 5%."
+   },
+   {
+    "wine": "Vendemmia Tardiva Sauvignon",
+    "grapes": [
+     {
+      "name": "Sauvignon B.",
+      "min": 95,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "other varieties suitable for cultivation in Sicily, up to 5%",
+    "basis": "vineyard",
+    "src": "«Erice» Vendemmia Tardiva Sauvignon: Sauvignon B. minimo 95%. ... fino ad un massimo del 5%."
+   },
+   {
+    "wine": "Passito",
+    "grapes": [
+     {
+      "name": "Moscato di Alessandria o Zibibbo",
+      "min": 95,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "other varieties suitable for cultivation in Sicily, up to 5%",
+    "basis": "vineyard",
+    "src": "«Erice» Passito: Moscato di Alessandria o Zibibbo minimo 95%. ... fino ad un massimo del 5%."
+   },
+   {
+    "wine": "Moscato",
+    "grapes": [
+     {
+      "name": "Moscato di Alessandria",
+      "min": 95,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "other varieties suitable for cultivation in Sicily, up to 5%",
+    "basis": "vineyard",
+    "src": "«Erice» Moscato: Moscato di Alessandria minimo 95%. ... fino ad un massimo del 5%."
+   },
+   {
+    "wine": "Rosso (anche Riserva)",
+    "grapes": [
+     {
+      "name": "Calabrese o Nero d'Avola",
+      "min": 60,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "other red varieties suitable in Sicily, up to 40%",
+    "basis": "vineyard",
+    "src": "«Erice» Rosso (anche nella tipologia Riserva): Calabrese o Nero d'Avola: minimo 60%. Possono concorrere ... altri vitigni a bacca di colore analogo, idonei alla coltivazione nella regione Sicilia ... fino ad un massimo del 40%."
+   },
+   {
+    "wine": "red varietal wines (Calabrese/Nero d'Avola, Frappato, Cabernet Sauvignon, Perricone/Pignatello, Syrah, Merlot)",
+    "grapes": [
+     {
+      "name": "named variety",
+      "min": 85,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "other varieties suitable for cultivation in Sicily, up to 15%",
+    "basis": "vineyard",
+    "src": "Calabrese o Nero d'Avola, Frappato, Cabernet Sauvignon, Perricone o Pignatello, Syrah, Merlot, e' riservata ai vini ottenuti da uve provenienti da vigneti costituiti per almeno l'85% dal corrispondente vitigno."
+   },
+   {
+    "wine": "Spumante Dolce",
+    "grapes": [
+     {
+      "name": "Moscato di Alessandria o Zibibbo",
+      "min": 95,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "other varieties suitable for cultivation in Sicily, up to 5%",
+    "basis": "vineyard",
+    "src": "per la tipologia Dolce: Moscato di Alessandria o Zibibbo minimo 95%. ... fino ad un massimo del 5%;"
+   },
+   {
+    "wine": "Spumante Brut",
+    "grapes": [
+     {
+      "name": "Chardonnay",
+      "min": 70,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "other varieties suitable for cultivation in Sicily, up to 30%",
+    "basis": "vineyard",
+    "src": "per la tipologia Brut: Chardonnay minimo 70%. Possono concorrere alla produzione di detto spumante altri vitigni idonei ... fino ad un massimo del 30%."
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Erice Bianco",
+    "min_natural_alcohol": 12.0,
+    "min_must_weight": null,
+    "min_total_alcohol": 12.0,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "\"Erice\" Bianco | 11 | 12,00 ... «Erice» Bianco: ... titolo alcolometrico volumico totale minimo: 12,00% vol;"
+   },
+   {
+    "term": "Erice Rosso",
+    "min_natural_alcohol": null,
+    "min_must_weight": null,
+    "min_total_alcohol": 12.5,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "«Erice» Rosso: ... titolo alcolometrico volumico totale minimo: 12,50% vol;"
+   },
+   {
+    "term": "Erice Rosso Riserva",
+    "min_natural_alcohol": null,
+    "min_must_weight": null,
+    "min_total_alcohol": 13.5,
+    "min_ageing_months": 24,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": "10 November of the harvest year",
+    "release": null,
+    "src": "la menzione «Riserva» e' ammessa a condizione che, prima dell'immissione al consumo, venga sottoposto ad un periodo minimo di invecchiamento di anni due, a decorrere dal 10 novembre dell'anno di produzione delle uve."
+   },
+   {
+    "term": "Erice Vendemmia tardiva (Zibibbo, Sauvignon)",
+    "min_natural_alcohol": 16.0,
+    "min_must_weight": null,
+    "min_total_alcohol": 16.0,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "\"Erice\" Vendemmia Tardiva Sauvignon | 6 | 16,00 ... Tardiva Zibibbo.... | 6 | 16,00 ... titolo alcolometrico volumico totale minimo: 16,00% vol, di cui almeno il 12,50% vol svolto"
+   },
+   {
+    "term": "Erice Passito",
+    "min_natural_alcohol": null,
+    "min_must_weight": null,
+    "min_total_alcohol": 16.0,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "«Erice» Passito: ... titolo alcolometrico volumico totale minimo: 16,00% vol, di cui almeno il 12,50% vol svolto ed il 3,50% vol. da svolgere;"
+   }
+  ],
+  "notes": "The art4 natural-alcohol table is cut off after Moscato, so red, passito and spumante grape minimums are not in the text. Whites in the table all need 12.00% natural alcohol. Spumante only by autoclave (Charmat) refermentation; late-harvest grapes dried on the vine; no enrichment allowed. Spumante Brut max 15.0 g/l sugar."
+ },
+ {
+  "id": "it-esino",
+  "wines": [
+   {
+    "name": "Esino bianco",
+    "name_en": "White",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "pale straw yellow",
+    "nose": "characteristic, intense",
+    "palate": "dry",
+    "src": "colore: giallo paglierino tenue; odore: caratteristico intenso; sapore: asciutto;"
+   },
+   {
+    "name": "Esino rosso",
+    "name_en": "Red",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby red",
+    "nose": "characteristic, intense",
+    "palate": "dry",
+    "src": "colore: rosso rubino; odore: caratteristico intenso; sapore: asciutto;"
+   },
+   {
+    "name": "Esino frizzante",
+    "name_en": "White, semi-sparkling",
+    "colour": "white",
+    "kind": "semi-sparkling",
+    "appearance": "straw",
+    "nose": "fruity",
+    "palate": "fresh",
+    "src": "colore: paglierino; odore: fruttato; sapore: fresco;"
+   },
+   {
+    "name": "Esino novello",
+    "name_en": "Novello (new red)",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby red",
+    "nose": "fragrant, fine, characteristic",
+    "palate": "dry, harmonious, velvety",
+    "src": "colore: rosso rubino; odore: fragrante, fine caratteristico; sapore: asciutto, armonico, vellutato;"
+   }
+  ],
+  "summary": "Esino offers a pale straw, intense and dry white based on Verdicchio, a ruby, dry red from Sangiovese and Montepulciano, a fruity, fresh frizzante and a fragrant, velvety novello; wood storage may leave a slight hint of wood.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "bianco, anche frizzante",
+    "grapes": [
+     {
+      "name": "Verdicchio",
+      "min": 50,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "other white varieties suitable in the Marche, together or separately, up to 50%",
+    "basis": "vineyard",
+    "src": "\"Esino\" bianco, anche nella tipologia frizzante: Verdicchio minimo 50%. Possono concorrere altri vitigni a bacca bianca idonei alla coltivazione nella Regione Marche congiuntamente o disgiuntamente fino ad un massimo del 50%"
+   },
+   {
+    "wine": "rosso",
+    "grapes": [
+     {
+      "name": "Sangiovese e Montepulciano, alone or together",
+      "min": 60,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "other black varieties suitable in the Marche, together or separately, up to 40%",
+    "basis": "vineyard",
+    "src": "\"Esino\" rosso: vitigni Sangiovese e Montepulciano da soli o congiuntamente minimo del 60%. Possono concorrere altri vitigni a bacca nera idonei alla coltivazione nella Regione Marche congiuntamente o disgiuntamente fino ad un massimo del 40%"
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Esino frizzante",
+    "min_natural_alcohol": null,
+    "min_must_weight": null,
+    "min_total_alcohol": 9.5,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "\"Esino\" frizzante: ... titolo alcolometrico volumico totale minimo: 9,50% vol;"
+   },
+   {
+    "term": "Esino bianco / rosso",
+    "min_natural_alcohol": null,
+    "min_must_weight": null,
+    "min_total_alcohol": 10.5,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "\"Esino\" bianco: ... titolo alcolometrico volumico totale minimo: 10,50% vol; \"Esino\" rosso: ... titolo alcolometrico volumico totale minimo: 10,50% vol;"
+   },
+   {
+    "term": "Esino novello",
+    "min_natural_alcohol": null,
+    "min_must_weight": null,
+    "min_total_alcohol": 11.0,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "\"Esino\" novello: ... titolo alcolometrico volumico totale minimo: 11,00% vol;"
+   }
+  ],
+  "notes": "No art4/art5 extracts: no natural-alcohol or ageing rules. Superiore, riserva, vecchio etc. prohibited. Novello max 10.0 g/l residual sugar. Ladder rungs are wine types by total alcohol, not quality levels."
+ },
+ {
+  "id": "it-est-est-est-di-montefiascone",
+  "wines": [
+   {
+    "name": "Est! Est!! Est!!! di Montefiascone",
+    "name_en": "White",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow, more or less intense",
+    "nose": "fine, characteristic, slightly aromatic",
+    "palate": "dry or medium-dry or medium-sweet, savoury, harmonious, persistent with a slight bitter vein",
+    "src": "colore: giallo paglierino più o meno intenso; odore: fine, caratteristico, leggermente aromatico; sapore: secco o abboccato o amabile, sapido, armonico, persistente con leggera vena amarognola;"
+   },
+   {
+    "name": "Est! Est!! Est!!! di Montefiascone Spumante",
+    "name_en": "White, sparkling",
+    "colour": "white",
+    "kind": "sparkling",
+    "appearance": "pale straw yellow; fine, persistent mousse",
+    "nose": "pleasant, with delicate fruity character",
+    "palate": "dry, fruity, slightly aromatic",
+    "src": "spuma: fine, persistente; colore: giallo paglierino tenue; odore: gradevole con caratteristiche di fruttato delicato; sapore: secco, fruttato, lievemente aromatico;"
+   },
+   {
+    "name": "Est! Est!! Est!!! di Montefiascone Classico",
+    "name_en": "White, Classico",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow, more or less intense",
+    "nose": "fine, characteristic, slightly aromatic",
+    "palate": "dry or medium-dry or medium-sweet, savoury, harmonious, persistent with a slight bitter vein",
+    "src": "colore: giallo paglierino piu' o meno intenso; odore: fine, caratteristico, leggermente aromatico; sapore: secco o abboccato o amabile, sapido, armonico, persistente con leggera vena amarognola;"
+   }
+  ],
+  "summary": "Est! Est!! Est!!! di Montefiascone is a straw-yellow white, fine and slightly aromatic, savoury, harmonious and persistent with a light bitter vein, made dry, medium-dry or medium-sweet; the spumante is dry, delicately fruity and slightly aromatic.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "all wines",
+    "grapes": [
+     {
+      "name": "Trebbiano toscano (Procanico)",
+      "min": 50,
+      "max": 65,
+      "role": "principal"
+     },
+     {
+      "name": "Trebbiano giallo (Rossetto)",
+      "min": 5,
+      "max": 40,
+      "role": "principal"
+     },
+     {
+      "name": "Malvasia bianca lunga e/o Malvasia del Lazio",
+      "min": 10,
+      "max": 20,
+      "role": "principal"
+     }
+    ],
+    "others": "other non-aromatic varieties of similar colour suitable in Lazio, alone or together, up to 35%",
+    "basis": "vineyard",
+    "src": "Trebbiano toscano, localmente detto Procanico dal 50% al 65%; Trebbiano giallo, localmente detto Rossetto dal 5% al 40 %; Malvasia bianca lunga e/o Malvasia del Lazio dal 10% al 20%; ... altri vitigni di colore analogo, non aromatici ... nella misura massima del35%."
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Est! Est!! Est!!! di Montefiascone",
+    "min_natural_alcohol": 10.0,
+    "min_must_weight": null,
+    "min_total_alcohol": 10.5,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Est! Est!! Est!!! di Montefiascone: produzione uva tonn/ettaro 13,00; titolo alcolometrico volumico naturale minimo: 10,00% vol. ... titolo alcolometrico volumico totale minimo: 10,50% vol;"
+   },
+   {
+    "term": "Spumante",
+    "min_natural_alcohol": 10.5,
+    "min_must_weight": null,
+    "min_total_alcohol": 11.0,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Est! Est!! Est!!! di Montefiascone Classico e Spumante: ... titolo alcolometrico volumico naturale minimo: 10,50% vol. ... Spumante ... titolo alcolometrico volumico totale minimo: 11,00% vol;"
+   },
+   {
+    "term": "Classico",
+    "min_natural_alcohol": 10.5,
+    "min_must_weight": null,
+    "min_total_alcohol": 11.5,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Est! Est!! Est!!! di Montefiascone Classico e Spumante: ... titolo alcolometrico volumico naturale minimo: 10,50% vol. ... Classico ... titolo alcolometrico volumico totale minimo: 11,50% vol;"
+   }
+  ],
+  "notes": "No art5 extract (no ageing rules). Classico not allowed for the Spumante. Vineyards already registered must adapt to the grape base within ten vintages."
+ },
+ {
+  "id": "it-etna",
+  "wines": [
+   {
+    "name": "Etna bianco",
+    "name_en": "White",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow, sometimes with slight golden tints",
+    "nose": "delicate, characteristic",
+    "palate": "dry, fresh, harmonious",
+    "src": "colore: giallo paglierino, talvolta con leggeri riflessi dorati; odore: delicato, caratteristico; sapore: secco, fresco, armonico;"
+   },
+   {
+    "name": "Etna bianco superiore",
+    "name_en": "White, Superiore",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "very pale straw yellow with greenish tints",
+    "nose": "delicate, characteristic",
+    "palate": "dry, fresh, harmonious, soft",
+    "src": "colore: giallo paglierino molto scarico con riflessi verdolini; odore: delicato, caratteristico; sapore: secco, fresco, armonico, morbido;"
+   },
+   {
+    "name": "Etna rosso",
+    "name_en": "Red",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby red with garnet tints with ageing",
+    "nose": "intense, characteristic",
+    "palate": "dry, warm, robust, full, harmonious",
+    "src": "colore: rosso rubino con riflessi granato con l'invecchiamento; odore: intenso, caratteristico; sapore: secco, caldo, robusto, pieno, armonico;"
+   },
+   {
+    "name": "Etna rosso riserva",
+    "name_en": "Red, Riserva",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby red with garnet tints with ageing",
+    "nose": "intense, characteristic",
+    "palate": "dry, warm, robust, full, harmonious",
+    "src": "colore: rosso rubino con riflessi granato con l'invecchiamento; odore: intenso, caratteristico; sapore: secco, caldo, robusto, pieno, armonico;"
+   },
+   {
+    "name": "Etna rosato",
+    "name_en": "Rosé",
+    "colour": "rose",
+    "kind": "still",
+    "appearance": "rosé, more or less intense, also with orange tints",
+    "nose": "intense, characteristic",
+    "palate": "dry, harmonious",
+    "src": "colore: rosato più o meno intenso anche con riflessi aranciati; odore: intenso, caratteristico; sapore: secco, armonico;"
+   },
+   {
+    "name": "Etna spumante bianco",
+    "name_en": "Sparkling white (blanc de noirs)",
+    "colour": "white",
+    "kind": "sparkling",
+    "appearance": "straw yellow, more or less intense; fine, persistent mousse",
+    "nose": "intense and characteristic, sometimes with citrus notes and a delicate hint of yeast",
+    "palate": "full, harmonious, good persistence; from brut to extra dry",
+    "src": "spuma: fine e persistente; colore: giallo paglierino più o meno intenso; odore: intenso e caratteristico, talvolta con note agrumate accompagnate da un delicato sentore di lievito; sapore: pieno, armonico, di buona persistenza; da brut a extradry;"
+   },
+   {
+    "name": "Etna spumante rosato o rosè",
+    "name_en": "Sparkling rosé",
+    "colour": "rose",
+    "kind": "sparkling",
+    "appearance": "rosé, more or less intense, also with orange tints; fine, persistent mousse",
+    "nose": "intense and characteristic, sometimes with floral and spicy notes and a delicate hint of yeast",
+    "palate": "full, harmonious, good persistence; from brut to extra dry",
+    "src": "spuma: fine e persistente; colore: rosato più o meno intenso anche con riflessi aranciati; odore: intenso e caratteristico, talvolta con note floreali e speziate accompagnate da un delicato sentore di lievito; sapore: pieno, armonico, di buona persistenza;"
+   }
+  ],
+  "summary": "Etna rosso, mainly Nerello Mascalese, is ruby turning garnet, intense, warm, robust and full; the Riserva ages four years. Carricante-based whites are pale, delicate, dry and fresh, the Superiore softer, and bottle-fermented spumante spends 18 months on lees.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "bianco",
+    "grapes": [
+     {
+      "name": "Carricante",
+      "min": 60,
+      "max": null,
+      "role": "principal"
+     },
+     {
+      "name": "Catarratto bianco comune o lucido",
+      "min": 0,
+      "max": 40,
+      "role": "complementary"
+     }
+    ],
+    "others": "other non-aromatic white varieties suitable in Sicily, up to 15% of the total",
+    "basis": "vineyard",
+    "src": "“Etna” bianco Carricante minimo 60%; Catarratto bianco comune o lucido da 0 a 40%. Possono concorrere alla produzione di detto vino, fino ad un massimo del 15 % del totale altri vitigni a bacca bianca non aromatici idonei alla coltivazione nella regione Sicilia"
+   },
+   {
+    "wine": "bianco superiore",
+    "grapes": [
+     {
+      "name": "Carricante",
+      "min": 80,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "other non-aromatic white varieties suitable in Sicily, up to 20% of the total",
+    "basis": "vineyard",
+    "src": "“Etna” bianco superiore Carricante minimo 80%. Possono concorrere alla produzione di detto vino, fino ad un massimo del 20% del totale altri vitigni a bacca bianca non aromatici idonei alla coltivazione nella regione Sicilia."
+   },
+   {
+    "wine": "rosso (anche riserva), rosato",
+    "grapes": [
+     {
+      "name": "Nerello Mascalese",
+      "min": 80,
+      "max": null,
+      "role": "principal"
+     },
+     {
+      "name": "Nerello Mantellato (Nerello Cappuccio)",
+      "min": 0,
+      "max": 20,
+      "role": "complementary"
+     }
+    ],
+    "others": "grapes of other non-aromatic white varieties suitable in Sicily, up to 10% of the total",
+    "basis": "vineyard",
+    "src": "Nerello Mascalese minimo 80%; Nerello Mantellato (Nerello Cappuccio) da 0 a 20%. Possono concorrere alla produzione di detti vini, fino ad un massimo del 10% del totale, anche uve provenienti da altri vitigni a bacca bianca, non aromatici"
+   },
+   {
+    "wine": "spumante (rosato o vinificato in bianco)",
+    "grapes": [
+     {
+      "name": "Nerello Mascalese",
+      "min": 80,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "other varieties suitable in Sicily, up to 20%",
+    "basis": "vineyard",
+    "src": "“Etna” spumante (rosato o vinificato in bianco) Nerello Mascalese minimo 80% Possono concorrere alla produzione di detto vino, nella misura massima del 20% altri vitigni idonei alla coltivazione nella Regione Sicilia"
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Etna bianco",
+    "min_natural_alcohol": null,
+    "min_must_weight": null,
+    "min_total_alcohol": 11.5,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "«Etna» bianco ... titolo alcolometrico volumico totale minimo: 11,50% vol;"
+   },
+   {
+    "term": "Etna bianco superiore",
+    "min_natural_alcohol": null,
+    "min_must_weight": null,
+    "min_total_alcohol": 12.0,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "“Etna” bianco superiore ... titolo alcolometrico volumico totale minimo: 12,00 % vol;"
+   },
+   {
+    "term": "Etna spumante",
+    "min_natural_alcohol": null,
+    "min_must_weight": null,
+    "min_total_alcohol": 11.0,
+    "min_ageing_months": 18,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "La tipologia spumante deve essere ottenuta esclusivamente per rifermentazione naturale in bottiglia con permanenza sui lieviti per almeno 18 mesi."
+   },
+   {
+    "term": "Etna rosso",
+    "min_natural_alcohol": null,
+    "min_must_weight": null,
+    "min_total_alcohol": 12.5,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "“Etna” rosso ... titolo alcolometrico volumico totale minimo: 12,50% vol;"
+   },
+   {
+    "term": "Etna rosso riserva",
+    "min_natural_alcohol": null,
+    "min_must_weight": null,
+    "min_total_alcohol": 13.0,
+    "min_ageing_months": 48,
+    "wood_months": 12,
+    "bottle_months": null,
+    "counted_from": "1 November of the harvest year",
+    "release": null,
+    "src": "La tipologia “Etna” rosso può utilizzare la menzione “riserva” solo se sottoposto ad un periodo di invecchiamento all’interno della zona di produzione di almeno quattro anni, di cui almeno 12 mesi in legno. Il periodo di invecchiamento decorre dal 1° novembre dell’anno di produzione delle uve."
+   }
+  ],
+  "notes": "No art4 extract (no natural-alcohol minimums). Spumante 18 months is time on the lees (bottle refermentation). Wood storage may give a slight hint of wood. Spumante bianco may be made by white vinification of red grapes."
+ },
+ {
+  "id": "it-falanghina-del-sannio",
+  "wines": [
+   {
+    "name": "Falanghina del Sannio",
+    "name_en": "White",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow",
+    "nose": "fine, floral, fruity",
+    "palate": "dry, fresh, balanced",
+    "src": "colore: giallo paglierino; odore: fine, floreale, fruttato; sapore: secco, fresco, equilibrato;"
+   },
+   {
+    "name": "Falanghina del Sannio spumante / spumante di qualità",
+    "name_en": "Sparkling (tank method)",
+    "colour": "white",
+    "kind": "sparkling",
+    "appearance": "straw yellow, more or less intense, possibly with greenish or golden tints; fine, persistent mousse",
+    "nose": "fine, floral, fruity, fragrant",
+    "palate": "fine, fresh and harmonious, in extra brut, brut and extra dry",
+    "src": "spuma: fine e persistente; colore: giallo paglierino più o meno intenso, con eventuali riflessi verdolini o dorati; odore: fine, floreale, fruttato, fragrante; sapore: fine, fresco e armonico, nelle tipologie extra brut, brut ed extra dry;"
+   },
+   {
+    "name": "Falanghina del Sannio spumante di qualità metodo classico",
+    "name_en": "Sparkling, traditional method",
+    "colour": "white",
+    "kind": "sparkling",
+    "appearance": "straw yellow, more or less intense, possibly with golden tints; fine, persistent mousse",
+    "nose": "fine, floral, fruity, fragrant",
+    "palate": "fine, fresh and harmonious, in extra brut and brut",
+    "src": "spuma: fine e persistente; colore: giallo paglierino più o meno intenso, con eventuali riflessi dorati; odore: fine, floreale, fruttato, fragrante; sapore: fine, fresco e armonico, nelle tipologie extra brut e brut;"
+   },
+   {
+    "name": "Falanghina del Sannio vendemmia tardiva",
+    "name_en": "Late harvest",
+    "colour": "white",
+    "kind": "late-harvest",
+    "appearance": "straw yellow, more or less intense, tending to golden",
+    "nose": "floral, fruity, composite",
+    "palate": "dry, full, balanced",
+    "src": "colore: giallo paglierino più o meno intenso tendente al dorato; odore: floreale, fruttato, composito; sapore: secco, pieno, equilibrato;"
+   },
+   {
+    "name": "Falanghina del Sannio passito",
+    "name_en": "Passito",
+    "colour": "white",
+    "kind": "dried-grape",
+    "appearance": "golden yellow, more or less intense, tending to amber",
+    "nose": "intense, broad and composite, characteristic of the source variety",
+    "palate": "medium-sweet or sweet, full, harmonious, characteristic of the source variety",
+    "src": "colore: giallo dorato più o meno intenso tendente all’ambrato; odore: intenso, ampio e composito, caratteristico del vitigno di provenienza; sapore: amabile o dolce, pieno, armonico, caratteristico del vitigno di provenienza;"
+   }
+  ],
+  "summary": "Falanghina del Sannio is a straw-yellow white, fine, floral and fruity, dry, fresh and balanced; spumante versions are fragrant and fresh from extra brut to extra dry, the late harvest dry and full, and the golden passito medium-sweet or sweet.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "all wines",
+    "grapes": [
+     {
+      "name": "Falanghina",
+      "min": 85,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "other non-aromatic white varieties suitable in the province of Benevento, alone or together, up to 15%",
+    "basis": "vineyard",
+    "src": "Falanghina minimo 85%; per la restante parte possono concorrere altri vitigni a bacca bianca non aromatici, idonei alla coltivazione nell’ambito della provincia di Benevento, da soli o congiuntamente fino ad un massimo del 15%."
+   },
+   {
+    "wine": "spumante, spumante di qualità, spumante di qualità metodo classico",
+    "grapes": [
+     {
+      "name": "Falanghina",
+      "min": 85,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": null,
+    "basis": "vineyard",
+    "src": "riservata al vino spumante ottenuto, con il metodo della rifermentazione in autoclave da uve provenienti da vigneti composti, nell’ambito aziendale, dal vitigno Falanghina min.85% ."
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Falanghina del Sannio",
+    "min_natural_alcohol": null,
+    "min_must_weight": null,
+    "min_total_alcohol": 11.0,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "«Falanghina del Sannio» ... titolo alcolometrico volumico totale min.: 11,00% vol; per le sottozone 11,50% vol;"
+   },
+   {
+    "term": "Spumante / spumante di qualità",
+    "min_natural_alcohol": null,
+    "min_must_weight": null,
+    "min_total_alcohol": 11.5,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "«Falanghina del Sannio» spumante ... titolo alcolometrico volumico totale min.: 11,50% vol; 12,00% vol per le sottozone;"
+   },
+   {
+    "term": "Spumante di qualità metodo classico",
+    "min_natural_alcohol": null,
+    "min_must_weight": null,
+    "min_total_alcohol": 11.5,
+    "min_ageing_months": 12,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": "15 November of the harvest year",
+    "release": null,
+    "src": "devono essere ottenuti attraverso la tradizionale rifermentazione in bottiglia e deve permanere sui lieviti di fermentazione per almeno 12 mesi a decorrere dal 15 novembre dell’anno di produzione delle uve."
+   },
+   {
+    "term": "Vendemmia tardiva",
+    "min_natural_alcohol": null,
+    "min_must_weight": null,
+    "min_total_alcohol": 13.0,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "«Falanghina del Sannio» vendemmia tardiva ... titolo alcolometrico volumico totale min.: 13,00% vol; 13,50% vol per le sottozone;"
+   },
+   {
+    "term": "Passito",
+    "min_natural_alcohol": 16.0,
+    "min_must_weight": null,
+    "min_total_alcohol": 16.0,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": "not before 1 June of the year after the harvest",
+    "src": "ad un appassimento tale da assicurare un titolo alcolometrico volumico naturale minimo di 16% vol. ... Il vino non deve essere immesso al consumo prima del 1 giugno dell'anno successivo la vendemmia."
+   }
+  ],
+  "notes": "Subzones (Solopaca, Guardia Sanframondi/Guardiolo, Taburno, Sant'Agata dei Goti) need 0.50% vol more total alcohol for each type. Metodo classico 12 months is time on lees. Riserva, vecchio etc. prohibited. No art4 extract (no general natural-alcohol minimums)."
+ },
+ {
+  "id": "it-falerio",
+  "wines": [
+   {
+    "name": "Falerio",
+    "name_en": "White",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw, more or less pale",
+    "nose": "lightly scented",
+    "palate": "dry, savoury, harmonious, slightly tart",
+    "src": "colore: paglierino più o meno tenue; odore: lievemente profumato; sapore: secco, sapido, armonico, leggermente acidulo;"
+   },
+   {
+    "name": "Falerio Pecorino",
+    "name_en": "Pecorino (white)",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow with greenish tints",
+    "nose": "characteristic, pleasant",
+    "palate": "typical, characteristic, dry, slightly tart",
+    "src": "colore: giallo paglierino con riflessi verdognoli; odore: caratteristico, gradevole; sapore: tipico, caratteristico secco, leggermente acidulo;"
+   }
+  ],
+  "summary": "Falerio is a pale straw white, lightly scented, dry, savoury and harmonious with a slightly tart edge; the Pecorino version is straw yellow with green glints, pleasant, dry and slightly tart.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "Falerio",
+    "grapes": [
+     {
+      "name": "Trebbiano toscano",
+      "min": 20,
+      "max": 50,
+      "role": "principal"
+     },
+     {
+      "name": "Passerina",
+      "min": 10,
+      "max": 30,
+      "role": "principal"
+     },
+     {
+      "name": "Pecorino",
+      "min": 10,
+      "max": 30,
+      "role": "principal"
+     }
+    ],
+    "others": "all other non-aromatic white varieties suitable in the Marche, alone or together, up to 20%",
+    "basis": "vineyard",
+    "src": "Trebbiano toscano dal 20 al 50%; Passerina dal 10 al 30%; Pecorino dal 10 al 30%. Possono concorrere da soli o congiuntamente, fino ad un massimo del 20% tutti gli altri vitigni non aromatici, a bacca bianca, idonei alla coltivazione nella Regione Marche."
+   },
+   {
+    "wine": "Falerio Pecorino",
+    "grapes": [
+     {
+      "name": "Pecorino",
+      "min": 85,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "all other non-aromatic white varieties suitable in the Marche, alone or together, up to 15%",
+    "basis": "vineyard",
+    "src": "Pecorino: minimo 85%. Possono concorrere da soli o congiuntamente, fino ad un massimo del 15% tutti gli altri vitigni non aromatici, a bacca bianca, idonei alla coltivazione nella Regione Marche."
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Falerio",
+    "min_natural_alcohol": 11.0,
+    "min_must_weight": null,
+    "min_total_alcohol": 11.5,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "un titolo alcolometrico volumico naturale minimo dell'11% vol. ... «Falerio» ... titolo alcolometrico volumico totale minimo: 11,5% vol;"
+   },
+   {
+    "term": "Falerio Pecorino",
+    "min_natural_alcohol": 11.0,
+    "min_must_weight": null,
+    "min_total_alcohol": 12.0,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "un titolo alcolometrico volumico naturale minimo dell'11% vol. ... «Falerio Pecorino» ... titolo alcolometrico volumico totale minimo: 12,00% vol;"
+   }
+  ],
+  "notes": "Sweetening allowed under EU and national rules. Alternative containers to glass allowed except for 'Vigna' wines. No ageing rules."
+ },
+ {
+  "id": "it-falerno-del-massico",
+  "wines": [
+   {
+    "name": "Falerno del Massico Bianco",
+    "name_en": "White",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw white with greenish tints",
+    "nose": "vinous, pleasant",
+    "palate": "dry, savoury",
+    "src": "colore: bianco paglierino con riflessi verdognoli; odore: vinoso, gradevole; sapore: asciutto, sapido;"
+   },
+   {
+    "name": "Falerno del Massico Rosso e Rosso riserva",
+    "name_en": "Red (also Riserva)",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "intense ruby red, turning garnet with ageing",
+    "nose": "characteristic and intense perfume",
+    "palate": "dry or medium-dry, warm, robust and harmonious (Riserva: dry, warm, robust and harmonious)",
+    "src": "colore: rosso rubino intenso, tendente al granata per invecchiamento; odore: profumo caratteristico ed intenso; sapore: asciutto o abboccato, caldo, robusto ed armonico; per la versione riserva sapore: asciutto, caldo, robusto ed armonico;"
+   },
+   {
+    "name": "Falerno del Massico Primitivo e Primitivo riserva",
+    "name_en": "Primitivo (also Riserva)",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "intense ruby red, turning garnet with ageing",
+    "nose": "characteristic, intense and persistent perfume",
+    "palate": "dry or medium-dry, warm, robust and harmonious (Riserva: dry, warm, robust and harmonious)",
+    "src": "colore: rosso rubino intenso, tendente al granata per invecchiamento; odore: profumo caratteristico, intenso e persistente; sapore: asciutto o abboccato, caldo, robusto ed armonico; per la versione riserva sapore: asciutto, caldo, robusto ed armonico;"
+   }
+  ],
+  "summary": "Falerno del Massico reds, from Aglianico with Piedirosso or from Primitivo, are intense ruby turning garnet, intensely perfumed, warm, robust and harmonious, dry or medium-dry, aged at least a year and two for Riserva. The Falanghina white is vinous, dry and savoury.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "Bianco",
+    "grapes": [
+     {
+      "name": "Falangina",
+      "min": 85,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "other varieties suitable in Campania, up to 15% of the total",
+    "basis": "vineyard",
+    "src": "riservata ai vini provenienti da vigneti composti, nell’ambito aziendale, dal vitigno Falangina per almeno l’85%. Possono concorrere ... uve di altri vitigni idonei alla coltivazione per la regione Campania fino ad un massimo del 15% del totale."
+   },
+   {
+    "wine": "Rosso",
+    "grapes": [
+     {
+      "name": "Aglianico",
+      "min": 60,
+      "max": null,
+      "role": "principal"
+     },
+     {
+      "name": "Piedirosso",
+      "min": null,
+      "max": 40,
+      "role": "complementary"
+     }
+    ],
+    "others": "other varieties suitable in Campania, up to 15% of the total",
+    "basis": "vineyard",
+    "src": "- Aglianico: minimo 60%; - Piedirosso: massimo 40%. Possono concorrere alla produzione di detto vino uve di altri vitigni idonei alla coltivazione per la regione Campania fino ad un massimo del 15% del totale."
+   },
+   {
+    "wine": "Primitivo",
+    "grapes": [
+     {
+      "name": "Primitivo",
+      "min": 85,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "Aglianico, Piedirosso and Barbera, alone or together, up to 15% of the total",
+    "basis": "vineyard",
+    "src": "dal vitigno Primitivo per almeno l’85%. Possono concorrere alla produzione di detto vino le uve del vitigno Aglianico, Piedirosso e Barbera, da soli o congiuntamente, presenti nei vigneti fino ad un massimo del 15% del totale."
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Bianco",
+    "min_natural_alcohol": 11.5,
+    "min_must_weight": null,
+    "min_total_alcohol": 12.0,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "“Falerno del Massico” Bianco un titolo alcolometrico volumico minimo naturale di 11,50; ... titolo alcolometrico volumico minimo complessivo: 12,00% vol;"
+   },
+   {
+    "term": "Rosso",
+    "min_natural_alcohol": 12.0,
+    "min_must_weight": null,
+    "min_total_alcohol": 12.5,
+    "min_ageing_months": 12,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": "1 January after the harvest year",
+    "release": null,
+    "src": "“Falerno del Massico” Rosso un titolo alcolometrico volumico minimo naturale di 12,00; ... Rosso e “Falerno del Massico” Primitivo ... periodo minimo di invecchiamento di un anno a decorrere dal 1° gennaio successivo all’annata di produzione delle uve."
+   },
+   {
+    "term": "Rosso riserva",
+    "min_natural_alcohol": 12.0,
+    "min_must_weight": null,
+    "min_total_alcohol": 12.5,
+    "min_ageing_months": 24,
+    "wood_months": 12,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Il vino a Denominazione di Origine Controllata “Falerno del Massico” Rosso se sottoposto ad un invecchiamento non inferiore ad anni due, di cui uno in botti di legno, può fregiarsi della menzione “riserva”."
+   },
+   {
+    "term": "Primitivo",
+    "min_natural_alcohol": 12.5,
+    "min_must_weight": null,
+    "min_total_alcohol": 13.0,
+    "min_ageing_months": 12,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": "1 January after the harvest year",
+    "release": null,
+    "src": "“Falerno del Massico” Primitivo un titolo alcolometrico volumico minimo naturale di 12,50. ... periodo minimo di invecchiamento di un anno a decorrere dal 1° gennaio successivo all’annata di produzione delle uve."
+   },
+   {
+    "term": "Primitivo riserva / vecchio",
+    "min_natural_alcohol": 12.5,
+    "min_must_weight": null,
+    "min_total_alcohol": 13.0,
+    "min_ageing_months": 24,
+    "wood_months": 12,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Il vino a Denominazione di Origine Controllata “Falerno del Massico” Primitivo se sottoposto ad un invecchiamento non inferiore ad anni due di cui uno in botti di legno, può fregiarsi delle menzioni “riserva” o “vecchio”."
+   }
+  ],
+  "notes": "Riserva start date for ageing is not stated separately (base wines count from 1 January after the harvest). Rosso blend: Aglianico min 60%, Piedirosso max 40%, plus up to 15% other Campania varieties as written."
+ },
+ {
+  "id": "it-fara",
+  "wines": [
+   {
+    "name": "Fara",
+    "name_en": "Red",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby red",
+    "nose": "fine and pleasantly agreeable perfume",
+    "palate": "dry, savoury, harmonious",
+    "src": "colore: rosso rubino; odore: profumo fine e piacevolmente gradevole; sapore: asciutto, sapido, armonico;"
+   },
+   {
+    "name": "Fara riserva",
+    "name_en": "Red, Riserva",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby red with light garnet tints",
+    "nose": "characteristic, fine, pleasant",
+    "palate": "dry, savoury, harmonious",
+    "src": "colore: rosso rubino con leggeri riflessi granato; odore: caratteristico, fine, gradevole; sapore: asciutto, sapido, armonico;"
+   }
+  ],
+  "summary": "Fara is a Nebbiolo-based red, ruby with a fine, pleasant perfume, dry, savoury and harmonious, aged 22 months including 12 in wood; the Riserva, with 34 months (20 in wood), shows light garnet tints.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "Fara, Fara riserva",
+    "grapes": [
+     {
+      "name": "Nebbiolo (Spanna)",
+      "min": 60,
+      "max": null,
+      "role": "principal"
+     },
+     {
+      "name": "Vespolina ed Uva rara, alone or together",
+      "min": null,
+      "max": 40,
+      "role": "complementary"
+     }
+    ],
+    "others": null,
+    "basis": "vineyard",
+    "src": "dal vitigno Nebbiolo (Spanna) per un minimo del 60%; È consentito l’utilizzo dei vitigni Vespolina ed Uva rara da soli o congiuntamente fino ad un massimo del 40%."
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Fara",
+    "min_natural_alcohol": null,
+    "min_must_weight": null,
+    "min_total_alcohol": 12.0,
+    "min_ageing_months": 22,
+    "wood_months": 12,
+    "bottle_months": null,
+    "counted_from": "1 November of the harvest year",
+    "release": "from 1 September of the second year after the harvest",
+    "src": "“Fara” 22 12 1° novembre dell’anno di raccolta ... “Fara” 1° settembre del secondo anno successivo a quello della vendemmia"
+   },
+   {
+    "term": "Fara riserva",
+    "min_natural_alcohol": null,
+    "min_must_weight": null,
+    "min_total_alcohol": 12.5,
+    "min_ageing_months": 34,
+    "wood_months": 20,
+    "bottle_months": null,
+    "counted_from": "1 November of the harvest year",
+    "release": "from 1 September of the third year after the harvest",
+    "src": "“Fara” riserva 34 20 delle uve ... “Fara” riserva 1° settembre del terzo anno successivo a quello della vendemmia"
+   }
+  ],
+  "notes": "No art4 extract (no natural-alcohol minimums). Vintage mandatory."
+ },
+ {
+  "id": "it-faro",
+  "wines": [
+   {
+    "name": "Faro",
+    "name_en": "Red",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby red, more or less intense, turning brick red with ageing",
+    "nose": "delicate, ethereal, persistent",
+    "palate": "dry, harmonious, medium-bodied, characteristic",
+    "src": "colore: rosso rubino più o meno intenso tendente al rosso mattone con l’invecchiamento; odore: delicato, etereo, persistente; sapore: secco, armonico, di medio corpo caratteristico;"
+   }
+  ],
+  "summary": "Faro is a red from Nerello Mascalese, Nerello Cappuccio and Nocera: ruby turning brick-red with age, delicate, ethereal and persistent on the nose, dry, harmonious and medium-bodied, aged at least one year.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "Faro",
+    "grapes": [
+     {
+      "name": "Nerello Mascalese",
+      "min": 45,
+      "max": 60,
+      "role": "principal"
+     },
+     {
+      "name": "Nocera",
+      "min": 5,
+      "max": 10,
+      "role": "principal"
+     },
+     {
+      "name": "Nerello Cappuccio",
+      "min": 15,
+      "max": 30,
+      "role": "principal"
+     }
+    ],
+    "others": "Calabrese (Nero d'Avola), Gaglioppo (Montonico Nero), Sangiovese, alone or together, up to 15%",
+    "basis": "vineyard",
+    "src": "Nerello Mascalese 45-60%; Nocera 5-10%; Nerello Cappuccio 15-30%; Possono concorrere da sole o congiuntamente, fino ad un massimo del 15%, le uve provenienti dai vitigni: Calabrese (Nero d’Avola), Gaglioppo (Montonico Nero) Sangiovese."
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Faro",
+    "min_natural_alcohol": 11.5,
+    "min_must_weight": null,
+    "min_total_alcohol": 12.0,
+    "min_ageing_months": 12,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": "1 November of the harvest year",
+    "release": null,
+    "src": "un titolo alcolometrico naturale minimo di 11,50% vol. ... Il vino «Faro» deve essere sottoposto ad un periodo di invecchiamento obbligatorio di almeno un anno. Il periodo di invecchiamento obbligatorio decorre dal 1° novembre dell’anno della vendemmia."
+   }
+  ],
+  "notes": "Superiore and similar qualifiers prohibited."
+ },
+ {
+  "id": "it-fiano-di-avellino",
+  "wines": [
+   {
+    "name": "Fiano di Avellino",
+    "name_en": "White",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow, more or less intense",
+    "nose": "pleasant, intense, fine, characteristic",
+    "palate": "dry, fresh, harmonious",
+    "src": "colore: giallo paglierino più o meno intenso; odore: gradevole, intenso, fine, caratteristico; sapore: secco, fresco, armonico;"
+   },
+   {
+    "name": "Fiano di Avellino Riserva",
+    "name_en": "White, Riserva",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow, more or less intense",
+    "nose": "pleasant, intense, fine",
+    "palate": "dry, fresh, harmonious",
+    "src": "colore: giallo paglierino più o meno intenso; odore: gradevole, intenso, fine; sapore: secco, fresco, armonico;"
+   },
+   {
+    "name": "Fiano di Avellino Spumante metodo classico",
+    "name_en": "Sparkling, traditional method",
+    "colour": "white",
+    "kind": "sparkling",
+    "appearance": "straw yellow, more or less intense, with greenish tints; fine, persistent mousse",
+    "nose": "characteristic, pleasant, with a delicate hint of yeast",
+    "palate": "fine and harmonious, from zero dosage to sweet",
+    "src": "spuma: fine e persistente; colore: giallo paglierino più o meno intenso con riflessi verdognoli; odore: caratteristico, gradevole, con delicato sentore di lievito; sapore: fine e armonico, da dosaggio zero a dolce;"
+   },
+   {
+    "name": "Fiano di Avellino Spumante metodo classico Riserva",
+    "name_en": "Sparkling, traditional method, Riserva",
+    "colour": "white",
+    "kind": "sparkling",
+    "appearance": "straw yellow, more or less intense; fine, persistent mousse",
+    "nose": "characteristic, pleasant, with a delicate hint of yeast",
+    "palate": "fine and harmonious, from zero dosage to sweet",
+    "src": "spuma: fine e persistente; colore: giallo paglierino più o meno intenso; odore: caratteristico, gradevole, con delicato sentore di lievito; sapore: fine e armonico, da dosaggio zero a dolce;"
+   }
+  ],
+  "summary": "Fiano di Avellino is a straw-yellow white with a pleasant, intense and fine nose, dry, fresh and harmonious; the Riserva ages 12 months. Traditional-method spumante, 18 months on lees (36 for Riserva), adds a delicate yeasty note, from zero dosage to sweet.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "all wines",
+    "grapes": [
+     {
+      "name": "Fiano",
+      "min": 85,
+      "max": null,
+      "role": "principal"
+     },
+     {
+      "name": "Greco B, Coda di Volpe B e Trebbiano toscano B, alone or together",
+      "min": null,
+      "max": 15,
+      "role": "complementary"
+     }
+    ],
+    "others": null,
+    "basis": "vineyard",
+    "src": "dal vitigno Fiano per un minimo dell'85%. Possono concorrere alla produzione di detti vini le uve provenienti dai vitigni Greco B, Coda di Volpe B e Trebbiano toscano B, presenti nei vigneti in ambito aziendale, da soli o congiuntamente, fino ad un massimo complessivo del 15%."
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Fiano di Avellino",
+    "min_natural_alcohol": 11.0,
+    "min_must_weight": null,
+    "min_total_alcohol": 11.5,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "un titolo alcolometrico volumico minimo naturale dell'11,00% vol. ... “Fiano di Avellino”: ... titolo alcolometrico volumico totale minimo: 11,50% vol;"
+   },
+   {
+    "term": "Fiano di Avellino Riserva",
+    "min_natural_alcohol": 11.0,
+    "min_must_weight": null,
+    "min_total_alcohol": 12.0,
+    "min_ageing_months": 12,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": "1 November of the harvest year",
+    "release": null,
+    "src": "Per la tipologia “Fiano di Avellino” Riserva il periodo di invecchiamento non deve essere inferiore a 12 mesi a decorrere dal 1° novembre dell’anno della vendemmia."
+   },
+   {
+    "term": "Fiano di Avellino Spumante",
+    "min_natural_alcohol": 11.0,
+    "min_must_weight": null,
+    "min_total_alcohol": 12.0,
+    "min_ageing_months": 18,
+    "wood_months": null,
+    "bottle_months": 18,
+    "counted_from": "date of tirage",
+    "release": null,
+    "src": "Per la tipologia “Fiano di Avellino” Spumante, il tempo minimo di affinamento non deve essere inferiore a 18 mesi in bottiglia a decorrere dalla data del tiraggio."
+   },
+   {
+    "term": "Fiano di Avellino Spumante Riserva",
+    "min_natural_alcohol": 11.0,
+    "min_must_weight": null,
+    "min_total_alcohol": 12.0,
+    "min_ageing_months": 36,
+    "wood_months": null,
+    "bottle_months": 36,
+    "counted_from": "date of tirage",
+    "release": null,
+    "src": "Per la tipologia “Fiano di Avellino” Spumante Riserva, il tempo minimo di affinamento non deve essere inferiore a 36 mesi in bottiglia a decorrere dalla data del tiraggio."
+   }
+  ],
+  "notes": "Traditional mention 'Apianum' may accompany the name. Spumante only by bottle refermentation (metodo classico). Superiore etc. prohibited. Sold only in glass up to 6 litres."
+ },
+ {
+  "id": "it-fontanarossa-di-cerda",
+  "wines": [
+   {
+    "name": "Fontanarossa di Cerda bianco",
+    "name_en": "White",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow",
+    "nose": "intense, fruity",
+    "palate": "from dry to sweet, typical, savoury",
+    "src": "colore: giallo paglierino; odore: intenso, fruttato; sapore: da secco a dolce, tipico, sapido;"
+   },
+   {
+    "name": "Fontanarossa di Cerda rosso",
+    "name_en": "Red",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby red",
+    "nose": "complex, fruity",
+    "palate": "from dry to sweet, harmonious, typical",
+    "src": "colore: rosso rubino; odore: complesso, fruttato; sapore: da secco a dolce, armonico, tipico;"
+   },
+   {
+    "name": "Fontanarossa di Cerda rosato",
+    "name_en": "Rosé",
+    "colour": "rose",
+    "kind": "still",
+    "appearance": "cerasuolo (cherry) rosé",
+    "nose": "intense, persistent",
+    "palate": "from dry to sweet, typical, characteristic",
+    "src": "colore: rosato cerasuolo; odore: intenso, persistente; sapore: da secco a dolce, tipico, caratteristico;"
+   }
+  ],
+  "summary": "Fontanarossa di Cerda makes straw-yellow whites, intense and fruity; ruby reds, complex and fruity; and cherry-pink rosés, intense and persistent, all ranging from dry to sweet, plus frizzante and novello versions.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "bianchi, rossi, rosati",
+    "grapes": [],
+    "others": "one or more of: Inzolia, Catarratto, Trebbiano, Chardonnay, Nero d'Avola, Perricone, Nerello Mascalese, Cabernet Sauvignon",
+    "basis": "vineyard",
+    "src": "devono essere ottenuti da uve provenienti da vigneti composti, nell'ambito aziendale, da uno o più vitigni sotto elencati: Inzolia, Catarratto, Trebbiano, Chardonnay, Nero d'Avola, Perricone, Nerello Mascalese, Cabernet Sauvignon."
+   },
+   {
+    "wine": "varietal wines (Ansonica/Inzolia, Chardonnay, Cabernet Sauvignon, Nero d'Avola)",
+    "grapes": [
+     {
+      "name": "named variety",
+      "min": 85,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "varieties of similar berry colour suitable in Sicily, alone or together, up to 15%",
+    "basis": "vineyard",
+    "src": "è riservata ai vini ottenuti da uve provenienti da vigneti, composti, nell'ambito aziendale, per almeno 1'85% dai corrispondenti vitigni. Possono concorrere ... le uve dei vitigni a bacca di colore analogo, idonei alla coltivazione nella regione Sicilia fino ad un massimo del 15%."
+   },
+   {
+    "wine": "two-variety wines",
+    "grapes": [],
+    "others": "exclusively the two named varieties, each above 15% of the total",
+    "basis": "vineyard",
+    "src": "il vino derivi esclusivamente da uve prodotte dai due vitigni ai quali si vuole fare riferimento; - il quantitativo di uva prodotta da ciascuno dei due vitigni deve essere comunque superiore al 15% del totale;"
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Bianco",
+    "min_natural_alcohol": 10.5,
+    "min_must_weight": null,
+    "min_total_alcohol": 10.5,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "10,50% per i bianchi; ... “Fontanarossa di Cerda” bianco ... titolo alcolometrico volumico totale minimo: 10,50% vol;"
+   },
+   {
+    "term": "Rosato",
+    "min_natural_alcohol": 10.5,
+    "min_must_weight": null,
+    "min_total_alcohol": 10.5,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "10,50% per i rosati; ... “Fontanarossa di Cerda” rosato ... titolo alcolometrico volumico totale minimo: 10,50% vol."
+   },
+   {
+    "term": "Rosso",
+    "min_natural_alcohol": 11.0,
+    "min_must_weight": null,
+    "min_total_alcohol": 11.5,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "11,00% per i rossi. ... “Fontanarossa di Cerda” rosso ... titolo alcolometrico volumico totale minimo: 11,50% vol;"
+   }
+  ],
+  "notes": "IGT. Natural-alcohol minimums may be cut by 0.5% vol in unfavourable years. Frizzante 9.00% and novello 11.00% vol total. Rosato must be vinified as white (off the skins). Varietal wines must also show the variety's own characteristics."
+ },
+ {
+  "id": "it-forli",
+  "wines": [
+   {
+    "name": "Forlì bianco",
+    "name_en": "White",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow, more or less intense",
+    "nose": "of good intensity, with floral and/or fruity hints prevailing according to variety mix and growing site",
+    "palate": "from dry to sweet, savoury",
+    "src": "colore: giallo paglierino più o meno intenso; odore: di buona intensità, con sentori floreali e/o fruttati prevalenti a seconda della composizione varietale e dell’ambiente di coltivazione; sapore: da secco a dolce, sapido;"
+   },
+   {
+    "name": "Forlì bianco vivace",
+    "name_en": "White, vivace (lightly sparkling)",
+    "colour": "white",
+    "kind": "semi-sparkling",
+    "appearance": "straw yellow",
+    "nose": "of good intensity, with floral and fruity hints",
+    "palate": "from dry to sweet, savoury",
+    "src": "colore: giallo paglierino; odore: di buona intensità, con sentori floreali e fruttati; sapore: da secco a dolce, sapido;"
+   },
+   {
+    "name": "Forlì bianco frizzante",
+    "name_en": "White, semi-sparkling",
+    "colour": "white",
+    "kind": "semi-sparkling",
+    "appearance": "straw yellow",
+    "nose": "of good intensity, with floral and fruity hints varying with the variety mix but essentially fresh",
+    "palate": "from dry to sweet, savoury",
+    "src": "colore: giallo paglierino; odore: di buona intensità, con sentori floreali e fruttati diversi a seconda della composizione varietale, ma sostanzialmente freschi; sapore: da secco a dolce, sapido;"
+   },
+   {
+    "name": "Forlì bianco spumante",
+    "name_en": "White, sparkling",
+    "colour": "white",
+    "kind": "sparkling",
+    "appearance": "straw yellow",
+    "nose": "fresh floral and fruity notes, with more or less intense bread-crust hints depending on time on the lees",
+    "palate": "from brut nature to sweet, fresh, tending to savoury",
+    "src": "colore: giallo paglierino; odore: con note floreali e fruttate fresche a cui si possono associare sentori di crosta di pane più o meno intensi a seconda della durata del periodo di affinamento sui lieviti; sapore: da brut nature a dolce, fresco, tendenzialmente sapido;"
+   },
+   {
+    "name": "Forlì rosso",
+    "name_en": "Red",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby red, more or less intense",
+    "nose": "vinous, with more or less ripe fruity notes, at times with floral notes, most often violet, and spicy notes",
+    "palate": null,
+    "src": "colore: rosso rubino più o meno intenso; odore: vinoso, con note fruttate più o meno mature che talora si accompagnano a note floreali, più spesso di viola, e a note speziate"
+   },
+   {
+    "name": "Forlì rosso passito",
+    "name_en": "Red, passito",
+    "colour": "red",
+    "kind": "dried-grape",
+    "appearance": "ruby red, more or less intense",
+    "nose": "more or less ripe fruity notes, sometimes with floral and/or spicy notes",
+    "palate": "from dry to sweet, characteristic, balanced",
+    "src": "colore: rosso rubino più o meno intenso; odore: con note fruttate più o meno mature che talvolta si accompagnano a note floreali e/o a note speziate; sapore: dal secco al dolce, caratteristico, equilibrato;"
+   },
+   {
+    "name": "Forlì rosso vivace",
+    "name_en": "Red, vivace (lightly sparkling)",
+    "colour": "red",
+    "kind": "semi-sparkling",
+    "appearance": "ruby red, more or less intense",
+    "nose": "vinous, with fresh fruity and floral notes",
+    "palate": null,
+    "src": "colore: rosso rubino più o meno intenso; odore: vinoso, con note fruttate fresche e floreali diversamente composte a seconda della base varietale e dell’areale di coltivazione;"
+   },
+   {
+    "name": "Forlì rosso frizzante",
+    "name_en": "Red, semi-sparkling",
+    "colour": "red",
+    "kind": "semi-sparkling",
+    "appearance": "ruby red, more or less intense",
+    "nose": "vinous, with fresh floral and fruity notes",
+    "palate": "from dry to sweet, of good freshness and savouriness",
+    "src": "colore: rosso rubino più o meno intenso; odore: vinoso, con note floreali e fruttate fresche; sapore: da secco a dolce, di buona freschezza e sapidità;"
+   },
+   {
+    "name": "Forlì rosso novello",
+    "name_en": "Novello (new red)",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "brilliant ruby red",
+    "nose": "vinous, with marked fruity notes",
+    "palate": null,
+    "src": "colore: rosso rubino brillante; odore: vinoso e con spiccate note fruttate;"
+   },
+   {
+    "name": "Forlì rosato (also vivace)",
+    "name_en": "Rosé (also vivace)",
+    "colour": "rose",
+    "kind": "still",
+    "appearance": "rosé, of various intensities and hues",
+    "nose": "fruity notes prevailing",
+    "palate": "from dry to sweet, with fair softness and freshness, savoury",
+    "src": "colore: rosato, con varie intensità e tonalità; odore: con note fruttate prevalenti; sapore: da secco a dolce, di giusta morbidezza e freschezza, sapido;"
+   },
+   {
+    "name": "Forlì rosato frizzante",
+    "name_en": "Rosé, semi-sparkling",
+    "colour": "rose",
+    "kind": "semi-sparkling",
+    "appearance": "rosé, of various intensities and hues",
+    "nose": "light floral notes with more decided fruity notes",
+    "palate": "from dry to sweet, with fair softness and freshness, savoury",
+    "src": "colore: rosato, con varie intensità e tonalità; odore: con lievi note floreali, cui si accompagnano note fruttate più decise; sapore: da secco a dolce, di giusta morbidezza e freschezza, sapido;"
+   },
+   {
+    "name": "Forlì rosato spumante",
+    "name_en": "Rosé, sparkling",
+    "colour": "rose",
+    "kind": "sparkling",
+    "appearance": "rosé, of various intensities and hues",
+    "nose": "floral and fruity notes, with hints from more or less prolonged ageing on the lees",
+    "palate": "from brut nature to sweet, fresh and savoury",
+    "src": "colore: rosato, con varie intensità e tonalità; odore: con note floreali e fruttate, a cui si accompagnano sentori legati all’affinamento più o meno prolungato sui lieviti; sapore: da brut nature a dolce, fresco e sapido;"
+   },
+   {
+    "name": "Forlì con indicazione di vitigno a bacca bianca",
+    "name_en": "White varietal",
+    "colour": "white",
+    "kind": null,
+    "appearance": "straw yellow, more or less intense",
+    "nose": "of good intensity, with a varied range of floral and/or fruity hints by variety and site; spumante may show lees-ageing hints; Moscato shows its typical varietal note",
+    "palate": "from dry to sweet, more or less fresh, savoury",
+    "src": "colore: giallo paglierino più o meno intenso; odore: di buona intensità, con una variegata gamma di sentori floreali e/o fruttati ... i vini con l’indicazione di vitigno, “Moscato” presentano la nota varietale tipica; sapore: da secco a dolce, più o meno fresco, sapido;"
+   },
+   {
+    "name": "Forlì con indicazione di vitigno a bacca nera",
+    "name_en": "Red varietal",
+    "colour": "red",
+    "kind": null,
+    "appearance": "ruby red, more or less intense",
+    "nose": "vinous, with more or less ripe fruity notes, at times with floral notes, most often violet, and spicy notes",
+    "palate": "from dry to sweet, more or less soft and fresh by type, of good savouriness and fullness",
+    "src": "colore: rosso rubino più o meno intenso; odore: vinoso, con note fruttate più o meno mature che talora si accompagnano a note floreali, più spesso di viola, e a note speziate ... sapore: da secco a dolce, più o meno morbido e più o meno fresco a seconda delle tipologie, di buona sapidità e pienezza;"
+   },
+   {
+    "name": "Forlì novello, con indicazione di vitigno a bacca nera",
+    "name_en": "Red varietal novello",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "brilliant ruby red, more or less intense, with red to violet tints by variety",
+    "nose": "vinous, with marked fruity notes",
+    "palate": null,
+    "src": "colore: rosso rubino brillante, più o meno intenso e con riflessi dal rosso al violetto a seconda del vitigno; odore: vinoso e con spiccate note fruttate;"
+   }
+  ],
+  "summary": "Forlì covers straw-yellow whites with floral and fruity aromas, vinous ruby reds with ripe fruit, violet and spice, and fresh, fruity rosés, from dry to sweet, in still, vivace, frizzante and spumante styles, plus a red passito and novello.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "bianchi, rossi, rosati",
+    "grapes": [],
+    "others": "one or more varieties suitable for cultivation in Emilia-Romagna (listed in annex 1)",
+    "basis": "vineyard",
+    "src": "devono essere ottenuti da uve provenienti da vigneti composti, nell’ambito aziendale, da uno o più vitigni idonei alla coltivazione per la Regione Emilia-Romagna"
+   },
+   {
+    "wine": "varietal wines (Ancellotta, Barbera, Bombino bianco, Cabernet franc, Cabernet sauvignon, Canina nera, Centesimino, Chardonnay, Ciliegiolo, Famoso, Fortana, Garganega, Grechetto gentile, Malbo gentile, Malvasia, Manzoni bianco, Marzemino, Merlot, Montù, Moscato bianco, Müller Thurgau, Pinot bianco, Pinot nero, Riesling, Riesling italico, Sangiovese, Sauvignon, Syrah, Trebbiano, Uva Longanesi)",
+    "grapes": [
+     {
+      "name": "named variety",
+      "min": 85,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "other non-aromatic varieties of similar berry colour suitable in Emilia-Romagna, alone or together, up to 15%",
+    "basis": "vineyard",
+    "src": "è riservata ai vini e ai mosti di uve parzialmente fermentati ottenuti da uve provenienti da vigneti composti, nell’ambito aziendale, per almeno l’85%, dal corrispondente vitigno. Possono concorrere ... non aromatici, idonei alla coltivazione per la Regione Emilia-Romagna fino ad un massimo del 15%."
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Bianco / Rosso / Rosato",
+    "min_natural_alcohol": 8.5,
+    "min_must_weight": null,
+    "min_total_alcohol": 10.0,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "- 8,50% vol per i vini e i mosti di uve parzialmente fermentati bianchi; - 8,50% vol per i vini e i mosti di uve parzialmente fermentati rossi e rosati; ... titolo alcolometrico volumico totale minimo: 10% vol;"
+   },
+   {
+    "term": "Spumante",
+    "min_natural_alcohol": 8.5,
+    "min_must_weight": null,
+    "min_total_alcohol": 10.0,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "- 8,50% vol per gli spumanti. ... “Forlì” bianco spumante ... titolo alcolometrico volumico totale minimo: 10% vol;"
+   },
+   {
+    "term": "Rosso novello",
+    "min_natural_alcohol": 8.5,
+    "min_must_weight": null,
+    "min_total_alcohol": 11.0,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "“Forlì” rosso novello ... titolo alcolometrico volumico totale minimo: 11% vol;"
+   },
+   {
+    "term": "Rosso passito",
+    "min_natural_alcohol": null,
+    "min_must_weight": null,
+    "min_total_alcohol": 13.0,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "“Forlì” rosso passito ... titolo alcolometrico volumico totale minimo: 13% vol;"
+   }
+  ],
+  "notes": "IGP. Red, red vivace and novello descriptions give no 'sapore' line. Rosato vivace has the same description as rosato. Partially fermented grape must versions follow the wine descriptions but are sweet only. Enrichment allowed; up to 15% blending with wine/must from outside the zone; artificial carbonation banned for frizzante. Red passito may be labelled 'APPASSIMENTO'."
+ },
+ {
+  "id": "it-fortana-del-taro",
+  "wines": [
+   {
+    "name": "Fortana del Taro frizzante",
+    "name_en": "Red, semi-sparkling",
+    "colour": "red",
+    "kind": "semi-sparkling",
+    "appearance": "light ruby red",
+    "nose": "typical, fruity",
+    "palate": "from dry to sweet, medium-dry, medium-sweet",
+    "src": "colore: rosso rubino chiaro odore : tipico, fruttato sapore: da secco a dolce, abboccato, amabile"
+   },
+   {
+    "name": "Fortana del Taro novello",
+    "name_en": "Novello (new red)",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "light ruby red",
+    "nose": "typical, fruity",
+    "palate": "from dry to sweet, medium-dry, medium-sweet",
+    "src": "colore: rosso rubino chiaro odore : tipico fruttato sapore: da secco a dolce, abboccato, amabile"
+   }
+  ],
+  "summary": "Fortana del Taro is a light ruby red from Fortana, typical and fruity on the nose, made from dry through medium-dry and medium-sweet to sweet, in frizzante and novello versions.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "all wines",
+    "grapes": [
+     {
+      "name": "Fortana (Fortanella, Uva d'Oro, Fortanina)",
+      "min": 85,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "other black varieties suitable in Emilia-Romagna, alone or together, up to 15%",
+    "basis": "vineyard",
+    "src": "dal vitigno Fortana localmente detto Fortanella o Uva d’Oro o Fortanina nella misura minima dell’ 85%. Possono concorrere, da sole o congiuntamente ... le uve dei vitigni a bacca nera, idonei alla coltivazione in Emilia-Romagna, fino ad un massimo del 15%."
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Fortana del Taro (incl. frizzante)",
+    "min_natural_alcohol": null,
+    "min_must_weight": null,
+    "min_total_alcohol": 9.0,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "devono avere un titolo alcolometrico volumico totale minimo del 9,00% vol. a eccezione della tipologia novello per la quale non deve essere inferiore all’11%."
+   },
+   {
+    "term": "Fortana del Taro novello",
+    "min_natural_alcohol": null,
+    "min_must_weight": null,
+    "min_total_alcohol": 11.0,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "\"Fortana del Taro” novello: ... titolo alcolometrico volumico totale minimo 11% vol"
+   }
+  ],
+  "notes": "IGT; red only. Natural alcohol is 'as required by current law' (no figure). Artificial carbonation banned for frizzante. Riserva, superiore etc. prohibited. No description for the still non-novello red."
+ }
+]

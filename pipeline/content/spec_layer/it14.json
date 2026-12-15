@@ -1,0 +1,2874 @@
+[
+ {
+  "id": "it-frusinate",
+  "wines": [
+   {
+    "name": "«Frusinate» o «del Frusinate» bianco",
+    "name_en": "White",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "yellow, sometimes tending to golden or greenish",
+    "nose": "intense, fruity",
+    "palate": "typical, dry, savoury",
+    "src": "colore: giallo, a volte tendente al dorato o al verdognolo; odore: intenso, fruttato; sapore: tipico, secco, sapido;"
+   },
+   {
+    "name": "«Frusinate» o «del Frusinate» rosso",
+    "name_en": "Red",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby red, more or less deep, tending to garnet with ageing",
+    "nose": "complex, fruity",
+    "palate": "harmonious, typical",
+    "src": "colore: rosso rubino più o meno carico tendente al granato con l'invecchiamento; odore: complesso, fruttato; sapore: armonico, tipico;"
+   },
+   {
+    "name": "«Frusinate» o «del Frusinate» rosato",
+    "name_en": "Rosé",
+    "colour": "rose",
+    "kind": "still",
+    "appearance": "cerasuolo pink, more or less intense",
+    "nose": "fine, pleasant",
+    "palate": "harmonious, delicate, velvety",
+    "src": "colore: rosato cerasuolo più o meno intenso; odore: fine, gradevole; sapore: armonico, delicato, vellutato;"
+   },
+   {
+    "name": "«Frusinate» o «del Frusinate» passito",
+    "name_en": "Passito (dried-grape)",
+    "colour": "red",
+    "kind": "dried-grape",
+    "appearance": "red, more or less deep, tending to garnet with ageing",
+    "nose": "fruity",
+    "palate": "sweet, harmonious",
+    "src": "colore: rosso più o meno carico tendente al granato con l'invecchiamento; odore: fruttato; sapore: dolce, armonico"
+   }
+  ],
+  "summary": "Frusinate whites are yellow, intense and fruity, dry and savoury; the reds ruby turning garnet, complex and fruity; rosés cerasuolo, fine and velvety; the passito is a sweet, fruity red from dried grapes.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "bianco, rosso, rosato",
+    "grapes": [],
+    "others": "one or more varieties of the corresponding berry colour suitable for cultivation in Lazio",
+    "basis": "vineyard",
+    "src": "ottenuti da uve provenienti da vigneti composti, nell'ambito aziendale, da uno o più dei vitigni idonei alla coltivazione per la Regione Lazio a bacca di colore corrispondente"
+   },
+   {
+    "wine": "varietal wines (Sangiovese, Cabernet sauvignon, Cabernet franc, Merlot, Passerina, Malvasia, Pinot bianco, Syrah, Bellone, Moscato bianco, Olivella, Bombino, Capolongo, Maturano, Lecinaro, Pampanaro)",
+    "grapes": [
+     {
+      "name": "the named variety",
+      "min": 85,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": "other varieties of similar berry colour suitable for Lazio, alone or together, up to 15%",
+    "basis": "vineyard",
+    "src": "vigneti composti, nell'ambito aziendale, per almeno l'85% dai corrispondenti vitigni. Possono concorrere, da sole o congiuntamente, alla produzione dei mosti e vini sopra indicati, le uve dei vitigni a bacca di colore analogo, idonei alla coltivazione per la Regione Lazio fino ad un massimo del 15%."
+   },
+   {
+    "wine": "two- or three-variety labelled wines",
+    "grapes": [
+     {
+      "name": "the two or three named varieties",
+      "min": 100,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": null,
+    "basis": "blend",
+    "src": "il vino derivi esclusivamente da uve prodotte dai due o tre vitigni ai quali si vuole fare riferimento;"
+   },
+   {
+    "wine": "passito",
+    "grapes": [
+     {
+      "name": "Cesanese comune e/o Cesanese di Affile",
+      "min": 85,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": "other varieties of similar berry colour suitable for Lazio, alone or together, up to 15%",
+    "basis": "blend",
+    "src": "passito, deve essere ottenuto per almeno l'85% da uve delle varietà Cesanese comune e/o Cesanese di Affile; possono concorrere, da sole o congiuntamente, alla produzione del vino sopra indicato, le uve dei vitigni a bacca di colore analogo"
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Frusinate bianco",
+    "min_natural_alcohol": 10,
+    "min_must_weight": null,
+    "min_total_alcohol": 10.5,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "10% vol per i bianchi; ... «Frusinate» o «del Frusinate» bianco ... titolo alcolometrico volumico totale minimo: 10,50% vol;"
+   },
+   {
+    "term": "Frusinate rosato",
+    "min_natural_alcohol": 10,
+    "min_must_weight": null,
+    "min_total_alcohol": 10.5,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "10% vol per i rosati;"
+   },
+   {
+    "term": "Frusinate rosso",
+    "min_natural_alcohol": 10,
+    "min_must_weight": null,
+    "min_total_alcohol": 11,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "10% vol per i rossi;"
+   },
+   {
+    "term": "Vino della Ciociaria",
+    "min_natural_alcohol": null,
+    "min_must_weight": null,
+    "min_total_alcohol": 12,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "l'utilizzazione della dicitura «Vino della Ciociaria» per quel vino che presenta, all'immissione al consumo, le seguenti caratteristiche: titolo alcolometrico volumico totale minimo 12,00% vol."
+   },
+   {
+    "term": "Frusinate passito",
+    "min_natural_alcohol": 16,
+    "min_must_weight": {
+     "value": 272,
+     "unit": "g/l sugar"
+    },
+    "min_total_alcohol": 16,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "16% vol per i passiti. ... fino a raggiungere un contenuto zuccherino minimo di 272 grammi/litro."
+   }
+  ],
+  "notes": "Frusinate bianco, rosso and rosato also exist as frizzante; rosso also as novello. Ladder src entries with '...' join separate passages. 'Vino della Ciociaria' is an optional label wording tied only to 12% total alcohol. Passito 272 g/l is the minimum sugar content reached by drying the grapes."
+ },
+ {
+  "id": "it-gabiano",
+  "wines": [
+   {
+    "name": "Gabiano",
+    "name_en": "Red",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "from intense ruby red to garnet red with ageing",
+    "nose": "vinous, characteristic",
+    "palate": "dry, harmonious, of right body",
+    "src": "colore: dal rosso rubino intensoal rosso granato con l’invecchiamento; - profumo: vinoso, caratteristico; - sapore: asciutto, armonico di giusto corpo;"
+   },
+   {
+    "name": "Gabiano riserva",
+    "name_en": "Red, Riserva",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "intense ruby red with garnet tints with ageing",
+    "nose": "characteristic, intense, ethereal",
+    "palate": "dry, full-bodied, harmonious, velvety",
+    "src": "colore: rosso rubino intenso con riflessi granata con l’invecchiamento; - profumo: caratteristico, intenso, etereo; - sapore: asciutto, di corpo, armonico, vellutato;"
+   }
+  ],
+  "summary": "Gabiano is a Barbera-based red, intense ruby turning garnet, vinous and dry with harmonious, medium body; the Riserva, aged at least two years, is intense and ethereal on the nose, full-bodied and velvety.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "Gabiano (red)",
+    "grapes": [
+     {
+      "name": "Barbera",
+      "min": 90,
+      "max": 95,
+      "role": null
+     },
+     {
+      "name": "Freisa e Grignolino",
+      "min": 5,
+      "max": 10,
+      "role": null
+     }
+    ],
+    "others": "Freisa and Grignolino, alone or together, 5 to 10%",
+    "basis": "vineyard",
+    "src": "vigneti aventi in ambito aziendale la seguente composizione ampelografica: - Barbera dal 90 al 95% - Freisa e Grignolino da soli o congiuntamente dal 5 al 10%."
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Gabiano",
+    "min_natural_alcohol": 11.5,
+    "min_must_weight": null,
+    "min_total_alcohol": 12,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Le uve destinate alla vinificazione devono assicurare un titolo alcolometrico volumico naturale minimo di 11,50% vol."
+   },
+   {
+    "term": "Riserva",
+    "min_natural_alcohol": 12,
+    "min_must_weight": null,
+    "min_total_alcohol": 12.5,
+    "min_ageing_months": 24,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": "1 January following the harvest year",
+    "release": null,
+    "src": "ottenuto da uve aventi un titolo alcolometrico volumico naturale minimo di 12,00% vol. qualora venga sottoposto ad un periodo minimo di invecchiamento di almeno due 2 anni a decorrere dal 1° Gennaio successivo all’annata di produzione delle uve"
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "it-galatina",
+  "wines": [
+   {
+    "name": "“Galatina” bianco / bianco frizzante",
+    "name_en": "White (still or semi-sparkling)",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "pale straw yellow, also with greenish tints",
+    "nose": "delicate, pleasantly fruity",
+    "palate": "dry, characteristic, lively; still or frizzante",
+    "src": "colore: giallo paglierino tenue, anche con riflessi verdolini; profumo: delicato, gradevolmente fruttato; sapore: secco, caratteristico vivace, tranquillo o frizzante;"
+   },
+   {
+    "name": "“Galatina” Chardonnay",
+    "name_en": "Chardonnay",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow",
+    "nose": "delicate, pleasant",
+    "palate": "dry, good structure",
+    "src": "colore: giallo paglierino; profumo: delicato, gradevole; sapore: secco, di buona struttura;"
+   },
+   {
+    "name": "“Galatina” rosato / rosato frizzante",
+    "name_en": "Rosé (still or semi-sparkling)",
+    "colour": "rose",
+    "kind": "still",
+    "appearance": "pink tending to pale cerasuolo",
+    "nose": "slightly vinous, fruity, fairly persistent",
+    "palate": "dry and velvety, characteristic; still or frizzante",
+    "src": "colore: rosato tendente al cerasuolo tenue; profumo: leggermente vinoso, fruttato, giustamente persistente; sapore: asciutto e vellutato, caratteristico, tranquillo o frizzante;"
+   },
+   {
+    "name": "“Galatina” rosso",
+    "name_en": "Red",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby red, more or less intense, with possible brick-red tints if aged",
+    "nose": "vinous, characteristic, pleasant, intense",
+    "palate": "dry, full, robust, velvety, warm, harmonious",
+    "src": "colore: rosso rubino più o meno intenso con eventuali riflessi tendenti al rosso mattone, se invecchiato; profumo: vinoso, caratteristico, gradevole, intenso; sapore: asciutto, pieno, robusto, vellutato, caldo, armonico;"
+   },
+   {
+    "name": "“Galatina” Negroamaro",
+    "name_en": "Negroamaro",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby red, more or less intense, with possible brick-red tints if aged",
+    "nose": "characteristic, pleasant, intense",
+    "palate": "dry, full, elegant, harmonious",
+    "src": "profumo: caratteristico, gradevole, intenso; sapore: asciutto, pieno, elegante, armonico;"
+   },
+   {
+    "name": "“Galatina” Negroamaro riserva",
+    "name_en": "Negroamaro Riserva",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby red, more or less intense, with possible brick-red tints",
+    "nose": "vinous, characteristic, pleasant, intense",
+    "palate": "dry, full, robust, velvety, warm, harmonious",
+    "src": "“Galatina” Negroamaro riserva colore: rosso rubino più o meno intenso con eventuali riflessi rosso mattone; profumo: vinoso, caratteristico, gradevole, intenso; sapore: asciutto, pieno, robusto, vellutato, caldo, armonico;"
+   },
+   {
+    "name": "“Galatina” rosso novello",
+    "name_en": "Red, Novello",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby red, more or less intense",
+    "nose": "vinous, characteristic, pleasant, intense",
+    "palate": "dry, full, harmonious, fruity, sometimes lively",
+    "src": "“Galatina” rosso novello colore: rosso rubino più o meno intenso; profumo: vinoso, caratteristico, gradevole, intenso; sapore: asciutto, pieno, armonico, fruttato, talvolta vivace;"
+   }
+  ],
+  "summary": "Galatina whites are pale straw, delicate and fruity, dry and lively; rosés pale cerasuolo, dry and velvety; the Negroamaro-based reds ruby with brick tints when aged, vinous, full, warm and harmonious, with a Riserva aged two years.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "“Galatina” bianco (also frizzante)",
+    "grapes": [
+     {
+      "name": "Chardonnay",
+      "min": 55,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": "other non-aromatic white varieties recommended and/or authorised for the province of Lecce, alone or together, up to 45%",
+    "basis": "vineyard",
+    "src": "“Galatina” bianco (anche nella tipologia frizzante): Chardonnay minimo 55%. Possono concorrere la produzione di detto vino altri vitigni a bacca bianca, non aromatici, accomandati e/o autorizzati per la provincia di Lecce, da soli o congiuntamente sino ad un massimo del 45%"
+   },
+   {
+    "wine": "“Galatina” Chardonnay",
+    "grapes": [
+     {
+      "name": "Chardonnay",
+      "min": 85,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": "other non-aromatic white varieties recommended and/or authorised for the province of Lecce, alone or together, up to 15%",
+    "basis": "vineyard",
+    "src": "“Galatina” Chardonnay: Chardonnay minimo 85%. Possono concorrere alla produzione di detto vino altri vitigni a bacca bianca, non aromatici, raccomandati e/o autorizzati per la provincia di Lecce, da soli o congiuntamente sino ad un massimo del 15%."
+   },
+   {
+    "wine": "“Galatina” rosso (also novello) and rosato (also frizzante)",
+    "grapes": [
+     {
+      "name": "Negroamaro",
+      "min": 65,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": "other non-aromatic red varieties recommended and/or authorised for the province of Lecce, alone or together, up to 35%",
+    "basis": "vineyard",
+    "src": "“Galatina” rosso (anche nella tipologia novello) e “Galatina rosato” (anche nella tipologia frizzante): Negroamaro minimo 65%. Possono concorrere alla produzione di detti vini altri vitigni a bacca rossa, non aromatici, raccomandati e/o autorizzati per la provincia di Lecce"
+   },
+   {
+    "wine": "“Galatina” Negroamaro",
+    "grapes": [
+     {
+      "name": "Negroamaro",
+      "min": 85,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": "other non-aromatic red varieties recommended and/or authorised for the province of Lecce, alone or together, up to 15%",
+    "basis": "vineyard",
+    "src": "“Galatina” Negroamaro: Negroamaro minimo 85%. Possono concorrere alla produzione di detto vino altri vitigni a bacca rossa, non aromatici, raccomandati e/o autorizzati per la provincia di Lecce, da soli o congiuntamente, sino ad un massimo del 15%."
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Galatina bianco / Chardonnay",
+    "min_natural_alcohol": 10.5,
+    "min_must_weight": null,
+    "min_total_alcohol": 11,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "“Galatina” bianco 10,50% vol. “Galatina” Chardonnay 10,50% vol."
+   },
+   {
+    "term": "Galatina rosato",
+    "min_natural_alcohol": 11.5,
+    "min_must_weight": null,
+    "min_total_alcohol": 11.5,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "“Galatina” rosso e rosato 11,50% vol."
+   },
+   {
+    "term": "Galatina rosso / Negroamaro",
+    "min_natural_alcohol": 11.5,
+    "min_must_weight": null,
+    "min_total_alcohol": 12,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "“Galatina” rosso e rosato 11,50% vol. “Galatina” Negroamaro 11,50% vol."
+   },
+   {
+    "term": "Negroamaro riserva",
+    "min_natural_alcohol": 12.5,
+    "min_must_weight": null,
+    "min_total_alcohol": 12.5,
+    "min_ageing_months": 24,
+    "wood_months": 6,
+    "bottle_months": null,
+    "counted_from": "1 December of the harvest year",
+    "release": null,
+    "src": "ottenuto da uve che assicurino un titolo alcolometrico volumico naturale minimo di: 12,50% vol dopo un periodo di invecchiamento minimo di: due anni di cui almeno sei mesi in botti di legno a partire dal 1° dicembre dell’annata di produzione delle uve"
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "it-galluccio",
+  "wines": [
+   {
+    "name": "“Galluccio” bianco",
+    "name_en": "White",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow, more or less intense",
+    "nose": "delicate, fruity, characteristic",
+    "palate": "dry, fresh, harmonious",
+    "src": "“Galluccio” bianco colore: giallo paglierino più o meno intenso; profumo: delicato, fruttato, caratteristico; sapore: secco, fresco, armonico;"
+   },
+   {
+    "name": "“Galluccio” rosso",
+    "name_en": "Red",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby red, more or less intense, tending to garnet with ageing",
+    "nose": "pleasant, delicate, characteristic",
+    "palate": "dry, fresh, harmonious",
+    "src": "colore: rosso rubino più o meno intenso, tendente al granata con l’invecchiamento; profumo: gradevole, delicato, caratteristico; sapore: asciutto, fresco, armonico;"
+   },
+   {
+    "name": "“Galluccio” rosato",
+    "name_en": "Rosé",
+    "colour": "rose",
+    "kind": "still",
+    "appearance": "pink, more or less intense",
+    "nose": "delicate, fruity, characteristic",
+    "palate": "dry, fresh, harmonious",
+    "src": "“Galluccio” rosato colore: rosa più o meno intenso; profumo: delicato, fruttato, caratteristico; sapore: secco, fresco, armonico;"
+   }
+  ],
+  "summary": "Galluccio offers a Falanghina-based white, straw yellow, delicate and fruity, dry and fresh; Aglianico-based rosé and red, the red ruby turning garnet, delicate and fresh, with a Riserva aged two years, one in wood.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "“Galluccio” bianco",
+    "grapes": [
+     {
+      "name": "Falanghina",
+      "min": 70,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": "other non-aromatic white varieties, suitable and/or under observation, admitted in the province of Caserta, alone or together, up to 30%",
+    "basis": "vineyard",
+    "src": "“Galluccio” bianco Falanghina minimo 70% Possono concorrere alla produzione di detto vino, da soli o congiuntamente, altri vitigni a bacca bianca, non aromatici, idonei e/o in osservazione, ammessi alla coltivazione nella Provincia di Caserta, fino ad un massimo del 30%."
+   },
+   {
+    "wine": "“Galluccio” rosso e rosato",
+    "grapes": [
+     {
+      "name": "Aglianico",
+      "min": 70,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": "other non-aromatic red varieties, suitable and/or under observation, admitted in the province of Caserta, alone or together, up to 30%",
+    "basis": "vineyard",
+    "src": "“Galluccio” rosso e rosato Aglianico minimo 70% Possono concorrere alla produzione di detti vini, da soli o congiuntamente, altri vitigni a bacca rossa, non aromatici, idonei e/o in osservazione, ammessi alla coltivazione nella provincia di Caserta, fino ad un massimo del 30%."
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Galluccio bianco / rosato",
+    "min_natural_alcohol": null,
+    "min_must_weight": null,
+    "min_total_alcohol": 11,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "titolo alcolometrico volumico totale minimo: 11,00% vol;"
+   },
+   {
+    "term": "Galluccio rosso",
+    "min_natural_alcohol": null,
+    "min_must_weight": null,
+    "min_total_alcohol": 11.5,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": "not before 1 June of the year following the harvest",
+    "src": "Il vino a DOC “Galluccio rosso” non può essere immesso al consumo prima del 1° giugno dell’anno successivo all’annata di produzione delle uve."
+   },
+   {
+    "term": "Riserva (red)",
+    "min_natural_alcohol": 11.5,
+    "min_must_weight": null,
+    "min_total_alcohol": 12,
+    "min_ageing_months": 24,
+    "wood_months": 12,
+    "bottle_months": null,
+    "counted_from": "1 November of the harvest year",
+    "release": null,
+    "src": "uve che assicurino un titolo alcolometrico volumico naturale minimo di 11,50% vol., immesso al consumo con un titolo alcolometrico volumico totale minimo di 12,00% vol., dopo un periodo di invecchiamento non inferiore a due anni, di cui uno in botte di legno a decorrere dal 1° novembre"
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "it-gambellara",
+  "wines": [
+   {
+    "name": "«Gambellara»",
+    "name_en": "White",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "from straw yellow to light golden",
+    "nose": "slightly vinous, with pronounced, characteristic perfume",
+    "palate": "dry or sometimes off-dry, delicately bitterish, medium body, harmonious, velvety, possibly with a perception of wood",
+    "src": "- colore: da paglierino a dorato chiaro; - odore: leggermente vinoso, con profumo accentuato, caratteristico; - sapore: asciutto o talvolta abboccato, delicatamente amarognolo, di medio corpo, armonico, vellutato, con eventuale percezione di legno"
+   },
+   {
+    "name": "«Gambellara» spumante",
+    "name_en": "Sparkling",
+    "colour": "white",
+    "kind": "sparkling",
+    "appearance": "fine, persistent mousse; bright straw yellow, more or less intense",
+    "nose": "pleasant, characteristic",
+    "palate": "fresh, fine; from extra brut to dry",
+    "src": "- spuma: fine e persistente - colore: giallo paglierino brillante più o meno intenso - odore: gradevole, caratteristico; - sapore: fresco, fine, da extrabrut a dry;"
+   },
+   {
+    "name": "«Gambellara» Classico Vin Santo",
+    "name_en": "Vin Santo (sweet, dried-grape)",
+    "colour": "white",
+    "kind": "dried-grape",
+    "appearance": "amber yellow, more or less deep",
+    "nose": "intense, typical perfume, possible hints of vanilla",
+    "palate": "sweet, harmonious, velvety, typical, possibly with a perception of wood",
+    "src": "- colore: giallo ambrato più o meno carico; - odore: profumo intenso, tipico, eventuali sfumature di vaniglia; - sapore: dolce, armonico, vellutato, tipico, con eventuale percezione di legno;"
+   }
+  ],
+  "summary": "Gambellara is a Garganega white, straw to light gold, slightly vinous, dry or off-dry with a delicate bitterish note and medium, velvety body; there is a fresh spumante and an amber, sweet Classico Vin Santo aged two years.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "«Gambellara» (also superiore), Classico, Classico Vin Santo",
+    "grapes": [
+     {
+      "name": "Garganega",
+      "min": 80,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Pinot Bianco, Chardonnay e Trebbiano di Soave (nostrano)",
+      "min": null,
+      "max": 20,
+      "role": null
+     }
+    ],
+    "others": "Pinot Bianco, Chardonnay and Trebbiano di Soave (nostrano) present in the vineyards up to 20%",
+    "basis": "vineyard",
+    "src": "-Garganega minimo 80%; ... -Pinot Bianco, Chardonnay e Trebbiano di Soave (nostrano) presenti nei vigneti fino ad un massimo del 20%."
+   },
+   {
+    "wine": "«Gambellara» Spumante",
+    "grapes": [
+     {
+      "name": "Garganega",
+      "min": 80,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Pinot Bianco, Chardonnay, Trebbiano di Soave (nostrano) e Durella",
+      "min": null,
+      "max": 20,
+      "role": null
+     }
+    ],
+    "others": "Pinot Bianco, Chardonnay, Trebbiano di Soave (nostrano) and Durella present in the vineyards up to 20%",
+    "basis": "vineyard",
+    "src": "«Gambellara» Spumante ... -Garganega minimo 80%; ... -Pinot Bianco, Chardonnay, Trebbiano di Soave (nostrano) e Durella presenti nei vigneti fino ad un massimo del 20%."
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Gambellara",
+    "min_natural_alcohol": null,
+    "min_must_weight": null,
+    "min_total_alcohol": 10.5,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "titolo alcolometrico volumico totale minimo: 10,50% vol"
+   },
+   {
+    "term": "Classico",
+    "min_natural_alcohol": null,
+    "min_must_weight": null,
+    "min_total_alcohol": 11.5,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "11,50% vol per il «Gambellara» classico"
+   },
+   {
+    "term": "Superiore",
+    "min_natural_alcohol": null,
+    "min_must_weight": null,
+    "min_total_alcohol": 12,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "12,00% vol per il «Gambellara» superiore;"
+   },
+   {
+    "term": "Classico Vin Santo",
+    "min_natural_alcohol": 16,
+    "min_must_weight": null,
+    "min_total_alcohol": 16,
+    "min_ageing_months": 24,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": "1 January following the harvest year",
+    "release": null,
+    "src": "appassimento, fino a portarle a un titolo alcolometrico volumico naturale minimo non inferiore al 16,00% vol. ... non potrà essere immesso al consumo se non dopo aver subito un periodo di invecchiamento di due anni a partire dal 1° gennaio successivo"
+   }
+  ],
+  "notes": "Vin Santo min natural alcohol 16% refers to the grapes after drying. Spumante (11% total) omitted from ladder as a style, not a level."
+ },
+ {
+  "id": "it-garda",
+  "wines": [
+   {
+    "name": "«Garda» Bianco",
+    "name_en": "White",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow, more or less intense, sometimes tending to greenish yellow",
+    "nose": "delicate, fine, with scents of white flowers and/or white-fleshed fruit",
+    "palate": "dry to off-dry, harmonious, full, of white-fleshed fruit",
+    "src": "- colore: giallo paglierino più o meno intenso, tendente talvolta al giallo verdolino; - odore: delicato, fine, con profumi di fiori bianchi e/o frutta a polpa bianca; - sapore: da secco ad abboccato, armonico, pieno, di frutta a polpa bianca"
+   },
+   {
+    "name": "«Garda» Garganega",
+    "name_en": "Garganega",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow, sometimes tending to greenish yellow",
+    "nose": "fine, with hints of white-fleshed fruit",
+    "palate": "fresh, harmonious, dry to off-dry",
+    "src": "- colore: giallo paglierino, talvolta tendente al giallo verdolino; - odore: fine, con sentori di frutta a polpa bianca; - sapore: fresco, armonico, da secco ad abboccato;"
+   },
+   {
+    "name": "«Garda» Pinot Bianco",
+    "name_en": "Pinot Bianco",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow, more or less intense",
+    "nose": "pleasant, with hints of white-fleshed fruit, sometimes also aromatic herbs",
+    "palate": "fresh, savoury, harmonious, dry to off-dry",
+    "src": "- odore: gradevole, con sentori di frutta a polpa bianca, talvolta anche di erbe aromatiche; - sapore: fresco, sapido, armonico, da secco ad abboccato;"
+   },
+   {
+    "name": "«Garda» Pinot Grigio o Pinot Grigio rosato o Pinot grigio ramato",
+    "name_en": "Pinot Grigio (incl. rosato/ramato)",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow, sometimes coppery or slightly pink",
+    "nose": "pleasant, fine, with hints of white-fleshed fruit",
+    "palate": "fresh, harmonious, dry to off-dry",
+    "src": "- colore: giallo paglierino, talvolta ramato o leggermente rosa; - odore: gradevole, fine, con sentori di frutta a polpa bianca; - sapore: fresco, armonico da secco ad abboccato;"
+   },
+   {
+    "name": "«Garda» Chardonnay",
+    "name_en": "Chardonnay",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow, more or less intense",
+    "nose": "pleasant, with a hint of white flowers and exotic fruit",
+    "palate": "fresh, savoury, harmonious, dry to off-dry",
+    "src": "- odore: gradevole, con sentore di fiori bianchi e frutta esotica; - sapore: fresco, sapido, armonico, da secco ad abboccato;"
+   },
+   {
+    "name": "«Garda» Riesling",
+    "name_en": "Riesling",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow, more or less intense",
+    "nose": "pleasant, fine, with citrus hints, sometimes also aromatic herbs",
+    "palate": "fresh, harmonious, persistent, dry to off-dry",
+    "src": "- odore: gradevole, fine, con sentori agrumati, talvolta anche di erbe aromatiche; - sapore: fresco, armonico, persistente, da secco ad abboccato;"
+   },
+   {
+    "name": "«Garda» Cortese",
+    "name_en": "Cortese",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow, more or less intense",
+    "nose": "fine, with hints of white-fleshed fruit",
+    "palate": "fresh, balanced, dry to off-dry",
+    "src": "«Garda» Cortese: - colore: giallo paglierino più o meno intenso; - odore: fine, con sentori di frutta a polpa bianca; - sapore: fresco, equilibrato, da secco ad abboccato;"
+   },
+   {
+    "name": "«Garda» Sauvignon",
+    "name_en": "Sauvignon",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow, more or less intense",
+    "nose": "delicate, slightly aromatic",
+    "palate": "intense, savoury, dry to off-dry",
+    "src": "- odore: delicato, leggermente aromatico; - sapore: intenso, sapido, da secco ad abboccato;"
+   },
+   {
+    "name": "«Garda» Müller-Thurgau",
+    "name_en": "Müller-Thurgau",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow with greenish tints",
+    "nose": "delicate, lightly aromatic, fruity",
+    "palate": "dry to off-dry, fresh, harmonious",
+    "src": "- odore: delicato lievemente aromatico, fruttato; - sapore: da secco ad abboccato, fresco, armonico;"
+   },
+   {
+    "name": "«Garda» Bianco Passito",
+    "name_en": "White Passito",
+    "colour": "white",
+    "kind": "dried-grape",
+    "appearance": "golden yellow, more or less intense",
+    "nose": "intense, with hints of dried white fruit characteristic of partial drying",
+    "palate": "dry to sweet, harmonious, persistent, sometimes slightly aromatic",
+    "src": "- colore: giallo dorato, più o meno intenso; - odore: intenso, con sentori di frutta bianca essiccata caratteristici del parziale appassimento; - sapore: da secco a dolce, armonico, persistente, talvolta leggermente aromatico;"
+   },
+   {
+    "name": "«Garda» Rosso",
+    "name_en": "Red",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby red, more or less intense",
+    "nose": "vinous, with scents of red-fruit jam",
+    "palate": "harmonious, moderately tart, dry to off-dry",
+    "src": "- odore: vinoso, con profumi di confettura di frutti rossi; - sapore: armonico, moderatamente acidulo, da secco ad abboccato;"
+   },
+   {
+    "name": "«Garda» Cabernet",
+    "name_en": "Cabernet",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby red, more or less intense",
+    "nose": "vinous, with scents of red-fleshed fruit, sometimes slightly herbaceous",
+    "palate": "harmonious, sometimes slightly tannic, dry to off-dry",
+    "src": "- odore: vinoso, con profumi di frutti a polpa rossa, talvolta leggermente erbaceo; - sapore: armonico, talvolta leggermente tannico, da secco ad abboccato;"
+   },
+   {
+    "name": "«Garda» Cabernet Sauvignon",
+    "name_en": "Cabernet Sauvignon",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby red, more or less intense",
+    "nose": "intense, with scents of red-fleshed fruit, sometimes slightly spicy with possible vegetal notes",
+    "palate": "harmonious, sometimes slightly tannic, dry to off-dry",
+    "src": "- odore: intenso, con profumi di frutti a polpa rossa, talvolta leggermente speziato con possibili note vegetali;"
+   },
+   {
+    "name": "«Garda» Merlot",
+    "name_en": "Merlot",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby red, sometimes intense",
+    "nose": "vinous, with scents of red-fruit jam",
+    "palate": "full, harmonious, dry to off-dry",
+    "src": "- colore: rosso rubino talvolta intenso; - odore: vinoso, con profumi di confetture di frutti rossi; - sapore: pieno, armonico, da secco ad abboccato;"
+   },
+   {
+    "name": "«Garda» Rebo",
+    "name_en": "Rebo",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "from red to ruby red, sometimes with violet tints",
+    "nose": "fine, characteristic",
+    "palate": "dry to off-dry, harmonious",
+    "src": "- colore: da rosso a rosso rubino, talvolta con riflessi violacei; - odore: fine, caratteristico; - sapore: da secco ad abboccato, armonico;"
+   },
+   {
+    "name": "«Garda» Pinot Nero",
+    "name_en": "Pinot Nero",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby red, sometimes light, with possible orange hues",
+    "nose": "fine, with scents of small woodland berries, sometimes also spicy",
+    "palate": "dry, harmonious and persistent",
+    "src": "- colore: rosso rubino, talvolta scarico, con possibili tonalità aranciate; - odore: fine, con profumi di piccoli frutti di bosco, talvolta anche speziato; - sapore: secco, armonico e persistente;"
+   },
+   {
+    "name": "«Garda» Marzemino",
+    "name_en": "Marzemino",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby red, more or less intense",
+    "nose": "intense, with scents of red-fruit jam, sometimes also spicy",
+    "palate": "harmonious, persistent, dry to off-dry",
+    "src": "- odore: intenso, con profumi di confetture di frutti rossi, talvolta anche speziato; - sapore: armonico, persistente, da secco ad abboccato;"
+   },
+   {
+    "name": "«Garda» Corvina",
+    "name_en": "Corvina",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby red, more or less intense",
+    "nose": "delicate, with scents of red-fruit jam",
+    "palate": "harmonious and balanced, dry to off-dry",
+    "src": "- odore: delicato, con profumi di confettura di frutti rossi; ... - sapore: armonico ed equilibrato, da secco ad abboccato;"
+   },
+   {
+    "name": "«Garda» Rosso Passito",
+    "name_en": "Red Passito",
+    "colour": "red",
+    "kind": "dried-grape",
+    "appearance": "ruby red, sometimes with garnet tints",
+    "nose": "intense, with characteristic hints of dried red fruit, sometimes spicy",
+    "palate": "dry to sweet, pleasant, velvety, harmonious and full-bodied",
+    "src": "- colore: rosso rubino talvolta con riflessi granati; - odore: intenso, con sentori caratteristici di frutta rossa essiccata talvolta speziato; - sapore: da secco a dolce, piacevole, vellutato, armonico e di corpo;"
+   },
+   {
+    "name": "«Garda» Bianco spumante",
+    "name_en": "Sparkling white",
+    "colour": "white",
+    "kind": "sparkling",
+    "appearance": "fine, persistent mousse; straw yellow, more or less intense, sometimes tending to greenish",
+    "nose": "fragrant, with fruity hints of apple/pear when made sparkling by the Charmat method",
+    "palate": "brut nature to demi-sec, fresh, harmonious",
+    "src": "- odore: fragrante, con sentori fruttati di mela/pera quando è spumantizzato col metodo Charmat; - sapore: da brut nature a demi-sec, fresco, armonico;"
+   },
+   {
+    "name": "«Garda» Pinot Grigio o Pinot Grigio rosato o Pinot grigio ramato spumante",
+    "name_en": "Sparkling Pinot Grigio",
+    "colour": "white",
+    "kind": "sparkling",
+    "appearance": "fine, persistent mousse; straw yellow, sometimes coppery or slightly pink",
+    "nose": "fine, broad, persistent",
+    "palate": "brut nature to demi-sec, fresh, harmonious",
+    "src": "- odore: fine, ampio, persistente; - sapore: da brut nature a demi-sec, fresco, armonico;"
+   },
+   {
+    "name": "«Garda» Rosé spumante",
+    "name_en": "Sparkling rosé",
+    "colour": "rose",
+    "kind": "sparkling",
+    "appearance": "fine, persistent mousse; pink, more or less intense",
+    "nose": "delicate, with hints sometimes of citrus and small red fruits",
+    "palate": "brut nature to demi-sec, fresh, harmonious",
+    "src": "- odore: delicato con sentori talvolta agrumati e di piccoli frutti rossi; - sapore: da brut nature a demi-sec, fresco, armonico;"
+   },
+   {
+    "name": "«Garda» Bianco spumante di qualità (metodo classico)",
+    "name_en": "Classic-method sparkling white",
+    "colour": "white",
+    "kind": "sparkling",
+    "appearance": "fine, persistent mousse; straw yellow, more or less intense",
+    "nose": "bouquet typical of bottle fermentation, fine, broad and persistent",
+    "palate": "brut nature to extra dry, savoury, good structure, fresh, harmonious",
+    "src": "- odore: bouquet proprio della fermentazione in bottiglia, fine, ampio e persistente; - sapore: da brut nature a extra dry, sapido, di buona struttura, fresco, armonico;"
+   },
+   {
+    "name": "«Garda» Pinot Grigio spumante di qualità (metodo classico)",
+    "name_en": "Classic-method sparkling Pinot Grigio",
+    "colour": "white",
+    "kind": "sparkling",
+    "appearance": "fine, persistent mousse; straw yellow, sometimes coppery or slightly pink",
+    "nose": "typical of bottle fermentation, fine, broad, persistent",
+    "palate": "brut nature to demi-sec, fresh, harmonious",
+    "src": "- odore: proprio della fermentazione in bottiglia, fine, ampio, persistente;"
+   },
+   {
+    "name": "«Garda» Rosé spumante di qualità (metodo classico)",
+    "name_en": "Classic-method sparkling rosé",
+    "colour": "rose",
+    "kind": "sparkling",
+    "appearance": "fine, persistent mousse; pink, more or less intense",
+    "nose": "fine, broad bouquet characteristic of bottle fermentation",
+    "palate": "brut nature to extra dry, savoury, good structure and fresh",
+    "src": "- odore: bouquet fine, ampio, caratteristico della fermentazione in bottiglia; - sapore: da brut nature a extra dry, sapido, di buona struttura e fresco;"
+   },
+   {
+    "name": "«Garda» Bianco frizzante",
+    "name_en": "Semi-sparkling white",
+    "colour": "white",
+    "kind": "semi-sparkling",
+    "appearance": "fine, evanescent mousse; straw yellow, more or less intense, sometimes tending to greenish yellow",
+    "nose": "fine, with hints of exotic fruit and sometimes white-fleshed fruit",
+    "palate": "dry to medium-sweet, harmonious",
+    "src": "- odore: fine, con sentori di frutta esotica e talvolta a polpa bianca; - sapore: da secco ad amabile, armonico;"
+   },
+   {
+    "name": "«Garda» Garganega frizzante",
+    "name_en": "Semi-sparkling Garganega",
+    "colour": "white",
+    "kind": "semi-sparkling",
+    "appearance": "fine, evanescent mousse; straw yellow, more or less intense, sometimes tending to greenish yellow",
+    "nose": "fine, with hints of exotic fruit",
+    "palate": "dry to medium-sweet, harmonious, savoury",
+    "src": "- odore: fine, con sentori di frutta esotica; - sapore: da secco ad amabile, armonico, sapido;"
+   },
+   {
+    "name": "«Garda» Garganega spumante",
+    "name_en": "Sparkling Garganega",
+    "colour": "white",
+    "kind": "sparkling",
+    "appearance": "fine, persistent mousse; straw yellow, more or less intense",
+    "nose": "characteristic, fine",
+    "palate": "brut nature to demi-sec, fresh, harmonious",
+    "src": "«Garda» Garganega spumante: - spuma: fine, persistente; - colore: giallo paglierino più o meno intenso; - odore: caratteristico, fine;"
+   },
+   {
+    "name": "«Garda» Pinot Grigio o Pinot Grigio rosato o Pinot grigio ramato frizzante",
+    "name_en": "Semi-sparkling Pinot Grigio",
+    "colour": "white",
+    "kind": "semi-sparkling",
+    "appearance": "fine, evanescent mousse; straw yellow, sometimes coppery or slightly pink",
+    "nose": "fine, with hints of white flowers",
+    "palate": "dry to medium-sweet, fresh, harmonious, savoury",
+    "src": "- odore: fine, con sentori di fiori bianchi; ... - sapore: da secco ad amabile, fresco, armonico, sapido;"
+   },
+   {
+    "name": "«Garda» Chardonnay spumante",
+    "name_en": "Sparkling Chardonnay",
+    "colour": "white",
+    "kind": "sparkling",
+    "appearance": "fine, persistent mousse; straw yellow, more or less intense",
+    "nose": "characteristic, fine",
+    "palate": "brut nature to demi-sec, fresh, harmonious",
+    "src": "«Garda» Chardonnay spumante: - spuma: fine, persistente;"
+   },
+   {
+    "name": "«Garda» Chardonnay frizzante",
+    "name_en": "Semi-sparkling Chardonnay",
+    "colour": "white",
+    "kind": "semi-sparkling",
+    "appearance": "fine, evanescent mousse; straw yellow, more or less intense",
+    "nose": "fine, with hints of white flowers and white-fleshed fruit",
+    "palate": "dry to medium-sweet, fresh, harmonious, savoury",
+    "src": "- odore: fine, con sentori di fiori bianchi e frutta a polpa bianca; - sapore: da secco ad amabile, fresco, armonico, sapido;"
+   },
+   {
+    "name": "«Garda» Müller-Thurgau frizzante",
+    "name_en": "Semi-sparkling Müller-Thurgau",
+    "colour": "white",
+    "kind": "semi-sparkling",
+    "appearance": "fine, evanescent mousse; straw yellow with greenish tints",
+    "nose": "fine, lightly aromatic",
+    "palate": "dry to medium-sweet, fresh",
+    "src": "- odore: fine, lievemente aromatico; - sapore: da secco ad amabile, fresco;"
+   }
+  ],
+  "summary": "Garda spans fresh, harmonious varietal whites and reds, mostly dry to off-dry, with white-fleshed fruit, flowers or red-fruit jam; plus dried-grape passiti, frizzanti, and sparkling wines including classic-method (Crémant-eligible) spumante.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "varietal wines (Garganega, Pinot bianco, Pinot grigio, Chardonnay, Riesling, Cortese, Sauvignon, Müller Thurgau, Cabernet, Cabernet Sauvignon, Merlot, Pinot nero, Marzemino, Corvina, Rebo)",
+    "grapes": [
+     {
+      "name": "the named variety",
+      "min": 85,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": "other varieties of similar berry colour suitable in Lombardy and the province of Verona, up to 15%",
+    "basis": "vineyard",
+    "src": "è riservata ai vini ottenuti in ambito aziendale dalle uve dei vigneti costituiti per almeno l’85% dai corrispondenti vitigni. Possono concorrere alla produzione di detti vini inoltre, le uve provenienti da altri vitigni a bacca di colore analogo"
+   },
+   {
+    "wine": "two-variety labelled wines",
+    "grapes": [
+     {
+      "name": "the two named varieties",
+      "min": 100,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": "the minor variety must exceed 15% of the total",
+    "basis": "blend",
+    "src": "il vino derivi esclusivamente da uve prodotte dai vitigni ai quali si vuole fare riferimento; ... il quantitativo di uva prodotta per il vitigno presente nella misura minore deve essere comunque superiore al 15% del totale."
+   },
+   {
+    "wine": "«Garda» bianco (also spumante, frizzante, passito)",
+    "grapes": [
+     {
+      "name": "Garganega e/o Trebbiano (Trebbiano di Soave e/o Trebbiano Toscano) e/o Chardonnay e/o Pinot grigio e/o Cortese (Bianca Fernanda) e/o Tocai friulano",
+      "min": 50,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": "remainder: non-aromatic white varieties and/or black varieties vinified white, suitable in Lombardy and the province of Verona",
+    "basis": "vineyard",
+    "src": "Garganega e/o Trebbiano (Trebbiano di Soave e/o Trebbiano Toscano) e/o Chardonnay e/o Pinot grigio e/o Cortese (Bianca Fernanda) e/o Tocai friulano, da soli o congiuntamente per almeno il 50%."
+   },
+   {
+    "wine": "«Garda» rosso e rosato o rosé",
+    "grapes": [
+     {
+      "name": "Corvina e/o Corvinone e/o Merlot e/o Cabernet sauvignon e/o Cabernet franc e/o Carmenère e/o Pinot nero",
+      "min": 50,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": "remainder: non-aromatic black varieties, and non-aromatic white varieties up to 15%, suitable in Lombardy and the province of Verona",
+    "basis": "vineyard",
+    "src": "Corvina e/o Corvinone e/o Merlot e/o Cabernet sauvignon e/o Cabernet franc e/o Carmenère e/o Pinot nero, da soli o congiuntamente per almeno il 50%. ... bacca nera non aromatici e a bacca bianca non aromatici, quest’ultimi fino ad un massimo del 15%"
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Garda bianco / rosso",
+    "min_natural_alcohol": null,
+    "min_must_weight": null,
+    "min_total_alcohol": 10.5,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "titolo alcolometrico volumico totale minimo: 10,50% vol.;"
+   },
+   {
+    "term": "Bianco / Rosso Passito",
+    "min_natural_alcohol": 14,
+    "min_must_weight": null,
+    "min_total_alcohol": 14,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Le uve, al termine dell’appassimento, devono assicurare un titolo alcolometrico volumico naturale minimo di 14,00 % vol. ... titolo alcolometrico volumico totale minimo: 14,00% vol. di cui svolto almeno 12,00% vol.;"
+   },
+   {
+    "term": "Bianco / Rosé spumante di qualità (metodo classico) («Crémant»)",
+    "min_natural_alcohol": null,
+    "min_must_weight": null,
+    "min_total_alcohol": 12,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "possono essere immesse al consumo con il riferimento in etichetta alla menzione qualificata «Crémant»."
+   }
+  ],
+  "notes": "Varietal totals vary (Garganega 9%, most others 10.5-11.5%). Passito grapes cannot be vinified before 15 November. The art6 text is cut off at Müller-Thurgau frizzante. Pinot grigio rosato/ramato treated as white. Crémant rung's 12% comes from the art6 totals for those two types."
+ },
+ {
+  "id": "it-garda-colli-mantovani",
+  "wines": [
+   {
+    "name": "“Garda Colli Mantovani” bianco",
+    "name_en": "White",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "from greenish yellow to golden yellow",
+    "nose": "fresh, harmonious, delicate and characteristic, sometimes floral",
+    "palate": "dry, harmonious, savoury",
+    "src": "- colore: dal giallo verdolino al giallo dorato; - odore: fresco, armonico delicato e caratteristico, talvolta floreale; - sapore: secco, armonico, sapido;"
+   },
+   {
+    "name": "“Garda Colli Mantovani” bianco passito",
+    "name_en": "White Passito",
+    "colour": "white",
+    "kind": "dried-grape",
+    "appearance": "from straw yellow to golden",
+    "nose": "characteristic, harmonious, persistent, fruity",
+    "palate": "sweet, characteristic, harmonious, structured",
+    "src": "- odore: caratteristico, armonico, persistente, fruttato; - sapore: dolce, caratteristico, armonico. di struttura;"
+   },
+   {
+    "name": "“Garda Colli Mantovani” bianco vendemmia tardiva",
+    "name_en": "White, late harvest",
+    "colour": "white",
+    "kind": "late-harvest",
+    "appearance": "from straw yellow to golden",
+    "nose": "characteristic, delicate, persistent, fruity and floral",
+    "palate": "dry to sweet, characteristic, harmonious",
+    "src": "- odore: caratteristico, delicato, persistente, fruttato e floreale; ... - sapore: da secco a dolce, caratteristico, armonico;"
+   },
+   {
+    "name": "“Garda Colli Mantovani” Chiaretto",
+    "name_en": "Chiaretto (rosé)",
+    "colour": "rose",
+    "kind": "still",
+    "appearance": "from light pink to rosé, more or less intense",
+    "nose": "fine, floral and fruity",
+    "palate": "dry, fresh, fine, savoury",
+    "src": "- colore: da rosa chiaro a rosato più o meno intenso; - odore: fine, floreale e fruttato; - sapore: secco, fresco, fine, sapido;"
+   },
+   {
+    "name": "“Garda Colli Mantovani” rosso, anche riserva",
+    "name_en": "Red (also Riserva)",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby red, intense, sometimes garnet with ageing",
+    "nose": "characteristic, from fruity to spicy",
+    "palate": "dry, fine, characteristic, persistent",
+    "src": "- colore: rosso rubino, intenso, talvolta granato con l’invecchiamento; - odore: caratteristico, dal fruttato allo speziato; - sapore: secco, fine, caratteristico, persistente;"
+   },
+   {
+    "name": "“Garda Colli Mantovani” rosso superiore",
+    "name_en": "Red, Superiore",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "intense ruby red, sometimes with garnet tints",
+    "nose": "complex, fruity, sometimes spicy",
+    "palate": "dry, structured, sometimes with a hint of jam",
+    "src": "- colore: rosso rubino intenso, talvolta con riflessi granati - odore: complesso, fruttato, talvolta speziato; - sapore: secco, di struttura, talvolta con sentore di confettura;"
+   }
+  ],
+  "summary": "Garda Colli Mantovani whites are greenish to golden, fresh and sometimes floral, dry and savoury, with sweet passito and late-harvest versions; the Chiaretto is fine and floral; reds are ruby, fruity to spicy and dry, the Superiore structured.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "“Garda Colli Mantovani” bianco (also passito, vendemmia tardiva, riserva)",
+    "grapes": [
+     {
+      "name": "Garganega",
+      "min": null,
+      "max": 40,
+      "role": null
+     },
+     {
+      "name": "Trebbiano (Trebbiano di Soave o Turbiana e/o Trebbiano giallo, e/o Trebbiano toscano) e/o Chardonnay",
+      "min": null,
+      "max": 60,
+      "role": null
+     }
+    ],
+    "others": "other varieties, including aromatic white ones or black ones vinified white, suitable in Lombardy, up to 20%; aromatic varieties max 5%",
+    "basis": "vineyard",
+    "src": "Garganega: massimo: 40% Trebbiano (Trebbiano di Soave o Turbiana e/o Trebbiano giallo, e/o Trebbiano toscano) e/o Chardonnay da soli o congiuntamente fino ad un massimo del 60%"
+   },
+   {
+    "wine": "“Garda Colli Mantovani” rosso (also superiore and riserva), Chiaretto",
+    "grapes": [
+     {
+      "name": "Cabernet (Cabernet franc e/o Cabernet sauvignon e/o Carmenère), Merlot, Rondinella",
+      "min": 85,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": "other non-aromatic black varieties suitable in Lombardy, up to 15%",
+    "basis": null,
+    "src": "Cabernet (Cabernet franc e/o Cabernet sauvignon e/o Carmenère), Merlot, Rondinella da soli o congiuntamente per almeno l’85%. Possono concorrere alla produzione di detto vino le uve provenienti da altri vitigni, a bacca nera non aromatici"
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Garda Colli Mantovani bianco",
+    "min_natural_alcohol": 10.5,
+    "min_must_weight": null,
+    "min_total_alcohol": 11.5,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "titolo alcolometrico volumico totale minino: 11,50% vol; 12% vol per la tipologia riserva;"
+   },
+   {
+    "term": "Garda Colli Mantovani rosso / Chiaretto",
+    "min_natural_alcohol": 11,
+    "min_must_weight": null,
+    "min_total_alcohol": 11.5,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "titolo alcolometrico volumico totale minino: 11,50%; 12,50% vol per la tipologia riserva;"
+   },
+   {
+    "term": "Riserva (white)",
+    "min_natural_alcohol": 10.5,
+    "min_must_weight": null,
+    "min_total_alcohol": 12,
+    "min_ageing_months": 12,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": "1 November of the harvest year",
+    "release": null,
+    "src": "minimo di 1 anno per la tipologia bianco. Il periodo di invecchiamento per i vini di cui sopra, decorre dal 1° novembre dell’anno di produzione delle uve."
+   },
+   {
+    "term": "Riserva (red)",
+    "min_natural_alcohol": 11,
+    "min_must_weight": null,
+    "min_total_alcohol": 12.5,
+    "min_ageing_months": 24,
+    "wood_months": null,
+    "bottle_months": 6,
+    "counted_from": "1 November of the harvest year",
+    "release": null,
+    "src": "devono essere sottoposti ad un periodo di invecchiamento minimo di 2 anni di cui almeno 6 mesi in bottiglia per la tipologia rosso"
+   },
+   {
+    "term": "Rosso superiore («Rubino»)",
+    "min_natural_alcohol": 11.5,
+    "min_must_weight": null,
+    "min_total_alcohol": 12.5,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": "not before 1 January of the second year after the harvest",
+    "src": "“Garda Colli Mantovani” rosso superiore e “Garda Colli Mantovani” bianco passito, devono essere immessi al consumo non prima del 1° gennaio del secondo anno successivo all’anno di produzione delle uve."
+   },
+   {
+    "term": "Bianco vendemmia tardiva",
+    "min_natural_alcohol": 12,
+    "min_must_weight": null,
+    "min_total_alcohol": 13,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "titolo alcolometrico volumico totale minimo: 13,00% vol, di cui almeno 11,50% vol svolto;"
+   },
+   {
+    "term": "Bianco passito",
+    "min_natural_alcohol": 13,
+    "min_must_weight": null,
+    "min_total_alcohol": 13,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": "not before 1 January of the second year after the harvest",
+    "src": "Per detti vini le uve dopo l’appassimento devono assicurare un titolo alcolometrico volumico naturale minimo di 13,00% vol."
+   }
+  ],
+  "notes": "Art4 natural-alcohol table is garbled in extraction; values read as bianco/riserva 10.5, vendemmia tardiva 12, rosso/riserva/Chiaretto 11, rosso superiore 11.5 (cross-checked with yields in art5). Red share clause is about grapes for the wine without saying 'vigneti', so basis left null. White share clause gives only maxima (Garganega max 40%, Trebbiano/Chardonnay max 60%)."
+ },
+ {
+  "id": "it-gattinara",
+  "wines": [
+   {
+    "name": "“Gattinara”",
+    "name_en": "Red",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "garnet red with light orange nuances",
+    "nose": "fine, pleasant, spicy with light hints of violet",
+    "palate": "dry, harmonious, with a characteristic bitterish finish",
+    "src": "colore: rosso granato con leggere sfumature aranciato; odore: fine, gradevole, speziato con lievi sentori di viola; sapore: asciutto, armonico, con caratteristico fondo amarognolo;"
+   },
+   {
+    "name": "“Gattinara” riserva",
+    "name_en": "Red, Riserva",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "garnet red tending to orange",
+    "nose": "fine, recalling violet, especially when much aged",
+    "palate": "dry, harmonious, with a characteristic bitterish finish",
+    "src": "colore: rosso granato tendente all'aranciato; odore: fine che ricorda quello della viola, specie se molto invecchiato; sapore: asciutto, armonico, con caratteristico fondo amarognolo;"
+   }
+  ],
+  "summary": "Gattinara is a Nebbiolo (Spanna) red, garnet with orange nuances, fine and spicy with hints of violet, dry and harmonious with a characteristic bitterish finish; aged at least 35 months (Riserva 47), largely in wood.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "“Gattinara” e “Gattinara” riserva",
+    "grapes": [
+     {
+      "name": "Nebbiolo (Spanna)",
+      "min": 90,
+      "max": 100,
+      "role": null
+     },
+     {
+      "name": "Vespolina",
+      "min": null,
+      "max": 4,
+      "role": null
+     },
+     {
+      "name": "Uva Rara",
+      "min": null,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": "Vespolina (max 4%) and/or Uva Rara, together not over 10% of the total",
+    "basis": "vineyard",
+    "src": "vitigno Nebbiolo (Spanna) dal 90 al 100%. Possono concorrere alla produzione di detti vini anche le uve provenienti da vitigni Vespolina per un massimo del 4% e/o Uva Rara ,purché detti vitigni complessivamente non superino il 10% del totale ."
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Gattinara",
+    "min_natural_alcohol": null,
+    "min_must_weight": null,
+    "min_total_alcohol": 12.5,
+    "min_ageing_months": 35,
+    "wood_months": 24,
+    "bottle_months": null,
+    "counted_from": "1 November of the harvest year",
+    "release": "from 1 October of the third year after the harvest",
+    "src": "“Gattinara 35 24 1° Novembre dell’anno di produzione ... \"Gattinara\" 1° Ottobre del terzo anno successivo a quello della raccolta delle uve"
+   },
+   {
+    "term": "Gattinara / Riserva with “vigna”",
+    "min_natural_alcohol": 12.5,
+    "min_must_weight": null,
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "debbono presentare un titolo alcolometrico volumico minimo naturale di 12,50 % vol."
+   },
+   {
+    "term": "Riserva",
+    "min_natural_alcohol": null,
+    "min_must_weight": null,
+    "min_total_alcohol": 13,
+    "min_ageing_months": 47,
+    "wood_months": 36,
+    "bottle_months": null,
+    "counted_from": "1 November of the harvest year",
+    "release": "from 1 October of the fourth year after the harvest",
+    "src": "“Gattinara” riserva 47 36 1° Novembre dell’anno di produzione ... \"Gattinara” riserva 1° Ottobre del quarto anno successivo a quello della raccolta delle uve"
+   }
+  ],
+  "notes": "Base natural alcohol for Gattinara without 'vigna' is not in the extract. The 'vigna' mention needs vines at least 7 years old."
+ },
+ {
+  "id": "it-gavi",
+  "wines": [
+   {
+    "name": "“Gavi” o “Cortese di Gavi” tranquillo",
+    "name_en": "Still",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow, more or less intense",
+    "nose": "characteristic, delicate",
+    "palate": "dry, pleasant, fresh and harmonious",
+    "src": "Tipologia tranquillo: colore: giallo paglierino più o meno intenso; odore: caratteristico, delicato; sapore: secco, gradevole, di gusto fresco ed armonico;"
+   },
+   {
+    "name": "“Gavi” frizzante",
+    "name_en": "Semi-sparkling",
+    "colour": "white",
+    "kind": "semi-sparkling",
+    "appearance": "fine, evanescent mousse; straw yellow, more or less intense",
+    "nose": "fine, delicate, characteristic",
+    "palate": "dry, pleasant, fresh and harmonious",
+    "src": "Tipologia frizzante: spuma: fine ed evanescente colore: giallo paglierino più o meno intenso; odore: fine, delicato, caratteristico; sapore: secco, gradevole, di gusto fresco ed armonico;"
+   },
+   {
+    "name": "“Gavi” spumante",
+    "name_en": "Sparkling",
+    "colour": "white",
+    "kind": "sparkling",
+    "appearance": "straw yellow, more or less intense; fine, persistent mousse",
+    "nose": "fine, delicate, characteristic",
+    "palate": "brut nature to extra dry, harmonious, pleasant",
+    "src": "Tipologia spumante: colore: giallo paglierino più o meno intenso; spuma: fine e persistente; odore: fine, delicato, caratteristico; sapore: da brut nature a extra dry, armonico, gradevole;"
+   },
+   {
+    "name": "“Gavi” Riserva",
+    "name_en": "Riserva",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow, more or less intense",
+    "nose": "fine, delicate, characteristic",
+    "palate": "harmonious, dry, pleasant",
+    "src": "Tipologia Riserva: colore: giallo paglierino più o meno intenso; odore: fine, delicato, caratteristico; sapore: armonico, secco, gradevole;"
+   },
+   {
+    "name": "“Gavi” Riserva Spumante metodo classico",
+    "name_en": "Riserva, classic-method sparkling",
+    "colour": "white",
+    "kind": "sparkling",
+    "appearance": "straw yellow, more or less intense; fine, persistent mousse",
+    "nose": "fine, delicate, characteristic",
+    "palate": "brut nature to extra dry, harmonious, pleasant",
+    "src": "Tipologia Riserva Spumante metodo classico: colore: giallo paglierino più o meno intenso; spuma: fine e persistente; odore: fine, delicato, caratteristico; sapore: da brut nature a extra dry, armonico, gradevole;"
+   }
+  ],
+  "summary": "Gavi is pure Cortese: straw yellow, fine, delicate and characteristic, dry, fresh and harmonious, sometimes with a hint of wood; made still, frizzante, spumante, a Riserva aged a year, and a classic-method Riserva Spumante.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "all wines",
+    "grapes": [
+     {
+      "name": "Cortese",
+      "min": 100,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": null,
+    "basis": "vineyard",
+    "src": "è riservata ai vini ottenuti da uve provenienti da vigneti, presenti in ambito aziendale, composti dal solo vitigno Cortese."
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Gavi spumante",
+    "min_natural_alcohol": 9,
+    "min_must_weight": null,
+    "min_total_alcohol": 10.5,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "e di 9,00% vol. per la tipologia spumante."
+   },
+   {
+    "term": "Gavi tranquillo / frizzante",
+    "min_natural_alcohol": 9.5,
+    "min_must_weight": null,
+    "min_total_alcohol": 10.5,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "9,50% vol per le tipologie tranquillo e frizzante"
+   },
+   {
+    "term": "Gavi with “vigna” (tranquillo, frizzante, spumante)",
+    "min_natural_alcohol": 10.5,
+    "min_must_weight": null,
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "le uve destinate alla produzione di prodotti che utilizzino la menzione “vigna” dovranno avere un titolo alcolometrico volumico naturale minimo di 10,5 % vol."
+   },
+   {
+    "term": "Riserva",
+    "min_natural_alcohol": 11,
+    "min_must_weight": null,
+    "min_total_alcohol": 11,
+    "min_ageing_months": 12,
+    "wood_months": null,
+    "bottle_months": 6,
+    "counted_from": "15 October following the harvest",
+    "release": "from 1 November of the year after the harvest",
+    "src": "“Riserva” prevede un anno di invecchiamento, di cui sei mesi di affinamento in bottiglia; il periodo di invecchiamento decorre dal 15 ottobre successivo alla vendemmia al 14 ottobre dell'anno seguente; l'immissione in commercio è consentita dal 1 Novembre"
+   },
+   {
+    "term": "Riserva Spumante metodo classico",
+    "min_natural_alcohol": 11,
+    "min_must_weight": null,
+    "min_total_alcohol": 11,
+    "min_ageing_months": 24,
+    "wood_months": null,
+    "bottle_months": 18,
+    "counted_from": "15 October following the harvest",
+    "release": null,
+    "src": "“Riserva Spumante metodo classico” prevede due anni di invecchiamento a decorrere dal 15 ottobre successivo alla vendemmia, di cui diciotto mesi di permanenza sui lieviti in bottiglia."
+   }
+  ],
+  "notes": "Riserva Spumante bottle_months = 18 months on the lees in bottle. Gavi spumante needs at least 6 months on lees (Charmat) or 9 months (classic method); not entered as ageing."
+ },
+ {
+  "id": "it-genazzano",
+  "wines": [
+   {
+    "name": "«Genazzano» bianco",
+    "name_en": "White",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw white, more or less intense, with greenish tints",
+    "nose": "delicate, more or less fruity",
+    "palate": "savoury, lively, fresh, harmonious",
+    "src": "colore: bianco paglierino più o meno intenso con riflessi verdognoli; odore: delicato, più o meno fruttato; sapore: sapido, vivace, fresco, armonico;"
+   },
+   {
+    "name": "«Genazzano» rosso",
+    "name_en": "Red",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "bright ruby red, lively, of medium intensity",
+    "nose": "vinous, fruity, fragrant, fresh and delicate",
+    "palate": "lively, fresh",
+    "src": "colore: rosso rubino brillante, vivace, di media intensità; odore: vinoso, fruttato, fragrante, fresco e delicato; sapore: vivace, fresco;"
+   }
+  ],
+  "summary": "Genazzano bianco, from Malvasia di Candia, is pale straw with greenish tints, delicate, savoury and fresh; the Ciliegiolo-based rosso is bright ruby, vinous, fruity and fragrant, lively and fresh.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "Genazzano bianco",
+    "grapes": [
+     {
+      "name": "Malvasia di Candia",
+      "min": 85,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": "other white varieties suitable for cultivation in Lazio, alone or together, up to 15%",
+    "basis": "vineyard",
+    "src": "Genazzano bianco: Malvasia di Candia: minimo 85%; altri vitigni a bacca bianca idonei alla coltivazione per la Regione Lazio, da soli o congiuntamente, fino ad un massimo del 15%."
+   },
+   {
+    "wine": "Genazzano rosso",
+    "grapes": [
+     {
+      "name": "Ciliegiolo",
+      "min": 85,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": "other red varieties suitable for cultivation in Lazio, alone or together, up to 15%",
+    "basis": "vineyard",
+    "src": "Genazzano rosso: Ciliegiolo: minimo 85%; altri vitigni a bacca rossa idonei alla coltivazione per la Regione Lazio, da soli o congiuntamente, fino ad un massimo del 15%."
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Genazzano bianco",
+    "min_natural_alcohol": 10,
+    "min_must_weight": null,
+    "min_total_alcohol": 11,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Genazzano bianco Produzione uva tonn/ettaro: 14,00 Titolo alcolometrico volumico naturale minimo: 10,00%vol."
+   },
+   {
+    "term": "Genazzano rosso",
+    "min_natural_alcohol": 10.5,
+    "min_must_weight": null,
+    "min_total_alcohol": 11.5,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Produzione uva tonn/ettaro: 13,00 Titolo alcolometrico volumico naturale minimo: 10,50% vol."
+   }
+  ],
+  "notes": "Terms such as riserva, superiore and vecchio are prohibited for this DOC."
+ },
+ {
+  "id": "it-ghemme",
+  "wines": [
+   {
+    "name": "\"Ghemme\"",
+    "name_en": "Red",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby red, also with garnet tints",
+    "nose": "characteristic perfume, fine, pleasant and ethereal",
+    "palate": "dry, savoury, with a pleasantly bitterish finish, harmonious",
+    "src": "colore: rosso rubino anche con riflessi granata; odore: profumo caratteristico, fine, gradevole ed etereo; sapore: asciutto, sapido, con fondo gradevolmente amarognolo, armonico;"
+   },
+   {
+    "name": "“Ghemme” riserva",
+    "name_en": "Red, Riserva",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby red tending to garnet",
+    "nose": "characteristic perfume, fine, pleasant and ethereal",
+    "palate": "subtle, dry, savoury, harmonious, austere yet velvety, with a pleasantly bitterish finish",
+    "src": "colore: rosso rubino tendente al granata; odore: profumo caratteristico, fine, gradevole ed etereo; sapore: sottile, asciutto, sapido, armonico, austero ma vellutato, con fondo gradevolmente amarognolo;"
+   }
+  ],
+  "summary": "Ghemme is a Nebbiolo (Spanna) red, ruby with garnet tints, fine and ethereal, dry and savoury with a pleasantly bitterish finish; the Riserva is austere yet velvety, aged at least 46 months, 24 in wood.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "\"Ghemme\" (all types)",
+    "grapes": [
+     {
+      "name": "Nebbiolo (Spanna)",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Vespolina ed Uva Rara",
+      "min": null,
+      "max": 15,
+      "role": null
+     }
+    ],
+    "others": "Vespolina and Uva Rara, alone or together, up to 15%",
+    "basis": "vineyard",
+    "src": "devono essere ottenuti, nell'ambito aziendale, dal vitigno Nebbiolo (Spanna). E’ consentito l’utilizzo dei vitigni Vespolina ed Uva Rara da soli o congiuntamente fino ad un massimo del 15%."
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Ghemme",
+    "min_natural_alcohol": 12,
+    "min_must_weight": null,
+    "min_total_alcohol": 12,
+    "min_ageing_months": 34,
+    "wood_months": 18,
+    "bottle_months": null,
+    "counted_from": "1 November of the harvest year",
+    "release": "from 1 September of the third year after the harvest",
+    "src": "\"Ghemme\": durata mesi 34 di cui in legno 18 con decorrenza 1°novembre dell’anno di raccolta delle uve. ... “Ghemme” 1° settembre del terzo anno successivo alla vendemmia"
+   },
+   {
+    "term": "Ghemme / Riserva with “vigna”",
+    "min_natural_alcohol": 12.5,
+    "min_must_weight": null,
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "che intendano fregiarsi della menzione aggiuntiva “vigna” seguita dal relativo toponimo o nome tradizionale, debbono presentare un titolo alcolometrico volumico minimo naturale di 12,50%vol."
+   },
+   {
+    "term": "Riserva",
+    "min_natural_alcohol": 12.5,
+    "min_must_weight": null,
+    "min_total_alcohol": 12.5,
+    "min_ageing_months": 46,
+    "wood_months": 24,
+    "bottle_months": null,
+    "counted_from": "1 November of the harvest year",
+    "release": "from 1 September of the fourth year after the harvest",
+    "src": "\"Ghemme\" riserva: durata mesi 46 di cui in legno 24 con decorrenza 1°novembre dell’anno di raccolta delle uve. ... “Ghemme” riserva 1° settembre del quarto anno successivo alla vendemmia."
+   }
+  ],
+  "notes": "Nebbiolo minimum not stated as a number; implied by the 15% cap on Vespolina/Uva Rara. 'vigna' requires vines at least 7 years old."
+ },
+ {
+  "id": "it-gioia-del-colle",
+  "wines": [
+   {
+    "name": "“Gioia del Colle” Rosso",
+    "name_en": "Red",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "red, from ruby to garnet",
+    "nose": "pleasantly vinous with characteristic perfume",
+    "palate": "dry, harmonious, appropriately tannic",
+    "src": "colore: rosso dal rubino al granato; odore: vinoso gradevole con profumo caratteristico; sapore: asciutto, armonico, giustamente tannico;"
+   },
+   {
+    "name": "“Gioia del Colle” Rosato",
+    "name_en": "Rosé",
+    "colour": "rose",
+    "kind": "still",
+    "appearance": "delicate ruby",
+    "nose": "slightly vinous, with characteristic fruity perfume when young",
+    "palate": "dry, fresh, harmonious, pleasant",
+    "src": "colore: rubino delicato; odore: lievemente vinoso, con profumo caratteristico di fruttato se giovane; sapore: asciutto, fresco, armonico, gradevole;"
+   },
+   {
+    "name": "“Gioia del Colle” Bianco",
+    "name_en": "White",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "white tending to straw",
+    "nose": "pleasant, with fruity characteristics, delicate",
+    "palate": "dry, fresh, harmonious",
+    "src": "colore: bianco tendente al paglierino; odore: gradevole, con caratteristiche di fruttato, delicato; sapore: asciutto, fresco, armonico;"
+   },
+   {
+    "name": "“Gioia del Colle” Primitivo",
+    "name_en": "Primitivo",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "red tending to violet, and to orange with ageing",
+    "nose": "light, characteristic aroma",
+    "palate": "pleasant, full, harmonious, becoming velvety with ageing; may also be slightly medium-sweet (sugar not over 10 g/l)",
+    "src": "colore: rosso tendente al violaceo ed all’arancione con l’invecchiamento; odore: aroma leggero caratteristico; sapore: gradevole, pieno, armonico, tendente al vellutato con l’invecchiamento; può anche essere leggermente amabile"
+   },
+   {
+    "name": "“Gioia del Colle” Aleatico Dolce",
+    "name_en": "Aleatico, sweet",
+    "colour": "red",
+    "kind": "sweet",
+    "appearance": "garnet red, more or less intense, with violet tints, tending to orange with ageing",
+    "nose": "delicate characteristic aroma blending with the bouquet the wine acquires with ageing",
+    "palate": "full, moderately sweet, velvety",
+    "src": "odore: aroma delicato caratteristico che si fonde con il profumo che acquista il vino con l’invecchiamento; sapore: pieno, moderatamente dolce, vellutato;"
+   },
+   {
+    "name": "“Gioia del Colle” Aleatico Liquoroso Dolce",
+    "name_en": "Aleatico, fortified sweet",
+    "colour": "red",
+    "kind": "fortified",
+    "appearance": "garnet red, more or less intense, with violet tints, tending to orange with ageing",
+    "nose": "delicate characteristic aroma blending with the bouquet the wine acquires with ageing",
+    "palate": "full, warm, sweet, harmonious, pleasant",
+    "src": "vino liquoroso ottenuto mediante alcoolizzazione ... sapore: pieno, caldo, dolce, armonico, gradevole;"
+   }
+  ],
+  "summary": "Gioia del Colle reds are ruby to garnet, vinous and dry; the Primitivo is full and harmonious, turning velvety with age, sometimes lightly sweet; Aleatico comes sweet, velvety and also fortified, with delicate aroma.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "«Gioia del Colle» rosso o rosato",
+    "grapes": [
+     {
+      "name": "Primitivo",
+      "min": 50,
+      "max": 60,
+      "role": null
+     },
+     {
+      "name": "Montepulciano, Sangiovese, Negroamaro, Malvasia nera",
+      "min": 40,
+      "max": 50,
+      "role": null
+     },
+     {
+      "name": "Malvasia",
+      "min": null,
+      "max": 10,
+      "role": null
+     }
+    ],
+    "others": "Montepulciano, Sangiovese, Negroamaro, Malvasia nera alone or together 40-50%, Malvasia max 10%",
+    "basis": "vineyard",
+    "src": "Primitivo: dal 50% al 60%; Montepulciano, Sangiovese, Negroamaro, Malvasia nera da soli o congiuntamente dal 40% al 50%, con il limite massimo del 10% per la Malvasia."
+   },
+   {
+    "wine": "«Gioia del Colle» bianco",
+    "grapes": [
+     {
+      "name": "Trebbiano Toscano",
+      "min": 50,
+      "max": 70,
+      "role": null
+     }
+    ],
+    "others": "other white varieties suitable in Puglia for the Murgia centrale zone, 30-50%",
+    "basis": "vineyard",
+    "src": "Trebbiano Toscano: dal 50% a 70%; altri vitigni a bacca bianca idonei alla coltivazione nella Regione Puglia, dal 30% al 50%, per la zona omogenea Murgia centrale"
+   },
+   {
+    "wine": "«Gioia del Colle» Primitivo",
+    "grapes": [
+     {
+      "name": "Primitivo",
+      "min": 100,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": null,
+    "basis": "vineyard",
+    "src": "dai vigneti composti dal solo vitigno Primitivo."
+   },
+   {
+    "wine": "«Gioia del Colle» Aleatico",
+    "grapes": [
+     {
+      "name": "Aleatico",
+      "min": 85,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Negroamaro, Malvasia nera, Primitivo",
+      "min": null,
+      "max": 15,
+      "role": null
+     }
+    ],
+    "others": "Negroamaro, Malvasia nera, Primitivo, alone or together, up to 15% in total",
+    "basis": "vineyard",
+    "src": "dal vitigno aleatico per almeno l’85%. Possono concorrere alla produzione del vino «Gioia del Colle» aleatico da sole o congiuntamente, le uve provenienti dai vitigni Negroamaro, Malvasia nera, Primitivo, presenti nei vigneti fino ad un massimo complessivo del 15%."
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Bianco",
+    "min_natural_alcohol": 10,
+    "min_must_weight": null,
+    "min_total_alcohol": 10.5,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "bianco 10,00% vol;"
+   },
+   {
+    "term": "Rosato",
+    "min_natural_alcohol": 10.5,
+    "min_must_weight": null,
+    "min_total_alcohol": 11,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "rosato 10,50% vol;"
+   },
+   {
+    "term": "Rosso",
+    "min_natural_alcohol": 11,
+    "min_must_weight": null,
+    "min_total_alcohol": 11.5,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "rosso 11,00% vol;"
+   },
+   {
+    "term": "Primitivo",
+    "min_natural_alcohol": 13.5,
+    "min_must_weight": null,
+    "min_total_alcohol": 13,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Primitivo 13,50% vol;"
+   },
+   {
+    "term": "Primitivo riserva",
+    "min_natural_alcohol": 14,
+    "min_must_weight": null,
+    "min_total_alcohol": 14,
+    "min_ageing_months": 24,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": "1 November of the harvest year",
+    "release": null,
+    "src": "primitivo ottenuto da uve che assicurino un titolo alcolometrico volumico naturale di 14,00% vol ed immesso al consumo con un titolo alcolometrico volumico effettivo di 14,00% vol dopo due anni di invecchiamento"
+   },
+   {
+    "term": "Aleatico dolce",
+    "min_natural_alcohol": 14,
+    "min_must_weight": null,
+    "min_total_alcohol": 15,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": "not before 1 March following the harvest year",
+    "src": "Il vino «Gioia del Colle» aleatico non può essere immesso al consumo prima del primo marzo successivo all’annata di produzione delle uve."
+   },
+   {
+    "term": "Aleatico riserva",
+    "min_natural_alcohol": 15,
+    "min_must_weight": null,
+    "min_total_alcohol": null,
+    "min_ageing_months": 24,
+    "wood_months": 12,
+    "bottle_months": null,
+    "counted_from": "1 January following the harvest year (liquoroso: from the date of fortification)",
+    "release": null,
+    "src": "aleatico ottenuto da uve che assicurino un titolo alcolometrico volumico naturale del 15,00% vol e sia immesso al consumo dopo almeno due anni di cui uno in botti di legno può portare in etichetta la menzione «riserva»."
+   },
+   {
+    "term": "Aleatico liquoroso dolce",
+    "min_natural_alcohol": null,
+    "min_must_weight": null,
+    "min_total_alcohol": 18.5,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "titolo alcolometrico volumico totale minimo: 18,50% vol di cui almeno 16,00% vol svolti;"
+   }
+  ],
+  "notes": "Primitivo riserva 14% is stated as actual (effettivo) alcohol, entered as min_total_alcohol. Primitivo base total (13%) is lower than its natural minimum (13.5%) as written."
+ },
+ {
+  "id": "it-giro-di-cagliari",
+  "wines": [
+   {
+    "name": "Girò di Cagliari",
+    "name_en": "Red",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby red, more or less pale",
+    "nose": "fine, delicate",
+    "palate": "pleasant, from dry to sweet",
+    "src": "Girò di Cagliari: - colore: rosso rubino più o meno tenue; - odore: fine, delicato; - sapore: gradevole, dal secco al dolce;"
+   },
+   {
+    "name": "\"Girò di Cagliari\" liquoroso",
+    "name_en": "Fortified",
+    "colour": "red",
+    "kind": "fortified",
+    "appearance": "red, more or less intense, tending to orange with ageing",
+    "nose": "fine, intense",
+    "palate": "pleasant, from dry to sweet",
+    "src": "Il vino \"Girò di Cagliari\" liquoroso: - colore: rosso più o meno intenso, tendente all’aranciato con l’invecchiamento; - odore: fine, intenso; - sapore: gradevole, dal secco al dolce;"
+   },
+   {
+    "name": "\"Girò di Cagliari\" liquoroso riserva",
+    "name_en": "Fortified, Riserva",
+    "colour": "red",
+    "kind": "fortified",
+    "appearance": "red, more or less intense, tending to orange with ageing",
+    "nose": "fine, intense",
+    "palate": "pleasant, from dry to sweet",
+    "src": "\"Girò di Cagliari\" liquoroso riserva: - colore: rosso più o meno intenso, tendente all’aranciato con l’invecchiamento; - odore: fine, intenso; - sapore: gradevole, dal secco al dolce;"
+   }
+  ],
+  "summary": "Girò di Cagliari is a ruby red, fine and delicate, ranging from dry to sweet; the fortified liquoroso turns orange with age and is fine and intense, with a Riserva aged two years, one in oak or chestnut.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "all wines",
+    "grapes": [
+     {
+      "name": "Girò",
+      "min": null,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": "up to 5% other varieties suitable in Sardinia may be present in the vineyard to aid pollination, but their grapes may not be used for these wines",
+    "basis": "vineyard",
+    "src": "deve essere ottenuto dalle uve provenienti dai vigneti composti dal vitigno Girò. E' consentita, per favorire l'impollinazione, la presenza nei vigneti di non più del 5% di vitigni diversi idonei alla coltivazione per la regione Sardegna"
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Girò di Cagliari",
+    "min_natural_alcohol": 13,
+    "min_must_weight": null,
+    "min_total_alcohol": 13.5,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": "not before 1 July following the harvest year",
+    "src": "Le uve destinate alla vinificazione devono assicurare al vino un titolo alcolometrico naturale minimo di 13,00% vol. ... Il vino \"Girò di Cagliari\" non può essere immesso al consumo prima del 1° luglio successivo all'annata di produzione delle uve."
+   },
+   {
+    "term": "Liquoroso",
+    "min_natural_alcohol": null,
+    "min_must_weight": null,
+    "min_total_alcohol": 17.5,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "titolo alcolometrico volumico totale minimo: 17,50% vol;"
+   },
+   {
+    "term": "Liquoroso riserva",
+    "min_natural_alcohol": null,
+    "min_must_weight": null,
+    "min_total_alcohol": 17.5,
+    "min_ageing_months": 24,
+    "wood_months": 12,
+    "bottle_months": null,
+    "counted_from": "date of fortification of the wine",
+    "release": null,
+    "src": "qualora siano sottoposti ad un periodo di invecchiamento di almeno due anni di cui uno in botti di rovere o di castagno, possono portare in etichetta la menzione \"riserva\". Il periodo di invecchiamento decorre dalla data di alcolizzazione del vino."
+   }
+  ],
+  "notes": "Riserva wood may be oak or chestnut. Light drying of grapes on the vine or on mats is allowed."
+ },
+ {
+  "id": "it-grance-senesi",
+  "wines": [
+   {
+    "name": "\"Grance Senesi\" Rosso",
+    "name_en": "Red",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby red tending to garnet with ageing",
+    "nose": "vinous, pleasant, with hints of fruit",
+    "palate": "dry, harmonious, with marked complexity",
+    "src": "Odore: vinoso, gradevole con sentori di frutta; Sapore: asciutto, armonico, dotato di spiccata complessità;"
+   },
+   {
+    "name": "\"Grance Senesi\" Rosso Riserva",
+    "name_en": "Red, Riserva",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby red tending to garnet with ageing",
+    "nose": "complex, pleasant, with hints of fruit, sometimes with possible hints of wood and spice",
+    "palate": "dry, harmonious, appropriately tannic, with good persistence",
+    "src": "Odore: complesso, gradevole con sentori di frutta, talvolta con possibili sentori di legno e spezie; Sapore: asciutto, armonico, giustamente tannico con buona persistenza;"
+   },
+   {
+    "name": "\"Grance Senesi\" Bianco",
+    "name_en": "White",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow",
+    "nose": "delicate, fruity",
+    "palate": null,
+    "src": "\"Grance Senesi\" Bianco: Colore: Giallo paglierino; Odore: Delicato, fruttato;"
+   },
+   {
+    "name": "\"Grance Senesi\" Passito",
+    "name_en": "Passito",
+    "colour": "white",
+    "kind": "dried-grape",
+    "appearance": "golden yellow",
+    "nose": "harmonious, with hints of honey and dried fruit",
+    "palate": "soft, warm, with elegant sweetness",
+    "src": "\"Grance Senesi\" Passito: Colore: Giallo oro; Odore: Armonioso con sentori di miele e frutta secca; Sapore: Morbido, caldo con elegante dolcezza;"
+   },
+   {
+    "name": "\"Grance Senesi\" Vendemmia Tardiva",
+    "name_en": "Late harvest",
+    "colour": "white",
+    "kind": "late-harvest",
+    "appearance": "golden yellow",
+    "nose": "delicate, persistent",
+    "palate": "soft, warm, with elegant sweetness",
+    "src": "\"Grance Senesi\" Vendemmia Tardiva: Colore: Giallo oro; Odore: Delicato, persistente; Sapore: Morbido, caldo con elegante dolcezza;"
+   },
+   {
+    "name": "\"Grance Senesi\" Canaiolo",
+    "name_en": "Canaiolo",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "intense ruby red",
+    "nose": "characteristic, persistent, fruity",
+    "palate": "dry, harmonious, with good roundness",
+    "src": "\"Grance Senesi\" Canaiolo: Colore: Rosso rubino intenso; Odore: Caratteristico, persistente, fruttato; Sapore: Secco, armonico, dotato di buona rotondità;"
+   },
+   {
+    "name": "\"Grance Senesi\" Sangiovese",
+    "name_en": "Sangiovese",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby red",
+    "nose": "vinous, characteristic, with possible undergrowth notes",
+    "palate": "dry, characteristic, elegant",
+    "src": "\"Grance Senesi\" Sangiovese: Colore: Rosso rubino; Odore: Vinoso, caratteristico con eventuali note di sottobosco; Sapore: Asciutto, caratteristico, elegante;"
+   },
+   {
+    "name": "\"Grance Senesi\" Merlot",
+    "name_en": "Merlot",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "intense ruby red",
+    "nose": "characteristic, intense",
+    "palate": "dry, soft, velvety, with hints of ripe fruit",
+    "src": "\"Grance Senesi\" Merlot: Colore: Rosso rubino intenso; Odore: Caratteristico, intenso; Sapore: Secco, morbido, vellutato con sentori di frutta matura;"
+   },
+   {
+    "name": "\"Grance Senesi\" Cabernet Sauvignon",
+    "name_en": "Cabernet Sauvignon",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "intense violet red",
+    "nose": "dry, spicy, complex, full-bodied, appropriately tannic (as written under odore)",
+    "palate": "dry, characteristic, intense",
+    "src": "\"Grance Senesi\" Cabernet Sauvignon: Colore: Rosso violaceo intenso; Odore: Asciutto, speziato, complesso, corposo, giustamente tannico; Sapore: Secco, caratteristico, intenso;"
+   },
+   {
+    "name": "\"Grance Senesi\" Malvasia Bianca Lunga",
+    "name_en": "Malvasia Bianca Lunga",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow",
+    "nose": "vinous, sometimes aromatic",
+    "palate": "dry, full and mineral",
+    "src": "\"Grance Senesi\" Malvasia Bianca Lunga: Colore: Giallo paglierino; Odore: vinoso, talvolta aromatico; ... Sapore: asciutto, pieno e minerale;"
+   }
+  ],
+  "summary": "Grance Senesi reds are Sangiovese-led, ruby turning garnet, vinous and fruity, dry and harmonious, the Riserva showing wood and spice; whites are straw, delicate and fruity, with golden, soft, elegantly sweet passito and late-harvest wines.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "“Grance Senesi” Rosso, Rosso riserva",
+    "grapes": [
+     {
+      "name": "Sangiovese",
+      "min": 60,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": "other red varieties suitable in Tuscany, up to 40%",
+    "basis": "vineyard",
+    "src": "“ Grance Senesi “ Rosso - “ Grance Senesi “ Rosso riserva: Sangiovese : minimo 60% Possono concorrere alla produzione di detto vino, fino ad un massimo del 40%, le uve a bacca rossa provenienti da altri vitigni idonei alla coltivazione per la regione Toscana."
+   },
+   {
+    "wine": "“Grance Senesi” Bianco, Passito, Vendemmia Tardiva",
+    "grapes": [
+     {
+      "name": "Trebbiano, Malvasia Bianca Lunga",
+      "min": 60,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": "other white varieties suitable in Tuscany, up to 40%",
+    "basis": "vineyard",
+    "src": "Trebbiano, Malvasia Bianca Lunga da soli o congiuntamente minimo: 60% Possono concorrere alla produzione di detto vino, fino ad un massimo del 40%, le uve a bacca bianca provenienti da altri vitigni idonei alla coltivazione nella regione Toscana."
+   },
+   {
+    "wine": "varietal wines (Canaiolo, Sangiovese, Merlot, Cabernet Sauvignon, Malvasia Bianca Lunga)",
+    "grapes": [
+     {
+      "name": "the named variety",
+      "min": 85,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": "other varieties of similar berry colour suitable in Tuscany, up to 15%",
+    "basis": "vineyard",
+    "src": "è riservata a vini ottenuti da uve provenienti da questi singoli vitigni per almeno l’85%. Possono concorrere alla produzione di detti vini le uve dei vitigni a bacca di colore analogo idonei alla coltivazione nella regione Toscana fino ad un massimo del 15%."
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Bianco",
+    "min_natural_alcohol": 11,
+    "min_must_weight": null,
+    "min_total_alcohol": 11,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Bianco 9 11,00"
+   },
+   {
+    "term": "Malvasia Bianca Lunga",
+    "min_natural_alcohol": 11,
+    "min_must_weight": null,
+    "min_total_alcohol": 11,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": "from March of the year after the harvest",
+    "src": "\"Grance Senesi\" Rosso e Malvasia Bianca Lunga dal mese di marzo dell'anno successivo a quello della vendemmia."
+   },
+   {
+    "term": "Rosso",
+    "min_natural_alcohol": 11.5,
+    "min_must_weight": null,
+    "min_total_alcohol": 12,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": "from March of the year after the harvest",
+    "src": "Rosso 8 11,50"
+   },
+   {
+    "term": "Sangiovese",
+    "min_natural_alcohol": 11.5,
+    "min_must_weight": null,
+    "min_total_alcohol": 12.5,
+    "min_ageing_months": null,
+    "wood_months": 5,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": "from January of the second year after the harvest, if kept at least 5 months in wood",
+    "src": "\"Grance Senesi\" Canaiolo, Sangiovese, Merlot, Cabernet Sauvignon dal mese di gennaio del secondo anno successivo a quello della vendemmia, a condizione che sia stato conservato per almeno 5 mesi in recipienti di legno."
+   },
+   {
+    "term": "Canaiolo / Merlot / Cabernet Sauvignon",
+    "min_natural_alcohol": 12,
+    "min_must_weight": null,
+    "min_total_alcohol": 12.5,
+    "min_ageing_months": null,
+    "wood_months": 5,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": "from January of the second year after the harvest, if kept at least 5 months in wood",
+    "src": "Canaiolo 8 12,00 ... Merlot 8 12,00 ... Cabernet Sauvignon 8 12,00"
+   },
+   {
+    "term": "Rosso Riserva",
+    "min_natural_alcohol": 12.5,
+    "min_must_weight": null,
+    "min_total_alcohol": 13.5,
+    "min_ageing_months": null,
+    "wood_months": 12,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": "from January of the third year after the harvest, if kept at least one year in wood",
+    "src": "\"Grance Senesi\" Rosso Riserva dal mese di gennaio del terzo anno successivo alla vendemmia se conservato per almeno un anno in recipienti di legno."
+   },
+   {
+    "term": "Vendemmia Tardiva",
+    "min_natural_alcohol": 15,
+    "min_must_weight": null,
+    "min_total_alcohol": 15,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": "in April of the year after the harvest",
+    "src": "appassimento sulla pianta tale da presentare alla raccolta un titolo alcolometrico volumico naturale minimo non inferiore a 15,00% vol. e che siano state vendemmiate dopo il primo giorno di ottobre."
+   },
+   {
+    "term": "Passito",
+    "min_natural_alcohol": 17,
+    "min_must_weight": {
+     "value": 300,
+     "unit": "g/l sugar"
+    },
+    "min_total_alcohol": 17,
+    "min_ageing_months": null,
+    "wood_months": 12,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": "from January of the third year after the harvest, after at least 12 months in wood of no more than 225 litres",
+    "src": "fino a raggiungere un contenuto zuccherino di almeno 300 g/l. ... a condizione che abbia effettuato un passaggio di almeno 12 mesi in recipienti di legno della grandezza non superiore ai 225 litri."
+   }
+  ],
+  "notes": "Bianco has no 'sapore' line in the text. Cabernet Sauvignon's 'odore' line contains palate-like words (dry, tannic), reproduced as written. Passito and Vendemmia Tardiva: actual alcohol at most 11% vol."
+ },
+ {
+  "id": "it-gravina",
+  "wines": [
+   {
+    "name": "“Gravina” Bianco",
+    "name_en": "White",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw tending to greenish",
+    "nose": "characteristic, pleasant",
+    "palate": "dry or medium-sweet, fresh, savoury, harmonious, delicate, sometimes slightly lively",
+    "src": "colore: paglierino tendente al verdolino; odore: caratteristico, gradevole; sapore: secco o amabile, fresco, sapido, armonico, delicato, talvolta lievemente vivace;"
+   },
+   {
+    "name": "“Gravina” Rosato",
+    "name_en": "Rosé",
+    "colour": "rose",
+    "kind": "still",
+    "appearance": "bright pink",
+    "nose": "characteristic, pleasant, fruity",
+    "palate": "dry, fresh, savoury, mineral, harmonious, delicate",
+    "src": "colore: rosato brillante; odore: caratteristico, gradevole, fruttato; sapore: secco, fresco, sapido, minerale, armonico, delicato;"
+   },
+   {
+    "name": "“Gravina” Rosso",
+    "name_en": "Red",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "bright ruby red",
+    "nose": "typical, fruity, with hints of blackberry",
+    "palate": "dry, harmonious, round",
+    "src": "colore: rosso rubino brillante; odore: tipico, fruttato, con sentori di more; sapore: secco, armonico, rotondo;"
+   },
+   {
+    "name": "“Gravina” Spumante",
+    "name_en": "Sparkling",
+    "colour": "white",
+    "kind": "sparkling",
+    "appearance": "fine, persistent mousse; yellow, more or less intense, sometimes with greenish tints",
+    "nose": "characteristic with a delicate hint of yeast",
+    "palate": "lively, harmonious",
+    "src": "spuma: fine e persistente; colore: giallo più o meno intenso talvolta con riflessi verdolini; odore: caratteristico con delicato sentore di lievito; sapore: vivace, armonico;"
+   },
+   {
+    "name": "“Gravina” Passito",
+    "name_en": "Passito",
+    "colour": "white",
+    "kind": "dried-grape",
+    "appearance": "golden yellow tending to amber",
+    "nose": "intense, characteristic",
+    "palate": "velvety, pleasantly medium-sweet or sweet",
+    "src": "colore: giallo dorato con tendenza all’ambrato; odore: intenso caratteristico; sapore: vellutato, gradevolmente amabile o dolce;"
+   }
+  ],
+  "summary": "Gravina whites are pale straw, fresh, savoury and delicate, dry or medium-sweet; the rosé bright, fruity and mineral; the red bright ruby with blackberry hints, dry and round; plus a yeasty spumante and a golden, velvety passito.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "Gravina “bianco” (also spumante)",
+    "grapes": [
+     {
+      "name": "Greco",
+      "min": 50,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Malvasia Bianca e/o Bianca Lunga",
+      "min": 20,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Fiano, Verdeca, Bianco di Alessano e Chardonnay",
+      "min": null,
+      "max": 30,
+      "role": null
+     }
+    ],
+    "others": "Fiano, Verdeca, Bianco di Alessano and Chardonnay, not over 30%",
+    "basis": "vineyard",
+    "src": "Greco almeno 50%; Malvasia Bianca e/o Bianca Lunga almeno 20%. Possono concorrere alla produzione di detto vino le uve provenienti dalle varietà di Fiano, Verdeca, Bianco di Alessano e Chardonnay per non oltre il 30%."
+   },
+   {
+    "wine": "Gravina “rosso” e “rosato”",
+    "grapes": [
+     {
+      "name": "Montepulciano",
+      "min": 40,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Primitivo",
+      "min": 20,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Aglianico, Uva di Troia, Merlot e Cabernet Sauvignon",
+      "min": null,
+      "max": 30,
+      "role": null
+     }
+    ],
+    "others": "Aglianico, Uva di Troia, Merlot and Cabernet Sauvignon, not over 30%",
+    "basis": "vineyard",
+    "src": "Montepulciano almeno 40% Primitivo almeno 20%. Possono concorrere alla produzione di detti vini le uve provenienti dalle varietà di Aglianico, Uva di Troia, Merlot e Cabernet Sauvignon per non oltre il 30%."
+   },
+   {
+    "wine": "Gravina “Passito”",
+    "grapes": [
+     {
+      "name": "Malvasia",
+      "min": 100,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": null,
+    "basis": "vineyard",
+    "src": "Gravina “Passito” Malvasia 100%."
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Gravina Spumante",
+    "min_natural_alcohol": 10.5,
+    "min_must_weight": null,
+    "min_total_alcohol": 10,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Le uve destinate alla vinificazione devono assicurare un titolo alcolometrico volumico naturale minimo di 10,50% vol."
+   },
+   {
+    "term": "Gravina Bianco / Rosato",
+    "min_natural_alcohol": 10.5,
+    "min_must_weight": null,
+    "min_total_alcohol": 11,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "titolo alcolometrico volumico totale minimo: 11,00% vol;"
+   },
+   {
+    "term": "Gravina Rosso",
+    "min_natural_alcohol": 10.5,
+    "min_must_weight": null,
+    "min_total_alcohol": 11.5,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "titolo alcolometrico volumico totale minimo: 11,50% vol;"
+   },
+   {
+    "term": "Passito",
+    "min_natural_alcohol": null,
+    "min_must_weight": null,
+    "min_total_alcohol": 15,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "un contenuto minimo di zuccheri riduttori non inferiore al 23%. ... titolo alcolometrico volumico totale minimo: 15,00% vol; titolo alcolometrico volumico minimo svolto: 12,00%vol;"
+   }
+  ],
+  "notes": "Passito grapes need at least 23% reducing sugars after light drying (stated as %, not g/l, so not put in min_must_weight). The 10.5% natural minimum is stated generally for the denomination."
+ },
+ {
+  "id": "it-greco-di-bianco",
+  "wines": [
+   {
+    "name": "“Greco di Bianco”",
+    "name_en": "Sweet white",
+    "colour": "white",
+    "kind": "sweet",
+    "appearance": "yellow tending to golden, with possible amber tints",
+    "nose": "alcoholic, ethereal, characteristic of the wine",
+    "palate": "medium-sweet or sweet, soft, warm, harmonious, with a characteristic aftertaste",
+    "src": "- colore: giallo tendente al dorato con eventuali riflessi ambrati; - odore: alcolico, etereo, caratteristico del vino: - sapore: amabile o dolce, morbido, caldo, armonico con caratteristico retrogusto;"
+   }
+  ],
+  "summary": "Greco di Bianco is a golden, sometimes amber-tinged sweet white from Greco bianco, alcoholic and ethereal on the nose, medium-sweet or sweet, soft, warm and harmonious, released no earlier than November of the year after harvest.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "“Greco di Bianco”",
+    "grapes": [
+     {
+      "name": "Greco bianco",
+      "min": 95,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": "up to 5% grapes of other white varieties suitable in Calabria may be present in the vineyards",
+    "basis": "vineyard",
+    "src": "deve essere ottenuto esclusivamente dalle uve provenienti dai vigneti composti dal vitigno Greco bianco minimo 95%. È ammessa la presenza nei vigneti di non più del 5% di uve a bacca bianca provenienti da altri vitigni idonei alla coltivazione per la Regione Calabria."
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Greco di Bianco",
+    "min_natural_alcohol": 13,
+    "min_must_weight": null,
+    "min_total_alcohol": 17,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": "not before 1 November of the year after the harvest",
+    "src": "devono assicurare un titolo alcolometrico volumico naturale minimo di 13,00% vol; ... Il vino a DOC “Greco di Bianco” non può essere immesso al consumo prima del 1° Novembre dell’anno successivo a quello di produzione delle uve."
+   }
+  ],
+  "notes": "Minimum actual alcohol 14% vol. 'Riserva' and similar qualifications are prohibited."
+ },
+ {
+  "id": "it-greco-di-tufo",
+  "wines": [
+   {
+    "name": "“Greco di Tufo”",
+    "name_en": "White",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow, more or less intense",
+    "nose": "pleasant, intense, fine, characteristic",
+    "palate": "fresh, dry, harmonious",
+    "src": "“Greco di Tufo”: colore: giallo paglierino più o meno intenso; odore: gradevole, intenso, fine, caratteristico; sapore: fresco, secco, armonico;"
+   },
+   {
+    "name": "“Greco di Tufo” Riserva",
+    "name_en": "White, Riserva",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow, more or less intense",
+    "nose": "pleasant, intense, fine, characteristic",
+    "palate": "dry, fresh, harmonious",
+    "src": "“Greco di Tufo” Riserva: colore: giallo paglierino più o meno intenso; odore: gradevole, intenso, fine, caratteristico; sapore: secco, fresco, armonico;"
+   },
+   {
+    "name": "“Greco di Tufo” Spumante",
+    "name_en": "Sparkling (classic method)",
+    "colour": "white",
+    "kind": "sparkling",
+    "appearance": "fine, persistent mousse; straw yellow, more or less intense, with greenish or golden tints",
+    "nose": "characteristic, pleasant, with a delicate hint of yeast",
+    "palate": "savoury, fine and harmonious, extra brut to extra dry",
+    "src": "colore: giallo paglierino più o meno intenso con riflessi verdognoli o dorati; odore: caratteristico, gradevole, con delicato sentore di lievito; sapore: sapido, fine e armonico, del tipo da extrabrut a extradry;"
+   },
+   {
+    "name": "“Greco di Tufo” Spumante Riserva",
+    "name_en": "Sparkling Riserva (classic method)",
+    "colour": "white",
+    "kind": "sparkling",
+    "appearance": "fine, persistent mousse; straw yellow, more or less intense",
+    "nose": "characteristic, pleasant, with a delicate hint of yeast",
+    "palate": "savoury, fine and harmonious, extra brut to extra dry",
+    "src": "“Greco di Tufo” Spumante Riserva: spuma: fine e persistente; colore: giallo paglierino più o meno intenso; odore: caratteristico, gradevole, con delicato sentore di lievito; sapore: sapido, fine e armonico, del tipo da extrabrut, a extradry;"
+   }
+  ],
+  "summary": "Greco di Tufo is a straw-yellow white, pleasant, intense and fine on the nose, fresh, dry and harmonious; there is a Riserva and classic-method spumante with a delicate yeasty note, savoury and fine, extra brut to extra dry.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "all wines",
+    "grapes": [
+     {
+      "name": "Greco B.",
+      "min": 85,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Coda di Volpe B.",
+      "min": null,
+      "max": 15,
+      "role": null
+     }
+    ],
+    "others": null,
+    "basis": "vineyard",
+    "src": "Greco B.: minimo 85%; Coda di Volpe B.: massimo 15%."
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Greco di Tufo",
+    "min_natural_alcohol": 11,
+    "min_must_weight": null,
+    "min_total_alcohol": 11.5,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "un titolo alcolometrico volumico minimo naturale dell'11,00% vol."
+   },
+   {
+    "term": "Riserva",
+    "min_natural_alcohol": null,
+    "min_must_weight": null,
+    "min_total_alcohol": 12,
+    "min_ageing_months": 12,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": "1 November of the harvest year",
+    "release": null,
+    "src": "Per la tipologia “Greco di Tufo” Riserva il tempo minimo di affinamento non deve essere inferiore a 12 mesi a decorrere dal 1° novembre dell'anno della vendemmia."
+   },
+   {
+    "term": "Spumante",
+    "min_natural_alcohol": null,
+    "min_must_weight": null,
+    "min_total_alcohol": 12,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": 18,
+    "counted_from": "date of tirage",
+    "release": null,
+    "src": "La tipologia “Greco di Tufo” Spumante deve essere elaborata con un periodo minimo di affinamento in bottiglia sui lieviti di almeno 18 mesi a decorrere dalla data del tiraggio."
+   },
+   {
+    "term": "Spumante Riserva",
+    "min_natural_alcohol": null,
+    "min_must_weight": null,
+    "min_total_alcohol": 12,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": 36,
+    "counted_from": "date of tirage",
+    "release": null,
+    "src": "Per la tipologia “Greco di Tufo” Spumante Riserva, il tempo minimo di affinamento in bottiglia sui lieviti non deve essere inferiore a 36 mesi a decorrere dalla data del tiraggio."
+   }
+  ],
+  "notes": "Spumante bottle months are time on the lees in bottle from tirage (classic method only)."
+ },
+ {
+  "id": "it-grignolino-d-asti",
+  "wines": [
+   {
+    "name": "“Grignolino d'Asti”",
+    "name_en": "Red",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby red, more or less intense, tending to an orange hue if aged",
+    "nose": "characteristic and delicate perfume",
+    "palate": "dry, slightly tannic, pleasantly bitterish, with a persistent aftertaste",
+    "src": "colore: rosso rubino più o meno intenso con tendenza ad una tonalità arancione se invecchiato; odore: profumo caratteristico e delicato; sapore asciutto, leggermente tannico, gradevolmente e amarognolo con persistente retrogusto;"
+   }
+  ],
+  "summary": "Grignolino d'Asti is a ruby red that turns orange with age, delicate and characteristic on the nose, dry and slightly tannic with a pleasant bitterish note and a persistent finish.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "“Grignolino d'Asti”",
+    "grapes": [
+     {
+      "name": "Grignolino",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Freisa",
+      "min": null,
+      "max": 10,
+      "role": null
+     }
+    ],
+    "others": null,
+    "basis": "vineyard",
+    "src": "deve essere ottenuto dalle uve provenienti dai vigneti composti dal vitigno Grignolino. Possono concorrere alla produzione di detto vino le uve provenienti dal vitigno Freisa nei vigneti fino ad un massimo del 10 %."
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Grignolino d'Asti",
+    "min_natural_alcohol": 10.5,
+    "min_must_weight": null,
+    "min_total_alcohol": 11,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "un titolo alcolometrico volumico minimo naturale di 10,50 % vol"
+   }
+  ],
+  "notes": "Grignolino minimum not stated as a number; implied by the 10% cap on Freisa."
+ },
+ {
+  "id": "it-grignolino-del-monferrato-casalese",
+  "wines": [
+   {
+    "name": "“Grignolino del Monferrato Casalese” (anche vigna)",
+    "name_en": "Red",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby red, more or less intense, tending to orange",
+    "nose": "characteristic and delicate",
+    "palate": "dry, slightly tannic, pleasantly bitterish, with characteristic aftertaste",
+    "src": "- colore: rosso rubino più o meno intenso, con tendenza all'aranciato; - odore: caratteristico e delicato; - sapore: asciutto, leggermente tannico, gradevolmente amarognolo, con caratteristico retrogusto;"
+   },
+   {
+    "name": "“Grignolino del Monferrato Casalese” Riserva (anche vigna)",
+    "name_en": "Red, Riserva",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby-garnet red, tending to orange",
+    "nose": "characteristic and delicate, sometimes with spicy notes",
+    "palate": "dry, slightly tannic, pleasantly bitterish, characteristic",
+    "src": "- colore: rosso rubino-granato, con tendenza all'aranciato; - odore: caratteristico e delicato con note a volte speziate; - sapore: asciutto, leggermente tannico, gradevole amarognolo, caratteristico;"
+   },
+   {
+    "name": "“Grignolino del Monferrato Casalese” Spumante rosato",
+    "name_en": "Sparkling rosé (classic method)",
+    "colour": "rose",
+    "kind": "sparkling",
+    "appearance": "fine, persistent mousse; pink, more or less intense",
+    "nose": "fragrant, complex, characteristic of bottle refermentation",
+    "palate": "savoury, fine and harmonious, zero dosage to brut",
+    "src": "- spuma: fine e persistente; - colore: rosato più o meno intenso; - odore: fragrante, complesso, caratteristico della rifermentazione in bottiglia da - sapore: sapido, fine ed armonico, dosaggio zero a brut;"
+   }
+  ],
+  "summary": "Grignolino del Monferrato Casalese is a ruby red tending to orange, delicate, dry and slightly tannic with a pleasant bitterish finish; the Riserva, aged 30 months, shows spicy notes; there is also a classic-method spumante rosato.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "all wines",
+    "grapes": [
+     {
+      "name": "Grignolino",
+      "min": 95,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Freisa e Barbera",
+      "min": null,
+      "max": 5,
+      "role": null
+     }
+    ],
+    "others": "Freisa and Barbera, alone or together, max 5%",
+    "basis": "vineyard",
+    "src": "- Grignolino minimo 95%; - Freisa e Barbera da soli o congiuntamente massimo 5%."
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Spumante Rosato",
+    "min_natural_alcohol": 9.5,
+    "min_must_weight": null,
+    "min_total_alcohol": 12,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": 18,
+    "counted_from": "bottling (tirage)",
+    "release": null,
+    "src": "La durata del processo di elaborazione sui lieviti, a partire dall’imbottigliamento non deve essere inferiore a diciotto mesi"
+   },
+   {
+    "term": "Grignolino del Monferrato Casalese",
+    "min_natural_alcohol": 11.5,
+    "min_must_weight": null,
+    "min_total_alcohol": 12,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Per il Grignolino del Monferrato Casalese: Resa uva t/ha: 8 Titolo alcolometrico volumico naturale minimo: 11,50%"
+   },
+   {
+    "term": "Vigna",
+    "min_natural_alcohol": 12,
+    "min_must_weight": null,
+    "min_total_alcohol": 12,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Per il Grignolino del Monferrato Casalese vigna: Resa uva t/ha: 8 Titolo alcolometrico volumico naturale minimo: 12,00%;"
+   },
+   {
+    "term": "Riserva (also vigna)",
+    "min_natural_alcohol": 12,
+    "min_must_weight": null,
+    "min_total_alcohol": 12.5,
+    "min_ageing_months": 30,
+    "wood_months": 18,
+    "bottle_months": null,
+    "counted_from": "1 November of the harvest year",
+    "release": null,
+    "src": "Durata: 30 mesi di cui almeno 18 mesi in contenitori di legno; Decorrenza: 1° novembre dell’anno di raccolta delle uve."
+   }
+  ],
+  "notes": "Spumante rosato odore line is cut off in the text ('... in bottiglia da'). Spumante bottle months = time on lees in bottle."
+ },
+ {
+  "id": "it-grottino-di-roccanova",
+  "wines": [
+   {
+    "name": "“Grottino di Roccanova” Rosso",
+    "name_en": "Red",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby red",
+    "nose": "intense, persistent",
+    "palate": "typical, characteristic, dry",
+    "src": "Rosso: Colore: rosso rubino; Odore: intenso, persistente; Sapore: tipico, caratteristico, secco;"
+   },
+   {
+    "name": "“Grottino di Roccanova” Rosso Riserva",
+    "name_en": "Red, Riserva",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby red tending to garnet",
+    "nose": "intense, persistent",
+    "palate": "typical, characteristic, dry",
+    "src": "“Grottino di Roccanova” Rosso Riserva Colore: rosso rubino tendente al granato Odore: intenso, persistente; Sapore: tipico, caratteristico, secco;"
+   },
+   {
+    "name": "“Grottino di Roccanova” Bianco",
+    "name_en": "White",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow",
+    "nose": "intense, fruity",
+    "palate": "typical, dry",
+    "src": "“Grottino di Roccanova” Bianco: Colore: giallo paglierino; Odore: intenso, fruttato; Sapore: tipico, secco;"
+   },
+   {
+    "name": "“Grottino di Roccanova” Rosato",
+    "name_en": "Rosé",
+    "colour": "rose",
+    "kind": "still",
+    "appearance": "pink",
+    "nose": "intense, fruity",
+    "palate": "fresh, balanced, dry",
+    "src": "“Grottino di Roccanova” Rosato: Colore: Rosato; Odore: intenso fruttato; Sapore: fresco, equilibrato, secco;"
+   }
+  ],
+  "summary": "Grottino di Roccanova wines are dry: a ruby red, intense and persistent, with a Riserva matured 36 months in cave; a straw-yellow white and a rosé, both intense and fruity, the rosé fresh and balanced.",
+  "pairings": [],
+  "shares": [],
+  "ladder": [
+   {
+    "term": "Bianco",
+    "min_natural_alcohol": 11,
+    "min_must_weight": null,
+    "min_total_alcohol": 11,
+    "min_ageing_months": 5,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": "1 November of the harvest year",
+    "release": "only after the 5-month maturation period",
+    "src": "nella tipologia “Bianco”, può avvenire solo dopo il periodo di maturazione obbligatorio di 5 mesi a partire dal 1°novembre dell’anno di produzione delle uve."
+   },
+   {
+    "term": "Rosato",
+    "min_natural_alcohol": 11.5,
+    "min_must_weight": null,
+    "min_total_alcohol": 11.5,
+    "min_ageing_months": 5,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": "1 November of the harvest year",
+    "release": "only after the 5-month maturation period",
+    "src": "nella tipologia “Rosato”, può avvenire solo dopo il periodo di maturazione obbligatorio di 5 mesi a partire dal 1° novembre dell'anno di produzione delle uve."
+   },
+   {
+    "term": "Rosso",
+    "min_natural_alcohol": 12,
+    "min_must_weight": null,
+    "min_total_alcohol": 12,
+    "min_ageing_months": 9,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": "1 November of the harvest year",
+    "release": "only after the 9-month maturation period",
+    "src": "nella tipologia “Rosso”, può avvenire solo dopo il periodo di maturazione obbligatorio di 9 mesi a partire dal 1°novembre dell’anno di produzione delle uve."
+   },
+   {
+    "term": "Rosso Riserva",
+    "min_natural_alcohol": 13,
+    "min_must_weight": null,
+    "min_total_alcohol": 13,
+    "min_ageing_months": 36,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": "1 November of the harvest year",
+    "release": "only after the 36-month maturation in cave (grotta)",
+    "src": "nella tipologia “Rosso Riserva”, può avvenire solo dopo il periodo di maturazione in grotta obbligatorio di 36 mesi a partire dal 1°novembre dell’anno di produzione delle uve."
+   }
+  ],
+  "notes": "No art2 (grape varieties) text in the pack, so shares are empty. Riserva maturation is specified as 'in grotta' (in cave), not in wood."
+ }
+]

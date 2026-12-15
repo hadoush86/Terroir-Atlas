@@ -1,0 +1,3424 @@
+[
+ {
+  "id": "fr-savennieres-roche-aux-moines",
+  "wines": [],
+  "summary": null,
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "all wines",
+    "grapes": [
+     {
+      "name": "chenin B",
+      "min": 100,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": null,
+    "basis": "blend",
+    "src": "Les vins sont issus du cépage chenin B."
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Vins secs",
+    "min_natural_alcohol": 12.5,
+    "min_must_weight": {
+     "value": 204,
+     "unit": "g/l sugar"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": "from 1 July of the year following the harvest",
+    "src": "Vins secs 204 12,5 %"
+   },
+   {
+    "term": "Vins moelleux ou doux",
+    "min_natural_alcohol": 15.5,
+    "min_must_weight": {
+     "value": 255,
+     "unit": "g/l sugar"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": "from 1 July of the year following the harvest",
+    "src": "Vins moelleux ou doux 255 15,5 %"
+   }
+  ],
+  "notes": "Chapter X extract has no product description, so no tasting notes. Dry vs moelleux/doux are style rungs, not a quality hierarchy. Minimum acquired alcohol after fermentation 11.5% (not total alcohol) not placed in ladder. Elevage at least until 15 June of the year after harvest; release date applies to all wines. Single-variety rule (chenin B) entered as min 100."
+ },
+ {
+  "id": "fr-savigny-les-beaune",
+  "wines": [
+   {
+    "name": "Vins rouges",
+    "name_en": "Red",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "deeper colour when from the slope north of the commune",
+    "nose": null,
+    "palate": "tender and fruity, with a fine texture and discreet tannins; silky, delicate, supple, fruity and charming from youth (slope south of the commune); more power and great ageing potential (slope north of the commune); much fruit and flesh on the colluvial cone",
+    "src": "Les vins rouges sont tendres et fruités, avec une belle texture et des tanins discrets."
+   },
+   {
+    "name": "Vins bénéficiant de la mention « premier cru »",
+    "name_en": "Premier cru",
+    "colour": null,
+    "kind": "still",
+    "appearance": null,
+    "nose": null,
+    "palate": "generally more substantial",
+    "src": "Les vins bénéficiant de la mention « premier cru » sont en général plus consistants."
+   },
+   {
+    "name": "Vins blancs",
+    "name_en": "White",
+    "colour": "white",
+    "kind": "still",
+    "appearance": null,
+    "nose": "fruity and floral aromatic notes in youth",
+    "palate": "balanced, supple",
+    "src": "Les vins blancs sont équilibrés, souples, et présentent généralement au nez, des notes aromatiques fruitées et florales dans leur jeunesse."
+   }
+  ],
+  "summary": "Pinot Noir reds that are tender and fruity with fine texture and discreet tannins, from silky and charming to more powerful and age-worthy; premier cru wines are generally more substantial. Whites are balanced and supple, fruity and floral in youth.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "Vins blancs",
+    "grapes": [
+     {
+      "name": "chardonnay B",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "pinot blanc B",
+      "min": null,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": null,
+    "basis": null,
+    "src": "Les vins blancs sont issus des cépages chardonnay B et pinot blanc B."
+   },
+   {
+    "wine": "Vins rouges",
+    "grapes": [
+     {
+      "name": "pinot noir N",
+      "min": null,
+      "max": null,
+      "role": "principal"
+     },
+     {
+      "name": "chardonnay B",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "pinot blanc B",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "pinot gris G",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     }
+    ],
+    "others": "accessory varieties only as vines interplanted in the vineyard, up to 15% together within each parcel",
+    "basis": "vineyard",
+    "src": "Pour les vins rouges, les cépages accessoires sont autorisés uniquement en mélange de plants dans les vignes. Leur proportion totale est limitée à 15 % au sein de chaque parcelle."
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Savigny-lès-Beaune (white)",
+    "min_natural_alcohol": 11,
+    "min_must_weight": {
+     "value": 178,
+     "unit": "g/l sugar"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": "from 30 April of the year following the harvest",
+    "src": "Vins blancs 178 11 %"
+   },
+   {
+    "term": "Savigny-lès-Beaune (red)",
+    "min_natural_alcohol": 10.5,
+    "min_must_weight": {
+     "value": 180,
+     "unit": "g/l sugar"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": "from 31 May of the year following the harvest",
+    "src": "Vins rouges 180 10,5 %"
+   },
+   {
+    "term": "Premier cru (white)",
+    "min_natural_alcohol": 11.5,
+    "min_must_weight": {
+     "value": 187,
+     "unit": "g/l sugar"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": "from 30 April of the year following the harvest",
+    "src": "Vins susceptibles de bénéficier de la mention « premier cru » Vins blancs 187 11,5 %"
+   },
+   {
+    "term": "Premier cru (red)",
+    "min_natural_alcohol": 11,
+    "min_must_weight": {
+     "value": 189,
+     "unit": "g/l sugar"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": "from 31 May of the year following the harvest",
+    "src": "Vins rouges 189 11 %"
+   }
+  ],
+  "notes": "Release dates are stated by colour for all wines, applied to both levels. Elevage until at least 15 April (white) / 15 May (red) of the year after harvest. Names of climats follow premier cru conditions; DGC 'Côte de Beaune' (red) has no own numbers in the extract."
+ },
+ {
+  "id": "fr-seyssel",
+  "wines": [
+   {
+    "name": "Vins tranquilles",
+    "name_en": "White, still",
+    "colour": "white",
+    "kind": "still",
+    "appearance": null,
+    "nose": "frequently marked by notes of white flowers",
+    "palate": "a few notes of honey and acacia on the palate; supported by an impression of freshness that gives the wine fine elegance; may contain fermentable sugars, then labelled \"demi-secs\"",
+    "src": "Les vins tranquilles présentent un nez marqué fréquemment par des notes de fleurs blanches, complété en bouche par quelques notes de miel et d’acacia. L’ensemble est soutenu par une impression de fraîcheur qui confère au vin une belle élégance."
+   },
+   {
+    "name": "Vins mousseux",
+    "name_en": "White, sparkling",
+    "colour": "white",
+    "kind": "sparkling",
+    "appearance": null,
+    "nose": null,
+    "palate": "lively, fragrant attack on the palate, possibly with some notes of cooked fruit and gingerbread; complex finish from ageing on lees",
+    "src": "Les vins mousseux, issus de l’assemblage des cépages blancs, se caractérisent par une attaque en bouche vive et parfumée, pouvant présenter quelques notes de fruits cuits et de pain d’épice. Une finale complexe leur est conférée par l’élevage sur lies."
+   }
+  ],
+  "summary": "White-only: still wines with white-flower nose, hints of honey and acacia and a fresh, elegant frame, sometimes demi-sec; bottle-fermented sparkling wines are lively and fragrant, with cooked-fruit and gingerbread notes and a complex finish from lees ageing.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "all wines",
+    "grapes": [
+     {
+      "name": "Altesse B",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Chasselas B",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Molette B",
+      "min": null,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": null,
+    "basis": null,
+    "src": "Altesse B Chasselas B Molette B"
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Seyssel (vins tranquilles)",
+    "min_natural_alcohol": 10,
+    "min_must_weight": null,
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Le titre alcoométrique volumique naturel minimum des vins tranquilles est fixé à 10 %."
+   }
+  ],
+  "notes": "Single document lists varieties without proportions. Sparkling wines made by second fermentation in bottle; no ageing minimum or must weight for them in this text."
+ },
+ {
+  "id": "fr-tavel",
+  "wines": [],
+  "summary": null,
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "all wines",
+    "grapes": [
+     {
+      "name": "bourboulenc B",
+      "min": null,
+      "max": 60,
+      "role": "principal"
+     },
+     {
+      "name": "cinsaut N",
+      "min": null,
+      "max": 60,
+      "role": "principal"
+     },
+     {
+      "name": "clairette B",
+      "min": null,
+      "max": 60,
+      "role": "principal"
+     },
+     {
+      "name": "clairette rose Rs",
+      "min": null,
+      "max": 60,
+      "role": "principal"
+     },
+     {
+      "name": "grenache blanc B",
+      "min": null,
+      "max": 60,
+      "role": "principal"
+     },
+     {
+      "name": "grenache gris G",
+      "min": null,
+      "max": 60,
+      "role": "principal"
+     },
+     {
+      "name": "grenache N",
+      "min": null,
+      "max": 60,
+      "role": "principal"
+     },
+     {
+      "name": "mourvèdre N",
+      "min": null,
+      "max": 60,
+      "role": "principal"
+     },
+     {
+      "name": "piquepoul blanc B",
+      "min": null,
+      "max": 60,
+      "role": "principal"
+     },
+     {
+      "name": "piquepoul gris G",
+      "min": null,
+      "max": 60,
+      "role": "principal"
+     },
+     {
+      "name": "piquepoul noir N",
+      "min": null,
+      "max": 60,
+      "role": "principal"
+     },
+     {
+      "name": "syrah N",
+      "min": null,
+      "max": 60,
+      "role": "principal"
+     },
+     {
+      "name": "calitor N",
+      "min": null,
+      "max": 10,
+      "role": "accessory"
+     },
+     {
+      "name": "carignan blanc B",
+      "min": null,
+      "max": 10,
+      "role": "accessory"
+     },
+     {
+      "name": "carignan N",
+      "min": null,
+      "max": 10,
+      "role": "accessory"
+     }
+    ],
+    "others": "grenache N, grenache blanc B and grenache gris G together more than 30% and less than 60% of plantings; rules do not apply to growers who do not vinify their crop and farm less than 1.5 ha",
+    "basis": "vineyard",
+    "src": "La proportion de l’ensemble des cépages grenache N, grenache blanc B et grenache gris G est supérieure à 30% et inférieure à 60 % de l’encépagement ; - La proportion de chacun des cépages principaux est inférieure ou égale à 60 % de l’encépagement ;"
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Tavel",
+    "min_natural_alcohol": 11.5,
+    "min_must_weight": null,
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Les vins présentent un titre alcoométrique volumique naturel minimum de 11,5 %."
+   }
+  ],
+  "notes": "Rosé-only AOC. Chapter X extract has no product description, so no tasting notes. Minimum sugar value missing from the extract. Release per article D.645-17 (no date given)."
+ },
+ {
+  "id": "fr-touraine",
+  "wines": [
+   {
+    "name": "Vins tranquilles",
+    "name_en": "Still wines (all)",
+    "colour": null,
+    "kind": "still",
+    "appearance": null,
+    "nose": null,
+    "palate": "roundness on the palate, fresh and well-balanced finishes",
+    "src": "Les vins bénéficiant de l’appellation d’origine contrôlée « Touraine » sont des vins présentant de la rondeur en bouche et des finales fraiches et bien équilibrées."
+   },
+   {
+    "name": "Vins blancs",
+    "name_en": "White",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "robe often pale gold",
+    "nose": "aromatic range from fruity notes recalling citrus or exotic fruit to floral notes recalling white flowers",
+    "palate": "keep a sensation of freshness on the finish",
+    "src": "Les vins blancs, à la robe souvent or pâle, déclinent une palette aromatique pouvant aller de notes fruitées rappelant les agrumes ou les fruits exotiques, aux notes florales, rappelant les fleurs blanches. Ils conservent en fin de bouche une sensation de fraîcheur."
+   },
+   {
+    "name": "Vins rosés",
+    "name_en": "Rosé",
+    "colour": "rose",
+    "kind": "still",
+    "appearance": null,
+    "nose": "delicate aromas that may recall blackcurrant, exotic fruit or citrus",
+    "palate": null,
+    "src": "Les vins rosés s’ouvrent sur des arômes délicats qui peuvent rappeler le cassis, les fruits exotiques ou les agrumes."
+   },
+   {
+    "name": "Vins rouges issus du cépage gamay N (indication « gamay », mention « primeur » ou « nouveau »)",
+    "name_en": "Red, Gamay / primeur",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "frequently a cherry-coloured robe",
+    "nose": "warm aromas of small red fruits",
+    "palate": "silky tannins; balanced wines combining lightness and finesse",
+    "src": "arborent fréquemment une robe cerise et dévoilent généralement des arômes chaleureux de petits fruits rouges sur des tanins soyeux. Ce sont des vins équilibrés, alliant légèreté et finesse."
+   },
+   {
+    "name": "Vins rouges d'assemblages ou du seul cépage cabernet franc N",
+    "name_en": "Red, blends or Cabernet Franc",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "colours from dark ruby to deep garnet",
+    "nose": "aromatic expression combining red fruit and black fruit",
+    "palate": "elegant and powerful, with good tannic structure",
+    "src": "Ceux issus d'assemblages ou du seul cépage cabernet franc N, à l’ouest du méridien de Tours, sont des vins élégants et puissants, avec une bonne structure tannique, et dont l’expression aromatique allie fruits rouges et fruits noirs, sur des couleurs allant du rubis sombre au grenat profond."
+   },
+   {
+    "name": "Vins mousseux blancs et rosés",
+    "name_en": "Sparkling, white and rosé",
+    "colour": null,
+    "kind": "sparkling",
+    "appearance": null,
+    "nose": "fruity notes; a brioche nuance may emerge with time",
+    "palate": "acid-led structure giving freshness and finesse",
+    "src": "Les vins mousseux blancs et rosés sont forgés sur une structure à dominante acide qui apporte aux vins toute sa fraîcheur et sa finesse. Cette acidité est accompagnée de notes fruitées et une nuance briochée peut s’affirmer avec le temps."
+   },
+   {
+    "name": "Amboise, vins rosés",
+    "name_en": "Amboise, rosé",
+    "colour": "rose",
+    "kind": "still",
+    "appearance": null,
+    "nose": null,
+    "palate": "fruity and fresh",
+    "src": "Les vins rosés sont fruités et frais,"
+   },
+   {
+    "name": "Amboise, vins rouges",
+    "name_en": "Amboise, red",
+    "colour": "red",
+    "kind": "still",
+    "appearance": null,
+    "nose": "fairly intense aromatic expression, mainly red fruit notes",
+    "palate": "good tannic structure",
+    "src": "les vins rouges, qui disposent d’une bonne structure tannique, ont une expression aromatique assez intense, évoquant principalement des notes de fruits rouges"
+   }
+  ],
+  "summary": "Round wines with fresh, balanced finishes: pale-gold whites with citrus, exotic-fruit and white-flower notes, delicate rosés, light silky Gamay reds, and elegant, powerful Cabernet Franc or blended reds; sparkling wines are fresh, with brioche notes over time.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "Touraine, vins blancs",
+    "grapes": [
+     {
+      "name": "sauvignon B",
+      "min": null,
+      "max": null,
+      "role": "principal"
+     },
+     {
+      "name": "sauvignon gris G",
+      "min": null,
+      "max": 20,
+      "role": "accessory"
+     }
+    ],
+    "others": "wine made mainly from the principal variety (blending rule)",
+    "basis": "vineyard",
+    "src": "La proportion du cépage sauvignon gris est Vins blancs inférieure ou égale à 20 % de l’encépagement"
+   },
+   {
+    "wine": "Touraine, vins rouges",
+    "grapes": [
+     {
+      "name": "cabernet franc N",
+      "min": null,
+      "max": null,
+      "role": "principal"
+     },
+     {
+      "name": "cot N",
+      "min": 50,
+      "max": null,
+      "role": "principal"
+     },
+     {
+      "name": "cabernet-sauvignon N",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "gamay N",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "pinot noir N",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     }
+    ],
+    "others": "principal varieties together at least 80%; cot N more than 50%; holdings entirely west of the Tours meridian may have cabernet franc N as sole principal variety, at least 80%; wine blended in the same proportions as the plantings",
+    "basis": "vineyard",
+    "src": "La proportion des cépages principaux est supérieure ou égale à 80 % de l’encépagement ; - La proportion du cépage cot N est supérieure à 50 % de l’encépagement."
+   },
+   {
+    "wine": "Touraine Gamay (indication « gamay »)",
+    "grapes": [
+     {
+      "name": "gamay N",
+      "min": 85,
+      "max": null,
+      "role": "principal"
+     },
+     {
+      "name": "cabernet franc N",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "cabernet-sauvignon N",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "cot N",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "pinot noir N",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     }
+    ],
+    "others": "principal variety at least 85% of plantings and of the blend",
+    "basis": "vineyard",
+    "src": "La proportion du cépage principal est supérieure « gamay » ou égale à 85 % de l’encépagement."
+   },
+   {
+    "wine": "Touraine primeur / nouveau, vins rouges",
+    "grapes": [
+     {
+      "name": "gamay N",
+      "min": 100,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": null,
+    "basis": null,
+    "src": "Vins rouges susceptibles de bénéficier de la gamay N mention «primeur» ou « nouveau »"
+   },
+   {
+    "wine": "Touraine, vins rosés (tranquilles, mousseux, primeur ou nouveau)",
+    "grapes": [
+     {
+      "name": "cabernet franc N",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "cabernet-sauvignon N",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "cot N",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "gamay N",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "grolleau N",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "grolleau gris G",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "meunier N",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "pineau d’Aunis N",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "pinot gris G",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "pinot noir N",
+      "min": null,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": "for still and primeur/nouveau rosés: at least 2 varieties compulsory, none above 70% of plantings or of the blend",
+    "basis": "vineyard",
+    "src": "2 cépages sont obligatoirement présents dans de bénéficier de la mention «primeur» ou l’encépagement, sans que la proportion de l’un ne « nouveau » puisse être supérieure à 70 % de l’encépagement."
+   },
+   {
+    "wine": "Touraine, vins blancs mousseux",
+    "grapes": [
+     {
+      "name": "chardonnay B",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "chenin B",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "cabernet franc N",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "grolleau N",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "grolleau gris G",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "orbois B",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "pineau d’Aunis N",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "pinot noir N",
+      "min": null,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": "chenin B or orbois B at least 60% of the cuvée",
+    "basis": "blend",
+    "src": "Le cépage chenin B ou le cépage orbois B représente au moins 60 % de la cuvée."
+   },
+   {
+    "wine": "Amboise, vins blancs",
+    "grapes": [
+     {
+      "name": "chenin B",
+      "min": 100,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": null,
+    "basis": null,
+    "src": "Dénomination géographique complémentaire «Amboise» Vins blancs chenin B"
+   },
+   {
+    "wine": "Amboise, vins rouges et rosés",
+    "grapes": [
+     {
+      "name": "cabernet franc N",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "cabernet-sauvignon N",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "cot N",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "gamay N",
+      "min": null,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": null,
+    "basis": null,
+    "src": "cabernet franc N, cabernet-sauvignon N, cot N et Vins rouges et rosés gamay N"
+   },
+   {
+    "wine": "Azay-le-Rideau, vins blancs",
+    "grapes": [
+     {
+      "name": "chenin B",
+      "min": 100,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": null,
+    "basis": null,
+    "src": "Dénomination géographique complémentaire «Azay-le-Rideau» Vins blancs chenin B"
+   },
+   {
+    "wine": "Azay-le-Rideau, vins rosés",
+    "grapes": [
+     {
+      "name": "grolleau N",
+      "min": 60,
+      "max": null,
+      "role": "principal"
+     },
+     {
+      "name": "cabernet franc N",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "cabernet-sauvignon N",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "cot N",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "gamay N",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     }
+    ],
+    "others": "cabernet franc N and cabernet-sauvignon N together up to 10%",
+    "basis": "vineyard",
+    "src": "La proportion du cépage grolleau N est supérieure ou égale à 60% de l’encépagement ; Vins rosés - La proportion des cépages cabernet franc N et cabernet-sauvignon N est inférieure ou égale à 10% de l’encépagement."
+   },
+   {
+    "wine": "Chenonceaux, vins blancs",
+    "grapes": [
+     {
+      "name": "sauvignon B",
+      "min": 100,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": null,
+    "basis": null,
+    "src": "Dénomination géographique complémentaire «Chenonceaux» Vins blancs sauvignon B"
+   },
+   {
+    "wine": "Chenonceaux, vins rouges",
+    "grapes": [
+     {
+      "name": "cot N",
+      "min": 50,
+      "max": 65,
+      "role": "principal"
+     },
+     {
+      "name": "cabernet franc N",
+      "min": 35,
+      "max": 50,
+      "role": "principal"
+     },
+     {
+      "name": "gamay N",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     }
+    ],
+    "others": null,
+    "basis": "vineyard",
+    "src": "La proportion du cépage cot N est comprise entre 50 % et 65 % de l’encépagement ; Vins rouges - La proportion du cépage cabernet franc N est comprise entre 35 % et 50 % de l’encépagement."
+   },
+   {
+    "wine": "Mesland, vins blancs",
+    "grapes": [
+     {
+      "name": "chenin B",
+      "min": 60,
+      "max": null,
+      "role": "principal"
+     },
+     {
+      "name": "sauvignon B",
+      "min": null,
+      "max": 30,
+      "role": "accessory"
+     },
+     {
+      "name": "chardonnay B",
+      "min": null,
+      "max": 15,
+      "role": "accessory"
+     }
+    ],
+    "others": "chardonnay B no more than sauvignon B",
+    "basis": "vineyard",
+    "src": "La proportion du cépage chenin B est supérieure ou égale à 60 % de l’encépagement ; - La proportion du cépage sauvignon B est inférieure ou égale à 30 % de l’encépagement ;"
+   },
+   {
+    "wine": "Mesland, vins rouges",
+    "grapes": [
+     {
+      "name": "gamay N",
+      "min": 60,
+      "max": null,
+      "role": "principal"
+     },
+     {
+      "name": "cot N",
+      "min": 10,
+      "max": 30,
+      "role": "complementary"
+     },
+     {
+      "name": "cabernet franc N",
+      "min": 10,
+      "max": 30,
+      "role": "complementary"
+     }
+    ],
+    "others": "wine blended from the 3 varieties, principal variety in the majority",
+    "basis": "vineyard",
+    "src": "La proportion du cépage gamay N est supérieure ou égale à 60 % de l’encépagement ; - La proportion du cépage cot N est comprise Vins rouges entre 10 % et 30 % de l’encépagement ;"
+   },
+   {
+    "wine": "Mesland, vins rosés",
+    "grapes": [
+     {
+      "name": "gamay N",
+      "min": 80,
+      "max": null,
+      "role": "principal"
+     },
+     {
+      "name": "cabernet franc N",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "cot N",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     }
+    ],
+    "others": null,
+    "basis": "vineyard",
+    "src": "La proportion du cépage gamay N est supérieure Vins rosés ou égale à 80 % de l’encépagement."
+   },
+   {
+    "wine": "Oisly, vins blancs",
+    "grapes": [
+     {
+      "name": "sauvignon B",
+      "min": 100,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": null,
+    "basis": null,
+    "src": "Dénomination géographique complémentaire «Oisly» Vins blancs sauvignon B"
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Touraine (white and rosé)",
+    "min_natural_alcohol": 10,
+    "min_must_weight": {
+     "value": 162,
+     "unit": "g/l sugar"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Vins blancs et rosés 162 10%"
+   },
+   {
+    "term": "Touraine (red and Touraine Gamay)",
+    "min_natural_alcohol": 10,
+    "min_must_weight": {
+     "value": 171,
+     "unit": "g/l sugar"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Vins rouges, vins susceptibles de bénéficier de l’indication 171 10%"
+   },
+   {
+    "term": "Touraine (base wines for white and rosé sparkling)",
+    "min_natural_alcohol": 9.5,
+    "min_must_weight": {
+     "value": 153,
+     "unit": "g/l sugar"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Vins de base destinés à la production de vins mousseux 153 9,5%"
+   },
+   {
+    "term": "Amboise (white)",
+    "min_natural_alcohol": 10.5,
+    "min_must_weight": {
+     "value": 170,
+     "unit": "g/l sugar"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Dénomination géographique complémentaire «Amboise» Vins blancs 170 10,5%"
+   },
+   {
+    "term": "Amboise (rosé)",
+    "min_natural_alcohol": 10,
+    "min_must_weight": {
+     "value": 162,
+     "unit": "g/l sugar"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Vins rosés 162 10% Vins rouges 171 10% Dénomination géographique complémentaire «Azay-le-Rideau»"
+   },
+   {
+    "term": "Amboise (red)",
+    "min_natural_alcohol": 10,
+    "min_must_weight": {
+     "value": 171,
+     "unit": "g/l sugar"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Vins rosés 162 10% Vins rouges 171 10% Dénomination géographique complémentaire «Azay-le-Rideau»"
+   },
+   {
+    "term": "Azay-le-Rideau (white)",
+    "min_natural_alcohol": 10,
+    "min_must_weight": {
+     "value": 162,
+     "unit": "g/l sugar"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Dénomination géographique complémentaire «Azay-le-Rideau» Vins blancs 162 10%"
+   },
+   {
+    "term": "Azay-le-Rideau (rosé)",
+    "min_natural_alcohol": 9.5,
+    "min_must_weight": {
+     "value": 153,
+     "unit": "g/l sugar"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Vins rosés 153 9,5% Dénomination géographique complémentaire «Chenonceaux »"
+   },
+   {
+    "term": "Chenonceaux (white)",
+    "min_natural_alcohol": 11,
+    "min_must_weight": {
+     "value": 179,
+     "unit": "g/l sugar"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Dénomination géographique complémentaire «Chenonceaux » Vins blancs 179 11%"
+   },
+   {
+    "term": "Chenonceaux (red)",
+    "min_natural_alcohol": 11,
+    "min_must_weight": {
+     "value": 189,
+     "unit": "g/l sugar"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Vins blancs 179 11% Vins rouges 189 11%"
+   },
+   {
+    "term": "Mesland (white and rosé)",
+    "min_natural_alcohol": 10,
+    "min_must_weight": {
+     "value": 162,
+     "unit": "g/l sugar"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Dénomination géographique complémentaire «Mesland» Vins blancs et rosés 162 10%"
+   },
+   {
+    "term": "Mesland (red)",
+    "min_natural_alcohol": 10,
+    "min_must_weight": {
+     "value": 171,
+     "unit": "g/l sugar"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Vins blancs et rosés 162 10% Vins rouges 171 10% Dénomination géographique complémentaire «Oisly»"
+   },
+   {
+    "term": "Oisly (white)",
+    "min_natural_alcohol": 11,
+    "min_must_weight": {
+     "value": 179,
+     "unit": "g/l sugar"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Dénomination géographique complémentaire «Oisly» Vins blancs 179 11 %"
+   }
+  ],
+  "notes": "Ladder rungs are the base AOC and its five dénominations géographiques complémentaires by colour (parallel rather than strictly hierarchical). Chapter IX extract is truncated (no release dates or elevage); primeur/nouveau has no own numbers here. Amboise white description is truncated ('généralement secs, mais pe...') and left out. Sole-variety entries in the encépagement table given min 100. Cot N rule is 'more than 50%' (entered as min 50)."
+ },
+ {
+  "id": "fr-touraine-noble-joue",
+  "wines": [],
+  "summary": null,
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "all wines",
+    "grapes": [
+     {
+      "name": "meunier N",
+      "min": 40,
+      "max": null,
+      "role": "principal"
+     },
+     {
+      "name": "pinot gris G",
+      "min": 20,
+      "max": null,
+      "role": "complementary"
+     },
+     {
+      "name": "pinot noir N",
+      "min": 10,
+      "max": null,
+      "role": "complementary"
+     }
+    ],
+    "others": null,
+    "basis": "vineyard",
+    "src": "a) La proportion du cépage meunier N est supérieure ou égale à 40 % de l’encépagement ; b) La proportion du cépage pinot gris G est supérieure ou égale à 20 % de l’encépagement ; c) La proportion du cépage pinot noir N est supérieure ou égale à 10 % de l’encépagement."
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Touraine Noble Joué",
+    "min_natural_alcohol": 10.5,
+    "min_must_weight": {
+     "value": 170,
+     "unit": "g/l sugar"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "inférieure à 170 grammes par litre de moût. b) Titre alcoométrique volumique naturel minimum : Les vins présentent un titre alcoométrique volumique naturel minimum de 10,5 %."
+   }
+  ],
+  "notes": "Rosé-only AOC. Chapter X extract has no product description, so no tasting notes. Release per article D.645-17 (no date given)."
+ },
+ {
+  "id": "fr-tursan",
+  "wines": [
+   {
+    "name": "Vins rouges",
+    "name_en": "Red",
+    "colour": "red",
+    "kind": "still",
+    "appearance": null,
+    "nose": "fruitiness brought by cabernet franc N or cabernet-sauvignon N and fer N",
+    "palate": "structured by supple tannins; tannat N brings substance and fruit; direct, frank wines",
+    "src": "Les tanins souples structurent les vins rouges. Le cépage tannat N apporte sa matière et son fruit."
+   },
+   {
+    "name": "Vins rosés",
+    "name_en": "Rosé",
+    "colour": "rose",
+    "kind": "still",
+    "appearance": null,
+    "nose": null,
+    "palate": "fresh, fruity and structured",
+    "src": "Les vins rosés sont frais, fruités et structurés."
+   },
+   {
+    "name": "Vins blancs",
+    "name_en": "White",
+    "colour": "white",
+    "kind": "still",
+    "appearance": null,
+    "nose": "a certain aromatic complexity; aromas of white flowers and exotic fruit dominate",
+    "palate": "balance centred on freshness and richness on the palate",
+    "src": "Les vins blancs présentent une certaine complexité aromatique et un équilibre centré sur la fraîcheur et le gras en bouche. Les arômes de fleurs blanches et de fruits exotiques dominent."
+   }
+  ],
+  "summary": "Dry still wines in three colours: reds structured by supple tannins, direct and frank, with Tannat bringing substance and fruit; rosés fresh, fruity and structured; whites aromatically complex, white flowers and exotic fruit, fresh yet rich on the palate.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "all wines",
+    "grapes": [
+     {
+      "name": "Petit Manseng B",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Chenin B",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Gros Manseng B",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Sauvignon Gris G",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Fer N",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Sauvignon Blanc B",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Claverie B",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Cabernet-Sauvignon N",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Merlot N",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Baroque B",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Cabernet Franc N",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Tannat N",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Raffiat de Moncade B",
+      "min": null,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": null,
+    "basis": null,
+    "src": "Petit Manseng B Chenin B Gros Manseng B Sauvignon Gris G Fer N Sauvignon Blanc B Claverie B Cabernet-Sauvignon N Merlot N Baroque B Cabernet Franc N Tannat N Raffiat de Moncade B"
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Tursan (white and rosé)",
+    "min_natural_alcohol": 11,
+    "min_must_weight": null,
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Les vins présentent un titre alcoométrique volumique naturel minimum de 11 % pour les vins blancs et rosés et de 11,5% pour les vins rouges."
+   },
+   {
+    "term": "Tursan (red)",
+    "min_natural_alcohol": 11.5,
+    "min_must_weight": null,
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Les vins présentent un titre alcoométrique volumique naturel minimum de 11 % pour les vins blancs et rosés et de 11,5% pour les vins rouges."
+   }
+  ],
+  "notes": "Single document lists varieties without proportions or roles."
+ },
+ {
+  "id": "fr-vacqueyras",
+  "wines": [
+   {
+    "name": "Vins blancs",
+    "name_en": "White",
+    "colour": "white",
+    "kind": "still",
+    "appearance": null,
+    "nose": "mainly floral aromas, tempered by citrus fruit notes",
+    "palate": "structure and nervosity give breadth and long aromatic persistence",
+    "src": "témoignent d’une forte identité avec des arômes majoritairement floraux, tempérés par des notes fruitées d’agrumes. En bouche, leur structure et leur nervosité leur confèrent une ampleur et une persistance aromatique longue."
+   },
+   {
+    "name": "Vins rosés",
+    "name_en": "Rosé",
+    "colour": "rose",
+    "kind": "still",
+    "appearance": "fairly deeply coloured",
+    "nose": "generally fruit-dominated",
+    "palate": "rich and powerful; long aromatic persistence",
+    "src": "Les vins rosés, production tout aussi confidentielle que celle des vins blancs, assez colorés, sont riches et puissants généralement à dominante fruitée. Ils se distinguent également par une longue persistance aromatique."
+   },
+   {
+    "name": "Vins rouges",
+    "name_en": "Red",
+    "colour": "red",
+    "kind": "still",
+    "appearance": null,
+    "nose": "complex aromas dominated by red or black fruit, often with accents of overripeness, candied or jammy fruit; with age spicier, more animal notes (leather, game)",
+    "palate": "generous, broad, well-built, imposing tannic structure without being aggressive; powerful, round and elegant wines for ageing",
+    "src": "Les arômes sont complexes, dominés par des fruits rouges ou noirs, souvent aux accents de surmaturité, de fruits confits ou confiturés. L’évolution leur confère des notes plus épicées, plus animales (cuir, gibier,…)."
+   }
+  ],
+  "summary": "Mostly red: complex red- and black-fruit wines with candied or jammy accents, turning spicy and gamey with age; generous, broad and firmly tannic without aggression, built to age. Small volumes of floral, long whites and rich, powerful rosés.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "Vins blancs",
+    "grapes": [
+     {
+      "name": "bourboulenc B",
+      "min": null,
+      "max": 80,
+      "role": null
+     },
+     {
+      "name": "clairette B",
+      "min": null,
+      "max": 80,
+      "role": null
+     },
+     {
+      "name": "grenache blanc B",
+      "min": null,
+      "max": 80,
+      "role": null
+     },
+     {
+      "name": "marsanne B",
+      "min": null,
+      "max": 80,
+      "role": null
+     },
+     {
+      "name": "roussanne B",
+      "min": null,
+      "max": 80,
+      "role": null
+     },
+     {
+      "name": "viognier B",
+      "min": null,
+      "max": 80,
+      "role": null
+     }
+    ],
+    "others": null,
+    "basis": "vineyard",
+    "src": "a) - Vins blancs : Chacun des cépages ne peut représenter plus de 80 % de l’encépagement."
+   },
+   {
+    "wine": "Vins rouges",
+    "grapes": [
+     {
+      "name": "grenache N",
+      "min": 50,
+      "max": null,
+      "role": "principal"
+     },
+     {
+      "name": "mourvèdre N",
+      "min": null,
+      "max": null,
+      "role": "complementary"
+     },
+     {
+      "name": "syrah N",
+      "min": null,
+      "max": null,
+      "role": "complementary"
+     },
+     {
+      "name": "bourboulenc B",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "brun argenté N (localement dénommé camarèse ou vaccarèse)",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "carignan N",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "cinsaut N",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "clairette B",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "clairette rose Rs",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "counoise N",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "grenache blanc B",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "grenache gris G",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "marsanne B",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "muscardin N",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "piquepoul noir N",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "roussanne B",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "terret noir N",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "viognier B",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     }
+    ],
+    "others": "principal and complementary varieties together at least 90%; mourvèdre N and syrah N together at least 20%; accessory varieties together up to 10%; white varieties together up to 5%",
+    "basis": "vineyard",
+    "src": "La proportion de l’ensemble cépage principal et cépages complémentaires est supérieure ou égale à 90 % de l’encépagement ; - La proportion du cépage grenache N est supérieure ou égale à 50 % de l’encépagement ;"
+   },
+   {
+    "wine": "Vins rosés",
+    "grapes": [
+     {
+      "name": "cinsaut N",
+      "min": null,
+      "max": 80,
+      "role": "principal"
+     },
+     {
+      "name": "grenache N",
+      "min": null,
+      "max": 80,
+      "role": "principal"
+     },
+     {
+      "name": "mourvèdre N",
+      "min": null,
+      "max": 80,
+      "role": "principal"
+     },
+     {
+      "name": "syrah N",
+      "min": null,
+      "max": 80,
+      "role": "principal"
+     },
+     {
+      "name": "bourboulenc B",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "brun argenté N (localement dénommé camarèse ou vaccarèse)",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "carignan N",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "clairette B",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "clairette rose Rs",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "counoise N",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "grenache blanc B",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "grenache gris G",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "marsanne B",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "muscardin N",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "piquepoul noir N",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "roussanne B",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "terret noir N",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "viognier B",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     }
+    ],
+    "others": "accessory varieties together up to 10%",
+    "basis": "vineyard",
+    "src": "Chacun des cépages principaux ne peut représenter plus de 80 % de l’encépagement ; - La proportion de l’ensemble des cépages accessoires est inférieure ou égale à 10 % de l’encépagement."
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Vacqueyras (white and rosé)",
+    "min_natural_alcohol": null,
+    "min_must_weight": null,
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": "from 15 January of the year following the harvest",
+    "src": "les vins blancs et rosés sont mis en marché à destination du consommateur à partir du 15 janvier de l’année qui suit celle de la récolte"
+   },
+   {
+    "term": "Vacqueyras (red)",
+    "min_natural_alcohol": null,
+    "min_must_weight": null,
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": "from 31 January of the year following the harvest",
+    "src": "les vins rouges sont mis en marché à destination du consommateur à partir du 31 janvier de l’année qui suit celle de la récolte."
+   }
+  ],
+  "notes": "Minimum sugar and natural alcohol values are missing from the chapter VII extract. Elevage at least until 1 January (white, rosé) / 15 January (red) of the year after harvest. Text says a fairly long elevage of reds is common though not imposed."
+ },
+ {
+  "id": "fr-valencay",
+  "wines": [
+   {
+    "name": "Vins blancs",
+    "name_en": "White",
+    "colour": "white",
+    "kind": "still",
+    "appearance": null,
+    "nose": "generally dominated by intense floral notes (broom, white flowers...), possibly with a mineral touch such as \"gunflint\"",
+    "palate": "lively, yet with a certain roundness on the palate",
+    "src": "des notes florales intenses (genêt, fleurs blanches,….), éventuellement associées à une pointe minérale comme la « pierre à fusil » à l’image de la forte charge en silex des sols. Ces vins vifs offrent cependant une certaine rondeur en bouche."
+   },
+   {
+    "name": "Vins rouges",
+    "name_en": "Red",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "colour often tending towards ruby",
+    "nose": "small red fruits, morello cherry, with spicy and fresh notes",
+    "palate": "pleasant in youth; 3 to 5 years of ageing lets some reveal their full potential",
+    "src": "Les vins rouges ont une couleur tendant souvent vers le rubis, et expriment des arômes de petits fruits rouges, de griotte, ainsi que des notes épicées et fraîches. Agréables dans leur jeunesse, un"
+   },
+   {
+    "name": "Vins rosés",
+    "name_en": "Rosé",
+    "colour": "rose",
+    "kind": "still",
+    "appearance": null,
+    "nose": "clearly present aromas of ripe fruit",
+    "palate": "generally light, nervy without being aggressive",
+    "src": "Les vins rosés sont en général légers, nerveux sans être agressifs, et offrent des arômes biens présents de fruits mûrs."
+   }
+  ],
+  "summary": "Lively whites with intense floral notes (broom, white flowers) and sometimes a gunflint touch; ruby-leaning reds with small red fruit, morello cherry and spice, pleasant young but some improving over 3-5 years; light, nervy rosés with ripe fruit.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "all wines",
+    "grapes": [
+     {
+      "name": "Cabernet Franc N",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Gamay N",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Cot N",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Chardonnay B",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Orbois B",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Sauvignon Gris G",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Sauvignon B",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Pinot Noir N",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Pineau d'Aunis N",
+      "min": null,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": null,
+    "basis": null,
+    "src": "* Cabernet Franc N (OIV) * Gamay N (OIV) * Cot N (OIV) * Chardonnay B (OIV) * Orbois B (OIV) * Sauvignon Gris G (OIV) * Sauvignon B (OIV) * Pinot Noir N (OIV) * Pineau d'Aunis N (OIV)"
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Valençay",
+    "min_natural_alcohol": 10,
+    "min_must_weight": null,
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Les vins présentent un titre alcoométrique volumique naturel minimum de 10 %."
+   }
+  ],
+  "notes": "Single document lists 'cépages principaux' (main varieties) without proportions or cahier roles."
+ },
+ {
+  "id": "fr-ventoux",
+  "wines": [
+   {
+    "name": "Vins rouges",
+    "name_en": "Red",
+    "colour": "red",
+    "kind": "still",
+    "appearance": null,
+    "nose": "more aromatic on sands and ochre sandstones",
+    "palate": "rich, balanced and suited to ageing on stony clay-limestone soils; more generous on sands and ochre sandstones",
+    "src": "Riches, équilibrés et aptes au vieillissement sur les sols argilo-calcaires caillouteux, ils seront plutôt aromatiques et généreux sur les sables et grès ocreux."
+   },
+   {
+    "name": "Vins rosés",
+    "name_en": "Rosé",
+    "colour": "rose",
+    "kind": "still",
+    "appearance": null,
+    "nose": "aromatic, fresh balance",
+    "palate": "remarkable, intense aromatic persistence",
+    "src": "Les vins rosés sont identifiés par leur équilibre aromatique et frais, avec une persistance aromatique intense remarquable."
+   },
+   {
+    "name": "Vins blancs",
+    "name_en": "White",
+    "colour": "white",
+    "kind": "still",
+    "appearance": null,
+    "nose": "aromatic complexity",
+    "palate": "structure allowing them to be enjoyed young",
+    "src": "Les vins blancs, peu présents actuellement dans le paysage, eux aussi issus des cépages traditionnels de la région, sont caractérisés par leur complexité aromatique et leur structure permettant de les apprécier jeunes."
+   }
+  ],
+  "summary": "Still, dry wines in three colours. Reds dominate: rich, balanced and age-worthy on stony clay-limestone, more aromatic and generous on sands; rosés show fresh aromatic balance and intense persistence; whites are aromatically complex and structured, enjoyable young.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "Vins blancs",
+    "grapes": [
+     {
+      "name": "bourboulenc B",
+      "min": null,
+      "max": null,
+      "role": "principal"
+     },
+     {
+      "name": "clairette B",
+      "min": null,
+      "max": null,
+      "role": "principal"
+     },
+     {
+      "name": "grenache blanc B",
+      "min": null,
+      "max": null,
+      "role": "principal"
+     },
+     {
+      "name": "roussanne B",
+      "min": null,
+      "max": null,
+      "role": "principal"
+     },
+     {
+      "name": "marsanne B",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "vermentino B",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "viognier B",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     }
+    ],
+    "others": "accessory varieties together up to 10%; wines blended from at least 2 varieties at marketing stage",
+    "basis": "vineyard",
+    "src": "La proportion de l'ensemble des cépages accessoires est inférieure ou égale à 10 % de l'encépagement."
+   },
+   {
+    "wine": "Vins rouges et rosés",
+    "grapes": [
+     {
+      "name": "carignan N",
+      "min": null,
+      "max": null,
+      "role": "principal"
+     },
+     {
+      "name": "cinsaut N",
+      "min": null,
+      "max": null,
+      "role": "principal"
+     },
+     {
+      "name": "grenache N",
+      "min": null,
+      "max": null,
+      "role": "principal"
+     },
+     {
+      "name": "mourvèdre N",
+      "min": null,
+      "max": null,
+      "role": "principal"
+     },
+     {
+      "name": "syrah N",
+      "min": null,
+      "max": null,
+      "role": "principal"
+     },
+     {
+      "name": "bourboulenc B",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "clairette B",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "counoise N",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "grenache blanc B",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "marsanne B",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "marselan N",
+      "min": null,
+      "max": 10,
+      "role": "accessory"
+     },
+     {
+      "name": "piquepoul noir N",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "roussanne B",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "vermentino B",
+      "min": null,
+      "max": 10,
+      "role": "accessory"
+     },
+     {
+      "name": "viognier B",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     }
+    ],
+    "others": "accessory varieties together up to 20%; wines blended from at least 2 varieties at marketing stage",
+    "basis": "vineyard",
+    "src": "La proportion de l'ensemble des cépages accessoires est inférieure ou égale à 20 % de l'encépagement ; - La proportion du cépage marselan N est inférieure ou égale à 10 % de l'encépagement ;"
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Ventoux (white and rosé)",
+    "min_natural_alcohol": 11.5,
+    "min_must_weight": null,
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Les vins rouges présentent un titre alcoométrique volumique naturel minimum de 12%, il est au minimum de 11,5 % pour les vins blancs et rosés."
+   },
+   {
+    "term": "Ventoux (red)",
+    "min_natural_alcohol": 12,
+    "min_must_weight": null,
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Les vins rouges présentent un titre alcoométrique volumique naturel minimum de 12%, il est au minimum de 11,5 % pour les vins blancs et rosés."
+   }
+  ],
+  "notes": "Natural alcohol minimums taken from chapter X (chapter VII extract table is empty). Primeur/nouveau mention has no own numbers. Release per article D.645-17."
+ },
+ {
+  "id": "fr-vin-de-savoie",
+  "wines": [
+   {
+    "name": "Dénomination géographique complémentaire « Chignin-Bergeron »",
+    "name_en": "Chignin-Bergeron (white)",
+    "colour": "white",
+    "kind": "still",
+    "appearance": null,
+    "nose": "floral scents",
+    "palate": "very ample fruity aromas on the palate evoking fruit at full ripeness; good ageing capacity",
+    "src": "« Chignin-Bergeron », dont les vins sont issus du cépage roussane B : des senteurs florales au nez et des arômes fruités très amples en bouche évoquant le fruit arrivé à maturité identifient le produit ; les vins offrent une bonne capacité au vieillissement."
+   }
+  ],
+  "summary": "Only Chignin-Bergeron is described in the given text: Roussanne whites with floral scents on the nose, very ample fruity aromas of ripe fruit on the palate and good ageing capacity.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "Vins tranquilles rouges et rosés",
+    "grapes": [
+     {
+      "name": "gamay N",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "mondeuse N",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "pinot N",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "cabernet franc N",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "cabernet sauvignon N",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "persan N",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "étraire de la Dui N",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "servanin N",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "joubertin N",
+      "min": null,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": "gamay N, mondeuse N and pinot N together or separately at least 90%; cabernet franc N, cabernet sauvignon N, persan N only in Savoie département; persan N, étraire de la Dui N, servanin N, joubertin N only in Isère",
+    "basis": "vineyard",
+    "src": "La proportion des cépages gamay N, mondeuse N, pinot N, ensembles ou séparément, est supérieure Vins tranquilles rouges et rosés ou égale à 90 % de l’encépagement de l’exploitation."
+   },
+   {
+    "wine": "Vins tranquilles blancs",
+    "grapes": [
+     {
+      "name": "aligoté B",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "altesse B",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "chardonnay B",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "jacquère B",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "mondeuse B",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "velteliner rouge précoce Rs",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "chasselas B",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "gringet B",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "roussette d’Ayze B",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "marsanne B",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "verdesse B",
+      "min": null,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": "chasselas B, gringet B, roussette d’Ayze B only in Haute-Savoie; marsanne B, verdesse B only in Isère, together or separately up to 10%",
+    "basis": "vineyard",
+    "src": "La proportion des cépages marsanne B, verdesse B, Vins tranquilles blancs ensembles ou séparément, est inférieure ou égale à 10 % de l’encépagement de l’exploitation."
+   },
+   {
+    "wine": "Vins mousseux ou pétillants blancs ou rosés",
+    "grapes": [
+     {
+      "name": "aligoté B",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "altesse B",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "chardonnay B",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "gamay N",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "jacquère B",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "mondeuse B",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "mondeuse N",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "pinot N",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "velteliner rouge précoce Rs",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "chasselas B",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "gringet B",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "molette B",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "roussette d’Ayze B",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "marsanne B",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "verdesse B",
+      "min": null,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": "chasselas B, gringet B, molette B, roussette d’Ayze B only in Haute-Savoie; marsanne B, verdesse B only in Isère, together or separately up to 10%",
+    "basis": "vineyard",
+    "src": "La proportion des cépages marsanne B, verdesse B, Vins mousseux ou pétillants blancs ou rosés ensembles ou séparément, est inférieure ou égale à 10 % de l’encépagement de l’exploitation."
+   },
+   {
+    "wine": "Abymes / Les Abymes",
+    "grapes": [
+     {
+      "name": "jacquère B",
+      "min": 80,
+      "max": null,
+      "role": "principal"
+     },
+     {
+      "name": "aligoté B",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "altesse B",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "chardonnay B",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "mondeuse B",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "velteliner rouge précoce Rs",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "marsanne B",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "verdesse B",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     }
+    ],
+    "others": "marsanne B and verdesse B (Isère only) together or separately up to 10%",
+    "basis": "vineyard",
+    "src": "- La proportion du cépage jacquère B est supérieure ou égale à 80 % de l’encépagement de Dénomination géographique complémentaire l’exploitation ; « Abymes » ou « Les Abymes »"
+   },
+   {
+    "wine": "Apremont, Cruet, Montmélian, Saint-Jeoire-Prieuré",
+    "grapes": [
+     {
+      "name": "jacquère B",
+      "min": 80,
+      "max": null,
+      "role": "principal"
+     },
+     {
+      "name": "aligoté B",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "altesse B",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "chardonnay B",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "mondeuse B",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "velteliner rouge précoce Rs",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     }
+    ],
+    "others": null,
+    "basis": "vineyard",
+    "src": "Dénominations géographiques La proportion du cépage jacquère B est supérieure complémentaires « Apremont », « Cruet », « ou égale à 80 % de l’encépagement de Montmélian », « Saint-Jeoire-Prieuré » l’exploitation."
+   },
+   {
+    "wine": "Arbin, Saint-Jean-de-la-Porte",
+    "grapes": [
+     {
+      "name": "mondeuse N",
+      "min": 100,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": null,
+    "basis": null,
+    "src": "complémentaires « Arbin », « Saint-Jean-de- mondeuse N exclusivement la-Porte »"
+   },
+   {
+    "wine": "Ayze (white still, sparkling and semi-sparkling)",
+    "grapes": [
+     {
+      "name": "gringet B",
+      "min": 50,
+      "max": null,
+      "role": "principal"
+     },
+     {
+      "name": "altesse B",
+      "min": null,
+      "max": 30,
+      "role": "accessory"
+     },
+     {
+      "name": "roussette d'Ayze B",
+      "min": null,
+      "max": 30,
+      "role": "accessory"
+     }
+    ],
+    "others": null,
+    "basis": "vineyard",
+    "src": "- La proportion du cépage gringet B est supérieure ou égale à 50 % de l’encépagement de Dénomination géographique complémentaire l’exploitation : « Ayze » (Vins blancs tranquilles et vins - La proportion de chacun des cépages accessoires blancs mousseux et pétillants) est inférieure ou égale à 30 %"
+   },
+   {
+    "wine": "Chautagne, Chignin, Jongieux (white)",
+    "grapes": [
+     {
+      "name": "jacquère B",
+      "min": 80,
+      "max": null,
+      "role": "principal"
+     },
+     {
+      "name": "aligoté B",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "altesse B",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "chardonnay B",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "mondeuse B",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "velteliner rouge précoce Rs",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     }
+    ],
+    "others": null,
+    "basis": "vineyard",
+    "src": "La proportion du cépage jacquère B est supérieure Vins tranquilles blancs ou égale à 80 % de l’encépagement de l’exploitation"
+   },
+   {
+    "wine": "Chautagne, Chignin, Jongieux (red)",
+    "grapes": [
+     {
+      "name": "gamay N",
+      "min": null,
+      "max": null,
+      "role": "principal"
+     },
+     {
+      "name": "mondeuse N",
+      "min": null,
+      "max": null,
+      "role": "principal"
+     },
+     {
+      "name": "pinot N",
+      "min": null,
+      "max": null,
+      "role": "principal"
+     },
+     {
+      "name": "cabernet franc N",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "cabernet sauvignon N",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "persan N",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     }
+    ],
+    "others": "gamay N, mondeuse N and pinot N together or separately at least 90%",
+    "basis": "vineyard",
+    "src": "La proportion des cépages gamay N, mondeuse N, pinot N, ensembles ou séparément, est supérieure Vins tranquilles rouges ou égale à 90 % de l’encépagement de l’exploitation"
+   },
+   {
+    "wine": "Chignin-Bergeron",
+    "grapes": [
+     {
+      "name": "roussanne B",
+      "min": 100,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": null,
+    "basis": null,
+    "src": "roussanne B exclusivement « Chignin-Bergeron »"
+   },
+   {
+    "wine": "Crépy, Marignan, Marin, Ripaille",
+    "grapes": [
+     {
+      "name": "chasselas B",
+      "min": 80,
+      "max": null,
+      "role": "principal"
+     },
+     {
+      "name": "aligoté B",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "altesse B",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "chardonnay B",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "gringet B",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "mondeuse B",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "roussette d’Ayze B",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "velteliner rouge précoce Rs",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     }
+    ],
+    "others": null,
+    "basis": "vineyard",
+    "src": "La proportion du cépage chasselas B est supérieure Dénominations géographiques complémentaires ou égale à 80 % de l’encépagement de « Crépy », « Marignan », « Marin », « Ripaille » l’exploitation"
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Vin de Savoie (red, gamay N / pinot N)",
+    "min_natural_alcohol": null,
+    "min_must_weight": {
+     "value": 162,
+     "unit": "g/l sugar"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Vins rouges 9 Cépages gamay N, pinot N 162 Autres cépages 153"
+   },
+   {
+    "term": "Vin de Savoie (red, other varieties)",
+    "min_natural_alcohol": null,
+    "min_must_weight": {
+     "value": 153,
+     "unit": "g/l sugar"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Vins rouges 9 Cépages gamay N, pinot N 162 Autres cépages 153"
+   },
+   {
+    "term": "Vin de Savoie (rosé, gamay N / pinot N)",
+    "min_natural_alcohol": null,
+    "min_must_weight": {
+     "value": 153,
+     "unit": "g/l sugar"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Vins rosés Cépages gamay N, pinot N 153 Autres cépages 144"
+   },
+   {
+    "term": "Vin de Savoie (rosé, other varieties)",
+    "min_natural_alcohol": null,
+    "min_must_weight": {
+     "value": 144,
+     "unit": "g/l sugar"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Vins rosés Cépages gamay N, pinot N 153 Autres cépages 144"
+   },
+   {
+    "term": "Vin de Savoie (white, chardonnay B)",
+    "min_natural_alcohol": null,
+    "min_must_weight": {
+     "value": 162,
+     "unit": "g/l sugar"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Vins blancs Cépage chardonnay B 162 Cépage jacquère B 136 Autres cépages 144"
+   },
+   {
+    "term": "Vin de Savoie (white, jacquère B)",
+    "min_natural_alcohol": null,
+    "min_must_weight": {
+     "value": 136,
+     "unit": "g/l sugar"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Vins blancs Cépage chardonnay B 162 Cépage jacquère B 136 Autres cépages 144"
+   },
+   {
+    "term": "Vin de Savoie (white, other varieties)",
+    "min_natural_alcohol": null,
+    "min_must_weight": {
+     "value": 144,
+     "unit": "g/l sugar"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Vins blancs Cépage chardonnay B 162 Cépage jacquère B 136 Autres cépages 144"
+   },
+   {
+    "term": "Vin de Savoie (base wines for sparkling and semi-sparkling)",
+    "min_natural_alcohol": null,
+    "min_must_weight": {
+     "value": 144,
+     "unit": "g/l sugar"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Vins de base destinés à l’élaboration de vins 144 mousseux et pétillants blancs et rosés"
+   },
+   {
+    "term": "Dénominations géographiques complémentaires (red, gamay N / pinot N)",
+    "min_natural_alcohol": null,
+    "min_must_weight": {
+     "value": 171,
+     "unit": "g/l sugar"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Dénominations géographiques complémentaires Vins rouges Cépages gamay N, pinot N 171 Autres cépages 162"
+   },
+   {
+    "term": "Dénominations géographiques complémentaires (red, other varieties)",
+    "min_natural_alcohol": null,
+    "min_must_weight": {
+     "value": 162,
+     "unit": "g/l sugar"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Dénominations géographiques complémentaires Vins rouges Cépages gamay N, pinot N 171 Autres cépages 162"
+   },
+   {
+    "term": "Dénominations géographiques complémentaires (white, chardonnay B / roussanne B)",
+    "min_natural_alcohol": null,
+    "min_must_weight": {
+     "value": 162,
+     "unit": "g/l sugar"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Vins blancs Cépages chardonnay B, roussanne B 162 Cépage jacquère B 144 Autres cépages 153"
+   },
+   {
+    "term": "Dénominations géographiques complémentaires (white, jacquère B)",
+    "min_natural_alcohol": null,
+    "min_must_weight": {
+     "value": 144,
+     "unit": "g/l sugar"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Vins blancs Cépages chardonnay B, roussanne B 162 Cépage jacquère B 144 Autres cépages 153"
+   },
+   {
+    "term": "Dénominations géographiques complémentaires (white, other varieties)",
+    "min_natural_alcohol": null,
+    "min_must_weight": {
+     "value": 153,
+     "unit": "g/l sugar"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Vins blancs Cépages chardonnay B, roussanne B 162 Cépage jacquère B 144 Autres cépages 153"
+   },
+   {
+    "term": "Ayze (base wines for white sparkling and semi-sparkling)",
+    "min_natural_alcohol": null,
+    "min_must_weight": {
+     "value": 144,
+     "unit": "g/l sugar"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Vins de base destinés à l’élaboration de vins mousseux et pétillants blancs (dénomination 144 géographique complémentaire « Ayze »)"
+   }
+  ],
+  "notes": "Only minimum sugar (g/l of must) is available: the natural alcohol table and total alcohol table are empty in the extract, and chapter IX extract lacks release dates. Chapter X extract only describes Chignin-Bergeron. Chapter III list of DGCs is truncated. Grape-specific must weights are given as separate rungs."
+ },
+ {
+  "id": "fr-vinsobres",
+  "wines": [
+   {
+    "name": "Vinsobres (vins rouges)",
+    "name_en": "Red",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "deep colour",
+    "nose": "good olfactory intensity; fruity notes (fresh fruit) in youth, evolving towards nuances of jammy fruit, eau-de-vie, spices (pepper) and herbs; elevage brings vanilla, toasted and smoky notes",
+    "palate": "concentrated; particularly well balanced, structured and full-bodied with silky, elegant tannins; fruity aromas with intense, long persistence; good ageing ability",
+    "src": "Le nez est marqué par des notes fruitées (fruits frais) dans sa jeunesse, évoluant vers des nuances odorantes de fruits confiturés, d’eau-de-vie, d’épices (poivre) et d’aromates. L’élevage apporte des notes vanillées, grillées et, fumées. En bouche, les vins sont particulièrement bien équilibrés."
+   }
+  ],
+  "summary": "Concentrated Grenache-led reds: fresh fruit in youth evolving to jammy fruit, eau-de-vie, pepper and herbs, with vanilla, toast and smoke from elevage; well balanced, structured and full-bodied with silky tannins, long persistence and good ageing ability.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "all wines",
+    "grapes": [
+     {
+      "name": "grenache N",
+      "min": 50,
+      "max": null,
+      "role": "principal"
+     },
+     {
+      "name": "mourvèdre N",
+      "min": null,
+      "max": null,
+      "role": "complementary"
+     },
+     {
+      "name": "syrah N",
+      "min": null,
+      "max": null,
+      "role": "complementary"
+     },
+     {
+      "name": "bourboulenc B",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "brun argenté N (localement dénommé camarèse ou vaccarèse)",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "carignan N",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "cinsaut N",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "clairette B",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "clairette rose Rs",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "counoise N",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "grenache blanc B",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "grenache gris G",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "marsanne B",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "muscardin N",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "piquepoul blanc B",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "piquepoul noir N",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "roussanne B",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "terret noir N",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "ugni blanc B",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "viognier B",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     }
+    ],
+    "others": "principal and complementary varieties together at least 80%; mourvèdre N and syrah N together at least 25%; accessory varieties together up to 20%; white varieties up to 5%; holdings under 1.50 ha: principal + complementary at least 80% with the principal and one complementary variety compulsory",
+    "basis": "vineyard",
+    "src": "b) - La proportion de l'ensemble cépage principal et cépages complémentaires est supérieure ou égale à 80 % de l'encépagement ; - La proportion du cépage grenache N est supérieure ou égale à 50 % de l'encépagement ;"
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Vinsobres",
+    "min_natural_alcohol": 12.5,
+    "min_must_weight": null,
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": "from 31 March of the year following the harvest",
+    "src": "Les vins présentent un titre alcoométrique volumique naturel minimum de 12,5 %."
+   }
+  ],
+  "notes": "Elevage at least until 15 March of the year after harvest; release from 31 March. 'Deep colour' comes from the causal-link paragraph (vins rouges à la couleur soutenue). Minimum sugar value missing from the extract."
+ },
+ {
+  "id": "fr-vire-clesse",
+  "wines": [],
+  "summary": null,
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "all wines",
+    "grapes": [
+     {
+      "name": "chardonnay B",
+      "min": 100,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": null,
+    "basis": null,
+    "src": "Les vins sont issus du seul cépage chardonnay B."
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Viré-Clessé",
+    "min_natural_alcohol": 11.5,
+    "min_must_weight": {
+     "value": 187,
+     "unit": "g/l sugar"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": "from 15 February of the year following the harvest",
+    "src": "AOC « Viré-Clessé » 187 11,5 %"
+   },
+   {
+    "term": "Viré-Clessé + nom d’une unité géographique plus petite (climat)",
+    "min_natural_alcohol": 12,
+    "min_must_weight": {
+     "value": 195,
+     "unit": "g/l sugar"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": "from 15 April of the year following the harvest",
+    "src": "AOC « Viré-Clessé » suivie du nom d’une unité géographique 195 12 %"
+   }
+  ],
+  "notes": "Chapter X extract has no product description, so no tasting notes. Elevage until at least 1 February (AOC) / 1 April (with climat name) of the year after harvest."
+ },
+ {
+  "id": "fr-volnay",
+  "wines": [
+   {
+    "name": "Volnay (vins rouges)",
+    "name_en": "Red",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby robe",
+    "nose": "fruity expression in youth; with bottle age more complex notes of spice and game",
+    "palate": "great finesse, tannic frame balanced by discreet acidity; keeps its elegance with age; ages very well in bottle (10 years, even 20 for premier cru)",
+    "src": "Les vins arborent une robe rubis et se caractérisent gustativement par leur grande finesse, équilibrant leur charpente tannique par une acidité discrète. Agréables à boire dans leur jeunesse, avec leur expression fruitée,"
+   }
+  ],
+  "summary": "Ruby Pinot Noir reds of great finesse, a tannic frame balanced by discreet acidity; fruity and pleasant young, they keep well in bottle (10 years, up to 20 for premier cru), gaining spice and game notes while staying elegant.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "all wines",
+    "grapes": [
+     {
+      "name": "pinot noir N",
+      "min": null,
+      "max": null,
+      "role": "principal"
+     },
+     {
+      "name": "chardonnay B",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "pinot blanc B",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "pinot gris G",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     }
+    ],
+    "others": "accessory varieties only as vines interplanted in the vineyard, up to 15% together within each parcel",
+    "basis": "vineyard",
+    "src": "Les cépages accessoires sont autorisés uniquement en mélange de plants dans les vignes. Leur proportion totale est limitée à 15 % au sein de chaque parcelle."
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Volnay",
+    "min_natural_alcohol": 10.5,
+    "min_must_weight": {
+     "value": 180,
+     "unit": "g/l sugar"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": "from 30 June of the year following the harvest",
+    "src": "AOC « Volnay » 180 10,5 %"
+   },
+   {
+    "term": "Premier cru",
+    "min_natural_alcohol": 11,
+    "min_must_weight": {
+     "value": 189,
+     "unit": "g/l sugar"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": "from 30 June of the year following the harvest",
+    "src": "Vins susceptibles de bénéficier de la mention « premier cru » 189 11 %"
+   }
+  ],
+  "notes": "Release date and elevage (until at least 15 June of the year after harvest) apply to all wines. Climat names follow premier cru conditions."
+ },
+ {
+  "id": "fr-vosne-romanee",
+  "wines": [
+   {
+    "name": "Vosne-Romanée (vins rouges)",
+    "name_en": "Red",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "most often a ruby robe",
+    "nose": "very aromatic, notes of cherry or even peony, then with age nuances of undergrowth, supported by great persistence",
+    "palate": "elegance above all; velvety tannic structure and relatively discreet acidity give a mellow dominant; wines for keeping that gain from several years of ageing",
+    "src": "Les vins arborent le plus souvent une robe rubis. Ils se caractérisent avant tout par l’élégance. Une structure tannique veloutée et une acidité relativement discrète leur confèrent une dominante moelleuse. Ils sont très aromatiques, exprimant des notes de cerise voire de pivoine,"
+   }
+  ],
+  "summary": "Ruby Pinot Noir reds defined by elegance: velvety tannins and discreet acidity give a mellow profile; very aromatic, with cherry and even peony, turning to undergrowth with age, with great persistence. Wines for keeping several years.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "all wines",
+    "grapes": [
+     {
+      "name": "pinot noir N",
+      "min": null,
+      "max": null,
+      "role": "principal"
+     },
+     {
+      "name": "chardonnay B",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "pinot blanc B",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "pinot gris G",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     }
+    ],
+    "others": "accessory varieties only as vines interplanted in the vineyard, up to 15% together within each parcel",
+    "basis": "vineyard",
+    "src": "Les cépages accessoires sont autorisés uniquement en mélange de plants dans les vignes. Leur proportion totale est limitée à 15 % au sein de chaque parcelle."
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Vosne-Romanée",
+    "min_natural_alcohol": 10.5,
+    "min_must_weight": {
+     "value": 180,
+     "unit": "g/l sugar"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": "from 30 June of the year following the harvest",
+    "src": "AOC « Vosne-Romanée » 180 10,5 %"
+   },
+   {
+    "term": "Premier cru",
+    "min_natural_alcohol": 11,
+    "min_must_weight": {
+     "value": 189,
+     "unit": "g/l sugar"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": "from 30 June of the year following the harvest",
+    "src": "Vins susceptibles de bénéficier de la mention « premier cru » 189 11 %"
+   }
+  ],
+  "notes": "Release date and elevage (until at least 15 June of the year after harvest) apply to all wines. Climat names follow premier cru conditions."
+ },
+ {
+  "id": "fr-vougeot",
+  "wines": [
+   {
+    "name": "Vins rouges",
+    "name_en": "Red",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "sustained, deep red robe",
+    "nose": "fine fruitiness recalling small red fruits, mixed with notes of undergrowth or violet",
+    "palate": "often a powerful but velvety tannic weft",
+    "src": "Les vins rouges ont une robe soutenue, d’un rouge profond. Ils ont souvent une trame tannique puissante, mais veloutée, avec un beau fruité rappelant les petits fruits rouges, auquel se mêlent des notes de sous- bois ou de violette."
+   },
+   {
+    "name": "Vins blancs",
+    "name_en": "White",
+    "colour": "white",
+    "kind": "still",
+    "appearance": null,
+    "nose": null,
+    "palate": "supple and balanced",
+    "src": "Les vins blancs sont souples et équilibrés."
+   }
+  ],
+  "summary": "Deep red Pinot Noir wines with a powerful yet velvety tannic weft and fine small-red-fruit character touched by undergrowth or violet; the rarer whites are supple and balanced.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "Vins blancs",
+    "grapes": [
+     {
+      "name": "chardonnay B",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "pinot blanc B",
+      "min": null,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": null,
+    "basis": null,
+    "src": "Les vins blancs sont issus des cépages chardonnay B et pinot blanc B."
+   },
+   {
+    "wine": "Vins rouges",
+    "grapes": [
+     {
+      "name": "pinot noir N",
+      "min": null,
+      "max": null,
+      "role": "principal"
+     },
+     {
+      "name": "chardonnay B",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "pinot blanc B",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     },
+     {
+      "name": "pinot gris G",
+      "min": null,
+      "max": null,
+      "role": "accessory"
+     }
+    ],
+    "others": "accessory varieties only as vines interplanted in the vineyard, up to 15% together within each parcel",
+    "basis": "vineyard",
+    "src": "Pour les vins rouges, les cépages accessoires sont autorisés uniquement en mélange de plants dans les vignes. Leur proportion totale est limitée à 15 % au sein de chaque parcelle."
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Vougeot (white)",
+    "min_natural_alcohol": 11,
+    "min_must_weight": {
+     "value": 178,
+     "unit": "g/l sugar"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": "from 30 June of the year following the harvest",
+    "src": "AOC « Vougeot » Vins blancs 178 11 %"
+   },
+   {
+    "term": "Vougeot (red)",
+    "min_natural_alcohol": 10.5,
+    "min_must_weight": {
+     "value": 180,
+     "unit": "g/l sugar"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": "from 30 June of the year following the harvest",
+    "src": "Vins rouges 180 10,5 %"
+   },
+   {
+    "term": "Premier cru (white)",
+    "min_natural_alcohol": 11.5,
+    "min_must_weight": {
+     "value": 187,
+     "unit": "g/l sugar"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": "from 30 June of the year following the harvest",
+    "src": "Vins susceptibles de bénéficier de la mention « premier cru » Vins blancs 187 11,5 %"
+   },
+   {
+    "term": "Premier cru (red)",
+    "min_natural_alcohol": 11,
+    "min_must_weight": {
+     "value": 189,
+     "unit": "g/l sugar"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": "from 30 June of the year following the harvest",
+    "src": "Vins rouges 189 11 %"
+   }
+  ],
+  "notes": "Release date and elevage (until at least 15 June of the year after harvest) apply to all wines. 'Rarer whites' in the summary reflects the text calling white wine an exception in the Côte de Nuits (la Vigne blanche)."
+ },
+ {
+  "id": "fr-vouvray",
+  "wines": [
+   {
+    "name": "Vins tranquilles secs",
+    "name_en": "White, still dry",
+    "colour": "white",
+    "kind": "still",
+    "appearance": null,
+    "nose": "fruity and floral aromas in youth, which with age may give way to evolved notes such as honey or lime blossom",
+    "palate": null,
+    "src": "Les vins tranquilles secs présentent généralement dans leur jeunesse des arômes fruités et floraux, qui peuvent, en vieillissant, faire place à des notes d’évolution, tels le miel ou le tilleul."
+   },
+   {
+    "name": "Vins tranquilles contenant des sucres fermentescibles",
+    "name_en": "White, still with residual sugar",
+    "colour": "white",
+    "kind": "sweet",
+    "appearance": null,
+    "nose": "more marked exotic fruit or softer dried-fruit notes are not rare; notes of toasted almonds, honey or quince often emerge with time",
+    "palate": "generally greater complexity and ageing potential",
+    "src": "Lorsqu’ils contiennent des sucres fermentescibles, leur complexité et leur potentiel de garde sont en général plus importants. Les notes plus marquées de fruits exotiques ou plus douces de fruits secs ne sont alors pas rares, et des notes d’amandes grillées, de miel ou de coing"
+   },
+   {
+    "name": "Vins mousseux",
+    "name_en": "Sparkling",
+    "colour": "white",
+    "kind": "sparkling",
+    "appearance": "fine, light mousse",
+    "nose": "often fruit or citrus notes, with a brioche nuance that grows with time",
+    "palate": null,
+    "src": "Les vins mousseux, à la mousse fine et légère, se caractérisent souvent par des notes de fruits ou d’agrumes et par une nuance briochée qui s’affirme avec le temps."
+   },
+   {
+    "name": "Vins pétillants",
+    "name_en": "Semi-sparkling",
+    "colour": "white",
+    "kind": "semi-sparkling",
+    "appearance": "lower carbon dioxide content and more discreet bubbles",
+    "nose": null,
+    "palate": "bubbles less present on the palate; amiable, generally more vinous in character than the sparkling wines",
+    "src": "Les vins pétillants se distinguent par leur plus faible teneur en gaz carbonique et leur bulles plus discrètes, moins présentes en bouche. Ces vins, aimables, présentent en général un caractère plus vineux que les vins mousseux."
+   }
+  ],
+  "summary": "Chenin whites: dry wines fruity and floral young, turning to honey and lime blossom; wines with residual sugar more complex and long-lived, with exotic or dried fruit, almond, honey, quince; sparkling wines with citrus and brioche; gentler, more vinous pétillants.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "all wines",
+    "grapes": [
+     {
+      "name": "chenin B",
+      "min": null,
+      "max": null,
+      "role": "principal"
+     },
+     {
+      "name": "orbois B",
+      "min": null,
+      "max": 5,
+      "role": "accessory"
+     }
+    ],
+    "others": null,
+    "basis": "vineyard",
+    "src": "La proportion du cépage orbois B est inférieure ou égale à 5 % de l’encépagement."
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Vouvray (vins tranquilles)",
+    "min_natural_alcohol": 11,
+    "min_must_weight": {
+     "value": 178,
+     "unit": "g/l sugar"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": "from 1 February of the year following the harvest",
+    "src": "à 178 grammes par litre de moût pour les vins tranquilles ;"
+   },
+   {
+    "term": "Vouvray (vins mousseux et pétillants)",
+    "min_natural_alcohol": 9.5,
+    "min_must_weight": {
+     "value": 153,
+     "unit": "g/l sugar"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": 12,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": "date of tirage (bottling for second fermentation)",
+    "release": null,
+    "src": "Les vins mousseux et pétillants sont mis en marché à destination du consommateur à l’issue d’une période d’élevage de 12 mois au moins à compter de la date de tirage."
+   }
+  ],
+  "notes": "Still wines: elevage until at least 15 January of the year after harvest. Sparkling/pétillant: natural alcohol 9.5% and 153 g/l apply to the base wines; the 12 months from tirage is described in chapter X as elevage 'sur lattes' (i.e. in bottle) but bottle_months left null as chapter IX does not say 'in bottle' explicitly. Wines with residual sugar may come from passerillage or Botrytis cinerea per chapter X."
+ }
+]

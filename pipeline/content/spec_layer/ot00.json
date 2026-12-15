@@ -1,0 +1,932 @@
+[
+ {
+  "id": "at-burgenland",
+  "wines": [
+   {
+    "name": "Weißweine",
+    "name_en": "White",
+    "colour": "white",
+    "kind": "still",
+    "appearance": null,
+    "nose": null,
+    "palate": "lively, fruity; fresh",
+    "src": "Von spritzigen, fruchtigen Weißweinen ... Die Organoleptik der Weine reicht von frischen, fruchtigen Weißweinen"
+   },
+   {
+    "name": "Rotweine",
+    "name_en": "Red",
+    "colour": "red",
+    "kind": "still",
+    "appearance": null,
+    "nose": null,
+    "palate": "powerful, full-bodied; substantial. Zweigelt either classically made and fruity, or powerful and dense",
+    "src": "über kräftige, körperreiche Rotweine ... Bei Rotwein dominiert die Sorte Zweigelt, in klassisch ausgebauter, fruchtiger Ausprägung oder als kraftvoller, dichter Rotwein. ... über gehaltvolle Rotweine"
+   },
+   {
+    "name": "edelsüße Prädikatsweine",
+    "name_en": "Nobly sweet Prädikat wines",
+    "colour": null,
+    "kind": "sweet",
+    "appearance": null,
+    "nose": null,
+    "palate": "nobly sweet",
+    "src": "bis hin zu edelsüßen Prädikatsweinen."
+   }
+  ],
+  "summary": "A broad range: lively, fruity, fresh whites, powerful full-bodied reds (Zweigelt either classic and fruity or powerful and dense) and nobly sweet Prädikat wines.",
+  "pairings": [],
+  "shares": [],
+  "ladder": [
+   {
+    "term": "Qualitätswein",
+    "min_natural_alcohol": 9.5,
+    "min_must_weight": {
+     "value": 15,
+     "unit": "KMW"
+    },
+    "min_total_alcohol": 9,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "\"Burgenland\" wird in erster Linie als „Qualitätswein\" produziert; dabei muss der Saft der Trauben ein Mindestmostgewicht von 15° Klosterneuburger Mostwaage (= 9,5%vol) aufweisen. der vorhandene Mindestalkoholgehalt beträgt 9 % vol."
+   },
+   {
+    "term": "Kabinett",
+    "min_natural_alcohol": 11.1,
+    "min_must_weight": {
+     "value": 17,
+     "unit": "KMW"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "„Kabinett“ oder „Kabinettwein“: Der Saft der Trauben muss ein Mindestmostgewicht von 17° Klosterneuburger Mostwaage (= 11,1%vol) aufweisen."
+   },
+   {
+    "term": "Spätlese",
+    "min_natural_alcohol": 12.8,
+    "min_must_weight": {
+     "value": 19,
+     "unit": "KMW"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "„Spätlese“ oder „Spätlesewein“: Wein aus Trauben, die in vollreifem Zustand geerntet worden sind. Der Saft der Trauben muss ein Mindestmostgewicht von 19° Klosterneuburger Mostwaage (= 12,8%vol) aufweisen."
+   }
+  ],
+  "notes": "The 9% vol is stated as minimum actual ('vorhandener') alcohol, entered as min_total_alcohol. Ladder from the product specification extract: Qualitätswein 15° KMW, Kabinett 17° KMW, Spätlese 19° KMW; the extract gives no must weights for Auslese, Beerenauslese, Ausbruch, Trockenbeerenauslese, Eiswein or Strohwein (text is cut). Strohwein/Schilfwein grapes must be dried at least three months before pressing (drying, not ageing). The main varieties are listed without any share rules. The Kabinett/Spätlese text in the extract refers to production in the wine region 'Weinland', as written."
+ },
+ {
+  "id": "at-carnuntum",
+  "wines": [
+   {
+    "name": "Weißweine (Grüner Veltliner, Welschriesling)",
+    "name_en": "White",
+    "colour": "white",
+    "kind": "still",
+    "appearance": null,
+    "nose": null,
+    "palate": "much power and structure",
+    "src": "Die dominierenden Weißweinsorten sind Grüner Veltliner und Welschriesling, die im pannonischen Klima viel Kraft und Struktur entwickeln. ... Die Weißweine zeichnen sich durch Struktur und Kraft aus"
+   },
+   {
+    "name": "Rotweine",
+    "name_en": "Red",
+    "colour": "red",
+    "kind": "still",
+    "appearance": null,
+    "nose": null,
+    "palate": "fruity, elegant",
+    "src": "Bei den Rotweinen ist die Hauptsorte Zweigelt. ... die Rotweine kann man als fruchtig und elegant bezeichnen."
+   }
+  ],
+  "summary": "Grüner Veltliner and Welschriesling whites with power and structure; Zweigelt-led reds that are fruity and elegant.",
+  "pairings": [],
+  "shares": [],
+  "ladder": [
+   {
+    "term": "Qualitätswein",
+    "min_natural_alcohol": 9.5,
+    "min_must_weight": {
+     "value": 15,
+     "unit": "KMW"
+    },
+    "min_total_alcohol": 9,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "\"Carnuntum\" wird in erster Linie als „Qualitätswein\" produziert; dabei muss der Saft der Trauben ein Mindestmostgewicht von 15° Klosterneuburger Mostwaage (= 9,5%vol) aufweisen. der vorhandene Mindestalkoholgehalt beträgt 9 % vol."
+   },
+   {
+    "term": "Kabinett",
+    "min_natural_alcohol": 11.1,
+    "min_must_weight": {
+     "value": 17,
+     "unit": "KMW"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "„Kabinett“ oder „Kabinettwein“: Der Saft der Trauben muss ein Mindestmostgewicht von 17° Klosterneuburger Mostwaage (= 11,1%vol) aufweisen."
+   },
+   {
+    "term": "Spätlese",
+    "min_natural_alcohol": 12.8,
+    "min_must_weight": {
+     "value": 19,
+     "unit": "KMW"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "„Spätlese“ oder „Spätlesewein“: Wein aus Trauben, die in vollreifem Zustand geerntet worden sind. Der Saft der Trauben muss ein Mindestmostgewicht von 19° Klosterneuburger Mostwaage (= 12,8%vol) aufweisen."
+   }
+  ],
+  "notes": "The 9% vol is stated as minimum actual ('vorhandener') alcohol, entered as min_total_alcohol. Ladder from the product specification extract: Qualitätswein 15° KMW, Kabinett 17° KMW, Spätlese 19° KMW; the extract gives no must weights for Auslese, Beerenauslese, Ausbruch, Trockenbeerenauslese, Eiswein or Strohwein (text is cut). Strohwein/Schilfwein grapes must be dried at least three months before pressing (drying, not ageing). The main varieties are listed without any share rules. The single document's control text mentions 'Wachau' (apparent copy error)."
+ },
+ {
+  "id": "at-eisenberg",
+  "wines": [
+   {
+    "name": "Eisenberg DAC",
+    "name_en": "Red (Blaufränkisch)",
+    "colour": "red",
+    "kind": "still",
+    "appearance": null,
+    "nose": null,
+    "palate": "fruity, mineral-spicy, no or barely noticeable oak",
+    "src": "Der Wein muss folgende typische Eigenschaften aufweisen: Fruchtig, mineralisch-würzig, kein bis kaum merkbarer Holzton."
+   },
+   {
+    "name": "Eisenberg DAC Reserve",
+    "name_en": "Red Reserve (Blaufränkisch)",
+    "colour": "red",
+    "kind": "still",
+    "appearance": null,
+    "nose": null,
+    "palate": "fruity, mineral-spicy and powerful",
+    "src": "Mit der Zusatzbezeichnung „Reserve“ muss der Wein fruchtig, mineralisch-würzig und kräftig sein."
+   }
+  ],
+  "summary": "Blaufränkisch only: fruity and mineral-spicy with little or no noticeable oak; the Reserve adds power.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "all wines",
+    "grapes": [
+     {
+      "name": "Blaufränkisch",
+      "min": null,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": "only wines of the Blaufränkisch variety",
+    "basis": "blend",
+    "src": "Die Ursprungsbezeichung Eisenberg darf nur für Weine der Sorte Blaufränkisch mit ausgeprägt fruchtiger, mineralisch-würziger Sortencharakteristik verwendet werden."
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Eisenberg DAC",
+    "min_natural_alcohol": 9.5,
+    "min_must_weight": {
+     "value": 15,
+     "unit": "KMW"
+    },
+    "min_total_alcohol": 12.5,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Der Saft der Trauben muss ein Mindestmostgewicht von 15° Klosterneuburger Mostwaage (= 9,5%vol) aufweisen. Der vorhandene Alkoholgehalt ist mit mind. 12,5%vol. am Etikett anzugeben."
+   },
+   {
+    "term": "Eisenberg DAC Reserve",
+    "min_natural_alcohol": 9.5,
+    "min_must_weight": {
+     "value": 15,
+     "unit": "KMW"
+    },
+    "min_total_alcohol": 13,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": "application for the state test number (Prüfnummer) may be made from 1 January of the second year following the harvest",
+    "src": "Mind. vorhandener Alkoholgehalt ... Ist mit min. 13% vol. am Etikett anzugeben ... Ein Antrag zur Erlangung der staatlichen Prüfnummer für Wein mit der Verkehrsbezeichnung „Eisenberg DAC Reserve“ darf ab 1. Jänner des auf die Ernte zweitfolgenden Jahres gestellt werden."
+   }
+  ],
+  "notes": "Alcohol minimums are stated as actual alcohol to be declared on the label (DAC: 12.5 or 13% vol; Reserve: at least 13% vol), entered as min_total_alcohol. Release for Reserve is stated as the earliest date to apply for the state test number."
+ },
+ {
+  "id": "at-kamptal",
+  "wines": [
+   {
+    "name": "Grüner Veltliner",
+    "name_en": "White, Grüner Veltliner",
+    "colour": "white",
+    "kind": "still",
+    "appearance": null,
+    "nose": null,
+    "palate": "fruit-driven, fine spice",
+    "src": "Grüner Veltliner: fruchtbetont, feine Würze"
+   },
+   {
+    "name": "Riesling",
+    "name_en": "White, Riesling",
+    "colour": "white",
+    "kind": "still",
+    "appearance": null,
+    "nose": "fragrant",
+    "palate": "elegant, mineral",
+    "src": "Riesling: duftig, elegant, mineralisch"
+   },
+   {
+    "name": "Reserve",
+    "name_en": "White Reserve",
+    "colour": "white",
+    "kind": "still",
+    "appearance": null,
+    "nose": "pronounced varietal aromas; sometimes delicate botrytis and oak notes",
+    "palate": "powerful style",
+    "src": "Beim Reserve Ausbau der Weine haben diese eine kräftige Stilistik und eine ausgeprägte Sortenaromatik. Manchmal haben diese Weine auch zarte Botrytis- und Holztöne."
+   }
+  ],
+  "summary": "Grüner Veltliner (fruit-driven, finely spicy) and Riesling (fragrant, elegant, mineral); overall fruit-led and mineral. Reserve wines are more powerful with pronounced varietal aromas, sometimes delicate botrytis and oak notes.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "all wines",
+    "grapes": [
+     {
+      "name": "Grüner Veltliner",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Riesling",
+      "min": null,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": "only wines of the variety Grüner Veltliner or Riesling",
+    "basis": "blend",
+    "src": "Die Ursprungsbezeichung Kamptal darf nur für Weine der Sorte Grüner Veltliner oder Riesling verwendet werden."
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Kamptal DAC",
+    "min_natural_alcohol": 9.5,
+    "min_must_weight": {
+     "value": 15,
+     "unit": "KMW"
+    },
+    "min_total_alcohol": 12.0,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Der Saft der Trauben muss ein Mindestmostgewicht von 15° Klosterneuburger Mostwaage (= 9,5%vol) aufweisen. Der vorhandene Alkoholgehalt ist mit 12,0%vol. oder 12,5%vol am Etikett anzugeben (in Ausnahmejahren und mit Beschluss des regionalen Komitees mit 13%vol.)."
+   },
+   {
+    "term": "Kamptal DAC Reserve",
+    "min_natural_alcohol": 9.5,
+    "min_must_weight": {
+     "value": 15,
+     "unit": "KMW"
+    },
+    "min_total_alcohol": 13,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Kamptal DAC Reserve ... Mind. vorhandener Alkoholgehalt: Ist mit 13%vol. am Etikett anzugeben"
+   }
+  ],
+  "notes": "Alcohol minimums are the actual alcohol to be declared on the label (DAC 12.0 or 12.5% vol, 13% vol in exceptional years by committee decision; Reserve 13% vol), entered as min_total_alcohol. No ageing or release date given."
+ },
+ {
+  "id": "at-karnten",
+  "wines": [
+   {
+    "name": "Qualitätswein",
+    "name_en": "Quality wine",
+    "colour": null,
+    "kind": "still",
+    "appearance": null,
+    "nose": null,
+    "palate": "fruity, dry and aromatic",
+    "src": "Die vorherrschende Organoleptik kann als fruchtig, trocken und aromatisch charakterisiert werden"
+   }
+  ],
+  "summary": "Mainly Qualitätswein, predominantly fruity, dry and aromatic.",
+  "pairings": [],
+  "shares": [],
+  "ladder": [
+   {
+    "term": "Qualitätswein",
+    "min_natural_alcohol": 9.5,
+    "min_must_weight": {
+     "value": 15,
+     "unit": "KMW"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "„Qualitätswein“: Der Saft der Trauben muss ein Mindestmostgewicht von 15° Klosterneuburger Mostwaage (= 9,5%vol) aufweisen."
+   },
+   {
+    "term": "Kabinett",
+    "min_natural_alcohol": 11.1,
+    "min_must_weight": {
+     "value": 17,
+     "unit": "KMW"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "„Kabinett“ oder „Kabinettwein“: Der Saft der Trauben muss ein Mindestmostgewicht von 17° Klosterneuburger Mostwaage (= 11,1%vol) aufweisen."
+   },
+   {
+    "term": "Spätlese",
+    "min_natural_alcohol": 12.8,
+    "min_must_weight": {
+     "value": 19,
+     "unit": "KMW"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "„Spätlese“ oder „Spätlesewein“: Wein aus Trauben, die in vollreifem Zustand geerntet worden sind. Der Saft der Trauben muss ein Mindestmostgewicht von 19° Klosterneuburger Mostwaage (= 12,8%vol) aufweisen."
+   }
+  ],
+  "notes": "Ladder from the product specification extract: Qualitätswein 15° KMW, Kabinett 17° KMW, Spätlese 19° KMW; the extract gives no must weights for Auslese, Beerenauslese, Ausbruch, Trockenbeerenauslese, Eiswein or Strohwein (text is cut). Strohwein/Schilfwein grapes must be dried at least three months before pressing (drying, not ageing). The main varieties are listed without any share rules. Quality sparkling wine must carry the term 'Hauersekt'."
+ },
+ {
+  "id": "at-kremstal",
+  "wines": [
+   {
+    "name": "Grüner Veltliner",
+    "name_en": "White, Grüner Veltliner",
+    "colour": "white",
+    "kind": "still",
+    "appearance": null,
+    "nose": null,
+    "palate": "fresh, fruit-driven, fine spice",
+    "src": "Grüner Veltliner: frisch, fruchtbetont, feine Würze"
+   },
+   {
+    "name": "Riesling",
+    "name_en": "White, Riesling",
+    "colour": "white",
+    "kind": "still",
+    "appearance": null,
+    "nose": "fragrant, stone-fruit aromas",
+    "palate": "elegant, mineral",
+    "src": "Riesling: duftig, steinobstaromatisch, elegant, mineralisch"
+   },
+   {
+    "name": "Reserve",
+    "name_en": "White Reserve",
+    "colour": "white",
+    "kind": "still",
+    "appearance": null,
+    "nose": "pronounced varietal aromas; sometimes delicate botrytis and oak notes",
+    "palate": "powerful style",
+    "src": "Beim Reserve Ausbau der Weine haben diese eine kräftige Stilistik und eine ausgeprägte Sortenaromatik. Manchmal haben diese Weine auch zarte Botrytis- und Holztöne."
+   }
+  ],
+  "summary": "Grüner Veltliner that is fresh, fruit-driven and finely spicy, and fragrant, elegant, mineral Riesling with stone-fruit aromas. Reserve wines are more powerful, with pronounced varietal aromas and sometimes delicate botrytis and oak notes.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "all wines",
+    "grapes": [
+     {
+      "name": "Grüner Veltliner",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Riesling",
+      "min": null,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": "only wines of the variety Grüner Veltliner or Riesling",
+    "basis": "blend",
+    "src": "Die Ursprungsbezeichung Kremstal darf nur für Weine der Sorte Grüner Veltliner oder der Sorte Riesling mit ausgeprägtem Charakter ... verwendet werden."
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Kremstal DAC",
+    "min_natural_alcohol": 9.5,
+    "min_must_weight": {
+     "value": 15,
+     "unit": "KMW"
+    },
+    "min_total_alcohol": 12.0,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Der Saft der Trauben muss ein Mindestmostgewicht von 15° Klosterneuburger Mostwaage (= 9,5%vol) aufweisen. Der vorhandene Alkoholgehalt ist mit 12,0%vol. oder 12,5%vol am Etikett anzugeben (in Ausnahmejahren und mit Beschluss des regionalen Komitees mit 13%vol.)."
+   },
+   {
+    "term": "Kremstal DAC Reserve",
+    "min_natural_alcohol": 9.5,
+    "min_must_weight": {
+     "value": 15,
+     "unit": "KMW"
+    },
+    "min_total_alcohol": 13,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Kremstal DAC Reserve ... Mind. vorhandener Alkoholgehalt: Ist mit 13%vol. am Etikett anzugeben"
+   }
+  ],
+  "notes": "Alcohol minimums are the actual alcohol to be declared on the label (DAC 12.0 or 12.5% vol, 13% vol in exceptional years; Reserve 13% vol), entered as min_total_alcohol. No ageing or release date given."
+ },
+ {
+  "id": "at-leithaberg",
+  "wines": [
+   {
+    "name": "Leithaberg DAC",
+    "name_en": "White and red",
+    "colour": null,
+    "kind": "still",
+    "appearance": null,
+    "nose": "regionally typical bouquet; fruity, spicy and fresh, with subordinate primary fruit",
+    "palate": "regionally typical; tightly knit, spicy, elegant, mineral, no or barely noticeable oak",
+    "src": "Geschmack: regionstypisch; engmaschig, würzig, elegant, mineralisch, kein bis kaum merkbarer Holzton. Geruch: regionstypisches Bukett; fruchtig, würzig und frisch, untergeordnete Primärfrucht."
+   }
+  ],
+  "summary": "Whites from Pinot Blanc, Chardonnay, Neuburger and Grüner Veltliner and reds from Blaufränkisch: fruity, mineral-spicy, with subordinate primary fruit; tightly knit, elegant palate with little or no noticeable oak.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "white",
+    "grapes": [
+     {
+      "name": "Pinot Blanc",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Chardonnay",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Neuburger",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Grüner Veltliner",
+      "min": null,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": "exclusively these varieties, as a single variety or a cuvée of them",
+    "basis": "blend",
+    "src": "Für die Gewinnung der Weine sind bei Weißwein ausschließlich die Sorten Pinot Blanc, Chardonnay, Neuburger und Grüner Veltliner, oder ein Cuvèe aus diesen Sorten erlaubt."
+   },
+   {
+    "wine": "red",
+    "grapes": [
+     {
+      "name": "Blaufränkisch",
+      "min": 100,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": null,
+    "basis": "blend",
+    "src": "Bei Rotweinen ist nur die Sorte Blaufränkisch zugelassen."
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Leithaberg DAC (white)",
+    "min_natural_alcohol": 9.5,
+    "min_must_weight": {
+     "value": 15,
+     "unit": "KMW"
+    },
+    "min_total_alcohol": 12.5,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": "application for the state test number only from April to June, from the year following the harvest",
+    "src": "Mindestmostgewicht von 15° Klosterneuburger Mostwaage (= 9,5%vol) ... mind. 12,5%vol. ... Bei weißem „Leithaberg-DAC“ Wein darf der Antrag auf eine staatliche Prüfnummer nur von April bis Juni ab dem der Ernte folgenden Jahr gestellt werden."
+   },
+   {
+    "term": "Leithaberg DAC (red)",
+    "min_natural_alcohol": 9.5,
+    "min_must_weight": {
+     "value": 15,
+     "unit": "KMW"
+    },
+    "min_total_alcohol": 12.5,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": "application for the state test number in the period April to June, from the 2nd year after the harvest",
+    "src": "Mindestmostgewicht von 15° Klosterneuburger Mostwaage (= 9,5%vol) ... mind. 12,5%vol. ... Bei roten „Leithaberg DAC“ Wein ist der Antrag im Zeitraum von April bis Juni ab dem 2. Jahr nach der Ernte zu stellen."
+   }
+  ],
+  "notes": "Actual alcohol must be declared on the label at min. 12.5% and max. 13.5% vol (entered as min_total_alcohol). Release is stated as the window to apply for the state test number. No product specification extract in the pack."
+ },
+ {
+  "id": "at-mittelburgenland",
+  "wines": [
+   {
+    "name": "Mittelburgenland DAC",
+    "name_en": "Red (Blaufränkisch)",
+    "colour": "red",
+    "kind": "still",
+    "appearance": null,
+    "nose": null,
+    "palate": "fruity, spicy",
+    "src": "Der Wein muss folgende typische Eigenschaften aufweisen: Fruchtig, würzig. Der Ausbau muss im großen Eichenfass, in gebrauchten Barriques oder im Stahltank erfolgen."
+   },
+   {
+    "name": "Mittelburgenland DAC Reserve",
+    "name_en": "Red Reserve (Blaufränkisch)",
+    "colour": "red",
+    "kind": "still",
+    "appearance": null,
+    "nose": null,
+    "palate": "fruity, spicy, powerful",
+    "src": "Mit der Zusatzbezeichnung „Reserve“ muss der Wein folgende Eigenschaften aufweisem: Fruchtig, würzig, kräftig. Ausbau im großen Eichenfass oder Barrique"
+   }
+  ],
+  "summary": "Blaufränkisch only, fruity and spicy, matured in large oak casks, used barriques or steel; the Reserve is more powerful and matured in large oak cask or barrique.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "all wines",
+    "grapes": [
+     {
+      "name": "Blaufränkisch",
+      "min": null,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": "only wines of the Blaufränkisch variety",
+    "basis": "blend",
+    "src": "Die Ursprungsbezeichung Mittelburgenland darf nur für Weine der Sorte Blaufränkisch mit ausgeprägt fruchtiger, würziger Sortencharakteristik verwendet werden."
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Mittelburgenland DAC",
+    "min_natural_alcohol": 9.5,
+    "min_must_weight": {
+     "value": 15,
+     "unit": "KMW"
+    },
+    "min_total_alcohol": 13,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": "application for the state test number may be made from 1 January of the second year following the harvest",
+    "src": "Mindestmostgewicht von 15° Klosterneuburger Mostwaage (= 9,5%vol) ... Ist mit. 13% vol. oder 13,5% vol. am Etikett anzugeben ... für Wein mit der Verkehrsbezeichnung „Mittelburgenland DAC“ darf ab 1. Jänner des auf die Ernte zweitfolgenden Jahres gestellt werden."
+   },
+   {
+    "term": "Mittelburgenland DAC Reserve",
+    "min_natural_alcohol": 9.5,
+    "min_must_weight": {
+     "value": 15,
+     "unit": "KMW"
+    },
+    "min_total_alcohol": 13,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Mittelburgenland DAC Reserve ... Mind. vorhandener Alkoholgehalt: Ist mit min. 13% vol. am Etikett anzugeben"
+   }
+  ],
+  "notes": "Actual alcohol to be declared on the label (DAC 13 or 13.5% vol; Reserve min. 13% vol), entered as min_total_alcohol. The single document states the 1 January (second year after harvest) earliest application date for 'Mittelburgenland DAC' without naming Reserve separately; it is set on the DAC rung only. Maturation vessels: DAC in large oak cask, used barriques or steel tank; Reserve in large oak cask or barrique (no duration stated)."
+ },
+ {
+  "id": "at-neusiedlersee",
+  "wines": [
+   {
+    "name": "Weißweine",
+    "name_en": "White",
+    "colour": "white",
+    "kind": "still",
+    "appearance": null,
+    "nose": null,
+    "palate": "fruity, dry",
+    "src": "Die Trauben reifen im Mikroklima des Sees zu fruchtigen Weißweinen ... Die Hauptsorte bei den Weißweinen ist der Welschriesling. Die vorherrschende Organoleptik der Weine kann als fruchtig und trocken charakterisiert werden."
+   },
+   {
+    "name": "Rotweine",
+    "name_en": "Red",
+    "colour": "red",
+    "kind": "still",
+    "appearance": null,
+    "nose": null,
+    "palate": "powerful; Zweigelt either classically made and fruity, or powerful and dense",
+    "src": "und kraftvollen Rotweinen ... Bei Rotwein dominiert die Sorte Zweigelt, in klassisch ausgebauter, fruchtiger Ausprägung oder als kraftvoller, dichter Rotwein."
+   }
+  ],
+  "summary": "Predominantly fruity and dry: Welschriesling-led fruity whites and powerful reds, with Zweigelt either classic and fruity or powerful and dense; Prädikat wines such as Trockenbeerenauslese and Eiswein also matter.",
+  "pairings": [],
+  "shares": [],
+  "ladder": [
+   {
+    "term": "Qualitätswein",
+    "min_natural_alcohol": 9.5,
+    "min_must_weight": {
+     "value": 15,
+     "unit": "KMW"
+    },
+    "min_total_alcohol": 9,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "\"Neusiedlersee\" wird in erster Linie als „Qualitätswein\" produziert; dabei muss der Saft der Trauben ein Mindestmostgewicht von 15° Klosterneuburger Mostwaage (= 9,5%vol) aufweisen. der vorhandene Mindestalkoholgehalt beträgt 9 % vol."
+   },
+   {
+    "term": "Kabinett",
+    "min_natural_alcohol": 11.1,
+    "min_must_weight": {
+     "value": 17,
+     "unit": "KMW"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "„Kabinett“ oder „Kabinettwein“: Der Saft der Trauben muss ein Mindestmostgewicht von 17° Klosterneuburger Mostwaage (= 11,1%vol) aufweisen."
+   }
+  ],
+  "notes": "The 9% vol is stated as minimum actual ('vorhandener') alcohol, entered as min_total_alcohol. Ladder from the product specification extract: Qualitätswein 15° KMW, Kabinett 17° KMW; the extract gives no must weights for Auslese, Beerenauslese, Ausbruch, Trockenbeerenauslese, Eiswein or Strohwein (text is cut). The extract is cut before the Spätlese must weight, so no Spätlese rung. Strohwein/Schilfwein grapes must be dried at least three months before pressing (drying, not ageing). The main varieties are listed without any share rules. The text names no descriptors for the Prädikat wines."
+ },
+ {
+  "id": "at-niederosterreich",
+  "wines": [
+   {
+    "name": "Grüner Veltliner",
+    "name_en": "White, Grüner Veltliner",
+    "colour": "white",
+    "kind": "still",
+    "appearance": null,
+    "nose": null,
+    "palate": "peppery, fresh, fruity",
+    "src": "Vom, für die Region typischen, pfeffrigen, frischen Grünen Veltliner ... wie dem typisch pfeffrigen Grünen Veltliner"
+   },
+   {
+    "name": "Weißweine im Holzfass ausgebaut",
+    "name_en": "White, wood-aged",
+    "colour": "white",
+    "kind": "still",
+    "appearance": null,
+    "nose": null,
+    "palate": "powerful, substantial; matured in wooden cask or barrique",
+    "src": "über kräftige, gehaltvolle Weißweine die im Holzfass ausgebaut werden ... über kräftige, gehaltvolle Weine die im klassischen Holz- bzw. Barriquefass ausgebaut werden."
+   },
+   {
+    "name": "Rotweine",
+    "name_en": "Red",
+    "colour": "red",
+    "kind": "still",
+    "appearance": null,
+    "nose": null,
+    "palate": "fruity; fruity Zweigelt and spicy Blaufränkisch",
+    "src": "bis hin zu fruchtigen Rotweinen. ... Bei den Rotweinen herrschen fruchtige Zweigelt und würzige Blaufränkisch vor."
+   }
+  ],
+  "summary": "Mostly white: from the typical peppery, fresh Grüner Veltliner to powerful, substantial whites matured in cask or barrique; reds are fruity Zweigelt and spicy Blaufränkisch.",
+  "pairings": [],
+  "shares": [],
+  "ladder": [
+   {
+    "term": "Qualitätswein",
+    "min_natural_alcohol": 9.5,
+    "min_must_weight": {
+     "value": 15,
+     "unit": "KMW"
+    },
+    "min_total_alcohol": 9,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "\"Niederösterreich\" wird in erster Linie als „Qualitätswein\" produziert; dabei muss der Saft der Trauben ein Mindestmostgewicht von 15° Klosterneuburger Mostwaage (= 9,5%vol) aufweisen. der vorhandene Mindestalkoholgehalt beträgt 9 % vol."
+   },
+   {
+    "term": "Kabinett",
+    "min_natural_alcohol": 11.1,
+    "min_must_weight": {
+     "value": 17,
+     "unit": "KMW"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "„Kabinett“ oder „Kabinettwein“: Der Saft der Trauben muss ein Mindestmostgewicht von 17° Klosterneuburger Mostwaage (= 11,1%vol) aufweisen."
+   },
+   {
+    "term": "Spätlese",
+    "min_natural_alcohol": 12.8,
+    "min_must_weight": {
+     "value": 19,
+     "unit": "KMW"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "„Spätlese“ oder „Spätlesewein“: Wein aus Trauben, die in vollreifem Zustand geerntet worden sind. Der Saft der Trauben muss ein Mindestmostgewicht von 19° Klosterneuburger Mostwaage (= 12,8%vol) aufweisen."
+   }
+  ],
+  "notes": "The 9% vol is stated as minimum actual ('vorhandener') alcohol, entered as min_total_alcohol. Ladder from the product specification extract: Qualitätswein 15° KMW, Kabinett 17° KMW, Spätlese 19° KMW; the extract gives no must weights for Auslese, Beerenauslese, Ausbruch, Trockenbeerenauslese, Eiswein or Strohwein (text is cut). Strohwein/Schilfwein grapes must be dried at least three months before pressing (drying, not ageing). The main varieties are listed without any share rules."
+ },
+ {
+  "id": "at-oberosterreich",
+  "wines": [],
+  "summary": null,
+  "pairings": [],
+  "shares": [],
+  "ladder": [
+   {
+    "term": "Qualitätswein",
+    "min_natural_alcohol": 9.5,
+    "min_must_weight": {
+     "value": 15,
+     "unit": "KMW"
+    },
+    "min_total_alcohol": 9,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "\"Oberösterreich\" wird in erster Linie als „Qualitätswein\" produziert; dabei muss der Saft der Trauben ein Mindestmostgewicht von 15° Klosterneuburger Mostwaage (= 9,5%vol) aufweisen. der vorhandene Mindestalkoholgehalt beträgt 9 % vol."
+   },
+   {
+    "term": "Kabinett",
+    "min_natural_alcohol": 11.1,
+    "min_must_weight": {
+     "value": 17,
+     "unit": "KMW"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "„Kabinett“ oder „Kabinettwein“: Der Saft der Trauben muss ein Mindestmostgewicht von 17° Klosterneuburger Mostwaage (= 11,1%vol) aufweisen."
+   },
+   {
+    "term": "Spätlese",
+    "min_natural_alcohol": 12.8,
+    "min_must_weight": {
+     "value": 19,
+     "unit": "KMW"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "„Spätlese“ oder „Spätlesewein“: Wein aus Trauben, die in vollreifem Zustand geerntet worden sind. Der Saft der Trauben muss ein Mindestmostgewicht von 19° Klosterneuburger Mostwaage (= 12,8%vol) aufweisen."
+   }
+  ],
+  "notes": "No organoleptic description in the texts. The 9% vol is stated as minimum actual ('vorhandener') alcohol, entered as min_total_alcohol. Ladder from the product specification extract: Qualitätswein 15° KMW, Kabinett 17° KMW, Spätlese 19° KMW; the extract gives no must weights for Auslese, Beerenauslese, Ausbruch, Trockenbeerenauslese, Eiswein or Strohwein (text is cut). Strohwein/Schilfwein grapes must be dried at least three months before pressing (drying, not ageing). The main varieties are listed without any share rules. Quality sparkling wine must carry the term 'Hauersekt'."
+ },
+ {
+  "id": "at-salzburg",
+  "wines": [
+   {
+    "name": "Weine",
+    "name_en": "Wines",
+    "colour": null,
+    "kind": null,
+    "appearance": null,
+    "nose": null,
+    "palate": "good acid structure",
+    "src": "Aufgrund der vielen kleinstrukturierten Flächen ist es nicht möglich eine einheitliche Organoleptik der Weine zu bestimmen, aber das raue Klima mit den hohen Temperaturunterschieden zwischen Tag und Nacht, sorgt für eine gute Säurestruktur der Weine."
+   }
+  ],
+  "summary": "No uniform style can be defined from the many small plots, but the harsh climate with wide day-night temperature swings gives the wines good acid structure.",
+  "pairings": [],
+  "shares": [],
+  "ladder": [
+   {
+    "term": "Qualitätswein",
+    "min_natural_alcohol": 9.5,
+    "min_must_weight": {
+     "value": 15,
+     "unit": "KMW"
+    },
+    "min_total_alcohol": 9,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "\"Salzburg\" wird in erster Linie als „Qualitätswein\" produziert; dabei muss der Saft der Trauben ein Mindestmostgewicht von 15° Klosterneuburger Mostwaage (= 9,5%vol) aufweisen. der vorhandene Mindestalkoholgehalt beträgt 9 % vol."
+   },
+   {
+    "term": "Kabinett",
+    "min_natural_alcohol": 11.1,
+    "min_must_weight": {
+     "value": 17,
+     "unit": "KMW"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "„Kabinett“ oder „Kabinettwein“: Der Saft der Trauben muss ein Mindestmostgewicht von 17° Klosterneuburger Mostwaage (= 11,1%vol) aufweisen."
+   },
+   {
+    "term": "Spätlese",
+    "min_natural_alcohol": 12.8,
+    "min_must_weight": {
+     "value": 19,
+     "unit": "KMW"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "„Spätlese“ oder „Spätlesewein“: Wein aus Trauben, die in vollreifem Zustand geerntet worden sind. Der Saft der Trauben muss ein Mindestmostgewicht von 19° Klosterneuburger Mostwaage (= 12,8%vol) aufweisen."
+   }
+  ],
+  "notes": "The 9% vol is stated as minimum actual ('vorhandener') alcohol, entered as min_total_alcohol. Ladder from the product specification extract: Qualitätswein 15° KMW, Kabinett 17° KMW, Spätlese 19° KMW; the extract gives no must weights for Auslese, Beerenauslese, Ausbruch, Trockenbeerenauslese, Eiswein or Strohwein (text is cut). Strohwein/Schilfwein grapes must be dried at least three months before pressing (drying, not ageing). The main varieties are listed without any share rules."
+ }
+]

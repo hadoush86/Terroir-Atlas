@@ -1,0 +1,3541 @@
+[
+ {
+  "id": "it-marca-trevigiana",
+  "wines": [],
+  "summary": null,
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "white, red and rosé (no variety named)",
+    "grapes": [],
+    "others": "one or more varieties admitted for cultivation in the province of Treviso (annex 1)",
+    "basis": "vineyard",
+    "src": "I vini ad indicazione geografica tipica «Marca Trevigiana» bianchi, rossi e rosati devono essere ottenuti da uve provenienti da vigneti composti, nell'ambito aziendale, da uno o più vitigni ammessi alla coltivazione per la provincia di Treviso"
+   },
+   {
+    "wine": "varietal wines (one variety named, e.g. Chardonnay, Glera, Merlot, Raboso, Verduzzo)",
+    "grapes": [
+     {
+      "name": "the named variety",
+      "min": 85,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "grapes of other varieties admitted for cultivation in the province of Treviso, alone or together, up to 15%",
+    "basis": "vineyard",
+    "src": "è riservata ai vini ottenuti da uve provenienti da vigneti composti, nell'ambito aziendale, per almeno l'85% dai corrispondenti vitigni ... Possono concorrere, da sole o congiuntamente, alla produzione dei mosti e vini sopra indicati, le uve dei vitigni ammessi alla coltivazione per la provincia di "
+   },
+   {
+    "wine": "Cabernet",
+    "grapes": [
+     {
+      "name": "Cabernet franc",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Cabernet sauvignon",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Carmenère",
+      "min": null,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": "the three varieties may be used separately or together",
+    "basis": null,
+    "src": "Nella preparazione del vino Cabernet possono concorrere, disgiuntamente o congiuntamente, le uve dei vitigni Cabernet franc, Cabernet sauvignon e Carmenère."
+   },
+   {
+    "wine": "wines naming two varieties",
+    "grapes": [
+     {
+      "name": "the two named varieties",
+      "min": 100,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "lesser of the two varieties",
+      "min": 15,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": "wine exclusively from the two named varieties; the lesser one at least 15% of the total",
+    "basis": "blend",
+    "src": "il vino derivi esclusivamente da uve prodotte dai vitigni ai quali si vuole fare riferimento; - l’indicazione dei vitigni deve avvenire in ordine decrescente rispetto all’effettivo apporto delle uve da essi ottenute e in caratteri della stessa ... il quantitativo di uva utilizzata del vitigno presen"
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Marca Trevigiana bianco / rosato",
+    "min_natural_alcohol": null,
+    "min_must_weight": null,
+    "min_total_alcohol": 9.0,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "bianco, bianco frizzante, (anche con riferimento al nome di vitigno) - titolo alcolometrico volumico totale minimo: 9.00% vol."
+   },
+   {
+    "term": "Marca Trevigiana rosso",
+    "min_natural_alcohol": null,
+    "min_must_weight": null,
+    "min_total_alcohol": 9.5,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "rosso, rosso frizzante, (anche con riferimento al nome di vitigno) - titolo alcolometrico volumico totale minimo: 9.50% vol."
+   },
+   {
+    "term": "Marca Trevigiana novello",
+    "min_natural_alcohol": null,
+    "min_must_weight": null,
+    "min_total_alcohol": 11.0,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "novello (anche con riferimento al nome di vitigno) - titolo alcolometrico volumico totale minimo: 11.00% vol."
+   }
+  ],
+  "notes": "Art. 6 gives only minimum total alcohol, no organoleptic description, so wines and summary are empty. Natural alcohol extract refers back to art. 6. Pinot grigio may not be named on the label (art. 7). Novello only for red-berried varieties."
+ },
+ {
+  "id": "it-marche",
+  "wines": [
+   {
+    "name": "\"Marche\" bianco",
+    "name_en": "White",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow",
+    "nose": "delicate, pleasant",
+    "palate": "dry and fresh",
+    "src": "\"Marche\" bianco colore: Giallo pagliarino ; odore: delicato, gradevole ; sapore: asciutto e fresco"
+   },
+   {
+    "name": "\"Marche\" rosso",
+    "name_en": "Red",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby",
+    "nose": "delicate, characteristic",
+    "palate": "dry and harmonious",
+    "src": "\"Marche\" rosso colore: rubino; odore: delicato caratteristico; sapore: secco e armonico"
+   },
+   {
+    "name": "\"Marche\" rosato",
+    "name_en": "Rosé",
+    "colour": "rose",
+    "kind": "still",
+    "appearance": "pink, more or less intense",
+    "nose": "floral and fresh",
+    "palate": "delicate and harmonious",
+    "src": "\"Marche\" rosato colore: rosa più o meno intenso; odore: floreale e fresco; sapore: delicato e armonico"
+   },
+   {
+    "name": "\"Marche\" bianco Passito",
+    "name_en": "White Passito",
+    "colour": "white",
+    "kind": "dried-grape",
+    "appearance": "golden yellow",
+    "nose": "pleasant, fine and delicate",
+    "palate": "sweet and warm",
+    "src": "\"Marche\" bianco Passito colore: giallo dorato; odore: gradevole fine e delicato; sapore: dolce e caldo"
+   },
+   {
+    "name": "\"Marche\" rosso Passito",
+    "name_en": "Red Passito",
+    "colour": "red",
+    "kind": "dried-grape",
+    "appearance": "intense, tending to violet",
+    "nose": "intense and characteristic",
+    "palate": "sweet and warm",
+    "src": "\"Marche\" rosso Passito colore:intenso tendente al viola ; odore: intenso e caratteristico; sapore: dolce e caldo"
+   },
+   {
+    "name": "\"Marche\" rosato Passito",
+    "name_en": "Rosé Passito",
+    "colour": "rose",
+    "kind": "dried-grape",
+    "appearance": "marked pink",
+    "nose": "intense and characteristic",
+    "palate": "sweet and warm",
+    "src": "\"Marche\" rosato Passito colore: rosa accentuato; odore: intenso e caratteristico; sapore: dolce e caldo"
+   },
+   {
+    "name": "\"Marche\" bianco Spumante di qualità",
+    "name_en": "White quality sparkling",
+    "colour": "white",
+    "kind": "sparkling",
+    "appearance": "pale straw yellow",
+    "nose": "characteristic, pleasant",
+    "palate": "fresh, dry",
+    "src": "\"Marche\" bianco Spumante di qualità colore: giallo paglierino tenue; odore: caratteristico gradevole; sapore: fresco asciutto"
+   },
+   {
+    "name": "\"Marche\" rosso Spumante di qualità",
+    "name_en": "Red quality sparkling",
+    "colour": "red",
+    "kind": "sparkling",
+    "appearance": "red, more or less intense",
+    "nose": "pleasant and fresh",
+    "palate": "dry and harmonious",
+    "src": "\"Marche\" rosso Spumante di qualità colore: rosso più o meno intenso; odore: gradevole e fresco; sapore: asciutto e armonico"
+   },
+   {
+    "name": "\"Marche\" rosato Spumante di qualità",
+    "name_en": "Rosé quality sparkling",
+    "colour": "rose",
+    "kind": "sparkling",
+    "appearance": "pink, more or less intense",
+    "nose": "pleasant and floral",
+    "palate": "dry and harmonious",
+    "src": "\"Marche\" rosato Spumante di qualità colore: rosa più o meno intenso; 5 odore: gradevole e floreale; sapore: asciutto ed armonico"
+   },
+   {
+    "name": "\"Marche\" bianco Spumante di qualità di tipo aromatico",
+    "name_en": "White aromatic quality sparkling",
+    "colour": "white",
+    "kind": "sparkling",
+    "appearance": "straw yellow, more or less intense",
+    "nose": "characteristic, fragrant",
+    "palate": "intense and aromatic",
+    "src": "\"Marche\" bianco Spumante di qualità di tipo aromatico colore: giallo paglierino più o meno intenso; odore: caratteristico fragrante; sapore: intenso e aromatico"
+   },
+   {
+    "name": "\"Marche\" rosso Spumante di qualità di tipo aromatico",
+    "name_en": "Red aromatic quality sparkling",
+    "colour": "red",
+    "kind": "sparkling",
+    "appearance": "red, more or less intense",
+    "nose": "intense and fragrant",
+    "palate": "aromatic and characteristic",
+    "src": "\"Marche\" rosso Spumante di qualità di tipo aromatico colore: rosso più o meno intenso; odore: intenso e fragrante; sapore: ;aromatico e caratteristico"
+   },
+   {
+    "name": "\"Marche\" rosato Spumante di qualità di tipo aromatico",
+    "name_en": "Rosé aromatic quality sparkling",
+    "colour": "rose",
+    "kind": "sparkling",
+    "appearance": "pink, more or less intense",
+    "nose": "intense and fragrant",
+    "palate": "aromatic and characteristic",
+    "src": "\"Marche\" rosato Spumante di qualità di tipo aromatico colore: rosa più o meno intenso; odore: intenso e fragrante; sapore: aromatico e caratteristico"
+   },
+   {
+    "name": "\"Marche\" bianco Frizzante",
+    "name_en": "White semi-sparkling",
+    "colour": "white",
+    "kind": "semi-sparkling",
+    "appearance": "pale straw yellow",
+    "nose": "delicate and floral",
+    "palate": "fresh and harmonious",
+    "src": "\"Marche\" bianco Frizzante colore: giallo paglierino tenue; odore: delicato e floreale; sapore: fresco e armonico"
+   },
+   {
+    "name": "\"Marche\" rosso Frizzante",
+    "name_en": "Red semi-sparkling",
+    "colour": "red",
+    "kind": "semi-sparkling",
+    "appearance": "red, more or less intense",
+    "nose": "subtle and pleasant",
+    "palate": "soft, dry",
+    "src": "\"Marche\" rosso Frizzante colore: rosso più o meno intenso; odore: tenue e gradevole; sapore: morbido asciutto"
+   },
+   {
+    "name": "\"Marche\" rosato Frizzante",
+    "name_en": "Rosé semi-sparkling",
+    "colour": "rose",
+    "kind": "semi-sparkling",
+    "appearance": "pink, more or less intense",
+    "nose": "fresh and delicate",
+    "palate": "pleasant and harmonious",
+    "src": "\"Marche\" rosato Frizzante colore: rosa più o meno intenso; odore: fresco e delicato; sapore: Gradevole e armonico"
+   },
+   {
+    "name": "\"Marche\" bianco Novello",
+    "name_en": "White Novello",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "white, more or less intense",
+    "nose": "delicate and floral",
+    "palate": "intense and enveloping",
+    "src": "\"Marche\" bianco Novello colore: Bianco più o meno intenso; odore: delicato e floreale; sapore: intenso e avvolgente"
+   },
+   {
+    "name": "\"Marche\" rosso Novello",
+    "name_en": "Red Novello",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "bright red",
+    "nose": "intense and floral",
+    "palate": "pleasant and fresh",
+    "src": "\"Marche\" rosso Novello colore: rosso brillante; odore: inteso e floreale; sapore: gradevole e fresco"
+   },
+   {
+    "name": "\"Marche\" rosato Novello",
+    "name_en": "Rosé Novello",
+    "colour": "rose",
+    "kind": "still",
+    "appearance": "rosé, more or less intense",
+    "nose": "delicate and fresh",
+    "palate": "pleasant and floral",
+    "src": "\"Marche\" rosato Novello colore: rosato più o meno intenso; odore: delicato e fresco; sapore: gradevole e floreale"
+   }
+  ],
+  "summary": "Delicate regional wines: straw-yellow whites that are dry and fresh, ruby reds dry and harmonious, floral fresh rosés, plus sweet, warm Passito versions and fresh, dry sparkling and frizzante styles.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "all wines (no variety named)",
+    "grapes": [],
+    "others": "one or more varieties suitable for cultivation in the Marche region (annex 1)",
+    "basis": "vineyard",
+    "src": "2.2 Le categorie dei prodotti vitivinicoli atti ad essere designati con la indicazione geografica tipica \"Marche\" devono essere ottenuti da uve provenienti da vigneti composti da uno o più vitigni idonei alla coltivazione nella regione Marche ed iscritti nel Registro Nazionale delle varietà di vite "
+   },
+   {
+    "wine": "varietal wines (one variety named, e.g. Passerina, Sangiovese, Trebbiano toscano)",
+    "grapes": [
+     {
+      "name": "the named variety",
+      "min": 85,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "grapes of varieties of the same colour suitable in the Marche region, alone or together, up to 15%",
+    "basis": "vineyard",
+    "src": "2.3 La indicazione geografica tipica \"Marche\" con la specificazione di uno dei vitigni sotto indicati idonei alla coltivazione nella regione Marche è riservata ai vini ottenuti da uve provenienti da vigneti composti, per almeno l'85%, dai corrispondenti vitigni: ... Possono concorrere, da sole o con"
+   },
+   {
+    "wine": "wines naming two varieties",
+    "grapes": [
+     {
+      "name": "the two named varieties",
+      "min": 100,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "lesser of the two varieties",
+      "min": 15,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": "wine exclusively from the two named varieties; the minority variety must be more than 15% of the total",
+    "basis": "blend",
+    "src": "il vino derivi esclusivamente da uve prodotte dai due vitigni ai quali si vuole fare riferimento; il vino derivante dall'uva della varietà presente in quantità minoritaria deve essere comunque superiore al 15% del totale"
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Marche bianco",
+    "min_natural_alcohol": 9.5,
+    "min_must_weight": null,
+    "min_total_alcohol": 9.5,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "9,5% Vol per il \"Marche\" bianco; 9,5% Vol per il \"Marche\" rosato; 9,5% Vol per il \"Marche\" rosso e novello; ai Vini di uve stramature un titolo alcolometrico volumico naturale non inferiore a 15% Vol. ai vini ottenuti da uve appassite un titolo alcolometrico volumico naturale non inferiore a 16% Vol"
+   },
+   {
+    "term": "Marche rosato",
+    "min_natural_alcohol": 9.5,
+    "min_must_weight": null,
+    "min_total_alcohol": 10.0,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "9,5% Vol per il \"Marche\" rosato"
+   },
+   {
+    "term": "Marche rosso",
+    "min_natural_alcohol": 9.5,
+    "min_must_weight": null,
+    "min_total_alcohol": 10.0,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "9,5% Vol per il \"Marche\" rosso e novello"
+   },
+   {
+    "term": "Marche novello",
+    "min_natural_alcohol": 9.5,
+    "min_must_weight": null,
+    "min_total_alcohol": 11.0,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "9,5% Vol per il \"Marche\" rosso e novello ... \"Marche\" rosso Novello colore: rosso brillante; odore: inteso e floreale; sapore: gradevole e fresco; titolo alcolometrico volumico totale minimo: 11% Vol.; \"Marche\" rosato Novello colore: rosato più o meno intenso; odore: delicato e fresco; sapore: grade"
+   },
+   {
+    "term": "Vino di uve stramature (Passito)",
+    "min_natural_alcohol": 15.0,
+    "min_must_weight": null,
+    "min_total_alcohol": 15.0,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": "not before 1 November of the year after the harvest",
+    "src": "ai Vini di uve stramature un titolo alcolometrico volumico naturale non inferiore a 15% Vol. ... L'immissione al consumo del vino a indicazione geografica tipica “Marche” nelle categorie Vino “Passito”, Vino ottenuto da uve appassite e Vino di uve stramature, non può avvenire prima del 1° novembre d"
+   },
+   {
+    "term": "Vino ottenuto da uve appassite (Passito)",
+    "min_natural_alcohol": 16.0,
+    "min_must_weight": null,
+    "min_total_alcohol": 16.0,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": "not before 1 November of the year after the harvest",
+    "src": "ai vini ottenuti da uve appassite un titolo alcolometrico volumico naturale non inferiore a 16% Vol. ... Vino ottenuto da uve appassite: “Marche”, bianco, rosso e rosato, non inferiore a 16,00%Vol., di cui un titolo alcolometrico effettivo non inferiore a 9%Vol."
+   }
+  ],
+  "notes": "Over-ripe (stramature) wine: total alcohol stated as 'superiore a 15%' (more than 15%), with at least 12% actual; dried-grape wine at least 16% total, 9% actual. Art. 6 lists 'Marche' bianco Passito with only 9.5% total minimum, which conflicts with the 16% rule; reviewer may check. Varietal natural alcohol minima range 9.5-10.5% by variety; may be lowered 0.5% in unfavourable years. Drying may run until 30 March of the following year."
+ },
+ {
+  "id": "it-maremma-toscana",
+  "wines": [
+   {
+    "name": "«Maremma toscana» bianco",
+    "name_en": "White",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow, more or less intense",
+    "nose": "fine and delicate",
+    "palate": "dry to off-dry (abboccato), harmonious",
+    "src": "«Maremma toscana» bianco: - colore: giallo paglierino più o meno intenso; - odore: fine e delicato; - sapore: da secco ad abboccato e armonico; -"
+   },
+   {
+    "name": "«Maremma toscana» bianco riserva",
+    "name_en": "White Riserva",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow, more or less intense",
+    "nose": "fine, broad, complex",
+    "palate": "dry, fresh with spicy notes, savoury, good body, soft and elegant",
+    "src": "Maremma toscana» bianco riserva: - colore: giallo paglierino più o meno intenso; - odore: fine, ampio, complesso; - sapore: asciutto, fresco con note speziate, sapido, di buon corpo, morbido ed elegante; -"
+   },
+   {
+    "name": "«Maremma toscana» rosso",
+    "name_en": "Red",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby red with violet tints",
+    "nose": "vinous",
+    "palate": "dry to off-dry (abboccato), harmonious and balanced; the young wine made with the «governo all'uso toscano» shows liveliness and roundness",
+    "src": "«Maremma toscana» rosso: - colore: rosso rubino con riflessi violacei; - odore: vinoso; - sapore: da secco ad abboccato, armonico ed equilibrato; il prodotto dell’annata che ha subito il «governo all’uso toscano» presenta vivezza e rotondità; -"
+   },
+   {
+    "name": "«Maremma toscana» rosato o rosé",
+    "name_en": "Rosé",
+    "colour": "rose",
+    "kind": "still",
+    "appearance": "rosé, more or less intense",
+    "nose": "vinous, delicate, with intense fruity notes",
+    "palate": "dry to off-dry, harmonious, slightly tart",
+    "src": "«Maremma toscana» rosato o rosé: - colore: rosato più o meno intenso; - odore: vinoso, delicato, con intense note fruttate; - sapore: da secco ad abboccato, armonico, leggermente acidulo; -"
+   },
+   {
+    "name": "«Maremma toscana» novello",
+    "name_en": "Novello (red)",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby red",
+    "nose": "vinous, fruity",
+    "palate": "dry, slightly tart, savoury",
+    "src": "«Maremma toscana» novello: - colore: rosso rubino; - odore: vinoso, fruttato; - sapore: asciutto, leggermente acidulo, sapido; -"
+   },
+   {
+    "name": "«Maremma toscana» rosso riserva",
+    "name_en": "Red Riserva",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "intense red tending to garnet with ageing",
+    "nose": "vinous, intense and characteristic, refining during ageing",
+    "palate": "dry, full-bodied, harmonious",
+    "src": "«Maremma toscana» rosso riserva: - colore: rosso intenso tendente al granato con l’invecchiamento; - odore: vinoso, intenso e caratteristico che si affina nel corso dell’invecchiamento; - sapore: asciutto, corposo, armonico; -"
+   },
+   {
+    "name": "«Maremma toscana» spumante",
+    "name_en": "Sparkling (white)",
+    "colour": "white",
+    "kind": "sparkling",
+    "appearance": "straw yellow, more or less intense; fine, persistent mousse and perlage",
+    "nose": "fine, fruity, persistent",
+    "palate": "from dosage zero to extra dry, harmonious, clean",
+    "src": "«Maremma toscana» spumante: - spuma: fine e persistente; - colore: giallo paglierino più o meno intenso; - perlage: fine e persistente; - odore: fine, fruttato, persistente; - sapore: da dosaggio zero a extra dry, armonico, netto; -"
+   },
+   {
+    "name": "«Maremma toscana» rosato o rosé spumante",
+    "name_en": "Sparkling rosé",
+    "colour": "rose",
+    "kind": "sparkling",
+    "appearance": "from pale pink to cherry pink (rosa cerasuolo); fine, persistent mousse",
+    "nose": "delicate, fine, with evident fruity notes",
+    "palate": "from dosage zero to extra dry, lively, tart, with a slightly bitterish finish",
+    "src": "«Maremma toscana» rosato o rosé spumante: - spuma: fine e persistente; - colore: dal rosa tenue al rosa cerasuolo; - odore: delicato, fine, con evidenti note fruttate; - sapore: da dosaggio zero a extra dry, vivace, acidulo, con fondo leggermente amarognolo; -"
+   },
+   {
+    "name": "«Maremma toscana» Ansonica",
+    "name_en": "Ansonica",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow, more or less intense",
+    "nose": "characteristic, slightly fruity",
+    "palate": "dry, soft and harmonious",
+    "src": "«Maremma toscana» Ansonica: - colore: giallo paglierino più o meno intenso; - odore: caratteristico, leggermente fruttato; - sapore: asciutto, morbido e armonico; -"
+   },
+   {
+    "name": "«Maremma toscana» Ansonica spumante",
+    "name_en": "Ansonica sparkling",
+    "colour": "white",
+    "kind": "sparkling",
+    "appearance": "straw yellow, more or less intense; fine, persistent mousse",
+    "nose": "characteristic, slightly fruity",
+    "palate": "from dosage zero to extra dry, soft and harmonious",
+    "src": "«Maremma toscana» Ansonica spumante: - spuma: fine e persistente; - colore: giallo paglierino più o meno intenso; - odore: caratteristico, leggermente fruttato; - sapore: da dosaggio zero a extra dry, morbido ed armonico; -"
+   },
+   {
+    "name": "«Maremma toscana» Chardonnay",
+    "name_en": "Chardonnay",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow, more or less intense",
+    "nose": "fine, delicate, characteristic",
+    "palate": "dry and harmonious",
+    "src": "«Maremma toscana» Chardonnay: - colore: giallo paglierino più o meno intenso; - odore: fine, delicato, caratteristico; - sapore: asciutto e armonico; -"
+   },
+   {
+    "name": "«Maremma toscana» Sauvignon",
+    "name_en": "Sauvignon",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow",
+    "nose": "delicate, pleasant, characteristic",
+    "palate": "dry and harmonious",
+    "src": "«Maremma toscana» Sauvignon: - colore: giallo paglierino; - odore: delicato, gradevole, caratteristico; - sapore: secco e armonico; -"
+   },
+   {
+    "name": "«Maremma toscana» Trebbiano",
+    "name_en": "Trebbiano",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow, more or less intense",
+    "nose": "fine and delicate",
+    "palate": "dry and harmonious",
+    "src": "«Maremma toscana» Trebbiano: - colore: giallo paglierino più o meno intenso; - odore: fine e delicato; - sapore: secco e armonico; -"
+   },
+   {
+    "name": "«Maremma toscana» Vermentino",
+    "name_en": "Vermentino",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "bright straw yellow, sometimes with greenish tints",
+    "nose": "delicate, characteristic",
+    "palate": "dry, soft, velvety",
+    "src": "«Maremma toscana» Vermentino: 12 - colore: giallo paglierino brillante, a volte con riflessi verdognoli; - odore: delicato, caratteristico; - sapore: secco, morbido, vellutato; -"
+   },
+   {
+    "name": "«Maremma toscana» Vermentino spumante",
+    "name_en": "Vermentino sparkling",
+    "colour": "white",
+    "kind": "sparkling",
+    "appearance": "bright straw yellow, sometimes with greenish tints; fine, persistent mousse",
+    "nose": "delicate, characteristic",
+    "palate": "from dosage zero to extra dry",
+    "src": "«Maremma toscana» Vermentino spumante: - spuma: fine e persistente; - colore: giallo paglierino brillante, a volte con riflessi verdognoli; - odore: delicato, caratteristico; - sapore: da dosaggio zero a extra dry; -"
+   },
+   {
+    "name": "«Maremma toscana» Vermentino superiore",
+    "name_en": "Vermentino Superiore",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "bright straw yellow, sometimes with tints tending to golden",
+    "nose": "delicate, characteristic, fine",
+    "palate": "dry, savoury, soft, velvety",
+    "src": "«Maremma toscana» Vermentino superiore: - colore: giallo paglierino brillante, a volte con riflessi tendenti al dorato; - odore: delicato, caratteristico, fine; - sapore: secco, sapido, morbido, vellutato; -"
+   },
+   {
+    "name": "«Maremma toscana» Viognier",
+    "name_en": "Viognier",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "bright straw yellow",
+    "nose": "delicate, fresh, with clear fruity sensations",
+    "palate": "dry, soft, velvety, harmonious",
+    "src": "«Maremma toscana» Viognier: - colore: giallo paglierino brillante; - odore: delicato, fresco, con nette sensazioni di fruttate; - sapore: asciutto, morbido, vellutato, armonico; -"
+   },
+   {
+    "name": "«Maremma toscana» Alicante o Grenache",
+    "name_en": "Alicante (Grenache), red",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby red, more or less intense",
+    "nose": "pleasant, characteristic",
+    "palate": "dry, savoury and balanced",
+    "src": "«Maremma toscana» Alicante o Grenache: - colore: rosso rubino più o meno intenso; - odore: gradevole, caratteristico; - sapore: secco, sapido ed equilibrato; -"
+   },
+   {
+    "name": "«Maremma toscana» Alicante o Grenache rosato o rosé",
+    "name_en": "Alicante (Grenache) rosé",
+    "colour": "rose",
+    "kind": "still",
+    "appearance": "rosé, more or less intense",
+    "nose": "vinous, delicate, with persistent fruity notes",
+    "palate": "dry, harmonious, slightly tart",
+    "src": "«Maremma toscana» Alicante o Grenache rosato o rosé: - colore: rosato più o meno intenso; - odore: vinoso, delicato, con note fruttate, persistenti; - sapore: secco, armonico, leggermente acidulo; -"
+   },
+   {
+    "name": "«Maremma toscana» Ciliegiolo",
+    "name_en": "Ciliegiolo, red",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby red tending to garnet with ageing",
+    "nose": "vinous, delicate",
+    "palate": "dry, velvety, harmonious, good body",
+    "src": "«Maremma toscana» Ciliegiolo: - colore: rosso rubino tendente al granato con l’invecchiamento; - odore: vinoso, delicato; - sapore: asciutto, vellutato, armonico, di buon corpo; -"
+   },
+   {
+    "name": "«Maremma toscana» Ciliegiolo rosato o rosé",
+    "name_en": "Ciliegiolo rosé",
+    "colour": "rose",
+    "kind": "still",
+    "appearance": "rosé, more or less intense",
+    "nose": "vinous, delicate, with fruity notes",
+    "palate": "dry, harmonious, slightly tart",
+    "src": "«Maremma toscana» Ciliegiolo rosato o rosé: - colore: rosato più o meno intenso; - odore: vinoso, delicato, con note fruttate; - sapore: secco, armonico, leggermente acidulo; -"
+   },
+   {
+    "name": "«Maremma toscana» Cabernet",
+    "name_en": "Cabernet",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "intense red with violet tints, tending to garnet with ageing",
+    "nose": "vinous with spicy notes",
+    "palate": "full-bodied, savoury, dry, properly tannic",
+    "src": "«Maremma toscana» Cabernet: - colore: rosso intenso con riflessi violacei, tendenti al granato con l’invecchiamento; - odore: vinoso con note speziate; - sapore: corposo, sapido, asciutto, giustamente tannico; -"
+   },
+   {
+    "name": "«Maremma toscana» Cabernet Sauvignon",
+    "name_en": "Cabernet Sauvignon",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "intense red with violet tints, tending to garnet with ageing",
+    "nose": "vinous with spicy notes",
+    "palate": "full-bodied, savoury, dry, properly tannic",
+    "src": "«Maremma toscana» Cabernet Sauvignon: - colore: rosso intenso con riflessi violacei, tendenti al granato con l’invecchiamento; - odore: vinoso con note speziate; - sapore: corposo, sapido, asciutto, giustamente tannico; -"
+   },
+   {
+    "name": "«Maremma toscana» Cabernet franc",
+    "name_en": "Cabernet franc",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "intense red with violet tints, tending to garnet with ageing",
+    "nose": "vinous with spicy notes",
+    "palate": "full-bodied, savoury, dry, properly tannic",
+    "src": "«Maremma toscana» Cabernet franc: - colore: rosso intenso con riflessi violacei, tendenti al granato con l’invecchiamento; - odore: vinoso con note speziate; - sapore: corposo, sapido, asciutto, giustamente tannico; -"
+   },
+   {
+    "name": "«Maremma toscana» Canaiolo",
+    "name_en": "Canaiolo",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby red tending to garnet with ageing",
+    "nose": "vinous",
+    "palate": "dry and harmonious",
+    "src": "«Maremma toscana» Canaiolo: - colore: rosso rubino tendente al granato con l’invecchiamento; - odore: vinoso; - sapore: secco e armonico; -"
+   },
+   {
+    "name": "«Maremma toscana» Merlot",
+    "name_en": "Merlot, red",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "red with violet tints, tending to garnet with ageing",
+    "nose": "typical, with fruity notes",
+    "palate": "dry, broad and velvety",
+    "src": "«Maremma toscana» Merlot: - colore: rosso con riflessi violacei, tendente al granato con l’invecchiamento; - odore: tipico con note fruttate; - sapore: secco, ampio e vellutato; -"
+   },
+   {
+    "name": "«Maremma toscana» Merlot rosato o rosé",
+    "name_en": "Merlot rosé",
+    "colour": "rose",
+    "kind": "still",
+    "appearance": "rosé, more or less intense",
+    "nose": "vinous, delicate, with intense fruity notes",
+    "palate": "dry, harmonious, slightly tart",
+    "src": "«Maremma toscana» Merlot rosato o rosé: - colore: rosato più o meno intenso; 14 - odore: vinoso, delicato, con intense note fruttate; - sapore: secco, armonico, leggermente acidulo; -"
+   },
+   {
+    "name": "«Maremma toscana» Petit verdot",
+    "name_en": "Petit Verdot",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "red of good intensity, tending to garnet with ageing",
+    "nose": "typical, with spicy notes",
+    "palate": "dry, full, of good structure, pleasantly tannic",
+    "src": "«Maremma toscana» Petit verdot: - colore: rosso di buona intensità, tendente al granato con l’invecchiamento; - odore: tipico, con note speziate; - sapore: asciutto, pieno, di buona struttura, gradevolmente tannico; -"
+   },
+   {
+    "name": "«Maremma toscana» Pugnitello",
+    "name_en": "Pugnitello",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "intense red with violet tints, tending to garnet with ageing",
+    "nose": "typical, intense, with fruity notes of red fruits",
+    "palate": "dry, of good structure, soft, broad, round",
+    "src": "«Maremma toscana» Pugnitello: - colore: rosso intenso con riflessi violacei, tendente al granato con l’invecchiamento; - odore: tipico, intenso, con note fruttate di frutti rossi; - sapore: asciutto, di buona struttura, morbido, ampio, rotondo; -"
+   },
+   {
+    "name": "«Maremma toscana» Sangiovese",
+    "name_en": "Sangiovese, red",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby red tending to garnet with ageing",
+    "nose": "vinous, sometimes with fruity notes of cherry and violet",
+    "palate": "dry, full-bodied, harmonious; the young wine made with the «governo all'uso toscano» shows liveliness and roundness",
+    "src": "«Maremma toscana» Sangiovese: - colore: rosso rubino tendente al granato con l’invecchiamento; - odore: vinoso, talvolta con note fruttate di ciliegia e viola; - sapore: asciutto, corposo, armonico; il prodotto dell’annata che ha subito il «governo all’uso toscano» presenta vivezza e rotondità; -"
+   },
+   {
+    "name": "«Maremma toscana» Sangiovese rosato o rosé",
+    "name_en": "Sangiovese rosé",
+    "colour": "rose",
+    "kind": "still",
+    "appearance": "rosé, more or less intense",
+    "nose": "vinous, delicate, delicately fruity",
+    "palate": "dry, harmonious, slightly tart",
+    "src": "«Maremma toscana» Sangiovese rosato o rosé: - colore: rosato più o meno intenso; - odore: vinoso, delicato, delicatamente fruttato; - sapore: secco, armonico, leggermente acidulo; -"
+   },
+   {
+    "name": "«Maremma toscana» Syrah",
+    "name_en": "Syrah, red",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "from ruby red to garnet red",
+    "nose": "intense, spicy, with a hint of small fruits",
+    "palate": "dry, harmonious, full",
+    "src": "«Maremma toscana» Syrah: - colore: da rosso rubino a rosso granato; - odore: intenso, speziato, con sentore di piccoli frutti; - sapore: secco, armonico, pieno; -"
+   },
+   {
+    "name": "«Maremma toscana» Syrah rosato o rosé",
+    "name_en": "Syrah rosé",
+    "colour": "rose",
+    "kind": "still",
+    "appearance": "rosé, more or less intense",
+    "nose": "vinous, delicate, with fruity notes",
+    "palate": "dry, harmonious, slightly tart",
+    "src": "«Maremma toscana» Syrah rosato o rosé: - colore: rosato più o meno intenso; - odore: vinoso, delicato, con note fruttate; - sapore: secco, armonico, leggermente acidulo; -"
+   },
+   {
+    "name": "«Maremma toscana» Vendemmia tardiva",
+    "name_en": "Late harvest (white)",
+    "colour": "white",
+    "kind": "late-harvest",
+    "appearance": "from intense straw yellow to golden yellow, more or less intense",
+    "nose": "delicate, intense, sometimes spicy",
+    "palate": "from dry to sweet, full, harmonious",
+    "src": "«Maremma toscana» Vendemmia tardiva: - colore: da giallo paglierino intenso a giallo oro, più o meno intenso; - odore: delicato, intenso, talvolta speziato; - sapore: da secco a dolce, pieno, armonico; -"
+   },
+   {
+    "name": "«Maremma toscana» Ansonica Vendemmia tardiva",
+    "name_en": "Ansonica late harvest",
+    "colour": "white",
+    "kind": "late-harvest",
+    "appearance": "from intense straw yellow to golden yellow, more or less intense",
+    "nose": "delicate, intense, sometimes spicy",
+    "palate": "from dry to sweet, full, harmonious",
+    "src": "«Maremma toscana» Ansonica Vendemmia tardiva: - colore: da giallo paglierino intenso a giallo oro, più o meno intenso; - odore: delicato, intenso, talvolta speziato; - sapore: da secco a dolce, pieno, armonico; -"
+   },
+   {
+    "name": "«Maremma toscana» Chardonnay Vendemmia tardiva",
+    "name_en": "Chardonnay late harvest",
+    "colour": "white",
+    "kind": "late-harvest",
+    "appearance": "from intense straw yellow to golden yellow, more or less intense",
+    "nose": "delicate, intense, sometimes spicy",
+    "palate": null,
+    "src": "«Maremma toscana» Chardonnay Vendemmia tardiva: - colore: da giallo paglierino intenso a giallo oro più o meno intenso; - odore: delicato, intenso, talvolta speziato; - sapore: da se"
+   }
+  ],
+  "summary": "A broad range: fine, delicate straw-yellow whites (Vermentino soft and velvety), vinous ruby reds turning garnet with age, fruity, slightly tart rosés, fine dosage-zero-to-extra-dry sparkling wines and dry-to-sweet late-harvest wines; Riserva reds are dry, full-bodied and harmonious.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "bianco, bianco riserva, spumante, passito bianco, Vendemmia tardiva",
+    "grapes": [
+     {
+      "name": "Vermentino",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Trebbiano Toscano",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Viognier",
+      "min": null,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": "Vermentino, Trebbiano Toscano and Viognier alone or together at least 60%; other white-berried varieties suitable in Tuscany up to 40%, excluding Moscato bianco",
+    "basis": "vineyard",
+    "src": "Vermentino, Trebbiano Toscano, e Viognier, da soli o congiuntamente, minimo il 60%; possono concorrere alla produzione di detto vino, fino ad un massimo del 40%, le uve a bacca bianca provenienti da altri vitigni idonei alla coltivazione nell’ambito della Regione Toscana, con l’esclusione del Moscat"
+   },
+   {
+    "wine": "Vin Santo",
+    "grapes": [
+     {
+      "name": "Trebbiano toscano",
+      "min": null,
+      "max": 100,
+      "role": null
+     },
+     {
+      "name": "Malvasia",
+      "min": null,
+      "max": 100,
+      "role": null
+     }
+    ],
+    "others": "Trebbiano toscano and Malvasia alone or together up to 100%; other white-berried varieties suitable in Tuscany up to 60%",
+    "basis": "vineyard",
+    "src": "«Maremma toscana» Vin Santo: Trebbiano toscano e Malvasia: da soli o congiuntamente, fino al 100%; 2 possono concorrere alla produzione di detto vino, fino ad un massimo del 60%, le uve a bacca bianca provenienti da altri vitigni idonei alla coltivazione nell’ambito della Regione Toscana."
+   },
+   {
+    "wine": "rosso, rosato o rosé, spumante rosato, rosso riserva, passito rosso, novello",
+    "grapes": [
+     {
+      "name": "Sangiovese",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Cabernet franc",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Cabernet Sauvignon",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Merlot",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Syrah",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Ciliegiolo",
+      "min": null,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": "Sangiovese, Cabernet (franc and Sauvignon), Merlot, Syrah and Ciliegiolo alone or together at least 60%; other black-berried varieties suitable in Tuscany up to 40%",
+    "basis": "vineyard",
+    "src": "novello: Sangiovese, Cabernet (Cabernet franc e Cabernet Sauvignon), Merlot, Syrah e Ciliegiolo, da soli o congiuntamente minimo il 60%; possono concorrere alla produzione di detto vino, fino ad un massimo del 40%, le uve a bacca nera provenienti da altri vitigni idonei alla coltivazione nell’ambito"
+   },
+   {
+    "wine": "Ansonica, Ansonica spumante",
+    "grapes": [
+     {
+      "name": "Ansonica",
+      "min": 85,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "other varieties of the same colour suitable in Tuscany up to 15%, excluding Moscato bianco",
+    "basis": "vineyard",
+    "src": "Ansonica: minimo 85%; possono inoltre concorrere alla produzione di detto vino, fino a un massimo del 15%, le uve provenienti da altri vitigni, a bacca di colore analogo, idonei alla coltivazione nell’ambito della Regione Toscana, con l’esclusione del Moscato bianco."
+   },
+   {
+    "wine": "Chardonnay",
+    "grapes": [
+     {
+      "name": "Chardonnay",
+      "min": 85,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "other varieties of the same colour suitable in Tuscany up to 15%, excluding Moscato bianco",
+    "basis": "vineyard",
+    "src": "Chardonnay: minimo 85%; possono inoltre concorrere alla produzione di detto vino, fino a un massimo del 15%, le uve provenienti da altri vitigni, a bacca di colore analogo, idonei alla coltivazione nell’ambito della Regione Toscana, con l’esclusione del Moscato bianco."
+   },
+   {
+    "wine": "Sauvignon",
+    "grapes": [
+     {
+      "name": "Sauvignon",
+      "min": 85,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "other varieties of the same colour suitable in Tuscany up to 15%, excluding Moscato bianco",
+    "basis": "vineyard",
+    "src": "Sauvignon: minimo 85%; possono inoltre concorrere alla produzione di detto vino, fino a un massimo del 15%, le uve provenienti da altri vitigni, a bacca di colore analogo, idonei alla coltivazione nell’ambito della Regione Toscana, con l’esclusione del Moscato bianco."
+   },
+   {
+    "wine": "Trebbiano",
+    "grapes": [
+     {
+      "name": "Trebbiano toscano",
+      "min": 85,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "other varieties of the same colour suitable in Tuscany up to 15%, excluding Moscato bianco",
+    "basis": "vineyard",
+    "src": "Trebbiano toscano: minimo 85%; possono inoltre concorrere alla produzione di detto vino, fino a un massimo del 15%, le uve provenienti da altri vitigni, a bacca di colore analogo, idonei alla coltivazione nell’ambito della Regione Toscana, con l’esclusione del Moscato bianco."
+   },
+   {
+    "wine": "Vermentino, Vermentino spumante",
+    "grapes": [
+     {
+      "name": "Vermentino",
+      "min": 85,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "other varieties of the same colour suitable in Tuscany up to 15%, excluding Moscato bianco",
+    "basis": "vineyard",
+    "src": "Vermentino: minimo 85%; possono inoltre concorrere alla produzione di detto vino, fino a un massimo del 15%, le uve provenienti da altri vitigni, a bacca di colore analogo, idonei alla coltivazione nell’ambito della Regione Toscana, con l’esclusione del Moscato bianco."
+   },
+   {
+    "wine": "Viognier",
+    "grapes": [
+     {
+      "name": "Viognier",
+      "min": 85,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "other varieties of the same colour suitable in Tuscany up to 15%, excluding Moscato bianco",
+    "basis": "vineyard",
+    "src": "Viognier: minimo 85%; possono inoltre concorrere alla produzione di detto vino le uve provenienti da altri vitigni, a bacca di colore analogo, idonei alla coltivazione nella Regione Toscana, fino a un massimo del 15%, con l’esclusione del Moscato bianco. 3"
+   },
+   {
+    "wine": "Alicante o Grenache (red and rosé)",
+    "grapes": [
+     {
+      "name": "Alicante",
+      "min": 85,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "other varieties of the same colour suitable in Tuscany up to 15%",
+    "basis": "vineyard",
+    "src": "Alicante: minimo 85%; possono inoltre concorrere alla produzione di detto vino, fino a un massimo del 15%, le uve provenienti da altri vitigni, a bacca di colore analogo, idonei alla coltivazione nell’ambito della Regione Toscana."
+   },
+   {
+    "wine": "Cabernet Sauvignon",
+    "grapes": [
+     {
+      "name": "Cabernet Sauvignon",
+      "min": 85,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "other varieties of the same colour suitable in Tuscany up to 15%",
+    "basis": "vineyard",
+    "src": "Cabernet Sauvignon: minimo 85%; possono inoltre concorrere alla produzione di detto vino, fino a un massimo del 15%, le uve provenienti da altri vitigni, a bacca di colore analogo, idonei alla coltivazione nell’ambito della Regione Toscana."
+   },
+   {
+    "wine": "Cabernet franc",
+    "grapes": [
+     {
+      "name": "Cabernet franc",
+      "min": 85,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "other varieties of the same colour suitable in Tuscany up to 15%",
+    "basis": "vineyard",
+    "src": "Cabernet franc: minimo 85%; possono inoltre concorrere alla produzione di detto vino, fino a un massimo del 15%, le uve provenienti da altri vitigni, a bacca di colore analogo, idonei alla coltivazione nell’ambito della Regione Toscana."
+   },
+   {
+    "wine": "Canaiolo",
+    "grapes": [
+     {
+      "name": "Canaiolo nero",
+      "min": 85,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "other varieties of the same colour suitable in Tuscany up to 15%",
+    "basis": "vineyard",
+    "src": "Canaiolo nero: minimo 85%; possono inoltre concorrere alla produzione di detto vino, fino a un massimo del 15%, le uve provenienti da altri vitigni, a bacca di colore analogo, idonei alla coltivazione nell’ambito della Regione Toscana."
+   },
+   {
+    "wine": "Ciliegiolo (red and rosé)",
+    "grapes": [
+     {
+      "name": "Ciliegiolo",
+      "min": 85,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "other varieties of the same colour suitable in Tuscany up to 15%",
+    "basis": "vineyard",
+    "src": "Ciliegiolo: minimo 85%; possono inoltre concorrere alla produzione di detto vino, fino a un massimo del 15%, le uve provenienti da altri vitigni, a bacca di colore analogo, idonei alla coltivazione nell’ambito della Regione Toscana."
+   },
+   {
+    "wine": "Merlot (red and rosé)",
+    "grapes": [
+     {
+      "name": "Merlot",
+      "min": 85,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "other varieties of the same colour suitable in Tuscany up to 15%",
+    "basis": "vineyard",
+    "src": "Merlot: minimo 85%; possono inoltre concorrere alla produzione di detto vino, fino a un massimo del 15%, le uve provenienti da altri vitigni, a bacca di colore analogo, idonei alla coltivazione nell’ambito della Regione Toscana."
+   },
+   {
+    "wine": "Petit verdot",
+    "grapes": [
+     {
+      "name": "Petit verdot",
+      "min": 85,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "other varieties of the same colour suitable in Tuscany up to 15%",
+    "basis": "vineyard",
+    "src": "Petit verdot: minimo 85%; possono inoltre concorrere alla produzione di detto vino, fino a un massimo del 15%, le uve provenienti da altri vitigni, a bacca di colore analogo, idonei alla coltivazione nell’ambito della Regione Toscana."
+   },
+   {
+    "wine": "Pugnitello",
+    "grapes": [
+     {
+      "name": "Pugnitello",
+      "min": 85,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "other varieties of the same colour suitable in Tuscany up to 15%",
+    "basis": "vineyard",
+    "src": "Pugnitello: minimo 85%; possono inoltre concorrere alla produzione di detto vino, fino a un massimo del 15%, le uve provenienti da altri vitigni, a bacca di colore analogo, idonei alla coltivazione nell’ambito della Regione Toscana. 4"
+   },
+   {
+    "wine": "Sangiovese (red and rosé)",
+    "grapes": [
+     {
+      "name": "Sangiovese",
+      "min": 85,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "other varieties of the same colour suitable in Tuscany up to 15%",
+    "basis": "vineyard",
+    "src": "Sangiovese: minimo 85%; possono inoltre concorrere alla produzione di detto vino, fino a un massimo del 15%, le uve provenienti da altri vitigni, a bacca di colore analogo, idonei alla coltivazione nell’ambito della Regione Toscana."
+   },
+   {
+    "wine": "Syrah (red and rosé)",
+    "grapes": [
+     {
+      "name": "Syrah",
+      "min": 85,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "other varieties of the same colour suitable in Tuscany up to 15%",
+    "basis": "vineyard",
+    "src": "Syrah: minimo 85%; possono inoltre concorrere alla produzione di detto vino, fino a un massimo del 15%, le uve provenienti da altri vitigni, a bacca di colore analogo, idonei alla coltivazione nell’ambito della Regione Toscana. 2.2 I vini a denominazione di origine controllata"
+   },
+   {
+    "wine": "Vermentino superiore",
+    "grapes": [
+     {
+      "name": "Vermentino",
+      "min": 95,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "other varieties of the same colour suitable in Tuscany up to 5%, excluding Moscato bianco",
+    "basis": "vineyard",
+    "src": "Vermentino: minimo 95%; possono inoltre concorrere alla produzione di detto vino, fino a un massimo del 5%, le uve provenienti da altri vitigni, a bacca di colore analogo, idonei alla coltivazione nell’ambito della Regione Toscana, con l’esclusione del Moscato bianco."
+   },
+   {
+    "wine": "Cabernet",
+    "grapes": [
+     {
+      "name": "Cabernet Sauvignon",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Cabernet franc",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Carmenére",
+      "min": null,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": "Cabernet Sauvignon and/or Cabernet franc and/or Carmenére at least 85% together; other varieties of the same colour suitable in Tuscany up to 15%",
+    "basis": "vineyard",
+    "src": "Cabernet Sauvignon e/o Cabernet franc e/o Carmenére: minimo 85%; possono inoltre concorrere alla produzione di detto vino, fino a un massimo del 15%, le uve provenienti da altri vitigni, a bacca di colore analogo, idonei alla coltivazione nell’ambito della Regione Toscana."
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Bianco",
+    "min_natural_alcohol": 9.5,
+    "min_must_weight": null,
+    "min_total_alcohol": 10.5,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Bianco, Spumante e Vin Santo 13 9,50 ... «Maremma toscana» bianco: - colore: giallo paglierino più o meno intenso; - odore: fine e delicato; - sapore: da secco ad abboccato e armonico; - titolo alcolometrico volumico totale minimo: 10,50% vol; 10"
+   },
+   {
+    "term": "Bianco Riserva",
+    "min_natural_alcohol": 9.5,
+    "min_must_weight": null,
+    "min_total_alcohol": 12.0,
+    "min_ageing_months": 12,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": "1 November of the harvest year",
+    "release": "from 1 November of the year after the harvest",
+    "src": "5.10 Il vino a denominazione di origine controllata «Maremma toscana» bianco ha diritto alla menzione «riserva» se sottoposto ad invecchiamento per un periodo non inferiore a 12 mesi. L’immissione al consumo deve avvenire a partire dal 1° novembre dell’anno successivo alla vendemmia. Il periodo di i"
+   },
+   {
+    "term": "Rosso",
+    "min_natural_alcohol": 10.0,
+    "min_must_weight": null,
+    "min_total_alcohol": 11.0,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": "not before 1 March of the year after the harvest",
+    "src": "5.6 I vini a denominazione di origine controllata «Maremma toscana» rosso, Alicante o Grenache, Cabernet, Cabernet Sauvignon, Cabernet franc, Canaiolo, Ciliegiolo, Merlot, Petit verdot, Pugnitello, Sangiovese e Syrah devono essere immessi al consumo non prima del 1° marzo dell’anno successivo alla v"
+   },
+   {
+    "term": "Rosso Riserva",
+    "min_natural_alcohol": 10.0,
+    "min_must_weight": null,
+    "min_total_alcohol": 12.0,
+    "min_ageing_months": 24,
+    "wood_months": 6,
+    "bottle_months": null,
+    "counted_from": "1 November of the harvest year",
+    "release": "from 1 November of the second year after the harvest",
+    "src": "5.11. Il vino a denominazione di origine controllata «Maremma toscana» rosso ha diritto alla menzione «riserva» se sottoposto ad invecchiamento per un periodo non inferiore a 24 mesi, di cui almeno 6 in recipienti di legno. L’immissione al consumo deve avvenire a partire dal 1° novembre del secondo "
+   },
+   {
+    "term": "Vermentino",
+    "min_natural_alcohol": 10.5,
+    "min_must_weight": null,
+    "min_total_alcohol": 11.0,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Vermentino e Vermentino Spumante 12 10,50 Vermentino Superiore 9 11,00"
+   },
+   {
+    "term": "Vermentino Superiore",
+    "min_natural_alcohol": 11.0,
+    "min_must_weight": null,
+    "min_total_alcohol": 12.5,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": "from 1 January of the second year after the harvest",
+    "src": "5.12. Per il vino a denominazione di origine controllata «Maremma toscana» Vermentino designabile con la menzione «superiore» l’immissione al consumo deve avvenire a partire dal 1° gennaio del secondo anno successivo alla vendemmia."
+   },
+   {
+    "term": "Passito",
+    "min_natural_alcohol": 10.5,
+    "min_must_weight": null,
+    "min_total_alcohol": 15.5,
+    "min_ageing_months": 6,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": "not before 30 September of the year after the harvest",
+    "src": "fino al raggiungimento di un titolo alcolometrico volumico totale non inferiore al 15,50%, e possono essere immessi al consumo non prima del 30 settembre dell’anno successivo alla vendemmia, dopo un periodo di almeno 6 mesi di affinamento obbligatorio in recipienti di legno e/o in bottiglia."
+   },
+   {
+    "term": "Vendemmia tardiva",
+    "min_natural_alcohol": 12.5,
+    "min_must_weight": null,
+    "min_total_alcohol": 15.0,
+    "min_ageing_months": 3,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": "not before 30 June of the year after the harvest",
+    "src": "con appassimento parziale o totale sulla pianta, e possono essere immessi al consumo non prima del 30 giugno dell’anno successivo alla vendemmia, dopo un periodo di almeno 3 mesi di affinamento obbligatorio in recipienti di legno e/o in bottiglia."
+   },
+   {
+    "term": "Vin Santo",
+    "min_natural_alcohol": 9.5,
+    "min_must_weight": null,
+    "min_total_alcohol": 16.0,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": "not before 1 March of the third year after the harvest",
+    "src": "l’immissione al consumo del «Maremma toscana» Vin Santo non può avvenire prima del 1° marzo del terzo anno successivo a quello di produzione delle uve; al termine del periodo di invecchiamento il prodotto deve avere un titolo alcolometrico volumico complessivo minimo del 16,00% vol.."
+   }
+  ],
+  "notes": "Passito: at least 6 months and Vendemmia tardiva at least 3 months of compulsory refinement 'in recipienti di legno e/o in bottiglia' (wood and/or bottle), so no separate wood/bottle minimum given. Passito 15.5% is the total alcohol to be reached by drying. Vin Santo: grapes must reach at least 26% sugar before crushing; made and aged in caratelli of max 500 l; 16% is 'complessivo' at end of ageing. Red varietals (Cabernet, Merlot, Sangiovese etc.) also not released before 1 March after harvest. Art. 6 text is cut off after Chardonnay Vendemmia tardiva, so later late-harvest/passito descriptions are missing; art. 2.2 (passito varietals) also cut."
+ },
+ {
+  "id": "it-marino",
+  "wines": [
+   {
+    "name": "\"Marino\"",
+    "name_en": "White",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow",
+    "nose": "delicately vinous with a hint of fruit",
+    "palate": "dry, off-dry (abboccato), medium-sweet (amabile) or sweet, harmonious, velvety, pleasantly fruity, with a possible bitterish aftertaste",
+    "src": "“Marino”: colore: giallo paglierino; odore: vinoso delicato con sentore di fruttato; sapore: secco o abboccato o amabile o dolce, armonico, vellutato, piacevolmente fruttato con eventuale retrogusto amarognolo"
+   },
+   {
+    "name": "\"Marino\" superiore",
+    "name_en": "White Superiore",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow",
+    "nose": "persistently vinous with a hint of fruit and a possible hint of wood",
+    "palate": "dry, off-dry (abboccato), medium-sweet (amabile) or sweet, harmonious, velvety, pleasantly fruity, with a possible bitterish aftertaste",
+    "src": "“Marino” superiore: colore: giallo paglierino; odore: vinoso persistente con sentore di fruttato ed eventuale sentore di legno; sapore: secco o abboccato o amabile o dolce, armonico, vellutato, piacevolmente fruttato con eventuale retrogusto amarognolo"
+   },
+   {
+    "name": "\"Marino\" frizzante",
+    "name_en": "White semi-sparkling",
+    "colour": "white",
+    "kind": "semi-sparkling",
+    "appearance": "straw yellow; lively, evanescent mousse",
+    "nose": "pleasant, delicate, with a hint of fruit",
+    "palate": "semi-sparkling, vinous, soft, sometimes off-dry or medium-sweet",
+    "src": "“Marino” frizzante: colore: giallo paglierino; odore: gradevole delicato con sentore di fruttato; sapore: frizzante, vinoso, morbido talvolta abboccato o amabile; spuma: vivace evanescente"
+   },
+   {
+    "name": "\"Marino\" spumante",
+    "name_en": "Sparkling",
+    "colour": "white",
+    "kind": "sparkling",
+    "appearance": "intense straw yellow; lively, fine, persistent mousse",
+    "nose": "pleasant, delicate, characteristic",
+    "palate": "savoury, lively and harmonious",
+    "src": "“Marino” spumante: colore: giallo paglierino intenso; odore: gradevole delicato caratteristico; sapore: sapido, vivace e armonico; spuma: vivace, fine persistente"
+   },
+   {
+    "name": "\"Marino\" vendemmia tardiva",
+    "name_en": "Late harvest",
+    "colour": "white",
+    "kind": "late-harvest",
+    "appearance": "golden yellow",
+    "nose": "pleasant, delicate, characteristic",
+    "palate": "medium-sweet or sweet, harmonious",
+    "src": "“Marino” vendemmia tardiva: colore: giallo dorato; odore: gradevole, delicato caratteristico; sapore: amabile o dolce, armonioso"
+   },
+   {
+    "name": "\"Marino\" passito",
+    "name_en": "Passito",
+    "colour": "white",
+    "kind": "dried-grape",
+    "appearance": "amber with golden tints",
+    "nose": "vinous, pleasant, delicate, characteristic",
+    "palate": "medium-sweet to sweet, sometimes velvety, harmonious",
+    "src": "“Marino” passito: colore: ambrato con riflessi dorati; odore: vinoso, gradevole, delicato caratteristico; sapore: amabile dolce, talvolta vellutato, armonico"
+   },
+   {
+    "name": "\"Marino\" Malvasia del Lazio",
+    "name_en": "Malvasia del Lazio",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "golden yellow",
+    "nose": "vinous, slightly aromatic, characteristic",
+    "palate": "dry or off-dry, savoury, harmonious",
+    "src": "“Marino” Malvasia del Lazio: colore: giallo dorato; odore: vinoso, leggermente aromatico, caratteristico; sapore: secco o abboccato, sapido, armonico"
+   },
+   {
+    "name": "\"Marino\" Trebbiano verde",
+    "name_en": "Trebbiano verde",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow with greenish tints",
+    "nose": "intense, aroma of bitter almond",
+    "palate": null,
+    "src": "“Marino” Trebbiano verde: colore: giallo paglierino con riflessi verdognoli; odore: intenso, aroma di mandorla amara"
+   },
+   {
+    "name": "\"Marino\" Greco",
+    "name_en": "Greco",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "golden yellow",
+    "nose": "pleasant, intense perfume, characteristic",
+    "palate": "dry or off-dry, velvety, medium body",
+    "src": "“Marino” Greco: colore: giallo dorato; odore: gradevole, profumo intenso, caratteristico; sapore: secco o abboccato, vellutato, di medio corpo"
+   },
+   {
+    "name": "\"Marino\" Bellone",
+    "name_en": "Bellone",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "intense yellow",
+    "nose": "vinous, intense, persistent, typical perfume",
+    "palate": "dry or off-dry, harmonious, slightly bitterish",
+    "src": "“Marino” Bellone: colore: giallo intenso; odore: profumo vinoso, intenso, persistente, tipico; sapore: secco o abboccato, armonico, leggermente amarognolo"
+   },
+   {
+    "name": "\"Marino\" Bombino",
+    "name_en": "Bombino",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow",
+    "nose": "delicate perfume of good persistence, typical",
+    "palate": "dry or off-dry, velvety, harmonious",
+    "src": "“Marino” Bombino: colore: giallo paglierino; odore: profumo delicato, di buona persistenza, tipico; sapore: secco o abboccato, vellutato, armonico"
+   },
+   {
+    "name": "\"Marino\" classico",
+    "name_en": "Classico",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow",
+    "nose": "persistently vinous with a hint of fruit and a possible hint of wood",
+    "palate": "dry, off-dry (abboccato), medium-sweet (amabile) or sweet, harmonious, velvety, pleasantly fruity, with a possible bitterish aftertaste",
+    "src": "“Marino” classico: colore: giallo paglierino; odore: vinoso persistente con sentore di fruttato ed eventuale sentore di legno; sapore: secco o abboccato o amabile o dolce, armonico, vellutato, piacevolmente fruttato con eventuale retrogusto amarognolo"
+   },
+   {
+    "name": "\"Marino\" classico superiore",
+    "name_en": "Classico Superiore",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow",
+    "nose": "persistently vinous with a hint of fruit and a possible hint of wood",
+    "palate": "dry, off-dry (abboccato), medium-sweet (amabile) or sweet, harmonious, velvety, pleasantly fruity, with a possible bitterish aftertaste",
+    "src": "“Marino” classico superiore: colore: giallo paglierino; odore: vinoso persistente con sentore di fruttato ed eventuale sentore di legno; sapore: secco o abboccato o amabile o dolce, armonico, vellutato, piacevolmente fruttato con eventuale retrogusto amarognolo"
+   },
+   {
+    "name": "\"Marino\" classico vendemmia tardiva",
+    "name_en": "Classico late harvest",
+    "colour": "white",
+    "kind": "late-harvest",
+    "appearance": "golden yellow",
+    "nose": "broad, fine, characteristic",
+    "palate": "medium-sweet or sweet, full, harmonious",
+    "src": "“Marino” classico vendemmia tardiva: colore: giallo dorato; odore: ampio, fine caratteristico; sapore: amabile o dolce, pieno armonico"
+   },
+   {
+    "name": "\"Marino\" classico passito",
+    "name_en": "Classico Passito",
+    "colour": "white",
+    "kind": "dried-grape",
+    "appearance": "golden with golden tints",
+    "nose": "vinous, pleasant, broad, characteristic",
+    "palate": "medium-sweet and sometimes sweet, velvety, harmonious",
+    "src": "“Marino” classico passito: colore: dorato con riflessi dorati; odore: vinoso, gradevole, ampio, caratteristico; sapore: amabile e talvolta dolce, vellutato armonico"
+   }
+  ],
+  "summary": "Straw-yellow whites, vinous with a hint of fruit, ranging from dry to sweet, harmonious and velvety with a possible bitterish aftertaste; also frizzante, spumante, golden late-harvest and amber Passito wines, the latter aged at least 8 months, 6 in cask.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "Marino (no variety named)",
+    "grapes": [
+     {
+      "name": "Malvasia bianca di Candia (nota come Malvasia rossa)",
+      "min": 50,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "other white-berried varieties suitable in Lazio, alone or together, up to 50%, excluding aromatic varieties",
+    "basis": "vineyard",
+    "src": "Malvasia bianca di Candia (nota come Malvasia rossa) non inferiore al 50%; possono concorrere alla produzione di detti vini altri vitigni a bacca bianca da soli o congiuntamente, idonei alla coltivazione per la Regione Lazio, iscritti nel registro nazionale delle varietà di vite per uve da vino appr"
+   },
+   {
+    "wine": "varietal wines: Malvasia del Lazio, Trebbiano verde, Bellone, Greco, Bombino",
+    "grapes": [
+     {
+      "name": "the named variety",
+      "min": 85,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "grapes of the same colour suitable in Lazio for the remaining 15%, excluding aromatic varieties",
+    "basis": "vineyard",
+    "src": "La denominazione di origine controllata “Marino”, con la specificazione di uno dei seguenti vitigni: Malvasia del Lazio, Trebbiano verde (sinonimo di Verdicchio bianco), Bellone, Greco e Bombino, è riservata ai vini ottenuti per almeno l’85% del corrispondente vitigno; possono concorrere per il rest"
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Marino",
+    "min_natural_alcohol": null,
+    "min_must_weight": null,
+    "min_total_alcohol": 10.5,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "“Marino”: colore: giallo paglierino; odore: vinoso delicato con sentore di fruttato; sapore: secco o abboccato o amabile o dolce, armonico, vellutato, piacevolmente fruttato con eventuale retrogusto amarognolo; titolo alcolometrico volumico totale minimo: 10,50% vol"
+   },
+   {
+    "term": "Marino classico",
+    "min_natural_alcohol": null,
+    "min_must_weight": null,
+    "min_total_alcohol": 11.0,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "“Marino” classico: ... titolo alcolometrico volumico totale minimo: 11,00% vol"
+   },
+   {
+    "term": "Marino superiore / classico superiore",
+    "min_natural_alcohol": null,
+    "min_must_weight": null,
+    "min_total_alcohol": 12.0,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "“Marino” superiore: ... titolo alcolometrico volumico totale minimo: 12,0% vol ... “Marino” classico superiore: ... titolo alcolometrico volumico totale minimo: 12,00% vol"
+   },
+   {
+    "term": "Vendemmia tardiva (also classico)",
+    "min_natural_alcohol": 13.0,
+    "min_must_weight": null,
+    "min_total_alcohol": 15.0,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Le uve destinate a produrre vino a denominazione di origine controllata “Marino” vendemmia tardiva e “Marino” classico vendemmia tardiva devono essere sottoposte a parziale appassimento naturale sulla vite, per assicurare un titolo alcolometrico volumico naturale minimo di 13,00% vol ed essere racco"
+   },
+   {
+    "term": "Passito (also classico)",
+    "min_natural_alcohol": 15.0,
+    "min_must_weight": null,
+    "min_total_alcohol": 15.0,
+    "min_ageing_months": 8,
+    "wood_months": 6,
+    "bottle_months": null,
+    "counted_from": "1 March of the year after the harvest",
+    "release": "not before the following 1 November",
+    "src": "- il periodo di invecchiamento è di almeno 8 mesi, di cui almeno 6 in botte, a decorrere dal primo marzo dell’anno successivo a quello di produzione delle uve e l’immissione al consumo non può avvenire prima del 1° novembre successivo; - al termine del periodo di invecchiamento il prodotto deve aver"
+   }
+  ],
+  "notes": "Passito total alcohol 15% of which at least 12% actual. Passito grapes may not be crushed before 10 December of the harvest year nor after 31 March of the following year; late-harvest grapes picked at the start of November. Trebbiano verde has no palate description in the text. Superiore 12.0% total; Marino superiore and classico superiore share the same minimum."
+ },
+ {
+  "id": "it-marmilla",
+  "wines": [
+   {
+    "name": "\"Marmilla\" bianco",
+    "name_en": "White",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "from paper white to amber yellow",
+    "nose": "characteristic",
+    "palate": "from dry to sweet",
+    "src": "\"Marmilla\" bianco: colore: dal bianco carta al giallo ambrato 2 odore:caratteristico sapore:dal secco al dolce"
+   },
+   {
+    "name": "\"Marmilla\" rosso",
+    "name_en": "Red",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "from pale ruby red to garnet red",
+    "nose": "characteristic",
+    "palate": "from dry to sweet",
+    "src": "\"Marmilla\" rosso: colore: da rosso rubino tenue a rosso granato odore: caratteristico sapore: dal secco al dolce"
+   },
+   {
+    "name": "\"Marmilla\" rosato",
+    "name_en": "Rosé",
+    "colour": "rose",
+    "kind": "still",
+    "appearance": "from pale pink to deep pink",
+    "nose": "characteristic",
+    "palate": "from dry to sweet",
+    "src": "\"Marmilla\" rosato: colore: dal rosa pallido al rosa carico odore: caratteristico sapore: dal secco al dolce"
+   },
+   {
+    "name": "\"Marmilla\" novello",
+    "name_en": "Novello (red)",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "from red with violet tints to ruby red",
+    "nose": "characteristic",
+    "palate": "from dry to off-dry (abboccato)",
+    "src": "\"Marmilla\" novello: colore: da rosso con riflessi violacei a rosso rubino odore: caratteristico sapore: dal secco all’abboccato"
+   },
+   {
+    "name": "\"Marmilla\" bianco frizzante",
+    "name_en": "White semi-sparkling",
+    "colour": "white",
+    "kind": "semi-sparkling",
+    "appearance": "from paper white to yellow",
+    "nose": "characteristic",
+    "palate": "from dry to sweet, semi-sparkling",
+    "src": "\"Marmilla\" bianco frizzante: colore: dal bianco carta al giallo odore: caratteristico sapore: dal secco al dolce, frizzante"
+   },
+   {
+    "name": "\"Marmilla\" rosso frizzante",
+    "name_en": "Red semi-sparkling",
+    "colour": "red",
+    "kind": "semi-sparkling",
+    "appearance": "from pale ruby red to ruby red",
+    "nose": "characteristic",
+    "palate": "from dry to sweet, semi-sparkling",
+    "src": "\"Marmilla\" rosso frizzante: colore: dal rosso rubino tenue al rosso rubino odore: caratteristico sapore: dal secco al dolce, frizzante"
+   },
+   {
+    "name": "\"Marmilla\" rosato frizzante",
+    "name_en": "Rosé semi-sparkling",
+    "colour": "rose",
+    "kind": "semi-sparkling",
+    "appearance": "from pale pink to deep pink",
+    "nose": "characteristic",
+    "palate": "from dry to sweet, semi-sparkling",
+    "src": "\"Marmilla\" rosato frizzante: colore: dal rosa pallido al rosa carico odore: caratteristico sapore: dal secco al dolce, frizzante"
+   }
+  ],
+  "summary": "Sardinian regional wines described only broadly: whites from paper-white to amber, reds from pale ruby to garnet, pink rosés, all with a characteristic nose and ranging from dry to sweet; frizzante versions too, and varietal wines show their grape's character.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "white, red and rosé (no variety named)",
+    "grapes": [],
+    "others": "one or more varieties suitable in Sardinia (annex 1), of the corresponding berry colour",
+    "basis": "vineyard",
+    "src": "I vini a indicazione geografica tipica \"Marmilla\" bianchi, rossi e rosati devono essere ottenuti da uve provenienti da vigneti composti, nell'ambito aziendale, da uno o più vitigni idonei alla coltivazione nella regione Sardegna (allegato 1) iscritti nel registro nazionale delle varietà di vite per "
+   },
+   {
+    "wine": "varietal wines (one variety named; not Cannonau, Carignano, Girò, Malvasia, Monica, Moscato, Nasco, Nuragus, Semidano, Vermentino or Vernaccia)",
+    "grapes": [
+     {
+      "name": "the named variety",
+      "min": 85,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "non-aromatic varieties of the same colour suitable in Sardinia, alone or together, up to 15%",
+    "basis": "vineyard",
+    "src": "per almeno l'85% dai corrispondenti vitigni. Possono concorrere, da sole o congiuntamente, alla produzione dei mosti e vini sopra indicati, le uve dei vitigni a bacca di colore analogo, non aromatici, idonei alla coltivazione nella regione Sardegna, fino a un massimo del 15%. 1"
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Marmilla bianco",
+    "min_natural_alcohol": 9.5,
+    "min_must_weight": null,
+    "min_total_alcohol": 10.0,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "9,5% per i bianchi; 10% per i rosati; 10% per i rossi. ... \"Marmilla\" bianco: colore: dal bianco carta al giallo ambrato 2 odore:caratteristico sapore:dal secco al dolce titolo alcolometrico volumico totale minimo: 10 % vol"
+   },
+   {
+    "term": "Marmilla rosato",
+    "min_natural_alcohol": 10.0,
+    "min_must_weight": null,
+    "min_total_alcohol": 10.5,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "\"Marmilla\" rosato: colore: dal rosa pallido al rosa carico odore: caratteristico sapore: dal secco al dolce titolo alcolometrico volumico totale minimo: 10,5 % vol"
+   },
+   {
+    "term": "Marmilla rosso",
+    "min_natural_alcohol": 10.0,
+    "min_must_weight": null,
+    "min_total_alcohol": 11.0,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "\"Marmilla\" rosso: colore: da rosso rubino tenue a rosso granato odore: caratteristico sapore: dal secco al dolce titolo alcolometrico volumico totale minimo: 11 % vol"
+   },
+   {
+    "term": "Marmilla novello",
+    "min_natural_alcohol": null,
+    "min_must_weight": null,
+    "min_total_alcohol": 11.0,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "\"Marmilla\" novello: colore: da rosso con riflessi violacei a rosso rubino odore: caratteristico sapore: dal secco all’abboccato titolo alcolometrico volumico totale minimo: 11 % vol"
+   }
+  ],
+  "notes": "Natural alcohol minima (9.5% whites, 10% rosés and reds) may be lowered by 0.5% in unfavourable years. Novello natural alcohol not stated separately (reds 10%)."
+ },
+ {
+  "id": "it-marsala",
+  "wines": [
+   {
+    "name": "Marsala oro",
+    "name_en": "Marsala, gold",
+    "colour": "white",
+    "kind": "fortified",
+    "appearance": "golden, more or less intense",
+    "nose": "characteristic",
+    "palate": "characteristic",
+    "src": "I Marsala denominati “oro” hanno colore dorato più o meno intenso ... Tutti i Marsala presentano sapore e profumo caratteristici."
+   },
+   {
+    "name": "Marsala ambra",
+    "name_en": "Marsala, amber",
+    "colour": "white",
+    "kind": "fortified",
+    "appearance": "amber yellow, more or less intense",
+    "nose": "characteristic",
+    "palate": "characteristic",
+    "src": "i Marsala denominati “ambra” hanno colore giallo ambrato più o meno intenso ... Tutti i Marsala presentano sapore e profumo caratteristici."
+   },
+   {
+    "name": "Marsala rubino",
+    "name_en": "Marsala, ruby",
+    "colour": "red",
+    "kind": "fortified",
+    "appearance": "ruby red, acquiring amber tints with ageing",
+    "nose": "characteristic",
+    "palate": "characteristic",
+    "src": "i Marsala denominati “rubino” hanno colore rosso rubino che, con l’invecchiamento, acquista riflessi ambrati. ... Tutti i Marsala presentano sapore e profumo caratteristici."
+   }
+  ],
+  "summary": "Fortified wines in three colours: golden oro, amber ambra, and ruby rubino that takes on amber tints with age, all with characteristic flavour and aroma; aged in wood, from one year for Fine to ten years for Vergine Stravecchio.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "Marsala oro and ambra",
+    "grapes": [
+     {
+      "name": "Grillo",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Catarratto",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Ansonica (Inzolia)",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Damaschino",
+      "min": null,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": "Grillo and/or Catarratto (all varieties and clones) and/or Ansonica and/or Damaschino; no percentages stated",
+    "basis": "vineyard",
+    "src": "a) per i Marsala oro ed ambra: vitigni “Grillo” e/o “Catarratto” (tutte le varietà e tutti i cloni), e/o “Ansonica” (detto localmente “Inzolia”), e/o “Damaschino”"
+   },
+   {
+    "wine": "Marsala rubino",
+    "grapes": [
+     {
+      "name": "Perricone (Pignatello)",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Calabrese (Nero d’Avola)",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Nerello mascalese",
+      "min": null,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": "white-berried grapes from the oro/ambra varieties may make up to 30% of the total grapes",
+    "basis": "vineyard",
+    "src": "b) Per i Marsala rubino: vitigni “Perricone” (localmente chiamato “Pignatello”) e/o “Calabrese” (localmente chiamato “Nero d’Avola”) e/o “Nerello mascalese”. Possono concorrere fino al 30% delle uve impegnate in totale, le uve a bacca bianca provenienti dai vigneti di cui al precedente punto a)."
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Marsala Fine",
+    "min_natural_alcohol": 13.0,
+    "min_must_weight": null,
+    "min_total_alcohol": 17.5,
+    "min_ageing_months": 12,
+    "wood_months": 8,
+    "bottle_months": null,
+    "counted_from": "completion of the 'concia' (fortification) operations",
+    "release": null,
+    "src": "1) Marsala Fine: titolo alcolometrico volumico totale minimo: 17,50% vol; invecchiamento minimo di un anno. ... L’invecchiamento deve avvenire in recipienti di legno, preferibilmente di rovere o di ciliegio, salvo che per i primi quattro mesi di invecchiamento del Marsala Fine che possono essere eff"
+   },
+   {
+    "term": "Marsala Superiore",
+    "min_natural_alcohol": 13.0,
+    "min_must_weight": null,
+    "min_total_alcohol": 18.0,
+    "min_ageing_months": 24,
+    "wood_months": 24,
+    "bottle_months": null,
+    "counted_from": "completion of the 'concia' (fortification) operations",
+    "release": null,
+    "src": "2) Marsala Superiore: titolo alcolometrico volumico totale minimo: 18,00% vol; invecchiamento minimo due anni. ... L’invecchiamento deve avvenire in recipienti di legno, preferibilmente di rovere o di ciliegio, salvo che per i primi qu"
+   },
+   {
+    "term": "Marsala Superiore Riserva",
+    "min_natural_alcohol": 13.0,
+    "min_must_weight": null,
+    "min_total_alcohol": 18.0,
+    "min_ageing_months": 48,
+    "wood_months": 48,
+    "bottle_months": null,
+    "counted_from": "completion of the 'concia' (fortification) operations",
+    "release": null,
+    "src": "3) Marsala Superiore Riserva: tutte le caratteristiche del Marsala Superiore ma con: invecchiamento minimo di quattro anni"
+   },
+   {
+    "term": "Marsala Vergine o Soleras",
+    "min_natural_alcohol": 13.0,
+    "min_must_weight": null,
+    "min_total_alcohol": 18.0,
+    "min_ageing_months": 60,
+    "wood_months": 60,
+    "bottle_months": null,
+    "counted_from": "completion of the 'concia' (fortification) operations",
+    "release": null,
+    "src": "4) Marsala Vergine o Soleras: titolo alcolometrico volumico totale minimo: 18,00% vol; gradazione in zuccheri naturali inferiore al 4,0%; invecchiamento minimo cinque anni."
+   },
+   {
+    "term": "Marsala Vergine Stravecchio o Riserva",
+    "min_natural_alcohol": 13.0,
+    "min_must_weight": null,
+    "min_total_alcohol": 18.0,
+    "min_ageing_months": 120,
+    "wood_months": 120,
+    "bottle_months": null,
+    "counted_from": "completion of the 'concia' (fortification) operations",
+    "release": null,
+    "src": "5) Marsala Vergine Stravecchio o Riserva: le stesse caratteristiche del Marsala Vergine ma con: invecchiamento minimo di dieci anni."
+   }
+  ],
+  "notes": "Natural alcohol 13% is for the must (all types). Ageing must take place in wood (preferably oak or cherry) except the first four months of Marsala Fine, which may be in other containers; wood months derived accordingly (Fine 12-4 = 8). Vergine: natural sugars below 4.0%; no cooked must, concentrated must or sifone. Sweetness classes (secco, semisecco, dolce) named in art. 7 but the classification text is missing. 'Vecchio' allowed for wines meeting at least Superiore requirements."
+ },
+ {
+  "id": "it-martina",
+  "wines": [
+   {
+    "name": "Martina o Martina Franca",
+    "name_en": "White",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "greenish yellow or pale straw yellow",
+    "nose": "vinous, delicate, characteristic, pleasant",
+    "palate": "dry, delicate",
+    "src": "colore: giallo verdolini o giallo paglierino chiaro; profumo: vinoso, delicato, caratteristico, gradevole; sapore: secco, delicato"
+   },
+   {
+    "name": "Martina o Martina Franca spumante",
+    "name_en": "Sparkling",
+    "colour": "white",
+    "kind": "sparkling",
+    "appearance": "yellow with greenish tints or straw yellow, more or less intense, with possible golden tints; fine, persistent mousse",
+    "nose": "fragrant, complex, characteristic of the refermentation, pleasant",
+    "palate": "fresh, savoury, fine, harmonious, from delicately dry to sweet",
+    "src": "spuma: fine e persistente; colore: giallo con riflessi verdolini o giallo paglierino più o meno intenso con eventuali riflessi dorati; profumo: fragrante, complesso, caratteristico della rifermentazione, gradevole; sapore: fresco, sapido, fine, armonico, dal secco delicato, fino al dolce"
+   }
+  ],
+  "summary": "A pale greenish to straw-yellow white, vinous, delicate and pleasant on the nose and dry and delicate on the palate; the spumante is fragrant and complex from refermentation, fresh and savoury, from delicately dry to sweet.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "Martina o Martina Franca (all wines)",
+    "grapes": [
+     {
+      "name": "Verdeca",
+      "min": 50,
+      "max": 65,
+      "role": "principal"
+     },
+     {
+      "name": "Bianco d’Alessano",
+      "min": 35,
+      "max": 50,
+      "role": "principal"
+     },
+     {
+      "name": "Fiano",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Bombino",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Malvasia bianca",
+      "min": null,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": "Fiano, Bombino and Malvasia bianca present in the vineyards up to 5% in total",
+    "basis": null,
+    "src": "Verdeca dal 50 al 65%, Bianco d’Alessano dal 35 al 50%, Fiano, Bombino, Malvasia bianca presenti nei vigneti fino ad un massimo del 5%."
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Martina o Martina Franca",
+    "min_natural_alcohol": 10.0,
+    "min_must_weight": null,
+    "min_total_alcohol": 11.0,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Le uve destinate alla vinificazione devono assicurare al vino a DOC “Martina o Martina Franca” un titolo alcolometrico volumico naturale minimo di 10,00% vol. ... sapore: secco, delicato; titolo alcolometrico volumico totale minimo: 11,00% vol"
+   }
+  ],
+  "notes": "Art. 2 says the wine is made from grapes of these varieties 'nella proporzione' and the minor ones 'presenti nei vigneti', so basis left null. Spumante minimum 11.00% total of which 9.50% actual. Riserva, superiore etc. are forbidden qualifiers."
+ },
+ {
+  "id": "it-matera",
+  "wines": [
+   {
+    "name": "\"Matera\" Rosso",
+    "name_en": "Red",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby red",
+    "nose": "complex, fruity",
+    "palate": "harmonious, characteristic",
+    "src": "“Matera” Rosso: colore: rosso rubino; odore: complesso, fruttato; sapore: armonico, caratteristico"
+   },
+   {
+    "name": "\"Matera\" Primitivo",
+    "name_en": "Primitivo",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby red tending to violet and to garnet with ageing",
+    "nose": "intense, persistent, characteristic",
+    "palate": "dry to off-dry (abboccato), with max 14.0 g/l residual sugar, full, harmonious, tending to velvety",
+    "src": "“Matera” Primitivo: colore: rosso rubino tendente al violaceo ed al granato con l'invecchiamento; odore: intenso, persistente, caratteristico; sapore: da secco ad abboccato, con un residuo zuccherino massimo di 14,0 g/l, pieno, armonico tendente al vellutato"
+   },
+   {
+    "name": "\"Matera\" Primitivo Passito",
+    "name_en": "Primitivo Passito",
+    "colour": "red",
+    "kind": "dried-grape",
+    "appearance": "red, more or less deep, tending to garnet",
+    "nose": "characteristic and intense",
+    "palate": "sweet, harmonious and velvety",
+    "src": "“Matera” Primitivo Passito: colore: rosso più o meno carico tendente al granato; odore: caratteristico ed intenso; sapore: dolce, armonico e vellutato"
+   },
+   {
+    "name": "\"Matera\" Rosato",
+    "name_en": "Rosé",
+    "colour": "rose",
+    "kind": "still",
+    "appearance": "cherry-pink rosé (rosato cerasuolo)",
+    "nose": "intense, persistent, characteristic",
+    "palate": "dry, full, harmonious",
+    "src": "“Matera” Rosato: colore: rosato cerasuolo; odore: intenso, persistente caratteristico; sapore: secco, pieno, armonico"
+   },
+   {
+    "name": "\"Matera\" Moro",
+    "name_en": "Moro (red blend)",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "intense ruby red",
+    "nose": "intense, persistent",
+    "palate": "dry, full, harmonious, tending to velvety",
+    "src": "“Matera” Moro: colore: rosso rubino intenso; odore: intenso, persistente; sapore: secco, pieno, armonico tendente al vellutato"
+   },
+   {
+    "name": "\"Matera\" Moro Riserva",
+    "name_en": "Moro Riserva",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "intense ruby red tending to garnet",
+    "nose": "intense, persistent",
+    "palate": "dry, with body, harmonious, tending to velvety",
+    "src": "“Matera” Moro Riserva: colore: rosso rubino intenso tendente al granato; odore: intenso, persistente; sapore: secco, di corpo, armonico tendente al vellutato"
+   },
+   {
+    "name": "\"Matera\" Greco",
+    "name_en": "Greco",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow",
+    "nose": "characteristic, intense, persistent",
+    "palate": "typical, characteristic",
+    "src": "“Matera” Greco: colore: giallo paglierino; odore: caratteristico, intenso, persistente; sapore: tipico, caratteristico"
+   },
+   {
+    "name": "\"Matera\" Bianco",
+    "name_en": "White",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow",
+    "nose": "intense, fruity",
+    "palate": "typical, dry, savoury",
+    "src": "“Matera” Bianco: colore: giallo paglierino; odore: intenso, fruttato; sapore: tipico, secco, sapido"
+   },
+   {
+    "name": "\"Matera\" Bianco Passito",
+    "name_en": "White Passito",
+    "colour": "white",
+    "kind": "dried-grape",
+    "appearance": "from deep yellow to amber depending on ageing",
+    "nose": "intense, fruity",
+    "palate": "characteristic, from dry to sweet, savoury",
+    "src": "“Matera” Bianco Passito: colore: dal giallo carico all’ambrato a seconda dell’invecchiamento; odore: intenso, fruttato; sapore: caratteristico, da secco a dolce, sapido"
+   },
+   {
+    "name": "\"Matera\" Spumante",
+    "name_en": "Sparkling",
+    "colour": "white",
+    "kind": "sparkling",
+    "appearance": "straw yellow; fine, persistent mousse",
+    "nose": "fruity, typical, pleasant",
+    "palate": "typical, characteristic",
+    "src": "“Matera” Spumante: spuma: fine, persistente; colore: giallo paglierino; odore: fruttato, tipico, gradevole; sapore: tipico, caratteristico"
+   },
+   {
+    "name": "\"Matera\" Spumante Rosé",
+    "name_en": "Sparkling rosé",
+    "colour": "rose",
+    "kind": "sparkling",
+    "appearance": "cherry-pink rosé (rosato cerasuolo); fine, persistent mousse",
+    "nose": "fruity, characteristic, pleasant",
+    "palate": "characteristic",
+    "src": "“Matera” Spumante Rosé: spuma: fine, persistente; colore: rosato cerasuolo; odore: fruttato, caratteristico, gradevole; sapore: caratteristico"
+   }
+  ],
+  "summary": "Reds from Sangiovese, Primitivo and Cabernet-based Moro: ruby, intense and persistent, dry, full and harmonious, tending to velvety; straw-yellow whites, intense and fruity; cherry-pink rosés; traditional-method sparkling wines; sweet Primitivo Passito. Wood storage may leave a light hint of wood.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "Matera Rosso",
+    "grapes": [
+     {
+      "name": "Sangiovese",
+      "min": 60,
+      "max": null,
+      "role": "principal"
+     },
+     {
+      "name": "Primitivo",
+      "min": 30,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "other non-aromatic black-berried varieties suitable in Basilicata up to 10%",
+    "basis": "vineyard",
+    "src": "«Matera» Rosso: Sangiovese: minimo 60%; Primitivo: minimo 30%, possono concorrere alla produzione di detto vino altri vitigni a bacca nera, non aromatici, idonei alla coltivazione nella regione Basilicata, fino ad un massimo del 10%."
+   },
+   {
+    "wine": "Matera Primitivo and Primitivo Passito",
+    "grapes": [
+     {
+      "name": "Primitivo",
+      "min": 90,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "other non-aromatic black-berried varieties suitable in Basilicata up to 10%",
+    "basis": "vineyard",
+    "src": "«Matera» Primitivo: Primitivo: minimo 90%, possono concorrere alla produzione di detto vino altri vitigni a bacca nera, non aromatici, idonei alla coltivazione nella regione Basilicata, fino ad un massimo del 10%."
+   },
+   {
+    "wine": "Matera Rosato and Spumante Rosé",
+    "grapes": [
+     {
+      "name": "Primitivo",
+      "min": 90,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "other black-berried varieties suitable in Basilicata up to 10%",
+    "basis": "vineyard",
+    "src": "«Matera» Rosato: Primitivo: minimo 90%, possono concorrere alla produzione di detto vino altri vitigni a bacca nera, idonei alla coltivazione nella regione Basilicata, fino ad un massimo del 10%."
+   },
+   {
+    "wine": "Matera Moro and Moro Riserva",
+    "grapes": [
+     {
+      "name": "Cabernet Sauvignon",
+      "min": 60,
+      "max": null,
+      "role": "principal"
+     },
+     {
+      "name": "Primitivo",
+      "min": 20,
+      "max": null,
+      "role": "principal"
+     },
+     {
+      "name": "Merlot",
+      "min": 10,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "other non-aromatic black-berried varieties suitable in Basilicata up to 10%",
+    "basis": "vineyard",
+    "src": "«Matera» Moro: Cabernet Sauvignon: minimo 60%; Primitivo: minimo 20%; Merlot: minimo 10%, possono concorrere alla produzione di detto vino altri vitigni a bacca nera, non aromatici, idonei alla coltivazione nella regione Basilicata, fino ad un massimo del 10%."
+   },
+   {
+    "wine": "Matera Greco",
+    "grapes": [
+     {
+      "name": "Greco",
+      "min": 85,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "other non-aromatic white-berried varieties suitable in Basilicata up to 15%",
+    "basis": "vineyard",
+    "src": "«Matera» Greco: Greco: minimo 85%, possono concorrere alla produzione di detto vino altri vitigni a bacca bianca non aromatici, idonei alla coltivazione nella regione Basilicata, fino ad un massimo del 15%."
+   },
+   {
+    "wine": "Matera Bianco, Bianco Passito and Spumante",
+    "grapes": [
+     {
+      "name": "Malvasia bianca di Basilicata",
+      "min": 85,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "other non-aromatic white-berried varieties suitable in Basilicata up to 15%",
+    "basis": "vineyard",
+    "src": "«Matera» Bianco: Malvasia bianca di Basilicata: minimo 85%, possono concorrere alla produzione di detto vino altri vitigni a bacca bianca non aromatici, idonei alla coltivazione nella Regione Basilicata, fino ad un massimo del 15%."
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Matera Bianco",
+    "min_natural_alcohol": 10.5,
+    "min_must_weight": null,
+    "min_total_alcohol": 11.0,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "“Matera” Bianco 10 10,50 ... “Matera” Bianco: colore: giallo paglierino; odore: intenso, fruttato; sapore: tipico, secco, sapido; titolo alcolometrico volumico totale minimo: 11,00% vol; 6"
+   },
+   {
+    "term": "Matera Rosso",
+    "min_natural_alcohol": 11.5,
+    "min_must_weight": null,
+    "min_total_alcohol": 12.0,
+    "min_ageing_months": 12,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": "1 November of the harvest year",
+    "release": null,
+    "src": "6. L'immissione al consumo delle tipologie «Matera» Rosso, «Matera» Primitivo, «Matera» Moro 4 può avvenire solo dopo un periodo di maturazione obbligatorio di 12 mesi a partire dal 1° novembre dell'anno di produzione delle uve."
+   },
+   {
+    "term": "Matera Primitivo",
+    "min_natural_alcohol": 12.5,
+    "min_must_weight": null,
+    "min_total_alcohol": 13.0,
+    "min_ageing_months": 12,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": "1 November of the harvest year",
+    "release": null,
+    "src": "“Matera” Primitivo 10 12,50 ... 6. L'immissione al consumo delle tipologie «Matera» Rosso, «Matera» Primitivo, «Matera» Moro 4 può avvenire solo dopo un periodo di maturazione obbligatorio di 12 mesi a partire dal 1° novembre dell'anno di produzione delle uve."
+   },
+   {
+    "term": "Matera Moro",
+    "min_natural_alcohol": 11.5,
+    "min_must_weight": null,
+    "min_total_alcohol": 12.0,
+    "min_ageing_months": 12,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": "1 November of the harvest year",
+    "release": null,
+    "src": "“Matera” Moro 10 11,50 ... 6. L'immissione al consumo delle tipologie «Matera» Rosso, «Matera» Primitivo, «Matera» Moro 4 può avvenire solo dopo un periodo di maturazione obbligatorio di 12 mesi a partire dal 1° novembre dell'anno di produzione delle uve."
+   },
+   {
+    "term": "Matera Moro Riserva",
+    "min_natural_alcohol": 13.0,
+    "min_must_weight": null,
+    "min_total_alcohol": 13.0,
+    "min_ageing_months": 36,
+    "wood_months": 24,
+    "bottle_months": null,
+    "counted_from": "1 November of the harvest year",
+    "release": null,
+    "src": "7. L’immissione al consumo della tipologia «Matera» Moro Riserva può avvenire solo dopo un periodo di maturazione obbligatorio di 36 mesi di cui almeno 24 mesi in botte a partire dal 1° novembre dell'anno di produzione delle uve"
+   },
+   {
+    "term": "Matera Primitivo Passito",
+    "min_natural_alcohol": 14.5,
+    "min_must_weight": null,
+    "min_total_alcohol": 14.5,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "“Matera” Primitivo Passito: colore: rosso più o meno carico tendente al granato; odore: caratteristico ed intenso; sapore: dolce, armonico e vellutato; titolo alcolometrico volumico totale minimo: 14,50% vol di cui effettivo almeno 13,00% vol"
+   }
+  ],
+  "notes": "Ageing for Rosso, Primitivo and Moro is a 12-month compulsory maturation before release; Moro Riserva 36 months of which at least 24 in botte, all from 1 November of the harvest year. Art. 6 repeats the Primitivo Passito, Rosato and Moro descriptions (duplicates merged). Primitivo Passito 14.5% total of which 13% actual; Bianco Passito 13% total (nat 13%) of which 12% actual. Spumante: traditional method (bottle fermentation)."
+ },
+ {
+  "id": "it-matino",
+  "wines": [
+   {
+    "name": "\"Matino\" rosato",
+    "name_en": "Rosé",
+    "colour": "rose",
+    "kind": "still",
+    "appearance": "intense pink with light golden-yellow tints after the first year",
+    "nose": "slightly vinous",
+    "palate": "dry, characteristic, harmonious",
+    "src": "“Matino” rosato colore: colore rosa intenso con lievi riflessi giallo oro dopo il primo anno; odore: leggermente vinoso; sapore: secco, caratteristico , armonico"
+   },
+   {
+    "name": "\"Matino\" rosso",
+    "name_en": "Red",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby red with orange tints if aged",
+    "nose": "vinous",
+    "palate": "dry, harmonious",
+    "src": "“Matino” rosso colore: rosso rubino con riflessi arancioni se invecchiato; odore: vinoso; sapore: asciutto, armonico"
+   }
+  ],
+  "summary": "Negro Amaro-based reds and rosés: the red ruby with orange tints when aged, vinous, dry and harmonious; the rosé intense pink, slightly vinous, dry and harmonious.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "rosso and rosato",
+    "grapes": [
+     {
+      "name": "Negro Amaro",
+      "min": null,
+      "max": null,
+      "role": "principal"
+     },
+     {
+      "name": "Malvasia Nera",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Sangiovese",
+      "min": null,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": "Malvasia Nera and Sangiovese present in the vineyards up to 30% combined",
+    "basis": "vineyard",
+    "src": "La denominazione di origine controllata “Matino” è riservata ai rossi e rosati, ottenuti esclusivamente da uve dal vitigno Negro Amaro. Possono concorrere alla produzione di detti vitigni Malvasia Nera e Sangiovese, presenti nei vigneti fino ad un massimo complessivo del 30%."
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Matino (rosso, rosato)",
+    "min_natural_alcohol": 11.0,
+    "min_must_weight": null,
+    "min_total_alcohol": 11.5,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Le uve destinate alla vinificazione devono assicurare ai vini “Matino” un titolo alcolometrico naturale minimo di 11,00% vol. ... titolo alcolometrico volumico totale minimo: 11,50% vol"
+   }
+  ],
+  "notes": "Art. 2 says wines are made 'esclusivamente' from Negro Amaro but then allows Malvasia Nera and Sangiovese up to 30% combined in the vineyards; Negro Amaro minimum left null rather than inferring 70%."
+ },
+ {
+  "id": "it-melissa",
+  "wines": [
+   {
+    "name": "\"Melissa\" bianco",
+    "name_en": "White",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow, more or less pale",
+    "nose": "vinous, characteristic",
+    "palate": "dry, delicate, harmonious",
+    "src": "“Melissa” bianco: colore: giallo paglierino più o meno tenue; odore: vinoso, caratteristico; sapore: secco, delicato, armonico"
+   },
+   {
+    "name": "\"Melissa\" rosso",
+    "name_en": "Red",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "from deep rosé to ruby red",
+    "nose": "vinous, characteristic",
+    "palate": "dry, with body, savoury, characteristic",
+    "src": "“Melissa” rosso: colore: dal rosato carico al rosso rubino; odore: vinoso, caratteristico; sapore: asciutto, di corpo, sapido, caratteristico"
+   },
+   {
+    "name": "\"Melissa\" rosso superiore",
+    "name_en": "Red Superiore",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby red with orange tints with ageing",
+    "nose": "ethereal, intense, persistent",
+    "palate": "dry, velvety, alcoholic, robust, harmonious",
+    "src": "“Melissa” rosso superiore: colore: rosso rubino con riflessi aranciati con l’invecchiamento; odore: etereo, intenso, persistente; sapore: asciutto, vellutato, alcolico, robusto, armonico"
+   }
+  ],
+  "summary": "Greco-based whites, straw yellow, vinous, dry and delicate; Gaglioppo reds, vinous, dry, savoury and with body; the two-year Rosso Superiore is ethereal and intense, velvety, robust and harmonious, taking orange tints with age.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "Melissa bianco",
+    "grapes": [
+     {
+      "name": "Greco bianco",
+      "min": 80,
+      "max": 95,
+      "role": "principal"
+     },
+     {
+      "name": "Trebbiano toscano",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Malvasia bianca",
+      "min": null,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": "Trebbiano toscano and Malvasia bianca, alone or together, 5% to 20%",
+    "basis": "vineyard",
+    "src": "Melissa bianco: Greco bianco dall’80 al 95%; Trebbiano toscano, Malvasia bianca, da soli o congiuntamente dal 5% al 20%."
+   },
+   {
+    "wine": "Melissa rosso (incl. superiore)",
+    "grapes": [
+     {
+      "name": "Gaglioppo",
+      "min": 75,
+      "max": 95,
+      "role": "principal"
+     },
+     {
+      "name": "Greco nero",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Greco bianco",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Trebbiano toscano",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Malvasia bianca",
+      "min": null,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": "Greco nero, Greco bianco, Trebbiano toscano and Malvasia bianca, alone or together, 5% to 25%",
+    "basis": "vineyard",
+    "src": "Melissa rosso: Gaglioppo dal 75 al 95%; Greco nero, Greco bianco, Trebbiano toscano e Malvasia bianca, da soli o congiuntamente dal 5% al 25%."
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Melissa bianco",
+    "min_natural_alcohol": 11.0,
+    "min_must_weight": null,
+    "min_total_alcohol": 11.5,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Melissa bianco 11,00% vol ... titolo alcolometrico volumico totale minimo: 11,50% vol"
+   },
+   {
+    "term": "Melissa rosso",
+    "min_natural_alcohol": 12.0,
+    "min_must_weight": null,
+    "min_total_alcohol": 12.5,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Melissa rosso 12,00% vol ... titolo alcolometrico volumico totale minimo: 12,50% vol"
+   },
+   {
+    "term": "Melissa rosso superiore",
+    "min_natural_alcohol": 12.5,
+    "min_must_weight": null,
+    "min_total_alcohol": 13.0,
+    "min_ageing_months": 24,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": "1 November of the harvest year",
+    "release": null,
+    "src": "Il vino DOC dopo un periodo di invecchiamento non inferiore a 2 anni, a decorrere dal 1° novembre dell’anno di raccolta delle uve, può riportare in etichetta la qualifica aggiuntiva “Melissa” rosso superiore."
+   }
+  ],
+  "notes": null
+ },
+ {
+  "id": "it-menfi",
+  "wines": [
+   {
+    "name": "Menfi Bianco",
+    "name_en": "White",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow, more or less intense",
+    "nose": "fine, elegant",
+    "palate": "dry, balanced, characteristic",
+    "src": "Bianco : colore: giallo paglierino più o meno intenso; odore: fine, elegante; sapore: secco, equilibrato, caratteristico"
+   },
+   {
+    "name": "Menfi Bianco Superiore",
+    "name_en": "White Superiore",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow, more or less intense",
+    "nose": "fine, elegant",
+    "palate": "dry, balanced, characteristic",
+    "src": "Bianco Superiore: 7 colore: giallo paglierino più o meno intenso; odore: fine, elegante; sapore: secco, equilibrato, caratteristico"
+   },
+   {
+    "name": "Menfi Bianco Vendemmia Tardiva",
+    "name_en": "White late harvest",
+    "colour": "white",
+    "kind": "late-harvest",
+    "appearance": "from straw yellow to golden",
+    "nose": "characteristic, delicate, persistent",
+    "palate": "from dry to sweet, typical, harmonious",
+    "src": "Bianco Vendemmia Tardiva: colore: dal giallo paglierino al dorato; odore: caratteristico, delicato, persistente; sapore: dal secco, al dolce, tipico armonico"
+   },
+   {
+    "name": "Menfi Bianco passito",
+    "name_en": "White Passito",
+    "colour": "white",
+    "kind": "dried-grape",
+    "appearance": "from straw yellow to golden",
+    "nose": "characteristic, delicate, persistent",
+    "palate": "from dry to sweet, typical, harmonious",
+    "src": "Bianco passito: colore: dal giallo paglierino al dorato; odore: caratteristico, delicato, persistente; sapore: dal secco, al dolce, tipico armonico"
+   },
+   {
+    "name": "Menfi Bianco Spumante",
+    "name_en": "White sparkling",
+    "colour": "white",
+    "kind": "sparkling",
+    "appearance": "straw yellow, more or less intense; fine, persistent mousse",
+    "nose": "characteristic, fine",
+    "palate": "fresh, harmonious, from extra brut to sweet",
+    "src": "Bianco Spumante: spuma: fine, persistente; colore: giallo paglierino più o meno intenso; odore: caratteristico, fine; sapore: fresco, armonico, da extrabrut a dolce"
+   },
+   {
+    "name": "Menfi Rosso anche riserva",
+    "name_en": "Red (also Riserva)",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby red, more or less intense; tending to garnet in the riserva",
+    "nose": "pleasant, fine",
+    "palate": "dry, harmonious",
+    "src": "Rosso anche riserva: colore: rosso rubino più o meno intenso; tendente al granato nel riserva odore: gradevole, fine; sapore: secco, armonico"
+   },
+   {
+    "name": "Menfi Rosso passito",
+    "name_en": "Red Passito",
+    "colour": "red",
+    "kind": "dried-grape",
+    "appearance": "ruby red, tending to garnet with ageing",
+    "nose": "characteristic, delicate, persistent",
+    "palate": "from sweet to dry, typical, harmonious",
+    "src": "Rosso passito: colore: rosso rubino, tendente al granato con l’invecchiamento; odore: caratteristico, delicato, persistente; sapore: dal dolce al secco, tipico, armonico"
+   },
+   {
+    "name": "Menfi Rosato",
+    "name_en": "Rosé",
+    "colour": "rose",
+    "kind": "still",
+    "appearance": "pink, more or less intense",
+    "nose": "fine, elegant",
+    "palate": "dry, harmonious, balanced",
+    "src": "Rosato: colore: rosa più o meno intenso; odore: fine, elegante; 8 sapore: asciutto, armonico, equilibrato"
+   },
+   {
+    "name": "Menfi Rosato Spumante",
+    "name_en": "Rosé sparkling",
+    "colour": "rose",
+    "kind": "sparkling",
+    "appearance": "rosé, more or less intense; fine, persistent mousse",
+    "nose": "characteristic, delicate",
+    "palate": "fresh, harmonious, from extra brut to demi-sec",
+    "src": "Rosato Spumante: spuma: fine, persistente; colore: rosato più o meno intenso; odore: caratteristico, delicato; sapore: fresco, armonico, da extrabrut a demisec"
+   },
+   {
+    "name": "Menfi Inzolia",
+    "name_en": "Inzolia",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow, more or less intense",
+    "nose": "delicate, pleasant",
+    "palate": "dry, savoury, harmonious",
+    "src": "Inzolia: colore: giallo paglierino più o meno intenso; odore: delicato, gradevole; sapore: asciutto, sapido, armonico"
+   },
+   {
+    "name": "Menfi Grillo",
+    "name_en": "Grillo",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow, more or less intense",
+    "nose": "elegant, fine",
+    "palate": "dry, harmonious, full, savoury",
+    "src": "Grillo: colore: giallo paglierino, più o meno intenso; odore: elegante, fine; sapore: asciutto, armonico, pieno, sapido"
+   },
+   {
+    "name": "Menfi Chardonnay anche superiore",
+    "name_en": "Chardonnay (also Superiore)",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow, more or less intense",
+    "nose": "intense, characteristic, fruity",
+    "palate": "dry, pleasant",
+    "src": "Chardonnay anche superiore: colore: giallo paglierino più o meno intenso; odore: intenso, caratteristico, fruttato; sapore: secco, gradevole"
+   },
+   {
+    "name": "Menfi Chardonnay Spumante",
+    "name_en": "Chardonnay sparkling",
+    "colour": "white",
+    "kind": "sparkling",
+    "appearance": "straw yellow, more or less intense; fine, persistent mousse",
+    "nose": "characteristic, fine",
+    "palate": "fresh, harmonious, from extra brut to sweet",
+    "src": "Chardonnay Spumante: spuma: fine, persistente; colore: giallo paglierino più o meno intenso; odore: caratteristico, fine; sapore: fresco, armonico, da extrabrut a dolce"
+   },
+   {
+    "name": "Menfi Catarratto anche superiore",
+    "name_en": "Catarratto (also Superiore)",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow, more or less intense",
+    "nose": "characteristic, fine",
+    "palate": "dry, harmonious, full, intense",
+    "src": "Catarratto anche superiore: colore: giallo paglierino più o meno intenso; odore: caratteristico, fine; sapore: secco, armonico, pieno, intenso; 9"
+   },
+   {
+    "name": "Menfi Grecanico anche superiore",
+    "name_en": "Grecanico (also Superiore)",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow, more or less intense",
+    "nose": "characteristic, fine",
+    "palate": "dry, harmonious, full, intense",
+    "src": "Grecanico anche superiore : colore: giallo paglierino più o meno intenso; odore: caratteristico, fine; sapore: asciutto, armonico, pieno, intenso"
+   },
+   {
+    "name": "Menfi Grecanico Spumante",
+    "name_en": "Grecanico sparkling",
+    "colour": "white",
+    "kind": "sparkling",
+    "appearance": "straw yellow, more or less intense; fine, persistent mousse",
+    "nose": "characteristic, fine",
+    "palate": "fresh, harmonious, from extra brut to sweet",
+    "src": "Grecanico Spumante: spuma: fine, persistente; colore: giallo paglierino più o meno intenso; odore: caratteristico, fine; sapore: fresco, armonico, da extrabrut a dolce"
+   },
+   {
+    "name": "Menfi Fiano anche superiore",
+    "name_en": "Fiano (also Superiore)",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow, more or less intense",
+    "nose": "characteristic, fine",
+    "palate": "dry, harmonious, full, intense",
+    "src": "Fiano anche superiore: colore: giallo paglierino più o meno intenso; odore: caratteristico, fine; sapore: secco, armonico, pieno, intenso"
+   },
+   {
+    "name": "Menfi Damaschino",
+    "name_en": "Damaschino",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow, more or less intense",
+    "nose": "characteristic, fine",
+    "palate": "dry, harmonious, full, intense",
+    "src": "Damaschino: colore: giallo paglierino più o meno intenso; odore: caratteristico, fine; sapore: asciutto, armonico, pieno, intenso"
+   },
+   {
+    "name": "Menfi Viognier",
+    "name_en": "Viognier",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow, more or less intense",
+    "nose": "characteristic, fine",
+    "palate": "dry, harmonious, full, intense",
+    "src": "Viognier: colore: giallo paglierino più o meno intenso; odore: caratteristico, fine; sapore: secco, armonico, pieno, intenso"
+   },
+   {
+    "name": "Menfi Sauvignon",
+    "name_en": "Sauvignon",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow, with possible greenish tints",
+    "nose": "characteristic, fresh",
+    "palate": "fresh, medium body, dry",
+    "src": "Sauvignon: colore: giallo paglierino, con eventuali riflessi verdolini; odore: caratteristico, fresco; sapore: fresco, di medio corpo, asciutto; 10"
+   },
+   {
+    "name": "Menfi Pinot Grigio",
+    "name_en": "Pinot Grigio",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow, more or less intense",
+    "nose": "fine, elegant, fruity",
+    "palate": "dry, pleasant, harmonious",
+    "src": "Pinot Grigio: colore: giallo paglierino più o meno intenso; odore: fine, elegante, fruttato; sapore: secco, gradevole, armonico"
+   },
+   {
+    "name": "Menfi Vermentino",
+    "name_en": "Vermentino",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow with possible greenish tints",
+    "nose": "fine, elegant, fruity",
+    "palate": "dry, pleasant, harmonious",
+    "src": "Vermentino: colore: giallo paglierino con eventuali riflessi verdolini; odore: fine, elegante, fruttato; sapore: secco, gradevole, armonico"
+   },
+   {
+    "name": "Menfi Chenin Blanc",
+    "name_en": "Chenin Blanc",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow with possible greenish tints",
+    "nose": "fine, elegant, fruity",
+    "palate": "dry, pleasant, harmonious",
+    "src": "Chenin Blanc: colore: giallo paglierino con eventuali riflessi verdolini; odore: fine, elegante, fruttato; sapore: secco, gradevole, armonico"
+   },
+   {
+    "name": "Menfi Chenin Blanc Spumante",
+    "name_en": "Chenin Blanc sparkling",
+    "colour": "white",
+    "kind": "sparkling",
+    "appearance": "straw yellow, more or less intense; fine, persistent mousse",
+    "nose": "characteristic, fine",
+    "palate": "fresh, harmonious, from extra brut to sweet",
+    "src": "Chenin Blanc Spumante: spuma: fine, persistente; colore: giallo paglierino più o meno intenso; odore: caratteristico, fine; sapore: fresco, armonico, da extrabrut a dolce"
+   },
+   {
+    "name": "Menfi Moscato Bianco",
+    "name_en": "Moscato Bianco",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow, with possible greenish tints",
+    "nose": "aromatic, elegant, fruity",
+    "palate": "full, pleasant, harmonious",
+    "src": "Moscato Bianco: colore: giallo paglierino, con eventuali riflessi verdolini; odore: aromatico, elegante fruttato; sapore: pieno, gradevole armonico"
+   },
+   {
+    "name": "Menfi Moscato Bianco Spumante",
+    "name_en": "Moscato Bianco sparkling",
+    "colour": "white",
+    "kind": "sparkling",
+    "appearance": "straw yellow, more or less intense; fine, persistent mousse",
+    "nose": "characteristic, fine",
+    "palate": "fresh, harmonious, from extra brut to sweet",
+    "src": "Moscato Bianco Spumante: spuma: fine, persistente; colore: giallo paglierino più o meno intenso; odore: caratteristico, fine; sapore: fresco, armonico, da extrabrut a dolce"
+   },
+   {
+    "name": "Menfi Nero d’Avola anche riserva",
+    "name_en": "Nero d'Avola (also Riserva)",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby red, sometimes intense; tending to garnet in the riserva",
+    "nose": "delicate, characteristic, fruity, sometimes spicy",
+    "palate": "dry, full-bodied, harmonious",
+    "src": "Nero d’Avola anche riserva : colore: rosso rubino, talvolta intenso; tendente al granato nel riserva; odore: delicato, caratteristico, fruttato, talvolta speziato; sapore: secco, corposo, armonico"
+   },
+   {
+    "name": "Menfi Nero d’Avola Rosato",
+    "name_en": "Nero d'Avola rosé",
+    "colour": "rose",
+    "kind": "still",
+    "appearance": "pink, more or less intense",
+    "nose": "delicate, characteristic",
+    "palate": "dry, harmonious",
+    "src": "Nero d’Avola Rosato: colore: rosa più o meno intenso, odore: delicato, caratteristico; sapore: secco, armonico"
+   },
+   {
+    "name": "Menfi Perricone anche riserva",
+    "name_en": "Perricone (also Riserva)",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "intense ruby red, tending to garnet in the riserva",
+    "nose": "delicate, characteristic, fruity",
+    "palate": "dry, harmonious, slightly tannic",
+    "src": "Perricone anche riserva colore: rosso rubino intenso, tendente al granato nel riserva; odore: delicato, caratteristico, fruttato; sapore: secco, armonico, leggermente tannico"
+   },
+   {
+    "name": "Menfi Perricone Rosato",
+    "name_en": "Perricone rosé",
+    "colour": "rose",
+    "kind": "still",
+    "appearance": "pink, more or less intense",
+    "nose": "delicate, characteristic",
+    "palate": "dry, harmonious",
+    "src": "Perricone Rosato: colore: rosa più o meno intenso; odore: delicato, caratteristico; sapore: secco, armonico"
+   },
+   {
+    "name": "Menfi Frappato",
+    "name_en": "Frappato",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby red",
+    "nose": "delicate, characteristic, floral",
+    "palate": "dry, harmonious, balanced",
+    "src": "Frappato: colore: rosso rubino; odore: delicato, caratteristico, floreale; sapore: secco, armonico, equilibrato"
+   },
+   {
+    "name": "Menfi Frappato Rosato",
+    "name_en": "Frappato rosé",
+    "colour": "rose",
+    "kind": "still",
+    "appearance": "pink, more or less intense",
+    "nose": "delicate, characteristic",
+    "palate": "dry, harmonious",
+    "src": "Frappato Rosato: colore: rosa più o meno intenso, odore: delicato, caratteristico; sapore: secco, armonico"
+   },
+   {
+    "name": "Menfi Nerello Mascalese",
+    "name_en": "Nerello Mascalese",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "pale ruby red",
+    "nose": "delicate, characteristic, floral, fine",
+    "palate": "dry, harmonious, fresh",
+    "src": "Nerello Mascalese colore: rosso rubino tenue; 12 odore: delicato, caratteristico, floreale, fine; sapore: secco, armonico, fresco"
+   },
+   {
+    "name": "Menfi Nerello Mascalese Rosato",
+    "name_en": "Nerello Mascalese rosé",
+    "colour": "rose",
+    "kind": "still",
+    "appearance": "pink, more or less intense",
+    "nose": "delicate, characteristic",
+    "palate": "dry, harmonious",
+    "src": "Nerello Mascalese Rosato: colore: rosa più o meno intenso, odore: delicato, caratteristico; sapore: secco, armonico"
+   },
+   {
+    "name": "Menfi Cabernet franc",
+    "name_en": "Cabernet Franc",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby red, more or less intense",
+    "nose": "intense, fruity, with vegetal notes",
+    "palate": "dry, characteristic, intense",
+    "src": "Cabernet franc colore: rosso rubino, più o meno intenso; odore: intenso, fruttato, con note vegetali; sapore: asciutto, caratteristico, intenso"
+   },
+   {
+    "name": "Menfi Cabernet franc Rosato",
+    "name_en": "Cabernet Franc rosé",
+    "colour": "rose",
+    "kind": "still",
+    "appearance": "pink, more or less intense",
+    "nose": "delicate, characteristic",
+    "palate": "dry, harmonious",
+    "src": "Cabernet franc Rosato: colore: rosa più o meno intenso, odore: delicato, caratteristico; sapore: secco, armonico"
+   },
+   {
+    "name": "Menfi Merlot",
+    "name_en": "Merlot",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby red, more or less intense",
+    "nose": "intense, fruity",
+    "palate": "dry, characteristic, intense",
+    "src": "Merlot : colore: rosso rubino più o meno intenso; odore: intenso, fruttato; sapore: secco, caratteristico, intenso"
+   },
+   {
+    "name": "Menfi Merlot Rosato",
+    "name_en": "Merlot rosé",
+    "colour": "rose",
+    "kind": "still",
+    "appearance": "pink, more or less intense",
+    "nose": "delicate, characteristic",
+    "palate": "dry, harmonious",
+    "src": "Merlot Rosato: colore: rosa più o meno intenso, odore: delicato, caratteristico; sapore: secco, armonico"
+   },
+   {
+    "name": "Menfi Cabernet sauvignon",
+    "name_en": "Cabernet Sauvignon",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby red, more or less intense",
+    "nose": "characteristic, intense",
+    "palate": "dry, characteristic, full-bodied",
+    "src": "Cabernet sauvignon: colore: rosso rubino più o meno intenso; odore: caratteristico, intenso; sapore: asciutto, caratteristico, corposo"
+   },
+   {
+    "name": "Menfi Cabernet sauvignon Rosato",
+    "name_en": "Cabernet Sauvignon rosé",
+    "colour": "rose",
+    "kind": "still",
+    "appearance": "pink, more or less intense",
+    "nose": "delicate, characteristic",
+    "palate": "dry, harmonious",
+    "src": "Cabernet sauvignon Rosato: colore: rosa più o meno intenso, odore: delicato, caratteristico; sapore: secco, armonico"
+   },
+   {
+    "name": "Menfi Syrah anche riserva",
+    "name_en": "Syrah (also Riserva)",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "intense ruby red",
+    "nose": "characteristic, fruity",
+    "palate": "dry, intense, harmonious and pleasantly tannic",
+    "src": "Syrah anche riserva: colore: rosso rubino intenso; odore: caratteristico, fruttato; sapore: secco, intenso, armonico e gradevolmente tannico"
+   },
+   {
+    "name": "Menfi Syrah Rosato",
+    "name_en": "Syrah rosé",
+    "colour": "rose",
+    "kind": "still",
+    "appearance": "pink, more or less intense",
+    "nose": "delicate, characteristic",
+    "palate": "dry, harmonious",
+    "src": "Syrah Rosato: colore: rosa più o meno intenso, odore: delicato, caratteristico; sapore: secco, armonico"
+   },
+   {
+    "name": "Menfi Pinot Nero",
+    "name_en": "Pinot Nero",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby red, sometimes intense",
+    "nose": "intense, delicate, fruity, elegant, sometimes spicy",
+    "palate": "dry, harmonious, properly tannic",
+    "src": "Pinot Nero : colore: rosso rubino, talvolta intenso; odore: intenso, delicato, fruttato, elegante, talvolta speziato; sapore: secco, armonico, giustamente tannico"
+   }
+  ],
+  "summary": "Sicilian whites, straw yellow, fine and elegant, dry, harmonious and often full; reds ruby, fruity and delicate, dry and harmonious, Nero d'Avola full-bodied and Riserva turning garnet; pink, delicate rosés; fresh sparkling wines; dry-to-sweet passito and late-harvest whites.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "Menfi bianco (also vendemmia tardiva, passito, superiore)",
+    "grapes": [
+     {
+      "name": "Inzolia",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Chardonnay",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Catarratto",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Grillo",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Grecanico",
+      "min": null,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": "these varieties alone or together at least 60%; other white-berried varieties suitable in Sicily up to 40%",
+    "basis": "vineyard",
+    "src": "Menfi bianco, anche nella tipologia vendemmia tardiva, passito e superiore: Inzolia, Chardonnay, Catarratto, Grillo, Grecanico, da soli o congiuntamente, per almeno il 60%; -possono concorrere alla produzione di detti vini sino ad un massimo del 40% altri vitigni a bacca bianca, , idonei alla coltiv"
+   },
+   {
+    "wine": "Menfi rosso, Rosso Riserva, Rosato and Passito",
+    "grapes": [
+     {
+      "name": "Nero d’Avola",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Perricone",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Merlot",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Syrah",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Cabernet Sauvignon",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Nerello mascalese",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Alicante",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Alicante Bouschet",
+      "min": null,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": "these varieties alone or together at least 60%; other black-berried varieties suitable in Sicily up to 40%",
+    "basis": "vineyard",
+    "src": "Menfi rosso, Rosso Riserva, Rosato e Passito: Nero d’Avola, Perricone, Merlot, Syrah, Cabernet Sauvignon, Nerello mascalese, Alicante e Alicante Bouschet da soli o congiuntamente per almeno il 60%; - possono concorrere alla produzione di detto vino sino ad un massimo del 40% altri vitigni a bacca ne"
+   },
+   {
+    "wine": "Menfi spumante bianco",
+    "grapes": [
+     {
+      "name": "Catarratto",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Inzolia",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Chardonnay",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Grecanico",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Grillo",
+      "min": null,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": "these varieties alone or together at least 60%; other white-berried varieties (or red and black ones vinified white) suitable in Sicily up to 40%",
+    "basis": "vineyard",
+    "src": "-Menfi spumante bianco - Catarratto, Inzolia, Chardonnay, Grecanico, Grillo, da soli o congiuntamente, per almeno il 60%; - possono concorrere alla produzione di detto vino sino ad un massimo del 40% altri vitigni a bacca bianca (o rossa e nera vinificata in bianco), idonei alla coltivazione nella R"
+   },
+   {
+    "wine": "Menfi spumante rosato",
+    "grapes": [
+     {
+      "name": "Nerello Mascalese",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Nero d’Avola",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Pinot Nero",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Frappato",
+      "min": null,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": "these varieties alone or together at least 85%; other black-berried varieties suitable in Sicily up to 15%",
+    "basis": "vineyard",
+    "src": "-Menfi spumante rosato: 2 Nerello Mascalese, Nero d’Avola, Pinot Nero e Frappato, da soli o congiuntamente, per almeno l’85%; - possono concorrere alla produzione di detto vino fino ad un massimo del 15% altri vitigni a bacca nera, idonei alla coltivazione nella Regione Sicilia, come sopra specifica"
+   },
+   {
+    "wine": "varietal wines (one of 26 named varieties, e.g. Inzolia, Grillo, Nero d'Avola, Perricone)",
+    "grapes": [
+     {
+      "name": "the named variety",
+      "min": 85,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "other varieties of the same colour suitable in Sicily up to 15%",
+    "basis": "vineyard",
+    "src": "- Menfi con la specificazione di uno dei seguenti vitigni: ... : per almeno l’85% del corrispondente vitigno; - possono concorrere alla produzione di detto vino sino ad un massimo del 15% altri vitigni a bacca di colore analogo, idonei alla coltivazione nella regione Sicilia, come sopra specificato."
+   },
+   {
+    "wine": "wines naming two varieties",
+    "grapes": [
+     {
+      "name": "the two named varieties",
+      "min": 100,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "lesser of the two varieties",
+      "min": 15,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": "wine exclusively from the two named varieties of the same colour; the lesser at least 15% of the total",
+    "basis": "blend",
+    "src": "- il vino derivi esclusivamente da uve prodotte dai vitigni ai quali si vuole fare riferimento ... - il quantitativo di uva prodotta per il vitigno presente nella misura minore deve essere comunque non inferiore al 15% del totale."
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Menfi Bianco",
+    "min_natural_alcohol": 11.5,
+    "min_must_weight": null,
+    "min_total_alcohol": 11.5,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Bianco 12 11,50 ... Bianco : colore: giallo paglierino più o meno intenso; odore: fine, elegante; sapore: secco, equilibrato, caratteristico; titolo alcolometrico volumico totale minimo: 11,50% vol"
+   },
+   {
+    "term": "Menfi Bianco Superiore",
+    "min_natural_alcohol": 12.0,
+    "min_must_weight": null,
+    "min_total_alcohol": 12.0,
+    "min_ageing_months": 12,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": "1 November of the harvest year",
+    "release": null,
+    "src": "8. Il vino di origine controllata Menfi Bianco anche con l’indicazione dei vitigni Catarratto, Chardonnay, Fiano e Grecanico può riportare la menzione superiore qualora venga sottoposto ad un periodo di affinamento di almeno 12 mesi a decorrere dal 1° novembre dell’anno di produzione delle uve."
+   },
+   {
+    "term": "Menfi Rosso",
+    "min_natural_alcohol": 11.5,
+    "min_must_weight": null,
+    "min_total_alcohol": 11.5,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Rosso anche riserva 12 11,50 ... Rosso anche riserva: colore: rosso rubino più o meno intenso; tendente al granato nel riserva odore: gradevole, fine; sapore: secco, armonico; titolo alcolometrico volumico totale minimo: 11,50% vol"
+   },
+   {
+    "term": "Menfi Rosso Riserva",
+    "min_natural_alcohol": 11.5,
+    "min_must_weight": null,
+    "min_total_alcohol": 11.5,
+    "min_ageing_months": 24,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": "1 November of the harvest year",
+    "release": null,
+    "src": "7. Il vino a Denominazione di Origine Controllata “Menfi” rosso anche con l’indicazione dei vitigni Perricone, Nero d’Avola e Syrah, può riportare la menzione riserva qualora venga sottoposto ad un periodo di invecchiamento minimo di due anni. Il periodo di invecchiamento per i vini di cui sopra, de"
+   },
+   {
+    "term": "Menfi Bianco Vendemmia Tardiva",
+    "min_natural_alcohol": 12.0,
+    "min_must_weight": null,
+    "min_total_alcohol": 15.0,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Bianco Vendemmia Tardiva: colore: dal giallo paglierino al dorato; odore: caratteristico, delicato, persistente; sapore: dal secco, al dolce, tipico armonico; titolo alcolometrico volumico totale minimo: 15,00% vol, di cui almeno 11,00% vol. svolto"
+   },
+   {
+    "term": "Menfi Bianco passito",
+    "min_natural_alcohol": 12.0,
+    "min_must_weight": null,
+    "min_total_alcohol": 16.0,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Bianco passito: colore: dal giallo paglierino al dorato; odore: caratteristico, delicato, persistente; sapore: dal secco, al dolce, tipico armonico; titolo alcolometrico volumico totale minimo: 16,00% vol, di cui almeno 11,00% vol. svolto"
+   },
+   {
+    "term": "Menfi Rosso passito",
+    "min_natural_alcohol": 12.5,
+    "min_must_weight": null,
+    "min_total_alcohol": 16.0,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Rosso passito: colore: rosso rubino, tendente al granato con l’invecchiamento; odore: caratteristico, delicato, persistente; sapore: dal dolce al secco, tipico, armonico; titolo alcolometrico volumico totale minimo: 16,00%vol di cui almeno l’11,00% vol. svolto"
+   }
+  ],
+  "notes": "Riserva also for Nero d'Avola, Perricone and Syrah (min 12.0% total for these varietals); Superiore also for Catarratto, Chardonnay, Fiano, Grecanico (12-month affinamento). Late-harvest and passito wines need at least 11% actual alcohol. Art. 6 is cut off at Pinot Nero Rosato, so that and any later descriptions (Alicante, Alicante Bouschet, Petit Verdot, Aglianico) are missing. Pinot Grigio and Vermentino share identical descriptors in the text."
+ },
+ {
+  "id": "it-merlara",
+  "wines": [
+   {
+    "name": "«Merlara» Bianco",
+    "name_en": "White",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow, sometimes tending to greenish",
+    "nose": "vinous with a characteristic intense and delicate perfume",
+    "palate": "dry, medium body but harmonious, slightly bitterish",
+    "src": "«Merlara» Bianco: Colore: giallo paglierino a volte tendente al verdognolo; 4 Odore: vinoso con caratteristico profumo intenso e delicato; Sapore: asciutto, di medio corpo, ma armonico, leggermente amarognolo"
+   },
+   {
+    "name": "«Merlara» Bianco Frizzante",
+    "name_en": "White semi-sparkling",
+    "colour": "white",
+    "kind": "semi-sparkling",
+    "appearance": "straw yellow, sometimes greenish, brilliant",
+    "nose": "vinous with a characteristic intense and delicate smell",
+    "palate": "medium body, aromatic, slightly bitterish",
+    "src": "«Merlara» Bianco Frizzante: Colore: giallo paglierino, a volte verdognolo, brillante; Odore: vinoso con caratteristico odore intenso e delicato; Sapore: di medio corpo, aromatico, leggermente amarognolo."
+   },
+   {
+    "name": "«Merlara» Tai",
+    "name_en": "Tai (Tocai Friulano)",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow with greenish tints",
+    "nose": "intense, typical",
+    "palate": "dry, full, soft",
+    "src": "«Merlara» Tai: Colore: giallo paglierino con riflessi verdognoli; Odore: intenso tipico; Sapore: asciutto, pieno, morbido"
+   },
+   {
+    "name": "«Merlara» Malvasia",
+    "name_en": "Malvasia",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow",
+    "nose": "intense, typical, slightly aromatic",
+    "palate": "dry, full, soft",
+    "src": "«Merlara» Malvasia: Colore: giallo paglierino; Odore: intenso, tipico, leggermente aromatico; Sapore: asciutto, pieno, morbido"
+   },
+   {
+    "name": "«Merlara» Rosso",
+    "name_en": "Red",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby red",
+    "nose": "vinous, intense and delicate",
+    "palate": "dry, medium body and harmonious",
+    "src": "«Merlara» Rosso: Colore: rosso rubino; Odore: vinoso, intenso e delicato; Sapore: asciutto di medio corpo e armonico"
+   },
+   {
+    "name": "«Merlara» Novello",
+    "name_en": "Novello (red)",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby red with violet tints",
+    "nose": "fruity, vinous, typical",
+    "palate": "dry, slightly aromatic and tart, characteristic, soft",
+    "src": "«Merlara» Novello: Colore: rosso rubino con riflessi violacei; Odore: fruttato, vinoso, tipico; Sapore: asciutto, leggermente aromatico e acidulo, caratteristico, morbido"
+   },
+   {
+    "name": "«Merlara» Merlot",
+    "name_en": "Merlot",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "ruby red when young, tending to garnet when aged",
+    "nose": "rather intense vinous, pleasant, characteristic",
+    "palate": "dry, sometimes soft, harmonious, characteristic",
+    "src": "«Merlara» Merlot: Colore: rosso rubino se giovane, tendente al granato se invecchiato; Odore: vinoso piuttosto intenso, gradevole, caratteristico; Sapore: asciutto, talvolta morbido, armonico, caratteristico"
+   },
+   {
+    "name": "«Merlara» Cabernet Sauvignon",
+    "name_en": "Cabernet Sauvignon",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "intense ruby red, tending to garnet with ageing",
+    "nose": "characteristic vinous, more intense when aged",
+    "palate": "dry, full-bodied, austere and velvety when aged",
+    "src": "«Merlara» Cabernet Sauvignon: Colore: rosso rubino intenso, tendente al granato con l'invecchiamento; Odore: vinoso caratteristico, con odore più intenso se invecchiato; Sapore: asciutto, pieno di corpo, austero e vellutato se invecchiato"
+   },
+   {
+    "name": "«Merlara» Cabernet",
+    "name_en": "Cabernet",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "intense ruby red, tending to garnet with ageing",
+    "nose": "vinous, characteristic, more intense when aged",
+    "palate": "dry, full-bodied, velvety when aged",
+    "src": "«Merlara» Cabernet: Colore: rosso rubino intenso, tendente al granato con l'invecchiamento; Odore: vinoso, caratteristico, con odore più intenso se invecchiato; Sapore: asciutto, pieno di corpo, vellutato se invecchiato"
+   },
+   {
+    "name": "«Merlara» Marzemino Frizzante",
+    "name_en": "Marzemino semi-sparkling",
+    "colour": "red",
+    "kind": "semi-sparkling",
+    "appearance": "lively ruby red, tending to violet-cyclamen red",
+    "nose": "fruity, typical",
+    "palate": "medium body, aromatic, sweet",
+    "src": "«Merlara» Marzemino Frizzante: Colore: rosso rubino vivace, tendente al rosso violetto-ciclamino; Odore: fruttato, tipico; Sapore: medio corpo, aromatico, dolce"
+   },
+   {
+    "name": "«Merlara» Chardonnay",
+    "name_en": "Chardonnay",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow",
+    "nose": "intense, typical, slightly aromatic",
+    "palate": "dry, full, soft",
+    "src": "«Merlara» Chardonnay: Colore: giallo paglierino; Odore: intenso, tipico, leggermente aromatico; Sapore: asciutto, pieno, morbido"
+   },
+   {
+    "name": "«Merlara» Pinot grigio",
+    "name_en": "Pinot Grigio",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow with or without coppery tints",
+    "nose": "intense, typical, slightly aromatic",
+    "palate": "dry, full, soft",
+    "src": "«Merlara» Pinot grigio: Colore: giallo paglierino con o senza riflessi ramati; Odore: intenso, tipico, leggermente aromatico; Sapore: asciutto, pieno, morbido"
+   },
+   {
+    "name": "«Merlara» Pinot bianco",
+    "name_en": "Pinot Bianco",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "pale straw yellow",
+    "nose": "delicate, characteristic",
+    "palate": "dry, full, soft, harmonious",
+    "src": "«Merlara» Pinot bianco: Colore: giallo paglierino scarico; Odore: delicato, caratteristico; Sapore: asciutto, pieno, morbido, armonico"
+   },
+   {
+    "name": "«Merlara» Refosco",
+    "name_en": "Refosco",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "intense ruby red",
+    "nose": "characteristic",
+    "palate": "dry, round, full, tending to bitterish",
+    "src": "«Merlara» Refosco: Colore: rosso rubino intenso; 6 Odore: caratteristico; Sapore: asciutto, rotondo, pieno, tendente all'amarognolo"
+   },
+   {
+    "name": "«Merlara» Raboso",
+    "name_en": "Raboso",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "deep ruby red, tending to garnet with ageing",
+    "nose": "typical, marked by violet and marasca cherry",
+    "palate": "dry, austere, savoury, slightly tart",
+    "src": "«Merlara» Raboso: Colore: rosso rubino carico, tendente al granato con l'invecchiamento; Odore: tipico, marcato di violetta e marasca; Sapore: secco, austero, sapido, leggermente acidulo"
+   },
+   {
+    "name": "«Merlara» Riesling",
+    "name_en": "Riesling",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow, more or less deep",
+    "nose": "fine, delicate, slightly aromatic",
+    "palate": "dry, pleasantly tart",
+    "src": "«Merlara» Riesling: Colore: giallo paglierino, più o meno carico; Odore: fine, delicato, leggermente aromatico; Sapore: asciutto, piacevolmente acidulo"
+   }
+  ],
+  "summary": "Veneto whites, straw yellow, intense and typical, dry, full and soft, the blend slightly bitterish; reds ruby, vinous and dry, Cabernets full-bodied and velvety with age, Raboso austere with violet and marasca cherry; also frizzante whites and a sweet, aromatic Marzemino.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "varietal wines: Tai, Malvasia, Chardonnay, Pinot Grigio, Pinot bianco, Riesling, Merlot, Cabernet Sauvignon, Refosco dal peduncolo rosso, Raboso, Marzemino",
+    "grapes": [
+     {
+      "name": "the named variety",
+      "min": 85,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "non-aromatic grapes of the same colour from varieties admitted in the provinces of Padova and Verona up to 15%",
+    "basis": "vineyard",
+    "src": "I vini di cui all'art. 1 con riferimento al nome Tai (da Tocai Friulano), Malvasia, Chardonnay, Pinot Grigio, Pinot bianco, Riesling, Merlot, Cabernet, Cabernet Sauvignon, Refosco dal peduncolo 1 rosso, Raboso e Marzemino devono essere ottenuti dalle uve prodotte da vigneti, coltivati in ambito azie"
+   },
+   {
+    "wine": "Cabernet",
+    "grapes": [
+     {
+      "name": "Cabernet franc",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Cabernet Sauvignon",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Carmenère",
+      "min": null,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": "Cabernet franc, Cabernet Sauvignon and Carmenère together or separately at least 85%; non-aromatic same-colour grapes admitted in Padova and Verona up to 15%",
+    "basis": "vineyard",
+    "src": "Per la produzione del vino Cabernet possono concorrere, congiuntamente o disgiuntamente, le uve dei vigneti, coltivati in ambito aziendale, con i vitigni Cabernet franc, Cabernet Sauvignon e Carmenère, per almeno l'85%. Possono concorrere alla formazione di detto vino, fino ad un massimo del 15%, le"
+   },
+   {
+    "wine": "Merlara bianco (also frizzante)",
+    "grapes": [
+     {
+      "name": "Tocai friulano",
+      "min": 50,
+      "max": 70,
+      "role": "principal"
+     }
+    ],
+    "others": "other non-aromatic white-berried varieties listed in art. 2, together or separately, up to 50%",
+    "basis": "blend",
+    "src": "Il vino a denominazione di origine controllata «Merlara» bianco (anche in versione frizzante) è ottenuto dalle uve, dai mosti e dai vini, delle seguenti varietà, provenienti dai vigneti di un unico ambito aziendale, idonei alla produzione dei vini di cui al comma 1, nella seguente composizione: - To"
+   },
+   {
+    "wine": "Merlara rosso (also novello)",
+    "grapes": [
+     {
+      "name": "Merlot",
+      "min": 50,
+      "max": 70,
+      "role": "principal"
+     }
+    ],
+    "others": "other non-aromatic red-berried varieties listed in art. 2, together or separately, up to 50%",
+    "basis": "blend",
+    "src": "Il vino a denominazione di origine controllata «Merlara» rosso o (anche in versione novello) è ottenuto dalle uve, dai mosti e dai vini, delle seguenti varietà, provenienti dai vigneti di un unico ambito aziendale, idonei alla produzione dei vini di cui al comma 1, nella seguente composizione: - Mer"
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Merlara Bianco",
+    "min_natural_alcohol": null,
+    "min_must_weight": null,
+    "min_total_alcohol": 11.0,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "«Merlara» Bianco: Colore: giallo paglierino a volte tendente al verdognolo; 4 Odore: vinoso con caratteristico profumo intenso e delicato; Sapore: asciutto, di medio corpo, ma armonico, leggermente amarognolo; Titolo alcolometrico volumico totale minimo: 11% vol."
+   },
+   {
+    "term": "Merlara Rosso",
+    "min_natural_alcohol": null,
+    "min_must_weight": null,
+    "min_total_alcohol": 11.0,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "«Merlara» Rosso: Colore: rosso rubino; Odore: vinoso, intenso e delicato; Sapore: asciutto di medio corpo e armonico; Titolo alcolometrico volumico totale minimo: 11,00% vol"
+   }
+  ],
+  "notes": "Bianco/rosso composition is stated for 'uve, mosti e vini' of a single estate, so basis set to blend; the minor varieties may be 'fino a un massimo del 50%' although the main one is 50-70%. Art. 4 natural-alcohol table is only partly present (e.g. Cabernet and Marzemino 10.5%, Chardonnay, Pinots, Riesling, Refosco, Raboso 10.0%); bianco and rosso follow each component variety's limit. Novello: carbonic maceration of at least 70% of the grapes. Wood storage may give a light hint of wood."
+ },
+ {
+  "id": "it-mitterberg",
+  "wines": [
+   {
+    "name": "«Mitterberg bianco»",
+    "name_en": "White",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "straw yellow",
+    "nose": "pleasant, fruity, sometimes also aromatic",
+    "palate": "full, harmonious, pleasant",
+    "src": "«Mitterberg bianco»: colore: giallo paglierino; odore: gradevole, fruttato, talvolta anche aromatico; sapore: pieno, armonico, gradevole"
+   },
+   {
+    "name": "«Mitterberg» con la menzione di uno o più vitigni a bacca bianca",
+    "name_en": "White varietal",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "characteristic of the grape variety",
+    "nose": "pleasant, delicate, characteristic of the variety",
+    "palate": "full, harmonious, characteristic of the variety(ies)",
+    "src": "«Mitterberg» con la menzione di uno o più vitigni a bacca bianca: colore: caratteristico del vitigno di provenienza; odore: gradevole, delicato, caratteristico del vitigno di provenienza; sapore: pieno, armonico, caratteristico del o dei vitigni di provenienza"
+   },
+   {
+    "name": "«Mitterberg» con la menzione di uno o più vitigni a bacca rossa",
+    "name_en": "Red varietal",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "from light to intense ruby red up to deep garnet, characteristic of the variety",
+    "nose": "pleasant, characteristic of the variety",
+    "palate": "soft, pleasant, full, harmonious, characteristic of the variety(ies)",
+    "src": "«Mitterberg» con la menzione di uno o più vitigni a bacca rossa: colore: da rosso rubino chiaro a intenso fino a granato carico, caratteristico del vitigno di provenienza; odore: gradevole, caratteristico del vitigno di provenienza; sapore: morbido, gradevole, pieno, armonico, caratteristico del o d"
+   },
+   {
+    "name": "«Mitterberg rosso»",
+    "name_en": "Red",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "from light to intense ruby red up to deep garnet",
+    "nose": "pleasant, delicate",
+    "palate": "soft, pleasant, full, harmonious",
+    "src": "«Mitterberg rosso»: colore: da rosso rubino chiaro a intenso fino a granato carico; odore: gradevole, delicato; sapore: morbido, gradevole, pieno, armonico"
+   },
+   {
+    "name": "«Mitterberg rosato»",
+    "name_en": "Rosé",
+    "colour": "rose",
+    "kind": "still",
+    "appearance": "rosé",
+    "nose": "delicate, pleasant, characteristic of the variety",
+    "palate": "not very full-bodied, harmonious, elegant, fresh, characteristic of the variety(ies)",
+    "src": "«Mitterberg rosato» senza o con la menzione di uno o più vitigni: colore: rosato; odore: delicato, gradevole, caratteristico del vitigno di provenienza; sapore: non molto di corpo, armonico, elegante, fresco, caratteristico del o dei vitigni di provenienza"
+   },
+   {
+    "name": "«Mitterberg frizzante»",
+    "name_en": "Semi-sparkling",
+    "colour": null,
+    "kind": "semi-sparkling",
+    "appearance": "characteristic of the variety; fine, persistent mousse",
+    "nose": "delicate, pleasant, fruity, characteristic of the variety",
+    "palate": "dry or medium-sweet (amabile), harmonious, characteristic of the variety(ies)",
+    "src": "«Mitterberg frizzante», senza o con la menzione di uno o più vitigni: spuma: sottile, persistente; colore: caratteristico del vitigno di provenienza; odore: delicato, gradevole, fruttato, caratteristico del vitigno di provenienza; sapore: secco o amabile, armonico, caratteristico del o dei vitigni d"
+   },
+   {
+    "name": "«Mitterberg passito»",
+    "name_en": "Passito",
+    "colour": null,
+    "kind": "dried-grape",
+    "appearance": "characteristic of the variety",
+    "nose": "pleasant, delicate, characteristic",
+    "palate": "medium-sweet or sweet, full, harmonious, characteristic of the variety(ies)",
+    "src": "«Mitterberg passito», senza o con la menzione di uno o più vitigni: colore: caratteristico del vitigno di provenienza; odore: gradevole, delicato, caratteristico; sapore: amabile o dolce, pieno, armonico, caratteristico del o dei vitigni di provenienza"
+   }
+  ],
+  "summary": "Bolzano-province regional wines: straw-yellow whites, pleasant and fruity, full and harmonious; reds from light ruby to deep garnet, soft and full; fresh, elegant rosés; plus frizzante and sweet passito styles. Wood-aged wines may show a characteristic wood flavour.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "bianco, rosso and rosato (no variety named)",
+    "grapes": [],
+    "others": "one or more varieties of the matching colour (for rosato also black-berried) suitable or under observation in the province of Bolzano",
+    "basis": "vineyard",
+    "src": "I vini ad indicazione geografica tipica “Mitterberg” bianco, rosso e rosato devono essere ottenuti da uve provenienti da vigneti composti, nell’ambito aziendale, da uno o più vitigni a frutto di colore analogo (per il rosato, anche a bacca nera), classificati idonei alla coltivazione o in osservazio"
+   },
+   {
+    "wine": "varietal wines (one variety named)",
+    "grapes": [
+     {
+      "name": "the named variety",
+      "min": 85,
+      "max": null,
+      "role": "principal"
+     }
+    ],
+    "others": "varieties of the same colour suitable or under observation in the province of Bolzano, alone or together, up to 15%",
+    "basis": "vineyard",
+    "src": "per almeno l´85% del corrispondente vitigno. Possono concorrere, da sole o congiuntamente, alla produzione dei mosti e vini sopra indicati, le uve dei vitigni a bacca di colore 1 analogo, e classificato idoneo alla coltivazione o in osservazione per la provincia di Bolzano, fino ad un massimo del 15"
+   },
+   {
+    "wine": "wines naming two varieties",
+    "grapes": [
+     {
+      "name": "the two named varieties",
+      "min": 100,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "lesser of the two varieties",
+      "min": 15,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": "wine 100% from the two named varieties; the lesser must be more than 15%",
+    "basis": "blend",
+    "src": "a condizione che il vino prodotto derivi al 100% dai vitigni indicati e che il vitigno che concorra in quantità minore rispetto all’altro, sia presente in percentuale superiore al 15%."
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Mitterberg (all types)",
+    "min_natural_alcohol": 10.0,
+    "min_must_weight": null,
+    "min_total_alcohol": 10.0,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "devono assicurare ai vini un titolo alcolometrico volumico naturale minimo di 10%. ... titolo alcolometrico volumico totale minimo: 10,00% vol."
+   },
+   {
+    "term": "Mitterberg passito",
+    "min_natural_alcohol": 10.0,
+    "min_must_weight": null,
+    "min_total_alcohol": 16.0,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "«Mitterberg passito», senza o con la menzione di uno o più vitigni: ... titolo alcolometrico volumico totale minimo: 16,00% vol. di cui effettivo almeno 9,00% vol."
+   }
+  ],
+  "notes": "Frizzante grapes may have natural alcohol 0.5% lower (9.5%). Passito 16% total of which at least 9% actual. Riserva, superiore, vendemmia tardiva etc. are forbidden qualifiers. Up to 15% of must/wine of the same colour from other zones may be blended in."
+ }
+]

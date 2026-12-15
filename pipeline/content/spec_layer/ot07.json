@@ -1,0 +1,1754 @@
+[
+ {
+  "id": "de-ahr",
+  "wines": [
+   {
+    "name": "Rotwein",
+    "name_en": "Red",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "light to dark ruby red",
+    "nose": "fruit aromas reminiscent of blueberries, dried fruit, strawberry and cherry",
+    "palate": "wines of particular density",
+    "src": "Der Rotwein der „Ahr“ ist in der Farbe hell- bis dunkel rubinrot. Die Frucht-aromen erinnern an Blaubeeren, Trockenfrüchte, Erdbeere und Kirsche. Im Geschmack entstehen hier Weine von besonderer Dichte."
+   },
+   {
+    "name": "Roséwein",
+    "name_en": "Rosé",
+    "colour": "rose",
+    "kind": "still",
+    "appearance": "light to pale red; pressed light from red varieties",
+    "nose": null,
+    "palate": "differs from the red through its fresh, lighter style and lower tannin content",
+    "src": "Der Roséwein der Ahr wird aus roten Rebsorten hell gekeltert. Er ist von heller bis blassroter Farbe. Er unterscheidet sich vom Rotwein durch seine frische, leichtere Art und seinen geringeren Taningehalt."
+   },
+   {
+    "name": "Weißwein",
+    "name_en": "White",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "light green to yellow",
+    "nose": "reminiscent of peach and citrus aromas",
+    "palate": "acidity clearly perceptible on the palate",
+    "src": "Der Weißwein der Ahr hat hellgrün bis gelbe Farbe. Er erinnert an Pfirsich- und Zitrusaromen. Die Säure ist geschmacklich deutlich wahrnehmbar."
+   }
+  ],
+  "summary": "Mainly reds: light to dark ruby, with blueberry, dried-fruit, strawberry and cherry aromas and particular density. Rosés are fresher and lighter with less tannin; whites are light green to yellow, with peach and citrus and clearly noticeable acidity.",
+  "pairings": [],
+  "shares": [],
+  "ladder": [
+   {
+    "term": "Qualitätswein",
+    "min_natural_alcohol": 6.7,
+    "min_must_weight": {
+     "value": 55,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.1. Qualitätswein Rebsorte Riesling 6,7%vol / (55° Öchsle) Rebsorten Weißer Burgunder, Ruländer, Blauer Frühburgunder, Müllerrebe und Blauer Spätburgunder 8,3%vol / (65° Öchsle) Rebsorte Dornfelder 8,8%vol / (68° Öchsle) alle übrigen Rebsorten 7,5%vol / (60° Öchsle)"
+   },
+   {
+    "term": "Kabinett (white)",
+    "min_natural_alcohol": 10.0,
+    "min_must_weight": {
+     "value": 76,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.2.1. Kabinett alle Weißweinsorten 10,0%vol / (76° Öchsle)"
+   },
+   {
+    "term": "Kabinett (red)",
+    "min_natural_alcohol": 10.6,
+    "min_must_weight": {
+     "value": 80,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.2.1. Kabinett alle Weißweinsorten 10,0%vol / (76° Öchsle) alle Rotweinsorten 10,6%vol / (80° Öchsle)"
+   },
+   {
+    "term": "Spätlese (white)",
+    "min_natural_alcohol": 10.6,
+    "min_must_weight": {
+     "value": 80,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.2.2. Spätlese Rebsorten Weißer Burgunder, Müller-Thurgau und Riesling 10,6%vol / (80° Öchsle) alle übrigen Weißweinsorten 11,7%vol / (87° Öchsle)"
+   },
+   {
+    "term": "Spätlese (red)",
+    "min_natural_alcohol": 11.4,
+    "min_must_weight": {
+     "value": 85,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.2.2. Spätlese Rebsorten Weißer Burgunder, Müller-Thurgau und Riesling 10,6%vol / (80° Öchsle) alle übrigen Weißweinsorten 11,7%vol / (87° Öchsle) alle Rotweinsorten 11,4%vol / (85° Öchsle)"
+   },
+   {
+    "term": "Auslese (white)",
+    "min_natural_alcohol": 11.9,
+    "min_must_weight": {
+     "value": 88,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.2.3. Auslese Rebsorten Weißer Burgunder, Müller-Thurgau und Riesling 11,9%vol / (88° Öchsle) alle übrigen Weißweinsorten 12,7%vol / (93° Öchsle)"
+   },
+   {
+    "term": "Auslese (red)",
+    "min_natural_alcohol": 12.2,
+    "min_must_weight": {
+     "value": 90,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.2.3. Auslese Rebsorten Weißer Burgunder, Müller-Thurgau und Riesling 11,9%vol / (88° Öchsle) alle übrigen Weißweinsorten 12,7%vol / (93° Öchsle) alle Rotweinsorten 12,2%vol / (90° Öchsle)"
+   },
+   {
+    "term": "Beerenauslese",
+    "min_natural_alcohol": 15.3,
+    "min_must_weight": {
+     "value": 110,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.2.4. Beerenauslese alle Rebsorten 15,3%vol / (110° Öchsle)"
+   },
+   {
+    "term": "Trockenbeerenauslese",
+    "min_natural_alcohol": 21.5,
+    "min_must_weight": {
+     "value": 150,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.2.5. Trockenbeerenauslese alle Rebsorten 21,5%vol / (150° Öchsle)"
+   },
+   {
+    "term": "Eiswein",
+    "min_natural_alcohol": 15.3,
+    "min_must_weight": {
+     "value": 110,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.2.6. Eiswein alle Rebsorten 15,3%vol / (110° Öchsle)"
+   }
+  ],
+  "notes": "Where minima differ by variety the lowest is entered (Qualitätswein: Riesling 6.7 %vol/55°Oe; Weißer Burgunder, Ruländer, Frühburgunder, Müllerrebe, Spätburgunder 8.3/65; Dornfelder 8.8/68; others 7.5/60; Spätlese/Auslese white: Weißer Burgunder, Müller-Thurgau, Riesling lower than other whites). Minimum actual ('vorhandener') alcohol 7.0 %vol for Qualitätswein and 5.5 %vol for Beerenauslese etc. not entered as total alcohol. Sekt b.A./Winzersekt minima (Riesling 6.1/51, others 7.0/57) not made a ladder rung. Prädikatsweine may not be enriched."
+ },
+ {
+  "id": "de-baden",
+  "wines": [
+   {
+    "name": "Roter Wein, Qualitätsschaumwein und Perlwein",
+    "name_en": "Red (still, sparkling, semi-sparkling)",
+    "colour": "red",
+    "kind": null,
+    "appearance": "clear; Qualitätsperlwein and Sekt finely beaded or finely sparkling; medium to dark red, possibly with brownish or blue reflections",
+    "nose": "aromas mainly reminiscent of fruits and spices",
+    "palate": "noticeable tannic note, mostly powerful on the palate, partly with wood notes",
+    "src": "Roter Wein, Qualitätsschaumwein und Perlwein: - klar; Qualitätsperlwein b.A. und Sekt b.A. feinperlig bzw. feinperlig schäumend, - mittleres bis dunkles Rot, ggf. mit bräunlichen oder blauen Reflexen, - mit Aromen, die überwiegend an Früchte und Gewürze erinnern, - erkennbare Gerbstoffnote, meist"
+   },
+   {
+    "name": "Affentaler",
+    "name_en": "Affentaler (Spätburgunder red)",
+    "colour": "red",
+    "kind": null,
+    "appearance": "clear; medium to dark red, possibly with brownish or blue reflections",
+    "nose": "faultless on the nose, with aromas mainly reminiscent of blackberry and cherry and of spices",
+    "palate": "noticeable tannic note, powerful, partly with wood notes",
+    "src": "Affentaler: - Spätburgunder Rotwein, klar; Qualitätsperlwein b.A. und Sekt b.A. feinperlig bzw. feinperlig schäumend, - mittleres bis dunkles Rot, ggf. mit bräunlichen oder blauen Reflexen, - fehlerfrei im Duft mit Aromen, die überwiegend an die Früchte Brombeere und, Kirsche sowie an Gewürze"
+   },
+   {
+    "name": "Roséfarbener Wein, Qualitätsschaumwein und Perlwein",
+    "name_en": "Rosé (still, sparkling, semi-sparkling)",
+    "colour": "rose",
+    "kind": null,
+    "appearance": "clear; light pink to light red, possibly with red-gold or bluish tones; Weißherbst may also be white-wine coloured; Blanc de Noirs white-wine coloured, at most a minimal reddish tint",
+    "nose": "aromas mainly reminiscent of blossoms, fruits and spices",
+    "palate": "light to substantial depending on varieties and ripeness, mostly mild in acidity, at most a minimal tannic note",
+    "src": "helles Rosa bis helles Rot, ggf. mit rotgoldenen oder bläulichen Tönen; Weißherbste können auch weißweinfarben sein; Blanc de Noirs weißweinfarben, allenfalls minimale rötliche Tönung, - mit Aromen, die überwiegend an Blüten, Früchte und Gewürze erinnern, - je nach verwendeten Rebsorten und Reife"
+   },
+   {
+    "name": "Weißherbst",
+    "name_en": "Weißherbst (rosé)",
+    "colour": "rose",
+    "kind": null,
+    "appearance": "clear; white-wine coloured through light pink to light red, possibly with red-gold tones",
+    "nose": "aromas mainly reminiscent of blossoms, fruits and spices",
+    "palate": "light to substantial depending on varieties and ripeness, mostly mild in acidity, at most a minimal tannic note",
+    "src": "weißweinfarben über helles Rosa bis helles Rot, ggf. mit rotgoldenen Tönen; - mit Aromen, die überwiegend an Blüten, Früchte und Gewürze erinnern, - je nach verwendeten Rebsorten und Reife geschmacklich leicht bis stoffig, meist in der Säure mild, allenfalls minimale Gerbstoffnote."
+   },
+   {
+    "name": "Ehrentrudis",
+    "name_en": "Ehrentrudis (Spätburgunder Weißherbst, Tuniberg)",
+    "colour": "rose",
+    "kind": "still",
+    "appearance": "light pink to light red, possibly with red-gold tones",
+    "nose": "aromas mainly reminiscent of blossoms, fruits and spices",
+    "palate": "lightly full to substantial on the palate, mostly mild in acidity",
+    "src": "Ehrentrudis: Weißherbst der Rebsorte Spätburgunder des Bereichs Tuniberg dürfen die Bezeichnung Ehrentrudis Spätburgunder Rotwein tragen: - helles Rosa bis helles Rot, ggf. mit rotgoldenen Tönen, - mit Aromen, die überwiegend an Blüten, Früchte und Gewürze erinnern, - geschmacklich leicht füllig"
+   },
+   {
+    "name": "Weißer Wein, Qualitätsschaumwein und Perlwein",
+    "name_en": "White (still, sparkling, semi-sparkling)",
+    "colour": "white",
+    "kind": null,
+    "appearance": "clear; Qualitätsperlwein and Sekt finely beaded or finely sparkling; more or less pale yellowish, possibly with greenish or golden tones",
+    "nose": "aromas mainly reminiscent of blossoms, fruits and spices",
+    "palate": "light to substantial depending on varieties and ripeness, mostly mild in acidity",
+    "src": "Weißer Wein, Qualitätsschaumwein und Perlwein: - klar; Qualitätsperlwein b.A. und Sekt b.A. feinperlig bzw. feinperlig schäumend, - mehr oder weniger hellgelblich, ggf. mit grünlichen oder goldenen Tönen, - mit Aromen, die überwiegend an Blüten, Früchte und Gewürze erinnern, - je nach verwendeten"
+   }
+  ],
+  "summary": "Clean wines with sufficient fullness, shaped by variety and vintage. Reds are medium to dark red, fruity and spicy, with noticeable tannin and often power and some wood; rosés and pale yellowish whites show blossom, fruit and spice, light to substantial with mostly mild acidity.",
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "Riesling-Hochgewächs",
+    "grapes": [
+     {
+      "name": "Riesling",
+      "min": null,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": "single-variety ('rebsortenrein') Riesling wines; no percentage stated",
+    "basis": "blend",
+    "src": "Riesling-Hochgewächs: Rebsortenreine Rieslingweine mit einem höheren natürlichen Mindestalkoholgehalt"
+   }
+  ],
+  "ladder": [],
+  "notes": "Text is cut before the natural minimum alcohol / must-weight section, so no ladder. Stated minimum actual ('vorhandener') alcohol: 7 %vol for Qualitätswein, Kabinett, Spätlese, Auslese; 5.5 %vol for Beerenauslese, Trockenbeerenauslese, Eiswein; Sekt b.A. at least 10 %vol (not entered as total alcohol). Riesling-Hochgewächs description is cut off. Weißherbst/Rosé/Red entries also cover Qualitätsperlwein and Sekt, so kind is null. Additional terms listed: Affentaler, Badisch Rotgold, Classic, Ehrentrudis, Riesling-Hochgewächs, Weißherbst, Federweißer, Likörwein."
+ },
+ {
+  "id": "de-franken",
+  "wines": [
+   {
+    "name": "Erzeugnisse der g.U. Franken (allgemein)",
+    "name_en": "All wines (general)",
+    "colour": null,
+    "kind": null,
+    "appearance": null,
+    "nose": "fine variety-specific fruit expression",
+    "palate": "high density and fullness; buffered, harmonious acid structure; well-integrated alcohol; high minerality shaped by different rock formations; often low sugar content",
+    "src": "Charakteristische Eigenschaften für Erzeugnisse der geschützten Ursprungsbezeichnung Franken sind: •Ø hohe Dichte und Fülle •Ø abgepufferte, harmonische Säurestruktur •Ø gut eingebundener Alkohol •Ø eine hohe von unterschiedlichen Gesteinsformationen geprägte Mineralität •Ø feine"
+   },
+   {
+    "name": "Weißweine",
+    "name_en": "White",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "yellow-green to golden yellow",
+    "nose": "notably fine fruit expression",
+    "palate": null,
+    "src": "Die Weißweine zeichnen sich besonders durch eine feine Fruchtausprägung aus, die auf die vorherrschenden geologischen Gegebenheiten und die klimatischen Bedingungen während des Reifeprozesses der Trauben (warme Tage und kalte Nächte) zurückzuführen sind. Das Farbspektrum der fränkischen Weißweine"
+   },
+   {
+    "name": "Rotweine",
+    "name_en": "Red",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "depending on variety, shades from light red through brick red, ruby, garnet, purple and bluish to dark violet, possibly brownish tones",
+    "nose": "mainly elegant, finely fruity aromas; in powerful reds, ripe berry fruit and, from ageing and storage in wooden casks of various sizes, vanilla and roasted notes",
+    "palate": "velvety structure with discreet tannins",
+    "src": "Die Rotweine sind vor allem geprägt von eleganten feinfruchtigen Aromen und einer samtigen Struktur mit dezenten Tanninen. In kräftigen Rotweinen finden sich u. a. Aromen von reifen Beerenfrüchten sowie von Ausbau und Lagerung in Holzfässern unterschiedlicher Größe geprägte Noten von Vanille und"
+   },
+   {
+    "name": "Roséweine (Rosé, Weißherbst) und Rotlinge",
+    "name_en": "Rosé, Weißherbst and Rotling",
+    "colour": "rose",
+    "kind": "still",
+    "appearance": "light to pale red, partly with bluish reflections",
+    "nose": "distinctly pronounced fruit aromas",
+    "palate": "pleasant freshness",
+    "src": "Die Roséweine (Rosé, Weißherbst), Blanc de Noirs und Rotlinge zeichnen sich durch deutlich ausgeprägte Fruchtaromen und eine angenehme Frische aus. Fränkische Roséweine (Rosé, Weißherbst) und Rotlinge sind geprägt von hell- bis blassroter Farbe teilweise mit bläulichen Reflexen,"
+   },
+   {
+    "name": "Blanc de Noirs",
+    "name_en": "Blanc de Noirs",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "like white wines (colourless to yellowish or golden-yellow reflections)",
+    "nose": "distinctly pronounced fruit aromas",
+    "palate": "pleasant freshness",
+    "src": "Blanc de Noirs erscheinen dagegen wie Weißweine (farblos bis hin zu gelblich oder goldgelben Reflexen)."
+   },
+   {
+    "name": "Perlwein",
+    "name_en": "Semi-sparkling",
+    "colour": null,
+    "kind": "semi-sparkling",
+    "appearance": "fine-beaded (feinperlig); white Perlweine yellow-green to golden yellow",
+    "nose": null,
+    "palate": null,
+    "src": "Fränkischer Perlwein erscheint feinperlig."
+   }
+  ],
+  "summary": "Franken wines show density and fullness, harmonious buffered acidity, integrated alcohol, marked minerality and fine varietal fruit, often with low sugar. Whites are yellow-green to golden; reds elegant, finely fruity and velvety with discreet tannins; rosés fruity and fresh.",
+  "pairings": [],
+  "shares": [],
+  "ladder": [
+   {
+    "term": "Qualitätswein",
+    "min_natural_alcohol": 8.0,
+    "min_must_weight": {
+     "value": 63,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "2.1.2 Natürlicher Alkoholgehalt Qualitätsweine, Qualitätsperlweine und Sekt b. A. mind. 8,0 % vol / 63 °Oe"
+   }
+  ],
+  "notes": "Prädikat levels (Kabinett to Eiswein, Trockenbeerenauslese) are listed but the text gives only minimum actual ('vorhandener') alcohol for them (7.0 %vol Kabinett/Spätlese/Auslese and Qualitätswein; 5.5 %vol Beerenauslese/Trockenbeerenauslese/Eiswein), so no rungs. Qualitätswein for Bocksbeutel bottling needs at least 9.4 %vol / 72 °Oe natural alcohol (bottling condition, not a level). Likörwein: grapes min 12 %vol natural, total min 17.5 %vol, actual 15-22 %vol. Federweißer 8.0 %vol / 63 °Oe. The 8.0 %vol / 63 °Oe also applies to Qualitätsperlwein and Sekt b.A."
+ },
+ {
+  "id": "de-hessische-bergstrasse",
+  "wines": [
+   {
+    "name": "Weißweine",
+    "name_en": "White",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "light green to yellowish hues",
+    "nose": "often peach, apricot or citrus aromas",
+    "palate": null,
+    "src": "Weißweine zeigen hellgrüne bis gelbliche Farbtöne und weisen oft Pfirsich-, Aprikosen- oder Zitrusaromen auf."
+   },
+   {
+    "name": "Rotweine",
+    "name_en": "Red",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "light to dark red",
+    "nose": "cherry aromas or aromas of dark berry fruits",
+    "palate": null,
+    "src": "Rotweine sind von hell- bis dunkelroter Farbe und werden durch Kirscharomen oder den Aromen dunkler Beerenfrüchte geprägt."
+   },
+   {
+    "name": "Weißherbste und Roséweine",
+    "name_en": "Weißherbst and rosé",
+    "colour": "rose",
+    "kind": "still",
+    "appearance": "light to pale red",
+    "nose": "aromas mostly reminiscent of reddish berry fruits",
+    "palate": null,
+    "src": "Weißherbste und Roséweine sind von heller bis blassroter Farbe, ihre Aromen erinnern meist an rötliche Beerenfrüchte."
+   }
+  ],
+  "summary": "Wines that reflect site and grower: light green to yellowish whites with peach, apricot or citrus, light to dark reds with cherry or dark berry fruit, pale red rosés with red berry notes; aromatic and mineral intensity varies by site and variety.",
+  "pairings": [],
+  "shares": [],
+  "ladder": [
+   {
+    "term": "Qualitätswein",
+    "min_natural_alcohol": 7.0,
+    "min_must_weight": {
+     "value": 57,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.1. Qualitätswein Weißweinsorten 7,0 57° Rotweinsorten: Spätburgunder Rotwein 8,4 66° Sonstige Sorten Rotwein 7,0 57° Weißherbst, Rosé: Spätburgunder Weißherbst, Rosé 7,8 62° Sonstige Sorten Weißherbst, Rosé 7,0 57°"
+   },
+   {
+    "term": "Kabinett (white)",
+    "min_natural_alcohol": 9.8,
+    "min_must_weight": {
+     "value": 75,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.2.1. Kabinett Weißweinsorten 9,8 75°"
+   },
+   {
+    "term": "Kabinett (red)",
+    "min_natural_alcohol": 10.6,
+    "min_must_weight": {
+     "value": 80,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.2.1. Kabinett Weißweinsorten 9,8 75° Rotweinsorten 10,6 80°"
+   },
+   {
+    "term": "Spätlese (white, Weißherbst, rosé)",
+    "min_natural_alcohol": 11.4,
+    "min_must_weight": {
+     "value": 85,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.2.2. Spätlese Weißweinsorten 11,4 85° Rotweinsorten 12,2 90° Weißherbst, Rosé 11,4 85°"
+   },
+   {
+    "term": "Spätlese (red)",
+    "min_natural_alcohol": 12.2,
+    "min_must_weight": {
+     "value": 90,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.2.2. Spätlese Weißweinsorten 11,4 85° Rotweinsorten 12,2 90°"
+   },
+   {
+    "term": "Auslese (white)",
+    "min_natural_alcohol": 13.0,
+    "min_must_weight": {
+     "value": 95,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.2.3. Auslese Weißweinsorten: Riesling 13,0 95° Sonstige 13,8 100°"
+   },
+   {
+    "term": "Auslese (red)",
+    "min_natural_alcohol": 14.5,
+    "min_must_weight": {
+     "value": 105,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.2.3. Auslese Weißweinsorten: Riesling 13,0 95° Sonstige 13,8 100° Rotweinsorten 14,5 105°"
+   },
+   {
+    "term": "Auslese (Weißherbst, rosé)",
+    "min_natural_alcohol": 13.8,
+    "min_must_weight": {
+     "value": 100,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.2.3. Auslese Weißweinsorten: Riesling 13,0 95° Sonstige 13,8 100° Rotweinsorten 14,5 105° Weißherbst, Rosé 13,8 100°"
+   },
+   {
+    "term": "Beerenauslese",
+    "min_natural_alcohol": 17.7,
+    "min_must_weight": {
+     "value": 125,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.2.4. Beerenauslese Alle Rebsorten 17,7 125°"
+   },
+   {
+    "term": "Trockenbeerenauslese",
+    "min_natural_alcohol": 21.5,
+    "min_must_weight": {
+     "value": 150,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.2.5. Trockenbeerenauslese Alle Rebsorten 21,5 150°"
+   },
+   {
+    "term": "Eiswein",
+    "min_natural_alcohol": 17.7,
+    "min_must_weight": {
+     "value": 125,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.2.6. Eiswein Alle Rebsorten 17,7 125°"
+   }
+  ],
+  "notes": "Qualitätswein minimum is 7.0 %vol / 57 °Oe for white varieties, other reds and other Weißherbst/rosé; Spätburgunder red needs 8.4/66 and Spätburgunder Weißherbst/rosé 7.8/62. Auslese white: Riesling 13.0/95, other whites 13.8/100 (lowest entered). Sekt b.A., Winzersekt and Qualitätsperlwein minima mirror Qualitätswein (not a rung). Prädikatsweine may not be enriched; Qualitätswein enrichment up to 15 %vol total. Max yield 100 hl/ha."
+ },
+ {
+  "id": "de-mittelrhein",
+  "wines": [
+   {
+    "name": "Weißweine",
+    "name_en": "White",
+    "colour": "white",
+    "kind": "still",
+    "appearance": null,
+    "nose": "intense primary fruit aromas, from green and yellow apple through citrus, grapefruit, peach and apricot, developing particular secondary aromas with age, including honey and petrol notes",
+    "palate": "minerality and a well-integrated acid structure",
+    "src": "Weißweine vom Mittelrhein überzeugen mit Mineralität und einer gut eingebundenen Säurestruktur. Typisch sind intensive Primärfruchtaromen, die in der Alterung besondere Sekundäraromen ausprägen. Die Struktur der primären Fruchtaromen reicht von grünem und gelbem Apfel, über Citrusaromen,"
+   },
+   {
+    "name": "Roséwein",
+    "name_en": "Rosé",
+    "colour": "rose",
+    "kind": "still",
+    "appearance": "light to pale red; pressed light from red varieties",
+    "nose": null,
+    "palate": "differs from the red through its fresh, lighter style and lower tannin content",
+    "src": "Der Roséwein wird aus roten Rebsorten hell gekeltert. Er ist von heller bis blassroter Farbe. Er unterscheidet sich vom Rotwein durch seine frische, leichtere Art und seinen geringeren Tanningehalt."
+   },
+   {
+    "name": "Rotweine",
+    "name_en": "Red",
+    "colour": "red",
+    "kind": "still",
+    "appearance": null,
+    "nose": "fruit aromas ranging from red fruits to blackberry",
+    "palate": "range from fresh, fine and fruity to structured, full-bodied wines",
+    "src": "Bei den Rotweinen liegt die Spannbreite zwischen frischen, feinen, fruchtigen bis zu struktur- und körperreichen Weinen. Die Ausprägung der Fruchtaromen reicht von roten Früchten bis zu Brombeere."
+   }
+  ],
+  "summary": "Whites lead, with minerality, well-integrated acidity and intense fruit from apple and citrus to peach and apricot, gaining honey and petrol notes with age. Reds run from fresh and fruity to structured and full-bodied; rosés are fresh, lighter and less tannic.",
+  "pairings": [],
+  "shares": [],
+  "ladder": [
+   {
+    "term": "Qualitätswein",
+    "min_natural_alcohol": 6.7,
+    "min_must_weight": {
+     "value": 55,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.1. Qualitätswein Rebsorte Riesling 6,7 % vol (55 °Öchsle) Rebsorte Dornfelder 8,8 % vol (68 °Öchsle) alle übrigen Rebsorten 7,5 % vol (60 °Öchsle)"
+   },
+   {
+    "term": "Kabinett (white)",
+    "min_natural_alcohol": 10.0,
+    "min_must_weight": {
+     "value": 76,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.2.1. Kabinett alle Weißweinsorten 10,0 % vol (76 °Öchsle)"
+   },
+   {
+    "term": "Kabinett (red)",
+    "min_natural_alcohol": 10.6,
+    "min_must_weight": {
+     "value": 80,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.2.1. Kabinett alle Weißweinsorten 10,0 % vol (76 °Öchsle) alle Rotweinsorten 10,6 % vol (80 °Öchsle)"
+   },
+   {
+    "term": "Spätlese (white)",
+    "min_natural_alcohol": 10.6,
+    "min_must_weight": {
+     "value": 80,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.2.2. Spätlese Rebsorte Riesling 10,6 % vol (80 °Öchsle) alle übrigen Weißweinsorten 11,4 % vol (85 °Öchsle)"
+   },
+   {
+    "term": "Spätlese (red)",
+    "min_natural_alcohol": 11.7,
+    "min_must_weight": {
+     "value": 87,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.2.2. Spätlese Rebsorte Riesling 10,6 % vol (80 °Öchsle) alle übrigen Weißweinsorten 11,4 % vol (85 °Öchsle) alle Rotweinsorten 11,7 % vol (87 °Öchsle)"
+   },
+   {
+    "term": "Auslese",
+    "min_natural_alcohol": 11.9,
+    "min_must_weight": {
+     "value": 88,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.2.3. Auslese Rebsorte Riesling 11,9 % vol (88 °Öchsle) alle übrigen Rebsorten 12,7 % vol (93 °Öchsle)"
+   },
+   {
+    "term": "Beerenauslese",
+    "min_natural_alcohol": 15.3,
+    "min_must_weight": {
+     "value": 110,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.2.4. Beerenauslese alle Rebsorten 15,3 % vol (110 °Öchsle)"
+   },
+   {
+    "term": "Trockenbeerenauslese",
+    "min_natural_alcohol": 21.5,
+    "min_must_weight": {
+     "value": 150,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.2.5. Trockenbeerenauslese alle Rebsorten 21,5 % vol (150 °Öchsle)"
+   },
+   {
+    "term": "Eiswein",
+    "min_natural_alcohol": 15.3,
+    "min_must_weight": {
+     "value": 110,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.2.6. Eiswein alle Rebsorten 15,3 % vol (110 °Öchsle)"
+   }
+  ],
+  "notes": "Ladder uses the Rheinland-Pfalz minima (5.1); lowest variety value entered (Riesling lower; Dornfelder Qualitätswein 8.8/68; other varieties higher). A separate Nordrhein-Westfalen table (5.2) gives Qualitätswein Riesling 7.0 %vol/57 °Oe, others 7.5/60, Kabinett Riesling 9.1/70; the rest is cut off. Minimum actual ('vorhandener') alcohol 7.0 %vol Qualitätswein, 5.5 %vol Beerenauslese/Trockenbeerenauslese/Eiswein (not entered as total). Sekt b.A./Winzersekt minima (Riesling 6.1/51, others 7.0/57) not a rung."
+ },
+ {
+  "id": "de-mosel",
+  "wines": [
+   {
+    "name": "Weine der Mosel",
+    "name_en": "All wines",
+    "colour": null,
+    "kind": null,
+    "appearance": null,
+    "nose": "variety-typical, intense fruit and ripeness aromas, from vegetal to fruity or spicy and floral, through to honeyed and exotic in the nobly sweet specialities",
+    "palate": "delicate to rich taste profile with a fine acid structure and natural minerality",
+    "src": "Die Weine weisen rebsortentypische, intensive Frucht- und Reifearomen von pflanzlichen bis fruchtigen oder würzigen, blumigen Aromen bis hin zu honigartigen und exotischen Ausprägungen bei edelsüßen Spezialitäten auf. Sie zeigen ein feingliedriges bis gehaltvolles Geschmacksbild mit feiner"
+   }
+  ],
+  "summary": "Mainly whites, with intense varietal fruit and ripeness aromas from vegetal, fruity, spicy and floral to honeyed and exotic in nobly sweet wines; delicate to rich on the palate, with fine acidity and natural minerality.",
+  "pairings": [],
+  "shares": [],
+  "ladder": [
+   {
+    "term": "Qualitätswein",
+    "min_natural_alcohol": 6.7,
+    "min_must_weight": {
+     "value": 55,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.1. Qualitätswein Rebsorten Elbling und Riesling 6,7%vol / (55° Öchsle) Rebsorte Müller Thurgau, 7,2%vol / (58° Öchsle) Rebsorte Dornfelder 8,8%vol / (68° Öchsle) alle übrigen Rebsorten 7,5%vol / (60° Öchsle)"
+   },
+   {
+    "term": "Kabinett",
+    "min_natural_alcohol": 9.1,
+    "min_must_weight": {
+     "value": 70,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.2.1. Kabinett Rebsorte Elbling 9,1%vol / (70° Öchsle) alle übrigen Rebsorten 9,5%vol / (73° Öchsle)"
+   },
+   {
+    "term": "Spätlese",
+    "min_natural_alcohol": 10.6,
+    "min_must_weight": {
+     "value": 80,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.2.2. Spätlese Rebsorten Elbling, Müller-Thurgau und Riesling 10,6%vol / (80° Öchsle) alle übrigen Weißweinsorten 11,4%vol / (85° Öchsle) alle Rotweinsorten 10,6%vol / (80° Öchsle)"
+   },
+   {
+    "term": "Auslese",
+    "min_natural_alcohol": 11.9,
+    "min_must_weight": {
+     "value": 88,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.2.3. Auslese Rebsorten Elbling, Müller-Thurgau und Riesling 11,9%vol / (88° Öchsle) alle übrigen Weißweinsorten 12,7%vol / (93° Öchsle) alle Rotweinsorten 11,9%vol / (88° Öchsle)"
+   },
+   {
+    "term": "Beerenauslese",
+    "min_natural_alcohol": 15.3,
+    "min_must_weight": {
+     "value": 110,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.2.4. Beerenauslese alle Rebsorten 15,3%vol / (110° Öchsle)"
+   },
+   {
+    "term": "Trockenbeerenauslese",
+    "min_natural_alcohol": 21.5,
+    "min_must_weight": {
+     "value": 150,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.2.5. Trockenbeerenauslese alle Rebsorten 21,5%vol / (150° Öchsle)"
+   },
+   {
+    "term": "Eiswein",
+    "min_natural_alcohol": 15.3,
+    "min_must_weight": {
+     "value": 110,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.2.6. Eiswein alle Rebsorten 15,3%vol / (110° Öchsle)"
+   }
+  ],
+  "notes": "Minima are those stated for vineyards in Rheinland-Pfalz; lowest variety value entered (Elbling/Riesling; Müller-Thurgau 7.2/58, Dornfelder 8.8/68, others 7.5/60 for Qualitätswein; Kabinett others 9.5/73; Spätlese other whites 11.4/85; Auslese other whites 12.7/93). Minimum actual ('vorhandener') alcohol 7.0 %vol Qualitätswein, 5.5 %vol Beerenauslese etc. (not entered as total). Sekt b.A./Winzersekt minima (Elbling, Riesling 6.1/51; others 7.0/57) not a rung."
+ },
+ {
+  "id": "de-nahe",
+  "wines": [
+   {
+    "name": "Weißweine",
+    "name_en": "White",
+    "colour": "white",
+    "kind": "still",
+    "appearance": null,
+    "nose": "by soil: peach-apricot nuances (Devonian) to yellow apple, often with a spicy-herbal note (dark calcareous claystone, lower Rotliegend); green apple, citrus and gooseberry (light sandstone); apricot, honeydew melon, mango to dried fruit (upper Rotliegend); a delicate scent of lemon, grapefruit and yellow apple (sand and gravel)",
+    "palate": "marked fruit acidity (Devonian); hearty fruit acidity (light sandstone); lighter, filigree wines from sand and gravel",
+    "src": "Die Weißweine der Nahe haben Pfirsich-Aprikosen-Nuancen mit markanten Fruchtsäuren (Devon) bis hin zum gelben Apfel (dunkler kalkhaltiger Tongestein-unteres Rotliegend) mit oft würziger-kräutiger Note. Die Weine dessen Reben auf hellen Sandstein stehen haben deutliche Primäraromen nach grünen"
+   },
+   {
+    "name": "Roséwein",
+    "name_en": "Rosé",
+    "colour": "rose",
+    "kind": "still",
+    "appearance": "light to pale red; pressed light from red varieties",
+    "nose": null,
+    "palate": "differs from the red through its fresh, less alcoholic style and lower tannin content",
+    "src": "Der Roséwein wird aus roten Rebsorten hell gekeltert. Er ist von heller bis blassroter Farbe. Er unterscheidet sich vom Rotwein durch seine frische, weniger alkoholreiche Art und seinen geringeren Taningehalt."
+   },
+   {
+    "name": "Rotweine",
+    "name_en": "Red",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "light to dark red",
+    "nose": "fruit aromas reminiscent of cherry, dried fruit and blueberries",
+    "palate": null,
+    "src": "Die Rotweine der Nahe sind in der Farbe hell- bis dunkelrot. Die Fruchtaromen erinnern an Kirsche, Trockenfrüchte und Blaubeeren."
+   }
+  ],
+  "summary": "Mainly whites whose fruit follows the soil: peach and apricot or yellow apple with spicy-herbal notes, green apple, citrus and gooseberry with lively acidity, or riper apricot and mango; reds are light to dark red with cherry, dried fruit and blueberry; rosés fresh.",
+  "pairings": [],
+  "shares": [],
+  "ladder": [
+   {
+    "term": "Qualitätswein",
+    "min_natural_alcohol": 7.0,
+    "min_must_weight": {
+     "value": 57,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.1.Qualitätswein Rebsorte Riesling 7,0%vol / (57° Öchsle) Rebsorte Dornfelder 8,8%vol / (68° Öchsle) alle übrigen Rebsorten 7,5%vol / (60° Öchsle)"
+   },
+   {
+    "term": "Kabinett",
+    "min_natural_alcohol": 9.5,
+    "min_must_weight": {
+     "value": 73,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.2.1. Kabinett alle Rebsorten 9,5%vol / (73° Öchsle)"
+   },
+   {
+    "term": "Spätlese (white)",
+    "min_natural_alcohol": 10.3,
+    "min_must_weight": {
+     "value": 78,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.2.2. Spätlese Rebsorte Riesling 10,3%vol / (78° Öchsle) Rebsorten Müller-Thurgau und Silvaner 10,9%vol / (82° Öchsle) alle übrigen Weißweinsorten 11,7%vol / (87° Öchsle)"
+   },
+   {
+    "term": "Spätlese (red)",
+    "min_natural_alcohol": 10.9,
+    "min_must_weight": {
+     "value": 82,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.2.2. Spätlese Rebsorte Riesling 10,3%vol / (78° Öchsle) Rebsorten Müller-Thurgau und Silvaner 10,9%vol / (82° Öchsle) alle übrigen Weißweinsorten 11,7%vol / (87° Öchsle) alle Rotweinsorten 10,9%vol / (82° Öchsle)"
+   },
+   {
+    "term": "Auslese (white)",
+    "min_natural_alcohol": 11.4,
+    "min_must_weight": {
+     "value": 85,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.2.3. Auslese Rebsorte, Riesling 11,4%vol / (85° Öchsle) Rebsorten Müller-Thurgau und Silvaner 12,5%vol / (92° Öchsle) alle übrigen Weißweinsorten 13,0%vol / (95° Öchsle)"
+   },
+   {
+    "term": "Auslese (red)",
+    "min_natural_alcohol": 12.5,
+    "min_must_weight": {
+     "value": 92,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.2.3. Auslese Rebsorte, Riesling 11,4%vol / (85° Öchsle) Rebsorten Müller-Thurgau und Silvaner 12,5%vol / (92° Öchsle) alle übrigen Weißweinsorten 13,0%vol / (95° Öchsle) alle Rotweinsorten 12,5%vol / (92° Öchsle)"
+   },
+   {
+    "term": "Beerenauslese",
+    "min_natural_alcohol": 16.9,
+    "min_must_weight": {
+     "value": 120,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.2.4. Beerenauslese alle Rebsorten 16,9%vol / (120° Öchsle)"
+   },
+   {
+    "term": "Trockenbeerenauslese",
+    "min_natural_alcohol": 21.5,
+    "min_must_weight": {
+     "value": 150,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.2.5. Trockenbeerenauslese alle Rebsorten 21,5%vol / (150° Öchsle)"
+   },
+   {
+    "term": "Eiswein",
+    "min_natural_alcohol": 16.9,
+    "min_must_weight": {
+     "value": 120,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.2.6. Eiswein alle Rebsorten 16,9%vol / (120° Öchsle)"
+   }
+  ],
+  "notes": "White rungs use the lowest value (Riesling); Müller-Thurgau/Silvaner and other whites need more (see src). Qualitätswein: Riesling 7.0/57, Dornfelder 8.8/68, others 7.5/60. White-wine tasting src truncated at 300 characters; the upper Rotliegend and sand/gravel descriptors come from the following sentences. Minimum actual ('vorhandener') alcohol 7.0 %vol Qualitätswein, 5.5 %vol Beerenauslese etc. (not entered as total). Sekt b.A./Winzersekt 7.0/57 not a rung. Max yield 105 hl/ha."
+ },
+ {
+  "id": "de-pfalz",
+  "wines": [
+   {
+    "name": "Weißweine",
+    "name_en": "White",
+    "colour": "white",
+    "kind": "still",
+    "appearance": null,
+    "nose": "clear fruit emphasis with dominant apple, peach, muscat and rose scent, and exotic aromas such as grapefruit, pineapple or passion fruit",
+    "palate": "balanced acid-sweetness balance giving tension and liveliness; fuller body which, with moderate acidity, suits a dry style",
+    "src": "Bei Weißweinen nimmt man eine deutliche Fruchtbetonung mit den vorherrschenden Attributen Apfel, Pfirsich, Muskat- und Rosenduft sowie exotische Aromen wie Grapefruit, Ananas oder Maracuja wahr. Am Gaumen verleiht eine ausgewogene Säure-Süße Balance den Weinen sowohl Spannung als auch Lebendigkeit."
+   },
+   {
+    "name": "Rotweine",
+    "name_en": "Red",
+    "colour": "red",
+    "kind": "still",
+    "appearance": null,
+    "nose": "depending on variety, fruit aromas of cherries, strawberries, blackberries, cassis and elder",
+    "palate": "full-bodied, with mild acidity; soft but pronounced tannins give structure and persistence",
+    "src": "Die Rotweine sind je nach Rebsorte von den Fruchtaromen Kirschen, Erdbeeren, Brombeeren, Cassis und Holunder geprägt. Die körperbetonten Weine zeichnen sich durch eine milde Säure aus und weiche, aber betonte Gerbstoffe verleihen den Weinen Struktur und Nachhaltigkeit."
+   },
+   {
+    "name": "Roséwein",
+    "name_en": "Rosé",
+    "colour": "rose",
+    "kind": "still",
+    "appearance": "light to pale red; pressed light from red varieties",
+    "nose": null,
+    "palate": "differs from the red through its fresh, less alcoholic style and lower tannin content",
+    "src": "Der Roséwein wird aus roten Rebsorten hell gekeltert. Er ist von heller bis blassroter Farbe. Er unterscheidet sich vom Rotwein durch seine frische, weniger alkoholartige Art und seinen geringeren Tanningehalt."
+   }
+  ],
+  "summary": "Whites (60%) are fruit-driven, with apple, peach, muscat, rose and exotic notes, lively acid-sweetness balance and a fuller body suited to dry styles; reds are full-bodied with cherry to cassis fruit, mild acidity and soft but firm tannins; rosés fresh and lighter.",
+  "pairings": [],
+  "shares": [],
+  "ladder": [
+   {
+    "term": "Qualitätswein",
+    "min_natural_alcohol": 7.5,
+    "min_must_weight": {
+     "value": 60,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.1. Qualitätswein Rebsorte Morio-Muskat, Portugieser und Rieling 7,5%vol / (60° Öchsle) Rebsorte Dornfelder 8,8%vol / (68° Öchsle) alle übrigen Rebsorten 7,8%vol / (62° Öchsle)"
+   },
+   {
+    "term": "Kabinett",
+    "min_natural_alcohol": 9.5,
+    "min_must_weight": {
+     "value": 73,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.2.1. Kabinett Rebsorten Müller-Thurgau, Riesling und Silvaner 9,5%vol / (73° Öchsle) alle übrigen Rebsorten 10,0%vol / (76° Öchsle)"
+   },
+   {
+    "term": "Spätlese",
+    "min_natural_alcohol": 11.4,
+    "min_must_weight": {
+     "value": 85,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.2.2. Spätlese Rebsorte, Riesling 11,4%vol / (85° Öchsle) alle übrigen Rebsorten 12,2%vol / (90° Öchsle)"
+   },
+   {
+    "term": "Auslese",
+    "min_natural_alcohol": 12.5,
+    "min_must_weight": {
+     "value": 92,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.2.3. Auslese Rebsorte Riesling 12,5%vol / (92° Öchsle) alle übrigen Rebsorten 13,8%vol / (100° Öchsle)"
+   },
+   {
+    "term": "Beerenauslese",
+    "min_natural_alcohol": 16.9,
+    "min_must_weight": {
+     "value": 120,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.2.4. Beerenauslese alle Rebsorten 16,9%vol / (120° Öchsle)"
+   },
+   {
+    "term": "Trockenbeerenauslese",
+    "min_natural_alcohol": 21.5,
+    "min_must_weight": {
+     "value": 150,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.2.5. Trockenbeerenauslese alle Rebsorten 21,5%vol / (150° Öchsle)"
+   },
+   {
+    "term": "Eiswein",
+    "min_natural_alcohol": 16.9,
+    "min_must_weight": {
+     "value": 120,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.2.6. Eiswein alle Rebsorten 16,9%vol / (120° Öchsle)"
+   }
+  ],
+  "notes": "Lowest variety value entered per level (Morio-Muskat/Portugieser/Riesling for Qualitätswein; Müller-Thurgau/Riesling/Silvaner for Kabinett; Riesling for Spätlese and Auslese); Dornfelder Qualitätswein 8.8/68, other varieties higher (see src). Text writes 'Rieling' for Riesling. Minimum actual ('vorhandener') alcohol 7.0 %vol Qualitätswein, 5.5 %vol Beerenauslese etc. (not entered as total). Sekt b.A./Winzersekt 7.0/57 not a rung. Pfalz wines may also be used for Crémant."
+ },
+ {
+  "id": "de-rheingau",
+  "wines": [
+   {
+    "name": "Weißweine",
+    "name_en": "White",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "light green to yellowish hues",
+    "nose": "often peach, apricot or citrus aromas",
+    "palate": null,
+    "src": "Weißweine zeigen hellgrüne bis gelbliche Farbtöne und weisen oft Pfirsich-, Aprikosen- oder Zitrusaromen auf."
+   },
+   {
+    "name": "Rotweine",
+    "name_en": "Red",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "light to dark red",
+    "nose": "cherry aromas or aromas of dark berry fruits",
+    "palate": null,
+    "src": "Rotweine sind von hell- bis dunkelroter Farbe und werden durch Kirscharomen oder den Aromen dunkler Beerenfrüchte geprägt."
+   },
+   {
+    "name": "Weißherbste und Roséweine",
+    "name_en": "Weißherbst and rosé",
+    "colour": "rose",
+    "kind": "still",
+    "appearance": "light to pale red",
+    "nose": "aromas mostly reminiscent of reddish berry fruits",
+    "palate": null,
+    "src": "Weißherbste und Roséweine sind von heller bis blassroter Farbe, ihre Aromen erinnern meist an rötliche Beerenfrüchte."
+   }
+  ],
+  "summary": "Wines that reflect site and grower: light green to yellowish whites with peach, apricot or citrus, light to dark reds with cherry or dark berry fruit, pale red rosés with red berry notes; aromatic and mineral intensity varies by site and variety.",
+  "pairings": [],
+  "shares": [],
+  "ladder": [
+   {
+    "term": "Qualitätswein (white)",
+    "min_natural_alcohol": 7.0,
+    "min_must_weight": {
+     "value": 57,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.1. Qualitätswein Weißweinsorten 7,0 57°"
+   },
+   {
+    "term": "Qualitätswein (red, Weißherbst, rosé)",
+    "min_natural_alcohol": 7.8,
+    "min_must_weight": {
+     "value": 62,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.1. Qualitätswein Weißweinsorten 7,0 57° Rotweinsorten: Spätburgunder Rotwein 8,4 66° Sonstige Sorten Rotwein 7,8 62° Weißherbst, Rosé 7,8 62°"
+   },
+   {
+    "term": "Kabinett (white)",
+    "min_natural_alcohol": 9.8,
+    "min_must_weight": {
+     "value": 75,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.2.1. Kabinett Weißweinsorten 9,8 75°"
+   },
+   {
+    "term": "Kabinett (red)",
+    "min_natural_alcohol": 10.6,
+    "min_must_weight": {
+     "value": 80,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.2.1. Kabinett Weißweinsorten 9,8 75° Rotweinsorten 10,6 80°"
+   },
+   {
+    "term": "Spätlese (white, Weißherbst, rosé)",
+    "min_natural_alcohol": 11.4,
+    "min_must_weight": {
+     "value": 85,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.2.2. Spätlese Weißweinsorten 11,4 85° Rotweinsorten 12,2 90° Weißherbst, Rosé 11,4 85°"
+   },
+   {
+    "term": "Spätlese (red)",
+    "min_natural_alcohol": 12.2,
+    "min_must_weight": {
+     "value": 90,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.2.2. Spätlese Weißweinsorten 11,4 85° Rotweinsorten 12,2 90°"
+   },
+   {
+    "term": "Auslese (white)",
+    "min_natural_alcohol": 13.0,
+    "min_must_weight": {
+     "value": 95,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.2.3. Auslese Weißweinsorten: Riesling 13,0 95° Sonstige 13,8 100°"
+   },
+   {
+    "term": "Auslese (red)",
+    "min_natural_alcohol": 14.5,
+    "min_must_weight": {
+     "value": 105,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.2.3. Auslese Weißweinsorten: Riesling 13,0 95° Sonstige 13,8 100° Rotweinsorten 14,5 105°"
+   },
+   {
+    "term": "Auslese (Weißherbst, rosé)",
+    "min_natural_alcohol": 13.8,
+    "min_must_weight": {
+     "value": 100,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.2.3. Auslese Weißweinsorten: Riesling 13,0 95° Sonstige 13,8 100° Rotweinsorten 14,5 105° Weißherbst, Rosé 13,8 100°"
+   },
+   {
+    "term": "Beerenauslese",
+    "min_natural_alcohol": 17.7,
+    "min_must_weight": {
+     "value": 125,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.2.4. Beerenauslese Alle Rebsorten 17,7 125°"
+   },
+   {
+    "term": "Trockenbeerenauslese",
+    "min_natural_alcohol": 21.5,
+    "min_must_weight": {
+     "value": 150,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.2.5. Trockenbeerenauslese Alle Rebsorten 21,5 150°"
+   },
+   {
+    "term": "Eiswein",
+    "min_natural_alcohol": 17.7,
+    "min_must_weight": {
+     "value": 125,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.2.6. Eiswein Alle Rebsorten 17,7 125°"
+   }
+  ],
+  "notes": "Qualitätswein red: Spätburgunder 8.4/66, other reds 7.8/62 (lowest entered). Auslese white: Riesling 13.0/95, others 13.8/100 (lowest entered). Tasting text is identical to Hessische Bergstraße. Sekt b.A./Winzersekt/Qualitätsperlwein minima mirror Qualitätswein (not a rung). Prädikatsweine may not be enriched; Qualitätswein enrichment up to 15 %vol total. Max yield 100 hl/ha."
+ },
+ {
+  "id": "de-rheinhessen",
+  "wines": [
+   {
+    "name": "Weißweine",
+    "name_en": "White",
+    "colour": "white",
+    "kind": "still",
+    "appearance": null,
+    "nose": "clear fruit notes of apple, peach and grapefruit, and exotic aromas such as passion fruit and pineapple; in special cases muscat and rose scent",
+    "palate": "modern, balanced acid-sweetness balance that makes them lively; over 50% made dry or medium-dry",
+    "src": "Bei Weißweinen: liegen deutliche Fruchtnoten vor nach Apfel, Pfirsich, Grapefruit, sowie exotische Aromen wie Maracuja und Ananas, in besonderen Fällen Muskat- und Rosenduft. Die moderne ausgewogene Säure-Süße Balance der Weine macht sie lebendig und hat ihren Erfolg begründet. Aufgrund dieser"
+   },
+   {
+    "name": "Rotweine",
+    "name_en": "Red",
+    "colour": "red",
+    "kind": "still",
+    "appearance": null,
+    "nose": "depending on variety, fruit aromas of cassis, blackberries, cherries and strawberry",
+    "palate": "full-bodied, mostly soft acid structure but a defining tannin structure that calls for a certain maturation time",
+    "src": "Die Rotweine aus Rheinhessen sind je nach Rebsorte von den Fruchtaromen Cassis, Brombeeren, Kirschen und Erdbeere geprägt. Die körperreichen Weine haben meist eine weiche Säurestruktur, aber eine prägende Tanninstruktur, die für diese Weine eine gewisse Reifezeit verlangt."
+   },
+   {
+    "name": "Roséwein",
+    "name_en": "Rosé",
+    "colour": "rose",
+    "kind": "still",
+    "appearance": "light to pale red; pressed light from red varieties",
+    "nose": null,
+    "palate": "differs from the red through its fresh, less alcoholic style and lower tannin content",
+    "src": "Der Roséwein aus Rheinhessen wird aus roten Rebsorten hell gekeltert. Er ist von heller bis blassroter Farbe. Er unterscheidet sich vom Rotwein durch seine frische, weniger alkoholartige Art und seinen geringeren Tanningehalt."
+   }
+  ],
+  "summary": "Whites (69%) show apple, peach, grapefruit and exotic fruit, sometimes muscat and rose, with a lively acid-sweetness balance, mostly dry or medium-dry; reds are full-bodied with cassis, blackberry, cherry and strawberry and tannins needing some maturation; rosés fresh and lighter.",
+  "pairings": [],
+  "shares": [],
+  "ladder": [
+   {
+    "term": "Qualitätswein",
+    "min_natural_alcohol": 7.5,
+    "min_must_weight": {
+     "value": 60,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.1. Qualitätswein Rebsorten Morio-Muskat, Portugieser und Riesling 7,5%vol / (60° Öchsle) Rebsorte Dornfelder 8,8%vol / (68° Öchsle) alle übrigen Rebsorten 7,8%vol / (62° Öchsle)"
+   },
+   {
+    "term": "Kabinett",
+    "min_natural_alcohol": 9.5,
+    "min_must_weight": {
+     "value": 73,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.2.1. Kabinett Rebsorten Müller-Thurgau, Riesling und Silvaner 9,5%vol / (73° Öchsle) alle übrigen Rotweinsorten 10,0%vol / (76° Öchsle)"
+   },
+   {
+    "term": "Spätlese",
+    "min_natural_alcohol": 11.4,
+    "min_must_weight": {
+     "value": 85,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.2.2. Spätlese Rebsorten Riesling und Silvaner 11,4%vol / (85° Öchsle) alle übrigen Rebsorten 12,2%vol / (90° Öchsle)"
+   },
+   {
+    "term": "Auslese",
+    "min_natural_alcohol": 12.5,
+    "min_must_weight": {
+     "value": 92,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.2.3. Auslese Rebsorte Riesling 12,5%vol / (92° Öchsle) Rebsorte Silvaner 13,0%vol / (95° Öchsle) alle übrigen Rebsorten 13,8%vol / (100° Öchsle)"
+   },
+   {
+    "term": "Beerenauslese",
+    "min_natural_alcohol": 16.9,
+    "min_must_weight": {
+     "value": 120,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.2.4. Beerenauslese alle Rebsorten 16,9%vol / (120° Öchsle)"
+   },
+   {
+    "term": "Trockenbeerenauslese",
+    "min_natural_alcohol": 21.5,
+    "min_must_weight": {
+     "value": 150,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.2.5. Trockenbeerenauslese alle Rebsorten 21,5%vol / (150° Öchsle)"
+   },
+   {
+    "term": "Eiswein",
+    "min_natural_alcohol": 16.9,
+    "min_must_weight": {
+     "value": 120,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "5.1.2.6. Eiswein alle Rebsorten 16,9%vol / (120° Öchsle)"
+   }
+  ],
+  "notes": "Lowest variety value entered per level (see src); Dornfelder Qualitätswein 8.8/68. Kabinett second line reads 'alle übrigen Rotweinsorten 10,0%vol (76°)' as written, so other white varieties are not explicitly covered. Minimum actual ('vorhandener') alcohol 7.0 %vol Qualitätswein, 5.5 %vol Beerenauslese etc. (not entered as total). Sekt b.A./Winzersekt 7.0/57 not a rung. Rheinhessen wines may also be used for Crémant."
+ },
+ {
+  "id": "de-saale-unstrut",
+  "wines": [],
+  "summary": null,
+  "pairings": [],
+  "shares": [
+   {
+    "wine": "all wines",
+    "grapes": [
+     {
+      "name": "Weißer Riesling",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Müller Thurgau",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Blauer Spätburgunder",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Dornfelder",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Grüner Silvaner",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Ruländer",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Blauer Portugieser",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Weißer Burgunder",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Kerner",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Blauer Trollinger",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Schwarzriesling",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Blauer Limberger",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Regent",
+      "min": null,
+      "max": null,
+      "role": null
+     },
+     {
+      "name": "Gutedel",
+      "min": null,
+      "max": null,
+      "role": null
+     }
+    ],
+    "others": "the list also names many further authorised varieties; no shares are stated",
+    "basis": null,
+    "src": "* 14 Gutedel (MAIN) * 13 Regent (MAIN) * 12 Blauer Limberger (MAIN) * 11 Schwarzriesling (MAIN) * 10 Blauer Trollinger (MAIN) * 09 Kerner (MAIN) * 08 Weißer Burgunder (MAIN) * 07 Blauer Portugieser (MAIN) * 06 Ruländer (MAIN) * 05 Grüner Silvaner (MAIN) * 04 Dornfelder (MAIN) * 03 Blauer"
+   }
+  ],
+  "ladder": [
+   {
+    "term": "Qualitätswein",
+    "min_natural_alcohol": 6.7,
+    "min_must_weight": {
+     "value": 55,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Qualitätswein weist einen natürlichen Mindestalkoholgehalt von 6,7 bzw. 7,5 %vol (55 bzw. 60 °Oe)"
+   },
+   {
+    "term": "Prädikatswein",
+    "min_natural_alcohol": 9.8,
+    "min_must_weight": {
+     "value": 75,
+     "unit": "Oechsle"
+    },
+    "min_total_alcohol": null,
+    "min_ageing_months": null,
+    "wood_months": null,
+    "bottle_months": null,
+    "counted_from": null,
+    "release": null,
+    "src": "Prädikatswein je nach Qualitätsstufe 9,8 %vol (75 °Oe) bis 21,5 %vol (150 °Oe)"
+   }
+  ],
+  "notes": "Tasting descriptions are only in the product specification, which is not included, so no wines or summary. Qualitätswein minimum is 6.7 or 7.5 %vol (55 or 60 °Oe), lowest entered. Prädikatswein ranges from 9.8 %vol (75 °Oe) to 21.5 %vol (150 °Oe) by level; individual Prädikat levels are not itemised. Sekt b.A./Winzersekt stated as at least 6.7 %vol (75 °Oe) - the two figures do not match each other; not entered. Shares list only the main varieties (marked MAIN), no percentages. Max yield 90 hl/ha."
+ },
+ {
+  "id": "de-sachsen",
+  "wines": [
+   {
+    "name": "Weine des Anbaugebiets (allgemein)",
+    "name_en": "All wines (general)",
+    "colour": null,
+    "kind": null,
+    "appearance": null,
+    "nose": "delicate, not too alcoholic, mineral, with fruity, harmonious acidity",
+    "palate": "delicate, not too alcoholic, mineral, with fruity, harmonious acidity",
+    "src": "Geruchlich und geschmacklich sind die Weine filigran, nicht zu alkoholreich und mineralisch geprägt mit einer fruchtigen und harmonischen Säure."
+   },
+   {
+    "name": "Weißwein",
+    "name_en": "White",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "light green to yellow",
+    "nose": null,
+    "palate": null,
+    "src": "Der Weißwein des Anbaugebiets hat hellgrüne bis gelbe Farbe."
+   },
+   {
+    "name": "Roséwein, Weißherbst, Rotling „Schieler“",
+    "name_en": "Rosé, Weißherbst and Rotling 'Schieler'",
+    "colour": "rose",
+    "kind": "still",
+    "appearance": "light to salmon red",
+    "nose": null,
+    "palate": "differ from the red through their fresh, lighter style and lower tannin content",
+    "src": "Diese Weine sind von hell- bis lachsroter Farbe. Sie unterscheiden sich vom Rotwein durch ihre frische, leichtere Art und ihren geringeren Tanningehalt."
+   },
+   {
+    "name": "Rotwein",
+    "name_en": "Red",
+    "colour": "red",
+    "kind": "still",
+    "appearance": "light to dark ruby red",
+    "nose": null,
+    "palate": null,
+    "src": "Der Rotwein des Anbaugebiets ist in der Farbe hell- bis dunkelrubinrot."
+   },
+   {
+    "name": "Blanc de Noir(s)",
+    "name_en": "Blanc de Noirs",
+    "colour": "white",
+    "kind": "still",
+    "appearance": "light green to yellow",
+    "nose": null,
+    "palate": null,
+    "src": "Ein Wein, der aus roten Trauben hellgekeltert wird („Blanc de Noir(s)“), hat eine hellgrüne bis gelbe Farbe."
+   }
+  ],
+  "summary": "Mostly whites, light green to yellow; on nose and palate the wines are delicate, not too alcoholic, mineral, with fruity, harmonious acidity. Reds are light to dark ruby; rosés, Weißherbst and the Rotling 'Schieler' are light to salmon red, fresh and lighter.",
+  "pairings": [],
+  "shares": [],
+  "ladder": [],
+  "notes": "Text is cut before the natural minimum alcohol section, so no ladder. Minimum actual ('vorhandener') alcohol 7 %vol for Qualitätswein, Kabinett, Spätlese, Auslese and 5.5 %vol for Beerenauslese, Trockenbeerenauslese, Eiswein (not entered as total). Weißherbst is a Qualitätswein rosé from a single variety and at least 95% light-pressed musts; Rotling 'Schieler' is a cuvée of red and white grapes or their mashes. The nose/palate sentence ('Geruchlich und geschmacklich') covers both, so it is entered in both fields of the general entry."
+ }
+]
