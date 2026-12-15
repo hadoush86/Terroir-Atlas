@@ -7,6 +7,14 @@ longer works). Extra terrain tiles are served from the second site https://hadou
 (repository hadoush86/Terroir-Atlas-Tiles). The newest section is first; older sections below are the record of the earlier
 sessions and are kept as they were written, so where they disagree, the newer section wins.
 
+
+## Map labels session (15 Dec): region names on the map, terrain-link fix (branch `claude/labels-terrain-fix`, not deployed)
+
+- **ta-v9-10 (deployed 15 Dec):** region names on the map; broad official areas first. Nesting is by official delimited area (`pipeline/src/area_nesting.py`). Details in `tests/phase5_report.md` ("Region names on the map"). It was built on ta-v9-9, so the effects were kept; the wine styles (ta-v9-11) were merged on top of it afterwards.
+- **Regression in ta-v9-10 and ta-v9-11:** 757 regions lost their 3D terrain link, because the data was rebuilt from a checkout without the second-site tiles. Fixed on the branch: `build_web.regions()` keeps links to tiles listed in `tile_sites.json`. **Ship this with the next release.**
+- **Test suite:** grape page title expectation fixed; second-site tiles are fetched in tests. Three styling checks still fail (dark-theme contrast of the "Vineyards" chip and "Rose markers"; profile panel overlap), left for the redesign session.
+- **Not done:** the French wine basins list (legifrance.gouv.fr is behind a Cloudflare bot challenge; faolex 403; franceagrimer 503).
+
 ## Second cloud session, part 5 (12 Dec, from about 17:40 UTC): grape pictures checked by eye
 
 Hadoush asked (17:36 UTC): confirm every grape photo was gone through, delete any generic illustrations, and where no

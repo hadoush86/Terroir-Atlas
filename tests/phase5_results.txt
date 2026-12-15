@@ -2,27 +2,27 @@ PASS [iphone-se] first run: the guided tour opens
 PASS [iphone-se] tour: 5 steps, then closes and is remembered
 PASS [iphone-se] tour does not reopen on the next visit
 PASS [iphone-se] globe: top bar and sheet do not overlap
-PASS [iphone-se] all 98 country pages load (98 ok)
+PASS [iphone-se] all 101 country pages load (101 ok)
 PASS [iphone-se] country: top bar and sheet do not overlap
-PASS [iphone-se] 21 random regions load (21 ok, 5 in 3D)
+PASS [iphone-se] 21 random regions load (21 ok, 11 in 3D)
 PASS [iphone-se] elevation profile: two taps draw a profile chart
-PASS [iphone-se] elevation profile panel does not overlap sheet or toolbar
-PASS [iphone-se] globe is drawn after leaving the 3D terrain for the filter page (mean brightness 203.8)
+FAIL [iphone-se] elevation profile panel does not overlap sheet or toolbar
+PASS [iphone-se] globe is drawn after leaving the 3D terrain for the filter page (mean brightness 128.1)
 PASS [iphone-se] filter controls stay inside the sheet (ok)
-PASS [iphone-se] filter grape=Nebbiolo narrows 3140 -> 120 and lists Barolo
+PASS [iphone-se] filter grape=Nebbiolo narrows 3679 -> 120 and lists Barolo
 PASS [iphone-se] + GDD Winkler II narrows to 23
 PASS [iphone-se] + New World gives 0 (Nebbiolo + Winkler II outside Europe)
 PASS [iphone-se] clear all filters restores the full count
 PASS [iphone-se] compare table shows 3 regions (3)
 PASS [iphone-se] compare table scrolls inside its own box (no page overflow)
-PASS [iphone-se] search "Cannonau" finds Grenache (top: Grenache | Doronadu | Rosonadu)
+PASS [iphone-se] search "Cannonau" finds Grenache (top: Grenache | Cannonau di Sardegna | Doronadu)
 PASS [iphone-se] search "Kekfrankos" finds Blaufränkisch (top: Blaufränkisch | Juhfark | Berbecel)
-PASS [iphone-se] search "Primitivo" finds Zinfandel (top: Zinfandel | Dolcetto | Primitivo di Manduria)
-PASS [iphone-se] search "Tinta Roriz" finds Tempranillo (top: Tempranillo | Peloursin | Mondeuse Noire)
+PASS [iphone-se] search "Primitivo" finds Zinfandel (top: Zinfandel | Primitivo di Manduria | Primitivo di Manduria Dolce Naturale)
+PASS [iphone-se] search "Tinta Roriz" finds Tempranillo (top: Tempranillo | Peloursin | Rojal tinta)
 PASS [iphone-se] search "Ugni Blanc" finds Trebbiano (top: Trebbiano | Macabeo | Douradinha)
 PASS [iphone-se] search "Spatburgunder" finds Pinot (top: Pinot noir | Pinot gris | Blaufränkisch)
-PASS [iphone-se] search "santorini" finds Santorini (top: Santorini | Aidani Mavro | Trebbiano)
-PASS [iphone-se] search "Uco Valley" finds Valle de Uco (top: Valle de Uco | Cango Valley | Devon Valley)
+PASS [iphone-se] search "santorini" finds Santorini (top: Santorini | Saorin | Aidani Mavro)
+PASS [iphone-se] search "Uco Valley" finds Valle de Uco (top: Valle de Uco | Cango Valley | Umpqua Valley)
 PASS [iphone-se] search "Leyda" finds Valle de Leyda (top: Valle de Leyda | Aidani Aspro)
 PASS [iphone-se] search "Khashmi" finds Saperavi Khashmi (top: Saperavi Khashmi | Vinenka)
 PASS [iphone-se] search "Dezaley" finds Dézaley (top: Dézaley | Dézaley-Marsens)
@@ -40,12 +40,12 @@ PASS [iphone-se] WCAG AA text contrast, light, on #/help (all pass)
 PASS [iphone-se] WCAG AA text contrast, light, on #/g/pinot-noir (all pass)
 PASS [iphone-se] Settings switches to dark appearance
 PASS [iphone-se] WCAG AA text contrast, dark, on #/ (all pass)
-PASS [iphone-se] WCAG AA text contrast, dark, on #/r/fr-champagne (all pass)
+FAIL [iphone-se] WCAG AA text contrast, dark, on #/r/fr-champagne (button "Vineyards" 1.11)
 PASS [iphone-se] WCAG AA text contrast, dark, on #/f (all pass)
-PASS [iphone-se] WCAG AA text contrast, dark, on #/help (all pass)
+FAIL [iphone-se] WCAG AA text contrast, dark, on #/help (b "Rose markers" 2.61)
 PASS [iphone-se] WCAG AA text contrast, dark, on #/g/pinot-noir (all pass)
 PASS [iphone-se] no console errors
 
-ALL PASSED
-sample: fr-beaune-premier-cru-les-seurey, it-colli-berici, fr-blagny-premier-cru-la-garenne-ou-sur-la-garenne, it-verdicchio-di-matelica, it-cagliari, fr-gers, ar-lujan-de-cuyo-doc, ar-paraje-altamira, cl-apalta, cl-secano-interior, ge-okami, ge-saperavi-khashmi, ch-dezaley, ch-fendant, md-tigheci, md-romanesti, br-vale-dos-vinhedos, br-campanha-gaucha, za-stellenbosch, za-hemel-en-aarde-ridge, za-greater-cape
-timing (s): {"iphone-se":46}
+3 FAILED
+sample: fr-alsace-grand-cru-kanzlerberg, it-lambrusco-mantovano, fr-alsace-grand-cru-schlossberg, rs-banatski-banat, it-eloro, fr-cotes-du-lot, ar-lujan-de-cuyo-doc, ar-paraje-altamira, cl-apalta, cl-secano-interior, ge-okami, ge-saperavi-khashmi, ch-dezaley, ch-fendant, md-tigheci, md-romanesti, br-vale-dos-vinhedos, br-campanha-gaucha, za-stellenbosch, za-hemel-en-aarde-ridge, za-greater-cape
+timing (s): {"iphone-se":51}

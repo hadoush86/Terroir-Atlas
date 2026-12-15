@@ -61,6 +61,16 @@ for (const [name, w, h] of VIEWPORTS) {
   // grape pictures are hot-linked from Wikimedia; serve a local stand-in so tests stay offline and deterministic
   const stand = await readFile(join(root, 'icons/icon-192.png'));
   await page.route('https://upload.wikimedia.org/**', r => r.fulfill({ contentType: 'image/png', body: stand }));
+  // tiles on the second Pages site (tools/tile_sites.py) are not in git; when this checkout lacks one, fetch it from there
+  const sites = JSON.parse(await readFile(join(root, 'data/web/tile_sites.json'), 'utf8'));
+  const remoteTiles = new Set(sites.remote || []);
+  await ctx.route(/\/data\/web\/tiles\/[^/]+\//, async r => {  // context level: also sees the service worker's fetches
+    const m = new URL(r.request().url()).pathname.match(/\/data\/web\/tiles\/([^/]+)\/(.+)$/);
+    const local = m && await readFile(join(root, 'data/web/tiles', m[1], 'meta.json')).then(() => true, () => false);
+    if (!m || local || !remoteTiles.has(m[1])) return r.continue();
+    const res = await fetch(sites.remote_base + m[1] + '/' + m[2]).catch(() => null);
+    return res && res.ok ? r.fulfill({ status: 200, contentType: res.headers.get('content-type') || 'application/octet-stream', body: Buffer.from(await res.arrayBuffer()) }) : r.fulfill({ status: 404 });
+  });
 
   await page.goto(base + 'index.html#/');
   await page.waitForFunction(() => window.__ta && document.querySelector('#sheet-body h1'), null, { timeout: 120000 });
@@ -183,7 +193,7 @@ for (const [name, w, h] of VIEWPORTS) {
   // ------------------------------------------------ guide and grape pictures
   await go('#/help', 'How to use');
   check(await page.locator('#sheet-body h2').count() >= 6, 'full guide (#/help) renders its sections');
-  await go('#/g/pinot-noir', 'pinot-noir');
+  await go('#/g/pinot-noir', 'Pinot noir');
   const fig = await page.evaluate(() => { const i = document.querySelector('figure.grape-pic img'); const c = document.querySelector('figure.grape-pic figcaption');
     return i && c ? { src: i.getAttribute('src'), alt: i.alt, cap: c.textContent } : null; });
   check(!!fig && fig.src.startsWith('https://upload.wikimedia.org/') && /CC|Public|CC0/.test(fig.cap) && fig.cap.includes('Wikimedia Commons') && fig.alt.length > 5,
