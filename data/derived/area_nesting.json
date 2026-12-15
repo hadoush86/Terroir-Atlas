@@ -1,0 +1,2417 @@
+{
+ "method": "Geographic nesting of official delimited areas (pipeline/src/area_nesting.py): >= 90% of the inner area inside a container of the same country and EU type that is >= 1.15x larger; smallest container kept. Not a legal parent/child relation.",
+ "nesting": {
+  "ar-valle-de-uco": {
+   "within": "ar-cuyo",
+   "share": 1.0
+  },
+  "at-carnuntum": {
+   "within": "at-niederosterreich",
+   "share": 1.0
+  },
+  "at-eisenberg": {
+   "within": "at-burgenland",
+   "share": 1.0
+  },
+  "at-kamptal": {
+   "within": "at-niederosterreich",
+   "share": 1.0
+  },
+  "at-kremstal": {
+   "within": "at-niederosterreich",
+   "share": 1.0
+  },
+  "at-leithaberg": {
+   "within": "at-burgenland",
+   "share": 1.0
+  },
+  "at-mittelburgenland": {
+   "within": "at-burgenland",
+   "share": 1.0
+  },
+  "at-neusiedlersee": {
+   "within": "at-burgenland",
+   "share": 1.0
+  },
+  "at-sudsteiermark": {
+   "within": "at-steiermark",
+   "share": 1.0
+  },
+  "at-thermenregion": {
+   "within": "at-niederosterreich",
+   "share": 1.0
+  },
+  "at-traisental": {
+   "within": "at-niederosterreich",
+   "share": 1.0
+  },
+  "at-vulkanland-steiermark": {
+   "within": "at-steiermark",
+   "share": 1.0
+  },
+  "at-wachau": {
+   "within": "at-niederosterreich",
+   "share": 1.0
+  },
+  "at-wagram": {
+   "within": "at-niederosterreich",
+   "share": 1.0
+  },
+  "at-weinviertel": {
+   "within": "at-niederosterreich",
+   "share": 1.0
+  },
+  "at-weststeiermark": {
+   "within": "at-steiermark",
+   "share": 1.0
+  },
+  "be-hagelandse-wijn": {
+   "within": "be-vlaamse-mousserende-kwaliteitswijn",
+   "share": 1.0
+  },
+  "be-haspengouwse-wijn": {
+   "within": "be-vlaamse-mousserende-kwaliteitswijn",
+   "share": 1.0
+  },
+  "be-heuvellandse-wijn": {
+   "within": "be-vlaamse-mousserende-kwaliteitswijn",
+   "share": 1.0
+  },
+  "bg-bolyarovo": {
+   "within": "bg-haskovo",
+   "share": 1.0
+  },
+  "bg-brestnik": {
+   "within": "bg-plovdiv",
+   "share": 1.0
+  },
+  "bg-dragoevo": {
+   "within": "bg-shumen",
+   "share": 1.0
+  },
+  "bg-evksinograd": {
+   "within": "bg-varna",
+   "share": 1.0
+  },
+  "bg-han-krum": {
+   "within": "bg-chernomorski-rayon",
+   "share": 1.0
+  },
+  "bg-harsovo": {
+   "within": "bg-dolinata-na-struma",
+   "share": 1.0
+  },
+  "bg-hisarya": {
+   "within": "bg-karlovo",
+   "share": 1.0
+  },
+  "bg-lozitsa": {
+   "within": "bg-pleven",
+   "share": 1.0
+  },
+  "bg-melnik": {
+   "within": "bg-dolinata-na-struma",
+   "share": 1.0
+  },
+  "bg-novi-pazar": {
+   "within": "bg-dragoevo",
+   "share": 1.0
+  },
+  "bg-novo-selo": {
+   "within": "bg-vidin",
+   "share": 1.0
+  },
+  "bg-oryahovitsa": {
+   "within": "bg-stara-zagora",
+   "share": 1.0
+  },
+  "bg-pavlikeni": {
+   "within": "bg-suhindol",
+   "share": 1.0
+  },
+  "bg-perushtitsa": {
+   "within": "bg-plovdiv",
+   "share": 1.0
+  },
+  "bg-pomorie": {
+   "within": "bg-yuzhno-chernomorie",
+   "share": 1.0
+  },
+  "bg-sakar": {
+   "within": "bg-lyubimets",
+   "share": 1.0
+  },
+  "bg-sandanski": {
+   "within": "bg-dolinata-na-struma",
+   "share": 1.0
+  },
+  "bg-shivachevo": {
+   "within": "bg-sliven",
+   "share": 1.0
+  },
+  "bg-shumen": {
+   "within": "bg-chernomorski-rayon",
+   "share": 1.0
+  },
+  "bg-slavyantsi": {
+   "within": "bg-sungurlare",
+   "share": 1.0
+  },
+  "bg-stambolovo": {
+   "within": "bg-lyubimets",
+   "share": 1.0
+  },
+  "bg-targovishte": {
+   "within": "bg-chernomorski-rayon",
+   "share": 1.0
+  },
+  "bg-varbitsa": {
+   "within": "bg-chernomorski-rayon",
+   "share": 1.0
+  },
+  "bg-varna": {
+   "within": "bg-chernomorski-rayon",
+   "share": 1.0
+  },
+  "bg-veliki-preslav": {
+   "within": "bg-chernomorski-rayon",
+   "share": 1.0
+  },
+  "cy-krasochoria-lemesou-afamis": {
+   "within": "cy-krasochoria-lemesou",
+   "share": 1.0
+  },
+  "cy-krasochoria-lemesou-laona": {
+   "within": "cy-krasochoria-lemesou",
+   "share": 1.0
+  },
+  "cz-litomericka": {
+   "within": "cz-cechy",
+   "share": 1.0
+  },
+  "cz-melnicka": {
+   "within": "cz-cechy",
+   "share": 1.0
+  },
+  "cz-mikulovska": {
+   "within": "cz-morava",
+   "share": 1.0
+  },
+  "cz-novosedelske-slamove-vino": {
+   "within": "cz-mikulovska",
+   "share": 1.0
+  },
+  "cz-slovacka": {
+   "within": "cz-morava",
+   "share": 0.998
+  },
+  "cz-sobes": {
+   "within": "cz-znojemska",
+   "share": 0.998
+  },
+  "cz-velkopavlovicka": {
+   "within": "cz-morava",
+   "share": 1.0
+  },
+  "cz-znojemska": {
+   "within": "cz-morava",
+   "share": 1.0
+  },
+  "cz-znojmo": {
+   "within": "cz-znojemska",
+   "share": 0.987
+  },
+  "de-burgstadter-berg": {
+   "within": "de-franken",
+   "share": 0.998
+  },
+  "de-monzinger-niederberg": {
+   "within": "de-nahe",
+   "share": 1.0
+  },
+  "de-uhlen-blaufusser-lay": {
+   "within": "de-uhlen-roth-lay",
+   "share": 0.997
+  },
+  "de-uhlen-laubach": {
+   "within": "de-uhlen-roth-lay",
+   "share": 0.997
+  },
+  "de-uhlen-roth-lay": {
+   "within": "de-mosel",
+   "share": 0.999
+  },
+  "de-wurzburger-stein-berg": {
+   "within": "de-franken",
+   "share": 1.0
+  },
+  "fr-ajaccio": {
+   "within": "fr-corse",
+   "share": 0.994
+  },
+  "fr-aloxe-corton": {
+   "within": "fr-bourgogne",
+   "share": 0.959
+  },
+  "fr-alsace-grand-cru-altenberg-de-bergbieten": {
+   "within": "fr-alsace",
+   "share": 0.981
+  },
+  "fr-alsace-grand-cru-altenberg-de-bergheim": {
+   "within": "fr-alsace",
+   "share": 0.979
+  },
+  "fr-alsace-grand-cru-altenberg-de-wolxheim": {
+   "within": "fr-alsace",
+   "share": 0.968
+  },
+  "fr-alsace-grand-cru-brand": {
+   "within": "fr-alsace",
+   "share": 0.934
+  },
+  "fr-alsace-grand-cru-bruderthal": {
+   "within": "fr-alsace",
+   "share": 0.989
+  },
+  "fr-alsace-grand-cru-eichberg": {
+   "within": "fr-alsace",
+   "share": 0.968
+  },
+  "fr-alsace-grand-cru-engelberg": {
+   "within": "fr-alsace",
+   "share": 0.999
+  },
+  "fr-alsace-grand-cru-florimont": {
+   "within": "fr-alsace",
+   "share": 0.964
+  },
+  "fr-alsace-grand-cru-frankstein": {
+   "within": "fr-alsace",
+   "share": 0.977
+  },
+  "fr-alsace-grand-cru-froehn": {
+   "within": "fr-alsace",
+   "share": 0.972
+  },
+  "fr-alsace-grand-cru-furstentum": {
+   "within": "fr-alsace",
+   "share": 0.987
+  },
+  "fr-alsace-grand-cru-geisberg": {
+   "within": "fr-alsace",
+   "share": 0.95
+  },
+  "fr-alsace-grand-cru-gloeckelberg": {
+   "within": "fr-alsace",
+   "share": 0.995
+  },
+  "fr-alsace-grand-cru-goldert": {
+   "within": "fr-alsace",
+   "share": 0.983
+  },
+  "fr-alsace-grand-cru-hatschbourg": {
+   "within": "fr-alsace",
+   "share": 0.966
+  },
+  "fr-alsace-grand-cru-hengst": {
+   "within": "fr-alsace",
+   "share": 0.95
+  },
+  "fr-alsace-grand-cru-kaefferkopf": {
+   "within": "fr-alsace",
+   "share": 0.973
+  },
+  "fr-alsace-grand-cru-kanzlerberg": {
+   "within": "fr-alsace",
+   "share": 0.931
+  },
+  "fr-alsace-grand-cru-kastelberg": {
+   "within": "fr-alsace",
+   "share": 0.953
+  },
+  "fr-alsace-grand-cru-kessler": {
+   "within": "fr-alsace",
+   "share": 0.997
+  },
+  "fr-alsace-grand-cru-kirchberg-de-barr": {
+   "within": "fr-alsace",
+   "share": 0.967
+  },
+  "fr-alsace-grand-cru-kirchberg-de-ribeauville": {
+   "within": "fr-alsace",
+   "share": 0.938
+  },
+  "fr-alsace-grand-cru-kitterle": {
+   "within": "fr-alsace",
+   "share": 0.964
+  },
+  "fr-alsace-grand-cru-mambourg": {
+   "within": "fr-alsace",
+   "share": 0.984
+  },
+  "fr-alsace-grand-cru-mandelberg": {
+   "within": "fr-alsace",
+   "share": 0.99
+  },
+  "fr-alsace-grand-cru-marckrain": {
+   "within": "fr-alsace",
+   "share": 0.984
+  },
+  "fr-alsace-grand-cru-moenchberg": {
+   "within": "fr-alsace",
+   "share": 0.941
+  },
+  "fr-alsace-grand-cru-muenchberg": {
+   "within": "fr-alsace",
+   "share": 0.963
+  },
+  "fr-alsace-grand-cru-ollwiller": {
+   "within": "fr-alsace",
+   "share": 0.963
+  },
+  "fr-alsace-grand-cru-osterberg": {
+   "within": "fr-alsace",
+   "share": 0.972
+  },
+  "fr-alsace-grand-cru-pfersigberg": {
+   "within": "fr-alsace",
+   "share": 0.915
+  },
+  "fr-alsace-grand-cru-pfingstberg": {
+   "within": "fr-alsace",
+   "share": 0.988
+  },
+  "fr-alsace-grand-cru-praelatenberg": {
+   "within": "fr-alsace",
+   "share": 0.997
+  },
+  "fr-alsace-grand-cru-rangen": {
+   "within": "fr-alsace",
+   "share": 0.982
+  },
+  "fr-alsace-grand-cru-rosacker": {
+   "within": "fr-alsace",
+   "share": 0.953
+  },
+  "fr-alsace-grand-cru-saering": {
+   "within": "fr-alsace",
+   "share": 0.984
+  },
+  "fr-alsace-grand-cru-schlossberg": {
+   "within": "fr-alsace",
+   "share": 0.971
+  },
+  "fr-alsace-grand-cru-schoenenbourg": {
+   "within": "fr-alsace",
+   "share": 0.978
+  },
+  "fr-alsace-grand-cru-sommerberg": {
+   "within": "fr-alsace",
+   "share": 0.974
+  },
+  "fr-alsace-grand-cru-sonnenglanz": {
+   "within": "fr-alsace",
+   "share": 0.99
+  },
+  "fr-alsace-grand-cru-spiegel": {
+   "within": "fr-alsace",
+   "share": 0.989
+  },
+  "fr-alsace-grand-cru-sporen": {
+   "within": "fr-alsace",
+   "share": 0.975
+  },
+  "fr-alsace-grand-cru-steinert": {
+   "within": "fr-alsace",
+   "share": 0.98
+  },
+  "fr-alsace-grand-cru-steingrubler": {
+   "within": "fr-alsace",
+   "share": 0.977
+  },
+  "fr-alsace-grand-cru-steinklotz": {
+   "within": "fr-alsace",
+   "share": 0.977
+  },
+  "fr-alsace-grand-cru-vorbourg": {
+   "within": "fr-alsace",
+   "share": 0.978
+  },
+  "fr-alsace-grand-cru-wiebelsberg": {
+   "within": "fr-alsace",
+   "share": 0.977
+  },
+  "fr-alsace-grand-cru-wineck-schlossberg": {
+   "within": "fr-alsace",
+   "share": 0.962
+  },
+  "fr-alsace-grand-cru-winzenberg": {
+   "within": "fr-alsace",
+   "share": 0.986
+  },
+  "fr-alsace-grand-cru-zinnkoepfle": {
+   "within": "fr-alsace",
+   "share": 0.984
+  },
+  "fr-alsace-grand-cru-zotzenberg": {
+   "within": "fr-alsace",
+   "share": 0.973
+  },
+  "fr-anjou-brissac": {
+   "within": "fr-anjou",
+   "share": 0.962
+  },
+  "fr-anjou-coteaux-de-la-loire": {
+   "within": "fr-anjou-villages",
+   "share": 0.968
+  },
+  "fr-anjou-villages": {
+   "within": "fr-anjou",
+   "share": 0.969
+  },
+  "fr-arbois": {
+   "within": "fr-macvin-du-jura",
+   "share": 0.963
+  },
+  "fr-auxey-duresses": {
+   "within": "fr-cote-de-beaune-villages",
+   "share": 0.977
+  },
+  "fr-banyuls": {
+   "within": "fr-languedoc",
+   "share": 0.974
+  },
+  "fr-banyuls-grand-cru": {
+   "within": "fr-languedoc",
+   "share": 0.974
+  },
+  "fr-barsac": {
+   "within": "fr-sauternes",
+   "share": 0.999
+  },
+  "fr-batard-montrachet": {
+   "within": "fr-cote-de-beaune-villages",
+   "share": 0.919
+  },
+  "fr-beaumes-de-venise": {
+   "within": "fr-cotes-du-rhone-villages",
+   "share": 0.949
+  },
+  "fr-beaune": {
+   "within": "fr-bourgogne",
+   "share": 0.971
+  },
+  "fr-bienvenues-batard-montrachet": {
+   "within": "fr-puligny-montrachet",
+   "share": 0.906
+  },
+  "fr-blagny": {
+   "within": "fr-cote-de-beaune-villages",
+   "share": 0.992
+  },
+  "fr-bonnes-mares": {
+   "within": "fr-bourgogne",
+   "share": 0.956
+  },
+  "fr-bonnezeaux": {
+   "within": "fr-coteaux-du-layon",
+   "share": 0.966
+  },
+  "fr-bourgogne": {
+   "within": "fr-coteaux-bourguignons",
+   "share": 0.973
+  },
+  "fr-bourgueil": {
+   "within": "fr-touraine",
+   "share": 0.981
+  },
+  "fr-boutenac": {
+   "within": "fr-corbieres",
+   "share": 0.964
+  },
+  "fr-bouzeron": {
+   "within": "fr-coteaux-bourguignons",
+   "share": 0.97
+  },
+  "fr-brouilly": {
+   "within": "fr-beaujolais",
+   "share": 0.977
+  },
+  "fr-cadillac": {
+   "within": "fr-premieres-cotes-de-bordeaux",
+   "share": 0.995
+  },
+  "fr-cairanne": {
+   "within": "fr-cotes-du-rhone-villages",
+   "share": 0.973
+  },
+  "fr-canon-fronsac": {
+   "within": "fr-fronsac",
+   "share": 0.989
+  },
+  "fr-cerons": {
+   "within": "fr-graves",
+   "share": 0.994
+  },
+  "fr-chablis-grand-cru": {
+   "within": "fr-chablis",
+   "share": 0.983
+  },
+  "fr-chambertin": {
+   "within": "fr-gevrey-chambertin",
+   "share": 0.966
+  },
+  "fr-chambertin-clos-de-beze": {
+   "within": "fr-chambertin",
+   "share": 0.961
+  },
+  "fr-chambolle-musigny": {
+   "within": "fr-bourgogne",
+   "share": 0.944
+  },
+  "fr-chapelle-chambertin": {
+   "within": "fr-gevrey-chambertin",
+   "share": 0.913
+  },
+  "fr-charlemagne": {
+   "within": "fr-corton-charlemagne",
+   "share": 0.999
+  },
+  "fr-charmes-chambertin": {
+   "within": "fr-gevrey-chambertin",
+   "share": 0.979
+  },
+  "fr-chassagne-montrachet": {
+   "within": "fr-cote-de-beaune-villages",
+   "share": 0.97
+  },
+  "fr-chateau-chalon": {
+   "within": "fr-macvin-du-jura",
+   "share": 0.965
+  },
+  "fr-chateauneuf-du-pape": {
+   "within": "fr-cotes-du-rhone",
+   "share": 0.988
+  },
+  "fr-chatillon-en-diois": {
+   "within": "fr-coteaux-de-die",
+   "share": 0.995
+  },
+  "fr-chevalier-montrachet": {
+   "within": "fr-puligny-montrachet",
+   "share": 0.971
+  },
+  "fr-chinon": {
+   "within": "fr-touraine",
+   "share": 0.976
+  },
+  "fr-chiroubles": {
+   "within": "fr-beaujolais",
+   "share": 0.96
+  },
+  "fr-chorey-les-beaune": {
+   "within": "fr-cote-de-beaune-villages",
+   "share": 0.98
+  },
+  "fr-clos-de-la-roche": {
+   "within": "fr-morey-saint-denis",
+   "share": 0.987
+  },
+  "fr-clos-de-tart": {
+   "within": "fr-morey-saint-denis",
+   "share": 0.93
+  },
+  "fr-clos-de-vougeot": {
+   "within": "fr-vougeot",
+   "share": 0.999
+  },
+  "fr-clos-des-lambrays": {
+   "within": "fr-morey-saint-denis",
+   "share": 0.989
+  },
+  "fr-clos-saint-denis": {
+   "within": "fr-bourgogne",
+   "share": 0.949
+  },
+  "fr-collioure": {
+   "within": "fr-languedoc",
+   "share": 0.974
+  },
+  "fr-condrieu": {
+   "within": "fr-cotes-du-rhone",
+   "share": 0.91
+  },
+  "fr-corbieres": {
+   "within": "fr-languedoc",
+   "share": 0.987
+  },
+  "fr-cornas": {
+   "within": "fr-cotes-du-rhone",
+   "share": 0.982
+  },
+  "fr-corton": {
+   "within": "fr-aloxe-corton",
+   "share": 0.988
+  },
+  "fr-corton-charlemagne": {
+   "within": "fr-corton",
+   "share": 0.988
+  },
+  "fr-cote-de-beaune": {
+   "within": "fr-bourgogne",
+   "share": 0.969
+  },
+  "fr-cote-de-beaune-villages": {
+   "within": "fr-bourgogne",
+   "share": 0.959
+  },
+  "fr-cote-de-brouilly": {
+   "within": "fr-beaujolais",
+   "share": 0.973
+  },
+  "fr-cote-de-nuits-villages": {
+   "within": "fr-bourgogne",
+   "share": 0.948
+  },
+  "fr-cote-rotie": {
+   "within": "fr-cotes-du-rhone",
+   "share": 0.954
+  },
+  "fr-coteaux-de-l-aubance": {
+   "within": "fr-anjou-brissac",
+   "share": 0.958
+  },
+  "fr-coteaux-de-saumur": {
+   "within": "fr-saumur",
+   "share": 0.959
+  },
+  "fr-coteaux-du-layon": {
+   "within": "fr-anjou-villages",
+   "share": 0.959
+  },
+  "fr-cotes-de-bordeaux": {
+   "within": "fr-bordeaux",
+   "share": 0.988
+  },
+  "fr-cotes-de-bordeaux-saint-macaire": {
+   "within": "fr-bordeaux",
+   "share": 0.992
+  },
+  "fr-cotes-de-montravel": {
+   "within": "fr-bergerac",
+   "share": 0.985
+  },
+  "fr-cotes-du-rhone-villages": {
+   "within": "fr-cotes-du-rhone",
+   "share": 0.988
+  },
+  "fr-cotes-du-roussillon": {
+   "within": "fr-languedoc",
+   "share": 0.991
+  },
+  "fr-cotes-du-roussillon-villages": {
+   "within": "fr-cotes-du-roussillon",
+   "share": 0.978
+  },
+  "fr-coulee-de-serrant": {
+   "within": "fr-savennieres",
+   "share": 0.931
+  },
+  "fr-cour-cheverny": {
+   "within": "fr-cheverny",
+   "share": 0.995
+  },
+  "fr-criots-batard-montrachet": {
+   "within": "fr-chassagne-montrachet",
+   "share": 0.995
+  },
+  "fr-crozes-hermitage": {
+   "within": "fr-cotes-du-rhone",
+   "share": 0.987
+  },
+  "fr-echezeaux": {
+   "within": "fr-vosne-romanee",
+   "share": 0.929
+  },
+  "fr-entre-deux-mers": {
+   "within": "fr-bordeaux",
+   "share": 0.995
+  },
+  "fr-faugeres": {
+   "within": "fr-languedoc",
+   "share": 0.964
+  },
+  "fr-fitou": {
+   "within": "fr-corbieres",
+   "share": 0.971
+  },
+  "fr-fixin": {
+   "within": "fr-bourgogne",
+   "share": 0.955
+  },
+  "fr-fleurie": {
+   "within": "fr-beaujolais",
+   "share": 0.962
+  },
+  "fr-fronsac": {
+   "within": "fr-bordeaux",
+   "share": 0.995
+  },
+  "fr-gaillac-premieres-cotes": {
+   "within": "fr-gaillac",
+   "share": 0.971
+  },
+  "fr-gevrey-chambertin": {
+   "within": "fr-bourgogne",
+   "share": 0.967
+  },
+  "fr-gigondas": {
+   "within": "fr-cotes-du-rhone",
+   "share": 0.982
+  },
+  "fr-givry": {
+   "within": "fr-bourgogne",
+   "share": 0.904
+  },
+  "fr-grand-roussillon": {
+   "within": "fr-languedoc",
+   "share": 0.91
+  },
+  "fr-grands-echezeaux": {
+   "within": "fr-bourgogne",
+   "share": 0.953
+  },
+  "fr-graves": {
+   "within": "fr-bordeaux",
+   "share": 0.991
+  },
+  "fr-graves-de-vayres": {
+   "within": "fr-bordeaux",
+   "share": 0.989
+  },
+  "fr-gres-de-montpellier": {
+   "within": "fr-languedoc",
+   "share": 0.955
+  },
+  "fr-haut-medoc": {
+   "within": "fr-medoc",
+   "share": 0.999
+  },
+  "fr-haut-montravel": {
+   "within": "fr-bergerac",
+   "share": 0.985
+  },
+  "fr-hermitage": {
+   "within": "fr-cotes-du-rhone",
+   "share": 0.928
+  },
+  "fr-irancy": {
+   "within": "fr-bourgogne",
+   "share": 0.955
+  },
+  "fr-jasnieres": {
+   "within": "fr-coteaux-du-loir",
+   "share": 0.972
+  },
+  "fr-julienas": {
+   "within": "fr-beaujolais",
+   "share": 0.967
+  },
+  "fr-jurancon": {
+   "within": "fr-bearn",
+   "share": 0.984
+  },
+  "fr-l-etoile": {
+   "within": "fr-macvin-du-jura",
+   "share": 0.955
+  },
+  "fr-la-clape": {
+   "within": "fr-languedoc",
+   "share": 0.949
+  },
+  "fr-la-grande-rue": {
+   "within": "fr-vosne-romanee",
+   "share": 0.996
+  },
+  "fr-la-liviniere": {
+   "within": "fr-minervois",
+   "share": 0.961
+  },
+  "fr-la-romanee": {
+   "within": "fr-vosne-romanee",
+   "share": 0.998
+  },
+  "fr-la-tache": {
+   "within": "fr-vosne-romanee",
+   "share": 0.977
+  },
+  "fr-ladoix": {
+   "within": "fr-cote-de-beaune-villages",
+   "share": 0.974
+  },
+  "fr-lalande-de-pomerol": {
+   "within": "fr-bordeaux",
+   "share": 0.989
+  },
+  "fr-latricieres-chambertin": {
+   "within": "fr-gevrey-chambertin",
+   "share": 0.92
+  },
+  "fr-laudun": {
+   "within": "fr-cotes-du-rhone-villages",
+   "share": 0.96
+  },
+  "fr-les-baux-de-provence": {
+   "within": "fr-coteaux-d-aix-en-provence",
+   "share": 0.972
+  },
+  "fr-lirac": {
+   "within": "fr-cotes-du-rhone",
+   "share": 0.972
+  },
+  "fr-listrac-medoc": {
+   "within": "fr-haut-medoc",
+   "share": 0.996
+  },
+  "fr-loupiac": {
+   "within": "fr-premieres-cotes-de-bordeaux",
+   "share": 0.987
+  },
+  "fr-lussac-saint-emilion": {
+   "within": "fr-bordeaux",
+   "share": 0.995
+  },
+  "fr-macon": {
+   "within": "fr-coteaux-bourguignons",
+   "share": 0.966
+  },
+  "fr-madiran": {
+   "within": "fr-bearn",
+   "share": 0.982
+  },
+  "fr-maranges": {
+   "within": "fr-cote-de-beaune-villages",
+   "share": 0.974
+  },
+  "fr-margaux": {
+   "within": "fr-haut-medoc",
+   "share": 0.992
+  },
+  "fr-marsannay": {
+   "within": "fr-bourgogne",
+   "share": 0.959
+  },
+  "fr-maury": {
+   "within": "fr-cotes-du-roussillon-villages",
+   "share": 0.968
+  },
+  "fr-mazis-chambertin": {
+   "within": "fr-gevrey-chambertin",
+   "share": 0.996
+  },
+  "fr-mazoyeres-chambertin": {
+   "within": "fr-gevrey-chambertin",
+   "share": 0.979
+  },
+  "fr-medoc": {
+   "within": "fr-bordeaux",
+   "share": 0.995
+  },
+  "fr-mercurey": {
+   "within": "fr-bourgogne",
+   "share": 0.965
+  },
+  "fr-meursault": {
+   "within": "fr-cote-de-beaune-villages",
+   "share": 0.916
+  },
+  "fr-minervois": {
+   "within": "fr-languedoc",
+   "share": 0.982
+  },
+  "fr-monbazillac": {
+   "within": "fr-bergerac",
+   "share": 0.996
+  },
+  "fr-montagne-saint-emilion": {
+   "within": "fr-bordeaux",
+   "share": 0.996
+  },
+  "fr-montagny": {
+   "within": "fr-coteaux-bourguignons",
+   "share": 0.969
+  },
+  "fr-monthelie": {
+   "within": "fr-cote-de-beaune-villages",
+   "share": 0.976
+  },
+  "fr-montlouis-sur-loire": {
+   "within": "fr-touraine",
+   "share": 0.977
+  },
+  "fr-montrachet": {
+   "within": "fr-coteaux-bourguignons",
+   "share": 0.9
+  },
+  "fr-montravel": {
+   "within": "fr-bergerac",
+   "share": 0.983
+  },
+  "fr-morey-saint-denis": {
+   "within": "fr-bourgogne",
+   "share": 0.959
+  },
+  "fr-morgon": {
+   "within": "fr-beaujolais",
+   "share": 0.968
+  },
+  "fr-moulis": {
+   "within": "fr-haut-medoc",
+   "share": 0.993
+  },
+  "fr-muscadet-cotes-de-grandlieu": {
+   "within": "fr-muscadet",
+   "share": 0.969
+  },
+  "fr-muscadet-sevre-et-maine": {
+   "within": "fr-muscadet",
+   "share": 0.914
+  },
+  "fr-muscat-de-beaumes-de-venise": {
+   "within": "fr-cotes-du-rhone-villages",
+   "share": 0.943
+  },
+  "fr-muscat-de-lunel": {
+   "within": "fr-languedoc",
+   "share": 0.94
+  },
+  "fr-muscat-de-rivesaltes": {
+   "within": "fr-languedoc",
+   "share": 0.91
+  },
+  "fr-muscat-de-saint-jean-de-minervois": {
+   "within": "fr-minervois",
+   "share": 0.915
+  },
+  "fr-musigny": {
+   "within": "fr-chambolle-musigny",
+   "share": 0.97
+  },
+  "fr-nuits-saint-georges": {
+   "within": "fr-bourgogne",
+   "share": 0.954
+  },
+  "fr-pacherenc-du-vic-bilh": {
+   "within": "fr-bearn",
+   "share": 0.985
+  },
+  "fr-pauillac": {
+   "within": "fr-haut-medoc",
+   "share": 0.998
+  },
+  "fr-pecharmant": {
+   "within": "fr-bergerac",
+   "share": 0.986
+  },
+  "fr-pernand-vergelesses": {
+   "within": "fr-cote-de-beaune-villages",
+   "share": 0.983
+  },
+  "fr-pessac-leognan": {
+   "within": "fr-graves",
+   "share": 0.998
+  },
+  "fr-pic-saint-loup": {
+   "within": "fr-languedoc",
+   "share": 0.968
+  },
+  "fr-picpoul-de-pinet": {
+   "within": "fr-languedoc",
+   "share": 0.967
+  },
+  "fr-pomerol": {
+   "within": "fr-bordeaux",
+   "share": 0.988
+  },
+  "fr-pommard": {
+   "within": "fr-bourgogne",
+   "share": 0.933
+  },
+  "fr-pouilly-fuisse": {
+   "within": "fr-macon",
+   "share": 0.937
+  },
+  "fr-pouilly-loche": {
+   "within": "fr-macon",
+   "share": 0.914
+  },
+  "fr-pouilly-vinzelles": {
+   "within": "fr-macon",
+   "share": 0.936
+  },
+  "fr-premieres-cotes-de-bordeaux": {
+   "within": "fr-cotes-de-bordeaux",
+   "share": 0.98
+  },
+  "fr-puisseguin-saint-emilion": {
+   "within": "fr-bordeaux",
+   "share": 0.99
+  },
+  "fr-puligny-montrachet": {
+   "within": "fr-cote-de-beaune-villages",
+   "share": 0.987
+  },
+  "fr-quarts-de-chaume": {
+   "within": "fr-coteaux-du-layon",
+   "share": 0.981
+  },
+  "fr-rasteau": {
+   "within": "fr-cotes-du-rhone-villages",
+   "share": 0.978
+  },
+  "fr-regnie": {
+   "within": "fr-beaujolais",
+   "share": 0.964
+  },
+  "fr-richebourg": {
+   "within": "fr-vosne-romanee",
+   "share": 0.907
+  },
+  "fr-rivesaltes": {
+   "within": "fr-languedoc",
+   "share": 0.906
+  },
+  "fr-romanee-conti": {
+   "within": "fr-vosne-romanee",
+   "share": 0.972
+  },
+  "fr-romanee-saint-vivant": {
+   "within": "fr-vosne-romanee",
+   "share": 0.909
+  },
+  "fr-rose-des-riceys": {
+   "within": "fr-champagne",
+   "share": 1.0
+  },
+  "fr-rosette": {
+   "within": "fr-bergerac",
+   "share": 0.984
+  },
+  "fr-ruchottes-chambertin": {
+   "within": "fr-bourgogne",
+   "share": 0.921
+  },
+  "fr-rully": {
+   "within": "fr-bourgogne",
+   "share": 0.973
+  },
+  "fr-saint-amour": {
+   "within": "fr-beaujolais",
+   "share": 0.975
+  },
+  "fr-saint-aubin": {
+   "within": "fr-cote-de-beaune-villages",
+   "share": 0.984
+  },
+  "fr-saint-bris": {
+   "within": "fr-coteaux-bourguignons",
+   "share": 0.93
+  },
+  "fr-saint-chinian": {
+   "within": "fr-languedoc",
+   "share": 0.975
+  },
+  "fr-saint-emilion": {
+   "within": "fr-bordeaux",
+   "share": 0.997
+  },
+  "fr-saint-emilion-grand-cru": {
+   "within": "fr-bordeaux",
+   "share": 0.997
+  },
+  "fr-saint-estephe": {
+   "within": "fr-haut-medoc",
+   "share": 0.998
+  },
+  "fr-saint-georges-saint-emilion": {
+   "within": "fr-montagne-saint-emilion",
+   "share": 0.998
+  },
+  "fr-saint-joseph": {
+   "within": "fr-cotes-du-rhone",
+   "share": 0.973
+  },
+  "fr-saint-julien": {
+   "within": "fr-haut-medoc",
+   "share": 0.998
+  },
+  "fr-saint-mont": {
+   "within": "fr-floc-de-gascogne",
+   "share": 1.0
+  },
+  "fr-saint-nicolas-de-bourgueil": {
+   "within": "fr-bourgueil",
+   "share": 0.992
+  },
+  "fr-saint-peray": {
+   "within": "fr-cotes-du-rhone",
+   "share": 0.98
+  },
+  "fr-saint-romain": {
+   "within": "fr-cote-de-beaune-villages",
+   "share": 0.937
+  },
+  "fr-saint-veran": {
+   "within": "fr-macon",
+   "share": 0.942
+  },
+  "fr-sainte-croix-du-mont": {
+   "within": "fr-premieres-cotes-de-bordeaux",
+   "share": 0.974
+  },
+  "fr-santenay": {
+   "within": "fr-cote-de-beaune-villages",
+   "share": 0.988
+  },
+  "fr-saumur": {
+   "within": "fr-anjou",
+   "share": 0.968
+  },
+  "fr-saumur-champigny": {
+   "within": "fr-saumur",
+   "share": 0.961
+  },
+  "fr-saussignac": {
+   "within": "fr-bergerac",
+   "share": 0.991
+  },
+  "fr-sauternes": {
+   "within": "fr-bordeaux",
+   "share": 0.989
+  },
+  "fr-savennieres": {
+   "within": "fr-anjou-villages",
+   "share": 0.961
+  },
+  "fr-savennieres-roche-aux-moines": {
+   "within": "fr-savennieres",
+   "share": 0.932
+  },
+  "fr-savigny-les-beaune": {
+   "within": "fr-cote-de-beaune-villages",
+   "share": 0.98
+  },
+  "fr-tavel": {
+   "within": "fr-cotes-du-rhone",
+   "share": 0.982
+  },
+  "fr-terrasses-du-larzac": {
+   "within": "fr-languedoc",
+   "share": 0.952
+  },
+  "fr-touraine-noble-joue": {
+   "within": "fr-touraine",
+   "share": 0.972
+  },
+  "fr-vacqueyras": {
+   "within": "fr-cotes-du-rhone",
+   "share": 0.985
+  },
+  "fr-vezelay": {
+   "within": "fr-bourgogne",
+   "share": 0.93
+  },
+  "fr-vinsobres": {
+   "within": "fr-cotes-du-rhone-villages",
+   "share": 0.975
+  },
+  "fr-vire-clesse": {
+   "within": "fr-macon",
+   "share": 0.964
+  },
+  "fr-volnay": {
+   "within": "fr-bourgogne",
+   "share": 0.935
+  },
+  "fr-vosne-romanee": {
+   "within": "fr-bourgogne",
+   "share": 0.95
+  },
+  "fr-vougeot": {
+   "within": "fr-bourgogne",
+   "share": 0.949
+  },
+  "fr-vouvray": {
+   "within": "fr-touraine",
+   "share": 0.978
+  },
+  "gb-darnibole": {
+   "within": "gb-english",
+   "share": 1.0
+  },
+  "gr-archanes": {
+   "within": "gr-chandakas-candia",
+   "share": 1.0
+  },
+  "gr-peza": {
+   "within": "gr-chandakas-candia",
+   "share": 1.0
+  },
+  "hr-dalmatinska-zagora": {
+   "within": "hr-primorska-hrvatska",
+   "share": 1.0
+  },
+  "hr-dingac": {
+   "within": "hr-srednja-i-juzna-dalmacija",
+   "share": 1.0
+  },
+  "hr-hrvatska-istra": {
+   "within": "hr-primorska-hrvatska",
+   "share": 0.99
+  },
+  "hr-hrvatsko-podunavlje": {
+   "within": "hr-istocna-kontinentalna-hrvatska",
+   "share": 1.0
+  },
+  "hr-hrvatsko-primorje": {
+   "within": "hr-primorska-hrvatska",
+   "share": 1.0
+  },
+  "hr-moslavina": {
+   "within": "hr-zapadna-kontinentalna-hrvatska",
+   "share": 1.0
+  },
+  "hr-muskat-momjanski": {
+   "within": "hr-hrvatska-istra",
+   "share": 0.999
+  },
+  "hr-plesivica": {
+   "within": "hr-zapadna-kontinentalna-hrvatska",
+   "share": 1.0
+  },
+  "hr-pokuplje": {
+   "within": "hr-zapadna-kontinentalna-hrvatska",
+   "share": 1.0
+  },
+  "hr-ponikve": {
+   "within": "hr-srednja-i-juzna-dalmacija",
+   "share": 0.999
+  },
+  "hr-prigorje-bilogora": {
+   "within": "hr-zapadna-kontinentalna-hrvatska",
+   "share": 1.0
+  },
+  "hr-sjeverna-dalmacija": {
+   "within": "hr-primorska-hrvatska",
+   "share": 0.999
+  },
+  "hr-slavonija": {
+   "within": "hr-istocna-kontinentalna-hrvatska",
+   "share": 1.0
+  },
+  "hr-srednja-i-juzna-dalmacija": {
+   "within": "hr-primorska-hrvatska",
+   "share": 1.0
+  },
+  "hr-zagorje-medimurje": {
+   "within": "hr-zapadna-kontinentalna-hrvatska",
+   "share": 1.0
+  },
+  "hu-csongrad": {
+   "within": "hu-duna",
+   "share": 1.0
+  },
+  "hu-csopak": {
+   "within": "hu-balatonfured-csopak",
+   "share": 0.999
+  },
+  "hu-debroi-harslevelu": {
+   "within": "hu-eger",
+   "share": 1.0
+  },
+  "hu-hajos-baja": {
+   "within": "hu-duna",
+   "share": 1.0
+  },
+  "hu-izsaki-arany-sarfeher": {
+   "within": "hu-kunsag",
+   "share": 1.0
+  },
+  "hu-kunsag": {
+   "within": "hu-duna",
+   "share": 1.0
+  },
+  "hu-monor": {
+   "within": "hu-kunsag",
+   "share": 1.0
+  },
+  "hu-pecs": {
+   "within": "hu-pannon",
+   "share": 1.0
+  },
+  "hu-soltvadkerti": {
+   "within": "hu-kunsag",
+   "share": 1.0
+  },
+  "hu-somloi": {
+   "within": "hu-nagy-somlo",
+   "share": 1.0
+  },
+  "hu-szekszard": {
+   "within": "hu-pannon",
+   "share": 1.0
+  },
+  "hu-tihany": {
+   "within": "hu-balatonfured-csopak",
+   "share": 1.0
+  },
+  "hu-tolna": {
+   "within": "hu-pannon",
+   "share": 1.0
+  },
+  "hu-villany": {
+   "within": "hu-pannon",
+   "share": 1.0
+  },
+  "it-aglianico-del-taburno": {
+   "within": "it-sannio",
+   "share": 1.0
+  },
+  "it-alba": {
+   "within": "it-langhe",
+   "share": 1.0
+  },
+  "it-albugnano": {
+   "within": "it-monferrato",
+   "share": 1.0
+  },
+  "it-alcamo": {
+   "within": "it-sicilia",
+   "share": 1.0
+  },
+  "it-aleatico-di-gradoli": {
+   "within": "it-colli-etruschi-viterbesi",
+   "share": 1.0
+  },
+  "it-alezio": {
+   "within": "it-terra-d-otranto",
+   "share": 1.0
+  },
+  "it-alta-langa": {
+   "within": "it-piemonte",
+   "share": 1.0
+  },
+  "it-amarone-della-valpolicella": {
+   "within": "it-garda",
+   "share": 0.971
+  },
+  "it-ansonica-costa-dell-argentario": {
+   "within": "it-capalbio",
+   "share": 0.903
+  },
+  "it-arborea": {
+   "within": "it-giro-di-cagliari",
+   "share": 1.0
+  },
+  "it-arcole": {
+   "within": "it-delle-venezie",
+   "share": 1.0
+  },
+  "it-asolo-montello": {
+   "within": "it-asolo-prosecco",
+   "share": 1.0
+  },
+  "it-asolo-prosecco": {
+   "within": "it-vigneti-della-serenissima",
+   "share": 0.976
+  },
+  "it-asti": {
+   "within": "it-piemonte",
+   "share": 1.0
+  },
+  "it-bagnoli-di-sopra": {
+   "within": "it-corti-benedettine-del-padovano",
+   "share": 1.0
+  },
+  "it-bagnoli-friularo": {
+   "within": "it-corti-benedettine-del-padovano",
+   "share": 1.0
+  },
+  "it-barbaresco": {
+   "within": "it-asti",
+   "share": 0.916
+  },
+  "it-barbera-d-alba": {
+   "within": "it-langhe",
+   "share": 1.0
+  },
+  "it-barbera-d-asti": {
+   "within": "it-monferrato",
+   "share": 1.0
+  },
+  "it-barbera-del-monferrato": {
+   "within": "it-piemonte",
+   "share": 0.997
+  },
+  "it-barbera-del-monferrato-superiore": {
+   "within": "it-piemonte",
+   "share": 0.997
+  },
+  "it-barco-reale-di-carmignano": {
+   "within": "it-chianti",
+   "share": 1.0
+  },
+  "it-bardolino": {
+   "within": "it-garda",
+   "share": 0.964
+  },
+  "it-bardolino-superiore": {
+   "within": "it-bardolino",
+   "share": 1.0
+  },
+  "it-barolo": {
+   "within": "it-alba",
+   "share": 1.0
+  },
+  "it-bianchello-del-metauro": {
+   "within": "it-colli-pesaresi",
+   "share": 1.0
+  },
+  "it-bianco-capena": {
+   "within": "it-roma",
+   "share": 1.0
+  },
+  "it-bianco-di-pitigliano": {
+   "within": "it-maremma-toscana",
+   "share": 1.0
+  },
+  "it-biferno": {
+   "within": "it-molise",
+   "share": 1.0
+  },
+  "it-boca": {
+   "within": "it-colline-novaresi",
+   "share": 1.0
+  },
+  "it-brachetto-d-acqui": {
+   "within": "it-asti",
+   "share": 1.0
+  },
+  "it-bramaterra": {
+   "within": "it-coste-della-sesia",
+   "share": 1.0
+  },
+  "it-breganze": {
+   "within": "it-vicenza",
+   "share": 1.0
+  },
+  "it-brindisi": {
+   "within": "it-terra-d-otranto",
+   "share": 1.0
+  },
+  "it-brunello-di-montalcino": {
+   "within": "it-orcia",
+   "share": 1.0
+  },
+  "it-buttafuoco-dell-oltrepo-pavese": {
+   "within": "it-sangue-di-giuda",
+   "share": 1.0
+  },
+  "it-calosso": {
+   "within": "it-asti",
+   "share": 1.0
+  },
+  "it-campidano-di-terralba": {
+   "within": "it-giro-di-cagliari",
+   "share": 1.0
+  },
+  "it-canavese": {
+   "within": "it-piemonte",
+   "share": 1.0
+  },
+  "it-cannellino-di-frascati": {
+   "within": "it-cerveteri",
+   "share": 0.945
+  },
+  "it-capalbio": {
+   "within": "it-maremma-toscana",
+   "share": 1.0
+  },
+  "it-carema": {
+   "within": "it-canavese",
+   "share": 0.999
+  },
+  "it-carignano-del-sulcis": {
+   "within": "it-giro-di-cagliari",
+   "share": 1.0
+  },
+  "it-carmignano": {
+   "within": "it-chianti",
+   "share": 1.0
+  },
+  "it-carso": {
+   "within": "it-friuli",
+   "share": 1.0
+  },
+  "it-casteggio": {
+   "within": "it-oltrepo-pavese-metodo-classico",
+   "share": 1.0
+  },
+  "it-casteller": {
+   "within": "it-trento",
+   "share": 1.0
+  },
+  "it-castelli-di-jesi-verdicchio-riserva": {
+   "within": "it-rosso-piceno",
+   "share": 1.0
+  },
+  "it-cerasuolo-di-vittoria": {
+   "within": "it-sicilia",
+   "share": 1.0
+  },
+  "it-cerveteri": {
+   "within": "it-tarquinia",
+   "share": 1.0
+  },
+  "it-cesanese-di-affile": {
+   "within": "it-roma",
+   "share": 0.998
+  },
+  "it-cesanese-di-olevano-romano": {
+   "within": "it-genazzano",
+   "share": 1.0
+  },
+  "it-chianti-classico": {
+   "within": "it-colli-dell-etruria-centrale",
+   "share": 1.0
+  },
+  "it-cisterna-d-asti": {
+   "within": "it-piemonte",
+   "share": 1.0
+  },
+  "it-colli-albani": {
+   "within": "it-castelli-romani",
+   "share": 1.0
+  },
+  "it-colli-berici": {
+   "within": "it-vicenza",
+   "share": 1.0
+  },
+  "it-colli-bolognesi-pignoletto": {
+   "within": "it-colli-bolognesi",
+   "share": 1.0
+  },
+  "it-colli-d-imola": {
+   "within": "it-romagna",
+   "share": 1.0
+  },
+  "it-colli-di-conegliano": {
+   "within": "it-asolo-prosecco",
+   "share": 1.0
+  },
+  "it-colli-di-faenza": {
+   "within": "it-romagna",
+   "share": 1.0
+  },
+  "it-colli-di-scandiano-e-di-canossa": {
+   "within": "it-reggiano",
+   "share": 0.919
+  },
+  "it-colli-euganei": {
+   "within": "it-prosecco",
+   "share": 1.0
+  },
+  "it-colli-euganei-fior-d-arancio": {
+   "within": "it-prosecco",
+   "share": 1.0
+  },
+  "it-colli-lanuvini": {
+   "within": "it-castelli-romani",
+   "share": 1.0
+  },
+  "it-colli-orientali-del-friuli-picolit": {
+   "within": "it-friuli",
+   "share": 1.0
+  },
+  "it-colli-piacentini": {
+   "within": "it-gutturnio",
+   "share": 1.0
+  },
+  "it-colli-romagna-centrale": {
+   "within": "it-romagna",
+   "share": 1.0
+  },
+  "it-colli-tortonesi": {
+   "within": "it-piemonte",
+   "share": 1.0
+  },
+  "it-collina-torinese": {
+   "within": "it-piemonte",
+   "share": 1.0
+  },
+  "it-colline-joniche-tarantine": {
+   "within": "it-terra-d-otranto",
+   "share": 1.0
+  },
+  "it-colline-novaresi": {
+   "within": "it-piemonte",
+   "share": 1.0
+  },
+  "it-colline-saluzzesi": {
+   "within": "it-piemonte",
+   "share": 1.0
+  },
+  "it-colline-teramane-montepulciano-d-abruzzo": {
+   "within": "it-abruzzo",
+   "share": 1.0
+  },
+  "it-collio-goriziano": {
+   "within": "it-friuli",
+   "share": 1.0
+  },
+  "it-conegliano-valdobbiadene-prosecco": {
+   "within": "it-asolo-prosecco",
+   "share": 1.0
+  },
+  "it-conero": {
+   "within": "it-rosso-conero",
+   "share": 1.0
+  },
+  "it-contea-di-sclafani": {
+   "within": "it-sicilia",
+   "share": 1.0
+  },
+  "it-contessa-entellina": {
+   "within": "it-sicilia",
+   "share": 1.0
+  },
+  "it-controguerra": {
+   "within": "it-colline-teramane-montepulciano-d-abruzzo",
+   "share": 1.0
+  },
+  "it-copertino": {
+   "within": "it-terra-d-otranto",
+   "share": 1.0
+  },
+  "it-cori": {
+   "within": "it-castelli-romani",
+   "share": 1.0
+  },
+  "it-cortese-dell-alto-monferrato": {
+   "within": "it-monferrato",
+   "share": 1.0
+  },
+  "it-corti-benedettine-del-padovano": {
+   "within": "it-prosecco",
+   "share": 1.0
+  },
+  "it-cortona": {
+   "within": "it-valdichiana-toscana",
+   "share": 1.0
+  },
+  "it-coste-della-sesia": {
+   "within": "it-piemonte",
+   "share": 1.0
+  },
+  "it-curtefranca": {
+   "within": "it-franciacorta",
+   "share": 1.0
+  },
+  "it-custoza": {
+   "within": "it-garda",
+   "share": 1.0
+  },
+  "it-delia-nivolelli": {
+   "within": "it-marsala",
+   "share": 1.0
+  },
+  "it-dogliani": {
+   "within": "it-langhe",
+   "share": 1.0
+  },
+  "it-dolcetto-d-acqui": {
+   "within": "it-alta-langa",
+   "share": 1.0
+  },
+  "it-dolcetto-d-alba": {
+   "within": "it-langhe",
+   "share": 0.992
+  },
+  "it-dolcetto-d-asti": {
+   "within": "it-monferrato",
+   "share": 1.0
+  },
+  "it-dolcetto-di-diano-d-alba": {
+   "within": "it-barolo",
+   "share": 0.997
+  },
+  "it-dolcetto-di-ovada": {
+   "within": "it-alta-langa",
+   "share": 1.0
+  },
+  "it-dolcetto-di-ovada-superiore": {
+   "within": "it-alta-langa",
+   "share": 1.0
+  },
+  "it-eloro": {
+   "within": "it-sicilia",
+   "share": 1.0
+  },
+  "it-erbaluce-di-caluso": {
+   "within": "it-canavese",
+   "share": 1.0
+  },
+  "it-erice": {
+   "within": "it-marsala",
+   "share": 1.0
+  },
+  "it-est-est-est-di-montefiascone": {
+   "within": "it-colli-etruschi-viterbesi",
+   "share": 1.0
+  },
+  "it-etna": {
+   "within": "it-sicilia",
+   "share": 1.0
+  },
+  "it-fara": {
+   "within": "it-colline-novaresi",
+   "share": 1.0
+  },
+  "it-faro": {
+   "within": "it-sicilia",
+   "share": 1.0
+  },
+  "it-fiano-di-avellino": {
+   "within": "it-irpinia",
+   "share": 1.0
+  },
+  "it-frascati": {
+   "within": "it-cerveteri",
+   "share": 0.945
+  },
+  "it-frascati-superiore": {
+   "within": "it-cerveteri",
+   "share": 0.945
+  },
+  "it-freisa-d-asti": {
+   "within": "it-piemonte",
+   "share": 1.0
+  },
+  "it-freisa-di-chieri": {
+   "within": "it-piemonte",
+   "share": 1.0
+  },
+  "it-friuli": {
+   "within": "it-prosecco",
+   "share": 1.0
+  },
+  "it-friuli-annia": {
+   "within": "it-friuli",
+   "share": 1.0
+  },
+  "it-friuli-aquileia": {
+   "within": "it-friuli",
+   "share": 1.0
+  },
+  "it-friuli-colli-orientali": {
+   "within": "it-friuli",
+   "share": 1.0
+  },
+  "it-friuli-grave": {
+   "within": "it-friuli",
+   "share": 1.0
+  },
+  "it-friuli-isonzo": {
+   "within": "it-friuli",
+   "share": 1.0
+  },
+  "it-friuli-latisana": {
+   "within": "it-friuli",
+   "share": 1.0
+  },
+  "it-gabiano": {
+   "within": "it-monferrato",
+   "share": 0.999
+  },
+  "it-galatina": {
+   "within": "it-terra-d-otranto",
+   "share": 1.0
+  },
+  "it-gambellara": {
+   "within": "it-lessini-durello",
+   "share": 1.0
+  },
+  "it-garda-colli-mantovani": {
+   "within": "it-garda",
+   "share": 1.0
+  },
+  "it-gattinara": {
+   "within": "it-coste-della-sesia",
+   "share": 0.999
+  },
+  "it-gavi": {
+   "within": "it-monferrato",
+   "share": 1.0
+  },
+  "it-ghemme": {
+   "within": "it-colline-novaresi",
+   "share": 1.0
+  },
+  "it-grance-senesi": {
+   "within": "it-chianti",
+   "share": 1.0
+  },
+  "it-greco-di-tufo": {
+   "within": "it-irpinia",
+   "share": 1.0
+  },
+  "it-grignolino-d-asti": {
+   "within": "it-monferrato",
+   "share": 0.98
+  },
+  "it-grignolino-del-monferrato-casalese": {
+   "within": "it-monferrato",
+   "share": 1.0
+  },
+  "it-i-terreni-di-sanseverino": {
+   "within": "it-serrapetrona",
+   "share": 1.0
+  },
+  "it-lacrima-di-morro": {
+   "within": "it-esino",
+   "share": 1.0
+  },
+  "it-lago-di-caldaro": {
+   "within": "it-valdadige",
+   "share": 1.0
+  },
+  "it-lago-di-corbara": {
+   "within": "it-rosso-orvietano",
+   "share": 1.0
+  },
+  "it-lambrusco-di-sorbara": {
+   "within": "it-modena",
+   "share": 1.0
+  },
+  "it-lambrusco-grasparossa-di-castelvetro": {
+   "within": "it-modena",
+   "share": 1.0
+  },
+  "it-lambrusco-salamino-di-santa-croce": {
+   "within": "it-modena",
+   "share": 1.0
+  },
+  "it-langhe": {
+   "within": "it-piemonte",
+   "share": 1.0
+  },
+  "it-lessini-durello": {
+   "within": "it-vigneti-della-serenissima",
+   "share": 0.978
+  },
+  "it-lessona": {
+   "within": "it-coste-della-sesia",
+   "share": 1.0
+  },
+  "it-leverano": {
+   "within": "it-terra-d-otranto",
+   "share": 1.0
+  },
+  "it-lison": {
+   "within": "it-prosecco",
+   "share": 1.0
+  },
+  "it-lison-pramaggiore": {
+   "within": "it-prosecco",
+   "share": 1.0
+  },
+  "it-lizzano": {
+   "within": "it-primitivo-di-manduria",
+   "share": 1.0
+  },
+  "it-loazzolo": {
+   "within": "it-asti",
+   "share": 1.0
+  },
+  "it-lugana": {
+   "within": "it-riviera-del-garda-classico",
+   "share": 0.905
+  },
+  "it-malvasia-delle-lipari": {
+   "within": "it-sicilia",
+   "share": 0.998
+  },
+  "it-malvasia-di-casorzo-d-asti": {
+   "within": "it-monferrato",
+   "share": 1.0
+  },
+  "it-malvasia-di-castelnuovo-don-bosco": {
+   "within": "it-monferrato",
+   "share": 1.0
+  },
+  "it-mamertino": {
+   "within": "it-sicilia",
+   "share": 1.0
+  },
+  "it-marino": {
+   "within": "it-cerveteri",
+   "share": 0.961
+  },
+  "it-marsala": {
+   "within": "it-sicilia",
+   "share": 1.0
+  },
+  "it-matino": {
+   "within": "it-terra-d-otranto",
+   "share": 1.0
+  },
+  "it-menfi": {
+   "within": "it-sicilia",
+   "share": 1.0
+  },
+  "it-merlara": {
+   "within": "it-delle-venezie",
+   "share": 1.0
+  },
+  "it-monferrato": {
+   "within": "it-piemonte",
+   "share": 0.997
+  },
+  "it-monreale": {
+   "within": "it-sicilia",
+   "share": 1.0
+  },
+  "it-montecompatri-colonna": {
+   "within": "it-castelli-romani",
+   "share": 1.0
+  },
+  "it-montecucco": {
+   "within": "it-maremma-toscana",
+   "share": 1.0
+  },
+  "it-montecucco-sangiovese": {
+   "within": "it-maremma-toscana",
+   "share": 1.0
+  },
+  "it-montefalco": {
+   "within": "it-colli-martani",
+   "share": 1.0
+  },
+  "it-montefalco-sagrantino": {
+   "within": "it-colli-martani",
+   "share": 1.0
+  },
+  "it-montello-rosso": {
+   "within": "it-asolo-prosecco",
+   "share": 1.0
+  },
+  "it-monteregio-di-massa-marittima": {
+   "within": "it-maremma-toscana",
+   "share": 1.0
+  },
+  "it-monti-lessini": {
+   "within": "it-vigneti-della-serenissima",
+   "share": 0.978
+  },
+  "it-morellino-di-scansano": {
+   "within": "it-maremma-toscana",
+   "share": 1.0
+  },
+  "it-moscadello-di-montalcino": {
+   "within": "it-orcia",
+   "share": 1.0
+  },
+  "it-nardo": {
+   "within": "it-terra-d-otranto",
+   "share": 1.0
+  },
+  "it-nebbiolo-d-alba": {
+   "within": "it-alba",
+   "share": 1.0
+  },
+  "it-nettuno": {
+   "within": "it-roma",
+   "share": 0.999
+  },
+  "it-nizza": {
+   "within": "it-monferrato",
+   "share": 1.0
+  },
+  "it-noto": {
+   "within": "it-sicilia",
+   "share": 1.0
+  },
+  "it-offida": {
+   "within": "it-falerio",
+   "share": 1.0
+  },
+  "it-orta-nova": {
+   "within": "it-tavoliere-delle-puglie",
+   "share": 0.982
+  },
+  "it-ortona": {
+   "within": "it-abruzzo",
+   "share": 1.0
+  },
+  "it-ostuni": {
+   "within": "it-terra-d-otranto",
+   "share": 1.0
+  },
+  "it-pantelleria": {
+   "within": "it-sicilia",
+   "share": 1.0
+  },
+  "it-parrina": {
+   "within": "it-capalbio",
+   "share": 1.0
+  },
+  "it-pentro-di-isernia": {
+   "within": "it-molise",
+   "share": 1.0
+  },
+  "it-piave": {
+   "within": "it-venezia",
+   "share": 1.0
+  },
+  "it-piave-malanotte": {
+   "within": "it-venezia",
+   "share": 1.0
+  },
+  "it-pinerolese": {
+   "within": "it-piemonte",
+   "share": 1.0
+  },
+  "it-pomino": {
+   "within": "it-chianti",
+   "share": 1.0
+  },
+  "it-pornassio": {
+   "within": "it-riviera-ligure-di-ponente",
+   "share": 1.0
+  },
+  "it-primitivo-di-manduria": {
+   "within": "it-terra-d-otranto",
+   "share": 1.0
+  },
+  "it-primitivo-di-manduria-dolce-naturale": {
+   "within": "it-terra-d-otranto",
+   "share": 1.0
+  },
+  "it-prosecco": {
+   "within": "it-delle-venezie",
+   "share": 1.0
+  },
+  "it-ramandolo": {
+   "within": "it-friuli-colli-orientali",
+   "share": 1.0
+  },
+  "it-recioto-della-valpolicella": {
+   "within": "it-garda",
+   "share": 0.971
+  },
+  "it-recioto-di-gambellara": {
+   "within": "it-lessini-durello",
+   "share": 1.0
+  },
+  "it-recioto-di-soave": {
+   "within": "it-garda",
+   "share": 1.0
+  },
+  "it-riesi": {
+   "within": "it-vittoria",
+   "share": 1.0
+  },
+  "it-riviera-del-brenta": {
+   "within": "it-prosecco",
+   "share": 1.0
+  },
+  "it-roero": {
+   "within": "it-alba",
+   "share": 1.0
+  },
+  "it-romagna-albana": {
+   "within": "it-romagna",
+   "share": 1.0
+  },
+  "it-rosazzo": {
+   "within": "it-friuli-colli-orientali",
+   "share": 1.0
+  },
+  "it-rossese-di-dolceacqua": {
+   "within": "it-riviera-ligure-di-ponente",
+   "share": 1.0
+  },
+  "it-rosso-conero": {
+   "within": "it-esino",
+   "share": 1.0
+  },
+  "it-rosso-di-cerignola": {
+   "within": "it-tavoliere-delle-puglie",
+   "share": 1.0
+  },
+  "it-rosso-di-montalcino": {
+   "within": "it-orcia",
+   "share": 1.0
+  },
+  "it-rosso-di-montepulciano": {
+   "within": "it-valdichiana-toscana",
+   "share": 0.999
+  },
+  "it-rubino-di-cantavenna": {
+   "within": "it-monferrato",
+   "share": 0.999
+  },
+  "it-ruche-di-castagnole-monferrato": {
+   "within": "it-monferrato",
+   "share": 1.0
+  },
+  "it-salaparuta": {
+   "within": "it-marsala",
+   "share": 1.0
+  },
+  "it-salice-salentino": {
+   "within": "it-terra-d-otranto",
+   "share": 1.0
+  },
+  "it-sambuca-di-sicilia": {
+   "within": "it-menfi",
+   "share": 1.0
+  },
+  "it-san-gimignano": {
+   "within": "it-chianti",
+   "share": 1.0
+  },
+  "it-san-ginesio": {
+   "within": "it-colli-maceratesi",
+   "share": 1.0
+  },
+  "it-san-martino-della-battaglia": {
+   "within": "it-riviera-del-garda-classico",
+   "share": 0.905
+  },
+  "it-san-torpe": {
+   "within": "it-chianti",
+   "share": 0.906
+  },
+  "it-sangue-di-giuda": {
+   "within": "it-oltrepo-pavese-metodo-classico",
+   "share": 1.0
+  },
+  "it-sant-antimo": {
+   "within": "it-orcia",
+   "share": 1.0
+  },
+  "it-santa-margherita-di-belice": {
+   "within": "it-sicilia",
+   "share": 1.0
+  },
+  "it-scanzo": {
+   "within": "it-valcalepio",
+   "share": 0.998
+  },
+  "it-sciacca": {
+   "within": "it-sicilia",
+   "share": 1.0
+  },
+  "it-serrapetrona": {
+   "within": "it-colli-maceratesi",
+   "share": 1.0
+  },
+  "it-sforzato-di-valtellina": {
+   "within": "it-valtellina-rosso",
+   "share": 1.0
+  },
+  "it-siracusa": {
+   "within": "it-sicilia",
+   "share": 1.0
+  },
+  "it-sizzano": {
+   "within": "it-colline-novaresi",
+   "share": 1.0
+  },
+  "it-soave": {
+   "within": "it-garda",
+   "share": 1.0
+  },
+  "it-soave-superiore": {
+   "within": "it-garda",
+   "share": 1.0
+  },
+  "it-sovana": {
+   "within": "it-maremma-toscana",
+   "share": 1.0
+  },
+  "it-squinzano": {
+   "within": "it-terra-d-otranto",
+   "share": 1.0
+  },
+  "it-strevi": {
+   "within": "it-asti",
+   "share": 1.0
+  },
+  "it-suvereto": {
+   "within": "it-val-di-cornia",
+   "share": 1.0
+  },
+  "it-taurasi": {
+   "within": "it-irpinia",
+   "share": 1.0
+  },
+  "it-teroldego-rotaliano": {
+   "within": "it-casteller",
+   "share": 1.0
+  },
+  "it-terre-alfieri": {
+   "within": "it-piemonte",
+   "share": 1.0
+  },
+  "it-terre-di-casole": {
+   "within": "it-chianti",
+   "share": 1.0
+  },
+  "it-terre-di-offida": {
+   "within": "it-falerio",
+   "share": 1.0
+  },
+  "it-terre-di-pisa": {
+   "within": "it-chianti",
+   "share": 0.986
+  },
+  "it-terre-tollesi": {
+   "within": "it-abruzzo",
+   "share": 1.0
+  },
+  "it-tintilia-del-molise": {
+   "within": "it-molise",
+   "share": 1.0
+  },
+  "it-todi": {
+   "within": "it-colli-martani",
+   "share": 1.0
+  },
+  "it-trentino": {
+   "within": "it-delle-venezie",
+   "share": 1.0
+  },
+  "it-trento": {
+   "within": "it-trentino",
+   "share": 0.968
+  },
+  "it-val-d-arno-di-sopra": {
+   "within": "it-chianti",
+   "share": 1.0
+  },
+  "it-valcalepio": {
+   "within": "it-terre-del-colleoni",
+   "share": 1.0
+  },
+  "it-valdadige-terradeiforti": {
+   "within": "it-valdadige",
+   "share": 1.0
+  },
+  "it-valli-ossolane": {
+   "within": "it-piemonte",
+   "share": 1.0
+  },
+  "it-valpolicella": {
+   "within": "it-garda",
+   "share": 0.971
+  },
+  "it-valpolicella-ripasso": {
+   "within": "it-garda",
+   "share": 0.971
+  },
+  "it-valsusa": {
+   "within": "it-piemonte",
+   "share": 1.0
+  },
+  "it-velletri": {
+   "within": "it-castelli-romani",
+   "share": 1.0
+  },
+  "it-venezia": {
+   "within": "it-prosecco",
+   "share": 1.0
+  },
+  "it-verdicchio-dei-castelli-di-jesi": {
+   "within": "it-rosso-piceno",
+   "share": 1.0
+  },
+  "it-verdicchio-di-matelica": {
+   "within": "it-esino",
+   "share": 1.0
+  },
+  "it-verdicchio-di-matelica-riserva": {
+   "within": "it-esino",
+   "share": 1.0
+  },
+  "it-verduno-pelaverga": {
+   "within": "it-barolo",
+   "share": 1.0
+  },
+  "it-vernaccia-di-oristano": {
+   "within": "it-arborea",
+   "share": 1.0
+  },
+  "it-vernaccia-di-san-gimignano": {
+   "within": "it-chianti",
+   "share": 1.0
+  },
+  "it-vernaccia-di-serrapetrona": {
+   "within": "it-colli-maceratesi",
+   "share": 1.0
+  },
+  "it-vicenza": {
+   "within": "it-prosecco",
+   "share": 1.0
+  },
+  "it-vigneti-della-serenissima": {
+   "within": "it-delle-venezie",
+   "share": 1.0
+  },
+  "it-villamagna": {
+   "within": "it-abruzzo",
+   "share": 1.0
+  },
+  "it-vin-santo-del-chianti-classico": {
+   "within": "it-colli-dell-etruria-centrale",
+   "share": 1.0
+  },
+  "it-vin-santo-di-carmignano": {
+   "within": "it-chianti",
+   "share": 1.0
+  },
+  "it-vin-santo-di-montepulciano": {
+   "within": "it-valdichiana-toscana",
+   "share": 0.999
+  },
+  "it-vino-nobile-di-montepulciano": {
+   "within": "it-valdichiana-toscana",
+   "share": 0.999
+  },
+  "it-vittoria": {
+   "within": "it-sicilia",
+   "share": 1.0
+  },
+  "it-zagarolo": {
+   "within": "it-roma",
+   "share": 1.0
+  },
+  "nl-vijlen": {
+   "within": "nl-mergelland",
+   "share": 0.999
+  },
+  "si-kras": {
+   "within": "si-teran",
+   "share": 1.0
+  },
+  "si-teran": {
+   "within": "si-vipavska-dolina",
+   "share": 1.0
+  },
+  "sk-skalicky-rubin": {
+   "within": "sk-malokarpatska",
+   "share": 1.0
+  }
+ }
+}

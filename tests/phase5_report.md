@@ -182,3 +182,19 @@ Screenshots: `tests/screenshots/phase5/`.
   - Croatian has no offline model, so Croatian texts are shown in Croatian.
   - The old "Phase 4 / lead wine authority" placeholders are gone. Where no official text exists, the panel says so in one line.
   - **Food pairings** and sommelier notes have no official or openly licensed source, so they are not shown rather than written by hand.
+
+## Region names on the map
+
+- Every gold marker can now carry its name on the globe. Broad official areas are named first, then the appellations inside them as you zoom in.
+- **Order.** Protected designations of origin come before protected geographical indications. Place names come before grape or style names (for example Crémant, Mousseux, Barbera d'Alba). Larger areas come before smaller ones. A label is placed right, left, above or below its marker, wherever it does not overlap another label. On a phone at most 14 names are shown at once.
+- **Area nesting** (`pipeline/src/area_nesting.py`, output `data/derived/area_nesting.json`):
+  - The script compares the officially delimited areas (INAO/EU register polygons and municipal lists).
+  - An appellation "lies within" another when at least 90% of it is inside an area of the same country and type that is at least 1.15 times larger.
+  - Result: 603 appellations nested under 99 broad areas. For example, Pauillac lies within Haut-Médoc, within Médoc, within Bordeaux.
+  - This is geographic containment, **not** a legal parent–child relation. The region sheet says so ("Lies within the official area of …").
+- **Blocked hosts.** The French "bassins viticoles" list (Décret n° 2008-1359) could not be read:
+  - legifrance.gouv.fr returned a Cloudflare bot challenge (403);
+  - faolex.fao.org returned 403;
+  - franceagrimer returned 503.
+  No unofficial basin list was used in its place.
+- **Checks:** data checks (`--skip-boundaries`): ALL PASSED. App suite (iphone-se): times out at the `#/help` guide step. The same timeout happens on the branch without these changes, so it is an earlier break and is still open.

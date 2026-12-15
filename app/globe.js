@@ -120,7 +120,7 @@ export class Globe {
     });
     this.dotDepth = depth;
     // declutter priority: senior (shallower) first, then 3D-ready, then regions with more sub-regions, then by name
-    this.dotOrder = pts.map((r, i) => i).sort((a, b) => depth[a] - depth[b] || (pts[b].tile ? 1 : 0) - (pts[a].tile ? 1 : 0)
+    this.dotOrder = pts.map((r, i) => i).sort((a, b) => depth[a] - depth[b] || (pts[a].rk ?? 1e9) - (pts[b].rk ?? 1e9) || (pts[b].tile ? 1 : 0) - (pts[a].tile ? 1 : 0)
       || (pts[b].kids?.length || 0) - (pts[a].kids?.length || 0) || (pts[a].tr || pts[a].local).localeCompare(pts[b].tr || pts[b].local));
     const g = new THREE.BufferGeometry();
     g.setAttribute('position', new THREE.BufferAttribute(pos, 3));
