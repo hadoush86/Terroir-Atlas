@@ -400,3 +400,26 @@ details.fold > summary { color: var(--accent); letter-spacing: .01em; }
 #sheet figure.prod-pic figcaption { font-size: 10px; line-height: 1.3; color: var(--muted); margin-top: 3px; }
 #sheet figure.prod-pic figcaption a { color: var(--link); }
 #sheet li.producer a.prod-site { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+
+/* ================================================================ v9.9 glass (13 Dec 2026)
+   Real frosted glass needs something behind it: on wide screens the map now runs on under the side panel (the view is
+   centred on the part left of it, main.js frameVisible), and the panel and bottom sheet are clearer, with a stronger blur,
+   a top specular edge and a soft inner rim. Text sits on a tint dense enough to keep 4.5:1 contrast on any imagery. */
+:root { --pane: rgba(16, 14, 19, .58); --pane-hi: rgba(255, 246, 230, .10); }
+:root[data-theme="light"] { --pane: rgba(250, 247, 241, .66); --pane-hi: rgba(255, 255, 255, .55); }
+@media (min-width: 720px) and (min-aspect-ratio: 3/4) { #stage { grid-column: 1 / -1; } #sheet { z-index: 20; } }
+@media (max-height: 480px) and (orientation: landscape) { #stage { grid-column: 1 / -1; } #sheet { z-index: 20; } }
+#sheet {
+  background: linear-gradient(180deg, var(--pane-hi), rgba(255, 255, 255, 0) 120px), var(--pane);
+  -webkit-backdrop-filter: blur(34px) saturate(190%) brightness(1.04); backdrop-filter: blur(34px) saturate(190%) brightness(1.04);
+  border: 1px solid var(--glass-edge);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .28), inset 0 0 0 1px rgba(255, 255, 255, .04), 0 24px 60px rgba(0, 0, 0, .34), 0 2px 8px rgba(0, 0, 0, .18);
+}
+.chip, #topbar .icon-btn, #q, .badge, .legend {
+  -webkit-backdrop-filter: blur(24px) saturate(190%); backdrop-filter: blur(24px) saturate(190%);
+  box-shadow: inset 0 1px 0 var(--glass-hi), inset 0 -1px 0 rgba(0, 0, 0, .06), 0 6px 18px rgba(0, 0, 0, .22);
+}
+#sheet a { color: var(--link); text-decoration-color: color-mix(in srgb, var(--link) 45%, transparent); text-underline-offset: 2px; }
+@media (prefers-reduced-transparency: reduce) {
+  #sheet, .chip, #topbar .icon-btn, #q, .badge, .legend { background: var(--glass-strong); -webkit-backdrop-filter: none; backdrop-filter: none; }
+}

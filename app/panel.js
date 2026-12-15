@@ -477,6 +477,16 @@ export async function grapeSheet(id) {
 }
 
 export function legendHTML(layers, meta) {
+  const ct = layers.contours ? contourRow(meta) : '';
+  return legendBase(layers, meta) + ct;
+}
+/** Contour interval: the same rule as the terrain shader (fx.js), about 24 lines or fewer over the tile's relief. */
+function contourRow(meta) {
+  const relief = Math.max(1, meta.z_range_m[1] - meta.z_range_m[0]);
+  const step = [5, 10, 20, 25, 50, 100, 200, 250, 500].find(v => relief / v <= 24) || 1000;
+  return `<div class="row"><i style="background:#3a2a18;height:2px"></i>Contours every ${step} m, bold every ${step * 5} m</div>`;
+}
+function legendBase(layers, meta) {
   if (layers.soil) return '<b>Soil (SoilGrids WRB)</b>' + meta.soil.legend.map(l => `<div class="row"><i style="background:${esc(l.color)}"></i>${esc(l.class)}</div>`).join('');
   if (layers.slope) return '<b>Slope</b>' + SLOPE_STOPS.map(([d, c]) => `<div class="row"><i style="background:rgb(${c})"></i>${d}°+</div>`).join('');
   if (layers.aspect) return '<b>Aspect (facing)</b>' + Object.entries(ASPECT_COLS).map(([k, c]) => `<div class="row"><i style="background:rgb(${c})"></i>${k}</div>`).join('') +
@@ -486,7 +496,7 @@ export function legendHTML(layers, meta) {
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v9-8';
+export const APP_VERSION = 'ta-v9-9';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]

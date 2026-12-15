@@ -11,10 +11,12 @@ import { maybeTour, startTour, guideHTML } from './guide.js';
 import * as X from './explore.js';
 import * as Fav from './favs.js';
 import { startEntry, cancelEntry, stampCode, stampYear } from './entry.js';
+import * as FX from './fx.js';
+import { isDark } from './theme.js';
 
 const $ = s => document.querySelector(s);
 const app = $('#app'), canvas = $('#gl'), sheetBody = $('#sheet-body'), statusEl = $('#status');
-const state = { level: 'globe', country: null, region: null, layers: { soil: false, vineyards: true, slope: false, aspect: false },
+const state = { level: 'globe', country: null, region: null, layers: { soil: false, vineyards: true, slope: false, aspect: false, contours: false },
   tile: null, terrainScene: null, labels: [], dirty: true, anim: null, paused: false, tool: null, prof: [] };
 
 // ---------------------------------------------------------------- renderer, camera, controls
@@ -32,6 +34,7 @@ function resize() {
   const w = canvas.clientWidth, h = canvas.clientHeight;
   if (!w || !h || !renderer) return;
   renderer.setSize(w, h, false);
+  FX.setResolution(w, h);
   if (camera) { camera.aspect = w / h; frameVisible(); }
   state.dirty = true;
 }
@@ -45,7 +48,10 @@ function frameVisible() {
   const overlay = getComputedStyle(sh).position === 'fixed';
   const top = Math.max(0, bar.bottom - c.top), bottom = overlay ? Math.max(0, c.bottom - sr.top) : 0;
   const dy = THREE.MathUtils.clamp((bottom - top) / 2, -h * 0.2, h * 0.22);
-  if (Math.abs(dy) < 2) camera.clearViewOffset(); else camera.setViewOffset(w, h, 0, Math.round(dy), w, h);
+  // wide screens: the map runs on under the glass side panel; centre the view on the part left of it
+  const side = !overlay && sr.width > 0 && sr.left > c.left + w * 0.4 ? Math.max(0, c.right - sr.left) : 0;
+  const dx = Math.round(side / 2);
+  if (Math.abs(dy) < 2 && !dx) camera.clearViewOffset(); else camera.setViewOffset(w, h, dx, Math.round(dy), w, h);
   camera.updateProjectionMatrix();
   state.dirty = true;
 }
@@ -72,6 +78,7 @@ function loop(t) {
   requestAnimationFrame(loop);
   if (state.paused) return;
   if (state.anim) { state.anim(t); state.dirty = true; }
+  if (FX.tick(t)) state.dirty = true;
   if (grab.step(t)) state.dirty = true;
   // OrbitControls damping is per frame; step it at a fixed 60 Hz so a flick glides the same distance on a 30, 60 or
   // 120 Hz screen (phones vary their refresh rate, which made the motion feel inconsistent)
@@ -84,6 +91,9 @@ function loop(t) {
   const scene = state.level === 'region' && state.terrainScene ? state.terrainScene : globe?.scene;
   if (!scene) return;
   if (scene === globe?.scene) globe.tick(camera);
+  // filmic tone mapping for the sunlit terrain; the globe keeps its own colour handling
+  const tm = scene === globe?.scene ? THREE.NoToneMapping : THREE.ACESFilmicToneMapping;
+  if (renderer.toneMapping !== tm) renderer.toneMapping = tm;
   renderer.render(scene, camera);
   placeLabels();
   placeRegionLabels(placeCountryLabels());
@@ -366,29 +376,50 @@ async function memberGeom(id) {
   return reg.location?.boundary_file ? (await getJSON('data/' + reg.location.boundary_file)).features[0].geometry : null;
 }
 
-async function buildTerrainScene(tile, r, regs) {
+async function buildTerrainScene(tile, r, regs, keepView = false) {
+  FX.reset();
   const scene = new THREE.Scene();
-  scene.background = new THREE.Color(sceneBg());
-  scene.add(new THREE.HemisphereLight(0xffffff, 0x3a3328, 1.35));
-  const sun = new THREE.DirectionalLight(0xffffff, 1.5);
-  // soft late-morning light from the equator side (south in the north, north in the south)
   const south = (r.xy?.[1] ?? 1) >= 0;
-  sun.position.set(-0.6, 1.1, south ? 0.9 : -0.9); scene.add(sun);
+  const pal = FX.palette(isDark()), sd = FX.sunDir(south);
+  scene.background = new THREE.Color(pal.horizon);
+  const hemi = new THREE.HemisphereLight(pal.sky, pal.gnd, pal.hemiI); scene.add(hemi);
+  // low warm sun from the equator side and the west; its shadows are baked into the terrain (fx.js)
+  const sun = new THREE.DirectionalLight(pal.sun, pal.sunI);
+  sun.position.copy(sd); scene.add(sun);
+  renderer.toneMappingExposure = pal.exp;
   tile.derive();
   const geom = await memberGeom(r.id);
   if (geom) tile.setMember(geom);
   tile.compose(state.layers);
   const lowEnd = Math.min(screen.width, screen.height) < 500 && devicePixelRatio > 2;
   const mesh = tile.mesh || tile.buildMesh(lowEnd ? 384 : 512);
-  scene.add(mesh);
-  // outlines: children of the selected appellation (white) and the other appellations sharing this tile (thin, grey)
+  if (!mesh.material.userData.u) {
+    if (!tile.shadowTex) tile.shadowTex = FX.bakeShadow(tile, sd);
+    FX.patchTerrain(mesh.material, tile.shadowTex, tile.meta.exaggeration, tile.meta.z_range_m);
+  }
+  mesh.material.userData.u.uContour.value = state.layers.contours ? 1 : 0;
+  const span = Math.max(tile.W, tile.H) * tile.meta.grid.res_m;
+  const st = FX.stage(scene, tile, mesh, pal, span);
+  st.sky.material.uniforms.uSun.value.copy(sd);
+  // the terrain block: surface, diorama walls and borders rise together
+  const land = new THREE.Group(); land.add(mesh, st.grp); scene.add(land);
+  state.land = land;
+  const lines = new THREE.Group(); land.add(lines);
+  if (geom) lines.add(FX.border(tile, geom, 'main'));
+  // outlines: children of the selected appellation (white) and the other appellations sharing this tile (thin, light)
   const members = Object.keys(tile.meta.members || {}).filter(m => m !== r.id && !r.kids.includes(m));
+  const addLine = (g, kind) => { const b = FX.border(tile, g, kind); lines.add(b); if (state.rising) FX.fadeIn(b, 450, 0); requestRender(); };
   for (const m of members) {
-    memberGeom(m).then(g => { if (g && state.tile === tile) { const o = tile.outline(g, 0x9aa7b4); o.material.opacity = 0.55; scene.add(o); requestRender(); } }).catch(() => {});
+    memberGeom(m).then(g => { if (g && state.tile === tile) addLine(g, 'other'); }).catch(() => {});
   }
   for (const kid of r.kids) {
     getJSON(`data/regions/${kid}.json`).then(k => k.location?.boundary_file && getJSON('data/' + k.location.boundary_file))
-      .then(fc => { if (fc && state.tile === tile) { scene.add(tile.outline(fc.features[0].geometry, 0xffffff)); requestRender(); } }).catch(() => {});
+      .then(fc => { if (fc && state.tile === tile) addLine(fc.features[0].geometry, 'kid'); }).catch(() => {});
+  }
+  if (!reducedMotion() && !keepView) {
+    state.rising = true;
+    FX.rise(land, 1300, () => { state.rising = false; });
+    FX.fadeIn(lines, 500, 1000);
   }
   // labels: region + children at their centroids
   const utm = makeUTM(tile.meta.crs);
@@ -397,9 +428,8 @@ async function buildTerrainScene(tile, r, regs) {
   renderLabels();
   state.terrainScene = scene;
   // camera: oblique view from the equator side
-  const span = Math.max(tile.W, tile.H) * tile.meta.grid.res_m;
   const zc = ((tile.meta.z_range_m[0] + tile.meta.z_range_m[1]) / 2) * tile.meta.exaggeration;
-  camera.near = span / 2000; camera.far = span * 8; camera.updateProjectionMatrix();
+  camera.near = span / 2000; camera.far = span * 12; camera.updateProjectionMatrix();
   controls.enableRotate = true; grab.stop();
   controls.minDistance = span * 0.03; controls.maxDistance = span * 2.2; controls.enablePan = true;
   controls.maxPolarAngle = Math.PI * 0.47; controls.screenSpacePanning = false;
@@ -414,7 +444,7 @@ async function buildTerrainScene(tile, r, regs) {
   controls.target.set(0, zc, 0); controls.maxDistance = Math.max(controls.maxDistance, dist * 1.6); controls.update();
   requestRender();
   // arrival: settle gently from a higher, wider view into the oblique one
-  if (!reducedMotion()) {
+  if (!reducedMotion() && !keepView) {
     const end = camera.position.clone(), tgt = controls.target.clone();
     camera.position.sub(tgt).multiplyScalar(1.3).add(tgt); camera.position.y += dist * 0.25; controls.update();
     fly(end, tgt, 1500, true);
@@ -539,6 +569,11 @@ $('#toolbar').addEventListener('click', e => {
   if (t && state.tile) { state.tool === 'profile' ? endProfile() : startProfile(); return; }
   const b = e.target.closest('[data-layer]'); if (!b || !state.tile) return;
   const k = b.dataset.layer, on = !state.layers[k];
+  if (k === 'contours') {
+    state.layers.contours = on; b.setAttribute('aria-pressed', String(on));
+    const u = state.tile.mesh?.material.userData.u; if (u) u.uContour.value = on ? 1 : 0;
+    updateLegend(); requestRender(); return;
+  }
   if (k === 'slope' && on) state.layers.aspect = false;
   if (k === 'aspect' && on) state.layers.slope = false;
   state.layers[k] = on;
@@ -673,7 +708,13 @@ document.addEventListener('click', e => {
 });
 onTheme(() => {
   if (globe) globe.scene.background = new THREE.Color(sceneBg());
-  if (state.terrainScene) state.terrainScene.background = new THREE.Color(sceneBg());
+  // the terrain's sky, haze and light follow the appearance: rebuild the open region's scene
+  if (state.terrainScene && state.tile && state.region) {
+    const c = camera.position.clone(), tg = controls.target.clone(), id = state.region;
+    getJSON('data/web/regions.json').then(regs => { const r = regs.find(x => x.id === id);
+      if (r && state.region === id && state.tile) return buildTerrainScene(state.tile, r, regs, true); })
+      .then(() => { camera.position.copy(c); controls.target.copy(tg); controls.update(); requestRender(); });
+  }
   requestRender();
 });
 

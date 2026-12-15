@@ -104,11 +104,8 @@ export class TerrainTile {
         d[k] = d[k] * 0.35 + col[0] * 0.65; d[k + 1] = d[k + 1] * 0.35 + col[1] * 0.65; d[k + 2] = d[k + 2] * 0.35 + col[2] * 0.65;
       }
       if (layers.vineyards && vy && vy[k] > 127) { d[k] = d[k] * 0.5 + 197 * 0.5; d[k + 1] = d[k + 1] * 0.5 + 139 * 0.5; d[k + 2] = d[k + 2] * 0.5 + 224 * 0.5; }
-      if (!inside) { d[k] *= 0.5; d[k + 1] *= 0.52; d[k + 2] *= 0.56; }
-      else {
-        const e = (xx, yy) => mk[(Math.min(ch - 1, Math.max(0, yy)) * cw + Math.min(cw - 1, Math.max(0, xx))) * 4] <= 127;
-        if (e(x + 2, y) || e(x - 2, y) || e(x, y + 2) || e(x, y - 2)) { d[k] = 242; d[k + 1] = 200; d[k + 2] = 98; }
-      }
+      // outside the appellation: darker and partly desaturated, so the area itself stands out (the border is a vector line, fx.js)
+      if (!inside) { const l = (d[k] * 0.3 + d[k + 1] * 0.59 + d[k + 2] * 0.11); d[k] = (d[k] * 0.65 + l * 0.35) * 0.68; d[k + 1] = (d[k + 1] * 0.65 + l * 0.35) * 0.69; d[k + 2] = (d[k + 2] * 0.65 + l * 0.35) * 0.72; }
     }
     g.putImageData(out, 0, 0);
     if (!this.colorTex) { this.colorTex = new THREE.CanvasTexture(c); this.colorTex.colorSpace = THREE.SRGBColorSpace; }
