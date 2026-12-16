@@ -18,6 +18,7 @@ const OFM = 'https://tiles.openfreemap.org/planet';
 const IGN = 'https://data.geopf.fr/wmts?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=ORTHOIMAGERY.ORTHOPHOTOS&STYLE=normal&TILEMATRIXSET=PM&FORMAT=image/jpeg&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}';
 const USGS = 'https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/tile/{z}/{y}/{x}';
 const CREDIT = {
+  earth: '<a href="https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/" target="_blank" rel="noopener">Blue Marble: Next Generation</a> with shaded relief and bathymetry, NASA Earth Observatory (Reto Stöckli), via NASA GIBS',
   sat: '<a href="https://cloudless.eox.at" target="_blank" rel="noopener">EOxCloudless 2016</a> by EOX IT Services GmbH (contains modified Copernicus Sentinel data 2016)',
   dem: 'Elevation: <a href="https://registry.opendata.aws/terrain-tiles/" target="_blank" rel="noopener">AWS Terrain Tiles</a>',
   ign: 'Aerial photos of France: <a href="https://geoservices.ign.fr/bdortho" target="_blank" rel="noopener">IGN BD ORTHO</a> (Licence Ouverte 2.0)',
@@ -64,9 +65,11 @@ function style(dark) {
     sky: { 'sky-color': dark ? '#0b1626' : '#bcd3ea', 'horizon-color': dark ? '#24324a' : '#e8eef4', 'fog-color': dark ? '#0d1522' : '#dfe7ef',
       'sky-horizon-blend': 0.6, 'horizon-fog-blend': 0.7, 'fog-ground-blend': 0.85, 'atmosphere-blend': ['interpolate', ['linear'], ['zoom'], 0, 1, 6, 0.6, 9, 0] },
     sources: {
-      // the same imagery at low detail (zoom 0-3, 85 tiles, 864 KB) shipped with the app: always under the sharp
-      // tiles, so turning the globe never shows black slices while they load
-      earth: { type: 'raster', tiles: [EARTH], tileSize: 256, maxzoom: 3 },
+      // the globe's own picture, shipped with the app: NASA Blue Marble Next Generation with shaded relief and bathymetry (zoom 0-4, 341 tiles, 3.7 MB).
+      // One seamless cloud-free mosaic: the 2016 EOX picture has light scene stripes over China and India at globe
+      // size, and its tiles loading in turn showed as black slices
+      // drawn at tileSize 128 so each view uses tiles one step finer than 256 would pick
+      earth: { type: 'raster', tiles: [EARTH], tileSize: 128, maxzoom: 4, attribution: CREDIT.earth },
       // the four whole-world tiles alone: every one of them is on screen at globe zoom, so they are always loaded and
       // the far side is already there when the globe turns
       earth1: { type: 'raster', tiles: [EARTH], tileSize: 256, maxzoom: 1 },
@@ -90,8 +93,11 @@ function style(dark) {
         'raster-brightness-max': dark ? 0.86 : 1, 'raster-fade-duration': 0, 'raster-resampling': 'linear' } },
       { id: 'earth', type: 'raster', source: 'earth', paint: { 'raster-saturation': -0.08, 'raster-contrast': 0.06,
         'raster-brightness-max': dark ? 0.86 : 1, 'raster-fade-duration': 0, 'raster-resampling': 'linear' } },
-      { id: 'sat', type: 'raster', source: 'sat',
-        paint: { 'raster-saturation': -0.08, 'raster-contrast': 0.06, 'raster-brightness-max': dark ? 0.86 : 1, 'raster-fade-duration': 180,
+      // the detailed EOX tiles only from zoom 3.4, fading in by 4.2: the globe and the largest countries use the
+      // seamless Blue Marble picture above
+      { id: 'sat', type: 'raster', source: 'sat', minzoom: 3.4,
+        paint: { 'raster-opacity': ['interpolate', ['linear'], ['zoom'], 3.4, 0, 4.2, 1],
+          'raster-saturation': -0.08, 'raster-contrast': 0.06, 'raster-brightness-max': dark ? 0.86 : 1, 'raster-fade-duration': 180,
           'raster-resampling': 'linear' } },
       ...['ign', 'usgs'].map(id => ({ id: `${id}-photo`, type: 'raster', source: id, minzoom: 11.6,
         paint: { 'raster-opacity': ['interpolate', ['linear'], ['zoom'], 11.6, 0, 12.6, 1], 'raster-fade-duration': 220, 'raster-saturation': -0.05,

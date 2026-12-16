@@ -557,7 +557,7 @@ function legendBase(layers, meta) {
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v10-25';
+export const APP_VERSION = 'ta-v10-26';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]
@@ -574,6 +574,7 @@ export function aboutHTML(themePref = 'system') {
   <h2>Data and licences</h2><ul class="list">
   <li>Copernicus DEM GLO-30/GLO-90 © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA.</li>
   <li>Contains modified Copernicus Sentinel data (Sentinel-2 L2A), via Earth Search (Element 84) on AWS Open Data. This includes the flat satellite views of areas without an official outline; their approximate positions come from the official registers or from GeoNames (CC BY 4.0), as each area's sources say.</li>
+  <li>Globe imagery: Blue Marble: Next Generation, shaded relief and bathymetry, by Reto Stöckli, NASA Earth Observatory (https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/), tiles from NASA GIBS (https://gibs.earthdata.nasa.gov). NASA images are generally not subject to copyright in the United States; credit: NASA Earth Observatory (NASA Images and Media Usage Guidelines, https://www.nasa.gov/nasa-brand-center/images-and-media/).</li>
   <li>Map imagery: EOxCloudless 2016 (https://cloudless.eox.at) by EOX IT Services GmbH (contains modified Copernicus Sentinel data 2016), CC BY 4.0.</li>
   <li>Aerial photographs of France: IGN BD ORTHO via the Géoplateforme, Licence Ouverte 2.0 (Etalab). Aerial photographs of the United States: USGS The National Map, public domain.</li>
   <li>Map relief: AWS Terrain Tiles (Mapzen terrarium; SRTM, GMTED2010, ETOPO1, USGS 3DEP and other national models), via the Registry of Open Data on AWS.</li>
