@@ -1,12 +1,16 @@
 // Fuzzy, accent-insensitive search over countries, regions (local/translit/alt names) and grapes (incl. synonyms).
 import { getJSON, norm } from './util.js';
+import { STYLE_SEARCH } from './styles.js';
+import { PAGE_SEARCH } from './pages.js';
 
 let items = null, byId = null;
 const tri = s => { const t = new Set(), p = `  ${s} `; for (let i = 0; i < p.length - 2; i++) t.add(p.slice(i, i + 3)); return t; };
 
 export async function load() {
   if (items) return items;
-  const raw = await getJSON('data/web/search.json');
+  const raw = (await getJSON('data/web/search.json'))
+    .concat(STYLE_SEARCH.map(([id, t, n]) => ({ k: 'style', id, t, s: 'Wine style', n: n.map(norm) })),
+      PAGE_SEARCH.map(([id, t, s, n]) => ({ k: 'page', id, t, s, n: n.map(norm) })));
   // trigrams computed once here, not on every keystroke (audit item 9)
   items = raw.map(x => { const nt = norm(x.t); return { ...x, nt, tt: tri(nt), tris: x.n.map(k => tri(k)) }; });
   byId = new Map(items.map(x => [x.k + ':' + x.id, x]));
@@ -47,7 +51,7 @@ export function query(q, limit = 12) {
       if (s > best) { best = s; via = it.n[j]; }
     }
     if (!best) continue;
-    const kindBoost = it.k === 'country' ? 3 : it.k === 'region' ? 2 : 1;
+    const kindBoost = it.k === 'country' ? 3 : it.k === 'region' || it.k === 'style' ? 2 : 1;
     // other spellings of a place (local or alternative names) count as its own name; for grapes they are VIVC synonyms
     const isSyn = it.k === 'grape' && via && own < best;
     const r = { ...it, tris: undefined, tt: undefined, score: (isSyn ? Math.min(best, SYN_MAX) : best) + kindBoost, why: isSyn ? `also called “${via}”` : null };

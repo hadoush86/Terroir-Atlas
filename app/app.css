@@ -567,3 +567,24 @@ body.season-on #immersive .cap h2 { font-size: clamp(26px, 5vw, 40px); }
 .filters select { -webkit-appearance: none; appearance: none; padding-right: 34px;
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath d='M3 4.5l3 3 3-3' fill='none' stroke='%23999' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
   background-repeat: no-repeat; background-position: right 12px center; }
+
+/* Phase 2: typical (planted) grapes, always labelled as typical, never as a rule */
+.typ { display: inline-block; font-size: 11px; font-weight: 600; letter-spacing: .02em; padding: 1px 7px; border-radius: 999px;
+  border: 1px solid var(--line); background: var(--fill-2); color: var(--muted); vertical-align: 1px; white-space: nowrap; }
+.typ-label { font-size: 14px; color: var(--muted); margin: 4px 0 8px; }
+.cbar { display: flex; height: 10px; border-radius: 999px; overflow: hidden; margin: 6px 0 10px; border: 1px solid var(--line); }
+.cbar i { display: block; height: 100%; }
+ul.typical { list-style: none; padding: 0; margin: 0 0 8px; }
+ul.typical li { display: grid; grid-template-columns: minmax(0, 1fr) 34% 3.4em; align-items: center; gap: 10px; min-height: var(--tap); border-bottom: 1px solid var(--line); }
+ul.typical li:last-child { border-bottom: 0; }
+ul.typical .gname { overflow-wrap: anywhere; }
+ul.typical .gbar { height: 6px; border-radius: 999px; background: var(--fill-2); overflow: hidden; }
+ul.typical .gbar i { display: block; height: 100%; background: var(--accent-fill); border-radius: 999px; }
+ul.typical .gpct { text-align: right; font-variant-numeric: tabular-nums; color: var(--muted); }
+ul.typical li.other .gname { color: var(--muted); }
+@media (prefers-reduced-motion: no-preference) { ul.typical .gbar i { transition: width .4s var(--ease); } }
+dl.gloss dt { font-weight: 650; margin-top: 14px; }
+dl.gloss dd { margin: 4px 0 0; }
+table.cov { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+table.cov th, table.cov td { text-align: left; padding: 10px 6px; border-bottom: 1px solid var(--line); min-height: var(--tap); }
+table.cov td:last-child, table.cov th:last-child { text-align: right; }

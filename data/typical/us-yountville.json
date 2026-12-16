@@ -1,0 +1,96 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "county",
+  "names": [
+   "Napa"
+  ],
+  "label": "Napa County"
+ },
+ "year": 2025,
+ "total_ha": 17998,
+ "grapes": [
+  {
+   "name": "Cabernet Sauvignon",
+   "colour": "red",
+   "pct": 50.9,
+   "ha": 9152,
+   "id": "cabernet-sauvignon"
+  },
+  {
+   "name": "Chardonnay",
+   "colour": "white",
+   "pct": 13.6,
+   "ha": 2448,
+   "id": "chardonnay-blanc"
+  },
+  {
+   "name": "Merlot",
+   "colour": "red",
+   "pct": 8.8,
+   "ha": 1579,
+   "id": "merlot-noir"
+  },
+  {
+   "name": "Sauvignon Blanc",
+   "colour": "white",
+   "pct": 6.3,
+   "ha": 1136,
+   "id": "sauvignon-blanc"
+  },
+  {
+   "name": "Pinot Noir",
+   "colour": "red",
+   "pct": 5.1,
+   "ha": 921,
+   "id": "pinot-noir"
+  },
+  {
+   "name": "Zinfandel",
+   "colour": "red",
+   "pct": 3.1,
+   "ha": 563,
+   "id": "primitivo"
+  },
+  {
+   "name": "Cabernet Franc",
+   "colour": "red",
+   "pct": 2.9,
+   "ha": 528,
+   "id": "cabernet-franc"
+  },
+  {
+   "name": "Petite Sirah",
+   "colour": "red",
+   "pct": 1.7,
+   "ha": 307,
+   "id": "durif"
+  }
+ ],
+ "other_pct": 7.6,
+ "colours": {
+  "red": 78.3,
+  "white": 21.7
+ },
+ "note": "Share of wine-grape area planted in Napa County in 2025. Published per county, so this describes the county as a whole, not only Yountville. What is planted, not a rule: US wine areas do not restrict grape varieties.",
+ "sources": [
+  {
+   "url": "https://www.nass.usda.gov/Statistics_by_State/California/Publications/Specialty_and_Other_Releases/Grapes/Acreage/",
+   "title": "California Grape Acreage Report, 2025 crop (Tables 6 and 7: wine grape acreage by variety and county)",
+   "publisher": "USDA National Agricultural Statistics Service, Pacific Regional Field Office",
+   "licence": "Public domain (US Government work)",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  },
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (county list per AVA)",
+   "publisher": "UC Davis Library, AVA Digitizing Project",
+   "licence": "CC0",
+   "accessed": "2026-12-16",
+   "tier": "scholarly"
+  }
+ ],
+ "id": "us-yountville"
+}

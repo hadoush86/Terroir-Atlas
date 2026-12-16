@@ -15,6 +15,8 @@ import { cancelEntry } from './entry.js';
 import * as FX from './fx.js';
 import { isDark } from './theme.js';
 import * as Win from './immersive.js';
+import * as Styles from './styles.js';
+import * as Pages from './pages.js';
 
 const $ = s => document.querySelector(s);
 const app = $('#app'), canvas = $('#gl'), sheetBody = $('#sheet-body'), statusEl = $('#status');
@@ -289,6 +291,7 @@ async function showGlobe() {
     <p class="beginner-only">Tap a country or a wine area on the map, or search for a region, village or grape (synonyms work, e.g. Cannonau or Kékfrankos).
     ${mapOK ? `Come closer and the appellation borders and names appear; tilt with two fingers to see the slopes. ${n3d} regions also open as a 3D study with soil, slope and aspect.` : `${n3d} regions have 3D terrain on devices that can show it.`}</p>
     <p><a class="rowbtn" href="#/help" style="text-decoration:none">New here? <b>How to use the atlas</b> ›</a></p>
+    <p><a class="rowbtn" href="#/s" style="text-decoration:none">Browse by <b>wine style</b>: red, white, sparkling, sweet… ›</a></p>
     ${Fav.list().length ? `<h2>Your favourites</h2>${Fav.rows(Fav.list().slice(0, 5))}${Fav.list().length > 5 ? `<a class="link" href="#/fav">All ${Fav.list().length} favourites ›</a>` : ''}` : ''}
     <h2>Countries (${wine.length})</h2>
     ${wine.sort((a, b) => a.name.localeCompare(b.name)).map(c => `<button class="rowbtn" data-go="#/c/${c.iso}">${esc(c.name)} ${localAlt(c.local, c.iso) ? `<span class="src">${esc(c.local)}</span>` : ""}</button>`).join('')}
@@ -687,7 +690,7 @@ async function runSearch() {
   if (q.value !== asked) return; // typed on meanwhile
   current = res;
   sel = -1;
-  const KIND = { country: 'Country', region: 'Wine area', grape: 'Grape' };
+  const KIND = { country: 'Country', region: 'Wine area', grape: 'Grape', style: 'Wine style', page: 'Page' };
   results.innerHTML = current.map((r, i) => `<li role="option" id="opt-${i}" aria-selected="false" data-i="${i}">
       <span class="k">${KIND[r.k] || r.k}${r.why ? ` · <span class="why">${esc(r.why)}</span>` : ''}</span><span class="t">${esc(r.t)}</span><span class="s">${esc(r.s)}</span></li>`).join('')
     || (q.value.trim().length > 1 ? '<li role="option" aria-disabled="true"><span class="s">No match</span></li>' : '');
@@ -703,7 +706,7 @@ function choose(i) {
   clearTimeout(qTimer);
   results.hidden = true; q.setAttribute('aria-expanded', 'false'); q.blur();
   q.value = ''; current = []; results.innerHTML = ''; q.removeAttribute('aria-activedescendant');
-  location.hash = r.k === 'country' ? `#/c/${r.id}` : r.k === 'region' ? `#/r/${r.id}` : `#/g/${r.id}`;
+  location.hash = r.k === 'country' ? `#/c/${r.id}` : r.k === 'region' ? `#/r/${r.id}` : r.k === 'style' ? `#/s/${r.id}` : r.k === 'page' ? r.id : `#/g/${r.id}`;
 }
 results.addEventListener('click', e => { const li = e.target.closest('[data-i]'); if (li) choose(+li.dataset.i); });
 q.addEventListener('keydown', e => {
@@ -780,8 +783,10 @@ function compareBtn(id) {
 // a find box over a long list (France has 1,356 areas): hides the rows that do not contain what is typed
 sheetBody.addEventListener('input', e => {
   const f = e.target.closest('[data-find]'); if (!f) return;
-  const list = sheetBody.querySelector(f.dataset.find); if (!list) return;
+  let list = sheetBody.querySelector(f.dataset.find); if (!list) return;
   const n = norm(f.value.trim()); let shown = 0;
+  const all = f.dataset.findAll && sheetBody.querySelector(f.dataset.findAll);
+  if (all) { all.hidden = !n; list.hidden = !!n; if (n) list = all; else { sheetBody.querySelector('[data-find-count]').hidden = true; return; } }
   for (const b of list.children) { const hit = !n || norm(b.textContent).includes(n); b.hidden = !hit; if (hit) shown++; }
   const out = sheetBody.querySelector('[data-find-count]');
   if (out) { out.hidden = !n; out.textContent = shown ? `${fmt(shown)} region${shown === 1 ? '' : 's'} match “${f.value.trim()}”.` : `No region matches “${f.value.trim()}”.`; }
@@ -799,7 +804,7 @@ async function renderFilter() {
   $('#f-badge').hidden = !n; $('#f-badge').textContent = n || '';
   if (location.hash !== '#/f') return;
   const y = sheetBody.scrollTop;
-  setSheet(`${X.compareList().length ? `<p><a class="link" href="#/x">Compare: ${X.compareList().length} region${X.compareList().length === 1 ? '' : 's'} chosen</a></p>` : ''}<p><a class="link" href="#/fam">Grape families: Muscat, Malvasia, Pinot and more</a></p>` + await X.filterSheet(), 'Filter');
+  setSheet(`${X.compareList().length ? `<p><a class="link" href="#/x">Compare: ${X.compareList().length} region${X.compareList().length === 1 ? '' : 's'} chosen</a></p>` : ''}<p><a class="link" href="#/s">Wine styles: red, sparkling, sweet, fortified and more</a></p><p><a class="link" href="#/fam">Grape families: Muscat, Malvasia, Pinot and more</a></p>` + await X.filterSheet(), 'Filter');
   sheetBody.scrollTop = y;
   X.bindFilter(sheetBody, grapes, renderFilter, facets);
 }
@@ -856,6 +861,28 @@ async function route() {
       setSheet(html, fname);
       sheet.classList.remove('expanded', 'collapsed'); // phones: pages open at half height (audit item 13)
       crumbs(fid ? [['Grape families', '#/fam'], [fname, h]] : [['Grape families', h]]);
+      return;
+    }
+    if (Pages.PAGES.has(h)) {
+      endProfile(); leaveTerrain();
+      const [, title] = Pages.PAGE_SEARCH.find(p => p[0] === h);
+      const html = h === '#/glossary' ? Pages.glossarySheet() : h === '#/coverage' ? await Pages.coverageSheet()
+        : h === '#/changes' ? Pages.changesSheet() : Pages.sourcesSheet();
+      if (seq !== routeSeq) return;
+      setSheet(html, title); crumbs([[title, h]]);
+      sheet.classList.remove('expanded', 'collapsed');
+      return;
+    }
+    if (h === '#/s' || h.startsWith('#/s/')) {
+      endProfile(); leaveTerrain();
+      const sid = h === '#/s' ? null : decodeURIComponent(h.slice(4));
+      const html = sid ? await Styles.styleSheet(sid, regionLinks) : await Styles.stylesSheet();
+      if (seq !== routeSeq) return;
+      if (!html) { notFound(); return; }
+      const sname = sid ? (html.match(/<h1[^>]*>([^<]*)<\/h1>/) || [, sid])[1].replace(/&amp;/g, '&') : 'Wine styles';
+      setSheet(html, sname);
+      sheet.classList.remove('expanded', 'collapsed'); // phones: pages open at half height (audit item 13)
+      crumbs(sid ? [['Wine styles', '#/s'], [sname, h]] : [['Wine styles', h]]);
       return;
     }
     if (h === '#/f' || h === '#/x') {

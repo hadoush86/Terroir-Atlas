@@ -1,0 +1,75 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "department",
+  "names": [
+   "Pomán"
+  ],
+  "label": "the department of Pomán"
+ },
+ "year": 2025,
+ "total_ha": 24,
+ "grapes": [
+  {
+   "name": "Moscatel De Alejandria",
+   "colour": "white",
+   "pct": 32.2,
+   "ha": 8,
+   "id": "muscat-of-alexandria"
+  },
+  {
+   "name": "Bonarda",
+   "colour": "red",
+   "pct": 31.2,
+   "ha": 7,
+   "id": "corbeau"
+  },
+  {
+   "name": "Malbec",
+   "colour": "red",
+   "pct": 23.0,
+   "ha": 5,
+   "id": "cot"
+  },
+  {
+   "name": "Torrontes Riojano",
+   "colour": "white",
+   "pct": 9.8,
+   "ha": 2,
+   "id": "torrontes-riojano"
+  },
+  {
+   "name": "Syrah",
+   "colour": "red",
+   "pct": 1.5,
+   "ha": 0,
+   "id": "syrah"
+  },
+  {
+   "name": "Criolla Chica",
+   "colour": "red",
+   "pct": 1.1,
+   "ha": 0,
+   "id": "listan-prieto"
+  }
+ ],
+ "other_pct": 1.2,
+ "colours": {
+  "red": 57.5,
+  "white": 42.0,
+  "pink": 0.4
+ },
+ "note": "Share of vineyard area by variety in the department of Pomán, as registered with INV in 2025 (vines in production). What is planted, not a rule. Includes grapes grown for everyday and bulk wine, such as Cereza and Criolla. ",
+ "sources": [
+  {
+   "url": "https://datos.magyp.gob.ar/dataset/superficie-implantada-con-vinedos-republica-argentina",
+   "title": "Superficie con viñedos 2025 (vineyard area by variety, department and locality)",
+   "publisher": "Instituto Nacional de Vitivinicultura (INV), Argentina",
+   "licence": "CC BY 4.0",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  }
+ ],
+ "id": "ar-poman"
+}

@@ -45,7 +45,7 @@ function files(dir, ext) {
 }
 
 // 1. data the app shows (terrain tiles: only their meta.json)
-const dataDirs = ['data/regions', 'data/wines', 'data/somm', 'data/grapes', 'data/web'].map(d => path.join(ROOT, d));
+const dataDirs = ['data/regions', 'data/wines', 'data/typical', 'data/somm', 'data/grapes', 'data/web'].map(d => path.join(ROOT, d));
 let nData = 0;
 for (const d of dataDirs) for (const f of files(d, '.json')) {
   if (f.includes(`${path.sep}tiles${path.sep}`) && !f.endsWith('meta.json')) continue;

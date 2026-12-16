@@ -13,6 +13,8 @@ import json, glob, os, re, shutil, unicodedata, ast
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 RAW = os.path.join(ROOT, 'pipeline/raw/wines')
 OUT = os.path.join(ROOT, 'data/wines')
+EU_NOTE = 'Not available: the EU register holds no single document (summary specification) for this name, so its wine styles cannot be read from an official text.'
+US_NOTE = 'Not available: US wine-area rules set a boundary, not wine styles, so any colour or style may be made here.'
 EU_PUB = 'European Commission, DG AGRI (eAmbrosia)'
 SKIP_PRODUCERS = ('ar-',)  # Argentina first pass: names came from rating sheets, not a member list
 KEEP_SECOND = ('ar-valle-de-uco',)
@@ -175,7 +177,7 @@ def main():
                     'accessed': '2026-12-13', 'tier': 'official'}] if r.get('source_url') else []
             data.setdefault(rid, {})['styles'] = {
                 'list': st, 'main_grapes': main_g,
-                'note': ' '.join(x for x in notes if x) or ('No single document for this appellation in the EU register, so its styles are not listed here yet.' if not st else None),
+                'note': ' '.join(x for x in notes if x) or ((US_NOTE if rid.startswith('us-') else EU_NOTE) if not st else None),
                 'sources': src}
 
     merged = {}  # region -> (producers, notes); second pass adds to the first, never repeats a name

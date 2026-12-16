@@ -1,0 +1,89 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "department",
+  "names": [
+   "Chimbas"
+  ],
+  "label": "the department of Chimbas"
+ },
+ "year": 2025,
+ "total_ha": 534,
+ "grapes": [
+  {
+   "name": "Cereza",
+   "colour": "pink",
+   "pct": 61.8,
+   "ha": 330,
+   "id": "cereza"
+  },
+  {
+   "name": "Moscatel De Alejandria",
+   "colour": "white",
+   "pct": 6.0,
+   "ha": 32,
+   "id": "muscat-of-alexandria"
+  },
+  {
+   "name": "Syrah",
+   "colour": "red",
+   "pct": 5.7,
+   "ha": 31,
+   "id": "syrah"
+  },
+  {
+   "name": "Bonarda",
+   "colour": "red",
+   "pct": 4.8,
+   "ha": 26,
+   "id": "corbeau"
+  },
+  {
+   "name": "Torrontes Riojano",
+   "colour": "white",
+   "pct": 4.7,
+   "ha": 25,
+   "id": "torrontes-riojano"
+  },
+  {
+   "name": "Cardinal",
+   "colour": "pink",
+   "pct": 3.1,
+   "ha": 17,
+   "id": "cardinal"
+  },
+  {
+   "name": "Sultanina",
+   "colour": "white",
+   "pct": 2.7,
+   "ha": 14,
+   "id": "sultanina"
+  },
+  {
+   "name": "Torrontes Sanjuanino",
+   "colour": "white",
+   "pct": 2.5,
+   "ha": 13,
+   "id": "torrontes-sanjuanino"
+  }
+ ],
+ "other_pct": 8.7,
+ "colours": {
+  "pink": 65.4,
+  "white": 18.0,
+  "red": 16.6
+ },
+ "note": "Share of vineyard area by variety in the department of Chimbas, as registered with INV in 2025 (vines in production). What is planted, not a rule. Includes grapes grown for everyday and bulk wine, such as Cereza and Criolla. Shares are of the varieties the atlas identifies as wine grapes; the other 22% of the registered vineyard area (mostly table and raisin grapes, or varieties not identified) is left out.",
+ "sources": [
+  {
+   "url": "https://datos.magyp.gob.ar/dataset/superficie-implantada-con-vinedos-republica-argentina",
+   "title": "Superficie con viñedos 2025 (vineyard area by variety, department and locality)",
+   "publisher": "Instituto Nacional de Vitivinicultura (INV), Argentina",
+   "licence": "CC BY 4.0",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  }
+ ],
+ "id": "ar-chimbas"
+}

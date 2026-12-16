@@ -1,0 +1,89 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "department",
+  "names": [
+   "Junín"
+  ],
+  "label": "the department of Junín"
+ },
+ "year": 2025,
+ "total_ha": 9811,
+ "grapes": [
+  {
+   "name": "Malbec",
+   "colour": "red",
+   "pct": 21.1,
+   "ha": 2071,
+   "id": "cot"
+  },
+  {
+   "name": "Cereza",
+   "colour": "pink",
+   "pct": 16.9,
+   "ha": 1655,
+   "id": "cereza"
+  },
+  {
+   "name": "Criolla Grande",
+   "colour": "pink",
+   "pct": 16.2,
+   "ha": 1587,
+   "id": "criolla-grande-sanjuanina"
+  },
+  {
+   "name": "Bonarda",
+   "colour": "red",
+   "pct": 10.6,
+   "ha": 1036,
+   "id": "corbeau"
+  },
+  {
+   "name": "Pedro Gimenez",
+   "colour": "white",
+   "pct": 8.6,
+   "ha": 848,
+   "id": "pedro-gimenez"
+  },
+  {
+   "name": "Syrah",
+   "colour": "red",
+   "pct": 4.9,
+   "ha": 479,
+   "id": "syrah"
+  },
+  {
+   "name": "Chardonnay",
+   "colour": "white",
+   "pct": 3.6,
+   "ha": 351,
+   "id": "chardonnay-blanc"
+  },
+  {
+   "name": "Cabernet Sauvignon",
+   "colour": "red",
+   "pct": 3.4,
+   "ha": 337,
+   "id": "cabernet-sauvignon"
+  }
+ ],
+ "other_pct": 14.7,
+ "colours": {
+  "red": 49.4,
+  "pink": 33.1,
+  "white": 17.5
+ },
+ "note": "Share of vineyard area by variety in the department of Junín, as registered with INV in 2025 (vines in production). What is planted, not a rule. Includes grapes grown for everyday and bulk wine, such as Cereza and Criolla. Shares are of the varieties the atlas identifies as wine grapes; the other 11% of the registered vineyard area (mostly table and raisin grapes, or varieties not identified) is left out.",
+ "sources": [
+  {
+   "url": "https://datos.magyp.gob.ar/dataset/superficie-implantada-con-vinedos-republica-argentina",
+   "title": "Superficie con viñedos 2025 (vineyard area by variety, department and locality)",
+   "publisher": "Instituto Nacional de Vitivinicultura (INV), Argentina",
+   "licence": "CC BY 4.0",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  }
+ ],
+ "id": "ar-junin"
+}

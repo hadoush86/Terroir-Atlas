@@ -1,0 +1,97 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "county",
+  "names": [
+   "Kern",
+   "Los Angeles"
+  ],
+  "label": "Kern and Los Angeles counties"
+ },
+ "year": 2025,
+ "total_ha": 5695,
+ "grapes": [
+  {
+   "name": "Zinfandel",
+   "colour": "red",
+   "pct": 8.4,
+   "ha": 477,
+   "id": "primitivo"
+  },
+  {
+   "name": "Chardonnay",
+   "colour": "white",
+   "pct": 8.2,
+   "ha": 466,
+   "id": "chardonnay-blanc"
+  },
+  {
+   "name": "French Colombard",
+   "colour": "white",
+   "pct": 8.2,
+   "ha": 464,
+   "id": "colombard"
+  },
+  {
+   "name": "Rubired",
+   "colour": "red",
+   "pct": 6.8,
+   "ha": 389,
+   "id": "rubired"
+  },
+  {
+   "name": "Ruby Cabernet",
+   "colour": "red",
+   "pct": 3.4,
+   "ha": 195,
+   "id": "ruby-cabernet"
+  },
+  {
+   "name": "Merlot",
+   "colour": "red",
+   "pct": 3.4,
+   "ha": 194,
+   "id": "merlot-noir"
+  },
+  {
+   "name": "Muscat Of Alexandria",
+   "colour": "white",
+   "pct": 3.2,
+   "ha": 181,
+   "id": "muscat-of-alexandria"
+  },
+  {
+   "name": "Pinot Gris",
+   "colour": "white",
+   "pct": 2.1,
+   "ha": 122,
+   "id": "pinot-gris"
+  }
+ ],
+ "other_pct": 56.3,
+ "colours": {
+  "red": 52.1,
+  "white": 47.9
+ },
+ "note": "Share of wine-grape area planted in Kern and Los Angeles counties in 2025. Published per county, so this describes these counties as a whole, not only Antelope Valley of the California High Desert. What is planted, not a rule: US wine areas do not restrict grape varieties.",
+ "sources": [
+  {
+   "url": "https://www.nass.usda.gov/Statistics_by_State/California/Publications/Specialty_and_Other_Releases/Grapes/Acreage/",
+   "title": "California Grape Acreage Report, 2025 crop (Tables 6 and 7: wine grape acreage by variety and county)",
+   "publisher": "USDA National Agricultural Statistics Service, Pacific Regional Field Office",
+   "licence": "Public domain (US Government work)",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  },
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (county list per AVA)",
+   "publisher": "UC Davis Library, AVA Digitizing Project",
+   "licence": "CC0",
+   "accessed": "2026-12-16",
+   "tier": "scholarly"
+  }
+ ],
+ "id": "us-antelope-valley-of-the-california-high-desert"
+}

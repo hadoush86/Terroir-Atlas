@@ -1,0 +1,89 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "department",
+  "names": [
+   "Famatina"
+  ],
+  "label": "the department of Famatina"
+ },
+ "year": 2025,
+ "total_ha": 493,
+ "grapes": [
+  {
+   "name": "Malbec",
+   "colour": "red",
+   "pct": 55.5,
+   "ha": 274,
+   "id": "cot"
+  },
+  {
+   "name": "Torrontes Riojano",
+   "colour": "white",
+   "pct": 14.8,
+   "ha": 73,
+   "id": "torrontes-riojano"
+  },
+  {
+   "name": "Cabernet Sauvignon",
+   "colour": "red",
+   "pct": 8.8,
+   "ha": 43,
+   "id": "cabernet-sauvignon"
+  },
+  {
+   "name": "Cabernet Franc",
+   "colour": "red",
+   "pct": 5.5,
+   "ha": 27,
+   "id": "cabernet-franc"
+  },
+  {
+   "name": "Syrah",
+   "colour": "red",
+   "pct": 4.0,
+   "ha": 20,
+   "id": "syrah"
+  },
+  {
+   "name": "Cereza",
+   "colour": "pink",
+   "pct": 3.0,
+   "ha": 15,
+   "id": "cereza"
+  },
+  {
+   "name": "Bonarda",
+   "colour": "red",
+   "pct": 2.1,
+   "ha": 10,
+   "id": "corbeau"
+  },
+  {
+   "name": "Criolla Chica",
+   "colour": "red",
+   "pct": 1.3,
+   "ha": 7,
+   "id": "listan-prieto"
+  }
+ ],
+ "other_pct": 5.0,
+ "colours": {
+  "red": 79.9,
+  "white": 16.9,
+  "pink": 3.2
+ },
+ "note": "Share of vineyard area by variety in the department of Famatina, as registered with INV in 2025 (vines in production). What is planted, not a rule. Includes grapes grown for everyday and bulk wine, such as Cereza and Criolla. Shares are of the varieties the atlas identifies as wine grapes; the other 4% of the registered vineyard area (mostly table and raisin grapes, or varieties not identified) is left out.",
+ "sources": [
+  {
+   "url": "https://datos.magyp.gob.ar/dataset/superficie-implantada-con-vinedos-republica-argentina",
+   "title": "Superficie con viñedos 2025 (vineyard area by variety, department and locality)",
+   "publisher": "Instituto Nacional de Vitivinicultura (INV), Argentina",
+   "licence": "CC BY 4.0",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  }
+ ],
+ "id": "ar-famatina"
+}

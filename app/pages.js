@@ -1,0 +1,104 @@
+// Reference pages (Phase 2, items 13 and 14): glossary, coverage, change log, how sources are kept up to date.
+// Every definition rests on the official text linked beside it; nothing here is a tasting opinion.
+import { getJSON, esc, escN, fmt, srcList } from './util.js';
+
+const EU1308 = { url: 'https://eur-lex.europa.eu/eli/reg/2013/1308/oj', title: 'Regulation (EU) No 1308/2013 (common organisation of the markets), Article 93 and Annex VII Part II', publisher: 'European Union, EUR-Lex', tier: 'official' };
+const EU2019_33 = { url: 'https://eur-lex.europa.eu/eli/reg_del/2019/33/oj', title: 'Delegated Regulation (EU) 2019/33, Annex III (sugar content terms)', publisher: 'European Union, EUR-Lex', tier: 'official' };
+const EU1169 = { url: 'https://eur-lex.europa.eu/eli/reg/2011/1169/oj', title: 'Regulation (EU) No 1169/2011 (food information to consumers), Annex II point 12', publisher: 'European Union, EUR-Lex', tier: 'official' };
+const EU2021_2117 = { url: 'https://eur-lex.europa.eu/eli/reg/2021/2117/oj', title: 'Regulation (EU) 2021/2117 (dealcoholised wines)', publisher: 'European Union, EUR-Lex', tier: 'official' };
+const CFR425 = { url: 'https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25', title: '27 CFR § 4.25 Appellations of origin', publisher: 'US Electronic Code of Federal Regulations (TTB)', tier: 'official' };
+const CFR432 = { url: 'https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-D/section-4.32', title: '27 CFR § 4.32 Mandatory label information (sulfite declaration)', publisher: 'US Electronic Code of Federal Regulations (TTB)', tier: 'official' };
+const CFR9 = { url: 'https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9', title: '27 CFR Part 9 American Viticultural Areas', publisher: 'US Electronic Code of Federal Regulations (TTB)', tier: 'official' };
+const INAO = { url: 'https://www.inao.gouv.fr/', title: 'INAO: AOC/AOP and IGP', publisher: "Institut national de l'origine et de la qualité (INAO)", tier: 'official' };
+const KOPPEN = { url: 'https://doi.org/10.5194/hess-11-1633-2007', title: 'Peel, Finlayson and McMahon (2007), Updated world map of the Köppen-Geiger climate classification', publisher: 'Hydrology and Earth System Sciences 11:1633', tier: 'scholarly' };
+const WRB = { url: 'https://www.fao.org/soils-portal/data-hub/soil-classification/world-reference-base/en/', title: 'World Reference Base for Soil Resources', publisher: 'FAO / IUSS', tier: 'official' };
+
+/** [term, plain-English meaning, sources]. Legal terms first, then the atlas's own measures. */
+const GLOSSARY = [
+  ['PDO (protected designation of origin)', 'An EU-protected wine name. All the grapes come from the named area, the wine is made there, and its character is due to that place. National names for it include AOC/AOP (France), DOC and DOCG (Italy) and DO (Spain).', [EU1308]],
+  ['PGI (protected geographical indication)', 'A looser EU-protected wine name: at least 85% of the grapes come from the named area, and the wine is made there. National names include IGP (France and Spain) and IGT (Italy).', [EU1308]],
+  ['AOC / AOP', 'France’s protected designations of origin (appellation d’origine contrôlée / protégée), run by INAO. Each has a cahier des charges, a rule book, setting its area, grapes, yields and methods.', [INAO]],
+  ['AVA (American Viticultural Area)', 'A US grape-growing area defined by its boundary. A label naming an AVA needs at least 85% of the grapes from inside it. The AVA rules do not set grapes or wine styles.', [CFR9, CFR425]],
+  ['Typical (in this atlas)', 'What is usually planted or made, taken from official statistics, such as vineyard area by variety. Shown with a “typical” label, never as a rule.', []],
+  ['Legal (in this atlas)', 'What the official rules for the area require or allow, read from its product specification or register.', []],
+  ['Dry, medium dry, medium sweet, sweet', 'EU label terms for still wine. Dry: up to 4 g of sugar per litre (up to 9 g if the wine is acidic enough). Medium dry: up to 12 g (or 18 g). Medium sweet: up to 45 g. Sweet: at least 45 g.', [EU2019_33]],
+  ['Brut nature to doux (sparkling)', 'EU label terms for sparkling wine, in grams of sugar per litre. Brut nature: under 3. Extra brut: 0 to 6. Brut: under 12. Extra dry: 12 to 17. Dry (sec): 17 to 32. Demi-sec: 32 to 50. Doux: over 50.', [EU2019_33]],
+  ['Sparkling, quality sparkling, semi-sparkling', 'EU categories by bubble pressure. Sparkling wine has at least 3 bar, quality sparkling wine at least 3.5 bar, and semi-sparkling (lightly fizzy) wine 1 to 2.5 bar.', [EU1308]],
+  ['Liqueur wine (fortified)', 'EU category for wine with grape spirit added, usually 15% to 22% alcohol. Port, Sherry, Madeira and the French vins doux naturels belong here.', [EU1308]],
+  ['Dealcoholised', 'EU wine with no more than 0.5% alcohol. “Partially dealcoholised” means above 0.5% but below the usual minimum for its category. An area with a protected name allows either only if its own specification says so.', [EU2021_2117]],
+  ['Contains sulphites', 'An allergen warning. EU labels must state it when wine has more than 10 mg of sulphur dioxide per litre; US labels must say “Contains sulfites” from 10 parts per million. Almost all wine carries it.', [EU1169, CFR432]],
+  ['Winkler growing degree-days (GDD)', 'Season warmth: the sum of each day’s mean temperature above 10 °C, April to October in the north. Regions I (coolest) to V (hottest). The atlas computes it from monthly climate grids.', []],
+  ['Huglin index', 'A warmth index like GDD that also weighs daytime highs and day length. Higher means warmer.', []],
+  ['Köppen climate', 'A world climate code. Cfb is temperate oceanic, Csa hot-summer Mediterranean, Cfa humid subtropical.', [KOPPEN]],
+  ['Soil group (WRB)', 'The international soil classification. Examples: Cambisols (young, little-developed soils), Luvisols (clay washed into the subsoil), Leptosols (shallow, stony).', [WRB]],
+];
+
+export const PAGE_SEARCH = [
+  ['#/glossary', 'Glossary', 'Wine terms explained', ['glossary', 'terms', 'pdo', 'pgi', 'aoc', 'ava', 'brut', 'sulphites', 'sulfites', 'allergen', 'dry', 'sweetness']],
+  ['#/coverage', 'Coverage', 'What the atlas covers, and what not yet', ['coverage', 'missing countries', 'which countries', 'limits']],
+  ['#/changes', 'What’s new', 'Change log', ['changes', 'change log', 'whats new', 'updates', 'version']],
+  ['#/sources', 'How sources are kept up to date', 'Source refresh policy', ['sources', 'refresh', 'data policy', 'how up to date']],
+];
+export const PAGES = new Set(PAGE_SEARCH.map(p => p[0]));
+
+export function glossarySheet() {
+  return `<h1>Glossary</h1><p class="sub">Wine terms used in the atlas, in plain English</p>
+    <dl class="gloss">${GLOSSARY.map(([t, d, s]) => `<dt id="g-${esc(t.replace(/[^a-z]+/gi, '-').toLowerCase())}">${esc(t)}</dt><dd>${esc(d)}${s.length ? srcList(s) : ''}</dd>`).join('')}</dl>
+    <p class="note">Pronunciation guides are not available yet: the atlas has no free-licence source for them that it has checked.</p>`;
+}
+
+export async function coverageSheet() {
+  const [rs, cs, cfull] = await Promise.all([getJSON('data/web/regions.json'), getJSON('data/web/countries.json'), getJSON('data/countries.json')]);
+  const n = new Map();
+  for (const r of rs) n.set(r.c, (n.get(r.c) || 0) + 1);
+  const name = new Map(cs.map(c => [c.iso, c.name]));
+  const have = [...n.entries()].sort((a, b) => b[1] - a[1]);
+  const missing = cfull.filter(c => c.status === 'wine' && !n.get(c.iso2) && c.iso2 !== 'IL');
+  const prod = c => c.oiv?.wine_production_khl?.value;
+  const none = missing.filter(c => c.region_register?.status === 'none_exists');
+  const todo = missing.filter(c => c.region_register?.status !== 'none_exists').sort((a, b) => (prod(b) || 0) - (prod(a) || 0));
+  return `<h1>Coverage</h1><p class="sub">${fmt(rs.length)} wine areas in ${n.size} countries</p>
+    <p>The atlas adds a wine area only from an official register: the EU register, a national register or the law that creates it. Some countries have hundreds of legally separate areas (France lists every village and climat), and others have only a few, so the counts show how each country organises its wine names, not how much wine it makes.</p>
+    <h2>Areas by country</h2>
+    <table class="cov"><thead><tr><th scope="col">Country</th><th scope="col">Areas</th></tr></thead><tbody>
+      ${have.map(([c, k]) => `<tr><td><a class="link" href="#/c/${esc(c)}">${esc(name.get(c) || c)}</a></td><td>${fmt(k)}</td></tr>`).join('')}</tbody></table>
+    <h2>Wine countries without areas yet (${todo.length})</h2>
+    <p class="note">These countries make wine according to the OIV, but their official list of wine areas has not been loaded and checked yet, so the atlas shows no areas for them. Largest producers first.</p>
+    <p>${todo.map(c => `${esc(c.name.en)}${prod(c) ? ` <span class="src">(${(prod(c) / 10).toFixed(prod(c) < 100 ? 1 : 0)} million litres a year)</span>` : ''}`).join(', ')}</p>
+    ${none.length ? `<h2>No protected wine names (${none.length})</h2><p>${none.map(c => esc(c.name.en)).join(', ')}</p><p class="note">Checked: these EU countries have no wine PDO or PGI in the EU register.</p>` : ''}
+    <h2>Israel</h2><p>Israel is not covered, at the project owner’s request. Grapes that originate there still appear with their true origin.</p>
+    ${srcList([{ url: 'https://www.oiv.int/what-we-do/data-discovery-report', title: 'OIV Statistical Database (wine production)', publisher: 'International Organisation of Vine and Wine (OIV)', tier: 'official' }])}`;
+}
+
+/** Dated, plain-English change log (newest first). */
+const CHANGES = [
+  ['2026-12-16', '10.29', ['Typical grapes, from official planting statistics, for 152 Californian and 105 Argentine wine areas, labelled as typical, not legal.',
+    'Wine style pages: red, white, rosé, sparkling, sweet, fortified, orange (amber), pét-nat and low-alcohol, listed only from official texts.',
+    'New glossary, coverage page, this change log and the source policy.']],
+  ['2026-12-16', '10.27–10.28', ['Pages no longer carry old searches or pins from the last page; a clear “Page not found” page.',
+    'Clearer borders and names on the map; small countries name every area.', 'Better search ranking, with the reason shown for synonyms.',
+    'A clearer Filter with labelled counts; Compare shows country names and full grape lists.', 'The 3D study and window view reset properly; the soil key shows only soils present, with shares.']],
+  ['2026-12-16', '10.25–10.26', ['The globe stays whole and round while turning, with a seamless picture.']],
+  ['2026-12-16', '10.17–10.24', ['One continuous map from globe to vineyard.', 'Notes rewritten in plain English.', 'The window view shows the vines through the year.']],
+  ['2026-12-16', '10.16', ['Satellite views for all 573 areas with imagery, and a country photo strip.']],
+];
+export function changesSheet() {
+  return `<h1>What’s new</h1><p class="sub">Changes to the atlas, newest first</p>
+    ${CHANGES.map(([d, v, items]) => `<h2>Version ${esc(v)} <span class="src">· ${esc(d)}</span></h2><ul class="list">${items.map(x => `<li>${esc(x)}</li>`).join('')}</ul>`).join('')}`;
+}
+
+export function sourcesSheet() {
+  return `<h1>How sources are kept up to date</h1><p class="sub">Where the facts come from, and when they are checked again</p>
+    <h2>What counts as a source</h2>
+    <p>Official texts come first: EU and national registers, product specifications and laws. Then official statistics, such as vineyard area by variety, and scholarly datasets. Encyclopaedias are used only for names and pictures, and are labelled as secondary. Every fact shows its source and the date it was checked.</p>
+    <h2>When sources are checked again</h2>
+    <ul class="list">
+      <li><b>Registers and specifications</b> (EU eAmbrosia, INAO, MASAF, TTB, national registers): checked before each content release; any change to an area’s rules replaces the old text.</li>
+      <li><b>Planting statistics</b> (USDA NASS, INV Argentina): once a year, when the new report is published. Each page shows the year the figures describe.</li>
+      <li><b>Climate, terrain and soil models</b> (TerraClimate, CHELSA, Copernicus DEM, SoilGrids): when the provider publishes a new version.</li>
+      <li><b>Producers</b>: re-checked against the listing body named under each one before each content release.</li>
+    </ul>
+    <h2>What is never published</h2>
+    <p>Guesses, invented tasting notes and working notes. When no reliable source exists, the page says “Not available” and gives the reason. A check runs before every release and stops it if working notes or placeholders are found.</p>
+    <p><a class="link" href="#/changes">What’s new ›</a> · <a class="link" href="#/coverage">Coverage ›</a></p>`;
+}

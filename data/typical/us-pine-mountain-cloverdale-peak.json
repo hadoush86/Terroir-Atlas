@@ -1,0 +1,97 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "county",
+  "names": [
+   "Mendocino",
+   "Sonoma"
+  ],
+  "label": "Mendocino and Sonoma counties"
+ },
+ "year": 2025,
+ "total_ha": 29928,
+ "grapes": [
+  {
+   "name": "Chardonnay",
+   "colour": "white",
+   "pct": 26.5,
+   "ha": 7924,
+   "id": "chardonnay-blanc"
+  },
+  {
+   "name": "Pinot Noir",
+   "colour": "red",
+   "pct": 21.0,
+   "ha": 6284,
+   "id": "pinot-noir"
+  },
+  {
+   "name": "Cabernet Sauvignon",
+   "colour": "red",
+   "pct": 20.9,
+   "ha": 6251,
+   "id": "cabernet-sauvignon"
+  },
+  {
+   "name": "Zinfandel",
+   "colour": "red",
+   "pct": 8.2,
+   "ha": 2458,
+   "id": "primitivo"
+  },
+  {
+   "name": "Merlot",
+   "colour": "red",
+   "pct": 6.4,
+   "ha": 1915,
+   "id": "merlot-noir"
+  },
+  {
+   "name": "Sauvignon Blanc",
+   "colour": "white",
+   "pct": 5.3,
+   "ha": 1596,
+   "id": "sauvignon-blanc"
+  },
+  {
+   "name": "Syrah",
+   "colour": "red",
+   "pct": 2.3,
+   "ha": 700,
+   "id": "syrah"
+  },
+  {
+   "name": "Petite Sirah",
+   "colour": "red",
+   "pct": 1.7,
+   "ha": 500,
+   "id": "durif"
+  }
+ ],
+ "other_pct": 7.7,
+ "colours": {
+  "red": 65.7,
+  "white": 34.3
+ },
+ "note": "Share of wine-grape area planted in Mendocino and Sonoma counties in 2025. Published per county, so this describes these counties as a whole, not only Pine Mountain-Cloverdale Peak. What is planted, not a rule: US wine areas do not restrict grape varieties.",
+ "sources": [
+  {
+   "url": "https://www.nass.usda.gov/Statistics_by_State/California/Publications/Specialty_and_Other_Releases/Grapes/Acreage/",
+   "title": "California Grape Acreage Report, 2025 crop (Tables 6 and 7: wine grape acreage by variety and county)",
+   "publisher": "USDA National Agricultural Statistics Service, Pacific Regional Field Office",
+   "licence": "Public domain (US Government work)",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  },
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (county list per AVA)",
+   "publisher": "UC Davis Library, AVA Digitizing Project",
+   "licence": "CC0",
+   "accessed": "2026-12-16",
+   "tier": "scholarly"
+  }
+ ],
+ "id": "us-pine-mountain-cloverdale-peak"
+}

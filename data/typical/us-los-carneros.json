@@ -1,0 +1,97 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "county",
+  "names": [
+   "Napa",
+   "Sonoma"
+  ],
+  "label": "Napa and Sonoma counties"
+ },
+ "year": 2025,
+ "total_ha": 41188,
+ "grapes": [
+  {
+   "name": "Cabernet Sauvignon",
+   "colour": "red",
+   "pct": 34.4,
+   "ha": 14183,
+   "id": "cabernet-sauvignon"
+  },
+  {
+   "name": "Chardonnay",
+   "colour": "white",
+   "pct": 20.9,
+   "ha": 8589,
+   "id": "chardonnay-blanc"
+  },
+  {
+   "name": "Pinot Noir",
+   "colour": "red",
+   "pct": 14.7,
+   "ha": 6055,
+   "id": "pinot-noir"
+  },
+  {
+   "name": "Merlot",
+   "colour": "red",
+   "pct": 7.4,
+   "ha": 3055,
+   "id": "merlot-noir"
+  },
+  {
+   "name": "Zinfandel",
+   "colour": "red",
+   "pct": 5.8,
+   "ha": 2401,
+   "id": "primitivo"
+  },
+  {
+   "name": "Sauvignon Blanc",
+   "colour": "white",
+   "pct": 5.7,
+   "ha": 2357,
+   "id": "sauvignon-blanc"
+  },
+  {
+   "name": "Syrah",
+   "colour": "red",
+   "pct": 1.9,
+   "ha": 792,
+   "id": "syrah"
+  },
+  {
+   "name": "Cabernet Franc",
+   "colour": "red",
+   "pct": 1.9,
+   "ha": 779,
+   "id": "cabernet-franc"
+  }
+ ],
+ "other_pct": 7.3,
+ "colours": {
+  "red": 71.5,
+  "white": 28.5
+ },
+ "note": "Share of wine-grape area planted in Napa and Sonoma counties in 2025. Published per county, so this describes these counties as a whole, not only Los Carneros. What is planted, not a rule: US wine areas do not restrict grape varieties.",
+ "sources": [
+  {
+   "url": "https://www.nass.usda.gov/Statistics_by_State/California/Publications/Specialty_and_Other_Releases/Grapes/Acreage/",
+   "title": "California Grape Acreage Report, 2025 crop (Tables 6 and 7: wine grape acreage by variety and county)",
+   "publisher": "USDA National Agricultural Statistics Service, Pacific Regional Field Office",
+   "licence": "Public domain (US Government work)",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  },
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (county list per AVA)",
+   "publisher": "UC Davis Library, AVA Digitizing Project",
+   "licence": "CC0",
+   "accessed": "2026-12-16",
+   "tier": "scholarly"
+  }
+ ],
+ "id": "us-los-carneros"
+}

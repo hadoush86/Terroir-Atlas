@@ -1,0 +1,40 @@
+// Wine style pages (#/s and #/s/<key>), Phase 2. Lists come from data/web/styles.json, built by
+// pipeline/src/build_styles.py from official texts only; typical (planted) lists are labelled apart.
+import { getJSON, esc, escN, fmt, srcList } from './util.js';
+
+let stP = null;
+const load = () => (stP ||= getJSON('data/web/styles.json'));
+
+/** Search entries for the style pages (kind 'style'). */
+export const STYLE_SEARCH = [
+  ['red', 'Red wine', ['red', 'red wine', 'rouge', 'tinto', 'rosso']],
+  ['white', 'White wine', ['white', 'white wine', 'blanc', 'blanco', 'bianco']],
+  ['rose', 'Rosé wine', ['rose', 'rose wine', 'rosado', 'rosato', 'pink wine']],
+  ['sparkling', 'Sparkling wine', ['sparkling', 'sparkling wine', 'bubbles', 'mousseux', 'espumoso', 'spumante', 'sekt', 'fizz']],
+  ['sweet', 'Sweet wine', ['sweet', 'sweet wine', 'dessert wine', 'late harvest', 'noble rot', 'botrytis']],
+  ['fortified', 'Fortified wine', ['fortified', 'fortified wine', 'liqueur wine', 'vin doux naturel']],
+  ['orange', 'Orange (amber) wine', ['orange', 'orange wine', 'amber wine', 'skin contact', 'qvevri']],
+  ['pet-nat', 'Pét-nat (ancestral method)', ['pet nat', 'pet-nat', 'petillant naturel', 'methode ancestrale', 'ancestral method']],
+  ['low', 'Low and no alcohol wine', ['low alcohol', 'no alcohol', 'alcohol free', 'dealcoholised', 'dealcoholized', 'non alcoholic']],
+];
+
+export async function stylesSheet() {
+  const d = await load();
+  return `<h1>Wine styles</h1><p class="sub">Find the areas that make each kind of wine</p>
+    ${d.styles.map(s => `<a class="rowbtn" href="#/s/${esc(s.key)}" style="text-decoration:none"><b>${esc(s.name)}</b> · ${fmt(s.ids.length)} area${s.ids.length === 1 ? '' : 's'} ›</a>`).join('')}
+    <p class="note">${escN(d.about)}</p>`;
+}
+
+export async function styleSheet(key, regionLinks) {
+  const d = await load(), s = d.styles.find(x => x.key === key);
+  if (!s) return null;
+  const n = s.ids.length;
+  return `<h1>${esc(s.name)}</h1><p class="sub">${fmt(n)} area${n === 1 ? '' : 's'} where an official text names this style</p>
+    <p>${escN(s.what)}</p>
+    ${n ? await regionLinks(s.ids) : '<p class="note">No area in the atlas has an official text naming this style.</p>'}
+    ${s.semi?.length ? `<h2>Semi-sparkling only (${fmt(s.semi.length)})</h2><p class="note">Lightly fizzy wines (EU category 8, 1 to 2.5 bar), in areas that do not also list a fully sparkling wine.</p>${await regionLinks(s.semi)}` : ''}
+    ${s.typical?.length ? `<h2>From planting statistics <span class="typ">typical</span></h2><p class="note">${escN(s.typical_what)} These areas' rules do not name wine styles.</p>${await regionLinks(s.typical)}` : ''}
+    <p class="note">Not every area is listed: the atlas includes an area under a style only when it has read an official text that names the style. An area missing here may still make it.</p>
+    ${srcList(s.sources)}
+    <p><a class="link" href="#/s">All wine styles ›</a></p>`;
+}

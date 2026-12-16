@@ -1,0 +1,89 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "department",
+  "names": [
+   "Lavalle"
+  ],
+  "label": "the department of Lavalle"
+ },
+ "year": 2025,
+ "total_ha": 10606,
+ "grapes": [
+  {
+   "name": "Bonarda",
+   "colour": "red",
+   "pct": 18.7,
+   "ha": 1984,
+   "id": "corbeau"
+  },
+  {
+   "name": "Cereza",
+   "colour": "pink",
+   "pct": 14.2,
+   "ha": 1511,
+   "id": "cereza"
+  },
+  {
+   "name": "Syrah",
+   "colour": "red",
+   "pct": 13.4,
+   "ha": 1420,
+   "id": "syrah"
+  },
+  {
+   "name": "Pedro Gimenez",
+   "colour": "white",
+   "pct": 10.2,
+   "ha": 1084,
+   "id": "pedro-gimenez"
+  },
+  {
+   "name": "Malbec",
+   "colour": "red",
+   "pct": 8.4,
+   "ha": 893,
+   "id": "cot"
+  },
+  {
+   "name": "Criolla Grande",
+   "colour": "pink",
+   "pct": 6.6,
+   "ha": 699,
+   "id": "criolla-grande-sanjuanina"
+  },
+  {
+   "name": "Torrontes Riojano",
+   "colour": "white",
+   "pct": 5.4,
+   "ha": 574,
+   "id": "torrontes-riojano"
+  },
+  {
+   "name": "Tempranillo",
+   "colour": "red",
+   "pct": 4.8,
+   "ha": 508,
+   "id": "tempranillo-tinto"
+  }
+ ],
+ "other_pct": 18.3,
+ "colours": {
+  "red": 56.8,
+  "white": 22.2,
+  "pink": 21.0
+ },
+ "note": "Share of vineyard area by variety in the department of Lavalle, as registered with INV in 2025 (vines in production). What is planted, not a rule. Includes grapes grown for everyday and bulk wine, such as Cereza and Criolla. Shares are of the varieties the atlas identifies as wine grapes; the other 12% of the registered vineyard area (mostly table and raisin grapes, or varieties not identified) is left out.",
+ "sources": [
+  {
+   "url": "https://datos.magyp.gob.ar/dataset/superficie-implantada-con-vinedos-republica-argentina",
+   "title": "Superficie con viñedos 2025 (vineyard area by variety, department and locality)",
+   "publisher": "Instituto Nacional de Vitivinicultura (INV), Argentina",
+   "licence": "CC BY 4.0",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  }
+ ],
+ "id": "ar-lavalle"
+}

@@ -1,0 +1,89 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "province",
+  "names": [
+   "Jujuy"
+  ],
+  "label": "the province of Jujuy"
+ },
+ "year": 2025,
+ "total_ha": 71,
+ "grapes": [
+  {
+   "name": "Malbec",
+   "colour": "red",
+   "pct": 42.5,
+   "ha": 30,
+   "id": "cot"
+  },
+  {
+   "name": "Cabernet Franc",
+   "colour": "red",
+   "pct": 11.9,
+   "ha": 8,
+   "id": "cabernet-franc"
+  },
+  {
+   "name": "Syrah",
+   "colour": "red",
+   "pct": 11.7,
+   "ha": 8,
+   "id": "syrah"
+  },
+  {
+   "name": "Cabernet Sauvignon",
+   "colour": "red",
+   "pct": 6.3,
+   "ha": 4,
+   "id": "cabernet-sauvignon"
+  },
+  {
+   "name": "Merlot",
+   "colour": "red",
+   "pct": 5.5,
+   "ha": 4,
+   "id": "merlot-noir"
+  },
+  {
+   "name": "Chardonnay",
+   "colour": "white",
+   "pct": 4.0,
+   "ha": 3,
+   "id": "chardonnay-blanc"
+  },
+  {
+   "name": "Sauvignon Blanc",
+   "colour": "white",
+   "pct": 2.7,
+   "ha": 2,
+   "id": "sauvignon-blanc"
+  },
+  {
+   "name": "Semillon",
+   "colour": "white",
+   "pct": 1.9,
+   "ha": 1,
+   "id": "semillon"
+  }
+ ],
+ "other_pct": 13.5,
+ "colours": {
+  "red": 86.6,
+  "white": 12.7,
+  "pink": 0.8
+ },
+ "note": "Share of vineyard area by variety in the province of Jujuy, as registered with INV in 2025 (vines in production). What is planted, not a rule. Includes grapes grown for everyday and bulk wine, such as Cereza and Criolla. Shares are of the varieties the atlas identifies as wine grapes; the other 1% of the registered vineyard area (mostly table and raisin grapes, or varieties not identified) is left out.",
+ "sources": [
+  {
+   "url": "https://datos.magyp.gob.ar/dataset/superficie-implantada-con-vinedos-republica-argentina",
+   "title": "Superficie con viñedos 2025 (vineyard area by variety, department and locality)",
+   "publisher": "Instituto Nacional de Vitivinicultura (INV), Argentina",
+   "licence": "CC BY 4.0",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  }
+ ],
+ "id": "ar-jujuy"
+}

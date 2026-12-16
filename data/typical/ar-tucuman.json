@@ -1,0 +1,89 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "province",
+  "names": [
+   "Tucumán"
+  ],
+  "label": "the province of Tucumán"
+ },
+ "year": 2025,
+ "total_ha": 111,
+ "grapes": [
+  {
+   "name": "Malbec",
+   "colour": "red",
+   "pct": 46.5,
+   "ha": 52,
+   "id": "cot"
+  },
+  {
+   "name": "Cabernet Sauvignon",
+   "colour": "red",
+   "pct": 18.2,
+   "ha": 20,
+   "id": "cabernet-sauvignon"
+  },
+  {
+   "name": "Torrontes Riojano",
+   "colour": "white",
+   "pct": 17.5,
+   "ha": 19,
+   "id": "torrontes-riojano"
+  },
+  {
+   "name": "Merlot",
+   "colour": "red",
+   "pct": 4.7,
+   "ha": 5,
+   "id": "merlot-noir"
+  },
+  {
+   "name": "Tannat",
+   "colour": "red",
+   "pct": 4.1,
+   "ha": 5,
+   "id": "tannat"
+  },
+  {
+   "name": "Cabernet Franc",
+   "colour": "red",
+   "pct": 3.4,
+   "ha": 4,
+   "id": "cabernet-franc"
+  },
+  {
+   "name": "Sauvignon Blanc",
+   "colour": "white",
+   "pct": 1.4,
+   "ha": 2,
+   "id": "sauvignon-blanc"
+  },
+  {
+   "name": "Petit Verdot",
+   "colour": "red",
+   "pct": 1.4,
+   "ha": 2,
+   "id": "verdot-petit"
+  }
+ ],
+ "other_pct": 2.8,
+ "colours": {
+  "red": 79.9,
+  "white": 19.7,
+  "pink": 0.3
+ },
+ "note": "Share of vineyard area by variety in the province of Tucumán, as registered with INV in 2025 (vines in production). What is planted, not a rule. Includes grapes grown for everyday and bulk wine, such as Cereza and Criolla. ",
+ "sources": [
+  {
+   "url": "https://datos.magyp.gob.ar/dataset/superficie-implantada-con-vinedos-republica-argentina",
+   "title": "Superficie con viñedos 2025 (vineyard area by variety, department and locality)",
+   "publisher": "Instituto Nacional de Vitivinicultura (INV), Argentina",
+   "licence": "CC BY 4.0",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  }
+ ],
+ "id": "ar-tucuman"
+}

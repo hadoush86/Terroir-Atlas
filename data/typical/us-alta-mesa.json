@@ -1,0 +1,96 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "county",
+  "names": [
+   "Sacramento"
+  ],
+  "label": "Sacramento County"
+ },
+ "year": 2025,
+ "total_ha": 9285,
+ "grapes": [
+  {
+   "name": "Cabernet Sauvignon",
+   "colour": "red",
+   "pct": 20.7,
+   "ha": 1921,
+   "id": "cabernet-sauvignon"
+  },
+  {
+   "name": "Chardonnay",
+   "colour": "white",
+   "pct": 19.6,
+   "ha": 1822,
+   "id": "chardonnay-blanc"
+  },
+  {
+   "name": "Merlot",
+   "colour": "red",
+   "pct": 13.0,
+   "ha": 1206,
+   "id": "merlot-noir"
+  },
+  {
+   "name": "Pinot Noir",
+   "colour": "red",
+   "pct": 10.0,
+   "ha": 928,
+   "id": "pinot-noir"
+  },
+  {
+   "name": "Pinot Gris",
+   "colour": "white",
+   "pct": 7.7,
+   "ha": 716,
+   "id": "pinot-gris"
+  },
+  {
+   "name": "Petite Sirah",
+   "colour": "red",
+   "pct": 6.3,
+   "ha": 581,
+   "id": "durif"
+  },
+  {
+   "name": "Sauvignon Blanc",
+   "colour": "white",
+   "pct": 4.5,
+   "ha": 417,
+   "id": "sauvignon-blanc"
+  },
+  {
+   "name": "Syrah",
+   "colour": "red",
+   "pct": 4.2,
+   "ha": 393,
+   "id": "syrah"
+  }
+ ],
+ "other_pct": 14.0,
+ "colours": {
+  "red": 64.7,
+  "white": 35.3
+ },
+ "note": "Share of wine-grape area planted in Sacramento County in 2025. Published per county, so this describes the county as a whole, not only Alta Mesa. What is planted, not a rule: US wine areas do not restrict grape varieties.",
+ "sources": [
+  {
+   "url": "https://www.nass.usda.gov/Statistics_by_State/California/Publications/Specialty_and_Other_Releases/Grapes/Acreage/",
+   "title": "California Grape Acreage Report, 2025 crop (Tables 6 and 7: wine grape acreage by variety and county)",
+   "publisher": "USDA National Agricultural Statistics Service, Pacific Regional Field Office",
+   "licence": "Public domain (US Government work)",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  },
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (county list per AVA)",
+   "publisher": "UC Davis Library, AVA Digitizing Project",
+   "licence": "CC0",
+   "accessed": "2026-12-16",
+   "tier": "scholarly"
+  }
+ ],
+ "id": "us-alta-mesa"
+}
