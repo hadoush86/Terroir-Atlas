@@ -807,7 +807,7 @@ async function renderFilter() {
   if (location.hash === '#/f' && n) frameIds(filterIds);
   $('#f-badge').hidden = !n; $('#f-badge').textContent = n || '';
   if (location.hash !== '#/f') return;
-  const y = sheetBody.scrollTop;
+  const y = sheetBody.querySelector('#filters') ? sheetBody.scrollTop : 0;  // keep the place only while re-filtering
   setSheet(`${X.compareList().length ? `<p><a class="link" href="#/x">Compare: ${X.compareList().length} region${X.compareList().length === 1 ? '' : 's'} chosen</a></p>` : ''}<p><a class="link" href="#/s">Wine styles: red, sparkling, sweet, fortified and more</a></p><p><a class="link" href="#/fam">Grape families: Muscat, Malvasia, Pinot and more</a></p>` + await X.filterSheet(), 'Filter');
   sheetBody.scrollTop = y;
   X.bindFilter(sheetBody, grapes, renderFilter, facets);
