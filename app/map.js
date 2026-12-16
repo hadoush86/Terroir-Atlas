@@ -37,8 +37,8 @@ const padFn = () => {
 const cells = new Map(); let cellIndex = null, cellTimer = 0;
 
 const ink = dark => dark
-  ? { line: 'rgba(255,248,236,0.78)', casing: 'rgba(10,8,6,0.55)', label: '#fbf5ea', halo: 'rgba(12,10,8,0.85)', sel: '#f2c862', kid: 'rgba(255,248,236,0.9)', town: '#efe8dc', river: '#8fc3e8' }
-  : { line: 'rgba(255,250,242,0.86)', casing: 'rgba(20,14,8,0.5)', label: '#fffaf2', halo: 'rgba(20,14,8,0.8)', sel: '#f5cf6e', kid: 'rgba(255,250,242,0.95)', town: '#fffaf2', river: '#a6d3f0' };
+  ? { l0: '#e9e1d2', l1: '#bdb5a7', l2: '#948d81', line: 'rgba(255,248,236,0.78)', casing: 'rgba(10,8,6,0.55)', label: '#fbf5ea', halo: 'rgba(12,10,8,0.85)', sel: '#f2c862', kid: 'rgba(255,248,236,0.9)', town: '#efe8dc', river: '#8fc3e8' }
+  : { l0: '#f4ede0', l1: '#cdc5b6', l2: '#a39b8e', line: 'rgba(255,250,242,0.86)', casing: 'rgba(20,14,8,0.5)', label: '#fffaf2', halo: 'rgba(20,14,8,0.8)', sel: '#f5cf6e', kid: 'rgba(255,250,242,0.95)', town: '#fffaf2', river: '#a6d3f0' };
 
 function style(dark) {
   const c = ink(dark);
@@ -104,23 +104,30 @@ function style(dark) {
       { id: 'area-hit-w', type: 'fill', source: 'world', maxzoom: CELL_ZOOM + 0.5, paint: { 'fill-color': '#000', 'fill-opacity': 0 } },
       { id: 'area-hit-d', type: 'fill', source: 'detail', minzoom: CELL_ZOOM, filter: ['!', ['has', 'b']], paint: { 'fill-color': '#000', 'fill-opacity': 0 } },
       { id: 'area-sel-fill', type: 'fill', source: 'detail', minzoom: CELL_ZOOM, filter: ['==', ['get', 'id'], ''],
-        paint: { 'fill-color': c.sel, 'fill-opacity': ['interpolate', ['linear'], ['zoom'], 7, 0.16, 13, 0.06] } },
+        paint: { 'fill-color': c.sel, 'fill-opacity': ['interpolate', ['linear'], ['zoom'], 7, 0.12, 13, 0.04] } },
       { id: 'area-sel-fill-w', type: 'fill', source: 'world', maxzoom: CELL_ZOOM + 0.5, filter: ['==', ['get', 'id'], ''], paint: { 'fill-color': c.sel, 'fill-opacity': 0.18 } },
-      { id: 'area-line-w', type: 'line', source: 'world', minzoom: 3.5, maxzoom: CELL_ZOOM + 0.5,
-        paint: { 'line-color': c.line, 'line-width': ['interpolate', ['linear'], ['zoom'], 4, 0.4, 7, ['-', 1.2, ['*', ['get', 'd'], 0.3]]],
-          'line-opacity': ['interpolate', ['linear'], ['zoom'], 3.5, 0, 4.5, 0.7, CELL_ZOOM, 0.85, CELL_ZOOM + 0.5, 0] } },
-      { id: 'area-casing', type: 'line', source: 'detail', minzoom: CELL_ZOOM, filter: ['has', 'b'],
-        paint: { 'line-color': c.casing, 'line-width': ['interpolate', ['linear'], ['zoom'], 7, 1.6, 14, ['match', ['get', 'd'], 0, 4.5, 1, 3.4, 2.4]], 'line-blur': 1,
-          'line-opacity': ['interpolate', ['linear'], ['zoom'], CELL_ZOOM, 0, CELL_ZOOM + 0.5, 0.6] } },
-      { id: 'area-line', type: 'line', source: 'detail', minzoom: CELL_ZOOM, filter: ['has', 'b'],
-        paint: { 'line-color': c.line, 'line-width': ['interpolate', ['linear'], ['zoom'], 7, ['match', ['get', 'd'], 0, 1.1, 0.6], 14, ['match', ['get', 'd'], 0, 2.4, 1, 1.6, 1.1]],
-          'line-dasharray': ['match', ['get', 'd'], 0, ['literal', [1, 0]], 1, ['literal', [1, 0]], ['literal', [3, 1.5]]],
-          'line-opacity': ['interpolate', ['linear'], ['zoom'], CELL_ZOOM, 0, CELL_ZOOM + 0.5, 0.9] } },
-      { id: 'area-kid', type: 'line', source: 'detail', minzoom: CELL_ZOOM, filter: ['all', ['has', 'b'], ['in', ['get', 'id'], ['literal', []]]],
-        paint: { 'line-color': c.kid, 'line-width': ['interpolate', ['linear'], ['zoom'], 7, 1.2, 14, 2.4] } },
-      { id: 'area-sel', type: 'line', source: 'detail', minzoom: CELL_ZOOM, filter: ['all', ['has', 'b'], ['==', ['get', 'id'], '']],
-        paint: { 'line-color': c.sel, 'line-width': ['interpolate', ['linear'], ['zoom'], 7, 2, 14, 3.6] } },
-      { id: 'area-sel-w', type: 'line', source: 'world', maxzoom: CELL_ZOOM + 0.5, filter: ['==', ['get', 'id'], ''], paint: { 'line-color': c.sel, 'line-width': 2 } },
+      // borders: hairlines whose weight and brightness carry the hierarchy (appellation, sub-region, climat), a faint
+      // shadow for the bright imagery instead of a heavy casing, round joins so parcel-built outlines read as one line
+      { id: 'area-line-w', type: 'line', source: 'world', minzoom: 3.5, maxzoom: CELL_ZOOM + 0.5, layout: { 'line-join': 'round', 'line-cap': 'round' }, 
+        paint: { 'line-color': c.line, 'line-width': ['interpolate', ['linear'], ['zoom'], 4, 0.35, 7, ['match', ['get', 'd'], 0, 0.9, 0.6]],
+          'line-opacity': ['interpolate', ['linear'], ['zoom'], 3.5, 0, 4.5, ['match', ['get', 'd'], 0, 0.6, 0.35], CELL_ZOOM, ['match', ['get', 'd'], 0, 0.8, 0.5], CELL_ZOOM + 0.5, 0] } },
+      { id: 'area-casing', type: 'line', source: 'detail', minzoom: CELL_ZOOM, filter: ['all', ['has', 'b'], ['<=', ['get', 'd'], 1]], layout: { 'line-join': 'round', 'line-cap': 'round' }, 
+        paint: { 'line-color': c.casing, 'line-width': ['interpolate', ['linear'], ['zoom'], 7, 1.8, 14, 3.2], 'line-blur': 1.6,
+          'line-opacity': ['interpolate', ['linear'], ['zoom'], CELL_ZOOM, 0, CELL_ZOOM + 0.5, 0.32] } },
+      { id: 'area-line', type: 'line', source: 'detail', minzoom: CELL_ZOOM, filter: ['has', 'b'], layout: { 'line-join': 'round', 'line-cap': 'round' }, 
+        // solid tones, not transparency: where several appellations share a border the lines would stack into a thick one
+        paint: { 'line-color': ['match', ['get', 'd'], 0, c.l0, 1, c.l1, c.l2],
+          'line-width': ['interpolate', ['exponential', 1.4], ['zoom'], 7, ['match', ['get', 'd'], 0, 0.9, 1, 0.6, 0.45], 14, ['match', ['get', 'd'], 0, 1.35, 1, 1, 0.75]],
+          'line-opacity': ['interpolate', ['linear'], ['zoom'], CELL_ZOOM, 0, CELL_ZOOM + 0.5, 1] } },
+      { id: 'area-hover', type: 'line', source: 'detail', minzoom: CELL_ZOOM, filter: ['all', ['has', 'b'], ['==', ['get', 'id'], '']], layout: { 'line-join': 'round', 'line-cap': 'round' }, 
+        paint: { 'line-color': '#ffffff', 'line-width': ['interpolate', ['linear'], ['zoom'], 7, 1.2, 14, 2] } },
+      { id: 'area-kid', type: 'line', source: 'detail', minzoom: CELL_ZOOM, filter: ['all', ['has', 'b'], ['in', ['get', 'id'], ['literal', []]]], layout: { 'line-join': 'round', 'line-cap': 'round' }, 
+        paint: { 'line-color': c.sel, 'line-width': ['interpolate', ['exponential', 1.4], ['zoom'], 7, 0.6, 14, 1.2], 'line-opacity': 0.62 } },
+      { id: 'area-sel-glow', type: 'line', source: 'detail', minzoom: CELL_ZOOM, filter: ['all', ['has', 'b'], ['==', ['get', 'id'], '']], layout: { 'line-join': 'round', 'line-cap': 'round' }, 
+        paint: { 'line-color': c.sel, 'line-width': ['interpolate', ['linear'], ['zoom'], 7, 5, 14, 9], 'line-blur': ['interpolate', ['linear'], ['zoom'], 7, 4, 14, 7], 'line-opacity': 0.38 } },
+      { id: 'area-sel', type: 'line', source: 'detail', minzoom: CELL_ZOOM, filter: ['all', ['has', 'b'], ['==', ['get', 'id'], '']], layout: { 'line-join': 'round', 'line-cap': 'round' }, 
+        paint: { 'line-color': c.sel, 'line-width': ['interpolate', ['exponential', 1.4], ['zoom'], 7, 1.4, 14, 2.4] } },
+      { id: 'area-sel-w', type: 'line', source: 'world', maxzoom: CELL_ZOOM + 0.5, filter: ['==', ['get', 'id'], ''], layout: { 'line-join': 'round', 'line-cap': 'round' }, paint: { 'line-color': c.sel, 'line-width': 1.6 } },
       { id: 'towns', type: 'symbol', source: 'ofm', 'source-layer': 'place', minzoom: 8,
         filter: ['in', ['get', 'class'], ['literal', ['city', 'town', 'village']]],
         layout: { 'text-field': nameEn, 'text-font': FONT, 'text-size': ['interpolate', ['linear'], ['zoom'], 8, 9.5, 14, 12], 'text-max-width': 8,
@@ -183,6 +190,7 @@ function applySelection() {
   for (let z = 3; z <= 13; z++) map.setFilter(`area-name-${z}`, bandFilter(z));
   const id = sel.id || '';
   map.setFilter('area-sel', ['all', ['has', 'b'], ['==', ['get', 'id'], id]]);
+  map.setFilter('area-sel-glow', ['all', ['has', 'b'], ['==', ['get', 'id'], id]]);
   map.setFilter('area-sel-fill', ['all', ['!', ['has', 'b']], ['==', ['get', 'id'], id]]);
   map.setFilter('area-sel-w', ['==', ['get', 'id'], id]);
   map.setFilter('area-sel-fill-w', ['==', ['get', 'id'], id]);
@@ -211,6 +219,7 @@ function pick(pt) {
   return c ? { kind: 'country', id: c.properties.iso } : null;
 }
 const labelZ = new Map();
+let hoverId = '';
 // the box a region page opens on, where far-off exclaves would shrink the view (build_borders.py frame_box)
 const frames = new Map();
 let labelsP = null;
@@ -264,6 +273,9 @@ export function init(el, opts) {
   map.on('mousemove', e => {
     const f = map.queryRenderedFeatures(e.point, { layers: ['area-hit-d', 'area-hit-w', 'country-hit'] });
     map.getCanvas().style.cursor = f.length ? 'pointer' : '';
+    // the outline under the pointer lights up (desktop and trackpads; a phone has no hover)
+    const h = pick(e.point), hid = h?.kind === 'region' ? h.id : '';
+    if (hid !== hoverId && map.getLayer('area-hover')) { hoverId = hid; map.setFilter('area-hover', ['all', ['has', 'b'], ['==', ['get', 'id'], hid]]); }
   });
   return ready;
 }
