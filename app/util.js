@@ -93,3 +93,29 @@ export const nname = n => !n ? '' : n.translit || (n.en && nonLatin(n.local) ? n
 export const localAlt = (s, iso) => s && LATIN_ONLY.has(iso) && nonLatin(s) ? '' : (s || '');
 /** A level label without a non-Latin gloss in the countries above, e.g. 'Appellation of origin (ადგილ...)'. */
 export const lvlName = (s, iso) => s && LATIN_ONLY.has(iso) ? s.replace(/\s*\([^)]*\)/g, m => nonLatin(m) ? '' : m).trim() : (s || '');
+
+// Notes written while the data was built can name the build's own files ("saved as pipeline/raw/...") or its data
+// fields ("min_total_alcohol", "left null"). Shown to readers, those sentences go and the field names become words.
+const FIELD = { min_total_alcohol: 'the minimum total alcohol', min_natural_alcohol: 'the minimum natural alcohol',
+  min_must_weight: 'the minimum must weight', min_ageing_months: 'the minimum ageing', wood_months: 'the time in wood',
+  bottle_months: 'the time in bottle', counted_from: 'the start of the ageing count', alcohol_by_mass: 'alcohol by mass',
+  styles_omitted: 'the count of omitted styles', gdd_winkler: 'Winkler GDD' };
+export function plainNote(t) {
+  if (!t || typeof t !== 'string') return t || '';
+  let s = t;
+  if (/pipeline\//.test(s)) {
+    s = s.replace(/Text in pipeline\/\S+ \(OCR for scanned files\)\./, 'Scanned pages were read by OCR (machine text recognition).');
+    s = s.replace(/\s*\((?:[^()]*?)pipeline\/[^()]*\)/g, ''); // a bracketed file reference
+    s = s.split(/(?<=[.;])\s+/).filter(x => !/pipeline\//.test(x)).join(' ').trim();
+    s = s.replace(/;$/, '.');
+  }
+  s = s.replace(/\b([a-z]+(?:_[a-z]+)+)\s*=\s*(\d+(?:\.\d+)?)/g, (m, k, v) => FIELD[k] ? `${FIELD[k]} as ${v}${/_months$/.test(k) ? ' months' : ''}` : m)
+    .replace(/(\b[A-ZÀ-Ý][\wÀ-ÿ]* )?\b([a-z]+(?:_[a-z]+)+) (\d+(?:\.\d+)?)\b/g, (m, w, k, v) => FIELD[k] ? `${w ? w.trim() + ': ' : ''}${w ? FIELD[k].replace(/^the /, '') : FIELD[k]} of ${v}${/_months$/.test(k) ? ' months' : ''}` : m)
+    .replace(/\b(min_total_alcohol|min_natural_alcohol|min_must_weight|min_ageing_months|wood_months|bottle_months|counted_from|alcohol_by_mass|styles_omitted|gdd_winkler)\b/g, k => FIELD[k])
+    .replace(/\b(?:is |are |was )?left null\b/g, m => m.startsWith('are') ? 'are not given' : 'not given')
+    .replace(/\bis null\b/g, 'is not given').replace(/\bnull\b/g, 'not given')
+    .replace(/\bgiven kind '(\w+)'/g, "given the style '$1'")
+    .replace(/\bso ((?:the )?[a-z][a-z ]*?) not given/g, (m, x) => /\b(are|is|was)$/.test(x) ? m : `so ${x} is not given`);
+  return s.replace(/\s{2,}/g, ' ').trim();
+}
+export const escN = t => esc(plainNote(t));

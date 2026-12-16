@@ -4,7 +4,7 @@
 //    minimum alcohol, must weight and ageing, each with the words of the specification it rests on.
 //  - data/web/families.json (pipeline/src/grape_families.py): grapes grouped by the name they share in VIVC.
 //  - data/web/vintages.json (pipeline/src/vintage_notes.py): vintage ratings or declarations by official bodies.
-import { getJSON, esc, norm, srcList } from './util.js';
+import { getJSON, esc, escN, norm, srcList } from './util.js';
 
 let ixP = null;
 const sommIndex = () => (ixP ||= getJSON('data/web/somm.json').catch(() => ({ regions: {} })));
@@ -95,7 +95,7 @@ export function sommBlock(s, r, gn = {}, opt = {}) {
   if (!s) return '';
   const lang = s.source?.lang || null, link = grapeLinker(r, gn);
   const src = srcList([{ ...s.source, tier: 'official' }]);
-  const how = `<p class="note">Read from the official text; each entry keeps the words it rests on. Where the text describes no wine, nothing is shown.${s.notes ? ` ${esc(s.notes)}` : ''}</p>`;
+  const how = `<p class="note">Read from the official text; each entry keeps the words it rests on. Where the text describes no wine, nothing is shown.${s.notes ? ` ${escN(s.notes)}` : ''}</p>`;
   if (opt.beginner) {
     return `<h2>From the official specification</h2>${tastingHTML(s, lang)}
       ${s.shares?.length || s.ladder?.length ? `<details class="fold"><summary>Grape shares and the ageing ladder</summary>${sharesHTML(s, link, lang)}${ladderHTML(s, lang)}</details>` : ''}
@@ -130,7 +130,7 @@ export async function familiesSheet() {
   const f = await famP();
   return `<h1>Grape families</h1><p class="sub">Grapes that share a name in VIVC, the international variety catalogue</p>
     ${f.families.slice().sort((a, b) => a.name.localeCompare(b.name)).map(x => `<a class="rowbtn" href="#/fam/${esc(x.id)}" style="text-decoration:none"><b>${esc(x.name)}</b> · ${x.members.length} grapes ›</a>`).join('')}
-    <p class="note">${esc(f.families[0]?.note || '')}</p>${srcList([f.source])}`;
+    <p class="note">${escN(f.families[0]?.note || '')}</p>${srcList([f.source])}`;
 }
 export async function familySheet(id, regionLinks) {
   const f = await famP(), fam = f.families.find(x => x.id === id);
@@ -140,7 +140,7 @@ export async function familySheet(id, regionLinks) {
       <p><a class="link" href="#/g/${esc(m.id)}">Grape page</a>${m.colour ? ` · ${esc(SKIN[m.colour] || m.colour)} berries` : ''}${m.origin ? ` · origin ${esc(m.origin.charAt(0) + m.origin.slice(1).toLowerCase())}` : ''} · VIVC ${m.vivc}</p>
       ${m.regions.length ? await regionLinks(m.regions, m.origin) : ''}</details>`));
   return `<h1>${esc(fam.name)} family</h1><p class="sub">${mem.length} grapes that share the name in VIVC</p>
-    <p class="note">${esc(fam.note)}</p>${parts.join('')}${srcList([f.source])}`;
+    <p class="note">${escN(fam.note)}</p>${parts.join('')}${srcList([f.source])}`;
 }
 
 // ---- vintage notes from official bodies
@@ -152,7 +152,7 @@ export async function vintageBlock(id) {
   const body = v.bodies[e.body];
   const rows = e.years.slice().sort((a, b) => b.year - a.year);
   const head = rows.slice(0, 12), rest = rows.slice(12);
-  const li = y => `<dt>${y.year}</dt><dd>${esc(y.rating)}${y.note ? ` <span class="src">${esc(y.note)}</span>` : ''}</dd>`;
+  const li = y => `<dt>${y.year}</dt><dd>${esc(y.rating)}${y.note ? ` <span class="src">${escN(y.note)}</span>` : ''}</dd>`;
   return `<h2>Vintages (${esc(body.name)})</h2><p class="note">${esc(e.what)}</p>
     <dl class="vintages">${head.map(li).join('')}</dl>
     ${rest.length ? `<details class="more"><summary>Earlier years</summary><dl class="vintages">${rest.map(li).join('')}</dl></details>` : ''}
