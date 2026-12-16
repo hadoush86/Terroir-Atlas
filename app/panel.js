@@ -233,8 +233,10 @@ function glanceBlock(r, c, gn, t) {
   else if (g?.permitted?.length) rows.push(`<dt>Grapes</dt><dd>${g.permitted.length} permitted (list below)</dd>`);
   if (t && !st?.colours?.length) rows.push(`<dt>Colour <span class="typ">typical</span></dt><dd>${colourWords(t.colours)}</dd>`);
   if (t && !main && !g?.permitted?.length) rows.push(`<dt>Most planted <span class="typ">typical</span></dt><dd>${t.grapes.slice(0, 3).map(x => esc(x.name)).join(', ')}</dd>`);
-  return `<h2>At a glance</h2><dl>${rows.join('')}</dl>${sm?.note ? `<h2>Sommelier's note</h2><p>${escN(sm.note.beginner)}</p>` : ''}`;
+  return `<h2>At a glance</h2><dl>${rows.join('')}</dl>${NO_SOMM}${sm?.note ? `<h2>Sommelier's note</h2><p>${escN(sm.note.beginner)}</p>` : ''}`;
 }
+// Owner decision, 16 Dec 2026: no editorial tasting or service content; say so plainly instead.
+const NO_SOMM = '<p class="note">Not available: tasting notes, serving advice, food pairings, prices and producer rankings. No official or freely licensed source gives these for each area, so the atlas does not publish them.</p>';
 const COLOUR_WORD = { red: 'Red', white: 'White', rose: 'Rosé', orange: 'Amber (orange)' };
 /** One wine type as the specification names it: colour, then sweetness or style (e.g. "Red, naturally semi-sweet"). */
 const typeLabel = t => (COLOUR_WORD[t.colour] || t.colour || '') + (t.sweetness ? ', ' + t.sweetness : '');
@@ -637,7 +639,7 @@ function legendBase(layers, meta, id) {
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v10-30';
+export const APP_VERSION = 'ta-v10-31';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]

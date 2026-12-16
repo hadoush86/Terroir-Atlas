@@ -72,6 +72,7 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['2026-12-16', '10.31', ['Region pages say plainly that tasting notes, serving advice, food pairings, prices and producer rankings are not available, and why.']],
   ['2026-12-16', '10.29–10.30', ['Typical grapes, from official planting statistics, for 152 Californian and 105 Argentine wine areas, labelled as typical, not legal.',
     'Wine style pages: red, white, rosé, sparkling, sweet, fortified, orange (amber), pét-nat and low-alcohol, listed only from official texts.',
     'New glossary, coverage page, this change log and the source policy.',
