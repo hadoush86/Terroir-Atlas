@@ -340,13 +340,16 @@ addEventListener('pointermove', e => {
 
 // a touch lights the glass from the finger outwards and the control springs (Liquid Glass feel, v10.16)
 addEventListener('pointerdown', e => {
-  const g = e.target.closest?.('.gl, #sheet, #q, .pfold, .chip, #topbar .icon-btn'); if (!g) return;
+  // small controls only: on the big panel or the photo strip the bloom showed as a white oval over the content
+  const g = e.target.closest?.('.chip, .pfold, #q, #topbar .icon-btn, #rail .icon-btn, .gl'); if (!g) return;
   const r = g.getBoundingClientRect();
+  if (r.width * r.height > 60000 || g.id === 'places') return;
   g.style.setProperty('--px', `${Math.round((e.clientX - r.left) / r.width * 100)}%`);
   g.style.setProperty('--py', `${Math.round((e.clientY - r.top) / r.height * 100)}%`);
   g.classList.add('lit');
   const off = () => { setTimeout(() => g.classList.remove('lit'), 140); removeEventListener('pointerup', off); removeEventListener('pointercancel', off); };
   addEventListener('pointerup', off); addEventListener('pointercancel', off);
+  setTimeout(() => g.classList.remove('lit'), 1200); // never left lit if the release is lost (a scroll took it)
 }, { passive: true });
 
 // ---------------------------------------------------------------- hide controls when the map is left alone

@@ -28,14 +28,23 @@ export const WINKLER = [['Ia', 850, 1111], ['Ib', 1111, 1389], ['II', 1389, 1667
 // Winkler (1974) defined I–V; the Ia/Ib split for cool regions is from Jones et al. (2010), Am. J. Enol. Vitic. 61:313.
 export const winklerOf = g => g == null ? null : (WINKLER.find(([, a, b]) => g >= a && g < b) || (g < 850 ? ['below Ia'] : ['V']))[0];
 
-const DEF = { grape: null, skin: null, cat: null, soil: null, lvl: null, world: null, gdd: null, alt: null };
+const DEF = { grape: null, skin: null, cat: null, soil: null, lvl: null, world: null, gdd: null, alt: null, style: null, country: null, food: null, price: null };
 export const filter = { ...DEF };
 export function resetFilter() { Object.assign(filter, DEF); }
 export const activeCount = () => Object.values(filter).filter(v => v != null).length;
 
-export async function loadFacets() {
-  const [facets, regs, grapes] = await Promise.all([getJSON('data/web/facets.json'), getJSON('data/web/regions.json'), getJSON('data/web/grapes.json')]);
-  return { facets, regs, grapes };
+// Style (the atlas's style pages), country, and the food and price filters (Phase 2 rework): food and price exist only
+// where checked typical guidance has been written (data/web/curated_facets.json); nothing is guessed for the rest.
+let facetsP = null;
+export function loadFacets() {
+  return (facetsP ||= Promise.all([getJSON('data/web/facets.json'), getJSON('data/web/regions.json'), getJSON('data/web/grapes.json'),
+    getJSON('data/web/styles.json'), getJSON('data/web/curated_facets.json').catch(() => ({ food_tags: {}, regions: {} }))])
+    .then(([facets, regs, grapes, st, cf]) => {
+      for (const r of regs) if (facets[r.id]) facets[r.id].c = r.c;
+      for (const s of st.styles) for (const id of [...s.ids, ...(s.semi || []), ...(s.typical || [])]) if (facets[id]) (facets[id].st ||= []).push(s.key);
+      for (const [id, x] of Object.entries(cf.regions)) if (facets[id]) { if (x.fd) facets[id].fd = x.fd; if (x.pr) facets[id].pr = x.pr; }
+      return { facets, regs, grapes, styles: st.styles.map(s => [s.key, s.name]), foodTags: cf.food_tags };
+    }));
 }
 
 /** Returns {ids: Set of matching region ids, nodata: number excluded only because a climate/soil/altitude value is not baked yet}. */
@@ -48,6 +57,10 @@ export function match(facets, f = filter) {
     if (f.cat && !x.cat?.includes(f.cat)) continue;
     if (f.lvl && x.lvl !== f.lvl) continue;
     if (f.world && x.w !== f.world) continue;
+    if (f.style && !x.st?.includes(f.style)) continue;
+    if (f.country && x.c !== f.country) continue;
+    if (f.food && !x.fd?.includes(f.food)) continue;
+    if (f.price && x.pr !== f.price) continue;
     if (needsTile && x.gdd == null && x.alt == null && x.soil == null) { nodata++; continue; }
     if (f.soil && !(x.soil && soilMatch(f.soil, x.soil))) continue;
     if (f.gdd && (x.gdd == null || x.gdd < f.gdd[0] || x.gdd > f.gdd[1])) continue;
@@ -68,7 +81,7 @@ function soilOpts(vals, cur) {
     .map(([f, l]) => `<optgroup label="${esc(f)}">${o('fam:' + f, `All ${f.toLowerCase()} (${l.reduce((s, x) => s + x[1], 0)})`)}${l.map(([v, n]) => o(v, `${v} (${n})`)).join('')}</optgroup>`).join('');
 }
 export async function filterSheet() {
-  const { facets, regs, grapes } = await loadFacets();
+  const { facets, regs, grapes, styles, foodTags } = await loadFacets();
   const vals = k => { const s = new Map(); for (const x of Object.values(facets)) for (const v of [].concat(x[k] ?? [])) s.set(v, (s.get(v) || 0) + 1); return [...s].sort((a, b) => b[1] - a[1]); };
   const { ids, nodata } = match(facets);
   const name = Object.fromEntries(regs.map(r => [r.id, r]));
@@ -90,6 +103,11 @@ export async function filterSheet() {
         role="combobox" aria-autocomplete="list" aria-controls="f-sugg" aria-expanded="false">
       <ul id="f-sugg" class="fsugg" role="listbox" aria-label="Matching grapes" hidden></ul>
       <p class="note" id="f-grape-hint" hidden></p>
+    <label>Wine style <select id="f-style">${opts(styles.map(([k, n]) => [k, `${n} (${fmt(vals('st').find(v => v[0] === k)?.[1] || 0)})`]), filter.style)}</select></label>
+    <label>Country <select id="f-country">${opts(vals('c').map(([v, n]) => [v, `${cn[v] || v} (${n})`]).sort((a, b) => a[1].localeCompare(b[1])), filter.country)}</select></label>
+    <label>Goes with (typical) <select id="f-food">${opts(Object.entries(foodTags).map(([k, t]) => [k, `${t} (${vals('fd').find(v => v[0] === k)?.[1] || 0})`]), filter.food)}</select></label>
+    <label>Price tier (typical) <select id="f-price">${opts(vals('pr').map(([v, n]) => [v, `${v} (${n})`]), filter.price)}</select></label>
+    <p class="note">Goes with and price tier come from the typical guidance written so far, for ${fmt(Object.values(facets).filter(x => x.fd || x.pr).length)} regions with a checked source; other regions are left out of these two filters rather than guessed.</p>
     <label>Permitted grape skin colour <select id="f-skin">${opts([['white', 'White (blanc)'], ['black', 'Black (noir)'], ['grey/pink', 'Grey or pink (gris, rose)']], filter.skin)}</select></label>
     <label>Product category (EU) <select id="f-cat">${opts(vals('cat').map(([v, n]) => [v, `${v} (${n})`]), filter.cat)}</select></label>
     <label>Classification <select id="f-lvl">${opts(vals('lvl').map(([v, n]) => [v, `${v} (${n})`]), filter.lvl)}</select></label>
@@ -118,6 +136,7 @@ export async function filterSheet() {
 export function bindFilter(root, grapes, onChange, facets = {}) {
   const form = root.querySelector('#filters'); if (!form) return;
   const sel = (id, key) => form.querySelector(id).addEventListener('change', e => { filter[key] = e.target.value || null; onChange(); });
+  sel('#f-style', 'style'); sel('#f-country', 'country'); sel('#f-food', 'food'); sel('#f-price', 'price');
   sel('#f-skin', 'skin'); sel('#f-cat', 'cat'); sel('#f-lvl', 'lvl'); sel('#f-world', 'world'); sel('#f-soil', 'soil');
   // grape: suggestions as you type; a name only applies when it is a real grape, and while a name is half-typed the
   // old results are hidden with a plain hint, never silently replaced by all regions

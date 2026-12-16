@@ -11,6 +11,7 @@ const CFR432 = { url: 'https://www.ecfr.gov/current/title-27/chapter-I/subchapte
 const CFR9 = { url: 'https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9', title: '27 CFR Part 9 American Viticultural Areas', publisher: 'US Electronic Code of Federal Regulations (TTB)', tier: 'official' };
 const INAO = { url: 'https://www.inao.gouv.fr/', title: 'INAO: AOC/AOP and IGP', publisher: "Institut national de l'origine et de la qualité (INAO)", tier: 'official' };
 const KOPPEN = { url: 'https://doi.org/10.5194/hess-11-1633-2007', title: 'Peel, Finlayson and McMahon (2007), Updated world map of the Köppen-Geiger climate classification', publisher: 'Hydrology and Earth System Sciences 11:1633', tier: 'scholarly' };
+const CFR427 = { url: 'https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.27', title: '27 CFR § 4.27 Vintage wine', publisher: 'US Electronic Code of Federal Regulations (TTB)', tier: 'official' };
 const WRB = { url: 'https://www.fao.org/soils-portal/data-hub/soil-classification/world-reference-base/en/', title: 'World Reference Base for Soil Resources', publisher: 'FAO / IUSS', tier: 'official' };
 
 /** [term, plain-English meaning, sources]. Legal terms first, then the atlas's own measures. */
@@ -19,6 +20,7 @@ const GLOSSARY = [
   ['PGI (protected geographical indication)', 'A looser EU-protected wine name: at least 85% of the grapes come from the named area, and the wine is made there. National names include IGP (France and Spain) and IGT (Italy).', [EU1308]],
   ['AOC / AOP', 'France’s protected designations of origin (appellation d’origine contrôlée / protégée), run by INAO. Each has a cahier des charges, a rule book, setting its area, grapes, yields and methods.', [INAO]],
   ['AVA (American Viticultural Area)', 'A US grape-growing area defined by its boundary. A label naming an AVA needs at least 85% of the grapes from inside it. The AVA rules do not set grapes or wine styles.', [CFR9, CFR425]],
+  ['Vintage', 'The year the grapes were picked. In the EU a label that shows a year needs at least 85% of the grapes harvested in that year. In the US it needs 95% when the label names an AVA, and 85% otherwise. The year alone says nothing about quality; where the atlas has official vintage reports, they are on the region page.', [EU2019_33, CFR427]],
   ['Typical (in this atlas)', 'What is usually planted or made, taken from official statistics, such as vineyard area by variety. Shown with a “typical” label, never as a rule.', []],
   ['Legal (in this atlas)', 'What the official rules for the area require or allow, read from its product specification or register.', []],
   ['Dry, medium dry, medium sweet, sweet', 'EU label terms for still wine. Dry: up to 4 g of sugar per litre (up to 9 g if the wine is acidic enough). Medium dry: up to 12 g (or 18 g). Medium sweet: up to 45 g. Sweet: at least 45 g.', [EU2019_33]],
@@ -33,8 +35,16 @@ const GLOSSARY = [
   ['Soil group (WRB)', 'The international soil classification. Examples: Cambisols (young, little-developed soils), Luvisols (clay washed into the subsoil), Leptosols (shallow, stony).', [WRB]],
 ];
 
+/** Plain meaning of a classification level, from the glossary, for the country page explainer (null when none is written). */
+const LEVEL_KEY = { PDO: 'PDO (protected designation of origin)', 'AOC/AOP': 'AOC / AOP', PGI: 'PGI (protected geographical indication)', AVA: 'AVA (American Viticultural Area)' };
+export function levelMeaning(lvl) {
+  const k = LEVEL_KEY[lvl] || (/^(DOP|DO \()/.test(lvl) ? LEVEL_KEY.PDO : /^IGP/.test(lvl) ? LEVEL_KEY.PGI : null);
+  const e = k && GLOSSARY.find(x => x[0] === k);
+  return e ? { term: e[0], text: e[1], sources: e[2], anchor: 'g-' + e[0].replace(/[^a-z]+/gi, '-').toLowerCase() } : null;
+}
+
 export const PAGE_SEARCH = [
-  ['#/glossary', 'Glossary', 'Wine terms explained', ['glossary', 'terms', 'pdo', 'pgi', 'aoc', 'ava', 'brut', 'sulphites', 'sulfites', 'allergen', 'dry', 'sweetness']],
+  ['#/glossary', 'Glossary', 'Wine terms explained', ['glossary', 'terms', 'pdo', 'pgi', 'aoc', 'ava', 'vintage', 'brut', 'sulphites', 'sulfites', 'allergen', 'dry', 'sweetness']],
   ['#/coverage', 'Coverage', 'What the atlas covers, and what not yet', ['coverage', 'missing countries', 'which countries', 'limits']],
   ['#/changes', 'What’s new', 'Change log', ['changes', 'change log', 'whats new', 'updates', 'version']],
   ['#/sources', 'How sources are kept up to date', 'Source refresh policy', ['sources', 'refresh', 'data policy', 'how up to date']],
@@ -72,6 +82,12 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['2026-12-16', '10.32', ['Typical serving, glass, decanting, ageing, food, price tier, pronunciation, “if you like this, try” and producer tiers for Napa Valley, Barossa Valley, Marlborough, Mendoza, Champagne, Barolo and Chablis, each line with its source and labelled typical, not legal.',
+    'Chablis page no longer contradicts itself about grapes, sub-regions and serving advice.',
+    'Filter by wine style, country, food and price tier.',
+    'Country pages: signature grapes (Eurostat), how the classification works, and where to start.',
+    'Glossary: vintage.',
+    'Fixes: the Settings dialog closes when you follow a link in it; Filter, Favourites and other pages open the side panel when it is folded; style pages move the map to their areas; no dark band over space when zoomed out; softer glass highlight on large panels; land colour shows while map tiles load.']],
   ['2026-12-16', '10.31', ['Region pages say plainly that tasting notes, serving advice, food pairings, prices and producer rankings are not available, and why.']],
   ['2026-12-16', '10.29–10.30', ['Typical grapes, from official planting statistics, for 152 Californian and 105 Argentine wine areas, labelled as typical, not legal.',
     'Wine style pages: red, white, rosé, sparkling, sweet, fortified, orange (amber), pét-nat and low-alcohol, listed only from official texts.',

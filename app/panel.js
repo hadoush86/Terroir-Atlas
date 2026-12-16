@@ -2,6 +2,7 @@
 import { getJSON, esc, escN, plainNote, fmt, srcList, rname, nname, localAlt, lvlName } from './util.js';
 import { SLOPE_STOPS, ASPECT_COLS } from './terrain.js';
 import { sommData, sommBlock, familyLink, vintageBlock } from './somm.js';
+import { levelMeaning } from './pages.js';
 
 const STATUS_TXT = {
   wine: 'Wine-producing country.',
@@ -96,6 +97,7 @@ export async function countrySheet(iso) {
   if (!c) return `<h1>Unknown country</h1>`;
   const list = rs.filter(r => r.c === iso).sort((a, b) => (b.tile - a.tile) || (rname(a)).localeCompare(rname(b)));
   const w = c.oiv.wine_production_khl, v = c.oiv.vineyard_area_ha;
+  const guide = list.length ? await countryGuide(iso, c, list) : '';
   return `<h1>${esc(c.name)}</h1><p class="sub">${esc(localAlt(c.local, iso))}</p>
     <div class="tags"><span class="tag">${c.world === 'old' ? 'Old World' : 'New World'}</span>
       <span class="tag ${c.status === 'wine' ? '' : 'warn'}">${esc(c.status.replace('_', ' '))}</span>
@@ -106,6 +108,7 @@ export async function countrySheet(iso) {
     <dl><dt>Wine production</dt><dd>${w.value != null ? fmt(w.value) + ' thousand hl (' + w.year + ')' : '—'}</dd>
         <dt>Vineyard area</dt><dd>${v.value != null ? fmt(v.value) + ' ha (' + v.year + ')' : '—'}</dd></dl>
     <p class="note beginner-only">The OIV vineyard area includes table and drying grapes, not only wine grapes.</p>
+    ${guide}
     <h2>Wine regions (${fmt(list.length)})</h2>
     ${list.length > 12 ? `<label class="list-find"><span class="sr-only">Find a wine region in ${esc(c.name)}</span>
       <input type="search" data-find="#c-list" data-find-all="#c-all" placeholder="Find a region in ${esc(c.name)}" autocomplete="off" spellcheck="false"></label>
@@ -113,6 +116,35 @@ export async function countrySheet(iso) {
     ${list.length ? groupedList(list, iso) : '<div id="c-list"><p class="note">' + escN(c.register?.note || 'No wine areas are listed for this country.') + '</p></div>'}
     <p class="note expert-only">Register status: <b>${esc(REG_TXT[c.register.status] || c.register.status)}</b>${c.register.note && !/^National register or regulator/.test(c.register.note) ? ' · ' + escN(c.register.note) : ''}</p>
     ${srcList(c.sources)}`;
+}
+
+// ---- Country guide (Phase 2 rework, 16 Dec 2026): signature grapes (Eurostat vineyard survey, CC BY 4.0), how the
+// country's classification works (glossary definitions), and where a beginner can start (a stated, data-only rule).
+let cgP = null, startP = null;
+async function countryGuide(iso, c, list) {
+  const [cg, st] = await Promise.all([(cgP ||= getJSON('data/web/country_grapes.json').catch(() => null)),
+    (startP ||= Promise.all(['curated', 'wines', 'typical'].map(f => getJSON(`data/web/${f}.json`).catch(() => [])))
+      .then(([cu, wi, ty]) => ({ cu: new Set(cu), wi: new Set(Array.isArray(wi) ? wi : Object.keys(wi)), ty: new Set(ty) })))]);
+  const out = [];
+  const g = cg?.countries?.[iso];
+  out.push(`<h2>Signature grapes</h2>`);
+  if (g) out.push(`<p class="typ-label"><span class="typ">Typical, not a rule</span> The most planted wine grapes, ${g.year} survey: share of ${fmt(g.total_ha)} ha of surveyed main varieties</p>
+    <ul class="typical">${g.grapes.map(x => `<li><span class="gname">${x.id ? `<a class="link" href="#/g/${esc(x.id)}">${esc(x.name)}</a>` : esc(x.name)}</span>
+      <span class="gbar" aria-hidden="true"><i style="width:${Math.round(100 * x.pct / g.grapes[0].pct)}%"></i></span><span class="gpct">${x.pct < 10 ? x.pct.toFixed(1) : Math.round(x.pct)}%</span></li>`).join('')}</ul>
+    <p class="note">Each bar is drawn against the most planted grape.</p>${srcList([cg.source])}`);
+  else out.push(`<p class="note">Not available: the national planting statistics loaded so far (Eurostat's vineyard survey) cover EU countries only.${['US', 'AR'].includes(iso) ? ' Region pages show what is planted under Typical grapes, from official state or national statistics.' : ''}</p>`);
+  // classification explainer: the levels this country uses in the atlas, with their legal meaning where the glossary has one
+  const lv = new Map(); for (const r of list) lv.set(r.lvl, (lv.get(r.lvl) || 0) + 1);
+  out.push(`<h2>How the classification works</h2><dl>${[...lv].sort((a, b) => b[1] - a[1]).map(([l, n]) => {
+    const m = levelMeaning(l);
+    return `<dt>${esc(l)} · ${fmt(n)} area${n === 1 ? '' : 's'}</dt><dd>${m ? `${esc(m.text)} <a class="link" href="#/glossary">Glossary</a>` : '<span class="na">A plain explanation of this level is not written yet; the official register is linked on each area’s page.</span>'}</dd>`;
+  }).join('')}</dl>`);
+  // where to start: ranked only by how much the atlas can show, never by wine quality
+  const score = r => (st.cu.has(r.id) ? 4 : 0) + (st.wi.has(r.id) ? 2 : 0) + (st.ty.has(r.id) ? 1 : 0) + (r.tile ? 1 : 0);
+  const top = list.filter(r => score(r) > 1).sort((a, b) => score(b) - score(a) || (a.rk ?? 1e9) - (b.rk ?? 1e9) || rname(a).localeCompare(rname(b))).slice(0, 5);
+  if (top.length) out.push(`<h2>Where to start</h2><div>${top.map(r => regionButton(r)).join('')}</div>
+    <p class="note">Ranked by how much each page can show a beginner, not by wine quality: typical serving and food guidance counts 4, a list of producers 2, planting statistics 1, a 3D terrain model 1. Ties follow the map’s label order: protected designations of origin before broader indications, then the larger area.</p>`);
+  return `<div class="beginner-only">${out.join('')}</div><details class="fold expert-only"><summary>Signature grapes, classification and where to start</summary>${out.join('')}</details>`;
 }
 
 /** A country's areas as a hierarchy (Phase 2, item 12): top-level areas only, each with the count of named sites
@@ -221,7 +253,7 @@ function memberBlocks(id, meta) {
 }
 
 /** Beginner summary: what the wine is, from the record's own fields only (nothing inferred). */
-function glanceBlock(r, c, gn, t) {
+function glanceBlock(r, c, gn, t, cu) {
   const cl = r.classification, st = r.styles, g = r.grapes, sm = r.sommelier;
   const rows = [];
   rows.push(`<dt>What it is</dt><dd>${esc(tierLabel(cl, r.country))}${c ? ' in ' + esc(c.name) : ''}</dd>`);
@@ -233,10 +265,11 @@ function glanceBlock(r, c, gn, t) {
   else if (g?.permitted?.length) rows.push(`<dt>Grapes</dt><dd>${g.permitted.length} permitted (list below)</dd>`);
   if (t && !st?.colours?.length) rows.push(`<dt>Colour <span class="typ">typical</span></dt><dd>${colourWords(t.colours)}</dd>`);
   if (t && !main && !g?.permitted?.length) rows.push(`<dt>Most planted <span class="typ">typical</span></dt><dd>${t.grapes.slice(0, 3).map(x => esc(x.name)).join(', ')}</dd>`);
-  return `<h2>At a glance</h2><dl>${rows.join('')}</dl>${NO_SOMM}${sm?.note ? `<h2>Sommelier's note</h2><p>${escN(sm.note.beginner)}</p>` : ''}`;
+  return `<h2>At a glance</h2><dl>${rows.join('')}</dl>${cu ? '' : NO_SOMM}${sm?.note ? `<h2>Sommelier's note</h2><p>${escN(sm.note.beginner)}</p>` : ''}`;
 }
-// Owner decision, 16 Dec 2026: no editorial tasting or service content; say so plainly instead.
-const NO_SOMM = '<p class="note">Not available: tasting notes, serving advice, food pairings, prices and producer rankings. No official or freely licensed source gives these for each area, so the atlas does not publish them.</p>';
+// Owner decision, 16 Dec 2026 (revised): typical serving, food, price and producer guidance is added region by region,
+// only from checked sources (curatedBlock). Areas not yet covered say so.
+const NO_SOMM = '<p class="note">Typical serving, food, price and producer guidance: not yet available for this area. It is added region by region, only from sources that have been checked.</p>';
 const COLOUR_WORD = { red: 'Red', white: 'White', rose: 'Rosé', orange: 'Amber (orange)' };
 /** One wine type as the specification names it: colour, then sweetness or style (e.g. "Red, naturally semi-sweet"). */
 const typeLabel = t => (COLOUR_WORD[t.colour] || t.colour || '') + (t.sweetness ? ', ' + t.sweetness : '');
@@ -265,6 +298,13 @@ export function tierLabel(cl, country) {
 let grapeNamesP = null;
 const grapeNames = () => (grapeNamesP ||= getJSON('data/web/grapes.json'));
 
+// named sites inside an appellation (DGC) are not sub-regions in law: say what they are, and how many the rules name
+const kidsTitle = kids => kids.every(k => /^Dénomination géographique complémentaire/.test(k.lvl || k.classification?.level || '')) ? 'Named sites with their own boundary' : 'Sub-regions';
+function kidsNote(kids, r) {
+  const m = (r?.sommelier?.label_terms || []).map(x => x.meaning || '').join(' ').match(/one of the (\d+) named climats/);
+  return m && +m[1] > kids.length ? `<p class="note">The rules name ${m[1]} premier cru climats; ${kids.filter(k => !/premier-cru$/.test(k.id)).length} of them have their own boundary in the atlas.</p>` : '';
+}
+
 function grapeBlock(r, gn = {}) {
   const g = r.grapes, st = r.styles;
   const why = r.gaps?.items?.find(x => x.what === 'Grape varieties')?.why;
@@ -278,7 +318,8 @@ function grapeBlock(r, gn = {}) {
       ${g.spec_names ? '<p class="note">Names as written in the product specification; the international variety name follows in brackets where it differs.</p>' : ''}` : ''}
     ${grapeRoles(g)}
     ${g?.proportion_rules?.lang === 'it' ? `<details class="expert-only"><summary>Grape rules, in the disciplinare's Italian (article 2)</summary><p class="note">${esc(g.proportion_rules.text)}</p></details>` : ''}
-    ${g?.note && !g?.roles ? `<p class="note">${escN(g.note)}</p>` : ''}
+    ${g?.note && !g?.roles ? `<p class="note">${g.permitted?.length === 1 && /leaves its list of main grapes empty/.test(g.note)
+      ? 'The only variety the product specification permits.' : escN(g.note)}</p>` : ''}
     ${keyRules(r)}
     ${srcList((g?.sources || []).concat(st?.sources || [], g?.roles_source ? [g.roles_source] : [], st?.rules?.yields_source ? [st.rules.yields_source] : [],
       st?.rules?.irrigation_source && st.rules.irrigation_source !== st?.rules?.yields_source ? [st.rules.irrigation_source] : []))}`;
@@ -364,7 +405,7 @@ function contentBlocks(r, opt = {}) {
   }
   if (sm?.service && (sm.service.windows?.length || sm.service.temp_c || sm.service.glass || sm.service.decant_minutes != null)) {
     const sv = sm.service, TIER = { entry: 'Entry level', village_regional: 'Village / regional', premier_grand_top: 'Premier, grand cru or top' };
-    out.push(`<h2>Service</h2><dl>${sv.temp_c ? `<dt>Serving temperature</dt><dd>${sv.temp_c[0]}–${sv.temp_c[1]} °C</dd>` : ''}
+    out.push(`<h2>Service (official specification)</h2><dl>${sv.temp_c ? `<dt>Serving temperature</dt><dd>${sv.temp_c[0]}–${sv.temp_c[1]} °C</dd>` : ''}
       ${sv.glass ? `<dt>Glass</dt><dd>${esc(sv.glass)}</dd>` : ''}${sv.decant_minutes != null ? `<dt>Decant</dt><dd>${sv.decant_minutes} min</dd>` : ''}
       ${(sv.windows || []).map(w => `<dt>Drinking window: ${esc(TIER[w.tier] || w.tier)}</dt><dd>${/^[\d\s–-]+$/.test(w.years) ? esc(w.years) + ' years' : esc(w.years)}</dd>`).join('')}</dl>`);
   }
@@ -407,6 +448,52 @@ function typicalBlock(t) {
     <p class="note">${escN(t.note)}</p>${srcList(t.sources)}`;
 }
 
+// ---- Typical guidance (Phase 2 rework, 16 Dec 2026): how a region's wine is usually tasted, served, matched with food and
+// priced, from the region's own wine body or another named source. Built by pipeline/src/build_curated.py. Typical, never a rule.
+let curatedIxP = null;
+async function curatedData(id) {
+  const ix = await (curatedIxP ||= getJSON('data/web/curated.json').then(a => new Set(a)).catch(() => new Set()));
+  return ix.has(id) ? getJSON(`data/curated/${id}.json`).catch(() => null) : null;
+}
+/** "BIVB: Serving · Ageing" — the publisher once, then each page checked, each a link. */
+const pubShort = p => p.replace(/\s*\([^)]*\)/g, '').replace(/,.*$/, '').trim();
+const srcMini = src => {
+  const g = new Map();
+  for (const x of src || []) { const k = pubShort(x.publisher); (g.get(k) || g.set(k, []).get(k)).push(x); }
+  return [...g].map(([k, xs]) => `${esc(k)}: ${xs.map(x => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title.replace(/^“|”, pronunciation$/g, '').replace(/ \(.*\)$/, ''))}</a>`).join(', ')}`).join(' · ');
+};
+/** One row: the text, or "Not available" with the reason; every row names its source. */
+function cuRow(label, v, extraSrc) {
+  if (!v) return '';
+  if (v.na) return `<dt>${label}</dt><dd class="na">${esc(v.na)}${extraSrc ? `<span class="cu-src">Source: ${srcMini(extraSrc)}</span>` : ''}</dd>`;
+  return `<dt>${label}</dt><dd>${v.tier ? `<b>${esc(v.tier)}.</b> ` : ''}${esc(v.text)}${v.general ? ' <span class="typ">general guide</span>' : ''}<span class="cu-src">Source: ${srcMini(v.src)}</span></dd>`;
+}
+async function curatedBlock(cu) {
+  if (!cu) return '';
+  const rs = await regions(), by = new Map(rs.map(x => [x.id, x]));
+  const say = cu.say.filter(x => !x.na).map(x => `<b>${esc(x.text)}</b> “${esc(x.easy)}” <span class="ipa">${esc(x.ipa)}</span><span class="cu-src">Source: ${srcMini(x.src)}</span>`).join('<br>');
+  const all = [], seen = new Set();
+  const walk = o => { if (Array.isArray(o)) o.forEach(walk); else if (o && typeof o === 'object') { if (o.url && o.publisher) { if (!seen.has(o.url)) { seen.add(o.url); all.push(o); } } else Object.values(o).forEach(walk); } };
+  walk(cu);
+  const tiers = cu.producers?.tiers || [];
+  return `<section class="curated"><h2>How it is usually enjoyed: ${esc(cu.wine)}</h2>
+    <p class="typ-label"><span class="typ">Typical, not a rule</span> What the region's wine bodies and other named sources say is usual. Producers and vintages vary; the law is in the official sections.</p>
+    <dl class="cu">
+      ${say ? `<dt>Say it</dt><dd>${say}</dd>` : ''}
+      ${cuRow('Style', cu.style)}${cuRow('Taste', cu.taste)}${cuRow('Oak', cu.oak)}${cuRow('Grapes grown', cu.grapes)}${cuRow('Levels', cu.levels)}
+      ${cuRow('The area', cu.area)}${cuRow('Old vines', cu.oldvines)}
+      ${cuRow('Serve at', cu.temp)}${cuRow('Glass', cu.glass)}${cuRow('Decanting', cu.decant)}${cuRow('Keeps for', cu.age, cu.age_src)}
+      ${cuRow('With food', cu.food)}${cuRow('Price tier', cu.price)}
+    </dl>
+    ${cu.try?.length ? `<h3>If you like this, try</h3><ul class="list">${cu.try.map(t => `<li>${by.get(t.id) ? regionButton(by.get(t.id)) : esc(t.id)}<span class="src">${esc(t.why)}</span></li>`).join('')}</ul>
+      <p class="note">Suggested only where the rules of both wines name the same grape or style.</p>` : ''}
+    <h3>Producers by tier</h3>
+    ${tiers.length ? `<ul class="list tiers">${tiers.map(t => `<li><span class="typ">${esc(t.tier)}</span> <b>${esc(t.name)}</b><br><span class="src">${esc(t.why)} Source: ${srcMini(t.src)}</span></li>`).join('')}</ul>` : ''}
+    ${cu.producers?.note ? `<p class="note">${esc(cu.producers.note)}</p>` : ''}
+    <details class="fold"><summary>All sources for this guidance (${all.length})</summary>${srcList(all)}<p class="note">Checked ${esc(cu.checked)}. Summaries are in our own words; figures marked “our division” or “our weighting” are worked out from the published totals.</p></details>
+  </section>`;
+}
+
 // ---- Wines and producers (13 Dec 2026, owner request): one small file per region, data/wines/<id>.json, fetched only
 // when that region's page opens; data/web/wines.json lists which regions have one. Built by pipeline/src/build_wines.py.
 let winesIndexP = null;
@@ -441,7 +528,7 @@ function winesBlock(w, gn, r, t) {
   const out = [];
   if (st?.list?.length) {
     out.push(`<h2>Wines of this appellation</h2><ul class="list wines">${st.list.map(x => styleLine(x, gn)).join('')}</ul>
-      ${st.main_grapes?.length && !r?.grapes?.principal?.length ? `<p><b>Main grapes:</b> ${st.main_grapes.map(gr => gr.id ? `<a class="link" href="#/g/${esc(gr.id)}">${esc(gr.name)}</a>` : esc(gr.name)).join(', ')}</p>` : ''}
+      ${st.main_grapes?.length && !r?.grapes?.principal?.length ? `<p><b>${/leaves its list of main grapes empty/.test(r?.grapes?.note || '') ? 'Grapes named for these wines' : 'Main grapes'}:</b> ${st.main_grapes.map(gr => gr.id ? `<a class="link" href="#/g/${esc(gr.id)}">${esc(gr.name)}</a>` : esc(gr.name)).join(', ')}</p>` : ''}
       ${st.note ? `<p class="note">${escN(st.note)}</p>` : ''}${srcList(st.sources)}`);
   } else if (st?.note) out.push(`<h2>Wines of this appellation</h2><p class="note">${escN(st.note)}${t ? ' What is planted is shown under Typical grapes.' : ''}</p>${srcList(st.sources)}`);
   if (pr?.list?.length) {
@@ -461,7 +548,8 @@ const FR_BASINS = {
 
 export async function regionSheet(id, meta) {
   const r0 = id.startsWith('fr-') ? 'FR' : '';
-  const [r, rs, cs, gn, w, sd, vb, bk, t] = await Promise.all([getJSON(`data/regions/${id}.json`), regions(), countries(), grapeNames(), wineData(id), sommData(id), vintageBlock(id).catch(() => ''), r0 === 'FR' ? banks() : null, typicalData(id)]);
+  const [r, rs, cs, gn, w, sd, vb, bk, t, cu] = await Promise.all([getJSON(`data/regions/${id}.json`), regions(), countries(), grapeNames(), wineData(id), sommData(id), vintageBlock(id).catch(() => ''), r0 === 'FR' ? banks() : null, typicalData(id), curatedData(id)]);
+  const cb = await curatedBlock(cu);
   const wb = winesBlock(w, gn, r, t), tb = typicalBlock(t);  // main grapes from the region record take precedence (shown in the glance block)
   const c = cs.find(x => x.iso === r.country);
   const cl = r.classification;
@@ -482,8 +570,8 @@ export async function regionSheet(id, meta) {
     ${loc.boundary_note ? `<p class="note expert-only">${escN(loc.boundary_note)}</p>` : ''}
     ${loc.boundary_warning ? `<p class="flag expert-only">${esc(loc.boundary_warning)}</p>` : ''}
     ${parent ? `<p>Part of ${regionButton(parent)}</p>` : ''}
-    ${kids.length > 6 ? `<details class="fold"><summary>Sub-regions (${kids.length})</summary>${kids.map(k => regionButton(k)).join('')}</details>`
-      : kids.length ? `<h2>Sub-regions</h2>${kids.map(k => regionButton(k)).join('')}` : ''}
+    ${kids.length > 6 ? `<details class="fold"><summary>${kidsTitle(kids)} (${kids.length})</summary>${kidsNote(kids, r)}${kids.map(k => regionButton(k)).join('')}</details>`
+      : kids.length ? `<h2>${kidsTitle(kids)}</h2>${kidsNote(kids, r)}${kids.map(k => regionButton(k)).join('')}` : ''}
     ${me?.bs?.length ? `<p>Wine basin: ${me.bs.map(b => esc(FR_BASINS[b] || b)).join(' and ')}</p><p class="note expert-only">Under the annex of Décret n° 2008-1359 (Journal officiel, 20 December 2008), placed from the départements and cantons the area covers.</p>` : ''}
     ${bankBlock(id, bk, rs)}
     ${inside ? `<p>Lies within the official area of ${regionButton(inside)}</p>` : ''}
@@ -497,7 +585,8 @@ export async function regionSheet(id, meta) {
     ${cl.label_term ? `<p class="note">${escN(cl.label_term.note)}</p><div class="expert-only">${srcList(cl.label_term.sources)}</div>` : ''}
     ${cl.name_check ? `<p class="note expert-only">${esc(cl.name_check)}</p>${srcList([cl.name_check_source])}` : ''}
     <div class="beginner-only">
-      ${glanceBlock(r, c, gn, t)}
+      ${glanceBlock(r, c, gn, t, cu)}
+      ${cb}
       ${tb}
       ${wb}
       ${sommBlock(sd, r, gn, { beginner: true })}
@@ -509,6 +598,7 @@ export async function regionSheet(id, meta) {
     </div>
     <div class="expert-only">
       ${memberBlocks(id, meta)}
+      ${cb}
       ${tb}
       ${wb}
       ${grapeBlock(r, gn)}
@@ -639,7 +729,7 @@ function legendBase(layers, meta, id) {
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v10-31';
+export const APP_VERSION = 'ta-v10-32';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]
@@ -670,6 +760,10 @@ export function aboutHTML(themePref = 'system') {
   <li>Appellations: European Commission eAmbrosia; EU PDO boundaries from Candiago et al. 2022 (Sci Data, CC0); IPONZ New Zealand GI register and boundary data.</li>
   <li>Statistics: OIV (International Organisation of Vine and Wine).</li>
   <li>Typical grapes: California Grape Acreage Report, USDA National Agricultural Statistics Service (public domain); vineyard area by variety, Instituto Nacional de Vitivinicultura, Argentina (CC BY 4.0); AVA county lists from the UC Davis Library AVA project (CC0).</li>
+  <li>Signature grapes on country pages: Eurostat, Main vine varieties by age group (vit_t4), vineyard surveys 2015 and 2020 (CC BY 4.0).</li>
+  <li>Pronunciations: Wiktionary (CC BY-SA 4.0), entries Chablis, Champagne, Barolo, Nebbiolo, Marlborough, Mendoza, Napa and Shiraz.</li>
+  <li>Price tier for Napa Valley: California Grape Crush Report 2025, USDA National Agricultural Statistics Service (public domain). For Champagne: published totals of the Comité Champagne.</li>
+  <li>Typical serving, food and producer guidance (seven regions): summarised in our own words, with a link on every line, from the regions' wine bodies (Comité Champagne, BIVB, Consorzio di Tutela Barolo Barbaresco Alba Langhe e Dogliani, New Zealand Winegrowers, Wine Marlborough, Wines of Argentina, Barossa Australia, Napa Valley Vintners) and Visit Napa Valley. No text is copied.</li>
   <li>Grapes: VIVC, Vitis International Variety Catalogue (JKI Geilweilerhof).</li>
   <li>Country borders: Natural Earth (public domain); Eurostat GISCO for checks. Names: Wikidata (CC0).</li>
   <li>National registers and boundaries: Chile, Decreto 464 and Biblioteca del Congreso Nacional (BCN) administrative limits; Argentina, INV and

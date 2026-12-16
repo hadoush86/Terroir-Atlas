@@ -93,7 +93,9 @@ function style(dark) {
     },
     layers: [
       // the globe's own surface: the imagery's ocean colour, so a gap reads as sea and the sphere stays round
-      { id: 'bg', type: 'background', paint: { 'background-color': dark ? '#0f1a2c' : '#111d33' } },
+      // close in, a tile still on its way (a slow phone connection, far from the last view) shows an earth tone, not a black
+      // hole in the land (device report: Barossa, Brazil)
+      { id: 'bg', type: 'background', paint: { 'background-color': ['interpolate', ['linear'], ['zoom'], 4, dark ? '#0f1a2c' : '#111d33', 6, dark ? '#3a382c' : '#575240'] } },
       { id: 'earth1', type: 'raster', source: 'earth1', paint: { 'raster-saturation': -0.08, 'raster-contrast': 0.06,
         'raster-brightness-max': dark ? 0.86 : 1, 'raster-fade-duration': 0, 'raster-resampling': 'linear' } },
       { id: 'earth', type: 'raster', source: 'earth', paint: { 'raster-saturation': -0.08, 'raster-contrast': 0.06,
@@ -308,6 +310,9 @@ export function init(el, opts) {
     })).catch(() => {});
     loadCells();
   }).catch(() => {});
+  // far out, the title's shading would only darken empty space round the globe: it fades away there
+  const far = () => document.body.classList.toggle('map-far', map.getZoom() < 2.6);
+  map.on('zoom', far); map.on('load', far);
   map.on('moveend', () => { clearTimeout(cellTimer); cellTimer = setTimeout(loadCells, 120); opts.onMove?.(); });
   map.on('click', e => { const hit = pick(e.point); if (hit) onPick(hit); });
   // a pointer over an area or name shows it is tappable

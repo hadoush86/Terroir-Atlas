@@ -1,0 +1,207 @@
+"""Curated typical guidance for the first seven regions: data/curated/<id>.json + data/web/curated.json (index).
+
+Every entry is TYPICAL guidance (what the region's own wine body, or a named reliable source, says is usual), never a rule.
+Each line carries the source it was read from (checked 2026-12-16). Where no official or reliable source was found the
+field says "Not available" and why. Wording is our own summary of the source, not a copy.
+
+Run: python3 pipeline/src/build_curated.py
+"""
+import json, pathlib
+
+ROOT = pathlib.Path(__file__).resolve().parents[2]
+OUT = ROOT / 'data/curated'
+ACC = '2026-12-16'
+
+
+def S(url, title, publisher, tier='official'):
+    return {'url': url, 'title': title, 'publisher': publisher, 'accessed': ACC, 'tier': tier}
+
+
+# ---------------------------------------------------------------- sources (all read on 2026-12-16)
+CH_SERVE = S('https://www.champagne.fr/en/champagne-tasting/preparations-for-drinking-champagne', 'Preparations for drinking Champagne', 'Comité Champagne')
+CH_GRAPES = S('https://www.champagne.fr/en/about-champagne/a-great-blended-wine/champagne-and-its-grape-varieties', 'Champagne and its grape varieties', 'Comité Champagne')
+CH_GLANCE = S('https://www.champagne.fr/en/find-out-more/champagne-at-a-glance', 'Champagne at a glance (key figures 2025)', 'Comité Champagne')
+CH_MADE = S('https://www.champagne.fr/en/about-champagne/how-champagne-is-made', 'How Champagne is made', 'Comité Champagne')
+CB_SERVE = S('https://www.chablis-wines.com/tasting/the-art-of-tasting/serving/serving,1835,7682.html', 'Serving Chablis', 'BIVB (Bureau Interprofessionnel des Vins de Bourgogne), chablis-wines.com')
+CB_STORE = S('https://www.chablis-wines.com/tasting/the-art-of-tasting/10-storage-tips/tips-for-storing-chablis,1837,7684.html', 'Tips for storing Chablis', 'BIVB, chablis-wines.com')
+CB_FOOD = S('https://www.chablis-wines.com/tasting/chablis-awakens-the-senses/local-cuisine/local-cuisine,1841,7687.html', 'Chablis and local cuisine', 'BIVB, chablis-wines.com')
+CB_MAKE = S('https://www.chablis-wines.com/explore/the-life-of-a-wine/winemaking-and-ageing/vinification-and-ageing,3231,15305.html', 'Vinification and ageing', 'BIVB, chablis-wines.com')
+CB_CH = S('https://www.chablis-wines.com/explore/chablis-appellations/chablis/chablis,1818,7660.html', 'Chablis appellation', 'BIVB, chablis-wines.com')
+CB_PC = S('https://www.chablis-wines.com/explore/chablis-appellations/chablis-premier-cru/chablis-premier-cru,1819,7661.html', 'Chablis Premier Cru appellation', 'BIVB, chablis-wines.com')
+CB_GC = S('https://www.chablis-wines.com/explore/chablis-appellations/chablis-grand-cru/chablis-grand-cru,1820,7663.html', 'Chablis Grand Cru appellation', 'BIVB, chablis-wines.com')
+CB_PETIT = S('https://www.chablis-wines.com/explore/chablis-appellations/petit-chablis/petit-chablis,1817,7659.html', 'Petit Chablis appellation', 'BIVB, chablis-wines.com')
+BIVB_TEMP = S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-temperature/serving-temperature-revealing-aromas,3465,17603.html', 'Serving temperature, revealing aromas (general guide by wine type)', 'BIVB, bourgogne-wines.com')
+BIVB_CARAFE = S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/using-a-carafe-or-decanter/using-a-carafe-or-decanter-to-express-the-full-aromatic-personality-of-a-wine,3463,17601.html', 'Using a carafe or decanter (general guide)', 'BIVB, bourgogne-wines.com')
+BAROLO = S('https://www.langhevini.it/en/le-denominazioni-tutelate-dal-consorzio/barolo-docg/', 'Barolo DOCG', 'Consorzio di Tutela Barolo Barbaresco Alba Langhe e Dogliani')
+LANGHE = S('https://www.langhevini.it/en/langhe/', 'Langhe (gastronomic pairings)', 'Consorzio di Tutela Barolo Barbaresco Alba Langhe e Dogliani')
+NZ_REGION = S('https://www.nzwine.com/en/regions/marlborough/', 'Marlborough', 'New Zealand Winegrowers (nzwine.com)')
+NZ_SB = S('https://www.nzwine.com/en/winestyles/sauvignonblanc/', 'Sauvignon Blanc', 'New Zealand Winegrowers (nzwine.com)')
+WM_VAR = S('https://www.marlboroughwinenz.com/varieties', 'Varieties', 'Wine Marlborough (regional wine body)')
+WOFA_MALBEC = S('https://winesofargentina.org/en/varieties/malbec', 'Malbec', 'Wines of Argentina')
+WOFA_MZA = S('https://winesofargentina.org/en/provinces/mendoza', 'Mendoza', 'Wines of Argentina')
+BAR_SHIRAZ = S('https://www.barossa.com/wine/varieties/shiraz/', 'Barossa Shiraz', 'Barossa Australia (Barossa Grape & Wine Association)')
+BAR_OVC = S('https://www.barossa.com/wine/vineyards/old-vine-charter/', 'Barossa Old Vine Charter', 'Barossa Australia (Barossa Grape & Wine Association)')
+NVV = S('https://napavintners.com/napa_valley/', 'Napa Valley', 'Napa Valley Vintners')
+VISIT_NAPA = S('https://www.napavalley.com/blog/napa-valley-cabernet-sauvignon/', 'Napa Valley Cabernet Sauvignon: its history, character and pairings (Shana Clarke, 25 Jan 2023)', 'Visit Napa Valley (napavalley.com)', 'reliable')
+NASS = S('https://www.nass.usda.gov/sites/default/files/Statistics_by_State/California/Publications/Specialty_and_Other_Releases/Grapes/Crush/Final/2025/2025_final_gcbtb08.csv', 'California Grape Crush Report, 2025 crop, final, table 8 (weighted average price by district)', 'USDA National Agricultural Statistics Service (public domain)')
+
+
+def WIKT(word):
+    return S(f'https://en.wiktionary.org/wiki/{word}', f'“{word}”, pronunciation', 'Wiktionary (CC BY-SA 4.0)', 'reliable')
+
+
+NA = lambda why: {'na': why}
+NO_FOOD_BODY = 'Not available: the region’s official wine body publishes no food pairings, and no other reliable source has been checked yet.'
+RED_TEMP = {'text': '16–17 °C, the general guide for red wine; above about 18 °C the alcohol starts to taste hot.', 'general': True, 'src': [BIVB_TEMP]}
+RED_DECANT = {'text': 'General guidance: a carafe helps young, closed wines open up; an old wine is best poured off its deposit just before serving.', 'general': True, 'src': [BIVB_CARAFE]}
+NO_GLASS = NA('Not available: no checked source gives a glass for this wine.')
+
+C = {}
+
+C['fr-chablis'] = {
+    'wine': 'Chablis', 'colour': 'white', 'grape': 'Chardonnay',
+    'say': [{'text': 'Chablis', 'ipa': '/ʃaˈbliː/', 'easy': 'sha-BLEE', 'src': [WIKT('Chablis')]}],
+    'style': {'text': 'Dry, lively white with citrus and floral notes over a mineral background. The higher levels gain structure, length and keeping power.', 'src': [CB_CH, CB_PETIT, CB_PC]},
+    'taste': {'text': 'Petit Chablis: floral and citrus, light and zesty. Premier cru: structured, long, needs a little air. Grand cru: flint, linden, nuts and honey; a hint of mousseron mushroom is typical.', 'src': [CB_PETIT, CB_PC, CB_GC]},
+    'oak': {'text': 'Oak barrels are used sparingly, mainly for premier and grand cru, and the share of new oak is often low.', 'src': [CB_MAKE]},
+    'levels': {'text': 'Of all Chablis wine: Chablis 65 %, Petit Chablis 21 %, Premier Cru 13 %, Grand Cru 1 %. There are 40 premier cru climats and 7 grand cru climats.', 'src': [CB_CH, CB_PETIT, CB_PC, CB_GC]},
+    'temp': {'text': 'Petit Chablis 8 °C as an aperitif, 9–10 °C with food; Chablis and Premier Cru 10–11 °C; Grand Cru 12–14 °C.', 'src': [CB_SERVE]},
+    'glass': {'text': 'A stemmed glass, wide at the base and narrowing at the top like a tulip; hold it by the foot.', 'src': [CB_SERVE]},
+    'decant': {'text': 'Most Chablis is poured straight from the bottle; some young wines gain from being decanted half an hour before.', 'src': [CB_SERVE]},
+    'age': {'text': 'Petit Chablis: about 2 years. Chablis: young, or 5 years and more. Premier Cru: 5–10 years. Grand Cru: 10–15 years, sometimes longer.', 'src': [CB_PETIT, CB_STORE, CB_PC, CB_GC]},
+    'food': {'text': 'Local matches: jambon à la chablisienne with a Chablis of 3–5 years; andouillette with a premier cru of 6–8 years; Soumaintrain cheese with Petit Chablis or Chablis, and older cheeses with premier or grand cru.', 'src': [CB_FOOD]},
+    'foods': ['pork', 'cheese'],  # tags for the food filter, read from the 'food' line above
+    'price': NA('Not available: no official average price per bottle is published for Chablis.'),
+    'try': [{'id': 'fr-petit-chablis', 'why': 'Same grape (Chardonnay only), lighter and earlier-drinking'},
+            {'id': 'fr-chablis-grand-cru', 'why': 'Same grape, the seven top climats: fuller and longer-lived'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official or reliable source that ranks Chablis producers has been checked. The names under “Producers to know” come from the BIVB, unranked.'},
+}
+
+C['fr-champagne'] = {
+    'wine': 'Champagne', 'colour': 'sparkling', 'grape': 'Pinot Noir, Chardonnay, Meunier',
+    'say': [{'text': 'Champagne', 'ipa': '/ʃæmˈpeɪn/', 'easy': 'sham-PAYN', 'src': [WIKT('champagne')]}],
+    'style': {'text': 'A blended sparkling wine. Chardonnay brings freshness, Pinot Noir body and structure, Meunier roundness. About 90 % of Champagne is Brut.', 'src': [CH_GRAPES, CH_SERVE]},
+    'taste': {'text': 'Sweetness on the label: Extra Brut 0–6 g/l, Brut under 12 g/l, Extra Dry 12–17, Sec 17–32, Demi-sec 32–50, Doux over 50. Blanc de Blancs is made from white grapes only.', 'src': [CH_SERVE, CH_GRAPES]},
+    'grapes': {'text': 'Vineyard: Pinot Noir 38 %, Chardonnay 32 %, Meunier 30 % (2025); five other old varieties make up about 0.3 %.', 'src': [CH_GLANCE, CH_GRAPES]},
+    'temp': {'text': '8–10 °C: chilled, not ice-cold. 20–30 minutes in an ice bucket before serving.', 'src': [CH_SERVE]},
+    'glass': {'text': 'A tall, bulbous tulip-shaped glass narrowing at the top; flutes and coupes do not show it at its best.', 'src': [CH_SERVE]},
+    'decant': {'text': 'Not decanted. Pour in two stages: a little first to let the aromas show, then fill.', 'src': [CH_SERVE]},
+    'age': {'text': 'At least 15 months of maturation in the cellar, counted from the second fermentation.', 'src': [CH_MADE]},
+    'food': NA('Not available: the Comité Champagne site has no food-pairing page, and no other reliable source has been checked yet.'),
+    'price': {'tier': 'Premium', 'text': 'About €21 a bottle on average: €5.7 billion of revenue from 266.1 million bottles shipped in 2025 (our division of the two published totals).', 'src': [CH_GLANCE]},
+    'try': [{'id': 'it-franciacorta', 'why': 'Also sparkling from Chardonnay and Pinot Noir, by its rules'},
+            {'id': 'fr-cremant-de-bourgogne', 'why': 'Sparkling, with Chardonnay among its permitted grapes'}],
+    'producers': {'tiers': [
+        {'tier': 'Benchmark (Houses)', 'name': 'Champagne Houses (maisons)', 'why': '191.9 million of the 266.1 million bottles shipped in 2025: the big brands most lists carry.', 'src': [CH_GLANCE]},
+        {'tier': 'Value / discovery', 'name': 'Growers and cooperatives', 'why': '74.2 million bottles in 2025: wines from the families and cooperatives that grow the grapes.', 'src': [CH_GLANCE]}],
+        'note': 'Shown as producer types, from the Comité Champagne’s own figures; no source that ranks individual houses has been checked. The houses under “Producers to know” are members listed by the Union des Maisons de Champagne, unranked.'},
+}
+
+C['it-barolo'] = {
+    'wine': 'Barolo', 'colour': 'red', 'grape': 'Nebbiolo',
+    'say': [{'text': 'Barolo', 'ipa': '/bəˈroʊloʊ/', 'easy': 'buh-ROH-loh', 'src': [WIKT('Barolo')]},
+            {'text': 'Nebbiolo', 'ipa': '/ˌnɛbiˈoʊloʊ/', 'easy': 'neb-ee-OH-loh', 'src': [WIKT('Nebbiolo')]}],
+    'style': {'text': '100 % Nebbiolo; elegant and powerful at the same time.', 'src': [BAROLO]},
+    'taste': {'text': 'Full, intense garnet. Rose and withered violet, small red fruit, cherries in spirit, then spice (cinnamon, pepper, nutmeg), cocoa, tobacco and leather. Elegant, complex tannins.', 'src': [BAROLO]},
+    'temp': RED_TEMP, 'decant': RED_DECANT, 'glass': NO_GLASS,
+    'age': {'text': 'By the rules: at least 3 years of ageing (18 months in oak) before release; 5 years for Riserva.', 'src': [BAROLO]},
+    'area': {'text': 'Made in 11 communes: Barolo, Serralunga d’Alba and Castiglione Falletto in full, eight others in part. Named vineyard areas (MGA) were defined in 2010.', 'src': [BAROLO]},
+    'food': {'text': 'Local dishes of the Langhe: carne all’albese, vitello tonnato, tajarin and ravioli del plin (the Consorzio’s regional pairings, not Barolo-only).', 'src': [LANGHE]},
+    'foods': ['meat', 'poultry', 'pasta'],  # tags for the food filter, read from the 'food' line above
+    'price': NA('Not available: no official average price is published for Barolo.'),
+    'try': [{'id': 'it-barbaresco', 'why': 'Also 100 % Nebbiolo by its rules, from the neighbouring hills'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official or reliable source that ranks Barolo producers has been checked. The names under “Producers to know” come from the Consorzio, unranked.'},
+}
+
+C['nz-marlborough'] = {
+    'wine': 'Marlborough Sauvignon Blanc', 'colour': 'white', 'grape': 'Sauvignon Blanc',
+    'say': [{'text': 'Marlborough', 'ipa': '/ˈmɔːlbrə/', 'easy': 'MAWL-bruh', 'src': [WIKT('Marlborough')]}],
+    'style': {'text': 'Pungently aromatic, pure, herbaceous and tropical. The Awatere Valley gives more herbaceous, mineral wines; the Wairau Valley riper, more tropical ones.', 'src': [NZ_REGION, NZ_SB]},
+    'taste': {'text': 'Red capsicum (bell pepper) and gooseberry, cut grass, tomato stalk, grapefruit or lime, with passionfruit and tropical notes.', 'src': [NZ_SB]},
+    'grapes': {'text': 'About 31,000 ha, around two-thirds of New Zealand’s vineyard. Plantings: Sauvignon Blanc 85 %, Pinot Noir 7 %, Pinot Gris 4 %, Chardonnay 3 %.', 'src': [NZ_REGION, WM_VAR]},
+    'oak': {'text': 'Mostly cool-fermented in stainless steel; oak and lees are increasingly used for fuller styles.', 'src': [WM_VAR]},
+    'temp': {'text': '10–12 °C, the general guide for lively, fruity whites.', 'general': True, 'src': [BIVB_TEMP]},
+    'glass': NO_GLASS, 'decant': NA('Not available: no checked source gives decanting advice for this wine.'),
+    'age': NA('Not available for Sauvignon Blanc. Marlborough Pinot Noir: 2–5 years, served at 15 °C.'),
+    'age_src': [WM_VAR],
+    'food': {'text': 'Seafood, crunchy summer salads and capsicum; oak- and lees-aged styles suit chicken, veal and pasta.', 'src': [NZ_SB, WM_VAR]},
+    'foods': ['seafood', 'veg', 'poultry', 'pasta'],  # tags for the food filter, read from the 'food' line above
+    'price': NA('Not available: New Zealand publishes export prices for the whole country, not for Marlborough.'),
+    'try': [{'id': 'fr-sancerre', 'why': 'Its white wines are Sauvignon Blanc by its rules'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official or reliable source that ranks Marlborough producers has been checked. The names under “Producers to know” come from New Zealand Winegrowers, unranked.'},
+}
+
+C['ar-mendoza'] = {
+    'wine': 'Mendoza Malbec', 'colour': 'red', 'grape': 'Malbec',
+    'say': [{'text': 'Mendoza', 'ipa': '/mɛnˈdoʊzə/', 'easy': 'men-DOH-zuh', 'src': [WIKT('Mendoza')]}],
+    'style': {'text': 'Malbec, Argentina’s flagship grape: intense dark colour and generous fruit; styles range widely with the terroir.', 'src': [WOFA_MALBEC]},
+    'taste': {'text': 'Cherries, strawberries, plums, raisins and black pepper; coffee, vanilla and chocolate after oak. Sweet, silky tannins.', 'src': [WOFA_MALBEC]},
+    'area': {'text': 'Mendoza holds 76 % of Argentina’s vineyards, planted between about 430 and 2,000 m (1,411–6,562 ft). Sub-regions: Valle de Uco, Primera Zona (Luján de Cuyo, Maipú), North, East and South.', 'src': [WOFA_MZA]},
+    'temp': RED_TEMP, 'decant': RED_DECANT, 'glass': NO_GLASS,
+    'age': NA('Not available: no checked source gives a drinking window.'),
+    'food': {'text': 'Argentine barbecue (asado) above all, and also pasta, pizza, tamales — even sushi.', 'src': [WOFA_MALBEC]},
+    'foods': ['meat', 'pasta', 'seafood'],  # tags for the food filter, read from the 'food' line above
+    'price': NA('Not available: no official average price is published for Mendoza.'),
+    'try': [{'id': 'fr-cahors', 'why': 'Côt (Malbec’s French name) must be the great majority by its rules'}],
+    'producers': {'tiers': [], 'note': 'Not available: no official or reliable source that names or ranks Mendoza producers has been checked.'},
+}
+
+C['au-barossa-valley'] = {
+    'wine': 'Barossa Shiraz', 'colour': 'red', 'grape': 'Shiraz',
+    'say': [{'text': 'Shiraz', 'ipa': '/ʃɪˈrɑːz/', 'easy': 'shi-RAHZ', 'src': [WIKT('Shiraz')]}],
+    'style': {'text': 'Traditional dry-grown, low-yield Shiraz: deep, concentrated, firm tannins and oak, built to age for decades. Newer styles are picked earlier: medium-bodied, fragrant, brighter.', 'src': [BAR_SHIRAZ]},
+    'taste': {'text': 'Violet to inky black; dark chocolate, liquorice and ripe plum; generous texture, fine silky tannins.', 'src': [BAR_SHIRAZ]},
+    'oldvines': {'text': 'Old Vine Charter (2009): Old Vine 35+ years, Survivor 70+, Centenarian 100+, Ancestor 125+. Some vines date from 1843.', 'src': [BAR_OVC]},
+    'temp': RED_TEMP, 'decant': RED_DECANT, 'glass': NO_GLASS,
+    'age': {'text': 'Traditional styles: decades. Fragrant modern styles: earlier drinking (no figure given).', 'src': [BAR_SHIRAZ]},
+    'food': NA(NO_FOOD_BODY),
+    'price': NA('Not available: Wine Australia’s regional price data is for levy payers only.'),
+    'try': [{'id': 'fr-hermitage', 'why': 'Its red is mainly Syrah (Shiraz’s French name), by its rules'},
+            {'id': 'fr-cote-rotie', 'why': 'Mainly Syrah, by its rules'}],
+    'producers': {'tiers': [
+        {'tier': 'Benchmark / icon', 'name': 'Penfolds Grange · Henschke Hill of Grace · Torbreck The Laird · Rockford Basket Press · Chris Ringland Shiraz',
+         'why': 'Named by Barossa Australia as among Australia’s most revered Shiraz, leading Langton’s classification.', 'src': [BAR_SHIRAZ]},
+        {'tier': 'Classic (old vines)', 'name': 'Langmeil The Freedom 1843 Shiraz · Turkey Flat The Ancestor Shiraz · Elderton Command Shiraz',
+         'why': 'Listed as Ancestor vines (125 years and older) under the Old Vine Charter.', 'src': [BAR_OVC]},
+        {'tier': 'Discovery', 'name': 'Cirillo Estate 1850 Grenache · Yalumba The Tri-Centenary Grenache',
+         'why': 'Ancestor-vine Grenache: the other old-vine red of the Barossa.', 'src': [BAR_OVC]}],
+        'note': 'Value tier not given: no checked source gives one.'},
+}
+
+C['us-napa-valley'] = {
+    'wine': 'Napa Valley Cabernet Sauvignon', 'colour': 'red', 'grape': 'Cabernet Sauvignon',
+    'say': [{'text': 'Napa', 'ipa': '/ˈnæpə/', 'easy': 'NAP-uh', 'src': [WIKT('Napa')]}],
+    'style': {'text': 'Cabernet Sauvignon is the signature: firm tannins and robust structure, delicious young and able to age. A “Cabernet” label needs at least 75 % of the grape.', 'src': [VISIT_NAPA]},
+    'taste': {'text': 'Blackcurrant (cassis) and red fruit, pepper, sometimes dark chocolate or tobacco.', 'src': [VISIT_NAPA]},
+    'area': {'text': 'The first AVA designated in California (1981); about 4 % of the state’s wine-grape harvest. Main grapes: Cabernet Sauvignon, Merlot, Pinot Noir, Chardonnay, Sauvignon Blanc, Zinfandel, Cabernet Franc.', 'src': [NVV]},
+    'temp': RED_TEMP, 'decant': RED_DECANT, 'glass': NO_GLASS,
+    'age': {'text': 'Ages gracefully for many years (no figure given).', 'src': [VISIT_NAPA]},
+    'food': {'text': 'Rich red meat such as beef and lamb; firm cheeses (Cheddar, Gouda, aged Parmesan, Pecorino); creamy blue cheese brings out its fruit.', 'src': [VISIT_NAPA]},
+    'foods': ['meat', 'cheese'],  # tags for the food filter, read from the 'food' line above
+    'price': {'tier': 'Premium', 'text': 'Napa Cabernet grapes averaged $8,711 a ton in 2025, about four times California’s Cabernet average of $2,129 (our weighting of the districts).', 'src': [NASS]},
+    'try': [{'id': 'fr-pauillac', 'why': 'Cabernet Sauvignon-based blends; its rules permit the same Bordeaux varieties'}],
+    'producers': {'tiers': [
+        {'tier': 'Benchmark / icon', 'name': 'Stags Leap District Cabernet (the district’s 1976 winner)', 'why': 'A Stags Leap District Cabernet beat the French wines at the 1976 Judgment of Paris.', 'src': [VISIT_NAPA]},
+        {'tier': 'Classic', 'name': 'Charles Krug · Louis M. Martini', 'why': 'Charles Krug (1861): Napa’s first commercial winery. Louis M. Martini (1933): early cold fermentation and varietal Merlot.', 'src': [VISIT_NAPA]},
+        {'tier': 'Discovery', 'name': 'Corison, Kronos Vineyard', 'why': 'Elegant, textured Cabernet from vines planted in 1971.', 'src': [VISIT_NAPA]}],
+        'note': 'Value tier not given: no checked source.'},
+}
+
+FOOD_TAGS = {'meat': 'Red meat and grills', 'poultry': 'Poultry and veal', 'pork': 'Pork and charcuterie', 'seafood': 'Fish and seafood',
+             'pasta': 'Pasta and pizza', 'veg': 'Salads and vegetables', 'cheese': 'Cheese'}
+
+if __name__ == '__main__':
+    OUT.mkdir(parents=True, exist_ok=True)
+    for f in OUT.glob('*.json'):
+        f.unlink()
+    for rid, c in C.items():
+        assert (ROOT / f'data/regions/{rid}.json').exists(), rid
+        for t in c.get('try', []):
+            assert (ROOT / f'data/regions/{t["id"]}.json').exists(), t['id']
+        c = {'id': rid, 'kind': 'typical', 'checked': ACC, **c}
+        (OUT / f'{rid}.json').write_text(json.dumps(c, ensure_ascii=False, indent=1))
+    (ROOT / 'data/web/curated.json').write_text(json.dumps(sorted(C)))
+    # small index for the filter page: food tags and price tier per covered region
+    (ROOT / 'data/web/curated_facets.json').write_text(json.dumps({'food_tags': FOOD_TAGS, 'regions': {
+        rid: {k: v for k, v in (('fd', c.get('foods')), ('pr', (c.get('price') or {}).get('tier'))) if v} for rid, c in C.items()}}, ensure_ascii=False))
+    print(f'{len(C)} curated regions written')

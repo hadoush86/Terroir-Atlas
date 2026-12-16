@@ -645,6 +645,8 @@ $('#btn-back').addEventListener('click', () => {
   if (state.level === 'region' || state.region) location.hash = state.country ? `#/c/${state.country}` : '#/';
   else location.hash = '#/';
 });
+// a link inside Settings (Glossary, Coverage…) opens its page: the dialog closes so the page shows
+$('#about').addEventListener('click', e => { const a = e.target.closest('a[href^="#"]'); if (a) $('#about').close(); });
 $('#btn-about').addEventListener('click', () => { $('#about-body').innerHTML = aboutHTML(themePref()); $('#about').showModal(); });
 // settings: appearance and help
 document.addEventListener('click', e => {
@@ -800,7 +802,9 @@ sheetBody.addEventListener('click', e => {
 async function renderFilter() {
   const { facets, grapes } = await X.loadFacets();
   const n = X.activeCount();
-  M.setFilter(n ? X.match(facets).ids : null);
+  filterIds = n ? X.match(facets).ids : null;
+  M.setFilter(filterIds);
+  if (location.hash === '#/f' && n) frameIds(filterIds);
   $('#f-badge').hidden = !n; $('#f-badge').textContent = n || '';
   if (location.hash !== '#/f') return;
   const y = sheetBody.scrollTop;
@@ -830,6 +834,27 @@ function leaveTerrain() {
   M.select({});
 }
 
+// ---------------------------------------------------------------- pages that list areas move the map to them
+let filterIds = null; // what the filter page last matched, kept while other pages show their own areas
+/** Frame a set of areas: the map shows where they are and names only them. Spread over the world: the globe. */
+async function frameIds(ids) {
+  M.setFilter(ids && ids.length ? ids : filterIds);
+  if (!ids || !ids.length) return M.toWorld();
+  const regs = await getJSON('data/web/regions.json'), want = new Set(ids);
+  let b = null;
+  for (const r of regs) {
+    if (!want.has(r.id)) continue;
+    const x = r.bbox || (r.xy && [r.xy[0], r.xy[1], r.xy[0], r.xy[1]]); if (!x) continue;
+    b = b ? [Math.min(b[0], x[0]), Math.min(b[1], x[1]), Math.max(b[2], x[2]), Math.max(b[3], x[3])] : [...x];
+  }
+  if (!b || b[2] - b[0] > 100 || b[3] - b[1] > 60) return M.toWorld();
+  return M.toCountry(b);
+}
+/** A page opened from the tool rail shows its panel, even when the panel was folded to a tab before. */
+function showPanel() {
+  if (document.body.classList.contains('side-mini')) $('#side-fold')?.click();
+}
+
 // ---------------------------------------------------------------- router
 let routeSeq = 0;
 async function route() {
@@ -841,13 +866,14 @@ async function route() {
   try {
     if (h === '#/help') {
       endProfile(); leaveTerrain();
-      setSheet(guideHTML(), 'How to use'); crumbs([['Guide', h]]);
+      setSheet(guideHTML(), 'How to use'); crumbs([['Guide', h]]); showPanel(); M.setFilter(filterIds); M.toWorld();
       sheet.classList.remove('expanded', 'collapsed'); // phones: pages open at half height (audit item 13)
       return;
     }
     if (h === '#/fav') {
       endProfile(); leaveTerrain();
-      setSheet(Fav.favSheet(), 'Favourites'); crumbs([['Favourites', h]]);
+      setSheet(Fav.favSheet(), 'Favourites'); crumbs([['Favourites', h]]); showPanel();
+      frameIds(Fav.list().filter(f => f.k === 'r').map(f => f.id));
       sheet.classList.remove('expanded', 'collapsed'); // phones: pages open at half height (audit item 13)
       return;
     }
@@ -858,7 +884,7 @@ async function route() {
       if (seq !== routeSeq) return;
       if (!html) { location.replace('#/fam'); return; }
       const fname = fid ? (html.match(/<h1[^>]*>([^<]*)<\/h1>/) || [, fid])[1].replace(/&amp;/g, '&') : 'Grape families';
-      setSheet(html, fname);
+      setSheet(html, fname); showPanel(); M.setFilter(filterIds); M.toWorld();
       sheet.classList.remove('expanded', 'collapsed'); // phones: pages open at half height (audit item 13)
       crumbs(fid ? [['Grape families', '#/fam'], [fname, h]] : [['Grape families', h]]);
       return;
@@ -869,7 +895,7 @@ async function route() {
       const html = h === '#/glossary' ? Pages.glossarySheet() : h === '#/coverage' ? await Pages.coverageSheet()
         : h === '#/changes' ? Pages.changesSheet() : Pages.sourcesSheet();
       if (seq !== routeSeq) return;
-      setSheet(html, title); crumbs([[title, h]]);
+      setSheet(html, title); crumbs([[title, h]]); showPanel(); M.setFilter(filterIds); M.toWorld();
       sheet.classList.remove('expanded', 'collapsed');
       return;
     }
@@ -880,16 +906,18 @@ async function route() {
       if (seq !== routeSeq) return;
       if (!html) { notFound(); return; }
       const sname = sid ? (html.match(/<h1[^>]*>([^<]*)<\/h1>/) || [, sid])[1].replace(/&amp;/g, '&') : 'Wine styles';
-      setSheet(html, sname);
+      setSheet(html, sname); showPanel();
       sheet.classList.remove('expanded', 'collapsed'); // phones: pages open at half height (audit item 13)
       crumbs(sid ? [['Wine styles', '#/s'], [sname, h]] : [['Wine styles', h]]);
+      frameIds(sid ? await Styles.styleIds(sid) : null);
       return;
     }
     if (h === '#/f' || h === '#/x') {
       endProfile();
       leaveTerrain();
-      if (h === '#/f') { crumbs([['Filter', h]]); await renderFilter(); }
-      else { setSheet(await X.compareSheet(X.compareList()), 'Compare'); crumbs([['Compare', h]]); }
+      if (h === '#/f') { crumbs([['Filter', h]]); await renderFilter(); if (!filterIds) M.toWorld(); }
+      else { setSheet(await X.compareSheet(X.compareList()), 'Compare'); crumbs([['Compare', h]]); frameIds(X.compareList()); }
+      showPanel();
       sheet.classList.remove('expanded', 'collapsed'); // phones: pages open at half height (audit item 13)
       return;
     }

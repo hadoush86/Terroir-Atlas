@@ -588,3 +588,12 @@ dl.gloss dd { margin: 4px 0 0; }
 table.cov { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
 table.cov th, table.cov td { text-align: left; padding: 10px 6px; border-bottom: 1px solid var(--line); min-height: var(--tap); }
 table.cov td:last-child, table.cov th:last-child { text-align: right; }
+
+/* Phase 2 rework: curated typical guidance; every row names its source */
+section.curated { margin-top: 8px; }
+dl.cu dd { margin-bottom: 10px; }
+dl.cu dd.na { color: var(--muted); }
+.cu-src { display: block; font-size: 12px; color: var(--muted); margin-top: 2px; }
+.cu-src a, .tiers .src a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+.ipa { color: var(--muted); font-size: 14px; }
+ul.tiers li { padding: 8px 0; }

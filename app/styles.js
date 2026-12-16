@@ -25,6 +25,12 @@ export async function stylesSheet() {
     <p class="note">${escN(d.about)}</p>`;
 }
 
+/** The area ids a style page lists (to frame them on the map). */
+export async function styleIds(key) {
+  const d = await load(), s = d.styles.find(x => x.key === key);
+  return s ? [...s.ids, ...(s.semi || []), ...(s.typical || [])] : [];
+}
+
 export async function styleSheet(key, regionLinks) {
   const d = await load(), s = d.styles.find(x => x.key === key);
   if (!s) return null;
