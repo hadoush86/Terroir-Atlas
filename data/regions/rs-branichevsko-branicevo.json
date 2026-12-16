@@ -48,5 +48,31 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   21.58611,
+   44.48028
+  ],
+  "bbox": [
+   21.46611,
+   44.36028,
+   21.70611,
+   44.60028
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/7581794",
+    "title": "Branicevo (ADM2)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (Branicevo, ADM2); position approximate, no defined boundary in the data."
  }
 }

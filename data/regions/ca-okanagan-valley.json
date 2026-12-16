@@ -48,5 +48,31 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -119.34997,
+   50.36386
+  ],
+  "bbox": [
+   -119.40997,
+   50.30386,
+   -119.28997,
+   50.42386
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/7281931",
+    "title": "Okanagan (AREA)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (Okanagan, AREA); position approximate, no defined boundary in the data."
  }
 }

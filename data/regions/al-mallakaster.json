@@ -48,5 +48,31 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   19.78333,
+   40.55
+  ],
+  "bbox": [
+   19.72333,
+   40.49,
+   19.84333,
+   40.61
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/3316444",
+    "title": "Rrethi i Mallakastrës (ADM2H)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (Rrethi i Mallakastrës, ADM2H); position approximate, no defined boundary in the data."
  }
 }

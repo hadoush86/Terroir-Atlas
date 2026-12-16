@@ -75,5 +75,31 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   138.96169,
+   -34.61351
+  ],
+  "bbox": [
+   138.84169,
+   -34.73351,
+   139.08169,
+   -34.49351
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/7839648",
+    "title": "Barossa (ADM2)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (Barossa, ADM2); position approximate, no defined boundary in the data."
  }
 }

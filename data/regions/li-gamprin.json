@@ -48,5 +48,31 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   9.50995,
+   47.21986
+  ],
+  "bbox": [
+   9.25995,
+   46.96986,
+   9.75995,
+   47.46986
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/3042063",
+    "title": "Gamprin (ADM1)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (Gamprin, ADM1); position approximate, no defined boundary in the data."
  }
 }

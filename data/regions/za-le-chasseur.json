@@ -54,5 +54,31 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   19.68541,
+   -33.82653
+  ],
+  "bbox": [
+   19.62541,
+   -33.88653,
+   19.74541,
+   -33.76653
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/3364658",
+    "title": "Le Chasseur (FRM)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (Le Chasseur, FRM); position approximate, no defined boundary in the data."
  }
 }

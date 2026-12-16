@@ -72,5 +72,31 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   116.08746,
+   -31.77039
+  ],
+  "bbox": [
+   115.96746,
+   -31.89039,
+   116.20746,
+   -31.65039
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/7839641",
+    "title": "Swan (ADM2)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (Swan, ADM2); position approximate, no defined boundary in the data."
  }
 }

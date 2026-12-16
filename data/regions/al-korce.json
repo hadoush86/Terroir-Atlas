@@ -48,5 +48,31 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   20.66667,
+   40.61667
+  ],
+  "bbox": [
+   20.41667,
+   40.36667,
+   20.91667,
+   40.86667
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/865734",
+    "title": "Qarku i Korçës (ADM1)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (Qarku i Korçës, ADM1); position approximate, no defined boundary in the data."
  }
 }

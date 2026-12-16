@@ -10,3 +10,7 @@ at once (HTTP 429) and the copies keep working offline through the service worke
 v10.13 (16 Dec 2026): Lebanon, Egypt, Turkey, Syria, Jordan, Iraq and Palestine added (each the lead image of the
 landmark's English Wikipedia article, licence checked on Commons: CC BY 2.0, CC BY-SA 2.0/3.0/4.0). Their previews
 are recorded in picks.json under `mena/`.
+
+v10.16 (16 Dec 2026): Albania, Australia, Canada, China, Spain, Japan, Liechtenstein, Poland, Serbia and Ukraine added, so
+all 46 countries have a landmark badge (each the lead image of the landmark's English Wikipedia article, licence read from
+Commons: CC BY 4.0, CC BY-SA 3.0/4.0, Free Art Licence). Previews recorded in picks.json under `lead/`.

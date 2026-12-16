@@ -71,5 +71,31 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   135.0,
+   -30.0
+  ],
+  "bbox": [
+   134.75,
+   -30.25,
+   135.25,
+   -29.75
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/2061327",
+    "title": "State of South Australia (ADM1)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (State of South Australia, ADM1); position approximate, no defined boundary in the data."
  }
 }

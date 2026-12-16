@@ -48,5 +48,31 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   21.98778,
+   43.69917
+  ],
+  "bbox": [
+   21.86778,
+   43.57917,
+   22.10778,
+   43.81917
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/7581910",
+    "title": "Zaječar (ADM2)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (Zaječar, ADM2); position approximate, no defined boundary in the data."
  }
 }

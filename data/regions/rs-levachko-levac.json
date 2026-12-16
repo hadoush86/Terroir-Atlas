@@ -48,5 +48,31 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   21.08472,
+   43.86778
+  ],
+  "bbox": [
+   20.83472,
+   43.61778,
+   21.33472,
+   44.11778
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/788675",
+    "title": "Levać (RGN)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (Levać, RGN); position approximate, no defined boundary in the data."
  }
 }

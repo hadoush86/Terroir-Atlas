@@ -16,7 +16,7 @@ const LANG_EN = { ca: 'Catalan', gl: 'Galician', eu: 'Basque', de: 'German', it:
 function officialText(t) {
   const paras = t.text.split(/\n\n+/).map(x => `<p>${esc(x)}</p>`).join('');
   const lang = LANG_EN[t.lang] || t.lang;
-  return `${paras}${t.machine_translated ? `<p class="note">${t.translated_by === 'assistant' ? `Translated from the official ${esc(lang)} text by the AI assistant that built this dataset` : `Machine translation (offline) of the official ${esc(lang)} text; wording may be awkward`}. The original is authoritative.</p>
+  return `${paras}${t.machine_translated ? `<p class="note">${t.translated_by === 'assistant' ? `Translated from the official ${esc(lang)} text for this atlas` : `Machine translation (offline) of the official ${esc(lang)} text; wording may be awkward`}. The original is authoritative.</p>
     <details class="orig"><summary>Original ${esc(lang)} text</summary>${t.original.split(/\n\n+/).map(x => `<p lang="${esc(t.lang)}">${esc(x)}</p>`).join('')}</details>`
     : t.lang && t.lang !== 'en' ? `<p class="note">The official ${esc(lang)} text, as published. No English translation yet.</p>` : ''}${srcList(t.sources)}`;
 }
@@ -63,7 +63,7 @@ const countries = () => getJSON('data/web/countries.json');
 function regionButton(r, cname) {
   const n = rname(r);
   return `<button class="rowbtn" data-go="#/r/${esc(r.id)}">${esc(n)}${r.tr && localAlt(r.local, r.c) ? ` <span class="src">${esc(r.local)}</span>` : r.en && !sameName(r.en, n) ? ` <span class="src">${esc(r.en)}</span>` : ''}
-    <span class="src"> · ${esc(lvlName(r.lvl, r.c))}${r.st !== 'registered' && r.st !== 'national_only' ? ' (' + esc(statusLabel(r.st).toLowerCase()) + ')' : ''}${cname ? ' · ' + esc(cname) : ''}${r.tile ? ' · 3D terrain' : ''}</span></button>`;
+    <span class="src"> · ${esc(lvlName(r.lvl, r.c))}${r.st !== 'registered' && r.st !== 'national_only' ? ' (' + esc(statusLabel(r.st).toLowerCase()) + ')' : ''}${cname ? ' · ' + esc(cname) : ''}${r.tile ? ' · 3D terrain' : r.sat ? ' · satellite view' : ''}</span></button>`;
 }
 
 export async function countrySheet(iso) {
@@ -161,6 +161,7 @@ function soilBlock(soil) {
 function memberBlocks(id, meta) {
   const m = meta?.members?.[id];
   if (!meta) return '<p class="note">No 3D terrain baked for this region yet.</p>';
+  if (meta.flat) return `<p class="note">Satellite view: Sentinel-2 L2A, median of ${meta.imagery.n_used} cloud-free growing-season scenes (${esc(meta.imagery.date_range.replace('/', ' to '))}), about ${Math.round(meta.imagery.res_m)} m per pixel, centred on the area's approximate position. There is no official outline for this area, so there is no 3D terrain and no climate, slope or soil statistics.</p>`;
   if (!m || m.note) return `<p class="note">${esc(m?.note || 'No statistics for this appellation in this tile.')}</p>`;
   return climateBlock(m.climate) + terrainBlock(m.elevation_stats, meta) + soilBlock({ summary: m.soil_summary, legend: meta.soil.legend });
 }
@@ -411,7 +412,7 @@ export async function regionSheet(id, meta) {
       ${grapeBlock(r, gn)}
       ${vb}
       ${contentBlocks(r, { official: false, somm: false })}
-      ${meta ? `<details class="fold"><summary>Show the data (modelled climate, terrain and soil)</summary>${memberBlocks(id, meta)}</details>` : memberBlocks(id, meta)}
+      ${meta && !meta.flat ? `<details class="fold"><summary>Show the data (modelled climate, terrain and soil)</summary>${memberBlocks(id, meta)}</details>` : memberBlocks(id, meta)}
       ${r.official_texts?.wine || r.official_texts?.link || r.official_texts?.boundary ? `<details class="fold"><summary>Show the official text</summary>${contentBlocks(r, { official: true, only: true })}</details>` : ''}
     </div>
     <div class="expert-only">
@@ -509,6 +510,7 @@ export async function grapeSheet(id) {
 }
 
 export function legendHTML(layers, meta) {
+  if (meta.flat) return '<b>Satellite view</b><div class="row">Sentinel-2, growing-season composite</div><div class="row">The name marks an approximate position; no official outline</div>';
   const ct = layers.contours ? contourRow(meta) : '';
   return legendBase(layers, meta) + ct;
 }
@@ -528,7 +530,7 @@ function legendBase(layers, meta) {
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v10-15';
+export const APP_VERSION = 'ta-v10-16';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]
@@ -544,7 +546,7 @@ export function aboutHTML(themePref = 'system') {
   Israel is not covered, at the project owner's request; grapes that originate there still appear with their true origin.</p>
   <h2>Data and licences</h2><ul class="list">
   <li>Copernicus DEM GLO-30/GLO-90 © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA.</li>
-  <li>Contains modified Copernicus Sentinel data (Sentinel-2 L2A), via Earth Search (Element 84) on AWS Open Data.</li>
+  <li>Contains modified Copernicus Sentinel data (Sentinel-2 L2A), via Earth Search (Element 84) on AWS Open Data. This includes the flat satellite views of areas without an official outline; their approximate positions come from the official registers or from GeoNames (CC BY 4.0), as each area's sources say.</li>
   <li>Globe: NASA Earth Observatory, Blue Marble Next Generation (Reto Stöckli), public domain.</li>
   <li>ISRIC SoilGrids 2.0 (CC BY 4.0).</li>
   <li>Climate: TerraClimate (Abatzoglou et al. 2018, CC0); CHELSA V2.1 (Karger et al. 2017, CC BY 4.0).</li>

@@ -48,5 +48,31 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   9.52655,
+   47.14539
+  ],
+  "bbox": [
+   9.27655,
+   46.89539,
+   9.77655,
+   47.39539
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/3042031",
+    "title": "Vaduz (ADM1)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (Vaduz, ADM1); position approximate, no defined boundary in the data."
  }
 }

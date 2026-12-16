@@ -51,5 +51,31 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   19.75647,
+   46.10646
+  ],
+  "bbox": [
+   19.69647,
+   46.04646,
+   19.81647,
+   46.16646
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/3193678",
+    "title": "Palić (PPL)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (Palić, PPL); position approximate, no defined boundary in the data."
  }
 }

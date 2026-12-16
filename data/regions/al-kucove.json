@@ -48,5 +48,31 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   19.91667,
+   40.79889
+  ],
+  "bbox": [
+   19.85667,
+   40.73889,
+   19.97667,
+   40.85889
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/3185061",
+    "title": "Bashkia e Kuçovës (ADM3)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (Bashkia e Kuçovës, ADM3); position approximate, no defined boundary in the data."
  }
 }

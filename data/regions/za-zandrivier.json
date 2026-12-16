@@ -45,5 +45,31 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   19.4942,
+   -33.90476
+  ],
+  "bbox": [
+   19.4342,
+   -33.96476,
+   19.5542,
+   -33.84476
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/3358935",
+    "title": "Zandrivier (FRM)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (Zandrivier, FRM); position approximate, no defined boundary in the data."
  }
 }

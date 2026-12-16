@@ -4,7 +4,7 @@ from PIL import Image, ImageEnhance
 root = pathlib.Path(sys.argv[1]); web = root / "data/web"; out = web / "thumbs"; out.mkdir(exist_ok=True)
 regs = json.loads((web / "regions.json").read_text())
 sites = json.loads((web / "tile_sites.json").read_text()); remote = set(sites["remote"]); base = sites["remote_base"]
-tiles = sorted({r["tile"] for r in regs if r.get("tile")})
+tiles = sorted({r.get("tile") or r.get("sat") for r in regs if r.get("tile") or r.get("sat")})  # sat: flat satellite views (bake_sat.py)
 def one(t):
     dst = out / f"{t}.webp"
     if dst.exists(): return "skip"

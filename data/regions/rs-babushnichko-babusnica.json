@@ -48,5 +48,31 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   22.41383,
+   43.06412
+  ],
+  "bbox": [
+   22.35383,
+   43.00412,
+   22.47383,
+   43.12412
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/793034",
+    "title": "Babušnica (PPL)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (Babušnica, PPL); position approximate, no defined boundary in the data."
  }
 }

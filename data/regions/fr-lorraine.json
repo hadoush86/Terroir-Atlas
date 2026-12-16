@@ -52,5 +52,31 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   6.13333,
+   48.76667
+  ],
+  "bbox": [
+   6.07333,
+   48.70667,
+   6.19333,
+   48.82667
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/2997551",
+    "title": "Lorraine (ADM1H)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (Lorraine, ADM1H); position approximate, no defined boundary in the data."
  }
 }

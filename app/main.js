@@ -266,11 +266,9 @@ async function showGlobe() {
   const n3d = (await getJSON('data/web/regions.json')).filter(r => r.tile).length;
   setSheet(`<h1>Terroir Atlas</h1><p class="sub">Wine regions on real terrain: satellite imagery over Copernicus elevation.</p>
     <p class="beginner-only">Tap a country or a marker on the globe, or search for a region, village or grape (synonyms work, e.g. Cannonau or Kékfrankos).
-    ${globe ? `Come closer to see the regions. Champagne-coloured markers open in 3D: ${n3d} regions so far.` : `${n3d} regions have 3D terrain on devices that can show it.`}</p>
+    ${globe ? `Come closer to see the regions. Gold markers open in 3D: ${n3d} regions so far.` : `${n3d} regions have 3D terrain on devices that can show it.`}</p>
     <p><a class="rowbtn" href="#/help" style="text-decoration:none">New here? <b>How to use the atlas</b> ›</a></p>
     ${Fav.list().length ? `<h2>Your favourites</h2>${Fav.rows(Fav.list().slice(0, 5))}${Fav.list().length > 5 ? `<a class="link" href="#/fav">All ${Fav.list().length} favourites ›</a>` : ''}` : ''}
-    <h2>Start with a classic</h2>
-    ${['de-mosel', 'pt-douro', 'nz-central-otago'].map(id => `<button class="rowbtn" data-go="#/r/${id}">${id.split('-').slice(1).join(' ').replace(/\b\w/g, c => c.toUpperCase())}</button>`).join('')}
     <h2>Countries (${wine.length})</h2>
     ${wine.sort((a, b) => a.name.localeCompare(b.name)).map(c => `<button class="rowbtn" data-go="#/c/${c.iso}">${esc(c.name)} ${localAlt(c.local, c.iso) ? `<span class="src">${esc(c.local)}</span>` : ""}</button>`).join('')}
 `, 'Terroir Atlas');
@@ -326,7 +324,9 @@ async function showRegion(id) {
     return fx ? Promise.race([p, fx.skipped.then(() => { cancelAnim(); camera.position.copy(to); controls.update(); requestRender(); })]) : p;
   };
   globe?.setHighlight(r.c);
-  if (!r.tile || !renderer) {
+  // no 3D terrain: a flat satellite view of the area (r.sat, pipeline/src/bake_sat.py) when there is one
+  const tid = r.tile || r.sat;
+  if (!tid || !renderer) {
     // no 3D tile yet: zoom the globe to the region point
     state.level = 'country';
     app.className = app.className.replace(/level-\w+/, 'level-country');
@@ -348,13 +348,13 @@ async function showRegion(id) {
   }
   // fly in on the globe first, then switch to the terrain scene
   state.level = 'country';
-  const tileP = tiles.get(r.tile); // load while flying
+  const tileP = tiles.get(tid); // load while flying
   tileP.catch(() => {});
   if (r.xy) await flyIn(ll2v(r.xy[0], r.xy[1], 1.06));
   if (state.region !== id) return;
-  if (!fx || !document.getElementById('entry')) statusEl.textContent = 'Loading terrain…';
+  if (!fx || !document.getElementById('entry')) statusEl.textContent = r.tile ? 'Loading terrain…' : 'Loading satellite view…';
   let tile;
-  try { tile = await tileP; } catch (e) { fx?.remove(); console.error('Terrain failed', r.tile, e); showError('The 3D terrain did not load. Check your connection and try again.'); return; }
+  try { tile = await tileP; } catch (e) { fx?.remove(); console.error('Terrain failed', tid, e); showError(r.tile ? 'The 3D terrain did not load. Check your connection and try again.' : 'The satellite view did not load. Check your connection and try again.'); return; }
   statusEl.textContent = '';
   if (state.region !== id) { fx?.remove(); return; } // user navigated away meanwhile
   if (fx) await fx.ready(); // the terrain appears under the label as it lifts away
@@ -369,8 +369,10 @@ async function showRegion(id) {
   $('#toolbar').hidden = false;
   $('#btn-up').textContent = `‹ ${cn}`; $('#btn-up').setAttribute('aria-label', `Back to ${cn}`);
   $('#btn-up').onclick = () => { location.hash = `#/c/${r.c}`; };
-  $('#exag').textContent = `Vertical ×${tile.meta.exaggeration}`;
-  $('#exag').setAttribute('aria-label', `Vertical exaggeration ${tile.meta.exaggeration} times`);
+  // a flat satellite view has no relief: the layer, profile and window tools need terrain, so they are hidden
+  $('#toolbar').classList.toggle('flat', !!tile.flat);
+  $('#exag').textContent = tile.flat ? 'Satellite view · 2D' : `Vertical ×${tile.meta.exaggeration}`;
+  $('#exag').setAttribute('aria-label', tile.flat ? 'Satellite view, flat: no 3D terrain for this area' : `Vertical exaggeration ${tile.meta.exaggeration} times`);
   updateLegend();
   setSheet(compareBtn(id) + await regionSheet(id, tile.meta), rname(r), ['r', id, rname(r)]);
   X.setProfileRes(tile.meta.grid.res_m, tile.meta.dem?.product);
@@ -457,7 +459,7 @@ async function buildTerrainScene(tile, r, regs, keepView = false) {
     fly(end, tgt, 1500, true);
   }
   // the window view (immersive.js) works on this scene
-  Win.setRegion({ scene, tile, mesh, st, hemi, sun, pal, sd, span, zc, r, fitDist: dist, land, country: await countryName(r.c) });
+  Win.setRegion(tile.flat ? null : { scene, tile, mesh, st, hemi, sun, pal, sd, span, zc, r, fitDist: dist, land, country: await countryName(r.c) });
 }
 
 // ---------------------------------------------------------------- labels and accessible pins
@@ -489,7 +491,9 @@ function buildCountryLabels() {
     el.innerHTML = `<span class="nm">${esc(f.properties.name)}</span>${n ? `<span class="ct">${n.toLocaleString('en')}</span>` : ''}`;
     el.title = n ? `${f.properties.name}: ${n} wine regions` : f.properties.name;
     box.appendChild(el);
-    return { el, rank, n, iso: f.properties.iso, pos: ll2v(lon, lat, 1.003), w: el.offsetWidth, h: el.offsetHeight };
+    const w = el.offsetWidth, h = el.offsetHeight;
+    el.style.display = 'none'; // shown once placed: they piled up in the top-left corner until the first frame (v10.16)
+    return { el, rank, n, iso: f.properties.iso, pos: ll2v(lon, lat, 1.003), w, h };
   }).sort((a, b) => (b.n > 0) - (a.n > 0) || a.rank - b.rank || b.n - a.n);
   box.hidden = state.level === 'region';
 }
@@ -508,6 +512,14 @@ function titleRects() {
     rg.selectNodeContents(el);
     for (const b of rg.getClientRects()) if (b.width && b.height)
       heroRects.push([b.left - c.left - 6, b.top - c.top - 4, b.right - c.left + 6, b.bottom - c.top + 4]);
+  }
+  // names never sit under the floating glass (search bar, tool rail, photo strip, sheet) or above the search bar, where
+  // they piled up on the closed iPhone Duo (v10.16)
+  for (const id of ['topbar', 'rail', 'places', 'sheet', 'toolbar']) {
+    const e = document.getElementById(id); if (!e || e.hidden) continue;
+    const b = (id === 'topbar' ? e.querySelector('#q') || e : e).getBoundingClientRect();
+    if (!b.width || !b.height) continue;
+    heroRects.push([b.left - c.left - 4, (id === 'topbar' ? -1e4 : b.top - c.top - 4), b.right - c.left + 4, b.bottom - c.top + 4]);
   }
   return heroRects;
 }

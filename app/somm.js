@@ -95,7 +95,7 @@ export function sommBlock(s, r, gn = {}, opt = {}) {
   if (!s) return '';
   const lang = s.source?.lang || null, link = grapeLinker(r, gn);
   const src = srcList([{ ...s.source, tier: 'official' }]);
-  const how = `<p class="note">Read from the official text by the AI assistant that built this dataset; each entry keeps the words it rests on. Where the text describes no wine, nothing is shown.${s.notes ? ` ${esc(s.notes)}` : ''}</p>`;
+  const how = `<p class="note">Read from the official text; each entry keeps the words it rests on. Where the text describes no wine, nothing is shown.${s.notes ? ` ${esc(s.notes)}` : ''}</p>`;
   if (opt.beginner) {
     return `<h2>From the official specification</h2>${tastingHTML(s, lang)}
       ${s.shares?.length || s.ladder?.length ? `<details class="fold"><summary>Grape shares and the ageing ladder</summary>${sharesHTML(s, link, lang)}${ladderHTML(s, lang)}</details>` : ''}

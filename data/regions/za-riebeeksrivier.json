@@ -45,5 +45,31 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   18.83022,
+   -33.36465
+  ],
+  "bbox": [
+   18.77022,
+   -33.42465,
+   18.89022,
+   -33.30465
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/3362483",
+    "title": "Riebeeksrivier (FRM)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (Riebeeksrivier, FRM); position approximate, no defined boundary in the data."
  }
 }

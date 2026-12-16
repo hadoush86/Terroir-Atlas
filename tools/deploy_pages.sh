@@ -18,7 +18,8 @@ python3 - "$OUT" <<'PY'
 import json, sys, pathlib
 out = pathlib.Path(sys.argv[1]); web = out / "data/web"
 remote = set(json.loads((web / "tile_sites.json").read_text())["remote"])
-ref = {r["tile"] for r in json.loads((web / "regions.json").read_text()) if r.get("tile")}
+regs = json.loads((web / "regions.json").read_text())
+ref = {r["tile"] for r in regs if r.get("tile")} | {r["sat"] for r in regs if r.get("sat")}
 lost = sorted(t for t in ref if t not in remote and not (web / "tiles" / t / "meta.json").exists())
 if lost:
     sys.exit(f"{len(lost)} tiles are referenced but neither on this site nor on the second site, e.g. {lost[:5]}")

@@ -51,5 +51,31 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   22.08411,
+   43.34093
+  ],
+  "bbox": [
+   22.02411,
+   43.28093,
+   22.14411,
+   43.40093
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/785928",
+    "title": "Sićevo (PPL)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (Sićevo, PPL); position approximate, no defined boundary in the data."
  }
 }

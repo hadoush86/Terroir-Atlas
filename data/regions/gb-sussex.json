@@ -82,5 +82,31 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -0.08333,
+   50.91667
+  ],
+  "bbox": [
+   -0.20333,
+   50.79667,
+   0.03667,
+   51.03667
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/2636510",
+    "title": "Sussex (ADMD)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (Sussex, ADMD); position approximate, no defined boundary in the data."
  }
 }

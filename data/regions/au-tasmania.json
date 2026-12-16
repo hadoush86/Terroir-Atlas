@@ -71,5 +71,31 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   147.0,
+   -42.0
+  ],
+  "bbox": [
+   146.75,
+   -42.25,
+   147.25,
+   -41.75
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/2147291",
+    "title": "State of Tasmania (ADM1)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (State of Tasmania, ADM1); position approximate, no defined boundary in the data."
  }
 }

@@ -54,5 +54,31 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   22.31079,
+   -34.03097
+  ],
+  "bbox": [
+   22.25079,
+   -34.09097,
+   22.37079,
+   -33.97097
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/967006",
+    "title": "Outeniekwa (PPL)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (Outeniekwa, PPL); position approximate, no defined boundary in the data."
  }
 }

@@ -72,5 +72,31 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   115.38358,
+   -33.63974
+  ],
+  "bbox": [
+   115.32358,
+   -33.69974,
+   115.44358,
+   -33.57974
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/8348357",
+    "title": "Geographe (PPLX)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (Geographe, PPLX); position approximate, no defined boundary in the data."
  }
 }

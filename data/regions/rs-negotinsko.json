@@ -51,5 +51,31 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   22.53083,
+   44.22639
+  ],
+  "bbox": [
+   22.47083,
+   44.16639,
+   22.59083,
+   44.28639
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/787718",
+    "title": "Negotin (PPLA3)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (Negotin, PPLA3); position approximate, no defined boundary in the data."
  }
 }

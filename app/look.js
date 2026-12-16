@@ -22,7 +22,7 @@ function applySettings() {
 }
 
 // ---------------------------------------------------------------- data
-let REG = null, BY = null, CN = null, TILED = null, FACE = null, LAND = {};
+let REG = null, BY = null, CN = null, TILED = null, ALL = null, FACE = null, LAND = {};
 async function data() {
   if (REG) return;
   const [regs, cs, land] = await Promise.all([getJSON('data/web/regions.json'), getJSON('data/web/countries.json'),
@@ -32,11 +32,25 @@ async function data() {
   TILED = new Map();
   for (const r of regs) if (r.tile) { if (!TILED.has(r.c)) TILED.set(r.c, []); TILED.get(r.c).push(r); }
   for (const l of TILED.values()) l.sort((a, b) => a.rk - b.rk); // largest areas first
-  // each country's photo: the top-level area with the most areas in 3D inside it
-  FACE = new Map([...TILED].map(([iso, l]) => [iso, l.slice(0, 40).reduce((m, r) => kidsTiled(r) > kidsTiled(m) ? r : m, l[0]).tile]));
+  // every wine area of every country, 3D or not (v10.16: the strip lists all 46 countries, not only those with 3D)
+  ALL = new Map();
+  for (const r of regs) { if (!ALL.has(r.c)) ALL.set(r.c, []); ALL.get(r.c).push(r); }
+  for (const l of ALL.values()) l.sort((a, b) => a.rk - b.rk);
+  // each country's photo: the top-level area with the most areas in 3D inside it; without 3D, its largest satellite view
+  FACE = new Map([...ALL].map(([iso, l]) => {
+    const t = TILED.get(iso);
+    return [iso, t ? t.slice(0, 40).reduce((m, r) => kidsTiled(r) > kidsTiled(m) ? r : m, t[0]).tile : l.find(r => r.sat)?.sat];
+  }));
 }
 const nameOf = r => rname(r);
 const thumb = t => t ? `data/web/thumbs/${t}.webp` : '';
+// an area's round photo: its 3D tile, else its flat satellite view (bake_sat.py), else the area it lies in; an area with
+// no position at all shows its country's photo, so the strip never falls back to a letter
+function pic(r, d = 0) {
+  if (!r) return '';
+  if (r.tile || r.sat) return thumb(r.tile || r.sat);
+  return d < 4 && r.parent ? pic(BY.get(r.parent), d + 1) || cImg(r.c) : cImg(r.c);
+}
 // a country's badge: its landmark photo (data/web/badges.json, v10.12), else the satellite crop of its main area
 const cImg = iso => LAND[iso] ? `data/web/badges/${LAND[iso].file}` : thumb(FACE.get(iso));
 const cTitle = iso => LAND[iso] ? `${CN.get(iso)?.name || iso}: ${LAND[iso].landmark}` : '';
@@ -47,6 +61,7 @@ function centre(iso) {
   return [l.reduce((s, r) => s + r.xy[0], 0) / l.length, l.reduce((s, r) => s + r.xy[1], 0) / l.length];
 }
 const kidsTiled = r => (r.kids || []).filter(k => BY.get(k)?.tile).length;
+const kidsN = r => (r.kids || []).filter(k => BY.has(k)).length;
 
 // ---------------------------------------------------------------- where we are
 function where() {
@@ -150,29 +165,30 @@ const places = dock.firstChild;
 let placesKey = '';
 function item(o) {
   const src = o.src || thumb(o.img);
-  const img = src ? `<img src="${src}" alt="" loading="lazy" decoding="async">` : `<i class="ph" aria-hidden="true">${esc((o.label || '?').trim()[0] || '?')}</i>`;
+  const fb = o.fb && o.fb !== src ? ` data-fb="${esc(o.fb)}"` : '';
+  const img = src ? `<img src="${src}"${fb} alt="" loading="lazy" decoding="async">` : `<i class="ph" aria-hidden="true">${esc((o.label || '?').trim()[0] || '?')}</i>`;
   return `<a href="${o.href}"${o.cur ? ' aria-current="page"' : ''} class="${o.ov ? 'ov' : ''}" title="${esc(o.title || o.label)}">${img}${o.n ? `<i class="n" aria-label="${o.n} areas">${o.n}</i>` : ''}<span>${esc(o.label)}</span></a>`;
 }
-const regItem = (r, cur) => item({ href: `#/r/${r.id}`, img: r.tile, label: nameOf(r), cur, n: kidsTiled(r) || 0, ov: kidsTiled(r) > 0, title: `${nameOf(r)}, ${lvlName(r.lvl, r.c)}` });
+const regItem = (r, cur) => item({ href: `#/r/${r.id}`, src: pic(r), fb: cImg(r.c), label: nameOf(r), cur, n: kidsN(r) || 0, ov: kidsN(r) > 0, title: `${nameOf(r)}, ${lvlName(r.lvl, r.c)}` });
 function renderPlaces(w) {
   const key = w.kind === 'globe' ? 'g' : w.kind === 'c' ? 'c' + w.id : w.kind === 'r' ? 'r' + w.id : 'p';
   if (key === placesKey) return; placesKey = key;
   let html = '';
   if (w.kind === 'globe') {
-    html = [...TILED.entries()].sort((a, b) => b[1].length - a[1].length)
+    html = [...ALL.entries()].sort((a, b) => b[1].length - a[1].length)
       .map(([iso, l]) => item({ href: `#/c/${iso}`, src: cImg(iso), label: CN.get(iso)?.name || iso, title: cTitle(iso), n: l.length, ov: true })).join('');
   } else if (w.kind === 'c' || w.kind === 'r') {
-    const r = w.kind === 'r' ? BY.get(w.id) : null, iso = r ? r.c : w.id, l = TILED.get(iso) || [];
-    const top = l.filter(x => !x.parent || !BY.get(x.parent)?.tile);
+    const r = w.kind === 'r' ? BY.get(w.id) : null, iso = r ? r.c : w.id, l = ALL.get(iso) || [];
+    const top = l.filter(x => !x.parent || !BY.has(x.parent));
     html = item({ href: `#/c/${iso}`, src: cImg(iso), label: CN.get(iso)?.name || iso, title: cTitle(iso), cur: !r, ov: true, n: l.length });
     if (!r) html += (top.length ? '<i class="gap" aria-hidden="true"></i>' : '') + top.slice(0, 48).map(x => regItem(x)).join('');
     else {
       const par = BY.get(r.parent);
       if (par) html += '<i class="gap" aria-hidden="true"></i>' + regItem(par);
       html += (par ? '' : '<i class="gap" aria-hidden="true"></i>') + regItem(r, true);
-      const kids = (r.kids || []).map(k => BY.get(k)).filter(k => k?.tile).sort((a, b) => a.rk - b.rk);
+      const kids = (r.kids || []).map(k => BY.get(k)).filter(Boolean).sort((a, b) => a.rk - b.rk);
       if (kids.length) html += `<div class="kids" role="group" aria-label="Inside ${esc(nameOf(r))}">${kids.slice(0, 30).map(k => regItem(k)).join('')}</div>`;
-      const sibs = (par ? (par.kids || []).map(k => BY.get(k)) : top).filter(x => x?.tile && x.id !== r.id).sort((a, b) => a.rk - b.rk);
+      const sibs = (par ? (par.kids || []).map(k => BY.get(k)) : top).filter(x => x && x.id !== r.id).sort((a, b) => a.rk - b.rk);
       if (sibs.length) html += '<i class="gap" aria-hidden="true"></i>' + sibs.slice(0, 30).map(x => regItem(x)).join('');
     }
   }
@@ -186,6 +202,7 @@ function renderPlaces(w) {
 }
 places.addEventListener('error', e => {
   const im = e.target; if (im.tagName !== 'IMG') return;
+  if (im.dataset.fb) { im.src = im.dataset.fb; delete im.dataset.fb; return; } // the country's photo before a letter
   const ph = document.createElement('i'); ph.className = 'ph'; ph.setAttribute('aria-hidden', 'true');
   ph.textContent = (im.parentElement.textContent.trim()[0] || '?'); im.replaceWith(ph);
 }, true);
@@ -198,10 +215,75 @@ places.addEventListener('scroll', edges, { passive: true });
 // a mouse wheel scrolls the strip sideways
 places.addEventListener('wheel', e => { if (Math.abs(e.deltaY) > Math.abs(e.deltaX)) { places.scrollLeft += e.deltaY; e.preventDefault(); } }, { passive: false });
 
+// ---------------------------------------------------------------- fold: every floating panel folds to a small pill
+// (v10.16, owner request after the iPhone Duo test: "each expanded can be clickable to go to minimum"). Tap a panel's fold
+// control to shrink it, tap the pill to open it again. The choice is kept on this device; on short screens the layer
+// chips and the map key start folded so the map has room.
+const FK = 'ta-fold';
+const short = () => innerHeight < 640 || innerWidth < 420;
+let FOLD = {};
+try { FOLD = JSON.parse(localStorage.getItem(FK) || '{}'); } catch (e) { /* defaults */ }
+const isFolded = k => k in FOLD ? FOLD[k] : (short() && (k === 'tools' || k === 'key'));
+const CHEV = '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg>';
+function foldSet(k, on, el, btn, label) {
+  FOLD[k] = on; try { localStorage.setItem(FK, JSON.stringify(FOLD)); } catch (e) { /* private mode */ }
+  applyFold(k, el, btn, label);
+  followSheet(); measure();
+}
+function applyFold(k, el, btn, label) {
+  const on = isFolded(k);
+  el.classList.toggle('mini', on);
+  btn.setAttribute('aria-expanded', String(!on));
+  btn.setAttribute('aria-label', on ? `Show ${label}` : `Hide ${label}`);
+}
+let sideApply = null;
+const FOLDS = []; // re-applied when the screen changes size (unfolding a Duo): untouched panels follow the default
+addEventListener('resize', () => { for (const f of FOLDS) applyFold(...f); sideApply?.(); });
+function foldBtn(k, el, label, html) {
+  const b = document.createElement('button');
+  b.type = 'button'; b.className = 'pfold'; b.dataset.fold = k;
+  b.innerHTML = html || `${CHEV}<span>${esc(label)}</span>`;
+  b.addEventListener('click', e => { e.stopPropagation(); foldSet(k, !isFolded(k), el, b, label); });
+  applyFold(k, el, b, label); FOLDS.push([k, el, b, label]);
+  return b;
+}
+// the photo strip: folded, one pill with the current place's photo
+const dockBtn = foldBtn('places', dock, 'places', `${CHEV}<img alt=""><span>Places</span>`);
+dock.insertBefore(dockBtn, places);
+dockBtn.classList.add('gl');
+function dockPill() {
+  const cur = places.querySelector('[aria-current="page"] img') || places.querySelector('img');
+  const im = dockBtn.querySelector('img');
+  if (cur && im.getAttribute('src') !== cur.getAttribute('src')) im.src = cur.getAttribute('src');
+  im.hidden = !cur;
+  dockBtn.querySelector('span').textContent = places.querySelector('[aria-current="page"] span')?.textContent || 'Places';
+}
+new MutationObserver(dockPill).observe(places, { childList: true });
+// the layer chips
+const tb = $('#toolbar');
+tb.insertBefore(foldBtn('tools', tb, 'layers', `${CHEV}<span>Layers</span>`), tb.firstChild);
+// the map key: its content is rewritten on every layer change, so the control lives beside it
+const lg = $('#legend');
+const keyBtn = foldBtn('key', lg, 'map key', `${CHEV}<span>Key</span>`);
+keyBtn.classList.add('key-fold');
+new MutationObserver(() => { if (keyBtn.parentNode !== lg) lg.prepend(keyBtn); }).observe(lg, { childList: true });
+lg.prepend(keyBtn);
+// the title: tap it to keep only the name
+hero.addEventListener('click', e => { if (e.target.closest('a')) return; foldSet('title', !isFolded('title'), hero, heroBtnStub, 'title'); });
+const heroBtnStub = document.createElement('i'); applyFold('title', hero, heroBtnStub, 'title');
+// the side panel (wide and unfolded screens): slides to a slim tab at the edge
+const sideEl = document.createElement('i'); // stands in for the panel: the fold state is a class on <body>
+const sideBtn = foldBtn('side', sideEl, 'details panel', `<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg><span>Details</span>`);
+sideBtn.id = 'side-fold'; sideBtn.classList.add('gl');
+sideApply = () => body.classList.toggle('side-mini', isFolded('side'));
+sideBtn.addEventListener('click', () => { sideApply(); dispatchEvent(new Event('resize')); });
+sideApply();
+sheet.appendChild(sideBtn);
+
 /** On phones the photos float just above the bottom sheet, and step aside when the sheet is pulled up. */
 function placeDock() {
   const st = stage.getBoundingClientRect(), sr = sheet.getBoundingClientRect();
-  const overlay = getComputedStyle(sheet).position === 'fixed' && !body.classList.contains('stand');
+  const overlay = getComputedStyle(sheet).position === 'fixed' && !body.classList.contains('stand') && !body.classList.contains('side-mini');
   const b = overlay ? Math.max(12, Math.round(st.bottom - sr.top + 10)) : 12;
   root.style.setProperty('--dock-b', `${b}px`);
   const tall = overlay && (sheet.classList.contains('expanded') || sr.top - st.top < hero.offsetTop + hero.offsetHeight + dock.offsetHeight + 20);
@@ -251,6 +333,17 @@ addEventListener('pointermove', e => {
   });
 }, { passive: true });
 
+// a touch lights the glass from the finger outwards and the control springs (Liquid Glass feel, v10.16)
+addEventListener('pointerdown', e => {
+  const g = e.target.closest?.('.gl, #sheet, #q, .pfold, .chip, #topbar .icon-btn'); if (!g) return;
+  const r = g.getBoundingClientRect();
+  g.style.setProperty('--px', `${Math.round((e.clientX - r.left) / r.width * 100)}%`);
+  g.style.setProperty('--py', `${Math.round((e.clientY - r.top) / r.height * 100)}%`);
+  g.classList.add('lit');
+  const off = () => { setTimeout(() => g.classList.remove('lit'), 140); removeEventListener('pointerup', off); removeEventListener('pointercancel', off); };
+  addEventListener('pointerup', off); addEventListener('pointercancel', off);
+}, { passive: true });
+
 // ---------------------------------------------------------------- hide controls when the map is left alone
 let idleT = 0;
 function idle() {
@@ -296,7 +389,7 @@ new MutationObserver(() => {
   if (!stage.classList.contains('unfold') || !S.iris || reducedMotion() || !REG) return;
   const w = where();
   const r = w.kind === 'r' ? BY.get(w.id) : null, iso = r ? r.c : w.kind === 'c' ? w.id : null;
-  const src = r?.tile ? thumb(r.tile) : iso ? cImg(iso) : ''; if (!src) return;
+  const src = r ? pic(r) : iso ? cImg(iso) : ''; if (!src) return;
   iris.innerHTML = `<figure><img src="${src}" alt=""></figure><div class="it"><p class="eb">${esc(r ? CN.get(r.c)?.name || '' : 'Terroir Atlas')}</p><h2>${esc(r ? nameOf(r) : CN.get(iso)?.name || '')}</h2></div>`;
   iris.classList.remove('on'); void iris.offsetWidth; iris.classList.add('on');
   clearTimeout(irisT); irisT = setTimeout(() => iris.classList.remove('on'), 2000);

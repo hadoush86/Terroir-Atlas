@@ -20,13 +20,14 @@ export class TerrainTile {
   static async load(id) {
     const base = await tileBase(id);
     const meta = await getJSON(base + 'meta.json');
+    // a flat satellite view (meta.flat, pipeline/src/bake_sat.py) has only image.webp: no heights, soil or vineyards
     const [hImg, img, soil, vy] = await Promise.all([
-      loadImage(base + meta.files.height), loadImage(base + meta.files.image),
-      loadImage(base + meta.files.soil), meta.files.vineyards ? loadImage(base + meta.files.vineyards) : null]);
+      meta.flat ? null : loadImage(base + meta.files.height), loadImage(base + meta.files.image),
+      meta.flat ? null : loadImage(base + meta.files.soil), meta.files.vineyards ? loadImage(base + meta.files.vineyards) : null]);
     const t = new TerrainTile();
-    Object.assign(t, { id, meta, img, soilImg: soil, vyImg: vy });
-    const W = meta.grid.width, H = meta.grid.height, hp = pixels(hImg).data;
-    const h = decodeHeights(hp, W, H, meta);
+    Object.assign(t, { id, meta, img, soilImg: soil, vyImg: vy, flat: !!meta.flat });
+    const W = meta.grid.width, H = meta.grid.height;
+    const h = meta.flat ? new Float32Array(W * H) : decodeHeights(pixels(hImg).data, W, H, meta);
     t.h = h; t.W = W; t.H = H;
     return t;
   }
@@ -85,7 +86,7 @@ export class TerrainTile {
     const c = this.canvas || (this.canvas = Object.assign(document.createElement('canvas'), { width: cw, height: ch }));
     const g = c.getContext('2d', { willReadFrequently: true });
     g.globalAlpha = 1; g.drawImage(this.img, 0, 0);
-    if (layers.soil) { g.globalAlpha = 0.68; g.drawImage(this.soilImg, 0, 0, cw, ch); g.globalAlpha = 1; }
+    if (layers.soil && this.soilImg) { g.globalAlpha = 0.68; g.drawImage(this.soilImg, 0, 0, cw, ch); g.globalAlpha = 1; }
     const out = g.getImageData(0, 0, cw, ch), d = out.data;
     const mk = this._mask || new Uint8ClampedArray(cw * ch * 4).fill(255);
     const vy = this.vyImg ? (this._vy || (this._vy = pixels(this.vyImg, cw, ch).data)) : null;

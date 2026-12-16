@@ -48,5 +48,31 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   22.6,
+   44.56667
+  ],
+  "bbox": [
+   22.35,
+   44.31667,
+   22.85,
+   44.81667
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/789433",
+    "title": "Ključ (RGN)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (Ključ, RGN); position approximate, no defined boundary in the data."
  }
 }

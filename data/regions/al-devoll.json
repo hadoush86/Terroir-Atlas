@@ -48,5 +48,31 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   20.91667,
+   40.58333
+  ],
+  "bbox": [
+   20.85667,
+   40.52333,
+   20.97667,
+   40.64333
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/831276",
+    "title": "Rrethi i Devollit (ADM2H)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (Rrethi i Devollit, ADM2H); position approximate, no defined boundary in the data."
  }
 }

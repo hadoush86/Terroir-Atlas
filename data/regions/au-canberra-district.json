@@ -72,5 +72,31 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   149.0,
+   -35.5
+  ],
+  "bbox": [
+   148.75,
+   -35.75,
+   149.25,
+   -35.25
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/2177478",
+    "title": "Australian Capital Territory (ADM1)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (Australian Capital Territory, ADM1); position approximate, no defined boundary in the data."
  }
 }

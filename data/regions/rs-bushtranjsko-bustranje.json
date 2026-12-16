@@ -48,5 +48,31 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   21.75407,
+   42.33152
+  ],
+  "bbox": [
+   21.69407,
+   42.27152,
+   21.81407,
+   42.39152
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/792091",
+    "title": "Buštranje (PPL)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (Buštranje, PPL); position approximate, no defined boundary in the data."
  }
 }

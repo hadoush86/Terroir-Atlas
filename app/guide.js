@@ -1,48 +1,60 @@
-// First-run tour (five short cards) and the full "How to use" guide (#/help).
-// The tour shows once per device (localStorage 'ta-onboarded'); it can be replayed from Settings.
+// First-run tour (five cards) and the full guide (#/help), rewritten for v10.16 (16 Dec 2026, owner request: more polished,
+// more informative, "as a wine master and a developer"). The tour shows once per device (localStorage 'ta-onboarded') and
+// can be replayed from Settings. Every statement about the data matches what the app actually does; general viticulture
+// is stated only where it is textbook knowledge, and the climate thresholds are the ones panel.js uses.
 import { esc } from './util.js';
 
 const fine = () => matchMedia('(pointer: fine)').matches; // mouse/trackpad vs touch wording
 
+// line icons in the same stroke style as the tool rail
+const I = {
+  globe: '<circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.6 2.4 3.9 5.2 3.9 8.5s-1.3 6.1-3.9 8.5c-2.6-2.4-3.9-5.2-3.9-8.5S9.4 5.9 12 3.5z"/>',
+  terrain: '<path d="M2.5 19l6-9 4 5.5 2.6-3.5 6.4 7z"/><path d="M8.5 10l1.6 2.4"/><circle cx="17" cy="6" r="1.8"/>',
+  search: '<circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5.5 5.5"/>',
+  glass: '<path d="M7 3h10l-1 7a4 4 0 0 1-8 0z"/><path d="M12 14v6M8.5 20.5h7"/>',
+  hand: '<path d="M8 13V5.5a1.5 1.5 0 0 1 3 0V11m0-1.5V4a1.5 1.5 0 0 1 3 0v6m0-1a1.5 1.5 0 0 1 3 0v2m0-.5a1.5 1.5 0 0 1 3 0V15a6 6 0 0 1-6 6h-1.5a6 6 0 0 1-4.7-2.3L5 15.5a1.6 1.6 0 0 1 2.4-2.1L8 14"/>',
+};
+const icon = k => `<svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${I[k]}</svg>`;
+
 function steps() {
-  const t = !fine();
+  const t = !fine(), tap = t ? 'Tap' : 'Click';
   return [
-    { ill: '🍇', title: 'Welcome to Terroir Atlas',
-      body: `<p>The world's wine regions on <b>real terrain</b>: satellite imagery draped over measured elevation, with sourced facts on
-        grapes, soils, climate and wine law.</p><p>Here is a 30-second tour. You can replay it any time from Settings.</p>` },
-    { ill: '🌍', title: 'Explore the globe',
-      body: `<div class="gest">
-        <b aria-hidden="true">${t ? '☝️' : '🖱️'}</b><span>${t ? 'Drag with one finger' : 'Drag'} to turn the globe.</span>
-        <b aria-hidden="true">${t ? '🤏' : '🔍'}</b><span>Pinch or scroll to zoom. Turning slows down as you get closer, so you can aim.</span>
-        <b aria-hidden="true">👆</b><span>${t ? 'Tap' : 'Click'} a country or a marker to fly there.</span></div>
-        <p>From afar each country shows how many wine regions it has. Come closer and the markers appear:
-        <b style="color:var(--accent)">champagne</b> regions open in 3D; <b style="color:var(--wine)">rose</b> are protected appellations;
-        <b>silver</b> are other official regions. Sub-regions appear as you zoom in. Tap the ☆ on any page to keep it in your favourites.</p>` },
-    { ill: '⛰️', title: 'Walk the terrain',
-      body: `<div class="gest">
-        <b aria-hidden="true">${t ? '☝️' : '🖱️'}</b><span>${t ? 'One finger' : 'Left-drag'} orbits around the vineyards.</span>
-        <b aria-hidden="true">${t ? '✌️' : '⇧'}</b><span>${t ? 'Two fingers move the map; pinch zooms towards your fingers' : 'Right-drag or Shift-drag moves the map; scroll zooms to the pointer'}.</span></div>
-        <p>The chips on top switch layers: <b>Soil</b>, <b>Vineyards</b>, <b>Slope</b> and <b>Aspect</b>. <b>Profile</b> draws an elevation
-        cross-section between two points you ${t ? 'tap' : 'click'}.</p>` },
-    { ill: '🔎', title: 'Find, filter, compare',
-      body: `<p><b>Search</b> knows regions, villages, grapes and their synonyms (try "Spätburgunder" or "Khashmi").</p>
-        <p>The <b>filter</b> button narrows regions by grape, soil, warmth (growing degree days), altitude and classification.
-        Save regions with <b>Compare</b> to see them side by side.</p>` },
-    { ill: '✨', title: 'Make it yours',
-      body: `<p><b>Beginner</b> keeps the panel simple; <b>Expert</b> adds legal detail, rule texts and raw values.</p>
-        <p>Open <b>Settings</b> (top right) for Light, Dark or System appearance, this tour and the full guide.</p>
-        <p>The <b>‹</b> button and the breadcrumbs take you back up a level. ${t ? 'Drag the sheet handle to see more.' : ''}</p>` },
+    { ill: 'glass', kicker: 'Welcome', title: 'Terroir Atlas',
+      body: `<p class="lead">Every wine region on the ground it comes from: satellite imagery over measured elevation, with the climate,
+        soils and wine law behind each name.</p>
+        <p>Every fact links to its source. Where nothing reliable exists, the atlas says so rather than guess.</p>` },
+    { ill: 'globe', kicker: 'The globe', title: 'Fly to any wine region',
+      body: `<ul class="pts">
+        <li><b>${t ? 'Drag' : 'Drag'}</b> to turn the Earth, <b>${t ? 'pinch' : 'scroll'}</b> to come closer. ${tap} a country or a marker to fly there.</li>
+        <li><span class="sw gold"></span><b>Gold</b> markers open in 3D terrain.</li>
+        <li><span class="sw rose"></span><b>Rose</b> and <span class="sw silver"></span><b>silver</b> markers open a flat satellite view, centred on the area's position.</li>
+        <li>The photo strip at the bottom lists every country, then every area inside it.</li></ul>` },
+    { ill: 'terrain', kicker: 'The land', title: 'Read the terrain',
+      body: `<ul class="pts">
+        <li>${t ? 'One finger orbits, two fingers move, pinch zooms' : 'Drag to orbit, Shift-drag to move, scroll to zoom'}.</li>
+        <li>Layers show <b>vineyards</b>, <b>soil</b>, <b>slope</b> and <b>aspect</b>, the four things a grower reads first.</li>
+        <li><b>Profile</b> cuts a cross-section between two points; <b>Window</b> shows the place at eye level, in its own light.</li></ul>` },
+    { ill: 'search', kicker: 'Find', title: 'Search, filter, compare',
+      body: `<ul class="pts">
+        <li>Search knows regions, villages and grapes under all their names: try <i>Spätburgunder</i>, <i>Cannonau</i> or <i>Bekaa</i>.</li>
+        <li>Filter by grape, soil, warmth, altitude or classification.</li>
+        <li>Put regions side by side with <b>Compare</b>: climate, terrain and the grapes each one allows.</li></ul>` },
+    { ill: 'hand', kicker: 'Yours', title: 'Make room for the map',
+      body: `<ul class="pts">
+        <li>${tap} the <b>‹</b> on any panel to fold it into a small pill; ${tap.toLowerCase()} the pill to open it again. The atlas remembers.</li>
+        <li><b>Beginner</b> keeps pages short; <b>Expert</b> adds rule texts, raw values and sources.</li>
+        <li>Add it to your Home Screen to use it like an app; places you have opened work offline.</li></ul>` },
   ];
 }
 
 let dlg, i = 0;
 function render() {
   const s = steps(), st = s[i];
-  dlg.innerHTML = `<div class="ill" aria-hidden="true">${st.ill}</div><h1 id="tour-title">${esc(st.title)}</h1>${st.body}
+  dlg.innerHTML = `<div class="ill" aria-hidden="true">${icon(st.ill)}</div><p class="kick">${esc(st.kicker)}</p><h1 id="tour-title">${esc(st.title)}</h1>${st.body}
     <div class="dots" aria-hidden="true">${s.map((_, k) => `<i class="${k === i ? 'on' : ''}"></i>`).join('')}</div>
     <p class="sr-only" aria-live="polite">Step ${i + 1} of ${s.length}</p>
     <div class="nav"><button class="btn" data-t="skip">${i === s.length - 1 ? 'Close' : 'Skip'}</button>
-    <span>${i > 0 ? '<button class="btn" data-t="prev">Back</button> ' : ''}<button class="btn primary" data-t="next">${i === s.length - 1 ? 'Start exploring' : 'Next'}</button></span></div>`;
+    <span>${i > 0 ? '<button class="btn" data-t="prev">Back</button> ' : ''}<button class="btn primary" data-t="next">${i === s.length - 1 ? 'Start exploring' : 'Continue'}</button></span></div>`;
   dlg.querySelector('[data-t="next"]').focus();
 }
 function done() { try { localStorage.setItem('ta-onboarded', '1'); } catch {} dlg.close(); }
@@ -70,74 +82,126 @@ document.addEventListener('keydown', e => {
 });
 document.addEventListener('close', e => { if (e.target.id === 'tour') { try { localStorage.setItem('ta-onboarded', '1'); } catch {} } }, true);
 
-/** Full guide, shown in the sheet at #/help. */
+/** Full guide, shown in the sheet at #/help. Sections fold, like the panels on the map. */
 export function guideHTML() {
   const t = !fine();
   const tap = t ? 'Tap' : 'Click';
-  return `<h1>How to use Terroir Atlas</h1>
-  <p class="sub">Three levels: the world globe, a country, and a region in 3D. Everything you see links to its source.</p>
+  const sec = (title, body, open = false) => `<details class="fold guide"${open ? ' open' : ''}><summary>${title}</summary>${body}</details>`;
+  return `<h1>The Terroir Atlas guide</h1>
+  <p class="sub">How to read a wine region from its land, and how this atlas is made.</p>
   <p><button class="rowbtn" data-guide="tour">▶︎ Replay the quick tour</button></p>
 
-  <h2>Moving around</h2>
+  ${sec('Why terrain', `
+  <p>A wine name is a promise about a place. Behind every appellation is a combination of sun, warmth, water and rock that a
+  grower learns over decades, and most of it can be read from the land itself: how high the vines sit, which way the slope
+  faces, how fast water and cold air run off it, and what the soil underneath can hold.</p>
+  <p>The atlas puts each region on its real ground so you can see those things directly, then backs them with numbers:
+  climate indices used in viticulture, soil groups, and the region's legal rules. You can open a region as a sommelier
+  would, through its grapes and its official wine description, or as a grower would, through its slopes.</p>`, true)}
+
+  ${sec('Moving around', `
   <dl>
     <dt>Globe</dt><dd>${t ? 'Drag with one finger to turn; pinch to zoom' : 'Drag to turn; scroll or pinch the trackpad to zoom'}.
-      Drag sensitivity follows your altitude, so close to the ground small movements stay small.</dd>
+      The globe turns more slowly as you come closer, so you can aim.</dd>
     <dt>Terrain</dt><dd>${t ? 'One finger orbits; two fingers move the map; pinch zooms towards your fingers'
-      : 'Left-drag orbits; right-drag or Shift-drag moves the map; scroll zooms towards the pointer'}. The view cannot go below the horizon.</dd>
-    <dt>Flights</dt><dd>${tap}ping a place flies there along the shortest arc, rising a little on long jumps and taking longer the further it goes.
-      With the system setting "Reduce Motion" the app jumps without animating.</dd>
-    <dt>Keyboard</dt><dd>Tab reaches every control; the map pins are listed for screen readers. Esc closes dialogs; arrow keys step through the tour.</dd>
+      : 'Drag orbits; right-drag or Shift-drag moves the map; scroll zooms towards the pointer'}. The camera stays above the horizon.</dd>
+    <dt>Back</dt><dd>The <b>‹</b> button goes up one level. Every view has its own address, so the browser's back button,
+      bookmarks and shared links all work.</dd>
+    <dt>Panels</dt><dd>${tap} the <b>‹</b> on the photo strip, the layer bar, the map key or the side panel to fold it into a small pill,
+      and ${tap.toLowerCase()} the pill to bring it back. ${tap} the large title to shorten it. On small screens the layers and the key start folded.
+      Your choices are kept on this device.</dd>
+    <dt>Keyboard</dt><dd>Tab reaches every control, Esc closes dialogs, and the arrow keys step through the tour.
+      The map's places are also listed for screen readers.</dd>
+  </dl>`)}
+
+  ${sec('Reading the globe', `
+  <ul class="list">
+    <li>From far away, each country shows how many wine areas it has. Markers appear as you come closer; sub-regions and villages
+      appear only when there is room for them.</li>
+    <li><b style="color:var(--accent)">Gold markers</b> open in 3D terrain.</li>
+    <li><b class="key-wine">Rose markers</b> are protected designations of origin (EU PDO, New Zealand GI); <b>silver markers</b> are other
+      official names, such as US AVAs and Australian GIs.</li>
+    <li>Rose and silver areas with a known position open as a <b>flat satellite view</b>: a cloud-free Sentinel-2 image centred on that
+      position, labelled approximate. They are flat because there is no official outline to build terrain from, and the atlas does not invent one.</li>
+    <li>The photo strip lists all countries, each with a landmark photo; inside a country, each area shows its own satellite image.</li>
+    <li>${tap} the ☆ on any page to keep it in your favourites. They stay on this device.</li>
+  </ul>`)}
+
+  ${sec('Reading the land like a grower', `
+  <p>Open a gold region and the layer bar gives you the four things a viticulturist looks at first.</p>
+  <dl>
+    <dt>Slope</dt><dd>Steeper ground drains water quickly and lets cold night air flow away downhill, so slopes escape the frost
+      that settles in valley floors. Steep sites are worked by hand, and the steepest are terraced.</dd>
+    <dt>Aspect</dt><dd>The direction a slope faces decides how much sun it gets. In the northern hemisphere south- and south-east-facing
+      slopes are the warmest; in the southern hemisphere it is north and north-east. East-facing sites catch the gentle morning sun;
+      west-facing sites take the hottest part of the afternoon.</dd>
+    <dt>Elevation</dt><dd>Air cools by roughly 0.6 °C for every 100 m of height. Higher vineyards ripen later and keep more acidity,
+      which is why growers in warm countries climb.</dd>
+    <dt>Soil</dt><dd>What matters most to the vine is how much water the soil holds and how freely it drains. The soil layer shows the
+      most probable soil group from ISRIC SoilGrids, a 250 m model: good for the broad picture, too coarse to show terraces or the
+      parent rock that defines many crus.</dd>
+    <dt>Vineyards</dt><dd>Mapped vineyard parcels from OpenStreetMap, highlighted on the imagery. The topography figures on the page
+      (altitude band, slope, main aspects) are measured inside these parcels, where they exist.</dd>
+    <dt>Profile</dt><dd>${tap} two points to draw the elevation cross-section between them: the quickest way to see a hillside's shape.</dd>
   </dl>
+  <p class="note">The relief is exaggerated so that gentle slopes stay readable; the badge "Vertical ×" says by how much. White outlines are the
+  sub-zones of the region you opened; thin light outlines are neighbouring appellations on the same terrain.</p>`)}
 
-  <h2>Getting back</h2>
-  <p>Use <b>‹</b> (top left) to go up one level, or the breadcrumbs on wide screens. The browser's back button works too: every view has its own
-  address, so you can bookmark or share a region.</p>
+  ${sec('Climate numbers', `
+  <p>Each region's climate is summarised with the indices wine science uses, calculated for the growing season (April to October
+  in the northern hemisphere, October to April in the southern).</p>
+  <dl>
+    <dt>Growing-season temperature</dt><dd>The average temperature of those seven months (Jones 2006). Cool: 13–15 °C, intermediate: 15–17 °C,
+      warm: 17–19 °C, hot: 19–21 °C. Each band suits different grapes: Pinot Noir and Riesling sit in the cool bands, Grenache and Shiraz in the warm ones.</dd>
+    <dt>Winkler degree-days</dt><dd>The sum of each day's warmth above 10 °C, the point below which the vine barely grows. The page names the
+      Winkler region, from Ia (very cool) to V (hot).</dd>
+    <dt>Huglin index</dt><dd>A heat sum that weights daytime temperatures and day length, so it separates sunny high-latitude sites better (Expert mode).</dd>
+    <dt>Rain</dt><dd>Annual and growing-season rainfall: a guide to disease pressure and to whether vines need irrigation.</dd>
+  </dl>
+  <p class="note">Climate values come from TerraClimate (about 4 km grid) and CHELSA (about 1 km), averaged over the region. They describe the region,
+  not a single slope. Figures not yet checked against a second dataset are marked unvalidated.</p>`)}
 
-  <h2>Reading the globe</h2>
+  ${sec('Wine law, in plain words', `
+  <p>Each region page starts with its legal standing. In the European Union a <b>PDO</b> (protected designation of origin) requires
+  every grape to come from the named area and the wine to be made there; a <b>PGI</b> (protected geographical indication) needs at
+  least 85% of the grapes from the area and allows more freedom. National names sit on top: AOC/AOP in France, DOC and DOCG in Italy,
+  DO and DOCa in Spain, and their equivalents elsewhere. Outside the EU the atlas follows each country's own register, such as US AVAs,
+  Australian GIs or South Africa's Wine of Origin scheme.</p>
+  <p>Every protected name has a <b>product specification</b> (cahier des charges, disciplinare, pliego de condiciones): the permitted grapes,
+  yields, ageing and labelling terms. <b>Beginner</b> mode summarises it; <b>Expert</b> mode shows the rule texts, register numbers and dates.</p>`)}
+
+  ${sec('The sommelier’s view', `
   <ul class="list">
-    <li>From the whole-world view, the number beside each country is how many wine regions it has. Markers appear as you come closer.</li>
-    <li><b style="color:var(--accent)">Champagne markers</b>: regions with 3D terrain ready to open.</li>
-    <li><b class="key-wine">Rose markers</b>: protected appellations (EU PDO, New Zealand GI) without terrain yet.</li>
-    <li><b>Silver markers</b>: other official regions and geographical indications (for example US AVAs and Australian GIs).</li>
-    <li>Only the main regions show first; their sub-regions and villages appear as you zoom in, and a marker that would sit on a larger one waits until there is room.</li>
-    <li>Drag the globe: the spot under your finger follows it. Flick to let it glide.</li>
-    <li><b>☆ Favourites</b>: tap the star on a country, region or grape page; the star button at the top lists them. They stay on this device.</li>
-    <li>Gold outlines: wine-producing countries. Grey: historical or vine-growing only.</li>
-  </ul>
+    <li><b>From the official specification</b>: the wine descriptions written into the law (colour, aroma, structure), the share each grape may take
+      in the blend, and the ageing ladder (for example Crianza, Reserva, Gran Reserva) with the minimum time for each step.
+      These are read from the official text and keep the words they rest on. Where the text describes no wine, nothing is shown.</li>
+    <li><b>Vintages</b>: ratings appear only where an official body publishes them (for example Rioja's Consejo Regulador), with the source.</li>
+    <li><b>Grapes</b>: origin, colour, parentage and synonyms from VIVC, the international grape catalogue, and every region that permits the grape.
+      Grape families (Muscat, Malvasia, Pinot and others) gather the related varieties.</li>
+    <li><b>Compare</b> puts regions side by side: climate, terrain, grapes and their shares.</li>
+  </ul>`)}
 
-  <h2>The 3D terrain</h2>
+  ${sec('Window view and Stand view', `
+  <p><b>Window</b> lowers you to eye level in the region, lit by the sun for the region's own time of day (or a classic golden hour),
+  with a soft ambient sound made in the browser. On a foldable held half open like a small laptop, <b>Stand view</b> puts the map on the upright half and the region's local
+  time and details on the flat half. In Settings choose On, Off or Auto; Auto needs the browser to report the fold, which Safari does not, so on iPhone choose On. Opening a foldable plays a short reveal of the place you are looking at.</p>`)}
+
+  ${sec('How the atlas is made', `
+  <p>Every 3D region is a terrain tile baked from open data:</p>
   <ul class="list">
-    <li><b>Vineyards</b>: mapped vineyard parcels (OpenStreetMap) highlighted on the imagery.</li>
-    <li><b>Soil</b>: the most probable soil group (World Reference Base) from ISRIC SoilGrids: a 250 m model, not a field survey, so it cannot show terraces or the parent rock of a cru.</li>
-    <li><b>Slope</b> and <b>Aspect</b>: steepness and the compass direction slopes face, from the elevation model.</li>
-    <li><b>Profile</b>: ${tap.toLowerCase()} two points to draw the elevation cross-section between them.</li>
-    <li>The badge "Vertical ×" shows how much the relief is exaggerated so that gentle slopes stay readable.</li>
-    <li>White outlines are sub-zones of the region you opened; grey outlines are neighbouring appellations on the same terrain tile.</li>
+    <li><b>Elevation</b>: Copernicus DEM GLO-30 (30 m), or GLO-90 where needed, stored losslessly so no height is rounded away.</li>
+    <li><b>Imagery</b>: a median of the least cloudy Sentinel-2 L2A scenes from the last five growing seasons. Clouds, cloud shadows and thin cirrus are masked
+      pixel by pixel with the scene classification layer, so the image shows the vineyards in leaf, not one particular day.</li>
+    <li><b>Soil</b>: ISRIC SoilGrids 2.0. <b>Vineyards</b>: OpenStreetMap. <b>Boundaries</b>: official registers and published boundary data;
+      boundaries that are reconstructed or approximate are labelled as such.</li>
+    <li><b>Satellite views</b> for areas without an outline use the same imagery method, up to 1,536 pixels across at 10–31 m per pixel.</li>
   </ul>
+  <p>The app is a web app built to behave like a native one: WebGL terrain (three.js), shadows baked once per region, and a service worker that
+  keeps the app and every place you open available offline. Add it to your Home Screen (on iPhone: Share, then Add to Home Screen) and it opens full screen.
+  There are no accounts and no tracking: favourites and settings stay in this browser. Grape photos load from Wikimedia when you open a grape.</p>
+  <p>Light, Dark or System appearance, Reduce Motion and Reduce Transparency are all respected.</p>`)}
 
-  <h2>The panel</h2>
-  <p>On a phone the panel is a sheet at the bottom: drag or ${tap.toLowerCase()} its handle to expand it. On tablets, unfolded foldables and in landscape it sits beside the map.
-  <b>Beginner</b> shows the essentials; <b>Expert</b> adds legal levels, rule texts and raw numbers.</p>
-
-  <h2>Search, filter and compare</h2>
-  <ul class="list">
-    <li>Search finds countries, regions, villages and grapes, with or without accents and by synonym.</li>
-    <li>The filter button narrows regions by grape, grape colour, wine category, soil, warmth (growing degree days), altitude, classification and Old or New World.</li>
-    <li>Add regions to <b>Compare</b> from their page, then open the comparison table from the filter sheet.</li>
-  </ul>
-
-  <h2>Grapes</h2>
-  <p>Every grape page shows its origin, colour, parentage and synonyms from VIVC and the regions that permit it. The picture is, in order of preference:
-  a reference photo from the JKI grapevine collection (the institute behind VIVC), a free photo from Wikimedia Commons, or a hand-coloured plate of
-  the variety itself: Viala &amp; Vermorel's <i>Ampélographie</i> (1901–1910), the Kreuzers' ampelographic drawings or the USDA pomological watercolours. The caption names the author and licence. Every picture was checked by eye. Where no free picture
-  of the variety itself exists yet, a drawing of a standard bunch in the variety's berry colour (from VIVC) is shown and captioned
-  as an illustration, not a photo.</p>
-
-  <h2>Appearance and offline use</h2>
-  <p>Settings offers Light, Dark or System (follows your device). Install the app from your browser's share or menu (on iPhone: Share, then Add to Home Screen);
-  pages and terrain you have opened stay available offline.</p>
-
-  <h2>About the data</h2>
-  <p class="note">Facts carry a source link. Values that are unknown are shown as unknown rather than estimated, and boundaries that are approximate say so.
-  Climate values describe grid cells of 1–4 km, not individual slopes.</p>`;
+  ${sec('What the atlas will not do', `
+  <p class="note">It does not estimate. Unknown values are shown as not available, with the reason. Approximate positions and boundaries say so.
+  Climate grids are 1–4 km and the soil model 250 m, so neither can describe a single parcel. Every fact links to its source, so you can always check.</p>`)}`;
 }

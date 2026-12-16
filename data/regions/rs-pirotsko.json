@@ -51,5 +51,31 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   22.59278,
+   43.17528
+  ],
+  "bbox": [
+   22.47278,
+   43.05528,
+   22.71278,
+   43.29528
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/7581803",
+    "title": "Pirot (ADM2)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (Pirot, ADM2); position approximate, no defined boundary in the data."
  }
 }

@@ -48,5 +48,31 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   20.2,
+   41.06667
+  ],
+  "bbox": [
+   19.95,
+   40.81667,
+   20.45,
+   41.31667
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/865732",
+    "title": "Qarku i Elbasanit (ADM1)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (Qarku i Elbasanit, ADM1); position approximate, no defined boundary in the data."
  }
 }

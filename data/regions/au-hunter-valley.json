@@ -76,5 +76,31 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   151.30272,
+   -32.77255
+  ],
+  "bbox": [
+   151.05272,
+   -33.02255,
+   151.55272,
+   -32.52255
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/6615606",
+    "title": "Hunter valley (RGN)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (Hunter valley, RGN); position approximate, no defined boundary in the data."
  }
 }

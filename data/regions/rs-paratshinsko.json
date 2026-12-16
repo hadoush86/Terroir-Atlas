@@ -51,5 +51,31 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   21.40778,
+   43.86083
+  ],
+  "bbox": [
+   21.34778,
+   43.80083,
+   21.46778,
+   43.92083
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/787215",
+    "title": "Paraćin (PPLA3)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (Paraćin, PPLA3); position approximate, no defined boundary in the data."
  }
 }

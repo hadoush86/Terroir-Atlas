@@ -41,3 +41,8 @@ pipeline/raw/us_ava/avas.geojson
 pipeline/raw/es_wikidata/es_muni.json
 pipeline/raw/es_wikidata/es_muni_regional.json
 pipeline/raw/es_wikidata/es_ine.json
+# GeoNames country dumps (CC BY 4.0, re-downloadable; geocode_approx.py). GE and MD stay tracked.
+pipeline/raw/geonames/*.txt
+!pipeline/raw/geonames/readme.txt
+# flat satellite views (bake_sat.py) are served by the second Pages site, like the other second-site tiles
+data/web/tiles/s-*/

@@ -48,5 +48,31 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   22.25,
+   44.36667
+  ],
+  "bbox": [
+   22.13,
+   44.24667,
+   22.37,
+   44.48667
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/7581582",
+    "title": "Bor (ADM2)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (Bor, ADM2); position approximate, no defined boundary in the data."
  }
 }

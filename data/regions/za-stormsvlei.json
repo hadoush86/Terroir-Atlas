@@ -54,5 +54,31 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   20.0962,
+   -34.08339
+  ],
+  "bbox": [
+   20.0362,
+   -34.14339,
+   20.1562,
+   -34.02339
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/951902",
+    "title": "Stormsvlei (PPL)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (Stormsvlei, PPL); position approximate, no defined boundary in the data."
  }
 }

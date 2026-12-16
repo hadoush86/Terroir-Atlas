@@ -51,5 +51,31 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   20.08333,
+   44.41667
+  ],
+  "bbox": [
+   19.83333,
+   44.16667,
+   20.33333,
+   44.66667
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/785137",
+    "title": "Tamnava (RGN)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (Tamnava, RGN); position approximate, no defined boundary in the data."
  }
 }

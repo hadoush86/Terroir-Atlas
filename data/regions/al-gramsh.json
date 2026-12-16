@@ -48,5 +48,31 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   20.25,
+   40.83333
+  ],
+  "bbox": [
+   20.19,
+   40.77333,
+   20.31,
+   40.89333
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/783060",
+    "title": "Rrethi i Gramshit (ADM2H)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (Rrethi i Gramshit, ADM2H); position approximate, no defined boundary in the data."
  }
 }

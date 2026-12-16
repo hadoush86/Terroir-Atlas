@@ -57,5 +57,31 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -4.26812,
+   38.80247
+  ],
+  "bbox": [
+   -4.51812,
+   38.55247,
+   -4.01812,
+   39.05247
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/2520556",
+    "title": "Campo de Calatrava (RGN)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (Campo de Calatrava, RGN); position approximate, no defined boundary in the data."
  }
 }

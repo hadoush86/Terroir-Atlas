@@ -48,5 +48,31 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   19.53506,
+   42.06917
+  ],
+  "bbox": [
+   19.47506,
+   42.00917,
+   19.59506,
+   42.12917
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/3184083",
+    "title": "Rrethi i Shkodrës (ADM2H)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (Rrethi i Shkodrës, ADM2H); position approximate, no defined boundary in the data."
  }
 }

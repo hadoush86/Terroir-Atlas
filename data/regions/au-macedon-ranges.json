@@ -72,5 +72,31 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   144.61581,
+   -37.33343
+  ],
+  "bbox": [
+   144.49581,
+   -37.45343,
+   144.73581,
+   -37.21343
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/7839800",
+    "title": "Macedon Ranges (ADM2)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (Macedon Ranges, ADM2); position approximate, no defined boundary in the data."
  }
 }

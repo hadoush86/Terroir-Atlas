@@ -50,5 +50,31 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   35.10622,
+   44.87185
+  ],
+  "bbox": [
+   35.04622,
+   44.81185,
+   35.16622,
+   44.93185
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/693219",
+    "title": "Sonyachna Dolyna (PPL)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (Sonyachna Dolyna, PPL); position approximate, no defined boundary in the data."
  }
 }

@@ -54,5 +54,31 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   13.66667,
+   45.41667
+  ],
+  "bbox": [
+   13.54667,
+   45.29667,
+   13.78667,
+   45.53667
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/3203088",
+    "title": "Grad Buje (ADM2)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (Grad Buje, ADM2); position approximate, no defined boundary in the data."
  }
 }

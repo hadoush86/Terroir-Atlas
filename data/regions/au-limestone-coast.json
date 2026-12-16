@@ -78,5 +78,31 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   140.45908,
+   -36.87973
+  ],
+  "bbox": [
+   140.20908,
+   -37.12973,
+   140.70908,
+   -36.62973
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/11523925",
+    "title": "Limestone Coast (RGN)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (Limestone Coast, RGN); position approximate, no defined boundary in the data."
  }
 }

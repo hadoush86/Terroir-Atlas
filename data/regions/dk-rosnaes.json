@@ -51,5 +51,31 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   10.96122,
+   55.7374
+  ],
+  "bbox": [
+   10.71122,
+   55.4874,
+   11.21122,
+   55.9874
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/2614513",
+    "title": "Røsnæs (PEN)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (Røsnæs, PEN); position approximate, no defined boundary in the data."
  }
 }

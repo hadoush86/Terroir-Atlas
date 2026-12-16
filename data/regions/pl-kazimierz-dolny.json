@@ -51,5 +51,31 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   21.95,
+   51.3069
+  ],
+  "bbox": [
+   21.89,
+   51.2469,
+   22.01,
+   51.3669
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/7533442",
+    "title": "Kazimierz Dolny (ADM3)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (Kazimierz Dolny, ADM3); position approximate, no defined boundary in the data."
  }
 }

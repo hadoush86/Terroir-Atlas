@@ -48,5 +48,31 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   21.41722,
+   44.8975
+  ],
+  "bbox": [
+   21.35722,
+   44.8375,
+   21.47722,
+   44.9575
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/792794",
+    "title": "Bela Crkva (PPLA3)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (Bela Crkva, PPLA3); position approximate, no defined boundary in the data."
  }
 }

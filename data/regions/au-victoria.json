@@ -71,5 +71,31 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   145.0,
+   -37.0
+  ],
+  "bbox": [
+   144.75,
+   -37.25,
+   145.25,
+   -36.75
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/2145234",
+    "title": "State of Victoria (ADM1)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (State of Victoria, ADM1); position approximate, no defined boundary in the data."
  }
 }

@@ -54,5 +54,31 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   18.58123,
+   -33.66584
+  ],
+  "bbox": [
+   18.52123,
+   -33.72584,
+   18.64123,
+   -33.60584
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/3362900",
+    "title": "Philadelphia (PPL)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (Philadelphia, PPL); position approximate, no defined boundary in the data."
  }
 }

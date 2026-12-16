@@ -153,7 +153,8 @@ def countries_q():
 
 
 def regions():
-    built = {p.name for p in (WEB / "tiles").iterdir() if (p / "meta.json").exists()} if (WEB / "tiles").exists() else set()
+    # s-* are flat satellite views (bake_sat.py), not terrain: they never count as 3D
+    built = {p.name for p in (WEB / "tiles").iterdir() if (p / "meta.json").exists() and not p.name.startswith("s-")} if (WEB / "tiles").exists() else set()
     tile_of = {}
     plan = json.loads((DATA / "tiles_plan.json").read_text()) if (DATA / "tiles_plan.json").exists() else []
     for t in plan:
@@ -195,7 +196,9 @@ def regions():
                     "eu": r["classification"].get("eu_type"), "st": r["classification"]["status"],
                     "parent": r.get("parent"), "kids": r.get("children") or [],
                     "xy": loc.get("centroid"), "bbox": loc.get("bbox"), "bsrc": loc.get("boundary_source_tier"),
-                    "tile": tile_of.get(r["id"]), **({"in": nest[r["id"]]["within"]} if r["id"] in nest else {}),
+                    "tile": tile_of.get(r["id"]),
+                    **({"sat": "s-" + r["id"]} if not tile_of.get(r["id"]) and (WEB / "tiles" / ("s-" + r["id"]) / "meta.json").exists() else {}),
+                    **({"in": nest[r["id"]]["within"]} if r["id"] in nest else {}),
                     **({"bs": basin[r["id"]]} if r["id"] in basin else {})})
     # label rank on the map, per country: PDOs and national appellations before PGIs, place names before appellations
     # named for a grape or a style (area_nesting rules), plain names before quality tiers (Supérieur, Classico, ...),
@@ -211,7 +214,7 @@ def regions():
     for i, x in enumerate(sorted(out, key=rank_key)):
         x["rk"] = i
     (WEB / "regions.json").write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")))
-    print("regions:", len(out), "with centroid:", sum(1 for x in out if x["xy"]), "with tile:", sum(1 for x in out if x["tile"]))
+    print("regions:", len(out), "with centroid:", sum(1 for x in out if x["xy"]), "with tile:", sum(1 for x in out if x["tile"]), "satellite only:", sum(1 for x in out if x.get("sat")))
     return out
 
 

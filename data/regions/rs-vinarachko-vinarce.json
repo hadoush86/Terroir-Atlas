@@ -48,5 +48,31 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   21.91743,
+   43.02564
+  ],
+  "bbox": [
+   21.85743,
+   42.96564,
+   21.97743,
+   43.08564
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/784430",
+    "title": "Vinarce (PPL)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (Vinarce, PPL); position approximate, no defined boundary in the data."
  }
 }

@@ -48,5 +48,31 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   19.8,
+   40.16667
+  ],
+  "bbox": [
+   19.55,
+   39.91667,
+   20.05,
+   40.41667
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/3344952",
+    "title": "Qarku i Vlorës (ADM1)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (Qarku i Vlorës, ADM1); position approximate, no defined boundary in the data."
  }
 }

@@ -48,5 +48,31 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   22.13402,
+   42.96697
+  ],
+  "bbox": [
+   22.07402,
+   42.90697,
+   22.19402,
+   43.02697
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/784318",
+    "title": "Vlasotince (PPLA3)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (Vlasotince, PPLA3); position approximate, no defined boundary in the data."
  }
 }

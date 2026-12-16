@@ -49,5 +49,31 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   135.51968,
+   34.68631
+  ],
+  "bbox": [
+   135.26968,
+   34.43631,
+   135.76968,
+   34.93631
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/1853904",
+    "title": "Ōsaka-fu (ADM1)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (Ōsaka-fu, ADM1); position approximate, no defined boundary in the data."
  }
 }

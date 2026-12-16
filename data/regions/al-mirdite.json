@@ -48,5 +48,31 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   20.0,
+   41.83333
+  ],
+  "bbox": [
+   19.94,
+   41.77333,
+   20.06,
+   41.89333
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/782268",
+    "title": "Rrethi i Mirditës (ADM2H)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (Rrethi i Mirditës, ADM2H); position approximate, no defined boundary in the data."
  }
 }

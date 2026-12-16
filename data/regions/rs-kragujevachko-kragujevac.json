@@ -48,5 +48,31 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   20.91667,
+   44.01667
+  ],
+  "bbox": [
+   20.85667,
+   43.95667,
+   20.97667,
+   44.07667
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/789128",
+    "title": "Kragujevac (PPLA2)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (Kragujevac, PPLA2); position approximate, no defined boundary in the data."
  }
 }

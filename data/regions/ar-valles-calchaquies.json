@@ -62,5 +62,31 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -66.0,
+   -26.0
+  ],
+  "bbox": [
+   -66.12,
+   -26.12,
+   -65.88,
+   -25.88
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/3863412",
+    "title": "Valles Calchaquíes (VAL)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (Valles Calchaquíes, VAL); position approximate, no defined boundary in the data."
  }
 }

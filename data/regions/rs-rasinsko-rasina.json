@@ -48,5 +48,31 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   21.21472,
+   43.55917
+  ],
+  "bbox": [
+   21.09472,
+   43.43917,
+   21.33472,
+   43.67917
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/7581806",
+    "title": "Rasina (ADM2)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (Rasina, ADM2); position approximate, no defined boundary in the data."
  }
 }

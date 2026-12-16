@@ -48,5 +48,31 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   21.73333,
+   43.25
+  ],
+  "bbox": [
+   21.48333,
+   43.0,
+   21.98333,
+   43.5
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/791453",
+    "title": "Dobrič (RGN)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (Dobrič, RGN); position approximate, no defined boundary in the data."
  }
 }

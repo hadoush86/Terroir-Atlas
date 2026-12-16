@@ -54,5 +54,31 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   18.53075,
+   -31.72102
+  ],
+  "bbox": [
+   18.47075,
+   -31.78102,
+   18.59075,
+   -31.66102
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/3361104",
+    "title": "Spruitdrif (FRM)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (Spruitdrif, FRM); position approximate, no defined boundary in the data."
  }
 }

@@ -55,5 +55,31 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   30.38567,
+   46.12657
+  ],
+  "bbox": [
+   30.32567,
+   46.06657,
+   30.44567,
+   46.18657
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/694392",
+    "title": "Shabo (PPL)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (Shabo, PPL); position approximate, no defined boundary in the data."
  }
 }
