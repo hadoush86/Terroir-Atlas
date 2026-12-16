@@ -11,7 +11,7 @@ import { themePref, setTheme, onTheme, sceneBg } from './theme.js';
 import { maybeTour, startTour, guideHTML } from './guide.js';
 import * as X from './explore.js';
 import * as Fav from './favs.js';
-import { startEntry, cancelEntry, stampCode, stampYear } from './entry.js';
+import { cancelEntry } from './entry.js';
 import * as FX from './fx.js';
 import { isDark } from './theme.js';
 import * as Win from './immersive.js';
@@ -326,13 +326,6 @@ async function showRegion(id) {
   if (!r) return showGlobe();
   const cn = await countryName(r.c);
   state.region = id; state.country = r.c; dropTerrain();
-  // wine-label entry effect while the map flies in (off under reduced motion)
-  let fx = null;
-  if (mapOK && r.xy) {
-    const cl = await getJSON(`data/regions/${id}.json`).then(d => d.classification).catch(() => null);
-    if (state.region !== id) return;
-    fx = startEntry($('#stage'), { id, name: rname(r), country: cn, code: stampCode(r.lvl, r.eu), year: stampYear(cl), reduced: reducedMotion() });
-  }
   // one map for every area: framed, tilted over the real relief, its border lit, its sub-areas outlined
   state.level = 'region';
   app.className = app.className.replace(/level-\w+/, 'level-region');
@@ -346,13 +339,11 @@ async function showRegion(id) {
   $('#legend').hidden = true; clearLabels();
   const meta = r.tile ? getJSON((await tileBase(r.tile)) + 'meta.json').catch(() => null) : Promise.resolve(null);
   const flight = r.xy || r.bbox ? M.toRegion(r) : wineBox(r.c).then(b => b && M.toCountry(b));
-  const done = fx ? Promise.race([flight, fx.skipped]) : flight;
   setSheet(compareBtn(id) + await regionSheet(id, await meta), rname(r), ['r', id, rname(r)]);
-  if (state.region !== id) { fx?.remove(); return; }
+  if (state.region !== id) return;
   crumbs([[cn, `#/c/${r.c}`], [rname(r), `#/r/${id}`]]);
   setPins([{ id, label: `${rname(r)} (current region)` }, ...r.kids.map(k => ({ id: k, label: rname(regs.find(x => x.id === k)) || k }))]);
-  await done;
-  if (fx) { await fx.ready(); fx.lift(); }
+  await flight;
 }
 
 /** The 3D study: the region's baked block (Copernicus terrain with soil, slope, aspect, contours and the elevation
