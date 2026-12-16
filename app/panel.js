@@ -480,11 +480,14 @@ export async function regionSheet(id, meta) {
     ${loc.boundary_note ? `<p class="note expert-only">${escN(loc.boundary_note)}</p>` : ''}
     ${loc.boundary_warning ? `<p class="flag expert-only">${esc(loc.boundary_warning)}</p>` : ''}
     ${parent ? `<p>Part of ${regionButton(parent)}</p>` : ''}
-    ${kids.length ? `<h2>Sub-regions</h2>${kids.map(k => regionButton(k)).join('')}` : ''}
+    ${kids.length > 6 ? `<details class="fold"><summary>Sub-regions (${kids.length})</summary>${kids.map(k => regionButton(k)).join('')}</details>`
+      : kids.length ? `<h2>Sub-regions</h2>${kids.map(k => regionButton(k)).join('')}` : ''}
     ${me?.bs?.length ? `<p>Wine basin: ${me.bs.map(b => esc(FR_BASINS[b] || b)).join(' and ')}</p><p class="note expert-only">Under the annex of Décret n° 2008-1359 (Journal officiel, 20 December 2008), placed from the départements and cantons the area covers.</p>` : ''}
     ${bankBlock(id, bk, rs)}
     ${inside ? `<p>Lies within the official area of ${regionButton(inside)}</p>` : ''}
-    ${inner.length ? `<h2>Appellations within this area (${inner.length})</h2>${inner.map(k => regionButton(k)).join('')}
+    ${inner.length > 6 ? `<details class="fold"><summary>Appellations within this area (${inner.length})</summary>${inner.map(k => regionButton(k)).join('')}
+      <p class="note">Found by comparing the officially delimited areas; each is a separate appellation, not a legal sub-region.</p></details>`
+      : inner.length ? `<h2>Appellations within this area (${inner.length})</h2>${inner.map(k => regionButton(k)).join('')}
       <p class="note">Found by comparing the officially delimited areas; each is a separate appellation, not a legal sub-region.</p>` : ''}
     ${cl.climats?.length ? `<h2>Premier cru climats (${cl.climats.length})</h2><p>${cl.climats.map(x => x.region ? `<a class="link" href="#/r/${esc(x.region)}">${esc(x.name)}</a>` : esc(x.name)).join(', ')}</p>
       <p class="note">Linked names have their own page with INAO's parcel boundary; the others are named in INAO's register but have no separate boundary in the atlas.</p>${srcList(cl.climats_sources)}` : ''}
@@ -634,7 +637,7 @@ function legendBase(layers, meta, id) {
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v10-29';
+export const APP_VERSION = 'ta-v10-30';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]

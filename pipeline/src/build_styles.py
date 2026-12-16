@@ -28,7 +28,7 @@ STYLES = [
     ('red', 'Red', 'Areas whose official wine list includes a red wine.', [EURLEX_1308]),
     ('white', 'White', 'Areas whose official wine list includes a white wine.', [EURLEX_1308]),
     ('rose', 'Rosé', 'Areas whose official wine list includes a rosé wine. The EU sets no colour test for rosé; each area’s own text names it.', [EURLEX_1308]),
-    ('sparkling', 'Sparkling', 'Areas whose official texts include a sparkling or quality sparkling wine (EU categories 4 to 6). Semi-sparkling (lightly fizzy) wines are listed separately below each country.', [EURLEX_1308]),
+    ('sparkling', 'Sparkling', 'Areas whose official texts include a sparkling or quality sparkling wine (EU categories 4 to 6). Areas that make only semi-sparkling (lightly fizzy) wine are listed separately at the end.', [EURLEX_1308]),
     ('sweet', 'Sweet', 'Areas whose official texts include a sweet wine: a sweetness term such as “sweet”, a late-harvest or noble-rot wine, or wine from dried grapes. In EU labelling, “sweet” means more than 45 g of sugar per litre.', [EURLEX_2019_33, EURLEX_1308]),
     ('fortified', 'Fortified', 'Areas whose official texts include a liqueur wine: wine with grape spirit added, such as Port, Sherry or the French vins doux naturels (EU category 3).', [EURLEX_1308, INAO]),
     ('orange', 'Orange (amber)', '“Orange wine” is not a legal term in the EU. The atlas lists areas whose own rules define a skin-contact white, called amber wine in Georgia, where it is fermented on the skins in qvevri clay jars.', [GE]),

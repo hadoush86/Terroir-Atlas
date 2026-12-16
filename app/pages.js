@@ -72,9 +72,10 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
-  ['2026-12-16', '10.29', ['Typical grapes, from official planting statistics, for 152 Californian and 105 Argentine wine areas, labelled as typical, not legal.',
+  ['2026-12-16', '10.29–10.30', ['Typical grapes, from official planting statistics, for 152 Californian and 105 Argentine wine areas, labelled as typical, not legal.',
     'Wine style pages: red, white, rosé, sparkling, sweet, fortified, orange (amber), pét-nat and low-alcohol, listed only from official texts.',
-    'New glossary, coverage page, this change log and the source policy.']],
+    'New glossary, coverage page, this change log and the source policy.',
+    'France’s areas grouped by official wine basin; long sub-region lists fold away so the summary comes first.']],
   ['2026-12-16', '10.27–10.28', ['Pages no longer carry old searches or pins from the last page; a clear “Page not found” page.',
     'Clearer borders and names on the map; small countries name every area.', 'Better search ranking, with the reason shown for synonyms.',
     'A clearer Filter with labelled counts; Compare shows country names and full grape lists.', 'The 3D study and window view reset properly; the soil key shows only soils present, with shares.']],
