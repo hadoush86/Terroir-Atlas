@@ -292,3 +292,6 @@ body.stand #toolbar { max-width: calc(100% - 300px) !important; }
 body.stand .legend { position: fixed; top: auto; bottom: calc(14px + var(--safe-b)) !important; left: calc(26px + var(--safe-l));
   max-width: calc(min(36%, 340px) - 16px); z-index: 21; }
 @media (max-width: 560px) { body.stand .legend { max-width: calc(44% - 24px); } }
+/* the clock card keeps clear of the legend: when Safari shows its tab bar the flat half is short and the centred card's
+   date line fell behind the legend (sim test v10.14, iPhone Duo half open) */
+body.stand #standC { bottom: calc(84px + var(--safe-b)); }
