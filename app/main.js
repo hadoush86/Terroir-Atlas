@@ -339,8 +339,7 @@ function notFound(what) {
   setSheet(`<h1>Page not found</h1>
     <p>${esc(what || 'This address does not lead to a page in the atlas')}. The link may be mistyped, or the page may have moved.</p>
     <p><a class="rowbtn" href="#/" style="text-decoration:none"><b>Go to the world map</b> ›</a></p>
-    <p><button type="button" class="rowbtn" id="nf-search"><b>Search the atlas</b> ›</button></p>`, 'Page not found');
-  $('#nf-search')?.addEventListener('click', () => $('#q').focus());
+    <p><label for="q" class="rowbtn" style="cursor:pointer"><b>Search the atlas</b> ›</label></p>`, 'Page not found');
   sheet.classList.remove('expanded', 'collapsed');
   crumbs([['Not found', location.hash]]);
 }

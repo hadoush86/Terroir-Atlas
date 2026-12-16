@@ -487,3 +487,5 @@ body.clear .gl { background: var(--lg-tint); -webkit-backdrop-filter: blur(12px)
 body.clear #sheet { --pane: rgba(20, 18, 23, .82); }
 :root[data-theme="light"] body.clear #sheet { --pane: rgba(251, 249, 245, .88); }
 #sheet { --pane-hi: transparent; }
+/* the subtitle under a place's name reads over busy imagery and map names: full ink, a little heavier */
+#hero .sub { color: var(--ink-hero); font-weight: 600; }
