@@ -160,7 +160,7 @@ def season(lat):
     return (7, 8) if lat >= 0 else (1, 2)  # peak canopy, most consistent colour across tiles
 
 
-def bake_imagery(grid, lat, img_px, per_tile_n=10, max_cloud=20):
+def bake_imagery(grid, lat, img_px, per_tile_n=10, max_cloud=20, fill_partial=False):
     m0, m1 = season(lat)
     years = range(dt.date.today().year - 5, dt.date.today().year + (1 if lat < 0 else 0))
     cat = Client.open("https://earth-search.aws.element84.com/v1")
@@ -176,14 +176,38 @@ def bake_imagery(grid, lat, img_px, per_tile_n=10, max_cloud=20):
     # but cover little of their tile. Prefer near-complete scenes.
     def score(i):
         return i.properties.get("eo:cloud_cover", 100) + i.properties.get("s2:nodata_pixel_percentage", 100)
+    tile_of = lambda it: it.properties.get("grid:code") or it.properties.get("s2:mgrs_tile") or it.id.split("_")[1]
+    partial = [i for i in items if i.properties.get("s2:nodata_pixel_percentage", 100) > 50]
     items = [i for i in items if i.properties.get("s2:nodata_pixel_percentage", 100) <= 50]
     items.sort(key=score)
+    if fill_partial:
+        # Small areas: what matters is how much of THIS area a scene covers, not of its 110 km tile. A swath edge
+        # can cross the area so that the "most complete" scenes all miss the same half (v10.16: Kurbin 38% empty).
+        from shapely.geometry import shape, box as _box
+        aoi = _box(*grid["bounds_ll"])
+        def cov(i):
+            try:
+                return shape(i.geometry).intersection(aoi).area / aoi.area
+            except Exception:
+                return 0.0
+        items = [i for i in items + partial if cov(i) > 0.05]
+        partial = []
+        items.sort(key=lambda i: (-round(cov(i), 1), i.properties.get("eo:cloud_cover", 100)))
     by_tile = {}
     for it in items:
-        t = it.properties.get("grid:code") or it.properties.get("s2:mgrs_tile") or it.id.split("_")[1]
+        t = tile_of(it)
         by_tile.setdefault(t, [])
         if len(by_tile[t]) < per_tile_n:
             by_tile[t].append(it)
+    if fill_partial:
+        # tiles at the edge of a satellite swath may only ever be half-imaged; without them the image has a
+        # black wedge (v10.16: 2 Albanian areas lost ~30%). Fill short tiles with partial scenes, least cloudy first.
+        partial.sort(key=lambda i: i.properties.get("eo:cloud_cover", 100))
+        for it in partial:
+            t = tile_of(it)
+            lst = by_tile.setdefault(t, [])
+            if len(lst) < 2 * per_tile_n:
+                lst.append(it)
     chosen = [it for lst in by_tile.values() for it in lst]
     f = min(2.0, img_px / max(grid["width"], grid["height"]))
     f = max(f, 1.0)
@@ -204,27 +228,35 @@ def bake_imagery(grid, lat, img_px, per_tile_n=10, max_cloud=20):
                 continue
             rgb = np.zeros((3, h, w), dtype=np.uint8)
             sc = np.zeros((h, w), dtype=np.uint8)
-            try:
-                with rasterio.open(vis.href) as s0:
-                    ovs = s0.overviews(1)
-                lvl = None
-                for i, ov in enumerate(ovs):
-                    if 10.0 * ov <= res * 0.75:
-                        lvl = i
-                with rasterio.open(vis.href, **({"overview_level": lvl} if lvl is not None else {})) as s:
-                    for b in range(3):
-                        reproject(rasterio.band(s, b + 1), rgb[b], dst_transform=tr, dst_crs=grid["crs"],
-                                  resampling=Resampling.average, src_nodata=0, dst_nodata=0)
-                with rasterio.open(scl.href) as s0:
-                    ovs = s0.overviews(1)
-                lvl = None
-                for i, ov in enumerate(ovs):
-                    if 20.0 * ov <= res * 0.75:
-                        lvl = i
-                with rasterio.open(scl.href, **({"overview_level": lvl} if lvl is not None else {})) as s:
-                    reproject(rasterio.band(s, 1), sc, dst_transform=tr, dst_crs=grid["crs"],
-                              resampling=Resampling.nearest, src_nodata=0, dst_nodata=0)
-            except rasterio.errors.RasterioIOError:
+            for attempt in range(4):  # S3 reads fail now and then under parallel load; skipping them left holes (v10.16)
+              try:
+                  with rasterio.open(vis.href) as s0:
+                      ovs = s0.overviews(1)
+                  lvl = None
+                  for i, ov in enumerate(ovs):
+                      if 10.0 * ov <= res * 0.75:
+                          lvl = i
+                  with rasterio.open(vis.href, **({"overview_level": lvl} if lvl is not None else {})) as s:
+                      for b in range(3):
+                          reproject(rasterio.band(s, b + 1), rgb[b], dst_transform=tr, dst_crs=grid["crs"],
+                                    resampling=Resampling.average, src_nodata=0, dst_nodata=0)
+                  with rasterio.open(scl.href) as s0:
+                      ovs = s0.overviews(1)
+                  lvl = None
+                  for i, ov in enumerate(ovs):
+                      if 20.0 * ov <= res * 0.75:
+                          lvl = i
+                  with rasterio.open(scl.href, **({"overview_level": lvl} if lvl is not None else {})) as s:
+                      reproject(rasterio.band(s, 1), sc, dst_transform=tr, dst_crs=grid["crs"],
+                                resampling=Resampling.nearest, src_nodata=0, dst_nodata=0)
+                  break
+              except rasterio.errors.RasterioIOError as e:
+                if attempt == 3:
+                    print("  scene skipped after 4 tries:", it.id, e, flush=True)
+                    rgb = None
+                else:
+                    import time; time.sleep(3 * (attempt + 1))
+            if rgb is None:
                 continue
             # SCL: 0 nodata, 1 saturated, 3 cloud shadow, 8/9 cloud, 10 cirrus
             bad = np.isin(sc, (0, 1, 3, 8, 9, 10)) | (rgb.sum(0) == 0)

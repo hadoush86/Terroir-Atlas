@@ -59,7 +59,7 @@ def bake_one(r):
     lon, lat = r["xy"]
     side_m = side_km(r) * 1000
     grid, px = grid_for(lon, lat, side_m)
-    img, imeta = B.bake_imagery(grid, lat, px, per_tile_n=6)
+    img, imeta = B.bake_imagery(grid, lat, px, per_tile_n=6, fill_partial=True)
     tmp = WEB / "tiles" / (tid + ".partial")
     tmp.mkdir(parents=True, exist_ok=True)
     Image.fromarray(img).save(tmp / "image.webp", "WEBP", quality=80, method=6)
