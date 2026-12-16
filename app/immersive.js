@@ -9,7 +9,7 @@ import * as THREE from 'three';
 import * as FX from './fx.js';
 import * as Light from './light.js';
 import * as Amb from './ambient.js';
-import { reducedMotion } from './util.js';
+import { reducedMotion, rname } from './util.js';
 
 const PI = Math.PI, clamp = (x, a, b) => Math.min(b, Math.max(a, x)), V3 = THREE.Vector3;
 const KEY = 'ta-window';
@@ -186,7 +186,7 @@ function caption() {
   if (!ctx || !ui.cap) return;
   const [lon, lat] = ctx.r.xy, clock = Light.localClock(ctx.r.c, lon, lat);
   ui.cap.querySelector('.eb').textContent = `Terroir Atlas · ${ctx.country || ''}`;
-  ui.cap.querySelector('h2').textContent = ctx.r.tr || ctx.r.local || '';
+  ui.cap.querySelector('h2').textContent = rname(ctx.r) || '';
   ui.cap.querySelector('.tm').textContent = `${clock.text} ${clock.exact ? 'local time' : 'sun time'}${S.live && liveSun ? ' · ' + liveSun.moment : ''}`;
 }
 setInterval(() => { if (on) caption(); }, 30000);

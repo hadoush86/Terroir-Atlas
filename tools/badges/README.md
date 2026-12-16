@@ -6,3 +6,7 @@ Settings > Data and licences. `picks.json` records the source file and the crop 
 for each country; `crop.py` makes the crops from downloaded previews and `meta.py` writes badges.json from the Commons
 image info. The photos are copied in, not loaded from Wikimedia, because Wikimedia throttles a strip of 29 images loaded
 at once (HTTP 429) and the copies keep working offline through the service worker.
+
+v10.13 (16 Dec 2026): Lebanon, Egypt, Turkey, Syria, Jordan, Iraq and Palestine added (each the lead image of the
+landmark's English Wikipedia article, licence checked on Commons: CC BY 2.0, CC BY-SA 2.0/3.0/4.0). Their previews
+are recorded in picks.json under `mena/`.

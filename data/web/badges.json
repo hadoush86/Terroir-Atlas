@@ -1,5 +1,5 @@
 {
- "note": "Country badge photos (v10.12): landmark photos from Wikimedia Commons, cropped to 192 px squares and kept in data/web/badges/. Each keeps its own free licence; credits are listed in Settings > Data and licences.",
+ "note": "Country badge photos (v10.12; Middle East added in v10.13): landmark photos from Wikimedia Commons, cropped to 192 px squares and kept in data/web/badges/. Each keeps its own free licence; credits are listed in Settings > Data and licences.",
  "countries": {
   "AR": {
    "file": "ar.webp",
@@ -100,6 +100,15 @@
    "licence": "CC BY-SA 4.0",
    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0"
   },
+  "EG": {
+   "file": "eg.webp",
+   "landmark": "Great Pyramid of Giza",
+   "source": "https://commons.wikimedia.org/wiki/File:Great_Pyramid_of_Giza_-_Pyramid_of_Khufu.jpg",
+   "title": "Great Pyramid of Giza - Pyramid of Khufu.jpg",
+   "author": "Douwe C. van der Zee",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
   "FR": {
    "file": "fr.webp",
    "landmark": "Eiffel Tower, Paris",
@@ -154,6 +163,15 @@
    "licence": "CC0",
    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
   },
+  "IQ": {
+   "file": "iq.webp",
+   "landmark": "Erbil Citadel",
+   "source": "https://commons.wikimedia.org/wiki/File:Hawler_Castle.jpg",
+   "title": "Hawler Castle.jpg",
+   "author": "jan kurdistani",
+   "licence": "CC BY-SA 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
   "IT": {
    "file": "it.webp",
    "landmark": "Colosseum, Rome",
@@ -162,6 +180,24 @@
    "author": "Diliff",
    "licence": "CC BY-SA 2.5",
    "licence_url": "https://creativecommons.org/licenses/by-sa/2.5"
+  },
+  "JO": {
+   "file": "jo.webp",
+   "landmark": "Al-Khazneh, Petra",
+   "source": "https://commons.wikimedia.org/wiki/File:Al_khazneh.jpg",
+   "title": "Al khazneh.jpg",
+   "author": "Susanahajer",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "LB": {
+   "file": "lb.webp",
+   "landmark": "Temple of Bacchus, Baalbek",
+   "source": "https://commons.wikimedia.org/wiki/File:Baalbek_Baccustempel.jpg",
+   "title": "Baalbek Baccustempel.jpg",
+   "author": "Jan Hilgers",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/"
   },
   "LU": {
    "file": "lu.webp",
@@ -208,6 +244,15 @@
    "licence": "CC BY-SA 4.0",
    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0"
   },
+  "PS": {
+   "file": "ps.webp",
+   "landmark": "Church of the Nativity, Bethlehem",
+   "source": "https://commons.wikimedia.org/wiki/File:Church_of_the_Nativity_(7703592746).jpg",
+   "title": "Church of the Nativity (7703592746).jpg",
+   "author": "Neil Ward",
+   "licence": "CC BY 2.0",
+   "licence_url": "https://creativecommons.org/licenses/by/2.0"
+  },
   "PT": {
    "file": "pt.webp",
    "landmark": "Belém Tower, Lisbon",
@@ -243,6 +288,24 @@
    "author": "Ingo Mehling",
    "licence": "CC BY-SA 4.0",
    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "SY": {
+   "file": "sy.webp",
+   "landmark": "Krak des Chevaliers",
+   "source": "https://commons.wikimedia.org/wiki/File:KRAK_DES_CHEVALIERS_-_GAR_-_6-00.jpg",
+   "title": "KRAK DES CHEVALIERS - GAR - 6-00.jpg",
+   "author": "Gianfranco Gazzetti",
+   "licence": "CC BY-SA 4.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "TR": {
+   "file": "tr.webp",
+   "landmark": "Hagia Sophia, Istanbul",
+   "source": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_(228968325).jpeg",
+   "title": "Hagia Sophia (228968325).jpeg",
+   "author": "Adli Wahid",
+   "licence": "CC BY-SA 3.0",
+   "licence_url": "https://creativecommons.org/licenses/by-sa/3.0"
   },
   "US": {
    "file": "us.webp",

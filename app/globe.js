@@ -1,6 +1,6 @@
 // Level 1-2: world globe (NASA Blue Marble true colour) with in-scope country outlines and region points.
 import * as THREE from 'three';
-import { getJSON } from './util.js';
+import { getJSON, rname } from './util.js';
 import { sceneBg } from './theme.js';
 
 const R = 1;
@@ -121,7 +121,7 @@ export class Globe {
     this.dotDepth = depth;
     // declutter priority: senior (shallower) first, then 3D-ready, then regions with more sub-regions, then by name
     this.dotOrder = pts.map((r, i) => i).sort((a, b) => depth[a] - depth[b] || (pts[a].rk ?? 1e9) - (pts[b].rk ?? 1e9) || (pts[b].tile ? 1 : 0) - (pts[a].tile ? 1 : 0)
-      || (pts[b].kids?.length || 0) - (pts[a].kids?.length || 0) || (pts[a].tr || pts[a].local).localeCompare(pts[b].tr || pts[b].local));
+      || (pts[b].kids?.length || 0) - (pts[a].kids?.length || 0) || (rname(pts[a])).localeCompare(rname(pts[b])));
     const g = new THREE.BufferGeometry();
     g.setAttribute('position', new THREE.BufferAttribute(pos, 3));
     g.setAttribute('color', new THREE.BufferAttribute(col, 3));

@@ -9,6 +9,7 @@
                       mask.png, vineyards.png, meta.json (trimmed). Max 2048 px heights and imagery.
 """
 import json
+import re
 import pathlib
 import shutil
 import sys
@@ -57,6 +58,25 @@ def globe():
         "publisher": "NASA Earth Observatory (Reto Stöckli), public domain"}, indent=1))
 
 
+# Middle East, North Africa and the Caucasus: place names in English or Latin transliteration only (app/util.js LATIN_ONLY)
+LATIN_ONLY = {"AM", "AZ", "CY", "DZ", "EG", "GE", "IL", "IQ", "IR", "JO", "LB", "LY", "MA", "PS", "SY", "TN", "TR"}
+_NON_LATIN = re.compile(r"[^\u0000-\u024F\u1E00-\u1EFF\u2000-\u206F\u20A0-\u20CF\s]")
+
+
+def non_latin(s):
+    return bool(s and _NON_LATIN.search(s))
+
+
+def rname(r):
+    """Display name of a regions.json row, as app/util.js rname()."""
+    return r.get("tr") or (r.get("en") if r.get("en") and non_latin(r["local"]) else r["local"]) or r.get("en") or r["id"]
+
+
+def local_alt(s, iso):
+    """A secondary local-script label, left out in LATIN_ONLY countries when it is not in Latin script."""
+    return "" if s and iso in LATIN_ONLY and non_latin(s) else (s or "")
+
+
 NO_WINE = ("viticulture_only", "historical_wine")  # no current wine production: kept in data/countries.json, left out of the app
 
 
@@ -89,6 +109,24 @@ def countries():
                     "oiv": c["oiv"], "sources": c["sources"]})
     (WEB / "countries.json").write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")))
     print("countries:", len(feats), "polygons; without NE polygon:", missing)
+    app_countries()
+
+
+def app_countries():
+    """Keep in the app only the wine countries that have at least one region in data/regions (sim test, 16 Dec 2026):
+    the home page said 101 countries, but 55 of them had no region to show, so the count and the list disagreed.
+    data/countries.json keeps every country (coverage report); countries.json, countries.geojson and countries.q.json
+    for the app list only these. Re-run after regions are added for a country."""
+    recs = (json.loads(p.read_text()) for p in (DATA / "regions").glob("*.json"))
+    have = {r["country"] for r in recs if isinstance(r, dict) and r.get("country")}
+    cs = json.loads((WEB / "countries.json").read_text())
+    keep = [c for c in cs if c["iso"] in have]
+    (WEB / "countries.json").write_text(json.dumps(keep, ensure_ascii=False, separators=(",", ":")))
+    g = json.loads((WEB / "countries.geojson").read_text())
+    g["features"] = [f for f in g["features"] if f["properties"]["iso"] in have]
+    g["no_polygon"] = [i for i in g.get("no_polygon", []) if i in have]
+    (WEB / "countries.geojson").write_text(json.dumps(g, separators=(",", ":"), ensure_ascii=False))
+    print("app countries:", len(keep), "of", len(cs), "(left out, no regions:", sorted(c["iso"] for c in cs if c["iso"] not in have), ")")
     countries_q()
 
 
@@ -181,18 +219,18 @@ def search(regs):
     items = []
     for c in json.loads((WEB / "countries.json").read_text()):
         keys = {norm(c["name"]), *(norm(x) for x in c["local"].split(" / "))}
-        items.append({"k": "country", "id": c["iso"], "t": c["name"], "s": c["local"], "n": sorted(keys)})
+        items.append({"k": "country", "id": c["iso"], "t": c["name"], "s": local_alt(c["local"], c["iso"]), "n": sorted(keys)})
     cname = {c["iso"]: c["name"] for c in json.loads((WEB / "countries.json").read_text())}
     for r in regs:
         names = [r["local"], r.get("en"), r.get("tr"), *(r.get("alt") or [])]
         keys = {norm(x) for x in names if x}
-        items.append({"k": "region", "id": r["id"], "t": r.get("tr") or r["local"],
-                      "s": f"{r['lvl']} · {cname.get(r['c'], r['c'])}" + (f" · {r['local']}" if r.get("tr") else ""),
+        items.append({"k": "region", "id": r["id"], "t": rname(r),
+                      "s": f"{r['lvl']} · {cname.get(r['c'], r['c'])}" + (f" · {r['local']}" if r.get("tr") and local_alt(r["local"], r["c"]) else ""),
                       "n": sorted(keys)})
     for g in json.loads((DATA / "grapes" / "index.json").read_text()):
         keys = {norm(g["name"]), norm(g["prime"]), *(norm(s) for s in g["syn"])}
         origin = (g["origin"] or "").title()
-        items.append({"k": "grape", "id": g["id"], "t": g["name"], "s": f"grape · {g['colour'] or '?'} · {origin}".strip(" ·"),
+        items.append({"k": "grape", "id": g["id"], "t": g["name"], "s": f"grape · {g['colour'] or 'colour not recorded in VIVC'} · {origin or 'origin not recorded in VIVC'}",
                       "n": sorted(k for k in keys if k), "w": g.get("n_regions", 0)})
     (WEB / "search.json").write_text(json.dumps(items, ensure_ascii=False, separators=(",", ":")))
     print("search items:", len(items), "keys:", sum(len(i["n"]) for i in items))

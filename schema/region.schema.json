@@ -19,6 +19,7 @@
       "properties": {
         "scheme": {"type": "string", "description": "e.g. EU PDO/PGI, AU GI, NZ GI, WO, DO (Chile), VQA, VDP"},
         "level": {"type": "string", "description": "As written in law: AOC/AOP, IGP, DOCG, DOC, IGT, DOP, IG, DAC, Grosse Lage, Grand Cru, Premier Cru, GI zone, GI region, GI subregion, WO region/district/ward ..."},
+        "level_local": {"type": "string", "description": "The level in the law's own language and script, where the shown level is its English translation (e.g. Georgia)"},
         "eu_type": {"enum": ["PDO", "PGI", null]},
         "register_id": {"type": "string", "description": "Official register number, e.g. PDO-FR-A0994, IPONZ IP 1007"},
         "other_register_ids": {"type": "array", "items": {"type": "string"}, "description": "Further dossiers for the same name (e.g. Romanian PDOs registered once per wine category)"},

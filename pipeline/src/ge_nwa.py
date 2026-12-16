@@ -108,7 +108,7 @@ def ge_records(uk_rows=(), uk_meta=None):
         rec = {"id": i, "name": {"local": p["ka"], "translit": en, **({"alt": alt} if alt else {})}, "country": "GE",
                "parent": None, "children": [],
                "classification": {"scheme": "Georgia: appellation of origin (Law of Georgia on Vine and Wine; registered by Sakpatenti)",
-                                  "level": "Appellation of origin (ადგილწარმოშობის დასახელება)", "eu_type": None,
+                                  "level": "Appellation of origin", "level_local": "ადგილწარმოშობის დასახელება", "eu_type": None,
                                   "register_id": f"Sakpatenti AO No. {p['number']}" if p["number"] else "Sakpatenti AO (number not shown)",
                                   "status": "registered",
                                   "year_created": ({"value": _year(p["date"]), "unit": "year", "sources": [src],

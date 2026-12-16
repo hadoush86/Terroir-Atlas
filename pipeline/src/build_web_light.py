@@ -17,7 +17,7 @@ for name in ("shapely", "shapely.geometry", "shapely.strtree", "shapely.validati
 import build_web as bw  # noqa: E402
 
 if __name__ == "__main__":
-    bw.countries_q()
+    bw.app_countries()
     regs = bw.regions()
     bw.search(regs)
     bw.grapes()

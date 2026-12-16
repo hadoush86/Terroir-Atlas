@@ -6,7 +6,7 @@ import { TileLRU } from './terrain.js';
 import * as Search from './search.js';
 import { countrySheet, regionSheet, grapeSheet, legendHTML, aboutHTML, APP_VERSION, regionLinks } from './panel.js';
 import * as Somm from './somm.js';
-import { getJSON, esc, makeUTM, reducedMotion, tileBase } from './util.js';
+import { getJSON, esc, makeUTM, reducedMotion, tileBase, rname, localAlt, lvlName } from './util.js';
 import { themePref, setTheme, onTheme, sceneBg } from './theme.js';
 import { maybeTour, startTour, guideHTML } from './guide.js';
 import * as X from './explore.js';
@@ -272,7 +272,7 @@ async function showGlobe() {
     <h2>Start with a classic</h2>
     ${['de-mosel', 'pt-douro', 'nz-central-otago'].map(id => `<button class="rowbtn" data-go="#/r/${id}">${id.split('-').slice(1).join(' ').replace(/\b\w/g, c => c.toUpperCase())}</button>`).join('')}
     <h2>Countries (${wine.length})</h2>
-    ${wine.sort((a, b) => a.name.localeCompare(b.name)).map(c => `<button class="rowbtn" data-go="#/c/${c.iso}">${esc(c.name)} <span class="src">${esc(c.local)}</span></button>`).join('')}
+    ${wine.sort((a, b) => a.name.localeCompare(b.name)).map(c => `<button class="rowbtn" data-go="#/c/${c.iso}">${esc(c.name)} ${localAlt(c.local, c.iso) ? `<span class="src">${esc(c.local)}</span>` : ""}</button>`).join('')}
 `, 'Terroir Atlas');
   setPins(globe ? (await getJSON('data/web/countries.json')).map(c => ({ href: `#/c/${c.iso}`, label: c.name })) : []);
   crumbs([]);
@@ -300,7 +300,7 @@ async function showCountry(iso) {
   }
   if (state.country !== iso) return;
   const regs = (await getJSON('data/web/regions.json')).filter(r => r.c === iso && r.xy);
-  setPins(regs.slice(0, 200).map(r => ({ id: r.id, label: `${r.tr || r.local}, ${r.lvl}` })));
+  setPins(regs.slice(0, 200).map(r => ({ id: r.id, label: `${rname(r)}, ${lvlName(r.lvl, r.c)}` })));
   crumbs([[cname || iso, `#/c/${iso}`]]);
 }
 
@@ -318,7 +318,7 @@ async function showRegion(id) {
   if (renderer && r.xy) {
     const cl = await getJSON(`data/regions/${id}.json`).then(d => d.classification).catch(() => null);
     if (state.region !== id) return;
-    fx = startEntry($('#stage'), { id, name: r.tr || r.local, country: cn, code: stampCode(r.lvl, r.eu), year: stampYear(cl), reduced: reducedMotion() });
+    fx = startEntry($('#stage'), { id, name: rname(r), country: cn, code: stampCode(r.lvl, r.eu), year: stampYear(cl), reduced: reducedMotion() });
   }
   const flyIn = (to) => {
     const ms = fx ? Math.round(fx.T * 0.45) : undefined;
@@ -335,10 +335,10 @@ async function showRegion(id) {
     // without WebGL a baked region still has its terrain, climate and soil statistics: read them from the tile's meta.json
     const meta = r.tile ? await getJSON((await tileBase(r.tile)) + 'meta.json').catch(() => null) : null;
     if (state.region !== id) return;
-    setSheet(compareBtn(id) + await regionSheet(id, meta), r.tr || r.local, ['r', id, r.tr || r.local]);
-    crumbs([[cn, `#/c/${r.c}`], [r.tr || r.local, `#/r/${id}`]]);
+    setSheet(compareBtn(id) + await regionSheet(id, meta), rname(r), ['r', id, rname(r)]);
+    crumbs([[cn, `#/c/${r.c}`], [rname(r), `#/r/${id}`]]);
     // the screen-reader pins list follows the page (it kept the previous country's regions after a search)
-    setPins([{ id, label: `${r.tr || r.local} (current region)` }, ...r.kids.map(k => ({ id: k, label: regs.find(x => x.id === k)?.local || k }))]);
+    setPins([{ id, label: `${rname(r)} (current region)` }, ...r.kids.map(k => ({ id: k, label: rname(regs.find(x => x.id === k)) || k }))]);
     if (r.xy) { await flyIn(ll2v(r.xy[0], r.xy[1], 1.12)); fx?.lift(); }
     else { // no mapped point yet: frame the country instead of leaving the globe where it was
       const bb = globe?.countryBBox(r.c);
@@ -372,10 +372,10 @@ async function showRegion(id) {
   $('#exag').textContent = `Vertical ×${tile.meta.exaggeration}`;
   $('#exag').setAttribute('aria-label', `Vertical exaggeration ${tile.meta.exaggeration} times`);
   updateLegend();
-  setSheet(compareBtn(id) + await regionSheet(id, tile.meta), r.tr || r.local, ['r', id, r.tr || r.local]);
+  setSheet(compareBtn(id) + await regionSheet(id, tile.meta), rname(r), ['r', id, rname(r)]);
   X.setProfileRes(tile.meta.grid.res_m, tile.meta.dem?.product);
-  crumbs([[cn, `#/c/${r.c}`], [r.tr || r.local, `#/r/${id}`]]);
-  setPins([{ id, label: `${r.tr || r.local} (current region)` }, ...r.kids.map(k => ({ id: k, label: regs.find(x => x.id === k)?.local || k }))]);
+  crumbs([[cn, `#/c/${r.c}`], [rname(r), `#/r/${id}`]]);
+  setPins([{ id, label: `${rname(r)} (current region)` }, ...r.kids.map(k => ({ id: k, label: rname(regs.find(x => x.id === k)) || k }))]);
 }
 
 async function memberGeom(id) {
@@ -431,7 +431,7 @@ async function buildTerrainScene(tile, r, regs, keepView = false) {
   // labels: region + children at their centroids
   const utm = makeUTM(tile.meta.crs);
   state.labels = [[r, false], ...r.kids.map(k => [regs.find(x => x.id === k), true])].filter(([x]) => x?.xy)
-    .map(([x, sub]) => ({ text: x.tr || x.local, sub, pos: tile.toScene(...utm(...x.xy), 30), el: null }));
+    .map(([x, sub]) => ({ text: rname(x), sub, pos: tile.toScene(...utm(...x.xy), 30), el: null }));
   renderLabels();
   state.terrainScene = scene;
   // camera: oblique view from the equator side
@@ -554,7 +554,7 @@ function placeRegionLabels(placed) {
     // first), then those with the most legal sub-regions or appellations lying inside their area
     const nIn = new Map(); for (const r of regs) if (r.in) nIn.set(r.in, (nIn.get(r.in) || 0) + 1);
     const n = r => (r.kids?.length || 0) + (nIn.get(r.id) || 0);
-    rOrder = regs.map((r, i) => i).sort((a, b) => depth[a] - depth[b] || (regs[a].rk ?? 1e9) - (regs[b].rk ?? 1e9) || n(regs[b]) - n(regs[a]) || (regs[b].tile ? 1 : 0) - (regs[a].tile ? 1 : 0) || (regs[a].tr || regs[a].local).localeCompare(regs[b].tr || regs[b].local));
+    rOrder = regs.map((r, i) => i).sort((a, b) => depth[a] - depth[b] || (regs[a].rk ?? 1e9) - (regs[b].rk ?? 1e9) || n(regs[b]) - n(regs[a]) || (regs[b].tile ? 1 : 0) - (regs[a].tile ? 1 : 0) || (rname(regs[a])).localeCompare(rname(regs[b])));
   }
   const W = canvas.clientWidth, H = canvas.clientHeight, v = new THREE.Vector3(), eye = camera.position.clone().normalize();
   const max = W < 600 ? 14 : 28, shown = new Set();
@@ -574,7 +574,7 @@ function placeRegionLabels(placed) {
     let l = rEls.get(i);
     if (!l) {
       const el = document.createElement('div');
-      el.className = 'rlbl' + (depth[i] > .5 ? ' sub' : ''); el.textContent = r.tr || r.local; box.appendChild(el);
+      el.className = 'rlbl' + (depth[i] > .5 ? ' sub' : ''); el.textContent = rname(r); box.appendChild(el);
       l = { el, w: el.offsetWidth, h: el.offsetHeight }; rEls.set(i, l);
     }
     // right of the marker if there is room, else left, above or below it

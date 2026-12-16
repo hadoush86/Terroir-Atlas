@@ -1,7 +1,7 @@
 // Phase 5 tools: filter sheet (grape, skin colour, category, soil, GDD band, altitude, classification, Old/New World),
 // compare view (2-3 regions) and the elevation-profile chart. Facets come from data/web/facets.json (build_web.py):
 // climate, soil and altitude exist only where a terrain tile has been baked; nothing is estimated for the rest.
-import { getJSON, esc, norm, fmt } from './util.js';
+import { getJSON, esc, norm, fmt, rname } from './util.js';
 import { sommData, cmpShares, cmpLadder, cmpTaste } from './somm.js';
 
 // WRB reference soil groups gathered into a few plain families for the filter (audit item 4); the WRB name stays
@@ -72,7 +72,7 @@ export async function filterSheet() {
   const vals = k => { const s = new Map(); for (const x of Object.values(facets)) for (const v of [].concat(x[k] ?? [])) s.set(v, (s.get(v) || 0) + 1); return [...s].sort((a, b) => b[1] - a[1]); };
   const { ids, nodata } = match(facets);
   const name = Object.fromEntries(regs.map(r => [r.id, r]));
-  const list = [...ids].map(id => name[id]).filter(Boolean).sort((a, b) => (a.tr || a.local).localeCompare(b.tr || b.local));
+  const list = [...ids].map(id => name[id]).filter(Boolean).sort((a, b) => (rname(a)).localeCompare(rname(b)));
   const gname = filter.grape ? grapes[filter.grape]?.[0] : '';
   const g = filter.gdd || [850, 2700], a = filter.alt || [0, 1500];
   const withGrapes = Object.entries(grapes).filter(([, v]) => v[2] > 0).sort((x, y) => y[1][2] - x[1][2]);
@@ -102,7 +102,7 @@ export async function filterSheet() {
    soil is SoilGrids 2.0, altitude is the Copernicus DEM over mapped vineyard parcels (or the whole area where none are mapped).
    These exist only where terrain has been baked. GDD uses the monthly method: months with a mean below 10 °C count as zero, so cool regions whose spring and autumn means sit near 10 °C (for example Central Otago) read clearly lower than published daily-data GDD, and may fall below Winkler Ia.</p>
   <h2>Matching regions${list.length > 150 ? ' (first 150)' : ''}</h2>
-  ${list.slice(0, 150).map(r => { const x = facets[r.id]; return `<button class="rowbtn" data-go="#/r/${esc(r.id)}">${esc(r.tr || r.local)}
+  ${list.slice(0, 150).map(r => { const x = facets[r.id]; return `<button class="rowbtn" data-go="#/r/${esc(r.id)}">${esc(rname(r))}
      <span class="src">${esc(r.c)} · ${esc(r.lvl)}${x.gdd != null ? ` · ${fmt(x.gdd)} GDD (${winklerOf(x.gdd)})` : ''}${x.alt != null ? ` · ${fmt(x.alt)} m` : ''}</span></button>`; }).join('')
     || '<p>No region matches. Try removing a filter.</p>'}`;
 }
@@ -150,7 +150,7 @@ export async function compareSheet(ids) {
   const sds = await Promise.all(ids.map(id => sommData(id).catch(() => null)));
   const R = ids.map((id, i) => ({ id, r: regs.find(x => x.id === id), f: facets[id] || {}, rec: recs[i], s: sds[i] })).filter(x => x.r);
   if (R.length < 2) return `<h1>Compare</h1><p>Add two or three regions with the <b>Compare</b> button on a region page.</p>
-    ${R.map(x => `<button class="rowbtn" data-go="#/r/${esc(x.id)}">${esc(x.r.tr || x.r.local)}</button>`).join('')}`;
+    ${R.map(x => `<button class="rowbtn" data-go="#/r/${esc(x.id)}">${esc(rname(x.r))}</button>`).join('')}`;
   const rules = x => x.rec?.styles?.rules || {};
   const rows = [
     ['Country', x => esc(x.r.c)], ['Classification', x => esc(x.r.lvl)],
@@ -172,8 +172,8 @@ export async function compareSheet(ids) {
   const shared = R.every(x => x.f.g) ? R.map(x => new Set(x.f.g)).reduce((a, b) => new Set([...a].filter(v => b.has(v)))) : new Set();
   return `<h1>Compare</h1>
   <div class="cmp-wrap"><table class="cmp"><caption class="sr-only">Comparison of ${R.length} regions</caption>
-    <thead><tr><th scope="col"></th>${R.map(x => `<th scope="col"><a href="#/r/${esc(x.id)}">${esc(x.r.tr || x.r.local)}</a>
-      <button class="link" data-uncompare="${esc(x.id)}" aria-label="Remove ${esc(x.r.tr || x.r.local)} from compare">remove</button></th>`).join('')}</tr></thead>
+    <thead><tr><th scope="col"></th>${R.map(x => `<th scope="col"><a href="#/r/${esc(x.id)}">${esc(rname(x.r))}</a>
+      <button class="link" data-uncompare="${esc(x.id)}" aria-label="Remove ${esc(rname(x.r))} from compare">remove</button></th>`).join('')}</tr></thead>
     <tbody>${rows.map(([t, fn]) => `<tr><th scope="row">${t}</th>${R.map(x => `<td>${fn(x)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>
   ${shared.size ? `<p><b>Grapes permitted in all:</b> ${[...shared].map(g => esc(grapes[g]?.[0] || g)).join(', ')}</p>` : ''}
   <p class="note">Climate, soil and terrain are shown only where terrain has been baked; a dash means not yet known.

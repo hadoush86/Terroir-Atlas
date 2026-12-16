@@ -1,7 +1,7 @@
 /* Terroir Atlas v10.4 look: the Holo Atlas design language (title block, glass tool rail, round photos, tile settings,
  * stand view and unfold reveal). It sits beside main.js and follows the page from the outside: the route (location.hash),
  * the breadcrumbs main.js writes and the sheet. The styles are in look.css. */
-import { getJSON, esc, reducedMotion } from './util.js';
+import { getJSON, esc, reducedMotion, rname, localAlt, lvlName } from './util.js';
 import { localClock, timeZone } from './light.js';
 import { themePref, setTheme } from './theme.js';
 
@@ -35,7 +35,7 @@ async function data() {
   // each country's photo: the top-level area with the most areas in 3D inside it
   FACE = new Map([...TILED].map(([iso, l]) => [iso, l.slice(0, 40).reduce((m, r) => kidsTiled(r) > kidsTiled(m) ? r : m, l[0]).tile]));
 }
-const nameOf = r => r.tr || r.local;
+const nameOf = r => rname(r);
 const thumb = t => t ? `data/web/thumbs/${t}.webp` : '';
 // a country's badge: its landmark photo (data/web/badges.json, v10.12), else the satellite crop of its main area
 const cImg = iso => LAND[iso] ? `data/web/badges/${LAND[iso].file}` : thumb(FACE.get(iso));
@@ -84,7 +84,7 @@ async function renderHero() {
     key = 'c' + w.id;
     const n = REG.filter(r => r.c === w.id).length, n3 = (TILED.get(w.id) || []).length;
     const xy = centre(w.id); if (xy) place = { iso: w.id, lon: xy[0], lat: xy[1], name: c.name };
-    html = eyebrow([['Terroir Atlas', '#/'], ...(c.local && c.local !== c.name ? [[c.local]] : [])]) + `<h2>${esc(c.name)}</h2>
+    html = eyebrow([['Terroir Atlas', '#/'], ...(localAlt(c.local, w.id) && c.local !== c.name ? [[c.local]] : [])]) + `<h2>${esc(c.name)}</h2>
       <p class="sub">${fmt(n)} wine area${n === 1 ? '' : 's'}${n3 ? `, ${fmt(n3)} in 3D` : ''}</p>${place ? '<p class="lt"></p>' : ''}`;
   } else if (w.kind === 'r') {
     const r = BY.get(w.id); if (!r) return;
@@ -92,7 +92,7 @@ async function renderHero() {
     const chain = []; for (let p = BY.get(r.parent); p && chain.length < 3; p = BY.get(p.parent)) chain.unshift([nameOf(p), `#/r/${p.id}`]);
     const c = CN.get(r.c);
     if (r.xy) place = { iso: r.c, lon: r.xy[0], lat: r.xy[1], name: nameOf(r) };
-    const sub = [r.lvl, r.en && r.en !== nameOf(r) ? r.en : null, r.alt && r.alt !== nameOf(r) ? r.alt : null].filter(Boolean).slice(0, 2).join(' · ');
+    const sub = [lvlName(r.lvl, r.c), r.en && r.en !== nameOf(r) ? r.en : null, r.alt && r.alt !== nameOf(r) ? r.alt : null].filter(Boolean).slice(0, 2).join(' · ');
     html = eyebrow([[c?.name || r.c, `#/c/${r.c}`], ...chain]) + `<h2>${esc(nameOf(r))}</h2>${sub ? `<p class="sub">${esc(sub)}</p>` : ''}${place ? '<p class="lt"></p>' : ''}`;
   } else {
     const t = sheetTitle() || document.title.replace(/ · Terroir Atlas$/, '');
@@ -153,7 +153,7 @@ function item(o) {
   const img = src ? `<img src="${src}" alt="" loading="lazy" decoding="async">` : `<i class="ph" aria-hidden="true">${esc((o.label || '?').trim()[0] || '?')}</i>`;
   return `<a href="${o.href}"${o.cur ? ' aria-current="page"' : ''} class="${o.ov ? 'ov' : ''}" title="${esc(o.title || o.label)}">${img}${o.n ? `<i class="n" aria-label="${o.n} areas">${o.n}</i>` : ''}<span>${esc(o.label)}</span></a>`;
 }
-const regItem = (r, cur) => item({ href: `#/r/${r.id}`, img: r.tile, label: nameOf(r), cur, n: kidsTiled(r) || 0, ov: kidsTiled(r) > 0, title: `${nameOf(r)}, ${r.lvl}` });
+const regItem = (r, cur) => item({ href: `#/r/${r.id}`, img: r.tile, label: nameOf(r), cur, n: kidsTiled(r) || 0, ov: kidsTiled(r) > 0, title: `${nameOf(r)}, ${lvlName(r.lvl, r.c)}` });
 function renderPlaces(w) {
   const key = w.kind === 'globe' ? 'g' : w.kind === 'c' ? 'c' + w.id : w.kind === 'r' ? 'r' + w.id : 'p';
   if (key === placesKey) return; placesKey = key;

@@ -78,3 +78,18 @@ export function decodeHeights(px, W, H, meta) {
   }
   return h;
 }
+
+/** Middle East, North Africa and the Caucasus: every place name is shown in English (or its Latin transliteration),
+ *  with no Arabic-only or other-script label (sim test, 16 Dec 2026). The local spelling stays in the data. */
+export const LATIN_ONLY = new Set(['AM', 'AZ', 'CY', 'DZ', 'EG', 'GE', 'IL', 'IQ', 'IR', 'JO', 'LB', 'LY', 'MA', 'PS', 'SY', 'TN', 'TR']);
+const NON_LATIN = /[^\u0000-ɏḀ-ỿ -⁯₠-⃏\s]/u;
+export const nonLatin = s => NON_LATIN.test(s || '');
+/** A region's display name (regions.json row): transliteration, else English where the local name is in another
+ *  script, else the local name. */
+export const rname = r => !r ? '' : r.tr || (r.en && nonLatin(r.local) ? r.en : r.local) || r.en || r.id || '';
+/** The same for a region file's name object ({local, translit, en}). */
+export const nname = n => !n ? '' : n.translit || (n.en && nonLatin(n.local) ? n.en : n.local) || n.en || '';
+/** A secondary (local-script) label, left out in the countries above when it is not in Latin script. */
+export const localAlt = (s, iso) => s && LATIN_ONLY.has(iso) && nonLatin(s) ? '' : (s || '');
+/** A level label without a non-Latin gloss in the countries above, e.g. 'Appellation of origin (ადგილ...)'. */
+export const lvlName = (s, iso) => s && LATIN_ONLY.has(iso) ? s.replace(/\s*\([^)]*\)/g, m => nonLatin(m) ? '' : m).trim() : (s || '');

@@ -1,5 +1,5 @@
 // Info sheets (level 4). Only data from the pipeline is shown; nothing is filled in by hand.
-import { getJSON, esc, fmt, srcList } from './util.js';
+import { getJSON, esc, fmt, srcList, rname, nname, localAlt, lvlName } from './util.js';
 import { SLOPE_STOPS, ASPECT_COLS } from './terrain.js';
 import { sommData, sommBlock, familyLink, vintageBlock } from './somm.js';
 
@@ -61,18 +61,18 @@ const regions = () => (regionsP ||= getJSON('data/web/regions.json'));
 const countries = () => getJSON('data/web/countries.json');
 
 function regionButton(r, cname) {
-  const n = r.tr || r.local;
-  return `<button class="rowbtn" data-go="#/r/${esc(r.id)}">${esc(n)}${r.tr ? ` <span class="src">${esc(r.local)}</span>` : r.en && !sameName(r.en, n) ? ` <span class="src">${esc(r.en)}</span>` : ''}
-    <span class="src"> · ${esc(r.lvl)}${r.st !== 'registered' && r.st !== 'national_only' ? ' (' + esc(statusLabel(r.st).toLowerCase()) + ')' : ''}${cname ? ' · ' + esc(cname) : ''}${r.tile ? ' · 3D terrain' : ''}</span></button>`;
+  const n = rname(r);
+  return `<button class="rowbtn" data-go="#/r/${esc(r.id)}">${esc(n)}${r.tr && localAlt(r.local, r.c) ? ` <span class="src">${esc(r.local)}</span>` : r.en && !sameName(r.en, n) ? ` <span class="src">${esc(r.en)}</span>` : ''}
+    <span class="src"> · ${esc(lvlName(r.lvl, r.c))}${r.st !== 'registered' && r.st !== 'national_only' ? ' (' + esc(statusLabel(r.st).toLowerCase()) + ')' : ''}${cname ? ' · ' + esc(cname) : ''}${r.tile ? ' · 3D terrain' : ''}</span></button>`;
 }
 
 export async function countrySheet(iso) {
   const [cs, rs] = await Promise.all([countries(), regions()]);
   const c = cs.find(x => x.iso === iso);
   if (!c) return `<h1>Unknown country</h1>`;
-  const list = rs.filter(r => r.c === iso).sort((a, b) => (b.tile - a.tile) || (a.tr || a.local).localeCompare(b.tr || b.local));
+  const list = rs.filter(r => r.c === iso).sort((a, b) => (b.tile - a.tile) || (rname(a)).localeCompare(rname(b)));
   const w = c.oiv.wine_production_khl, v = c.oiv.vineyard_area_ha;
-  return `<h1>${esc(c.name)}</h1><p class="sub">${esc(c.local)}</p>
+  return `<h1>${esc(c.name)}</h1><p class="sub">${esc(localAlt(c.local, iso))}</p>
     <div class="tags"><span class="tag">${c.world === 'old' ? 'Old World' : 'New World'}</span>
       <span class="tag ${c.status === 'wine' ? '' : 'warn'}">${esc(c.status.replace('_', ' '))}</span>
       ${c.overseas_of ? `<span class="tag">overseas, shown with ${esc(c.overseas_of)}</span>` : ''}</div>
@@ -190,7 +190,7 @@ export function levelLabel(cl, country) {
   if (!cl.eu_type && /UK GI register/.test(cl.scheme || '') && (cl.level === 'PGI' || cl.level === 'PDO')) return 'Geographical indication (as protected in the UK register)';
   if (country === 'FR' && /DGC/.test(cl.level || '') && cl.national_tier) return cl.national_tier;  // audit E2: premier/grand cru climats
   if (cl.national_tier && cl.national_tier_source) return cl.national_tier;  // official national tier: IT DOCG/DOC (MASAF), AT DAC (RIS)
-  return cl.level;
+  return lvlName(cl.level, country);
 }
 /** National quality tier where the record has one, else the EU term (PDO/PGI) as registered. */
 export function tierLabel(cl, country) {
@@ -378,13 +378,13 @@ export async function regionSheet(id, meta) {
   const wb = winesBlock(w, gn, r);  // main grapes from the region record take precedence (shown in the glance block)
   const c = cs.find(x => x.iso === r.country);
   const cl = r.classification;
-  const name = r.name.translit || r.name.local;
+  const name = nname(r.name);
   const kids = rs.filter(x => x.parent === id), parent = r.parent ? rs.find(x => x.id === r.parent) : null;
   // geographic nesting of official areas (not a legal parent): the broader appellation this one lies in, and those inside it
   const me = rs.find(x => x.id === id), inside = me?.in ? rs.find(x => x.id === me.in) : null, inner = rs.filter(x => x.in === id);
   const loc = r.location || {};
   return `<h1>${esc(name)}</h1>
-    <p class="sub">${r.name.translit ? esc(r.name.local) + ' · ' : r.name.en && !sameName(r.name.en, name) ? esc(r.name.en) + ' · ' : ''}${esc(levelLabel(cl, r.country))} · <a class="link" href="#/c/${esc(r.country)}">${esc(c?.name || r.country)}</a>
+    <p class="sub">${r.name.translit && localAlt(r.name.local, r.country) ? esc(r.name.local) + " · " : r.name.en && !sameName(r.name.en, name) ? esc(r.name.en) + ' · ' : ''}${esc(levelLabel(cl, r.country))} · <a class="link" href="#/c/${esc(r.country)}">${esc(c?.name || r.country)}</a>
       ${r.name.alt?.length ? '<br>Also: ' + r.name.alt.map(esc).join(', ') : ''}</p>
     <div class="tags">${cl.register_id ? `<span class="tag">${esc(cl.register_id)}</span>` : ''}<span class="tag">${esc(statusLabel(cl.status))}</span>
       ${cl.eu_protection_date ? `<span class="tag">EU protection ${esc(cl.eu_protection_date)}</span>` : ''}
@@ -447,9 +447,9 @@ export async function regionLinks(ids, home) {
   const groups = {};
   for (const id of ids) { const r = by.get(id); if (r) (groups[r.c] ||= []).push(r); }
   const homeIso = home ? cs.find(c => c.name.toLowerCase() === home.toLowerCase())?.iso : null;
-  const link = r => `<a class="link" href="#/r/${esc(r.id)}">${esc(r.tr || r.local)}</a>`;
+  const link = r => `<a class="link" href="#/r/${esc(r.id)}">${esc(rname(r))}</a>`;
   return Object.entries(groups).sort((a, b) => (b[0] === homeIso) - (a[0] === homeIso) || b[1].length - a[1].length).map(([c, list], i) => {
-    list.sort((a, b) => (a.tr || a.local).localeCompare(b.tr || b.local));
+    list.sort((a, b) => (rname(a)).localeCompare(rname(b)));
     const head = list.slice(0, 30), rest = list.slice(30);
     return `<details class="fold"${i === 0 ? ' open' : ''}><summary>${esc(cname.get(c) || c)} (${list.length})${c === homeIso ? ' · home country' : ''}</summary>
       <p>${head.map(link).join(', ')}</p>
@@ -528,7 +528,7 @@ function legendBase(layers, meta) {
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v10-12';
+export const APP_VERSION = 'ta-v10-13';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]
