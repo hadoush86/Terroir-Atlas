@@ -291,8 +291,8 @@ def main():
                              "centroid": [round(p[1], 5), round(p[0], 5)],
                              "bbox": [round(p[1] - .06, 5), round(p[0] - .05, 5), round(p[1] + .06, 5), round(p[0] + .05, 5)],
                              "sources": [SRC, GN_SRC],
-                             "boundary_note": "Point at the place the unit is named after (GeoNames: %s, feature %s.%s), not the WO boundary, "
-                                              "which is set by the Wine Certification Authority and could not be reached." % (p[6], p[2], p[3])}
+                             "boundary_note": "Point at the place the unit is named after (GeoNames: %s), not the Wine of Origin boundary "
+                                              "set by the Wine Certification Authority." % (p[6],)}
         miss = [m for m in r.get("completeness", {}).get("missing", []) if m not in ("national register cross-check", "hierarchy")]
         r.setdefault("completeness", {})["missing"] = miss
         f.write_text(json.dumps(r, ensure_ascii=False, indent=1))

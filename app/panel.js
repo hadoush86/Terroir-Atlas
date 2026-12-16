@@ -1,4 +1,4 @@
-// Info sheets (level 4). Only data from the pipeline is shown; nothing is filled in by hand.
+// Info sheets (level 4). Only data from the pipeline is shown.
 import { getJSON, esc, escN, plainNote, fmt, srcList, rname, nname, localAlt, lvlName } from './util.js';
 import { SLOPE_STOPS, ASPECT_COLS } from './terrain.js';
 import { sommData, sommBlock, familyLink, vintageBlock } from './somm.js';
@@ -10,15 +10,15 @@ const STATUS_TXT = {
   historical_wine: 'Historical wine culture; no current commercial wine production.',
 };
 const NO_GRAPES = '<p class="note">No permitted-variety list for this area in the sources loaded so far.</p>';
-const NO_TEXT = '<p class="note">No official description of this area is available yet. Texts here come only from the official product specification (the EU single document) or from reviewed sources; nothing is written by hand.</p>';
-const REG_TXT = { official_loaded: 'official register loaded', official_partial: 'official register partly loaded', none_exists: 'no national register exists', pending: 'national register not loaded yet' };
+const NO_TEXT = '<p class="note">No official description of this area is available. Descriptions in the atlas come only from the official product specification (the EU single document) or from reviewed, published sources.</p>';
+const REG_TXT = { official_loaded: 'official register loaded', official_partial: 'official register partly included', none_exists: 'no national register exists', pending: 'national register not included' };
 const LANG_EN = { ca: 'Catalan', gl: 'Galician', eu: 'Basque', de: 'German', it: 'Italian', fr: 'French', el: 'Greek', pt: 'Portuguese', ro: 'Romanian', hu: 'Hungarian', cs: 'Czech', sk: 'Slovak', sl: 'Slovenian', bg: 'Bulgarian', nl: 'Dutch', da: 'Danish', pl: 'Polish', es: 'Spanish', sv: 'Swedish', lt: 'Lithuanian', et: 'Estonian', lv: 'Latvian', hr: 'Croatian', tr: 'Turkish', en: 'English' };
 function officialText(t) {
   const paras = t.text.split(/\n\n+/).map(x => `<p>${esc(x)}</p>`).join('');
   const lang = LANG_EN[t.lang] || t.lang;
   return `${paras}${t.machine_translated ? `<p class="note">${t.translated_by === 'assistant' ? `Translated from the official ${esc(lang)} text for this atlas` : `Machine translation (offline) of the official ${esc(lang)} text; wording may be awkward`}. The original is authoritative.</p>
     <details class="orig"><summary>Original ${esc(lang)} text</summary>${t.original.split(/\n\n+/).map(x => `<p lang="${esc(t.lang)}">${esc(x)}</p>`).join('')}</details>`
-    : t.lang && t.lang !== 'en' ? `<p class="note">The official ${esc(lang)} text, as published. No English translation yet.</p>` : ''}${srcList(t.sources)}`;
+    : t.lang && t.lang !== 'en' ? `<p class="note">The official ${esc(lang)} text, as published. No English translation is available.</p>` : ''}${srcList(t.sources)}`;
 }
 
 // Plain words for codes (audit item 4); the code stays in a tooltip. Class bounds are the published definitions:
@@ -106,8 +106,11 @@ export async function countrySheet(iso) {
     <dl><dt>Wine production</dt><dd>${w.value != null ? fmt(w.value) + ' thousand hl (' + w.year + ')' : '—'}</dd>
         <dt>Vineyard area</dt><dd>${v.value != null ? fmt(v.value) + ' ha (' + v.year + ')' : '—'}</dd></dl>
     <p class="note beginner-only">The OIV vineyard area includes table and drying grapes, not only wine grapes.</p>
-    <h2>Wine regions (${list.length})</h2>
-    ${list.length ? list.map(r => regionButton(r)).join('') : '<p class="note">' + escN(c.register?.note || 'No regions loaded yet.') + '</p>'}
+    <h2>Wine regions (${fmt(list.length)})</h2>
+    ${list.length > 12 ? `<label class="list-find"><span class="sr-only">Find a wine region in ${esc(c.name)}</span>
+      <input type="search" data-find="#c-list" placeholder="Find a region in ${esc(c.name)}" autocomplete="off" spellcheck="false"></label>
+      <p class="note" data-find-count aria-live="polite" hidden></p>` : ''}
+    <div id="c-list">${list.length ? list.map(r => regionButton(r)).join('') : '<p class="note">' + escN(c.register?.note || 'No wine areas are listed for this country.') + '</p>'}</div>
     <p class="note expert-only">Register status: <b>${esc(REG_TXT[c.register.status] || c.register.status)}</b>${c.register.note && !/^National register or regulator/.test(c.register.note) ? ' · ' + escN(c.register.note) : ''}</p>
     ${srcList(c.sources)}`;
 }
@@ -126,13 +129,13 @@ function climateBlock(cl) {
     <p class="beginner-only">Growing-season average <b>${cl.gst_c} °C</b>; heat summation (Winkler) <b>${fmt(cl.gdd_winkler)}</b> degree-days;
       about <b>${fmt(cl.rain_annual_mm)} mm</b> of rain a year, ${fmt(cl.rain_gs_mm)} mm of it in the growing season. Climate type: ${koppen(cl.koppen)}.
       ${gstCls(cl.gst_c) ? `In wine terms the growing season is <b>${gstCls(cl.gst_c)}</b> (Winkler ${winkler(cl.gdd_winkler)}).` : ''}</p>
-    ${cl.review?.status === 'unvalidated' ? '<p class="note">Unvalidated: these climate figures have not yet been cross-checked against a second dataset.</p>' : ''}
+    ${cl.review?.status === 'unvalidated' ? '<p class="note expert-only">These figures come from one gridded climate dataset and are not compared here with weather-station records.</p>' : ''}
     ${koppenBorder(cl)}
     <dl class="expert-only">
       <dt>Growing-season mean</dt><dd>${cl.gst_c} °C (σ ${cl.interannual_sd?.gst_c ?? '—'})${gstCls(cl.gst_c) ? `, ${gstCls(cl.gst_c)} (Jones 2006)` : ''}</dd>
       <dt>Winkler GDD</dt><dd>${fmt(cl.gdd_winkler)} (σ ${fmt(cl.interannual_sd?.gdd_winkler)})${winkler(cl.gdd_winkler) ? `, ${winkler(cl.gdd_winkler)}` : ''}</dd>
       <dt>Huglin index</dt><dd>${fmt(cl.huglin)} (σ ${fmt(cl.interannual_sd?.huglin)})${huglinCls(cl.huglin) ? `, ${huglinCls(cl.huglin)} (Tonietto &amp; Carbonneau 2004)` : ''}</dd>
-      <dt>Validation</dt><dd>${esc(({ unvalidated: 'unvalidated (single dataset)', cross_checked_agree: 'cross-checked, datasets agree', disagreement: 'datasets disagree' })[cl.review?.status] || cl.review?.status || '—')}</dd>
+      <dt>Validation</dt><dd>${esc(({ unvalidated: 'one dataset, not compared with a second', cross_checked_agree: 'cross-checked, datasets agree', disagreement: 'datasets disagree' })[cl.review?.status] || cl.review?.status || '—')}</dd>
       <dt>Rain, annual</dt><dd>${fmt(cl.rain_annual_mm)} mm</dd>
       <dt>Rain, growing season</dt><dd>${fmt(cl.rain_gs_mm)} mm</dd>
       <dt>Köppen</dt><dd>${esc(cl.koppen)} (${esc(KOPPEN[cl.koppen] || '?')})</dd>
@@ -184,7 +187,7 @@ function soilBlock(soil) {
 
 function memberBlocks(id, meta) {
   const m = meta?.members?.[id];
-  if (!meta) return '<p class="note">No 3D terrain baked for this region yet.</p>';
+  if (!meta) return '<p class="note">Not available: the climate, terrain and soil figures are computed from a 3D terrain model, and this area does not have one.</p>';
   if (meta.flat) return `<p class="note">Satellite view: Sentinel-2 L2A, median of ${meta.imagery.n_used} cloud-free growing-season scenes (${esc(meta.imagery.date_range.replace('/', ' to '))}), about ${Math.round(meta.imagery.res_m)} m per pixel, centred on the area's approximate position. There is no official outline for this area, so there is no 3D terrain and no climate, slope or soil statistics.</p>`;
   if (!m || m.note) return `<p class="note">${escN(m?.note || 'No statistics for this appellation in this tile.')}</p>`;
   return climateBlock(m.climate) + terrainBlock(m.elevation_stats, meta) + soilBlock({ summary: m.soil_summary, legend: meta.soil.legend });
@@ -340,8 +343,6 @@ function contentBlocks(r, opt = {}) {
       ${hi.expert_note ? `<p class="note expert-only">${escN(hi.expert_note)}</p>` : ''}${srcList(hi.sources)}`);
   if (hl) out.push(`<h2>Highlights</h2><p>${(hl.styles || []).map(esc).join('; ')}</p>${hl.note ? `<p class="note">${escN(hl.note)}</p>` : ''}`);
   if (!out.length) return opt.official === false && (ot?.wine || ot?.link) ? '' : `<h2>The wine and the place</h2>${NO_TEXT}`;
-  const missing = r.completeness?.missing || [];
-  if (r.completeness?.expert_reviewed) out.push(`<p class="note">Reviewed by the lead wine authority on ${esc(r.completeness.reviewed_on)}. Still to add: ${missing.map(esc).join('; ')}.</p>`);
   return out.join('');
 }
 
@@ -375,7 +376,7 @@ function producerCard(p) {
     ${p.source ? `<br><span class="src">Listed by <a href="${esc(p.source.url)}" target="_blank" rel="noopener">${esc(p.source.publisher || p.source.title)}</a>${p.source.accessed ? `, checked ${esc(p.source.accessed)}` : ''}</span>` : ''}</li>`;
 }
 function winesBlock(w, gn, r) {
-  if (!w) return `<h2>Wines and producers</h2><p class="note">Wine styles and producers aren't added for this region yet. More regions are being added.</p>`;
+  if (!w) return `<h2>Wines and producers</h2><p class="note">Not available: the atlas has no official or reviewed source describing the wine styles and producers of this area.</p>`;
   const st = w.styles, pr = w.producers;
   const out = [];
   if (st?.list?.length) {
@@ -412,14 +413,14 @@ export async function regionSheet(id, meta) {
   return `<h1>${esc(name)}</h1>
     <p class="sub">${r.name.translit && localAlt(r.name.local, r.country) ? esc(r.name.local) + " · " : r.name.en && !sameName(r.name.en, name) ? esc(r.name.en) + ' · ' : ''}${esc(levelLabel(cl, r.country))} · <a class="link" href="#/c/${esc(r.country)}">${esc(c?.name || r.country)}</a>
       ${r.name.alt?.length ? '<br>Also: ' + r.name.alt.map(esc).join(', ') : ''}</p>
-    <div class="tags">${cl.register_id ? `<span class="tag">${esc(cl.register_id)}</span>` : ''}<span class="tag">${esc(statusLabel(cl.status))}</span>
+    <div class="tags">${cl.register_id ? `<span class="tag expert-only">${esc(cl.register_id)}</span>` : ''}<span class="tag">${esc(statusLabel(cl.status))}</span>
       ${cl.eu_protection_date ? `<span class="tag">EU protection ${esc(cl.eu_protection_date)}</span>` : ''}
       ${bk?.areas[id]?.bank ? `<span class="tag bank">${esc(bk.zones[bk.areas[id].bank].name)}</span>` : ''}
-      ${loc.boundary_source_tier === 'approx' && !loc.boundary_file ? '<span class="tag warn">approximate position, no boundary yet</span>' : loc.boundary_source_tier ? `<span class="tag ${loc.boundary_source_tier === 'official' ? '' : 'warn'}">boundary: ${esc(loc.boundary_source_tier.replace('_', ' '))}</span>` : '<span class="tag warn">no boundary yet</span>'}</div>
+      ${loc.boundary_source_tier === 'approx' && !loc.boundary_file ? '<span class="tag warn expert-only">approximate position: no official boundary</span>' : loc.boundary_source_tier ? `<span class="tag expert-only ${loc.boundary_source_tier === 'official' ? '' : 'warn'}">boundary: ${esc(loc.boundary_source_tier.replace('_', ' '))}</span>` : '<span class="tag warn expert-only">no official boundary</span>'}</div>
     ${r.political_note ? `<p class="note">${escN(r.political_note)}</p>` : ''}
     ${cl.status === 'unregulated' && cl.status_note ? `<p class="note">${escN(cl.status_note)}</p>` : ''}
-    ${loc.boundary_note ? `<p class="note">${escN(loc.boundary_note)}</p>` : ''}
-    ${loc.boundary_warning ? `<p class="flag">${esc(loc.boundary_warning)}</p>` : ''}
+    ${loc.boundary_note ? `<p class="note expert-only">${escN(loc.boundary_note)}</p>` : ''}
+    ${loc.boundary_warning ? `<p class="flag expert-only">${esc(loc.boundary_warning)}</p>` : ''}
     ${parent ? `<p>Part of ${regionButton(parent)}</p>` : ''}
     ${kids.length ? `<h2>Sub-regions</h2>${kids.map(k => regionButton(k)).join('')}` : ''}
     ${me?.bs?.length ? `<p>Wine basin: ${me.bs.map(b => esc(FR_BASINS[b] || b)).join(' and ')}</p><p class="note expert-only">Under the annex of Décret n° 2008-1359 (Journal officiel, 20 December 2008), placed from the départements and cantons the area covers.</p>` : ''}
@@ -428,7 +429,7 @@ export async function regionSheet(id, meta) {
     ${inner.length ? `<h2>Appellations within this area (${inner.length})</h2>${inner.map(k => regionButton(k)).join('')}
       <p class="note">Found by comparing the officially delimited areas; each is a separate appellation, not a legal sub-region.</p>` : ''}
     ${cl.climats?.length ? `<h2>Premier cru climats (${cl.climats.length})</h2><p>${cl.climats.map(x => x.region ? `<a class="link" href="#/r/${esc(x.region)}">${esc(x.name)}</a>` : esc(x.name)).join(', ')}</p>
-      <p class="note">Linked names have their own page with INAO's parcel boundary; the others are named in INAO's register but have no separate boundary here yet.</p>${srcList(cl.climats_sources)}` : ''}
+      <p class="note">Linked names have their own page with INAO's parcel boundary; the others are named in INAO's register but have no separate boundary in the atlas.</p>${srcList(cl.climats_sources)}` : ''}
     ${cl.tier_note ? `<p class="note expert-only">${escN(cl.tier_note)}</p>${cl.national_tier_source ? `<div class="expert-only">${srcList([cl.national_tier_source])}</div>` : ''}` : ''}
     ${cl.label_term ? `<p class="note">${escN(cl.label_term.note)}</p><div class="expert-only">${srcList(cl.label_term.sources)}</div>` : ''}
     ${cl.name_check ? `<p class="note expert-only">${esc(cl.name_check)}</p>${srcList([cl.name_check_source])}` : ''}
@@ -461,7 +462,7 @@ export async function regionSheet(id, meta) {
 function gapsBlock(gp) {
   if (!gp || !(gp.items?.length || gp.checks?.length)) return '';
   const li = x => `<li><b>${esc(x.what)}</b>${x.names?.length ? `: ${x.names.map(esc).join(', ')}` : ''}<br><span class="src">${esc(x.why)}</span></li>`;
-  return `<details class="fold gaps"><summary>Missing or unusual, and why (${(gp.items?.length || 0) + (gp.checks?.length || 0)})</summary>
+  return `<details class="fold gaps expert-only"><summary>About this page's data: what is not shown, and why (${(gp.items?.length || 0) + (gp.checks?.length || 0)})</summary>
     ${gp.items?.length ? `<ul class="list">${gp.items.map(li).join('')}</ul>` : ''}
     ${gp.checks?.length ? `<h3>Shown as the official source gives it</h3><ul class="list">${gp.checks.map(li).join('')}</ul>` : ''}
     <p class="note">Checked on ${esc(gp.checked)}. Nothing missing is filled in by guesswork.</p></details>`;
@@ -525,21 +526,21 @@ export async function grapeSheet(id) {
       ${o.pedigree_as_given ? `<dt>Pedigree as given</dt><dd>${esc(o.pedigree_as_given)}</dd>` : ''}
       ${o.breeder ? `<dt>Breeder</dt><dd>${esc(o.breeder)}</dd>` : ''}${o.year_crossed ? `<dt>Crossed</dt><dd>${o.year_crossed}</dd>` : ''}</dl>
     <h2>Synonyms (${syn.length})</h2>
-    <p class="note">From VIVC, not yet curated by the lead wine authority.</p>
+    <p class="note">Other names, as listed by the Vitis International Variety Catalogue (VIVC).</p>
     <p class="beginner-only">${syn.slice(0, 12).map(s => esc(titleCase(s.name))).join(', ')}${syn.length > 12 ? '…' : ''}</p>
     <p class="expert-only">${syn.map(s => esc(titleCase(s.name))).join(', ')}</p>
     ${conf.length ? `<p class="flag expert-only">Excluded from search (name of a different variety in VIVC): ${conf.map(s => esc(titleCase(s.name))).join(', ')}</p>` : ''}
     ${await familyLink(id).catch(() => '')}
     <h2>Where it grows (${g.regions.length} appellations permit it)</h2>
-    ${g.regions.length ? (await regionLinks(g.regions, o.country)) : '<p class="note">No appellation in the loaded registers lists this variety yet.</p>'}
+    ${g.regions.length ? (await regionLinks(g.regions, o.country)) : '<p class="note">No appellation in the atlas lists this variety among its permitted grapes.</p>'}
     <p class="note">From the permitted-variety lists of product specifications: EU PDOs (Candiago et al. 2022) and PGIs (main varieties in their eAmbrosia single documents), Georgia (National Wine Agency), Moldova (AGEPI) and Brazil (INPI Cadernos); premiers crus and other French named units take their appellation's list.</p>
     ${srcList(g.identity_sources)}`;
 }
 
-export function legendHTML(layers, meta) {
+export function legendHTML(layers, meta, id) {
   if (meta.flat) return '<b>Satellite view</b><div class="row">Sentinel-2, growing-season composite</div><div class="row">The name marks an approximate position; no official outline</div>';
   const ct = layers.contours ? contourRow(meta) : '';
-  return legendBase(layers, meta) + ct;
+  return legendBase(layers, meta, id) + ct;
 }
 /** Contour interval: the same rule as the terrain shader (fx.js), about 24 lines or fewer over the tile's relief. */
 function contourRow(meta) {
@@ -547,17 +548,33 @@ function contourRow(meta) {
   const step = [5, 10, 20, 25, 50, 100, 200, 250, 500].find(v => relief / v <= 24) || 1000;
   return `<div class="row"><i style="background:#3a2a18;height:2px"></i>Contours every ${step} m, bold every ${step * 5} m</div>`;
 }
-function legendBase(layers, meta) {
-  if (layers.soil) return '<b>Soil (SoilGrids WRB)</b>' + meta.soil.legend.map(l => `<div class="row"><i style="background:${esc(l.color)}"></i>${esc(l.class)}</div>`).join('');
+/** Soil key: only the classes found inside the open area, largest first, with their share and a plain name; classes the
+ *  map shows only outside the area are named after them, without a share. Shares: SoilGrids 2.0 most probable WRB group. */
+function soilLegend(meta, id) {
+  const col = Object.fromEntries(meta.soil.legend.map(l => [l.class, l.color]));
+  const m = meta.members?.[id] || Object.values(meta.members || {})[0];
+  const shares = (m?.soil_summary?.wrb_shares || []).filter(x => x.share_pct >= 0.5).sort((a, b) => b.share_pct - a.share_pct);
+  if (!shares.length) return '<b>Soil (SoilGrids WRB)</b>' + meta.soil.legend.map(l => `<div class="row"><i style="background:${esc(l.color)}"></i>${esc(l.class)}</div>`).join('');
+  const inside = new Set(shares.map(x => x.class));
+  const rest = meta.soil.legend.filter(l => !inside.has(l.class));
+  const pct = v => v >= 10 ? Math.round(v) : v.toFixed(1).replace(/\.0$/, '');
+  return `<b>Soil inside the area</b>` + shares.map(x => `<div class="row"><i style="background:${esc(col[x.class] || '#888')}"></i>
+      <span><b>${esc(x.class)}</b> ${pct(x.share_pct)}%<br><span class="src">${esc(wrbPlain(x.class))}</span></span></div>`).join('') +
+    (rest.length ? `<details class="lg-more"><summary>Outside the area (${rest.length})</summary>${rest.map(l => `<div class="row"><i style="background:${esc(l.color)}"></i>${esc(l.class)}</div>`).join('')}</details>` : '') +
+    '<div class="row src">SoilGrids 2.0, most likely soil group</div>';
+}
+const VY_SWATCH = '<i class="vy-sw"></i>';
+function legendBase(layers, meta, id) {
+  if (layers.soil) return soilLegend(meta, id);
   if (layers.slope) return '<b>Slope</b>' + SLOPE_STOPS.map(([d, c]) => `<div class="row"><i style="background:rgb(${c})"></i>${d}°+</div>`).join('');
   if (layers.aspect) return '<b>Aspect (facing)</b>' + Object.entries(ASPECT_COLS).map(([k, c]) => `<div class="row"><i style="background:rgb(${c})"></i>${k}</div>`).join('') +
     '<div class="row"><i style="background:rgb(200,200,200)"></i>flat (&lt;2°)</div>';
-  if (layers.vineyards && meta.files.vineyards) return '<div class="row"><i style="background:#c58be0"></i>Vineyards (OpenStreetMap)</div><div class="row"><i style="background:#f2c862"></i>Appellation boundary</div>';
+  if (layers.vineyards && meta.files.vineyards) return `<div class="row">${VY_SWATCH}Vineyards (OpenStreetMap)</div><div class="row"><i style="background:#f2c862"></i>Appellation boundary</div>`;
   return '<div class="row"><i style="background:#f2c862"></i>Appellation boundary</div>';
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v10-26';
+export const APP_VERSION = 'ta-v10-27';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]

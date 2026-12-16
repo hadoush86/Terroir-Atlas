@@ -17,16 +17,16 @@ EU_PUB = 'European Commission, DG AGRI (eAmbrosia)'
 SKIP_PRODUCERS = ('ar-',)  # Argentina first pass: names came from rating sheets, not a member list
 KEEP_SECOND = ('ar-valle-de-uco',)
 DROP = {'fr-madiran'}  # second-pass source site's publisher could not be confirmed as the appellation body  # second pass used Bodegas de Argentina's member list
-GENERIC = 'Our pick of well-known producers here; each one is named on the official source shown under it.'
+GENERIC = 'A selection of well-known producers; each one is named on the official source shown under it.'
 SELECTION = {  # where the source does not itself tie the producer to this region
-    'za-': 'Wines of South Africa lists its members nationally, so placing these producers in this region is our own choice. Each one is on that list.',
-    'ge-': "Georgia's National Wine Agency confirms each of these is a registered wine company; that they make this appellation's wine is our own choice.",
-    'fr-chateau-chalon': "The Jura wine council's directory covers all Jura appellations; choosing these estates for Château-Chalon is our own choice.",
-    'fr-cote-rotie': "The appellation's own producer list gives surnames only; the full estate names are ours.",
+    'za-': 'Wines of South Africa lists its members nationally, not by region, so that list does not confirm that each producer is in this region. Each one is on that list.',
+    'ge-': "Georgia's National Wine Agency confirms each of these is a registered wine company; it does not confirm that each one makes this appellation's wine.",
+    'fr-chateau-chalon': "The Jura wine council's directory covers all Jura appellations; it does not confirm that each estate makes Château-Chalon.",
+    'fr-cote-rotie': "The appellation's own producer list gives surnames only; the full estate names shown here are not from that list.",
     'fr-bordeaux': 'The five red first growths of the 1855 classification, as Bordeaux-wide benchmarks. They also appear under their own communes.',
     'cl-': 'Named on Wines of Chile\'s official Wine Regions Map for this valley.',
 }
-WIDER = 'Each one is named on the official source shown under it, but that source covers a wider area than this region, so placing them here is our own choice.'
+WIDER = 'Each one is named on the official source shown under it, but that source covers a wider area than this region, so it does not confirm that each producer is in this region.'
 COLOUR_SUFFIX = re.compile(r'\s+(B|N|G|Rs|Gr|RG|Rg|b|n|g)\.?$')
 NO_LINK = {'findling', 'nerello cappuccio', 'senator'}  # VIVC synonyms we could not confirm for these names
 KINDS = {'still', 'sparkling', 'semi-sparkling', 'fortified', 'sweet', 'dried-grape', 'late-harvest', 'noble-rot', 'flor', 'oxidative'}

@@ -88,21 +88,23 @@ function sheetTitle() {
 }
 async function renderHero() {
   await data();
-  const w = where();
+  let w = where();
+  // a link to a country or area that does not exist shows the not-found page, never the last place's title
+  if ((w.kind === 'c' && !CN.get(w.id)) || (w.kind === 'r' && !BY.get(w.id))) w = { kind: 'page', id: '#/404' };
   let html = '', key = '';
   place = null;
   if (w.kind === 'globe') {
     key = 'globe';
     html = eyebrow([['Terroir Atlas']]) + `<h2>The world of wine</h2><p class="sub">${CN.size} countries, ${fmt(REG.length)} wine areas, ${fmt([...TILED.values()].reduce((s, l) => s + l.length, 0))} in 3D</p>`;
   } else if (w.kind === 'c') {
-    const c = CN.get(w.id); if (!c) return;
+    const c = CN.get(w.id);
     key = 'c' + w.id;
     const n = REG.filter(r => r.c === w.id).length, n3 = (TILED.get(w.id) || []).length;
     const xy = centre(w.id); if (xy) place = { iso: w.id, lon: xy[0], lat: xy[1], name: c.name };
     html = eyebrow([['Terroir Atlas', '#/'], ...(localAlt(c.local, w.id) && c.local !== c.name ? [[c.local]] : [])]) + `<h2>${esc(c.name)}</h2>
       <p class="sub">${fmt(n)} wine area${n === 1 ? '' : 's'}${n3 ? `, ${fmt(n3)} in 3D` : ''}</p>${place ? '<p class="lt"></p>' : ''}`;
   } else if (w.kind === 'r') {
-    const r = BY.get(w.id); if (!r) return;
+    const r = BY.get(w.id);
     key = 'r' + w.id;
     const chain = []; for (let p = BY.get(r.parent); p && chain.length < 3; p = BY.get(p.parent)) chain.unshift([nameOf(p), `#/r/${p.id}`]);
     const c = CN.get(r.c);
@@ -112,7 +114,7 @@ async function renderHero() {
   } else {
     const t = sheetTitle() || document.title.replace(/ · Terroir Atlas$/, '');
     key = 'p' + w.id + t;
-    const kind = w.kind === 'g' ? 'Grape' : w.id === '#/fav' ? 'Your list' : w.id === '#/f' ? 'Find' : w.id === '#/x' ? 'Side by side' : w.id === '#/help' ? 'Guide' : '';
+    const kind = w.kind === 'g' ? 'Grape' : w.id === '#/fav' ? 'Your list' : w.id === '#/f' ? 'Find' : w.id === '#/x' ? 'Side by side' : w.id === '#/help' ? 'Guide' : w.id === '#/404' ? 'Not found' : '';
     html = eyebrow([['Terroir Atlas', '#/'], ...(kind ? [[kind]] : [])]) + `<h2>${esc(t || 'Terroir Atlas')}</h2>`;
   }
   if (key !== heroKey) {
@@ -167,7 +169,7 @@ function item(o) {
   const src = o.src || thumb(o.img);
   const fb = o.fb && o.fb !== src ? ` data-fb="${esc(o.fb)}"` : '';
   const img = src ? `<img src="${src}"${fb} alt="" loading="lazy" decoding="async">` : `<i class="ph" aria-hidden="true">${esc((o.label || '?').trim()[0] || '?')}</i>`;
-  return `<a href="${o.href}"${o.cur ? ' aria-current="page"' : ''} class="${o.ov ? 'ov' : ''}" title="${esc(o.title || o.label)}">${img}${o.n ? `<i class="n" aria-label="${o.n} areas">${o.n}</i>` : ''}<span>${esc(o.label)}</span></a>`;
+  return `<a href="${o.href}"${o.cur ? ' aria-current="page"' : ''} class="${o.ov ? 'ov' : ''}" title="${esc(o.title || o.label)}">${img}${o.n ? `<i class="n" aria-label="${o.n} area${o.n === 1 ? '' : 's'}">${o.n}</i>` : ''}<span>${esc(o.label)}</span></a>`;
 }
 const regItem = (r, cur) => item({ href: `#/r/${r.id}`, src: pic(r), fb: cImg(r.c), label: nameOf(r), cur, n: kidsN(r) || 0, ov: kidsN(r) > 0, title: `${nameOf(r)}, ${lvlName(r.lvl, r.c)}` });
 function renderPlaces(w) {

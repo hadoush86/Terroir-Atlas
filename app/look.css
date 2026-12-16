@@ -18,14 +18,14 @@
 :root {
   --serif: "Cormorant Garamond", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
   --sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, "Segoe UI", Roboto, sans-serif;
-  --ink-hero: #fbf6ec; --ink-dim: rgba(244, 236, 222, .74); --hero-shadow: 0 1px 10px rgba(0, 0, 0, .55), 0 0 2px rgba(0, 0, 0, .35);
+  --ink-hero: #fbf6ec; --ink-dim: rgba(244, 236, 222, .9); --hero-shadow: 0 1px 10px rgba(0, 0, 0, .55), 0 0 2px rgba(0, 0, 0, .35);
   --scrim-top: rgba(6, 6, 10, .74);
   --rim: rgba(255, 246, 228, .7); --rim-dim: rgba(255, 246, 228, .06);
   --pane-gl: linear-gradient(160deg, rgba(255, 248, 235, .16), rgba(255, 248, 235, .04) 42%, rgba(255, 248, 235, .02) 60%, rgba(255, 248, 235, .08)), rgba(16, 14, 19, .64);
   --dock-b: 12px; --hero-b: 150px; --rail-w: 52px;
 }
 :root[data-theme="light"] {
-  --ink-hero: #1d1915; --ink-dim: rgba(40, 32, 24, .72); --hero-shadow: 0 0 12px rgba(250, 247, 240, .9), 0 0 2px rgba(250, 247, 240, .9);
+  --ink-hero: #1d1915; --ink-dim: rgba(40, 32, 24, .88); --hero-shadow: 0 0 12px rgba(250, 247, 240, .9), 0 0 2px rgba(250, 247, 240, .9);
   --scrim-top: rgba(244, 240, 233, .82);
   --rim: rgba(255, 255, 255, .95); --rim-dim: rgba(255, 255, 255, .2);
   --pane-gl: linear-gradient(160deg, rgba(255, 255, 255, .72), rgba(255, 255, 255, .42) 45%, rgba(255, 255, 255, .55)), rgba(250, 247, 241, .4);

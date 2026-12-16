@@ -50,9 +50,9 @@ function applyLight(force) {
 function setPalette(p, dir) {
   const { hemi, sun, st } = ctx;
   // at eye level much of the land faces away from the sun, so the sky's fill light is lifted a little while the view is open
-  hemi.color.setHex(p.sky); hemi.groundColor.setHex(p.gnd); hemi.intensity = p.hemiI * (on ? 1.35 : 1);
+  hemi.color.setHex(p.sky); hemi.groundColor.setHex(p.gnd); hemi.intensity = p.hemiI * (on ? 1.6 : 1);
   sun.color.setHex(p.sun); sun.intensity = p.sunI; sun.position.copy(dir);
-  RR().toneMappingExposure = p.exp * (on ? 1.12 : 1);
+  RR().toneMappingExposure = p.exp * (on ? 1.3 : 1);
   const u = st.sky.material.uniforms;
   u.uZ.value.setHex(p.zenith); u.uH.value.setHex(p.horizon); u.uG.value.setHex(p.glow); u.uF.value.setHex(p.floor); u.uSun.value.copy(dir); u.uStars.value = p.stars || 0;
   ctx.horizon = p.horizon; ctx.floorNow = p.floor;
@@ -105,6 +105,7 @@ export function enter() {
   const c = controls();
   saveView = { pos: cam.position.clone(), tgt: c.target.clone(), minP: c.minPolarAngle, maxP: c.maxPolarAngle, pan: c.enablePan, minD: c.minDistance, maxD: c.maxDistance };
   on = true; lastTouch = performance.now();
+  opts.onEnter?.();
   document.body.classList.add('immersive'); ui.root.hidden = false;
   S.live ? applyLight(true) : fog();
   Object.assign(c, { minPolarAngle: 0, maxPolarAngle: PI * 0.49, minDistance: 0, maxDistance: Infinity, enablePan: false });
@@ -128,7 +129,7 @@ export function exit(quiet) {
     Object.assign(c, { minPolarAngle: saveView.minP, maxPolarAngle: saveView.maxP, enablePan: saveView.pan, minDistance: saveView.minD, maxDistance: saveView.maxD });
     if (!quiet) opts.fly(saveView.pos, saveView.tgt, reducedMotion() ? 1 : 1000);
   }
-  saveView = null; opts.onChange?.();
+  saveView = null; opts.onExit?.(); opts.onChange?.();
 }
 /** main.js: a region opened, or closed (null). */
 export function setRegion(c) {

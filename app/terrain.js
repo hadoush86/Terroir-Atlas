@@ -82,6 +82,8 @@ export class TerrainTile {
 
   /** Compose the colour texture for the current layers (imagery + overlays + outside-dimming + outline). */
   compose(layers) {
+    // {natural: true}: the land as it looks, for the Window view: imagery only, nothing outside the area dimmed
+    const natural = !!layers.natural;
     const cw = this.img.naturalWidth, ch = this.img.naturalHeight;
     const c = this.canvas || (this.canvas = Object.assign(document.createElement('canvas'), { width: cw, height: ch }));
     const g = c.getContext('2d', { willReadFrequently: true });
@@ -94,6 +96,7 @@ export class TerrainTile {
     const ramp = s => { let i = 0; while (i < SLOPE_STOPS.length - 1 && s > SLOPE_STOPS[i + 1][0]) i++;
       const [a, ca] = SLOPE_STOPS[i], [b, cb] = SLOPE_STOPS[Math.min(i + 1, SLOPE_STOPS.length - 1)]; const t = b > a ? Math.min(1, (s - a) / (b - a)) : 0;
       return ca.map((v, k) => v + (cb[k] - v) * t); };
+    if (natural) { g.putImageData(out, 0, 0); if (!this.colorTex) { this.colorTex = new THREE.CanvasTexture(c); this.colorTex.colorSpace = THREE.SRGBColorSpace; } this.colorTex.needsUpdate = true; return; }
     for (let y = 0; y < ch; y++) for (let x = 0; x < cw; x++) {
       const k = (y * cw + x) * 4;
       const inside = mk[k] > 127;
@@ -104,7 +107,11 @@ export class TerrainTile {
         else { const a = this.aspect[gi]; col = a === 255 ? [200, 200, 200] : ASPECT_COLS[ASPECTS[a]]; }
         d[k] = d[k] * 0.35 + col[0] * 0.65; d[k + 1] = d[k + 1] * 0.35 + col[1] * 0.65; d[k + 2] = d[k + 2] * 0.35 + col[2] * 0.65;
       }
-      if (layers.vineyards && vy && vy[k] > 127) { d[k] = d[k] * 0.5 + 197 * 0.5; d[k + 1] = d[k + 1] * 0.5 + 139 * 0.5; d[k + 2] = d[k + 2] * 0.5 + 224 * 0.5; }
+      // vineyards: a pale cream wash with fine diagonal stripes, a pattern no soil class uses (it was a purple close to Luvisols)
+      if (layers.vineyards && vy && vy[k] > 127) {
+        const st = (x + y) % 5 < 2 ? 0.62 : 0.38;
+        d[k] = d[k] * (1 - st) + 255 * st; d[k + 1] = d[k + 1] * (1 - st) + 246 * st; d[k + 2] = d[k + 2] * (1 - st) + 214 * st;
+      }
       // outside the appellation: darker and partly desaturated, so the area itself stands out (the border is a vector line, fx.js)
       if (!inside) { const l = (d[k] * 0.3 + d[k + 1] * 0.59 + d[k + 2] * 0.11); d[k] = (d[k] * 0.65 + l * 0.35) * 0.68; d[k + 1] = (d[k + 1] * 0.65 + l * 0.35) * 0.69; d[k + 2] = (d[k + 2] * 0.65 + l * 0.35) * 0.72; }
     }

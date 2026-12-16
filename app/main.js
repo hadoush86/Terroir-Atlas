@@ -6,7 +6,7 @@ import { TileLRU } from './terrain.js';
 import * as Search from './search.js';
 import { countrySheet, regionSheet, grapeSheet, legendHTML, aboutHTML, APP_VERSION, regionLinks } from './panel.js';
 import * as Somm from './somm.js';
-import { getJSON, esc, makeUTM, reducedMotion, tileBase, rname, localAlt, lvlName } from './util.js';
+import { getJSON, esc, makeUTM, reducedMotion, tileBase, rname, localAlt, lvlName, norm, fmt } from './util.js';
 import { themePref, setTheme, onTheme, sceneBg } from './theme.js';
 import { maybeTour, startTour, guideHTML } from './guide.js';
 import * as X from './explore.js';
@@ -18,7 +18,16 @@ import * as Win from './immersive.js';
 
 const $ = s => document.querySelector(s);
 const app = $('#app'), canvas = $('#gl'), sheetBody = $('#sheet-body'), statusEl = $('#status');
-const state = { level: 'globe', country: null, region: null, study: false, layers: { soil: false, vineyards: true, slope: false, aspect: false, contours: false },
+// the layers a region opens with; every new region, every return from the 3D study and every close of the Window view
+// starts from these again, so nothing chosen for one view carries into the next
+const LAYERS0 = { soil: false, vineyards: true, slope: false, aspect: false, contours: false };
+const COLOUR_LAYERS = ['soil', 'vineyards', 'slope', 'aspect']; // one colour layer at a time; contours go over any of them
+function resetLayers() {
+  Object.assign(state.layers, LAYERS0);
+  document.querySelectorAll('[data-layer]').forEach(x => x.setAttribute('aria-pressed', String(!!state.layers[x.dataset.layer])));
+  if (state.tile) { state.tile.compose(state.layers); updateLegend(); requestRender(); }
+}
+const state = { level: 'globe', country: null, region: null, study: false, layers: { ...LAYERS0 },
   tile: null, terrainScene: null, labels: [], dirty: true, anim: null, paused: false, tool: null, prof: [] };
 
 // ---------------------------------------------------------------- renderer, camera, controls
@@ -302,21 +311,40 @@ async function wineBox(iso) {
 }
 
 async function showCountry(iso) {
+  const cname = (await getJSON('data/web/countries.json')).find(c => c.iso === iso)?.name;
+  if (!cname) return notFound(`No wine country with the code “${iso}”`);
   Win.setRegion(null); exitStudy();
   endProfile();
   state.level = 'country'; state.country = iso; state.region = null; dropTerrain();
   app.className = app.className.replace(/level-\w+/, 'level-country');
   $('#toolbar').hidden = true; $('#legend').hidden = true; clearLabels();
-  M.select({ country: iso });
-  const cname = (await getJSON('data/web/countries.json')).find(c => c.iso === iso)?.name;
+  const own = (await getJSON('data/web/regions.json')).filter(r => r.c === iso);
+  M.select({ country: iso, labelAll: own.length <= 25 ? own.map(r => r.id) : null });
   setSheet(await countrySheet(iso), cname, ['c', iso, cname]);
-  const bb = await wineBox(iso);
-  if (bb) await M.toCountry(bb);
   if (state.country !== iso) return;
+  // pins and crumbs belong to this country at once, not after the flight (Lebanon's pins stayed on France)
   const regs = (await getJSON('data/web/regions.json')).filter(r => r.c === iso && r.xy);
   setPins(regs.slice(0, 200).map(r => ({ id: r.id, label: `${rname(r)}, ${lvlName(r.lvl, r.c)}` })));
-  crumbs([[cname || iso, `#/c/${iso}`]]);
+  crumbs([[cname, `#/c/${iso}`]]);
+  const bb = await wineBox(iso);
+  if (bb) await M.toCountry(bb);
 }
+
+/** A link that leads nowhere (a mistyped or retired address): say so plainly and offer the way home and the search. */
+function notFound(what) {
+  endProfile(); leaveTerrain(); Win.setRegion(null); exitStudy();
+  state.level = 'globe'; state.country = null; state.region = null; dropTerrain();
+  app.className = app.className.replace(/level-\w+/, 'level-globe');
+  M.select({}); $('#toolbar').hidden = true; $('#legend').hidden = true; clearLabels(); setPins([]);
+  setSheet(`<h1>Page not found</h1>
+    <p>${esc(what || 'This address does not lead to a page in the atlas')}. The link may be mistyped, or the page may have moved.</p>
+    <p><a class="rowbtn" href="#/" style="text-decoration:none"><b>Go to the world map</b> ›</a></p>
+    <p><button type="button" class="rowbtn" id="nf-search"><b>Search the atlas</b> ›</button></p>`, 'Page not found');
+  $('#nf-search')?.addEventListener('click', () => $('#q').focus());
+  sheet.classList.remove('expanded', 'collapsed');
+  crumbs([['Not found', location.hash]]);
+}
+const KNOWN_PAGES = new Set(['#/', '#', '', '#/help', '#/fav', '#/fam', '#/f', '#/x']);
 
 async function countryName(iso) { return (await getJSON('data/web/countries.json')).find(c => c.iso === iso)?.name || iso; }
 async function showRegion(id) {
@@ -324,7 +352,7 @@ async function showRegion(id) {
   Win.setRegion(null); exitStudy();
   const regs = await getJSON('data/web/regions.json');
   const r = regs.find(x => x.id === id);
-  if (!r) return showGlobe();
+  if (!r) return notFound(`No wine area called “${id}”`);
   const cn = await countryName(r.c);
   state.region = id; state.country = r.c; dropTerrain();
   // one map for every area: framed, tilted over the real relief, its border lit, its sub-areas outlined
@@ -335,7 +363,8 @@ async function showRegion(id) {
   $('#btn-up').textContent = `‹ ${cn}`; $('#btn-up').setAttribute('aria-label', `Back to ${cn}`);
   $('#btn-up').onclick = () => { location.hash = `#/c/${r.c}`; };
   // the baked 3D block (soil, slope, aspect, contours, profile and the Window view) where there is one
-  const st = $('#btn-study'); st.hidden = !r.tile || !renderer; st.setAttribute('aria-pressed', 'false');
+  resetLayers();
+  const st = $('#btn-study'); st.hidden = !r.tile || !renderer; st.removeAttribute('aria-pressed');
   $('#btn-window').hidden = !r.tile || !renderer;
   $('#legend').hidden = true; clearLabels();
   const meta = r.tile ? getJSON((await tileBase(r.tile)) + 'meta.json').catch(() => null) : Promise.resolve(null);
@@ -366,7 +395,8 @@ async function enterStudy() {
   await buildTerrainScene(tile, r, regs);
   if (fade) requestAnimationFrame(() => canvas.classList.remove('fade'));
   const tb = $('#toolbar'); tb.classList.remove('map'); tb.classList.toggle('flat', !!tile.flat);
-  $('#btn-study').setAttribute('aria-pressed', 'true'); $('#btn-study').textContent = 'Map';
+  // a plain button that leaves the study (not a pressed toggle: it read as "Map" switched on beside Soil and Vineyards)
+  $('#btn-study').removeAttribute('aria-pressed'); $('#btn-study').textContent = '‹ Back to map';
   $('#exag').textContent = `Vertical ×${tile.meta.exaggeration}`;
   $('#exag').setAttribute('aria-label', `Vertical exaggeration ${tile.meta.exaggeration} times`);
   updateLegend();
@@ -380,7 +410,9 @@ function exitStudy() {
   state.study = false; dropTerrain(); clearLabels();
   app.classList.remove('study');
   const tb = $('#toolbar'); tb.classList.add('map'); tb.classList.remove('flat');
-  const st = $('#btn-study'); st.setAttribute('aria-pressed', 'false'); st.textContent = '3D study';
+  const st = $('#btn-study'); st.removeAttribute('aria-pressed'); st.textContent = '3D study';
+  Object.assign(state.layers, LAYERS0);
+  document.querySelectorAll('[data-layer]').forEach(x => x.setAttribute('aria-pressed', String(!!state.layers[x.dataset.layer])));
   $('#legend').hidden = true;
   M.resize();
 }
@@ -491,7 +523,7 @@ function setPins(list) {
 // ---------------------------------------------------------------- layers
 function updateLegend() {
   if (!state.tile) return;
-  $('#legend').innerHTML = legendHTML(state.layers, state.tile.meta);
+  $('#legend').innerHTML = legendHTML(state.layers, state.tile.meta, state.region);
   $('#legend').hidden = false;
 }
 $('#toolbar').addEventListener('click', e => {
@@ -504,8 +536,7 @@ $('#toolbar').addEventListener('click', e => {
     const u = state.tile.mesh?.material.userData.u; if (u) u.uContour.value = on ? 1 : 0;
     updateLegend(); requestRender(); return;
   }
-  if (k === 'slope' && on) state.layers.aspect = false;
-  if (k === 'aspect' && on) state.layers.slope = false;
+  if (on) for (const o of COLOUR_LAYERS) if (o !== k) state.layers[o] = false;
   state.layers[k] = on;
   document.querySelectorAll('[data-layer]').forEach(x => x.setAttribute('aria-pressed', String(!!state.layers[x.dataset.layer])));
   statusEl.textContent = 'Updating…';
@@ -652,12 +683,21 @@ let qTimer = 0;
 q.addEventListener('input', () => { clearTimeout(qTimer); qTimer = setTimeout(runSearch, 120); });
 async function runSearch() {
   await Search.load();
-  current = Search.query(q.value);
+  const asked = q.value;
+  const res = await Search.withRelated(Search.query(asked));
+  if (q.value !== asked) return; // typed on meanwhile
+  current = res;
   sel = -1;
+  const KIND = { country: 'Country', region: 'Wine area', grape: 'Grape' };
   results.innerHTML = current.map((r, i) => `<li role="option" id="opt-${i}" aria-selected="false" data-i="${i}">
-      <span class="k">${r.k}${r.via ? ' · matched “' + esc(r.via) + '”' : ''}</span><span class="t">${esc(r.t)}</span><span class="s">${esc(r.s)}</span></li>`).join('')
+      <span class="k">${KIND[r.k] || r.k}${r.why ? ` · <span class="why">${esc(r.why)}</span>` : ''}</span><span class="t">${esc(r.t)}</span><span class="s">${esc(r.s)}</span></li>`).join('')
     || (q.value.trim().length > 1 ? '<li role="option" aria-disabled="true"><span class="s">No match</span></li>' : '');
   results.hidden = !results.innerHTML; q.setAttribute('aria-expanded', String(!results.hidden));
+}
+function clearSearch() {
+  clearTimeout(qTimer); qTimer = 0;
+  q.value = ''; current = []; sel = -1; results.innerHTML = ''; results.hidden = true;
+  q.setAttribute('aria-expanded', 'false'); q.removeAttribute('aria-activedescendant');
 }
 function choose(i) {
   const r = current[i]; if (!r) return;
@@ -672,7 +712,11 @@ q.addEventListener('keydown', e => {
     e.preventDefault(); sel = Math.max(0, Math.min(current.length - 1, sel + (e.key === 'ArrowDown' ? 1 : -1)));
     results.querySelectorAll('li').forEach((li, i) => li.setAttribute('aria-selected', String(i === sel)));
     q.setAttribute('aria-activedescendant', `opt-${sel}`);
-  } else if (e.key === 'Enter') { if (qTimer) { clearTimeout(qTimer); runSearch().then(() => choose(sel >= 0 ? sel : 0)); } else choose(sel >= 0 ? sel : 0); }
+  } else if (e.key === 'Enter') {
+    // Enter opens the highlighted result, or the top one: always for the text as typed now, never a stale list
+    e.preventDefault(); const pick = sel;
+    clearTimeout(qTimer); qTimer = 0; runSearch().then(() => choose(pick >= 0 ? pick : 0));
+  }
   else if (e.key === 'Escape') { results.hidden = true; q.setAttribute('aria-expanded', 'false'); }
 });
 document.addEventListener('click', e => { if (!e.target.closest('#search')) { results.hidden = true; q.setAttribute('aria-expanded', 'false'); } });
@@ -734,6 +778,15 @@ function compareBtn(id) {
   return `<div class="cmp-bar"><button class="chip sm" data-compare="${esc(id)}" aria-pressed="${on}">${on ? '✓ In compare' : '+ Compare'}</button>
     ${X.compareList().length >= 2 ? '<a class="link" href="#/x">Open compare</a>' : ''}</div>`;
 }
+// a find box over a long list (France has 1,356 areas): hides the rows that do not contain what is typed
+sheetBody.addEventListener('input', e => {
+  const f = e.target.closest('[data-find]'); if (!f) return;
+  const list = sheetBody.querySelector(f.dataset.find); if (!list) return;
+  const n = norm(f.value.trim()); let shown = 0;
+  for (const b of list.children) { const hit = !n || norm(b.textContent).includes(n); b.hidden = !hit; if (hit) shown++; }
+  const out = sheetBody.querySelector('[data-find-count]');
+  if (out) { out.hidden = !n; out.textContent = shown ? `${fmt(shown)} region${shown === 1 ? '' : 's'} match “${f.value.trim()}”.` : `No region matches “${f.value.trim()}”.`; }
+});
 sheetBody.addEventListener('click', e => {
   const c = e.target.closest('[data-compare]');
   if (c) { X.toggleCompare(c.dataset.compare); c.parentElement.outerHTML = compareBtn(c.dataset.compare); return; }
@@ -747,9 +800,9 @@ async function renderFilter() {
   $('#f-badge').hidden = !n; $('#f-badge').textContent = n || '';
   if (location.hash !== '#/f') return;
   const y = sheetBody.scrollTop;
-  setSheet(`${X.compareList().length ? `<p><a class="link" href="#/x">Compare ${X.compareList().length} saved region(s)</a></p>` : ''}<p><a class="link" href="#/fam">Grape families: Muscat, Malvasia, Pinot and more</a></p>` + await X.filterSheet(), 'Filter');
+  setSheet(`${X.compareList().length ? `<p><a class="link" href="#/x">Compare: ${X.compareList().length} region${X.compareList().length === 1 ? '' : 's'} chosen</a></p>` : ''}<p><a class="link" href="#/fam">Grape families: Muscat, Malvasia, Pinot and more</a></p>` + await X.filterSheet(), 'Filter');
   sheetBody.scrollTop = y;
-  X.bindFilter(sheetBody, grapes, renderFilter);
+  X.bindFilter(sheetBody, grapes, renderFilter, facets);
 }
 $('#btn-filter').addEventListener('click', () => { location.hash = location.hash === '#/f' ? '#/' : '#/f'; });
 
@@ -778,6 +831,7 @@ let routeSeq = 0;
 async function route() {
   const h = location.hash || '#/', seq = ++routeSeq;
   stampHistory(); clearStatus(); cancelEntry();
+  clearSearch(); setPins([]); // nothing from the last page (a typed query, its pins) is carried to the next
   if (h !== '#/' && h !== '#') intro = false;
   const [, kind, id] = h.match(/^#\/(c|r|g)\/(.+)$/) || [];
   try {
@@ -840,7 +894,8 @@ async function route() {
       setSheet(gh, gname, ['g', g, gname]);
       sheet.classList.remove('expanded', 'collapsed'); // phones: pages open at half height (audit item 13)
       crumbs([['Grapes', '#/f'], [gname, h]]);
-    } else await showGlobe();
+    } else if (KNOWN_PAGES.has(h)) await showGlobe();
+    else notFound();
   } catch (e) {
     console.error('Route failed', h, e);
     if (seq === routeSeq) showError('Sorry, this page did not load. Check your connection and try again.');
@@ -877,6 +932,10 @@ $('#map').addEventListener('keydown', e => {
   }
   if (renderer) Win.init({ renderer: () => renderer, camera, controls: () => controls, canvas, fly: (p, t, ms) => fly(p, t, ms, true),
     onChange: () => { frameVisible(); requestRender(); },
+    // the Window view shows the land as it looks (satellite imagery, no map colours, the rest of the land not dimmed);
+    // closing it brings the study back with its opening layers
+    onEnter: () => { if (state.tile) { state.tile.compose({ natural: true }); requestRender(); } },
+    onExit: () => resetLayers(),
     onUnfold: () => { if (state.level === 'region' && state.land && !reducedMotion()) { FX.rise(state.land, 1100); requestRender(); } } });
   // the Window view starts from the region's 3D study block
   $('#btn-window').addEventListener('click', async () => { if (state.study || await enterStudy()) Win.enter(); });

@@ -1,6 +1,6 @@
 // Phase 5 tools: filter sheet (grape, skin colour, category, soil, GDD band, altitude, classification, Old/New World),
 // compare view (2-3 regions) and the elevation-profile chart. Facets come from data/web/facets.json (build_web.py):
-// climate, soil and altitude exist only where a terrain tile has been baked; nothing is estimated for the rest.
+// climate, soil and altitude exist only for regions with a terrain model; nothing is estimated for the rest.
 import { getJSON, esc, norm, fmt, rname } from './util.js';
 import { sommData, cmpShares, cmpLadder, cmpTaste } from './somm.js';
 
@@ -72,17 +72,24 @@ export async function filterSheet() {
   const vals = k => { const s = new Map(); for (const x of Object.values(facets)) for (const v of [].concat(x[k] ?? [])) s.set(v, (s.get(v) || 0) + 1); return [...s].sort((a, b) => b[1] - a[1]); };
   const { ids, nodata } = match(facets);
   const name = Object.fromEntries(regs.map(r => [r.id, r]));
+  const cn = Object.fromEntries((await getJSON('data/web/countries.json')).map(c => [c.iso, c.name]));
   const list = [...ids].map(id => name[id]).filter(Boolean).sort((a, b) => (rname(a)).localeCompare(rname(b)));
   const gname = filter.grape ? grapes[filter.grape]?.[0] : '';
   const g = filter.gdd || [850, 2700], a = filter.alt || [0, 1500];
-  const withGrapes = Object.entries(grapes).filter(([, v]) => v[2] > 0).sort((x, y) => y[1][2] - x[1][2]);
+    const total = Object.keys(facets).length;
   return `<h1>Filter regions</h1>
-  <p class="sub" id="f-count" aria-live="polite"><b>${fmt(ids.size)}</b> of ${fmt(Object.keys(facets).length)} regions match${activeCount() ? '' : ' (no filter set)'}.
-   ${nodata ? `${fmt(nodata)} more have no baked climate, soil or altitude data yet and are left out, not guessed.` : ''}</p>
+  <p class="note">Results update as soon as you change a choice.</p>
+  <dl class="fcounts" id="f-count" aria-live="polite">
+    <div><dt>Matching</dt><dd>${activeCount() ? fmt(ids.size) : 'All'}</dd></div>
+    <div><dt>Regions in the atlas</dt><dd>${fmt(total)}</dd></div>
+    ${nodata ? `<div><dt>Left out: no climate, soil or altitude data</dt><dd>${fmt(nodata)}</dd></div>` : ''}
+    <div><dt>Filters on</dt><dd>${activeCount() || 'None'}</dd></div></dl>
   <form id="filters" class="filters" onsubmit="return false">
-    <label>Grape (permitted by the rules)
-      <input id="f-grape" list="f-grapes" value="${esc(gname)}" placeholder="e.g. Nebbiolo, Furmint, Cannonau" autocomplete="off">
-      <datalist id="f-grapes">${withGrapes.map(([id, v]) => `<option value="${esc(v[0])}" data-id="${esc(id)}">${v[2]} regions</option>`).join('')}</datalist></label>
+    <label for="f-grape">Grape (permitted by the rules)</label>
+      <input id="f-grape" value="${esc(gname)}" placeholder="Type a grape, e.g. Nebbiolo" autocomplete="off" autocapitalize="off" spellcheck="false"
+        role="combobox" aria-autocomplete="list" aria-controls="f-sugg" aria-expanded="false">
+      <ul id="f-sugg" class="fsugg" role="listbox" aria-label="Matching grapes" hidden></ul>
+      <p class="note" id="f-grape-hint" hidden></p>
     <label>Permitted grape skin colour <select id="f-skin">${opts([['white', 'White (blanc)'], ['black', 'Black (noir)'], ['grey/pink', 'Grey or pink (gris, rose)']], filter.skin)}</select></label>
     <label>Product category (EU) <select id="f-cat">${opts(vals('cat').map(([v, n]) => [v, `${v} (${n})`]), filter.cat)}</select></label>
     <label>Classification <select id="f-lvl">${opts(vals('lvl').map(([v, n]) => [v, `${v} (${n})`]), filter.lvl)}</select></label>
@@ -100,22 +107,51 @@ export async function filterSheet() {
   </form>
   <p class="note">Grape lists come from the EU product specifications (1,066 regions so far). Climate is TerraClimate 1991–2020,
    soil is SoilGrids 2.0, altitude is the Copernicus DEM over mapped vineyard parcels (or the whole area where none are mapped).
-   These exist only where terrain has been baked. GDD uses the monthly method: months with a mean below 10 °C count as zero, so cool regions whose spring and autumn means sit near 10 °C (for example Central Otago) read clearly lower than published daily-data GDD, and may fall below Winkler Ia.</p>
-  <h2>Matching regions${list.length > 150 ? ' (first 150)' : ''}</h2>
+   These figures exist for the regions with a 3D terrain model; the others are left out of those three filters rather than guessed. GDD uses the monthly method: months with a mean below 10 °C count as zero, so cool regions whose spring and autumn means sit near 10 °C (for example Central Otago) read clearly lower than published daily-data GDD, and may fall below Winkler Ia.</p>
+  <div id="f-results"><h2>Matching regions${list.length > 150 ? ` (first 150 of ${fmt(list.length)})` : ''}</h2>
   ${list.slice(0, 150).map(r => { const x = facets[r.id]; return `<button class="rowbtn" data-go="#/r/${esc(r.id)}">${esc(rname(r))}
-     <span class="src">${esc(r.c)} · ${esc(r.lvl)}${x.gdd != null ? ` · ${fmt(x.gdd)} GDD (${winklerOf(x.gdd)})` : ''}${x.alt != null ? ` · ${fmt(x.alt)} m` : ''}</span></button>`; }).join('')
-    || '<p>No region matches. Try removing a filter.</p>'}`;
+     <span class="src">${esc(cn[r.c] || r.c)} · ${esc(r.lvl)}${x.gdd != null ? ` · ${fmt(x.gdd)} GDD (${winklerOf(x.gdd)})` : ''}${x.alt != null ? ` · ${fmt(x.alt)} m` : ''}</span></button>`; }).join('')
+    || '<p>No region matches. Try removing a filter.</p>'}</div>`;
 }
 
 /** Wire the filter form; onChange re-renders the sheet and the globe dots. */
-export function bindFilter(root, grapes, onChange) {
+export function bindFilter(root, grapes, onChange, facets = {}) {
   const form = root.querySelector('#filters'); if (!form) return;
   const sel = (id, key) => form.querySelector(id).addEventListener('change', e => { filter[key] = e.target.value || null; onChange(); });
   sel('#f-skin', 'skin'); sel('#f-cat', 'cat'); sel('#f-lvl', 'lvl'); sel('#f-world', 'world'); sel('#f-soil', 'soil');
-  form.querySelector('#f-grape').addEventListener('change', e => {
-    const n = norm(e.target.value);
-    const hit = n ? Object.entries(grapes).find(([, v]) => norm(v[0]) === n) : null;
-    filter.grape = hit ? hit[0] : null; onChange();
+  // grape: suggestions as you type; a name only applies when it is a real grape, and while a name is half-typed the
+  // old results are hidden with a plain hint, never silently replaced by all regions
+  const gi = form.querySelector('#f-grape'), sug = form.querySelector('#f-sugg'), hint = form.querySelector('#f-grape-hint');
+  const res = root.querySelector('#f-results');
+  // the count beside each suggestion is the number of regions the filter will then show
+  const per = new Map(); for (const x of Object.values(facets)) for (const g of x.g || []) per.set(g, (per.get(g) || 0) + 1);
+  const all = Object.entries(grapes).filter(([id]) => per.get(id)).map(([id, v]) => ({ id, t: v[0], n: per.get(id), k: norm(v[0]) }));
+  const pick = id => { filter.grape = id; onChange(); };
+  const show = () => {
+    const n = norm(gi.value);
+    if (!n) { sug.hidden = true; hint.hidden = true; gi.setAttribute('aria-expanded', 'false'); if (res) res.hidden = false;
+      if (filter.grape) pick(null); return; }
+    const exact = all.find(x => x.k === n);
+    const hits = all.filter(x => x.k.startsWith(n) || x.k.includes(' ' + n)).concat(all.filter(x => !x.k.startsWith(n) && !x.k.includes(' ' + n) && x.k.includes(n)))
+      .slice(0, 8);
+    sug.innerHTML = hits.map(x => `<li role="option" tabindex="-1" data-g="${esc(x.id)}">${esc(x.t)} <span class="src">${x.n} region${x.n === 1 ? '' : 's'}</span></li>`).join('');
+    sug.hidden = !hits.length; gi.setAttribute('aria-expanded', String(!!hits.length));
+    if (exact && exact.id === filter.grape) { hint.hidden = true; if (res) res.hidden = false; return; }
+    hint.hidden = false; if (res) res.hidden = true;
+    hint.textContent = hits.length ? `Choose a grape from the list to see its regions (${hits.length === 8 ? '8 or more' : hits.length} match “${gi.value.trim()}”).`
+      : `No grape with a region in the atlas matches “${gi.value.trim()}”. Check the spelling, or try another name.`;
+  };
+  gi.addEventListener('input', show);
+  gi.addEventListener('keydown', e => {
+    if (e.key === 'Enter') { e.preventDefault(); const f = sug.querySelector('[data-g]'); if (f && !sug.hidden) pick(f.dataset.g); }
+    else if (e.key === 'ArrowDown' && !sug.hidden) { e.preventDefault(); sug.querySelector('[data-g]')?.focus(); }
+  });
+  sug.addEventListener('click', e => { const li = e.target.closest('[data-g]'); if (li) pick(li.dataset.g); });
+  sug.addEventListener('keydown', e => {
+    const li = e.target.closest('[data-g]'); if (!li) return;
+    if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(li.dataset.g); }
+    else if (e.key === 'ArrowDown') { e.preventDefault(); li.nextElementSibling?.focus(); }
+    else if (e.key === 'ArrowUp') { e.preventDefault(); (li.previousElementSibling || gi).focus(); }
   });
   const pair = (a, b, key, out, unit = '') => {
     const ia = form.querySelector(a), ib = form.querySelector(b), o = form.querySelector(out);
@@ -138,22 +174,25 @@ export function bindFilter(root, grapes, onChange) {
 const KEY = 'ta-compare';
 export function compareList() { try { return JSON.parse(localStorage.getItem(KEY) || '[]'); } catch { return []; } }
 export function toggleCompare(id) {
-  let l = compareList();
-  l = l.includes(id) ? l.filter(x => x !== id) : [...l, id].slice(-3);
+  let l = id === '*' ? [] : compareList();
+  if (id !== '*') l = l.includes(id) ? l.filter(x => x !== id) : [...l, id].slice(-3);
   try { localStorage.setItem(KEY, JSON.stringify(l)); } catch {}
   return l;
 }
 
 export async function compareSheet(ids) {
   const { facets, regs, grapes } = await loadFacets();
+  const cn = Object.fromEntries((await getJSON('data/web/countries.json')).map(c => [c.iso, c.name]));
   const recs = await Promise.all(ids.map(id => getJSON(`data/regions/${id}.json`).catch(() => null)));
   const sds = await Promise.all(ids.map(id => sommData(id).catch(() => null)));
   const R = ids.map((id, i) => ({ id, r: regs.find(x => x.id === id), f: facets[id] || {}, rec: recs[i], s: sds[i] })).filter(x => x.r);
-  if (R.length < 2) return `<h1>Compare</h1><p>Add two or three regions with the <b>Compare</b> button on a region page.</p>
-    ${R.map(x => `<button class="rowbtn" data-go="#/r/${esc(x.id)}">${esc(rname(x.r))}</button>`).join('')}`;
+  const rm = x => `<button type="button" class="chip sm" data-uncompare="${esc(x.id)}" aria-label="Remove ${esc(rname(x.r))} from compare">Remove</button>`;
+  if (R.length < 2) return `<h1>Compare</h1><p>Add two or three regions with the <b>+ Compare</b> button on a region page.
+    ${R.length ? `You have chosen ${R.length === 1 ? 'one' : R.length} so far.` : 'None chosen yet.'}</p>
+    ${R.map(x => `<div class="cmp-item"><a class="rowbtn" href="#/r/${esc(x.id)}">${esc(rname(x.r))} <span class="src">${esc(cn[x.r.c] || x.r.c)}</span></a>${rm(x)}</div>`).join('')}`;
   const rules = x => x.rec?.styles?.rules || {};
   const rows = [
-    ['Country', x => esc(x.r.c)], ['Classification', x => esc(x.r.lvl)],
+    ['Country', x => esc(cn[x.r.c] || x.r.c)], ['Classification', x => esc(x.r.lvl)],
     ['Growing degree-days', x => x.f.gdd != null ? `${fmt(x.f.gdd)} (${winklerOf(x.f.gdd)})` : '—'],
     ['Huglin index', x => fmt(x.f.hi)], ['Growing-season mean', x => x.f.gst != null ? `${fmt(x.f.gst, 1)} °C` : '—'],
     ['Annual rain', x => x.f.rain != null ? `${fmt(x.f.rain)} mm` : '—'], ['Köppen', x => esc(x.f.kop || '—')],
@@ -165,18 +204,18 @@ export async function compareSheet(ids) {
     ['Grape shares', x => cmpShares(x.s)],
     ['Ageing and ripeness', x => cmpLadder(x.s)],
     ['Tasting (specification)', x => cmpTaste(x.s)],
-    ['Permitted grapes', x => x.f.g ? `${x.f.g.length}: ${x.f.g.slice(0, 6).map(g => esc(grapes[g]?.[0] || g)).join(', ')}${x.f.g.length > 6 ? '…' : ''}` : '—'],
+    ['Permitted grapes', x => x.f.g ? `${x.f.g.length}: ${x.f.g.slice(0, 12).map(g => esc(grapes[g]?.[0] || g)).join(', ')}${x.f.g.length > 12 ? `, and ${x.f.g.length - 12} more` : ''}` : '—'],
     ['Categories', x => esc((x.f.cat || []).join(', ') || '—')],
   ];
   // shared grapes: a quick sommelier cue for substitution
   const shared = R.every(x => x.f.g) ? R.map(x => new Set(x.f.g)).reduce((a, b) => new Set([...a].filter(v => b.has(v)))) : new Set();
-  return `<h1>Compare</h1>
+  return `<h1>Compare</h1><p><button type="button" class="link" data-uncompare="*">Clear all</button></p>
   <div class="cmp-wrap"><table class="cmp"><caption class="sr-only">Comparison of ${R.length} regions</caption>
     <thead><tr><th scope="col"></th>${R.map(x => `<th scope="col"><a href="#/r/${esc(x.id)}">${esc(rname(x.r))}</a>
-      <button class="link" data-uncompare="${esc(x.id)}" aria-label="Remove ${esc(rname(x.r))} from compare">remove</button></th>`).join('')}</tr></thead>
+      ${rm(x)}</th>`).join('')}</tr></thead>
     <tbody>${rows.map(([t, fn]) => `<tr><th scope="row">${t}</th>${R.map(x => `<td>${fn(x)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>
   ${shared.size ? `<p><b>Grapes permitted in all:</b> ${[...shared].map(g => esc(grapes[g]?.[0] || g)).join(', ')}</p>` : ''}
-  <p class="note">Climate, soil and terrain are shown only where terrain has been baked; a dash means not yet known.
+  <p class="note">Climate, soil and terrain figures exist for regions with a 3D terrain model; a dash means no figure is available.
    Yields, density, alcohol, shares and ageing are the legal limits from the product specification, not typical practice;
    tasting words are the specification's own.</p>`;
 }

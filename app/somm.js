@@ -105,8 +105,13 @@ export function sommBlock(s, r, gn = {}, opt = {}) {
 }
 
 // ---- compare: one-line forms of the same data
-export const cmpShares = s => s?.shares?.length ? s.shares.slice(0, 2).map(x => `${x.wine ? `<b>${esc(x.wine)}</b>: ` : ''}${x.grapes.slice(0, 5)
-  .map(g => `${esc(g.name)}${share(g) ? ' ' + esc(share(g)) : ''}`).join(', ')}`).join('<br>') + (s.shares.length > 2 ? '<br>…' : '') : '—';
+// the French and Italian specifications write varieties in lower case with a berry-colour code (blanc, noir, gris,
+// rose, rouge): shown as a name with the colour in words
+const BERRY = { B: 'white', N: 'black', G: 'grey', Rs: 'pink', Rg: 'red' };
+const cap = t => t ? t[0].toUpperCase() + t.slice(1) : t;
+export const grapeLabel = n => { const m = String(n || '').match(/^(.*?)\s+(B|N|G|Rs|Rg)$/); return m ? `${cap(m[1])} (${BERRY[m[2]]})` : cap(String(n || '')); };
+export const cmpShares = s => s?.shares?.length ? s.shares.map(x => `${x.wine ? `<b>${esc(cap(x.wine))}</b>: ` : ''}${x.grapes
+  .map(g => `${esc(grapeLabel(g.name))}${share(g) ? ' ' + esc(share(g)) : ''}`).join(', ')}`).join('<br>') : '—';
 export const cmpLadder = s => s?.ladder?.length ? s.ladder.slice(0, 4).map(l => `<b>${esc(l.term)}</b>: ${esc(stepFacts(l).filter(([k]) => k !== 'Counted from' && k !== 'Release')
   .map(([k, v]) => `${k.toLowerCase()} ${v}`).join(', ') || '—')}`).join('<br>') + (s.ladder.length > 4 ? '<br>…' : '') : '—';
 export const cmpTaste = s => s?.summary ? esc(s.summary) : s?.wines?.[0] ? esc([s.wines[0].appearance, s.wines[0].nose, s.wines[0].palate].filter(Boolean).join('; ')) : '—';

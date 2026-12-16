@@ -50,9 +50,12 @@ export function fmt(n, d = 0) { return n == null || Number.isNaN(n) ? '—' : Nu
 export function srcList(sources) {
   if (!sources?.length) return '';
   const seen = new Set();
-  return '<div class="src">Sources: ' + sources.filter(s => { const k = s.url || s.title; if (seen.has(k)) return false; seen.add(k); return true; })
-    .map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title || s.publisher)}</a>` +
-      ` (${esc(s.publisher)}${s.accessed ? ', accessed ' + esc(s.accessed) : ''}${s.tier ? ', ' + esc(s.tier) : ''})`).join('; ') + '</div>';
+  // one source per line, wrapped in full (never cut off), so long official titles stay readable on a phone
+  const items = sources.filter(s => { const k = s.url || s.title; if (seen.has(k)) return false; seen.add(k); return true; })
+    .map(s => `${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title || s.publisher)}</a>` : esc(s.title || s.publisher)}` +
+      ` (${esc(s.publisher)}${s.accessed ? ', accessed ' + esc(s.accessed) : ''}${s.tier ? ', ' + esc(s.tier) : ''})`);
+  return items.length === 1 ? `<div class="src srcs">Source: ${items[0]}</div>`
+    : `<div class="src srcs">Sources:<ul>${items.map(x => `<li>${x}</li>`).join('')}</ul></div>`;
 }
 
 /** Heights in metres from a height tile's RGBA pixels (see pipeline/src/tile_codec.py). Two forms: plain

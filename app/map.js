@@ -52,12 +52,17 @@ function style(dark) {
     bands.push({ id: `area-name-${z}`, type: 'symbol', source: 'labels', minzoom: z,
       filter: bandFilter(z),
       layout: { 'text-field': ['get', 'n'], 'text-font': ['match', ['get', 'o'], 1, ['literal', FONT_B], ['literal', FONT_I]],
-        'text-size': ['interpolate', ['linear'], ['zoom'], 3, 10.5, 9, 12.5, 14, 14],
+        'text-size': ['interpolate', ['linear'], ['zoom'], 3, 12, 9, 14, 14, 16],
         'text-letter-spacing': 0.03, 'text-max-width': 9, 'symbol-sort-key': ['+', ['*', ['get', 'd'], 1000], ['get', 'z']],
         'text-padding': 4, 'text-variable-anchor': ['center', 'top', 'bottom'], 'text-radial-offset': 0.4 },
-      paint: { 'text-color': c.label, 'text-halo-color': c.halo, 'text-halo-width': 1.3, 'text-halo-blur': 0.4,
+      paint: { 'text-color': c.label, 'text-halo-color': c.halo, 'text-halo-width': 1.8, 'text-halo-blur': 0.3,
         'text-opacity': ['interpolate', ['linear'], ['zoom'], z, 0, z + 0.4, 1] } });
   }
+  // a small wine country (Lebanon, Luxembourg…): once it is open, every one of its areas is named, whatever the zoom
+  bands.push({ id: 'area-name-all', type: 'symbol', source: 'labels', filter: ['==', ['get', 'id'], '\u0000'],
+    layout: { 'text-field': ['get', 'n'], 'text-font': ['literal', FONT_B], 'text-size': 14, 'text-letter-spacing': 0.03, 'text-max-width': 9,
+      'text-padding': 3, 'text-variable-anchor': ['center', 'top', 'bottom', 'left', 'right'], 'text-radial-offset': 0.5 },
+    paint: { 'text-color': c.label, 'text-halo-color': c.halo, 'text-halo-width': 1.8, 'text-halo-blur': 0.3 } });
   return {
     version: 8,
     glyphs: 'https://tiles.openfreemap.org/fonts/{fontstack}/{range}.pbf',
@@ -117,7 +122,7 @@ function style(dark) {
           'line-dasharray': [3, 2] } },
       { id: 'country-hit', type: 'fill', source: 'countries', maxzoom: 7, paint: { 'fill-color': '#000', 'fill-opacity': 0 } },
       { id: 'country-sel', type: 'line', source: 'countries', filter: ['==', ['get', 'iso'], ''],
-        paint: { 'line-color': c.sel, 'line-opacity': ['interpolate', ['linear'], ['zoom'], 3, 0.9, 8, 0.35], 'line-width': ['interpolate', ['linear'], ['zoom'], 2, 1, 6, 2] } },
+        paint: { 'line-color': c.sel, 'line-opacity': ['interpolate', ['linear'], ['zoom'], 3, 0.95, 8, 0.7], 'line-width': ['interpolate', ['linear'], ['zoom'], 2, 1.2, 6, 2.6] } },
       // appellations: overview below CELL_ZOOM, detailed squares above; fills only for taps and the selection
       { id: 'area-hit-w', type: 'fill', source: 'world', maxzoom: CELL_ZOOM + 0.5, paint: { 'fill-color': '#000', 'fill-opacity': 0 } },
       { id: 'area-hit-d', type: 'fill', source: 'detail', minzoom: CELL_ZOOM, filter: ['!', ['has', 'b']], paint: { 'fill-color': '#000', 'fill-opacity': 0 } },
@@ -143,14 +148,18 @@ function style(dark) {
         paint: { 'line-color': c.sel, 'line-width': ['interpolate', ['exponential', 1.4], ['zoom'], 7, 0.6, 14, 1.2], 'line-opacity': 0.62 } },
       { id: 'area-sel-glow', type: 'line', source: 'detail', minzoom: CELL_ZOOM, filter: ['all', ['has', 'b'], ['==', ['get', 'id'], '']], layout: { 'line-join': 'round', 'line-cap': 'round' }, 
         paint: { 'line-color': c.sel, 'line-width': ['interpolate', ['linear'], ['zoom'], 7, 5, 14, 9], 'line-blur': ['interpolate', ['linear'], ['zoom'], 7, 4, 14, 7], 'line-opacity': 0.38 } },
-      { id: 'area-sel', type: 'line', source: 'detail', minzoom: CELL_ZOOM, filter: ['all', ['has', 'b'], ['==', ['get', 'id'], '']], layout: { 'line-join': 'round', 'line-cap': 'round' }, 
-        paint: { 'line-color': c.sel, 'line-width': ['interpolate', ['exponential', 1.4], ['zoom'], 7, 1.4, 14, 2.4] } },
-      { id: 'area-sel-w', type: 'line', source: 'world', maxzoom: CELL_ZOOM + 0.5, filter: ['==', ['get', 'id'], ''], layout: { 'line-join': 'round', 'line-cap': 'round' }, paint: { 'line-color': c.sel, 'line-width': 1.6 } },
+      // the open area's border: a dark casing under a brighter, wider gold line, so it reads over pale chalk (Champagne),
+      // dry hills (Napa) and dark forest alike
+      { id: 'area-sel-case', type: 'line', source: 'detail', minzoom: CELL_ZOOM, filter: ['all', ['has', 'b'], ['==', ['get', 'id'], '']], layout: { 'line-join': 'round', 'line-cap': 'round' },
+        paint: { 'line-color': 'rgba(12,9,5,0.55)', 'line-width': ['interpolate', ['exponential', 1.4], ['zoom'], 7, 4, 14, 5.5] } },
+      { id: 'area-sel', type: 'line', source: 'detail', minzoom: CELL_ZOOM, filter: ['all', ['has', 'b'], ['==', ['get', 'id'], '']], layout: { 'line-join': 'round', 'line-cap': 'round' },
+        paint: { 'line-color': c.sel, 'line-width': ['interpolate', ['exponential', 1.4], ['zoom'], 7, 2.2, 14, 3.2] } },
+      { id: 'area-sel-w', type: 'line', source: 'world', maxzoom: CELL_ZOOM + 0.5, filter: ['==', ['get', 'id'], ''], layout: { 'line-join': 'round', 'line-cap': 'round' }, paint: { 'line-color': c.sel, 'line-width': 2.4 } },
       { id: 'towns', type: 'symbol', source: 'ofm', 'source-layer': 'place', minzoom: 8,
         filter: ['in', ['get', 'class'], ['literal', ['city', 'town', 'village']]],
-        layout: { 'text-field': nameEn, 'text-font': FONT, 'text-size': ['interpolate', ['linear'], ['zoom'], 8, 9.5, 14, 12], 'text-max-width': 8,
+        layout: { 'text-field': nameEn, 'text-font': FONT, 'text-size': ['interpolate', ['linear'], ['zoom'], 8, 11, 14, 14], 'text-max-width': 8,
           'text-padding': 6, 'symbol-sort-key': ['match', ['get', 'class'], 'city', 0, 'town', 1, 2] },
-        paint: { 'text-color': c.town, 'text-opacity': 0.82, 'text-halo-color': c.halo, 'text-halo-width': 1.1 } },
+        paint: { 'text-color': c.town, 'text-opacity': 0.95, 'text-halo-color': c.halo, 'text-halo-width': 1.6 } },
       ...bands,
       // Bordeaux's three ensembles (Bordeaux AOC specification), named across the land between zooms 7 and 10.5
       { id: 'bank-name', type: 'symbol', source: 'banks', minzoom: 7, maxzoom: 10.5,
@@ -207,8 +216,10 @@ function applySelection() {
   if (!map?.getLayer('area-sel')) return; // (isStyleLoaded() also waits for every source, so it said no for seconds)
   for (let z = 3; z <= 13; z++) map.setFilter(`area-name-${z}`, bandFilter(z));
   const id = sel.id || '';
+  map.setFilter('area-name-all', sel.labelAll?.length ? ['in', ['get', 'id'], ['literal', sel.labelAll]] : ['==', ['get', 'id'], '\u0000']);
   map.setFilter('area-sel', ['all', ['has', 'b'], ['==', ['get', 'id'], id]]);
   map.setFilter('area-sel-glow', ['all', ['has', 'b'], ['==', ['get', 'id'], id]]);
+  map.setFilter('area-sel-case', ['all', ['has', 'b'], ['==', ['get', 'id'], id]]);
   map.setFilter('area-sel-fill', ['all', ['!', ['has', 'b']], ['==', ['get', 'id'], id]]);
   map.setFilter('area-sel-w', ['==', ['get', 'id'], id]);
   map.setFilter('area-sel-fill-w', ['==', ['get', 'id'], id]);
@@ -320,8 +331,8 @@ export function setTheme(dark) {
   map.once('styledata', () => { if (keep) map.getSource('detail')?.setData(keep); map.setTerrain({ source: 'dem', exaggeration: 1.4 }); applySelection(); });
 }
 
-export function select({ id = null, kids = [], country = null } = {}) {
-  sel = { id, kids, country };
+export function select({ id = null, kids = [], country = null, labelAll = null } = {}) {
+  sel = { id, kids, country, labelAll };
   if (map) (map.getLayer('area-sel') ? applySelection() : map.once('style.load', applySelection));
 }
 

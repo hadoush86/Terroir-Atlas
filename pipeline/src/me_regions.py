@@ -119,7 +119,7 @@ def main():
                          "centroid": [round(g["lon"], 5), round(g["lat"], 5)],
                          "bbox": [round(g["lon"] - half, 5), round(g["lat"] - half, 5), round(g["lon"] + half, 5), round(g["lat"] + half, 5)],
                          "sources": sources + [gsrc],
-                         "boundary_note": f"Point at the place the area is named after (GeoNames: {g['name']}, feature {g['code']}); "
+                         "boundary_note": f"Point at the place the area is named after (GeoNames: {g['name']}); "
                                           "no defined boundary exists."},
         }
         if cc == "PS":

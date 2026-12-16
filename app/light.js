@@ -25,7 +25,7 @@ export function sunVector(alt, az) {
 const P = {
   night:  { zenith: 0x03050c, horizon: 0x141b2c, glow: 0x2c3a5c, floor: 0x07080d, sun: 0x9fb4e6, sunI: 0.5, sky: 0x26304a, gnd: 0x0b0a0e, hemiI: 0.42, exp: 1.25, stars: 1 },
   blue:   { zenith: 0x0e1630, horizon: 0x4a4e6a, glow: 0x9a6e78, floor: 0x15141c, sun: 0xd9a6a0, sunI: 0.9, sky: 0x55607e, gnd: 0x221c1c, hemiI: 0.62, exp: 1.25, stars: 0.35 },
-  golden: { zenith: 0x1b2a4c, horizon: 0xd49a6c, glow: 0xffb36b, floor: 0x2a2026, sun: 0xffc184, sunI: 2.6, sky: 0x8fa4c8, gnd: 0x4a3626, hemiI: 1.0, exp: 1.25, stars: 0 },
+  golden: { zenith: 0x2f4a78, horizon: 0xe4b07c, glow: 0xffb36b, floor: 0x3a2e2a, sun: 0xffc98e, sunI: 2.9, sky: 0xa6b8d6, gnd: 0x6a5038, hemiI: 1.2, exp: 1.3, stars: 0 },
   day:    { zenith: 0x4f86cf, horizon: 0xd9e4ee, glow: 0xfff1d6, floor: 0xb9b2a6, sun: 0xfff0dc, sunI: 2.8, sky: 0xb9d2f0, gnd: 0x6b5a46, hemiI: 1.15, exp: 1.2, stars: 0 },
 };
 const stops = [[-12, P.night], [-3, P.blue], [6, P.golden], [22, P.day]];

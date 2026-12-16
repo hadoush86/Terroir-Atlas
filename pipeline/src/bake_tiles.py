@@ -77,7 +77,7 @@ def compute_members(mem, grid, dem, umask, vmask, vy_info, lat, wrb=None, props=
                               **B._zstats(dem, slope, aspect, vm), "cells": int(vm.sum())}
             band, kind = vm, "OSM vineyard parcels"
         else:
-            why = ("OSM vineyard layer could not be fetched for this tile (to be refreshed)" if (vy_info or {}).get("error")
+            why = ("Vineyard parcels from OpenStreetMap were not available for this area, so the figures describe the whole area" if (vy_info or {}).get("error")
                    else f"too few OSM vineyard parcels in the appellation ({int(vm.sum())} cells)")
             st["vineyard"] = {"value": None, "note": why[0].upper() + why[1:] + "."}
             band, kind = m, "whole appellation area (no vineyard layer: includes non-vineyard land)"

@@ -159,7 +159,7 @@ export function guideHTML() {
     <dt>Rain</dt><dd>Annual and growing-season rainfall: a guide to disease pressure and to whether vines need irrigation.</dd>
   </dl>
   <p class="note">Climate values come from TerraClimate (about 4 km grid) and CHELSA (about 1 km), averaged over the region. They describe the region,
-  not a single slope. Figures not yet checked against a second dataset are marked unvalidated.</p>`)}
+  not a single slope. Expert mode says whether a figure was compared with a second dataset.</p>`)}
 
   ${sec('Wine law, in plain words', `
   <p>Each region page starts with its legal standing. In the European Union a <b>PDO</b> (protected designation of origin) requires

@@ -131,6 +131,20 @@ button, input, select { font: inherit; color: inherit; }
 #sheet .note { font-size: 13px; color: var(--muted); border-left: 3px solid var(--line); padding-left: 8px; margin: 8px 0; }
 #sheet .flag { font-size: 13px; color: var(--warn); border-left: 3px solid var(--warn); padding-left: 8px; margin: 8px 0; }
 #sheet .src { font-size: 12px; color: var(--muted); }
+#sheet .src, #sheet .srcs, dialog .src { overflow-wrap: anywhere; white-space: normal; }
+#sheet .srcs ul { margin: 2px 0 0; padding-left: 16px; }
+#sheet .srcs li { margin: 2px 0; }
+#results .why { font-style: italic; text-transform: none; letter-spacing: 0; }
+.fcounts { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 8px; margin: 8px 0 12px; }
+.fcounts div { background: var(--fill); border: 1px solid var(--line); border-radius: 12px; padding: 8px 10px; }
+.fcounts dt { font-size: 12px; color: var(--muted); }
+.fcounts dd { margin: 2px 0 0; font-size: 20px; font-weight: 650; font-variant-numeric: tabular-nums; }
+.fsugg { list-style: none; margin: 4px 0 8px; padding: 4px; border: 1px solid var(--line); border-radius: 14px; background: var(--glass-strong); }
+.fsugg li { min-height: var(--tap); display: flex; align-items: center; gap: 8px; padding: 6px 12px; border-radius: 10px; cursor: pointer; }
+.fsugg li:hover, .fsugg li:focus { background: var(--fill-2); outline: none; }
+.cmp-item { display: flex; align-items: center; gap: 8px; }
+.cmp-item .rowbtn { flex: 1; min-width: 0; }
+table.cmp th .chip { margin-top: 6px; min-height: var(--tap); }
 #sheet .src a, dialog a { color: var(--link); }
 #sheet ul.list { padding-left: 18px; margin: 4px 0; }
 #sheet button.link, #sheet a.link { background: none; border: 0; padding: 0; color: var(--link); cursor: pointer; text-decoration: underline; min-height: 0; }
@@ -538,3 +552,9 @@ body.season-on #immersive::before { height: 45%; }
 body.season-on #immersive .cap { bottom: auto; top: calc(18px + var(--safe-t)); }
 body.season-on #immersive .cap h2 { font-size: clamp(26px, 5vw, 40px); }
 #immersive canvas.vines { height: 70%; }
+
+.legend .vy-sw { background: repeating-linear-gradient(45deg, #fff6d6 0 2px, rgba(255,246,214,.35) 2px 5px); border: 1px solid rgba(255,255,255,.5); }
+.legend .row span .src { font-size: 11px; }
+.legend .lg-more summary { cursor: pointer; font-size: 12px; min-height: 32px; display: flex; align-items: center; }
+.list-find input { width: 100%; min-height: var(--tap); padding: 8px 14px; border-radius: 14px; border: 1px solid var(--line); background: var(--fill); color: inherit; font: inherit; font-size: 16px; margin: 4px 0 8px; }
+#f-grape { font-size: 16px; }

@@ -7,6 +7,7 @@ ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 OUT="${TMPDIR:-/tmp}/terroir-atlas-site"
 rm -rf "$OUT" && mkdir -p "$OUT/data"
 cd "$ROOT"
+node tests/content_gate.mjs   # publish checklist: no working notes or placeholders may ship
 python3 tools/tile_sites.py   # data/web/tile_sites.json: which tiles the second site serves
 cp -r index.html manifest.webmanifest sw.js version.json app vendor icons "$OUT/"
 cp -r data/web data/regions data/wines data/somm data/grapes data/boundaries data/countries.json "$OUT/data/"
