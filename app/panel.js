@@ -557,7 +557,7 @@ function legendBase(layers, meta) {
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v10-22';
+export const APP_VERSION = 'ta-v10-23';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]
@@ -581,6 +581,7 @@ export function aboutHTML(themePref = 'system') {
   <li>Map engine: MapLibre GL JS (BSD 3-Clause).</li>
   <li>ISRIC SoilGrids 2.0 (CC BY 4.0).</li>
   <li>Climate: TerraClimate (Abatzoglou et al. 2018, CC0); CHELSA V2.1 (Karger et al. 2017, CC BY 4.0).</li>
+  <li>Growing season in the window view: stage dates from the GFV and GSR grapevine models as given in Parker et al. 2020, “Adaptation to climate change by determining grapevine cultivar differences using temperature-based phenology models”, OENO One 54(4), doi 10.20870/oeno-one.2020.54.4.3861 (model values cited as facts, no text or figures reused), run on the TerraClimate normals above. The vines are an original 3D drawing.</li>
   <li>Vineyard parcels © OpenStreetMap contributors, ODbL 1.0.</li>
   <li>Appellations: European Commission eAmbrosia; EU PDO boundaries from Candiago et al. 2022 (Sci Data, CC0); IPONZ New Zealand GI register and boundary data.</li>
   <li>Statistics: OIV (International Organisation of Vine and Wine).</li>

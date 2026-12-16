@@ -3,7 +3,7 @@ const A = await import('../vendor/three/three.module.min.js');
 const B = await import('../vendor/three/three.app.min.js');
 const names = Object.keys(B); let bad = 0;
 // every name the app and vendor add-ons take from 'three' must be in the trimmed build and match the full build
-const fs = await import('node:fs'); const root = new URL('..', import.meta.url).pathname;
+const fs = await import('node:fs'); const root = (await import('node:url')).fileURLToPath(new URL('..', import.meta.url));
 const want = new Set();
 for (const f of fs.readdirSync(root + 'app').filter((x) => x.endsWith('.js'))) for (const m of fs.readFileSync(root + 'app/' + f, 'utf8').matchAll(/THREE\.([A-Za-z_$][A-Za-z0-9_$]*)/g)) want.add(m[1]);
 for (const f of ['vendor/three/OrbitControls.js', ...fs.readdirSync(root + 'vendor/three/lines').map((x) => 'vendor/three/lines/' + x)]) for (const m of fs.readFileSync(root + f, 'utf8').matchAll(/import\s*\{([^}]*)\}\s*from\s*'three'/g)) for (const n of m[1].split(',')) if (n.trim()) want.add(n.trim());

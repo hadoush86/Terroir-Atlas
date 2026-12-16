@@ -9,11 +9,14 @@ import * as THREE from 'three';
 import * as FX from './fx.js';
 import * as Light from './light.js';
 import * as Amb from './ambient.js';
+import * as Season from './season.js';
+import * as Vines from './vines.js';
+import { getJSON } from './util.js';
 import { reducedMotion, rname } from './util.js';
 
 const PI = Math.PI, clamp = (x, a, b) => Math.min(b, Math.max(a, x)), V3 = THREE.Vector3;
 const KEY = 'ta-window';
-const S = Object.assign({ sound: false, live: true }, (() => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } })());
+const S = Object.assign({ sound: false, live: true, season: false }, (() => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } })());
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { /* private mode */ } };
 
 let R, cam, controls, opts, ctx = null;
@@ -110,6 +113,7 @@ export function enter() {
     if (on) Object.assign(c, { minPolarAngle: PI * 0.36, maxPolarAngle: PI * 0.485, minDistance: span * 0.3, maxDistance: span * 0.8 });
   });
   wakeOn(); if (S.sound) Amb.start();
+  if (S.season) seasonOn(true);
   caption(); poke(); syncUI(); opts.onChange?.();
   ui.root.querySelector('.r-exit').focus({ preventScroll: true, focusVisible: false });
 }
@@ -119,7 +123,7 @@ export function exit(quiet) {
   document.body.classList.remove('immersive', 'immersive-idle');
   ui.root.hidden = true;
   const c = controls(); c.autoRotate = false;
-  Amb.stop(); wakeOff(); restoreLight(); fog();
+  Amb.stop(); wakeOff(); restoreLight(); fog(); seasonOn(false);
   if (saveView && ctx) {
     Object.assign(c, { minPolarAngle: saveView.minP, maxPolarAngle: saveView.maxP, enablePan: saveView.pan, minDistance: saveView.minD, maxDistance: saveView.maxD });
     if (!quiet) opts.fly(saveView.pos, saveView.tgt, reducedMotion() ? 1 : 1000);
@@ -129,7 +133,7 @@ export function exit(quiet) {
 /** main.js: a region opened, or closed (null). */
 export function setRegion(c) {
   if (on) exit(true);
-  ctx = c; bakedDir = null; liveSun = null; lastLight = -1e9;
+  ctx = c; smFor = null; bakedDir = null; liveSun = null; lastLight = -1e9;
 }
 
 /** Per frame while the region is open. True while the view should keep drawing (slow drift, light changes). */
@@ -154,6 +158,9 @@ const ICON = {
   close: '<path d="M6 6l12 12M18 6L6 18"/>',
   sound: '<path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 010 6M18 6.5a7.5 7.5 0 010 11"/>',
   mute: '<path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M16 9.5l5 5M21 9.5l-5 5"/>',
+  leaf: '<path d="M5 19c0-8 5-13 14-14-1 9-6 14-14 14z"/><path d="M5 19l8-8"/>',
+  play: '<path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/>',
+  pause: '<path d="M8 5.5v13M16 5.5v13" stroke-width="3"/>',
   sun: '<circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/>',
 };
 const svg = k => `<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${ICON[k]}</svg>`;
@@ -164,10 +171,24 @@ function buildUI() {
     <button class="r-exit" aria-label="Close the window view">${svg('close')}</button>
     <button class="r-sound" aria-pressed="false" aria-label="Ambient sound">${svg('mute')}</button>
     <button class="r-light" aria-pressed="true" aria-label="Light of the region's own time of day">${svg('sun')}</button>
+    <button class="r-season" aria-pressed="false" aria-label="Watch the vines through the year">${svg('leaf')}</button>
   </nav>
+  <section class="season glass" hidden aria-label="The growing season">
+    <div class="s-top"><button class="s-play" aria-label="Play the year">${svg('play')}</button>
+      <div class="s-txt"><p class="s-date"></p><p class="s-stage"></p></div>
+      <button class="s-info" aria-expanded="false" aria-label="How the dates are worked out">i</button></div>
+    <div class="s-track"><input type="range" min="0" max="364" step="1" aria-label="Day of the year"><div class="s-marks"></div><div class="s-months"></div></div>
+    <div class="s-note" hidden></div>
+  </section>
   <p class="toast" role="status" aria-live="polite"></p>
   <div class="cap"><p class="eb"></p><h2></h2><p class="tm"></p></div>`;
   document.getElementById('stage').appendChild(root);
+  ui.season = root.querySelector('.season'); ui.seasonBtn = root.querySelector('.r-season');
+  ui.range = root.querySelector('.season input'); ui.play = root.querySelector('.s-play');
+  ui.seasonBtn.onclick = () => { S.season = !S.season; save(); seasonOn(S.season); syncUI(); };
+  ui.range.oninput = () => { stopPlay(); seasonDay(+ui.range.value); };
+  ui.play.onclick = () => playing ? stopPlay() : startPlay();
+  root.querySelector('.s-info').onclick = e => { const n = root.querySelector('.s-note'); n.hidden = !n.hidden; e.currentTarget.setAttribute('aria-expanded', !n.hidden); };
   ui.sound = root.querySelector('.r-sound'); ui.light = root.querySelector('.r-light'); ui.cap = root.querySelector('.cap'); ui.toast = root.querySelector('.toast');
   root.querySelector('.r-exit').onclick = () => exit();
   ui.sound.onclick = () => { S.sound = !S.sound; save(); S.sound ? Amb.start() : Amb.stop(); syncUI(); say(S.sound ? 'Ambient sound on' : 'Ambient sound off'); };
@@ -181,7 +202,74 @@ function say(t) { ui.toast.textContent = t; ui.toast.classList.add('on'); clearT
 function syncUI() {
   ui.sound.setAttribute('aria-pressed', S.sound); ui.sound.innerHTML = svg(S.sound ? 'sound' : 'mute');
   ui.light.setAttribute('aria-pressed', S.live);
+  ui.seasonBtn.setAttribute('aria-pressed', S.season);
 }
+
+// ---------------------------------------------------------------- the growing season: vines in the foreground
+let sm = null, sDay = 0, playing = false, playRaf = 0, berry = 'blanc', smFor = null;
+async function seasonModel() {
+  if (smFor === ctx) return sm;
+  smFor = ctx; sm = null;
+  const cl = ctx.tile?.meta?.members?.[ctx.r.id]?.climate;
+  sm = Season.model(cl?.monthly_tmean_c, ctx.r.xy[1]);
+  if (sm) sm.koppen = cl.koppen || '';
+  berry = 'blanc';
+  try { // berry colour: from the area's main (else permitted) grapes; dark and pale varieties both: alternate vines
+    const [reg, gn] = await Promise.all([getJSON(`data/regions/${ctx.r.id}.json`), getJSON('data/web/grapes.json')]);
+    const g = reg.grapes || {}, list = g.principal?.length ? g.principal : g.permitted || [];
+    const col = list.map(x => gn[x]?.[1]).filter(Boolean), cs = reg.styles?.colours || [];
+    const dark = col.some(c => c === 'noir' || c === 'rouge') || cs.includes('red'), pale = col.some(c => c === 'blanc' || c === 'gris') || cs.includes('white');
+    berry = dark && pale ? 'both' : dark ? 'noir' : 'blanc';
+    const whose = g.principal?.length ? 'main grapes' : list.length ? 'permitted grapes' : 'wines';
+    if (sm) sm.colours = dark && pale ? `dark and pale grapes on alternate vines, as the area’s ${whose} include both` : dark ? `dark grapes, as the area’s ${whose} are dark` : pale ? `pale grapes, as the area’s ${whose} are pale` : '';
+  } catch (e) { /* stays pale */ }
+  return sm;
+}
+async function seasonOn(v) {
+  ui.season.hidden = !v; document.body.classList.toggle('season-on', v);
+  if (!v) { stopPlay(); Vines.show(false); return; }
+  const m = await seasonModel();
+  if (!m) { ui.season.querySelector('.s-date').textContent = 'Season not available'; ui.season.querySelector('.s-stage').textContent = 'No monthly temperatures for this area.'; Vines.show(false); return; }
+  seasonMarks(m); Vines.show(true);
+  // open on today; unless motion is reduced, the year then plays from the end of winter
+  seasonDay(reducedMotion() ? Season.today(m) : Math.max(0, (m.start || 0) - 20));
+  if (!reducedMotion()) startPlay();
+}
+function seasonMarks(m) {
+  const marks = ui.season.querySelector('.s-marks'), months = ui.season.querySelector('.s-months');
+  const tick = (s, cls, t) => s == null ? '' : `<span class="${cls}" style="left:${(s / 364) * 100}%" title="${t}"></span>`;
+  marks.innerHTML = tick(m.flo, 'flo', 'Flowering') + tick(m.ver, 'ver', 'Véraison') + tick(m.ripe, 'ripe', 'Sugar ripeness') + `<span class="now" style="left:${Season.today(m) / 364 * 100}%" title="Today"></span>`;
+  months.innerHTML = Array.from({ length: 12 }, (_, i) => `<span>${Season.label(i * 30.4 + 2, m, { month: 'narrow' })}</span>`).join('');
+  const d = s => s == null ? '<b>not reached</b> in an average year' : `<b>${Season.label(s, m, { day: 'numeric', month: 'long' })}</b>`;
+  ui.season.querySelector('.s-note').innerHTML = `
+    <p>Modelled dates for an average year (${esc(m.koppen ? 'climate ' + m.koppen + ', ' : '')}temperatures 1991–2020): flowering ${d(m.flo)}, véraison (the grapes change colour) ${d(m.ver)}, sugar ripeness at 200 g/L ${d(m.ripe)}.</p>
+    <p>Timed with the published heat sums for ${Season.REF.grape}, the variety whose three stages are given in the open source: the GFV model (daily mean above 0 °C from 1 March; flowering ${Season.REF.flo}, véraison ${Season.REF.ver} °C·days) and the GSR model (from 1 April; 200 g/L at ${Season.REF.sug}). Parker et al. 2020, OENO One 54(4), citing Parker et al. 2013 and 2020.${m.south ? ' The published start days are for the Northern Hemisphere; here they are counted from 1 September and 1 October, the atlas’s own six-month shift.' : ''}</p>
+    <p>Real dates move with each year’s weather, the variety and the site. Bud break, shoot growth, autumn colour and leaf fall are drawn for illustration, not modelled, and harvest depends on the wine. The vines are a 3D drawing${m.colours ? `, with ${esc(m.colours)}` : ''}.</p>`;
+}
+const esc = t => String(t).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+function stageText(m, s, st) {
+  const at = (x, t) => x != null && Math.abs(s - x) <= 6 ? `${t} · modelled ${Season.label(x, m)}` : null;
+  return at(m.flo, 'Flowering') || at(m.ver, 'Véraison: the grapes change colour') || at(m.ripe, 'Sugar ripeness, 200 g/L') ||
+    (st.pruned || st.L === 0 ? 'Winter rest' : st.fall > 0.6 ? 'Leaf fall' : st.autumn > 0.2 ? 'Autumn colour' :
+      m.ripe != null && s > m.ripe ? 'Ripe grapes' : m.ver != null && s > m.ver ? 'Ripening' : m.flo != null && s > m.flo ? 'Berries forming' :
+        st.L < 0.12 ? 'Bud break' : 'Shoots and leaves growing');
+}
+function seasonDay(s) {
+  if (!sm || !ctx) return;
+  sDay = ((Math.round(s) % 365) + 365) % 365; ui.range.value = sDay;
+  const st = Vines.stateAt?.(sm, sDay) ?? null;
+  ui.season.querySelector('.s-date').textContent = Season.label(sDay, sm, { day: 'numeric', month: 'long' });
+  ui.season.querySelector('.s-stage').textContent = stageText(sm, sDay, st);
+  Vines.draw(ui.root, st, berry, { sun: ctx.sun, hemi: ctx.hemi, horizon: ctx.horizon ?? ctx.pal.horizon });
+}
+function startPlay() {
+  if (!sm) return; playing = true; ui.play.innerHTML = svg('pause'); ui.play.setAttribute('aria-label', 'Pause');
+  // the year in about 23 seconds
+  let last = performance.now(), acc = sDay;
+  const tick = now => { if (!playing) return; const dt = Math.min(0.1, (now - last) / 1000); last = now; acc = (acc + dt * 16) % 365; seasonDay(acc); playRaf = requestAnimationFrame(tick); };
+  playRaf = requestAnimationFrame(tick);
+}
+function stopPlay() { playing = false; cancelAnimationFrame(playRaf); ui.play && (ui.play.innerHTML = svg('play'), ui.play.setAttribute('aria-label', 'Play the year')); }
 function caption() {
   if (!ctx || !ui.cap) return;
   const [lon, lat] = ctx.r.xy, clock = Light.localClock(ctx.r.c, lon, lat);
