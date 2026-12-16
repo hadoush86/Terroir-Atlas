@@ -283,7 +283,10 @@ sheet.appendChild(sideBtn);
 /** On phones the photos float just above the bottom sheet, and step aside when the sheet is pulled up. */
 function placeDock() {
   const st = stage.getBoundingClientRect(), sr = sheet.getBoundingClientRect();
-  const overlay = getComputedStyle(sheet).position === 'fixed' && !body.classList.contains('stand') && !body.classList.contains('side-mini');
+  // folded counts only where the panel can fold (its handle shows on wide screens): the choice is remembered, and on a
+  // narrow screen (a Duo closed after folding it open) the panel is the bottom sheet again, so the strip sits above it
+  const folded = body.classList.contains('side-mini') && getComputedStyle($('#side-fold')).display !== 'none';
+  const overlay = getComputedStyle(sheet).position === 'fixed' && !body.classList.contains('stand') && !folded;
   const b = overlay ? Math.max(12, Math.round(st.bottom - sr.top + 10)) : 12;
   root.style.setProperty('--dock-b', `${b}px`);
   const tall = overlay && (sheet.classList.contains('expanded') || sr.top - st.top < hero.offsetTop + hero.offsetHeight + dock.offsetHeight + 20);

@@ -241,7 +241,8 @@ function mapPadding() {
   const c = $('#stage').getBoundingClientRect();
   const bar = document.getElementById('topbar').getBoundingClientRect();
   const sh = document.getElementById('sheet'), sr = sh.getBoundingClientRect();
-  const overlay = getComputedStyle(sh).position === 'fixed' && !document.body.classList.contains('side-mini');
+  const folded = document.body.classList.contains('side-mini') && getComputedStyle(document.getElementById('side-fold')).display !== 'none';
+  const overlay = getComputedStyle(sh).position === 'fixed' && !folded;
   const side = !overlay && sr.width > 0 && sr.left > c.left + c.width * 0.4 ? Math.max(0, c.right - sr.left) : 0;
   const bottom = overlay && sr.top < c.bottom ? Math.max(0, c.bottom - sr.top) : 0;
   const pl = document.getElementById('places')?.getBoundingClientRect();
