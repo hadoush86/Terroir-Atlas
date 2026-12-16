@@ -110,15 +110,15 @@ function style(dark) {
       // shadow for the bright imagery instead of a heavy casing, round joins so parcel-built outlines read as one line
       { id: 'area-line-w', type: 'line', source: 'world', minzoom: 3.5, maxzoom: CELL_ZOOM + 0.5, layout: { 'line-join': 'round', 'line-cap': 'round' }, 
         paint: { 'line-color': c.line, 'line-width': ['interpolate', ['linear'], ['zoom'], 4, 0.35, 7, ['match', ['get', 'd'], 0, 0.9, 0.6]],
-          'line-opacity': ['interpolate', ['linear'], ['zoom'], 3.5, 0, 4.5, ['match', ['get', 'd'], 0, 0.6, 0.35], CELL_ZOOM, ['match', ['get', 'd'], 0, 0.8, 0.5], CELL_ZOOM + 0.5, 0] } },
+          'line-opacity': levelOpacity(0.8, 3) } },
       { id: 'area-casing', type: 'line', source: 'detail', minzoom: CELL_ZOOM, filter: ['all', ['has', 'b'], ['<=', ['get', 'd'], 1]], layout: { 'line-join': 'round', 'line-cap': 'round' }, 
         paint: { 'line-color': c.casing, 'line-width': ['interpolate', ['linear'], ['zoom'], 7, 1.8, 14, 3.2], 'line-blur': 1.6,
-          'line-opacity': ['interpolate', ['linear'], ['zoom'], CELL_ZOOM, 0, CELL_ZOOM + 0.5, 0.32] } },
+          'line-opacity': levelOpacity(0.3, CELL_ZOOM) } },
       { id: 'area-line', type: 'line', source: 'detail', minzoom: CELL_ZOOM, filter: ['has', 'b'], layout: { 'line-join': 'round', 'line-cap': 'round' }, 
         // solid tones, not transparency: where several appellations share a border the lines would stack into a thick one
         paint: { 'line-color': ['match', ['get', 'd'], 0, c.l0, 1, c.l1, c.l2],
           'line-width': ['interpolate', ['exponential', 1.4], ['zoom'], 7, ['match', ['get', 'd'], 0, 0.9, 1, 0.6, 0.45], 14, ['match', ['get', 'd'], 0, 1.35, 1, 1, 0.75]],
-          'line-opacity': ['interpolate', ['linear'], ['zoom'], CELL_ZOOM, 0, CELL_ZOOM + 0.5, 1] } },
+          'line-opacity': levelOpacity(1, CELL_ZOOM) } },
       { id: 'area-hover', type: 'line', source: 'detail', minzoom: CELL_ZOOM, filter: ['all', ['has', 'b'], ['==', ['get', 'id'], '']], layout: { 'line-join': 'round', 'line-cap': 'round' }, 
         paint: { 'line-color': '#ffffff', 'line-width': ['interpolate', ['linear'], ['zoom'], 7, 1.2, 14, 2] } },
       { id: 'area-kid', type: 'line', source: 'detail', minzoom: CELL_ZOOM, filter: ['all', ['has', 'b'], ['in', ['get', 'id'], ['literal', []]]], layout: { 'line-join': 'round', 'line-cap': 'round' }, 
@@ -219,6 +219,18 @@ function pick(pt) {
   return c ? { kind: 'country', id: c.properties.iso } : null;
 }
 const labelZ = new Map();
+/** Opacity for a border by zoom: shown from just before its name's zoom (z) to 4.5 zooms past it, faded at both ends,
+ *  so one level of detail shows at a time (regional outlines from afar, villages, then climats close up). Outlines
+ *  built before z existed show at every zoom. */
+function levelOpacity(full, from = 2) {
+  const stops = [];
+  for (let s = from; s <= 17; s++) {
+    stops.push(s, ['case', ['!', ['has', 'z']], full,
+      ['all', ['<=', ['get', 'z'], s + 1.0], ['>=', ['get', 'z'], s - 4.5]], full,
+      ['all', ['<=', ['get', 'z'], s + 1.6], ['>=', ['get', 'z'], s - 5.2]], ['*', full, 0.35], 0]);
+  }
+  return ['interpolate', ['linear'], ['zoom'], ...stops];
+}
 let hoverId = '';
 // the box a region page opens on, where far-off exclaves would shrink the view (build_borders.py frame_box)
 const frames = new Map();

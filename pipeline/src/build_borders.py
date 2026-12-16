@@ -153,6 +153,9 @@ def main():
                     if fb:
                         props_frame[r["id"]] = fb
                     span = max(x1 - x0, y1 - y0)
+                    # the zoom its name appears at: the map draws each border from just before then to ~4.5 zooms
+                    # after, so Bourgogne's parcel outline frames the map from afar but does not scribble over Gevrey
+                    props["z"] = label_zoom(span)
                     # ~40 m closing, 0.2 ha pieces; lines to ~20 m on small areas, coarser on very large ones
                     det = clean(g, 0.0004, 2e-7, 2e-6, max(0.0002, span / 2500))
                     if det is not None and not det.is_empty:
