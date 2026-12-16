@@ -8,6 +8,7 @@
 /* global maplibregl */
 import { getJSON } from './util.js';
 
+const EARTH = new URL('app/img/earth/{z}/{y}/{x}.jpg', document.baseURI).href.replace('%7Bz%7D', '{z}').replace('%7By%7D', '{y}').replace('%7Bx%7D', '{x}');
 const EOX = 'https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/{z}/{y}/{x}.jpg';
 const DEM = 'https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png';
 const OFM = 'https://tiles.openfreemap.org/planet';
@@ -63,6 +64,12 @@ function style(dark) {
     sky: { 'sky-color': dark ? '#0b1626' : '#bcd3ea', 'horizon-color': dark ? '#24324a' : '#e8eef4', 'fog-color': dark ? '#0d1522' : '#dfe7ef',
       'sky-horizon-blend': 0.6, 'horizon-fog-blend': 0.7, 'fog-ground-blend': 0.85, 'atmosphere-blend': ['interpolate', ['linear'], ['zoom'], 0, 1, 6, 0.6, 9, 0] },
     sources: {
+      // the same imagery at low detail (zoom 0-3, 85 tiles, 864 KB) shipped with the app: always under the sharp
+      // tiles, so turning the globe never shows black slices while they load
+      earth: { type: 'raster', tiles: [EARTH], tileSize: 256, maxzoom: 3 },
+      // the four whole-world tiles alone: every one of them is on screen at globe zoom, so they are always loaded and
+      // the far side is already there when the globe turns
+      earth1: { type: 'raster', tiles: [EARTH], tileSize: 256, maxzoom: 1 },
       sat: { type: 'raster', tiles: [EOX], tileSize: 256, maxzoom: 16, attribution: CREDIT.sat },
       dem: { type: 'raster-dem', tiles: [DEM], tileSize: 256, maxzoom: 15, encoding: 'terrarium', attribution: CREDIT.dem },
       ign: { type: 'raster', tiles: [IGN], tileSize: 256, minzoom: 12, maxzoom: 19, bounds: [-5.3, 41.3, 9.65, 51.15], attribution: CREDIT.ign },
@@ -77,7 +84,12 @@ function style(dark) {
       banks: { type: 'geojson', data: EMPTY },
     },
     layers: [
-      { id: 'bg', type: 'background', paint: { 'background-color': dark ? '#05070b' : '#0c1420' } },
+      // the globe's own surface: the imagery's ocean colour, so a gap reads as sea and the sphere stays round
+      { id: 'bg', type: 'background', paint: { 'background-color': dark ? '#0f1a2c' : '#111d33' } },
+      { id: 'earth1', type: 'raster', source: 'earth1', paint: { 'raster-saturation': -0.08, 'raster-contrast': 0.06,
+        'raster-brightness-max': dark ? 0.86 : 1, 'raster-fade-duration': 0, 'raster-resampling': 'linear' } },
+      { id: 'earth', type: 'raster', source: 'earth', paint: { 'raster-saturation': -0.08, 'raster-contrast': 0.06,
+        'raster-brightness-max': dark ? 0.86 : 1, 'raster-fade-duration': 0, 'raster-resampling': 'linear' } },
       { id: 'sat', type: 'raster', source: 'sat',
         paint: { 'raster-saturation': -0.08, 'raster-contrast': 0.06, 'raster-brightness-max': dark ? 0.86 : 1, 'raster-fade-duration': 180,
           'raster-resampling': 'linear' } },
