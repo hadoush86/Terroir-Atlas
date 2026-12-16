@@ -23,16 +23,16 @@ function steps() {
       body: `<p class="lead">Every wine region on the ground it comes from: satellite imagery over measured elevation, with the climate,
         soils and wine law behind each name.</p>
         <p>Every fact links to its source. Where nothing reliable exists, the atlas says so rather than guess.</p>` },
-    { ill: 'globe', kicker: 'The globe', title: 'Fly to any wine region',
+    { ill: 'globe', kicker: 'The map', title: 'One map, from the globe to the vineyard',
       body: `<ul class="pts">
-        <li><b>${t ? 'Drag' : 'Drag'}</b> to turn the Earth, <b>${t ? 'pinch' : 'scroll'}</b> to come closer. ${tap} a country or a marker to fly there.</li>
-        <li><span class="sw gold"></span><b>Gold</b> markers open in 3D terrain.</li>
-        <li><span class="sw rose"></span><b>Rose</b> and <span class="sw silver"></span><b>silver</b> markers open a flat satellite view, centred on the area's position.</li>
+        <li><b>Drag</b> to move, <b>${t ? 'pinch' : 'scroll'}</b> to come closer${t ? ', and two fingers to tilt and turn' : '; right-drag tilts and turns'}. ${tap} a country, a name or an area to open it.</li>
+        <li>As you come closer the official borders of every appellation appear, then their names, then the climats and single vineyards inside them.</li>
+        <li>The relief is real everywhere: tilt the map and the slopes stand up.</li>
         <li>The photo strip at the bottom lists every country, then every area inside it.</li></ul>` },
     { ill: 'terrain', kicker: 'The land', title: 'Read the terrain',
       body: `<ul class="pts">
-        <li>${t ? 'One finger orbits, two fingers move, pinch zooms' : 'Drag to orbit, Shift-drag to move, scroll to zoom'}.</li>
-        <li>Layers show <b>vineyards</b>, <b>soil</b>, <b>slope</b> and <b>aspect</b>, the four things a grower reads first.</li>
+        <li>Many regions also open as a <b>3D study</b>: a measured block of the land where ${t ? 'one finger orbits and pinch zooms' : 'you drag to orbit and scroll to zoom'}.</li>
+        <li>Its layers show <b>vineyards</b>, <b>soil</b>, <b>slope</b> and <b>aspect</b>, the four things a grower reads first.</li>
         <li><b>Profile</b> cuts a cross-section between two points; <b>Window</b> shows the place at eye level, in its own light.</li></ul>` },
     { ill: 'search', kicker: 'Find', title: 'Search, filter, compare',
       body: `<ul class="pts">
@@ -114,21 +114,21 @@ export function guideHTML() {
       The map's places are also listed for screen readers.</dd>
   </dl>`)}
 
-  ${sec('Reading the globe', `
+  ${sec('Reading the map', `
   <ul class="list">
-    <li>From far away, each country shows how many wine areas it has. Markers appear as you come closer; sub-regions and villages
-      appear only when there is room for them.</li>
-    <li><b style="color:var(--accent)">Gold markers</b> open in 3D terrain.</li>
-    <li><b class="key-wine">Rose markers</b> are protected designations of origin (EU PDO, New Zealand GI); <b>silver markers</b> are other
-      official names, such as US AVAs and Australian GIs.</li>
-    <li>Rose and silver areas with a known position open as a <b>flat satellite view</b>: a cloud-free Sentinel-2 image centred on that
-      position, labelled approximate. They are flat because there is no official outline to build terrain from, and the atlas does not invent one.</li>
+    <li>It is one continuous map. From space only the 46 wine countries are named; come closer and the official border of every appellation
+      appears, then its name. Larger areas are named first, sub-regions and villages when there is room, single climats when you are close.</li>
+    <li><b>Solid lines</b> are appellations and their first sub-regions; <b>dashed lines</b> are the finer divisions inside them (premiers crus,
+      climats, sub-zones). The area you opened is drawn in gold, and its own sub-areas in brighter white.</li>
+    <li>Names in <b>bold</b> have an official outline; names in <i>italics</i> have only a position (a register's centre point or an approximate
+      place), because no reliable outline exists. The atlas does not draw borders it cannot source.</li>
+    <li>Rivers, towns and roads come in quietly as you zoom, so the land and the appellations lead.</li>
     <li>The photo strip lists all countries, each with a landmark photo; inside a country, each area shows its own satellite image.</li>
     <li>${tap} the ☆ on any page to keep it in your favourites. They stay on this device.</li>
   </ul>`)}
 
   ${sec('Reading the land like a grower', `
-  <p>Open a gold region and the layer bar gives you the four things a viticulturist looks at first.</p>
+  <p>Open a region and tilt the map to see its slopes. Where a region has a <b>3D study</b>, its layer bar gives you the four things a viticulturist looks at first.</p>
   <dl>
     <dt>Slope</dt><dd>Steeper ground drains water quickly and lets cold night air flow away downhill, so slopes escape the frost
       that settles in valley floors. Steep sites are worked by hand, and the steepest are terraced.</dd>
@@ -187,7 +187,16 @@ export function guideHTML() {
   time and details on the flat half. In Settings choose On, Off or Auto; Auto needs the browser to report the fold, which Safari does not, so on iPhone choose On. Opening a foldable plays a short reveal of the place you are looking at.</p>`)}
 
   ${sec('How the atlas is made', `
-  <p>Every 3D region is a terrain tile baked from open data:</p>
+  <p><b>The map</b> is one MapLibre GL map drawn in your browser:</p>
+  <ul class="list">
+    <li><b>Imagery</b>: EOxCloudless 2016, a cloud-free Sentinel-2 mosaic of the whole Earth at 10 m. In France and the United States the
+      national aerial photographs take over as you come close (IGN BD ORTHO at 20 cm; USGS National Map), sharp enough to see the vine rows.</li>
+    <li><b>Relief</b>: AWS Terrain Tiles (SRTM, GMTED, ETOPO1 and national elevation models), shaded and raised in 3D wherever you tilt.</li>
+    <li><b>Borders</b>: every official outline in the atlas in one layer, simplified for each zoom and loaded in one-degree squares as you move,
+      so neighbouring appellations meet along the same line.</li>
+    <li><b>Context</b>: rivers, towns, roads and country borders from OpenStreetMap, served by OpenFreeMap.</li>
+  </ul>
+  <p>Each <b>3D study</b> is a terrain block baked from open data:</p>
   <ul class="list">
     <li><b>Elevation</b>: Copernicus DEM GLO-30 (30 m), or GLO-90 where needed, stored losslessly so no height is rounded away.</li>
     <li><b>Imagery</b>: a median of the least cloudy Sentinel-2 L2A scenes from the last five growing seasons. Clouds, cloud shadows and thin cirrus are masked

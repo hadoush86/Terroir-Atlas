@@ -446,3 +446,22 @@ body.stand #standC { bottom: calc(84px + var(--safe-b)); }
 #sheet details.guide dl { grid-template-columns: 1fr; gap: 2px; }
 #sheet details.guide dt { color: var(--accent); font-weight: 600; margin-top: 8px; }
 #sheet details.guide p, #sheet details.guide dd, #sheet details.guide li { line-height: 1.5; }
+
+/* ---------------------------------------------------------------- v10.17: one continuous map (app/map.js)
+   MapLibre draws the globe, countries and areas; the three.js canvas only shows a baked 3D study block or the
+   Window view, on top of the map. */
+#map { position: absolute; inset: 0; background: #05070b; }
+#gl { visibility: hidden; pointer-events: none; }
+#app.study #gl, body.immersive #gl { visibility: visible; pointer-events: auto; }
+#app.study #map { visibility: hidden; }
+#app.no-gl #map { display: none; }
+/* map mode: the layer and profile chips belong to the 3D study; the toolbar keeps Back, Window and 3D study */
+#toolbar.map [data-layer], #toolbar.map [data-tool], #toolbar.map #exag { display: none; }
+#toolbar .study-chip[aria-pressed="true"] { background: var(--accent-fill); color: var(--on-accent); border-color: transparent; }
+/* MapLibre's credit line, in the app's glass */
+#map .maplibregl-ctrl-attrib { background: rgba(14, 12, 18, .55); color: #e9e3d8; -webkit-backdrop-filter: blur(14px) saturate(1.4); backdrop-filter: blur(14px) saturate(1.4);
+  border-radius: 12px; font: 11px/1.35 -apple-system, system-ui, sans-serif; }
+#map .maplibregl-ctrl-attrib a { color: #f3e7cc; }
+#map .maplibregl-ctrl-attrib-button { filter: invert(1); }
+#map .maplibregl-ctrl-bottom-right { bottom: max(0px, calc(var(--pad-b, 0px) - 14px)); }
+#map .maplibregl-ctrl-bottom-left { bottom: max(0px, calc(var(--pad-b, 0px) - 14px)); }

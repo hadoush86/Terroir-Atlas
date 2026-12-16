@@ -1,12 +1,12 @@
 // Terroir Atlas service worker: precache the app shell and the first view; cache viewed regions (tiles, region JSON) on first use.
-const VERSION = 'ta-v10-16';
+const VERSION = 'ta-v10-17';
 // Code is fetched with cache: 'reload' so an update never stores stale files. Data files for the first view are added
 // with the default cache mode, so the copy the page just downloaded is reused from the HTTP cache instead of being
 // downloaded a second time (audit item 12: the first visit no longer downloads ~2 MB twice).
-const SHELL = ['./', 'index.html', 'app/app.css', 'app/main.js', 'app/globe.js', 'app/terrain.js', 'app/panel.js', 'app/search.js',
+const SHELL = ['./', 'index.html', 'app/app.css', 'app/main.js', 'app/map.js', 'vendor/maplibre/maplibre-gl.css', 'app/terrain.js', 'app/panel.js', 'app/search.js',
   'app/util.js', 'app/fx.js', 'app/immersive.js', 'app/light.js', 'app/ambient.js', 'vendor/three/lines/LineSegments2.js', 'vendor/three/lines/LineSegmentsGeometry.js', 'vendor/three/lines/LineMaterial.js', 'app/entry.js', 'app/explore.js', 'app/favs.js', 'app/theme.js', 'app/guide.js', 'app/look.js', 'app/look.css', 'app/somm.js', 'app/fonts/cormorant-garamond-500-latin.woff2', 'app/fonts/cormorant-garamond-500i-latin.woff2', 'manifest.webmanifest'];
 // three.js and the icon never change between releases, so they take the HTTP-cache path too.
-const FIRST_VIEW = ['vendor/three/three.app.min.js', 'vendor/three/OrbitControls.js', 'icons/icon-192.png', 'data/web/countries.json', 'data/web/countries.q.json', 'data/web/regions.json', 'data/web/globe/bmng-july-2048.jpg'];
+const FIRST_VIEW = ['vendor/three/three.app.min.js', 'vendor/three/OrbitControls.js', 'icons/icon-192.png', 'data/web/countries.json', 'data/web/regions.json', 'vendor/maplibre/maplibre-gl.js', 'data/web/countries.geojson', 'data/web/borders/labels.json', 'data/web/borders/world.json'];
 // Each file is stored on its own, and a file that fails is skipped (it is fetched when first used): one bad download
 // used to fail the whole install, and the visitor then stayed on the old release (device test, 15 Dec).
 self.addEventListener('install', e => e.waitUntil(caches.open(VERSION).then(c => Promise.all([

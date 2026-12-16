@@ -1,0 +1,317 @@
+// Terroir Atlas: the map (v10.17). One continuous MapLibre GL map, from the globe down to single vineyards, instead
+// of a globe photo with a separate baked block per region. Everything on it is free to use and credited in Settings:
+//   imagery   EOxCloudless 2016 (Sentinel-2, CC BY 4.0) from EOX's tile service
+//   relief    AWS Terrain Tiles (Mapzen terrarium encoding; SRTM, GMTED, ETOPO1 and national models)
+//   context   rivers, towns, roads and country borders from OpenStreetMap (ODbL) via OpenFreeMap vector tiles
+//   borders   every official appellation outline in the atlas, one layer (pipeline/src/build_borders.py)
+// The style below is our own: colours, line weights and type follow the app, not any other wine map.
+/* global maplibregl */
+import { getJSON } from './util.js';
+
+const EOX = 'https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/{z}/{y}/{x}.jpg';
+const DEM = 'https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png';
+const OFM = 'https://tiles.openfreemap.org/planet';
+// sharper national aerial photography where it is open data and safe to overlay (it returns nothing outside its
+// country): France, IGN BD ORTHO 20 cm (Licence Ouverte 2.0); United States, USGS National Map orthoimagery (public
+// domain). Spain's PNOA was left out: it returns dark filler tiles over Portugal.
+const IGN = 'https://data.geopf.fr/wmts?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=ORTHOIMAGERY.ORTHOPHOTOS&STYLE=normal&TILEMATRIXSET=PM&FORMAT=image/jpeg&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}';
+const USGS = 'https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer/tile/{z}/{y}/{x}';
+const CREDIT = {
+  sat: '<a href="https://cloudless.eox.at" target="_blank" rel="noopener">EOxCloudless 2016</a> by EOX IT Services GmbH (contains modified Copernicus Sentinel data 2016)',
+  dem: 'Elevation: <a href="https://registry.opendata.aws/terrain-tiles/" target="_blank" rel="noopener">AWS Terrain Tiles</a>',
+  ign: 'Aerial photos of France: <a href="https://geoservices.ign.fr/bdortho" target="_blank" rel="noopener">IGN BD ORTHO</a> (Licence Ouverte 2.0)',
+  usgs: 'Aerial photos of the US: <a href="https://www.usgs.gov/programs/national-geospatial-program/national-map" target="_blank" rel="noopener">USGS The National Map</a>',
+  ofm: '<a href="https://openfreemap.org" target="_blank" rel="noopener">OpenFreeMap</a> © <a href="https://www.openmaptiles.org/" target="_blank" rel="noopener">OpenMapTiles</a> © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>',
+};
+const FONT = ['Noto Sans Regular'], FONT_I = ['Noto Sans Italic'], FONT_B = ['Noto Sans Bold'];
+const EMPTY = { type: 'FeatureCollection', features: [] };
+const CELL_ZOOM = 7; // from here the detailed outlines (1-degree squares) replace the world overview
+
+let map = null, ready = null, sel = { id: null, kids: [], country: null }, onPick = () => {}, padRaw = () => ({});
+/** Padding for the glass around the map; always four finite numbers (one NaN stops MapLibre's render loop for good). */
+const padFn = () => {
+  let p = {}; try { p = padRaw() || {}; } catch (e) { /* layout not ready */ }
+  const n = v => (Number.isFinite(v) && v > 0 ? Math.round(v) : 0);
+  return { top: n(p.top), bottom: n(p.bottom), left: n(p.left), right: n(p.right) };
+};
+const cells = new Map(); let cellIndex = null, cellTimer = 0;
+
+const ink = dark => dark
+  ? { line: 'rgba(255,248,236,0.78)', casing: 'rgba(10,8,6,0.55)', label: '#fbf5ea', halo: 'rgba(12,10,8,0.85)', sel: '#f2c862', kid: 'rgba(255,248,236,0.9)', town: '#efe8dc', river: '#8fc3e8' }
+  : { line: 'rgba(255,250,242,0.86)', casing: 'rgba(20,14,8,0.5)', label: '#fffaf2', halo: 'rgba(20,14,8,0.8)', sel: '#f5cf6e', kid: 'rgba(255,250,242,0.95)', town: '#fffaf2', river: '#a6d3f0' };
+
+function style(dark) {
+  const c = ink(dark);
+  const nameEn = ['coalesce', ['get', 'name:en'], ['get', 'name_en'], ['get', 'name']];
+  // area names appear from the zoom stored with each one (larger areas first); one layer per zoom band, because a
+  // style filter cannot compare a feature property with the zoom
+  const bands = [];
+  for (let z = 3; z <= 13; z++) {
+    bands.push({ id: `area-name-${z}`, type: 'symbol', source: 'labels', minzoom: z,
+      filter: bandFilter(z),
+      layout: { 'text-field': ['get', 'n'], 'text-font': ['match', ['get', 'o'], 1, ['literal', FONT_B], ['literal', FONT_I]],
+        'text-size': ['interpolate', ['linear'], ['zoom'], 3, 10.5, 9, 12.5, 14, 14],
+        'text-letter-spacing': 0.03, 'text-max-width': 9, 'symbol-sort-key': ['+', ['*', ['get', 'd'], 1000], ['get', 'z']],
+        'text-padding': 4, 'text-variable-anchor': ['center', 'top', 'bottom'], 'text-radial-offset': 0.4 },
+      paint: { 'text-color': c.label, 'text-halo-color': c.halo, 'text-halo-width': 1.3, 'text-halo-blur': 0.4,
+        'text-opacity': ['interpolate', ['linear'], ['zoom'], z, 0, z + 0.4, 1] } });
+  }
+  return {
+    version: 8,
+    glyphs: 'https://tiles.openfreemap.org/fonts/{fontstack}/{range}.pbf',
+    projection: { type: 'globe' },
+    sky: { 'sky-color': dark ? '#0b1626' : '#bcd3ea', 'horizon-color': dark ? '#24324a' : '#e8eef4', 'fog-color': dark ? '#0d1522' : '#dfe7ef',
+      'sky-horizon-blend': 0.6, 'horizon-fog-blend': 0.7, 'fog-ground-blend': 0.85, 'atmosphere-blend': ['interpolate', ['linear'], ['zoom'], 0, 1, 6, 0.6, 9, 0] },
+    sources: {
+      sat: { type: 'raster', tiles: [EOX], tileSize: 256, maxzoom: 16, attribution: CREDIT.sat },
+      dem: { type: 'raster-dem', tiles: [DEM], tileSize: 256, maxzoom: 15, encoding: 'terrarium', attribution: CREDIT.dem },
+      ign: { type: 'raster', tiles: [IGN], tileSize: 256, minzoom: 12, maxzoom: 19, bounds: [-5.3, 41.3, 9.65, 51.15], attribution: CREDIT.ign },
+      usgs: { type: 'raster', tiles: [USGS], tileSize: 256, minzoom: 12, maxzoom: 16, bounds: [-124.9, 24.4, -66.8, 49.4], attribution: CREDIT.usgs },
+      shade: { type: 'raster-dem', tiles: [DEM], tileSize: 256, maxzoom: 15, encoding: 'terrarium' },
+      ofm: { type: 'vector', url: OFM, attribution: CREDIT.ofm },
+      countries: { type: 'geojson', data: 'data/web/countries.geojson' },
+      world: { type: 'geojson', data: 'data/web/borders/world.json', tolerance: 0.6 },
+      detail: { type: 'geojson', data: EMPTY, tolerance: 0.3 },
+      labels: { type: 'geojson', data: 'data/web/borders/labels.json' },
+      wineland: { type: 'geojson', data: EMPTY },
+    },
+    layers: [
+      { id: 'bg', type: 'background', paint: { 'background-color': dark ? '#05070b' : '#0c1420' } },
+      { id: 'sat', type: 'raster', source: 'sat',
+        paint: { 'raster-saturation': -0.08, 'raster-contrast': 0.06, 'raster-brightness-max': dark ? 0.86 : 1, 'raster-fade-duration': 180,
+          'raster-resampling': 'linear' } },
+      ...['ign', 'usgs'].map(id => ({ id: `${id}-photo`, type: 'raster', source: id, minzoom: 11.6,
+        paint: { 'raster-opacity': ['interpolate', ['linear'], ['zoom'], 11.6, 0, 12.6, 1], 'raster-fade-duration': 220, 'raster-saturation': -0.05,
+          'raster-brightness-max': dark ? 0.88 : 1 } })),
+      { id: 'relief', type: 'hillshade', source: 'shade', minzoom: 5,
+        paint: { 'hillshade-exaggeration': 0.32, 'hillshade-shadow-color': 'rgba(10,8,20,0.5)', 'hillshade-highlight-color': 'rgba(255,250,235,0.18)',
+          'hillshade-illumination-direction': 315, 'hillshade-accent-color': 'rgba(0,0,0,0)' } },
+      // context from OpenStreetMap, kept quiet so the land and the appellations lead
+      { id: 'rivers', type: 'line', source: 'ofm', 'source-layer': 'waterway', minzoom: 7, filter: ['in', ['get', 'class'], ['literal', ['river', 'canal']]],
+        paint: { 'line-color': c.river, 'line-opacity': ['interpolate', ['linear'], ['zoom'], 7, 0.25, 11, 0.55], 'line-width': ['interpolate', ['linear'], ['zoom'], 7, 0.6, 13, 2.2] } },
+      { id: 'roads', type: 'line', source: 'ofm', 'source-layer': 'transportation', minzoom: 10,
+        filter: ['in', ['get', 'class'], ['literal', ['motorway', 'trunk', 'primary', 'secondary', 'tertiary', 'minor']]],
+        paint: { 'line-color': 'rgba(255,248,236,0.5)', 'line-opacity': ['interpolate', ['linear'], ['zoom'], 10, 0.2, 14, 0.5],
+          'line-width': ['interpolate', ['linear'], ['zoom'], 10, ['match', ['get', 'class'], ['motorway', 'trunk'], 1.2, 0.4], 15, ['match', ['get', 'class'], ['motorway', 'trunk'], 3, 1.2]] } },
+      { id: 'nations', type: 'line', source: 'ofm', 'source-layer': 'boundary', filter: ['all', ['==', ['get', 'admin_level'], 2], ['!=', ['get', 'maritime'], 1]],
+        paint: { 'line-color': 'rgba(255,255,255,0.55)', 'line-width': ['interpolate', ['linear'], ['zoom'], 1, 0.5, 6, 1.1, 10, 1.6],
+          'line-dasharray': [3, 2] } },
+      { id: 'country-hit', type: 'fill', source: 'countries', maxzoom: 7, paint: { 'fill-color': '#000', 'fill-opacity': 0 } },
+      { id: 'country-sel', type: 'line', source: 'countries', filter: ['==', ['get', 'iso'], ''],
+        paint: { 'line-color': c.sel, 'line-opacity': ['interpolate', ['linear'], ['zoom'], 3, 0.9, 8, 0.35], 'line-width': ['interpolate', ['linear'], ['zoom'], 2, 1, 6, 2] } },
+      // appellations: overview below CELL_ZOOM, detailed squares above; fills only for taps and the selection
+      { id: 'area-hit-w', type: 'fill', source: 'world', maxzoom: CELL_ZOOM + 0.5, paint: { 'fill-color': '#000', 'fill-opacity': 0 } },
+      { id: 'area-hit-d', type: 'fill', source: 'detail', minzoom: CELL_ZOOM, filter: ['!', ['has', 'b']], paint: { 'fill-color': '#000', 'fill-opacity': 0 } },
+      { id: 'area-sel-fill', type: 'fill', source: 'detail', minzoom: CELL_ZOOM, filter: ['==', ['get', 'id'], ''],
+        paint: { 'fill-color': c.sel, 'fill-opacity': ['interpolate', ['linear'], ['zoom'], 7, 0.16, 13, 0.06] } },
+      { id: 'area-sel-fill-w', type: 'fill', source: 'world', maxzoom: CELL_ZOOM + 0.5, filter: ['==', ['get', 'id'], ''], paint: { 'fill-color': c.sel, 'fill-opacity': 0.18 } },
+      { id: 'area-line-w', type: 'line', source: 'world', minzoom: 3.5, maxzoom: CELL_ZOOM + 0.5,
+        paint: { 'line-color': c.line, 'line-width': ['interpolate', ['linear'], ['zoom'], 4, 0.4, 7, ['-', 1.2, ['*', ['get', 'd'], 0.3]]],
+          'line-opacity': ['interpolate', ['linear'], ['zoom'], 3.5, 0, 4.5, 0.7, CELL_ZOOM, 0.85, CELL_ZOOM + 0.5, 0] } },
+      { id: 'area-casing', type: 'line', source: 'detail', minzoom: CELL_ZOOM, filter: ['has', 'b'],
+        paint: { 'line-color': c.casing, 'line-width': ['interpolate', ['linear'], ['zoom'], 7, 1.6, 14, ['match', ['get', 'd'], 0, 4.5, 1, 3.4, 2.4]], 'line-blur': 1,
+          'line-opacity': ['interpolate', ['linear'], ['zoom'], CELL_ZOOM, 0, CELL_ZOOM + 0.5, 0.6] } },
+      { id: 'area-line', type: 'line', source: 'detail', minzoom: CELL_ZOOM, filter: ['has', 'b'],
+        paint: { 'line-color': c.line, 'line-width': ['interpolate', ['linear'], ['zoom'], 7, ['match', ['get', 'd'], 0, 1.1, 0.6], 14, ['match', ['get', 'd'], 0, 2.4, 1, 1.6, 1.1]],
+          'line-dasharray': ['match', ['get', 'd'], 0, ['literal', [1, 0]], 1, ['literal', [1, 0]], ['literal', [3, 1.5]]],
+          'line-opacity': ['interpolate', ['linear'], ['zoom'], CELL_ZOOM, 0, CELL_ZOOM + 0.5, 0.9] } },
+      { id: 'area-kid', type: 'line', source: 'detail', minzoom: CELL_ZOOM, filter: ['all', ['has', 'b'], ['in', ['get', 'id'], ['literal', []]]],
+        paint: { 'line-color': c.kid, 'line-width': ['interpolate', ['linear'], ['zoom'], 7, 1.2, 14, 2.4] } },
+      { id: 'area-sel', type: 'line', source: 'detail', minzoom: CELL_ZOOM, filter: ['all', ['has', 'b'], ['==', ['get', 'id'], '']],
+        paint: { 'line-color': c.sel, 'line-width': ['interpolate', ['linear'], ['zoom'], 7, 2, 14, 3.6] } },
+      { id: 'area-sel-w', type: 'line', source: 'world', maxzoom: CELL_ZOOM + 0.5, filter: ['==', ['get', 'id'], ''], paint: { 'line-color': c.sel, 'line-width': 2 } },
+      { id: 'towns', type: 'symbol', source: 'ofm', 'source-layer': 'place', minzoom: 8,
+        filter: ['in', ['get', 'class'], ['literal', ['city', 'town', 'village']]],
+        layout: { 'text-field': nameEn, 'text-font': FONT, 'text-size': ['interpolate', ['linear'], ['zoom'], 8, 9.5, 14, 12], 'text-max-width': 8,
+          'text-padding': 6, 'symbol-sort-key': ['match', ['get', 'class'], 'city', 0, 'town', 1, 2] },
+        paint: { 'text-color': c.town, 'text-opacity': 0.82, 'text-halo-color': c.halo, 'text-halo-width': 1.1 } },
+      ...bands,
+      // only the 46 wine countries of the atlas are named on the globe (all 200 were clutter), larger ones first
+      { id: 'country-name', type: 'symbol', source: 'wineland', maxzoom: 6.5,
+        layout: { 'text-field': ['upcase', ['get', 'name']], 'text-font': FONT_B, 'text-size': ['interpolate', ['linear'], ['zoom'], 1, ['-', 10.5, ['get', 'r']], 5, 13],
+          'symbol-sort-key': ['get', 'r'], 'text-padding': 3,
+          'text-letter-spacing': 0.18, 'text-max-width': 7 },
+        paint: { 'text-color': 'rgba(255,252,246,0.92)', 'text-halo-color': 'rgba(10,8,6,0.7)', 'text-halo-width': 1.2,
+          'text-opacity': ['interpolate', ['linear'], ['zoom'], 5.5, 1, 6.5, 0] } },
+    ],
+  };
+}
+
+/** The 1-degree squares of detailed outlines that are in view are loaded (and kept, up to 80) as the map moves. */
+async function loadCells() {
+  if (!map || map.getZoom() < CELL_ZOOM - 0.3) return;
+  cellIndex ??= new Set(await getJSON('data/web/borders/cells.json').catch(() => []));
+  const b = map.getBounds();
+  const want = [];
+  for (let x = Math.floor(b.getWest()); x <= Math.floor(b.getEast()); x++)
+    for (let y = Math.floor(b.getSouth()); y <= Math.floor(b.getNorth()); y++) {
+      const k = `${((x + 180) % 360 + 360) % 360 - 180}_${y}`;
+      if (cellIndex.has(k)) want.push(k);
+    }
+  if (want.length > 40) return; // too far out for detail (the overview layer shows)
+  const fresh = want.filter(k => !cells.has(k));
+  if (fresh.length) {
+    const got = await Promise.all(fresh.map(k => fetch(`data/web/borders/cells/${k}.json`).then(r => r.ok ? r.json() : EMPTY).catch(() => EMPTY)));
+    fresh.forEach((k, i) => cells.set(k, got[i].features));
+    while (cells.size > 80) cells.delete(cells.keys().next().value);
+  }
+  for (const k of want) { const v = cells.get(k); cells.delete(k); cells.set(k, v); } // most recent last
+  const keep = [...cells.keys()].slice(-Math.max(want.length, 24));
+  map.getSource('detail')?.setData({ type: 'FeatureCollection', features: keep.flatMap(k => cells.get(k) || []) });
+}
+
+let only = null; // ids kept by the filter page; other area names are hidden
+function bandFilter(z) {
+  const f = ['all', ['>=', ['get', 'z'], z], ['<', ['get', 'z'], z + 1]];
+  return only ? [...f, ['in', ['get', 'id'], ['literal', only]]] : f;
+}
+export function setFilter(ids) {
+  only = ids ? [...ids] : null;
+  if (map?.getLayer('area-name-3')) for (let z = 3; z <= 13; z++) map.setFilter(`area-name-${z}`, bandFilter(z));
+}
+
+function applySelection() {
+  if (!map?.getLayer('area-sel')) return; // (isStyleLoaded() also waits for every source, so it said no for seconds)
+  for (let z = 3; z <= 13; z++) map.setFilter(`area-name-${z}`, bandFilter(z));
+  const id = sel.id || '';
+  map.setFilter('area-sel', ['all', ['has', 'b'], ['==', ['get', 'id'], id]]);
+  map.setFilter('area-sel-fill', ['all', ['!', ['has', 'b']], ['==', ['get', 'id'], id]]);
+  map.setFilter('area-sel-w', ['==', ['get', 'id'], id]);
+  map.setFilter('area-sel-fill-w', ['==', ['get', 'id'], id]);
+  map.setFilter('area-kid', ['all', ['has', 'b'], ['in', ['get', 'id'], ['literal', sel.kids]]]);
+  map.setFilter('country-sel', ['==', ['get', 'iso'], sel.country || '']);
+}
+
+/** The area under a tap: a name first, then the most specific outline whose name would already show at this zoom
+ *  (so a tap on Burgundy from afar opens Burgundy, not a single climat), else the country. */
+function pick(pt) {
+  const z = map.getZoom();
+  const box = [[pt.x - 8, pt.y - 8], [pt.x + 8, pt.y + 8]];
+  const names = map.queryRenderedFeatures(box, { layers: map.getStyle().layers.filter(l => l.id.startsWith('area-name-')).map(l => l.id) });
+  if (names.length) return { kind: 'region', id: names[0].properties.id };
+  const cn = map.queryRenderedFeatures(box, { layers: ['country-name'] })[0];
+  if (cn) return { kind: 'country', id: cn.properties.iso };
+  const areas = map.queryRenderedFeatures(pt, { layers: ['area-hit-d', 'area-hit-w'] })
+    .map(f => f.properties).filter(p => p.id);
+  if (areas.length) {
+    const zOf = id => labelZ.get(id) ?? 99;
+    const fit = areas.filter(p => zOf(p.id) <= z + 1.2);
+    const best = (fit.length ? fit : areas).sort((a, b) => (fit.length ? b.d - a.d || zOf(b.id) - zOf(a.id) : zOf(a.id) - zOf(b.id)))[0];
+    return { kind: 'region', id: best.id };
+  }
+  const c = map.queryRenderedFeatures(pt, { layers: ['country-hit'] })[0];
+  return c ? { kind: 'country', id: c.properties.iso } : null;
+}
+const labelZ = new Map();
+
+export function init(el, opts) {
+  onPick = opts.onPick || onPick; padRaw = opts.padding || padRaw;
+  if (!window.maplibregl) return Promise.reject(new Error('MapLibre not loaded'));
+  map = new maplibregl.Map({
+    container: el, style: style(opts.dark), center: opts.center || [10, 35], zoom: opts.zoom ?? 1.6,
+    attributionControl: { compact: true }, maxPitch: 78, renderWorldCopies: false, fadeDuration: 180,
+    pixelRatio: Math.min(devicePixelRatio || 1, 2), cooperativeGestures: false, dragRotate: true, pitchWithRotate: true,
+    canvasContextAttributes: { antialias: true }, maxTileCacheZoomLevels: 6, localIdeographFontFamily: 'sans-serif',
+  });
+  map.touchZoomRotate.enableRotation();
+  // the credit starts folded to its (i) button (open, it covered the bottom of the map on phones); MapLibre opens it
+  // when the map first sizes itself, so fold it once that is done
+  const fold = () => map.getContainer().querySelector('.maplibregl-ctrl-attrib')?.classList.remove('maplibregl-compact-show');
+  map.once('idle', fold); map.once('load', fold);
+  ready = new Promise((res, rej) => {
+    // the style is enough to start moving: 'load' also waits for every tile and file in view (15-30 s on a slow line)
+    map.once('style.load', res);
+    map.once('error', e => { if (!map.loaded()) console.warn('Map', e?.error || e); });
+    setTimeout(() => rej(new Error('map load timeout')), 30000);
+  });
+  ready.then(() => {
+    map.setTerrain({ source: 'dem', exaggeration: 1.4 });
+    applySelection();
+    getJSON('data/web/countries.geojson').then(fc => map.getSource('wineland')?.setData({ type: 'FeatureCollection',
+      features: fc.features.filter(f => f.properties.lbl).map(f => ({ type: 'Feature', properties: { iso: f.properties.iso, name: f.properties.name, r: f.properties.lbl[2] || 3 },
+        geometry: { type: 'Point', coordinates: f.properties.lbl.slice(0, 2) } })) })).catch(() => {});
+    getJSON('data/web/borders/labels.json').then(fc => fc.features.forEach(f => labelZ.set(f.properties.id, f.properties.z))).catch(() => {});
+    loadCells();
+  }).catch(() => {});
+  map.on('moveend', () => { clearTimeout(cellTimer); cellTimer = setTimeout(loadCells, 120); opts.onMove?.(); });
+  map.on('click', e => { const hit = pick(e.point); if (hit) onPick(hit); });
+  // a pointer over an area or name shows it is tappable
+  map.on('mousemove', e => {
+    const f = map.queryRenderedFeatures(e.point, { layers: ['area-hit-d', 'area-hit-w', 'country-hit'] });
+    map.getCanvas().style.cursor = f.length ? 'pointer' : '';
+  });
+  return ready;
+}
+
+export const get = () => map;
+export const whenReady = () => ready || Promise.reject(new Error('no map'));
+
+export function setTheme(dark) {
+  if (!map) return;
+  const keep = map.getSource('detail')?._data;
+  map.setStyle(style(dark), { diff: true });
+  map.once('styledata', () => { if (keep) map.getSource('detail')?.setData(keep); map.setTerrain({ source: 'dem', exaggeration: 1.4 }); applySelection(); });
+}
+
+export function select({ id = null, kids = [], country = null } = {}) {
+  sel = { id, kids, country };
+  if (map) (map.getLayer('area-sel') ? applySelection() : map.once('style.load', applySelection));
+}
+
+const motion = () => !matchMedia('(prefers-reduced-motion: reduce)').matches;
+/** The map's own padding always equals the glass around it, so its centre is the middle of what you can see and every
+ *  framing below uses that one rule (passing padding to each call as well counted it twice). */
+function syncPad() {
+  const p = padFn(), c = map.getPadding();
+  map.getContainer().style.setProperty('--pad-b', p.bottom + 'px');
+  if (['top', 'bottom', 'left', 'right'].some(k => Math.abs((c[k] || 0) - p[k]) > 1)) map.setPadding(p);
+}
+function go(cam, ms) {
+  if (!map) return Promise.resolve();
+  syncPad();
+  return new Promise(res => {
+    const done = () => res();
+    if (!motion()) { map.jumpTo(cam); return res(); }
+    map.once('moveend', done);
+    // never pass duration: undefined (it replaces MapLibre's default and the flight runs on NaN)
+    map.flyTo({ ...cam, ...(ms ? { duration: ms } : { speed: 1.1 }), curve: 1.5 });
+  });
+}
+
+/** The whole wine world, over Europe and the Mediterranean (the opening view sweeps in from the Atlantic). */
+export function toWorld(intro) {
+  if (!map) return Promise.resolve();
+  if (intro && motion()) map.jumpTo({ center: [-48, 18], zoom: 0.9, pitch: 0, bearing: 0 });
+  return go({ center: [12, 38], zoom: innerWidth < 600 ? 1.3 : 1.9, pitch: 0, bearing: 0 }, intro ? 2800 : undefined);
+}
+
+function fit(bbox, { pitch = 0, bearing = 0, maxZoom = 12 } = {}) {
+  if (!map) return Promise.resolve();
+  syncPad(); // the bounds are fitted inside the map's padding
+  let cam = null;
+  try { cam = map.cameraForBounds([[bbox[0], bbox[1]], [bbox[2], bbox[3]]], { padding: 8, maxZoom, pitch, bearing }); } catch (e) { /* too small */ }
+  if (!cam) return Promise.resolve();
+  return go({ ...cam, pitch, bearing });
+}
+
+export const toCountry = bbox => fit(bbox, { maxZoom: 7.5 });
+
+/** An area: framed and tilted to show its relief, from the equator side as a grower would see the slopes. */
+export function toRegion(r) {
+  const b = r.bbox || (r.xy && [r.xy[0] - 0.08, r.xy[1] - 0.06, r.xy[0] + 0.08, r.xy[1] + 0.06]);
+  if (!b) return Promise.resolve();
+  const span = Math.max(b[2] - b[0], b[3] - b[1]);
+  const pitch = span > 3 ? 20 : span > 0.8 ? 42 : 58;
+  const bearing = (r.xy?.[1] ?? 1) >= 0 ? -12 : 168;
+  return fit(b, { pitch, bearing, maxZoom: r.bsrc === 'approx' ? 11 : 14 });
+}
+
+export function resize() { if (map) { map.resize(); syncPad(); } }
+export function zoomBy(d) { map?.easeTo({ zoom: map.getZoom() + d, duration: motion() ? 250 : 0 }); }
+export function panBy(dx, dy) { map?.panBy([dx, dy], { duration: motion() ? 200 : 0 }); }
+export function rotateBy(d) { map?.easeTo({ bearing: map.getBearing() + d, duration: motion() ? 250 : 0 }); }
+export function pickCentre() {
+  if (!map) return null;
+  const c = map.getCanvas();
+  return pick({ x: c.clientWidth / 2, y: c.clientHeight / 2 });
+}

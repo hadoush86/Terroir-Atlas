@@ -530,7 +530,7 @@ function legendBase(layers, meta) {
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v10-16';
+export const APP_VERSION = 'ta-v10-17';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]
@@ -547,7 +547,11 @@ export function aboutHTML(themePref = 'system') {
   <h2>Data and licences</h2><ul class="list">
   <li>Copernicus DEM GLO-30/GLO-90 © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA.</li>
   <li>Contains modified Copernicus Sentinel data (Sentinel-2 L2A), via Earth Search (Element 84) on AWS Open Data. This includes the flat satellite views of areas without an official outline; their approximate positions come from the official registers or from GeoNames (CC BY 4.0), as each area's sources say.</li>
-  <li>Globe: NASA Earth Observatory, Blue Marble Next Generation (Reto Stöckli), public domain.</li>
+  <li>Map imagery: EOxCloudless 2016 (https://cloudless.eox.at) by EOX IT Services GmbH (contains modified Copernicus Sentinel data 2016), CC BY 4.0.</li>
+  <li>Aerial photographs of France: IGN BD ORTHO via the Géoplateforme, Licence Ouverte 2.0 (Etalab). Aerial photographs of the United States: USGS The National Map, public domain.</li>
+  <li>Map relief: AWS Terrain Tiles (Mapzen terrarium; SRTM, GMTED2010, ETOPO1, USGS 3DEP and other national models), via the Registry of Open Data on AWS.</li>
+  <li>Rivers, towns, roads and country borders on the map © OpenStreetMap contributors (ODbL 1.0), © OpenMapTiles, served by OpenFreeMap.</li>
+  <li>Map engine: MapLibre GL JS (BSD 3-Clause).</li>
   <li>ISRIC SoilGrids 2.0 (CC BY 4.0).</li>
   <li>Climate: TerraClimate (Abatzoglou et al. 2018, CC0); CHELSA V2.1 (Karger et al. 2017, CC BY 4.0).</li>
   <li>Vineyard parcels © OpenStreetMap contributors, ODbL 1.0.</li>
