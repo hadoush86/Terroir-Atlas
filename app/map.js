@@ -74,6 +74,7 @@ function style(dark) {
       detail: { type: 'geojson', data: EMPTY, tolerance: 0.3 },
       labels: { type: 'geojson', data: 'data/web/borders/labels.json' },
       wineland: { type: 'geojson', data: EMPTY },
+      banks: { type: 'geojson', data: EMPTY },
     },
     layers: [
       { id: 'bg', type: 'background', paint: { 'background-color': dark ? '#05070b' : '#0c1420' } },
@@ -126,6 +127,13 @@ function style(dark) {
           'text-padding': 6, 'symbol-sort-key': ['match', ['get', 'class'], 'city', 0, 'town', 1, 2] },
         paint: { 'text-color': c.town, 'text-opacity': 0.82, 'text-halo-color': c.halo, 'text-halo-width': 1.1 } },
       ...bands,
+      // Bordeaux's three ensembles (Bordeaux AOC specification), named across the land between zooms 7 and 10.5
+      { id: 'bank-name', type: 'symbol', source: 'banks', minzoom: 7, maxzoom: 10.5,
+        layout: { 'text-field': ['format', ['upcase', ['get', 'name']], { 'font-scale': 1 }, '\n', {}, ['get', 'fr'], { 'font-scale': 0.62, 'text-font': ['literal', FONT_I] }],
+          'text-font': FONT_B, 'text-size': ['interpolate', ['linear'], ['zoom'], 7, 11.5, 10, 17], 'text-letter-spacing': 0.3,
+          'text-padding': 6, 'text-pitch-alignment': 'viewport' },
+        paint: { 'text-color': 'rgba(255,240,205,.82)', 'text-halo-color': 'rgba(20,16,10,.55)', 'text-halo-width': 1.4,
+          'text-opacity': ['interpolate', ['linear'], ['zoom'], 7, 0, 7.6, 1, 9.8, 1, 10.5, 0] } },
       // only the 46 wine countries of the atlas are named on the globe (all 200 were clutter), larger ones first
       { id: 'country-name', type: 'symbol', source: 'wineland', maxzoom: 6.5,
         layout: { 'text-field': ['upcase', ['get', 'name']], 'text-font': FONT_B, 'text-size': ['interpolate', ['linear'], ['zoom'], 1, ['-', 10.5, ['get', 'r']], 5, 13],
@@ -203,6 +211,9 @@ function pick(pt) {
   return c ? { kind: 'country', id: c.properties.iso } : null;
 }
 const labelZ = new Map();
+// the box a region page opens on, where far-off exclaves would shrink the view (build_borders.py frame_box)
+const frames = new Map();
+let labelsP = null;
 
 export function init(el, opts) {
   onPick = opts.onPick || onPick; padRaw = opts.padding || padRaw;
@@ -214,10 +225,19 @@ export function init(el, opts) {
     canvasContextAttributes: { antialias: true }, maxTileCacheZoomLevels: 6, localIdeographFontFamily: 'sans-serif',
   });
   map.touchZoomRotate.enableRotation();
-  // the credit starts folded to its (i) button (open, it covered the bottom of the map on phones); MapLibre opens it
-  // when the map first sizes itself, so fold it once that is done
-  const fold = () => map.getContainer().querySelector('.maplibregl-ctrl-attrib')?.classList.remove('maplibregl-compact-show');
-  map.once('idle', fold); map.once('load', fold);
+  // the credit stays folded to its (i) button (open, it covered the bottom of the map on phones): MapLibre opens it by
+  // itself whenever the credits arrive or the map changes size, so it is closed again unless the (i) was just tapped
+  const fold = () => {
+    const at = map.getContainer().querySelector('.maplibregl-ctrl-attrib');
+    if (!at || at.dataset.fold) return;
+    at.dataset.fold = '1';
+    let tapped = 0;
+    at.addEventListener('click', () => { tapped = Date.now(); }, true);
+    const shut = () => { if (at.classList.contains('maplibregl-compact-show') && Date.now() - tapped > 600) at.classList.remove('maplibregl-compact-show'); };
+    new MutationObserver(shut).observe(at, { attributes: true, attributeFilter: ['class'] });
+    shut();
+  };
+  fold(); map.once('load', fold);
   ready = new Promise((res, rej) => {
     // the style is enough to start moving: 'load' also waits for every tile and file in view (15-30 s on a slow line)
     map.once('style.load', res);
@@ -230,7 +250,12 @@ export function init(el, opts) {
     getJSON('data/web/countries.geojson').then(fc => map.getSource('wineland')?.setData({ type: 'FeatureCollection',
       features: fc.features.filter(f => f.properties.lbl).map(f => ({ type: 'Feature', properties: { iso: f.properties.iso, name: f.properties.name, r: f.properties.lbl[2] || 3 },
         geometry: { type: 'Point', coordinates: f.properties.lbl.slice(0, 2) } })) })).catch(() => {});
-    getJSON('data/web/borders/labels.json').then(fc => fc.features.forEach(f => labelZ.set(f.properties.id, f.properties.z))).catch(() => {});
+    getJSON('data/web/banks.json').then(b => map.getSource('banks')?.setData({ type: 'FeatureCollection',
+      features: Object.values(b.zones).map(z => ({ type: 'Feature', properties: { name: z.name, fr: z.fr }, geometry: { type: 'Point', coordinates: z.xy } })) })).catch(() => {});
+    labelsP = getJSON('data/web/borders/labels.json').then(fc => fc.features.forEach(f => {
+      labelZ.set(f.properties.id, f.properties.z);
+      if (f.properties.f) frames.set(f.properties.id, f.properties.f);
+    })).catch(() => {});
     loadCells();
   }).catch(() => {});
   map.on('moveend', () => { clearTimeout(cellTimer); cellTimer = setTimeout(loadCells, 120); opts.onMove?.(); });
@@ -261,14 +286,21 @@ export function select({ id = null, kids = [], country = null } = {}) {
 const motion = () => !matchMedia('(prefers-reduced-motion: reduce)').matches;
 /** The map's own padding always equals the glass around it, so its centre is the middle of what you can see and every
  *  framing below uses that one rule (passing padding to each call as well counted it twice). */
-function syncPad() {
+// setPadding is a jumpTo, which cancels a flight: while the camera moves (Safari resizes the page as its toolbar settles
+// and the title loads), keep the change for when it stops, or every flight ended halfway
+let padLater = false;
+function syncPad(now) {
+  if (!now && map.isMoving()) {
+    if (!padLater) { padLater = true; map.once('moveend', () => { padLater = false; syncPad(); }); }
+    return;
+  }
   const p = padFn(), c = map.getPadding();
   map.getContainer().style.setProperty('--pad-b', p.bottom + 'px');
   if (['top', 'bottom', 'left', 'right'].some(k => Math.abs((c[k] || 0) - p[k]) > 1)) map.setPadding(p);
 }
 function go(cam, ms) {
   if (!map) return Promise.resolve();
-  syncPad();
+  map.stop(); syncPad(true); // a new flight replaces the old one, so the padding can be set now
   return new Promise(res => {
     const done = () => res();
     if (!motion()) { map.jumpTo(cam); return res(); }
@@ -287,7 +319,7 @@ export function toWorld(intro) {
 
 function fit(bbox, { pitch = 0, bearing = 0, maxZoom = 12 } = {}) {
   if (!map) return Promise.resolve();
-  syncPad(); // the bounds are fitted inside the map's padding
+  map.stop(); syncPad(true); // the bounds are fitted inside the map's padding
   let cam = null;
   try { cam = map.cameraForBounds([[bbox[0], bbox[1]], [bbox[2], bbox[3]]], { padding: 8, maxZoom, pitch, bearing }); } catch (e) { /* too small */ }
   if (!cam) return Promise.resolve();
@@ -297,8 +329,9 @@ function fit(bbox, { pitch = 0, bearing = 0, maxZoom = 12 } = {}) {
 export const toCountry = bbox => fit(bbox, { maxZoom: 7.5 });
 
 /** An area: framed and tilted to show its relief, from the equator side as a grower would see the slopes. */
-export function toRegion(r) {
-  const b = r.bbox || (r.xy && [r.xy[0] - 0.08, r.xy[1] - 0.06, r.xy[0] + 0.08, r.xy[1] + 0.06]);
+export async function toRegion(r) {
+  if (labelsP) await Promise.race([labelsP, new Promise(res => setTimeout(res, 1500))]);
+  const b = frames.get(r.id) || r.bbox || (r.xy && [r.xy[0] - 0.08, r.xy[1] - 0.06, r.xy[0] + 0.08, r.xy[1] + 0.06]);
   if (!b) return Promise.resolve();
   const span = Math.max(b[2] - b[0], b[3] - b[1]);
   const pitch = span > 3 ? 20 : span > 0.8 ? 42 : 58;

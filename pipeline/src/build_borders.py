@@ -14,7 +14,7 @@ Inputs: data/web/regions.json (built by build_web.py) and the boundary files nam
 Run: .venv/bin/python pipeline/src/build_borders.py
 """
 import json, math, pathlib, sys
-from shapely.geometry import shape, mapping
+from shapely.geometry import shape, mapping, box
 from shapely.validation import make_valid
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
@@ -73,6 +73,41 @@ def clean(g, close, min_part, min_hole, tol):
     return out if out is not None and not out.is_empty else None
 
 
+def frame_box(g):
+    """The box a region page opens on, when it differs from the outline's: small pieces far from the main body (legal
+    exclaves such as the Rheingau's Böddiger Berg, 130 km north) stay on the map but would otherwise shrink the view to
+    nothing. Pieces within ~5 km of each other form one cluster (parcel-built outlines are thousands of pieces); the
+    largest clusters are kept until they hold 80% of the area, then any other cluster that lies within twice the kept
+    box's size of it (Chablis stays in Bourgogne). Returns None when the frame is (nearly) the whole outline."""
+    from shapely.ops import unary_union as uu
+    parts = [g] if g.geom_type == "Polygon" else list(g.geoms)
+    if len(parts) < 2:
+        return None
+    blobs = uu([p.buffer(0.05, 4) for p in parts])
+    blobs = [blobs] if blobs.geom_type == "Polygon" else list(blobs.geoms)
+    if len(blobs) < 2:
+        return None
+    clusters = sorted(([p for p in parts if p.intersects(b)] for b in blobs), key=lambda c: -sum(p.area for p in c))
+    total = sum(p.area for p in parts) or 1
+    kept, rest, acc = [], [], 0.0
+    for c in clusters:
+        if acc < 0.8 * total:
+            kept += c; acc += sum(p.area for p in c)
+        else:
+            rest.append(c)
+    kx0, ky0, kx1, ky1 = uu(kept).bounds
+    gx, gy = kx1 - kx0, ky1 - ky0
+    near = box(kx0 - 2 * gx, ky0 - 2 * gy, kx1 + 2 * gx, ky1 + 2 * gy)
+    for c in rest:
+        if any(p.intersects(near) for p in c):
+            kept += c
+    fx0, fy0, fx1, fy1 = uu(kept).bounds
+    x0, y0, x1, y1 = g.bounds
+    if (fx1 - fx0) * (fy1 - fy0) > 0.6 * (x1 - x0) * (y1 - y0):
+        return None
+    return [round(fx0, 4), round(fy0, 4), round(fx1, 4), round(fy1, 4)]
+
+
 def label_zoom(span):
     """Zoom from which a name is shown: about when the area is 60-100 px across on screen."""
     return max(3.0, min(13.0, round(math.log2(360 / max(span, 0.01)) - 1.6, 1)))
@@ -90,6 +125,7 @@ def main():
 
     OUT.mkdir(exist_ok=True)
     world, per_c, labels = [], {}, []
+    props_frame = {}
     n_out = 0
     for r in regs:
         f = DATA / "regions" / f"{r['id']}.json"
@@ -113,6 +149,9 @@ def main():
                 if g is not None and not g.is_empty:
                     n_out += 1
                     x0, y0, x1, y1 = g.bounds
+                    fb = frame_box(g)
+                    if fb:
+                        props_frame[r["id"]] = fb
                     span = max(x1 - x0, y1 - y0)
                     # ~40 m closing, 0.2 ha pieces; lines to ~20 m on small areas, coarser on very large ones
                     det = clean(g, 0.0004, 2e-7, 2e-6, max(0.0002, span / 2500))
@@ -153,6 +192,8 @@ def main():
                 b = r.get("bbox")
                 span = max(b[2] - b[0], b[3] - b[1]) if b else 0.2
             lp = dict(props, z=label_zoom(span), o=1 if bf else 0)
+            if r["id"] in props_frame:
+                lp["f"] = props_frame[r["id"]]
             labels.append({"type": "Feature", "properties": lp,
                            "geometry": {"type": "Point", "coordinates": [round(r["xy"][0], 5), round(r["xy"][1], 5)]}})
 

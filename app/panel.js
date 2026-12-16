@@ -59,6 +59,30 @@ const sameName = (a, b) => !a || !b || a.toLowerCase().includes(b.toLowerCase())
 let regionsP = null;
 const regions = () => (regionsP ||= getJSON('data/web/regions.json'));
 const countries = () => getJSON('data/web/countries.json');
+let banksP;
+const banks = () => (banksP ||= getJSON('data/web/banks.json').catch(() => null));
+
+/** Bordeaux's Left Bank, Right Bank and Entre-Deux-Mers: the three ensembles of the Bordeaux AOC specification. */
+function bankBlock(id, bk, rs) {
+  if (!bk) return '';
+  const Z = bk.zones, a = bk.areas[id];
+  const src = `<p class="note expert-only">The three ensembles are defined in ${esc(bk.source.title)} (${esc(bk.source.publisher)}). ${esc(bk.source.method)}
+    The banks are a way of reading Bordeaux, not appellations of their own.</p>`;
+  if (id === 'fr-bordeaux') {
+    const group = k => rs.filter(x => bk.areas[x.id]?.bank === k).sort((x, y) => (y.rk || 0) - (x.rk || 0));
+    return `<h2>Left Bank, Right Bank</h2>
+      <p>The Garonne and the Dordogne meet at the Bec d'Ambès to form the Gironde estuary, and the specification reads the vineyard as three ensembles.
+      In the appellations' own specifications, the <b>Left Bank</b> is gravel terraces along the estuary (Margaux, Pauillac); the <b>Right Bank</b> is
+      Saint-Émilion's limestone plateau with its clay-limestone soils and Pomerol's gravel over clay; <b>Entre-Deux-Mers</b>, between the rivers, is a
+      clay-limestone plateau whose appellation makes dry white wines, while Cadillac, facing Sauternes across the Garonne, makes sweet ones.</p>
+      ${['left', 'right', 'between'].map(k => `<h3>${esc(Z[k].name)} <span class="sub">${esc(Z[k].fr)}</span></h3><p class="note">${esc(Z[k].says)}</p>
+        ${group(k).map(x => regionButton(x)).join('')}`).join('')}${src}`;
+  }
+  if (!a) return '';
+  if (a.bank) return `<p>Bordeaux <b>${esc(Z[a.bank].name)}</b> (${esc(Z[a.bank].fr)}): ${esc(Z[a.bank].says)}.</p>${src}`;
+  if (a.spans?.length) return `<p>Covers ${a.spans.map(k => `the <b>${esc(Z[k].name)}</b>`).join(', ').replace(/, ([^,]*)$/, ' and $1')} of Bordeaux.</p>${src}`;
+  return '';
+}
 
 function regionButton(r, cname) {
   const n = rname(r);
@@ -375,7 +399,8 @@ const FR_BASINS = {
 };
 
 export async function regionSheet(id, meta) {
-  const [r, rs, cs, gn, w, sd, vb] = await Promise.all([getJSON(`data/regions/${id}.json`), regions(), countries(), grapeNames(), wineData(id), sommData(id), vintageBlock(id).catch(() => '')]);
+  const r0 = id.startsWith('fr-') ? 'FR' : '';
+  const [r, rs, cs, gn, w, sd, vb, bk] = await Promise.all([getJSON(`data/regions/${id}.json`), regions(), countries(), grapeNames(), wineData(id), sommData(id), vintageBlock(id).catch(() => ''), r0 === 'FR' ? banks() : null]);
   const wb = winesBlock(w, gn, r);  // main grapes from the region record take precedence (shown in the glance block)
   const c = cs.find(x => x.iso === r.country);
   const cl = r.classification;
@@ -389,6 +414,7 @@ export async function regionSheet(id, meta) {
       ${r.name.alt?.length ? '<br>Also: ' + r.name.alt.map(esc).join(', ') : ''}</p>
     <div class="tags">${cl.register_id ? `<span class="tag">${esc(cl.register_id)}</span>` : ''}<span class="tag">${esc(statusLabel(cl.status))}</span>
       ${cl.eu_protection_date ? `<span class="tag">EU protection ${esc(cl.eu_protection_date)}</span>` : ''}
+      ${bk?.areas[id]?.bank ? `<span class="tag bank">${esc(bk.zones[bk.areas[id].bank].name)}</span>` : ''}
       ${loc.boundary_source_tier === 'approx' && !loc.boundary_file ? '<span class="tag warn">approximate position, no boundary yet</span>' : loc.boundary_source_tier ? `<span class="tag ${loc.boundary_source_tier === 'official' ? '' : 'warn'}">boundary: ${esc(loc.boundary_source_tier.replace('_', ' '))}</span>` : '<span class="tag warn">no boundary yet</span>'}</div>
     ${r.political_note ? `<p class="note">${esc(r.political_note)}</p>` : ''}
     ${cl.status === 'unregulated' && cl.status_note ? `<p class="note">${esc(cl.status_note)}</p>` : ''}
@@ -397,6 +423,7 @@ export async function regionSheet(id, meta) {
     ${parent ? `<p>Part of ${regionButton(parent)}</p>` : ''}
     ${kids.length ? `<h2>Sub-regions</h2>${kids.map(k => regionButton(k)).join('')}` : ''}
     ${me?.bs?.length ? `<p>Wine basin: ${me.bs.map(b => esc(FR_BASINS[b] || b)).join(' and ')}</p><p class="note expert-only">Under the annex of Décret n° 2008-1359 (Journal officiel, 20 December 2008), placed from the départements and cantons the area covers.</p>` : ''}
+    ${bankBlock(id, bk, rs)}
     ${inside ? `<p>Lies within the official area of ${regionButton(inside)}</p>` : ''}
     ${inner.length ? `<h2>Appellations within this area (${inner.length})</h2>${inner.map(k => regionButton(k)).join('')}
       <p class="note">Found by comparing the officially delimited areas; each is a separate appellation, not a legal sub-region.</p>` : ''}
@@ -530,7 +557,7 @@ function legendBase(layers, meta) {
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v10-17';
+export const APP_VERSION = 'ta-v10-18';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]

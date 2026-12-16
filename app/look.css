@@ -465,3 +465,4 @@ body.stand #standC { bottom: calc(84px + var(--safe-b)); }
 #map .maplibregl-ctrl-attrib-button { filter: invert(1); }
 #map .maplibregl-ctrl-bottom-right { bottom: max(0px, calc(var(--pad-b, 0px) - 14px)); }
 #map .maplibregl-ctrl-bottom-left { bottom: max(0px, calc(var(--pad-b, 0px) - 14px)); }
+#sheet .tag.bank { border-color: var(--accent); color: var(--accent); }
