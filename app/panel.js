@@ -121,6 +121,11 @@ export async function countrySheet(iso) {
 // ---- Country guide (Phase 2 rework, 16 Dec 2026): signature grapes (Eurostat vineyard survey, CC BY 4.0), how the
 // country's classification works (glossary definitions), and where a beginner can start (a stated, data-only rule).
 let cgP = null, startP = null;
+// outside the EU the atlas takes PDO/PGI names from the EU or UK register; both define the terms the same way
+const NON_EU_DEF = {
+  PDO: 'A protected designation of origin: all the grapes come from the named area, the wine is made there, and its character is due to that place. The atlas takes these names from the EU or UK register of protected names, which both use this definition.',
+  PGI: 'A protected geographical indication: at least 85% of the grapes come from the named area, and the wine is made there. The atlas takes these names from the EU or UK register of protected names, which both use this definition.' };
+const EU_MEMBERS = new Set(['AT', 'BE', 'BG', 'HR', 'CY', 'CZ', 'DK', 'EE', 'FI', 'FR', 'DE', 'GR', 'HU', 'IE', 'IT', 'LV', 'LT', 'LU', 'MT', 'NL', 'PL', 'PT', 'RO', 'SK', 'SI', 'ES', 'SE']);
 async function countryGuide(iso, c, list) {
   const [cg, st] = await Promise.all([(cgP ||= getJSON('data/web/country_grapes.json').catch(() => null)),
     (startP ||= Promise.all(['curated', 'wines', 'typical'].map(f => getJSON(`data/web/${f}.json`).catch(() => [])))
@@ -135,9 +140,11 @@ async function countryGuide(iso, c, list) {
   else out.push(`<p class="note">Not available: the national planting statistics loaded so far (Eurostat's vineyard survey) cover EU countries only.${['US', 'AR'].includes(iso) ? ' Region pages show what is planted under Typical grapes, from official state or national statistics.' : ''}</p>`);
   // classification explainer: the levels this country uses in the atlas, with their legal meaning where the glossary has one
   const lv = new Map(); for (const r of list) lv.set(r.lvl, (lv.get(r.lvl) || 0) + 1);
+  const inEU = EU_MEMBERS.has(iso);
   out.push(`<h2>How the classification works</h2><dl>${[...lv].sort((a, b) => b[1] - a[1]).map(([l, n]) => {
     const m = levelMeaning(l);
-    return `<dt>${esc(l)} · ${fmt(n)} area${n === 1 ? '' : 's'}</dt><dd>${m ? `${esc(m.text)} <a class="link" href="#/glossary">Glossary</a>` : '<span class="na">A plain explanation of this level is not written yet; the official register is linked on each area’s page.</span>'}</dd>`;
+        const txt = m && !inEU && NON_EU_DEF[l] ? NON_EU_DEF[l] : m?.text;
+    return `<dt>${esc(l)} · ${fmt(n)} area${n === 1 ? '' : 's'}</dt><dd>${m ? `${esc(txt)} <a class="link" href="#/glossary">Glossary</a>` : '<span class="na">A plain explanation of this level is not written yet; the official register is linked on each area’s page.</span>'}</dd>`;
   }).join('')}</dl>`);
   // where to start: ranked only by how much the atlas can show, never by wine quality
   const score = r => (st.cu.has(r.id) ? 4 : 0) + (st.wi.has(r.id) ? 2 : 0) + (st.ty.has(r.id) ? 1 : 0) + (r.tile ? 1 : 0);
@@ -729,7 +736,7 @@ function legendBase(layers, meta, id) {
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v10-33';
+export const APP_VERSION = 'ta-v10-34';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]

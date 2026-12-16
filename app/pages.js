@@ -38,7 +38,7 @@ const GLOSSARY = [
 /** Plain meaning of a classification level, from the glossary, for the country page explainer (null when none is written). */
 const LEVEL_KEY = { PDO: 'PDO (protected designation of origin)', 'AOC/AOP': 'AOC / AOP', PGI: 'PGI (protected geographical indication)', AVA: 'AVA (American Viticultural Area)' };
 export function levelMeaning(lvl) {
-  const k = LEVEL_KEY[lvl] || (/^(DOP|DO \()/.test(lvl) ? LEVEL_KEY.PDO : /^IGP/.test(lvl) ? LEVEL_KEY.PGI : null);
+  const k = LEVEL_KEY[lvl];  // exact labels only: a national term (Brazil's DO, Moldova's DOP) is not assumed to match the EU one
   const e = k && GLOSSARY.find(x => x[0] === k);
   return e ? { term: e[0], text: e[1], sources: e[2], anchor: 'g-' + e[0].replace(/[^a-z]+/gi, '-').toLowerCase() } : null;
 }
@@ -82,6 +82,7 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['2026-12-16', '10.34', ['Country pages explain PDO and PGI only where those exact terms apply; national terms such as Brazil’s DO are not assumed to mean the same.']],
   ['2026-12-16', '10.33', ['The page title stays readable over space when the map is zoomed out, in the light theme too.', 'The filter page opens at the top.']],
   ['2026-12-16', '10.32', ['Typical serving, glass, decanting, ageing, food, price tier, pronunciation, “if you like this, try” and producer tiers for Napa Valley, Barossa Valley, Marlborough, Mendoza, Champagne, Barolo and Chablis, each line with its source and labelled typical, not legal.',
     'Chablis page no longer contradicts itself about grapes, sub-regions and serving advice.',
