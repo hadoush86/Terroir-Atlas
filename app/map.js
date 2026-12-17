@@ -594,7 +594,7 @@ function keepPin() {
   let bottom = box.height - 8;
   for (const el of [document.getElementById('places'), document.getElementById('sheet')]) {
     const r = el?.getBoundingClientRect(); // only bars that run across the map from below: the photo strip, a bottom sheet
-    if (r && r.height && r.width > box.width * 0.5 && r.top > box.top + box.height * 0.3) bottom = Math.min(bottom, r.top - box.top);
+    if (r && r.height && r.width > box.width * 0.25 && r.top > box.top + box.height * 0.3) bottom = Math.min(bottom, r.top - box.top);
   }
   let top = pad.top; const left = pad.left, p = map.project(p0[0]);
   // the title card and the layer buttons under it stand over the map's top left (review: on iPhone the pin hid behind Layers)
