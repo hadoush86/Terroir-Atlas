@@ -45,6 +45,18 @@
    }
   ]
  },
+ "area": {
+  "text": "A Mediterranean climate: dry, with low humidity and fairly low rainfall. About 250–370 m above sea level; 1,710 heat degree-days; January mean 21.4 °C; 160 mm of rain in the growing season; harvest from late February to late April. Soils vary widely, from clay loam to sand.",
+  "src": [
+   {
+    "url": "https://www.winecompanion.com.au/imported/locations/sa/barossa/barossa-valley",
+    "title": "Barossa Valley (facts from James Halliday’s Wine Atlas of Australia)",
+    "publisher": "Halliday Wine Companion",
+    "accessed": "2026-12-17",
+    "tier": "reliable"
+   }
+  ]
+ },
  "oldvines": {
   "text": "Old Vine Charter (2009): Old Vine 35+ years, Survivor 70+, Centenarian 100+, Ancestor 125+. Some vines date from 1843.",
   "src": [
@@ -84,7 +96,17 @@
   ]
  },
  "glass": {
-  "na": "Not available: no checked source gives a glass for this wine."
+  "text": "General guidance for red wine: a stemmed glass with a wide, rounded bowl that closes in at the top; fill it to about a third and hold it by the foot.",
+  "general": true,
+  "src": [
+   {
+    "url": "https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-kind-of-glass/choosing-the-right-wine-glass-for-an-intense-tasting-experience,3464,17602.html",
+    "title": "Choosing the right wine glass (general guide)",
+    "publisher": "BIVB, bourgogne-wines.com",
+    "accessed": "2026-12-16",
+    "tier": "official"
+   }
+  ]
  },
  "age": {
   "text": "Traditional styles: decades. Fragrant modern styles: earlier drinking (no figure given).",
@@ -99,10 +121,33 @@
   ]
  },
  "food": {
-  "na": "Not available: the region’s official wine body publishes no food pairings, and no other reliable source has been checked yet."
+  "text": "Grilled or roast beef, especially rare or with a pepper sauce; barbecue such as ribs, spicy sausages and smoked brisket.",
+  "src": [
+   {
+    "url": "https://www.matchingfoodandwine.com/news/pairings/5-of-the-best-food-pairings-for-australian-shiraz/",
+    "title": "Six of the best food pairings for Australian Shiraz (Fiona Beckett, 26 Jan 2025)",
+    "publisher": "Matching Food & Wine",
+    "accessed": "2026-12-17",
+    "tier": "reliable"
+   }
+  ]
  },
+ "foods": [
+  "meat",
+  "pork"
+ ],
  "price": {
-  "na": "Not available: Wine Australia’s regional price data is for levy payers only."
+  "tier": "Premium",
+  "text": "Barossa Valley Shiraz grapes averaged A$1,905 a tonne in 2025, nearly three times South Australia’s average of A$700 for all wine grapes (our comparison).",
+  "src": [
+   {
+    "url": "https://www.safarmer.com.au/crush-survey-shows-a-rebound-in-2025/",
+    "title": "Crush survey shows a rebound in 2025 (reporting Wine Australia’s SA Winegrape Crush Survey 2025)",
+    "publisher": "SA Farmer (South Australian Farmers Federation)",
+    "accessed": "2026-12-17",
+    "tier": "reliable"
+   }
+  ]
  },
  "try": [
   {

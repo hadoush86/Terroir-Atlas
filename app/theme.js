@@ -20,11 +20,16 @@ function apply() {
   listeners.forEach(f => f(t));
 }
 export function setTheme(pref) {
-  try { localStorage.setItem(KEY, pref); } catch {}
+  try { if (pref === 'system') localStorage.removeItem(KEY); else localStorage.setItem(KEY, pref); } catch {}
   apply();
 }
 export function onTheme(f) { listeners.add(f); }
-mq.addEventListener?.('change', () => { if (themePref() === 'system') apply(); });
+// System: follow the device. Safari does not always send the change event to a page in the background or restored
+// from its back-forward cache (review: the app stayed light under System), so check again whenever the page shows.
+const follow = () => { if (themePref() === 'system' && document.documentElement.dataset.theme !== resolvedTheme()) apply(); };
+if (mq.addEventListener) mq.addEventListener('change', follow); else mq.addListener?.(follow);
+addEventListener('pageshow', follow); addEventListener('focus', follow);
+document.addEventListener('visibilitychange', () => { if (!document.hidden) follow(); });
 apply();
 
 /** Scene colours per appearance (the 3D background behind the globe and the terrain). */

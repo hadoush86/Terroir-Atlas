@@ -111,13 +111,13 @@ async function renderHero() {
   place = null;
   if (w.kind === 'globe') {
     key = 'globe';
-    html = eyebrow([['Terroir Atlas']]) + `<h2>The world of wine</h2><p class="sub">${CN.size} countries, ${fmt(REG.length)} wine areas, ${fmt([...TILED.values()].reduce((s, l) => s + l.length, 0))} in 3D</p>`;
+    html = eyebrow([['Terroir Atlas']]) + `<p class="ttl">The world of wine</p><p class="sub">${CN.size} countries, ${fmt(REG.length)} wine areas, ${fmt([...TILED.values()].reduce((s, l) => s + l.length, 0))} in 3D</p>`;
   } else if (w.kind === 'c') {
     const c = CN.get(w.id);
     key = 'c' + w.id;
     const n = REG.filter(r => r.c === w.id).length, n3 = (TILED.get(w.id) || []).length;
     const xy = centre(w.id); if (xy) place = { iso: w.id, lon: xy[0], lat: xy[1], name: c.name };
-    html = eyebrow([['Terroir Atlas', '#/'], ...(localAlt(c.local, w.id) && c.local !== c.name ? [[c.local]] : [])]) + `<h2>${esc(c.name)}</h2>
+    html = eyebrow([['Terroir Atlas', '#/'], ...(localAlt(c.local, w.id) && c.local !== c.name ? [[c.local]] : [])]) + `<p class="ttl">${esc(c.name)}</p>
       <p class="sub">${fmt(n)} wine area${n === 1 ? '' : 's'}${n3 ? `, ${fmt(n3)} in 3D` : ''}</p>${place ? '<p class="lt"></p>' : ''}`;
   } else if (w.kind === 'r') {
     const r = BY.get(w.id);
@@ -126,12 +126,12 @@ async function renderHero() {
     const c = CN.get(r.c);
     if (r.xy) place = { iso: r.c, lon: r.xy[0], lat: r.xy[1], name: nameOf(r) };
     const sub = [lvlName(r.lvl, r.c), r.en && r.en !== nameOf(r) ? r.en : null, r.alt && r.alt !== nameOf(r) ? r.alt : null].filter(Boolean).slice(0, 2).join(' · ');
-    html = eyebrow([[c?.name || r.c, `#/c/${r.c}`], ...chain]) + `<h2>${esc(nameOf(r))}</h2>${sub ? `<p class="sub">${esc(sub)}</p>` : ''}${place ? '<p class="lt"></p>' : ''}`;
+    html = eyebrow([[c?.name || r.c, `#/c/${r.c}`], ...chain]) + `<p class="ttl">${esc(nameOf(r))}</p>${sub ? `<p class="sub">${esc(sub)}</p>` : ''}${place ? '<p class="lt"></p>' : ''}`;
   } else {
     const t = sheetTitle() || document.title.replace(/ · Terroir Atlas$/, '');
     key = 'p' + w.id + t;
     const kind = w.kind === 'g' ? 'Grape' : w.id === '#/fav' ? 'Your list' : w.id === '#/f' ? 'Find' : w.id === '#/x' ? 'Side by side' : w.id === '#/help' ? 'Guide' : w.id === '#/404' ? 'Not found' : '';
-    html = eyebrow([['Terroir Atlas', '#/'], ...(kind ? [[kind]] : [])]) + `<h2>${esc(t || 'Terroir Atlas')}</h2>`;
+    html = eyebrow([['Terroir Atlas', '#/'], ...(kind ? [[kind]] : [])]) + `<p class="ttl">${esc(t || 'Terroir Atlas')}</p>`;
   }
   if (key !== heroKey) {
     heroKey = key; hero.innerHTML = html;
@@ -448,7 +448,8 @@ const NOTE = {
 };
 const mode = () => app.classList.contains('mode-expert') ? 'expert' : 'beginner';
 function tile(k, label, val, pressed) {
-  return `<button class="tile" type="button" data-look="${k}"${pressed == null ? '' : ` aria-pressed="${pressed}"`}>
+  // a tile that steps through several values says its current value when read aloud (review: no selected state)
+  return `<button class="tile" type="button" data-look="${k}"${pressed == null ? '' : ` aria-pressed="${pressed}"`} aria-label="${label}: ${String(val).replace(/"/g, '')}. Tap to change">
     <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${IC[k]}</svg>
     <b>${label}</b><small>${val}</small></button>`;
 }
@@ -491,3 +492,32 @@ $('#about-body').addEventListener('click', e => {
 });
 
 applySettings();
+
+// ---------------------------------------------------------------- tooltips for icon-only buttons (review)
+// A small label shows the button's name: on mouse hover, on keyboard focus, and on a long press with a finger.
+// The name itself is already read aloud from aria-label; this is the visible equivalent.
+{
+  const tip = Object.assign(document.createElement('div'), { id: 'tip', role: 'tooltip', hidden: true });
+  document.body.append(tip);
+  const ICON = '#rail button, #btn-back, .fav-star, #map .maplibregl-ctrl-compass, #toolbar .pfold, #dock > .pfold, #side-fold';
+  let cur = null, lp = 0;
+  const show = el => {
+    const t = el.getAttribute('aria-label') || el.getAttribute('title'); if (!t || el.textContent.trim()) return;
+    cur = el; tip.textContent = t.replace(/, click to reset north$/, ': tap to turn north up'); tip.hidden = false;
+    const r = el.getBoundingClientRect(), w = tip.offsetWidth, h = tip.offsetHeight;
+    let x = r.left + r.width / 2 - w / 2, y = r.bottom + 8;
+    if (y + h > innerHeight - 8) y = r.top - h - 8;
+    tip.style.left = `${Math.max(8, Math.min(innerWidth - w - 8, x))}px`; tip.style.top = `${y}px`;
+    el.setAttribute('aria-describedby', 'tip');
+  };
+  const hide = () => { tip.hidden = true; cur?.removeAttribute('aria-describedby'); cur = null; clearTimeout(lp); };
+  document.addEventListener('pointerover', e => { const el = e.target.closest?.(ICON); if (e.pointerType === 'mouse' && el && el !== cur) show(el); });
+  document.addEventListener('pointerout', e => { if (cur && e.pointerType === 'mouse' && !cur.contains(e.relatedTarget)) hide(); });
+  document.addEventListener('focusin', e => { const el = e.target.closest?.(ICON); if (el && el.matches(':focus-visible')) show(el); else hide(); });
+  document.addEventListener('focusout', hide);
+  document.addEventListener('pointerdown', e => { hide(); const el = e.target.closest?.(ICON);
+    if (el && e.pointerType === 'touch') lp = setTimeout(() => show(el), 450); });
+  document.addEventListener('pointerup', () => clearTimeout(lp));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') hide(); });
+  addEventListener('scroll', hide, true);
+}

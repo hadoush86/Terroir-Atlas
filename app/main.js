@@ -391,6 +391,7 @@ async function enterStudy() {
   const regs = await getJSON('data/web/regions.json');
   const r = regs.find(x => x.id === id);
   if (!r?.tile || !renderer || state.study) return !!state.study;
+  state.mapView = M.saveView();
   statusEl.textContent = 'Loading 3D study…';
   let tile;
   try { tile = await tiles.get(r.tile); } catch (e) { console.error('Terrain failed', r.tile, e); showError('The 3D study did not load. Check your connection and try again.'); return false; }
@@ -422,7 +423,7 @@ function exitStudy() {
   Object.assign(state.layers, LAYERS0);
   document.querySelectorAll('[data-layer]').forEach(x => x.setAttribute('aria-pressed', String(!!state.layers[x.dataset.layer])));
   $('#legend').hidden = true;
-  M.resize();
+  M.resize(); M.restoreView(state.mapView); state.mapView = null;
 }
 $('#btn-study').addEventListener('click', () => { state.study ? exitStudy() : enterStudy(); });
 
@@ -561,7 +562,36 @@ canvas.addEventListener('pointerup', e => {
   const rect = canvas.getBoundingClientRect();
   const ndc = new THREE.Vector2(((e.clientX - rect.left) / rect.width) * 2 - 1, -((e.clientY - rect.top) / rect.height) * 2 + 1);
   if (state.study && state.tool === 'profile') profilePick(ndc);
+  else if (state.study) pointReadout(ndc);
 });
+
+/** Slope, facing and soil at a tapped point, in words under the key: the coloured layers do not rely on colour alone
+ *  (review). Slope and facing come from the terrain heights; the soil from the soil picture's colour at that point. */
+function pointReadout(ndc) {
+  const tile = state.tile, L = state.layers; if (!tile?.mesh || !(L.slope || L.soil || L.aspect)) return;
+  const ray = new THREE.Raycaster(); ray.setFromCamera(ndc, camera);
+  const hit = ray.intersectObject(tile.mesh)[0]; if (!hit) return;
+  const res = tile.meta.grid.res_m, gx = (hit.point.x + tile.W * res / 2) / res, gy = (hit.point.z + tile.H * res / 2) / res;
+  const dzx = (tile.height(gx + 1, gy) - tile.height(gx - 1, gy)) / (2 * res), dzy = (tile.height(gx, gy + 1) - tile.height(gx, gy - 1)) / (2 * res);
+  const slope = Math.atan(Math.hypot(dzx, dzy)) * 180 / Math.PI;
+  const dirs = ['north', 'north-east', 'east', 'south-east', 'south', 'south-west', 'west', 'north-west'];
+  const face = slope < 2 ? 'flat' : `faces ${dirs[Math.round(((Math.atan2(-dzx, dzy) * 180 / Math.PI + 360) % 360) / 45) % 8]}`;
+  const out = [`${Math.round(tile.height(gx, gy))} m`, `slope ${slope.toFixed(slope < 10 ? 1 : 0)}°`, face];
+  if (L.soil && tile.soilImg && tile.meta.soil?.legend) {
+    const c = pointReadout.c ||= document.createElement('canvas'); c.width = c.height = 1;
+    const g = c.getContext('2d', { willReadFrequently: true });
+    const im = tile.soilImg, sx = gx / tile.W * im.width, sy = gy / tile.H * im.height;
+    g.clearRect(0, 0, 1, 1); g.drawImage(im, sx, sy, 1, 1, 0, 0, 1, 1);
+    const [r, gg, b, a] = g.getImageData(0, 0, 1, 1).data;
+    if (a > 10) {
+      const hex = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16));
+      const best = tile.meta.soil.legend.map(l => { const [R, G, B] = hex(l.color); return [l.class, (R - r) ** 2 + (G - gg) ** 2 + (B - b) ** 2]; }).sort((x, y) => x[1] - y[1])[0];
+      if (best && best[1] < 900) out.push(`soil ${best[0]}`);
+    }
+  }
+  let o = $('#legend .pt'); if (!o) { $('#legend').insertAdjacentHTML('beforeend', '<div class="row pt" role="status"></div>'); o = $('#legend .pt'); }
+  o.textContent = `Tapped point: ${out.join(', ')}`;
+}
 
 // keyboard on the map (audit item 11): arrows rotate, + and - zoom, Enter opens the marker or country at the centre
 canvas.addEventListener('keydown', e => {
@@ -601,11 +631,27 @@ function showNet() {
 addEventListener('online', showNet); addEventListener('offline', showNet); if (!navigator.onLine) showNet();
 
 // ---------------------------------------------------------------- save an area for offline use (cellars, poor Wi-Fi)
+// areas saved, remembered on the device so the button still says so after leaving and coming back (review: the label
+// went back to "Save for offline" on the next visit, though the pictures were kept)
+const savedAreas = () => { try { return JSON.parse(localStorage.getItem('ta-offline') || '{}'); } catch { return {}; } };
 function offlineBtn(r) {
   if (!('serviceWorker' in navigator) || !(r.bbox || r.xy)) return '';
-  return `<button class="chip sm" type="button" data-save-offline="${esc(r.id)}">Save for offline</button>`;
+  const done = savedAreas()[r.id];
+  return `<button class="chip sm${done ? ' on' : ''}" type="button" data-save-offline="${esc(r.id)}"${done ? ` aria-label="Saved for offline on ${esc(done.d)}. Tap to save again"` : ''}>${done ? '✓ Saved for offline' : 'Save for offline'}</button>${
+    done ? `<button class="chip sm" type="button" data-unsave-offline="${esc(r.id)}">Remove offline copy</button>` : ''}`;
 }
 sheetBody.addEventListener('click', async e => {
+  const u = e.target.closest('[data-unsave-offline]');
+  if (u) { // remove a saved area: its map pictures leave the device store, the button goes back to Save
+    const id = u.dataset.unsaveOffline, all = savedAreas(); delete all[id];
+    try { localStorage.setItem('ta-offline', JSON.stringify(all)); } catch {}
+    const r = (await getJSON('data/web/regions.json')).find(x => x.id === id);
+    if (r) await M.unsaveArea(r.bbox || [r.xy[0] - 0.08, r.xy[1] - 0.06, r.xy[0] + 0.08, r.xy[1] + 0.06]).catch(() => {});
+    const b = sheetBody.querySelector(`[data-save-offline="${CSS.escape(id)}"]`);
+    if (b) { b.textContent = 'Save for offline'; b.classList.remove('on'); b.removeAttribute('aria-label'); }
+    u.remove(); const n = $('#offline-note'); if (n) { n.hidden = false; n.textContent = 'Removed from this device.'; }
+    return;
+  }
   const b = e.target.closest('[data-save-offline]'); if (!b || b.disabled) return;
   const id = b.dataset.saveOffline, note = $('#offline-note'); note.hidden = false;
   if (!navigator.onLine) { note.textContent = 'You are offline now. Connect, then save.'; return; }
@@ -615,7 +661,13 @@ sheetBody.addEventListener('click', async e => {
     const bb = r.bbox || [r.xy[0] - 0.08, r.xy[1] - 0.06, r.xy[0] + 0.08, r.xy[1] + 0.06];
     // the page's own files are already kept by the service worker once opened; the map pictures are fetched here
     const res = await M.saveArea(bb, (d, t) => { b.textContent = `Saving… ${Math.round(d / t * 100)}%`; });
-    b.textContent = res.failed ? 'Saved (some pictures missing)' : '✓ Saved for offline';
+    b.textContent = res.failed ? 'Saved (some pictures missing)' : '✓ Saved for offline'; b.classList.add('on');
+    if (!sheetBody.querySelector(`[data-unsave-offline="${CSS.escape(id)}"]`)) b.insertAdjacentHTML('afterend', `<button class="chip sm" type="button" data-unsave-offline="${esc(id)}">Remove offline copy</button>`);
+    if (res.done - res.failed > 0) {
+      const all = savedAreas(); all[id] = { d: new Date().toLocaleDateString(), n: res.done - res.failed };
+      try { localStorage.setItem('ta-offline', JSON.stringify(all)); } catch {}
+    }
+    b.disabled = false;
     note.textContent = `This page and ${res.done - res.failed} map pictures are kept on this device for use with no signal.`;
   } catch (err) { b.disabled = false; b.textContent = 'Save for offline'; note.textContent = 'Could not save now. Try again with a connection.'; }
 });
@@ -862,7 +914,23 @@ async function renderFilter() {
   if (location.hash === '#/f' && n) frameIds(filterIds);
   $('#f-badge').hidden = !n; $('#f-badge').textContent = n || '';
   if (location.hash !== '#/f') return;
-  const y = sheetBody.querySelector('#filters') ? sheetBody.scrollTop : 0;  // keep the place only while re-filtering
+  // while filtering, only the counts and results change and the form stays in place: rebuilding the whole page under
+  // the pointer let a mouse click land on whatever was drawn there next (Safari: a country chosen with the mouse
+  // opened Compare, or did nothing). The controls take their values from the fresh page (Clear all resets them).
+  const live = sheetBody.querySelector('#filters');
+  if (live) {
+    const t = document.createElement('div'); t.innerHTML = await X.filterSheet();
+    if (location.hash !== '#/f' || !sheetBody.contains(live)) return;
+    for (const id of ['#f-count', '#f-results']) { const a = sheetBody.querySelector(id), b = t.querySelector(id); if (a && b) a.replaceWith(b); }
+    for (const b of t.querySelectorAll('#filters select, #filters input')) {
+      const a = live.querySelector('#' + CSS.escape(b.id)); if (!a || a === document.activeElement) continue;
+      const v = b.tagName === 'SELECT' ? (b.querySelector('option[selected]')?.value ?? '') : b.getAttribute('value') ?? '';
+      if (a.value !== v) a.value = v;
+    }
+    for (const id of ['#o-gdd', '#o-alt']) { const a = live.querySelector(id), b = t.querySelector(id); if (a && b) a.textContent = b.textContent; }
+    return;
+  }
+  const y = 0;
   setSheet(`${X.compareList().length ? `<p><a class="link" href="#/x">Compare: ${X.compareList().length} region${X.compareList().length === 1 ? '' : 's'} chosen</a></p>` : ''}<p><a class="link" href="#/s">Wine styles: red, sparkling, sweet, fortified and more</a></p><p><a class="link" href="#/fam">Grape families: Muscat, Malvasia, Pinot and more</a></p>` + await X.filterSheet(), 'Filter');
   sheetBody.scrollTop = y;
   X.bindFilter(sheetBody, grapes, renderFilter, facets);
@@ -893,6 +961,7 @@ function leaveTerrain() {
 let filterIds = null; // what the filter page last matched, kept while other pages show their own areas
 /** Frame a set of areas: the map shows where they are and names only them. Spread over the world: the globe. */
 async function frameIds(ids) {
+  if (ids && !Array.isArray(ids)) ids = [...ids]; // the filter gives a Set: it has no length, so the map never moved (review)
   M.setFilter(ids && ids.length ? ids : filterIds);
   if (!ids || !ids.length) return M.toWorld();
   const regs = await getJSON('data/web/regions.json'), want = new Set(ids);

@@ -154,6 +154,8 @@ table.cmp th .chip { margin-top: 6px; min-height: var(--tap); }
 .expert-only { display: none; }
 #app.mode-expert .expert-only { display: block; }
 #app.mode-expert .beginner-only { display: none; }
+#app:not(.mode-expert) table.cmp tr.expert-row { display: none; } /* Compare in Beginner: the main lines only */
+span.expert-only { display: none; } #app.mode-expert span.expert-only { display: inline; }
 
 /* grape picture */
 figure.grape-pic { margin: 8px 0 12px; border-radius: var(--r-md); overflow: hidden; border: 1px solid var(--line); background: var(--fill); }

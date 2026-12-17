@@ -79,6 +79,9 @@ function style(dark) {
       // the far side is already there when the globe turns
       earth1: { type: 'raster', tiles: [EARTH], tileSize: 256, maxzoom: 1 },
       sat: { type: 'raster', tiles: [EOX], tileSize: 256, maxzoom: 16, attribution: CREDIT.sat },
+      // the same pictures at low detail (zoom 8 at most: few tiles, quick to arrive and kept): laid under the detailed ones,
+      // so ground still loading shows a soft picture of itself, never a flat patch or the blue world map (device report)
+      satlo: { type: 'raster', tiles: [EOX], tileSize: 256, maxzoom: 8 },
       dem: { type: 'raster-dem', tiles: [DEM], tileSize: 256, maxzoom: 15, encoding: 'terrarium', attribution: CREDIT.dem },
       ign: { type: 'raster', tiles: [IGN], tileSize: 256, minzoom: 12, maxzoom: 19, bounds: [-5.3, 41.3, 9.65, 51.15], attribution: CREDIT.ign },
       usgs: { type: 'raster', tiles: [USGS], tileSize: 256, minzoom: 12, maxzoom: 16, bounds: [-124.9, 24.4, -66.8, 49.4], attribution: CREDIT.usgs },
@@ -95,13 +98,16 @@ function style(dark) {
       // the globe's own surface: the imagery's ocean colour, so a gap reads as sea and the sphere stays round
       // close in, a tile still on its way (a slow phone connection, far from the last view) shows an earth tone, not a black
       // hole in the land (device report: Barossa, Brazil)
-      { id: 'bg', type: 'background', paint: { 'background-color': ['interpolate', ['linear'], ['zoom'], 4, dark ? '#0f1a2c' : '#111d33', 6, dark ? '#3a382c' : '#575240'] } },
+      { id: 'bg', type: 'background', paint: { 'background-color': ['interpolate', ['linear'], ['zoom'], 4, dark ? '#0f1a2c' : '#2b4a6b', 6, dark ? '#3a382c' : '#6b6450'] } },
       { id: 'earth1', type: 'raster', source: 'earth1', paint: { 'raster-saturation': -0.08, 'raster-contrast': 0.06,
         'raster-brightness-max': dark ? 0.86 : 1, 'raster-fade-duration': 0, 'raster-resampling': 'linear' } },
       { id: 'earth', type: 'raster', source: 'earth', paint: { 'raster-saturation': -0.08, 'raster-contrast': 0.06,
         'raster-brightness-max': dark ? 0.86 : 1, 'raster-fade-duration': 0, 'raster-resampling': 'linear' } },
       // the detailed EOX tiles only from zoom 3.4, fading in by 4.2: the globe and the largest countries use the
       // seamless Blue Marble picture above
+      { id: 'sat-lo', type: 'raster', source: 'satlo', minzoom: 3.4,
+        paint: { 'raster-opacity': ['interpolate', ['linear'], ['zoom'], 3.4, 0, 4.2, 1], 'raster-saturation': -0.08, 'raster-contrast': 0.06,
+          'raster-brightness-max': dark ? 0.86 : 1, 'raster-fade-duration': 0, 'raster-resampling': 'linear' } },
       { id: 'sat', type: 'raster', source: 'sat', minzoom: 3.4,
         paint: { 'raster-opacity': ['interpolate', ['linear'], ['zoom'], 3.4, 0, 4.2, 1],
           'raster-saturation': -0.08, 'raster-contrast': 0.06, 'raster-brightness-max': dark ? 0.86 : 1, 'raster-fade-duration': 180,
@@ -113,6 +119,10 @@ function style(dark) {
         paint: { 'hillshade-exaggeration': 0.32, 'hillshade-shadow-color': 'rgba(10,8,20,0.5)', 'hillshade-highlight-color': 'rgba(255,250,235,0.18)',
           'hillshade-illumination-direction': 315, 'hillshade-accent-color': 'rgba(0,0,0,0)' } },
       // context from OpenStreetMap, kept quiet so the land and the appellations lead
+      // lakes and reservoirs: a soft water tint over the satellite picture, where dark water read as a black hole
+      // in the tilted view (review: Lake Berryessa)
+      { id: 'lakes', type: 'fill', source: 'ofm', 'source-layer': 'water', minzoom: 8, filter: ['!=', ['get', 'class'], 'ocean'],
+        paint: { 'fill-color': dark ? '#2d5f86' : '#5b8fb8', 'fill-opacity': ['interpolate', ['linear'], ['zoom'], 8, 0, 9, 0.55] } },
       { id: 'rivers', type: 'line', source: 'ofm', 'source-layer': 'waterway', minzoom: 7, filter: ['in', ['get', 'class'], ['literal', ['river', 'canal']]],
         paint: { 'line-color': c.river, 'line-opacity': ['interpolate', ['linear'], ['zoom'], 7, 0.25, 11, 0.55], 'line-width': ['interpolate', ['linear'], ['zoom'], 7, 0.6, 13, 2.2] } },
       { id: 'roads', type: 'line', source: 'ofm', 'source-layer': 'transportation', minzoom: 10,
@@ -162,6 +172,12 @@ function style(dark) {
         layout: { 'text-field': nameEn, 'text-font': FONT, 'text-size': ['interpolate', ['linear'], ['zoom'], 8, 11, 14, 14], 'text-max-width': 8,
           'text-padding': 6, 'symbol-sort-key': ['match', ['get', 'class'], 'city', 0, 'town', 1, 2] },
         paint: { 'text-color': c.town, 'text-opacity': 0.95, 'text-halo-color': c.halo, 'text-halo-width': 1.6 } },
+      // a pin for every area a list page shows (a wine style, the filter, compare), at any zoom: before, only names
+      // appeared, and only once zoomed in, so a style page reframed the map with nothing visible on it (review)
+      { id: 'area-pin', type: 'circle', source: 'labels', filter: pinFilter(),
+        paint: { 'circle-radius': ['interpolate', ['linear'], ['zoom'], 1, 3, 5, 4.5, 9, 6], 'circle-color': c.sel,
+          'circle-stroke-color': c.casing, 'circle-stroke-width': 1.5, 'circle-pitch-alignment': 'map',
+          'circle-opacity': 0.95 } },
       ...bands,
       // Bordeaux's three ensembles (Bordeaux AOC specification), named across the land between zooms 7 and 10.5
       { id: 'bank-name', type: 'symbol', source: 'banks', minzoom: 7, maxzoom: 10.5,
@@ -205,6 +221,7 @@ async function loadCells() {
 }
 
 let only = null; // ids kept by the filter page; other area names are hidden
+const pinFilter = () => only ? ['in', ['get', 'id'], ['literal', only]] : ['==', ['get', 'id'], '\u0000'];
 function bandFilter(z) {
   const f = ['all', ['>=', ['get', 'z'], z], ['<', ['get', 'z'], z + 1]];
   return only ? [...f, ['in', ['get', 'id'], ['literal', only]]] : f;
@@ -212,6 +229,7 @@ function bandFilter(z) {
 export function setFilter(ids) {
   only = ids ? [...ids] : null;
   if (map?.getLayer('area-name-3')) for (let z = 3; z <= 13; z++) map.setFilter(`area-name-${z}`, bandFilter(z));
+  if (map?.getLayer('area-pin')) map.setFilter('area-pin', pinFilter());
 }
 
 function applySelection() {
@@ -236,6 +254,8 @@ function pick(pt) {
   const box = [[pt.x - 8, pt.y - 8], [pt.x + 8, pt.y + 8]];
   const names = map.queryRenderedFeatures(box, { layers: map.getStyle().layers.filter(l => l.id.startsWith('area-name-')).map(l => l.id) });
   if (names.length) return { kind: 'region', id: names[0].properties.id };
+  const pin = map.queryRenderedFeatures(box, { layers: ['area-pin'] })[0];
+  if (pin) return { kind: 'region', id: pin.properties.id };
   const cn = map.queryRenderedFeatures(box, { layers: ['country-name'] })[0];
   if (cn) return { kind: 'country', id: cn.properties.iso };
   const areas = map.queryRenderedFeatures(pt, { layers: ['area-hit-d', 'area-hit-w'] })
@@ -277,6 +297,8 @@ export function init(el, opts) {
     canvasContextAttributes: { antialias: true }, maxTileCacheZoomLevels: 6, localIdeographFontFamily: 'sans-serif',
   });
   map.touchZoomRotate.enableRotation();
+  // a compass: shows which way north is whenever the map is turned or tilted; a tap turns it back to north
+  map.addControl(new maplibregl.NavigationControl({ showZoom: false, showCompass: true, visualizePitch: true }), 'bottom-right');
   // the credit stays folded to its (i) button (open, it covered the bottom of the map on phones): MapLibre opens it by
   // itself whenever the credits arrive or the map changes size, so it is closed again unless the (i) was just tapped
   const fold = () => {
@@ -357,17 +379,28 @@ function tileRange(b, z) {
     for (let j = Math.max(0, y(b[3])); j <= Math.min(n - 1, y(b[1])); j++) out.push([z, i, j]);
   return out;
 }
-export async function saveArea(bbox, onStep = () => {}, cap = 160) {
-  if (!map) throw new Error('no map');
+/** The map pictures that cover an area at the zooms its page uses (the zoom it opens at, one less, two more). */
+function areaUrls(bbox, cap = 160) {
   let z0 = 8;
   try { z0 = Math.floor(map.cameraForBounds([[bbox[0], bbox[1]], [bbox[2], bbox[3]]], { padding: 8 })?.zoom ?? 8); } catch (e) { /* default */ }
-  const srcs = ['sat', 'dem', 'ofm'].map(id => ({ id, src: map.getSource(id) })).filter(o => o.src?.tiles?.[0]);
-  const jobs = [];
+  const srcs = ['satlo', 'sat', 'dem', 'ofm'].map(id => ({ id, src: map.getSource(id) })).filter(o => o.src?.tiles?.[0]);
+  const urls = [];
   for (const { src } of srcs) {
     const max = src.maxzoom ?? 14; let list = [];
     for (let z = Math.max(0, z0 - 1); z <= Math.min(max, z0 + 2); z++) { const t = tileRange(bbox, z); if (list.length + t.length > cap) break; list = list.concat(t); }
-    for (const [z, x, y] of list) jobs.push(src.tiles[0].replace('{z}', z).replace('{x}', x).replace('{y}', y));
+    for (const [z, x, y] of list) urls.push(src.tiles[0].replace('{z}', z).replace('{x}', x).replace('{y}', y));
   }
+  return [...new Set(urls)];
+}
+/** Remove a saved area's map pictures from the device store. */
+export async function unsaveArea(bbox) {
+  if (!map) return;
+  const store = await caches.open('ta-tiles-1');
+  await Promise.all(areaUrls(bbox).map(u => store.delete(u, { ignoreVary: true })));
+}
+export async function saveArea(bbox, onStep = () => {}, cap = 160) {
+  if (!map) throw new Error('no map');
+  const jobs = areaUrls(bbox, cap);
   // stored straight into the service worker's picture store (the same name as in sw.js), so it works even on the
   // first visit, before the service worker has taken charge of the page
   const store = await caches.open('ta-tiles-1');
@@ -454,11 +487,16 @@ export async function toRegion(r) {
   if (!b) return Promise.resolve();
   const span = Math.max(b[2] - b[0], b[3] - b[1]);
   const pitch = span > 3 ? 20 : span > 0.8 ? 42 : 58;
-  const bearing = (r.xy?.[1] ?? 1) >= 0 ? -12 : 168;
+  // north stays up everywhere: southern regions used to open turned south-up (to look at the slopes from the equator side),
+  // which read as a bug (review)
+  const bearing = -12;
   return fit(b, { pitch, bearing, maxZoom: r.bsrc === 'approx' ? 11 : 14 });
 }
 
 export function resize() { if (map) { map.resize(); syncPad(); } }
+/** The exact map view, kept while the 3D study covers the map and put back after (review: Napa came back wider). */
+export function saveView() { return map ? { center: map.getCenter(), zoom: map.getZoom(), pitch: map.getPitch(), bearing: map.getBearing(), padding: map.getPadding() } : null; }
+export function restoreView(v) { if (map && v) map.jumpTo(v); }
 export function zoomBy(d) { map?.easeTo({ zoom: map.getZoom() + d, duration: motion() ? 250 : 0 }); }
 export function panBy(dx, dy) { map?.panBy([dx, dy], { duration: motion() ? 200 : 0 }); }
 export function rotateBy(d) { map?.easeTo({ bearing: map.getBearing() + d, duration: motion() ? 250 : 0 }); }

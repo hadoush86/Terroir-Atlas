@@ -41,6 +41,11 @@ WOFA_MALBEC = S('https://winesofargentina.org/en/varieties/malbec', 'Malbec', 'W
 WOFA_MZA = S('https://winesofargentina.org/en/provinces/mendoza', 'Mendoza', 'Wines of Argentina')
 BAR_SHIRAZ = S('https://www.barossa.com/wine/varieties/shiraz/', 'Barossa Shiraz', 'Barossa Australia (Barossa Grape & Wine Association)')
 BAR_OVC = S('https://www.barossa.com/wine/vineyards/old-vine-charter/', 'Barossa Old Vine Charter', 'Barossa Australia (Barossa Grape & Wine Association)')
+BIVB_GLASS = S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-kind-of-glass/choosing-the-right-wine-glass-for-an-intense-tasting-experience,3464,17602.html', 'Choosing the right wine glass (general guide)', 'BIVB, bourgogne-wines.com')
+# read 2026-12-17
+HALLIDAY = {**S('https://www.winecompanion.com.au/imported/locations/sa/barossa/barossa-valley', 'Barossa Valley (facts from James Halliday’s Wine Atlas of Australia)', 'Halliday Wine Companion', 'reliable'), 'accessed': '2026-12-17'}
+BECKETT_SHIRAZ = {**S('https://www.matchingfoodandwine.com/news/pairings/5-of-the-best-food-pairings-for-australian-shiraz/', 'Six of the best food pairings for Australian Shiraz (Fiona Beckett, 26 Jan 2025)', 'Matching Food & Wine', 'reliable'), 'accessed': '2026-12-17'}
+SA_CRUSH = {**S('https://www.safarmer.com.au/crush-survey-shows-a-rebound-in-2025/', 'Crush survey shows a rebound in 2025 (reporting Wine Australia’s SA Winegrape Crush Survey 2025)', 'SA Farmer (South Australian Farmers Federation)', 'reliable'), 'accessed': '2026-12-17'}
 NVV = S('https://napavintners.com/napa_valley/', 'Napa Valley', 'Napa Valley Vintners')
 VISIT_NAPA = S('https://www.napavalley.com/blog/napa-valley-cabernet-sauvignon/', 'Napa Valley Cabernet Sauvignon: its history, character and pairings (Shana Clarke, 25 Jan 2023)', 'Visit Napa Valley (napavalley.com)', 'reliable')
 NASS = S('https://www.nass.usda.gov/sites/default/files/Statistics_by_State/California/Publications/Specialty_and_Other_Releases/Grapes/Crush/Final/2025/2025_final_gcbtb08.csv', 'California Grape Crush Report, 2025 crop, final, table 8 (weighted average price by district)', 'USDA National Agricultural Statistics Service (public domain)')
@@ -55,6 +60,7 @@ NO_FOOD_BODY = 'Not available: the region’s official wine body publishes no fo
 RED_TEMP = {'text': '16–17 °C, the general guide for red wine; above about 18 °C the alcohol starts to taste hot.', 'general': True, 'src': [BIVB_TEMP]}
 RED_DECANT = {'text': 'General guidance: a carafe helps young, closed wines open up; an old wine is best poured off its deposit just before serving.', 'general': True, 'src': [BIVB_CARAFE]}
 NO_GLASS = NA('Not available: no checked source gives a glass for this wine.')
+RED_GLASS = {'text': 'General guidance for red wine: a stemmed glass with a wide, rounded bowl that closes in at the top; fill it to about a third and hold it by the foot.', 'general': True, 'src': [BIVB_GLASS]}
 
 C = {}
 
@@ -103,7 +109,7 @@ C['it-barolo'] = {
             {'text': 'Nebbiolo', 'ipa': '/ˌnɛbiˈoʊloʊ/', 'easy': 'neb-ee-OH-loh', 'src': [WIKT('Nebbiolo')]}],
     'style': {'text': '100 % Nebbiolo; elegant and powerful at the same time.', 'src': [BAROLO]},
     'taste': {'text': 'Full, intense garnet. Rose and withered violet, small red fruit, cherries in spirit, then spice (cinnamon, pepper, nutmeg), cocoa, tobacco and leather. Elegant, complex tannins.', 'src': [BAROLO]},
-    'temp': RED_TEMP, 'decant': RED_DECANT, 'glass': NO_GLASS,
+    'temp': RED_TEMP, 'decant': RED_DECANT, 'glass': RED_GLASS,
     'age': {'text': 'By the rules: at least 3 years of ageing (18 months in oak) before release; 5 years for Riserva.', 'src': [BAROLO]},
     'area': {'text': 'Made in 11 communes: Barolo, Serralunga d’Alba and Castiglione Falletto in full, eight others in part. Named vineyard areas (MGA) were defined in 2010.', 'src': [BAROLO]},
     'food': {'text': 'Local dishes of the Langhe: carne all’albese, vitello tonnato, tajarin and ravioli del plin (the Consorzio’s regional pairings, not Barolo-only).', 'src': [LANGHE]},
@@ -137,7 +143,7 @@ C['ar-mendoza'] = {
     'style': {'text': 'Malbec, Argentina’s flagship grape: intense dark colour and generous fruit; styles range widely with the terroir.', 'src': [WOFA_MALBEC]},
     'taste': {'text': 'Cherries, strawberries, plums, raisins and black pepper; coffee, vanilla and chocolate after oak. Sweet, silky tannins.', 'src': [WOFA_MALBEC]},
     'area': {'text': 'Mendoza holds 76 % of Argentina’s vineyards, planted between about 430 and 2,000 m (1,411–6,562 ft). Sub-regions: Valle de Uco, Primera Zona (Luján de Cuyo, Maipú), North, East and South.', 'src': [WOFA_MZA]},
-    'temp': RED_TEMP, 'decant': RED_DECANT, 'glass': NO_GLASS,
+    'temp': RED_TEMP, 'decant': RED_DECANT, 'glass': RED_GLASS,
     'age': NA('Not available: no checked source gives a drinking window.'),
     'food': {'text': 'Argentine barbecue (asado) above all, and also pasta, pizza, tamales — even sushi.', 'src': [WOFA_MALBEC]},
     'foods': ['meat', 'pasta', 'seafood'],  # tags for the food filter, read from the 'food' line above
@@ -151,11 +157,13 @@ C['au-barossa-valley'] = {
     'say': [{'text': 'Shiraz', 'ipa': '/ʃɪˈrɑːz/', 'easy': 'shi-RAHZ', 'src': [WIKT('Shiraz')]}],
     'style': {'text': 'Traditional dry-grown, low-yield Shiraz: deep, concentrated, firm tannins and oak, built to age for decades. Newer styles are picked earlier: medium-bodied, fragrant, brighter.', 'src': [BAR_SHIRAZ]},
     'taste': {'text': 'Violet to inky black; dark chocolate, liquorice and ripe plum; generous texture, fine silky tannins.', 'src': [BAR_SHIRAZ]},
+    'area': {'text': 'A Mediterranean climate: dry, with low humidity and fairly low rainfall. About 250–370 m above sea level; 1,710 heat degree-days; January mean 21.4 °C; 160 mm of rain in the growing season; harvest from late February to late April. Soils vary widely, from clay loam to sand.', 'src': [HALLIDAY]},
     'oldvines': {'text': 'Old Vine Charter (2009): Old Vine 35+ years, Survivor 70+, Centenarian 100+, Ancestor 125+. Some vines date from 1843.', 'src': [BAR_OVC]},
-    'temp': RED_TEMP, 'decant': RED_DECANT, 'glass': NO_GLASS,
+    'temp': RED_TEMP, 'decant': RED_DECANT, 'glass': RED_GLASS,
     'age': {'text': 'Traditional styles: decades. Fragrant modern styles: earlier drinking (no figure given).', 'src': [BAR_SHIRAZ]},
-    'food': NA(NO_FOOD_BODY),
-    'price': NA('Not available: Wine Australia’s regional price data is for levy payers only.'),
+    'food': {'text': 'Grilled or roast beef, especially rare or with a pepper sauce; barbecue such as ribs, spicy sausages and smoked brisket.', 'src': [BECKETT_SHIRAZ]},
+    'foods': ['meat', 'pork'],  # tags for the food filter, read from the 'food' line above
+    'price': {'tier': 'Premium', 'text': 'Barossa Valley Shiraz grapes averaged A$1,905 a tonne in 2025, nearly three times South Australia’s average of A$700 for all wine grapes (our comparison).', 'src': [SA_CRUSH]},
     'try': [{'id': 'fr-hermitage', 'why': 'Its red is mainly Syrah (Shiraz’s French name), by its rules'},
             {'id': 'fr-cote-rotie', 'why': 'Mainly Syrah, by its rules'}],
     'producers': {'tiers': [
@@ -174,7 +182,7 @@ C['us-napa-valley'] = {
     'style': {'text': 'Cabernet Sauvignon is the signature: firm tannins and robust structure, delicious young and able to age. A “Cabernet” label needs at least 75 % of the grape.', 'src': [VISIT_NAPA]},
     'taste': {'text': 'Blackcurrant (cassis) and red fruit, pepper, sometimes dark chocolate or tobacco.', 'src': [VISIT_NAPA]},
     'area': {'text': 'The first AVA designated in California (1981); about 4 % of the state’s wine-grape harvest. Main grapes: Cabernet Sauvignon, Merlot, Pinot Noir, Chardonnay, Sauvignon Blanc, Zinfandel, Cabernet Franc.', 'src': [NVV]},
-    'temp': RED_TEMP, 'decant': RED_DECANT, 'glass': NO_GLASS,
+    'temp': RED_TEMP, 'decant': RED_DECANT, 'glass': RED_GLASS,
     'age': {'text': 'Ages gracefully for many years (no figure given).', 'src': [VISIT_NAPA]},
     'food': {'text': 'Rich red meat such as beef and lamb; firm cheeses (Cheddar, Gouda, aged Parmesan, Pecorino); creamy blue cheese brings out its fruit.', 'src': [VISIT_NAPA]},
     'foods': ['meat', 'cheese'],  # tags for the food filter, read from the 'food' line above

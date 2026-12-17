@@ -141,7 +141,7 @@ export function bindFilter(root, grapes, onChange, facets = {}) {
   // grape: suggestions as you type; a name only applies when it is a real grape, and while a name is half-typed the
   // old results are hidden with a plain hint, never silently replaced by all regions
   const gi = form.querySelector('#f-grape'), sug = form.querySelector('#f-sugg'), hint = form.querySelector('#f-grape-hint');
-  const res = root.querySelector('#f-results');
+  const res = { set hidden(v) { const e = root.querySelector('#f-results'); if (e) e.hidden = v; } }; // the results block is replaced on each change
   // the count beside each suggestion is the number of regions the filter will then show
   const per = new Map(); for (const x of Object.values(facets)) for (const g of x.g || []) per.set(g, (per.get(g) || 0) + 1);
   const all = Object.entries(grapes).filter(([id]) => per.get(id)).map(([id, v]) => ({ id, t: v[0], n: per.get(id), k: norm(v[0]) }));
@@ -204,17 +204,34 @@ export async function compareSheet(ids) {
   const cn = Object.fromEntries((await getJSON('data/web/countries.json')).map(c => [c.iso, c.name]));
   const recs = await Promise.all(ids.map(id => getJSON(`data/regions/${id}.json`).catch(() => null)));
   const sds = await Promise.all(ids.map(id => sommData(id).catch(() => null)));
-  const R = ids.map((id, i) => ({ id, r: regs.find(x => x.id === id), f: facets[id] || {}, rec: recs[i], s: sds[i] })).filter(x => x.r);
+  // typical guidance and planting statistics (Phase 2): what most New World areas have instead of legal limits
+  const ix = async f => new Set(await getJSON(f).catch(() => []));
+  const [cuIx, tyIx] = await Promise.all([ix('data/web/curated.json'), ix('data/web/typical.json')]);
+  const cus = await Promise.all(ids.map(id => cuIx.has(id) ? getJSON(`data/curated/${id}.json`).catch(() => null) : null));
+  const tys = await Promise.all(ids.map(id => tyIx.has(id) ? getJSON(`data/typical/${id}.json`).catch(() => null) : null));
+  const R = ids.map((id, i) => ({ id, r: regs.find(x => x.id === id), f: facets[id] || {}, rec: recs[i], s: sds[i], cu: cus[i], ty: tys[i] })).filter(x => x.r);
   const rm = x => `<button type="button" class="chip sm" data-uncompare="${esc(x.id)}" aria-label="Remove ${esc(rname(x.r))} from compare">Remove</button>`;
   if (R.length < 2) return `<h1>Compare</h1><p>Add two or three regions with the <b>+ Compare</b> button on a region page.
     ${R.length ? `You have chosen ${R.length === 1 ? 'one' : R.length} so far.` : 'None chosen yet.'}</p>
     ${R.map(x => `<div class="cmp-item"><a class="rowbtn" href="#/r/${esc(x.id)}">${esc(rname(x.r))} <span class="src">${esc(cn[x.r.c] || x.r.c)}</span></a>${rm(x)}</div>`).join('')}`;
   const rules = x => x.rec?.styles?.rules || {};
+  const cu = k => x => { const v = x.cu?.[k]; return v?.text ? esc(v.text) : '—'; };
+  const pc = v => v < 10 ? v.toFixed(1) : Math.round(v);
+  const planted = x => x.ty ? `${x.ty.grapes.slice(0, 3).map(g => `${esc(g.name)} ${pc(g.pct)}%`).join(', ')} <span class="src">${x.ty.year}</span>` : '—';
+  const permitted = x => x.f.g ? `${x.f.g.length}: ${x.f.g.slice(0, 12).map(g => esc(grapes[g]?.[0] || g)).join(', ')}${x.f.g.length > 12 ? `, and ${x.f.g.length - 12} more` : ''}`
+    : x.rec?.grapes && !(x.rec.grapes.permitted || []).length && x.rec.grapes.note ? 'None listed: the rules set no grape list' : '—';
+  // third item 1: shown in Beginner too; the rest only in Expert. Typical lines only appear when one of the areas has them.
+  const typical = [
+    ['Main wine (typical)', x => x.cu?.wine ? esc(x.cu.wine) : '—', 1], ['Most planted grapes', planted, 1],
+    ['Style (typical)', cu('style'), 1], ['Taste (typical)', cu('taste'), 1], ['Serve at (typical)', cu('temp'), 1],
+    ['Keeps (typical)', cu('age'), 1], ['Food (typical)', cu('food'), 1], ['Price (typical)', cu('price'), 1],
+    ['The area (typical)', cu('area'), 0],
+  ].filter(([, fn]) => R.some(x => fn(x) !== '—'));
   const rows = [
-    ['Country', x => esc(cn[x.r.c] || x.r.c)], ['Classification', x => esc(x.r.lvl)],
-    ['Growing degree-days', x => x.f.gdd != null ? `${fmt(x.f.gdd)} (${winklerOf(x.f.gdd)})` : '—'],
+    ['Country', x => esc(cn[x.r.c] || x.r.c), 1], ['Classification', x => esc(x.r.lvl), 1], ...typical,
+    ['Growing degree-days', x => x.f.gdd != null ? `${fmt(x.f.gdd)} (${winklerOf(x.f.gdd)})` : '—', 1],
     ['Huglin index', x => fmt(x.f.hi)], ['Growing-season mean', x => x.f.gst != null ? `${fmt(x.f.gst, 1)} °C` : '—'],
-    ['Annual rain', x => x.f.rain != null ? `${fmt(x.f.rain)} mm` : '—'], ['Köppen', x => esc(x.f.kop || '—')],
+    ['Annual rain', x => x.f.rain != null ? `${fmt(x.f.rain)} mm` : '—', 1], ['Köppen', x => esc(x.f.kop || '—')],
     ['Altitude (mean)', x => x.f.alt != null ? `${fmt(x.f.alt)} m <span class="src">${x.f.alt_src === 'vineyards' ? 'vineyards' : 'whole area'}</span>` : '—'],
     ['Slope (mean)', x => x.f.slope != null ? `${fmt(x.f.slope, 1)}°` : '—'], ['Dominant soil (WRB)', x => esc(x.f.soil || '—')],
     ['Max yield', x => rules(x).max_yield_hl_ha ? `${rules(x).max_yield_hl_ha} hl/ha` : rules(x).max_yield_kg_ha ? `${fmt(rules(x).max_yield_kg_ha)} kg/ha` : '—'],
@@ -223,7 +240,7 @@ export async function compareSheet(ids) {
     ['Grape shares', x => cmpShares(x.s)],
     ['Ageing and ripeness', x => cmpLadder(x.s)],
     ['Tasting (specification)', x => cmpTaste(x.s)],
-    ['Permitted grapes', x => x.f.g ? `${x.f.g.length}: ${x.f.g.slice(0, 12).map(g => esc(grapes[g]?.[0] || g)).join(', ')}${x.f.g.length > 12 ? `, and ${x.f.g.length - 12} more` : ''}` : '—'],
+    ['Permitted grapes', permitted, 1],
     ['Categories', x => esc((x.f.cat || []).join(', ') || '—')],
   ];
   // shared grapes: a quick sommelier cue for substitution
@@ -232,11 +249,11 @@ export async function compareSheet(ids) {
   <div class="cmp-wrap"><table class="cmp"><caption class="sr-only">Comparison of ${R.length} regions</caption>
     <thead><tr><th scope="col"></th>${R.map(x => `<th scope="col"><a href="#/r/${esc(x.id)}">${esc(rname(x.r))}</a>
       ${rm(x)}</th>`).join('')}</tr></thead>
-    <tbody>${rows.map(([t, fn]) => `<tr><th scope="row">${t}</th>${R.map(x => `<td>${fn(x)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>
+    <tbody>${rows.map(([t, fn, b]) => `<tr${b ? '' : ' class="expert-row"'}><th scope="row">${t}</th>${R.map(x => `<td>${fn(x)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>
   ${shared.size ? `<p><b>Grapes permitted in all:</b> ${[...shared].map(g => esc(grapes[g]?.[0] || g)).join(', ')}</p>` : ''}
-  <p class="note">Climate, soil and terrain figures exist for regions with a 3D terrain model; a dash means no figure is available.
-   Yields, density, alcohol, shares and ageing are the legal limits from the product specification, not typical practice;
-   tasting words are the specification's own.</p>`;
+  <p class="note beginner-only">Beginner shows the main lines; switch to Expert for every figure and legal limit.</p>
+  <p class="note">A dash means no figure is available for that area. Lines marked typical come from the region's wine body or another named source on its page, not from law.
+   <span class="expert-only">Climate, soil and terrain figures exist for areas with their own 3D terrain model. Yields, density, alcohol, shares and ageing are the legal limits from the product specification; tasting words are the specification's own.</span></p>`;
 }
 
 // ---------------------------------------------------------------- elevation profile
