@@ -618,3 +618,11 @@ table.cmp thead th { vertical-align: top; }
 /* v10.51: the Sub-regions border switch is an Expert tool, on the map view only */
 #btn-sub { display: none; }
 #app.mode-expert #toolbar.map #btn-sub { display: inline-flex; }
+/* v10.51: the rail badges are numbers (how many filters are on, how many favourites), not bare dots (review: a black dot over the toolbar) */
+#rail .dot-badge { top: -3px; right: -3px; min-width: 18px; height: 18px; padding: 0 5px; border-radius: 9px; font: 700 11px/18px -apple-system, system-ui, sans-serif; text-align: center; box-sizing: border-box; }
+/* v10.51 touch targets (audit): every control answers a 44-point touch; the larger area is invisible, so nothing grows on screen */
+.maplibregl-ctrl-attrib-button, #hero a, #sheet a.link { position: relative; }
+.maplibregl-ctrl-attrib-button::after { content: ""; position: absolute; inset: -10px; }
+#hero a::after { content: ""; position: absolute; inset: -15px -4px; }
+#sheet a.link::after { content: ""; position: absolute; inset: -12px -2px; }
+#toolbar .chip, #toolbar .pfold { min-height: 44px; }
