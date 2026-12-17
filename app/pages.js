@@ -82,7 +82,7 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
-  ['2026-12-17', '10.52', ['Choosing from a list on the Filter page with the mouse now always sticks: an older update finishing late could put the list back to Any.',
+  ['2026-12-17', '10.53', ['Choosing from a list on the Filter page with the mouse now always sticks: an older update finishing late could put the list back to Any.',
     'Pins are drawn by the map: an area that is open, a favourite and in Compare shows one pin with the star and the number side by side above it; pins on the far side of the globe are hidden, and other names move out from under a pin.',
     'Borders are calmer: the country outline and the open area’s border only; Expert has a Sub-regions switch for every outline.',
     'Beginner pages are shorter: colour, grapes, taste, serving, food and one story. Producers, vintages, soil, climate and the legal texts are under Expert.',
