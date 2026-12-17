@@ -205,7 +205,7 @@ function style(dark) {
         layout: { 'icon-image': ['get', 'img'], 'icon-anchor': ['case', ['==', ['get', 's'], 1], 'bottom', 'center'],
           'icon-allow-overlap': true, 'icon-padding': 4, 'symbol-sort-key': ['-', 0, ['get', 's']],
           'text-field': ['get', 'n'], 'text-font': FONT_B, 'text-size': 14, 'text-max-width': 10, 'text-allow-overlap': true,
-          'text-variable-anchor-offset': ['literal', ['left', [1.3, -1.6], 'right', [-1.3, -1.6]]] },
+          'text-variable-anchor-offset': ['literal', ['left', [1.3, -1.6]]] },
         paint: { 'text-color': '#1e1b18', 'text-halo-color': '#fffaf2', 'text-halo-width': 2.4 } },
     ],
   };
@@ -540,12 +540,31 @@ function go(cam, ms) {
   if (!map) return Promise.resolve();
   map.stop(); syncPad(true); // a new flight replaces the old one, so the padding can be set now
   return new Promise(res => {
-    const done = () => res();
-    if (!motion()) { map.jumpTo(cam); return res(); }
+    const done = () => { keepPin(); res(); };
+    if (!motion()) { map.jumpTo(cam); keepPin(); return res(); }
     map.once('moveend', done);
     // never pass duration: undefined (it replaces MapLibre's default and the flight runs on NaN)
     map.flyTo({ ...cam, ...(ms ? { duration: ms } : { speed: 1.1 }), curve: 1.5 });
   });
+}
+
+/** After a flight, the open area's pin is moved into the clear part of the map if it landed under the photo strip, a
+ *  bottom sheet or the title (review: on iPhone in portrait the Champagne pin sat behind the photo strip). */
+function keepPin() {
+  const p0 = sel.id && pts.get(sel.id); if (!p0 || !map) return;
+  const box = map.getContainer().getBoundingClientRect(), pad = map.getPadding();
+  let bottom = box.height - 8;
+  for (const el of [document.getElementById('places'), document.getElementById('sheet')]) {
+    const r = el?.getBoundingClientRect(); // only bars that run across the map from below: the photo strip, a bottom sheet
+    if (r && r.height && r.width > box.width * 0.5 && r.top > box.top + box.height * 0.3) bottom = Math.min(bottom, r.top - box.top);
+  }
+  const top = pad.top, left = pad.left, p = map.project(p0[0]);
+  let right = box.width - pad.right;
+  const rail = document.getElementById('rail')?.getBoundingClientRect(); // the tool buttons stand on the map's right
+  if (rail?.width && rail.left > box.left + box.width * 0.3) right = Math.min(right, rail.left - box.left - 8);
+  // the name is written to the right of the pin: keep room for it, so it never runs under the tool buttons
+  if (p.y > top + 50 && p.y < bottom - 12 && p.x > left + 30 && p.x < right - 180) return;
+  map.panBy([p.x - ((left + right) / 2 - 70), p.y - ((top + bottom) / 2 + 20)], { duration: motion() ? 400 : 0 });
 }
 
 /** The whole wine world, over Europe and the Mediterranean (the opening view sweeps in from the Atlantic). */

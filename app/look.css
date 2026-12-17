@@ -617,7 +617,7 @@ table.cmp thead th { vertical-align: top; }
 .mk-sel.left span { left: auto; right: 32px; }
 /* v10.51: the Sub-regions border switch is an Expert tool, on the map view only */
 #btn-sub { display: none; }
-#app.mode-expert #toolbar.map #btn-sub { display: inline-flex; }
+#app.mode-expert #toolbar.map #btn-sub { display: inline-flex; align-items: center; justify-content: center; }
 /* v10.51: the rail badges are numbers (how many filters are on, how many favourites), not bare dots (review: a black dot over the toolbar) */
 #rail .dot-badge { top: -3px; right: -3px; min-width: 18px; height: 18px; padding: 0 5px; border-radius: 9px; font: 700 11px/18px -apple-system, system-ui, sans-serif; text-align: center; box-sizing: border-box; }
 /* v10.51 touch targets (audit): every control answers a 44-point touch; the larger area is invisible, so nothing grows on screen */
