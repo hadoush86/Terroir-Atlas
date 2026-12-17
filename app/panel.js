@@ -144,13 +144,13 @@ async function countryGuide(iso, c, list) {
   out.push(`<h2>How the classification works</h2><dl>${[...lv].sort((a, b) => b[1] - a[1]).map(([l, n]) => {
     const m = levelMeaning(l);
         const txt = m && !inEU && NON_EU_DEF[l] ? NON_EU_DEF[l] : m?.text;
-    return `<dt>${esc(l)} · ${fmt(n)} area${n === 1 ? '' : 's'}</dt><dd>${m ? `${esc(txt)} <a class="link" href="#/glossary">Glossary</a>` : '<span class="na">A plain explanation of this level is not written yet; the official register is linked on each area’s page.</span>'}</dd>`;
+    return `<dt>${esc(l)} · ${fmt(n)} area${n === 1 ? '' : 's'}</dt><dd>${m ? `${esc(txt)} <a class="link" href="#/glossary">Glossary</a>` : '<span class="na">A national level: its official definition is in the register linked on each area’s page.</span>'}</dd>`;
   }).join('')}</dl>`);
   // where to start: ranked only by how much the atlas can show, never by wine quality
   const score = r => (st.cu.has(r.id) ? 4 : 0) + (st.wi.has(r.id) ? 2 : 0) + (st.ty.has(r.id) ? 1 : 0) + (r.tile ? 1 : 0);
   const top = list.filter(r => score(r) > 1).sort((a, b) => score(b) - score(a) || (a.rk ?? 1e9) - (b.rk ?? 1e9) || rname(a).localeCompare(rname(b))).slice(0, 5);
   if (top.length) out.push(`<h2>Where to start</h2><div>${top.map(r => regionButton(r)).join('')}</div>
-    <p class="note">Ranked by how much each page can show a beginner, not by wine quality: typical serving and food guidance counts 4, a list of producers 2, planting statistics 1, a 3D terrain model 1. Ties follow the map’s label order: protected designations of origin before broader indications, then the larger area.</p>`);
+    <p class="note">Ranked by how much each page can show a beginner, not by wine quality.</p>`);
   return `<div class="beginner-only">${out.join('')}</div><details class="fold expert-only"><summary>Signature grapes, classification and where to start</summary>${out.join('')}</details>`;
 }
 
@@ -276,7 +276,7 @@ function glanceBlock(r, c, gn, t, cu) {
 }
 // Owner decision, 16 Dec 2026 (revised): typical serving, food, price and producer guidance is added region by region,
 // only from checked sources (curatedBlock). Areas not yet covered say so.
-const NO_SOMM = '<p class="note">Typical serving, food, price and producer guidance: not yet available for this area. It is added region by region, only from sources that have been checked.</p>';
+const NO_SOMM = '<p class="note">Typical serving, food, price and producer guidance is not yet available for this area.</p>';
 const COLOUR_WORD = { red: 'Red', white: 'White', rose: 'Rosé', orange: 'Amber (orange)' };
 /** One wine type as the specification names it: colour, then sweetness or style (e.g. "Red, naturally semi-sweet"). */
 const typeLabel = t => (COLOUR_WORD[t.colour] || t.colour || '') + (t.sweetness ? ', ' + t.sweetness : '');
@@ -736,7 +736,7 @@ function legendBase(layers, meta, id) {
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v10-34';
+export const APP_VERSION = 'ta-v10-38';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]
@@ -748,8 +748,8 @@ export function aboutHTML(themePref = 'system') {
   <h2>Help</h2>
   <div class="btn-row"><button class="btn" data-guide="tour">Show the quick tour</button><a class="btn" href="#/help" data-guide="full" style="display:inline-grid;place-items:center;text-decoration:none;color:inherit">Full guide</a></div>
   <h2>About Terroir Atlas</h2>
-  <p>The world's wine regions on real terrain: Copernicus elevation under Sentinel-2 true-colour imagery. Every fact links to its source.
-  Israel is not covered, at the project owner's request; grapes that originate there still appear with their true origin.</p>
+  <p>The world's wine regions on real terrain: Copernicus elevation under Sentinel-2 true-colour imagery.
+  Israel is not covered; grapes that originate there still appear with their true origin.</p>
   <p><a class="link" href="#/glossary">Glossary</a> · <a class="link" href="#/coverage">Coverage</a> · <a class="link" href="#/changes">What's new</a> · <a class="link" href="#/sources">How sources are kept up to date</a></p>
   <h2>Data and licences</h2><ul class="list">
   <li>Copernicus DEM GLO-30/GLO-90 © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA.</li>

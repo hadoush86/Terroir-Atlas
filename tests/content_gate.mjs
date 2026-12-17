@@ -9,7 +9,7 @@ import { fileURLToPath } from 'url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 // phrases that only make sense to the people building the atlas; matched case-insensitively
 const BANNED = [
-  /\bTODO\b/, /\bFIXME\b/, /\bTBD\b/, /\bXXX\b/, /\blorem ipsum\b/i, /\bplaceholder\b/i,
+  /\bTODO\b/, /\bFIXME\b/, /\bTBD\b/, /\bXXX\b/, /\blorem ipsum\b/i, /\bplaceholder\b/i, /rather than guess/i, /project owner/i, /not written yet/i,
   /still to add/i, /\bto be refreshed\b/i, /could not be fetched/i, /\bunvalidated\b/i,
   /lead wine authority/i, /missing or unusual/i, /our own choice/i, /written by hand/i, /filled in by hand/i,
   /terrain (?:has been |is )?baked/i, /\bbaked (?:climate|terrain|for)\b/i, /no 3D terrain baked/i,

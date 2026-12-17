@@ -274,6 +274,10 @@ async function initGlobe() {
   mapOK = true;
   statusEl.textContent = '';
   new ResizeObserver(() => M.resize()).observe($('#map'));
+  // the credit button moves out of the way when the panel or the strip of places changes size
+  const ro = new ResizeObserver(() => M.refreshCredit());
+  for (const el of [$('#sheet'), $('#dock')]) if (el) ro.observe(el);
+  syncSaver();
 }
 
 async function showGlobe() {
@@ -371,7 +375,9 @@ async function showRegion(id) {
   $('#legend').hidden = true; clearLabels();
   const meta = r.tile ? getJSON((await tileBase(r.tile)) + 'meta.json').catch(() => null) : Promise.resolve(null);
   const flight = r.xy || r.bbox ? M.toRegion(r) : wineBox(r.c).then(b => b && M.toCountry(b));
-  setSheet(compareBtn(id) + await regionSheet(id, await meta), rname(r), ['r', id, rname(r)]);
+  const off = offlineBtn(r);
+  setSheet(compareBtn(id, off) + (off ? '<p class="note" id="offline-note" role="status" hidden></p>' : '')
+    + await regionSheet(id, await meta), rname(r), ['r', id, rname(r)]);
   if (state.region !== id) return;
   crumbs([[cn, `#/c/${r.c}`], [rname(r), `#/r/${id}`]]);
   setPins([{ id, label: `${rname(r)} (current region)` }, ...r.kids.map(k => ({ id: k, label: rname(regs.find(x => x.id === k)) || k }))]);
@@ -574,8 +580,56 @@ canvas.addEventListener('keydown', e => {
   controls.update(); tuneGlobeSpeed?.(); requestRender();
 });
 
+// ---------------------------------------------------------------- data saver (Settings): the map and the 3D view
+function syncSaver() {
+  const on = document.body.classList.contains('saver');
+  if (mapOK) M.setSaver(on);
+  maxPR = on ? 1 : Math.min(devicePixelRatio || 1, 2);
+  if (pr > maxPR && renderer) { pr = maxPR; renderer.setPixelRatio(pr); requestRender(); }
+}
+addEventListener('ta:look', syncSaver);
+
+// ---------------------------------------------------------------- offline: say so, and what still works
+const netPill = document.createElement('div');
+netPill.id = 'netpill'; netPill.setAttribute('role', 'status'); netPill.hidden = true; document.body.appendChild(netPill);
+let netTimer = 0;
+function showNet() {
+  clearTimeout(netTimer);
+  if (!navigator.onLine) { netPill.textContent = 'Offline: places you have opened or saved still work'; netPill.hidden = false; }
+  else if (!netPill.hidden) { netPill.textContent = 'Back online'; netTimer = setTimeout(() => { netPill.hidden = true; }, 2500); }
+}
+addEventListener('online', showNet); addEventListener('offline', showNet); if (!navigator.onLine) showNet();
+
+// ---------------------------------------------------------------- save an area for offline use (cellars, poor Wi-Fi)
+function offlineBtn(r) {
+  if (!('serviceWorker' in navigator) || !(r.bbox || r.xy)) return '';
+  return `<button class="chip sm" type="button" data-save-offline="${esc(r.id)}">Save for offline</button>`;
+}
+sheetBody.addEventListener('click', async e => {
+  const b = e.target.closest('[data-save-offline]'); if (!b || b.disabled) return;
+  const id = b.dataset.saveOffline, note = $('#offline-note'); note.hidden = false;
+  if (!navigator.onLine) { note.textContent = 'You are offline now. Connect, then save.'; return; }
+  b.disabled = true; b.textContent = 'Saving…';
+  try {
+    const regs = await getJSON('data/web/regions.json'), r = regs.find(x => x.id === id);
+    const bb = r.bbox || [r.xy[0] - 0.08, r.xy[1] - 0.06, r.xy[0] + 0.08, r.xy[1] + 0.06];
+    // the page's own files are already kept by the service worker once opened; the map pictures are fetched here
+    const res = await M.saveArea(bb, (d, t) => { b.textContent = `Saving… ${Math.round(d / t * 100)}%`; });
+    b.textContent = res.failed ? 'Saved (some pictures missing)' : '✓ Saved for offline';
+    note.textContent = `This page and ${res.done - res.failed} map pictures are kept on this device for use with no signal.`;
+  } catch (err) { b.disabled = false; b.textContent = 'Save for offline'; note.textContent = 'Could not save now. Try again with a connection.'; }
+});
+
 // ---------------------------------------------------------------- sheet, mode, crumbs, about
+// while a page's data loads, grey lines stand where it will be (only if it takes longer than a moment)
+const SKELETON = '<div class="skel" aria-hidden="true"><i class="h"></i><i class="w40"></i><i></i><i class="w80"></i><i></i><i class="w70"></i><i></i><i class="w40"></i></div><p class="sr-only" role="status">Loading</p>';
+let sheetSeq = 0;
+function skeletonSoon(seq) {
+  const at = sheetSeq;
+  setTimeout(() => { if (seq === routeSeq && sheetSeq === at) { sheetBody.innerHTML = SKELETON; sheetBody.setAttribute('aria-busy', 'true'); } }, 220);
+}
 function setSheet(html, title, fav) {
+  sheetSeq++; sheetBody.removeAttribute('aria-busy');
   sheetBody.innerHTML = html;
   sheetBody.classList.remove('enter'); void sheetBody.offsetWidth; sheetBody.classList.add('enter'); // content eases in
   // star in the page title: [kind, id, name]
@@ -777,10 +831,10 @@ function profilePick(ndc) {
 }
 
 // ---------------------------------------------------------------- filter and compare
-function compareBtn(id) {
+function compareBtn(id, extra = '') {
   const on = X.compareList().includes(id);
   return `<div class="cmp-bar"><button class="chip sm" data-compare="${esc(id)}" aria-pressed="${on}">${on ? '✓ In compare' : '+ Compare'}</button>
-    ${X.compareList().length >= 2 ? '<a class="link" href="#/x">Open compare</a>' : ''}</div>`;
+    ${extra}${X.compareList().length >= 2 ? '<a class="link" href="#/x">Open compare</a>' : ''}</div>`;
 }
 // a find box over a long list (France has 1,356 areas): hides the rows that do not contain what is typed
 sheetBody.addEventListener('input', e => {
@@ -795,7 +849,8 @@ sheetBody.addEventListener('input', e => {
 });
 sheetBody.addEventListener('click', e => {
   const c = e.target.closest('[data-compare]');
-  if (c) { X.toggleCompare(c.dataset.compare); c.parentElement.outerHTML = compareBtn(c.dataset.compare); return; }
+  if (c) { X.toggleCompare(c.dataset.compare); const keep = c.parentElement.querySelector('[data-save-offline]')?.outerHTML || '';
+    c.parentElement.outerHTML = compareBtn(c.dataset.compare, keep); return; }
   const u = e.target.closest('[data-uncompare]');
   if (u) { X.toggleCompare(u.dataset.uncompare); route(); }
 });
@@ -863,6 +918,7 @@ async function route() {
   clearSearch(); setPins([]); // nothing from the last page (a typed query, its pins) is carried to the next
   if (h !== '#/' && h !== '#') intro = false;
   const [, kind, id] = h.match(/^#\/(c|r|g)\/(.+)$/) || [];
+  if (kind) skeletonSoon(seq);
   try {
     if (h === '#/help') {
       endProfile(); leaveTerrain();
@@ -1016,7 +1072,7 @@ $('#map').addEventListener('keydown', e => {
           if (reloading || sessionStorage.getItem('ta-fresh') === v.version) return;
           sessionStorage.setItem('ta-fresh', v.version); reloading = true;
           try {
-            await Promise.all((await caches.keys()).map(k => caches.delete(k)));
+            await Promise.all((await caches.keys()).filter(k => k !== 'ta-tiles-1').map(k => caches.delete(k))); // saved map pictures stay
             await Promise.all((await navigator.serviceWorker.getRegistrations()).map(r => r.unregister()));
           } catch (e) { /* reload anyway */ }
           location.reload();

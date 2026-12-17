@@ -21,8 +21,7 @@ function steps() {
   return [
     { ill: 'glass', kicker: 'Welcome', title: 'Terroir Atlas',
       body: `<p class="lead">Every wine region on the ground it comes from: satellite imagery over measured elevation, with the climate,
-        soils and wine law behind each name.</p>
-        <p>Every fact links to its source. Where nothing reliable exists, the atlas says so rather than guess.</p>` },
+        soils and wine law behind each name.</p>` },
     { ill: 'globe', kicker: 'The map', title: 'One map, from the globe to the vineyard',
       body: `<ul class="pts">
         <li><b>Drag</b> to move, <b>${t ? 'pinch' : 'scroll'}</b> to come closer${t ? ', and two fingers to tilt and turn' : '; right-drag tilts and turns'}. ${tap} a country, a name or an area to open it.</li>
@@ -210,7 +209,6 @@ export function guideHTML() {
   There are no accounts and no tracking: favourites and settings stay in this browser. Grape photos load from Wikimedia when you open a grape.</p>
   <p>Light, Dark or System appearance, Reduce Motion and Reduce Transparency are all respected.</p>`)}
 
-  ${sec('What the atlas will not do', `
-  <p class="note">It does not estimate. Unknown values are shown as not available, with the reason. Approximate positions and boundaries say so.
-  Climate grids are 1–4 km and the soil model 250 m, so neither can describe a single parcel. Every fact links to its source, so you can always check.</p>`)}`;
+  ${sec('Limits of the data', `
+  <p class="note">Climate grids are 1–4 km and the soil model 250 m, so neither can describe a single vineyard parcel.</p>`)}`;
 }

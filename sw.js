@@ -1,5 +1,5 @@
 // Terroir Atlas service worker: precache the app shell and the first view; cache viewed regions (tiles, region JSON) on first use.
-const VERSION = 'ta-v10-34';
+const VERSION = 'ta-v10-38';
 // Code is fetched with cache: 'reload' so an update never stores stale files. Data files for the first view are added
 // with the default cache mode, so the copy the page just downloaded is reused from the HTTP cache instead of being
 // downloaded a second time (audit item 12: the first visit no longer downloads ~2 MB twice).
@@ -16,11 +16,36 @@ FIRST_VIEW.push(...EARTH);
 self.addEventListener('install', e => e.waitUntil(caches.open(VERSION).then(c => Promise.all([
   ...SHELL.map(u => c.add(new Request(u, { cache: 'reload' })).catch(() => {})),
   ...FIRST_VIEW.map(u => c.add(u).catch(() => {}))])).then(() => self.skipWaiting())));
-self.addEventListener('activate', e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== VERSION).map(k => caches.delete(k))))
+// Map pictures from the tile services (satellite, relief, street map, aerial photos) are kept in their own store, which
+// survives app updates, so places already seen or saved for offline still show without a connection. The store keeps
+// the most recent TILE_MAX tiles (about 150 MB at most) and drops the oldest beyond that.
+const TILES = 'ta-tiles-1', TILE_MAX = 6000;
+const TILE_HOSTS = ['tiles.maps.eox.at', 's3.amazonaws.com', 'tiles.openfreemap.org', 'data.geopf.fr', 'basemap.nationalmap.gov'];
+let trimming = null;
+const trim = () => trimming || (trimming = caches.open(TILES).then(async c => {
+  const ks = await c.keys();
+  if (ks.length > TILE_MAX) await Promise.all(ks.slice(0, ks.length - TILE_MAX).map(k => c.delete(k)));
+}).finally(() => { trimming = null; }));
+let puts = 0;
+self.addEventListener('activate', e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== VERSION && k !== TILES).map(k => caches.delete(k))))
   .then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {
   const url = new URL(e.request.url);
-  if (e.request.method !== 'GET' || url.origin !== location.origin) return;
+  if (e.request.method !== 'GET') return;
+  if (url.origin !== location.origin) {
+    if (!TILE_HOSTS.includes(url.hostname) || (url.hostname === 's3.amazonaws.com' && !url.pathname.startsWith('/elevation-tiles-prod/'))) return;
+    // a tile list (no file ending, or .json) changes with each map release: the network first, the stored copy offline
+    if (!/\.\w{2,5}$/.test(url.pathname) || url.pathname.endsWith('.json')) {
+      e.respondWith(fetch(e.request).then(r => { if (r.ok) { const copy = r.clone(); caches.open(TILES).then(c => c.put(e.request, copy)); } return r; })
+        .catch(() => caches.open(TILES).then(c => c.match(e.request, { ignoreVary: true })).then(hit => hit || Response.error())));
+      return;
+    }
+    e.respondWith(caches.open(TILES).then(c => c.match(e.request, { ignoreVary: true }).then(hit => hit || fetch(e.request).then(r => {
+      if (r.ok && r.type === 'cors') { c.put(e.request, r.clone()); if (++puts % 200 === 0) trim(); }
+      return r;
+    }))));
+    return;
+  }
   // pages and JSON data (region lists, facets, region files) change with each data release: network first, cache offline
   const isDoc = e.request.mode === 'navigate' || url.pathname.endsWith('.json');
   if (isDoc) { // network first for the page, fall back to cache offline

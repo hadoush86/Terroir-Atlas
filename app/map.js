@@ -297,7 +297,7 @@ export function init(el, opts) {
     setTimeout(() => rej(new Error('map load timeout')), 30000);
   });
   ready.then(() => {
-    map.setTerrain({ source: 'dem', exaggeration: 1.4 });
+    applySaver();
     applySelection();
     getJSON('data/web/countries.geojson').then(fc => map.getSource('wineland')?.setData({ type: 'FeatureCollection',
       features: fc.features.filter(f => f.properties.lbl).map(f => ({ type: 'Feature', properties: { iso: f.properties.iso, name: f.properties.name, r: f.properties.lbl[2] || 3 },
@@ -333,7 +333,55 @@ export function setTheme(dark) {
   if (!map) return;
   const keep = map.getSource('detail')?._data;
   map.setStyle(style(dark), { diff: true });
-  map.once('styledata', () => { if (keep) map.getSource('detail')?.setData(keep); map.setTerrain({ source: 'dem', exaggeration: 1.4 }); applySelection(); });
+  map.once('styledata', () => { if (keep) map.getSource('detail')?.setData(keep); applySaver(); applySelection(); });
+}
+
+// Data saver: no 3D relief, no close-up aerial photos, no hill shading, and the map drawn at normal (not Retina)
+// sharpness. The satellite picture, outlines and names stay. Set in Settings; Auto follows the browser's own saver.
+let saver = false;
+function applySaver() {
+  if (!map || !map.getStyle()) return;
+  map.setTerrain(saver ? null : { source: 'dem', exaggeration: 1.4 });
+  for (const id of ['relief', 'ign-photo', 'usgs-photo']) if (map.getLayer(id)) map.setLayoutProperty(id, 'visibility', saver ? 'none' : 'visible');
+  map.setPixelRatio?.(saver ? 1 : Math.min(devicePixelRatio || 1, 2));
+}
+export function setSaver(on) { saver = !!on; if (map && map.isStyleLoaded()) applySaver(); }
+
+// Save an area for offline use: the satellite, relief and street-map tiles that cover it, from the zoom that shows the
+// whole area to two steps closer, are fetched once so the service worker keeps them. At most `cap` tiles per source.
+function tileRange(b, z) {
+  const n = 2 ** z, x = lon => Math.floor((lon + 180) / 360 * n),
+    y = lat => { const r = lat * Math.PI / 180; return Math.floor((1 - Math.log(Math.tan(r) + 1 / Math.cos(r)) / Math.PI) / 2 * n); };
+  const out = [];
+  for (let i = Math.max(0, x(b[0])); i <= Math.min(n - 1, x(b[2])); i++)
+    for (let j = Math.max(0, y(b[3])); j <= Math.min(n - 1, y(b[1])); j++) out.push([z, i, j]);
+  return out;
+}
+export async function saveArea(bbox, onStep = () => {}, cap = 160) {
+  if (!map) throw new Error('no map');
+  let z0 = 8;
+  try { z0 = Math.floor(map.cameraForBounds([[bbox[0], bbox[1]], [bbox[2], bbox[3]]], { padding: 8 })?.zoom ?? 8); } catch (e) { /* default */ }
+  const srcs = ['sat', 'dem', 'ofm'].map(id => ({ id, src: map.getSource(id) })).filter(o => o.src?.tiles?.[0]);
+  const jobs = [];
+  for (const { src } of srcs) {
+    const max = src.maxzoom ?? 14; let list = [];
+    for (let z = Math.max(0, z0 - 1); z <= Math.min(max, z0 + 2); z++) { const t = tileRange(bbox, z); if (list.length + t.length > cap) break; list = list.concat(t); }
+    for (const [z, x, y] of list) jobs.push(src.tiles[0].replace('{z}', z).replace('{x}', x).replace('{y}', y));
+  }
+  // stored straight into the service worker's picture store (the same name as in sw.js), so it works even on the
+  // first visit, before the service worker has taken charge of the page
+  const store = await caches.open('ta-tiles-1');
+  let done = 0, failed = 0; const total = jobs.length;
+  const run = async () => { while (jobs.length) { const u = jobs.pop();
+    try {
+      if (!(await store.match(u, { ignoreVary: true }))) {
+        const r = await fetch(u, { mode: 'cors' });
+        if (r.ok) await store.put(u, r); else failed++;
+      }
+    } catch (e) { failed++; }
+    onStep(++done, total); } };
+  await Promise.all(Array.from({ length: 6 }, run));
+  return { done, failed };
 }
 
 export function select({ id = null, kids = [], country = null, labelAll = null } = {}) {
@@ -354,8 +402,21 @@ function syncPad(now) {
   }
   const p = padFn(), c = map.getPadding();
   map.getContainer().style.setProperty('--pad-b', p.bottom + 'px');
+  placeCredit(p);
   if (['top', 'bottom', 'left', 'right'].some(k => Math.abs((c[k] || 0) - p[k]) > 1)) map.setPadding(p);
 }
+// the credit (i) button sits in the corner of the map you can see: left of a side panel, above a bottom sheet, and above
+// the strip of place photos where the two meet (it used to sit under the panel, or on top of the strip)
+function placeCredit(p = padFn()) {
+  const box = map.getContainer(), W = box.clientWidth, H = box.clientHeight;
+  let b = Math.max(0, p.bottom - 14);
+  const pl = document.querySelector('#places'), r = pl && pl.getBoundingClientRect(), m = box.getBoundingClientRect();
+  if (r && r.width && getComputedStyle(pl).visibility !== 'hidden' && r.right > m.left + W - p.right - 52 && r.bottom > m.top + H - b - 40)
+    b = Math.max(b, m.bottom - r.top + 6);
+  box.style.setProperty('--attr-b', Math.round(b) + 'px');
+  box.style.setProperty('--attr-r', p.right + 'px');
+}
+export function refreshCredit() { if (map) placeCredit(); }
 function go(cam, ms) {
   if (!map) return Promise.resolve();
   map.stop(); syncPad(true); // a new flight replaces the old one, so the padding can be set now

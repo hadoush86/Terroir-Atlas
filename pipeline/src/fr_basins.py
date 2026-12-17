@@ -105,7 +105,7 @@ def main():
            "basins": {b: v["name"] for b, v in CFG["basins"].items()},
            "regions": out,
            "unplaced": sorted(unplaced),
-           "unplaced_note": "In Gard, Lot-et-Garonne and Isère the annex names whole 2008 cantons whose communes are not on file here; areas mostly in those cantons are left without a basin rather than guessed."}
+           "unplaced_note": "In Gard, Lot-et-Garonne and Isère the official annex names whole 2008 cantons rather than communes, so areas mostly in those cantons have no basin listed."}
     (DATA / "derived" / "fr_basins.json").write_text(json.dumps(res, ensure_ascii=False, indent=1))
     print(stats)
 

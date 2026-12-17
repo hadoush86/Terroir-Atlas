@@ -9,11 +9,27 @@ const $ = s => document.querySelector(s);
 const root = document.documentElement, body = document.body, app = $('#app'), stage = $('#stage'), sheet = $('#sheet');
 
 // ---------------------------------------------------------------- settings (kept on this device)
-const K = 'ta-look', D = { rest: 0, wake: 0, clear: 0, clock: 1, stand: 'auto', iris: 1 };
+const K = 'ta-look', D = { rest: 0, wake: 0, clear: 0, clock: 1, stand: 'auto', iris: 1, text: 'system', saver: 'auto' };
 const S = { ...D };
 try { Object.assign(S, JSON.parse(localStorage.getItem(K) || '{}')); } catch (e) { /* defaults */ }
 const save = () => { try { localStorage.setItem(K, JSON.stringify(S)); } catch (e) { /* private mode */ } };
+// Text size of the reading panel. System follows the text size set on iPhone and iPad (Settings > Display & Brightness >
+// Text Size, read through Safari's -apple-system-body font); elsewhere it is the normal size.
+const TEXT = { system: null, default: 1, large: 1.15, larger: 1.3, largest: 1.5 };
+function systemText() {
+  const t = document.createElement('span'); t.style.cssText = 'font: -apple-system-body; position: absolute; visibility: hidden';
+  if (!t.style.font || !matchMedia('(pointer: coarse)').matches) return 1; // not Safari on iPhone or iPad (the Mac's body size is smaller by design)
+  document.body.appendChild(t); const px = parseFloat(getComputedStyle(t).fontSize); t.remove();
+  return Number.isFinite(px) && px > 0 ? Math.min(1.6, Math.max(0.85, px / 17)) : 1;
+}
+function applyText() { root.style.setProperty('--ts', String(TEXT[S.text] ?? systemText())); }
+addEventListener('focus', applyText); document.addEventListener('visibilitychange', () => { if (!document.hidden) applyText(); });
+// Data saver: Auto follows the browser's own data-saver switch where it reports one
+const saverOn = () => S.saver === 'on' || (S.saver === 'auto' && !!navigator.connection?.saveData);
+export const dataSaver = saverOn;
 function applySettings() {
+  applyText();
+  body.classList.toggle('saver', saverOn());
   body.classList.toggle('clear', !!S.clear);
   body.classList.toggle('no-clock', !S.clock);
   body.classList.toggle('no-reveal', !S.iris);
@@ -168,7 +184,9 @@ let placesKey = '';
 function item(o) {
   const src = o.src || thumb(o.img);
   const fb = o.fb && o.fb !== src ? ` data-fb="${esc(o.fb)}"` : '';
-  const img = src ? `<img src="${src}"${fb} alt="" loading="lazy" decoding="async">` : `<i class="ph" aria-hidden="true">${esc((o.label || '?').trim()[0] || '?')}</i>`;
+  // a landmark photo says which landmark it is in text too (it used to be in the hover tooltip only)
+  const alt = o.title && o.title !== o.label ? `Photo: ${o.title.split(': ').slice(1).join(': ')}` : '';
+  const img = src ? `<img src="${src}"${fb} alt="${esc(alt)}" loading="lazy" decoding="async">` : `<i class="ph" aria-hidden="true">${esc((o.label || '?').trim()[0] || '?')}</i>`;
   return `<a href="${o.href}"${o.cur ? ' aria-current="page"' : ''} class="${o.ov ? 'ov' : ''}" title="${esc(o.title || o.label)}">${img}${o.n ? `<i class="n" aria-label="${o.n} area${o.n === 1 ? '' : 's'}">${o.n}</i>` : ''}<span>${esc(o.label)}</span></a>`;
 }
 const regItem = (r, cur) => item({ href: `#/r/${r.id}`, src: pic(r), fb: cImg(r.c), label: nameOf(r), cur, n: kidsN(r) || 0, ov: kidsN(r) > 0, title: `${nameOf(r)}, ${lvlName(r.lvl, r.c)}` });
@@ -413,6 +431,8 @@ const IC = {
   clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/>',
   stand: '<path d="M5 3.5h14v9H5z"/><path d="M3 20.5 5 12.5h14l2 8z"/>',
   iris: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 3v4.5M21 12h-4.5M12 21v-4.5M3 12h4.5"/>',
+  text: '<path d="M3 18 8 6l5 12M4.8 14h6.4"/><path d="M14 18l3.5-8 3.5 8M15.2 15.5h4.6"/>',
+  saver: '<path d="M12 3 4 6.5v5c0 4.6 3.4 8.4 8 9.5 4.6-1.1 8-4.9 8-9.5v-5z"/><path d="M12 8v5M9.5 10.5 12 13l2.5-2.5"/>',
 };
 const NOTE = {
   look: 'Appearance: System follows your device; Light and Dark stay as chosen.',
@@ -423,6 +443,8 @@ const NOTE = {
   clock: 'Local time: the time where the region is, under its name.',
   stand: 'Stand view: half open like a small laptop, the map on the upright half, the time and details on the flat half. Auto needs the browser to report the fold (Chrome on Android does, Safari does not), so on iPhone choose On: it then uses any wide screen.',
   iris: 'Unfold reveal: when you open a foldable phone, the place opens as a round photo.',
+  text: 'Text size: System follows the text size set on your iPhone or iPad. Large, Larger and Largest enlarge the reading panel on any device.',
+  saver: 'Data saver: turns off 3D relief, close-up aerial photos and extra-sharp drawing, so the map downloads less and uses less battery. Auto turns it on when your browser asks to save data.',
 };
 const mode = () => app.classList.contains('mode-expert') ? 'expert' : 'beginner';
 function tile(k, label, val, pressed) {
@@ -435,7 +457,8 @@ function tilesHTML() {
   const onoff = v => v ? 'On' : 'Off';
   return `<div class="settiles">
     <p class="eb">Reading</p><div class="tiles">
-      ${tile('look', 'Appearance', cap(tp), null)}${tile('mode', 'Learning mode', cap(mode()), null)}</div>
+      ${tile('look', 'Appearance', cap(tp), null)}${tile('mode', 'Learning mode', cap(mode()), null)}
+      ${tile('text', 'Text size', cap(S.text), null)}${tile('saver', 'Data saver', cap(S.saver) + (S.saver === 'auto' ? (saverOn() ? ' (on)' : ' (off)') : ''), saverOn())}</div>
     <p class="eb">Screen</p><div class="tiles">
       ${tile('rest', 'Hide controls', onoff(S.rest), !!S.rest)}${tile('wake', 'Keep screen on', navigator.wakeLock ? onoff(S.wake) : 'Not on this device', !!S.wake)}
       ${tile('clear', 'Clear glass', onoff(S.clear), !!S.clear)}${tile('clock', 'Local time', onoff(S.clock), !!S.clock)}</div>
@@ -456,6 +479,8 @@ $('#about-body').addEventListener('click', e => {
   if (k === 'look') { const o = ['system', 'light', 'dark']; setTheme(o[(o.indexOf(themePref()) + 1) % 3]); }
   else if (k === 'mode') document.querySelector(`#mode [data-mode="${mode() === 'expert' ? 'beginner' : 'expert'}"]`)?.click();
   else if (k === 'stand') S.stand = { auto: 'on', on: 'off', off: 'auto' }[S.stand] || 'auto';
+  else if (k === 'text') { const o = Object.keys(TEXT); S.text = o[(o.indexOf(S.text) + 1) % o.length]; }
+  else if (k === 'saver') S.saver = { auto: 'on', on: 'off', off: 'auto' }[S.saver] || 'auto';
   else S[k] = S[k] ? 0 : 1;
   save(); applySettings();
   const wrap = b.closest('.settiles'), fresh = document.createElement('div'); fresh.innerHTML = tilesHTML();

@@ -107,7 +107,7 @@ export async function filterSheet() {
     <label>Country <select id="f-country">${opts(vals('c').map(([v, n]) => [v, `${cn[v] || v} (${n})`]).sort((a, b) => a[1].localeCompare(b[1])), filter.country)}</select></label>
     <label>Goes with (typical) <select id="f-food">${opts(Object.entries(foodTags).map(([k, t]) => [k, `${t} (${vals('fd').find(v => v[0] === k)?.[1] || 0})`]), filter.food)}</select></label>
     <label>Price tier (typical) <select id="f-price">${opts(vals('pr').map(([v, n]) => [v, `${v} (${n})`]), filter.price)}</select></label>
-    <p class="note">Goes with and price tier come from the typical guidance written so far, for ${fmt(Object.values(facets).filter(x => x.fd || x.pr).length)} regions with a checked source; other regions are left out of these two filters rather than guessed.</p>
+    <p class="note">Goes with and price tier cover ${fmt(Object.values(facets).filter(x => x.fd || x.pr).length)} regions so far.</p>
     <label>Permitted grape skin colour <select id="f-skin">${opts([['white', 'White (blanc)'], ['black', 'Black (noir)'], ['grey/pink', 'Grey or pink (gris, rose)']], filter.skin)}</select></label>
     <label>Product category (EU) <select id="f-cat">${opts(vals('cat').map(([v, n]) => [v, `${v} (${n})`]), filter.cat)}</select></label>
     <label>Classification <select id="f-lvl">${opts(vals('lvl').map(([v, n]) => [v, `${v} (${n})`]), filter.lvl)}</select></label>
@@ -125,7 +125,7 @@ export async function filterSheet() {
   </form>
   <p class="note">Grape lists come from the EU product specifications (1,066 regions so far). Climate is TerraClimate 1991–2020,
    soil is SoilGrids 2.0, altitude is the Copernicus DEM over mapped vineyard parcels (or the whole area where none are mapped).
-   These figures exist for the regions with a 3D terrain model; the others are left out of those three filters rather than guessed. GDD uses the monthly method: months with a mean below 10 °C count as zero, so cool regions whose spring and autumn means sit near 10 °C (for example Central Otago) read clearly lower than published daily-data GDD, and may fall below Winkler Ia.</p>
+   These three filters cover the regions with a 3D terrain model. GDD uses the monthly method: months with a mean below 10 °C count as zero, so cool regions whose spring and autumn means sit near 10 °C (for example Central Otago) read clearly lower than published daily-data GDD, and may fall below Winkler Ia.</p>
   <div id="f-results"><h2>Matching regions${list.length > 150 ? ` (first 150 of ${fmt(list.length)})` : ''}</h2>
   ${list.slice(0, 150).map(r => { const x = facets[r.id]; return `<button class="rowbtn" data-go="#/r/${esc(r.id)}">${esc(rname(r))}
      <span class="src">${esc(cn[r.c] || r.c)} · ${esc(r.lvl)}${x.gdd != null ? ` · ${fmt(x.gdd)} GDD (${winklerOf(x.gdd)})` : ''}${x.alt != null ? ` · ${fmt(x.alt)} m` : ''}</span></button>`; }).join('')

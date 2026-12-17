@@ -318,7 +318,7 @@ body.stand #standC { bottom: calc(84px + var(--safe-b)); }
 /* photo strip */
 #dock { align-items: center; gap: 6px; }
 #dock > .pfold { pointer-events: auto; align-self: center; border-radius: 22px; min-height: 44px; }
-#dock > .pfold[aria-expanded="true"] { width: 34px; min-width: 34px; height: 34px; min-height: 34px; padding: 0; }
+#dock > .pfold[aria-expanded="true"] { width: 44px; min-width: 44px; height: 44px; min-height: 44px; padding: 0; }
 #dock > .pfold img { width: 30px; height: 30px; border-radius: 50%; object-fit: cover; margin-left: 2px;
   box-shadow: 0 0 0 1.5px rgba(255, 246, 228, .6); }
 #dock > .pfold span { max-width: 40vw; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--ink-hero); }
@@ -347,7 +347,7 @@ body.stand #standC { bottom: calc(84px + var(--safe-b)); }
 #side-fold { display: none; }
 @media (min-width: 720px) and (min-aspect-ratio: 3/4), (max-height: 480px) and (orientation: landscape) {
   #side-fold { display: inline-flex; position: absolute; z-index: 3; left: -15px; top: 50%; transform: translateY(-50%);
-    width: 30px; min-width: 30px; height: 60px; padding: 0; justify-content: center; border-radius: 15px; color: var(--ink-hero); }
+    width: 44px; min-width: 44px; height: 60px; padding: 0; justify-content: center; border-radius: 22px; color: var(--ink-hero); left: -30px; } /* 44 wide for touch, but no further over the panel than before (14 points), so it never covers text */
   #side-fold[aria-expanded="false"] svg { transform: rotate(180deg); }
   #side-fold:active { transform: translateY(-50%) scale(.9); }
   body.side-mini #sheet { position: fixed; grid-column: auto; grid-row: auto; top: calc(var(--top) + var(--safe-t) + 8px); right: calc(10px + var(--safe-r));
@@ -494,3 +494,34 @@ body.clear #sheet { --pane: rgba(20, 18, 23, .82); }
 #sheet { --pane-hi: transparent; }
 /* the subtitle under a place's name reads over busy imagery and map names: full ink, a little heavier */
 #hero .sub { color: var(--ink-hero); font-weight: 600; }
+
+/* ================================================================ Phase 3: touch targets, loading, offline, text size
+ * Every control answers a touch of at least 44 x 44 points (Apple's guideline). Controls drawn smaller keep their look:
+ * an invisible extension around them takes the touch. Links inside sentences are left as they are (WCAG 2.5.8). */
+/* (MapLibre's credit button is already positioned, so it is left out of the first rule) */
+#toolbar .chip, #toolbar .pfold, #sheet-body .cmp-bar a, #sheet-body li.producer > a,
+#sheet-body .gname a, #sheet-body p > a.link:only-child, #sheet-body details:not(.guide) > summary, #sheet-body a.link, #sheet-body a.prod-site { position: relative; }
+#toolbar .chip::after, #toolbar .pfold::after, #map .maplibregl-ctrl-attrib-button::after, #sheet-body .cmp-bar a::after,
+#sheet-body li.producer > a::after, #sheet-body .gname a::after, #sheet-body p > a.link:only-child::after,
+#sheet-body details:not(.guide) > summary::after, #sheet-body a.link::after, #sheet-body a.prod-site::after { content: ""; position: absolute;
+  top: min(0px, calc(50% - 22px)); bottom: min(0px, calc(50% - 22px)); left: min(0px, calc(50% - 22px)); right: min(0px, calc(50% - 22px)); }
+#map .maplibregl-ctrl-bottom-right { right: var(--attr-r, 0px); bottom: var(--attr-b, 0px); transition: bottom .3s var(--ease), right .3s var(--ease); }
+/* loading: grey lines where the page will be, while its data arrives */
+.skel { padding: 18px 4px; display: grid; gap: 12px; }
+.skel i { display: block; height: 14px; border-radius: 7px; background: linear-gradient(90deg, var(--fill-2) 25%, var(--fill) 50%, var(--fill-2) 75%);
+  background-size: 300% 100%; animation: skel 1.3s linear infinite; }
+.skel i.h { height: 30px; width: 60%; border-radius: 10px; margin-bottom: 6px; }
+.skel i.w40 { width: 40%; } .skel i.w70 { width: 70%; } .skel i.w80 { width: 80%; }
+@keyframes skel { from { background-position: 100% 0; } to { background-position: 0 0; } }
+@media (prefers-reduced-motion: reduce) { .skel i { animation: none; } }
+/* offline: a small pill under the search field */
+#netpill { position: fixed; z-index: 40; left: 50%; top: calc(env(safe-area-inset-top, 0px) + 64px); transform: translateX(-50%);
+  padding: 8px 14px; border-radius: 999px; font: 600 13px/1.2 -apple-system, system-ui, sans-serif; color: #fbf6ec;
+  background: rgba(20, 18, 23, .82); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); pointer-events: none; max-width: calc(100vw - 32px); text-align: center; }
+#netpill[hidden] { display: none; }
+/* text size: the reading panel follows the iPhone/iPad text size, or the size chosen in Settings */
+#sheet-body { zoom: var(--ts, 1); }
+.offline-save { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 14px 0; }
+.offline-save .chip { min-height: 44px; }
+.offline-save small { color: var(--muted); }
+#toolbar .pfold { min-width: 44px; justify-content: center; }

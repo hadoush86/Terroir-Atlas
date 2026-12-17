@@ -76,12 +76,13 @@ export async function coverageSheet() {
     <p class="note">These countries make wine according to the OIV, but their official list of wine areas has not been loaded and checked yet, so the atlas shows no areas for them. Largest producers first.</p>
     <p>${todo.map(c => `${esc(c.name.en)}${prod(c) ? ` <span class="src">(${(prod(c) / 10).toFixed(prod(c) < 100 ? 1 : 0)} million litres a year)</span>` : ''}`).join(', ')}</p>
     ${none.length ? `<h2>No protected wine names (${none.length})</h2><p>${none.map(c => esc(c.name.en)).join(', ')}</p><p class="note">Checked: these EU countries have no wine PDO or PGI in the EU register.</p>` : ''}
-    <h2>Israel</h2><p>Israel is not covered, at the project owner’s request. Grapes that originate there still appear with their true origin.</p>
+    <h2>Israel</h2><p>Israel is not covered. Grapes that originate there still appear with their true origin.</p>
     ${srcList([{ url: 'https://www.oiv.int/what-we-do/data-discovery-report', title: 'OIV Statistical Database (wine production)', publisher: 'International Organisation of Vine and Wine (OIV)', tier: 'official' }])}`;
 }
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['2026-12-17', '10.38', ['Save for offline on every region page: its map pictures are kept on this device for cellars and places with no signal. Map pictures already seen are kept too, and a notice shows when you are offline.', 'Settings: Text size (follows the iPhone or iPad text size, or choose Large to Largest) and Data saver (no 3D relief or close-up aerial photos, less battery).', 'The welcome tour and a few panels lose lines about how the atlas is made, keeping only what helps you read the page.', 'Every button answers a touch of at least 44 points; the map credit button no longer sits under the panel or on the strip of places; grey lines show where a page will appear while it loads.']],
   ['2026-12-16', '10.34', ['Country pages explain PDO and PGI only where those exact terms apply; national terms such as Brazil’s DO are not assumed to mean the same.']],
   ['2026-12-16', '10.33', ['The page title stays readable over space when the map is zoomed out, in the light theme too.', 'The filter page opens at the top.']],
   ['2026-12-16', '10.32', ['Typical serving, glass, decanting, ageing, food, price tier, pronunciation, “if you like this, try” and producer tiers for Napa Valley, Barossa Valley, Marlborough, Mendoza, Champagne, Barolo and Chablis, each line with its source and labelled typical, not legal.',
