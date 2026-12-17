@@ -82,6 +82,7 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['2026-12-17', '10.57', ['On a phone the open area’s pin moves clear of the title and the Layers button, and its name is written once.']],
   ['2026-12-17', '10.56', ['The Filter lists are now the app’s own lists, so a choice works the same with a mouse, a finger or the keyboard.',
     'Search with no match shows the words you typed.',
     'Expert has a Map borders switch in the panel too; sub-regions are drawn in white so they stand out from the open area’s gold border.',

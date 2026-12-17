@@ -248,7 +248,8 @@ let onlyTop = null;
 const topFilter = () => onlyTop ? ['in', ['get', 'id'], ['literal', onlyTop]] : ['==', ['get', 'id'], '\u0000'];
 const pinFilter = () => only ? ['in', ['get', 'id'], ['literal', only]] : ['==', ['get', 'id'], '\u0000'];
 function bandFilter(z) {
-  const f = ['all', ['>=', ['get', 'z'], z], ['<', ['get', 'z'], z + 1]];
+  // the open area's own name is written by its pin, never twice (review: "Champagne" twice on iPhone)
+  const f = ['all', ['>=', ['get', 'z'], z], ['<', ['get', 'z'], z + 1], ['!=', ['get', 'id'], sel?.id || '\u0000']];
   return only ? [...f, ['in', ['get', 'id'], ['literal', only]]] : f;
 }
 export function setFilter(ids, tops) {
@@ -595,13 +596,18 @@ function keepPin() {
     const r = el?.getBoundingClientRect(); // only bars that run across the map from below: the photo strip, a bottom sheet
     if (r && r.height && r.width > box.width * 0.5 && r.top > box.top + box.height * 0.3) bottom = Math.min(bottom, r.top - box.top);
   }
-  const top = pad.top, left = pad.left, p = map.project(p0[0]);
+  let top = pad.top; const left = pad.left, p = map.project(p0[0]);
+  // the title card and the layer buttons under it stand over the map's top left (review: on iPhone the pin hid behind Layers)
+  for (const id of ['hero', 'toolbar']) {
+    const r = document.getElementById(id)?.getBoundingClientRect();
+    if (r && r.height && !document.getElementById(id).hidden && r.top < box.top + box.height * 0.5) top = Math.max(top, r.bottom - box.top + 6);
+  }
   let right = box.width - pad.right;
   const rail = document.getElementById('rail')?.getBoundingClientRect(); // the tool buttons stand on the map's right
   if (rail?.width && rail.left > box.left + box.width * 0.3) right = Math.min(right, rail.left - box.left - 8);
   // the name is written to the right of the pin: keep room for it, so it never runs under the tool buttons
-  if (p.y > top + 50 && p.y < bottom - 12 && p.x > left + 30 && p.x < right - 180) return;
-  map.panBy([p.x - ((left + right) / 2 - 70), p.y - ((top + bottom) / 2 + 20)], { duration: motion() ? 400 : 0 });
+  if (p.y > top + 46 && p.y < bottom - 12 && p.x > left + 30 && p.x < right - 180) return;
+  map.panBy([p.x - ((left + right) / 2 - 70), p.y - Math.max(top + 60, (top + bottom) / 2 + 20)], { duration: motion() ? 400 : 0 });
 }
 
 /** The whole wine world, over Europe and the Mediterranean (the opening view sweeps in from the Atlantic). */
