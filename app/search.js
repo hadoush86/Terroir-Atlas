@@ -19,13 +19,13 @@ export async function load() {
   // that contains it, labelled "village in …", so a village is never mistaken for the name of a wine
   try {
     const vs = (await getJSON('data/web/villages.json')).v;
-    for (const [name, ids] of vs) {
+    for (const [name, ids, inside = 1] of vs) {
       const areas = ids.map(id => byId.get('region:' + id)).filter(Boolean);
       if (!areas.length) continue;
       const nt = norm(name);
       if (byId.has('region:' + ids[0]) && norm(areas[0].t) === nt) continue; // the village is itself an appellation name
       items.push({ k: 'village', id: areas[0].id, t: name, s: areas.map(a => a.t).join(' · '), n: [], nt, tt: tri(nt), tris: [],
-        via: `village in ${areas[0].t}` });
+        via: `village ${inside ? 'in' : 'next to'} ${areas[0].t}` });
     }
   } catch { /* villages are an extra; search works without them */ }
   return items;

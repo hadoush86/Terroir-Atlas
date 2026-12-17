@@ -419,6 +419,11 @@ export function init(el, opts) {
   map.touchZoomRotate.enableRotation();
   // Phase 5 (audit: "home scroll ends on Antarctica"): no wine grows south of about 46° S, so at world scale a drag or
   // scroll that leaves the globe looking at the pole eases back to the southern wine belt
+  // at world scale a scroll zooms on the middle of the screen, not toward the pointer (which, low on the screen, is the pole)
+  let aroundCentre = null;
+  const scrollMode = () => { const c = map.getZoom() < 4; if (c === aroundCentre) return; aroundCentre = c;
+    map.scrollZoom.disable(); map.scrollZoom.enable(c ? { around: 'center' } : undefined); };
+  scrollMode(); map.on('zoomend', scrollMode);
   map.on('moveend', e => {
     if (!e.originalEvent || map.getZoom() > 4) return;
     const c = map.getCenter();

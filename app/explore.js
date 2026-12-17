@@ -28,7 +28,7 @@ export const WINKLER = [['Ia', 850, 1111], ['Ib', 1111, 1389], ['II', 1389, 1667
 // Winkler (1974) defined I–V; the Ia/Ib split for cool regions is from Jones et al. (2010), Am. J. Enol. Vitic. 61:313.
 export const winklerOf = g => g == null ? null : (WINKLER.find(([, a, b]) => g >= a && g < b) || (g < 850 ? ['below Ia'] : ['V']))[0];
 
-const DEF = { grape: null, skin: null, cat: null, soil: null, lvl: null, world: null, gdd: null, alt: null, style: null, country: null, food: null, price: null };
+const DEF = { grape: null, skin: null, cat: null, soil: null, lvl: null, world: null, gdd: null, alt: null, style: null, country: null, food: null };
 export const filter = { ...DEF };
 export function resetFilter() { Object.assign(filter, DEF); }
 export const activeCount = () => Object.values(filter).filter(v => v != null).length;
@@ -42,7 +42,7 @@ export function loadFacets() {
     .then(([facets, regs, grapes, st, cf]) => {
       for (const r of regs) if (facets[r.id]) facets[r.id].c = r.c;
       for (const s of st.styles) for (const id of [...s.ids, ...(s.semi || []), ...(s.typical || [])]) if (facets[id]) (facets[id].st ||= []).push(s.key);
-      for (const [id, x] of Object.entries(cf.regions)) if (facets[id]) { if (x.fd) facets[id].fd = x.fd; if (x.pr) facets[id].pr = x.pr; }
+      for (const [id, x] of Object.entries(cf.regions)) if (facets[id] && x.fd) facets[id].fd = x.fd;
       return { facets, regs, grapes, styles: st.styles.map(s => [s.key, s.key === 'sparkling' ? 'Sparkling, incl. lightly sparkling' : s.name]), foodTags: cf.food_tags };
     }));
 }
@@ -60,7 +60,6 @@ export function match(facets, f = filter) {
     if (f.style && !x.st?.includes(f.style)) continue;
     if (f.country && x.c !== f.country) continue;
     if (f.food && !x.fd?.includes(f.food)) continue;
-    if (f.price && x.pr !== f.price) continue;
     if (needsTile && x.gdd == null && x.alt == null && x.soil == null) { nodata++; continue; }
     if (f.soil && !(x.soil && soilMatch(f.soil, x.soil))) continue;
     if (f.gdd && (x.gdd == null || x.gdd < f.gdd[0] || x.gdd > f.gdd[1])) continue;
@@ -314,7 +313,15 @@ export async function compareSheet(ids) {
   // that area has (its rules, the official tasting text, typical guidance or the general serving guide), labelled
   const tag = t => ` <span class="typ">${t}</span>`;
   const mainG = x => { const p = x.rec?.grapes?.principal; if (p?.length) return p.map(g => esc(x.rec.grapes.spec_names?.[g] || grapes[g]?.[0] || g)).join(', ') + tag('rules');
+    const pm = x.rec?.grapes?.permitted || [];
+    if (pm.length && pm.length <= 5) { // a short official list says it all (Hermitage: Syrah; Marsanne, Roussanne)
+      const by = k => pm.filter(g => (grapes[g]?.[1] === 'noir') === (k === 'red')).map(g => esc(grapes[g]?.[0] || g));
+      const r = by('red'), w = by('white');
+      return [r.length ? `${r.join(', ')} (red)` : '', w.length ? `${w.join(', ')} (white)` : ''].filter(Boolean).join('; ') + tag('rules'); }
     const v = planted(x); return v === '—' ? v : v + tag('typical'); };
+  const wineNames = x => [...new Set((x.s?.wines || []).map(w => w.name_en).filter(Boolean).map(n => n.length < 14 || /^(red|white|ros)/i.test(n) ? `${rname(x.r)} ${n.charAt(0).toLowerCase()}${n.slice(1)}` : n))];
+  const COLW = { red: 'red', white: 'white', rose: 'rosé', orange: 'amber', sparkling: 'sparkling' };
+  const styleOf = x => { const c = [...COLS(x)]; return c.length ? `${c.map(k => COLW[k] || k).join(', ').replace(/, ([^,]*)$/, ' and $1').replace(/^./, m => m.toUpperCase())} wine${c.length > 1 ? 's' : ''}` : '—'; };
   const taste = x => x.cu?.taste?.text ? esc(x.cu.taste.text) + tag(x.cu.kind === 'legal' ? 'rules' : 'typical') : x.s ? (v => v === '—' ? v : v + tag('official'))(cmpTaste(x.s)) : '—';
   const COLS = x => { const w = x.s?.wines || []; const c = new Set(w.flatMap(v => (v.kind === 'sparkling' || v.kind === 'semi-sparkling') ? ['sparkling'] : v.colour ? [v.colour] : ['red', 'white'].filter(k => new RegExp(`\\b${k}\\b`, 'i').test(v.name_en || ''))));
     if (!c.size) for (const k of x.rec?.styles?.colours || []) c.add(k);
@@ -324,8 +331,8 @@ export async function compareSheet(ids) {
   const serve = x => { if (x.cu?.temp?.text) return esc(x.cu.temp.text) + tag(x.cu.temp.general ? 'general guide' : 'typical');
     const c = COLS(x), t = ['sparkling', 'white', 'red'].filter(k => c.has(k)).map(k => GEN[k]); return t.length ? `${t.join('; ')}${tag('general guide')}` : '—'; };
   const typical = [
-    ['Main wine', x => x.cu?.wine ? esc(x.cu.wine) + tag(x.cu.kind === 'legal' ? 'rules' : 'typical') : '—', 1], ['Main grapes', mainG, 1],
-    ['Style', x => x.cu?.style?.text ? esc(x.cu.style.text) + tag(x.cu.kind === 'legal' ? 'rules' : 'typical') : '—', 1], ['Taste', taste, 1], ['Serve at', serve, 1],
+    ['Main wine', x => x.cu?.wine ? esc(x.cu.wine) + tag(x.cu.kind === 'legal' ? 'rules' : 'typical') : wineNames(x).length ? wineNames(x).slice(0, 4).map(esc).join('; ') + tag('rules') : '—', 1], ['Main grapes', mainG, 1],
+    ['Style', x => x.cu?.style?.text ? esc(x.cu.style.text) + tag(x.cu.kind === 'legal' ? 'rules' : 'typical') : styleOf(x) !== '—' ? styleOf(x) + tag('rules') : '—', 1], ['Taste', taste, 1], ['Serve at', serve, 1],
     ['Keeps', cu('age'), 1], ['Food', cu('food'), 1],
     ['The area', cu('area'), 0],
   ].filter(([, fn]) => R.some(x => fn(x) !== '—'));

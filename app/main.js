@@ -294,7 +294,7 @@ async function showGlobe() {
   const n3d = (await getJSON('data/web/regions.json')).filter(r => r.tile).length;
   setSheet(`<h1>Terroir Atlas</h1><p class="sub">Wine regions on real terrain: satellite imagery over Copernicus elevation.</p>
     <p class="beginner-only">Tap a country or a wine area on the map, or search for a region, village or grape (synonyms work, e.g. Cannonau or Kékfrankos).
-    ${mapOK ? `Come closer and the appellation borders and names appear; tilt with two fingers to see the slopes. ${n3d} regions also open as a 3D study with soil, slope and aspect.` : `${n3d} regions have 3D terrain on devices that can show it.`}</p>
+    ${mapOK ? `Come closer and the names of the wine areas appear (Expert can also draw their borders); tilt with two fingers to see the slopes. ${n3d} regions also open as a 3D study with soil, slope and aspect.` : `${n3d} regions have 3D terrain on devices that can show it.`}</p>
     <p><a class="rowbtn" href="#/help" style="text-decoration:none">New here? <b>How to use the atlas</b> ›</a></p>
     <p><a class="rowbtn" href="#/s" style="text-decoration:none">Browse by <b>wine style</b>: red, white, sparkling, sweet… ›</a></p>
     ${Fav.list().length ? `<h2>Your favourites</h2>${Fav.rows(Fav.list().slice(0, 5))}${Fav.list().length > 5 ? `<a class="link" href="#/fav">All ${Fav.list().length} favourites ›</a>` : ''}` : ''}
@@ -903,10 +903,12 @@ function profilePick(ndc) {
 /** Expert: the border switch, also in the panel where it is easy to find (review: the map button alone was missed). */
 function subRow() {
   const on = !!M.subBorders?.();
-  return `<div class="expert-only sub-row"><span>Map borders</span><button class="chip sm" type="button" data-subtoggle aria-pressed="${on}">${on ? '✓ Borders shown' : 'Show borders'}</button></div>`;
+  return `<div class="expert-only sub-row"><span>Map borders</span><button class="chip sm" type="button" data-subtoggle aria-pressed="${on}">${on ? '✓ Borders shown' : 'Show borders'}</button></div>
+    <p class="expert-only sub-key" ${on ? '' : 'hidden'}><span><i class="lg-o"></i>Legal map</span><span><i class="lg-m"></i>From listed villages</span><span><i class="lg-a"></i>Estimated</span></p>`;
 }
 function setSub(on) {
   M.setSubBorders(on); $('#btn-sub')?.setAttribute('aria-pressed', String(on));
+  for (const k of document.querySelectorAll('.sub-key')) k.hidden = !on;
   for (const b of document.querySelectorAll('[data-subtoggle]')) { b.setAttribute('aria-pressed', String(on)); b.textContent = on ? '✓ Borders shown' : 'Show borders'; }
 }
 function compareBtn(id, extra = '') {

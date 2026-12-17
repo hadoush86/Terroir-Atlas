@@ -116,10 +116,11 @@ export function guideHTML() {
 
   ${sec('Reading the map', `
   <ul class="list">
-    <li>It is one continuous map. From space only the 46 wine countries are named; come closer and the official border of every appellation
-      appears, then its name. Larger areas are named first, sub-regions and villages when there is room, single climats when you are close.</li>
-    <li><b>Solid lines</b> are appellations and their first sub-regions; <b>dashed lines</b> are the finer divisions inside them (premiers crus,
-      climats, sub-zones). The area you opened is drawn in gold, and its own sub-areas in brighter white.</li>
+    <li>It is one continuous map. From space only the 46 wine countries are named; come closer and each wine area’s name appears.
+      Larger areas are named first, sub-regions and villages when there is room, single climats when you are close.</li>
+    <li>Borders are off at first: each area has a pin. In <b>Expert</b>, the <b>Borders</b> button draws the outlines. A <b>solid line</b> is an
+      official map, a <b>dashed line</b> is drawn from the area’s official list of villages, and a <b>dotted line</b> is an estimated position.
+      Sea and lakes are drawn over the lines, so no border cuts across water.</li>
     <li>Names in <b>bold</b> have an official outline; names in <i>italics</i> have only a position (a register's centre point or an approximate
       place), because no reliable outline exists. The atlas does not draw borders it cannot source.</li>
     <li>Rivers, towns and roads come in quietly as you zoom, so the land and the appellations lead.</li>

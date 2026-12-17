@@ -689,3 +689,15 @@ body.immersive #hero { background: none; }
 #navmenu a{display:block;padding:11px 14px;border-radius:10px;color:#f4ecdf;text-decoration:none;font-size:16px;min-height:44px;box-sizing:border-box}
 #navmenu a:hover,#navmenu a:focus-visible,#navmenu a[aria-current]{background:rgba(255,255,255,.1)}
 #navmenu .sep{height:1px;margin:4px 8px;background:rgba(255,255,255,.14)}
+/* Phase 5: the border key also sits in the panel; on small screens it is shown there only, never over the map */
+.sub-key { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: -4px 0 10px; font-size: 13px; color: var(--muted); }
+.sub-key[hidden] { display: none; }
+.sub-key i { display: inline-block; width: 22px; height: 0; margin-right: 6px; vertical-align: middle; border-top: 2px solid currentColor; }
+.sub-key .lg-m { border-top-style: dashed; } .sub-key .lg-a { border-top-style: dotted; }
+@media (max-height: 620px), (max-width: 700px) { #border-legend { display: none !important; } }
+@media (min-height: 621px) and (min-width: 701px) { .sub-key { display: none; } }
+/* Phase 5: Beginner trim. Expert-only pieces that have their own display rule */
+#app:not(.mode-expert) #sheet .tags.expert-only, #app:not(.mode-expert) dt.expert-only, #app:not(.mode-expert) dd.expert-only, #app:not(.mode-expert) .sub.expert-only { display: none; }
+#app.mode-expert #sheet .tags.expert-only { display: flex; }
+#app.mode-expert dt.expert-only, #app.mode-expert dd.expert-only { display: block; }
+#app:not(.mode-expert) #sheet .tag.expert-only { display: none; }

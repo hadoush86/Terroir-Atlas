@@ -275,10 +275,10 @@ function glanceBlock(r, c, gn, t, cu, sd) {
   rows.push(`<dt>What it is</dt><dd>${esc(tierLabel(cl, r.country))}${c ? ' in ' + esc(c.name) : ''}</dd>`);
   if (st?.colours?.length) rows.push(`<dt>Colour</dt><dd>${st.colours.map(x => esc(COLOUR_WORD[x] || x)).join(', ')}</dd>`);
   if (st?.types?.length) rows.push(`<dt>Wine types</dt><dd>${st.types.map(typeLabel).map(esc).join('; ')}</dd>`);
-  if (st?.eu_categories?.length) rows.push(`<dt>Style</dt><dd>${st.eu_categories.map(x => esc(STYLE_WORD[x] || x)).join(', ')}</dd>`);
+  if (st?.eu_categories?.length && !cu) rows.push(`<dt>Style</dt><dd>${st.eu_categories.map(x => esc(STYLE_WORD[x] || x)).join(', ')}</dd>`);
   const main = g?.principal?.length ? g.principal : null;
-  if (main) rows.push(`<dt>Main grapes</dt><dd>${main.map(x => esc(g.spec_names?.[x] || gn[x]?.[0] || x.replace(/-/g, ' '))).join(', ')}</dd>`);
-  else if (g?.permitted?.length) rows.push(`<dt>Grapes allowed</dt><dd>${g.permitted.slice(0, 8).map(x => esc(g.spec_names?.[x] || gn[x]?.[0] || x.replace(/-/g, ' '))).join(', ')}${g.permitted.length > 8 ? ` and ${g.permitted.length - 8} more (all under Expert)` : ''}</dd>`);
+  if (main) rows.push(`<dt>Main grapes</dt><dd>${main.slice(0, 3).map(x => esc(g.spec_names?.[x] || gn[x]?.[0] || x.replace(/-/g, ' '))).join(', ')}</dd>`);
+  else if (g?.permitted?.length && !cu?.grape) rows.push(`<dt>Grapes allowed</dt><dd>${g.permitted.slice(0, 3).map(x => esc(g.spec_names?.[x] || gn[x]?.[0] || x.replace(/-/g, ' '))).join(', ')}${g.permitted.length > 3 ? ` and ${g.permitted.length - 3} more (all under Expert)` : ''}</dd>`);
   const sdCol = ['red', 'white', 'rose', 'orange'].filter(k => (sd?.wines || []).some(w => colsOf(w).includes(k)));
   if (!st?.colours?.length && sdCol.length) rows.push(`<dt>Colour <span class="typ">official</span></dt><dd>${sdCol.map(x => esc(COLOUR_WORD[x] || x)).join(', ')} <span class="src">(the wines the official rule book describes)</span></dd>`);
   else if (t && !st?.colours?.length) rows.push(`<dt>Colour <span class="typ">typical</span></dt><dd>${colourWords(t.colours)}</dd>`);
@@ -625,8 +625,8 @@ export async function regionSheet(id, meta) {
   return `<h1>${esc(name)}</h1>
     <p class="sub">${r.name.translit && localAlt(r.name.local, r.country) ? esc(r.name.local) + " · " : r.name.en && !sameName(r.name.en, name) ? esc(r.name.en) + ' · ' : ''}${esc(levelLabel(cl, r.country))} · <a class="link" href="#/c/${esc(r.country)}">${esc(c?.name || r.country)}</a>
       ${r.name.alt?.length ? '<br>Also: ' + r.name.alt.map(esc).join(', ') : ''}</p>
-    <div class="tags">${cl.register_id ? `<span class="tag expert-only">${esc(cl.register_id)}</span>` : ''}<span class="tag">${esc(statusLabel(cl.status))}</span>
-      ${cl.eu_protection_date ? `<span class="tag">EU protection ${esc(cl.eu_protection_date)}</span>` : ''}
+    <div class="tags">${cl.register_id ? `<span class="tag expert-only">${esc(cl.register_id)}</span>` : ''}<span class="tag expert-only">${esc(statusLabel(cl.status))}</span>
+      ${cl.eu_protection_date ? `<span class="tag expert-only">EU protection ${esc(cl.eu_protection_date)}</span>` : ''}
       ${bk?.areas[id]?.bank ? `<span class="tag bank">${esc(bk.zones[bk.areas[id].bank].name)}</span>` : ''}
       ${loc.boundary_source_tier === 'approx' && !loc.boundary_file ? '<span class="tag warn expert-only">approximate position: no official boundary</span>' : loc.boundary_source_tier ? `<span class="tag expert-only ${loc.boundary_source_tier === 'official' ? '' : 'warn'}">boundary: ${esc(loc.boundary_source_tier.replace('_', ' '))}</span>` : '<span class="tag warn expert-only">no official boundary</span>'}</div>
     ${r.political_note ? `<p class="note">${escN(r.political_note)}</p>` : ''}
@@ -634,6 +634,7 @@ export async function regionSheet(id, meta) {
     ${loc.boundary_note ? `<p class="note expert-only">${escN(loc.boundary_note)}</p>` : ''}
     ${loc.boundary_warning ? `<p class="flag expert-only">${esc(loc.boundary_warning)}</p>` : ''}
     ${parent ? `<p>Part of ${regionButton(parent)}</p>` : ''}
+    <div class="expert-only">
     ${kids.length > 6 ? `<details class="fold"><summary>${kidsTitle(kids)} (${kids.length})</summary>${kidsNote(kids, r)}${kids.map(k => regionButton(k)).join('')}</details>`
       : kids.length ? `<h2>${kidsTitle(kids)}</h2>${kidsNote(kids, r)}${kids.map(k => regionButton(k)).join('')}` : ''}
     ${me?.bs?.length ? `<p>Wine basin: ${me.bs.map(b => esc(FR_BASINS[b] || b)).join(' and ')}</p><p class="note expert-only">Under the annex of Décret n° 2008-1359 (Journal officiel, 20 December 2008), placed from the départements and cantons the area covers.</p>` : ''}
@@ -648,6 +649,7 @@ export async function regionSheet(id, meta) {
     ${cl.tier_note ? `<p class="note expert-only">${escN(cl.tier_note)}</p>${cl.national_tier_source ? `<div class="expert-only">${srcList([cl.national_tier_source])}</div>` : ''}` : ''}
     ${cl.label_term ? `<p class="note">${escN(cl.label_term.note)}</p><div class="expert-only">${srcList(cl.label_term.sources)}</div>` : ''}
     ${cl.name_check ? `<p class="note expert-only">${esc(cl.name_check)}</p>${srcList([cl.name_check_source])}` : ''}
+    </div>
     <div class="beginner-only">
       ${glanceBlock(r, c, gn, t, cu, sd)}
       ${cb}
@@ -754,25 +756,24 @@ export async function grapeSheet(id) {
   const o = g.origin;
   const syn = g.synonyms.filter(s => s.search !== false), conf = g.synonyms.filter(s => s.search === false);
   const pics = await getJSON(`data/web/grape_images/${grapeBucket(id)}.json`).catch(() => ({})); // one small file per first letter (audit 12)
-  return `<h1>${esc(g.display_name)}</h1><p class="sub">VIVC prime name ${esc(titleCase(g.prime_name))} · VIVC ${g.vivc}</p>
+  return `<h1>${esc(g.display_name)}</h1><p class="sub expert-only">VIVC prime name ${esc(titleCase(g.prime_name))} · VIVC ${g.vivc}</p>
     ${grapePic(pics[id], g.display_name, g.berry_colour, g.berry_colour_search)}
-    <div class="tags"><span class="tag">${esc(g.berry_colour || 'berry colour not recorded in VIVC')}</span><span class="tag">${esc(g.species_class || 'species not recorded in VIVC')}</span>
+    <div class="tags expert-only"><span class="tag">${esc(g.berry_colour || 'berry colour not recorded in VIVC')}</span><span class="tag">${esc(g.species_class || 'species not recorded in VIVC')}</span>
       ${g.utilization ? `<span class="tag">${esc(g.utilization.toLowerCase())}</span>` : ''}</div>
     <h2>Origin</h2>
     <dl><dt>Country/area</dt><dd>${esc(o.country ? o.country.charAt(0) + o.country.slice(1).toLowerCase() : 'not recorded')}</dd>
-      ${o.parents?.length ? `<dt>Parents (DNA)</dt><dd>${o.parents.map(x => esc(titleCase(x))).join(' × ')}</dd>` : ''}
-      ${o.pedigree_as_given ? `<dt>Pedigree as given</dt><dd>${esc(o.pedigree_as_given)}</dd>` : ''}
-      ${o.breeder ? `<dt>Breeder</dt><dd>${esc(o.breeder)}</dd>` : ''}${o.year_crossed ? `<dt>Crossed</dt><dd>${o.year_crossed}</dd>` : ''}</dl>
-    <h2>Synonyms (${syn.length})</h2>
+      ${o.parents?.length ? `<dt class="expert-only">Parents (DNA)</dt><dd class="expert-only">${o.parents.map(x => esc(titleCase(x))).join(' × ')}</dd>` : ''}
+      ${o.pedigree_as_given ? `<dt class="expert-only">Pedigree as given</dt><dd class="expert-only">${esc(o.pedigree_as_given)}</dd>` : ''}
+      ${o.breeder ? `<dt class="expert-only">Breeder</dt><dd class="expert-only">${esc(o.breeder)}</dd>` : ''}${o.year_crossed ? `<dt class="expert-only">Crossed</dt><dd class="expert-only">${o.year_crossed}</dd>` : ''}</dl>
+    <div class="expert-only"><h2>Synonyms (${syn.length})</h2>
     <p class="note">Other names, as listed by the Vitis International Variety Catalogue (VIVC).</p>
-    <p class="beginner-only">${syn.slice(0, 12).map(s => esc(titleCase(s.name))).join(', ')}${syn.length > 12 ? '…' : ''}</p>
-    <p class="expert-only">${syn.map(s => esc(titleCase(s.name))).join(', ')}</p>
+    <p>${syn.map(s => esc(titleCase(s.name))).join(', ')}</p></div>
     ${conf.length ? `<p class="flag expert-only">Excluded from search (name of a different variety in VIVC): ${conf.map(s => esc(titleCase(s.name))).join(', ')}</p>` : ''}
-    ${await familyLink(id).catch(() => '')}
+    <div class="expert-only">${await familyLink(id).catch(() => '')}</div>
     ${await plantedBlock(id)}
     <h2>Where the rules allow it <span class="typ">legal</span> (${g.regions.length} appellation${g.regions.length === 1 ? '' : 's'})</h2>
     <p class="flag">This list is about the law, not about where the grape is grown. It counts areas whose official rules name the grape. Many New World areas (US AVAs, Australian, New Zealand, Chilean and South African regions) set no grape rules, so they never appear here, however much they grow. “Where it is planted” above covers some of them.</p>
-    ${g.regions.length ? (await regionLinks(g.regions, o.country)) : '<p class="note">No appellation in the atlas lists this variety among its permitted grapes.</p>'}
+    ${g.regions.length ? `<div class="expert-only">${await regionLinks(g.regions, o.country)}</div><p class="beginner-only">The full list, country by country, is under Expert.</p>` : '<p class="note">No appellation in the atlas lists this variety among its permitted grapes.</p>'}
     <p class="note">From the permitted-variety lists of product specifications: EU PDOs (Candiago et al. 2022) and PGIs (main varieties in their eAmbrosia single documents), Georgia (National Wine Agency), Moldova (AGEPI) and Brazil (INPI Cadernos); premiers crus and other French named units take their appellation's list.</p>
     ${srcList(g.identity_sources)}`;
 }
@@ -814,7 +815,7 @@ function legendBase(layers, meta, id) {
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v10-61';
+export const APP_VERSION = 'ta-v10-62';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]
@@ -847,7 +848,7 @@ export function aboutHTML(themePref = 'system') {
   <li>Typical grapes: California Grape Acreage Report, USDA National Agricultural Statistics Service (public domain); vineyard area by variety, Instituto Nacional de Vitivinicultura, Argentina (CC BY 4.0); AVA county lists from the UC Davis Library AVA project (CC0).</li>
   <li>Signature grapes on country pages: Eurostat, Main vine varieties by age group (vit_t4), vineyard surveys 2015 and 2020 (CC BY 4.0).</li>
   <li>Pronunciations: Wiktionary (CC BY-SA 4.0), entries Chablis, Champagne, Barolo, Nebbiolo, Marlborough, Mendoza, Napa, Shiraz and Santorini.</li>
-  <li>Typical serving, food and producer guidance (nine regions): summarised in our own words, with a link on every line, from the regions' wine bodies (Comité Champagne, BIVB, Consorzio di Tutela Barolo Barbaresco Alba Langhe e Dogliani, New Zealand Winegrowers, Wine Marlborough, Wines of Argentina, Barossa Australia, Napa Valley Vintners, Wines of Greece, Wines of South Africa) and Visit Napa Valley. The general serving guide by wine colour on other region pages is summarised from BIVB. No text is copied.</li>
+  <li>Typical serving, food and producer guidance (ten regions): summarised in our own words, with a link on every line, from the regions' wine bodies (Wines of British Columbia, Comité Champagne, BIVB, Consorzio di Tutela Barolo Barbaresco Alba Langhe e Dogliani, New Zealand Winegrowers, Wine Marlborough, Wines of Argentina, Barossa Australia, Napa Valley Vintners, Wines of Greece, Wines of South Africa) and Visit Napa Valley. Vale dos Vinhedos and Yantai show what their own official rules say (INPI, Brazil; the EU eAmbrosia register). Glossary tasting words are reworded from Wikipedia (CC BY-SA 4.0). The general serving guide by wine colour on other region pages is summarised from BIVB. No text is copied.</li>
   <li>Grapes: VIVC, Vitis International Variety Catalogue (JKI Geilweilerhof).</li>
   <li>Country borders: Natural Earth (public domain); Eurostat GISCO for checks. Names: Wikidata (CC0).</li>
   <li>National registers and boundaries: Chile, Decreto 464 and Biblioteca del Congreso Nacional (BCN) administrative limits; Argentina, INV and

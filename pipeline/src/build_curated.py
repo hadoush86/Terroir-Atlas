@@ -77,7 +77,6 @@ C['fr-chablis'] = {
     'age': {'text': 'Petit Chablis: about 2 years. Chablis: young, or 5 years and more. Premier Cru: 5–10 years. Grand Cru: 10–15 years, sometimes longer.', 'src': [CB_PETIT, CB_STORE, CB_PC, CB_GC]},
     'food': {'text': 'Local matches: jambon à la chablisienne with a Chablis of 3–5 years; andouillette with a premier cru of 6–8 years; Soumaintrain cheese with Petit Chablis or Chablis, and older cheeses with premier or grand cru.', 'src': [CB_FOOD]},
     'foods': ['pork', 'cheese'],  # tags for the food filter, read from the 'food' line above
-    'price': NA('Not available: no official average price per bottle is published for Chablis.'),
     'try': [{'id': 'fr-petit-chablis', 'why': 'Same grape (Chardonnay only), lighter and earlier-drinking'},
             {'id': 'fr-chablis-grand-cru', 'why': 'Same grape, the seven top climats: fuller and longer-lived'}],
     'producers': {'tiers': [], 'note': 'Tiers not given: no official or reliable source that ranks Chablis producers has been checked. The names under “Producers to know” come from the BIVB, unranked.'},
@@ -94,12 +93,11 @@ C['fr-champagne'] = {
     'decant': {'text': 'Not decanted. Pour in two stages: a little first to let the aromas show, then fill.', 'src': [CH_SERVE]},
     'age': {'text': 'At least 15 months of maturation in the cellar, counted from the second fermentation.', 'src': [CH_MADE]},
     'food': NA('Not available: the Comité Champagne site has no food-pairing page, and no other reliable source has been checked yet.'),
-    'price': {'tier': 'Premium', 'text': 'About €21 a bottle on average: €5.7 billion of revenue from 266.1 million bottles shipped in 2025 (our division of the two published totals).', 'src': [CH_GLANCE]},
     'try': [{'id': 'it-franciacorta', 'why': 'Also sparkling from Chardonnay and Pinot Noir, by its rules'},
             {'id': 'fr-cremant-de-bourgogne', 'why': 'Sparkling, with Chardonnay among its permitted grapes'}],
     'producers': {'tiers': [
-        {'tier': 'Benchmark (Houses)', 'name': 'Champagne Houses (maisons)', 'why': '191.9 million of the 266.1 million bottles shipped in 2025: the big brands most lists carry.', 'src': [CH_GLANCE]},
-        {'tier': 'Value / discovery', 'name': 'Growers and cooperatives', 'why': '74.2 million bottles in 2025: wines from the families and cooperatives that grow the grapes.', 'src': [CH_GLANCE]}],
+        {'tier': 'The big houses', 'name': 'Champagne Houses (maisons)', 'why': '191.9 million of the 266.1 million bottles shipped in 2025: the big brands most lists carry.', 'src': [CH_GLANCE]},
+        {'tier': 'Growers and cooperatives', 'name': 'Growers and cooperatives', 'why': '74.2 million bottles in 2025: wines from the families and cooperatives that grow the grapes.', 'src': [CH_GLANCE]}],
         'note': 'Shown as producer types, from the Comité Champagne’s own figures; no source that ranks individual houses has been checked. The houses under “Producers to know” are members listed by the Union des Maisons de Champagne, unranked.'},
 }
 
@@ -114,7 +112,6 @@ C['it-barolo'] = {
     'area': {'text': 'Made in 11 communes: Barolo, Serralunga d’Alba and Castiglione Falletto in full, eight others in part. Named vineyard areas (MGA) were defined in 2010.', 'src': [BAROLO]},
     'food': {'text': 'Local dishes of the Langhe: carne all’albese, vitello tonnato, tajarin and ravioli del plin (the Consorzio’s regional pairings, not Barolo-only).', 'src': [LANGHE]},
     'foods': ['meat', 'poultry', 'pasta'],  # tags for the food filter, read from the 'food' line above
-    'price': NA('Not available: no official average price is published for Barolo.'),
     'try': [{'id': 'it-barbaresco', 'why': 'Also 100 % Nebbiolo by its rules, from the neighbouring hills'}],
     'producers': {'tiers': [], 'note': 'Tiers not given: no official or reliable source that ranks Barolo producers has been checked. The names under “Producers to know” come from the Consorzio, unranked.'},
 }
@@ -132,7 +129,6 @@ C['nz-marlborough'] = {
     'age_src': [WM_VAR],
     'food': {'text': 'Seafood, crunchy summer salads and capsicum; oak- and lees-aged styles suit chicken, veal and pasta.', 'src': [NZ_SB, WM_VAR]},
     'foods': ['seafood', 'veg', 'poultry', 'pasta'],  # tags for the food filter, read from the 'food' line above
-    'price': NA('Not available: New Zealand publishes export prices for the whole country, not for Marlborough.'),
     'try': [{'id': 'fr-sancerre', 'why': 'Its white wines are Sauvignon Blanc by its rules'}],
     'producers': {'tiers': [], 'note': 'Tiers not given: no official or reliable source that ranks Marlborough producers has been checked. The names under “Producers to know” come from New Zealand Winegrowers, unranked.'},
 }
@@ -147,7 +143,6 @@ C['ar-mendoza'] = {
     'age': NA('Not available: no checked source gives a drinking window.'),
     'food': {'text': 'Argentine barbecue (asado) above all, and also pasta, pizza, tamales — even sushi.', 'src': [WOFA_MALBEC]},
     'foods': ['meat', 'pasta', 'seafood'],  # tags for the food filter, read from the 'food' line above
-    'price': NA('Not available: no official average price is published for Mendoza.'),
     'try': [{'id': 'fr-cahors', 'why': 'Côt (Malbec’s French name) must be the great majority by its rules'}],
     'producers': {'tiers': [], 'note': 'Not available: no official or reliable source that names or ranks Mendoza producers has been checked.'},
 }
@@ -163,17 +158,15 @@ C['au-barossa-valley'] = {
     'age': {'text': 'Traditional styles: decades. Fragrant modern styles: earlier drinking (no figure given).', 'src': [BAR_SHIRAZ]},
     'food': {'text': 'Grilled or roast beef, especially rare or with a pepper sauce; barbecue such as ribs, spicy sausages and smoked brisket.', 'src': [BECKETT_SHIRAZ]},
     'foods': ['meat', 'pork'],  # tags for the food filter, read from the 'food' line above
-    'price': {'tier': 'Premium', 'text': 'Barossa Valley Shiraz grapes averaged A$1,905 a tonne in 2025, nearly three times South Australia’s average of A$700 for all wine grapes (our comparison).', 'src': [SA_CRUSH]},
     'try': [{'id': 'fr-hermitage', 'why': 'Its red is mainly Syrah (Shiraz’s French name), by its rules'},
             {'id': 'fr-cote-rotie', 'why': 'Mainly Syrah, by its rules'}],
     'producers': {'tiers': [
-        {'tier': 'Benchmark / icon', 'name': 'Penfolds Grange · Henschke Hill of Grace · Torbreck The Laird · Rockford Basket Press · Chris Ringland Shiraz',
-         'why': 'Named by Barossa Australia as among Australia’s most revered Shiraz, leading Langton’s classification.', 'src': [BAR_SHIRAZ]},
+        {'tier': 'Most celebrated', 'name': 'Penfolds Grange · Henschke Hill of Grace · Torbreck The Laird · Rockford Basket Press · Chris Ringland Shiraz',
+         'why': 'Named by Barossa Australia as among Australia’s most revered Shiraz.', 'src': [BAR_SHIRAZ]},
         {'tier': 'Classic (old vines)', 'name': 'Langmeil The Freedom 1843 Shiraz · Turkey Flat The Ancestor Shiraz · Elderton Command Shiraz',
          'why': 'Listed as Ancestor vines (125 years and older) under the Old Vine Charter.', 'src': [BAR_OVC]},
-        {'tier': 'Discovery', 'name': 'Cirillo Estate 1850 Grenache · Yalumba The Tri-Centenary Grenache',
-         'why': 'Ancestor-vine Grenache: the other old-vine red of the Barossa.', 'src': [BAR_OVC]}],
-        'note': 'Value tier not given: no checked source gives one.'},
+        {'tier': 'Worth discovering', 'name': 'Cirillo Estate 1850 Grenache · Yalumba The Tri-Centenary Grenache',
+         'why': 'Ancestor-vine Grenache: the other old-vine red of the Barossa.', 'src': [BAR_OVC]}],},
 }
 
 C['us-napa-valley'] = {
@@ -186,13 +179,11 @@ C['us-napa-valley'] = {
     'age': {'text': 'Ages gracefully for many years (no figure given).', 'src': [VISIT_NAPA]},
     'food': {'text': 'Rich red meat such as beef and lamb; firm cheeses (Cheddar, Gouda, aged Parmesan, Pecorino); creamy blue cheese brings out its fruit.', 'src': [VISIT_NAPA]},
     'foods': ['meat', 'cheese'],  # tags for the food filter, read from the 'food' line above
-    'price': {'tier': 'Premium', 'text': 'Napa Cabernet grapes averaged $8,711 a ton in 2025, about four times California’s Cabernet average of $2,129 (our weighting of the districts).', 'src': [NASS]},
     'try': [{'id': 'fr-pauillac', 'why': 'Cabernet Sauvignon-based blends; its rules permit the same Bordeaux varieties'}],
     'producers': {'tiers': [
-        {'tier': 'Benchmark / icon', 'name': 'Stags Leap District Cabernet (the district’s 1976 winner)', 'why': 'A Stags Leap District Cabernet beat the French wines at the 1976 Judgment of Paris.', 'src': [VISIT_NAPA]},
+        {'tier': 'Most celebrated', 'name': 'Stags Leap District Cabernet (the district’s 1976 winner)', 'why': 'A Stags Leap District Cabernet beat the French wines at the 1976 Judgment of Paris.', 'src': [VISIT_NAPA]},
         {'tier': 'Classic', 'name': 'Charles Krug · Louis M. Martini', 'why': 'Charles Krug (1861): Napa’s first commercial winery. Louis M. Martini (1933): early cold fermentation and varietal Merlot.', 'src': [VISIT_NAPA]},
-        {'tier': 'Discovery', 'name': 'Corison, Kronos Vineyard', 'why': 'Elegant, textured Cabernet from vines planted in 1971.', 'src': [VISIT_NAPA]}],
-        'note': 'Value tier not given: no checked source.'},
+        {'tier': 'Worth discovering', 'name': 'Corison, Kronos Vineyard', 'why': 'Elegant, textured Cabernet from vines planted in 1971.', 'src': [VISIT_NAPA]}],},
 }
 
 # read 2026-12-17 (Phase 4): Santorini, from the Greek wine trade's own body and the EU specification
@@ -257,6 +248,19 @@ C['cn-yantai-pu-tao-jiu'] = {
     'taste': {'text': 'Red: purplish to ruby red, with blackcurrant, black pepper, small berries and violet; mellow and harmonious. White: nearly colourless to golden, with lemon, apple, strawberry and small berries; gentle and refreshing. Rosé: pink, with flowers, fruit and linden; smooth.', 'src': [YT_SPEC]},
     'style': {'text': 'By its rules at least 85 % of the grapes come from Yantai, and grapes are grown and the wine made within Yantai. “Aged” wines spend more than 24 months (reds) or 18 months (whites) in oak barrels.', 'src': [YT_SPEC]},
     'area': {'text': 'On the Shandong Peninsula between the Yellow Sea and the Bohai Sea. About three-quarters of the land is mountains and hills, where most of the grapes grow; the climate is mild, sunny and moist, with moderate rain. Protected in China since 2002 and listed in the EU register of protected names.', 'src': [YT_SPEC]},
+    'temp': TEMP_ALL, 'glass': RED_GLASS,
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official or reliable source that ranks the producers has been checked.'},
+}
+
+# read 2026-12-17 (Phase 5, audit: "Okanagan is a near-empty stub"): the province's wine body, typical not legal
+WBC_OKAN = {**S('https://winebc.com/wine-regions/okanagan-valley/', 'Okanagan Valley wine region (overview, varietals, soil and climate)', 'Wines of British Columbia (Wine Growers British Columbia)', 'reliable'), 'accessed': '2026-12-17'}
+WBC_RED = {**S('https://winebc.com/varietals/red-wines/', 'Red wine varietals of British Columbia (Merlot)', 'Wines of British Columbia (Wine Growers British Columbia)', 'reliable'), 'accessed': '2026-12-17'}
+C['ca-okanagan-valley'] = {
+    'wine': 'Okanagan Valley wines', 'colour': 'Red, white and Icewine', 'grape': 'Merlot',
+    'taste': {'text': 'Merlot is British Columbia’s most planted grape. Made here it is firmer than in most places: medium to full body, medium to high tannin, with black cherry, black plum, chocolate and violet; often blended with Cabernet Sauvignon and Cabernet Franc. (Said of BC Merlot as a whole; the Okanagan holds 86% of BC’s vineyards.)', 'src': [WBC_RED]},
+    'say': [],
+    'style': {'text': 'A wide range: the wine body counts 80 grape varieties, from full-bodied reds and vibrant whites to Icewine. Aromatic whites (Gewürztraminer, Riesling) with Chardonnay and Pinot Noir in the cooler north; Chardonnay, Pinot Gris, Merlot and Pinot Noir in the centre; bold Merlot, Cabernet Franc, Syrah and Cabernet Sauvignon in the hot south.', 'src': [WBC_OKAN]},
+    'area': {'text': 'British Columbia’s largest grape-growing region: over 250 km north to south and 86% of the province’s vineyard area. A warm continental climate with up to 2,000 hours of sun a year; hot, dry days (up to 40 °C) and cool nights keep the grapes’ natural acidity. Soils of sand, gravel, clay and silt; near Osoyoos in the south the valley edges into desert.', 'src': [WBC_OKAN]},
     'temp': TEMP_ALL, 'glass': RED_GLASS,
     'producers': {'tiers': [], 'note': 'Tiers not given: no official or reliable source that ranks the producers has been checked.'},
 }

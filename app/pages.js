@@ -104,6 +104,12 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['2026-12-17', '10.62', ['Beginner is simpler: legal details, sub-region lists, synonyms, grape families and long grape lists move to Expert; Beginner keeps taste, main grapes, serving, food, how to say it and the story.',
+    'Village search finds villages beside their vineyards too (Pauillac, Chablis, Beaune), marked “next to”.',
+    'Compare fills an area’s main wine, grapes and style from its official rules when there is no typical guidance (Hermitage).',
+    'Producer lists use plain names (Most celebrated, Classic, Worth discovering); nothing in them refers to price.',
+    'On phones the border key sits in the panel, under the Borders button, so it never covers the map.',
+    'At world scale a scroll zooms on the middle of the screen rather than toward the South Pole; the guide and home page describe the Borders switch correctly.']],
   ['2026-12-17', '10.61', ['Village search covers 1,916 French villages inside official or village-list boundaries.']],
   ['2026-12-17', '10.60', ['Borders: off by default, with a Borders switch in Expert, a key saying which lines are official maps, built from village lists or estimated, sea and lakes drawn over the lines, and calmer outlines for neighbouring areas. Beginner shows the pin only.',
     'Grape pages show where a grape is planted (official statistics) apart from where the rules allow it, with a clear note on New World areas that set no grape rules.',
