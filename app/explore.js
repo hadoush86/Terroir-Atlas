@@ -70,15 +70,27 @@ export function match(facets, f = filter) {
   return { ids, nodata };
 }
 
-const opts = (vals, cur, all = 'Any') => `<option value="">${all}</option>` +
-  vals.map(([v, t]) => `<option value="${esc(v)}"${v === cur ? ' selected' : ''}>${esc(t)}</option>`).join('');
+/** The filter lists are drawn by the page, not the browser's own dropdown: Safari on a Mac let a mouse choice in the
+ *  native list fall back to "Any" (review, v10.50 to v10.55), while keyboard and touch worked. One list now behaves the
+ *  same for mouse, touch and keyboard. items: [[value, text]] or, for groups, [[groupName, [[value, text]]]]. */
+function pick(id, key, label, items, cur, grouped = false) {
+  const flat = grouped ? items.flatMap(([, l]) => l) : items;
+  const curText = flat.find(([v]) => v === cur)?.[1] || 'Any';
+  const o = (v, t) => `<li role="option" tabindex="-1" data-v="${esc(v)}" aria-selected="${v === (cur || '')}">${esc(t)}</li>`;
+  const body = o('', 'Any') + (grouped
+    ? items.map(([g, l]) => `<li role="presentation" class="pick-g">${esc(g)}</li>${l.map(([v, t]) => o(v, t)).join('')}`).join('')
+    : items.map(([v, t]) => o(v, t)).join(''));
+  return `<div class="pick" data-key="${key}"><span class="pick-l" id="${id}-l">${esc(label)}</span>
+    <button type="button" class="pick-b" id="${id}" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="${id}-l ${id}"
+      data-v="${esc(cur || '')}">${esc(curText)}</button>
+    <ul class="pick-list" role="listbox" aria-labelledby="${id}-l" hidden>${body}</ul></div>`;
+}
 
-function soilOpts(vals, cur) {
+function soilGroups(vals) {
   const fam = new Map();
   for (const [v, n] of vals) { const f = soilFamily(v); if (!fam.has(f)) fam.set(f, []); fam.get(f).push([v, n]); }
-  const o = (v, t) => `<option value="${esc(v)}"${v === cur ? ' selected' : ''}>${esc(t)}</option>`;
-  return '<option value="">Any</option>' + [...fam].sort((a, b) => b[1].reduce((s, x) => s + x[1], 0) - a[1].reduce((s, x) => s + x[1], 0))
-    .map(([f, l]) => `<optgroup label="${esc(f)}">${o('fam:' + f, `All ${f.toLowerCase()} (${l.reduce((s, x) => s + x[1], 0)})`)}${l.map(([v, n]) => o(v, `${v} (${n})`)).join('')}</optgroup>`).join('');
+  return [...fam].sort((a, b) => b[1].reduce((s, x) => s + x[1], 0) - a[1].reduce((s, x) => s + x[1], 0))
+    .map(([f, l]) => [f, [['fam:' + f, `All ${f.toLowerCase()} (${l.reduce((s, x) => s + x[1], 0)})`], ...l.map(([v, n]) => [v, `${v} (${n})`])]]);
 }
 export async function filterSheet() {
   const { facets, regs, grapes, styles, foodTags } = await loadFacets();
@@ -103,15 +115,15 @@ export async function filterSheet() {
         role="combobox" aria-autocomplete="list" aria-controls="f-sugg" aria-expanded="false">
       <ul id="f-sugg" class="fsugg" role="listbox" aria-label="Matching grapes" hidden></ul>
       <p class="note" id="f-grape-hint" hidden></p>
-    <label>Wine style <select id="f-style">${opts(styles.map(([k, n]) => [k, `${n} (${fmt(vals('st').find(v => v[0] === k)?.[1] || 0)})`]), filter.style)}</select></label>
-    <label>Country <select id="f-country">${opts(vals('c').map(([v, n]) => [v, `${cn[v] || v} (${n})`]).sort((a, b) => a[1].localeCompare(b[1])), filter.country)}</select></label>
-    <label>Goes with (typical) <select id="f-food">${opts(Object.entries(foodTags).map(([k, t]) => [k, `${t} (${vals('fd').find(v => v[0] === k)?.[1] || 0})`]), filter.food)}</select></label>
+    ${pick('f-style', 'style', 'Wine style', styles.map(([k, n]) => [k, `${n} (${fmt(vals('st').find(v => v[0] === k)?.[1] || 0)})`]), filter.style)}
+    ${pick('f-country', 'country', 'Country', vals('c').map(([v, n]) => [v, `${cn[v] || v} (${n})`]).sort((a, b) => a[1].localeCompare(b[1])), filter.country)}
+    ${pick('f-food', 'food', 'Goes with (typical)', Object.entries(foodTags).map(([k, t]) => [k, `${t} (${vals('fd').find(v => v[0] === k)?.[1] || 0})`]), filter.food)}
     <p class="note">Goes with covers ${fmt(Object.values(facets).filter(x => x.fd).length)} regions so far.</p>
-    <label>Permitted grape skin colour <select id="f-skin">${opts([['white', 'White (blanc)'], ['black', 'Black (noir)'], ['grey/pink', 'Grey or pink (gris, rose)']], filter.skin)}</select></label>
-    <label>Product category (EU) <select id="f-cat">${opts(vals('cat').map(([v, n]) => [v, `${v} (${n})`]), filter.cat)}</select></label>
-    <label>Classification <select id="f-lvl">${opts(vals('lvl').map(([v, n]) => [v, `${v} (${n})`]), filter.lvl)}</select></label>
-    <label>Old or New World <select id="f-world">${opts([['old', 'Old World'], ['new', 'New World']], filter.world)}</select></label>
-    <label>Dominant soil (SoilGrids) <select id="f-soil">${soilOpts(vals('soil'), filter.soil)}</select></label>
+    ${pick('f-skin', 'skin', 'Permitted grape skin colour', [['white', 'White (blanc)'], ['black', 'Black (noir)'], ['grey/pink', 'Grey or pink (gris, rose)']], filter.skin)}
+    ${pick('f-cat', 'cat', 'Product category (EU)', vals('cat').map(([v, n]) => [v, `${v} (${n})`]), filter.cat)}
+    ${pick('f-lvl', 'lvl', 'Classification', vals('lvl').map(([v, n]) => [v, `${v} (${n})`]), filter.lvl)}
+    ${pick('f-world', 'world', 'Old or New World', [['old', 'Old World'], ['new', 'New World']], filter.world)}
+    ${pick('f-soil', 'soil', 'Dominant soil (SoilGrids)', soilGroups(vals('soil')), filter.soil, true)}
     <fieldset><legend>Growing degree-days (Winkler) <output id="o-gdd">${filter.gdd ? `${g[0]}–${g[1]}` : 'any'}</output></legend>
       <div class="bands" role="group" aria-label="Winkler region">${WINKLER.map(([n, lo, hi]) => `<button type="button" class="chip sm" data-band="${lo},${hi}"
         aria-pressed="${!!filter.gdd && filter.gdd[0] === lo && filter.gdd[1] === hi}">${n}</button>`).join('')}</div>
@@ -134,11 +146,7 @@ export async function filterSheet() {
 /** Wire the filter form; onChange re-renders the sheet and the globe dots. */
 export function bindFilter(root, grapes, onChange, facets = {}) {
   const form = root.querySelector('#filters'); if (!form) return;
-  // both 'input' and 'change': some browsers report a choice from the native list with only one of them; applied once
-  const sel = (id, key) => { const el = form.querySelector(id), go = () => { const v = el.value || null; if (filter[key] === v) return; filter[key] = v; onChange(); };
-    el.addEventListener('input', go); el.addEventListener('change', go); };
-  sel('#f-style', 'style'); sel('#f-country', 'country'); sel('#f-food', 'food');
-  sel('#f-skin', 'skin'); sel('#f-cat', 'cat'); sel('#f-lvl', 'lvl'); sel('#f-world', 'world'); sel('#f-soil', 'soil');
+  bindPicks(form, onChange);
   // grape: suggestions as you type; a name only applies when it is a real grape, and while a name is half-typed the
   // old results are hidden with a plain hint, never silently replaced by all regions
   const gi = form.querySelector('#f-grape'), sug = form.querySelector('#f-sugg'), hint = form.querySelector('#f-grape-hint');
@@ -188,6 +196,53 @@ export function bindFilter(root, grapes, onChange, facets = {}) {
     filter.gdd = filter.gdd && filter.gdd[0] === v[0] && filter.gdd[1] === v[1] ? null : v; onChange();
   }));
   form.querySelector('#f-reset').addEventListener('click', () => { resetFilter(); onChange({ reset: true }); });
+}
+
+let outside = null;
+/** One handler set on the form serves every list, also after Clear all redraws them. */
+function bindPicks(form, onChange) {
+  const opts = ul => [...ul.querySelectorAll('[role=option]')];
+  const close = (p, focusBtn) => { if (!p) return; const b = p.querySelector('.pick-b'), ul = p.querySelector('.pick-list');
+    ul.hidden = true; b.setAttribute('aria-expanded', 'false'); p.classList.remove('open'); if (focusBtn) b.focus(); };
+  const open = p => {
+    for (const q of form.querySelectorAll('.pick.open')) if (q !== p) close(q);
+    const b = p.querySelector('.pick-b'), ul = p.querySelector('.pick-list');
+    ul.hidden = false; b.setAttribute('aria-expanded', 'true'); p.classList.add('open');
+    const s = ul.querySelector('[aria-selected=true]') || opts(ul)[0]; s?.focus({ preventScroll: true });
+    if (s) ul.scrollTop = s.offsetTop - ul.clientHeight / 2 + s.offsetHeight / 2;
+    p.scrollIntoView({ block: 'nearest' });
+  };
+  const choose = li => {
+    const p = li.closest('.pick'), b = p.querySelector('.pick-b'), key = p.dataset.key, v = li.dataset.v || null;
+    for (const o of opts(p)) o.setAttribute('aria-selected', String(o === li));
+    b.textContent = li.textContent; b.dataset.v = v || '';
+    close(p, true);
+    if (filter[key] !== v) { filter[key] = v; onChange(); }
+  };
+  form.addEventListener('click', e => {
+    const li = e.target.closest('.pick [role=option]'); if (li) { choose(li); return; }
+    const b = e.target.closest('.pick-b'); if (b) { const p = b.closest('.pick'); p.classList.contains('open') ? close(p) : open(p); }
+  });
+  form.addEventListener('keydown', e => {
+    const b = e.target.closest('.pick-b');
+    if (b && (e.key === 'ArrowDown' || e.key === 'ArrowUp')) { e.preventDefault(); open(b.closest('.pick')); return; }
+    const li = e.target.closest('.pick [role=option]'); if (!li) return;
+    const p = li.closest('.pick'), all = opts(p), i = all.indexOf(li);
+    const go = j => { e.preventDefault(); all[Math.max(0, Math.min(all.length - 1, j))]?.focus(); };
+    if (e.key === 'ArrowDown') go(i + 1); else if (e.key === 'ArrowUp') go(i - 1);
+    else if (e.key === 'Home') go(0); else if (e.key === 'End') go(all.length - 1);
+    else if (e.key === 'PageDown') go(i + 8); else if (e.key === 'PageUp') go(i - 8);
+    else if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); choose(li); }
+    else if (e.key === 'Escape') { e.preventDefault(); e.stopPropagation(); close(p, true); }
+    else if (e.key === 'Tab') close(p);
+    else if (e.key.length === 1 && /\S/.test(e.key)) { // type a letter to jump to the next item starting with it
+      const k = e.key.toLowerCase(), n = all.length;
+      for (let s = 1; s <= n; s++) { const o = all[(i + s) % n]; if (o.textContent.trim().toLowerCase().startsWith(k)) { go((i + s) % n); break; } }
+    }
+  });
+  // a click or tap anywhere else closes an open list
+  outside?.abort(); outside = new AbortController();
+  document.addEventListener('pointerdown', e => { if (!form.isConnected) return; for (const p of form.querySelectorAll('.pick.open')) if (!p.contains(e.target)) close(p); }, { signal: outside.signal });
 }
 
 // ---------------------------------------------------------------- compare

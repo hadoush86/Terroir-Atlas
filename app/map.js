@@ -52,7 +52,7 @@ function style(dark) {
     bands.push({ id: `area-name-${z}`, type: 'symbol', source: 'labels', minzoom: z,
       filter: bandFilter(z),
       layout: { 'text-field': ['get', 'n'], 'text-font': ['match', ['get', 'o'], 1, ['literal', FONT_B], ['literal', FONT_I]],
-        'text-size': ['interpolate', ['linear'], ['zoom'], 3, 12, 9, 14, 14, 16],
+        'text-size': ['interpolate', ['linear'], ['zoom'], 3, 13, 9, 14.5, 14, 16],
         'text-letter-spacing': 0.03, 'text-max-width': 9, 'symbol-sort-key': ['+', ['*', ['get', 'd'], 1000], ['get', 'z']],
         'text-padding': 4, 'text-variable-anchor': ['center', 'top', 'bottom'], 'text-radial-offset': 0.4 },
       paint: { 'text-color': c.label, 'text-halo-color': c.halo, 'text-halo-width': 2.2, 'text-halo-blur': 0.2,
@@ -115,7 +115,7 @@ function style(dark) {
           'raster-brightness-max': dark ? 0.86 : 1, 'raster-fade-duration': 0, 'raster-resampling': 'linear' } },
       { id: 'sat', type: 'raster', source: 'sat', minzoom: 4.6,
         paint: { 'raster-opacity': ['interpolate', ['linear'], ['zoom'], 4.6, 0, 5.6, 1],
-          'raster-saturation': -0.08, 'raster-contrast': 0.06, 'raster-brightness-max': dark ? 0.86 : 1, 'raster-fade-duration': 180,
+          'raster-saturation': -0.08, 'raster-contrast': 0.06, 'raster-brightness-max': dark ? 0.86 : 1, 'raster-fade-duration': 350, // sharper tiles blend in, no square edges while they load (review: faint seams)
           'raster-resampling': 'linear' } },
       ...['ign', 'usgs'].map(id => ({ id: `${id}-photo`, type: 'raster', source: id, minzoom: 11.6,
         paint: { 'raster-opacity': ['interpolate', ['linear'], ['zoom'], 11.6, 0, 12.6, 1], 'raster-fade-duration': 220, 'raster-saturation': -0.05,
@@ -166,8 +166,6 @@ function style(dark) {
           'line-opacity': levelOpacity(1, CELL_ZOOM) } },
       { id: 'area-hover', type: 'line', source: 'detail', minzoom: CELL_ZOOM, filter: ['all', ['has', 'b'], ['==', ['get', 'id'], '']], layout: { 'line-join': 'round', 'line-cap': 'round' }, 
         paint: { 'line-color': '#ffffff', 'line-width': ['interpolate', ['linear'], ['zoom'], 7, 1.2, 14, 2] } },
-      { id: 'area-kid', type: 'line', source: 'detail', minzoom: CELL_ZOOM, filter: ['all', ['has', 'b'], ['in', ['get', 'id'], ['literal', []]]], layout: { 'line-join': 'round', 'line-cap': 'round' }, 
-        paint: { 'line-color': c.sel, 'line-width': ['interpolate', ['exponential', 1.4], ['zoom'], 7, 0.6, 14, 1.2], 'line-opacity': 0.62 } },
       { id: 'area-sel-glow', type: 'line', source: 'detail', minzoom: CELL_ZOOM, filter: ['all', ['has', 'b'], ['==', ['get', 'id'], '']], layout: { 'line-join': 'round', 'line-cap': 'round' }, 
         paint: { 'line-color': c.sel, 'line-width': ['interpolate', ['linear'], ['zoom'], 7, 5, 14, 9], 'line-blur': ['interpolate', ['linear'], ['zoom'], 7, 4, 14, 7], 'line-opacity': 0.38 } },
       // the open area's border: a dark casing under a brighter, wider gold line, so it reads over pale chalk (Champagne),
@@ -177,14 +175,23 @@ function style(dark) {
       { id: 'area-sel', type: 'line', source: 'detail', minzoom: CELL_ZOOM, filter: ['all', ['has', 'b'], ['==', ['get', 'id'], '']], layout: { 'line-join': 'round', 'line-cap': 'round' },
         paint: { 'line-color': c.sel, 'line-width': ['interpolate', ['exponential', 1.4], ['zoom'], 7, 2.2, 14, 3.2] } },
       { id: 'area-sel-w', type: 'line', source: 'world', maxzoom: CELL_ZOOM + 0.5, filter: ['==', ['get', 'id'], ''], layout: { 'line-join': 'round', 'line-cap': 'round' }, paint: { 'line-color': c.sel, 'line-width': 2.4 } },
+      { id: 'area-kid', type: 'line', source: 'detail', minzoom: CELL_ZOOM, filter: ['all', ['has', 'b'], ['in', ['get', 'id'], ['literal', []]]], layout: { 'line-join': 'round', 'line-cap': 'round' }, 
+        // white, not the selection's gold: in gold the sub-regions vanished inside the open area's own border (review, v10.55)
+        paint: { 'line-color': '#ffffff', 'line-width': ['interpolate', ['exponential', 1.4], ['zoom'], 6, 1.1, 14, 2.2], 'line-opacity': 0.95 } },
       { id: 'towns', type: 'symbol', source: 'ofm', 'source-layer': 'place', minzoom: 8,
         filter: ['in', ['get', 'class'], ['literal', ['city', 'town', 'village']]],
         layout: { 'text-field': nameEn, 'text-font': FONT, 'text-size': ['interpolate', ['linear'], ['zoom'], 8, 11, 14, 14], 'text-max-width': 8,
           'text-padding': 6, 'symbol-sort-key': ['match', ['get', 'class'], 'city', 0, 'town', 1, 2] },
         paint: { 'text-color': c.town, 'text-opacity': 0.95, 'text-halo-color': c.halo, 'text-halo-width': 2 } },
       // the areas a list page shows (a wine style, the filter), outlined at every zoom: no dots (review, 17 Dec)
+      // v10.56 (review: a filter over France drew hundreds of outlines across Europe): from afar only the top-most matching
+      // areas (no matching area around them) are tinted and outlined; every matching outline fades in from zoom 6.5
+      { id: 'area-only-fill', type: 'fill', source: 'world', filter: pinFilter(),
+        paint: { 'fill-color': c.sel, 'fill-opacity': ['interpolate', ['linear'], ['zoom'], 2, 0.2, 7, 0.08] } },
+      { id: 'area-only-top', type: 'line', source: 'world', filter: topFilter(), layout: { 'line-join': 'round', 'line-cap': 'round' },
+        paint: { 'line-color': c.l0, 'line-opacity': 0.85, 'line-width': ['interpolate', ['linear'], ['zoom'], 1, 0.6, 6, 1.2, 9, 1.8] } },
       { id: 'area-only-w', type: 'line', source: 'world', filter: pinFilter(), layout: { 'line-join': 'round', 'line-cap': 'round' },
-        paint: { 'line-color': c.l0, 'line-opacity': 0.9, 'line-width': ['interpolate', ['linear'], ['zoom'], 1, 0.8, 6, 1.4, 9, 1.8] } },
+        paint: { 'line-color': c.l0, 'line-opacity': ['interpolate', ['linear'], ['zoom'], 6.5, 0, 7.2, 0.8], 'line-width': ['interpolate', ['linear'], ['zoom'], 6, 0.8, 9, 1.6] } },
       ...bands,
       // Bordeaux's three ensembles (Bordeaux AOC specification), named across the land between zooms 7 and 10.5
       { id: 'bank-name', type: 'symbol', source: 'banks', minzoom: 7, maxzoom: 10.5,
@@ -195,15 +202,17 @@ function style(dark) {
           'text-opacity': ['interpolate', ['linear'], ['zoom'], 7, 0, 7.6, 1, 9.8, 1, 10.5, 0] } },
       // only the 46 wine countries of the atlas are named on the globe (all 200 were clutter), larger ones first
       { id: 'country-name', type: 'symbol', source: 'wineland', maxzoom: 6.5,
-        layout: { 'text-field': ['upcase', ['get', 'name']], 'text-font': FONT_B, 'text-size': ['interpolate', ['linear'], ['zoom'], 1, ['-', 10.5, ['get', 'r']], 5, 13],
+        layout: { 'text-field': ['upcase', ['get', 'name']], 'text-font': FONT_B, 'text-size': ['interpolate', ['linear'], ['zoom'], 1, ['max', 11, ['-', 13, ['get', 'r']]], 5, 14], // never under 11 px (review: small labels)
           'symbol-sort-key': ['get', 'r'], 'text-padding': 3,
           'text-letter-spacing': 0.18, 'text-max-width': 7 },
         paint: { 'text-color': 'rgba(255,252,246,0.92)', 'text-halo-color': 'rgba(10,8,6,0.9)', 'text-halo-width': 1.6,
           'text-opacity': ['interpolate', ['linear'], ['zoom'], 5.5, 1, 6.5, 0] } },
       // pins: drawn last, so every other name gives way to a pin and to the open area's name instead of sitting under it
       { id: 'marks', type: 'symbol', source: 'marks',
-        layout: { 'icon-image': ['get', 'img'], 'icon-anchor': ['case', ['==', ['get', 's'], 1], 'bottom', 'center'],
-          'icon-allow-overlap': true, 'icon-padding': 4, 'symbol-sort-key': ['-', 0, ['get', 's']],
+        layout: { 'icon-image': ['get', 'img'], 'icon-anchor': 'bottom', // badges stand above their place, so the country or area name under it stays readable (review: FRANCE)
+          'icon-offset': ['interpolate', ['linear'], ['zoom'], 1, ['case', ['==', ['get', 's'], 1], ['literal', [0, 0]], ['literal', [0, -12]]],
+            4, ['case', ['==', ['get', 's'], 1], ['literal', [0, 0]], ['literal', [0, -4]]], 6, ['literal', [0, 0]]],
+          'icon-allow-overlap': true, 'icon-padding': 1, 'symbol-sort-key': ['-', 0, ['get', 's']],
           'text-field': ['get', 'n'], 'text-font': FONT_B, 'text-size': 14, 'text-max-width': 10, 'text-allow-overlap': true,
           'text-variable-anchor-offset': ['literal', ['left', [1.3, -1.6]]] },
         paint: { 'text-color': '#1e1b18', 'text-halo-color': '#fffaf2', 'text-halo-width': 2.4 } },
@@ -235,15 +244,20 @@ async function loadCells() {
 }
 
 let only = null; // ids kept by the filter page; other area names are hidden
+let onlyTop = null;
+const topFilter = () => onlyTop ? ['in', ['get', 'id'], ['literal', onlyTop]] : ['==', ['get', 'id'], '\u0000'];
 const pinFilter = () => only ? ['in', ['get', 'id'], ['literal', only]] : ['==', ['get', 'id'], '\u0000'];
 function bandFilter(z) {
   const f = ['all', ['>=', ['get', 'z'], z], ['<', ['get', 'z'], z + 1]];
   return only ? [...f, ['in', ['get', 'id'], ['literal', only]]] : f;
 }
-export function setFilter(ids) {
-  only = ids ? [...ids] : null;
+export function setFilter(ids, tops) {
+  // a long result (France: 1,356) is only tinted from afar; a short one is also outlined, so a few small areas stay easy to find
+  only = ids ? [...ids] : null; const t = ids ? [...(tops || ids)] : null; onlyTop = t && t.length <= 60 ? t : null;
   if (map?.getLayer('area-name-3')) for (let z = 3; z <= 13; z++) map.setFilter(`area-name-${z}`, bandFilter(z));
   if (map?.getLayer('area-only-w')) map.setFilter('area-only-w', pinFilter());
+  if (map?.getLayer('area-only-fill')) map.setFilter('area-only-fill', pinFilter());
+  if (map?.getLayer('area-only-top')) map.setFilter('area-only-top', topFilter());
 }
 
 // v10.51 border declutter (review: France's 1,356 outlines drawn at once read as spaghetti). By default the map draws the
@@ -309,10 +323,10 @@ const STARP = 'M12 3.2l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.8l-5.4 2.9 1.2-6-4.5-4.
 /** The picture for one combination of roles: 's' open area, 'f' favourite, a digit the compare number. */
 function markImage(key) {
   const name = 'mk-' + key; if (map.hasImage(name)) return name;
-  const R = 2, D = 24, G = 4, M = 2; // pixel ratio, badge size, gap, margin for the white ring (CSS px)
+  const R = 2, D = 24, G = 4, M = 2, GP = 9; // GP: room between the badges and the pin (review: a number touched it) // pixel ratio, badge size, gap, margin for the white ring (CSS px)
   const badges = [...key.replace('s', '')];
   const bw = badges.length ? badges.length * D + (badges.length - 1) * G : 0, s = key.includes('s');
-  const W = Math.max(s ? 28 : 0, bw) + 2 * M, H = (s ? 38 : 0) + (s && bw ? D + G : bw ? D : 0) + 2 * M;
+  const W = Math.max(s ? 28 : 0, bw) + 2 * M, H = (s ? 38 : 0) + (s && bw ? D + GP : bw ? D : 0) + 2 * M;
   const cv = document.createElement('canvas'); cv.width = W * R; cv.height = H * R;
   const g = cv.getContext('2d'); g.scale(R, R);
   let x = (W - bw) / 2;
@@ -331,16 +345,38 @@ function markImage(key) {
   map.addImage(name, g.getImageData(0, 0, cv.width, cv.height), { pixelRatio: R });
   return name;
 }
+/** Degrees of arc between two [lon, lat] points (over 90: on the far side of the globe from the other). */
+function arc(a, b) {
+  const r = Math.PI / 180, x = Math.sin(a[1] * r) * Math.sin(b[1] * r) + Math.cos(a[1] * r) * Math.cos(b[1] * r) * Math.cos((a[0] - b[0]) * r);
+  return Math.acos(Math.max(-1, Math.min(1, x))) / r;
+}
+// v10.56 (review: compare pins 1 and 2 lay on each other at globe zoom, and a number touched the open area's pin):
+// marks closer than 40 px on screen join into one mark, the open area's pin with every badge of the group above it
 function drawMarks() {
   const src = map?.getSource('marks'); if (!src || !pts.size) return;
-  const ids = new Set([...cmpIds, ...favIds, ...(sel.id ? [sel.id] : [])]), features = [];
+  const ids = [...new Set([...(sel.id ? [sel.id] : []), ...cmpIds, ...favIds])].filter(id => pts.get(id)); // the open area first
+  const c = map.getCenter().toArray(), groups = [];
   for (const id of ids) {
-    const p = pts.get(id); if (!p) continue;
-    const n = cmpIds.indexOf(id), key = (id === sel.id ? 's' : '') + (favIds.includes(id) ? 'f' : '') + (n >= 0 ? String(n + 1) : '');
-    features.push({ type: 'Feature', geometry: { type: 'Point', coordinates: p[0] },
-      properties: { id, img: markImage(key), s: id === sel.id ? 1 : 0, n: id === sel.id ? p[1] : '' } });
+    const p = pts.get(id)[0], far = arc(c, p) > 88, xy = far ? null : map.project(p);
+    const g = xy && groups.find(g => g.xy && Math.hypot(g.xy.x - xy.x, g.xy.y - xy.y) < 40);
+    if (g) g.ids.push(id); else groups.push({ ids: [id], xy, p });
   }
+  const features = groups.map(g => {
+    const s = g.ids.includes(sel.id), f = g.ids.some(id => favIds.includes(id));
+    const nums = g.ids.map(id => cmpIds.indexOf(id)).filter(n => n >= 0).sort().map(n => String(n + 1)).join('');
+    const key = (s ? 's' : '') + (f ? 'f' : '') + nums, main = s ? sel.id : g.ids[0];
+    return { type: 'Feature', geometry: { type: 'Point', coordinates: g.p },
+      properties: { id: main, img: markImage(key), s: s ? 1 : 0, n: s ? pts.get(sel.id)[1] : '' } };
+  });
   src.setData({ type: 'FeatureCollection', features });
+}
+// country names: none within 18 degrees of the globe's edge, where the curve clipped them (review)
+let isoPts = null;
+function limbNames() {
+  if (!map?.getLayer('country-name') || !isoPts) return;
+  const c = map.getCenter().toArray(), z = map.getZoom();
+  const keep = z >= 4 ? null : isoPts.filter(([, p]) => arc(c, p) < 72).map(([i]) => i);
+  map.setFilter('country-name', keep ? ['in', ['get', 'iso'], ['literal', keep]] : null);
 }
 export function setMarks({ favs = favIds, cmp = cmpIds } = {}) { favIds = favs; cmpIds = cmp; drawMarks(); }
 /** Opacity for a border by zoom: shown from just before its name's zoom (z) to 4.5 zooms past it, faded at both ends,
@@ -395,7 +431,8 @@ export function init(el, opts) {
   ready.then(() => {
     applySaver();
     applySelection();
-    getJSON('data/web/countries.geojson').then(fc => map.getSource('wineland')?.setData({ type: 'FeatureCollection',
+    getJSON('data/web/countries.geojson').then(fc => { isoPts = fc.features.filter(f => f.properties.lbl).map(f => [f.properties.iso, f.properties.lbl.slice(0, 2)]); limbNames(); return fc; })
+      .then(fc => map.getSource('wineland')?.setData({ type: 'FeatureCollection',
       features: fc.features.filter(f => f.properties.lbl).map(f => ({ type: 'Feature', properties: { iso: f.properties.iso, name: f.properties.name, r: f.properties.lbl[2] || 3 },
         geometry: { type: 'Point', coordinates: f.properties.lbl.slice(0, 2) } })) })).catch(() => {});
     getJSON('data/web/banks.json').then(b => map.getSource('banks')?.setData({ type: 'FeatureCollection',
@@ -410,7 +447,7 @@ export function init(el, opts) {
   // far out, the title's shading would only darken empty space round the globe: it fades away there
   const far = () => document.body.classList.toggle('map-far', map.getZoom() < 2.6);
   map.on('zoom', far); map.on('load', far);
-  map.on('moveend', () => { clearTimeout(cellTimer); cellTimer = setTimeout(loadCells, 120); opts.onMove?.(); });
+  map.on('moveend', () => { clearTimeout(cellTimer); cellTimer = setTimeout(loadCells, 120); drawMarks(); limbNames(); opts.onMove?.(); });
   map.on('click', e => { const hit = pick(e.point); if (hit) onPick(hit); });
   // a pointer over an area or name shows it is tappable
   map.on('mousemove', e => {

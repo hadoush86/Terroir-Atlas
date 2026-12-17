@@ -82,6 +82,13 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['2026-12-17', '10.56', ['The Filter lists are now the app’s own lists, so a choice works the same with a mouse, a finger or the keyboard.',
+    'Search with no match shows the words you typed.',
+    'Expert has a Map borders switch in the panel too; sub-regions are drawn in white so they stand out from the open area’s gold border.',
+    'A filter over a whole country is a soft tint from afar instead of hundreds of outlines.',
+    'Pins that would lie on each other join into one, and they stand above their place so the names beneath stay readable.',
+    'Country names are larger and none is cut at the globe’s edge; the photo strip names are larger too.',
+    'The title has a frosted backing over busy maps, and the credit button is a full 44 points.']],
   ['2026-12-17', '10.55', ['Choosing from a list on the Filter page with the mouse now always sticks: an older update finishing late could put the list back to Any.',
     'Pins are drawn by the map: an area that is open, a favourite and in Compare shows one pin with the star and the number side by side above it; pins on the far side of the globe are hidden, and other names move out from under a pin.',
     'Borders are calmer: the country outline and the open area’s border only; Expert has a Sub-regions switch for every outline.',

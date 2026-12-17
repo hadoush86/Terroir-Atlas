@@ -376,7 +376,7 @@ async function showRegion(id) {
   const meta = r.tile ? getJSON((await tileBase(r.tile)) + 'meta.json').catch(() => null) : Promise.resolve(null);
   const flight = r.xy || r.bbox ? M.toRegion(r) : wineBox(r.c).then(b => b && M.toCountry(b));
   const off = offlineBtn(r);
-  setSheet(compareBtn(id, off) + (off ? '<p class="note" id="offline-note" role="status" hidden></p>' : '')
+  setSheet(compareBtn(id, off) + (off ? '<p class="note" id="offline-note" role="status" hidden></p>' : '') + subRow()
     + await regionSheet(id, await meta), rname(r), ['r', id, rname(r)]);
   if (state.region !== id) return;
   crumbs([[cn, `#/c/${r.c}`], [rname(r), `#/r/${id}`]]);
@@ -536,7 +536,7 @@ function updateLegend() {
   $('#legend').hidden = false;
 }
 $('#toolbar').addEventListener('click', e => {
-  if (e.target.closest('#btn-sub')) { const on = !M.subBorders(); M.setSubBorders(on); $('#btn-sub').setAttribute('aria-pressed', String(on)); return; }
+  if (e.target.closest('#btn-sub')) { setSub(!M.subBorders()); return; }
   const t = e.target.closest('[data-tool]');
   if (t && state.tile) { state.tool === 'profile' ? endProfile() : startProfile(); return; }
   const b = e.target.closest('[data-layer]'); if (!b || !state.tile) return;
@@ -731,7 +731,7 @@ $('#mode').addEventListener('click', e => {
 });
 function setMode(m) {
   app.classList.toggle('mode-expert', m === 'expert');
-  if (m !== 'expert' && M.subBorders?.()) { M.setSubBorders(false); $('#btn-sub')?.setAttribute('aria-pressed', 'false'); } // Beginner: one clean border
+  if (m !== 'expert' && M.subBorders?.()) setSub(false); // Beginner: one clean border
   document.querySelectorAll('#mode [data-mode]').forEach(x => x.setAttribute('aria-checked', String(x.dataset.mode === m)));
   try { localStorage.setItem('ta-mode', m); } catch {}
 }
@@ -804,7 +804,7 @@ async function runSearch() {
   const KIND = { country: 'Country', region: 'Wine area', grape: 'Grape', style: 'Wine style', page: 'Page' };
   results.innerHTML = current.map((r, i) => `<li role="option" id="opt-${i}" aria-selected="false" data-i="${i}">
       <span class="k">${KIND[r.k] || r.k}${r.why ? ` · <span class="why">${esc(r.why)}</span>` : ''}</span><span class="t">${esc(r.t)}</span><span class="s">${esc(r.s)}</span></li>`).join('')
-    || (q.value.trim().length > 1 ? '<li role="option" aria-disabled="true"><span class="s">No match for “${esc(q.value.trim())}”. Check the spelling, or try a region, village or grape.</span></li>' : '');
+    || (q.value.trim().length > 1 ? `<li role="option" aria-disabled="true"><span class="s">No match for “${esc(q.value.trim())}”. Check the spelling, or try a region, village or grape.</span></li>` : '');
   results.hidden = !results.innerHTML; q.setAttribute('aria-expanded', String(!results.hidden));
 }
 function clearSearch() {
@@ -886,6 +886,15 @@ function profilePick(ndc) {
 }
 
 // ---------------------------------------------------------------- filter and compare
+/** Expert: the border switch, also in the panel where it is easy to find (review: the map button alone was missed). */
+function subRow() {
+  const on = !!M.subBorders?.();
+  return `<div class="expert-only sub-row"><span>Map borders</span><button class="chip sm" type="button" data-subtoggle aria-pressed="${on}">${on ? '✓ All sub-regions shown' : 'Show all sub-regions'}</button></div>`;
+}
+function setSub(on) {
+  M.setSubBorders(on); $('#btn-sub')?.setAttribute('aria-pressed', String(on));
+  for (const b of document.querySelectorAll('[data-subtoggle]')) { b.setAttribute('aria-pressed', String(on)); b.textContent = on ? '✓ All sub-regions shown' : 'Show all sub-regions'; }
+}
 function compareBtn(id, extra = '') {
   const on = X.compareList().includes(id);
   return `<div class="cmp-bar"><button class="chip sm" data-compare="${esc(id)}" aria-pressed="${on}">${on ? '✓ In compare' : '+ Compare'}</button>
@@ -906,9 +915,22 @@ sheetBody.addEventListener('click', e => {
   const c = e.target.closest('[data-compare]');
   if (c) { X.toggleCompare(c.dataset.compare); syncMarks(); const keep = c.parentElement.querySelector('[data-save-offline]')?.outerHTML || '';
     c.parentElement.outerHTML = compareBtn(c.dataset.compare, keep); return; }
+  if (e.target.closest('[data-subtoggle]')) { setSub(!M.subBorders()); return; }
   const u = e.target.closest('[data-uncompare]');
   if (u) { X.toggleCompare(u.dataset.uncompare); syncMarks(); route(); }
 });
+/** The matching areas with no matching area around them (drawn from afar instead of every nested outline). */
+let parentOf = null;
+async function setMapFilter(list) {
+  if (!list) return M.setFilter(null);
+  const ids = new Set(list);
+  parentOf ??= new Map((await getJSON('data/web/regions.json')).map(r => [r.id, r.parent]));
+  M.setFilter(ids, topMost(ids));
+}
+function topMost(ids) {
+  const par = parentOf;
+  return [...ids].filter(id => { for (let p = par.get(id), n = 0; p && n < 8; p = par.get(p), n++) if (ids.has(p)) return false; return true; });
+}
 let filterSeq = 0;
 async function renderFilter(opt = {}) {
   const seq = ++filterSeq; // only the newest update may touch the page: an older one finishing late put a stale value back
@@ -916,7 +938,7 @@ async function renderFilter(opt = {}) {
   if (seq !== filterSeq) return;
   const n = X.activeCount();
   filterIds = n ? X.match(facets).ids : null;
-  M.setFilter(filterIds);
+  await setMapFilter(filterIds); if (seq !== filterSeq) return;
   if (location.hash === '#/f' && n) frameIds(filterIds);
   $('#f-badge').hidden = !n; $('#f-badge').textContent = n || '';
   if (location.hash !== '#/f') return;
@@ -928,10 +950,11 @@ async function renderFilter(opt = {}) {
     const t = document.createElement('div'); t.innerHTML = await X.filterSheet();
     if (seq !== filterSeq || location.hash !== '#/f' || !sheetBody.contains(live)) return;
     for (const id of ['#f-count', '#f-results']) { const a = sheetBody.querySelector(id), b = t.querySelector(id); if (a && b) a.replaceWith(b); }
-    for (const b of t.querySelectorAll('#filters select, #filters input')) {
-      // a list the user just chose from keeps the user's choice: only Clear all writes the controls back
-      const a = live.querySelector('#' + CSS.escape(b.id)); if (!a || (!opt.reset && (b.tagName === 'SELECT' || a === document.activeElement))) continue;
-      const v = b.tagName === 'SELECT' ? (b.querySelector('option[selected]')?.value ?? '') : b.getAttribute('value') ?? '';
+    // the lists keep what the user chose: only Clear all redraws them
+    if (opt.reset) for (const b of t.querySelectorAll('#filters .pick')) live.querySelector(`.pick[data-key="${b.dataset.key}"]`)?.replaceWith(b);
+    for (const b of t.querySelectorAll('#filters input')) {
+      const a = live.querySelector('#' + CSS.escape(b.id)); if (!a || (!opt.reset && a === document.activeElement)) continue;
+      const v = b.getAttribute('value') ?? '';
       if (a.value !== v) a.value = v;
     }
     for (const id of ['#o-gdd', '#o-alt']) { const a = live.querySelector(id), b = t.querySelector(id); if (a && b) a.textContent = b.textContent; }
@@ -969,7 +992,7 @@ let filterIds = null; // what the filter page last matched, kept while other pag
 /** Frame a set of areas: the map shows where they are and names only them. Spread over the world: the globe. */
 async function frameIds(ids) {
   if (ids && !Array.isArray(ids)) ids = [...ids]; // the filter gives a Set: it has no length, so the map never moved (review)
-  M.setFilter(ids && ids.length ? ids : filterIds);
+  setMapFilter(ids && ids.length ? ids : filterIds);
   if (!ids || !ids.length) return M.toWorld();
   const regs = await getJSON('data/web/regions.json'), want = new Set(ids);
   let b = null;
@@ -998,7 +1021,7 @@ async function route() {
   try {
     if (h === '#/help') {
       endProfile(); leaveTerrain();
-      setSheet(guideHTML(), 'How to use'); crumbs([['Guide', h]]); showPanel(); M.setFilter(filterIds); M.toWorld();
+      setSheet(guideHTML(), 'How to use'); crumbs([['Guide', h]]); showPanel(); setMapFilter(filterIds); M.toWorld();
       sheet.classList.remove('expanded', 'collapsed'); // phones: pages open at half height (audit item 13)
       return;
     }
@@ -1016,7 +1039,7 @@ async function route() {
       if (seq !== routeSeq) return;
       if (!html) { location.replace('#/fam'); return; }
       const fname = fid ? (html.match(/<h1[^>]*>([^<]*)<\/h1>/) || [, fid])[1].replace(/&amp;/g, '&') : 'Grape families';
-      setSheet(html, fname); showPanel(); M.setFilter(filterIds); M.toWorld();
+      setSheet(html, fname); showPanel(); setMapFilter(filterIds); M.toWorld();
       sheet.classList.remove('expanded', 'collapsed'); // phones: pages open at half height (audit item 13)
       crumbs(fid ? [['Grape families', '#/fam'], [fname, h]] : [['Grape families', h]]);
       return;
@@ -1027,7 +1050,7 @@ async function route() {
       const html = h === '#/glossary' ? Pages.glossarySheet() : h === '#/coverage' ? await Pages.coverageSheet()
         : h === '#/changes' ? Pages.changesSheet() : Pages.sourcesSheet();
       if (seq !== routeSeq) return;
-      setSheet(html, title); crumbs([[title, h]]); showPanel(); M.setFilter(filterIds); M.toWorld();
+      setSheet(html, title); crumbs([[title, h]]); showPanel(); setMapFilter(filterIds); M.toWorld();
       sheet.classList.remove('expanded', 'collapsed');
       return;
     }
