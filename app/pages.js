@@ -104,6 +104,7 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['2026-12-17', '10.63', ['The border key in the panel spaces its three line styles apart.']],
   ['2026-12-17', '10.62', ['Beginner is simpler: legal details, sub-region lists, synonyms, grape families and long grape lists move to Expert; Beginner keeps taste, main grapes, serving, food, how to say it and the story.',
     'Village search finds villages beside their vineyards too (Pauillac, Chablis, Beaune), marked “next to”.',
     'Compare fills an area’s main wine, grapes and style from its official rules when there is no typical guidance (Hermitage).',

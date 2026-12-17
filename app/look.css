@@ -701,3 +701,6 @@ body.immersive #hero { background: none; }
 #app.mode-expert #sheet .tags.expert-only { display: flex; }
 #app.mode-expert dt.expert-only, #app.mode-expert dd.expert-only { display: block; }
 #app:not(.mode-expert) #sheet .tag.expert-only { display: none; }
+#app.mode-expert .sub-key.expert-only { display: flex; } #app.mode-expert .sub-key.expert-only[hidden] { display: none; }
+.sub-key span { white-space: nowrap; }
+@media (min-height: 621px) and (min-width: 701px) { #app.mode-expert .sub-key.expert-only { display: none; } }
