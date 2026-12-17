@@ -277,7 +277,8 @@ function glanceBlock(r, c, gn, t, cu, sd) {
   if (st?.types?.length) rows.push(`<dt>Wine types</dt><dd>${st.types.map(typeLabel).map(esc).join('; ')}</dd>`);
   if (st?.eu_categories?.length && !cu) rows.push(`<dt>Style</dt><dd>${st.eu_categories.map(x => esc(STYLE_WORD[x] || x)).join(', ')}</dd>`);
   const main = g?.principal?.length ? g.principal : null;
-  if (main) rows.push(`<dt>Main grapes</dt><dd>${main.slice(0, 3).map(x => esc(g.spec_names?.[x] || gn[x]?.[0] || x.replace(/-/g, ' '))).join(', ')}</dd>`);
+  // The official list of main grapes is not ranked, so where the region's wine body names its main grape, Beginner shows that instead.
+  if (main && !cu?.grape) rows.push(`<dt>Main grapes</dt><dd>${main.slice(0, 3).map(x => esc(g.spec_names?.[x] || gn[x]?.[0] || x.replace(/-/g, ' '))).join(', ')}${main.length > 3 ? ` and ${main.length - 3} more (all under Expert)` : ''}</dd>`);
   else if (g?.permitted?.length && !cu?.grape) rows.push(`<dt>Grapes allowed</dt><dd>${g.permitted.slice(0, 3).map(x => esc(g.spec_names?.[x] || gn[x]?.[0] || x.replace(/-/g, ' '))).join(', ')}${g.permitted.length > 3 ? ` and ${g.permitted.length - 3} more (all under Expert)` : ''}</dd>`);
   const sdCol = ['red', 'white', 'rose', 'orange'].filter(k => (sd?.wines || []).some(w => colsOf(w).includes(k)));
   if (!st?.colours?.length && sdCol.length) rows.push(`<dt>Colour <span class="typ">official</span></dt><dd>${sdCol.map(x => esc(COLOUR_WORD[x] || x)).join(', ')} <span class="src">(the wines the official rule book describes)</span></dd>`);
@@ -285,7 +286,7 @@ function glanceBlock(r, c, gn, t, cu, sd) {
   if (t && !main && !g?.permitted?.length) rows.push(`<dt>Most planted <span class="typ">typical</span></dt><dd>${t.grapes.slice(0, 3).map(x => esc(x.name)).join(', ')}</dd>`);
   const said = rows.join('');
   if (cu && !/<dt>Colour/.test(said)) rows.push(`<dt>Colour <span class="typ">typical</span></dt><dd>${esc(CU_COLOUR[cu.colour] || cu.colour)}</dd>`);
-  if (cu?.grape && !/<dt>(Main grapes|Most planted)/.test(said)) rows.push(`<dt>Main grape${/,/.test(cu.grape) ? 's' : ''} <span class="typ">typical</span></dt><dd>${esc(cu.grape)}</dd>`);
+  if (cu?.grape && !/<dt>(Main grapes|Most planted)/.test(said)) rows.push(`<dt>Main grape${/[,;]| and /.test(cu.grape) ? 's' : ''} <span class="typ">typical</span></dt><dd>${esc(cu.grape)}</dd>`);
   return `<h2>At a glance</h2><dl>${rows.join('')}</dl>${sm?.note ? `<h2>Sommelier's note</h2><p>${escN(sm.note.beginner)}</p>` : ''}`;
 }
 // Phase 4 (17 Dec 2026): Beginner pages never show a "not available" wall. What a page lacks is listed under Expert
@@ -829,7 +830,7 @@ function legendBase(layers, meta, id) {
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v10-65';
+export const APP_VERSION = 'ta-v10-66';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]

@@ -104,6 +104,7 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['2026-12-17', '10.66', ['Beginner “At a glance”: where a region’s wine body names its main grape, that is shown (for example Riesling for the Mosel) instead of the first three names on the official list, which is not ranked.']],
   ['2026-12-17', '10.65', ['New typical guidance from the regions’ own wine bodies: Rioja, Mosel, Chianti Classico and Hermitage, with a source on every line.',
     'Grape guides for Cabernet Sauvignon, Chardonnay and Pinot Noir: how each usually tastes, food and how to say it.',
     'Beginner keeps taste, serving, food and how to say it; style, grapes grown, the area and keeping move to Expert.']],
