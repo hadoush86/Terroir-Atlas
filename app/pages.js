@@ -104,6 +104,7 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['2026-12-17', '10.61', ['Village search covers 1,916 French villages inside official or village-list boundaries.']],
   ['2026-12-17', '10.60', ['Borders: off by default, with a Borders switch in Expert, a key saying which lines are official maps, built from village lists or estimated, sea and lakes drawn over the lines, and calmer outlines for neighbouring areas. Beginner shows the pin only.',
     'Grape pages show where a grape is planted (official statistics) apart from where the rules allow it, with a clear note on New World areas that set no grape rules.',
     'Compare: the same lines for every area (main grapes, taste, serving), each marked rules, official, typical or general guide.',
