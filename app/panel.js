@@ -96,9 +96,9 @@ const EAMB = { url: 'https://ec.europa.eu/agriculture/eambrosia/geographical-ind
 const INPI = { url: 'https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/fichas-tecnicas-de-indicacoes-geograficas', title: 'Fichas técnicas de indicações geográficas', publisher: 'INPI (Brazil’s industrial property institute)', accessed: '2026-12-17', tier: 'official' };
 const COVER = {
   CN: `<p>4 areas: the Chinese wine names protected in the EU and listed in its register. For each, the atlas shows the name, its protection and the grapes named in the register file. China’s own national list of geographical indications has not been loaded and checked, so other Chinese wine areas are not shown.</p>
-    <p>Not shown, and why: official boundaries (positions are approximate), tasting descriptions, ageing rules and serving guidance. None has been read from a checked official source yet.</p>${srcList([EAMB])}`,
+    <p class="expert-only">Not shown, and why: official boundaries (positions are approximate), tasting descriptions, ageing rules and serving guidance. None has been read from a checked official source yet.</p>${srcList([EAMB])}`,
   BR: `<p>13 areas: every wine geographical indication registered by INPI (10 indications of provenance, 3 designations of origin), found by reading all of INPI’s technical sheets. Grapes are those each area’s technical specification authorises; outlines are drawn from IBGE municipal and district limits, so they are approximate.</p>
-    <p>Not shown, and why: tasting descriptions, ageing rules and serving guidance. The specifications have not yet been read for them.</p>${srcList([INPI])}` };
+    <p class="expert-only">Not shown, and why: tasting descriptions, ageing rules and serving guidance. The specifications have not yet been read for them.</p>${srcList([INPI])}` };
 export async function countrySheet(iso) {
   const [cs, rs] = await Promise.all([countries(), regions()]);
   const c = cs.find(x => x.iso === iso);
@@ -119,6 +119,7 @@ export async function countrySheet(iso) {
     ${COVER[iso] ? `<details class="fold" open><summary>What the atlas covers here, and its limits</summary>${COVER[iso]}</details>` : ''}
     ${guide}
     <h2>Wine regions (${fmt(list.length)})</h2>
+    <p class="note">The count shows how finely the law divides the land, not how important the wine is. ${iso === 'FR' ? 'France lists every appellation, village and named site (climat, premier cru, “dénomination géographique complémentaire”) as its own name, so it has far more entries than any other country.' : 'Some countries list every village and named site; others have a few large regions.'} <a class="link" href="#/coverage">How areas are counted</a></p>
     ${list.length > 12 ? `<label class="list-find"><span class="sr-only">Find a wine region in ${esc(c.name)}</span>
       <input type="search" data-find="#c-list" data-find-all="#c-all" placeholder="Find a region in ${esc(c.name)}" autocomplete="off" spellcheck="false"></label>
       <p class="note" data-find-count aria-live="polite" hidden></p>` : ''}
@@ -141,12 +142,11 @@ async function countryGuide(iso, c, list) {
       .then(([cu, wi, ty]) => ({ cu: new Set(cu), wi: new Set(Array.isArray(wi) ? wi : Object.keys(wi)), ty: new Set(ty) })))]);
   const out = [];
   const g = cg?.countries?.[iso];
-  out.push(`<h2>Signature grapes</h2>`);
-  if (g) out.push(`<p class="typ-label"><span class="typ">Typical, not a rule</span> The most planted wine grapes, ${g.year} survey: share of ${fmt(g.total_ha)} ha of surveyed main varieties</p>
+  if (g) out.push(`<h2>Signature grapes</h2><p class="typ-label"><span class="typ">Typical, not a rule</span> The most planted wine grapes, ${g.year} survey: share of ${fmt(g.total_ha)} ha of surveyed main varieties</p>
     <ul class="typical">${g.grapes.map(x => `<li><span class="gname">${x.id ? `<a class="link" href="#/g/${esc(x.id)}">${esc(x.name)}</a>` : esc(x.name)}</span>
       <span class="gbar" aria-hidden="true"><i style="width:${Math.round(100 * x.pct / g.grapes[0].pct)}%"></i></span><span class="gpct">${x.pct < 10 ? x.pct.toFixed(1) : Math.round(x.pct)}%</span></li>`).join('')}</ul>
     <p class="note">Each bar is drawn against the most planted grape.</p>${srcList([cg.source])}`);
-  else out.push(`<p class="note">Not available: the national planting statistics loaded so far (Eurostat's vineyard survey) cover EU countries only.${['US', 'AR'].includes(iso) ? ' Region pages show what is planted under Typical grapes, from official state or national statistics.' : ''}</p>`);
+  else out.push(`<h2 class="expert-only">Signature grapes</h2><p class="note expert-only">Not available: the national planting statistics loaded so far (Eurostat's vineyard survey) cover EU countries only.${['US', 'AR'].includes(iso) ? ' Region pages show what is planted under Typical grapes, from official state or national statistics.' : ''}</p>`);
   // classification explainer: the levels this country uses in the atlas, with their legal meaning where the glossary has one
   const lv = new Map(); for (const r of list) lv.set(r.lvl, (lv.get(r.lvl) || 0) + 1);
   const inEU = EU_MEMBERS.has(iso);
@@ -526,7 +526,7 @@ function cuRow(label, v, extraSrc) {
   if (v.na) return `<dt class="expert-only">${label}</dt><dd class="na expert-only">${esc(v.na)}${extraSrc ? `<span class="cu-src">Source: ${srcMini(extraSrc)}</span>` : ''}</dd>`;
   return `<dt>${label}</dt><dd>${v.tier ? `<b>${esc(v.tier)}.</b> ` : ''}${esc(v.text)}${v.general ? ' <span class="typ">general guide</span>' : ''}<span class="cu-src">Source: ${srcMini(v.src)}</span></dd>`;
 }
-async function curatedBlock(cu) {
+async function curatedBlock(cu, gn = {}) {
   if (!cu) return '';
   const rs = await regions(), by = new Map(rs.map(x => [x.id, x]));
   const say = cu.say.filter(x => !x.na).map(x => `<b>${esc(x.text)}</b> “${esc(x.easy)}” <span class="ipa">${esc(x.ipa)}</span><span class="cu-src">Source: ${srcMini(x.src)}</span>`).join('<br>');
@@ -534,8 +534,13 @@ async function curatedBlock(cu) {
   const walk = o => { if (Array.isArray(o)) o.forEach(walk); else if (o && typeof o === 'object') { if (o.url && o.publisher) { if (!seen.has(o.url)) { seen.add(o.url); all.push(o); } } else Object.values(o).forEach(walk); } };
   walk(cu);
   const tiers = cu.producers?.tiers || [];
-  return `<section class="curated"><h2>How it is usually enjoyed: ${esc(cu.wine)}</h2>
-    <p class="typ-label"><span class="typ">Typical, not a rule</span> What the region's wine bodies and other named sources say is usual. Producers and vintages vary; the law is in the official sections.</p>
+  const legal = cu.kind === 'legal';
+  // the grape page link, the same on every page (review: Santorini's suggestions had no Assyrtiko link)
+  const gIds = (cu.grape || '').split(/[,()]| and /).map(x => x.trim().toLowerCase()).filter(Boolean)
+    .map(n => Object.keys(gn).find(id => (gn[id]?.[0] || '').toLowerCase() === n)).filter(Boolean);
+  return `<section class="curated"><h2>${legal ? 'What its rules say' : 'How it is usually enjoyed'}: ${esc(cu.wine)}</h2>
+    ${legal ? `<p class="typ-label"><span class="typ">Official rules</span> Read from the area's own rule book; the serving guide is general.</p>`
+      : `<p class="typ-label"><span class="typ">Typical, not a rule</span> What the region's wine bodies and other named sources say is usual. Producers and vintages vary; the law is in the official sections.</p>`}
     <dl class="cu">
       ${say ? `<dt>Say it</dt><dd>${say}</dd>` : ''}
       ${cuRow('Style', cu.style)}${cuRow('Taste', cu.taste)}${cuRow('Oak', cu.oak)}${cuRow('Grapes grown', cu.grapes)}${cuRow('Levels', cu.levels)}
@@ -545,6 +550,7 @@ async function curatedBlock(cu) {
     </dl>
     ${cu.try?.length ? `<h3>If you like this, try</h3><ul class="list">${cu.try.map(t => `<li>${by.get(t.id) ? regionButton(by.get(t.id)) : esc(t.id)}<span class="src">${esc(t.why)}</span></li>`).join('')}</ul>
       <p class="note">Suggested only where the rules of both wines name the same grape or style.</p>` : ''}
+    ${gIds.length ? `<p>See every area whose rules name ${gIds.map(id => `<a class="link" href="#/g/${esc(id)}">${esc(gn[id][0])}</a>`).join(', ')}.</p>` : ''}
     <div class="expert-only"><h3>Producers by tier</h3>
     ${tiers.length ? `<ul class="list tiers">${tiers.map(t => `<li><span class="typ">${esc(t.tier)}</span> <b>${esc(t.name)}</b><br><span class="src">${esc(t.why)} Source: ${srcMini(t.src)}</span></li>`).join('')}</ul>` : ''}
     ${cu.producers?.note ? `<p class="note">${esc(cu.producers.note)}</p>` : ''}
@@ -607,7 +613,7 @@ const FR_BASINS = {
 export async function regionSheet(id, meta) {
   const r0 = id.startsWith('fr-') ? 'FR' : '';
   const [r, rs, cs, gn, w, sd, vb, bk, t, cu] = await Promise.all([getJSON(`data/regions/${id}.json`), regions(), countries(), grapeNames(), wineData(id), sommData(id), vintageBlock(id).catch(() => ''), r0 === 'FR' ? banks() : null, typicalData(id), curatedData(id)]);
-  const cb = await curatedBlock(cu);
+  const cb = await curatedBlock(cu, gn);
   const wb = winesBlock(w, gn, r, t), tb = typicalBlock(t);  // main grapes from the region record take precedence (shown in the glance block)
   const c = cs.find(x => x.iso === r.country);
   const cl = r.classification;
@@ -679,6 +685,16 @@ function gapsBlock(gp) {
 
 /** Appellations permitting a grape, grouped by country name with counts; the grape's home country first, then by size.
  *  Each group is folded; long groups show the first 30 and keep the rest behind "Show all". */
+/** Long lists are built only when opened (Phase 5: family pages put thousands of links in the page). */
+document.addEventListener('toggle', async e => {
+  const d = e.target; if (!(d instanceof HTMLDetailsElement) || !d.open) return;
+  for (const el of d.querySelectorAll(':scope > [data-lazy-links], :scope > [data-lazy-plain]')) {
+    const ids = (el.dataset.lazyLinks ?? el.dataset.lazyPlain).split(',').filter(Boolean);
+    if (el.dataset.lazyLinks != null) { delete el.dataset.lazyLinks; el.innerHTML = await regionLinks(ids, el.dataset.home || undefined); }
+    else { delete el.dataset.lazyPlain; const by = new Map((await regions()).map(r => [r.id, r]));
+      el.innerHTML = ids.map(id => by.get(id)).filter(Boolean).map(r => `<a class="link" href="#/r/${esc(r.id)}">${esc(rname(r))}</a>`).join(', '); }
+  }
+}, true);
 export async function regionLinks(ids, home) {
   const [rs, cs] = await Promise.all([regions(), countries()]);
   const by = new Map(rs.map(r => [r.id, r])), cname = new Map(cs.map(c => [c.iso, c.name]));
@@ -691,7 +707,7 @@ export async function regionLinks(ids, home) {
     const head = list.slice(0, 30), rest = list.slice(30);
     return `<details class="fold"${i === 0 ? ' open' : ''}><summary>${esc(cname.get(c) || c)} (${list.length})${c === homeIso ? ' · home country' : ''}</summary>
       <p>${head.map(link).join(', ')}</p>
-      ${rest.length ? `<details class="more"><summary>Show all ${list.length}</summary><p>${rest.map(link).join(', ')}</p></details>` : ''}</details>`;
+      ${rest.length ? `<details class="more"><summary>Show all ${list.length}</summary><p data-lazy-plain="${esc(rest.map(r => r.id).join(','))}"></p></details>` : ''}</details>`;
   }).join('');
 }
 const titleCase = n => /[a-z]/.test(n) ? n : n.toLowerCase().replace(/(^|[\s\-'’(.])(\p{L})/gu, (m, a, b) => a + b.toUpperCase());
@@ -720,6 +736,19 @@ function grapePic(p, name, colour, search) {
 // same rule as bucket() in pipeline/src/grape_images.py
 const grapeBucket = id => (/^[a-z]/.test(id) ? id[0] : '_');
 
+// Phase 5 (audit: "permitted vs planted labelled loudly; New World Syrah not omitted silently")
+let plantedP = null;
+async function plantedBlock(id) {
+  const pl = (await (plantedP ||= getJSON('data/web/planted.json').catch(() => ({}))))[id];
+  if (!pl?.length) return '';
+  const rs = await regions(), by = new Map(rs.map(r => [r.id, r]));
+  const rows = pl.filter(([rid]) => by.has(rid));
+  const head = rows.slice(0, 12), rest = rows.slice(12);
+  const li = ([rid, pct]) => `<li>${regionButton(by.get(rid))}<span class="src">${pct != null ? `${pct}% of the vineyard (official planting statistics)` : 'Named as the main grape by the region’s wine body'}</span></li>`;
+  return `<h2>Where it is planted <span class="typ">typical</span> (${rows.length})</h2>
+    <p class="typ-label"><span class="typ">Typical, not a rule</span> From official vineyard statistics (USDA NASS for California, INV for Argentina) and the regions with typical guidance. Other countries’ planting figures are not in the atlas.</p>
+    <ul class="list">${head.map(li).join('')}</ul>${rest.length ? `<details class="fold"><summary>Show all ${rows.length}</summary><ul class="list">${rest.map(li).join('')}</ul></details>` : ''}`;
+}
 export async function grapeSheet(id) {
   const g = await getJSON(`data/grapes/${id}.json`);
   const o = g.origin;
@@ -740,7 +769,9 @@ export async function grapeSheet(id) {
     <p class="expert-only">${syn.map(s => esc(titleCase(s.name))).join(', ')}</p>
     ${conf.length ? `<p class="flag expert-only">Excluded from search (name of a different variety in VIVC): ${conf.map(s => esc(titleCase(s.name))).join(', ')}</p>` : ''}
     ${await familyLink(id).catch(() => '')}
-    <h2>Where it grows (${g.regions.length} appellations permit it)</h2>
+    ${await plantedBlock(id)}
+    <h2>Where the rules allow it <span class="typ">legal</span> (${g.regions.length} appellation${g.regions.length === 1 ? '' : 's'})</h2>
+    <p class="flag">This list is about the law, not about where the grape is grown. It counts areas whose official rules name the grape. Many New World areas (US AVAs, Australian, New Zealand, Chilean and South African regions) set no grape rules, so they never appear here, however much they grow. “Where it is planted” above covers some of them.</p>
     ${g.regions.length ? (await regionLinks(g.regions, o.country)) : '<p class="note">No appellation in the atlas lists this variety among its permitted grapes.</p>'}
     <p class="note">From the permitted-variety lists of product specifications: EU PDOs (Candiago et al. 2022) and PGIs (main varieties in their eAmbrosia single documents), Georgia (National Wine Agency), Moldova (AGEPI) and Brazil (INPI Cadernos); premiers crus and other French named units take their appellation's list.</p>
     ${srcList(g.identity_sources)}`;
@@ -783,7 +814,7 @@ function legendBase(layers, meta, id) {
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v10-59';
+export const APP_VERSION = 'ta-v10-60';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]

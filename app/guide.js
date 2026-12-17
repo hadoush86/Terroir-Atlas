@@ -25,7 +25,7 @@ function steps() {
     { ill: 'globe', kicker: 'The map', title: 'One map, from the globe to the vineyard',
       body: `<ul class="pts">
         <li><b>Drag</b> to move, <b>${t ? 'pinch' : 'scroll'}</b> to come closer${t ? ', and two fingers to tilt and turn' : '; right-drag tilts and turns'}. ${tap} a country, a name or an area to open it.</li>
-        <li>As you come closer the official borders of every appellation appear, then their names, then the climats and single vineyards inside them.</li>
+        <li>Each area is marked with a pin. In <b>Expert</b>, the <b>Borders</b> button draws the outlines, with a key saying which are official maps and which are estimated.</li>
         <li>The relief is real everywhere: tilt the map and the slopes stand up.</li>
         <li>The photo strip at the bottom lists every country, then every area inside it.</li></ul>` },
     { ill: 'terrain', kicker: 'The land', title: 'Read the terrain',
@@ -36,7 +36,8 @@ function steps() {
     { ill: 'search', kicker: 'Find', title: 'Search, filter, compare',
       body: `<ul class="pts">
         <li>Search knows regions, villages and grapes under all their names: try Spätburgunder, Cannonau or Bekaa.</li>
-        <li>Filter by grape, soil, warmth, altitude or classification.</li>
+        <li>Filter by grape, soil, warmth, altitude or classification, then sort the list or save it as a spreadsheet.</li>
+        <li>The <b>Explore</b> menu at the top opens countries, wine styles, grape families and the glossary.</li>
         <li>Put regions side by side with <b>Compare</b>: climate, terrain and the grapes each one allows.</li></ul>` },
     { ill: 'hand', kicker: 'Yours', title: 'Make room for the map',
       body: `<ul class="pts">

@@ -236,6 +236,31 @@ C['za-stellenbosch'] = {
     'producers': {'tiers': [], 'note': 'Tiers not given: no official or reliable source that ranks Stellenbosch producers has been checked.'},
 }
 
+# read 2026-12-17 (Phase 5): two thin pages filled from their own official rule books (kind 'legal': the page says so)
+VV_SPEC = {**S('https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/cadernos-de-especificacoes-tecnicas/ValedosVinhedosDO.pdf', 'Caderno de Especificações Técnicas, D.O. Vale dos Vinhedos, Art. 5', 'INPI, Instituto Nacional da Propriedade Industrial (Brazil)'), 'accessed': '2026-12-17'}
+YT_SPEC = {**S('https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/65627', 'Technical specifications for registration of geographical indication: Yantai Pu Tao Jiu (Yantai Wine)', 'European Commission, eAmbrosia (EU geographical indications register)'), 'accessed': '2026-12-17'}
+TEMP_ALL = {'text': 'General guide: sparkling 6–8 °C; white 10–12 °C (12–14 °C for fuller whites); red 16–17 °C.', 'general': True, 'src': [BIVB_TEMP]}
+
+C['br-vale-dos-vinhedos'] = {
+    'kind': 'legal', 'wine': 'Vale dos Vinhedos (designation of origin)', 'colour': 'Red, white and sparkling', 'grape': 'Merlot (reds), Chardonnay (whites)',
+    'say': [],
+    'style': {'text': 'By its rules, three wines only: dry red, dry white, and sparkling white or rosé made by the traditional method (Nature, Extra-Brut or Brut). Reds need at least 60 % Merlot, 85 % to be labelled Merlot; whites at least 60 % Chardonnay, 85 % to be labelled Chardonnay; sparkling wines at least 60 % Chardonnay and/or Pinot Noir.', 'src': [VV_SPEC]},
+    'age': {'text': 'By its rules: reds are sold only after at least 12 months of ageing, counted from 1 March of the harvest year; sparkling wines spend at least 9 months on their yeast. Wood ageing, where used, is in barrels only.', 'src': [VV_SPEC]},
+    'temp': TEMP_ALL, 'glass': WHITE_GLASS,
+    'try': [{'id': 'fr-pomerol', 'why': 'Merlot-led red; Pomerol’s rules permit the same grape'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official or reliable source that ranks the producers has been checked.'},
+}
+
+C['cn-yantai-pu-tao-jiu'] = {
+    'kind': 'legal', 'wine': 'Yantai wine', 'colour': 'Red, white and rosé', 'grape': 'Cabernet Sauvignon, Cabernet Gernischt, Merlot and others (reds); Chardonnay, Italian Riesling and others (whites)',
+    'say': [],
+    'taste': {'text': 'Red: purplish to ruby red, with blackcurrant, black pepper, small berries and violet; mellow and harmonious. White: nearly colourless to golden, with lemon, apple, strawberry and small berries; gentle and refreshing. Rosé: pink, with flowers, fruit and linden; smooth.', 'src': [YT_SPEC]},
+    'style': {'text': 'By its rules at least 85 % of the grapes come from Yantai, and grapes are grown and the wine made within Yantai. “Aged” wines spend more than 24 months (reds) or 18 months (whites) in oak barrels.', 'src': [YT_SPEC]},
+    'area': {'text': 'On the Shandong Peninsula between the Yellow Sea and the Bohai Sea. About three-quarters of the land is mountains and hills, where most of the grapes grow; the climate is mild, sunny and moist, with moderate rain. Protected in China since 2002 and listed in the EU register of protected names.', 'src': [YT_SPEC]},
+    'temp': TEMP_ALL, 'glass': RED_GLASS,
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official or reliable source that ranks the producers has been checked.'},
+}
+
 FOOD_TAGS = {'meat': 'Red meat and grills', 'poultry': 'Poultry and veal', 'pork': 'Pork and charcuterie', 'seafood': 'Fish and seafood',
              'pasta': 'Pasta and pizza', 'veg': 'Salads and vegetables', 'cheese': 'Cheese'}
 

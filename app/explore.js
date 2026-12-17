@@ -43,7 +43,7 @@ export function loadFacets() {
       for (const r of regs) if (facets[r.id]) facets[r.id].c = r.c;
       for (const s of st.styles) for (const id of [...s.ids, ...(s.semi || []), ...(s.typical || [])]) if (facets[id]) (facets[id].st ||= []).push(s.key);
       for (const [id, x] of Object.entries(cf.regions)) if (facets[id]) { if (x.fd) facets[id].fd = x.fd; if (x.pr) facets[id].pr = x.pr; }
-      return { facets, regs, grapes, styles: st.styles.map(s => [s.key, s.name]), foodTags: cf.food_tags };
+      return { facets, regs, grapes, styles: st.styles.map(s => [s.key, s.key === 'sparkling' ? 'Sparkling, incl. lightly sparkling' : s.name]), foodTags: cf.food_tags };
     }));
 }
 
@@ -98,7 +98,11 @@ export async function filterSheet() {
   const { ids, nodata } = match(facets);
   const name = Object.fromEntries(regs.map(r => [r.id, r]));
   const cn = Object.fromEntries((await getJSON('data/web/countries.json')).map(c => [c.iso, c.name]));
-  const list = [...ids].map(id => name[id]).filter(Boolean).sort((a, b) => (rname(a)).localeCompare(rname(b)));
+  const byName = (a, b) => (rname(a)).localeCompare(rname(b));
+  const num = k => (a, b) => (facets[a.id]?.[k] ?? -1e9) === (facets[b.id]?.[k] ?? -1e9) ? byName(a, b) : (facets[b.id]?.[k] ?? -1e9) - (facets[a.id]?.[k] ?? -1e9);
+  const SORTS = { name: byName, country: (a, b) => (cn[a.c] || a.c).localeCompare(cn[b.c] || b.c) || byName(a, b), gdd: num('gdd'), alt: num('alt') };
+  const list = [...ids].map(id => name[id]).filter(Boolean).sort(SORTS[fview.sort] || byName);
+  lastList = list.map(r => [rname(r), cn[r.c] || r.c, r.lvl, facets[r.id]?.gdd ?? '', facets[r.id]?.alt ?? '', `#/r/${r.id}`]);
   const gname = filter.grape ? grapes[filter.grape]?.[0] : '';
   const g = filter.gdd || [850, 2700], a = filter.alt || [0, 1500];
     const total = Object.keys(facets).length;
@@ -137,16 +141,42 @@ export async function filterSheet() {
   <p class="note">Grape lists come from the EU product specifications (1,066 regions so far). Climate is TerraClimate 1991–2020,
    soil is SoilGrids 2.0, altitude is the Copernicus DEM over mapped vineyard parcels (or the whole area where none are mapped).
    These three filters cover the regions with a 3D terrain model. GDD uses the monthly method: months with a mean below 10 °C count as zero, so cool regions whose spring and autumn means sit near 10 °C (for example Central Otago) read clearly lower than published daily-data GDD, and may fall below Winkler Ia.</p>
-  <div id="f-results"><h2>Matching regions${list.length > 150 ? ` (first 150 of ${fmt(list.length)})` : ''}</h2>
-  ${list.slice(0, 150).map(r => { const x = facets[r.id]; return `<button class="rowbtn" data-go="#/r/${esc(r.id)}">${esc(rname(r))}
+  <div id="f-results"><h2>Matching regions (${list.length > fview.shown ? `${fmt(fview.shown)} of ${fmt(list.length)}` : fmt(list.length)})</h2>
+  ${list.length ? `<div class="f-tools"><label for="f-sort">Sort by</label> <select id="f-sort">${[['name', 'Name'], ['country', 'Country'], ['gdd', 'Warmest first (GDD)'], ['alt', 'Highest first']].map(([v, t]) => `<option value="${v}"${fview.sort === v ? ' selected' : ''}>${t}</option>`).join('')}</select>
+    <button type="button" class="chip sm" data-fcsv>Save list (CSV)</button></div>` : ''}
+  ${list.slice(0, fview.shown).map(r => { const x = facets[r.id]; return `<button class="rowbtn" data-go="#/r/${esc(r.id)}">${esc(rname(r))}
      <span class="src">${esc(cn[r.c] || r.c)} · ${esc(r.lvl)}${x.gdd != null ? ` · ${fmt(x.gdd)} GDD (${winklerOf(x.gdd)})` : ''}${x.alt != null ? ` · ${fmt(x.alt)} m` : ''}</span></button>`; }).join('')
-    || '<p>No region matches. Try removing a filter.</p>'}</div>`;
+    || '<p>No region matches. Try removing a filter.</p>'}
+  ${list.length > fview.shown ? `<button type="button" class="rowbtn" data-fmore>Show ${fmt(Math.min(100, list.length - fview.shown))} more</button>` : ''}</div>`;
+}
+
+// result list view (Phase 5: the list stopped at 150): sort, 100 at a time, and a CSV of the whole list. Not filters,
+// so they never count as "Filters on".
+const fview = { sort: 'name', shown: 100 };
+let lastList = [];
+export const fviewReset = () => { fview.shown = 100; };
+function saveCsv() {
+  const q = v => /[",\n]/.test(String(v)) ? `"${String(v).replace(/"/g, '""')}"` : String(v);
+  const base = location.href.split('#')[0];
+  const rows = [['Region', 'Country', 'Kind of name', 'Growing degree-days', 'Altitude (m)', 'Link'], ...lastList.map(r => [...r.slice(0, 5), base + r[5]])];
+  const blob = new Blob(['\ufeff' + rows.map(r => r.map(q).join(',')).join('\r\n')], { type: 'text/csv' });
+  const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'terroir-atlas-regions.csv';
+  document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
 }
 
 /** Wire the filter form; onChange re-renders the sheet and the globe dots. */
 export function bindFilter(root, grapes, onChange, facets = {}) {
   const form = root.querySelector('#filters'); if (!form) return;
   bindPicks(form, onChange);
+  if (!root.dataset.fview) { // once per sheet: the results block is replaced on each change, so listen above it
+    root.dataset.fview = '1';
+    root.addEventListener('click', e => {
+      if (e.target.closest('[data-fmore]')) { fview.shown += 100; root._fchange?.({ keepView: true }); }
+      else if (e.target.closest('[data-fcsv]')) saveCsv();
+    });
+    root.addEventListener('change', e => { if (e.target.id === 'f-sort') { fview.sort = e.target.value; root._fchange?.({ keepView: true }); } });
+  }
+  root._fchange = onChange;
   // grape: suggestions as you type; a name only applies when it is a real grape, and while a name is half-typed the
   // old results are hidden with a plain hint, never silently replaced by all regions
   const gi = form.querySelector('#f-grape'), sug = form.querySelector('#f-sugg'), hint = form.querySelector('#f-grape-hint');
@@ -280,11 +310,24 @@ export async function compareSheet(ids) {
   const permitted = x => x.f.g ? `${x.f.g.length}: ${x.f.g.slice(0, 12).map(g => esc(grapes[g]?.[0] || g)).join(', ')}${x.f.g.length > 12 ? `, and ${x.f.g.length - 12} more` : ''}`
     : x.rec?.grapes && !(x.rec.grapes.permitted || []).length && x.rec.grapes.note ? 'None listed: the rules set no grape list' : '—';
   // third item 1: shown in Beginner too; the rest only in Expert. Typical lines only appear when one of the areas has them.
+  // Phase 5 (audit: Hermitage vs Barossa had holes on both sides): one line per question, each cell from the best source
+  // that area has (its rules, the official tasting text, typical guidance or the general serving guide), labelled
+  const tag = t => ` <span class="typ">${t}</span>`;
+  const mainG = x => { const p = x.rec?.grapes?.principal; if (p?.length) return p.map(g => esc(x.rec.grapes.spec_names?.[g] || grapes[g]?.[0] || g)).join(', ') + tag('rules');
+    const v = planted(x); return v === '—' ? v : v + tag('typical'); };
+  const taste = x => x.cu?.taste?.text ? esc(x.cu.taste.text) + tag(x.cu.kind === 'legal' ? 'rules' : 'typical') : x.s ? (v => v === '—' ? v : v + tag('official'))(cmpTaste(x.s)) : '—';
+  const COLS = x => { const w = x.s?.wines || []; const c = new Set(w.flatMap(v => (v.kind === 'sparkling' || v.kind === 'semi-sparkling') ? ['sparkling'] : v.colour ? [v.colour] : ['red', 'white'].filter(k => new RegExp(`\\b${k}\\b`, 'i').test(v.name_en || ''))));
+    if (!c.size) for (const k of x.rec?.styles?.colours || []) c.add(k);
+    if (!c.size && x.cu?.colour) for (const k of ['red', 'white', 'sparkling']) if (new RegExp(k, 'i').test(x.cu.colour)) c.add(k);
+    return c; };
+  const GEN = { sparkling: 'sparkling 6–8 °C', white: 'white 10–14 °C', red: 'red 16–17 °C' };
+  const serve = x => { if (x.cu?.temp?.text) return esc(x.cu.temp.text) + tag(x.cu.temp.general ? 'general guide' : 'typical');
+    const c = COLS(x), t = ['sparkling', 'white', 'red'].filter(k => c.has(k)).map(k => GEN[k]); return t.length ? `${t.join('; ')}${tag('general guide')}` : '—'; };
   const typical = [
-    ['Main wine (typical)', x => x.cu?.wine ? esc(x.cu.wine) : '—', 1], ['Main grapes (typical)', planted, 1],
-    ['Style (typical)', cu('style'), 1], ['Taste (typical)', cu('taste'), 1], ['Serve at (typical)', cu('temp'), 1],
-    ['Keeps (typical)', cu('age'), 1], ['Food (typical)', cu('food'), 1],
-    ['The area (typical)', cu('area'), 0],
+    ['Main wine', x => x.cu?.wine ? esc(x.cu.wine) + tag(x.cu.kind === 'legal' ? 'rules' : 'typical') : '—', 1], ['Main grapes', mainG, 1],
+    ['Style', x => x.cu?.style?.text ? esc(x.cu.style.text) + tag(x.cu.kind === 'legal' ? 'rules' : 'typical') : '—', 1], ['Taste', taste, 1], ['Serve at', serve, 1],
+    ['Keeps', cu('age'), 1], ['Food', cu('food'), 1],
+    ['The area', cu('area'), 0],
   ].filter(([, fn]) => R.some(x => fn(x) !== '—'));
   const rows = [
     ['Country', x => esc(cn[x.r.c] || x.r.c), 1], ['Kind of name', x => esc(PLAIN_LVL[x.r.lvl] || x.r.lvl), 1], ...typical,
@@ -298,7 +341,6 @@ export async function compareSheet(ids) {
     ['Min. alcohol', x => rules(x).min_alcohol_pct ? `${rules(x).min_alcohol_pct} %` : '—'],
     ['Grape shares', x => cmpShares(x.s)],
     ['Ageing and ripeness', x => cmpLadder(x.s)],
-    ['Tasting (specification)', x => cmpTaste(x.s)],
     ['Permitted grapes', permitted],
     ['Categories', x => esc((x.f.cat || []).join(', ') || '—')],
   ];
@@ -306,7 +348,8 @@ export async function compareSheet(ids) {
   const LAW = new Set(['Max yield', 'Min. density', 'Min. alcohol', 'Grape shares', 'Ageing and ripeness', 'Tasting (specification)', 'Categories', 'Permitted grapes']);
   const why = t => MODEL.has(t) ? '<span class="na">Not available: no 3D terrain model for this area yet</span>'
     : LAW.has(t) ? '<span class="na">Not available: not in the rules the atlas holds for this name</span>'
-    : '<span class="na">Not available: no checked source yet</span>';
+    : t === 'Food' || t === 'Keeps' ? '<span class="na">No checked source gives this for this area yet</span>'
+    : '<span class="na">No checked source yet</span>';
   const shown = rows.filter(([, fn]) => R.some(x => fn(x) !== '—')).map(([t, fn, b]) => [t, x => { const v = fn(x); return v === '—' ? why(t) : v; }, b]);
   // shared grapes: a quick sommelier cue for substitution
   const shared = R.every(x => x.f.g) ? R.map(x => new Set(x.f.g)).reduce((a, b) => new Set([...a].filter(v => b.has(v)))) : new Set();

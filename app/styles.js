@@ -31,11 +31,20 @@ export async function styleIds(key) {
   return s ? [...s.ids, ...(s.semi || []), ...(s.typical || [])] : [];
 }
 
+// Phase 5 (audit: say plainly which style names are legal): the legal status of each name, from the texts the style pages cite
+const LEGAL_NOTE = {
+  orange: 'No. “Orange wine” is a trade name, not an EU legal term. Areas are listed only where their own rules define a white wine made with skin contact.',
+  'pet-nat': 'No. “Pét-nat” is a trade name. The legal term closest to it is France’s “méthode ancestrale”, used where an area’s rules name it.',
+  low: 'Yes, in the EU since Regulation (EU) 2021/2117: “dealcoholised” (no more than 0.5% alcohol) and “partially dealcoholised”.',
+  sparkling: 'Yes. EU law defines sparkling wine (at least 3 bar), quality sparkling wine (at least 3.5 bar) and semi-sparkling wine (1 to 2.5 bar).',
+  fortified: 'Yes, as “liqueur wine” in EU law (usually 15% to 22% alcohol, with grape spirit added). “Fortified” is the everyday word.',
+  sweet: 'Partly. On EU labels “sweet” means at least 45 g of sugar per litre; “dessert wine” is not a legal term.' };
 export async function styleSheet(key, regionLinks) {
   const d = await load(), s = d.styles.find(x => x.key === key);
   if (!s) return null;
   const n = s.ids.length;
-  return `<h1>${esc(s.name)}</h1><p class="sub">${fmt(n)} area${n === 1 ? '' : 's'} where an official text names this style</p>
+  return `<h1>${esc(s.name)}</h1><p class="sub">${fmt(n)} area${n === 1 ? '' : 's'} where an official text names this style${s.semi?.length ? `, plus ${fmt(s.semi.length)} that make only lightly sparkling wine (${fmt(n + s.semi.length)} in all, the number the Filter counts)` : ''}</p>
+    ${LEGAL_NOTE[key] ? `<p class="flag"><b>Is this a legal term?</b> ${LEGAL_NOTE[key]}</p>` : ''}
     <p>${escN(s.what)}</p>
     ${n ? await regionLinks(s.ids) : '<p class="note">No area in the atlas has an official text naming this style.</p>'}
     ${s.semi?.length ? `<h2>Semi-sparkling only (${fmt(s.semi.length)})</h2><p class="note">Lightly fizzy wines (EU category 8, 1 to 2.5 bar), in areas that do not also list a fully sparkling wine.</p>${await regionLinks(s.semi)}` : ''}

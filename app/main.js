@@ -17,6 +17,7 @@ import { isDark } from './theme.js';
 import * as Win from './immersive.js';
 import * as Styles from './styles.js';
 import * as Pages from './pages.js';
+import * as Nav from './nav.js';
 
 const $ = s => document.querySelector(s);
 const app = $('#app'), canvas = $('#gl'), sheetBody = $('#sheet-body'), statusEl = $('#status');
@@ -351,6 +352,18 @@ function notFound(what) {
   crumbs([['Not found', location.hash]]);
 }
 const KNOWN_PAGES = new Set(['#/', '#', '', '#/help', '#/fav', '#/fam', '#/f', '#/x']);
+// Explore menu (Phase 5): always one tap away from the top bar
+{
+  const btn = $('#btn-menu'), menu = $('#navmenu');
+  menu.innerHTML = Nav.NAV.map(([h, t]) => `<a href="${h}">${t}</a>`).join('')
+    + '<span class="sep" aria-hidden="true"></span><a href="#/glossary">Glossary</a><a href="#/coverage">Coverage</a><a href="#/sources">Sources</a>';
+  const close = () => { menu.hidden = true; btn.setAttribute('aria-expanded', 'false'); };
+  btn.addEventListener('click', e => { e.stopPropagation(); menu.hidden = !menu.hidden; btn.setAttribute('aria-expanded', String(!menu.hidden)); if (!menu.hidden) menu.querySelector('a')?.focus(); });
+  menu.addEventListener('click', close);
+  document.addEventListener('click', e => { if (!e.target.closest('#navmenu, #btn-menu')) close(); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && !menu.hidden) { close(); btn.focus(); } });
+  addEventListener('hashchange', () => { close(); for (const a of menu.querySelectorAll('a')) a.toggleAttribute('aria-current', a.getAttribute('href') === location.hash); });
+}
 
 async function countryName(iso) { return (await getJSON('data/web/countries.json')).find(c => c.iso === iso)?.name || iso; }
 async function showRegion(id) {
@@ -791,9 +804,10 @@ onTheme(() => {
 // ---------------------------------------------------------------- search UI
 const q = $('#q'), results = $('#results');
 let sel = -1, current = [];
-q.addEventListener('focus', () => Search.load());
+q.addEventListener('focus', () => { Search.load(); if (q.value.trim().length > 1) runSearch(); else clearSearch(); });
+addEventListener('hashchange', () => { if (document.activeElement !== q) clearSearch(); });
 let qTimer = 0;
-q.addEventListener('input', () => { clearTimeout(qTimer); qTimer = setTimeout(runSearch, 120); });
+q.addEventListener('input', () => { clearTimeout(qTimer); if (q.value.trim().length < 2) { current = []; results.innerHTML = ''; results.hidden = true; q.setAttribute('aria-expanded', 'false'); return; } qTimer = setTimeout(runSearch, 120); });
 async function runSearch() {
   await Search.load();
   const asked = q.value;
@@ -801,7 +815,7 @@ async function runSearch() {
   if (q.value !== asked) return; // typed on meanwhile
   current = res;
   sel = -1;
-  const KIND = { country: 'Country', region: 'Wine area', grape: 'Grape', style: 'Wine style', page: 'Page' };
+  const KIND = { country: 'Country', region: 'Wine area', grape: 'Grape', style: 'Wine style', page: 'Page', village: 'Village', term: 'Glossary' };
   results.innerHTML = current.map((r, i) => `<li role="option" id="opt-${i}" aria-selected="false" data-i="${i}">
       <span class="k">${KIND[r.k] || r.k}${r.why ? ` · <span class="why">${esc(r.why)}</span>` : ''}</span><span class="t">${esc(r.t)}</span><span class="s">${esc(r.s)}</span></li>`).join('')
     || (q.value.trim().length > 1 ? `<li role="option" aria-disabled="true"><span class="s">No match for “${esc(q.value.trim())}”. Check the spelling, or try a region, village or grape.</span></li>` : '');
@@ -817,7 +831,7 @@ function choose(i) {
   clearTimeout(qTimer);
   results.hidden = true; q.setAttribute('aria-expanded', 'false'); q.blur();
   q.value = ''; current = []; results.innerHTML = ''; q.removeAttribute('aria-activedescendant');
-  location.hash = r.k === 'country' ? `#/c/${r.id}` : r.k === 'region' ? `#/r/${r.id}` : r.k === 'style' ? `#/s/${r.id}` : r.k === 'page' ? r.id : `#/g/${r.id}`;
+  location.hash = r.k === 'country' ? `#/c/${r.id}` : r.k === 'region' || r.k === 'village' ? `#/r/${r.id}` : r.k === 'style' ? `#/s/${r.id}` : r.k === 'page' || r.k === 'term' ? r.id : `#/g/${r.id}`;
 }
 results.addEventListener('click', e => { const li = e.target.closest('[data-i]'); if (li) choose(+li.dataset.i); });
 q.addEventListener('keydown', e => {
@@ -889,11 +903,11 @@ function profilePick(ndc) {
 /** Expert: the border switch, also in the panel where it is easy to find (review: the map button alone was missed). */
 function subRow() {
   const on = !!M.subBorders?.();
-  return `<div class="expert-only sub-row"><span>Map borders</span><button class="chip sm" type="button" data-subtoggle aria-pressed="${on}">${on ? '✓ All sub-regions shown' : 'Show all sub-regions'}</button></div>`;
+  return `<div class="expert-only sub-row"><span>Map borders</span><button class="chip sm" type="button" data-subtoggle aria-pressed="${on}">${on ? '✓ Borders shown' : 'Show borders'}</button></div>`;
 }
 function setSub(on) {
   M.setSubBorders(on); $('#btn-sub')?.setAttribute('aria-pressed', String(on));
-  for (const b of document.querySelectorAll('[data-subtoggle]')) { b.setAttribute('aria-pressed', String(on)); b.textContent = on ? '✓ All sub-regions shown' : 'Show all sub-regions'; }
+  for (const b of document.querySelectorAll('[data-subtoggle]')) { b.setAttribute('aria-pressed', String(on)); b.textContent = on ? '✓ Borders shown' : 'Show borders'; }
 }
 function compareBtn(id, extra = '') {
   const on = X.compareList().includes(id);
@@ -939,7 +953,8 @@ async function renderFilter(opt = {}) {
   const n = X.activeCount();
   filterIds = n ? X.match(facets).ids : null;
   await setMapFilter(filterIds); if (seq !== filterSeq) return;
-  if (location.hash === '#/f' && n) frameIds(filterIds);
+  if (!opt.keepView) X.fviewReset();
+  if (location.hash === '#/f' && n && !opt.keepView) frameIds(filterIds);
   $('#f-badge').hidden = !n; $('#f-badge').textContent = n || '';
   if (location.hash !== '#/f') return;
   // while filtering, only the counts and results change and the form stays in place: rebuilding the whole page under
@@ -1019,6 +1034,14 @@ async function route() {
   const [, kind, id] = h.match(/^#\/(c|r|g)\/(.+)$/) || [];
   if (kind) skeletonSoon(seq);
   try {
+    if (Nav.NAV_PAGES.has(h)) {
+      endProfile(); leaveTerrain();
+      const [title, html] = await Nav.navSheet(h);
+      if (seq !== routeSeq) return;
+      setSheet(html, title); crumbs([[title, h]]); showPanel(); setMapFilter(filterIds); M.toWorld();
+      sheet.classList.remove('expanded', 'collapsed');
+      return;
+    }
     if (h === '#/help') {
       endProfile(); leaveTerrain();
       setSheet(guideHTML(), 'How to use'); crumbs([['Guide', h]]); showPanel(); setMapFilter(filterIds); M.toWorld();
@@ -1042,6 +1065,15 @@ async function route() {
       setSheet(html, fname); showPanel(); setMapFilter(filterIds); M.toWorld();
       sheet.classList.remove('expanded', 'collapsed'); // phones: pages open at half height (audit item 13)
       crumbs(fid ? [['Grape families', '#/fam'], [fname, h]] : [['Grape families', h]]);
+      return;
+    }
+    if (h.startsWith('#/glossary?')) {
+      const term = h.slice(11);
+      endProfile(); leaveTerrain();
+      setSheet(Pages.glossarySheet(), 'Glossary'); crumbs([['Glossary', '#/glossary']]); showPanel(); setMapFilter(filterIds); M.toWorld();
+      sheet.classList.remove('expanded', 'collapsed');
+      const dt = document.getElementById('g-' + term);
+      if (dt) { dt.classList.add('hit'); dt.scrollIntoView({ block: 'start' }); }
       return;
     }
     if (Pages.PAGES.has(h)) {

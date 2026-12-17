@@ -59,12 +59,15 @@ async function data() {
   }));
 }
 const nameOf = r => rname(r);
-const thumb = t => t ? `data/web/thumbs/${t}.webp` : '';
+// Phase 5 (audit: black tiles in the strip): these satellite crops are mostly night-black or empty sea (checked by mean
+// brightness, 17 Dec 2026), so the strip shows the country's photo instead
+const DARK = new Set(['cl-rapa-nui-isla-de-pascua', 'za-western-cape']);
+const thumb = t => t && !DARK.has(t) ? `data/web/thumbs/${t}.webp` : '';
 // an area's round photo: its 3D tile, else its flat satellite view (bake_sat.py), else the area it lies in; an area with
 // no position at all shows its country's photo, so the strip never falls back to a letter
 function pic(r, d = 0) {
   if (!r) return '';
-  if (r.tile || r.sat) return thumb(r.tile || r.sat);
+  const own = thumb(r.tile || r.sat); if (own) return own;
   return d < 4 && r.parent ? pic(BY.get(r.parent), d + 1) || cImg(r.c) : cImg(r.c);
 }
 // a country's badge: its landmark photo (data/web/badges.json, v10.12), else the satellite crop of its main area

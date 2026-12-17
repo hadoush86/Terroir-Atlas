@@ -1,7 +1,7 @@
 // Fuzzy, accent-insensitive search over countries, regions (local/translit/alt names) and grapes (incl. synonyms).
 import { getJSON, norm } from './util.js';
 import { STYLE_SEARCH } from './styles.js';
-import { PAGE_SEARCH } from './pages.js';
+import { PAGE_SEARCH, GLOSS_SEARCH } from './pages.js';
 
 let items = null, byId = null;
 const tri = s => { const t = new Set(), p = `  ${s} `; for (let i = 0; i < p.length - 2; i++) t.add(p.slice(i, i + 3)); return t; };
@@ -10,10 +10,24 @@ export async function load() {
   if (items) return items;
   const raw = (await getJSON('data/web/search.json'))
     .concat(STYLE_SEARCH.map(([id, t, n]) => ({ k: 'style', id, t, s: 'Wine style', n: n.map(norm) })),
-      PAGE_SEARCH.map(([id, t, s, n]) => ({ k: 'page', id, t, s, n: n.map(norm) })));
+      PAGE_SEARCH.map(([id, t, s, n]) => ({ k: 'page', id, t, s, n: n.map(norm) })),
+      GLOSS_SEARCH().map(([id, t, s, n]) => ({ k: 'term', id, t, s, n: n.map(norm) })));
   // trigrams computed once here, not on every keystroke (audit item 9)
   items = raw.map(x => { const nt = norm(x.t); return { ...x, nt, tt: tri(nt), tris: x.n.map(k => tri(k)) }; });
   byId = new Map(items.map(x => [x.k + ':' + x.id, x]));
+  // French villages inside official appellation areas (Phase 5: "Épernay" found nothing): each opens the smallest area
+  // that contains it, labelled "village in …", so a village is never mistaken for the name of a wine
+  try {
+    const vs = (await getJSON('data/web/villages.json')).v;
+    for (const [name, ids] of vs) {
+      const areas = ids.map(id => byId.get('region:' + id)).filter(Boolean);
+      if (!areas.length) continue;
+      const nt = norm(name);
+      if (byId.has('region:' + ids[0]) && norm(areas[0].t) === nt) continue; // the village is itself an appellation name
+      items.push({ k: 'village', id: areas[0].id, t: name, s: areas.map(a => a.t).join(' · '), n: [], nt, tt: tri(nt), tris: [],
+        via: `village in ${areas[0].t}` });
+    }
+  } catch { /* villages are an extra; search works without them */ }
   return items;
 }
 
@@ -58,15 +72,17 @@ export function query(q, limit = 12) {
       if (s > best) { best = s; via = it.n[j]; }
     }
     if (!best) continue;
-    const kindBoost = it.k === 'country' ? 3 : it.k === 'region' || it.k === 'style' ? 2 : 1;
+    if (it.k === 'village' && best < 74) continue; // villages: whole-word matches only, never fuzzy
+    const kindBoost = it.k === 'country' ? 3 : it.k === 'region' || it.k === 'style' ? 2 : it.k === 'village' ? -1 : 1;
     // other spellings of a place (local or alternative names) count as its own name; for grapes they are VIVC synonyms
     const isSyn = it.k === 'grape' && via && own < best;
-    const r = { ...it, tris: undefined, tt: undefined, score: (isSyn ? Math.min(best, SYN_MAX) : best) + kindBoost, why: isSyn ? `also called “${via}”` : null };
+    const r = { ...it, tris: undefined, tt: undefined, score: (isSyn ? Math.min(best, SYN_MAX) : best) + kindBoost, why: isSyn ? `also called “${via}”` : it.via || null };
     (isSyn ? syn : direct).push(r);
   }
   const order = (a, b) => b.score - a.score || (b.w || 0) - (a.w || 0) || a.t.localeCompare(b.t);
   direct.sort(order); syn.sort(order);
-  return [...direct, ...syn.slice(0, SYN_CAP)].sort(order).slice(0, limit);
+  const vil = direct.filter(x => x.k === 'village').slice(0, 4), rest = direct.filter(x => x.k !== 'village');
+  return [...rest, ...vil, ...syn.slice(0, SYN_CAP)].sort(order).slice(0, limit);
 }
 
 /** When the query names a region exactly and its official permitted-variety list is short, two of those grapes follow

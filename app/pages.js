@@ -13,6 +13,9 @@ const INAO = { url: 'https://www.inao.gouv.fr/', title: 'INAO: AOC/AOP and IGP',
 const KOPPEN = { url: 'https://doi.org/10.5194/hess-11-1633-2007', title: 'Peel, Finlayson and McMahon (2007), Updated world map of the Köppen-Geiger climate classification', publisher: 'Hydrology and Earth System Sciences 11:1633', tier: 'scholarly' };
 const CFR427 = { url: 'https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.27', title: '27 CFR § 4.27 Vintage wine', publisher: 'US Electronic Code of Federal Regulations (TTB)', tier: 'official' };
 const OIV333 = { url: 'https://www.oiv.int/public/medias/379/viti-2010-1-en.pdf', title: 'Resolution OIV/VITI 333/2010: definition of vitivinicultural terroir', publisher: 'International Organisation of Vine and Wine (OIV)', tier: 'official' };
+// Tasting words (Phase 5): general reference, freely licensed (CC BY-SA 4.0), read 17 Dec 2026; reworded, not copied
+const WP = (t, n) => ({ url: `https://en.wikipedia.org/wiki/${t}`, title: `Wikipedia: ${n}`, publisher: 'Wikipedia (CC BY-SA 4.0)', accessed: '2026-12-17', tier: 'reliable' });
+const WSET_SAT = { url: 'https://www.wsetglobal.com/media/13156/wset_l2wines_sat_en_may2023_issue2.pdf', title: 'WSET Level 2 Systematic Approach to Tasting Wine (the scales wine courses use; linked, not reproduced)', publisher: 'Wine & Spirit Education Trust', accessed: '2026-12-17', tier: 'reliable' };
 const WRB = { url: 'https://www.fao.org/soils-portal/data-hub/soil-classification/world-reference-base/en/', title: 'World Reference Base for Soil Resources', publisher: 'FAO / IUSS', tier: 'official' };
 
 /** [term, plain-English meaning, sources]. Legal terms first, then the atlas's own measures. */
@@ -31,6 +34,13 @@ const GLOSSARY = [
   ['Wine from dried (raisined) grapes', 'EU category for wine made, without added sugar, from grapes left in the sun or shade to dry out partly. It must reach at least 16% potential alcohol (about 272 g of sugar per litre) and at least 9% actual alcohol, so most is sweet. Santorini’s sun-dried wines belong here.', [EU1308]],
   ['Wine of overripe grapes', 'EU category for wine made, without added sugar, from grapes picked so ripe that their natural potential alcohol is above 15%; the finished wine has at least 12% actual alcohol.', [EU1308]],
   ['Terroir', 'The OIV’s definition: an area where shared know-how about how the soil, landform, climate, landscape and living things interact with the way vines are grown gives its wines distinctive character. It is a descriptive idea, not a legal one; the legal side is the protected name (PDO, PGI, AVA).', [OIV333]],
+  ['Tannin', 'Natural compounds from grape skins, seeds and stems (and from oak). In the mouth they cause the drying, puckering feeling you also get from strong tea or unripe fruit. Tasting courses rate it low, medium or high.', [WP('Tannin', 'Tannin'), WSET_SAT]],
+  ['Acidity', 'The fresh, tart, mouth-watering side of a wine. Grapes bring three main acids (tartaric, malic and citric). Most wines sit between pH 2.9 and 3.9; the lower the pH, the stronger the acidity. Acidity balances sweetness and tannin. Tasting courses rate it low, medium or high.', [WP('Acids_in_wine', 'Acids in wine'), WSET_SAT]],
+  ['Body', 'How heavy or full a wine feels in the mouth, much as whole milk feels fuller than skimmed. It comes from the sense of alcohol and of weight in the mouth. Described as light, medium or full.', [WP('Wine_tasting_descriptors', 'Wine tasting descriptors'), WSET_SAT]],
+  ['Finish (length)', 'The taste that stays after you swallow or spit. How long it lasts is the wine’s length: short, medium or long.', [WP('Wine_tasting_descriptors', 'Wine tasting descriptors'), WSET_SAT]],
+  ['Balance', 'A wine is balanced when none of its main parts (tannin, acidity, sweetness, alcohol) stands out over the others.', [WP('Wine_tasting_descriptors', 'Wine tasting descriptors')]],
+  ['Decanting', 'Pouring wine slowly from the bottle into another vessel, a decanter, so that any sediment stays behind in the bottle. A decanter usually holds one bottle (0.75 litre). A long neck opening onto a wide body lets more of the wine meet the air.', [WP('Decanter', 'Decanter')]],
+  ['Glassware', 'A wine glass has a bowl, a stem and a foot, and there are many shapes, some thought best for particular wines. Holding it by the stem keeps the wine from warming and the bowl clean. The general serving guide on each region page gives a glass by wine type.', [WP('Wine_glass', 'Wine glass')]],
   ['Dealcoholised', 'EU wine with no more than 0.5% alcohol. “Partially dealcoholised” means above 0.5% but below the usual minimum for its category. An area with a protected name allows either only if its own specification says so.', [EU2021_2117]],
   ['Contains sulphites', 'An allergen warning. EU labels must state it when wine has more than 10 mg of sulphur dioxide per litre; US labels must say “Contains sulfites” from 10 parts per million. Almost all wine carries it.', [EU1169, CFR432]],
   ['Winkler growing degree-days (GDD)', 'Season warmth: the sum of each day’s mean temperature above 10 °C, April to October in the north. Regions I (coolest) to V (hottest). The atlas computes it from monthly climate grids.', []],
@@ -55,6 +65,8 @@ export const PAGE_SEARCH = [
 ];
 export const PAGES = new Set(PAGE_SEARCH.map(p => p[0]));
 
+/** One search entry per glossary term (Phase 5: "tannin" should open its definition, not just the page). */
+export const GLOSS_SEARCH = () => GLOSSARY.map(([t, d]) => [`#/glossary?${t.replace(/[^a-z]+/gi, '-').toLowerCase()}`, t, d.length > 70 ? d.slice(0, d.lastIndexOf(' ', 68)) + '…' : d, [t.replace(/\s*\(.*\)/, '')]]);
 export function glossarySheet() {
   return `<h1>Glossary</h1><p class="sub">Wine terms used in the atlas, in plain English</p>
     <dl class="gloss">${GLOSSARY.map(([t, d, s]) => `<dt id="g-${esc(t.replace(/[^a-z]+/gi, '-').toLowerCase())}">${esc(t)}</dt><dd>${esc(d)}${s.length ? srcList(s) : ''}</dd>`).join('')}</dl>
@@ -92,6 +104,13 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['2026-12-17', '10.60', ['Borders: off by default, with a Borders switch in Expert, a key saying which lines are official maps, built from village lists or estimated, sea and lakes drawn over the lines, and calmer outlines for neighbouring areas. Beginner shows the pin only.',
+    'Grape pages show where a grape is planted (official statistics) apart from where the rules allow it, with a clear note on New World areas that set no grape rules.',
+    'Compare: the same lines for every area (main grapes, taste, serving), each marked rules, official, typical or general guide.',
+    'Wine styles say which names are legal (orange, pét-nat, dealcoholised); the sparkling count explains lightly sparkling areas.',
+    'Glossary: tannin, acidity, body, finish, balance, decanting and glassware. Search finds glossary terms and French villages (Épernay).',
+    'Filter: sort, show more, and save the list as a spreadsheet. New Explore menu: Countries, Regions, Grapes, Styles, Learn.',
+    'Vale dos Vinhedos and Yantai: what their official rules say. Country pages no longer show “not available” lines in Beginner.']],
   ['2026-12-17', '10.59', ['Beginner pages: what the wine tastes like (summary of the official tasting text), a general serving guide by colour, a link to every area with the same main grape, and the official story of the place, folded. No “not available” lines in Beginner.', 'Typical guidance added for Santorini (Wines of Greece) and Stellenbosch (Wines of South Africa).', 'China and Brazil pages say what the atlas covers there and its limits; the Coverage page explains Uruguay, India and Thailand.', 'Glossary: wine from dried grapes, wine of overripe grapes, terroir; pronunciation note updated.']],
   ['2026-12-17', '10.58', ['On a phone the open area’s pin moves clear of the title, the Layers button and the photo strip (also in landscape), and its name is written once.']],
   ['2026-12-17', '10.56', ['The Filter lists are now the app’s own lists, so a choice works the same with a mouse, a finger or the keyboard.',

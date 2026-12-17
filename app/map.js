@@ -149,35 +149,37 @@ function style(dark) {
       { id: 'area-hit-w', type: 'fill', source: 'world', maxzoom: CELL_ZOOM + 0.5, paint: { 'fill-color': '#000', 'fill-opacity': 0 } },
       { id: 'area-hit-d', type: 'fill', source: 'detail', minzoom: CELL_ZOOM, filter: ['!', ['has', 'b']], paint: { 'fill-color': '#000', 'fill-opacity': 0 } },
       { id: 'area-sel-fill', type: 'fill', source: 'detail', minzoom: CELL_ZOOM, filter: ['==', ['get', 'id'], ''],
-        paint: { 'fill-color': c.sel, 'fill-opacity': ['interpolate', ['linear'], ['zoom'], 7, 0.12, 13, 0.04] } },
-      { id: 'area-sel-fill-w', type: 'fill', source: 'world', maxzoom: CELL_ZOOM + 0.5, filter: ['==', ['get', 'id'], ''], paint: { 'fill-color': c.sel, 'fill-opacity': 0.18 } },
+        paint: { 'fill-color': '#fff4dc', 'fill-opacity': ['interpolate', ['linear'], ['zoom'], 7, 0.26, 13, 0.14] } },
+      { id: 'area-sel-fill-w', type: 'fill', source: 'world', maxzoom: CELL_ZOOM + 0.5, filter: ['==', ['get', 'id'], ''], paint: { 'fill-color': '#fff4dc', 'fill-opacity': 0.26 } },
       // borders: hairlines whose weight and brightness carry the hierarchy (appellation, sub-region, climat), a faint
       // shadow for the bright imagery instead of a heavy casing, round joins so parcel-built outlines read as one line
-      { id: 'area-line-w', type: 'line', source: 'world', minzoom: 3.5, maxzoom: CELL_ZOOM + 0.5, layout: { 'line-join': 'round', 'line-cap': 'round' }, 
-        paint: { 'line-color': c.line, 'line-width': ['interpolate', ['linear'], ['zoom'], 4, 0.35, 7, ['match', ['get', 'd'], 0, 0.9, 0.6]],
-          'line-opacity': levelOpacity(0.8, 3) } },
+      { id: 'area-line-w', type: 'line', source: 'world', minzoom: 5.6, maxzoom: CELL_ZOOM + 0.5, layout: { 'line-join': 'round', 'line-cap': 'butt' },
+        paint: { 'line-color': c.line, 'line-width': 0.6, 'line-dasharray': ['match', ['get', 't'], 'a', ['literal', [0.6, 2.2]], 'm', ['literal', [3, 2]], ['literal', [1, 0]]], 'line-opacity': 0.35 } },
       { id: 'area-casing', type: 'line', source: 'detail', minzoom: CELL_ZOOM, filter: ['all', ['has', 'b'], ['<=', ['get', 'd'], 1]], layout: { 'line-join': 'round', 'line-cap': 'round' }, 
         paint: { 'line-color': c.casing, 'line-width': ['interpolate', ['linear'], ['zoom'], 7, 1.8, 14, 3.2], 'line-blur': 1.6,
           'line-opacity': levelOpacity(0.3, CELL_ZOOM) } },
       { id: 'area-line', type: 'line', source: 'detail', minzoom: CELL_ZOOM, filter: ['has', 'b'], layout: { 'line-join': 'round', 'line-cap': 'round' }, 
         // solid tones, not transparency: where several appellations share a border the lines would stack into a thick one
-        paint: { 'line-color': ['match', ['get', 'd'], 0, c.l0, 1, c.l1, c.l2],
-          'line-width': ['interpolate', ['exponential', 1.4], ['zoom'], 7, ['match', ['get', 'd'], 0, 0.9, 1, 0.6, 0.45], 14, ['match', ['get', 'd'], 0, 1.35, 1, 1, 0.75]],
-          'line-opacity': levelOpacity(1, CELL_ZOOM) } },
+        paint: { 'line-color': c.line, 'line-dasharray': ['match', ['get', 't'], 'a', ['literal', [0.6, 2.2]], 'm', ['literal', [3, 2]], ['literal', [1, 0]]],
+          'line-width': ['interpolate', ['exponential', 1.4], ['zoom'], 7, 0.5, 14, 0.8],
+          'line-opacity': ['interpolate', ['linear'], ['zoom'], 7, 0.18, 12, 0.3] } },
       { id: 'area-hover', type: 'line', source: 'detail', minzoom: CELL_ZOOM, filter: ['all', ['has', 'b'], ['==', ['get', 'id'], '']], layout: { 'line-join': 'round', 'line-cap': 'round' }, 
         paint: { 'line-color': '#ffffff', 'line-width': ['interpolate', ['linear'], ['zoom'], 7, 1.2, 14, 2] } },
       { id: 'area-sel-glow', type: 'line', source: 'detail', minzoom: CELL_ZOOM, filter: ['all', ['has', 'b'], ['==', ['get', 'id'], '']], layout: { 'line-join': 'round', 'line-cap': 'round' }, 
-        paint: { 'line-color': c.sel, 'line-width': ['interpolate', ['linear'], ['zoom'], 7, 5, 14, 9], 'line-blur': ['interpolate', ['linear'], ['zoom'], 7, 4, 14, 7], 'line-opacity': 0.38 } },
+        paint: { 'line-color': c.sel, 'line-width': 1, 'line-opacity': 0 } },
       // the open area's border: a dark casing under a brighter, wider gold line, so it reads over pale chalk (Champagne),
       // dry hills (Napa) and dark forest alike
       { id: 'area-sel-case', type: 'line', source: 'detail', minzoom: CELL_ZOOM, filter: ['all', ['has', 'b'], ['==', ['get', 'id'], '']], layout: { 'line-join': 'round', 'line-cap': 'round' },
-        paint: { 'line-color': 'rgba(12,9,5,0.55)', 'line-width': ['interpolate', ['exponential', 1.4], ['zoom'], 7, 4, 14, 5.5] } },
+        paint: { 'line-color': 'rgba(12,9,5,0.5)', 'line-width': ['interpolate', ['exponential', 1.4], ['zoom'], 7, 3.4, 14, 4.6] } },
       { id: 'area-sel', type: 'line', source: 'detail', minzoom: CELL_ZOOM, filter: ['all', ['has', 'b'], ['==', ['get', 'id'], '']], layout: { 'line-join': 'round', 'line-cap': 'round' },
-        paint: { 'line-color': c.sel, 'line-width': ['interpolate', ['exponential', 1.4], ['zoom'], 7, 2.2, 14, 3.2] } },
-      { id: 'area-sel-w', type: 'line', source: 'world', maxzoom: CELL_ZOOM + 0.5, filter: ['==', ['get', 'id'], ''], layout: { 'line-join': 'round', 'line-cap': 'round' }, paint: { 'line-color': c.sel, 'line-width': 2.4 } },
+        paint: { 'line-color': c.l0, 'line-dasharray': ['match', ['get', 't'], 'a', ['literal', [0.6, 2.2]], 'm', ['literal', [3, 2]], ['literal', [1, 0]]], 'line-width': ['interpolate', ['exponential', 1.4], ['zoom'], 7, 1.8, 14, 2.6] } },
+      { id: 'area-sel-w', type: 'line', source: 'world', minzoom: 5.6, maxzoom: CELL_ZOOM + 0.5, filter: ['==', ['get', 'id'], ''], layout: { 'line-join': 'round', 'line-cap': 'butt' }, paint: { 'line-color': c.l0, 'line-width': 1.8, 'line-dasharray': ['match', ['get', 't'], 'a', ['literal', [0.6, 2.2]], 'm', ['literal', [3, 2]], ['literal', [1, 0]]] } },
       { id: 'area-kid', type: 'line', source: 'detail', minzoom: CELL_ZOOM, filter: ['all', ['has', 'b'], ['in', ['get', 'id'], ['literal', []]]], layout: { 'line-join': 'round', 'line-cap': 'round' }, 
         // white, not the selection's gold: in gold the sub-regions vanished inside the open area's own border (review, v10.55)
-        paint: { 'line-color': '#ffffff', 'line-width': ['interpolate', ['exponential', 1.4], ['zoom'], 6, 1.1, 14, 2.2], 'line-opacity': 0.95 } },
+        paint: { 'line-color': '#ffffff', 'line-width': ['interpolate', ['exponential', 1.4], ['zoom'], 6, 0.8, 14, 1.4], 'line-opacity': 0.7, 'line-dasharray': ['literal', [2, 2]] } },
+      // the sea and inland water painted over the borders, so no outline runs across a bay, a caldera or an estuary
+      { id: 'sea-mask', type: 'fill', source: 'ofm', 'source-layer': 'water', minzoom: 5.6, filter: ['in', ['get', 'class'], ['literal', ['ocean', 'lake', 'river']]],
+        layout: { visibility: 'none' }, paint: { 'fill-color': ['match', ['get', 'class'], 'ocean', dark ? '#0b2036' : '#123456', dark ? '#2d5f86' : '#5b8fb8'], 'fill-antialias': true } },
       { id: 'towns', type: 'symbol', source: 'ofm', 'source-layer': 'place', minzoom: 8,
         filter: ['in', ['get', 'class'], ['literal', ['city', 'town', 'village']]],
         layout: { 'text-field': nameEn, 'text-font': FONT, 'text-size': ['interpolate', ['linear'], ['zoom'], 8, 11, 14, 14], 'text-max-width': 8,
@@ -264,9 +266,17 @@ export function setFilter(ids, tops) {
 // v10.51 border declutter (review: France's 1,356 outlines drawn at once read as spaghetti). By default the map draws the
 // country outline and the open area's own border only; the outlines of every other appellation and of the open
 // area's sub-regions appear only with the Sub-regions switch (Expert)
+// Phase 5 (review: "I do not like the borders"): Beginner shows the open area's pin only; Expert has one Borders switch,
+// off by default. On: a soft fill, the open area's outline drawn last and strongest, neighbours as faint lines with no
+// casing, sub-regions dashed, every line styled by how the boundary was drawn (solid legal, dashed delimited from
+// municipalities, dotted estimated), and the sea painted over them all.
 let subOn = false;
-const SUB = ['area-line-w', 'area-casing', 'area-line', 'area-kid'];
-function applyBorders() { for (const id of SUB) if (map?.getLayer(id)) map.setLayoutProperty(id, 'visibility', subOn ? 'visible' : 'none'); }
+const SUB = ['area-line-w', 'area-line', 'area-kid', 'area-sel-fill', 'area-sel-fill-w', 'area-sel-case', 'area-sel', 'area-sel-w', 'area-hover', 'sea-mask'];
+function applyBorders() {
+  for (const id of SUB) if (map?.getLayer(id)) map.setLayoutProperty(id, 'visibility', subOn ? 'visible' : 'none');
+  for (const id of ['area-casing', 'area-sel-glow']) if (map?.getLayer(id)) map.setLayoutProperty(id, 'visibility', 'none');
+  const lg = document.getElementById('border-legend'); if (lg) lg.hidden = !subOn;
+}
 export function setSubBorders(on) { subOn = !!on; applyBorders(); }
 export const subBorders = () => subOn;
 
@@ -283,7 +293,7 @@ function applySelection() {
   map.setFilter('area-sel-w', ['==', ['get', 'id'], id]);
   map.setFilter('area-sel-fill-w', ['==', ['get', 'id'], id]);
   map.setFilter('area-kid', ['all', ['has', 'b'], ['in', ['get', 'id'], ['literal', sel.kids]]]);
-  map.setFilter('country-sel', ['==', ['get', 'iso'], sel.country || '']);
+  map.setFilter('country-sel', ['==', ['get', 'iso'], sel.id ? '' : sel.country || '']); // only on a country page: its coarse outline cut across the sea at area zoom (review)
 }
 
 /** The area under a tap: a name first, then the most specific outline whose name would already show at this zoom
@@ -407,6 +417,14 @@ export function init(el, opts) {
     canvasContextAttributes: { antialias: true }, maxTileCacheZoomLevels: 6, localIdeographFontFamily: 'sans-serif',
   });
   map.touchZoomRotate.enableRotation();
+  // Phase 5 (audit: "home scroll ends on Antarctica"): no wine grows south of about 46° S, so at world scale a drag or
+  // scroll that leaves the globe looking at the pole eases back to the southern wine belt
+  map.on('moveend', e => {
+    if (!e.originalEvent || map.getZoom() > 4) return;
+    const c = map.getCenter();
+    if (c.lat < -38) map.easeTo({ center: [c.lng, -30], duration: 500 });
+    else if (c.lat > 62) map.easeTo({ center: [c.lng, 52], duration: 500 });
+  });
   map.on('pitchend', () => { if (map.getLayer('ign-photo')) photos(); });
   // a compass: shows which way north is whenever the map is turned or tilted; a tap turns it back to north
   map.addControl(new maplibregl.NavigationControl({ showZoom: false, showCompass: true, visualizePitch: false }), 'bottom-right');
