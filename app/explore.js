@@ -135,7 +135,9 @@ export async function filterSheet() {
 /** Wire the filter form; onChange re-renders the sheet and the globe dots. */
 export function bindFilter(root, grapes, onChange, facets = {}) {
   const form = root.querySelector('#filters'); if (!form) return;
-  const sel = (id, key) => form.querySelector(id).addEventListener('change', e => { filter[key] = e.target.value || null; onChange(); });
+  // both 'input' and 'change': some browsers report a choice from the native list with only one of them; applied once
+  const sel = (id, key) => { const el = form.querySelector(id), go = () => { const v = el.value || null; if (filter[key] === v) return; filter[key] = v; onChange(); };
+    el.addEventListener('input', go); el.addEventListener('change', go); };
   sel('#f-style', 'style'); sel('#f-country', 'country'); sel('#f-food', 'food'); sel('#f-price', 'price');
   sel('#f-skin', 'skin'); sel('#f-cat', 'cat'); sel('#f-lvl', 'lvl'); sel('#f-world', 'world'); sel('#f-soil', 'soil');
   // grape: suggestions as you type; a name only applies when it is a real grape, and while a name is half-typed the
@@ -254,7 +256,9 @@ export async function compareSheet(ids) {
   const shown = rows.filter(([, fn]) => R.some(x => fn(x) !== '—')).map(([t, fn, b]) => [t, x => { const v = fn(x); return v === '—' ? why(t) : v; }, b]);
   // shared grapes: a quick sommelier cue for substitution
   const shared = R.every(x => x.f.g) ? R.map(x => new Set(x.f.g)).reduce((a, b) => new Set([...a].filter(v => b.has(v)))) : new Set();
-  return `<h1>Compare</h1><p><button type="button" class="link" data-uncompare="*">Clear all</button></p>
+  return `<h1>Compare</h1>
+  <div class="cmp-chips" role="group" aria-label="Regions in this comparison">${R.map((x, i) => `<button type="button" class="chip sm" data-uncompare="${esc(x.id)}" aria-label="Remove ${esc(rname(x.r))} from compare"><b>${i + 1}</b> ${esc(rname(x.r))} <span aria-hidden="true">✕</span></button>`).join('')}
+    <button type="button" class="chip sm" data-uncompare="*">Clear all</button></div>
   <div class="cmp-wrap"><table class="cmp"><caption class="sr-only">Comparison of ${R.length} regions</caption>
     <thead><tr><th scope="col"></th>${R.map(x => `<th scope="col"><a href="#/r/${esc(x.id)}">${esc(rname(x.r))}</a>
       ${rm(x)}</th>`).join('')}</tr></thead>

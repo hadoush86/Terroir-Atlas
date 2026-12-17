@@ -705,7 +705,8 @@ sheetBody.addEventListener('click', e => {
   const b = e.target.closest('[data-go]'); if (b) location.hash = b.dataset.go;
 });
 const syncFavBadge = () => { $('#fav-badge').hidden = !Fav.list().length; };
-Fav.onChange(syncFavBadge); syncFavBadge();
+const syncMarks = () => M.setMarks({ favs: Fav.list().filter(f => f.k === 'r').map(f => f.id), cmp: X.compareList() });
+Fav.onChange(syncFavBadge); syncFavBadge(); Fav.onChange(syncMarks); syncMarks();
 $('#btn-fav').addEventListener('click', () => { location.hash = location.hash === '#/fav' ? '#/' : '#/fav'; });
 const sheet = $('#sheet');
 new ResizeObserver(() => frameVisible()).observe(sheet);
@@ -901,10 +902,10 @@ sheetBody.addEventListener('input', e => {
 });
 sheetBody.addEventListener('click', e => {
   const c = e.target.closest('[data-compare]');
-  if (c) { X.toggleCompare(c.dataset.compare); const keep = c.parentElement.querySelector('[data-save-offline]')?.outerHTML || '';
+  if (c) { X.toggleCompare(c.dataset.compare); syncMarks(); const keep = c.parentElement.querySelector('[data-save-offline]')?.outerHTML || '';
     c.parentElement.outerHTML = compareBtn(c.dataset.compare, keep); return; }
   const u = e.target.closest('[data-uncompare]');
-  if (u) { X.toggleCompare(u.dataset.uncompare); route(); }
+  if (u) { X.toggleCompare(u.dataset.uncompare); syncMarks(); route(); }
 });
 async function renderFilter() {
   const { facets, grapes } = await X.loadFacets();

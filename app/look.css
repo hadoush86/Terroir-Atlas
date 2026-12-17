@@ -588,3 +588,29 @@ table.cmp .na { color: var(--muted); font-size: .92em; }
 /* 44-point targets for the last small links (review): Compare's clear-all and column names, source links in lists */
 #sheet-body button.link[data-uncompare], table.cmp thead a, #sheet-body ul.src a, #sheet-body .srcs a { display: inline-flex; align-items: center; min-height: 44px; }
 table.cmp thead th { vertical-align: top; }
+
+/* ---- v10.49: pins with meaning (review), never dots ---- */
+.mk { pointer-events: none; }
+.mk-sel { width: 28px; height: 38px; filter: drop-shadow(0 2px 3px rgba(0, 0, 0, .45)); }
+.mk-sel svg { display: block; }
+.mk-sel span { position: absolute; left: 32px; top: 2px; white-space: nowrap; padding: 4px 10px; border-radius: 999px;
+  font: 600 13px/1.2 var(--sans); color: #1c1c1e; background: rgba(255, 255, 255, .94); box-shadow: 0 1px 4px rgba(0, 0, 0, .3); }
+/* favourite and compare marks open their area: a 44-point target around a 26-point disc */
+.mk-fav, .mk-cmp { pointer-events: auto; width: 44px; height: 44px; display: grid; place-items: center; text-decoration: none; cursor: pointer; }
+.mk-fav::before, .mk-cmp::before { content: ""; position: absolute; width: 26px; height: 26px; border-radius: 50%;
+  background: #1c1c1e; box-shadow: 0 0 0 2px #fff, 0 2px 5px rgba(0, 0, 0, .45); }
+.mk-fav svg, .mk-cmp b { position: relative; }
+.mk-cmp b { font: 700 13px/1 var(--sans); color: #fff; }
+.cmp-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 6px 0 14px; }
+.cmp-chips .chip b { display: inline-grid; place-items: center; width: 20px; height: 20px; margin-right: 4px; border-radius: 50%; background: var(--text); color: var(--bg); font-size: 11.5px; }
+/* contrast (review): over the whole-globe view the title sits on a frosted card, dark letters in Light, light in Dark,
+ * so it reads over the pale sky and the globe alike */
+:root body.map-far #hero, :root[data-theme] body.map-far #hero { padding: 10px 14px 10px; margin: -10px 0 0 -14px; border-radius: 18px;
+  background: color-mix(in srgb, var(--bg) 72%, transparent); -webkit-backdrop-filter: blur(18px) saturate(1.3); backdrop-filter: blur(18px) saturate(1.3);
+  --ink-hero: var(--text); --ink-dim: var(--text); --hero-shadow: none; }
+:root body.map-far #hero .ttl, :root body.map-far #hero .eb, :root body.map-far #hero .sub, :root body.map-far #hero .lt { text-shadow: none; color: var(--text); }
+#sheet .src { font-size: 12.5px; }
+.legend .row span .src { font-size: 12px; }
+/* 44-point targets: Winkler class buttons and the range sliders */
+#sheet .chip.sm { min-width: 44px; justify-content: center; }
+#sheet input[type="range"] { min-height: 44px; }
