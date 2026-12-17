@@ -536,6 +536,7 @@ function updateLegend() {
   $('#legend').hidden = false;
 }
 $('#toolbar').addEventListener('click', e => {
+  if (e.target.closest('#btn-sub')) { const on = !M.subBorders(); M.setSubBorders(on); $('#btn-sub').setAttribute('aria-pressed', String(on)); return; }
   const t = e.target.closest('[data-tool]');
   if (t && state.tile) { state.tool === 'profile' ? endProfile() : startProfile(); return; }
   const b = e.target.closest('[data-layer]'); if (!b || !state.tile) return;
@@ -730,6 +731,7 @@ $('#mode').addEventListener('click', e => {
 });
 function setMode(m) {
   app.classList.toggle('mode-expert', m === 'expert');
+  if (m !== 'expert' && M.subBorders?.()) { M.setSubBorders(false); $('#btn-sub')?.setAttribute('aria-pressed', 'false'); } // Beginner: one clean border
   document.querySelectorAll('#mode [data-mode]').forEach(x => x.setAttribute('aria-checked', String(x.dataset.mode === m)));
   try { localStorage.setItem('ta-mode', m); } catch {}
 }
@@ -802,7 +804,7 @@ async function runSearch() {
   const KIND = { country: 'Country', region: 'Wine area', grape: 'Grape', style: 'Wine style', page: 'Page' };
   results.innerHTML = current.map((r, i) => `<li role="option" id="opt-${i}" aria-selected="false" data-i="${i}">
       <span class="k">${KIND[r.k] || r.k}${r.why ? ` · <span class="why">${esc(r.why)}</span>` : ''}</span><span class="t">${esc(r.t)}</span><span class="s">${esc(r.s)}</span></li>`).join('')
-    || (q.value.trim().length > 1 ? '<li role="option" aria-disabled="true"><span class="s">No match</span></li>' : '');
+    || (q.value.trim().length > 1 ? '<li role="option" aria-disabled="true"><span class="s">No match for “${esc(q.value.trim())}”. Check the spelling, or try a region, village or grape.</span></li>' : '');
   results.hidden = !results.innerHTML; q.setAttribute('aria-expanded', String(!results.hidden));
 }
 function clearSearch() {
@@ -907,8 +909,11 @@ sheetBody.addEventListener('click', e => {
   const u = e.target.closest('[data-uncompare]');
   if (u) { X.toggleCompare(u.dataset.uncompare); syncMarks(); route(); }
 });
-async function renderFilter() {
+let filterSeq = 0;
+async function renderFilter(opt = {}) {
+  const seq = ++filterSeq; // only the newest update may touch the page: an older one finishing late put a stale value back
   const { facets, grapes } = await X.loadFacets();
+  if (seq !== filterSeq) return;
   const n = X.activeCount();
   filterIds = n ? X.match(facets).ids : null;
   M.setFilter(filterIds);
@@ -921,10 +926,11 @@ async function renderFilter() {
   const live = sheetBody.querySelector('#filters');
   if (live) {
     const t = document.createElement('div'); t.innerHTML = await X.filterSheet();
-    if (location.hash !== '#/f' || !sheetBody.contains(live)) return;
+    if (seq !== filterSeq || location.hash !== '#/f' || !sheetBody.contains(live)) return;
     for (const id of ['#f-count', '#f-results']) { const a = sheetBody.querySelector(id), b = t.querySelector(id); if (a && b) a.replaceWith(b); }
     for (const b of t.querySelectorAll('#filters select, #filters input')) {
-      const a = live.querySelector('#' + CSS.escape(b.id)); if (!a || a === document.activeElement) continue;
+      // a list the user just chose from keeps the user's choice: only Clear all writes the controls back
+      const a = live.querySelector('#' + CSS.escape(b.id)); if (!a || (!opt.reset && (b.tagName === 'SELECT' || a === document.activeElement))) continue;
       const v = b.tagName === 'SELECT' ? (b.querySelector('option[selected]')?.value ?? '') : b.getAttribute('value') ?? '';
       if (a.value !== v) a.value = v;
     }

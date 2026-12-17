@@ -106,8 +106,7 @@ export async function filterSheet() {
     <label>Wine style <select id="f-style">${opts(styles.map(([k, n]) => [k, `${n} (${fmt(vals('st').find(v => v[0] === k)?.[1] || 0)})`]), filter.style)}</select></label>
     <label>Country <select id="f-country">${opts(vals('c').map(([v, n]) => [v, `${cn[v] || v} (${n})`]).sort((a, b) => a[1].localeCompare(b[1])), filter.country)}</select></label>
     <label>Goes with (typical) <select id="f-food">${opts(Object.entries(foodTags).map(([k, t]) => [k, `${t} (${vals('fd').find(v => v[0] === k)?.[1] || 0})`]), filter.food)}</select></label>
-    <label>Price tier (typical) <select id="f-price">${opts(vals('pr').map(([v, n]) => [v, `${v} (${n})`]), filter.price)}</select></label>
-    <p class="note">Goes with and price tier cover ${fmt(Object.values(facets).filter(x => x.fd || x.pr).length)} regions so far.</p>
+    <p class="note">Goes with covers ${fmt(Object.values(facets).filter(x => x.fd).length)} regions so far.</p>
     <label>Permitted grape skin colour <select id="f-skin">${opts([['white', 'White (blanc)'], ['black', 'Black (noir)'], ['grey/pink', 'Grey or pink (gris, rose)']], filter.skin)}</select></label>
     <label>Product category (EU) <select id="f-cat">${opts(vals('cat').map(([v, n]) => [v, `${v} (${n})`]), filter.cat)}</select></label>
     <label>Classification <select id="f-lvl">${opts(vals('lvl').map(([v, n]) => [v, `${v} (${n})`]), filter.lvl)}</select></label>
@@ -138,7 +137,7 @@ export function bindFilter(root, grapes, onChange, facets = {}) {
   // both 'input' and 'change': some browsers report a choice from the native list with only one of them; applied once
   const sel = (id, key) => { const el = form.querySelector(id), go = () => { const v = el.value || null; if (filter[key] === v) return; filter[key] = v; onChange(); };
     el.addEventListener('input', go); el.addEventListener('change', go); };
-  sel('#f-style', 'style'); sel('#f-country', 'country'); sel('#f-food', 'food'); sel('#f-price', 'price');
+  sel('#f-style', 'style'); sel('#f-country', 'country'); sel('#f-food', 'food');
   sel('#f-skin', 'skin'); sel('#f-cat', 'cat'); sel('#f-lvl', 'lvl'); sel('#f-world', 'world'); sel('#f-soil', 'soil');
   // grape: suggestions as you type; a name only applies when it is a real grape, and while a name is half-typed the
   // old results are hidden with a plain hint, never silently replaced by all regions
@@ -188,7 +187,7 @@ export function bindFilter(root, grapes, onChange, facets = {}) {
     const v = b.dataset.band.split(',').map(Number);
     filter.gdd = filter.gdd && filter.gdd[0] === v[0] && filter.gdd[1] === v[1] ? null : v; onChange();
   }));
-  form.querySelector('#f-reset').addEventListener('click', () => { resetFilter(); onChange(); });
+  form.querySelector('#f-reset').addEventListener('click', () => { resetFilter(); onChange({ reset: true }); });
 }
 
 // ---------------------------------------------------------------- compare
@@ -229,7 +228,7 @@ export async function compareSheet(ids) {
   const typical = [
     ['Main wine (typical)', x => x.cu?.wine ? esc(x.cu.wine) : '—', 1], ['Main grapes (typical)', planted, 1],
     ['Style (typical)', cu('style'), 1], ['Taste (typical)', cu('taste'), 1], ['Serve at (typical)', cu('temp'), 1],
-    ['Keeps (typical)', cu('age'), 1], ['Food (typical)', cu('food'), 1], ['Price (typical)', cu('price'), 1],
+    ['Keeps (typical)', cu('age'), 1], ['Food (typical)', cu('food'), 1],
     ['The area (typical)', cu('area'), 0],
   ].filter(([, fn]) => R.some(x => fn(x) !== '—'));
   const rows = [

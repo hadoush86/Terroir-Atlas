@@ -615,3 +615,6 @@ table.cmp thead th { vertical-align: top; }
 #sheet .chip.sm { min-width: 44px; justify-content: center; }
 #sheet input[type="range"] { min-height: 44px; }
 .mk-sel.left span { left: auto; right: 32px; }
+/* v10.51: the Sub-regions border switch is an Expert tool, on the map view only */
+#btn-sub { display: none; }
+#app.mode-expert #toolbar.map #btn-sub { display: inline-flex; }

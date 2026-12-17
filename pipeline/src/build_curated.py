@@ -202,6 +202,9 @@ if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     for f in OUT.glob('*.json'):
         f.unlink()
+    # owner decision, 17 Dec 2026: no prices anywhere in the app (the owner has no price information to stand behind)
+    for c in C.values():
+        c.pop('price', None)
     for rid, c in C.items():
         assert (ROOT / f'data/regions/{rid}.json').exists(), rid
         for t in c.get('try', []):
@@ -209,7 +212,7 @@ if __name__ == '__main__':
         c = {'id': rid, 'kind': 'typical', 'checked': ACC, **c}
         (OUT / f'{rid}.json').write_text(json.dumps(c, ensure_ascii=False, indent=1))
     (ROOT / 'data/web/curated.json').write_text(json.dumps(sorted(C)))
-    # small index for the filter page: food tags and price tier per covered region
+    # small index for the filter page: food tags per covered region
     (ROOT / 'data/web/curated_facets.json').write_text(json.dumps({'food_tags': FOOD_TAGS, 'regions': {
-        rid: {k: v for k, v in (('fd', c.get('foods')), ('pr', (c.get('price') or {}).get('tier'))) if v} for rid, c in C.items()}}, ensure_ascii=False))
+        rid: {k: v for k, v in (('fd', c.get('foods')),) if v} for rid, c in C.items()}}, ensure_ascii=False))
     print(f'{len(C)} curated regions written')

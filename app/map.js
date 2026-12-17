@@ -77,6 +77,7 @@ function style(dark) {
       // One seamless cloud-free mosaic: the 2016 EOX picture has light scene stripes over China and India at globe
       // size, and its tiles loading in turn showed as black slices
       // drawn at tileSize 128 so each view uses tiles one step finer than 256 would pick
+      marks: { type: 'geojson', data: { type: 'FeatureCollection', features: [] } },
       earth: { type: 'raster', tiles: [EARTH], tileSize: 128, maxzoom: 4, attribution: CREDIT.earth },
       // the four whole-world tiles alone: every one of them is on screen at globe zoom, so they are always loaded and
       // the far side is already there when the globe turns
@@ -199,6 +200,13 @@ function style(dark) {
           'text-letter-spacing': 0.18, 'text-max-width': 7 },
         paint: { 'text-color': 'rgba(255,252,246,0.92)', 'text-halo-color': 'rgba(10,8,6,0.9)', 'text-halo-width': 1.6,
           'text-opacity': ['interpolate', ['linear'], ['zoom'], 5.5, 1, 6.5, 0] } },
+      // pins: drawn last, so every other name gives way to a pin and to the open area's name instead of sitting under it
+      { id: 'marks', type: 'symbol', source: 'marks',
+        layout: { 'icon-image': ['get', 'img'], 'icon-anchor': ['case', ['==', ['get', 's'], 1], 'bottom', 'center'],
+          'icon-allow-overlap': true, 'icon-padding': 4, 'symbol-sort-key': ['-', 0, ['get', 's']],
+          'text-field': ['get', 'n'], 'text-font': FONT_B, 'text-size': 14, 'text-max-width': 10, 'text-allow-overlap': true,
+          'text-variable-anchor-offset': ['literal', ['left', [1.3, -1.6], 'right', [-1.3, -1.6]]] },
+        paint: { 'text-color': '#1e1b18', 'text-halo-color': '#fffaf2', 'text-halo-width': 2.4 } },
     ],
   };
 }
@@ -238,8 +246,18 @@ export function setFilter(ids) {
   if (map?.getLayer('area-only-w')) map.setFilter('area-only-w', pinFilter());
 }
 
+// v10.51 border declutter (review: France's 1,356 outlines drawn at once read as spaghetti). By default the map draws the
+// country outline and the open area's own border only; the outlines of every other appellation and of the open
+// area's sub-regions appear only with the Sub-regions switch (Expert)
+let subOn = false;
+const SUB = ['area-line-w', 'area-casing', 'area-line', 'area-kid'];
+function applyBorders() { for (const id of SUB) if (map?.getLayer(id)) map.setLayoutProperty(id, 'visibility', subOn ? 'visible' : 'none'); }
+export function setSubBorders(on) { subOn = !!on; applyBorders(); }
+export const subBorders = () => subOn;
+
 function applySelection() {
   if (!map?.getLayer('area-sel')) return; // (isStyleLoaded() also waits for every source, so it said no for seconds)
+  applyBorders();
   for (let z = 3; z <= 13; z++) map.setFilter(`area-name-${z}`, bandFilter(z));
   const id = sel.id || '';
   map.setFilter('area-name-all', sel.labelAll?.length ? ['in', ['get', 'id'], ['literal', sel.labelAll]] : ['==', ['get', 'id'], '\u0000']);
@@ -258,6 +276,8 @@ function applySelection() {
 function pick(pt) {
   const z = map.getZoom();
   const box = [[pt.x - 8, pt.y - 8], [pt.x + 8, pt.y + 8]];
+  const pin = map.getLayer('marks') && map.queryRenderedFeatures([[pt.x - 14, pt.y - 14], [pt.x + 14, pt.y + 14]], { layers: ['marks'] })[0];
+  if (pin) return { kind: 'region', id: pin.properties.id };
   const names = map.queryRenderedFeatures(box, { layers: map.getStyle().layers.filter(l => l.id.startsWith('area-name-')).map(l => l.id) });
   if (names.length) return { kind: 'region', id: names[0].properties.id };
   const cn = map.queryRenderedFeatures(box, { layers: ['country-name'] })[0];
@@ -278,35 +298,51 @@ const labelZ = new Map();
 // ---------------------------------------------------------------- pins with meaning (review): never dots
 // the open area: one teardrop pin with its name; favourites: a star; compare: numbered 1, 2, 3
 const pts = new Map(); // area id -> [[lon, lat], name]
-let marks = [], favIds = [], cmpIds = [];
-const PIN = '<svg viewBox="0 0 28 38" width="28" height="38" aria-hidden="true"><path d="M14 36.5C14 36.5 2.5 22 2.5 13.5a11.5 11.5 0 0 1 23 0C25.5 22 14 36.5 14 36.5z" fill="#7d2440" stroke="#fff" stroke-width="2"/><circle cx="14" cy="13.5" r="4.2" fill="#fff"/></svg>';
-const STAR = '<svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M12 3.2l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.8l-5.4 2.9 1.2-6-4.5-4.2 6.1-.7z" fill="#fff"/></svg>';
-export function setMarks({ favs = favIds, cmp = cmpIds } = {}) { favIds = favs; cmpIds = cmp; drawMarks(); }
-function drawMarks() {
-  if (!map || !window.maplibregl || !pts.size) return;
-  marks.forEach(m => m.remove()); marks = [];
-  const add = (id, html, cls, anchor, offset, label) => {
-    const p = pts.get(id); if (!p) return;
-    const el = document.createElement(label ? 'a' : 'div');
-    el.className = `mk ${cls}`; el.innerHTML = html;
-    if (label) { el.href = `#/r/${id}`; el.setAttribute('aria-label', label); } else el.setAttribute('aria-hidden', 'true');
-    marks.push(new maplibregl.Marker({ element: el, anchor, offset }).setLngLat(p[0]).addTo(map));
-  };
-  cmpIds.forEach((id, i) => add(id, `<b>${i + 1}</b>`, 'mk-cmp', 'center', id === sel.id ? [-24, -22] : [0, 0], `Compare ${i + 1}: ${pts.get(id)?.[1] || id}`));
-  favIds.forEach(id => { if (!cmpIds.includes(id)) add(id, STAR, 'mk-fav', 'center', id === sel.id ? [-24, -22] : [0, 0], `Favourite: ${pts.get(id)?.[1] || id}`); });
-  if (sel.id && pts.get(sel.id)) {
-    const nm = pts.get(sel.id)[1].replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
-    add(sel.id, `${PIN}<span>${nm}</span>`, 'mk-sel', 'bottom', [0, 0]);
+let favIds = [], cmpIds = [];
+// v10.51: the pins are drawn by the map itself (one symbol per area), not as page elements laid over it, so
+//  - a pin on the far side of the globe or outside the view is not drawn (page pins leaked through the globe and over the toolbar)
+//  - the map's own label placement keeps other names out from under a pin instead of drawing them beneath it
+//  - one area that is open, a favourite and in Compare gets ONE pin: the star and the number sit side by side above the
+//    teardrop, never stacked on each other
+const TEAR = 'M14 36.5C14 36.5 2.5 22 2.5 13.5a11.5 11.5 0 0 1 23 0C25.5 22 14 36.5 14 36.5z';
+const STARP = 'M12 3.2l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.8l-5.4 2.9 1.2-6-4.5-4.2 6.1-.7z';
+/** The picture for one combination of roles: 's' open area, 'f' favourite, a digit the compare number. */
+function markImage(key) {
+  const name = 'mk-' + key; if (map.hasImage(name)) return name;
+  const R = 2, D = 24, G = 4, M = 2; // pixel ratio, badge size, gap, margin for the white ring (CSS px)
+  const badges = [...key.replace('s', '')];
+  const bw = badges.length ? badges.length * D + (badges.length - 1) * G : 0, s = key.includes('s');
+  const W = Math.max(s ? 28 : 0, bw) + 2 * M, H = (s ? 38 : 0) + (s && bw ? D + G : bw ? D : 0) + 2 * M;
+  const cv = document.createElement('canvas'); cv.width = W * R; cv.height = H * R;
+  const g = cv.getContext('2d'); g.scale(R, R);
+  let x = (W - bw) / 2;
+  for (const b of badges) {
+    g.beginPath(); g.arc(x + D / 2, M + D / 2, D / 2 - 1, 0, Math.PI * 2);
+    g.fillStyle = b === 'f' ? '#2b2724' : '#1f3a5f'; g.fill(); g.lineWidth = 2; g.strokeStyle = '#fff'; g.stroke();
+    if (b === 'f') { g.save(); g.translate(x + D / 2 - 7.5, M + D / 2 - 7.8); g.scale(0.62, 0.62); g.fillStyle = '#fff'; g.fill(new Path2D(STARP)); g.restore(); }
+    else { g.fillStyle = '#fff'; g.font = '700 13px -apple-system, system-ui, sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(b, x + D / 2, M + D / 2 + 0.5); }
+    x += D + G;
   }
-  sideMarks();
+  if (s) {
+    g.save(); g.translate((W - 28) / 2, H - M - 38); g.fillStyle = '#7d2440'; g.strokeStyle = '#fff'; g.lineWidth = 2;
+    const t = new Path2D(TEAR); g.fill(t); g.stroke(t);
+    g.beginPath(); g.arc(14, 13.5, 4.2, 0, Math.PI * 2); g.fillStyle = '#fff'; g.fill(); g.restore();
+  }
+  map.addImage(name, g.getImageData(0, 0, cv.width, cv.height), { pixelRatio: R });
+  return name;
 }
-// the open area's name sits on the side of its pin that faces the middle of the view, never under the tool rail or panel
-function sideMarks() {
-  const el = document.querySelector('.mk-sel'); if (!el || !map || !sel.id || !pts.get(sel.id)) return;
-  const x = map.project(pts.get(sel.id)[0]).x, pad = map.getPadding?.() || {};
-  const mid = (pad.left || 0) + (map.getContainer().clientWidth - (pad.left || 0) - (pad.right || 0)) / 2;
-  el.classList.toggle('left', x > mid);
+function drawMarks() {
+  const src = map?.getSource('marks'); if (!src || !pts.size) return;
+  const ids = new Set([...cmpIds, ...favIds, ...(sel.id ? [sel.id] : [])]), features = [];
+  for (const id of ids) {
+    const p = pts.get(id); if (!p) continue;
+    const n = cmpIds.indexOf(id), key = (id === sel.id ? 's' : '') + (favIds.includes(id) ? 'f' : '') + (n >= 0 ? String(n + 1) : '');
+    features.push({ type: 'Feature', geometry: { type: 'Point', coordinates: p[0] },
+      properties: { id, img: markImage(key), s: id === sel.id ? 1 : 0, n: id === sel.id ? p[1] : '' } });
+  }
+  src.setData({ type: 'FeatureCollection', features });
 }
+export function setMarks({ favs = favIds, cmp = cmpIds } = {}) { favIds = favs; cmpIds = cmp; drawMarks(); }
 /** Opacity for a border by zoom: shown from just before its name's zoom (z) to 4.5 zooms past it, faded at both ends,
  *  so one level of detail shows at a time (regional outlines from afar, villages, then climats close up). Outlines
  *  built before z existed show at every zoom. */
@@ -335,7 +371,6 @@ export function init(el, opts) {
   });
   map.touchZoomRotate.enableRotation();
   map.on('pitchend', () => { if (map.getLayer('ign-photo')) photos(); });
-  map.on('moveend', sideMarks);
   // a compass: shows which way north is whenever the map is turned or tilted; a tap turns it back to north
   map.addControl(new maplibregl.NavigationControl({ showZoom: false, showCompass: true, visualizePitch: false }), 'bottom-right');
   // the credit stays folded to its (i) button (open, it covered the bottom of the map on phones): MapLibre opens it by
@@ -395,6 +430,7 @@ export function setTheme(dark) {
   if (!map) return;
   const keep = map.getSource('detail')?._data;
   map.setStyle(style(dark), { diff: true });
+  map.once('idle', drawMarks); // a new look rebuilds the map's pictures; the pins are drawn again once it settles
   map.once('styledata', () => { if (keep) map.getSource('detail')?.setData(keep); applySaver(); applySelection(); });
 }
 
@@ -516,7 +552,15 @@ function go(cam, ms) {
 export function toWorld(intro) {
   if (!map) return Promise.resolve();
   if (intro && motion()) map.jumpTo({ center: [-48, 18], zoom: 0.9, pitch: 0, bearing: 0 });
-  return go({ center: [12, 38], zoom: innerWidth < 600 ? 1.3 : 1.9, pitch: 0, bearing: 0 }, intro ? 2800 : undefined);
+  syncPad(true);
+  return go({ center: [12, 38], zoom: worldZoom(), pitch: 0, bearing: 0 }, intro ? 2800 : undefined);
+}
+/** The whole globe fits in the part of the map you can see (inside the glass), so no country name at its edge sits under
+ *  the photo strip, the panel or the screen edge. The globe's radius is the world's width / 2π at a zoom. */
+function worldZoom() {
+  const p = map.getPadding(), el = map.getContainer();
+  const d = Math.max(200, Math.min(el.clientWidth - p.left - p.right, el.clientHeight - p.top - p.bottom)) * 0.94;
+  return Math.min(1.9, Math.max(0.5, Math.log2(Math.PI * d / 512)));
 }
 
 function fit(bbox, { pitch = 0, bearing = 0, maxZoom = 12 } = {}) {

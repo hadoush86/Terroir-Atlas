@@ -276,7 +276,7 @@ function glanceBlock(r, c, gn, t, cu) {
 }
 // Owner decision, 16 Dec 2026 (revised): typical serving, food, price and producer guidance is added region by region,
 // only from checked sources (curatedBlock). Areas not yet covered say so.
-const NO_SOMM = '<p class="note">Typical serving, food, price and producer guidance is not yet available for this area.</p>';
+const NO_SOMM = '<p class="note">Typical serving, food and producer guidance is not yet available for this area.</p>';
 const COLOUR_WORD = { red: 'Red', white: 'White', rose: 'Rosé', orange: 'Amber (orange)' };
 /** One wine type as the specification names it: colour, then sweetness or style (e.g. "Red, naturally semi-sweet"). */
 const typeLabel = t => (COLOUR_WORD[t.colour] || t.colour || '') + (t.sweetness ? ', ' + t.sweetness : '');
@@ -367,7 +367,8 @@ function keyRules(r) {
 function contentBlocks(r, opt = {}) {
   const out = [];
   const off = opt.official !== false, somm = opt.somm !== false;
-  const so = r.soil, cl = r.climate, tp = r.topography, hi = r.history, hl = r.highlights, sm = r.sommelier, ru = r.styles?.rules;
+  const lite = !!opt.lite; // Beginner: no soil, climate or terrain tables (Expert has them)
+  const so = lite ? null : r.soil, cl = lite ? null : r.climate, tp = lite ? null : r.topography, hi = r.history, hl = r.highlights, sm = lite ? null : r.sommelier, ru = lite ? null : r.styles?.rules; // Beginner: the story (history, highlights) only
   const ot = r.official_texts;
   if (off && ot?.wine) out.push(`<h2>The wine (official description)</h2>${officialText(ot.wine)}`);
   if (off && ot?.link) out.push(`<h2>Link to the place: history and land (official)</h2>${officialText(ot.link)}`);
@@ -421,7 +422,7 @@ function contentBlocks(r, opt = {}) {
   if (hi) out.push(`<h2>History</h2><p>${esc(hi.text)}</p>${hi.key_dates ? `<ul class="list">${hi.key_dates.map(k => `<li><b>${k.year}</b> ${esc(k.event)}</li>`).join('')}</ul>` : ''}
       ${hi.expert_note ? `<p class="note expert-only">${escN(hi.expert_note)}</p>` : ''}${srcList(hi.sources)}`);
   if (hl) out.push(`<h2>Highlights</h2><p>${(hl.styles || []).map(esc).join('; ')}</p>${hl.note ? `<p class="note">${escN(hl.note)}</p>` : ''}`);
-  if (!out.length) return opt.official === false && (ot?.wine || ot?.link) ? '' : `<h2>The wine and the place</h2>${NO_TEXT}`;
+  if (!out.length) return lite || (opt.official === false && (ot?.wine || ot?.link)) ? '' : `<h2>The wine and the place</h2>${NO_TEXT}`;
   return out.join('');
 }
 
@@ -490,14 +491,14 @@ async function curatedBlock(cu) {
       ${cuRow('Style', cu.style)}${cuRow('Taste', cu.taste)}${cuRow('Oak', cu.oak)}${cuRow('Grapes grown', cu.grapes)}${cuRow('Levels', cu.levels)}
       ${cuRow('The area', cu.area)}${cuRow('Old vines', cu.oldvines)}
       ${cuRow('Serve at', cu.temp)}${cuRow('Glass', cu.glass)}${cuRow('Decanting', cu.decant)}${cuRow('Keeps for', cu.age, cu.age_src)}
-      ${cuRow('With food', cu.food)}${cuRow('Price tier', cu.price)}
+      ${cuRow('With food', cu.food)}
     </dl>
     ${cu.try?.length ? `<h3>If you like this, try</h3><ul class="list">${cu.try.map(t => `<li>${by.get(t.id) ? regionButton(by.get(t.id)) : esc(t.id)}<span class="src">${esc(t.why)}</span></li>`).join('')}</ul>
       <p class="note">Suggested only where the rules of both wines name the same grape or style.</p>` : ''}
-    <h3>Producers by tier</h3>
+    <div class="expert-only"><h3>Producers by tier</h3>
     ${tiers.length ? `<ul class="list tiers">${tiers.map(t => `<li><span class="typ">${esc(t.tier)}</span> <b>${esc(t.name)}</b><br><span class="src">${esc(t.why)} Source: ${srcMini(t.src)}</span></li>`).join('')}</ul>` : ''}
     ${cu.producers?.note ? `<p class="note">${esc(cu.producers.note)}</p>` : ''}
-    <details class="fold"><summary>All sources for this guidance (${all.length})</summary>${srcList(all)}<p class="note">Checked ${esc(cu.checked)}. Summaries are in our own words; figures marked “our division” or “our weighting” are worked out from the published totals.</p></details>
+    </div><details class="fold"><summary>All sources for this guidance (${all.length})</summary>${srcList(all)}<p class="note">Checked ${esc(cu.checked)}. Summaries are in our own words; figures marked “our division” or “our weighting” are worked out from the published totals.</p></details>
   </section>`;
 }
 
@@ -595,13 +596,8 @@ export async function regionSheet(id, meta) {
       ${glanceBlock(r, c, gn, t, cu)}
       ${cb}
       ${tb}
-      ${wb}
-      ${sommBlock(sd, r, gn, { beginner: true })}
-      ${grapeBlock(r, gn)}
-      ${vb}
-      ${contentBlocks(r, { official: false, somm: false })}
-      ${meta && !meta.flat ? `<details class="fold"><summary>Show the data (modelled climate, terrain and soil)</summary>${memberBlocks(id, meta)}</details>` : memberBlocks(id, meta)}
-      ${r.official_texts?.wine || r.official_texts?.link || r.official_texts?.boundary ? `<details class="fold"><summary>Show the official text</summary>${contentBlocks(r, { official: true, only: true })}</details>` : ''}
+      ${contentBlocks(r, { official: false, somm: false, lite: true })}
+      <p class="note">Producers, vintages, soil, climate and the legal texts are under Expert (top of this panel).</p>
     </div>
     <div class="expert-only">
       ${memberBlocks(id, meta)}
@@ -613,8 +609,8 @@ export async function regionSheet(id, meta) {
       ${vb}
       ${contentBlocks(r)}
     </div>
-    <h2>Identity sources</h2>${srcList(r.identity_sources)}
-    ${meta ? srcList(meta.sources) : ''}
+    <div class="expert-only"><h2>Identity sources</h2>${srcList(r.identity_sources)}${meta ? srcList(meta.sources) : ''}</div>
+    <details class="fold beginner-only"><summary>Sources for this page</summary>${srcList(r.identity_sources)}</details>
     ${cl.year_created?.value != null ? `<p class="note">Established: ${cl.year_created.value}.${cl.year_created?.note ? ' ' + escN(cl.year_created.note) : ''}</p>` : ''}
     ${gapsBlock(r.gaps)}`;
 }
@@ -736,7 +732,7 @@ function legendBase(layers, meta, id) {
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v10-50';
+export const APP_VERSION = 'ta-v10-51';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]
@@ -769,7 +765,6 @@ export function aboutHTML(themePref = 'system') {
   <li>Typical grapes: California Grape Acreage Report, USDA National Agricultural Statistics Service (public domain); vineyard area by variety, Instituto Nacional de Vitivinicultura, Argentina (CC BY 4.0); AVA county lists from the UC Davis Library AVA project (CC0).</li>
   <li>Signature grapes on country pages: Eurostat, Main vine varieties by age group (vit_t4), vineyard surveys 2015 and 2020 (CC BY 4.0).</li>
   <li>Pronunciations: Wiktionary (CC BY-SA 4.0), entries Chablis, Champagne, Barolo, Nebbiolo, Marlborough, Mendoza, Napa and Shiraz.</li>
-  <li>Price tier for Napa Valley: California Grape Crush Report 2025, USDA National Agricultural Statistics Service (public domain). For Champagne: published totals of the Comité Champagne.</li>
   <li>Typical serving, food and producer guidance (seven regions): summarised in our own words, with a link on every line, from the regions' wine bodies (Comité Champagne, BIVB, Consorzio di Tutela Barolo Barbaresco Alba Langhe e Dogliani, New Zealand Winegrowers, Wine Marlborough, Wines of Argentina, Barossa Australia, Napa Valley Vintners) and Visit Napa Valley. No text is copied.</li>
   <li>Grapes: VIVC, Vitis International Variety Catalogue (JKI Geilweilerhof).</li>
   <li>Country borders: Natural Earth (public domain); Eurostat GISCO for checks. Names: Wikidata (CC0).</li>
