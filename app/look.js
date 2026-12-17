@@ -95,7 +95,7 @@ stage.appendChild(hero);
 let place = null; // { iso, lon, lat, name } for the clock
 let heroKey = '';
 function eyebrow(parts) {
-  return `<p class="eb"><i></i>${parts.map(([t, h]) => h ? `<a href="${h}" tabindex="-1">${esc(t)}</a>` : `<span>${esc(t)}</span>`).join('<span class="sep">·</span>')}</p>`;
+  return `<p class="eb">${parts.map(([t, h]) => h ? `<a href="${h}" tabindex="-1">${esc(t)}</a>` : `<span>${esc(t)}</span>`).join('<span class="sep">·</span>')}</p>`;
 }
 function sheetTitle() {
   const h = $('#sheet-body h1'); if (!h) return '';
@@ -187,7 +187,7 @@ function item(o) {
   // a landmark photo says which landmark it is in text too (it used to be in the hover tooltip only)
   const alt = o.title && o.title !== o.label ? `Photo: ${o.title.split(': ').slice(1).join(': ')}` : '';
   const img = src ? `<img src="${src}"${fb} alt="${esc(alt)}" loading="lazy" decoding="async">` : `<i class="ph" aria-hidden="true">${esc((o.label || '?').trim()[0] || '?')}</i>`;
-  return `<a href="${o.href}"${o.cur ? ' aria-current="page"' : ''} class="${o.ov ? 'ov' : ''}" title="${esc(o.title || o.label)}">${img}${o.n ? `<i class="n" aria-label="${o.n} area${o.n === 1 ? '' : 's'}">${o.n}</i>` : ''}<span>${esc(o.label)}</span></a>`;
+  return `<a href="${o.href}"${o.cur ? ' aria-current="page"' : ''} class="${o.ov ? 'ov' : ''}" title="${esc(o.title || o.label)}">${img}<span>${esc(o.label)}</span>${o.n ? `<span class="sr-only">, ${o.n} area${o.n === 1 ? '' : 's'}</span>` : ''}</a>`;
 }
 const regItem = (r, cur) => item({ href: `#/r/${r.id}`, src: pic(r), fb: cImg(r.c), label: nameOf(r), cur, n: kidsN(r) || 0, ov: kidsN(r) > 0, title: `${nameOf(r)}, ${lvlName(r.lvl, r.c)}` });
 function renderPlaces(w) {
@@ -505,9 +505,14 @@ applySettings();
     const t = el.getAttribute('aria-label') || el.getAttribute('title'); if (!t || el.textContent.trim()) return;
     cur = el; tip.textContent = t.replace(/, click to reset north$/, ': tap to turn north up'); tip.hidden = false;
     const r = el.getBoundingClientRect(), w = tip.offsetWidth, h = tip.offsetHeight;
-    let x = r.left + r.width / 2 - w / 2, y = r.bottom + 8;
-    if (y + h > innerHeight - 8) y = r.top - h - 8;
-    tip.style.left = `${Math.max(8, Math.min(innerWidth - w - 8, x))}px`; tip.style.top = `${y}px`;
+    // beside the button, on the side away from the open panel; never over the panel itself (review)
+    const pan = [...document.querySelectorAll('#sheet, #side')].filter(p => p.offsetParent && !p.contains(el)).map(p => p.getBoundingClientRect());
+    const cx = r.left + r.width / 2 - w / 2, cy = r.top + r.height / 2 - h / 2;
+    const cand = [[r.left - w - 10, cy], [r.right + 10, cy], [cx, r.bottom + 8], [cx, r.top - h - 8]];
+    const fits = ([x, y]) => x >= 8 && y >= 8 && x + w <= innerWidth - 8 && y + h <= innerHeight - 8
+      && !pan.some(q => x < q.right && x + w > q.left && y < q.bottom && y + h > q.top);
+    const [x, y] = cand.find(fits) || cand[2];
+    tip.style.left = `${Math.max(8, Math.min(innerWidth - w - 8, x))}px`; tip.style.top = `${Math.max(8, Math.min(innerHeight - h - 8, y))}px`;
     el.setAttribute('aria-describedby', 'tip');
   };
   const hide = () => { tip.hidden = true; cur?.removeAttribute('aria-describedby'); cur = null; clearTimeout(lp); };

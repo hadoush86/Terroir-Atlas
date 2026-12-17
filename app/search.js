@@ -31,6 +31,13 @@ function nameScore(k, nq, qt, kt) {
     const dice = 2 * inter / (qt.size + kt.size);
     if (dice >= 0.45) return 30 + 20 * dice;
   }
+  // a typo in the first word of a longer name ("barosa" -> "barossa valley"): matched on that word alone
+  const sp = k.indexOf(' ');
+  if (nq.length >= 4 && sp > 0 && Math.abs(sp - nq.length) <= 2) {
+    const ft = tri(k.slice(0, sp)); let inter = 0; for (const t of qt) if (ft.has(t)) inter++;
+    const dice = 2 * inter / (qt.size + ft.size);
+    if (dice >= 0.5) return 28 + 20 * dice;
+  }
   return 0;
 }
 

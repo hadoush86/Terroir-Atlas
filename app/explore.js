@@ -215,23 +215,26 @@ export async function compareSheet(ids) {
     ${R.length ? `You have chosen ${R.length === 1 ? 'one' : R.length} so far.` : 'None chosen yet.'}</p>
     ${R.map(x => `<div class="cmp-item"><a class="rowbtn" href="#/r/${esc(x.id)}">${esc(rname(x.r))} <span class="src">${esc(cn[x.r.c] || x.r.c)}</span></a>${rm(x)}</div>`).join('')}`;
   const rules = x => x.rec?.styles?.rules || {};
-  const cu = k => x => { const v = x.cu?.[k]; return v?.text ? esc(v.text) : '—'; };
+  const PLAIN_LVL = { PDO: 'Protected origin name (PDO)', 'AOC/AOP': 'Protected origin name (AOC)', PGI: 'Protected regional name (PGI)',
+    AVA: 'Official US wine area (AVA)', Region: 'Registered wine region', Zone: 'Registered wine zone', 'Registered GI': 'Registered wine region', 'I.G.': 'Registered wine region (I.G.)' };
+  const cu = k => x => { const v = x.cu?.[k]; return v?.text ? esc(v.text) : v?.na ? `<span class="na">${esc(v.na)}</span>` : '—'; };
   const pc = v => v < 10 ? v.toFixed(1) : Math.round(v);
-  const planted = x => x.ty ? `${x.ty.grapes.slice(0, 3).map(g => `${esc(g.name)} ${pc(g.pct)}%`).join(', ')} <span class="src">${x.ty.year}</span>` : '—';
+  const planted = x => x.ty ? `${x.ty.grapes.slice(0, 3).map(g => `${esc(g.name)} ${pc(g.pct)}%`).join(', ')} <span class="src">${x.ty.year}</span>`
+    : x.cu?.grape ? esc(x.cu.grape) : '—';
   const permitted = x => x.f.g ? `${x.f.g.length}: ${x.f.g.slice(0, 12).map(g => esc(grapes[g]?.[0] || g)).join(', ')}${x.f.g.length > 12 ? `, and ${x.f.g.length - 12} more` : ''}`
     : x.rec?.grapes && !(x.rec.grapes.permitted || []).length && x.rec.grapes.note ? 'None listed: the rules set no grape list' : '—';
   // third item 1: shown in Beginner too; the rest only in Expert. Typical lines only appear when one of the areas has them.
   const typical = [
-    ['Main wine (typical)', x => x.cu?.wine ? esc(x.cu.wine) : '—', 1], ['Most planted grapes', planted, 1],
+    ['Main wine (typical)', x => x.cu?.wine ? esc(x.cu.wine) : '—', 1], ['Main grapes (typical)', planted, 1],
     ['Style (typical)', cu('style'), 1], ['Taste (typical)', cu('taste'), 1], ['Serve at (typical)', cu('temp'), 1],
     ['Keeps (typical)', cu('age'), 1], ['Food (typical)', cu('food'), 1], ['Price (typical)', cu('price'), 1],
     ['The area (typical)', cu('area'), 0],
   ].filter(([, fn]) => R.some(x => fn(x) !== '—'));
   const rows = [
-    ['Country', x => esc(cn[x.r.c] || x.r.c), 1], ['Classification', x => esc(x.r.lvl), 1], ...typical,
-    ['Growing degree-days', x => x.f.gdd != null ? `${fmt(x.f.gdd)} (${winklerOf(x.f.gdd)})` : '—', 1],
+    ['Country', x => esc(cn[x.r.c] || x.r.c), 1], ['Kind of name', x => esc(PLAIN_LVL[x.r.lvl] || x.r.lvl), 1], ...typical,
+    ['Growing degree-days', x => x.f.gdd != null ? `${fmt(x.f.gdd)} (${winklerOf(x.f.gdd)})` : '—'],
     ['Huglin index', x => fmt(x.f.hi)], ['Growing-season mean', x => x.f.gst != null ? `${fmt(x.f.gst, 1)} °C` : '—'],
-    ['Annual rain', x => x.f.rain != null ? `${fmt(x.f.rain)} mm` : '—', 1], ['Köppen', x => esc(x.f.kop || '—')],
+    ['Annual rain', x => x.f.rain != null ? `${fmt(x.f.rain)} mm` : '—'], ['Köppen', x => esc(x.f.kop || '—')],
     ['Altitude (mean)', x => x.f.alt != null ? `${fmt(x.f.alt)} m <span class="src">${x.f.alt_src === 'vineyards' ? 'vineyards' : 'whole area'}</span>` : '—'],
     ['Slope (mean)', x => x.f.slope != null ? `${fmt(x.f.slope, 1)}°` : '—'], ['Dominant soil (WRB)', x => esc(x.f.soil || '—')],
     ['Max yield', x => rules(x).max_yield_hl_ha ? `${rules(x).max_yield_hl_ha} hl/ha` : rules(x).max_yield_kg_ha ? `${fmt(rules(x).max_yield_kg_ha)} kg/ha` : '—'],
@@ -240,19 +243,25 @@ export async function compareSheet(ids) {
     ['Grape shares', x => cmpShares(x.s)],
     ['Ageing and ripeness', x => cmpLadder(x.s)],
     ['Tasting (specification)', x => cmpTaste(x.s)],
-    ['Permitted grapes', permitted, 1],
+    ['Permitted grapes', permitted],
     ['Categories', x => esc((x.f.cat || []).join(', ') || '—')],
   ];
+  const MODEL = new Set(['Growing degree-days', 'Huglin index', 'Growing-season mean', 'Annual rain', 'Köppen', 'Altitude (mean)', 'Slope (mean)', 'Dominant soil (WRB)']);
+  const LAW = new Set(['Max yield', 'Min. density', 'Min. alcohol', 'Grape shares', 'Ageing and ripeness', 'Tasting (specification)', 'Categories', 'Permitted grapes']);
+  const why = t => MODEL.has(t) ? '<span class="na">Not available: no 3D terrain model for this area yet</span>'
+    : LAW.has(t) ? '<span class="na">Not available: not in the rules the atlas holds for this name</span>'
+    : '<span class="na">Not available: no checked source yet</span>';
+  const shown = rows.filter(([, fn]) => R.some(x => fn(x) !== '—')).map(([t, fn, b]) => [t, x => { const v = fn(x); return v === '—' ? why(t) : v; }, b]);
   // shared grapes: a quick sommelier cue for substitution
   const shared = R.every(x => x.f.g) ? R.map(x => new Set(x.f.g)).reduce((a, b) => new Set([...a].filter(v => b.has(v)))) : new Set();
   return `<h1>Compare</h1><p><button type="button" class="link" data-uncompare="*">Clear all</button></p>
   <div class="cmp-wrap"><table class="cmp"><caption class="sr-only">Comparison of ${R.length} regions</caption>
     <thead><tr><th scope="col"></th>${R.map(x => `<th scope="col"><a href="#/r/${esc(x.id)}">${esc(rname(x.r))}</a>
       ${rm(x)}</th>`).join('')}</tr></thead>
-    <tbody>${rows.map(([t, fn, b]) => `<tr${b ? '' : ' class="expert-row"'}><th scope="row">${t}</th>${R.map(x => `<td>${fn(x)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>
+    <tbody>${shown.map(([t, fn, b]) => `<tr${b ? '' : ' class="expert-row"'}><th scope="row">${t}</th>${R.map(x => `<td>${fn(x)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>
   ${shared.size ? `<p><b>Grapes permitted in all:</b> ${[...shared].map(g => esc(grapes[g]?.[0] || g)).join(', ')}</p>` : ''}
   <p class="note beginner-only">Beginner shows the main lines; switch to Expert for every figure and legal limit.</p>
-  <p class="note">A dash means no figure is available for that area. Lines marked typical come from the region's wine body or another named source on its page, not from law.
+  <p class="note">Lines marked typical come from the region's wine body or another named source on its page, not from law.
    <span class="expert-only">Climate, soil and terrain figures exist for areas with their own 3D terrain model. Yields, density, alcohol, shares and ageing are the legal limits from the product specification; tasting words are the specification's own.</span></p>`;
 }
 

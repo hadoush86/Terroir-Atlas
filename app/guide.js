@@ -20,7 +20,7 @@ function steps() {
   const t = !fine(), tap = t ? 'Tap' : 'Click';
   return [
     { ill: 'glass', kicker: 'Welcome', title: 'Terroir Atlas',
-      body: `<p class="lead">Every wine region on the ground it comes from: satellite imagery over measured elevation, with the climate,
+      body: `<p class="pts">Every wine region on the ground it comes from: satellite imagery over measured elevation, with the climate,
         soils and wine law behind each name.</p>` },
     { ill: 'globe', kicker: 'The map', title: 'One map, from the globe to the vineyard',
       body: `<ul class="pts">
@@ -35,7 +35,7 @@ function steps() {
         <li><b>Profile</b> cuts a cross-section between two points; <b>Window</b> shows the place at eye level, in its own light.</li></ul>` },
     { ill: 'search', kicker: 'Find', title: 'Search, filter, compare',
       body: `<ul class="pts">
-        <li>Search knows regions, villages and grapes under all their names: try <i>Spätburgunder</i>, <i>Cannonau</i> or <i>Bekaa</i>.</li>
+        <li>Search knows regions, villages and grapes under all their names: try Spätburgunder, Cannonau or Bekaa.</li>
         <li>Filter by grape, soil, warmth, altitude or classification.</li>
         <li>Put regions side by side with <b>Compare</b>: climate, terrain and the grapes each one allows.</li></ul>` },
     { ill: 'hand', kicker: 'Yours', title: 'Make room for the map',
@@ -49,7 +49,7 @@ function steps() {
 let dlg, i = 0;
 function render() {
   const s = steps(), st = s[i];
-  dlg.innerHTML = `<div class="ill" aria-hidden="true">${icon(st.ill)}</div><p class="kick">${esc(st.kicker)}</p><h1 id="tour-title">${esc(st.title)}</h1>${st.body}
+  dlg.innerHTML = `<div class="ill" aria-hidden="true">${icon(st.ill)}</div><p class="kick">${esc(st.kicker)}</p><h2 id="tour-title" class="dt">${esc(st.title)}</h2>${st.body}
     <div class="dots" aria-hidden="true">${s.map((_, k) => `<i class="${k === i ? 'on' : ''}"></i>`).join('')}</div>
     <p class="sr-only" aria-live="polite">Step ${i + 1} of ${s.length}</p>
     <div class="nav"><button class="btn" data-t="skip">${i === s.length - 1 ? 'Close' : 'Skip'}</button>
@@ -86,7 +86,7 @@ export function guideHTML() {
   const t = !fine();
   const tap = t ? 'Tap' : 'Click';
   const sec = (title, body, open = false) => `<details class="fold guide"${open ? ' open' : ''}><summary>${title}</summary>${body}</details>`;
-  return `<h1>The Terroir Atlas guide</h1>
+  return `<h2 class="dt">The Terroir Atlas guide</h2>
   <p class="sub">How to read a wine region from its land, and how this atlas is made.</p>
   <p><button class="rowbtn" data-guide="tour">▶︎ Replay the quick tour</button></p>
 

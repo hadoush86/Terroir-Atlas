@@ -736,12 +736,12 @@ function legendBase(layers, meta, id) {
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v10-45';
+export const APP_VERSION = 'ta-v10-48';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]
     .map(([k, l]) => `<button role="radio" aria-checked="${k === themePref}" data-theme-pref="${k}">${l}</button>`).join('');
-  return `<h1 id="about-title">Settings</h1>
+  return `<h2 id="about-title" class="dt">Settings</h2>
   <h2 id="appearance-label">Appearance</h2>
   <div class="seg" role="radiogroup" aria-labelledby="appearance-label">${seg}</div>
   <p class="src">System follows your device's light or dark setting.</p>

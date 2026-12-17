@@ -68,7 +68,7 @@ function style(dark) {
     glyphs: 'https://tiles.openfreemap.org/fonts/{fontstack}/{range}.pbf',
     projection: { type: 'globe' },
     sky: { 'sky-color': dark ? '#0b1626' : '#bcd3ea', 'horizon-color': dark ? '#24324a' : '#e8eef4', 'fog-color': dark ? '#0d1522' : '#dfe7ef',
-      'sky-horizon-blend': 0.6, 'horizon-fog-blend': 0.7, 'fog-ground-blend': 0.85, 'atmosphere-blend': ['interpolate', ['linear'], ['zoom'], 0, 1, 6, 0.6, 9, 0] },
+      'sky-horizon-blend': 0.6, 'horizon-fog-blend': 0.7, 'fog-ground-blend': 0.95, 'atmosphere-blend': ['interpolate', ['linear'], ['zoom'], 0, 1, 6, 0.6, 9, 0] },
     sources: {
       // the globe's own picture, shipped with the app: NASA Blue Marble Next Generation with shaded relief and bathymetry (zoom 0-4, 341 tiles, 3.7 MB).
       // One seamless cloud-free mosaic: the 2016 EOX picture has light scene stripes over China and India at globe
@@ -78,7 +78,8 @@ function style(dark) {
       // the four whole-world tiles alone: every one of them is on screen at globe zoom, so they are always loaded and
       // the far side is already there when the globe turns
       earth1: { type: 'raster', tiles: [EARTH], tileSize: 256, maxzoom: 1 },
-      sat: { type: 'raster', tiles: [EOX], tileSize: 256, maxzoom: 16, attribution: CREDIT.sat },
+      // drawn at tileSize 128: on a Retina screen each view gets tiles one step finer, so close views are sharp (review: Napa)
+      sat: { type: 'raster', tiles: [EOX], tileSize: 128, maxzoom: 16, attribution: CREDIT.sat },
       // the same pictures at low detail (zoom 8 at most: few tiles, quick to arrive and kept): laid under the detailed ones,
       // so ground still loading shows a soft picture of itself, never a flat patch or the blue world map (device report)
       satlo: { type: 'raster', tiles: [EOX], tileSize: 256, maxzoom: 8 },
@@ -116,13 +117,18 @@ function style(dark) {
         paint: { 'raster-opacity': ['interpolate', ['linear'], ['zoom'], 11.6, 0, 12.6, 1], 'raster-fade-duration': 220, 'raster-saturation': -0.05,
           'raster-brightness-max': dark ? 0.88 : 1 } })),
       { id: 'relief', type: 'hillshade', source: 'shade', minzoom: 5,
-        paint: { 'hillshade-exaggeration': 0.32, 'hillshade-shadow-color': 'rgba(10,8,20,0.5)', 'hillshade-highlight-color': 'rgba(255,250,235,0.18)',
+        paint: { 'hillshade-exaggeration': 0.2, 'hillshade-shadow-color': 'rgba(10,8,20,0.35)', 'hillshade-highlight-color': 'rgba(255,250,235,0.08)',
           'hillshade-illumination-direction': 315, 'hillshade-accent-color': 'rgba(0,0,0,0)' } },
       // context from OpenStreetMap, kept quiet so the land and the appellations lead
       // lakes and reservoirs: a soft water tint over the satellite picture, where dark water read as a black hole
       // in the tilted view (review: Lake Berryessa)
       { id: 'lakes', type: 'fill', source: 'ofm', 'source-layer': 'water', minzoom: 8, filter: ['!=', ['get', 'class'], 'ocean'],
         paint: { 'fill-color': dark ? '#2d5f86' : '#5b8fb8', 'fill-opacity': ['interpolate', ['linear'], ['zoom'], 8, 0, 9, 0.55] } },
+      // the sea in one even colour: the satellite mosaic's sea is stitched from scenes of different days, which showed as
+      // darker patches and straight seams offshore (review: Marlborough)
+      { id: 'ocean', type: 'fill', source: 'ofm', 'source-layer': 'water', minzoom: 3.4, filter: ['==', ['get', 'class'], 'ocean'],
+        paint: { 'fill-color': dark ? '#0b2036' : '#123456', 'fill-antialias': true,
+          'fill-opacity': ['interpolate', ['linear'], ['zoom'], 3.4, 0, 4.2, 0.9] } },
       { id: 'rivers', type: 'line', source: 'ofm', 'source-layer': 'waterway', minzoom: 7, filter: ['in', ['get', 'class'], ['literal', ['river', 'canal']]],
         paint: { 'line-color': c.river, 'line-opacity': ['interpolate', ['linear'], ['zoom'], 7, 0.25, 11, 0.55], 'line-width': ['interpolate', ['linear'], ['zoom'], 7, 0.6, 13, 2.2] } },
       { id: 'roads', type: 'line', source: 'ofm', 'source-layer': 'transportation', minzoom: 10,
@@ -172,12 +178,9 @@ function style(dark) {
         layout: { 'text-field': nameEn, 'text-font': FONT, 'text-size': ['interpolate', ['linear'], ['zoom'], 8, 11, 14, 14], 'text-max-width': 8,
           'text-padding': 6, 'symbol-sort-key': ['match', ['get', 'class'], 'city', 0, 'town', 1, 2] },
         paint: { 'text-color': c.town, 'text-opacity': 0.95, 'text-halo-color': c.halo, 'text-halo-width': 1.6 } },
-      // a pin for every area a list page shows (a wine style, the filter, compare), at any zoom: before, only names
-      // appeared, and only once zoomed in, so a style page reframed the map with nothing visible on it (review)
-      { id: 'area-pin', type: 'circle', source: 'labels', filter: pinFilter(),
-        paint: { 'circle-radius': ['interpolate', ['linear'], ['zoom'], 1, 3, 5, 4.5, 9, 6], 'circle-color': c.sel,
-          'circle-stroke-color': c.casing, 'circle-stroke-width': 1.5, 'circle-pitch-alignment': 'map',
-          'circle-opacity': 0.95 } },
+      // the areas a list page shows (a wine style, the filter), outlined at every zoom: no dots (review, 17 Dec)
+      { id: 'area-only-w', type: 'line', source: 'world', filter: pinFilter(), layout: { 'line-join': 'round', 'line-cap': 'round' },
+        paint: { 'line-color': c.l0, 'line-opacity': 0.9, 'line-width': ['interpolate', ['linear'], ['zoom'], 1, 0.8, 6, 1.4, 9, 1.8] } },
       ...bands,
       // Bordeaux's three ensembles (Bordeaux AOC specification), named across the land between zooms 7 and 10.5
       { id: 'bank-name', type: 'symbol', source: 'banks', minzoom: 7, maxzoom: 10.5,
@@ -229,7 +232,7 @@ function bandFilter(z) {
 export function setFilter(ids) {
   only = ids ? [...ids] : null;
   if (map?.getLayer('area-name-3')) for (let z = 3; z <= 13; z++) map.setFilter(`area-name-${z}`, bandFilter(z));
-  if (map?.getLayer('area-pin')) map.setFilter('area-pin', pinFilter());
+  if (map?.getLayer('area-only-w')) map.setFilter('area-only-w', pinFilter());
 }
 
 function applySelection() {
@@ -254,8 +257,6 @@ function pick(pt) {
   const box = [[pt.x - 8, pt.y - 8], [pt.x + 8, pt.y + 8]];
   const names = map.queryRenderedFeatures(box, { layers: map.getStyle().layers.filter(l => l.id.startsWith('area-name-')).map(l => l.id) });
   if (names.length) return { kind: 'region', id: names[0].properties.id };
-  const pin = map.queryRenderedFeatures(box, { layers: ['area-pin'] })[0];
-  if (pin) return { kind: 'region', id: pin.properties.id };
   const cn = map.queryRenderedFeatures(box, { layers: ['country-name'] })[0];
   if (cn) return { kind: 'country', id: cn.properties.iso };
   const areas = map.queryRenderedFeatures(pt, { layers: ['area-hit-d', 'area-hit-w'] })
@@ -298,7 +299,7 @@ export function init(el, opts) {
   });
   map.touchZoomRotate.enableRotation();
   // a compass: shows which way north is whenever the map is turned or tilted; a tap turns it back to north
-  map.addControl(new maplibregl.NavigationControl({ showZoom: false, showCompass: true, visualizePitch: true }), 'bottom-right');
+  map.addControl(new maplibregl.NavigationControl({ showZoom: false, showCompass: true, visualizePitch: false }), 'bottom-right');
   // the credit stays folded to its (i) button (open, it covered the bottom of the map on phones): MapLibre opens it by
   // itself whenever the credits arrive or the map changes size, so it is closed again unless the (i) was just tapped
   const fold = () => {
@@ -488,8 +489,8 @@ export async function toRegion(r) {
   const span = Math.max(b[2] - b[0], b[3] - b[1]);
   const pitch = span > 3 ? 20 : span > 0.8 ? 42 : 58;
   // north stays up everywhere: southern regions used to open turned south-up (to look at the slopes from the equator side),
-  // which read as a bug (review)
-  const bearing = -12;
+  // which read as a bug (review); exactly 0, so the compass needle opens pointing straight up
+  const bearing = 0;
   return fit(b, { pitch, bearing, maxZoom: r.bsrc === 'approx' ? 11 : 14 });
 }
 
