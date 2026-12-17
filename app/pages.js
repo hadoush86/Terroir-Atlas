@@ -104,6 +104,9 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['2026-12-17', '10.65', ['New typical guidance from the regions’ own wine bodies: Rioja, Mosel, Chianti Classico and Hermitage, with a source on every line.',
+    'Grape guides for Cabernet Sauvignon, Chardonnay and Pinot Noir: how each usually tastes, food and how to say it.',
+    'Beginner keeps taste, serving, food and how to say it; style, grapes grown, the area and keeping move to Expert.']],
   ['2026-12-17', '10.64', ['Beginner never shows an empty heading (Brazil and China signature grapes); a grape’s legal list is Expert-only.',
     'Choosing a village in search names it on the area page it opens (Épernay — a village in Champagne).',
     'A glossary link (for example Tannin) scrolls the word into view below the Beginner/Expert switch.',

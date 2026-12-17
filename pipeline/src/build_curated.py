@@ -265,6 +265,83 @@ C['ca-okanagan-valley'] = {
     'producers': {'tiers': [], 'note': 'Tiers not given: no official or reliable source that ranks the producers has been checked.'},
 }
 
+# read 2026-12-17 (Step 2 after Phase 5): three regions from their own wine bodies, typical guidance
+def S2(url, title, pub, tier='official'):
+    return {**S(url, title, pub, tier), 'accessed': '2026-12-17'}
+RJ = 'Consejo Regulador DOCa Rioja (riojawine.com)'
+RJ_GRAPES = S2('https://riojawine.com/en-gb/the-designation/grape-varieties/', 'Grape varieties', RJ)
+RJ_RED = S2('https://riojawine.com/en-gb/the-designation/types-of-wine/red-wines/', 'Red wines', RJ)
+RJ_CLASS = S2('https://riojawine.com/en-gb/the-designation/classification/', 'Classification (ageing categories)', RJ)
+RJ_AREAS = S2('https://riojawine.com/en-gb/production-areas/', 'Production areas', RJ)
+RJ_CR = S2('https://riojawine.com/en-gb/blog/reserva-or-crianza-how-do-they-differ/', 'Reserva or Crianza? How do they differ?', RJ)
+C['es-rioja'] = {
+    'wine': 'Rioja', 'colour': 'Red, white, rosé and sparkling', 'grape': 'Tempranillo',
+    'say': [{'text': 'Rioja', 'ipa': '/ɹiˈoʊhə/', 'easy': 'ree-OH-huh', 'src': [WIKT('Rioja')]}],
+    'taste': {'text': 'A Crianza balances the fruit with the aromas the oak cask gives; a Reserva adds the aromas of age, such as tobacco, leather and truffle.', 'src': [RJ_CR]},
+    'style': {'text': 'Reds are often blends, but single-plot and single-variety wines are made too; a red may include up to 15 % white grapes. Lighter, fruitier young reds are fermented with whole grapes; fuller reds meant to age are destemmed and aged in oak.', 'src': [RJ_RED]},
+    'grapes': {'text': '14 grape varieties are allowed. Tempranillo covers most of the vineyard; with it Garnacha (freshness), Graciano (aroma, colour, acidity), Mazuelo (tannin, acidity, stable colour) and Maturana Tinta. Viura has been the main white grape since the 1970s.', 'src': [RJ_GRAPES]},
+    'age': {'text': 'By the rules, as the Consejo explains them: Crianza at least 2 years, 1 of them in 225-litre oak casks; Reserva 3 years, at least 1 in oak and 6 months in bottle; Gran Reserva 5 years, 2 in oak and 2 in bottle. A Crianza is best in its first few years; a Reserva is ready to drink but can be kept a few years.', 'src': [RJ_CLASS, RJ_CR]},
+    'area': {'text': 'More than 66,000 ha along 100 km of the Ebro valley, up to 40 km wide, with vineyards up to about 900 m. Two climates meet here, Atlantic and Mediterranean. Three zones (Rioja Alta, Rioja Alavesa, Rioja Oriental) and 144 municipalities in La Rioja, the Basque Country and Navarre.', 'src': [RJ_AREAS, RJ_CLASS]},
+    'food': {'text': 'Crianza for everyday food: pasta, grilled meats, soft cheeses, barbecues. Reserva for more elaborate dishes and red meat.', 'src': [RJ_CR]},
+    'foods': ['meat', 'pasta', 'cheese'],
+    'temp': RED_TEMP, 'decant': RED_DECANT, 'glass': RED_GLASS,
+    'try': [{'id': 'es-ribera-del-duero', 'why': 'Its rules also allow Tempranillo'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official or reliable source that ranks Rioja producers has been checked.'},
+}
+
+CC = 'Consorzio Vino Chianti Classico (chianticlassico.com)'
+CC_TYPES = S2('https://www.chianticlassico.com/en/wine/types/', 'Types: Annata, Riserva, Gran Selezione (with the rules’ tasting descriptions)', CC)
+CC_CHAR = S2('https://www.chianticlassico.com/en/wine/characteristics/', 'Characteristics (grapes)', CC)
+CC_ZONE = S2('https://www.chianticlassico.com/en/territory/production-zone/', 'Production zone', CC)
+VT_CC = S2('https://www.visittuscany.com/en/flavors/chianti-classico-docg/', 'Chianti Classico DOCG wine', 'Visit Tuscany (official tourism site of the Tuscany Region)', 'reliable')
+C['it-chianti-classico'] = {
+    'wine': 'Chianti Classico', 'colour': 'red', 'grape': 'Sangiovese',
+    'say': [{'text': 'Chianti', 'ipa': '/kiˈɑnti/', 'easy': 'kee-AHN-tee', 'src': [WIKT('Chianti')]}],
+    'taste': {'text': 'Vibrant ruby, deepening with age, with a scent of violets; dry, balanced and slightly tannic. The everyday wine (Annata) is fruity, fine and easy to drink; the Riserva adds oak that supports the wine without taking over; the Gran Selezione is fruity, spicy and enveloping.', 'src': [VT_CC, CC_TYPES]},
+    'style': {'text': 'At least 80 % Sangiovese, up to 20 % other red grapes: local ones such as Canaiolo Nero and Colorino, or international ones such as Cabernet Sauvignon and Merlot. Pure Sangiovese is allowed. Every bottle carries the Black Rooster mark.', 'src': [CC_CHAR]},
+    'age': {'text': 'By the rules: at least 12 months for the Annata, 24 months for the Riserva and 30 months for the Gran Selezione (since 2014, only from the estate’s own grapes and at least 90 % Sangiovese).', 'src': [CC_TYPES]},
+    'area': {'text': '71,800 ha between Florence and Siena: all of Castellina, Gaiole, Greve and Radda in Chianti, and parts of Barberino Tavarnelle, Castelnuovo Berardenga, Poggibonsi and San Casciano Val di Pesa.', 'src': [CC_ZONE]},
+    'food': {'text': 'The classics of Tuscan cooking, starting with Florentine steak or rib-eye; oven-baked pigeon also works; in general, red meat.', 'src': [VT_CC]},
+    'foods': ['meat', 'poultry'],
+    'temp': RED_TEMP, 'decant': RED_DECANT, 'glass': RED_GLASS,
+    'try': [{'id': 'it-brunello-di-montalcino', 'why': '100 % Sangiovese by its rules'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official or reliable source that ranks Chianti Classico producers has been checked.'},
+}
+
+DWI = 'Deutsches Weininstitut (Wines of Germany)'
+DWI_MOSEL = S2('https://www.winesofgermany.com/our-regions/growing-area/72/mosel', 'Mosel (growing area)', DWI)
+DWI_RIES = S2('https://www.winesofgermany.com/our-wine/grape-varieties/grape-variety/105/riesling', 'Riesling (grape variety)', DWI)
+MW_FOOD = S2('https://www.weinland-mosel.de/de/aktuelles/show/lebhafte-mitspieler-fuer-viele-speisen', 'Lebhafte Mitspieler für viele Speisen (Mosel wine with food)', 'Moselwein e.V. (weinland-mosel.de)')
+C['de-mosel'] = {
+    'wine': 'Mosel Riesling', 'colour': 'Mostly white (90 %)', 'grape': 'Riesling',
+    'say': [{'text': 'Mosel', 'ipa': '[ˈmoːzl̩]', 'easy': 'MOH-zuhl', 'src': [WIKT('Mosel')]},
+            {'text': 'Riesling', 'ipa': '/ˈɹiːzlɪŋ/', 'easy': 'REEZ-ling', 'src': [WIKT('Riesling')]}],
+    'taste': {'text': 'Riesling here is fine and fruity, with real depth and fairly low alcohol. Typical Riesling is pale yellow to green-yellow, smells mostly of peach or apple and has a racy acidity; wines from slate are said to have a mineral, sometimes flinty note, and older ones a petrol tone.', 'src': [DWI_MOSEL, DWI_RIES]},
+    'style': {'text': 'Every style from dry and off-dry to noble-sweet. Kabinett, with a gentle sweetness, is a Mosel speciality; most have under 10 % alcohol.', 'src': [DWI_MOSEL, MW_FOOD]},
+    'grapes': {'text': 'Riesling 5,156 ha of 8,287 ha (2025); then Müller-Thurgau (679 ha) and Elbling (405 ha), an old variety of the Upper Mosel. Pinot Blanc, Pinot Gris, Auxerrois and Chardonnay are growing; Pinot Noir and Dornfelder reds since the late 1980s.', 'src': [DWI_MOSEL]},
+    'age': {'text': 'Riesling is best drunk a year or more after the harvest, and many need a few years; top wines keep almost indefinitely. At 10 to 15 years many Mosel Rieslings gain herb, tea and honey aromas.', 'src': [DWI_RIES, MW_FOOD]},
+    'area': {'text': 'Along the Mosel, Saar and Ruwer rivers: Germany’s oldest wine region, planted on a large scale by the Romans. About 5,000 growers in 125 wine villages; half the vineyards are on slopes over 30°, some at 70° (the Bremmer Calmont is Europe’s steepest). Slate in the lower and middle valley, shell limestone in the Upper Mosel.', 'src': [DWI_MOSEL]},
+    'food': {'text': 'Kabinett as an aperitif or with canapés and antipasti; dry Riesling with grilled fish or poultry without heavy sauces, salade niçoise, minestrone or vegetable lasagne; off-dry Riesling with spicy food such as Sichuan dishes or red curry; mature Riesling with game.', 'src': [MW_FOOD]},
+    'foods': ['seafood', 'poultry', 'veg', 'meat'],
+    'temp': WHITE_TEMP, 'glass': WHITE_GLASS,
+    'try': [{'id': 'de-rheingau', 'why': 'Its rules also allow Riesling, about 78 % of its vineyard (DWI)'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official or reliable source that ranks Mosel producers has been checked.'},
+}
+
+IR_HERM = S2('https://www.vins-rhone.com/en/cotes-du-rhone-cru-aoc-hermitage', 'Hermitage (Côtes du Rhône cru)', 'Inter Rhône (vins-rhone.com)')
+C['fr-hermitage'] = {
+    'wine': 'Hermitage', 'colour': 'Red and white', 'grape': 'Syrah (red); Marsanne and Roussanne (white)',
+    'say': [],
+    'taste': {'text': 'Red: deep, intense ruby; robust and full-bodied, becoming smooth and supple with age, when good vintages develop violet, spice and blackcurrant. White: golden, very smooth, with creamy, honeyed aromas of hazelnut, peach and apricot, some later showing iris and lime blossom.', 'src': [IR_HERM]},
+    'style': {'text': 'Reds are Syrah, with up to 15 % Roussanne and/or Marsanne; whites are Marsanne and Roussanne. A straw wine (vin de paille) is being revived by some growers.', 'src': [IR_HERM]},
+    'age': {'text': 'Reds age well for around 10 years.', 'src': [IR_HERM]},
+    'area': {'text': 'One granite hill above the Rhône, on its left bank, in Tain-l’Hermitage, Crozes-Hermitage and Larnage (Drôme). Mostly south-facing and sheltered from north winds. Granite sand with mica-schist and gneiss, rounded pebbles near the river; named plots include Bessards (granite, for reds), Méal (limestone, flint and pebbles), Greffieux, and Murets and Dionnières (clay, for whites). Wine was made here in Roman times; the name recalls a knight who lived on the hill as a hermit from 1224.', 'src': [IR_HERM]},
+    'food': NA('Not available: Inter Rhône’s Hermitage page gives no food matches, and no other reliable source has been checked yet.'),
+    'temp': TEMP_ALL, 'decant': RED_DECANT, 'glass': RED_GLASS,
+    'try': [{'id': 'fr-crozes-hermitage', 'why': 'Its rules also name Syrah, Marsanne and Roussanne'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official or reliable source that ranks Hermitage producers has been checked.'},
+}
+
 FOOD_TAGS = {'meat': 'Red meat and grills', 'poultry': 'Poultry and veal', 'pork': 'Pork and charcuterie', 'seafood': 'Fish and seafood',
              'pasta': 'Pasta and pizza', 'veg': 'Salads and vegetables', 'cheese': 'Cheese'}
 
