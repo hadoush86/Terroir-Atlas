@@ -771,10 +771,12 @@ export async function grapeSheet(id) {
     ${conf.length ? `<p class="flag expert-only">Excluded from search (name of a different variety in VIVC): ${conf.map(s => esc(titleCase(s.name))).join(', ')}</p>` : ''}
     <div class="expert-only">${await familyLink(id).catch(() => '')}</div>
     ${await plantedBlock(id)}
+    <div class="expert-only">
     <h2>Where the rules allow it <span class="typ">legal</span> (${g.regions.length} appellation${g.regions.length === 1 ? '' : 's'})</h2>
     <p class="flag">This list is about the law, not about where the grape is grown. It counts areas whose official rules name the grape. Many New World areas (US AVAs, Australian, New Zealand, Chilean and South African regions) set no grape rules, so they never appear here, however much they grow. “Where it is planted” above covers some of them.</p>
-    ${g.regions.length ? `<div class="expert-only">${await regionLinks(g.regions, o.country)}</div><p class="beginner-only">The full list, country by country, is under Expert.</p>` : '<p class="note">No appellation in the atlas lists this variety among its permitted grapes.</p>'}
+    ${g.regions.length ? `${await regionLinks(g.regions, o.country)}` : '<p class="note">No appellation in the atlas lists this variety among its permitted grapes.</p>'}
     <p class="note">From the permitted-variety lists of product specifications: EU PDOs (Candiago et al. 2022) and PGIs (main varieties in their eAmbrosia single documents), Georgia (National Wine Agency), Moldova (AGEPI) and Brazil (INPI Cadernos); premiers crus and other French named units take their appellation's list.</p>
+    </div>
     ${srcList(g.identity_sources)}`;
 }
 
@@ -807,7 +809,7 @@ function soilLegend(meta, id) {
 const VY_SWATCH = '<i class="vy-sw"></i>';
 function legendBase(layers, meta, id) {
   if (layers.soil) return soilLegend(meta, id);
-  if (layers.slope) return '<b>Slope</b>' + SLOPE_STOPS.map(([d, c]) => `<div class="row"><i style="background:rgb(${c})"></i>${d}°+</div>`).join('');
+  if (layers.slope) return '<b>Slope</b>' + SLOPE_STOPS.map(([d, c]) => `<div class="row" style="white-space:nowrap"><i style="background:rgb(${c})"></i>${d}°+</div>`).join('');
   if (layers.aspect) return '<b>Aspect (facing)</b>' + Object.entries(ASPECT_COLS).map(([k, c]) => `<div class="row"><i style="background:rgb(${c})"></i>${k}</div>`).join('') +
     '<div class="row"><i style="background:rgb(200,200,200)"></i>flat (&lt;2°)</div>';
   if (layers.vineyards && meta.files.vineyards) return `<div class="row">${VY_SWATCH}Vineyards (OpenStreetMap)</div><div class="row"><i style="background:#f2c862"></i>Appellation boundary</div>`;
@@ -815,7 +817,7 @@ function legendBase(layers, meta, id) {
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v10-63';
+export const APP_VERSION = 'ta-v10-64';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]

@@ -704,3 +704,6 @@ body.immersive #hero { background: none; }
 #app.mode-expert .sub-key.expert-only { display: flex; } #app.mode-expert .sub-key.expert-only[hidden] { display: none; }
 .sub-key span { white-space: nowrap; }
 @media (min-height: 621px) and (min-width: 701px) { #app.mode-expert .sub-key.expert-only { display: none; } }
+/* 10.64: Expert-only content never shows in Beginner, whatever other display rule applies (empty headings on Brazil and China) */
+#app:not(.mode-expert) .expert-only { display: none !important; }
+.from-village { margin: 0 0 10px; padding: 8px 12px; border-radius: 12px; background: var(--chip, rgba(127,127,127,.12)); font-size: 15px; }

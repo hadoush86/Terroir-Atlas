@@ -104,6 +104,11 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['2026-12-17', '10.64', ['Beginner never shows an empty heading (Brazil and China signature grapes); a grape’s legal list is Expert-only.',
+    'Choosing a village in search names it on the area page it opens (Épernay — a village in Champagne).',
+    'A glossary link (for example Tannin) scrolls the word into view below the Beginner/Expert switch.',
+    'Keyboard: the arrow keys move between Beginner and Expert, and between the appearance options.',
+    'The slope key in the 3D study keeps each label on one line.']],
   ['2026-12-17', '10.63', ['The border key in the panel spaces its three line styles apart.']],
   ['2026-12-17', '10.62', ['Beginner is simpler: legal details, sub-region lists, synonyms, grape families and long grape lists move to Expert; Beginner keeps taste, main grapes, serving, food, how to say it and the story.',
     'Village search finds villages beside their vineyards too (Pauillac, Chablis, Beaune), marked “next to”.',

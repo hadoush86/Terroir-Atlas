@@ -389,7 +389,9 @@ async function showRegion(id) {
   const meta = r.tile ? getJSON((await tileBase(r.tile)) + 'meta.json').catch(() => null) : Promise.resolve(null);
   const flight = r.xy || r.bbox ? M.toRegion(r) : wineBox(r.c).then(b => b && M.toCountry(b));
   const off = offlineBtn(r);
-  setSheet(compareBtn(id, off) + (off ? '<p class="note" id="offline-note" role="status" hidden></p>' : '') + subRow()
+  const fv = fromVillage && fromVillage.id === id ? fromVillage : null; fromVillage = null;
+  setSheet((fv ? `<p class="from-village"><b>${esc(fv.t)}</b> — ${fv.near ? 'a village next to' : 'a village in'} ${esc(rname(r))}</p>` : '')
+    + compareBtn(id, off) + (off ? '<p class="note" id="offline-note" role="status" hidden></p>' : '') + subRow()
     + await regionSheet(id, await meta), rname(r), ['r', id, rname(r)]);
   if (state.region !== id) return;
   crumbs([[cn, `#/c/${r.c}`], [rname(r), `#/r/${id}`]]);
@@ -826,8 +828,10 @@ function clearSearch() {
   q.value = ''; current = []; sel = -1; results.innerHTML = ''; results.hidden = true;
   q.setAttribute('aria-expanded', 'false'); q.removeAttribute('aria-activedescendant');
 }
+let fromVillage = null; // a village chosen in search: its name is shown on the area page it opens
 function choose(i) {
   const r = current[i]; if (!r) return;
+  fromVillage = r.k === 'village' ? { id: r.id, t: r.t, near: /next to/.test(r.via || '') } : null;
   clearTimeout(qTimer);
   results.hidden = true; q.setAttribute('aria-expanded', 'false'); q.blur();
   q.value = ''; current = []; results.innerHTML = ''; q.removeAttribute('aria-activedescendant');
@@ -1075,7 +1079,11 @@ async function route() {
       setSheet(Pages.glossarySheet(), 'Glossary'); crumbs([['Glossary', '#/glossary']]); showPanel(); setMapFilter(filterIds); M.toWorld();
       sheet.classList.remove('expanded', 'collapsed');
       const dt = document.getElementById('g-' + term);
-      if (dt) { dt.classList.add('hit'); dt.scrollIntoView({ block: 'start' }); }
+      if (dt) { // scroll inside the panel's own scroll area so the term sits below the Beginner/Expert switch, not under it
+        dt.classList.add('hit');
+        requestAnimationFrame(() => { const sc = document.getElementById('sheet-body') || dt.closest('#sheet');
+          if (sc) sc.scrollTop += dt.getBoundingClientRect().top - sc.getBoundingClientRect().top - 12; else dt.scrollIntoView({ block: 'start' }); });
+      }
       return;
     }
     if (Pages.PAGES.has(h)) {
@@ -1216,3 +1224,19 @@ $('#map').addEventListener('keydown', e => {
     }).catch(() => {});
   }
 })();
+
+// Radio groups (Beginner/Expert, appearance): arrow keys move and select, as the ARIA radio-group pattern expects;
+// only the selected option is in the Tab order.
+function rovingRadios() {
+  for (const g of document.querySelectorAll('[role="radiogroup"]'))
+    for (const b of g.querySelectorAll('[role="radio"]')) b.tabIndex = b.getAttribute('aria-checked') === 'true' ? 0 : -1;
+}
+document.addEventListener('keydown', e => {
+  const b = e.target.closest?.('[role="radio"]'); if (!b) return;
+  const step = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key]; if (!step) return;
+  const all = [...b.closest('[role="radiogroup"]').querySelectorAll('[role="radio"]')];
+  const next = all[(all.indexOf(b) + step + all.length) % all.length];
+  e.preventDefault(); next.click(); next.focus(); rovingRadios();
+});
+new MutationObserver(rovingRadios).observe(document.body, { subtree: true, attributes: true, attributeFilter: ['aria-checked'], childList: true });
+rovingRadios();
