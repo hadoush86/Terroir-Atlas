@@ -614,3 +614,4 @@ table.cmp thead th { vertical-align: top; }
 /* 44-point targets: Winkler class buttons and the range sliders */
 #sheet .chip.sm { min-width: 44px; justify-content: center; }
 #sheet input[type="range"] { min-height: 44px; }
+.mk-sel.left span { left: auto; right: 32px; }

@@ -298,6 +298,14 @@ function drawMarks() {
     const nm = pts.get(sel.id)[1].replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
     add(sel.id, `${PIN}<span>${nm}</span>`, 'mk-sel', 'bottom', [0, 0]);
   }
+  sideMarks();
+}
+// the open area's name sits on the side of its pin that faces the middle of the view, never under the tool rail or panel
+function sideMarks() {
+  const el = document.querySelector('.mk-sel'); if (!el || !map || !sel.id || !pts.get(sel.id)) return;
+  const x = map.project(pts.get(sel.id)[0]).x, pad = map.getPadding?.() || {};
+  const mid = (pad.left || 0) + (map.getContainer().clientWidth - (pad.left || 0) - (pad.right || 0)) / 2;
+  el.classList.toggle('left', x > mid);
 }
 /** Opacity for a border by zoom: shown from just before its name's zoom (z) to 4.5 zooms past it, faded at both ends,
  *  so one level of detail shows at a time (regional outlines from afar, villages, then climats close up). Outlines
@@ -327,6 +335,7 @@ export function init(el, opts) {
   });
   map.touchZoomRotate.enableRotation();
   map.on('pitchend', () => { if (map.getLayer('ign-photo')) photos(); });
+  map.on('moveend', sideMarks);
   // a compass: shows which way north is whenever the map is turned or tilted; a tap turns it back to north
   map.addControl(new maplibregl.NavigationControl({ showZoom: false, showCompass: true, visualizePitch: false }), 'bottom-right');
   // the credit stays folded to its (i) button (open, it covered the bottom of the map on phones): MapLibre opens it by
