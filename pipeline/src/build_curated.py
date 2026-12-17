@@ -195,6 +195,47 @@ C['us-napa-valley'] = {
         'note': 'Value tier not given: no checked source.'},
 }
 
+# read 2026-12-17 (Phase 4): Santorini, from the Greek wine trade's own body and the EU specification
+WOG = 'Wines of Greece (National Inter-Professional Organization of Vine and Wine of Greece)'
+WOG_ASSYRTIKO = {**S('https://winesofgreece.org/varieties/assyrtiko/', 'Assyrtiko', WOG, 'reliable'), 'accessed': '2026-12-17'}
+WOG_AEGEAN = {**S('https://winesofgreece.org/regions/aegean-islands/', 'Aegean Islands', WOG, 'reliable'), 'accessed': '2026-12-17'}
+SANTORINI_SPEC = {**S('https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/', 'Single document and product specification PDO-GR-A1065 (Santorini)', 'European Commission, eAmbrosia (EU geographical indications register)'), 'accessed': '2026-12-17'}
+WHITE_TEMP = {'text': 'General guide for white wine: 10–12 °C for lively, fruity whites, 12–14 °C for fuller ones.', 'general': True, 'src': [BIVB_TEMP]}
+WHITE_GLASS = {'text': 'General guidance for white wine: a stemmed glass with a narrower bowl than a red-wine glass, closing in at the top; fill it to about a third and hold it by the foot.', 'general': True, 'src': [BIVB_GLASS]}
+
+C['gr-santorini'] = {
+    'wine': 'Santorini (Assyrtiko)', 'colour': 'white', 'grape': 'Assyrtiko',
+    'say': [{'text': 'Santorini', 'ipa': '/ˌsæntəˈɹini/', 'easy': 'san-tuh-REE-nee', 'src': [WIKT('Santorini')]}],
+    'style': {'text': 'Assyrtiko comes from Santorini, where it makes lean, mineral, very concentrated dry whites, some aged in oak. Sweet wines are also made from sun-dried grapes.', 'src': [WOG_ASSYRTIKO]},
+    'taste': {'text': 'Dry white: bright greenish-yellow, with yellow fruit, orange and lemon peel over minerality; rich, with acidity that gives it backbone and a fresh finish. A wine of texture and body more than perfume. The sun-dried sweet wine is orange-gold, with spice, honey and raisin.', 'src': [SANTORINI_SPEC, WOG_ASSYRTIKO]},
+    'area': {'text': 'One of the oldest vineyards in the world: the official specification counts at least 3,500 years of vine growing here. On the windy, dry Aegean islands vines are mostly trained low, as goblets, and Santorini\u2019s volcanic soils are singled out.', 'src': [SANTORINI_SPEC, WOG_AEGEAN]},
+    'temp': WHITE_TEMP, 'glass': WHITE_GLASS,
+    'age': {'text': 'Five to ten years, sometimes much longer, whether aged in oak or steel; with age it gains ripe fruit, honey and minerality. The sweet wines keep almost indefinitely, the source says.', 'src': [WOG_ASSYRTIKO]},
+    'food': {'text': 'Very food-friendly, above all with grilled fish and seafood.', 'src': [WOG_ASSYRTIKO]},
+    'foods': ['seafood'],  # tags for the food filter, read from the 'food' line above
+    'try': [{'id': 'gr-plagies-melitona', 'why': 'Its dry wines also use Assyrtiko (Wines of Greece); its rules permit the grape'},
+            {'id': 'gr-rodos', 'why': 'Its dry wines also use Assyrtiko (Wines of Greece); its rules permit the grape'},
+            {'id': 'gr-chandakas-candia', 'why': 'Its dry wines also use Assyrtiko (Wines of Greece); its rules permit the grape'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official or reliable source that ranks Santorini producers has been checked.'},
+}
+
+# read 2026-12-17 (Phase 4): Stellenbosch, from Wines of South Africa (the industry's export body)
+WOSA = 'Wines of South Africa (WOSA)'
+WOSA_LANDS = {**S('https://www.wosa.co.za/The-Industry/Winegrowing-Areas/Winelands-of-South-Africa/', 'Winelands of South Africa: Stellenbosch', WOSA, 'reliable'), 'accessed': '2026-12-17'}
+WOSA_RED = {**S('https://www.wosa.co.za/The-Industry/Varieties-and-Styles/Red-Wine-Varieties/', 'Red wine varieties', WOSA, 'reliable'), 'accessed': '2026-12-17'}
+
+C['za-stellenbosch'] = {
+    'wine': 'Stellenbosch red blends', 'colour': 'red', 'grape': 'Cabernet Sauvignon, Merlot (often blended)',
+    'say': [],
+    'style': {'text': 'Known above all for the quality of its blended reds; the district makes fine examples of almost all the classic grape varieties.', 'src': [WOSA_LANDS]},
+    'taste': {'text': 'Cabernet Sauvignon develops with age into spicy, full, complex wines; Merlot is blended with it to add softness and breadth.', 'src': [WOSA_RED]},
+    'area': {'text': 'Wine has been made here since the end of the 17th century. Mountains, good rainfall and deep, well-drained soils; more than 200 estates and producers, and the country\u2019s oldest wine route. Stellenbosch University is the only South African university with a degree in viticulture and oenology.', 'src': [WOSA_LANDS]},
+    'temp': RED_TEMP, 'decant': RED_DECANT, 'glass': RED_GLASS,
+    'food': NA('Not available: no checked source gives food pairings for Stellenbosch wines.'),
+    'try': [{'id': 'fr-pauillac', 'why': 'Cabernet Sauvignon blended with Merlot, as in Bordeaux (WOSA); Pauillac\u2019s rules permit the same grapes'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official or reliable source that ranks Stellenbosch producers has been checked.'},
+}
+
 FOOD_TAGS = {'meat': 'Red meat and grills', 'poultry': 'Poultry and veal', 'pork': 'Pork and charcuterie', 'seafood': 'Fish and seafood',
              'pasta': 'Pasta and pizza', 'veg': 'Salads and vegetables', 'cheese': 'Cheese'}
 

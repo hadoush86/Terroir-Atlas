@@ -12,6 +12,7 @@ const CFR9 = { url: 'https://www.ecfr.gov/current/title-27/chapter-I/subchapter-
 const INAO = { url: 'https://www.inao.gouv.fr/', title: 'INAO: AOC/AOP and IGP', publisher: "Institut national de l'origine et de la qualité (INAO)", tier: 'official' };
 const KOPPEN = { url: 'https://doi.org/10.5194/hess-11-1633-2007', title: 'Peel, Finlayson and McMahon (2007), Updated world map of the Köppen-Geiger climate classification', publisher: 'Hydrology and Earth System Sciences 11:1633', tier: 'scholarly' };
 const CFR427 = { url: 'https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.27', title: '27 CFR § 4.27 Vintage wine', publisher: 'US Electronic Code of Federal Regulations (TTB)', tier: 'official' };
+const OIV333 = { url: 'https://www.oiv.int/public/medias/379/viti-2010-1-en.pdf', title: 'Resolution OIV/VITI 333/2010: definition of vitivinicultural terroir', publisher: 'International Organisation of Vine and Wine (OIV)', tier: 'official' };
 const WRB = { url: 'https://www.fao.org/soils-portal/data-hub/soil-classification/world-reference-base/en/', title: 'World Reference Base for Soil Resources', publisher: 'FAO / IUSS', tier: 'official' };
 
 /** [term, plain-English meaning, sources]. Legal terms first, then the atlas's own measures. */
@@ -27,6 +28,9 @@ const GLOSSARY = [
   ['Brut nature to doux (sparkling)', 'EU label terms for sparkling wine, in grams of sugar per litre. Brut nature: under 3. Extra brut: 0 to 6. Brut: under 12. Extra dry: 12 to 17. Dry (sec): 17 to 32. Demi-sec: 32 to 50. Doux: over 50.', [EU2019_33]],
   ['Sparkling, quality sparkling, semi-sparkling', 'EU categories by bubble pressure. Sparkling wine has at least 3 bar, quality sparkling wine at least 3.5 bar, and semi-sparkling (lightly fizzy) wine 1 to 2.5 bar.', [EU1308]],
   ['Liqueur wine (fortified)', 'EU category for wine with grape spirit added, usually 15% to 22% alcohol. Port, Sherry, Madeira and the French vins doux naturels belong here.', [EU1308]],
+  ['Wine from dried (raisined) grapes', 'EU category for wine made, without added sugar, from grapes left in the sun or shade to dry out partly. It must reach at least 16% potential alcohol (about 272 g of sugar per litre) and at least 9% actual alcohol, so most is sweet. Santorini’s sun-dried wines belong here.', [EU1308]],
+  ['Wine of overripe grapes', 'EU category for wine made, without added sugar, from grapes picked so ripe that their natural potential alcohol is above 15%; the finished wine has at least 12% actual alcohol.', [EU1308]],
+  ['Terroir', 'The OIV’s definition: an area where shared know-how about how the soil, landform, climate, landscape and living things interact with the way vines are grown gives its wines distinctive character. It is a descriptive idea, not a legal one; the legal side is the protected name (PDO, PGI, AVA).', [OIV333]],
   ['Dealcoholised', 'EU wine with no more than 0.5% alcohol. “Partially dealcoholised” means above 0.5% but below the usual minimum for its category. An area with a protected name allows either only if its own specification says so.', [EU2021_2117]],
   ['Contains sulphites', 'An allergen warning. EU labels must state it when wine has more than 10 mg of sulphur dioxide per litre; US labels must say “Contains sulfites” from 10 parts per million. Almost all wine carries it.', [EU1169, CFR432]],
   ['Winkler growing degree-days (GDD)', 'Season warmth: the sum of each day’s mean temperature above 10 °C, April to October in the north. Regions I (coolest) to V (hottest). The atlas computes it from monthly climate grids.', []],
@@ -44,7 +48,7 @@ export function levelMeaning(lvl) {
 }
 
 export const PAGE_SEARCH = [
-  ['#/glossary', 'Glossary', 'Wine terms explained', ['glossary', 'terms', 'pdo', 'pgi', 'aoc', 'ava', 'vintage', 'brut', 'sulphites', 'sulfites', 'allergen', 'dry', 'sweetness']],
+  ['#/glossary', 'Glossary', 'Wine terms explained', ['glossary', 'terms', 'pdo', 'pgi', 'aoc', 'ava', 'vintage', 'brut', 'sulphites', 'sulfites', 'allergen', 'dry', 'sweetness', 'terroir', 'raisined', 'dried grapes', 'overripe', 'pronunciation']],
   ['#/coverage', 'Coverage', 'What the atlas covers, and what not yet', ['coverage', 'missing countries', 'which countries', 'limits']],
   ['#/changes', 'What’s new', 'Change log', ['changes', 'change log', 'whats new', 'updates', 'version']],
   ['#/sources', 'How sources are kept up to date', 'Source refresh policy', ['sources', 'refresh', 'data policy', 'how up to date']],
@@ -54,7 +58,7 @@ export const PAGES = new Set(PAGE_SEARCH.map(p => p[0]));
 export function glossarySheet() {
   return `<h1>Glossary</h1><p class="sub">Wine terms used in the atlas, in plain English</p>
     <dl class="gloss">${GLOSSARY.map(([t, d, s]) => `<dt id="g-${esc(t.replace(/[^a-z]+/gi, '-').toLowerCase())}">${esc(t)}</dt><dd>${esc(d)}${s.length ? srcList(s) : ''}</dd>`).join('')}</dl>
-    <p class="note">Pronunciation guides are not available yet: the atlas has no free-licence source for them that it has checked.</p>`;
+    <p class="note">Pronunciation: region pages with typical guidance (for example Champagne, Chablis, Barolo, Santorini) show how to say the name, from Wiktionary (CC BY-SA 4.0). Other names have no checked pronunciation yet.</p>`;
 }
 
 export async function coverageSheet() {
@@ -76,12 +80,19 @@ export async function coverageSheet() {
     <p class="note">These countries make wine according to the OIV, but their official list of wine areas has not been loaded and checked yet, so the atlas shows no areas for them. Largest producers first.</p>
     <p>${todo.map(c => `${esc(c.name.en)}${prod(c) ? ` <span class="src">(${(prod(c) / 10).toFixed(prod(c) < 100 ? 1 : 0)} million litres a year)</span>` : ''}`).join(', ')}</p>
     ${none.length ? `<h2>No protected wine names (${none.length})</h2><p>${none.map(c => esc(c.name.en)).join(', ')}</p><p class="note">Checked: these EU countries have no wine PDO or PGI in the EU register.</p>` : ''}
+    <h2>Asked about: Uruguay, India and Thailand</h2>
+    <dl>
+      <dt>Uruguay</dt><dd>Uruguay’s wine law lets a label name a geographical indication only for grapes grown in that zone, and INAVI (the national wine institute) keeps a register of the producers entitled to use them (Decreto 283/993, articles 15 to 17). The atlas has not found an official, published list of the zones with their limits, so no areas are shown yet.${srcList([{ url: 'https://www.impo.com.uy/bases/decretos/283-1993', title: 'Decreto 283/993, Capítulo IV: Indicaciones geográficas', publisher: 'IMPO (Uruguay’s official gazette)', accessed: '2026-12-17', tier: 'official' }])}</dd>
+      <dt>India</dt><dd>India has one registered wine geographical indication: Nashik Valley Wine (application 123, registered 4 August 2010, Maharashtra). The register gives no boundary map, and its specification has not been read yet, so it is not on the map.${srcList([{ url: 'https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/123', title: 'GI application 123: Nashik Valley Wine', publisher: 'Geographical Indications Registry, Intellectual Property India', accessed: '2026-12-17', tier: 'official' }])}</dd>
+      <dt>Thailand</dt><dd>Thailand protects Khao Yai Wine as a geographical indication, granted in 2018. Thailand’s own register entry, with the area’s limits, has not been loaded and checked, so it is not on the map.${srcList([{ url: 'https://www.wipo.int/en/web/ip-advantage/w/stories/khao-yai-wine-thailand-s-award-winning-new-latitude-wine', title: 'Khao Yai Wine: Thailand’s award-winning new latitude wine', publisher: 'WIPO (World Intellectual Property Organization)', accessed: '2026-12-17', tier: 'reliable' }])}</dd>
+    </dl>
     <h2>Israel</h2><p>Israel is not covered. Grapes that originate there still appear with their true origin.</p>
     ${srcList([{ url: 'https://www.oiv.int/what-we-do/data-discovery-report', title: 'OIV Statistical Database (wine production)', publisher: 'International Organisation of Vine and Wine (OIV)', tier: 'official' }])}`;
 }
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['2026-12-17', '10.59', ['Beginner pages: what the wine tastes like (summary of the official tasting text), a general serving guide by colour, a link to every area with the same main grape, and the official story of the place, folded. No “not available” lines in Beginner.', 'Typical guidance added for Santorini (Wines of Greece) and Stellenbosch (Wines of South Africa).', 'China and Brazil pages say what the atlas covers there and its limits; the Coverage page explains Uruguay, India and Thailand.', 'Glossary: wine from dried grapes, wine of overripe grapes, terroir; pronunciation note updated.']],
   ['2026-12-17', '10.58', ['On a phone the open area’s pin moves clear of the title, the Layers button and the photo strip (also in landscape), and its name is written once.']],
   ['2026-12-17', '10.56', ['The Filter lists are now the app’s own lists, so a choice works the same with a mouse, a finger or the keyboard.',
     'Search with no match shows the words you typed.',
