@@ -5,7 +5,29 @@
  "wine": "Hermitage",
  "colour": "Red and white",
  "grape": "Syrah (red); Marsanne and Roussanne (white)",
- "say": [],
+ "say": [
+  {
+   "text": "Hermitage",
+   "ipa": "/ɛʁmitaʒ/",
+   "easy": "ehr-mee-TAHZH",
+   "src": [
+    {
+     "url": "https://fr.wiktionary.org/wiki/hermitage",
+     "title": "“hermitage”, pronunciation",
+     "publisher": "Wiktionary (CC BY-SA 4.0)",
+     "accessed": "2026-12-18",
+     "tier": "reliable"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Hermitage_AOC",
+     "title": "Hermitage AOC (pronunciation)",
+     "publisher": "Wikipedia (CC BY-SA 4.0)",
+     "accessed": "2026-12-18",
+     "tier": "reliable"
+    }
+   ]
+  }
+ ],
  "taste": {
   "text": "Red: deep, intense ruby; robust and full-bodied, becoming smooth and supple with age, when good vintages develop violet, spice and blackcurrant. White: golden, very smooth, with creamy, honeyed aromas of hazelnut, peach and apricot, some later showing iris and lime blossom.",
   "src": [
@@ -55,8 +77,22 @@
   ]
  },
  "food": {
-  "na": "Not available: Inter Rhône’s Hermitage page gives no food matches, and no other reliable source has been checked yet."
+  "text": "Red: game and red meat. White: white meat and river fish.",
+  "src": [
+   {
+    "url": "https://www.ardeche-hermitage.com/fr/decouvrir/autour-de-nos-vins/les-appellations/",
+    "title": "Les appellations (Hermitage)",
+    "publisher": "Ardèche Hermitage Tourisme (official tourist office, ardeche-hermitage.com)",
+    "accessed": "2026-12-18",
+    "tier": "reliable"
+   }
+  ]
  },
+ "foods": [
+  "meat",
+  "poultry",
+  "seafood"
+ ],
  "temp": {
   "text": "General guide: sparkling 6–8 °C; white 10–12 °C (12–14 °C for fuller whites); red 16–17 °C.",
   "general": true,

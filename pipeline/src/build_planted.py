@@ -21,7 +21,7 @@ for f in sorted((ROOT / 'data/curated').glob('*.json')):
     c = json.loads(f.read_text())
     if c.get('kind') == 'legal':
         continue
-    for n in re.split(r'[,()]| and ', c.get('grape', '')):
+    for n in re.split(r'[,;()]| and ', c.get('grape', '')):
         gid = names.get(n.strip().lower())
         if gid and c['id'] not in [x[0] for x in out[gid]]:
             out[gid].append([c['id'], None])  # main grape by the region's wine body (typical), no share given

@@ -6,7 +6,7 @@ field says "Not available" and why. Wording is our own summary of the source, no
 
 Run: python3 pipeline/src/build_curated.py
 """
-import json, pathlib
+import json, pathlib, re
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 OUT = ROOT / 'data/curated'
@@ -48,7 +48,6 @@ BECKETT_SHIRAZ = {**S('https://www.matchingfoodandwine.com/news/pairings/5-of-th
 SA_CRUSH = {**S('https://www.safarmer.com.au/crush-survey-shows-a-rebound-in-2025/', 'Crush survey shows a rebound in 2025 (reporting Wine Australia’s SA Winegrape Crush Survey 2025)', 'SA Farmer (South Australian Farmers Federation)', 'reliable'), 'accessed': '2026-12-17'}
 NVV = S('https://napavintners.com/napa_valley/', 'Napa Valley', 'Napa Valley Vintners')
 VISIT_NAPA = S('https://www.napavalley.com/blog/napa-valley-cabernet-sauvignon/', 'Napa Valley Cabernet Sauvignon: its history, character and pairings (Shana Clarke, 25 Jan 2023)', 'Visit Napa Valley (napavalley.com)', 'reliable')
-NASS = S('https://www.nass.usda.gov/sites/default/files/Statistics_by_State/California/Publications/Specialty_and_Other_Releases/Grapes/Crush/Final/2025/2025_final_gcbtb08.csv', 'California Grape Crush Report, 2025 crop, final, table 8 (weighted average price by district)', 'USDA National Agricultural Statistics Service (public domain)')
 
 
 def WIKT(word):
@@ -329,17 +328,66 @@ C['de-mosel'] = {
 }
 
 IR_HERM = S2('https://www.vins-rhone.com/en/cotes-du-rhone-cru-aoc-hermitage', 'Hermitage (Côtes du Rhône cru)', 'Inter Rhône (vins-rhone.com)')
+def S3(url, title, pub, tier='official'):
+    return {**S(url, title, pub, tier), 'accessed': '2026-12-18'}
+WIKT3 = lambda word: S3(f'https://en.wiktionary.org/wiki/{word}', f'“{word}”, pronunciation', 'Wiktionary (CC BY-SA 4.0)', 'reliable')
+FR_WIKT_HERM = S3('https://fr.wiktionary.org/wiki/hermitage', '“hermitage”, pronunciation', 'Wiktionary (CC BY-SA 4.0)', 'reliable')
+WP_HERM = S3('https://en.wikipedia.org/wiki/Hermitage_AOC', 'Hermitage AOC (pronunciation)', 'Wikipedia (CC BY-SA 4.0)', 'reliable')
+AH_HERM = S3('https://www.ardeche-hermitage.com/fr/decouvrir/autour-de-nos-vins/les-appellations/', 'Les appellations (Hermitage)', 'Ardèche Hermitage Tourisme (official tourist office, ardeche-hermitage.com)', 'reliable')
+STILL_TEMP = {'text': 'General guide: white 10–12 °C (12–14 °C for fuller whites); red 16–17 °C.', 'general': True, 'src': [BIVB_TEMP]}
+
 C['fr-hermitage'] = {
     'wine': 'Hermitage', 'colour': 'Red and white', 'grape': 'Syrah (red); Marsanne and Roussanne (white)',
-    'say': [],
+    'say': [{'text': 'Hermitage', 'ipa': '/ɛʁmitaʒ/', 'easy': 'ehr-mee-TAHZH', 'src': [FR_WIKT_HERM, WP_HERM]}],
     'taste': {'text': 'Red: deep, intense ruby; robust and full-bodied, becoming smooth and supple with age, when good vintages develop violet, spice and blackcurrant. White: golden, very smooth, with creamy, honeyed aromas of hazelnut, peach and apricot, some later showing iris and lime blossom.', 'src': [IR_HERM]},
     'style': {'text': 'Reds are Syrah, with up to 15 % Roussanne and/or Marsanne; whites are Marsanne and Roussanne. A straw wine (vin de paille) is being revived by some growers.', 'src': [IR_HERM]},
     'age': {'text': 'Reds age well for around 10 years.', 'src': [IR_HERM]},
     'area': {'text': 'One granite hill above the Rhône, on its left bank, in Tain-l’Hermitage, Crozes-Hermitage and Larnage (Drôme). Mostly south-facing and sheltered from north winds. Granite sand with mica-schist and gneiss, rounded pebbles near the river; named plots include Bessards (granite, for reds), Méal (limestone, flint and pebbles), Greffieux, and Murets and Dionnières (clay, for whites). Wine was made here in Roman times; the name recalls a knight who lived on the hill as a hermit from 1224.', 'src': [IR_HERM]},
-    'food': NA('Not available: Inter Rhône’s Hermitage page gives no food matches, and no other reliable source has been checked yet.'),
+    'food': {'text': 'Red: game and red meat. White: white meat and river fish.', 'src': [AH_HERM]},
+    'foods': ['meat', 'poultry', 'seafood'],
     'temp': TEMP_ALL, 'decant': RED_DECANT, 'glass': RED_GLASS,
     'try': [{'id': 'fr-crozes-hermitage', 'why': 'Its rules also name Syrah, Marsanne and Roussanne'}],
     'producers': {'tiers': [], 'note': 'Tiers not given: no official or reliable source that ranks Hermitage producers has been checked.'},
+}
+
+CIVB = 'Conseil Interprofessionnel du Vin de Bordeaux (bordeaux.com)'
+CIVB_GRAPES = S3('https://www.bordeaux.com/en/grape-varieties/', 'Grape varieties', CIVB)
+CIVB_STYLES = S3('https://www.bordeaux.com/en/wine-styles/', 'Bordeaux wine styles', CIVB)
+CIVB_BDX = S3('https://www.bordeaux.com/en/designations/bordeaux-bordeaux-superieur-and-cremant/', 'Bordeaux, Bordeaux Supérieur and Crémant', CIVB)
+C['fr-bordeaux'] = {
+    'wine': 'Bordeaux', 'colour': 'Red, white and rosé', 'grape': 'Merlot, Cabernet Sauvignon, Cabernet Franc',
+    'say': [{'text': 'Bordeaux', 'ipa': '/bɔɹˈdoʊ/', 'easy': 'bor-DOH', 'src': [WIKT3('Bordeaux')]}],
+    'taste': {'text': 'Reds range from light and fruity (fresh red fruit, supple) to balanced, silky and structured wines with ripe fruit, floral or spicy notes and firm tannins. Dry whites are crisp and floral (apple, pear, lemon) or rounder with white and yellow fruit, hazelnut and honey; sweet whites show honey and candied fruit; rosés and clairet bring fresh red berries.', 'src': [CIVB_STYLES]},
+    'style': {'text': 'Most Bordeaux wines are blends of several varieties, across red, dry and sweet white, rosé and clairet (a deep rosé / light red style).', 'src': [CIVB_GRAPES, CIVB_STYLES]},
+    'grapes': {'text': 'Six main varieties form the foundation of Bordeaux: among reds, Merlot (66 %), Cabernet Sauvignon (22.5 %) and Cabernet Franc (9.5 %), with Petit Verdot, Malbec and Carménère making up 2 %; among whites, Sauvignon Blanc (45 %), Sémillon (42 %) and Muscadelle (5 %), with Colombard, Merlot Blanc, Sauvignon Gris and Ugni Blanc making up 8 %.', 'src': [CIVB_GRAPES]},
+    'age': {'text': 'Light reds, rosés, clairets and floral dry whites are best young (within 1–3 years); fuller reds keep 5–10 years and structured reds 10–20 years; rounder dry whites 3–5 years.', 'src': [CIVB_STYLES]},
+    'area': {'text': 'Stretches across both banks of the Garonne and Dordogne rivers and the land between them, shaped by the Atlantic Ocean, the rivers and rolling hillsides.', 'src': [CIVB_BDX]},
+    'food': {'text': 'Reds with red meat, slow-cooked stews, lasagna, mushrooms or roasted vegetables; dry whites with seafood, grilled fish, salads, poultry or risotto; rosé and clairet with grilled dishes, salads and mild cheeses.', 'src': [CIVB_STYLES]},
+    'foods': ['meat', 'seafood', 'poultry', 'veg', 'pasta', 'cheese'],
+    'temp': STILL_TEMP, 'decant': RED_DECANT, 'glass': RED_GLASS,
+    'try': [{'id': 'fr-bordeaux-superieur', 'why': 'Same permitted Bordeaux varieties, with stricter ageing rules in its specification'},
+            {'id': 'fr-cotes-de-bordeaux', 'why': 'Same Bordeaux blend varieties across the hillside appellations'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official or reliable source that ranks Bordeaux AOC producers has been checked.'},
+}
+
+CVC = 'Consorzio Vino Chianti (consorziovinochianti.it)'
+CVC_ID = S3('https://www.consorziovinochianti.it/identikit-chianti/', 'Identikit Chianti', CVC)
+CVC_TYPES = S3('https://www.consorziovinochianti.it/le-tipologia-di-chianti/', 'Le tipologie di Chianti', CVC)
+CVC_LANDS = S3('https://www.consorziovinochianti.it/le-terre-del-vino-chianti/', 'Le terre del vino Chianti', CVC)
+CVC_ROSE = S3('https://www.consorziovinochianti.it/il-chianti-rose/', 'Il Chianti Rosé', CVC)
+VT_CH = S3('https://www.visittuscany.com/en/flavors/chianti-docg/', 'Chianti DOCG', 'Visit Tuscany (official tourism site of the Tuscany Region)', 'reliable')
+C['it-chianti'] = {
+    'wine': 'Chianti', 'colour': 'Red and rosé', 'grape': 'Sangiovese',
+    'say': [{'text': 'Chianti', 'ipa': '/kiˈɑnti/', 'easy': 'kee-AHN-tee', 'src': [WIKT3('Chianti')]}],
+    'taste': {'text': 'Translucent ruby red, turning garnet with age; dry, savoury and slightly tannic, with violet and small red-berry aromas. Young Annata wines are light-bodied, fresh and crisp; Superiore has more body and concentration; Riserva develops dark forest fruit, earthy and oak-aged notes; Rosé is pale pink, dry, fresh and fruity.', 'src': [CVC_ID, CVC_TYPES, CVC_ROSE]},
+    'style': {'text': 'By its rules, at least 60 % and up to 100 % Sangiovese, with up to 40 % other authorised Tuscan varieties (white grapes at most 10 %; Cabernet Franc and Cabernet Sauvignon at most 15 %, or 10 % in Colli Senesi). Made as Annata, Superiore, Riserva and Rosé, and in eight sub-zones.', 'src': [CVC_ID, CVC_TYPES, CVC_ROSE]},
+    'age': {'text': 'By its rules: Annata is released from 1 March after the harvest (1 September for Superiore, Rùfina and Colli Fiorentini; 1 December of the harvest year for Rosé); Riserva ages at least 24 months in cellar before release. Young Chianti is drunk fresh, while structured sub-zone and Riserva wines keep for medium to long ageing.', 'src': [CVC_ID, CVC_TYPES, CVC_ROSE]},
+    'area': {'text': 'Covers the Tuscan provinces of Florence, Siena, Arezzo, Pisa, Pistoia and Prato, with eight sub-zones: Colli Aretini, Colli Fiorentini, Colli Senesi, Colline Pisane, Montalbano, Montespertoli, Rùfina and Terre di Vinci.', 'src': [CVC_LANDS, CVC_ID]},
+    'food': {'text': 'Young Chianti works throughout a meal and with ragù pasta sauces, boiled meats and stews; more structured, moderately aged styles pair with poultry and roast white meats; fuller aged wines and Riserva suit roasts, game and aged cheeses.', 'src': [VT_CH]},
+    'foods': ['pasta', 'meat', 'poultry', 'cheese'],
+    'temp': RED_TEMP, 'decant': RED_DECANT, 'glass': RED_GLASS,
+    'try': [{'id': 'it-vino-nobile-di-montepulciano', 'why': 'Sangiovese-led Tuscan red by its rules (named Prugnolo Gentile locally)'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official or reliable source that ranks Chianti DOCG producers has been checked.'},
 }
 
 FOOD_TAGS = {'meat': 'Red meat and grills', 'poultry': 'Poultry and veal', 'pork': 'Pork and charcuterie', 'seafood': 'Fish and seafood',
@@ -349,9 +397,22 @@ if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     for f in OUT.glob('*.json'):
         f.unlink()
-    # owner decision, 17 Dec 2026: no prices anywhere in the app (the owner has no price information to stand behind)
-    for c in C.values():
-        c.pop('price', None)
+    # owner decision, 17 Dec 2026: no prices anywhere in the app (the owner has no price information to stand behind).
+    # Fail instead of silently dropping, so a price can never be written into the source again unnoticed.
+    PRICE_KEY = re.compile(r'price|cost|budget|prix|preis|precio|prezzo', re.I)
+    PRICE_VAL = re.compile(r'\b(?:prices?|priced|pricing|per\s+bottle)\b|[€£]\s*\d|\d\s*[€£]|\$\s*\d|\b(?:EUR|USD|GBP)\s*\d|\d\s*(?:EUR|USD|GBP)\b', re.I)
+    def no_price(o, where):
+        if isinstance(o, dict):
+            for k, v in o.items():
+                assert not PRICE_KEY.search(k), f'{where}: price field {k!r} is not allowed (owner decision)'
+                if isinstance(v, str) and k != 'url':
+                    assert not PRICE_VAL.search(v), f'{where}.{k}: price/currency wording not allowed: {v!r}'
+                no_price(v, f'{where}.{k}')
+        elif isinstance(o, list):
+            for i, v in enumerate(o):
+                no_price(v, f'{where}[{i}]')
+    for rid, c in C.items():
+        no_price(c, rid)
     for rid, c in C.items():
         assert (ROOT / f'data/regions/{rid}.json').exists(), rid
         for t in c.get('try', []):

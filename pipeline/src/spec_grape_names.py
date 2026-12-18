@@ -18,10 +18,16 @@ RAW = ROOT / "pipeline/raw"
 def main():
     res = json.loads((RAW / "eu_variety_resolution.json").read_text())
     vivc2slug = {}
+    canonical = {}
     for p in GR.glob("*.json"):
         g = json.loads(p.read_text())
         if isinstance(g, dict) and g.get("vivc"):
             vivc2slug[g["vivc"]] = p.stem
+            canonical[p.stem] = {
+                n.strip().lower()
+                for n in (g.get("display_name"), g.get("prime_name"))
+                if n and n.strip()
+            }
     spec = {}
     with open(RAW / "eu_pdo/PDO_EU_id.csv", encoding="utf-8-sig") as f:
         for row in csv.DictReader(f):
@@ -41,8 +47,11 @@ def main():
         for nm in names:
             v = (res.get(nm) or {}).get("vivc")
             slug = vivc2slug.get(v)
-            if slug in permitted and slug not in out:
-                out[slug] = re.sub(r"\s+(B|N|Rs|Rg|G|Gr|R|BL|RS)$", "", nm)
+            if slug in permitted:
+                clean = re.sub(r"\s+(B|N|Rs|Rg|G|Gr|R|BL|RS)$", "", nm)
+                # If multiple CSV synonyms resolve to the same variety, prefer the variety's display/prime name.
+                if slug not in out or (clean.lower() in canonical.get(slug, ()) and out[slug].lower() not in canonical.get(slug, ())):
+                    out[slug] = clean
         if out and r["grapes"].get("spec_names") != out:
             r["grapes"]["spec_names"] = out
             r["grapes"]["spec_names_source"] = "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"

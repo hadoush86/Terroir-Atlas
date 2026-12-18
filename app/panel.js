@@ -279,7 +279,7 @@ function glanceBlock(r, c, gn, t, cu, sd) {
   const main = g?.principal?.length ? g.principal : null;
   // The official list of main grapes is not ranked, so where the region's wine body names its main grape, Beginner shows that instead.
   if (main && !cu?.grape) rows.push(`<dt>Main grapes</dt><dd>${main.slice(0, 3).map(x => esc(g.spec_names?.[x] || gn[x]?.[0] || x.replace(/-/g, ' '))).join(', ')}${main.length > 3 ? ` and ${main.length - 3} more (all under Expert)` : ''}</dd>`);
-  else if (g?.permitted?.length && !cu?.grape) rows.push(`<dt>Grapes allowed</dt><dd>${g.permitted.slice(0, 3).map(x => esc(g.spec_names?.[x] || gn[x]?.[0] || x.replace(/-/g, ' '))).join(', ')}${g.permitted.length > 3 ? ` and ${g.permitted.length - 3} more (all under Expert)` : ''}</dd>`);
+  else if (g?.permitted?.length && g.permitted.length <= 3 && !cu?.grape) rows.push(`<dt>Grapes allowed</dt><dd>${g.permitted.slice(0, 3).map(x => esc(g.spec_names?.[x] || gn[x]?.[0] || x.replace(/-/g, ' '))).join(', ')}</dd>`);
   const sdCol = ['red', 'white', 'rose', 'orange'].filter(k => (sd?.wines || []).some(w => colsOf(w).includes(k)));
   if (!st?.colours?.length && sdCol.length) rows.push(`<dt>Colour <span class="typ">official</span></dt><dd>${sdCol.map(x => esc(COLOUR_WORD[x] || x)).join(', ')} <span class="src">(the wines the official rule book describes)</span></dd>`);
   else if (t && !st?.colours?.length) rows.push(`<dt>Colour <span class="typ">typical</span></dt><dd>${colourWords(t.colours)}</dd>`);
@@ -507,8 +507,9 @@ function typicalBlock(t) {
     <p class="note">${escN(t.note)}</p>${srcList(t.sources)}`;
 }
 
-// ---- Typical guidance (Phase 2 rework, 16 Dec 2026): how a region's wine is usually tasted, served, matched with food and
-// priced, from the region's own wine body or another named source. Built by pipeline/src/build_curated.py. Typical, never a rule.
+// ---- Typical guidance (Phase 2 rework, 16 Dec 2026): how a region's wine is usually tasted, served and matched with
+// food, from the region's own wine body or another named source (never prices: tests/content_gate.mjs fails on any).
+// Built by pipeline/src/build_curated.py. Typical, never a rule.
 let curatedIxP = null;
 async function curatedData(id) {
   const ix = await (curatedIxP ||= getJSON('data/web/curated.json').then(a => new Set(a)).catch(() => new Set()));
@@ -526,7 +527,7 @@ function cuRow(label, v, extraSrc, ex = false) { // ex: Expert-only detail (Begi
   if (!v) return '';
   if (ex && !v.na) return cuRow(label, v, extraSrc).replace(/<dt>/, '<dt class="expert-only">').replace(/<dd>/, '<dd class="expert-only">');
   if (v.na) return `<dt class="expert-only">${label}</dt><dd class="na expert-only">${esc(v.na)}${extraSrc ? `<span class="cu-src">Source: ${srcMini(extraSrc)}</span>` : ''}</dd>`;
-  return `<dt>${label}</dt><dd>${v.tier ? `<b>${esc(v.tier)}.</b> ` : ''}${esc(v.text)}${v.general ? ' <span class="typ">general guide</span>' : ''}<span class="cu-src">Source: ${srcMini(v.src)}</span></dd>`;
+  return `<dt>${label}</dt><dd>${esc(v.text)}${v.general ? ' <span class="typ">general guide</span>' : ''}<span class="cu-src">Source: ${srcMini(v.src)}</span></dd>`;
 }
 async function curatedBlock(cu, gn = {}) {
   if (!cu) return '';
@@ -538,7 +539,7 @@ async function curatedBlock(cu, gn = {}) {
   const tiers = cu.producers?.tiers || [];
   const legal = cu.kind === 'legal';
   // the grape page link, the same on every page (review: Santorini's suggestions had no Assyrtiko link)
-  const gIds = (cu.grape || '').split(/[,()]| and /).map(x => x.trim().toLowerCase()).filter(Boolean)
+  const gIds = (cu.grape || '').split(/[,;()]| and /).map(x => x.trim().toLowerCase()).filter(Boolean)
     .map(n => Object.keys(gn).find(id => (gn[id]?.[0] || '').toLowerCase() === n)).filter(Boolean);
   return `<section class="curated"><h2>${legal ? 'What its rules say' : 'How it is usually enjoyed'}: ${esc(cu.wine)}</h2>
     ${legal ? `<p class="typ-label"><span class="typ">Official rules</span> Read from the area's own rule book; the serving guide is general.</p>`
@@ -690,7 +691,7 @@ function gapsBlock(gp) {
 /** Appellations permitting a grape, grouped by country name with counts; the grape's home country first, then by size.
  *  Each group is folded; long groups show the first 30 and keep the rest behind "Show all". */
 /** Long lists are built only when opened (Phase 5: family pages put thousands of links in the page). */
-document.addEventListener('toggle', async e => {
+if (typeof document !== 'undefined') document.addEventListener('toggle', async e => {
   const d = e.target; if (!(d instanceof HTMLDetailsElement) || !d.open) return;
   for (const el of d.querySelectorAll(':scope > [data-lazy-links], :scope > [data-lazy-plain]')) {
     const ids = (el.dataset.lazyLinks ?? el.dataset.lazyPlain).split(',').filter(Boolean);
@@ -830,7 +831,7 @@ function legendBase(layers, meta, id) {
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v10-67';
+export const APP_VERSION = 'ta-v10-68';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]
@@ -862,8 +863,8 @@ export function aboutHTML(themePref = 'system') {
   <li>Statistics: OIV (International Organisation of Vine and Wine).</li>
   <li>Typical grapes: California Grape Acreage Report, USDA National Agricultural Statistics Service (public domain); vineyard area by variety, Instituto Nacional de Vitivinicultura, Argentina (CC BY 4.0); AVA county lists from the UC Davis Library AVA project (CC0).</li>
   <li>Signature grapes on country pages: Eurostat, Main vine varieties by age group (vit_t4), vineyard surveys 2015 and 2020 (CC BY 4.0).</li>
-  <li>Pronunciations: Wiktionary (CC BY-SA 4.0), entries Chablis, Champagne, Barolo, Nebbiolo, Marlborough, Mendoza, Napa, Shiraz and Santorini.</li>
-  <li>Typical serving, food and producer guidance (fourteen regions): summarised in our own words, with a link on every line, from the regions' wine bodies (Inter Rhône, Consejo Regulador DOCa Rioja, Consorzio Vino Chianti Classico, Deutsches Weininstitut, Moselwein e.V., Wines of British Columbia, Comité Champagne, BIVB, Consorzio di Tutela Barolo Barbaresco Alba Langhe e Dogliani, New Zealand Winegrowers, Wine Marlborough, Wines of Argentina, Barossa Australia, Napa Valley Vintners, Wines of Greece, Wines of South Africa), Visit Napa Valley and Visit Tuscany (Tuscany Region). Grape guides (Cabernet Sauvignon, Chardonnay, Pinot Noir): from the CIVB (Bordeaux), the BIVB (Bourgogne), the Deutsches Weininstitut and Visit Napa Valley; pronunciations from Wiktionary (CC BY-SA 4.0). Vale dos Vinhedos and Yantai show what their own official rules say (INPI, Brazil; the EU eAmbrosia register). Glossary tasting words are reworded from Wikipedia (CC BY-SA 4.0). The general serving guide by wine colour on other region pages is summarised from BIVB. No text is copied.</li>
+  <li>Pronunciations: Wiktionary (CC BY-SA 4.0), entries Bordeaux, Chablis, Champagne, Rioja, Chianti, Barolo, Nebbiolo, Mosel, Riesling, Hermitage (with Wikipedia CC BY-SA 4.0), Marlborough, Mendoza, Napa, Shiraz and Santorini.</li>
+  <li>Typical serving, food and producer guidance (sixteen regions): summarised in our own words, with a link on every line, from the regions' wine bodies (CIVB Bordeaux, Inter Rhône, Consejo Regulador DOCa Rioja, Consorzio Vino Chianti, Consorzio Vino Chianti Classico, Deutsches Weininstitut, Moselwein e.V., Wines of British Columbia, Comité Champagne, BIVB, Consorzio di Tutela Barolo Barbaresco Alba Langhe e Dogliani, New Zealand Winegrowers, Wine Marlborough, Wines of Argentina, Barossa Australia, Napa Valley Vintners, Wines of Greece, Wines of South Africa), Visit Napa Valley, Visit Tuscany (Tuscany Region) and Ardèche Hermitage Tourisme. Grape guides (Cabernet Sauvignon, Chardonnay, Pinot Noir): from the CIVB (Bordeaux), the BIVB (Bourgogne), the Deutsches Weininstitut and Visit Napa Valley; pronunciations from Wiktionary (CC BY-SA 4.0). Vale dos Vinhedos and Yantai show what their own official rules say (INPI, Brazil; the EU eAmbrosia register). Glossary tasting words are reworded from Wikipedia (CC BY-SA 4.0). The general serving guide by wine colour on other region pages is summarised from BIVB. No text is copied.</li>
   <li>Grapes: VIVC, Vitis International Variety Catalogue (JKI Geilweilerhof).</li>
   <li>Country borders: Natural Earth (public domain); Eurostat GISCO for checks. Names: Wikidata (CC0).</li>
   <li>National registers and boundaries: Chile, Decreto 464 and Biblioteca del Congreso Nacional (BCN) administrative limits; Argentina, INV and

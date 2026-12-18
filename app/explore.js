@@ -33,7 +33,7 @@ export const filter = { ...DEF };
 export function resetFilter() { Object.assign(filter, DEF); }
 export const activeCount = () => Object.values(filter).filter(v => v != null).length;
 
-// Style (the atlas's style pages), country, and the food and price filters (Phase 2 rework): food and price exist only
+// Style (the atlas's style pages), country, and the food filter (Phase 2 rework; no prices, owner decision 17 Dec): food exists only
 // where checked typical guidance has been written (data/web/curated_facets.json); nothing is guessed for the rest.
 let facetsP = null;
 export function loadFacets() {
