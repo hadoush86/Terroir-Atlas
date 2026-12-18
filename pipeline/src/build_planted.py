@@ -16,6 +16,7 @@ for f in sorted((ROOT / 'data/typical').glob('*.json')):
             out[g['id']].append([d['id'], round(g['pct'], 1)])
 names = {v[0].lower(): k for k, v in json.loads((ROOT / 'data/web/grapes.json').read_text()).items()}
 names['shiraz'] = 'syrah'  # Australia's name for Syrah (VIVC synonym)
+names['meunier'] = 'pinot-meunier'  # Champagne's name for Pinot Meunier (VIVC synonym)
 import re
 for f in sorted((ROOT / 'data/curated').glob('*.json')):
     c = json.loads(f.read_text())

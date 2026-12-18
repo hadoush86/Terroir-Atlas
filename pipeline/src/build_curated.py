@@ -17,11 +17,21 @@ def S(url, title, publisher, tier='official'):
     return {'url': url, 'title': title, 'publisher': publisher, 'accessed': ACC, 'tier': tier}
 
 
-# ---------------------------------------------------------------- sources (all read on 2026-12-16)
-CH_SERVE = S('https://www.champagne.fr/en/champagne-tasting/preparations-for-drinking-champagne', 'Preparations for drinking Champagne', 'Comité Champagne')
-CH_GRAPES = S('https://www.champagne.fr/en/about-champagne/a-great-blended-wine/champagne-and-its-grape-varieties', 'Champagne and its grape varieties', 'Comité Champagne')
-CH_GLANCE = S('https://www.champagne.fr/en/find-out-more/champagne-at-a-glance', 'Champagne at a glance (key figures 2025)', 'Comité Champagne')
-CH_MADE = S('https://www.champagne.fr/en/about-champagne/how-champagne-is-made', 'How Champagne is made', 'Comité Champagne')
+def S3(url, title, publisher, tier='official'):
+    return {**S(url, title, publisher, tier), 'accessed': '2026-12-18'}
+
+
+WIKT3 = lambda word: S3(f'https://en.wiktionary.org/wiki/{word}', f'“{word}”, pronunciation', 'Wiktionary (CC BY-SA 4.0)', 'reliable')
+
+
+# ---------------------------------------------------------------- sources (all read on 2026-12-16; Champagne, Barolo, Napa refreshed 2026-12-18)
+CH_SERVE = S3('https://www.champagne.fr/en/champagne-tasting/preparations-for-drinking-champagne', 'Preparations for drinking Champagne', 'Comité Champagne')
+CH_GRAPES = S3('https://www.champagne.fr/en/about-champagne/a-great-blended-wine/champagne-and-its-grape-varieties', 'Champagne and its grape varieties', 'Comité Champagne')
+CH_GLANCE = S3('https://www.champagne.fr/en/find-out-more/champagne-at-a-glance', 'Champagne at a glance (key figures 2025)', 'Comité Champagne')
+CH_MADE = S3('https://www.champagne.fr/en/about-champagne/how-champagne-is-made', 'How Champagne is made', 'Comité Champagne')
+CH_TASTE = S3('https://www.champagne.fr/en/champagne-tasting/the-tasting-experience', 'The tasting experience (aromas and palate)', 'Comité Champagne')
+CH_CLIMATE = S3('https://www.champagne.fr/en/about-champagne/the-champagne-terroir/champagne-and-its-climate', 'Champagne and its climate', 'Comité Champagne')
+TF_CHAMP = S3('https://www.tastefrance.com/magazine/wine/5-champagne-pairings-and-2-tips-holiday-menus', '5 champagne pairings and 2 tips for holiday menus', 'Taste France (French Ministry of Agriculture and Food Sovereignty)', 'reliable')
 CB_SERVE = S('https://www.chablis-wines.com/tasting/the-art-of-tasting/serving/serving,1835,7682.html', 'Serving Chablis', 'BIVB (Bureau Interprofessionnel des Vins de Bourgogne), chablis-wines.com')
 CB_STORE = S('https://www.chablis-wines.com/tasting/the-art-of-tasting/10-storage-tips/tips-for-storing-chablis,1837,7684.html', 'Tips for storing Chablis', 'BIVB, chablis-wines.com')
 CB_FOOD = S('https://www.chablis-wines.com/tasting/chablis-awakens-the-senses/local-cuisine/local-cuisine,1841,7687.html', 'Chablis and local cuisine', 'BIVB, chablis-wines.com')
@@ -32,8 +42,8 @@ CB_GC = S('https://www.chablis-wines.com/explore/chablis-appellations/chablis-gr
 CB_PETIT = S('https://www.chablis-wines.com/explore/chablis-appellations/petit-chablis/petit-chablis,1817,7659.html', 'Petit Chablis appellation', 'BIVB, chablis-wines.com')
 BIVB_TEMP = S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-temperature/serving-temperature-revealing-aromas,3465,17603.html', 'Serving temperature, revealing aromas (general guide by wine type)', 'BIVB, bourgogne-wines.com')
 BIVB_CARAFE = S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/using-a-carafe-or-decanter/using-a-carafe-or-decanter-to-express-the-full-aromatic-personality-of-a-wine,3463,17601.html', 'Using a carafe or decanter (general guide)', 'BIVB, bourgogne-wines.com')
-BAROLO = S('https://www.langhevini.it/en/le-denominazioni-tutelate-dal-consorzio/barolo-docg/', 'Barolo DOCG', 'Consorzio di Tutela Barolo Barbaresco Alba Langhe e Dogliani')
-LANGHE = S('https://www.langhevini.it/en/langhe/', 'Langhe (gastronomic pairings)', 'Consorzio di Tutela Barolo Barbaresco Alba Langhe e Dogliani')
+BAROLO = S3('https://www.langhevini.it/en/le-denominazioni-tutelate-dal-consorzio/barolo-docg/', 'Barolo DOCG', 'Consorzio di Tutela Barolo Barbaresco Alba Langhe e Dogliani')
+LANGHE = S3('https://www.langhevini.it/en/langhe/', 'Langhe (gastronomic pairings)', 'Consorzio di Tutela Barolo Barbaresco Alba Langhe e Dogliani')
 NZ_REGION = S('https://www.nzwine.com/en/regions/marlborough/', 'Marlborough', 'New Zealand Winegrowers (nzwine.com)')
 NZ_SB = S('https://www.nzwine.com/en/winestyles/sauvignonblanc/', 'Sauvignon Blanc', 'New Zealand Winegrowers (nzwine.com)')
 WM_VAR = S('https://www.marlboroughwinenz.com/varieties', 'Varieties', 'Wine Marlborough (regional wine body)')
@@ -46,7 +56,8 @@ BIVB_GLASS = S('https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-s
 HALLIDAY = {**S('https://www.winecompanion.com.au/imported/locations/sa/barossa/barossa-valley', 'Barossa Valley (facts from James Halliday’s Wine Atlas of Australia)', 'Halliday Wine Companion', 'reliable'), 'accessed': '2026-12-17'}
 BECKETT_SHIRAZ = {**S('https://www.matchingfoodandwine.com/news/pairings/5-of-the-best-food-pairings-for-australian-shiraz/', 'Six of the best food pairings for Australian Shiraz (Fiona Beckett, 26 Jan 2025)', 'Matching Food & Wine', 'reliable'), 'accessed': '2026-12-17'}
 SA_CRUSH = {**S('https://www.safarmer.com.au/crush-survey-shows-a-rebound-in-2025/', 'Crush survey shows a rebound in 2025 (reporting Wine Australia’s SA Winegrape Crush Survey 2025)', 'SA Farmer (South Australian Farmers Federation)', 'reliable'), 'accessed': '2026-12-17'}
-NVV = S('https://napavintners.com/napa_valley/', 'Napa Valley', 'Napa Valley Vintners')
+NVV = S3('https://napavintners.com/napa_valley/', 'About the Napa Valley AVA', 'Napa Valley Vintners (napavintners.com)')
+NVV_CS = S3('https://wine.napavintners.com/wine/cabernet-sauvignon', 'Napa Valley Cabernet Sauvignon: facts, pairings, history', 'Napa Valley Vintners (wine.napavintners.com)')
 VISIT_NAPA = S('https://www.napavalley.com/blog/napa-valley-cabernet-sauvignon/', 'Napa Valley Cabernet Sauvignon: its history, character and pairings (Shana Clarke, 25 Jan 2023)', 'Visit Napa Valley (napavalley.com)', 'reliable')
 
 
@@ -84,14 +95,16 @@ C['fr-chablis'] = {
 C['fr-champagne'] = {
     'wine': 'Champagne', 'colour': 'sparkling', 'grape': 'Pinot Noir, Chardonnay, Meunier',
     'say': [{'text': 'Champagne', 'ipa': '/ʃæmˈpeɪn/', 'easy': 'sham-PAYN', 'src': [WIKT('champagne')]}],
-    'style': {'text': 'A blended sparkling wine. Chardonnay brings freshness, Pinot Noir body and structure, Meunier roundness. About 90 % of Champagne is Brut.', 'src': [CH_GRAPES, CH_SERVE]},
-    'taste': {'text': 'Sweetness on the label: Extra Brut 0–6 g/l, Brut under 12 g/l, Extra Dry 12–17, Sec 17–32, Demi-sec 32–50, Doux over 50. Blanc de Blancs is made from white grapes only.', 'src': [CH_SERVE, CH_GRAPES]},
-    'grapes': {'text': 'Vineyard: Pinot Noir 38 %, Chardonnay 32 %, Meunier 30 % (2025); five other old varieties make up about 0.3 %.', 'src': [CH_GLANCE, CH_GRAPES]},
-    'temp': {'text': '8–10 °C: chilled, not ice-cold. 20–30 minutes in an ice bucket before serving.', 'src': [CH_SERVE]},
-    'glass': {'text': 'A tall, bulbous tulip-shaped glass narrowing at the top; flutes and coupes do not show it at its best.', 'src': [CH_SERVE]},
+    'style': {'text': 'A blended sparkling wine. Chardonnay brings freshness and chalky minerality, Pinot Noir body and punch, and Meunier roundness and unctuous texture. About 90 % of Champagne is Brut; sweetness levels run from Extra Brut (0–6 g/l) and Brut (under 12 g/l) to Demi-sec (32–50) and Doux (over 50). Blanc de Blancs is made from white grapes only.', 'src': [CH_GRAPES, CH_SERVE, CH_TASTE]},
+    'taste': {'text': 'Fine, lively bubbles lift aromas that evolve with age: Chardonnay brings white flowers (hawthorn, acacia, orange blossom), citrus, apple, pear and a brisk, saline chalky minerality; Pinot Noir and Meunier add stone fruit (peach, apricot), red and black berries, floral notes and spice.', 'src': [CH_TASTE]},
+    'grapes': {'text': 'Vineyard (34,200 ha): Pinot Noir 38 %, Chardonnay 32 %, Meunier 30 % (2025); five other old varieties make up about 0.3 %.', 'src': [CH_GLANCE, CH_GRAPES]},
+    'area': {'text': '34,200 ha across 3 regions, 5 départements and 319 villages, with 16,460 growers, 120 cooperatives and 410 houses. Near the northern limit of vine growing (Reims at 49°5 N, Épernay at 49° N), where sloping hillsides and a cool climate keep natural acidity high.', 'src': [CH_GLANCE, CH_CLIMATE]},
+    'temp': {'text': '8–10 °C: chilled, not ice-cold. 20–30 minutes in an ice bucket before serving.', 'src': [CH_SERVE, CH_TASTE]},
+    'glass': {'text': 'A tall, bulbous tulip-shaped glass narrowing at the top; flutes and coupes do not show it at its best.', 'src': [CH_SERVE, CH_TASTE]},
     'decant': {'text': 'Not decanted. Pour in two stages: a little first to let the aromas show, then fill.', 'src': [CH_SERVE]},
     'age': {'text': 'At least 15 months of maturation in the cellar, counted from the second fermentation.', 'src': [CH_MADE]},
-    'food': NA('Not available: the Comité Champagne site has no food-pairing page, and no other reliable source has been checked yet.'),
+    'food': {'text': 'Brut nature (zero dosage) with smoked salmon toasts as an aperitif; Blanc de Blancs with seafood, shellfish and fish; blended Champagne with roast poultry (turkey, capon); Blanc de Noirs with red meat or game in sauce; mature Champagne (10–15 years) with bloomy-rind cheeses like Brie or Brillat-Savarin; young rosé with citrus-based desserts.', 'src': [TF_CHAMP]},
+    'foods': ['seafood', 'poultry', 'meat', 'cheese'],
     'try': [{'id': 'it-franciacorta', 'why': 'Also sparkling from Chardonnay and Pinot Noir, by its rules'},
             {'id': 'fr-cremant-de-bourgogne', 'why': 'Sparkling, with Chardonnay among its permitted grapes'}],
     'producers': {'tiers': [
@@ -105,11 +118,11 @@ C['it-barolo'] = {
     'say': [{'text': 'Barolo', 'ipa': '/bəˈroʊloʊ/', 'easy': 'buh-ROH-loh', 'src': [WIKT('Barolo')]},
             {'text': 'Nebbiolo', 'ipa': '/ˌnɛbiˈoʊloʊ/', 'easy': 'neb-ee-OH-loh', 'src': [WIKT('Nebbiolo')]}],
     'style': {'text': '100 % Nebbiolo; elegant and powerful at the same time.', 'src': [BAROLO]},
-    'taste': {'text': 'Full, intense garnet. Rose and withered violet, small red fruit, cherries in spirit, then spice (cinnamon, pepper, nutmeg), cocoa, tobacco and leather. Elegant, complex tannins.', 'src': [BAROLO]},
+    'taste': {'text': 'Full, intense garnet. Fruity and spicy aromas of small red fruit, cherries in spirit and jam, rose and withered violet, cinnamon, pepper, nutmeg, vanilla and sometimes liquorice, cocoa, tobacco and leather. Harmonious on the palate with elegant, complex tannins.', 'src': [BAROLO]},
     'temp': RED_TEMP, 'decant': RED_DECANT, 'glass': RED_GLASS,
-    'age': {'text': 'By the rules: at least 3 years of ageing (18 months in oak) before release; 5 years for Riserva.', 'src': [BAROLO]},
-    'area': {'text': 'Made in 11 communes: Barolo, Serralunga d’Alba and Castiglione Falletto in full, eight others in part. Named vineyard areas (MGA) were defined in 2010.', 'src': [BAROLO]},
-    'food': {'text': 'Local dishes of the Langhe: carne all’albese, vitello tonnato, tajarin and ravioli del plin (the Consorzio’s regional pairings, not Barolo-only).', 'src': [LANGHE]},
+    'age': {'text': 'By the rules: at least 38 months (three years beyond the two months following the harvest), including 18 months in oak wood; at least 62 months (five years beyond those two months) for Riserva.', 'src': [BAROLO]},
+    'area': {'text': 'Produced in 11 communes in the Langhe hills south of Alba: Barolo, Serralunga d’Alba and Castiglione Falletto in full, and parts of La Morra, Monforte, Verduno, Novello, Grinzane Cavour, Diano d’Alba, Cherasco and Roddi. Official Additional Geographical Mentions (MGA) were recognised in 2010.', 'src': [BAROLO]},
+    'food': {'text': 'Local dishes of the Langhe (the Consorzio’s regional pairings, not Barolo-only): carne all’albese, vitello tonnato, tajarin and ravioli del plin, alongside Alba white truffle.', 'src': [LANGHE]},
     'foods': ['meat', 'poultry', 'pasta'],  # tags for the food filter, read from the 'food' line above
     'try': [{'id': 'it-barbaresco', 'why': 'Also 100 % Nebbiolo by its rules, from the neighbouring hills'}],
     'producers': {'tiers': [], 'note': 'Tiers not given: no official or reliable source that ranks Barolo producers has been checked. The names under “Producers to know” come from the Consorzio, unranked.'},
@@ -171,13 +184,16 @@ C['au-barossa-valley'] = {
 C['us-napa-valley'] = {
     'wine': 'Napa Valley Cabernet Sauvignon', 'colour': 'red', 'grape': 'Cabernet Sauvignon',
     'say': [{'text': 'Napa', 'ipa': '/ˈnæpə/', 'easy': 'NAP-uh', 'src': [WIKT('Napa')]}],
-    'style': {'text': 'Cabernet Sauvignon is the signature: firm tannins and robust structure, delicious young and able to age. A “Cabernet” label needs at least 75 % of the grape.', 'src': [VISIT_NAPA]},
-    'taste': {'text': 'Blackcurrant (cassis) and red fruit, pepper, sometimes dark chocolate or tobacco.', 'src': [VISIT_NAPA]},
-    'area': {'text': 'The first AVA designated in California (1981); about 4 % of the state’s wine-grape harvest. Main grapes: Cabernet Sauvignon, Merlot, Pinot Noir, Chardonnay, Sauvignon Blanc, Zinfandel, Cabernet Franc.', 'src': [NVV]},
-    'temp': RED_TEMP, 'decant': RED_DECANT, 'glass': RED_GLASS,
-    'age': {'text': 'Ages gracefully for many years (no figure given).', 'src': [VISIT_NAPA]},
-    'food': {'text': 'Rich red meat such as beef and lamb; firm cheeses (Cheddar, Gouda, aged Parmesan, Pecorino); creamy blue cheese brings out its fruit.', 'src': [VISIT_NAPA]},
-    'foods': ['meat', 'cheese'],  # tags for the food filter, read from the 'food' line above
+    'style': {'text': 'Cabernet Sauvignon is Napa Valley’s signature grape (55 % of plantings, 50 % of wine production): full-bodied, with firm tannins and robust structure, expressing site differences from valley floor and benchlands (Oakville, Rutherford, St. Helena) to mountain districts (Spring Mountain, Howell Mountain). A “Cabernet” label needs at least 75 % of the grape.', 'src': [NVV_CS, VISIT_NAPA]},
+    'taste': {'text': 'Black fruits including currant (cassis), black cherry and black plum, with tobacco, graphite and baking spices from oak ageing. Dense and powerful in youth, ageing gracefully.', 'src': [NVV_CS]},
+    'oak': {'text': 'Typically harvested at low yields of 2 to 5 tons per acre (24–28 Brix), macerated on skins 1 to 3 weeks and aged 12 to 24 months in French oak barrels (typically 50 % to 100 % new).', 'src': [NVV_CS]},
+    'area': {'text': 'California’s first AVA (1981), with 17 nested AVAs, a dry Mediterranean climate (found in only 2 % of the world), and diverse soils across one-sixth the planted area of Bordeaux. 95 % of wineries are family-owned, and Napa created the first U.S. Agricultural Preserve in 1968.', 'src': [NVV]},
+    'temp': {'text': '16–20 °C (60–68 °F).', 'src': [NVV_CS]},
+    'decant': {'text': '1–2 hours, especially for young structured wines.', 'src': [NVV_CS]},
+    'glass': RED_GLASS,
+    'age': {'text': '10–20+ years of cellar life; small grapes and thick skins provide deep colour and tannin for long ageing.', 'src': [NVV_CS]},
+    'food': {'text': 'Young wines with robust red meats such as game and braised lamb; older Cabernets with simply prepared roasts, steaks and aged cheese; also hearty stews, BBQ ribs, burgers, pizza, mushroom risotto, pasta and dark chocolate.', 'src': [NVV_CS]},
+    'foods': ['meat', 'cheese', 'pasta'],  # tags for the food filter, read from the 'food' line above
     'try': [{'id': 'fr-pauillac', 'why': 'Cabernet Sauvignon-based blends; its rules permit the same Bordeaux varieties'}],
     'producers': {'tiers': [
         {'tier': 'Most celebrated', 'name': 'Stags Leap District Cabernet (the district’s 1976 winner)', 'why': 'A Stags Leap District Cabernet beat the French wines at the 1976 Judgment of Paris.', 'src': [VISIT_NAPA]},
@@ -328,9 +344,6 @@ C['de-mosel'] = {
 }
 
 IR_HERM = S2('https://www.vins-rhone.com/en/cotes-du-rhone-cru-aoc-hermitage', 'Hermitage (Côtes du Rhône cru)', 'Inter Rhône (vins-rhone.com)')
-def S3(url, title, pub, tier='official'):
-    return {**S(url, title, pub, tier), 'accessed': '2026-12-18'}
-WIKT3 = lambda word: S3(f'https://en.wiktionary.org/wiki/{word}', f'“{word}”, pronunciation', 'Wiktionary (CC BY-SA 4.0)', 'reliable')
 FR_WIKT_HERM = S3('https://fr.wiktionary.org/wiki/hermitage', '“hermitage”, pronunciation', 'Wiktionary (CC BY-SA 4.0)', 'reliable')
 WP_HERM = S3('https://en.wikipedia.org/wiki/Hermitage_AOC', 'Hermitage AOC (pronunciation)', 'Wikipedia (CC BY-SA 4.0)', 'reliable')
 AH_HERM = S3('https://www.ardeche-hermitage.com/fr/decouvrir/autour-de-nos-vins/les-appellations/', 'Les appellations (Hermitage)', 'Ardèche Hermitage Tourisme (official tourist office, ardeche-hermitage.com)', 'reliable')

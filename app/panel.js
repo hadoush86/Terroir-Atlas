@@ -540,7 +540,7 @@ async function curatedBlock(cu, gn = {}) {
   const legal = cu.kind === 'legal';
   // the grape page link, the same on every page (review: Santorini's suggestions had no Assyrtiko link)
   const gIds = (cu.grape || '').split(/[,;()]| and /).map(x => x.trim().toLowerCase()).filter(Boolean)
-    .map(n => Object.keys(gn).find(id => (gn[id]?.[0] || '').toLowerCase() === n)).filter(Boolean);
+    .map(n => n === 'meunier' ? 'pinot-meunier' : Object.keys(gn).find(id => (gn[id]?.[0] || '').toLowerCase() === n)).filter(Boolean);
   return `<section class="curated"><h2>${legal ? 'What its rules say' : 'How it is usually enjoyed'}: ${esc(cu.wine)}</h2>
     ${legal ? `<p class="typ-label"><span class="typ">Official rules</span> Read from the area's own rule book; the serving guide is general.</p>`
       : `<p class="typ-label"><span class="typ">Typical, not a rule</span> What the region's wine bodies and other named sources say is usual. Producers and vintages vary; the law is in the official sections.</p>`}
@@ -831,7 +831,7 @@ function legendBase(layers, meta, id) {
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v10-68';
+export const APP_VERSION = 'ta-v10-69';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]
@@ -863,8 +863,8 @@ export function aboutHTML(themePref = 'system') {
   <li>Statistics: OIV (International Organisation of Vine and Wine).</li>
   <li>Typical grapes: California Grape Acreage Report, USDA National Agricultural Statistics Service (public domain); vineyard area by variety, Instituto Nacional de Vitivinicultura, Argentina (CC BY 4.0); AVA county lists from the UC Davis Library AVA project (CC0).</li>
   <li>Signature grapes on country pages: Eurostat, Main vine varieties by age group (vit_t4), vineyard surveys 2015 and 2020 (CC BY 4.0).</li>
-  <li>Pronunciations: Wiktionary (CC BY-SA 4.0), entries Bordeaux, Chablis, Champagne, Rioja, Chianti, Barolo, Nebbiolo, Mosel, Riesling, Hermitage (with Wikipedia CC BY-SA 4.0), Marlborough, Mendoza, Napa, Shiraz and Santorini.</li>
-  <li>Typical serving, food and producer guidance (sixteen regions): summarised in our own words, with a link on every line, from the regions' wine bodies (CIVB Bordeaux, Inter Rhône, Consejo Regulador DOCa Rioja, Consorzio Vino Chianti, Consorzio Vino Chianti Classico, Deutsches Weininstitut, Moselwein e.V., Wines of British Columbia, Comité Champagne, BIVB, Consorzio di Tutela Barolo Barbaresco Alba Langhe e Dogliani, New Zealand Winegrowers, Wine Marlborough, Wines of Argentina, Barossa Australia, Napa Valley Vintners, Wines of Greece, Wines of South Africa), Visit Napa Valley, Visit Tuscany (Tuscany Region) and Ardèche Hermitage Tourisme. Grape guides (Cabernet Sauvignon, Chardonnay, Pinot Noir): from the CIVB (Bordeaux), the BIVB (Bourgogne), the Deutsches Weininstitut and Visit Napa Valley; pronunciations from Wiktionary (CC BY-SA 4.0). Vale dos Vinhedos and Yantai show what their own official rules say (INPI, Brazil; the EU eAmbrosia register). Glossary tasting words are reworded from Wikipedia (CC BY-SA 4.0). The general serving guide by wine colour on other region pages is summarised from BIVB. No text is copied.</li>
+  <li>Pronunciations: Wiktionary (CC BY-SA 4.0), entries Bordeaux, Chablis, Champagne, Rioja, Chianti, Barolo, Nebbiolo, Mosel, Riesling, Hermitage, Sauvignon blanc, Tempranillo (with Wikipedia CC BY-SA 4.0), Marlborough, Mendoza, Napa, Shiraz and Santorini.</li>
+  <li>Typical serving, food and producer guidance (sixteen regions): summarised in our own words, with a link on every line, from the regions' wine bodies (CIVB Bordeaux, Inter Rhône, Consejo Regulador DOCa Rioja, Consorzio Vino Chianti, Consorzio Vino Chianti Classico, Deutsches Weininstitut, Moselwein e.V., Wines of British Columbia, Comité Champagne, BIVB, Consorzio di Tutela Barolo Barbaresco Alba Langhe e Dogliani, New Zealand Winegrowers, Wine Marlborough, Wines of Argentina, Barossa Australia, Napa Valley Vintners, Wines of Greece, Wines of South Africa), Taste France (French Ministry of Agriculture and Food Sovereignty), Visit Napa Valley, Visit Tuscany (Tuscany Region) and Ardèche Hermitage Tourisme. Grape guides (Cabernet Sauvignon, Chardonnay, Pinot Noir, Riesling, Sauvignon Blanc, Tempranillo): from the CIVB (Bordeaux), the BIVB (Bourgogne), the Deutsches Weininstitut, Moselwein e.V., New Zealand Winegrowers, the Consejo Regulador DOCa Rioja and Visit Napa Valley; pronunciations from Wiktionary (CC BY-SA 4.0) and Wikipedia (CC BY-SA 4.0). Vale dos Vinhedos and Yantai show what their own official rules say (INPI, Brazil; the EU eAmbrosia register). Glossary tasting words are reworded from Wikipedia (CC BY-SA 4.0). The general serving guide by wine colour on other region pages is summarised from BIVB. No text is copied.</li>
   <li>Grapes: VIVC, Vitis International Variety Catalogue (JKI Geilweilerhof).</li>
   <li>Country borders: Natural Earth (public domain); Eurostat GISCO for checks. Names: Wikidata (CC0).</li>
   <li>National registers and boundaries: Chile, Decreto 464 and Biblioteca del Congreso Nacional (BCN) administrative limits; Argentina, INV and

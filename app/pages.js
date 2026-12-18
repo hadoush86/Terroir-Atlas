@@ -104,6 +104,8 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['2026-12-18', '10.69', ['Barolo, Champagne and Napa Valley updated from their official wine bodies: Champagne adds Comité Champagne aroma and climate notes, Pinot Meunier link and Taste France food pairings; Barolo aligns ageing and 11-commune notes with the Consorzio; Napa Valley adds Napa Valley Vintners serving, decanting, ageing, food and AVA story.',
+    'New grape guides for Riesling, Sauvignon Blanc and Tempranillo: how each tastes, food pairings and pronunciation from Deutsches Weininstitut, Moselwein e.V., CIVB, New Zealand Winegrowers, Consejo Regulador DOCa Rioja and Wiktionary.']],
   ['2026-12-18', '10.68', ['Bordeaux: Beginner shows the three main red grapes from the CIVB (Merlot, Cabernet Sauvignon, Cabernet Franc), pronunciation and food pairings; the full 19-grape legal list stays under Expert.',
     'Chianti (DOCG): curated separately from the Consorzio Vino Chianti and Visit Tuscany with pronunciation and food pairings, and the main grape reads Sangiovese rather than Prugnolo Gentile.',
     'Hermitage: sourced French pronunciation (Wiktionary and Wikipedia) and food pairings (Ardèche Hermitage Tourisme).',
