@@ -249,6 +249,7 @@ for (const c of countriesList) {
 
 const sampleRegions = [
   ...curatedIds,
+  'au-barossa', 'za-stellenbosch', 'ca-okanagan-valley', 'br-vale-dos-vinhedos',
   'fr-pauillac', 'fr-ajaccio', 'fr-aloxe-corton-premier-cru-clos-du-chapitre',
   'it-brunello-di-montalcino', 'es-ribera-del-duero', 'de-rheingau', 'pt-acores',
   'gb-english-regional', 'ge-akhmeta', 'cn-helanshan-dong-lu-pu-tao-jiu', 'br-altos-montes',
@@ -290,6 +291,11 @@ const EXPECTED_SEARCH = [
   ['Shiraz', 'grape', 'syrah'],
   ['Merlot', 'grape', 'merlot-noir'],
   ['Chenin Blanc', 'grape', 'chenin-blanc'],
+  ['Garnacha', 'grape', 'garnacha-tinta'],
+  ['Grenache', 'grape', 'garnacha-tinta'],
+  ['Cabernet Franc', 'grape', 'cabernet-franc'],
+  ['Cot', 'grape', 'cot'],
+  ['Malbec', 'grape', 'cot'],
   ['Nebbiolo', 'grape', 'nebbiolo'],
   ['Sangiovese', 'grape', 'sangiovese'],
   ['Chianti', 'region', 'it-chianti'],
@@ -297,6 +303,11 @@ const EXPECTED_SEARCH = [
   ['Bordeaux', 'region', 'fr-bordeaux'],
   ['Rioja', 'region', 'es-rioja'],
   ['Barolo', 'region', 'it-barolo'],
+  ['Barossa', 'region', 'au-barossa'],
+  ['Barossa Valley', 'region', 'au-barossa-valley'],
+  ['Stellenbosch', 'region', 'za-stellenbosch'],
+  ['Okanagan Valley', 'region', 'ca-okanagan-valley'],
+  ['Vale dos Vinhedos', 'region', 'br-vale-dos-vinhedos'],
   ['Champagne', 'region', 'fr-champagne'],
   ['Mosel', 'region', 'de-mosel'],
   ['Hermitage', 'region', 'fr-hermitage'],
@@ -316,22 +327,22 @@ const EXPECTED_ORIGIN = [
   ['tempranillo-tinto', 'ES'], ['riesling-weiss', 'DE'], ['sauvignon-blanc', 'FR'],
   ['cabernet-sauvignon', 'FR'], ['chardonnay-blanc', 'FR'], ['pinot-noir', 'FR'],
   ['nebbiolo', 'IT'], ['sangiovese', 'IT'], ['syrah', 'FR'], ['cot', 'FR'],
-  ['merlot-noir', 'FR'], ['chenin-blanc', 'FR'],
+  ['merlot-noir', 'FR'], ['chenin-blanc', 'FR'], ['garnacha-tinta', 'ES'], ['cabernet-franc', 'FR'],
 ];
 for (const [gid, iso] of EXPECTED_ORIGIN) {
   const gObj = JSON.parse(fs.readFileSync(path.join(ROOT, `data/grapes/${gid}.json`), 'utf8'));
   const got = Panel.grapeMapOrigin(gObj, countriesList, regionsList, plantedMap);
   if (got?.iso !== iso) hits.push(`grapeMapOrigin(${gid}): expected ${iso}, got ${JSON.stringify(got)}`);
 }
-for (const gid of ['tempranillo-tinto', 'merlot-noir', 'syrah', 'chenin-blanc']) {
+for (const gid of ['tempranillo-tinto', 'merlot-noir', 'syrah', 'chenin-blanc', 'garnacha-tinta', 'cabernet-franc', 'cot']) {
   const gObj = JSON.parse(fs.readFileSync(path.join(ROOT, `data/grapes/${gid}.json`), 'utf8'));
   const box = Panel.grapeMapBox(gObj, countriesList, regionsList, plantedMap);
   if (!box?.bbox) hits.push(`grapeMapBox(${gid}): expected non-null bbox`);
-  else if (gid === 'tempranillo-tinto') {
+  else if (gid === 'tempranillo-tinto' || gid === 'garnacha-tinta') {
     const cx = (box.bbox[0] + box.bbox[2]) / 2, cy = (box.bbox[1] + box.bbox[3]) / 2;
     const span = Math.max(box.bbox[2] - box.bbox[0], box.bbox[3] - box.bbox[1]);
     if (box.iso !== 'ES' || cx < -7 || cx > 1 || cy < 37 || cy > 43 || span > 14) {
-      hits.push(`grapeMapBox(tempranillo-tinto): expected mainland Spain bbox, got ${JSON.stringify(box)}`);
+      hits.push(`grapeMapBox(${gid}): expected mainland Spain bbox, got ${JSON.stringify(box)}`);
     }
   }
 }

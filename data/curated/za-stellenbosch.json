@@ -4,41 +4,105 @@
  "checked": "2026-12-16",
  "wine": "Stellenbosch red blends",
  "colour": "red",
- "grape": "Cabernet Sauvignon, Merlot (often blended)",
- "say": [],
+ "grape": "Cabernet Sauvignon, Merlot, Pinotage",
+ "say": [
+  {
+   "text": "Stellenbosch",
+   "ipa": "/ˈstɛlənbɒs/",
+   "easy": "STEL-un-bos (Afrikaans [ˈstælənˌbɔs])",
+   "src": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Stellenbosch",
+     "title": "Stellenbosch (pronunciation)",
+     "publisher": "Wikipedia (CC BY-SA 4.0)",
+     "accessed": "2026-12-18",
+     "tier": "reliable"
+    }
+   ]
+  }
+ ],
  "style": {
-  "text": "Known above all for the quality of its blended reds; the district makes fine examples of almost all the classic grape varieties.",
+  "text": "Known above all for blended reds—both classic Bordeaux-style Cabernet Sauvignon, Merlot and Cabernet Franc blends and South African “Cape blends” typically featuring 30–70 % Pinotage—alongside Shiraz, Chenin Blanc (Steen), Chardonnay and Sauvignon Blanc.",
   "src": [
    {
     "url": "https://www.wosa.co.za/The-Industry/Winegrowing-Areas/Winelands-of-South-Africa/",
     "title": "Winelands of South Africa: Stellenbosch",
     "publisher": "Wines of South Africa (WOSA)",
-    "accessed": "2026-12-17",
-    "tier": "reliable"
+    "accessed": "2026-12-18",
+    "tier": "official"
+   },
+   {
+    "url": "https://wineroute.co.za/red-cultivars/",
+    "title": "Red cultivars grown in Stellenbosch",
+    "publisher": "Stellenbosch Wine Routes (wineroute.co.za)",
+    "accessed": "2026-12-18",
+    "tier": "official"
+   },
+   {
+    "url": "https://wineroute.co.za/white-cultivars/",
+    "title": "White cultivars grown in Stellenbosch",
+    "publisher": "Stellenbosch Wine Routes (wineroute.co.za)",
+    "accessed": "2026-12-18",
+    "tier": "official"
    }
   ]
  },
  "taste": {
-  "text": "Cabernet Sauvignon develops with age into spicy, full, complex wines; Merlot is blended with it to add softness and breadth.",
+  "text": "Cabernet Sauvignon develops into spicy, full, complex wines; Merlot adds softness and breadth; Pinotage brings rich dark fruit that ages into complex spice; Shiraz adds deep purple smoky and spicy notes.",
   "src": [
    {
     "url": "https://www.wosa.co.za/The-Industry/Varieties-and-Styles/Red-Wine-Varieties/",
     "title": "Red wine varieties",
     "publisher": "Wines of South Africa (WOSA)",
-    "accessed": "2026-12-17",
-    "tier": "reliable"
+    "accessed": "2026-12-18",
+    "tier": "official"
+   },
+   {
+    "url": "https://wineroute.co.za/red-cultivars/",
+    "title": "Red cultivars grown in Stellenbosch",
+    "publisher": "Stellenbosch Wine Routes (wineroute.co.za)",
+    "accessed": "2026-12-18",
+    "tier": "official"
    }
   ]
  },
  "area": {
-  "text": "Wine has been made here since the end of the 17th century. Mountains, good rainfall and deep, well-drained soils; more than 200 estates and producers, and the country’s oldest wine route. Stellenbosch University is the only South African university with a degree in viticulture and oenology.",
+  "text": "Accounts for roughly 18 % of South Africa’s vineyard area (national scope, Stellenbosch Wine Routes). Coastal Mediterranean climate cooled by Atlantic/False Bay breezes and the southeasterly “Cape Doctor” wind; winter rainfall, mountainous terrain (Helderberg, Stellenbosch Mountain, Jonkershoek, Simonsberg) and deep well-drained soils; eight Wine of Origin wards (Banghoek, Bottelary, Devon Valley, Jonkershoek Valley, Papegaaiberg, Polkadraai Hills, Simonsberg-Stellenbosch, Vlottenburg) and five tourist sub-routes.",
   "src": [
    {
     "url": "https://www.wosa.co.za/The-Industry/Winegrowing-Areas/Winelands-of-South-Africa/",
     "title": "Winelands of South Africa: Stellenbosch",
     "publisher": "Wines of South Africa (WOSA)",
-    "accessed": "2026-12-17",
-    "tier": "reliable"
+    "accessed": "2026-12-18",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wosa.co.za/The-Industry/Terroir/Climate/",
+    "title": "Climate",
+    "publisher": "Wines of South Africa (WOSA)",
+    "accessed": "2026-12-18",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wosa.co.za/The-Industry/Terroir/A-Unique-Terroir/",
+    "title": "A unique terroir",
+    "publisher": "Wines of South Africa (WOSA)",
+    "accessed": "2026-12-18",
+    "tier": "official"
+   },
+   {
+    "url": "https://wineroute.co.za/about-us/swr-quick-facts/",
+    "title": "SWR Quick Facts",
+    "publisher": "Stellenbosch Wine Routes (wineroute.co.za)",
+    "accessed": "2026-12-18",
+    "tier": "official"
+   },
+   {
+    "url": "https://wineroute.co.za/about-us/five-sub-routes/",
+    "title": "Five Sub Routes",
+    "publisher": "Stellenbosch Wine Routes (wineroute.co.za)",
+    "accessed": "2026-12-18",
+    "tier": "official"
    }
   ]
  },
@@ -82,8 +146,21 @@
   ]
  },
  "food": {
-  "na": "Not available: no checked source gives food pairings for Stellenbosch wines."
+  "text": "WOSA Cape Recipes with Stellenbosch wines include lamb shank pie and braaibroodjies (Kanonkop), traditional waterblommetjie bredie and mushroom risotto with Merlot (Muratie), red-wine braised beef stew, Karoo lamb fillet and bobotie.",
+  "src": [
+   {
+    "url": "https://www.wosa.co.za/Multimedia/Cape-Recipes/All/",
+    "title": "Cape Recipes",
+    "publisher": "Wines of South Africa (WOSA)",
+    "accessed": "2026-12-18",
+    "tier": "official"
+   }
+  ]
  },
+ "foods": [
+  "meat",
+  "pasta"
+ ],
  "try": [
   {
    "id": "fr-pauillac",
@@ -92,6 +169,6 @@
  ],
  "producers": {
   "tiers": [],
-  "note": "Tiers not given: no official or reliable source that ranks Stellenbosch producers has been checked."
+  "note": "Tiers not given: no official source that ranks Stellenbosch producers has been checked. The five estates under “Producers to know” are unranked members of Stellenbosch Wine Routes."
  }
 }

@@ -4,8 +4,42 @@
  "checked": "2026-12-16",
  "wine": "Vale dos Vinhedos (designation of origin)",
  "colour": "Red, white and sparkling",
- "grape": "Merlot (reds), Chardonnay (whites)",
- "say": [],
+ "grape": "Merlot, Chardonnay, Pinot Noir",
+ "say": [
+  {
+   "text": "Vale dos Vinhedos",
+   "ipa": "/ˈva.li dus vĩˈɲe.dus/",
+   "easy": "VAH-lee doos veen-YEH-doos",
+   "src": [
+    {
+     "url": "https://en.wiktionary.org/wiki/vale",
+     "title": "“vale”, pronunciation",
+     "publisher": "Wiktionary (CC BY-SA 4.0)",
+     "accessed": "2026-12-18",
+     "tier": "reliable"
+    },
+    {
+     "url": "https://en.wiktionary.org/wiki/vinhedo",
+     "title": "“vinhedo”, pronunciation",
+     "publisher": "Wiktionary (CC BY-SA 4.0)",
+     "accessed": "2026-12-18",
+     "tier": "reliable"
+    }
+   ]
+  }
+ ],
+ "taste": {
+  "text": "With Merlot predominant, DO dry reds show fresh red-fruit notes and well-balanced acidity; white grapes do not reach extreme ripeness as in arid regions, yielding medium-to-high acidity suited to crisp whites and traditional-method sparkling wines.",
+  "src": [
+   {
+    "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/fichas-tecnicas-de-indicacoes-geograficas/ValedosVinhedosDO.pdf",
+    "title": "Ficha Técnica de Registro de Indicação Geográfica: D.O. Vale dos Vinhedos (IG201008)",
+    "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
+    "accessed": "2026-12-18",
+    "tier": "official"
+   }
+  ]
+ },
  "style": {
   "text": "By its rules, three wines only: dry red, dry white, and sparkling white or rosé made by the traditional method (Nature, Extra-Brut or Brut). Reds need at least 60 % Merlot, 85 % to be labelled Merlot; whites at least 60 % Chardonnay, 85 % to be labelled Chardonnay; sparkling wines at least 60 % Chardonnay and/or Pinot Noir.",
   "src": [
@@ -13,7 +47,7 @@
     "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/cadernos-de-especificacoes-tecnicas/ValedosVinhedosDO.pdf",
     "title": "Caderno de Especificações Técnicas, D.O. Vale dos Vinhedos, Art. 5",
     "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
-    "accessed": "2026-12-17",
+    "accessed": "2026-12-18",
     "tier": "official"
    }
   ]
@@ -25,7 +59,33 @@
     "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/cadernos-de-especificacoes-tecnicas/ValedosVinhedosDO.pdf",
     "title": "Caderno de Especificações Técnicas, D.O. Vale dos Vinhedos, Art. 5",
     "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
-    "accessed": "2026-12-17",
+    "accessed": "2026-12-18",
+    "tier": "official"
+   }
+  ]
+ },
+ "area": {
+  "text": "72.45 km² in northeast Rio Grande do Sul’s Serra Gaúcha (over 90 % of national Brazilian wine output), divided between Bento Gonçalves (61.07 %), Garibaldi (33.49 %) and Monte Belo do Sul (5.44 %). Undulating slopes at 200–700 m altitude with a temperate mesothermic climate and even rainfall; rules require espalier trellising, manual harvest, max yields of 10 t/ha (still) or 12 t/ha (sparkling) and oak barrels only.",
+  "src": [
+   {
+    "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/fichas-tecnicas-de-indicacoes-geograficas/ValedosVinhedosDO.pdf",
+    "title": "Ficha Técnica de Registro de Indicação Geográfica: D.O. Vale dos Vinhedos (IG201008)",
+    "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
+    "accessed": "2026-12-18",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/fichas-tecnicas-de-indicacoes-geograficas/copy_of_ValedosVinhedosIP.pdf",
+    "title": "Ficha Técnica de Registro de Indicação Geográfica: I.P. Vale dos Vinhedos (IG200002)",
+    "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
+    "accessed": "2026-12-18",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/cadernos-de-especificacoes-tecnicas/ValedosVinhedosDO.pdf",
+    "title": "Caderno de Especificações Técnicas, D.O. Vale dos Vinhedos, Art. 5",
+    "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
+    "accessed": "2026-12-18",
     "tier": "official"
    }
   ]
@@ -56,6 +116,9 @@
    }
   ]
  },
+ "food": {
+  "na": "Not available: neither the INPI technical sheet/specification nor accessible Brazilian wine-body sites publish food pairings for D.O. Vale dos Vinhedos (APROVALE valedosvinhedos.com.br and Embrapa Uva e Vinho timed out when checked 2026-12-18)."
+ },
  "try": [
   {
    "id": "fr-pomerol",
@@ -64,6 +127,6 @@
  ],
  "producers": {
   "tiers": [],
-  "note": "Tiers not given: no official or reliable source that ranks the producers has been checked."
+  "note": "Not available: the INPI specification names the managing association (APROVALE) rather than individual wineries, and APROVALE’s website (valedosvinhedos.com.br) timed out when checked on 2026-12-18."
  }
 }

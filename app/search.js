@@ -13,7 +13,7 @@ export async function load() {
       PAGE_SEARCH.map(([id, t, s, n]) => ({ k: 'page', id, t, s, n: n.map(norm) })),
       GLOSS_SEARCH().map(([id, t, s, n]) => ({ k: 'term', id, t, s, n: n.map(norm) })));
   // trigrams computed once here, not on every keystroke (audit item 9)
-  items = raw.map(x => { const nt = norm(x.t); return { ...x, nt, tt: tri(nt), tris: x.n.map(k => tri(k)) }; });
+  items = raw.map(x => { const nt = norm(x.t), idNorm = x.k === 'grape' ? norm(x.id.replace(/-/g, ' ')) : ''; return { ...x, nt, tt: tri(nt), tris: x.n.map(k => tri(k)), idNorm, idTri: idNorm ? tri(idNorm) : null }; });
   byId = new Map(items.map(x => [x.k + ':' + x.id, x]));
   // French villages inside official appellation areas (Phase 5: "Épernay" found nothing): each opens the smallest area
   // that contains it, labelled "village in …", so a village is never mistaken for the name of a wine
@@ -66,7 +66,9 @@ export function query(q, limit = 12) {
   const qt = tri(nq);
   const direct = [], syn = [];
   for (const it of items) {
-    let own = nameScore(it.nt, nq, qt, it.tt), best = own, via = null;
+    let own = nameScore(it.nt, nq, qt, it.tt);
+    if (it.idTri) own = Math.max(own, nameScore(it.idNorm, nq, qt, it.idTri));
+    let best = own, via = null;
     for (let j = 0; j < it.n.length; j++) {
       const s = nameScore(it.n[j], nq, qt, it.tris[j]);
       if (s > best) { best = s; via = it.n[j]; }
@@ -79,10 +81,10 @@ export function query(q, limit = 12) {
     const isSyn = it.k === 'grape' && synCap > own;
     const base = it.k === 'grape' ? (isSyn ? synCap : own) : best;
     if (!base) continue;
-    const r = { ...it, tris: undefined, tt: undefined, score: base + kindBoost, why: isSyn ? `also called “${via}”` : it.via || null };
+    const r = { ...it, tris: undefined, tt: undefined, idTri: undefined, idNorm: undefined, score: base + kindBoost, why: isSyn ? `also called “${via}”` : it.via || null };
     (isSyn ? syn : direct).push(r);
   }
-  const order = (a, b) => b.score - a.score || (b.w || 0) - (a.w || 0) || a.nt.length - b.nt.length || a.t.localeCompare(b.t);
+  const order = (a, b) => b.score - a.score || (b.w || 0) - (a.w || 0) || a.nt.length - b.nt.length || a.t.localeCompare(b.t) || a.id.length - b.id.length;
   direct.sort(order); syn.sort(order);
   const vil = direct.filter(x => x.k === 'village').slice(0, 4), rest = direct.filter(x => x.k !== 'village');
   return [...rest, ...vil, ...syn.slice(0, SYN_CAP)].sort(order).slice(0, limit);

@@ -158,7 +158,7 @@ C['ar-mendoza'] = {
     'food': {'text': 'Argentine barbecue (asado) above all, and also pasta, pizza, tamales — even sushi.', 'src': [WOFA_MALBEC]},
     'foods': ['meat', 'pasta', 'seafood'],  # tags for the food filter, read from the 'food' line above
     'try': [{'id': 'fr-cahors', 'why': 'Côt (Malbec’s French name) must be the great majority by its rules'}],
-    'producers': {'tiers': [], 'note': 'Not available: no official or reliable source that names or ranks Mendoza producers has been checked.'},
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official source that ranks Mendoza producers has been checked. The five estates under “Producers to know” are unranked Mendoza members of Bodegas de Argentina.'},
 }
 
 C['au-barossa-valley'] = {
@@ -225,36 +225,51 @@ C['gr-santorini'] = {
     'producers': {'tiers': [], 'note': 'Tiers not given: no official or reliable source that ranks Santorini producers has been checked.'},
 }
 
-# read 2026-12-17 (Phase 4): Stellenbosch, from Wines of South Africa (the industry's export body)
+# read 2026-12-17 / refreshed 2026-12-18 (Batch 2): Stellenbosch, from Wines of South Africa, Stellenbosch Wine Routes and Wikipedia (pronunciation)
 WOSA = 'Wines of South Africa (WOSA)'
-WOSA_LANDS = {**S('https://www.wosa.co.za/The-Industry/Winegrowing-Areas/Winelands-of-South-Africa/', 'Winelands of South Africa: Stellenbosch', WOSA, 'reliable'), 'accessed': '2026-12-17'}
-WOSA_RED = {**S('https://www.wosa.co.za/The-Industry/Varieties-and-Styles/Red-Wine-Varieties/', 'Red wine varieties', WOSA, 'reliable'), 'accessed': '2026-12-17'}
+SWR = 'Stellenbosch Wine Routes (wineroute.co.za)'
+WOSA_LANDS = S3('https://www.wosa.co.za/The-Industry/Winegrowing-Areas/Winelands-of-South-Africa/', 'Winelands of South Africa: Stellenbosch', WOSA)
+WOSA_RED = S3('https://www.wosa.co.za/The-Industry/Varieties-and-Styles/Red-Wine-Varieties/', 'Red wine varieties', WOSA)
+WOSA_CLIM = S3('https://www.wosa.co.za/The-Industry/Terroir/Climate/', 'Climate', WOSA)
+WOSA_TERR = S3('https://www.wosa.co.za/The-Industry/Terroir/A-Unique-Terroir/', 'A unique terroir', WOSA)
+WOSA_REC = S3('https://www.wosa.co.za/Multimedia/Cape-Recipes/All/', 'Cape Recipes', WOSA)
+SWR_FACTS = S3('https://wineroute.co.za/about-us/swr-quick-facts/', 'SWR Quick Facts', SWR)
+SWR_SUB = S3('https://wineroute.co.za/about-us/five-sub-routes/', 'Five Sub Routes', SWR)
+SWR_RED = S3('https://wineroute.co.za/red-cultivars/', 'Red cultivars grown in Stellenbosch', SWR)
+SWR_WHITE = S3('https://wineroute.co.za/white-cultivars/', 'White cultivars grown in Stellenbosch', SWR)
+WP_STELL = S3('https://en.wikipedia.org/wiki/Stellenbosch', 'Stellenbosch (pronunciation)', 'Wikipedia (CC BY-SA 4.0)', 'reliable')
 
 C['za-stellenbosch'] = {
-    'wine': 'Stellenbosch red blends', 'colour': 'red', 'grape': 'Cabernet Sauvignon, Merlot (often blended)',
-    'say': [],
-    'style': {'text': 'Known above all for the quality of its blended reds; the district makes fine examples of almost all the classic grape varieties.', 'src': [WOSA_LANDS]},
-    'taste': {'text': 'Cabernet Sauvignon develops with age into spicy, full, complex wines; Merlot is blended with it to add softness and breadth.', 'src': [WOSA_RED]},
-    'area': {'text': 'Wine has been made here since the end of the 17th century. Mountains, good rainfall and deep, well-drained soils; more than 200 estates and producers, and the country\u2019s oldest wine route. Stellenbosch University is the only South African university with a degree in viticulture and oenology.', 'src': [WOSA_LANDS]},
+    'wine': 'Stellenbosch red blends', 'colour': 'red', 'grape': 'Cabernet Sauvignon, Merlot, Pinotage',
+    'say': [{'text': 'Stellenbosch', 'ipa': '/ˈstɛlənbɒs/', 'easy': 'STEL-un-bos (Afrikaans [ˈstælənˌbɔs])', 'src': [WP_STELL]}],
+    'style': {'text': 'Known above all for blended reds—both classic Bordeaux-style Cabernet Sauvignon, Merlot and Cabernet Franc blends and South African “Cape blends” typically featuring 30–70 % Pinotage—alongside Shiraz, Chenin Blanc (Steen), Chardonnay and Sauvignon Blanc.', 'src': [WOSA_LANDS, SWR_RED, SWR_WHITE]},
+    'taste': {'text': 'Cabernet Sauvignon develops into spicy, full, complex wines; Merlot adds softness and breadth; Pinotage brings rich dark fruit that ages into complex spice; Shiraz adds deep purple smoky and spicy notes.', 'src': [WOSA_RED, SWR_RED]},
+    'area': {'text': 'Accounts for roughly 18 % of South Africa’s vineyard area (national scope, Stellenbosch Wine Routes). Coastal Mediterranean climate cooled by Atlantic/False Bay breezes and the southeasterly “Cape Doctor” wind; winter rainfall, mountainous terrain (Helderberg, Stellenbosch Mountain, Jonkershoek, Simonsberg) and deep well-drained soils; eight Wine of Origin wards (Banghoek, Bottelary, Devon Valley, Jonkershoek Valley, Papegaaiberg, Polkadraai Hills, Simonsberg-Stellenbosch, Vlottenburg) and five tourist sub-routes.', 'src': [WOSA_LANDS, WOSA_CLIM, WOSA_TERR, SWR_FACTS, SWR_SUB]},
     'temp': RED_TEMP, 'decant': RED_DECANT, 'glass': RED_GLASS,
-    'food': NA('Not available: no checked source gives food pairings for Stellenbosch wines.'),
-    'try': [{'id': 'fr-pauillac', 'why': 'Cabernet Sauvignon blended with Merlot, as in Bordeaux (WOSA); Pauillac\u2019s rules permit the same grapes'}],
-    'producers': {'tiers': [], 'note': 'Tiers not given: no official or reliable source that ranks Stellenbosch producers has been checked.'},
+    'food': {'text': 'WOSA Cape Recipes with Stellenbosch wines include lamb shank pie and braaibroodjies (Kanonkop), traditional waterblommetjie bredie and mushroom risotto with Merlot (Muratie), red-wine braised beef stew, Karoo lamb fillet and bobotie.', 'src': [WOSA_REC]},
+    'foods': ['meat', 'pasta'],
+    'try': [{'id': 'fr-pauillac', 'why': 'Cabernet Sauvignon blended with Merlot, as in Bordeaux (WOSA); Pauillac’s rules permit the same grapes'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official source that ranks Stellenbosch producers has been checked. The five estates under “Producers to know” are unranked members of Stellenbosch Wine Routes.'},
 }
 
-# read 2026-12-17 (Phase 5): two thin pages filled from their own official rule books (kind 'legal': the page says so)
-VV_SPEC = {**S('https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/cadernos-de-especificacoes-tecnicas/ValedosVinhedosDO.pdf', 'Caderno de Especificações Técnicas, D.O. Vale dos Vinhedos, Art. 5', 'INPI, Instituto Nacional da Propriedade Industrial (Brazil)'), 'accessed': '2026-12-17'}
+# read 2026-12-17 / refreshed 2026-12-18 (Batch 2): Vale dos Vinhedos & Okanagan Valley
+VV_SPEC = S3('https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/cadernos-de-especificacoes-tecnicas/ValedosVinhedosDO.pdf', 'Caderno de Especificações Técnicas, D.O. Vale dos Vinhedos, Art. 5', 'INPI, Instituto Nacional da Propriedade Industrial (Brazil)')
+VV_FICHA = S3('https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/fichas-tecnicas-de-indicacoes-geograficas/ValedosVinhedosDO.pdf', 'Ficha Técnica de Registro de Indicação Geográfica: D.O. Vale dos Vinhedos (IG201008)', 'INPI, Instituto Nacional da Propriedade Industrial (Brazil)')
+VV_FICHA_IP = S3('https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/fichas-tecnicas-de-indicacoes-geograficas/copy_of_ValedosVinhedosIP.pdf', 'Ficha Técnica de Registro de Indicação Geográfica: I.P. Vale dos Vinhedos (IG200002)', 'INPI, Instituto Nacional da Propriedade Industrial (Brazil)')
 YT_SPEC = {**S('https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/65627', 'Technical specifications for registration of geographical indication: Yantai Pu Tao Jiu (Yantai Wine)', 'European Commission, eAmbrosia (EU geographical indications register)'), 'accessed': '2026-12-17'}
 TEMP_ALL = {'text': 'General guide: sparkling 6–8 °C; white 10–12 °C (12–14 °C for fuller whites); red 16–17 °C.', 'general': True, 'src': [BIVB_TEMP]}
 
 C['br-vale-dos-vinhedos'] = {
-    'kind': 'legal', 'wine': 'Vale dos Vinhedos (designation of origin)', 'colour': 'Red, white and sparkling', 'grape': 'Merlot (reds), Chardonnay (whites)',
-    'say': [],
+    'kind': 'legal', 'wine': 'Vale dos Vinhedos (designation of origin)', 'colour': 'Red, white and sparkling', 'grape': 'Merlot, Chardonnay, Pinot Noir',
+    'say': [{'text': 'Vale dos Vinhedos', 'ipa': '/ˈva.li dus vĩˈɲe.dus/', 'easy': 'VAH-lee doos veen-YEH-doos', 'src': [WIKT3('vale'), WIKT3('vinhedo')]}],
+    'taste': {'text': 'With Merlot predominant, DO dry reds show fresh red-fruit notes and well-balanced acidity; white grapes do not reach extreme ripeness as in arid regions, yielding medium-to-high acidity suited to crisp whites and traditional-method sparkling wines.', 'src': [VV_FICHA]},
     'style': {'text': 'By its rules, three wines only: dry red, dry white, and sparkling white or rosé made by the traditional method (Nature, Extra-Brut or Brut). Reds need at least 60 % Merlot, 85 % to be labelled Merlot; whites at least 60 % Chardonnay, 85 % to be labelled Chardonnay; sparkling wines at least 60 % Chardonnay and/or Pinot Noir.', 'src': [VV_SPEC]},
     'age': {'text': 'By its rules: reds are sold only after at least 12 months of ageing, counted from 1 March of the harvest year; sparkling wines spend at least 9 months on their yeast. Wood ageing, where used, is in barrels only.', 'src': [VV_SPEC]},
+    'area': {'text': '72.45 km² in northeast Rio Grande do Sul’s Serra Gaúcha (over 90 % of national Brazilian wine output), divided between Bento Gonçalves (61.07 %), Garibaldi (33.49 %) and Monte Belo do Sul (5.44 %). Undulating slopes at 200–700 m altitude with a temperate mesothermic climate and even rainfall; rules require espalier trellising, manual harvest, max yields of 10 t/ha (still) or 12 t/ha (sparkling) and oak barrels only.', 'src': [VV_FICHA, VV_FICHA_IP, VV_SPEC]},
     'temp': TEMP_ALL, 'glass': WHITE_GLASS,
+    'food': NA('Not available: neither the INPI technical sheet/specification nor accessible Brazilian wine-body sites publish food pairings for D.O. Vale dos Vinhedos (APROVALE valedosvinhedos.com.br and Embrapa Uva e Vinho timed out when checked 2026-12-18).'),
     'try': [{'id': 'fr-pomerol', 'why': 'Merlot-led red; Pomerol’s rules permit the same grape'}],
-    'producers': {'tiers': [], 'note': 'Tiers not given: no official or reliable source that ranks the producers has been checked.'},
+    'producers': {'tiers': [], 'note': 'Not available: the INPI specification names the managing association (APROVALE) rather than individual wineries, and APROVALE’s website (valedosvinhedos.com.br) timed out when checked on 2026-12-18.'},
 }
 
 C['cn-yantai-pu-tao-jiu'] = {
@@ -268,17 +283,24 @@ C['cn-yantai-pu-tao-jiu'] = {
     'producers': {'tiers': [], 'note': 'Tiers not given: no official or reliable source that ranks the producers has been checked.'},
 }
 
-# read 2026-12-17 (Phase 5, audit: "Okanagan is a near-empty stub"): the province's wine body, typical not legal
-WBC_OKAN = {**S('https://winebc.com/wine-regions/okanagan-valley/', 'Okanagan Valley wine region (overview, varietals, soil and climate)', 'Wines of British Columbia (Wine Growers British Columbia)', 'reliable'), 'accessed': '2026-12-17'}
-WBC_RED = {**S('https://winebc.com/varietals/red-wines/', 'Red wine varietals of British Columbia (Merlot)', 'Wines of British Columbia (Wine Growers British Columbia)', 'reliable'), 'accessed': '2026-12-17'}
+# read 2026-12-17 / refreshed 2026-12-18 (Batch 2): Okanagan Valley, from Wines of British Columbia (Wine Growers BC)
+WGBC = 'Wines of British Columbia (Wine Growers British Columbia)'
+WBC_OKAN = S3('https://winebc.com/wine-regions/okanagan-valley/', 'Okanagan Valley wine region (overview, varietals, soil and climate)', WGBC)
+WBC_RED = S3('https://winebc.com/varietals/red-wines/', 'Red wine varietals of British Columbia (Merlot, Pinot Noir, Cabernet Franc, Syrah)', WGBC)
+WBC_WHITE = S3('https://winebc.com/varietals/white-wines/', 'White wine varietals of British Columbia (Pinot Gris, Chardonnay, Riesling)', WGBC)
+WBC_PAIR = S3('https://winebc.com/our-wines/wine-food-pairing/', 'Food and Wine Pairing Tips', WGBC)
 C['ca-okanagan-valley'] = {
-    'wine': 'Okanagan Valley wines', 'colour': 'Red, white and Icewine', 'grape': 'Merlot',
-    'taste': {'text': 'Merlot is British Columbia’s most planted grape. Made here it is firmer than in most places: medium to full body, medium to high tannin, with black cherry, black plum, chocolate and violet; often blended with Cabernet Sauvignon and Cabernet Franc. (Said of BC Merlot as a whole; the Okanagan holds 86% of BC’s vineyards.)', 'src': [WBC_RED]},
-    'say': [],
-    'style': {'text': 'A wide range: the wine body counts 80 grape varieties, from full-bodied reds and vibrant whites to Icewine. Aromatic whites (Gewürztraminer, Riesling) with Chardonnay and Pinot Noir in the cooler north; Chardonnay, Pinot Gris, Merlot and Pinot Noir in the centre; bold Merlot, Cabernet Franc, Syrah and Cabernet Sauvignon in the hot south.', 'src': [WBC_OKAN]},
-    'area': {'text': 'British Columbia’s largest grape-growing region: over 250 km north to south and 86% of the province’s vineyard area. A warm continental climate with up to 2,000 hours of sun a year; hot, dry days (up to 40 °C) and cool nights keep the grapes’ natural acidity. Soils of sand, gravel, clay and silt; near Osoyoos in the south the valley edges into desert.', 'src': [WBC_OKAN]},
+    'wine': 'Okanagan Valley wines', 'colour': 'Red, white and Icewine', 'grape': 'Merlot, Pinot Noir, Pinot Gris',
+    'say': [{'text': 'Okanagan', 'ipa': '[ˈokəˌnɑːɡɪn]', 'easy': 'oh-kuh-NAH-gin', 'src': [WIKT3('Okanagan')]}],
+    'taste': {'text': 'BC Merlot is unusually structured with medium to full body, medium to high tannin, black cherry, black plum, chocolate and violet. Pinot Noir gives bright cherry, strawberry, raspberry and spice; Pinot Gris is dry to off-dry with pear, melon, lemon and subtle spice; Chardonnay runs from unoaked apple-crisp styles to barrel-aged nectarine and lees complexity.', 'src': [WBC_RED, WBC_WHITE]},
+    'style': {'text': 'Across 80+ grape varieties: aromatic whites (Gewürztraminer, Riesling) with Chardonnay and Pinot Noir in the cooler north; Chardonnay, Pinot Gris, Merlot and Pinot Noir in the central valley; bold Merlot, Cabernet Franc, Syrah and Cabernet Sauvignon in the desert-like south, plus Icewine.', 'src': [WBC_OKAN]},
+    'grapes': {'text': 'Okanagan Valley holds 86 % of British Columbia’s vineyard acreage (10,920 acres / 210 licensed grape wineries). Provincial BC plantings are led by Merlot (753 ha), Pinot Noir (670 ha), Pinot Gris (529 ha), Chardonnay (505 ha), Cabernet Sauvignon (394 ha), Cabernet Franc (380 ha), Riesling (269 ha), Gewürztraminer (267 ha) and Syrah (265 ha).', 'src': [WBC_OKAN, WBC_RED, WBC_WHITE]},
+    'area': {'text': 'British Columbia’s largest wine region, stretching over 250 km north to south across sub-regions including Lake Country, East and South Kelowna Slopes, Summerland, Naramata Bench, Skaha Bench, Okanagan Falls, Golden Mile Bench and Golden Mile Slopes. Glaciated soils of sand, gravel, clay and silt with warm continental days (up to 2,000 sunshine hours and 40 °C) tempered by Okanagan Lake and cool nights.', 'src': [WBC_OKAN]},
     'temp': TEMP_ALL, 'glass': RED_GLASS,
-    'producers': {'tiers': [], 'note': 'Tiers not given: no official or reliable source that ranks the producers has been checked.'},
+    'food': {'text': 'Merlot with red meats, wine-braised stews and rare grilled prime cuts; Pinot Noir with fish, game birds, beef and lamb; Cabernet Franc with roast chicken, pork, duck, lamb and hard or soft cheeses; Syrah with peppercorn steak and braised lamb shanks; Pinot Gris with Asian or Latin dishes; Icewine with desserts or salty/spicy starters.', 'src': [WBC_PAIR]},
+    'foods': ['meat', 'poultry', 'seafood', 'cheese'],
+    'try': [{'id': 'us-columbia-valley', 'why': 'Rain-shadow continental valley growing Merlot, Cabernet Franc, Syrah and Riesling'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official source that ranks Okanagan Valley producers has been checked. The five wineries under “Producers to know” come from the Wine Growers British Columbia member list, unranked.'},
 }
 
 # read 2026-12-17 (Step 2 after Phase 5): three regions from their own wine bodies, typical guidance

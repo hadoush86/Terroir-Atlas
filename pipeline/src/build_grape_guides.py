@@ -53,6 +53,21 @@ VL_CB = S2('https://www.vinsdeloire.fr/en/grape-varieties/chenin', 'Chenin (grap
 WOSA_W = S2('https://www.wosa.co.za/The-Industry/Varieties-and-Styles/White-Wine-Varieties/', 'White Wine Varieties: Chenin Blanc (Steen)', 'Wines of South Africa (WOSA)')
 WP_CB = S2('https://en.wikipedia.org/wiki/Chenin_blanc', 'Chenin blanc', 'Wikipedia (CC BY-SA 4.0)', 'reliable')
 FR_WIKT_CB = S2('https://fr.wiktionary.org/wiki/chenin', '“chenin”, pronunciation', 'Wiktionary (CC BY-SA 4.0)', 'reliable')
+IR_GR = S2('https://www.vins-rhone.com/en/grenache-noir-grape-variety', 'Grenache noir (grape variety)', 'Inter Rhône (vins-rhone.com)')
+RJ_GR = S2('https://riojawine.com/en-gb/the-designation/grape-varieties/garnacha-tinta/', 'Garnacha tinta (grape variety)', 'Consejo Regulador DOCa Rioja (riojawine.com)')
+WA_GR = S2('https://www.australianwine.com/our-wines/grenache', 'Grenache', 'Wine Australia (australianwine.com)')
+ES_WIKT_GR = S2('https://es.wiktionary.org/wiki/garnacha', '“garnacha”, pronunciation', 'Wiktionary (CC BY-SA 4.0)', 'reliable')
+VL_CF = S2('https://www.vinsdeloire.fr/en/grape-varieties/cabernet-franc', 'Cabernet Franc (grape variety)', 'Vins de Loire / InterLoire (vinsdeloire.fr)')
+VL_CHINON = S2('https://www.vinsdeloire.fr/en/loire-wines/chinon', 'Chinon', 'Vins de Loire / InterLoire (vinsdeloire.fr)')
+CIVB_CF = S2('https://www.bordeaux.com/en/grape-varieties/cabernet-franc/', 'Cabernet franc (grape variety)', 'Conseil Interprofessionnel du Vin de Bordeaux (bordeaux.com)')
+WBC_RED = S2('https://winebc.com/varietals/red-wines/', 'Red Wine Varietals of British Columbia', 'Wines of British Columbia (Wine Growers British Columbia)')
+WBC_PAIR = S2('https://winebc.com/our-wines/wine-food-pairing/', 'Food and Wine Pairing Tips', 'Wines of British Columbia (Wine Growers British Columbia)')
+FR_WIKT_CF = S2('https://fr.wiktionary.org/wiki/cabernet_franc', '“cabernet franc”, pronunciation', 'Wiktionary (CC BY-SA 4.0)', 'reliable')
+CAH_HIST = S2('https://vindecahors.fr/en/cahors-vineyard/history/', 'Cahors wine history', 'Vins de Cahors (vindecahors.fr)')
+CAH_TERR = S2('https://vindecahors.fr/en/cahors-vineyard/terroirs/', 'Cahors wines terroirs', 'Vins de Cahors (vindecahors.fr)')
+CIVB_MB = S2('https://www.bordeaux.com/en/grape-varieties/malbec/', 'Malbec (grape variety)', 'Conseil Interprofessionnel du Vin de Bordeaux (bordeaux.com)')
+WOA_MB = S2('https://winesofargentina.org/en/varieties/malbec', 'Malbec', 'Wines of Argentina (winesofargentina.org)')
+FR_WIKT_COT = S2('https://fr.wiktionary.org/wiki/c%C3%B4t', '“côt”, pronunciation', 'Wiktionary (CC BY-SA 4.0)', 'reliable')
 
 G = {
     'cabernet-sauvignon': {
@@ -119,6 +134,29 @@ G = {
         'history': {'text': 'Cultivated in the Loire Valley since at least the 9th century (845 royal abbey records in Anjou) by monks, and planted around Mont Chenin in Touraine by 1496 (later studied there 1520–1535). Cuttings were sent to the Cape in 1655 under Jan van Riebeeck, where it became known as Steen until identified as Chenin blanc in 1965 and remains South Africa’s most widely cultivated variety.', 'src': [VL_CB, WOSA_W, WP_CB]},
         'about': {'text': 'Flourishes especially in Anjou and Touraine (Vouvray, Savennières, Coteaux du Layon) and across South Africa’s vineyards, where it is also used for sparkling wines, sweet wines and brandy distillation.', 'src': [VL_CB, WOSA_W]},
         'food': {'text': 'Dry styles with salads, fish and chicken; medium-dry wines with cream sauces and pâté; sweeter styles to balance spicy Asian and Hispanic dishes.', 'src': [WP_CB]},
+    },
+    'garnacha-tinta': {
+        'say': {'text': 'Grenache / Garnacha', 'ipa': '/ɡʁə.naʃ/ · Garnacha: /ɡaɾˈnat͡ʃa/', 'easy': 'gruh-NAHSH · gar-NAH-chah', 'src': [WIKT2('grenache'), ES_WIKT_GR]},
+        'taste': {'text': 'Fruity, round and generous, with weight, volume and high alcohol potential; aromas of raspberry, cherry, blackberry and dried plum with violet, pepper, spice and earth. Made across dry reds, balanced rosés and sweet Vins Doux Naturels; lighter Australian styles echo Pinot Noir and top acidic examples can age 5–10 years or more.', 'src': [IR_GR, RJ_GR, WA_GR]},
+        'serving': {'text': 'Lighter summer Grenache reds can be chilled for 15 minutes before serving (Wine Australia).', 'src': [WA_GR]},
+        'history': {'text': 'Originates in Spain (Aragon), where Rioja knows it as Garnacha Tinta (7.40 % of Rioja reds, 6.37 % of all Rioja vineyards; synonyms include Cannonao and Tinto Aragonés). Most widely planted variety in the Southern Rhône (41.77 % of vineyards, anchoring Châteauneuf-du-Pape, Gigondas, Vacqueyras, Rasteau and Tavel), and planted in Australia from the mid-1800s (1,507 ha today), where some of the world’s oldest continuously producing vines survive.', 'src': [IR_GR, RJ_GR, WA_GR]},
+        'about': {'text': 'Vigorous, productive and resistant to drought, thriving on dry, poor soils and traditionally trained as gobelet (bush vines); sensitive to coulure (bunch drop), mildew and botrytis.', 'src': [IR_GR, RJ_GR]},
+        'food': {'text': 'Cured meats, game, grilled meats, lighter Thai curries and spicy dishes, and hard cheeses such as Parmigiano (Wine Australia).', 'src': [WA_GR]},
+    },
+    'cabernet-franc': {
+        'say': {'text': 'Cabernet Franc', 'ipa': '/ka.bɛʁ.nɛ fʁɑ̃/', 'easy': 'kab-er-NAY FRAHN', 'src': [FR_WIKT_CF]},
+        'taste': {'text': 'Moderately coloured ruby; light to medium body with lively acidity and fine, supple, silky tannins. Fresh aromas of raspberry, blackcurrant, violet, green bell pepper and fresh herbs (or subtle herbaceous and tobacco notes in British Columbia); structured Loire reds such as Chinon develop stewed black fruit, sweet spices and game.', 'src': [VL_CF, CIVB_CF, WBC_RED, VL_CHINON]},
+        'serving': {'text': '14 °C, Vins de Loire’s serving guide for red Chinon (Cabernet Franc).', 'src': [VL_CHINON]},
+        'history': {'text': 'Originated in the Spanish Basque Country (Acheria) and likely the oldest of Bordeaux’s cépages; genetic parent of Cabernet Sauvignon with Sauvignon Blanc. Cultivated in the Loire Valley since the 11th century by the monks of Bourgueil Abbey, where it became central to Chinon, Bourgueil, Saint-Nicolas-de-Bourgueil and Saumur-Champigny. Covers 9 % of Bordeaux’s red vineyard area (roughly one-third of Saint-Émilion; called Bouchet in Libournais and Breton in the Loire) and 380 ha in British Columbia.', 'src': [CIVB_CF, VL_CF, WBC_RED]},
+        'about': {'text': 'Medium clusters with small round berries, ripening between Merlot and Cabernet Sauvignon; well adapted to cooler climates and well-exposed clay-limestone or sandy soils, needing care against frost, drought and powdery mildew.', 'src': [CIVB_CF, VL_CF]},
+        'food': {'text': 'Roast chicken, roasted or grilled pork, red meats, duck, sausage, lamb, veal, hearty fish dishes, Comté and other hard or soft cheeses, and dark chocolate desserts.', 'src': [WBC_PAIR, VL_CHINON]},
+    },
+    'cot': {
+        'say': {'text': 'Malbec / Côt', 'ipa': '/ˈmæl.bɛk/ (French /mal.bɛk/) · Côt: /ko/', 'easy': 'MAL-bek · KOH', 'src': [WIKT2('malbec'), FR_WIKT_COT]},
+        'taste': {'text': 'Deep, dark colour with generous fruit (cherries, strawberries, plums, raisins) alongside spice, black pepper, leather or jasmine, and coffee, vanilla or chocolate from oak. Firm, structured tannins with ageing potential in Cahors and Bordeaux; sweet, silky tannins in warm Argentine styles.', 'src': [CIVB_MB, WOA_MB]},
+        'history': {'text': 'Native to Quercy and Cahors in south-west France, where its ampelographic name is Côt (also called Auxerrois or Noir de Pressac), descended from Prunelard and Magdeleine Noire des Charentes. Documented in the 16th century as grown in Cahors for at least 600 years and planted by King Francis I at Fontainebleau in 1531; reached Bordeaux in the 17th century and took the name Malbec from Monsieur Malbeck in Saint-Émilion (2.2 % of Bordeaux reds today). Cahors gained VDQS status in 1951 and AOC in 1971, while in Argentina Malbec has been the most cultivated grape since 2011.', 'src': [CAH_HIST, CIVB_MB, WOA_MB]},
+        'about': {'text': 'Vigorous, early-ripening black grape with deep roots resilient to heat and water stress; grows across Lot River alluvial terraces (~60 % of AOC Cahors) and Causse limestone plateaus (~40 %), plus clay-limestone soils in Bordeaux.', 'src': [CIVB_MB, CAH_TERR]},
+        'food': {'text': 'Argentine barbecue (asado) above all, and also pasta, pizza, tamales and even sushi (Wines of Argentina).', 'src': [WOA_MB]},
     },
 }
 
