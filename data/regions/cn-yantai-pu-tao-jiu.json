@@ -17,8 +17,18 @@
   "register_id": "PGI-CN-2716",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 2002,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/65627",
+     "title": "Technical specifications for registration of geographical indication: Yantai Pu Tao Jiu (Yantai Wine)",
+     "publisher": "Yantai Municipal Government / AQSIQ, via European Commission eAmbrosia",
+     "accessed": "2026-12-18",
+     "tier": "official"
+    }
+   ],
+   "note": "Protected as a geographical indication in China on 28 August 2002 (AQSIQ Notice (2002) No. 83); EU PGI protection registered on 1 March 2021 (PGI-CN-2716)."
   },
   "governing_body": null,
   "eu_protection_date": "2021-03-01"
@@ -153,5 +163,51 @@
    }
   ],
   "boundary_note": "Point at the GeoNames feature the area is named after (Yantai Shi, ADM2); position approximate, no defined boundary in the data."
+ },
+ "history": {
+  "text": "Yantai Pu Tao Jiu (Yantai Wine) was protected as a geographical indication in China on 28 August 2002 under AQSIQ Notice (2002) No. 83 and registered as an EU Protected Geographical Indication on 1 March 2021 (PGI-CN-2716). Under its technical specification, grape growing and winemaking take place within Yantai’s 13,700 km² administrative area on the eastern Shandong Peninsula, where 76.3 % of the land is mountains and hills.",
+  "key_dates": [
+   {
+    "year": "2002",
+    "event": "Protected as a geographical indication in China (AQSIQ Notice (2002) No. 83, 28 August 2002)"
+   },
+   {
+    "year": "2021",
+    "event": "Registered as an EU Protected Geographical Indication (PGI-CN-2716, 1 March 2021)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/65627",
+    "title": "Technical specifications for registration of geographical indication: Yantai Pu Tao Jiu (Yantai Wine)",
+    "publisher": "Yantai Municipal Government / AQSIQ, via European Commission eAmbrosia",
+    "accessed": "2026-12-18",
+    "tier": "official"
+   }
+  ]
+ },
+ "soil": {
+  "text": "Brunisolic soil covers 80.69 % of Yantai, formed from weathering residues of mica schist. The topsoil is caesious gravelly loam rich in black mica, with strong permeability, high mineral content and rapid heat absorption and release that supports large day–night temperature swings during ripening.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/65627",
+    "title": "Technical specifications for registration of geographical indication: Yantai Pu Tao Jiu (Yantai Wine)",
+    "publisher": "Yantai Municipal Government / AQSIQ, via European Commission eAmbrosia",
+    "accessed": "2026-12-18",
+    "tier": "official"
+   }
+  ]
+ },
+ "climate": {
+  "text": "Warm temperate continental monsoon climate moderated by the Yellow Sea and Bohai Sea: annual mean temperature 11.1–12.6 °C, 215 frost-free days, and mild winters so vines do not need soil burial. Annual precipitation averages 735 mm (70.5 % relative humidity) with dry, sunny September–October maturation (150 mm autumn rainfall) and 2,658 sunshine hours per year.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/65627",
+    "title": "Technical specifications for registration of geographical indication: Yantai Pu Tao Jiu (Yantai Wine)",
+    "publisher": "Yantai Municipal Government / AQSIQ, via European Commission eAmbrosia",
+    "accessed": "2026-12-18",
+    "tier": "official"
+   }
+  ]
  }
 }

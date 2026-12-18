@@ -274,7 +274,7 @@ for (const id of sampleRegions) {
 
 const sampleGrapes = [
   ...Object.keys(guideDoc.grapes || {}),
-  'nebbiolo', 'sangiovese', 'syrah', 'merlot-noir', 'cot', 'malvasia-istriana',
+  'nebbiolo', 'sangiovese', 'barbera-nera', 'syrah', 'merlot-noir', 'cot', 'malvasia-istriana',
   'albillo-mayor', 'chenin-blanc', 'pinot-meunier', 'garnacha-tinta',
   'argaman', 'zinfandel',
 ].filter((id, i, a) => fs.existsSync(path.join(ROOT, `data/grapes/${id}.json`)) && a.indexOf(id) === i);
@@ -303,7 +303,14 @@ const EXPECTED_SEARCH = [
   ['Cot', 'grape', 'cot'],
   ['Malbec', 'grape', 'cot'],
   ['Nebbiolo', 'grape', 'nebbiolo'],
+  ['Spanna', 'grape', 'nebbiolo'],
   ['Sangiovese', 'grape', 'sangiovese'],
+  ['Prugnolo Gentile', 'grape', 'sangiovese'],
+  ['Barbera', 'grape', 'barbera-nera'],
+  ['Yantai', 'region', 'cn-yantai-pu-tao-jiu'],
+  ['Bourgogne', 'region', 'fr-bourgogne'],
+  ['Burgundy', 'region', 'fr-bourgogne'],
+  ['Pauillac', 'region', 'fr-pauillac'],
   ['Chianti', 'region', 'it-chianti'],
   ['Chianti Classico', 'region', 'it-chianti-classico'],
   ['Bordeaux', 'region', 'fr-bordeaux'],
@@ -332,7 +339,7 @@ const plantedMap = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/web/planted.
 const EXPECTED_ORIGIN = [
   ['tempranillo-tinto', 'ES'], ['riesling-weiss', 'DE'], ['sauvignon-blanc', 'FR'],
   ['cabernet-sauvignon', 'FR'], ['chardonnay-blanc', 'FR'], ['pinot-noir', 'FR'],
-  ['nebbiolo', 'IT'], ['sangiovese', 'IT'], ['syrah', 'FR'], ['cot', 'FR'],
+  ['nebbiolo', 'IT'], ['sangiovese', 'IT'], ['barbera-nera', 'IT'], ['syrah', 'FR'], ['cot', 'FR'],
   ['merlot-noir', 'FR'], ['chenin-blanc', 'FR'], ['garnacha-tinta', 'ES'], ['cabernet-franc', 'FR'],
 ];
 for (const [gid, iso] of EXPECTED_ORIGIN) {
@@ -340,7 +347,7 @@ for (const [gid, iso] of EXPECTED_ORIGIN) {
   const got = Panel.grapeMapOrigin(gObj, countriesList, regionsList, plantedMap);
   if (got?.iso !== iso) hits.push(`grapeMapOrigin(${gid}): expected ${iso}, got ${JSON.stringify(got)}`);
 }
-for (const gid of ['tempranillo-tinto', 'merlot-noir', 'syrah', 'chenin-blanc', 'garnacha-tinta', 'cabernet-franc', 'cot']) {
+for (const gid of ['tempranillo-tinto', 'merlot-noir', 'syrah', 'chenin-blanc', 'garnacha-tinta', 'cabernet-franc', 'cot', 'sangiovese', 'nebbiolo', 'barbera-nera']) {
   const gObj = JSON.parse(fs.readFileSync(path.join(ROOT, `data/grapes/${gid}.json`), 'utf8'));
   const box = Panel.grapeMapBox(gObj, countriesList, regionsList, plantedMap);
   if (!box?.bbox) hits.push(`grapeMapBox(${gid}): expected non-null bbox`);

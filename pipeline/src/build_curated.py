@@ -256,7 +256,8 @@ C['za-stellenbosch'] = {
 VV_SPEC = S3('https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/cadernos-de-especificacoes-tecnicas/ValedosVinhedosDO.pdf', 'Caderno de Especificações Técnicas, D.O. Vale dos Vinhedos, Art. 5', 'INPI, Instituto Nacional da Propriedade Industrial (Brazil)')
 VV_FICHA = S3('https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/fichas-tecnicas-de-indicacoes-geograficas/ValedosVinhedosDO.pdf', 'Ficha Técnica de Registro de Indicação Geográfica: D.O. Vale dos Vinhedos (IG201008)', 'INPI, Instituto Nacional da Propriedade Industrial (Brazil)')
 VV_FICHA_IP = S3('https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/fichas-tecnicas-de-indicacoes-geograficas/copy_of_ValedosVinhedosIP.pdf', 'Ficha Técnica de Registro de Indicação Geográfica: I.P. Vale dos Vinhedos (IG200002)', 'INPI, Instituto Nacional da Propriedade Industrial (Brazil)')
-YT_SPEC = {**S('https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/65627', 'Technical specifications for registration of geographical indication: Yantai Pu Tao Jiu (Yantai Wine)', 'European Commission, eAmbrosia (EU geographical indications register)'), 'accessed': '2026-12-17'}
+YT_SPEC = S3('https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/65627', 'Technical specifications for registration of geographical indication: Yantai Pu Tao Jiu (Yantai Wine)', 'Yantai Municipal Government / AQSIQ, via European Commission eAmbrosia')
+WIKT3_YT_ZH = S3('https://en.wiktionary.org/wiki/%E7%85%99%E8%87%BA', '“煙臺 / 烟台” (Yāntái), Mandarin pronunciation', 'Wiktionary (CC BY-SA 4.0)', 'reliable')
 TEMP_ALL = {'text': 'General guide: sparkling 6–8 °C; white 10–12 °C (12–14 °C for fuller whites); red 16–17 °C.', 'general': True, 'src': [BIVB_TEMP]}
 
 C['br-vale-dos-vinhedos'] = {
@@ -273,14 +274,17 @@ C['br-vale-dos-vinhedos'] = {
 }
 
 C['cn-yantai-pu-tao-jiu'] = {
-    'kind': 'legal', 'wine': 'Yantai wine', 'colour': 'Red, white and rosé', 'grape': 'Cabernet Sauvignon, Cabernet Gernischt, Chardonnay',
-    'say': [],
+    'kind': 'legal', 'checked': '2026-12-18',
+    'wine': 'Yantai wine', 'colour': 'Red, white and rosé', 'grape': 'Cabernet Sauvignon, Cabernet Gernischt, Chardonnay',
+    'say': [{'text': 'Yantai', 'ipa': '/jɛn⁵⁵ tʰaɪ̯³⁵/ (Mandarin Yāntái)', 'easy': 'yan-TYE', 'src': [WIKT3('Yantai'), WIKT3_YT_ZH]}],
     'taste': {'text': 'Red: purplish to ruby red, with blackcurrant, black pepper, small berries and violet; mellow and harmonious. White: nearly colourless to golden, with lemon, apple, strawberry and small berries; gentle and refreshing. Rosé: pink, with flowers, fruit and linden; smooth.', 'src': [YT_SPEC]},
     'style': {'text': 'By its rules at least 85 % of the grapes come from Yantai, and grapes are grown and the wine made within Yantai. “Aged” wines spend more than 24 months (reds) or 18 months (whites) in oak barrels.', 'src': [YT_SPEC]},
     'grapes': {'text': 'Red wines: Cabernet Sauvignon, Cabernet Gernischt, Merlot and others; white wines: Chardonnay, Italian Riesling and others (listed in the EU register specification).', 'src': [YT_SPEC]},
-    'area': {'text': 'On the Shandong Peninsula between the Yellow Sea and the Bohai Sea. About three-quarters of the land is mountains and hills, where most of the grapes grow; the climate is mild, sunny and moist, with moderate rain. Protected in China since 2002 and listed in the EU register of protected names.', 'src': [YT_SPEC]},
+    'area': {'text': 'On the eastern Shandong Peninsula between the Yellow Sea and the Bohai Sea (13,700 km²), where 76.3 % of the land is mountains and hills and 80.69 % has permeable mica-schist brunisolic soils. Mild, maritime-moderated monsoon climate (11.1–12.6 °C mean, 2,658 sunshine hours, 735 mm rain, dry September–October harvest). Protected in China since 28 August 2002 (AQSIQ Notice No. 83) and registered as an EU PGI on 1 March 2021.', 'src': [YT_SPEC]},
     'temp': TEMP_ALL, 'glass': RED_GLASS,
-    'producers': {'tiers': [], 'note': 'Tiers not given: no official or reliable source that ranks the producers has been checked.'},
+    'food': NA('Not available: neither the official EU eAmbrosia technical specification (Yantai Municipal Government / AQSIQ) nor an accessible official Yantai wine-body page publishes food pairings for Yantai wine (checked 2026-12-18).'),
+    'try': [{'id': 'cn-helanshan-dong-lu-pu-tao-jiu', 'why': 'Also a Chinese GI wine protected in the EU register, permitting Cabernet Sauvignon, Merlot and Chardonnay'}],
+    'producers': {'tiers': [], 'note': 'Not available: the official EU eAmbrosia technical specification names the applicant (Yantai Municipal Government) and control body (AQSIQ) rather than individual wineries, and no official Yantai wine-body producer directory was accessible when checked on 2026-12-18.'},
 }
 
 # read 2026-12-17 / refreshed 2026-12-18 (Batch 2): Okanagan Valley, from Wines of British Columbia (Wine Growers BC)
@@ -404,6 +408,50 @@ C['fr-bordeaux'] = {
     'try': [{'id': 'fr-bordeaux-superieur', 'why': 'Same permitted Bordeaux varieties, with stricter ageing rules in its specification'},
             {'id': 'fr-cotes-de-bordeaux', 'why': 'Same Bordeaux blend varieties across the hillside appellations'}],
     'producers': {'tiers': [], 'note': 'Tiers not given: no official or reliable source that ranks Bordeaux AOC producers has been checked.'},
+}
+
+CIVB_PAU = S3('https://www.bordeaux.com/en/designations/medoc/pauillac/', 'Pauillac: the Bordeaux wine appellation guide', CIVB)
+CIVB_PRIB = S3('https://www.bordeaux.com/en/pairings/prime-rib/', 'What wine with Prime Rib? (Pauillac classic pairing)', CIVB)
+FR_WIKT_PAU = S3('https://fr.wiktionary.org/wiki/Pauillac', '“Pauillac”, pronunciation', 'Wiktionary (CC BY-SA 4.0)', 'reliable')
+C['fr-pauillac'] = {
+    'checked': '2026-12-18',
+    'wine': 'Pauillac', 'colour': 'Red', 'grape': 'Cabernet Sauvignon, Merlot, Cabernet Franc',
+    'say': [{'text': 'Pauillac', 'ipa': '/po.jak/', 'easy': 'poh-YAHK', 'src': [FR_WIKT_PAU]}],
+    'taste': {'text': 'Powerful and elegant, deep-coloured, broad-shouldered reds with firm tannic structure and aromatic finesse: black cherry, liquorice, blackcurrant liqueur, rose petal, iris, cedar and incense; rich and robust yet refined.', 'src': [CIVB_PAU]},
+    'style': {'text': 'Red wine only, led by Cabernet Sauvignon typically blended with Merlot, Cabernet Franc and Petit Verdot. About 90 % of Pauillac’s output by volume holds 1855 Grand Cru Classé status.', 'src': [CIVB_PAU]},
+    'age': {'text': 'Built for the cellar: CIVB notes that Pauillac benefits from cellar ageing, with structured Bordeaux reds typically keeping 10–20 years.', 'src': [CIVB_PAU, CIVB_STYLES]},
+    'area': {'text': '1,220 ha along the Left Bank of the Gironde estuary in the Médoc (7.5 % of the Médoc vineyard), tended by 47 winegrowers across 18 Grands Crus Classés (1855), 1 Cru Bourgeois and 1 cooperative. Deep Garonne gravel mixed with sand and clay gives natural drainage and drives vines to root deeply.', 'src': [CIVB_PAU]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': RED_DECANT,
+    'food': {'text': 'Grilled prime rib and structured red meats, local Pauillac lamb (Agneau de Pauillac PDO), or simple savoury dishes such as gnocchi drizzled with olive oil.', 'src': [CIVB_PAU, CIVB_PRIB]},
+    'foods': ['meat', 'pasta'],
+    'try': [{'id': 'fr-saint-julien', 'why': 'Neighbouring Left Bank Médoc commune on Garonne gravel, Cabernet Sauvignon-led'},
+            {'id': 'fr-margaux', 'why': 'Left Bank Médoc red from the same Bordeaux grape varieties'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given in curated guidance: Pauillac has 18 Grands Crus Classés from the 1855 classification, including three Premiers Crus (Château Lafite Rothschild, Château Latour, Château Mouton Rothschild); five estates are listed under “Producers to know” in Expert view from the Conseil des Grands Crus Classés en 1855.'},
+}
+
+BIVB_ORG = 'Bureau Interprofessionnel des Vins de Bourgogne (BIVB)'
+BIVB_BGN_AOC = S3('https://www.bourgogne-wines.com/wine-and-terroir/bourgogne-and-its-appellations/bourgogne,2458,9253.html?&args=Y29tcF9pZD0yMjc4JmFjdGlvbj12aWV3RmljaGUmaWQ9MjI1Jnw%3D', 'Bourgogne (regional appellation sheet)', BIVB_ORG)
+BIVB_AOCS = S3('https://www.bourgogne-wines.com/wine-and-terroir/decoding-the-aocs/bourgogne-wines-decoding-the-aocs,2467,9263.html', 'Bourgogne wines: decoding the AOCs', BIVB_ORG)
+BIVB_GRAPES = S3('https://www.bourgogne-wines.com/wine-and-terroir/our-grape-varietals-our-colors/pinot-noir-and-chardonnay-the-bourgogne-region-s-two-noble-grape-varietals,2475,9265.html', 'Pinot Noir and Chardonnay: the Bourgogne region’s two noble grape varietals', BIVB_ORG)
+BIVB_CLIMATE = S3('https://www.bourgogne-wines.com/wine-and-terroir/our-natural-assets/climatology/an-ideal-climate-for-producing-great-wines,2483,9268.html', 'Climatology: an ideal climate for producing great wines', BIVB_ORG)
+FR_WIKT_BGN = S3('https://fr.wiktionary.org/wiki/Bourgogne', '“Bourgogne”, pronunciation', 'Wiktionary (CC BY-SA 4.0)', 'reliable')
+C['fr-bourgogne'] = {
+    'checked': '2026-12-18',
+    'wine': 'Bourgogne', 'colour': 'White, red and rosé', 'grape': 'Chardonnay, Pinot Noir',
+    'say': [{'text': 'Bourgogne', 'ipa': '/buʁ.ɡɔɲ/', 'easy': 'boor-GON-yuh', 'src': [FR_WIKT_BGN]},
+            {'text': 'Burgundy', 'ipa': '/ˈbɜːɡəndi/', 'easy': 'BUR-gun-dee', 'src': [WIKT3('Burgundy')]}],
+    'taste': {'text': 'White (Bourgogne blanc): light golden with green highlights; gunflint or field mushroom in Yonne, hazelnut, honey, butter and spice in Côte-d’Or, white flowers (hawthorn, acacia) and flint in Saône-et-Loire—dry, rounded and persistent. Red (Bourgogne rouge): crimson turning dark ruby with age; small red and black berries (strawberry, cherry, blackcurrant, bilberry) evolving to prune, pepper, underbrush and mushroom; lively, supple and structured.', 'src': [BIVB_BGN_AOC]},
+    'style': {'text': 'One of Bourgogne’s 7 regional AOCs—the regional entry point beneath Village, Premier Cru and Grand Cru appellations—made mainly as single-varietal dry white (Chardonnay) and red or rosé (Pinot Noir, with some César in the Yonne).', 'src': [BIVB_BGN_AOC, BIVB_AOCS]},
+    'grapes': {'text': 'Within AOC Bourgogne (2022 BIVB area): reds 1,681.51 ha, whites 1,194.07 ha, rosés 35.78 ha (Pinot Noir for reds/rosés with some César in Yonne; Chardonnay for whites). Across the wider Bourgogne vineyard (all 84 AOCs): Chardonnay 57 %, Pinot Noir 34 %, Aligoté 6 %, and other varieties (Gamay, Sauvignon, César, etc.) 3 %.', 'src': [BIVB_BGN_AOC, BIVB_GRAPES]},
+    'area': {'text': 'Regional AOC created on 31 July 1937 across 299 producing communes in three departments—Yonne (54), Côte-d’Or (91) and Saône-et-Loire (154)—at the confluence of continental, oceanic and southerly climates (200–500 m slopes, ~700 mm annual rainfall, ~1,300 April–September sunshine hours). Subdivided into named geographical denominations (such as Bourgogne Côte d’Or, Hautes Côtes de Nuits, Hautes Côtes de Beaune and Côte Chalonnaise), each covered on its own page.', 'src': [BIVB_BGN_AOC, BIVB_AOCS, BIVB_CLIMATE]},
+    'temp': {'text': 'White: 11–13 °C. Red: 12–14 °C for young wines, 14–16 °C for older wines.', 'src': [BIVB_BGN_AOC]},
+    'glass': {'text': 'General BIVB guide: a stemmed glass narrowing toward the top—wider bowl for reds, narrower for whites; fill to about a third and hold by the foot.', 'general': True, 'src': [BIVB_GLASS]},
+    'decant': RED_DECANT,
+    'food': {'text': 'White as an aperitif or with fish, shellfish, onion tarts and soft or hard cheeses (Brie, Vacherin, Saint-Nectaire, Mont d’Or, Beaufort, Comté, Gruyère). Red with vegetable salads, meat or poultry tarts, simmered beef (pot-au-feu), veal, fish (for red-with-fish pairings), or hard cheeses like Gouda.', 'src': [BIVB_BGN_AOC]},
+    'foods': ['seafood', 'cheese', 'meat', 'poultry', 'veg'],
+    'try': [{'id': 'fr-chablis', 'why': 'Northern Bourgogne Chardonnay-only white with a brisk, mineral style'},
+            {'id': 'fr-bourgogne-cote-chalonnaise', 'why': 'One of the named geographical denominations within AOC Bourgogne'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official or reliable source that ranks AOC Bourgogne producers has been checked. The five houses and domaines under “Producers to know” come from the BIVB directory, unranked.'},
 }
 
 CVC = 'Consorzio Vino Chianti (consorziovinochianti.it)'

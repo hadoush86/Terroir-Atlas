@@ -1,7 +1,10 @@
 {
  "id": "fr-bourgogne",
  "name": {
-  "local": "Bourgogne"
+  "local": "Bourgogne",
+  "alt": [
+   "Burgundy"
+  ]
  },
  "country": "FR",
  "parent": null,
@@ -28,8 +31,18 @@
   "register_id": "PDO-FR-A0650",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1937,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.bourgogne-wines.com/wine-and-terroir/bourgogne-and-its-appellations/bourgogne,2458,9253.html?&args=Y29tcF9pZD0yMjc4JmFjdGlvbj12aWV3RmljaGUmaWQ9MjI1Jnw%3D",
+     "title": "Bourgogne (regional appellation sheet)",
+     "publisher": "Bureau Interprofessionnel des Vins de Bourgogne (BIVB)",
+     "accessed": "2026-12-18",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC Bourgogne created on 31 July 1937 (BIVB appellation sheet)."
   },
   "governing_body": null,
   "eu_protection_date": "1973-09-18",
@@ -344,5 +357,80 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Vines were planted in Bourgogne after the Roman conquest of Gaul in 52 BC and first recorded in AD 312 by the orator Eumenes of Autun. From the Middle Ages, the Cluniac (909) and Cistercian (1098) monastic orders codified viticulture and delimited individual Climats and walled clos, while Duke Philip the Bold’s 1395 edict banned Gamay in favour of Pinot Noir. The regional AOC Bourgogne was created on 31 July 1937 across 299 communes in Yonne, Côte-d’Or and Saône-et-Loire, forming the regional tier beneath Village, Premier Cru and Grand Cru appellations; the BIVB was established in 1989.",
+  "key_dates": [
+   {
+    "year": "52 BC",
+    "event": "Roman conquest of Gaul; foundation of Autun and planting of vineyards"
+   },
+   {
+    "year": "312",
+    "event": "First written record of Bourgogne’s vineyards (Eumenes of Autun)"
+   },
+   {
+    "year": "909",
+    "event": "Foundation of Cluny Abbey"
+   },
+   {
+    "year": "1098",
+    "event": "Foundation of Cîteaux Abbey (Cistercian order)"
+   },
+   {
+    "year": "1395",
+    "event": "Duke Philip the Bold issues edict banning Gamay and promoting Pinot Noir"
+   },
+   {
+    "year": "1937",
+    "event": "Creation of the regional AOC Bourgogne (31 July 1937)"
+   },
+   {
+    "year": "1989",
+    "event": "Formation of the Bourgogne Wine Board (BIVB)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.bourgogne-wines.com/winegrowers-and-expertise/a-story-of-time/two-thousand-years-ago/bourgogne-born-under-the-roman-empire-raised-by-monks,2516,9383.html",
+    "title": "Bourgogne: Born under the Roman Empire, raised by monks",
+    "publisher": "Bureau Interprofessionnel des Vins de Bourgogne (BIVB)",
+    "accessed": "2026-12-18",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.bourgogne-wines.com/winegrowers-and-expertise/a-story-of-time/the-contribution-of-the-monks-and-dukes-of-bourgogne/from-5th-to-15th-c.-wines-made-by-monks-and-trumpeted-by-the-dukes-of-bourgogne-across-europe,2517,9387.html",
+    "title": "From 5th to 15th C.: wines made by monks and trumpeted by the Dukes of Bourgogne across Europe",
+    "publisher": "Bureau Interprofessionnel des Vins de Bourgogne (BIVB)",
+    "accessed": "2026-12-18",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.bourgogne-wines.com/winegrowers-and-expertise/a-story-of-time/towards-an-international-profile/the-20th-century-towards-universal-recognition,2520,9393.html",
+    "title": "The 20th century: towards universal recognition",
+    "publisher": "Bureau Interprofessionnel des Vins de Bourgogne (BIVB)",
+    "accessed": "2026-12-18",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.bourgogne-wines.com/wine-and-terroir/bourgogne-and-its-appellations/bourgogne,2458,9253.html?&args=Y29tcF9pZD0yMjc4JmFjdGlvbj12aWV3RmljaGUmaWQ9MjI1Jnw%3D",
+    "title": "Bourgogne (regional appellation sheet)",
+    "publisher": "Bureau Interprofessionnel des Vins de Bourgogne (BIVB)",
+    "accessed": "2026-12-18",
+    "tier": "official"
+   }
+  ]
+ },
+ "climate": {
+  "text": "Temperate climate at the confluence of continental, oceanic and southerly influences: around 1,300 sunshine hours from April to September, July–August average temperatures around 20 °C (1981–2010), and about 700 mm of annual rainfall concentrated in May and June, with hillside vineyards between 200 and 500 m elevation aiding drainage and morning sun exposure.",
+  "sources": [
+   {
+    "url": "https://www.bourgogne-wines.com/wine-and-terroir/our-natural-assets/climatology/an-ideal-climate-for-producing-great-wines,2483,9268.html",
+    "title": "Climatology: an ideal climate for producing great wines",
+    "publisher": "Bureau Interprofessionnel des Vins de Bourgogne (BIVB)",
+    "accessed": "2026-12-18",
+    "tier": "official"
+   }
+  ]
  }
 }

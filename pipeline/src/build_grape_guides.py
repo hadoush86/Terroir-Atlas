@@ -68,6 +68,21 @@ CAH_TERR = S2('https://vindecahors.fr/en/cahors-vineyard/terroirs/', 'Cahors win
 CIVB_MB = S2('https://www.bordeaux.com/en/grape-varieties/malbec/', 'Malbec (grape variety)', 'Conseil Interprofessionnel du Vin de Bordeaux (bordeaux.com)')
 WOA_MB = S2('https://winesofargentina.org/en/varieties/malbec', 'Malbec', 'Wines of Argentina (winesofargentina.org)')
 FR_WIKT_COT = S2('https://fr.wiktionary.org/wiki/c%C3%B4t', '“côt”, pronunciation', 'Wiktionary (CC BY-SA 4.0)', 'reliable')
+CVC_SG = S2('https://www.consorziovinochianti.it/il-sangiovese-e-la-sua-corte/', 'Il Sangiovese e la sua corte', 'Consorzio Vino Chianti (consorziovinochianti.it)')
+CVC_ID = S2('https://www.consorziovinochianti.it/identikit-chianti/', 'Identikit Chianti', 'Consorzio Vino Chianti (consorziovinochianti.it)')
+CC_CHAR = S2('https://www.chianticlassico.com/en/wine/characteristics/', 'Characteristics (Sangiovese and the Chianti Classico 2000 project)', 'Consorzio Vino Chianti Classico (chianticlassico.com)')
+BRUN_WINES = S2('https://www.consorziobrunellodimontalcino.it/en/583/wines', 'Brunello di Montalcino and Rosso di Montalcino (characteristics, serving and pairings)', 'Consorzio del Vino Brunello di Montalcino')
+BRUN_TERR = S2('https://www.consorziobrunellodimontalcino.it/en/567/territory', 'Montalcino and Brunello: Territory and History', 'Consorzio del Vino Brunello di Montalcino')
+VT_CH = S2('https://www.visittuscany.com/en/flavors/chianti-docg/', 'Chianti DOCG', 'Visit Tuscany (official tourism site of the Tuscany Region)', 'reliable')
+LV_NEB_VAR = S2('https://www.langhevini.it/i-vitigni-del-territorio/nebbiolo/', 'Nebbiolo (vitigno)', 'Consorzio di Tutela Barolo Barbaresco Alba Langhe e Dogliani (langhevini.it)')
+LV_BAROLO = S2('https://www.langhevini.it/en/le-denominazioni-tutelate-dal-consorzio/barolo-docg/', 'Barolo DOCG', 'Consorzio di Tutela Barolo Barbaresco Alba Langhe e Dogliani (langhevini.it)')
+LV_BARBARESCO = S2('https://www.langhevini.it/en/le-denominazioni-tutelate-dal-consorzio/barbaresco-docg/', 'Barbaresco DOCG', 'Consorzio di Tutela Barolo Barbaresco Alba Langhe e Dogliani (langhevini.it)')
+LV_NEB_ALBA = S2('https://www.langhevini.it/en/le-denominazioni-tutelate-dal-consorzio/nebbiolo-dalba-doc/', 'Nebbiolo d’Alba DOC', 'Consorzio di Tutela Barolo Barbaresco Alba Langhe e Dogliani (langhevini.it)')
+LV_LANGHE = S2('https://www.langhevini.it/en/langhe/', 'The Langhe (gastronomic pairings)', 'Consorzio di Tutela Barolo Barbaresco Alba Langhe e Dogliani (langhevini.it)')
+LV_BARB_VAR = S2('https://www.langhevini.it/i-vitigni-del-territorio/barbera/', 'Barbera (vitigno)', 'Consorzio di Tutela Barolo Barbaresco Alba Langhe e Dogliani (langhevini.it)')
+LV_BARB_ALBA = S2('https://www.langhevini.it/en/le-denominazioni-tutelate-dal-consorzio/barbera-dalba-doc/', 'Barbera d’Alba DOC', 'Consorzio di Tutela Barolo Barbaresco Alba Langhe e Dogliani (langhevini.it)')
+CBA_DOCG = S2('https://www.viniastimonferrato.it/denominazioni/barbera-asti-docg/', 'Barbera d’Asti DOCG (grape, tasting and pairings)', 'Consorzio Barbera d’Asti e Vini del Monferrato (viniastimonferrato.it)')
+IT_WIKT_BARB = S2('https://it.wiktionary.org/wiki/barbera', '“barbera”, Italian pronunciation', 'Wiktionary (CC BY-SA 4.0)', 'reliable')
 
 G = {
     'cabernet-sauvignon': {
@@ -157,6 +172,28 @@ G = {
         'history': {'text': 'Native to Quercy and Cahors in south-west France, where its ampelographic name is Côt (also called Auxerrois or Noir de Pressac), descended from Prunelard and Magdeleine Noire des Charentes. Documented in the 16th century as grown in Cahors for at least 600 years and planted by King Francis I at Fontainebleau in 1531; reached Bordeaux in the 17th century and took the name Malbec from Monsieur Malbeck in Saint-Émilion (2.2 % of Bordeaux reds today). Cahors gained VDQS status in 1951 and AOC in 1971, while in Argentina Malbec has been the most cultivated grape since 2011.', 'src': [CAH_HIST, CIVB_MB, WOA_MB]},
         'about': {'text': 'Vigorous, early-ripening black grape with deep roots resilient to heat and water stress; grows across Lot River alluvial terraces (~60 % of AOC Cahors) and Causse limestone plateaus (~40 %), plus clay-limestone soils in Bordeaux.', 'src': [CIVB_MB, CAH_TERR]},
         'food': {'text': 'Argentine barbecue (asado) above all, and also pasta, pizza, tamales and even sushi (Wines of Argentina).', 'src': [WOA_MB]},
+    },
+    'sangiovese': {
+        'say': {'text': 'Sangiovese', 'ipa': '/san.d͡ʒoˈve.ze/', 'easy': 'sahn-joh-VEH-zeh', 'src': [WIKT2('sangiovese')]},
+        'taste': {'text': 'Translucent ruby red turning garnet with age, with marked acidity, firm tannic backbone and a refined floral nose (violet). Primary aromas of cherry, plum and red or dark berries; oak-aged and long-matured styles such as Brunello di Montalcino develop undergrowth, aromatic wood, vanilla, coffee, tobacco and jam, ageing 10–30 years or more.', 'src': [CVC_SG, CVC_ID, BRUN_WINES]},
+        'serving': {'text': '18 °C for younger Sangiovese (Rosso di Montalcino) and 18–20 °C in ample rounded crystal glasses for mature Brunello di Montalcino, decanting very old bottles (Consorzio del Vino Brunello di Montalcino).', 'src': [BRUN_WINES]},
+        'history': {'text': 'Native Italian black variety first documented in the 16th century by Giovan Vettorio Soderini as Sangiocheto/Sangioveto; its name is linked to San Giovanni Valdarno, early budding around St John’s Day or Latin sanguis Jovis (“blood of Jupiter”). Accounts for 11 % of Italy’s national vineyard area (Consorzio Vino Chianti) and anchors Tuscany’s flagship reds: Chianti (60–100 %), Chianti Classico (80–100 %) and 100 % Sangiovese Brunello di Montalcino (first DOCG in 1980, locally called Brunello and pioneered by Clemente Santi in the 1860s).', 'src': [CVC_SG, CC_CHAR, BRUN_TERR]},
+        'about': {'text': 'A diverse family of over 100 clones (including seven “Chianti Classico 2000” clones approved after a 16-year consortium study); moderately late-ripening (mid-September to mid-October) with compact clusters needing good airflow, sun exposure and stony clay-limestone soils.', 'src': [CVC_SG, CC_CHAR]},
+        'food': {'text': 'Younger Sangiovese (such as Chianti or Rosso di Montalcino) with ragù pasta, composite risottos, poultry, pork or veal with sauce and stews; structured aged wines (Riserva, Brunello) with red meats, game, mushrooms, truffles and aged cheeses such as Tuscan pecorino.', 'src': [BRUN_WINES, VT_CH]},
+    },
+    'nebbiolo': {
+        'say': {'text': 'Nebbiolo', 'ipa': '/ˌnɛbiˈoʊloʊ/', 'easy': 'neb-ee-OH-loh', 'src': [WIKT2('Nebbiolo')]},
+        'taste': {'text': 'Ruby red evolving to intense garnet, producing powerful, dry, deeply structured and long-lived wines with firm, complex tannins and high acidity. Aromas combine small red fruits (raspberry, wild strawberry, cherry in spirit, red-fruit jam) with rose, geranium and withered violet, plus spice (cinnamon, pepper, nutmeg, vanilla) and, with age, liquorice, cocoa, tobacco and leather.', 'src': [LV_BAROLO, LV_BARBARESCO, LV_NEB_ALBA, LV_NEB_VAR]},
+        'history': {'text': 'Piedmont’s oldest native black grape variety; its name derives from nebbia (“fog”), linked either to the heavy bloom on its berries or to its late October harvest as autumn mists arrive. Defined as a dry, long-ageing wine in the mid-19th century around Alba—Barolo via Count Cavour and Marchioness Giulia Colbert Falletti, and Barbaresco via Prof. Domizio Cavazza—earning DOC in 1966 and DOCG in 1980 alongside Nebbiolo d’Alba across 25 municipalities on both banks of the Tanaro River.', 'src': [LV_NEB_VAR, LV_BAROLO, LV_BARBARESCO, LV_NEB_ALBA]},
+        'about': {'text': 'Buds early in April and ripens late (harvested in the second half of October), making it highly sensitive to spring frost, soil and microclimate. Thrives on sunny south- to south-west-facing calcareous and tuffaceous hillsides at 200–450 m altitude, where small shifts in slope and soil yield markedly different wines.', 'src': [LV_NEB_VAR]},
+        'food': {'text': 'Traditional Langhe pairings from the Consorzio di Tutela Barolo Barbaresco Alba Langhe e Dogliani: dishes with Alba white truffle, carne all’albese, vitello tonnato, tajarin egg pasta and ravioli del plin.', 'src': [LV_LANGHE]},
+    },
+    'barbera-nera': {
+        'say': {'text': 'Barbera', 'ipa': '/barˈbɛra/', 'easy': 'bar-BEH-rah', 'src': [IT_WIKT_BARB, WIKT2('Barbera')]},
+        'taste': {'text': 'Deep, bright ruby red (purplish when young) turning garnet with age, marked by vibrant natural acidity, soft ripe tannins and full-bodied drinkability. Aromas of cherry, blackberry, raspberry, plum and red-fruit jam with spicy notes of cinnamon, green pepper and, after wood ageing (Superiore), vanilla, cocoa, liquorice and coffee; ranges from fresh stainless-steel wines to structured oak-aged bottles capable of ageing 10 years or more.', 'src': [LV_BARB_ALBA, CBA_DOCG]},
+        'history': {'text': 'Ancient native black variety of Piedmont’s Monferrato hills, first historically documented in 1512 and introduced to the Alba hills in the second half of the 17th century. Spread widely in the late 19th century (1860–1870 and post-phylloxera replanting) for its vigour and reliability, now accounting for roughly 30 % of Piedmont’s ~43,000 ha regional vineyard area (Consorzio Barbera d’Asti). Barbera d’Asti became DOC in 1970 and DOCG in 2008.', 'src': [CBA_DOCG, LV_BARB_VAR, LV_BARB_ALBA]},
+        'about': {'text': 'Buds in April and is harvested in late September to early October; adaptable and vigorous, traditionally Guyot-trained. Shows clear sensitivity to terroir—calcareous-clay marls (“terre bianche”) in the Langhe and Monferrato give supple, structured wines whose lively acidity balances oak ageing.', 'src': [LV_BARB_VAR, LV_BARB_ALBA, CBA_DOCG]},
+        'food': {'text': 'Everyday steel-fermented styles work throughout a meal; oak-aged Superiore styles pair with rich meat dishes, furred and feathered game, and aged or blue-veined cheeses (Consorzio Barbera d’Asti e Vini del Monferrato).', 'src': [CBA_DOCG]},
     },
 }
 
