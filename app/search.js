@@ -35,8 +35,8 @@ export async function load() {
  *  before Napareuli; within the same kind of match a shorter name comes first. */
 function nameScore(k, nq, qt, kt) {
   if (k === nq) return 100;
-  if (k.startsWith(nq + ' ')) return 90 - Math.min(6, (k.length - nq.length) / 8);       // "napa" -> "napa valley"
-  if (k.startsWith(nq)) return 78 - Math.min(8, (k.length - nq.length) / 4);             // "napa" -> "napareuli"
+  if (k.startsWith(nq + ' ')) return 90;                                                // "napa" -> "napa valley"
+  if (k.startsWith(nq)) return 78;                                                      // "napa" -> "napareuli"
   if (k.endsWith(' ' + nq) || k.includes(' ' + nq + ' ')) return 74;                     // "lebanon" -> "mount lebanon"
   if (k.includes(' ' + nq)) return 68;
   if (k.includes(nq)) return 55;
@@ -75,11 +75,14 @@ export function query(q, limit = 12) {
     if (it.k === 'village' && best < 74) continue; // villages: whole-word matches only, never fuzzy
     const kindBoost = it.k === 'country' ? 3 : it.k === 'region' || it.k === 'style' ? 2 : it.k === 'village' ? -1 : 1;
     // other spellings of a place (local or alternative names) count as its own name; for grapes they are VIVC synonyms
-    const isSyn = it.k === 'grape' && via && own < best;
-    const r = { ...it, tris: undefined, tt: undefined, score: (isSyn ? Math.min(best, SYN_MAX) : best) + kindBoost, why: isSyn ? `also called “${via}”` : it.via || null };
+    const synCap = it.k === 'grape' && via && best > own ? Math.min(best, SYN_MAX) : 0;
+    const isSyn = it.k === 'grape' && synCap > own;
+    const base = it.k === 'grape' ? (isSyn ? synCap : own) : best;
+    if (!base) continue;
+    const r = { ...it, tris: undefined, tt: undefined, score: base + kindBoost, why: isSyn ? `also called “${via}”` : it.via || null };
     (isSyn ? syn : direct).push(r);
   }
-  const order = (a, b) => b.score - a.score || (b.w || 0) - (a.w || 0) || a.t.localeCompare(b.t);
+  const order = (a, b) => b.score - a.score || (b.w || 0) - (a.w || 0) || a.nt.length - b.nt.length || a.t.localeCompare(b.t);
   direct.sort(order); syn.sort(order);
   const vil = direct.filter(x => x.k === 'village').slice(0, 4), rest = direct.filter(x => x.k !== 'village');
   return [...rest, ...vil, ...syn.slice(0, SYN_CAP)].sort(order).slice(0, limit);

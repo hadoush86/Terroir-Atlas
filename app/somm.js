@@ -47,21 +47,21 @@ function wineTitle(w) {
   return `${esc(w.name || w.name_en || 'Wine')}${bits ? ` <span class="src">${esc(bits)}</span>` : ''}`;
 }
 
-function tastingHTML(s, lang) {
+function tastingHTML(s, lang, H = 'h3') {
   if (!s.wines?.length) return '';
   const one = w => `<li><b>${wineTitle(w)}</b><dl class="taste">${w.appearance ? `<dt>Look</dt><dd>${esc(w.appearance)}</dd>` : ''}
       ${w.nose ? `<dt>Nose</dt><dd>${esc(w.nose)}</dd>` : ''}${w.palate ? `<dt>Palate</dt><dd>${esc(w.palate)}</dd>` : ''}</dl>${quote(w.src, lang)}</li>`;
   const head = s.wines.slice(0, 4), rest = s.wines.slice(4);
-  return `<h3>Tasting, in the specification's words</h3>
+  return `<${H}>Tasting, in the specification's words</${H}>
     ${s.summary ? `<p>${esc(s.summary)}</p>` : ''}
     <ul class="list wines-taste">${head.map(one).join('')}</ul>
     ${rest.length ? `<details class="more"><summary>All ${s.wines.length} wines</summary><ul class="list wines-taste">${rest.map(one).join('')}</ul></details>` : ''}
-    ${s.pairings?.length ? `<h3>Food the specification names</h3><ul class="list">${s.pairings.map(p => `<li>${esc(p.dish)}${quote(p.src, lang)}</li>`).join('')}</ul>` : ''}`;
+    ${s.pairings?.length ? `<${H}>Food the specification names</${H}><ul class="list">${s.pairings.map(p => `<li>${esc(p.dish)}${quote(p.src, lang)}</li>`).join('')}</ul>` : ''}`;
 }
 
-function sharesHTML(s, link, lang) {
+function sharesHTML(s, link, lang, H = 'h3') {
   if (!s.shares?.length) return '';
-  return `<h3>Grape shares</h3><ul class="list shares">${s.shares.map(x => `<li><b>${esc(x.wine || 'All wines')}</b>${x.basis ? ` <span class="src">${BASIS[x.basis]}</span>` : ''}
+  return `<${H}>Grape shares</${H}><ul class="list shares">${s.shares.map(x => `<li><b>${esc(x.wine || 'All wines')}</b>${x.basis ? ` <span class="src">${BASIS[x.basis]}</span>` : ''}
       <ul class="bars">${x.grapes.map(g => {
         const lo = g.min ?? 0, hi = g.max ?? (g.min != null ? 100 : null);
         const bar = hi != null ? `<span class="bar" aria-hidden="true"><i style="left:${lo}%;width:${Math.max(hi - lo, 2)}%"></i><b style="left:${lo}%;width:${Math.max(lo, 0)}%"></b></span>` : '';
@@ -83,9 +83,9 @@ function stepFacts(l) {
   if (l.release) out.push(['Release', l.release]);
   return out;
 }
-function ladderHTML(s, lang) {
+function ladderHTML(s, lang, H = 'h3') {
   if (!s.ladder?.length) return '';
-  return `<h3>Ageing and ripeness ladder</h3>
+  return `<${H}>Ageing and ripeness ladder</${H}>
     <ol class="ladder">${s.ladder.map(l => `<li><b>${esc(l.term)}</b><dl>${stepFacts(l).map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl>${quote(l.src, lang)}</li>`).join('')}</ol>
     <p class="note">Legal minimums from the specification, in the order it gives them. “Potential alcohol” is what the grapes' sugar could give; “wine at least” is the alcohol the finished wine must have.</p>`;
 }
@@ -93,15 +93,16 @@ function ladderHTML(s, lang) {
 /** The block on a region page: tasting, food, grape shares, ladder. Open for experts, folded parts for beginners. */
 export function sommBlock(s, r, gn = {}, opt = {}) {
   if (!s) return '';
+  const H = opt.heading || 'h2', Hsub = H === 'h3' ? 'h4' : 'h3';
   const lang = s.source?.lang || null, link = grapeLinker(r, gn);
   const src = srcList([{ ...s.source, tier: 'official' }]);
   const how = `<p class="note">Read from the official text; each entry keeps the words it rests on. Where the text describes no wine, nothing is shown.${s.notes ? ` ${escN(s.notes)}` : ''}</p>`;
   if (opt.beginner) {
-    return `<h2>From the official specification</h2>${tastingHTML(s, lang)}
-      ${s.shares?.length || s.ladder?.length ? `<details class="fold"><summary>Grape shares and the ageing ladder</summary>${sharesHTML(s, link, lang)}${ladderHTML(s, lang)}</details>` : ''}
+    return `<${H}>From the official specification</${H}>${tastingHTML(s, lang, Hsub)}
+      ${s.shares?.length || s.ladder?.length ? `<details class="fold"><summary>Grape shares and the ageing ladder</summary>${sharesHTML(s, link, lang, Hsub)}${ladderHTML(s, lang, Hsub)}</details>` : ''}
       ${how}${src}`;
   }
-  return `<h2>From the official specification</h2>${tastingHTML(s, lang)}${sharesHTML(s, link, lang)}${ladderHTML(s, lang)}${how}${src}`;
+  return `<${H}>From the official specification</${H}>${tastingHTML(s, lang, Hsub)}${sharesHTML(s, link, lang, Hsub)}${ladderHTML(s, lang, Hsub)}${how}${src}`;
 }
 
 // ---- compare: one-line forms of the same data
@@ -123,11 +124,12 @@ export async function familyOf(gid) {
   const fid = f?.of?.[gid];
   return fid ? f.families.find(x => x.id === fid) : null;
 }
-export async function familyLink(gid) {
+export async function familyLink(gid, opt = {}) {
   const fam = await familyOf(gid);
   if (!fam) return '';
+  const H = opt.heading || 'h2';
   const others = fam.members.filter(m => m.id !== gid);
-  return `<h2>Family: ${esc(fam.name)}</h2><p>${others.slice(0, 8).map(m => `<a class="link" href="#/g/${esc(m.id)}">${esc(m.name)}</a>`).join(', ')}${others.length > 8 ? '…' : ''}</p>
+  return `<${H}>Family: ${esc(fam.name)}</${H}><p>${others.slice(0, 8).map(m => `<a class="link" href="#/g/${esc(m.id)}">${esc(m.name)}</a>`).join(', ')}${others.length > 8 ? '…' : ''}</p>
     <p><a class="rowbtn" href="#/fam/${esc(fam.id)}" style="text-decoration:none">All ${fam.members.length} ${esc(fam.name)} grapes and where each is allowed ›</a></p>`;
 }
 const SKIN = { blanc: 'white', noir: 'black', rouge: 'red', rose: 'pink', gris: 'grey' };
@@ -151,15 +153,16 @@ export async function familySheet(id, regionLinks) {
 
 // ---- vintage notes from official bodies
 let vinP = null;
-export async function vintageBlock(id) {
+export async function vintageBlock(id, opt = {}) {
   const v = await (vinP ||= getJSON('data/web/vintages.json').catch(() => null));
   const e = v?.regions?.[id];
   if (!e) return '';
+  const H = opt.heading || 'h2';
   const body = v.bodies[e.body];
   const rows = e.years.slice().sort((a, b) => b.year - a.year);
   const head = rows.slice(0, 12), rest = rows.slice(12);
   const li = y => `<dt>${y.year}</dt><dd>${esc(y.rating)}${y.note ? ` <span class="src">${escN(y.note)}</span>` : ''}</dd>`;
-  return `<h2>Vintages (${esc(body.name)})</h2><p class="note">${esc(e.what)}</p>
+  return `<${H}>Vintages (${esc(body.name)})</${H}><p class="note">${esc(e.what)}</p>
     <dl class="vintages">${head.map(li).join('')}</dl>
     ${rest.length ? `<details class="more"><summary>Earlier years</summary><dl class="vintages">${rest.map(li).join('')}</dl></details>` : ''}
     ${srcList(e.sources)}`;

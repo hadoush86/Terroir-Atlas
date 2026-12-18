@@ -1,10 +1,15 @@
-// Publish checklist, run by tools/deploy_pages.sh before anything is pushed: no working notes, to-dos or placeholders
-// may reach the public site. It reads every text the app can show: the string values in the published data files and
-// the text inside the app's own code (comments are skipped, since visitors never see them).
-// Usage: node tests/content_gate.mjs   (exit code 1 and a list of hits when something would be published)
-import fs from 'fs';
-import path from 'path';
-import { fileURLToPath } from 'url';
+// Publish & consistency checklist, run by tools/deploy_pages.sh before anything is pushed:
+//   1. No working notes, placeholders, or prices/currencies in data or app code
+//   2. Curated regions & grape guides: every claim cited, max 3 Beginner grapes
+//   3. Canonical templates: valid data-page-kind, no empty h2/h3, exact canonical heading order in Beginner & Expert
+//   4. Beginner mode: max 3 grapes, no legal permitted-grape walls, no "Not available" walls
+//   5. Exact search ranking ("Sauvignon" / "Sauvignon Blanc" -> sauvignon-blanc #1, etc.)
+//   6. Grape map origin centering across all covered grapes (never IL; origin or main planting)
+// Usage: node tests/content_gate.mjs   (exit code 1 and a list of hits when a gate rule fails)
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { register } from 'node:module';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 // phrases that only make sense to the people building the atlas; matched case-insensitively
@@ -16,8 +21,6 @@ const BANNED = [
   /\bnot (?:yet )?loaded yet\b/i, /\bloaded registers\b/i, /\bnot yet curated\b/i, /\baren't added\b/i,
   /more regions are being added/i, /\bfeature [A-Z]\.[A-Z0-9]+\b/, /\bpipeline\//, /\bAI\b/, /\bassistant\b/i,
 ];
-// data files whose words are quoted verbatim from an official source may contain words like "baked" (tasting notes,
-// e.g. "baked apple"); only these keys are read as the atlas's own words
 const OWN_KEYS = /note|scope|why|what|summary_en|caption|label|status_note|tier_note|boundary_note|selection_note|method/i;
 // locked owner decision: no prices or currency ranges anywhere in the app or curated guidance
 const PRICE_KEY = /^(?:price|prices|price_tier|price_range|cost|budget|pr)$/i;
@@ -25,8 +28,6 @@ const PRICE_KEY_SUB = /price/i;
 const PRICE_TEXT = /\b(?:prices?|priced|pricing|price\s+tier|price\s+range|per\s+bottle)\b/i;
 const CURRENCY_RANGE = /[€£]\s*\d|\d\s*[€£]|\$\s*\d|\b(?:EUR|USD|GBP)\s*\d|\d\s*(?:EUR|USD|GBP)\b/i;
 
-// data notes are shown through plainNote (app/util.js), which turns field names into words and drops file paths:
-// check the words as a visitor reads them
 let plainNote = t => t;
 try { ({ plainNote } = await import(new URL('../app/util.js', import.meta.url))); } catch (e) { console.warn('plainNote not loaded:', e.message); }
 const hits = [];
@@ -56,7 +57,7 @@ function files(dir, ext) {
   return out;
 }
 
-// 1. data the app shows (terrain tiles: only their meta.json)
+// 1. Data files scan (notes + prices)
 const dataDirs = ['data/regions', 'data/wines', 'data/typical', 'data/somm', 'data/curated', 'data/grapes', 'data/web'].map(d => path.join(ROOT, d));
 let nData = 0;
 for (const d of dataDirs) for (const f of files(d, '.json')) {
@@ -64,7 +65,8 @@ for (const d of dataDirs) for (const f of files(d, '.json')) {
   nData++;
   try { walk(JSON.parse(fs.readFileSync(f, 'utf8')), path.relative(ROOT, f), []); } catch { /* not JSON text */ }
 }
-// 2. the app's own words: string and template text in app/*.js and index.html, comments removed
+
+// 2. App code scan (working notes + prices)
 let nCode = 0;
 for (const f of [...files(path.join(ROOT, 'app'), '.js'), path.join(ROOT, 'index.html')]) {
   nCode++;
@@ -72,14 +74,11 @@ for (const f of [...files(path.join(ROOT, 'app'), '.js'), path.join(ROOT, 'index
     .replace(/\/\*[\s\S]*?\*\//g, '')
     .split('\n').map(l => l.replace(/(^|[^:'"`\\])\/\/.*$/, '$1')).join('\n')
     .replace(/<!--[\s\S]*?-->/g, '');
-  const lines = src.split('\n');
-  lines.forEach((l, i) => {
+  src.split('\n').forEach((l, i) => {
+    const vis = l.replace(/placeholder="/g, '').replace(/\b\w+(?=: ')/g, '').replace(/[!=]== '\w+'/g, '');
     for (const re of BANNED) {
-      // what a visitor can read: not attribute names, object keys or values compared in code
-      const vis = l.replace(/placeholder="/g, '').replace(/\b\w+(?=: ')/g, '').replace(/[!=]== '\w+'/g, '');
       if (re.test(vis) && /['"`>]/.test(vis)) hits.push(`${path.relative(ROOT, f)}:${i + 1}: ${re} in “${l.trim().slice(0, 140)}”`);
     }
-    const vis = l.replace(/placeholder="/g, '').replace(/\b\w+(?=: ')/g, '').replace(/[!=]== '\w+'/g, '');
     const CODE_CURRENCY = /[€£]\s*\d|\d\s*[€£]|\$\s*(?:\d{2,}|\d+\s*[–.-]\s*\d+|\s+\d+)|\b(?:EUR|USD|GBP)\s*\d|\d\s*(?:EUR|USD|GBP)\b/i;
     if ((PRICE_TEXT.test(vis) || CODE_CURRENCY.test(vis)) && /['"`>]/.test(vis)) {
       hits.push(`${path.relative(ROOT, f)}:${i + 1}: price/currency text not allowed in “${l.trim().slice(0, 140)}”`);
@@ -87,8 +86,240 @@ for (const f of [...files(path.join(ROOT, 'app'), '.js'), path.join(ROOT, 'index
   });
 }
 
+// 3. Curated claims & grape guide source + <=3 grape checks
+const validSrcList = s => Array.isArray(s) && s.length > 0 && s.every(x => x && /^https?:\/\//.test(x.url || '') && String(x.publisher || '').trim().length > 0);
+const countGrapeList = s => String(s || '').replace(/\([^)]*\)/g, '').split(/,|;|\band\b/i).map(x => x.trim()).filter(Boolean).length;
+
+for (const f of files(path.join(ROOT, 'data/curated'), '.json')) {
+  const rel = path.relative(ROOT, f);
+  const cu = JSON.parse(fs.readFileSync(f, 'utf8'));
+  if (cu.grape && countGrapeList(cu.grape) > 3) {
+    hits.push(`${rel}: Beginner grape string has >3 grapes: “${cu.grape}”`);
+  }
+  for (const k of ['taste', 'style', 'oak', 'grapes', 'levels', 'area', 'oldvines', 'temp', 'glass', 'decant', 'age', 'food']) {
+    const v = cu[k];
+    if (!v) continue;
+    if (v.na != null && !String(v.na).trim()) hits.push(`${rel}.${k}: empty na reason`);
+    if (v.text && !validSrcList(v.src)) hits.push(`${rel}.${k}: curated text without valid src`);
+  }
+  for (const [i, s] of (cu.say || []).entries()) {
+    if (!s.na && !validSrcList(s.src)) hits.push(`${rel}.say[${i}]: pronunciation without valid src`);
+  }
+  for (const [i, t] of (cu.producers?.tiers || []).entries()) {
+    if (!validSrcList(t.src)) hits.push(`${rel}.producers.tiers[${i}]: producer tier without valid src`);
+  }
+}
+
+const guideDoc = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/web/grape_guides.json'), 'utf8'));
+for (const [gid, gg] of Object.entries(guideDoc.grapes || {})) {
+  for (const k of ['say', 'taste', 'serving', 'food', 'history', 'about']) {
+    if (gg[k] && !validSrcList(gg[k].src)) hits.push(`data/web/grape_guides.json › ${gid}.${k}: missing valid src`);
+  }
+  for (const [i, tr] of (gg.try || []).entries()) {
+    if (!validSrcList(tr.src)) hits.push(`data/web/grape_guides.json › ${gid}.try[${i}]: missing valid src`);
+  }
+}
+
+// 4. Canonical template rendering gate (Node import of panel.js + search.js)
+globalThis.fetch = async u => {
+  const rel = String(u).replace(/^\.?\//, '');
+  const p = path.join(ROOT, rel);
+  if (!fs.existsSync(p)) return { ok: false, status: 404, json: async () => { throw new Error('404 ' + rel); }, text: async () => { throw new Error('404 ' + rel); } };
+  const b = fs.readFileSync(p, 'utf8');
+  return { ok: true, status: 200, json: async () => JSON.parse(b), text: async () => b };
+};
+globalThis.matchMedia = () => ({ matches: false, addEventListener() {} });
+globalThis.localStorage = { getItem: () => null, setItem() {} };
+globalThis.location = { hash: '' };
+register('data:text/javascript,' + encodeURIComponent(`export async function resolve(s, c, n) { return s === 'three' ? { url: 'data:text/javascript,export default {}', shortCircuit: true } : n(s, c); }`));
+
+const Panel = await import('../app/panel.js');
+const Search = await import('../app/search.js');
+
+/** Remove every element whose class attribute contains `cls` (balanced tags). */
+function stripClass(html, cls) {
+  let out = html;
+  const re = new RegExp(`<([a-z][a-z0-9]*)\\b[^>]*\\bclass="[^"]*\\b${cls}\\b[^"]*"[^>]*>`, 'i');
+  while (true) {
+    const m = re.exec(out);
+    if (!m) break;
+    const tag = m[1], openRe = new RegExp(`<${tag}\\b[^>]*>`, 'gi'), closeRe = new RegExp(`</${tag}>`, 'gi');
+    const tokRe = new RegExp(`</?${tag}\\b[^>]*>`, 'gi');
+    tokRe.lastIndex = m.index;
+    let depth = 0, end = out.length;
+    while (true) {
+      const t = tokRe.exec(out);
+      if (!t) break;
+      if (t[0].startsWith('</')) depth--;
+      else if (!t[0].endsWith('/>')) depth++;
+      if (depth === 0) { end = tokRe.lastIndex; break; }
+    }
+    void openRe; void closeRe;
+    out = out.slice(0, m.index) + out.slice(end);
+  }
+  return out;
+}
+
+const stripTags = s => s.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
+const normH2 = raw => stripTags(raw.replace(/<span\b[^>]*class="typ"[^>]*>[\s\S]*?<\/span>/gi, '')).replace(/\s*\([^)]*\)\s*$/, '').trim();
+
+function checkRendered(label, html, expectedKind) {
+  const kind = html.match(/data-page-kind="([^"]+)"/)?.[1];
+  if (kind !== expectedKind) hits.push(`${label}: data-page-kind="${kind}" expected "${expectedKind}"`);
+  if (/undefined|NaN|\[object Object\]/.test(html)) hits.push(`${label}: stray undefined/NaN/[object Object]`);
+  if (PRICE_TEXT.test(html) || CURRENCY_RANGE.test(html.replace(/https?:\/\/\S+/g, ''))) {
+    hits.push(`${label}: price or currency text in rendered HTML`);
+  }
+  const tpl = Panel.CANONICAL_TEMPLATES[expectedKind];
+  if (!tpl) { hits.push(`${label}: no canonical template for "${expectedKind}"`); return; }
+
+  for (const [mode, clsToStrip] of [['beginner', 'expert-only'], ['expert', 'beginner-only']]) {
+    const view = stripClass(html, clsToStrip);
+    const allowed = tpl[mode];
+    const h2s = [];
+    for (const m of view.matchAll(/<h2\b[^>]*>([\s\S]*?)<\/h2>/gi)) {
+      const title = normH2(m[1]);
+      if (!title) hits.push(`${label} (${mode}): empty <h2>`);
+      h2s.push(title);
+    }
+    let lastIdx = -1;
+    for (const h of h2s) {
+      const idx = allowed.indexOf(h);
+      if (idx === -1) hits.push(`${label} (${mode}): unexpected <h2> "${h}"`);
+      else if (idx < lastIdx) hits.push(`${label} (${mode}): out-of-order <h2> "${h}"`);
+      if (idx > lastIdx) lastIdx = idx;
+    }
+    // Check no empty h2/h3 sections (whitespace/tags only until next same-or-higher heading)
+    const hdrMatches = [...view.matchAll(/<(h[23])\b[^>]*>([\s\S]*?)<\/\1>/gi)];
+    for (let i = 0; i < hdrMatches.length; i++) {
+      const m = hdrMatches[i], tag = m[1].toLowerCase(), title = stripTags(m[2]);
+      if (!title) hits.push(`${label} (${mode}): empty <${tag}>`);
+      const after = m.index + m[0].length;
+      let next = view.length;
+      for (let j = i + 1; j < hdrMatches.length; j++) {
+        if (tag === 'h3' || hdrMatches[j][1].toLowerCase() === 'h2') { next = hdrMatches[j].index; break; }
+      }
+      const slice = view.slice(after, next);
+      if (!stripTags(slice)) hits.push(`${label} (${mode}): <${tag}> "${title}" has empty body`);
+    }
+    if (mode === 'beginner') {
+      if (/Not available:|class="[^"]*\bna\b/i.test(view)) hits.push(`${label} (beginner): "Not available" shown in Beginner`);
+      if (expectedKind === 'region' || expectedKind === 'subregion') {
+        if (/<h[23]\b[^>]*>(?:Permitted grapes|Where the rules allow it)/i.test(view)) hits.push(`${label} (beginner): legal grape list leaked into Beginner`);
+        const gRow = view.match(/<dt>(?:Main grapes?|Most planted|Grapes allowed)[\s\S]*?<\/dt><dd>([\s\S]*?)<\/dd>/i);
+        if (gRow) {
+          const clean = gRow[1].replace(/<span\b[^>]*class="src"[^>]*>[\s\S]*?<\/span>/gi, '');
+          const nGrapes = countGrapeList(stripTags(clean));
+          if (nGrapes > 3) hits.push(`${label} (beginner): >3 grapes in At a glance (${nGrapes})`);
+        }
+      }
+      if (expectedKind === 'grape' && /<h[23]\b[^>]*>Where the rules allow it/i.test(view)) {
+        hits.push(`${label} (beginner): legal appellations leaked into Beginner grape page`);
+      }
+    }
+  }
+}
+
+const countriesList = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/web/countries.json'), 'utf8'));
+const regionsList = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/web/regions.json'), 'utf8'));
+const regById = new Map(regionsList.map(r => [r.id, r]));
+const curatedIds = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/web/curated.json'), 'utf8'));
+
+for (const c of countriesList) {
+  checkRendered(`country:${c.iso}`, await Panel.countrySheet(c.iso), 'country');
+}
+
+const sampleRegions = [
+  ...curatedIds,
+  'fr-pauillac', 'fr-ajaccio', 'fr-aloxe-corton-premier-cru-clos-du-chapitre',
+  'it-brunello-di-montalcino', 'es-ribera-del-duero', 'de-rheingau', 'pt-acores',
+  'gb-english-regional', 'ge-akhmeta', 'cn-helanshan-dong-lu-pu-tao-jiu', 'br-altos-montes',
+  'us-sonoma-county', 'us-adelaida-district', 'us-alexander-valley',
+  'au-margaret-river', 'au-adelaide-hills', 'ar-balcarce', 'ar-25-de-mayo',
+  'za-boberg', 'za-agter-paarl', 'cl-valle-central', 'cl-algarrobo', 'ch-aargau', 'ch-auvernier', 'nz-bannockburn',
+].filter((id, i, a) => regById.has(id) && a.indexOf(id) === i);
+
+for (const id of sampleRegions) {
+  const rm = regById.get(id);
+  const expected = rm.parent && regById.has(rm.parent) ? 'subregion' : 'region';
+  const metaPath = rm.tile ? path.join(ROOT, `data/web/tiles/${rm.tile}/meta.json`) : null;
+  const meta = metaPath && fs.existsSync(metaPath) ? JSON.parse(fs.readFileSync(metaPath, 'utf8')) : null;
+  checkRendered(`region:${id}`, await Panel.regionSheet(id, meta), expected);
+}
+
+const sampleGrapes = [
+  ...Object.keys(guideDoc.grapes || {}),
+  'nebbiolo', 'sangiovese', 'syrah', 'merlot-noir', 'cot', 'malvasia-istriana',
+  'albillo-mayor', 'chenin-blanc', 'pinot-meunier', 'garnacha-tinta',
+  'argaman', 'zinfandel',
+].filter((id, i, a) => fs.existsSync(path.join(ROOT, `data/grapes/${id}.json`)) && a.indexOf(id) === i);
+
+for (const gid of sampleGrapes) {
+  checkRendered(`grape:${gid}`, await Panel.grapeSheet(gid), 'grape');
+}
+
+// 5. Exact search ranking check
+await Search.load();
+const EXPECTED_SEARCH = [
+  ['Sauvignon', 'grape', 'sauvignon-blanc'],
+  ['Sauvignon Blanc', 'grape', 'sauvignon-blanc'],
+  ['Cabernet Sauvignon', 'grape', 'cabernet-sauvignon'],
+  ['Chardonnay', 'grape', 'chardonnay-blanc'],
+  ['Pinot Noir', 'grape', 'pinot-noir'],
+  ['Riesling', 'grape', 'riesling-weiss'],
+  ['Tempranillo', 'grape', 'tempranillo-tinto'],
+  ['Syrah', 'grape', 'syrah'],
+  ['Nebbiolo', 'grape', 'nebbiolo'],
+  ['Sangiovese', 'grape', 'sangiovese'],
+  ['Chianti', 'region', 'it-chianti'],
+  ['Chianti Classico', 'region', 'it-chianti-classico'],
+  ['Bordeaux', 'region', 'fr-bordeaux'],
+  ['Rioja', 'region', 'es-rioja'],
+  ['Barolo', 'region', 'it-barolo'],
+  ['Champagne', 'region', 'fr-champagne'],
+  ['Mosel', 'region', 'de-mosel'],
+  ['Hermitage', 'region', 'fr-hermitage'],
+  ['Napa', 'region', 'us-napa-valley'],
+  ['Napa Valley', 'region', 'us-napa-valley'],
+];
+for (const [q, k, id] of EXPECTED_SEARCH) {
+  const top = Search.query(q, 5)[0];
+  if (!top || top.k !== k || top.id !== id) {
+    hits.push(`search "${q}": expected ${k}:${id} #1, got ${top ? `${top.k}:${top.id} (${top.t})` : 'none'}`);
+  }
+}
+
+// 6. Map centre = origin / main planting across ALL grapes
+const plantedMap = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/web/planted.json'), 'utf8'));
+const EXPECTED_ORIGIN = [
+  ['tempranillo-tinto', 'ES'], ['riesling-weiss', 'DE'], ['sauvignon-blanc', 'FR'],
+  ['cabernet-sauvignon', 'FR'], ['chardonnay-blanc', 'FR'], ['pinot-noir', 'FR'],
+  ['nebbiolo', 'IT'], ['sangiovese', 'IT'], ['syrah', 'FR'], ['cot', 'FR'],
+];
+for (const [gid, iso] of EXPECTED_ORIGIN) {
+  const gObj = JSON.parse(fs.readFileSync(path.join(ROOT, `data/grapes/${gid}.json`), 'utf8'));
+  const got = Panel.grapeMapOrigin(gObj, countriesList, regionsList, plantedMap);
+  if (got?.iso !== iso) hits.push(`grapeMapOrigin(${gid}): expected ${iso}, got ${JSON.stringify(got)}`);
+}
+const coveredByName = new Map(countriesList.map(c => [c.name.toLowerCase(), c.iso]));
+const aliasIso = { 'united states of america': 'US', 'united states': 'US', usa: 'US', dalmatien: 'HR', 'slovenia/croatia': 'SI', 'great britain': 'GB' };
+const geoCountries = new Set(regionsList.filter(r => r.xy).map(r => r.c));
+for (const f of fs.readdirSync(path.join(ROOT, 'data/grapes')).sort()) {
+  if (!f.endsWith('.json') || f === 'index.json') continue;
+  const gObj = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/grapes', f), 'utf8'));
+  const got = Panel.grapeMapOrigin(gObj, countriesList, regionsList, plantedMap);
+  if (got?.iso === 'IL') hits.push(`grapeMapOrigin(${gObj.id}): IL must never be returned`);
+  const raw = String(gObj.origin?.country || '').trim().toLowerCase();
+  const expIso = coveredByName.get(raw) || aliasIso[raw] || null;
+  if (expIso && expIso !== 'IL' && geoCountries.has(expIso) && got?.iso !== expIso) {
+    hits.push(`grapeMapOrigin(${gObj.id}): origin ${raw} -> expected ${expIso}, got ${JSON.stringify(got)}`);
+  }
+}
+const mainJs = fs.readFileSync(path.join(ROOT, 'app/main.js'), 'utf8');
+if (!mainJs.includes('grapeMapOrigin')) hits.push('app/main.js: grape route must call grapeMapOrigin');
+
 if (hits.length) {
   console.error(`Content gate: ${hits.length} item(s) must not be published:\n` + hits.slice(0, 60).join('\n'));
   process.exit(1);
 }
-console.log(`Content gate: passed (${nData} data files including data/curated and ${nCode} app files checked for working notes, placeholders, and prices/currencies).`);
+console.log(`Content gate: passed (${nData} data files, ${nCode} app files, ${countriesList.length} countries, ${sampleRegions.length} regions/subregions, ${sampleGrapes.length} grapes, ${EXPECTED_SEARCH.length} search checks, and all grapes origin-centered).`);

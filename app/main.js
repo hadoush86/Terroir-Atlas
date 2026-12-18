@@ -4,7 +4,7 @@ import { OrbitControls } from '../vendor/three/OrbitControls.js';
 import * as M from './map.js';
 import { TileLRU } from './terrain.js';
 import * as Search from './search.js';
-import { countrySheet, regionSheet, grapeSheet, legendHTML, aboutHTML, APP_VERSION, regionLinks } from './panel.js';
+import { countrySheet, regionSheet, grapeSheet, grapeMapOrigin, legendHTML, aboutHTML, APP_VERSION, regionLinks } from './panel.js';
 import * as Somm from './somm.js';
 import { getJSON, esc, makeUTM, reducedMotion, tileBase, rname, localAlt, lvlName, norm, fmt } from './util.js';
 import { themePref, setTheme, onTheme, sceneBg } from './theme.js';
@@ -1145,6 +1145,20 @@ async function route() {
       setSheet(gh, gname, ['g', g, gname]);
       sheet.classList.remove('expanded', 'collapsed'); // phones: pages open at half height (audit item 13)
       crumbs([['Grapes', '#/f'], [gname, h]]);
+      const [gObj, cs, rs, pl] = await Promise.all([
+        getJSON(`data/grapes/${g}.json`).catch(() => null),
+        getJSON('data/web/countries.json').catch(() => []),
+        getJSON('data/web/regions.json').catch(() => []),
+        getJSON('data/web/planted.json').catch(() => ({})),
+      ]);
+      if (seq !== routeSeq) return;
+      setMapFilter(null); M.select({});
+      const target = grapeMapOrigin(gObj, cs, rs, pl);
+      if (target?.iso) {
+        const bb = await wineBox(target.iso);
+        if (seq !== routeSeq) return;
+        if (bb) await M.toCountry(bb); else await M.toWorld();
+      } else await M.toWorld();
     } else if (KNOWN_PAGES.has(h)) await showGlobe();
     else notFound();
   } catch (e) {

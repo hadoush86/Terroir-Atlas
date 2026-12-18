@@ -104,6 +104,9 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['2026-12-18', '10.70', ['Consistent canonical page templates across all 5,507 country, region, sub-region and grape pages: uniform heading order and fonts, no empty headings, simplified Beginner vs loaded Expert with honest source-backed “Not available” notes under Expert only.',
+    'Search ranking & map fixes: “Sauvignon” and “Sauvignon Blanc” now rank Sauvignon blanc first; grape pages centre the map on the variety’s true origin (or main planting where uncovered), so Tempranillo centres Spain instead of Napa; sourced Story and history added across all six grape guides.',
+    'Upgraded publish gate enforcing citations, max-3 Beginner grapes, canonical heading order, zero empty headings, exact-search ranking and grape map origin centering, plus a full consistency inventory audit.']],
   ['2026-12-18', '10.69', ['Barolo, Champagne and Napa Valley updated from their official wine bodies: Champagne adds Comité Champagne aroma and climate notes, Pinot Meunier link and Taste France food pairings; Barolo aligns ageing and 11-commune notes with the Consorzio; Napa Valley adds Napa Valley Vintners serving, decanting, ageing, food and AVA story.',
     'New grape guides for Riesling, Sauvignon Blanc and Tempranillo: how each tastes, food pairings and pronunciation from Deutsches Weininstitut, Moselwein e.V., CIVB, New Zealand Winegrowers, Consejo Regulador DOCa Rioja and Wiktionary.']],
   ['2026-12-18', '10.68', ['Bordeaux: Beginner shows the three main red grapes from the CIVB (Merlot, Cabernet Sauvignon, Cabernet Franc), pronunciation and food pairings; the full 19-grape legal list stays under Expert.',

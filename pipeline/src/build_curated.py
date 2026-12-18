@@ -258,10 +258,11 @@ C['br-vale-dos-vinhedos'] = {
 }
 
 C['cn-yantai-pu-tao-jiu'] = {
-    'kind': 'legal', 'wine': 'Yantai wine', 'colour': 'Red, white and rosé', 'grape': 'Cabernet Sauvignon, Cabernet Gernischt, Merlot and others (reds); Chardonnay, Italian Riesling and others (whites)',
+    'kind': 'legal', 'wine': 'Yantai wine', 'colour': 'Red, white and rosé', 'grape': 'Cabernet Sauvignon, Cabernet Gernischt, Chardonnay',
     'say': [],
     'taste': {'text': 'Red: purplish to ruby red, with blackcurrant, black pepper, small berries and violet; mellow and harmonious. White: nearly colourless to golden, with lemon, apple, strawberry and small berries; gentle and refreshing. Rosé: pink, with flowers, fruit and linden; smooth.', 'src': [YT_SPEC]},
     'style': {'text': 'By its rules at least 85 % of the grapes come from Yantai, and grapes are grown and the wine made within Yantai. “Aged” wines spend more than 24 months (reds) or 18 months (whites) in oak barrels.', 'src': [YT_SPEC]},
+    'grapes': {'text': 'Red wines: Cabernet Sauvignon, Cabernet Gernischt, Merlot and others; white wines: Chardonnay, Italian Riesling and others (listed in the EU register specification).', 'src': [YT_SPEC]},
     'area': {'text': 'On the Shandong Peninsula between the Yellow Sea and the Bohai Sea. About three-quarters of the land is mountains and hills, where most of the grapes grow; the climate is mild, sunny and moist, with moderate rain. Protected in China since 2002 and listed in the EU register of protected names.', 'src': [YT_SPEC]},
     'temp': TEMP_ALL, 'glass': RED_GLASS,
     'producers': {'tiers': [], 'note': 'Tiers not given: no official or reliable source that ranks the producers has been checked.'},
