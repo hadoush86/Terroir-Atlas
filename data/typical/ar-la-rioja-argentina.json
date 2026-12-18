@@ -1,0 +1,89 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "province",
+  "names": [
+   "La Rioja Argentina"
+  ],
+  "label": "the province of La Rioja Argentina"
+ },
+ "year": 2025,
+ "total_ha": 5362,
+ "grapes": [
+  {
+   "name": "Torrontes Riojano",
+   "colour": "white",
+   "pct": 27.9,
+   "ha": 1496,
+   "id": "torrontes-riojano"
+  },
+  {
+   "name": "Malbec",
+   "colour": "red",
+   "pct": 17.9,
+   "ha": 962,
+   "id": "cot"
+  },
+  {
+   "name": "Cabernet Sauvignon",
+   "colour": "red",
+   "pct": 11.2,
+   "ha": 603,
+   "id": "cabernet-sauvignon"
+  },
+  {
+   "name": "Bonarda",
+   "colour": "red",
+   "pct": 10.1,
+   "ha": 543,
+   "id": "corbeau"
+  },
+  {
+   "name": "Syrah",
+   "colour": "red",
+   "pct": 8.3,
+   "ha": 446,
+   "id": "syrah"
+  },
+  {
+   "name": "Cereza",
+   "colour": "pink",
+   "pct": 5.8,
+   "ha": 310,
+   "id": "cereza"
+  },
+  {
+   "name": "Sultanina",
+   "colour": "white",
+   "pct": 3.5,
+   "ha": 187,
+   "id": "sultanina"
+  },
+  {
+   "name": "Moscatel De Alejandria",
+   "colour": "white",
+   "pct": 3.3,
+   "ha": 179,
+   "id": "muscat-of-alexandria"
+  }
+ ],
+ "other_pct": 12.0,
+ "colours": {
+  "red": 55.7,
+  "white": 37.5,
+  "pink": 6.7
+ },
+ "note": "Share of vineyard area by variety in the province of La Rioja Argentina, as registered with INV in 2025 (vines in production). What is planted, not a rule. Includes grapes grown for everyday and bulk wine, such as Cereza and Criolla. Shares are of the varieties the atlas identifies as wine grapes; the other 20% of the registered vineyard area (mostly table and raisin grapes, or varieties not identified) is left out.",
+ "sources": [
+  {
+   "url": "https://datos.magyp.gob.ar/dataset/superficie-implantada-con-vinedos-republica-argentina",
+   "title": "Superficie con viñedos 2025 (vineyard area by variety, department and locality)",
+   "publisher": "Instituto Nacional de Vitivinicultura (INV), Argentina",
+   "licence": "CC BY 4.0",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  }
+ ],
+ "id": "ar-la-rioja-argentina"
+}

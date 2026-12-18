@@ -1,0 +1,274 @@
+{
+ "id": "it-friuli-colli-orientali",
+ "name": {
+  "local": "Friuli Colli Orientali"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0953",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0953 — Friuli Colli Orientali",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6461"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-friuli-colli-orientali.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   13.39967,
+   46.09772
+  ],
+  "bbox": [
+   13.15732,
+   45.93136,
+   13.60248,
+   46.26419
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "carmenere",
+   "chardonnay-blanc",
+   "friulano",
+   "gewuerztraminer",
+   "malvasia-di-candia-aromatica",
+   "malvasia-istriana",
+   "merlot-noir",
+   "picolit",
+   "pignolo",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "refosco-dal-peduncolo-rosso",
+   "refosco-nostrano",
+   "ribolla-gialla",
+   "riesling-weiss",
+   "sauvignon-blanc",
+   "schioppettino",
+   "tazzelenghe",
+   "verduzzo-friulano",
+   "welschriesling",
+   "peurion"
+  ],
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in the province of Udine in a minor share, which are not listed here. It names Malvasia without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A0953",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0953_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
+   }
+  ],
+  "spec_names": {
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "malvasia-di-candia-aromatica": "Malvasia Di Candia Aromatica",
+   "malvasia-istriana": "Malvasia Istriana",
+   "merlot-noir": "Merlot",
+   "picolit": "Picolit",
+   "pignolo": "Pignolo",
+   "pinot-blanc": "Pinot Bianco",
+   "pinot-gris": "Pinot Grigio",
+   "pinot-noir": "Pinot Nero",
+   "refosco-dal-peduncolo-rosso": "Refosco Dal Peduncolo Rosso",
+   "refosco-nostrano": "Refosco Nostrano",
+   "ribolla-gialla": "Ribolla Gialla",
+   "welschriesling": "Riesling Italico",
+   "riesling-weiss": "Riesling Renano",
+   "sauvignon-blanc": "Sauvignon",
+   "schioppettino": "Schioppettino",
+   "tazzelenghe": "Tazzelenghe",
+   "friulano": "Tocai Friulano",
+   "gewuerztraminer": "Traminer Aromatico",
+   "verduzzo-friulano": "Verduzzo Friulano",
+   "carmenere": "Carmenere"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "verduzzo-friulano",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "friulano",
+   "chardonnay-blanc",
+   "carmenere",
+   "merlot-noir",
+   "malvasia-istriana",
+   "tazzelenghe",
+   "schioppettino",
+   "sauvignon-blanc",
+   "gewuerztraminer",
+   "riesling-weiss",
+   "ribolla-gialla",
+   "refosco-nostrano",
+   "refosco-dal-peduncolo-rosso",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "pignolo"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A0953",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0953_sd0.txt."
+  },
+  "named_as": {
+   "malvasia-di-candia-aromatica": "Malvasia"
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 1. La denominazione «Friuli» Colli Orientali con la specificazione di una delle seguenti indicazioni di vitigno: Chardonnay; Malvasia (da Malvasia istriana); Pinot bianco o Pinot blanc; Pinot grigio; Pinot grigio ramato; Ribolla gialla; Riesling (da Riesling renano); Sauvignon o Sauvignon blanc; Friulano (da Tocai friulano); Traminer aromatico; Verduzzo friulano; Cabernet (da Cabernet franc e/o Cabernet sauvignon e/o Carmenere); Cabernet franc; Cabernet sauvignon; Merlot; Pignolo; Pinot nero o Pinot noir; Refosco dal peduncolo rosso; Refosco (da Refosco nostrano); Schioppettino; Tazzelenghe, e' riservata ai vini ottenuti da uve di vigneti costituiti dai corrispondenti vitigni ed aventi una composizione ampelografica monovarietale minima dell'85% in ambito aziendale; nella preparazione del vino Cabernet possono concorrere, disgiuntamente o congiuntamente, le uve e i mosti dei vitigni Cabernet franc, Cabernet sauvignon e Carmenere. 2 2. Possono concorrere alla produzione di ognuno dei vini di cui al comma precedente anche le uve dei vitigni a bacca di colore analogo, idonei alla coltivazione per la provincia di Udine e presenti nei vigneti in misura non superiore al 15% del totale, iscritti nel Registro Nazionale delle varietà di vite per uve da vino. 3. La denominazione «Friuli» Colli Orientali nella specificazione «Refosco» e' riservata esclusivamente per la qualificazione del vino della sottozona “Refosco di Faedis”. 4. La denominazione «Friuli» Colli Orientali con la specificazione «Rosso» e' riservata ai vini ottenuti da uve, mosti e vini provenienti da vigneti composti da una o più varietà tra i vitigni a bacca rossa di cui al primo comma. 5. La denominazione «Friuli» Colli Orientali con la specificazione «Bianco» e' riservata ai vini ottenuti da uve, mosti e vini provenienti da vigneti composti da una o piu' varieta' tra i vitigni a bacca bianca di cui al primo comma compreso il Picolit e con l'esclusione del Traminer aromatico. 6. La denominazione «Friuli» Colli Orientali con la specificazione «Dolce» e' riservata ai vini ottenuti da uve, mosti e vini provenienti da vigneti composti da uno o piu' vitigni a bacca bianca di cui al primo comma ivi compreso il Picolit. 7. La denominazione «Friuli» Colli Orientali con la specificazione «Pinot grigio ramato» è riservata ai vini ottenuti da uve, mosti e vini provenienti da vigneti composti per almeno l’85% dalla varietà Pinot grigio; possono concorrere alla produzione anche le uve dei vitigni a bacca bianca, idonei alla coltivazione per la provincia di Udine, e presenti nei vigneti in misura non superiore al 15% del totale, iscritti nel Registro Nazionale delle varietà di vite per uve da vino.",
+   "lang": "it"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 56.0,
+   "max_yield_kg_ha": 11000.0,
+   "min_planting_density_vines_ha": 3000.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "DOC Friuli-Venezia Giulia Colli Orientali-«Cialla» Ribolla giallo: -It is set the mention Reserve Short description textual title alcoholic total volume minimum: 12% vol; acidity' total minimum: 4,0 g/l; extract not reduced minimum: 15 g/l; color: straw yellow, tending to greenish; smell: perfumed, characteristic; taste: dry, vinous, fresh, harmonious; General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: Maximum volatile acid (in milliquivalents per liter): Maximum sulphur dioxide (in milligrams per liter): DOC Friuli-Venezia Giulia Colli Orientali-«Cialla» Bitters: -It is set the mention Reserve Short description textual title alcoholic total volume minimum: 12% vol.; total acidity minimum: 4,0 g/l; extract not reduced minimum: 18 g/l; color: intense ruby red with any garnet shades; smell: characteristic and elegant, with hint of small fruits; taste: velvety, warm, full, dry, with hint of green pepper; General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: Maximum volatile acid (in milliquivalents per liter): Maximum sulphur dioxide (in milligrams per liter): DOC Friuli-Venezia Giulia Colli Orie...",
+   "original": "DOC Friuli» Colli Orientali-«Cialla» Ribolla gialla: -E' consetita la menzione Riserva Breve descrizione testuale titolo alcolometrico volumico totale minimo: 12% vol; acidita' totale minima: 4,0 g/l; estratto non riduttore minimo: 15 g/l; colore: giallo paglierino, tendente al verdognolo; odore: profumato, caratteristico; sapore: asciutto, vinoso, fresco, armonico; Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): DOC Friuli» Colli Orientali-«Cialla» Schioppettino: -E' consetita la menzione Riserva Breve descrizione testuale titolo alcolometrico volumico totale minimo: 12% vol.; acidita' totale minima: 4,0 g/l; estratto non riduttore minimo: 18 g/l; colore: rosso rubino intenso con eventuali sfumature granate; odore: caratteristico ed elegante, con sentore di piccoli frutti; sapore: vellutato, caldo, pieno, secco, con sentore di pepe verde; Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): DOC Friuli» Colli Orie …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0953",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0953_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Friuli Colli Orientali e sottozone The territory is extrinsic in a varied alternation of hills and plains that develop uninterruptedly along the north-west south-east, creating wide surfaces that can enjoy an optimal exposure to the cultivation of the vine. The DOC soils are an alternation of layers of marl and sandstone with a very typical appearance. This set is easily alterable in the presence of atmospheric agents and quickly crumbles into scaly fragments until dissolved in clay soil. The particular conformation of the DOC with the circle of the Julie Prealps to the north and the proximity of the sea to the south favor its viticulture.",
+   "original": "Friuli Colli Orientali e sottozone Il territorio si estrinseca in una variegata alternanza di colline e pianure che si sviluppano ininterrottamente lungo la direttrice nord-ovest sud-est, creando delle ampie superfici che possono godere di un’esposizione ottimale per la coltivazione della vite. I terreni della DOC sono costituiti da un’alternanza di strati di marne e arenarie dall’aspetto molto tipico. Questo insieme è facilmente alterabile in presenza di agenti atmosferici e si sgretola velocemente in frammenti scagliosi fino a dissolversi in terreno argilloso. La particolare conformazione della DOC con la cerchia delle Prealpi Giulie a nord e la vicinanza del mare a sud ne favoriscono la viticoltura.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0953",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0953_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "Friuli Colli Orientali Refosco di Faedis: Refosco"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

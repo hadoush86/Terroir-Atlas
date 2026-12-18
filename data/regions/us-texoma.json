@@ -1,0 +1,146 @@
+{
+ "id": "us-texoma",
+ "name": {
+  "local": "Texoma",
+  "en": "Texoma"
+ },
+ "country": "US",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "United States: American Viticultural Areas (27 CFR part 9)",
+  "level": "AVA",
+  "eu_type": null,
+  "register_id": "27 CFR § 9.185",
+  "status": "registered",
+  "year_created": {
+   "value": 2005,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    },
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.185",
+     "title": "27 CFR § 9.185 Texoma",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    }
+   ],
+   "note": "The AVA took effect on 2005-12-07."
+  },
+  "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+  "us_states": [
+   "TX"
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+   "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+   "accessed": "2026-12-13",
+   "tier": "scholarly",
+   "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+  },
+  {
+   "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.185",
+   "title": "27 CFR § 9.185 Texoma",
+   "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/us/us-texoma.geojson",
+  "boundary_source_tier": "scholarly",
+  "approx": false,
+  "resolution": "register_polygon",
+  "centroid": [
+   -96.91895,
+   33.6527
+  ],
+  "bbox": [
+   -97.97933,
+   33.38668,
+   -95.84774,
+   33.98981
+  ],
+  "sources": [
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly",
+    "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+   }
+  ],
+  "boundary_note": "Digitised by UC Davis from the boundary description in 27 CFR part 9. TTB's description and the USGS maps it names are the legal boundary."
+ },
+ "grapes": {
+  "permitted": [],
+  "unresolved": [],
+  "note": "An AVA sets no list of grape varieties. A wine labelled with the AVA's name must have at least 85% of its grapes grown inside the AVA, and must be fully finished in the State, or one of the States, where the AVA lies (27 CFR 4.25(e)(3)).",
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Electronic Code of Federal Regulations",
+    "accessed": "2026-12-13",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "boundary": {
+   "text": "The Texoma viticultural area is located in Montague, Cooke, Grayson, and Fannin Counties, Texas. The boundary is defined as follows:\n\n(1) The beginning point is the northwest corner of Montague County (at the Red River, which is also the Texas-Oklahoma State line) on the Sherman map. From this point, the boundary line:\n\n(2) Follows the Red River eastward along the Texas-Oklahoma State line, passes onto the Texarkana map, and continues to the northeast corner of Fannin County; then\n\n(3) Continues southward along the eastern Fannin County line to a point approximately three miles west of Petty, Texas, where a power line shown on the Texarkana map crosses the county line; then\n\n(4) Continues southwest in a straight line for approximately 13 miles to the intersection of State Routes 34/50 and State Route 64 at Ladonia, Texas; then\n\n(5) Follows State Route 34 west to its intersection with State Route 68; then\n\n(6) Continues west-southwesterly in a straight line from that intersection to the intersection of U.S. Highway 69 and State Route 78 at Leonard, Texas, on the Sherman map; then\n\n(7) Continues northwest on U.S. Highway 69 for approximately 6 miles to the intersection of U.S. Highway 69 and State Route 121 at Trenton, Texas; then\n\n(8) Continues westerly in a straight line to the intersection of State Routes 160 and 121, and then continues west on State Route 121 to its intersection with U.S. Highway 75 at Van Alstyne, Texas; then\n\n(9) Continues south along U.S. Highway 75 to the Grayson County line; then\n\n(10) Continues west along the southern Grayson County line and then the southern Cooke County line to the county line's intersection with Interstate 35; then\n\n(11) Continues north along Interstate 35 to its intersection with State Route 922 in Valley View, Texas; then\n\n(12) Follows State Route 922 west for approximately 17 miles to Rosston, Texas; then\n\n(13) Continues west-southwest from Rosston in a straight line for approximately 19 miles to the intersection of U.S. Highway 287 and State Route 101 at Sunset, Texas; then\n\n(14) Follows U.S. 287 northwest approximately 17 miles to the western Montague County line; and\n\n(15) Continues north along the western Montague County line to the beginning point at the northwest corner of Montague County.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.185",
+     "title": "27 CFR § 9.185 Texoma",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    },
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "An American Viticultural Area (AVA) certifies only where the grapes were grown; federal rules set no grape list for it."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

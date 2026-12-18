@@ -1,0 +1,279 @@
+{
+ "id": "it-valle-d-aosta",
+ "name": {
+  "local": "Valle d'Aosta",
+  "alt": [
+   "Vallée d'Aoste"
+  ]
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0296",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0296 — Valle d'Aosta / Vallée d'Aoste",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 3121"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-valle-d-aosta.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   7.33692,
+   45.71492
+  ],
+  "bbox": [
+   6.97345,
+   45.55033,
+   7.8623,
+   45.87929
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "agostenga",
+   "chardonnay-blanc",
+   "cornalin-d-aoste",
+   "fumin",
+   "gamaret",
+   "gamay-noir",
+   "gewuerztraminer",
+   "mayolet",
+   "merlot-noir",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "nebbiolo",
+   "petit-rouge",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "premetta",
+   "syrah",
+   "vien-de-nus",
+   "vuillermin",
+   "arvine-petite"
+  ],
+  "unresolved": [
+   {
+    "name": "Petite Arvine B",
+    "why": "ambiguous: [664, 11805]"
+   }
+  ],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Valle d'Aosta in a minor share, which are not listed here. Main grapes as the single document lists them.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A0296",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0296_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
+   }
+  ],
+  "spec_names": {
+   "chardonnay-blanc": "Chardonnay",
+   "fumin": "Fumin",
+   "gamaret": "Gamaret",
+   "gamay-noir": "Gamay",
+   "mayolet": "Mayolet",
+   "merlot-noir": "Merlot",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "nebbiolo": "Nebbiolo",
+   "petit-rouge": "Petit Rouge",
+   "pinot-blanc": "Pinot Bianco",
+   "pinot-gris": "Pinot Grigio",
+   "pinot-noir": "Pinot Nero",
+   "premetta": "Prié Rouge",
+   "syrah": "Syrah",
+   "gewuerztraminer": "Traminer Aromatico",
+   "vien-de-nus": "Vien De Nus",
+   "vuillermin": "Vuillermin",
+   "cornalin-d-aoste": "Cornallin",
+   "mueller-thurgau-weiss": "Mueller Thurgau",
+   "agostenga": "Prie Blanc",
+   "arvine-petite": "Petite Arvine B"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "vuillermin",
+   "vien-de-nus",
+   "gamay-noir",
+   "gamaret",
+   "fumin",
+   "cornalin-d-aoste",
+   "chardonnay-blanc",
+   "nebbiolo",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "merlot-noir",
+   "mayolet",
+   "syrah",
+   "gewuerztraminer",
+   "agostenga",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "arvine-petite",
+   "petit-rouge"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A0296",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0296_sd0.txt."
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 (Base ampelografica) 1) La denominazione di origine controllata \"Valle d'Aosta\" o \"Vallée d'Aoste\", accompagnata da una delle seguenti specificazioni di vitigno: Müller Thurgau; Gamay; Pinot nero o Pinot noir; Pinot grigio o Pinot gris; Pinot bianco o Pinot blanc; Chardonnay; Mayolet; Petite Arvine; Merlot; Fumin; Syrah; Cornalin; Nebbiolo; Petit rouge; Prëmetta; Moscato bianco o Muscat petit grain; Traminer aromatico o Gewürztraminer; Gamaret; Vuillermin deve essere ottenuta dalle uve prodotte dai vigneti compresi nella zona delimitata dal’art. 3 comma 1 e 2 aventi, nell’ambito aziendale, la composizione ampelografica dei corrispondenti vitigni per almeno l’85%. Possono concorrere fino ad un massimo del 15 % le uve dei vitigni a bacca di colore analogo, idonei alla coltivazione nella Regione Autonoma Valle d'Aosta. 2) La denominazione di origine controllata \"Valle d'Aosta \" o \"Vallée d'Aoste\" Donnas è riservata al vino ottenuto dalle uve provenienti dai vigneti composti a livello aziendale dal vitigno Nebbiolo per almeno l'85%, della zona delimitata all'art. 3, comma 3. Possono inoltre concorrere le uve di altri vitigni a bacca rossa idonei alla coltivazione nella Regione Autonoma Valle d'Aosta presenti nei vigneti fino ad un massimo del 15%. 3) La denominazione di origine controllata \"Valle d'Aosta\" o \"Vallée d'Aoste\" Arnad- Montjovet è riservata al vino ottenuto dalle uve provenienti dai vigneti composti in ambito aziendale dal vitigno Nebbiolo per almeno il 70%, della zona delimitata all'art. 3, comma 4. Possono inoltre concorrere le uve di altri vitigni a bacca rossa idonei alla coltivazione nella Regione Autonoma Valle d'Aosta presenti nei vigneti fino ad un massimo del 30% ed iscritti nel Registro Nazionale delle varietà di vite per uve da vino, approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. 4) a) La denominazione di origine controllata \"Valle d'Aosta \" o \"Vallée d'Aoste\" Chambave, è riservata al vino ottenuto dalle uve provenienti dai vigneti della zona delimitata all'art. 3 comma 5, composti in ambito aziendale dal vitigno Petit Rouge per almeno il 70%. Possono inoltre concorrere le uve di altri vitigni a bacca rossa, idonei alla coltivazione nella Regione Autonoma Valle d'Aosta, presenti nei vigneti fino ad un massimo del 30% ed iscritti 2 nel Registro Nazionale delle varietà di vite per uve da vino, approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. b) La denominazione di origine controllata \"Valle d'Aosta\" o \"Vallée d'Aoste\" Chambave Muscat è riservata ai vini ottenuti dalle uve provenienti dai vigneti composti dal vitigno Moscato bianco della zona delimitata all'art. 3, comma 5. 5) a) La denominazione di origine controllata \"Valle d'Aosta\" o \"Vallée d'Aoste\", Nus è riservata al vino ottenuto dalle uve provenienti dai vigneti della zona delimitata all'art. 3, comma 6, composti in ambito aziendale dai seguenti vitigni: Vien de Nus e Petit Rouge per almeno il 70% di cui almeno 40% di Vien de Nus. Possono inoltre concorrere le uve di altri vitigni a bacca rossa idonei alla coltivazione nella Regione Autonoma Valle d'Aosta presenti nei vigneti fino ad un massimo del 30% ed iscritti nel Registro Nazionale delle varietà di vite per uve da vino, approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. b) La denominazione di origine controllata \"Valle d'Aosta\" o \"Vallée d'Aoste\" Nus Malvoisie, è riservata al vino ottenuto dalle uve provenienti dai vigneti composti dal vitigno Pinot grigio, della zona delimitata all'art. 3, comma 6. 6) La denominazione di origine controllata \"Valle d'Aosta \" o \"Vallée d'Aoste\" Torrette è riservata al vino ottenuto dalle uve provenienti dai vigneti composti in ambito aziendale dal vitigno Petit Rouge per almeno il 70%, della zona delimitata all'art. 3, comma 7. Possono inoltre concorrere le uve di altri vitigni a bacca rossa idonei alla coltivazione nella Regione Autonoma Valle d'Aosta presenti nei vigneti fino ad un massimo del 30% ed iscritti nel Registro Nazionale delle varietà di vite per uve da vino, approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. 7) La denominazione di origine controllata \"Valle d'Aosta\" o \"Vallée d'Aoste\" Enfer d'Arvier è riservata al vino ottenuto dalle uve provenienti dai vigneti composti in ambito aziendale dal vitigno Petit Rouge per almeno l'85%, della zona delimitata all'art. 3, comma 8. Possono inoltre concorrere le uve di altri vitigni a bacca rossa idonei alla coltivazione nella Regione Autonoma Valle d'Aosta presenti nei vigneti fino ad un massimo del 15%. 8) La denominazione di origine controllata \"Valle d'Aosta\" o \"Vallée d'Aoste\" Blanc de Morgex et de La Salle è riservata al vino ottenuto dalle uve provenienti dal vitigno Prié blanc della zona delimitata all'art. 3, comma 9. 9) La denominazione di origine controllata “Valle d’Aosta” o “Vallée d’Aoste” seguita da una indicazione di colore, bianco o blanc, rosso o rouge, rosato o rosé può essere rivendicata dagli iscritti allo schedario viticolo di una denominazione di cui al presente articolo per designare i vini bianchi, rossi o rosati provenienti dalle uve aventi le caratteristiche minime previste dall’art. 6, indicando tale scelta all’atto della denuncia delle uve. 10) La denominazione di origine controllata “Valle d’Aosta” o “Vallée d’Aoste” seguita dalla indicazione di passito o flétri può essere rivendicata dagli iscritti allo schedario viticolo di una denominazione di cui al presente articolo per designare i vini passiti provenienti dalle uve a bacca bianca o rosata aventi le caratteristiche minime previste dall’art. 6, indicando tale scelta all’atto della denuncia delle uve. 3",
+   "lang": "it"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 12000.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "\"Valle d'Aosta\" or \"Vallée d'Aoste\" Müller Thurgau Quick description Vitigno suitable for cold climates, finds its best location between 600 and 800 m s.l.m. where the thermal changes that characterize the period of ripening of the grapes, promote the formation of elegant typical aromas. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4,00 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): \"Valle d'Aosta\" or \"Vallée d'Aoste\" Gamay Quick description Wine of good balance and pleasant fruity and intense aromas. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.50 in grams per litre expressed in tartaric acid Maximum volatile acidity (in mln) Maximum sulphur dioxide (in milligrams per liter): \"Valle d'Aosta\" or \"Vallée d'Aoste\" Pinot nero or Pinot noir vinified in red Short text description Wine of good body and balance has slightly tannic vinous flavors, with similar aftertaste. ...",
+   "original": "\"Valle d'Aosta\" o \"Vallée d'Aoste\" Müller Thurgau Breve descrizione testuale Vitigno adatto a climi freddi, trova la sua collocazione migliore tra i 600 e gli 800 m s.l.m. dove gli sbalzi termici che caratterizzano il periodo di maturazione delle uve, favoriscono la formazione di eleganti profumi tipici. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,00 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): \"Valle d'Aosta\" o \"Vallée d'Aoste\" Gamay Breve descrizione testuale Vino di buon equilibrio e di piacevoli profumi fruttati e intensi. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,50 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): \"Valle d'Aosta\" o \"Vallée d'Aoste\" Pinot nero o Pinot noir vinificato in rosso Breve descrizione testuale Vino di buon corpo e equilibrio ha sapori vinosi lievemente tannici, con retrogusto analogo. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0296",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0296_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Valle d'Aosta or Vallée d'Aoste The area is identified with the Dora Baltea river basin and its orientation determines the exposure of the slopes of the main valley, “adret” (S) and “envers” (N). The continental climate with strong thermal excursions during the ripening of grapes. The terraces that characterize the landscape are not born as landscape elements but were originated by the collective effort of those who had to solve the problem of subsistence and rooting in unfavorable environments. Also for the new plants are maintained traditional forms of breeding and pruning systems so that they can pursue the best and rational provisions on the areas of the Valley.",
+   "original": "Valle d'Aosta o Vallée d'Aoste L’area vitata si identifica con il bacino del fiume Dora Baltea e il suo orientamento determina l’esposizione dei versanti della valle principale, “adret” (S) e “envers” (N). Il clima continentale con forti escursioni termiche durante la maturazione dell’uva. I terrazzamenti che caratterizzano il paesaggio non nascono come elementi paesaggistici ma sono stati originati dallo sforzo collettivo di chi ha dovuto risolvere il problema della sussistenza e della radicazione in ambienti sfavorevoli. Anche per i nuovi impianti vengono mantenute forme tradizionali di allevamento e sistemi di potatura tali da poter perseguire le migliori e razionali disposizioni sulle superfici della Valle.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0296",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0296_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Petite Arvine"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "\"Valle d'Aosta\" o \"Vallée d'Aoste” Nus Malvoisie passito o flétri: Malvoisie"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

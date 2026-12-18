@@ -1,0 +1,251 @@
+{
+ "id": "it-erice",
+ "name": {
+  "local": "Erice"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0779",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2006-02-17",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0779 — Erice",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5520"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-erice.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   12.69787,
+   37.97551
+  ],
+  "bbox": [
+   12.47951,
+   37.83693,
+   12.92199,
+   38.1143
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "ansonica",
+   "cabernet-sauvignon",
+   "calabrese",
+   "chardonnay-blanc",
+   "frappato-di-vittoria",
+   "garganega",
+   "grillo",
+   "merlot-noir",
+   "mueller-thurgau-weiss",
+   "muscat-of-alexandria",
+   "perricone",
+   "sauvignon-blanc",
+   "syrah"
+  ],
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Sicilia in a minor share, which are not listed here. Main grapes as the single document lists them.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A0779",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0779_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
+   }
+  ],
+  "spec_names": {
+   "ansonica": "Ansonica",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "calabrese": "Calabrese",
+   "chardonnay-blanc": "Chardonnay",
+   "frappato-di-vittoria": "Frappato",
+   "garganega": "Grecanico Dorato",
+   "grillo": "Grillo",
+   "merlot-noir": "Merlot",
+   "perricone": "Perricone",
+   "sauvignon-blanc": "Sauvignon",
+   "syrah": "Syrah",
+   "muscat-of-alexandria": "Zibibbo",
+   "mueller-thurgau-weiss": "Mueller Thurgau"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "muscat-of-alexandria",
+   "garganega",
+   "frappato-di-vittoria",
+   "grillo",
+   "chardonnay-blanc",
+   "catarratto-bianco-lucido",
+   "catarratto-bianco-comune",
+   "mueller-thurgau-weiss",
+   "merlot-noir",
+   "perricone",
+   "syrah",
+   "cabernet-sauvignon"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A0779",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0779_sd0.txt."
+  },
+  "principal_unresolved": [
+   "CALABRESE O NERO D'AVOLA",
+   "ANSONICA O INZOLIA",
+   "Sauvignon"
+  ],
+  "proportion_rules": {
+   "text": "Articolo 2 Base ampelografica I vini di cui all'art. 1 devono essere ottenuti dalle uve prodotte da vigneti aventi, nell'ambito aziendale, la seguente composizione ampelografica: «Erice» Bianco: Catarratti: minimo 60%. Possono concorrere alla produzione di detto vino le uve di altri vitigni a bacca bianca non aromatici, idonei, alla coltivazione nella regione Sicilia, iscritti nel registro nazionale delle varietà di vite per uve da vino approvato, con D.M. 7 maggio 2004, pubblicato nella Gazzetta Ufficiale n. 1 242 del 14 ottobre 2004, e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare, fino ad un massimo del 40%. La denominazione di origine controllata «Erice» con la menzione di uno dei seguenti vitigni Chardonnay, Muller Thurgau, Sauvignon, Ansonica o Inzolia, Grecanico dorato o Grecanico, Grillo, Catarratti, Moscato di Alessandria o Zibibbo, e' riservata ai vini ottenuti da uve provenienti da vigneti costituiti per almeno l'85% dal corrispondente vitigno. Possono concorrere alla produzione di detti vini altri vitigni idonei alla coltivazione nella regione Sicilia, come sopra specificato, fino ad un massimo del 15%. «Erice» Vendemmia Tardiva Zibibbo: Moscato di Alessandria o Zibibbo minimo 95%. Possono concorrere alla produzione di detto vino altri vitigni idonei alla coltivazione nella regione Sicilia, come sopra specificato, fino ad un massimo del 5%. «Erice» Vendemmia Tardiva Sauvignon: Sauvignon B. minimo 95%. Possono concorrere alla produzione di detto vino altri vitigni idonei alla coltivazione nella regione Sicilia, come sopra specificato, fino ad un massimo del 5%. «Erice» Passito: Moscato di Alessandria o Zibibbo minimo 95%. Possono concorrere alla produzione di detto vino altri vitigni idonei alla coltivazione nella regione Sicilia, come sopra specificato, fino ad un massimo del 5%. «Erice» Moscato: Moscato di Alessandria minimo 95%. Possono concorrere alla produzione di detto vino altri vitigni idonei alla coltivazione nella regione Sicilia, come sopra specificato, fino ad un massimo del 5%. «Erice» Rosso (anche nella tipologia Riserva): Calabrese o Nero d'Avola: minimo 60%. Possono concorrere alla produzione di detto vino le uve di altri vitigni a bacca di colore analogo, idonei alla coltivazione nella regione Sicilia, come sopra specificato, fino ad un massimo del 40%. La denominazione di origine controllata «Erice» con la menzione di uno dei seguenti vitigni Calabrese o Nero d'Avola, Frappato, Cabernet Sauvignon, Perricone o Pignatello, Syrah, Merlot, e' riservata ai vini ottenuti da uve provenienti da vigneti costituiti per almeno l'85% dal corrispondente vitigno. Possono concorrere alla produzione di detti vini altri vitigni idonei alla coltivazione nella regione Sicilia, come sopra specificato, fino ad un massimo del 15%. «Erice» Spumante: per la tipologia Dolce: Moscato di Alessandria o Zibibbo minimo 95%. Possono concorrere alla produzione di detto vino altri vitigni idonei alla coltivazione nella regione Sicilia, come sopra specificato, fino ad un massimo del 5%; per la tipologia Brut: Chardonnay minimo 70%. Possono concorrere alla produzione di detto spumante altri vitigni idonei alla coltivazione nella 2 regione Sicilia, come sopra specificato, fino ad un massimo del 30%.",
+   "lang": "it"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Sparkling Wine",
+   "Wine",
+   "Wine From Raisined Grapes"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 77.0,
+   "max_yield_kg_ha": 12000.0,
+   "min_planting_density_vines_ha": 4000.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "“Erice” White,Erice Grecanico Short text description Color: straw yellow with green or golden reflections; smell: delicate, fragrant, pleasing more or less fruity, characteristic, aromatic, intense; taste: dry, harmonious, lively, full, typical, fruity, soft, with good persistence Title alcoholic volume minimum 12,00%vol non-reducer extract minimum 16 gr/l Features Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.5 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): Erice Chardonnay, Muller Thurgau, Sauvignon, Ansonica or Insolia, Grillo, Catarratto Short text description Color: straw yellow with green or golden reflections; smell: delicate, fragrant, pleasant more or less fruity, characteristic, aromatic, intense; taste: dry, harmonious, lively, full, typical, fruity, soft, with good persistence. ...",
+   "original": "“Erice” Bianco,Erice Grecanico Breve descrizione testuale Colore: giallo paglierino con riflessi verdognoli o dorati; odore: delicato, fragrante, gradevole più o meno fruttato, caratteristico, aromatico, intenso; sapore: secco, armonico, vivace, pieno, tipico, fruttato, morbido, con buona persistenza Titolo alcolometrico volumico totale minimo 12,00%vol estratto non riduttore minimo 16 gr/l Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Erice Chardonnay, Muller Thurgau, Sauvignon, Ansonica o Insolia, Grillo, Catarratto Breve descrizione testuale Colore: giallo paglierino con riflessi verdognoli o dorati; odore: delicato, fragrante, gradevole più o meno fruttato, caratteristico, aromatico, intenso; sapore: secco, armonico, vivace, pieno, tipico, fruttato, morbido, con buona persistenza. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0779",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0779_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "DOC \"Erice\" The link with the geographical area delimited by the DOC \"Erice\" is proven by the interaction between the environmental peculiarities ( hilly area, medium-sized soils, Mediterranean climate insular), the historical tradition and human factors (vitamins, breeding forms, plant sets and traditional pruning systems), the practices related to the processing of wines (aging of at least two years for the reserve type, processing for the production of wines",
+   "original": "DOC \"Erice\" Il legame con la zona geografica delimitata della DOC “Erice” è comprovato dall'interazione tra le peculiarità ambientali (zona collinare, terreni di medio impasto, clima mediterraneo insulare), la tradizione storica e fattori umani (vitigni, forme di allevamento, sesti d’impianto e sistemi di potatura tradizionali), le pratiche relative all’elaborazione dei vini (invecchiamento di almeno due anni per la tipologia riserva, elaborazione per la produzione dei vini spumante, vinificazione ed affinamento della tipologia vendemmia tardiva) consolidate in zona, e le tecniche produttive che permettono di ottenere le specifiche qualità delle tipologie dei vini DOC in questione.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0779",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0779_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "CALABRESE O NERO D'AVOLA",
+     "ANSONICA O INZOLIA",
+     "Sauvignon"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2006-02-17; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

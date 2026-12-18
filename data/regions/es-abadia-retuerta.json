@@ -1,0 +1,87 @@
+{
+ "id": "es-abadia-retuerta",
+ "name": {
+  "local": "Abadía Retuerta"
+ },
+ "country": "ES",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-ES-02481",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the date of the national recognition (Spanish or regional order) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2022-05-31"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-ES-02481 — Abadía Retuerta",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 17458"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "boundary",
+   "hierarchy",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -4.40921,
+   41.61512
+  ],
+  "bbox": [
+   -4.70921,
+   41.31512,
+   -4.10921,
+   41.91512
+  ],
+  "sources": [
+   {
+    "url": "https://www.wikidata.org/wiki/Q4663219",
+    "title": "Wikidata Q4663219: Abadia Retuerta",
+    "publisher": "Wikidata (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Coordinate that Wikidata gives for this geographical indication. This is a marker, not the boundary."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "The EU register (eAmbrosia) holds no single document or product specification file for this name, and the national copy of the rules could not be reached from here."
+   },
+   {
+    "what": "Wine types",
+    "why": "No single document for this appellation in the EU register, so its styles are not listed here yet."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2022-05-31; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

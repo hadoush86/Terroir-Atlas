@@ -1,0 +1,223 @@
+{
+ "id": "es-rias-baixas",
+ "name": {
+  "local": "Rías Baixas"
+ },
+ "country": "ES",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-ES-A1119",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the date of the national recognition (Spanish or regional order) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1989-10-07"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-ES-A1119 — Rías Baixas",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6702"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "boundary",
+   "hierarchy",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "White wine Rias Baixas Albariño\n\nA brief textual description Visual phase: A light yellow with golden or green tones. Clean and bright. olfactory phase: Medium-high intensity. He came with great aromatic complexity and dominated the first flavors of citrus, floral and fruit series, with an apple smell. Taste phase: Balancing with light acidity. That's a good structure with an average and persistence. Fairy and fruit aftertaste.\n\nGeneral analytical characteristics Maximum total alcoholic strength (% vol): Minimum actual alcoholic strength (% vol):\n\n11.3\n\nMinimum total diversity:\n\n3.5 g / l expressed as tartaric acid\n\nMaximum volatile diversity (18 milliequivalents per litre): 200\n\nTECHNICAL EXPEDIENT\n\nMaximum total sulfurous anhydride content (millig per litre): White Wines\n\nA brief textual description Visual phase: A light yellow with golden or green tones. Clean and bright. olfactory phase: with mean intensity and clear perception of primary flavors (flowers and / or fruit). Taste phase: Light acidity, fresh and balanced. Fairy aftertaste....",
+   "original": "Vino Blanco Rías Baixas Albariño\n\nBreve descripción textual Fase visual: Color amarillo pajizo con tonos dorados o verdosos. Limpio y brillante. Fase olfativa: Intensidad media-alta. Vino de gran complejidad aromática, dominando los aromas primarios de las series cítrica, floral y frutal, donde destaca el aroma a manzana. Fase gustativa: Equilibrio en boca, con ligera acidez. Buena estructura, con untuosidad media y persistencia. Postgusto floral y frutal.\n\nCaracterísticas analíticas generales Grado alcohólico volumétrico total máximo (en % vol): Grado alcohólico volumétrico adquirido mínimo (en % vol):\n\n11,3\n\nAcidez total mínima:\n\n3,5 en gramos por litro expresado en ácido tartárico\n\nAcidez volátil máxima (en 18 miliequivalentes por litro): 200\n\nEXPEDIENTE TÉCNICO\n\nContenido máximo total de anhídrido sulfuroso (en miligramos por litro): Vinos Blancos\n\nBreve descripción textual Fase visual: Color amarillo pajizo con tonos dorados o verdosos. Limpio y brillante. Fase olfativa: De intensidad media y con clara percepción de aromas primarios (florales y/o frutales). Fase gustativa: Ligera acidez, fresca y equilibrada. Postgusto afrutado. …",
+   "lang": "es",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-ES-A1119",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-ES-A1119_sd0.txt. Machine translation (Argos Translate, offline) of the official Spanish text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "A brief description of the Atlantic climate, the closeness of the sea, the growing of soils with an altitude of less than 300 m, the edaphological characteristics (low pH, mineral and nutritional poverty and low thickness), the matching system (adaptation to high moisture conditions) and the use of autochthonous varieties, determine maturation leading to production of sugars, leading to very personal wines with their acid and with their aromatic and satire component. The best-conditioned wine with an overwhelmingly majority presence, is the Albariño, responsible for the personality of these wines. It's common to name the whole PDO as this wine.",
+   "original": "Breve descripción El clima atlántico, la cercanía del mar, el cultivo en terrenos de altitud menor de 300 m, las características edafológicas (bajo pH, pobreza de minerales y nutrientes y bajo espesor), el sistema de conducción en emparrado (adaptación a las condiciones de elevada humedad) y el uso de variedades autóctonas, determinan unas maduraciones que propician la producción de azúcares, dando lugar a vinos muy personales en su fracción ácida y en la componente aromática y sápida. La vinífera mejor acondicionada, con una presencia abrumadoramente mayoritaria, es la Albariño, responsable de la personalidad de estos vinos. Es frecuente nombrar a toda la DOP con el nombre de dicha vinífera.",
+   "lang": "es",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-ES-A1119",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-ES-A1119_sd0.txt. Machine translation (Argos Translate, offline) of the official Spanish text; the original is shown alongside."
+    }
+   ]
+  }
+ },
+ "grapes": {
+  "permitted": [
+   "alvarelhao",
+   "alvarinho",
+   "caino-blanco",
+   "castanal",
+   "espadeiro-tinto",
+   "godello",
+   "loureiro-blanco",
+   "loureiro-tinto",
+   "mencia",
+   "pedral",
+   "trajadura",
+   "vinhao"
+  ],
+  "unresolved": [
+   {
+    "name": "Caíño Tinto N",
+    "why": "ambiguous: [818, 1564]"
+   },
+   {
+    "name": "Torrontés B",
+    "why": "ambiguous: [213, 715, 1568, 4100, 5335]"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-ES-A1119",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Downloaded from https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/31280; text saved as pipeline/raw/specs/PDO-ES-A1119_sd0.txt."
+   }
+  ],
+  "spec_names": {
+   "alvarinho": "Albariño",
+   "alvarelhao": "Brancellao",
+   "caino-blanco": "Caiño Blanco",
+   "espadeiro-tinto": "Espadeiro",
+   "godello": "Godello",
+   "loureiro-blanco": "Loureira",
+   "loureiro-tinto": "Loureiro Tinto",
+   "mencia": "Mencía",
+   "pedral": "Pedral",
+   "vinhao": "Sousón",
+   "trajadura": "Treixadura",
+   "castanal": "Castañal"
+  },
+  "principal": [
+   "alvarinho",
+   "trajadura",
+   "loureiro-blanco"
+  ],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits."
+ },
+ "styles": {
+  "eu_categories": [
+   "Quality Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 90.0,
+   "max_yield_kg_ha": 12500.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -8.60887,
+   42.39745
+  ],
+  "bbox": [
+   -8.90628,
+   41.87292,
+   -8.13891,
+   42.89827
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://query.wikidata.org/",
+    "title": "Wikidata: coordinates of Spanish municipalities",
+    "publisher": "Wikidata (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "secondary",
+    "note": "Saved as pipeline/raw/es_wikidata/es_muni.json, es_muni_regional.json and es_ine.json"
+   }
+  ],
+  "boundary_note": "Centre of the main cluster of the 34 municipalities placed from the product specification's list. This is a marker, not the boundary."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Caíño Tinto",
+     "Torrontés"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "Vino Espumoso de Calidad"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1989-10-07; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

@@ -1,0 +1,146 @@
+{
+ "id": "us-salado-creek",
+ "name": {
+  "local": "Salado Creek",
+  "en": "Salado Creek"
+ },
+ "country": "US",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "United States: American Viticultural Areas (27 CFR part 9)",
+  "level": "AVA",
+  "eu_type": null,
+  "register_id": "27 CFR § 9.163",
+  "status": "registered",
+  "year_created": {
+   "value": 2004,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    },
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.163",
+     "title": "27 CFR § 9.163 Salado Creek",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    }
+   ],
+   "note": "The AVA took effect on 2004-08-30."
+  },
+  "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+  "us_states": [
+   "CA"
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+   "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+   "accessed": "2026-12-13",
+   "tier": "scholarly",
+   "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+  },
+  {
+   "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.163",
+   "title": "27 CFR § 9.163 Salado Creek",
+   "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/us/us-salado-creek.geojson",
+  "boundary_source_tier": "scholarly",
+  "approx": false,
+  "resolution": "register_polygon",
+  "centroid": [
+   -121.14603,
+   37.4384
+  ],
+  "bbox": [
+   -121.17186,
+   37.39518,
+   -121.12086,
+   37.45795
+  ],
+  "sources": [
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly",
+    "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+   }
+  ],
+  "boundary_note": "Digitised by UC Davis from the boundary description in 27 CFR part 9. TTB's description and the USGS maps it names are the legal boundary."
+ },
+ "grapes": {
+  "permitted": [],
+  "unresolved": [],
+  "note": "An AVA sets no list of grape varieties. A wine labelled with the AVA's name must have at least 85% of its grapes grown inside the AVA, and must be fully finished in the State, or one of the States, where the AVA lies (27 CFR 4.25(e)(3)).",
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Electronic Code of Federal Regulations",
+    "accessed": "2026-12-13",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "boundary": {
+   "text": "(1) Beginning on the Patterson Quadrangle map, section 19, T6S, R8E, at the intersection of Interstate Highway 5 and Fink Road, proceed northwest for 4.25 miles along Interstate 5 to its junction with an unnamed light duty road in section 35, T5S, R7E; then (2) Follow the unnamed light duty road for approximately 0.45 miles, going east across the California Aqueduct and then north, to the road&#39;s intersection with the light duty road atop the levee on the east bank of the Delta-Mendota Canal in section 35, T5S, R7E; then (3) Proceed southeast approximately 0.3 miles along the Delta-Mendota Canal levee road to its intersection with an unnamed unimproved road in section 35, T5S, R7E; then (4) Proceed north and then east on the unimproved road for approximately 0.4 mile to its intersection with Baldwin Road and continue east on Baldwin Road approximately one mile, crossing Salado Creek, to the Baldwin Road&#39;s intersection with Ward Avenue at the eastern boundary line of section 36, T5S, R7E; then, (5) Proceed north on Ward Avenue approximately 400 feet to its intersection with the 2nd Lift drainage canal in section 31, T5S, R8E; then (6) Follow the 2nd Lift canal southeast approximately 0.75 miles to its intersection with Elfers Road in section 31, T5S, R8E; then (7) Proceed east on Elfers Road approximately for 0.45 miles, crossing onto the Crows Landing Quadrangle map, to its intersection with an unnamed, unimproved road on the south side of Elfers Road that also marks the western boundary of section 6, T6S, R8E; then (8) Proceed straight south on the unimproved road approximately one mile to its intersection with Marshall Road in section 6, T6S, R8E; then (9) Follow Marshall Road straight west 1.1 miles, crossing onto the USGS Patterson map, to its intersection with Ward Avenue in section 6, T6S, R8E; then (10) Proceed south 1.65 miles on Ward Avenue to its intersection with the California Aqueduct, then continue generally south approximately 1.4 miles along the aqueduct to its intersection with Fink Road in section 19, T6S, R8E; then (11) Follow Fink Road northwest for approximately 0.5 miles, returning to the beginning point at the intersection of Interstate Highway 5 and Fink Road in section 19, T6S, R8E.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.163",
+     "title": "27 CFR § 9.163 Salado Creek",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    },
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "An American Viticultural Area (AVA) certifies only where the grapes were grown; federal rules set no grape list for it."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

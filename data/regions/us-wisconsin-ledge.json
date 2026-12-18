@@ -1,0 +1,146 @@
+{
+ "id": "us-wisconsin-ledge",
+ "name": {
+  "local": "Wisconsin Ledge",
+  "en": "Wisconsin Ledge"
+ },
+ "country": "US",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "United States: American Viticultural Areas (27 CFR part 9)",
+  "level": "AVA",
+  "eu_type": null,
+  "register_id": "27 CFR § 9.224",
+  "status": "registered",
+  "year_created": {
+   "value": 2012,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    },
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.224",
+     "title": "27 CFR § 9.224 Wisconsin Ledge",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    }
+   ],
+   "note": "The AVA took effect on 2012-04-23."
+  },
+  "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+  "us_states": [
+   "WI"
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+   "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+   "accessed": "2026-12-13",
+   "tier": "scholarly",
+   "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+  },
+  {
+   "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.224",
+   "title": "27 CFR § 9.224 Wisconsin Ledge",
+   "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/us/us-wisconsin-ledge.geojson",
+  "boundary_source_tier": "scholarly",
+  "approx": false,
+  "resolution": "register_polygon",
+  "centroid": [
+   -87.95354,
+   44.04366
+  ],
+  "bbox": [
+   -88.73985,
+   43.29307,
+   -86.97007,
+   45.29934
+  ],
+  "sources": [
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly",
+    "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+   }
+  ],
+  "boundary_note": "Digitised by UC Davis from the boundary description in 27 CFR part 9. TTB's description and the USGS maps it names are the legal boundary."
+ },
+ "grapes": {
+  "permitted": [],
+  "unresolved": [],
+  "note": "An AVA sets no list of grape varieties. A wine labelled with the AVA's name must have at least 85% of its grapes grown inside the AVA, and must be fully finished in the State, or one of the States, where the AVA lies (27 CFR 4.25(e)(3)).",
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Electronic Code of Federal Regulations",
+    "accessed": "2026-12-13",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "boundary": {
+   "text": "(1) The beginning point is shown on the Door County map and is located at the northern end of the Door Peninsula at the point where the R28E and R29E common boundary line intersects with the Lake Michigan shoreline at Gills Rock in Hedgehog Harbor. From the beginning point, proceed easterly along the Lake Michigan shoreline to Northport and then continue southerly along the meandering shoreline, passing in succession over the Kewaunee, Manitowoc, and Sheboygan County maps and onto the Ozaukee County map to the intersection of the Lake Michigan shoreline with a line drawn as an easterly extension of County Highway T (locally known as Lakefield Road), east of Cedarburg; then (2) Proceed west on County Highway T through Cedarburg, crossing onto the Washington County map, passing over the North Western railroad single track, and continuing to the intersection of County Highway T with U.S. Route 45; then (3) Proceed north on U.S. Route 45 to the intersection of U.S. Route 45 with State Road 60, south of Hasmer Lake; then (4) Proceed westerly on State Road 60, crossing onto the Dodge County map, to the intersection of State Road 60 with State Road 26 at Casper Creek, north-northwest of Clyman Junction; then (5) Proceed northerly on State Road 26 to the intersection of State Road 26 with U.S. Route 151, north of Plum Creek in Chester Township; then (6) Proceed northerly on U.S. Route 151, passing through Waupun onto the Fond du Lac County map, and continue northeasterly into the City of Fond du Lac to the point where U.S. Route 151 turns east, and, from that point, continue north in a straight line to the south shore of Lake Winnebago in Lakeside Park; then (7) Proceed easterly along the southern shoreline of Lake Winnebago, then northerly along the eastern shoreline, crossing onto the Calumet County map, to the intersection of the shoreline with a line drawn as a southerly extension of County Highway N at Highland Beach in Harrison Township; then (8) Proceed north on County Highway N, crossing onto the Outagamie County map, to the intersection of County Highway N with the Fox River; then (9) Proceed northeasterly (downstream) along the Fox River, crossing onto the Brown County map, until the Fox River meets the southern shoreline of Green Bay; and then (10) Proceed northeasterly along the eastern shoreline of Green Bay, passing over the Kewaunee County map and onto the Door County map, to Sister Bay, where the eastern shoreline of Green Bay becomes the shoreline of Lake Michigan, and then continue northeasterly along the shoreline of Lake Michigan, returning to the beginning point.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.224",
+     "title": "27 CFR § 9.224 Wisconsin Ledge",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    },
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "An American Viticultural Area (AVA) certifies only where the grapes were grown; federal rules set no grape list for it."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

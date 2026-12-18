@@ -1,0 +1,97 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "county",
+  "names": [
+   "San Benito",
+   "Santa Clara"
+  ],
+  "label": "San Benito and Santa Clara counties"
+ },
+ "year": 2025,
+ "total_ha": 1421,
+ "grapes": [
+  {
+   "name": "Pinot Noir",
+   "colour": "red",
+   "pct": 22.2,
+   "ha": 316,
+   "id": "pinot-noir"
+  },
+  {
+   "name": "Chardonnay",
+   "colour": "white",
+   "pct": 21.2,
+   "ha": 302,
+   "id": "chardonnay-blanc"
+  },
+  {
+   "name": "Cabernet Sauvignon",
+   "colour": "red",
+   "pct": 20.5,
+   "ha": 291,
+   "id": "cabernet-sauvignon"
+  },
+  {
+   "name": "Merlot",
+   "colour": "red",
+   "pct": 8.3,
+   "ha": 119,
+   "id": "merlot-noir"
+  },
+  {
+   "name": "Zinfandel",
+   "colour": "red",
+   "pct": 3.7,
+   "ha": 53,
+   "id": "primitivo"
+  },
+  {
+   "name": "White Riesling",
+   "colour": "white",
+   "pct": 3.1,
+   "ha": 44,
+   "id": "riesling-weiss"
+  },
+  {
+   "name": "Sauvignon Blanc",
+   "colour": "white",
+   "pct": 2.6,
+   "ha": 38,
+   "id": "sauvignon-blanc"
+  },
+  {
+   "name": "Syrah",
+   "colour": "red",
+   "pct": 2.5,
+   "ha": 36,
+   "id": "syrah"
+  }
+ ],
+ "other_pct": 15.9,
+ "colours": {
+  "red": 68.2,
+  "white": 31.8
+ },
+ "note": "Share of wine-grape area planted in San Benito and Santa Clara counties in 2025. Published per county, so this describes these counties as a whole, not only Pacheco Pass. What is planted, not a rule: US wine areas do not restrict grape varieties.",
+ "sources": [
+  {
+   "url": "https://www.nass.usda.gov/Statistics_by_State/California/Publications/Specialty_and_Other_Releases/Grapes/Acreage/",
+   "title": "California Grape Acreage Report, 2025 crop (Tables 6 and 7: wine grape acreage by variety and county)",
+   "publisher": "USDA National Agricultural Statistics Service, Pacific Regional Field Office",
+   "licence": "Public domain (US Government work)",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  },
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (county list per AVA)",
+   "publisher": "UC Davis Library, AVA Digitizing Project",
+   "licence": "CC0",
+   "accessed": "2026-12-16",
+   "tier": "scholarly"
+  }
+ ],
+ "id": "us-pacheco-pass"
+}

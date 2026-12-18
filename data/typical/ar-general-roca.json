@@ -1,0 +1,89 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "department",
+  "names": [
+   "General Roca"
+  ],
+  "label": "the department of General Roca"
+ },
+ "year": 2025,
+ "total_ha": 680,
+ "grapes": [
+  {
+   "name": "Malbec",
+   "colour": "red",
+   "pct": 30.8,
+   "ha": 209,
+   "id": "cot"
+  },
+  {
+   "name": "Pinot Negro",
+   "colour": "red",
+   "pct": 14.4,
+   "ha": 98,
+   "id": "pinot-noir"
+  },
+  {
+   "name": "Merlot",
+   "colour": "red",
+   "pct": 13.9,
+   "ha": 95,
+   "id": "merlot-noir"
+  },
+  {
+   "name": "Cabernet Sauvignon",
+   "colour": "red",
+   "pct": 6.6,
+   "ha": 45,
+   "id": "cabernet-sauvignon"
+  },
+  {
+   "name": "Torrontes Sanjuanino",
+   "colour": "white",
+   "pct": 5.4,
+   "ha": 37,
+   "id": "torrontes-sanjuanino"
+  },
+  {
+   "name": "Chardonnay",
+   "colour": "white",
+   "pct": 4.4,
+   "ha": 30,
+   "id": "chardonnay-blanc"
+  },
+  {
+   "name": "Torrontes Riojano",
+   "colour": "white",
+   "pct": 4.2,
+   "ha": 28,
+   "id": "torrontes-riojano"
+  },
+  {
+   "name": "Cabernet Franc",
+   "colour": "red",
+   "pct": 2.9,
+   "ha": 19,
+   "id": "cabernet-franc"
+  }
+ ],
+ "other_pct": 17.4,
+ "colours": {
+  "red": 74.8,
+  "white": 22.9,
+  "pink": 2.3
+ },
+ "note": "Share of vineyard area by variety in the department of General Roca, as registered with INV in 2025 (vines in production). What is planted, not a rule. Includes grapes grown for everyday and bulk wine, such as Cereza and Criolla. Shares are of the varieties the atlas identifies as wine grapes; the other 12% of the registered vineyard area (mostly table and raisin grapes, or varieties not identified) is left out.",
+ "sources": [
+  {
+   "url": "https://datos.magyp.gob.ar/dataset/superficie-implantada-con-vinedos-republica-argentina",
+   "title": "Superficie con viñedos 2025 (vineyard area by variety, department and locality)",
+   "publisher": "Instituto Nacional de Vitivinicultura (INV), Argentina",
+   "licence": "CC BY 4.0",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  }
+ ],
+ "id": "ar-general-roca"
+}

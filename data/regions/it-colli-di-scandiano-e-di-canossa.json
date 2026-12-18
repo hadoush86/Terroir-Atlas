@@ -1,0 +1,302 @@
+{
+ "id": "it-colli-di-scandiano-e-di-canossa",
+ "name": {
+  "local": "Colli di Scandiano e di Canossa"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0305",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-14",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0305 — Colli di Scandiano e di Canossa",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4361"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-colli-di-scandiano-e-di-canossa.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   10.59806,
+   44.62072
+  ],
+  "bbox": [
+   10.35106,
+   44.46777,
+   10.78707,
+   44.774
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "ancellotta",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "croatina",
+   "lambrusco-barghi",
+   "lambrusco-grasparossa",
+   "lambrusco-maestri",
+   "lambrusco-marani",
+   "lambrusco-montericco",
+   "lambrusco-salamino",
+   "malbo-gentile",
+   "malvasia-di-candia-aromatica",
+   "marzemino",
+   "merlot-noir",
+   "perla-dei-vivi",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "sangiovese",
+   "sauvignon-blanc",
+   "sgavetta",
+   "termarina",
+   "trebbiano-romagnolo"
+  ],
+  "unresolved": [
+   {
+    "name": "Spergola B",
+    "why": "ambiguous: [8075, 10790, 12997]"
+   }
+  ],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Emilia-Romagna in a minor share, which are not listed here. Main grapes as the single document lists them.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A0305",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0305_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
+   }
+  ],
+  "spec_names": {
+   "ancellotta": "Ancellotta",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "croatina": "Croatina",
+   "lambrusco-barghi": "Lambrusco Barghi",
+   "lambrusco-grasparossa": "Lambrusco Grasparossa",
+   "lambrusco-maestri": "Lambrusco Maestri",
+   "lambrusco-marani": "Lambrusco Marani",
+   "lambrusco-montericco": "Lambrusco Montericco",
+   "lambrusco-salamino": "Lambrusco Salamino",
+   "malbo-gentile": "Malbo Gentile",
+   "malvasia-di-candia-aromatica": "Malvasia Di Candia Aromatica",
+   "marzemino": "Marzemino",
+   "merlot-noir": "Merlot",
+   "perla-dei-vivi": "Perla Dei Vivi",
+   "pinot-blanc": "Pinot Bianco",
+   "pinot-gris": "Pinot Grigio",
+   "pinot-noir": "Pinot Nero",
+   "sangiovese": "Sangiovese",
+   "sauvignon-blanc": "Sauvignon",
+   "sgavetta": "Sgavetta",
+   "termarina": "Termarina",
+   "trebbiano-romagnolo": "Trebbiano Romagnolo"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "cabernet-sauvignon",
+   "ancellotta",
+   "croatina",
+   "chardonnay-blanc",
+   "merlot-noir",
+   "marzemino",
+   "malvasia-di-candia-aromatica",
+   "malvasia-bianca-di-candia",
+   "malbo-gentile",
+   "lambrusco-salamino",
+   "lambrusco-montericco",
+   "lambrusco-marani",
+   "lambrusco-maestri",
+   "lambrusco-grasparossa",
+   "vernaccia-di-oristano",
+   "sgavetta",
+   "sauvignon-blanc",
+   "sangiovese",
+   "trebbiano-romagnolo",
+   "termarina",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "perla-dei-vivi"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A0305",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0305_sd0.txt."
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 Base ampelografica La denominazione “Colli di Scandiano e di Canossa” seguita obbligatoriamente da una delle specificazioni di cui appresso, è riservata ai vini e ai mosti parzialmente fermentati ottenuti da uve provenienti dai vigneti aventi rispettivamente in ambito aziendale la seguente composizione ampelografica: “Colli di Scandiano e di Canossa” Sauvignon (anche nelle tipologie frizzante, passito e riserva): - Sauvignon in misura non inferiore al 85%; - per il complessivo rimanente possono concorrere, da sole o congiuntamente, le uve provenienti dai vitigni Malvasia di Candia, Pinot bianco, Pinot grigio, Trebbiano romagnolo e Chardonnay. “Colli di Scandiano e di Canossa” Malvasia (anche nelle tipologie frizzante, spumante VSQ e passito): - Malvasia di Candia aromatica in misura non inferiore all’85%; - per il complessivo rimanente possono concorrere, da sole o congiuntamente, le uve provenienti dai vitigni Malvasia di Candia bianca, Pinot bianco, Pinot grigio, Trebbiano romagnolo e Chardonnay. “Colli di Scandiano e di Canossa” Pinot (anche nelle tipologie frizzante e spumante VSQ): - Pinot bianco e/o Pinot nero e/o Pinot grigio per il 100%. “Colli di Scandiano e di Canossa” Chardonnay (anche nelle tipologie frizzante e spumante VSQ): - Chardonnay in misura non inferiore all’85%; - per il complessivo rimanente possono concorrere, da sole o congiuntamente, le uve provenienti dai vitigni Pinot bianco, Pinot nero e Pinot grigio. “Colli di Scandiano e di Canossa” Lambrusco Grasparossa (anche nelle tipologie frizzante e spumante VSQ): - Lambrusco Grasparossa in misura non inferiore all’85%; - per il complessivo rimanente possono concorrere, da sole o congiuntamente, le uve provenienti dai vitigni Lambrusco Marani, Lambrusco Montericco, Ancellotta, Malbo gentile e Croatina. “Colli di Scandiano e di Canossa” Lambrusco Montericco rosso (anche nelle tipologie frizzante e spumante VSQ): - Lambrusco Montericco in misura non inferiore all’85%; - per il complessivo rimanente possono concorrere, da sole o congiuntamente, le uve provenienti dai vitigni Lambrusco Marani, Lambrusco Grasparossa, Lambrusco Salamino, Malbo gentile, Ancellotta e Croatina. “Colli di Scandiano e di Canossa” Lambrusco Montericco rosato (anche nelle tipologie frizzante e spumante VSQ): Ministero dell'agricoltura, della sovranità alimentare e delle foreste DIPARTIMENTO DELLA SOVRANITA’ ALIMENTARE E DELL’IPPICA DIREZIONE GENERALE PER LA PROMOZIONE DELLA QUALITÀ AGROALIMENTARE UFFICIO PQA I - Lambrusco Montericco in misura non inferiore all’85%; - per il complessivo rimanente possono concorrere, da sole o congiuntamente, le uve provenienti dai vitigni Lambrusco Marani, Lambrusco Grasparossa, Lambrusco Salamino, Malbo gentile, Ancellotta e Croatina. Le uve devono essere vinificate in bianco. “Colli di Scandiano e di Canossa” Cabernet Sauvignon (anche nella tipologia riserva): - Cabernet sauvignon in misura non inferiore all’85%; - per il complessivo rimanente possono concorrere, da sole o congiuntamente, le uve provenienti dai vitigni Sangiovese, Merlot e Ancellotta. “Colli di Scandiano e di Canossa” Marzemino (anche nelle tipologie frizzante, novello e passito): - Marzemino in misura non inferiore all’85%; - per il complessivo rimanente possono concorrere, da sole o congiuntamente, le uve provenienti dai vitigni Croatina, Sgavetta e Malbo gentile. “Colli di Scandiano e di Canossa” Malbo Gentile (anche nelle tipologie frizzante, novello e passito): - Malbo gentile in misura non inferiore all’85%; - per il complessivo rimanente possono concorrere, da sole o congiuntamente, le uve provenienti dai vitigni Croatina e Sgavetta. “Colli di Scandiano e di Canossa” Lambrusco (anche nelle tipologie frizzante e spumante VSQ): - Lambrusco Maestri, Lambrusco Marani, Lambrusco Salamino, Lambrusco Barghi, congiuntamente o disgiuntamente, in misura non inferiore all’85%; - per il complessivo rimanente possono concorrere, da sole o congiuntamente, le uve provenienti dai vitigni Malbo gentile, Marzemino, Croatina, Sgavetta, Termarina e Perla dei Vivi. “Colli di Scandiano e di Canossa” Spergola (anche nelle tipologie frizzante, spumante VSQ e passito): - Spergola in misura non inferiore al 100%. “Colli di Scandiano e di Canossa” bianco (anche nelle tipologie classico, frizzante e spumante VSQ): - Spergola in misura non inferiore all’85%; - per il complessivo rimanente possono concorrere, da sole o congiuntamente, le uve provenienti dai vitigni Malvasia di Candia, Trebbiano romagnolo, Pinot bianco e Pinot grigio. È ammessa la presenza di uve provenienti dai vitigni Malvasia di Candia aromatica fino ad un massimo del 5%. Il vino “Colli di Scandiano e di Canossa” bianco prodotto nella zona di origine più antica, delimitata all’art. 3, può recare la qualificazione “classico”. “Colli di Scandiano e di Canossa” rosso (anche nelle tipologie novello e frizzante): - Marzemino minimo 50%; - Cabernet sauvignon e Malbo gentile, congiuntamente o disgiuntamente, massimo 35%; per il complessivo rimanente possono concorrere, da sole o congiuntamente, le uve a bacca nera non aromatiche provenienti dai vitigni idonei alla coltivazione per la Regione Emilia Romagna.",
+   "lang": "it"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Quality Sparkling Wine",
+   "Semi-Sparkling Wine",
+   "Wine",
+   "Wine From Raisined Grapes"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 112.0,
+   "max_yield_kg_ha": 16000.0,
+   "min_planting_density_vines_ha": 1600.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "“Colli di Scandiano e di Canossa” also with the indication of vine and also novello Short text description The wines DOP “Colli di Scandiano e di Canossa” to the smell present varietal scents characteristic of the vines at the base of the different types: Sauvignon, Pinot, Chardonnay, Malvasia, Spergola, Lambrusco, Lambrusco Montericco, Lambrusco Grasparossa, Malbo Gentile, Marzemino, Cabernet Sauvignon, red, white and classic white. The taste is harmonic, usually fresh, with good sapidity. Dry to sweet. In the novello typologies the color is red, the perfume is vinous with typical scents of the carbonic maceration of the grapes, sometimes lively. In case of aging in wooden barrels, wood can be felt. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.5 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): “Colli di Scandiano e di Canossa” sparkling also with the indication of vine Short text description The wines produced in the sparkling type are obtained using only the practice of natural refermentation. Bright and evanescent foam, important for the taste balance. ...",
+   "original": "“Colli di Scandiano e di Canossa” anche con l'indicazione di vitigno e anche novello Breve descrizione testuale I vini DOP “Colli di Scandiano e di Canossa” all’olfatto presentano profumi varietali caratteristici dei vitigni alla base delle diverse tipologie: Sauvignon, Pinot, Chardonnay, Malvasia, Spergola, Lambrusco, Lambrusco Montericco, Lambrusco Grasparossa, Malbo Gentile, Marzemino, Cabernet Sauvignon, rosso, bianco e bianco classico. Al gusto sono armonici, tendenzialmente freschi, dotati di buona sapidità. Da secco a dolce. Nelle tipologie novello il colore è rosso, il profumo è vinoso con sentori tipici della macerazione carbonica delle uve, a volte vivace. In caso di affinamento in botti di legno può rilevarsi sentore di legno. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): “Colli di Scandiano e di Canossa” frizzante anche con l'indicazione di vitigno Breve descrizione testuale I vini elaborati nella tipologia frizzante sono ottenuti ricorrendo esclusivamente alla pratica della rifermentazione naturale. Spuma vivace ed evanescente, importante per l’equilibrio gustativo. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0305",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0305_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "\"Colli di Scandiano e di Canossa\" The geographical area delimited is constituted by a pedecollinary and hilly band of limited altitude, such as to guarantee levels of illumination and heat adapted to an optimal maturation of the grapes. The soils tendingly limestone and fine texture determine perfumed wines and high content in anthocyanins and polyphenols, suitable for the production of white and red wines, also quiet, characterized by good acidity and also suitable for aging, especially in the best exhibitions. Historically, the diffusion of viticulture in this area since Roman times is evidence of a close connection between environmental, human factors, and wines obtained in these lands. \"Colli di Scandiano e di Canossa\" sparkling On the whole territory delimited is always present the vine, which is expressed in the production of quality wines, white and red, traditionally sparkling \"with bubbles\", often sweet, as described since the seventeenth century. The characteristics of these hilly and pedecollinary environments, together with sufficient water availability, allow the obtainment of products with a good content of acidity, also in malic acid, which give freshness to sparkling wines. The evolution of the enology and entrepreneurship of the territory follows and is accompanied by that of the traditional or native vines of the area, such as lambruschi, Spergola, and others to greater diffusion. \"Colli di Scandiano e di Canossa\" sparkling The important characteristics of sapidity and freshness of the sparkling wines are linked to the characteristics of the soils and the good thermal excursions of the territory, in particular in the most ventilated slopes. Historically, sparkling wines are obtained from white grapes traditionally cultivated in the area or native as Spergola, at the base of numerous types, and also aromatic vines such as Malvasia. The presence of “bollicine” in wines is the tradition of the winemaking of the territory, linked to the production of “frying” and “spumanti” wines since the 17th century, of fundamental importance for the economy of the territory. “Colli di Scandiano e di Canossa” passito In the warmest, sunny and ventilated areas of the hilly and pedecollinare band of the provincial territory are traditionally produced passito wines. The pedoclimatic characteristics combined with the nature of the vines, traditionally cultivated or native of the area, white and red, allow the obtainment of products with a good content of acidity, full and velvety, typically sweet. ...",
+   "original": "\"Colli di Scandiano e di Canossa\" La zona geografica delimitata è costituita da una fascia pedecollinare e collinare di limitata altitudine, tale da garantire livelli d’illuminazione e calore adeguati a una maturazione ottimale delle uve. I terreni tendenzialmente calcarei e a tessitura fine determinano vini profumati e di elevato contenuto in antociani e polifenoli, atti alla produzione di vini bianchi e rossi, anche tranquilli, caratterizzati da una buona acidità e adatti anche all’invecchiamento, soprattutto nelle esposizioni migliori. Storicamente, la diffusione della viticoltura in quest’area fin dall’epoca romana è prova di una stretta connessione tra i fattori ambientali, umani, e i vini ottenuti in queste terre. \"Colli di Scandiano e di Canossa\" frizzante Su tutto il territorio delimitato è da sempre presente la vite, che si esprime nella produzione di vini di qualità, bianchi e rossi, tradizionalmente frizzanti “con bollicine”, spesso dolci, come descritto fin dal XVII secolo. Le caratteristiche di questi ambienti collinari e pedecollinari, insieme a una sufficiente disponibilità idrica, permettono l’ottenimento di prodotti con un buon contenuto di acidità, anche in acido malico, che donano freschezza ai vini frizzanti. L’evoluzione dell’enologia e della imprenditoria del territorio segue e si accompagna a quella dei vitigni tradizionali o autoctoni della zona, come lambruschi, Spergola, e altri a maggiore diffusione. \"Colli di Scandiano e di Canossa\" spumante Le importanti caratteristiche di sapidità e freschezza degli spumanti sono legate alle caratteristiche dei suoli e alle buone escursioni termiche del territorio, in particolare nei versanti più ventilati. Storicamente gli spumanti sono ottenuti da uve bianche tradizionalmente coltivate in zona o autoctone come la Spergola, alla base di numerose tipologie, e da vitigni anche aromatici come la Malvasia. La presenza di “bollicine” nei vini è tradizione della vinificazione del territorio, legata alla produzione di vini “frizzanti” e “spumanti” fin dal XVII secolo, di importanza fondamentale per l’economia del territorio. “Colli di Scandiano e di Canossa” passito Nelle zone più calde, soleggiate e ventilate della fascia collinare e pedecollinare del territorio provinciale si producono tradizionalmente vini passiti. Le caratteristiche pedoclimatiche unite alla natura dei vitigni, tradizionalmente coltivati o autoctoni della zona, bianchi e rossi, permettono l’ottenimento di prodotti con un buon contenuto di acidità, pieni e vellutati, tipicamente dolci. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0305",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0305_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Spergola"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Wine colour",
+    "names": [
+     "Colli di Scandiano e di Canossa Frizzante",
+     "Colli di Scandiano e di Canossa Spumante",
+     "Colli di Scandiano e di Canossa Passito",
+     "Colli di Scandiano e di Canossa Mosto di uve parzialmente fermentato"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "Colli di Scandiano e di Canossa Frizzante: Spergola",
+     "Colli di Scandiano e di Canossa Frizzante: Lambrusco",
+     "Colli di Scandiano e di Canossa Spumante: Spergola",
+     "Colli di Scandiano e di Canossa Passito: Spergola"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-14; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

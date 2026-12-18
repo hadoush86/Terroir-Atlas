@@ -1,0 +1,98 @@
+{
+ "id": "sagrantino",
+ "prime_name": "SAGRANTINO",
+ "display_name": "Sagrantino",
+ "vivc": 10457,
+ "wikidata": "Q1421570",
+ "berry_colour": "noir",
+ "utilization": "WINE GRAPE",
+ "species": "VITIS VINIFERA LINNÉ SUBSP. SATIVA (DE CANDOLLE) HEGI",
+ "species_class": "vinifera",
+ "piwi": null,
+ "synonyms": [
+  {
+   "name": "SAGRANTINO DI MONTEFALCO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SAGRANTINO ROSSO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  }
+ ],
+ "origin": {
+  "country": "ITALY",
+  "parents": [],
+  "pedigree_confirmed_by_markers": null,
+  "pedigree_as_given": null,
+  "breeder": null,
+  "year_crossed": null,
+  "sources": [
+   {
+    "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=10457",
+    "title": "VIVC passport 10457 — SAGRANTINO",
+    "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+    "accessed": "2026-12-10",
+    "tier": "scholarly"
+   }
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=10457",
+   "title": "VIVC passport 10457 — SAGRANTINO",
+   "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+   "accessed": "2026-12-10",
+   "tier": "scholarly"
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q1421570",
+   "title": "Wikidata item (candidate list, display label)",
+   "publisher": "Wikidata",
+   "accessed": "2026-12-10",
+   "tier": "secondary"
+  }
+ ],
+ "regions": [
+  "hu-balatonmelleki",
+  "hu-dunantuli",
+  "hu-szekszard",
+  "it-allerona",
+  "it-alta-valle-della-greve",
+  "it-bettona",
+  "it-cannara",
+  "it-costa-toscana",
+  "it-marche",
+  "it-montefalco",
+  "it-montefalco-sagrantino",
+  "it-narni",
+  "it-osco",
+  "it-rotae",
+  "it-sant-antimo",
+  "it-spello",
+  "it-toscano",
+  "it-umbria"
+ ],
+ "inclusion": {
+  "reasons": [
+   "wikidata_vivc_candidate",
+   "named_in_appellation"
+  ]
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "commercial-use filter (VIVC area table / national catalogues)",
+   "synonym curation",
+   "viticulture",
+   "wine",
+   "regions",
+   "area_by_country",
+   "sommelier"
+  ]
+ }
+}

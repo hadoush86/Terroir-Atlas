@@ -1,0 +1,89 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "province",
+  "names": [
+   "Río Negro"
+  ],
+  "label": "the province of Río Negro"
+ },
+ "year": 2025,
+ "total_ha": 1045,
+ "grapes": [
+  {
+   "name": "Malbec",
+   "colour": "red",
+   "pct": 31.9,
+   "ha": 333,
+   "id": "cot"
+  },
+  {
+   "name": "Merlot",
+   "colour": "red",
+   "pct": 14.6,
+   "ha": 153,
+   "id": "merlot-noir"
+  },
+  {
+   "name": "Pinot Negro",
+   "colour": "red",
+   "pct": 11.7,
+   "ha": 122,
+   "id": "pinot-noir"
+  },
+  {
+   "name": "Cabernet Sauvignon",
+   "colour": "red",
+   "pct": 7.6,
+   "ha": 79,
+   "id": "cabernet-sauvignon"
+  },
+  {
+   "name": "Torrontes Riojano",
+   "colour": "white",
+   "pct": 3.9,
+   "ha": 41,
+   "id": "torrontes-riojano"
+  },
+  {
+   "name": "Sauvignon Blanc",
+   "colour": "white",
+   "pct": 3.8,
+   "ha": 40,
+   "id": "sauvignon-blanc"
+  },
+  {
+   "name": "Torrontes Sanjuanino",
+   "colour": "white",
+   "pct": 3.6,
+   "ha": 38,
+   "id": "torrontes-sanjuanino"
+  },
+  {
+   "name": "Chardonnay",
+   "colour": "white",
+   "pct": 3.2,
+   "ha": 34,
+   "id": "chardonnay-blanc"
+  }
+ ],
+ "other_pct": 19.7,
+ "colours": {
+  "red": 74.6,
+  "white": 22.4,
+  "pink": 3.0
+ },
+ "note": "Share of vineyard area by variety in the province of Río Negro, as registered with INV in 2025 (vines in production). What is planted, not a rule. Includes grapes grown for everyday and bulk wine, such as Cereza and Criolla. Shares are of the varieties the atlas identifies as wine grapes; the other 14% of the registered vineyard area (mostly table and raisin grapes, or varieties not identified) is left out.",
+ "sources": [
+  {
+   "url": "https://datos.magyp.gob.ar/dataset/superficie-implantada-con-vinedos-republica-argentina",
+   "title": "Superficie con viñedos 2025 (vineyard area by variety, department and locality)",
+   "publisher": "Instituto Nacional de Vitivinicultura (INV), Argentina",
+   "licence": "CC BY 4.0",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  }
+ ],
+ "id": "ar-rio-negro"
+}

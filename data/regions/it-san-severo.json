@@ -1,0 +1,253 @@
+{
+ "id": "it-san-severo",
+ "name": {
+  "local": "San Severo"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0568",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0568 — San Severo",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4988"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-san-severo.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   15.34283,
+   41.65861
+  ],
+  "bbox": [
+   15.08588,
+   41.3922,
+   15.61285,
+   41.92551
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "bombino-bianco",
+   "bombino-nero",
+   "malvasia-bianca-di-candia",
+   "malvasia-nera-di-basilicata",
+   "malvasia-nera-di-brindisi",
+   "merlot-noir",
+   "montepulciano",
+   "sangiovese",
+   "uva-di-troia",
+   "verdicchio-bianco",
+   "falanghina-flegrea"
+  ],
+  "unresolved": [
+   {
+    "name": "Falanghina B",
+    "why": "ambiguous homonym in VIVC: FALANGHINA BENEVENTANA (24584); FALANGHINA FLEGREA (4049)"
+   }
+  ],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in the province of Foggia in a minor share, which are not listed here. It names Falanghina and Malvasia nera without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A0568",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0568_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
+   }
+  ],
+  "spec_names": {
+   "bombino-bianco": "Bombino Bianco",
+   "bombino-nero": "Bombino Nero",
+   "malvasia-bianca-di-candia": "Malvasia Bianca Di Candia",
+   "malvasia-nera-di-basilicata": "Malvasia Nera Di Basilicata",
+   "malvasia-nera-di-brindisi": "Malvasia Nera Di Brindisi",
+   "merlot-noir": "Merlot",
+   "montepulciano": "Montepulciano",
+   "sangiovese": "Sangiovese",
+   "uva-di-troia": "Uva Di Troia",
+   "verdicchio-bianco": "Verdicchio Bianco",
+   "falanghina-flegrea": "FALANGHINA B."
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "bombino-bianco",
+   "falanghina-flegrea",
+   "montepulciano",
+   "merlot-noir",
+   "malvasia-bianca-di-candia",
+   "sangiovese",
+   "uva-di-troia",
+   "trebbiano-toscano"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A0568",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0568_sd0.txt."
+  },
+  "named_as": {
+   "falanghina-flegrea": "Falanghina",
+   "malvasia-nera-di-basilicata": "Malvasia nera",
+   "malvasia-nera-di-brindisi": "Malvasia nera"
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 Base ampelografica I vini a Denominazione di origine controllata “San Severo” devono essere ottenuti da vigneti che nell’ambito aziendale, abbiano la seguente composizione ampelografica: “San Severo” Bianco: Bombino bianco al 40%-60%; 1 Trebbiano bianco fino al 40%-60%. Possono concorrere altri vitigni a bacca bianca, presenti in ambito aziendale, idonei alla coltivazione per la provincia di Foggia congiuntamente o disgiuntamente, per un massimo del 15%. “San Severo” Bombino bianco: Bombino minimo 85%. Possono concorrere altri vitigni a bacca bianca, presenti in ambito aziendale, idonei alla coltivazione per la provincia di Foggia congiuntamente o disgiuntamente, per un massimo del 15%. “San Severo” Malvasia bianca di Candia: Malvasia bianca di Candia minimo 85%. Possono concorrere altri vitigni a bacca bianca, presenti in ambito aziendale, idonei alla coltivazione per la provincia di Foggia congiuntamente o disgiuntamente, per un massimo del 15%. “San Severo” Trebbiano bianco: Trebbiano bianco minimo 85%. Possono concorrere altri vitigni a bacca bianca, presenti in ambito aziendale, idonei alla coltivazione per la provincia di Foggia congiuntamente o disgiuntamente, per un massimo del 15%. “San Severo” Falanghina: Falanghina minimo 85%. Possono concorrere altri vitigni a bacca bianca, presenti in ambito aziendale, idonei alla coltivazione per la provincia di Foggia congiuntamente o disgiuntamente, per un massimo del 15%. “San Severo” Rosso e Rosato: Montepulciano minimo 70% Sangiovese massimo 30%. Possono concorrere anche le uve ottenute dai vigneti di Uva di Troia, Merlot e Malvasia Nera ed altri vitigni a bacca nera, presenti in ambito aziendale ed idonei alla coltivazione per la provincia di Foggia, fino ad un massimo del 15%. “San Severo” Merlot (anche rosato): Merlot minimo 85%. Possono concorrere altri vitigni a bacca nera, presenti in ambito aziendale, idonei alla coltivazione per la provincia di Foggia congiuntamente o disgiuntamente, per un massimo del 15%. “San Severo” Uva di Troia (o Nero di Troia): Uva di Troia (o Nero di Troia) minimo 85%. Possono concorrere altri vitigni a bacca nera, presenti in ambito aziendale, idonei alla coltivazione per la provincia di Foggia congiuntamente o disgiuntamente, per un massimo del 15%. “San Severo” Sangiovese: Sangiovese minimo 85%. Possono concorrere altri vitigni a bacca nera, presenti in ambito aziendale, idonei alla coltivazione per la provincia di Foggia congiuntamente o disgiuntamente, per un massimo del 15%.",
+   "lang": "it"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Semi-Sparkling Wine",
+   "Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 115.0,
+   "max_yield_kg_ha": 16500.0,
+   "min_planting_density_vines_ha": 3000.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Wine (1) DOP San Severo Bianco Short text description Color: straw yellow more or less intense; Odore: pleasant, fruity, slightly vinous; Taste: dry, fresh, harmonious. Total volume alcohol content minimum:11,00% vol. Extract not reducer minimum:18,0 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.5 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): Wine (8) DOP San Severo Bianco Frizzante Short text description Color: straw yellow soft; Odor: pleasant, fruity. Taste: dry, fresh. Total volume alcohol content minimum:11,00% vol. Extract not reducer minimum 16.0 g/l. ...",
+   "original": "Vino (1) DOP San Severo Bianco Breve descrizione testuale Colore: giallo paglierino più o meno intenso; Odore: gradevole, fruttato, leggermente vinoso; Sapore: asciutto, fresco, armonico. Titolo alcolometrico volumico totale minimo:11,00% vol. Estratto non riduttore minimo:18,0 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Vino (8) DOP San Severo Bianco Frizzante Breve descrizione testuale Colore: giallo paglierino tenue; Odore: gradevole, fruttato. Sapore: secco, fresco. Titolo alcolometrico volumico totale minimo:11,00% vol. Estratto non riduttore minimo:16,0 g/l. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0568",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0568_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "DOC \"San Severo\" The area has different characteristics from a historical and naturalistic point of view. The wine, with the vine, has very ancient origins, a link that has always characterized together with the oil and olive the culture and tradition of this region, historical finds, the discovery of vinary amphorates evidence of the connection and interaction existing between human/environmental and the quality and peculiar characteristics of the wine \"San Severo\", whether white, red or pink. testifies to the intervention of man in the territory in question has, over the centuries, handed down first, developed then, the traditional techniques of cultivation of the vine and wine.",
+   "original": "DOC \"San Severo\" L’areale presenta caratteristiche differenti da un punto di vista storico e naturalistico. Il vino, con la vite, ha origini antichissime, un legame che da sempre ha caratterizzato unitamente all'olio e all'olivo la cultura e la tradizione di questa regione, reperti storici, il ritrovamento di anfore vinarie prova della connessione ed interazione esistente tra umani/ambientali e la qualità e le peculiari caratteristiche del vino “San Severo”, sia esso bianco, rosso o rosato. testimonia l’intervento dell’uomo nel territorio in questione abbia, nel corso dei secoli, tramandato prima, sviluppato poi, le tradizionali tecniche di coltivazione della vite ed enologiche.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0568",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0568_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Falanghina"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "San Severo Trebbiano Bianco: Trebbiano"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

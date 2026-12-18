@@ -1,0 +1,215 @@
+{
+ "id": "it-elba",
+ "name": {
+  "local": "Elba"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A1519",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A1519 — Elba",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 3822"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-elba.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   10.33995,
+   42.79041
+  ],
+  "bbox": [
+   10.04565,
+   42.31337,
+   10.44403,
+   42.87282
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "ansonica",
+   "muscat-a-petits-grains-blancs",
+   "sangiovese",
+   "trebbiano-toscano",
+   "vermentino"
+  ],
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Toscana in a minor share, which are not listed here. It names Moscato without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A1519",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1519_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
+   }
+  ],
+  "spec_names": {
+   "ansonica": "Ansonica",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "sangiovese": "Prugnolo Gentile",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "vermentino": "Vermentino"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "vermentino",
+   "ansonica",
+   "muscat-a-petits-grains-blancs",
+   "sangiovese",
+   "uva-tosca"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A1519",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1519_sd0.txt."
+  },
+  "named_as": {
+   "muscat-a-petits-grains-blancs": "Moscato"
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 (Base ampelografica dei vini) 1. I vini della denominazione di origine controllata “Elba” devono essere ottenuti da uve provenienti dai vitigni presenti nell’ambito aziendale nelle proporzioni di seguito indicate: Rosso, Rosso riserva: Sangiovese almeno il 60%; altri vitigni a bacca rossa idonei alla coltivazione nella regione Toscana, da soli o congiuntamente, fino ad un massimo del 40% iscritti nel 1 Registro Nazionale delle varietà di vite per uve da vino, approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. Rosato e Vin santo occhio di pernice: Sangiovese almeno il 60%; altri vitigni a bacca rossa idonei alla coltivazione nella regione Toscana, da soli o congiuntamente, fino ad un massimo del 40%, sono ammessi anche vitigni a bacca bianca fino ad un massimo del 20%, iscritti nel Registro Nazionale delle varietà di vite per uve da vino, approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. Sangiovese (o Sangioveto): Sangiovese almeno per l’85%; possono concorrere altri vitigni con uve a bacca rossa, idonei alla coltivazione nella regione Toscana, fino ad un massimo del 15% . Bianco, Bianco Spumante e Vin santo: Trebbiano toscano dal 10 al 70%, Ansonica e/o Vermentino dal 10 al 70%; possono concorrere altri vitigni idonei alla coltivazione nella regione Toscana con uve a bacca bianca fino ad un massimo del 30% iscritti nel Registro Nazionale delle varietà di vite per uve da vino, approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. Ansonica e Ansonica passito: Ansonica almeno per l’85%; altri vitigni a bacca bianca idonei alla coltivazione nella regione Toscana fino ad un massimo del 15% . Vermentino: Vermentino almeno per l’85%; altri vitigni a bacca bianca idonei alla coltivazione nella regione Toscana fino ad un massimo del 15%. Trebbiano (o Procanico): Trebbiano toscano almeno per l’85%; altri vitigni a bacca bianca idonei alla coltivazione nella regione Toscana fino ad un massimo del 15%. Moscato Passito: Moscato 100%. Bianco Passito: Ansonica, Moscato, Trebbiano toscano, Vermentino da soli o congiuntamente per almeno il 70%; possono concorrere altri vitigni con uve a bacca bianca idonei alla coltivazione nella regione Toscana fino ad un massimo del 30% iscritti nel Registro Nazionale delle varietà di vite per uve da vino, approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare.",
+   "lang": "it"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 9000.0,
+   "min_planting_density_vines_ha": 4000.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "White wine also with reference to the vines Trebbiano Toscano, Vermentino and Ansonica and sparkling wine Short text description Color: from straw yellow discharge to strawberry more or less intense Odore: delicate more or less fruity; delicate and characteristic in the Ansonica; delicate, soft in the sparkling white. Taste: dry and harmonious. Total minimum volume alcoholic strength (% vol)11,00 in white and Trebbiano; 11,50 in white sparkling wine, Vermentino and Ansonica.; ,Minimum total acidity (g/l)5,00 in white, Trebbiano, Vermentino and Ansonica; 5.5 in sparkling white; Minimum non-reducer extract (g/l)14,00 in sparkling white; 15,00 in white, Trebbiano, Vermentino and Ansonica. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 5,00 in grams per liter expressed in tartaric acid Maximum volatile acid 18,00 (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): Red wine (also Reserve), red with reference to the Sangiovese vine and rose wine Short text description Color: ruby red more or less intense in the Red and Sangiovese; from intense ruby red to garnet in the Red reserve; more or less intense in the rose. ...",
+   "original": "Vino bianco anche con riferimento ai vitigni Trebbiano Toscano, Vermentino e Ansonica e vino spumante Breve descrizione testuale Colore: da giallo paglierino scarico a paglierino più o meno intenso Odore: delicato più o meno fruttato; delicato e caratteristico nell’Ansonica; delicato, tenue nel Bianco spumante. Sapore: secco e armonico. Titolo alcolometrico volumico totale minimo (% vol)11,00 nel Bianco e Trebbiano; 11,50 nel Bianco spumante, Vermentino e Ansonica.; ,Acidità totale minima (g/l)5,00 nelle tipologie Bianco, Trebbiano, Vermentino e Ansonica; 5,5 nel Bianco spumante; Estratto non riduttore minimo (g/l)14,00 nel Bianco spumante; 15,00 nel Bianco, Trebbiano, Vermentino e Ansonica. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 5,00 in grammi per litro espresso in acido tartarico Acidità volatile massima 18,00 (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Vino rosso (anche Riserva), rosso con riferimento al vitigno Sangiovese e vino rosato Breve descrizione testuale Colore: rosso rubino più o meno intenso nel Rosso e Sangiovese; da rosso rubino intenso a granato nel Rosso riserva;rosato più o meno intenso nel rosato. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1519",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1519_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "DOC Elba On Elba Island, the hilly viticulture extends from the sea level up to about 450 m of altitude. The soils are always poor of organic substance and suitable for the production of quality grapes that give the wines aromatic characteristics, structure and complexity. Viticulture dates back to the Etruscan-Roman period. The different types are obtained from vines that have better adapted to the geographical environment over the centuries: Trebbiano T., Vermentino, Ansonica and Moscato for white wines and Sangiovese for red and rosé wines. Wine-growing is practised by medium-small companies that occupy the entire production chain, from vineyard to marketing.",
+   "original": "DOC Elba Sull’Isola d’Elba la viticoltura collinare si estende dal livello del mare sino a circa 450 m. di altitudine. I terreni sono sempre poveri di sostanza organica e adatti alla produzione di uve di qualità che conferiscono ai vini caratteristiche aromatiche, di struttura e complessità. La viticoltura risale al periodo etrusco-romano. Le diverse tipologie sono ottenute dai vitigni che nei secoli si sono meglio adattate all’ambiente geografico: Trebbiano T., Vermentino, Ansonica e Moscato per i vini bianchi e Sangiovese per i vini rossi e rosato. La vitivinicoltura è praticata da aziende medio-piccole che occupano tutta la filiera produttiva, dal vigneto alla commercializzazione.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1519",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1519_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

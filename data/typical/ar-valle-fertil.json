@@ -1,0 +1,82 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "department",
+  "names": [
+   "Valle Fértil"
+  ],
+  "label": "the department of Valle Fértil"
+ },
+ "year": 2025,
+ "total_ha": 1,
+ "grapes": [
+  {
+   "name": "Tannat",
+   "colour": "red",
+   "pct": 49.8,
+   "ha": 0,
+   "id": "tannat"
+  },
+  {
+   "name": "Syrah",
+   "colour": "red",
+   "pct": 21.3,
+   "ha": 0,
+   "id": "syrah"
+  },
+  {
+   "name": "Malbec",
+   "colour": "red",
+   "pct": 12.6,
+   "ha": 0,
+   "id": "cot"
+  },
+  {
+   "name": "Cabernet Sauvignon",
+   "colour": "red",
+   "pct": 6.8,
+   "ha": 0,
+   "id": "cabernet-sauvignon"
+  },
+  {
+   "name": "Cereza",
+   "colour": "pink",
+   "pct": 4.2,
+   "ha": 0,
+   "id": "cereza"
+  },
+  {
+   "name": "Torrontes Riojano",
+   "colour": "white",
+   "pct": 2.7,
+   "ha": 0,
+   "id": "torrontes-riojano"
+  },
+  {
+   "name": "Lambrusco Maestri",
+   "colour": "red",
+   "pct": 2.7,
+   "ha": 0,
+   "id": "lambrusco-maestri"
+  }
+ ],
+ "other_pct": 0.0,
+ "colours": {
+  "red": 93.1,
+  "pink": 4.2,
+  "white": 2.7
+ },
+ "note": "Share of vineyard area by variety in the department of Valle Fértil, as registered with INV in 2025 (vines in production). What is planted, not a rule. Includes grapes grown for everyday and bulk wine, such as Cereza and Criolla. Shares are of the varieties the atlas identifies as wine grapes; the other 9% of the registered vineyard area (mostly table and raisin grapes, or varieties not identified) is left out.",
+ "sources": [
+  {
+   "url": "https://datos.magyp.gob.ar/dataset/superficie-implantada-con-vinedos-republica-argentina",
+   "title": "Superficie con viñedos 2025 (vineyard area by variety, department and locality)",
+   "publisher": "Instituto Nacional de Vitivinicultura (INV), Argentina",
+   "licence": "CC BY 4.0",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  }
+ ],
+ "id": "ar-valle-fertil"
+}

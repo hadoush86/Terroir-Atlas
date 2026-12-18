@@ -1,0 +1,146 @@
+{
+ "id": "us-dahlonega-plateau",
+ "name": {
+  "local": "Dahlonega Plateau",
+  "en": "Dahlonega Plateau"
+ },
+ "country": "US",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "United States: American Viticultural Areas (27 CFR part 9)",
+  "level": "AVA",
+  "eu_type": null,
+  "register_id": "27 CFR § 9.263",
+  "status": "registered",
+  "year_created": {
+   "value": 2018,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    },
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.263",
+     "title": "27 CFR § 9.263 Dahlonega Plateau",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    }
+   ],
+   "note": "The AVA took effect on 2018-06-29."
+  },
+  "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+  "us_states": [
+   "GA"
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+   "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+   "accessed": "2026-12-13",
+   "tier": "scholarly",
+   "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+  },
+  {
+   "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.263",
+   "title": "27 CFR § 9.263 Dahlonega Plateau",
+   "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/us/us-dahlonega-plateau.geojson",
+  "boundary_source_tier": "scholarly",
+  "approx": false,
+  "resolution": "register_polygon",
+  "centroid": [
+   -83.98795,
+   34.59009
+  ],
+  "bbox": [
+   -84.17451,
+   34.47074,
+   -83.80071,
+   34.70168
+  ],
+  "sources": [
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly",
+    "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+   }
+  ],
+  "boundary_note": "Digitised by UC Davis from the boundary description in 27 CFR part 9. TTB's description and the USGS maps it names are the legal boundary."
+ },
+ "grapes": {
+  "permitted": [],
+  "unresolved": [],
+  "note": "An AVA sets no list of grape varieties. A wine labelled with the AVA's name must have at least 85% of its grapes grown inside the AVA, and must be fully finished in the State, or one of the States, where the AVA lies (27 CFR 4.25(e)(3)).",
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Electronic Code of Federal Regulations",
+    "accessed": "2026-12-13",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "boundary": {
+   "text": "(1) The beginning point is found on the Dawsonville map at the marked 1,412-foot elevation point at the intersection of an unnamed light-duty road known locally as Castleberry Bridge Road and an unimproved road known locally as McDuffie River Road. (2) From the beginning point, proceed north-northeast in a straight line approximately 0.89 mile to the marked 1,453-foot elevation point; then (3) Proceed northwest in a straight line approximately 1.94 miles, crossing onto the Campbell Mountain map, to the intersection of Arrendale Road and Windy Oaks Road; then (4) Proceed northwest in a straight line approximately 0.77 mile to the intersection of the 1,400-foot elevation contour and Dennson Branch; then (5) Proceed northwest in a straight line approximately 0.79 mile to the intersection of the 1,360-foot elevation contour and Mill Creek; then (6) Proceed northwest in a straight line approximately 0.48 mile to the intersection of the 1,500-foot elevation contour and Sheep Wallow Road; then (7) Proceed northwest in a straight line approximately 1.74 miles to the intersection of State Route 52 and the Chattahoochee National Forest boundary; then (8) Proceed northwest in a straight line approximately 1.89 miles, crossing onto the Nimblewill map and then crossing over the marked 1,749-foot elevation point along an unnamed light duty road known locally as Nimblewill Church Road, to the line's intersection with the 1,800-foot elevation contour; then (9) Proceed generally east-northeast along the 1,800-foot elevation contour approximately 170.72 miles (straight line distance between points is approximately 20.43 miles), crossing over the Noontootla, Suches, Neels Gap and Dahlonega maps and onto the Cowrock map, to the intersection of the 1,800-foot elevation contour with Tom White Branch; then (10) Proceed southeast along Tom White Branch approximately 0.73 mile to the 1,600-foot elevation contour; then (11) Proceed southeast in a straight line approximately 1.10 miles to the intersection of Cathey Creek and the secondary highway marked Alt. 75; then (12) Proceed southwest in a straight line approximately 3.77 miles, crossing into the Cleveland map, to the intersection of two unnamed light-duty roads known locally as Dockery Road and Town Creek Road; then (13) Proceed south in a straight line approximately 0.58 mile to the marked 1,774-foot elevation point; then (14) Proceed southwest in a straight line approximately 0.60 mile to the 1,623-foot benchmark; then (15) Proceed southwest in a straight line approximately 2.73 miles, crossing into the Dahlonega map, to the 1,562-foot benchmark, then (16) Proceed southwest in a straight line approximately 3.46 miles to the marked 1,480-foot elevation point near the Mt. Sinai Church; then (17) Proceed southwest in a straight line approximately 2.13 miles to the summit of Crown Mountain; then (18) Proceed west in a straight line approximately 1.28 miles, crossing onto the Campbell Mountain map, to the intersection of the 1,160-foot elevation contour and Cane Creek; then (19) Proceed southwest in a straight line approximately 1.61 miles to the intersection of the 1,300-foot elevation contour and Camp Creek; then (20) Proceed southwest in a straight line approximately 2.02 miles, crossing into the Dawsonville map, to the intersection of the 1,200- foot elevation contour with the Etowah River, then (21) Proceed southwest in a straight line approximately 1.29 miles to the beginning point.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.263",
+     "title": "27 CFR § 9.263 Dahlonega Plateau",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    },
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "An American Viticultural Area (AVA) certifies only where the grapes were grown; federal rules set no grape list for it."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

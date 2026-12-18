@@ -1,0 +1,211 @@
+{
+ "id": "it-todi",
+ "name": {
+  "local": "Todi"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0849",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2011-12-16",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0849 — Todi",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5495"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-todi.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   12.42962,
+   42.81984
+  ],
+  "bbox": [
+   12.29,
+   42.67328,
+   12.5873,
+   42.96278
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "grechetto-bianco",
+   "grechetto-rosso",
+   "merlot-noir",
+   "sangiovese"
+  ],
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Umbria in a minor share, which are not listed here. It names Grechetto without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A0849",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0849_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
+   }
+  ],
+  "spec_names": {
+   "grechetto-bianco": "Grechetto",
+   "grechetto-rosso": "Grechetto Rosso",
+   "merlot-noir": "Merlot",
+   "sangiovese": "Prugnolo Gentile"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "grechetto-bianco",
+   "merlot-noir",
+   "sangiovese"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A0849",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0849_sd0.txt."
+  },
+  "named_as": {
+   "grechetto-bianco": "Grechetto",
+   "grechetto-rosso": "Grechetto"
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 Base ampelografica 1. I vini a denominazione di origine controllata “Todi” devono essere ottenuti dalle uve prodotte dai vigneti aventi, nell’ambito aziendale, la seguente composizione ampelografica: “Todi” bianco: Grechetto: minimo 50%; massimo 50 % altri vitigni a bacca bianca provenienti da altri vitigni idonei alla coltivazione per la Regione Umbria iscritti nel Registro Nazionale delle varietà di vite per uve da vino approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. “Todi” rosso: Sangiovese: minimo 50%; massimo 50% altri vitigni a bacca nera provenienti da altri vitigni idonei alla coltivazione per la Regione Umbria iscritti nel Registro Nazionale delle varietà di vite per uve da vino approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. “Todi” Grechetto o Grechetto di Todi: Grechetto: minimo 85%; massimo 15% altri vitigni a bacca bianca, con esclusione di quelli aromatici, provenienti da altri vitigni idonei alla coltivazione per la Regione Umbria. “Todi” Sangiovese o Sangiovese di Todi: Sangiovese: minimo 85%; massimo 15% altri vitigni a bacca rossa provenienti da altri vitigni idonei alla coltivazione per la Regione Umbria. “Todi” Merlot o Merlot di Todi: Merlot: minimo 85%; massimo 15% altri vitigni a bacca rossa provenienti da altri vitigni idonei alla coltivazione per la Regione Umbria.",
+   "lang": "it"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 12000.0,
+   "min_planting_density_vines_ha": 3300.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "White wine also with specification of vine Short description textual color: straw yellow with green reflections; smell: pleasing, characteristic; taste: dry, fresh. White wines are focused on the use of Grechetto autochthonous grapes declined in the clone G5 (sensory profile with greater fruity and floral component, citrus notes and a greater perception of the palate both generic and fruity and body attributes) and in the clone G109 which proves instead interesting especially for color, acidity, freshness and sercurity. Minimum total volume alcoholic strength:: 11.50% vol. Extract not reduced minimum:: 16.0 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.5 in milliquivalents per liter Maximum volatile acidity (in milliquivalents per liter): Maximum sulphur dioxide (in milligrams per liter): Red wine also with specification of vine Short description of textual color: ruby red more or less intense; smell: vinous, delicate, with characteristic scent; taste: dry, savory, of good body. In particular all red wines have a good acidity content, the color is ruby red with a purpure nail, which fades towards garnet red in the oldest wines. ...",
+   "original": "Vino Bianco anche con specificazione di vitigno Breve descrizione testuale colore: giallo paglierino con riflessi verdognoli; odore: gradevole, caratteristico; sapore: asciutto, fresco. I vini bianchi sono incentrati sull’ uso dell’ uva autoctona Grechetto declinata nel clone G5 (profilo sensoriale con maggiore componente fruttata e floreale, note agrumate ed una maggiore percezione al palato sia generica sia degli attributi fruttato e corpo) e nel clone G109 che si dimostra invece interessante soprattutto per il colore, l’ acidità, la freschezza e la serbevolezza.. Titolo alcolometrico volumico totale minimo:: 11,50% vol. Estratto non riduttore minimo:: 16,0 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in milliequivalenti per litro Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Vino Rosso anche con specificazione di vitigno Breve descrizione testuale colore: rosso rubino più o meno intenso; odore: vinoso, delicato, con profumo caratteristico; sapore: asciutto, sapido, di buon corpo. In particolare tutti i vini rossi presentano un buon tenore di acidità, il colore è rosso rubino sgargiante con unghia purpurea, che sfuma verso il rosso granato nei vini più invecchiati. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0849",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0849_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "DOC \"Todi\" The cultivation range extends on hilly soils, with an altitude varying from 250 to 600 m a.s.l., usually of medium dough and tending to the clay, well equipped with calcium carbonates and organic substance. From the climatic point of view the last decade has recorded an average increase in winter rainfall. The name Grechetto seems to link in an unequivocal way the origin of this raisin with Greece. In particular for the flocks, the G5 is able to highlight a sensory profile characterized by a greater floral and fruity component, than that obtained in the same pedo-climatic and technical conditions with the G109.",
+   "original": "DOC \"Todi\" L’ areale di coltivazione si estende su terreni collinari, con una altitudine variabile da 250 a 600 m s.l.m., solitamente di medio impasto e tendenti all’argilloso, ben dotati di carbonati di calcio e di sostanza organica. Dal punto di vista climatico l’ultimo decennio ha fatto registrare un aumento medio delle precipitazioni invernali. Il nome Grechetto sembrerebbe collegare in modo inequivocabile l’origine di questo uvaggio con la Grecia. In particolare per i grechetti, il G5 è capace di evidenziare un profilo sensoriale caratterizzato da una maggiore componente floreale e fruttata, rispetto a quello ottenibile nelle medesime condizioni pedo-climatiche e tecniche con il G109.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0849",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0849_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2011-12-16; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

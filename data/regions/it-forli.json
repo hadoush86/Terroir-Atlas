@@ -1,0 +1,253 @@
+{
+ "id": "it-forli",
+ "name": {
+  "local": "Forlì"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-IT-A0512",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-IT-A0512 — Forlì",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4642"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "canina-nera",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "bombino-bianco",
+   "barbera-nera",
+   "ancellotta",
+   "garganega",
+   "fortana-nera",
+   "ciliegiolo",
+   "chardonnay-blanc",
+   "centesimino",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "montu",
+   "merlot-noir",
+   "marzemino",
+   "manzoni-bianco",
+   "malvasia-bianca-di-candia",
+   "syrah",
+   "sauvignon-blanc",
+   "sangiovese",
+   "uva-longanesi",
+   "trebbiano-toscano",
+   "trebbiano-romagnolo",
+   "terrano",
+   "welschriesling",
+   "riesling-weiss",
+   "pinot-noir",
+   "pinot-blanc"
+  ],
+  "unresolved": [],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 1 name in that list could not be matched to a variety in the atlas: RIESLING ITALICO.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0512",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0512_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0512",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0512_sd0.txt."
+   }
+  ],
+  "principal": [
+   "canina-nera",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "bombino-bianco",
+   "barbera-nera",
+   "ancellotta",
+   "garganega",
+   "fortana-nera",
+   "ciliegiolo",
+   "chardonnay-blanc",
+   "centesimino",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-blancs",
+   "montu",
+   "merlot-noir",
+   "marzemino",
+   "manzoni-bianco",
+   "malvasia-bianca-di-candia",
+   "syrah",
+   "sauvignon-blanc",
+   "sangiovese",
+   "uva-longanesi",
+   "trebbiano-toscano",
+   "trebbiano-romagnolo",
+   "terrano",
+   "riesling-weiss",
+   "pinot-noir",
+   "pinot-blanc"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-IT-A0512",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0512_sd0.txt."
+  },
+  "principal_unresolved": [
+   "RIESLING ITALICO B."
+  ],
+  "spec_names": {
+   "canina-nera": "CANINA NERA N.",
+   "cabernet-sauvignon": "CABERNET SAUVIGNON N.",
+   "cabernet-franc": "CABERNET FRANC N.",
+   "bombino-bianco": "BOMBINO BIANCO B.",
+   "barbera-nera": "BARBERA N.",
+   "ancellotta": "ANCELLOTTA N.",
+   "garganega": "Garganega B",
+   "fortana-nera": "FORTANA N.",
+   "ciliegiolo": "CILIEGIOLO N.",
+   "chardonnay-blanc": "Chardonnay",
+   "centesimino": "CENTESIMINO N.",
+   "mueller-thurgau-weiss": "MULLER THURGAU B.",
+   "muscat-a-petits-grains-blancs": "MOSCATO BIANCO B.",
+   "montu": "MONTU' B.",
+   "merlot-noir": "MERLOT N.",
+   "marzemino": "MARZEMINO N.",
+   "manzoni-bianco": "MANZONI BIANCO B.",
+   "malvasia-bianca-di-candia": "MALVASIA BIANCA DI CANDIA",
+   "syrah": "SYRAH N.",
+   "sauvignon-blanc": "SAUVIGNON B.",
+   "sangiovese": "SANGIOVESE N.",
+   "uva-longanesi": "Uva Longanesi N",
+   "trebbiano-toscano": "TREBBIANO TOSCANO",
+   "trebbiano-romagnolo": "TREBBIANO ROMAGNOLO B.",
+   "terrano": "TERRANO N.",
+   "riesling-weiss": "RIESLING B.",
+   "pinot-noir": "PINOT NERO N.",
+   "pinot-blanc": "PINOT BIANCO B."
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-forli.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   12.04149,
+   44.03318
+  ],
+  "bbox": [
+   11.64565,
+   43.74073,
+   12.45729,
+   44.33067
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITD58 Forlì-Cesena). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0512",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0512_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2006)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Forlì white wine also with specification of vine also lively. Short text description The white Forlì wines have a straw yellow color, sometimes even intense, a smell of as much good intensity, with floral and/or fruity scents prevalent depending on the varietal composition and the cultivation environment. The taste is generally savory, more or less fresh and varies from dry to sweet. total volume alcoholic strength 10% vol. Minimum non-reducer extract 13.0 g/l General analytical characteristics Total maximum alcoholic strength (% vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 3.5 in grams per liter expressed in tartaric acid Maximum volatile acid (in milliquivalents per liter): Maximum sulphur dioxide (in milligrams per liter): Forlì red wine also with specification of vine also novello and lively Short text description The wines Forlì Rossi have a more or less intense ruby color, a vinous smell, with more or less mature fruity notes sometimes combined with floral notes, of purple in prevalence but also of pink as well as spicy notes derived from the varietal composition and the cultivation environment. The taste is generally full, of good sapidity, of right acidity and varies from dry to sweet. total volume alcoholic strength 10% vol. ...",
+   "original": "Forlì vino bianco anche con specificazione di vitigno anche vivace. Breve descrizione testuale I vini Forlì bianchi presentano un color giallo paglierino, a volte anche intenso, un odore di altrettanta buona intensità, con sentori floreali e/o fruttati prevalenti a seconda della composizione varietale e dell’ambiente di coltivazione. Il sapore è generalmente sapido, più o meno fresco e varia da secco a dolce. titolo alcolometrico volumico totale minimo 10% vol. estratto non riduttore minimo 13,0 g/l Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 3,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Forlì vino rosso anche con specificazione di vitigno anche novello e vivace Breve descrizione testuale I vini Forlì rossi presentano un color rubino più o meno intenso, un odore vinoso, con note fruttate più o meno mature abbinate talvolta a note floreali, di viola in prevalenza ma anche di rosa nonchè a note speziate derivate dalla composizione varietale e dall’ambiente di coltivazione. Il sapore è generalmente pieno, di buona sapidità, di giusta acidità e varia da secco a dolce. titolo alcolometrico volumico totale minimo 10% vol. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0512",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0512_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Forlì The viticulture has ancient tradition on the territory of Forlì-Cesena. Already in Roman age, Plinio il Vecchio cita Cesena as the producer city of excellent wine. The name of Galla Placidia is linked to the wine productions of the area around Bertinoro, Raimondo Zazzeri in the “Storia di Cesena” reports that the three brothers Costantino,Costanzo and Costante, heirs of the throne of Constantine, favored the wines of Cesena for their Imperial Court. The viticulture of Forlì-Cesena has crossed the Middle Ages without too much difficulty, given the numerous certifications of the presence of flourishing vineyards and good wines. The introduction of “international vines” dates back to the most recent renewal of the vineyards.",
+   "original": "Forlì La viticoltura ha tradizione antica sul territorio di Forlì-Cesena. Già in età Romana, Plinio il Vecchio cita Cesena come città produttrice di ottimo vino. Il nome di Galla Placidia è legato alle produzioni vinicole della zona intorno a Bertinoro, Raimondo Zazzeri nella “Storia di Cesena” riferisce che i tre fratelli Costantino,Costanzo e Costante, eredi del trono di Costantino, prediligevano i vini di Cesena per la loro Corte Imperiale. La vitivinicoltura di Forlì-Cesena ha attraversato il Medioevo senza troppe difficoltà, viste le numerose attestazioni della presenza di fiorenti vigneti e di buoni vini. L’introduzione dei “vitigni internazionali” risale al più recente rinnovo dei vigneti.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0512",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0512_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "RIESLING ITALICO"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

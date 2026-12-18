@@ -1,0 +1,146 @@
+{
+ "id": "us-ben-lomond-mountain",
+ "name": {
+  "local": "Ben Lomond Mountain",
+  "en": "Ben Lomond Mountain"
+ },
+ "country": "US",
+ "parent": "us-santa-cruz-mountains",
+ "children": [],
+ "classification": {
+  "scheme": "United States: American Viticultural Areas (27 CFR part 9)",
+  "level": "AVA",
+  "eu_type": null,
+  "register_id": "27 CFR § 9.118",
+  "status": "registered",
+  "year_created": {
+   "value": 1988,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    },
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.118",
+     "title": "27 CFR § 9.118 Ben Lomond Mountain",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    }
+   ],
+   "note": "The AVA took effect on 1988-01-08."
+  },
+  "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+  "us_states": [
+   "CA"
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+   "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+   "accessed": "2026-12-13",
+   "tier": "scholarly",
+   "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+  },
+  {
+   "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.118",
+   "title": "27 CFR § 9.118 Ben Lomond Mountain",
+   "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/us/us-ben-lomond-mountain.geojson",
+  "boundary_source_tier": "scholarly",
+  "approx": false,
+  "resolution": "register_polygon",
+  "centroid": [
+   -122.15633,
+   37.08094
+  ],
+  "bbox": [
+   -122.24285,
+   36.99692,
+   -122.05163,
+   37.16181
+  ],
+  "sources": [
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly",
+    "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+   }
+  ],
+  "boundary_note": "Digitised by UC Davis from the boundary description in 27 CFR part 9. TTB's description and the USGS maps it names are the legal boundary."
+ },
+ "grapes": {
+  "permitted": [],
+  "unresolved": [],
+  "note": "An AVA sets no list of grape varieties. A wine labelled with the AVA's name must have at least 85% of its grapes grown inside the AVA, and must be fully finished in the State, or one of the States, where the AVA lies (27 CFR 4.25(e)(3)).",
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Electronic Code of Federal Regulations",
+    "accessed": "2026-12-13",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "boundary": {
+   "text": "The beginning point is the intersection of sections 25, 26, 35 and 36 (Davenport Quadrangle, T. 10S., R. 3W.) which coincides with the 800-foot contour line and is approximately .6 mile northwest of the top of Bald Mountain. (1) From the beginning point, the boundary follows the 800-foot contour line in a meandering manner in a generally northwesterly direction across section 26 into section 27 (T. 10S., R. 3W.). (2) Thence along the 800-foot contour line in an easterly and then generally a northeasterly direction through section 27 and then back across the northwest corner of section 26 and thence in a generally northwesterly direction along the 800-foot contour line across sections 23, 22 and into section 15. (3) Thence along the 800-foot contour line in a northerly and then a southerly direction across section 22 and eventually in a generally northwesterly direction into section 20. (4) Thence continuing along the 800-foot contour line in a generally northwesterly direction through sections 20, 17, 16, 17, 16, 9, 8, 5, 8, 7 and 6 (T. 10S., R. 3W.). (5) Thence continuing in a northerly direction across sections 5 and 32 and thence in a southwesterly direction across sections 31 and 6. (6) Thence continuing in a generally northerly direction across sections 1, 6, 31, 36, 31, 36 and 30 (T. 9S., R. 3W.) to the intersection of the 800-foot contour line and Scott Creek in section 19 (T. 9S., R. 3W.). (7) Thence in a northeasterly direction along the south bank of Scott Creek through sections 19, 20 and 17 to the intersection of Scott Creek with the 1600-foot contour line in section 16 (T. 9S., R. 3W.). (8) Thence in a generally northeasterly and then southerly direction along the 1600-foot contour line through section 16 and then through the southeast and southwest corners of sections 9 and 10 respectively to the intersection of the 1600-foot contour line with Jamison Creek in section 16 (T. 9S., R. 3W.). (9) Thence in an easterly direction along the south bank of Jamison Creek across sections 15 and 14 (T. 9S., R. 3W.) to the intersection of Jamison Creek and the 800-foot contour line in the southeast corner of section 14 (T. 9S., R. 3W.). (10) Thence in a southeasterly direction in a meandering manner along the 800-foot contour line across sections 14, 23, 24, 25 (T. 9S., R. 3W.), sections 30 and 31 (T. 9S., R. 2W.), and sections 32, 5, 8, 9, 16, 17 and 21 (T. 10S., R. 2W.). (11) Thence in a southwesterly, then generally a southeasterly and then a northwesterly direction along the 800-foot contour line in a meandering manner to section 31 and then continuing on through sections 31 and 30 (T. 10S., R. 2W.). (12) Thence continuing along the 800-foot contour line in a generally southerly and then a generally northwesterly direction through sections 25, 36, 31 and 36 to the point of beginning at the intersection of sections 25, 26, 35 and 36 (T. 10S., R. 3W.).",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.118",
+     "title": "27 CFR § 9.118 Ben Lomond Mountain",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    },
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "An American Viticultural Area (AVA) certifies only where the grapes were grown; federal rules set no grape list for it."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

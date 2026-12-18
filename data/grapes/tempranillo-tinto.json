@@ -1,0 +1,855 @@
+{
+ "id": "tempranillo-tinto",
+ "prime_name": "TEMPRANILLO TINTO",
+ "display_name": "Tempranillo",
+ "vivc": 12350,
+ "wikidata": "Q519874",
+ "berry_colour": "noir",
+ "utilization": "WINE GRAPE",
+ "species": "VITIS VINIFERA LINNÉ SUBSP. SATIVA (DE CANDOLLE) HEGI",
+ "species_class": "vinifera",
+ "piwi": null,
+ "synonyms": [
+  {
+   "name": "ALBILLO",
+   "source": "vivc",
+   "search": false,
+   "conflicts_with": "VIVC 41866",
+   "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
+  },
+  {
+   "name": "ALBILLO NEGRO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "ALDEPENAS",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "ARAGON",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "ARAGONES",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "ARAGONESA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "ARAGONEZ",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "ARAGONEZ 51",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "ARAGONEZ DA FERRA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "ARAGONEZ DE ELVAS",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "ARAUXA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "ARGANDA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "ARINTO TINTO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "ASSAS 9",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BOTON DE GALLO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "CASTELLANA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "CENCIBAL",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "CENCIBEL",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "CENCIBEL ULL DE LLEBRE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "CENCIBERA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "CHINCHILLANA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "CHINCHILLANO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "CHINCHILYANO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "CUPANI",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "DE POR ACA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "ESCOBERA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "GARNACHO FONO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "GENCIBER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "GRENACHE DE LOGRONO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "JACIBERA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "JACIBIERA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "JACIVERA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MALVASIA NERA DI BASILICATA",
+   "source": "vivc",
+   "search": false,
+   "conflicts_with": "VIVC 7272",
+   "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
+  },
+  {
+   "name": "NEGRA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "NEGRA DE MADRID",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "NEGRA DE MESA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "NEGRAL",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "NEGRETTO",
+   "source": "vivc",
+   "search": false,
+   "conflicts_with": "VIVC 8453",
+   "curated_note": "Identical to the prime name of a distinct VIVC variety; historical misnomer or local usage. Excluded from search pending expert curation."
+  },
+  {
+   "name": "NERA DI BARAGIANO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "OJO DE LIEBRE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "OLHO DE LEBRE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PALOMINO NEGRO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PINUELA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PINUELO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "RORIZ",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SANTO STEFANO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SENSIBEL",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TEMPRANILLA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TEMPRANILLO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TEMPRANILLO CRNI",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TEMPRANILLO DE LA RIOJA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TEMPRANILLO DE PERRALTA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TEMPRANILLO DE RIOJA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TEMPRANILLO RIOJA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TINTA ARAGONES",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TINTA CORRIENTE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TINTA DE MADRID",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TINTA DE NAVA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TINTA DE SANTIAGO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TINTA DE TORO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TINTA DEL PAIS",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TINTA DO INACIO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TINTA DO PAIS",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TINTA FINA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TINTA MADRID",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TINTA MONTEIRA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TINTA MONTEIRO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TINTA RORIS",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TINTA RORIZ",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TINTA SANTIAGO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TINTO ARAGON",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TINTO ARAGONES",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TINTO ARAGONEZ",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TINTO BASTO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TINTO DE ARAGON",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TINTO DE LA RIBERA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TINTO DE MADRID",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TINTO DE RIOJA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TINTO DE TORO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TINTO DEL PAIS",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TINTO DEL TORO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TINTO FINA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TINTO FINO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TINTO FINO DE MADRID",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TINTO MADRID",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TINTO PAIS",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TINTO RIBIERA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TINTO RIOJANO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TINTO TEMPRANILLO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TINTO VALDEPENAS",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TINTOA DE TORO BLANCA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TROUSSEAU",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "ULL DE LLEBRE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "VALDEPENAS",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "VERDIELL",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "VID DE ARANDA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  }
+ ],
+ "origin": {
+  "country": "SPAIN",
+  "parents": [
+   "ALBILLO MAYOR",
+   "BENEDICTO"
+  ],
+  "pedigree_confirmed_by_markers": true,
+  "pedigree_as_given": null,
+  "breeder": null,
+  "year_crossed": null,
+  "sources": [
+   {
+    "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=12350",
+    "title": "VIVC passport 12350 — TEMPRANILLO TINTO",
+    "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+    "accessed": "2026-12-10",
+    "tier": "scholarly"
+   }
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=12350",
+   "title": "VIVC passport 12350 — TEMPRANILLO TINTO",
+   "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+   "accessed": "2026-12-10",
+   "tier": "scholarly"
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q519874",
+   "title": "Wikidata item (candidate list, display label)",
+   "publisher": "Wikidata",
+   "accessed": "2026-12-10",
+   "tier": "secondary"
+  }
+ ],
+ "regions": [
+  "br-campanha-gaucha",
+  "br-sul-de-minas",
+  "br-vale-do-sao-francisco",
+  "es-3-riberas",
+  "es-abona",
+  "es-alella",
+  "es-alicante",
+  "es-almansa",
+  "es-altiplano-de-sierra-nevada",
+  "es-arlanza",
+  "es-arribes",
+  "es-ayles",
+  "es-bajo-aragon",
+  "es-binissalem",
+  "es-bullas",
+  "es-cadiz",
+  "es-calatayud",
+  "es-calzadilla",
+  "es-campo-de-borja",
+  "es-campo-de-la-guardia",
+  "es-carinena",
+  "es-casa-del-blanco",
+  "es-castello",
+  "es-castilla",
+  "es-cataluna",
+  "es-cebreros",
+  "es-chozas-carrascal",
+  "es-cigales",
+  "es-conca-de-barbera",
+  "es-condado-de-huelva",
+  "es-cordoba",
+  "es-costers-del-segre",
+  "es-cumbres-del-guadalfeo",
+  "es-dehesa-del-carrizal",
+  "es-dehesa-penalba",
+  "es-desierto-de-almeria",
+  "es-el-terrerazo",
+  "es-el-vicario",
+  "es-emporda",
+  "es-extremadura",
+  "es-finca-elez",
+  "es-granada",
+  "es-guijoso",
+  "es-isla-de-menorca",
+  "es-islas-canarias",
+  "es-jumilla",
+  "es-la-gomera",
+  "es-la-jaraba",
+  "es-la-mancha",
+  "es-lanzarote",
+  "es-laujar-alpujarra",
+  "es-lebrija",
+  "es-leon",
+  "es-liebana",
+  "es-los-balagueses",
+  "es-los-cerrillos",
+  "es-manchuela",
+  "es-mentrida",
+  "es-mondejar",
+  "es-monterrei",
+  "es-montsant",
+  "es-murcia",
+  "es-navarra",
+  "es-norte-de-almeria",
+  "es-pago-de-arinzano",
+  "es-pago-de-otazu",
+  "es-pago-florentino",
+  "es-penedes",
+  "es-pla-de-bages",
+  "es-pla-i-llevant",
+  "es-prado-de-irache",
+  "es-priorat",
+  "es-ribeira-sacra",
+  "es-ribeiro",
+  "es-ribera-del-andarax",
+  "es-ribera-del-duero",
+  "es-ribera-del-gallego-cinco-villas",
+  "es-ribera-del-guadiana",
+  "es-ribera-del-jiloca",
+  "es-ribera-del-jucar",
+  "es-ribera-del-queiles",
+  "es-rioja",
+  "es-rueda",
+  "es-sierra-de-salamanca",
+  "es-sierra-norte-de-sevilla",
+  "es-sierra-sur-de-jaen",
+  "es-sierras-de-las-estancias-y-los-filabres",
+  "es-sierras-de-malaga",
+  "es-somontano",
+  "es-tacoronte-acentejo",
+  "es-tarragona",
+  "es-terra-alta",
+  "es-tierra-del-vino-de-zamora",
+  "es-toro",
+  "es-torreperogil",
+  "es-ucles",
+  "es-uruena",
+  "es-utiel-requena",
+  "es-valdejalon",
+  "es-valdeorras",
+  "es-valdepenas",
+  "es-valencia",
+  "es-valle-de-guimar",
+  "es-valle-del-cinca",
+  "es-valles-de-benavente",
+  "es-valtiendas",
+  "es-vera-de-estenas",
+  "es-vinos-de-madrid",
+  "es-yecla",
+  "fr-alpes-de-haute-provence",
+  "fr-alpes-maritimes",
+  "fr-alpilles",
+  "fr-ardeche",
+  "fr-ariege",
+  "fr-atlantique",
+  "fr-aude",
+  "fr-cevennes",
+  "fr-comtes-rhodaniens",
+  "fr-cote-vermeille",
+  "fr-coteaux-d-enserune",
+  "fr-coteaux-de-beziers",
+  "fr-coteaux-du-pont-du-gard",
+  "fr-cotes-catalanes",
+  "fr-cotes-de-thau",
+  "fr-cotes-de-thongue",
+  "fr-cotes-du-lot",
+  "fr-gard",
+  "fr-gers",
+  "fr-haute-vallee-de-l-orb",
+  "fr-haute-vienne",
+  "fr-hautes-alpes",
+  "fr-ile-de-beaute",
+  "fr-maures",
+  "fr-mediterranee",
+  "fr-mont-caume",
+  "fr-pays-d-herault",
+  "fr-pays-d-oc",
+  "fr-pays-des-bouches-du-rhone",
+  "fr-perigord",
+  "fr-saint-guilhem-le-desert",
+  "fr-vallee-du-paradis",
+  "fr-vallee-du-torgan",
+  "fr-var",
+  "fr-vaucluse",
+  "fr-vicomte-d-aumelas",
+  "gr-aigaio-pelagos",
+  "gr-dodekanisos",
+  "gr-drama",
+  "gr-kos",
+  "gr-makedonia",
+  "gr-peloponnisos",
+  "gr-trifylia",
+  "hr-hrvatska-istra",
+  "hr-primorska-hrvatska",
+  "hr-srednja-i-juzna-dalmacija",
+  "it-alta-valle-della-greve",
+  "it-avola",
+  "it-camarro",
+  "it-civitella-d-agliano",
+  "it-colli-cimini",
+  "it-costa-toscana",
+  "it-frusinate",
+  "it-lazio",
+  "it-mitterberg",
+  "it-salina",
+  "it-sant-antimo",
+  "it-terre-siciliane",
+  "it-toscano",
+  "it-valle-belice",
+  "it-vigneti-delle-dolomiti",
+  "md-tigheci",
+  "mt-gozo",
+  "mt-malta",
+  "mt-maltese-islands",
+  "pt-acores",
+  "pt-alenquer",
+  "pt-alentejano",
+  "pt-alentejo",
+  "pt-algarve",
+  "pt-arruda",
+  "pt-bairrada",
+  "pt-beira-interior",
+  "pt-dao",
+  "pt-dotejo",
+  "pt-douro",
+  "pt-duriense",
+  "pt-encostas-d-aire",
+  "pt-lagoa",
+  "pt-lagos",
+  "pt-lisboa",
+  "pt-madeirense",
+  "pt-minho",
+  "pt-obidos",
+  "pt-palmela",
+  "pt-peninsula-de-setubal",
+  "pt-portimao",
+  "pt-porto",
+  "pt-setubal",
+  "pt-tavira",
+  "pt-tavora-varosa",
+  "pt-tejo",
+  "pt-terras-madeirenses",
+  "pt-torres-vedras",
+  "pt-transmontano",
+  "pt-tras-os-montes"
+ ],
+ "inclusion": {
+  "reasons": [
+   "wikidata_vivc_candidate",
+   "named_in_appellation"
+  ]
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "commercial-use filter (VIVC area table / national catalogues)",
+   "synonym curation",
+   "viticulture",
+   "wine",
+   "regions",
+   "area_by_country",
+   "sommelier"
+  ]
+ }
+}

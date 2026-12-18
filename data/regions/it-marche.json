@@ -1,0 +1,356 @@
+{
+ "id": "it-marche",
+ "name": {
+  "local": "Marche"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-IT-A0484",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1999-02-19"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-IT-A0484 — Marche",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 3242"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-sauvignon",
+   "alicante-42205",
+   "ciliegiolo",
+   "syrah",
+   "riesling-weiss",
+   "barbera-nera",
+   "sangiovese",
+   "fiano",
+   "muscat-a-petits-grains-blancs",
+   "vernaccia-nera",
+   "prugnolino-medio",
+   "vermentino",
+   "verdicchio-bianco",
+   "canaiolo-nero",
+   "cabernet-franc",
+   "bombino-bianco",
+   "ancellotta",
+   "aleatico",
+   "albana-bianca",
+   "grechetto-bianco",
+   "gaglioppo",
+   "foglia-tonda",
+   "abrusco",
+   "chardonnay-blanc",
+   "carignan-noir",
+   "pecorino",
+   "passerina",
+   "mostosa",
+   "montonico-bianco",
+   "montepulciano",
+   "merlot-noir",
+   "manzoni-bianco",
+   "malvasia-bianca-lunga",
+   "malvasia-bianca-di-candia",
+   "malbo-gentile",
+   "maiolica",
+   "maceratino",
+   "lacrima",
+   "sauvignon-blanc",
+   "sagrantino",
+   "trebbiano-toscano",
+   "friulano",
+   "terrano",
+   "teroldego",
+   "welschriesling",
+   "refosco-dal-peduncolo-rosso",
+   "rebo",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "verdot-petit"
+  ],
+  "unresolved": [
+   {
+    "name": "rosso e rosato",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "franc",
+    "why": "not in VIVC"
+   },
+   {
+    "name": "Malvasia di Candia",
+    "why": "fits more than one variety in VIVC"
+   },
+   {
+    "name": "BIANCAME",
+    "why": "fits more than one variety in VIVC"
+   }
+  ],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 2 names in that list could not be matched to a variety in the atlas: BIANCAME, RIESLING ITALICO.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0484",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0484_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0484",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0484_sd0.txt."
+   }
+  ],
+  "principal": [
+   "vernaccia-nera",
+   "prugnolino-medio",
+   "vermentino",
+   "verdicchio-bianco",
+   "canaiolo-nero",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "bombino-bianco",
+   "barbera-nera",
+   "ancellotta",
+   "alicante-42205",
+   "aleatico",
+   "albana-bianca",
+   "grechetto-bianco",
+   "gaglioppo",
+   "foglia-tonda",
+   "fiano",
+   "bruni-54",
+   "abrusco",
+   "ciliegiolo",
+   "chardonnay-blanc",
+   "carignan-noir",
+   "pecorino",
+   "passerina",
+   "mostosa",
+   "muscat-a-petits-grains-blancs",
+   "montonico-bianco",
+   "montepulciano",
+   "merlot-noir",
+   "manzoni-bianco",
+   "malvasia-bianca-lunga",
+   "malvasia-bianca-di-candia",
+   "malbo-gentile",
+   "maiolica",
+   "maceratino",
+   "lacrima",
+   "syrah",
+   "sauvignon-blanc",
+   "sangiovese",
+   "sagrantino",
+   "trebbiano-toscano",
+   "friulano",
+   "terrano",
+   "teroldego",
+   "riesling-weiss",
+   "refosco-dal-peduncolo-rosso",
+   "rebo",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc",
+   "verdot-petit"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PGI-IT-A0484",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0484_sd0.txt."
+  },
+  "principal_unresolved": [
+   "BIANCAME B.",
+   "RIESLING ITALICO B."
+  ],
+  "spec_names": {
+   "vernaccia-nera": "Vernaccia Nera N",
+   "prugnolino-medio": "Vernaccia nera grossa N.",
+   "vermentino": "Vermentino B.",
+   "verdicchio-bianco": "VERDICCHIO BIANCO B.",
+   "canaiolo-nero": "Canaiolo Nero N",
+   "cabernet-sauvignon": "CABERNET SAUVIGNON N.",
+   "cabernet-franc": "CABERNET FRANC N.",
+   "bombino-bianco": "BOMBINO BIANCO B.",
+   "barbera-nera": "BARBERA N.",
+   "ancellotta": "ANCELLOTTA N.",
+   "alicante-42205": "ALICANTE N.",
+   "aleatico": "ALEATICO N.",
+   "albana-bianca": "ALBANA B.",
+   "grechetto-bianco": "GRECHETTO B.",
+   "gaglioppo": "Gaglioppo N",
+   "foglia-tonda": "Foglia Tonda N",
+   "fiano": "FIANO B.",
+   "bruni-54": "Incrocio Bruni 54 B",
+   "abrusco": "Colorino N",
+   "ciliegiolo": "CILIEGIOLO N.",
+   "chardonnay-blanc": "Chardonnay",
+   "carignan-noir": "Carignano N",
+   "pecorino": "Pecorino",
+   "passerina": "Passerina",
+   "mostosa": "MOSTOSA B.",
+   "muscat-a-petits-grains-blancs": "MOSCATO BIANCO B.",
+   "montonico-bianco": "Montonico Bianco B",
+   "montepulciano": "MONTEPULCIANO N.",
+   "merlot-noir": "MERLOT N.",
+   "manzoni-bianco": "MANZONI BIANCO B.",
+   "malvasia-bianca-lunga": "MALVASIA BIANCA LUNGA B.",
+   "malvasia-bianca-di-candia": "MALVASIA BIANCA DI CANDIA",
+   "malbo-gentile": "Malbo Gentile N",
+   "maiolica": "Maiolica N",
+   "maceratino": "Maceratino B",
+   "lacrima": "LACRIMA",
+   "syrah": "SYRAH N.",
+   "sauvignon-blanc": "SAUVIGNON B.",
+   "sangiovese": "SANGIOVESE N.",
+   "sagrantino": "SAGRANTINO N.",
+   "trebbiano-toscano": "TREBBIANO TOSCANO",
+   "friulano": "Tocai Friulano B",
+   "terrano": "TERRANO N.",
+   "teroldego": "TEROLDEGO",
+   "riesling-weiss": "Riesling renano B",
+   "refosco-dal-peduncolo-rosso": "REFOSCO DAL PEDUNCOLO ROSSO N.",
+   "rebo": "REBO",
+   "pinot-noir": "PINOT NERO N.",
+   "pinot-gris": "PINOT GRIGIO G.",
+   "pinot-blanc": "PINOT BIANCO B.",
+   "verdot-petit": "PETIT VERDOT N."
+  }
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-marche.geojson",
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   13.25577,
+   43.32882
+  ],
+  "bbox": [
+   12.0962,
+   42.68716,
+   13.91671,
+   43.96816
+  ],
+  "boundary_note": "Drawn as the NUTS areas the single document names (ITE34 Ascoli Piceno, ITE33 Macerata, ITE32 Ancona, ITE31 Pesaro e Urbino). The demarcated area lies within them and can be smaller.",
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PGI-IT-A0484",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official",
+    "note": "Text saved as pipeline/raw/specs/PGI-IT-A0484_sd0.txt."
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units/territorial-units-statistics",
+    "title": "GISCO NUTS boundaries 1:3 million (versions 2006)",
+    "publisher": "Eurostat GISCO (EuroGeographics for the administrative boundaries)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "White Brands Short text description The white IGP Marche wines have straw yellow color, delicate and pleasing smell, dry and fresh flavor. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 3.50 grams per liter expressed in tartaric acid Maximum volatile acid (in milliquivalents per liter): Maximum sulphur dioxide (in milligrams per liter): Red Brands Short text description The red IGP Marche wines have ruby color, delicate and characteristic smell, dry and harmonious taste. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 3.50 grams per liter expressed in tartaric acid Maximum volatile acid (in milliquivalents per liter): Maximum sulphur dioxide (in milligrams per liter): Brief text description The wines IGP Marche rosato have more or less intense pink color, floral and fresh smell, delicate and harmonious taste. ...",
+   "original": "Marche bianco Breve descrizione testuale I vini IGP Marche bianco hanno colore giallo paglierino, odore delicato e gradevole, sapore asciutto e fresco. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 3,50 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Marche rosso Breve descrizione testuale I vini IGP Marche rosso hanno colore rubino, odore delicato e caratteristico, sapore secco e armonico. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 3,50 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Marche rosato Breve descrizione testuale I vini IGP Marche rosato hanno colore rosa più o meno intenso, odore floreale e fresco, sapore delicato e armonico. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0484",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0484_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Marche Starting from X century A.C. you have safe traces of viticulture throughout the region Marche. The incidence of human factors in history with regard to I.G.P wines. Marche is related, to the definition of the ampelographic base, to the forms of breeding, to the planting, to the wine-making practices, in interaction with the natural factors of the region (climate, nature of the soils), so that the wines have, from analytical and organoleptic point of view, peculiar characteristics that allow a clear identification and typicalization.",
+   "original": "Marche A partire da X sec A.C. si hanno tracce sicure di viticoltura in tutto il territorio della Regione Marche. L’incidenza dei fattori umani nel corso della storia per quanto riguarda i vini I.G.P. Marche è riferita, alla definizione della base ampelografica, alle forme di allevamento, ai sesti d’impianto, alle pratiche enologiche, in interazione con i fattori naturali della regione (clima, natura dei suoli), fanno si che i vini presentano, dal punto di vista analitico ed organolettico, caratteristiche peculiari che ne permettono una chiara individuazione e tipicizzazione.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PGI-IT-A0484",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0484_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "rosso e rosato",
+     "franc"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Malvasia di Candia",
+     "BIANCAME"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "BIANCAME",
+     "RIESLING ITALICO"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

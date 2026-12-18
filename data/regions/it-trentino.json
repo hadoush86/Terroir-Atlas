@@ -1,0 +1,298 @@
+{
+ "id": "it-trentino",
+ "name": {
+  "local": "Trentino"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0754",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0754 — Trentino",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4744"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-trentino.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   11.13003,
+   45.98158
+  ],
+  "bbox": [
+   10.45216,
+   45.67309,
+   11.59977,
+   46.29009
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "carmenere",
+   "chardonnay-blanc",
+   "gewuerztraminer",
+   "kerner",
+   "lagrein",
+   "lambrusco-a-foglia-frastagliata",
+   "manzoni-bianco",
+   "marzemino",
+   "merlot-noir",
+   "moscato-giallo",
+   "mueller-thurgau-weiss",
+   "nosiola",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "rebo",
+   "riesling-weiss",
+   "sauvignon-blanc",
+   "schiava-gentile",
+   "schiava-grigia",
+   "schiava-grossa",
+   "teroldego",
+   "welschriesling",
+   "muscat-a-petits-grains-roses"
+  ],
+  "unresolved": [
+   {
+    "name": "Schiava N",
+    "why": "ambiguous: [10823, 10825]"
+   }
+  ],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Trentino and the province of Trento in a minor share, which are not listed here. Main grapes as the single document lists them.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A0754",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0754_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
+   }
+  ],
+  "spec_names": {
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "carmenere": "Carmenère",
+   "chardonnay-blanc": "Chardonnay",
+   "kerner": "Kerner",
+   "lagrein": "Lagrein",
+   "lambrusco-a-foglia-frastagliata": "Lambrusco A Foglia Frastagliata",
+   "manzoni-bianco": "Manzoni Bianco",
+   "marzemino": "Marzemino",
+   "merlot-noir": "Merlot",
+   "moscato-giallo": "Moscato Giallo",
+   "mueller-thurgau-weiss": "Müller Thurgau",
+   "nosiola": "Nosiola",
+   "pinot-blanc": "Pinot Bianco",
+   "pinot-gris": "Pinot Grigio",
+   "pinot-noir": "Pinot Nero",
+   "rebo": "Rebo",
+   "welschriesling": "Riesling Italico",
+   "riesling-weiss": "Riesling Renano",
+   "sauvignon-blanc": "Sauvignon",
+   "schiava-gentile": "Schiava Gentile",
+   "schiava-grigia": "Schiava Grigia",
+   "schiava-grossa": "Schiava Grossa",
+   "teroldego": "Teroldego",
+   "gewuerztraminer": "Traminer Aromatico",
+   "muscat-a-petits-grains-roses": "MOSCATO ROSA Rs."
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "lambrusco-a-foglia-frastagliata",
+   "chardonnay-blanc",
+   "carmenere",
+   "nosiola",
+   "mueller-thurgau-weiss",
+   "muscat-a-petits-grains-roses",
+   "moscato-giallo",
+   "merlot-noir",
+   "marzemino",
+   "manzoni-bianco",
+   "lagrein",
+   "schiava-grossa",
+   "schiava-grigia",
+   "schiava-gentile",
+   "sauvignon-blanc",
+   "gewuerztraminer",
+   "teroldego",
+   "riesling-weiss",
+   "rebo",
+   "pinot-noir",
+   "pinot-gris",
+   "pinot-blanc"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A0754",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0754_sd0.txt."
+  },
+  "principal_unresolved": [
+   "RIESLING ITALICO B."
+  ],
+  "proportion_rules": {
+   "text": "Articolo 2 Base ampelografica La denominazione di origine controllata “Trentino” nelle tipologie bianco, rosso e kretzer, o rosato è riservata ai vini ottenuti dai seguenti vitigni: Trentino bianco: Chardonnay e/o Pinot bianco minimo 80%; Sauvignon, Müller Thurgau, Manzoni bianco, da soli o congiuntamente, in percentuale non superiore al 20%; Trentino rosso: Cabernet franc e/o Cabernet Sauvignon e/o Carmenère da soli o congiuntamente e Merlot; Trentino kretzer o rosato: Enantio e/o Schiava e/o Teroldego e/o Lagrein, almeno in coppia, presenti ciascuno in misura non superiore al 70%. La denominazione di origine controllata “Trentino” con la specificazione di uno dei seguenti vitigni: a frutto bianco: Chardonnay; Kerner; Manzoni bianco; Moscato giallo; Müller Thurgau; Nosiola; Pinot bianco; Pinot grigio; Riesling italico; Riesling renano; Sauvignon; Traminer aromatico; a frutto rosso: Moscato rosa (localmente detto delle rose); Cabernet; Cabernet franc; Cabernet Sauvignon; Lagrein (rubino o rosato); 3 Marzemino; Merlot; Pinot nero; Rebo; Schiava gentile; Schiava è riservata ai vini ottenuti per almeno l’85% dal corrispondente vitigno; possono concorrere per il restante 15% uve di colore analogo, idonee alla coltivazione nella provincia di Trento con esclusione delle varietà Moscato giallo, Moscato rosa e Traminer aromatico. La denominazione di origine controllata “Trentino” Vino Santo è riservata al vino ottenuto da uve della varietà di vite Nosiola per almeno l’85%; possono concorrere per il restante 15% uve di colore analogo, idonee alla coltivazione nella provincia di Trento ad eccezione del Traminer aromatico e del Moscato giallo. La denominazione di origine controllata “Trentino” con la specificazione di due vitigni, è riservata al vino ottenuto dal taglio di mosti o vini, di colore analogo, delle varietà di vite di seguito elencate: a frutto bianco: Chardonnay; Pinot bianco; Pinot grigio; Sauvignon; a frutto rosso: Cabernet; Cabernet franc; Cabernet Sauvignon; Merlot; Lagrein. Il vino così ottenuto deve derivare integralmente dai due vitigni indicati. La varietà che concorre in misura minore deve rappresentare almeno il 25% del totale e nella designazione e presentazione del prodotto la sua indicazione deve seguire il nome della varietà prevalente. La specificazione “Cabernet” è riservata ai vini ottenuti da uve provenienti dai vitigni Cabernet franc e/o Cabernet Sauvignon e/o Carmenère. La specificazione “Schiava” è riservata ai vini ottenuti da uve provenienti dai vitigni Schiava gentile e/o Schiava grigia e/o Schiava grossa.",
+   "lang": "it"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Liqueur Wine",
+   "Wine",
+   "Wine From Raisined Grapes",
+   "Wine Of Overripe Grapes"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 105.0,
+   "max_yield_kg_ha": 15000.0,
+   "min_planting_density_vines_ha": 3500.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Trentino white Short text description organoleptic characteristics: colour: straw yellow; smell: pleasing, fine; taste: dry, full, harmonious, characteristic. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.50 in grams per litre expressed in tartaric acid Maximum volatile acidity (in mln) Maximum sulphur dioxide (in milligrams per liter): Trentino red Short text description organoleptic characteristics: colour: intense ruby red; smell: pleasant, ethereal; taste: dry, full, harmonious, slightly tannic. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4,00 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): Trentino kretzer or rosato Short text description organoleptic characteristics: colour: pink, light ruby; smell: delicate, pleasing; taste: fresh, soft, harmonious. ...",
+   "original": "Trentino bianco Breve descrizione testuale Caratteristiche organolettiche: colore: giallo paglierino; odore: gradevole, fine; sapore: asciutto, pieno, armonico, caratteristico. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,50 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Trentino rosso Breve descrizione testuale Caratteristiche organolettiche: colore: rosso rubino intenso; odore: gradevole, etereo; sapore: secco, pieno, armonico, lievemente tannico. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,00 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Trentino kretzer o rosato Breve descrizione testuale Caratteristiche organolettiche: colore: rosato, rubino chiaro; odore: delicato, gradevole; sapore: fresco, morbido, armonico. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0754",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0754_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Trentino The millenary cultivation of the vine, documented by numerous archaeological finds, has allowed to define the areas inside the Trentino most popular for viticulture. The area, mainly mountainous and hilly, is characterized by climatic characteristics peculiar to the altitude and exposure of the vineyards. It goes from a sub-Mediterranean climate in the areas near Lake Garda, to a continental-alpine climate in the inner areas of the region. The wines have special and well-recognisable organoleptic characteristics thanks to the marked thermal excursion between the day and the night that precedes the moment of the harvest of the grapes.",
+   "original": "Trentino La millenaria coltivazione della vite, documentata da numerosi ritrovamenti archeologici, ha permesso di definire le aree all’interno del Trentino più vocate alla viticoltura. La zona, prevalentemente montuosa e collinare,presenta caratteristiche climatiche peculiari in relazione alla quota ed all’esposizione dei vigneti. Si va infatti da un clima sub-mediterraneo nelle zone in prossimità del Lago di Garda, ad un clima di tipo continentale-alpino nelle zone più interne della regione. I vini presentano caratteristiche organolettiche particolari e ben riconoscibili grazie alla marcata escursione termica fra il giorno e la notte che precede il momento della raccolta delle uve.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0754",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0754_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Schiava"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "RIESLING ITALICO"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

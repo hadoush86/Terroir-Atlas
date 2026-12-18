@@ -1,0 +1,204 @@
+{
+ "id": "es-cava",
+ "name": {
+  "local": "Cava"
+ },
+ "country": "ES",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-ES-A0735",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the date of the national recognition (Spanish or regional order) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1986-06-13"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-ES-A0735 — Cava",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 10562"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "boundary",
+   "hierarchy",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "quality sparkling wine\n\nA brief textual description of White or Pink CAVA: Clean and bright wines with continuous carbonic gas detachment as a rosary and small bubble. The target will be from pale yellow to straw yellow and pink with different intensities with the exception of violaceae. It's characterized by fruit flavors, slightly acidic, fresh and balanced with a memory of the taste of yeasts integrated into its aromatic part. CAVA \"Gran Reserva\" White or Rosado: Wines balanced with memories of ripe fruit, nuts, toasted, with complex and clear aromas, with nuances proper to long contact with yeasts.\n\nGeneral analytical characteristics Maximum total alcoholic strength (% vol): Minimum actual alcoholic strength (% vol):\n\n10.8\n\nMinimum total diversity:\n\n5 g / l expressed as tartaric acid\n\nMaximum volatile diversity (at 10.8 milliequivalents per liter): Maximum total\n\n160\n\nTECHNICAL EXPEDIENT\n\nsulfurous anhydride (millig per litre):",
+   "original": "Vino espumoso de calidad\n\nBreve descripción textual CAVA Blanco o Rosado: Vinos limpios y brillantes con desprendimiento de gas carbónico continuo en forma de rosario, de burbuja pequeña. El blanco se presentará desde el color amarillo pálido al amarillo paja; el rosado, de intensidades diversas, exceptuando las violáceas; se caracteriza por aromas frutales, ligeramente ácidos, frescos y equilibrados, con recuerdo al gusto de levaduras integrado en su parte aromática. CAVA \"Gran Reserva\" Blanco o Rosado: Vinos equilibrados, con recuerdos a fruta madura, frutos secos, tostados, con aromas complejos y limpios, con matices propios del prolongado contacto con las levaduras.\n\nCaracterísticas analíticas generales Grado alcohólico volumétrico total máximo (en % vol): Grado alcohólico volumétrico adquirido mínimo (en % vol):\n\n10,8\n\nAcidez total mínima:\n\n5 en gramos por litro expresado en ácido tartárico\n\nAcidez volátil máxima (en 10,8 miliequivalentes por litro): Contenido máximo total\n\n160\n\nEXPEDIENTE TÉCNICO\n\nde anhídrido sulfuroso (en miligramos por litro):",
+   "lang": "es",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-ES-A0735",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-ES-A0735_sd0.txt. Machine translation (Argos Translate, offline) of the official Spanish text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "A brief description The soils with the climate of the late summer and fall, relatively soft and dry, facilitate a gradual maturation of the different authorized varieties, to achieve good basic wines with moderate alcoholic gain, high acidity, low pH and good health (low level of gluonic acid). The production and production of the products with tertiary flavors and the proper production of bubbles have been established with a high level of production and have been put up for this purpose.",
+   "original": "Breve descripción Los suelos junto con el clima de los finales de verano y otoño, relativamente suaves y secos, facilitan una maduración escalonada de las distintas variedades autorizadas, para conseguir buenos vinos base con graduación alcohólica moderada, alta acidez, bajo PH y buena sanidad (bajo nivel de ácido glucónico). En la riqueza del producto en aromas terciarios y el adecuado desprendimiento de burbujas es determinante el proceso de elaboración en bodegas acondicionadas a tal efecto, lo cual permite un lento desarrollo de la segunda fermentación y de la crianza del vino espumoso.",
+   "lang": "es",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-ES-A0735",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-ES-A0735_sd0.txt. Machine translation (Argos Translate, offline) of the official Spanish text; the original is shown alongside."
+    }
+   ]
+  }
+ },
+ "grapes": {
+  "permitted": [
+   "alarije",
+   "chardonnay-blanc",
+   "garnacha-tinta",
+   "monastrell",
+   "parellada",
+   "pinot-noir",
+   "trepat",
+   "viura",
+   "xarello"
+  ],
+  "unresolved": [],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-ES-A0735",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Downloaded from https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/31005; text saved as pipeline/raw/specs/PDO-ES-A0735_sd0.txt."
+   }
+  ],
+  "spec_names": {
+   "alarije": "Alarije",
+   "chardonnay-blanc": "Chardonnay",
+   "garnacha-tinta": "Garnacha Tinta",
+   "viura": "Macabeo",
+   "monastrell": "Monastrell",
+   "parellada": "Parellada",
+   "pinot-noir": "Pinot Noir",
+   "trepat": "Trepat",
+   "xarello": "Xarello"
+  },
+  "principal": [
+   "xarello",
+   "trepat",
+   "pinot-noir",
+   "parellada",
+   "viura",
+   "garnacha-tinta",
+   "chardonnay-blanc"
+  ],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits."
+ },
+ "styles": {
+  "eu_categories": [
+   "Quality Sparkling Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 80.0,
+   "max_yield_kg_ha": 12000.0,
+   "min_planting_density_vines_ha": 1500.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   1.49947,
+   41.35486
+  ],
+  "bbox": [
+   0.60333,
+   41.13478,
+   2.82211,
+   41.82806
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://query.wikidata.org/",
+    "title": "Wikidata: coordinates of Spanish municipalities",
+    "publisher": "Wikidata (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "secondary",
+    "note": "Saved as pipeline/raw/es_wikidata/es_muni.json, es_muni_regional.json and es_ine.json"
+   }
+  ],
+  "boundary_note": "Centre of the main cluster of the 124 municipalities placed from the product specification's list (4 names could not be placed). This is a marker, not the boundary."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Wine colour",
+    "names": [
+     "Cava Gran Reserva"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1986-06-13; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

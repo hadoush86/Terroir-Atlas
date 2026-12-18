@@ -1,0 +1,81 @@
+{
+ "id": "jp-shan-li",
+ "name": {
+  "local": "山梨",
+  "alt": [
+   "Yamanashi"
+  ]
+ },
+ "country": "JP",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "As protected in the UK GI register",
+  "level": "PGI",
+  "eu_type": null,
+  "register_id": "UK shan-li-slash-yamanashi",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The national creation date is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "status_note": "UK registration 2021-01-01"
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.gov.uk/protected-food-drink-names/shan-li-slash-yamanashi",
+   "title": "UK GI register: 山梨 / Yamanashi",
+   "publisher": "DEFRA, UK geographical indications register (GOV.UK)",
+   "accessed": "2026-12-11",
+   "tier": "official",
+   "note": "Protected in the UK (includes third-country GIs protected under trade agreements); the country's own national register is the primary reference."
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national register cross-check",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "This name is listed here from the UK register of protected names, which records the name only, without grape rules."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   138.6,
+   35.61667
+  ],
+  "bbox": [
+   138.35,
+   35.36667,
+   138.85,
+   35.86667
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/1848649",
+    "title": "Yamanashi (ADM1)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (Yamanashi, ADM1); position approximate, no defined boundary in the data."
+ }
+}

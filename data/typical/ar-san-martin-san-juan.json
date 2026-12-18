@@ -1,0 +1,89 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "department",
+  "names": [
+   "San Martín"
+  ],
+  "label": "the department of San Martín"
+ },
+ "year": 2025,
+ "total_ha": 2433,
+ "grapes": [
+  {
+   "name": "Cereza",
+   "colour": "pink",
+   "pct": 31.5,
+   "ha": 766,
+   "id": "cereza"
+  },
+  {
+   "name": "Malbec",
+   "colour": "red",
+   "pct": 8.9,
+   "ha": 215,
+   "id": "cot"
+  },
+  {
+   "name": "Pedro Gimenez",
+   "colour": "white",
+   "pct": 7.0,
+   "ha": 171,
+   "id": "pedro-gimenez"
+  },
+  {
+   "name": "Syrah",
+   "colour": "red",
+   "pct": 6.6,
+   "ha": 160,
+   "id": "syrah"
+  },
+  {
+   "name": "Torrontes Sanjuanino",
+   "colour": "white",
+   "pct": 6.1,
+   "ha": 148,
+   "id": "torrontes-sanjuanino"
+  },
+  {
+   "name": "Torrontes Riojano",
+   "colour": "white",
+   "pct": 5.4,
+   "ha": 131,
+   "id": "torrontes-riojano"
+  },
+  {
+   "name": "Bonarda",
+   "colour": "red",
+   "pct": 5.4,
+   "ha": 130,
+   "id": "corbeau"
+  },
+  {
+   "name": "Chardonnay",
+   "colour": "white",
+   "pct": 4.3,
+   "ha": 105,
+   "id": "chardonnay-blanc"
+  }
+ ],
+ "other_pct": 24.8,
+ "colours": {
+  "white": 34.9,
+  "pink": 34.2,
+  "red": 31.0
+ },
+ "note": "Share of vineyard area by variety in the department of San Martín, as registered with INV in 2025 (vines in production). What is planted, not a rule. Includes grapes grown for everyday and bulk wine, such as Cereza and Criolla. Shares are of the varieties the atlas identifies as wine grapes; the other 30% of the registered vineyard area (mostly table and raisin grapes, or varieties not identified) is left out.",
+ "sources": [
+  {
+   "url": "https://datos.magyp.gob.ar/dataset/superficie-implantada-con-vinedos-republica-argentina",
+   "title": "Superficie con viñedos 2025 (vineyard area by variety, department and locality)",
+   "publisher": "Instituto Nacional de Vitivinicultura (INV), Argentina",
+   "licence": "CC BY 4.0",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  }
+ ],
+ "id": "ar-san-martin-san-juan"
+}

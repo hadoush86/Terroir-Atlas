@@ -1,0 +1,219 @@
+{
+ "id": "it-montescudaio",
+ "name": {
+  "local": "Montescudaio"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A1437",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1982-12-31",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A1437 — Montescudaio",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6528"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-montescudaio.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   10.65218,
+   43.37529
+  ],
+  "bbox": [
+   10.48178,
+   43.23316,
+   10.80691,
+   43.51754
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "merlot-noir",
+   "sangiovese",
+   "sauvignon-blanc",
+   "trebbiano-toscano",
+   "vermentino"
+  ],
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Toscana in a minor share, which are not listed here. Main grapes as the single document lists them.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A1437",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1437_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
+   }
+  ],
+  "spec_names": {
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "merlot-noir": "Merlot",
+   "sangiovese": "Prugnolo Gentile",
+   "sauvignon-blanc": "Sauvignon",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "vermentino": "Vermentino"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "vermentino",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "chardonnay-blanc",
+   "merlot-noir",
+   "sauvignon-blanc",
+   "sangiovese",
+   "trebbiano-toscano"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A1437",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1437_sd0.txt."
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 (Base ampelografica) 2.1 ni a denominazione di origine controllata “Montescudaio” devono essere ottenuti dalle uve pro- dotte dai vigneti, aventi nell’ambito aziendale, la seguente composizione ampelografica: “Montescudaio” rosso Sangiovese minimo 50%. 1 Altri vitigni a bacca rossa, idonei alla coltivazione nell’ambito della Regione Toscana, da soli o congiuntamente nella misura massima del 50%. I vini a denominazione di origine controllata “Montescudaio” con la specificazione dei vitigni Ca- bernet franc, Cabernet sauvignon, Merlot e Sangiovese devono essere ottenuti con uve provenienti dai corrispondenti vitigni per almeno l’85%. Possono concorrere alla produzione di detti vini altri vitigni a bacca rossa, idonei alla coltivazione nell’ambito della Regione Toscana, nella misura massima del 15%. “Montescudaio” bianco e “Montescudaio” Vin Santo Trebbiano toscano minimo: 50%. Altri vitigni a bacca bianca, idonei alla coltivazione nell’ambito della Regione Toscana, da soli o congiuntamente nella misura massima del 50%. I vini a denominazione di origine controllata “Montescudaio” con la specificazione dei vitigni Chardonnay, Sauvignon e Vermentino devono essere ottenuti con uve provenienti dai corrispon- denti vitigni per almeno l’85%.. Possono concorrere alla produzione di detti vini altri vitigni a bacca bianca, idonei alla coltivazione nell’ambito della Regione Toscana, nella misura massima del 15%. 2.2 Si riportano nell'allegato n. 1 i vitigni complementari che possono concorrere alla produzione dei vini sopra indicati, iscritti nel Registro nazionale delle varietà di vite per uve da vino approvato con D.M. 7 maggio 2004 (pubblicato sulla G.U. n. 242 del 14 ottobre 2004), e successivi aggiorna- menti.",
+   "lang": "it"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 77.0,
+   "max_yield_kg_ha": 11000.0,
+   "min_planting_density_vines_ha": 3500.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "White Montescudaio, also Chardonnay, Sauvignon, Vermentino, Vin Santo and Vin Santo Riserva Short text description Color: straw yellow more or less intense and from gilded to amber intense for Vin Santo Odore: fine, fruity, wide, characteristic, intense and ethereal and characteristic for Vin Santo Sapore: dry, witty and for Vin Santo dry, warm, harmonious, velvety. Total minimum volume alcoholic strength (% vol):11,00 in white, also monovitigno 16,00 in Vin Santo; Minimum total acidity (g/l):4.50 Maximum volatile acid (meq/l): 18,00 in white also monovitamin 30,00 in Vin Santo; Minimum non-reducer extract (g/l): 16,00 in white also monovitigno 22,00 in Vin Santo. General analytical characteristics Total maximum alcoholic strength (in % vol): Actual minimum alcoholic strength (in % effective minimum (in % vol): Minimum total acidity: 4,50 in grams per liter expressed in tartaric acid Maximum volatile acid 30,00 (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): Red Montescudaio, also Caberner Franc, Cabernet Souvignon, Merlot, Sangiovese. ...",
+   "original": "Montescudaio bianco, anche Chardonnay, Sauvignon, Vermentino, Vin Santo e Vin Santo Riserva Breve descrizione testuale Colore: giallo paglierino più o meno intenso e dal dorato all’ambrato intenso per il Vin Santo Odore:fine, fruttato, ampio, caratteristico, intenso ed etereo e caratteristico per il Vin Santo Sapore: asciutto sapido arminico e per il Vin Santo secco, caldo, armonico, vellutato e più rotodo l’amabile. Titolo alcolometrico volumico totale minimo (% vol):11,00 nel bianco, anche monovitigno 16,00 nel Vin Santo; Acidità totale minima (g/l):4,50 Acidità volatile massima (meq/l): 18,00 nel bianco anche monovitigno 30,00 nel Vin Santo; Estratto non riduttore minimo (g/l): 16,00 nel bianco anche monovitigno 22,00 nel Vin Santo. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % effettivo minimo (in % vol): Acidità totale minima: 4,50 in grammi per litro espresso in acido tartarico Acidità volatile massima 30,00 (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Montescudaio rosso, anche Caberner Franc, Cabernet Souvignon, Merlot, Sangiovese. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1437",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1437_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Montescudaio The relationship between territory and viticulture has a millenary tradition. In fact, the presence of the vine dates back with certainty to the Etruscan era, as evidenced by the discovery of the \"cinerary of Montescudaio\" (VII century BC) which depicts a funeral banquet with a large \"cratere\" vase in which wine was mixed with water, according to Greek use. But history also ensures that, in 1092, Gherardo della Gherardesca donates to the monastery, founded by him, a church, vineyards and other goods, reserve the right to elect the Higher Mother. Over the centuries and until now viticulture has maintained the role of the main culture and reference for the growth of the denomination.",
+   "original": "Montescudaio Il rapporto tra territorio e viticoltura ha una tradizione millenaria. Infatti, la presenza della vite risale con certezza all'era etrusca, come dimostra il ritrovamento del \"cinerario dì Montescudaio\" (VII sec. a.C.) che raffigura un banchetto funebre con un grande vaso \"cratere\" nel quale veniva mescolato il vino con l’acqua, secondo l'uso greco. Ma la storia accerta anche che, nel 1092, Gherardo della Gherardesca dona al monastero, da lui stesso fondato, una chiesa, vigneti ed altri beni, riservandosi il diritto di eleggere la Madre Superiore. Nei secoli e fino ad oggi la viticoltura ha mantenuto il ruolo della coltura principale e di riferimento per la crescita della denominazione.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1437",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1437_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1982-12-31; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

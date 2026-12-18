@@ -1,0 +1,242 @@
+{
+ "id": "es-ribeira-sacra",
+ "name": {
+  "local": "Ribeira Sacra"
+ },
+ "country": "ES",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-ES-A1128",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the date of the national recognition (Spanish or regional order) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-14"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-ES-A1128 — Ribeira Sacra",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6870"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "boundary",
+   "hierarchy",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Wines and Wines: Ribeira Sacra Summun Tinto and Ribeira Sacra Rojo\n\nA short textual description -Visual phase: mature cherry color, medium-high, clear and bright. -olfactory phase: fruit flavors with mineral and vegetable notes. -Fancy phase: soft entrance to mouth, that reminds us of aromas, with flavour of ripe and mineral fruits, with a light acidity and with an end of mouth with light sweet tannins.\n\nGeneral analytical characteristics Maximum total alcoholic strength (% vol): Minimum actual alcoholic strength (% vol):\n\n4.5 g / l expressed as tartaric acid Maximum volatile acid (at 0.7 milliequivalents per litre):\n\nMinimum total diversity:\n\nTECHNICAL FUNCH\n\nMaximum total 120 sulfurous anhydride (milligrams per liter): VINO -Ribeira Sacra Summum\n\nA brief textual description -Visual phase: yellow color ranging from a straw to a greenish, to a golden, clear and bright. -olfactory phase: fruit flavors, tropical notes, fresh grass and acidity notes. -Taste phase: soft and elegant entrance, thin in mouth, that reminds us of all its aromas....",
+   "original": "VINO -Vinos Tintos: Ribeira Sacra Súmmun Tinto y Ribeira Sacra tinto\n\nBreve descripción textual -Fase visual: color cereza madura, capa media-alta, limpio y brillante. -Fase olfativa: aromas de fruta con notas minerales y vegetales. -Fase gustativa: suave entrada en boca, que nos recuerda los aromas, con sabor a frutas maduras, minerales, con una ligera acidez y con un final de boca con ligeros taninos dulces.\n\nCaracterísticas analíticas generales Grado alcohólico volumétrico total máximo (en % vol): Grado alcohólico volumétrico adquirido mínimo (en % vol):\n\n4,5 en gramos por litro expresado en ácido tartárico Acidez volátil máxima (en 0,7 miliequivalentes por litro):\n\nAcidez total mínima:\n\nFICHA TÉCNICA\n\nContenido máximo total 120 de anhídrido sulfuroso (en miligramos por litro): VINO -Ribeira Sacra Súmmum blanco\n\nBreve descripción textual -Fase visual: color amarillo que va desde el pajizo al verdoso, hasta el dorado, limpio y brillante. -Fase olfativa: aromas de frutas, notas tropicales, hierba fresca y notas de acidez. -Fase gustativa: suave y elegante entrada, fina en boca, que nos recuerda todos sus aromas. …",
+   "lang": "es",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-ES-A1128",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-ES-A1128_sd0.txt. Machine translation (Argos Translate, offline) of the official Spanish text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "The main sign of identity of these wines is their viticulture (called \"heroic viticulture\"), which develops on banners in steep slopes, shaping an impressive anthropolized landscape. The orography determines the existence of a multitude of micromolecules, and so the selection of altitude and direction is decisive in proper maturation. Also, the grapes used are mainly from autochthonous varieties, select throughout centuries by producers and adapted to the climate and soil of the area. They are mainly dyes, with the Mencia variety leading to cherry-coloured wines with balanced and fruity acidity.",
+   "original": "La principal seña de identidad de estos vinos es su viticultura (denominada \"viticultura heroica\"), que se desarrolla sobre bancales en escarpadas laderas, conformando un impresionante paisaje antropizado. La orografía determina la existencia de multitud de microclimas, por lo que la selección de la altitud y la orientación es determinante en la adecuada maduración. Además, las uvas utilizadas son principalmente de variedades autóctonas, seleccionadas a lo largo de los siglos por los vitivinicultores y adaptadas al clima y suelo de la zona. Se elaboran principalmente tintos, en los que la variedad Mencía es la protagonista, dando lugar a vinos color cereza con acidez equilibrada y afrutados.",
+   "lang": "es",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-ES-A1128",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-ES-A1128_sd0.txt. Machine translation (Argos Translate, offline) of the official Spanish text; the original is shown alongside."
+    }
+   ]
+  }
+ },
+ "grapes": {
+  "permitted": [
+   "albarin-blanco",
+   "alicante-henri-bouschet",
+   "alvarelhao",
+   "alvarinho",
+   "amaral",
+   "caino-blanco",
+   "godello",
+   "gran-negro",
+   "loureiro-blanco",
+   "mencia",
+   "mouraton",
+   "tempranillo-tinto",
+   "trajadura",
+   "trousseau-noir",
+   "vinhao",
+   "siria"
+  ],
+  "unresolved": [
+   {
+    "name": "Caiño Longo N",
+    "why": "not found in VIVC"
+   },
+   {
+    "name": "Caíño Tinto N",
+    "why": "ambiguous: [818, 1564]"
+   },
+   {
+    "name": "Torrontés B",
+    "why": "ambiguous: [213, 715, 1568, 4100, 5335]"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-ES-A1128",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Downloaded from https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/29166; text saved as pipeline/raw/specs/PDO-ES-A1128_sd0.txt."
+   }
+  ],
+  "spec_names": {
+   "alvarinho": "Albariño",
+   "albarin-blanco": "Albarín Blanco",
+   "alvarelhao": "Brancellao",
+   "caino-blanco": "Caiño Blanco",
+   "amaral": "Caiño Bravo",
+   "alicante-henri-bouschet": "Garnacha Tintoréra",
+   "godello": "Godello",
+   "gran-negro": "Gran Negro",
+   "mouraton": "Juan García",
+   "loureiro-blanco": "Loureira",
+   "mencia": "Mencía",
+   "trousseau-noir": "Merenzao",
+   "vinhao": "Sousón",
+   "tempranillo-tinto": "Tempranillo",
+   "trajadura": "Treixadura",
+   "siria": "Doña Blanca B"
+  },
+  "principal": [
+   "mencia"
+  ],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits."
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 82.8,
+   "max_yield_kg_ha": 12000.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -7.53046,
+   42.48145
+  ],
+  "bbox": [
+   -7.83554,
+   42.28033,
+   -7.20488,
+   42.83722
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://query.wikidata.org/",
+    "title": "Wikidata: coordinates of Spanish municipalities",
+    "publisher": "Wikidata (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "secondary",
+    "note": "Saved as pipeline/raw/es_wikidata/es_muni.json, es_muni_regional.json and es_ine.json"
+   }
+  ],
+  "boundary_note": "Centre of the main cluster of the 19 municipalities placed from the product specification's list (1 names could not be placed). This is a marker, not the boundary."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Caiño Longo"
+    ],
+    "why": "VIVC, the international variety catalogue, has no variety by this name."
+   },
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Caíño Tinto",
+     "Torrontés"
+    ],
+    "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-14; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [
+   {
+    "what": "Grapes named for a wine but missing from the permitted list",
+    "names": [
+     "Ribeira Sacra tinto: Caíño Tinto",
+     "Ribeira Sacra Súmmum tinto: Caíño Tinto",
+     "Ribeira Sacra Súmmum barrica tinto: Caíño Tinto"
+    ],
+    "why": "The wine's own rules name them, but the area's permitted list comes from another copy of the rules; one of the two is probably older."
+   }
+  ],
+  "checked": "2026-12-15"
+ }
+}

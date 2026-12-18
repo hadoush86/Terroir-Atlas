@@ -1,0 +1,146 @@
+{
+ "id": "us-temecula-valley",
+ "name": {
+  "local": "Temecula Valley",
+  "en": "Temecula Valley"
+ },
+ "country": "US",
+ "parent": "us-south-coast",
+ "children": [],
+ "classification": {
+  "scheme": "United States: American Viticultural Areas (27 CFR part 9)",
+  "level": "AVA",
+  "eu_type": null,
+  "register_id": "27 CFR § 9.50",
+  "status": "registered",
+  "year_created": {
+   "value": 1984,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    },
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.50",
+     "title": "27 CFR § 9.50 Temecula Valley",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    }
+   ],
+   "note": "The AVA took effect on 1984-11-23."
+  },
+  "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+  "us_states": [
+   "CA"
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+   "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+   "accessed": "2026-12-13",
+   "tier": "scholarly",
+   "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+  },
+  {
+   "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.50",
+   "title": "27 CFR § 9.50 Temecula Valley",
+   "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/us/us-temecula-valley.geojson",
+  "boundary_source_tier": "scholarly",
+  "approx": false,
+  "resolution": "register_polygon",
+  "centroid": [
+   -117.18617,
+   33.51526
+  ],
+  "bbox": [
+   -117.3708,
+   33.44354,
+   -116.9721,
+   33.60664
+  ],
+  "sources": [
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly",
+    "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+   }
+  ],
+  "boundary_note": "Digitised by UC Davis from the boundary description in 27 CFR part 9. TTB's description and the USGS maps it names are the legal boundary."
+ },
+ "grapes": {
+  "permitted": [],
+  "unresolved": [],
+  "note": "An AVA sets no list of grape varieties. A wine labelled with the AVA's name must have at least 85% of its grapes grown inside the AVA, and must be fully finished in the State, or one of the States, where the AVA lies (27 CFR 4.25(e)(3)).",
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Electronic Code of Federal Regulations",
+    "accessed": "2026-12-13",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "boundary": {
+   "text": "The Temecula Valley viticultural area is located in Riverside County, California. The boundary is as follows:\n\n(1) The beginning point is the northernmost point of the Santa Rosa Land Grant where the Santa Rosa Land Grant boundary intersects the easternmost point of the Cleveland National Forest boundary.\n\n(2) The boundary follows the Cleveland National Forest boundary southwesterly to the point where it converges with the Riverside County-San Diego County line.\n\n(3) The boundary follows the Riverside County-San Diego County line southwesterly, then southeasterly to the point where the Riverside County-San Diego County line diverges southward and the Santa Rosa Land Grant boundary continues southeasterly.\n\n(4) The boundary follows the Santa Rosa Land Grant boundary southeasterly, then northeasterly, to its intersection with the Temecula Land Grant boundary.\n\n(5) The boundary follows the Temecula Land Grant boundary southeasterly, then northeasterly, to its intersection with the Little Temecula Land Grant boundary.\n\n(6) The boundary follows the Little Temecula Land Grant boundary southeasterly to its intersection with the boundary of that portion of the Pechanga Indian Reservation which, until 1907, was Lot “E” of the Little Temecula Land Grant.\n\n(7) The boundary follows the Pechanga Indian Reservation boundary southeasterly, then northeasterly (including that portion of the Penchanga Indian Reservation in the approved viticultural area) to the point at which it rejoins the Little Temecula Land Grant boundary.\n\n(8) The boundary follows the Little Temecula Land Grant boundary northeasterly to its intersection with the Pauba Land Grant boundary.\n\n(9) The boundary follows the Pauba Land Grant boundary southeasterly, then northeasterly, to the north-south section line dividing Section 23 from Section 24 in Township 8 South, Range 2 West.\n\n(10) The boundary follows this section line south to the 1500-foot contour line.\n\n(11) The boundary follows the 1500-foot contour line easterly to the range line dividing Range 2 West from Range 1 West.\n\n(12) The boundary follows this range line north, across California State Highway 71/79, to the 1400-foot contour line of Oak Mountain.\n\n(13) The boundary follows the 1400-foot contour line around Oak Mountain to its intersection with the 117°00′ West longitude meridian.\n\n(14) The boundary follows the 117°00′ West longitude meridian north to its intersection with the Pauba Land Grant boundary.\n\n(15) The boundary follows the Pauba Land Grant boundary northwesterly, then west, then south, then west, to Warren Road (which coincides with the range line dividing Range 1 West from Range 2 West).\n\n(16) The boundary follows Warren Road north to an unnamed east-west, light-duty, hard or improved surface road (which coincides with the section line dividing Section 12 from Section 13 in Township 7 South, Range 2 West).\n\n(17) The boundary follows this road west to the north-south section line dividing Section 13 from Section 14 in Township 7 South, Range 2 West.\n\n(18) The boundary follows this section line south to its intersection with Buck Road (which coincides with the east-west section line on the southern edge of Section 14 in Township 7 South, Range 2 West).\n\n(19) The boundary follows Buck Road west to the point where it diverges northwesterly from the section line on the southern edge of Section 14 in Township 7 South, Range 2 West.\n\n(20) The boundary follows this section line west, along the southern edges of Sections 14, 15, 16, 17, and 18 in Township 7 South, Range 2 West, to Tucalota Creek.\n\n(21) The boundary follows Tucalota Creek southerly to Santa Gertrudis Creek.\n\n(22) The boundary follows Santa Gertrudis Creek southwesterly to Murrieta Creek.\n\n(23) The boundary proceeds northwesterly along the westernmost branches of Murrieta Creek to its intersection with Hayes Avenue, northwest of Murrieta, California.\n\n(24) The boundary follows Hayes Avenue northwesterly, approximately 4,000 feet, to its terminus at an unnamed, unimproved, fair or dry weather road.\n\n(25) The boundary follows this road southwesterly to Murrieta Creek.\n\n(26) The boundary proceeds northwesterly along the westernmost branches of Murrieta Creek to its intersection with Orange Street in Wildomar, California.\n\n(27) From the intersection of Murrieta Creek and Orange Street in Wildomar, California, the boundary proceeds in a straight line to the beginning point.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.50",
+     "title": "27 CFR § 9.50 Temecula Valley",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    },
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "An American Viticultural Area (AVA) certifies only where the grapes were grown; federal rules set no grape list for it."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

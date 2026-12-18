@@ -1,0 +1,883 @@
+{
+ "id": "welschriesling",
+ "prime_name": "WELSCHRIESLING",
+ "display_name": "Welschriesling",
+ "vivc": 13217,
+ "wikidata": "Q644796",
+ "berry_colour": "blanc",
+ "utilization": "WINE GRAPE",
+ "species": "VITIS VINIFERA LINNÉ SUBSP. SATIVA (DE CANDOLLE) HEGI",
+ "species_class": "vinifera",
+ "piwi": null,
+ "synonyms": [
+  {
+   "name": "AMINEA GEMELA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BIELA SLADKA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BIELA SLADKA GRASICA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BIELA SLADKA GRASSICA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BIELASLADKA GRASICA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BORBA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "BORBA BLANCA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "GLASICA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "GRASEVINA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "GRASEVINA BIJELA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "GRASEVINA ITALIJANSKA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "GRASEVINA TALIJANSKA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "GRASHEVINA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "GRASICA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "ITAL. RIESLING",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "ITALIA RIESLING",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "ITALIAN RIESLING",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "ITALIAN RIESLLING G.K.1",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "ITALIANSKI RIZLING",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "ITALIANSKII RIZLING",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "ITALIANSKY RIZLING",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "ITALIENISCHER RIESLING",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "ITALIJANSKI RIZLING",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "ITALIYA RISLINQI",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "ITALSKY RYZLINK",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "ITALY'S RISLING",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "KLEIN RIESLER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "KLEIN RIESLING",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "LASKI RIESLING",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "LASKI RIZLING",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "LASKIRIZLING",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MESLIER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "MESLIER DE CHAMPAGNE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "NEMES OLASZ RIZLING",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "OLAIZ RIESLING",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "OLASRIESLING",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "OLASRIZLING",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "OLASZ",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "OLASZ RIESLING",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "OLASZ RISLING",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "OLASZ RIZLING",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "OLASZ RIZLING G.K.1",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "OLASZ RIZLINGI",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "OLASZ SZOELOE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "OLASZRIESLING",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "OLASZRIZLING",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PETIT RIESLING",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "PETRACINE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "RAKUSKY RIZLING",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "RIESLER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "RIESLI",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "RIESLING",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "RIESLING BLANC",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "RIESLING DE ITALIA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "RIESLING ITALIAN",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "RIESLING ITALICO",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "RIESLING ITALIEN",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "RIESLING ITALIEN BLANC",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "RIESLING ITALIEN WHITE",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "RIESLING LASKI",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "RIESLING OLASZ",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "RIESLING VLACHSKY",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "RISLI",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "RISLING ITALIANSKII",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "RISLING ITALJANSKIJ",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "RISLING ITALYANSKII",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "RISLING ITALYANSKIJ",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "RISLING VLASHSKII",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "RISMI",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "RIZLING",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "RIZLING ITALIEN",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "RIZLING ITALIEN BLANC",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "RIZLING ITALIJANSKI",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "RIZLING ITALJANSKIJ",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "RIZLING LASKI",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "RIZLING TALIANSKY",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "RIZLING TALIJANSKI",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "RIZLING VLASSKY",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "RYZLING VLASSKY",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "RYZLINK",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "RYZLINK VLASSKY",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "SZPIRIAN FEHER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TALIJANSKA GRASEVINA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TALIJANSKI RIZLING",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TALJANSKA GRASEVINA",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "TALJANSKY RYZLINK",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "VLASAK",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "WAELESCHRIESLING WEISSER",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "WAELSCHRIESLING",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "WEISSER RIESLING",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "WEISSER WAELSCHRIESLING",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  },
+  {
+   "name": "WEISSER WAELSCHRIESSLING",
+   "source": "vivc",
+   "search": true,
+   "curated_note": "uncurated VIVC synonym"
+  }
+ ],
+ "origin": {
+  "country": "ITALY",
+  "parents": [
+   "COCCALONA NERA"
+  ],
+  "pedigree_confirmed_by_markers": true,
+  "pedigree_as_given": null,
+  "breeder": null,
+  "year_crossed": null,
+  "sources": [
+   {
+    "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=13217",
+    "title": "VIVC passport 13217 — WELSCHRIESLING",
+    "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+    "accessed": "2026-12-10",
+    "tier": "scholarly"
+   }
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://www.vivc.de/index.php?r=passport%2Fview&id=13217",
+   "title": "VIVC passport 13217 — WELSCHRIESLING",
+   "publisher": "Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof",
+   "accessed": "2026-12-10",
+   "tier": "scholarly"
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q644796",
+   "title": "Wikidata item (candidate list, display label)",
+   "publisher": "Wikidata",
+   "accessed": "2026-12-10",
+   "tier": "secondary"
+  }
+ ],
+ "regions": [
+  "at-bergland",
+  "at-burgenland",
+  "at-carnuntum",
+  "at-karnten",
+  "at-neusiedlersee",
+  "at-niederosterreich",
+  "at-oberosterreich",
+  "at-salzburg",
+  "at-steiermark",
+  "at-steirerland",
+  "at-sudsteiermark",
+  "at-tirol",
+  "at-vorarlberg",
+  "at-vulkanland-steiermark",
+  "at-wachau",
+  "at-wagram",
+  "at-weinland",
+  "at-weststeiermark",
+  "at-wien",
+  "br-altos-de-pinto-bandeira",
+  "br-altos-montes",
+  "br-campanha-gaucha",
+  "br-monte-belo",
+  "br-pinto-bandeira",
+  "br-vale-dos-vinhedos",
+  "br-vale-dos-vinhedos-ip",
+  "cn-helanshan-dong-lu-pu-tao-jiu",
+  "cn-yantai-pu-tao-jiu",
+  "cy-krasochoria-lemesou",
+  "cy-krasochoria-lemesou-laona",
+  "cy-laona-akama",
+  "cy-larnaka",
+  "cy-lefkosia",
+  "cy-lemesos",
+  "cy-pafos",
+  "cy-pitsilia",
+  "cy-vouni-panagias-ampelitis",
+  "cz-cechy",
+  "cz-ceske",
+  "cz-litomericka",
+  "cz-melnicka",
+  "cz-mikulovska",
+  "cz-morava",
+  "cz-moravske",
+  "cz-novosedelske-slamove-vino",
+  "cz-slovacka",
+  "cz-sobes",
+  "cz-velkopavlovicka",
+  "cz-znojemska",
+  "de-hessische-bergstrasse",
+  "de-landwein-rhein",
+  "de-rheingau",
+  "de-rheingauer-landwein",
+  "de-starkenburger-landwein",
+  "es-ribera-del-guadiana",
+  "hr-dalmatinska-zagora",
+  "hr-hrvatsko-podunavlje",
+  "hr-istocna-kontinentalna-hrvatska",
+  "hr-moslavina",
+  "hr-plesivica",
+  "hr-pokuplje",
+  "hr-prigorje-bilogora",
+  "hr-primorska-hrvatska",
+  "hr-slavonija",
+  "hr-srednja-i-juzna-dalmacija",
+  "hr-zagorje-medimurje",
+  "hr-zapadna-kontinentalna-hrvatska",
+  "hu-badacsony",
+  "hu-balaton",
+  "hu-balaton-felvidek",
+  "hu-balatonboglar",
+  "hu-balatonfured-csopak",
+  "hu-balatonmelleki",
+  "hu-bukk",
+  "hu-csongrad",
+  "hu-csopak",
+  "hu-debroi-harslevelu",
+  "hu-duna",
+  "hu-duna-tisza-kozi",
+  "hu-dunantuli",
+  "hu-eger",
+  "hu-etyek-buda",
+  "hu-felso-magyarorszag",
+  "hu-hajos-baja",
+  "hu-kali",
+  "hu-kunsag",
+  "hu-matra",
+  "hu-monor",
+  "hu-mor",
+  "hu-nagy-somlo",
+  "hu-neszmely",
+  "hu-pannon",
+  "hu-pannonhalma",
+  "hu-pecs",
+  "hu-somloi",
+  "hu-szekszard",
+  "hu-tolna",
+  "hu-villany",
+  "hu-zala",
+  "hu-zemplen",
+  "it-abruzzo",
+  "it-allerona",
+  "it-alpi-retiche",
+  "it-alta-valle-della-greve",
+  "it-alto-adige",
+  "it-alto-livenza",
+  "it-alto-mincio",
+  "it-arghilla",
+  "it-barbagia",
+  "it-benaco-bresciano",
+  "it-bettona",
+  "it-bianco-di-pitigliano",
+  "it-calabria",
+  "it-campania",
+  "it-cannara",
+  "it-civitella-d-agliano",
+  "it-colli-bolognesi",
+  "it-colli-cimini",
+  "it-colli-del-limbara",
+  "it-colli-del-trasimeno",
+  "it-colli-di-conegliano",
+  "it-colli-martani",
+  "it-colli-pesaresi",
+  "it-colli-tortonesi",
+  "it-colli-trevigiani",
+  "it-collina-del-milanese",
+  "it-collio-goriziano",
+  "it-conselvano",
+  "it-costa-toscana",
+  "it-costa-viola",
+  "it-custoza",
+  "it-daunia",
+  "it-dell-emilia",
+  "it-forli",
+  "it-friuli",
+  "it-friuli-colli-orientali",
+  "it-friuli-isonzo",
+  "it-frusinate",
+  "it-garda",
+  "it-isola-dei-nuraghi",
+  "it-lamezia",
+  "it-langhe",
+  "it-lazio",
+  "it-lipuda",
+  "it-locride",
+  "it-marca-trevigiana",
+  "it-marche",
+  "it-marmilla",
+  "it-merlara",
+  "it-mitterberg",
+  "it-murgia",
+  "it-narni",
+  "it-nurra",
+  "it-ogliastra",
+  "it-oltrepo-pavese",
+  "it-osco",
+  "it-parteolla",
+  "it-piemonte",
+  "it-planargia",
+  "it-provincia-di-mantova",
+  "it-provincia-di-nuoro",
+  "it-provincia-di-pavia",
+  "it-puglia",
+  "it-quistello",
+  "it-riviera-del-garda-classico",
+  "it-romagna",
+  "it-romangia",
+  "it-ronchi-varesini",
+  "it-rotae",
+  "it-rubicone",
+  "it-sabbioneta",
+  "it-salento",
+  "it-scavigna",
+  "it-scilla",
+  "it-sebino",
+  "it-sibiola",
+  "it-spello",
+  "it-tarantino",
+  "it-terre-aquilane",
+  "it-terre-del-volturno",
+  "it-terre-di-cosenza",
+  "it-terre-lariane",
+  "it-tharros",
+  "it-torgiano",
+  "it-toscano",
+  "it-trentino",
+  "it-trevenezie",
+  "it-trexenta",
+  "it-umbria",
+  "it-val-di-neto",
+  "it-valdadige",
+  "it-valdamato",
+  "it-vallagarina",
+  "it-valle-d-itria",
+  "it-valle-del-tirso",
+  "it-valli-di-porto-pino",
+  "it-veneto",
+  "it-veneto-orientale",
+  "it-venezia-giulia",
+  "it-vernaccia-di-san-gimignano",
+  "it-vicenza",
+  "it-vigneti-delle-dolomiti",
+  "ro-aiud",
+  "ro-alba-iulia",
+  "ro-babadag",
+  "ro-banat",
+  "ro-banu-maracine",
+  "ro-bohotin",
+  "ro-colinele-dobrogei",
+  "ro-cotesti",
+  "ro-crisana",
+  "ro-dealu-mare",
+  "ro-dealurile-crisanei",
+  "ro-dealurile-moldovei",
+  "ro-dealurile-munteniei",
+  "ro-dealurile-olteniei",
+  "ro-dealurile-satmarului",
+  "ro-dealurile-transilvaniei",
+  "ro-dealurile-vrancei",
+  "ro-dealurile-zarandului",
+  "ro-dragasani",
+  "ro-husi",
+  "ro-iana",
+  "ro-iasi",
+  "ro-insuratei",
+  "ro-lechinta",
+  "ro-mehedinti",
+  "ro-minis",
+  "ro-nicoresti",
+  "ro-odobesti",
+  "ro-oltina",
+  "ro-pietroasa",
+  "ro-recas",
+  "ro-samburesti",
+  "ro-sarica-niculitel",
+  "ro-sebes-apold",
+  "ro-segarcea",
+  "ro-stefanesti",
+  "ro-tarnave",
+  "ro-terasele-dunarii",
+  "ro-viile-carasului",
+  "si-bela-krajina",
+  "si-belokranjec",
+  "si-bizeljcan",
+  "si-bizeljsko-sremic",
+  "si-cvicek",
+  "si-dolenjska",
+  "si-kras",
+  "si-podravje",
+  "si-posavje",
+  "si-prekmurje",
+  "si-primorska",
+  "si-stajerska-slovenija",
+  "si-vipavska-dolina",
+  "sk-juznoslovenska",
+  "sk-karpatska-perla",
+  "sk-malokarpatska",
+  "sk-nitrianska",
+  "sk-slovenska",
+  "sk-stredoslovenska",
+  "sk-vychodoslovenska"
+ ],
+ "inclusion": {
+  "reasons": [
+   "wikidata_vivc_candidate",
+   "named_in_appellation"
+  ]
+ },
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "commercial-use filter (VIVC area table / national catalogues)",
+   "synonym curation",
+   "viticulture",
+   "wine",
+   "regions",
+   "area_by_country",
+   "sommelier"
+  ]
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "department",
+  "names": [
+   "Colón"
+  ],
+  "label": "the department of Colón"
+ },
+ "year": 2025,
+ "total_ha": 104,
+ "grapes": [
+  {
+   "name": "Isabella",
+   "colour": "red",
+   "pct": 24.6,
+   "ha": 26,
+   "id": "isabella"
+  },
+  {
+   "name": "Pinot Negro",
+   "colour": "red",
+   "pct": 19.5,
+   "ha": 20,
+   "id": "pinot-noir"
+  },
+  {
+   "name": "Merlot",
+   "colour": "red",
+   "pct": 16.1,
+   "ha": 17,
+   "id": "merlot-noir"
+  },
+  {
+   "name": "Malbec",
+   "colour": "red",
+   "pct": 11.9,
+   "ha": 12,
+   "id": "cot"
+  },
+  {
+   "name": "Ancellotta",
+   "colour": "red",
+   "pct": 9.7,
+   "ha": 10,
+   "id": "ancellotta"
+  },
+  {
+   "name": "Cabernet Sauvignon",
+   "colour": "red",
+   "pct": 7.2,
+   "ha": 7,
+   "id": "cabernet-sauvignon"
+  },
+  {
+   "name": "Tannat",
+   "colour": "red",
+   "pct": 2.5,
+   "ha": 3,
+   "id": "tannat"
+  },
+  {
+   "name": "Sauvignon Blanc",
+   "colour": "white",
+   "pct": 1.9,
+   "ha": 2,
+   "id": "sauvignon-blanc"
+  }
+ ],
+ "other_pct": 6.6,
+ "colours": {
+  "red": 94.8,
+  "white": 5.2
+ },
+ "note": "Share of vineyard area by variety in the department of Colón, as registered with INV in 2025 (vines in production). Published per department, so this covers more than Colonia Caroya alone. What is planted, not a rule. Includes grapes grown for everyday and bulk wine, such as Cereza and Criolla. ",
+ "sources": [
+  {
+   "url": "https://datos.magyp.gob.ar/dataset/superficie-implantada-con-vinedos-republica-argentina",
+   "title": "Superficie con viñedos 2025 (vineyard area by variety, department and locality)",
+   "publisher": "Instituto Nacional de Vitivinicultura (INV), Argentina",
+   "licence": "CC BY 4.0",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  }
+ ],
+ "id": "ar-colonia-caroya"
+}

@@ -1,0 +1,149 @@
+{
+ "id": "us-haw-river-valley",
+ "name": {
+  "local": "Haw River Valley",
+  "en": "Haw River Valley",
+  "alt": [
+   "Haw River"
+  ]
+ },
+ "country": "US",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "United States: American Viticultural Areas (27 CFR part 9)",
+  "level": "AVA",
+  "eu_type": null,
+  "register_id": "27 CFR § 9.214",
+  "status": "registered",
+  "year_created": {
+   "value": 2009,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    },
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.214",
+     "title": "27 CFR § 9.214 Haw River Valley",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    }
+   ],
+   "note": "The AVA took effect on 2009-03-30."
+  },
+  "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+  "us_states": [
+   "NC"
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+   "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+   "accessed": "2026-12-13",
+   "tier": "scholarly",
+   "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+  },
+  {
+   "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.214",
+   "title": "27 CFR § 9.214 Haw River Valley",
+   "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/us/us-haw-river-valley.geojson",
+  "boundary_source_tier": "scholarly",
+  "approx": false,
+  "resolution": "register_polygon",
+  "centroid": [
+   -79.40572,
+   36.01063
+  ],
+  "bbox": [
+   -79.68789,
+   35.7181,
+   -79.08363,
+   36.31558
+  ],
+  "sources": [
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly",
+    "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+   }
+  ],
+  "boundary_note": "Digitised by UC Davis from the boundary description in 27 CFR part 9. TTB's description and the USGS maps it names are the legal boundary."
+ },
+ "grapes": {
+  "permitted": [],
+  "unresolved": [],
+  "note": "An AVA sets no list of grape varieties. A wine labelled with the AVA's name must have at least 85% of its grapes grown inside the AVA, and must be fully finished in the State, or one of the States, where the AVA lies (27 CFR 4.25(e)(3)).",
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Electronic Code of Federal Regulations",
+    "accessed": "2026-12-13",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "boundary": {
+   "text": "(1) Begin at a point on the Greensboro map at the intersection of the Caswell and Orange Counties boundary line with Lynch Creek, southeast of Corbett and the Corbett Ridge, and then proceed in a straight line southeast 2 miles to the intersection of North Carolina State Highway 49 and an unnamed, light-duty road, known locally as McCulloch Road, located approximately 1 mile northeast of Carr, in west Orange County; then (2) Proceed in a straight line south-southwest 11.9 miles, crossing over U.S. Interstate 85, to Buckhorn at Turkey Hill Creek in west Orange County; then (3) Proceed in a straight line southeast 5.2 miles, crossing onto the Chapel Hill map, to its intersection with Dodsons Crossroad and an unnamed, light-duty road that runs generally north-northeast-south-southwest in west Orange County; then (4) Proceed south-southwest on the unnamed, light-duty road 3.4 miles to its intersection with North Carolina State Highway 54, also known as Star Route 54, east of White Cross in west Orange County; then (5) Proceed southeast in a straight line 14.1 miles, crossing over Terrells Mountain, Wilkinson Creek and several of its eastern tributaries, and U.S. Route 15-501, until the line intersects with an unnamed road, known locally as Gilead Church Road, and U.S. Route 64 at Griffins Crossroads in Chatham County; then (6) Proceed generally west along U.S. Route 64 approximately 20.7 miles to its intersection with U.S. Route 421 in Siler City, Chatham County; then (7) Proceed generally northwest on U.S. Route 421 approximately 5.6 miles to its intersection with the Randolph County line, southeast of Staley; then (8) Proceed straight north along the Randolph County line 7.4 miles to its intersection with the Guilford County line; then (9) Proceed straight west along the Randolph County line 5.8 miles to its intersection with U.S. Route 421; then (10) Proceed in a straight line north-northwest 20.5 miles, crossing onto the Greensboro map, to its intersection with U.S. Route 29 and North Carolina State Highway 150, between Browns Summit and Monticello in Guilford County; then (11) Proceed generally east and north on North Carolina State Highway 150 approximately 4.3 miles to its intersection with North Carolina State Highway 87, east-northeast of Williamsburg in southeast Rockingham County; then (12) Proceed in a straight line east-northeast 8.3 miles, crossing over the Caswell County line to a point at the intersection of the 236-meter elevation line, as marked on the map, and an unnamed road, known locally as Cherry Grove Road; then (13) Proceed east and southeast along the unnamed road, known locally as Cherry Grove Road, 5 miles to its intersection with North Carolina State Highway 62 at Jericho in Caswell County; then (14) Proceed generally southeast on North Carolina State Highway 62 approximately 1.8 miles to its intersection with an unnamed road, known locally as Bayne's Road at Anderson in Caswell County; then (15) Proceed generally east on the unnamed road known locally as Baynes Road 2 miles to its intersection with North Carolina State Highway 119 at Baynes in Caswell County; then (16) Proceed generally south-southeast along North Carolina State Highway 119 approximately 1.7 miles to its intersection with the Caswell County line; then (17) Proceed straight east along the Caswell County line 4.3 miles to the beginning point.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.214",
+     "title": "27 CFR § 9.214 Haw River Valley",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    },
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "An American Viticultural Area (AVA) certifies only where the grapes were grown; federal rules set no grape list for it."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

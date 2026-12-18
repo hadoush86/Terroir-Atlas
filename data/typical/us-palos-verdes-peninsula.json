@@ -1,0 +1,96 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "county",
+  "names": [
+   "Los Angeles"
+  ],
+  "label": "Los Angeles County"
+ },
+ "year": 2025,
+ "total_ha": 62,
+ "grapes": [
+  {
+   "name": "Cabernet Sauvignon",
+   "colour": "red",
+   "pct": 30.1,
+   "ha": 19,
+   "id": "cabernet-sauvignon"
+  },
+  {
+   "name": "Syrah",
+   "colour": "red",
+   "pct": 17.6,
+   "ha": 11,
+   "id": "syrah"
+  },
+  {
+   "name": "Merlot",
+   "colour": "red",
+   "pct": 11.8,
+   "ha": 7,
+   "id": "merlot-noir"
+  },
+  {
+   "name": "Zinfandel",
+   "colour": "red",
+   "pct": 11.1,
+   "ha": 7,
+   "id": "primitivo"
+  },
+  {
+   "name": "Chardonnay",
+   "colour": "white",
+   "pct": 7.2,
+   "ha": 4,
+   "id": "chardonnay-blanc"
+  },
+  {
+   "name": "Pinot Noir",
+   "colour": "red",
+   "pct": 3.9,
+   "ha": 2,
+   "id": "pinot-noir"
+  },
+  {
+   "name": "Sangiovese",
+   "colour": "red",
+   "pct": 3.3,
+   "ha": 2,
+   "id": "sangiovese"
+  },
+  {
+   "name": "Cabernet Franc",
+   "colour": "red",
+   "pct": 2.6,
+   "ha": 2,
+   "id": "cabernet-franc"
+  }
+ ],
+ "other_pct": 12.4,
+ "colours": {
+  "red": 88.2,
+  "white": 11.8
+ },
+ "note": "Share of wine-grape area planted in Los Angeles County in 2025. Published per county, so this describes the county as a whole, not only Palos Verdes Peninsula. What is planted, not a rule: US wine areas do not restrict grape varieties.",
+ "sources": [
+  {
+   "url": "https://www.nass.usda.gov/Statistics_by_State/California/Publications/Specialty_and_Other_Releases/Grapes/Acreage/",
+   "title": "California Grape Acreage Report, 2025 crop (Tables 6 and 7: wine grape acreage by variety and county)",
+   "publisher": "USDA National Agricultural Statistics Service, Pacific Regional Field Office",
+   "licence": "Public domain (US Government work)",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  },
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (county list per AVA)",
+   "publisher": "UC Davis Library, AVA Digitizing Project",
+   "licence": "CC0",
+   "accessed": "2026-12-16",
+   "tier": "scholarly"
+  }
+ ],
+ "id": "us-palos-verdes-peninsula"
+}

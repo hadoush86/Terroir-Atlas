@@ -1,0 +1,89 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "county",
+  "names": [
+   "Santa Cruz"
+  ],
+  "label": "Santa Cruz County"
+ },
+ "year": 2025,
+ "total_ha": 205,
+ "grapes": [
+  {
+   "name": "Pinot Noir",
+   "colour": "red",
+   "pct": 53.1,
+   "ha": 109,
+   "id": "pinot-noir"
+  },
+  {
+   "name": "Chardonnay",
+   "colour": "white",
+   "pct": 27.8,
+   "ha": 57,
+   "id": "chardonnay-blanc"
+  },
+  {
+   "name": "Syrah",
+   "colour": "red",
+   "pct": 4.3,
+   "ha": 9,
+   "id": "syrah"
+  },
+  {
+   "name": "Merlot",
+   "colour": "red",
+   "pct": 3.0,
+   "ha": 6,
+   "id": "merlot-noir"
+  },
+  {
+   "name": "Cabernet Sauvignon",
+   "colour": "red",
+   "pct": 2.4,
+   "ha": 5,
+   "id": "cabernet-sauvignon"
+  },
+  {
+   "name": "Zinfandel",
+   "colour": "red",
+   "pct": 1.8,
+   "ha": 4,
+   "id": "primitivo"
+  },
+  {
+   "name": "White Riesling",
+   "colour": "white",
+   "pct": 1.4,
+   "ha": 3,
+   "id": "riesling-weiss"
+  }
+ ],
+ "other_pct": 6.2,
+ "colours": {
+  "red": 67.7,
+  "white": 32.3
+ },
+ "note": "Share of wine-grape area planted in Santa Cruz County in 2025. Published per county, so this describes the county as a whole, not only Ben Lomond Mountain. What is planted, not a rule: US wine areas do not restrict grape varieties.",
+ "sources": [
+  {
+   "url": "https://www.nass.usda.gov/Statistics_by_State/California/Publications/Specialty_and_Other_Releases/Grapes/Acreage/",
+   "title": "California Grape Acreage Report, 2025 crop (Tables 6 and 7: wine grape acreage by variety and county)",
+   "publisher": "USDA National Agricultural Statistics Service, Pacific Regional Field Office",
+   "licence": "Public domain (US Government work)",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  },
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (county list per AVA)",
+   "publisher": "UC Davis Library, AVA Digitizing Project",
+   "licence": "CC0",
+   "accessed": "2026-12-16",
+   "tier": "scholarly"
+  }
+ ],
+ "id": "us-ben-lomond-mountain"
+}

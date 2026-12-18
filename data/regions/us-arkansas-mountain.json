@@ -1,0 +1,148 @@
+{
+ "id": "us-arkansas-mountain",
+ "name": {
+  "local": "Arkansas Mountain",
+  "en": "Arkansas Mountain"
+ },
+ "country": "US",
+ "parent": "us-ozark-mountain",
+ "children": [
+  "us-altus"
+ ],
+ "classification": {
+  "scheme": "United States: American Viticultural Areas (27 CFR part 9)",
+  "level": "AVA",
+  "eu_type": null,
+  "register_id": "27 CFR § 9.112",
+  "status": "registered",
+  "year_created": {
+   "value": 1986,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    },
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.112",
+     "title": "27 CFR § 9.112 Arkansas Mountain",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    }
+   ],
+   "note": "The AVA took effect on 1986-09-26."
+  },
+  "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+  "us_states": [
+   "AR"
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+   "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+   "accessed": "2026-12-13",
+   "tier": "scholarly",
+   "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+  },
+  {
+   "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.112",
+   "title": "27 CFR § 9.112 Arkansas Mountain",
+   "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/us/us-arkansas-mountain.geojson",
+  "boundary_source_tier": "scholarly",
+  "approx": false,
+  "resolution": "register_polygon",
+  "centroid": [
+   -93.37706,
+   35.42581
+  ],
+  "bbox": [
+   -94.30438,
+   35.05215,
+   -92.38918,
+   35.86466
+  ],
+  "sources": [
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly",
+    "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+   }
+  ],
+  "boundary_note": "Digitised by UC Davis from the boundary description in 27 CFR part 9. TTB's description and the USGS maps it names are the legal boundary."
+ },
+ "grapes": {
+  "permitted": [],
+  "unresolved": [],
+  "note": "An AVA sets no list of grape varieties. A wine labelled with the AVA's name must have at least 85% of its grapes grown inside the AVA, and must be fully finished in the State, or one of the States, where the AVA lies (27 CFR 4.25(e)(3)).",
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Electronic Code of Federal Regulations",
+    "accessed": "2026-12-13",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "boundary": {
+   "text": "General.  The Arkansas Mountain viticultural area is located in northwestern Arkansas. Starting at the point where Frog Bayou converges with the Arkansas River, near Yoestown, Arkansas (or the Fort Smith map), the boundary proceeds: Boundary Description.  (i) Southwestward along the Arkansas River to Vache Grasse Creek. (ii) Then southeastward and southwestward following Vache Grasse Creek to the place where it is crossed by Arkansas Highway 10, near Greenwood, Arkansas. (iii) From there westward along Highway 10 to U.S. Highway 71. (Note: Highway 10 is the primary highway leading to Greenwood to Hackett, Arkansas.) (iv) Then southward and eastward along Highway 71 until it crosses Rock Creek. (v) Then northeastward along Rock Creek to Petit Jean Creek. (vi) Then generally northeastward and eastward along Petit Jean Creek until it becomes the Petit Jean River (on the Russellville map). (vii) Then generally eastward along the Petit Jean River, flowing through Blue Mountain Lake, until the Petit Jean River joins the Arkansas River. (viii) Then generally eastward along the Arkansas River to Cadron Creek. (ix) Then generally northward and northeastward along Cadron Creek to the place where it is crossed by U.S. Highway 65. (x) From there northward along Highway 65 to its intersection with Arkansas Highway 16 near Clinton, Arkansas. (xi) From there following Highway 16 generally westward to its intersection with Arkansas Highway 23 in Brashears, Arkansas. (xii) From there southward along Highway 23 to the Madison County-Franklin County line. (xiii) Then westward and southward along that county line to the Madison County-Crawford County line. (xiv) Then westward along that county line to the Washington County-Crawford County line. (xv) Then westward along that county line to Jones Fork (on the Fort Smith map). (xvi) Then southward along Jones Fork until it joins Frog Bayou near Winfrey, Arkansas. (xvii) Then generally southward along Frog Bayou, flowing through Lake Shepherd Springs and Lake Fort Smith, to the starting point.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.112",
+     "title": "27 CFR § 9.112 Arkansas Mountain",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    },
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "An American Viticultural Area (AVA) certifies only where the grapes were grown; federal rules set no grape list for it."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

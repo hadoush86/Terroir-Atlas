@@ -1,0 +1,101 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "county",
+  "names": [
+   "Lake",
+   "Marin",
+   "Mendocino",
+   "Napa",
+   "Solano",
+   "Sonoma"
+  ],
+  "label": "Lake, Marin, Mendocino, Napa, Solano and Sonoma counties"
+ },
+ "year": 2025,
+ "total_ha": 53818,
+ "grapes": [
+  {
+   "name": "Cabernet Sauvignon",
+   "colour": "red",
+   "pct": 32.6,
+   "ha": 17559,
+   "id": "cabernet-sauvignon"
+  },
+  {
+   "name": "Chardonnay",
+   "colour": "white",
+   "pct": 20.3,
+   "ha": 10938,
+   "id": "chardonnay-blanc"
+  },
+  {
+   "name": "Pinot Noir",
+   "colour": "red",
+   "pct": 14.1,
+   "ha": 7577,
+   "id": "pinot-noir"
+  },
+  {
+   "name": "Sauvignon Blanc",
+   "colour": "white",
+   "pct": 7.1,
+   "ha": 3796,
+   "id": "sauvignon-blanc"
+  },
+  {
+   "name": "Merlot",
+   "colour": "red",
+   "pct": 6.8,
+   "ha": 3654,
+   "id": "merlot-noir"
+  },
+  {
+   "name": "Zinfandel",
+   "colour": "red",
+   "pct": 6.0,
+   "ha": 3252,
+   "id": "primitivo"
+  },
+  {
+   "name": "Petite Sirah",
+   "colour": "red",
+   "pct": 2.3,
+   "ha": 1227,
+   "id": "durif"
+  },
+  {
+   "name": "Syrah",
+   "colour": "red",
+   "pct": 2.1,
+   "ha": 1104,
+   "id": "syrah"
+  }
+ ],
+ "other_pct": 8.7,
+ "colours": {
+  "red": 69.8,
+  "white": 30.2
+ },
+ "note": "Share of wine-grape area planted in Lake, Marin, Mendocino, Napa, Solano and Sonoma counties in 2025. Published per county, so this describes these counties as a whole, not only North Coast. What is planted, not a rule: US wine areas do not restrict grape varieties.",
+ "sources": [
+  {
+   "url": "https://www.nass.usda.gov/Statistics_by_State/California/Publications/Specialty_and_Other_Releases/Grapes/Acreage/",
+   "title": "California Grape Acreage Report, 2025 crop (Tables 6 and 7: wine grape acreage by variety and county)",
+   "publisher": "USDA National Agricultural Statistics Service, Pacific Regional Field Office",
+   "licence": "Public domain (US Government work)",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  },
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (county list per AVA)",
+   "publisher": "UC Davis Library, AVA Digitizing Project",
+   "licence": "CC0",
+   "accessed": "2026-12-16",
+   "tier": "scholarly"
+  }
+ ],
+ "id": "us-north-coast"
+}

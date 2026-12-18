@@ -1,0 +1,252 @@
+{
+ "id": "it-bagnoli-di-sopra",
+ "name": {
+  "local": "Bagnoli di Sopra",
+  "alt": [
+   "Bagnoli"
+  ]
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0466",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2004-04-14",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0466 — Bagnoli di Sopra / Bagnoli",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 4723"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-bagnoli-di-sopra.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   11.85536,
+   45.23957
+  ],
+  "bbox": [
+   11.69669,
+   45.1469,
+   12.02197,
+   45.33226
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "carmenere",
+   "cavrara",
+   "chardonnay-blanc",
+   "corbina",
+   "friulano",
+   "marzemina-bianca",
+   "merlot-noir",
+   "raboso-piave",
+   "raboso-veronese",
+   "refosco-dal-peduncolo-rosso",
+   "sauvignon-blanc",
+   "turchetta"
+  ],
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in the province of Padova in a minor share, which are not listed here. It names Refosco without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A0466",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0466_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
+   }
+  ],
+  "spec_names": {
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "carmenere": "Carmenère",
+   "cavrara": "Cavrara",
+   "chardonnay-blanc": "Chardonnay",
+   "corbina": "Corbina",
+   "marzemina-bianca": "Marzemina Bianca",
+   "merlot-noir": "Merlot",
+   "raboso-piave": "Raboso Piave",
+   "raboso-veronese": "Raboso Veronese",
+   "refosco-dal-peduncolo-rosso": "Refosco Dal Peduncolo Rosso",
+   "sauvignon-blanc": "Sauvignon",
+   "friulano": "Tocai Friulano",
+   "turchetta": "Turchetta"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "chardonnay-blanc",
+   "carmenere",
+   "merlot-noir",
+   "marzemina-bianca",
+   "sauvignon-blanc",
+   "turchetta",
+   "friulano",
+   "refosco-dal-peduncolo-rosso",
+   "raboso-veronese",
+   "raboso-piave"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A0466",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0466_sd0.txt."
+  },
+  "named_as": {
+   "refosco-dal-peduncolo-rosso": "Refosco"
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 1. I vini a denominazione di origine controllata «Bagnoli di Sopra» o «Bagnoli» con uno dei seguenti riferimenti: Merlot, Cabernet (Cabernet franc, Cabernet sauvignon e Carmenère), Cabernet sauvignon, Cabernet franc, Carmenère, Turchetta, Refosco p.r., Marzemina bianca, Corbina e Cavrara devono essere ottenuti da uve provenienti in ambito aziendale dai corrispondenti vitigni per almeno l’85%. Possono concorrere, fino a un massimo del 15%, le uve di altri vitigni di colore analogo, idonei alla coltivazione per la provincia di Padova. 2. Il vino a denominazione di origine controllata «Bagnoli di Sopra» o «Bagnoli» rosso è ottenuto da uve delle seguenti varietà, provenienti dai vigneti di ambito aziendale, idonei alla produzione dei vini di cui all’articolo 1, per la seguente composizione: - Merlot: 15% - 60%; - Cabernet Franc e/o Carmenere e/o Cabernet Sauvignon in misura non inferiore al 25%; - Raboso Piave e/o Raboso veronese fino al massimo del 15%. 3. La denominazione «Bagnoli di Sopra» o «Bagnoli» rosato è ottenuto dalle uve, delle seguenti varietà, provenienti dai vigneti di un unico ambito aziendale, nella seguente composizione: Raboso Piave e/o Raboso veronese in misura non inferiore al 50%; Merlot fino ad un massimo del 40%. 4. Possono inoltre concorrere, da sole o congiuntamente, le uve di altri vitigni idonei alla coltivazione nella provincia di Padova, presenti nei vigneti, in ambito aziendale, in misura non superiore al 10% del totale delle viti. 5. Il vino a denominazione di origine controllata «Bagnoli di Sopra» o «Bagnoli» bianco è ottenuto dalle uve, delle seguenti varietà, provenienti dai vigneti di ambito aziendale, nella seguente composizione: - Chardonnay in misura non inferiore al 30%; - Tocai friulano e/o Sauvignon in misura non inferiore al 20%; - Raboso Piave e/o Raboso veronese (vinificate in bianco) in misura non inferiore al 10%. - altre varietà di colore bianco, idonee alla coltivazione per la provincia di Padova fino a un massimo del 15%. 6. Il vino a denominazione di origine controllata «Bagnoli di Sopra» o «Bagnoli» spumante è ottenuto dalle uve, delle seguenti varietà, provenienti dai vigneti in ambito aziendale, nella seguente composizione: - Raboso Piave in misura non inferiore al 90%. - altre varietà a bacca rossa, idonee alla coltivazione per la provincia di Padova fino a un massimo del un massimo del 10%. 7. Il vino a denominazione di origine controllata «Bagnoli di Sopra» o «Bagnoli» Vin da Viajo è ottenuto dalle uve, delle seguenti varietà, provenienti dai vigneti in ambito aziendale, nella seguente composizione: - Raboso Piave in misura non inferiore al 90%. - altre varietà a bacca rossa, da sole o congiuntamente, idonee alla coltivazione per la provincia di Padova fino a un massimo del 10%.",
+   "lang": "it"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Liqueur Wine",
+   "Quality Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 98.0,
+   "max_yield_kg_ha": 14000.0,
+   "min_planting_density_vines_ha": 2500.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "White, Classic White, White Marzemina, Classic White Marzemina; White sparkling wine, also with the specification \"historical\" Short text description White wines are characterized by freshness and fragrance of their perfume that highlights scents of white fruit, white flowers, sweet spice and have a good structure and excellent taste. In the “spumante” version the prevalence of Raboso Piave, vinified in white, gives this wine consistency and taste length. Total alcoholic strength min.10.5% vol, extract not reducer min.14.0 g/l General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.0 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): Red, Merlot, Cabernet, Cabernet, Cabernet, Cabernet, Carménère, Refosco p.r., Vin da Viajo, Corbina, Cavrara, Turchetta. ...",
+   "original": "Bianco, Classico Bianco, Marzemina bianca, Classico Marzemina bianca; Spumante bianco, anche con la specificazione \"storico\" Breve descrizione testuale I vini bianchi si caratterizzano per freschezza e la fragranza del loro profumo che evidenzia sentori di frutta a polpa bianca, fiori bianchi, speziatura dolce e presentano una buona struttura ed eccellente sapidità. Nella versione “spumante” la prevalenza di Raboso Piave, vinificato in bianco, dona a questo vino consistenza e lunghezza gustativa. Titolo alcolometrico volumico totale min.10,5% vol, estratto non riduttore min.14,0 g/l Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,0 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Rosso, Merlot, Cabernet, Cabernet s., Cabernet f., Carménère, Refosco p.r., Vin da Viajo, Corbina, Cavrara, Turchetta. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0466",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0466_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "The soils of alluvial origin are very fertile, rich in organic and mineral substances and allow to obtain a qualitatively constant production, highlighting a relationship between sugar and acidity in favor of the first. During the harvest the climate of the area is characterized by high thermal excursions that favor the increase of the polifenolic fraction. Red fruit aroma and violet hue develop in red; in white floral notes and sweet spice. The minerality of the soils determines in the wines, both white and red, peculiar sapid notes with almost sulphurous sensations.",
+   "original": "Bagnoli di Sopra/ Bagnoli I terreni di origine alluvionale sono molto fertili, ricchi di sostanze organiche e minerali e permettono di ottenere una produzione qualitativamente costante, evidenziando un rapporto tra zuccheri e acidità a favore dei primi. Durante la vendemmia il clima della zona è caratterizzato da elevate escursioni termiche che favoriscono l’incremento della frazione polifenolica. Nei rossi si sviluppa l’aroma di frutta rossa e la tonalità violacea; nei bianchi le note floreali e di speziatura dolce. La mineralità dei suoli determina nei vini, sia bianchi che rossi, peculiari note sapide con sensazioni quasi solfuree.",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0466",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0466_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "Bagnoli di Sopra Cabernet: Cabernet"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-14; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

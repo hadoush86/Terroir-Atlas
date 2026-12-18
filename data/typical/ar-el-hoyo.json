@@ -1,0 +1,68 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "department",
+  "names": [
+   "Cushamen"
+  ],
+  "label": "the department of Cushamen"
+ },
+ "year": 2025,
+ "total_ha": 25,
+ "grapes": [
+  {
+   "name": "Pinot Negro",
+   "colour": "red",
+   "pct": 36.5,
+   "ha": 9,
+   "id": "pinot-noir"
+  },
+  {
+   "name": "Merlot",
+   "colour": "red",
+   "pct": 33.5,
+   "ha": 8,
+   "id": "merlot-noir"
+  },
+  {
+   "name": "Chardonnay",
+   "colour": "white",
+   "pct": 20.8,
+   "ha": 5,
+   "id": "chardonnay-blanc"
+  },
+  {
+   "name": "Riesling",
+   "colour": "white",
+   "pct": 4.0,
+   "ha": 1,
+   "id": "riesling-weiss"
+  },
+  {
+   "name": "Sauvignon Blanc",
+   "colour": "white",
+   "pct": 3.6,
+   "ha": 1,
+   "id": "sauvignon-blanc"
+  }
+ ],
+ "other_pct": 1.6,
+ "colours": {
+  "red": 70.9,
+  "white": 28.6,
+  "pink": 0.6
+ },
+ "note": "Share of vineyard area by variety in the department of Cushamen, as registered with INV in 2025 (vines in production). Published per department, so this covers more than El Hoyo alone. What is planted, not a rule. Includes grapes grown for everyday and bulk wine, such as Cereza and Criolla. Shares are of the varieties the atlas identifies as wine grapes; the other 5% of the registered vineyard area (mostly table and raisin grapes, or varieties not identified) is left out.",
+ "sources": [
+  {
+   "url": "https://datos.magyp.gob.ar/dataset/superficie-implantada-con-vinedos-republica-argentina",
+   "title": "Superficie con viñedos 2025 (vineyard area by variety, department and locality)",
+   "publisher": "Instituto Nacional de Vitivinicultura (INV), Argentina",
+   "licence": "CC BY 4.0",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  }
+ ],
+ "id": "ar-el-hoyo"
+}

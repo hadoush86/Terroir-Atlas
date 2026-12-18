@@ -1,0 +1,149 @@
+{
+ "id": "us-san-bernabe",
+ "name": {
+  "local": "San Bernabe",
+  "en": "San Bernabe"
+ },
+ "country": "US",
+ "parent": "us-central-coast",
+ "children": [],
+ "classification": {
+  "scheme": "United States: American Viticultural Areas (27 CFR part 9)",
+  "level": "AVA",
+  "eu_type": null,
+  "register_id": "27 CFR § 9.171",
+  "status": "registered",
+  "year_created": {
+   "value": 2004,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    },
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.171",
+     "title": "27 CFR § 9.171 San Bernabe",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    }
+   ],
+   "note": "The AVA took effect on 2004-08-30."
+  },
+  "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+  "also_within": [
+   "us-monterey"
+  ],
+  "us_states": [
+   "CA"
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+   "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+   "accessed": "2026-12-13",
+   "tier": "scholarly",
+   "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+  },
+  {
+   "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.171",
+   "title": "27 CFR § 9.171 San Bernabe",
+   "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/us/us-san-bernabe.geojson",
+  "boundary_source_tier": "scholarly",
+  "approx": false,
+  "resolution": "register_polygon",
+  "centroid": [
+   -121.1049,
+   36.13627
+  ],
+  "bbox": [
+   -121.17335,
+   36.07978,
+   -121.0265,
+   36.20382
+  ],
+  "sources": [
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly",
+    "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+   }
+  ],
+  "boundary_note": "Digitised by UC Davis from the boundary description in 27 CFR part 9. TTB's description and the USGS maps it names are the legal boundary."
+ },
+ "grapes": {
+  "permitted": [],
+  "unresolved": [],
+  "note": "An AVA sets no list of grape varieties. A wine labelled with the AVA's name must have at least 85% of its grapes grown inside the AVA, and must be fully finished in the State, or one of the States, where the AVA lies (27 CFR 4.25(e)(3)).",
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Electronic Code of Federal Regulations",
+    "accessed": "2026-12-13",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "boundary": {
+   "text": "(1) The point of beginning on the Thompson Canyon Quadrangle is benchmark 304, located one-half mile southwest of King City, along the Salinas River, in Township 20 South (T20S) and Range 8 East (R8E). Proceed southeast in a straight line for 2.35 miles to benchmark 304, at the intersection of a trail and the 300-foot contour line, between U.S. Highway 101 and the Salinas River, in T20S and R8E (San Lucas Quadrangle); then (2) Proceed southeast in a straight line for 2.9 miles to benchmark 336, between U.S. Highway 101 and the Salinas River, in T20S and R8E (San Lucas Quadrangle); then (3) Proceed southeast in a straight line for 3 miles to benchmark 340, between U.S. Highway 101 and the Salinas River, in T21S and R9E (San Lucas Quadrangle); then (4) Proceed south in a straight line for 0.8 mile to the intersection of the Salinas River and the Highway 198 bridge, in T21S and R9E (Espinosa Canyon Quadrangle); then (5) Proceed southwest along Highway 198 for 0.6 mile to its intersection with an unnamed light duty road, in T21S and R9E (Espinosa Canyon Quadrangle); then (6) Proceed northwest, followed by southwest, about 1.2 miles along the meandering, unnamed, light duty road to its intersection with the fork of an intermittent stream, in T21S and R8E (Espinosa Canyon Quadrangle); then (7) Proceed southwest in a straight line for 0.6 mile to the 595-foot peak, Section 13, in T21S and R8E (Espinosa Canyon Quadrangle); then (8) Proceed southwest in a straight line for 1.3 miles to the 788-foot peak, section 23, in T21S and R8E (Espinosa Canyon Quadrangle); then (9) Proceed southwest in a straight line for 0.7 mile to the intersection of the unimproved road and jeep trail, east of the 73-degree longitudinal line, section 26, in T21S and R8E (Espinosa Canyon Quadrangle); then (10) Proceed northwest in a straight line for 3.2 miles to the northwest corner of section 16, in T21S and R8E (Espinosa Canyon Quadrangle); then (11) Proceed southwest in a straight line for 1.5 miles to the northeast corner of section 19, in T21S and R8E (Cosio Knob Quadrangle); then (12) Proceed southwest in a straight line for 2.2 miles to the southwest corner of section 24, in T21S and R7E (Cosio Knob Quadrangle); then (13) Proceed north in a straight line for 2 miles to the northwest corner of section 13, in T21S and R7E (Cosio Knob Quadrangle); then (14) Proceed east in a straight line for 1 mile to the northeast corner of section 13, in T21S and R7E (Cosio Knob Quadrangle); then (15) Proceed north in a straight line for 2 miles, along the R7E and R8E common boundary line, to the northwest corner of section 6, in T21S and R8E (Thompson Canyon Quadrangle); then (16) Proceed east in a straight line for 0.1 mile to the southwest corner of section 31 and continue diagonally to the northeast corner of section 31, in T20S and R8E (Thompson Canyon Quadrangle); then (17) Proceed west in a straight line for 2 miles to the southwest corner of section 25, in T20S and R7E (Thompson Canyon Quadrangle); then (18) Proceed due north in a straight line for 0.1 mile to the intersection with a light duty road, named Pine Canyon Road, in section 25, and continue northeast along that road for 3.2 miles to its intersection with an unnamed secondary highway, north of benchmark 337, section 18, in T20S and R8E (Thompson Canyon Quadrangle); then (19) Proceed northwest along the unnamed secondary highway for 0.3 mile to its intersection with U.S. Highway 101, in T20S and R8E (Thompson Canyon Quadrangle); then (20) Proceed northeast along U.S. Highway 101 for 0.7 mile to benchmark 304, returning to the point of beginning (Thompson Canyon Quadrangle).",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.171",
+     "title": "27 CFR § 9.171 San Bernabe",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    },
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "An American Viticultural Area (AVA) certifies only where the grapes were grown; federal rules set no grape list for it."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

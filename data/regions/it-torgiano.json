@@ -1,0 +1,248 @@
+{
+ "id": "it-torgiano",
+ "name": {
+  "local": "Torgiano"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0851",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0851 — Torgiano",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5555"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-torgiano.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   12.45402,
+   43.04339
+  ],
+  "bbox": [
+   12.40652,
+   42.99543,
+   12.49881,
+   43.09065
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "grechetto-bianco",
+   "grechetto-rosso",
+   "merlot-noir",
+   "pinot-gris",
+   "pinot-noir",
+   "sangiovese",
+   "trebbiano-toscano",
+   "vermentino",
+   "welschriesling"
+  ],
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Umbria in a minor share, which are not listed here. It names Grechetto without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A0851",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0851_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
+   }
+  ],
+  "spec_names": {
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "grechetto-bianco": "Grechetto",
+   "grechetto-rosso": "Grechetto Rosso",
+   "merlot-noir": "Merlot",
+   "pinot-gris": "Pinot Grigio",
+   "pinot-noir": "Pinot Nero",
+   "sangiovese": "Prugnolo Gentile",
+   "welschriesling": "Riesling Italico",
+   "trebbiano-toscano": "Trebbiano Toscano",
+   "vermentino": "Vermentino"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "merlot-noir",
+   "trebbiano-toscano",
+   "pinot-noir",
+   "pinot-gris",
+   "sangiovese",
+   "chardonnay-blanc",
+   "cabernet-sauvignon"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A0851",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0851_sd0.txt."
+  },
+  "principal_unresolved": [
+   "RIESLING ITALICO B."
+  ],
+  "named_as": {
+   "grechetto-bianco": "Grechetto",
+   "grechetto-rosso": "Grechetto"
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 Base ampelografica I vini a denominazione di origine controllata “Torgiano” debbono essere ottenuti dalle uve prodotte nella zona di produzione, così come delimitata nel successivo articolo 3, rispettando, nell’ambito aziendale, la seguente composizione ampelografica: Bianco di Torgiano Trebbiano Toscano: dal 20% al 70%; possono concorrere alla produzione di detto vino altri vitigni a bacca bianca, non aromatici, idonei alla coltivazione per la Regione Umbria fino ad un massimo dell’80%, iscritti nel Registro Nazionale delle varietà di vite per le uve da vino approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. Rosso di Torgiano e Rosato di Torgiano Sangiovese: dal 50% al 100%; possono inoltre concorrere alla produzione di detto vino altri vitigni a bacca rossa, non aromatici, idonei alla coltivazione per la Regione Umbria fino ad un massimo del 50%, iscritti nel Registro Nazionale delle varietà di vite per le uve da vino approvato con D.M. 7 Maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. Merlot di Torgiano Merlot: dall’85% al 100%; possono inoltre concorrere alla produzione di detto vino le uve a bacca rossa idonee alla coltivazione per la Regione Umbria, fino ad un massimo del 15%. Chardonnay di Torgiano Chardonnay: dall’85% al 100%. Possono inoltre concorrere alla produzione di detto vino le uve a bacca bianca, non aromatiche, idonee alla coltivazione per la Regione Umbria, fino ad un massimo del 15%. Pinot Grigio di Torgiano Pinot grigio: dall’85% al 100%; possono inoltre concorrere alla produzione di detto vino le uve a bacca bianca, non aromatiche, idonee alla coltivazione per la Regione Umbria, fino ad un massimo del 15%. Riesling italico di Torgiano Riesling Italico: dall’85% al 100%; possono inoltre concorrere alla produzione di detto vino le uve a bacca bianca, non aromatiche, idonee alla coltivazione per la Regione Umbria, fino ad un massimo del 15%. Cabernet Sauvignon di Torgiano Cabernet sauvignon: dall’85% al 100%; possono inoltre concorrere alla produzione di detto vino le uve a bacca rossa idonee alla coltivazione per la Regione Umbria, fino ad un massimo del 15%. Pinot nero di Torgiano Pinot Nero: dall’85% al 100%; possono inoltre concorrere alla produzione di detto vino le uve a bacca rossa idonee alla coltivazione per la Regione Umbria, fino ad un massimo del 15%. Torgiano Spumante: Chardonnay, Pinot grigio, Pinot nero, Vermentino, Grechetto da soli o congiuntamente minimo 70; possono inoltre concorrere alla produzione di detto vino le uve dei vitigni a bacca bianca non aromatiche idonee alla coltivazione per la Regione Umbria, fino ad un massimo del 30%, iscritti nel Registro nazionale delle varietà di vite per le uve da vino approvato con D.M. 7 maggio 2004 e successivi aggiornamenti riportati nell’allegato 1 del presente disciplinare. Torgiano Spumante Rosè: Sangiovese minimo 50%; possono inoltre concorrere alla produzione di detto vino le uve dei vitigni a bacca bianca e/o rossa non aromatiche idonei alla coltivazione per la Regione Umbria fino ad un massimo del 50% iscritti nel Registro nazionale delle varietà di vite per le uve da vino approvato con D.M. 7 maggio 2004 e successivi aggiornamenti riportati nell’allegato 1 del presente disciplinare. Torgiano Vendemmia Tardiva Chardonnay: minimo il 50%; possono inoltre concorrere alla produzione di detto vini altri vitigni a bacca bianca, non aromatici, idonei alla coltivazione per la Regione Umbria fino ad un massimo del 50%, iscritti nel Registro Nazionale delle varietà di vite per le uve da vino approvato con D.M. 7 Maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. Torgiano Vin Santo: Trebbiano Toscano: dal 20% al 70%, Sangiovese massimo: 10%; possono inoltre concorrere alla produzione di detto vini altri vitigni a bacca bianca, non aromatici, idonei alla coltivazione per la Regione Umbria fino ad un massimo dell’80%, iscritti nel Registro Nazionale delle varietà di vite per le uve da vino approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare.",
+   "lang": "it"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_kg_ha": 12500.0,
+   "min_planting_density_vines_ha": 3000.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "DOC Torgiano Vini Bianchi, also with specification of the Vitigno Short text description Color: straw yellow more or less intense, fruity and characteristic, delicate, intense in the wine and late harvest. Taste: dry, fruity, elegant and harmonious, velvety in the Vendemmia Tardiva and Vin Santo, dry and clean. The white wines are concentrated on grapes represented by Trebbiano Toscano,Chardonnay,Pinot Grigio,Riesling, and in recent years Vermentino and Grechetto, which in the Bianco di Torgiano are enhanced in intense wines, scented with beautiful structure and versatility. These grapes are ideal for Vin Santo and Vendemmia Tardiva, where velvety, ethereal and soft wines are produced in a cross between tradition and modernity. Title: 11%. ...",
+   "original": "DOC Torgiano Vini Bianchi, anche con specifica del Vitigno Breve descrizione testuale Colore: giallo paglierino più o meno intenso, odore fruttato e caratterisitico, delicato, intenso nel vin santo e vendemmia tardiva. Sapore: asciutto, fruttato,elegante e armonico, vellutato nella Vendemmia Tardiva e Vin Santo, secco e netto. I vini bianchi sono incentrati su uve rappresentate da Trebbiano Toscano,Chardonnay,Pinot Grigio,Riesling, e negli ultimi anni Vermentino e Grechetto, che nel Bianco di Torgiano si esaltano in vini intensi, profumati di bella struttura e versatili. Tali uve trovano condizioni ideali anche per Vin Santo e Vendemmia Tardiva dove sprigionano vini vellutati, eterei e morbidi in un incrocio tra tradizione e modernità.Titolo: 11%. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0851",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0851_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "TORGIANO D Soft reliefs to the confluence of Tiber and Smooth, altitudes between 2 and 300 m s.l. between flat and hilly areas, exposure generally to south-west; Dry and droughty climate in summer, good thermal excursions, rainfall concentrated in February The vine was cultivated here already by the Etruscans, as witnessed at the Museo del Vino di Torgiano and the quality of the wines produced is the testimony A DOC deliberately circumscribed, to protection of specific characters: contents, balanced alcoholic grades and great harmony are the conductor thread of the types White and Rossommi, Chardonnay, Pinot Grigio, Riesling, Merlot, Cabernet, TORGIANO SPUMANTE Morbidi rilievi alla confluenza di Tevere e Chiascio, altitudini tra 2 e 300 m s.l.m. between flat and hilly areas, exposure generally to south-west; Dry and droughty climate in summer, good thermal excursions, rainfall concentrated in February The vine was cultivated here already by the Etruscans, as witnessed at the Museo del Vino di Torgiano and the quality of the wines produced is the testimony A DOC deliberately circumscribed, to protection of specific characters enhanced by avant-garde companies that made it a tip of extremely refined diamond",
+   "original": "TORGIANO DO Morbidi rilievi alla confluenza di Tevere e Chiascio, altitudini tra 2 e 300 m s.l.m. tra zone pianeggianti e collinari, esposizione generalmente verso ovest sud-ovest; Clima secco e siccitoso in estate, buone escursioni termiche, piovosità concentrata a febbraio La vite era qui coltivata già dagli Etruschi, come testimoniato al Museo del Vino di Torgiano e la qualità dei vini prodotti ne è la testimonianza Una DOC volutamente circoscritta, a protezione di caratteri specifici: contenuti, gradi alcolici equilibrati e grande armonia sono il filo conduttore delle tipologie Bianco e Rosso, Chardonnay, Pinot Grigio, Riesling, Merlot, Cabernet Sauvignon, Spumante, Vendemmia Tardiva e Vin Santo. TORGIANO SPUMANTE Morbidi rilievi alla confluenza di Tevere e Chiascio, altitudini tra 2 e 300 m s.l.m. tra zone pianeggianti e collinari, esposizione generalmente verso ovest sud-ovest; Clima secco e siccitoso in estate, buone escursioni termiche, piovosità concentrata a febbraio La vite era qui coltivata già dagli Etruschi, come testimoniato al Museo del Vino di Torgiano e la qualità dei vini prodotti ne è la testimonianza Una DOC volutamente circoscritta, a protezione di caratteri specifici esaltati da aziende all’avanguardia che ne hanno fatto una punta di diamante estremanemente ricercato",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0851",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0851_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "RIESLING ITALICO"
+    ],
+    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [
+   {
+    "what": "Grapes named for a wine but missing from the permitted list",
+    "names": [
+     "Bianco di Torgiano: Riesling"
+    ],
+    "why": "The wine's own rules name them, but the area's permitted list comes from another copy of the rules; one of the two is probably older."
+   }
+  ],
+  "checked": "2026-12-15"
+ }
+}

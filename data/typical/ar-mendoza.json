@@ -1,0 +1,89 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "province",
+  "names": [
+   "Mendoza"
+  ],
+  "label": "the province of Mendoza"
+ },
+ "year": 2025,
+ "total_ha": 129360,
+ "grapes": [
+  {
+   "name": "Malbec",
+   "colour": "red",
+   "pct": 30.7,
+   "ha": 39766,
+   "id": "cot"
+  },
+  {
+   "name": "Bonarda",
+   "colour": "red",
+   "pct": 10.6,
+   "ha": 13753,
+   "id": "corbeau"
+  },
+  {
+   "name": "Cereza",
+   "colour": "pink",
+   "pct": 9.7,
+   "ha": 12499,
+   "id": "cereza"
+  },
+  {
+   "name": "Criolla Grande",
+   "colour": "pink",
+   "pct": 8.4,
+   "ha": 10912,
+   "id": "criolla-grande-sanjuanina"
+  },
+  {
+   "name": "Cabernet Sauvignon",
+   "colour": "red",
+   "pct": 7.4,
+   "ha": 9527,
+   "id": "cabernet-sauvignon"
+  },
+  {
+   "name": "Syrah",
+   "colour": "red",
+   "pct": 5.7,
+   "ha": 7310,
+   "id": "syrah"
+  },
+  {
+   "name": "Pedro Gimenez",
+   "colour": "white",
+   "pct": 4.9,
+   "ha": 6278,
+   "id": "pedro-gimenez"
+  },
+  {
+   "name": "Chardonnay",
+   "colour": "white",
+   "pct": 3.6,
+   "ha": 4681,
+   "id": "chardonnay-blanc"
+  }
+ ],
+ "other_pct": 19.0,
+ "colours": {
+  "red": 66.8,
+  "pink": 18.4,
+  "white": 14.8
+ },
+ "note": "Share of vineyard area by variety in the province of Mendoza, as registered with INV in 2025 (vines in production). What is planted, not a rule. Includes grapes grown for everyday and bulk wine, such as Cereza and Criolla. Shares are of the varieties the atlas identifies as wine grapes; the other 8% of the registered vineyard area (mostly table and raisin grapes, or varieties not identified) is left out.",
+ "sources": [
+  {
+   "url": "https://datos.magyp.gob.ar/dataset/superficie-implantada-con-vinedos-republica-argentina",
+   "title": "Superficie con viñedos 2025 (vineyard area by variety, department and locality)",
+   "publisher": "Instituto Nacional de Vitivinicultura (INV), Argentina",
+   "licence": "CC BY 4.0",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  }
+ ],
+ "id": "ar-mendoza"
+}

@@ -1,0 +1,219 @@
+{
+ "id": "it-parrina",
+ "name": {
+  "local": "Parrina"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A1451",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1973-09-18",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A1451 — Parrina",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 6689"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-parrina.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   11.25791,
+   42.50467
+  ],
+  "bbox": [
+   11.10473,
+   42.40457,
+   11.35259,
+   42.60358
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "ansonica",
+   "cabernet-sauvignon",
+   "chardonnay-blanc",
+   "merlot-noir",
+   "sangiovese",
+   "sauvignon-blanc",
+   "vermentino"
+  ],
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Toscana in a minor share, which are not listed here. Main grapes as the single document lists them.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A1451",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1451_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
+   }
+  ],
+  "spec_names": {
+   "ansonica": "Ansonica",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "merlot-noir": "Merlot",
+   "sangiovese": "Prugnolo Gentile",
+   "sauvignon-blanc": "Sauvignon",
+   "vermentino": "Vermentino"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "vermentino",
+   "cabernet-sauvignon",
+   "ansonica",
+   "chardonnay-blanc",
+   "merlot-noir",
+   "sauvignon-blanc",
+   "sangiovese",
+   "trebbiano-toscano"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A1451",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1451_sd0.txt."
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 (Base ampelografica) 2.1 I vini a denominazione di origine controllata “Parrina” devono essere ottenuti dalle uve prodotte dai vigneti aventi, nell'ambito aziendale, la seguente composizione ampelografica: \"Parrina\" rosso e rosso riserva: Sangiovese minimo 70%. 1 Possono concorrere alla produzione di detto vino altri vitigni a bacca nera, idonei alla coltivazione nell’ambito della Regione Toscana, ad esclusione dell’Aleatico. “Parrina” Rosato: Sangiovese minimo 70%. Possono concorrere alla produzione di detto vino altri vitigni a bacca nera, idonei alla coltivazione nell’ambito della Regione Toscana, ad esclusione dell’Aleatico. \"Parrina\" bianco: Trebbiano Toscano dal 10% fino al 30%, Ansonica dal 30% fino al 50%, Vermentino dal 20% fino al 40%, Chardonnay e Sauvignon fino al 20% da soli o congiuntamente. Possono concorrere alla produzione di detto vino altri vitigni a bacca bianca, idonei alla coltivazione nell’ambito della Regione Toscana, ad esclusione del Moscato bianco. “Parrina” Vin Santo: Trebbiano Toscano dal 10% fino al 30%, Ansonica dal 30% fino al 50%, Vermentino dal 20% fino al 40%, Chardonnay e Sauvignon fino al 20% da soli o congiuntamente. Possono concorrere alla produzione di detto vino altri vitigni a bacca bianca, idonei alla coltivazione nell’ambito della Regione Toscana, ad esclusione del Moscato bianco. “Parrina\" Vermentino: Vermentino per almeno l'85%. Possono concorrere alla produzione di detto vino altri vitigni a bacca bianca, idonei alla coltivazione nell’ambito della Regione Toscana, ad esclusione del Moscato bianco, fino ad un massimo del 15%. \"Parrina\" Chardonnay: Chardonnay per almeno l'85%. Possono concorrere alla produzione di detto vino altri vitigni a bacca bianca, idonei alla coltivazione nell’ambito della Regione Toscana, ad esclusione del Moscato bianco, fino ad un massimo del 15%. \"Parrina\" Sauvignon: Sauvignon per almeno l'85%. Possono concorrere alla produzione di detto vino altri vitigni a bacca bianca, idonei alla coltivazione nell’ambito della Regione Toscana, ad esclusione del Moscato bianco, fino ad un massimo del 15%. \"Parrina\" Sangiovese e Sangiovese riserva: Sangiovese per almeno l'85%. Possono concorrere alla produzione di detto vino altri vitigni a bacca nera, idonei alla coltivazione nell’ambito della Regione Toscana, ad esclusione dell’Aleatico, fino ad un massimo del 15%. \"Parrina\" Cabernet Sauvignon: Cabernet Sauvignon per almeno l'85%. Possono concorrere alla produzione di detto vino altri vitigni a bacca nera, idonei alla coltivazione nell’ambito della Regione Toscana, ad esclusione dell’Aleatico, fino ad un massimo del 15%. 2 \"Parrina\" Merlot: Merlot per almeno l'85%. Possono concorrere alla produzione di detto vino altri vitigni a bacca nera, idonei alla coltivazione nell’ambito della Regione Toscana, ad esclusione dell’Aleatico, fino ad un massimo del 15%. 2.2 Si riportano nell'allegato n. 1 i vitigni complementari che possono concorrere alla produzione dei vini sopra indicati, iscritti nel Registro nazionale delle varietà di vite per uve da vino approvato con D.M. 7 maggio 2004 (pubblicato sulla G.U. n. 242 del 14 ottobre 2004), e successivi aggiornamenti.",
+   "lang": "it"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 70.0,
+   "max_yield_kg_ha": 10000.0,
+   "min_planting_density_vines_ha": 3300.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "White wine, also with reference to fermented vines, Chardonnay and Sauvignon; Vin Santo-Caratteristiche Organolettiche Short text description Color: straw yellow slightly golden, sometimes with greenish reflections in Vermentino; golden yellow up to the intense amber in Vin Santo. Odore: vinous, fine, fragrant, persistent, fruity in Vermentino, more intense and slightly aromatic in Sauvignon and Chardonnay; ethereal, intense in Vin Santo. Flavour: dry but velvety with light bitter aftertaste, wiser in Vermentino, more harmonious and elegant in Sauvignon and Chardonnay; harmonious, velvety and round in Vin Santo. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 11.50 in grams per liter expressed in tartaric acid Maximum volatile acid 30 (in milliquivalents per liter): Maximum sulphur dioxide (in milligrams per liter): White wine, also with reference to fermented vines, Chardonnay and Sauvignon; Vin Santo-Description General analytical Short text description Total minimum volume alcoholic strength (% vol); 11,50; 12,00 in Vermentino, Sauvignone Chardonnay; 16,00 in Vin Santo; Minimum total acidity (g/l):5,00 Maximum volatile acid (meq/l): 18,00; 30,00 in Vin Santo Extract does not reduce minimum ...",
+   "original": "Vino Bianco, anche con riferimento ai vitigni fermentino, Chardonnay e Sauvignon; Vin Santo-Caratteristiche Organolettiche Breve descrizione testuale Colore: giallo paglierino leggermente dorato, talvolta con riflessi verdognoli nel Vermentino; giallo dorato fino all’ambrato intenso nel Vin Santo. Odore: vinoso, fine, profumato, persistente, più fruttato nel Vermentino, più intenso e leggermente aromatico nel Sauvignon e Chardonnay; etereo, intenso nel Vin Santo. Sapore: secco ma vellutato con leggero retrogusto amarognolo, più sapido nel Vermentino, più armonico ed elegante nel Sauvignon e Chardonnay; armonico, vellutato e rotondo nel Vin Santo. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 11,50 in grammi per litro espresso in acido tartarico Acidità volatile massima 30 (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Vino Bianco, anche con riferimento ai vitigni fermentino, Chardonnay e Sauvignon; Vin Santo-Descrizione Analitiche generali Breve descrizione testuale Titolo alcolometrico volumico totale minimo (% vol); 11,50; 12,00 nel Vermentino, Sauvignone Chardonnay; 16,00 nel Vin Santo; Acidità totale minima (g/l):5,00 Acidità volatile massima (meq/l): 18,00; 30,00 nel Vin Santo Estratto non riduttore minimo  …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1451",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1451_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "Parrina DOC The production area is a small area in the pedocollinary environment to the north east of Orbetello The wine tradition of this territory dates back to the time of the Etruscans, who had learned the technique of cultivation of the vine through their contacts with the Mediterranean civilizations of the Phoenicians and Greeks, practices that were then spread by the Romans. The Tenuta la Parrina, which gives its name to the name, has a long tradition in wine production. The name “Parrina” derives from the Spanish “Parra” or pergola di vite. The winemakers apply production techniques to enhance the quality of the grapes so that the wine produced has unique peculiar characteristics",
+   "original": "Parrina DOC La zona di produzione è una piccola zona posta nell’ambiente pedocollinare a nord est di Orbetello La tradizione viticola di questo territorio risale al tempo degli Etruschi,che avevano appreso la tecnica della coltura della vite attraverso i loro contatti con le civiltà mediterranee dei fenici e dei greci, pratiche che vennero poi diffuse dai romani. La Tenuta la Parrina, che da il nome alla denominazione, vanta una lunga tradizione nella produzione vitivinicola. Il toponimo “Parrina” deriverebbe dallo spagnolo “Parra” ovvero pergola di vite. I viticoltori applicano tecniche produttive atte a valorizzare la qualità delle uve tanto che il vino prodotto ha caratteristiche peculiari uniche",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A1451",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1451_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

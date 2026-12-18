@@ -1,0 +1,158 @@
+{
+ "id": "us-paso-robles",
+ "name": {
+  "local": "Paso Robles",
+  "en": "Paso Robles"
+ },
+ "country": "US",
+ "parent": "us-central-coast",
+ "children": [
+  "us-adelaida-district",
+  "us-creston-district",
+  "us-el-pomar-district",
+  "us-paso-robles-estrella-district",
+  "us-paso-robles-geneseo-district",
+  "us-paso-robles-highlands-district",
+  "us-paso-robles-willow-creek-district",
+  "us-san-juan-creek",
+  "us-san-miguel-district",
+  "us-santa-margarita-ranch",
+  "us-templeton-gap-district"
+ ],
+ "classification": {
+  "scheme": "United States: American Viticultural Areas (27 CFR part 9)",
+  "level": "AVA",
+  "eu_type": null,
+  "register_id": "27 CFR § 9.84",
+  "status": "registered",
+  "year_created": {
+   "value": 1983,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    },
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.84",
+     "title": "27 CFR § 9.84 Paso Robles",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    }
+   ],
+   "note": "The AVA took effect on 1983-11-03."
+  },
+  "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+  "us_states": [
+   "CA"
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+   "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+   "accessed": "2026-12-13",
+   "tier": "scholarly",
+   "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+  },
+  {
+   "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.84",
+   "title": "27 CFR § 9.84 Paso Robles",
+   "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/us/us-paso-robles.geojson",
+  "boundary_source_tier": "scholarly",
+  "approx": false,
+  "resolution": "register_polygon",
+  "centroid": [
+   -120.53971,
+   35.61706
+  ],
+  "bbox": [
+   -120.94614,
+   35.31599,
+   -120.19495,
+   35.79235
+  ],
+  "sources": [
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly",
+    "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+   }
+  ],
+  "boundary_note": "Digitised by UC Davis from the boundary description in 27 CFR part 9. TTB's description and the USGS maps it names are the legal boundary."
+ },
+ "grapes": {
+  "permitted": [],
+  "unresolved": [],
+  "note": "An AVA sets no list of grape varieties. A wine labelled with the AVA's name must have at least 85% of its grapes grown inside the AVA, and must be fully finished in the State, or one of the States, where the AVA lies (27 CFR 4.25(e)(3)).",
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Electronic Code of Federal Regulations",
+    "accessed": "2026-12-13",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "boundary": {
+   "text": "The Paso Robles\nviticultural area is located within San\nLuis Obispo County, California. From\nthe point of beginning where the county\nlines of San Luis Obispo, Kings and\nKern Counties converge, the county line\nalso being the township line between\nT.24S. and T.25S., in R.16E.:\n(1) Then in a westerly direction along\nthis county line for 42 miles to the range\nline between R.9E. and R.10E.;\n(2) Then in a southerly direction for\n12 miles along the range line to the\nsouthwest of corner of T.26S. and\nR. 10E.;\n(3) Then in a southeasterly direction,\napproximately 5.5 miles to a point of\nintersection of the Dover Canyon Jeep\nTrail and Dover Canyon Road;\n(4) Then in an easterly direction along\nDover Canyon Road, approximately 1.5\nmiles, to the western border line of\nRancho Paso de Robles;\n(5) Then, following the border of the\nPaso Robles land grant, beginning in an\neasterly direction, to a point where it\nintersects the range line between R.11E.\nand R.12E.;\n(6) Then southeasterly for\napproximately 16.5 miles to the point of\nintersection of the township line\nbetween T.29S. and T.30S. and the\nrange line between R.12E. and R.13E.;\n(7) Then in an easterly direction along\nthe T.29S. and T.30S. line for\napproximately 3.1 miles to its\nintersection with the eastern boundary\nline of the Los Padres National Forest;\n(8) Then in a southeasterly direction\nalong the eastern boundary line of the\nLos Padres National Forest for\napproximately 4.1 miles to its\nintersection with the R.13E. and R.14E.\nline;\n(9) Then in a northerly direction along\nthe R.13E. and R.14E. line for\napproximately 8.7 miles to its\nintersection with the T.28S. and T.29S.\nline;\n(10) Then in an easterly direction for\napproximately 18 miles to the range line\nbetween R.16E. and R.17E.;\n(11) Then in a northerly direction for\napproximately 24 miles to the point of\nbeginning.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.84",
+     "title": "27 CFR § 9.84 Paso Robles",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    },
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "An American Viticultural Area (AVA) certifies only where the grapes were grown; federal rules set no grape list for it."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

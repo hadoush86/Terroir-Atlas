@@ -1,0 +1,152 @@
+{
+ "id": "us-clear-lake",
+ "name": {
+  "local": "Clear Lake",
+  "en": "Clear Lake"
+ },
+ "country": "US",
+ "parent": "us-north-coast",
+ "children": [
+  "us-big-valley-district-lake-county",
+  "us-high-valley",
+  "us-kelsey-bench-lake-county",
+  "us-red-hills-lake-county",
+  "us-upper-lake-valley"
+ ],
+ "classification": {
+  "scheme": "United States: American Viticultural Areas (27 CFR part 9)",
+  "level": "AVA",
+  "eu_type": null,
+  "register_id": "27 CFR § 9.99",
+  "status": "registered",
+  "year_created": {
+   "value": 1984,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    },
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.99",
+     "title": "27 CFR § 9.99 Clear Lake",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    }
+   ],
+   "note": "The AVA took effect on 1984-06-07."
+  },
+  "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+  "us_states": [
+   "CA"
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+   "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+   "accessed": "2026-12-13",
+   "tier": "scholarly",
+   "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+  },
+  {
+   "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.99",
+   "title": "27 CFR § 9.99 Clear Lake",
+   "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/us/us-clear-lake.geojson",
+  "boundary_source_tier": "scholarly",
+  "approx": false,
+  "resolution": "register_polygon",
+  "centroid": [
+   -122.78662,
+   39.01597
+  ],
+  "bbox": [
+   -122.99872,
+   38.84235,
+   -122.53023,
+   39.21577
+  ],
+  "sources": [
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly",
+    "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+   }
+  ],
+  "boundary_note": "Digitised by UC Davis from the boundary description in 27 CFR part 9. TTB's description and the USGS maps it names are the legal boundary."
+ },
+ "grapes": {
+  "permitted": [],
+  "unresolved": [],
+  "note": "An AVA sets no list of grape varieties. A wine labelled with the AVA's name must have at least 85% of its grapes grown inside the AVA, and must be fully finished in the State, or one of the States, where the AVA lies (27 CFR 4.25(e)(3)).",
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Electronic Code of Federal Regulations",
+    "accessed": "2026-12-13",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "boundary": {
+   "text": "Lower Lake Quadrangle Map (15 minute series); From the beginning point on Mt. Hannah in Section 16, Township 12 North (T12N), Range 8 West (R8W), identified as having an elevation of 3,978 feet, the boundary runs - (1) East-southeasterly in a straight line to the point on Seigler Mountain in Section 23, T12N/R8W, identified as having an elevation of 3,692 feet; (2) Then east-southeasterly in a straight line to the point on Childers Peak in Section 34, T12N/R7W, identified as having an elevation of 2,188 feet; (3) Then east-northeasterly in a straight line to the point on the southeast corner of Section 25, T12N/R7W; (4) Then northeasterly in a straight line to the point in Section 16, T12N/R6W, identified as being the “Baker Mine;” (5) Then northwesterly in a straight line to the point at the southeast corner of Section 23, T13N/R7W; (6) Then northerly along the east line of Sections 23, 14, 11, and 2, to the point at the northeast corner of Section 2, T13N/R7W, on the Clearlake Oaks Quadrangle map; Clearlake Oaks Quadrangle Map (15 minute series); Continuing from the northeast corner of Section 2, T13N/R7W - (7) Then northwesterly in a straight line to the point in Section 21, T14N/R7W, at the top of Round Mountain (8) Then northwesterly in a straight line to the southeast corner of Section 4, T14N/R8W; Lakeport Quadrangle Map (15 minute series); Continuing from the southeast corner of Section 4, T14N/R8W, on the Clearlake Oaks Quadrangle Map - (9) Then northwesterly on the Lakeport Quadrangle in a straight line to a point on Charlie Alley Peak in Section 28, T16N/R9W, identified as having an elevation of 3,482 feet; (10) Then westerly in a straight line to a point on Hells Peak in Section 29, T16N/R10W, identified as having an elevation of 2,325 feet; (11) Then southeasterly in a straight line, crossing onto the Upper Lake quadrangle, to the intersection of the 1,600-foot elevation contour and an unnamed 4-wheel drive road in Section 9, T15N/R10W; (12) Then northwesterly, then southwesterly along the 1,600-foot elevation contour to a point in Section 8, T15N/R10W, that is due north of the westernmost structure in a row of three structures located south of Scotts Creek; (13) Then south in a straight line, crossing over Scotts Creek and the westernmost structure, to the intersection with an unnamed, unimproved road and the 1,600-foot elevation contour in Section 17, T15N/R10W; (14) Then generally east along the 1,600-foot elevation contour to its second intersection with an unnamed, unimproved road in section 15, T15N/R10W; (15) The southeasterly in a straight line to a point on Griner Peak in Section 23, T15N/R10W, identified as having an elevation of 2,132 feet; (16) Then southwesterly in a straight line to a point on Scotts Mountain in Section 8, T14N/R10W, identified as having an elevation of 2,380 feet; (17) Then southeasterly in a straight line to a point on Lakeport Peak in Section 35, T14N/R10W, identified as having an elevation of 2,180 feet; Kelseyville Quadrangle Map (15 minute series); Continuing from Lakeport Peak in Section 35, T14N/R10W, on the Lakeport Quadrangle Map - (18) Then southeasterly in a straight line to the point at the southwest corner of Section 1, T13N/R10W; (19) Then south by southeast in a straight line to the point at the southeast corner of Section 36, T13N/R10W; (20) Then south by southeasterly in a straight line to the point at the southwest corner of Section 18, T12N/R8W; (21) Then east by northeast in a straight line to the beginning point at Mount Hannah, Section 16, T12N/R8W, on the Lower Lake Quadrangle Map.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.99",
+     "title": "27 CFR § 9.99 Clear Lake",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    },
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "An American Viticultural Area (AVA) certifies only where the grapes were grown; federal rules set no grape list for it."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

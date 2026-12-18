@@ -1,0 +1,202 @@
+{
+ "id": "es-ribera-del-duero",
+ "name": {
+  "local": "Ribera del Duero"
+ },
+ "country": "ES",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-ES-A0626",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the date of the national recognition (Spanish or regional order) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "1986-06-13"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-ES-A0626 — Ribera del Duero",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5934"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "boundary",
+   "hierarchy",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "rosé wines\n\nA brief textual description The rosé wines of the DEP Ribera del Duero stand out for their living colors and their fruity nose. They are hot and light and have an appropriate and balanced acidity.\n\nGeneral analytical characteristics Maximum total alcoholic strength (% vol): Minimum actual alcoholic strength (% vol):\n\nMinimum total diversity:\n\n4.3 g / l expressed as tartaric acid\n\nMaximum Volsatile Acidity (at 0.833 milliequivalents per litre): Maximum total content 180 of sulfurous anhydride (at milligrams per litre):\n\nTECHNICAL EXPEDIENT\n\nRed wine\n\nBrief textual description Young dyed wines are also of living colors and important cape. They are fruity, intense and, at mouth, well structured, living and balanced and with appropriate acidity. The old dyed wines stand out for their living colors with a very good cape and with blue tones that stay at once. They are very complex with fruity tones and wood presence. They are powerful and at the same time elegant and very balanced....",
+   "original": "Vino rosado\n\nBreve descripción textual Los vinos rosados de la DOP Ribera del Duero destacan por sus colores vivos y su nariz afrutada. En boca son refrescantes, ligeros, de acidez adecuada y equilibrados.\n\nCaracterísticas analíticas generales Grado alcohólico volumétrico total máximo (en % vol): Grado alcohólico volumétrico adquirido mínimo (en % vol):\n\nAcidez total mínima:\n\n4,3 en gramos por litro expresado en ácido tartárico\n\nAcidez volátil máxima (en 0,833 miliequivalentes por litro): Contenido máximo total 180 de anhídrido sulfuroso (en miligramos por litro):\n\nEXPEDIENTE TÉCNICO\n\nVino tinto\n\nBreve descripción textual Los vinos tintos jóvenes son también de colores vivos e importante capa. En nariz son afrutados, intensos y, en boca, bien estructurados, vivos, equilibrados y de acidez adecuada. Los vinos tintos envejecidos destacan por sus colores vivos, con muy buena capa y con tonos azulados que permanecen en el tiempo. En nariz, son muy complejos con tonos afrutados y presencia de la madera. En boca son potentes y, a la vez, elegantes, muy equilibrados. …",
+   "lang": "es",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-ES-A0626",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-ES-A0626_sd0.txt. Machine translation (Argos Translate, offline) of the official Spanish text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "A clear description A climate with a marked contintionality with high thermal oscillations (year and daily, especially during maturation) and low level of rainfall, the high mean altitude, the area and a variety adapted to the Tempranillo (Inta del País) environment allow to get some wines with a very balanced acidity and great structure starring with very sweet tannins. These wines, especially suitable for care, are obtained as long as they have been put into practice with a view to limiting their performance.",
+   "original": "Breve descripción Un clima de marcada continentalidad con fuertes oscilaciones térmicas (anual y diaria; en especial , durante la maduración) y de bajo nivel de precipitaciones, la elevada altitud media, el terruño de la zona y una variedad adaptada al entorno Tempranillo (Tinta del País) permiten la obtención de unos vinos con una acidez muy equilibrada y gran estructura protagonizada por taninos muy dulces. Estos vinos, especialmente aptos para la guarda, se consiguen, siempre y cuando, se practique una viticultura tendente a la limitación de rendimientos.",
+   "lang": "es",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-ES-A0626",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-ES-A0626_sd0.txt. Machine translation (Argos Translate, offline) of the official Spanish text; the original is shown alongside."
+    }
+   ]
+  }
+ },
+ "grapes": {
+  "permitted": [
+   "albillo-mayor",
+   "cabernet-sauvignon",
+   "garnacha-tinta",
+   "merlot-noir",
+   "tempranillo-tinto",
+   "cot"
+  ],
+  "unresolved": [],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-ES-A0626",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Downloaded from https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/31201; text saved as pipeline/raw/specs/PDO-ES-A0626_sd0.txt."
+   }
+  ],
+  "spec_names": {
+   "albillo-mayor": "Albillo Mayor",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "garnacha-tinta": "Garnacha Tinta",
+   "merlot-noir": "Merlot",
+   "tempranillo-tinto": "Tempranillo",
+   "cot": "Malbec N"
+  },
+  "principal": [
+   "tempranillo-tinto"
+  ],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits."
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 68.4,
+   "max_yield_kg_ha": 9500.0,
+   "min_planting_density_vines_ha": 2000.0
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   -3.84277,
+   41.65324
+  ],
+  "bbox": [
+   -4.39494,
+   41.48056,
+   -3.175,
+   41.86302
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://query.wikidata.org/",
+    "title": "Wikidata: coordinates of Spanish municipalities",
+    "publisher": "Wikidata (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "secondary",
+    "note": "Saved as pipeline/raw/es_wikidata/es_muni.json, es_muni_regional.json and es_ine.json"
+   }
+  ],
+  "boundary_note": "Centre of the main cluster of the 81 municipalities placed from the product specification's list. This is a marker, not the boundary."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Wine colour",
+    "names": [
+     "Roble",
+     "Crianza",
+     "Reserva",
+     "Gran Reserva"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "Vino tinto: Tempranillo (Tinta del País)"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1986-06-13; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

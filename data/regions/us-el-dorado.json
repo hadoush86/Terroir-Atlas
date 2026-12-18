@@ -1,0 +1,153 @@
+{
+ "id": "us-el-dorado",
+ "name": {
+  "local": "El Dorado",
+  "en": "El Dorado"
+ },
+ "country": "US",
+ "parent": "us-sierra-foothills",
+ "children": [
+  "us-fair-play"
+ ],
+ "classification": {
+  "scheme": "United States: American Viticultural Areas (27 CFR part 9)",
+  "level": "AVA",
+  "eu_type": null,
+  "register_id": "27 CFR § 9.61",
+  "status": "registered",
+  "year_created": {
+   "value": 1983,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    },
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.61",
+     "title": "27 CFR § 9.61 El Dorado",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    }
+   ],
+   "note": "The AVA took effect on 1983-11-14."
+  },
+  "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+  "us_states": [
+   "CA"
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+   "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+   "accessed": "2026-12-13",
+   "tier": "scholarly",
+   "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+  },
+  {
+   "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.61",
+   "title": "27 CFR § 9.61 El Dorado",
+   "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/us/us-el-dorado.geojson",
+  "boundary_source_tier": "scholarly",
+  "approx": false,
+  "resolution": "register_polygon",
+  "centroid": [
+   -120.74369,
+   38.73847
+  ],
+  "bbox": [
+   -121.07513,
+   38.50238,
+   -120.47627,
+   39.01046
+  ],
+  "sources": [
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly",
+    "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+   }
+  ],
+  "boundary_note": "Digitised by UC Davis from the boundary description in 27 CFR part 9. TTB's description and the USGS maps it names are the legal boundary."
+ },
+ "grapes": {
+  "permitted": [],
+  "unresolved": [],
+  "note": "An AVA sets no list of grape varieties. A wine labelled with the AVA's name must have at least 85% of its grapes grown inside the AVA, and must be fully finished in the State, or one of the States, where the AVA lies (27 CFR 4.25(e)(3)).",
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Electronic Code of Federal Regulations",
+    "accessed": "2026-12-13",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "boundary": {
+   "text": "(1) The beginning point of the boundaries is the intersection of the North Fork of the American River (also the boundary line between El Dorado and Placer Counties) and the township line “T. 11 N./T. 12 N.” (“Pilot Hill” Quadrangle); (2) Thence northeast along the North Fork of the American River to its divergence with the Middle Fork of the American River, continuing then, following the Middle Fork of the American River to its intersection with the Rubicon River which continues as the boundary line between El Dorado and Placer Counties (“Auburn,” “Greenwood,” “Georgetown,” “Foresthill,” and “Michigan Bluff” Quadrangles); (3) Thence southeast along the Rubicon River to its intersection with the range line “R. 11 E./R. 12 E.” (“Tunnel Hill” Quadrangle); (4) Thence south along the range line through T. 13 N. and T. 12 N., to its intersection with the township line “T. 12 N./T. 11 N.” (“Tunnel Hill” and “Slate Mountain” Quadrangles); (5) Thence east along the range line to its intersection with the range line “R. 12 E./R. 13 E.” (“Slate Mountains” and “Pollock Pines” Quadrangles); (6) Thence south along the range line to its intersection with the township line “T. 11 N./T. 10 N.” (“Pollock Pines” Quadrangle); (7) Thence east along the township line to its intersection with the range line “R. 13 E./R. 14 E.” (“Pollock Pines” and “Stump Spring” Quadrangles); (8) Thence south along the range line through T. 10 N., T. 9 N., and T. 8 N. to its intersection with the South Fork of the Cosumnes River (also the boundary line between El Dorado and Amador Counties) (“Stump Spring” and “Caldor” Quadrangles); (9) Thence west and northwest along the South Fork of the Cosumnes River to its intersection with range line “R. 11 E./R. 10 E.” (“Caldor,” “Omo Ranch,” “Aukum,” and “Fiddletown” Quadrangles); (10) Thence north along the range line to its intersection with the township line “T. 8 N./T. 9 N.” (“Fiddletown” Quadrangle); (11) Thence west along the township line to its intersection with range line “R. 10 E./R. 9 E.” (“Fiddletown” and “Latrobe” Quadrangles); (12) Thence north along the range line to its intersection with U.S. Route 50; (13) Thence west along U.S. Route 50 to its intersection with Cameron Park Drive; (14) Thence north along Cameron Park Drive to its intersection with Green Valley Road; (15) Thence east along Green Valley Road to its intersection with range line R.10 E/ R.9 E; (16) Thence north along the range line to its intersection with the township line T.10 N./ T.11 N; (17) Thence east along the township line approximately 4,000 feet to its intersection with the range line “R. 9 E./R. 10 E.” (“Coloma” Quadrangle); (18) Thence north on the range line to its intersection with the township line “T. 11 N./T. 12 N.” (“Coloma” Quadrangle); and (19) Thence west along the township line to the point of beginning (“Coloma” and “Pilot Hill” Quadrangles).",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.61",
+     "title": "27 CFR § 9.61 El Dorado",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    },
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "An American Viticultural Area (AVA) certifies only where the grapes were grown; federal rules set no grape list for it."
+   }
+  ],
+  "checks": [
+   {
+    "what": "Boundary against Sierra Foothills",
+    "why": "About 77% of this area's mapped boundary lies inside Sierra Foothills, which is listed as its parent. Areas drawn under separate official rules can cross each other's lines, so this need not be an error."
+   }
+  ],
+  "checked": "2026-12-15"
+ }
+}

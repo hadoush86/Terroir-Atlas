@@ -1,0 +1,236 @@
+{
+ "id": "it-terra-d-otranto",
+ "name": {
+  "local": "Terra d'Otranto"
+ },
+ "country": "IT",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-IT-A0572",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2011-12-13",
+  "national_tier": "DOC",
+  "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
+  "national_tier_source": {
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Elenco alfabetico dei vini DOP italiani (Elenchi e disciplinari vini DOP e IGP)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF); texts under CC BY 3.0 IT / 4.0 per the site's legal notes",
+   "accessed": "2026-12-12",
+   "tier": "official",
+   "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  }
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-IT-A0572 — Terra d'Otranto",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 5569"
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "grape principal/secondary split",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/it/it-terra-d-otranto.geojson",
+  "boundary_source_tier": "scholarly_municipal",
+  "approx": false,
+  "resolution": "municipality",
+  "centroid": [
+   17.87171,
+   40.3411
+  ],
+  "bbox": [
+   16.69657,
+   39.78973,
+   18.52046,
+   40.89215
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Union of the municipalities listed in the product specification (2021 snapshot); where the legal delimitation is parcel-level this outline is larger than the legal area."
+ },
+ "grapes": {
+  "permitted": [
+   "aleatico",
+   "chardonnay-blanc",
+   "fiano",
+   "lagorthi",
+   "malvasia-bianca-lunga",
+   "malvasia-nera-di-basilicata",
+   "malvasia-nera-di-brindisi",
+   "negro-amaro",
+   "primitivo"
+  ],
+  "unresolved": [],
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Puglia in a minor share, which are not listed here. Main grapes as the single document lists them.",
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-IT-A0572",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0572_sd0.txt."
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinari di produzione dei vini DOP (DOCG e DOC), article 2 (base ampelografica)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Text of article 2 saved as pipeline/raw/it_disciplinari/art2.json; consolidated versions as the ministry publishes them."
+   }
+  ],
+  "spec_names": {
+   "aleatico": "Aléatico",
+   "chardonnay-blanc": "Chardonnay",
+   "fiano": "Fiano",
+   "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
+   "malvasia-nera-di-basilicata": "Malvasia Nera Di Basilicata",
+   "malvasia-nera-di-brindisi": "Malvasia Nera Di Brindisi",
+   "negro-amaro": "Negro Amaro",
+   "lagorthi": "Pampanuto",
+   "primitivo": "Primitivo"
+  },
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "aleatico",
+   "negro-amaro",
+   "malvasia-nera-di-brindisi",
+   "malvasia-nera-di-basilicata",
+   "malvasia-22968",
+   "malvasia-bianca-lunga",
+   "malvasia-bianca-di-candia",
+   "malvasia-bianca",
+   "primitivo",
+   "lagorthi",
+   "fiano",
+   "chardonnay-blanc"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia single document PDO-IT-A0572",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0572_sd0.txt."
+  },
+  "proportion_rules": {
+   "text": "Articolo 2 Base ampelografia La denominazione di origine controllata “Terra d’Otranto” Bianco, senza specificazione di vitigno, è riservata ai vini ottenuti dalla vinificazione delle uve provenienti da vigneti composti in ambito aziendale dalla varietà Chardonnay per almeno il 75%; possono concorrere alla produzione di detti vini, da sole o congiuntamente, le uve di altri vitigni a bacca bianca, idonei alla coltivazione nella regione Puglia, per la zona di produzione omogenea “Salento Arco Jonico – Salentino”, presenti in ambito aziendale, nella misura 1 massima del 25 % - iscritti nel registro nazionale delle varietà di vite per uve da vino approvato, con D.M. 7 maggio 2004 e successivi aggiornamenti riportati nell’allegato 1 del presente disciplinare. La denominazione di origine controllata “Terra d’Otranto” Rosso, senza specificazione di vitigno, è riservata ai vini ottenuti dalla vinificazione delle uve, provenienti da vigneti composti in ambito aziendale dalle varietà Negroamaro, Primitivo, Malvasia Nera, Malvasia Nera di Lecce, Malvasia Nera di Brindisi, Malvasia Nera di Basilicata, da sole o congiuntamente per almeno il 75%; possono concorrere alla produzione di detti vini, da sole o congiuntamente, anche le uve di altri vitigni a bacca nera, idonei alla coltivazione nella regione Puglia per la zona di produzione omogenea “Salento - Arco Jonico – Salentino”, presenti in ambito aziendale, nella misura massima del 25% come sopra identificati, riportati nell’allegato 1 del presente disciplinare. La denominazione di origine controllata “Terra d’Otranto” Rosato senza specificazione di vitigno è riservata ai vini ottenuti dalla vinificazione delle uve provenienti dal vigneti composti in ambito aziendale dalle varietà Negroamaro, Primitivo, Malvasia Nera, Malvasia Nera di Lecce, Malvasia Nera di Brindisi, Malvasia Nera di Basilicata da sole o congiuntamente, per almeno il 75%; possono concorrere alla produzione di detti vini, da sole o congiuntamente, anche le uve di altri vitigni a bacca nera, idonei alla coltivazione nella regione Puglia per la zona di produzione omogenea “Salento - Arco Jonico – Salentino”, presenti in ambito aziendale, nella misura massima del 25 % come sopra identificati, riportati nell’allegato 1 del presente disciplinare. La denominazione di origine controllata “Terra d’Otranto”, con la specificazione di vitigno Chardonnay, è riservata ai vini ottenuti dalla vinificazione delle uve provenienti da vigneti composti in ambito aziendale dal medesimo vitigno per almeno il 90%; possono concorrere alla produzione di detti vini, da sole o congiuntamente, le uve di altri vitigni a bacca bianca, idonei alla coltivazione nella regione Puglia per la zona di produzione omogenea “Salento - Arco Jonico – Salentino”, presenti in ambito aziendale, nella misura massima del 10 % come sopra identificati. La denominazione di origine controllata “Terra d’Otranto”, con la specificazione di vitigno Malvasia Bianca, è riservata ai vini ottenuti dalla vinificazione delle uve provenienti da vigneti composti in ambito aziendale dai vitigni Malvasia Bianca, Malvasia di Candia, Malvasia Bianca Lunga, da sole o congiuntamente, per almeno il 90%; possono concorrere alla produzione di detti vini, da sole o congiuntamente, le uve di altri vitigni a bacca bianca, idonei alla coltivazione nella regione Puglia per la zona di produzione omogenea “Salento Arco Jonico – Salentino”, presenti in ambito aziendale, nella misura massima del 10 % come sopra identificati. La denominazione di origine controllata “Terra d’Otranto”, con la specificazione di vitigno Fiano, è riservata ai vini ottenuti dalla vinificazione delle uve provenienti da vigneti composti in ambito aziendale dal medesimo vitigno per almeno il 90%; possono concorrere alla produzione di detti vini, da sole o congiuntamente, le uve di altri vitigni a bacca bianca, idonei alla coltivazione nella regione Puglia per la zona di produzione omogenea “Salento - Arco Jonico – Salentino”, presenti in ambito aziendale, nella misura massima del 10 % come sopra identificati. La denominazione di origine controllata “Terra d’Otranto”, con la specificazione di vitigno Verdeca, è riservata ai vini ottenuti dalla vinificazione delle uve provenienti da vigneti composti in ambito aziendale dal medesimo vitigno per almeno il 90%; possono concorrere alla produzione di detti vini, da sole o congiuntamente, le uve di altri vitigni a bacca bianca, idonei alla coltivazione nella regione Puglia per la zona di produzione omogenea “Salento - Arco Jonico – Salentino”, presenti in ambito aziendale, nella misura massima del 10 % come sopra identificati. 2 La denominazione di origine controllata “Terra d’Otranto”, con la specificazione di vitigno Aleatico, è riservata ai vini ottenuti dalla vinificazione delle uve provenienti da vigneti composti in ambito aziendale dal medesimo vitigno per almeno il 90%; possono concorrere alla produzione di detti vini, da sole o congiuntamente, le uve di altri vitigni a bacca nera, idonei alla coltivazione nella regione Puglia per la zona di produzione omogenea “Salento - Arco Jonico – Salentino”, presenti in ambito aziendale, nella misura massima del 10 % come sopra identificati. La denominazione di origine controllata “Terra d’Otranto”, con la specificazione di vitigno Malvasia Nera, è riservata ai vini ottenuti dalla vinificazione delle uve provenienti da vigneti composti in ambito aziendale dai vitigni Malvasia Nera, Malvasia Nera di Lecce, Malvasia Nera di Brindisi, Malvasia Nera di Basilicata, da sole o congiuntamente, per almeno il 90%; possono concorrere alla produzione di detti vini, da sole o congiuntamente, le uve di altri vitigni a bacca nera, idonei alla coltivazione nella regione Puglia per la zona di produzione omogenea “Salento - Arco Jonico – Salentino”, presenti in ambito aziendale, nella misura massima del 10 % come sopra identificati. La denominazione di origine controllata “Terra d’Otranto”, con la specificazione di vitigno Primitivo, è riservata ai vini ottenuti dalla vinificazione delle uve provenienti da vigneti composti in ambito aziendale dal medesimo vitigno, per almeno il 90%; possono concorrere alla produzione di detti vini, da sole o congiuntamente, le uve di altri vitigni a bacca nera, idonei alla coltivazione nella regione Puglia per la zona di produzione omogenea “Salento - Arco Jonico – Salentino”, presenti in ambito aziendale, nella misura massima del 10 % come sopra identificati. La denominazione di origine controllata “Terra d’Otranto” Bianco nella tipologia Spumante, senza specificazione di vitigno, è riservata ai vini ottenuti dalla vinificazione delle uve provenienti da vigneti composti in ambito aziendale dalla varietà Chardonnay per almeno il 75%; possono concorrere alla produzione di detti vini, da sole o congiuntamente, le uve di altri vitigni a bacca bianca e nera, idonei alla coltivazione nella regione Puglia per la zona di produzione omogenea “Salento Arco Jonico – Salentino”, presenti in ambito aziendale, nella misura massima del 25 % come sopra identificati, riportati nell’allegato 1 del presente disciplinare. La denominazione di origine controllata “Terra d’Otranto”, con la specificazione di vitigno Fiano, Verdeca, Malvasia Bianca e Chardonnay, anche nella tipologia e Frizzante , è riservata ai vini ottenuti dalla vinificazione delle uve provenienti da vigneti composti in ambito aziendale dalla varietà corrispondenti per almeno il 90%. (Per la specificazione del vitigno Malvasia Bianca, la base ampelografica dei vigneti può essere composta dalle varietà Malvasia Bianca, Malvasia di Candia, Malvasia Bianca Lunga; possono concorrere alla produzione di detti vini, da sole o congiuntamente, le uve di altri vitigni a bacca bianca, idonei alla coltivazione nella regione Puglia per la zona di produzione omogenea “Salento Arco Jonico – Salentino”, presenti in ambito aziendale, nella misura massima del 10 % come sopra identificati. La denominazione di origine controllata “Terra d’Otranto” Rosato nella tipologia frizzante, spumante senza specificazione di vitigno, è riservata ai vini ottenuti dalla vinificazione delle uve provenienti da vigneti composti in ambito aziendale dalla varietà Negroamaro, da sole o congiuntamente per almeno il 70%; possono concorrere alla produzione di detti vini, da sole o congiuntamente, anche le uve di altri vitigni a bacca nera, idonei alla coltivazione nella regione Puglia per la zona di produzione omogenea “Salento - Arco Jonico – Salentino”, presenti in ambito aziendale, nella misura massima del 30 % come sopra identificati, riportati nell’allegato 1 del presente disciplinare. 3",
+   "lang": "it"
+  }
+ },
+ "styles": {
+  "eu_categories": [
+   "Semi-Sparkling Wine",
+   "Sparkling Wine",
+   "Wine"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 77.0,
+   "max_yield_kg_ha": 11000.0,
+   "min_planting_density_vines_ha": 4000.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "(1) PDO “Terra d’Otranto” Bianco Short text description Color: straw yellow more or less intense, with any green reflections; Odor: characteristic, delicate, fruity if young. Taste: fresh and harmonious. Minimum total volume alcoholic strength: 11.50% vol. Extract not reduced minimum: 15.0 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 5 in grams per liter expressed in tartaric acid Maximum volatile acid (in milliquivalents per liter): Maximum sulphur dioxide (in milligrams per liter): “Terra d’Otranto” Rosato also Frizzante Short text description Color: straw yellow more or less intense, with any green reflections; Odor: characteristic, delicate, fruity if young. Taste: fresh and harmonious. Minimum total volume alcoholic strength: 12.50% vol. Extract not reduced minimum: 22,0 g/l. ...",
+   "original": "(1) DOP “Terra d’Otranto” Bianco Breve descrizione testuale Colore: giallo paglierino più o meno intenso, con eventuali riflessi verdolini; Odore: caratteristico, delicato, fruttato se giovane. Sapore: fresco e armonico. Titolo alcolometrico volumico totale minimo: 11,50% vol. Estratto non ridutttore minimo: 15,0 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): “Terra d’Otranto” Rosato anche Frizzante Breve descrizione testuale Colore: giallo paglierino più o meno intenso, con eventuali riflessi verdolini; Odore: caratteristico, delicato, fruttato se giovane. Sapore: fresco e armonico. Titolo alcolometrico volumico totale minimo: 12,50% vol. Estratto non ridutttore minimo: 22,0 g/l. …",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0572",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0572_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "DOC \"Terra d'Otranto\" The area of vines for the production of DOP wines \"terra d'Otranto\" is the area of the Jonian arch. The village is varied, from the Salento peninsula with limestone reliefs, to the red and sandy lands of the toast and tarantino, from deep to little deep. The senses of tree-lined and brush system contribute to giving the wine the peculiar qualities, as well as the human factor, which in the centuries of history has, with the experience and technological research refined and optimized the experience and technological research refined and optimized wine production. The climate is Mediterranean with warm summers and mild winters; the annual rainfall is around 650 mm..",
+   "original": "DOC \"Terra d'Otranto\" L’areale dei vitigni atti all’ottenimento dei vini DOP “terra d’Otranto” è il comprensorio dell’arco jonico. Il paeseggio si presenta vario, dalla penisola salentina con rilievi calcarei, alle terre rosse e sabbiose del brindisino e tarantino, da profondi a poco profondi. I senti di impianto ad alberello e spalliera contribuiscono a conferire al vino le peculiari qualità, nonché il fattore umano, che nei secoli di storia ha, con l’esperienza e la ricerca tecnologica affinato ed ottimizzato la l’esperienza e la ricerca tecnologica affinato ed ottimizzato la produzione vitivinicola. Il clima è di tipo mediterraneo con estati calde ed inverni miti; la piovosità annuale si attesta attorno 650 mm..",
+   "lang": "it",
+   "machine_translated": true,
+   "translated_by": "argos",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-IT-A0572",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0572_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grapes named for a wine but not linked",
+    "names": [
+     "Terra d’Otranto Malvasia nera: Malvasia nera"
+    ],
+    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2011-12-13; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

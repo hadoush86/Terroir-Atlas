@@ -1,0 +1,95 @@
+{
+ "basis": "planted_area",
+ "kind": "typical",
+ "area": {
+  "level": "county",
+  "names": [
+   "San Bernardino"
+  ],
+  "label": "San Bernardino County"
+ },
+ "year": 2025,
+ "total_ha": 14,
+ "grapes": [
+  {
+   "name": "Grenache",
+   "colour": "red",
+   "pct": 32.4,
+   "ha": 4,
+   "id": "garnacha-tinta"
+  },
+  {
+   "name": "Cabernet Sauvignon",
+   "colour": "red",
+   "pct": 11.8,
+   "ha": 2,
+   "id": "cabernet-sauvignon"
+  },
+  {
+   "name": "Mission",
+   "colour": "red",
+   "pct": 8.8,
+   "ha": 1,
+   "id": "listan-prieto"
+  },
+  {
+   "name": "Petite Sirah",
+   "colour": "red",
+   "pct": 8.8,
+   "ha": 1,
+   "id": "durif"
+  },
+  {
+   "name": "Sangiovese",
+   "colour": "red",
+   "pct": 8.8,
+   "ha": 1,
+   "id": "sangiovese"
+  },
+  {
+   "name": "Syrah",
+   "colour": "red",
+   "pct": 8.8,
+   "ha": 1,
+   "id": "syrah"
+  },
+  {
+   "name": "Cabernet Franc",
+   "colour": "red",
+   "pct": 5.9,
+   "ha": 1,
+   "id": "cabernet-franc"
+  },
+  {
+   "name": "Merlot",
+   "colour": "red",
+   "pct": 5.9,
+   "ha": 1,
+   "id": "merlot-noir"
+  }
+ ],
+ "other_pct": 8.8,
+ "colours": {
+  "red": 100.0
+ },
+ "note": "Share of wine-grape area planted in San Bernardino County in 2025. Published per county, so this describes the county as a whole, not only Yucaipa Valley. What is planted, not a rule: US wine areas do not restrict grape varieties.",
+ "sources": [
+  {
+   "url": "https://www.nass.usda.gov/Statistics_by_State/California/Publications/Specialty_and_Other_Releases/Grapes/Acreage/",
+   "title": "California Grape Acreage Report, 2025 crop (Tables 6 and 7: wine grape acreage by variety and county)",
+   "publisher": "USDA National Agricultural Statistics Service, Pacific Regional Field Office",
+   "licence": "Public domain (US Government work)",
+   "accessed": "2026-12-16",
+   "tier": "official"
+  },
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (county list per AVA)",
+   "publisher": "UC Davis Library, AVA Digitizing Project",
+   "licence": "CC0",
+   "accessed": "2026-12-16",
+   "tier": "scholarly"
+  }
+ ],
+ "id": "us-yucaipa-valley"
+}

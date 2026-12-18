@@ -1,0 +1,157 @@
+{
+ "id": "cn-yantai-pu-tao-jiu",
+ "name": {
+  "local": "烟台葡萄酒",
+  "alt": [
+   "Yantai Pu Tao Jiu"
+  ],
+  "translit": "Yantai Pu Tao Jiu"
+ },
+ "country": "CN",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PGI",
+  "eu_type": "PGI",
+  "register_id": "PGI-CN-2716",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+  },
+  "governing_body": null,
+  "eu_protection_date": "2021-03-01"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PGI-CN-2716 — 烟台葡萄酒 / Yantai Pu Tao Jiu",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 17909"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "national level (AOC/DOCG/DOC/IGT...)",
+   "hierarchy",
+   "boundary",
+   "all content groups"
+  ]
+ },
+ "grapes": {
+  "permitted": [
+   "cabernet-sauvignon",
+   "carmenere",
+   "cabernet-franc",
+   "gamay-noir",
+   "merlot-noir",
+   "verdot-petit",
+   "pinot-noir",
+   "syrah",
+   "chardonnay-blanc",
+   "welschriesling",
+   "manseng-petit-blanc",
+   "chenin-blanc",
+   "gewuerztraminer",
+   "muscat-a-petits-grains-blancs",
+   "pinot-blanc",
+   "pinot-gris",
+   "sauvignon-blanc",
+   "semillon",
+   "riesling-weiss",
+   "muscat-hamburg"
+  ],
+  "unresolved": [
+   {
+    "name": "Grigio",
+    "why": "the summary sheet names it, but it fits no single variety in the atlas grape list"
+   },
+   {
+    "name": "Sauvignon Musque",
+    "why": "the summary sheet names it, but it fits no single variety in the atlas grape list"
+   }
+  ],
+  "spec_names": {
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "carmenere": "Cabernet Gernischet",
+   "cabernet-franc": "Cabernet Franc",
+   "gamay-noir": "Gamay",
+   "merlot-noir": "Merlot",
+   "verdot-petit": "Petit Verdot",
+   "pinot-noir": "Pinot Noir",
+   "syrah": "Syrah",
+   "chardonnay-blanc": "Chardonnay",
+   "welschriesling": "Italian Riesling",
+   "manseng-petit-blanc": "Petit Manseng",
+   "chenin-blanc": "Chenin Blanc",
+   "gewuerztraminer": "Gewurtztraminer",
+   "muscat-a-petits-grains-blancs": "Muscat Blanc",
+   "pinot-blanc": "Pinot Blanc",
+   "pinot-gris": "Pinot Gris",
+   "sauvignon-blanc": "Sauvignon Blanc",
+   "semillon": "Semillon",
+   "riesling-weiss": "White Riesling",
+   "muscat-hamburg": "Muscat Hamburg"
+  },
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia summary sheet PGI-CN-2716",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-15",
+    "tier": "official",
+    "note": "Grape varieties section; text saved as pipeline/raw/specs/PGI-CN-2716_sd0.txt."
+   }
+  ],
+  "note": "Every variety the summary sheet names in its grape section; it singles out no main variety. 2 names in that list could not be matched to a single variety in the atlas."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape names not linked to a variety",
+    "names": [
+     "Grigio",
+     "Sauvignon Musque"
+    ],
+    "why": "The official document names it, but it fits no single variety in the atlas grape list."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 2021-03-01; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   120.8153,
+   37.21696
+  ],
+  "bbox": [
+   120.6953,
+   37.09696,
+   120.9353,
+   37.33696
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/1787083",
+    "title": "Yantai Shi (ADM2)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the GeoNames feature the area is named after (Yantai Shi, ADM2); position approximate, no defined boundary in the data."
+ }
+}

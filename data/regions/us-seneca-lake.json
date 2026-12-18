@@ -1,0 +1,146 @@
+{
+ "id": "us-seneca-lake",
+ "name": {
+  "local": "Seneca Lake",
+  "en": "Seneca Lake"
+ },
+ "country": "US",
+ "parent": "us-finger-lakes",
+ "children": [],
+ "classification": {
+  "scheme": "United States: American Viticultural Areas (27 CFR part 9)",
+  "level": "AVA",
+  "eu_type": null,
+  "register_id": "27 CFR § 9.128",
+  "status": "registered",
+  "year_created": {
+   "value": 2003,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    },
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.128",
+     "title": "27 CFR § 9.128 Seneca Lake",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    }
+   ],
+   "note": "The AVA took effect on 2003-09-02."
+  },
+  "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+  "us_states": [
+   "NY"
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+   "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+   "accessed": "2026-12-13",
+   "tier": "scholarly",
+   "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+  },
+  {
+   "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.128",
+   "title": "27 CFR § 9.128 Seneca Lake",
+   "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/us/us-seneca-lake.geojson",
+  "boundary_source_tier": "scholarly",
+  "approx": false,
+  "resolution": "register_polygon",
+  "centroid": [
+   -76.93707,
+   42.6568
+  ],
+  "bbox": [
+   -77.10749,
+   42.36092,
+   -76.81925,
+   42.96249
+  ],
+  "sources": [
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly",
+    "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+   }
+  ],
+  "boundary_note": "Digitised by UC Davis from the boundary description in 27 CFR part 9. TTB's description and the USGS maps it names are the legal boundary."
+ },
+ "grapes": {
+  "permitted": [],
+  "unresolved": [],
+  "note": "An AVA sets no list of grape varieties. A wine labelled with the AVA's name must have at least 85% of its grapes grown inside the AVA, and must be fully finished in the State, or one of the States, where the AVA lies (27 CFR 4.25(e)(3)).",
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Electronic Code of Federal Regulations",
+    "accessed": "2026-12-13",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "boundary": {
+   "text": "(1) Beginning in the town of Watkins Glen at the State Route 414 bridge over the New York State Barge Canal, follow the Canal south approximately 0.2 miles to the mouth of Glen Creek, on the Burdette, N.Y. map; (2) Follow Glen Creek upstream (west), crossing onto the Montour Falls, N.Y. map and continuing to the road locally known as the Van Zandt Hollow Road on the Beaver Dams, N.Y. map; (3) Proceed north on Van Zandt Hollow Road to Cross Road; (4) Continue north on Cross Road, which changes to Cretsley Road, to its intersection with Mud Lake Road (County Road 23) on the Reading Center, N.Y. map; (5) Proceed west approximately 0.7 miles on County Road 23 to its intersection with Pre-emption Road; (6) Then continue north on Pre-emption Road along the Dundee, N.Y., Penn Yan, N.Y. and Dresden, N.Y. maps, for approximately 18 miles to its junction with an unnamed light duty road just east of Keuka Lake Outlet on the Penn Yan, N.Y. map; (7) Follow the unnamed light duty road across the Keuka Outlet, traveling approximately 0.3 miles to its junction in Seneca Mills with an unnamed light duty road, known locally as Outlet Road; (8) Follow Outlet Road west along the north bank of the Keuka Outlet approximately 0.6 miles, until the road forks; (9) At the fork, continue north approximately 1 mile, on an unnamed light duty road know locally as Stiles Road, to its junction with Pre-emption Road. (10) Then proceed north 14.6 miles on Pre-emption Road across the Stanley, N.Y. map, to an unnamed medium duty road, known locally as County Road 4, on the Phelps, N.Y. map; (11) Continue west approximately 4.5 miles on County Road 4 to its intersection with Orleans Road in Seneca Castle; (12) Then proceed north on Orleans Road, which becomes Seneca Castle Road, for 2.1 miles, to Warner Corners where the name of the road changes to Wheat Road; (13) Continue north from Warner Corners on Wheat Road approximately 1.9 miles to its intersection with State Route 88; (14) Continue north on State Route 88 approximately 1.4 miles, to its intersection with State Route 96 at Knickerbocker Corner; (15) Continue east on State Route 96 approximately 10.4 miles, to the intersection with Brewer Road on the Geneva North, N.Y. map; (16) Follow Brewer Road south approximately 1.8 miles to the intersection with U.S. Route 20/State Route 5; (17) At the intersection of Brewer Road and U.S. Route 20/State Route 5, continue south approximately 0.1 miles, following an imaginary line to the south bank of the Seneca River; (18) Follow the south bank of the Seneca River east approximately 0.1 miles to the mouth of the Kendig Creek; (19) Continue south following the Kendig Creek approximately 3.3 miles to the Creek's intersection with Yellow Tavern Road on the Geneva South, N.Y. map; (20) Follow Yellow Tavern Road west approximately 0.1 miles, to its intersection with Post Road; (21) Follow Post Road south approximately 1.4 miles to its junction with State Route 96A; (22) Then follow State Route 96A south 17.5 miles across the Dresden, N.Y., Ovid, N.Y., and Lodi, N.Y. maps to the village of Lodi; (23) In Lodi, continue south where State Route 96A changes to S. Main Street and then changes to an unnamed medium duty road (known locally as Center Road-Country Road 137); (24) Continue south on Center Road-Country Road 137 for approximately 4.9 miles to the Seneca/Schuyler County Line; (25) Then proceed west 0.5 miles on the county line to Logan Road; (26) Then proceed 8.6 miles south on Logan Road to State Route 227 (identified by the petitioner as State Route 79) on the Burdette, N.Y. map; (27) Then proceed approximately 800 feet east on Route 227 to Skyline Drive; (28) Then proceed south on Skyline Drive for 2.5 miles to an unnamed stream; (29) Follow the unnamed stream west approximately 0.6 miles to its intersection with State Route 414; and (30) Continue west on State Route 414 approximately 0.5 miles to the beginning point on the bridge over the New York State Barge Canal.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.128",
+     "title": "27 CFR § 9.128 Seneca Lake",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    },
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "An American Viticultural Area (AVA) certifies only where the grapes were grown; federal rules set no grape list for it."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}

@@ -1,0 +1,149 @@
+{
+ "id": "us-texas-hill-country",
+ "name": {
+  "local": "Texas Hill Country",
+  "en": "Texas Hill Country"
+ },
+ "country": "US",
+ "parent": null,
+ "children": [
+  "us-bell-mountain",
+  "us-fredericksburg-in-the-texas-hill-country"
+ ],
+ "classification": {
+  "scheme": "United States: American Viticultural Areas (27 CFR part 9)",
+  "level": "AVA",
+  "eu_type": null,
+  "register_id": "27 CFR § 9.136",
+  "status": "registered",
+  "year_created": {
+   "value": 1993,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    },
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.136",
+     "title": "27 CFR § 9.136 Texas Hill Country",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    }
+   ],
+   "note": "The AVA took effect on 1993-07-28."
+  },
+  "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
+  "us_states": [
+   "TX"
+  ]
+ },
+ "identity_sources": [
+  {
+   "url": "https://github.com/UCDavisLibrary/ava",
+   "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+   "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+   "accessed": "2026-12-13",
+   "tier": "scholarly",
+   "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+  },
+  {
+   "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.136",
+   "title": "27 CFR § 9.136 Texas Hill Country",
+   "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+   "accessed": "2026-12-13",
+   "tier": "official",
+   "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+  }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "location": {
+  "boundary_file": "boundaries/us/us-texas-hill-country.geojson",
+  "boundary_source_tier": "scholarly",
+  "approx": false,
+  "resolution": "register_polygon",
+  "centroid": [
+   -98.9414,
+   30.24675
+  ],
+  "bbox": [
+   -100.20644,
+   29.20857,
+   -97.6674,
+   31.26963
+  ],
+  "sources": [
+   {
+    "url": "https://github.com/UCDavisLibrary/ava",
+    "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+    "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "scholarly",
+    "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+   }
+  ],
+  "boundary_note": "Digitised by UC Davis from the boundary description in 27 CFR part 9. TTB's description and the USGS maps it names are the legal boundary."
+ },
+ "grapes": {
+  "permitted": [],
+  "unresolved": [],
+  "note": "An AVA sets no list of grape varieties. A wine labelled with the AVA's name must have at least 85% of its grapes grown inside the AVA, and must be fully finished in the State, or one of the States, where the AVA lies (27 CFR 4.25(e)(3)).",
+  "sources": [
+   {
+    "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-C/section-4.25",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Electronic Code of Federal Regulations",
+    "accessed": "2026-12-13",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "boundary": {
+   "text": "(1) The beginning point is the intersection of Interstate Highway 35 and State highway 29 to the north of the city of Austin, on the Austin Texas, U.S.G.S. map; (2) From the beginning point, the boundary follows State highway 29 in a west-northwesterly direction to the intersection with U.S. Highway 183; (3) The boundary then follows U.S. Highway 183 in a northwesterly direction to the top of the Austin map and across the northeast corner of the Llano, Texas, U.S.G.S. map, to the intersection with State Highway 190 in Lometa, on the Brownwood, Texas, U.S.G.S. map; (4) The boundary then follows State Highway 190 in a southwesterly direction through San Saba and Brady on the Brownwood map to the intersection of U.S. Highway 83 at Menard, on the Llano, Texas, U.S.G.S. map; (5) The boundary follows U.S. highway 83 in a southerly direction to the town of Junction, where it meets U.S. Highway 377 (Llano map); (6) The boundary then follows U.S. Highway 377 southwest to the town of Rocksprings, on the Sonora, Texas, U.S.G.S. map, where it meets State Highway 55; (7) The boundary then follows State Highway 55 in a southeasterly direction across the southeast portion of the Del Rio, Texas, U.S.G.S. map, and continues to the town of Uvalde, on the San Antonio, Texas, U.S.G.S. map, where it meets U.S. Highway 83; (8) The boundary then follows U.S. Highway 83 south for approximately 2 miles, until it meets U.S. Highway 90; (9) The boundary then follows U.S. Highway 90 east across the San Antonio map to its intersection with Loop 410 in the city of San Antonio; (10) The boundary then follows Loop 410 to the west of San Antonio, until it meets Interstate Highway 35; (11) The boundary then follows Interstate Highway 35 in a northeasterly direction across the San Antonio map and then across the northwest corner of the Seguin, Texas, U.S.G.S. map until it reaches the beginning point at the intersection with State highway 29 on the Austin, Texas, U.S.G.S. map.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.136",
+     "title": "27 CFR § 9.136 Texas Hill Country",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
+     "accessed": "2026-12-13",
+     "tier": "official",
+     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+    },
+    {
+     "url": "https://github.com/UCDavisLibrary/ava",
+     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
+     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
+     "accessed": "2026-12-13",
+     "tier": "scholarly",
+     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+    }
+   ]
+  }
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "An American Viticultural Area (AVA) certifies only where the grapes were grown; federal rules set no grape list for it."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ }
+}
