@@ -104,6 +104,7 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['2026-12-18', '10.73', ['Mendoza Expert: indexed the five verified Bodegas de Argentina producers in data/web/wines.json so “Producers to know (5)” renders live, and added a publish gate checking that every producer file is indexed.']],
   ['2026-12-18', '10.72', ['Batch 2 regions completed to the canonical template: Stellenbosch (WOSA and Stellenbosch Wine Routes history, climate, sub-routes and Cape Recipes food pairings), Okanagan Valley (Wines of British Columbia history, provincial-scope planting breakdown and food pairings) and Vale dos Vinhedos (INPI technical-sheet tasting, area rules, Portuguese pronunciation and settlement history, with honest Expert-only Not available where official food or winery lists could not be reached).',
     'Three new full grape guides from official wine bodies: Garnacha / Grenache (Inter Rhône, Consejo Regulador DOCa Rioja, Wine Australia), Cabernet Franc (Vins de Loire / InterLoire, CIVB Bordeaux, Wines of British Columbia) and Malbec / Côt (Vins de Cahors, CIVB Bordeaux, Wines of Argentina).',
     'Additional updates: verified Mendoza producers from Bodegas de Argentina, Wine Australia history on the Barossa parent zone, and exact search ranking for Cot, Grenache / Garnacha, Cabernet Franc and DO Vale dos Vinhedos.']],

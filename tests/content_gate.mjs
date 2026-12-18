@@ -115,9 +115,15 @@ for (const f of files(path.join(ROOT, 'data/curated'), '.json')) {
   }
 }
 
+const winesIdx = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/web/wines.json'), 'utf8'));
 for (const f of files(path.join(ROOT, 'data/wines'), '.json')) {
   const rel = path.relative(ROOT, f);
   const wd = JSON.parse(fs.readFileSync(f, 'utf8'));
+  const rid = wd.id || path.basename(f, '.json');
+  const pLen = wd.producers?.list?.length || 0;
+  if (pLen > 0 && (!winesIdx[rid] || winesIdx[rid].p !== pLen)) {
+    hits.push(`${rel}: producer list (${pLen}) missing or out of sync in data/web/wines.json`);
+  }
   for (const [i, p] of (wd.producers?.list || []).entries()) {
     const nm = String(p?.name || '').trim();
     if (!nm) hits.push(`${rel}.producers.list[${i}]: empty producer name`);
