@@ -13,7 +13,7 @@ for f in sorted((ROOT / 'data/typical').glob('*.json')):
     d = json.loads(f.read_text())
     for g in d['grapes']:
         if g.get('id') and g['pct'] >= 1:
-            out[g['id']].append([d['id'], round(g['pct'], 1)])
+            out[g['id']].append([d['id'], round(g['pct'], 1), d.get('area', {}).get('label')])
 names = {v[0].lower(): k for k, v in json.loads((ROOT / 'data/web/grapes.json').read_text()).items()}
 names['shiraz'] = 'syrah'  # Australia's name for Syrah (VIVC synonym)
 names['meunier'] = 'pinot-meunier'  # Champagne's name for Pinot Meunier (VIVC synonym)
@@ -25,7 +25,7 @@ for f in sorted((ROOT / 'data/curated').glob('*.json')):
     for n in re.split(r'[,;()]| and ', c.get('grape', '')):
         gid = names.get(n.strip().lower())
         if gid and c['id'] not in [x[0] for x in out[gid]]:
-            out[gid].append([c['id'], None])  # main grape by the region's wine body (typical), no share given
+            out[gid].append([c['id'], None, None])  # main grape by the region's wine body (typical), no share given
 for g in out.values():
     g.sort(key=lambda x: -(x[1] if x[1] is not None else 101))
 (ROOT / 'data/web/planted.json').write_text(json.dumps(out, separators=(',', ':')))

@@ -104,6 +104,9 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['2026-12-18', '10.71', ['Batch 1 content expansion: sourced official Story and history completed for Mendoza (Wines of Argentina), Barossa Valley (Wine Australia and Barossa Australia) and Marlborough (Wine Marlborough and New Zealand Winegrowers), plus general white-wine glass guidance added on Marlborough.',
+    'Three new full grape guides from official wine bodies and verified references: Merlot (CIVB Bordeaux, Napa Valley Vintners, Wine Australia, New Zealand Winegrowers), Syrah / Shiraz (Inter Rhône, Wine Australia, New Zealand Winegrowers) and Chenin Blanc / Steen (Vins de Loire, Wines of South Africa, Wikipedia, Wiktionary).',
+    'Pre-Batch-1 quality fixes: verified all 1,597 producer entries carry real sources and added a producer-citation gate; clarified county/department-level scope on official planting shares in grape guides and At a glance; centred Tempranillo and other multi-territory origin maps on their mainland wine regions rather than distant island territories.']],
   ['2026-12-18', '10.70', ['Consistent canonical page templates across all 5,507 country, region, sub-region and grape pages: uniform heading order and fonts, no empty headings, simplified Beginner vs loaded Expert with honest source-backed “Not available” notes under Expert only.',
     'Search ranking & map fixes: “Sauvignon” and “Sauvignon Blanc” now rank Sauvignon blanc first; grape pages centre the map on the variety’s true origin (or main planting where uncovered), so Tempranillo centres Spain instead of Napa; sourced Story and history added across all six grape guides.',
     'Upgraded publish gate enforcing citations, max-3 Beginner grapes, canonical heading order, zero empty headings, exact-search ranking and grape map origin centering, plus a full consistency inventory audit.']],

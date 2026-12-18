@@ -4,7 +4,7 @@ import { OrbitControls } from '../vendor/three/OrbitControls.js';
 import * as M from './map.js';
 import { TileLRU } from './terrain.js';
 import * as Search from './search.js';
-import { countrySheet, regionSheet, grapeSheet, grapeMapOrigin, legendHTML, aboutHTML, APP_VERSION, regionLinks } from './panel.js';
+import { countrySheet, regionSheet, grapeSheet, grapeMapBox, corePointsBox, legendHTML, aboutHTML, APP_VERSION, regionLinks } from './panel.js';
 import * as Somm from './somm.js';
 import { getJSON, esc, makeUTM, reducedMotion, tileBase, rname, localAlt, lvlName, norm, fmt } from './util.js';
 import { themePref, setTheme, onTheme, sceneBg } from './theme.js';
@@ -307,15 +307,10 @@ async function showGlobe() {
   await M.toWorld(first);
 }
 
-/** The wine-growing part of a country (not its whole territory): the middle 96% of its areas' positions. */
+/** The wine-growing part of a country (not its whole territory), trimmed to the mainland cluster. */
 async function wineBox(iso) {
   const pts = (await getJSON('data/web/regions.json')).filter(r => r.c === iso && r.xy).map(r => r.xy);
-  if (!pts.length) return null;
-  const q = (a, f) => a[Math.min(a.length - 1, Math.max(0, Math.round(f * (a.length - 1))))];
-  const xs = pts.map(p => p[0]).sort((a, b) => a - b), ys = pts.map(p => p[1]).sort((a, b) => a - b);
-  const lo = pts.length > 25 ? 0.02 : 0, hi = 1 - lo;
-  const b = [q(xs, lo), q(ys, lo), q(xs, hi), q(ys, hi)], m = Math.max(0.4, (b[2] - b[0] + b[3] - b[1]) * 0.08);
-  return [b[0] - m, b[1] - m, b[2] + m, b[3] + m];
+  return corePointsBox(pts);
 }
 
 async function showCountry(iso) {
@@ -1152,13 +1147,15 @@ async function route() {
         getJSON('data/web/planted.json').catch(() => ({})),
       ]);
       if (seq !== routeSeq) return;
-      setMapFilter(null); M.select({});
-      const target = grapeMapOrigin(gObj, cs, rs, pl);
-      if (target?.iso) {
-        const bb = await wineBox(target.iso);
-        if (seq !== routeSeq) return;
-        if (bb) await M.toCountry(bb); else await M.toWorld();
-      } else await M.toWorld();
+      setMapFilter(null);
+      const target = grapeMapBox(gObj, cs, rs, pl);
+      if (target?.bbox) {
+        M.select({ country: target.iso });
+        await M.toCountry(target.bbox);
+      } else {
+        M.select({});
+        await M.toWorld();
+      }
     } else if (KNOWN_PAGES.has(h)) await showGlobe();
     else notFound();
   } catch (e) {

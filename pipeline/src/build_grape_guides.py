@@ -41,6 +41,18 @@ WP_SB = S2('https://en.wikipedia.org/wiki/Sauvignon_blanc', 'Sauvignon blanc (pr
 RJ_TEMP = S2('https://riojawine.com/en-gb/the-designation/grape-varieties/tempranillo/', 'Tempranillo (grape variety)', 'Consejo Regulador DOCa Rioja (riojawine.com)')
 RJ_CR = S2('https://riojawine.com/en-gb/blog/reserva-or-crianza-how-do-they-differ/', 'Reserva or Crianza? How do they differ?', 'Consejo Regulador DOCa Rioja (riojawine.com)')
 ES_WIKT_TEMP = S2('https://es.wiktionary.org/wiki/tempranillo', '“tempranillo”, pronunciation', 'Wiktionary (CC BY-SA 4.0)', 'reliable')
+CIVB_ME = S2('https://www.bordeaux.com/en/grape-varieties/merlot/', 'Merlot (grape variety)', 'Conseil Interprofessionnel du Vin de Bordeaux (bordeaux.com)')
+NVV_ME = S2('https://napavalley.wine/articles/the-merlot-renaissance--147', 'The Merlot Renaissance', 'Napa Valley Vintners (napavalley.wine)')
+WA_ME = S2('https://www.australianwine.com/our-wines/merlot', 'Merlot', 'Wine Australia (australianwine.com)')
+NZ_ME = S2('https://www.nzwine.com/en/winestyles/merlot-cabernet/', 'Merlot Cabernet Sauvignon', 'New Zealand Winegrowers (nzwine.com)')
+IR_SY = S2('https://www.vins-rhone.com/en/syrah-grape-variety', 'Syrah (grape variety)', 'Inter Rhône (vins-rhone.com)')
+WA_SY = S2('https://www.australianwine.com/our-wines/shiraz', 'Shiraz', 'Wine Australia (australianwine.com)')
+NZ_SY = S2('https://www.nzwine.com/en/winestyles/syrah/', 'Syrah', 'New Zealand Winegrowers (nzwine.com)')
+FR_WIKT_SY = S2('https://fr.wiktionary.org/wiki/syrah', '“syrah”, pronunciation', 'Wiktionary (CC BY-SA 4.0)', 'reliable')
+VL_CB = S2('https://www.vinsdeloire.fr/en/grape-varieties/chenin', 'Chenin (grape variety)', 'Vins de Loire / InterLoire (vinsdeloire.fr)')
+WOSA_W = S2('https://www.wosa.co.za/The-Industry/Varieties-and-Styles/White-Wine-Varieties/', 'White Wine Varieties: Chenin Blanc (Steen)', 'Wines of South Africa (WOSA)')
+WP_CB = S2('https://en.wikipedia.org/wiki/Chenin_blanc', 'Chenin blanc', 'Wikipedia (CC BY-SA 4.0)', 'reliable')
+FR_WIKT_CB = S2('https://fr.wiktionary.org/wiki/chenin', '“chenin”, pronunciation', 'Wiktionary (CC BY-SA 4.0)', 'reliable')
 
 G = {
     'cabernet-sauvignon': {
@@ -85,6 +97,28 @@ G = {
         'history': {'text': 'Considered autochthonous to Rioja, where its name reflects its early ripening (“early grape”). It forms the core of Rioja’s red wines (79.84 % of total vineyard area, 87.78 % of reds) and is known across Spain as Cencibel, Tinto Fino, Tinto de Toro, Tinto del País and Ull de Llebre.', 'src': [RJ_TEMP]},
         'about': {'text': 'Thick-skinned black grape with a short growing cycle, sensitive to pests and diseases and low in drought resistance; versatile across rosés, young carbonic reds and long-ageing reds.', 'src': [RJ_TEMP]},
         'food': {'text': 'Younger oak-aged styles (such as Rioja Crianza) with pasta, grilled meats, soft cheeses and barbecues; older, more structured styles (such as Reserva) with more elaborate dishes and red meat.', 'src': [RJ_CR]},
+    },
+    'merlot-noir': {
+        'say': {'text': 'Merlot', 'ipa': '/mɛɹˈloʊ/', 'easy': 'mair-LOH', 'src': [WIKT2('Merlot')]},
+        'taste': {'text': 'Deep, saturated colour with hallmark notes of cherry, plum, fig and violet; supple, rounded and velvety in texture, adding touches of chocolate or coffee with age.', 'src': [CIVB_ME]},
+        'serving': {'text': '17 °C (63 °F), New Zealand Winegrowers’ serving guide for Merlot and Merlot–Cabernet reds.', 'src': [NZ_ME]},
+        'history': {'text': 'Originates in Southwest France with Bordeaux as its historic cradle—the natural offspring of Cabernet Franc and Magdeleine Noire des Charentes. Earliest recorded mention in 1784; named after the little blackbird (merle) for its dark berries. Now Bordeaux’s dominant red grape (60 % of the AOP’s plantings) and key in Saint-Émilion, Pomerol and Fronsac, and first planted in Australia in the 1960s (1965).', 'src': [CIVB_ME, NVV_ME, WA_ME]},
+        'about': {'text': 'Early-ripening black variety adaptable to cooler soils; grown across Bordeaux’s clay-limestone slopes as well as New Zealand, Australia (8,477 ha) and Napa Valley.', 'src': [CIVB_ME, WA_ME, NZ_ME]},
+        'food': {'text': 'Duck, pork sausages, meat-based pasta dishes, braises and winter casseroles; red meats, game and strong cheeses.', 'src': [WA_ME, NZ_ME]},
+    },
+    'syrah': {
+        'say': {'text': 'Syrah (Shiraz)', 'ipa': '/si.ʁa/ · Shiraz: /ʃɪˈɹɑːz/', 'easy': 'see-RAH · shi-RAHZ', 'src': [FR_WIKT_SY, WIKT2('Shiraz')]},
+        'taste': {'text': 'Tannic with moderate acidity; red and black fruits (raspberry, redcurrant, blueberry, blackberry, plum), violet and mignonette, and savoury black pepper, truffle, liquorice and menthol, evolving toward musk, truffle, leather, pepper and liquorice with age. Top Australian Shiraz ages for 20 years and beyond.', 'src': [IR_SY, WA_SY, NZ_SY]},
+        'history': {'text': 'Once thought to come from Persia or Syracuse, genetic analysis shows Syrah took root in Savoie and the Ardèche in south-eastern France. Forms the backbone of the Northern Rhône crus (Côte-Rôtie, Hermitage, Crozes-Hermitage, Saint-Joseph, Cornas) and accounts for 29.11 % of Rhône vineyard area. Known as Shiraz in Australia, where first plantings date from the early 1800s (39,900 ha total).', 'src': [IR_SY, WA_SY]},
+        'about': {'text': 'Forms the single red variety permitted in Northern Rhône crus such as Hermitage and Côte-Rôtie, and thrives across diverse climates from cool alpine-influenced slopes to warm Australian valleys.', 'src': [IR_SY, WA_SY]},
+        'food': {'text': 'Cured meats, rare or roasted red meat, barbecued beef with full-flavoured sauces, stews and casseroles, Peking duck, tomato-based pasta or pizza, and firm aged cheeses.', 'src': [WA_SY, NZ_SY]},
+    },
+    'chenin-blanc': {
+        'say': {'text': 'Chenin Blanc (Steen)', 'ipa': '/ʃənɛ̃ blɑ̃/ · Steen: /stɪərn/', 'easy': 'shuh-NAN BLAHN · STEERN', 'src': [FR_WIKT_CB, WP_CB]},
+        'taste': {'text': 'Prized for lively acidity and notable longevity across dry, medium-dry, sparkling and sweet botrytised styles: apple, quince, greengage and white flowers (acacia) with chalky mineral notes in the Loire, and ripe pear or tropical fruit in warmer climates, gaining honey with age.', 'src': [VL_CB, WOSA_W, WP_CB]},
+        'history': {'text': 'Cultivated in the Loire Valley since at least the 9th century (845 royal abbey records in Anjou) by monks, and planted around Mont Chenin in Touraine by 1496 (later studied there 1520–1535). Cuttings were sent to the Cape in 1655 under Jan van Riebeeck, where it became known as Steen until identified as Chenin blanc in 1965 and remains South Africa’s most widely cultivated variety.', 'src': [VL_CB, WOSA_W, WP_CB]},
+        'about': {'text': 'Flourishes especially in Anjou and Touraine (Vouvray, Savennières, Coteaux du Layon) and across South Africa’s vineyards, where it is also used for sparkling wines, sweet wines and brandy distillation.', 'src': [VL_CB, WOSA_W]},
+        'food': {'text': 'Dry styles with salads, fish and chicken; medium-dry wines with cream sauces and pâté; sweeter styles to balance spicy Asian and Hispanic dishes.', 'src': [WP_CB]},
     },
 }
 

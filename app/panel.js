@@ -327,7 +327,7 @@ function glanceRows(r, c, gn, t, cu, sd) {
   const sdCol = ['red', 'white', 'rose', 'orange'].filter(k => (sd?.wines || []).some(w => colsOf(w).includes(k)));
   if (!st?.colours?.length && sdCol.length) rows.push(`<dt>Colour <span class="typ">official</span></dt><dd>${sdCol.map(x => esc(COLOUR_WORD[x] || x)).join(', ')} <span class="src">(the wines the official rule book describes)</span></dd>`);
   else if (t && !st?.colours?.length) rows.push(`<dt>Colour <span class="typ">typical</span></dt><dd>${colourWords(t.colours)}</dd>`);
-  if (t && !main && !g?.permitted?.length) rows.push(`<dt>Most planted <span class="typ">typical</span></dt><dd>${t.grapes.slice(0, 3).map(x => esc(x.name)).join(', ')}</dd>`);
+  if (t && !main && !g?.permitted?.length) rows.push(`<dt>Most planted <span class="typ">typical</span></dt><dd>${t.grapes.slice(0, 3).map(x => esc(x.name)).join(', ')}${t.area?.label ? ` <span class="src">(${esc(t.area.label)} figure)</span>` : ''}</dd>`);
   const said = rows.join('');
   if (cu && !/<dt>Colour/.test(said)) rows.push(`<dt>Colour <span class="typ">typical</span></dt><dd>${esc(CU_COLOUR[cu.colour] || cu.colour)}</dd>`);
   if (cu?.grape && !/<dt>(Main grapes|Most planted)/.test(said)) rows.push(`<dt>Main grape${/[,;]| and /.test(cu.grape) ? 's' : ''} <span class="typ">${cu.kind === 'legal' ? 'official' : 'typical'}</span></dt><dd>${esc(cu.grape)}</dd>`);
@@ -853,8 +853,10 @@ async function plantedBody(id) {
   const rows = pl.filter(([rid]) => by.has(rid));
   if (!rows.length) return '';
   const head = rows.slice(0, 12), rest = rows.slice(12);
-  const li = ([rid, pct]) => `<li>${regionButton(by.get(rid))}<span class="src">${pct != null ? `${pct}% of the vineyard (official planting statistics)` : 'Named as the main grape by the region’s wine body'}</span></li>`;
-  return `<p class="typ-label"><span class="typ">Typical, not a rule</span> ${rows.length} area${rows.length === 1 ? '' : 's'} in official vineyard statistics (USDA NASS for California, INV for Argentina) and regions with typical guidance. Other countries’ planting figures are not in the atlas.</p>
+  const li = ([rid, pct, areaLabel]) => `<li>${regionButton(by.get(rid))}<span class="src">${pct != null
+    ? (areaLabel ? `${pct}% across ${esc(areaLabel)} (county/department-level official statistics, not sub-area-specific)` : `${pct}% of the vineyard (official planting statistics)`)
+    : 'Named as the main grape by the region’s wine body'}</span></li>`;
+  return `<p class="typ-label"><span class="typ">Typical, not a rule</span> ${rows.length} area${rows.length === 1 ? '' : 's'} in official vineyard statistics (USDA NASS for California, INV for Argentina) and regions with typical guidance. County- or department-level figures cover the entire administrative area, so sub-areas inside it share that figure. Other countries’ planting figures are not in the atlas.</p>
     <ul class="list">${head.map(li).join('')}</ul>${rest.length ? `<details class="fold"><summary>Show all ${rows.length}</summary><ul class="list">${rest.map(li).join('')}</ul></details>` : ''}`;
 }
 const ORIGIN_ISO_ALIAS = {
@@ -865,6 +867,22 @@ const ORIGIN_ISO_ALIAS = {
   'slovenia/croatia': 'SI',
   'great britain': 'GB',
 };
+export function corePointsBox(pts) {
+  if (!pts?.length) return null;
+  const med = a => { const s = [...a].sort((x, y) => x - y); return s[Math.floor(s.length / 2)]; };
+  let use = pts;
+  if (pts.length >= 6) {
+    const mx = med(pts.map(p => p[0])), my = med(pts.map(p => p[1]));
+    const near = pts.filter(p => Math.abs(p[0] - mx) <= 10 && Math.abs(p[1] - my) <= 10);
+    if (near.length >= Math.ceil(pts.length * 0.5)) use = near;
+  }
+  const q = (a, f) => a[Math.min(a.length - 1, Math.max(0, Math.round(f * (a.length - 1))))];
+  const xs = use.map(p => p[0]).sort((a, b) => a - b), ys = use.map(p => p[1]).sort((a, b) => a - b);
+  const lo = use.length > 20 ? 0.05 : 0, hi = 1 - lo;
+  const b = [q(xs, lo), q(ys, lo), q(xs, hi), q(ys, hi)];
+  const m = Math.max(0.5, (b[2] - b[0] + b[3] - b[1]) * 0.08);
+  return [b[0] - m, b[1] - m, b[2] + m, b[3] + m];
+}
 export function grapeMapOrigin(grape, countriesList, regionsList, plantedMap) {
   if (!grape) return null;
   const covered = new Set((countriesList || []).map(c => c.iso));
@@ -887,6 +905,16 @@ export function grapeMapOrigin(grape, countriesList, regionsList, plantedMap) {
   }
   const top = [...counts].sort((a, b) => b[1] - a[1])[0];
   return top ? { iso: top[0], basis: 'legal' } : null;
+}
+export function grapeMapBox(grape, countriesList, regionsList, plantedMap) {
+  const target = grapeMapOrigin(grape, countriesList, regionsList, plantedMap);
+  if (!target?.iso) return null;
+  const byRegId = new Map((regionsList || []).map(r => [r.id, r]));
+  const ids = new Set([...(grape.regions || []), ...((plantedMap?.[grape.id] || []).map(x => x[0]))]);
+  let pts = [...ids].map(rid => byRegId.get(rid)).filter(r => r && r.c === target.iso && r.xy).map(r => r.xy);
+  if (!pts.length) pts = (regionsList || []).filter(r => r.c === target.iso && r.xy).map(r => r.xy);
+  const bbox = corePointsBox(pts);
+  return bbox ? { ...target, bbox } : null;
 }
 
 export async function grapeSheet(id) {
@@ -1004,7 +1032,7 @@ function legendBase(layers, meta, id) {
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v10-70';
+export const APP_VERSION = 'ta-v10-71';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]
@@ -1036,8 +1064,8 @@ export function aboutHTML(themePref = 'system') {
   <li>Statistics: OIV (International Organisation of Vine and Wine).</li>
   <li>Typical grapes: California Grape Acreage Report, USDA National Agricultural Statistics Service (public domain); vineyard area by variety, Instituto Nacional de Vitivinicultura, Argentina (CC BY 4.0); AVA county lists from the UC Davis Library AVA project (CC0).</li>
   <li>Signature grapes on country pages: Eurostat, Main vine varieties by age group (vit_t4), vineyard surveys 2015 and 2020 (CC BY 4.0).</li>
-  <li>Pronunciations: Wiktionary (CC BY-SA 4.0), entries Bordeaux, Chablis, Champagne, Rioja, Chianti, Barolo, Nebbiolo, Mosel, Riesling, Hermitage, Sauvignon blanc, Tempranillo (with Wikipedia CC BY-SA 4.0), Marlborough, Mendoza, Napa, Shiraz and Santorini.</li>
-  <li>Typical serving, food and producer guidance (sixteen regions): summarised in our own words, with a link on every line, from the regions' wine bodies (CIVB Bordeaux, Inter Rhône, Consejo Regulador DOCa Rioja, Consorzio Vino Chianti, Consorzio Vino Chianti Classico, Deutsches Weininstitut, Moselwein e.V., Wines of British Columbia, Comité Champagne, BIVB, Consorzio di Tutela Barolo Barbaresco Alba Langhe e Dogliani, New Zealand Winegrowers, Wine Marlborough, Wines of Argentina, Barossa Australia, Napa Valley Vintners, Wines of Greece, Wines of South Africa), Taste France (French Ministry of Agriculture and Food Sovereignty), Visit Napa Valley, Visit Tuscany (Tuscany Region) and Ardèche Hermitage Tourisme. Grape guides (Cabernet Sauvignon, Chardonnay, Pinot Noir, Riesling, Sauvignon Blanc, Tempranillo): from the CIVB (Bordeaux), the BIVB (Bourgogne), the Deutsches Weininstitut, Moselwein e.V., New Zealand Winegrowers, the Consejo Regulador DOCa Rioja and Visit Napa Valley; pronunciations from Wiktionary (CC BY-SA 4.0) and Wikipedia (CC BY-SA 4.0). Vale dos Vinhedos and Yantai show what their own official rules say (INPI, Brazil; the EU eAmbrosia register). Glossary tasting words are reworded from Wikipedia (CC BY-SA 4.0). The general serving guide by wine colour on other region pages is summarised from BIVB. No text is copied.</li>
+  <li>Pronunciations: Wiktionary (CC BY-SA 4.0), entries Bordeaux, Chablis, Champagne, Rioja, Chianti, Barolo, Nebbiolo, Mosel, Riesling, Hermitage, Sauvignon blanc, Tempranillo, Merlot, Syrah, Shiraz, Chenin blanc (with Wikipedia CC BY-SA 4.0), Marlborough, Mendoza, Napa and Santorini.</li>
+  <li>Typical serving, food and producer guidance (sixteen regions): summarised in our own words, with a link on every line, from the regions' wine bodies (CIVB Bordeaux, Inter Rhône, Consejo Regulador DOCa Rioja, Consorzio Vino Chianti, Consorzio Vino Chianti Classico, Deutsches Weininstitut, Moselwein e.V., Wines of British Columbia, Comité Champagne, BIVB, Consorzio di Tutela Barolo Barbaresco Alba Langhe e Dogliani, New Zealand Winegrowers, Wine Marlborough, Wines of Argentina, Barossa Australia, Wine Australia, Napa Valley Vintners, Wines of Greece, Wines of South Africa), Taste France (French Ministry of Agriculture and Food Sovereignty), Visit Napa Valley, Visit Tuscany (Tuscany Region) and Ardèche Hermitage Tourisme. Grape guides (Cabernet Sauvignon, Chardonnay, Pinot Noir, Riesling, Sauvignon Blanc, Tempranillo, Merlot, Syrah, Chenin Blanc): from the CIVB (Bordeaux), the BIVB (Bourgogne), the Deutsches Weininstitut, Moselwein e.V., Inter Rhône, Vins de Loire (InterLoire), New Zealand Winegrowers, Wine Australia, Wines of South Africa, the Consejo Regulador DOCa Rioja, Napa Valley Vintners and Visit Napa Valley; pronunciations from Wiktionary (CC BY-SA 4.0) and Wikipedia (CC BY-SA 4.0) (with Chenin Blanc taste and food guidance also drawing on Wikipedia). Vale dos Vinhedos and Yantai show what their own official rules say (INPI, Brazil; the EU eAmbrosia register). Glossary tasting words are reworded from Wikipedia (CC BY-SA 4.0). The general serving guide by wine colour on other region pages is summarised from BIVB. No text is copied.</li>
   <li>Grapes: VIVC, Vitis International Variety Catalogue (JKI Geilweilerhof).</li>
   <li>Country borders: Natural Earth (public domain); Eurostat GISCO for checks. Names: Wikidata (CC0).</li>
   <li>National registers and boundaries: Chile, Decreto 464 and Biblioteca del Congreso Nacional (BCN) administrative limits; Argentina, INV and

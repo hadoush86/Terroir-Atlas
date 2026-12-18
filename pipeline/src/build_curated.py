@@ -71,6 +71,8 @@ RED_TEMP = {'text': '16–17 °C, the general guide for red wine; above about 18
 RED_DECANT = {'text': 'General guidance: a carafe helps young, closed wines open up; an old wine is best poured off its deposit just before serving.', 'general': True, 'src': [BIVB_CARAFE]}
 NO_GLASS = NA('Not available: no checked source gives a glass for this wine.')
 RED_GLASS = {'text': 'General guidance for red wine: a stemmed glass with a wide, rounded bowl that closes in at the top; fill it to about a third and hold it by the foot.', 'general': True, 'src': [BIVB_GLASS]}
+WHITE_TEMP = {'text': 'General guide for white wine: 10–12 °C for lively, fruity whites, 12–14 °C for fuller ones.', 'general': True, 'src': [BIVB_TEMP]}
+WHITE_GLASS = {'text': 'General guidance for white wine: a stemmed glass with a narrower bowl than a red-wine glass, closing in at the top; fill it to about a third and hold it by the foot.', 'general': True, 'src': [BIVB_GLASS]}
 
 C = {}
 
@@ -136,7 +138,7 @@ C['nz-marlborough'] = {
     'grapes': {'text': 'About 31,000 ha, around two-thirds of New Zealand’s vineyard. Plantings: Sauvignon Blanc 85 %, Pinot Noir 7 %, Pinot Gris 4 %, Chardonnay 3 %.', 'src': [NZ_REGION, WM_VAR]},
     'oak': {'text': 'Mostly cool-fermented in stainless steel; oak and lees are increasingly used for fuller styles.', 'src': [WM_VAR]},
     'temp': {'text': '10–12 °C, the general guide for lively, fruity whites.', 'general': True, 'src': [BIVB_TEMP]},
-    'glass': NO_GLASS, 'decant': NA('Not available: no checked source gives decanting advice for this wine.'),
+    'glass': WHITE_GLASS, 'decant': NA('Not available: no checked source gives decanting advice for this wine.'),
     'age': NA('Not available for Sauvignon Blanc. Marlborough Pinot Noir: 2–5 years, served at 15 °C.'),
     'age_src': [WM_VAR],
     'food': {'text': 'Seafood, crunchy summer salads and capsicum; oak- and lees-aged styles suit chicken, veal and pasta.', 'src': [NZ_SB, WM_VAR]},
@@ -206,8 +208,6 @@ WOG = 'Wines of Greece (National Inter-Professional Organization of Vine and Win
 WOG_ASSYRTIKO = {**S('https://winesofgreece.org/varieties/assyrtiko/', 'Assyrtiko', WOG, 'reliable'), 'accessed': '2026-12-17'}
 WOG_AEGEAN = {**S('https://winesofgreece.org/regions/aegean-islands/', 'Aegean Islands', WOG, 'reliable'), 'accessed': '2026-12-17'}
 SANTORINI_SPEC = {**S('https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/', 'Single document and product specification PDO-GR-A1065 (Santorini)', 'European Commission, eAmbrosia (EU geographical indications register)'), 'accessed': '2026-12-17'}
-WHITE_TEMP = {'text': 'General guide for white wine: 10–12 °C for lively, fruity whites, 12–14 °C for fuller ones.', 'general': True, 'src': [BIVB_TEMP]}
-WHITE_GLASS = {'text': 'General guidance for white wine: a stemmed glass with a narrower bowl than a red-wine glass, closing in at the top; fill it to about a third and hold it by the foot.', 'general': True, 'src': [BIVB_GLASS]}
 
 C['gr-santorini'] = {
     'wine': 'Santorini (Assyrtiko)', 'colour': 'white', 'grape': 'Assyrtiko',

@@ -89,6 +89,8 @@ for (const f of [...files(path.join(ROOT, 'app'), '.js'), path.join(ROOT, 'index
 // 3. Curated claims & grape guide source + <=3 grape checks
 const validSrcList = s => Array.isArray(s) && s.length > 0 && s.every(x => x && /^https?:\/\//.test(x.url || '') && String(x.publisher || '').trim().length > 0);
 const countGrapeList = s => String(s || '').replace(/\([^)]*\)/g, '').split(/,|;|\band\b/i).map(x => x.trim()).filter(Boolean).length;
+const BAD_PRODUCER_NAME = /\b(?:bodega del valle|castillo dorado|domaine du soleil|ch[aâ]teau example|sample winery|test winery|placeholder winery|fictional winery|lorem)\b/i;
+const validProdUrl = u => /^https?:\/\/(?!example\.com\b|localhost\b)/i.test(String(u || ''));
 
 for (const f of files(path.join(ROOT, 'data/curated'), '.json')) {
   const rel = path.relative(ROOT, f);
@@ -106,7 +108,23 @@ for (const f of files(path.join(ROOT, 'data/curated'), '.json')) {
     if (!s.na && !validSrcList(s.src)) hits.push(`${rel}.say[${i}]: pronunciation without valid src`);
   }
   for (const [i, t] of (cu.producers?.tiers || []).entries()) {
+    const nm = String(t.name || '').trim();
+    if (!nm) hits.push(`${rel}.producers.tiers[${i}]: empty producer name`);
+    if (BAD_PRODUCER_NAME.test(nm)) hits.push(`${rel}.producers.tiers[${i}]: placeholder/invented producer “${nm}”`);
     if (!validSrcList(t.src)) hits.push(`${rel}.producers.tiers[${i}]: producer tier without valid src`);
+  }
+}
+
+for (const f of files(path.join(ROOT, 'data/wines'), '.json')) {
+  const rel = path.relative(ROOT, f);
+  const wd = JSON.parse(fs.readFileSync(f, 'utf8'));
+  for (const [i, p] of (wd.producers?.list || []).entries()) {
+    const nm = String(p?.name || '').trim();
+    if (!nm) hits.push(`${rel}.producers.list[${i}]: empty producer name`);
+    if (BAD_PRODUCER_NAME.test(nm)) hits.push(`${rel}.producers.list[${i}]: placeholder/invented producer “${nm}”`);
+    if (!validProdUrl(p?.source?.url) || !String(p?.source?.publisher || p?.source?.title || '').trim()) {
+      hits.push(`${rel}.producers.list[${i}]: producer “${nm}” missing valid source URL/publisher`);
+    }
   }
 }
 
@@ -269,6 +287,9 @@ const EXPECTED_SEARCH = [
   ['Riesling', 'grape', 'riesling-weiss'],
   ['Tempranillo', 'grape', 'tempranillo-tinto'],
   ['Syrah', 'grape', 'syrah'],
+  ['Shiraz', 'grape', 'syrah'],
+  ['Merlot', 'grape', 'merlot-noir'],
+  ['Chenin Blanc', 'grape', 'chenin-blanc'],
   ['Nebbiolo', 'grape', 'nebbiolo'],
   ['Sangiovese', 'grape', 'sangiovese'],
   ['Chianti', 'region', 'it-chianti'],
@@ -295,11 +316,24 @@ const EXPECTED_ORIGIN = [
   ['tempranillo-tinto', 'ES'], ['riesling-weiss', 'DE'], ['sauvignon-blanc', 'FR'],
   ['cabernet-sauvignon', 'FR'], ['chardonnay-blanc', 'FR'], ['pinot-noir', 'FR'],
   ['nebbiolo', 'IT'], ['sangiovese', 'IT'], ['syrah', 'FR'], ['cot', 'FR'],
+  ['merlot-noir', 'FR'], ['chenin-blanc', 'FR'],
 ];
 for (const [gid, iso] of EXPECTED_ORIGIN) {
   const gObj = JSON.parse(fs.readFileSync(path.join(ROOT, `data/grapes/${gid}.json`), 'utf8'));
   const got = Panel.grapeMapOrigin(gObj, countriesList, regionsList, plantedMap);
   if (got?.iso !== iso) hits.push(`grapeMapOrigin(${gid}): expected ${iso}, got ${JSON.stringify(got)}`);
+}
+for (const gid of ['tempranillo-tinto', 'merlot-noir', 'syrah', 'chenin-blanc']) {
+  const gObj = JSON.parse(fs.readFileSync(path.join(ROOT, `data/grapes/${gid}.json`), 'utf8'));
+  const box = Panel.grapeMapBox(gObj, countriesList, regionsList, plantedMap);
+  if (!box?.bbox) hits.push(`grapeMapBox(${gid}): expected non-null bbox`);
+  else if (gid === 'tempranillo-tinto') {
+    const cx = (box.bbox[0] + box.bbox[2]) / 2, cy = (box.bbox[1] + box.bbox[3]) / 2;
+    const span = Math.max(box.bbox[2] - box.bbox[0], box.bbox[3] - box.bbox[1]);
+    if (box.iso !== 'ES' || cx < -7 || cx > 1 || cy < 37 || cy > 43 || span > 14) {
+      hits.push(`grapeMapBox(tempranillo-tinto): expected mainland Spain bbox, got ${JSON.stringify(box)}`);
+    }
+  }
 }
 const coveredByName = new Map(countriesList.map(c => [c.name.toLowerCase(), c.iso]));
 const aliasIso = { 'united states of america': 'US', 'united states': 'US', usa: 'US', dalmatien: 'HR', 'slovenia/croatia': 'SI', 'great britain': 'GB' };
@@ -316,7 +350,7 @@ for (const f of fs.readdirSync(path.join(ROOT, 'data/grapes')).sort()) {
   }
 }
 const mainJs = fs.readFileSync(path.join(ROOT, 'app/main.js'), 'utf8');
-if (!mainJs.includes('grapeMapOrigin')) hits.push('app/main.js: grape route must call grapeMapOrigin');
+if (!mainJs.includes('grapeMapBox')) hits.push('app/main.js: grape route must call grapeMapBox');
 
 if (hits.length) {
   console.error(`Content gate: ${hits.length} item(s) must not be published:\n` + hits.slice(0, 60).join('\n'));
