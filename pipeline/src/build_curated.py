@@ -474,6 +474,94 @@ C['it-chianti'] = {
     'producers': {'tiers': [], 'note': 'Tiers not given: no official or reliable source that ranks Chianti DOCG producers has been checked.'},
 }
 
+# ---- Batch 4, Chunk 1: Spain (2026-12-20) ----
+S4 = lambda url, title, pub, tier='official': {'url': url, 'title': title, 'publisher': pub, 'accessed': '2026-12-20', 'tier': tier}
+WIKT4 = lambda word: S4(f'https://en.wiktionary.org/wiki/{word}', f'“{word}”, pronunciation', 'Wiktionary (CC BY-SA 4.0)', 'reliable')
+
+# DO Ribera del Duero
+RD_WINES = S4('https://www.riberadelduero.es/la-do-ribera-del-duero/nuestros-vinos', 'Nuestros vinos (wine types & grape minima)', 'Consejo Regulador D.O. Ribera del Duero')
+RD_CLIMA = S4('https://www.riberadelduero.es/la-do-ribera-del-duero/clima', 'Clima', 'Consejo Regulador D.O. Ribera del Duero')
+RD_SUELOS = S4('https://www.riberadelduero.es/la-do-ribera-del-duero/suelos', 'Suelos', 'Consejo Regulador D.O. Ribera del Duero')
+RD_PLIEGO = S4('https://www.riberadelduero.es/sites/default/files/consejo-regulador/pliego_de_condiciones_dop_riberaduero_consolidado_enero2018.pdf', 'Pliego de Condiciones D.O.P. Ribera del Duero', 'Consejo Regulador D.O. Ribera del Duero')
+RD_ICEX = S4('https://www.foodswinesfromspain.com/en/wine/regions/duero-river-valley/ribera-del-duero-do', 'Ribera del Duero DO (citing MAPA & Consejo Regulador)', 'Foods and Wines from Spain (ICEX)')
+
+C['es-ribera-del-duero'] = {
+    'wine': 'Ribera del Duero',
+    'colour': 'Red, rosé and white',
+    'grape': 'Tempranillo',
+    'say': [
+        {'text': 'Ribera (del Duero)', 'ipa': '/riˈbeɾa/', 'easy': 'ree-BEH-rah', 'src': [WIKT4('ribera')]},
+        {'text': 'Duero', 'na': 'No Wiktionary IPA entry was loaded for Duero.', 'src': [WIKT4('ribera')]},
+    ],
+    'taste': {'text': 'Reds run from purple-violet young wines with fresh red and black fruit, lively acidity and low-to-medium body, through Roble wines combining fresh fruit with oak notes, to garnet Crianza and tile-to-purple Reserva/Gran Reserva wines showing stewed fruit, oak ageing aromas and medium-to-high body and persistence. Rosés are strawberry pink with wild-berry fruit and crisp acidity; whites are fresh, balanced and medium-to-high in acidity.', 'src': [RD_WINES]},
+    'style': {'text': 'Mainly reds built on Tempranillo (locally Tinto Fino or Tinta del País), alongside smaller volumes of fruity rosés and fresh or barrel-fermented whites. Every bottle carries a numbered, colour-coded Consejo Regulador back label (contraetiqueta) verifying origin, analytical testing and sensory approval.', 'src': [RD_WINES, RD_ICEX]},
+    'grapes': {'text': 'By DO rules: reds must contain at least 95 % authorised red grapes and at least 75 % Tempranillo (Tinto Fino / Tinta del País), with Cabernet Sauvignon, Merlot, Malbec and Garnacha Tinta also permitted; rosés require at least 50 % authorised red grapes; whites require at least 75 % Albillo Mayor.', 'src': [RD_WINES, RD_PLIEGO]},
+    'levels': {'text': 'Categories in the DO rules: Tintos jóvenes (unoaked or under 3 months in barrel), Tintos Jóvenes Roble (over 3 months in barrel), Crianza, Reserva and Gran Reserva; whites are made unoaked or barrel-fermented/aged. Yields are capped at 7,000 kg/ha (49 hl/ha; max 70 L must/wine per 100 kg), minimum planting density is 2,000 vines/ha, minimum natural alcohol is 11 % vol, and all protected wines must be bottled inside the production zone. Exact per-category barrel/bottle ageing months from the updated Pliego were not loaded in full here.', 'src': [RD_WINES, RD_PLIEGO]},
+    'area': {'text': '22,040 ha under vine (ICEX/MAPA) along roughly 115 km of the Duero river in Castilla y León (Burgos, Segovia, Soria and Valladolid provinces), with more than 300 wineries and 2,225 brands (Consejo Regulador). Altitude runs from 720 m to over 1,000 m (750–1,000 m in ICEX/MAPA). Extreme continental-Mediterranean climate: summer highs up to 42 °C, winter lows to −20 °C, low rainfall (<400 mm/yr per CR; 460 mm/yr per ICEX/MAPA) and ~2,400 sunshine hours. Thirty-two soil types over Miocene sediments: fine clay (structure), white limestone/calizo (elegance and complexity) and stony soils (ripeness).', 'src': [RD_CLIMA, RD_SUELOS, RD_WINES, RD_ICEX]},
+    'temp': RED_TEMP, 'decant': RED_DECANT, 'glass': RED_GLASS,
+    'food': {'na': 'No official DO Ribera del Duero food-pairing page was readable in full during this check.', 'src': [RD_WINES]},
+    'try': [{'id': 'es-rioja', 'why': 'Spain’s other flagship Tempranillo-led DO'}],
+    'producers': {'tiers': [], 'note': 'Five verified Consejo Regulador wineries are listed under Producers to know; no official DO ranking exists.'},
+}
+
+# DOQ Priorat
+PR_MAIN = S4('https://www.doqpriorat.org/en/doq-priorat/', 'DOQ Priorat overview', 'Consell Regulador de la DOQ Priorat')
+PR_HIST = S4('https://www.doqpriorat.org/en/history/', 'DOQ Priorat History', 'Consell Regulador de la DOQ Priorat')
+PR_TERR = S4('https://www.doqpriorat.org/en/territory/', 'Territory & CERVIM mountain viticulture', 'Consell Regulador de la DOQ Priorat')
+PR_VAR = S4('https://www.doqpriorat.org/en/varietals/', 'Varietals & slopes', 'Consell Regulador de la DOQ Priorat')
+PR_NAMES = S4('https://www.doqpriorat.org/en/thenamesoftheland/', 'The names of the land (classification)', 'Consell Regulador de la DOQ Priorat')
+PR_ICEX = S4('https://www.foodswinesfromspain.com/en/wine/regions/the-mediterranean-coast/priorat-doca', 'Priorat DOCa (citing MAPA & DOQ Priorat)', 'Foods and Wines from Spain (ICEX)')
+
+C['es-priorat'] = {
+    'wine': 'Priorat',
+    'colour': 'Red and white',
+    'grape': 'Garnacha, Cariñena',
+    'say': [{'text': 'Priorat', 'ipa': '[pɾi.uˈɾat] (Central Catalan), [pɾi.oˈɾat] (Western)', 'easy': 'pree-oo-RAHT', 'src': [WIKT4('Priorat')]}],
+    'taste': {'text': 'Powerful, deep red wines shaped by steep slate hillsides, very low yields (under 1 kg per vine on average) and long harvests from mid-September to late October or early November, allowing full skin maceration and rich phenolic extraction. Small amounts of white wine are also produced.', 'src': [PR_VAR, PR_ICEX]},
+    'style': {'text': 'Mountain (“heroic”) viticulture on steep “costers” slopes and narrow hand-worked terraces (member of CERVIM since 2013), anchored by native red Garnacha (Grenache) and Cariñena (Carignan) rather than international grapes.', 'src': [PR_TERR, PR_VAR]},
+    'grapes': {'text': 'Recommended red varieties: Garnacha (Grenache) and Cariñena (Carignan). Permitted red varieties: Garnacha Peluda (Hairy Grenache), Tempranillo, Piquepoul, Cabernet Sauvignon, Cabernet Franc, Pinot Noir, Merlot and Syrah. Permitted white varieties: Garnacha Blanca, Cariñena Blanca, Macabeu, Pedro Ximénez, Chenin Blanc, Muscat of Alexandria, Muscat Blanc à Petits Grains, Xarel·lo, Piquepoul, Verdiell and Viognier.', 'src': [PR_VAR]},
+    'levels': {'text': 'Site classification (“Els Noms de la Terra” / The Names of the Land), backed by 100 % plot traceability by the Consell Regulador: DOQ Priorat wine (regional typicity), Vins de Vila (village identity across the 12 wine-growing zones), Paratge Wines (delimited geology/microclimate), Vinya Classificada (single exceptional vineyard, bottled separately) and Gran Vinya Classificada (historic flagship single-vineyard wines). Legal maximum crop: 6,000 kg/ha for reds and 8,000 kg/ha for whites; maximum extraction 65 % (ICEX/MAPA).', 'src': [PR_NAMES, PR_ICEX]},
+    'area': {'text': '17,629 ha total appellation area in Tarragona province (Catalonia), with 2,196.8 ha planted to vines across 511 growers (DOQ Priorat overview; “just over 2,000 ha, 575 winemakers and 109 wineries” on The Names of the Land; 1,916 ha in older ICEX/MAPA table). Twelve grape-growing zones: Bellmunt del Priorat, Gratallops, el Lloar, la Morera de Montsant, Porrera, Poboleda, Scala Dei, Torroja del Priorat, la Vilella Alta, la Vilella Baixa, Masos de Falset and Solanes del Molar. Altitude 75–750 m (DOQ Priorat; 200–650 m ICEX/MAPA); slopes mostly >15 % and up to 60 %. Climate (ICEX/MAPA): summer max 40 °C, winter min −3 °C, 500 mm/yr rainfall, 2,600 sunshine hours. Shallow single-horizon llicorella slate soil (bedrock at 10–15 cm, laminated dark-copper slate, low organic matter).', 'src': [PR_MAIN, PR_VAR, PR_NAMES, PR_ICEX]},
+    'temp': RED_TEMP, 'decant': RED_DECANT, 'glass': RED_GLASS,
+    'food': {'na': 'No official DOQ Priorat food-pairing guide is published on the Consell Regulador pages read.', 'src': [PR_MAIN]},
+    'try': [{'id': 'es-montsant', 'why': 'Neighbouring Tarragona DO surrounding Priorat'}, {'id': 'es-bierzo', 'why': 'Steep old-vine slate-slope reds in north-west Spain'}],
+    'producers': {'tiers': [], 'note': 'Five verified DOQ Priorat wineries are listed under Producers to know; no official producer ranking exists.'},
+}
+
+# DO Jerez-Xérès-Sherry
+JZ_TYPES = S4('https://www.sherry.wine/sherry-wine', 'Sherry Wine — Types and classification', 'Consejo Regulador Jerez-Xérès-Sherry')
+JZ_SPEC = S4('https://www.sherry.wine/sherry-wine/special-categories', 'Special Categories (VOS, VORS, 12/15 years, Vintage)', 'Consejo Regulador Jerez-Xérès-Sherry')
+JZ_SERVE = S4('https://www.sherry.wine/enjoying-sherry/conservation-serving', 'Conservation & Serving', 'Consejo Regulador Jerez-Xérès-Sherry')
+JZ_FINO = S4('https://www.sherry.wine/sherry-wine/dry-sherry-wines/fino', 'Fino — Tasting, production & food pairings', 'Consejo Regulador Jerez-Xérès-Sherry')
+JZ_AMON = S4('https://www.sherry.wine/sherry-wine/dry-sherry-wines/amontillado', 'Amontillado — Tasting, production & food pairings', 'Consejo Regulador Jerez-Xérès-Sherry')
+JZ_OLOR = S4('https://www.sherry.wine/sherry-wine/dry-sherry-wines/oloroso', 'Oloroso — Tasting, production & food pairings', 'Consejo Regulador Jerez-Xérès-Sherry')
+JZ_PX = S4('https://www.sherry.wine/sherry-wine/naturally-sweet-sherry-wine/pedro-ximenez', 'Pedro Ximénez — Tasting, production & food pairings', 'Consejo Regulador Jerez-Xérès-Sherry')
+JZ_ALB = S4('https://www.sherry.wine/es/noticias/que-es-la-albariza-el-suelo-que-define-al-jerez', '¿Qué es la albariza? El suelo que define al jerez', 'Consejo Regulador Jerez-Xérès-Sherry')
+JZ_ICEX = S4('https://www.foodswinesfromspain.com/en/wine/regions/andalusia/jerez-xeres-sherry-y-manzanilla-sanlucar-de-barrameda-do', 'Jerez-Xérès-Sherry & Manzanilla DO (citing MAPA & Consejo Regulador)', 'Foods and Wines from Spain (ICEX)')
+
+C['es-jerez-xeres-sherry'] = {
+    'wine': 'Jerez-Xérès-Sherry',
+    'colour': 'Fortified white (pale straw to deep mahogany/ebony)',
+    'grape': 'Palomino Fino, Pedro Ximénez, Moscatel',
+    'say': [
+        {'text': 'Jerez', 'ipa': '/xeˈɾeθ/ (Spain), /xeˈɾes/ (Latin America)', 'easy': 'heh-RETH', 'src': [WIKT4('jerez')]},
+        {'text': 'Sherry', 'ipa': '/ˈʃɛɹi/', 'easy': 'SHEH-ree', 'src': [WIKT4('sherry')]},
+    ],
+    'taste': {'text': 'Spans from bone-dry, pale straw Fino (sharp, delicate almond, fresh dough and wild herbs) through amber Amontillado (hazelnut, aromatic herbs, dark tobacco, dry finish) and powerful mahogany Oloroso (walnut, noble wood, golden tobacco, truffle, leather, full-bodied dry finish) to dark ebony, velvety-syrupy Pedro Ximénez (raisins, figs, dates, honey, coffee, dark chocolate and liquorice).', 'src': [JZ_TYPES, JZ_FINO, JZ_AMON, JZ_OLOR, JZ_PX]},
+    'style': {'text': 'Fortified Andalusian wines grouped into three official families: Vinos Generosos (dry, <5 g/L sugar, usually Palomino — Fino, Amontillado, Oloroso, Palo Cortado, plus coastal cousin Manzanilla under its own DO), Generosos de Licor (blended sweetened styles >5 g/L — Pale Cream, Medium, Cream) and Vinos Dulces Naturales (sun-dried “asoleo” Pedro Ximénez and Moscatel, partially fermented and fortified).', 'src': [JZ_TYPES]},
+    'grapes': {'text': 'Three white grapes anchor the DO: Palomino Fino (for dry Generoso styles), Pedro Ximénez and Moscatel (primarily for naturally sweet wines from sun-dried grapes).', 'src': [JZ_TYPES, JZ_ICEX]},
+    'levels': {'text': 'Dynamic “criaderas y solera” fractional blending in oak butts (plus optional static “añada” vintage ageing under sealed Consejo supervision). The general stock quota requires 3 L kept in stock per 1 L sold (guaranteeing at least 3 years’ average age; Fino requires min 2 years’ biological ageing under flor). Special certified age tiers for Amontillado, Oloroso, Palo Cortado and PX: Indication of Age (12 years = 1/12 quota, 15 years = 1/15 quota), VOS / Vinum Optimum Signatum (>20 years average, 20:1 quota) and VORS / Vinum Optimum Rare Signatum (>30 years average, 30:1 quota), verified by lab analysis and an independent Tasting Committee. Maximum crop: 14,285 kg/ha; max extraction 70 % (ICEX/MAPA). Irrigation is prohibited under DO rules.', 'src': [JZ_SPEC, JZ_FINO, JZ_ALB, JZ_ICEX]},
+    'area': {'text': '6,541.99 ha under vine in the province of Cádiz (Andalusia), altitude 20–100 m (ICEX/MAPA), centred on the triangle of Jerez de la Frontera, Sanlúcar de Barrameda and El Puerto de Santa María (organised into vineyard “pagos” such as Macharnudo). Climate: summer max 40 °C, winter min 0 °C, 620 L/m² rainfall, 300 sunshine days/yr, tempered by Atlantic influence and Poniente/Levante winds. Iconic white calcareous “albariza” soil of marine origin (calcium carbonate, clay, silica and fossil diatoms) retains winter rain so roots reach 6 m deep and 12 m long (subtypes: tosca de barajuelas, tosca cerrada, lentejuelas), plus clay and coastal sandy soils.', 'src': [JZ_ALB, JZ_ICEX]},
+    'temp': {'text': 'Fino and Manzanilla chilled at 5–7 °C (Fino sheet also gives 6–8 °C); Pale Cream 7–9 °C; Amontillado, Oloroso, Medium and Pedro Ximénez 12–14 °C; VOS and VORS about 15 °C.', 'src': [JZ_SERVE, JZ_FINO, JZ_AMON, JZ_OLOR, JZ_PX]},
+    'glass': {'text': 'Use a good quality generic white wine glass with a generous bowl and long stem rather than a small “copita”, which restricts the wine’s aromatics.', 'src': [JZ_SERVE]},
+    'decant': {'na': 'No general decanting instruction is given on the Consejo Regulador serving guide.', 'src': [JZ_SERVE]},
+    'age': {'text': 'Sherry reaches optimal drinking condition when bottled and generally does not improve further in bottle; store upright in a cool, dark, vibration-free place. General guide once bottled: Fino/Manzanilla up to 1 yr closed (up to 1 week opened, refrigerated); other styles up to 3 yrs closed (up to 2 months opened); VOS/VORS indeterminate closed (3 months opened).', 'src': [JZ_SERVE]},
+    'food': {'text': 'Fino: aperitif, olives, nuts, Iberian cured ham, shellfish, anchovies, sashimi, gazpacho, vinaigrette salads. Amontillado: consommés, white meat, tuna, wild mushrooms, asparagus, artichokes, semi-cured cheeses. Oloroso: red meat, game, stews (oxtail, cheeks), wild mushrooms, cured cheeses. Pedro Ximénez: bitter chocolate, ice cream, intense blue cheeses (Cabrales, Roquefort).', 'src': [JZ_FINO, JZ_AMON, JZ_OLOR, JZ_PX]},
+    'foods': ['seafood', 'meat', 'pork', 'cheese', 'veg'],
+    'try': [{'id': 'es-manzanilla-de-sanlucar', 'why': 'Sibling biological-aged DO in coastal Sanlúcar de Barrameda'}, {'id': 'es-montilla-moriles', 'why': 'Andalusian fortified DO using Pedro Ximénez and flor ageing'}],
+    'producers': {'tiers': [], 'note': 'Five verified Consejo Regulador bodegas (Memoria 2025) are listed under Producers to know; no official producer ranking exists.'},
+}
+
 FOOD_TAGS = {'meat': 'Red meat and grills', 'poultry': 'Poultry and veal', 'pork': 'Pork and charcuterie', 'seafood': 'Fish and seafood',
              'pasta': 'Pasta and pizza', 'veg': 'Salads and vegetables', 'cheese': 'Cheese'}
 

@@ -97,7 +97,7 @@ export function groundY(x, z, slopeDeg = 1.5) {
   const micro = 0.012 * Math.sin(x * 0.55 + z * 0.35) + 0.006 * Math.cos(x * 1.1 - z * 0.6);
   // Full continuous hillside slope across foreground (+z), hero row (0), and upslope depth rows (-z)
   const pitchTan = Math.tan((clamp(slopeDeg, 0, 26) * Math.PI) / 180);
-  const crossTan = slopeDeg > 4 ? Math.tan((clamp((slopeDeg - 3) * 0.42, 0, 10) * Math.PI) / 180) : 0;
+  const crossTan = slopeDeg > 4 ? Math.tan((clamp((slopeDeg - 3) * 0.72, 0, 14) * Math.PI) / 180) : 0;
   const hillGrade = -z * pitchTan + x * crossTan;
   // Rolling perimeter hills/valley walls enclosing the horizon (scaled steeper for steep-slope regions)
   const r = Math.hypot(x * 0.78, z + 6);

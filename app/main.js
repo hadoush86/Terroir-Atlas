@@ -650,20 +650,26 @@ function syncVineParcelBtn() {
   vUI.parcel.textContent = onAlt ? `Show ${v.colour === 'noir' ? 'red' : 'white'} parcel` : `Show ${v.alt.colour === 'noir' ? 'red' : 'white'} parcel`;
 }
 
-function vineCameraPose(preset, w, h, baseGroundY = 0) {
+function vineCameraPose(preset, w, h, baseGroundY = 0, slopeDeg = 0) {
   const aspect = w / Math.max(1, h);
   const phonePortrait = aspect < 0.78;
   const midAspect = aspect >= 0.78 && aspect < 1.15;
+  const narrowMid = midAspect && w < 720;
   const shortLandscape = h <= 500 && aspect > 1.3;
+  const steep = preset === 'row' && slopeDeg >= 8;
   const fov = preset === 'closeup'
     ? (phonePortrait ? 44 : 36)
-    : (phonePortrait ? 45 : midAspect ? 39 : shortLandscape ? 39 : 36);
+    : (phonePortrait ? 46 : narrowMid ? 42 : midAspect ? 39 : shortLandscape ? 39 : 36);
   const toTgt = preset === 'closeup'
     ? new THREE.Vector3(0, baseGroundY + 0.88, 0.03)
-    : new THREE.Vector3(0.05, baseGroundY + (shortLandscape ? 0.78 : 0.88), -0.08);
+    : new THREE.Vector3(0.05, baseGroundY + (phonePortrait ? 0.72 : narrowMid ? 0.78 : shortLandscape ? 0.78 : 0.86), steep ? -0.55 : -0.15);
   const toPos = preset === 'closeup'
     ? new THREE.Vector3(-0.28, baseGroundY + 1.02, phonePortrait ? 1.52 : 1.28)
-    : new THREE.Vector3(phonePortrait ? -1.15 : midAspect ? -1.85 : -2.15, baseGroundY + (shortLandscape ? 1.24 : 1.34), phonePortrait ? 4.55 : midAspect ? 4.10 : shortLandscape ? 5.15 : 4.15);
+    : new THREE.Vector3(
+        (phonePortrait ? -1.25 : midAspect ? -1.95 : -2.15) - (steep ? 0.45 : 0),
+        baseGroundY + (phonePortrait ? 1.48 : shortLandscape ? 1.24 : 1.36) + (steep ? 0.24 : 0),
+        (phonePortrait ? 5.35 : narrowMid ? 4.85 : midAspect ? 4.20 : shortLandscape ? 5.15 : 4.20) + (steep ? 0.35 : 0)
+      );
   return { fov, toPos, toTgt };
 }
 
@@ -675,7 +681,7 @@ function applyVinePreset(preset, animate = false) {
   }
   const w = canvas?.clientWidth || innerWidth || 1024;
   const h = canvas?.clientHeight || innerHeight || 768;
-  const { fov, toPos, toTgt } = vineCameraPose(preset, w, h, 0);
+  const { fov, toPos, toTgt } = vineCameraPose(preset, w, h, 0, state.vineCfg?.slopeDeg || 0);
   camera.fov = fov;
   camera.near = 0.08; camera.far = 240;
   camera.updateProjectionMatrix();

@@ -325,27 +325,25 @@ for (let i = 0; i < bArr.length; i += 3) {
 ok(seenGreen > 10 && seenDark > 10, `Veraison berries must show colour change in progress (green=${seenGreen}, dark=${seenDark})`);
 vine.dispose();
 
-// ---------------------------------------------------------------- 5. Viewport non-occlusion projection math (822x900, 390x844, 844x390)
-const vinePose = (w, h) => {
+// ---------------------------------------------------------------- 5. Viewport non-occlusion projection math & Mosel slope legibility
+const vinePose = (w, h, slopeDeg = 0) => {
   const aspect = w / Math.max(1, h);
   const phonePortrait = aspect < 0.78;
   const midAspect = aspect >= 0.78 && aspect < 1.15;
+  const narrowMid = midAspect && w < 720;
   const shortLandscape = h <= 500 && aspect > 1.3;
-  const fov = phonePortrait ? 45 : midAspect ? 39 : shortLandscape ? 39 : 36;
-  const toTgt = new THREE.Vector3(0.05, shortLandscape ? 0.78 : 0.88, -0.08);
+  const steep = slopeDeg >= 8;
+  const fov = phonePortrait ? 46 : narrowMid ? 42 : midAspect ? 39 : shortLandscape ? 39 : 36;
+  const toTgt = new THREE.Vector3(0.05, phonePortrait ? 0.72 : narrowMid ? 0.78 : shortLandscape ? 0.78 : 0.86, steep ? -0.55 : -0.15);
   const toPos = new THREE.Vector3(
-    phonePortrait ? -1.15 : midAspect ? -1.85 : -2.15,
-    shortLandscape ? 1.24 : 1.34,
-    phonePortrait ? 4.55 : midAspect ? 4.10 : shortLandscape ? 5.15 : 4.15
+    (phonePortrait ? -1.25 : midAspect ? -1.95 : -2.15) - (steep ? 0.45 : 0),
+    (phonePortrait ? 1.48 : shortLandscape ? 1.24 : 1.36) + (steep ? 0.24 : 0),
+    (phonePortrait ? 5.35 : narrowMid ? 4.85 : midAspect ? 4.20 : shortLandscape ? 5.15 : 4.20) + (steep ? 0.35 : 0)
   );
   return { fov, toPos, toTgt };
 };
-for (const [vp, w, h, top, bottom] of [
-  ['822x900', 822, 900, 86, 185],
-  ['390x844', 390, 844, 86, 215],
-  ['844x390', 844, 390, 44, 124],
-]) {
-  const { fov, toPos, toTgt } = vinePose(w, h);
+const makeCam = (w, h, top, bottom, slopeDeg = 0) => {
+  const { fov, toPos, toTgt } = vinePose(w, h, slopeDeg);
   const cam = new THREE.PerspectiveCamera(fov, w / h, 0.08, 240);
   cam.position.copy(toPos);
   cam.lookAt(toTgt);
@@ -353,12 +351,43 @@ for (const [vp, w, h, top, bottom] of [
   const dy = Math.max(-h * 0.28, Math.min(h * 0.36, (bottom - top) / 2));
   cam.setViewOffset(w, h, 0, Math.round(dy), w, h);
   cam.updateProjectionMatrix();
-  for (const [ptLbl, py] of [['soil-contact', 0.0], ['fruiting-zone', 0.86]]) {
-    const ndc = new THREE.Vector3(0, py, 0).project(cam);
-    const sy = ((1 - ndc.y) / 2) * h;
-    ok(sy > top + 12 && sy < h - bottom - 16, `${vp} ${ptLbl} occluded (sy=${sy.toFixed(1)}, clear=[${top + 12}, ${h - bottom - 16}])`);
+  return cam;
+};
+for (const [vp, w, h, top, bottom] of [
+  ['375x667', 375, 667, 96, 230],
+  ['390x844', 390, 844, 96, 250],
+  ['540x900', 540, 900, 92, 215],
+  ['822x900', 822, 900, 86, 185],
+  ['844x390', 844, 390, 44, 124],
+]) {
+  for (const [regLbl, slope] of [['bordeaux', cfgs['fr-bordeaux'].slopeDeg], ['mosel', cfgs['de-mosel'].slopeDeg]]) {
+    const cam = makeCam(w, h, top, bottom, slope);
+    for (const [ptLbl, px, py] of [
+      ['trunk-base-left', -1.2, Vines.groundY(-1.2, 0, slope)],
+      ['soil-contact', 0, Vines.groundY(0, 0, slope)],
+      ['trunk-base-right', 1.2, Vines.groundY(1.2, 0, slope)],
+      ['fruiting-zone', 0, Vines.groundY(0, 0, slope) + 0.86],
+    ]) {
+      const ndc = new THREE.Vector3(px, py, 0).project(cam);
+      const sy = ((1 - ndc.y) / 2) * h;
+      ok(sy > top + 8 && sy < h - bottom - 8, `${vp} ${regLbl} ${ptLbl} occluded (sy=${sy.toFixed(1)}, clear=[${top + 8}, ${h - bottom - 8}])`);
+    }
   }
 }
+// Mosel default view slope legibility (screen-space Y rise across hero row & upslope depth rows)
+const moselSlope = cfgs['de-mosel'].slopeDeg;
+const moselCam = makeCam(1024, 768, 72, 185, moselSlope);
+const pRowL = new THREE.Vector3(-2.4, Vines.groundY(-2.4, 0, moselSlope), 0).project(moselCam);
+const pRowR = new THREE.Vector3(2.4, Vines.groundY(2.4, 0, moselSlope), 0).project(moselCam);
+const pNear = new THREE.Vector3(0, Vines.groundY(0, 0, moselSlope), 0).project(moselCam);
+const pFar = new THREE.Vector3(0, Vines.groundY(0, -6.6, moselSlope), -6.6).project(moselCam);
+const rowRisePx = ((pRowR.y - pRowL.y) / 2) * 768;
+const depthRisePx = ((pFar.y - pNear.y) / 2) * 768;
+ok(rowRisePx >= 40 && depthRisePx >= 40, `Mosel default view slope must be clearly legible (rowRise=${rowRisePx.toFixed(1)}px, depthRise=${depthRisePx.toFixed(1)}px)`);
+// Empty Places strip & narrow contrast guards
+ok(lookCss.includes('#dock[hidden], #places:empty { display: none !important; }'), 'look.css must hide #dock[hidden] and #places:empty');
+ok(lookJs.includes("id: 'dock', hidden: true") && lookJs.includes('!html.trim()'), 'look.js must start dock hidden and guard empty Places HTML');
+ok(lookJs.includes('topClear'), 'look.js placeDock() must guard toolbar overlap using topClear');
 
 // ---------------------------------------------------------------- 6. 25-cycle create/update/dispose stress test
 const cycleIds = ['fr-bordeaux', 'de-mosel', 'ar-mendoza'];

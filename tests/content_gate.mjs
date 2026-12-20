@@ -308,6 +308,14 @@ const EXPECTED_SEARCH = [
   ['Sangiovese', 'grape', 'sangiovese'],
   ['Prugnolo Gentile', 'grape', 'sangiovese'],
   ['Barbera', 'grape', 'barbera-nera'],
+  ['Monastrell', 'grape', 'monastrell'],
+  ['Mourvèdre', 'grape', 'monastrell'],
+  ['Palomino', 'grape', 'palomino-fino'],
+  ['Mencía', 'grape', 'mencia'],
+  ['Ribera del Duero', 'region', 'es-ribera-del-duero'],
+  ['Priorat', 'region', 'es-priorat'],
+  ['Jerez', 'region', 'es-jerez-xeres-sherry'],
+  ['Sherry', 'region', 'es-jerez-xeres-sherry'],
   ['Yantai', 'region', 'cn-yantai-pu-tao-jiu'],
   ['Bourgogne', 'region', 'fr-bourgogne'],
   ['Burgundy', 'region', 'fr-bourgogne'],
@@ -342,6 +350,7 @@ const EXPECTED_ORIGIN = [
   ['cabernet-sauvignon', 'FR'], ['chardonnay-blanc', 'FR'], ['pinot-noir', 'FR'],
   ['nebbiolo', 'IT'], ['sangiovese', 'IT'], ['barbera-nera', 'IT'], ['syrah', 'FR'], ['cot', 'FR'],
   ['merlot-noir', 'FR'], ['chenin-blanc', 'FR'], ['garnacha-tinta', 'ES'], ['cabernet-franc', 'FR'],
+  ['monastrell', 'ES'], ['palomino-fino', 'ES'], ['mencia', 'ES'],
 ];
 for (const [gid, iso] of EXPECTED_ORIGIN) {
   const gObj = JSON.parse(fs.readFileSync(path.join(ROOT, `data/grapes/${gid}.json`), 'utf8'));

@@ -172,10 +172,14 @@ body.idle #rail, body.idle #dock, body.idle #toolbar { opacity: 0; pointer-event
 body.idle #rail *, body.idle #dock *, body.idle #toolbar * { pointer-events: none; }
 body.idle #hero .sub, body.idle #hero .eb { opacity: .35; }
 
+#dock[hidden], #places:empty { display: none !important; }
 /* ---------------------------------------------------------------- phones */
 @media (max-width: 719px), (max-aspect-ratio: 3/4) {
   #hero .ttl { font-size: clamp(29px, 8.4vw, 38px); }
   #hero .sub { font-size: 15px; }
+  #sheet { --pane: rgba(16, 15, 20, .95); }
+  :root[data-theme="light"] #sheet { --pane: rgba(252, 250, 246, .96); }
+  #sheet-handle span { opacity: .72; }
   #places a { width: 68px; gap: 4px; font-size: 10.5px; }
   #places img, #places .ph { width: 44px; height: 44px; }
   #places span { max-width: 66px; }
@@ -655,7 +659,7 @@ table.cmp thead th { vertical-align: top; }
 
 /* v10.56 (review: the title sat over busy map names): close in, the title has the same frosted card as on the globe,
  * dark glass under the white letters, so names drawn on the map beneath it no longer show through the letters */
-:root body:not(.map-far) #hero, :root[data-theme] body:not(.map-far) #hero { padding: 10px 14px 10px; margin: -10px 0 0 -14px; border-radius: 18px;
+:root body:not(.map-far) #hero, :root[data-theme] body:not(.map-far) #hero { padding: 10px 14px 10px; margin: 0 0 0 -14px; border-radius: 18px;
   background: rgba(16, 13, 10, .46); -webkit-backdrop-filter: blur(14px) saturate(1.1); backdrop-filter: blur(14px) saturate(1.1); }
 body.immersive #hero { background: none; }
 /* v10.56 (review): the credit button is itself 44 points, not a 24-point icon with a wider invisible area */
@@ -813,13 +817,15 @@ body.vine-study #gl { visibility: visible !important; pointer-events: auto !impo
   #vine-ui .v-acts { gap: 4px; }
   #vine-ui .v-acts .chip { min-height: 32px; padding: 0 9px; font-size: 12px; }
   #vine-ui .v-acts .icon-btn { width: 34px; height: 34px; min-width: 34px; min-height: 34px; font-size: 18px; }
-  #vine-ui .v-dock { padding: 7px 9px 6px; border-radius: 16px; }
-  #vine-ui .v-play { width: 36px; height: 36px; }
-  #vine-ui .v-date { font-size: 16.5px; }
+  #vine-ui .v-dock { padding: 6px 8px 5px; border-radius: 16px; }
+  #vine-ui .v-row { gap: 5px; }
+  #vine-ui .v-play { width: 34px; height: 34px; }
+  #vine-ui .v-date { font-size: 16px; }
   #vine-ui .v-jumps .chip { min-height: 28px; padding: 0 8px; font-size: 11.5px; }
-  #vine-ui .v-bbch-bar { display: flex; overflow-x: auto; gap: 4px; scrollbar-width: none; margin-top: 5px; }
-  #vine-ui .v-bbch-btn { flex: 0 0 auto; min-width: 52px; min-height: 29px; }
-  #vine-ui .v-ticks { height: 26px; }
+  #vine-ui .v-bbch-bar { display: flex; overflow-x: auto; gap: 4px; scrollbar-width: none; margin-top: 4px; }
+  #vine-ui .v-bbch-btn { flex: 0 0 auto; min-width: 52px; min-height: 28px; }
+  #vine-ui .v-track { margin-top: 3px; }
+  #vine-ui .v-ticks { height: 24px; }
   #vine-ui .v-tick span { font-size: 9px; }
   #vine-ui .v-tasks { font-size: 11px; }
 }

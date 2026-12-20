@@ -16,10 +16,23 @@
   "register_id": "PDO-ES-A1560",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the date of the national recognition (Spanish or regional order) is not in the sources loaded so far."
+   "value": 1932,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.doqpriorat.org/en/doq-priorat/",
+     "title": "DOQ Priorat overview",
+     "publisher": "Consell Regulador de la DOQ Priorat",
+     "accessed": "2026-12-20",
+     "tier": "official"
+    }
+   ],
+   "note": "DO delimited in 1932; promoted to DOQ (Catalonia) in 2000 and national DOCa on 6 July 2009."
   },
-  "governing_body": null,
+  "governing_body": {
+   "name": "Consell Regulador de la Denominació d’Origen Qualificada Priorat",
+   "url": "https://www.doqpriorat.org/"
+  },
   "eu_protection_date": "1986-06-13"
  },
  "identity_sources": [
@@ -227,5 +240,64 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Carthusian monks from Provence founded the monastery of Scala Dei in 1194, bringing viticultural practices to the slate hills below the Montsant range; the historic lands of the monastery formed the core of Priorat. Delimited as a DO in 1932, the region suffered severe abandonment after phylloxera and Catalonia’s industrial migration before a late-1980s revival of old vineyards and new quality-driven estates. Priorat gained Catalan DOQ status in 2000 and became Spain’s second national DOCa on 6 July 2009, joining CERVIM in 2013.",
+  "key_dates": [
+   {
+    "year": "1194",
+    "event": "Carthusian monks establish the Monastery of Scala Dei"
+   },
+   {
+    "year": "1835",
+    "event": "Law of Mendizábal reshapes monastery vineyard ownership"
+   },
+   {
+    "year": "1932",
+    "event": "Priorat appellation delimited"
+   },
+   {
+    "year": "2000",
+    "event": "Approved as DOQ (Qualified Designation of Origin) in Catalonia"
+   },
+   {
+    "year": "2009",
+    "event": "Promoted nationwide as Spain’s second DOCa (6 July 2009)"
+   },
+   {
+    "year": "2013",
+    "event": "Admitted to CERVIM mountain viticulture network"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.doqpriorat.org/en/history/",
+    "title": "DOQ Priorat History",
+    "publisher": "Consell Regulador de la DOQ Priorat",
+    "accessed": "2026-12-20",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.doqpriorat.org/en/doq-priorat/",
+    "title": "DOQ Priorat overview",
+    "publisher": "Consell Regulador de la DOQ Priorat",
+    "accessed": "2026-12-20",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.doqpriorat.org/en/territory/",
+    "title": "Territory & CERVIM",
+    "publisher": "Consell Regulador de la DOQ Priorat",
+    "accessed": "2026-12-20",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.foodswinesfromspain.com/en/wine/regions/the-mediterranean-coast/priorat-doca",
+    "title": "Priorat DOCa",
+    "publisher": "Foods and Wines from Spain (ICEX)",
+    "accessed": "2026-12-20",
+    "tier": "official"
+   }
+  ]
  }
 }

@@ -13,10 +13,23 @@
   "register_id": "PDO-ES-A0626",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the date of the national recognition (Spanish or regional order) is not in the sources loaded so far."
+   "value": 1982,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.foodswinesfromspain.com/en/wine/regions/duero-river-valley/ribera-del-duero-do",
+     "title": "Ribera del Duero DO",
+     "publisher": "Foods and Wines from Spain (ICEX)",
+     "accessed": "2026-12-20",
+     "tier": "official"
+    }
+   ],
+   "note": "DO Ribera del Duero established in 1982 (ICEX / Consejo Regulador)."
   },
-  "governing_body": null,
+  "governing_body": {
+   "name": "Consejo Regulador de la Denominación de Origen Ribera del Duero",
+   "url": "https://www.riberadelduero.es/"
+  },
   "eu_protection_date": "1986-06-13"
  },
  "identity_sources": [
@@ -198,5 +211,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Ribera del Duero spans four provinces in Castilla y León along roughly 115 km of the Duero river. Following the creation of the DO in 1982, vineyards across the high northern plateau were replanted and family growers, cooperatives and single-estate bodegas modernised winemaking while introducing computerised harvest checks and numbered back labels (contraetiquetas) overseen from Roa (Burgos).",
+  "key_dates": [
+   {
+    "year": "1982",
+    "event": "DO Ribera del Duero officially established with its Consejo Regulador"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.foodswinesfromspain.com/en/wine/regions/duero-river-valley/ribera-del-duero-do",
+    "title": "Ribera del Duero DO",
+    "publisher": "Foods and Wines from Spain (ICEX)",
+    "accessed": "2026-12-20",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.riberadelduero.es/la-do-ribera-del-duero/nuestros-vinos",
+    "title": "Nuestros vinos",
+    "publisher": "Consejo Regulador D.O. Ribera del Duero",
+    "accessed": "2026-12-20",
+    "tier": "official"
+   }
+  ]
  }
 }

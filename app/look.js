@@ -179,7 +179,7 @@ function railState(w) {
 }
 
 // ---------------------------------------------------------------- places as round photos
-const dock = Object.assign(document.createElement('div'), { id: 'dock' });
+const dock = Object.assign(document.createElement('div'), { id: 'dock', hidden: true });
 dock.innerHTML = '<nav id="places" class="gl" aria-label="Places"></nav>';
 stage.appendChild(dock);
 const places = dock.firstChild;
@@ -216,7 +216,8 @@ function renderPlaces(w) {
     }
   }
   places.innerHTML = html;
-  dock.hidden = !html;
+  dock.hidden = !html.trim();
+  if (dock.hidden) root.style.setProperty('--dock-h', '0px');
   requestAnimationFrame(() => {
     const cur = places.querySelector('[aria-current="page"]');
     places.scrollLeft = cur ? cur.offsetLeft - (places.clientWidth - cur.offsetWidth) / 2 : 0;
@@ -312,7 +313,8 @@ function placeDock() {
   const overlay = getComputedStyle(sheet).position === 'fixed' && !body.classList.contains('stand') && !folded;
   const b = overlay ? Math.max(12, Math.round(st.bottom - sr.top + 10)) : 12;
   root.style.setProperty('--dock-b', `${b}px`);
-  const tall = overlay && (sheet.classList.contains('expanded') || sr.top - st.top < hero.offsetTop + hero.offsetHeight + dock.offsetHeight + 20);
+  const topClear = Math.max(hero.offsetTop + hero.offsetHeight, tb && !tb.hidden ? tb.offsetTop + tb.offsetHeight : 0);
+  const tall = overlay && (sheet.classList.contains('expanded') || sr.top - st.top < topClear + dock.offsetHeight + 20);
   dock.classList.toggle('off', tall);
   root.style.setProperty('--dock-h', `${dock.hidden ? 0 : dock.offsetHeight}px`);
   edges();

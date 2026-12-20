@@ -18,10 +18,23 @@
   "register_id": "PDO-ES-A1483",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the date of the national recognition (Spanish or regional order) is not in the sources loaded so far."
+   "value": 1933,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.foodswinesfromspain.com/en/wine/regions/andalusia/jerez-xeres-sherry-y-manzanilla-sanlucar-de-barrameda-do",
+     "title": "Jerez-Xérès-Sherry & Manzanilla DO",
+     "publisher": "Foods and Wines from Spain (ICEX)",
+     "accessed": "2026-12-20",
+     "tier": "official"
+    }
+   ],
+   "note": "Established in 1933 as one of Spain’s first Denominations of Origin."
   },
-  "governing_body": null,
+  "governing_body": {
+   "name": "Consejo Regulador de las Denominaciones de Origen Jerez-Xérès-Sherry, Manzanilla-Sanlúcar de Barrameda y Vinagre de Jerez",
+   "url": "https://www.sherry.wine/"
+  },
   "eu_protection_date": "1986-06-13"
  },
  "identity_sources": [
@@ -201,5 +214,34 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Jerez has exported wines since at least Roman times and established its Regulatory Council in 1933 as one of Spain’s earliest DOs, shared with Manzanilla-Sanlúcar de Barrameda. Many solera systems trace back to the 19th or even 18th centuries; in 2000 the Consejo Regulador introduced the VOS (20+ years) and VORS (30+ years) certified-age categories alongside 12- and 15-year Indications of Age.",
+  "key_dates": [
+   {
+    "year": "1933",
+    "event": "DO Jerez-Xérès-Sherry and its Consejo Regulador established"
+   },
+   {
+    "year": "2000",
+    "event": "VOS (20+ years) and VORS (30+ years) Certified Age categories created"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.foodswinesfromspain.com/en/wine/regions/andalusia/jerez-xeres-sherry-y-manzanilla-sanlucar-de-barrameda-do",
+    "title": "Jerez-Xérès-Sherry & Manzanilla DO",
+    "publisher": "Foods and Wines from Spain (ICEX)",
+    "accessed": "2026-12-20",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.sherry.wine/sherry-wine/special-categories",
+    "title": "Special Categories (VOS, VORS)",
+    "publisher": "Consejo Regulador Jerez-Xérès-Sherry",
+    "accessed": "2026-12-20",
+    "tier": "official"
+   }
+  ]
  }
 }
