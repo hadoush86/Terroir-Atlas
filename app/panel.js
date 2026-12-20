@@ -602,7 +602,7 @@ function vitaceaeBlock(vit, entry) {
   const list = entry.communes?.length
     ? `<p>Selected commune pages: ${entry.communes.map(x => `<a class="link" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}</a>`).join(', ')}.</p>`
     : '';
-  return `<p>Detailed open-access commune maps covering <b>lieux-dits</b>, <b>relief</b>, <b>hillside profile</b>, <b>geology</b> and <b>natural areas</b> on IGN topographic base maps.</p>
+  return `<p>Detailed open-access commune maps covering lieux-dits, relief, hillside profile, geology and natural areas on IGN topographic base maps.</p>
     ${pic}
     <p><a class="link" href="${esc(entry.url)}" target="_blank" rel="noopener">${esc(entry.label)} ›</a></p>
     ${list}
@@ -957,8 +957,9 @@ export async function grapeSheet(id) {
     originCountry ? `<dt>Origin</dt><dd>${esc(originCountry)}</dd>` : '',
     SKIN_WORD[g.berry_colour] ? `<dt>Berry colour</dt><dd>${esc(SKIN_WORD[g.berry_colour])}</dd>` : '',
   ].filter(Boolean).join('');
+  const cleanParents = (o.parents || []).filter(x => x && !/see below|bibliography to pedigree/i.test(x));
   const expGlanceRows = `<dt>Country/area</dt><dd>${esc(originCountry || 'not recorded in VIVC')}</dd>
-    ${o.parents?.length ? `<dt>Parents (DNA)</dt><dd>${o.parents.map(x => esc(titleCase(x))).join(' × ')}</dd>` : ''}
+    ${cleanParents.length ? `<dt>Parents (DNA)</dt><dd>${cleanParents.map(x => esc(titleCase(x))).join(' × ')}</dd>` : o.pedigree_note ? `<dt>Parents (DNA)</dt><dd>${esc(o.pedigree_note)}</dd>` : ''}
     ${o.pedigree_as_given ? `<dt>Pedigree as given</dt><dd>${esc(o.pedigree_as_given)}</dd>` : ''}
     ${o.breeder ? `<dt>Breeder</dt><dd>${esc(o.breeder)}</dd>` : ''}${o.year_crossed ? `<dt>Crossed</dt><dd>${o.year_crossed}</dd>` : ''}`;
 
@@ -1054,7 +1055,7 @@ function legendBase(layers, meta, id) {
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v10-75';
+export const APP_VERSION = 'ta-v10-76';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]

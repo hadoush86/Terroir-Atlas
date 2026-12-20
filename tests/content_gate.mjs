@@ -366,6 +366,9 @@ const geoCountries = new Set(regionsList.filter(r => r.xy).map(r => r.c));
 for (const f of fs.readdirSync(path.join(ROOT, 'data/grapes')).sort()) {
   if (!f.endsWith('.json') || f === 'index.json') continue;
   const gObj = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/grapes', f), 'utf8'));
+  for (const par of (gObj.origin?.parents || [])) {
+    if (/see below|bibliography to pedigree/i.test(String(par))) hits.push(`data/grapes/${f}: VIVC bibliography text leaked into origin.parents: "${par}"`);
+  }
   const got = Panel.grapeMapOrigin(gObj, countriesList, regionsList, plantedMap);
   if (got?.iso === 'IL') hits.push(`grapeMapOrigin(${gObj.id}): IL must never be returned`);
   const raw = String(gObj.origin?.country || '').trim().toLowerCase();
@@ -377,26 +380,41 @@ for (const f of fs.readdirSync(path.join(ROOT, 'data/grapes')).sort()) {
 const mainJs = fs.readFileSync(path.join(ROOT, 'app/main.js'), 'utf8');
 if (!mainJs.includes('grapeMapBox')) hits.push('app/main.js: grape route must call grapeMapBox');
 
-// 7. Vitaceae Observatory commune maps gate (Expert-only, CC BY 4.0, <=3 pilot embeds, no prices)
+// 7. Vitaceae Observatory commune maps gate (Expert-only, CC BY 4.0, <=3 pilot embeds, canonical URLs, no prices)
 const vitDoc = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/web/vitaceae.json'), 'utf8'));
 const vitPilots = Object.entries(vitDoc.regions || {}).filter(([, v]) => v.pilot);
 if (vitPilots.length > 3) hits.push(`data/web/vitaceae.json: expected <=3 pilot embeds, got ${vitPilots.length}`);
+const vitRaw = JSON.stringify(vitDoc);
+if (/vitaceae\.fr\/(?:communes|cartes|atlas)\//i.test(vitRaw)) hits.push('data/web/vitaceae.json: legacy non-canonical Vitaceae URL found');
 for (const [rid, entry] of Object.entries(vitDoc.regions || {})) {
   if (!regById.has(rid)) hits.push(`data/web/vitaceae.json: unknown region id "${rid}"`);
   if (!/^https:\/\/vitaceae\.fr\/en\/observatory\/atlas\//.test(entry.url || '')) hits.push(`data/web/vitaceae.json › ${rid}: invalid atlas url "${entry.url}"`);
   for (const c of (entry.communes || [])) {
     if (!/^https:\/\/vitaceae\.fr\/en\/observatory\/atlas\//.test(c.url || '')) hits.push(`data/web/vitaceae.json › ${rid}.communes: invalid url "${c.url}"`);
   }
+  if (entry.pilot) {
+    if (!/^https:\/\/vitaceae\.fr\/en\/observatory\/atlas\//.test(entry.pilot.url || '')) hits.push(`data/web/vitaceae.json › ${rid}.pilot.url: invalid url "${entry.pilot.url}"`);
+    if (!/^https:\/\/vitaceae\.fr\/wp-content\/uploads\//.test(entry.pilot.img || '')) hits.push(`data/web/vitaceae.json › ${rid}.pilot.img: invalid img url "${entry.pilot.img}"`);
+  }
 }
 for (const rid of ['fr-champagne', 'fr-bourgogne', 'fr-gevrey-chambertin', 'fr-vosne-romanee', 'fr-meursault', 'fr-puligny-montrachet', 'fr-chablis']) {
   const html = await Panel.regionSheet(rid, null);
   const exp = stripClass(html, 'beginner-only');
   const beg = stripClass(html, 'expert-only');
-  for (const req of ['<h2>Commune maps (Vitaceae)</h2>', 'Maps © ', 'Vitaceae Observatory', 'CC BY 4.0', 'https://creativecommons.org/licenses/by/4.0/', 'lieux-dits', 'relief', 'hillside profile', 'geology', 'natural areas']) {
+  for (const req of ['<h2>Commune maps (Vitaceae)</h2>', 'covering lieux-dits, relief, hillside profile, geology and natural areas', 'Maps © ', 'Vitaceae Observatory', 'CC BY 4.0', 'https://creativecommons.org/licenses/by/4.0/']) {
     if (!exp.includes(req)) hits.push(`vitaceae:${rid} (expert): missing "${req}"`);
   }
+  if (/vitaceae\.fr\/(?:communes|cartes|atlas)\//i.test(html)) hits.push(`vitaceae:${rid}: legacy non-canonical URL in rendered HTML`);
   if (beg.includes('<h2>Commune maps (Vitaceae)</h2>')) hits.push(`vitaceae:${rid} (beginner): heading leaked into Beginner`);
   if (/<img[^>]+vitaceae\.fr/i.test(beg)) hits.push(`vitaceae:${rid} (beginner): map image leaked into Beginner`);
+}
+
+// 8. v75 send-back regression checks (Sangiovese parents & Bourgogne Expert grape roles)
+const sangHtml = await Panel.grapeSheet('sangiovese');
+if (/see below:\s*bibliography/i.test(sangHtml)) hits.push('grape:sangiovese: VIVC bibliography text leaked into rendered HTML');
+const bgnHtml = stripClass(await Panel.regionSheet('fr-bourgogne', null), 'beginner-only');
+for (const badFrag of ['Pinot gris G et', 'Le cépage césar', 'Pour le seul département', 'Pour les seuls vins issus']) {
+  if (bgnHtml.includes(badFrag)) hits.push(`region:fr-bourgogne (expert): raw French grape-role fragment "${badFrag}"`);
 }
 
 if (hits.length) {
