@@ -386,14 +386,29 @@ const vitPilots = Object.entries(vitDoc.regions || {}).filter(([, v]) => v.pilot
 if (vitPilots.length > 3) hits.push(`data/web/vitaceae.json: expected <=3 pilot embeds, got ${vitPilots.length}`);
 const vitRaw = JSON.stringify(vitDoc);
 if (/vitaceae\.fr\/(?:communes|cartes|atlas)\//i.test(vitRaw)) hits.push('data/web/vitaceae.json: legacy non-canonical Vitaceae URL found');
+const vitSlug = s => String(s || '').normalize('NFKD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const VIT_CONCAT_RE = /vitaceae\.fr\/en\/observatory\/atlas\/(?:burgundy|champagne)\/(?:gevreychambertin|vosneromanee|pulignymontrachet|aloxecorton|auxeyduresses|chambollemusigny|chassagnemontrachet|choreylesbeaune|moreysaintdenis|nuitssaintgeorges|pernandvergelesses|saintaubin|saintromain|savignylesbeaune|lemesnilsuroger|lesriceys)\b/i;
+if (VIT_CONCAT_RE.test(vitRaw)) hits.push('data/web/vitaceae.json: hyphen-stripped/concatenated Vitaceae commune slug found');
 for (const [rid, entry] of Object.entries(vitDoc.regions || {})) {
   if (!regById.has(rid)) hits.push(`data/web/vitaceae.json: unknown region id "${rid}"`);
   if (!/^https:\/\/vitaceae\.fr\/en\/observatory\/atlas\//.test(entry.url || '')) hits.push(`data/web/vitaceae.json › ${rid}: invalid atlas url "${entry.url}"`);
+  const em = (entry.url || '').match(/^https:\/\/vitaceae\.fr\/en\/observatory\/atlas\/(burgundy|champagne)\/(?:([a-z0-9-]+)\/)?$/);
+  if (!em) hits.push(`data/web/vitaceae.json › ${rid}: non-canonical atlas url "${entry.url}"`);
+  else if (em[2]) {
+    const expected = vitSlug((entry.label || '').replace(/\s+commune maps$/i, ''));
+    if (em[2] !== expected) hits.push(`data/web/vitaceae.json › ${rid}: commune slug "${em[2]}" does not match expected hyphenated slug "${expected}"`);
+  }
   for (const c of (entry.communes || [])) {
     if (!/^https:\/\/vitaceae\.fr\/en\/observatory\/atlas\//.test(c.url || '')) hits.push(`data/web/vitaceae.json › ${rid}.communes: invalid url "${c.url}"`);
+    const cm = (c.url || '').match(/^https:\/\/vitaceae\.fr\/en\/observatory\/atlas\/(burgundy|champagne)\/([a-z0-9-]+)\/$/);
+    const expected = vitSlug(c.name);
+    if (!cm || cm[2] !== expected) hits.push(`data/web/vitaceae.json › ${rid}.communes (${c.name}): slug "${cm?.[2] || ''}" does not match expected hyphenated slug "${expected}"`);
   }
   if (entry.pilot) {
     if (!/^https:\/\/vitaceae\.fr\/en\/observatory\/atlas\//.test(entry.pilot.url || '')) hits.push(`data/web/vitaceae.json › ${rid}.pilot.url: invalid url "${entry.pilot.url}"`);
+    const pm = (entry.pilot.url || '').match(/^https:\/\/vitaceae\.fr\/en\/observatory\/atlas\/(burgundy|champagne)\/([a-z0-9-]+)\/$/);
+    const expected = vitSlug(entry.pilot.commune);
+    if (!pm || pm[2] !== expected) hits.push(`data/web/vitaceae.json › ${rid}.pilot.url: slug "${pm?.[2] || ''}" does not match expected hyphenated slug "${expected}"`);
     if (!/^https:\/\/vitaceae\.fr\/wp-content\/uploads\//.test(entry.pilot.img || '')) hits.push(`data/web/vitaceae.json › ${rid}.pilot.img: invalid img url "${entry.pilot.img}"`);
   }
 }
@@ -405,6 +420,7 @@ for (const rid of ['fr-champagne', 'fr-bourgogne', 'fr-gevrey-chambertin', 'fr-v
     if (!exp.includes(req)) hits.push(`vitaceae:${rid} (expert): missing "${req}"`);
   }
   if (/vitaceae\.fr\/(?:communes|cartes|atlas)\//i.test(html)) hits.push(`vitaceae:${rid}: legacy non-canonical URL in rendered HTML`);
+  if (VIT_CONCAT_RE.test(html)) hits.push(`vitaceae:${rid}: hyphen-stripped/concatenated Vitaceae commune slug in rendered HTML`);
   if (beg.includes('<h2>Commune maps (Vitaceae)</h2>')) hits.push(`vitaceae:${rid} (beginner): heading leaked into Beginner`);
   if (/<img[^>]+vitaceae\.fr/i.test(beg)) hits.push(`vitaceae:${rid} (beginner): map image leaked into Beginner`);
 }
