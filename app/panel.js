@@ -3,6 +3,7 @@ import { getJSON, esc, escN, plainNote, fmt, srcList, rname, nname, localAlt, lv
 import { SLOPE_STOPS, ASPECT_COLS } from './terrain.js';
 import { sommData, sommBlock, familyLink, vintageBlock } from './somm.js';
 import { levelMeaning } from './pages.js';
+import * as Season from './season.js';
 
 const STATUS_TXT = {
   wine: 'Wine-producing country.',
@@ -69,12 +70,12 @@ export const CANONICAL_TEMPLATES = {
     expert: ['At a glance', 'Main grapes', 'Taste, serving and food', 'Story and history', 'Classification and legal register', 'Where to start', 'Wine regions', 'Sources'],
   },
   region: {
-    beginner: ['At a glance', 'Pronunciation', 'Taste', 'Serving', 'Food pairings', 'Story and history', 'If you like this'],
-    expert: ['Sub-regions and hierarchy', 'At a glance', 'Pronunciation', 'Taste', 'Serving', 'Food pairings', 'Story and history', 'If you like this', 'Grapes and planting', 'Legal rules and ageing', 'Climate, topography and soil', 'Commune maps (Vitaceae)', 'Wines and producers', 'Sources'],
+    beginner: ['At a glance', 'Pronunciation', 'Taste', 'Serving', 'Food pairings', 'Story and history', 'Growing season', 'If you like this'],
+    expert: ['Sub-regions and hierarchy', 'At a glance', 'Pronunciation', 'Taste', 'Serving', 'Food pairings', 'Story and history', 'If you like this', 'Grapes and planting', 'Legal rules and ageing', 'Climate, topography and soil', 'Growing season', 'Commune maps (Vitaceae)', 'Wines and producers', 'Sources'],
   },
   subregion: {
-    beginner: ['Parent region', 'At a glance', 'Pronunciation', 'Taste', 'Serving', 'Food pairings', 'Story and history', 'If you like this'],
-    expert: ['Parent region', 'Sub-regions and hierarchy', 'At a glance', 'Pronunciation', 'Taste', 'Serving', 'Food pairings', 'Story and history', 'If you like this', 'Grapes and planting', 'Legal rules and ageing', 'Climate, topography and soil', 'Commune maps (Vitaceae)', 'Wines and producers', 'Sources'],
+    beginner: ['Parent region', 'At a glance', 'Pronunciation', 'Taste', 'Serving', 'Food pairings', 'Story and history', 'Growing season', 'If you like this'],
+    expert: ['Parent region', 'Sub-regions and hierarchy', 'At a glance', 'Pronunciation', 'Taste', 'Serving', 'Food pairings', 'Story and history', 'If you like this', 'Grapes and planting', 'Legal rules and ageing', 'Climate, topography and soil', 'Growing season', 'Commune maps (Vitaceae)', 'Wines and producers', 'Sources'],
   },
   grape: {
     beginner: ['At a glance', 'Pronunciation', 'Taste', 'Serving', 'Food pairings', 'Story and history', 'Where it is planted', 'If you like this'],
@@ -739,6 +740,10 @@ export async function regionSheet(id, meta) {
   const ctsParts = [memberBlocks(id, meta, 'h3'), geoSoilClimateBlocks(r), vb].filter(Boolean);
   const expCTS = ctsParts.join('');
 
+  const seasonCfg = Season.buildRegionSeason({ id, r, me, meta, gn, cu, typ: t });
+  const begSeason = Season.beginnerSummaryHTML(seasonCfg);
+  const expSeason = Season.expertSummaryHTML(seasonCfg);
+
   const cuProds = cu?.producers;
   const tiers = cuProds?.tiers || [];
   const cuProdHTML = (tiers.length || cuProds?.note) ? `<h3>Producers by tier</h3>
@@ -750,8 +755,8 @@ export async function regionSheet(id, meta) {
   const vitSrc = vitEntry ? [{ url: vitEntry.url, title: `Atlas of wine communes: ${vitEntry.label} (Maps © Vitaceae Observatory, ${vit.licence})`, publisher: 'VITACEAE Observatory (vitaceae.fr)', accessed: vit.accessed, tier: 'reliable' }] : [];
   const allCuSrc = collectSources(cu);
   const expSources = `${allCuSrc.length ? `<details class="fold"><summary>All sources for typical guidance (${allCuSrc.length})</summary>${srcList(allCuSrc)}<p class="note">Checked ${esc(cu.checked)}. Summaries are in our own words; figures marked “our division” or “our weighting” are worked out from the published totals.</p></details>` : ''}
-    ${srcList(r.identity_sources)}${vitSrc.length ? srcList(vitSrc) : ''}${meta ? srcList(meta.sources) : ''}${gapsBlock(r.gaps)}`;
-  const begSources = collectSources(r.identity_sources, cu, sd?.source);
+    ${srcList(collectSources(r.identity_sources, seasonCfg.sources))}${vitSrc.length ? srcList(vitSrc) : ''}${meta ? srcList(meta.sources) : ''}${gapsBlock(r.gaps)}`;
+  const begSources = collectSources(r.identity_sources, cu, sd?.source, seasonCfg.begSources);
 
   const begBody = [
     isSub ? sec('Parent region', parentHTML) : '',
@@ -761,6 +766,7 @@ export async function regionSheet(id, meta) {
     sec('Serving', begServing),
     sec('Food pairings', begFood),
     sec('Story and history', begStory),
+    sec('Growing season', begSeason),
     sec('If you like this', tryHTML),
   ].join('');
   const expBody = [
@@ -776,6 +782,7 @@ export async function regionSheet(id, meta) {
     sec('Grapes and planting', expGrapes),
     sec('Legal rules and ageing', expLegal),
     sec('Climate, topography and soil', expCTS),
+    sec('Growing season', expSeason),
     sec('Commune maps (Vitaceae)', vitHTML),
     sec('Wines and producers', expWines),
     sec('Sources', expSources),
@@ -1055,7 +1062,7 @@ function legendBase(layers, meta, id) {
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v10-77';
+export const APP_VERSION = 'ta-v10-78';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]
@@ -1081,7 +1088,7 @@ export function aboutHTML(themePref = 'system') {
   <li>Map engine: MapLibre GL JS (BSD 3-Clause).</li>
   <li>ISRIC SoilGrids 2.0 (CC BY 4.0).</li>
   <li>Climate: TerraClimate (Abatzoglou et al. 2018, CC0); CHELSA V2.1 (Karger et al. 2017, CC BY 4.0).</li>
-  <li>Growing season in the window view: stage dates from the GFV and GSR grapevine models as given in Parker et al. 2020, “Adaptation to climate change by determining grapevine cultivar differences using temperature-based phenology models”, OENO One 54(4), doi 10.20870/oeno-one.2020.54.4.3861 (model values cited as facts, no text or figures reused), run on the TerraClimate normals above. The vines are an original 3D drawing.</li>
+  <li>3D study growing season (Expert only): seven principal BBCH grapevine stages (codes 00–97) from Lorenz et al. (1995), Australian Journal of Grape and Wine Research 1(2):100–103 (doi 10.1111/j.1755-0238.1995.tb00085.x) and Meier (ed., 2018), BBCH Monograph (Julius Kühn-Institut); modelled flowering, véraison and 200 g/L sugar dates from the GFV and GSR models in Parker et al. (2020), OENO One 54(4) (doi 10.20870/oeno-one.2020.54.4.3861), run on TerraClimate 1991–2020 normals (Southern Hemisphere uses an explicit six-month offset); annual vineyard tasks summarised from Comité Interprofessionnel du Vin de Champagne, “The vine growth cycle and tasks in the vineyard”. Budbreak, harvest, autumn leaf colour, leaf fall, winter pruning and the 3D trellis row are illustrative, not a scan of a specific parcel.</li>
   <li>Vineyard parcels © OpenStreetMap contributors, ODbL 1.0.</li>
   <li>Appellations: European Commission eAmbrosia; EU PDO boundaries from Candiago et al. 2022 (Sci Data, CC0); IPONZ New Zealand GI register and boundary data.</li>
   <li>Commune maps (Champagne and Burgundy, Expert only): Maps © Vitaceae Observatory (vitaceae.fr), CC BY 4.0 — commune maps of lieux-dits, relief, hillside profiles, geology and natural areas (https://vitaceae.fr/en/observatory/, https://creativecommons.org/licenses/by/4.0/).</li>

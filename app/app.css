@@ -477,7 +477,7 @@ body.immersive #clabels, body.immersive #rlabels, body.immersive #profile { disp
 #immersive .rail button:hover { background: rgba(255, 250, 238, .14); }
 #immersive .rail button:focus-visible { outline: 2px solid #f6d58a; outline-offset: 1px; }
 /* on and off must look different at a glance (device test, 15 Dec): on is a gold disc with a dark icon, off a plain icon */
-#immersive .rail button[aria-pressed="false"] { opacity: .72; }
+#immersive .rail button[aria-pressed="false"] { opacity: .94; }
 #immersive .rail button[aria-pressed="true"] { color: #1d1609; background: #f6d58a; box-shadow: 0 0 0 1px rgba(246, 213, 138, .5), 0 4px 14px rgba(0, 0, 0, .3); opacity: 1; }
 #immersive .rail button[aria-pressed="true"]:hover { background: #fbe2a6; }
 #immersive .cap { position: absolute; left: calc(22px + var(--safe-l)); bottom: calc(22px + var(--safe-b)); right: 90px; pointer-events: none;

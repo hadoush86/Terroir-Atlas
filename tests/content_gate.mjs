@@ -433,6 +433,25 @@ for (const badFrag of ['Pinot gris G et', 'Le cépage césar', 'Pour le seul dé
   if (bgnHtml.includes(badFrag)) hits.push(`region:fr-bourgogne (expert): raw French grape-role fragment "${badFrag}"`);
 }
 
+// 9. ta-v10-78 Growing season & Expert-only 3D study gating checks across pilot regions
+const BBCH_NAMES = ['Bud development', 'Leaf development', 'Inflorescence emergence', 'Flowering', 'Fruit development', 'Ripening', 'Senescence'];
+for (const rid of ['fr-bordeaux', 'de-mosel', 'ar-mendoza', 'za-stellenbosch', 'nz-marlborough']) {
+  const rm = regById.get(rid);
+  if (!rm) continue;
+  const metaPath = rm.tile ? path.join(ROOT, `data/web/tiles/${rm.tile}/meta.json`) : null;
+  const meta = metaPath && fs.existsSync(metaPath) ? JSON.parse(fs.readFileSync(metaPath, 'utf8')) : null;
+  const html = await Panel.regionSheet(rid, meta);
+  const beg = stripClass(html, 'expert-only');
+  const exp = stripClass(html, 'beginner-only');
+  if (!beg.includes('<h2>Growing season</h2>')) hits.push(`season:${rid} (beginner): missing Growing season heading`);
+  if (/\bBBCH\b/i.test(beg)) hits.push(`season:${rid} (beginner): BBCH code leaked into Beginner`);
+  if (/data-open-study|>3D study</i.test(beg)) hits.push(`season:${rid} (beginner): 3D study button leaked into Beginner`);
+  if (!exp.includes('<h2>Growing season</h2>')) hits.push(`season:${rid} (expert): missing Growing season heading`);
+  if (!exp.includes('data-open-study') || !exp.includes('>3D study<')) hits.push(`season:${rid} (expert): missing "3D study" button`);
+  for (const name of BBCH_NAMES) if (!exp.includes(name)) hits.push(`season:${rid} (expert): missing BBCH stage "${name}"`);
+  if (!exp.includes('Lorenz et al. (1995)')) hits.push(`season:${rid} (expert): missing BBCH citation`);
+}
+
 if (hits.length) {
   console.error(`Content gate: ${hits.length} item(s) must not be published:\n` + hits.slice(0, 60).join('\n'));
   process.exit(1);

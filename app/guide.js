@@ -30,9 +30,9 @@ function steps() {
         <li>The photo strip at the bottom lists every country, then every area inside it.</li></ul>` },
     { ill: 'terrain', kicker: 'The land', title: 'Read the terrain',
       body: `<ul class="pts">
-        <li>Many regions also open as a <b>3D study</b>: a measured block of the land where ${t ? 'one finger orbits and pinch zooms' : 'you drag to orbit and scroll to zoom'}.</li>
-        <li>Its layers show <b>vineyards</b>, <b>soil</b>, <b>slope</b> and <b>aspect</b>, the four things a grower reads first.</li>
-        <li><b>Profile</b> cuts a cross-section between two points; <b>Window</b> shows the place at eye level, in its own light.</li></ul>` },
+        <li>In <b>Expert</b> mode, every region opens a <b>3D study</b>: a human-scale vineyard row moving through the seven principal BBCH growing-season stages (00–97), plus terrain layers where elevation data exist.</li>
+        <li>Its terrain layers show <b>vineyards</b>, <b>soil</b>, <b>slope</b> and <b>aspect</b>, the four things a grower reads first.</li>
+        <li><b>Profile</b> cuts a cross-section between two points; <b>Window</b> shows the terrain at eye level, in its own light (Expert).</li></ul>` },
     { ill: 'search', kicker: 'Find', title: 'Search, filter, compare',
       body: `<ul class="pts">
         <li>Search knows regions, villages and grapes under all their names: try Spätburgunder, Cannonau or Bekaa.</li>
@@ -129,7 +129,7 @@ export function guideHTML() {
   </ul>`)}
 
   ${sec('Reading the land like a grower', `
-  <p>Open a region and tilt the map to see its slopes. Where a region has a <b>3D study</b>, its layer bar gives you the four things a viticulturist looks at first.</p>
+  <p>Open a region and tilt the map to see its slopes. Under <b>Expert</b>, every region also opens a <b>3D study</b> with the human-scale vineyard growing season (BBCH 00–97) and, where elevation data exist, terrain layers showing the four things a viticulturist looks at first.</p>
   <dl>
     <dt>Slope</dt><dd>Steeper ground drains water quickly and lets cold night air flow away downhill, so slopes escape the frost
       that settles in valley floors. Steep sites are worked by hand, and the steepest are terraced.</dd>
@@ -183,9 +183,7 @@ export function guideHTML() {
   </ul>`)}
 
   ${sec('Window view and Stand view', `
-  <p><b>Window</b> lowers you to eye level in the region, lit by the sun for the region's own time of day (or a classic golden hour),
-  with a soft ambient sound made in the browser. On a foldable held half open like a small laptop, <b>Stand view</b> puts the map on the upright half and the region's local
-  time and details on the flat half. In Settings choose On, Off or Auto; Auto needs the browser to report the fold, which Safari does not, so on iPhone choose On. Opening a foldable plays a short reveal of the place you are looking at.</p>`)}
+  <p>Under <b>Expert</b>, <b>Window</b> lowers you to eye level over the terrain block, lit by the sun for the region's own time of day (or a classic golden hour), with a soft ambient sound made in the browser; its leaf button opens the human-scale <b>3D study</b> vineyard season. On a foldable held half open like a small laptop, <b>Stand view</b> puts the map on the upright half and the region's local time and details on the flat half. In Settings choose On, Off or Auto; Auto needs the browser to report the fold, which Safari does not, so on iPhone choose On. Opening a foldable plays a short reveal of the place you are looking at.</p>`)}
 
   ${sec('How the atlas is made', `
   <p><b>The map</b> is one MapLibre GL map drawn in your browser:</p>
