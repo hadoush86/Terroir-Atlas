@@ -729,64 +729,67 @@ body.vine-study #app { bottom: 0 !important; height: 100dvh !important; }
 body.vine-study #topbar, body.vine-study #toolbar, body.vine-study #sheet, body.vine-study #legend,
 body.vine-study #labels, body.vine-study #clabels, body.vine-study #rlabels, body.vine-study #profile,
 body.vine-study #hero, body.vine-study #rail, body.vine-study #dock, body.vine-study #border-legend,
-body.vine-study #standC, body.vine-study #statusTint, body.vine-study #map { display: none !important; }
+body.vine-study #standC, body.vine-study #statusTint { display: none !important; }
+body.vine-study #map { visibility: hidden !important; pointer-events: none !important; }
 body.vine-study #gl { visibility: visible !important; pointer-events: auto !important; }
 
 #vine-ui { position: absolute; inset: 0; z-index: 25; pointer-events: none; display: flex; flex-direction: column; justify-content: space-between;
-  padding: calc(10px + var(--safe-t)) calc(12px + var(--safe-r)) calc(12px + var(--safe-b)) calc(12px + var(--safe-l)); }
+  padding: calc(8px + var(--safe-t)) calc(12px + var(--safe-r)) calc(10px + var(--safe-b)) calc(12px + var(--safe-l)); }
 #vine-ui[hidden] { display: none !important; }
 #vine-ui button, #vine-ui input, #vine-ui .v-dock, #vine-ui .v-meta, #vine-ui .v-method { pointer-events: auto; }
 
-#vine-ui .v-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
-#vine-ui .v-left { display: flex; align-items: center; gap: 8px; min-width: 0; max-width: 100%; }
-#vine-ui .v-back { min-height: 44px; padding: 0 14px; font-weight: 650; white-space: nowrap; color: #f6f2ea; background: rgba(18, 22, 28, .78); border: 1px solid rgba(255,255,255,.22); }
-#vine-ui .v-meta { display: flex; flex-direction: column; min-width: 0; padding: 7px 13px; border-radius: 16px; color: #f6f2ea; background: rgba(18, 22, 28, .74); border: 1px solid rgba(255,255,255,.18); }
-#vine-ui .v-title { font: 600 18px/1.1 var(--serif); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-#vine-ui .v-sub { font: 500 12px/1.25 var(--sans); color: rgba(246, 242, 234, .88); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-#vine-ui .v-acts { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
-#vine-ui .v-acts .chip, #vine-ui .v-acts .icon-btn { color: #f6f2ea; background: rgba(18, 22, 28, .76); border: 1px solid rgba(255,255,255,.22); }
+#vine-ui .v-top { display: flex; align-items: center; justify-content: space-between; gap: 6px; flex-wrap: wrap; }
+#vine-ui .v-left { display: flex; align-items: center; gap: 6px; min-width: 0; max-width: 100%; }
+#vine-ui .v-back { min-height: 40px; padding: 0 12px; font-size: 13.5px; font-weight: 650; white-space: nowrap; color: #f6f2ea; background: rgba(18, 22, 28, .80); border: 1px solid rgba(255,255,255,.22); }
+#vine-ui .v-meta { display: flex; flex-direction: column; min-width: 0; max-width: min(52vw, 420px); padding: 5px 11px; border-radius: 14px; color: #f6f2ea; background: rgba(18, 22, 28, .76); border: 1px solid rgba(255,255,255,.18); }
+#vine-ui .v-title { font: 600 17px/1.1 var(--serif); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+#vine-ui .v-sub { font: 500 11.5px/1.25 var(--sans); color: rgba(246, 242, 234, .90); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+#vine-ui .v-acts { display: flex; align-items: center; gap: 5px; flex-wrap: wrap; }
+#vine-ui .v-acts .chip, #vine-ui .v-acts .icon-btn { color: #f6f2ea; background: rgba(18, 22, 28, .78); border: 1px solid rgba(255,255,255,.22); }
+#vine-ui .v-acts .chip { min-height: 36px; padding: 0 11px; font-size: 12.5px; }
 #vine-ui .v-acts .chip[aria-pressed="true"] { background: var(--accent-fill); color: var(--on-accent); border-color: transparent; }
-#vine-ui .v-acts .icon-btn { width: 44px; height: 44px; min-width: 44px; min-height: 44px; font: 600 20px/1 var(--sans); }
+#vine-ui .v-acts .icon-btn { width: 38px; height: 38px; min-width: 38px; min-height: 38px; font: 600 19px/1 var(--sans); }
 
-#vine-ui .v-dock { align-self: center; width: min(760px, 100%); border-radius: 22px; padding: 11px 14px 10px;
-  color: #f6f2ea; background: rgba(16, 20, 26, .82); border: 1px solid rgba(255, 255, 255, .2);
+#vine-ui .v-dock { align-self: center; width: min(680px, 100%); border-radius: 18px; padding: 8px 12px 7px;
+  color: #f6f2ea; background: rgba(16, 20, 26, .84); border: 1px solid rgba(255, 255, 255, .2);
   -webkit-backdrop-filter: blur(22px) saturate(160%); backdrop-filter: blur(22px) saturate(160%);
   box-shadow: 0 12px 32px rgba(0, 0, 0, .38); }
-#vine-ui .v-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
-#vine-ui .v-play { flex: none; width: 44px; height: 44px; border-radius: 50%; border: 1px solid rgba(255,255,255,.28);
+#vine-ui .v-row { display: flex; align-items: center; gap: 8px; flex-wrap: nowrap; }
+#vine-ui .v-play { flex: none; width: 38px; height: 38px; border-radius: 50%; border: 1px solid rgba(255,255,255,.28);
   background: #f6f2ea; color: #16181d; display: grid; place-items: center; cursor: pointer; }
-#vine-ui .v-readout { flex: 1 1 200px; min-width: 0; }
-#vine-ui .v-date-line { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; }
-#vine-ui .v-date { font: 600 20px/1.1 var(--serif); }
-#vine-ui .v-start-badge, #vine-ui .v-src-badge { font: 600 11px/1.2 var(--sans); padding: 2px 8px; border-radius: 999px;
+#vine-ui .v-readout { flex: 1 1 160px; min-width: 0; }
+#vine-ui .v-date-line { display: flex; align-items: center; flex-wrap: wrap; gap: 5px; }
+#vine-ui .v-date { font: 600 18px/1.1 var(--serif); }
+#vine-ui .v-start-badge, #vine-ui .v-src-badge { font: 600 10.5px/1.2 var(--sans); padding: 2px 7px; border-radius: 999px;
   border: 1px solid rgba(255,255,255,.24); color: rgba(246,242,234,.92); background: rgba(255,255,255,.08); }
 #vine-ui .v-src-badge.is-mod { background: rgba(228, 196, 131, .2); border-color: rgba(228, 196, 131, .55); color: #f7e6c0; }
-#vine-ui .v-stage-line { font: 500 12.5px/1.3 var(--sans); margin-top: 2px; color: rgba(246,242,234,.9); }
-#vine-ui .v-stage-line b { color: #ffffff; margin-right: 6px; }
-#vine-ui .v-jumps { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
-#vine-ui .v-jumps .chip { min-height: 36px; padding: 0 11px; font-size: 12.5px; color: #f6f2ea; background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.2); }
+#vine-ui .v-stage-line { font: 500 12px/1.28 var(--sans); margin-top: 2px; color: rgba(246,242,234,.9); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+#vine-ui .v-stage-line b { color: #ffffff; margin-right: 5px; }
+#vine-ui .v-jumps { display: flex; flex: none; align-items: center; gap: 4px; flex-wrap: nowrap; }
+#vine-ui .v-jumps .chip { min-height: 30px; padding: 0 9px; font-size: 12px; color: #f6f2ea; background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.2); white-space: nowrap; }
 
-#vine-ui .v-bbch-bar { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px; margin-top: 9px; overflow-x: auto; }
+#vine-ui .v-bbch-bar { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 3px; margin-top: 6px; overflow-x: auto; }
 #vine-ui .v-bbch-btn { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px;
-  min-height: 40px; padding: 3px 4px; border-radius: 10px; border: 1px solid rgba(255,255,255,.14);
+  min-height: 32px; padding: 2px 3px; border-radius: 9px; border: 1px solid rgba(255,255,255,.14);
   background: rgba(255,255,255,.06); color: rgba(246,242,234,.86); cursor: pointer; font-family: var(--sans); }
-#vine-ui .v-bbch-btn b { font-size: 10.5px; font-variant-numeric: tabular-nums; letter-spacing: .02em; }
-#vine-ui .v-bbch-btn span { font-size: 10.5px; font-weight: 500; white-space: nowrap; }
+#vine-ui .v-bbch-btn b { font-size: 10px; font-variant-numeric: tabular-nums; letter-spacing: .02em; }
+#vine-ui .v-bbch-btn span { font-size: 10px; font-weight: 500; white-space: nowrap; }
 #vine-ui .v-bbch-btn.on { background: #f6f2ea; color: #16181d; border-color: #f6f2ea; }
 
-#vine-ui .v-track { position: relative; margin-top: 10px; padding-top: 2px; }
-#vine-ui .v-range { width: 100%; margin: 0; height: 28px; accent-color: #f6f2ea; cursor: pointer; }
-#vine-ui .v-ticks { position: relative; height: 36px; margin-top: 1px; }
+#vine-ui .v-track { position: relative; margin-top: 5px; padding-top: 1px; }
+#vine-ui .v-range { width: 100%; margin: 0; height: 22px; accent-color: #f6f2ea; cursor: pointer; }
+#vine-ui .v-ticks { position: relative; height: 28px; margin-top: 0; }
 #vine-ui .v-tick { position: absolute; top: 0; transform: translateX(-50%); background: none; border: 0; padding: 0 2px;
-  display: flex; flex-direction: column; align-items: center; cursor: pointer; color: rgba(246,242,234,.92); font: 600 10.5px/1.15 var(--sans); white-space: nowrap; }
-#vine-ui .v-tick i { display: block; width: 2px; height: 7px; border-radius: 1px; background: rgba(246,242,234,.85); margin-bottom: 2px; }
-#vine-ui .v-tick.lo i { height: 19px; opacity: .72; }
+  display: flex; flex-direction: column; align-items: center; cursor: pointer; color: rgba(246,242,234,.92); font: 600 10px/1.1 var(--sans); white-space: nowrap; }
+#vine-ui .v-tick i { display: block; width: 2px; height: 6px; border-radius: 1px; background: rgba(246,242,234,.85); margin-bottom: 1px; }
+#vine-ui .v-tick.lo i { height: 15px; opacity: .72; }
 #vine-ui .v-tick:hover { color: #ffffff; }
-#vine-ui .v-months { display: flex; justify-content: space-between; font: 500 11px/1.1 var(--sans); color: rgba(246,242,234,.68); margin-top: 1px; padding: 0 2px; }
+#vine-ui .v-months { display: flex; justify-content: space-between; font: 500 10.5px/1.1 var(--sans); color: rgba(246,242,234,.68); margin-top: 0; padding: 0 2px; }
 
-#vine-ui .v-tasks { margin: 7px 0 0; font: 400 12px/1.38 var(--sans); color: rgba(246,242,234,.9); }
-#vine-ui .v-method { margin-top: 8px; padding-top: 8px; border-top: 1px solid rgba(255,255,255,.16); max-height: 28vh; overflow: auto;
-  font: 400 12.5px/1.42 var(--sans); color: rgba(246,242,234,.92); }
+#vine-ui .v-tasks { margin: 4px 0 0; font: 400 11.5px/1.3 var(--sans); color: rgba(246,242,234,.9);
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+#vine-ui .v-method { margin-top: 6px; padding-top: 6px; border-top: 1px solid rgba(255,255,255,.16); max-height: 22vh; overflow: auto;
+  font: 400 12px/1.4 var(--sans); color: rgba(246,242,234,.92); }
 #vine-ui .v-method p { margin: 0 0 6px; }
 #vine-ui .v-method a { color: #ecd3a0; text-decoration: underline; text-underline-offset: 2px; }
 
@@ -796,26 +799,44 @@ body.vine-study #gl { visibility: visible !important; pointer-events: auto !impo
 #gl-fallback h3 { margin: 0 0 8px; font: 600 22px/1.15 var(--serif); }
 #gl-fallback p { margin: 0 0 14px; font: 400 14.5px/1.45 var(--sans); color: rgba(246,242,234,.9); }
 
-@media (max-width: 719px) {
-  #vine-ui { padding: calc(8px + var(--safe-t)) calc(8px + var(--safe-r)) calc(8px + var(--safe-b)) calc(8px + var(--safe-l)); }
-  #vine-ui .v-meta { padding: 5px 10px; }
-  #vine-ui .v-title { font-size: 16px; }
-  #vine-ui .v-dock { padding: 9px 10px 8px; border-radius: 18px; }
-  #vine-ui .v-date { font-size: 18px; }
-  #vine-ui .v-bbch-bar { display: flex; gap: 4px; scrollbar-width: none; }
-  #vine-ui .v-bbch-btn { flex: 0 0 auto; min-width: 58px; min-height: 38px; }
-  #vine-ui .v-tick span { font-size: 9.5px; }
-  #vine-ui .v-tasks { font-size: 11.5px; }
+@media (max-width: 639px) {
+  #vine-ui .v-row { flex-wrap: wrap; gap: 6px; }
+  #vine-ui .v-jumps { width: 100%; justify-content: flex-start; flex-wrap: wrap; }
 }
-@media (max-height: 480px) and (orientation: landscape) {
-  #vine-ui { padding: calc(6px + var(--safe-t)) calc(10px + var(--safe-r)) calc(6px + var(--safe-b)) calc(10px + var(--safe-l)); }
-  #vine-ui .v-dock { padding: 6px 10px 6px; border-radius: 16px; width: min(820px, 100%); }
-  #vine-ui .v-bbch-bar { margin-top: 4px; }
-  #vine-ui .v-bbch-btn { min-height: 30px; flex-direction: row; gap: 4px; }
-  #vine-ui .v-track { margin-top: 4px; }
-  #vine-ui .v-ticks { height: 20px; }
+@media (max-width: 719px) {
+  #vine-ui { padding: calc(6px + var(--safe-t)) calc(8px + var(--safe-r)) calc(6px + var(--safe-b)) calc(8px + var(--safe-l)); }
+  #vine-ui .v-top { gap: 5px; }
+  #vine-ui .v-left { flex: 1 1 100%; }
+  #vine-ui .v-meta { flex: 1 1 auto; max-width: none; padding: 4px 9px; }
+  #vine-ui .v-title { font-size: 15px; }
+  #vine-ui .v-sub { font-size: 11px; }
+  #vine-ui .v-acts { gap: 4px; }
+  #vine-ui .v-acts .chip { min-height: 32px; padding: 0 9px; font-size: 12px; }
+  #vine-ui .v-acts .icon-btn { width: 34px; height: 34px; min-width: 34px; min-height: 34px; font-size: 18px; }
+  #vine-ui .v-dock { padding: 7px 9px 6px; border-radius: 16px; }
+  #vine-ui .v-play { width: 36px; height: 36px; }
+  #vine-ui .v-date { font-size: 16.5px; }
+  #vine-ui .v-jumps .chip { min-height: 28px; padding: 0 8px; font-size: 11.5px; }
+  #vine-ui .v-bbch-bar { display: flex; overflow-x: auto; gap: 4px; scrollbar-width: none; margin-top: 5px; }
+  #vine-ui .v-bbch-btn { flex: 0 0 auto; min-width: 52px; min-height: 29px; }
+  #vine-ui .v-ticks { height: 26px; }
+  #vine-ui .v-tick span { font-size: 9px; }
+  #vine-ui .v-tasks { font-size: 11px; }
+}
+@media (max-height: 500px) and (orientation: landscape) {
+  #vine-ui { padding: calc(4px + var(--safe-t)) calc(8px + var(--safe-r)) calc(4px + var(--safe-b)) calc(8px + var(--safe-l)); }
+  #vine-ui .v-dock { padding: 5px 10px 5px; border-radius: 14px; width: min(780px, 100%); }
+  #vine-ui .v-row { flex-wrap: nowrap; gap: 6px; }
+  #vine-ui .v-jumps { width: auto; }
+  #vine-ui .v-play { width: 32px; height: 32px; }
+  #vine-ui .v-date { font-size: 15.5px; }
+  #vine-ui .v-bbch-bar { margin-top: 3px; }
+  #vine-ui .v-bbch-btn { min-height: 24px; flex-direction: row; gap: 3px; }
+  #vine-ui .v-track { margin-top: 3px; }
+  #vine-ui .v-range { height: 18px; }
+  #vine-ui .v-ticks { height: 18px; }
   #vine-ui .v-tick.lo i { height: 7px; }
-  #vine-ui .v-tasks { margin-top: 3px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  #vine-ui .v-tasks { margin-top: 2px; -webkit-line-clamp: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   #vine-ui .v-months { display: none; }
 }
 

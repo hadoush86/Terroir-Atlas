@@ -123,7 +123,7 @@ function bankBlock(id, bk, rs, heading = 'h2') {
 function regionButton(r, cname) {
   const n = rname(r);
   return `<button class="rowbtn" data-go="#/r/${esc(r.id)}">${esc(n)}${r.tr && localAlt(r.local, r.c) ? ` <span class="src">${esc(r.local)}</span>` : r.en && !sameName(r.en, n) ? ` <span class="src">${esc(r.en)}</span>` : ''}
-    <span class="src"> · ${esc(lvlName(r.lvl, r.c))}${r.st !== 'registered' && r.st !== 'national_only' ? ' (' + esc(statusLabel(r.st).toLowerCase()) + ')' : ''}${cname ? ' · ' + esc(cname) : ''}${r.tile ? ' · 3D terrain' : r.sat ? ' · satellite view' : ''}</span></button>`;
+    <span class="src"> · ${esc(lvlName(r.lvl, r.c))}${r.st !== 'registered' && r.st !== 'national_only' ? ' (' + esc(statusLabel(r.st).toLowerCase()) + ')' : ''}${cname ? ' · ' + esc(cname) : ''}${r.tile ? '<span class="beginner-only"> · terrain data</span><span class="expert-only"> · 3D terrain</span>' : r.sat ? ' · satellite view' : ''}</span></button>`;
 }
 
 // Phase 4 (17 Dec 2026): depth and limits, stated on the page for countries with thin official sources.
@@ -1062,7 +1062,7 @@ function legendBase(layers, meta, id) {
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v10-78';
+export const APP_VERSION = 'ta-v10-79';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]

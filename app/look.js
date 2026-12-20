@@ -114,14 +114,14 @@ async function renderHero() {
   place = null;
   if (w.kind === 'globe') {
     key = 'globe';
-    html = eyebrow([['Terroir Atlas']]) + `<p class="ttl">The world of wine</p><p class="sub">${CN.size} countries, ${fmt(REG.length)} wine areas, ${fmt([...TILED.values()].reduce((s, l) => s + l.length, 0))} in 3D</p>`;
+    html = eyebrow([['Terroir Atlas']]) + `<p class="ttl">The world of wine</p><p class="sub">${CN.size} countries, ${fmt(REG.length)} wine areas<span class="expert-only">, ${fmt([...TILED.values()].reduce((s, l) => s + l.length, 0))} in 3D</span></p>`;
   } else if (w.kind === 'c') {
     const c = CN.get(w.id);
     key = 'c' + w.id;
     const n = REG.filter(r => r.c === w.id).length, n3 = (TILED.get(w.id) || []).length;
     const xy = centre(w.id); if (xy) place = { iso: w.id, lon: xy[0], lat: xy[1], name: c.name };
     html = eyebrow([['Terroir Atlas', '#/'], ...(localAlt(c.local, w.id) && c.local !== c.name ? [[c.local]] : [])]) + `<p class="ttl">${esc(c.name)}</p>
-      <p class="sub">${fmt(n)} wine area${n === 1 ? '' : 's'}${n3 ? `, ${fmt(n3)} in 3D` : ''}</p>${place ? '<p class="lt"></p>' : ''}`;
+      <p class="sub">${fmt(n)} wine area${n === 1 ? '' : 's'}${n3 ? `<span class="expert-only">, ${fmt(n3)} in 3D</span>` : ''}</p>${place ? '<p class="lt"></p>' : ''}`;
   } else if (w.kind === 'r') {
     const r = BY.get(w.id);
     key = 'r' + w.id;

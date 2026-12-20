@@ -139,7 +139,7 @@ export async function filterSheet() {
   </form>
   <p class="note">Grape lists come from the EU product specifications (1,066 regions so far). Climate is TerraClimate 1991–2020,
    soil is SoilGrids 2.0, altitude is the Copernicus DEM over mapped vineyard parcels (or the whole area where none are mapped).
-   These three filters cover the regions with a 3D terrain model. GDD uses the monthly method: months with a mean below 10 °C count as zero, so cool regions whose spring and autumn means sit near 10 °C (for example Central Otago) read clearly lower than published daily-data GDD, and may fall below Winkler Ia.</p>
+   These three filters cover the regions with terrain and climate data. GDD uses the monthly method: months with a mean below 10 °C count as zero, so cool regions whose spring and autumn means sit near 10 °C (for example Central Otago) read clearly lower than published daily-data GDD, and may fall below Winkler Ia.</p>
   <div id="f-results"><h2>Matching regions (${list.length > fview.shown ? `${fmt(fview.shown)} of ${fmt(list.length)}` : fmt(list.length)})</h2>
   ${list.length ? `<div class="f-tools"><label for="f-sort">Sort by</label> <select id="f-sort">${[['name', 'Name'], ['country', 'Country'], ['gdd', 'Warmest first (GDD)'], ['alt', 'Highest first']].map(([v, t]) => `<option value="${v}"${fview.sort === v ? ' selected' : ''}>${t}</option>`).join('')}</select>
     <button type="button" class="chip sm" data-fcsv>Save list (CSV)</button></div>` : ''}
@@ -353,7 +353,7 @@ export async function compareSheet(ids) {
   ];
   const MODEL = new Set(['Growing degree-days', 'Huglin index', 'Growing-season mean', 'Annual rain', 'Köppen', 'Altitude (mean)', 'Slope (mean)', 'Dominant soil (WRB)']);
   const LAW = new Set(['Max yield', 'Min. density', 'Min. alcohol', 'Grape shares', 'Ageing and ripeness', 'Tasting (specification)', 'Categories', 'Permitted grapes']);
-  const why = t => MODEL.has(t) ? '<span class="na">Not available: no 3D terrain model for this area yet</span>'
+  const why = t => MODEL.has(t) ? '<span class="na">Not available: no terrain and climate data for this area yet</span>'
     : LAW.has(t) ? '<span class="na">Not available: not in the rules the atlas holds for this name</span>'
     : t === 'Food' || t === 'Keeps' ? '<span class="na">No checked source gives this for this area yet</span>'
     : '<span class="na">No checked source yet</span>';

@@ -43,9 +43,9 @@ let renderer, camera, controls, canvasRO = null;
 const tiles = new TileLRU(3);
 let maxPR = Math.min(devicePixelRatio || 1, 2), pr = maxPR;
 
-function makeRenderer() {
+function makeRenderer({ antialias = true } = {}) {
   if (!canvas) return;
-  renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: 'default' });
+  renderer = new THREE.WebGLRenderer({ canvas, antialias, powerPreference: 'default' });
   renderer.setPixelRatio(pr);
   renderer.outputColorSpace = THREE.SRGBColorSpace;
   resize();
@@ -65,11 +65,13 @@ function frameVisible() {
   const w = canvas.clientWidth, h = canvas.clientHeight; if (!w || !h) return;
   const c = canvas.getBoundingClientRect();
   let top = 0, bottom = 0, side = 0;
+  let dy;
   if (state.study && state.studyKind === 'vineyard') {
     const vt = document.querySelector('#vine-ui .v-top')?.getBoundingClientRect();
     const vd = document.querySelector('#vine-ui .v-dock')?.getBoundingClientRect();
     top = vt ? Math.max(0, vt.bottom - c.top) : 0;
     bottom = vd ? Math.max(0, c.bottom - vd.top) : 0;
+    dy = THREE.MathUtils.clamp((bottom - top) / 2, -h * 0.28, h * 0.36);
   } else {
     const bar = document.getElementById('topbar').getBoundingClientRect();
     const sh = document.getElementById('sheet'), sr = sh.getBoundingClientRect();
@@ -77,8 +79,8 @@ function frameVisible() {
     top = Math.max(0, bar.bottom - c.top);
     bottom = overlay ? Math.max(0, c.bottom - sr.top) : 0;
     side = !overlay && sr.width > 0 && sr.left > c.left + w * 0.4 ? Math.max(0, c.right - sr.left) : 0;
+    dy = THREE.MathUtils.clamp((bottom - top) / 2, -h * 0.24, h * 0.26);
   }
-  const dy = THREE.MathUtils.clamp((bottom - top) / 2, -h * 0.24, h * 0.26);
   const dx = Math.round(side / 2);
   if (Math.abs(dy) < 2 && !dx) camera.clearViewOffset(); else camera.setViewOffset(w, h, dx, Math.round(dy), w, h);
   camera.updateProjectionMatrix();
@@ -160,35 +162,40 @@ async function retryWebGL() {
   const prevCol = state.vineColour;
   hideGLFallback();
   try {
-    const gl = renderer?.getContext?.();
-    if (gl && gl.isContextLost?.()) {
-      const fresh = canvas.cloneNode(false);
-      canvas.replaceWith(fresh);
-      canvas = fresh;
-      canvasRO?.disconnect();
-      canvasRO = new ResizeObserver(resize);
-      canvasRO.observe(canvas);
-      bindCanvasEvents(canvas);
-      try { renderer.dispose(); } catch {}
-      renderer = null;
-      makeRenderer();
-      setupControls();
-    } else if (!renderer) {
-      makeRenderer();
-      setupControls();
-    }
+    await new Promise(r => setTimeout(r, 120));
     state.contextLost = false;
     state.paused = document.hidden;
+    const gl = renderer?.getContext?.();
+    if (!renderer || (gl && gl.isContextLost?.())) {
+      if (gl && gl.isContextLost?.()) {
+        const fresh = canvas.cloneNode(false);
+        canvas.replaceWith(fresh);
+        canvas = fresh;
+        canvasRO?.disconnect();
+        canvasRO = new ResizeObserver(resize);
+        canvasRO.observe(canvas);
+        bindCanvasEvents(canvas);
+      }
+      try { renderer?.dispose(); } catch {}
+      renderer = null;
+      pr = 1;
+      makeRenderer({ antialias: false });
+      setupControls();
+    }
+    const newGl = renderer?.getContext?.();
+    if (!newGl || newGl.isContextLost?.()) throw new Error('WebGL context remained lost after retry');
     if (state.level === 'region' && state.region && isExpert()) {
       disposeVine();
       state.study = false;
       await enterStudy(prevKind, { day: prevDay, colour: prevCol });
+      requestRender();
     } else {
       route();
     }
   } catch (err) {
     console.warn('WebGL retry failed', err);
-    showGLFallback('Could not restart the 3D view on this device right now. You can return to the region page and try again.');
+    state.contextLost = true;
+    showGLFallback('Could not restart the 3D view on this device right now. Tap Back to region to return to the map.');
   }
 }
 
@@ -572,6 +579,11 @@ function ensureVineUI() {
     method: root.querySelector('.v-method'),
     infoBtn: root.querySelector('.v-info'),
   };
+  const vRO = new ResizeObserver(() => {
+    if (state.study && state.studyKind === 'vineyard') frameVisible();
+  });
+  vRO.observe(root.querySelector('.v-top'));
+  vRO.observe(root.querySelector('.v-dock'));
 
   root.querySelector('.v-back').addEventListener('click', () => exitStudy());
   vUI.play.addEventListener('click', () => state.vinePlaying ? stopVinePlay() : startVinePlay());
@@ -625,11 +637,34 @@ function ensureVineUI() {
 
 function syncVineParcelBtn() {
   const v = state.vineCfg?.varieties;
-  if (!vUI || !v?.alt) { if (vUI) vUI.parcel.hidden = true; return; }
-  const onAlt = state.vineColour === v.alt.colour;
+  if (!vUI || !state.vineCfg) return;
+  const onAlt = !!(v?.alt && state.vineColour === v.alt.colour);
+  const hemi = state.vineCfg.model.south ? 'Southern Hemisphere' : 'Northern Hemisphere';
+  const activeLbl = onAlt ? v.alt.label : v.label;
+  vUI.sub.textContent = `${hemi} · ${activeLbl}${v.illustrative && !onAlt ? ' · illustrative' : ''}`;
+  const mVar = vUI.method?.querySelector('.v-var-lbl');
+  if (mVar) mVar.textContent = activeLbl;
+  if (!v?.alt) { vUI.parcel.hidden = true; return; }
   vUI.parcel.hidden = false;
   vUI.parcel.setAttribute('aria-pressed', String(onAlt));
   vUI.parcel.textContent = onAlt ? `Show ${v.colour === 'noir' ? 'red' : 'white'} parcel` : `Show ${v.alt.colour === 'noir' ? 'red' : 'white'} parcel`;
+}
+
+function vineCameraPose(preset, w, h, baseGroundY = 0) {
+  const aspect = w / Math.max(1, h);
+  const phonePortrait = aspect < 0.78;
+  const midAspect = aspect >= 0.78 && aspect < 1.15;
+  const shortLandscape = h <= 500 && aspect > 1.3;
+  const fov = preset === 'closeup'
+    ? (phonePortrait ? 44 : 36)
+    : (phonePortrait ? 45 : midAspect ? 39 : shortLandscape ? 39 : 36);
+  const toTgt = preset === 'closeup'
+    ? new THREE.Vector3(0, baseGroundY + 0.88, 0.03)
+    : new THREE.Vector3(0.05, baseGroundY + (shortLandscape ? 0.78 : 0.88), -0.08);
+  const toPos = preset === 'closeup'
+    ? new THREE.Vector3(-0.28, baseGroundY + 1.02, phonePortrait ? 1.52 : 1.28)
+    : new THREE.Vector3(phonePortrait ? -1.15 : midAspect ? -1.85 : -2.15, baseGroundY + (shortLandscape ? 1.24 : 1.34), phonePortrait ? 4.55 : midAspect ? 4.10 : shortLandscape ? 5.15 : 4.15);
+  return { fov, toPos, toTgt };
 }
 
 function applyVinePreset(preset, animate = false) {
@@ -638,17 +673,13 @@ function applyVinePreset(preset, animate = false) {
     vUI.preset.setAttribute('aria-pressed', String(preset === 'closeup'));
     vUI.preset.textContent = preset === 'closeup' ? 'Row view' : 'Close-up';
   }
-  const aspect = canvas ? (canvas.clientWidth / Math.max(1, canvas.clientHeight)) : 1.5;
-  const tall = aspect < 1.05;
-  camera.fov = tall ? 46 : 36;
+  const w = canvas?.clientWidth || innerWidth || 1024;
+  const h = canvas?.clientHeight || innerHeight || 768;
+  const { fov, toPos, toTgt } = vineCameraPose(preset, w, h, 0);
+  camera.fov = fov;
   camera.near = 0.08; camera.far = 240;
   camera.updateProjectionMatrix();
-  const toPos = preset === 'closeup'
-    ? new THREE.Vector3(-0.32, 1.08, tall ? 1.58 : 1.34)
-    : new THREE.Vector3(tall ? -1.6 : -2.65, tall ? 1.52 : 1.46, tall ? 5.65 : 4.75);
-  const toTgt = preset === 'closeup'
-    ? new THREE.Vector3(0.0, 0.94, 0.02)
-    : new THREE.Vector3(0.1, 1.02, -0.2);
+  frameVisible();
   if (controls) {
     controls.enableRotate = true; controls.enablePan = true;
     controls.minDistance = 0.55; controls.maxDistance = 9.5;
@@ -677,7 +708,6 @@ function populateVineUI(cfg) {
   const hemi = m.south ? 'Southern Hemisphere' : 'Northern Hemisphere';
   ui.sub.textContent = `${hemi} · ${cfg.varieties.label}${cfg.varieties.illustrative ? ' · illustrative' : ''}`;
   ui.terrain.hidden = !state.hasTile;
-  syncVineParcelBtn();
 
   // 7-stage BBCH bar (00-09 through 91-97)
   ui.bbchBar.innerHTML = Season.BBCH_STAGES.map((st, idx) =>
@@ -725,9 +755,10 @@ function populateVineUI(cfg) {
     <p>${m.modelled
       ? `Climate-modelled milestones${cfg.koppen ? ` (Köppen ${esc(cfg.koppen)})` : ''}: flowering ${fmtDate(m.flo, m.floModelled)}, véraison ${fmtDate(m.ver, m.verModelled)}, 200 g/L sugar ripeness ${fmtDate(m.ripe, m.ripeModelled)}. Budbreak ${fmtDate(m.bud, false)}, harvest ${fmtDate(m.harvest, false)}, autumn colour, leaf fall and winter pruning are illustrative.`
       : `Monthly climate data are unavailable for this area; all dates follow an illustrative ${esc(hemi)} temperate rhythm.`}${m.south ? ' Southern Hemisphere uses a six-month shift (1 September GFV / 1 October GSR start days, atlas assumption).' : ''}</p>
-    <p>Row variety: <b>${esc(cfg.varieties.label)}</b> — ${esc(cfg.varieties.basis)}. ${esc(cfg.rowDisclaimer)}</p>
+    <p>Row variety: <b class="v-var-lbl">${esc(cfg.varieties.label)}</b> — ${esc(cfg.varieties.basis)}. ${esc(cfg.rowDisclaimer)}</p>
     ${cfg.notes.length ? `<p>${cfg.notes.map(esc).join(' · ')}</p>` : ''}
     <p class="src">Model: GFV / GSR thresholds for ${esc(Season.REF.grape)} (${Season.REF.flo} / ${Season.REF.ver} / ${Season.REF.sug} °C·days), <a href="${esc(Season.SRC_PARKER.url)}" target="_blank" rel="noopener">Parker et al. (2020)</a> on <a href="${esc(Season.SRC_TERRACLIMATE.url)}" target="_blank" rel="noopener">TerraClimate 1991–2020</a>. Growth stages: <a href="${esc(Season.SRC_BBCH.url)}" target="_blank" rel="noopener">BBCH 00–97 (Lorenz et al. 1995 / Meier 2018)</a>. Tasks: <a href="${esc(Season.SRC_TASKS.url)}" target="_blank" rel="noopener">Comité Champagne</a>.</p>`;
+  syncVineParcelBtn();
 }
 
 function setVineDay(s) {
@@ -740,7 +771,7 @@ function setVineDay(s) {
     vUI.range.value = state.vineDay;
     vUI.date.textContent = Season.label(state.vineDay, m, { day: 'numeric', month: 'long' });
     vUI.startBadge.textContent = state.vineStartLabel;
-    const isMod = (vs.bbch.milestone === 'flowering' && m.floModelled) || (vs.bbch.milestone === 'veraison' && m.verModelled) || (vs.bbch.milestone === 'ripe' && m.ripeModelled);
+    const isMod = !!vs.bbch.modelled;
     vUI.srcBadge.textContent = isMod ? 'Modelled' : 'Illustrative';
     vUI.srcBadge.classList.toggle('is-mod', isMod);
     vUI.bbch.textContent = `BBCH ${vs.bbch.code} · ${vs.bbch.stage.name}`;
@@ -765,7 +796,7 @@ function startVinePlay() {
     if (!state.vinePlaying || !state.study || state.studyKind !== 'vineyard') return;
     const dt = Math.min(0.1, (now - lastT) / 1000);
     lastT = now;
-    acc = (acc + dt * 15) % 365;
+    acc = (acc + dt * 6.5) % 365;
     setVineDay(acc);
     state.vinePlayRaf = requestAnimationFrame(tick);
   };
@@ -773,8 +804,13 @@ function startVinePlay() {
 }
 
 function stopVinePlay() {
+  const wasPlaying = state.vinePlaying;
   state.vinePlaying = false;
   cancelAnimationFrame(state.vinePlayRaf);
+  if (wasPlaying && state.vineStartLabel === 'Playing') {
+    state.vineStartLabel = 'Paused';
+    if (vUI) vUI.startBadge.textContent = 'Paused';
+  }
   if (vUI) { vUI.play.innerHTML = vSvg('play'); vUI.play.setAttribute('aria-label', 'Play the growing season'); }
 }
 
@@ -824,6 +860,8 @@ async function enterStudy(kind = 'vineyard', opts = {}) {
     state.vineCfg = cfg;
     state.vineColour = opts.colour || cfg.varieties.colour;
     disposeVine();
+    try { tiles.dropGPU(); } catch {}
+    if (renderer && pr > 1.5) renderer.setPixelRatio(1.5);
     try {
       state.vine = Vines.createVineyardScene({ south: cfg.south, slopeDeg: cfg.slopeDeg, dark: isDark() });
     } catch (e) {
@@ -850,6 +888,7 @@ async function enterStudy(kind = 'vineyard', opts = {}) {
   // Secondary terrain layers view (only for regions with non-flat DEM tile)
   if (!r.tile) return false;
   disposeVine();
+  if (renderer) renderer.setPixelRatio(pr);
   document.body.classList.remove('vine-study');
   if (vUI) vUI.root.hidden = true;
   statusEl.textContent = 'Loading terrain layers…';
@@ -893,6 +932,7 @@ function exitStudy() {
   const wasStudy = state.study || document.body.classList.contains('vine-study');
   stopVinePlay();
   disposeVine();
+  if (renderer) renderer.setPixelRatio(pr);
   if (vUI) vUI.root.hidden = true;
   document.body.classList.remove('vine-study');
   if (!wasStudy) return;
@@ -909,8 +949,8 @@ function exitStudy() {
   document.querySelectorAll('[data-layer]').forEach(x => x.setAttribute('aria-pressed', String(!!state.layers[x.dataset.layer])));
   $('#legend').hidden = true;
   if (camera) camera.clearViewOffset();
-  M.resize();
-  if (state.mapView) { M.restoreView(state.mapView); state.mapView = null; }
+  const mv = state.mapView; state.mapView = null;
+  M.ensureAlive(mv).catch(() => {});
 }
 $('#btn-study').addEventListener('click', () => { state.study ? exitStudy() : enterStudy('vineyard'); });
 

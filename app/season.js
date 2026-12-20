@@ -262,55 +262,86 @@ export function today(m) {
 export function bbchAt(m, sRaw) {
   const s = (((Math.round(sRaw) % 365) + 365) % 365);
   if (s >= m.pruneDay || s < m.bud - 8) {
-    return { index: 0, code: '00', stage: BBCH_STAGES[0], sub: 'Dormancy: pruned winter wood and closed buds', milestone: 'dormancy' };
+    return { index: 0, code: '00', stage: BBCH_STAGES[0], sub: 'Dormancy: pruned winter wood and closed buds', milestone: 'dormancy', modelled: false };
   }
   if (s < m.bud) {
     const code = s < m.bud - 4 ? '01' : '05';
-    return { index: 0, code, stage: BBCH_STAGES[0], sub: code === '01' ? 'Beginning of bud swelling' : 'Wool stage: brown wool clearly visible', milestone: 'budswell' };
+    return { index: 0, code, stage: BBCH_STAGES[0], sub: code === '01' ? 'Beginning of bud swelling' : 'Wool stage: brown wool clearly visible', milestone: 'budswell', modelled: false };
   }
   if (s < m.leafDev) {
     const code = s < m.bud + 3 ? '07' : '09';
-    return { index: 0, code, stage: BBCH_STAGES[0], sub: code === '07' ? 'Beginning of bud burst: green shoot tips visible' : 'Budburst: green shoot tips clearly visible', milestone: 'budbreak' };
+    return { index: 0, code, stage: BBCH_STAGES[0], sub: code === '07' ? 'Beginning of bud burst: green shoot tips visible' : 'Budburst: green shoot tips clearly visible', milestone: 'budbreak', modelled: false };
   }
   if (s < m.inflo) {
     const t = clamp((s - m.leafDev) / Math.max(1, m.inflo - m.leafDev));
     const n = 11 + Math.min(8, Math.floor(t * 9));
-    return { index: 1, code: String(n), stage: BBCH_STAGES[1], sub: n <= 13 ? 'First leaves unfolded and spreading' : 'Rapid shoot elongation and leaf expansion', milestone: 'leaf' };
+    return { index: 1, code: String(n), stage: BBCH_STAGES[1], sub: n <= 13 ? 'First leaves unfolded and spreading' : 'Rapid shoot elongation and leaf expansion', milestone: 'leaf', modelled: false };
   }
   if (s < m.floStart) {
     const t = clamp((s - m.inflo) / Math.max(1, m.floStart - m.inflo));
     const code = t < 0.35 ? '53' : t < 0.7 ? '55' : '57';
-    return { index: 2, code, stage: BBCH_STAGES[2], sub: code === '53' ? 'Inflorescences clearly visible' : code === '55' ? 'Inflorescences swelling; flowers closely pressed' : 'Inflorescences fully developed; flowers separating', milestone: 'inflo' };
+    return { index: 2, code, stage: BBCH_STAGES[2], sub: code === '53' ? 'Inflorescences clearly visible' : code === '55' ? 'Inflorescences swelling; flowers closely pressed' : 'Inflorescences fully developed; flowers separating', milestone: 'inflo', modelled: false };
   }
   if (s <= m.floEnd) {
+    if (s === m.flo) {
+      return {
+        index: 3,
+        code: '65',
+        stage: BBCH_STAGES[3],
+        sub: m.floModelled ? 'Full flowering: 50% flowerhoods fallen (GFV climate model)' : 'Full flowering (50% flowerhoods fallen)',
+        milestone: 'flowering',
+        modelled: !!m.floModelled,
+      };
+    }
     const t = clamp((s - m.floStart) / Math.max(1, m.floEnd - m.floStart));
     const code = t < 0.2 ? '60' : t < 0.4 ? '63' : t < 0.65 ? '65' : t < 0.85 ? '68' : '69';
-    return { index: 3, code, stage: BBCH_STAGES[3], sub: code === '65' ? 'Full flowering (50% flowerhoods fallen)' : 'Flowering: open pale florets, no berries yet', milestone: 'flowering' };
+    return { index: 3, code, stage: BBCH_STAGES[3], sub: code === '65' ? 'Full flowering (50% flowerhoods fallen)' : 'Flowering: open pale florets, no berries yet', milestone: 'flowering', modelled: false };
   }
   if (s < m.ver - 5) {
     const t = clamp((s - m.fruitSet) / Math.max(1, (m.ver - 5) - m.fruitSet));
     const code = s < m.fruitSet + 4 ? '71' : t < 0.4 ? '73' : t < 0.75 ? '75' : '79';
     const sub = code === '71' ? 'Fruit set: young green berries swelling' : code === '73' ? 'Berries groat-sized' : code === '75' ? 'Berries pea-sized; bunches begin to hang' : 'Majority of berries touching (bunch closure)';
-    return { index: 4, code, stage: BBCH_STAGES[4], sub, milestone: code === '71' ? 'fruitset' : 'fruit' };
+    return { index: 4, code, stage: BBCH_STAGES[4], sub, milestone: code === '71' ? 'fruitset' : 'fruit', modelled: false };
   }
-  if (s < m.harvest) {
+  if (s <= m.harvest) {
     if (s <= m.ver + 8) {
-      return { index: 5, code: '81', stage: BBCH_STAGES[5], sub: 'Véraison: berries begin to soften and change colour', milestone: 'veraison' };
+      const isVer = s === m.ver && !!m.verModelled;
+      return {
+        index: 5,
+        code: '81',
+        stage: BBCH_STAGES[5],
+        sub: isVer ? 'Véraison: berries begin to soften and change colour (GFV climate model)' : 'Véraison: berries softening and changing colour',
+        milestone: 'veraison',
+        modelled: isVer,
+      };
     }
     if (s < m.ripe) {
-      return { index: 5, code: '85', stage: BBCH_STAGES[5], sub: 'Softening of berries; sugars rising, acidity falling', milestone: 'ripening' };
+      return { index: 5, code: '85', stage: BBCH_STAGES[5], sub: 'Softening of berries; sugars rising, acidity falling', milestone: 'ripening', modelled: false };
     }
-    return { index: 5, code: '89', stage: BBCH_STAGES[5], sub: 'Berries ripe for harvest (illustrative picking window)', milestone: 'ripe' };
+    if (s === m.ripe) {
+      return {
+        index: 5,
+        code: '89',
+        stage: BBCH_STAGES[5],
+        sub: m.ripeModelled ? 'Target 200 g/L sugar ripeness reached (GSR climate model)' : 'Target sugar ripeness reached',
+        milestone: 'ripe',
+        modelled: !!m.ripeModelled,
+      };
+    }
+    if (s < m.harvest) {
+      return { index: 5, code: '89', stage: BBCH_STAGES[5], sub: 'Ripe picking window before harvest (illustrative timing)', milestone: 'picking', modelled: false };
+    }
+    return { index: 5, code: '89', stage: BBCH_STAGES[5], sub: 'Harvest: ripe clusters ready for picking (illustrative date)', milestone: 'harvest', modelled: false };
   }
   if (s < m.fallStart) {
-    return { index: 6, code: s < m.harvest + 7 ? '91' : '92', stage: BBCH_STAGES[6], sub: s < m.harvest + 7 ? 'After harvest; wood ripening continues' : 'Leaves begin to discolour (autumn tints)', milestone: 'harvested' };
+    return { index: 6, code: s < m.harvest + 7 ? '91' : '92', stage: BBCH_STAGES[6], sub: s < m.harvest + 7 ? 'After harvest: crop picked; wood ripening continues' : 'Leaves begin to discolour (autumn tints)', milestone: 'harvested', modelled: false };
   }
   if (s < m.fallEnd) {
     const t = clamp((s - m.fallStart) / Math.max(1, m.fallEnd - m.fallStart));
     const code = t < 0.35 ? '93' : t < 0.75 ? '95' : '97';
-    return { index: 6, code, stage: BBCH_STAGES[6], sub: code === '93' ? 'Beginning of leaf fall' : code === '95' ? 'Half of leaves fallen' : 'End of leaf fall', milestone: 'leaffall' };
+    return { index: 6, code, stage: BBCH_STAGES[6], sub: code === '93' ? 'Beginning of leaf fall' : code === '95' ? 'Half of leaves fallen' : 'End of leaf fall', milestone: 'leaffall', modelled: false };
   }
-  return { index: 6, code: '97', stage: BBCH_STAGES[6], sub: 'Complete leaf fall; canes lignified before winter pruning', milestone: 'bare' };
+  return { index: 6, code: '97', stage: BBCH_STAGES[6], sub: 'Complete leaf fall; canes lignified before winter pruning', milestone: 'bare', modelled: false };
 }
 
 /** Representative season day for jumping to any of the 7 principal BBCH stages. */
@@ -355,7 +386,7 @@ export function vineStateAt(m, sRaw) {
   const inflorescence = hasFlowers ? smooth(m.inflo - 1, m.inflo + 10, s) : 0;
   const bloom = hasFlowers ? smooth(m.floStart - 2, m.flo, s) : 0;
 
-  const hasBerries = !pruned && s >= m.fruitSet && s < m.harvest;
+  const hasBerries = !pruned && s >= m.fruitSet && s <= m.harvest;
   let berrySize = 0;
   if (hasBerries) {
     if (s < m.ver - 6) berrySize = 0.28 + 0.58 * smooth(m.fruitSet, m.ver - 6, s);
@@ -369,7 +400,7 @@ export function vineStateAt(m, sRaw) {
     else verProgress = 0.9 + 0.1 * smooth(m.ver + 14, m.ripe, s);
   }
 
-  const autumn = pruned ? 0 : (s < m.harvest ? 0 : smooth(m.autumnStart, m.autumnPeak, s));
+  const autumn = pruned ? 0 : (s <= m.harvest ? 0 : smooth(m.autumnStart, m.autumnPeak, s));
   let leafFall = 0;
   if (pruned || s >= m.fallEnd) leafFall = 1;
   else if (s >= m.fallStart) leafFall = smooth(m.fallStart, m.fallEnd, s);
@@ -488,12 +519,53 @@ export function resolveGrapeColour({ reg, cu, typ, gn }) {
 
   // Optional separate-parcel toggle only when opposite-colour grapes are explicitly documented
   const curColText = `${cu?.colour || ''} ${cu?.grapes?.text || ''}`.toLowerCase();
+  const findAltVarietyName = wantCol => {
+    if (typ?.grapes?.length) {
+      for (const g of typ.grapes) {
+        const gc = mapColour(names[g.id]?.[1]) || mapColour(g.colour);
+        if (gc === wantCol && g.name) return g.name;
+      }
+    }
+    const gTxt = String(cu?.grapes?.text || '');
+    if (gTxt) {
+      const cands = Object.values(names)
+        .filter(v => Array.isArray(v) && v[0] && mapColour(v[1]) === wantCol)
+        .map(v => String(v[0]))
+        .sort((a, b) => b.length - a.length);
+      const normTxt = gTxt.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+      let bestMatch = null;
+      for (const cand of cands) {
+        const normCand = cand.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+        if (normCand.length < 4) continue;
+        const escaped = normCand.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+        const re = new RegExp(`(?:^|[^a-z])(${escaped})(?:$|[^a-z])`, 'i');
+        const nm = re.exec(normTxt);
+        if (nm) {
+          const pos = nm.index;
+          if (!bestMatch || pos < bestMatch.pos || (pos === bestMatch.pos && cand.length > bestMatch.cand.length)) {
+            const orig = gTxt.match(new RegExp(`(?:^|[^\\p{L}])(${cand.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')})(?:$|[^\\p{L}])`, 'iu'));
+            bestMatch = { pos, cand, label: orig?.[1] || cand };
+          }
+        }
+      }
+      if (bestMatch) return bestMatch.label;
+    }
+    const regList = [...(reg?.grapes?.principal || []), ...(reg?.grapes?.permitted || [])];
+    for (const gid of regList) {
+      if (mapColour(names[gid]?.[1]) === wantCol) {
+        return reg?.grapes?.spec_names?.[gid] || names[gid]?.[0] || gid;
+      }
+    }
+    return null;
+  };
   const hasWhiteDoc = /\b(?:white|blanc|chardonnay|sauvignon|s[eé]millon|riesling)\b/.test(curColText) || (typ?.colours?.white >= 10) || (reg?.styles?.colours || []).includes('white');
   const hasRedDoc = /\b(?:red|noir|rouge|merlot|cabernet|pinot noir|malbec|syrah)\b/.test(curColText) || (typ?.colours?.red >= 10) || (reg?.styles?.colours || []).includes('red');
   if (primary.colour === 'noir' && hasWhiteDoc) {
-    alt = { colour: 'blanc', label: 'White varieties (separate parcel)' };
+    const av = findAltVarietyName('blanc');
+    alt = { colour: 'blanc', varietyName: av || 'White varieties', label: av ? `White/pale (${av} — white parcel)` : 'White/pale (white parcel)' };
   } else if (primary.colour === 'blanc' && hasRedDoc) {
-    alt = { colour: 'noir', label: 'Dark varieties (separate parcel)' };
+    const av = findAltVarietyName('noir');
+    alt = { colour: 'noir', varietyName: av || 'Dark varieties', label: av ? `Dark-skinned (${av} — red parcel)` : 'Dark-skinned (red parcel)' };
   }
 
   const labelText = primary.colour === 'noir'
@@ -524,9 +596,10 @@ export function buildRegionSeason({ id, r, me, meta, gn, cu, typ }) {
   // Strictly sourced landscape / training context notes (never invented)
   const notes = [];
   const elev = meta?.members?.[id]?.elevation_stats?.vineyard || meta?.members?.[id]?.elevation_stats || null;
-  const slopeDeg = elev?.slope_mean_deg ?? r?.topography?.slope_mean_deg ?? null;
-  if (slopeDeg != null && Number.isFinite(slopeDeg)) {
-    notes.push(`Mean slope ${slopeDeg.toFixed(1)}° (sourced elevation model)`);
+  const slopeMean = elev?.slope_mean_deg ?? r?.topography?.slope_mean_deg ?? null;
+  const slopeP90 = elev?.slope_p90_deg ?? r?.topography?.slope_p90_deg ?? null;
+  if (slopeMean != null && Number.isFinite(slopeMean)) {
+    notes.push(`Mean vineyard slope ${slopeMean.toFixed(1)}°${slopeP90 != null && Number.isFinite(slopeP90) ? ` (steepest decile ≥${Math.round(slopeP90)}°)` : ''} (sourced elevation model)`);
   }
   const density = r?.styles?.rules?.min_planting_density_vines_ha;
   if (density != null) {
@@ -551,7 +624,7 @@ export function buildRegionSeason({ id, r, me, meta, gn, cu, typ }) {
     lat,
     south: m.south,
     koppen: cl?.koppen || '',
-    slopeDeg: typeof slopeDeg === 'number' ? Math.max(0, Math.min(8, slopeDeg * 0.45)) : 1.5,
+    slopeDeg: typeof slopeMean === 'number' && Number.isFinite(slopeMean) ? Math.max(0, Math.min(28, slopeMean)) : 1.5,
     model: m,
     varieties,
     notes,

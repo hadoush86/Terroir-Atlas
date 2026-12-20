@@ -407,7 +407,9 @@ let hoverId = '';
 const frames = new Map();
 let labelsP = null;
 
+let containerEl = null, initOpts = null, mapContextLost = false;
 export function init(el, opts) {
+  containerEl = el; initOpts = opts; mapContextLost = false;
   onPick = opts.onPick || onPick; padRaw = opts.padding || padRaw;
   if (!window.maplibregl) return Promise.reject(new Error('MapLibre not loaded'));
   map = new maplibregl.Map({
@@ -416,6 +418,11 @@ export function init(el, opts) {
     pixelRatio: Math.min(devicePixelRatio || 1, 2), cooperativeGestures: false, dragRotate: true, pitchWithRotate: true,
     canvasContextAttributes: { antialias: true }, maxTileCacheZoomLevels: 6, localIdeographFontFamily: 'sans-serif',
   });
+  const mcv = map.getCanvas?.();
+  if (mcv) {
+    mcv.addEventListener('webglcontextlost', () => { mapContextLost = true; });
+    mcv.addEventListener('webglcontextrestored', () => { mapContextLost = false; map?.triggerRepaint?.(); });
+  }
   map.touchZoomRotate.enableRotation();
   // Phase 5 (audit: "home scroll ends on Antarctica"): no wine grows south of about 46° S, so at world scale a drag or
   // scroll that leaves the globe looking at the pole eases back to the southern wine belt
@@ -672,7 +679,35 @@ export async function toRegion(r) {
   return fit(b, { pitch, bearing, maxZoom: r.bsrc === 'approx' ? 11 : 14 });
 }
 
-export function resize() { if (map) { map.resize(); syncPad(); } }
+export function resize() {
+  if (!map) return;
+  const c = map.getContainer();
+  if (!c || !c.clientWidth || !c.clientHeight) return;
+  map.resize();
+  syncPad();
+}
+export async function ensureAlive(restoreViewObj) {
+  const cv = map?.getCanvas?.();
+  let gl = null;
+  try { gl = cv && (cv.getContext('webgl2') || cv.getContext('webgl')); } catch {}
+  const dead = !map || mapContextLost || !!gl?.isContextLost?.();
+  if (dead && containerEl && initOpts) {
+    const prevSel = { ...sel };
+    try { map?.remove(); } catch {}
+    map = null; mapContextLost = false;
+    await init(containerEl, initOpts);
+    select(prevSel);
+    if (restoreViewObj) restoreView(restoreViewObj);
+    return true;
+  }
+  if (map) {
+    resize();
+    if (restoreViewObj) restoreView(restoreViewObj);
+    map.triggerRepaint?.();
+    requestAnimationFrame(() => { resize(); map?.triggerRepaint?.(); });
+  }
+  return !dead;
+}
 /** The exact map view, kept while the 3D study covers the map and put back after (review: Napa came back wider). */
 export function saveView() { return map ? { center: map.getCenter(), zoom: map.getZoom(), pitch: map.getPitch(), bearing: map.getBearing(), padding: map.getPadding() } : null; }
 export function restoreView(v) { if (map && v) map.jumpTo(v); }
