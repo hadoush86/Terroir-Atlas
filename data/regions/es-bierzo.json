@@ -13,10 +13,23 @@
   "register_id": "PDO-ES-A0615",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the date of the national recognition (Spanish or regional order) is not in the sources loaded so far."
+   "value": 1989,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.crdobierzo.es/es/el-bierzo/historia/",
+     "title": "Historia de El Bierzo",
+     "publisher": "Consejo Regulador DO Bierzo",
+     "accessed": "2026-12-20",
+     "tier": "official"
+    }
+   ],
+   "note": "Denominación de Origen granted by MAPA in 1989 (CRDO Bierzo)."
   },
-  "governing_body": null,
+  "governing_body": {
+   "name": "Consejo Regulador de la Denominación de Origen Bierzo",
+   "url": "https://www.crdobierzo.es/"
+  },
   "eu_protection_date": "1992-06-20"
  },
  "identity_sources": [
@@ -184,5 +197,38 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Pliny the Elder and Strabo recorded vineyards in the Bierzo basin around 2,000 years ago (derived from pre-Roman Bergidum). Medieval Cistercian monasteries and the Camino de Santiago drove major vineyard expansion. After phylloxera devastated the region in the late 19th century, grafting onto American rootstocks restored viticulture in the early 20th century, cooperatives emerged in the 1960s, and MAPA granted DO status in 1989. A revised Pliego introduced Vino de Villa and Vino de Paraje geographical classifications.",
+  "key_dates": [
+   {
+    "year": "c. 1st c.",
+    "event": "Pliny the Elder and Strabo note vineyards in Bierzo"
+   },
+   {
+    "year": "1960s",
+    "event": "Cooperative movement reshapes local wine production"
+   },
+   {
+    "year": "1989",
+    "event": "DO Bierzo granted by Spain’s Ministry of Agriculture (MAPA)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.crdobierzo.es/es/el-bierzo/historia/",
+    "title": "Historia de El Bierzo",
+    "publisher": "Consejo Regulador DO Bierzo",
+    "accessed": "2026-12-20",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.crdobierzo.es/es/clasificacion/",
+    "title": "Clasificación del viñedo",
+    "publisher": "Consejo Regulador DO Bierzo",
+    "accessed": "2026-12-20",
+    "tier": "official"
+   }
+  ]
  }
 }

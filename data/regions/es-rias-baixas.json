@@ -13,10 +13,23 @@
   "register_id": "PDO-ES-A1119",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the date of the national recognition (Spanish or regional order) is not in the sources loaded so far."
+   "value": 1988,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://doriasbaixas.com/en/our-wines/",
+     "title": "Discover our wines",
+     "publisher": "Consejo Regulador DO Rías Baixas",
+     "accessed": "2026-12-20",
+     "tier": "official"
+    }
+   ],
+   "note": "DO Rías Baixas established in 1988 (CRDO Rías Baixas & ICEX/MAPA)."
   },
-  "governing_body": null,
+  "governing_body": {
+   "name": "Consejo Regulador de la Denominación de Origen Rías Baixas",
+   "url": "https://doriasbaixas.com/"
+  },
   "eu_protection_date": "1989-10-07"
  },
  "identity_sources": [
@@ -219,5 +232,45 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Wine production in Rías Baixas is documented as far back as the 5th century, expanding through Cistercian monasteries such as Armenteira and later manor houses (“pazos”). Modernisation began in the 1950s and accelerated with the creation of DO Rías Baixas in 1988 across five sub-zones; Albariño plantings rose from 200 ha in 1975 to over 4,000 ha today.",
+  "key_dates": [
+   {
+    "year": "5th c.",
+    "event": "Earliest documented wine production in Rías Baixas"
+   },
+   {
+    "year": "1975",
+    "event": "Albariño covered roughly 200 ha prior to expansion"
+   },
+   {
+    "year": "1988",
+    "event": "DO Rías Baixas officially established"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://doriasbaixas.com/en/our-wines/",
+    "title": "Discover our wines",
+    "publisher": "Consejo Regulador DO Rías Baixas",
+    "accessed": "2026-12-20",
+    "tier": "official"
+   },
+   {
+    "url": "https://doriasbaixas.com/en/rias-baixas-grape-varieties/",
+    "title": "Rías Baixas grape varieties",
+    "publisher": "Consejo Regulador DO Rías Baixas",
+    "accessed": "2026-12-20",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.foodswinesfromspain.com/en/wine/regions/green-spain/rias-baixas-do",
+    "title": "Rías Baixas DO",
+    "publisher": "Foods and Wines from Spain (ICEX)",
+    "accessed": "2026-12-20",
+    "tier": "official"
+   }
+  ]
  }
 }

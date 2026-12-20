@@ -316,6 +316,16 @@ const EXPECTED_SEARCH = [
   ['Priorat', 'region', 'es-priorat'],
   ['Jerez', 'region', 'es-jerez-xeres-sherry'],
   ['Sherry', 'region', 'es-jerez-xeres-sherry'],
+  ['Rías Baixas', 'region', 'es-rias-baixas'],
+  ['Rias Baixas', 'region', 'es-rias-baixas'],
+  ['Bierzo', 'region', 'es-bierzo'],
+  ['Penedès', 'region', 'es-penedes'],
+  ['Penedes', 'region', 'es-penedes'],
+  ['Albariño', 'grape', 'alvarinho'],
+  ['Albarino', 'grape', 'alvarinho'],
+  ['Alvarinho', 'grape', 'alvarinho'],
+  ['Verdejo', 'grape', 'verdejo-blanco'],
+  ['Godello', 'grape', 'godello'],
   ['Yantai', 'region', 'cn-yantai-pu-tao-jiu'],
   ['Bourgogne', 'region', 'fr-bourgogne'],
   ['Burgundy', 'region', 'fr-bourgogne'],
@@ -351,6 +361,7 @@ const EXPECTED_ORIGIN = [
   ['nebbiolo', 'IT'], ['sangiovese', 'IT'], ['barbera-nera', 'IT'], ['syrah', 'FR'], ['cot', 'FR'],
   ['merlot-noir', 'FR'], ['chenin-blanc', 'FR'], ['garnacha-tinta', 'ES'], ['cabernet-franc', 'FR'],
   ['monastrell', 'ES'], ['palomino-fino', 'ES'], ['mencia', 'ES'],
+  ['alvarinho', 'PT'], ['verdejo-blanco', 'ES'], ['godello', 'ES'],
 ];
 for (const [gid, iso] of EXPECTED_ORIGIN) {
   const gObj = JSON.parse(fs.readFileSync(path.join(ROOT, `data/grapes/${gid}.json`), 'utf8'));

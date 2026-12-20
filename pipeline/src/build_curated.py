@@ -562,6 +562,76 @@ C['es-jerez-xeres-sherry'] = {
     'producers': {'tiers': [], 'note': 'Five verified Consejo Regulador bodegas (Memoria 2025) are listed under Producers to know; no official producer ranking exists.'},
 }
 
+# ---- Batch 4, Chunk 2: Spain (2026-12-20) ----
+# DO Rías Baixas
+RB_WINES = S4('https://doriasbaixas.com/en/our-wines/', 'Discover our wines (sub-zones, history & pergola viticulture)', 'Consejo Regulador DO Rías Baixas')
+RB_VAR = S4('https://doriasbaixas.com/en/rias-baixas-grape-varieties/', 'Rías Baixas grape varieties', 'Consejo Regulador DO Rías Baixas')
+RB_TEMP = S4('https://doriasbaixas.com/debe-enfriarse-el-vino-descubre-la-temperatura-ideal-a-la-que-servirlo/', 'Ideal serving temperatures for DO Rías Baixas', 'Consejo Regulador DO Rías Baixas')
+RB_FOOD = S4('https://doriasbaixas.com/los-principios-del-maridaje-perfecto-y-como-aplicarlos-con-vinos-rias-baixas/', 'Pairing principles for DO Rías Baixas wines', 'Consejo Regulador DO Rías Baixas')
+RB_ICEX = S4('https://www.foodswinesfromspain.com/en/wine/regions/green-spain/rias-baixas-do', 'Rías Baixas DO (citing MAPA & Consejo Regulador)', 'Foods and Wines from Spain (ICEX)')
+
+C['es-rias-baixas'] = {
+    'wine': 'Rías Baixas',
+    'colour': 'White (predominantly), red and sparkling',
+    'grape': 'Albariño, Loureira, Treixadura',
+    'say': [{'text': 'Rías Baixas', 'na': 'No Wiktionary IPA entry was loaded for Rías Baixas.', 'src': [WIKT4('baixas')]}],
+    'taste': {'text': 'Fragrant, fruity Atlantic white wines led by Albariño: lively integrated acidity, citrus, fruit and floral notes, light-to-fresh texture and great food versatility. Smaller red bottlings show bright acidity and red-berry fruit; traditional-method sparkling wines (Rías Baixas Espumoso) bring fine bubbles and creamy texture.', 'src': [RB_WINES, RB_VAR, RB_FOOD]},
+    'style': {'text': 'Single-varietal Albariño dominates (96 % of grape production and 95 % of wine), supplemented by indigenous multi-varietal blends (such as Rosal and Condado do Tea), barrel-aged whites (Rías Baixas Barrica), sparkling wines and small-volume reds. Vines are traditionally trained on high pergolas across micro-plots tended by more than 5,000 growers.', 'src': [RB_WINES, RB_FOOD]},
+    'grapes': {'text': 'Fourteen indigenous varieties in the DO dossier (6 white, 8 red). White: Albariño (over 4,000 ha vs 200 ha in 1975), Loureira Blanca / Marqués, Treixadura, Caíño Blanco, Torrontés and Godello. Red: Brancellao, Espadeiro, Caíño Tinto, Sousón, Loureira Tinta, Mencía, Pedral and Castañal.', 'src': [RB_VAR]},
+    'levels': {'text': 'Nine wine types across five sub-zones (Val do Salnés, Condado do Tea, O Rosal, Ribeira do Ulla, Soutomaior). Maximum crop (ICEX/MAPA): 12,000 kg/ha for Albariño, 11,000 kg/ha for Caíño Tinto and 12,500 kg/ha for other authorised varieties; max extraction 70 % for whites and 72 % for reds.', 'src': [RB_WINES, RB_ICEX]},
+    'area': {'text': '4,077 ha under vine in Pontevedra (southern Galicia), altitude 0–300 m, sandy soils on a granitic base (ICEX/MAPA). Atlantic climate: summer max 25.6 °C, winter min 6 °C, 1,691 mm/yr rainfall and 2,223 sunshine hours. Documented since the 5th century (Cistercian monasteries such as Armenteira and manor “pazos”); DO established in 1988.', 'src': [RB_WINES, RB_ICEX]},
+    'temp': {'text': 'General DO Rías Baixas white recommendation: 9–12 °C (table also gives 5–8 °C for young whites and sparkling, 9–12 °C for aged whites, 12–14 °C for young reds, 14–17 °C for aged reds). Chill 1 hour in the fridge and remove 10 minutes before serving.', 'src': [RB_TEMP]},
+    'glass': {'text': 'Serve in a long-stemmed glass and keep the bottle in an ice-and-water bucket or cooler sleeve during the meal.', 'src': [RB_TEMP]},
+    'decant': {'na': 'No decanting guidance is published on the DO Rías Baixas serving page.', 'src': [RB_TEMP]},
+    'food': {'text': 'Albariño: fish and shellfish, seafood rice/paella, spicy/salty/rich dishes, roast poultry, cream or butter sauces, salads and creamy cheeses. Rosal & Condado blends: grilled vegetables, risotto, river fish (salmon, lamprey), baked pasta and mushrooms. Barrica: smoked or grilled fish and meats, white-meat stews. Tintos: Galician cocido, lacón con grelos and lamb.', 'src': [RB_FOOD]},
+    'foods': ['seafood', 'poultry', 'cheese', 'veg', 'pasta'],
+    'try': [{'id': 'es-ribeiro', 'why': 'Neighbouring Galician white-wine DO'}, {'id': 'es-ribeira-sacra', 'why': 'Steep inland Galician DO known for Mencía'}],
+    'producers': {'tiers': [], 'note': 'Five verified DO Rías Baixas wineries (2025 certified list) are listed under Producers to know; no official producer ranking exists.'},
+}
+
+# DO Bierzo
+BZ_ZONE = S4('https://www.crdobierzo.es/es/denominacion-de-origen/zona-de-produccion/', 'Zona de producción (climate, soils & altitude)', 'Consejo Regulador DO Bierzo')
+BZ_VAR = S4('https://www.crdobierzo.es/es/denominacion-de-origen/variedades-de-uva/', 'Variedades de uva (shares & traits)', 'Consejo Regulador DO Bierzo')
+BZ_CLAS = S4('https://www.crdobierzo.es/es/clasificacion/', 'Clasificación del viñedo por municipios, parajes y parcelas', 'Consejo Regulador DO Bierzo')
+BZ_HIST = S4('https://www.crdobierzo.es/es/el-bierzo/historia/', 'Historia de El Bierzo', 'Consejo Regulador DO Bierzo')
+BZ_ICEX = S4('https://www.foodswinesfromspain.com/en/wine/regions/green-spain/bierzo-do', 'Bierzo DO (citing MAPA & Consejo Regulador)', 'Foods and Wines from Spain (ICEX)')
+
+C['es-bierzo'] = {
+    'wine': 'Bierzo',
+    'colour': 'Red and white',
+    'grape': 'Mencía, Godello',
+    'say': [{'text': 'Bierzo', 'na': 'No Wiktionary IPA entry was loaded for Bierzo.', 'src': [BZ_ZONE]}],
+    'taste': {'text': 'Red wines centre on Mencía (over 70 % of the vineyard): early-ripening, aromatic and balanced in moderate Atlantic-influenced warmth; Godello leads the structured whites.', 'src': [BZ_VAR, BZ_ICEX]},
+    'style': {'text': 'Old-vine hillside and river-terrace viticulture built on atomised small parcels (“minifundio”) oriented in all directions, with a growing focus on village- and site-designated bottlings (Vino de Villa and Vino de Paraje).', 'src': [BZ_ZONE, BZ_CLAS]},
+    'grapes': {'text': 'CRDO Bierzo vineyard shares: Mencía 70.5 % (main red), Godello 16.7 % (main white), Palomino (Jerez/Listán) 9 %, Doña Blanca (Valenciana) 2 %, Garnacha Tintorera (Alicante Bouschet) 1.5 %, Malvasía 0.1 %, plus minor Estaladiña (<2 ha) and Merenzao (2–3 ha).', 'src': [BZ_VAR]},
+    'levels': {'text': 'Geographical vineyard classification under EU Reg. 1308/2013: Vino de Villa (100 % grapes from a named municipality or pedanía) and Vino de Paraje (100 % grapes from a named cadastral paraje), each subject to specific yield caps in the Pliego. Maximum crop (ICEX/MAPA): 11,000 kg/ha for Mencía, Godello, Doña Blanca and Malvasía; 12,000 kg/ha for Garnacha Tintorera and Palomino; max extraction 74 %.', 'src': [BZ_CLAS, BZ_ICEX]},
+    'area': {'text': 'Comarca covers 2,954.28 km² in northwestern León (Castilla y León), with 2,982.04 ha under vine (ICEX/MAPA). Altitude 450–800 m (CRDO; 450–1,000 m ICEX/MAPA). Miocene/Quaternary silty-loam soils, moderately acidic (pH ~5.5) and carbonate-free; slopes contain quartzite and slate (some granite and limestone). Sierra de los Ancares shelters Atlantic storms to create a continental-oceanic microclimate: avg temp 12.3 °C (cold months 3.6 °C, warm 23.6 °C), 721 mm/yr rain (652 mm ICEX/MAPA), 2,100–2,200 sunshine hrs.', 'src': [BZ_ZONE, BZ_ICEX]},
+    'temp': RED_TEMP, 'decant': RED_DECANT, 'glass': RED_GLASS,
+    'food': {'na': 'No official DO Bierzo food-pairing page was readable on crdobierzo.es during this check.', 'src': [BZ_ZONE]},
+    'try': [{'id': 'es-ribeira-sacra', 'why': 'Neighbouring Galician DO focused on Mencía on steep slate slopes'}, {'id': 'es-valdeorras', 'why': 'Adjacent Sil-valley DO famed for 100 % Godello'}],
+    'producers': {'tiers': [], 'note': 'Five verified CRDO Bierzo wineries are listed under Producers to know; no official producer ranking exists.'},
+}
+
+# DO Penedès (link es-cava, do NOT duplicate Cava)
+PN_MAIN = S4('https://dopenedes.cat/en/dopenedes/', 'DO Penedès — History, zones, 100 % organic & Clàssic Penedès', 'Consell Regulador de la DO Penedès')
+PN_ICEX = S4('https://www.foodswinesfromspain.com/en/wine/regions/the-mediterranean-coast/penedes-do', 'Penedés DO (citing MAPA & Consell Regulador)', 'Foods and Wines from Spain (ICEX)')
+
+C['es-penedes'] = {
+    'wine': 'Penedès',
+    'colour': 'White, red, rosé and sparkling (Clàssic Penedès)',
+    'grape': 'Xarel·lo, Macabeu, Parellada',
+    'say': [{'text': 'Penedès', 'na': 'No Wiktionary IPA entry was loaded for Penedès (Catalan etymology: penya, “crag”).', 'src': [WIKT4('Pened%C3%A8s')]}],
+    'taste': {'text': 'Xarel·lo leads the whites, yielding smooth, silky, fruity young wines with crisp acidity and fuller, mineral-finished barrel-aged whites. Reds (35 % of bottles) bring body, structure and silky tannins; rosés are fragrant and persistent. Clàssic Penedès sparkling wines are balanced and structured from bottle fermentation on lees.', 'src': [PN_MAIN]},
+    'style': {'text': 'Catalonia’s oldest wine DO and, as of the 2025 harvest, the world’s first 100 % organic appellation (without synthetic pesticides, herbicides or chemical fertilisers). Sparkling wine made under DO Penedès carries the Clàssic Penedès designation (separate from DO Cava — see the Cava page linked below).', 'src': [PN_MAIN, PN_ICEX]},
+    'grapes': {'text': 'Indigenous whites led by Xarel·lo alongside Macabeu, Parellada, Subirat Parent and Malvasia de Sitges (plus Chardonnay and Muscat). Indigenous reds include Ull de Llebre (Tempranillo), Garnacha Negra, Samsó/Carinyena, Monastrell, Sumoi Negre and Moneu (plus Cabernet Sauvignon, Merlot and Pinot Noir).', 'src': [PN_MAIN, PN_ICEX]},
+    'levels': {'text': 'Clàssic Penedès (introduced 2014): 100 % organic, 100 % Penedès, traditional/ancestral method with second fermentation in bottle; cellar ageing is stated as at least 15 months (Reserva) in the Clàssic Penedès section & ICEX/MAPA (DO intro paragraph cites 18 months). Maximum crop (ICEX/MAPA): 9,000 kg/ha for reds (70 % extraction) and 12,000 kg/ha for whites (66 % extraction). Note: DO Cava is a distinct appellation covering sparkling wine here and beyond; see the linked Cava page.', 'src': [PN_MAIN, PN_ICEX]},
+    'area': {'text': 'Between Barcelona and Tarragona, stretching from the Mediterranean coast to 900 m (ICEX/MAPA). 17,894 ha under vine (ICEX/MAPA; the DO English overview page writes “more than 2,500 ha”, noted here honestly). Calcareous soils across 10 zoned terroirs: Alts d’Ancosa, Conca de Foix, Costers de l’Anoia, Costers del Lavernó, Costers del Montmell, Marina del Garraf, Massís del Garraf, Montanyes d’Ordal, Turons de Vilafranca and Vall Bitlles-Anoia. Climate (ICEX/MAPA): summer max 32 °C, winter min −5 °C, 500 mm/yr rain, 2,627 sunshine hours.', 'src': [PN_MAIN, PN_ICEX]},
+    'temp': WHITE_TEMP, 'glass': WHITE_GLASS, 'decant': {'na': 'No DO Penedès decanting guidance was published on the pages read.', 'src': [PN_MAIN]},
+    'food': {'na': 'No official DO Penedès food-pairing guide was published on the pages read.', 'src': [PN_MAIN]},
+    'try': [{'id': 'es-cava', 'why': 'Separate traditional-method sparkling DO overlapping Penedès'}, {'id': 'es-priorat', 'why': 'Catalan DOCa on steep slate hills to the southwest'}],
+    'producers': {'tiers': [], 'note': 'Five verified DO Penedès wineries are listed under Producers to know; no official producer ranking exists.'},
+}
+
 FOOD_TAGS = {'meat': 'Red meat and grills', 'poultry': 'Poultry and veal', 'pork': 'Pork and charcuterie', 'seafood': 'Fish and seafood',
              'pasta': 'Pasta and pizza', 'veg': 'Salads and vegetables', 'cheese': 'Cheese'}
 

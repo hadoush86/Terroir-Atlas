@@ -14,9 +14,12 @@
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "The EU register gives only the date of EU protection; the date of the national recognition (Spanish or regional order) is not in the sources loaded so far."
+   "note": "National DO creation date was not stated on the DO Penedès overview page read; EU protection date is in classification.eu_protection_date."
   },
-  "governing_body": null,
+  "governing_body": {
+   "name": "Consell Regulador de la Denominació d’Origen Penedès",
+   "url": "https://dopenedes.cat/"
+  },
   "eu_protection_date": "1986-06-13"
  },
  "identity_sources": [
@@ -244,5 +247,50 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Phoenician traders introduced viticulture to Penedès around 678 BC (evidenced by 7th-century BC grape seeds at Font de la Canya, Avinyonet del Penedès). Expanded under Roman villae and medieval monasteries, the region established its first distillery in Vilafranca in 1692, connected by rail in 1865, and opened Spain’s second Viticulture and Enology Station in 1903. In the 1970s Penedès pioneered stainless steel and cold fermentation in Spain; Clàssic Penedès sparkling wine launched in 2014, and from the 2025 harvest the entire DO transitioned to 100 % organic viticulture.",
+  "key_dates": [
+   {
+    "year": "678 BC",
+    "event": "Phoenician arrival; 7th-century BC grape seeds at Font de la Canya"
+   },
+   {
+    "year": "1692",
+    "event": "First distillery opens in Vilafranca del Penedès"
+   },
+   {
+    "year": "1903",
+    "event": "Vilafranca Viticulture and Enology Station opens (Spain’s second)"
+   },
+   {
+    "year": "1970s",
+    "event": "First Spanish region to adopt stainless steel and cold fermentation"
+   },
+   {
+    "year": "2014",
+    "event": "Clàssic Penedès organic sparkling category established"
+   },
+   {
+    "year": "2025",
+    "event": "DO Penedès reaches 100 % organic harvest certification"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://dopenedes.cat/en/dopenedes/",
+    "title": "DO Penedès — History, organic & Clàssic Penedès",
+    "publisher": "Consell Regulador de la DO Penedès",
+    "accessed": "2026-12-20",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.foodswinesfromspain.com/en/wine/regions/the-mediterranean-coast/penedes-do",
+    "title": "Penedés DO",
+    "publisher": "Foods and Wines from Spain (ICEX)",
+    "accessed": "2026-12-20",
+    "tier": "official"
+   }
+  ]
  }
 }
