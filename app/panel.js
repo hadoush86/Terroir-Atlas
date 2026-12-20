@@ -70,11 +70,11 @@ export const CANONICAL_TEMPLATES = {
   },
   region: {
     beginner: ['At a glance', 'Pronunciation', 'Taste', 'Serving', 'Food pairings', 'Story and history', 'If you like this'],
-    expert: ['Sub-regions and hierarchy', 'At a glance', 'Pronunciation', 'Taste', 'Serving', 'Food pairings', 'Story and history', 'If you like this', 'Grapes and planting', 'Legal rules and ageing', 'Climate, topography and soil', 'Wines and producers', 'Sources'],
+    expert: ['Sub-regions and hierarchy', 'At a glance', 'Pronunciation', 'Taste', 'Serving', 'Food pairings', 'Story and history', 'If you like this', 'Grapes and planting', 'Legal rules and ageing', 'Climate, topography and soil', 'Commune maps (Vitaceae)', 'Wines and producers', 'Sources'],
   },
   subregion: {
     beginner: ['Parent region', 'At a glance', 'Pronunciation', 'Taste', 'Serving', 'Food pairings', 'Story and history', 'If you like this'],
-    expert: ['Parent region', 'Sub-regions and hierarchy', 'At a glance', 'Pronunciation', 'Taste', 'Serving', 'Food pairings', 'Story and history', 'If you like this', 'Grapes and planting', 'Legal rules and ageing', 'Climate, topography and soil', 'Wines and producers', 'Sources'],
+    expert: ['Parent region', 'Sub-regions and hierarchy', 'At a glance', 'Pronunciation', 'Taste', 'Serving', 'Food pairings', 'Story and history', 'If you like this', 'Grapes and planting', 'Legal rules and ageing', 'Climate, topography and soil', 'Commune maps (Vitaceae)', 'Wines and producers', 'Sources'],
   },
   grape: {
     beginner: ['At a glance', 'Pronunciation', 'Taste', 'Serving', 'Food pairings', 'Story and history', 'Where it is planted', 'If you like this'],
@@ -592,9 +592,27 @@ const FR_BASINS = {
   'sud-ouest': 'Sud-Ouest', 'val-de-loire-centre': 'Val de Loire – Centre', 'vallee-du-rhone-provence': 'Vallée du Rhône – Provence',
 };
 
+let vitP = null;
+const vitaceae = () => (vitP ||= getJSON('data/web/vitaceae.json').catch(() => null));
+function vitaceaeBlock(vit, entry) {
+  if (!vit || !entry) return '';
+  const pic = entry.pilot
+    ? `<figure class="grape-pic"><img src="${esc(entry.pilot.img)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('figure').hidden=true" alt="${esc(entry.pilot.alt)}"><figcaption>${esc(entry.pilot.commune)} lieux-dits map — Maps © <a href="${esc(entry.pilot.url)}" target="_blank" rel="noopener">Vitaceae Observatory</a> (vitaceae.fr), <a href="${esc(vit.licence_url)}" rel="license noopener" target="_blank">CC BY 4.0</a>.</figcaption></figure>`
+    : '';
+  const list = entry.communes?.length
+    ? `<p>Selected commune pages: ${entry.communes.map(x => `<a class="link" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}</a>`).join(', ')}.</p>`
+    : '';
+  return `<p>Detailed open-access commune maps covering <b>lieux-dits</b>, <b>relief</b>, <b>hillside profile</b>, <b>geology</b> and <b>natural areas</b> on IGN topographic base maps.</p>
+    ${pic}
+    <p><a class="link" href="${esc(entry.url)}" target="_blank" rel="noopener">${esc(entry.label)} ›</a></p>
+    ${list}
+    <p class="src">Maps © <a href="${esc(entry.url)}" target="_blank" rel="noopener">Vitaceae Observatory</a> (credit: ${esc(vit.source_credit)}), <a href="${esc(vit.licence_url)}" rel="license noopener" target="_blank">${esc(vit.licence)}</a> · <a href="${esc(vit.observatory_url)}" target="_blank" rel="noopener">Observatory</a> · Checked ${esc(vit.accessed)}.</p>`;
+}
+
 export async function regionSheet(id, meta) {
   const r0 = id.startsWith('fr-') ? 'FR' : '';
-  const [r, rs, cs, gn, w, sd, vb, bk, t, cu] = await Promise.all([getJSON(`data/regions/${id}.json`), regions(), countries(), grapeNames(), wineData(id), sommData(id), vintageBlock(id, { heading: 'h3' }).catch(() => ''), r0 === 'FR' ? banks() : null, typicalData(id), curatedData(id)]);
+  const [r, rs, cs, gn, w, sd, vb, bk, t, cu, vit] = await Promise.all([getJSON(`data/regions/${id}.json`), regions(), countries(), grapeNames(), wineData(id), sommData(id), vintageBlock(id, { heading: 'h3' }).catch(() => ''), r0 === 'FR' ? banks() : null, typicalData(id), curatedData(id), r0 === 'FR' ? vitaceae() : null]);
+  const vitEntry = vit?.regions?.[id] || null;
   const c = cs.find(x => x.iso === r.country), cl = r.classification, name = nname(r.name), by = new Map(rs.map(x => [x.id, x]));
   const kids = rs.filter(x => x.parent === id), parent = r.parent ? by.get(r.parent) : null;
   const isSub = !!parent, kind = isSub ? 'subregion' : 'region';
@@ -728,9 +746,11 @@ export async function regionSheet(id, meta) {
     ${cuProds?.note ? `<p class="note">${esc(cuProds.note)}</p>` : ''}` : '';
   const expWines = [winesBlock(w, gn, r, t, 'h3'), cuProdHTML].filter(Boolean).join('');
 
+  const vitHTML = vitaceaeBlock(vit, vitEntry);
+  const vitSrc = vitEntry ? [{ url: vitEntry.url, title: `Atlas of wine communes: ${vitEntry.label} (Maps © Vitaceae Observatory, ${vit.licence})`, publisher: 'VITACEAE Observatory (vitaceae.fr)', accessed: vit.accessed, tier: 'reliable' }] : [];
   const allCuSrc = collectSources(cu);
   const expSources = `${allCuSrc.length ? `<details class="fold"><summary>All sources for typical guidance (${allCuSrc.length})</summary>${srcList(allCuSrc)}<p class="note">Checked ${esc(cu.checked)}. Summaries are in our own words; figures marked “our division” or “our weighting” are worked out from the published totals.</p></details>` : ''}
-    ${srcList(r.identity_sources)}${meta ? srcList(meta.sources) : ''}${gapsBlock(r.gaps)}`;
+    ${srcList(r.identity_sources)}${vitSrc.length ? srcList(vitSrc) : ''}${meta ? srcList(meta.sources) : ''}${gapsBlock(r.gaps)}`;
   const begSources = collectSources(r.identity_sources, cu, sd?.source);
 
   const begBody = [
@@ -756,6 +776,7 @@ export async function regionSheet(id, meta) {
     sec('Grapes and planting', expGrapes),
     sec('Legal rules and ageing', expLegal),
     sec('Climate, topography and soil', expCTS),
+    sec('Commune maps (Vitaceae)', vitHTML),
     sec('Wines and producers', expWines),
     sec('Sources', expSources),
   ].join('');
@@ -774,6 +795,7 @@ export async function regionSheet(id, meta) {
     ${loc.boundary_warning ? `<p class="flag expert-only">${esc(loc.boundary_warning)}</p>` : ''}
     <div class="beginner-only">
       ${begBody}
+      ${vitEntry ? `<p class="note">Detailed commune vineyard maps are available under Expert (Maps © <a href="${esc(vitEntry.url)}" target="_blank" rel="noopener">Vitaceae Observatory</a>, <a href="${esc(vit.licence_url)}" rel="license noopener" target="_blank">${esc(vit.licence)}</a>).</p>` : ''}
       <p class="note">Producers, vintages, soil, climate and the legal rules are under Expert (top of this panel).</p>
       <details class="fold"><summary>Sources for this page</summary>${srcList(begSources)}</details>
     </div>
@@ -1032,7 +1054,7 @@ function legendBase(layers, meta, id) {
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v10-74';
+export const APP_VERSION = 'ta-v10-75';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]
@@ -1061,6 +1083,7 @@ export function aboutHTML(themePref = 'system') {
   <li>Growing season in the window view: stage dates from the GFV and GSR grapevine models as given in Parker et al. 2020, “Adaptation to climate change by determining grapevine cultivar differences using temperature-based phenology models”, OENO One 54(4), doi 10.20870/oeno-one.2020.54.4.3861 (model values cited as facts, no text or figures reused), run on the TerraClimate normals above. The vines are an original 3D drawing.</li>
   <li>Vineyard parcels © OpenStreetMap contributors, ODbL 1.0.</li>
   <li>Appellations: European Commission eAmbrosia; EU PDO boundaries from Candiago et al. 2022 (Sci Data, CC0); IPONZ New Zealand GI register and boundary data.</li>
+  <li>Commune maps (Champagne and Burgundy, Expert only): Maps © Vitaceae Observatory (vitaceae.fr), CC BY 4.0 — commune maps of lieux-dits, relief, hillside profiles, geology and natural areas (https://vitaceae.fr/en/observatory/, https://creativecommons.org/licenses/by/4.0/).</li>
   <li>Statistics: OIV (International Organisation of Vine and Wine).</li>
   <li>Typical grapes: California Grape Acreage Report, USDA National Agricultural Statistics Service (public domain); vineyard area by variety, Instituto Nacional de Vitivinicultura, Argentina (CC BY 4.0); AVA county lists from the UC Davis Library AVA project (CC0).</li>
   <li>Signature grapes on country pages: Eurostat, Main vine varieties by age group (vit_t4), vineyard surveys 2015 and 2020 (CC BY 4.0).</li>

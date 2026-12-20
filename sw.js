@@ -1,10 +1,10 @@
 // Terroir Atlas service worker: precache the app shell and the first view; cache viewed regions (tiles, region JSON) on first use.
-const VERSION = 'ta-v10-74';
+const VERSION = 'ta-v10-75';
 // Code is fetched with cache: 'reload' so an update never stores stale files. Data files for the first view are added
 // with the default cache mode, so the copy the page just downloaded is reused from the HTTP cache instead of being
 // downloaded a second time (audit item 12: the first visit no longer downloads ~2 MB twice).
 const SHELL = ['./', 'index.html', 'app/app.css', 'app/main.js', 'app/map.js', 'vendor/maplibre/maplibre-gl.css', 'app/terrain.js', 'app/panel.js', 'app/search.js',
-  'app/util.js', 'app/fx.js', 'app/immersive.js', 'app/light.js', 'app/ambient.js', 'app/season.js', 'app/vines.js', 'vendor/three/lines/LineSegments2.js', 'vendor/three/lines/LineSegmentsGeometry.js', 'vendor/three/lines/LineMaterial.js', 'app/entry.js', 'app/explore.js', 'app/styles.js', 'app/pages.js', 'app/favs.js', 'app/theme.js', 'app/guide.js', 'app/look.js', 'app/look.css', 'app/somm.js', 'app/nav.js', 'data/web/villages.json', 'data/web/planted.json', 'data/web/grape_guides.json', 'app/fonts/cormorant-garamond-500-latin.woff2', 'app/fonts/cormorant-garamond-500i-latin.woff2', 'manifest.webmanifest'];
+  'app/util.js', 'app/fx.js', 'app/immersive.js', 'app/light.js', 'app/ambient.js', 'app/season.js', 'app/vines.js', 'vendor/three/lines/LineSegments2.js', 'vendor/three/lines/LineSegmentsGeometry.js', 'vendor/three/lines/LineMaterial.js', 'app/entry.js', 'app/explore.js', 'app/styles.js', 'app/pages.js', 'app/favs.js', 'app/theme.js', 'app/guide.js', 'app/look.js', 'app/look.css', 'app/somm.js', 'app/nav.js', 'data/web/villages.json', 'data/web/planted.json', 'data/web/grape_guides.json', 'data/web/vitaceae.json', 'app/fonts/cormorant-garamond-500-latin.woff2', 'app/fonts/cormorant-garamond-500i-latin.woff2', 'manifest.webmanifest'];
 // three.js and the icon never change between releases, so they take the HTTP-cache path too.
 const FIRST_VIEW = ['vendor/three/three.app.min.js', 'vendor/three/OrbitControls.js', 'icons/icon-192.png', 'data/web/countries.json', 'data/web/regions.json', 'vendor/maplibre/maplibre-gl.js', 'data/web/countries.geojson', 'data/web/borders/labels.json', 'data/web/banks.json', 'data/web/borders/world.json'];
 // the globe's own picture (Blue Marble, zoom 0-3 of the shipped 0-4, 85 tiles): stored at install, so the globe is whole

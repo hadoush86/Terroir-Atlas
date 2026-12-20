@@ -185,7 +185,7 @@ function stripClass(html, cls) {
 }
 
 const stripTags = s => s.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
-const normH2 = raw => stripTags(raw.replace(/<span\b[^>]*class="typ"[^>]*>[\s\S]*?<\/span>/gi, '')).replace(/\s*\([^)]*\)\s*$/, '').trim();
+const normH2 = raw => stripTags(raw.replace(/<span\b[^>]*class="typ"[^>]*>[\s\S]*?<\/span>/gi, '')).replace(/\s*\(\d+[^)]*\)\s*$/, '').trim();
 
 function checkRendered(label, html, expectedKind) {
   const kind = html.match(/data-page-kind="([^"]+)"/)?.[1];
@@ -257,6 +257,7 @@ const sampleRegions = [
   ...curatedIds,
   'au-barossa', 'za-stellenbosch', 'ca-okanagan-valley', 'br-vale-dos-vinhedos',
   'fr-pauillac', 'fr-ajaccio', 'fr-aloxe-corton-premier-cru-clos-du-chapitre',
+  'fr-gevrey-chambertin', 'fr-vosne-romanee', 'fr-meursault', 'fr-puligny-montrachet', 'fr-chablis', 'fr-bourgogne-chitry', 'fr-rose-des-riceys',
   'it-brunello-di-montalcino', 'es-ribera-del-duero', 'de-rheingau', 'pt-acores',
   'gb-english-regional', 'ge-akhmeta', 'cn-helanshan-dong-lu-pu-tao-jiu', 'br-altos-montes',
   'us-sonoma-county', 'us-adelaida-district', 'us-alexander-valley',
@@ -375,6 +376,28 @@ for (const f of fs.readdirSync(path.join(ROOT, 'data/grapes')).sort()) {
 }
 const mainJs = fs.readFileSync(path.join(ROOT, 'app/main.js'), 'utf8');
 if (!mainJs.includes('grapeMapBox')) hits.push('app/main.js: grape route must call grapeMapBox');
+
+// 7. Vitaceae Observatory commune maps gate (Expert-only, CC BY 4.0, <=3 pilot embeds, no prices)
+const vitDoc = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/web/vitaceae.json'), 'utf8'));
+const vitPilots = Object.entries(vitDoc.regions || {}).filter(([, v]) => v.pilot);
+if (vitPilots.length > 3) hits.push(`data/web/vitaceae.json: expected <=3 pilot embeds, got ${vitPilots.length}`);
+for (const [rid, entry] of Object.entries(vitDoc.regions || {})) {
+  if (!regById.has(rid)) hits.push(`data/web/vitaceae.json: unknown region id "${rid}"`);
+  if (!/^https:\/\/vitaceae\.fr\/en\/observatory\/atlas\//.test(entry.url || '')) hits.push(`data/web/vitaceae.json › ${rid}: invalid atlas url "${entry.url}"`);
+  for (const c of (entry.communes || [])) {
+    if (!/^https:\/\/vitaceae\.fr\/en\/observatory\/atlas\//.test(c.url || '')) hits.push(`data/web/vitaceae.json › ${rid}.communes: invalid url "${c.url}"`);
+  }
+}
+for (const rid of ['fr-champagne', 'fr-bourgogne', 'fr-gevrey-chambertin', 'fr-vosne-romanee', 'fr-meursault', 'fr-puligny-montrachet', 'fr-chablis']) {
+  const html = await Panel.regionSheet(rid, null);
+  const exp = stripClass(html, 'beginner-only');
+  const beg = stripClass(html, 'expert-only');
+  for (const req of ['<h2>Commune maps (Vitaceae)</h2>', 'Maps © ', 'Vitaceae Observatory', 'CC BY 4.0', 'https://creativecommons.org/licenses/by/4.0/', 'lieux-dits', 'relief', 'hillside profile', 'geology', 'natural areas']) {
+    if (!exp.includes(req)) hits.push(`vitaceae:${rid} (expert): missing "${req}"`);
+  }
+  if (beg.includes('<h2>Commune maps (Vitaceae)</h2>')) hits.push(`vitaceae:${rid} (beginner): heading leaked into Beginner`);
+  if (/<img[^>]+vitaceae\.fr/i.test(beg)) hits.push(`vitaceae:${rid} (beginner): map image leaked into Beginner`);
+}
 
 if (hits.length) {
   console.error(`Content gate: ${hits.length} item(s) must not be published:\n` + hits.slice(0, 60).join('\n'));
