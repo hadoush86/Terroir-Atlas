@@ -44,7 +44,7 @@ function share(g) {
 
 function wineTitle(w) {
   const bits = [w.colour && COLOUR[w.colour], w.kind && KIND[w.kind]].filter(Boolean).join(', ');
-  return `${esc(w.name || w.name_en || 'Wine')}${bits ? ` <span class="src">${esc(bits)}</span>` : ''}`;
+  return `${esc(w.name || w.name_en || 'Wine')}${bits ? ` · <span class="src">${esc(bits)}</span>` : ''}`;
 }
 
 function tastingHTML(s, lang, H = 'h3') {

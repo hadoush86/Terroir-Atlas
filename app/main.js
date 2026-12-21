@@ -40,6 +40,15 @@ const isExpert = () => app.classList.contains('mode-expert');
 
 // ---------------------------------------------------------------- renderer, camera, controls
 let renderer, camera, controls, canvasRO = null;
+const hasWebGL = (() => {
+  try {
+    const cv = document.createElement('canvas');
+    const gl = cv.getContext('webgl2') || cv.getContext('webgl');
+    if (!gl) return false;
+    gl.getExtension('WEBGL_lose_context')?.loseContext();
+    return true;
+  } catch { return false; }
+})();
 const tiles = new TileLRU(3);
 let maxPR = Math.min(devicePixelRatio || 1, 2), pr = maxPR;
 
@@ -199,18 +208,40 @@ async function retryWebGL() {
   }
 }
 
+function releaseGL() {
+  state.disposingGL = true;
+  try { controls?.dispose(); } catch {}
+  controls = null;
+  try { tiles.dropGPU(); } catch {}
+  let gl = null;
+  try { gl = renderer?.getContext?.(); } catch {}
+  try { renderer?.dispose(); } catch {}
+  try { gl?.getExtension?.('WEBGL_lose_context')?.loseContext(); } catch {}
+  renderer = null;
+  if (canvas?.parentNode) {
+    const fresh = canvas.cloneNode(false);
+    canvas.replaceWith(fresh);
+    canvas = fresh;
+    canvasRO?.disconnect();
+    canvasRO = new ResizeObserver(resize);
+    canvasRO.observe(canvas);
+    bindCanvasEvents(canvas);
+  }
+  state.contextLost = false;
+  state.disposingGL = false;
+}
+
 function bindContextEvents(cv) {
   cv.addEventListener('webglcontextlost', e => {
     e.preventDefault();
+    if (state.disposingGL || !state.study) return;
     stopVinePlay();
     state.paused = true;
     state.contextLost = true;
     try { tiles.dropGPU(); } catch {}
-    if (state.study) showGLFallback('Graphics context lost on this device. Tap Retry 3D view to restore the vineyard, or go Back to region.');
-    else statusEl.textContent = 'Graphics paused (GPU context lost). Restoring…';
+    showGLFallback('Graphics context lost on this device. Tap Retry 3D view to restore the vineyard, or go Back to region.');
   });
   cv.addEventListener('webglcontextrestored', async () => {
-    statusEl.textContent = '';
     state.contextLost = false;
     state.paused = document.hidden;
     hideGLFallback();
@@ -219,9 +250,6 @@ function bindContextEvents(cv) {
       disposeVine();
       state.study = false;
       await enterStudy(kind, { day, colour: col });
-    } else {
-      await initGlobe();
-      route();
     }
   });
 }
@@ -366,7 +394,6 @@ function mapPadding() {
 }
 let mapOK = false;
 async function initGlobe() {
-  if (!renderer) { makeRenderer(); setupControls(); }
   if (mapOK) return;
   statusEl.textContent = 'Loading map…';
   await M.init($('#map'), { dark: isDark(), center: intro ? [-48, 18] : [12, 38], zoom: intro ? 0.9 : 1.9, padding: mapPadding,
@@ -382,7 +409,7 @@ async function initGlobe() {
 
 async function showGlobe() {
   endProfile();
-  Win.setRegion(null); exitStudy();
+  Win.setRegion(null); await exitStudy();
   state.level = 'globe'; state.country = null; state.region = null; dropTerrain();
   app.className = app.className.replace(/level-\w+/, 'level-globe');
   M.select({});
@@ -415,7 +442,7 @@ async function wineBox(iso) {
 async function showCountry(iso) {
   const cname = (await getJSON('data/web/countries.json')).find(c => c.iso === iso)?.name;
   if (!cname) return notFound(`No wine country with the code “${iso}”`);
-  Win.setRegion(null); exitStudy();
+  Win.setRegion(null); await exitStudy();
   endProfile();
   state.level = 'country'; state.country = iso; state.region = null; dropTerrain();
   app.className = app.className.replace(/level-\w+/, 'level-country');
@@ -462,7 +489,7 @@ const KNOWN_PAGES = new Set(['#/', '#', '', '#/help', '#/fav', '#/fam', '#/f', '
 async function countryName(iso) { return (await getJSON('data/web/countries.json')).find(c => c.iso === iso)?.name || iso; }
 async function showRegion(id) {
   endProfile();
-  Win.setRegion(null); exitStudy();
+  Win.setRegion(null); await exitStudy();
   const regs = await getJSON('data/web/regions.json');
   const r = regs.find(x => x.id === id);
   if (!r) return notFound(`No wine area called “${id}”`);
@@ -478,8 +505,8 @@ async function showRegion(id) {
   // Expert-only 3D study (available on ALL regions) & Window view (requires terrain tile)
   resetLayers();
   state.hasTile = !!r.tile;
-  const st = $('#btn-study'); st.hidden = !renderer || !isExpert(); st.textContent = '3D study'; st.removeAttribute('aria-pressed');
-  $('#btn-window').hidden = !r.tile || !renderer || !isExpert();
+  const st = $('#btn-study'); st.hidden = !hasWebGL || !isExpert(); st.textContent = '3D study'; st.removeAttribute('aria-pressed');
+  $('#btn-window').hidden = !r.tile || !hasWebGL || !isExpert();
   $('#legend').hidden = true; clearLabels();
   const meta = r.tile ? getJSON((await tileBase(r.tile)) + 'meta.json').catch(() => null) : Promise.resolve(null);
   const flight = r.xy || r.bbox ? M.toRegion(r) : wineBox(r.c).then(b => b && M.toCountry(b));
@@ -657,19 +684,46 @@ function vineCameraPose(preset, w, h, baseGroundY = 0, slopeDeg = 0) {
   const narrowMid = midAspect && w < 720;
   const shortLandscape = h <= 500 && aspect > 1.3;
   const steep = preset === 'row' && slopeDeg >= 8;
-  const fov = preset === 'closeup'
-    ? (phonePortrait ? 44 : 36)
-    : (phonePortrait ? 46 : narrowMid ? 42 : midAspect ? 39 : shortLandscape ? 39 : 36);
-  const toTgt = preset === 'closeup'
-    ? new THREE.Vector3(0, baseGroundY + 0.88, 0.03)
-    : new THREE.Vector3(0.05, baseGroundY + (phonePortrait ? 0.72 : narrowMid ? 0.78 : shortLandscape ? 0.78 : 0.86), steep ? -0.55 : -0.15);
-  const toPos = preset === 'closeup'
-    ? new THREE.Vector3(-0.28, baseGroundY + 1.02, phonePortrait ? 1.52 : 1.28)
-    : new THREE.Vector3(
-        (phonePortrait ? -1.25 : midAspect ? -1.95 : -2.15) - (steep ? 0.45 : 0),
-        baseGroundY + (phonePortrait ? 1.48 : shortLandscape ? 1.24 : 1.36) + (steep ? 0.24 : 0),
-        (phonePortrait ? 5.35 : narrowMid ? 4.85 : midAspect ? 4.20 : shortLandscape ? 5.15 : 4.20) + (steep ? 0.35 : 0)
-      );
+  if (preset === 'closeup') {
+    return {
+      fov: phonePortrait ? 44 : 36,
+      toPos: new THREE.Vector3(-0.28, baseGroundY + 1.02, phonePortrait ? 1.52 : 1.28),
+      toTgt: new THREE.Vector3(0, baseGroundY + 0.88, 0.03),
+    };
+  }
+  if (steep) {
+    const fov = phonePortrait ? 50 : narrowMid ? 46 : midAspect ? 44 : shortLandscape ? 48 : 44;
+    const toPos = phonePortrait
+      ? new THREE.Vector3(-0.75, baseGroundY + 1.40, 5.60)
+      : midAspect
+        ? new THREE.Vector3(-1.00, baseGroundY + 1.32, 5.30)
+        : shortLandscape
+          ? new THREE.Vector3(-1.10, baseGroundY + 1.25, 6.40)
+          : new THREE.Vector3(-1.15, baseGroundY + 1.28, 5.80);
+    const toTgt = phonePortrait
+      ? new THREE.Vector3(0.10, baseGroundY + 0.78, -1.20)
+      : midAspect
+        ? new THREE.Vector3(0.15, baseGroundY + 0.78, -1.40)
+        : shortLandscape
+          ? new THREE.Vector3(0.20, baseGroundY + 0.76, -1.40)
+          : new THREE.Vector3(0.20, baseGroundY + 0.80, -1.50);
+    return { fov, toPos, toTgt };
+  }
+  const fov = phonePortrait ? 47 : narrowMid ? 43 : midAspect ? 40 : shortLandscape ? 44 : 40;
+  const toPos = phonePortrait
+    ? new THREE.Vector3(-0.60, baseGroundY + 1.34, 4.90)
+    : midAspect
+      ? new THREE.Vector3(-0.80, baseGroundY + 1.28, 4.35)
+      : shortLandscape
+        ? new THREE.Vector3(-0.90, baseGroundY + 1.20, 5.25)
+        : new THREE.Vector3(-0.90, baseGroundY + 1.24, 4.65);
+  const toTgt = phonePortrait
+    ? new THREE.Vector3(0, baseGroundY + 0.80, -0.40)
+    : midAspect
+      ? new THREE.Vector3(0, baseGroundY + 0.82, -0.45)
+      : shortLandscape
+        ? new THREE.Vector3(0, baseGroundY + 0.80, -0.45)
+        : new THREE.Vector3(0, baseGroundY + 0.82, -0.45);
   return { fov, toPos, toTgt };
 }
 
@@ -739,7 +793,7 @@ function populateVineUI(cfg) {
   ui.ticks.innerHTML = marks.map(([lbl, d, isMod]) => {
     altTier = (d - prevD < 56) ? !altTier : false;
     prevD = d;
-    return `<button type="button" class="v-tick${altTier ? ' lo' : ''}" style="left:${(d / 364) * 100}%" data-jump-day="${d}" title="${esc(lbl)}: ${esc(Season.label(d, m))} (${isMod ? 'modelled' : 'illustrative'})"><i></i><span>${esc(lbl)}</span></button>`;
+    return `<button type="button" class="v-tick${altTier ? ' lo' : ''}" style="left:${Math.min(93, Math.max(7, (d / 364) * 100))}%" data-jump-day="${d}" title="${esc(lbl)}: ${esc(Season.label(d, m))} (${isMod ? 'modelled' : 'illustrative'})"><i></i><span>${esc(lbl)}</span></button>`;
   }).join('');
   ui.ticks.querySelectorAll('.v-tick').forEach(b => {
     b.addEventListener('click', () => {
@@ -832,6 +886,23 @@ function disposeVine() {
  *  Regions with a DEM tile also offer secondary 'terrain' layers view. */
 async function enterStudy(kind = 'vineyard', opts = {}) {
   if (!isExpert() || !state.region) return false;
+  if (!hasWebGL) {
+    showGLFallback('3D graphics are currently unavailable on this device. Tap Back to region to return to the map.');
+    return false;
+  }
+  const glNow = renderer?.getContext?.();
+  if (!renderer || glNow?.isContextLost?.()) {
+    try {
+      state.contextLost = false;
+      state.paused = document.hidden;
+      makeRenderer();
+      setupControls();
+    } catch (e) {
+      console.warn('Lazy WebGL renderer init failed', e);
+      showGLFallback('3D graphics are currently unavailable. Tap Retry 3D view or go Back to region.');
+      return false;
+    }
+  }
   if (!renderer || state.contextLost) {
     showGLFallback('3D graphics are currently unavailable. Tap Retry 3D view or go Back to region.');
     return false;
@@ -933,30 +1004,33 @@ async function enterStudy(kind = 'vineyard', opts = {}) {
   return true;
 }
 
-function exitStudy() {
+async function exitStudy() {
   hideGLFallback();
   const wasStudy = state.study || document.body.classList.contains('vine-study');
   stopVinePlay();
   disposeVine();
-  if (renderer) renderer.setPixelRatio(pr);
   if (vUI) vUI.root.hidden = true;
-  document.body.classList.remove('vine-study');
-  if (!wasStudy) return;
+  if (!wasStudy) {
+    document.body.classList.remove('vine-study');
+    return;
+  }
   try { endProfile(); } catch {}
   try { Win.setRegion(null); } catch {}
-  state.study = false; state.studyKind = null; state.vineCfg = null;
   dropTerrain(); clearLabels();
-  app.classList.remove('study');
+  releaseGL();
+  state.study = false; state.studyKind = null; state.vineCfg = null;
   const vt = $('#btn-vine-tab'); if (vt) vt.hidden = true;
   const tb = $('#toolbar'); tb.classList.add('map'); tb.classList.remove('flat');
   const st = $('#btn-study');
-  if (st) { st.removeAttribute('aria-pressed'); st.textContent = '3D study'; st.hidden = !renderer || !isExpert() || state.level !== 'region'; }
+  if (st) { st.removeAttribute('aria-pressed'); st.textContent = '3D study'; st.hidden = !hasWebGL || !isExpert() || state.level !== 'region'; }
   Object.assign(state.layers, LAYERS0);
   document.querySelectorAll('[data-layer]').forEach(x => x.setAttribute('aria-pressed', String(!!state.layers[x.dataset.layer])));
   $('#legend').hidden = true;
   if (camera) camera.clearViewOffset();
   const mv = state.mapView; state.mapView = null;
-  M.ensureAlive(mv).catch(() => {});
+  await M.ensureAlive(mv).catch(() => {});
+  app.classList.remove('study');
+  document.body.classList.remove('vine-study');
 }
 $('#btn-study').addEventListener('click', () => { state.study ? exitStudy() : enterStudy('vineyard'); });
 
@@ -1281,8 +1355,8 @@ function setMode(m) {
     if (state.study) exitStudy();
   }
   if (state.level === 'region') {
-    const st = $('#btn-study'); if (st) st.hidden = !renderer || !expert;
-    const wb = $('#btn-window'); if (wb) wb.hidden = !state.hasTile || !renderer || !expert;
+    const st = $('#btn-study'); if (st) st.hidden = !hasWebGL || !expert;
+    const wb = $('#btn-window'); if (wb) wb.hidden = !state.hasTile || !hasWebGL || !expert;
   }
   document.querySelectorAll('#mode [data-mode]').forEach(x => x.setAttribute('aria-checked', String(x.dataset.mode === m)));
   try { localStorage.setItem('ta-mode', m); } catch {}
@@ -1449,7 +1523,7 @@ function profilePick(ndc) {
 /** Expert: the border switch, also in the panel where it is easy to find (review: the map button alone was missed). */
 function subRow() {
   const on = !!M.subBorders?.();
-  return `<div class="expert-only sub-row"><span>Map borders</span><span class="sub-acts"><button class="chip sm" type="button" data-subtoggle aria-pressed="${on}">${on ? '✓ Borders shown' : 'Show borders'}</button>${renderer ? ' <button class="chip sm study-open" type="button" data-open-study>3D study</button>' : ''}</span></div>
+  return `<div class="expert-only sub-row"><span>Map borders</span><span class="sub-acts"><button class="chip sm" type="button" data-subtoggle aria-pressed="${on}">${on ? '✓ Borders shown' : 'Show borders'}</button>${hasWebGL ? ' <button class="chip sm study-open" type="button" data-open-study>3D study</button>' : ''}</span></div>
     <p class="expert-only sub-key" ${on ? '' : 'hidden'}><span><i class="lg-o"></i>Legal map</span><span><i class="lg-m"></i>From listed villages</span><span><i class="lg-a"></i>Estimated</span></p>`;
 }
 function setSub(on) {
@@ -1578,6 +1652,7 @@ let routeSeq = 0;
 async function route() {
   const h = location.hash || '#/', seq = ++routeSeq;
   stampHistory(); clearStatus(); cancelEntry();
+  if (state.study) await exitStudy();
   clearSearch(); setPins([]); // nothing from the last page (a typed query, its pins) is carried to the next
   if (h !== '#/' && h !== '#') intro = false;
   const [, kind, id] = h.match(/^#\/(c|r|g)\/(.+)$/) || [];
@@ -1740,7 +1815,7 @@ $('#map').addEventListener('keydown', e => {
     statusEl.textContent = 'This device cannot show the map. Country and region pages still work.';
     setTimeout(() => { if (!statusEl.classList.contains('err')) statusEl.textContent = ''; }, 6000);
   }
-  if (renderer) Win.init({ renderer: () => renderer, camera, controls: () => controls, canvas, fly: (p, t, ms) => fly(p, t, ms, true),
+  if (hasWebGL) Win.init({ renderer: () => renderer, camera, controls: () => controls, canvas, fly: (p, t, ms) => fly(p, t, ms, true),
     onChange: () => { frameVisible(); requestRender(); },
     onEnter: () => { if (state.tile) { state.tile.compose({ natural: true }); requestRender(); } },
     onExit: () => resetLayers(),

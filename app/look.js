@@ -156,6 +156,7 @@ function measure() {
   const b = hero.offsetTop + hero.offsetHeight + 14;
   root.style.setProperty('--hero-b', `${Math.round(b)}px`);
 }
+if (typeof ResizeObserver !== 'undefined') new ResizeObserver(() => { measure(); placeDock(); }).observe(hero);
 
 $('#toolbar').classList.add('gl');
 // ---------------------------------------------------------------- one glass tool rail
@@ -189,7 +190,7 @@ function item(o) {
   const fb = o.fb && o.fb !== src ? ` data-fb="${esc(o.fb)}"` : '';
   // a landmark photo says which landmark it is in text too (it used to be in the hover tooltip only)
   const alt = o.title && o.title !== o.label ? `Photo: ${o.title.split(': ').slice(1).join(': ')}` : '';
-  const img = src ? `<img src="${src}"${fb} alt="${esc(alt)}" loading="lazy" decoding="async">` : `<i class="ph" aria-hidden="true">${esc((o.label || '?').trim()[0] || '?')}</i>`;
+  const img = src ? `<img src="${src}"${fb} alt="${esc(alt)}" loading="eager" decoding="async">` : `<i class="ph" aria-hidden="true">${esc((o.label || '?').trim()[0] || '?')}</i>`;
   return `<a href="${o.href}"${o.cur ? ' aria-current="page"' : ''} class="${o.ov ? 'ov' : ''}" title="${esc(o.title || o.label)}">${img}<span>${esc(o.label)}</span>${o.n ? `<span class="sr-only">, ${o.n} area${o.n === 1 ? '' : 's'}</span>` : ''}</a>`;
 }
 const regItem = (r, cur) => item({ href: `#/r/${r.id}`, src: pic(r), fb: cImg(r.c), label: nameOf(r), cur, n: kidsN(r) || 0, ov: kidsN(r) > 0, title: `${nameOf(r)}, ${lvlName(r.lvl, r.c)}` });

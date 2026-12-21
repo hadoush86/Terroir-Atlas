@@ -407,7 +407,7 @@ let hoverId = '';
 const frames = new Map();
 let labelsP = null;
 
-let containerEl = null, initOpts = null, mapContextLost = false;
+let containerEl = null, initOpts = null, mapContextLost = false, reviveP = null;
 export function init(el, opts) {
   containerEl = el; initOpts = opts; mapContextLost = false;
   onPick = opts.onPick || onPick; padRaw = opts.padding || padRaw;
@@ -420,7 +420,7 @@ export function init(el, opts) {
   });
   const mcv = map.getCanvas?.();
   if (mcv) {
-    mcv.addEventListener('webglcontextlost', () => { mapContextLost = true; });
+    mcv.addEventListener('webglcontextlost', e => { e.preventDefault(); mapContextLost = true; });
     mcv.addEventListener('webglcontextrestored', () => { mapContextLost = false; map?.triggerRepaint?.(); });
   }
   map.touchZoomRotate.enableRotation();
@@ -572,6 +572,13 @@ export async function saveArea(bbox, onStep = () => {}, cap = 160) {
 
 export function select({ id = null, kids = [], country = null, labelAll = null } = {}) {
   sel = { id, kids, country, labelAll };
+  if (reviveP) {
+    reviveP.then(() => {
+      drawMarks();
+      if (map) (map.getLayer('area-sel') ? applySelection() : map.once('style.load', applySelection));
+    }).catch(() => {});
+    return;
+  }
   drawMarks();
   if (map) (map.getLayer('area-sel') ? applySelection() : map.once('style.load', applySelection));
 }
@@ -641,7 +648,8 @@ function keepPin() {
 }
 
 /** The whole wine world, over Europe and the Mediterranean (the opening view sweeps in from the Atlantic). */
-export function toWorld(intro) {
+export async function toWorld(intro) {
+  if (reviveP) await reviveP;
   if (!map) return Promise.resolve();
   if (intro && motion()) map.jumpTo({ center: [-48, 18], zoom: 0.9, pitch: 0, bearing: 0 });
   syncPad(true);
@@ -664,10 +672,14 @@ function fit(bbox, { pitch = 0, bearing = 0, maxZoom = 12 } = {}) {
   return go({ ...cam, pitch, bearing });
 }
 
-export const toCountry = bbox => fit(bbox, { maxZoom: 7.5 });
+export async function toCountry(bbox) {
+  if (reviveP) await reviveP;
+  return fit(bbox, { maxZoom: 7.5 });
+}
 
 /** An area: framed and tilted to show its relief, from the equator side as a grower would see the slopes. */
 export async function toRegion(r) {
+  if (reviveP) await reviveP;
   if (labelsP) await Promise.race([labelsP, new Promise(res => setTimeout(res, 1500))]);
   const b = frames.get(r.id) || r.bbox || (r.xy && [r.xy[0] - 0.08, r.xy[1] - 0.06, r.xy[0] + 0.08, r.xy[1] + 0.06]);
   if (!b) return Promise.resolve();
@@ -687,18 +699,29 @@ export function resize() {
   syncPad();
 }
 export async function ensureAlive(restoreViewObj) {
+  if (reviveP) {
+    await reviveP;
+    if (map && restoreViewObj) restoreView(restoreViewObj);
+    if (map) { resize(); map.triggerRepaint?.(); }
+    return true;
+  }
   const cv = map?.getCanvas?.();
   let gl = null;
   try { gl = cv && (cv.getContext('webgl2') || cv.getContext('webgl')); } catch {}
   const dead = !map || mapContextLost || !!gl?.isContextLost?.();
   if (dead && containerEl && initOpts) {
     const prevSel = { ...sel };
-    try { map?.remove(); } catch {}
-    map = null; mapContextLost = false;
-    await init(containerEl, initOpts);
-    select(prevSel);
-    if (restoreViewObj) restoreView(restoreViewObj);
-    return true;
+    reviveP = (async () => {
+      try { map?.remove(); } catch {}
+      map = null; mapContextLost = false;
+      await init(containerEl, initOpts);
+      select(prevSel);
+      if (restoreViewObj) restoreView(restoreViewObj);
+      resize();
+      map?.triggerRepaint?.();
+      return true;
+    })().finally(() => { reviveP = null; });
+    return reviveP;
   }
   if (map) {
     resize();

@@ -197,10 +197,20 @@ G = {
     },
     # ---- Batch 4, Chunk 1: Spain (2026-12-20) ----
     'monastrell': {
+        'also_called': 'Mourvèdre (France), Mataro (Australia, California)',
         'say': {'text': 'Monastrell (FR Mourvèdre)', 'ipa': '/muʁ.vɛdʁ/ (French Mourvèdre)', 'easy': 'moh-nah-STREHL (Fr. moor-VEH-druh)', 'src': [{'url': 'https://fr.wiktionary.org/wiki/mourv%C3%A8dre', 'title': '“mourvèdre”, pronunciation', 'publisher': 'Wiktionary (CC BY-SA 4.0)', 'accessed': '2026-12-20', 'tier': 'reliable'}]},
         'taste': {'text': 'Deep-coloured, warm and complex reds with powerful tannins, aromatic intensity, medium acidity and a silky mouth-feel; jammy red and dark berries (blackberry, cherry, plum), Mediterranean herbs, flowers, earthy cocoa notes and spice. Also produces fruity, full-bodied rosés and dense, dried-fruit sweet wines (DO Jumilla; ICEX).', 'src': [
             {'url': 'https://jumilla.wine/en/our-grape-varieties/', 'title': 'Jumilla Grape Varieties: Monastrell (Mourvèdre) and More', 'publisher': 'Consejo Regulador DOP Jumilla (jumilla.wine)', 'accessed': '2026-12-20', 'tier': 'official'},
             {'url': 'https://www.foodswinesfromspain.com/en/wine/articles/2026/july/monastrell-is-having-a-moment', 'title': 'Monastrell Is Having a Moment', 'publisher': 'Foods and Wines from Spain (ICEX)', 'accessed': '2026-12-20', 'tier': 'official'},
+        ]},
+        'serving': {'text': 'General guide by style: 16–17 °C for Monastrell reds in a wide-bowled stemmed glass (above 18 °C alcohol can taste hot); serve Monastrell rosés chilled at 10–12 °C. No variety-specific serving temperature is published on DOP Jumilla’s grape page.', 'src': [
+            {'url': 'https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-temperature/serving-temperature-revealing-aromas,3465,17603.html', 'title': 'Serving temperature, revealing aromas (general guide by wine type)', 'publisher': 'BIVB, bourgogne-wines.com', 'accessed': '2026-12-16', 'tier': 'official'},
+            {'url': 'https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-kind-of-glass/choosing-the-right-wine-glass-for-an-intense-tasting-experience,3464,17602.html', 'title': 'Choosing the right wine glass (general guide)', 'publisher': 'BIVB, bourgogne-wines.com', 'accessed': '2026-12-16', 'tier': 'official'},
+            {'url': 'https://jumilla.wine/en/our-grape-varieties/', 'title': 'Jumilla Grape Varieties: Monastrell (Mourvèdre) and More', 'publisher': 'Consejo Regulador DOP Jumilla (jumilla.wine)', 'accessed': '2026-12-20', 'tier': 'official'},
+        ]},
+        'food': {'text': 'Monastrell reds pair with lamb, game (feather and fur), stews, roasted root vegetables, black olives and charcoal-grilled meats; Monastrell rosés pair with rice dishes (paella) and marinated fish; sweet Monastrell Dulce pairs with dark chocolate and Murcian red-wine-soaked goat cheese (DOP Jumilla).', 'src': [
+            {'url': 'https://jumilla.wine/en/blog/a-food-lovers-guide-to-jumilla-with-wine-pairings/', 'title': 'A Food Lover’s Guide to Jumilla (with Wine Pairings)', 'publisher': 'Consejo Regulador DOP Jumilla (jumilla.wine)', 'accessed': '2026-12-20', 'tier': 'official'},
+            {'url': 'https://jumilla.wine/en/wine-tourism-and-fine-dining/', 'title': 'Wine Tourism in Jumilla: Visits, Food and Fine Dining', 'publisher': 'Consejo Regulador DOP Jumilla (jumilla.wine)', 'accessed': '2026-12-20', 'tier': 'official'},
         ]},
         'history': {'text': 'Ancestral Spanish red grape cultivated along Spain’s Mediterranean coast since around 500 BC (ICEX); known as Mourvèdre in France and Mataro in Australia and California. Today Spain’s fourth most important red variety, anchoring Jumilla (~70 % of vineyards), Yecla (80 %), Bullas (70 %), Alicante (60 %) and Almansa (~10 %). Many southeastern Spanish vineyards still survive ungrafted (“pie franco”) on sandy/limestone soils that resisted phylloxera (ICEX; DOP Jumilla).', 'src': [
             {'url': 'https://www.foodswinesfromspain.com/en/wine/articles/2026/july/monastrell-is-having-a-moment', 'title': 'Monastrell Is Having a Moment', 'publisher': 'Foods and Wines from Spain (ICEX)', 'accessed': '2026-12-20', 'tier': 'official'},
@@ -212,6 +222,9 @@ G = {
         ]},
         'try': [
             {'id': 'es-jumilla', 'why': 'DOP Jumilla (~70 % Monastrell, stony limestone soils)', 'src': [{'url': 'https://jumilla.wine/en/our-grape-varieties/', 'title': 'Jumilla Grape Varieties: Monastrell (Mourvèdre) and More', 'publisher': 'Consejo Regulador DOP Jumilla (jumilla.wine)', 'accessed': '2026-12-20', 'tier': 'official'}]},
+            {'id': 'es-yecla', 'why': 'DO Yecla (~80 % Monastrell, ICEX)', 'src': [{'url': 'https://www.foodswinesfromspain.com/en/wine/articles/2026/july/monastrell-is-having-a-moment', 'title': 'Monastrell Is Having a Moment', 'publisher': 'Foods and Wines from Spain (ICEX)', 'accessed': '2026-12-20', 'tier': 'official'}]},
+            {'id': 'es-bullas', 'why': 'DO Bullas (~70 % Monastrell, ICEX)', 'src': [{'url': 'https://www.foodswinesfromspain.com/en/wine/articles/2026/july/monastrell-is-having-a-moment', 'title': 'Monastrell Is Having a Moment', 'publisher': 'Foods and Wines from Spain (ICEX)', 'accessed': '2026-12-20', 'tier': 'official'}]},
+            {'id': 'es-alicante', 'why': 'DO Alicante (~60 % Monastrell, ICEX)', 'src': [{'url': 'https://www.foodswinesfromspain.com/en/wine/articles/2026/july/monastrell-is-having-a-moment', 'title': 'Monastrell Is Having a Moment', 'publisher': 'Foods and Wines from Spain (ICEX)', 'accessed': '2026-12-20', 'tier': 'official'}]},
         ],
     },
     'palomino-fino': {
@@ -247,6 +260,11 @@ G = {
         'taste': {'text': 'Deep, dark reds combining bright acidity, exotic wildflower aromatics, red, black and blue fruits and soft, round tannins at moderate alcohol. Old-vine steep slate-slope bottles add supple texture, restraint and mineral freshness (CRDO Ribeira Sacra).', 'src': [
             {'url': 'https://ribeirasacra.org/info.php?idioma=en&id=153&sec=9', 'title': 'A love affair with Mencía wines', 'publisher': 'Consejo Regulador DO Ribeira Sacra', 'accessed': '2026-12-20', 'tier': 'official'},
         ]},
+        'serving': {'text': 'Young, unoaked DO Bierzo Mencía benefits from about 30 minutes in the fridge to serve slightly chilled around 14 °C; fuller oak-aged Mencía follows the general red-wine guide of 16–17 °C in a wide-bowled stemmed glass (ICEX; BIVB).', 'src': [
+            {'url': 'https://www.foodswinesfromspain.com/en/wine/news/2026/September/popular-chilled-spanish-red-wines-to-try', 'title': 'Popular Chilled Spanish Red Wines to Try', 'publisher': 'Foods and Wines from Spain (ICEX)', 'accessed': '2026-12-20', 'tier': 'official'},
+            {'url': 'https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-temperature/serving-temperature-revealing-aromas,3465,17603.html', 'title': 'Serving temperature, revealing aromas (general guide by wine type)', 'publisher': 'BIVB, bourgogne-wines.com', 'accessed': '2026-12-16', 'tier': 'official'},
+            {'url': 'https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-kind-of-glass/choosing-the-right-wine-glass-for-an-intense-tasting-experience,3464,17602.html', 'title': 'Choosing the right wine glass (general guide)', 'publisher': 'BIVB, bourgogne-wines.com', 'accessed': '2026-12-16', 'tier': 'official'},
+        ]},
         'history': {'text': 'Native black variety of northwestern Spain and northern Portugal (known as Jaen in Portugal; DNA parentage confirmed by VIVC as Alfrocheiro × Patorra, disproving the old myth that it is Cabernet Franc). Main red variety of DO Bierzo (70.5 % of vineyard grapes) and Galicia’s steep Ribeira Sacra, Valdeorras, Monterrei and Ribeiro appellations, long planted on slate and schist slopes along the Sil river valley.', 'src': [
             {'url': 'https://www.crdobierzo.es/es/denominacion-de-origen/variedades-de-uva/', 'title': 'Variedades de uva (DO Bierzo)', 'publisher': 'Consejo Regulador DO Bierzo', 'accessed': '2026-12-20', 'tier': 'official'},
             {'url': 'https://ribeirasacra.org/info.php?idioma=en&id=153&sec=9', 'title': 'A love affair with Mencía wines', 'publisher': 'Consejo Regulador DO Ribeira Sacra', 'accessed': '2026-12-20', 'tier': 'official'},
@@ -266,6 +284,7 @@ G = {
     },
     # ---- Batch 4, Chunk 2: Spain (2026-12-20) ----
     'alvarinho': {
+        'also_called': 'Alvarinho (Portugal), Albariño (Spain)',
         'say': {'text': 'Albariño (PT Alvarinho)', 'na': 'No Wiktionary IPA entry was loaded for Albariño / Alvarinho.', 'src': [{'url': 'https://en.wiktionary.org/wiki/Albari%C3%B1o', 'title': '“Albariño”, entry', 'publisher': 'Wiktionary (CC BY-SA 4.0)', 'accessed': '2026-12-20', 'tier': 'reliable'}]},
         'taste': {'text': 'Fragrant, fresh, delicate white wines marked by high natural acidity, intense fruity and floral aromatics, balanced structure and vibrant Atlantic character—made unoaked, on lees, in granite/concrete or in barrel (CRDO Rías Baixas).', 'src': [
             {'url': 'https://doriasbaixas.com/en/rias-baixas-grape-varieties/', 'title': 'Rías Baixas grape varieties', 'publisher': 'Consejo Regulador DO Rías Baixas', 'accessed': '2026-12-20', 'tier': 'official'},
@@ -320,6 +339,14 @@ G = {
         'taste': {'text': 'Straw-yellow, perfumed, full-bodied white wines with apple, fruit and mineral notes, good palate structure and strong potential for slow evolution and barrel ageing (CRDO Rías Baixas; CRDO Valdeorras).', 'src': [
             {'url': 'https://doriasbaixas.com/en/rias-baixas-grape-varieties/', 'title': 'Rías Baixas grape varieties', 'publisher': 'Consejo Regulador DO Rías Baixas', 'accessed': '2026-12-20', 'tier': 'official'},
             {'url': 'https://dovaldeorras.gal/en/vinos/', 'title': 'Wines — DO Valdeorras', 'publisher': 'Consejo Regulador DO Valdeorras', 'accessed': '2026-12-20', 'tier': 'official'},
+        ]},
+        'serving': {'text': 'General guide for white wine: 10–12 °C for lively unoaked Godello and 12–14 °C for fuller lees- or barrel-aged styles, in a stemmed white-wine glass (BIVB general guide; no DO-specific serving temperature is published on DO Valdeorras’s wine page).', 'src': [
+            {'url': 'https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-temperature/serving-temperature-revealing-aromas,3465,17603.html', 'title': 'Serving temperature, revealing aromas (general guide by wine type)', 'publisher': 'BIVB, bourgogne-wines.com', 'accessed': '2026-12-16', 'tier': 'official'},
+            {'url': 'https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-kind-of-glass/choosing-the-right-wine-glass-for-an-intense-tasting-experience,3464,17602.html', 'title': 'Choosing the right wine glass (general guide)', 'publisher': 'BIVB, bourgogne-wines.com', 'accessed': '2026-12-16', 'tier': 'official'},
+            {'url': 'https://dovaldeorras.gal/en/vinos/', 'title': 'Wines — DO Valdeorras', 'publisher': 'Consejo Regulador DO Valdeorras', 'accessed': '2026-12-20', 'tier': 'official'},
+        ]},
+        'food': {'text': 'Seafood, dishes with lime or cilantro, and richer cheeses such as Galician Queso Tetilla (ICEX).', 'src': [
+            {'url': 'https://www.foodswinesfromspain.com/en/wine/articles/2021/february/getting-to-know-the-grapes-godello', 'title': 'Getting to Know the Grapes: Godello', 'publisher': 'Foods and Wines from Spain (ICEX)', 'accessed': '2026-12-20', 'tier': 'official'},
         ]},
         'history': {'text': 'Native white variety of northwestern Spain rescued from near-disappearance in DO Valdeorras around half a century ago; Valdeorras uniquely mandates 100 % Godello for its “Valdeorras Godello” label. Now also a major white pillar in DO Bierzo (16.7 % of vineyard grapes) and authorised in Rías Baixas blends.', 'src': [
             {'url': 'https://dovaldeorras.gal/en/vinos/', 'title': 'Wines — DO Valdeorras', 'publisher': 'Consejo Regulador DO Valdeorras', 'accessed': '2026-12-20', 'tier': 'official'},

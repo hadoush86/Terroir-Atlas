@@ -26,6 +26,39 @@ for f in sorted((ROOT / 'data/curated').glob('*.json')):
         gid = names.get(n.strip().lower())
         if gid and c['id'] not in [x[0] for x in out[gid]]:
             out[gid].append([c['id'], None, None])  # main grape by the region's wine body (typical), no share given
+# Sourced Spanish DO/ICEX main-grape shares (Batch 4, 2026-12-20)
+ES_PLANTED = {
+    'monastrell': [
+        ['es-yecla', 80.0, 'DO Yecla (ICEX)'],
+        ['es-jumilla', 70.0, 'DOP Jumilla (CRDO/ICEX)'],
+        ['es-bullas', 70.0, 'DO Bullas (ICEX)'],
+        ['es-alicante', 60.0, 'DO Alicante (ICEX)'],
+        ['es-almansa', 10.0, 'DO Almansa (ICEX)'],
+    ],
+    'palomino-fino': [
+        ['es-jerez-xeres-sherry', None, 'DO Jerez-Xérès-Sherry (main grape, CRDO)'],
+        ['es-bierzo', 9.0, 'DO Bierzo (CRDO Bierzo)'],
+    ],
+    'mencia': [
+        ['es-bierzo', 70.5, 'DO Bierzo (CRDO Bierzo)'],
+        ['es-ribeira-sacra', None, 'DO Ribeira Sacra (main red, CRDO)'],
+    ],
+    'alvarinho': [
+        ['es-rias-baixas', 96.0, 'DO Rías Baixas (CRDO Rías Baixas)'],
+    ],
+    'verdejo-blanco': [
+        ['es-rueda', None, 'DO Rueda (flagship grape, CRDO Rueda)'],
+    ],
+    'godello': [
+        ['es-valdeorras', None, 'DO Valdeorras (flagship grape, CRDO Valdeorras)'],
+        ['es-bierzo', 16.7, 'DO Bierzo (CRDO Bierzo)'],
+    ],
+}
+for gid, rows in ES_PLANTED.items():
+    existing = {x[0] for x in out[gid]}
+    for row in rows:
+        if row[0] not in existing:
+            out[gid].append(row)
 for g in out.values():
     g.sort(key=lambda x: -(x[1] if x[1] is not None else 101))
 (ROOT / 'data/web/planted.json').write_text(json.dumps(out, separators=(',', ':')))

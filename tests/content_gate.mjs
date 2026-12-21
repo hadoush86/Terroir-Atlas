@@ -187,6 +187,13 @@ function stripClass(html, cls) {
 const stripTags = s => s.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
 const normH2 = raw => stripTags(raw.replace(/<span\b[^>]*class="typ"[^>]*>[\s\S]*?<\/span>/gi, '')).replace(/\s*\(\d+[^)]*\)\s*$/, '').trim();
 
+const GARBLE_RE = /TECHNICAL FUNCH|TECHNICAL EXPEDIENT|Rantium Wine|Cretas del Lloar|Minimum total diversity|Volsatile|dyed wines|important cape|contintionality|\bbeehives\b|wines of liquor|techtonic|Fairy and|Fairy ponies|tartanic|\bantocian(?!os\b|inas\b)\w*|Needle wines|growing of soils|Olorous and Fold|\bInta del País\b|Ink Mistella|Mem and Mem|“\s*”/i;
+const GARBLE_CS_RE = /\bDoTejo\b|BlancosWhite|TintosRed|PalominoListan|Alvarinho En Potugal/;
+const checkGarble = txt => {
+  const clean = txt.replace(/https?:\/\/\S+/g, '').replace(/#\/[rcg]\/[a-z0-9-]+/g, '');
+  return clean.match(GARBLE_RE) || clean.match(GARBLE_CS_RE);
+};
+
 function checkRendered(label, html, expectedKind) {
   const kind = html.match(/data-page-kind="([^"]+)"/)?.[1];
   if (kind !== expectedKind) hits.push(`${label}: data-page-kind="${kind}" expected "${expectedKind}"`);
@@ -194,6 +201,8 @@ function checkRendered(label, html, expectedKind) {
   if (PRICE_TEXT.test(html) || CURRENCY_RANGE.test(html.replace(/https?:\/\/\S+/g, ''))) {
     hits.push(`${label}: price or currency text in rendered HTML`);
   }
+  const gMatch = checkGarble(html);
+  if (gMatch) hits.push(`${label}: garbled MT/concatenated text in rendered HTML: "${gMatch[0]}"`);
   const tpl = Panel.CANONICAL_TEMPLATES[expectedKind];
   if (!tpl) { hits.push(`${label}: no canonical template for "${expectedKind}"`); return; }
 
@@ -255,6 +264,7 @@ for (const c of countriesList) {
 
 const sampleRegions = [
   ...curatedIds,
+  'es-ribera-del-duero', 'es-priorat', 'es-jerez-xeres-sherry', 'es-rias-baixas', 'es-bierzo', 'es-penedes',
   'au-barossa', 'za-stellenbosch', 'ca-okanagan-valley', 'br-vale-dos-vinhedos',
   'fr-pauillac', 'fr-ajaccio', 'fr-aloxe-corton-premier-cru-clos-du-chapitre',
   'fr-gevrey-chambertin', 'fr-vosne-romanee', 'fr-meursault', 'fr-puligny-montrachet', 'fr-chablis', 'fr-bourgogne-chitry', 'fr-rose-des-riceys',
@@ -275,6 +285,7 @@ for (const id of sampleRegions) {
 
 const sampleGrapes = [
   ...Object.keys(guideDoc.grapes || {}),
+  'monastrell', 'palomino-fino', 'mencia', 'alvarinho', 'verdejo-blanco', 'godello',
   'nebbiolo', 'sangiovese', 'barbera-nera', 'syrah', 'merlot-noir', 'cot', 'malvasia-istriana',
   'albillo-mayor', 'chenin-blanc', 'pinot-meunier', 'garnacha-tinta',
   'argaman', 'zinfandel',
@@ -472,8 +483,55 @@ for (const rid of ['fr-bordeaux', 'de-mosel', 'ar-mendoza', 'za-stellenbosch', '
   if (!exp.includes('Lorenz et al. (1995)')) hits.push(`season:${rid} (expert): missing BBCH citation`);
 }
 
+// 10. ta-v10-81 Garble Gate, negative garble self-test, and Batch 4 send-back checks
+for (const bad of ['TECHNICAL FUNCH', 'BlancosWhite', 'DoTejo', '“”']) {
+  if (!checkGarble(bad)) hits.push(`garble-gate self-test FAILED to catch "${bad}"`);
+}
+const b4Files = [
+  'data/regions/es-ribera-del-duero.json', 'data/regions/es-priorat.json', 'data/regions/es-jerez-xeres-sherry.json',
+  'data/regions/es-rias-baixas.json', 'data/regions/es-bierzo.json', 'data/regions/es-penedes.json',
+  'data/grapes/monastrell.json', 'data/grapes/palomino-fino.json', 'data/grapes/mencia.json',
+  'data/grapes/alvarinho.json', 'data/grapes/verdejo-blanco.json', 'data/grapes/godello.json',
+  'data/web/grape_guides.json', 'data/web/search.json', 'data/web/grape_images/p.json',
+];
+const ptTejo = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/regions/pt-dotejo.json'), 'utf8'));
+if (ptTejo.name?.local !== 'DO Tejo') hits.push(`pt-dotejo.json: name.local expected "DO Tejo", got "${ptTejo.name?.local}"`);
+for (const rel of b4Files) {
+  const txt = fs.readFileSync(path.join(ROOT, rel), 'utf8');
+  const m = checkGarble(txt);
+  if (m) hits.push(`${rel}: garbled MT/concatenated text found: "${m[0]}"`);
+}
+const b4Regions = ['es-ribera-del-duero', 'es-priorat', 'es-jerez-xeres-sherry', 'es-rias-baixas', 'es-bierzo', 'es-penedes'];
+for (const rid of b4Regions) {
+  const html = await Panel.regionSheet(rid, null);
+  const beg = stripClass(html, 'expert-only');
+  const exp = stripClass(html, 'beginner-only');
+  if (!beg.includes('<h2>Food pairings</h2>')) hits.push(`b4:${rid} (beginner): missing <h2>Food pairings</h2>`);
+  if (rid === 'es-priorat') {
+    if (!/llicorella/i.test(beg)) hits.push('b4:es-priorat (beginner): missing llicorella');
+    if (!/llicorella/i.test(exp)) hits.push('b4:es-priorat (expert): missing llicorella');
+  }
+}
+const b4Grapes = ['monastrell', 'palomino-fino', 'mencia', 'alvarinho', 'verdejo-blanco', 'godello'];
+for (const gid of b4Grapes) {
+  const html = await Panel.grapeSheet(gid);
+  const beg = stripClass(html, 'expert-only');
+  const exp = stripClass(html, 'beginner-only');
+  if (gid === 'monastrell' && !/<h1[^>]*>[^<]*Monastrell/i.test(html)) hits.push('b4:monastrell: heading must include Monastrell');
+  if ((gid === 'mencia' || gid === 'godello') && !/<h2>Serving<\/h2>/i.test(beg)) hits.push(`b4:${gid} (beginner): missing <h2>Serving</h2>`);
+  if (gid === 'godello' && !/<h2>Food pairings<\/h2>/i.test(beg)) hits.push('b4:godello (beginner): missing <h2>Food pairings</h2>');
+  if (!/<dt>Parents \(DNA\)<\/dt>/i.test(exp)) hits.push(`b4:${gid} (expert): missing Parents (DNA) row`);
+}
+const searchDoc = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/web/search.json'), 'utf8'));
+const monS = searchDoc.find(x => x.k === 'grape' && x.id === 'monastrell');
+if (!monS || !/Monastrell/i.test(monS.t)) hits.push('search.json: monastrell title missing Monastrell');
+const albS = searchDoc.find(x => x.k === 'grape' && x.id === 'alvarinho');
+if (!albS || !/Spain/i.test(albS.s) || !/Portugal/i.test(albS.s)) hits.push('search.json: alvarinho subtitle must mention Spain & Portugal');
+const tejS = searchDoc.find(x => x.k === 'region' && x.id === 'pt-dotejo');
+if (!tejS || tejS.t !== 'DO Tejo') hits.push(`search.json: pt-dotejo title expected "DO Tejo", got "${tejS?.t}"`);
+
 if (hits.length) {
   console.error(`Content gate: ${hits.length} item(s) must not be published:\n` + hits.slice(0, 60).join('\n'));
   process.exit(1);
 }
-console.log(`Content gate: passed (${nData} data files, ${nCode} app files, ${countriesList.length} countries, ${sampleRegions.length} regions/subregions, ${sampleGrapes.length} grapes, ${EXPECTED_SEARCH.length} search checks, and all grapes origin-centered).`);
+console.log(`Content gate: passed (${nData} data files, ${nCode} app files, ${countriesList.length} countries, ${sampleRegions.length} regions/subregions, ${sampleGrapes.length} grapes, ${EXPECTED_SEARCH.length} search checks, garble gate + self-test, Batch 4 checks, and all grapes origin-centered).`);

@@ -15,8 +15,8 @@ function rng(seed) { let s = (seed >>> 0) || 1; return () => ((s = (s * 1664525 
 // Hero row geometry constants (human scale, metres)
 export const VINES = 7;
 export const SPACING = 1.2;
-export const ROW_GAP = 2.2;
-export const DEPTH_ROWS = 4; // rows at z = -2.2, -4.4, -6.6, -8.8 m
+export const ROW_GAP = 2.0;
+export const DEPTH_ROWS = 5; // rows at z = -2.0, -4.0, -6.0, -8.0, -10.0 m
 export const SHOOTS_PER_VINE = 8;
 export const LATERALS_PER_VINE = 4;
 export const NODES = 8;
@@ -97,7 +97,7 @@ export function groundY(x, z, slopeDeg = 1.5) {
   const micro = 0.012 * Math.sin(x * 0.55 + z * 0.35) + 0.006 * Math.cos(x * 1.1 - z * 0.6);
   // Full continuous hillside slope across foreground (+z), hero row (0), and upslope depth rows (-z)
   const pitchTan = Math.tan((clamp(slopeDeg, 0, 26) * Math.PI) / 180);
-  const crossTan = slopeDeg > 4 ? Math.tan((clamp((slopeDeg - 3) * 0.72, 0, 14) * Math.PI) / 180) : 0;
+  const crossTan = slopeDeg > 4 ? Math.tan((clamp((slopeDeg - 2) * (slopeDeg >= 8 ? 0.85 : 0.72), 0, 16) * Math.PI) / 180) : 0;
   const hillGrade = -z * pitchTan + x * crossTan;
   // Rolling perimeter hills/valley walls enclosing the horizon (scaled steeper for steep-slope regions)
   const r = Math.hypot(x * 0.78, z + 6);
@@ -357,45 +357,62 @@ function makeGroundTexture(slopeDeg = 1.5, south = false) {
   const xToU = x => ((x - xMin) / (xMax - xMin)) * w;
   const zToV = z => ((z - zMin) / (zMax - zMin)) * h;
 
-  // Cover-crop grassy/earth inter-rows
-  ctx.fillStyle = isSlate ? '#697254' : '#6e7e4f';
+  // Alley base: fractured blue-grey Devonian slate scree on steep slopes, muted gravelly loam & cover crop elsewhere
+  ctx.fillStyle = isSlate ? '#5a5d62' : '#7b7459';
   ctx.fillRect(0, 0, w, h);
-  for (let i = 0; i < 4000; i++) {
+  for (let i = 0; i < 4500; i++) {
     const px = r() * w, py = r() * h;
-    ctx.fillStyle = r() < 0.5 ? 'rgba(84,102,56,0.28)' : (isSlate ? 'rgba(118,116,106,0.24)' : 'rgba(138,128,92,0.24)');
-    ctx.fillRect(px, py, 2 + r() * 4, 2 + r() * 3);
+    if (isSlate) {
+      const sh = 68 + Math.floor(r() * 58);
+      ctx.fillStyle = `rgba(${sh},${sh + 2},${sh + 8},0.34)`;
+      ctx.fillRect(px, py, 2 + r() * 5, 1.5 + r() * 3.2);
+    } else {
+      ctx.fillStyle = r() < 0.48 ? 'rgba(92,102,64,0.28)' : 'rgba(136,118,86,0.28)';
+      ctx.fillRect(px, py, 2 + r() * 4, 2 + r() * 3);
+    }
   }
 
-  // Cultivated under-vine soil strips (Devonian grey slate on steep Mosel slopes, gravelly loam otherwise)
+  // Twin tractor/footpath wheel tracks in inter-row alleys (grounds scale and breaks up uniform lawn look)
+  for (let row = -1; row < DEPTH_ROWS; row++) {
+    const midZ = -(row + 0.5) * ROW_GAP;
+    for (const off of [-0.34, 0.34]) {
+      const ty = zToV(midZ + off);
+      const th = (0.28 / (zMax - zMin)) * h;
+      ctx.fillStyle = isSlate ? 'rgba(54,56,60,0.40)' : 'rgba(108,88,62,0.34)';
+      ctx.fillRect(0, ty - th / 2, w, th);
+    }
+  }
+
+  // Cultivated under-vine soil strips (fractured blue-grey slate on steep Mosel slopes, gravelly loam otherwise)
   for (let row = 0; row <= DEPTH_ROWS; row++) {
     const z = -row * ROW_GAP;
     const cy = zToV(z);
     const bandH = (0.95 / (zMax - zMin)) * h;
     const grad = ctx.createLinearGradient(0, cy - bandH, 0, cy + bandH);
     if (isSlate) {
-      grad.addColorStop(0, 'rgba(92,89,82,0)');
-      grad.addColorStop(0.28, 'rgba(98,94,86,0.92)');
-      grad.addColorStop(0.5, 'rgba(116,112,102,0.98)');
-      grad.addColorStop(0.72, 'rgba(92,89,81,0.92)');
-      grad.addColorStop(1, 'rgba(92,89,82,0)');
+      grad.addColorStop(0, 'rgba(72,75,80,0)');
+      grad.addColorStop(0.26, 'rgba(78,82,88,0.94)');
+      grad.addColorStop(0.5, 'rgba(96,100,108,0.98)');
+      grad.addColorStop(0.74, 'rgba(74,78,84,0.94)');
+      grad.addColorStop(1, 'rgba(72,75,80,0)');
     } else {
       grad.addColorStop(0, 'rgba(114,94,70,0)');
-      grad.addColorStop(0.28, 'rgba(128,104,76,0.92)');
-      grad.addColorStop(0.5, 'rgba(148,122,88,0.98)');
-      grad.addColorStop(0.72, 'rgba(120,97,72,0.92)');
+      grad.addColorStop(0.26, 'rgba(128,104,76,0.94)');
+      grad.addColorStop(0.5, 'rgba(148,120,84,0.98)');
+      grad.addColorStop(0.74, 'rgba(120,97,72,0.94)');
       grad.addColorStop(1, 'rgba(114,94,70,0)');
     }
     ctx.fillStyle = grad;
     ctx.fillRect(0, cy - bandH, w, bandH * 2);
 
     // Fine gravel / slate chips along the cultivated soil strip
-    for (let k = 0; k < 560; k++) {
-      const gx = r() * w, gy = cy + (r() - 0.5) * bandH * 1.3;
-      const sz = 1 + r() * (isSlate ? 3.8 : 3.0);
-      const light = isSlate ? (88 + Math.floor(r() * 68)) : (116 + Math.floor(r() * 76));
+    for (let k = 0; k < 620; k++) {
+      const gx = r() * w, gy = cy + (r() - 0.5) * bandH * 1.4;
+      const sz = 1 + r() * (isSlate ? 4.2 : 3.2);
+      const light = isSlate ? (84 + Math.floor(r() * 76)) : (116 + Math.floor(r() * 76));
       ctx.fillStyle = isSlate
-        ? `rgba(${light},${light - 2},${light - 6},0.58)`
-        : `rgba(${light},${light - 14},${light - 28},0.55)`;
+        ? `rgba(${light},${light + 2},${light + 8},0.62)`
+        : `rgba(${light},${light - 14},${light - 28},0.58)`;
       ctx.fillRect(gx, gy, sz, sz * 0.72);
     }
   }
@@ -564,7 +581,7 @@ export function createVineyardScene({ south = false, slopeDeg = 1.5, dark = fals
     hillPos.setY(i, groundY(x, z, slopeDeg) - (insideFg ? 0.14 : 0.02));
   }
   hillGeo.computeVertexNormals();
-  const hillMat = new THREE.MeshStandardMaterial({ color: 0x5b7645, roughness: 0.98, metalness: 0 });
+  const hillMat = new THREE.MeshStandardMaterial({ color: isSlate ? 0x5c6258 : 0x5b7645, roughness: 0.98, metalness: 0 });
   const hillMesh = new THREE.Mesh(hillGeo, hillMat);
   hillMesh.name = 'horizonHills';
   scene.add(hillMesh);
@@ -585,7 +602,8 @@ export function createVineyardScene({ south = false, slopeDeg = 1.5, dark = fals
   const shadowsGroup = new THREE.Group(); shadowsGroup.name = 'shadows';
   const depthGroup = new THREE.Group(); depthGroup.name = 'depthRows';
   const moundsGroup = new THREE.Group(); moundsGroup.name = 'soilMounds';
-  scene.add(postsGroup, trunksGroup, cordonsGroup, wiresGroup, shadowsGroup, depthGroup, moundsGroup);
+  const terracesGroup = new THREE.Group(); terracesGroup.name = 'terraces';
+  scene.add(postsGroup, trunksGroup, cordonsGroup, wiresGroup, shadowsGroup, depthGroup, moundsGroup, terracesGroup);
 
   const r = rng(17);
   const shoots = [];
@@ -874,7 +892,7 @@ export function createVineyardScene({ south = false, slopeDeg = 1.5, dark = fals
     floretShape.push({ x: Math.cos(ang) * radial, y: -0.014 - t * 0.105, z: Math.sin(ang) * radial });
   }
 
-  // Depth rows fading behind (z = -2.2, -4.4, -6.6, -8.8 m), all posts & trunks anchored 35 cm deep
+  // Depth rows fading behind (z = -2.0, -4.0, -6.0, -8.0, -10.0 m), all posts & trunks anchored 35 cm deep
   const depthPostMatrices = [];
   const depthWoodMatrices = [];
   const depthCanopyAnchors = [];
@@ -887,16 +905,16 @@ export function createVineyardScene({ south = false, slopeDeg = 1.5, dark = fals
     for (let x = xStart; x <= xEnd; x += step) {
       const gy = groundY(x, rz, slopeDeg);
       const pH = 2.10;
-      M4.compose(P.set(x, gy - 0.35 + pH / 2, rz), Q.identity(), S.set(0.040, pH, 0.040));
+      M4.compose(P.set(x, gy - 0.35 + pH / 2, rz), Q.identity(), S.set(0.046, pH, 0.046));
       depthPostMatrices.push(M4.clone());
       if (x + step <= xEnd) {
         for (const ox of [0.6, 1.8]) {
           const tx = x + ox;
           const tgy = groundY(tx, rz, slopeDeg);
           const tH = 1.13;
-          M4.compose(P.set(tx, tgy - 0.35 + tH / 2, rz), Q.identity(), S.set(0.032, tH, 0.032));
+          M4.compose(P.set(tx, tgy - 0.35 + tH / 2, rz), Q.identity(), S.set(0.038, tH, 0.038));
           depthWoodMatrices.push(M4.clone());
-          M4.compose(P.set(tx, tgy + CORDON_Y, rz), Q.setFromEuler(E.set(0, 0, Math.PI / 2)), S.set(0.020, 1.12, 0.020));
+          M4.compose(P.set(tx, tgy + CORDON_Y, rz), Q.setFromEuler(E.set(0, 0, Math.PI / 2)), S.set(0.024, 1.12, 0.024));
           depthWoodMatrices.push(M4.clone());
           depthCanopyAnchors.push({ x: tx, y: tgy + 1.24, z: rz, seed: dr() * 1e7, scale: 0.44 + dr() * 0.22 });
         }
@@ -914,10 +932,57 @@ export function createVineyardScene({ south = false, slopeDeg = 1.5, dark = fals
   dPostMesh.instanceMatrix.needsUpdate = true;
   depthGroup.add(dPostMesh);
 
-  const dWoodMesh = new THREE.InstancedMesh(new THREE.CylinderGeometry(0.9, 1.1, 1, 4, 1, true), new THREE.MeshStandardMaterial({ color: 0x564231, roughness: 0.96 }), depthWoodMatrices.length);
+  const dWoodMesh = new THREE.InstancedMesh(new THREE.CylinderGeometry(0.9, 1.1, 1, 4, 1, true), new THREE.MeshStandardMaterial({ color: 0x463526, roughness: 0.96 }), depthWoodMatrices.length);
   depthWoodMatrices.forEach((m, i) => dWoodMesh.setMatrixAt(i, m));
   dWoodMesh.instanceMatrix.needsUpdate = true;
   depthGroup.add(dWoodMesh);
+
+  // Stepped dry-stone slate terrace retaining walls on steep slopes (e.g. Mosel, Priorat)
+  if (slopeDeg >= 8) {
+    const tr = rng(909);
+    const segs = 16;
+    const tPos = [];
+    const tCol = [];
+    const tIdx = [];
+    const wallMat = new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.96, metalness: 0.02, side: THREE.DoubleSide });
+    let vOff = 0;
+    const pushQuad = (a, b, c, d, col) => {
+      for (const v of [a, b, c, d]) { tPos.push(v[0], v[1], v[2]); tCol.push(col[0], col[1], col[2]); }
+      tIdx.push(vOff, vOff + 1, vOff + 2, vOff, vOff + 2, vOff + 3);
+      vOff += 4;
+    };
+    for (let row = 1; row <= DEPTH_ROWS; row++) {
+      const wz = -(row - 0.5) * ROW_GAP;
+      const xStart = -6.5 - row * 1.6;
+      const xEnd = 6.5 + row * 1.6;
+      for (let i = 0; i < segs; i++) {
+        const x0 = mix(xStart, xEnd, i / segs);
+        const x1 = mix(xStart, xEnd, (i + 1) / segs);
+        const gy0Low = groundY(x0, wz + 0.14, slopeDeg) - 0.35;
+        const gy1Low = groundY(x1, wz + 0.14, slopeDeg) - 0.35;
+        const gy0Top = groundY(x0, wz - 0.14, slopeDeg) + 0.12;
+        const gy1Top = groundY(x1, wz - 0.14, slopeDeg) + 0.12;
+        const midY0 = (gy0Low + gy0Top) * 0.5;
+        const midY1 = (gy1Low + gy1Top) * 0.5;
+        // Two horizontal courses for legible dry-stone banding
+        const cLow = 0.25 + tr() * 0.08;
+        const cHigh = 0.34 + tr() * 0.10;
+        const moss = tr() < 0.22 ? 0.04 : 0;
+        pushQuad([x0, gy0Low, wz + 0.14], [x1, gy1Low, wz + 0.14], [x1, midY1, wz + 0.06], [x0, midY0, wz + 0.06], [cLow, cLow + 0.02 + moss, cLow + 0.05]);
+        pushQuad([x0, midY0, wz + 0.06], [x1, midY1, wz + 0.06], [x1, gy1Top, wz - 0.02], [x0, gy0Top, wz - 0.02], [cHigh, cHigh + 0.02, cHigh + 0.06]);
+        // Narrow weathered slate top coping strip
+        pushQuad([x0, gy0Top, wz - 0.02], [x1, gy1Top, wz - 0.02], [x1, gy1Top - 0.03, wz - 0.28], [x0, gy0Top - 0.03, wz - 0.28], [cHigh + 0.06, cHigh + 0.07, cHigh + 0.09]);
+      }
+    }
+    const tGeo = new THREE.BufferGeometry();
+    tGeo.setAttribute('position', new THREE.Float32BufferAttribute(tPos, 3));
+    tGeo.setAttribute('color', new THREE.Float32BufferAttribute(tCol, 3));
+    tGeo.setIndex(tIdx);
+    tGeo.computeVertexNormals();
+    const wallMesh = new THREE.Mesh(tGeo, wallMat);
+    wallMesh.name = 'slateTerraceWalls';
+    terracesGroup.add(wallMesh);
+  }
 
   const dCanopyMesh = new THREE.InstancedMesh(buildCanopyPuffGeometry(), new THREE.MeshStandardMaterial({ roughness: 0.84, emissive: 0x16240c, emissiveIntensity: 0.18 }), depthCanopyAnchors.length * 2);
   dCanopyMesh.instanceMatrix.setUsage(THREE.DynamicDrawUsage);
@@ -958,6 +1023,7 @@ export function createVineyardScene({ south = false, slopeDeg = 1.5, dark = fals
 
     const hCol = st.pruned ? PALETTE.hillWinter : (st.autumn > 0.25 ? PALETTE.hillAutumn : (st.shootGrow > 0.5 ? PALETTE.hillSummer : PALETTE.hillSpring));
     hillMat.color.copy(hCol);
+    if (isSlate) hillMat.color.lerp(C2.setHex(0x5c6258), st.pruned ? 0.45 : 0.62);
     if (!groundTex) {
       fgMat.color.copy(st.pruned ? PALETTE.soilWinter : (st.autumn > 0.25 ? PALETTE.soilAutumn : PALETTE.soilSummer));
     }

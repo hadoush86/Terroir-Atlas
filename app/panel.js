@@ -18,7 +18,7 @@ const LANG_EN = { ca: 'Catalan', gl: 'Galician', eu: 'Basque', de: 'German', it:
 function officialText(t) {
   const paras = t.text.split(/\n\n+/).map(x => `<p>${esc(x)}</p>`).join('');
   const lang = LANG_EN[t.lang] || t.lang;
-  return `${paras}${t.machine_translated ? `<p class="note">${t.translated_by === 'assistant' ? `Translated from the official ${esc(lang)} text for this atlas` : `Machine translation (offline) of the official ${esc(lang)} text; wording may be awkward`}. The original is authoritative.</p>
+  return `${paras}${t.machine_translated ? `<p class="note">${(t.translated_by === 'editorial' || t.translated_by === 'assistant') ? `Translated from the official ${esc(lang)} text for this atlas` : `Machine translation (offline) of the official ${esc(lang)} text; wording may be awkward`}. The original is authoritative.</p>
     <details class="orig"><summary>Original ${esc(lang)} text</summary>${t.original.split(/\n\n+/).map(x => `<p lang="${esc(t.lang)}">${esc(x)}</p>`).join('')}</details>`
     : t.lang && t.lang !== 'en' ? `<p class="note">The official ${esc(lang)} text, as published. No English translation is available.</p>` : ''}${srcList(t.sources)}`;
 }
@@ -319,18 +319,18 @@ function glanceRows(r, c, gn, t, cu, sd) {
   const cl = r.classification, st = r.styles, g = r.grapes;
   const rows = [];
   rows.push(`<dt>What it is</dt><dd>${esc(tierLabel(cl, r.country))}${c ? ' in ' + esc(c.name) : ''}</dd>`);
-  if (st?.colours?.length) rows.push(`<dt>Colour</dt><dd>${st.colours.map(x => esc(COLOUR_WORD[x] || x)).join(', ')}</dd>`);
+  if (cu?.colour) rows.push(`<dt>Colour <span class="typ">typical</span></dt><dd>${esc(CU_COLOUR[cu.colour] || cu.colour)}</dd>`);
+  else if (st?.colours?.length) rows.push(`<dt>Colour</dt><dd>${st.colours.map(x => esc(COLOUR_WORD[x] || x)).join(', ')}</dd>`);
   if (st?.types?.length) rows.push(`<dt>Wine types</dt><dd>${st.types.map(typeLabel).map(esc).join('; ')}</dd>`);
   if (st?.eu_categories?.length && !cu) rows.push(`<dt>Style</dt><dd>${st.eu_categories.map(x => esc(STYLE_WORD[x] || x)).join(', ')}</dd>`);
   const main = g?.principal?.length ? g.principal : null;
   if (main && !cu?.grape) rows.push(`<dt>Main grapes</dt><dd>${main.slice(0, 3).map(x => esc(g.spec_names?.[x] || gn[x]?.[0] || x.replace(/-/g, ' '))).join(', ')}${main.length > 3 ? ` <span class="src">(top 3; all ${main.length} under Expert)</span>` : ''}</dd>`);
   else if (g?.permitted?.length && g.permitted.length <= 3 && !cu?.grape) rows.push(`<dt>Grapes allowed</dt><dd>${g.permitted.slice(0, 3).map(x => esc(g.spec_names?.[x] || gn[x]?.[0] || x.replace(/-/g, ' '))).join(', ')}</dd>`);
   const sdCol = ['red', 'white', 'rose', 'orange'].filter(k => (sd?.wines || []).some(w => colsOf(w).includes(k)));
-  if (!st?.colours?.length && sdCol.length) rows.push(`<dt>Colour <span class="typ">official</span></dt><dd>${sdCol.map(x => esc(COLOUR_WORD[x] || x)).join(', ')} <span class="src">(the wines the official rule book describes)</span></dd>`);
-  else if (t && !st?.colours?.length) rows.push(`<dt>Colour <span class="typ">typical</span></dt><dd>${colourWords(t.colours)}</dd>`);
+  if (!cu?.colour && !st?.colours?.length && sdCol.length) rows.push(`<dt>Colour <span class="typ">official</span></dt><dd>${sdCol.map(x => esc(COLOUR_WORD[x] || x)).join(', ')} <span class="src">(the wines the official rule book describes)</span></dd>`);
+  else if (t && !cu?.colour && !st?.colours?.length) rows.push(`<dt>Colour <span class="typ">typical</span></dt><dd>${colourWords(t.colours)}</dd>`);
   if (t && !main && !g?.permitted?.length) rows.push(`<dt>Most planted <span class="typ">typical</span></dt><dd>${t.grapes.slice(0, 3).map(x => esc(x.name)).join(', ')}${t.area?.label ? ` <span class="src">(${esc(t.area.label)} figure)</span>` : ''}</dd>`);
   const said = rows.join('');
-  if (cu && !/<dt>Colour/.test(said)) rows.push(`<dt>Colour <span class="typ">typical</span></dt><dd>${esc(CU_COLOUR[cu.colour] || cu.colour)}</dd>`);
   if (cu?.grape && !/<dt>(Main grapes|Most planted)/.test(said)) rows.push(`<dt>Main grape${/[,;]| and /.test(cu.grape) ? 's' : ''} <span class="typ">${cu.kind === 'legal' ? 'official' : 'typical'}</span></dt><dd>${esc(cu.grape)}</dd>`);
   return `<dl>${rows.join('')}</dl>`;
 }
@@ -539,7 +539,7 @@ function cuRow(label, v, extraSrc) {
 }
 const cuGrapeIds = (cu, gn = {}) => (cu?.grape || '').split(/[,;()]| and /).map(x => x.trim().toLowerCase()).filter(Boolean)
   .map(n => n === 'meunier' ? 'pinot-meunier' : Object.keys(gn).find(id => (gn[id]?.[0] || '').toLowerCase() === n)).filter(Boolean);
-const sayRowsHTML = cu => (cu?.say || []).filter(x => !x.na).map(x => `<b>${esc(x.text)}</b> “${esc(x.easy)}” <span class="ipa">${esc(x.ipa)}</span><span class="cu-src">Source: ${srcMini(x.src)}</span>`).join('<br>');
+const sayRowsHTML = cu => (cu?.say || []).filter(x => !x.na && (x.easy || x.ipa)).map(x => `<b>${esc(x.text)}</b>${x.easy ? ` “${esc(x.easy)}”` : ''}${x.ipa ? ` <span class="ipa">${esc(x.ipa)}</span>` : ''}<span class="cu-src">Source: ${srcMini(x.src)}</span>`).join('<br>');
 
 // ---- Wines and producers (13 Dec 2026, owner request): one small file per region, data/wines/<id>.json, fetched only
 // when that region's page opens; data/web/wines.json lists which regions have one. Built by pipeline/src/build_wines.py.
@@ -696,7 +696,8 @@ export async function regionSheet(id, meta) {
   // ---- Food pairings
   const begFood = cu?.food?.text && !cu.food.na
     ? `<p class="typ-label"><span class="typ">Typical, not a rule</span></p><p>${esc(cu.food.text)}</p><p class="cu-src">Source: ${srcMini(cu.food.src)}</p>`
-    : sd?.pairings?.length ? `<p class="typ-label"><span class="typ">Official</span> Food pairings named in the area’s official specification.</p><ul class="list">${sd.pairings.map(p => `<li>${esc(p.dish)}</li>`).join('')}</ul>${srcList([{ ...sd.source, tier: 'official' }])}` : '';
+    : sd?.pairings?.length ? `<p class="typ-label"><span class="typ">Official</span> Food pairings named in the area’s official specification.</p><ul class="list">${sd.pairings.map(p => `<li>${esc(p.dish)}</li>`).join('')}</ul>${srcList([{ ...sd.source, tier: 'official' }])}`
+    : cu?.food?.na ? `<p class="note gap-honest">Not available — ${esc(cu.food.na.replace(/^Not available\s*[:—–-]\s*/i, ''))}${cu.food.src?.length ? ` <span class="cu-src">Checked: ${srcMini(cu.food.src)}</span>` : ''}</p>` : '';
   const expFoodParts = [];
   if (cu?.food) expFoodParts.push(`<dl class="cu">${cuRow('With food', cu.food)}</dl>`);
   if (sd?.pairings?.length) expFoodParts.push(`<h3>Food the specification names</h3><ul class="list">${sd.pairings.map(p => `<li>${esc(p.dish)}</li>`).join('')}</ul>${srcList([{ ...sd.source, tier: 'official' }])}`);
@@ -882,10 +883,14 @@ async function plantedBody(id) {
   const rows = pl.filter(([rid]) => by.has(rid));
   if (!rows.length) return '';
   const head = rows.slice(0, 12), rest = rows.slice(12);
-  const li = ([rid, pct, areaLabel]) => `<li>${regionButton(by.get(rid))}<span class="src">${pct != null
-    ? (areaLabel ? `${pct}% across ${esc(areaLabel)} (county/department-level official statistics, not sub-area-specific)` : `${pct}% of the vineyard (official planting statistics)`)
-    : 'Named as the main grape by the region’s wine body'}</span></li>`;
-  return `<p class="typ-label"><span class="typ">Typical, not a rule</span> ${rows.length} area${rows.length === 1 ? '' : 's'} in official vineyard statistics (USDA NASS for California, INV for Argentina) and regions with typical guidance. County- or department-level figures cover the entire administrative area, so sub-areas inside it share that figure. Other countries’ planting figures are not in the atlas.</p>
+  const li = ([rid, pct, areaLabel]) => {
+    const isDO = areaLabel && /\bDOP?\b|\(ICEX\)|\(CRDO/i.test(areaLabel);
+    const note = pct != null
+      ? (isDO ? `${pct}% in ${esc(areaLabel)}` : (areaLabel ? `${pct}% across ${esc(areaLabel)} (county/department-level official statistics, not sub-area-specific)` : `${pct}% of the vineyard (official planting statistics)`))
+      : (areaLabel ? esc(areaLabel) : 'Named as the main grape by the region’s wine body');
+    return `<li>${regionButton(by.get(rid))}<span class="src">${note}</span></li>`;
+  };
+  return `<p class="typ-label"><span class="typ">Typical, not a rule</span> ${rows.length} area${rows.length === 1 ? '' : 's'} in official vineyard statistics and wine-body reports (official DO/ICEX reports, USDA NASS for California, INV for Argentina) and regions with typical guidance. County- or department-level figures cover the entire administrative area, so sub-areas inside it share that figure. Other countries’ planting figures are not in the atlas.</p>
     <ul class="list">${head.map(li).join('')}</ul>${rest.length ? `<details class="fold"><summary>Show all ${rows.length}</summary><ul class="list">${rest.map(li).join('')}</ul></details>` : ''}`;
 }
 const ORIGIN_ISO_ALIAS = {
@@ -960,20 +965,33 @@ export async function grapeSheet(id) {
   const syn = (g.synonyms || []).filter(s => s.search !== false), conf = (g.synonyms || []).filter(s => s.search === false);
   const originCountry = o.country ? o.country.charAt(0) + o.country.slice(1).toLowerCase() : null;
 
+  const cleanParents = (o.parents || []).filter(x => x && !/see below|bibliography to pedigree/i.test(x));
   const begGlanceRows = [
+    gg?.also_called ? `<dt>Also called</dt><dd>${esc(gg.also_called)}</dd>` : '',
     originCountry ? `<dt>Origin</dt><dd>${esc(originCountry)}</dd>` : '',
+    cleanParents.length ? `<dt>Parents</dt><dd>${cleanParents.map(x => esc(titleCase(x))).join(' × ')}</dd>`
+      : o.pedigree_note ? `<dt>Parents</dt><dd>Not recorded in VIVC</dd>` : '',
     SKIN_WORD[g.berry_colour] ? `<dt>Berry colour</dt><dd>${esc(SKIN_WORD[g.berry_colour])}</dd>` : '',
   ].filter(Boolean).join('');
-  const cleanParents = (o.parents || []).filter(x => x && !/see below|bibliography to pedigree/i.test(x));
   const expGlanceRows = `<dt>Country/area</dt><dd>${esc(originCountry || 'not recorded in VIVC')}</dd>
-    ${cleanParents.length ? `<dt>Parents (DNA)</dt><dd>${cleanParents.map(x => esc(titleCase(x))).join(' × ')}</dd>` : o.pedigree_note ? `<dt>Parents (DNA)</dt><dd>${esc(o.pedigree_note)}</dd>` : ''}
+    ${gg?.also_called ? `<dt>Also called</dt><dd>${esc(gg.also_called)}</dd>` : ''}
+    ${cleanParents.length ? `<dt>Parents (DNA)</dt><dd>${cleanParents.map(x => esc(titleCase(x))).join(' × ')}</dd>`
+      : o.pedigree_note ? `<dt>Parents (DNA)</dt><dd class="na">${esc(o.pedigree_note)}</dd>`
+      : `<dt>Parents (DNA)</dt><dd class="na">Not available: no DNA-confirmed parent varieties recorded in VIVC.</dd>`}
     ${o.pedigree_as_given ? `<dt>Pedigree as given</dt><dd>${esc(o.pedigree_as_given)}</dd>` : ''}
     ${o.breeder ? `<dt>Breeder</dt><dd>${esc(o.breeder)}</dd>` : ''}${o.year_crossed ? `<dt>Crossed</dt><dd>${o.year_crossed}</dd>` : ''}`;
 
-  const pronHTML = gg?.say ? `<p><b>${esc(gg.say.text)}</b> “${esc(gg.say.easy)}” <span class="ipa">${esc(gg.say.ipa)}</span><br><span class="cu-src">Source: ${srcMini(gg.say.src)}</span></p>` : '';
+  const pronHTML = (gg?.say && !gg.say.na && (gg.say.easy || gg.say.ipa))
+    ? `<p><b>${esc(gg.say.text)}</b>${gg.say.easy ? ` “${esc(gg.say.easy)}”` : ''}${gg.say.ipa ? ` <span class="ipa">${esc(gg.say.ipa)}</span>` : ''}<br><span class="cu-src">Source: ${srcMini(gg.say.src)}</span></p>`
+    : '';
+  const expPronHTML = pronHTML
+    || (gg?.say?.na ? `<p class="note na">Not available: ${esc(gg.say.na)}${gg.say.src?.length ? ` <span class="cu-src">Source: ${srcMini(gg.say.src)}</span>` : ''}</p>`
+    : '<p class="note na">Not available: no authoritative pronunciation entry has been checked for this grape yet. Checked: Wiktionary.</p>');
   const tasteHTML = gg?.taste?.text ? `<p class="typ-label"><span class="typ">Typical, not a rule</span> What wine bodies say is usual; place, producer and vintage change it.</p><p>${esc(gg.taste.text)}</p><p class="cu-src">Source: ${srcMini(gg.taste.src)}</p>` : '';
   const servingHTML = gg?.serving?.text ? `<p class="typ-label"><span class="typ">Typical, not a rule</span></p><p>${esc(gg.serving.text)}</p><p class="cu-src">Source: ${srcMini(gg.serving.src)}</p>` : '';
+  const begServingHTML = servingHTML || (gg?.serving?.na ? `<p class="note gap-honest">Not available — ${esc(gg.serving.na)}${gg.serving.src?.length ? ` <span class="cu-src">Checked: ${srcMini(gg.serving.src)}</span>` : ''}</p>` : '');
   const foodHTML = gg?.food?.text ? `<p class="typ-label"><span class="typ">Typical, not a rule</span></p><p>${esc(gg.food.text)}</p><p class="cu-src">Source: ${srcMini(gg.food.src)}</p>` : '';
+  const begFoodHTML = foodHTML || (gg?.food?.na ? `<p class="note gap-honest">Not available — ${esc(gg.food.na)}${gg.food.src?.length ? ` <span class="cu-src">Checked: ${srcMini(gg.food.src)}</span>` : ''}</p>` : '');
   const begStory = gg?.history?.text ? `<p>${esc(gg.history.text)}</p><p class="cu-src">Source: ${srcMini(gg.history.src)}</p>` : '';
   const expStory = (gg?.history?.text || gg?.about?.text)
     ? [gg.history?.text ? `<p>${esc(gg.history.text)}</p><p class="cu-src">Source: ${srcMini(gg.history.src)}</p>` : '',
@@ -991,15 +1009,15 @@ export async function grapeSheet(id) {
     sec('At a glance', begGlanceRows ? `<dl>${begGlanceRows}</dl>` : ''),
     sec('Pronunciation', pronHTML),
     sec('Taste', tasteHTML),
-    sec('Serving', servingHTML),
-    sec('Food pairings', foodHTML),
+    sec('Serving', begServingHTML),
+    sec('Food pairings', begFoodHTML),
     sec('Story and history', begStory),
     sec('Where it is planted', plantedHTML),
     sec('If you like this', ''),
   ].join('');
   const expBody = [
     sec('At a glance', `<dl>${expGlanceRows}</dl>`),
-    sec('Pronunciation', pronHTML || '<p class="note na">Not available: no authoritative pronunciation entry has been checked for this grape yet. Checked: Wiktionary.</p>'),
+    sec('Pronunciation', expPronHTML),
     sec('Taste', tasteHTML || '<p class="note na">Not available: no tasting description from an official wine body has been loaded for this variety yet. Checked: VIVC passport.</p>'),
     sec('Serving', servingHTML || '<p class="note na">Not available: no variety-specific serving guide from an official wine body has been loaded yet; check the region pages where this grape is grown. Checked: VIVC passport and loaded wine bodies.</p>'),
     sec('Food pairings', foodHTML || '<p class="note na">Not available: no official wine-body food pairing guide has been loaded for this variety yet. Checked: VIVC passport and loaded wine bodies.</p>'),
@@ -1062,7 +1080,7 @@ function legendBase(layers, meta, id) {
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v10-80';
+export const APP_VERSION = 'ta-v10-81';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]

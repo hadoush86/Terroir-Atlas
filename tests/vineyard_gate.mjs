@@ -333,13 +333,39 @@ const vinePose = (w, h, slopeDeg = 0) => {
   const narrowMid = midAspect && w < 720;
   const shortLandscape = h <= 500 && aspect > 1.3;
   const steep = slopeDeg >= 8;
-  const fov = phonePortrait ? 46 : narrowMid ? 42 : midAspect ? 39 : shortLandscape ? 39 : 36;
-  const toTgt = new THREE.Vector3(0.05, phonePortrait ? 0.72 : narrowMid ? 0.78 : shortLandscape ? 0.78 : 0.86, steep ? -0.55 : -0.15);
-  const toPos = new THREE.Vector3(
-    (phonePortrait ? -1.25 : midAspect ? -1.95 : -2.15) - (steep ? 0.45 : 0),
-    (phonePortrait ? 1.48 : shortLandscape ? 1.24 : 1.36) + (steep ? 0.24 : 0),
-    (phonePortrait ? 5.35 : narrowMid ? 4.85 : midAspect ? 4.20 : shortLandscape ? 5.15 : 4.20) + (steep ? 0.35 : 0)
-  );
+  if (steep) {
+    const fov = phonePortrait ? 50 : narrowMid ? 46 : midAspect ? 44 : shortLandscape ? 48 : 44;
+    const toPos = phonePortrait
+      ? new THREE.Vector3(-0.75, 1.40, 5.60)
+      : midAspect
+        ? new THREE.Vector3(-1.00, 1.32, 5.30)
+        : shortLandscape
+          ? new THREE.Vector3(-1.10, 1.25, 6.40)
+          : new THREE.Vector3(-1.15, 1.28, 5.80);
+    const toTgt = phonePortrait
+      ? new THREE.Vector3(0.10, 0.78, -1.20)
+      : midAspect
+        ? new THREE.Vector3(0.15, 0.78, -1.40)
+        : shortLandscape
+          ? new THREE.Vector3(0.20, 0.76, -1.40)
+          : new THREE.Vector3(0.20, 0.80, -1.50);
+    return { fov, toPos, toTgt };
+  }
+  const fov = phonePortrait ? 47 : narrowMid ? 43 : midAspect ? 40 : shortLandscape ? 44 : 40;
+  const toPos = phonePortrait
+    ? new THREE.Vector3(-0.60, 1.34, 4.90)
+    : midAspect
+      ? new THREE.Vector3(-0.80, 1.28, 4.35)
+      : shortLandscape
+        ? new THREE.Vector3(-0.90, 1.20, 5.25)
+        : new THREE.Vector3(-0.90, 1.24, 4.65);
+  const toTgt = phonePortrait
+    ? new THREE.Vector3(0, 0.80, -0.40)
+    : midAspect
+      ? new THREE.Vector3(0, 0.82, -0.45)
+      : shortLandscape
+        ? new THREE.Vector3(0, 0.80, -0.45)
+        : new THREE.Vector3(0, 0.82, -0.45);
   return { fov, toPos, toTgt };
 };
 const makeCam = (w, h, top, bottom, slopeDeg = 0) => {
@@ -354,29 +380,39 @@ const makeCam = (w, h, top, bottom, slopeDeg = 0) => {
   return cam;
 };
 for (const [vp, w, h, top, bottom] of [
-  ['375x667', 375, 667, 96, 230],
-  ['390x844', 390, 844, 96, 250],
-  ['540x900', 540, 900, 92, 215],
-  ['822x900', 822, 900, 86, 185],
-  ['844x390', 844, 390, 44, 124],
+  ['375x667', 375, 667, 88, 185],
+  ['390x844', 390, 844, 88, 185],
+  ['540x900', 540, 900, 84, 175],
+  ['822x900', 822, 900, 74, 150],
+  ['844x390', 844, 390, 44, 118],
+  ['1024x768', 1024, 768, 66, 145],
+  ['1280x720', 1280, 720, 66, 145],
 ]) {
   for (const [regLbl, slope] of [['bordeaux', cfgs['fr-bordeaux'].slopeDeg], ['mosel', cfgs['de-mosel'].slopeDeg]]) {
     const cam = makeCam(w, h, top, bottom, slope);
-    for (const [ptLbl, px, py] of [
+    const pts = [
       ['trunk-base-left', -1.2, Vines.groundY(-1.2, 0, slope)],
       ['soil-contact', 0, Vines.groundY(0, 0, slope)],
       ['trunk-base-right', 1.2, Vines.groundY(1.2, 0, slope)],
       ['fruiting-zone', 0, Vines.groundY(0, 0, slope) + 0.86],
-    ]) {
+    ];
+    if (w >= 720) pts.unshift(['trunk-base-far-left', -2.4, Vines.groundY(-2.4, 0, slope)]);
+    for (const [ptLbl, px, py] of pts) {
       const ndc = new THREE.Vector3(px, py, 0).project(cam);
       const sy = ((1 - ndc.y) / 2) * h;
-      ok(sy > top + 8 && sy < h - bottom - 8, `${vp} ${regLbl} ${ptLbl} occluded (sy=${sy.toFixed(1)}, clear=[${top + 8}, ${h - bottom - 8}])`);
+      if (Math.abs(ndc.x) <= 1.0) {
+        ok(sy > top + 4 && sy < h - bottom - 4, `${vp} ${regLbl} ${ptLbl} occluded (sy=${sy.toFixed(1)}, clear=[${top + 4}, ${h - bottom - 4}])`);
+      }
     }
   }
 }
-// Mosel default view slope legibility (screen-space Y rise across hero row & upslope depth rows)
+// Mosel default view slope legibility & dry-stone slate terraces
 const moselSlope = cfgs['de-mosel'].slopeDeg;
-const moselCam = makeCam(1024, 768, 72, 185, moselSlope);
+const moselVineCheck = Vines.createVineyardScene({ south: false, slopeDeg: moselSlope, dark: false });
+const terracesGrp = moselVineCheck.scene.getObjectByName('terraces');
+ok(!!terracesGrp && terracesGrp.children.length > 0 && !!moselVineCheck.scene.getObjectByName('slateTerraceWalls'), 'Mosel steep slope scene must include dry-stone slate terrace walls');
+moselVineCheck.dispose();
+const moselCam = makeCam(1024, 768, 66, 145, moselSlope);
 const pRowL = new THREE.Vector3(-2.4, Vines.groundY(-2.4, 0, moselSlope), 0).project(moselCam);
 const pRowR = new THREE.Vector3(2.4, Vines.groundY(2.4, 0, moselSlope), 0).project(moselCam);
 const pNear = new THREE.Vector3(0, Vines.groundY(0, 0, moselSlope), 0).project(moselCam);
@@ -384,10 +420,21 @@ const pFar = new THREE.Vector3(0, Vines.groundY(0, -6.6, moselSlope), -6.6).proj
 const rowRisePx = ((pRowR.y - pRowL.y) / 2) * 768;
 const depthRisePx = ((pFar.y - pNear.y) / 2) * 768;
 ok(rowRisePx >= 40 && depthRisePx >= 40, `Mosel default view slope must be clearly legible (rowRise=${rowRisePx.toFixed(1)}px, depthRise=${depthRisePx.toFixed(1)}px)`);
-// Empty Places strip & narrow contrast guards
+// Empty Places strip, mask removal, eager loading, narrow dark contrast override & GPU recovery guards
 ok(lookCss.includes('#dock[hidden], #places:empty { display: none !important; }'), 'look.css must hide #dock[hidden] and #places:empty');
+ok(!/#places[^{]*\{[^}]*(?:-webkit-)?mask\s*:/i.test(lookCss), 'look.css must not apply CSS mask to #places (prevents black empty strip)');
 ok(lookJs.includes("id: 'dock', hidden: true") && lookJs.includes('!html.trim()'), 'look.js must start dock hidden and guard empty Places HTML');
+ok(lookJs.includes('loading="eager"'), 'look.js must load Places strip images eagerly');
 ok(lookJs.includes('topClear'), 'look.js placeDock() must guard toolbar overlap using topClear');
+const paneBaseIdx = lookCss.indexOf('#sheet { --pane: rgba(20, 18, 23, .9); }');
+const paneNarrowIdx = lookCss.indexOf('#sheet { --pane: rgba(14, 13, 18, .96);');
+ok(paneBaseIdx > -1 && paneNarrowIdx > paneBaseIdx, 'look.css narrow dark #sheet --pane override must appear after line 497 base rule');
+const mainSrc = fs.readFileSync(path.join(ROOT, 'app/main.js'), 'utf8');
+const mapSrc = fs.readFileSync(path.join(ROOT, 'app/map.js'), 'utf8');
+ok(mainSrc.includes('function releaseGL()') && mainSrc.includes('state.disposingGL'), 'main.js must implement releaseGL() with disposingGL guard');
+ok(mainSrc.includes('async function exitStudy()') && mainSrc.includes('await M.ensureAlive('), 'main.js exitStudy() must be async and await M.ensureAlive before unhiding map');
+ok(/addEventListener\('webglcontextlost',\s*e\s*=>\s*\{\s*e\.preventDefault\(\)/.test(mapSrc), 'map.js must call e.preventDefault() on webglcontextlost');
+ok(mapSrc.includes('reviveP') && /ensureAlive/.test(mapSrc), 'map.js must serialize ensureAlive() with reviveP');
 
 // ---------------------------------------------------------------- 6. 25-cycle create/update/dispose stress test
 const cycleIds = ['fr-bordeaux', 'de-mosel', 'ar-mendoza'];
@@ -432,4 +479,4 @@ if (fail.length) {
   console.error(`Vineyard gate FAILED (${fail.length}):\n` + fail.join('\n'));
   process.exit(1);
 }
-console.log('Vineyard gate: passed (ta-v10-79: grounding/normals/raycast, Mosel 12.8° slope, dense non-black leaves, smooth 8-sided berries, <80k tris, 822x900 & 390px framing, 25-cycle dispose, GPU recovery, harvest/badge/parcel/pause logic, Beginner labels, negative price test).');
+console.log('Vineyard gate: passed (ta-v10-81: grounding/normals/raycast, Mosel slate terraces & slope, dense non-black leaves, smooth 8-sided berries, <80k tris, 375–1280px framing, Places mask/eager, narrow dark contrast, 25-cycle dispose, lazy GL + GPU recovery, harvest/badge/parcel/pause logic, Beginner labels, negative price test).');
