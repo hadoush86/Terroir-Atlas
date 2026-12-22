@@ -2830,6 +2830,62 @@ C['za-constantia'] = {
     'producers': NO_TIERS8('Constantia'),
 }
 
+# ---- Tier 2-4: Switzerland, Luxembourg, Slovenia, Czechia, Slovakia, Cyprus and Bulgaria. Sources read on 22 Dec 2026 (t2_central.py holds the shared ones).
+import t2_central as s4
+SAY4 = lambda text, ipa, easy, page, name: [{'text': text, 'ipa': ipa, 'easy': easy, 'src': [WP6(page, name)]}]
+
+C['ch-valais-wallis'] = {
+    'checked': '2026-12-22',
+    'wine': 'Fendant, Petite Arvine and Dôle', 'colour': 'Red and white', 'grape': 'Chasselas, Pinot Noir, Petite Arvine',
+    'say': SAY4('Valais', '/ˈvæleɪ/', 'VAL-ay', 'Valais', 'Valais'),
+    'taste': {'text': 'Fendant (Chasselas): lime blossom, flint, lemon and apple. Petite Arvine: grapefruit, rhubarb and wisteria flowers, with a salty finish. Pinot Noir: ripe strawberry.', 'src': [s4.VSF, s4.VSP, s4.VSW, s4.VSB]},
+    'style': {'text': 'Fendant is light and dry, often with a slight sparkle. Petite Arvine is livelier and more scented. Dôle is a red wine led by Pinot Noir with Gamay. Cornalin, a local red, is velvety and fruity.', 'src': [s4.VSB, s4.VSW, s4.VST]},
+    'grapes': {'text': 'Pinot Noir covers 28% of the vineyard, Chasselas 16%, Gamay 10%, Silvaner (called Johannisberg here) 7% and Petite Arvine 6%. In all, 55 grapes grow here.', 'src': [s4.VSW, s4.VSB]},
+    'levels': {'text': 'One protected name, AOC Valais, for the whole canton. Ten places inside it also have an “AOC Grand Cru” of their own.', 'src': [s4.VSW]},
+    'area': {'text': 'The high valley of the Rhône in the Alps, and the largest wine region of Switzerland, with about a third of the country’s vines. It is dry and sunny, and some vines grow as high as 1,100 m.', 'src': [s4.VSW]},
+    'temp': {'text': '8–10 °C for Fendant and for Petite Arvine, says the local wine body.', 'src': [s4.VSF, s4.VSP]},
+    'glass': MIX_GLASS9, 'decant': DEC('pinot-noir', 'syrah'),
+    'age': {'text': 'Humagne Rouge, a local red, is drunk young or after 3 to 5 years. The best Syrah keeps for 5 to 10 years. The checked sources give no years for the whites.', 'src': [s4.VST]},
+    'food': {'text': 'Fendant with raclette, cheese fondue or trout, or before the meal. Petite Arvine with seafood, shellfish or mountain cheese.', 'src': [s4.VSF, s4.VSP]},
+    'foods': ['cheese', 'seafood'],
+    'try': [{'id': 'ch-lavaux', 'why': 'Chasselas again, from steep terraces above Lake Geneva'}, {'id': 'fr-bourgogne', 'why': 'The home of Pinot Noir'}, {'id': 'fr-alsace', 'why': 'Fresh, scented whites from another dry, sunny corner'}],
+    'producers': NO_TIERS8('Valais'),
+}
+C['ch-lavaux'] = {
+    'checked': '2026-12-22',
+    'wine': 'Lavaux Chasselas', 'colour': 'Mostly white', 'grape': 'Chasselas, Pinot Noir, Gamay',
+    'say': NOSAY3('Lavaux', 'Lavaux', 'Lavaux'),
+    'taste': {'text': 'One wine, a Dézaley from Terres de Lavaux: pear, lime blossom, almond and honey.', 'src': [s4.DZT]},
+    'style': {'text': 'Dry white wine from Chasselas. Dézaley, the most famous part of Lavaux, gives generous, firm wines.', 'src': [s4.VDA, s4.DZC]},
+    'grapes': {'text': 'Chasselas makes up almost three quarters of the vines. The reds are mainly Pinot Noir and Gamay, with the Swiss crossings Gamaret and Garanoir.', 'src': [s4.VDA]},
+    'levels': {'text': 'Three protected names lie on these slopes: Lavaux for the whole area, and Dézaley and Calamin for two small, prized places inside it.', 'src': [s4.VDA]},
+    'area': {'text': 'Steep stone terraces above Lake Geneva, between Lausanne and Montreux. Growers say the vines have three suns: the sky, the lake that mirrors it, and the warm walls. The terraces are a UNESCO World Heritage site.', 'src': [s4.VDW, s4.LVT]},
+    'temp': {'text': '10–12 °C for Dézaley. This is the advice of one producer.', 'src': [s4.DZT]},
+    'glass': WHITE_GLASS,
+    'decant': NO_DEC9('Lavaux wines'),
+    'age': {'text': 'Dézaley shows its best after two to three years, says the local tourism office. One producer says to drink it within one to two years, though wines of some years last for 20 or more.', 'src': [s4.DZC, s4.DZT]},
+    'food': {'text': 'Dézaley with fish from the lake or mature cheese, or before the meal.', 'src': [s4.DZT]},
+    'foods': ['seafood', 'cheese'],
+    'try': [{'id': 'ch-valais-wallis', 'why': 'Chasselas under its other name, Fendant'}, {'id': 'fr-chablis', 'why': 'Another dry, stony white'}, {'id': 'at-wachau', 'why': 'White wine from steep stone terraces on a river'}],
+    'producers': NO_TIERS8('Lavaux'),
+}
+C['lu-moselle-luxembourgeoise'] = {
+    'checked': '2026-12-22',
+    'wine': 'Luxembourg Moselle whites and Crémant', 'colour': 'Mostly white and sparkling', 'grape': 'Müller-Thurgau (Rivaner), Pinot Gris, Riesling',
+    'say': SAY4('Moselle', '/moʊˈzɛl/', 'moh-ZEL', 'Moselle', 'the river Moselle'),
+    'taste': {'text': 'Rivaner: light fruit with a touch of muscat. Riesling: lemon, apple and quince.', 'src': [s4.LU_BR]},
+    'style': {'text': 'Light to medium whites, from lively Riesling and Elbling to rounder Auxerrois and Pinot Gris. Many keep a little sugar. Crémant is the local sparkling wine, about a quarter of all wine made here.', 'src': [s4.LU_SD, s4.LU_BR]},
+    'grapes': {'text': 'In 2015 Rivaner had 25% of the vines, Pinot Gris 15%, Auxerrois 14%, Riesling 13%, Pinot Blanc 12%, Pinot Noir 9% and Elbling 7%. Rivaner is the local name for Müller-Thurgau. About 90% of the vines are white.', 'src': [s4.LU_BR]},
+    'levels': {'text': 'One protected name for the whole country. From wide to narrow, labels may say “Côtes de” (from several places), “Coteaux de” (from better slopes) or the name of a single site. Crémant is a category of its own.', 'src': [s4.LU_BR]},
+    'area': {'text': 'The west bank of the Moselle, 42 km from Schengen to Wasserbillig, across the river from Germany. Clay and gypsum in the south give softer wines. Limestone in the north gives finer, firmer ones.', 'src': [s4.LU_VC, s4.LU_GV]},
+    'temp': {'text': 'Crémant: 6–8 °C, says the government’s guide. For the still wines, a general guide: 10–12 °C.', 'src': [s4.LU_CR, BIVB_TEMP]},
+    'glass': WHITE_GLASS, 'decant': DEC('riesling', 'pinot-noir'), 'age': AGE('riesling', 'pinot-noir'),
+    'food': {'text': 'Pinot Blanc with fish, white meat or eggs. Pinot Gris with poultry or fish in sauce. Auxerrois with smoked meats. Pinot Noir with red meat or game. Crémant can go through the whole meal.', 'src': [s4.LU_BR, s4.LU_CR]},
+    'foods': ['seafood', 'poultry', 'pork', 'meat'],
+    'try': [{'id': 'de-mosel', 'why': 'The same river, further down, with great Riesling'}, {'id': 'fr-alsace', 'why': 'The same family of grapes, and its own Crémant'}, {'id': 'fr-champagne', 'why': 'The famous sparkling wine made in the same way'}],
+    'producers': NO_TIERS8('Luxembourg'),
+}
+
 # Tier 2-1: sourced and general-guide fills for the rows that were empty
 import t2_gaps
 t2_gaps.apply(C)

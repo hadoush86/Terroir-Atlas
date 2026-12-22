@@ -42,7 +42,8 @@
   "expert_reviewed": false,
   "missing": [
    "boundary",
-   "all content groups"
+   "grape list set by law (there is none)",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -80,5 +81,74 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Vines are old here, but the great terraces go back to the 11th century, when Benedictine and Cistercian monks owned the land. Many generations of growers have kept up the stone walls since. In 2007 UNESCO put the terraces of Lavaux on the World Heritage list.",
+  "key_dates": [
+   {
+    "year": 2007,
+    "event": "Lavaux becomes a UNESCO World Heritage site"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.bak.admin.ch/dam/bak/en/dokumente/baukultur/archaelogie-denkmalpflege/factsheet-lavaux.pdf.download.pdf/40_50_00_05-Lavaux%20vignoble%20en%20terrasses%20EN.pdf",
+    "title": "Lavaux, Vineyard Terraces: World Heritage fact sheet",
+    "publisher": "Federal Office of Culture, Switzerland",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://myvaud.ch/en/Z14243",
+    "title": "Lavaux, vineyard terraces",
+    "publisher": "Vaud tourism office",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "Summary, in our own words, of the pages of Swiss Wine, the Vaud tourism office and the Federal Office of Culture, and a fact sheet by the wine magazine VINUM.\n\nLavaux is a strip of steep, south-facing slopes above Lake Geneva. It runs for about 30 km, from the edge of Lausanne to Chillon Castle. There are about 800 hectares of vines. Growers speak of “three suns”: the one in the sky, the one mirrored by the lake, and the heat that the stone walls give back.\n\nTwo small places inside Lavaux have protected names of their own: Dézaley (about 54 hectares) and Calamin (about 16). In Dézaley vines grow at 385 to 550 metres. About 1,100 mm of rain falls each year and the average is 10.5 °C. The ground is chalky, with marl, sandstone and a natural concrete of pebbles left by the Rhône glacier.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.swisswine.com/en/swiss-wine-regions/vaud-wine-region",
+     "title": "Vaud wine region",
+     "publisher": "Swiss Wine",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.myvaud.ch/en/Z14230/the-vaudois-wine-regions-and-their-aoc-wines",
+     "title": "The Vaudois wine regions and their AOC wines",
+     "publisher": "Vaud tourism office",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://myvaud.ch/en/Z14243",
+     "title": "Lavaux, vineyard terraces",
+     "publisher": "Vaud tourism office",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.bak.admin.ch/dam/bak/en/dokumente/baukultur/archaelogie-denkmalpflege/factsheet-lavaux.pdf.download.pdf/40_50_00_05-Lavaux%20vignoble%20en%20terrasses%20EN.pdf",
+     "title": "Lavaux, Vineyard Terraces: World Heritage fact sheet",
+     "publisher": "Federal Office of Culture, Switzerland",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.vinum.eu/fileadmin/user_upload/Reportagen/2019/1911/1911_INT/1911_REPO_Dezaley/1911_Dezaley_Facts.pdf",
+     "title": "Dézaley: facts (2019)",
+     "publisher": "VINUM",
+     "accessed": "2026-12-22",
+     "tier": "reliable"
+    }
+   ]
+  }
  }
 }

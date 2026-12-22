@@ -14,9 +14,25 @@
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "sources": [
+    {
+     "url": "https://vins-cremants.lu/en/moselle/",
+     "title": "The Moselle",
+     "publisher": "Vins et Crémants Luxembourg",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/21271",
+     "title": "Moselle Luxembourgeoise: official single document (in French)",
+     "publisher": "European Commission, eAmbrosia",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "No single year. The state quality mark, the Marque Nationale, dates from 1935, and the protected name came in the 1980s. The EU register dates its protection from 1973."
   },
-  "governing_body": null,
+  "governing_body": "Institut viti-vinicole (IVV), Remich",
   "eu_protection_date": "1973-09-18"
  },
  "identity_sources": [
@@ -87,7 +103,7 @@
    "silvaner-gruen"
   ],
   "unresolved": [],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "note": "The official document allows 15 grapes. Rivaner is the local name for Müller-Thurgau.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -156,9 +172,23 @@
    "Wine"
   ],
   "rules": {
-   "max_yield_hl_ha": 140.0
+   "max_yield_hl_ha": 140.0,
+   "ageing": [
+    {
+     "term": "Crémant de Luxembourg",
+     "rule": "Sparkling wine from hand-picked grapes; at least 9 months on the yeast in the bottle"
+    }
+   ],
+   "note": "The document shown gives no planting density. Late-harvest, ice and straw wines follow a national rule of 2001 that is not summarised here."
   },
   "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/21271",
+    "title": "Moselle Luxembourgeoise: official single document (in French)",
+    "publisher": "European Commission, eAmbrosia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
     "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
@@ -171,11 +201,11 @@
  },
  "official_texts": {
   "wine": {
-   "text": "Vins de l'AOP Moselle Luxembourgeoise -Vins blancs Description textuelle concise L'acidité des vins de l'AOP Moselle Luxembourgeoise varie selon le cépage et se situe normalement entre 5g/l – 9g/l (exprimé en acide tartrique). La majorité des vins blancs luxembourgeois contient entre 5g-12g de sucres résiduels par litre et présente un taux d’alcool entre 11 % vol et 13 % vol. Les coteaux de la Moselle luxembourgeoise offrent de bonnes conditions de maturation pour les cépages blancs. Ces cépages vinifiés en mono cépage trouvent ainsi leur pleine expression et donnent des vins vifs et racés (issus p. ex. de l’elbling, du pinot blanc et du riesling) ou plus ronds et aromatiques de bonne expression (à base de rivaner, d’auxerrois et de pinot gris). Caractéristiques analytiques générales Titre alcoométrique total maximum (en % du volume) Titre alcoométrique acquis minimal (en % du volume) Acidité totale minimal Acidité volatile maximum (en milliéquivalents par litre) Teneur maximum en anhydride sulfureux total (en milligrammes par litre) Vins de l'AOP Moselle Luxembourgeoise -Vins rouges/rosés Description textuelle concise Les vins rouges sont issus du Pinot noir, Pinot noir précoce, St Laurent et Gamay. Leur acidité est généralement plus basse que celle du vin blanc et se situe entre 4 g/l et 6 g/l. ...",
+   "text": "Most wines are white and made from one grape. Elbling, Pinot Blanc and Riesling give lively wines. Rivaner, Auxerrois and Pinot Gris give rounder, more scented ones.\n\nMost whites have 11 to 13% alcohol and a little sugar, 5 to 12 g per litre. Acidity is usually 5 to 9 g per litre.\n\nReds and rosés come from Pinot Noir, Pinot Noir Précoce, Saint Laurent and Gamay. Their acidity is lower, at 4 to 6 g per litre.",
    "original": "Vins de l'AOP Moselle Luxembourgeoise -Vins blancs Description textuelle concise L’acidité des vins de l’AOP Moselle Luxembourgeoise varie selon le cépage et se situe normalement entre 5g/l – 9g/l (exprimé en acide tartrique). La majorité des vins blancs luxembourgeois contient entre 5g-12g de sucres résiduels par litre et présente un taux d’alcool entre 11 % vol et 13 % vol. Les coteaux de la Moselle luxembourgeoise offrent de bonnes conditions de maturation pour les cépages blancs. Ces cépages vinifiés en mono cépage trouvent ainsi leur pleine expression et donnent des vins vifs et racés (issus p. ex. de l’elbling, du pinot blanc et du riesling) ou plus ronds et aromatiques de bonne expression (à base de rivaner, d’auxerrois et de pinot gris). Caractéristiques analytiques générales Titre alcoométrique total maximal (en % du volume) Titre alcoométrique acquis minimal (en % du volume) Acidité totale minimale Acidité volatile maximale (en milliéquivalents par litre) Teneur maximale en anhydride sulfureux total (en milligrammes par litre) Vins de l'AOP Moselle Luxembourgeoise -Vins rouges/rosés Description textuelle concise Les vins rouges sont issus du Pinot noir, Pinot noir précoce, St. Laurent et Gamay. Leur acidité est généralement plus basse que celle du vin blanc et se situe entre 4 g/l et 6 g/l. …",
-   "lang": "de",
+   "lang": "fr",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -183,16 +213,16 @@
      "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
      "accessed": "2026-12-12",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PDO-LU-A0452_sd0.txt. Machine translation (Argos Translate, offline) of the official German text; the original is shown alongside."
+     "note": "Text saved as pipeline/raw/specs/PDO-LU-A0452_sd0.txt. Translated for this atlas from the official French text; the original is shown alongside."
     }
    ]
   },
   "link": {
-   "text": "La surface occupée par le vignoble se compose d'un sol dont les origines diverses remontent à l'époque géologique Trias. Plus de la moitié des vignes exploitées, principalement dans le Canton de Remich, bénéficie de sols profonds. Ici l'alliance du gypse et des marnes keupériennes permet de produire des vins harmonieusement ronds et plus moelleux. L'autre partie se situe dans le Canton de Grevenmacher. Un en déblais d'érosion, que sillonnent des couches imperméables, off calcaire conchylien qui confère aux vins un caractère plus dur en leur jeunesse, pour par la suite en faire des vins de races remarquables.",
+   "text": "The vineyard lies on old rocks from the Triassic period, and it has two parts.\n\nMore than half of the vines grow in the south, mostly in the canton of Remich. The soil is deep, with gypsum and marl. Wines from here are round and soft.\n\nIn the north, in the canton of Grevenmacher, the ground is shell limestone. Wines from here are firmer when young and can become very fine with time.",
    "original": "La surface occupée par le vignoble se compose d'un sol dont les origines diverses remontent à l'époque géologique Trias. Plus de la moitié des vignes exploitées, principalement dans le Canton de Remich, bénéficie de sols profonds. Ici l'alliance du gypse et des marnes keupériennes permet de produire des vins harmonieusement ronds et plus moelleux. L'autre partie se situe dans le Canton de Grevenmacher. Un sol en déblais d'érosion, que sillonnent des couches imperméables, offre son calcaire conchylien qui confère aux vins un caractère plus dur en leur jeunesse, pour par la suite en faire des vins de races remarquables.",
-   "lang": "de",
+   "lang": "fr",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -200,7 +230,7 @@
      "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
      "accessed": "2026-12-12",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PDO-LU-A0452_sd0.txt. Machine translation (Argos Translate, offline) of the official German text; the original is shown alongside."
+     "note": "Text saved as pipeline/raw/specs/PDO-LU-A0452_sd0.txt. Translated for this atlas from the official French text; the original is shown alongside."
     }
    ]
   }
@@ -217,13 +247,46 @@
      "Vin de Paille"
     ],
     "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
-  "checked": "2026-12-15"
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "Celts, Gauls and Romans grew vines along the Moselle, and monasteries spread them further in the Middle Ages. After the hard winter of 1709 the Moselle was once again the only wine area in the country. In the late 19th century about 90% of the vineyard was Elbling, which went to Germany for blending. In 1922 Luxembourg made a customs union with Belgium, and growers began to plant other grapes. A wine institute opened in Remich in 1925, a state quality mark followed in 1935, and the protected name came in the 1980s.",
+  "key_dates": [
+   {
+    "year": 1709,
+    "event": "A hard winter leaves the Moselle as the only wine area"
+   },
+   {
+    "year": 1922,
+    "event": "Customs union with Belgium"
+   },
+   {
+    "year": 1925,
+    "event": "A state wine institute opens in Remich"
+   },
+   {
+    "year": 1935,
+    "event": "The Marque Nationale, a state quality mark"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://vins-cremants.lu/en/moselle/",
+    "title": "The Moselle",
+    "publisher": "Vins et Crémants Luxembourg",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://luxembourg.public.lu/en/visit/flavours/moselle-a-grape-and-wine-growing-region.html",
+    "title": "The Moselle, a grape and wine-growing region",
+    "publisher": "Government of Luxembourg",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }

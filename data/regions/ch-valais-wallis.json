@@ -50,7 +50,8 @@
   "expert_reviewed": false,
   "missing": [
    "boundary",
-   "all content groups"
+   "grape list set by law (there is none)",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -88,5 +89,58 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Valais keeps very old local grapes. Rèze and Humagne Blanc are named in a document of 1313, Heida in 1586 and Petite Arvine in 1602. In 1848 Chasselas and Pinot Noir arrived from the neighbouring canton of Vaud. Chasselas became Fendant, the best-known white wine here, and the red blend Dôle followed in the 1850s. The protected name, or AOC, was brought in from 1990.",
+  "key_dates": [
+   {
+    "year": 1313,
+    "event": "Rèze and Humagne Blanc are named"
+   },
+   {
+    "year": 1602,
+    "event": "Petite Arvine is named"
+   },
+   {
+    "year": 1848,
+    "event": "Chasselas and Pinot Noir arrive from Vaud"
+   },
+   {
+    "year": 1990,
+    "event": "The AOC rules begin"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://swisswinevalais.ch/media/kzlhowem/ivv-brochure-2023-fr-web.pdf",
+    "title": "Valais wines, brochure 2023 (in French)",
+    "publisher": "Interprofession de la vigne et du vin du Valais",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "Summary, in our own words, of the pages and brochure of the Swiss and Valais wine bodies.\n\nValais is the upper valley of the Rhône, high in the Alps. It is the largest wine canton of Switzerland, with 4,636 hectares, about a third of all Swiss vines. The mountains keep rain away: only about 650 mm falls each year, with around 2,500 hours of sun. A warm, dry wind called the foehn helps the grapes ripen. At Visperterminen vines climb to 1,100 metres.\n\nSoils change along the valley. Lower down, from Martigny to Saillon, there is granite under fine wind-blown dust. From Sion to Sierre the ground is very chalky. There are also slate, old glacier stones, and fans of gravel such as the one at Chamoson.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.swisswine.com/en/swiss-wine-regions/valais-wine-region",
+     "title": "Valais wine region",
+     "publisher": "Swiss Wine",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://swisswinevalais.ch/media/kzlhowem/ivv-brochure-2023-fr-web.pdf",
+     "title": "Valais wines, brochure 2023 (in French)",
+     "publisher": "Interprofession de la vigne et du vin du Valais",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ]
+  }
  }
 }
