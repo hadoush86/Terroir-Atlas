@@ -13,10 +13,27 @@
   "register_id": "PDO-AT-A0205",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 2020,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011163",
+     "title": "DAC-Verordnung „Wachau“, consolidated text",
+     "publisher": "Rechtsinformationssystem des Bundes (RIS), Republic of Austria",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.vinea-wachau.at/das-weinbaugebiet/die-wachau",
+     "title": "Die Wachau",
+     "publisher": "Vinea Wachau",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "The year of the Wachau DAC decree (Federal Law Gazette II No. 200/2020). The name is far older: the growers’ association says it was first recorded in 830."
   },
-  "governing_body": null,
+  "governing_body": "Regionales Weinkomitee Wachau",
   "eu_protection_date": "1996-11-15",
   "national_tier": "DAC",
   "tier_note": "Districtus Austriae Controllatus: the area's regionally typical quality wine, with its own grapes and rules set by the DAC-Verordnung „Wachau“ (in force on 12 Dec 2026). Wines that do not meet it are sold under the wider region's name.",
@@ -174,7 +191,8 @@
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [
-   "veltliner-gruen"
+   "veltliner-gruen",
+   "riesling-weiss"
   ],
   "principal_source": {
    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -192,9 +210,44 @@
   ],
   "rules": {
    "max_yield_hl_ha": 67.5,
-   "max_yield_kg_ha": 9000.0
+   "max_yield_kg_ha": 9000.0,
+   "must_weight": [
+    {
+     "term": "Qualitätswein",
+     "value": 15,
+     "unit": "KMW"
+    },
+    {
+     "term": "Kabinett",
+     "value": 17,
+     "unit": "KMW"
+    },
+    {
+     "term": "Spätlese",
+     "value": 19,
+     "unit": "KMW"
+    }
+   ],
+   "enrichment": "Not allowed for single-vineyard wine (Riedenwein).",
+   "single_vineyard": "A Riedenwein must come from Grüner Veltliner or Riesling. No, or hardly noticeable, oak taste. The village must be named with the vineyard, and brand names used by a single estate are not allowed.",
+   "vineyard_practice": "All grapes for Wachau DAC must be picked by hand.",
+   "note": "Wachau DAC has three levels. Regional wine (Gebietswein) may come from 17 grapes. Village wine (Ortswein) may come from nine: Grüner Veltliner, Riesling, Pinot Blanc, Pinot Gris, Chardonnay, Neuburger, Muskateller, Sauvignon Blanc and Traminer. Up to 15% of other quality grapes is tolerated at each level. Glass bottles only; 1-litre and 2-litre bottles are not allowed. Steinfeder, Federspiel and Smaragd are marks of the association Vinea Wachau, not law."
   },
   "sources": [
+   {
+    "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011163",
+    "title": "DAC-Verordnung „Wachau“, consolidated text",
+    "publisher": "Rechtsinformationssystem des Bundes (RIS), Republic of Austria",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-AT-A0205",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   },
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
     "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
@@ -207,11 +260,11 @@
  },
  "official_texts": {
   "wine": {
-   "text": "Analysis characteristics: \"Wachau\" is produced primarily as \"quality wine\"; The juice of the grapes must have a minimum must weight of 15° Klosterneuburger Mostwaage (= 9.5%vol). the minimum actual alcoholic strength by volume is 9 % vol. and the minimum acidity is 4 g/l. Further analysis features can be taken from the product specification \"Wachau\" is also produced in other forms (e.g. \"Kabinett\", \"Spätlese\", \"Eiswein\", etc.). The associated analytical characteristics are given in the product specification. Organoleptic properties: the predominant organoleptics can be characterized as fruity, dry, aromatic and powerful; Further organoleptic properties are found in the product specification.",
+   "text": "The grape juice must reach at least 15° KMW, which equals 9.5% vol of potential alcohol. The wine must have at least 9% vol of actual alcohol and at least 4 g/l of acidity.\n\nThe wines are mostly fruity, dry, aromatic and powerful.",
    "original": "Analysemerkmale: \"Wachau\" wird in erster Linie als „Qualitätswein\" produziert; dabei muss der Saft der Trauben ein Mindestmostgewicht von 15° Klosterneuburger Mostwaage (= 9,5%vol) aufweisen. der vorhandene Mindestalkoholgehalt beträgt 9 % vol. und der Mindestsäuregehalt beträgt 4 g/l. Weitere Analysenmerkmale können der Produktspezifikation entnommen werden \"Wachau\" wird daneben auch in anderen Ausprägungen (z.B. \"Kabinett\", \"Spätlese\", \"Eiswein\", etc.) produziert. Die zugehörigen Analysemerkmale sind der Produktspezifikation zu entnehmen. Organoleptische Eigenschaften: Die vorherrschende Organoleptik kann als fruchtig, trocken, aromatisch und kraftvoll charakterisiert werden; weitere organoleptische Eigenschaften finden sich in der Produktspezifikation.",
    "lang": "de",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -219,16 +272,16 @@
      "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
      "accessed": "2026-12-12",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PDO-AT-A0205_sd0.txt. Machine translation (Argos Translate, offline) of the official German text; the original is shown alongside."
+     "note": "Text saved as pipeline/raw/specs/PDO-AT-A0205_sd0.txt. Translated for this atlas from the official German text; the original is shown alongside."
     }
    ]
   },
   "link": {
-   "text": "Geographical area information In millions of years, the Danube has dug its winding path through the Gföhler Gneis, creating primordial rock weathering soils. In the post-glacial period, flight sand settled in the wind shadow of the mountains, so that on the eastern sides of the primordial stone slopes often loess rests formed. These geological terrain conditions are connected with the stone terraces already laid out in the Middle Ages for better management of the steep slopes on the Danube and also characterize a striking picture of the Wachau landscape. The climate is also tense, because here two strong influences meet – not frontally, but closely interlinked: the West Atlantic and the East Pannonian climate. Depending on the slope, exposure, terrain formation as well as heat-storing walls and rocks of the terraces, microclimate zones are effective. The hot, dry summers and the severe winters are balanced by the large water area of the Danube. The cool fall winds from the northern Waldviertel provide especially in the months before the harvest for large fluctuations between day and night temperature. Information on the product: The Wachau produces mainly white wines (about 85% of the wine-growing area), the main varieties are Grüner Veltliner and Rheinriesling. The predominant organoleptics of wines can be characterized as fruity, dry, aromatic and powerful. For red wine, the variety Zweigelt dominates, also in dry and fruity form. causal relationship: the primordial rock weathering soils of the terrace layers predominant in Wachau are very suitable for the production of Rheinriesling; the Loessboden form the basis for the production of strong and rich Grüne Veltliner wines. The often pronounced small climates, the heat-storing walls and rocks as well as the hot, dry summers and the severe winters ensure a pronounced varietal aroma of the Wachau wines. This varietal aroma is further reinforced by large fluctuations between daytime and nighttime temperature occurring especially in the months before harvest. Due to the predominantly family-run winegrowing structure, the traditional style of winemaking is passed on across generations, which also contributes to the distinctive character of Wachau wines.",
+   "text": "The Danube has cut its valley through hard, ancient rock, the Gföhl gneiss. The soils on the slopes are weathered from this ancient rock. After the Ice Age, wind-blown dust settled in the lee of the hills, so many east-facing slopes carry loess. In the Middle Ages people built the stone terraces that make the steep slopes usable.\n\nTwo climates meet here: the Atlantic one from the west and the Pannonian one from the east. The stone walls store heat, and each slope has small climate zones of its own. The wide water of the Danube evens out the hot, dry summers and the severe winters. Cool winds from the Waldviertel bring large differences between day and night before the harvest, which build aroma.\n\nAbout 85% of the vineyards are white, the document says, mainly Grüner Veltliner and Riesling. Among the reds, Zweigelt leads, also dry and fruity. The rocky terraces suit Riesling; loess gives powerful, rich Grüner Veltliner. Family growers pass the style on from one generation to the next.",
    "original": "Angaben zum geografischen Gebiet In Jahrmillionen hat sich die Donau ihren windungsreichen Weg durch den Gföhler Gneis gegraben, dabei entstanden Urgesteinsverwitterungsböden. In der Nacheiszeit setzte sich im Windschatten der Berge Flugsand ab, sodass sich an den Ostseiten der Urgesteinshänge vielfach Lössauflagen bildeten. Diese geologischen Geländeverhältnisse stehen in Verbindung mit den bereits im Mittelalter angelegten Steinterrassen zur besseren Bewirtschaftung der Steillagen an der Donau und prägen darüber hinaus markante Bild der Wachauer Landschaft. Spannungsreich ist auch das Klima, denn hier treffen zwei starke Einflüsse aufeinander – nicht frontal, sondern eng verzahnt: das westlich-atlantische und das östlich-pannonische Klima. Je nach Hanglage, Exposition, Geländeformation sowie durch wärmespeichernde Mauern und Felsen der Terrassen werden Kleinstklimazonen wirksam. Die heißen, trockenen Sommer und die strengen Winter werden durch die große Wasserfläche der Donau ausgeglichen. Die kühlen Fallwinde aus dem nördlichen Waldviertel sorgen speziell in den Monaten vor der Ernte für große Schwankungen zwischen Tag und Nachttemperatur. Angaben zum Erzeugnis: In der Wachau werden vorwiegend Weißweine (ca. 85% der Weinbaufläche) erzeugt, die Hauptsorten sind Grüner Veltliner und Rheinriesling. Die vorherrschende Organoleptik der Weine kann als fruchtig, trocken, aromatisch und kraftvoll charakterisiert werden. Bei Rotwein dominiert die Sorte Zweigelt, ebenfalls in trockener und fruchtiger Ausprägung. Kausaler Zusammenhang: Die in der Wachau vorherrschenden Urgesteinsverwitterungsböden der Terrassenlagen sind sehr gut geeignet für die Produktion von Rheinriesling; die Lössböden bilden die Grundlage für die Produktion von kräftigen und gehaltvollen Grüne Veltliner Weinen. Die vielfach ausgeprägten Kleinklimate, die wärmespeichernde Mauern und Felsen sowie die heißen, trockenen Sommer und die strengen Winter sorgen für eine ausgeprägte Sortenaromatik der Wachauer Weine. Verstärkt wird dieses Sortenaromatik noch durch speziell in den Monaten vor der Ernte auftretende große Schwankungen zwischen Tag-und Nachttemperatur. Durch die überwiegend familienbetriebliche Winzerstruktur erfolgt überdies eine generationenübergreifende Weitergabe des traditionellen Stils der Weinbereitung, was zusätzlich zum ausgeprägten Charakter der Wachauer Weine beiträgt.",
    "lang": "de",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -236,7 +289,7 @@
      "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
      "accessed": "2026-12-12",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PDO-AT-A0205_sd0.txt. Machine translation (Argos Translate, offline) of the official German text; the original is shown alongside."
+     "note": "Text saved as pipeline/raw/specs/PDO-AT-A0205_sd0.txt. Translated for this atlas from the official German text; the original is shown alongside."
     }
    ]
   }
@@ -261,13 +314,60 @@
      "Classic (Klassik)"
     ],
     "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1996-11-15; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
-  "checked": "2026-12-15"
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "The Romans already grew vines here, and wine growing had its first great period under the Carolingians. The name Wachau was first recorded in 830. Many vineyard names go back to the 13th century. In 1983 growers founded the association Vinea Wachau; its style names Steinfeder, Federspiel and Smaragd date from 1984 onwards. The dry-stone terraces are part of a UNESCO World Heritage landscape. The DAC decree followed in 2020.",
+  "key_dates": [
+   {
+    "year": 830,
+    "event": "First record of the name Wachau"
+   },
+   {
+    "year": 1983,
+    "event": "Vinea Wachau founded"
+   },
+   {
+    "year": 1984,
+    "event": "First of the style names of the association"
+   },
+   {
+    "year": 2020,
+    "event": "Wachau DAC decree"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.vinea-wachau.at/das-weinbaugebiet/die-wachau",
+    "title": "Die Wachau",
+    "publisher": "Vinea Wachau",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.vinea-wachau.at/vinea-wachau/vinea-wachau",
+    "title": "Vinea Wachau",
+    "publisher": "Vinea Wachau",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.vinea-wachau.at/das-weinbaugebiet/trockensteinmauern",
+    "title": "Trockensteinmauern",
+    "publisher": "Vinea Wachau",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011163",
+    "title": "DAC-Verordnung „Wachau“, consolidated text",
+    "publisher": "Rechtsinformationssystem des Bundes (RIS), Republic of Austria",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }

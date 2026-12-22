@@ -775,6 +775,58 @@ G.update({
     },
 })
 
+# Batch 7, chunk 3: Austria's grapes
+BML = lambda slug, name: S5(f'https://www.bmluk.gv.at/themen/lebensmittel/trad-lebensmittel/getraenke/{slug}.html', f'{name} (traditional foods register)', 'Austrian Federal Ministry of Agriculture (BMLUK)')
+A_GV, A_ZW, A_BF = BML('gruener_veltliner', 'Grüner Veltliner'), BML('zweigelt', 'Zweigelt'), BML('blaufraenkisch', 'Blaufränkisch')
+WB7 = lambda path, title: S5(f'https://www.weinburgenland.at/{path}/', title, 'Wein Burgenland')
+D_LEM = D7('89/lemberger', 'Lemberger')
+G.update({
+    'veltliner-gruen': {
+        'also_called': 'Grüner, Veltliner or Weißgipfler; Grüner Muskateller in the past',
+        'grown_in': 'Austria, above all Lower Austria (Niederösterreich); also Hungary, Czechia and Slovakia',
+        'say': {'text': 'Grüner Veltliner', 'ipa': '[ˌɡʁyːnɐ fɛltˈliːnɐ]', 'easy': 'GROO-ner felt-LEE-ner', 'src': [WIKTDE('Grüner_Veltliner')]},
+        'taste': {'text': 'Spicy, peppery and fruity, most often like apple, with a touch of white pepper. Very ripe wines can show mango, passion fruit or pineapple. With age come bread, nuts and almonds.', 'src': [A_GV]},
+        'serving': {'text': 'General guide for white wine: 9–11 °C when young and light, 11–13 °C when ripe and full.', 'src': [D_TEMP]},
+        'food': {'text': 'Wiener schnitzel, boiled beef (Tafelspitz), a cold platter or semi-hard cheese. Fuller wines suit Asian and Middle Eastern dishes; ice wine goes with dessert.', 'src': [A_GV]},
+        'history': {'text': 'Records from the 18th century show it in Lower Austria under the wrong name Grüner Muskateller. By 1863 it was called the most widespread grape of Lower Austria. For a long time it was a grape for simple mass wine; lower yields changed that. In 2003 a Grüner Veltliner from the Weinviertel became Austria’s first DAC wine.', 'src': [A_GV]},
+        'about': {'text': 'Austria’s most planted grape: about a third of all vineyards, some 14,600 ha (2021). Despite the name it is not closely related to Roter Veltliner. One parent is Traminer (Savagnin). Austrian researchers found the other in 2000, a single old vine at St. Georgen in Burgenland; the VIVC catalogue lists only the first.', 'src': [A_GV, VIVC5(12930, 'VELTLINER GRUEN')]},
+        'try': [
+            {'id': 'at-weinviertel', 'why': 'The largest plantings, and the peppery style', 'src': [A_GV]},
+            {'id': 'at-wachau', 'why': 'Powerful wines from Danube terraces', 'src': [A_GV]},
+            {'id': 'at-kamptal', 'why': 'Fruity wines with fine spice', 'src': [A_GV]},
+        ],
+    },
+    'zweigeltrebe-blau': {
+        'also_called': 'Blauer Zweigelt or Rotburger',
+        'grown_in': 'Austria (Lower Austria and Burgenland); also Hungary and Czechia',
+        'say': {'text': 'Zweigelt', 'ipa': '[ˈt͡svaɪ̯ɡl̩t]', 'easy': 'TSVYE-gelt', 'src': [WIKTDE('Zweigelt')]},
+        'taste': {'text': 'Intense cherry, often sour cherry, and berries, with light spice. The acidity is pleasant and the tannin very gentle. Fruity when young, rounder with time.', 'src': [A_ZW]},
+        'serving': {'text': 'General guide for red wine: 14–16 °C when light, 16–18 °C when ripe and full.', 'src': [D_TEMP]},
+        'food': {'text': 'Salads, pasta, game, lamb, beef or poultry, and soft or semi-hard cheese.', 'src': [A_ZW]},
+        'history': {'text': 'Friedrich Zweigelt crossed it in 1922 at the wine school in Klosterneuburg, near Vienna. The first trial vineyards were in Langenlois. It was first named Rotburger, after Klosterneuburg, but growers already knew it as Zweigelt, the name in use since 1975. After 1985 it overtook Blauer Portugieser as Austria’s leading red grape.', 'src': [A_ZW]},
+        'about': {'text': 'Austria’s most planted red grape, a crossing of St. Laurent and Blaufränkisch. It covers more than 6,200 ha, about 13% of the country’s vineyards. It ripens early, resists frost and rot, and crops heavily, so careful growers keep the yield low.', 'src': [A_ZW, VIVC5(13484, 'ZWEIGELTREBE BLAU')]},
+        'try': [
+            {'id': 'at-neusiedlersee', 'why': 'Full, juicy Zweigelt, the area’s main grape', 'src': [WB7('wein-im-burgenland', 'Wein im Burgenland')]},
+            {'id': 'at-carnuntum', 'why': 'Zweigelt from east of Vienna, alone or with Blaufränkisch', 'src': [A_ZW, A_BF]},
+        ],
+    },
+    'blaufraenkisch': {
+        'also_called': 'Lemberger or Limberger in Germany; Kékfrankos in Hungary; Frankovka in several Slavic languages',
+        'grown_in': 'Austria (Burgenland and Carnuntum), Germany (Württemberg), Hungary and Slovenia',
+        'say': {'text': 'Blaufränkisch', 'ipa': '[ˈblaʊ̯ˌfʁɛŋkɪʃ]', 'easy': 'BLOW-frenk-ish (blow rhymes with cow)', 'src': [WIKTDE('Blaufränkisch')]},
+        'taste': {'text': 'Blackberry and sour cherry, earthy and mineral notes, sometimes chocolate. Fresh and lively, with firm tannin and a little more acidity than most Austrian reds.', 'src': [A_BF]},
+        'serving': {'text': 'General guide for red wine: 16–18 °C when ripe and full, 18–20 °C for tannic or oak-aged reds.', 'src': [D_TEMP]},
+        'food': {'text': 'Roast or grilled beef and lamb, game, pasta, savoury bakes, pâté and cheese. Light ones suit cold snacks or a summer barbecue.', 'src': [A_BF, D_LEM]},
+        'history': {'text': 'It is on record in Austria from the late 18th century, around Vöslau south of Vienna. The name was fixed at a congress in Colmar in 1875. The German name Limberger points to the village of Limberg in Lower Austria. In the 20th century it became the main grape of the Mittelburgenland, which has called itself Blaufränkischland since 1989.', 'src': [A_BF, WB7('weinbaugebiete', 'Weinbaugebiete')]},
+        'about': {'text': 'A black grape that covers about 6% of Austria’s vineyards, and 1,917 ha in Germany (2023). It is a parent of Zweigelt. One of its own parents is the old white grape Heunisch (Gouais Blanc). The other is Blaue Zimmettraube in the VIVC catalogue; the Austrian ministry calls it Sbulzina. The catalogue puts its origin in Slovenia; the ministry counts it as native to Austria.', 'src': [A_BF, D_LEM, VIVC5(1459, 'BLAUFRAENKISCH')]},
+        'try': [
+            {'id': 'at-mittelburgenland', 'why': 'More than half the vineyards are Blaufränkisch', 'src': [A_BF]},
+            {'id': 'at-eisenberg', 'why': 'Mineral, fresh and long-lived', 'src': [A_BF, WB7('weinbaugebiete', 'Weinbaugebiete')]},
+            {'id': 'de-wurttemberg', 'why': 'The German home, as Lemberger', 'src': [D_LEM]},
+        ],
+    },
+})
+
 
 if __name__ == '__main__':
     PRICE_KEY = re.compile(r'price|cost|budget|prix|preis|precio|prezzo', re.I)

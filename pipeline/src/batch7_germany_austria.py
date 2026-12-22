@@ -225,7 +225,171 @@ def german(rid, x):
         (ROOT / p).write_text(json.dumps(s, ensure_ascii=False, separators=(',', ':')))
 
 
+# ---- Austria: Wachau, Kamptal, Burgenland ----
+RIS = lambda n, name: S(f'https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer={n}', f'DAC-Verordnung „{name}“, consolidated text', 'Rechtsinformationssystem des Bundes (RIS), Republic of Austria')
+RIS_WA, RIS_KA = RIS(20011163, 'Wachau'), RIS(20012689, 'Kamptal')
+VW = lambda path, title: S(f'https://www.vinea-wachau.at/{path}', title, 'Vinea Wachau')
+VW_AREA, VW_CLUB = VW('das-weinbaugebiet/die-wachau', 'Die Wachau'), VW('vinea-wachau/vinea-wachau', 'Vinea Wachau')
+VW_STYLE, VW_WALL = VW('vinea-wachau/die-vinea-stilrichtungen', 'Die Vinea-Stilrichtungen'), VW('das-weinbaugebiet/trockensteinmauern', 'Trockensteinmauern')
+KT = lambda path, title: S(f'https://www.weinkultur-kamptal.at/{path}', title, 'Weinkultur Kamptal')
+KT_DAC, KT_SITES = KT('der-wein-im-kamptal/kamptal-dac/', 'Kamptal DAC'), KT('der-wein-im-kamptal/lagen/', 'Lagen')
+WB_AREAS, WB_WINE = S('https://www.weinburgenland.at/weinbaugebiete/', 'Weinbaugebiete', 'Wein Burgenland'), S('https://www.weinburgenland.at/wein-im-burgenland/', 'Wein im Burgenland', 'Wein Burgenland')
+AT_TAIL = ' Style names are as the specification gives them; the English labels and grape rules are our translation.'
+KMW = lambda term, v: {'term': term, 'value': v, 'unit': 'KMW'}
+AT_MUST = [KMW('Qualitätswein', 15), KMW('Kabinett', 17), KMW('Spätlese', 19)]
+AT_LEVELS = {'Weißwein': 'White wine', 'Rotwein': 'Red wine', 'Qualitätswein': 'Quality wine from this area (from 15° KMW)', 'Kabinett': 'Quality wine from riper grapes (from 17° KMW)',
+             'Spätlese': 'Late harvest, from fully ripe grapes (from 19° KMW)', 'Auslese': 'From carefully selected ripe bunches', 'Beerenauslese': 'Sweet wine from selected, very ripe berries', 'Ausbruch': 'Noble-sweet wine from selected berries, a term linked with Rust in Burgenland',
+             'Trockenbeerenauslese': 'Very sweet wine from selected, shrivelled berries', 'Eiswein': 'Ice wine, pressed from frozen grapes', 'Strohwein': 'Straw wine, from grapes dried for at least three months', 'Schilfwein': 'Reed wine, from grapes dried for at least three months',
+             'Qualitätsschaumwein': 'Quality sparkling wine', 'Reserve': 'Traditional label term, optional', 'Classic (Klassik)': 'Traditional label term, optional'}
+KMW_NOTE = 'Must weight in degrees KMW (Klosterneuburger Mostwaage) measures how much sugar the grape juice holds.'
+GLASS = 'Glass bottles only; 1-litre and 2-litre bottles are not allowed.'
+KA5 = [('veltliner-gruen', 'Grüner Veltliner'), ('riesling-weiss', 'Riesling'), ('chardonnay-blanc', 'Chardonnay'), ('pinot-blanc', 'Weißburgunder'), ('pinot-gris', 'Grauburgunder')]
+AT = {
+    'at-wachau': {
+        'year': (2020, 'The year of the Wachau DAC decree (Federal Law Gazette II No. 200/2020). The name is far older: the growers’ association says it was first recorded in 830.', [RIS_WA, VW_AREA]), 'body': 'Regionales Weinkomitee Wachau',
+        'history': ('The Romans already grew vines here, and wine growing had its first great period under the Carolingians. The name Wachau was first recorded in 830. Many vineyard names go back to the 13th century. In 1983 growers founded the association Vinea Wachau; its style names Steinfeder, Federspiel and Smaragd date from 1984 onwards. The dry-stone terraces are part of a UNESCO World Heritage landscape. The DAC decree followed in 2020.',
+                    [(830, 'First record of the name Wachau'), (1983, 'Vinea Wachau founded'), (1984, 'First of the style names of the association'), (2020, 'Wachau DAC decree')], [VW_AREA, VW_CLUB, VW_WALL, RIS_WA]),
+        'wine': 'The grape juice must reach at least 15° KMW, which equals 9.5% vol of potential alcohol. The wine must have at least 9% vol of actual alcohol and at least 4 g/l of acidity.\n\nThe wines are mostly fruity, dry, aromatic and powerful.',
+        'link': 'The Danube has cut its valley through hard, ancient rock, the Gföhl gneiss. The soils on the slopes are weathered from this ancient rock. After the Ice Age, wind-blown dust settled in the lee of the hills, so many east-facing slopes carry loess. In the Middle Ages people built the stone terraces that make the steep slopes usable.\n\nTwo climates meet here: the Atlantic one from the west and the Pannonian one from the east. The stone walls store heat, and each slope has small climate zones of its own. The wide water of the Danube evens out the hot, dry summers and the severe winters. Cool winds from the Waldviertel bring large differences between day and night before the harvest, which build aroma.\n\nAbout 85% of the vineyards are white, the document says, mainly Grüner Veltliner and Riesling. Among the reds, Zweigelt leads, also dry and fruity. The rocky terraces suit Riesling; loess gives powerful, rich Grüner Veltliner. Family growers pass the style on from one generation to the next.',
+        'styles': AT_LEVELS, 'must': AT_MUST,
+        'rules': {'enrichment': 'Not allowed for single-vineyard wine (Riedenwein).',
+                  'single_vineyard': 'A Riedenwein must come from Grüner Veltliner or Riesling. No, or hardly noticeable, oak taste. The village must be named with the vineyard, and brand names used by a single estate are not allowed.',
+                  'vineyard_practice': 'All grapes for Wachau DAC must be picked by hand.',
+                  'note': 'Wachau DAC has three levels. Regional wine (Gebietswein) may come from 17 grapes. Village wine (Ortswein) may come from nine: Grüner Veltliner, Riesling, Pinot Blanc, Pinot Gris, Chardonnay, Neuburger, Muskateller, Sauvignon Blanc and Traminer. Up to 15% of other quality grapes is tolerated at each level. ' + GLASS + ' Steinfeder, Federspiel and Smaragd are marks of the association Vinea Wachau, not law.'},
+        'law': RIS_WA,
+        'note': KMW_NOTE + ' The single document lists these terms; since 2020 the DAC decree adds the levels region, village and single vineyard.' + AT_TAIL,
+        'summary': 'Mostly white, chiefly Grüner Veltliner and Riesling: fruity, dry, aromatic and powerful. Veltliner from loess is powerful and rich; Zweigelt reds are dry and fruity.',
+    },
+    'at-kamptal': {
+        'year': (2008, 'The year of the first Kamptal DAC decree. The decree in force today dates from 2024 (Federal Law Gazette II No. 250/2024).', [KT_DAC, RIS_KA]), 'body': 'Regionales Weinkomitee Kamptal',
+        'history': ('The Kamptal has been white-wine country from the beginning, and its style grew over centuries. Vineyards such as Heiligenstein, Käferberg and Loiserberg have carried their names for hundreds of years. The regional style was first written down in the DAC decree of 2008, for Grüner Veltliner and Riesling only. The decree of 2024 set it out more precisely and also admitted Chardonnay, Pinot Blanc and Pinot Gris.',
+                    [(2008, 'First Kamptal DAC decree'), (2024, 'New decree: five grapes and three levels of origin'), (2025, 'From this harvest, grapes must be certified organic or sustainable (small producers excepted)')], [KT_DAC, KT_SITES, RIS_KA]),
+        'wine': 'The grape juice must reach at least 15° KMW, which equals 9.5% vol of potential alcohol. The label states 12.0% or 12.5% vol of alcohol; in exceptional years the regional committee may allow 13% vol. Acidity is at least 4 g/l.\n\nUnder this document the name Kamptal may be used only for Grüner Veltliner or Riesling. The wines are mostly fruit-led and mineral.\n\nEditor’s note: this is the older document in the EU register. The Austrian decree of 2024 also admits Chardonnay, Pinot Blanc and Pinot Gris and sets new alcohol limits; see the rules on this page.',
+        'link': None,
+        'styles': None, 'must': [KMW('All wines', 15)],
+        'rules': {'sweetening': 'Always dry in style: residual sugar in g/l may not be higher than the acidity in g/l.',
+                  'single_vineyard': 'Riedenwein is medium to powerful and marked by its site. No dominant noble rot; oak from none to medium.',
+                  'vineyard_practice': 'From the 2025 harvest the grapes must be certified organic or carry the “Nachhaltig Austria” sustainability certificate. Producers of less than 5,000 litres of Kamptal DAC are exempt.',
+                  'varieties_note': 'Since the decree of 2024: Grüner Veltliner, Riesling, Chardonnay, Weißburgunder (Pinot Blanc) and Grauburgunder (Pinot Gris), alone or blended. The last three may be named only on the main label, the one with the legal details.',
+                  'note': 'Alcohol on the label: regional wine 11.5 to 12.5% vol, village and single-vineyard wine at least 12.0% vol. Village wine goes on sale from 1 March after the harvest. Wine labelled Reserve is submitted for its official test only from 1 July of the second year after the harvest. ' + GLASS},
+        'law': RIS_KA,
+        'note': KMW_NOTE + ' The levels follow the decree of 2024, which replaced the rules described in the older EU document.',
+        'summary': 'Dry whites, led by Grüner Veltliner (fruity, finely spicy) and Riesling (fragrant, elegant, mineral). Regional wines are light to medium, village wines medium, single-vineyard wines medium to powerful, sometimes with a touch of oak.',
+    },
+    'at-burgenland': {
+        'year': (None, 'No founding year is given: the checked sources do not name one. The EU register dates the protection from 19 February 1999. Burgenland has no DAC of its own; its smaller areas do.', [{'url': 'https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/', 'title': 'eAmbrosia PDO-AT-A0207 — Burgenland', 'publisher': 'European Commission, DG AGRI (eAmbrosia)', 'accessed': ACC, 'tier': 'official'}, WB_AREAS]), 'body': None,
+        'history': ('In 1524 the town of Rust was given the right to mark its wine barrels with a crowned “R”. In 1681 it bought its town rights from Emperor Leopold I, partly with 500 buckets of Ausbruch. That sweet wine was long the backbone of the local wine trade. From the late 1980s Burgenland’s growers were the driving force of Austria’s new red wines. Since 1989 the Mittelburgenland has called itself Blaufränkischland, after its main grape.',
+                    [(1524, 'Rust receives its wine privilege'), (1681, 'Rust buys its town rights'), (1989, 'Mittelburgenland begins to use the name Blaufränkischland')], [WB_AREAS, WB_WINE]),
+        'wine': 'The grape juice must reach at least 15° KMW, which equals 9.5% vol of potential alcohol. The wine must have at least 9% vol of actual alcohol and at least 4 g/l of acidity.\n\nThe range runs from lively, fruity whites through powerful, full-bodied reds to noble-sweet wines.',
+        'link': 'Loess and black earth lie mainly on the north-east shore of Lake Neusiedl. The Seewinkel, east of the lake, also has gravel, sand and salty soils. The slopes of the Leitha hills are limestone and slate, and the Mittelburgenland has heavy loam.\n\nSummers are dry and hot, winters cold with little snow. High humidity and autumn fog encourage noble rot, above all in the Seewinkel and around Rust, for sweet wines such as Beerenauslese and Trockenbeerenauslese. The lake, with its water and reed belt of 300 km², evens out the climate.\n\nWhite and red wines are made in about equal parts, the document says. The main whites are Welschriesling and Grüner Veltliner. Among the reds Zweigelt leads, either classic and fruity or powerful and dense. Trockenbeerenauslese and Eiswein are important too.\n\nLoess, loam and black earth suit powerful, dense reds; sand, slate and gravel give fruity, substantial whites. The lake keeps summer nights cool, which brings out the aroma of the grapes. On the slopes of the Eisenberg, in the south, the wines take on a fine mineral note.',
+        'styles': {**AT_LEVELS, 'Ausbruch': 'Noble-sweet wine from Rust, from selected berries with noble rot'}, 'must': AT_MUST,
+        'rules': {'note': 'Wine sold simply as Burgenland follows these general quality-wine rules. The smaller areas Neusiedlersee, Leithaberg, Ruster Ausbruch, Rosalia, Mittelburgenland and Eisenberg have DAC rules of their own; see their pages.'},
+        'law': None,
+        'note': KMW_NOTE + AT_TAIL,
+        'summary': None,
+    },
+}
+KA_LINK = """Some soils of the Kamptal are 270 million years old, from the Permian period. Loess, gravel and ancient bedrock make up the rest, with volcanic rock in places.
+
+Hot Pannonian air from the east meets cool air from the Waldviertel. Rain adds up to 550 to 600 mm a year, and the average temperature is above 9 °C. In low places late frost can strike until the middle of May.
+
+Grüner Veltliner is fruity with fine spice; Riesling is fragrant, elegant and mineral. Reserve wines are powerful with a pronounced grape aroma, sometimes with delicate notes of noble rot or oak.
+
+Steep terraces without loess give powerful, mineral, long-lived Riesling. Broad terraces of clay and loess give powerful, fruity Grüner Veltliner. Warm days and cool nights bring fine aroma and lively acidity."""
+AT['at-kamptal']['link'] = KA_LINK
+KA_LADDER = [('Gebietswein (regional wine)', 11.5, 'Der vorhandene Alkoholgehalt ist am Hauptetikett bei der Kategorie Gebietswein mit mindestens 11,5% vol. und maximal 12,5% vol. […] anzugeben.'),
+             ('Ortswein (village wine)', 12.0, 'bei den Kategorien Ortswein und Riedenwein mit mindestens 12,0% vol. anzugeben.'), ('Riedenwein (single-vineyard wine)', 12.0, 'bei den Kategorien Ortswein und Riedenwein mit mindestens 12,0% vol. anzugeben.')]
+KA_STYLES = [('Kamptal DAC (Gebietswein)', 'Regional wine: light to medium, no noticeable oak'), ('Kamptal DAC with a village name (Ortswein)', 'Village wine: medium-bodied, no noticeable oak'),
+             ('Kamptal DAC with a vineyard name (Riedenwein)', 'Single-vineyard wine: medium to powerful, at most medium oak'), ('Reserve', 'Released later: tested only from July of the second year')]
+
+
+def austrian(rid, x):
+    """Austrian areas: decree rules, plain-English versions of the two official texts, levels."""
+    p = f'data/regions/{rid}.json'
+    d = load(p)
+    cl, ot = d['classification'], d['official_texts']
+    y, note, src = x['year']
+    cl['year_created'] = {'value': y, **({'unit': 'year'} if y else {}), 'sources': src, 'note': note}
+    cl['governing_body'] = x['body']
+    text, dates, src = x['history']
+    d['history'] = {'text': text, 'key_dates': [{'year': a, 'event': b} for a, b in dates], 'sources': src}
+    for k in ('wine', 'link'):
+        ot[k].update(text=x[k], translated_by='editorial')
+        ot[k]['sources'] = [german_note(s) for s in ot[k]['sources']]
+    spec = {k: v for k, v in ot['wine']['sources'][0].items() if k != 'note'}
+    old = [s for s in d['styles']['sources'] if 'figshare' in s['url']]
+    keep = {k: v for k, v in d['styles']['rules'].items() if k.startswith('max_yield')}
+    d['styles']['rules'] = {**keep, 'must_weight': x['must'], **x['rules']}
+    d['styles']['sources'] = [s for s in (x['law'], spec, *old) if s]
+    g = d['grapes']
+    if rid == 'at-kamptal':
+        g['permitted'] = [i for i, _ in KA5]
+        g['spec_names'] = {**g['spec_names'], **{i: n for i, n in KA5[2:]}}
+        g['note'] = 'The five grapes of the Kamptal DAC decree of 2024. The older EU document names only Grüner Veltliner and Riesling.'
+        g['sources'] = [RIS_KA] + [s for s in g['sources'] if s['url'] != RIS_KA['url']]
+    if rid in ('at-kamptal', 'at-wachau'):  # both official texts name these two as the main grapes
+        g['principal'] = ['veltliner-gruen', 'riesling-weiss']
+    d['gaps']['items'] = [i for i in d['gaps']['items'] if i['what'] != 'Year the name was first recognised']
+    d['gaps']['checked'] = ACC
+    (ROOT / p).write_text(json.dumps(d, ensure_ascii=False, indent=1))
+    p = f'data/wines/{rid}.json'
+    w = load(p)
+    st = w['styles']
+    if rid == 'at-kamptal':
+        gr = [{'id': i, 'name': n} for i, n in KA5]
+        st['list'] = [{'name': n, 'name_en': e, 'colour': 'white', 'kinds': ['still'], 'grapes': gr, 'grapes_rule': 'Grüner Veltliner, Riesling, Chardonnay, Pinot Blanc or Pinot Gris, alone or blended', 'colour_basis': 'grapes'} for n, e in KA_STYLES]
+        st['main_grapes'] = gr[:2]
+        st['sources'] = [RIS_KA]
+    else:
+        for s in st['list']:
+            s['name_en'] = x['styles'][s['name']]
+    st['note'] = x['note']
+    if x['law'] and x['law'] not in st['sources']:
+        st['sources'] = st['sources'] + [x['law']]
+    (ROOT / p).write_text(json.dumps(w, ensure_ascii=False, separators=(',', ':')))
+    p = f'data/somm/{rid}.json'
+    s = load(p)
+    if x['summary']:
+        s['summary'] = x['summary']
+    if rid == 'at-kamptal':
+        s['ladder'] = [{'term': t, 'min_total_alcohol': v, 'src': q} for t, v, q in KA_LADDER]
+        s['shares'] = [{'wine': 'all wines', 'grapes': [{'name': n} for _, n in KA5], 'others': 'alone or blended', 'basis': 'blend',
+                        'src': 'Der Wein wird aus den Qualitätsweinrebsorten „Grüner Veltliner“, „Riesling“, „Chardonnay“, „Weißburgunder“ oder „Grauburgunder“ bereitet. Der Wein kann sowohl sortenrein als auch als Cuvée aus diesen Sorten ausgebaut werden.'}]
+        s['notes'] = 'Levels, alcohol and grapes follow the Austrian DAC decree of 2024 (BGBl. II No. 250/2024); the alcohol is the actual alcohol stated on the label. The taste words come from the older document in the EU register.'
+    (ROOT / p).write_text(json.dumps(s, ensure_ascii=False, separators=(',', ':')))
+
+
+def kamptal_indexes():
+    """The 2024 decree adds three grapes: list Kamptal on their pages and in the web indexes too."""
+    rid = 'at-kamptal'
+    compact = lambda p, o: (ROOT / p).write_text(json.dumps(o, ensure_ascii=False, separators=(',', ':')))
+    web = load('data/web/grapes.json')
+    fam = load('data/web/families.json')
+    for gid, _ in KA5:
+        p = f'data/grapes/{gid}.json'
+        g = load(p)
+        if rid not in g['regions']:
+            g['regions'] = sorted(g['regions'] + [rid])
+            (ROOT / p).write_text(json.dumps(g, ensure_ascii=False, indent=1))
+        web[gid][2] = len(g['regions'])
+        for f in fam['families']:
+            for m in f['members']:
+                if m['id'] == gid and rid not in m['regions']:
+                    m['regions'] = sorted(m['regions'] + [rid])
+    compact('data/web/grapes.json', web)
+    compact('data/web/families.json', fam)
+    fac = load('data/web/facets.json')
+    fac[rid]['g'] = [i for i, _ in KA5]
+    compact('data/web/facets.json', fac)
+    w = load('data/web/wines.json')
+    w[rid]['s'] = len(KA_STYLES)
+    compact('data/web/wines.json', w)
+
+
 if __name__ == '__main__':
     for rid, x in R.items():
         german(rid, x)
-    print(len(R), 'regions')
+    for rid, x in AT.items():
+        austrian(rid, x)
+    kamptal_indexes()
+    print(len(R) + len(AT), 'regions')

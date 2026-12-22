@@ -405,6 +405,15 @@ const EXPECTED_SEARCH = [
   ['Spatburgunder', 'grape', 'pinot-noir'],
   ['Spaetburgunder', 'grape', 'pinot-noir'],
   ['Dornfelder', 'grape', 'dornfelder'],
+  ['Wachau', 'region', 'at-wachau'],
+  ['Kamptal', 'region', 'at-kamptal'],
+  ['Burgenland', 'region', 'at-burgenland'],
+  ['Grüner Veltliner', 'grape', 'veltliner-gruen'],
+  ['Gruner Veltliner', 'grape', 'veltliner-gruen'],
+  ['Gruener Veltliner', 'grape', 'veltliner-gruen'],
+  ['Zweigelt', 'grape', 'zweigeltrebe-blau'],
+  ['Blaufränkisch', 'grape', 'blaufraenkisch'],
+  ['Blaufrankisch', 'grape', 'blaufraenkisch'],
   ['Trollinger', 'grape', 'schiava-grossa'],
 ];
 for (const [q, k, id] of EXPECTED_SEARCH) {
@@ -710,8 +719,8 @@ if (!nPicks) hits.push('try: no stored picks found, so nothing was checked');
 const DE_GARBLE_RE = /right-rhine|sea angle|\bPern Age\b|\b(?:flight|sight) sand\b|forecourt zone|Rhine Mountains|Rheinknies|verebnung|verfnung|trench quarry|Covered Riedels|\bRiedels\b|\bRotlegend\b|\bmussel lime\b|Almost exotic rocks|which are to be determined|Naturr[aä]umlich|\bVegen\b|must be binding|Old Paleozoic|\b\d\d [A-ZÄÖÜ][a-zäöüß]+ [A-ZÄÖÜ][a-zäöüß]+er\b/;
 for (const bad of ['extends right-rhine, mainly west', 'The Rhine and Mainterrassenverfnungen', 'covered with flight sand', 'limestones of mussel lime', '08 Weißer Burgunder']) if (!DE_GARBLE_RE.test(bad)) hits.push(`German garble self-test FAILED to catch "${bad}"`);
 for (const ok of ['on the right bank of the Rhine', 'covered with deep loess', 'Pinot Blanc 1,640 ha']) if (DE_GARBLE_RE.test(ok)) hits.push(`German garble self-test: false alarm on "${ok}"`);
-const b7Regions = ['de-rheingau', 'de-pfalz', 'de-nahe', 'de-franken', 'de-baden', 'de-ahr'];
-const b7Grapes = ['silvaner-gruen', 'rieslaner', 'scheurebe', 'pinot-noir', 'dornfelder', 'schiava-grossa'];
+const b7Regions = ['de-rheingau', 'de-pfalz', 'de-nahe', 'de-franken', 'de-baden', 'de-ahr', 'at-wachau', 'at-kamptal', 'at-burgenland'];
+const b7Grapes = ['silvaner-gruen', 'rieslaner', 'scheurebe', 'pinot-noir', 'dornfelder', 'schiava-grossa', 'veltliner-gruen', 'zweigeltrebe-blau', 'blaufraenkisch'];
 for (const rid of b7Regions) {
   const rec = JSON.parse(fs.readFileSync(path.join(ROOT, `data/regions/${rid}.json`), 'utf8'));
   const cur = JSON.parse(fs.readFileSync(path.join(ROOT, `data/curated/${rid}.json`), 'utf8'));

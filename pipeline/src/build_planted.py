@@ -150,6 +150,19 @@ DE_AT_PLANTED = {
     'schiava-grossa': [
         ['de-wurttemberg', None, 'Württemberg (1,855 ha in 2023, German Wine Institute)'],
     ],
+    'veltliner-gruen': [
+        ['at-niederosterreich', None, 'Niederösterreich (about 13,300 ha, Austrian agriculture ministry)'],
+        ['at-weinviertel', None, 'Weinviertel (about 8,000 ha, Austrian agriculture ministry)'],
+        ['at-burgenland', None, 'Burgenland (about 1,070 ha, Wein Burgenland)'],
+    ],
+    'zweigeltrebe-blau': [
+        ['at-neusiedlersee', None, 'Neusiedlersee (about 1,400 ha, Wein Burgenland)'],
+    ],
+    'blaufraenkisch': [
+        ['at-mittelburgenland', None, 'Mittelburgenland (about half of more than 2,000 ha, Wein Burgenland)'],
+        ['at-rosalia', None, 'Rosalia (about half of 241 ha, Wein Burgenland)'],
+        ['de-wurttemberg', None, 'Württemberg (1,757 ha, as Lemberger, German Wine Institute)'],
+    ],
 }
 for gid, rows in [*ES_PLANTED.items(), *IT_PLANTED.items(), *FR_PLANTED.items(), *DE_AT_PLANTED.items()]:
     existing = {x[0] for x in out.setdefault(gid, [])}

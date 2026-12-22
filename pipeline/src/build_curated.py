@@ -1150,6 +1150,67 @@ C['de-ahr'] = {
     'producers': DE_TIERS('Ahr'),
 }
 
+# Batch 7, chunk 3: Austria
+RIS7 = lambda n, name: S5(f'https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer={n}', f'DAC-Verordnung „{name}“, consolidated text', 'Rechtsinformationssystem des Bundes (RIS), Republic of Austria')
+STAT = S5('https://www.statistik.at/fileadmin/publications/SB_1-15-WeinernteUndBestand2025.pdf', 'Weinernte und Weinbestand 2025', 'Statistik Austria')
+BML = lambda slug, name: S5(f'https://www.bmluk.gv.at/themen/lebensmittel/trad-lebensmittel/getraenke/{slug}.html', f'{name} (traditional foods register)', 'Austrian Federal Ministry of Agriculture (BMLUK)')
+A_GV, A_ZW, A_BF = BML('gruener_veltliner', 'Grüner Veltliner'), BML('zweigelt', 'Zweigelt'), BML('blaufraenkisch', 'Blaufränkisch')
+VW7 = lambda path, title: S5(f'https://www.vinea-wachau.at/{path}', title, 'Vinea Wachau')
+KT7 = lambda path, title: S5(f'https://www.weinkultur-kamptal.at/der-wein-im-kamptal/{path}', title, 'Weinkultur Kamptal')
+WB7 = lambda path, title: S5(f'https://www.weinburgenland.at/{path}/', title, 'Wein Burgenland')
+AT_TEMP = {**DE_MIX_TEMP, 'general': True}
+AT_GLASS = {**DE_MIX_GLASS, 'general': True}
+AT_TIERS = lambda name, extra='': {'tiers': [], 'note': f'Tiers not given: no official ranking of {name} estates exists.{extra} Any names under “Producers to know” are unranked.'}
+
+C['at-wachau'] = {
+    'checked': '2026-12-22',
+    'wine': 'Wachau Grüner Veltliner and Riesling', 'colour': 'Mostly white (95 %)', 'grape': 'Grüner Veltliner, Riesling',
+    'say': [{'text': 'Wachau', 'ipa': '[vaˈxaʊ̯]', 'easy': 'vah-KHOW (rhymes with cow)', 'src': [WIKTDE('Wachau')]}],
+    'taste': {'text': 'Fruity, dry, aromatic and powerful. Grüner Veltliner is spicy and peppery, often with apple; from loess it is richer.', 'src': [S5('https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/10573', 'Single document for Wachau', 'European Commission, DG AGRI (eAmbrosia)'), A_GV]},
+    'style': {'text': 'Dry whites with little or no oak taste. Members of the association Vinea Wachau use three style names: Steinfeder is light, Federspiel medium, Smaragd rich and long-lived.', 'src': [VW7('vinea-wachau/die-vinea-stilrichtungen', 'Die Vinea-Stilrichtungen'), RIS7(20011163, 'Wachau')]},
+    'grapes': {'text': 'White grapes cover 1,154 ha of 1,217 ha in production (2025). Grüner Veltliner and Riesling lead. Zweigelt is the main red.', 'src': [STAT, S5('https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/10573', 'Single document for Wachau', 'European Commission, DG AGRI (eAmbrosia)')]},
+    'levels': {'text': 'By law, Wachau DAC has three steps: regional wine, village wine (22 place names) and single-vineyard wine, called Riedenwein, only from Grüner Veltliner or Riesling. All grapes are picked by hand. Steinfeder, Federspiel and Smaragd belong to the growers’ association and are not law.', 'src': [RIS7(20011163, 'Wachau'), VW7('das-weinbaugebiet/wachau-dac', 'Wachau DAC'), VW7('vinea-wachau/die-vinea-stilrichtungen', 'Die Vinea-Stilrichtungen')]},
+    'area': {'text': 'The Danube valley between Melk and Krems, 33 km long. More than 40% of the vineyards stand on terraces held by dry-stone walls, up to about 450 m high. Warm air from the east meets cool air from the wooded hills.', 'src': [VW7('das-weinbaugebiet/die-wachau', 'Die Wachau'), VW7('das-weinbaugebiet/trockensteinmauern', 'Trockensteinmauern')]},
+    'temp': AT_TEMP, 'glass': AT_GLASS, 'decant': DE_DECANT('Wachau wines'),
+    'age': {'text': 'Smaragd wines are long-lived; Steinfeder is made for fresh drinking. The checked sources give no exact number of years.', 'src': [VW7('vinea-wachau/die-vinea-stilrichtungen', 'Die Vinea-Stilrichtungen')]},
+    'food': {'text': 'Grüner Veltliner: Wiener schnitzel, boiled beef (Tafelspitz), a cold platter or semi-hard cheese; fuller ones with Asian dishes. Dry Riesling: prawn cocktail or grilled fish.', 'src': [A_GV, D_SEA, D_BBQ]},
+    'foods': ['poultry', 'meat', 'seafood', 'cheese'],
+    'try': [{'id': 'at-kamptal', 'why': 'The same two grapes, a little further east'}, {'id': 'at-kremstal', 'why': 'The next-door neighbour on the Danube'}, {'id': 'de-rheingau', 'why': 'Riesling from slopes on the Rhine'}],
+    'producers': AT_TIERS('Wachau', ' The association Vinea Wachau sorts wines by style; it does not rank estates.'),
+}
+C['at-kamptal'] = {
+    'checked': '2026-12-22',
+    'wine': 'Kamptal DAC', 'colour': 'White only for Kamptal DAC', 'grape': 'Grüner Veltliner, Riesling',
+    'say': [{'text': 'Kamptal', 'easy': 'KAHMP-tahl', 'src': [WIKTDE('Kamp'), WIKTDE('Tal')]}],
+    'taste': {'text': 'Grüner Veltliner is fruity with fine spice. Riesling is fragrant, elegant and mineral.', 'src': [S5('https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11382', 'Single document for Kamptal', 'European Commission, DG AGRI (eAmbrosia)')]},
+    'style': {'text': 'Dry whites. Regional wines are light to medium and made for every day. Village wines are medium-bodied, and single-vineyard wines can be powerful, sometimes with a touch of oak.', 'src': [RIS7(20012689, 'Kamptal'), KT7('kamptal-dac/', 'Kamptal DAC')]},
+    'grapes': {'text': 'White grapes cover 2,721 ha of 3,309 ha in production (2025). Kamptal DAC may also come from Chardonnay, Pinot Blanc and Pinot Gris since the 2024 decree. Reds such as Zweigelt and Pinot Noir grow here too, but are not sold as Kamptal DAC.', 'src': [STAT, RIS7(20012689, 'Kamptal'), KT7('', 'Der Wein im Kamptal')]},
+    'levels': {'text': 'By law there are three steps: regional wine, village wine (12 place names) and single-vineyard wine, called Riedenwein. Reserve on the label means the wine is released later. From the 2025 harvest the grapes must be certified organic or sustainable; small producers are exempt.', 'src': [RIS7(20012689, 'Kamptal')]},
+    'area': {'text': 'About 20 km along the little river Kamp, north of the Danube, around the wine town of Langenlois. Hot days and cool nights from the Waldviertel hills. The best-known vineyard is Heiligenstein, on reddish desert sandstone.', 'src': [KT7('', 'Der Wein im Kamptal'), KT7('klima-und-boeden/', 'Klima und Böden'), KT7('lagen/', 'Lagen')]},
+    'temp': {**AT_TEMP, 'text': '9–11 °C when young and light, 11–13 °C when ripe and full.'}, 'glass': {**AT_GLASS, 'text': 'A fairly small, tulip-shaped glass. Fill it no further than its widest point.'}, 'decant': DE_DECANT('Kamptal wines'),
+    'age': {'text': 'Single-vineyard wines age very well, says the regional wine body. The checked sources give no exact number of years.', 'src': [KT7('kamptal-dac/', 'Kamptal DAC')]},
+    'food': {'text': 'Village wines go well with classic Austrian cooking. For Grüner Veltliner that means Wiener schnitzel, boiled beef (Tafelspitz), a cold platter or semi-hard cheese.', 'src': [KT7('kamptal-dac/', 'Kamptal DAC'), A_GV]},
+    'foods': ['poultry', 'meat', 'cheese'],
+    'try': [{'id': 'at-wachau', 'why': 'The same two grapes on steep Danube terraces'}, {'id': 'at-kremstal', 'why': 'The neighbour between Kamptal and Wachau'}, {'id': 'at-weinviertel', 'why': 'Austria’s largest home of Grüner Veltliner'}],
+    'producers': AT_TIERS('Kamptal'),
+}
+C['at-burgenland'] = {
+    'checked': '2026-12-22',
+    'wine': 'Burgenland reds and sweet wines', 'colour': 'Red (57 %) and white (43 %)', 'grape': 'Blaufränkisch, Zweigelt, Grüner Veltliner',
+    'say': [{'text': 'Burgenland', 'ipa': '[ˈbʊʁɡn̩lant]', 'easy': 'BOOR-gen-lahnt', 'src': [WIKTDE('Burgenland')]}],
+    'taste': {'text': 'Blaufränkisch: blackberry and sour cherry, with firm tannin and fresh acidity. Zweigelt: juicy cherry and berries, soft and easy to like. Whites are lively and fruity.', 'src': [A_BF, A_ZW, WB7('wein-im-burgenland', 'Wein im Burgenland')]},
+    'style': {'text': 'Austria’s home of red wine, from fruity to powerful. It is also famous for sweet wines: autumn fog by Lake Neusiedl brings noble rot, as in the Ausbruch from the town of Rust.', 'src': [WB7('wein-im-burgenland', 'Wein im Burgenland'), WB7('weinbaugebiete', 'Weinbaugebiete')]},
+    'grapes': {'text': 'Red grapes cover 6,180 ha of 10,787 ha in production (2025). Grüner Veltliner, about 1,070 ha, is the most planted white, followed by Welschriesling with 940 ha.', 'src': [STAT, WB7('wein-im-burgenland', 'Wein im Burgenland')]},
+    'levels': {'text': 'Burgenland on the label is quality wine from anywhere in the state. Its smaller areas have their own protected wines: Neusiedlersee, Leithaberg, Ruster Ausbruch, Rosalia, Mittelburgenland and Eisenberg. Kabinett, Spätlese, Auslese and so on tell how ripe the grapes were.', 'src': [WB7('faq', 'FAQ'), WB7('weinbaugebiete', 'Weinbaugebiete')]},
+    'area': {'text': 'The far east of Austria, along the Hungarian border, with hot, dry summers. The shallow Lake Neusiedl stores warmth in the north; hills lead down to the Eisenberg in the south.', 'src': [S5('https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/', 'eAmbrosia single document PDO-AT-A0207 (Burgenland)', 'European Commission, DG AGRI (eAmbrosia)'), WB7('weinbaugebiete', 'Weinbaugebiete')]},
+    'temp': AT_TEMP, 'glass': AT_GLASS, 'decant': DE_DECANT('Burgenland wines'),
+    'age': {'text': 'Blaufränkisch has great ageing potential; bottles from the Eisenberg gain from a few years. Many Zweigelt wines are made to drink young. The checked sources give no exact number of years.', 'src': [WB7('wein-im-burgenland', 'Wein im Burgenland'), WB7('weinbaugebiete', 'Weinbaugebiete'), A_ZW]},
+    'food': {'text': 'Lighter reds: cold snacks, pasta, veal or poultry. Powerful reds: braised meat, steak and game. In November the young wine is drunk with roast goose.', 'src': [WB7('weinbaugebiete', 'Weinbaugebiete (Rosalia)'), WB7('wein-im-burgenland', 'Wein im Burgenland')]},
+    'foods': ['meat', 'poultry', 'pasta'],
+    'try': [{'id': 'at-mittelburgenland', 'why': 'The heart of Blaufränkisch, inside Burgenland'}, {'id': 'at-carnuntum', 'why': 'Zweigelt and Blaufränkisch from the northern neighbour'}, {'id': 'hu-sopron', 'why': 'Blaufränkisch just over the Hungarian border, as Kékfrankos'}],
+    'producers': AT_TIERS('Burgenland'),
+}
+
 FOOD_TAGS = {'meat': 'Red meat and grills', 'poultry': 'Poultry and veal', 'pork': 'Pork and charcuterie', 'seafood': 'Fish and seafood',
              'pasta': 'Pasta and pizza', 'veg': 'Salads and vegetables', 'cheese': 'Cheese'}
 

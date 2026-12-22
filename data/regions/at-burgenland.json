@@ -14,7 +14,23 @@
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia PDO-AT-A0207 — Burgenland",
+     "publisher": "European Commission, DG AGRI (eAmbrosia)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.weinburgenland.at/weinbaugebiete/",
+     "title": "Weinbaugebiete",
+     "publisher": "Wein Burgenland",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "No founding year is given: the checked sources do not name one. The EU register dates the protection from 19 February 1999. Burgenland has no DAC of its own; its smaller areas do."
   },
   "governing_body": null,
   "eu_protection_date": "1999-02-19"
@@ -185,9 +201,34 @@
    "Wine"
   ],
   "rules": {
-   "max_yield_kg_ha": 10000.0
+   "max_yield_kg_ha": 10000.0,
+   "must_weight": [
+    {
+     "term": "Qualitätswein",
+     "value": 15,
+     "unit": "KMW"
+    },
+    {
+     "term": "Kabinett",
+     "value": 17,
+     "unit": "KMW"
+    },
+    {
+     "term": "Spätlese",
+     "value": 19,
+     "unit": "KMW"
+    }
+   ],
+   "note": "Wine sold simply as Burgenland follows these general quality-wine rules. The smaller areas Neusiedlersee, Leithaberg, Ruster Ausbruch, Rosalia, Mittelburgenland and Eisenberg have DAC rules of their own; see their pages."
   },
   "sources": [
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-AT-A0207",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-12",
+    "tier": "official"
+   },
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
     "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
@@ -200,11 +241,11 @@
  },
  "official_texts": {
   "wine": {
-   "text": "Analysis characteristics: \"Burgenland\" is produced primarily as \"quality wine\"; The juice of the grapes must have a minimum must weight of 15° Klosterneuburger Mostwaage (= 9.5%vol). the minimum actual alcoholic strength by volume is 9 % vol. and the minimum acidity is 4 g/l. Further analysis features can be taken from the product specification \"Burgenland\" is also produced in other forms (e.g. \"Kabinett\", \"Spätlese\", \"Eiswein\", etc.). The associated analytical characteristics are given in the product specification. Organoleptic properties: The interaction of climate, soil, location and intense sunlight has the effect that the wine supply in Burgenland is large and wide-ranging. From sparkling, fruity white wines, to strong, body-rich red wines, to noble sweet predicate wines.",
+   "text": "The grape juice must reach at least 15° KMW, which equals 9.5% vol of potential alcohol. The wine must have at least 9% vol of actual alcohol and at least 4 g/l of acidity.\n\nThe range runs from lively, fruity whites through powerful, full-bodied reds to noble-sweet wines.",
    "original": "Analysemerkmale: \"Burgenland\" wird in erster Linie als „Qualitätswein\" produziert; dabei muss der Saft der Trauben ein Mindestmostgewicht von 15° Klosterneuburger Mostwaage (= 9,5%vol) aufweisen. der vorhandene Mindestalkoholgehalt beträgt 9 % vol. und der Mindestsäuregehalt beträgt 4 g/l. Weitere Analysenmerkmale können der Produktspezifikation entnommen werden \"Burgenland\" wird daneben auch in anderen Ausprägungen (z.B. \"Kabinett\", \"Spätlese\", \"Eiswein\", etc.) produziert. Die zugehörigen Analysemerkmale sind der Produktspezifikation zu entnehmen. Organoleptische Eigenschaften: Das Zusammenwirken von Klima, Boden, Lage und intensiver Sonnenbestrahlung bewirkt, dass das Weinangebot im Burgenland groß und breitgefächert ist. Von spritzigen, fruchtigen Weißweinen, über kräftige, körperreiche Rotweine, bis hin zu edelsüßen Prädikatsweinen.",
    "lang": "de",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -212,16 +253,16 @@
      "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
      "accessed": "2026-12-12",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PDO-AT-A0207_sd0.txt. Machine translation (Argos Translate, offline) of the official German text; the original is shown alongside."
+     "note": "Text saved as pipeline/raw/specs/PDO-AT-A0207_sd0.txt. Translated for this atlas from the official German text; the original is shown alongside."
     }
    ]
   },
   "link": {
-   "text": "Geographical area information In the Burgenland wine-growing region, mainly on the northeast shore of Lake Neusiedl Lößboden and Schwarzerdeboden can be found. In the sea angle are also represented gravel, sand and salt soils. On the slopes of the Leithagbirge you find lime and slate soils, while in Mittelburgenland the soil is characterized by heavy clay soils. Dry, hot summers and cold, snow-poor winters characterize the climate. High humidity and autumnal mist favour the formation of botrytis for the production of Prädikatsweine such as Beerenauslese and Trockenbeerenauslese, especially in the sea angle and in the area around Rust. The Neusieddlersee with its water and reed area of 300 km2 plays a major role as a climate regulator and provides a special microclimate. Information on the product: In the Burgenland wine-growing region, white wines and red wines are produced in approximately equal parts. The main varieties of white wines are the Welschriesling and the Grüne Veltliner. For red wine, the variety Zweigelt dominates, in classically developed, fruity form or as a powerful, dense red wine. The expansion of predicate wines such as Trockenbeerenauslese and Eiswein also plays a major role. The organoleptics of the wines range from fresh, fruity white wines, over rich red wines to noble sweet predicate wines. Causal connection: The loess/loam and black soils are well suited for the development of strong, dense red wines. In addition, the sand shale and gravel floors form the basis for fruity, rich white wines. The varietal aroma of the wines is mainly highlighted by the small climate of Lake Neusiedl, which also ensures cool nights in summer. On the slopes of the Eisenberg, in the south of Burgenland, the wines get a fine mineral note.",
+   "text": "Loess and black earth lie mainly on the north-east shore of Lake Neusiedl. The Seewinkel, east of the lake, also has gravel, sand and salty soils. The slopes of the Leitha hills are limestone and slate, and the Mittelburgenland has heavy loam.\n\nSummers are dry and hot, winters cold with little snow. High humidity and autumn fog encourage noble rot, above all in the Seewinkel and around Rust, for sweet wines such as Beerenauslese and Trockenbeerenauslese. The lake, with its water and reed belt of 300 km², evens out the climate.\n\nWhite and red wines are made in about equal parts, the document says. The main whites are Welschriesling and Grüner Veltliner. Among the reds Zweigelt leads, either classic and fruity or powerful and dense. Trockenbeerenauslese and Eiswein are important too.\n\nLoess, loam and black earth suit powerful, dense reds; sand, slate and gravel give fruity, substantial whites. The lake keeps summer nights cool, which brings out the aroma of the grapes. On the slopes of the Eisenberg, in the south, the wines take on a fine mineral note.",
    "original": "Angaben zum geografischen Gebiet Im Weinbaugebiet Burgenland sind vor allem am Nordostufer des Neusiedlersees Lößböden und Schwarzerdeböden zu finden. Im Seewinkel sind daneben noch Schotter-, Sand-und Salzböden vertreten. An den Hängen des Leithagebirges findet man Kalk-und Schieferböden vor, während im Mittelburgenland der Boden durch schwere Lehmböden gekennzeichnet ist. Trockene, heiße Sommer und kalte, schneearme Winter kennzeichnen das Klima. Hohe Luftfeuchtigkeit und herbstliche Nebeleinfälle begünstigen vor allem im Seewinkel und im Gebiet um Rust die Botrytisbildung für die Erzeugung von Prädikatsweinen wie Beerenauslese und Trockenbeerenauslese. Der Neusiedlersee mit seiner Wasser-und Schilffläche von 300km² spielt als Klimaregulator eine große Rolle und sorgt für ein spezielles Mikroklima. Angaben zum Erzeugnis: Im Weinbaugebiet Burgenland werden in etwa zu gleichen Teilen Weißweine und Rotweine erzeugt. Die Hauptsorte bei den Weißweinen sind der Welschriesling und der Grüne Veltliner. Bei Rotwein dominiert die Sorte Zweigelt, in klassisch ausgebauter, fruchtiger Ausprägung oder als kraftvoller, dichter Rotwein. Auch der Ausbau von Prädikatsweinen wie Trockenbeerenauslese und Eiswein spielt eine große Rolle. Die Organoleptik der Weine reicht von frischen, fruchtigen Weißweinen, über gehaltvolle Rotweine bis hin zu edelsüßen Prädikatsweinen. Kausaler Zusammenhang: Die Löß/Lehm-und Schwarzerdeböden sind gut geeignet für den Ausbau von kräftigen, dichten Rotweinen. Daneben bilden die Sand-Schiefer-und Schotterböden die Basis für fruchtige, gehaltvolle Weißweine. Die Sortenaromatik der Weine wird vor allem durch das Kleinklima des Neusiedlersees hervorgehoben, welches auch im Sommer für kühle Nächte sorgt. An den Hängen des Eisenberges, im Süden des Burgenlands bekommen die Weine eine feine mineralische Note.",
    "lang": "de",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -229,7 +270,7 @@
      "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
      "accessed": "2026-12-12",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PDO-AT-A0207_sd0.txt. Machine translation (Argos Translate, offline) of the official German text; the original is shown alongside."
+     "note": "Text saved as pipeline/raw/specs/PDO-AT-A0207_sd0.txt. Translated for this atlas from the official German text; the original is shown alongside."
     }
    ]
   }
@@ -254,13 +295,42 @@
      "Classic (Klassik)"
     ],
     "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
-  "checked": "2026-12-15"
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "In 1524 the town of Rust was given the right to mark its wine barrels with a crowned “R”. In 1681 it bought its town rights from Emperor Leopold I, partly with 500 buckets of Ausbruch. That sweet wine was long the backbone of the local wine trade. From the late 1980s Burgenland’s growers were the driving force of Austria’s new red wines. Since 1989 the Mittelburgenland has called itself Blaufränkischland, after its main grape.",
+  "key_dates": [
+   {
+    "year": 1524,
+    "event": "Rust receives its wine privilege"
+   },
+   {
+    "year": 1681,
+    "event": "Rust buys its town rights"
+   },
+   {
+    "year": 1989,
+    "event": "Mittelburgenland begins to use the name Blaufränkischland"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.weinburgenland.at/weinbaugebiete/",
+    "title": "Weinbaugebiete",
+    "publisher": "Wein Burgenland",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.weinburgenland.at/wein-im-burgenland/",
+    "title": "Wein im Burgenland",
+    "publisher": "Wein Burgenland",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }
