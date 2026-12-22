@@ -233,7 +233,7 @@ def search(regs):
                       "n": sorted(keys)})
     for g in json.loads((DATA / "grapes" / "index.json").read_text()):
         keys = {norm(g["name"]), norm(g["prime"]), *(norm(s) for s in g["syn"])}
-        origin = (g["origin"] or "").title()
+        origin = (g["origin"] or "").title().replace(' Of ', ' of ').replace(' And ', ' and ').replace(' The ', ' the ').replace('(Formerly Ussr', '(formerly USSR')
         items.append({"k": "grape", "id": g["id"], "t": g["name"], "s": f"grape · {g['colour'] or 'colour not recorded in VIVC'} · {origin or 'origin not recorded in VIVC'}",
                       "n": sorted(k for k in keys if k), "w": g.get("n_regions", 0)})
     (WEB / "search.json").write_text(json.dumps(items, ensure_ascii=False, separators=(",", ":")))

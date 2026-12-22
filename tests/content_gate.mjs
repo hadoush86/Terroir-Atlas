@@ -1056,6 +1056,21 @@ for (const gid of [...b12Grapes, ...b13Grapes, ...b14Grapes, ...b15Grapes, ...b1
   if (/“\s*”/.test(html)) hits.push(`b12:${gid}: empty pronunciation quotes`);
 }
 
+// T2-1 (22 Dec 2026): small display rules that slipped through before
+{
+  const Pages = await import(path.join(ROOT, 'app/pages.js')), SearchMod = await import(path.join(ROOT, 'app/search.js'));
+  for (const m of Pages.changesSheet().matchAll(/<h2>Version ([^<]*) <span class="src">· ([^<]*)<\/span>/g))
+    if (!/^\d{1,2} (?:January|February|March|April|May|June|July|August|September|October|November|December) \d{4}$/.test(m[2])) hits.push(`t21: What’s new ${m[1]}: date "${m[2]}" is not written like "22 December 2026"`);
+  if (/United States Of/.test(fs.readFileSync(path.join(ROOT, 'data/web/search.json'), 'utf8'))) hits.push('t21: search.json: "United States Of"');
+  if (SearchMod.capName('pineau d anjou') !== 'Pineau d’Anjou' || SearchMod.capName('trollinger x riesling') !== 'Trollinger × Riesling') hits.push('t21: synonym names are not capitalised');
+  for (const gid of ['bacchus-weiss', 'gaillard-2', 'cynthiana', 'reichensteiner', 'optima', 'uvalino', 'brachetto'])
+    if (/<dd>[^<]* X [^<]*<\/dd>/.test(await Panel.grapeSheet(gid))) hits.push(`t21:${gid}: a cross is written with X`);
+  for (const h of [await Panel.regionSheet('jp-shan-li', null), await Panel.grapeSheet('tannat'), await Panel.countrySheet('JP')]) {
+    if (/<\/span><span class="tag/.test(h)) hits.push('t21: two tags without a space between them (screen readers join the words)');
+    if (/-slash-/.test(h.replace(/<[^>]*>/g, ' '))) hits.push('t21: a register web slug is shown');
+  }
+}
+
 if (hits.length) {
   console.error(`Content gate: ${hits.length} item(s) must not be published:\n` + hits.slice(0, 60).join('\n'));
   process.exit(1);

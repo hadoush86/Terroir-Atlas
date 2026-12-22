@@ -599,3 +599,7 @@ dl.cu dd.na { color: var(--muted); }
 .cu-src a, .tiers .src a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
 .ipa { color: var(--muted); font-size: 14px; }
 ul.tiers li { padding: 8px 0; }
+
+/* a newer release is ready: a small bar at the bottom, with Reload and Later */
+#update-bar { position: fixed; left: 50%; bottom: calc(16px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); z-index: 70; display: flex; align-items: center; gap: 8px;
+  max-width: calc(100vw - 24px); padding: 10px 14px; background: var(--bg); color: var(--text); border: 1px solid var(--line); border-radius: var(--r-md); box-shadow: 0 6px 24px rgba(0, 0, 0, .35); }

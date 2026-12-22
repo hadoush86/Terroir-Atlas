@@ -243,6 +243,11 @@ def latin():
     (ROOT / 'data/regions/index.json').write_text(json.dumps(ix, ensure_ascii=False, indent=0))
 
 
+def countryCase(c):
+    """'UNITED STATES OF AMERICA' -> 'United States of America'"""
+    return c.title().replace(' Of ', ' of ').replace(' And ', ' and ').replace(' The ', ' the ')
+
+
 def new_grape(gid, x):
     """A page for a grape the vine catalogue lists and the atlas did not have."""
     src = {**S(f"https://www.vivc.de/index.php?r=passport%2Fview&id={x['vivc']}", f"VIVC passport {x['vivc']} — {x['prime']}", 'Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof'), 'tier': 'scholarly'}
@@ -262,7 +267,7 @@ def new_grape(gid, x):
     w[gid] = [x['name'], x['colour'], len(old)]
     save('data/web/grapes.json', dict(sorted(w.items())))
     s = load('data/web/search.json')
-    put(s, {'k': 'grape', 'id': gid, 't': x['name'], 's': f"grape · {x['colour']} · {x['country'].title()}", 'n': sorted({norm(n) for n in [x['name'], *x['syn']]}), 'w': 0})
+    put(s, {'k': 'grape', 'id': gid, 't': x['name'], 's': f"grape · {x['colour']} · {countryCase(x['country'])}", 'n': sorted({norm(n) for n in [x['name'], *x['syn']]}), 'w': 0})
     save('data/web/search.json', s)
 
 

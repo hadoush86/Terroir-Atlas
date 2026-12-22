@@ -92,6 +92,11 @@ const NON_LATIN = /[^\u0000-ɏḀ-ỿ -⁯₠-⃏\s]/u;
 export const nonLatin = s => NON_LATIN.test(s || '');
 /** A region's display name (regions.json row): transliteration, else English where the local name is in another
  *  script, else the local name. */
+// a region whose stored id is unreadable gets a plain address: #/r/jp-yamanashi opens the page stored as jp-shan-li
+// (the Chinese reading of 山梨, as the UK register spells it); old links keep working
+const PLAIN_ID = { 'jp-shan-li': 'jp-yamanashi' };
+export const plainId = id => PLAIN_ID[id] || id;
+export const storedId = id => Object.keys(PLAIN_ID).find(k => PLAIN_ID[k] === id) || id;
 export const rname = r => !r ? '' : r.tr || (r.en && nonLatin(r.local) ? r.en : r.local) || r.en || r.id || '';
 /** The same for a region file's name object ({local, translit, en}). */
 export const nname = n => !n ? '' : n.translit || (n.en && nonLatin(n.local) ? n.en : n.local) || n.en || '';

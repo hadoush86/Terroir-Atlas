@@ -11,5 +11,6 @@ if (file !== a) fail.push(`version.json ${file} differs from sw.js VERSION ${a} 
 if (!a || a !== b) fail.push(`sw.js VERSION ${a} differs from APP_VERSION ${b}`);
 if (!/skipWaiting\(\)/.test(sw) || !/clients\.claim\(\)/.test(sw)) fail.push('sw.js must skipWaiting and clients.claim');
 if (!/controllerchange/.test(main)) fail.push('main.js must reload on controllerchange');
+if (!/checkRelease\(\)/.test(sw) || !/update-bar/.test(main)) fail.push('a new release must reach the first load (sw.js checkRelease) and offer Reload on an open page (main.js)');
 if (fail.length) { console.error('FAIL', fail.join('; ')); process.exit(1); }
 console.log('ok version', a);

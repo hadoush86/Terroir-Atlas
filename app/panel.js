@@ -493,7 +493,7 @@ function rulesDetailBlock(r) {
   if (sm?.label_terms?.length) out.push(`<h3>Label decoder</h3><dl>${sm.label_terms.map(t => `<dt lang="${esc(t.lang || '')}">${esc(t.term)}</dt><dd>${t.en && t.en.toLowerCase() !== t.term.toLowerCase() ? esc(t.en) + ': ' : ''}${esc(t.meaning)}</dd>`).join('')}</dl>`);
   if (sm?.winemaking?.length) out.push(`<h3>Winemaking</h3><ul class="list">${sm.winemaking.map(w => `<li><b>${esc(w.method)}</b>: ${escN(w.note)}</li>`).join('')}</ul>`);
   if (sm && (sm.label_terms?.length || sm.winemaking?.length)) out.push(srcList(sm.sources));
-  if (ot?.boundary) out.push(`<h3>Official boundary${r.classification?.register_id ? ` (${esc(r.classification.register_id)})` : ''}</h3>
+  if (ot?.boundary) out.push(`<h3>Official boundary${r.classification?.register_id ? ` (${esc(registerLabel(r.classification.register_id, r))})` : ''}</h3>
     <details class="fold"><summary>Read the legal boundary description</summary>${officialText(ot.boundary)}</details>`);
   return out.join('');
 }
@@ -808,7 +808,7 @@ export async function regionSheet(id, meta) {
     <h1>${esc(name)}</h1>
     <p class="sub">${r.name.translit && localAlt(r.name.local, r.country) ? esc(r.name.local) + " · " : r.name.en && !sameName(r.name.en, name) ? esc(r.name.en) + ' · ' : ''}${esc(levelLabel(cl, r.country))} · <a class="link" href="#/c/${esc(r.country)}">${esc(c?.name || r.country)}</a>
       ${r.name.alt?.length ? '<br>Also: ' + r.name.alt.map(esc).join(', ') : ''}</p>
-    <div class="tags">${cl.register_id ? `<span class="tag expert-only">${esc(cl.register_id)}</span>` : ''}<span class="tag expert-only">${esc(statusLabel(cl.status))}</span>
+    <div class="tags">${cl.register_id ? `<span class="tag expert-only">${esc(registerLabel(cl.register_id, r))}</span>` : ''} <span class="tag expert-only">${esc(statusLabel(cl.status))}</span>
       ${cl.eu_protection_date ? `<span class="tag expert-only">EU protection ${esc(cl.eu_protection_date)}</span>` : ''}
       ${bk?.areas[id]?.bank ? `<span class="tag bank">${esc(bk.zones[bk.areas[id].bank].name)}</span>` : ''}
       ${loc.boundary_source_tier === 'approx' && !loc.boundary_file ? '<span class="tag warn expert-only">approximate position: no official boundary</span>' : loc.boundary_source_tier ? `<span class="tag expert-only ${loc.boundary_source_tier === 'official' ? '' : 'warn'}">boundary: ${esc(loc.boundary_source_tier.replace('_', ' '))}</span>` : '<span class="tag warn expert-only">no official boundary</span>'}</div>
@@ -864,7 +864,19 @@ export async function regionLinks(ids, home) {
       ${rest.length ? `<details class="more"><summary>Show all ${list.length}</summary><p data-lazy-plain="${esc(rest.map(r => r.id).join(','))}"></p></details>` : ''}</details>`;
   }).join('');
 }
-const titleCase = n => /[a-z]/.test(n) ? n : n.toLowerCase().replace(/(^|[\s\-'’(.])(\p{L})/gu, (m, a, b) => a + b.toUpperCase());
+const titleCase = n => /[a-z]/.test(n) ? n : n.toLowerCase().replace(/(^|[\s\-'’(.])(\p{L})/gu, (m, a, b) => a + b.toUpperCase())
+  .replace(/ X /g, ' × ').replace(/([ (-])([DL])(?=['’]\p{L})/gu, (m, a, b) => a + b.toLowerCase()).replace(/ (De|Du|Des|Di|Del|Della|Of)(?= )/g, m => m.toLowerCase());
+/** One parent of a grape: a parent that is itself a cross goes in brackets, "(Silvaner × Riesling)". */
+const PARENT_NAME = { 'MUELLER THURGAU WEISS': 'Müller-Thurgau', 'MUELLER THURGAU': 'Müller-Thurgau' };
+const parentName = p => {
+  if (PARENT_NAME[p]) return PARENT_NAME[p];
+  if (!/ X /.test(p)) return titleCase(p);
+  const wrong = / \(FALSE\)$/.test(p);
+  return `(${titleCase(p.replace(/ \(FALSE\)$/, ''))}${wrong ? '; VIVC marks this cross as false' : ''})`;
+};
+
+/** The UK register has no file numbers, only web slugs ("UK shan-li-slash-yamanashi"), so its entries are shown by name. */
+const registerLabel = (id, r) => /^UK [a-z]/.test(id) ? `UK GI register: ${nname(r.name) || r.id}` : id;
 
 const SKIN_WORD = { blanc: 'white (blanc)', noir: 'black (noir)', rouge: 'red (rouge)', rose: 'pink (rose)', gris: 'grey (gris)' };
 function grapePic(p, name, colour, search) {
@@ -983,7 +995,7 @@ export async function grapeSheet(id) {
   const originCountry = o.country ? countryCase(o.country) : null;
 
   const cleanParents = (o.parents || []).filter(x => x && !/see below|bibliography to pedigree/i.test(x));
-  const parentsText = cleanParents.map(x => esc(titleCase(x))).join(' × ') + (cleanParents.length && o.pedigree_note ? ` (${esc(o.pedigree_note)})` : '');
+  const parentsText = cleanParents.map(x => esc(parentName(x))).join(' × ') + (cleanParents.length && o.pedigree_note ? ` (${esc(o.pedigree_note)})` : '');
   const mutationText = `Not a cross: a natural mutation of ${o.mutation_of}`;
   const begGlanceRows = [
     gg?.also_called ? `<dt>Also called</dt><dd>${esc(gg.also_called)}</dd>` : '',
@@ -1001,7 +1013,7 @@ export async function grapeSheet(id) {
       : o.mutation_of ? `<dt>Parents (DNA)</dt><dd>${esc(mutationText)}, confirmed by DNA markers (VIVC)</dd>`
       : o.pedigree_note ? `<dt>Parents (DNA)</dt><dd class="na">${esc(o.pedigree_note)}</dd>`
       : `<dt>Parents (DNA)</dt><dd class="na">Not available: no DNA-confirmed parent varieties recorded in VIVC.</dd>`}
-    ${o.pedigree_as_given ? `<dt>Pedigree as given</dt><dd>${esc(o.pedigree_as_given)}</dd>` : ''}
+    ${o.pedigree_as_given ? `<dt>Pedigree as given</dt><dd>${esc(o.pedigree_as_given.replace(/ X /g, ' × '))}</dd>` : ''}
     ${o.breeder ? `<dt>Breeder</dt><dd>${esc(o.breeder)}</dd>` : ''}${o.year_crossed ? `<dt>Crossed</dt><dd>${o.year_crossed}</dd>` : ''}`;
 
   const pronHTML = (gg?.say && !gg.say.na && (gg.say.easy || gg.say.ipa))
@@ -1058,7 +1070,7 @@ export async function grapeSheet(id) {
   return `<div class="sheet-tpl" data-page-kind="grape">
     <h1>${esc(g.display_name)}</h1><p class="sub expert-only">VIVC prime name ${esc(titleCase(g.prime_name))} · VIVC ${g.vivc}</p>
     ${grapePic(pics[id], g.display_name, g.berry_colour, g.berry_colour_search)}
-    <div class="tags expert-only"><span class="tag">${esc(g.berry_colour || 'berry colour not recorded in VIVC')}</span><span class="tag">${esc(g.species_class || 'species not recorded in VIVC')}</span>
+    <div class="tags expert-only"><span class="tag">${esc(g.berry_colour || 'berry colour not recorded in VIVC')}</span> <span class="tag">${esc(g.species_class || 'species not recorded in VIVC')}</span>
       ${g.utilization ? `<span class="tag">${esc(g.utilization.toLowerCase())}</span>` : ''}</div>
     <div class="beginner-only">
       ${begBody}

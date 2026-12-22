@@ -1,7 +1,7 @@
 /* Terroir Atlas v10.4 look: the Holo Atlas design language (title block, glass tool rail, round photos, tile settings,
  * stand view and unfold reveal). It sits beside main.js and follows the page from the outside: the route (location.hash),
  * the breadcrumbs main.js writes and the sheet. The styles are in look.css. */
-import { getJSON, esc, reducedMotion, rname, localAlt, lvlName } from './util.js';
+import { storedId, getJSON, esc, reducedMotion, rname, localAlt, lvlName } from './util.js';
 import { localClock, timeZone } from './light.js';
 import { themePref, setTheme } from './theme.js';
 
@@ -86,7 +86,7 @@ const kidsN = r => (r.kids || []).filter(k => BY.has(k)).length;
 function where() {
   const h = location.hash || '#/';
   const m = h.match(/^#\/(c|r|g)\/(.+)$/);
-  if (m) return { kind: m[1], id: decodeURIComponent(m[2]) };
+  if (m) return { kind: m[1], id: storedId(decodeURIComponent(m[2])) };
   if (h === '#/' || h === '#') return { kind: 'globe' };
   return { kind: 'page', id: h };
 }

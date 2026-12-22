@@ -27,6 +27,14 @@ const trim = () => trimming || (trimming = caches.open(TILES).then(async c => {
   if (ks.length > TILE_MAX) await Promise.all(ks.slice(0, ks.length - TILE_MAX).map(k => c.delete(k)));
 }).finally(() => { trimming = null; }));
 let puts = 0;
+// A visit must not run the code of the previous release (reviewer, 22 Dec). When a page opens, version.json is read
+// from the network; if it names another release than this worker's, the code of that visit comes from the network too
+// (checked against the server, not the HTTP cache). Offline, or with no answer in 2.5 s, the stored copy is used.
+let behind = Promise.resolve(false);
+const checkRelease = () => Promise.race([
+  fetch('version.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(v => !!v?.version && v.version !== VERSION).catch(() => false),
+  new Promise(done => setTimeout(done, 2500, false))]);
+const isCode = p => /\/(?:app|vendor)\/.*\.(?:js|css)$/.test(p);
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== VERSION && k !== TILES).map(k => caches.delete(k))))
   .then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {
@@ -48,14 +56,22 @@ self.addEventListener('fetch', e => {
   }
   // pages and JSON data (region lists, facets, region files) change with each data release: network first, cache offline
   const isDoc = e.request.mode === 'navigate' || url.pathname.endsWith('.json');
+  if (e.request.mode === 'navigate') behind = checkRelease();
   if (isDoc) { // network first for the page, fall back to cache offline
     e.respondWith(fetch(e.request).then(r => { if (r.ok) { const copy = r.clone(); caches.open(VERSION).then(c => c.put(e.request, copy)); } return r; })
       .catch(() => caches.match(e.request).then(hit => hit || (e.request.mode === 'navigate' ? caches.match('index.html') : Response.error()))));
     return;
   }
+  if (isCode(url.pathname)) {
+    e.respondWith(behind.then(old => old ? fetch(e.request.url, { cache: 'no-cache' }).then(r => r.ok ? r : Promise.reject(r)).catch(() => caches.match(e.request).then(hit => hit || Response.error())) : fromCache(e.request)));
+    return;
+  }
   // cache first for everything else; viewed tiles and region files are stored on first fetch
-  e.respondWith(caches.match(e.request).then(hit => hit || fetch(e.request).then(r => {
-    if (r.ok) { const copy = r.clone(); caches.open(VERSION).then(c => c.put(e.request, copy)); }
-    return r;
-  })));
+  e.respondWith(fromCache(e.request));
 });
+function fromCache(req) {
+  return caches.match(req).then(hit => hit || fetch(req).then(r => {
+    if (r.ok) { const copy = r.clone(); caches.open(VERSION).then(c => c.put(req, copy)); }
+    return r;
+  }));
+}

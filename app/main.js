@@ -6,7 +6,7 @@ import { TileLRU } from './terrain.js';
 import * as Search from './search.js';
 import { countrySheet, regionSheet, grapeSheet, grapeMapBox, corePointsBox, legendHTML, aboutHTML, APP_VERSION, regionLinks } from './panel.js';
 import * as Somm from './somm.js';
-import { getJSON, esc, makeUTM, reducedMotion, tileBase, rname, localAlt, lvlName, norm, fmt } from './util.js';
+import { plainId, storedId, getJSON, esc, makeUTM, reducedMotion, tileBase, rname, localAlt, lvlName, norm, fmt } from './util.js';
 import { themePref, setTheme, onTheme, sceneBg } from './theme.js';
 import { maybeTour, startTour, guideHTML } from './guide.js';
 import * as X from './explore.js';
@@ -1737,7 +1737,11 @@ async function route() {
       return;
     }
     if (kind === 'c') await showCountry(decodeURIComponent(id));
-    else if (kind === 'r') await showRegion(decodeURIComponent(id));
+    else if (kind === 'r') {
+      const rid = storedId(decodeURIComponent(id)), plain = plainId(rid);
+      if (plain !== rid && decodeURIComponent(id) !== plain) history.replaceState(history.state, '', `#/r/${plain}`);
+      await showRegion(rid);
+    }
     else if (kind === 'g') {
       endProfile(); leaveTerrain();
       const g = decodeURIComponent(id);
@@ -1829,31 +1833,48 @@ $('#map').addEventListener('keydown', e => {
   await route();
   window.__ta = { state, camera, Win, map: M.get };
   if ('serviceWorker' in navigator && location.protocol !== 'file:') {
-    // a new release takes over on its own: the new service worker activates at once (sw.js), and this page reloads
-    // when it takes control, so nobody keeps running the previous version's code until a second refresh
+    // A new release never waits for a second refresh. sw.js gives a new visit the new code at once; a page that was
+    // already open reloads by itself only in its first seconds, before the reader has done anything. Later it shows a
+    // “New version” bar with a Reload button, so a page is never pulled away while someone reads it.
     const hadController = !!navigator.serviceWorker.controller;
-    let reloading = false;
-    navigator.serviceWorker.addEventListener('controllerchange', () => {
+    let reloading = false, touched = false;
+    for (const ev of ['pointerdown', 'keydown', 'wheel']) addEventListener(ev, () => { touched = true; }, { once: true, passive: true, capture: true });
+    const latest = () => fetch('version.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(v => v?.version || null).catch(() => null);
+    const reload = async clear => {
+      if (reloading) return;
+      reloading = true;
+      if (clear) try {
+        await Promise.all((await caches.keys()).filter(k => k !== 'ta-tiles-1').map(k => caches.delete(k))); // saved map pictures stay
+        await Promise.all((await navigator.serviceWorker.getRegistrations()).map(r => r.unregister()));
+      } catch (e) { /* reload anyway */ }
+      location.reload();
+    };
+    const offer = (v, clear) => {
+      if (reloading) return;
+      if (!touched && performance.now() < 30000 && sessionStorage.getItem('ta-fresh') !== v) { sessionStorage.setItem('ta-fresh', v); reload(clear); return; }
+      let bar = $('#update-bar');
+      if (!bar) {
+        bar = Object.assign(document.createElement('div'), { id: 'update-bar' });
+        bar.setAttribute('role', 'status'); document.body.append(bar);
+      }
+      bar.innerHTML = '<span>A new version is ready.</span> <button type="button" class="chip sm" data-reload>Reload</button> <button type="button" class="chip sm" data-later>Later</button>';
+      bar.querySelector('[data-reload]').onclick = () => reload(clear);
+      bar.querySelector('[data-later]').onclick = () => bar.remove();
+    };
+    navigator.serviceWorker.addEventListener('controllerchange', async () => {
       if (!hadController || reloading) return;
-      reloading = true; location.reload();
+      const v = await latest();
+      if (v && v !== APP_VERSION) offer(v, false); // already on the new release: nothing to do
     });
     navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then(reg => {
-      // version.json is always read from the network (sw.js: .json is network first). When it names a newer release,
-      // ask for the new service worker; if it has not taken over 15 s later, clear the stored copies and reload once.
-      let pending = false;
-      const check = () => fetch('version.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(v => {
-        if (!v?.version || v.version === APP_VERSION || pending) return;
-        pending = true; reg.update().catch(() => {});
-        setTimeout(async () => {
-          if (reloading || sessionStorage.getItem('ta-fresh') === v.version) return;
-          sessionStorage.setItem('ta-fresh', v.version); reloading = true;
-          try {
-            await Promise.all((await caches.keys()).filter(k => k !== 'ta-tiles-1').map(k => caches.delete(k))); // saved map pictures stay
-            await Promise.all((await navigator.serviceWorker.getRegistrations()).map(r => r.unregister()));
-          } catch (e) { /* reload anyway */ }
-          location.reload();
-        }, 15000);
-      }).catch(() => {});
+      // version.json is always read from the network. When it names a newer release, ask for the new service worker;
+      // if it has not taken over 15 s later, offer a reload that first clears the stored copies.
+      let pending = null;
+      const check = () => latest().then(v => {
+        if (!v || v === APP_VERSION || pending === v) return;
+        pending = v; reg.update().catch(() => {});
+        setTimeout(() => { if (!$('#update-bar')) offer(v, true); }, 15000);
+      });
       check(); setInterval(() => { reg.update().catch(() => {}); check(); }, 30 * 60 * 1000);
       document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') { reg.update().catch(() => {}); check(); } });
     }).catch(() => {});

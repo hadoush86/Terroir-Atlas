@@ -57,7 +57,9 @@ function nameScore(k, nq, qt, kt) {
 
 // A grape found only through one of its VIVC synonyms (e.g. "Champagne" is a historical synonym of several grapes) is
 // never ranked above a place or a grape matched by its own name, and only a few of them are shown, each labelled.
-const capName = s => s.replace(/(^| )(\p{L})/gu, (m, a, b) => a + b.toUpperCase());
+// the index holds plain lower-case names without accents or apostrophes: "pineau d anjou" is shown as "Pineau d’Anjou"
+export const capName = s => s.replace(/(^| )(\p{L})/gu, (m, a, b) => a + b.toUpperCase()).replace(/ X /g, ' × ')
+  .replace(/(^| )([DL]) (?=\p{L}{2})/gu, (m, a, b) => a + (a ? b.toLowerCase() : b) + '’').replace(/ (De|Du|Des|Di|Del|Della|Dell|Of)(?= )/g, m => m.toLowerCase());
 const SYN_CAP = 3, SYN_MAX = 52;
 
 /** Results: [{k, id, t, s, score, why}] where why says why a result is there when its own name does not match. */
@@ -87,7 +89,7 @@ export function query(q, limit = 12) {
     const isSyn = it.k === 'grape' && synCap > own;
     const base = it.k === 'grape' ? (isSyn ? synCap : own) : best;
     if (!base) continue;
-    const r = { ...it, tris: undefined, tt: undefined, idTri: undefined, idNorm: undefined, al: undefined, score: base + kindBoost, why: isSyn ? `also called “${via}”` : aka ? `also called “${aka}”` : it.via || null };
+    const r = { ...it, tris: undefined, tt: undefined, idTri: undefined, idNorm: undefined, al: undefined, score: base + kindBoost, why: isSyn ? `also called “${capName(via)}”` : aka ? `also called “${aka}”` : it.via || null };
     (isSyn ? syn : direct).push(r);
   }
   const order = (a, b) => b.score - a.score || (b.w || 0) - (a.w || 0) || a.nt.length - b.nt.length || a.t.localeCompare(b.t) || a.id.length - b.id.length;

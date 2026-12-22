@@ -1826,11 +1826,11 @@ G.update({
     'grown_in': 'South-west France and Uruguay',
     'say': {'text': 'Tannat', 'ipa': '[tana] (French)', 'easy': 'tah-NAH', 'src': [WTA15]},
     'taste': {'text': 'Raspberry, plum and black fruit, smoke and spice. Very dark, with a lot of tannin.', 'src': [MDH15, TCT15]},
-    'serving': {'text': '16–17 °C for Madiran.', 'src': [MDH15]},
+    'serving': {'text': '16–17 °C for Madiran. Decanting: a grape guide suggests about an hour in a carafe (Wine Folly).', 'src': [MDH15, S5("https://winefolly.com/grapes/tannat/", 'Tannat: how to serve', 'Wine Folly', 'reliable')]},
     'food': {'text': 'Duck, bean stew (cassoulet), game, and sheep’s or blue cheese.', 'src': [MDH15]},
     'food_tags': ['poultry', 'meat', 'cheese'],
     'history': {'text': 'It has grown at the foot of the Pyrenees for centuries. Basque settlers brought it to Uruguay in the 1870s, and there it became the national grape.', 'src': [TCT15, WTA15]},
-    'about': {'text': 'Thick skins give the tannin. In 1990, a grower in Madiran began to add tiny amounts of air to the wine to make it softer. Wines from Uruguay are often lighter.', 'src': [WTA15, TCT15]},
+    'about': {'text': 'Thick skins give the tannin. In 1990, a grower in Madiran began to add tiny amounts of oxygen while making the wine, so that it became softer. Wines from Uruguay are often lighter.', 'src': [WTA15, TCT15]},
     'try': [{'id': 'fr-madiran', 'why': 'The classic home of Tannat', 'src': [MDH15, WTA15]}, {'id': 'fr-irouleguy', 'why': 'Red and rosé from the Basque mountains', 'src': [WTA15]}, {'id': 'fr-cahors', 'why': 'A small part, next to Malbec', 'src': [CAH15]}],
 },
 'carignan-noir': {
