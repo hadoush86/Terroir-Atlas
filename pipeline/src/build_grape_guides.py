@@ -2122,6 +2122,54 @@ G.update({
 },
 })
 
+TRW = S5('https://en.wikipedia.org/wiki/Trebbiano', 'Trebbiano', 'Wikipedia', 'secondary')
+COG = S5('https://www.cognac.fr/en/discover/the-cognac-region/cognac-grapes-varieties/', 'Cognac grape varieties', 'Bureau National Interprofessionnel du Cognac (BNIC)')
+MOW = S5('https://en.wikipedia.org/wiki/Muscat_Ottonel', 'Muscat Ottonel', 'Wikipedia', 'secondary')
+MOF = S5('https://www.falstaff.com/nordics/grape-varieties/muskat-ottonel', 'Muskat-Ottonel', 'Falstaff', 'secondary')
+MOH = S5('https://hachette-vins.com/tout-sur-le-vin/appellations-vins/94/alsace-muscat', 'AOC Alsace muscat (in French)', 'Le Guide Hachette des Vins', 'secondary')
+MOR = S5('https://www.vins-ribeauville.com/en/muscat-alsace/', 'Muscat d’Alsace', 'Cave de Ribeauvillé, Alsace', 'secondary')
+PVW = S5('https://en.wikipedia.org/wiki/Petit_Verdot', 'Petit Verdot', 'Wikipedia', 'secondary')
+PVF = S5('https://www.winefolly.com/review/guide-to-petit-verdot-red-wine/', 'Guide to Petit Verdot', 'Wine Folly', 'secondary')
+PVH = S5('https://www.hachette-vins.com/guide-vins/actualite-vin/606/petit-verdot-cepage-noir-origine-utilisation-particularites/', 'Petit Verdot (in French)', 'Le Guide Hachette des Vins', 'secondary')
+PVD = S5('https://www.thedrinksbusiness.com/2023/03/the-monocepage-wines-of-bordeaux-part-i-petit-verdot/', 'The single-grape wines of Bordeaux: Petit Verdot', 'the drinks business', 'secondary')
+G.update({
+'trebbiano-toscano': {
+    'also_called': 'Trebbiano Toscano (full name); Ugni Blanc, Saint-Émilion (France); Procanico (Umbria); Thalia (Portugal)',
+    'grown_in': 'Italy and France, and a little in Bulgaria, Portugal, Argentina and Australia',
+    'say': {'text': 'Trebbiano Toscano', 'easy': 'treb-ee-ah-noe toe-scan-oh', 'src': [WF_('trebbiano-toscano', 'Trebbiano Toscano')]},
+    'taste': {'text': 'Lemon, green apple and white peach, with a little basil. Dry, light and fresh, with a quiet scent.', 'src': [WF_('trebbiano-toscano', 'Trebbiano Toscano'), COG]},
+    'serving': {'text': 'About 7–12 °C, in a white-wine glass. No decanting.', 'src': [WF_('trebbiano-toscano', 'Trebbiano Toscano')]},
+    'food': {'text': 'Seafood pasta, pesto, white pizza, roast chicken, or hard Italian cheese.', 'src': [WF_('trebbiano-toscano', 'Trebbiano Toscano')]},
+    'food_tags': ['seafood', 'pasta', 'poultry', 'cheese'],
+    'history': {'text': 'The Trebbiano name is very old in Italy, and this grape comes from Tuscany. It may have come to France in the 14th century, when the popes lived in Avignon. Its parents are not known. A 2008 study found that it is a close relative of Garganega, the grape of Soave.', 'src': [TRW, COG, VIVC9(12628, 'Trebbiano Toscano')]},
+    'about': {'text': 'Most of its wine is simple and for drinking young. Its sour, low-alcohol wine is just right for making brandy: it covers about 98% of the Cognac vineyard. In Italy it also goes into balsamic vinegar. Other Italian grapes share the name Trebbiano, so check the label.', 'src': [COG, TRW, VIVC9(12628, 'Trebbiano Toscano')]},
+    'try': [{'id': 'it-umbria', 'why': 'Part of the white wines of Orvieto', 'src': [TRW]}, {'id': 'fr-bordeaux', 'why': 'Grown in this part of France as Ugni Blanc', 'src': [TRW]}],
+},
+'muscat-ottonel': {
+    'also_called': 'Muskat Ottonel; Muskotály (Hungary)',
+    'grown_in': 'Alsace, Austria, Hungary, Romania, Bulgaria and Moldova',
+    'say': {'text': 'Muscat', 'ipa': '/ˈmʌskæt/ (English)', 'easy': 'MUS-kat', 'src': [WKT16('Muscat')]},
+    'taste': {'text': 'Fresh grapes, rose, orange blossom, peach and apricot. Softer and quieter than Muscat Blanc à Petits Grains.', 'src': [MOR, MOF]},
+    'serving': {'text': 'Alsace Muscat, which often holds this grape: 8–10 °C.', 'src': [MOH]},
+    'food': {'text': 'Asparagus, salads, smoked salmon, seafood, Asian food and fresh cheese. Also good before a meal.', 'src': [MOH, MOR]},
+    'food_tags': ['veg', 'seafood', 'cheese'],
+    'history': {'text': 'It was bred at Angers on the Loire. The vine catalogue VIVC gives the year 1839; other pages say 1852. One parent is Chasselas. The other was long thought to be Muscat de Saumur; DNA tests show Ingram’s Muscat, also called Muscat d’Eisenstadt.', 'src': [VIVC9(8243, 'Muscat Ottonel'), MOF, MOW]},
+    'about': {'text': 'It ripens earlier than other Muscats, so it suits cooler places. In Alsace and Hungary the wine is mostly dry. In Austria and Romania it often becomes sweet wine.', 'src': [MOF, MOW]},
+    'try': [{'id': 'fr-alsace', 'why': 'Dry, and often mixed with the other Muscat', 'src': [MOR, MOW]}, {'id': 'at-burgenland', 'why': 'Sweet wines around Lake Neusiedl', 'src': [MOF, MOW]}, {'id': 'hu-eger', 'why': 'Dry Muscat from a cool part of Hungary', 'src': [MOW]}],
+},
+'verdot-petit': {
+    'grown_in': 'Bordeaux, above all the Médoc, and Spain, Portugal, Italy, California and Australia',
+    'say': {'text': 'Petit Verdot', 'easy': 'peh-tee vur-doe', 'src': [WF_('petit-verdot', 'Petit Verdot')]},
+    'taste': {'text': 'Black cherry, plum and blueberry, with violets and sage. Very dark and full, with strong tannins.', 'src': [WF_('petit-verdot', 'Petit Verdot'), PVF]},
+    'serving': {'text': 'About 15–20 °C, in a very large glass. Decant for about an hour.', 'src': [WF_('petit-verdot', 'Petit Verdot')]},
+    'food': {'text': 'Lamb, pork, barbecued beef, mushrooms, and firm cheese such as Manchego or old Gouda.', 'src': [PVF]},
+    'food_tags': ['meat', 'pork', 'veg', 'cheese'],
+    'history': {'text': 'It probably came to Bordeaux from the south-west, near the Pyrenees, and has been written about since the 18th century. In the 20th century many growers changed to grapes that ripen earlier. Its parents are not known.', 'src': [PVW, PVH, PVD, VIVC9(12974, 'Petit Verdot')]},
+    'about': {'text': 'The name means “small green”, because the grapes often do not ripen. In the Médoc it is a small part of the mix, and gives colour, tannin and spice. In warmer countries it ripens well, and some wineries bottle it alone. It can keep for ten years or more.', 'src': [PVW, PVH, WF_('petit-verdot', 'Petit Verdot')]},
+    'try': [{'id': 'fr-bordeaux', 'why': 'Almost all the French vines are here', 'src': [PVW]}, {'id': 'fr-pauillac', 'why': 'A Médoc village; the grape is part of many Médoc blends', 'src': [PVW, PVH]}, {'id': 'pt-alentejo', 'why': 'Warm enough for it to ripen', 'src': [PVW]}],
+},
+})
+
 if __name__ == '__main__':
     PRICE_KEY = re.compile(r'price|cost|budget|prix|preis|precio|prezzo', re.I)
     PRICE_VAL = re.compile(r'\b(?:prices?|priced|pricing|per\s+bottle)\b|[€£]\s*\d|\d\s*[€£]|\$\s*\d|\b(?:EUR|USD|GBP)\s*\d|\d\s*(?:EUR|USD|GBP)\b', re.I)
