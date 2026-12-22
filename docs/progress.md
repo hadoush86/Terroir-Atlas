@@ -8,6 +8,16 @@ longer works). Extra terrain tiles are served from the second site https://hadou
 sessions and are kept as they were written, so where they disagree, the newer section wins.
 
 
+## Tier 2-2: nine grapes (22 Dec, ta-v10-98)
+
+- Scope as the owner corrected it: nine pages per step. This step has grapes only, no regions.
+- The guides are the last three `G.update` blocks in `build_grape_guides.py`. `t2_grapes.py` adds well-known second names to the search index; run it after `batch16_americas.py`.
+- The map toolbar (“Layers” and “3D study”) is out of Beginner. The 3D button is taken out of the page there, not only hidden (`placeStudyPill` in `main.js`, one rule in `look.css`). The content gate checks both.
+- Serving advice is mostly from Wine Folly; German Wine Institute for Portugieser, a South Tyrol guide for Müller-Thurgau, Guide Hachette for Alsace Muscat (which often holds Muscat Ottonel).
+- Gaps shown as such: the sound of Portugieser; “Ottonel” (only “Muscat” has a source); parents of Trebbiano, Petit Verdot, Marsanne and Roussanne are not known.
+- Sources disagree, and the pages say so: Müller-Thurgau 1882 or 1883; Muscat Ottonel 1839 or 1852, and its second parent.
+- Next: T2-3 (McLaren Vale, Yarra Valley, Clare Valley, Coonawarra, Tasmania, Hawke’s Bay, Martinborough, Paarl, Constantia).
+
 ## Tier 2-1: gap fills (22 Dec, ta-v10-97)
 
 - `pipeline/src/t2_gaps.py` holds the fills; `build_curated.py` applies them last. A fill may only go where a row was empty, or the build stops.

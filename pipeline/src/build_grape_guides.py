@@ -2134,7 +2134,7 @@ PVH = S5('https://www.hachette-vins.com/guide-vins/actualite-vin/606/petit-verdo
 PVD = S5('https://www.thedrinksbusiness.com/2023/03/the-monocepage-wines-of-bordeaux-part-i-petit-verdot/', 'The single-grape wines of Bordeaux: Petit Verdot', 'the drinks business', 'secondary')
 G.update({
 'trebbiano-toscano': {
-    'also_called': 'Trebbiano Toscano (full name); Ugni Blanc, Saint-Émilion (France); Procanico (Umbria); Thalia (Portugal)',
+    'also_called': 'Trebbiano Toscano (full name); Ugni Blanc (France); Procanico (Umbria); Thalia (Portugal)',
     'grown_in': 'Italy and France, and a little in Bulgaria, Portugal, Argentina and Australia',
     'say': {'text': 'Trebbiano Toscano', 'easy': 'treb-ee-ah-noe toe-scan-oh', 'src': [WF_('trebbiano-toscano', 'Trebbiano Toscano')]},
     'taste': {'text': 'Lemon, green apple and white peach, with a little basil. Dry, light and fresh, with a quiet scent.', 'src': [WF_('trebbiano-toscano', 'Trebbiano Toscano'), COG]},
@@ -2167,6 +2167,52 @@ G.update({
     'history': {'text': 'It probably came to Bordeaux from the south-west, near the Pyrenees, and has been written about since the 18th century. In the 20th century many growers changed to grapes that ripen earlier. Its parents are not known.', 'src': [PVW, PVH, PVD, VIVC9(12974, 'Petit Verdot')]},
     'about': {'text': 'The name means “small green”, because the grapes often do not ripen. In the Médoc it is a small part of the mix, and gives colour, tannin and spice. In warmer countries it ripens well, and some wineries bottle it alone. It can keep for ten years or more.', 'src': [PVW, PVH, WF_('petit-verdot', 'Petit Verdot')]},
     'try': [{'id': 'fr-bordeaux', 'why': 'Almost all the French vines are here', 'src': [PVW]}, {'id': 'fr-pauillac', 'why': 'A Médoc village; the grape is part of many Médoc blends', 'src': [PVW, PVH]}, {'id': 'pt-alentejo', 'why': 'Warm enough for it to ripen', 'src': [PVW]}],
+},
+})
+
+IRM = S5('https://vins-rhone.com/en/marsanne-grape-variety', 'Marsanne', 'Inter Rhône, Vins de la Vallée du Rhône')
+IRR = S5('https://www.vins-rhone.com/en/roussanne-grape-variety', 'Roussanne', 'Inter Rhône, Vins de la Vallée du Rhône')
+MAW = S5('https://en.wikipedia.org/wiki/Marsanne', 'Marsanne', 'Wikipedia', 'secondary')
+ROW_ = S5('https://en.wikipedia.org/wiki/Roussanne', 'Roussanne', 'Wikipedia', 'secondary')
+GBW = S5('https://en.wikipedia.org/wiki/Grenache_blanc', 'Grenache blanc', 'Wikipedia', 'secondary')
+GBF = S5('https://winefolly.com/deep-dive/getting-into-grenache-blanc-wine/', 'Getting into Grenache Blanc', 'Wine Folly', 'secondary')
+GBA = S5('https://es.ara.cat/especiales/do-terra-alta-patria-garnacha-blanca_1_5237903.html', 'DO Terra Alta, home of Garnacha Blanca (in Spanish)', 'Diari Ara', 'secondary')
+G.update({
+'garnacha-blanca': {
+    'also_called': 'Garnacha Blanca (Spain); Garnatxa Blanca (Catalonia)',
+    'grown_in': 'North-east Spain, above all Terra Alta, and Roussillon and the Rhône Valley in France',
+    'say': {'text': 'Grenache Blanc', 'ipa': '[ɡʁənaʃ blɑ̃] (French)', 'easy': 'gruh-NAHSH BLAHN', 'src': [WP5('Grenache_blanc', 'Grenache blanc')]},
+    'taste': {'text': 'Green apple, pear, lime and white peach, with honeysuckle. Dry and round, high in alcohol and low in acidity.', 'src': [GBF, GBW]},
+    'serving': {'text': 'About 7–12 °C, in a white-wine glass. No decanting.', 'src': [WF_('grenache-blanc', 'Grenache Blanc')]},
+    'food': {'text': 'Tuna, swordfish and other firm fish, chicken, Moroccan or Indian spices, Brie or Comté.', 'src': [WF_('grenache-blanc', 'Grenache Blanc'), GBF]},
+    'food_tags': ['seafood', 'poultry', 'cheese'],
+    'history': {'text': 'A colour change of the red Garnacha: a vine began to give white grapes, probably in Spain. From there it crossed the Pyrenees into France.', 'src': [GBW, VIVC9(4457, 'Garnacha Blanca')]},
+    'about': {'text': 'About one third of all Garnacha Blanca in the world grows in Terra Alta, a small area in Catalonia. In France it is often mixed with Roussanne, and near the sea it also makes sweet Rivesaltes. It can lose its freshness, so growers keep the crops small.', 'src': [GBA, GBW, GBF]},
+    'try': [{'id': 'es-terra-alta', 'why': 'One third of the world’s vines', 'src': [GBA]}, {'id': 'es-priorat', 'why': 'Whites from the hills next door', 'src': [GBW]}],
+},
+'marsanne': {
+    'also_called': 'Ermitage (Valais, Switzerland)',
+    'grown_in': 'The Rhône Valley in France, and Valais in Switzerland and Victoria in Australia',
+    'say': {'text': 'Marsanne', 'ipa': '[maʁsan] (French)', 'easy': 'mar-SAHN', 'src': [WP5('Marsanne', 'Marsanne')]},
+    'taste': {'text': 'Flowers, quince and apricot, and hazelnut and honey as it gets older. Full and rich, with low acidity and a slightly bitter end.', 'src': [IRM, WF_('marsanne', 'Marsanne'), MAW]},
+    'serving': {'text': 'About 7–12 °C, in a white-wine glass. No decanting.', 'src': [WF_('marsanne', 'Marsanne')]},
+    'food': {'text': 'Shrimp and other rich shellfish, or Thai and Vietnamese food.', 'src': [WF_('marsanne', 'Marsanne')]},
+    'food_tags': ['seafood'],
+    'history': {'text': 'It most likely comes from the northern Rhône, near the village of Marsanne in the Drôme. It came to Victoria in Australia in the 1860s, and one winery there, Tahbilk, still has vines from 1927. Its parents are not known.', 'src': [MAW, VIVC9(7434, 'Marsanne')]},
+    'about': {'text': 'It is often mixed with Roussanne: Marsanne gives body, Roussanne gives scent. It also makes sparkling Saint-Péray and a sweet wine from dried grapes, called straw wine. Good bottles can keep for ten years or more.', 'src': [IRM, IRR, WF_('marsanne', 'Marsanne')]},
+    'try': [{'id': 'fr-hermitage', 'why': 'The main grape of its white wines', 'src': [MAW]}, {'id': 'fr-saint-peray', 'why': 'Still and sparkling white wine', 'src': [IRM]}, {'id': 'fr-crozes-hermitage', 'why': 'The larger area around Hermitage', 'src': [MAW]}],
+},
+'roussanne': {
+    'also_called': 'Bergeron (Savoie)',
+    'grown_in': 'The Rhône Valley, Provence, Languedoc-Roussillon and Savoie, and a little in Italy, California and Australia',
+    'say': {'text': 'Roussanne', 'ipa': '[ʁusan] (French)', 'easy': 'roo-SAHN', 'src': [WP5('Roussanne', 'Roussanne')]},
+    'taste': {'text': 'Honeysuckle, iris, apricot and pear, with a scent like herbal tea. Elegant, with honey and nuts as it gets older.', 'src': [IRR, ROW_, WF_('roussanne', 'Roussanne')]},
+    'serving': {'text': 'About 7–12 °C, in a round, wide glass that catches the scent. No decanting.', 'src': [WF_('roussanne', 'Roussanne')]},
+    'food': {'text': 'Rich dishes: lobster, crab, foie gras or pâté.', 'src': [WF_('roussanne', 'Roussanne')]},
+    'food_tags': ['seafood'],
+    'history': {'text': 'It comes from the northern Rhône. The name probably comes from the French word “roux”, red-brown, the colour of the ripe grapes. In the 1980s, vines sold as Roussanne in California turned out to be Viognier. Its parents are not known.', 'src': [IRR, ROW_, VIVC9(10258, 'Roussanne')]},
+    'about': {'text': 'It is hard to grow, because it catches mildew and rot easily. It ages well, about five to ten years. In the north of the Rhône it is often mixed with Marsanne. In the south it is one of the white grapes of Châteauneuf-du-Pape.', 'src': [IRR, ROW_, WF_('roussanne', 'Roussanne')]},
+    'try': [{'id': 'fr-chateauneuf-du-pape', 'why': 'One of its white grapes', 'src': [IRR]}, {'id': 'fr-hermitage', 'why': 'Mixed with Marsanne', 'src': [IRR]}, {'id': 'fr-saint-joseph', 'why': 'White wines from the northern Rhône', 'src': [IRR]}],
 },
 })
 

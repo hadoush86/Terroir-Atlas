@@ -298,6 +298,9 @@ for (const gid of sampleGrapes) {
 // 5. Exact search ranking check
 await Search.load();
 const EXPECTED_SEARCH = [
+  ['Pinot Blanc', 'grape', 'pinot-blanc'], ['Pinot Bianco', 'grape', 'pinot-blanc'], ['Weissburgunder', 'grape', 'pinot-blanc'], ['Müller-Thurgau', 'grape', 'mueller-thurgau-weiss'], ['Rivaner', 'grape', 'mueller-thurgau-weiss'],
+  ['Portugieser', 'grape', 'portugieser-blau'], ['Blauer Portugieser', 'grape', 'portugieser-blau'], ['Trebbiano', 'grape', 'trebbiano-toscano'], ['Ugni Blanc', 'grape', 'trebbiano-toscano'], ['Muscat Ottonel', 'grape', 'muscat-ottonel'],
+  ['Petit Verdot', 'grape', 'verdot-petit'], ['Grenache Blanc', 'grape', 'garnacha-blanca'], ['Garnacha Blanca', 'grape', 'garnacha-blanca'], ['Marsanne', 'grape', 'marsanne'], ['Roussanne', 'grape', 'roussanne'],
   ['Rueda', 'region', 'es-rueda'], ['Cava', 'region', 'es-cava'], ['Montsant', 'region', 'es-montsant'],
   ['Xarel·lo', 'grape', 'xarello'], ['Xarello', 'grape', 'xarello'], ['Macabeo', 'grape', 'viura'], ['Macabeu', 'grape', 'viura'], ['Viura', 'grape', 'viura'], ['Parellada', 'grape', 'parellada'],
   ['Valdeorras', 'region', 'es-valdeorras'], ['Txakoli', 'region', 'es-getariako-txakolina'], ['Txakolina', 'region', 'es-getariako-txakolina'], ['Chacolí', 'region', 'es-getariako-txakolina'], ['Conca de Barbera', 'region', 'es-conca-de-barbera'],
@@ -1017,7 +1020,7 @@ const b12Regions = ['hu-tokaj', 'hu-eger', 'hu-villany', 'ro-dealu-mare', 'ro-co
 const b14Areas = ['jp-shan-li', 'jp-nagano-wine', 'jp-hokkaido', 'cn-helanshan-dong-lu-pu-tao-jiu', 'cn-xinjiang', 'cn-shacheng-pu-tao-jiu', 'cn-huanren-bing-jiu', 'in-nashik', 'in-karnataka'];
 const b16Areas = ['ar-patagonia', 'ar-san-juan', 'ar-la-rioja-argentina', 'br-serra-gaucha', 'br-campanha-gaucha', 'cl-valle-del-elqui', 'cl-valle-del-itata', 'cl-valle-del-biobio', 'cl-valle-del-limari'];
 const b16Grapes = ['criolla-grande-sanjuanina', 'pedro-gimenez', 'moscatel-rosado', 'ancellotta', 'isabella', 'niagara', 'goethe', 'alicante-henri-bouschet', 'cereza'];
-const t22Grapes = ['pinot-blanc', 'mueller-thurgau-weiss', 'portugieser-blau', 'trebbiano-toscano', 'muscat-ottonel', 'verdot-petit'];
+const t22Grapes = ['pinot-blanc', 'mueller-thurgau-weiss', 'portugieser-blau', 'trebbiano-toscano', 'muscat-ottonel', 'verdot-petit', 'garnacha-blanca', 'marsanne', 'roussanne'];
 const b15Areas = ['fr-anjou', 'fr-chinon', 'fr-cahors', 'fr-madiran', 'fr-languedoc', 'fr-cotes-de-provence', 'it-umbria', 'it-abruzzo', 'it-puglia'];
 const b15Grapes = ['grolleau-noir', 'tannat', 'carignan-noir', 'clairette-blanche', 'pecorino', 'montepulciano', 'negro-amaro', 'susumaniello', 'uva-di-troia'];
 const b14Grapes = ['koshu', 'muscat-bailey-a', 'kerner', 'marselan', 'manseng-petit-blanc', 'longyan', 'delaware', 'beichun', 'welschriesling'];

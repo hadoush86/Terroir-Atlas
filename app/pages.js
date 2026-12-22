@@ -103,6 +103,9 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['22 December 2026', '10.98', ['Grape guides for Pinot Blanc, Müller-Thurgau, Blauer Portugieser, Trebbiano, Muscat Ottonel, Petit Verdot, Grenache Blanc, Marsanne and Roussanne.',
+    'You can search for Pinot Bianco, Weissburgunder, Rivaner, Ugni Blanc or Garnacha Blanca and find the right page first.',
+    'The “Layers” and “3D study” buttons on the map are now only in Expert.']],
   ['22 December 2026', '10.97', ['The 130 complete region pages have fewer gaps: 218 empty rows for decanting, keeping, glass, pronunciation, food and temperature now have an answer. 59 answers speak of the region or one of its wines. 159 are general guides and say so.',
     '39 rows still say “Not available”, because no good source was found.',
     'A new version now loads at once. If a page is already open, a small bar offers “Reload”.',
