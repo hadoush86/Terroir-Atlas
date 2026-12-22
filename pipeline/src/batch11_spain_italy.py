@@ -360,8 +360,8 @@ def names():
     (ROOT / 'data/web/search.json').write_text(json.dumps(search, ensure_ascii=False, separators=(',', ':')))
 
 
-if __name__ == '__main__':
-    for rid, x in R.items():
+def run(areas):
+    for rid, x in areas.items():
         specification(rid, x)
         x.setdefault('somm_notes', load(f'data/somm/{rid}.json').get('notes'))
         b8.apply(rid, x)
@@ -374,5 +374,9 @@ if __name__ == '__main__':
             d = load(f'data/regions/{rid}.json')
             d['grapes']['unresolved'] = [u for u in d['grapes']['unresolved'] if u['name'] not in x['resolved']]
             (ROOT / f'data/regions/{rid}.json').write_text(json.dumps(d, ensure_ascii=False, indent=1))
+
+
+if __name__ == '__main__':
+    run(R)
     names()
     print(len(R), 'regions')

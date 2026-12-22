@@ -62,8 +62,9 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "all content groups",
-   "legal boundary"
+   "boundary",
+   "grape list set by law (there is none)",
+   "soil units from an official soil map"
   ]
  },
  "grapes": {
@@ -178,5 +179,50 @@
    "traditional",
    "tank"
   ]
+ },
+ "history": {
+  "text": "A “royal vineyard” is known at Ateni from the 11th century. An 18th-century writer called Ateni’s wine the best in Georgia. The juice fermented slowly in clay jars in a cold cellar, which kept natural bubbles in the wine. A modern winery opened in the 1950s and closed in the early 1990s. Winemaking in the gorge began to grow again in 2010.",
+  "key_dates": [
+   {
+    "year": 2007,
+    "event": "Atenuri is registered as an appellation of origin"
+   },
+   {
+    "year": 2010,
+    "event": "Winemaking returns to the Ateni gorge"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://assets.publishing.service.gov.uk/media/64145fad8fa8f5556ef304a5/Ateni__Atenuri_wine.pdf",
+    "title": "Product specification: Ateni (Atenuri)",
+    "publisher": "National Wine Agency of Georgia; copy in the UK register",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "Ateni is a gorge south of the city of Gori, in the heart of the Kartli wine region. Vines grow at 580 to 750 metres, on brown and river soils.\n\nSummers are hot and winters cold. August averages 22 °C and January −1.5 °C. Rainfall is about 560 mm a year. July and August are so dry that the vines need watering. Hills on both sides keep strong winds out.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://assets.publishing.service.gov.uk/media/64145fad8fa8f5556ef304a5/Ateni__Atenuri_wine.pdf",
+     "title": "Product specification: Ateni (Atenuri)",
+     "publisher": "National Wine Agency of Georgia; copy in the UK register",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://wine.gov.ge/En/WineMakingRegions",
+     "title": "Winemaking regions",
+     "publisher": "National Wine Agency of Georgia",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ]
+  }
  }
 }

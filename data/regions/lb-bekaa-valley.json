@@ -29,8 +29,8 @@
   "expert_reviewed": false,
   "missing": [
    "boundary",
-   "grapes",
-   "all content groups"
+   "grape list set by law (there is none)",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -75,5 +75,54 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "The Roman temple of Bacchus at Baalbek shows how old wine is in this valley. Under Ottoman rule, wine was allowed only for religious use. In 1857 Jesuit priests founded a house at Ksara, near Zahlé, and planted vines for their own wine. The first commercial wine followed about ten years later, made by a French engineer, François-Eugène Brun. Trade grew from 1920, when many French soldiers were stationed here.",
+  "key_dates": [
+   {
+    "year": 1857,
+    "event": "Jesuit priests found Ksara and plant vines"
+   },
+   {
+    "year": 1868,
+    "event": "The first commercial winery opens at Chtaura"
+   },
+   {
+    "year": 1920,
+    "event": "Wine sales grow under the French mandate"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://shs.hal.science/halshs-00759834v1/document",
+    "title": "Aux origines de la viticulture méditerranéenne : le vignoble du Mont Liban (R. Harfouche, 2012, in French)",
+    "publisher": "HAL open archive (CNRS)",
+    "accessed": "2026-12-22",
+    "tier": "scholarly"
+   },
+   {
+    "url": "https://shs.hal.science/halshs-00992404/document",
+    "title": "Food-processing industry and local development: wine in the Bekaa (L. Bou-Antoun, 2014)",
+    "publisher": "HAL open archive (CNRS)",
+    "accessed": "2026-12-22",
+    "tier": "scholarly"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "The Bekaa is a high plain, and the large vineyards lie on the slopes at its edges, at 900 to 1,400 metres. Near Aïnata, in the district of Baalbek, vines grow even at 1,700 metres.\n\nMost vines today are western varieties, first brought by the Jesuits. Syrah and Cabernet Sauvignon are gaining ground. Grapes are still picked by hand.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://shs.hal.science/halshs-00759834v1/document",
+     "title": "Aux origines de la viticulture méditerranéenne : le vignoble du Mont Liban (R. Harfouche, 2012, in French)",
+     "publisher": "HAL open archive (CNRS)",
+     "accessed": "2026-12-22",
+     "tier": "scholarly"
+    }
+   ]
+  }
  }
 }

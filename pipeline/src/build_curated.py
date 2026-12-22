@@ -1868,6 +1868,65 @@ C['it-gavi'] = {
     'producers': PROD11('Gavi'),
 }
 
+# ---- Batch 12: Georgia, Lebanon, Hungary, Romania, Croatia ----
+from batch12_east import KA_PC, AT_PC, GE_R, GE_Q, LB_H, LB_B, LB_D
+WGUK12 = lambda path, title: S5(f'https://www.winesgeorgia.uk/{path}', title, 'Wines of Georgia (UK office)')
+STY12 = WGUK12('wine-styles', 'Wine styles')
+AMB12 = WGUK12('blog-summary/what-is-amber-wine-supposed-to-taste-like', 'What is amber wine supposed to taste like?')
+GTR12 = lambda path, title: S5(f'https://georgia.travel/{path}', title, 'Georgian National Tourism Administration')
+VWH12 = S5('https://wine.gov.ge/En/VarietyWhite', 'White grape varieties', 'National Wine Agency of Georgia')
+VRE12 = S5('https://wine.gov.ge/En/VarietyRed', 'Red grape varieties', 'National Wine Agency of Georgia')
+SFO12 = S5('https://www.fondazioneslowfood.com/en/ark-of-taste-slow-food/obeidi-grape/', 'Obeidi grape: Ark of Taste (in Italian)', 'Slow Food Foundation for Biodiversity')
+
+C['ge-kakheti-kakhuri'] = {
+    'checked': '2026-12-22',
+    'wine': 'Kakheti (Kakhuri)', 'colour': 'Red, white, amber and rosé', 'grape': 'Saperavi, Rkatsiteli, Mtsvane Kakhuri',
+    'say': [{'text': 'Kakheti', 'ipa': '/kəˈxɛti/ (English)', 'easy': 'kuh-KHEH-tee (kh as in Scottish “loch”)', 'src': [S5('https://en.wikipedia.org/wiki/Kakheti', 'Kakheti', 'Wikipedia', 'secondary')]}],
+    'taste': {'text': 'Red: dark berries, liquorice and spice, full and velvety. White: delicate, with meadow flowers. Amber: dried apricot, quince, tea and walnut, with a grip like black tea.', 'src': [KA_PC, VRE12, AMB12]},
+    'style': {'text': 'Georgia’s main wine region. Amber wine is its speciality: white grapes ferment with their skins in qvevri, clay jars buried in the ground. Fresh modern whites, deep reds and sweeter wines are made too.', 'src': [KA_PC, GE_Q, GE_R]},
+    'grapes': {'text': 'Red Saperavi and white Rkatsiteli lead. Other local whites are Mtsvane Kakhuri, Kisi and Khikhvi.', 'src': [KA_PC, GE_R]},
+    'levels': {'text': 'There is no quality ladder. Many smaller areas inside Kakheti have a protected name of their own, such as Tsinandali (white), Mukuzani (dry red) and Kindzmarauli (semi-sweet red).', 'src': [GE_R, VRE12]},
+    'area': {'text': 'South-east Georgia, below the Caucasus mountains. Vines grow at 200 to 750 m in the valleys of the Alazani and Iori. Summers are hot and winters mild.', 'src': [KA_PC, GE_R]},
+    'temp': {'text': 'Lighter amber wines: about 10–12 °C; fuller ones a little warmer. Sweeter reds: lightly chilled.', 'src': [AMB12, STY12]},
+    'glass': {'text': 'For amber wine: a large glass.', 'src': [AMB12]},
+    'decant': {'text': 'A little air helps the scents of amber wine to open.', 'src': [AMB12]},
+    'age': {'text': 'Serious dry Saperavi: 10 years or more. Semi-sweet reds such as Kindzmarauli: within 1 or 2 years.', 'src': [VRE12]},
+    'food': {'text': 'Amber: roast chicken, mushrooms, hard cheese, spiced vegetables, grilled pork. Dry red: grilled meat skewers (mtsvadi), steak, aged cheese.', 'src': [AMB12, GTR12('saperavi', 'Saperavi')]},
+    'try': [{'id': 'ge-mukuzani', 'why': 'Dry Saperavi from inside Kakheti'}, {'id': 'ge-tsinandali', 'why': 'Fresh white Rkatsiteli from inside Kakheti'}],
+    'producers': PROD11('Kakheti'),
+}
+C['ge-atenuri'] = {
+    'checked': '2026-12-22',
+    'wine': 'Atenuri (Ateni, in the Kartli region)', 'colour': 'White', 'grape': 'Chinuri, Goruli Mtsvane, Aligoté',
+    'say': [{'text': 'Atenuri', 'na': 'The checked pages give no pronunciation, and Wiktionary has no entry for this name.', 'src': [AT_PC]}],
+    'taste': {'text': 'Meadow flowers when young, and more fruit with age. Chinuri, the main grape, brings mint, pear and crisp acidity.', 'src': [AT_PC, VWH12]},
+    'style': {'text': 'A pale, fresh white wine from Kartli, in the middle of Georgia. It is best known as a sparkling wine; still, dry wine is made too.', 'src': [AT_PC, VWH12, GE_R]},
+    'grapes': {'text': 'Chinuri, Goruli Mtsvane and Aligoté, alone or together.', 'src': [AT_PC]},
+    'levels': {'text': 'There is no quality ladder. Sparkling wine waits 9 months before sale if its bubbles form in the bottle, and 6 months if they form in a tank.', 'src': [AT_PC]},
+    'area': {'text': 'A sheltered gorge south of the city of Gori, at 580 to 750 m. It lies in Kartli, a large wine region. This atlas found no protected wine name for Kartli as a whole, so this page stands in for it.', 'src': [AT_PC, GE_R]},
+    'temp': {'text': 'Well chilled for Chinuri, the tourist board says. No checked source gives a temperature in degrees.', 'src': [GTR12('chinuri-the-hallmark-of-kartli', 'Chinuri: the hallmark of Kartli')]},
+    'glass': WHITE_GLASS, 'decant': NO_DEC9('Ateni'), 'age': NO_AGE9('Ateni'),
+    'food': {'text': 'Chinuri goes with fish, salads and summer fruit such as peaches.', 'src': [GTR12('chinuri-the-hallmark-of-kartli', 'Chinuri: the hallmark of Kartli')]},
+    'try': [{'id': 'ge-tsinandali', 'why': 'Another fresh Georgian white, from Kakheti'}, {'id': 'ge-okami', 'why': 'Another protected wine from Kartli'}],
+    'producers': PROD11('Atenuri'),
+}
+C['lb-bekaa-valley'] = {
+    'checked': '2026-12-22',
+    'wine': 'Bekaa Valley wines', 'colour': 'Red and white', 'grape': 'Syrah, Cabernet Sauvignon, Obaideh',
+    'say': [{'text': 'Bekaa', 'na': 'The checked dictionary pages show no pronunciation for this spelling.', 'src': [WIKT5('Bekaa')]}],
+    'taste': {'text': 'White Obaideh: honey and lemon, dense, with low acidity. No checked source describes how the valley’s red wines usually taste.', 'src': [SFO12, LB_H]},
+    'style': {'text': 'Mostly wines from western grapes. The local white grape Obaideh (also written Obeidi) was long used for arak, the aniseed spirit, and to eat. Some wineries now make white wine from it.', 'src': [LB_H, SFO12]},
+    'grapes': {'text': 'Western varieties lead, with Syrah and Cabernet Sauvignon gaining ground. Obaideh is native to Lebanon. A DNA study of 2024 treats it as a grape of its own, not as Chardonnay.', 'src': [LB_H, LB_D, SFO12]},
+    'levels': {'na': 'This atlas has found no official appellation rules or quality levels for Lebanese wine.', 'src': [LB_H]},
+    'area': {'text': 'A high plain in the east of Lebanon. The large vineyards lie on the slopes at 900 to 1,400 m, and a few grow even higher, near Baalbek.', 'src': [LB_H]},
+    'temp': {'na': 'No checked source gives a serving temperature for Bekaa wines.', 'src': [LB_H, SFO12]},
+    'glass': RED_GLASS, 'decant': NO_DEC9('the Bekaa Valley'),
+    'age': {'text': 'Obaideh made with care can age for many years, Slow Food says. No checked source gives a figure for the reds.', 'src': [SFO12]},
+    'food': {'na': 'No checked source names dishes for Bekaa wines.', 'src': [LB_H, LB_B, SFO12]},
+    'try': [{'id': 'lb-mount-lebanon', 'why': 'The mountain vineyards on the other side of the ridge'}],
+    'producers': PROD11('the Bekaa Valley'),
+}
+
 FOOD_TAGS = {'meat': 'Red meat and grills', 'poultry': 'Poultry and veal', 'pork': 'Pork and charcuterie', 'seafood': 'Fish and seafood',
              'pasta': 'Pasta and pizza', 'veg': 'Salads and vegetables', 'cheese': 'Cheese'}
 

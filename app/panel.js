@@ -719,7 +719,7 @@ export async function regionSheet(id, meta) {
   // ---- Story and history
   const hiHTML = hi ? `<p>${esc(hi.text)}</p>${hi.key_dates ? `<ul class="list">${hi.key_dates.map(k => `<li><b>${k.year}</b> ${esc(k.event)}</li>`).join('')}</ul>` : ''}` : '';
   const hlHTML = hl ? `<p>${(hl.styles || []).map(esc).join('; ')}</p>${hl.note ? `<p class="note">${escN(hl.note)}</p>` : ''}` : '';
-  const otLinkFold = ot?.link ? `<details class="fold"${!hi ? ' open' : ''}><summary>The place and its story (official text)</summary>${officialText(ot.link)}</details>` : '';
+  const otLinkFold = ot?.link ? `<details class="fold"${!hi ? ' open' : ''}><summary>The place and its story${cl.status === 'unregulated' ? '' : ' (official text)'}</summary>${officialText(ot.link)}</details>` : '';
   const begStory = [hiHTML + (hi ? srcList(hi.sources) : ''), hlHTML, otLinkFold].filter(Boolean).join('');
   const expStoryParts = [];
   if (cu && (cu.area || cu.oldvines)) expStoryParts.push(`<dl class="cu">${cuRow('The area', cu.area)}${cuRow('Old vines', cu.oldvines)}</dl>`);
@@ -749,7 +749,7 @@ export async function regionSheet(id, meta) {
   const expGrapes = gpParts.join('') || `<p class="note na">Not available: ${esc(r.gaps?.items?.find(x => x.what === 'Grape varieties')?.why || 'no permitted-variety list or vineyard planting breakdown is loaded for this area yet.')} Checked: official GI register and loaded planting statistics.</p>`;
 
   const legalParts = [keyRules(r, 'h3'), rulesDetailBlock(r), sommBlock(sd, r, gn, { heading: 'h3' })].filter(Boolean);
-  const expLegal = legalParts.join('') || '<p class="note na">Not available: this area’s official register entry sets geographic boundaries without published yield, alcohol or ageing rules (common in New World AVAs and GIs). Checked: official national register.</p>';
+  const expLegal = legalParts.join('') || (cl.status === 'unregulated' ? '<p class="note na">Not available: no wine law sets rules for this area, so there are no limits on yield, alcohol or ageing to show.</p>' : '<p class="note na">Not available: this area’s official register entry sets geographic boundaries without published yield, alcohol or ageing rules (common in New World AVAs and GIs). Checked: official national register.</p>');
 
   const ctsParts = [memberBlocks(id, meta, 'h3'), geoSoilClimateBlocks(r), vb].filter(Boolean);
   const expCTS = ctsParts.join('');

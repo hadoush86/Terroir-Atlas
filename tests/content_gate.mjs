@@ -304,6 +304,8 @@ const EXPECTED_SEARCH = [
   ['Trepat', 'grape', 'trepat'], ['Hondarrabi Zuri', 'grape', 'courbu-blanc'], ['Ondarrabi Zuri', 'grape', 'courbu-blanc'], ['Caíño', 'grape', 'borracal'],
   ['Montefalco', 'region', 'it-montefalco'], ['Cerasuolo di Vittoria', 'region', 'it-cerasuolo-di-vittoria'], ['Gavi', 'region', 'it-gavi'],
   ['Sagrantino', 'grape', 'sagrantino'], ['Frappato', 'grape', 'frappato-di-vittoria'], ['Cortese', 'grape', 'cortese'],
+  ['Kakheti', 'region', 'ge-kakheti-kakhuri'], ['Kartli', 'region', 'ge-atenuri'], ['Bekaa', 'region', 'lb-bekaa-valley'], ['Obaideh', 'region', 'lb-bekaa-valley'], ['Obeidi', 'region', 'lb-bekaa-valley'],
+  ['Saperavi', 'grape', 'saperavi'], ['Rkatsiteli', 'grape', 'rkatsiteli'], ['Chinuri', 'grape', 'chinuri'],
   ['Sauvignon', 'grape', 'sauvignon-blanc'],
   ['Sauvignon Blanc', 'grape', 'sauvignon-blanc'],
   ['Cabernet Sauvignon', 'grape', 'cabernet-sauvignon'],
@@ -1000,8 +1002,45 @@ for (const gid of b11Grapes) {
   if (/“\s*”/.test(html)) hits.push(`b11:${gid}: empty pronunciation quotes`);
 }
 
+// 21. Batch 12 (Georgia, Lebanon, Hungary, Romania, Croatia): complete pages in plain English, honest gaps
+const b12Areas = ['ge-kakheti-kakhuri', 'ge-atenuri', 'lb-bekaa-valley'];
+const b12Regions = [];
+const b12Grapes = ['saperavi', 'rkatsiteli', 'chinuri'];
+for (const rid of [...b12Areas, ...b12Regions]) {
+  const rec = JSON.parse(fs.readFileSync(path.join(ROOT, `data/regions/${rid}.json`), 'utf8'));
+  const cur = JSON.parse(fs.readFileSync(path.join(ROOT, `data/curated/${rid}.json`), 'utf8'));
+  if (!rec.history?.sources?.length || !rec.official_texts?.link?.sources?.length) hits.push(`b12:${rid}: sourced history or land summary missing`);
+  if (cur.grape.split(',').length > 3) hits.push(`b12:${rid}: more than 3 main grapes for Beginner`);
+  const recs = [rec, cur];
+  if (b12Regions.includes(rid)) {
+    const somm = JSON.parse(fs.readFileSync(path.join(ROOT, `data/somm/${rid}.json`), 'utf8'));
+    const wines = JSON.parse(fs.readFileSync(path.join(ROOT, `data/wines/${rid}.json`), 'utf8'));
+    recs.push(somm, wines);
+    for (const [k, t] of Object.entries(rec.official_texts || {})) if (t.translated_by !== 'editorial') hits.push(`b12:${rid}: official_texts.${k} is still raw machine translation`);
+    const yr = rec.classification?.year_created;
+    if (!(yr?.value ?? yr?.note) || !yr?.sources?.length) hits.push(`b12:${rid}: sourced founding year missing`);
+    if (wines.styles.list.some(w => !w.name_en)) hits.push(`b12:${rid}: a wine in the list has no English explanation`);
+  }
+  const shown = JSON.stringify(recs, (k, v) => ['text_original', 'src', 'sources', 'source'].includes(k) ? undefined : v);
+  const m = checkGarble(shown) || shown.match(/\b(\w+)(?: \1){2}/);
+  if (m) hits.push(`b12:${rid}: import residue: "${m[0]}"`);
+  const html = await Panel.regionSheet(rid, null);
+  const beg = stripClass(html, 'expert-only'), exp = stripClass(html, 'beginner-only');
+  for (const h of [...FOUR, 'Pronunciation']) for (const [m, v] of [['beginner', beg], ['expert', exp]]) if (!v.includes(`<h2>${h}</h2>`)) hits.push(`b12:${rid} (${m}): missing <h2>${h}</h2>`);
+  if (/Minimum density|Maximum yield|Permitted grapes|hl\/ha/i.test(beg)) hits.push(`b12:${rid} (beginner): legal detail leaked into Beginner`);
+  if (/data-open-study/i.test(beg)) hits.push(`b12:${rid} (beginner): 3D study leaked into Beginner`);
+  if (/“\s*”/.test(html)) hits.push(`b12:${rid}: empty pronunciation quotes`);
+}
+for (const gid of b12Grapes) {
+  const html = await Panel.grapeSheet(gid);
+  const beg = stripClass(html, 'expert-only'), exp = stripClass(html, 'beginner-only');
+  for (const h of [...FOUR, 'Pronunciation']) for (const [m, v] of [['beginner', beg], ['expert', exp]]) if (!v.includes(`<h2>${h}</h2>`)) hits.push(`b12:${gid} (${m}): missing <h2>${h}</h2>`);
+  if (!/<dt>Parents \(DNA\)<\/dt><dd[^>]*>[^<]{4,}/i.test(exp)) hits.push(`b12:${gid} (expert): missing Parents (DNA) row`);
+  if (/“\s*”/.test(html)) hits.push(`b12:${gid}: empty pronunciation quotes`);
+}
+
 if (hits.length) {
   console.error(`Content gate: ${hits.length} item(s) must not be published:\n` + hits.slice(0, 60).join('\n'));
   process.exit(1);
 }
-console.log(`Content gate: passed (${nData} data files, ${nCode} app files, ${countriesList.length} countries, ${sampleRegions.length} regions/subregions, ${sampleGrapes.length} grapes, ${EXPECTED_SEARCH.length} search checks, garble gate + self-test, Batch 4, 5, 6, 7, 8, 9 and 10 checks, price self-test, and all grapes origin-centered).`);
+console.log(`Content gate: passed (${nData} data files, ${nCode} app files, ${countriesList.length} countries, ${sampleRegions.length} regions/subregions, ${sampleGrapes.length} grapes, ${EXPECTED_SEARCH.length} search checks, garble gate + self-test, Batch 4, 5, 6, 7, 8, 9, 10, 11 and 12 checks, price self-test, and all grapes origin-centered).`);

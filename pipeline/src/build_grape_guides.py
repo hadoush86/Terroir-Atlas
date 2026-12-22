@@ -1407,6 +1407,50 @@ G.update({
 },
 })
 
+# ---- Batch 12: Georgia, Lebanon, Hungary, Romania, Croatia ----
+from batch12_east import KA_PC, AT_PC, GE_R, GE_Q
+VWH12 = S5('https://wine.gov.ge/En/VarietyWhite', 'White grape varieties', 'National Wine Agency of Georgia')
+VRE12 = S5('https://wine.gov.ge/En/VarietyRed', 'Red grape varieties', 'National Wine Agency of Georgia')
+WGUK12 = lambda path, title: S5(f'https://www.winesgeorgia.uk/{path}', title, 'Wines of Georgia (UK office)')
+STY12 = WGUK12('wine-styles', 'Wine styles')
+AMB12 = WGUK12('blog-summary/what-is-amber-wine-supposed-to-taste-like', 'What is amber wine supposed to taste like?')
+GTR12 = lambda path, title: S5(f'https://georgia.travel/{path}', title, 'Georgian National Tourism Administration')
+G.update({
+'saperavi': {
+    'grown_in': 'Georgia, above all Kakheti in the east',
+    'say': {'text': 'Saperavi', 'na': 'the checked pages give no pronunciation, and Wiktionary shows none for this name.', 'src': [WIKT5('Saperavi')]},
+    'taste': {'text': 'Blackberry, plum and cherry, with liquorice, tobacco, chocolate and spice. Very dark, full and tannic, with plenty of acidity.', 'src': [VRE12, GTR12('saperavi', 'Saperavi')]},
+    'serving': {'text': 'Semi-sweet Saperavi is served lightly chilled in Georgia. No checked source gives a temperature for the dry wine.', 'src': [STY12]},
+    'food': {'text': 'Dry: meat grilled on skewers (mtsvadi), steak, aged cheese. Semi-sweet: spiced and grilled meat, mature cheese.', 'src': [GTR12('saperavi', 'Saperavi'), STY12]},
+    'food_tags': ['red meat', 'cheese'],
+    'history': {'text': 'The name means “something to colour with”. It is a very old grape, and more than a dozen forms of it have been described. It is the most planted red grape in Georgia. Its parents are not known in the international vine catalogue.', 'src': [VRE12, VIVC9(10708, 'Saperavi')]},
+    'about': {'text': 'Both the skin and the juice of this grape are red. Cooler places give red berries and elegance; warmer ones give black fruit, meaty notes and more alcohol. It stands up well to cold.', 'src': [VRE12, GTR12('saperavi', 'Saperavi')]},
+    'try': [{'id': 'ge-mukuzani', 'why': 'Dry, ripe and intense', 'src': [VRE12]}, {'id': 'ge-kindzmarauli', 'why': 'Semi-sweet, with fresh acidity', 'src': [VRE12]}],
+},
+'rkatsiteli': {
+    'grown_in': 'Georgia, above all Kakheti; also Kartli',
+    'say': {'text': 'Rkatsiteli', 'ipa': '/ɹəˌkɑː.tsɪˈtɛ.li/ (English)', 'easy': 'ruh-kah-tsi-TEH-lee', 'src': [WIKT5('Rkatsiteli')]},
+    'taste': {'text': 'Fresh style: light flowers, citrus, quince and apple. Amber style: honey, dried orange peel, spice and apricot, with some tannin and crisp acidity.', 'src': [VWH12]},
+    'serving': {'text': 'Lighter amber wines: about 10–12 °C; fuller ones a little warmer. No checked source gives a temperature for the fresh style.', 'src': [AMB12]},
+    'food': {'text': 'Georgian cheese, above all sheep’s cheese, cheese bread (khachapuri), corn bread and salads. Amber wine also with roast chicken and mushrooms.', 'src': [GTR12('rkatsiteli', 'Rkatsiteli'), AMB12]},
+    'food_tags': ['cheese', 'poultry'],
+    'history': {'text': 'The name means “red stem”. It comes from Kakheti, but nobody knows when. It is the leading white grape of Georgia, with 43% of all vineyards. DNA links it to a parent grape that has not been found.', 'src': [VWH12, VIVC9(10116, 'Rkatsiteli')]},
+    'about': {'text': 'Growers like it because it does well in many places. The grapes become very sweet but keep their acidity. It ripens late, in early October, and survives most winter frosts.', 'src': [VWH12]},
+    'try': [{'id': 'ge-tsinandali', 'why': 'Rkatsiteli softened with a little Mtsvane', 'src': [VWH12]}, {'id': 'ge-kakheti-kakhuri', 'why': 'White and amber wines from its home', 'src': [KA_PC]}],
+},
+'chinuri': {
+    'grown_in': 'Kartli in the centre of Georgia; a little in Kakheti',
+    'say': {'text': 'Chinuri', 'na': 'the checked pages give no pronunciation, and Wiktionary has no entry for this name.', 'src': [VWH12]},
+    'taste': {'text': 'White peach, pear, quince, mint and cut grass. Light to medium body with crisp acidity. Made with its skins, it gains dried pear and apricot, and some tannin.', 'src': [VWH12, GTR12('chinuri-the-hallmark-of-kartli', 'Chinuri: the hallmark of Kartli')]},
+    'serving': {'text': 'Well chilled, the tourist board says. No checked source gives a temperature in degrees.', 'src': [GTR12('chinuri-the-hallmark-of-kartli', 'Chinuri: the hallmark of Kartli')]},
+    'food': {'text': 'Fish, salads and summer fruit, above all peaches.', 'src': [GTR12('chinuri-the-hallmark-of-kartli', 'Chinuri: the hallmark of Kartli')]},
+    'food_tags': ['seafood'],
+    'history': {'text': 'It comes from Kartli. The name may come from an old word for “excellent”. In 1889 a Chinuri wine from the Mukhrani estate won a gold medal in Paris. DNA shows that Mskhviltvala Tetri, another Georgian grape, is one of its parents.', 'src': [VWH12, GTR12('chinuri-the-hallmark-of-kartli', 'Chinuri: the hallmark of Kartli'), VIVC9(2576, 'Chinuri')]},
+    'about': {'text': 'A vine that gives large crops, resists many vine diseases and suffers less from frost than many other Georgian grapes. It keeps its acidity well, which suits sparkling wine.', 'src': [VWH12]},
+    'try': [{'id': 'ge-atenuri', 'why': 'The famous sparkling wine of Kartli', 'src': [AT_PC]}],
+},
+})
+
 if __name__ == '__main__':
     PRICE_KEY = re.compile(r'price|cost|budget|prix|preis|precio|prezzo', re.I)
     PRICE_VAL = re.compile(r'\b(?:prices?|priced|pricing|per\s+bottle)\b|[€£]\s*\d|\d\s*[€£]|\$\s*\d|\b(?:EUR|USD|GBP)\s*\d|\d\s*(?:EUR|USD|GBP)\b', re.I)

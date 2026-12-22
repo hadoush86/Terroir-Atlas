@@ -62,8 +62,9 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "all content groups",
-   "legal boundary"
+   "boundary",
+   "grape list set by law (there is none)",
+   "soil units from an official soil map"
   ]
  },
  "grapes": {
@@ -238,5 +239,61 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Research and digs show that people have made wine in Georgia for 8,000 years. The first important written study of Kakheti’s vines dates from the 18th century. In the 19th century, princely estates such as that of A. Chavchavadze became famous. Phylloxera, a pest that kills vines, then struck, and growers replanted with grafted vines from the 1920s. A research station opened at Gurjaani in 1922. In 2013, UNESCO listed the Georgian way of making wine in qvevri, large clay jars buried in the ground.",
+  "key_dates": [
+   {
+    "year": 1922,
+    "event": "A wine research station opens in Kakheti"
+   },
+   {
+    "year": 2007,
+    "event": "Kakheti is registered as an appellation of origin"
+   },
+   {
+    "year": 2013,
+    "event": "UNESCO lists qvevri winemaking as living heritage"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://assets.publishing.service.gov.uk/media/641461b6d3bf7f79dbd3db34/Kakheti__Kakhuri_wine.pdf",
+    "title": "Product specification: Kakheti (Kakhuri)",
+    "publisher": "National Wine Agency of Georgia; copy in the UK register",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://wine.gov.ge/En/KvevriWine",
+    "title": "Qvevri wine",
+    "publisher": "National Wine Agency of Georgia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "Kakheti is the south-east corner of Georgia. The Caucasus mountains close it off to the north-east. Vines grow at 200 to 750 metres, along two rivers, the Alazani and the Iori.\n\nSummers are hot, and their second half is often dry. Winters are mild, with little snow. Rainfall is 400 to 800 mm a year.\n\nSoils change from place to place: dark, rich earth, brown earth, and river soils that can be stony.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://assets.publishing.service.gov.uk/media/641461b6d3bf7f79dbd3db34/Kakheti__Kakhuri_wine.pdf",
+     "title": "Product specification: Kakheti (Kakhuri)",
+     "publisher": "National Wine Agency of Georgia; copy in the UK register",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://wine.gov.ge/En/WineMakingRegions",
+     "title": "Winemaking regions",
+     "publisher": "National Wine Agency of Georgia",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ]
+  }
  }
 }
