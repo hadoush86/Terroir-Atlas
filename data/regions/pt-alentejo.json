@@ -14,9 +14,18 @@
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "sources": [
+    {
+     "url": "https://www.ivv.gov.pt/wp-content/uploads/2026/02/DO_Alentejo.pdf",
+     "title": "Caderno de Especificações DO “Alentejo” (rule book, file of February 2026)",
+     "publisher": "Instituto da Vinha e do Vinho (IVV)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "The rule book dates the first protected names of the Alentejo to 1988, but does not say when “Alentejo” itself became one."
   },
-  "governing_body": null,
+  "governing_body": "Comissão Vitivinícola Regional Alentejana (CVRA)",
   "eu_protection_date": "1996-11-15",
   "national_tier": "DOC",
   "tier_note": "Denominação de Origem Controlada, Portugal's traditional term for a wine with a designation of origin; registered in the EU as a PDO.",
@@ -251,10 +260,19 @@
    "Wine"
   ],
   "rules": {
-   "max_yield_hl_ha": 75.0,
-   "max_yield_kg_ha": 10000.0
+   "max_yield_hl_ha": 75,
+   "max_yield_kg_ha": 10000,
+   "varieties_note": "Each sub-region has rules of its own on which grapes may be combined and in what shares. The rule book points to them without printing them.",
+   "note": "Maximum yield is 65 hl/ha (8,500 kg/ha) for red wine and 75 hl/ha (10,000 kg/ha) for white. The wine may leave Portugal only bottled and labelled."
   },
   "sources": [
+   {
+    "url": "https://www.ivv.gov.pt/wp-content/uploads/2026/02/DO_Alentejo.pdf",
+    "title": "Caderno de Especificações DO “Alentejo” (rule book, file of February 2026)",
+    "publisher": "Instituto da Vinha e do Vinho (IVV)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
     "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
@@ -267,36 +285,36 @@
  },
  "official_texts": {
   "wine": {
-   "text": "Alentejo wines, sparkling wines and liqueur wines Analytical characteristics: Alentejo wines must have a minimum acquired alcoholic strength of: Red and rosé wines – minimum 12% vol.; White wine - minimum of 11,5 % vol.; Sparkling wine - minimum of 11% vol.; Liqueur wine – minimum of 17.5% vol. Organoleptic characteristics: From an organoleptic point of view, wines must meet the appropriate requirements for colour, clarity, aroma and taste as defined in the ‘Minimum Organoleptic Requirements of the wine products of the Alentejo Region for obtaining and controlling the Alentejo Designation of Origin and Alentejo Geographical Indication. As for clarity, the wine should be clear or slightly opaline. Only slightly opaline wine is allowed when it is in storage or in other packaging, except bottled or packed wine. Liqueur wine should be clear. With regard to the colour, red wine must be coloured between ruby and red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red red The rosé wine should be colored between the pink and the salmon. The white wine should be coloured between uncoloured and slightly golden citrus. ...",
-   "original": "Vinhos, vinhos espumantes e vinhos licorosos DO Alentejo Características analíticas: Os vinhos DO Alentejo devem ter um Título Alcoométrico Adquirido Mínimo de: Vinho tinto e rosado – mínimo de 12% vol.; Vinho branco -mínimo de 11,5 % vol.; Vinho espumante -mínimo de 11% vol.; Vinho licoroso – mínimo de 17,5% vol. Características organolépticas: Do ponto de vista organoléptico, os vinhos devem satisfazer os requisitos apropriados quanto à cor, à limpidez, ao aroma e ao sabor, definidos nos «Requisitos Organolépticos Mínimos dos produtos vínicos da Região do Alentejo para a obtenção e controlo da Denominação de Origem Alentejo e indicação Geográfica Alentejano. Quanto à limpidez, o vinho deve apresentar-se límpido ou ligeiramente opalino. Apenas é admitido que o vinho se apresente ligeiramente opalino quando este se encontrar em depósito ou em outro tipo de acondicionamento, exceptuando-se o vinho engarrafado ou embalado.O vinho licoroso deve apresentar-se límpido. Relativamente à cor, o vinho tinto deve apresentar cor entre o rubi e vermelho retinto evoluindo para cor própria de acordo com o ano de colheita, granada e acastanhado. O vinho rosé deve apresentar cor entre o rosado e o salmão. O vinho branco deve apresentar cor entre citrino descorado e ligeiramente dourado. …",
+   "text": "Alentejo wines must have at least this much alcohol: red and rosé 12% vol, white 11.5%, sparkling 11% and fortified 17.5%.\n\nReds are ruby to very dark red and turn garnet and brownish with age. Rosés are pink to salmon. Whites are pale lemon to slightly golden. Young wines smell and taste of fruit or flowers; with age they gain more complex aromas.\n\nSparkling wine shows fine to medium bubbles. Fortified wine from white grapes is slightly golden to topaz; from red grapes it has the colours of red wine. A wine with a quality term on the label must stand out for its structure and balance.",
+   "original": "Os vinhos DO Alentejo devem ter um Título Alcoométrico Adquirido Mínimo de: Vinho tinto e rosado – mínimo de 12% vol.; Vinho branco - mínimo de 11,5 % vol.; Vinho espumante - mínimo de 11% vol.; Vinho licoroso – mínimo de 17,5% vol. […] o vinho tinto deve apresentar cor entre o rubi e vermelho retinto evoluindo para cor própria de acordo com o ano de colheita, granada e acastanhado. O vinho rosé deve apresentar cor entre o rosado e o salmão. O vinho branco deve apresentar cor entre citrino descorado e ligeiramente dourado. Quanto ao aroma e sabor, o vinho deve apresentar aroma e sabor jovem frutado e/ou floral quando novo, evoluindo com a idade para aromas terciários mais complexos […]. O vinho espumante […] deve apresentar no exame visual bolha fina a média […]. O vinho licoroso com origem em uvas brancas deve apresentar cor entre ligeiramente dourado e topázio. […] O vinho com designativo de qualidade deve apresentar […] características organolépticas destacadas, nomeadamente na estrutura e no equilíbrio aromático e gustativo […].",
    "lang": "pt",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
-     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-     "title": "eAmbrosia single document PDO-PT-A1542",
-     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
-     "accessed": "2026-12-12",
+     "url": "https://www.ivv.gov.pt/wp-content/uploads/2026/02/DO_Alentejo.pdf",
+     "title": "Caderno de Especificações DO “Alentejo” (rule book, file of February 2026)",
+     "publisher": "Instituto da Vinha e do Vinho (IVV)",
+     "accessed": "2026-12-22",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PDO-PT-A1542_sd0.txt. Machine translation (Argos Translate, offline) of the official Portuguese text; the original is shown alongside."
+     "note": "Translated for this atlas from the official Portuguese text; the original is shown alongside."
     }
    ]
   },
   "link": {
-   "text": "Wine, sparkling wine and liqueur wine from Alentejo Details of the geographical area: The characteristic planura of Alentejo and the corresponding lack of orographic barriers prevent the condensation of moisture coming from the sea, reducing the Atlantic expression in Alentejo. But it is precisely the few orographic accidents of the Alentejo landscape that condition and individualize the different sub-regions, and that provide unique conditions for the culture of the vineyard throughout the region. The climate of the region is temperate and has Mediterranean and continental characteristics, with warm and dry springs and summers. The rainfall is mainly concentrated in the winter months and the annual average is 550-650 mm, except for the Borba (750-850 mm) and Portalegre (900-1000 mm). The average annual temperature is 15,5 – 16°C and the annual sunny hours are very high (approximately 3000 hours), particularly in the months preceding harvests, which contributes to the perfect maintenance of grapes and quality of wines. These climate conditions are markedly favourable to the synthesis and accumulation of sugars and the concentration of colouring matter in the berries film. The soils on which vineyards for the production of wine products with the right to DO Alentejo may be installed contribute to a large extent to their differentiation, quality and intrinsic characteristics. Vineyards intended for the production of Alentejo wines and wine products shall be, or shall be installed, on soils with the following characteristics and shall be exposed to that production. In each of the sub-regions that make up the DC soils must have the following characteristics. ...",
-   "original": "Vinho, vinho espumante e vinho licoroso DO Alentejo Elementos relativos à área geográfica: A planura característica do Alentejo e a correspondente falta de barreiras orográficas impedem a condensação da humidade vinda do mar, reduzindo a expressão atlântica no Alentejo. Mas são precisamente os poucos acidentes orográficos da paisagem alentejana que condicionam e individualizam as diferentes sub-regiões, e que proporcionam condições singulares para a cultura da vinha em toda a região. O clima da região é temperado e com características mediterrânicas e continentais, com primaveras e verões quentes e secos. A precipitação concentra-se sobretudo nos meses do Inverno e a media anual é de 550-650 mm, sendo excepção a região de Borba (750-850 mm) e Portalegre (900-1000 mm). A temperatura média anual é de 15,5 – 16ºC e os valores relativos às horas de sol anuais são muito elevados (aproximadamente 3000 horas), particularmente nos meses que antecedem as vindimas, o que contribui para a perfeita manutenção das uvas e da qualidade dos vinhos. Estas condições climatéricas marcadamente favoráveis à síntese e acumulação dos açucares e à concentração de matérias corantes na película dos bagos. Os solos nos quais podem estar instaladas as vinhas destinadas à produção de produtos vínicos com direito à DO Alentejo contribuem em grande parte para a sua diferenciação, qualidade e as suas características intrínsecas. As vinhas destinadas à produção dos vinhos e produtos vitivinícolas DO Alentejo devem estar, ou ser instaladas, em solos com as características a seguir indicadas e apresentar exposição aconselhável àquela produção. Em cada uma das sub-regiões que compõe a DO os solos devem ter as seguintes características. …",
+   "text": "The Alentejo is a flat land. With few hills in the way, moist sea air does not turn into rain, so the Atlantic has little influence. The few hills there are give each sub-region its own character.\n\nThe climate is temperate, both Mediterranean and continental, with warm, dry springs and summers. Rain falls mostly in winter: 550–650 mm a year, but 750–850 mm in Borba and 900–1,000 mm in Portalegre. The mean yearly temperature is 15.5–16 °C. About 3,000 hours of sun a year help the grapes build sugar and colour.\n\nSoils differ from one sub-region to the next: mostly marble-like limestone in Borba, granite in Portalegre, igneous rock with some schist in Redondo and Reguengos, limestone and clay in Moura. Vineyards on river soils and on heavy black clays are left out.\n\nMany local grapes give the wines a strong regional character. Others arrived more recently and have adapted well.",
+   "original": "A planura característica do Alentejo e a correspondente falta de barreiras orográficas impedem a condensação da humidade vinda do mar, reduzindo a expressão atlântica no Alentejo. Mas são precisamente os poucos acidentes orográficos da paisagem alentejana que condicionam e individualizam as diferentes sub-regiões […]. O clima da região é temperado e com características mediterrânicas e continentais, com primaveras e verões quentes e secos. A precipitação concentra-se sobretudo nos meses do Inverno e a média anual é de 550-650 mm, sendo exceção a região de Borba (750-850 mm) e Portalegre (900-1000 mm). A temperatura média anual é de 15,5 – 16ºC e os valores relativos às horas de sol anuais são muito elevados (aproximadamente 3000 horas) […]. a) Borba - solos dominantemente derivados, direta ou indiretamente, de calcários cristalinos […]; d) Moura - solos calcários pardos e vermelhos; barros calcários […]; e) Portalegre - solos dominantemente de origem granítica […]; f) Redondo - solos dominantemente derivados de rochas eruptivas […]; g) Reguengos - solos dominantemente derivados de rochas eruptivas […]. São de excluir […] as vinhas instaladas ou a instalar em solos do tipo aluviossolos, coluviosolos, barros pretos e barros castanho-avermelhados não calcários. […] Para além das muitas castas autóctones que imprimem um forte carácter regional, […] existem outras variedades de introdução relativamente recente […].",
    "lang": "pt",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
-     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-     "title": "eAmbrosia single document PDO-PT-A1542",
-     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
-     "accessed": "2026-12-12",
+     "url": "https://www.ivv.gov.pt/wp-content/uploads/2026/02/DO_Alentejo.pdf",
+     "title": "Caderno de Especificações DO “Alentejo” (rule book, file of February 2026)",
+     "publisher": "Instituto da Vinha e do Vinho (IVV)",
+     "accessed": "2026-12-22",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PDO-PT-A1542_sd0.txt. Machine translation (Argos Translate, offline) of the official Portuguese text; the original is shown alongside."
+     "note": "Translated for this atlas from the official Portuguese text; the original is shown alongside."
     }
    ]
   }
@@ -318,13 +336,35 @@
      "Vinho espumante"
     ],
     "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1996-11-15; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
-  "checked": "2026-12-15"
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "Phoenicians and Romans already made wine here, and some cellars still use clay jars and amphorae (talhas). The Moors grew vines too. After the Christian reconquest vineyards spread; records of this go back to 1143. Trade with England brought a high point in the late 17th century. The first protected names of the Alentejo were regulated in 1988, which led to its wine commission a year later.",
+  "key_dates": [
+   {
+    "year": 1143,
+    "event": "First records of vineyards spreading after the reconquest"
+   },
+   {
+    "year": 1988,
+    "event": "First protected wine names of the Alentejo are regulated"
+   },
+   {
+    "year": 1989,
+    "event": "The regional wine commission (CVRA) is created"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ivv.gov.pt/wp-content/uploads/2026/02/DO_Alentejo.pdf",
+    "title": "Caderno de Especificações DO “Alentejo” (rule book, file of February 2026)",
+    "publisher": "Instituto da Vinha e do Vinho (IVV)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }

@@ -176,6 +176,19 @@ PT_GR_PLANTED = {
         ['pt-alentejo', None, 'Alentejo, as Aragonez (about 4,270 ha in 2025, IVV)'],
         ['pt-dao', None, 'Dão, as Tinta Roriz (about 1,500 ha in 2025, IVV)'],
     ],
+    'baga': [
+        ['pt-bairrada', None, 'Bairrada (about 4,170 ha in 2025, IVV)'],
+        ['pt-dao', None, 'Dão (about 420 ha in 2025, IVV)'],
+        ['pt-lisboa', None, 'Lisboa (about 200 ha in 2025, IVV)'],
+    ],
+    'arinto': [
+        ['pt-vinho-verde', None, 'Vinho Verde, as Pedernã (about 2,870 ha in 2025, IVV)'],
+        ['pt-alentejo', None, 'Alentejo (about 1,050 ha in 2025, IVV)'],
+        ['pt-lisboa', None, 'Lisboa, the wine region around Bucelas (about 630 ha in 2025, IVV)'],
+    ],
+    'assyrtiko': [
+        ['gr-santorini', None, 'Santorini (1,700 acres, about 690 ha, Wines of Greece)'],
+    ],
     'loureiro-blanco': [
         ['pt-vinho-verde', None, 'Vinho Verde (about 5,660 ha in 2025, IVV)'],
     ],

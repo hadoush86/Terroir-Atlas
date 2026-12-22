@@ -880,6 +880,56 @@ G.update({
         ],
     },
 })
+# chunk 2: Baga, Arinto, Assyrtiko
+WOGG8 = lambda path, title: S5(f'https://winesofgreece.org/{path}/', title, 'Wines of Greece (National Inter-Professional Organization of Vine and Wine of Greece)')
+# Greek spelling marks the stressed syllable, so the official Greek name shows how to stress the word
+GR_SAY8 = lambda n, name, greek: S5(f'https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/{n}', f'Technical file {name}: Greek name {greek}, whose accent marks the stressed syllable', 'European Commission, DG AGRI (eAmbrosia)')
+SANG8 = S5('https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/10656', 'Technical file PDO-GR-A1065 (Santorini)', 'European Commission, DG AGRI (eAmbrosia)')
+G.update({
+    'baga': {
+        'grown_in': 'Portugal: above all Bairrada, some in the Dão',
+        'say': {'text': 'Baga', 'ipa': '/ˈba.ɡɐ/', 'easy': 'BAH-guh', 'src': [WIKT5('baga')]},
+        'taste': {'text': 'Berries and black plum with hints of coffee, tobacco and smoke; deep colour, much tannin and high acidity. With age it turns softer, with herbs, cedar and dried fruit.', 'src': [WOPG8('baga', 'Baga')]},
+        'serving': {'na': 'no checked source gives a serving temperature for Baga.', 'src': [WOPG8('baga', 'Baga'), WOPS8]},
+        'history': {'text': 'Bairrada, between Coimbra and the sea, is its famous home; nearly half of the vineyards there are still Baga. The checked sources tell nothing about its earlier past.', 'src': [WOPG8('baga', 'Baga'), IVVR8]},
+        'about': {'text': 'A difficult grape: small, thick-skinned berries that ripen late and rot easily in September rain. It does best on clay in full sun. Mainland Portugal had 4,608 ha in 2025, about 4,170 of them in Bairrada. It also makes rosé and sparkling wine.', 'src': [WOPG8('baga', 'Baga'), IVVC8, IVVR8, WOPS8]},
+        'food': {'text': 'Roast suckling pig and duck; also game and rich stews.', 'src': [WOPG8('baga', 'Baga'), WOPS8]},
+        'try': [
+            {'id': 'pt-bairrada', 'why': 'Its home, with firm reds that age well', 'src': [WOPG8('baga', 'Baga')]},
+            {'id': 'pt-dao', 'why': 'Part of the blend in the hills next door', 'src': [WOPG8('baga', 'Baga'), IVVR8]},
+            {'id': 'pt-beira-atlantico', 'why': 'The regional wine of the same coast', 'src': [WOPG8('baga', 'Baga')]},
+        ],
+    },
+    'arinto': {
+        'also_called': 'Pedernã in the Vinho Verde region',
+        'grown_in': 'Portugal: most wine regions, above all Vinho Verde, the Alentejo and Bucelas',
+        'say': {'text': 'Arinto', 'na': 'No Portuguese sound guide for Arinto was found in the checked sources.', 'src': [WIKT5('arinto')]},
+        'taste': {'text': 'Green apple, lime and lemon, with lively acidity and a mineral feel. Not a strongly scented grape.', 'src': [WOPG8('arinto', 'Arinto')]},
+        'serving': {'na': 'no checked source gives a serving temperature for Arinto.', 'src': [WOPG8('arinto', 'Arinto'), VVG8]},
+        'history': {'text': 'Its classic home is Bucelas, near Lisbon, where it is said to reach its peak. From there to the Minho it goes by many local names. The checked sources give no date for its origin.', 'src': [WOPG8('arinto', 'Arinto'), VVG8]},
+        'about': {'text': 'It keeps its acidity even in hot places, so growers use it to freshen blends and for sparkling wine. Mainland Portugal had 6,288 ha in 2025: about 2,870 in the Vinho Verde region and 1,050 in the Alentejo.', 'src': [WOPG8('arinto', 'Arinto'), IVVC8, IVVR8]},
+        'food': {'text': 'Seafood, white fish, grilled chicken, salads, light pasta and Asian dishes.', 'src': [WOPG8('arinto', 'Arinto')]},
+        'try': [
+            {'id': 'pt-bucelas', 'why': 'Where the grape reaches its peak', 'src': [WOPG8('arinto', 'Arinto')]},
+            {'id': 'pt-vinho-verde', 'why': 'As Pedernã, in light, crisp whites', 'src': [VVG8]},
+            {'id': 'pt-alentejo', 'why': 'It brings freshness to the hot south', 'src': [WOPG8('arinto', 'Arinto')]},
+        ],
+    },
+    'assyrtiko': {
+        'grown_in': 'Greece: Santorini first, now most Greek wine regions',
+        'say': {'text': 'Assyrtiko', 'easy': 'ah-SEER-tee-koh', 'src': [GR_SAY8('10656', 'PDO-GR-A1065 (Santorini)', 'Ασύρτικο')]},
+        'taste': {'text': 'Lemon and orange peel, yellow fruit and a stony, mineral note. Full body, high alcohol and crisp acidity; more texture than perfume.', 'src': [WOGG8('varieties/assyrtiko', 'Assyrtiko'), SANG8]},
+        'serving': {'na': 'no checked source gives a serving temperature for Assyrtiko.', 'src': [WOGG8('varieties/assyrtiko', 'Assyrtiko'), SANG8]},
+        'history': {'text': 'It comes from Santorini, where vines have grown for at least 3,500 years. From there it spread all over Greece and became one of the country’s most important white grapes.', 'src': [WOGG8('varieties/assyrtiko', 'Assyrtiko'), SANG8]},
+        'about': {'text': 'One of the rare white grapes that stay crisp in hot, dry places. Away from Santorini it shows more fruit and a lighter build. Sun-dried grapes give the sweet Vinsanto. Dry wines can age five to ten years or more.', 'src': [WOGG8('varieties/assyrtiko', 'Assyrtiko')]},
+        'food': {'text': 'Grilled fish and seafood.', 'src': [WOGG8('varieties/assyrtiko', 'Assyrtiko')]},
+        'try': [
+            {'id': 'gr-santorini', 'why': 'Its home: lean, mineral and concentrated', 'src': [WOGG8('varieties/assyrtiko', 'Assyrtiko')]},
+            {'id': 'gr-plagies-melitona', 'why': 'Dry whites from the north', 'src': [WOGG8('varieties/assyrtiko', 'Assyrtiko')]},
+            {'id': 'gr-rodos', 'why': 'Part of the dry whites of Rhodes', 'src': [WOGG8('varieties/assyrtiko', 'Assyrtiko')]},
+        ],
+    },
+})
 
 if __name__ == '__main__':
     PRICE_KEY = re.compile(r'price|cost|budget|prix|preis|precio|prezzo', re.I)

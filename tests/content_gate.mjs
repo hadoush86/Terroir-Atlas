@@ -423,6 +423,12 @@ const EXPECTED_SEARCH = [
   ['Tinta Roriz', 'grape', 'tempranillo-tinto'],
   ['Aragonez', 'grape', 'tempranillo-tinto'],
   ['Loureiro', 'grape', 'loureiro-blanco'],
+  ['Alentejo', 'region', 'pt-alentejo'],
+  ['Madeira', 'region', 'pt-madeira'],
+  ['Santorini', 'region', 'gr-santorini'],
+  ['Baga', 'grape', 'baga'],
+  ['Arinto', 'grape', 'arinto'],
+  ['Assyrtiko', 'grape', 'assyrtiko'],
 ];
 for (const [q, k, id] of EXPECTED_SEARCH) {
   const top = Search.query(q, 5)[0];
@@ -776,8 +782,8 @@ for (const gid of b7Grapes) {
 const PG_GARBLE_RE = /\b(\w+)(?: \1){3}|\bmesological\b|\bburping\b|Mass wine|rugged continental winds|indication of a caste|Great Choice|\bplanura\b|\(sockets built|perfect maintenance of grapes|Nexo causal|\bSertial\b|Half-dried\/Green|Flat acidity|Vulnerable acidity|Sweet Lust|gives it a frame|characteristic metallicity|before the melted|Semi-glucose|\bN\. EMEA\b|\bP\.O\.P\b|\bW\.O\.P\b|biocompose|\bdry-black\b|after the percussion|load per drum|cargo of the shrubs|maleic acid/;
 for (const bad of ['red red red red red red', 'soil stains after the burping of the land', 'The characteristic planura of Alentejo', 'Flat acidity expression in acetic acid', 'the name ‘dry-black’ is consistent', 'PDO wines P.O.P. N. EMEA']) if (!PG_GARBLE_RE.test(bad)) hits.push(`Portuguese/Greek garble self-test FAILED to catch "${bad}"`);
 for (const ok of ['Red, white and rosé', 'the plains of the Alentejo', 'volatile acidity', 'malic acid', 'a Mass was said here']) if (PG_GARBLE_RE.test(ok)) hits.push(`Portuguese/Greek garble self-test: false alarm on "${ok}"`);
-const b8Regions = ['pt-douro', 'pt-dao', 'pt-vinho-verde'];
-const b8Grapes = ['touriga-nacional', 'tempranillo-tinto', 'loureiro-blanco'];
+const b8Regions = ['pt-douro', 'pt-dao', 'pt-vinho-verde', 'pt-alentejo', 'pt-madeira', 'gr-santorini'];
+const b8Grapes = ['touriga-nacional', 'tempranillo-tinto', 'loureiro-blanco', 'baga', 'arinto', 'assyrtiko'];
 for (const rid of b8Regions) {
   const rec = JSON.parse(fs.readFileSync(path.join(ROOT, `data/regions/${rid}.json`), 'utf8'));
   const cur = JSON.parse(fs.readFileSync(path.join(ROOT, `data/curated/${rid}.json`), 'utf8'));

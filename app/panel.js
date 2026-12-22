@@ -690,6 +690,7 @@ export async function regionSheet(id, meta) {
   const cuBegServe = cu ? [cu.temp?.text && !cu.temp.na ? cuRow('Serve at', cu.temp) : '', cu.glass?.text && !cu.glass.na ? cuRow('Glass', cu.glass) : ''].filter(Boolean).join('') : '';
   const genServe = generalServeRows(r, sd);
   const begServing = cuBegServe ? `<dl class="cu">${cuBegServe}</dl>`
+    : (cu?.temp?.na || cu?.glass?.na) ? `<p class="note gap-honest">Not available — ${esc((cu.temp?.na || cu.glass.na).replace(/^Not available\s*[:—–-]\s*/i, ''))}</p>`
     : (!cu && genServe) ? `<p class="typ-label"><span class="typ">General guide</span> By wine colour, not specific to this area. Fill the glass to about a third and hold it by the foot.</p><dl>${genServe}</dl>${srcList([BIVB_TEMP, BIVB_GLASS])}` : '';
   const expServingParts = [];
   if (cu && (cu.temp || cu.glass || cu.decant || cu.age)) {
@@ -1009,7 +1010,7 @@ export async function grapeSheet(id) {
     : '<p class="note na">Not available: no authoritative pronunciation entry has been checked for this grape yet. Checked: Wiktionary.</p>');
   const tasteHTML = gg?.taste?.text ? `<p class="typ-label"><span class="typ">Typical, not a rule</span> What wine bodies say is usual; place, producer and vintage change it.</p><p>${esc(gg.taste.text)}</p><p class="cu-src">Source: ${srcMini(gg.taste.src)}</p>` : '';
   const servingHTML = gg?.serving?.text ? `<p class="typ-label"><span class="typ">Typical, not a rule</span></p><p>${esc(gg.serving.text)}</p><p class="cu-src">Source: ${srcMini(gg.serving.src)}</p>` : '';
-  const begServingHTML = servingHTML || (gg?.serving?.na ? `<p class="note gap-honest">Not available — ${esc(gg.serving.na)}${gg.serving.src?.length ? ` <span class="cu-src">Checked: ${srcMini(gg.serving.src)}</span>` : ''}</p>` : '');
+  const begServingHTML = servingHTML || (gg?.serving?.na ? `<p class="note gap-honest">Not available — ${esc(gg.serving.na.replace(/^Not available\s*[:—–-]\s*/i, ''))}${gg.serving.src?.length ? ` <span class="cu-src">Checked: ${srcMini(gg.serving.src)}</span>` : ''}</p>` : '');
   const foodHTML = gg?.food?.text ? `<p class="typ-label"><span class="typ">Typical, not a rule</span></p><p>${esc(gg.food.text)}</p><p class="cu-src">Source: ${srcMini(gg.food.src)}</p>` : '';
   const begFoodHTML = foodHTML || (gg?.food?.na ? `<p class="note gap-honest">Not available — ${esc(gg.food.na)}${gg.food.src?.length ? ` <span class="cu-src">Checked: ${srcMini(gg.food.src)}</span>` : ''}</p>` : '');
   const begStory = gg?.history?.text ? `<p>${esc(gg.history.text)}</p><p class="cu-src">Source: ${srcMini(gg.history.src)}</p>` : '';
@@ -1041,7 +1042,7 @@ export async function grapeSheet(id) {
     sec('At a glance', `<dl>${expGlanceRows}</dl>`),
     sec('Pronunciation', expPronHTML),
     sec('Taste', tasteHTML || '<p class="note na">Not available: no tasting description from an official wine body has been loaded for this variety yet. Checked: VIVC passport.</p>'),
-    sec('Serving', servingHTML || '<p class="note na">Not available: no variety-specific serving guide from an official wine body has been loaded yet; check the region pages where this grape is grown. Checked: VIVC passport and loaded wine bodies.</p>'),
+    sec('Serving', begServingHTML || '<p class="note na">Not available: no variety-specific serving guide from an official wine body has been loaded yet; check the region pages where this grape is grown. Checked: VIVC passport and loaded wine bodies.</p>'),
     sec('Food pairings', foodHTML || '<p class="note na">Not available: no official wine-body food pairing guide has been loaded for this variety yet. Checked: VIVC passport and loaded wine bodies.</p>'),
     sec('Story and history', expStory),
     sec('Where it is planted', plantedHTML || '<p class="note na">Not available: this variety does not appear in the vineyard planting statistics loaded so far (USDA NASS California, INV Argentina) or in curated main-grape guidance. Checked: loaded planting indexes.</p>'),

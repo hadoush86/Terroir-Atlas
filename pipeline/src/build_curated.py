@@ -1272,6 +1272,59 @@ C['pt-vinho-verde'] = {
     'producers': NO_TIERS8('Vinho Verde'),
 }
 
+# ---- Batch 8, chunk 2: Alentejo, Madeira, Santorini ----
+WOPR8 = lambda slug, name: WOP8(f'discover-portugal/wine-regions/{slug}', f'{name} (wine region)')
+WOG8 = lambda path, title: S5(f'https://winesofgreece.org/{path}/', title, WOG)
+EU8 = lambda n, name: S5(f'https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/{n}', f'Technical file {name}', 'European Commission, DG AGRI (eAmbrosia)')
+NO_TEMP8 = lambda name: NA(f'Not available: no checked source gives a serving temperature for {name}.')
+C['pt-alentejo'] = {
+    'checked': '2026-12-22',
+    'wine': 'Alentejo reds and whites', 'colour': 'Mostly red; also white, rosé, sparkling and fortified', 'grape': 'Alicante Bouschet, Aragonez, Antão Vaz',
+    'say': [{'text': 'Alentejo', 'ipa': '/ɐ.lẽˈtɛ.ʒu/', 'easy': 'uh-len-TEH-zhoo', 'src': [WIKT5('Alentejo')]}],
+    'taste': {'text': 'Reds: ripe, sweet fruit, round and full. Whites: soft and rich, with fruit or flowers.', 'src': [WOPS8, IVV8('Alentejo', 'Alentejo')]},
+    'style': {'text': 'Warm, generous wines with soft tannins that are easy to enjoy. The best reds are denser and aged in oak. Portalegre, up in the hills, makes fresher ones.', 'src': [WOPS8, WOPR8('alentejo', 'Alentejo')]},
+    'grapes': {'text': 'Alicante Bouschet covers 18% of the vineyards and Aragonez (Tempranillo) 17%, then Syrah and Trincadeira with 9% each (2025). Antão Vaz is the leading white, with 5%.', 'src': [IVV_AREA8]},
+    'levels': {'text': 'No vineyard ranking. A label may name one of eight smaller areas, such as Borba, Évora, Portalegre or Vidigueira. Reserva and similar words mean the tasting panel gave a higher score.', 'src': [IVV8('Alentejo', 'Alentejo'), WOPR8('alentejo', 'Alentejo')]},
+    'area': {'text': 'Wide, rolling plains across almost a third of mainland Portugal, hot, dry and very sunny. Soils change often: schist, clay, marble, granite and limestone.', 'src': [WOPR8('alentejo', 'Alentejo'), IVV8('Alentejo', 'Alentejo')]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': NA('Not available: no checked source gives decanting advice for Alentejo wines.'),
+    'age': NA('Not available: no checked source says how long Alentejo wines keep.'),
+    'food': {'text': 'Reds need food with big flavours: lamb, beef, pork, game or charcuterie. Lamb with thyme is a classic partner for Aragonez.', 'src': [WOPS8]},
+    'foods': ['meat', 'pork'],
+    'try': [{'id': 'pt-tejo', 'why': 'The warm neighbour to the north-west'}, {'id': 'pt-douro', 'why': 'The same Aragonez, called Tinta Roriz there, in firmer reds'}, {'id': 'es-ribera-del-guadiana', 'why': 'Tempranillo from just over the Spanish border'}],
+    'producers': NO_TIERS8('Alentejo'),
+}
+C['pt-madeira'] = {
+    'checked': '2026-12-22',
+    'wine': 'Madeira (fortified)', 'colour': 'Pale to dark amber; dry to sweet', 'grape': 'Tinta Negra, Verdelho, Malvasia',
+    'say': [{'text': 'Madeira', 'ipa': '/mɐˈdɐj.ɾɐ/', 'easy': 'muh-DAY-ruh', 'src': [WIKT5('Madeira')]}],
+    'taste': {'text': 'Nuts, dried fruit, caramel and orange peel, with lively acidity. Old wines add spice, coffee and honey.', 'src': [IVV8('Madeira', 'Madeira'), WOPS8]},
+    'style': {'text': 'A fortified wine, aged with warmth and air until it becomes almost indestructible. Sercial is dry, Verdelho medium dry, Boal (Bual) medium sweet and Malvasia (Malmsey) sweet.', 'src': [IVV8('Madeira', 'Madeira'), WOPR8('madeira', 'Madeira')]},
+    'grapes': {'text': 'The red Tinta Negra gives more than 80% of the harvest and can make every sweetness level. Four white grapes are called noble: Sercial, Verdelho, Boal and Malvasia. Terrantez is rare.', 'src': [WOPR8('madeira', 'Madeira'), WOPS8]},
+    'levels': {'text': 'The label shows an age: 5, 10, 15, 20, 30 or over 40 years. Colheita is a good wine from one harvest. Frasqueira, also called Garrafeira, is one of exceptional quality.', 'src': [IVV8('Madeira', 'Madeira')]},
+    'area': {'text': 'A steep volcanic island in the Atlantic, at the latitude of Casablanca. Vines grow on tiny terraces called poios. Mild weather and acid soils give very fresh, sharp grapes.', 'src': [WOPR8('madeira', 'Madeira'), IVV8('Madeira', 'Madeira')]},
+    'temp': NO_TEMP8('Madeira'), 'glass': NO_GLASS, 'decant': NA('Not available: no checked source gives decanting advice for Madeira.'),
+    'age': {'text': 'Almost without limit: Madeira can last for more than two centuries.', 'src': [WOPR8('madeira', 'Madeira')]},
+    'food': {'text': 'Blue cheese: Malvasia or Boal with Roquefort, Boal or Verdelho with Stilton. Also with nuts and dried fruit at the end of a meal, or just by itself.', 'src': [WOPS8]},
+    'foods': ['cheese'],
+    'try': [{'id': 'pt-porto', 'why': 'Portugal’s other great fortified wine'}, {'id': 'pt-pico', 'why': 'Volcanic Atlantic island, also with nutty fortified wines from Verdelho'}, {'id': 'es-jerez-xeres-sherry', 'why': 'Fortified and nutty, from dry to sweet'}],
+    'producers': NO_TIERS8('Madeira'),
+}
+ASS8 = WOG8('varieties/assyrtiko', 'Assyrtiko')
+SAN8 = EU8('10656', 'PDO-GR-A1065 (Santorini)')
+C['gr-santorini'].update({
+    'checked': '2026-12-22',
+    'wine': 'Santorini whites and Vinsanto', 'colour': 'White: dry, or sweet from sun-dried grapes', 'grape': 'Assyrtiko, Aidani, Athiri',
+    'taste': {'text': 'Dry whites: yellow fruit, orange and lemon peel and a mineral note; rich, with sharp, fresh acidity. Sweet Vinsanto: honey, raisin and spice.', 'src': [SAN8]},
+    'style': {'text': 'Lean, concentrated dry whites with more texture than perfume, some aged in oak. Vinsanto is a sweet wine from sun-dried grapes, aged at least two years in oak.', 'src': [ASS8, SAN8]},
+    'grapes': {'text': 'Dry Santorini has at least 75% Assyrtiko; the rest is Aidani and Athiri. Vinsanto has at least 51% Assyrtiko.', 'src': [SAN8]},
+    'levels': {'text': 'No vineyard ranking. Réserve means at least one year of ageing and Grande Réserve at least two, partly in oak barrels.', 'src': [SAN8]},
+    'area': {'text': 'A dry, windy volcanic island where vines have grown for at least 3,500 years. Growers weave the vines into low baskets, so the grapes hide from the wind inside.', 'src': [SAN8, WOG8('regions/santorini', 'Santorini')]},
+    'decant': NA('Not available: no checked source gives decanting advice for Santorini.'),
+    'age': {'text': 'Five to ten years, sometimes much longer; it gains ripe fruit and honey. The sweet wines keep almost for ever, says Wines of Greece.', 'src': [ASS8]},
+    'food': {'text': 'Grilled fish and seafood above all.', 'src': [ASS8]},
+    'try': [{'id': 'gr-plagies-melitona', 'why': 'Assyrtiko in a northern Greek blend'}, {'id': 'gr-chandakas-candia', 'why': 'Assyrtiko and Vidiano whites from Crete'}, {'id': 'gr-kyklades', 'why': 'The regional wine of the Cyclades, the islands around it'}],
+    'producers': NO_TIERS8('Santorini'),
+})
 FOOD_TAGS = {'meat': 'Red meat and grills', 'poultry': 'Poultry and veal', 'pork': 'Pork and charcuterie', 'seafood': 'Fish and seafood',
              'pasta': 'Pasta and pizza', 'veg': 'Salads and vegetables', 'cheese': 'Cheese'}
 

@@ -1,10 +1,10 @@
 {
  "id": "gr-santorini",
  "kind": "typical",
- "checked": "2026-12-16",
- "wine": "Santorini (Assyrtiko)",
- "colour": "white",
- "grape": "Assyrtiko",
+ "checked": "2026-12-22",
+ "wine": "Santorini whites and Vinsanto",
+ "colour": "White: dry, or sweet from sun-dried grapes",
+ "grape": "Assyrtiko, Aidani, Athiri",
  "say": [
   {
    "text": "Santorini",
@@ -22,52 +22,52 @@
   }
  ],
  "style": {
-  "text": "Assyrtiko comes from Santorini, where it makes lean, mineral, very concentrated dry whites, some aged in oak. Sweet wines are also made from sun-dried grapes.",
+  "text": "Lean, concentrated dry whites with more texture than perfume, some aged in oak. Vinsanto is a sweet wine from sun-dried grapes, aged at least two years in oak.",
   "src": [
    {
     "url": "https://winesofgreece.org/varieties/assyrtiko/",
     "title": "Assyrtiko",
     "publisher": "Wines of Greece (National Inter-Professional Organization of Vine and Wine of Greece)",
-    "accessed": "2026-12-17",
-    "tier": "reliable"
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/10656",
+    "title": "Technical file PDO-GR-A1065 (Santorini)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-22",
+    "tier": "official"
    }
   ]
  },
  "taste": {
-  "text": "Dry white: bright greenish-yellow, with yellow fruit, orange and lemon peel over minerality; rich, with acidity that gives it backbone and a fresh finish. A wine of texture and body more than perfume. The sun-dried sweet wine is orange-gold, with spice, honey and raisin.",
+  "text": "Dry whites: yellow fruit, orange and lemon peel and a mineral note; rich, with sharp, fresh acidity. Sweet Vinsanto: honey, raisin and spice.",
   "src": [
    {
-    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-    "title": "Single document and product specification PDO-GR-A1065 (Santorini)",
-    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
-    "accessed": "2026-12-17",
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/10656",
+    "title": "Technical file PDO-GR-A1065 (Santorini)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-22",
     "tier": "official"
-   },
-   {
-    "url": "https://winesofgreece.org/varieties/assyrtiko/",
-    "title": "Assyrtiko",
-    "publisher": "Wines of Greece (National Inter-Professional Organization of Vine and Wine of Greece)",
-    "accessed": "2026-12-17",
-    "tier": "reliable"
    }
   ]
  },
  "area": {
-  "text": "One of the oldest vineyards in the world: the official specification counts at least 3,500 years of vine growing here. On the windy, dry Aegean islands vines are mostly trained low, as goblets, and Santorini’s volcanic soils are singled out.",
+  "text": "A dry, windy volcanic island where vines have grown for at least 3,500 years. Growers weave the vines into low baskets, so the grapes hide from the wind inside.",
   "src": [
    {
-    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-    "title": "Single document and product specification PDO-GR-A1065 (Santorini)",
-    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
-    "accessed": "2026-12-17",
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/10656",
+    "title": "Technical file PDO-GR-A1065 (Santorini)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-22",
     "tier": "official"
    },
    {
-    "url": "https://winesofgreece.org/regions/aegean-islands/",
-    "title": "Aegean Islands",
+    "url": "https://winesofgreece.org/regions/santorini/",
+    "title": "Santorini",
     "publisher": "Wines of Greece (National Inter-Professional Organization of Vine and Wine of Greece)",
-    "accessed": "2026-12-17",
-    "tier": "reliable"
+    "accessed": "2026-12-22",
+    "tier": "official"
    }
   ]
  },
@@ -98,26 +98,26 @@
   ]
  },
  "age": {
-  "text": "Five to ten years, sometimes much longer, whether aged in oak or steel; with age it gains ripe fruit, honey and minerality. The sweet wines keep almost indefinitely, the source says.",
+  "text": "Five to ten years, sometimes much longer; it gains ripe fruit and honey. The sweet wines keep almost for ever, says Wines of Greece.",
   "src": [
    {
     "url": "https://winesofgreece.org/varieties/assyrtiko/",
     "title": "Assyrtiko",
     "publisher": "Wines of Greece (National Inter-Professional Organization of Vine and Wine of Greece)",
-    "accessed": "2026-12-17",
-    "tier": "reliable"
+    "accessed": "2026-12-22",
+    "tier": "official"
    }
   ]
  },
  "food": {
-  "text": "Very food-friendly, above all with grilled fish and seafood.",
+  "text": "Grilled fish and seafood above all.",
   "src": [
    {
     "url": "https://winesofgreece.org/varieties/assyrtiko/",
     "title": "Assyrtiko",
     "publisher": "Wines of Greece (National Inter-Professional Organization of Vine and Wine of Greece)",
-    "accessed": "2026-12-17",
-    "tier": "reliable"
+    "accessed": "2026-12-22",
+    "tier": "official"
    }
   ]
  },
@@ -127,19 +127,46 @@
  "try": [
   {
    "id": "gr-plagies-melitona",
-   "why": "Its dry wines also use Assyrtiko (Wines of Greece); its rules permit the grape"
-  },
-  {
-   "id": "gr-rodos",
-   "why": "Its dry wines also use Assyrtiko (Wines of Greece); its rules permit the grape"
+   "why": "Assyrtiko in a northern Greek blend"
   },
   {
    "id": "gr-chandakas-candia",
-   "why": "Its dry wines also use Assyrtiko (Wines of Greece); its rules permit the grape"
+   "why": "Assyrtiko and Vidiano whites from Crete"
+  },
+  {
+   "id": "gr-kyklades",
+   "why": "The regional wine of the Cyclades, the islands around it"
   }
  ],
  "producers": {
   "tiers": [],
-  "note": "Tiers not given: no official or reliable source that ranks Santorini producers has been checked."
+  "note": "Tiers not given: no official ranking of Santorini estates exists. Any names under “Producers to know” are unranked."
+ },
+ "grapes": {
+  "text": "Dry Santorini has at least 75% Assyrtiko; the rest is Aidani and Athiri. Vinsanto has at least 51% Assyrtiko.",
+  "src": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/10656",
+    "title": "Technical file PDO-GR-A1065 (Santorini)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ },
+ "levels": {
+  "text": "No vineyard ranking. Réserve means at least one year of ageing and Grande Réserve at least two, partly in oak barrels.",
+  "src": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/10656",
+    "title": "Technical file PDO-GR-A1065 (Santorini)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ },
+ "decant": {
+  "na": "Not available: no checked source gives decanting advice for Santorini."
  }
 }
