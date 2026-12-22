@@ -432,6 +432,68 @@ G.update({
     },
 })
 
+# ---- Batch 5, Chunk 2: Italy (2026-12-22) ----
+SV5 = 'Consorzio Tutela Vini Soave'
+SV_UVE = S5('https://www.ilsoave.com/le-uve/', 'Le uve (the grapes)', SV5)
+SV_DEG = S5('https://www.ilsoave.com/degusta/', 'Degusta (tasting and food)', SV5)
+PD5 = 'Consorzio di Tutela della DOC Prosecco'
+PD_TIP = S5('https://www.prosecco.wine/prosecco/scoprire/tipologie/', 'Tipologie (types and the Glera grape)', PD5)
+PD_DEG = S5('https://www.prosecco.wine/prosecco/degustare/', 'Degustare (tasting and serving)', PD5)
+PD_MADE = S5('https://www.prosecco.wine/en/prosecco/discover/winemaking/', 'Winemaking', PD5)
+PD_STORIA = S5('https://www.prosecco.wine/prosecco/scoprire/storia/', 'Storia (history)', PD5)
+CV5 = 'Consorzio Tutela Conegliano Valdobbiadene Prosecco'
+CV_FOOD = S5('https://www.prosecco.it/en/conegliano-valdobbiadene-prosecco-superiore-docg/wine-and-food-matching/', 'Wine and food matching', CV5)
+CV_MAIN = S5('https://www.prosecco.it/en/conegliano-valdobbiadene-prosecco-superiore-docg/', 'Conegliano Valdobbiadene Prosecco Superiore DOCG', CV5)
+IMT5 = 'Istituto Marchigiano di Tutela Vini (IMT)'
+IMT_JESI = S5('https://imtdoc.it/vino/verdicchio-dei-castelli-jesi/', 'Verdicchio dei Castelli di Jesi DOC', IMT5)
+IMT_RIS = S5('https://imtdoc.it/vino/castelli-jesi-verdicchio-riserva/', 'Castelli di Jesi Verdicchio Riserva DOCG', IMT5)
+IMT_MAT = S5('https://imtdoc.it/vino/verdicchio-di-matelica/', 'Verdicchio di Matelica DOC', IMT5)
+
+G.update({
+    'garganega': {
+        'also_called': 'Grecanico Dorato (Sicily)',
+        'grown_in': 'Soave and Gambellara, between Verona and Vicenza',
+        'say': {'text': 'Garganega', 'ipa': '[ɡarˈɡaːneɡa] (Italian)', 'easy': 'gar-GAH-neh-gah', 'src': [WP5('Garganega', 'Garganega')]},
+        'taste': {'text': 'Delicate white wines with a slightly almondy finish. From limestone they are softer, with white flowers, apricot, sweet apple and citrus; from volcanic basalt they are sharper, more complex and mineral.', 'src': [SV_UVE]},
+        'serving': {'text': 'General guide for white wine: 10–12 °C for fresh young wines, 12–14 °C for fuller ones aged on the lees, in a stemmed white-wine glass.', 'src': [BIVB_T5, BIVB_G5]},
+        'food': {'text': 'As Soave: fish, vegetable dishes and chicken, or as an aperitif when young.', 'src': [SV_DEG]},
+        'history': {'text': 'Grown on the hills of Soave for at least a thousand years and one of Italy’s oldest varieties, according to the Consorzio. Its vineyards run from Lake Garda to the Euganean Hills. VIVC lists the Grecanico Dorato of Sicily as the same grape.', 'src': [SV_UVE, VIVC5(4419, 'GARGANEGA')]},
+        'about': {'text': 'Generous crops of large, long bunches with wide “wings”; the skins turn from bright green to golden amber by harvest in October. Healthy bunches and good acidity make it suited to drying for sweet Recioto. At least 70 % of the vineyard for Soave and Recioto di Soave, and 100 % for Recioto di Gambellara.', 'src': [SV_UVE, DISC5('Soave'), DISC5('Recioto di Soave'), DISC5('Recioto di Gambellara')]},
+        'try': [
+            {'id': 'it-soave', 'why': 'Garganega’s best-known home', 'src': [SV_UVE]},
+            {'id': 'it-recioto-di-soave', 'why': 'Sweet wine from dried Garganega', 'src': [SV_UVE]},
+        ],
+    },
+    'glera': {
+        'also_called': 'Prosecco (listed by VIVC as another name for the grape)',
+        'grown_in': 'Veneto and Friuli Venezia Giulia, north-east Italy, mostly for Prosecco',
+        'say': {'text': 'Glera', 'na': 'Wiktionary and Wikipedia give no Italian pronunciation for the grape name Glera.', 'src': [WIKT5('Glera')]},
+        'taste': {'text': 'Light, fresh and lively, usually sparkling: white flowers, apple and pear, with hints of citrus and white peach. The amount of sugar left in the wine sets the style, from very dry Brut Nature to sweet Demi-Sec.', 'src': [PD_DEG, PD_TIP, CV_FOOD]},
+        'serving': {'text': '6–8 °C, in a fairly wide tulip glass rather than a flute, which hides the aromas. Best drunk in the year after the harvest.', 'src': [PD_DEG]},
+        'food': {'text': 'Extra Brut and Brut with seafood, raw vegetables, and fish pasta or risotto; Extra Dry as an aperitif, with poultry, soups and creamy cheese; Dry with dry pastries or spicy food.', 'src': [CV_FOOD]},
+        'history': {'text': 'Prosecco takes its name from a village near Trieste, and its wine was praised in Vicenza in 1754 and in the Treviso hills in 1772. Sparkling versions followed in the 19th century, helped by the wine school founded at Conegliano in 1876. The Prosecco DOC was created on 17 July 2009, when Conegliano Valdobbiadene also became a DOCG.', 'src': [PD_STORIA, CV_MAIN]},
+        'about': {'text': 'White grape with hazel-brown shoots and plenty of bunches. For Prosecco DOC it is picked from the end of August to early September and must make up at least 85 % of the vineyard; the rosé takes 10–15 % Pinot Noir. The bubbles usually come from a second fermentation in a closed tank (the Martinotti method) of at least 30 days, or 60 for rosé.', 'src': [PD_TIP, PD_MADE, DISC5('Prosecco')]},
+        'try': [
+            {'id': 'it-prosecco', 'why': 'The wide Prosecco DOC area', 'src': [PD_TIP]},
+            {'id': 'it-conegliano-valdobbiadene-prosecco', 'why': 'The steep-hill DOCG', 'src': [CV_MAIN]},
+        ],
+    },
+    'verdicchio-bianco': {
+        'also_called': 'Trebbiano di Soave, Trebbiano di Lugana, Turbiana',
+        'grown_in': 'The Marche (Castelli di Jesi and Matelica); as Trebbiano di Soave or Turbiana in Veneto and by Lake Garda',
+        'say': {'text': 'Verdicchio', 'ipa': '[verˈdikkjo] (Italian)', 'easy': 'vehr-DEEK-kyoh', 'src': [WP5('Verdicchio', 'Verdicchio')]},
+        'taste': {'text': 'Straw yellow with green lights; apple, peach and pineapple, hawthorn and citrus. Lively acidity, a savoury, salty edge and a bitter-almond finish. With age it gains balsamic and mineral notes.', 'src': [IMT_JESI, IMT_MAT]},
+        'serving': {'text': 'General guide for white wine: 10–12 °C for fresh young wines and 12–14 °C for fuller Riserva, in a stemmed white-wine glass.', 'src': [BIVB_T5, BIVB_G5]},
+        'food': {'text': 'Fish dishes, which the Marche wine body recommends with the Riserva.', 'src': [IMT_RIS]},
+        'history': {'text': 'Matelica’s records show it was grown there in 1579, and the first written mention near Jesi dates from 1642. Legend says the Visigoth king Alaric stopped at the Castelli di Jesi in 410 to stock up on it. In the 19th century Ubaldo Rosi was already making it sparkle.', 'src': [IMT_MAT, IMT_JESI]},
+        'about': {'text': 'Early picking gives light, floral, citrus wines; full ripeness, from mid-September to early October, brings almond, broad fruit and a touch of anise. Castelli di Jesi: hills at 100–600 m open to the sea, on marl and clay with limestone. Matelica: an enclosed inland valley with vineyards at 250–700 m, cold winters and wide day–night swings, for riper sugar and high acidity. Both need at least 85 % Verdicchio.', 'src': [IMT_JESI, IMT_MAT, DISC5('Verdicchio dei Castelli di Jesi'), DISC5('Verdicchio di Matelica')]},
+        'try': [
+            {'id': 'it-verdicchio-dei-castelli-di-jesi', 'why': 'Verdicchio from hills open to the sea', 'src': [IMT_JESI]},
+            {'id': 'it-verdicchio-di-matelica', 'why': 'Verdicchio from an inland mountain valley', 'src': [IMT_MAT]},
+        ],
+    },
+})
+
 if __name__ == '__main__':
     PRICE_KEY = re.compile(r'price|cost|budget|prix|preis|precio|prezzo', re.I)
     PRICE_VAL = re.compile(r'\b(?:prices?|priced|pricing|per\s+bottle)\b|[€£]\s*\d|\d\s*[€£]|\$\s*\d|\b(?:EUR|USD|GBP)\s*\d|\d\s*(?:EUR|USD|GBP)\b', re.I)

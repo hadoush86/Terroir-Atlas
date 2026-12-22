@@ -678,7 +678,7 @@ C['it-brunello-di-montalcino'] = {
     'checked': '2026-12-22',
     'wine': 'Brunello di Montalcino', 'colour': 'red', 'grape': 'Sangiovese',
     'say': [{'text': 'Brunello', 'ipa': '/bruˈnɛl.lo/ (Italian)', 'easy': 'broo-NEL-loh', 'src': [WIKT5('Brunello')]},
-            {'text': 'Montalcino', 'na': 'Wiktionary has an entry for Montalcino but gives no pronunciation.', 'src': [WIKT5('Montalcino')]}],
+            {'text': 'Montalcino', 'na': 'Not available: Wiktionary has an entry for Montalcino but gives no pronunciation.', 'src': [WIKT5('Montalcino')]}],
     'taste': {'text': 'Bright garnet red with an intense, lasting nose of undergrowth, aromatic wood, berries, light vanilla and jam. Dry, lightly tannic, elegant and harmonious, with a long finish.', 'src': [BM_WINES]},
     'style': {'text': 'A long-lived red from Sangiovese alone, which is known locally as Brunello. Rosso di Montalcino is the younger, fresher red from the same grape and town.', 'src': [BM_WINES]},
     'grapes': {'text': '100 % Sangiovese, by the rules.', 'src': [DISC5('Brunello di Montalcino'), BM_WINES]},
@@ -721,6 +721,81 @@ C['it-valpolicella'] = {
     'foods': ['meat', 'poultry', 'pork', 'pasta', 'cheese'],
     'try': [{'id': 'it-amarone-della-valpolicella', 'why': 'The powerful dried-grape red from the same grapes and hills'}, {'id': 'it-valpolicella-ripasso', 'why': 'The richer style refermented on Amarone or Recioto skins'}, {'id': 'it-bardolino', 'why': 'Another Corvina-based red, from the shore of Lake Garda'}],
     'producers': {'tiers': [], 'note': 'Tiers not given: no official or reliable source that ranks Valpolicella producers has been checked. The names under “Producers to know” are Consorzio members, unranked.'},
+}
+
+# ---- Batch 5, Chunk 2: Italy (2026-12-22) ----
+ET = 'Consorzio Etna DOC'
+ET_TERR = S5('https://thewinesofetna.com/terroir/', 'Terroir', ET)
+ET_WINES = S5('https://thewinesofetna.com/wines/', 'Wines and grapes', ET)
+ET_CONS = S5('https://thewinesofetna.com/consortium/', 'The Consortium', ET)
+MIX_TEMP5 = {'text': 'General guide by style: sparkling 6–8 °C; whites and rosés 10–12 °C, fuller whites 12–14 °C; reds 16–17 °C.', 'general': True, 'src': [BIVB_TEMP]}
+
+C['it-etna'] = {
+    'checked': '2026-12-22',
+    'wine': 'Etna', 'colour': 'Red, white, rosé and sparkling', 'grape': 'Nerello Mascalese, Carricante',
+    'say': [{'text': 'Etna', 'ipa': '/ˈɛt.na/ (Italian)', 'easy': 'ET-nah', 'src': [WIKT5('Etna')]}],
+    'taste': {'text': 'Reds are pale to medium ruby, fine and medium-bodied, with fruit, high acidity, a mineral edge and a firm grip. Whites are straw yellow with greenish lights, scented with citrus flowers and white-fleshed fruit, fresh and mineral with a long finish.', 'src': [ET_WINES]},
+    'style': {'text': 'Mountain wines from the slopes of an active volcano. Etna Rosso is built on Nerello Mascalese, Etna Bianco on Carricante; there are also rosés and bottle-fermented sparkling wines, both led by Nerello Mascalese.', 'src': [ET_WINES, DISC5('Etna')]},
+    'grapes': {'text': 'Rosso and rosato: Nerello Mascalese at least 80 %, Nerello Cappuccio up to 20 %, other grapes up to 10 %. Bianco: Carricante at least 60 %, Catarratto up to 40 %, others up to 15 %. Bianco Superiore: Carricante at least 80 %. Spumante: Nerello Mascalese at least 80 %.', 'src': [DISC5('Etna'), ET_WINES]},
+    'levels': {'text': 'Seven wines: Bianco, Bianco Superiore, Rosso, Rosso Riserva, Rosato, and Spumante in white and rosé. Rosso Riserva ages at least four years, 12 months of them in wood, counted from 1 November of the harvest year. Spumante is refermented in bottle and stays at least 18 months on its lees. Labels may name one of 133 contrade (local vineyard districts).', 'src': [DISC5('Etna'), ET_TERR]},
+    'area': {'text': 'Twenty communes in the province of Catania, with just under 1,200 ha of vines on lava, gravel, sand and ash. North slope: the gentlest and home to most producers, cold but sheltered, mostly Nerello Mascalese. East: faces the Ionian Sea, the wettest and windiest, mostly Carricante, up to 900 m. South-east: old extinct cones, sun and sea breeze. South-west: dry, hot winds and strong light, with vines above 1,000 m. Day and night can differ by 20–25 °C. Bush vines on black lava-stone terraces are traditional.', 'src': [ET_TERR, {**S5('https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/', 'eAmbrosia single document PDO-IT-A0780 (Etna)', 'European Commission, eAmbrosia'), 'accessed': '2026-12-12'}]},
+    'oldvines': {'text': 'Some vineyards are over a century old. The volcanic soils kept phylloxera out, so many of these vines still grow on their own roots.', 'src': [ET_TERR]},
+    'temp': MIX_TEMP5,
+    'glass': {'text': 'General guide by style: a wide-bowled stemmed glass for reds, a narrower one for whites and rosés, and a narrow glass such as a flute for sparkling.', 'general': True, 'src': [BIVB_GLASS]},
+    'decant': RED_DECANT,
+    'food': {'na': 'Not available: the Consorzio Etna DOC pages on its wines, terroir and work name no food pairings, and neither do the official rules.', 'src': [ET_WINES, ET_TERR]},
+    'try': [{'id': 'it-faro', 'why': 'Another Nerello Mascalese red, from around Messina'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official or reliable source that ranks Etna producers has been checked. The names under “Producers to know” are Consorzio members, unranked.'},
+}
+
+FC = 'Consorzio per la Tutela del Franciacorta'
+FC_MAIN = S5('https://franciacorta.wine/en/wine/types-pairings/franciacorta/', 'Franciacorta (type and pairings)', FC)
+FC_TYPES = S5('https://franciacorta.wine/en/wine/types-pairings/', 'Types and pairings (sweetness styles)', FC)
+FC_SAT = S5('https://franciacorta.wine/en/wine/types-pairings/franciacorta-saten/', 'Franciacorta Satèn', FC)
+FC_ROSE = S5('https://franciacorta.wine/en/wine/types-pairings/franciacorta-rose/', 'Franciacorta Rosé', FC)
+FC_GEO = S5('https://franciacorta.wine/en/wine/geology-climate/', 'Geology and climate', FC)
+FC_VINES = S5('https://franciacorta.wine/en/wine/vitigni-modello/', 'Grape varieties and vineyard model', FC)
+
+C['it-franciacorta'] = {
+    'checked': '2026-12-22',
+    'wine': 'Franciacorta', 'colour': 'sparkling', 'grape': 'Chardonnay, Pinot Noir, Pinot Blanc',
+    'say': [{'text': 'Franciacorta', 'na': 'Not available: Wiktionary has an entry for Franciacorta but gives no pronunciation; Wikipedia’s page gives none either.', 'src': [WIKT5('Franciacorta')]}],
+    'taste': {'text': 'Fine, lasting bubbles and a fresh, tangy palate. Bread crust and yeast, citrus, white-fleshed fruit such as peach, apple and pear, then almond, hazelnut and dried fig. Satèn is rounder and creamy; Rosé adds wild strawberry, raspberry and blackcurrant.', 'src': [FC_MAIN, FC_SAT, FC_ROSE]},
+    'style': {'text': 'Sparkling wine that gets its bubbles from a second fermentation in the bottle, the only method allowed. Three types: Franciacorta, Satèn (white grapes only, gentler pressure, always Brut) and Rosé (coloured by Pinot Noir). Each can also be Millesimato (from one vintage) or Riserva.', 'src': [FC_MAIN, FC_SAT, FC_ROSE, DISC5('Franciacorta')]},
+    'grapes': {'text': 'Franciacorta: Chardonnay and/or Pinot Noir (Pinot Nero), with Pinot Blanc (Pinot Bianco) up to 50 % and Erbamat up to 10 %. Rosé: at least 35 % Pinot Noir and at most 65 % Chardonnay. Satèn: at least 50 % Chardonnay, the rest Pinot Blanc. Planted: Chardonnay over three quarters of the vineyard, Pinot Noir about 17 %, Pinot Blanc about 3 %. Erbamat is a late-ripening, high-acid local white grape.', 'src': [DISC5('Franciacorta'), FC_VINES, FC_MAIN]},
+    'levels': {'text': 'Minimum time on the lees: 18 months for Franciacorta, 24 for Satèn and Rosé, 60 for Riserva. Sweetness, driest first: Pas Dosé (up to 3 g/L sugar), Extra Brut (up to 6), Brut (under 12), Extra Dry (12–17), Sec or Dry (17–32), Demi-Sec (32–50). Bottle pressure is 5–6 atmospheres, at most 5 for Satèn. The Consorzio gives a current minimum of 4,500 vines/ha; the lower density under Key rules comes from the 2021 EU dataset.', 'src': [FC_MAIN, FC_SAT, FC_ROSE, FC_TYPES, FC_VINES, DISC5('Franciacorta')]},
+    'area': {'text': 'Hills between the southern end of Lake Iseo, the River Oglio, Brescia and Monte Orfano, in Lombardy: an amphitheatre of moraine left by a glacier from the Camonica valley. Soils are often deep, sandy and silty, stony, low in clay and very free-draining. The lake cools the humid summers and softens the winters; 500–600 mm of rain falls from April to October, about two thirds of the year’s total.', 'src': [FC_GEO]},
+    'temp': {'text': 'General guide for sparkling wine: 6–8 °C.', 'general': True, 'src': [BIVB_TEMP]},
+    'glass': {'text': 'General guide for sparkling wine: a narrow glass such as a flute, which keeps the bubbles and aromas longer.', 'general': True, 'src': [BIVB_GLASS]},
+    'decant': NA('Not available: the Consorzio pages read give no decanting advice.'),
+    'food': {'text': 'Driest styles (Pas Dosé, Extra Brut): raw or fried fish, lake fish, meat and mature cheese. Brut: cold cuts, fish pasta and risotto, medium-aged cheese. Satèn: seafood starters, delicate vegetable risotto, sushi, roast chicken. Rosé: cured meats, tomato dishes and pizza. Demi-Sec: cakes and fruit tarts.', 'src': [FC_MAIN, FC_SAT, FC_ROSE]},
+    'foods': ['seafood', 'poultry', 'pork', 'pasta', 'cheese'],
+    'try': [{'id': 'fr-champagne', 'why': 'Also bottle-fermented, with Chardonnay and Pinot Noir'}, {'id': 'it-trento', 'why': 'Italian sparkling wine from Chardonnay, Pinot Blanc, Pinot Noir and Meunier'}, {'id': 'it-alta-langa', 'why': 'Piedmont’s sparkling wine from Pinot Noir and Chardonnay'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official or reliable source that ranks Franciacorta producers has been checked. The names under “Producers to know” come from the Consorzio, unranked.'},
+}
+
+SV = 'Consorzio Tutela Vini Soave'
+SV_UVE = S5('https://www.ilsoave.com/le-uve/', 'Le uve (the grapes)', SV)
+SV_SUOLI = S5('https://www.ilsoave.com/il-terreno/', 'I suoli (the soils)', SV)
+SV_STORIA = S5('https://www.ilsoave.com/la-storia/', 'La storia (history)', SV)
+SV_DEG = S5('https://www.ilsoave.com/degusta/', 'Degusta (tasting and food)', SV)
+
+C['it-soave'] = {
+    'checked': '2026-12-22',
+    'wine': 'Soave', 'colour': 'white', 'grape': 'Garganega',
+    'say': [{'text': 'Soave', 'ipa': '/soˈa.ve/ (Italian)', 'easy': 'soh-AH-veh', 'src': [WIKT5('Soave')]}],
+    'taste': {'text': 'Dry, medium-bodied white with medium acidity. Young wines are fresh and floral, with orchard fruit, citrus and a touch of tropical fruit, and a slightly bitter almond finish. Time on the lees adds depth and structure.', 'src': [SV_DEG, DISC5('Soave')]},
+    'style': {'text': 'Soil shapes the style: limestone gives slender, elegant wines with white flowers and sweet herbs; volcanic basalt gives bolder, more complex and mineral ones. Soave Classico comes from the historic hills. With age, a good one can remind you of Chablis or Riesling, says the Consorzio.', 'src': [SV_DEG, SV_SUOLI]},
+    'grapes': {'text': 'At least 70 % Garganega; up to 30 % Trebbiano di Soave and Chardonnay, within which up to 5 % may be other non-aromatic white grapes of the province of Verona.', 'src': [DISC5('Soave'), SV_UVE]},
+    'levels': {'text': 'Soave: minimum 10.5 % vol, sold after 1 December of the harvest year. Soave Classico and Soave Colli Scaligeri: 11 % vol, sold after 1 February of the next year. Spumante: 11 % vol. “Riserva” is not allowed for Soave DOC. Soave Superiore and Recioto di Soave are separate DOCGs. Named vineyard areas (Additional Geographic Units) joined the rules in 2019.', 'src': [DISC5('Soave'), SV_STORIA]},
+    'area': {'text': 'About 6,500 ha and some 3,000 growers and producers in the province of Verona. Eastern hills: volcanic, on basalt, 50–500 m, for fresh wines with high acidity. Western hills: shallow limestone soils, often under 50 cm deep, for elegant wines with ripe fruit, flowers and citrus. Plain: volcanic clay around Monteforte and fine river deposits around Soave and Colognola.', 'src': [SV_UVE, SV_SUOLI]},
+    'temp': WHITE_TEMP, 'glass': WHITE_GLASS,
+    'decant': NA('Not available: the Consorzio pages read give no decanting advice for Soave.'),
+    'age': {'text': 'Young Soave is fresh and ready to drink. The best hillside Garganega, grown with controlled yields, gives complex wines that can age for many years.', 'src': [SV_UVE, SV_DEG]},
+    'food': {'text': 'Fish, plain or grilled, vegetable dishes and chicken, especially with wines aged on the lees. Young, lighter Soave works well as an aperitif.', 'src': [SV_DEG]},
+    'foods': ['seafood', 'poultry', 'veg'],
+    'try': [{'id': 'it-soave-superiore', 'why': 'The DOCG version from the same grapes'}, {'id': 'it-gambellara', 'why': 'The neighbouring Garganega white'}, {'id': 'it-lugana', 'why': 'White from Trebbiano di Soave, here called Turbiana'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official or reliable source that ranks Soave producers has been checked. The names under “Producers to know” come from the Consorzio, unranked.'},
 }
 
 FOOD_TAGS = {'meat': 'Red meat and grills', 'poultry': 'Poultry and veal', 'pork': 'Pork and charcuterie', 'seafood': 'Fish and seafood',

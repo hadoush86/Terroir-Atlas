@@ -40,7 +40,7 @@ R = {
                     [('1934', 'Consortium for Barolo and Barbaresco founded'), ('1966', 'DOC'), ('1980', 'DOCG'), ('2010', 'Additional Geographical Mentions (named vineyard areas) delimited')], [BB, BB_ST]),
         'wine': 'Barbaresco, including Riserva and wines with an additional geographical mention and/or a vineyard name\n\nBarbaresco is a red wine made from Nebbiolo, a vine widely grown in southern Piedmont, where it finds its natural home and shows its character best. Colour: garnet red. Nose: intense and characteristic. Palate: dry, full and harmonious.\n\nAnalysis: minimum total alcohol 12.5% vol; minimum non-reducing extract 22 g/L; minimum total acidity 4.5 g/L as tartaric acid.',
         'link': 'Barbaresco comes from the Langhe, hills that go back geologically to the Tertiary era, about 70 million years ago. The land belongs to the Tortonian formation, one of the 14 layers of sediment that make up Piedmont’s Tertiary basin, and consists of sandy marls and layered sands. The marls form whitish hills that suit the vine very well.\n\nBarbaresco is made from Nebbiolo alone and is grown in three communes north-east of Alba, where the grape gives balanced wines with an excellent aptitude for ageing.',
-        'styles': {'Barbaresco': 'Red, aged at least 26 months (9 in wood)', 'Barbaresco Riserva': 'Red, Riserva: aged at least 50 months (9 in wood)'},
+        'styles': {'Barbaresco': 'Red, aged at least 26 months, 9 in wood', 'Barbaresco Riserva': 'Red, Riserva: aged at least 50 months, 9 in wood'},
         'rule': '100% Nebbiolo',
         'note': 'Ageing periods are from the disciplinare. Additional geographical mentions and “vigna” are labelling options, not styles.', 'disc': 'Barbaresco',
     },
@@ -68,11 +68,73 @@ R = {
     },
 }
 
+# ---------------------------------------------------------------- Chunk 2: Etna, Franciacorta, Soave
+ET = 'Consorzio Etna DOC'
+ET_T = S('https://thewinesofetna.com/terroir/', 'Terroir', ET)
+ET_C = S('https://thewinesofetna.com/consortium/', 'The Consortium', ET)
+FC = 'Consorzio per la Tutela del Franciacorta'
+FC_H = S('https://franciacorta.wine/en/region/origins-history/', 'Origins and history', FC)
+SV = 'Consorzio Tutela Vini Soave'
+SV_H = S('https://www.ilsoave.com/la-storia/', 'La storia (history)', SV)
+
+
+def fix_etna(d):
+    """The PDF line “(…spumanti di qualità)” was read as a grape name; it is part of the form, not a variety."""
+    d['grapes']['principal_unresolved'] = [n for n in d['grapes'].get('principal_unresolved', []) if 'spumanti' not in n]
+    for g in d['gaps']['items']:
+        if 'names' in g:
+            g['names'] = [n for n in g['names'] if 'spumanti' not in n]
+
+
+ETNA_RED = 'Nerello Mascalese at least 80%; Nerello Cappuccio up to 20%; other non-aromatic white varieties up to 10%'
+R.update({
+    'it-etna': {
+        'year': (1968, 'The first DOC in Sicily and one of the first in Italy (1968).', [ET_C]),
+        'body': ET,
+        'history': ('Vines have grown around Etna since the Neolithic, and wine probably since Greek settlers arrived in the 8th century BC. By the 1880s Catania had more vineyard than any other province in Sicily, over 90,000 ha. Phylloxera cut that to about 40,000 ha in the early 1900s. Etna became Sicily’s first DOC in 1968; today just under 1,200 ha count towards it, many on hand-worked lava terraces.',
+                    [('1848', 'Almost 26,000 ha of vines cultivated'), ('1885', 'Over 90,000 ha in the province of Catania (1880–1885)'), ('1968', 'DOC Etna, the first in Sicily'), ('1994', 'Consortium founded'), ('2018', 'Consortium recognised by decree to act for the whole appellation')], [ET_T, ET_C]),
+        'wine': 'Etna bianco and bianco superiore\n\nColour: straw yellow, sometimes with slight golden or greenish lights. Nose: delicate and characteristic. Palate: dry, fresh, harmonious and soft.\n\nAnalysis: minimum total alcohol 11.5% vol; minimum non-reducing extract 18 g/L; minimum total acidity 5.5 g/L as tartaric acid.\n\nEtna bianco\n\nColour: straw yellow, sometimes with slight golden lights. Nose: delicate and characteristic. Palate: dry, fresh and harmonious. The figures are the same: 11.5% vol, 5.5 g/L acidity and 18 g/L extract.',
+        'link': 'The Etna DOC lies in the province of Catania: 20 communes on the slopes of the volcano, where a changeable climate and the soil give wines of high quality. It was the first Sicilian DOC to be recognised. The soil is volcanic and the climate temperate.\n\nNerello Mascalese and Carricante are grown up to high altitudes. On the steepest ground the vines stand on terraces held by dry-stone walls of lava. All the wines have pleasant, harmonious, elegant aromas, and the make-up of the volcanic soils and their minerals helps them live longer.\n\nGrapes ripen later here than anywhere else in Sicily; picking runs from September to the end of October.',
+        'styles': {'Etna bianco': None, 'Etna bianco superiore': 'Dry white, Superiore', 'Etna rosso': None, 'Etna rosso riserva': 'Red, Riserva: aged at least 4 years, 12 months in wood', 'Etna rosato': None, 'Etna spumante': 'Sparkling white, brut to extra dry, at least 18 months on the lees', 'Etna rosato spumante': 'Sparkling rosé, brut to extra dry, at least 18 months on the lees'},
+        'rule': {'Etna bianco': 'Carricante at least 60%; Catarratto up to 40%; other non-aromatic white varieties up to 15%', 'Etna bianco superiore': 'Carricante at least 80%; other non-aromatic white varieties up to 20%', 'Etna rosso': ETNA_RED, 'Etna rosso riserva': ETNA_RED, 'Etna rosato': ETNA_RED, 'Etna spumante': 'Nerello Mascalese at least 80%; other varieties up to 20%', 'Etna rosato spumante': 'Nerello Mascalese at least 80%; other varieties up to 20%'},
+        'drop_grapes': True,
+        'note': 'Grape shares and ageing are from the disciplinare. The EU single document separately lists two Catarratto varieties for the sparkling wines.', 'disc': 'Etna',
+        'fix': [fix_etna],
+    },
+    'it-franciacorta': {
+        'year': (1967, 'DOC in 1967; DOCG since 1995.', [FC_H]),
+        'body': FC,
+        'history': ('The name first appears in 1277 and most likely comes from curtes francae, estates of the monasteries that were free of tax. In 1570 the Brescia doctor Girolamo Conforti described the area’s lively wines in Libellus de vino mordaci, one of the earliest books on refermented wine. Modern Franciacorta began in 1961, when the winemaker Franco Ziliani made the first bottles.',
+                    [('1277', 'First record of the name Franciacorta'), ('1570', 'Conforti’s Libellus de vino mordaci'), ('1961', 'Franco Ziliani makes the first Franciacorta sparkling wine'), ('1967', 'DOC'), ('1990', 'Consortium founded with 29 producers'), ('1993', 'Second fermentation in bottle becomes the only permitted method'), ('1995', 'DOCG; the Satèn name is registered')], [FC_H, SINGLE('PDO-IT-A1034')]),
+        'wine': 'Franciacorta\n\nFine, intense mousse; colour from more or less deep straw yellow to golden yellow, with possible coppery lights in the Riserva. The nose is fine, delicate, broad and complex, with the notes that come from refermentation in bottle; the Riserva has the complex, evolved notes of long ageing in bottle. The palate is savoury, fine and harmonious.\n\nFranciacorta without a vintage may be made at every sweetness level; Millesimato only as zero dosage, extra brut, brut or extra dry; Riserva only as zero dosage, extra brut or brut.\n\nAnalysis: minimum total alcohol 11.5% vol; minimum non-reducing extract 14 g/L (15 g/L for Millesimato and Riserva); minimum total acidity 5 g/L as tartaric acid.\n\nFranciacorta Satèn\n\nPersistent, creamy mousse. Colour: deep straw yellow without a vintage, possibly with golden lights for Millesimato, and more or less deep golden yellow for Riserva. The nose is fine and delicate, with the notes that come from refermentation in bottle.',
+        'link': 'Franciacorta lies close to Lake Iseo and benefits from it. In summer the heat is eased by breezes that blow along the corridor of the Camonica valley and the lake; in winter the lake gives back the warmth it has stored and softens the cold. The soils are varied and fall into six zones by their suitability for vines.\n\nMonastery documents from the 9th, 10th and 11th centuries show how widespread the vine was. Libellus de vino mordaci (1570), by the Brescia doctor Gerolamo Conforti, is one of the first publications in the world on how to make refermented wines. The Franciacorta DOC was created in 1967 and already included a sparkling wine.',
+        'styles': {'Franciacorta': 'Sparkling white, refermented in bottle, at least 18 months on the lees', 'Franciacorta Satèn': 'Sparkling white, Brut only, at most 5 atmospheres, at least 24 months on the lees', 'Franciacorta Rosè': 'Sparkling rosé, at least 24 months on the lees', 'Franciacorta millesimato': 'Vintage-dated sparkling, zero dosage to extra dry', 'Franciacorta Riserva': 'Vintage-dated sparkling, Riserva: at least 60 months on the lees'},
+        'rule': {'Franciacorta': 'Chardonnay and/or Pinot Nero; Pinot Bianco up to 50%; Erbamat up to 10%', 'Franciacorta Satèn': 'Chardonnay at least 50%; Pinot Bianco up to 50%', 'Franciacorta Rosè': 'Pinot Nero at least 35%; Chardonnay up to 65%; Pinot Bianco up to 50%; Erbamat up to 10%', 'Franciacorta millesimato': 'As for the matching type (Franciacorta, Satèn or Rosé)', 'Franciacorta Riserva': 'As for the matching type (Franciacorta, Satèn or Rosé)'},
+        'drop_grapes': True,
+        'note': 'Grape shares and the Riserva ageing are from the disciplinare; 18 and 24 months on the lees are from the Consorzio’s pages. Millesimato and Riserva versions exist for Franciacorta, Satèn and Rosé.', 'disc': 'Franciacorta',
+        'more_src': [S('https://franciacorta.wine/en/wine/types-pairings/franciacorta/', 'Franciacorta (type and pairings)', FC), S('https://franciacorta.wine/en/wine/types-pairings/franciacorta-saten/', 'Franciacorta Satèn', FC), S('https://franciacorta.wine/en/wine/types-pairings/franciacorta-rose/', 'Franciacorta Rosé', FC)],
+    },
+    'it-soave': {
+        'year': (1968, 'Zone officially defined in 1931; DOC since 1968.', [SV_H, SINGLE('PDO-IT-A0472')]),
+        'body': SV,
+        'history': ('Soave lay on the Roman via Postumia, and in the early 6th century Cassiodorus, minister of King Theodoric, praised Verona’s white wine. A Latin inscription of 1375 on the courthouse describes grapes being trodden here. The name may come from the Svevi (Swabians), who once lived in the area; a legend credits Dante instead. The zone was fixed in 1931 and the Classico boundaries have not changed since.',
+                    [('1375', 'Inscription on the courthouse describes grape treading'), ('1816', 'First official map to list Soave’s vineyards'), ('1924', 'First Soave consortium'), ('1931', 'Official zone defined'), ('1968', 'DOC'), ('1998', 'Recioto di Soave becomes a DOCG'), ('2002', 'Soave Superiore becomes a DOCG'), ('2018', 'Traditional vineyards recognised by the FAO as agricultural heritage (GIAHS)')], [SV_H]),
+        'wine': 'Soave, including Classico, Colli Scaligeri and spumante\n\nThe wines are straw yellow, sometimes deep, with possible green and gold lights. The nose is broad, characteristic and floral; the palate is full and delicately bitter. Wines matured in wood can be more intense and persistent, with notes of vanilla.\n\nAnalysis: minimum total alcohol 10.5% vol; minimum non-reducing extract 15 g/L; minimum total acidity 4.5 g/L as tartaric acid.',
+        'link': 'The mineral soils influence how the musts of Garganega and Trebbiano di Soave ferment and give the wines their typical savoury character. The traditional Pergola Veronese training keeps the grapes healthy and ripens them well, bringing out the almond and white-flower scents found in the wines.\n\nSoave DOC is a balanced wine with scents of exotic fruit, citrus and spice. The Classico has slightly mineral scents and a full, aromatic palate; a few months on the yeasts before bottling can add complexity and roundness. The zone was recognised by royal decree in 1931 and the DOC dates from 1968.',
+        'styles': {'Soave': None, 'Soave Classico': 'White, Classico zone (Soave and Monteforte)', 'Soave Colli Scaligeri': 'White, Colli Scaligeri zone', 'Soave spumante': 'Sparkling white, extra brut to dry'},
+        'rule': 'Garganega at least 70%; Trebbiano di Soave and Chardonnay up to 30%, including up to 5% other non-aromatic white varieties of the province of Verona',
+        'note': 'Grape shares and sweetness styles are from the disciplinare.', 'disc': 'Soave',
+    },
+})
+
 VIVC_NONE = lambda n, name: f'Not available: VIVC (passport {n}) records no DNA-confirmed parent varieties for {name}, only that it has a parent–offspring link to another variety.'
 GRAPES = {
     'corvina-veronese': VIVC_NONE(2863, 'Corvina'),
     'aglianico': VIVC_NONE(121, 'Aglianico'),
     'calabrese': VIVC_NONE(1986, 'Nero d’Avola (Calabrese)'),
+    'garganega': VIVC_NONE(4419, 'Garganega'),
+    'verdicchio-bianco': VIVC_NONE(12963, 'Verdicchio'),
+    'glera': 'one parent confirmed by DNA; VIVC does not identify the other',
 }
 
 if __name__ == '__main__':
@@ -102,9 +164,11 @@ if __name__ == '__main__':
             s['name_en'] = x['styles'][s['name']]
             rule = x['rule'][s['name']] if isinstance(x['rule'], dict) else x['rule']
             s['grapes_rule'] = rule
+            if x.get('drop_grapes'):
+                s['grapes'] = []  # the rule line now gives the shares
         assert len(x['styles']) == len(w['styles']['list']), rid
         w['styles']['note'] = x['note'] + STYLE_TAIL
-        w['styles']['sources'] = [s for s in w['styles']['sources'] if 'Disciplinare' not in s['title']] + [MASAF(x['disc'])]
+        w['styles']['sources'] = [s for s in w['styles']['sources'] if s['title'].startswith('Single document')] + [MASAF(x['disc'])] + x.get('more_src', [])
         (ROOT / p).write_text(json.dumps(w, ensure_ascii=False, separators=(',', ':')))
     for gid, note in GRAPES.items():
         p = f'data/grapes/{gid}.json'

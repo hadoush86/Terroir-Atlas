@@ -105,6 +105,7 @@ export async function coverageSheet() {
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
   ['2026-12-22', '10.82', ['Batch 5 Chunk 1 (Italy): Barbaresco, Brunello di Montalcino and Valpolicella (with Amarone and Ripasso) from their consortia and official production rules, plus grape guides for Corvina, Aglianico and Nero d’Avola. The machine-translated official texts on these pages are replaced by clean English.',
+    'Batch 5 Chunk 2 (Italy): Etna, Franciacorta and Soave from their consortia and official production rules, plus grape guides for Garganega, Glera and Verdicchio.',
     'Grape pages with a guide can show “Grown mainly in” at a glance, now also on Godello.']],
   ['2026-12-21', '10.81', ['Batch 4 fixes: garbled machine-translated and run-together text replaced on the six Spanish regions and their grapes, food pairings and serving advice added for Beginner, and clearer names in search (Monastrell, Mencía, Albariño, DO Tejo).',
     '3D vineyard: better framing on phones, a visible slope for the Mosel, and recovery when the graphics card drops out.']],

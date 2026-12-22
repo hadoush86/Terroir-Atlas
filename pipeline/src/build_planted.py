@@ -70,6 +70,21 @@ IT_PLANTED = {
         ['it-noto', None, 'Noto DOC (at least 65% of Noto rosso by the rules)'],
         ['it-eloro', None, 'Eloro DOC (at least 90% of the varietal wine by the rules)'],
     ],
+    'garganega': [
+        ['it-soave-superiore', None, 'Soave Superiore DOCG (at least 70% of the vineyard by the rules)'],
+        ['it-recioto-di-soave', None, 'Recioto di Soave DOCG (at least 70% of the vineyard by the rules)'],
+        ['it-recioto-di-gambellara', None, 'Recioto di Gambellara DOCG (100% by the rules)'],
+    ],
+    'glera': [
+        ['it-prosecco', None, 'Prosecco DOC (at least 85% of the vineyard by the rules)'],
+        ['it-conegliano-valdobbiadene-prosecco', None, 'Conegliano Valdobbiadene Prosecco DOCG (at least 85% of the vineyard by the rules)'],
+        ['it-asolo-prosecco', None, 'Asolo Prosecco DOCG (at least 85% of the vineyard by the rules)'],
+    ],
+    'verdicchio-bianco': [
+        ['it-verdicchio-dei-castelli-di-jesi', None, 'Verdicchio dei Castelli di Jesi DOC (at least 85% of the vineyard by the rules)'],
+        ['it-verdicchio-di-matelica', None, 'Verdicchio di Matelica DOC (at least 85% of the vineyard by the rules)'],
+        ['it-lugana', None, 'Lugana DOC (as Turbiana, the main grape by the rules)'],
+    ],
 }
 for gid, rows in [*ES_PLANTED.items(), *IT_PLANTED.items()]:
     existing = {x[0] for x in out[gid]}

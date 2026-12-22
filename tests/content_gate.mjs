@@ -347,6 +347,13 @@ const EXPECTED_SEARCH = [
   ['Nero d’Avola', 'grape', 'calabrese'],
   ['Nero d\'Avola', 'grape', 'calabrese'],
   ['Calabrese', 'grape', 'calabrese'],
+  ['Etna', 'region', 'it-etna'],
+  ['Franciacorta', 'region', 'it-franciacorta'],
+  ['Soave', 'region', 'it-soave'],
+  ['Garganega', 'grape', 'garganega'],
+  ['Glera', 'grape', 'glera'],
+  ['Prosecco', 'region', 'it-prosecco'],
+  ['Verdicchio', 'grape', 'verdicchio-bianco'],
   ['Yantai', 'region', 'cn-yantai-pu-tao-jiu'],
   ['Bourgogne', 'region', 'fr-bourgogne'],
   ['Burgundy', 'region', 'fr-bourgogne'],
@@ -384,6 +391,7 @@ const EXPECTED_ORIGIN = [
   ['monastrell', 'ES'], ['palomino-fino', 'ES'], ['mencia', 'ES'],
   ['alvarinho', 'PT'], ['verdejo-blanco', 'ES'], ['godello', 'ES'],
   ['corvina-veronese', 'IT'], ['aglianico', 'IT'], ['calabrese', 'IT'],
+  ['garganega', 'IT'], ['glera', 'IT'], ['verdicchio-bianco', 'IT'],
 ];
 for (const [gid, iso] of EXPECTED_ORIGIN) {
   const gObj = JSON.parse(fs.readFileSync(path.join(ROOT, `data/grapes/${gid}.json`), 'utf8'));
@@ -548,8 +556,8 @@ for (const ok of ['12–14 °C', '45–95 %', 'prized locally']) if (PRICE_TEXT.
 // words the offline translator left behind in these texts
 const IT_GARBLE_RE = /philhexera|rade to the ground|acom?etric title|Marnous|sandy marne|straterellate|Terziaria|\bOdore\b|\bSapid taste|milleesimato|shady reflections|climate here is tropical|breeding systems|in prov\. of|Question of a new modification|Data di creazione|extract not reduc/i;
 for (const bad of ['the philhexera rade', 'sandy marne', 'Odore: intense', 'The climate here is tropical']) if (!IT_GARBLE_RE.test(bad)) hits.push(`Italian garble self-test FAILED to catch "${bad}"`);
-const b5Regions = ['it-barbaresco', 'it-brunello-di-montalcino', 'it-valpolicella'];
-const b5Grapes = ['corvina-veronese', 'aglianico', 'calabrese'];
+const b5Regions = ['it-barbaresco', 'it-brunello-di-montalcino', 'it-valpolicella', 'it-etna', 'it-franciacorta', 'it-soave'];
+const b5Grapes = ['corvina-veronese', 'aglianico', 'calabrese', 'garganega', 'glera', 'verdicchio-bianco'];
 for (const rid of b5Regions) {
   const rec = JSON.parse(fs.readFileSync(path.join(ROOT, `data/regions/${rid}.json`), 'utf8'));
   for (const [k, t] of Object.entries(rec.official_texts || {})) {
