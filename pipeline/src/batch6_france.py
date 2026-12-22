@@ -132,10 +132,118 @@ R.update({
     },
 })
 
+# ---------------------------------------------------------------- Chunk 3: Beaujolais, Côtes du Rhône, Muscadet
+IBJ = 'Inter Beaujolais'
+BJ_CDC = BO('fc518a15-dce5-4d62-b5f6-18cdbc38c8f2', 'Beaujolais (arrêté of 2 September 2022)')
+IRH = 'Inter Rhône'
+CR_CDC = S('https://syndicat-cotesdurhone.com//upload/article/file/cdccotesdurhone1-6b117ab866f2a.pdf', 'Cahier des charges: Côtes du Rhône (arrêté of 27 November 2026)', 'INAO / Ministère de l’Agriculture (Bulletin officiel), copy at the Syndicat des Côtes du Rhône')
+CR_IR = S('https://www.vins-rhone.com/en/aoc-cotes-du-rhone', 'AOC Côtes du Rhône', IRH)
+FVN = 'Fédération des Vins de Nantes'
+MU_CDC = BO('e435f8dc-85b9-4172-ac00-637750581682', 'Muscadet (arrêté of 26 November 2025)')
+MU_AOC = S('https://www.muscadet.fr/le-lien-au-terroir/', 'AOC, le lien au terroir', FVN)
+
+
+def spec(src, text, year, density, yields, irrigation, note):
+    """Version, yields and density from the current specification; the register's copies date from 2011."""
+    def fix(d):
+        d['classification']['spec_version'] = {'text': text, 'year': year, 'sources': [src], 'note': 'Later amendments may exist.'}
+        r = {'max_yield_hl_ha': max(y[2] for y in yields), 'irrigation': irrigation,
+             'yields': [{'wine': '', 'wine_en': w, 'base_hl_ha': a, 'ceiling_hl_ha': b} for w, a, b in yields],
+             'yields_source': {**src, 'note': f'Version of {year}; later amendments may change these figures.'}, 'note': note}
+        if density:
+            r['min_planting_density_vines_ha'] = density
+        d['styles']['rules'] = r
+        if d.get('gaps'):  # the specification does give the colours; they are now in the style labels
+            d['gaps']['items'] = [g for g in d['gaps']['items'] if g['what'] != 'Wine colour']
+    return fix
+
+
+R.update({
+    'fr-beaujolais': {
+        'year': (1937, 'AOC recognised by the decree of 12 September 1937.', [BJ_CDC]),
+        'body': IBJ,
+        'history': ('Vines were settled in the Lyon area by the 3rd century. Trade in Beaujolais wine grew in the 18th century, and the landscape of today took shape. In the 19th century the south made light, fruity wine for nearby Lyon, while the north made fuller wine that kept and travelled well. The first cooperatives opened at the end of the 1920s. Selling the new wine within weeks is an old habit here: bars in Paris and Lyon bought it straight from the press. In 1951 the authorities allowed some wines to be sold before 15 December, and Beaujolais Nouveau was officially born.',
+                    [('1937', 'AOC Beaujolais'), ('1950', 'The best northern communes are grouped as Beaujolais Villages'), ('1951', 'Early sale of Beaujolais Nouveau is officially allowed'), ('1985', 'Beaujolais Nouveau goes on sale on the third Thursday of November')], [BJ_CDC]),
+        'wine': 'Beaujolais: still, dry red, rosé and white wines.\n\nNatural alcohol, minimum: 10% vol for reds and rosés, 10.5% for whites. Total alcohol after enrichment, maximum: 12.5% vol for reds and rosés, 13% for whites.\n\nFinished wines hold at most 3 g/L of fermentable sugar (glucose and fructose); whites may reach 4 g/L when total acidity, expressed as sulphuric acid, is at least 2.7 g/L. Volatile acidity is at most 14.17 milliequivalents per litre. Reds hold at most 0.4 g/L of malic acid when bottled.',
+        'link': 'The area lies on the eastern edge of the Massif Central, above the Saône valley. The vineyard runs for 55 km between Mâcon and Lyon and is 15 to 20 km wide, between the Saône plain and the Beaujolais hills, at 180 to 550 m. It covers 85 communes of the Rhône and 11 of the Saône-et-Loire. Beaujolais Villages comes from the northern half, from 30 communes of the Rhône and 8 of the Saône-et-Loire.\n\nTwo families of rock shape the landscape. In the north, ancient rocks form rounded hills: granite, porphyry, schist and old volcanic rock. They weather into acid, sandy or clay soils. In the south, younger limestone of the Triassic and Jurassic forms bolder, longer slopes, usually with deeper soils richer in clay. At the foot of the slopes lie old river terraces and material washed down from above.\n\nWhatever the rock, the slopes mostly face east and south.\n\nThe climate is a weakened oceanic one, with continental touches (summer storms, freezing winter fog) and southern ones (summer heat, most rain in autumn and spring). The Beaujolais hills shield the vines from the west wind. The foehn effect they create dries the air, with less cloud and rain. The wide Saône valley channels southern air, adds light and evens out temperatures.',
+        'styles': {'Beaujolais rouge': 'Dry red', 'Beaujolais rosé': 'Dry rosé', 'Beaujolais blanc': 'Dry white', 'Beaujolais Villages': 'Red, rosé or white from listed communes in the north', 'Beaujolais primeur / Beaujolais nouveau': 'New wine: red or rosé, sold from the third Thursday of November', 'Beaujolais Supérieur': 'Red with a lower yield limit'},
+        'rule': {'Beaujolais rouge': 'Gamay; other permitted grapes only as odd vines mixed in the plot (at most 15%), and two coloured Gamays at most 10%', 'Beaujolais rosé': 'Gamay; other permitted grapes only as odd vines mixed in the plot (at most 15%)', 'Beaujolais blanc': '100% Chardonnay', 'Beaujolais Villages': 'Red and rosé: Gamay, as above; white: 100% Chardonnay', 'Beaujolais primeur / Beaujolais nouveau': 'Gamay, as for red and rosé', 'Beaujolais Supérieur': 'Gamay, as for red'},
+        'note': 'Villages, Nouveau and Supérieur are terms added to the name Beaujolais. The ten Beaujolais crus, such as Morgon and Fleurie, are separate appellations.', 'more_src': [BJ_CDC],
+        'fix': [spec(BJ_CDC, 'Cahier des charges approved by the arrêté of 2 September 2022 (JORF 9 September 2022)', 2022, 5000.0,
+                     [('white', 68.0, 75.0), ('red and rosé', 60.0, 65.0), ('Supérieur', 58.0, 63.0), ('Villages, white', 66.0, 73.0), ('Villages, red and rosé', 58.0, 63.0)], 'prohibited',
+                     'Reds other than Nouveau are aged until at least 1 January and sold from 15 January of the year after the harvest.')],
+    },
+    'fr-cotes-du-rhone': {
+        'year': (1937, 'AOC recognised by the decree of 19 November 1937.', [CR_CDC, CR_IR]),
+        'body': IRH,
+        'history': ('Greek settlers probably brought the first vines, around 600 BC. The Romans then built roads, towns and estates and planted the slopes. The name comes from “la Côte du Rhône”, a district on the river’s right bank around Uzès in the 15th century. In 1737 a royal ruling ordered the letters CDR and the vintage to be branded on barrels from about ten villages, to stop fraud. By the 19th century people spoke of the Côtes du Rhône, in the plural, for vineyards on both banks.',
+                    [('1615', 'First limits on planting, to protect quality'), ('1650', 'Rules introduced to guarantee that the wine is authentic'), ('1737', 'Barrels must carry the letters CDR'), ('1937', 'AOC Côtes du Rhône')], [CR_CDC, CR_IR]),
+        'wine': 'Côtes du Rhône: still red, rosé and white wines.\n\nReds hold at most 0.4 g/L of malic acid when bottled.\n\nFermentable sugar (glucose and fructose), maximum: 3 g/L when natural alcohol is at most 14% vol, 4 g/L above that; red Nouveau must stay below 2 g/L.\n\nVolatile acidity, maximum: 10.2 milliequivalents per litre for wines to be sold as primeur or nouveau; 14.28 for other whites, rosés and reds until 1 December of the year after the harvest.\n\nThe original table goes on with later stages and with colour rules; our copy of the text stops there.',
+        'link': 'The area is the natural region of the Rhône valley. The river is its heart, and opened this important route. It stretches from Vienne to Avignon, on both banks, across six départements.\n\nIn the Tertiary the valley was an arm of the Mediterranean reaching up to Vienne. It left a chain of basins filled with sediment, open to the south and framed by older hills. After the sea withdrew, rain, wind and rivers carved the landscape of today: slopes and terraces. Soils are therefore very varied: on river terraces, on marl and soft limestone, or on eroded marl, sand, sandstone and molasse.\n\nIn the south the climate is Mediterranean, with hot, dry summers and little rain. In the north it is temperate continental, with about the same rainfall. Rain falls mostly in autumn and late winter. While the vines grow there are only rare summer storms, so the soil slowly dries out and growth slows, then stops.\n\nThe Mistral, an often violent and always drying north wind, blows 120 days a year on average. It clears the sky: sunshine always passes 2,500 hours a year. The mountains and hills along the valley act as a funnel and make it stronger.\n\nThe first vines were probably brought by Greek settlers 600 years before our era. At the request of Greek merchants, the Romans came to secure the country.',
+        'styles': {'Côtes du Rhône rouge': 'Dry red', 'Côtes du Rhône rosé': 'Dry rosé', 'Côtes du Rhône blanc': 'Dry white', 'Côtes du Rhône primeur / nouveau': 'New wine: red or rosé, to drink within months'},
+        'rule': {'Côtes du Rhône rouge': 'Main grapes Grenache, Syrah and Mourvèdre, together at least 60%. South of Montélimar: at least two varieties, always with Grenache', 'Côtes du Rhône rosé': 'Main grapes Grenache, Syrah and Mourvèdre; a blend of at least two varieties', 'Côtes du Rhône blanc': 'Main grapes Bourboulenc, Clairette, Grenache Blanc, Marsanne, Roussanne and Viognier; south of Montélimar they must make up most of the blend', 'Côtes du Rhône primeur / nouveau': 'As for red and rosé'},
+        'note': 'Blending rules are from the specification of 27 November 2026. Côtes du Rhône Villages and the Rhône crus are separate appellations.', 'more_src': [CR_CDC],
+        'fix': [spec(CR_CDC, 'Cahier des charges approved by the arrêté of 27 November 2026 (JORF 29 November 2026)', 2026, None, [('all wines', 51.0, 60.0)], 'allowed',
+                     'Each vine may take up at most 2.5 m². White grapes may be at most 10% of the vineyard for reds and rosés.')],
+    },
+    'fr-muscadet': {
+        'year': (1937, 'AOC recognised by the decree of 23 September 1937.', [MU_CDC, MU_AOC]),
+        'body': FVN,
+        'history': ('Wine has been made here since the first centuries of our era. Nantes, a sea port at the mouth of the Loire, shipped it to the British Isles and northern Europe, and Dutch merchants pushed growers towards white wine and brandy. The Melon grape came from Burgundy; the first written records of it under the name Muscadet date from the mid-17th century. The terrible winter of 1709 destroyed most of the vines. Melon, which stands frost better, was then planted on the best sites. War in 1793 and phylloxera from 1884 slowed its rise but did not stop it.',
+                    [('1709', 'A harsh winter destroys most of the vineyard; Melon takes over'), ('1884', 'Phylloxera arrives'), ('1936', 'AOC Muscadet Sèvre et Maine and Muscadet Coteaux de la Loire'), ('1937', 'AOC Muscadet')], [CDC(3682, 'Muscadet'), MU_AOC]),
+        'wine': 'Muscadet is a still, dry white wine.\n\nAnalysis: natural alcohol at least 9.5% vol; total alcohol after enrichment at most 12% vol. Fermentable sugar (glucose and fructose) is at most 5 g/L, and volatile acidity at most 10 milliequivalents per litre. Wines with 3 to 5 g/L of sugar must have a total acidity between 61 and 112 milliequivalents per litre.\n\nThe wines have delicate aromas, mostly fruity or floral, and freshness leads the balance on the palate.',
+        'link': 'Vines on slopes and mounds alternate with hedged meadows in the valleys. The finest spots are marked by old windmills or folies nantaises, country houses built around Nantes by nobles and merchants in the 18th century. The vineyards lie mainly on slopes shaped by the Loire, the Sèvre and the Maine, the Goulaine marsh, the lake of Grandlieu and their streams, south and east of Nantes.\n\nClose to the Atlantic, the area belongs to Brittany by its history and to the Loire valley by its geography. It covers 81 communes of the Loire-Atlantique, Maine-et-Loire and Vendée.\n\nThe climate is oceanic. Temperatures vary little through the year, thanks to the ocean, the Loire estuary, the lake and the marsh. Winters are very mild and summers stay cool, with sea breezes. Rain is slightly short while the vines grow, so there is plenty of sun for this latitude, though the great autumn tides sometimes bring heavy showers.\n\nThe geology is complex: ancient granite and gabbro, and rocks changed by heat and pressure, such as gneiss, mica schist, eclogite and amphibolite, covered in places by clay and pebbly sand. Even so, the soils are mostly healthy brown ones, sandy and rich in stones.\n\nOnly slopes in open landscapes, planted mainly or traditionally with vines, are included, on soils that drain well, warm up easily, hold little water and are only moderately fertile.',
+        'styles': {'Muscadet': 'Dry white'},
+        'rule': 'Melon de Bourgogne; Chardonnay at most 10% of the vineyard',
+        'note': 'Under the present rules plain Muscadet can no longer be labelled “sur lie” (aged on its lees): it must leave the lees by 15 December of the year after the harvest. The term belongs to Muscadet Sèvre et Maine, Coteaux de la Loire and Côtes de Grandlieu.', 'more_src': [MU_CDC],
+        'fix': [spec(MU_CDC, 'Cahier des charges approved by the arrêté of 26 November 2025 (JORF 3 December 2025)', 2025, 5000.0, [('all wines', 70.0, 83.0)], 'prohibited',
+                     'The wine must be separated from its fine lees by 15 December of the year after the harvest.')],
+    },
+})
+
+# The article-by-article layer (data/somm) was read from the 2011 text: 100% Melon and a "sur lie" term, both since changed.
+MU_SOMM = {'source': {'url': 'https://info.agriculture.gouv.fr/boagri/document_administratif-e435f8dc-85b9-4172-ac00-637750581682/telechargement',
+            'publisher': 'INAO / Ministère de l’Agriculture (Bulletin officiel)',
+            'title': 'Cahier des charges: Muscadet (arrêté of 26 November 2025)',
+            'register_id': 'PDO-FR-A0497',
+            'accessed': '2026-12-22'},
+ 'wines': [{'name': 'Muscadet',
+            'name_en': 'White',
+            'colour': 'white',
+            'kind': 'still',
+            'nose': 'fine, delicate aromas, mostly fruity or floral',
+            'palate': 'balance led by freshness',
+            'src': 'Les vins de l’appellation d’origine contrôlée « Muscadet » sont blancs et tranquilles. Ils […] présentent des arômes fins et délicats, le '
+                   'plus souvent dans une série fruitée ou florale, et un équilibre gustatif dominé globalement par la fraîcheur.'}],
+ 'summary': 'Still white wines with fine, delicate fruity or floral aromas, led by freshness. They stay on their lees only briefly, which brings out the '
+            'scents of fruit and flowers.',
+ 'shares': [{'wine': 'all wines',
+             'basis': 'vineyard',
+             'grapes': [{'name': 'melon B', 'role': 'principal'}, {'name': 'chardonnay B', 'role': 'accessory', 'max': 10}],
+             'src': 'cépage principal : melon B ; cépage accessoire : chardonnay B. […] La proportion du cépage accessoire est inférieure ou égale à 10 % de '
+                    'l’encépagement.',
+             'others': 'Chardonnay at most 10% of the vineyard'}],
+ 'ladder': [{'term': 'Muscadet',
+             'min_natural_alcohol': 9.5,
+             'min_must_weight': {'value': 153, 'unit': 'g/l sugar'},
+             'src': 'inférieure à 153 grammes par litre de moût. […] Les vins présentent un titre alcoométrique volumique naturel minimum de 9,5 %.'}],
+ 'notes': 'Read from the specification approved on 26 November 2025, which has no “sur lie” term for plain Muscadet. The fine lees must be removed by 15 '
+          'December of the year after the harvest. 12% is a maximum after enrichment.'}
+
+
+def fix_muscadet_somm():
+    p = ROOT / 'data/somm/fr-muscadet.json'
+    d = json.loads(p.read_text())
+    d.update(MU_SOMM)
+    p.write_text(json.dumps(d, ensure_ascii=False, separators=(',', ':')))
+
+
 VIVC_NONE = lambda n, name: f'Not available: VIVC (passport {n}) records no DNA-confirmed parent varieties for {name}, only that it has a parent–offspring link to another variety.'
 GRAPES = {
     'viognier': VIVC_NONE(13106, 'Viognier'),
     'semillon': VIVC_NONE(11480, 'Sémillon'),
+    'muscat-a-petits-grains-blancs': VIVC_NONE(8193, 'Muscat Blanc à Petits Grains'),
+    'cinsaut': VIVC_NONE(2672, 'Cinsaut'),
 }
 # colour mutations: not a cross, so there are no two parents to name (VIVC, read 2026-12-22)
 MUTATIONS = {
@@ -186,4 +294,5 @@ if __name__ == '__main__':
         d = load(p)
         d['origin']['mutation_of'] = of
         (ROOT / p).write_text(json.dumps(d, ensure_ascii=False, indent=1))
+    fix_muscadet_somm()
     print(len(R), 'regions,', len(GRAPES), 'grapes')

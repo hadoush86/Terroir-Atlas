@@ -102,6 +102,18 @@ FR_PLANTED = {
         ['fr-moulin-a-vent', None, 'Moulin-à-Vent AOC (a Beaujolais cru, Inter Beaujolais)'],
         ['fr-fleurie', None, 'Fleurie AOC (a Beaujolais cru, Inter Beaujolais)'],
     ],
+    'melon': [
+        ['fr-muscadet', None, 'Muscadet AOC (main grape, Fédération des Vins de Nantes)'],
+        ['fr-muscadet-sevre-et-maine', None, 'Muscadet Sèvre et Maine AOC (Fédération des Vins de Nantes)'],
+    ],
+    'muscat-a-petits-grains-blancs': [
+        ['fr-muscat-de-beaumes-de-venise', None, 'Muscat de Beaumes-de-Venise AOC (only Muscat à Petits Grains, Inter Rhône)'],
+        ['fr-clairette-de-die', None, 'Clairette de Die AOC (at least 75% in the traditional style, Inter Rhône)'],
+    ],
+    'cinsaut': [
+        ['fr-tavel', None, 'Tavel AOC (a blending grape, Inter Rhône)'],
+        ['fr-cotes-de-provence', None, 'Côtes de Provence AOC (widely used for rosé, CIVP)'],
+    ],
     'aligote': [
         ['fr-bouzeron', None, 'Bouzeron AOC (only Aligoté, BIVB)'],
         ['fr-bourgogne-aligote', None, 'Bourgogne Aligoté AOC (BIVB)'],

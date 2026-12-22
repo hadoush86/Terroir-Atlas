@@ -43,12 +43,36 @@
   "register_id": "PDO-FR-A0934",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1937,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-fc518a15-dce5-4d62-b5f6-18cdbc38c8f2/telechargement",
+     "title": "Cahier des charges: Beaujolais (arrêté of 2 September 2022)",
+     "publisher": "INAO / Ministère de l'Agriculture (Bulletin officiel)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC recognised by the decree of 12 September 1937."
   },
-  "governing_body": null,
+  "governing_body": "Inter Beaujolais",
   "eu_protection_date": "1973-09-18",
-  "status_note": "INAO categories: Vin primeur, Vin tranquille"
+  "status_note": "INAO categories: Vin primeur, Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges approved by the arrêté of 2 September 2022 (JORF 9 September 2022)",
+   "year": 2022,
+   "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-fc518a15-dce5-4d62-b5f6-18cdbc38c8f2/telechargement",
+     "title": "Cahier des charges: Beaujolais (arrêté of 2 September 2022)",
+     "publisher": "INAO / Ministère de l'Agriculture (Bulletin officiel)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "Later amendments may exist."
+  }
  },
  "identity_sources": [
   {
@@ -174,7 +198,7 @@
     ]
    }
   ],
-  "roles_version": "23 novembre 2011",
+  "roles_version": "23 November 2011",
   "proportion_rules": {
    "text": "a) - La conformité de l'encépagement est appréciée, pour la couleur considérée, sur la totalité des parcelles de l'exploitation produisant le vin de l'appellation d'origine contrôlée ; b) - La proportion des cépages accessoires gamay de Bouze N et gamay de Chaudenay N, ensemble ou séparément, est inférieure ou égale à 10 % de l'encépagement ; c) - Les autres cépages accessoires sont autorisés uniquement en mélange de plants dans les vignes, et leur proportion totale est limitée à 15 % au sein de chaque parcelle.",
    "lang": "fr"
@@ -201,8 +225,49 @@
   ],
   "rules": {
    "max_yield_hl_ha": 75.0,
-   "min_planting_density_vines_ha": 5000.0,
-   "irrigation": "prohibited"
+   "irrigation": "prohibited",
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "white",
+     "base_hl_ha": 68.0,
+     "ceiling_hl_ha": 75.0
+    },
+    {
+     "wine": "",
+     "wine_en": "red and rosé",
+     "base_hl_ha": 60.0,
+     "ceiling_hl_ha": 65.0
+    },
+    {
+     "wine": "",
+     "wine_en": "Supérieur",
+     "base_hl_ha": 58.0,
+     "ceiling_hl_ha": 63.0
+    },
+    {
+     "wine": "",
+     "wine_en": "Villages, white",
+     "base_hl_ha": 66.0,
+     "ceiling_hl_ha": 73.0
+    },
+    {
+     "wine": "",
+     "wine_en": "Villages, red and rosé",
+     "base_hl_ha": 58.0,
+     "ceiling_hl_ha": 63.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-fc518a15-dce5-4d62-b5f6-18cdbc38c8f2/telechargement",
+    "title": "Cahier des charges: Beaujolais (arrêté of 2 September 2022)",
+    "publisher": "INAO / Ministère de l'Agriculture (Bulletin officiel)",
+    "accessed": "2026-12-22",
+    "tier": "official",
+    "note": "Version of 2022; later amendments may change these figures."
+   },
+   "note": "Reds other than Nouveau are aged until at least 1 January and sold from 15 January of the year after the harvest.",
+   "min_planting_density_vines_ha": 5000.0
   },
   "sources": [
    {
@@ -217,11 +282,11 @@
  },
  "official_texts": {
   "wine": {
-   "text": "Analytical characteristics The wines are still red, rosé or white dry wines. Red and rosé wines have a minimum natural alcoholic strength by volume of 10%. White wines have a minimum natural alcoholic strength by volume of 10.5%. Red and rosé wines do not exceed, after enrichment, the total alcoholic strength by volume of 12.5%. White wines do not exceed, after enrichment, the total alcoholic strength by volume of 13%. PARAMETER White wine Red or rosé wine ANALYSIS -Other than 3 grams per litre; -or less than or equal to 4 Sugar content grams per litre if less than or equal to 3 fermentable and total acidity stage, expressed in grams per litre. to which the value H SO applies, is greater or (finished wines ready to be set at 2 4 (Glucose + Fructose) equal to 2.7 grams per consumption) liter. (finished wine ready for consumption) Less than or equal to 14.17 Less than or equal to 14.17 Volatile acidity content and milliequivalents per litre. milliequivalents per litre. stage at which the (finished wine ready to be put to (finished wine ready to be valued for consumption) consumption applies) Red wines have a maximum malic acid content of 0.4 grams per litre at the packaging stage. ...",
+   "text": "Beaujolais: still, dry red, rosé and white wines.\n\nNatural alcohol, minimum: 10% vol for reds and rosés, 10.5% for whites. Total alcohol after enrichment, maximum: 12.5% vol for reds and rosés, 13% for whites.\n\nFinished wines hold at most 3 g/L of fermentable sugar (glucose and fructose); whites may reach 4 g/L when total acidity, expressed as sulphuric acid, is at least 2.7 g/L. Volatile acidity is at most 14.17 milliequivalents per litre. Reds hold at most 0.4 g/L of malic acid when bottled.",
    "original": "Caractéristiques analytiques Les vins sont des vins secs tranquilles rouges, rosés, ou blancs. Les vins rouges et rosés ont un titre alcoométrique volumique naturel minimum de 10%. Les vins blancs ont un titre alcoométrique volumique naturel minimum de 10,5%. Les vins rouges et rosés ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 12,5%. Les vins blancs ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13%. PARAMETRE Vins blancs Vins rouges ou rosés ANALYTIQUE -Inférieure ou égale à 3 grammes par litre ; -ou inférieure ou égale à 4 Teneur en sucres grammes par litre si Inférieure ou égale à 3 fermentescibles et stade l’acidité totale, exprimée engrammes par litre. auquel s’applique la valeur H SO , est supérieure ou (vins finis prêts à être mis à 2 4 (Glucose + Fructose) égale à 2,7 grammes par la consommation) litre. (vins finis prêts à être mis à la consommation) Inférieure ou égale à 14,17 Inférieure ou égale à 14,17 Teneur en acidité volatile et milliéquivalents par litre. milliéquivalents par litre. stade auquel s’applique la (vins finis prêts à être mis à(vins finis prêts à être mis à valeur la consommation) la consommation) Les vins rouges présentent, au stade du conditionnement, une teneur maximale en acide malique de 0,4 gramme par litre. …",
    "lang": "fr",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -229,16 +294,16 @@
      "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
      "accessed": "2026-12-12",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0934_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0934_sd0.txt. Translated for this atlas from the official French text; the original is shown alongside."
     }
    ]
   },
   "link": {
-   "text": "Detailed information on the geographical area: a) -Description of natural factors contributing to the link The geographical area extends along the eastern edge of the Massif Central, above the Saône Valley, in the heart of the region that gave it its name. The vineyard extends between the cities of Lyon and Mâcon, for 55 kilometers, from north to south, and 15 kilometers to 20 kilometers, from east to west, between the plain of the Saône, tributary of the Rhône, and the \"Monts du Beaujolais\", at an altitude between 180 meters and 550 meters. The geographical area covers the territory of 85 communes in the Rhône department and 11 communes in the Saône-et-Loire department. The production area defined as \"Villages\" is located in the northern half of the geographical area on the territory of 30 communes in the Rhône department and 8 communes in the Saône-et-Loire department. In the landscape of the wine Beaujolais, two large families of geological formations are distinguished. To the north, ancient Paleozoic formations forming reliefs in rounded rumps. They are rocks formed during hercynian uplift, granites, porphyras, shales and volcano-sedimentary rocks often metamorphosed. By alteration, these rocks give sandy or clay soils with acid reaction. In the south, there are more recent sedimentary formations (Trias and Jurassic, from the Secondary Age). They are mainly limestone rocks, forming stronger reliefs than in the north, organized in elongated coastlines. Soils are generally clayier and deeper. At the foot of the hills, formations of the Quaternary, represented by ancient fluvial terraces, collusions and cones of dejections, mask the ancient substrate. Whatever the formations of the basement, the slopes are mainly oriented to the east and south. The region is bathed in a degraded oceanic climate with continental influences (summer storms, winter fogs) and southern (summer heat, maximum rainfall in autumn and spring). The \"Monts du Beaujolais\" play an essential role in protecting the west winds, thus mitigating ocean influence. The foehn effect they generate dries ocean air, reducing nebulosity and rainfall. The large Saône valley also plays a leading role in the local climate by channelling southern air masses, increasing brightness and mitigating temperature differences. ...",
+   "text": "The area lies on the eastern edge of the Massif Central, above the Saône valley. The vineyard runs for 55 km between Mâcon and Lyon and is 15 to 20 km wide, between the Saône plain and the Beaujolais hills, at 180 to 550 m. It covers 85 communes of the Rhône and 11 of the Saône-et-Loire. Beaujolais Villages comes from the northern half, from 30 communes of the Rhône and 8 of the Saône-et-Loire.\n\nTwo families of rock shape the landscape. In the north, ancient rocks form rounded hills: granite, porphyry, schist and old volcanic rock. They weather into acid, sandy or clay soils. In the south, younger limestone of the Triassic and Jurassic forms bolder, longer slopes, usually with deeper soils richer in clay. At the foot of the slopes lie old river terraces and material washed down from above.\n\nWhatever the rock, the slopes mostly face east and south.\n\nThe climate is a weakened oceanic one, with continental touches (summer storms, freezing winter fog) and southern ones (summer heat, most rain in autumn and spring). The Beaujolais hills shield the vines from the west wind. The foehn effect they create dries the air, with less cloud and rain. The wide Saône valley channels southern air, adds light and evens out temperatures.",
    "original": "Informations détaillées sur la zone géographique: a) -Description des facteurs naturels contribuant au lien La zone géographique s’étend sur la bordure orientale du Massif Central, au-dessus de la vallée de la Saône, au cœur de la région qui lui a donné son nom. Le vignoble s’étend entre les villes de Lyon et de Mâcon, sur 55 kilomètres, du nord au sud, et 15 kilomètres à 20 kilomètres, d’est en ouest, entre la plaine de la Saône, affluent du Rhône, et les « Monts du Beaujolais », à une altitude comprise entre 180 mètres et 550 mètres. La zone géographique couvre ainsi le territoire de 85 communes du département du Rhône, et 11 communes du département de Saône-et-Loire. La zone de production définie pour la mention « Villages », est localisée dans la moitié nord de la zone géographique sur le territoire de 30 communes du département du Rhône et 8 communes du département de Saône-et-Loire. On distingue dans le paysage du Beaujolais viticole, deux grandes familles de formations géologiques. Au nord, des formations anciennes d'âge paléozoïque formant des reliefs en croupes arrondies. Ce sont des roches formées lors du soulèvement hercynien, granites, porphyres, schistes et roches volcano-sédimentaires souvent métamorphisées. Par altération, ces roches donnent des sols sableux ou argileux à réaction acide. Au sud, affleurent des formations sédimentaires plus récentes (Trias et Jurassique, de l’ère Secondaire). Ce sont principalement des roches calcaires, formant des reliefs plus vigoureux que dans le nord, organisés en côtes allongées. Les sols sont en général plus argileux et plus profonds. Aux pieds des coteaux, des formations du Quaternaire, représentées par des terrasses fluviatiles anciennes, des colluvions et des cônes de déjections, masquent le substrat ancien. Quelles que soient les formations du sous-sol, les coteaux sont principalement orientés à l'est et au sud. La région baigne dans un climat océanique dégradé subissant des influences continentales (orages l’été, brouillards givrants l’hiver) et méridionales (chaleur estivale, maximum pluviométrique à l’automne et au printemps). Les « Monts du Beaujolais » jouent un rôle essentiel de protection des vents d’ouest, atténuant ainsi l’influence océanique. L'effet de foehn qu'ils génèrent assèche l'air océanique, réduisant la nébulosité et la pluviométrie. La large vallée de la Saône joue également un rôle prépondérant dans le climat local en canalisant les masses d’air méridional, augmentant la luminosité et atténuant les écarts de températures. …",
    "lang": "fr",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -246,28 +311,44 @@
      "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
      "accessed": "2026-12-12",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0934_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0934_sd0.txt. Translated for this atlas from the official French text; the original is shown alongside."
     }
    ]
   }
  },
  "gaps": {
-  "items": [
+  "items": [],
+  "checks": [],
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "Vines were settled in the Lyon area by the 3rd century. Trade in Beaujolais wine grew in the 18th century, and the landscape of today took shape. In the 19th century the south made light, fruity wine for nearby Lyon, while the north made fuller wine that kept and travelled well. The first cooperatives opened at the end of the 1920s. Selling the new wine within weeks is an old habit here: bars in Paris and Lyon bought it straight from the press. In 1951 the authorities allowed some wines to be sold before 15 December, and Beaujolais Nouveau was officially born.",
+  "key_dates": [
    {
-    "what": "Wine colour",
-    "names": [
-     "Beaujolais Villages",
-     "Beaujolais primeur / Beaujolais nouveau",
-     "Beaujolais Supérieur"
-    ],
-    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+    "year": 1937,
+    "event": "AOC Beaujolais"
    },
    {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
+    "year": 1950,
+    "event": "The best northern communes are grouped as Beaujolais Villages"
+   },
+   {
+    "year": 1951,
+    "event": "Early sale of Beaujolais Nouveau is officially allowed"
+   },
+   {
+    "year": 1985,
+    "event": "Beaujolais Nouveau goes on sale on the third Thursday of November"
    }
   ],
-  "checks": [],
-  "checked": "2026-12-15"
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-fc518a15-dce5-4d62-b5f6-18cdbc38c8f2/telechargement",
+    "title": "Cahier des charges: Beaujolais (arrêté of 2 September 2022)",
+    "publisher": "INAO / Ministère de l'Agriculture (Bulletin officiel)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }

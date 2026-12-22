@@ -369,6 +369,9 @@ const EXPECTED_SEARCH = [
   ['Gewürztraminer', 'grape', 'gewuerztraminer'],
   ['Gewurztraminer', 'grape', 'gewuerztraminer'],
   ['Aligoté', 'grape', 'aligote'],
+  ['Beaujolais', 'region', 'fr-beaujolais'], ['Côtes du Rhône', 'region', 'fr-cotes-du-rhone'], ['Muscadet', 'region', 'fr-muscadet'],
+  ['Melon de Bourgogne', 'grape', 'melon'], ['Muscat Blanc à Petits Grains', 'grape', 'muscat-a-petits-grains-blancs'],
+  ['Cinsault', 'grape', 'cinsaut'], ['Cinsaut', 'grape', 'cinsaut'],
   ['Yantai', 'region', 'cn-yantai-pu-tao-jiu'],
   ['Bourgogne', 'region', 'fr-bourgogne'],
   ['Burgundy', 'region', 'fr-bourgogne'],
@@ -409,6 +412,7 @@ const EXPECTED_ORIGIN = [
   ['garganega', 'IT'], ['glera', 'IT'], ['verdicchio-bianco', 'IT'],
   ['viognier', 'FR'], ['semillon', 'FR'], ['gamay-noir', 'FR'],
   ['pinot-gris', 'FR'], ['gewuerztraminer', 'DE'], ['aligote', 'FR'],
+  ['melon', 'FR'], ['muscat-a-petits-grains-blancs', 'GR'], ['cinsaut', 'FR'],
 ];
 for (const [gid, iso] of EXPECTED_ORIGIN) {
   const gObj = JSON.parse(fs.readFileSync(path.join(ROOT, `data/grapes/${gid}.json`), 'utf8'));
@@ -608,8 +612,8 @@ for (const gid of b5Grapes) {
 const FR_GARBLE_RE = /\bquiet,? (?:and |dry |white |red |ros[eé] )*wines?\b|\bquiet, (?:white|red)|peaks peak|\bMarnous\b|\bmarnous\b|impermeable marne|\bressault\b|comma oysters|controlled designation of origin|fermentable sugar content \(glucose \+|milliequivalents per litre, or|Detailed information on the geographical area|Description of (?:the )?(?:natural|human) factors|\b(?:janvier|février|mars|avril|juin|juillet|août|septembre|octobre|novembre|décembre) \d{4}/;
 for (const bad of ['The wines are quiet, white, red', 'hills whose peaks peak between', 'small comma oysters', 'by decree of 14 novembre 1936']) if (!FR_GARBLE_RE.test(bad)) hits.push(`French garble self-test FAILED to catch "${bad}"`);
 for (const ok of ['still, dry white wines', 'decree of 14 November 1936']) if (FR_GARBLE_RE.test(ok)) hits.push(`French garble self-test: false alarm on "${ok}"`);
-const b6Regions = ['fr-chablis', 'fr-sancerre', 'fr-alsace', 'fr-saint-emilion', 'fr-pomerol', 'fr-chateauneuf-du-pape'];
-const b6Grapes = ['viognier', 'semillon', 'gamay-noir', 'pinot-gris', 'gewuerztraminer', 'aligote'];
+const b6Regions = ['fr-chablis', 'fr-sancerre', 'fr-alsace', 'fr-saint-emilion', 'fr-pomerol', 'fr-chateauneuf-du-pape', 'fr-beaujolais', 'fr-cotes-du-rhone', 'fr-muscadet'];
+const b6Grapes = ['viognier', 'semillon', 'gamay-noir', 'pinot-gris', 'gewuerztraminer', 'aligote', 'melon', 'muscat-a-petits-grains-blancs', 'cinsaut'];
 const FOUR = ['Taste', 'Serving', 'Food pairings', 'Story and history'];
 for (const rid of b6Regions) {
   const rec = JSON.parse(fs.readFileSync(path.join(ROOT, `data/regions/${rid}.json`), 'utf8'));

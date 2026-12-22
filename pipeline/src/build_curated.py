@@ -927,6 +927,87 @@ C['fr-chateauneuf-du-pape'] = {
     'producers': {'tiers': [], 'note': 'Tiers not given: Châteauneuf-du-Pape has no official classification of its estates. The names under “Producers to know” are unranked.'},
 }
 
+IBJ6 = 'Inter Beaujolais (beaujolais.com)'
+BJ_AOC = S5('https://www.beaujolais.com/en/appellation/beaujolais/', 'Beaujolais', IBJ6)
+BJ_VIL = S5('https://www.beaujolais.com/en/appellation/beaujolais-villages/', 'Beaujolais Villages', IBJ6)
+BJ_SERVE = S5('https://www.beaujolais.com/en/taste/tasting-advice/serving-temperatures/', 'Serving temperatures', IBJ6)
+BO6 = lambda uid, title: S5(f'https://info.agriculture.gouv.fr/boagri/document_administratif-{uid}/telechargement', f'Cahier des charges: {title}', 'INAO / Ministère de l’Agriculture (Bulletin officiel)')
+BJ_CDC6 = BO6('fc518a15-dce5-4d62-b5f6-18cdbc38c8f2', 'Beaujolais (arrêté of 2 September 2022)')
+
+C['fr-beaujolais'] = {
+    'checked': '2026-12-22',
+    'wine': 'Beaujolais', 'colour': 'red, with a little white and rosé', 'grape': 'Gamay, Chardonnay (white)',
+    'say': [{'text': 'Beaujolais', 'ipa': '/ˌboʊʒəˈleɪ/; French [boʒɔlɛ]', 'easy': 'boh-zhuh-LAY', 'src': [WP6('Beaujolais', 'Beaujolais')]}],
+    'taste': {'text': 'Red: light in colour, fresh and round, with red fruit, flowers and delicate tannins. White: peach and apricot, sometimes vanilla.', 'src': [BJ_AOC, BJ_CDC6]},
+    'style': {'text': 'Easy, fruity reds to drink young, about 90 % of the wine. Growers ferment whole bunches in a local way (semi-carbonic maceration) that keeps the fruit. Beaujolais Nouveau is the new wine, sold from the third Thursday of November.', 'src': [BJ_AOC, BJ_CDC6]},
+    'grapes': {'text': 'Red and rosé: Gamay. Other permitted grapes only grow as odd vines mixed in the plot, at most 15 %. White: Chardonnay only.', 'src': [BJ_CDC6]},
+    'levels': {'text': 'Beaujolais Villages comes from 38 communes in the hillier north; it is fuller and keeps a few years. The ten crus, such as Morgon and Fleurie, are separate appellations.', 'src': [BJ_VIL, BJ_CDC6]},
+    'area': {'text': 'Between Mâcon and Lyon, 55 km from north to south, at 180–550 m. Granite and schist lie in the north, limestone and clay in the south. In 2018 plain Beaujolais covered about 4,500 ha, and Villages about 3,700 ha.', 'src': [BJ_CDC6]},
+    'temp': {'text': 'Red: 13–14 °C, and about 12 °C for Beaujolais Nouveau. White: 8–10 °C. Rosé: 5–8 °C.', 'src': [BJ_SERVE]},
+    'glass': RED_GLASS,
+    'decant': NA('Not available: no checked source advises decanting Beaujolais.'),
+    'age': {'text': 'Best enjoyed young. Beaujolais Villages can keep for a few years.', 'src': [BJ_CDC6, BJ_VIL]},
+    'food': {'text': 'Red: chicken fricassee, andouillette sausage, poultry terrine or braised veal. White: tuna salad, stuffed chicken, or cod in cream. Rosé: courgette flan or octopus salad.', 'src': [BJ_AOC]},
+    'foods': ['poultry', 'pork', 'seafood', 'veg'],
+    'try': [{'id': 'fr-beaujolais-villages', 'why': 'Fuller Gamay from the northern communes'}, {'id': 'fr-morgon', 'why': 'A Beaujolais cru, also Gamay, that can age'}, {'id': 'fr-fleurie', 'why': 'Another Beaujolais cru made from Gamay'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: Beaujolais has no official classification of its estates. Any names under “Producers to know” are unranked.'},
+}
+
+CR6 = 'Syndicat Général des Vignerons des Côtes du Rhône (cotesdurhone.com)'
+CRU6 = 'https://www.cotesdurhone.com/en/'
+CR_CDC6 = S5('https://syndicat-cotesdurhone.com//upload/article/file/cdccotesdurhone1-6b117ab866f2a.pdf', 'Cahier des charges: Côtes du Rhône (arrêté of 27 November 2026)', 'INAO / Ministère de l’Agriculture (Bulletin officiel), copy at the Syndicat des Côtes du Rhône')
+CR_IR6 = S5('https://www.vins-rhone.com/en/aoc-cotes-du-rhone', 'AOC Côtes du Rhône', 'Inter Rhône (vins-rhone.com)')
+CR_TEMP = S5(CRU6 + 'tasting/taste-wines-chilled', 'Serving temperatures', CR6)
+CR_TERR = S5(CRU6 + 'appellations/terroir-and-grape-varieties', 'Terroir and grape varieties', CR6)
+CR_CHK = S5(CRU6 + 'which-wine-bresse-chicken-revelation-white-cotes-du-rhone-wines', 'Which wine with Bresse chicken', CR6)
+CR_RAC = S5(CRU6 + 'tasting/which-wine-pair-raclette-cotes-du-rhone-wines-will-melt-your-heart', 'Which wine with raclette', CR6)
+CR_SAL = S5(CRU6 + 'which-wine-accompany-smoked-salmon-cotes-du-rhone-guide', 'Which wine with smoked salmon', CR6)
+
+C['fr-cotes-du-rhone'] = {
+    'checked': '2026-12-22',
+    'wine': 'Côtes du Rhône', 'colour': 'red, with some white and rosé', 'grape': 'Grenache, Syrah, Mourvèdre',
+    'say': [{'text': 'Côtes du Rhône', 'ipa': '[kot dy ʁon] (French)', 'easy': 'koht doo ROHN', 'src': [WP6('C%C3%B4tes_du_Rh%C3%B4ne_AOC', 'Côtes du Rhône AOC')]}],
+    'taste': {'text': 'Red: fresh and fruity, or fruity and spicy with more structure. White: lively citrus and white flowers, or rounder with yellow and exotic fruit. Rosé: fresh, fruity, floral and lightly spicy.', 'src': [CR_CDC6]},
+    'style': {'text': 'Mostly red blends led by Grenache. The soil shapes them: sand gives light, fruity wine, limestone elegant wine, and pebbles smooth, ripe, spicy wine.', 'src': [CR_CDC6, CR_TERR]},
+    'grapes': {'text': 'Red: Grenache, Syrah and Mourvèdre make up at least 60 %; south of Montélimar, wines are blends that always include Grenache. White: Bourboulenc, Clairette, Grenache Blanc, Marsanne, Roussanne and Viognier.', 'src': [CR_CDC6]},
+    'area': {'text': 'Along the Rhône from Vienne to Avignon, on both banks: about 30,000 ha in 176 communes. The south is hot and dry, the north milder. The Mistral wind blows 120 days a year and keeps the sky clear.', 'src': [CR_CDC6, CR_IR6]},
+    'temp': {'text': 'Red: 14–17 °C. White and rosé: 10–13 °C.', 'src': [CR_TEMP]},
+    'glass': RED_GLASS,
+    'decant': RED_DECANT,
+    'age': NA('Not available: no checked source gives a keeping time for plain Côtes du Rhône.'),
+    'food': {'text': 'Fruity reds: raclette and cold meats. Whites: roast chicken, raclette, smoked salmon or foie gras.', 'src': [CR_RAC, CR_CHK, CR_SAL]},
+    'foods': ['poultry', 'pork', 'seafood', 'cheese'],
+    'try': [{'id': 'fr-cotes-du-rhone-villages', 'why': 'The next step up, with stricter rules'}, {'id': 'fr-vacqueyras', 'why': 'A southern Rhône cru led by Grenache'}, {'id': 'fr-chateauneuf-du-pape', 'why': 'The famous southern cru, also led by Grenache'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: Côtes du Rhône has no official classification of its estates. Any names under “Producers to know” are unranked.'},
+}
+
+FVN6 = 'Fédération des Vins de Nantes (muscadet.fr)'
+IL6 = 'InterLoire (vinsdeloire.fr)'
+MU_CDC6 = BO6('e435f8dc-85b9-4172-ac00-637750581682', 'Muscadet (arrêté of 26 November 2025)')
+MU_SM6 = BO6('55d03fa0-d4a5-4687-81e0-55c6353e73e2', 'Muscadet Sèvre et Maine (arrêté of 26 November 2025)')
+MU_FOOD = S5('https://www.muscadet.fr/a-table/inspirations/', 'À table: inspirations', FVN6)
+MU_TEMP = S5('https://www.vinsdeloire.fr/en/loire-valley-wine-styles/dry-white-wine-fresh-elegant', 'Dry white wine, fresh and elegant', IL6)
+MU_IL = S5('https://www.vinsdeloire.fr/en/loire-wines/muscadet', 'Muscadet', IL6)
+
+C['fr-muscadet'] = {
+    'checked': '2026-12-22',
+    'wine': 'Muscadet', 'colour': 'white', 'grape': 'Melon de Bourgogne',
+    'say': [{'text': 'Muscadet', 'ipa': '/ˌmʌskəˈdeɪ/; French [myskadɛ]', 'easy': 'mus-kuh-DAY', 'src': [WP6('Muscadet', 'Muscadet')]}],
+    'taste': {'text': 'Light, dry and very fresh, with delicate white fruit and flowers and a gentle touch of bitterness.', 'src': [MU_CDC6, MU_IL]},
+    'style': {'text': 'Fruity white for drinking young. It is taken off its lees (the spent yeast) early, to keep it bright and simple.', 'src': [MU_CDC6, MU_FOOD]},
+    'grapes': {'text': 'Melon de Bourgogne. Growers may also have up to 10 % Chardonnay in the vineyard.', 'src': [MU_CDC6]},
+    'levels': {'text': 'Plain Muscadet is the regional wine. Muscadet Sèvre et Maine, Coteaux de la Loire and Côtes de Grandlieu come from smaller areas and may be labelled “sur lie”: aged on their lees until at least 1 March, which makes them richer.', 'src': [MU_CDC6, MU_SM6, MU_FOOD]},
+    'area': {'text': 'Slopes south and east of Nantes, near the Atlantic: a little over 6,300 ha with about 440 growers in 2023. Winters are very mild, summers cool, and the soils stony and quick to drain.', 'src': [MU_CDC6]},
+    'temp': {'text': '10–12 °C.', 'src': [MU_TEMP]},
+    'glass': WHITE_GLASS,
+    'decant': NA('Not available: no checked source advises decanting Muscadet.'),
+    'age': {'text': 'Made to be enjoyed young, while it is fresh and fruity.', 'src': [MU_FOOD]},
+    'food': {'text': 'An easy aperitif, simple starters and everyday dishes. Muscadet wines also suit seafood and fish: mussels, fish and chips, or prawns with avocado and grapefruit.', 'src': [MU_FOOD]},
+    'foods': ['seafood'],
+    'try': [{'id': 'fr-muscadet-sevre-et-maine', 'why': 'The same grape from a smaller area, often aged on its lees'}, {'id': 'fr-muscadet-cotes-de-grandlieu', 'why': 'The same grape, grown around the lake of Grandlieu'}, {'id': 'fr-gros-plant-du-pays-nantais', 'why': 'The other fresh, dry white of Nantes, very good with raw shellfish'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: Muscadet has no official classification of its estates. Any names under “Producers to know” are unranked.'},
+}
+
 FOOD_TAGS = {'meat': 'Red meat and grills', 'poultry': 'Poultry and veal', 'pork': 'Pork and charcuterie', 'seafood': 'Fish and seafood',
              'pasta': 'Pasta and pizza', 'veg': 'Salads and vegetables', 'cheese': 'Cheese'}
 

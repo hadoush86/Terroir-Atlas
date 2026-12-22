@@ -607,6 +607,67 @@ G.update({
     },
 })
 
+FVN6 = 'Fédération des Vins de Nantes (muscadet.fr)'
+BO6 = lambda uid, title: S5(f'https://info.agriculture.gouv.fr/boagri/document_administratif-{uid}/telechargement', f'Cahier des charges: {title}', 'INAO / Ministère de l’Agriculture (Bulletin officiel)')
+MU_CDC6 = BO6('e435f8dc-85b9-4172-ac00-637750581682', 'Muscadet (arrêté of 26 November 2025)')
+MU_FOOD = S5('https://www.muscadet.fr/a-table/inspirations/', 'À table: inspirations', FVN6)
+MU_TEMP = S5('https://www.vinsdeloire.fr/en/loire-valley-wine-styles/dry-white-wine-fresh-elegant', 'Dry white wine, fresh and elegant', 'InterLoire (vinsdeloire.fr)')
+IR_MUS = S5('https://www.vins-rhone.com/en/muscat-blanc-petits-grains-grape-variety', 'Muscat blanc à petits grains', IR6)
+IR_BDV = S5('https://www.vins-rhone.com/en/aoc-vin-doux-naturel-muscat-de-beaumes-de-venise', 'Vin Doux Naturel AOC Muscat de Beaumes-de-Venise', IR6)
+IR_DIE = S5('https://www.vins-rhone.com/en/aoc-clairette-de-die', 'AOC Clairette de Die', IR6)
+IR_CIN = S5('https://www.vins-rhone.com/en/cinsault-or-cinsaut-grape-variety', 'Cinsault or Cinsaut', IR6)
+IR_TAV = S5('https://www.vins-rhone.com/en/cotes-du-rhone-cru-aoc-tavel', 'Côtes du Rhône Cru AOC Tavel', IR6)
+AL_MU = S5(AG + 'fresh-and-dry/muscat-dalsace/', 'Muscat d’Alsace', CIVA6)
+LA_MIR = S5('https://www.languedoc-wines.com/en/appellations/pdo-muscat-de-mireval/', 'PDO Muscat de Mireval', 'Vins du Languedoc (languedoc-wines.com)')
+PV_GR = S5('https://www.vinsdeprovence.com/en/le-vignoble/presentation-generale-64804f9668e62', 'The vineyard: grape varieties', 'Conseil Interprofessionnel des Vins de Provence (CIVP)')
+CR_TEMP = S5('https://www.cotesdurhone.com/en/tasting/taste-wines-chilled', 'Serving temperatures', 'Syndicat Général des Vignerons des Côtes du Rhône (cotesdurhone.com)')
+
+G.update({
+    'melon': {
+        'also_called': 'Melon de Bourgogne; Muscadet, after the wine',
+        'grown_in': 'The Nantes area at the mouth of the Loire, France',
+        'say': {'text': 'Melon de Bourgogne', 'ipa': '[məlɔ̃ də buʁɡɔɲ] (French)', 'easy': 'muh-LOHN duh boor-GON-yuh', 'src': [WP5('Melon_de_Bourgogne', 'Melon de Bourgogne')]},
+        'taste': {'text': 'As made in Muscadet: light, dry and very fresh, with delicate white fruit and flowers. Wines kept longer on their lees (the spent yeast) are richer, with citrus too.', 'src': [MU_CDC6, MU_FOOD]},
+        'serving': {'text': 'As for dry Loire whites: 10–12 °C.', 'src': [MU_TEMP]},
+        'food': {'text': 'Seafood and fish, raw or cooked: mussels, prawns, salmon pasta, or fish and chips. Also cold chicken, vegetarian starters and grilled vegetables.', 'src': [MU_FOOD]},
+        'history': {'text': 'It came from Burgundy, as its name says. The first written records of it around Nantes, under the name Muscadet, date from the mid-17th century. The terrible winter of 1709 destroyed most of the vines there. Melon stands frost better, so growers replanted with it.', 'src': [CDC6(3682, 'Muscadet')]},
+        'about': {'text': 'A white grape, a cross of Gouais Blanc (Heunisch Weiss) and Pinot. The Nantes growers have favoured it on their best slopes for more than three centuries.', 'src': [VIVC5(7615, 'MELON'), MU_CDC6]},
+        'try': [
+            {'id': 'fr-muscadet', 'why': 'Fresh, simple and made to drink young', 'src': [MU_FOOD]},
+            {'id': 'fr-muscadet-sevre-et-maine', 'why': 'Richer, aged on its lees', 'src': [MU_FOOD]},
+        ],
+    },
+    'muscat-a-petits-grains-blancs': {
+        'also_called': 'Moscato Bianco in Italy',
+        'grown_in': 'The Rhône, Languedoc and Alsace in France; also Piedmont in Italy',
+        'say': {'text': 'Muscat Blanc à Petits Grains', 'ipa': '[myska blɑ̃ a pəti ɡʁɛ̃] (French)', 'easy': 'moos-KAH blahn ah puh-tee GRAN', 'src': [WP5('Muscat_Blanc_%C3%A0_Petits_Grains', 'Muscat Blanc à Petits Grains')]},
+        'taste': {'text': 'Intensely scented: orange, flowers, raisin and barley sugar in the sweet wines. Dry Muscat from Alsace tastes of fresh grapes.', 'src': [IR_MUS, AL_MU]},
+        'serving': {'text': 'As in Alsace, for dry Muscat: 8–10 °C, in a long-stemmed tulip glass.', 'src': [AL_BR]},
+        'food': {'text': 'Dry Muscat: aperitifs, asparagus or grilled fish. Sweet, fortified Muscat: a fine cheese board.', 'src': [AL_MU, LA_MIR]},
+        'history': {'text': 'Probably Greek in origin. In Beaumes-de-Venise the vine is said to go back to Greek settlers; in the 1st century the Roman writer Pliny praised its lively, fruity wine and called it the “vine of the bees”. It has grown in Alsace since the early 16th century.', 'src': [IR_MUS, IR_BDV, AL_MU]},
+        'about': {'text': 'One of more than 200 Muscat varieties, named for their musky scent. Its high sugar suits fortified wines such as Muscat de Beaumes-de-Venise and sweet sparkling Clairette de Die. It wakes early in spring, so frost is a risk. It mutates easily, and red-berried forms exist.', 'src': [IR_MUS, IR_DIE]},
+        'try': [
+            {'id': 'fr-muscat-de-beaumes-de-venise', 'why': 'Sweet and fortified, only from this Muscat', 'src': [IR_BDV]},
+            {'id': 'fr-clairette-de-die', 'why': 'Sweet and sparkling; at least 75 % Muscat in the traditional style', 'src': [IR_DIE]},
+            {'id': 'fr-alsace', 'why': 'Dry Muscat that tastes of fresh grapes', 'src': [AL_MU]},
+        ],
+    },
+    'cinsaut': {
+        'also_called': 'Cinsault',
+        'grown_in': 'Southern France, above all the Rhône valley and Provence',
+        'say': {'text': 'Cinsaut', 'ipa': '/ˈsænsoʊ/; French [sɛ̃so]', 'easy': 'SAN-soh', 'src': [WP5('Cinsaut', 'Cinsaut')]},
+        'taste': {'text': 'Supple and fruity reds of medium colour, with soft tannins and moderate acidity. Rosés are fresh, delicate and fragrant.', 'src': [IR_CIN, PV_GR]},
+        'serving': {'text': 'As in the Côtes du Rhône: rosé 10–13 °C, red 14–17 °C.', 'src': [CR_TEMP]},
+        'food': {'na': 'the wine bodies’ pages on this grape suggest no dishes for it.', 'src': [IR_CIN, PV_GR]},
+        'history': {'text': 'It comes from the south of France, where it was long also eaten as a table grape. Today it is one of the five most planted grapes in the Rhône valley, and widely used for rosé in Provence.', 'src': [IR_CIN, PV_GR]},
+        'about': {'text': 'A black grape that needs heat and stands up to drought and wind. It is mostly blended: it brings fresh, delicate fruit and softens the power of other grapes.', 'src': [IR_CIN, PV_GR]},
+        'try': [
+            {'id': 'fr-tavel', 'why': 'Full-bodied Rhône rosé: Grenache with Cinsaut and others', 'src': [IR_TAV]},
+            {'id': 'fr-cotes-de-provence', 'why': 'Pale Provence rosé, where Cinsaut is widely used', 'src': [PV_GR]},
+        ],
+    },
+})
+
 
 if __name__ == '__main__':
     PRICE_KEY = re.compile(r'price|cost|budget|prix|preis|precio|prezzo', re.I)

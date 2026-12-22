@@ -17,31 +17,38 @@
    "unit": "year",
    "sources": [
     {
-     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3682",
-     "title": "Cahier des charges (PDO-FR-A0497, eAmbrosia attachment 3682)",
-     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
-     "accessed": "2026-12-11",
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-e435f8dc-85b9-4172-ac00-637750581682/telechargement",
+     "title": "Cahier des charges: Muscadet (arrêté of 26 November 2025)",
+     "publisher": "INAO / Ministère de l'Agriculture (Bulletin officiel)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.muscadet.fr/le-lien-au-terroir/",
+     "title": "AOC, le lien au terroir",
+     "publisher": "Fédération des Vins de Nantes",
+     "accessed": "2026-12-22",
      "tier": "official"
     }
    ],
-   "note": "AOC initially recognised by decree of 23 septembre 1937 (cahier des charges, chapter I)"
+   "note": "AOC recognised by the decree of 23 September 1937."
   },
-  "governing_body": null,
+  "governing_body": "Fédération des Vins de Nantes",
   "eu_protection_date": "1973-09-18",
   "status_note": "INAO categories: Vin primeur, Vin sur lie, Vin tranquille",
   "spec_version": {
-   "text": "Cahier des charges homologated by decree n° 2011-1569 of 16 novembre 2011",
-   "year": 2011,
+   "text": "Cahier des charges approved by the arrêté of 26 November 2025 (JORF 3 December 2025)",
+   "year": 2025,
    "sources": [
     {
-     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3682",
-     "title": "Cahier des charges (PDO-FR-A0497, eAmbrosia attachment 3682)",
-     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
-     "accessed": "2026-12-11",
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-e435f8dc-85b9-4172-ac00-637750581682/telechargement",
+     "title": "Cahier des charges: Muscadet (arrêté of 26 November 2025)",
+     "publisher": "INAO / Ministère de l'Agriculture (Bulletin officiel)",
+     "accessed": "2026-12-22",
      "tier": "official"
     }
    ],
-   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+   "note": "Later amendments may exist."
   }
  },
  "identity_sources": [
@@ -129,16 +136,25 @@
   ],
   "rules": {
    "max_yield_hl_ha": 83.0,
-   "min_planting_density_vines_ha": 5000.0,
    "irrigation": "prohibited",
-   "irrigation_rule": "prohibited",
-   "irrigation_source": {
-    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3682",
-    "title": "Cahier des charges (PDO-FR-A0497, eAmbrosia attachment 3682)",
-    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
-    "accessed": "2026-12-12",
-    "tier": "official"
-   }
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "all wines",
+     "base_hl_ha": 70.0,
+     "ceiling_hl_ha": 83.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-e435f8dc-85b9-4172-ac00-637750581682/telechargement",
+    "title": "Cahier des charges: Muscadet (arrêté of 26 November 2025)",
+    "publisher": "INAO / Ministère de l'Agriculture (Bulletin officiel)",
+    "accessed": "2026-12-22",
+    "tier": "official",
+    "note": "Version of 2025; later amendments may change these figures."
+   },
+   "note": "The wine must be separated from its fine lees by 15 December of the year after the harvest.",
+   "min_planting_density_vines_ha": 5000.0
   },
   "sources": [
    {
@@ -153,11 +169,11 @@
  },
  "official_texts": {
   "wine": {
-   "text": "Analytical characteristics The wines are white, dry and quiet. The wines have: -a minimum natural alcoholic strength by volume of 9.5%; -a maximum content of fermentable sugars (glucose and fructose) of 5 grams per litre; -a maximum volatile acidity content of 10 milliequivalents per litre; -a maximum total alcoholic strength by volume after enrichment of 12 %; -a total acidity content between 61 and 112 milliequivalents per litre for wines with a fermentable sugar content (glucose and fructose) between 3 grams per litre and 5 grams per litre. The total sulphur dioxide content of the wines and the total acidity content of the wines having a fermentable sugar content (glucose and fructose) of less than 3 grams per litre, and the total actual alcoholic strength of the wines shall comply with the thresholds laid down by Community legislation. Organoleptic characteristics The wines are white, dry and quiet. They have delicate aromas, most often in a fruity or floral series, and a taste balance dominated globally by freshness.",
+   "text": "Muscadet is a still, dry white wine.\n\nAnalysis: natural alcohol at least 9.5% vol; total alcohol after enrichment at most 12% vol. Fermentable sugar (glucose and fructose) is at most 5 g/L, and volatile acidity at most 10 milliequivalents per litre. Wines with 3 to 5 g/L of sugar must have a total acidity between 61 and 112 milliequivalents per litre.\n\nThe wines have delicate aromas, mostly fruity or floral, and freshness leads the balance on the palate.",
    "original": "Caractéristiques analytiques Les vins sont blancs, secs et tranquilles. Les vins présentent : -un titre alcoométrique volumique naturel minimum de 9,5 % ; -une teneur maximale en sucres fermentescibles (glucose et fructose) de 5 grammes par litre ; -une teneur maximale en acidité volatile de 10 milliéquivalents par litre ; -un titre alcoométrique volumique total maximal, après enrichissement, de 12 % ; -une teneur en acidité totale comprise entre 61 et 112 milliéquivalents par litre pour les vins présentant une teneur en sucres fermentescibles (glucose et fructose) comprise entre 3 grammes par litre et 5 grammes par litre. La teneur en anhydride sulfureux total des vins et la teneur en acidité totale des vins présentant une teneur en sucres fermentescibles (glucose et fructose) inférieure à 3 grammes par litre, et le titre alcoométrique total acquis des vins respectent les seuils fixés par la réglementation communautaire. Caractéristiques organoleptiques Les vins sont blancs, secs et tranquilles. Ils présentent des arômes délicats, le plus souvent dans une série fruitée ou florale, et un équilibre gustatif dominé globalement par la fraîcheur.",
    "lang": "fr",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -165,16 +181,16 @@
      "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
      "accessed": "2026-12-12",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0497_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0497_sd0.txt. Translated for this atlas from the official French text; the original is shown alongside."
     }
    ]
   },
   "link": {
-   "text": "Detailed information on the geographical area: Description of the natural factors contributing to the link The geographical area presents a landscape shaped by the alternation of vines on the hillsides and butts and groves meadows in the valleys, emphasized in the most beautiful sites by the presence of old mills or \"sands\" (houses of resort built in the XVIII century by the aristocracy or the bourgeoisie on the outskirts of Nantes). The vines are located mainly on the slopes formed by the Loire, the Sèvre and Maine, the marsh of Goulaine, Lake Grandlieu and their tributaries, to the south and east of the city of Nantes. Close to the coast of the Atlantic Ocean, the geographical area is linked both to Brittany by its history and to the Loire Valley by its geographical location and covers 81 communes in the departments of Loire-Atlantique, Maine-et-Loire and Vendée. The geographical area benefits from an oceanic climate characterised by the small annual variation in temperatures, due to the proximity of large bodies of water (ocean, Loire estuary, Lake Grandlieu, Goulaine marsh). Winter temperatures are particularly mild and summers remain cool, with ventilation provided by sea breezes. Precipitation is slightly deficit during the growing season of the vine, resulting in significant sunlight for this latitude, although the great tides of autumn sometimes accompany heavy showers. The geographical area has a complex geology. In the Precambrian and Primary era, orogenesis led to the placement of plutonic rocks (granites, gabbros) and metamorphic rocks (gnesis, micaschists, eclogites, amphibolites). This base is locally covered by tertiary sediments (clays, pebbles sands). Wind silts deposited in the region at the Quaternary era have generally been removed by erosion. Despite this geological diversity, the soils that develop on these formations are usually healthy brown, sandy and rich in pebbles. Translating uses, the parcel area for grape harvest strictly limits the hillsides that have open landscapes, essentially or traditionally planted with vines, and plots with filtering soils, with good warming ability, limited water retention capacity and moderate chemical fertility. ...",
+   "text": "Vines on slopes and mounds alternate with hedged meadows in the valleys. The finest spots are marked by old windmills or folies nantaises, country houses built around Nantes by nobles and merchants in the 18th century. The vineyards lie mainly on slopes shaped by the Loire, the Sèvre and the Maine, the Goulaine marsh, the lake of Grandlieu and their streams, south and east of Nantes.\n\nClose to the Atlantic, the area belongs to Brittany by its history and to the Loire valley by its geography. It covers 81 communes of the Loire-Atlantique, Maine-et-Loire and Vendée.\n\nThe climate is oceanic. Temperatures vary little through the year, thanks to the ocean, the Loire estuary, the lake and the marsh. Winters are very mild and summers stay cool, with sea breezes. Rain is slightly short while the vines grow, so there is plenty of sun for this latitude, though the great autumn tides sometimes bring heavy showers.\n\nThe geology is complex: ancient granite and gabbro, and rocks changed by heat and pressure, such as gneiss, mica schist, eclogite and amphibolite, covered in places by clay and pebbly sand. Even so, the soils are mostly healthy brown ones, sandy and rich in stones.\n\nOnly slopes in open landscapes, planted mainly or traditionally with vines, are included, on soils that drain well, warm up easily, hold little water and are only moderately fertile.",
    "original": "Informations détaillées sur la zone géographique: Description des facteurs naturels contribuant au lien La zone géographique présente un paysage façonné par l’alternance de vignes sur les coteaux et les buttes et de prairies bocagères dans les vallées, souligné dans les plus beaux sites par la présence d’anciens moulins ou de « folies ème nantaises » (maisons de villégiature construites au XVIII siècle par l'aristocratie ou la bourgeoisie en périphérie de Nantes). Les parcelles de vigne sont implantées essentiellement sur les versants formés par la Loire, la Sèvre et la Maine, le marais de Goulaine, le lac de Grandlieu et leurs affluents, au sud et à l’est de la ville de Nantes. Proche des côtes de l’océan Atlantique, la zone géographique se rattache à la fois à la Bretagne par son histoire et au Val de Loire par sa situation géographique et s’étend sur 81 communes des départements de la Loire-Atlantique, de Maine-et-Loire et de la Vendée. La zone géographique bénéficie d’un climat océanique caractérisé par la faible variation annuelle des températures, du fait de la proximité d’importantes masses d’eau (océan, estuaire de la Loire, lac de Grandlieu, marais de Goulaine). Les températures hivernales sont particulièrement douces et les étés restent frais, avec une ventilation assurée par les brises maritimes. Les précipitations sont légèrement déficitaires pendant la période de végétation de la vigne, d’où un ensoleillement important pour cette latitude, quoique les grandes marées de l’automne s’accompagnent parfois de fortes averses. La zone géographique présente une géologie complexe. Au Précambrien et à l’ère Primaire, des orogénèses ont conduit à la mise en place de roches plutoniques (granites, gabbros) et de roches métamorphiques (gneiss, micaschistes, éclogites, amphibolites). Ce socle est recouvert localement par des sédiments tertiaires (argiles, sables à galets). Les limons éoliens qui se sont déposés sur la région à l’ère Quaternaire ont généralement été décapés par l’érosion. Malgré cette diversité géologique, les sols qui se développent sur ces formations sont le plus souvent bruns sains, sableux et riches en cailloux. Traduisant les usages, l’aire parcellaire pour la récolte des raisins délimite strictement les coteaux qui présentent des paysages ouverts, essentiellement ou traditionnellement plantés en vigne, et les parcelles présentant des sols filtrants, dotés d’une bonne aptitude au réchauffement, d’une capacité de rétention en eau limitée et d’une fertilité chimique modérée. …",
    "lang": "fr",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -182,9 +198,46 @@
      "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
      "accessed": "2026-12-12",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0497_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0497_sd0.txt. Translated for this atlas from the official French text; the original is shown alongside."
     }
    ]
   }
+ },
+ "history": {
+  "text": "Wine has been made here since the first centuries of our era. Nantes, a sea port at the mouth of the Loire, shipped it to the British Isles and northern Europe, and Dutch merchants pushed growers towards white wine and brandy. The Melon grape came from Burgundy; the first written records of it under the name Muscadet date from the mid-17th century. The terrible winter of 1709 destroyed most of the vines. Melon, which stands frost better, was then planted on the best sites. War in 1793 and phylloxera from 1884 slowed its rise but did not stop it.",
+  "key_dates": [
+   {
+    "year": 1709,
+    "event": "A harsh winter destroys most of the vineyard; Melon takes over"
+   },
+   {
+    "year": 1884,
+    "event": "Phylloxera arrives"
+   },
+   {
+    "year": 1936,
+    "event": "AOC Muscadet Sèvre et Maine and Muscadet Coteaux de la Loire"
+   },
+   {
+    "year": 1937,
+    "event": "AOC Muscadet"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3682",
+    "title": "Cahier des charges: Muscadet",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.muscadet.fr/le-lien-au-terroir/",
+    "title": "AOC, le lien au terroir",
+    "publisher": "Fédération des Vins de Nantes",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }
