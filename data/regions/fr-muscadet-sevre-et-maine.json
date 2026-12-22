@@ -21,31 +21,31 @@
    "unit": "year",
    "sources": [
     {
-     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3561",
-     "title": "Cahier des charges (PDO-FR-A0494, eAmbrosia attachment 3561)",
-     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
-     "accessed": "2026-12-11",
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-55d03fa0-d4a5-4687-81e0-55c6353e73e2/telechargement",
+     "title": "Cahier des charges: Muscadet Sèvre et Maine (arrêté of 26 November 2025)",
+     "publisher": "INAO / Ministère de l'Agriculture (Bulletin officiel)",
+     "accessed": "2026-12-22",
      "tier": "official"
     }
    ],
-   "note": "AOC initially recognised by decree of 14 novembre 1936 (cahier des charges, chapter I)"
+   "note": "AOC recognised by the decree of 14 November 1936."
   },
-  "governing_body": null,
+  "governing_body": "Fédération des Vins de Nantes",
   "eu_protection_date": "1973-09-18",
   "status_note": "INAO categories: Vin sur lie, Vin tranquille",
   "spec_version": {
-   "text": "Cahier des charges homologated by decree n° 2011-1495 of 9 novembre 2011",
-   "year": 2011,
+   "text": "Cahier des charges approved by the arrêté of 26 November 2025 (JORF 29 November 2025)",
+   "year": 2025,
    "sources": [
     {
-     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3561",
-     "title": "Cahier des charges (PDO-FR-A0494, eAmbrosia attachment 3561)",
-     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
-     "accessed": "2026-12-11",
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-55d03fa0-d4a5-4687-81e0-55c6353e73e2/telechargement",
+     "title": "Cahier des charges: Muscadet Sèvre et Maine (arrêté of 26 November 2025)",
+     "publisher": "INAO / Ministère de l'Agriculture (Bulletin officiel)",
+     "accessed": "2026-12-22",
      "tier": "official"
     }
    ],
-   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+   "note": "Later amendments may exist."
   }
  },
  "identity_sources": [
@@ -131,16 +131,31 @@
   ],
   "rules": {
    "max_yield_hl_ha": 66.0,
-   "min_planting_density_vines_ha": 6500.0,
    "irrigation": "prohibited",
-   "irrigation_rule": "prohibited",
-   "irrigation_source": {
-    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3561",
-    "title": "Cahier des charges (PDO-FR-A0494, eAmbrosia attachment 3561)",
-    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
-    "accessed": "2026-12-12",
-    "tier": "official"
-   }
+   "yields": [
+    {
+     "wine": "",
+     "wine_en": "Muscadet Sèvre et Maine, with or without “sur lie”",
+     "base_hl_ha": 55.0,
+     "ceiling_hl_ha": 66.0
+    },
+    {
+     "wine": "",
+     "wine_en": "the seven complementary geographical names",
+     "base_hl_ha": 45.0,
+     "ceiling_hl_ha": 50.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-55d03fa0-d4a5-4687-81e0-55c6353e73e2/telechargement",
+    "title": "Cahier des charges: Muscadet Sèvre et Maine (arrêté of 26 November 2025)",
+    "publisher": "INAO / Ministère de l'Agriculture (Bulletin officiel)",
+    "accessed": "2026-12-22",
+    "tier": "official",
+    "note": "Version of 2025; later amendments may change these figures."
+   },
+   "note": "All the wines stay on their fine lees until at least 1 March after the harvest. “Sur lie” wines spend no more than one summer in tank or barrel and are bottled between 1 March after the harvest and 30 June of the second year after it. Wines from Château-Thébaud, Clisson, Gorges, Goulaine, Monnières–Saint-Fiacre, Mouzillon–Tillières and Le Pallet stay on their lees until at least 1 October of the second year after the harvest, are bottled at the winery where they were made, and are sold from the 60th day after bottling.",
+   "min_planting_density_vines_ha": 5000.0
   },
   "sources": [
    {
@@ -155,38 +170,72 @@
  },
  "official_texts": {
   "wine": {
-   "text": "Analytical characteristics The wines are white, dry and quiet. The wines have: -a minimum natural alcoholic strength by volume of 10%; -a maximum content of fermentable sugars (glucose and fructose) of 3 grams per litre; -a maximum volatile acidity content of 10 milliequivalents per litre; -a maximum total alcoholic strength by volume after enrichment of 12%. The total acidity, total sulphur dioxide content of the wines and the actual total alcoholic strength shall comply with the thresholds laid down by Community legislation. Organoleptic characteristics The wines are white, dry and quiet. They have a subtle taste balance, between roundness and freshness, and develop a complex bouquet of aromas with predominantly fruity or floral. Long-term rearing sometimes gives them a good capacity for aging. They are carefully packed in bottles to preserve and amplify the expression of their aromatic richness.",
-   "original": "Caractéristiques analytiques Les vins sont blancs, secs et tranquilles. Les vins présentent : -un titre alcoométrique volumique naturel minimum de 10 % ; -une teneur maximale en sucres fermentescibles (glucose et fructose) de 3 grammes par litre ; -une teneur maximale en acidité volatile de 10 milliéquivalents par litre ; -un titre alcoométrique volumique total maximal, après enrichissement, de 12 %. Les teneurs en acidité totale, en anhydride sulfureux total des vins et le titre alcoométrique total acquis respectent les seuils fixés par la réglementation communautaire. Caractéristiques organoleptiques Les vins sont blancs, secs et tranquilles. Ils présentent un équilibre gustatif subtil, entre rondeur et fraîcheur, et développent un bouquet complexe d’arômes à dominante fruitée ou florale. Un élevage prolongé leur confère parfois une bonne aptitude au vieillissement. Ils sont conditionnés soigneusement en bouteilles pour préserver et amplifier l’expression de leur richesse aromatique.",
+   "text": "Muscadet Sèvre et Maine is a still, dry white wine. Its balance is subtle, between roundness and freshness, with a complex bouquet that is mostly fruity or floral. It is bottled with care, to keep and bring out its aromas.\n\nWines labelled “sur lie” (aged on their lees) are usually rounder on the palate, with a more complex nose. They can have a slight prickle, from carbon dioxide left over from fermentation.\n\nLong ageing on the lees sometimes gives wines that keep well, such as those carrying one of the seven named-area labels.\n\nAnalysis: fermentable sugar (glucose and fructose) is at most 3 g/L, and total alcohol after enrichment at most 12% vol.",
+   "original": "Les vins de l’appellation d’origine contrôlée « Muscadet Sèvre et Maine » sont blancs, secs et tranquilles. Ils présentent un équilibre gustatif subtil, entre rondeur et fraîcheur, et développent un bouquet complexe d’arômes à dominante fruitée ou florale. Ils sont conditionnés soigneusement en bouteilles pour préserver et amplifier l’expression de leur richesse aromatique.\n\nLes vins bénéficiant de la mention « sur lie » présentent généralement un équilibre en bouche orienté davantage vers la rondeur, un bouquet olfactif plus complexe et ils peuvent présenter un léger perlant dû au gaz carbonique résiduel formé lors de la fermentation alcoolique. […]\n\nUn élevage prolongé confère parfois aux vins une bonne aptitude au vieillissement, comme pour les vins bénéficiant d’une dénomination géographique complémentaire […]\n\nLes vins présentent, après fermentation, une teneur maximale en sucres fermentescibles (glucose et fructose) de 3 grammes par litre. […] Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 12 %.",
    "lang": "fr",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
-     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-     "title": "eAmbrosia single document PDO-FR-A0494",
-     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
-     "accessed": "2026-12-12",
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-55d03fa0-d4a5-4687-81e0-55c6353e73e2/telechargement",
+     "title": "Cahier des charges: Muscadet Sèvre et Maine (arrêté of 26 November 2025)",
+     "publisher": "INAO / Ministère de l'Agriculture (Bulletin officiel)",
+     "accessed": "2026-12-22",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0494_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+     "note": "Published in the Bulletin officiel on 11 December 2025. Translated for this atlas from the official French text; the original is shown alongside."
     }
    ]
   },
   "link": {
-   "text": "Detailed information on the geographical area: Description of the natural factors contributing to the link The vineyard of the controlled appellation of origin \"Muscadet Sèvre et Maine\" is characterized by a tormented relief linked to a particularly dense hydrographic network. East of the city of Nantes, on the slopes overlooking the Loire and the marsh of Goulaine, or more south on the slopes of the Sèvre, Maine and their tributaries, the vine plots occupy the hillsides and model the landscapes. This territory constitutes the central part of the geographical area of the controlled designation of origin \"Muscadet\" and extends over 23 communes in the Loire-Atlantique and Maine-et-Loire departments. Strongly influenced by the proximity of the Atlantic Ocean, however, the climate of the geographical area has some nuances. Thus, winter temperatures, generally very mild, are significantly colder towards the southeast where are located the complementary geographical names \"Gorges\" and \"Clisson\", more distant from the Loire and the Marais de Goulaine. Summers generally remain cool due to ocean breezes, with low rainfall and high sunshine. The geological structure of the geographical area shows a wide variety of rocks set up at the Primaire era: -Micaschists dominate to the north, associated on the edges of the Goulaine marsh with gneisses interspersed with green rock sills; -In the east, there is a large mass of gabbros, which forms the geological frame of the complementary geographical name \"Gorges\" and extends along the river Sanguèze; -the western part of the geographical area is based on a substrate composed mainly of d-orthogneiss, as well as a granodiorite; -the complementary geographical name \"Le Pallet\" is located in an area where the rocks are minimally altered and strongly cracked; -on the south, a fault isolates a large grain granite massif characteristic of the geographical area of the complementary geographical name \"Clisson\". More or less pebbly-rich sandy-clay sediments cover the primary basement locally. Despite their diversity, these formations are most often responsible for filtering brown, sandy and stony soils, sometimes enriched with clays on basements composed of gabbros. ...",
-   "original": "Informations détaillées sur la zone géographique: Description des facteurs naturels contribuant au lien Le vignoble de l’appellation d’origine contrôlée « Muscadet Sèvre et Maine » est caractérisé par un relief tourmenté lié à un réseau hydrographique particulièrement dense. A l’est de la ville de Nantes, sur les pentes qui surplombent la Loire et le marais de Goulaine, ou plus au sud sur les versants de la Sèvre, de la Maine et de leurs affluents, les parcelles de vigne occupent les coteaux et modèlent les paysages. Ce territoire constitue la partie centrale de la zone géographique de l’appellation d’origine contrôlée « Muscadet » et s’étend sur 23 communes des départements de la Loire-Atlantique et de Maine-et-Loire. Fortement influencé par la proximité de l’océan Atlantique, le climat de la zone géographique présente cependant quelques nuances. Ainsi, les températures hivernales, généralement très douces, sont sensiblement plus froides vers le sud-est où sont localisées les dénominations géographiques complémentaires « Gorges » et « Clisson », plus éloignées de la Loire et du Marais de Goulaine. Les étés restent généralement frais sous l’effet des brises océaniques, avec des précipitations déficitaires et un ensoleillement important. La structure géologique de la zone géographique montre une grande diversité de roches mises en place à l’ère Primaire : -les micaschistes dominent au nord, associés sur les pourtours du marais de Goulaine à des gneiss entrecoupés de filons de roches vertes ; -à l’est, se trouve un important massif de gabbros, qui constitue l’ossature géologique de la dénomination géographique complémentaire « Gorges » et se déploie le long de la rivière Sanguèze ; -la partie occidentale de la zone géographique repose sur un substratum composé surtout d’orthogneiss, ainsi que d’une granodiorite ; -la dénomination géographique complémentaire « Le Pallet » est située dans un secteur où les roches sont peu altérées et fortement fissurées ; -au sud, une faille isole un massif de granite à gros grains caractéristique de la zone géographique de la dénomination géographique complémentaire « Clisson ». Des sédiments sablo-argileux plus ou moins riches en galets recouvrent localement le socle primaire. Malgré leur diversité, ces formations sont le plus souvent à l’origine de sols bruns filtrants, sableux et caillouteux, parfois enrichis en argiles sur les sous-sols composés de gabbros. …",
+   "text": "Many rivers and streams cut through this land, so the relief is broken. East of Nantes, vines cover the slopes above the Loire and the Goulaine marsh; further south they follow the sides of the Sèvre, the Maine and their streams. This is the central part of the Muscadet area, in parts of the Loire-Atlantique, Maine-et-Loire and Vendée.\n\nThe Atlantic is close and shapes the climate, with some differences. Winters are generally very mild, above all in the north, near the Loire and the Goulaine marsh, and in the west. They are clearly colder towards the south-east. Summers usually stay cool thanks to sea breezes, with little rain and plenty of sun.\n\nThe rocks are old and varied. Mica schist leads in the north and north-east, with gneiss and veins of green rock around the Goulaine marsh. A large mass of gabbro lies in the east. The west rests mostly on gneiss and granodiorite, and a fault in the south marks off a block of coarse-grained granite.\n\nSandy clay with pebbles covers the old rock in places. Even so, the soils are mostly brown, sandy and stony, and drain well; over gabbro they can hold more clay.",
+   "original": "Le vignoble de l’appellation d’origine contrôlée « Muscadet Sèvre et Maine » est caractérisé par un relief tourmenté lié à un réseau hydrographique particulièrement dense. A l’est de la ville de Nantes, sur les pentes qui surplombent la Loire et le marais de Goulaine, ou plus au sud sur les versants de la Sèvre, de la Maine et de leurs affluents, les parcelles de vigne occupent les coteaux et modèlent les paysages. Ce territoire constitue la partie centrale de la zone géographique de l’appellation d’origine contrôlée « Muscadet » et s’étend sur une partie des départements de la Loire-Atlantique, de Maine-et-Loire et de la Vendée.\n\nFortement influencé par la proximité de l’océan Atlantique, le climat de la zone géographique présente cependant quelques nuances. Ainsi, les températures hivernales, généralement très douces, sont particulièrement tempérées au nord, à proximité de la Loire et du marais de Goulaine […] ainsi que dans l’ouest de la zone […] Elles sont sensiblement plus froides vers le sud-est […] Les étés restent généralement frais sous l’effet des brises océaniques, avec des précipitations déficitaires et un ensoleillement important.\n\nLa structure géologique de la zone géographique montre une grande diversité de roches mises en place à l’ère Primaire : les micaschistes dominent au nord et au nord-est, associés, sur les pourtours du marais de Goulaine, à des gneiss entrecoupés de filons de roches vertes […] ; à l’est, se trouve un important massif de gabbros […] ; la partie occidentale de la zone géographique repose sur un substratum composé surtout d’orthogneiss, ainsi que de gneiss peu acides et d’une granodiorite […] ; au sud, une faille isole un massif de granite à gros grains […]\n\nDes sédiments sablo-argileux plus ou moins riches en galets recouvrent localement le socle primaire. Malgré leur diversité, ces formations sont le plus souvent à l’origine de sols bruns filtrants, sableux et caillouteux, parfois enrichis en argiles sur les sous-sols composés de gabbros.",
    "lang": "fr",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
-     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-     "title": "eAmbrosia single document PDO-FR-A0494",
-     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
-     "accessed": "2026-12-12",
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-55d03fa0-d4a5-4687-81e0-55c6353e73e2/telechargement",
+     "title": "Cahier des charges: Muscadet Sèvre et Maine (arrêté of 26 November 2025)",
+     "publisher": "INAO / Ministère de l'Agriculture (Bulletin officiel)",
+     "accessed": "2026-12-22",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0494_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+     "note": "Published in the Bulletin officiel on 11 December 2025. Translated for this atlas from the official French text; the original is shown alongside."
     }
    ]
   }
+ },
+ "history": {
+  "text": "Saint Martin, the monk who founded the abbey of Vertou in the 6th century, was the first to organise vine growing on the slopes of the Sèvre and the Maine. Through the Middle Ages the vineyard spread along the stretches of these rivers that boats could use. From the 16th century, encouraged by the international merchants of Nantes, the Melon grape took hold for good. The name Muscadet first appears in 1635, on a lease kept in Gorges. The vineyard was wrecked in the wars of the Vendée in 1793–1794 and hit again by phylloxera, then replanted in rows. In 2023 about 390 growers worked some 6,000 hectares, and more than half of the wine was labelled “sur lie”.",
+  "key_dates": [
+   {
+    "year": 1635,
+    "event": "The name Muscadet first appears, on a lease kept in Gorges"
+   },
+   {
+    "year": 1793,
+    "event": "The wars of the Vendée damage the vineyard (1793–1794)"
+   },
+   {
+    "year": 1925,
+    "event": "Growers around La Haie-Fouassière win a court case to use the name “Muscadet Grands Crus de Sèvre et Maine”"
+   },
+   {
+    "year": 1936,
+    "event": "AOC Muscadet Sèvre et Maine"
+   },
+   {
+    "year": 1977,
+    "event": "The rules for “sur lie” are set"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-55d03fa0-d4a5-4687-81e0-55c6353e73e2/telechargement",
+    "title": "Cahier des charges: Muscadet Sèvre et Maine (arrêté of 26 November 2025)",
+    "publisher": "INAO / Ministère de l'Agriculture (Bulletin officiel)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }

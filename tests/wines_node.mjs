@@ -18,17 +18,20 @@ const count = (h, re) => (h.match(re) || []).length;
 for (const id of [...Object.keys(index), 'fr-cotes-du-jura', 'pt-tejo']) {
   let html;
   try { html = await regionSheet(id, {}); } catch (e) { bad.push(id + ': ' + e.message); continue; }
-  const bi = html.indexOf('<div class="beginner-only">');
-  const beg = html.slice(bi, html.indexOf('<div class="expert-only">', bi));  // the beginner view; the expert view repeats the same block
-  const got = { s: count(beg, /<li><b>/g) - 0, p: count(beg, /<li class="producer">/g) };
+  // wine lists and producers are Expert-only (canonical templates); the Beginner view must not hold them
+  const bi = html.indexOf('<div class="beginner-only">'), ei = html.indexOf('<div class="expert-only">', bi);
+  if (bi < 0 || ei < 0) { bad.push(id + ': views missing'); continue; }
+  if (/class="producer"|class="list wines"/.test(html.slice(bi, ei))) bad.push(id + ': wine list shown to Beginner');
+  const exp = html.slice(ei);
+  const got = { s: count(exp, /<li><b>/g) - 0, p: count(exp, /<li class="producer">/g) };
   const want = index[id];
-  const ws = (beg.match(/<ul class="list wines">([\s\S]*?)<\/ul>/) || [, ''])[1];
+  const ws = (exp.match(/<ul class="list wines">([\s\S]*?)<\/ul>/) || [, ''])[1];
   got.s = count(ws, /<li>/g);
-  if (!want) { if (/Wines of this appellation|Producers to know/.test(html) || !/aren't added for this region yet/.test(beg)) bad.push(id + ': no-data note missing or block shown without data'); continue; }
+  if (!want) { if (/Wines of this appellation|Producers to know/.test(html) || !/<h2>Wines and producers<\/h2><p class="note na">Not available:/.test(exp)) bad.push(id + ': no-data note missing or block shown without data'); continue; }
   if (got.s !== want.s || got.p !== want.p) bad.push(`${id}: ${got.s}/${want.s} styles, ${got.p}/${want.p} producers`);
-  for (const m of beg.matchAll(/href="#\/g\/([^"]+)"/g)) { links++; if (!grapes[m[1]]) bad.push(`${id}: grape link to unknown ${m[1]}`); }
-  if (/undefined|null<|\[object/.test(beg)) bad.push(id + ': stray undefined/null in HTML');
-  s += got.s; p += got.p; ph += count(beg, /class="prod-pic"/g);
+  for (const m of exp.matchAll(/href="#\/g\/([^"]+)"/g)) { links++; if (!grapes[m[1]]) bad.push(`${id}: grape link to unknown ${m[1]}`); }
+  if (/undefined|null<|\[object/.test(exp)) bad.push(id + ': stray undefined/null in HTML');
+  s += got.s; p += got.p; ph += count(exp, /class="prod-pic"/g);
 }
 console.log(`${Object.keys(index).length} regions with data; ${s} styles, ${p} producers, ${ph} photos, ${links} grape links rendered`);
 console.log(bad.length ? 'FAIL\n' + [...new Set(bad)].slice(0, 40).join('\n') : 'PASS every region page shows exactly what its wines file holds');

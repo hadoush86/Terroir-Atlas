@@ -104,6 +104,9 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['2026-12-22', '10.86', ['Muscadet Sèvre et Maine, Coteaux de la Loire and Côtes de Grandlieu, and the named areas Clisson, Gorges and Le Pallet, now follow their official rules of November 2025, with clean English texts, history and tasting words.',
+    'Grape pages now show the regions to try under “If you like this”; they were stored but not displayed.',
+    'Italy (Expert): a note on the new rules for the consortia that protect wine names, published in the Gazzetta Ufficiale on 3 December 2026.']],
   ['2026-12-22', '10.85', ['Batch 6 (France): complete pages for Chablis, Sancerre, Alsace, Saint-Émilion, Pomerol, Châteauneuf-du-Pape, Beaujolais, Côtes du Rhône and Muscadet, from their wine bodies and official production rules, with clean English in place of the machine-translated official texts.',
     'Grape guides for Viognier, Sémillon, Gamay, Pinot Gris, Gewürztraminer, Aligoté, Melon de Bourgogne, Muscat Blanc à Petits Grains and Cinsaut. Grapes that are a mutation of another grape now say so.',
     'Corrected: Saint-Émilion showed the founding year and rules of Saint-Émilion Grand Cru; it now has its own (1936). Muscadet now follows its 2025 rules, which allow a little Chardonnay and no longer include “sur lie”.']],

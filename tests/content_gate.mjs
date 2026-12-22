@@ -644,6 +644,52 @@ for (const gid of b6Grapes) {
   if (/“\s*”/.test(html)) hits.push(`b6:${gid}: empty pronunciation quotes`);
 }
 
+// 13. Muscadet's own-name areas follow the specifications of November 2025
+const MU25 = { 'fr-muscadet-sevre-et-maine': 1936, 'fr-muscadet-coteaux-de-la-loire': 1936, 'fr-muscadet-cotes-de-grandlieu': 1994,
+  'fr-muscadet-sevre-et-maine-clisson': null, 'fr-muscadet-sevre-et-maine-gorges': null, 'fr-muscadet-sevre-et-maine-le-pallet': null };
+for (const [rid, year] of Object.entries(MU25)) {
+  const rec = JSON.parse(fs.readFileSync(path.join(ROOT, `data/regions/${rid}.json`), 'utf8')), ru = rec.styles?.rules || {};
+  if (rec.classification.spec_version?.year !== 2025 || ru.min_planting_density_vines_ha !== 5000 || ru.irrigation !== 'prohibited') hits.push(`mu:${rid}: not on the 2025 rules`);
+  if (ru.max_yield_hl_ha !== (year ? 66 : 50)) hits.push(`mu:${rid}: maximum yield ${ru.max_yield_hl_ha}`);
+  if ((rec.classification.year_created?.value ?? null) !== year) hits.push(`mu:${rid}: founding year ${rec.classification.year_created?.value}`);
+  for (const [k, t] of Object.entries(rec.official_texts || {})) {
+    if (t.translated_by !== 'editorial') hits.push(`mu:${rid}: official_texts.${k} is raw machine translation`);
+    const m = t.text.match(FR_GARBLE_RE) || checkGarble(t.text);
+    if (m) hits.push(`mu:${rid}: garbled text in official_texts.${k}: "${m[0]}"`);
+  }
+  const html = await Panel.regionSheet(rid, null), beg = stripClass(html, 'expert-only'), exp = stripClass(html, 'beginner-only');
+  if (/6,?500 vines|30 November|1 November of the 2nd|1 April of the 2nd|n° 2011-/.test(html)) hits.push(`mu:${rid}: a rule from the 2011 specification is still shown`);
+  if (/Minimum density|hl\/ha|Permitted grapes|potential alcohol/i.test(beg)) hits.push(`mu:${rid} (beginner): legal detail leaked into Beginner`);
+  for (const h of ['Taste', 'Serving', 'Story and history']) for (const [m, v] of [['beginner', beg], ['expert', exp]]) if (!v.includes(`<h2>${h}</h2>`)) hits.push(`mu:${rid} (${m}): missing <h2>${h}</h2>`);
+}
+
+// 14. Italy: the consortia note (decree of 17 November 2026, Gazette of 3 December 2026) is there for Expert only
+{
+  const html = await Panel.countrySheet('IT'), beg = stripClass(html, 'expert-only'), exp = stripClass(html, 'beginner-only');
+  if (!/17 November 2026[\s\S]*no\. 282 of 3 December 2026[\s\S]*domain names/.test(exp)) hits.push('country:IT (expert): consortia note missing');
+  if (/consorti|consorzi/i.test(beg)) hits.push('country:IT (beginner): consortia note leaked into Beginner');
+  if (/consorzi di tutela/i.test(await Panel.countrySheet('FR'))) hits.push('country:FR: Italian consortia note shown');
+}
+
+// 15. Every stored "If you like this" pick of a grape guide is shown, to both readers
+const tryOf = v => (v.match(/<h2>If you like this<\/h2>([\s\S]*?)(?=<h2>|$)/) || [, ''])[1];
+let nPicks = 0;
+for (const [gid, gg] of Object.entries(JSON.parse(fs.readFileSync(path.join(ROOT, 'data/web/grape_guides.json'), 'utf8')).grapes)) {
+  if (!gg.try?.length) continue;
+  const html = await Panel.grapeSheet(gid);
+  for (const [m, v] of [['beginner', stripClass(html, 'expert-only')], ['expert', stripClass(html, 'beginner-only')]]) {
+    const body = tryOf(v);
+    if (/Not available/.test(body)) hits.push(`try:${gid} (${m}): says "Not available" although picks are stored`);
+    for (const x of gg.try) {
+      if (!regById.has(x.id)) hits.push(`try:${gid}: unknown region ${x.id}`);
+      else if (!body.includes(`"${x.id}"`) && !body.includes(`#/r/${x.id}"`)) hits.push(`try:${gid} (${m}): pick ${x.id} not shown`);
+      if (!x.src?.length) hits.push(`try:${gid}: pick ${x.id} has no source`);
+      nPicks++;
+    }
+  }
+}
+if (!nPicks) hits.push('try: no stored picks found, so nothing was checked');
+
 if (hits.length) {
   console.error(`Content gate: ${hits.length} item(s) must not be published:\n` + hits.slice(0, 60).join('\n'));
   process.exit(1);

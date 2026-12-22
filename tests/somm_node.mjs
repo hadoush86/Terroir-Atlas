@@ -23,15 +23,19 @@ for (const [id, flags] of Object.entries(ix.regions)) {
   const s = JSON.parse(await readFile(`${root}data/somm/${id}.json`, 'utf8'));
   let html;
   try { html = await regionSheet(id, {}); } catch (e) { bad.push(id + ': ' + e.message); continue; }
-  const ei = html.indexOf('<div class="expert-only">'), ex = html.slice(ei);
-  const blk = (ex.match(/<h2>From the official specification<\/h2>([\s\S]*?)<div class="src">/) || [, ''])[1];
+  // the page body holds the two views one after the other; the block belongs in Expert, under "Legal rules and ageing" (an h3 there)
+  const bi = html.indexOf('<div class="beginner-only">'), ei = html.indexOf('<div class="expert-only">', bi), ex = html.slice(ei);
+  if (bi < 0 || ei < 0) { bad.push(id + ': views missing'); continue; }
+  const legal = (ex.match(/<h2>Legal rules and ageing<\/h2>([\s\S]*?)(?=<h2>|$)/) || [, ''])[1];
+  const blk = (legal.match(/<h3>From the official specification<\/h3>([\s\S]*)$/) || [, ''])[1];
   if (!blk) { bad.push(id + ': block missing'); continue; }
   const gw = count(blk, /<dl class="taste">/g), gs = count(blk, /<ul class="bars">/g), gl = (blk.match(/<ol class="ladder">([\s\S]*?)<\/ol>/) || [, ''])[1];
   if (gw !== (s.wines?.length || 0)) bad.push(`${id}: ${gw}/${s.wines?.length || 0} wines`);
   if (gs !== (s.shares?.length || 0)) bad.push(`${id}: ${gs}/${s.shares?.length || 0} share lists`);
   if (count(gl, /<li>/g) !== (s.ladder?.length || 0)) bad.push(`${id}: ladder ${count(gl, /<li>/g)}/${s.ladder?.length || 0}`);
   if (flags.includes('t') !== !!s.wines?.length) bad.push(id + ': index flag t wrong');
-  if (!html.includes('<div class="beginner-only">') || !/beginner-only">[\s\S]*From the official specification/.test(html)) bad.push(id + ': beginner block missing');
+  if (/From the official specification|Ageing and ripeness ladder|Grape shares/.test(html.slice(bi, ei))) bad.push(id + ': legal block shown to Beginner');
+  if (s.summary && !legal.includes('Tasting, in the specification')) bad.push(id + ': tasting words missing');
   for (const m of blk.matchAll(/href="#\/g\/([^"]+)"/g)) { links++; if (!grapes[m[1]]) bad.push(`${id}: grape link to unknown ${m[1]}`); }
   if (stray(blk)) bad.push(id + ': stray undefined/null/NaN');
   n++; wines += gw; shares += gs; steps += count(gl, /<li>/g);
@@ -56,13 +60,16 @@ if ((await grapeSheet('nebbiolo').catch(() => '')).includes('Family:')) bad.push
 const vin = JSON.parse(await readFile(root + 'data/web/vintages.json', 'utf8'));
 for (const [id, e] of Object.entries(vin.regions)) {
   const h = await regionSheet(id, {});
-  const vb = (h.match(/<h2>Vintages[\s\S]*?<div class="src">/) || [''])[0];
-  if (count(vb, /<dt>\d{4}<\/dt>/g) !== e.years.length * 2 / 2 && count(h, /<dt>\d{4}<\/dt>/g) !== e.years.length * 2) bad.push(`${id}: vintages ${count(h, /<dt>\d{4}<\/dt>/g)}/${e.years.length * 2}`);
+  // vintages are Expert-only: every year once in Expert, none in Beginner
+  const b = h.indexOf('<div class="beginner-only">'), e2 = h.indexOf('<div class="expert-only">', b);
+  const yrs = t => count(t, /<dt>\d{4}<\/dt>/g);
+  if (yrs(h.slice(e2)) !== e.years.length) bad.push(`${id}: vintages ${yrs(h.slice(e2))}/${e.years.length}`);
+  if (yrs(h.slice(b, e2))) bad.push(`${id}: vintages shown to Beginner`);
 }
 // compare
 for (const pair of [['it-barolo', 'fr-pauillac'], ['it-capri', 'es-rioja', 'de-mosel']]) {
   const h = await X.compareSheet(pair);
-  for (const row of ['Min. density', 'Grape shares', 'Ageing and ripeness', 'Tasting (specification)']) if (!h.includes(row)) bad.push(`compare ${pair}: no ${row}`);
+  for (const row of ['Min. density', 'Grape shares', 'Ageing and ripeness', 'Taste']) if (!h.includes(`<th scope="row">${row}</th>`)) bad.push(`compare ${pair}: no ${row}`);
   if (stray(h)) bad.push(`compare ${pair}: stray`);
 }
 console.log(`${n} region pages: ${wines} tasting entries, ${shares} share lists, ${steps} ladder steps, ${links} grape links; ${fam.families.length} family pages`);

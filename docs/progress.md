@@ -8,6 +8,25 @@ longer works). Extra terrain tiles are served from the second site https://hadou
 sessions and are kept as they were written, so where they disagree, the newer section wins.
 
 
+## Catch-up after Batch 6 (22 Dec, ta-v10-86)
+
+- Muscadet: Sèvre et Maine, Coteaux de la Loire, Côtes de Grandlieu and the pages for Clisson, Gorges and Le Pallet follow the
+  specifications approved on 26 November 2025. `pipeline/src/muscadet_subareas.py` holds the edits (region, wine and `data/somm`
+  records and the two indexes); run it after `batch6_france.py` and after any `spec_sommelier.py` or `build_wines.py` rebuild.
+  Sèvre et Maine now has seven complementary names; Château-Thébaud, Goulaine, Monnières–Saint-Fiacre and Mouzillon–Tillières
+  are named on its page but have no boundary or page yet. The specification does not say when each name was first recognised.
+  An order of 21 January 2026 on exceptional provisions for Côtes de Grandlieu could not be opened and is not used.
+- Italy (Expert): consortia note in `GOVERNANCE` in `app/panel.js`. The decree is dated 17 November 2026; 3 December 2026 is its
+  Gazette date. The text read gives no entry-into-force date, so none is shown.
+- Grape pages: `try` picks in `grape_guides.json` were never rendered. They are now, in both views. The first 15 guides hold no
+  picks, so Expert still says so there.
+- `tests/somm_node.mjs` had failed since 10.70: it looked for the specification block as an h2 in both views, but the canonical
+  template shows it as an h3 under "Legal rules and ageing", Expert only. It listed Austria, Belgium and Bulgaria because only
+  the first 40 failures print; all 1,240 regions failed. No data was wrong. The test now checks the present layout and that
+  Beginner does not show the block. `tests/wines_node.mjs` had the same fault and fix.
+- Dated, not done early: Toro DO rules (in force 30 December 2026, with the Toro batch); Conneaut Creek AVA and the renaming of
+  Mendocino Ridge to Mendocino Coast Ridge (6 January 2027).
+
 ## Batch 6: France, 9 regions and 9 grapes (22 Dec, ta-v10-85)
 
 - Regions: Chablis, Sancerre, Alsace; Saint-Émilion, Pomerol, Châteauneuf-du-Pape; Beaujolais, Côtes du Rhône, Muscadet.
@@ -19,8 +38,7 @@ sessions and are kept as they were written, so where they disagree, the newer se
   files the Grand Cru text under plain Saint-Émilion), Beaujolais 2022, Muscadet 2025, Côtes du Rhône 27 November 2026.
 - Honest gaps: Cinsaut food pairings, Côtes du Rhône keeping time, decanting for Beaujolais and Muscadet; DNA parents where
   VIVC records none (Viognier, Sémillon, Muscat, Cinsaut).
-- The other Muscadet pages (Sèvre et Maine, Coteaux de la Loire, Côtes de Grandlieu) still rest on older specifications;
-  newer ones exist (26 November 2025).
+- The other Muscadet pages were brought to their 2025 specifications in ta-v10-86 (above).
 
 ## Tiles split over three sites (22 Dec, ta-v10-84)
 

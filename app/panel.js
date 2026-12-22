@@ -188,6 +188,16 @@ const NON_EU_DEF = {
   PDO: 'A protected designation of origin: all the grapes come from the named area, the wine is made there, and its character is due to that place. The atlas takes these names from the EU or UK register of protected names, which both use this definition.',
   PGI: 'A protected geographical indication: at least 85% of the grapes come from the named area, and the wine is made there. The atlas takes these names from the EU or UK register of protected names, which both use this definition.' };
 const EU_MEMBERS = new Set(['AT', 'BE', 'BG', 'HR', 'CY', 'CZ', 'DK', 'EE', 'FI', 'FR', 'DE', 'GR', 'HU', 'IE', 'IT', 'LV', 'LT', 'LU', 'MT', 'NL', 'PL', 'PT', 'RO', 'SK', 'SI', 'ES', 'SE']);
+/** Expert-only notes on who looks after a country's protected names. Italy: decree and Gazette notice read 22 Dec 2026. */
+const GOVERNANCE = {
+  IT: `<h3>Who protects the names: the consortia</h3>
+    <p>Italy’s wine PDOs and PGIs are looked after by recognised protection consortia (consorzi di tutela). A ministry decree of 17 November 2026, published in the Gazzetta Ufficiale no. 282 of 3 December 2026, sets new rules for how they are formed, recognised and supervised. It replaces the decree of 18 July 2018.</p>
+    <ul class="list"><li><b>Supervision</b>: the consortia’s checks are aimed mainly at the trade stage and are coordinated by ICQRF, the ministry’s fraud inspectorate. They may not check the bodies that certify the wines.</li>
+    <li><b>Online</b>: they also watch how the names are used on online interfaces and in internet domain names, and can act against registrations that break the protection.</li>
+    <li><b>Existing consortia</b>: they have until 14 May 2027 to bring their statutes into line and send in their documents.</li></ul>
+    ${srcList([{ url: 'https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/25485', title: 'Decreto ministeriale n. 633587 of 17 November 2026: consorzi di tutela for wine PDOs and PGIs', publisher: 'Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)', accessed: '2026-12-22', tier: 'official' },
+      { url: 'https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio?dataPubblicazioneGazzetta=2026-12-03&numeroGazzetta=282', title: 'Gazzetta Ufficiale, Serie generale no. 282 of 3 December 2026 (contents)', publisher: 'Istituto Poligrafico e Zecca dello Stato', accessed: '2026-12-22', tier: 'official' }])}`,
+};
 async function countryGuideData(iso, c, list) {
   const [cg, st] = await Promise.all([(cgP ||= getJSON('data/web/country_grapes.json').catch(() => null)),
     (startP ||= Promise.all(['curated', 'wines', 'typical'].map(f => getJSON(`data/web/${f}.json`).catch(() => [])))
@@ -208,7 +218,7 @@ async function countryGuideData(iso, c, list) {
     return `<dt>${esc(l)} · ${fmt(n)} area${n === 1 ? '' : 's'}</dt><dd>${m ? `${esc(txt)} <a class="link" href="#/glossary">Glossary</a>` : '<span class="na">A national level: its official definition is in the register linked on each area’s page.</span>'}</dd>`;
   }).join('')}</dl>` : '';
   const regLine = `<p class="note">Register status: <b>${esc(REG_TXT[c.register.status] || c.register.status)}</b>${c.register.note && !/^National register or regulator/.test(c.register.note) ? ' · ' + escN(c.register.note) : ''}</p>`;
-  const classification = lvDL + regLine;
+  const classification = lvDL + regLine + (GOVERNANCE[iso] || '');
   const score = r => (st.cu.has(r.id) ? 4 : 0) + (st.wi.has(r.id) ? 2 : 0) + (st.ty.has(r.id) ? 1 : 0) + (r.tile ? 1 : 0);
   const top = list.filter(r => score(r) > 1).sort((a, b) => score(b) - score(a) || (a.rk ?? 1e9) - (b.rk ?? 1e9) || rname(a).localeCompare(rname(b))).slice(0, 5);
   const start = top.length ? `<div>${top.map(r => regionButton(r)).join('')}</div><p class="note">Ranked by how much each page can show a beginner, not by wine quality.</p>` : '';
@@ -954,13 +964,15 @@ export function grapeMapBox(grape, countriesList, regionsList, plantedMap) {
 
 export async function grapeSheet(id) {
   guidesP ||= getJSON('data/web/grape_guides.json').catch(() => ({ grapes: {} }));
-  const [g, pics, allGuides, plantedHTML, famHTML] = await Promise.all([
+  const [g, pics, allGuides, plantedHTML, famHTML, rs] = await Promise.all([
     getJSON(`data/grapes/${id}.json`),
     getJSON(`data/web/grape_images/${grapeBucket(id)}.json`).catch(() => ({})),
     guidesP,
     plantedBody(id),
     familyLink(id, { heading: 'h3' }).catch(() => ''),
+    regions(),
   ]);
+  const by = new Map(rs.map(x => [x.id, x]));
   const gg = allGuides.grapes?.[id] || null;
   const o = g.origin || {};
   const syn = (g.synonyms || []).filter(s => s.search !== false), conf = (g.synonyms || []).filter(s => s.search === false);
@@ -1011,6 +1023,8 @@ export async function grapeSheet(id) {
   const legalHTML = `<p class="flag">This list is about the law, not about where the grape is grown. It counts areas whose official rules name the grape. Many New World areas (US AVAs, Australian, New Zealand, Chilean and South African regions) set no grape rules, so they never appear here, however much they grow. “Where it is planted” above covers some of them.</p>
     ${g.regions.length ? `${await regionLinks(g.regions, o.country)}` : '<p class="note">No appellation in the atlas lists this variety among its permitted grapes.</p>'}
     <p class="note">From the permitted-variety lists of product specifications: EU PDOs (Candiago et al. 2022) and PGIs (main varieties in their eAmbrosia single documents), Georgia (National Wine Agency), Moldova (AGEPI) and Brazil (INPI Cadernos); premiers crus and other French named units take their appellation's list.</p>`;
+  const picks = (gg?.try || []).filter(x => by.has(x.id));
+  const tryHTML = picks.length ? `<ul class="list">${picks.map(x => `<li>${regionButton(by.get(x.id))}<span class="src">${esc(x.why)}</span><span class="cu-src">Source: ${srcMini(x.src)}</span></li>`).join('')}</ul>` : '';
   const allSrc = collectSources(g.identity_sources, gg);
 
   const begBody = [
@@ -1021,7 +1035,7 @@ export async function grapeSheet(id) {
     sec('Food pairings', begFoodHTML),
     sec('Story and history', begStory),
     sec('Where it is planted', plantedHTML),
-    sec('If you like this', ''),
+    sec('If you like this', tryHTML),
   ].join('');
   const expBody = [
     sec('At a glance', `<dl>${expGlanceRows}</dl>`),
@@ -1031,7 +1045,7 @@ export async function grapeSheet(id) {
     sec('Food pairings', foodHTML || '<p class="note na">Not available: no official wine-body food pairing guide has been loaded for this variety yet. Checked: VIVC passport and loaded wine bodies.</p>'),
     sec('Story and history', expStory),
     sec('Where it is planted', plantedHTML || '<p class="note na">Not available: this variety does not appear in the vineyard planting statistics loaded so far (USDA NASS California, INV Argentina) or in curated main-grape guidance. Checked: loaded planting indexes.</p>'),
-    sec('If you like this', famHTML || '<p class="note na">Not available: no grape family group or curated regional suggestions are recorded for this variety. Checked: VIVC grape family index.</p>'),
+    sec('If you like this', (tryHTML + famHTML) || '<p class="note na">Not available: no grape family group or curated regional suggestions are recorded for this variety. Checked: VIVC grape family index.</p>'),
     sec(`Synonyms (${syn.length})`, synHTML),
     sec(`Where the rules allow it (${g.regions.length} appellation${g.regions.length === 1 ? '' : 's'})`, legalHTML),
     sec('Sources', srcList(allSrc)),
@@ -1088,7 +1102,7 @@ function legendBase(layers, meta, id) {
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v10-85';
+export const APP_VERSION = 'ta-v10-86';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]
