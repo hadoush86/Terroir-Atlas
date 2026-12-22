@@ -494,6 +494,69 @@ G.update({
     },
 })
 
+# ---- Batch 6: France (2026-12-22) ----
+CDC6 = lambda n, name: S5(f'https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/{n}', f'Cahier des charges: {name}', 'INAO / Ministère de l’Agriculture, via European Commission eAmbrosia')
+IR6 = 'Inter Rhône (vins-rhone.com)'
+IR_VIO = S5('https://www.vins-rhone.com/en/viognier-grape-variety', 'Viognier', IR6)
+IR_CON = S5('https://www.vins-rhone.com/en/cotes-du-rhone-cru-aoc-condrieu', 'Côtes du Rhône Cru AOC Condrieu', IR6)
+CON6 = 'Syndicat des vignerons de Condrieu (vin-condrieu.fr)'
+CON_DEG = S5('https://vin-condrieu.fr/nos-condrieu/', 'Quand et comment les déguster (tasting, serving and food)', CON6)
+CON_HIS = S5('https://vin-condrieu.fr/histoire-2/', 'Histoire', CON6)
+CIVB6 = 'Conseil Interprofessionnel du Vin de Bordeaux (CIVB)'
+CB_SEM = S5('https://www.bordeaux.com/en/grape-varieties/semillon/', 'Sémillon', CIVB6)
+CB_ALL = S5('https://www.bordeaux.com/en/grape-varieties/', 'Grape varieties', CIVB6)
+CB_SAU = S5('https://www.bordeaux.com/en/designations/graves-sauternes/sauternes/', 'Sauternes', CIVB6)
+CB_STY = S5('https://www.bordeaux.com/en/wine-styles/', 'Wine styles', CIVB6)
+IBJ = 'Inter Beaujolais (beaujolais.com)'
+BJ_GAM = S5('https://www.beaujolais.com/en/cepage/gamay/', 'Gamay', IBJ)
+BJ_TMP = S5('https://www.beaujolais.com/en/taste/tasting-advice/serving-temperatures/', 'Serving temperatures', IBJ)
+BJ_BJ = S5('https://www.beaujolais.com/en/appellation/beaujolais/', 'Beaujolais', IBJ)
+BJ_MOR = S5('https://www.beaujolais.com/en/appellation/morgon/', 'Morgon', IBJ)
+
+G.update({
+    'viognier': {
+        'grown_in': 'The Rhône Valley, above all Condrieu and Château-Grillet; also California and Australia',
+        'say': {'text': 'Viognier', 'ipa': '/ˌvi.oʊnˈjeɪ/', 'easy': 'vee-ohn-YAY', 'src': [WIKT5('viognier')]},
+        'taste': {'text': 'Very aromatic dry white: apricot, white peach and mango, violet and iris, with gingerbread, honey and musk as it ages. Fine, supple and creamy on the palate, yet fresh.', 'src': [IR_VIO, IR_CON, CON_DEG]},
+        'serving': {'text': 'As Condrieu: 11–13 °C, never ice-cold. Good young, and the top wines can keep for up to 20 years.', 'src': [CON_DEG]},
+        'food': {'text': 'As Condrieu: foie gras, grilled lobster, asparagus, poultry, river fish, goat’s cheese such as Rigotte de Condrieu, or an apricot dessert.', 'src': [CON_DEG]},
+        'history': {'text': 'At home on the steep slopes of the northern Rhône, where Condrieu was long a sweet wine; dry versions came in the early 20th century. War, factory work and fruit growing emptied the terraces, and in 1978 only 8 ha of Condrieu were left. A handful of growers replanted in the 1980s, and by the end of the century Viognier had spread to California and Australia.', 'src': [CON_HIS, IR_VIO]},
+        'about': {'text': 'Buds early and ripens very early, with small, compact bunches of small berries. The juice is fragile and oxidises easily. It covers 1.9 % of the Rhône vineyard and is its second most planted white grape. Condrieu (AOC since 1940) and Château-Grillet are made only from Viognier; Côte-Rôtie, a red wine, may include some.', 'src': [IR_VIO, IR_CON]},
+        'try': [
+            {'id': 'fr-condrieu', 'why': 'Its historic home, 100 % Viognier', 'src': [IR_CON]},
+            {'id': 'fr-chateau-grillet', 'why': 'A tiny appellation, also 100 % Viognier', 'src': [IR_VIO]},
+        ],
+    },
+    'semillon': {
+        'also_called': 'Chevrier, Mansois',
+        'grown_in': 'Bordeaux, for sweet wines such as Sauternes and for dry white blends',
+        'say': {'text': 'Sémillon', 'ipa': '[semijɔ̃] (French)', 'easy': 'seh-mee-YOHN', 'src': [WP5('S%C3%A9millon', 'Sémillon')]},
+        'taste': {'text': 'Round and full, with low acidity and a long finish: pear, quince, mango and apricot, with honey and acacia blossom. In sweet wines it is silky and rich, with candied fruit and spice.', 'src': [CB_SEM, CB_STY]},
+        'serving': {'text': 'General guide for white wine: 10–12 °C for lively whites, 12–14 °C for fuller ones, in a stemmed white-wine glass. Great sweet wines keep for 10–20 years or more.', 'src': [BIVB_T5, BIVB_G5, CB_STY]},
+        'food': {'text': 'Sweet wines: foie gras, blue cheese, roast chicken, spiced dishes and fruit desserts. Dry, rounded blends: grilled fish, seafood, poultry and risotto.', 'src': [CB_SAU, CB_STY]},
+        'history': {'text': 'The star of Bordeaux’s sweet wines. In Sauternes, morning fog from the Ciron river and afternoon sun bring noble rot, and the grapes are picked by hand in several passes. Sauternes and Barsac are the only white wines in the famous 1855 classification.', 'src': [CB_SEM, CB_SAU]},
+        'about': {'text': 'Moderately vigorous and fairly early to ripen; sensitive to spring frost and summer drought. It makes up a little over 40 % of Bordeaux’s white vineyard. Noble rot (Botrytis cinerea) dries the berries and concentrates sugar and aroma: one vine then gives barely a glass of wine. Usually blended with Sauvignon Blanc, which adds freshness, and Muscadelle.', 'src': [CB_SEM, CB_ALL]},
+        'try': [
+            {'id': 'fr-sauternes', 'why': 'Sweet wine from noble-rot Sémillon', 'src': [CB_SAU]},
+            {'id': 'fr-barsac', 'why': 'Sauternes’ neighbour, known for the same style', 'src': [CB_SEM]},
+        ],
+    },
+    'gamay-noir': {
+        'also_called': 'Gamay Noir à Jus Blanc',
+        'grown_in': 'Beaujolais, home to about half of the world’s Gamay',
+        'say': {'text': 'Gamay', 'ipa': '[ɡamɛ] (French)', 'easy': 'ga-MEH', 'src': [WP5('Gamay', 'Gamay')]},
+        'taste': {'text': 'Bright, supple red full of raspberry, wild strawberry, blackberry and black cherry, sometimes with pepper and flowers. Light tannins and modest alcohol; the Beaujolais crus are deeper and can age.', 'src': [BJ_GAM, BJ_BJ]},
+        'serving': {'text': 'Slightly cool. Beaujolais Nouveau 12 °C; Beaujolais and Beaujolais-Villages 13–14 °C; the crus 15–17 °C.', 'src': [BJ_TMP]},
+        'food': {'text': 'Beaujolais: chicken, poultry terrine, andouillette sausage, veal and raw vegetables. Fuller crus such as Morgon: rib of beef, pork chops and soft cheese like Brie.', 'src': [BJ_BJ, BJ_MOR]},
+        'history': {'text': 'Planted in Beaujolais since the early 17th century. Before phylloxera, Gamay was widespread in France and covered an estimated 160,000 ha; today there are about 30,000 ha worldwide, half of them in Beaujolais.', 'src': [BJ_GAM]},
+        'about': {'text': 'A natural cross of Pinot Noir and Gouais Blanc, confirmed by DNA. It buds and ripens early and crops heavily, so growers prune it short, traditionally as low bushes (gobelet). Granite suits it best, but it adapts well. It makes 98 % of the Beaujolais vineyard’s plantings and runs through all 12 of its appellations.', 'src': [BJ_GAM, VIVC5(4377, 'GAMAY NOIR')]},
+        'try': [
+            {'id': 'fr-beaujolais', 'why': 'Gamay’s home', 'src': [BJ_GAM]},
+            {'id': 'fr-morgon', 'why': 'A fuller Beaujolais cru that ages well', 'src': [BJ_MOR]},
+        ],
+    },
+})
+
 if __name__ == '__main__':
     PRICE_KEY = re.compile(r'price|cost|budget|prix|preis|precio|prezzo', re.I)
     PRICE_VAL = re.compile(r'\b(?:prices?|priced|pricing|per\s+bottle)\b|[€£]\s*\d|\d\s*[€£]|\$\s*\d|\b(?:EUR|USD|GBP)\s*\d|\d\s*(?:EUR|USD|GBP)\b', re.I)

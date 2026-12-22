@@ -30,10 +30,34 @@
   "register_id": "PDO-FR-A1101",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1962,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.vinsalsace.com/en/tastes-and-colours/aoc/",
+     "title": "The appellations",
+     "publisher": "Conseil Interprofessionnel des Vins d’Alsace (CIVA)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.vinsalsace.com/en/vignoble-route-des-vins/histoire-et-culture/",
+     "title": "A historic land for great wines",
+     "publisher": "Conseil Interprofessionnel des Vins d’Alsace (CIVA)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3120",
+     "title": "Cahier des charges: Alsace",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC Alsace recognised in 1962, after an ordinance of 2 November 1945 first defined the name and its rules."
   },
-  "governing_body": null,
+  "governing_body": "Conseil Interprofessionnel des Vins d’Alsace (CIVA)",
   "eu_protection_date": "1973-09-18",
   "status_note": "INAO categories: Vin de sélection de grains nobles, Vin de vendanges tardives, Vin tranquille",
   "spec_version": {
@@ -182,11 +206,11 @@
  },
  "official_texts": {
   "wine": {
-   "text": "Analytical characteristics The wines are still white, rosé and red wines. The natural alcoholic strength by volume of the wines shall meet the following characteristics: APPELLATION Natural alcoholic strength by volume CONTROL, COLOUR DES VINS, minimum \"Alsace\" or \"Alsace wine\" White wine 9.5% rosé wine 10% red wine 11% The wines do not exceed, after enrichment, the following total alcoholic strength by volume: APPELLATION D Total alcoholic strength by volume COLOUR DES VINS, \"Alsace\" or \"Vin d'Alsace\" White wines 15% rosé wines 13% Red wines 14.5% Wines eligible for the designation in use ‘Riesling' shall have, after fermentation, a fermentable sugar content (glucose and fructose) of not less than or equal to: -at 6 grams per litre if the wines have been enriched, -at 9 grams per litre if the total acidity expressed as tartaric acid is less than or equal to 6 grams per litre or 12 grams per litre if the total acidity expressed as tartaric acid is more than 6 grams per litre. This rule does not apply to wines from the riesling B grape variety which may benefit from the terms 'late vendanges' or 'selection of noble grains' or from wines which may benefit from a sub-regional, communal or local geographical name. ...",
+   "text": "Alsace or Vin d’Alsace: still white, rosé and red wines\n\nNatural alcohol, minimum: 9.5% vol for whites, 10% for rosés, 11% for reds. Total alcohol after enrichment, maximum: 15% vol for whites, 13% for rosés, 14.5% for reds.\n\nWines labelled Riesling must be dry: at most 6 g/L of fermentable sugar if the wine was enriched, otherwise at most 9 g/L, or 12 g/L when total acidity (as tartaric acid) is above 6 g/L. This rule does not apply to Riesling sold as Vendanges Tardives or Sélection de Grains Nobles, or with the name of a sub-region, commune or named site.",
    "original": "Caractéristiques analytiques Les vins sont des vins tranquilles blancs, rosés et rouges. Les titres alcoométriques volumiques naturels des vins répondent aux caractéristiques suivantes : APPELLATION D’ORIGINE Titre alcoométrique volumique naturel CONTRÔLEE, COULEUR DES VINS, minimum « Alsace » ou « Vin d’Alsace » Vins blancs 9,5% vins rosés 10 % vins rouges 11 % Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total suivant : APPELLATION D’ORIGINE CONTRÔLEE Titre alcoométrique volumique total COULEUR DES VINS, « Alsace » ou « Vin d’Alsace » Vins blancs 15 % vins rosés 13% Vins rouges 14,5% Les vins susceptibles de bénéficier de la dénomination en usage «Riesling» présentent, après fermentation, une teneur en sucres fermentescibles (glucose et fructose) inférieure ou égale : -à 6 grammes par litre si les vins ont fait l’objet d’un enrichissement, -à 9 grammes par litre si l'acidité totale exprimée en acide tartrique est inférieure ou égale à 6 grammes par litre ou à 12 grammes par litre si l'acidité totale exprimée en acide tartrique est supérieure à 6 grammes par litre. Cette règle ne s'applique pas aux vins issus du cépage riesling B susceptibles de bénéficier des mentions «vendanges tardives» ou «sélection de grains nobles» ni aux vins susceptibles de bénéficier d'une dénomination géographique sous-régionale, communale ou locale. …",
    "lang": "fr",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -194,16 +218,16 @@
      "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
      "accessed": "2026-12-12",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PDO-FR-A1101_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A1101_sd0.txt. Translated for this atlas from the official French text; the original is shown alongside."
     }
    ]
   },
   "link": {
-   "text": "Detailed information on the geographical area: a) -Description of the natural factors contributing to the link Geographical location Geographical location Vineyard Rhine, one of the most northerly of France and Europe, the vineyards of Alsace, mainly located on the east side of the Piedmont des Vosges, is located in 119 communes of the departments of the Lower Rhine and the Upper Rhine. Extending 120 km long, often less than 1 km wide, the vineyard stretches from a small enclave around Cleebourg, in the north, then from Marlenheim to Strasbourg, until Thann at Mulhouse in the south. A very diverse Landscape The Alsace vineyard is located on a series of hills under Vosges, interspersed with deep valleys. This very hilly landscape offers diverse orientations with often accused relief. The plantation altitude is mostly between 200 m and 400 m. A very contrasting climate The climate is clearly semicontinental: temperature differences are significant. Winters are cold (the average January temperature is 1.9°C), and hot and dry summers (the average July temperature is above 20°C). The sum of the effective temperatures (greater than 10°C) and during the vegetative period of the vine (1 April-30 September) reaches 1253°C. The ripening period of the grape is characterized by alternating hot days and cool nights. The Vosges Massif plays a protective screen against ocean influences, a role amplified by a foehn effect especially in autumn. This protective screen favours: -a high sunlight (1800 h/year in Colmar) -a low rainfall: the peaks of the Vosges experience annual precipitation of the order of 2000 mm, while on the whole of the vineyard the annual precipitation is between 500 mm and 650 mm. - excellent fall and rear-season conditions. -a diversity of mesoclimates related to landscape diversity, the situation of the valleys and the position of the Vosges peaks. Complex Geology The collapse of the north-south-facing Rhine ditch created a large network of geological faults forming a mosaic of small-surface compartments with a wide variety of geopedological situations. ...",
+   "text": "One of the most northerly vineyards of France and Europe, Alsace lies in the Rhine valley, mainly on the eastern foot of the Vosges, in 119 communes of the Bas-Rhin and Haut-Rhin. It is 120 km long and often less than 1 km wide, from an outlying pocket near Cleebourg in the north, then from Marlenheim, level with Strasbourg, down to Thann, level with Mulhouse.\n\nThe vines grow on a row of foothills cut by deep valleys, mostly between 200 and 400 m, facing many directions.\n\nThe climate is semi-continental, with cold winters (January average 1.9 °C) and hot, dry summers (July average above 20 °C). Grapes ripen through warm days and cool nights. The Vosges shield the vineyard from ocean weather, and a foehn effect strengthens this in autumn: Colmar has 1,800 hours of sun a year, and the vineyard gets 500–650 mm of rain against about 2,000 mm on the summits.\n\nThe geology is complex. The sinking of the Rhine rift broke the land into a mosaic of small blocks separated by faults, so soils change over short distances.",
    "original": "Informations détaillées sur la zone géographique: a) -Description des facteurs naturels contribuant au lien Localisation géographique Localisation géographique Vignoble rhénan, un des plus septentrionaux de France et d’Europe, le vignoble d’Alsace, principalement établi sur la face est du piémont des Vosges, est situé sur 119 communes des départements du Bas Rhin et du Haut Rhin. S’étendant sur 120 km de long, pour souvent moins de 1 km de large, le vignoble s’étire d’une petite enclave aux environs de Cleebourg, au Nord, puis de Marlenheim à la hauteur de Strasbourg, jusqu'à Thann à la hauteur de Mulhouse au Sud. Un Paysage très diversifié Le vignoble d’Alsace est installé sur une succession de collines sous vosgiennes, entrecoupés de vallées profondes. Ce paysage très vallonné offre des orientations diverses avec un relief souvent accusé. L’altitude des plantations se situe majoritairement entre 200 m et 400 m. Un climat très contrasté Le climat est clairement semi-continental : les écarts de température sont importants. Les hivers sont froids (la température moyenne du mois de janvier est de 1,9°C), et les étés chauds et secs (la température moyenne du mois de juillet est supérieure à 20°C). La somme des températures efficaces (supérieure à 10°C) er pendant la période végétative de la vigne (1 avril-30 septembre) atteint 1253°C. La période de maturation du raisin est caractérisée par une alternance de journées chaudes et de nuits fraîches. Le massif des Vosges joue un rôle d’écran protecteur contre les influences océaniques, rôle amplifié par un effet de foehn surtout en automne. Cet écran protecteur favorise : -un ensoleillement élevé (1800 h/an à Colmar) -une pluviométrie faible : les sommets des Vosges connaissent des précipitations annuelles de l’ordre de 2000 mm, alors que sur l’ensemble du vignoble les précipitations annuelles sont comprises entre 500 mm et 650 mm. -d’excellentes conditions automnales et d’arrière-saison. -une diversité de mésoclimats liée à la diversité paysagère, aux situations des vallées et à la position des sommets vosgiens. Une géologie complexe L’effondrement du fossé rhénan orienté nord-sud a créé un important réseau de failles géologiques formant une mosaïque de compartiments de petite surface présentant des situations géo-pédologiques très variées. …",
    "lang": "fr",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -211,7 +235,7 @@
      "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
      "accessed": "2026-12-12",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PDO-FR-A1101_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+     "note": "Text saved as pipeline/raw/specs/PDO-FR-A1101_sd0.txt. Translated for this atlas from the official French text; the original is shown alongside."
     }
    ]
   }
@@ -224,13 +248,72 @@
      "Clairet / Schillerwein"
     ],
     "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
-  "checked": "2026-12-15"
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "Vine growing here took off under the Romans. Around 160 villages had vines by the year 1000, and in the 16th century, the golden age, Alsace shipped wine all over Europe by the Ill and the Rhine. The Thirty Years’ War (1618–1648) ruined the villages and vineyards. Over-planting on the plain, German rule from 1870 and phylloxera followed, and by 1948 the vineyard had shrunk to 9,500 ha. Growers then returned to the hillsides and to the finer grape varieties.",
+  "key_dates": [
+   {
+    "year": 1945,
+    "event": "Ordinance of 2 November defines the Alsace appellation"
+   },
+   {
+    "year": 1962,
+    "event": "AOC Alsace"
+   },
+   {
+    "year": 1972,
+    "event": "Bottling in the region becomes compulsory (law of 5 July)"
+   },
+   {
+    "year": 1975,
+    "event": "AOC Alsace Grand Cru"
+   },
+   {
+    "year": 1976,
+    "event": "AOC Crémant d’Alsace"
+   },
+   {
+    "year": 1984,
+    "event": "Rules for Vendanges Tardives and Sélection de Grains Nobles"
+   },
+   {
+    "year": 2011,
+    "event": "Each of the 51 Grands Crus becomes its own AOC; commune and named-site wines defined"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.vinsalsace.com/en/vignoble-route-des-vins/histoire-et-culture/",
+    "title": "A historic land for great wines",
+    "publisher": "Conseil Interprofessionnel des Vins d’Alsace (CIVA)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.vinsalsace.com/en/tastes-and-colours/aoc/",
+    "title": "The appellations",
+    "publisher": "Conseil Interprofessionnel des Vins d’Alsace (CIVA)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3120",
+    "title": "Cahier des charges: Alsace",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.vinsalsace.com/en/terroirs/terroir-genius/",
+    "title": "Terroir genius",
+    "publisher": "Conseil Interprofessionnel des Vins d’Alsace (CIVA)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }

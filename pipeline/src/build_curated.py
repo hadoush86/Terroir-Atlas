@@ -74,14 +74,19 @@ RED_GLASS = {'text': 'General guidance for red wine: a stemmed glass with a wide
 WHITE_TEMP = {'text': 'General guide for white wine: 10–12 °C for lively, fruity whites, 12–14 °C for fuller ones.', 'general': True, 'src': [BIVB_TEMP]}
 WHITE_GLASS = {'text': 'General guidance for white wine: a stemmed glass with a narrower bowl than a red-wine glass, closing in at the top; fill it to about a third and hold it by the foot.', 'general': True, 'src': [BIVB_GLASS]}
 
+CDC6 = lambda n, name: {'url': f'https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/{n}', 'title': f'Cahier des charges: {name}', 'publisher': 'INAO / Ministère de l’Agriculture, via European Commission eAmbrosia', 'accessed': '2026-12-22', 'tier': 'official'}
+
 C = {}
 
 C['fr-chablis'] = {
+    'checked': '2026-12-22',
     'wine': 'Chablis', 'colour': 'white', 'grape': 'Chardonnay',
     'say': [{'text': 'Chablis', 'ipa': '/ʃaˈbliː/', 'easy': 'sha-BLEE', 'src': [WIKT('Chablis')]}],
     'style': {'text': 'Dry, lively white with citrus and floral notes over a mineral background. The higher levels gain structure, length and keeping power.', 'src': [CB_CH, CB_PETIT, CB_PC]},
     'taste': {'text': 'Petit Chablis: floral and citrus, light and zesty. Premier cru: structured, long, needs a little air. Grand cru: flint, linden, nuts and honey; a hint of mousseron mushroom is typical.', 'src': [CB_PETIT, CB_PC, CB_GC]},
     'oak': {'text': 'Oak barrels are used sparingly, mainly for premier and grand cru, and the share of new oak is often low.', 'src': [CB_MAKE]},
+    'grapes': {'text': '100 % Chardonnay, by the rules.', 'src': [CDC6(5287, 'Chablis')]},
+    'area': {'text': '3,720 ha in production for the Chablis appellation (2025), in 17 communes along the Serein valley near Auxerre. Slopes of Kimmeridgian marl, about 150 million years old and full of tiny comma-shaped oyster shells, lie under a cap of hard limestone, no higher than 320 m.', 'src': [CB_CH, CDC6(5287, 'Chablis')]},
     'levels': {'text': 'Of all Chablis wine: Chablis 65 %, Petit Chablis 21 %, Premier Cru 13 %, Grand Cru 1 %. There are 40 premier cru climats and 7 grand cru climats.', 'src': [CB_CH, CB_PETIT, CB_PC, CB_GC]},
     'temp': {'text': 'Petit Chablis 8 °C as an aperitif, 9–10 °C with food; Chablis and Premier Cru 10–11 °C; Grand Cru 12–14 °C.', 'src': [CB_SERVE]},
     'glass': {'text': 'A stemmed glass, wide at the base and narrowing at the top like a tulip; hold it by the foot.', 'src': [CB_SERVE]},
@@ -798,6 +803,56 @@ C['it-soave'] = {
     'foods': ['seafood', 'poultry', 'veg'],
     'try': [{'id': 'it-soave-superiore', 'why': 'The DOCG version from the same grapes'}, {'id': 'it-gambellara', 'why': 'The neighbouring Garganega white'}, {'id': 'it-lugana', 'why': 'White from Trebbiano di Soave, here called Turbiana'}],
     'producers': {'tiers': [], 'note': 'Tiers not given: no official or reliable source that ranks Soave producers has been checked. The names under “Producers to know” come from the Consorzio, unranked.'},
+}
+
+# ---------------------------------------------------------------- Batch 6 (France, 22 Dec 2026)
+WP6 = lambda page, name: S5(f'https://en.wikipedia.org/wiki/{page}', f'{name} (pronunciation)', 'Wikipedia (CC BY-SA 4.0)', 'reliable')
+BIVC = 'Bureau Interprofessionnel des Vins du Centre-Loire (BIVC)'
+SA_MAIN = S5('https://www.vins-centre-loire.com/en/les-vins-de-sancerre/', 'Sancerre wines', BIVC)
+SA_FOOD = S5('https://www.vins-centre-loire.com/en/accords-mets-et-vins/', 'Food and wine pairings', BIVC)
+
+C['fr-sancerre'] = {
+    'checked': '2026-12-22',
+    'wine': 'Sancerre', 'colour': 'white, with some red and rosé', 'grape': 'Sauvignon Blanc, Pinot Noir',
+    'say': [{'text': 'Sancerre', 'ipa': '[sɑ̃sɛʁ] (French)', 'easy': 'sahn-SAIR', 'src': [WP6('Sancerre', 'Sancerre')]}],
+    'taste': {'text': 'Whites are dry, lively and fruity, with citrus and minerality and a round, rich feel. Reds taste of cherry and morello cherry, firm and full with a long finish. Rosés are fruity and fresh.', 'src': [SA_MAIN]},
+    'style': {'text': 'White from Sauvignon Blanc, red and rosé from Pinot Noir. Soil shapes the wine: caillottes (pebbly limestone) give elegant wines with white flowers, or red fruit for the reds; terres blanches (marl) give powerful ones; silex (flint) brings white and yellow flowers.', 'src': [CDC6(1403, 'Sancerre')]},
+    'grapes': {'text': 'White: 100 % Sauvignon Blanc. Red and rosé: 100 % Pinot Noir.', 'src': [CDC6(1403, 'Sancerre')]},
+    'area': {'text': '3,053 ha in 14 villages on the left bank of the Loire, with about 300 growers and 163,500 hl a year (five-year average). Vines grow on often steep slopes at 180–350 m. White soils (terres blanches) lie on the western hills and flinty clay in the east.', 'src': [SA_MAIN, CDC6(1403, 'Sancerre')]},
+    'temp': {'text': '8–12 °C, the wine body’s guide for Centre-Loire wines.', 'src': [SA_FOOD]},
+    'glass': WHITE_GLASS,
+    'decant': NA('Not available: the wine body’s pages read give no decanting advice for Sancerre.'),
+    'age': {'text': 'Good young; some vintages keep well.', 'src': [CDC6(1403, 'Sancerre')]},
+    'food': {'text': 'White: fish, seafood and cheese; for example scallops, or roast asparagus with smoked haddock and grapefruit. Rosé: barbecues and dishes from around the world. Red: red meat, pizza and savoury tarts.', 'src': [SA_FOOD]},
+    'foods': ['seafood', 'cheese', 'meat', 'pasta'],
+    'try': [{'id': 'fr-menetou-salon', 'why': 'The neighbouring area, also Sauvignon Blanc and Pinot Noir'}, {'id': 'fr-pouilly-fume', 'why': 'Sauvignon Blanc from the other bank of the Loire'}, {'id': 'nz-marlborough', 'why': 'Sauvignon Blanc from the southern hemisphere'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official or reliable source that ranks Sancerre producers has been checked. The names under “Producers to know” come from the BIVC, unranked.'},
+}
+
+CIVA = 'Conseil Interprofessionnel des Vins d’Alsace (CIVA)'
+AL = 'https://www.vinsalsace.com/en/tastes-and-colours/'
+AL_AOC = S5(AL + 'aoc/', 'The appellations', CIVA)
+AL_BRO = S5('https://www.vinsalsace.com/assets/files/pro-formateurs/6941/d8-gb-2020_bat.pdf', 'Alsace wines (brochure, 2020)', CIVA)
+AL_FOOD = S5('https://www.vinsalsace.com/assets/files/pro-formateurs/6935/accord_mets-vins_alsace__c10_gb.pdf', 'Alsace wines with food (chart, 2019)', CIVA)
+AL_TER = S5('https://www.vinsalsace.com/en/terroirs/terroir-genius/', 'Terroir genius', CIVA)
+
+C['fr-alsace'] = {
+    'checked': '2026-12-22',
+    'wine': 'Alsace', 'colour': 'white, with some red, rosé and sweet', 'grape': 'Riesling, Pinot Gris, Gewürztraminer',
+    'say': [{'text': 'Alsace', 'ipa': '/ælˈsæs/', 'easy': 'al-SASS', 'src': [WP6('Alsace', 'Alsace')]}],
+    'taste': {'text': 'Most wines carry the name of their grape. Riesling is dry and fine, with citrus, flowers and minerals. Pinot Gris is full and smoky, with dried fruit. Gewürztraminer is rich and very aromatic. Muscat tastes of fresh grapes and is dry here. Pinot Noir gives cherry and raspberry.', 'src': [AL_BRO]},
+    'style': {'text': 'Fresh, aromatic wines with a clear acidity, sometimes with a light prickle. From dry and light (Sylvaner, Pinot Blanc, Riesling) to full and rounded (Pinot Gris, Gewürztraminer). Blends are sold as Edelzwicker. Sweet wines come from late-picked grapes (Vendanges Tardives) or noble rot (Sélection de Grains Nobles).', 'src': [CDC6(3120, 'Alsace'), AL_BRO]},
+    'grapes': {'text': 'Whites may use Auxerrois, Chasselas, Gewürztraminer, Muscat (Blanc and Rose à Petits Grains, Ottonel), Pinot Blanc, Pinot Gris, Pinot Noir, Riesling and Sylvaner; a wine named after a grape is made only from it. Reds and rosés are 100 % Pinot Noir. Savagnin Rose is allowed only for Klevener de Heiligenstein.', 'src': [CDC6(3120, 'Alsace')]},
+    'levels': {'text': 'AOC Alsace makes over 70 % of the region’s wine. Since 2011 a label may add a commune or a named site (lieu-dit), with stricter rules. The 51 Alsace Grands Crus, close to 5 % of production, and sparkling Crémant d’Alsace, about a quarter, are separate appellations. Vendanges Tardives and Sélection de Grains Nobles are aged at least 18 months.', 'src': [AL_AOC, CDC6(3120, 'Alsace')]},
+    'area': {'text': 'About 15,500 ha in a strip 120 km long at the foot of the Vosges, with vines mostly at 200–400 m. Sheltered by the mountains, it gets only 500–650 mm of rain a year. Faults have left a mosaic of soils: granite, shale, volcanic rock, sandstone, limestone and marl.', 'src': [AL_TER, CDC6(3120, 'Alsace')]},
+    'temp': {'text': '8–10 °C for Alsace whites; the wine body suggests room temperature for red Pinot Noir.', 'src': [AL_BRO, AL_FOOD]},
+    'glass': {'text': 'A long-stemmed tulip glass, not filled to the brim.', 'src': [AL_BRO]},
+    'decant': NA('Not available: the CIVA pages read give no decanting advice. Small tartrate crystals in the bottle are a natural deposit.'),
+    'age': {'text': 'Six months to five years is usually enough. The best vintages, Vendanges Tardives and Sélection de Grains Nobles gain from more time.', 'src': [AL_BRO]},
+    'food': {'text': 'Riesling: fish, shellfish, sushi, poultry, goat’s cheese and sauerkraut. Pinot Gris: foie gras, game, creamy dishes and Comté. Gewürztraminer: spicy or sweet-and-sour food and strong cheese such as Munster. Muscat: asparagus, or as an aperitif. Sylvaner: salads, oysters and raclette. Pinot Blanc: omelettes and quiche.', 'src': [AL_FOOD, AL_BRO]},
+    'foods': ['seafood', 'poultry', 'meat', 'pork', 'veg', 'cheese'],
+    'try': [{'id': 'de-pfalz', 'why': 'Riesling country just across the German border'}, {'id': 'de-mosel', 'why': 'Riesling from steep slate slopes'}, {'id': 'fr-cremant-d-alsace', 'why': 'The region’s sparkling wine'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official or reliable source that ranks Alsace producers has been checked. The name under “Producers to know” comes from the CIVA, unranked.'},
 }
 
 FOOD_TAGS = {'meat': 'Red meat and grills', 'poultry': 'Poultry and veal', 'pork': 'Pork and charcuterie', 'seafood': 'Fish and seafood',

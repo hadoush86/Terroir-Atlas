@@ -86,7 +86,24 @@ IT_PLANTED = {
         ['it-lugana', None, 'Lugana DOC (as Turbiana, the main grape by the rules)'],
     ],
 }
-for gid, rows in [*ES_PLANTED.items(), *IT_PLANTED.items()]:
+# French areas whose rules or wine body make the grape the main one (Batch 6, 2026-12-22); no planting shares are given
+FR_PLANTED = {
+    'viognier': [
+        ['fr-condrieu', None, 'Condrieu AOC (only Viognier, Inter Rhône)'],
+        ['fr-chateau-grillet', None, 'Château-Grillet AOC (only Viognier, Inter Rhône)'],
+    ],
+    'semillon': [
+        ['fr-sauternes', None, 'Sauternes AOC (the main grape, CIVB)'],
+        ['fr-barsac', None, 'Barsac AOC (the main grape, CIVB)'],
+    ],
+    'gamay-noir': [
+        ['fr-beaujolais', None, 'Beaujolais AOC (main grape for the reds, Inter Beaujolais)'],
+        ['fr-morgon', None, 'Morgon AOC (a Beaujolais cru, Inter Beaujolais)'],
+        ['fr-moulin-a-vent', None, 'Moulin-à-Vent AOC (a Beaujolais cru, Inter Beaujolais)'],
+        ['fr-fleurie', None, 'Fleurie AOC (a Beaujolais cru, Inter Beaujolais)'],
+    ],
+}
+for gid, rows in [*ES_PLANTED.items(), *IT_PLANTED.items(), *FR_PLANTED.items()]:
     existing = {x[0] for x in out[gid]}
     for row in rows:
         if row[0] not in existing:

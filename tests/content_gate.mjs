@@ -354,6 +354,13 @@ const EXPECTED_SEARCH = [
   ['Glera', 'grape', 'glera'],
   ['Prosecco', 'region', 'it-prosecco'],
   ['Verdicchio', 'grape', 'verdicchio-bianco'],
+  ['Chablis', 'region', 'fr-chablis'],
+  ['Sancerre', 'region', 'fr-sancerre'],
+  ['Alsace', 'region', 'fr-alsace'],
+  ['Viognier', 'grape', 'viognier'],
+  ['Sémillon', 'grape', 'semillon'],
+  ['Semillon', 'grape', 'semillon'],
+  ['Gamay', 'grape', 'gamay-noir'],
   ['Yantai', 'region', 'cn-yantai-pu-tao-jiu'],
   ['Bourgogne', 'region', 'fr-bourgogne'],
   ['Burgundy', 'region', 'fr-bourgogne'],
@@ -392,6 +399,7 @@ const EXPECTED_ORIGIN = [
   ['alvarinho', 'PT'], ['verdejo-blanco', 'ES'], ['godello', 'ES'],
   ['corvina-veronese', 'IT'], ['aglianico', 'IT'], ['calabrese', 'IT'],
   ['garganega', 'IT'], ['glera', 'IT'], ['verdicchio-bianco', 'IT'],
+  ['viognier', 'FR'], ['semillon', 'FR'], ['gamay-noir', 'FR'],
 ];
 for (const [gid, iso] of EXPECTED_ORIGIN) {
   const gObj = JSON.parse(fs.readFileSync(path.join(ROOT, `data/grapes/${gid}.json`), 'utf8'));
@@ -586,8 +594,44 @@ for (const gid of b5Grapes) {
   if (/“\s*”/.test(html)) hits.push(`b5:${gid}: empty pronunciation quotes`);
 }
 
+// 12. Batch 6 (France): clean English official texts, complete pages, honest gaps, at most 3 grapes for Beginner
+// words the offline translator left behind in the French texts
+const FR_GARBLE_RE = /\bquiet,? (?:and |dry |white |red |ros[eé] )*wines?\b|\bquiet, (?:white|red)|peaks peak|\bMarnous\b|\bmarnous\b|impermeable marne|\bressault\b|comma oysters|controlled designation of origin|fermentable sugar content \(glucose \+|milliequivalents per litre, or|Detailed information on the geographical area|Description of (?:the )?(?:natural|human) factors|\b(?:janvier|février|mars|avril|juin|juillet|août|septembre|octobre|novembre|décembre) \d{4}/;
+for (const bad of ['The wines are quiet, white, red', 'hills whose peaks peak between', 'small comma oysters', 'by decree of 14 novembre 1936']) if (!FR_GARBLE_RE.test(bad)) hits.push(`French garble self-test FAILED to catch "${bad}"`);
+for (const ok of ['still, dry white wines', 'decree of 14 November 1936']) if (FR_GARBLE_RE.test(ok)) hits.push(`French garble self-test: false alarm on "${ok}"`);
+const b6Regions = ['fr-chablis', 'fr-sancerre', 'fr-alsace'];
+const b6Grapes = ['viognier', 'semillon', 'gamay-noir'];
+const FOUR = ['Taste', 'Serving', 'Food pairings', 'Story and history'];
+for (const rid of b6Regions) {
+  const rec = JSON.parse(fs.readFileSync(path.join(ROOT, `data/regions/${rid}.json`), 'utf8'));
+  const cur = JSON.parse(fs.readFileSync(path.join(ROOT, `data/curated/${rid}.json`), 'utf8'));
+  for (const [k, t] of Object.entries(rec.official_texts || {})) {
+    if (t.translated_by !== 'editorial') hits.push(`b6:${rid}: official_texts.${k} is still raw machine translation`);
+    const m = t.text.match(FR_GARBLE_RE) || checkGarble(t.text);
+    if (m) hits.push(`b6:${rid}: garbled text in official_texts.${k}: "${m[0]}"`);
+  }
+  const yr = rec.classification?.year_created;
+  if (!yr?.value || !rec.history?.sources?.length) hits.push(`b6:${rid}: founding year or sourced history missing`);
+  if (FR_GARBLE_RE.test(yr?.note || '')) hits.push(`b6:${rid}: French left in the founding note`);
+  if (cur.grape.split(',').length > 3) hits.push(`b6:${rid}: more than 3 main grapes for Beginner`);
+  if (cur.checked !== '2026-12-22') hits.push(`b6:${rid}: curated page not re-checked`);
+  const html = await Panel.regionSheet(rid, null);
+  const beg = stripClass(html, 'expert-only'), exp = stripClass(html, 'beginner-only');
+  for (const h of [...FOUR, 'Pronunciation']) for (const [m, v] of [['beginner', beg], ['expert', exp]]) if (!v.includes(`<h2>${h}</h2>`)) hits.push(`b6:${rid} (${m}): missing <h2>${h}</h2>`);
+  if (/Minimum density|Maximum yield|Permitted grapes/i.test(beg)) hits.push(`b6:${rid} (beginner): legal detail leaked into Beginner`);
+  if (/data-open-study/i.test(beg)) hits.push(`b6:${rid} (beginner): 3D study leaked into Beginner`);
+  if (/“\s*”/.test(html)) hits.push(`b6:${rid}: empty pronunciation quotes`);
+}
+for (const gid of b6Grapes) {
+  const html = await Panel.grapeSheet(gid);
+  const beg = stripClass(html, 'expert-only'), exp = stripClass(html, 'beginner-only');
+  for (const h of [...FOUR, 'Pronunciation']) for (const [m, v] of [['beginner', beg], ['expert', exp]]) if (!v.includes(`<h2>${h}</h2>`)) hits.push(`b6:${gid} (${m}): missing <h2>${h}</h2>`);
+  if (!/<dt>Parents \(DNA\)<\/dt><dd[^>]*>[^<]{4,}/i.test(exp)) hits.push(`b6:${gid} (expert): missing Parents (DNA) row`);
+  if (/“\s*”/.test(html)) hits.push(`b6:${gid}: empty pronunciation quotes`);
+}
+
 if (hits.length) {
   console.error(`Content gate: ${hits.length} item(s) must not be published:\n` + hits.slice(0, 60).join('\n'));
   process.exit(1);
 }
-console.log(`Content gate: passed (${nData} data files, ${nCode} app files, ${countriesList.length} countries, ${sampleRegions.length} regions/subregions, ${sampleGrapes.length} grapes, ${EXPECTED_SEARCH.length} search checks, garble gate + self-test, Batch 4 and Batch 5 checks, price self-test, and all grapes origin-centered).`);
+console.log(`Content gate: passed (${nData} data files, ${nCode} app files, ${countriesList.length} countries, ${sampleRegions.length} regions/subregions, ${sampleGrapes.length} grapes, ${EXPECTED_SEARCH.length} search checks, garble gate + self-test, Batch 4, 5 and 6 checks, price self-test, and all grapes origin-centered).`);
