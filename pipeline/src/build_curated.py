@@ -1983,6 +1983,59 @@ C['hu-villany'] = {
     'producers': PROD11('Villány'),
 }
 
+from batch12_east import DM_PC, CO_PC, IS_PC, VIN, VIN_M, VIN_T
+COT12 = S5('https://www.cotnari.ro/?p=5393', 'Cotnari range', 'Cotnari winery', 'secondary')
+REV12 = lambda slug, title: S5(f'https://revino.ro/en/{slug}.html', title, 'Revino (Romanian wine guide)', 'secondary')
+FNG12 = REV12('feteasca-neagra-grape-wine-romania-a105', 'Fetească neagră')
+MIM12 = S5('https://castelmimi.md/en/wines/feteasca-neagra-governor/', 'Fetească neagră Governor', 'Castel Mimi (winery, Moldova)', 'secondary')
+AGL12 = S5('https://wineparis.com/newfront/product/77574', 'Malvazija Istarska Festigia, on the stand of Vinistra – Wines of Istria', 'Agrolaguna, via Wine Paris', 'secondary')
+
+C['ro-dealu-mare'] = {
+    'checked': '2026-12-22',
+    'wine': 'Dealu Mare', 'colour': 'Mostly known for red; also white, rosé and sparkling', 'grape': 'Fetească neagră, Merlot, Cabernet Sauvignon',
+    'say': [{'text': 'Dealu Mare', 'na': 'Wikipedia shows no pronunciation for this name.', 'src': [S5('https://en.wikipedia.org/wiki/Dealu_Mare', 'Dealu Mare', 'Wikipedia', 'secondary')]}],
+    'taste': {'text': 'Reds: ripe red fruit, dried plum and dark berries, sometimes cinnamon, with soft tannin. Whites: apricot, citrus and acacia flower.', 'src': [DM_PC]},
+    'style': {'text': 'Soft, full red wines from sunny hills. Romania’s own red grape, Fetească neagră, grows next to Cabernet Sauvignon and Merlot.', 'src': [DM_PC]},
+    'grapes': {'text': 'For reds, mainly Fetească neagră, Merlot and Cabernet Sauvignon, alone or blended. For whites, Fetească albă and Fetească regală are the local names to look for.', 'src': [DM_PC]},
+    'levels': {'text': 'Letters on the label tell how ripe the grapes were: C.M.D. (fully ripe), C.T. (late harvest) and C.I.B. (picked with noble rot, a helpful mould).', 'src': [DM_PC]},
+    'area': {'text': 'A chain of south-facing hills in south-east Romania, about 65 km long. The mountains behind keep out the cold wind.', 'src': [DM_PC]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': NO_DEC9('Dealu Mare'), 'age': NO_AGE9('Dealu Mare'),
+    'food': {'text': 'Red Fetească neagră: roast beef, lamb steak, game stew or roast duck.', 'src': [FNG12]},
+    'try': [{'id': 'ro-cotnari', 'why': 'The famous sweet whites of Romania'}, {'id': 'hu-villany', 'why': 'Soft, warm-climate reds from Hungary'}],
+    'producers': PROD11('Dealu Mare'),
+}
+C['ro-cotnari'] = {
+    'checked': '2026-12-22',
+    'wine': 'Cotnari', 'colour': 'White: sweet to dry', 'grape': 'Grasă de Cotnari, Fetească albă, Frâncușă',
+    'say': [{'text': 'Cotnari', 'ipa': '[kotˈnarʲ] (Romanian)', 'easy': 'kot-NAR', 'src': [S5('https://en.wikipedia.org/wiki/Cotnari', 'Cotnari', 'Wikipedia', 'secondary')]}],
+    'taste': {'text': 'Grasă de Cotnari: raisin, apricot, honeycomb, walnut and bitter almond, often sweet. Frâncușă: sharp, fresh and fruity.', 'src': [CO_PC]},
+    'style': {'text': 'Romania’s historic sweet wine. In long, dry autumns, noble rot, a helpful mould, dries the grapes on the vine. Drier wines are made too.', 'src': [CO_PC]},
+    'grapes': {'text': 'Four old local grapes make the traditional wine: Grasă de Cotnari, Fetească albă, Frâncușă and the scented Tămâioasă românească.', 'src': [CO_PC]},
+    'levels': {'text': 'Letters on the label tell how ripe the grapes were: C.M.D. (fully ripe), C.T. (late harvest) and C.I.B. (picked with noble rot).', 'src': [CO_PC]},
+    'area': {'text': 'A sheltered hillside in the north-east of Romania, close to the northern limit for vines in this part of Europe.', 'src': [CO_PC]},
+    'temp': {'text': '8–10 °C, says the Cotnari winery for its Grasă and Fetească albă.', 'src': [COT12]},
+    'glass': WHITE_GLASS, 'decant': NO_DEC9('Cotnari'),
+    'age': {'text': 'The sweet wines are suited to long ageing and turn amber. No checked source gives a number of years.', 'src': [CO_PC]},
+    'food': {'text': 'Sweet: fruit, nuts, desserts and cheese. Off-dry: salads, starters, fish and poultry.', 'src': [COT12]},
+    'try': [{'id': 'hu-tokaj', 'why': 'The great noble-rot wine of Hungary'}, {'id': 'ro-dealu-mare', 'why': 'Romania’s warm red wine hills'}],
+    'producers': PROD11('Cotnari'),
+}
+C['hr-hrvatska-istra'] = {
+    'checked': '2026-12-22',
+    'wine': 'Istria (Hrvatska Istra)', 'colour': 'Mostly white; also red, rosé, sweet and sparkling', 'grape': 'Malvasia Istriana (Malvazija istarska), Terrano (Teran), Merlot',
+    'say': [{'text': 'Istria', 'ipa': '/ˈɪs.tri.ə/ (English)', 'easy': 'IS-tree-uh', 'src': [WIKT5('Istria')]}],
+    'taste': {'text': 'Malvazija: acacia flower, apple, plum and apricot, with a light touch of bitter almond when riper. Teran: sour cherry, blackberry and a sharp, firm edge.', 'src': [VIN_M, VIN_T]},
+    'style': {'text': 'Fresh to full white wines from a peninsula in the Adriatic Sea, and a lively local red, Teran.', 'src': [IS_PC, VIN_M]},
+    'grapes': {'text': 'Malvazija istarska is the main white grape by far. Teran is the best-known local red. Merlot and Cabernet Sauvignon are also important.', 'src': [IS_PC, VIN_T]},
+    'levels': {'text': 'Two quality classes: “kvalitetno vino” (quality wine) and the stricter “vrhunsko vino” (top-quality wine).', 'src': [IS_PC]},
+    'area': {'text': 'The north-west corner of Croatia. Red clay lies near the coast and grey marl in the hills inland.', 'src': [IS_PC]},
+    'temp': {'text': 'Malvazija: 10–12 °C, says one Istrian winery for a fresh, dry one.', 'src': [AGL12]},
+    'glass': WHITE_GLASS, 'decant': NO_DEC9('Istria'), 'age': NO_AGE9('Istria'),
+    'food': {'text': 'Malvazija: white fish, shellfish, asparagus risotto, truffle dishes and soft cheese.', 'src': [AGL12]},
+    'try': [{'id': 'si-slovenska-istra', 'why': 'The Slovenian side of the same peninsula'}, {'id': 'it-carso', 'why': 'Malvasia Istriana and the Teran grape across the border in Italy'}],
+    'producers': PROD11('Istria'),
+}
+
 FOOD_TAGS = {'meat': 'Red meat and grills', 'poultry': 'Poultry and veal', 'pork': 'Pork and charcuterie', 'seafood': 'Fish and seafood',
              'pasta': 'Pasta and pizza', 'veg': 'Salads and vegetables', 'cheese': 'Cheese'}
 

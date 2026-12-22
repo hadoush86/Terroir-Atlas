@@ -262,6 +262,17 @@ EAST12_PLANTED = {
         ['hu-eger', None, 'Eger (Wines of Hungary)'],
         ['hu-villany', None, 'Villány (Wines of Hungary)'],
     ],
+    'feteasca-neagra': [
+        ['ro-dealu-mare', None, 'Dealu Mare (rule book, ONVPV)'],
+        ['ro-cotnari', None, 'Cotnari (rule book, ONVPV)'],
+    ],
+    'feteasca-alba': [
+        ['ro-cotnari', None, 'Cotnari (one of the four traditional grapes, ONVPV)'],
+        ['ro-dealu-mare', None, 'Dealu Mare (rule book, ONVPV)'],
+    ],
+    'malvasia-istriana': [
+        ['hr-hrvatska-istra', None, 'Hrvatska Istra (most planted white grape, rule book)'],
+    ],
     'kadarka-kek': [
         ['hu-szekszard', None, 'Szekszárd (Wines of Hungary)'],
         ['hu-kunsag', None, 'Kunság (Wines of Hungary)'],

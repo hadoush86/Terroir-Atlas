@@ -1489,6 +1489,49 @@ G.update({
 },
 })
 
+from batch12_east import DM_PC, CO_PC, IS_PC, VIN_M
+REV12 = lambda slug, title: S5(f'https://revino.ro/en/{slug}.html', title, 'Revino (Romanian wine guide)', 'secondary')
+FNG12, FAL12 = REV12('feteasca-neagra-grape-wine-romania-a105', 'Fetească neagră'), REV12('feteasca-alba-grape-vine-wine-romania-a114', 'Fetească albă')
+MIM12 = S5('https://castelmimi.md/en/wines/feteasca-neagra-governor/', 'Fetească neagră Governor', 'Castel Mimi (winery, Moldova)', 'secondary')
+COT12 = S5('https://www.cotnari.ro/?p=5393', 'Cotnari range', 'Cotnari winery', 'secondary')
+AGL12 = S5('https://wineparis.com/newfront/product/77574', 'Malvazija Istarska Festigia, on the stand of Vinistra – Wines of Istria', 'Agrolaguna, via Wine Paris', 'secondary')
+DEC12 = S5('https://www.decanter.com/wine/croatia/the-life-and-soul-of-istrian-winemaking/', 'The life and soul of Istrian winemaking (sponsored by Vinistra)', 'Decanter', 'secondary')
+G.update({
+'feteasca-neagra': {
+    'grown_in': 'Romania, in most wine areas, above all in the south and east; also Moldova',
+    'say': {'text': 'Fetească neagră', 'ipa': '[feˈte̯askə ˈne̯aɡrə] (Romanian)', 'easy': 'feh-TYAS-kuh NYAH-gruh', 'src': [S5('https://en.wikipedia.org/wiki/Feteasc%C4%83_neagr%C4%83', 'Fetească neagră', 'Wikipedia', 'secondary')]},
+    'taste': {'text': 'Dried plum, blackberry, black cherry and cinnamon. Medium to full body, soft tannin and good acidity.', 'src': [DM_PC, FNG12]},
+    'serving': {'text': '15–18 °C, says one winery in Moldova for its full, barrel-aged one.', 'src': [MIM12]},
+    'food': {'text': 'Roast beef, lamb steak, wild boar or venison goulash, roast duck, coq au vin, ratatouille.', 'src': [FNG12]},
+    'food_tags': ['red meat', 'game', 'poultry'],
+    'history': {'text': 'It has been grown for hundreds of years in what is now eastern and southern Romania. The name means “black maiden”. Its parents are not known in the international vine catalogue.', 'src': [FNG12, VIVC9(4120, 'Fetească neagră')]},
+    'about': {'text': 'The leading local red grape of Romania. The vine copes well with frost and drought but gives a small crop. It makes rosé, soft young reds and serious wines aged in oak.', 'src': [FNG12]},
+    'try': [{'id': 'ro-dealu-mare', 'why': 'Soft, full reds from sunny hills', 'src': [DM_PC]}, {'id': 'ro-cotnari', 'why': 'A little red from a famous white wine area', 'src': [CO_PC]}],
+},
+'feteasca-alba': {
+    'grown_in': 'Romania, in most wine areas; also Moldova and Hungary',
+    'say': {'text': 'Fetească albă', 'ipa': '[feˈte̯askə ˈalbə] (Romanian)', 'easy': 'feh-TYAS-kuh AL-buh', 'src': [S5('https://en.wikipedia.org/wiki/Feteasc%C4%83_alb%C4%83', 'Fetească albă', 'Wikipedia', 'secondary')]},
+    'taste': {'text': 'Citrus, linden blossom, pear and exotic fruit. With time come wild flowers, hay and ripe apricot. Fine and balanced.', 'src': [FAL12, DM_PC]},
+    'serving': {'text': '8–10 °C, says the Cotnari winery for its own.', 'src': [COT12]},
+    'food': {'text': 'White meat, fish and lightly spiced dishes, or as an aperitif. Sweeter ones: fruit, nuts, desserts and cheese.', 'src': [FAL12, COT12]},
+    'food_tags': ['seafood', 'poultry'],
+    'history': {'text': 'An old local grape, grown here before phylloxera, a pest that killed most vines, arrived in the 1880s. The name means “white maiden”. Its parents are not known in the international vine catalogue.', 'src': [FAL12, CO_PC, VIVC9(4119, 'Fetească albă')]},
+    'about': {'text': 'An early-ripening grape that stands frost well, so it suits cool northern areas. It is one of the four traditional grapes of Cotnari. In Hungary it is called Leányka.', 'src': [FAL12, CO_PC, VIVC9(4119, 'Fetească albă')]},
+    'try': [{'id': 'ro-cotnari', 'why': 'Elegant wines, dry to sweet', 'src': [CO_PC]}, {'id': 'ro-dealu-mare', 'why': 'Pear, exotic fruit and acacia honey', 'src': [DM_PC]}],
+},
+'malvasia-istriana': {
+    'grown_in': 'Croatia: Istria; also Slovenia and north-east Italy',
+    'say': {'text': 'Malvazija istarska', 'na': 'Wikipedia shows no pronunciation for this name.', 'src': [S5('https://en.wikipedia.org/wiki/Malvazija_istarska', 'Malvazija istarska', 'Wikipedia', 'secondary')]},
+    'taste': {'text': 'Acacia flower, apple, plum, apricot and citrus, with a light touch of bitter almond when riper. Full and round, with medium acidity.', 'src': [VIN_M]},
+    'serving': {'text': '10–12 °C, says one Istrian winery for a fresh, dry one.', 'src': [AGL12]},
+    'food': {'text': 'White fish, shellfish, asparagus risotto, truffle dishes, white meat and soft cheese.', 'src': [AGL12]},
+    'food_tags': ['seafood', 'poultry', 'cheese'],
+    'history': {'text': 'Vine and DNA studies show that it is not the same as the other grapes called Malvasia, so it is seen as Istria’s own. The name comes from Monemvasia, a town in Greece. Its parents are not known in the international vine catalogue.', 'src': [VIN_M, VIVC9(7269, 'Malvasia Istriana')]},
+    'about': {'text': 'The main white grape of Istria. Croatia has about 1,509 hectares. Most wines are drunk young and fresh, but some age in acacia wood. There are also sparkling, sweet and orange versions.', 'src': [DEC12, IS_PC]},
+    'try': [{'id': 'hr-hrvatska-istra', 'why': 'Its home, on the Adriatic', 'src': [IS_PC]}, {'id': 'it-carso', 'why': 'The same grape on Italian limestone', 'src': [S5('https://en.wikipedia.org/wiki/Malvazija_istarska', 'Malvazija istarska', 'Wikipedia', 'secondary')]}],
+},
+})
+
 if __name__ == '__main__':
     PRICE_KEY = re.compile(r'price|cost|budget|prix|preis|precio|prezzo', re.I)
     PRICE_VAL = re.compile(r'\b(?:prices?|priced|pricing|per\s+bottle)\b|[€£]\s*\d|\d\s*[€£]|\$\s*\d|\b(?:EUR|USD|GBP)\s*\d|\d\s*(?:EUR|USD|GBP)\b', re.I)

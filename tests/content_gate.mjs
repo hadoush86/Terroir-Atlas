@@ -307,6 +307,7 @@ const EXPECTED_SEARCH = [
   ['Kakheti', 'region', 'ge-kakheti-kakhuri'], ['Kartli', 'region', 'ge-atenuri'], ['Bekaa', 'region', 'lb-bekaa-valley'], ['Obaideh', 'region', 'lb-bekaa-valley'], ['Obeidi', 'region', 'lb-bekaa-valley'],
   ['Saperavi', 'grape', 'saperavi'], ['Rkatsiteli', 'grape', 'rkatsiteli'], ['Chinuri', 'grape', 'chinuri'],
   ['Tokaj', 'region', 'hu-tokaj'], ['Eger', 'region', 'hu-eger'], ['Villany', 'region', 'hu-villany'], ['Egri Bikaver', 'region', 'hu-eger'], ['Furmint', 'grape', 'furmint'], ['Harslevelu', 'grape', 'harslevelue'], ['Kadarka', 'grape', 'kadarka-kek'],
+  ['Dealu Mare', 'region', 'ro-dealu-mare'], ['Cotnari', 'region', 'ro-cotnari'], ['Istria', 'region', 'hr-hrvatska-istra'], ['Feteasca Neagra', 'grape', 'feteasca-neagra'], ['Feteasca Alba', 'grape', 'feteasca-alba'], ['Malvazija', 'grape', 'malvasia-istriana'],
   ['Sauvignon', 'grape', 'sauvignon-blanc'],
   ['Sauvignon Blanc', 'grape', 'sauvignon-blanc'],
   ['Cabernet Sauvignon', 'grape', 'cabernet-sauvignon'],
@@ -1005,8 +1006,8 @@ for (const gid of b11Grapes) {
 
 // 21. Batch 12 (Georgia, Lebanon, Hungary, Romania, Croatia): complete pages in plain English, honest gaps
 const b12Areas = ['ge-kakheti-kakhuri', 'ge-atenuri', 'lb-bekaa-valley'];
-const b12Regions = ['hu-tokaj', 'hu-eger', 'hu-villany'];
-const b12Grapes = ['saperavi', 'rkatsiteli', 'chinuri', 'furmint', 'harslevelue', 'kadarka-kek'];
+const b12Regions = ['hu-tokaj', 'hu-eger', 'hu-villany', 'ro-dealu-mare', 'ro-cotnari', 'hr-hrvatska-istra'];
+const b12Grapes = ['saperavi', 'rkatsiteli', 'chinuri', 'furmint', 'harslevelue', 'kadarka-kek', 'feteasca-neagra', 'feteasca-alba', 'malvasia-istriana'];
 for (const rid of [...b12Areas, ...b12Regions]) {
   const rec = JSON.parse(fs.readFileSync(path.join(ROOT, `data/regions/${rid}.json`), 'utf8'));
   const cur = JSON.parse(fs.readFileSync(path.join(ROOT, `data/curated/${rid}.json`), 'utf8'));

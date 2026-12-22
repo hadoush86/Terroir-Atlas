@@ -13,8 +13,25 @@
   "register_id": "PDO-HR-A1652",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 2011,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2011_03_31_699.html",
+     "title": "Regulation changing the list of protected wine names, NN 31/2011 (in Croatian)",
+     "publisher": "Narodne novine (official gazette of Croatia)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/40080",
+     "title": "Hrvatska Istra: product specification PDO-HR-A1652 (in Croatian)",
+     "publisher": "Ministry of Agriculture of Croatia, via European Commission eAmbrosia",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "A regulation of March 2011 put “Hrvatska Istra” on Croatia’s list of protected wine names. The EU register dates its protection from 2013, when Croatia joined the EU."
   },
   "governing_body": null,
   "eu_protection_date": "2013-07-01"
@@ -114,7 +131,7 @@
     "why": "ambiguous: [3626, 7921, 9987, 9989, 12374, 25285]"
    }
   ],
-  "note": "Every variety the product specification permits. Which of them are the main grapes, and any blending rules, are not read from the specification yet.",
+  "note": "The rule book names Malvazija istarska as the most important white grape, and Merlot, Teran, Cabernet Sauvignon, Refošk and Frankovka as the most important reds. Refošk has no link here, because the vine catalogue uses that name for more than one grape.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -160,7 +177,21 @@
    "sauvignon-blanc": "Sauvignon",
    "friulano": "Sauvignonasse"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "principal": [
+   "malvasia-istriana",
+   "merlot-noir",
+   "terrano",
+   "cabernet-sauvignon",
+   "blaufraenkisch"
+  ],
+  "principal_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/40080",
+   "title": "Hrvatska Istra: product specification PDO-HR-A1652 (in Croatian)",
+   "publisher": "Ministry of Agriculture of Croatia, via European Commission eAmbrosia",
+   "accessed": "2026-12-22",
+   "tier": "official"
+  }
  },
  "styles": {
   "eu_categories": [
@@ -170,10 +201,24 @@
    "Wine"
   ],
   "rules": {
-   "max_yield_hl_ha": 84.0,
-   "max_yield_kg_ha": 12000.0
+   "max_yield_hl_ha": 84,
+   "max_yield_kg_ha": 12000,
+   "ageing": [
+    {
+     "term": "Archive wine (Arhivsko vino)",
+     "rule": "At least 5 years in the cellar, 3 of them in bottle"
+    }
+   ],
+   "note": "The yield limits are for quality wine. For top-quality wine: 11,000 kg of grapes and 66 hl per hectare. The rule book sets no planting density."
   },
   "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/40080",
+    "title": "Hrvatska Istra: product specification PDO-HR-A1652 (in Croatian)",
+    "publisher": "Ministry of Agriculture of Croatia, via European Commission eAmbrosia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
     "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
@@ -186,36 +231,36 @@
  },
  "official_texts": {
   "wine": {
-   "text": "Quality wine with controlled geographical origin and premium wine with controlled geographical origin (white wine)\n\nDepending on site, microclimate, variety, and how the grapes are processed, vinified and matured, white wines of normal harvest from the Hrvatska Istra subregion reach the market crystal clear, greenish-yellow to golden yellow, of medium to high alcohol, with balanced acidity, rich in extract, with pronounced aromas (fruity, floral, spicy).\n\nQuality wine with controlled geographical origin and premium wine with controlled geographical origin (red wine)\n\nDepending on site, microclimate, variety, and how the grapes are processed, vinified and matured, red wines of normal harvest reach the market clear, and the colour ranges from violet with bluish tones to dark red; they are of medium to high alcohol, moderate to pronounced acidity, balanced tannin ripeness, and pronounced fruit aromas. Wines from the Teran variety have a characteristic ruby-red colour that shows violet tones when swirled.\n\nDepending on the production method and how the wine is kept, they have pronounced and persistent aromas with a characteristic, recognisable fruity character. More mature wines have relatively high total acidity and a certain astringency.\n\nQuality wine with controlled geographical origin and premium wine with controlled geographical origin (dessert wine)\n\nDessert wines are made by a special method of processing overripe or dried grapes.\n\nThey are of more intense shades of yellow, higher in alcohol, and complex and rich on nose and palate.\n\nLiqueur wine. Liqueur wines, whose style and quality-defining characteristics depend on the varieties and the production technology, made with concentrated must and wine distillate, carry the marks of both ripe grapes and the particular production methods. They range from less sweet to very sweet wines, with a pronounced alcoholic note on nose and palate and a rich, clean taste.\n\nPremium sparkling wine. Sparkling wines are marked by pronounced typical freshness and attractive perlage. As they are mostly made from blends of varieties, their aroma and taste are complex and attractive.\n\nQuality semi-sparkling (biser) wine. They are marked by pronounced typical freshness and attractive perlage. As they are mostly made from blends of varieties, their aroma and taste are complex and attractive.",
-   "original": "Kvalitetno vino s kontroliranim zemljopisnim podrijetlom i Vrhunsko vino s kontroliranim zemljopisnim podrijetlom (bijelo vino)\n\nOvisno o položaju, mikroklimatskim uvjetima, sorti, načinu prerade grožđa, vinifikacije i dozrijevanja, bijela vina redovite berbe podregije Hrvatska Istra na tržište dolaze kao kristalno bistra, zelenkasto žute do zlatno žute boje, srednje su do jako alkoholna, uravnoteženih kiselina, ekstraktna, izraženih aroma (voćnih, cvjetnih, začinskih).\n\nKvalitetno vino s kontroliranim zemljopisnim podrijetlom i Vrhunsko vino s kontroliranim zemljopisnim podrijetlom (crno vino)\n\nOvisno o položaju, mikroklimatskim uvjetima, sorti, načinu prerade grožđa, vinifikacije i dozrijevanja, crna vina redovite berbe na tržište dolaze kao bistra, a boja varira od ljubičaste s modrim tonovima do tamno crvene, srednje su do jako alkoholna, umjerene do izražene kiselosti, uravnoteženog intenziteta zrelosti tanina, te izraženih voćnih aroma. Vina proizvedena od sorte Teran su karakteristične rubin crvene boje koja pri kružnom okretanju daje ljubičaste tonove.\n\nOvisno o metodi proizvodnje i načinu čuvanja vina, izraženih su i trajnih aroma s karakterističnim i prepoznatljivim voćnim karakterom. Zrelija vina imaju relativno visok sadržaj ukupnih kiselina i određenu nijansu trpkosti.\n\nKvalitetno vino s kontroliranim zemljopisnim podrijetlom i Vrhunsko vino s kontroliranim zemljopisnim podrijetlom (desertno vino)\n\nDesertna vina dobivena su posebnim načinom prerade prezrelog ili prosušenog grožđa.\n\nIntenzivnijih su nijansi žute boje, jače alkoholna, te kompleksnog i bogatog mirisa i okusa.\n\nLikersko vino Likerska vina, stilom i svojstvima koja određuju kakvoću, ovisno o sortimentu i tehnologiji proizvodnje, uz upotrebu koncentriranog mošta i vinskog destilata, nose obilježja i zrelog grožđa i specifičnosti tehnoloških postupaka. Mogu varirati od manje do izrazito slatkih vina, s naglašenom alkoholnom mirisnom i okusnom notom, bogatog, čistog okusa.\n\nVrhunsko pjenušavo vino Pjenušava vina odlikuju se izraženom tipičnom svježinom i privlačnim perlanjem. Budući da se uglavnom proizvode od mješavina sorata, kompleksnog su i privlačnog mirisa i okusa.\n\nKvalitetno biser vino Odlikuju se izraženom tipičnom svježinom i privlačnim perlanjem. Budući da se uglavnom proizvode od mješavina sorata, kompleksnog su i privlačnog mirisa i okusa.",
+   "text": "Istria makes mostly white wine, above all from the Malvazija grape.\n\nThe whites are greenish to golden yellow, medium to strong in alcohol, with balanced acidity and scents of fruit, flowers and spice.\n\nThe reds have clear fruit and medium to high acidity. The local red is Teran: ruby with violet tints, with raspberry, blueberry, forest fruit and violet. It is sharp and a little rough, but full.\n\nThere are also sweet wines from dried grapes, fortified wines and sparkling wines.",
+   "original": "bijela vina […] kristalno bistra, zelenkasto žute do zlatno žute boje, srednje su do jako alkoholna, uravnoteženih kiselina, ekstraktna, izraženih aroma (voćnih, cvjetnih, začinskih). […] Vina proizvedena od sorte Teran su karakteristične rubin crvene boje […] (crno voće, malina, borovnica, prezrela višnja, šumsko voće te cvjetnim primjesama ljubičica).",
    "lang": "hr",
    "machine_translated": true,
-   "translated_by": "assistant",
+   "translated_by": "editorial",
    "sources": [
     {
-     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/gi-applications/id/15253",
-     "title": "eAmbrosia single document PDO-HR-A1652, section 4 (description of the wines)",
-     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
-     "accessed": "2026-12-15",
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/40080",
+     "title": "Hrvatska Istra: product specification PDO-HR-A1652 (in Croatian)",
+     "publisher": "Ministry of Agriculture of Croatia, via European Commission eAmbrosia",
+     "accessed": "2026-12-22",
      "tier": "official",
-     "note": "Section text saved in pipeline/raw/hr_sd/hr_wine_desc.json; analytical tables left out."
+     "note": "Translated for this atlas from the official Croatian text; the original is shown alongside."
     }
    ]
   },
   "link": {
-   "text": "Utjecaji zapadne zračne cirkulacije i okruženosti morem s tri strane na sjevernom rubu Jadranskog mora čine klimatske uvjete u Istri različitim od ostalih područja u svijetu. Takvi okolišni uvjeti uzrokuju uglavnom blage i vlažne zime, topla i suha ljeta (mediteranska i submediteranska klima), bez ekstremno visokih i niskih temperatura koje mogu biti nepovoljne za rast i razvoj vinove loze. U Istri se razlikuju područja mediteranskog podneblja (zapadni i južni dio gdje je smještena većina vinograda), te submediteranska područja pod određenim utjecajem kontinentalne klime (srednji i sjeveroistočni dio), što omogućuje veliku raznolikost proizvoda od grožđa i vina. Klima područja ZOI Hrvatska Istra karakterizirana je nešto višom prosječnom količinom oborina Stvoreno dana 28-03-2017 09:45:00 Postojeći nazivi vina – Tehnička dokumentacija 5 /10 (godišnje 907 mm, u vegetaciji 421 mm) u odnosu na južnije krajeve. Isto tako, prosječne temperature (godišnja 13,9 °C, u vegetaciji 19,5 °C) nešto su niže su u odnosu na južnija primorska područja, a više u odnosu na kontinentalna područja. Izražene razlike u temperaturi između dana i noći pogoduju očuvanju kiselina, tvari sortne arome (terpeni, tioli, itd.), te tvari boje kod crnog grožđa (antocijani). Uz specifičnosti tla i reljefa, navedene karakteristike klime značajno su utjecale i na karakteristični sortiment ZOI Hrvatska Istra u odnosu na ostala područja ZOI u Hrvatskoj. U području ZOI Hrvatska Istra uspješno se uzgajaju i pravovremeno dozrijevaju sorte II i III epohe, ali se uspješno uzgajaju i sorte IV epohe, koje su karakterizirane nešto kasnijim dozrijevanjem. Dvije vrlo značajne domaće sorte, Malvazija Istarska i Teran, uzgajaju se u svega nekoliko prekograničnih vinogradarskih regija te se u zanemarivo maloj mjeri uzgajaju u ostatku Hrvatske. Agroekološki uvjeti u ZOI Hrvatska Istra omogućuju proizvodnju svježih i srednje alkoholnih vina s ugodnom kiselošću i svježinom, ali se uspješno proizvode i alkoholnija, ekstraktnija te aromatski i okusno kompleksnija vina, pogodna i za dulje dozrijevanje. Većina sorti u uzgoju nema problema s postizanjem relativno visokih udjela alkohola uz zadržavanje kiselosti i svježine. Vino: Zbog navedenih specifičnosti klime i tla područja ZOI Hrvatska Istra, uz ljudske čimbenike, proizvode se vina specifičnih karakteristika, različitih u odnosu na ostale vinogradarske regije u svijetu, a sortiment koji se u Istri uzgaja također čini značajnu razliku. …",
-   "original": null,
+   "text": "Istria is a peninsula in the north of the Adriatic. The sea lies on three sides, so winters are mild and summers are hot and dry. The average temperature is 13.9 °C, with 907 mm of rain and about 2,400 hours of sun a year.\n\nPeople speak of three Istrias. “Red Istria”, by the west and south coast, has red clay over limestone. Most vines grow there. “Grey Istria”, in the middle, has hills of marl and sandstone. “White Istria”, in the north-east, is mountain country with few vines.",
+   "original": "od niske vapnenačke zaravni zapadnog i južnog dijela poluotoka koja je na mnogim mjestima prekrivena crvenicom (tzv. „crvena Istra“) uzdiže se područje flišnoga pobrđa bogatog vodom (tzv. „siva Istra“) te dalje prema sjeveroistoku brdsko planinsko područje Ćićarije (tzv. „bijela Istra“). […] Srednja godišnja temperatura u Istri je 13,9 °C",
    "lang": "hr",
-   "machine_translated": false,
-   "translated_by": null,
+   "machine_translated": true,
+   "translated_by": "editorial",
    "sources": [
     {
-     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-     "title": "eAmbrosia single document PDO-HR-A1652",
-     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
-     "accessed": "2026-12-12",
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/40080",
+     "title": "Hrvatska Istra: product specification PDO-HR-A1652 (in Croatian)",
+     "publisher": "Ministry of Agriculture of Croatia, via European Commission eAmbrosia",
+     "accessed": "2026-12-22",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PDO-HR-A1652_sd0.txt. Official text in Croatian (no offline translation model for this language)."
+     "note": "Translated for this atlas from the official Croatian text; the original is shown alongside."
     }
    ]
   }
@@ -229,22 +274,60 @@
      "Refosco"
     ],
     "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
-   },
-   {
-    "what": "Wine colour",
-    "names": [
-     "Likersko vino",
-     "Vrhunsko pjenušavo vino",
-     "Kvalitetno biser vino"
-    ],
-    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 2013-07-01; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
-  "checked": "2026-12-15"
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "In the 1st century, the Roman writer Pliny praised a wine called Pucinum, which is thought to come from Istria. He says that the empress Livia owed her 82 years to it. Vineyards are named at an assembly of 804. By 1880 the red grape Teran covered most of the land under vine. Then diseases and phylloxera, a pest that kills vines, did great harm. A wine institute opened in Poreč in 1875 and still works today. In the 20th century, white Malvazija took the lead from Teran.",
+  "key_dates": [
+   {
+    "year": 804,
+    "event": "Istrian vineyards are named at the assembly of Rižana"
+   },
+   {
+    "year": 1875,
+    "event": "The wine institute opens in Poreč"
+   },
+   {
+    "year": 1891,
+    "event": "Istrian wines at the exhibition in Zagreb, with Malvazija among them"
+   },
+   {
+    "year": 1994,
+    "event": "First yearly Vinistra wine fair"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/40080",
+    "title": "Hrvatska Istra: product specification PDO-HR-A1652 (in Croatian)",
+    "publisher": "Ministry of Agriculture of Croatia, via European Commission eAmbrosia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://vinistra.hr/hr/povijest-vinarstva",
+    "title": "History of winemaking in Istria (in Croatian)",
+    "publisher": "Vinistra (association of Istrian winegrowers and winemakers)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://vinistra.hr/hr/malvazija-istarska",
+    "title": "Malvazija istarska (in Croatian)",
+    "publisher": "Vinistra (association of Istrian winegrowers and winemakers)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://vinistra.hr/hr/teran",
+    "title": "Teran (in Croatian)",
+    "publisher": "Vinistra (association of Istrian winegrowers and winemakers)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }

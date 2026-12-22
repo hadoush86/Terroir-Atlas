@@ -14,7 +14,16 @@
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "sources": [
+    {
+     "url": "https://www.onvpv.ro/sites/default/files/caiet_sarcini_doc_cotnari_aprobat_rue_1913_2021_categorii_modif_cf_cerere_1316_10.07.2024_no_track_changes.pdf",
+     "title": "Cotnari: product specification, version of July 2024 (in Romanian)",
+     "publisher": "ONVPV, Romanian national office of vine and wine products",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "The rule book does not say when the name was first protected. The first written record of vines in the area dates from 1384. The EU register dates its protection from 2007."
   },
   "governing_body": null,
   "eu_protection_date": "2007-05-10"
@@ -90,7 +99,7 @@
     "why": "ambiguous: [12246, 25546]"
    }
   ],
-  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "note": "The four traditional grapes are Grasă de Cotnari, Fetească albă, Tămâioasă românească and Frâncușă. Tămâioasă românească has no link here, because the vine catalogue uses that name for more than one grape.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -114,27 +123,49 @@
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal_source": {
-   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-   "title": "eAmbrosia single document PDO-RO-A0135",
-   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
-   "accessed": "2026-12-13",
-   "tier": "official",
-   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-RO-A0135_sd0.txt."
-  }
+   "url": "https://www.onvpv.ro/sites/default/files/caiet_sarcini_doc_cotnari_aprobat_rue_1913_2021_categorii_modif_cf_cerere_1316_10.07.2024_no_track_changes.pdf",
+   "title": "Cotnari: product specification, version of July 2024 (in Romanian)",
+   "publisher": "ONVPV, Romanian national office of vine and wine products",
+   "accessed": "2026-12-22",
+   "tier": "official"
+  },
+  "principal": [
+   "grasa-de-cotnari",
+   "feteasca-alba",
+   "francuse"
+  ]
  },
  "styles": {
   "eu_categories": [
-   "Quality Aromatic Sparkling Wine",
+   "Wine",
    "Quality Sparkling Wine",
-   "Wine"
+   "Quality Aromatic Sparkling Wine",
+   "Semi-Sparkling Wine"
   ],
   "rules": {
-   "max_yield_hl_ha": 105.0,
-   "max_yield_kg_ha": 14000.0,
-   "min_planting_density_vines_ha": 3330.0,
-   "irrigation": "allowed"
+   "max_yield_hl_ha": 120,
+   "max_yield_kg_ha": 16000,
+   "min_planting_density_vines_ha": 3330,
+   "ageing": [
+    {
+     "term": "Still wine",
+     "rule": "The rule book sets no minimum ageing"
+    },
+    {
+     "term": "Sparkling wine labelled “traditional method”",
+     "rule": "At least 9 months on the lees"
+    }
+   ],
+   "note": "The yield limit depends on the grape and the harvest term. The figure shown is the highest, for Frâncușă picked fully ripe (C.M.D.). For Grasă de Cotnari it is 105 hl per hectare (C.M.D.), 90 hl (C.T.) or 75 hl (C.I.B.). In good years up to 20% more is allowed."
   },
   "sources": [
+   {
+    "url": "https://www.onvpv.ro/sites/default/files/caiet_sarcini_doc_cotnari_aprobat_rue_1913_2021_categorii_modif_cf_cerere_1316_10.07.2024_no_track_changes.pdf",
+    "title": "Cotnari: product specification, version of July 2024 (in Romanian)",
+    "publisher": "ONVPV, Romanian national office of vine and wine products",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
     "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
@@ -147,36 +178,36 @@
  },
  "official_texts": {
   "wine": {
-   "text": "Analytical and organoleptic characteristics Analytical characteristics: 1. for wines bearing the traditional term C.M.D.: ALBE / ROZE: -actual alcoholic strength at least 11% vol. -total sugars, glucose + fructose, g / l, Depending on the type of wine - total acidity (tartaric acid): minimum 4,5 g / l - volatile acidity: maximum 18 milliequivalents per litre or 1,08 g / l acetic acid; -non-reducing dry extract: minimum 20 g / l - total sulphur dioxide: maximum 200 mg / l, for dry wines - total sulphur dioxide: maximum 250 mg / l, for wines whose sugar content expressed by the sum of glucose + fructose is equal to or greater than 5 g / l ROSHII - alcoholic strength acquired at least 12% vol. -total sugars, glucose + fructose, g / l, depending on the type of wine - total acidity (tartaric acid): minimum 4,5 g / l - volatile acidity, maximum 20 milliequivalents per litre or 1,2 g / l acetic acid; -non-reducing dry extract: minimum 21 g / l - total sulphur dioxide: maximum 150 mg / l for dry wines - total sulphur dioxide: maximum 200 mg / l for wines whose sugar content by the sum of glucose + fructose is equal to or greater than 5 g / l 2. for wines bearing the traditional term C.T.: ALBE / ROZE: -actual alcoholic strength at least 12.% vol....",
-   "original": "Caracteristicile analitice si organoleptice Caracteristici analitice: 1. pentru vinurile care vor purta menţiunea tradiţională C.M.D. : ALBE/ROZE: -tărie alcoolică dobândită minim 11 % vol. -zaharuri totale, glucoză+fructoză, g/l, În funcţie de tipul vinului -aciditate totală ( acid tartric ) : minim 4,5 g/l -aciditate volatilă : maxim 18 miliechivalenţi pe litru sau 1,08 g/l acid acetic; -extract sec nereducător: minim 20 g/l -dioxid de sulf total : maxim 200 mg/l, pentru vinurile seci -dioxid de sulf total : maxim 250 mg/l, pentru vinurile al căror conţinut de zaharuri exprimat prin suma glucoză + fructoză este egal cu sau mai mare de 5 g/l ROŞII -tărie alcoolică dobândită minim 12 % vol. -zaharuri totale, glucoză+fructoză, g/l, în funcţie de tipul vinului -aciditate totală ( acid tartric ) : minim 4,5 g/l -aciditate volatilă, maxim 20 miliechivalenţi pe litru sau 1,2 g/l acid acetic; -extract sec nereducător : minim 21 g/l -dioxid de sulf total : maxim 150 mg/l pentru vinurile seci -dioxid de sulf total : maxim 200 mg/l, pentru vinurile al căror conţinut de zaharuri exprimat prin suma glucoză + fructoză este egal cu sau mai mare de 5 g/l 2. pentru vinurile care vor purta menţiunea tradiţională C.T. : ALBE/ROZE : -tărie alcoolică dobândită minim 12.% vol. …",
+   "text": "Cotnari is a white wine area, famous for its sweet wine.\n\nGrasă de Cotnari is the best-known wine: raisin, apricot, honeycomb, walnut and bitter almond. It turns amber with age. In long, dry autumns a helpful mould, noble rot, dries the grapes on the vine.\n\nTămâioasă românească is scented and sweet, with basil, hay and rose-petal jam. Fetească albă is elegant and balanced. Frâncușă is the fresh one, sharp and full of fruit.\n\nThe four grapes can also be blended. The area makes a little red and rosé too, and sparkling wine.",
+   "original": "Grasă de Cotnari […] Miros: stafide, caise, fagure de miere de albine, miez de nucă şi migdale amare; Gust: dulce, plăcut. Frâncuşă […] Gust: acid, plin de prospetime şi fructuozitate. Tămâioasă Românească […] Miros: busuioc, fân de curând cosit […] Gust: dulce (aduce a dulceaţă de petale de trandafir).",
    "lang": "ro",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
-     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-     "title": "eAmbrosia single document PDO-RO-A0135",
-     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
-     "accessed": "2026-12-12",
+     "url": "https://www.onvpv.ro/sites/default/files/caiet_sarcini_doc_cotnari_aprobat_rue_1913_2021_categorii_modif_cf_cerere_1316_10.07.2024_no_track_changes.pdf",
+     "title": "Cotnari: product specification, version of July 2024 (in Romanian)",
+     "publisher": "ONVPV, Romanian national office of vine and wine products",
+     "accessed": "2026-12-22",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PDO-RO-A0135_sd0.txt. Machine translation (Argos Translate, offline) of the official Romanian text; the original is shown alongside."
+     "note": "Translated for this atlas from the official Romanian text; the original is shown alongside."
     }
    ]
   },
   "link": {
-   "text": "Link with geographical area Details of geographical area: Cotnari vineyard is located at the contact of the Podiş d'Sucevei with the Plain of Moldova, at the intersection of the parallel of 47 ° 10 'north latitude with the meridian of 26 ° 25' east longitude. The transition between these two units is made on the plane of the eastern slope of the Mare- Hârlău Hill (between the Ruginos - Tg. Beautiful, to the south and Bucecea - Botosani, to the north). This versant, commonly known as the Cotnard Coast, represents the territorial unit on which most of the vineyard is developed. As a geographical settlement, Cotnari vineyard is located in the north-east part of the country. Geological deposits that make up the relief of Cotnari village, which are located on plateaus, slopes, terraces and valleys belong to the Lower Sarmatian (Volhinian), the Medium Sarmatian (Basarabian), as well as to the Quaternary, consisting of marins, sands, clays and intercalations of thin tiles. The landscape of Cotnari is marked in steps, being represented by structural plateaus (Cătălina Hill - 395 m, Stroieşti Hill - 392 m, Chetrosu Hill - 280 m), sculptural interfluvii (Mindor Hill - 260 m, Tigilaele Hill of Balta - 252 m., Măgura Hill - 231 m.), terraces (Măriul Hill, Dumbrava Hill, Nassău Hill, Julesti Hill, Rîtu Pier Hill) and lanunci (Lunca Bahluiului, Lunca Cîrărijoaia, Buhalnăia Hill). In terms of climate, Cotnari vineyard is situated at the intersection of the eastern European air masses specific to the Plain of Moldova and the Baltic ones specific to the Podisului Sucevei. The climate in Cotnari is characterised by average annual temperatures of 9 ° C, average annual rainfall of 474.6 mm and dominant winds from northwest, south-east and south. From a hydrographic point of view, the Cotnari vineyard is part of the middle basin of Bahlui. In the territory of the Cotnari vineyard is noted the presence of the levitated cernosioma (on the high plateaus), which is particularly prone to the vine-vine culture, which led to the historical renaming of Cotnari. The religion of Cotnari vineyard is represented mainly by the Coastal Hill of Mare- Hârlău (between the upper courses of Bahluiet and Miletina), separating the two important geomorphological subunits of the North Moldavian Podish: the Podish of Sucevei and the Plain of Moldova. The coastal relief, namely the eastern slope of the Great Hârlău Hill, is constituted in the main location of the vineyards in this vineyard....",
-   "original": "Legatura cu aria geografica Detalii privind zona geografică: Podgoria Cotnari, este situată la contactul Podişului Sucevei cu Câmpia Moldovei, la intersecţia paralelei de 47˚21’ latitudine nordică cu meridianul de 26˚25’ longitudine estică. Tranziţia între aceste două unităţi se face pe planul versantului estic al Dealului Mare-Hârlău (cuprins între şeile Ruginoasa – Tg. Frumos, la sud şi Bucecea – Botoşani, la nord). Acest versant, cunoscut, pe scurt, sub numele de Coasta Cotnarilor, reprezintă unitatea teritorială pe care se dezvoltă cea mai mare parte a podgoriei. Ca aşezare geografică, podgoria Cotnari se află în partea de nord-est a ţării. Depozitele geologice care alcătuiesc relieful comunei Cotnari care aflorează pe platouri, versanţi, terase şi văi aparţin Sarmaţianului inferior (Volhinian), Sarmaţianului mediu (Basarabian), precum şi Cuaternarului, fiind constituite din marne, nisipuri, argile şi intercalaţii de gresii subţiri. Relieful podgoriei Cotnari se prezintă etajat în trepte, fiind reprezentat de platouri structurale (Dealul Cătălina – 395 m, Dealul Stroieşti – 392 m, Dealul Chetrosu – 280 m), interfluvii sculpturale (Dealul Mîndrului – 260 m, Dealul Ţiglaele lui Baltă – 252 m., Dealul Măgura – 231 m.), terase (Dealul Morii, Dealul Dumbrava, Dealul Naslău, Dealul Juleşti, Dealul Rîtu Porcului) şi lunci (Lunca Bahluiului, Lunca Cîrjoaia, Lunca Buhalniţa). Sub aspect climatic, podgoria Cotnari se află la intersecţia maselor de aer est-europene specifice Câmpiei Moldovei cu cele baltice specifice Podişului Sucevei. Clima din zona comunei Cotnari se caracterizează prin temperaturi medii anuale de 9˚C, precipitaţii medii anuale de 474,6 mm şi vânturi dominante dinspre nord–vest, sud–est şi sud. Din punct de vedere hidrografic, podgoria Cotnari face parte din bazinul mijlociu al Bahluiului. Pe teritoriul podgoriei Cotnari se remarcă prezenţa cernoziomului levigat (pe platourile înalte), care se pretează în mod special la cultura viţei-de-vie, fapt ce a condus la renumele istoric al Podgoriei Cotnari. Relieful podgoriei Cotnari este reprezentat îndeosebi prin Coasta Dealului Mare-Hârlău (dintre cursurile superioare ale Bahluieţului şi Miletinului), separă cele două importante subunităţi geomorfologice ale Podişului Moldovei de Nord: Podişul Sucevei şi Câmpia Moldovei. Relieful de coastă, respectiv versantul estic al Dealului Mare Hârlău, se constituie în principalul amplasament al plantaţiilor viticole din această podgorie. …",
+   "text": "Cotnari lies in the north-east of Romania, near the northern limit for vines in this part of Europe. Most vines grow on a long east-facing hillside, in small hollows that shelter them.\n\nWarm, dry winds come over the hill from the north-west. They help in long, sunny autumns, when the grapes shrivel and noble rot grows.\n\nThe average temperature is 9 °C, with 475 mm of rain a year. The soils are mostly dark, fertile earth over marl, sand and clay from an old sea.",
+   "original": "fenomenul local de föehnizare a maselor de aer sosite din partea de nord-vest şi care pătrund în zonă doar ca vânturi uscate şi cald. […] toamnele lungi, uscate şi puternic însorite […] asigură maturarea strugurilor cu dezvoltarea putregaiului nobil/botritizare. […] temperaturi medii anuale de 9˚C, precipitaţii medii anuale de 474,6 mm",
    "lang": "ro",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
-     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-     "title": "eAmbrosia single document PDO-RO-A0135",
-     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
-     "accessed": "2026-12-12",
+     "url": "https://www.onvpv.ro/sites/default/files/caiet_sarcini_doc_cotnari_aprobat_rue_1913_2021_categorii_modif_cf_cerere_1316_10.07.2024_no_track_changes.pdf",
+     "title": "Cotnari: product specification, version of July 2024 (in Romanian)",
+     "publisher": "ONVPV, Romanian national office of vine and wine products",
+     "accessed": "2026-12-22",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PDO-RO-A0135_sd0.txt. Machine translation (Argos Translate, offline) of the official Romanian text; the original is shown alongside."
+     "note": "Translated for this atlas from the official Romanian text; the original is shown alongside."
     }
    ]
   }
@@ -190,39 +221,35 @@
      "Tămâioasă Românească"
     ],
     "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
-   },
-   {
-    "what": "Wine colour",
-    "names": [
-     "D.O.C.-C.T.",
-     "D.O.C.-C.I.B."
-    ],
-    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
-   },
-   {
-    "what": "Grapes named for a wine but not linked",
-    "names": [
-     "Vin alb: Traminer roz",
-     "D.O.C.-C.T.: Traminer roz"
-    ],
-    "why": "The specification names them for that wine, but each fits no single variety in VIVC."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 2007-05-10; that is the register's date, often later than the name's own history."
    }
   ],
-  "checks": [
+  "checks": [],
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "The first document to name vineyards here, near Hârlău, was issued by Prince Petru Mușat in 1384. Prince Stephen the Great had a favourite residence in the area, and some of its cellars are still in use. Around 1562, under Prince Despot, a Latin school opened at Cotnari. The scholar Prince Dimitrie Cantemir wrote that he thought Cotnari the best of all the wines of Europe, perhaps even better than Tokaj. Phylloxera, a pest that kills vines, struck in 1884. The vineyards were planted again, mainly with the old local grapes. The wines won medals in Vienna, Budapest and Paris.",
+  "key_dates": [
    {
-    "what": "Grapes named for a wine but missing from the permitted list",
-    "names": [
-     "Vin alb: Tămâioasă Românească",
-     "D.O.C.-C.T.: Tămâioasă Românească",
-     "D.O.C.-C.I.B.: Tămâioasă Românească"
-    ],
-    "why": "The wine's own rules name them, but the area's permitted list comes from another copy of the rules; one of the two is probably older."
+    "year": 1384,
+    "event": "First document to name vineyards near Hârlău"
+   },
+   {
+    "year": 1873,
+    "event": "Cotnari wines shown at the exhibition in Vienna"
+   },
+   {
+    "year": 1884,
+    "event": "Phylloxera reaches the vineyards; local grapes are planted again"
    }
   ],
-  "checked": "2026-12-15"
+  "sources": [
+   {
+    "url": "https://www.onvpv.ro/sites/default/files/caiet_sarcini_doc_cotnari_aprobat_rue_1913_2021_categorii_modif_cf_cerere_1316_10.07.2024_no_track_changes.pdf",
+    "title": "Cotnari: product specification, version of July 2024 (in Romanian)",
+    "publisher": "ONVPV, Romanian national office of vine and wine products",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }

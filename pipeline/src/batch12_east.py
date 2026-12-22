@@ -31,6 +31,14 @@ TO_B, EG_B = BOR('tokaji-wine-district', 'Tokaj wine district'), BOR('egri-wine-
 VI_B = S('https://bor.hu/en/?p=9679', 'Villány wine district', 'Wines of Hungary (bor.hu, Hungarian wine marketing agency)')
 EG_W = S('https://www.egriborvidek.hu/en/eger-wine-region/', 'Eger wine region', 'Eger wine region (Egri Borvidék)')
 
+ONV = 'ONVPV, Romanian national office of vine and wine products'
+DM_PC = S('https://www.onvpv.ro/sites/default/files/caiet_sarcini_doc_dealu_mare_modif_cf_cererii_1996_01.10.2020_toate_categ_cf_notific_945_din_12.05.2022_4.pdf', 'Dealu Mare: product specification, version of May 2022 (in Romanian)', ONV)
+CO_PC = S('https://www.onvpv.ro/sites/default/files/caiet_sarcini_doc_cotnari_aprobat_rue_1913_2021_categorii_modif_cf_cerere_1316_10.07.2024_no_track_changes.pdf', 'Cotnari: product specification, version of July 2024 (in Romanian)', ONV)
+IS_PC = S('https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/40080', 'Hrvatska Istra: product specification PDO-HR-A1652 (in Croatian)', 'Ministry of Agriculture of Croatia, via European Commission eAmbrosia')
+IS_NN = S('https://narodne-novine.nn.hr/clanci/sluzbeni/2011_03_31_699.html', 'Regulation changing the list of protected wine names, NN 31/2011 (in Croatian)', 'Narodne novine (official gazette of Croatia)')
+VIN = lambda slug, title: S(f'https://vinistra.hr/hr/{slug}', title, 'Vinistra (association of Istrian winegrowers and winemakers)')
+VIN_M, VIN_T, VIN_H = VIN('malvazija-istarska', 'Malvazija istarska (in Croatian)'), VIN('teran', 'Teran (in Croatian)'), VIN('povijest-vinarstva', 'History of winemaking in Istria (in Croatian)')
+
 G = {
     'ge-kakheti-kakhuri': {
         'history': ('Research and digs show that people have made wine in Georgia for 8,000 years. The first important written study of Kakheti’s vines dates from the 18th century. In the 19th century, princely estates such as that of A. Chavchavadze became famous. Phylloxera, a pest that kills vines, then struck, and growers replanted with grafted vines from the 1920s. A research station opened at Gurjaani in 1922. In 2013, UNESCO listed the Georgian way of making wine in qvevri, large clay jars buried in the ground.',
@@ -85,9 +93,9 @@ R = {
                     wine('Késői szüretelésű bor', 'Late harvest', 'white', 'sweet', 'light gold to deep gold', 'intense: flowers, fruit and spice', 'fresh and dried fruit, honey and flowers; oily, with a fine balance', 'Olajos textura. […] (friss, szárított gyümölcsös, mézes, virágos jegyek). Komplex, finom savcukor-alkohol egyensúly.'),
                     wine('Fehér bor', 'White', 'white', 'still', 'pale greenish yellow to gold', 'fresh: flowers and fruit', 'full-bodied, with lively, round acidity', 'Illata: üde, virágos, gyümölcsös […] Íze: testes […] Élénk, kerek savak, gazdag, telt ízek.'),
                     wine('Pezsgő', 'Sparkling', 'white', 'sparkling', 'pale and bright', 'clean, medium-intense fruit', 'lively acidity and rich fruit, with yeasty notes from ageing', 'élénk savtartalom, tiszta szőlőzamat, gazdag gyümölöcsösség érlelt, élesztős jegyekkel')],
-        'steps': [{'term': 'White wine', 'min_natural_alcohol': 10.6, 'min_total_alcohol': 10.6, 'src': 'Fehér bor 10,60 […] Fehér bor: 10,60 %vol (17 °MM)'}, {'term': 'Late harvest', 'min_natural_alcohol': 13.6, 'min_total_alcohol': 13.6, 'src': 'Késői szüretelésű bor 13,60 […] 13,6 %vol (21 °MM)'},
-                  {'term': 'Dry Szamorodni', 'min_total_alcohol': 12, 'wood_months': 24, 'src': 'Száraz Szamorodni 12,00 […] minimum 24 hónapig tartó érlelés fahordóban'}, {'term': 'Sweet Szamorodni', 'min_total_alcohol': 16, 'wood_months': 6, 'src': 'Édes Szamorodni 16,00 […] minimum 6 hónapig tartó érlelés fahordóban'},
-                  {'term': 'Aszú', 'min_total_alcohol': 19, 'wood_months': 18, 'src': 'Aszú 19,00 […] minimum 18 hónapig tartó érlelés fahordóban'}, {'term': 'Eszencia', 'min_total_alcohol': 27.75, 'src': 'Eszencia 27,75'}],
+        'steps': [{'term': 'White wine', 'min_natural_alcohol': 10.6, 'min_total_alcohol': 10.6, 'src': 'Fehér bor 10,60 […] Fehér bor: 10,60 %vol (17 °MM)'}, {'term': 'Late harvest (sugar counted as alcohol)', 'min_natural_alcohol': 13.6, 'min_total_alcohol': 13.6, 'src': 'Késői szüretelésű bor 13,60 […] 13,6 %vol (21 °MM)'},
+                  {'term': 'Dry Szamorodni (sugar counted as alcohol)', 'min_total_alcohol': 12, 'wood_months': 24, 'src': 'Száraz Szamorodni 12,00 […] minimum 24 hónapig tartó érlelés fahordóban'}, {'term': 'Sweet Szamorodni (sugar counted as alcohol)', 'min_total_alcohol': 16, 'wood_months': 6, 'src': 'Édes Szamorodni 16,00 […] minimum 6 hónapig tartó érlelés fahordóban'},
+                  {'term': 'Aszú (sugar counted as alcohol)', 'min_total_alcohol': 19, 'wood_months': 18, 'src': 'Aszú 19,00 […] minimum 18 hónapig tartó érlelés fahordóban'}, {'term': 'Eszencia (sugar counted as alcohol)', 'min_total_alcohol': 27.75, 'src': 'Eszencia 27,75'}],
         'somm_notes': 'Total alcohol counts the alcohol in the wine plus what its sugar could still become. Actual alcohol is lower: at least 9% for aszú and only 1.2 to 8% for Eszencia.',
         'rules': {'max_yield_hl_ha': 100, 'max_yield_kg_ha': 14000, 'min_planting_density_vines_ha': 4000,
                   'must_weight': [{'term': 'Aszú berries for Eszencia and Aszú: minimum sugar', 'value': 26.08, 'unit': '% potential alcohol'}],
@@ -178,9 +186,105 @@ R = {
         'summary': 'Red wine first: soft and fruity basic wines, velvety Classicus, and concentrated, barrel-aged Premium. Villányi Franc, pure Cabernet Franc, is the top wine.',
     },
     # ---- chunk 3 ----
+    'ro-dealu-mare': {
+        'spec': DM_PC, 'body': 'Asociaţia Profesională Vitivinicolă Dealu Mare (association of Dealu Mare wine producers)',
+        'year': (None, 'The rule book does not say when the name was first protected. It calls a law of 1932 the first in Romania on wines with a name of origin. The EU register dates its protection from 2007.', [DM_PC]),
+        'history': ('Written records of vines here go back to the 14th and 15th centuries. They name villages such as Ceptura and Valea Călugărească for the quality of their wine. Envoys of Prince Rákóczy of Transylvania came to buy it. In 1884, phylloxera, a pest that kills vines, was found here at Chițorani. The vineyards were planted again, partly with Romanian grapes. In 1892, cellars opened in the mountain town of Azuga to make sparkling wine from Dealu Mare grapes. It was poured at the coronation of King Ferdinand in 1922.',
+                    [(1884, 'Phylloxera is first found in Dealu Mare, at Chițorani'), (1892, 'Cellars for sparkling wine open at Azuga'), (1932, 'First Romanian law on wines with a name of origin')], [DM_PC]),
+        'wine': ('Dealu Mare is best known for full, soft red wine.\n\nThe reds taste of ripe red fruit, dried plum and dark forest fruit, sometimes with cinnamon and sweet almond. The tannins are light and velvety. The grapes used most in blends are Cabernet Sauvignon, Merlot and Fetească neagră.\n\nThe whites are fresh and fruity, with apricot, citrus and exotic fruit, and scents of acacia and jasmine. Rosé tastes of raspberry and strawberry.\n\nThere are also sparkling wines, some with the scent of Muscat grapes.',
+                 'Vinurile roşii sunt caracterizate prin fineţe, taninuri lejere, catifelare și intensitate colorantă […] Sunt vinuri cu arome delicate de fructe roşii coapte, prune uscate, fructe negre de pădure, uneori de scorțișoară, migdale dulci. […] Vinurile albe au o structură echilibrată, o bună aciditate. […] note de caise, citrice, fructe exotice, discret condimentate.'),
+        'link': ('Dealu Mare means “big hill”. The vines grow on a chain of hills in the south-east of Romania, about 65 km long, between the rivers Teleajen and Buzău.\n\nMost slopes face south, south-east or south-west. The Carpathian hills behind them keep out the cold north wind. The best sites lie at 280 to 300 metres.\n\nIn the west, red clay rich in iron gives deep, soft reds. In the east, stony soils with a lot of lime suit scented white grapes. The average temperature is about 11 °C, with 508 to 588 mm of rain a year.',
+                 'Masivul viticol se întinde pe o lungime de cca 65 km […] Expoziţia predominantă a versanţilor este cea sudică, sud–estică şi sud–vestică. […] Arealul beneficiază de adăpostul pe care îl oferă dealurile subcarpatice […] formând un paravan împotriva curenţilor reci […] Aceste soluri, cu un conţinut ridicat în oxizi de fier, sunt foarte indicate pentru cultura soiurilor pentru vinuri roşii.'),
+        'list': [style('Vin alb', 'White wine, dry to sweet', 'white', STILL), style('Vin roze', 'Rosé wine, dry to sweet', 'rose', STILL), style('Vin roșu', 'Red wine, dry to sweet', 'red', STILL),
+                 style('Vin spumant de calitate', 'Quality sparkling wine: white, rosé or red', None, SPARK), style('Vin spumant de calitate de tip aromat', 'Sweet or off-dry sparkling wine from scented grapes such as Muscat Ottonel', None, SPARK),
+                 style('Vin petiant', 'Lightly sparkling wine: white or rosé', None, ['semi-sparkling'])],
+        'styles': {},
+        'tasting': [wine('Vin roșu', 'Red', 'red', 'still', 'ruby to dark garnet', 'ripe red fruit, dried plum, dark forest fruit; sometimes cinnamon and sweet almond', 'full and round, with well-blended acidity and tannin', 'arome delicate de fructe roşii coapte, prune uscate, fructe negre de pădure, uneori de scorțișoară, migdale dulci. Gustativ sunt ample, corpolente, armonioase'),
+                    wine('Fetească neagră', 'Fetească neagră', 'red', 'still', 'deep, bright garnet', 'dried plum, blackcurrant, cinnamon', 'ample, velvety and round, with soft tannin', 'mirosul de prune uscate, coacăze negre, scorţişoară. Gust: amplu, armonios, catifelat, rotund şi suficient de corpolent, bine constituit, cu taninuri moi, delicat.'),
+                    wine('Cabernet Sauvignon', 'Cabernet Sauvignon', 'red', 'still', 'ruby, very deep', 'dark forest fruit and blueberry; violet and tobacco with age', 'full and firm, with green pepper; softer with age', 'aromă de fructe negre de pădure, fructe coapte şi afine […] vegetal-ierbos, rustic, ardei verde, cu astringenţă impunătoare.'),
+                    wine('Merlot', 'Merlot', 'red', 'still', 'bright ruby', 'fresh raspberry, sour cherry, spice', 'soft and velvety, with a note of bitter cherry; long', 'aromă delicată de zmeură proaspătă, visine, condimente. Gust: mai puţin aspru, catifelat, moale; aminteşte de cireşe amare'),
+                    wine('Vin alb', 'White', 'white', 'still', 'lemon to straw yellow with green tints', 'exotic fruit, pear, vine flower, cut hay, jasmine, acacia', 'fresh and fruity, lightly mineral, with apricot and citrus', 'arome de fructe exotice, pere, nuanțe florale de flori de viţă de vie, fân cosit, iasomie, salcâm […] proaspete, fructuoase, ușor minerale'),
+                    wine('Fetească albă', 'Fetească albă', 'white', 'still', 'straw yellow with green tints', 'delicate: exotic fruit and pear', 'fine and balanced, lightly mineral, with acacia honey', 'delicat, cu un buchet interesant de fructe exotice şi pere. Gust: armonios, cu o fineţe naturală tipică, uşor mineral, miere de salcâm.'),
+                    wine('Vin roze', 'Rosé', 'rose', 'still', 'light salmon to pink', 'cherry, strawberry, rose, raspberry, pomelo', 'fresh and lively, with a fruity finish', 'buchet predominant fructat – cireșe, fragi, căpșune, flori de trandafir, vișine coapte, zmeură, pomelo.'),
+                    wine('Vin spumant de calitate', 'Sparkling', None, 'sparkling', 'clear, with many fine, lasting bubbles', 'fresh, typical of the grape', 'fruity, fine and balanced, with a yeasty note', 'arome proaspete, caracteristice produsului, gust plăcut, fructat, fin, echilibrat, caracter gusto-olfactiv de autolizat')],
+        'steps': [{'term': 'Still wine', 'min_total_alcohol': 11, 'src': 'tărie alcoolică dobândită: minim 11 % vol.'}, {'term': 'Quality sparkling wine', 'min_total_alcohol': 10, 'src': 'tărie alcoolică dobandită, inclusiv cea rezultată prin aportul licorii de expediţie: min. 10,0 % vol.'},
+                  {'term': 'Scented sparkling wine', 'min_total_alcohol': 6, 'src': 'tăria alcoolică dobândită: min. 6% vol alc.'}, {'term': 'Lightly sparkling wine', 'min_total_alcohol': 7, 'src': 'tăria alcoolică dobândita: min. 7% vol.'}],
+        'somm_notes': 'The figures are for the alcohol in the wine itself. The label terms rest on the sugar in the grapes: 187 g per litre for C.M.D. (picked fully ripe), 220 g for white and 213 g for red C.T. (late harvest), 240 g for C.I.B. (noble-rot harvest).',
+        'rules': {'max_yield_hl_ha': 91, 'max_yield_kg_ha': 14000, 'min_planting_density_vines_ha': 3000,
+                  'ageing': [RULE('Still wine', 'The rule book sets no minimum ageing')],
+                  'note': 'The yield limit depends on the grape and the harvest term. The figure shown is the highest for still wine, for Fetească regală and Syrah picked fully ripe (C.M.D.). For Fetească neagră and Cabernet Sauvignon the limit is 59 hl per hectare (C.M.D.), 52 hl (C.T.) or 46 hl (C.I.B.).'},
+        'principal': ['feteasca-neagra', 'cabernet-sauvignon', 'merlot-noir', 'feteasca-alba', 'feteasca-regala'],
+        'add': {'feteasca-neagra': 'Fetească neagră', 'cabernet-sauvignon': 'Cabernet Sauvignon', 'cabernet-franc': 'Cabernet Franc', 'syrah': 'Syrah', 'muscat-ottonel': 'Muscat Ottonel', 'aligote': 'Aligoté', 'grasa-de-cotnari': 'Grasă de Cotnari',
+                'crimposie-selectionata': 'Crâmpoșie selecționată', 'muscat-a-petits-grains-rouges': 'Busuioacă de Bohotin', 'novac': 'Novac', 'negru-de-dragasani': 'Negru de Drăgășani', 'negru-aromat': 'Negru aromat', 'sangiovese': 'Sangiovese',
+                'garnacha-tinta': 'Grenache', 'monastrell': 'Mourvèdre', 'verdot-petit': 'Petit Verdot', 'nebbiolo': 'Nebbiolo', 'barbera-nera': 'Barbera', 'babeasca-neagra': 'Băbească neagră', 'muscat-a-petits-grains-blancs': 'Moscato Bianco'},
+        'grapes_note': 'The main names shown are a selection. The rule book names Cabernet Sauvignon, Merlot and Fetească neagră as the grapes most used in blends. Moscato Bianco is allowed for sparkling wine only.',
+        'note': 'Read from the newest version on the site of the Romanian wine office (May 2022).',
+        'summary': 'Full, soft reds with ripe red fruit, dried plum and light tannin; fresh, fruity whites and rosés; sparkling wines, some of them scented.',
+    },
+    'ro-cotnari': {
+        'spec': CO_PC, 'body': None,
+        'year': (None, 'The rule book does not say when the name was first protected. The first written record of vines in the area dates from 1384. The EU register dates its protection from 2007.', [CO_PC]),
+        'history': ('The first document to name vineyards here, near Hârlău, was issued by Prince Petru Mușat in 1384. Prince Stephen the Great had a favourite residence in the area, and some of its cellars are still in use. Around 1562, under Prince Despot, a Latin school opened at Cotnari. The scholar Prince Dimitrie Cantemir wrote that he thought Cotnari the best of all the wines of Europe, perhaps even better than Tokaj. Phylloxera, a pest that kills vines, struck in 1884. The vineyards were planted again, mainly with the old local grapes. The wines won medals in Vienna, Budapest and Paris.',
+                    [(1384, 'First document to name vineyards near Hârlău'), (1873, 'Cotnari wines shown at the exhibition in Vienna'), (1884, 'Phylloxera reaches the vineyards; local grapes are planted again')], [CO_PC]),
+        'wine': ('Cotnari is a white wine area, famous for its sweet wine.\n\nGrasă de Cotnari is the best-known wine: raisin, apricot, honeycomb, walnut and bitter almond. It turns amber with age. In long, dry autumns a helpful mould, noble rot, dries the grapes on the vine.\n\nTămâioasă românească is scented and sweet, with basil, hay and rose-petal jam. Fetească albă is elegant and balanced. Frâncușă is the fresh one, sharp and full of fruit.\n\nThe four grapes can also be blended. The area makes a little red and rosé too, and sparkling wine.',
+                 'Grasă de Cotnari […] Miros: stafide, caise, fagure de miere de albine, miez de nucă şi migdale amare; Gust: dulce, plăcut. Frâncuşă […] Gust: acid, plin de prospetime şi fructuozitate. Tămâioasă Românească […] Miros: busuioc, fân de curând cosit […] Gust: dulce (aduce a dulceaţă de petale de trandafir).'),
+        'link': ('Cotnari lies in the north-east of Romania, near the northern limit for vines in this part of Europe. Most vines grow on a long east-facing hillside, in small hollows that shelter them.\n\nWarm, dry winds come over the hill from the north-west. They help in long, sunny autumns, when the grapes shrivel and noble rot grows.\n\nThe average temperature is 9 °C, with 475 mm of rain a year. The soils are mostly dark, fertile earth over marl, sand and clay from an old sea.',
+                 'fenomenul local de föehnizare a maselor de aer sosite din partea de nord-vest şi care pătrund în zonă doar ca vânturi uscate şi cald. […] toamnele lungi, uscate şi puternic însorite […] asigură maturarea strugurilor cu dezvoltarea putregaiului nobil/botritizare. […] temperaturi medii anuale de 9˚C, precipitaţii medii anuale de 474,6 mm'),
+        'list': [style('Vin alb', 'White wine, dry to sweet', 'white', STILL), style('Sortimentul tradițional', 'The traditional blend of four white grapes', 'white', STILL, 'Only Grasă de Cotnari, Fetească albă, Tămâioasă românească and Frâncușă', [('grasa-de-cotnari', 'Grasă de Cotnari'), ('feteasca-alba', 'Fetească albă'), (None, 'Tămâioasă românească'), ('francuse', 'Frâncușă')]),
+                 style('Vin roze', 'Rosé wine', 'rose', STILL), style('Vin roșu', 'Red wine from Fetească neagră', 'red', STILL, None, [('feteasca-neagra', 'Fetească neagră')]),
+                 style('Vin spumant de calitate', 'Quality sparkling wine: white or rosé', None, SPARK), style('Vin spumant de calitate de tip aromat', 'Off-dry or sweet sparkling wine from the scented Tămâioasă românească or Busuioacă de Bohotin', None, SPARK), style('Vin petiant', 'Lightly sparkling wine: white or rosé', None, ['semi-sparkling'])],
+        'styles': {},
+        'tasting': [wine('Grasă de Cotnari', 'Grasă de Cotnari', 'white', 'still', 'greenish yellow when young; honey and amber when old', 'raisin, apricot, honeycomb, walnut, bitter almond', 'sweet and pleasant', 'stafide, caise , fagure de miere de albine, miez de nucă şi migdale amare ; Gust: dulce, plăcut.'),
+                    wine('Frâncușă', 'Frâncușă', 'white', 'still', 'greenish yellow', 'ripe grape, with strong floral notes', 'sharp, very fresh and fruity', 'strugure bine copt cu puternice nuanţe florale ; Gust : acid, plin de prospetime şi fructuozitate'),
+                    wine('Tămâioasă românească', 'Tămâioasă românească', 'white', 'still', 'bright yellow; old gold with age', 'basil, freshly cut hay, scented pear', 'sweet, like rose-petal jam', 'busuioc, fân de curând cosit sau chiar pere busuioace ; Gust : dulce ( aduce a dulceaţă de petale de trandafir).'),
+                    wine('Fetească albă', 'Fetească albă', 'white', 'still', 'greenish yellow to golden', 'ripe grape and vine flower', 'elegant, with sugar, alcohol and acidity in fine balance', 'strugure bine copt, viţă de vie înflorită; Gust: elegant şi plin de rafinament, cu excelenţă echilibrare a zaharurilor, alcoolului şi acidităţii.'),
+                    wine('Busuioacă de Bohotin', 'Busuioacă de Bohotin', 'rose', 'still', 'pink to onion skin', 'basil and rose', 'sweet and pleasant', 'amestec de busuioc şi trandafir. Gust: dulce, plăcut.'),
+                    wine('Fetească neagră', 'Fetească neagră', 'red', 'still', 'ruby when young, brick red with age', 'dried red fruit, above all plum and black cherry', 'velvety and fruity', 'fructe roşii uscate, în special prune şi cireşe negre; Gust: plăcut, catifelat, fructuos.'),
+                    wine('Vin spumant de calitate', 'Sparkling', None, 'sparkling', 'greenish to straw yellow, or pink; lasting foam', 'fresh and fine, typical of the grape', 'fresh, elegant and floral, with a yeasty note', 'proaspăt, fin, caracteristic strugurilor din care provine; - gust: acid, fin, elegant, floral, caracter gusto-olfactiv de autolizat.')],
+        'steps': [{'term': 'C.M.D., picked fully ripe (white and rosé)', 'min_total_alcohol': 11, 'src': 'C.M.D. : ALBE/ROZE: - tărie alcoolică dobândită minim 11 % vol.'}, {'term': 'C.M.D., picked fully ripe (red)', 'min_total_alcohol': 12, 'src': 'ROŞII - tărie alcoolică dobândită minim 12 % vol.'},
+                  {'term': 'C.T., late harvest (white and rosé)', 'min_total_alcohol': 12, 'src': 'C.T. : ALBE/ROZE : - tărie alcoolică dobândită minim 12.% vol.'}, {'term': 'C.T., late harvest (red)', 'min_total_alcohol': 12.5, 'src': 'ROŞII - tărie alcoolică dobândită de minim 12,5 % vol.'},
+                  {'term': 'C.I.B., noble-rot harvest (white and rosé)', 'min_total_alcohol': 12, 'src': 'C.I.B. : ALBE/ROZE : - tărie alcoolică dobândită de minim 12 % vol.'}],
+        'somm_notes': 'The figures are for the alcohol in the wine itself. The grapes must hold at least 187 g of sugar per litre of juice for C.M.D., 210 g for C.T. and 240 g for C.I.B.',
+        'rules': {'max_yield_hl_ha': 120, 'max_yield_kg_ha': 16000, 'min_planting_density_vines_ha': 3330,
+                  'ageing': [RULE('Still wine', 'The rule book sets no minimum ageing'), RULE('Sparkling wine labelled “traditional method”', 'At least 9 months on the lees')],
+                  'note': 'The yield limit depends on the grape and the harvest term. The figure shown is the highest, for Frâncușă picked fully ripe (C.M.D.). For Grasă de Cotnari it is 105 hl per hectare (C.M.D.), 90 hl (C.T.) or 75 hl (C.I.B.). In good years up to 20% more is allowed.'},
+        'principal': ['grasa-de-cotnari', 'feteasca-alba', 'francuse'],
+        'grapes_note': 'The four traditional grapes are Grasă de Cotnari, Fetească albă, Tămâioasă românească and Frâncușă. Tămâioasă românească has no link here, because the vine catalogue uses that name for more than one grape.',
+        'note': 'Read from the newest version on the site of the Romanian wine office (July 2024).',
+        'summary': 'Sweet, honeyed Grasă de Cotnari with raisin, apricot and walnut; scented Tămâioasă; fine, balanced Fetească albă; sharp, fresh Frâncușă.',
+    },
+    'hr-hrvatska-istra': {
+        'spec': IS_PC, 'body': None,
+        'year': (2011, 'A regulation of March 2011 put “Hrvatska Istra” on Croatia’s list of protected wine names. The EU register dates its protection from 2013, when Croatia joined the EU.', [IS_NN, IS_PC]),
+        'history': ('In the 1st century, the Roman writer Pliny praised a wine called Pucinum, which is thought to come from Istria. He says that the empress Livia owed her 82 years to it. Vineyards are named at an assembly of 804. By 1880 the red grape Teran covered most of the land under vine. Then diseases and phylloxera, a pest that kills vines, did great harm. A wine institute opened in Poreč in 1875 and still works today. In the 20th century, white Malvazija took the lead from Teran.',
+                    [(804, 'Istrian vineyards are named at the assembly of Rižana'), (1875, 'The wine institute opens in Poreč'), (1891, 'Istrian wines at the exhibition in Zagreb, with Malvazija among them'), (1994, 'First yearly Vinistra wine fair')], [IS_PC, VIN_H, VIN_M, VIN_T]),
+        'wine': ('Istria makes mostly white wine, above all from the Malvazija grape.\n\nThe whites are greenish to golden yellow, medium to strong in alcohol, with balanced acidity and scents of fruit, flowers and spice.\n\nThe reds have clear fruit and medium to high acidity. The local red is Teran: ruby with violet tints, with raspberry, blueberry, forest fruit and violet. It is sharp and a little rough, but full.\n\nThere are also sweet wines from dried grapes, fortified wines and sparkling wines.',
+                 'bijela vina […] kristalno bistra, zelenkasto žute do zlatno žute boje, srednje su do jako alkoholna, uravnoteženih kiselina, ekstraktna, izraženih aroma (voćnih, cvjetnih, začinskih). […] Vina proizvedena od sorte Teran su karakteristične rubin crvene boje […] (crno voće, malina, borovnica, prezrela višnja, šumsko voće te cvjetnim primjesama ljubičica).'),
+        'link': ('Istria is a peninsula in the north of the Adriatic. The sea lies on three sides, so winters are mild and summers are hot and dry. The average temperature is 13.9 °C, with 907 mm of rain and about 2,400 hours of sun a year.\n\nPeople speak of three Istrias. “Red Istria”, by the west and south coast, has red clay over limestone. Most vines grow there. “Grey Istria”, in the middle, has hills of marl and sandstone. “White Istria”, in the north-east, is mountain country with few vines.',
+                 'od niske vapnenačke zaravni zapadnog i južnog dijela poluotoka koja je na mnogim mjestima prekrivena crvenicom (tzv. „crvena Istra“) uzdiže se područje flišnoga pobrđa bogatog vodom (tzv. „siva Istra“) te dalje prema sjeveroistoku brdsko planinsko područje Ćićarije (tzv. „bijela Istra“). […] Srednja godišnja temperatura u Istri je 13,9 °C'),
+        'list': [style('Bijelo vino', 'White wine', 'white', STILL), style('Rosé vino', 'Rosé wine', 'rose', STILL), style('Crno vino', 'Red wine', 'red', STILL), style('Desertno vino', 'Sweet wine from overripe or dried grapes, white or red', None, ['sweet']),
+                 style('Likersko vino', 'Liqueur wine, made with concentrated must and wine spirit', None, ['fortified']), style('Vrhunsko pjenušavo vino', 'Sparkling wine of the top quality class', None, SPARK), style('Kvalitetno biser vino', 'Lightly sparkling wine', None, ['semi-sparkling'])],
+        'styles': {},
+        'tasting': [wine('Bijelo vino', 'White', 'white', 'still', 'crystal clear, greenish to golden yellow', 'fruit, flowers, spice', 'medium to strong in alcohol, with balanced acidity and good body', 'kristalno bistra, zelenkasto žute do zlatno žute boje, srednje su do jako alkoholna, uravnoteženih kiselina, ekstraktna, izraženih aroma (voćnih, cvjetnih, začinskih).'),
+                    wine('Crno vino', 'Red', 'red', 'still', 'violet with blue tints to dark red', 'clear fruit', 'medium to high acidity and balanced, ripe tannin', 'od ljubičaste s modrim tonovima do tamno crvene, srednje su do jako alkoholna, umjerene do izražene kiselosti, uravnoteženog intenziteta zrelosti tanina'),
+                    wine('Teran', 'Teran', 'red', 'still', 'ruby with violet tints', 'dark fruit, raspberry, blueberry, overripe sour cherry, violet; vanilla, jam and spice with age', 'high acidity and a slightly rough edge, with a full body', 'crno voće, malina, borovnica, prezrela višnja, šumsko voće te cvjetnim primjesama ljubičica […] Relativno visok sadržaj ukupnih kiselina i određena nijansa trpkosti'),
+                    wine('Desertno vino', 'Sweet wine', None, 'sweet', 'whites a deeper yellow', 'complex and rich', 'stronger in alcohol, complex and rich', 'Jače su alkoholna, te kompleksnog i bogatog mirisa i okusa.'),
+                    wine('Vrhunsko pjenušavo vino', 'Sparkling', None, 'sparkling', 'attractive bubbles', 'complex', 'very fresh', 'izraženom tipičnom svježinom i privlačnim perlanjem. […] kompleksnog su i privlačnog mirisa i okusa.')],
+        'steps': [{'term': 'Quality wine (Kvalitetno vino KZP)', 'min_natural_alcohol': 9.5, 'min_total_alcohol': 9, 'src': 'Minimalna prirodna volumna alkoholna jakost je 9,5 %. […] Minimalna stvarna 9 % vol.'}, {'term': 'Top-quality wine (Vrhunsko vino KZP)', 'min_natural_alcohol': 11, 'min_total_alcohol': 9, 'src': 'Minimalna prirodna volumna alkoholna jakost je 11 %. […] Minimalna stvarna 9 % vol.'},
+                  {'term': 'Sweet wine (Desertno vino)', 'min_natural_alcohol': 16, 'min_total_alcohol': 9, 'src': 'Za desertna vina minimalna prirodna volumna alkoholna jakost je 16 %.'}, {'term': 'Liqueur wine (Likersko vino)', 'min_natural_alcohol': 12, 'min_total_alcohol': 15, 'src': 'Minimalna prirodna alkoholna jakost 12 % vol. […] Minimalna stvarna alkoholna jakost 15 % vol.'}],
+        'somm_notes': 'The figures for the wine are for the alcohol in the wine itself. Top-quality wine may not be enriched, sweetened or have its acidity changed.',
+        'rules': {'max_yield_hl_ha': 84, 'max_yield_kg_ha': 12000,
+                  'ageing': [RULE('Archive wine (Arhivsko vino)', 'At least 5 years in the cellar, 3 of them in bottle')],
+                  'note': 'The yield limits are for quality wine. For top-quality wine: 11,000 kg of grapes and 66 hl per hectare. The rule book sets no planting density.'},
+        'principal': ['malvasia-istriana', 'merlot-noir', 'terrano', 'cabernet-sauvignon', 'blaufraenkisch'],
+        'grapes_note': 'The rule book names Malvazija istarska as the most important white grape, and Merlot, Teran, Cabernet Sauvignon, Refošk and Frankovka as the most important reds. Refošk has no link here, because the vine catalogue uses that name for more than one grape.',
+        'note': 'Read from the rule book in the EU register. The area covers the Croatian part of the peninsula; Slovenia and Italy have their own names for theirs.',
+        'summary': 'Clear, fruity and floral whites with balanced acidity, above all Malvazija; fruity reds, with sharp, dark Teran as the local speciality; sweet, fortified and sparkling wines.',
+    },
 }
-REGION_NAMES = {'hu-tokaj': ['Tokaj', 'Tokaji', 'Tokay', 'Tokaji Aszú', 'Aszú'], 'hu-eger': ['Eger', 'Egri Bikavér', 'Bikavér', 'Egri Csillag', 'Bulls Blood'], 'hu-villany': ['Villány', 'Villányi Franc']}
-KNOWN_AS = {'harslevelue': ['Hárslevelű', 'Harslevelu', 'Lipovina'], 'kadarka-kek': ['Kadarka', 'Gamza']}
+REGION_NAMES = {'hu-tokaj': ['Tokaj', 'Tokaji', 'Tokay', 'Tokaji Aszú', 'Aszú'], 'hu-eger': ['Eger', 'Egri Bikavér', 'Bikavér', 'Egri Csillag', 'Bulls Blood'], 'hu-villany': ['Villány', 'Villányi Franc'],
+                'ro-dealu-mare': ['Dealu Mare', 'Dealul Mare'], 'ro-cotnari': ['Cotnari'], 'hr-hrvatska-istra': ['Istria', 'Istra', 'Croatian Istria', 'Hrvatska Istra']}
+KNOWN_AS = {'harslevelue': ['Hárslevelű', 'Harslevelu', 'Lipovina'], 'kadarka-kek': ['Kadarka', 'Gamza'], 'feteasca-neagra': ['Fetească neagră', 'Feteasca Neagra'], 'feteasca-alba': ['Fetească albă', 'Feteasca Alba', 'Leányka'], 'malvasia-istriana': ['Malvazija', 'Malvazija istarska', 'Istrian Malvasia']}
 
 
 def area(rid, x):
@@ -212,6 +316,36 @@ def hungarian_letters():
                 i['names'] = [n for n in i['names'] if n not in linked and not n.startswith('Ügyiratszám')]
         d['gaps']['items'] = [i for i in d['gaps']['items'] if i.get('names') != []]
         p.write_text(json.dumps(d, ensure_ascii=False, indent=1))
+
+
+# Wine types that the current rule books list; the EU extract had only some of them.
+ROMANIAN_TYPES = {rid: ['Wine', 'Quality Sparkling Wine', 'Quality Aromatic Sparkling Wine', 'Semi-Sparkling Wine'] for rid in ('ro-dealu-mare', 'ro-cotnari')}
+
+
+def romania_croatia():
+    """Notes on old wine lists that no longer apply, and Istrian producers from the growers' association."""
+    for rid in ('ro-dealu-mare', 'ro-cotnari', 'hr-hrvatska-istra'):
+        p = ROOT / f'data/regions/{rid}.json'
+        d = json.loads(p.read_text())
+        d['gaps']['items'] = [i for i in d['gaps']['items'] if i['what'] not in ('Wine colour', 'Grapes named for a wine but not linked', 'Grapes named for a wine but missing from the permitted list')]
+        # Older check against the shorter EU grape list; the grapes are linked now.
+        d['gaps']['checks'] = [c for c in d['gaps'].get('checks') or [] if c['what'] != 'Grapes named for a wine but missing from the permitted list']
+        if rid in ROMANIAN_TYPES:
+            d['styles']['eu_categories'] = ROMANIAN_TYPES[rid]
+        p.write_text(json.dumps(d, ensure_ascii=False, indent=1))
+        p = ROOT / f'data/wines/{rid}.json'
+        w = json.loads(p.read_text())
+        if rid.startswith('ro-'):
+            w['producers']['note'] = 'Producers not available: the national wine office (ONVPV) publishes the rule book, but no list of producers for this name was found on its page (checked 22 December 2026).'
+        else:
+            src = {**{k: v for k, v in VIN('nasi-clanovi', 'Our members (in Croatian)').items() if k != 'tier'}}
+            w['producers'] = {'list': [{'name': n, 'website': None, 'photo': None, 'source': src} for n in ('Agrolaguna', 'Benvenuti', 'Damjanić', 'Kabola', 'Kozlović')],
+                              'selection_note': 'Five of the many members that the growers’ association lists for Istria, in alphabetical order. This is not a ranking.', 'note': None}
+            ip = ROOT / 'data/web/wines.json'
+            ix = json.loads(ip.read_text())
+            ix[rid]['p'] = len(w['producers']['list'])
+            ip.write_text(json.dumps(ix, ensure_ascii=False, separators=(',', ':')))
+        p.write_text(json.dumps(w, ensure_ascii=False, separators=(',', ':')))
 
 
 def obaideh():
@@ -247,6 +381,7 @@ if __name__ == '__main__':
         area(rid, x)
     b11.run(R)
     hungarian_letters()
+    romania_croatia()
     obaideh()
     names()
     print(len(G) + len(R), 'regions')
