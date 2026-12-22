@@ -8,6 +8,16 @@ longer works). Extra terrain tiles are served from the second site https://hadou
 sessions and are kept as they were written, so where they disagree, the newer section wins.
 
 
+## Batch 11: Spain and Italy 2 (22 Dec, ta-v10-91)
+
+- `pipeline/src/batch11_spain_italy.py` holds the facts, wine lists, tasting words, ageing steps and search names. Run it after `batch10_south.py`,
+  then `build_curated.py`, `build_grape_guides.py` and `build_planted.py`.
+- Txakoli = Getariako Txakolina; Caíño = Caíño Tinto (VIVC 1564, Borraçal); Hondarrabi Zuri = Courbu Blanc (VIVC 3211).
+- Montefalco follows the 2023 rule book: the white is led by Trebbiano Spoletino, no longer by Grechetto.
+- Sources that differ: Valdeorras gives 1945 on its website and 1957 in its rule book. Both are shown.
+- Gaps shown as “Not available”: serving and food for Frappato and Caíño Tinto, food for Cerasuolo di Vittoria, decanting for all nine regions,
+  and some pronunciations. The website of the Cerasuolo consortium answered with an error.
+
 ## Batch 10: Southern Hemisphere (22 Dec, ta-v10-90)
 
 - `pipeline/src/batch10_south.py` holds history, land summary, label rules, Salta’s producers, search names and the corrections from the review of v89.

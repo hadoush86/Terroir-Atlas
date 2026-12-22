@@ -104,6 +104,9 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['22 December 2026', '10.91', ['Batch 11 (Spain and Italy): complete pages for Rueda, Cava, Montsant, Valdeorras, Getariako Txakolina and Conca de Barberà in Spain, and for Montefalco, Cerasuolo di Vittoria and Gavi in Italy. Wine lists, grape shares and ageing rules were read again from the current rule books.',
+    'Grape guides for Xarel·lo, Macabeo, Parellada, Trepat, Hondarrabi Zuri, Caíño Tinto, Sagrantino, Frappato and Cortese.',
+    '“Txakoli” now finds the wine of Getaria first, and “Caíño” finds the red grape of Galicia.']],
   ['2026-12-22', '10.90', ['Batch 10 (Southern Hemisphere): complete pages for Maipo, Colchagua and Casablanca in Chile, the Uco Valley and Salta in Argentina, Swartland in South Africa, Hunter Valley and Margaret River in Australia, and Central Otago in New Zealand. The label laws of the five countries are under Expert.',
     'Grape guides for Carménère, País, Torrontés, Bonarda, Pinotage, Muscat of Alexandria, Fiano, Vermentino and Arneis.',
     'Small corrections: “Cayuga” finds the grape first; Petite Sirah no longer points to Syrah as well; País has its accent; country names on grape pages are written properly, as in United States of America; and Willamette Valley explains its nine sub-regions and the two inside Chehalem Mountains.']],
