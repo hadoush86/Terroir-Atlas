@@ -103,6 +103,10 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['22 December 2026', '10.97', ['The 130 complete region pages have fewer gaps: 218 empty rows for decanting, keeping, glass, pronunciation, food and temperature now have an answer. 59 answers speak of the region or one of its wines. 159 are general guides and say so.',
+    '39 rows still say “Not available”, because no good source was found.',
+    'A new version now loads at once. If a page is already open, a small bar offers “Reload”.',
+    'Corrected: dates on this page, “United States of America”, “Pineau d’Anjou”, the parents of Bacchus, the address and register label of Yamanashi, and the decanting advice for Tannat.']],
   ['22 December 2026', '10.96', ['Batch 16 (Argentina, Brazil and Chile): complete pages for Patagonia, San Juan, La Rioja Argentina, Serra Gaúcha, Campanha Gaúcha, Elqui, Limarí, Itata and Biobío.',
     'Grape guides for Criolla Grande, Pedro Giménez, Moscatel Rosado, Ancellotta, Isabella, Niagara, Goethe, Alicante Bouschet and Cereza.',
     'You can search for Tintorera, Isabel, Bio Bio or Serra Gaucha and find the right page. “La Rioja” finds the Spanish region first.',

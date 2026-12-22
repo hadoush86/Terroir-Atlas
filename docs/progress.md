@@ -8,6 +8,16 @@ longer works). Extra terrain tiles are served from the second site https://hadou
 sessions and are kept as they were written, so where they disagree, the newer section wins.
 
 
+## Tier 2-1: gap fills (22 Dec, ta-v10-97)
+
+- `pipeline/src/t2_gaps.py` holds the fills; `build_curated.py` applies them last. A fill may only go where a row was empty, or the build stops.
+- Scope: the 130 full region pages. 257 empty rows at the start; 59 filled for the region, 159 filled with a labelled general guide, 39 left open.
+- General guides by grape come from the “How to serve” cards of Wine Folly. They are always marked `general` and say “not a rule of the region”. The content gate checks this.
+- A producer's advice is worded as that producer's advice, never as a rule of the region.
+- Still open: decanting 8, keeping 12, pronunciation 14, food 5. Glass and temperature are complete.
+- Service worker: on each visit `sw.js` reads `version.json`; if a newer release is out, the code of that visit comes from the network. An open page shows a bar with Reload (`main.js`), and reloads by itself only in its first 30 seconds, before the reader has touched it.
+- `#/r/jp-yamanashi` is the public address of `jp-shan-li` (`plainId` and `storedId` in `util.js`). Old links still work.
+
 ## Batch 16: rest of the Americas (22 Dec, ta-v10-96)
 
 - `pipeline/src/batch16_americas.py` holds the facts. Run it after `batch15_france_italy.py`.
