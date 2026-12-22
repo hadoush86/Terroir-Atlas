@@ -104,6 +104,9 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['2026-12-22', '10.89', ['Batch 9 (United States): complete pages for Sonoma Valley, Paso Robles, Willamette Valley, Columbia Valley, Walla Walla Valley, Finger Lakes, Texas Hill Country, Monticello and Long Island, from the federal rulings that set up each wine area, the TTB label rules and the wine bodies. Start dates that were wrong are corrected; Texas Hill Country dates from 1991, not 1993.',
+    'Grape guides for Zinfandel, Petite Sirah, Vidal Blanc, Cayuga White, Traminette, Norton, Blanc du Bois, Chambourcin and Seyval Blanc.',
+    'Search now says “also called” when you type a grape’s second name, such as Loureiro, Zinfandel, Petite Sirah or Norton. The photo credit for Assyrtiko shows its Greek letters again.']],
   ['2026-12-22', '10.88', ['Batch 8 (Portugal and Greece): complete pages for Douro, Dão, Vinho Verde, Alentejo, Madeira, Santorini, Nemea, Naoussa and Crete, from their official rule books and wine bodies, with clean English in place of the machine-translated official texts.',
     'Grape guides for Touriga Nacional, Loureiro, Baga, Arinto, Assyrtiko, Agiorgitiko, Xinomavro and Vidiano. Tempranillo now explains its Portuguese names, Tinta Roriz and Aragonez.',
     'Search finds Crete and Naoussa under these spellings. Beginner grape pages now say when the parents, or a serving temperature, are not recorded.']],

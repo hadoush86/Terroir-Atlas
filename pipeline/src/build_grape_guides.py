@@ -1053,7 +1053,7 @@ G.update({
     },
     'traminette': {
         'grown_in': 'New York, above all the Finger Lakes; also Missouri',
-        'say': {'text': 'Traminette', 'na': 'Wiktionary has no entry for Traminette, and the wine boards of New York and Missouri give no pronunciation.', 'src': [S5('https://en.wiktionary.org/wiki/Traminette', 'Traminette (no entry)', 'Wiktionary (CC BY-SA 4.0)', 'reliable')]},
+        'say': {'text': 'Traminette', 'na': 'the wine boards of New York and Missouri give no pronunciation, and Wiktionary has no entry for it.', 'src': [MO9('traminette', 'Traminette'), NYW9]},
         'taste': {'text': 'Flowers and citrus, with tangy acidity and a touch of spice. Much like its parent Gewürztraminer.', 'src': [MO9('traminette', 'Traminette')]},
         'serving': {'text': '44–55 °F (7–13 °C).', 'src': [MO9('traminette', 'Traminette')]},
         'history': {'text': 'Bred at the University of Illinois in 1965 from Gewürztraminer and the French hybrid Joannes Seyve 23-416. It was released at Geneva, New York, in 1996.', 'src': [NYG9, VIVC9(14321, 'Traminette')]},

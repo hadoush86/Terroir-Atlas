@@ -8,6 +8,23 @@ longer works). Extra terrain tiles are served from the second site https://hadou
 sessions and are kept as they were written, so where they disagree, the newer section wins.
 
 
+## Batch 9: United States (22 Dec, ta-v10-89)
+
+- `pipeline/src/batch9_usa.py` holds the history, land summary, label rules, start dates, producers (Texas Hill Country, Monticello, Long Island)
+  and search names. Run it after any rebuild of the US region records or of `data/web/search.json`, then `build_curated.py`,
+  `build_grape_guides.py` and `build_planted.py`.
+- AVA start dates come from the “effective” line of each Federal Register ruling. The UC Davis dates were publication, approval or amendment
+  dates for 7 of these 9 areas; the other US AVAs have not been checked yet and may have the same fault.
+- An AVA sets only a boundary: no grape list, yield or ageing rule exists. The Expert rules are the label rules of 27 CFR 4.23 and 4.25–4.27.
+- There is no Sonoma County record (the county is not an AVA), so a search for “Sonoma” opens Sonoma Valley.
+- `a` in a grape’s search.json entry is a well-known second name (Zinfandel, Petite Sirah, Norton) and counts as its own name.
+- virginiawine.org, willamettewines.com, sonomavalley.com, discovercaliforniawines.com and several others refuse automated reading; other official
+  pages were used. No archive copies.
+- Open gaps, shown on the pages: no typical taste for Paso Robles, Walla Walla or Monticello; no dishes for Sonoma, Paso Robles, Columbia Valley,
+  Texas Hill Country, Monticello or Long Island; no decanting advice; no producer ranking; no sound guide for Sonoma, Paso Robles, Finger Lakes,
+  Petite Sirah, Traminette or Blanc du Bois; no serving temperature for Petite Sirah, Cayuga White or Blanc du Bois; no parents in VIVC for
+  Zinfandel or Blanc du Bois; State wine laws (Oregon, Washington, New York, Texas, Virginia) not loaded.
+
 ## Batch 8: Portugal and Greece (22 Dec, ta-v10-88)
 
 - `pipeline/src/batch8_portugal_greece.py` holds the region, wine and `data/somm` edits for Douro, Dão, Vinho Verde, Alentejo, Madeira,
