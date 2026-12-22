@@ -729,6 +729,52 @@ G.update({
     },
 })
 
+D_PN7, D_DO, D_TRO = D7('94/sp%C3%A4tburgunder-pinot-noir', 'Spätburgunder / Pinot Noir'), D7('87/dornfelder', 'Dornfelder'), D7('96/trollinger', 'Trollinger')
+D_MUSH = DW7('our-wine/wine-and-food/wine-and-food/196/mushrooms-wine', 'Mushrooms and wine')
+D_GLASS = DW7('our-wine/wine-tasting/wine-tasting/188/wine-glasses', 'Wine glasses')
+
+# Spätburgunder is Pinot Noir, not a grape of its own: the German name, facts and regions go on the Pinot Noir page
+G['pinot-noir'].update({
+    'also_called': 'Spätburgunder in Germany (sometimes Klevner in Baden)',
+    'grown_in': 'France (above all Burgundy), Germany and many other cool regions',
+    'about': {'text': 'Fine-skinned, hard to grow and very prone to vine diseases, it needs a northerly climate. Spätburgunder is the same grape under its German name: 11,519 ha in 2023, with Baden (5,029 ha) far ahead of the Pfalz and Rheinhessen. Frühburgunder (Pinot Noir Précoce), an earlier-ripening relative, has its own page.', 'src': [BIVB_PN, D_PN7, VIVC5(9279, 'PINOT NOIR')]},
+    'food': {'text': 'Fuller Pinot Noirs with roasts, game or a cheese platter. Smooth ones from Baden or the Ahr suit a roast with mushrooms.', 'src': [DWI_PN, D_MUSH]},
+    'try': [
+        {'id': 'fr-bourgogne', 'why': 'Its historic home', 'src': [BIVB_PN]},
+        {'id': 'de-baden', 'why': 'Germany’s largest plantings, as Spätburgunder', 'src': [D_PN7]},
+        {'id': 'de-ahr', 'why': 'About two thirds of the vineyards, on steep slopes', 'src': [A7(64, 'ahr', 'Ahr')]},
+    ],
+})
+G.update({
+    'dornfelder': {
+        'grown_in': 'Germany: mostly Rheinhessen and the Pfalz',
+        'say': {'text': 'Dornfelder', 'ipa': '[ˈdɔʁnˌfɛldɐ]', 'easy': 'DORN-fell-der', 'src': [WIKTDE('Dornfelder')]},
+        'taste': {'text': 'Very dark. Young wines burst with sour cherry, blackberry and elderberry. Barrel-aged ones are fuller and smoother, with less fruit and more tannin.', 'src': [D_DO]},
+        'serving': {'text': 'No guide for this grape alone. The German Wine Institute serves ripe, full reds at 16–18 °C and barrel-aged, tannic ones at 18–20 °C. Fruity young Dornfelder can be slightly chilled in summer.', 'src': [D_TEMP, D_DO]},
+        'food': {'text': 'Hearty roasts, game and cheese, such as medium-aged Gouda or mountain cheese. Barrel-aged: grilled lamb cutlets.', 'src': [D_DO, D_CHEESE, D_BBQ]},
+        'history': {'text': 'August Herold bred it in 1955 at Weinsberg in Württemberg. It is named after Imanuel Dornfeld, who started the wine school there. At first it only gave colour to pale reds. Plantings grew from 124 ha in 1979 to 6,618 ha in 2023.', 'src': [D_DO]},
+        'about': {'text': 'A black grape, a cross of Helfensteiner and Heroldrebe, and Germany’s second most important red after Pinot Noir. Rheinhessen has 3,021 ha and the Pfalz 2,454 ha (2023). It crops heavily, so careful growers cut off some bunches.', 'src': [D_DO, VIVC5(3659, 'DORNFELDER')]},
+        'try': [
+            {'id': 'de-rheinhessen', 'why': 'The largest plantings', 'src': [D_DO]},
+            {'id': 'de-pfalz', 'why': 'The second-largest plantings', 'src': [D_DO]},
+        ],
+    },
+    'schiava-grossa': {
+        'also_called': 'Trollinger in Germany; Grossvernatsch or Vernatsch in South Tyrol',
+        'grown_in': 'Germany (Württemberg) and northern Italy (South Tyrol)',
+        'say': {'text': 'Trollinger', 'ipa': '[ˈtʁɔlɪŋɐ]', 'easy': 'TROLL-ing-er', 'src': [WIKTDE('Trollinger')]},
+        'taste': {'text': 'As Trollinger: a light red, fresh and easy to drink, with flowers, a hint of muscat or wild cherry. The acidity is high for a red, and a little sweetness is often left in.', 'src': [D_TRO]},
+        'serving': {'text': '14–16 °C, the German Wine Institute’s guide for light reds such as Trollinger.', 'src': [D_TEMP]},
+        'food': {'text': 'A hearty snack, white meat or mild cream cheese. Also Brie or Camembert.', 'src': [D_TRO, D_CHEESE]},
+        'history': {'text': 'Trollinger is the everyday red of Württemberg. From 1960 to 1995 German plantings grew by about 1,000 ha to some 2,500 ha; since then they have shrunk. The checked sources do not say when the grape first came to Germany.', 'src': [D_TRO]},
+        'about': {'text': 'A black grape that ripens late, later than Riesling, and crops heavily. Germany has 1,888 ha (2023), nearly all of it in Württemberg (1,855 ha). Drink the wines young, from the year after the harvest.', 'src': [D_TRO, VIVC5(10823, 'SCHIAVA GROSSA')]},
+        'try': [
+            {'id': 'de-wurttemberg', 'why': 'Home of nearly all German Trollinger', 'src': [D_TRO]},
+            {'id': 'it-alto-adige', 'why': 'South Tyrol, where it is called Vernatsch or Schiava', 'src': [D_TRO]},
+        ],
+    },
+})
+
 
 if __name__ == '__main__':
     PRICE_KEY = re.compile(r'price|cost|budget|prix|preis|precio|prezzo', re.I)

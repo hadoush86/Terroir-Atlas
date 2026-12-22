@@ -1100,6 +1100,56 @@ C['de-nahe'] = {
     'producers': DE_TIERS('Nahe'),
 }
 
+FR66, BD65, AH64 = AREA7(66, 'franken', 'Franken'), AREA7(65, 'baden', 'Baden'), AREA7(64, 'ahr', 'Ahr')
+C['de-franken'] = {
+    'checked': '2026-12-22',
+    'wine': 'Franken Silvaner', 'colour': 'Mostly white (83 %)', 'grape': 'Silvaner, Müller-Thurgau, Bacchus',
+    'say': [{'text': 'Franken', 'ipa': '[ˈfʁaŋkn̩]', 'easy': 'FRAHN-ken', 'src': [WIKTDE('Franken')]}],
+    'taste': {'text': 'Whites with fine fruit, often spice or herbs, and a marked mineral side. Reds are mostly elegant, fine-fruited and velvety.', 'src': [BLE7('Franken', '30 July 2025')]},
+    'style': {'text': 'Dry Silvaner from limestone and Keuper soils is the signature. The best-known bottle is the flat, round Bocksbeutel. Reds come mainly from the sandstone in the west, around Klingenberg and Bürgstadt.', 'src': [FR66, S5('https://www.vdp.de/de/die-weine/die-vdp-regionen/franken', 'VDP.Franken', 'VDP.Die Prädikatsweingüter')]},
+    'grapes': {'text': 'Silvaner 1,536 ha of 6,040 ha (2025), a quarter of the region; Müller-Thurgau 1,298 ha. Bacchus, Riesling and Kerner follow.', 'src': [FR66]},
+    'levels': DE_LEVELS,
+    'area': {'text': 'Northern Bavaria, on slopes along the winding river Main around Würzburg. Summers are warm and dry, winters cold. From west to east the soils change from red sandstone to shell limestone to Keuper clay.', 'src': [FR66, BLE7('Franken', '30 July 2025')]},
+    'temp': DE_MIX_TEMP, 'glass': DE_MIX_GLASS, 'decant': DE_DECANT('Franken wines'),
+    'age': NA('Not available: the checked sources give no keeping time for Franken wines.'),
+    'food': {'text': 'For Silvaner, the main grape: asparagus, fish, mussels, grilled vegetables, young Gouda or mild goat’s cheese.', 'src': [D_SI, D_SEA, D_BBQ, D_CHEESE]},
+    'foods': ['seafood', 'veg', 'cheese'],
+    'try': [{'id': 'de-rheinhessen', 'why': 'The largest Silvaner plantings in Germany'}, {'id': 'fr-alsace', 'why': 'Sylvaner and Riesling from just over the French border'}, {'id': 'de-baden', 'why': 'The southern neighbour, home of the Pinot grapes'}],
+    'producers': DE_TIERS('Franken'),
+}
+C['de-baden'] = {
+    'checked': '2026-12-22',
+    'wine': 'Baden Spätburgunder (Pinot Noir)', 'colour': 'White (62 %) and red (38 %)', 'grape': 'Spätburgunder (Pinot Noir), Müller-Thurgau, Grauburgunder (Pinot Gris)',
+    'say': [{'text': 'Baden', 'ipa': '[ˈbaːdn̩]', 'easy': 'BAH-den', 'src': [WIKTDE('Baden')]}],
+    'taste': {'text': 'Reds taste of cherry and berries, sometimes with spice or toast, and have moderate acidity. Whites are mostly fresh and fruity, with elegant to mild acidity.', 'src': [BLE7('Baden', '4 December 2026')]},
+    'style': {'text': 'Pinot country: Pinot Noir, Pinot Gris and Pinot Blanc fill about three fifths of the vineyards. Local specialities are Gutedel, a white from the Markgräflerland, and Badisch Rotgold, a pale red blend of Pinot Gris and Pinot Noir.', 'src': [BD65, BLE7('Baden', '4 December 2026')]},
+    'grapes': {'text': 'Pinot Noir 4,765 ha of 15,142 ha (2025), then Müller-Thurgau and Pinot Gris. Pinot Blanc 1,640 ha and Gutedel 971 ha.', 'src': [BD65]},
+    'levels': DE_LEVELS,
+    'area': {'text': 'Germany’s third-largest wine region: about 400 km from the Tauber valley down to Lake Constance, mostly beside the Black Forest. The Kaiserstuhl, an extinct volcano, is the warmest wine district in Germany.', 'src': [BD65]},
+    'temp': DE_MIX_TEMP, 'glass': DE_MIX_GLASS, 'decant': DE_DECANT('Baden wines'),
+    'age': NA('Not available: the checked sources give no keeping time for Baden wines.'),
+    'food': {'text': 'Pinot Noir: a roast with mushrooms, beef fillet, game or a cheese platter. Dry Pinot Noir rosé: pork or squid from the grill.', 'src': [D_PN, D_MUSH, D_BBQ]},
+    'foods': ['meat', 'pork', 'veg', 'cheese'],
+    'try': [{'id': 'de-ahr', 'why': 'Pinot Noir from steep slate slopes'}, {'id': 'fr-alsace', 'why': 'Across the Rhine, with Pinot Gris and Pinot Blanc'}, {'id': 'fr-bourgogne', 'why': 'The French home of Pinot Noir'}],
+    'producers': DE_TIERS('Baden'),
+}
+C['de-ahr'] = {
+    'checked': '2026-12-22',
+    'wine': 'Ahr Spätburgunder (Pinot Noir)', 'colour': 'Mostly red (79 %)', 'grape': 'Spätburgunder (Pinot Noir), Riesling, Frühburgunder (Pinot Noir Précoce)',
+    'say': [{'text': 'Ahr', 'ipa': '[aːɐ̯]', 'easy': 'ar', 'src': [WIKTDE('Ahr')]}],
+    'taste': {'text': 'Light to dark ruby reds with blueberry, strawberry, cherry and dried fruit. Whites taste of peach and citrus, with clear acidity.', 'src': [BLE7('Ahr', '2011')]},
+    'style': {'text': 'Red wine country, small and steep. Pinot Noir ranges from velvety to fiery. Frühburgunder, an early-ripening form of Pinot Noir, is the rare local speciality; Riesling is the usual white.', 'src': [AH64]},
+    'grapes': {'text': 'Pinot Noir 347 ha of 535 ha (2025), about two thirds. No German region has a higher share of red grapes. Riesling and Frühburgunder follow.', 'src': [AH64]},
+    'levels': DE_LEVELS,
+    'area': {'text': 'One of Germany’s smallest and most northerly wine regions, just south of Bonn. In the west, vines cling to steep slate and volcanic terraces that hold the heat; towards the Rhine the slopes are gentler, with deep loess.', 'src': [AH64]},
+    'temp': DE_MIX_TEMP, 'glass': DE_MIX_GLASS, 'decant': DE_DECANT('Ahr wines'),
+    'age': NA('Not available: the checked sources give no keeping time for Ahr wines.'),
+    'food': {'text': 'Pinot Noir: a roast with mushrooms, beef fillet, game or a cheese platter.', 'src': [D_PN, D_MUSH, D_BBQ]},
+    'foods': ['meat', 'veg', 'cheese'],
+    'try': [{'id': 'de-baden', 'why': 'Germany’s largest Pinot Noir region, further south'}, {'id': 'fr-bourgogne', 'why': 'The French home of Pinot Noir'}, {'id': 'de-mittelrhein', 'why': 'The neighbour on the Rhine, with Riesling from steep slate'}],
+    'producers': DE_TIERS('Ahr'),
+}
+
 FOOD_TAGS = {'meat': 'Red meat and grills', 'poultry': 'Poultry and veal', 'pork': 'Pork and charcuterie', 'seafood': 'Fish and seafood',
              'pasta': 'Pasta and pizza', 'veg': 'Salads and vegetables', 'cheese': 'Cheese'}
 

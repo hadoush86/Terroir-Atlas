@@ -14,10 +14,39 @@
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "sources": [
+    {
+     "url": "https://www.ble.de/SharedDocs/Downloads/DE/Ernaehrung-Lebensmittel/EU-Qualitaetskennzeichen/Wein/Antraege/Bestimmte_Anbaugebiete/01_Produktspezifiaktion_Anbaugebiete/Produktspezifikation_Baden.pdf?__blob=publicationFile",
+     "title": "Produktspezifikation Baden (file of 4 December 2026)",
+     "publisher": "Bundesanstalt für Landwirtschaft und Ernährung (BLE)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.winesofgermany.com/our-regions/growing-area/65/baden",
+     "title": "Baden (growing area)",
+     "publisher": "Deutsches Weininstitut (Wines of Germany)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "No founding year is given: neither the specification nor the German Wine Institute names one. The specification says that wine growing here is on record since the year 720. The EU register dates the protection from 18 September 1973."
   },
-  "governing_body": null,
-  "eu_protection_date": "1973-09-18"
+  "governing_body": "Schutzgemeinschaft der g.U. Baden",
+  "eu_protection_date": "1973-09-18",
+  "spec_version": {
+   "text": "Produktspezifikation Baden (file of 4 December 2026)",
+   "year": 2026,
+   "sources": [
+    {
+     "url": "https://www.ble.de/SharedDocs/Downloads/DE/Ernaehrung-Lebensmittel/EU-Qualitaetskennzeichen/Wein/Antraege/Bestimmte_Anbaugebiete/01_Produktspezifiaktion_Anbaugebiete/Produktspezifikation_Baden.pdf?__blob=publicationFile",
+     "title": "Produktspezifikation Baden (file of 4 December 2026)",
+     "publisher": "Bundesanstalt für Landwirtschaft und Ernährung (BLE)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ]
+  }
  },
  "identity_sources": [
   {
@@ -126,7 +155,7 @@
    "savagnin-rose"
   ],
   "unresolved": [],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 4 names in that list could not be matched to a variety in the atlas: 08 Weißer Burgunder, 06 Ruländer, 05 Grüner Silvaner, 03 Blauer Spätburgunder.",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -203,16 +232,20 @@
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [
-   "chasselas-blanc",
-   "regent",
-   "blaufraenkisch",
-   "pinot-meunier",
-   "schiava-grossa",
-   "kerner",
-   "portugieser-blau",
-   "dornfelder",
+   "riesling-weiss",
    "mueller-thurgau-weiss",
-   "riesling-weiss"
+   "pinot-noir",
+   "dornfelder",
+   "silvaner-gruen",
+   "pinot-gris",
+   "portugieser-blau",
+   "pinot-blanc",
+   "kerner",
+   "schiava-grossa",
+   "pinot-meunier",
+   "blaufraenkisch",
+   "regent",
+   "chasselas-blanc"
   ],
   "principal_source": {
    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -221,13 +254,7 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-DE-A1264_sd0.txt."
-  },
-  "principal_unresolved": [
-   "08 Weißer Burgunder",
-   "06 Ruländer",
-   "05 Grüner Silvaner",
-   "03 Blauer Spätburgunder"
-  ]
+  }
  },
  "styles": {
   "eu_categories": [
@@ -238,43 +265,115 @@
    "Wine"
   ],
   "rules": {
-   "max_yield_hl_ha": 90.0
+   "max_yield_hl_ha": 90.0,
+   "must_weight": [
+    {
+     "term": "Qualitätswein: Riesling, Gutedel, Trollinger",
+     "value": 63,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Qualitätswein: Spätburgunder, Pinot Blanc, Chardonnay",
+     "value": 69,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Qualitätswein: Pinot Gris, Gewürztraminer (Roter Traminer)",
+     "value": 72,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Kabinett: Riesling, Gutedel",
+     "value": 76,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Kabinett: Spätburgunder",
+     "value": 85,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Spätlese: Riesling, Gutedel",
+     "value": 86,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Spätlese: Spätburgunder",
+     "value": 95,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Auslese: Riesling, Gutedel",
+     "value": 102,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Auslese: red grapes",
+     "value": 105,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Beerenauslese and Eiswein",
+     "value": 128,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Trockenbeerenauslese",
+     "value": 154,
+     "unit": "Oechsle"
+    }
+   ],
+   "enrichment": "General wine law applies. Wines with a Prädikat may not be enriched. Wine made without enrichment may hold more than 15% vol of total alcohol.",
+   "note": "The minimum figures are for the districts from Markgräflerland to the Badische Bergstrasse; Lake Constance and Tauberfranken have lower ones for most levels. In exceptional years the growers’ body may move the yield limit by up to 10 hl/ha. The Bocksbeutel bottle is allowed for the Tauber valley, the Schüpfergrund and four villages of Baden-Baden. Every wine must first pass an official test, and its test number (A.P. number) goes on the label. The VDP growers’ association also has a classification of its own (VDP.Grosse Lage, Erste Lage, Ortswein, Gutswein). It is a private rule of the association, not wine law."
   },
   "sources": [
    {
-    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
-    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
-    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
-    "accessed": "2026-12-11",
-    "tier": "scholarly",
-    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+    "url": "https://www.ble.de/SharedDocs/Downloads/DE/Ernaehrung-Lebensmittel/EU-Qualitaetskennzeichen/Wein/Antraege/Bestimmte_Anbaugebiete/01_Produktspezifiaktion_Anbaugebiete/Produktspezifikation_Baden.pdf?__blob=publicationFile",
+    "title": "Produktspezifikation Baden (file of 4 December 2026)",
+    "publisher": "Bundesanstalt für Landwirtschaft und Ernährung (BLE)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.winesofgermany.com/our-wine/quality-standards/quality-standard/462/new-origin-pyramid-for-qualit%C3%A4t-and-pr%C3%A4dikat-wines",
+    "title": "New origin pyramid for Qualität and Prädikat wines",
+    "publisher": "Deutsches Weininstitut (Wines of Germany)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.vdp.de/de/die-weine/klassifikation",
+    "title": "VDP.Klassifikation",
+    "publisher": "VDP.Die Prädikatsweingüter",
+    "accessed": "2026-12-22",
+    "tier": "official"
    }
   ]
  },
  "official_texts": {
   "wine": {
-   "text": "Analytical characteristics: 2.1 Analytical properties The analytical values listed below, which are to be determined on the basis of a physical and chemical analysis in accordance with Article 26 of Regulation (EC) No 607/2009, are mandatory predetermined values, which must or may be achieved for the specified wine varieties in order to use the designation: • Existing alcohol content a Quality wine and the Prädikatswein Kabinett, Spätlese or Auslese must have at least 7 %vol of alcohol present, the Prädikatsweins Beerenauslese, Trockenbeerenauslese and Eiswein must have at least 5,5 %vol of alcohol present. b sparkling wine psr: not less than 10 % vol • total alcoholic strength by volume of quality wine and Prädikatswein after increasing the natural alcoholic strength by volume: not more than 15 % vol • sugar content in the case of products with a flavour indication for quality wine and Prädikatswein sugar content (by derogation not more than 1 g/l) dry If its sugar content does not exceed the following values: -4 g/l or -9 g/l, provided that the total acidity expressed in g/l tartaric acid is not more than 2 g/l lower than the sugar content. Semi-arid If its sugar content exceeds the abovementioned maximum but does not exceed: -12 g/l or -18 g/l, provided that the total acidity expressed in g/l of tartaric acid is not more than 10 g/l lower than the sugar content. ...",
-   "original": "Analysemerkmale: 2.1 Analytische Eigenschaften Nachfolgend aufgeführte Analysenwerte, die anhand einer physikalischen und chemischen Analyse gemäß Artikel 26 der VO (EG) Nr. 607/2009 zu ermitteln sind, sind verbindlich vorgegebene Werte, die bei den angegebenen Weinsorten erreicht werden müssen bzw. dürfen, um die Bezeichnung verwenden zu dürfen: •· Vorhandener Alkoholgehalt a) Qualitätswein und die Prädikatsweine Kabinett, Spätlese oder Auslese müssen mindestens 7 %vol vorhandenen Alkohol, die Prädikatsweine Beerenauslese, Trockenbeerenauslese und Eiswein müssen mindestens 5,5 %vol vorhandenen Alkohol aufweisen. b) Sekt b.A.: mindestens 10 %vol •· Gesamtalkoholgehalt von Qualitätswein und Prädikatswein nach Erhöhung des natürlichen Alkoholgehalts: höchstens 15 %vol •· Zuckergehalt bei Erzeugnissen mit Geschmacksangaben Geschmacksangabe bei Qualitätswein und Prädikatswein Zuckergehalt (Abweichung höchstens 1 g/l) trocken Wenn sein Zuckergehalt folgende Werte nicht überschreitet: -4 g/l oder -9 g/l, sofern der in g/l Weinsäure ausgedrückte Gesamtsäuregehalt höchstens um 2 g/l niedriger ist als der Zuckergehalt. halbtrocken Wenn sein Zuckergehalt den vorgenannten Höchstwert überschreitet, folgende Werte aber nicht überschreitet: -12 g/l oder -18 g/l, sofern der in g/l Weinsäure ausgedrückte Gesamtsäuregehalt höchstens um 10 g/l niedriger ist als der Zuckergehalt. …",
+   "text": "Whites are mostly light yellow to golden, with green, silver or slightly reddish glints. They usually smell fresh and fruity, sometimes of flowers, green plants or spice. Depending on how they are made, they can also have some tannin, toast or wood and a creamy finish. The acidity is elegant to mild.\n\nReds are medium to dark red. They recall cherry and light to dark berries, with spice and at times strong toast or wood. They are delicate to substantial, with moderate acidity.\n\nRosé and Weißherbst are pale pink to light red, gently fruity and mild. Badisch Rotgold, a blend of Pinot Gris and Pinot Noir, is pale pink to light red, slightly full to substantial, mostly mild, and recalls blossom, fruit and spice.",
+   "original": "Die Weißweine weisen eine meist hellgelbe bis goldene Farbe mit grünlichen, silbernen oder leicht rötlichen Reflexen auf. Ihre Aromen sind meist frisch und fruchtbetont, können aber auch florale bis vegetativ-würzige Noten aufweisen. […] Die Weißweine weisen üblicherweise eine elegante bis milde Säurestruktur auf.\n\nDie Rotweine weisen je nach Rebsorte meist ein mittleres bis dunkles Rot […] auf. Ihre Aromatik erinnert an Kirsche sowie helle bis dunkle Beerenfrüchte und kann auch würzige Noten bis hin zu kräftigen Röst- oder Holznoten aufweisen. […] Sie zeigen oft ein filigranes bis gehaltvolles Geschmacksbild mit moderater Säurestruktur.\n\n[Badisch Rotgold:] Ist eine Cuvée der Sorten Grauburgunder und Spätburgunder. […] Die Weine sind leicht füllig bis stoffig und weisen meist eine milde Säure auf und bestechen mit Aromen, die an Blüten, Früchte und Gewürze erinnern.",
    "lang": "de",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
-     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-     "title": "eAmbrosia single document PDO-DE-A1264",
-     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
-     "accessed": "2026-12-12",
+     "url": "https://www.ble.de/SharedDocs/Downloads/DE/Ernaehrung-Lebensmittel/EU-Qualitaetskennzeichen/Wein/Antraege/Bestimmte_Anbaugebiete/01_Produktspezifiaktion_Anbaugebiete/Produktspezifikation_Baden.pdf?__blob=publicationFile",
+     "title": "Produktspezifikation Baden (file of 4 December 2026)",
+     "publisher": "Bundesanstalt für Landwirtschaft und Ernährung (BLE)",
+     "accessed": "2026-12-22",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PDO-DE-A1264_sd0.txt. Machine translation (Argos Translate, offline) of the official German text; the original is shown alongside."
+     "note": "Translated for this atlas from the official German text; the original is shown alongside."
     }
    ]
   },
   "link": {
-   "text": "Geographical area details .1 Geographical conditions 7.1.1 Landscape and morphology The Baden growing area extends over the area between Bodensee, Hochrhein, Oberrheingraben, Bergstraße and Tauberfranken. The vineyards are located in an altitude range of about 115 m above NN to 520 m above NN. In the river valleys and at the higher locations of the Black Forest fore mountain zone, vineyards with a slope of up to about 60 % are cultivated mainly by direct train. On the Upper Rhine, Tuniberg and in the Kaiserstuhl, the vineyards are mainly on terraces of different sizes. 7.1.2 Geology Wine is cultivated in Baden mainly at locations where soils have arisen from the weathering of granite, gneiss, mollusc lime or volcanic rocks, most of which have been covered with loess deposits of different sizes. 7.2 Natural influences With an annual average temperature of 10.8 °C, a rainfall of 955 l/m2 and a sunshine duration of 1740 hours per year for the Freiburg im Breisgau site, the southernmost German cultivation area of Baden is characterized by the change in dry and hot weather periods with humid warm conditions. This results in the particularly intensive use of the grape varieties of the Burgundy family. 7.4 Human influences Viticulture has significantly influenced the culture and landscape of the Baden region, as mentioned in documents since the year 720 AD, for many centuries. The historically anchored real division has widely led to small and small-scale viticulture structures in slopes and steep slopes. Meanwhile, larger surface structures alternate with small and small-scale surface structures. Due to the limited mechanization possibilities, the vineyard maintenance of the vineyards is partly very labor-intensive. Product details: 7.5 Product categories The following descriptions refer to category 1. -wine, 3. -liqueur wine, 5. -quality sparkling wine, 8. -Perlwein and 11 - Partially fermented grape must of Annex XIb of Regulation (EC) No 1234/2007. 7.5.1 Wine (“Qualitätswein” and “Prädikatswein”) Quality wines must meet the minimum requirements specified under 3., some of which are specific to grape varieties, and often require only a small increase in the natural alcoholic strength due to the special climatic advantages. Prädikatsweine must also meet the criteria listed under 3., but usually significantly exceed these. ...",
+   "text": "Baden stretches between Lake Constance, the High Rhine, the Upper Rhine Graben, the Bergstrasse and Tauberfranken. The vines grow between about 115 and 520 metres. In the river valleys and in the higher foothills of the Black Forest, slopes of up to about 60% are mostly worked with machines driving straight up and down. On the Upper Rhine, on the Tuniberg and in the Kaiserstuhl, most vines stand on terraces of different sizes.\n\nThe soils mainly come from weathered granite, gneiss, shell limestone or volcanic rock, mostly covered with loess of varying depth.\n\nFreiburg has a mean temperature of 10.8 °C, 955 mm of rain and 1,740 hours of sun a year. Dry, hot spells alternate with warm, damp weather. That is why the Pinot grapes are grown so widely here.\n\nWine growing has shaped the culture and landscape of Baden since it was first recorded in 720. Because land was divided among all heirs, small and very small plots are common on the slopes, though larger blocks now lie between them. Machines are of limited use, so much of the work is done by hand.\n\nThanks to the climate, many Qualitätsweine need only a little enrichment. Wines with a Prädikat usually go well beyond their minimum.",
    "original": "Angaben zum geografischen Gebiet .1 Geografische Verhältnisse 7.1.1 Landschaft und Morphologie Das Anbaugebiet Baden erstreckt sich über das Gebiet zwischen Bodensee, Hochrhein, Oberrheingraben, Bergstraße und Tauberfranken. Die Rebflächen liegen in einem Höhenbereich von rund 115 m über NN bis 520 m über NN. In den Flusstälern und an den höher gelegenen Standorten der Vorbergzone des Schwarzwaldes werden Rebflächen mit einer Hangneigung bis rund 60 % überwiegend im Direktzug bewirtschaftet. Am Oberrhein, Tuniberg und im Kaiserstuhl liegen die Rebflächen überwiegend auf Terrassen unterschiedlicher Größe. 7.1.2 Geologie Wein wird in Baden überwiegend an Standorten angebaut, an denen Böden aus der Verwitterung von Granit, Gneis, Muschelkalk oder Vulkangestein entstanden sind, die großteils mit unterschiedlich mächtigen Lössauflagen überdeckt worden sind. 7.2 Natürliche Einflüsse Mit einer Jahresdurchschnittstemperatur von 10,8 °C, einer Niederschlagsmenge von 955 l/m² und einer Sonnenscheindauer von 1740 Stunden pro Jahr für den Standort Freiburg im Breisgau ist das südlichste deutsche Anbaugebiet Baden geprägt vom Wechsel trockener und heißer Witterungsperioden mit feucht-warmen Bedingungen. Hieraus resultiert die besonders intensive Nutzung der Rebsorten der Burgunderfamilie. 7.4 Menschliche Einflüsse Der Weinbau hat die Kultur und die Landschaft des Anbaugebiets Baden, wie urkundlich seit dem Jahr 720 nach Christus erwähnt, über viele Jahrhunderte wesentlich geprägt. Die historisch verankerte Realteilung hat verbreitet zu klein-und kleinsträumigen Weinbaustrukturen in Hang-und Steillagen geführt. Mittlerweile wechseln auch größere Flächenstrukturen mit klein-und kleinsträumigen Flächenstrukturen ab. Aufgrund der begrenzten Mechanisierungsmöglichkeiten ist die weinbauliche Pflege der Rebanlagen teils sehr arbeitsintensiv. Angaben zum Erzeugnis: 7.5 Kategorien von Erzeugnissen Die nachfolgenden Ausführungen beziehen sich auf Kategorie 1. -Wein, 3. -Likörwein, 5. -Qualitätsschaumwein, 8. -Perlwein und 11 – Teilweise gegorenen Traubenmost des Anhangs XIb der VO (EG) Nr. 1234/2007. 7.5.1 Wein („Qualitätswein“ und „Prädikatswein“) Qualitätsweine müssen die unter 3. benannten, teils rebsortenspezifischen Mindestanforderungen erfüllen und bedürfen aufgrund der besonderen klimatischen Vorzüge oftmals nur einer geringen Erhöhung des natürlichen Alkoholgehalts. Prädikatsweine müssen ebenfalls die unter 3. aufgeführten Kriterien erfüllen, übertreffen diese aber in aller Regel deutlich. …",
    "lang": "de",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -282,23 +381,13 @@
      "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
      "accessed": "2026-12-12",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PDO-DE-A1264_sd0.txt. Machine translation (Argos Translate, offline) of the official German text; the original is shown alongside."
+     "note": "Text saved as pipeline/raw/specs/PDO-DE-A1264_sd0.txt. Translated for this atlas from the official German text; the original is shown alongside."
     }
    ]
   }
  },
  "gaps": {
   "items": [
-   {
-    "what": "Grape names not linked to a variety",
-    "names": [
-     "08 Weißer Burgunder",
-     "06 Ruländer",
-     "05 Grüner Silvaner",
-     "03 Blauer Spätburgunder"
-    ],
-    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
-   },
    {
     "what": "Wine colour",
     "names": [
@@ -311,13 +400,45 @@
      "Sekt b.A. (Sekt bestimmter Anbaugebiete)"
     ],
     "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
-  "checked": "2026-12-15"
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "Wine growing in Baden is on record since the year 720. Emperor Charles the Fat is said to have brought Pinot Noir to Lake Constance in 884, and it is still the leading grape. Land was long divided equally among all heirs, so many vineyards, above all on slopes, are small. That is why most growers work through cooperatives. Baden is the only German region in the EU’s wine zone B, where grapes have to be riper.",
+  "key_dates": [
+   {
+    "year": 720,
+    "event": "First record of wine growing in the area"
+   },
+   {
+    "year": 884,
+    "event": "Charles the Fat brings Pinot Noir to Lake Constance"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ble.de/SharedDocs/Downloads/DE/Ernaehrung-Lebensmittel/EU-Qualitaetskennzeichen/Wein/Antraege/Bestimmte_Anbaugebiete/01_Produktspezifiaktion_Anbaugebiete/Produktspezifikation_Baden.pdf?__blob=publicationFile",
+    "title": "Produktspezifikation Baden (file of 4 December 2026)",
+    "publisher": "Bundesanstalt für Landwirtschaft und Ernährung (BLE)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.winesofgermany.com/our-wine/grape-varieties/grape-variety/94/sp%C3%A4tburgunder-pinot-noir",
+    "title": "Spätburgunder / Pinot Noir (grape variety)",
+    "publisher": "Deutsches Weininstitut (Wines of Germany)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.winesofgermany.com/our-regions/growing-area/65/baden",
+    "title": "Baden (growing area)",
+    "publisher": "Deutsches Weininstitut (Wines of Germany)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }

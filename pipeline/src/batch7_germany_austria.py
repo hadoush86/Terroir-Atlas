@@ -27,15 +27,23 @@ def load(p):
     return json.loads((ROOT / p).read_text())
 
 
-SPEC = {'de-rheingau': BLE('Rheingau', '2011'), 'de-pfalz': BLE('Pfalz', '5 November 2025'), 'de-nahe': BLE('Nahe', '19 November 2025')}
+SPEC = {'de-rheingau': BLE('Rheingau', '2011'), 'de-pfalz': BLE('Pfalz', '5 November 2025'), 'de-nahe': BLE('Nahe', '19 November 2025'),
+        'de-franken': BLE('Franken', '30 July 2025'), 'de-baden': BLE('Baden', '4 December 2026'), 'de-ahr': BLE('Ahr', '2011')}
 RG, PF, NA_ = AREA(69, 'rheingau', 'Rheingau'), AREA(68, 'pfalz', 'Pfalz'), AREA(73, 'nahe', 'Nahe')
 PF_HIS = S('https://www.pfalz.de/wein/weinreisen/weinanbaugebiet-pfalz/weingeschichte', 'Weingeschichte der Pfalz', 'Pfalzwein (pfalz.de)')
 NA_HIS = S('https://www.weinland-nahe.de/de/unsere-nahe/geschichte/index.html', 'Unsere Nahe: Geschichte', 'Weinland Nahe e.V.')
+FR_, BD, AH = AREA(66, 'franken', 'Franken'), AREA(65, 'baden', 'Baden'), AREA(64, 'ahr', 'Ahr')
+VDP_FR = S('https://www.vdp.de/de/die-weine/die-vdp-regionen/franken', 'VDP.Franken', 'VDP.Die Prädikatsweingüter')
+DWI_SI = S('https://www.winesofgermany.com/our-wine/grape-varieties/grape-variety/108/silvaner', 'Silvaner (grape variety)', DWI)
+DWI_PN = S('https://www.winesofgermany.com/our-wine/grape-varieties/grape-variety/94/sp%C3%A4tburgunder-pinot-noir', 'Spätburgunder / Pinot Noir (grape variety)', DWI)
+Vol = lambda term, v: {'term': term, 'value': v, 'unit': '% vol'}
 LEVELS = {'Qualitätswein': 'Quality wine from this area', 'Beerenauslese': 'Sweet wine from selected, very ripe berries', 'Trockenbeerenauslese': 'Very sweet wine from selected, shrivelled berries',
           'Eiswein': 'Ice wine, pressed from frozen grapes', 'Sekt b.A. (Sekt bestimmter Anbaugebiete)': 'Quality sparkling wine from this area', 'Winzersekt': 'Grower’s quality sparkling wine',
           'Qualitätsperlwein': 'Lightly sparkling quality wine', 'Kabinett': 'First Prädikat level', 'Spätlese': 'Late-harvest Prädikat level', 'Auslese': 'Prädikat level from selected, very ripe bunches',
           'Weißwein': 'White wine', 'Rotwein': 'Red wine', 'Roséwein': 'Rosé wine', 'Weißherbst': 'Rosé, a traditional name', 'Weissherbst': 'Rosé, a traditional name',
-          'Riesling-Hochgewächs': 'Riesling-only wine from riper grapes', 'Classic': 'Traditional label term, optional', **PRAED}
+          'Riesling-Hochgewächs': 'Riesling-only wine from riper grapes', 'Classic': 'Traditional label term, optional', **PRAED,
+          'Weißer Wein': 'White wine', 'Roter Wein': 'Red wine', 'Roséfarbener Wein': 'Rosé wine', 'Roséwein (Rosé, Weißherbst)': 'Rosé wine', 'Blanc de Noirs': 'White wine from red grapes', 'Rotling': 'Pale red wine from red and white grapes',
+          'Badisch Rotgold': 'Pale red blend, a Baden speciality', 'Affentaler': 'Red from Spätburgunder, a traditional name', 'Qualitätslikörwein': 'Fortified quality wine'}
 
 
 def levels(**minima):
@@ -95,6 +103,59 @@ R = {
                   'single_vineyard': SINGLE('Pinot Noir, Chardonnay, Silvaner, Pinot Gris, Sauvignon Blanc, Pinot Blanc or Riesling'), 'note': AP + ' ' + VDP_NOTE},
         'note': 'Must weight (degrees Oechsle) measures how much sugar the grape juice holds.',
     },
+    'de-franken': {
+        'year': (None, 'No founding year is given: neither the specification nor the German Wine Institute names one. The EU register dates the protection from 18 September 1973.', [SPEC['de-franken'], FR_]), 'body': None,
+        'history': ('Wine has been grown in Franken for over 1,200 years, above all along the Main. The first Silvaner vines on record in Germany were planted at Castell in 1659, and the grape is still the region’s hallmark. The Würzburger Stein vineyard gave Goethe one of his favourite wines. The flat, round-bellied Bocksbeutel bottle is Franken’s trademark.',
+                    [(1659, 'First recorded planting of Silvaner in Germany, at Castell'), (1955, 'Leading estates found the forerunner of today’s VDP.Franken')], [FR_, DWI_SI, VDP_FR]),
+        'wine': ('Most whites show fine fruit, but spice, herbs and even flowers occur too. Wood can add vanilla, toast and nuts; some wines smell of flint, smoke or wet stone. They run from pale green-yellow to golden yellow. The taste is usually true to the grape, with a marked mineral side, substance and at times a certain austerity. The acidity is in harmony. Wines run from dry to sweet.\n\nReds are mostly elegant and fine-fruited, with a velvety feel and restrained tannin. Powerful ones smell strongly of ripe berries and have a marked tannin frame.\n\nRosé wines, Blanc de Noirs and Rotling show clear fruit and a pleasant freshness.\n\nWines with a Prädikat always have a clearly noticeable sweetness.',
+                 'Die Weißweine zeichnen sich meist durch eine feine Fruchtausprägung aus, aber auch würzige, kräutrige bis hin zu floralen Aromen. […] Das Farbspektrum der Weißweine reicht von blass-gelbgrün über gelb bis goldgelb. […] Der Geschmack zeigt meist eine rebsortenspezifische Fruchtausprägung mit hoher Mineralität und Stoffigkeit sowie unter Umständen einer gewissen Kargheit. […] Die Säurestruktur ist harmonisch. Die Weine sind trocken bis süß.\n\nDie Rotweine sind überwiegend geprägt von eleganten feinfruchtigen Aromen und einer samtigen Struktur mit dezenten Tanninen. Kräftige Rotweine zeichnen sich auch durch intensive Aromen von reifen Beerenfrüchten und einer ausgeprägten Phenolstruktur aus. […]\n\n[Prädikatsweine:] Die Prädikatsweine zeichnen sich dadurch aus, dass es sich ausschließlich um Weine handelt, die eine deutlich wahrnehmbare Restsüße zeigen.'),
+        'link': 'Franken lies in the north of Bavaria, framed by the hills of the Spessart, Odenwald, Rhön, Hassberge and Steigerwald. The river Main and its tributaries drain the whole area and are its landmark.\n\nIn the far west, in the foothills of the Spessart, the soils come from gneiss and mica schist. Everywhere else three rocks of the Triassic shape the land and the wine: coloured sandstone (Buntsandstein), shell limestone (Muschelkalk) and Keuper. They step down from west to east. The flat plateaus between them, covered with wind-blown loess, are mostly farmland; the vines stand on the three rocks themselves. The rule book calls this side-by-side of Triassic rocks unique in wine growing. The Main valley also has sandy river soils.\n\nThe winding Main and its side rivers have cut the steep slopes that mark this landscape. They mostly face south to west and are curved like a hollow mirror. Gullies break them up into many small sites, each with its own microclimate. In the Steigerwald, the clay layers of the Keuper form natural steps for the vines, also facing south and west.\n\nThe climate shifts from cool and moderate in the west to more continental in the east. Summers are dry and hot, and with less than 550 mm of rain a year this is the driest part of Bavaria. In winter, cold air from the east can bring hard frosts, and late frosts in spring.',
+        'styles': levels(**{'Qualitätswein': 'from 8.3% vol natural alcohol, 9.8% in a Bocksbeutel', 'Kabinett': 'from 11% vol natural alcohol; noticeably sweet', 'Spätlese': 'from 12% vol natural alcohol; sweet', 'Auslese': 'from 13.8% vol natural alcohol; sweet',
+                         'Beerenauslese': 'from 16.8% vol natural alcohol', 'Trockenbeerenauslese': 'from 19.6% vol natural alcohol', 'Eiswein': 'from 16.8% vol natural alcohol', 'Sekt b.A. (Sekt bestimmter Anbaugebiete)': 'from 8.3% vol natural alcohol', 'Qualitätsperlwein': 'from 8.3% vol natural alcohol', 'Qualitätslikörwein': 'from 12% vol natural alcohol'}),
+        'rule': {'Roséwein (Rosé, Weißherbst)': 'Weißherbst: from a single red variety, at least 95% pale-pressed must', 'Blanc de Noirs': 'Only red varieties', 'Rotling': 'Blend of white and red grapes (also as mash)',
+                 'Kabinett': 'Only Riesling, Rieslaner, Scheurebe and Gewürztraminer (Roter Traminer)', **{k: 'The grapes allowed for single-vineyard wines (see the rules)' for k in ('Spätlese', 'Auslese', 'Beerenauslese', 'Trockenbeerenauslese', 'Eiswein')}},
+        'spec_year': 2025, 'yield': 90.0,
+        'must': [Vol('Qualitätswein', 8.3), Vol('Qualitätswein in a Bocksbeutel', 9.8), Vol('Erstes Gewächs', 11.0), Vol('Kabinett', 11.0), Vol('Spätlese', 12.0), Vol('Auslese', 13.8), Vol('Beerenauslese and Eiswein', 16.8), Vol('Trockenbeerenauslese', 19.6)],
+        'rules': {'enrichment': 'General wine law applies. Wines with a Prädikat may not be enriched.',
+                  'single_vineyard': 'Only for dry Qualitätswein or for wines with a Prädikat, from Silvaner, Riesling, Pinot Blanc, Pinot Gris, Scheurebe, Gewürztraminer (Roter Traminer), Rieslaner, Chardonnay, Domina, Blaufränkisch, Pinot Noir or Frühburgunder. The yield limit is 70 hl/ha. Spätlese and the levels above it must name a single vineyard or a plot, and must be medium-sweet or sweet.',
+                  'note': 'Kabinett may have at most 11.5% vol of alcohol and must hold at least 12 g/l of sugar. Erstes Gewächs is dry; its yield limit is 60 hl/ha, or 70 hl/ha on slopes of 30% and more. ' + AP + ' ' + VDP_NOTE},
+        'note': 'Franken states the ripeness of its grapes as natural alcohol (% vol), not in degrees Oechsle.',
+    },
+    'de-baden': {
+        'year': (None, 'No founding year is given: neither the specification nor the German Wine Institute names one. The specification says that wine growing here is on record since the year 720. The EU register dates the protection from 18 September 1973.', [SPEC['de-baden'], BD]), 'body': 'Schutzgemeinschaft der g.U. Baden',
+        'history': ('Wine growing in Baden is on record since the year 720. Emperor Charles the Fat is said to have brought Pinot Noir to Lake Constance in 884, and it is still the leading grape. Land was long divided equally among all heirs, so many vineyards, above all on slopes, are small. That is why most growers work through cooperatives. Baden is the only German region in the EU’s wine zone B, where grapes have to be riper.',
+                    [(720, 'First record of wine growing in the area'), (884, 'Charles the Fat brings Pinot Noir to Lake Constance')], [SPEC['de-baden'], DWI_PN, BD]),
+        'wine': ('Whites are mostly light yellow to golden, with green, silver or slightly reddish glints. They usually smell fresh and fruity, sometimes of flowers, green plants or spice. Depending on how they are made, they can also have some tannin, toast or wood and a creamy finish. The acidity is elegant to mild.\n\nReds are medium to dark red. They recall cherry and light to dark berries, with spice and at times strong toast or wood. They are delicate to substantial, with moderate acidity.\n\nRosé and Weißherbst are pale pink to light red, gently fruity and mild. Badisch Rotgold, a blend of Pinot Gris and Pinot Noir, is pale pink to light red, slightly full to substantial, mostly mild, and recalls blossom, fruit and spice.',
+                 'Die Weißweine weisen eine meist hellgelbe bis goldene Farbe mit grünlichen, silbernen oder leicht rötlichen Reflexen auf. Ihre Aromen sind meist frisch und fruchtbetont, können aber auch florale bis vegetativ-würzige Noten aufweisen. […] Die Weißweine weisen üblicherweise eine elegante bis milde Säurestruktur auf.\n\nDie Rotweine weisen je nach Rebsorte meist ein mittleres bis dunkles Rot […] auf. Ihre Aromatik erinnert an Kirsche sowie helle bis dunkle Beerenfrüchte und kann auch würzige Noten bis hin zu kräftigen Röst- oder Holznoten aufweisen. […] Sie zeigen oft ein filigranes bis gehaltvolles Geschmacksbild mit moderater Säurestruktur.\n\n[Badisch Rotgold:] Ist eine Cuvée der Sorten Grauburgunder und Spätburgunder. […] Die Weine sind leicht füllig bis stoffig und weisen meist eine milde Säure auf und bestechen mit Aromen, die an Blüten, Früchte und Gewürze erinnern.'),
+        'link': 'Baden stretches between Lake Constance, the High Rhine, the Upper Rhine Graben, the Bergstrasse and Tauberfranken. The vines grow between about 115 and 520 metres. In the river valleys and in the higher foothills of the Black Forest, slopes of up to about 60% are mostly worked with machines driving straight up and down. On the Upper Rhine, on the Tuniberg and in the Kaiserstuhl, most vines stand on terraces of different sizes.\n\nThe soils mainly come from weathered granite, gneiss, shell limestone or volcanic rock, mostly covered with loess of varying depth.\n\nFreiburg has a mean temperature of 10.8 °C, 955 mm of rain and 1,740 hours of sun a year. Dry, hot spells alternate with warm, damp weather. That is why the Pinot grapes are grown so widely here.\n\nWine growing has shaped the culture and landscape of Baden since it was first recorded in 720. Because land was divided among all heirs, small and very small plots are common on the slopes, though larger blocks now lie between them. Machines are of limited use, so much of the work is done by hand.\n\nThanks to the climate, many Qualitätsweine need only a little enrichment. Wines with a Prädikat usually go well beyond their minimum.',
+        'styles': levels(**{'Kabinett': 'Riesling and Gutedel from 76° Oechsle, Spätburgunder 85°', 'Spätlese': 'Riesling and Gutedel from 86° Oechsle, Spätburgunder 95°', 'Auslese': 'Riesling and Gutedel from 102° Oechsle, Spätburgunder 105°',
+                         'Beerenauslese': 'from 128° Oechsle', 'Trockenbeerenauslese': 'from 154° Oechsle', 'Eiswein': 'from 128° Oechsle', 'Sekt b.A. (Sekt bestimmter Anbaugebiete)': 'from 8% vol natural alcohol'}),
+        'rule': {'Rotling': 'Blend of red and white grapes (also as mash)', 'Badisch Rotgold': 'Grauburgunder and Spätburgunder (both named on the label)', 'Affentaler': 'Spätburgunder', 'Riesling-Hochgewächs': '100% Riesling'},
+        'spec_year': 2026, 'yield': 90.0,
+        'must': [Oe('Qualitätswein: Riesling, Gutedel, Trollinger', 63), Oe('Qualitätswein: Spätburgunder, Pinot Blanc, Chardonnay', 69), Oe('Qualitätswein: Pinot Gris, Gewürztraminer (Roter Traminer)', 72), Oe('Kabinett: Riesling, Gutedel', 76), Oe('Kabinett: Spätburgunder', 85), Oe('Spätlese: Riesling, Gutedel', 86), Oe('Spätlese: Spätburgunder', 95),
+                 Oe('Auslese: Riesling, Gutedel', 102), Oe('Auslese: red grapes', 105), Oe('Beerenauslese and Eiswein', 128), Oe('Trockenbeerenauslese', 154)],
+        'rules': {'enrichment': 'General wine law applies. Wines with a Prädikat may not be enriched. Wine made without enrichment may hold more than 15% vol of total alcohol.',
+                  'note': 'The minimum figures are for the districts from Markgräflerland to the Badische Bergstrasse; Lake Constance and Tauberfranken have lower ones for most levels. In exceptional years the growers’ body may move the yield limit by up to 10 hl/ha. The Bocksbeutel bottle is allowed for the Tauber valley, the Schüpfergrund and four villages of Baden-Baden. ' + AP + ' ' + VDP_NOTE},
+        'note': 'Must weight (degrees Oechsle) measures how much sugar the grape juice holds. Minimum figures are for the main group of districts.',
+    },
+    'de-ahr': {
+        'year': (1936, 'The specification names a wine-labelling notice of 7 January 1936 as the national decision behind the protected name. The name itself is older.', [SPEC['de-ahr']]), 'body': None,
+        'history': ('The Romans already knew how mild the Ahr valley is and planted the first vines here. Pinot Noir is said to have come from Burgundy in the 18th century, and today it is the king of the valley. The region also looks after its old Frühburgunder (Pinot Noir Précoce) vineyards, which have become rare. The state wine estate has its seat in the 12th-century monastery of Marienthal.',
+                    [(1936, 'Notice of 7 January on the labelling of wine, named in the rule book')], [AH, DWI_PN, SPEC['de-ahr']]),
+        'wine': ('The Ahr makes mainly red wine, and by tradition also rosé and white.\n\nReds are light to dark ruby. They recall blueberry, dried fruit, strawberry and cherry, and are notably dense in taste. Rosé wines, pressed pale from red grapes, are pale to light red, fresher and lighter than the reds, with less tannin. Whites are light green to yellow and recall peach and citrus, with clearly noticeable acidity.',
+                 'An der Ahr werden insbesondere Rotweine und daneben auch traditionell Rosé- und Weißweine hergestellt. […]\n\nDer Rotwein der „Ahr“ ist in der Farbe hell- bis dunkel rubinrot. Die Fruchtaromen erinnern an Blaubeeren, Trockenfrüchte, Erdbeere und Kirsche. Im Geschmack entstehen hier Weine von besonderer Dichte. […] Der Roséwein der Ahr wird aus roten Rebsorten hell gekeltert. Er ist von heller bis blassroter Farbe. Er unterscheidet sich vom Rotwein durch seine frische, leichtere Art und seinen geringeren Taningehalt. […] Der Weißwein der Ahr hat hellgrün bis gelbe Farbe. Er erinnert an Pfirsich- und Zitrusaromen. Die Säure ist geschmacklich deutlich wahrnehmbar.'),
+        'link': 'The Ahr lies in the Rhenish Slate Mountains, in the north of the East Eifel. Vines grow along about 18 km of the river between Altenahr and Bad Neuenahr. The valley floor is at about 150 metres in the west and 100 metres in the east. In the west it is only 50 to 150 metres wide, between Rech and Dernau 200 to 250 metres, with steep to very steep sides 150 to 200 metres high. In the east most vineyards lie on gentle slopes and high river terraces; the Lohrsdorfer Kopf and the Landskrone are steep exceptions. In all, 69% of the vineyards slope more than 30%.\n\nThe rock is mostly sandstone (greywacke) with some slate from the Lower Devonian. In the west it is hard and grey; in the east it has weathered deeply into softer, often colourful material. Many vineyards also stand on the gravel and loam of the valley floor and the old river terraces, which are often covered with deep loess and loess loam.\n\nThe mean temperature is 9.8 °C, with about 650 mm of rain and 1,450 hours of sun a year.\n\nPlots are small and steep, so machines are of little use and much work is done by hand. That care keeps yields steady and helps ripeness, aroma and balance. A long growing season, the shape of the land, small local climates and the soils give the wines their type: clear but fine aromas that stay true to the grape.',
+        'styles': levels(**{'Qualitätswein': 'from 55° Oechsle for Riesling, 65° for the Pinot grapes, 68° for Dornfelder, 60° for others', 'Kabinett': 'white from 76° Oechsle, red from 80°', 'Spätlese': 'Riesling, Pinot Blanc and Müller-Thurgau from 80° Oechsle, other whites 87°, red 85°',
+                         'Auslese': 'Riesling, Pinot Blanc and Müller-Thurgau from 88° Oechsle, other whites 93°, red 90°', 'Beerenauslese': 'from 110° Oechsle', 'Trockenbeerenauslese': 'from 150° Oechsle', 'Eiswein': 'from 110° Oechsle',
+                         'Sekt b.A. (Sekt bestimmter Anbaugebiete)': 'Riesling from 51° Oechsle, others 57°', 'Winzersekt': 'Riesling from 51° Oechsle, others 57°'}),
+        'rule': {'Roséwein': 'Red grapes, pressed pale', 'Riesling-Hochgewächs': 'Riesling'},
+        'spec_year': 2011, 'yield': 100.0,
+        'must': [Oe('Qualitätswein: Riesling', 55), Oe('Qualitätswein: Spätburgunder, Frühburgunder, Pinot Blanc, Pinot Gris, Pinot Meunier', 65), Oe('Qualitätswein: Dornfelder', 68), Oe('Qualitätswein: other grapes', 60), Oe('Kabinett, white', 76), Oe('Kabinett, red', 80),
+                 Oe('Spätlese: Riesling, Pinot Blanc, Müller-Thurgau', 80), Oe('Spätlese: other white grapes', 87), Oe('Spätlese, red', 85), Oe('Auslese: Riesling, Pinot Blanc, Müller-Thurgau', 88), Oe('Auslese: other white grapes', 93), Oe('Auslese, red', 90), Oe('Beerenauslese and Eiswein', 110), Oe('Trockenbeerenauslese', 150)],
+        'rules': {'enrichment': 'Qualitätswein may be enriched, up to 15% vol of alcohol. Wines with a Prädikat may not.', 'sweetening': 'Only with grape must.',
+                  'prohibited_for_praedikat': 'Enrichment, concentration, partial removal of alcohol, and oak chips.', 'note': 'Red and white grapes may be mixed only to make Rotling. ' + AP + ' ' + VDP_NOTE},
+        'note': 'Must weight (degrees Oechsle) measures how much sugar the grape juice holds.',
+    },
 }
 
 # main grapes the older import could not match because the single document numbers them ("01 Weißer Riesling")
@@ -102,7 +163,11 @@ NUMBERED = {'01 Weißer Riesling': 'riesling-weiss', '03 Blauer Spätburgunder':
 SOMM = {  # one-line taste summaries, where the current specification differs from the older single document
     'de-pfalz': 'Whites are mostly fresh and fruity, sometimes exotic, with a full body and balanced acidity. Reds are full and show berries and red fruit. Rosés are fresh and fruity.',
     'de-nahe': 'Mostly whites with marked acidity and a mineral side: apple, gooseberry, peach and citrus lead. Reds show cherry, dark berries and dried fruit; rosés are fresh.',
+    'de-franken': 'Whites show fine fruit, spice or herbs, a marked mineral side and harmonious acidity. Reds are mostly elegant, fine-fruited and velvety. Rosés and Rotling are fruity and fresh.',
 }
+# Franken: the ripeness steps of the current specification (the older single document gave Qualitätswein only)
+FRANKEN_LADDER = [('Qualitätswein', 8.3, 'Qualitätswein alle Rebsorten 8,3 Vol.-%'), ('Kabinett', 11.0, 'Kabinett 11,0 Vol.-%'), ('Spätlese', 12.0, 'Spätlese 12,0 Vol.-%'), ('Auslese', 13.8, 'Auslese 13,8 Vol.-%'),
+                  ('Beerenauslese', 16.8, 'Beerenauslese 16,8 Vol.-%'), ('Eiswein', 16.8, 'Eiswein 16,8 Vol.-%'), ('Trockenbeerenauslese', 19.6, 'Trockenbeerenauslese 19,6 Vol.-%')]
 
 
 def german_note(s):
@@ -135,7 +200,8 @@ def german(rid, x):
         assert set(names) <= set(NUMBERED), names
         out = [i for i in reversed(g['principal']) if i not in NUMBERED.values()]  # stored last to first
         for n in ['01 Weißer Riesling'] + sorted(set(names) - {'01 Weißer Riesling'}):  # back to the numbered place
-            out.insert(int(n[:2]) - 1, NUMBERED[n])
+            absent = [m for m in NUMBERED if m not in names and m != '01 Weißer Riesling' and m < n]  # numbers this area leaves out
+            out.insert(int(n[:2]) - 1 - len(absent), NUMBERED[n])
         g['principal'] = out
         g['note'] = 'Main grapes as the single document lists them; the full list is every variety the product specification permits.'
     d['gaps']['items'] = [i for i in d['gaps']['items'] if i['what'] != 'Year the name was first recognised' and not any(n in NUMBERED for n in i.get('names', []))]
@@ -153,6 +219,9 @@ def german(rid, x):
         p = f'data/somm/{rid}.json'
         s = load(p)
         s['summary'] = SOMM[rid]
+        if rid == 'de-franken':
+            s['ladder'] = [{'term': t, 'min_natural_alcohol': v, 'src': q} for t, v, q in FRANKEN_LADDER]
+            s['notes'] = 'The ripeness steps follow the specification published by the BLE (file of 30 July 2025); the taste words come from the older single document in the EU register.'
         (ROOT / p).write_text(json.dumps(s, ensure_ascii=False, separators=(',', ':')))
 
 

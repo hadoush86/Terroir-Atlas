@@ -14,10 +14,39 @@
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "sources": [
+    {
+     "url": "https://www.ble.de/SharedDocs/Downloads/DE/Ernaehrung-Lebensmittel/EU-Qualitaetskennzeichen/Wein/Antraege/Bestimmte_Anbaugebiete/01_Produktspezifiaktion_Anbaugebiete/Produktspezifikation_Franken.pdf?__blob=publicationFile",
+     "title": "Produktspezifikation Franken (file of 30 July 2025)",
+     "publisher": "Bundesanstalt für Landwirtschaft und Ernährung (BLE)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.winesofgermany.com/our-regions/growing-area/66/franken",
+     "title": "Franken (growing area)",
+     "publisher": "Deutsches Weininstitut (Wines of Germany)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "No founding year is given: neither the specification nor the German Wine Institute names one. The EU register dates the protection from 18 September 1973."
   },
   "governing_body": null,
-  "eu_protection_date": "1973-09-18"
+  "eu_protection_date": "1973-09-18",
+  "spec_version": {
+   "text": "Produktspezifikation Franken (file of 30 July 2025)",
+   "year": 2025,
+   "sources": [
+    {
+     "url": "https://www.ble.de/SharedDocs/Downloads/DE/Ernaehrung-Lebensmittel/EU-Qualitaetskennzeichen/Wein/Antraege/Bestimmte_Anbaugebiete/01_Produktspezifiaktion_Anbaugebiete/Produktspezifikation_Franken.pdf?__blob=publicationFile",
+     "title": "Produktspezifikation Franken (file of 30 July 2025)",
+     "publisher": "Bundesanstalt für Landwirtschaft und Ernährung (BLE)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ]
+  }
  },
  "identity_sources": [
   {
@@ -173,7 +202,7 @@
    "savagnin-rose"
   ],
   "unresolved": [],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 4 names in that list could not be matched to a variety in the atlas: 08 Weißer Burgunder, 06 Ruländer, 05 Grüner Silvaner, 03 Blauer Spätburgunder.",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -297,16 +326,20 @@
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [
-   "chasselas-blanc",
-   "regent",
-   "blaufraenkisch",
-   "pinot-meunier",
-   "schiava-grossa",
-   "kerner",
-   "portugieser-blau",
-   "dornfelder",
+   "riesling-weiss",
    "mueller-thurgau-weiss",
-   "riesling-weiss"
+   "pinot-noir",
+   "dornfelder",
+   "silvaner-gruen",
+   "pinot-gris",
+   "portugieser-blau",
+   "pinot-blanc",
+   "kerner",
+   "schiava-grossa",
+   "pinot-meunier",
+   "blaufraenkisch",
+   "regent",
+   "chasselas-blanc"
   ],
   "principal_source": {
    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -315,13 +348,7 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-DE-A1267_sd0.txt."
-  },
-  "principal_unresolved": [
-   "08 Weißer Burgunder",
-   "06 Ruländer",
-   "05 Grüner Silvaner",
-   "03 Blauer Spätburgunder"
-  ]
+  }
  },
  "styles": {
   "eu_categories": [
@@ -332,43 +359,101 @@
    "Wine"
   ],
   "rules": {
-   "max_yield_hl_ha": 90.0
+   "max_yield_hl_ha": 90.0,
+   "must_weight": [
+    {
+     "term": "Qualitätswein",
+     "value": 8.3,
+     "unit": "% vol"
+    },
+    {
+     "term": "Qualitätswein in a Bocksbeutel",
+     "value": 9.8,
+     "unit": "% vol"
+    },
+    {
+     "term": "Erstes Gewächs",
+     "value": 11.0,
+     "unit": "% vol"
+    },
+    {
+     "term": "Kabinett",
+     "value": 11.0,
+     "unit": "% vol"
+    },
+    {
+     "term": "Spätlese",
+     "value": 12.0,
+     "unit": "% vol"
+    },
+    {
+     "term": "Auslese",
+     "value": 13.8,
+     "unit": "% vol"
+    },
+    {
+     "term": "Beerenauslese and Eiswein",
+     "value": 16.8,
+     "unit": "% vol"
+    },
+    {
+     "term": "Trockenbeerenauslese",
+     "value": 19.6,
+     "unit": "% vol"
+    }
+   ],
+   "enrichment": "General wine law applies. Wines with a Prädikat may not be enriched.",
+   "single_vineyard": "Only for dry Qualitätswein or for wines with a Prädikat, from Silvaner, Riesling, Pinot Blanc, Pinot Gris, Scheurebe, Gewürztraminer (Roter Traminer), Rieslaner, Chardonnay, Domina, Blaufränkisch, Pinot Noir or Frühburgunder. The yield limit is 70 hl/ha. Spätlese and the levels above it must name a single vineyard or a plot, and must be medium-sweet or sweet.",
+   "note": "Kabinett may have at most 11.5% vol of alcohol and must hold at least 12 g/l of sugar. Erstes Gewächs is dry; its yield limit is 60 hl/ha, or 70 hl/ha on slopes of 30% and more. Every wine must first pass an official test, and its test number (A.P. number) goes on the label. The VDP growers’ association also has a classification of its own (VDP.Grosse Lage, Erste Lage, Ortswein, Gutswein). It is a private rule of the association, not wine law."
   },
   "sources": [
    {
-    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
-    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
-    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
-    "accessed": "2026-12-11",
-    "tier": "scholarly",
-    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+    "url": "https://www.ble.de/SharedDocs/Downloads/DE/Ernaehrung-Lebensmittel/EU-Qualitaetskennzeichen/Wein/Antraege/Bestimmte_Anbaugebiete/01_Produktspezifiaktion_Anbaugebiete/Produktspezifikation_Franken.pdf?__blob=publicationFile",
+    "title": "Produktspezifikation Franken (file of 30 July 2025)",
+    "publisher": "Bundesanstalt für Landwirtschaft und Ernährung (BLE)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.winesofgermany.com/our-wine/quality-standards/quality-standard/462/new-origin-pyramid-for-qualit%C3%A4t-and-pr%C3%A4dikat-wines",
+    "title": "New origin pyramid for Qualität and Prädikat wines",
+    "publisher": "Deutsches Weininstitut (Wines of Germany)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.vdp.de/de/die-weine/klassifikation",
+    "title": "VDP.Klassifikation",
+    "publisher": "VDP.Die Prädikatsweingüter",
+    "accessed": "2026-12-22",
+    "tier": "official"
    }
   ]
  },
  "official_texts": {
   "wine": {
-   "text": "Analytical characteristics: 2.1 Analytical values listed below, which are to be determined on the basis of a physical and chemical analysis in accordance with Article 26 of Regulation (EC) No 607/2009, are mandatory predetermined values which must or may be reached for the wine varieties indicated in order to be able to use the designation: 2.1.1 Alcohol content Prädikatswein, which bears the traditional term “Beerenauslese”, “Trockenbeerenauslese” or “Eiswein” min. 5,5 % vol quality wine or Prädikatswein bearing the traditional term ‘Kabinett’, ‘Spätlese’ or ‘Auslese’ min. 7,0 % vol Liqueur wine min. 15 % vol and max. 22 % vol 2.1.2 Natural alcoholic strength by volume Quality wines, quality semi-sparkling wines and sparkling wines psr min. 8.0% vol / 63 °Oe quality wines, for bottling in Bocksbeutel at least. 9.4% vol / 72°Oe Federweiser min. 8,0 % vol / 63 °Oe Products used for the production of liqueur wine min. 12 % vol. 2.1.3 Total alcoholic strength by volume of liqueur wine min. 17.5% vol. 2.1.4 Total alcoholic strength after enrichment Federweiser max. 11,5 % vol. of other wines max. 15 % vol 2.1.5 Total sugar content in accordance with Part A +B of Annex XIV to Regulation (EC) No 607/2009 2.1.6 Total acid wine min. ...",
-   "original": "Analysemerkmale: 2.1 Analytisch Nachfolgend aufgeführte Analysewerte, die anhand einer physikalischen und chemischen Analyse gemäß Artikel 26 der VO (EG) Nr. 607/2009 zu ermitteln sind, sind verbindlich vorgegebene Werte, die bei den angegebenen Weinsorten erreicht werden müssen bzw. dürfen, um die Bezeichnung verwenden zu können: 2.1.1 Vorhandener Alkoholgehalt Prädikatswein, der den traditionellen Begriff „Beerenauslese“, „Trockenbeerenauslese“ oder „Eiswein“ trägt mind. 5,5 % vol Qualitätswein oder Prädikatswein, der den traditionellen Begriff „Kabinett“, „Spätlese“ oder „Auslese“ trägt mind. 7,0 % vol Likörwein mind. 15 % vol und max. 22 % vol 2.1.2 Natürlicher Alkoholgehalt Qualitätsweine, Qualitätsperlweine und Sekt b. A. mind. 8,0 % vol / 63 °Oe Qualitätsweine, für eine Abfüllung in Bocksbeutel mind. 9,4 % vol / 72 °Oe Federweißer mind. 8,0 % vol / 63 °Oe Erzeugnisse zur Herstellung von Likörwein mind. 12 % vol 2.1.3 Gesamtalkoholgehalt Likörwein mind. 17,5 % vol 2.1.4 Gesamtalkoholgehalt nach Anreicherung Federweißer max. 11,5 % vol sonstige Weine max. 15 % vol 2.1.5 Gesamtzuckergehalt gemäß Anhang XIV Teil A +B der VO (EG) Nr. 607/2009 2.1.6 Gesamtsäure Wein mind. …",
+   "text": "Most whites show fine fruit, but spice, herbs and even flowers occur too. Wood can add vanilla, toast and nuts; some wines smell of flint, smoke or wet stone. They run from pale green-yellow to golden yellow. The taste is usually true to the grape, with a marked mineral side, substance and at times a certain austerity. The acidity is in harmony. Wines run from dry to sweet.\n\nReds are mostly elegant and fine-fruited, with a velvety feel and restrained tannin. Powerful ones smell strongly of ripe berries and have a marked tannin frame.\n\nRosé wines, Blanc de Noirs and Rotling show clear fruit and a pleasant freshness.\n\nWines with a Prädikat always have a clearly noticeable sweetness.",
+   "original": "Die Weißweine zeichnen sich meist durch eine feine Fruchtausprägung aus, aber auch würzige, kräutrige bis hin zu floralen Aromen. […] Das Farbspektrum der Weißweine reicht von blass-gelbgrün über gelb bis goldgelb. […] Der Geschmack zeigt meist eine rebsortenspezifische Fruchtausprägung mit hoher Mineralität und Stoffigkeit sowie unter Umständen einer gewissen Kargheit. […] Die Säurestruktur ist harmonisch. Die Weine sind trocken bis süß.\n\nDie Rotweine sind überwiegend geprägt von eleganten feinfruchtigen Aromen und einer samtigen Struktur mit dezenten Tanninen. Kräftige Rotweine zeichnen sich auch durch intensive Aromen von reifen Beerenfrüchten und einer ausgeprägten Phenolstruktur aus. […]\n\n[Prädikatsweine:] Die Prädikatsweine zeichnen sich dadurch aus, dass es sich ausschließlich um Weine handelt, die eine deutlich wahrnehmbare Restsüße zeigen.",
    "lang": "de",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
-     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-     "title": "eAmbrosia single document PDO-DE-A1267",
-     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
-     "accessed": "2026-12-12",
+     "url": "https://www.ble.de/SharedDocs/Downloads/DE/Ernaehrung-Lebensmittel/EU-Qualitaetskennzeichen/Wein/Antraege/Bestimmte_Anbaugebiete/01_Produktspezifiaktion_Anbaugebiete/Produktspezifikation_Franken.pdf?__blob=publicationFile",
+     "title": "Produktspezifikation Franken (file of 30 July 2025)",
+     "publisher": "Bundesanstalt für Landwirtschaft und Ernährung (BLE)",
+     "accessed": "2026-12-22",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PDO-DE-A1267_sd0.txt. Machine translation (Argos Translate, offline) of the official German text; the original is shown alongside."
+     "note": "Translated for this atlas from the official German text; the original is shown alongside."
     }
    ]
   },
   "link": {
-   "text": "Geographical area information The Franken winegrowing region is located in the northern area of the Free State of Bavaria and is spatially bordered by the central mountains Spessart, Odenwald, Rhön, Hassberge and Steigerwald. The river system of the Main drains the entire area and is at the same time a striking sign of the region. 8.1 Geology: With the exception of the Vorspessart in the west of the region, where the soils were formed from the upcoming material of the basic mountains – gneis and mica shale – the rock sequences of the geological period of the Triassic (225 to 195 mya) are landscape-forming and formative for Frankenwein. The characteristic layered landscape is formed by the rocks of the Buntsandstein, the Muschelkalke and the Keuper, which slope from west to east, and the surfaces between them. While the surfaces of the flakes, the Mainfränkian plates, are predominantly used agriculturally by loess efforts, stand on the soils of the Buntsandstein, the mollusc lime and the Keuper vines. This spatial juxtaposition of different rocks of the Triassic is unique for viticulture. In the Main Valley, sandy soils are also found due to fluviatile sediments. 8.2 Topography: Due to the meandering course of the main and its tributaries, the steep slopes, which are so characteristic for viticulture and its landscape, were formed on the so-called impact slopes of the Main Valley. These layers generally have a concave mirror-like shape oriented south to west. In many cases, these are still referred to as so-called . \"Blade\" - former drainage channels of the high surface - so that a small-scale and multi-layered structure has been created on individual layers with different microclimates. In the area of the Steigerwald, on the other hand, the clay layers of the Keuper, also facing south and west, form natural geological steps for viticulture 8.3 climate: The Franken winegrowing region lies in the transition zone from the cool temperate, suboceanic to the subcontinental climate. From west to east, the subcontinental climate range is increasing. The signs are dry and hot summers, the wine-growing region Franken counts with under 550 mm average annual precipitation to the driest region of Bavaria. In winter, on the other hand, continental eastern currents ensure a strong cooling with the result of winter frosts and late frosts. ...",
+   "text": "Franken lies in the north of Bavaria, framed by the hills of the Spessart, Odenwald, Rhön, Hassberge and Steigerwald. The river Main and its tributaries drain the whole area and are its landmark.\n\nIn the far west, in the foothills of the Spessart, the soils come from gneiss and mica schist. Everywhere else three rocks of the Triassic shape the land and the wine: coloured sandstone (Buntsandstein), shell limestone (Muschelkalk) and Keuper. They step down from west to east. The flat plateaus between them, covered with wind-blown loess, are mostly farmland; the vines stand on the three rocks themselves. The rule book calls this side-by-side of Triassic rocks unique in wine growing. The Main valley also has sandy river soils.\n\nThe winding Main and its side rivers have cut the steep slopes that mark this landscape. They mostly face south to west and are curved like a hollow mirror. Gullies break them up into many small sites, each with its own microclimate. In the Steigerwald, the clay layers of the Keuper form natural steps for the vines, also facing south and west.\n\nThe climate shifts from cool and moderate in the west to more continental in the east. Summers are dry and hot, and with less than 550 mm of rain a year this is the driest part of Bavaria. In winter, cold air from the east can bring hard frosts, and late frosts in spring.",
    "original": "Angaben zum geografischen Gebiet Das Weinbaugebiet Franken liegt im nördlichen Bereich des Freistaats Bayern und wird räumlich eingefasst durch die Mittelgebirge Spessart, Odenwald, Rhön, Hassberge und den Steigerwald. Das Flusssystem des Mains entwässert den gesamten Raum und ist gleichzeitig markantes Kennzeichen der Region. 8.1 Geologie: Mit Ausnahme des Vorspessarts im Westen der Region, dort wurden die Böden aus dem anstehenden Material des Grundgebirges – Gneis und Glimmerschiefer – gebildet, sind die Gesteinsfolgen der erdgeschichtlichen Periode der Trias (225 bis 195 mya) landschaftsbildend und prägend für den Frankenwein. Die charakteristische Schichtstufenlandschaft wird durch die von West nach Ost abfallenden Gesteine des Buntsandsteins, des Muschelkalkes und des Keupers und den dazwischen liegenden Verebnungsflächen geformt. Während die Verebnungsflächen, die mainfränkischen Platten, durch Lößanwehungen überwiegend landwirtschaftlich genutzt werden, stehen auf den Böden des Buntsandsteins, des Muschelkalkes und des Keupers Reben. Dieses räumliche Nebeneinander unterschiedlicher Gesteine der Trias ist für den Weinbau einzigartig. Im Maintal sind durch fluviatile Sedimente auch sandige Böden vorzufinden. 8.2 Topographie: Durch den mäanderartigen Verlauf des Mains und seiner Nebenflüsse wurden die für den Weinbau und seine Landschaft so prägenden Steillagen an den sog. Prallhängen des Maintals heraus geformt. Diese Lagen weisen in der Regel eine süd-bis westlich ausgerichtete hohlspiegelartige Form auf. Vielfach sind diese noch durch sog. „Klingen“-ehemaligen Entwässerungsrinnen der Hochfläche durchbrochen-, so dass eine kleinräumige und vielschichtige Struktur an Einzellagen mit unterschiedlichen Mikroklimata entstanden ist. Im Bereich des Steigerwaldes dagegen bilden die Tonschichten des Keupers, ebenfalls nach Süden und Westen ausgerichtete, natürliche geologische Stufen für den Weinbau 8.3 Klima: Das Weinbaugebiet Franken liegt in der Übergangszone vom kühlgemäßigten, subozeanischen zum subkontinentalen Klima. Von West nach Ost nimmt der subkontinentale Klimabereich zu. Die Kennzeichen sind trockene und heiße Sommer, das Weinbaugebiet Franken zählt mit unter 550 mm durchschnittlicher Jahresniederschlag zu der trockensten Region Bayerns. Im Winter dagegen sorgen kontinentale östliche Strömungen für eine starke Auskühlung mit der Folge von Winterfrösten und Spätfrösten. …",
    "lang": "de",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -376,23 +461,13 @@
      "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
      "accessed": "2026-12-12",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PDO-DE-A1267_sd0.txt. Machine translation (Argos Translate, offline) of the official German text; the original is shown alongside."
+     "note": "Text saved as pipeline/raw/specs/PDO-DE-A1267_sd0.txt. Translated for this atlas from the official German text; the original is shown alongside."
     }
    ]
   }
  },
  "gaps": {
   "items": [
-   {
-    "what": "Grape names not linked to a variety",
-    "names": [
-     "08 Weißer Burgunder",
-     "06 Ruländer",
-     "05 Grüner Silvaner",
-     "03 Blauer Spätburgunder"
-    ],
-    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
-   },
    {
     "what": "Wine colour",
     "names": [
@@ -408,13 +483,45 @@
      "Qualitätslikörwein"
     ],
     "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
-  "checked": "2026-12-15"
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "Wine has been grown in Franken for over 1,200 years, above all along the Main. The first Silvaner vines on record in Germany were planted at Castell in 1659, and the grape is still the region’s hallmark. The Würzburger Stein vineyard gave Goethe one of his favourite wines. The flat, round-bellied Bocksbeutel bottle is Franken’s trademark.",
+  "key_dates": [
+   {
+    "year": 1659,
+    "event": "First recorded planting of Silvaner in Germany, at Castell"
+   },
+   {
+    "year": 1955,
+    "event": "Leading estates found the forerunner of today’s VDP.Franken"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.winesofgermany.com/our-regions/growing-area/66/franken",
+    "title": "Franken (growing area)",
+    "publisher": "Deutsches Weininstitut (Wines of Germany)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.winesofgermany.com/our-wine/grape-varieties/grape-variety/108/silvaner",
+    "title": "Silvaner (grape variety)",
+    "publisher": "Deutsches Weininstitut (Wines of Germany)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.vdp.de/de/die-weine/die-vdp-regionen/franken",
+    "title": "VDP.Franken",
+    "publisher": "VDP.Die Prädikatsweingüter",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }

@@ -136,6 +136,20 @@ DE_AT_PLANTED = {
         ['de-franken', None, 'Franken (208 ha in 2023, German Wine Institute)'],
         ['de-nahe', None, 'Nahe (101 ha in 2023, German Wine Institute)'],
     ],
+    'pinot-noir': [
+        ['de-baden', None, 'Baden (4,765 ha in 2025, German Wine Institute)'],
+        ['de-pfalz', None, 'Pfalz (1,760 ha in 2025, German Wine Institute)'],
+        ['de-rheinhessen', None, 'Rheinhessen (1,504 ha in 2023, German Wine Institute)'],
+        ['de-wurttemberg', None, 'Württemberg (1,302 ha in 2023, German Wine Institute)'],
+        ['de-ahr', None, 'Ahr (347 ha in 2025, German Wine Institute)'],
+    ],
+    'dornfelder': [
+        ['de-rheinhessen', None, 'Rheinhessen (3,021 ha in 2023, German Wine Institute)'],
+        ['de-pfalz', None, 'Pfalz (2,454 ha in 2023, German Wine Institute)'],
+    ],
+    'schiava-grossa': [
+        ['de-wurttemberg', None, 'Württemberg (1,855 ha in 2023, German Wine Institute)'],
+    ],
 }
 for gid, rows in [*ES_PLANTED.items(), *IT_PLANTED.items(), *FR_PLANTED.items(), *DE_AT_PLANTED.items()]:
     existing = {x[0] for x in out.setdefault(gid, [])}

@@ -398,6 +398,14 @@ const EXPECTED_SEARCH = [
   ['Silvaner', 'grape', 'silvaner-gruen'],
   ['Rieslaner', 'grape', 'rieslaner'],
   ['Scheurebe', 'grape', 'scheurebe'],
+  ['Franken', 'region', 'de-franken'],
+  ['Baden', 'region', 'de-baden'],
+  ['Ahr', 'region', 'de-ahr'],
+  ['Spätburgunder', 'grape', 'pinot-noir'],
+  ['Spatburgunder', 'grape', 'pinot-noir'],
+  ['Spaetburgunder', 'grape', 'pinot-noir'],
+  ['Dornfelder', 'grape', 'dornfelder'],
+  ['Trollinger', 'grape', 'schiava-grossa'],
 ];
 for (const [q, k, id] of EXPECTED_SEARCH) {
   const top = Search.query(q, 5)[0];
@@ -702,8 +710,8 @@ if (!nPicks) hits.push('try: no stored picks found, so nothing was checked');
 const DE_GARBLE_RE = /right-rhine|sea angle|\bPern Age\b|\b(?:flight|sight) sand\b|forecourt zone|Rhine Mountains|Rheinknies|verebnung|verfnung|trench quarry|Covered Riedels|\bRiedels\b|\bRotlegend\b|\bmussel lime\b|Almost exotic rocks|which are to be determined|Naturr[aä]umlich|\bVegen\b|must be binding|Old Paleozoic|\b\d\d [A-ZÄÖÜ][a-zäöüß]+ [A-ZÄÖÜ][a-zäöüß]+er\b/;
 for (const bad of ['extends right-rhine, mainly west', 'The Rhine and Mainterrassenverfnungen', 'covered with flight sand', 'limestones of mussel lime', '08 Weißer Burgunder']) if (!DE_GARBLE_RE.test(bad)) hits.push(`German garble self-test FAILED to catch "${bad}"`);
 for (const ok of ['on the right bank of the Rhine', 'covered with deep loess', 'Pinot Blanc 1,640 ha']) if (DE_GARBLE_RE.test(ok)) hits.push(`German garble self-test: false alarm on "${ok}"`);
-const b7Regions = ['de-rheingau', 'de-pfalz', 'de-nahe'];
-const b7Grapes = ['silvaner-gruen', 'rieslaner', 'scheurebe'];
+const b7Regions = ['de-rheingau', 'de-pfalz', 'de-nahe', 'de-franken', 'de-baden', 'de-ahr'];
+const b7Grapes = ['silvaner-gruen', 'rieslaner', 'scheurebe', 'pinot-noir', 'dornfelder', 'schiava-grossa'];
 for (const rid of b7Regions) {
   const rec = JSON.parse(fs.readFileSync(path.join(ROOT, `data/regions/${rid}.json`), 'utf8'));
   const cur = JSON.parse(fs.readFileSync(path.join(ROOT, `data/curated/${rid}.json`), 'utf8'));
@@ -731,6 +739,11 @@ for (const gid of b7Grapes) {
   for (const h of [...FOUR, 'Pronunciation']) for (const [m, v] of [['beginner', beg], ['expert', exp]]) if (!v.includes(`<h2>${h}</h2>`)) hits.push(`b7:${gid} (${m}): missing <h2>${h}</h2>`);
   if (!/<dt>Parents \(DNA\)<\/dt><dd[^>]*>[^<]{4,}/i.test(exp)) hits.push(`b7:${gid} (expert): missing Parents (DNA) row`);
   if (/“\s*”/.test(html)) hits.push(`b7:${gid}: empty pronunciation quotes`);
+}
+// Spätburgunder is Pinot Noir under its German name: the page must say so to Beginner and Expert
+{
+  const html = await Panel.grapeSheet('pinot-noir');
+  for (const c of ['expert-only', 'beginner-only']) if (!/Spätburgunder/.test(stripClass(html, c))) hits.push(`b7:pinot-noir: the German name Spätburgunder is missing (without ${c})`);
 }
 // Muscadet Sèvre et Maine: the Food section for Beginner is there and sourced to the growers' federation
 {
