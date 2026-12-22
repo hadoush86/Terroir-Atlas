@@ -1639,6 +1639,65 @@ C['za-swartland'] = {
     'producers': NO_TIERS8('Swartland'),
 }
 
+HVG10 = S5('https://www.australianwine.com/getcontentasset/8024fe22-9aac-4aa3-8a78-9e8cdc7bdd9d/2a6464f5-7547-4f96-aacf-a0c3da1718f8/awd_huntervalley_guide.pdf', 'Hunter Valley region guide', 'Wine Australia')
+HVW10 = S5('https://www.winecountry.com.au/wine/winestyles', 'Wine styles', 'Hunter Valley Wine & Tourism Association')
+MRG10 = S5('https://www.australianwine.com/getcontentasset/619e7027-6f9d-452e-9fbe-e4586d5f5808/2a6464f5-7547-4f96-aacf-a0c3da1718f8/awd_margaretriver_guide.pdf', 'Margaret River region guide', 'Wine Australia')
+MRW10 = lambda path, title: S5(f'https://margaretriver.wine/{path}/', title, 'Margaret River Wine Association')
+GIR10 = S5('https://wineaustralia.com/labelling/register-of-protected-gis-and-other-terms/geographical-indications', 'Register of Protected GIs', 'Wine Australia')
+NZC10 = S5('https://www.nzwine.com/en/regions/centralotago/', 'Central Otago', 'New Zealand Winegrowers')
+NZP10 = S5('https://www.nzwine.com/en/winestyles/pinot-noir/', 'Pinot Noir', 'New Zealand Winegrowers')
+NZT10 = S5('https://www.nzwine.com/media/gjcpxwb5/new-zealand-wine-textbook.pdf', 'New Zealand Wine: a comprehensive guide', 'New Zealand Winegrowers')
+
+C['au-hunter-valley'] = {
+    'checked': '2026-12-22',
+    'wine': 'Hunter Valley Semillon and Shiraz', 'colour': 'White and red', 'grape': 'Semillon, Shiraz, Chardonnay',
+    'say': [{'text': 'Hunter', 'ipa': '/ˈhʌntɚ/', 'easy': 'HUN-ter', 'src': [WIKT5('Hunter')]}],
+    'taste': {'text': 'Semillon: lemon and lime when young, honey and toast with age. Shiraz: red and dark berries and spice, turning earthy and leathery with age.', 'src': [HVW10, HVG10]},
+    'style': {'text': 'Semillon is dry, light and very crisp, with only 10 to 11.5% alcohol and usually no oak. Shiraz is medium-bodied and savoury, with soft, fine tannins.', 'src': [HVG10, HVW10]},
+    'grapes': {'text': 'Semillon, Shiraz and Chardonnay lead. Verdelho and Tempranillo follow, and growers are trying others, such as Fiano and Vermentino.', 'src': [HVG10, HVW10]},
+    'levels': {'text': 'An official wine zone with smaller areas inside it, such as Hunter, Pokolbin and Broke Fordwich. The name says where the grapes grew, not how good the wine is.', 'src': [GIR10]},
+    'area': {'text': 'A warm, humid valley about 160 km north of Sydney, with some of Australia’s oldest vineyards. Some Shiraz vines date from 1867.', 'src': [HVG10]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Hunter Valley wines'),
+    'age': {'text': 'Semillon changes after about five years, and the best keep for well over 20. Good Shiraz can age for decades.', 'src': [HVG10, HVW10]},
+    'food': {'text': 'Semillon with seafood: white fish, prawns, crab or lobster.', 'src': [HVW10]},
+    'foods': ['seafood'],
+    'try': [{'id': 'au-margaret-river', 'why': 'Semillon blended with Sauvignon Blanc, on the other side of Australia'}, {'id': 'au-barossa-valley', 'why': 'Bigger, bolder Shiraz'}, {'id': 'fr-pessac-leognan', 'why': 'Dry white Bordeaux, where Sémillon also grows'}],
+    'producers': NO_TIERS8('Hunter Valley'),
+}
+C['au-margaret-river'] = {
+    'checked': '2026-12-22',
+    'wine': 'Margaret River Cabernet Sauvignon and Chardonnay', 'colour': 'Red and white', 'grape': 'Cabernet Sauvignon, Chardonnay, Sauvignon Blanc',
+    'say': [{'text': 'Margaret', 'ipa': '/ˈmɑːɡɹɪt/', 'easy': 'MAR-grit', 'src': [WIKT5('Margaret')]}],
+    'taste': {'text': 'Cabernet Sauvignon: blackcurrant, redcurrant, bay leaf and dried herbs. Semillon with Sauvignon Blanc: gooseberry, passion fruit, lemon and grass.', 'src': [MRG10]},
+    'style': {'text': 'Elegant, refined wines. Cabernet Sauvignon is balanced, with clear tannins. Chardonnay is rich in fruit but fresh, with savoury notes from oak barrels.', 'src': [MRG10]},
+    'grapes': {'text': 'Cabernet Sauvignon and Sauvignon Blanc each gave about 20% of the harvest from 2015 to 2019. Chardonnay, Semillon and Shiraz followed. White blends of Semillon and Sauvignon Blanc are a local speciality.', 'src': [MRG10]},
+    'levels': {'text': 'One official wine region. The name says where the grapes grew, not how good the wine is.', 'src': [GIR10]},
+    'area': {'text': 'A strip of coast in the far south-west of Australia, about 230 km from Perth, with ocean on three sides. Sea breezes keep it mild. Winters are wet and summers dry.', 'src': [MRW10('climate', 'Climate'), MRG10]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Margaret River wines'),
+    'age': {'text': 'Cabernet Sauvignon is suited to long cellaring. Unoaked white blends are made to drink young. The checked guide gives no years.', 'src': [MRG10]},
+    'food': NA('Not available: Wine Australia’s guide says that the white blends go very well with food, but names no dishes.'),
+    'try': [{'id': 'au-hunter-valley', 'why': 'Semillon on its own, light and crisp'}, {'id': 'fr-pauillac', 'why': 'Cabernet Sauvignon in its home, Bordeaux'}, {'id': 'us-napa-valley', 'why': 'California’s best-known Cabernet Sauvignon'}],
+    'producers': NO_TIERS8('Margaret River'),
+}
+C['nz-central-otago'] = {
+    'checked': '2026-12-22',
+    'wine': 'Central Otago Pinot Noir', 'colour': 'Mostly red', 'grape': 'Pinot Noir, Pinot Gris, Riesling',
+    'say': [{'text': 'Otago', 'ipa': '/əˈtɑːɡəʊ/', 'easy': 'uh-TAH-goh', 'src': [WIKT5('Otago')]}],
+    'taste': {'text': 'Pinot Noir: raspberry, strawberry and fresh herbs from cool Gibbston; cherry and darker fruit from warmer Bannockburn; a touch of dried thyme from Alexandra.', 'src': [NZP10]},
+    'style': {'text': 'Scented, silky Pinot Noir with plenty of fruit and a firm frame. The whites are fresh and vivid.', 'src': [NZC10]},
+    'grapes': {'text': 'Pinot Noir is by far the main grape: 1,765 of 2,163 ha. Pinot Gris, Riesling and Chardonnay lead the whites.', 'src': [NZT10, NZC10]},
+    'levels': {'text': 'One registered wine area. Bannockburn, inside it, is registered too. The name says where the grapes grew, not how good the wine is.', 'src': [S5('https://www.iponz.govt.nz/get-ip/geographical-indications/register/downloadExport', 'Geographical Indications Register', 'Intellectual Property Office of New Zealand (IPONZ)')]},
+    'area': {'text': 'High country among mountains and lakes on the South Island, one of the most southerly wine regions in the world. Summers are hot and short, nights cold.', 'src': [NZT10]},
+    'temp': {'text': 'About 15 °C for New Zealand Pinot Noir.', 'src': [NZP10]},
+    'glass': {'text': 'A large, round glass, which collects the scent of Pinot Noir.', 'src': [NZP10]},
+    'decant': NO_DEC9('Central Otago wines'),
+    'age': {'text': 'New Zealand Pinot Noir is best after 2 to 5 years.', 'src': [NZP10]},
+    'food': {'text': 'Pinot Noir with salmon, chicken, duck, quail or turkey; also with pork, veal, lamb or venison.', 'src': [NZP10]},
+    'foods': ['seafood', 'poultry', 'pork', 'meat'],
+    'try': [{'id': 'fr-bourgogne', 'why': 'Pinot Noir in its classic home'}, {'id': 'us-willamette-valley', 'why': 'Oregon’s cool-climate Pinot noir'}, {'id': 'nz-marlborough', 'why': 'For New Zealand’s famous Sauvignon Blanc'}],
+    'producers': NO_TIERS8('Central Otago'),
+}
+
 FOOD_TAGS = {'meat': 'Red meat and grills', 'poultry': 'Poultry and veal', 'pork': 'Pork and charcuterie', 'seafood': 'Fish and seafood',
              'pasta': 'Pasta and pizza', 'veg': 'Salads and vegetables', 'cheese': 'Cheese'}
 

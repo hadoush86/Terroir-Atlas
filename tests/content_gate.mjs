@@ -484,7 +484,14 @@ const EXPECTED_SEARCH = [
   ['Pinotage', 'grape', 'pinotage'],
   ['Muscat of Alexandria', 'grape', 'muscat-of-alexandria'],
   ['Shiraz', 'grape', 'syrah'],
-  // chunk 3
+  ['Hunter Valley', 'region', 'au-hunter-valley'],
+  ['Margaret River', 'region', 'au-margaret-river'],
+  ['Central Otago', 'region', 'nz-central-otago'],
+  ['Otago', 'region', 'nz-central-otago'],
+  ['Fiano', 'grape', 'fiano'],
+  ['Vermentino', 'grape', 'vermentino'],
+  ['Rolle', 'grape', 'vermentino'],
+  ['Arneis', 'grape', 'arneis'],
 ];
 for (const [q, k, id] of EXPECTED_SEARCH) {
   const top = Search.query(q, 5)[0];
@@ -921,8 +928,9 @@ for (const f of [path.join(ROOT, 'data/web/grape_images.json'), ...files(path.jo
 
 // 19. Batch 10 (Southern Hemisphere): label law in Expert only, sourced story, honest gaps
 const b10Regions = { 'cl-valle-del-maipo': '75%', 'cl-valle-de-colchagua': '75%', 'cl-valle-de-casablanca': '75%',
-  'ar-valle-de-uco': '85%', 'ar-salta': '85%', 'za-swartland': '85%' };
-const b10Grapes = ['carmenere', 'listan-prieto', 'torrontes-riojano', 'corbeau', 'pinotage', 'muscat-of-alexandria'];
+  'ar-valle-de-uco': '85%', 'ar-salta': '85%', 'za-swartland': '85%',
+  'au-hunter-valley': '85%', 'au-margaret-river': '85%', 'nz-central-otago': '85%' };
+const b10Grapes = ['carmenere', 'listan-prieto', 'torrontes-riojano', 'corbeau', 'pinotage', 'muscat-of-alexandria', 'fiano', 'vermentino', 'arneis'];
 for (const [rid, share] of Object.entries(b10Regions)) {
   const rec = JSON.parse(fs.readFileSync(path.join(ROOT, `data/regions/${rid}.json`), 'utf8'));
   const cur = JSON.parse(fs.readFileSync(path.join(ROOT, `data/curated/${rid}.json`), 'utf8'));

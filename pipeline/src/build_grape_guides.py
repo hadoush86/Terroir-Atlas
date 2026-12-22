@@ -1223,6 +1223,58 @@ G.update({
     },
 })
 
+FIA10 = lambda path, title: S5(f'https://consorziovinidirpinia.it/{path}/', title, 'Consorzio Tutela Vini d’Irpinia')
+FIV10 = FIA10('vini/fiano-di-avellino-docg-vino', 'Fiano di Avellino DOCG (in Italian)')
+FIF10 = FIA10('guide/abbinamenti-fiano-di-avellino-docg', 'Fiano di Avellino: food pairings (in Italian)')
+SAR10 = S5('https://www.sardegnaturismo.it/en/vermentino-fragrance-sea-sun-and-wind', 'Vermentino, fragrance of the sea, sun and wind', 'Sardegna Turismo (Region of Sardinia)')
+SAA10 = S5('https://www.sardegnaagricoltura.it/index.php?c=4402&s=45552&v=2&xsl=443', 'Vermentino (in Italian)', 'Sardegna Agricoltura (Region of Sardinia)')
+ROE10 = lambda path, title: S5(f'https://www.consorziodelroero.it/blog/vino/{path}/', title, 'Consorzio Tutela Roero')
+ARV10 = ROE10('scopri-roero-arneis-vino-bianco-docg-del-roero', 'Roero Arneis, the white wine of Roero (in Italian)')
+ARG10 = ROE10('sicuro-conoscere-sul-vitigno-arneis', 'The Arneis grape (in Italian)')
+HVW10 = S5('https://www.winecountry.com.au/wine/winestyles', 'Wine styles', 'Hunter Valley Wine & Tourism Association')
+
+G.update({
+    'fiano': {
+        'grown_in': 'Campania in southern Italy, above all the hills of Avellino; also Australia, for example the Hunter Valley',
+        'say': {'text': 'Fiano', 'na': 'the producers’ consortium gives no pronunciation, and Wiktionary shows none.', 'src': [FIV10]},
+        'taste': {'text': 'White-fleshed fruit, yellow flowers and toasted hazelnut, with a mineral note. Fresh acidity and a nutty finish.', 'src': [FIV10]},
+        'serving': {'text': '10–12 °C; 12–13 °C for a Riserva.', 'src': [FIF10]},
+        'history': {'text': 'A native grape of southern Italy, tied to the hills of Irpinia, around Avellino, where Fiano di Avellino is now a wine of the top official level (DOCG). VIVC does not record its parents.', 'src': [FIV10, VIVC9(4124, 'Fiano')]},
+        'about': {'text': 'Its thick skin and firm flesh suit many styles, from sparkling to oak-aged. It is one of the longest-lived Italian whites: 5 to 8 years for the basic wine, 10 to 15 or more for a Riserva, with notes of honey and beeswax.', 'src': [FIV10]},
+        'food': {'text': 'Baked sea bass, grilled bream, spaghetti with clams, buffalo mozzarella and other fresh cheeses, and white meat.', 'src': [FIV10, FIF10]},
+        'try': [
+            {'id': 'it-fiano-di-avellino', 'why': 'Its best-known wine', 'src': [FIV10]},
+            {'id': 'au-hunter-valley', 'why': 'A new home in Australia', 'src': [HVW10]},
+        ],
+    },
+    'vermentino': {
+        'also_called': 'Rolle (Provence), Pigato (Liguria), Favorita (Piedmont)',
+        'grown_in': 'Sardinia above all (about 80% of Italy’s vines); also Liguria, Tuscany, Corsica and southern France',
+        'say': {'text': 'Vermentino', 'na': 'the checked pages give no pronunciation, and Wiktionary shows none.', 'src': [SAR10]},
+        'taste': {'text': 'Ripe white-fleshed fruit, broom flowers and herbs. Soft but fresh, with a mineral finish.', 'src': [SAA10]},
+        'serving': {'text': 'Serve it cool, one or two years old. The checked pages give no temperature in degrees.', 'src': [SAR10]},
+        'history': {'text': 'Its origin is uncertain. One theory is that the Greeks brought it from the Middle East to Marseille; from there it spread to Liguria, Tuscany and Corsica. It came to Sardinia from Corsica at the end of the 19th century.', 'src': [SAR10, SAA10]},
+        'about': {'text': 'It thrives on poor granite soils in the wind, as in Gallura in the north-east of Sardinia. Vermentino di Gallura must have at least 95% of the grape, Vermentino di Sardegna at least 85%.', 'src': [SAR10, SAA10]},
+        'food': {'text': 'Seafood starters, pasta or risotto with seafood, shellfish and roast fish; also cheese, white meat and mushrooms.', 'src': [SAR10]},
+        'try': [
+            {'id': 'it-vermentino-di-gallura', 'why': 'Its strictest and best-known wine', 'src': [SAR10]},
+            {'id': 'it-vermentino-di-sardegna', 'why': 'The same grape from all over Sardinia', 'src': [SAR10]},
+        ],
+    },
+    'arneis': {
+        'grown_in': 'Roero, in Piedmont, north-west Italy',
+        'say': {'text': 'Arneis', 'na': 'the Roero consortium gives no pronunciation, and Wiktionary has no entry for it.', 'src': [ARG10]},
+        'taste': {'text': 'Flowers, sage, citrus and field fruit, sometimes tropical fruit. Dry and fresh, with a light bitter-almond finish.', 'src': [ARV10]},
+        'serving': {'text': '8–10 °C.', 'src': [ARV10]},
+        'history': {'text': 'The first written records date from around 1500. For centuries it made sweet wine or vermouth. It nearly died out after phylloxera, a vine pest. In the 1970s growers replanted it and began to make the dry wine known today.', 'src': [ARG10]},
+        'about': {'text': 'In local speech “arneis” is an outgoing, rather rebellious person. The grape grows on the lower, warm, sandy hills and ripens in the second half of September. Alcohol is usually 12.5 to 14%.', 'src': [ARV10, ARG10]},
+        'food': {'text': 'Simple fish dishes, vegetable or grain soups, and ravioli with ricotta and spinach. Also good before a meal.', 'src': [ARV10]},
+        'try': [
+            {'id': 'it-roero', 'why': 'Its home, where the wine is called Roero Arneis', 'src': [ARV10]},
+        ],
+    },
+})
+
 if __name__ == '__main__':
     PRICE_KEY = re.compile(r'price|cost|budget|prix|preis|precio|prezzo', re.I)
     PRICE_VAL = re.compile(r'\b(?:prices?|priced|pricing|per\s+bottle)\b|[€£]\s*\d|\d\s*[€£]|\$\s*\d|\b(?:EUR|USD|GBP)\s*\d|\d\s*(?:EUR|USD|GBP)\b', re.I)

@@ -86,9 +86,27 @@ R = {
         'land': ('Summary, in our own words, of the descriptions by Wines of South Africa.\n\nVineyards lie on the foothills of the mountains at Piketberg, Porterville, Riebeek and Perdeberg, and along the Berg River. The climate is Mediterranean and mostly hot; the Atlantic cools some parts. Soils include granite, schist and iron-rich ground. Many vines grow as low bushes, whose leaves shade the grapes.', [WOSW, WOSC, S('https://www.wosa.co.za/WOSA-News/Blogs/Cape-Chatter/Swartland-Shiraz/', 'Swartland Shiraz', 'Wines of South Africa (WOSA)')]),
         'rules': ZA_RULES('Swartland'), 'law': [WO('scheme', 'Wine of Origin scheme'), WO('cultivar', 'Wine of Origin: cultivar'), WO('vintage', 'Wine of Origin: vintage'), WO('seal', 'The certification seal')], 'search': [],
     },
+    # ---- chunk 3 ----
+    'au-hunter-valley': {
+        'history': ('This is one of Australia’s oldest wine regions, with about 20 acres (8 ha) of vines by 1823. George Wyndham planted in 1830 and made his first vintage in 1835. By 1840 there were more than 500 acres (200 ha). Maurice O’Shea, who began in 1921, made wines that are still famous. New small wineries followed in the 1960s.',
+                    [(1823, 'About 20 acres of vines'), (1830, 'George Wyndham plants vines'), (1921, 'Maurice O’Shea begins at Mount Pleasant'), (1996, 'Hunter Valley is registered as a geographical indication')], [HVG]),
+        'land': ('Summary, in our own words, of the region guide by Wine Australia.\n\nThe valley lies about 160 km north of Sydney. It is warm and humid: the average in January is 23.1 °C, and about 527 mm of rain falls in the growing season. Shiraz grows on friable red soils and loam. Semillon grows on sandy flats beside the streams.', [HVG]),
+        'rules': AU_RULES('Hunter Valley'), 'law': [AUBL], 'search': [],
+    },
+    'au-margaret-river': {
+        'history': ('The Noongar people have lived here for about 55,000 years. The wine region is young. In 1965 the scientist John Gladstones showed that the climate and soils suited fine wine. Tom Cullity, a heart doctor, planted the first modern commercial vineyard, Vasse Felix, in 1967. In 1982 Decanter magazine named a Leeuwin Estate Chardonnay the best in the world.',
+                    [(1965, 'John Gladstones’ study of climate and soil'), (1967, 'Tom Cullity plants Vasse Felix'), (1982, 'World fame for Leeuwin Estate Chardonnay'), (1996, 'Margaret River is registered as a geographical indication')], [MRG]),
+        'land': ('Summary, in our own words, of the descriptions by the Margaret River Wine Association and Wine Australia.\n\nThe region is a strip about 110 km long and 27 km wide in the south-west corner of Australia, with ocean on three sides. The climate is Mediterranean, and the sea breeze keeps it mild: the average in January is 20.9 °C. It gets 850 to 1,200 mm of rain a year, but only about 275 mm in the growing season. The best-known soils are red, gravelly loams over very old granite.', [MRW('climate', 'Climate'), MRW('geology-soils', 'Geology and Soils'), MRG]),
+        'rules': AU_RULES('Margaret River'), 'law': [AUBL], 'search': [],
+    },
+    'nz-central-otago': {
+        'history': None,  # already sourced from the registration file
+        'land': ('Summary, in our own words, of the regional guide by New Zealand Winegrowers.\n\nThis is one of the most southerly wine regions in the world, and New Zealand’s highest. It lies among mountains, away from the sea, with hot, short summers and a risk of frost. Queenstown gets 913 mm of rain a year; Alexandra only 360 mm. Most soils drain well over stones, with schist or greywacke rock below.', [NZT]),
+        'rules': NZ_RULES('Central Otago'), 'law': [NZT], 'search': ['otago'],
+    },
 }
 # well-known second names of a grape: they count as its own name in the search
-KNOWN_AS = {'syrah': ['Shiraz'], 'cayuga-white': ['Cayuga'], 'corbeau': ['Bonarda', 'Argentine Bonarda'], 'torrontes-riojano': ['Torrontés'], 'listan-prieto': ['Listán Prieto', 'Criolla Chica']}
+KNOWN_AS = {'vermentino': ['Rolle'], 'syrah': ['Shiraz'], 'cayuga-white': ['Cayuga'], 'corbeau': ['Bonarda', 'Argentine Bonarda'], 'torrontes-riojano': ['Torrontés'], 'listan-prieto': ['Listán Prieto', 'Criolla Chica']}
 # 'Petite Sirah' means Durif (VIVC, US label law), so Syrah gives up its old names of that kind
 PETITE = re.compile(r'^petite? |^chiraz petite$', re.I)
 

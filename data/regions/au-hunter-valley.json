@@ -48,9 +48,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "boundary",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "grapes": {
@@ -102,5 +101,79 @@
    }
   ],
   "boundary_note": "Point at the GeoNames feature the area is named after (Hunter valley, RGN); position approximate, no defined boundary in the data."
+ },
+ "history": {
+  "text": "This is one of Australia’s oldest wine regions, with about 20 acres (8 ha) of vines by 1823. George Wyndham planted in 1830 and made his first vintage in 1835. By 1840 there were more than 500 acres (200 ha). Maurice O’Shea, who began in 1921, made wines that are still famous. New small wineries followed in the 1960s.",
+  "key_dates": [
+   {
+    "year": 1823,
+    "event": "About 20 acres of vines"
+   },
+   {
+    "year": 1830,
+    "event": "George Wyndham plants vines"
+   },
+   {
+    "year": 1921,
+    "event": "Maurice O’Shea begins at Mount Pleasant"
+   },
+   {
+    "year": 1996,
+    "event": "Hunter Valley is registered as a geographical indication"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.australianwine.com/getcontentasset/8024fe22-9aac-4aa3-8a78-9e8cdc7bdd9d/2a6464f5-7547-4f96-aacf-a0c3da1718f8/awd_huntervalley_guide.pdf",
+    "title": "Hunter Valley region guide",
+    "publisher": "Wine Australia (Australian Wine Discovered)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "Summary, in our own words, of the region guide by Wine Australia.\n\nThe valley lies about 160 km north of Sydney. It is warm and humid: the average in January is 23.1 °C, and about 527 mm of rain falls in the growing season. Shiraz grows on friable red soils and loam. Semillon grows on sandy flats beside the streams.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.australianwine.com/getcontentasset/8024fe22-9aac-4aa3-8a78-9e8cdc7bdd9d/2a6464f5-7547-4f96-aacf-a0c3da1718f8/awd_huntervalley_guide.pdf",
+     "title": "Hunter Valley region guide",
+     "publisher": "Wine Australia (Australian Wine Discovered)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ]
+  }
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“Hunter Valley” on the label",
+     "rule": "At least 85% of the wine must come from grapes grown inside the registered area."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 85% of the wine must be that grape. A blend names its grapes in order of their share, and those named must reach 85% together."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "At least 85% of the wine must be from that harvest."
+    }
+   ],
+   "note": "The law sets no yield or ageing time for this area alone."
+  },
+  "sources": [
+   {
+    "url": "https://www.wineaustralia.com/getmedia/fb571392-5d0c-4f9e-95fd-b7501076280a/REG_BlendingRules_v2.pdf",
+    "title": "The blending rules (sections 25 to 27 of the Regulations)",
+    "publisher": "Wine Australia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }
