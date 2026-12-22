@@ -1275,6 +1275,53 @@ G.update({
     },
 })
 
+# ---- Batch 11 (2026-12-22) ----
+from batch11_spain_italy import CA_PC, MO_PC
+CAG11 = S5('https://www.cava.wine/en/origin-cava/authorised-grape-varieties/', 'Authorised grape varieties', 'Consejo Regulador DOP Cava')
+MOV11 = S5('https://www.domontsant.com/vinyes-vins/', 'Vinyes i vins (in Catalan)', 'Consell Regulador DO Montsant')
+PEN11 = S5('https://dopenedes.cat/en/dopenedes/', 'DO Penedès', 'Consell Regulador DO Penedès')
+ICE11 = lambda path, title: S5(f'https://www.foodswinesfromspain.com/en/{path}', title, 'Foods and Wines from Spain (ICEX)')
+TWELVE11 = ICE11('wine/articles/2025/twelve-grapes-for-2026--spanish-wine-spiration-for-the-holidays-', 'Twelve grapes for 2026')
+WHITES11 = ICE11('wine/articles/2017/august/spanish-white-wine-grapes', 'Spanish white wine grapes')
+CHEESE11 = ICE11('food/articles/2022/april/host-a-spanish-wine-and-cheese-party', 'Host a Spanish wine and cheese party')
+COI11 = S5('https://incavi.gencat.cat/ca/coneix-el-vi-catala/denominacions-dorigen-catalanes/do-conca-de-barbera', 'DO Conca de Barberà (in Catalan)', 'Institut Català de la Vinya i el Vi')
+G.update({
+'xarello': {
+    'also_called': 'Pansa Blanca, Pansal, Cartoixà (Catalonia)',
+    'grown_in': 'Catalonia in north-east Spain, above all Penedès; the second most planted Cava grape',
+    'say': {'text': 'Xarel·lo', 'ipa': '[ʃəˈɾɛl.lu] (Catalan)', 'easy': 'shuh-REL-loo', 'src': [WIKT5('xarel·lo')]},
+    'taste': {'text': 'Fruity, fresh and silky when young, with good acidity and a light bitter note. Wines from old vines are fuller, with earthy and herbal notes.', 'src': [PEN11, CA_PC, TWELVE11]},
+    'serving': {'na': 'the checked wine bodies give no temperature for still Xarel·lo.', 'src': [PEN11, CAG11]},
+    'food': {'text': 'Aged Manchego cheese with quince jelly.', 'src': [TWELVE11]},
+    'food_tags': ['cheese'],
+    'history': {'text': 'It comes from the Penedès area. The first written record is from Sitges, in 1785. With Macabeo and Parellada it makes the classic blend for Cava. DNA shows that its parents are Hebén and Brustiano Faux, the same as those of Macabeo.', 'src': [CAG11, VIVC9(13270, 'Xarello'), VIVC9(13127, 'Viura')]},
+    'about': {'text': 'Medium-sized, loose bunches with thin skins. It gives structure and body to a blend.', 'src': [CAG11]},
+    'try': [{'id': 'es-penedes', 'why': 'Its home, for still and sparkling wine', 'src': [PEN11]}, {'id': 'es-cava', 'why': 'It gives Cava structure and body', 'src': [CAG11]}],
+},
+'viura': {
+    'also_called': 'Viura (Rioja), Macabeu (Catalonia)',
+    'grown_in': 'Catalonia, Rioja and Rueda, in Spain; also in southern France',
+    'say': {'text': 'Macabeo', 'ipa': '/makaˈbeo/ (Spanish)', 'easy': 'mah-kah-BEH-oh', 'src': [WIKT5('macabeo')]},
+    'taste': {'text': 'Flowers, apple and other white fruit, and citrus. Light, fresh and balanced; richer and fuller when aged.', 'src': [MOV11, CAG11, CHEESE11]},
+    'serving': {'na': 'the checked wine bodies give no temperature for still Macabeo.', 'src': [CAG11, MOV11]},
+    'food': {'text': 'Many kinds of cheese, such as Los Cameros, a Rioja cheese made from three milks.', 'src': [CHEESE11]},
+    'food_tags': ['cheese'],
+    'history': {'text': 'It is thought to come from Vilafranca, in the Penedès area, and was first mentioned in 1617. DNA shows that its parents are Hebén and Brustiano Faux. It is now the most planted grape for Cava.', 'src': [CAG11, VIVC9(13127, 'Viura')]},
+    'about': {'text': 'Large, compact bunches and thin skins. It gives a big crop and ripens late. The wine does not oxidise easily, so it can be fermented and aged in oak.', 'src': [CAG11, WHITES11]},
+    'try': [{'id': 'es-cava', 'why': 'The most planted of its three classic grapes', 'src': [CAG11]}, {'id': 'es-rioja', 'why': 'White Rioja, where it is called Viura', 'src': [WHITES11]}, {'id': 'es-montsant', 'why': 'Dry whites, often blended with white Garnacha', 'src': [MOV11]}],
+},
+'parellada': {
+    'grown_in': 'Catalonia in north-east Spain, above all the higher parts of Penedès; also Conca de Barberà',
+    'say': {'text': 'Parellada', 'na': 'the Cava council gives no pronunciation, and Wiktionary has no entry for it.', 'src': [CAG11]},
+    'taste': {'text': 'Light flowers and fruit. Fine and smooth, with a light body and moderate acidity.', 'src': [CA_PC, CAG11]},
+    'serving': {'na': 'the checked wine bodies give no temperature for still Parellada.', 'src': [CAG11]},
+    'food': {'na': 'the checked wine bodies name no dishes for Parellada alone.', 'src': [CAG11, WHITES11]},
+    'history': {'text': 'It was grown in Spain as early as the 14th century. DNA shows that Hebén, an old Spanish grape, is one of its parents. It is the third grape of the classic Cava blend, and makes it finer and fresher.', 'src': [CAG11, VIVC9(8938, 'Parellada')]},
+    'about': {'text': 'Large bunches and thick skins. The buds open early and the grapes ripen late. It does well on high ground.', 'src': [CAG11]},
+    'try': [{'id': 'es-cava', 'why': 'It gives the blend softness', 'src': [CAG11]}, {'id': 'es-conca-de-barbera', 'why': 'One of its main white grapes', 'src': [COI11]}],
+},
+})
+
 if __name__ == '__main__':
     PRICE_KEY = re.compile(r'price|cost|budget|prix|preis|precio|prezzo', re.I)
     PRICE_VAL = re.compile(r'\b(?:prices?|priced|pricing|per\s+bottle)\b|[€£]\s*\d|\d\s*[€£]|\$\s*\d|\b(?:EUR|USD|GBP)\s*\d|\d\s*(?:EUR|USD|GBP)\b', re.I)

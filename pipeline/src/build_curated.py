@@ -1698,6 +1698,68 @@ C['nz-central-otago'] = {
     'producers': NO_TIERS8('Central Otago'),
 }
 
+# ---- Batch 11: Spain and Italy, second round (2026-12-22) ----
+from batch11_spain_italy import RU_PC, RU_H, CA_PC, MO_PC, MO_H, MO_I
+RU_V11 = S5('https://dorueda.com/vinos/blancos/verdejo/', 'Vino Verdejo (in Spanish)', 'Consejo Regulador DO Rueda')
+RU_W11 = S5('https://dorueda.com/vinos/', 'Nuestros vinos (in Spanish)', 'Consejo Regulador DO Rueda')
+CAV11 = lambda path, title: S5(f'https://www.cava.wine/en/{path}/', title, 'Consejo Regulador DOP Cava')
+CA_G11, CA_GR11 = CAV11('categories-types/cava-de-guarda', 'Cava de Guarda'), CAV11('categories-types/cava-gran-reserva', 'Cava Gran Reserva')
+CA_S11, CA_T11 = CAV11('categories-types/serving-storing', 'Serving and storing Cava'), CAV11('categories-types', 'Categories and types of Cava')
+MO_V11 = S5('https://www.domontsant.com/vinyes-vins/', 'Vinyes i vins (in Catalan)', 'Consell Regulador DO Montsant')
+ICEX11 = lambda path, title: S5(f'https://www.foodswinesfromspain.com/en/{path}', title, 'Foods and Wines from Spain (ICEX)')
+MO_X11 = ICEX11('wine/regions/the-mediterranean-coast/montsant-do', 'Montsant DO')
+BBQ11 = ICEX11('food/articles/2026/January/bbqs-aren-t-just-for-summer--grilling-and-chilling-with-a-spanis', 'BBQs Aren’t Just for Summer')
+CHO11 = ICEX11('food/articles/2026/march/say-it-with-chocolate-and-wine---romantic-pairings-from-spain', 'Spanish chocolate and wine')
+PROD11 = lambda name: {'tiers': [], 'note': f'Tiers not given: no official ranking of {name} estates exists. Any names under “Producers to know” are unranked.'}
+
+C['es-rueda'] = {
+    'checked': '2026-12-22',
+    'wine': 'Rueda', 'colour': 'Mostly white; also sparkling, rosé, red and strong wines', 'grape': 'Verdejo, Sauvignon Blanc, Viura',
+    'say': [{'text': 'Rueda', 'ipa': '/ˈrweda/', 'easy': 'RWEH-dah', 'src': [WIKT5('rueda')]}],
+    'taste': {'text': 'Verdejo: pear, apple and tropical fruit, with aniseed and wild herbs. Fresh, with a light bitter finish.', 'src': [RU_V11]},
+    'style': {'text': 'Fresh, dry white wine with some body. Most is sold young; some is fermented or aged in oak. Two old styles survive: golden Dorado and pale, dry Pálido, both strong wines.', 'src': [RU_PC, RU_W11]},
+    'grapes': {'text': 'Verdejo is the local grape and the heart of the region. Sauvignon Blanc, Viura, Chardonnay and Viognier are the other main white grapes. The main reds are Tempranillo and the rare Cenicienta.', 'src': [RU_PC]},
+    'levels': {'text': 'A white Rueda needs at least 75% of the five main white grapes. “Gran Vino de Rueda” comes from vines more than 30 years old. A village name (“Vino de …”) needs 85% of the grapes from that village.', 'src': [RU_PC]},
+    'area': {'text': 'A high, stony plain south of the river Duero, at 700 to 870 m, mostly in the province of Valladolid. Winters are long and cold, summers hot and dry, and nights cool.', 'src': [RU_PC]},
+    'temp': {'text': '8–10 °C for Rueda Verdejo.', 'src': [RU_V11]},
+    'glass': WHITE_GLASS,
+    'decant': NO_DEC9('Rueda'), 'age': NO_AGE9('Rueda'),
+    'food': {'text': 'Verdejo with shellfish, grilled fish, ceviche, sushi, anchovies, cheese or white meat.', 'src': [RU_V11]},
+    'try': [{'id': 'es-rias-baixas', 'why': 'Spain’s other famous fresh white, from the Atlantic coast'}, {'id': 'fr-sancerre', 'why': 'Fresh, herbal Sauvignon Blanc from the Loire'}],
+    'producers': PROD11('Rueda'),
+}
+C['es-cava'] = {
+    'checked': '2026-12-22',
+    'wine': 'Cava', 'colour': 'Sparkling: white or rosé', 'grape': 'Macabeo, Xarel·lo, Parellada',
+    'say': [{'text': 'Cava', 'ipa': '/ˈkɑː.və/ (English)', 'easy': 'KAH-vuh', 'src': [WIKT5('cava')]}, {'text': 'Cava', 'ipa': '/ˈkaba/ (Spanish)', 'easy': 'KAH-bah', 'src': [WIKT5('cava')]}],
+    'taste': {'text': 'Young Cava: green apple, pear, white flowers and citrus, with a trace of aniseed. Gran Reserva: baked apple, dried apricot, hazelnut, brioche and toast.', 'src': [CA_G11, CA_GR11]},
+    'style': {'text': 'Sparkling wine made like Champagne, with a second fermentation in the bottle. Young Cava is light and crisp. Longer ageing makes it silkier and more complex. It runs from bone-dry Brut Nature to sweet Dulce.', 'src': [CA_G11, CA_GR11, CA_T11]},
+    'grapes': {'text': 'Macabeo, Xarel·lo and Parellada make up about 85% of the grapes used. Chardonnay and Subirat Parent (Malvasía) are the other whites. The reds are Garnacha, Monastrell, Pinot Noir and Trepat.', 'src': [CA_PC]},
+    'levels': {'text': 'By time in the bottle: Cava at least 9 months, Reserva 18, Gran Reserva 30, and Paraje Calificado 36. The last three form “Cava de Guarda Superior” and need organic vines at least 10 years old.', 'src': [CA_PC, CA_T11]},
+    'area': {'text': 'Four separate zones, most of them in Catalonia around Barcelona; the others are the Ebro Valley, Requena and Almendralejo. The soils are mostly chalky, and the climate is Mediterranean.', 'src': [CA_PC]},
+    'temp': {'text': '7–8 °C for young Cava; 10–12 °C for Gran Reserva.', 'src': [CA_G11, CA_GR11]},
+    'glass': {'text': 'A tulip glass: the narrow base keeps the bubbles, the wider top lets the scent open. An aged Cava can take a wider glass.', 'src': [CA_S11]},
+    'decant': NO_DEC9('Cava'),
+    'age': {'text': 'Cava is ready to drink when it is sold. Store it at a steady, cool temperature, about 14 °C, away from light.', 'src': [CA_S11]},
+    'food': {'text': 'Young Cava with appetisers, salads, light canapés, seafood, sushi or sea bass ceviche.', 'src': [CA_G11]},
+    'try': [{'id': 'es-penedes', 'why': 'The heart of Cava country, with still and sparkling wines of its own'}, {'id': 'fr-champagne', 'why': 'The same method, in a cooler place with other grapes'}, {'id': 'it-franciacorta', 'why': 'Italy’s sparkling wine made by the same method'}],
+    'producers': PROD11('Cava'),
+}
+C['es-montsant'] = {
+    'checked': '2026-12-22',
+    'wine': 'Montsant', 'colour': 'Mostly red', 'grape': 'Garnacha, Cariñena, Garnacha blanca',
+    'say': [{'text': 'Montsant', 'na': 'The checked pages give no pronunciation, and Wiktionary has no entry for Montsant.', 'src': [MO_I]}],
+    'taste': {'text': 'Red Garnacha: citrus fruit with balsamic and spicy notes. Cariñena: intense scent and fresh acidity. White Garnacha: honey and woodland.', 'src': [MO_V11]},
+    'style': {'text': 'Full-bodied reds with a strong character, often from old vines. The whites can be silky, and there is an old tradition of sweet strong wines.', 'src': [MO_PC, MO_V11]},
+    'grapes': {'text': 'Red Garnacha and Cariñena lead, with white Garnacha and Macabeo among the whites. Together these four fill more than 65% of the vineyards. Tempranillo, Syrah, Merlot and Cabernet Sauvignon are also grown.', 'src': [MO_V11]},
+    'levels': {'text': 'The rule book sets no quality ladder. It covers red, white and rosé wine, whites fermented on their skins, and several strong wines, dry to sweet.', 'src': [MO_PC]},
+    'area': {'text': 'A horseshoe of steep, rough hills around Priorat, in the south of Catalonia. Vines grow from 50 to 700 m, on chalky clay, granite sand or slate.', 'src': [MO_X11, MO_V11, MO_PC]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': NO_DEC9('Montsant'), 'age': NO_AGE9('Montsant'),
+    'food': {'text': 'Grilled spring onions or other vegetables with romesco, a tomato and nut sauce. Garnacha also goes with salted dark chocolate.', 'src': [BBQ11, CHO11]},
+    'try': [{'id': 'es-priorat', 'why': 'The neighbour it surrounds, with the same red grapes on slate'}, {'id': 'fr-chateauneuf-du-pape', 'why': 'Another warm home of Garnacha (Grenache)'}],
+    'producers': PROD11('Montsant'),
+}
+
 FOOD_TAGS = {'meat': 'Red meat and grills', 'poultry': 'Poultry and veal', 'pork': 'Pork and charcuterie', 'seafood': 'Fish and seafood',
              'pasta': 'Pasta and pizza', 'veg': 'Salads and vegetables', 'cheese': 'Cheese'}
 

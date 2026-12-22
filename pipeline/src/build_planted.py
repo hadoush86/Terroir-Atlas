@@ -53,6 +53,19 @@ ES_PLANTED = {
         ['es-valdeorras', None, 'DO Valdeorras (flagship grape, CRDO Valdeorras)'],
         ['es-bierzo', 16.7, 'DO Bierzo (CRDO Bierzo)'],
     ],
+    # Batch 11 (22 Dec 2026)
+    'xarello': [
+        ['es-penedes', None, 'DO Penedès (leading white grape, DO council)'],
+        ['es-cava', None, 'DOP Cava (one of three main grapes, Cava council)'],
+    ],
+    'viura': [
+        ['es-cava', None, 'DOP Cava (most planted grape, Cava council)'],
+        ['es-rioja', None, 'DOCa Rioja (white wines)'],
+    ],
+    'parellada': [
+        ['es-cava', None, 'DOP Cava (one of three main grapes, Cava council)'],
+        ['es-conca-de-barbera', None, 'DO Conca de Barberà (one of the main grapes, INCAVI)'],
+    ],
 }
 # Italian areas whose rules or wine body make the grape the main one (Batch 5, 2026-12-22); no planting shares are given
 IT_PLANTED = {

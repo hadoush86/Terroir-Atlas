@@ -298,6 +298,8 @@ for (const gid of sampleGrapes) {
 // 5. Exact search ranking check
 await Search.load();
 const EXPECTED_SEARCH = [
+  ['Rueda', 'region', 'es-rueda'], ['Cava', 'region', 'es-cava'], ['Montsant', 'region', 'es-montsant'],
+  ['Xarel·lo', 'grape', 'xarello'], ['Xarello', 'grape', 'xarello'], ['Macabeo', 'grape', 'viura'], ['Macabeu', 'grape', 'viura'], ['Viura', 'grape', 'viura'], ['Parellada', 'grape', 'parellada'],
   ['Sauvignon', 'grape', 'sauvignon-blanc'],
   ['Sauvignon Blanc', 'grape', 'sauvignon-blanc'],
   ['Cabernet Sauvignon', 'grape', 'cabernet-sauvignon'],
@@ -961,6 +963,38 @@ if (Search.query('Petite Sirah', 5).some(x => x.id === 'syrah' && /also called �
 if (!/Origin<\/dt><dd>United States of America</.test(await Panel.grapeSheet('cayuga-white'))) hits.push('cayuga-white: origin country is not written “United States of America”');
 if (/ in <span class="typ">/.test(await Panel.grapeSheet('cayuga-white'))) hits.push('grape page: “Grown mainly in” runs into its label again');
 if (/εγώ|Original uploader/.test(fs.readFileSync(path.join(ROOT, 'data/web/grape_images/a.json'), 'utf8'))) hits.push('Assyrtiko: the picture credit still says “εγώ Original uploader”');
+
+// 20. Batch 11 (Spain and Italy, second round): the current rule books in plain English, complete pages, honest gaps
+const b11Regions = ['es-rueda', 'es-cava', 'es-montsant'];
+const b11Grapes = ['xarello', 'viura', 'parellada'];
+for (const rid of b11Regions) {
+  const rec = JSON.parse(fs.readFileSync(path.join(ROOT, `data/regions/${rid}.json`), 'utf8'));
+  const cur = JSON.parse(fs.readFileSync(path.join(ROOT, `data/curated/${rid}.json`), 'utf8'));
+  const somm = JSON.parse(fs.readFileSync(path.join(ROOT, `data/somm/${rid}.json`), 'utf8'));
+  const wines = JSON.parse(fs.readFileSync(path.join(ROOT, `data/wines/${rid}.json`), 'utf8'));
+  for (const [k, t] of Object.entries(rec.official_texts || {})) if (t.translated_by !== 'editorial') hits.push(`b11:${rid}: official_texts.${k} is still raw machine translation`);
+  // the original wording (text_original, src) is kept in Spanish or Italian on purpose
+  const shown = JSON.stringify([rec, cur, somm, wines], (k, v) => ['text_original', 'src', 'sources', 'source'].includes(k) ? undefined : v);
+  const m = checkGarble(shown) || shown.match(/\b(\w+)(?: \1){2}/);
+  if (m) hits.push(`b11:${rid}: import residue: "${m[0]}"`);
+  const yr = rec.classification?.year_created;
+  if (!(yr?.value ?? yr?.note) || !yr?.sources?.length || !rec.history?.sources?.length || !rec.classification.governing_body) hits.push(`b11:${rid}: sourced founding year, history or governing body missing`);
+  if (wines.styles.list.some(w => !w.name_en)) hits.push(`b11:${rid}: a wine in the list has no English explanation`);
+  if (cur.grape.split(',').length > 3) hits.push(`b11:${rid}: more than 3 main grapes for Beginner`);
+  const html = await Panel.regionSheet(rid, null);
+  const beg = stripClass(html, 'expert-only'), exp = stripClass(html, 'beginner-only');
+  for (const h of [...FOUR, 'Pronunciation']) for (const [m, v] of [['beginner', beg], ['expert', exp]]) if (!v.includes(`<h2>${h}</h2>`)) hits.push(`b11:${rid} (${m}): missing <h2>${h}</h2>`);
+  if (/Minimum density|Maximum yield|Permitted grapes|hl\/ha/i.test(beg)) hits.push(`b11:${rid} (beginner): legal detail leaked into Beginner`);
+  if (/data-open-study/i.test(beg)) hits.push(`b11:${rid} (beginner): 3D study leaked into Beginner`);
+  if (/“\s*”/.test(html)) hits.push(`b11:${rid}: empty pronunciation quotes`);
+}
+for (const gid of b11Grapes) {
+  const html = await Panel.grapeSheet(gid);
+  const beg = stripClass(html, 'expert-only'), exp = stripClass(html, 'beginner-only');
+  for (const h of [...FOUR, 'Pronunciation']) for (const [m, v] of [['beginner', beg], ['expert', exp]]) if (!v.includes(`<h2>${h}</h2>`)) hits.push(`b11:${gid} (${m}): missing <h2>${h}</h2>`);
+  if (!/<dt>Parents \(DNA\)<\/dt><dd[^>]*>[^<]{4,}/i.test(exp)) hits.push(`b11:${gid} (expert): missing Parents (DNA) row`);
+  if (/“\s*”/.test(html)) hits.push(`b11:${gid}: empty pronunciation quotes`);
+}
 
 if (hits.length) {
   console.error(`Content gate: ${hits.length} item(s) must not be published:\n` + hits.slice(0, 60).join('\n'));

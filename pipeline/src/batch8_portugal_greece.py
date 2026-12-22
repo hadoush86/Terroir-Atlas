@@ -208,7 +208,7 @@ def apply(rid, x):
         en, orig = x[k] if isinstance(x[k], tuple) else (x[k], None)
         ot[k].update(text=en, translated_by='editorial')
         if orig:  # quoted from the current rule book instead of the older single document
-            ot[k].update(original=orig, lang={'pt': 'pt', 'gr': 'el'}[rid[:2]], machine_translated=True)
+            ot[k].update(original=orig, lang={'pt': 'pt', 'gr': 'el'}.get(rid[:2], rid[:2]), machine_translated=True)
             ot[k]['sources'] = [{**sp, 'note': f'Translated for this atlas from the official {lang} text; the original is shown alongside.'}]
         for s in ot[k]['sources']:
             if s.get('note'):
