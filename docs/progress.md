@@ -8,6 +8,20 @@ longer works). Extra terrain tiles are served from the second site https://hadou
 sessions and are kept as they were written, so where they disagree, the newer section wins.
 
 
+## Batch 6: France, 9 regions and 9 grapes (22 Dec, ta-v10-85)
+
+- Regions: Chablis, Sancerre, Alsace; Saint-Émilion, Pomerol, Châteauneuf-du-Pape; Beaujolais, Côtes du Rhône, Muscadet.
+  Grapes: Viognier, Sémillon, Gamay; Pinot Gris, Gewürztraminer, Aligoté; Melon, Muscat Blanc à Petits Grains, Cinsaut.
+- `pipeline/src/batch6_france.py` holds the edits to the region, wine, grape and `data/somm/fr-muscadet.json` records. Run it
+  after any rebuild of those files (`spec_sommelier.py` would bring back the 2011 Muscadet text), then `build_curated.py`,
+  `build_grape_guides.py` and `build_planted.py`.
+- The EU register's copies of the French specifications are often old. Current ones used here: Saint-Émilion 2023 (the register
+  files the Grand Cru text under plain Saint-Émilion), Beaujolais 2022, Muscadet 2025, Côtes du Rhône 27 November 2026.
+- Honest gaps: Cinsaut food pairings, Côtes du Rhône keeping time, decanting for Beaujolais and Muscadet; DNA parents where
+  VIVC records none (Viognier, Sémillon, Muscat, Cinsaut).
+- The other Muscadet pages (Sèvre et Maine, Coteaux de la Loire, Côtes de Grandlieu) still rest on older specifications;
+  newer ones exist (26 November 2025).
+
 ## Tiles split over three sites (22 Dec, ta-v10-84)
 
 - The main site was at 896 MB and the second at 934 MB of GitHub Pages' 1 GB limit (our guard: 950 MB). A third site,

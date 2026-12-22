@@ -104,6 +104,9 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['2026-12-22', '10.85', ['Batch 6 (France): complete pages for Chablis, Sancerre, Alsace, Saint-Émilion, Pomerol, Châteauneuf-du-Pape, Beaujolais, Côtes du Rhône and Muscadet, from their wine bodies and official production rules, with clean English in place of the machine-translated official texts.',
+    'Grape guides for Viognier, Sémillon, Gamay, Pinot Gris, Gewürztraminer, Aligoté, Melon de Bourgogne, Muscat Blanc à Petits Grains and Cinsaut. Grapes that are a mutation of another grape now say so.',
+    'Corrected: Saint-Émilion showed the founding year and rules of Saint-Émilion Grand Cru; it now has its own (1936). Muscadet now follows its 2025 rules, which allow a little Chardonnay and no longer include “sur lie”.']],
   ['2026-12-22', '10.84', ['Terrain is now shared over three sites, at the same full quality; nothing changes on the map. Where no OpenStreetMap vineyard parcels were available, 757 region pages now say so plainly.']],
   ['2026-12-22', '10.83', ['Terrain for 20 Chilean areas is now served from the atlas’s second terrain site, at the same full quality; nothing changes on the map. The 3D terrain of Chile’s Atacama region, which could not open, is repaired.',
     'Corvina, Glera and Franciacorta say in Beginner too when no pronunciation was found; Valpolicella names appassimento (drying the grapes) and Franciacorta the traditional method.']],
