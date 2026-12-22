@@ -312,7 +312,7 @@ const EXPECTED_SEARCH = [
   ['Niagara Peninsula', 'region', 'ca-niagara-peninsula'], ['Prince Edward County', 'region', 'ca-prince-edward-county'], ['Annapolis Valley', 'region', 'ca-annapolis-valley'], ['Marechal Foch', 'grape', 'marechal-foch'], ['Baco Noir', 'grape', 'baco-noir'], ['Frontenac', 'grape', 'frontenac'],
   ['Yamanashi', 'region', 'jp-shan-li'], ['Nagano', 'region', 'jp-nagano-wine'], ['Hokkaido', 'region', 'jp-hokkaido'], ['Koshu', 'grape', 'koshu'], ['Muscat Bailey A', 'grape', 'muscat-bailey-a'], ['Kerner', 'grape', 'kerner'],
   ['Ningxia', 'region', 'cn-helanshan-dong-lu-pu-tao-jiu'], ['Xinjiang', 'region', 'cn-xinjiang'], ['Hebei', 'region', 'cn-shacheng-pu-tao-jiu'], ['Shacheng', 'region', 'cn-shacheng-pu-tao-jiu'], ['Shandong', 'region', 'cn-yantai-pu-tao-jiu'], ['Marselan', 'grape', 'marselan'], ['Petit Manseng', 'grape', 'manseng-petit-blanc'], ['Longyan', 'grape', 'longyan'],
-  ['India', 'country', 'IN'], ['Huanren', 'region', 'cn-huanren-bing-jiu'], ['Nashik', 'region', 'in-nashik'], ['Karnataka', 'region', 'in-karnataka'], ['Nandi Hills', 'region', 'in-karnataka'], ['Delaware', 'grape', 'delaware'], ['Beichun', 'grape', 'beichun'], ['Welschriesling', 'grape', 'welschriesling'], ['Graševina', 'grape', 'welschriesling'], ['Riesling', 'grape', 'riesling-weiss'],
+  ['India', 'country', 'IN'], ['Anjou', 'region', 'fr-anjou'], ['Chinon', 'region', 'fr-chinon'], ['Cahors', 'region', 'fr-cahors'], ['Grolleau', 'grape', 'grolleau-noir'], ['Tannat', 'grape', 'tannat'], ['Carignan', 'grape', 'carignan-noir'], ['Huanren', 'region', 'cn-huanren-bing-jiu'], ['Nashik', 'region', 'in-nashik'], ['Karnataka', 'region', 'in-karnataka'], ['Nandi Hills', 'region', 'in-karnataka'], ['Delaware', 'grape', 'delaware'], ['Beichun', 'grape', 'beichun'], ['Welschriesling', 'grape', 'welschriesling'], ['Graševina', 'grape', 'welschriesling'], ['Riesling', 'grape', 'riesling-weiss'],
   ['Fraser Valley', 'region', 'ca-fraser-valley'], ['Lake Erie North Shore', 'region', 'ca-lake-erie-north-shore'], ['Vancouver Island', 'region', 'ca-vancouver-island'], ['Marquette', 'grape', 'marquette'], ["L'Acadie Blanc", 'grape', 'l-acadie-blanc'], ['Solaris', 'grape', 'solaris'],
   ['Sauvignon', 'grape', 'sauvignon-blanc'],
   ['Sauvignon Blanc', 'grape', 'sauvignon-blanc'],
@@ -1015,11 +1015,13 @@ const b12Areas = ['ge-kakheti-kakhuri', 'ge-atenuri', 'lb-bekaa-valley'];
 const b12Regions = ['hu-tokaj', 'hu-eger', 'hu-villany', 'ro-dealu-mare', 'ro-cotnari', 'hr-hrvatska-istra'];
 // Batch 13 (England and Canada): areas without an EU single document, checked like the Batch 12 areas
 const b14Areas = ['jp-shan-li', 'jp-nagano-wine', 'jp-hokkaido', 'cn-helanshan-dong-lu-pu-tao-jiu', 'cn-xinjiang', 'cn-shacheng-pu-tao-jiu', 'cn-huanren-bing-jiu', 'in-nashik', 'in-karnataka'];
+const b15Areas = ['fr-anjou', 'fr-chinon', 'fr-cahors'];
+const b15Grapes = ['grolleau-noir', 'tannat', 'carignan-noir'];
 const b14Grapes = ['koshu', 'muscat-bailey-a', 'kerner', 'marselan', 'manseng-petit-blanc', 'longyan', 'delaware', 'beichun', 'welschriesling'];
 const b13Areas = ['gb-sussex', 'gb-kent', 'gb-hampshire', 'ca-niagara-peninsula', 'ca-prince-edward-county', 'ca-annapolis-valley', 'ca-fraser-valley', 'ca-lake-erie-north-shore', 'ca-vancouver-island'];
 const b13Grapes = ['marquette', 'l-acadie-blanc', 'solaris', 'marechal-foch', 'baco-noir', 'frontenac', 'bacchus-weiss', 'ortega', 'siegerrebe'];
 const b12Grapes = ['saperavi', 'rkatsiteli', 'chinuri', 'furmint', 'harslevelue', 'kadarka-kek', 'feteasca-neagra', 'feteasca-alba', 'malvasia-istriana'];
-for (const rid of [...b12Areas, ...b13Areas, ...b14Areas, ...b12Regions]) {
+for (const rid of [...b12Areas, ...b13Areas, ...b14Areas, ...b15Areas, ...b12Regions]) {
   const rec = JSON.parse(fs.readFileSync(path.join(ROOT, `data/regions/${rid}.json`), 'utf8'));
   const cur = JSON.parse(fs.readFileSync(path.join(ROOT, `data/curated/${rid}.json`), 'utf8'));
   if (!rec.history?.sources?.length || !rec.official_texts?.link?.sources?.length) hits.push(`b12:${rid}: sourced history or land summary missing`);
@@ -1044,7 +1046,7 @@ for (const rid of [...b12Areas, ...b13Areas, ...b14Areas, ...b12Regions]) {
   if (/data-open-study/i.test(beg)) hits.push(`b12:${rid} (beginner): 3D study leaked into Beginner`);
   if (/“\s*”/.test(html)) hits.push(`b12:${rid}: empty pronunciation quotes`);
 }
-for (const gid of [...b12Grapes, ...b13Grapes, ...b14Grapes]) {
+for (const gid of [...b12Grapes, ...b13Grapes, ...b14Grapes, ...b15Grapes]) {
   const html = await Panel.grapeSheet(gid);
   const beg = stripClass(html, 'expert-only'), exp = stripClass(html, 'beginner-only');
   for (const h of [...FOUR, 'Pronunciation']) for (const [m, v] of [['beginner', beg], ['expert', exp]]) if (!v.includes(`<h2>${h}</h2>`)) hits.push(`b12:${gid} (${m}): missing <h2>${h}</h2>`);

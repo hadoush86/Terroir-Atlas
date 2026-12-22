@@ -240,6 +240,20 @@ US9_PLANTED = {
     'cayuga-white': [['us-finger-lakes', None, 'Finger Lakes, its principal AVA (no current area in the checked sources; New York Wine & Grape Foundation)']],
     'traminette': [['us-finger-lakes', None, 'Finger Lakes, its principal AVA (no current area in the checked sources; New York Wine & Grape Foundation)']],
 }
+FRIT15_PLANTED = {
+    'grolleau-noir': [
+        ['fr-rose-d-anjou', None, 'Rosé d’Anjou, the main grape (InterLoire)'],
+        ['fr-anjou', None, 'Anjou, at most 10% of the red vineyard (rule book)'],
+        ['fr-touraine', None, 'Touraine (InterLoire)'],
+        ['fr-saumur', None, 'Saumur (InterLoire)'],
+    ],
+    'tannat': [
+        ['fr-madiran', None, 'Madiran, the main grape (Wikipedia)'],
+        ['fr-irouleguy', None, 'Irouléguy (Wikipedia)'],
+        ['fr-tursan', None, 'Tursan (Wikipedia)'],
+        ['fr-cahors', None, 'Cahors, at most 30% with Merlot (rule book)'],
+    ],
+}
 ASIA14_PLANTED = {
     'koshu': [
         ['jp-shan-li', None, 'Yamanashi (about 96% of Koshu wine; Decanter)'],
@@ -348,7 +362,7 @@ SOUTH10_PLANTED = {
     'listan-prieto': [['cl-valle-del-maule', None, 'Valle del Maule (5,991 ha; Wines of Chile)'], ['cl-valle-del-itata', None, 'Valle del Itata (3,877 ha; Wines of Chile)']],
     'pinotage': [['za-swartland', None, 'Swartland (no current area in the checked sources; Wines of South Africa)']],
 }
-for gid, rows in [*ASIA14_PLANTED.items(), *ENCA13_PLANTED.items(), *EAST12_PLANTED.items(), *SOUTH10_PLANTED.items(), *ES_PLANTED.items(), *IT_PLANTED.items(), *FR_PLANTED.items(), *DE_AT_PLANTED.items(), *PT_GR_PLANTED.items(), *US9_PLANTED.items()]:
+for gid, rows in [*FRIT15_PLANTED.items(), *ASIA14_PLANTED.items(), *ENCA13_PLANTED.items(), *EAST12_PLANTED.items(), *SOUTH10_PLANTED.items(), *ES_PLANTED.items(), *IT_PLANTED.items(), *FR_PLANTED.items(), *DE_AT_PLANTED.items(), *PT_GR_PLANTED.items(), *US9_PLANTED.items()]:
     existing = {x[0] for x in out.setdefault(gid, [])}
     for row in rows:
         if row[0] not in existing:

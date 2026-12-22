@@ -2324,6 +2324,61 @@ C['in-karnataka'] = {
     'producers': PROD11('Karnataka'),
 }
 
+# ---- Batch 15: France and Italy, third round ----
+import batch15_france_italy as b15
+FRW = lambda word: S5(f'https://fr.wiktionary.org/wiki/{word}', f'« {word} », prononciation (in French)', 'Wiktionnaire (CC BY-SA 4.0)', 'reliable')
+C['fr-anjou'] = {
+    'checked': '2026-12-22',
+    'wine': 'Anjou', 'colour': 'White, red and sparkling', 'grape': 'Chenin blanc, Cabernet Franc, Cabernet Sauvignon',
+    'say': [{'text': 'Anjou', 'ipa': '/ɑ̃.ʒu/ (French)', 'easy': 'ahn-ZHOO', 'src': [WIKT5('Anjou')]}],
+    'taste': {'text': 'White: apple, pear and white flowers, fresh and lively. Red: red fruit, light and fresh.', 'src': [b15.AN_L, b15.AN_PC]},
+    'style': {'text': 'Mostly dry white wine and light red wine. Some whites are a little sweet, and some wines sparkle.', 'src': [b15.AN_PC]},
+    'grapes': {'text': 'White: at least 80% Chenin. Red: mostly Cabernet Franc and Cabernet Sauvignon. Anjou Gamay is a light red from Gamay.', 'src': [b15.AN_PC]},
+    'levels': {'text': 'There is no higher level inside Anjou. Anjou Villages is a separate name, for fuller reds.', 'src': [b15.AN_PC, b15.AN_L]},
+    'area': {'text': 'Slopes along the Loire around Angers. Dark slate in the west, pale chalk in the east.', 'src': [b15.AN_PC]},
+    'temp': {'text': 'White: 8–10 °C. Red: 15 °C.', 'src': [b15.AN_H]},
+    'glass': NA('Not available: no checked source gives a glass for Anjou.'), 'decant': NO_DEC9('Anjou'),
+    'age': {'text': 'Drink it young. Reds are best within three years.', 'src': [b15.AN_PC, b15.AN_H]},
+    'food': {'text': 'White: fish, asparagus risotto and young Comté cheese. Red: white or red meat, roasted vegetables and goat’s cheese.', 'src': [b15.AN_L, b15.AN_H]},
+    'foods': ['seafood', 'cheese', 'meat', 'vegetables'],
+    'try': [{'id': 'fr-saumur', 'why': 'The neighbour in the east, with the same grapes on chalk'}, {'id': 'fr-savennieres', 'why': 'Dry Chenin from slate slopes near Angers'}, {'id': 'fr-rose-d-anjou', 'why': 'The light rosé of the same land'}],
+    'producers': PROD11('Anjou'),
+}
+C['fr-chinon'] = {
+    'checked': '2026-12-22',
+    'wine': 'Chinon', 'colour': 'Mostly red, some rosé and white', 'grape': 'Cabernet Franc, Chenin blanc',
+    'say': [{'text': 'Chinon', 'ipa': '[ʃi.nɔ̃] (French)', 'easy': 'shee-NOHN', 'src': [S5('https://fr.wikipedia.org/wiki/Chinon', 'Chinon, prononciation (in French)', 'Wikipédia (CC BY-SA 4.0)', 'reliable')]}],
+    'taste': {'text': 'Red: raspberry, cherry and blackcurrant, with soft tannin. White: citrus, honey and quince.', 'src': [b15.CH_H, b15.CH_PC]},
+    'style': {'text': 'Nine bottles in ten are dry red wine. Some are light and fruity, others fuller and made to keep.', 'src': [b15.CH_PC]},
+    'grapes': {'text': 'Red and rosé: Cabernet Franc, with a little Cabernet Sauvignon at most. White: only Chenin.', 'src': [b15.CH_PC]},
+    'levels': {'text': 'One level only. Names of vineyards on a label are not an official rank.', 'src': [b15.CH_PC]},
+    'area': {'text': 'Along the river Vienne, near the place where it meets the Loire. Chalk slopes, sand and gravel.', 'src': [b15.CH_PC]},
+    'temp': {'text': 'Red: 14–16 °C. White and rosé: 12 °C.', 'src': [b15.CH_H]},
+    'glass': NA('Not available: no checked source gives a glass for Chinon.'), 'decant': NO_DEC9('Chinon'),
+    'age': {'text': 'Red: 5–10 years. White: up to 5 years. Rosé: drink it young.', 'src': [b15.CH_H]},
+    'food': {'text': 'Red: red meat, game and cheese. Rosé: cold meats. White: river fish and goat’s cheese.', 'src': [b15.CH_H]},
+    'foods': ['meat', 'cheese', 'seafood'],
+    'try': [{'id': 'fr-bourgueil', 'why': 'Cabernet Franc from the other side of the Loire'}, {'id': 'fr-saumur-champigny', 'why': 'Also red Cabernet Franc on chalk, a little to the west'}],
+    'producers': PROD11('Chinon'),
+}
+C['fr-cahors'] = {
+    'checked': '2026-12-22',
+    'wine': 'Cahors', 'colour': 'Dark red', 'grape': 'Malbec',
+    'say': [{'text': 'Cahors', 'ipa': '/ka.ɔʁ/ (French)', 'easy': 'kah-OR', 'src': [FRW('Cahors')]}],
+    'taste': {'text': 'Prune, blackberry and blackcurrant, with spice and cocoa. Full, with firm tannin.', 'src': [b15.CA_H, b15.CA_PC]},
+    'style': {'text': 'Always a dry red wine, very dark when young. Some bottles are fruity and easy, others strong and made to keep.', 'src': [b15.CA_PC]},
+    'grapes': {'text': 'At least 70% Malbec. The rest can be Merlot and Tannat.', 'src': [b15.CA_PC]},
+    'levels': {'text': 'One level only. The rules know no crus.', 'src': [b15.CA_PC]},
+    'area': {'text': 'Terraces and limestone hills along the winding river Lot, in south-west France.', 'src': [b15.CA_PC]},
+    'temp': {'text': '17–18 °C.', 'src': [b15.CA_H]},
+    'glass': NA('Not available: no checked source gives a glass for Cahors.'), 'decant': NO_DEC9('Cahors'),
+    'age': {'text': '4–8 years; the best years 10 and more. Two or three years of rest make a strong Cahors softer.', 'src': [b15.CA_H]},
+    'food': {'text': 'Duck confit, game, bean stew (cassoulet), mushrooms, and blue cheese such as Roquefort.', 'src': [b15.CA_H]},
+    'foods': ['meat', 'cheese', 'poultry'],
+    'try': [{'id': 'fr-madiran', 'why': 'Another strong red of the south-west, from Tannat'}, {'id': 'ar-mendoza', 'why': 'The world’s best-known home of Malbec, in Argentina'}],
+    'producers': PROD11('Cahors'),
+}
+
 FOOD_TAGS = {'meat': 'Red meat and grills', 'poultry': 'Poultry and veal', 'pork': 'Pork and charcuterie', 'seafood': 'Fish and seafood',
              'pasta': 'Pasta and pizza', 'veg': 'Salads and vegetables', 'cheese': 'Cheese'}
 

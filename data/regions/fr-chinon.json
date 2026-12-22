@@ -18,15 +18,15 @@
    "sources": [
     {
      "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4335",
-     "title": "Cahier des charges (PDO-FR-A0395, eAmbrosia attachment 4335)",
+     "title": "Cahier des charges: Chinon",
      "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
-     "accessed": "2026-12-11",
+     "accessed": "2026-12-22",
      "tier": "official"
     }
    ],
-   "note": "AOC initially recognised by decree of 31 juillet 1937 (cahier des charges, chapter I)"
+   "note": "AOC recognised on 31 July 1937."
   },
-  "governing_body": null,
+  "governing_body": "InterLoire (Interprofession des Vins du Val de Loire)",
   "eu_protection_date": "1973-09-18",
   "status_note": "INAO categories: Vin tranquille",
   "spec_version": {
@@ -99,7 +99,7 @@
    "chenin-blanc"
   ],
   "unresolved": [],
-  "note": "Every variety the product specification permits. The main grapes, and any accessory grapes and blending rules, are read from the official specification and shown below.",
+  "note": "Every variety the rule book permits, with its part in the wine shown below.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -122,31 +122,36 @@
     "wine_en": "red and rosé wines",
     "principal": [
      {
-      "name": "Cabernet franc",
+      "name": "Cabernet Franc",
       "id": "cabernet-franc"
      }
     ],
     "accessory": [
      {
-      "name": "Cabernet-sauvignon",
+      "name": "Cabernet Sauvignon",
       "id": "cabernet-sauvignon"
      }
     ]
+   },
+   {
+    "wine": "blancs",
+    "wine_en": "white wines",
+    "principal": [
+     {
+      "name": "Chenin",
+      "id": "chenin-blanc"
+     }
+    ],
+    "accessory": []
    }
   ],
-  "roles_not_in_version": [
-   "chenin-blanc"
-  ],
-  "roles_version": "15 novembre 2011",
-  "proportion_rules": {
-   "text": "La proportion du cépage cabernet-sauvignon N est inférieure ou égale à 10 % de l'encépagement.",
-   "lang": "fr"
-  },
+  "roles_not_in_version": [],
+  "roles_version": "15 November 2011",
   "roles_source": {
    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4335",
-   "title": "Cahier des charges (PDO-FR-A0395, eAmbrosia attachment 4335)",
+   "title": "Cahier des charges: Chinon",
    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
-   "accessed": "2026-12-12",
+   "accessed": "2026-12-22",
    "tier": "official"
   },
   "principal_source": {
@@ -164,9 +169,26 @@
   ],
   "rules": {
    "max_yield_hl_ha": 69.0,
-   "min_planting_density_vines_ha": 4500.0
+   "min_planting_density_vines_ha": 4500.0,
+   "ageing": [
+    {
+     "term": "Red",
+     "rule": "Aged until at least 14 December of the harvest year; on sale from 1 January"
+    },
+    {
+     "term": "Yield",
+     "rule": "At most 67 hl per hectare for red and rosé, 69 for white"
+    }
+   ]
   },
   "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4335",
+    "title": "Cahier des charges: Chinon",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
     "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
@@ -179,38 +201,75 @@
  },
  "official_texts": {
   "wine": {
-   "text": "Analytical characteristics The wines are still white, red or rosé wines. White wines have a minimum natural alcoholic strength by volume of 10 % Red and rosé wines have a minimum natural alcoholic strength by volume of 10.5% After conditioning the wines present the following analytical standards: -White wine: maximum content of fermentable sugars (glucose+fructose) of 6 grams per litre; the total acidity content, expressed in grams of tartaric acid per litre, is not less than 2 grams per litre than the fermentable sugar content. -Rosé wines: maximum content of fermentable sugars (glucose+fructose) of 4 grams per litre; the total acidity content expressed in grams of tartaric acid per litre is greater than 3.5 grams per litre. -Red wines: maximum content of fermentable sugars (glucose+fructose) of 2 grams per litre. Malolactic fermentation is completed for red wines; the malic acid content is less than or equal to 0.3 grams per litre. The wine does not exceed, after enrichment, the total alcoholic strength by volume of 13%. ...",
-   "original": "Caractéristiques analytiques Les vins sont des vins tranquilles blancs, rouges ou rosés. Les vins blancs présentent un titre alcoométrique volumique naturel minimum de 10 % Les vins rouges et rosés présentent un titre alcoométrique volumique naturel minimum de 10,5 % Après conditionnement les vins présentent les normes analytiques suivantes : -Vins blancs : teneur maximale en sucres fermentescibles (glucose+fructose) de 6 grammes par litre; la teneur en acidité totale, exprimée en grammes d’acide tartrique par litre, n’est pas inférieure de plus de 2 grammes par litre à la teneur en sucres fermentescibles. -Vins rosés : teneur maximale en sucres fermentescibles (glucose+fructose) de 4 grammes par litre; la teneur en acidité totale exprimée en grammes d’acide tartrique par litre est supérieure à 3,5 grammes par litre. -Vins rouges : teneur maximale en sucres fermentescibles (glucose+fructose) de 2 grammes par litre. La fermentation malolactique est achevée pour les vins rouges; la teneur en acide malique est inférieure ou égale à 0,3 gramme par litre. Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13 %. …",
+   "text": "Chinon is always still and dry. About 90% is red, 8% rosé and 2% white.\n\nReds are dark ruby to deep garnet. They are elegant and smell of small red and black fruit. There is often clear but soft tannin. Some fuller wines gain from a few years of rest and then show light notes of smoke, cocoa or spice.\n\nRosés are fresh, with red and white fruit and sometimes citrus or pepper.\n\nWhites are fresh and fruity when young. With age they can remind you of honey, roasted almond or quince.",
+   "original": "Les vins bénéficiant de l’appellation d’origine contrôlée « Chinon » sont des vins tranquilles et secs. Les vins blancs possèdent une certaine acidité naturelle qui leur permet d'enrichir avec le temps leur palette aromatique. Les arômes fruités et floraux de leur jeunesse peuvent alors faire place à des notes douces d'évolution pouvant rappeler le miel, l'amande grillée ou le coing. Les vins rosés, d'une couleur en général moyennement soutenue et franche, possèdent souvent des arômes de fruits rouges et blancs, frais et assez intenses, parfois soutenus par une note d'agrumes ou de poivre. Les vins rouges ont une couleur pouvant aller du rubis sombre au grenat profond. Ils sont élégants, avec une structure tannique souvent bien présente mais fondue, et une expression aromatique originale dominée par des notes de petits fruits rouges et noirs. Certains, plus opulents, gagnent à être gardés quelques années et peuvent alors révéler des notes plus complexes, légèrement fumées, cacaotées, ou épicées.",
    "lang": "fr",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
-     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-     "title": "eAmbrosia single document PDO-FR-A0395",
-     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
-     "accessed": "2026-12-12",
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4335",
+     "title": "Cahier des charges: Chinon",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-22",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0395_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+     "note": "Translated for this atlas from the official French text; the original is shown alongside."
     }
    ]
   },
   "link": {
-   "text": "Detailed information on the geographical area: a) -Description of natural factors contributing to the link The vineyard is located along the Vienne valley and on the left banks of l'Indre and the Loire. On both sides of Vienna, the vineyards occupy the hillsides and edges of the plateaus, while in the region of Verona, which is the confluence zone with the Loire, the vineyards are located in the heart of a more open landscape. Of the 18 communes of the department of Indre-et-Loire whose territories constitute the geographical area, the most characteristic soils are derived: - either from the different sedimentary formations of the Upper Cretaceous: the Cenomanian, the Turonian and the Senonian (soft earths of the Turonian, and the Argilo-silicous formations of the Senonian); -or, sablo-gravelous filtering formations of the major bed of Vienna. Located at the western end of the Touraine, the geographical area enjoys an oceanic to semicontinental climate, particularly warmer and drier than the rest of the region. In spring, mild temperatures allow early start of vegetation. The presence of southern and even subtropical plant species (magnolia, fig trees, palm trees, etc.) reflects the particular climatic characteristics of the geographical area. These particular characteristics are related to the beneficial influence of air currents generated by the two streams performing natural drainage of cold air masses. b) - Description of Human Factors Contributing to the Link As can be seen from the numerous regional archaeological discoveries (vine pollens, grape seeds, wine growers' tools, presses, dolia, amphora production sites), the Touraine has been a wine producing and exporting region since ancient times. The vine is cultivated in the Chinon region from the Gallo-Roman period, Chinon being already an important road and river junction, at the mouth of the Vienne sur la Loire. As throughout the Loire Valley, river trade has encouraged the establishment and development of viticulture. In the 11th century, the hagiographic account of life and the miracles of SAINT-MEXME, evangelizer of the Touraine, made mention of a owner of Chinon carrying his wine by the river to Nantes, where he hoped to obtain better prices. Under the domination of the Plantagenets, Chinon became the centre of an immense feudal estate and its wines were served at the Court. ...",
-   "original": "Informations détaillées sur la zone géographique: a) -Description des facteurs naturels contribuant au lien Le vignoble est implanté le long de la vallée de la Vienne ainsi que sur les rives gauches de l’Indre et de la Loire. De part et d’autre de la Vienne, le vignoble occupe les coteaux et les rebords des plateaux, tandis que dans la région du Véron, qui est la zone de confluence avec la Loire, le vignoble est implanté au cœur d’un paysage plus ouvert. Sur les 18 communes du département d'Indre-et-Loire dont les territoires constituent la zone géographique, les sols les plus caractéristiques sont issus : -soit, des différentes formations sédimentaires du Crétacé supérieur : le Cénomanien, le Turonien et le Sénonien (craies tendres du Turonien, et formations argilo-siliceuses du Sénonien) ; -soit, des formations sablo-graveleuses filtrantes du lit majeur de la Vienne. Située à l’extrémité occidentale de la Touraine, la zone géographique bénéficie d’un climat de type océanique à semi-continental, particulièrement plus chaud et plus sec que le reste de la région. Au printemps, la douceur des températures permet un démarrage précoce de la végétation. La présence d’essences végétales méridionales et même subtropicales (magnolia, figuiers, palmiers….) témoigne des caractéristiques climatiques particulières de la zone géographique. Ces caractéristiques particulières sont liées à l’influence bénéfique des courants d’air générés par les deux cours d’eau effectuant un drainage naturel des masses d’air froid. b) -Description des facteurs humains contribuant au lien Ainsi qu'en attestent les nombreuses découvertes archéologiques régionales (pollens de vigne, pépins de raisin, outils de vignerons, pressoirs, dolia, sites de production d'amphores), la Touraine est depuis l'Antiquité une région productrice et exportatrice de vin. La vigne est cultivée dans la région de Chinon dès la période gallo-romaine, Chinon étant déjà un carrefour routier et fluvial important, à l'embouchure de la Vienne sur la Loire. Comme dans tout le Val de Loire, le commerce fluvial a ici favorisé l'implantation et de développement de la viticulture. Au XIème siècle, le récit hagiographique de la vie et les miracles de SAINT-MEXME, évangélisateur de la Touraine, fait mention d'un propriétaire de Chinon transportant son vin par le fleuve jusqu'à Nantes, où il espère en tirer meilleur prix. Sous la domination des Plantagenêt, Chinon devient le centre d'un immense domaine féodal et ses vins sont servis à la Cour. …",
+   "text": "The vineyard follows the river Vienne, and it also lies on the left banks of the Indre and the Loire. On both sides of the Vienne, vines grow on slopes and on the edge of the plateau. Where the two rivers meet, the land is flat and open.\n\nThis is the west end of Touraine. It is warmer and drier than the rest. Spring is mild, so the vines start early. Fig trees and palms grow here too.\n\nTwo kinds of soil make two kinds of wine. Chalk slopes give reds with good tannin. Sand and gravel give lighter, fruity reds.",
+   "original": "Le vignoble est implanté le long de la vallée de la Vienne ainsi que sur les rives gauches de l’Indre et de la Loire. De part et d’autre de la Vienne, le vignoble occupe les coteaux et les rebords des plateaux, tandis que dans la région du Véron, qui est la zone de confluence avec la Loire, le vignoble est implanté au cœur d’un paysage plus ouvert. Sur les 18 communes du département d'Indre-et-Loire dont les territoires constituent la zone géographique, les sols les plus caractéristiques sont issus : - soit, des différentes formations sédimentaires du Crétacé supérieur : le Cénomanien, le Turonien et le Sénonien (craies tendres du Turonien, et formations argilo-siliceuses du Sénonien) ; - soit, des formations sablo-graveleuses filtrantes du lit majeur de la Vienne. Située à l’extrémité occidentale de la Touraine, la zone géographique bénéficie d’un climat de type océanique à semi-continental, particulièrement plus chaud et plus sec que le reste de la région. Au printemps, la douceur des températures permet un démarrage précoce de la végétation. La présence d’essences végétales méridionales et même subtropicales (Magnolia, figuiers, palmiers….) témoigne des caractéristiques climatiques particulières de la zone géographique. Ces caractéristiques particulières sont liées à l’influence bénéfique des courants d’air générés par les deux cours d’eau effectuant un drainage naturel des masses d’air froid.",
    "lang": "fr",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
-     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-     "title": "eAmbrosia single document PDO-FR-A0395",
-     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
-     "accessed": "2026-12-12",
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4335",
+     "title": "Cahier des charges: Chinon",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-22",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0395_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+     "note": "Translated for this atlas from the official French text; the original is shown alongside."
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [],
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "Vines have grown around Chinon since Roman times. The town lies on two rivers, so wine could travel to Nantes by boat. Under the Plantagenet kings, in the Middle Ages, it was served at the royal court. The writer Rabelais came from this land. In his book “Gargantua”, he praised the “good Breton wine”: Breton is the local name of Cabernet Franc, which came up the Loire from Nantes. Growers dug cellars in the soft chalk under the slopes.",
+  "key_dates": [
+   {
+    "year": 1534,
+    "event": "Rabelais praises the wine in “Gargantua”"
+   },
+   {
+    "year": 1937,
+    "event": "Growers found their association (24 May); AOC recognised (31 July)"
+   },
+   {
+    "year": 2009,
+    "event": "The vineyard has grown from 550 to 2,400 hectares"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4335",
+    "title": "Cahier des charges: Chinon",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.hachette-vins.com/tout-sur-le-vin/appellations-vins/491/chinon",
+    "title": "AOC Chinon (in French)",
+    "publisher": "Hachette Vins (wine guide)",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   }
+  ]
  }
 }

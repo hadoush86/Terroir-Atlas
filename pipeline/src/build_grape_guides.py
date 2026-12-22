@@ -1798,6 +1798,54 @@ G.update({
 },
 })
 
+# ---- Batch 15: France and Italy, third round ----
+from batch15_france_italy import AN_PC as ANJ15, CA_PC as CAH15
+WPR15 = lambda page, name: S5(f'https://en.wikipedia.org/wiki/{page}', name, 'Wikipedia', 'secondary')
+VGR15 = S5('https://vinsdeloire.fr/en/grape-varieties/grolleau', 'Grolleau', 'Vins de Loire (InterLoire)')
+VAN15 = S5('https://www.vinsdeloire.fr/en/wine/anjou', 'Anjou', 'Vins de Loire (InterLoire)')
+WGR15, WTA15, WCA15 = WPR15('Grolleau_(grape)', 'Grolleau (grape)'), WPR15('Tannat', 'Tannat'), WPR15('Carignan', 'Carignan')
+TCT15 = S5('https://tablascreek.com/story/vineyard_and_winemaking/grapes/tannat', 'Tannat', 'Tablas Creek Vineyard (winery, California)', 'secondary')
+WFT15 = S5('https://winefolly.com/grapes/tannat/', 'Tannat', 'Wine Folly', 'secondary')
+MDH15 = S5('https://www.hachette-vins.com/tout-sur-le-vin/appellations-vins/307/madiran', 'AOC Madiran (in French)', 'Hachette Vins (wine guide)', 'secondary')
+SCA15 = S5('https://www.systembolaget.se/225711', 'Carignan Vieilles Vignes 2023 (in Swedish)', 'Systembolaget', 'secondary')
+CIV15 = S5('https://www.languedoc-wines.com/en/aoc/languedoc', 'AOP Languedoc (in French)', 'Conseil Interprofessionnel des Vins du Languedoc (CIVL)')
+IRC15 = S5('https://www.vins-rhone.com/en/carignan-grape-variety', 'Carignan', 'Inter Rhône')
+G.update({
+'grolleau-noir': {
+    'grown_in': 'Loire Valley, France: Anjou and Touraine',
+    'say': {'text': 'Grolleau', 'ipa': '[ɡʁɔlo] (French)', 'easy': 'groh-LOH', 'src': [WGR15]},
+    'taste': {'text': 'Soft red fruit. The wine is light, fresh and low in alcohol.', 'src': [VAN15, WGR15]},
+    'serving': {'na': 'Not available: no checked source gives a temperature or a glass for Grolleau.', 'src': [VGR15, WGR15]},
+    'food': {'text': 'Good before a meal or at a picnic, says the wine body of the Loire.', 'src': [VGR15]},
+    'food_tags': [],
+    'history': {'text': 'The first records come from the Charente, in the early 1800s. Its name may come from “grolle”, an old French word for crow, because the berries are so dark. In the late 1900s, sweet Rosé d’Anjou made it widely planted.', 'src': [WGR15]},
+    'about': {'text': 'One parent is the old white grape Gouais Blanc. It gives a lot of fruit and ripens early. Most of it becomes rosé and sparkling wine. Red Anjou may hold only a little.', 'src': [WGR15, ANJ15, VIVC9(5073, 'Grolleau noir')]},
+    'try': [{'id': 'fr-rose-d-anjou', 'why': 'The light rosé that made this grape known', 'src': [VAN15]}, {'id': 'fr-touraine', 'why': 'Rosé from the land where the grape was made popular', 'src': [WGR15]}, {'id': 'fr-cremant-de-loire', 'why': 'It may be part of this sparkling wine', 'src': [WGR15]}],
+},
+'tannat': {
+    'grown_in': 'South-west France and Uruguay',
+    'say': {'text': 'Tannat', 'ipa': '[tana] (French)', 'easy': 'tah-NAH', 'src': [WTA15]},
+    'taste': {'text': 'Raspberry, plum and black fruit, smoke and spice. Very dark, with a lot of tannin.', 'src': [MDH15, TCT15]},
+    'serving': {'text': '16–17 °C for Madiran.', 'src': [MDH15]},
+    'food': {'text': 'Duck, bean stew (cassoulet), game, and sheep’s or blue cheese.', 'src': [MDH15]},
+    'food_tags': ['poultry', 'meat', 'cheese'],
+    'history': {'text': 'It has grown at the foot of the Pyrenees for centuries. Basque settlers brought it to Uruguay in the 1870s, and there it became the national grape.', 'src': [TCT15, WTA15]},
+    'about': {'text': 'Thick skins give the tannin. In 1990, a grower in Madiran began to add tiny amounts of air to the wine to make it softer. Wines from Uruguay are often lighter.', 'src': [WTA15, TCT15]},
+    'try': [{'id': 'fr-madiran', 'why': 'The classic home of Tannat', 'src': [MDH15, WTA15]}, {'id': 'fr-irouleguy', 'why': 'Red and rosé from the Basque mountains', 'src': [WTA15]}, {'id': 'fr-cahors', 'why': 'A small part, next to Malbec', 'src': [CAH15]}],
+},
+'carignan-noir': {
+    'grown_in': 'Southern France and Spain; also Sardinia',
+    'say': {'text': 'Carignan', 'ipa': '[kaʁiɲɑ̃] (French)', 'easy': 'kah-ree-NYAHN', 'src': [WCA15]},
+    'taste': {'text': 'Blackcurrant, blueberry and cherry, with liquorice. Dark and fresh, with clear tannin.', 'src': [SCA15, IRC15]},
+    'serving': {'text': '16–18 °C.', 'src': [SCA15]},
+    'food': {'text': 'Grilled lamb or beef.', 'src': [SCA15]},
+    'food_tags': ['meat'],
+    'history': {'text': 'It probably comes from Aragón in Spain and is named after the town of Cariñena. After the vine pest of the 1800s, it spread in France. In 1988 it was the most planted grape of the country. Then the EU paid growers to pull out vines, and many were lost.', 'src': [WCA15]},
+    'about': {'text': 'It needs a lot of heat, but it can live with drought and wind. Good wines come from poor, dry hillsides, often from old vines. In Rioja it is called Mazuelo, in Catalonia Samsó or Carinyena, in Sardinia Carignano.', 'src': [IRC15, WCA15]},
+    'try': [{'id': 'fr-languedoc', 'why': 'Carignan is one of the main red grapes here', 'src': [CIV15]}, {'id': 'es-priorat', 'why': 'Strong Spanish reds with Garnacha', 'src': [WCA15]}, {'id': 'it-carignano-del-sulcis', 'why': 'The Carignan of Sardinia', 'src': [WCA15]}],
+},
+})
+
 if __name__ == '__main__':
     PRICE_KEY = re.compile(r'price|cost|budget|prix|preis|precio|prezzo', re.I)
     PRICE_VAL = re.compile(r'\b(?:prices?|priced|pricing|per\s+bottle)\b|[€£]\s*\d|\d\s*[€£]|\$\s*\d|\b(?:EUR|USD|GBP)\s*\d|\d\s*(?:EUR|USD|GBP)\b', re.I)

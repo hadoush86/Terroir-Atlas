@@ -18,15 +18,15 @@
    "sources": [
     {
      "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5342",
-     "title": "Cahier des charges (PDO-FR-A0820, eAmbrosia attachment 5342)",
+     "title": "Cahier des charges: Anjou",
      "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
-     "accessed": "2026-12-11",
+     "accessed": "2026-12-22",
      "tier": "official"
     }
    ],
-   "note": "AOC initially recognised by decree of 9 mai 1964 (cahier des charges, chapter I)"
+   "note": "The present rules go back to the decree of 9 May 1964 (rule book, chapter I)."
   },
-  "governing_body": null,
+  "governing_body": "InterLoire (Interprofession des Vins du Val de Loire)",
   "eu_protection_date": "1973-09-18",
   "status_note": "INAO categories: Vin mousseux, Vin primeur, Vin tranquille",
   "spec_version": {
@@ -106,7 +106,7 @@
    "sauvignon-blanc"
   ],
   "unresolved": [],
-  "note": "Every variety the product specification permits. The main grapes, and any accessory grapes and blending rules, are read from the official specification and shown below.",
+  "note": "Every variety the rule book permits, with its part in the wine shown below.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -132,22 +132,12 @@
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "roles": [
    {
-    "wine": "",
-    "wine_en": "all wines",
+    "wine": "blancs",
+    "wine_en": "white wines",
     "principal": [
      {
-      "name": "Chenin B (ou pineau de la"
-     },
-     {
-      "name": "Cabernet franc",
-      "id": "cabernet-franc"
-     },
-     {
-      "name": "Cabernet-sauvignon",
-      "id": "cabernet-sauvignon"
-     },
-     {
-      "name": "Chenin B (ou pineau de la"
+      "name": "Chenin",
+      "id": "chenin-blanc"
      }
     ],
     "accessory": [
@@ -158,34 +148,52 @@
      {
       "name": "Sauvignon",
       "id": "sauvignon-blanc"
+     }
+    ]
+   },
+   {
+    "wine": "rouges",
+    "wine_en": "red wines",
+    "principal": [
+     {
+      "name": "Cabernet Franc",
+      "id": "cabernet-franc"
      },
+     {
+      "name": "Cabernet Sauvignon",
+      "id": "cabernet-sauvignon"
+     }
+    ],
+    "accessory": [
      {
       "name": "Grolleau",
       "id": "grolleau-noir"
      },
      {
-      "name": "Pineau d'Aunis",
+      "name": "Pineau D'Aunis",
       "id": "pineau-d-aunis"
      }
     ]
+   },
+   {
+    "wine": "gamay",
+    "wine_en": "Anjou Gamay",
+    "principal": [
+     {
+      "name": "Gamay",
+      "id": "gamay-noir"
+     }
+    ],
+    "accessory": []
    }
   ],
-  "roles_not_in_version": [
-   "chenin-blanc",
-   "cot",
-   "gamay-noir",
-   "grolleau-gris"
-  ],
-  "roles_version": "15 novembre 2011",
-  "proportion_rules": {
-   "text": "La conformité de l'encépagement est appréciée, pour la couleur considérée, sur la totalité des parcelles de l'exploitation produisant le vin de l'appellation d'origine contrôlée. APPELLATION D'ORIGINE CONTRÔLEE, REGLES DE PROPORTION A TYPE ET COULEUR DES VINS L'EXPLOITATION AOC « Anjou » La proportion des cépages accessoires est Vins tranquilles blancs inférieure ou égale à 20 % de l'encépagement - La proportion des cépages accessoires est inférieure ou égale à 30 % de l'encépagement ; Vins tranquilles rouges - La proportion du cépage grolleau N est inférieure ou égale à 10 % de l'encépagement La proportion du cépage chardonnay B est Vins mousseux blancs inférieure ou égale à 20 % de l'encépagement",
-   "lang": "fr"
-  },
+  "roles_not_in_version": [],
+  "roles_version": "15 November 2011",
   "roles_source": {
    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5342",
-   "title": "Cahier des charges (PDO-FR-A0820, eAmbrosia attachment 5342)",
+   "title": "Cahier des charges: Anjou",
    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
-   "accessed": "2026-12-12",
+   "accessed": "2026-12-22",
    "tier": "official"
   },
   "principal_source": {
@@ -205,17 +213,30 @@
   "rules": {
    "max_yield_hl_ha": 76.0,
    "min_planting_density_vines_ha": 4000.0,
-   "irrigation": "prohibited",
-   "irrigation_rule": "prohibited",
-   "irrigation_source": {
-    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5342",
-    "title": "Cahier des charges (PDO-FR-A0820, eAmbrosia attachment 5342)",
-    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
-    "accessed": "2026-12-12",
-    "tier": "official"
-   }
+   "ageing": [
+    {
+     "term": "Red",
+     "rule": "Aged until at least 15 January after the harvest"
+    },
+    {
+     "term": "Sparkling",
+     "rule": "At least 9 months from the bottling for the second fermentation"
+    },
+    {
+     "term": "Yield",
+     "rule": "At most 65 hl per hectare for white and red, 72 for Anjou Gamay and 76 for sparkling wine"
+    }
+   ],
+   "note": "The shares of the grapes for white and red are rules for the vineyard, and the wine must follow the same shares."
   },
   "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5342",
+    "title": "Cahier des charges: Anjou",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
     "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
@@ -228,38 +249,68 @@
  },
  "official_texts": {
   "wine": {
-   "text": "Analytical characteristics The wines are still white and red wines and sparkling white and rosé wines. The still red wines have the following analytical characteristics: -The wines have a minimum natural alcoholic strength by volume of 10.5%. - Malolactic fermentation must be completed. -The wines ready to be marketed in bulk or at the packaging stage have a malic acid content of less than or equal to 0.4 grams per litre. -The content of fermentable sugars (glucose + fructose) is less than or equal to 3 grams per litre. -Gamay wines have a fermented sugar content (glucose + fructose) of 2 grams or less per litre. -The wines do not exceed, after enrichment, the total alcoholic strength by volume of 12.50 %. -The levels of volatile acidity, total acidity, total sulphur dioxide are those laid down by Community legislation. -Any consignment of unpackaged wine which may qualify for the indication ‘prime' or ‘new' has a volatile acidity of 10,2 milliequivalents per litre or less. The still white wines have the following analytical characteristics: -The wines have a minimum natural alcoholic strength by volume of 11%. ...",
-   "original": "Caractéristiques analytiques Les vins sont des vins tranquilles blancs et rouges et des vins mousseux blancs et rosés . Les vins tranquilles rouges ont les caractéristiques analytiques suivantes : -Les vins présentent un titre alcoométrique volumique naturel minimum de 10,5 %. -La fermentation malolactique est obligatoirement achevée. -Les vins prêts à être mis en marché en vrac ou au stade du conditionnement présentent une teneur en acide malique inférieure ou égale à 0,4 gramme par litre. -La teneur en sucres fermentescibles (glucose + fructose) est inférieure ou égale à 3 grammes par litre. -Les vins bénéficiant de l'indication \"gamay\" présentent une teneur en sucre fermentescilbles (glucose + fructose) inférieure ou égale à 2 grammes par litre. -Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 12,50 %. -Les teneurs en acidité volatile, en acidité totale, anhydride sulfureux total sont celles fixées par la réglementation communautaire. -Tout lot de vin non conditionné susceptible de bénéficier de la mention «primeur» ou «nouveau» présente une acidité volatile inférieure ou égale à 10,2 milliéquivalents par litre. Les vins tranquilles blancs ont les caractéristiques analytiques suivantes : -Les vins présentent un titre alcoométrique volumique naturel minimum de 11 %. …",
+   "text": "White wine is mostly dry, but it can also be off-dry or sweet. It smells of flowers, such as hawthorn, lilac and lime blossom, and of citrus, plum and pear. It is round and full, with a fresh and fine finish.\n\nRed wine has a rather strong scent of red fruit. It has some tannin, but it must stay light. It is best within three years. Reds called Anjou Gamay are fresh, lively and easy to drink young.\n\nSparkling wine is fine, fruity and light.\n\nRosé is sold under two other names: Rosé d’Anjou and Cabernet d’Anjou.",
+   "original": "Vins tranquilles La production de vins tranquilles bénéficiant de l’appellation d’origine contrôlée « Anjou » se décline en vins blancs, vins rosés et vins rouges. Le vin blanc est un vin généralement sec, mais il peut parfois présenter des sucres fermentescibles et être qualifié de « demi-sec », « moelleux » ou « doux ». Son expression aromatique est généralement intense, révélant des arômes floraux (aubépine, lilas, tilleul, verveine, camomille,…) et des notes plus fruitées (agrumes, prune, poire, fruits secs,…). Sa bouche est ronde, ample et se termine par une sensation de fraîcheur et de finesse. Les vins rosés, présentés sous les appellations d’origine contrôlées « Cabernet d’Anjou » et « Rosé d’Anjou » présentent des sucres fermentescibles et une sucrosité plus ou moins importante. Leur expression aromatique est intense, révélant en chacun les spécificités de leurs propres cépages. Néanmoins le fruit reste incontournable (pêche, fraise, agrumes, …). En bouche, ils présentent un savant équilibre entre la fraîcheur et la rondeur. Leur persistance aromatique est intense, notamment pour les vins rosés présentés sous l’appellation d’origine contrôlée « Cabernet d’Anjou ». Les vins rouges présentent une belle structure tannique. Leur expression aromatique est assez intense, évoquant principalement des notes de fruits rouges. La structure est présente mais la légèreté doit rester dominante. Ce sont des vins friands à déguster dans les trois années suivant la récolte. Les vins rouges bénéficiant de l’indication « gamay » sont frais, vifs et gouleyants. Ils développent des arômes caractéristiques, le plus souvent fruités. Ils sont à apprécier généralement dans leur jeunesse. Vins mousseux Les vins mousseux se caractérisent par la finesse, présente non seulement dans le dégagement gazeux, mais aussi dans l'expression aromatique et la structure en bouche.",
    "lang": "fr",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
-     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-     "title": "eAmbrosia single document PDO-FR-A0820",
-     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
-     "accessed": "2026-12-12",
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5342",
+     "title": "Cahier des charges: Anjou",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-22",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0820_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+     "note": "Translated for this atlas from the official French text; the original is shown alongside."
     }
    ]
   },
   "link": {
-   "text": "Detailed information on the geographical area: a) -Description of the natural factors contributing to the link. The geographical area covers two large geological complexes where the vineyard mainly occupies the slopes of the rivers and some plateaus. To the west, the Precambrian and Paleozoic base is attached to the Armenian Massif. To the east, the mesozoic and cenozoic substrate of the Parisian Basin covers the ancient base. This geological characteristic differentiates the western part of the geographical area marked by the presence of schists, especially slate trees, and locally called \"Black Anjou\", from the eastern part of the geographical area marked by the presence of tuft chalk (Saumur) and locally called \"White Anjou\". Historically associated with the former province of Anjou, the geographical area covers mainly the southern half of the department of Maine-et-Loire (129 communes), as well as the northern fringes of the departments of Deux-Sèvres (15 communes) and Vienna (9 communes). Some islets remain in the north of the department of Maine-et-Loire, testimonies of an era during which the vine was implanted throughout the department. The parcels delimited for the collection of grapes have soils from the different geological formations. Although very different, these soils are generally poor and have a moderate water reserve. They also exhibit good thermal behaviour. The geographical area enjoys a temperate oceanic climate, with fairly small temperature differences taking into account, on the one hand, the relative proximity of the Atlantic Ocean, on the other hand, the role of the Loire and its tributaries as a thermal regulator and, finally, the location of the vineyard in hillside conditions. Do we not speak of \"angelvin sweetness\", an expression that finds its reality especially during winter, long spring and autumn, while the strong heats are frequent in summer. The reliefs of north-west/south-east orientation play a protective role vis-à-vis the westerly winds often charged with moisture. The geographical area is thus poorly watered, benefiting from a Foehn effect, protected from ocean moisture from the higher reliefs of the Choletais and Magnesia. ...",
-   "original": "Informations détaillées sur la zone géographique: a) -Description des facteurs naturels contribuant au lien. La zone géographique s’étend sur deux grands ensembles géologiques où le vignoble occupe principalement les versants des rivières et quelques plateaux. A l'ouest, le socle précambrien et paléozoïque est rattaché au Massif Armoricain. A l'est, le substratum mésozoïque et cénozoïque du Bassin Parisien vient recouvrir le socle ancien. Cette particularité géologique différencie la partie occidentale de la zone géographique marquée par la présence des schistes, notamment ardoisiers, et baptisée localement « Anjou noir », de la partie orientale de la zone géographique marquée par la présence de la craie tuffeau (Saumur) et baptisée localement « Anjou blanc ». Associée historiquement à l’ancienne province de l’Anjou, la zone géographique s'étend essentiellement sur la moitié méridionale du département de Maine-et-Loire (129 communes), ainsi que sur les franges nord des départements des Deux-Sèvres (15 communes) et de la Vienne (9 communes). Quelques îlots subsistent dans le nord du département de Maine-et-Loire, témoignages d'une époque au cours de laquelle la vigne était implantée sur l'ensemble du département. Les parcelles délimitées pour la récolte des raisins présentent des sols issus des différentes formations géologiques. Bien que très différents, ces sols sont généralement pauvres et ont une réserve hydrique modérée. Ils présentent aussi un bon comportement thermique. La zone géographique bénéficie d’un climat océanique tempéré, avec des écarts de température assez faibles compte tenu, d’une part de la relative proximité de l'océan Atlantique, d’autre part du rôle de régulateur thermique que jouent la Loire et ses affluents et enfin de l’implantation du vignoble en situation de coteaux. Ne parle-t-on pas de « douceur angevine », expression qui trouve plus particulièrement sa réalité au cours de l’hiver, du long printemps et de l’automne, alors que les fortes chaleurs sont fréquentes en été. Les reliefs d’orientation nord-ouest/sud-est jouent un rôle protecteur vis-à-vis des vents d'ouest souvent chargés d'humidité. La zone géographique est ainsi faiblement arrosée, bénéficiant d'un effet de Foehn, à l'abri de l'humidité océanique du aux reliefs plus élevés du Choletais et des Mauges. …",
+   "text": "Anjou lies mostly in the south of the département of Maine-et-Loire, on the slopes above the Loire and its side rivers.\n\nTwo kinds of rock meet here. In the west lies old, dark schist and slate: people call it “black Anjou”. In the east lies soft, pale chalk, called tuffeau: “white Anjou”.\n\nThe Atlantic keeps the weather mild. People speak of the “sweetness of Anjou”. Hills in the west stop much of the rain. Late autumn sun on the slopes lets Chenin ripen fully.",
+   "original": ". La zone géographique s’étend sur deux grands ensembles géologiques où le vignoble occupe principalement les versants des rivières et quelques plateaux. A l'ouest, le socle précambrien et paléozoïque est rattaché au Massif Armoricain. A l'est, le substratum mésozoïque et cénozoïque du Bassin Parisien vient recouvrir le socle ancien. Cette particularité géologique différencie la partie occidentale de la zone géographique marquée par la présence des schistes, notamment ardoisiers, et baptisée localement « Anjou noir », de la partie orientale de la zone géographique marquée par la présence de la craie tuffeau (Saumur) et baptisée localement « Anjou blanc ». Associée historiquement à l’ancienne province de l’Anjou, la zone géographique s'étend essentiellement sur la moitié méridionale du département de Maine-et-Loire (129 communes), ainsi que sur les franges nord des départements des Deux-Sèvres (15 communes) et de la Vienne (9 communes). Quelques îlots subsistent dans le nord du département de Maine-et-Loire, témoignages d'une époque au cours de laquelle la vigne était implantée sur l'ensemble du département. Les parcelles délimitées pour la récolte des raisins présentent des sols issus des différentes formations géologiques. Bien que très différents, ces sols sont généralement pauvres et ont une réserve hydrique modérée. Ils présentent aussi un bon comportement thermique. La zone géographique bénéficie d’un climat océanique tempéré, avec des écarts de température assez faibles compte tenu, d’une part de la relative proximité de l'océan Atlantique, d’autre part du rôle de régulateur thermique que jouent la Loire et ses affluents et enfin de l’implantation du vignoble en situation de coteaux. […]",
    "lang": "fr",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
-     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-     "title": "eAmbrosia single document PDO-FR-A0820",
-     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
-     "accessed": "2026-12-12",
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5342",
+     "title": "Cahier des charges: Anjou",
+     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-22",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PDO-FR-A0820_sd0.txt. Machine translation (Argos Translate, offline) of the official French text; the original is shown alongside."
+     "note": "Translated for this atlas from the official French text; the original is shown alongside."
     }
    ]
   }
+ },
+ "gaps": {
+  "items": [],
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "Vines have grown in Anjou since Roman times. The wine became famous in the 12th century, when King Henry II ruled over both Anjou and England. From the 16th century, Dutch traders bought it for their country and their colonies. War and taxes ruined the trade, and then the vine pest phylloxera came. White wine from Chenin had made the name of Anjou. After the pest, growers planted Cabernet Franc, and the rosés Cabernet d’Anjou and Rosé d’Anjou became well known.",
+  "key_dates": [
+   {
+    "year": 1881,
+    "event": "The vineyard covers 45,000 hectares"
+   },
+   {
+    "year": 1893,
+    "event": "After phylloxera, 10,000 hectares are left"
+   },
+   {
+    "year": 1964,
+    "event": "Decree on the name Anjou (9 May)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5342",
+    "title": "Cahier des charges: Anjou",
+    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }
