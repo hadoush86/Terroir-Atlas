@@ -8,12 +8,12 @@
  "say": [
   {
    "text": "Paso Robles",
-   "na": "Not available: Wiktionary has no pronunciation for Paso Robles, and the wine alliance gives none.",
+   "easy": "PASS-oh ROW-buhlz",
    "src": [
     {
-     "url": "https://en.wiktionary.org/wiki/Paso_Robles",
-     "title": "“Paso_Robles”, pronunciation",
-     "publisher": "Wiktionary (CC BY-SA 4.0)",
+     "url": "https://paso.guides.winefolly.com/",
+     "title": "Paso Robles wine guide",
+     "publisher": "Wine Folly with Paso Robles wineries",
      "accessed": "2026-12-22",
      "tier": "reliable"
     }
@@ -112,13 +112,70 @@
   ]
  },
  "decant": {
-  "na": "Not available: no checked source gives decanting advice for Paso Robles wines."
+  "text": "General guide by grape, not a rule of the region. Zinfandel about 30 minutes; Cabernet Sauvignon and Syrah about an hour in a decanter.",
+  "general": true,
+  "src": [
+   {
+    "url": "https://winefolly.com/grapes/zinfandel/",
+    "title": "Zinfandel: how to serve",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-22",
+    "tier": "reliable"
+   },
+   {
+    "url": "https://winefolly.com/grapes/cabernet-sauvignon/",
+    "title": "Cabernet Sauvignon: how to serve",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-22",
+    "tier": "reliable"
+   },
+   {
+    "url": "https://winefolly.com/grapes/syrah/",
+    "title": "Syrah: how to serve",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-22",
+    "tier": "reliable"
+   }
+  ]
  },
  "age": {
-  "na": "Not available: no checked source says how long wines from Paso Robles keep."
+  "text": "General guide by grape, not a rule of the region. Good bottles can keep: Zinfandel 5–10 years; Cabernet Sauvignon and Syrah 10 or more years.",
+  "general": true,
+  "src": [
+   {
+    "url": "https://winefolly.com/grapes/zinfandel/",
+    "title": "Zinfandel: how to serve",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-22",
+    "tier": "reliable"
+   },
+   {
+    "url": "https://winefolly.com/grapes/cabernet-sauvignon/",
+    "title": "Cabernet Sauvignon: how to serve",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-22",
+    "tier": "reliable"
+   },
+   {
+    "url": "https://winefolly.com/grapes/syrah/",
+    "title": "Syrah: how to serve",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-22",
+    "tier": "reliable"
+   }
+  ]
  },
  "food": {
-  "na": "Not available: the Paso Robles wine alliance’s pages that were checked name no dishes."
+  "text": "Steak: ribeye with Cabernet Sauvignon, lean fillet with Pinot Noir, smoky grilled beef (tri-tip) with Zinfandel.",
+  "src": [
+   {
+    "url": "https://pasowine.com/what-wines-go-well-with-steak/",
+    "title": "What wines go well with steak",
+    "publisher": "Paso Robles Wine Country Alliance",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  },
  "try": [
   {
@@ -137,5 +194,8 @@
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Paso Robles estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "foods": [
+  "meat"
+ ]
 }

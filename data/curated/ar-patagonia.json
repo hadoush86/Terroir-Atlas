@@ -136,13 +136,70 @@
   ]
  },
  "decant": {
-  "na": "Not available: no checked source gives decanting advice for Patagonia."
+  "text": "General guide by grape, not a rule of the region. Malbec, Merlot and Pinot Noir about 30 minutes in a decanter.",
+  "general": true,
+  "src": [
+   {
+    "url": "https://winefolly.com/grapes/malbec/",
+    "title": "Malbec: how to serve",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-22",
+    "tier": "reliable"
+   },
+   {
+    "url": "https://winefolly.com/grapes/merlot/",
+    "title": "Merlot: how to serve",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-22",
+    "tier": "reliable"
+   },
+   {
+    "url": "https://winefolly.com/grapes/pinot-noir/",
+    "title": "Pinot Noir: how to serve",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-22",
+    "tier": "reliable"
+   }
+  ]
  },
  "age": {
-  "na": "Not available: no checked source says how long wines from Patagonia keep."
+  "text": "General guide by grape, not a rule of the region. Good bottles can keep: Malbec 5–10 years; Merlot and Pinot Noir 10 or more years.",
+  "general": true,
+  "src": [
+   {
+    "url": "https://winefolly.com/grapes/malbec/",
+    "title": "Malbec: how to serve",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-22",
+    "tier": "reliable"
+   },
+   {
+    "url": "https://winefolly.com/grapes/merlot/",
+    "title": "Merlot: how to serve",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-22",
+    "tier": "reliable"
+   },
+   {
+    "url": "https://winefolly.com/grapes/pinot-noir/",
+    "title": "Pinot Noir: how to serve",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-22",
+    "tier": "reliable"
+   }
+  ]
  },
  "food": {
-  "na": "Not available: the checked pages name no dishes for the wines of Patagonia."
+  "text": "Pinot Noir: Patagonian trout, smoked cheese, salmon or venison, and pasta with a light sauce or mushrooms. This is the advice of a Patagonian winemaker.",
+  "src": [
+   {
+    "url": "https://www.iprofesional.com/vinos/200642-el-abc-del-pinot-noir-10-claves-para-conocer-mejor-las-cualidades-de-esta-variedad",
+    "title": "The ABC of Pinot Noir, with Marcelo Miras, winemaker at Bodega del Fin del Mundo (in Spanish)",
+    "publisher": "iProfesional",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   }
+  ]
  },
  "try": [
   {
@@ -161,5 +218,11 @@
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Patagonia estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "foods": [
+  "seafood",
+  "pasta",
+  "cheese",
+  "meat"
+ ]
 }

@@ -117,7 +117,16 @@
   ]
  },
  "food": {
-  "na": "Not available: neither the INPI technical sheet/specification nor accessible Brazilian wine-body sites publish food pairings for D.O. Vale dos Vinhedos (APROVALE valedosvinhedos.com.br and Embrapa Uva e Vinho timed out when checked 2026-12-18)."
+  "text": "Casa Valduga Terroir Merlot: red meat, mature cheese, and pasta with a spicy sauce, says the producer.",
+  "src": [
+   {
+    "url": "https://www.casavalduga.com.br/wp-content/uploads/2026/05/TERROIR-%E2%80%94-TERROIR-%C2%B7-MERLOT-Casa-Valduga-1.pdf",
+    "title": "Terroir Merlot, data sheet (in Portuguese)",
+    "publisher": "Casa Valduga (producer, Vale dos Vinhedos)",
+    "accessed": "2026-12-22",
+    "tier": "reliable"
+   }
+  ]
  },
  "try": [
   {
@@ -128,5 +137,22 @@
  "producers": {
   "tiers": [],
   "note": "Not available: the INPI specification names the managing association (APROVALE) rather than individual wineries, and APROVALE’s website (valedosvinhedos.com.br) timed out when checked on 2026-12-18."
- }
+ },
+ "decant": {
+  "text": "Casa Valduga Terroir Merlot: 15 to 30 minutes in a decanter, says the producer.",
+  "src": [
+   {
+    "url": "https://www.casavalduga.com.br/wp-content/uploads/2026/05/TERROIR-%E2%80%94-TERROIR-%C2%B7-MERLOT-Casa-Valduga-1.pdf",
+    "title": "Terroir Merlot, data sheet (in Portuguese)",
+    "publisher": "Casa Valduga (producer, Vale dos Vinhedos)",
+    "accessed": "2026-12-22",
+    "tier": "reliable"
+   }
+  ]
+ },
+ "foods": [
+  "meat",
+  "pasta",
+  "cheese"
+ ]
 }

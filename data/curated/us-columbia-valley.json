@@ -122,13 +122,70 @@
   ]
  },
  "decant": {
-  "na": "Not available: no checked source gives decanting advice for Columbia Valley wines."
+  "text": "General guide by grape, not a rule of the region. Merlot about 30 minutes; Cabernet Sauvignon about an hour in a decanter. Riesling: no decanting needed.",
+  "general": true,
+  "src": [
+   {
+    "url": "https://winefolly.com/grapes/merlot/",
+    "title": "Merlot: how to serve",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-22",
+    "tier": "reliable"
+   },
+   {
+    "url": "https://winefolly.com/grapes/cabernet-sauvignon/",
+    "title": "Cabernet Sauvignon: how to serve",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-22",
+    "tier": "reliable"
+   },
+   {
+    "url": "https://winefolly.com/grapes/riesling/",
+    "title": "Riesling: how to serve",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-22",
+    "tier": "reliable"
+   }
+  ]
  },
  "age": {
-  "na": "Not available: no checked source says how long wines from Columbia Valley keep."
+  "text": "General guide by grape, not a rule of the region. Good bottles can keep: Cabernet Sauvignon, Merlot and Riesling 10 or more years.",
+  "general": true,
+  "src": [
+   {
+    "url": "https://winefolly.com/grapes/cabernet-sauvignon/",
+    "title": "Cabernet Sauvignon: how to serve",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-22",
+    "tier": "reliable"
+   },
+   {
+    "url": "https://winefolly.com/grapes/merlot/",
+    "title": "Merlot: how to serve",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-22",
+    "tier": "reliable"
+   },
+   {
+    "url": "https://winefolly.com/grapes/riesling/",
+    "title": "Riesling: how to serve",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-22",
+    "tier": "reliable"
+   }
+  ]
  },
  "food": {
-  "na": "Not available: the Washington State Wine Commission’s pages that were checked name no dishes for this area."
+  "text": "One Riesling, from Chateau Ste. Michelle: Dover sole, grilled salmon, prawn tempura, roast chicken or spicy pasta.",
+  "src": [
+   {
+    "url": "https://www.nataliemaclean.com/wine-reviews/chateau-ste-michelle-riesling-2014/248399",
+    "title": "Chateau Ste. Michelle Riesling 2014, Columbia Valley",
+    "publisher": "Natalie MacLean (wine writer)",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   }
+  ]
  },
  "try": [
   {
@@ -147,5 +204,10 @@
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Columbia Valley estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "foods": [
+  "seafood",
+  "poultry",
+  "pasta"
+ ]
 }

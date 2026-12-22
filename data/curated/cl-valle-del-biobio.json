@@ -8,12 +8,13 @@
  "say": [
   {
    "text": "Biobío",
-   "na": "The checked pages show no pronunciation for this name.",
+   "ipa": "[ˌbi.oˈβi.o] (Spanish)",
+   "easy": "bee-oh-BEE-oh",
    "src": [
     {
-     "url": "https://en.wiktionary.org/wiki/Biob%C3%ADo",
-     "title": "“Biobío”, pronunciation",
-     "publisher": "Wiktionary (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Biob%C3%ADo_Region",
+     "title": "Biobío Region (pronunciation)",
+     "publisher": "Wikipedia (CC BY-SA 4.0)",
      "accessed": "2026-12-22",
      "tier": "reliable"
     }
@@ -128,10 +129,58 @@
   ]
  },
  "decant": {
-  "na": "Not available: no checked source gives decanting advice for Bío Bío."
+  "text": "General guide by grape, not a rule of the region. Pinot Noir and País about 30 minutes in a decanter. Chardonnay: no decanting needed.",
+  "general": true,
+  "src": [
+   {
+    "url": "https://winefolly.com/grapes/pinot-noir/",
+    "title": "Pinot Noir: how to serve",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-22",
+    "tier": "reliable"
+   },
+   {
+    "url": "https://winefolly.com/grapes/pais/",
+    "title": "País: how to serve",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-22",
+    "tier": "reliable"
+   },
+   {
+    "url": "https://winefolly.com/grapes/chardonnay/",
+    "title": "Chardonnay: how to serve",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-22",
+    "tier": "reliable"
+   }
+  ]
  },
  "age": {
-  "na": "Not available: no checked source says how long wines from Bío Bío keep."
+  "text": "General guide by grape, not a rule of the region. Good bottles can keep: País 1–3 years; Chardonnay 5–10 years; Pinot Noir 10 or more years.",
+  "general": true,
+  "src": [
+   {
+    "url": "https://winefolly.com/grapes/pais/",
+    "title": "País: how to serve",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-22",
+    "tier": "reliable"
+   },
+   {
+    "url": "https://winefolly.com/grapes/chardonnay/",
+    "title": "Chardonnay: how to serve",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-22",
+    "tier": "reliable"
+   },
+   {
+    "url": "https://winefolly.com/grapes/pinot-noir/",
+    "title": "Pinot Noir: how to serve",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-22",
+    "tier": "reliable"
+   }
+  ]
  },
  "food": {
   "text": "Pinot Noir: oily fish such as tuna, or white meat. Riesling: food with a bit of spice.",

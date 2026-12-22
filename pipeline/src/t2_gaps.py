@@ -130,6 +130,9 @@ FILL |= {
     'gb-sussex': {'glass': T('Sparkling: a Champagne flute or a white wine glass, says Bolney Wine Estate in Sussex.', BOLN)},
     'gb-kent': {'glass': G('General guide for English sparkling wine: a tulip glass, not a narrow flute.', HAMB)},
 }
+# two rows were missing without a word; now the page says why
+_NOKEEP = lambda name: {'na': f'Not available: no checked source gives one keeping time for all the wines of {name}.'}
+FILL |= {'fr-bourgogne': {'age': _NOKEEP('Bourgogne')}, 'fr-cotes-du-rhone': {'age': _NOKEEP('Côtes du Rhône')}}
 
 # ---------------------------------------------------------------- Spain, Portugal, Italy
 WFW = lambda slug, name: S(f'https://winefolly.com/wines/{slug}/', f'{name}: how to serve', 'Wine Folly', 'reliable')
@@ -235,4 +238,79 @@ FILL |= {
     'au-margaret-river': {'decant': T('Young Cabernet Sauvignon gains from air in a decanter. Decant wines of 10 years and older to leave the deposit behind, says Vasse Felix.', S('https://www.vassefelix.com.au/decanting-cabernet', 'Decanting Cabernet', 'Vasse Felix (producer, Margaret River)', 'reliable'))},
     'nz-central-otago': {'decant': dec('pinot-noir')},
     'nz-marlborough': {'decant': dec('sauvignon-blanc'), 'age': age('sauvignon-blanc')},
+}
+
+# ---------------------------------------------------------------- The Americas and South Africa
+SALEN = S('https://www.bodegasalentein.com/en/bodega/vino/11/malbec.html', 'Salentein Malbec', 'Bodegas Salentein (producer, Valle de Uco)', 'reliable')
+PROF = S('https://www.iprofesional.com/vinos/200642-el-abc-del-pinot-noir-10-claves-para-conocer-mejor-las-cualidades-de-esta-variedad', 'The ABC of Pinot Noir, with Marcelo Miras, winemaker at Bodega del Fin del Mundo (in Spanish)', 'iProfesional', 'secondary')
+FILL |= {
+    'ar-la-rioja-argentina': {'decant': dec('malbec', 'cabernet-sauvignon', 'torrontes'), 'age': age('torrontes', 'malbec', 'cabernet-sauvignon')},
+    'ar-mendoza': {'age': age('malbec')},
+    'ar-patagonia': {'decant': dec('malbec', 'merlot', 'pinot-noir'), 'age': age('malbec', 'merlot', 'pinot-noir'),
+                     'food': T('Pinot Noir: Patagonian trout, smoked cheese, salmon or venison, and pasta with a light sauce or mushrooms. This is the advice of a Patagonian winemaker.', PROF), 'foods': ['seafood', 'pasta', 'cheese', 'meat']},
+    'ar-salta': {'decant': dec('malbec', 'cabernet-sauvignon', 'torrontes'), 'age': age('torrontes', 'malbec', 'cabernet-sauvignon')},
+    'ar-san-juan': {'decant': dec('malbec', 'bonarda', 'syrah'), 'age': age('malbec', 'bonarda', 'syrah')},
+    'ar-valle-de-uco': {'decant': T('Salentein Malbec: 30 to 60 minutes in a decanter, says the producer.', SALEN), 'age': T('Salentein Malbec: 10 years, says the producer.', SALEN),
+                        'food': T('Salentein Malbec: well-seasoned red meat, says the producer.', SALEN), 'foods': ['meat']},
+    'cl-valle-de-casablanca': {'decant': dec('pinot-noir', 'sauvignon-blanc', 'chardonnay'), 'age': age('sauvignon-blanc', 'chardonnay')},
+    'cl-valle-de-colchagua': {'decant': dec('carmenere', 'merlot', 'cabernet-sauvignon')},
+    'cl-valle-del-biobio': {'decant': dec('pinot-noir', 'pais', 'chardonnay'), 'age': age('pais', 'chardonnay', 'pinot-noir'),
+                            'say': {'Biobío': {'ipa': '[ˌbi.oˈβi.o] (Spanish)', 'easy': 'bee-oh-BEE-oh', 'src': [WP('Biobío_Region', 'Biobío Region')]}}},
+    'cl-valle-del-elqui': {'decant': dec('syrah', 'sauvignon-blanc', 'chardonnay'), 'age': age('sauvignon-blanc', 'chardonnay', 'syrah')},
+    'cl-valle-del-itata': {'decant': dec('pais', 'cinsault'), 'age': age('pais', 'cinsault')},
+    'cl-valle-del-limari': {'decant': dec('syrah', 'pinot-noir', 'chardonnay')},
+    'cl-valle-del-maipo': {'decant': dec('cabernet-sauvignon', 'merlot', 'carmenere'), 'age': age('cabernet-sauvignon', 'merlot', 'carmenere')},
+}
+
+VALD = S('https://www.casavalduga.com.br/wp-content/uploads/2026/05/TERROIR-%E2%80%94-TERROIR-%C2%B7-MERLOT-Casa-Valduga-1.pdf', 'Terroir Merlot, data sheet (in Portuguese)', 'Casa Valduga (producer, Vale dos Vinhedos)', 'reliable')
+FILL |= {
+    'br-campanha-gaucha': {'decant': dec('tannat', 'cabernet-sauvignon', 'chardonnay'),
+                           'food': T('Cabernet Sauvignon: barbecue (churrasco). A wine columnist picks a bottle from Campanha Gaúcha for it.', S('https://www.agazeta.com.br/colunas/nadia-alcalde/quer-beber-vinho-no-churrasco-veja-5-opcoes-para-acertar-na-escolha-0222', 'Wine with churrasco: five choices (in Portuguese)', 'A Gazeta', 'secondary')), 'foods': ['meat']},
+    'br-serra-gaucha': {'decant': dec('merlot', 'pinot-noir', 'chardonnay'),
+                        'food': T('Merlot: barbecue (churrasco) with salty, juicy meat. Both the grape and the dish are specialities of this state, says a newspaper from Porto Alegre.', S('https://www.jornaldocomercio.com/_conteudo/2017/05/especiais/gastronomia_e_vinhos_2017/561058-equilibrio-e-a-chave-para-combinar-vinhos-e-pratos.html', 'Balance is the key to pairing wine and food (in Portuguese)', 'Jornal do Comércio, Porto Alegre', 'secondary')), 'foods': ['meat']},
+    'br-vale-dos-vinhedos': {'decant': T('Casa Valduga Terroir Merlot: 15 to 30 minutes in a decanter, says the producer.', VALD),
+                             'food': T('Casa Valduga Terroir Merlot: red meat, mature cheese, and pasta with a spicy sauce, says the producer.', VALD), 'foods': ['meat', 'pasta', 'cheese']},
+}
+
+FILL |= {
+    'ca-annapolis-valley': {'temp': SPARK_MIX_TEMP, 'glass': MIX_GLASS, 'decant': dec('pinot-noir', 'chardonnay')},
+    'ca-fraser-valley': {'temp': MIX_TEMP, 'glass': MIX_GLASS, 'decant': dec('pinot-noir')},
+    'ca-lake-erie-north-shore': {'temp': MIX_TEMP, 'glass': MIX_GLASS, 'decant': dec('cabernet-franc', 'cabernet-sauvignon', 'riesling'), 'age': age('cabernet-franc', 'cabernet-sauvignon', 'riesling')},
+    'ca-niagara-peninsula': {'temp': MIX_TEMP, 'glass': MIX_GLASS, 'decant': dec('cabernet-franc', 'chardonnay', 'riesling'), 'age': age('chardonnay', 'cabernet-franc', 'riesling')},
+    'ca-okanagan-valley': {'decant': dec('merlot', 'pinot-noir'), 'age': age('merlot', 'pinot-noir')},
+    'ca-prince-edward-county': {'temp': SPARK_MIX_TEMP, 'glass': MIX_GLASS, 'decant': dec('pinot-noir', 'chardonnay'), 'age': age('chardonnay', 'pinot-noir')},
+    'ca-vancouver-island': {'temp': SPARK_MIX_TEMP, 'glass': MIX_GLASS, 'decant': dec('pinot-noir')},
+}
+
+_g = lambda host, path, title, pub: S(f'https://{host}.guides.winefolly.com/wineries/{path}/', title, pub + ' (producer), via Wine Folly guide', 'reliable')
+MEIER = _g('texashillcountry', 'meierstone-vineyards/wines/reserve-tempranillo', 'Meierstone Reserve Tempranillo 2021', 'Meierstone Vineyards')
+WCHRIS = _g('texashillcountry', 'william-chris-vineyards/wines/tempranillo-parr-vineyard', 'Tempranillo, Parr Vineyard 2018', 'William Chris Vineyards')
+FIRES = _g('texashillcountry', 'twelve-fires-winery/wines/tempranillo-12-fires-winery-vineyard', '12 Fires Tempranillo 2022', '12 Fires Winery')
+SMOKY = _g('wallawalla', 'smoky-rose-cellars/wines/syrah', 'Smoky Rose Syrah 2019', 'Smoky Rose Cellars')
+ADEN = _g('wallawalla', 'castillo-de-feliciana-winery/wines/adentro-cabernet-sauvignon', 'Adentro Cabernet Sauvignon 2013', 'Castillo de Feliciana')
+PASO_G = S('https://paso.guides.winefolly.com/', 'Paso Robles wine guide', 'Wine Folly with Paso Robles wineries', 'reliable')
+PASO_S = S('https://pasowine.com/what-wines-go-well-with-steak/', 'What wines go well with steak', 'Paso Robles Wine Country Alliance')
+STFR = S('https://www.stfranciswinery.com/wine-food/perfect-pairings-elevating-your-culinary-experience-with-st-francis-winery-and-vineyards-wines/', 'Perfect wine pairings', 'St. Francis Winery (producer, Sonoma Valley)', 'reliable')
+NATM = lambda path, title: S(f'https://www.nataliemaclean.com/wine-reviews/{path}', title, 'Natalie MacLean (wine writer)', 'secondary')
+FILL |= {
+    'us-columbia-valley': {'decant': dec('merlot', 'cabernet-sauvignon', 'riesling'), 'age': age('cabernet-sauvignon', 'merlot', 'riesling'),
+                           'food': T('One Riesling, from Chateau Ste. Michelle: Dover sole, grilled salmon, prawn tempura, roast chicken or spicy pasta.', NATM('chateau-ste-michelle-riesling-2014/248399', 'Chateau Ste. Michelle Riesling 2014, Columbia Valley')), 'foods': ['seafood', 'poultry', 'pasta']},
+    'us-finger-lakes': {'decant': dec('cabernet-franc', 'riesling', 'chardonnay'), 'age': age('riesling', 'chardonnay', 'cabernet-franc')},
+    'us-long-island': {'decant': dec('merlot', 'cabernet-franc', 'chardonnay'), 'age': age('merlot', 'chardonnay', 'cabernet-franc')},
+    'us-monticello': {'decant': dec('cabernet-franc'), 'age': age('cabernet-franc')},
+    'us-paso-robles': {'decant': dec('zinfandel', 'cabernet-sauvignon', 'syrah'), 'age': age('zinfandel', 'cabernet-sauvignon', 'syrah'),
+                       'food': T('Steak: ribeye with Cabernet Sauvignon, lean fillet with Pinot Noir, smoky grilled beef (tri-tip) with Zinfandel.', PASO_S), 'foods': ['meat'],
+                       'say': {'Paso Robles': {'easy': 'PASS-oh ROW-buhlz', 'src': [PASO_G]}}},
+    'us-sonoma-valley': {'decant': dec('pinot-noir', 'cabernet-sauvignon', 'chardonnay'),
+                         'food': T('Wines of St. Francis Winery: Merlot with mushroom risotto, Chardonnay with lobster risotto, Cabernet Sauvignon with grilled steak.', STFR), 'foods': ['meat', 'seafood', 'veg'],
+                         'say': {'Sonoma': {'ipa': '/səˈnoʊmə/ (English)', 'easy': 'suh-NOH-muh', 'src': [WP('Sonoma_County,_California', 'Sonoma County, California')]}}},
+    'us-texas-hill-country': {'decant': T('Meierstone Reserve Tempranillo: at least an hour in a decanter, says the producer.', MEIER),
+                              'age': T('One Tempranillo, from William Chris: drink the 2018 by 2032, says the producer.', WCHRIS),
+                              'food': T('Tempranillo from 12 Fires: brisket (slow-cooked beef) and deer sausage from the grill, says the producer.', FIRES), 'foods': ['meat', 'pork']},
+    'us-walla-walla-valley': {'decant': T('Smoky Rose Syrah: an hour in a decanter while it is young, says the producer.', SMOKY),
+                              'age': T('Two producers give advice. Smoky Rose Syrah 2019: until 2034. Castillo de Feliciana Cabernet Sauvignon: ten years or longer.', SMOKY, ADEN)},
+    'us-willamette-valley': {'decant': dec('pinot-noir', 'chardonnay')},
+    'za-stellenbosch': {'age': age('cabernet-sauvignon', 'merlot')},
+    'za-swartland': {'decant': dec('syrah', 'cabernet-sauvignon', 'chenin-blanc', names={'syrah': 'Shiraz'}),
+                     'food': T('Two Chenin Blancs from Swartland: grilled prawns, roast or grilled chicken, pork chops, creamy pasta or a cheese plate.', NATM('kasteelberg-chenin-blanc-2025/355180', 'Kasteelberg Chenin Blanc 2025'), NATM('ken-forrester-swartland-terre-noir-chenin-blanc-2022/348876', 'Ken Forrester Swartland Terre Noir Chenin Blanc 2022')), 'foods': ['seafood', 'poultry', 'pork', 'pasta', 'cheese']},
 }

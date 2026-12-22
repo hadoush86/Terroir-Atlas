@@ -135,7 +135,31 @@
   ]
  },
  "decant": {
-  "na": "Not available: no checked source gives decanting advice for Serra Gaúcha."
+  "text": "General guide by grape, not a rule of the region. Merlot and Pinot Noir about 30 minutes in a decanter. Chardonnay: no decanting needed.",
+  "general": true,
+  "src": [
+   {
+    "url": "https://winefolly.com/grapes/merlot/",
+    "title": "Merlot: how to serve",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-22",
+    "tier": "reliable"
+   },
+   {
+    "url": "https://winefolly.com/grapes/pinot-noir/",
+    "title": "Pinot Noir: how to serve",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-22",
+    "tier": "reliable"
+   },
+   {
+    "url": "https://winefolly.com/grapes/chardonnay/",
+    "title": "Chardonnay: how to serve",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-22",
+    "tier": "reliable"
+   }
+  ]
  },
  "age": {
   "text": "Drink most sparkling wines young. In Vale dos Vinhedos they are best within three years.",
@@ -150,7 +174,16 @@
   ]
  },
  "food": {
-  "na": "Not available: the checked pages name no dishes for the wines of Serra Gaúcha."
+  "text": "Merlot: barbecue (churrasco) with salty, juicy meat. Both the grape and the dish are specialities of this state, says a newspaper from Porto Alegre.",
+  "src": [
+   {
+    "url": "https://www.jornaldocomercio.com/_conteudo/2017/05/especiais/gastronomia_e_vinhos_2017/561058-equilibrio-e-a-chave-para-combinar-vinhos-e-pratos.html",
+    "title": "Balance is the key to pairing wine and food (in Portuguese)",
+    "publisher": "Jornal do Comércio, Porto Alegre",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   }
+  ]
  },
  "try": [
   {
@@ -165,5 +198,8 @@
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Serra Gaúcha estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "foods": [
+  "meat"
+ ]
 }

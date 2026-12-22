@@ -8,12 +8,13 @@
  "say": [
   {
    "text": "Sonoma",
-   "na": "Not available: Wiktionary has no pronunciation for Sonoma, and the wine bodies give none.",
+   "ipa": "/səˈnoʊmə/ (English)",
+   "easy": "suh-NOH-muh",
    "src": [
     {
-     "url": "https://en.wiktionary.org/wiki/Sonoma",
-     "title": "“Sonoma”, pronunciation",
-     "publisher": "Wiktionary (CC BY-SA 4.0)",
+     "url": "https://en.wikipedia.org/wiki/Sonoma_County%2C_California",
+     "title": "Sonoma County, California (pronunciation)",
+     "publisher": "Wikipedia (CC BY-SA 4.0)",
      "accessed": "2026-12-22",
      "tier": "reliable"
     }
@@ -121,7 +122,31 @@
   ]
  },
  "decant": {
-  "na": "Not available: no checked source gives decanting advice for Sonoma Valley wines."
+  "text": "General guide by grape, not a rule of the region. Pinot Noir about 30 minutes; Cabernet Sauvignon about an hour in a decanter. Chardonnay: no decanting needed.",
+  "general": true,
+  "src": [
+   {
+    "url": "https://winefolly.com/grapes/pinot-noir/",
+    "title": "Pinot Noir: how to serve",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-22",
+    "tier": "reliable"
+   },
+   {
+    "url": "https://winefolly.com/grapes/cabernet-sauvignon/",
+    "title": "Cabernet Sauvignon: how to serve",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-22",
+    "tier": "reliable"
+   },
+   {
+    "url": "https://winefolly.com/grapes/chardonnay/",
+    "title": "Chardonnay: how to serve",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-22",
+    "tier": "reliable"
+   }
+  ]
  },
  "age": {
   "text": "Cabernet Sauvignon is often best after a few years. The checked sources give no figure for the other wines.",
@@ -136,7 +161,16 @@
   ]
  },
  "food": {
-  "na": "Not available: the Sonoma wine bodies’ pages that were checked name no dishes."
+  "text": "Wines of St. Francis Winery: Merlot with mushroom risotto, Chardonnay with lobster risotto, Cabernet Sauvignon with grilled steak.",
+  "src": [
+   {
+    "url": "https://www.stfranciswinery.com/wine-food/perfect-pairings-elevating-your-culinary-experience-with-st-francis-winery-and-vineyards-wines/",
+    "title": "Perfect wine pairings",
+    "publisher": "St. Francis Winery (producer, Sonoma Valley)",
+    "accessed": "2026-12-22",
+    "tier": "reliable"
+   }
+  ]
  },
  "try": [
   {
@@ -155,5 +189,10 @@
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Sonoma Valley estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "foods": [
+  "meat",
+  "seafood",
+  "veg"
+ ]
 }
