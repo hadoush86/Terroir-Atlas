@@ -1017,6 +1017,7 @@ const b12Regions = ['hu-tokaj', 'hu-eger', 'hu-villany', 'ro-dealu-mare', 'ro-co
 const b14Areas = ['jp-shan-li', 'jp-nagano-wine', 'jp-hokkaido', 'cn-helanshan-dong-lu-pu-tao-jiu', 'cn-xinjiang', 'cn-shacheng-pu-tao-jiu', 'cn-huanren-bing-jiu', 'in-nashik', 'in-karnataka'];
 const b16Areas = ['ar-patagonia', 'ar-san-juan', 'ar-la-rioja-argentina', 'br-serra-gaucha', 'br-campanha-gaucha', 'cl-valle-del-elqui', 'cl-valle-del-itata', 'cl-valle-del-biobio', 'cl-valle-del-limari'];
 const b16Grapes = ['criolla-grande-sanjuanina', 'pedro-gimenez', 'moscatel-rosado', 'ancellotta', 'isabella', 'niagara', 'goethe', 'alicante-henri-bouschet', 'cereza'];
+const t22Grapes = ['pinot-blanc', 'mueller-thurgau-weiss', 'portugieser-blau'];
 const b15Areas = ['fr-anjou', 'fr-chinon', 'fr-cahors', 'fr-madiran', 'fr-languedoc', 'fr-cotes-de-provence', 'it-umbria', 'it-abruzzo', 'it-puglia'];
 const b15Grapes = ['grolleau-noir', 'tannat', 'carignan-noir', 'clairette-blanche', 'pecorino', 'montepulciano', 'negro-amaro', 'susumaniello', 'uva-di-troia'];
 const b14Grapes = ['koshu', 'muscat-bailey-a', 'kerner', 'marselan', 'manseng-petit-blanc', 'longyan', 'delaware', 'beichun', 'welschriesling'];
@@ -1048,12 +1049,20 @@ for (const rid of [...b12Areas, ...b13Areas, ...b14Areas, ...b15Areas, ...b16Are
   if (/data-open-study/i.test(beg)) hits.push(`b12:${rid} (beginner): 3D study leaked into Beginner`);
   if (/“\s*”/.test(html)) hits.push(`b12:${rid}: empty pronunciation quotes`);
 }
-for (const gid of [...b12Grapes, ...b13Grapes, ...b14Grapes, ...b15Grapes, ...b16Grapes]) {
+for (const gid of [...b12Grapes, ...b13Grapes, ...b14Grapes, ...b15Grapes, ...b16Grapes, ...t22Grapes]) {
   const html = await Panel.grapeSheet(gid);
   const beg = stripClass(html, 'expert-only'), exp = stripClass(html, 'beginner-only');
   for (const h of [...FOUR, 'Pronunciation']) for (const [m, v] of [['beginner', beg], ['expert', exp]]) if (!v.includes(`<h2>${h}</h2>`)) hits.push(`b12:${gid} (${m}): missing <h2>${h}</h2>`);
   if (!/<dt>Parents \(DNA\)<\/dt><dd[^>]*>[^<]{4,}/i.test(exp)) hits.push(`b12:${gid} (expert): missing Parents (DNA) row`);
   if (/“\s*”/.test(html)) hits.push(`b12:${gid}: empty pronunciation quotes`);
+}
+
+// T2-2: the map's 3D study pill (and the whole layer toolbar) is not part of Beginner
+{
+  const main = fs.readFileSync(path.join(ROOT, 'app/main.js'), 'utf8'), look = fs.readFileSync(path.join(ROOT, 'app/look.css'), 'utf8');
+  if (!/classList\.toggle\('mode-expert'[^\n]*\n?[^\n]*placeStudyPill\(\)/.test(main)) hits.push('t22: setMode does not take the 3D study pill out of Beginner');
+  if (/\$\('#btn-study'\)/.test(main)) hits.push('t22: main.js looks the 3D pill up in the page, where Beginner does not have it');
+  if (!/#app:not\(\.mode-expert\) #toolbar\.map \{ display: none !important; \}/.test(look)) hits.push('t22: the map toolbar shows in Beginner');
 }
 
 // T2-1 (22 Dec 2026): small display rules that slipped through before

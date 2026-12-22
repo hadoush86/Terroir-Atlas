@@ -2073,6 +2073,55 @@ G.update({
 },
 })
 
+# T2-2 (22 Dec 2026): nine grapes, in three parts
+WF_ = lambda slug, name: S5(f'https://winefolly.com/grapes/{slug}/', f'{name}: taste and how to serve', 'Wine Folly', 'secondary')
+DWI_PB = S5('https://www.winesofgermany.com/our-wine/grape-varieties/grape-variety/110/pinot-blanc', 'Pinot Blanc', 'German Wine Institute (DWI)')
+DWI_MT = S5('https://winesofgermany.com/our-wine/grape-varieties/grape-variety/104/m%C3%BCller-thurgau', 'Müller-Thurgau', 'German Wine Institute (DWI)')
+DWI_PO = S5('https://www.winesofgermany.com/our-wine/grape-varieties/grape-variety/91/portugieser', 'Portugieser', 'German Wine Institute (DWI)')
+WSTR_MT = S5('https://www.weinstrasse.com/en/highlights/wine/wines-and-grape-varieties/mueller-thurgau/', 'Müller-Thurgau in South Tyrol', 'weinstrasse.com, South Tyrol travel guide', 'secondary')
+PBW = S5('https://en.wikipedia.org/wiki/Pinot_blanc', 'Pinot blanc', 'Wikipedia', 'secondary')
+MTW = S5('https://en.wikipedia.org/wiki/M%C3%BCller-Thurgau', 'Müller-Thurgau', 'Wikipedia', 'secondary')
+POW = S5('https://en.wikipedia.org/wiki/Blauer_Portugieser', 'Blauer Portugieser', 'Wikipedia', 'secondary')
+POS = S5('https://www.fondazioneslowfood.com/en/?p=108083', 'Blauer Portugieser, Ark of Taste', 'Slow Food Foundation for Biodiversity', 'reliable')
+G.update({
+'pinot-blanc': {
+    'also_called': 'Weißburgunder (Germany, Austria); Pinot Bianco (Italy)',
+    'grown_in': 'Germany (6,318 ha), France, Italy, Austria, Switzerland and Slovenia',
+    'say': {'text': 'Pinot Blanc', 'ipa': '[pino blɑ̃] (French)', 'easy': 'pee-noh BLAHN', 'src': [WP5('Pinot_blanc', 'Pinot blanc')]},
+    'taste': {'text': 'Apple, pear and citrus, with a quiet nutty scent. Dry and fresh, light to full in body.', 'src': [DWI_PB, WF_('pinot-blanc', 'Pinot Blanc')]},
+    'serving': {'text': 'About 7–12 °C, in a white-wine glass. No decanting.', 'src': [WF_('pinot-blanc', 'Pinot Blanc')]},
+    'food': {'text': 'Fish and seafood, chicken, veal, pork, soft cheese, or a salad with a cream dressing. Wines aged in oak also suit lamb.', 'src': [DWI_PB, WF_('pinot-blanc', 'Pinot Blanc')]},
+    'food_tags': ['seafood', 'poultry', 'pork', 'cheese', 'meat'],
+    'history': {'text': 'A colour change of Pinot Noir: one branch of a dark-grape vine began to give white grapes. It belongs to the old Pinot family of Burgundy.', 'src': [DWI_PB, PBW, VIVC9(9272, 'Pinot Blanc')]},
+    'about': {'text': 'In Germany its area has almost doubled since 2001. In Alsace it is often mixed with Auxerrois, and it is a main grape of the sparkling Crémant d’Alsace. Most bottles are for drinking within about three years.', 'src': [DWI_PB, PBW, WF_('pinot-blanc', 'Pinot Blanc')]},
+    'try': [{'id': 'de-baden', 'why': 'More of it than any other German region: 1,660 hectares', 'src': [DWI_PB]}, {'id': 'fr-alsace', 'why': 'Home of most of the French vines', 'src': [PBW]}, {'id': 'de-pfalz', 'why': 'Known, with Baden, for the most powerful German ones', 'src': [PBW]}],
+},
+'mueller-thurgau-weiss': {
+    'also_called': 'Rivaner (often used for the dry, light style)',
+    'grown_in': 'Germany (10,738 ha), and Austria, the Czech Republic, Hungary, Luxembourg and northern Italy',
+    'say': {'text': 'Müller-Thurgau', 'ipa': '/ˌm(j)ʊlər ˈtʊərɡaʊ/ (English)', 'easy': 'MUUL-er TOOR-gow', 'src': [WP5('M%C3%BCller-Thurgau', 'Müller-Thurgau')]},
+    'taste': {'text': 'Flowers, apple and pear, with a light Muscat scent. Soft, with mild acidity.', 'src': [DWI_MT, WSTR_MT]},
+    'serving': {'text': 'In South Tyrol: 10–12 °C.', 'src': [WSTR_MT]},
+    'food': {'text': 'Light dishes: asparagus, starters, and boiled or roast fish. Also good before a meal.', 'src': [WSTR_MT]},
+    'food_tags': ['seafood', 'veg'],
+    'history': {'text': 'Hermann Müller, a scientist from Thurgau in Switzerland, bred it at Geisenheim in Germany. The German Wine Institute gives the year 1882; the vine catalogue VIVC gives 1883. For long people thought it came from Riesling and Silvaner. DNA tests show Riesling and Madeleine Royale.', 'src': [DWI_MT, MTW, VIVC9(8141, 'Müller-Thurgau')]},
+    'about': {'text': 'It ripens early and gives big crops. In the 1970s it was the most planted grape in Germany. Today it is the second white grape there, after Riesling. Drink it young, within two or three years.', 'src': [DWI_MT, MTW, WSTR_MT]},
+    'try': [{'id': 'de-franken', 'why': '1,375 hectares grow here', 'src': [DWI_MT]}, {'id': 'de-baden', 'why': 'Second in Germany, with 2,160 hectares', 'src': [DWI_MT]}, {'id': 'it-alto-adige', 'why': 'A fresh style from the mountains', 'src': [WSTR_MT]}],
+},
+'portugieser-blau': {
+    'also_called': 'Portugieser; Kékoportó (old name in Hungary); Vöslauer (Austria)',
+    'grown_in': 'Germany (2,196 ha), Austria, Hungary, and also Croatia, the Czech Republic and Slovenia',
+    'say': {'text': 'Portugieser', 'na': 'The checked pages show no pronunciation for this grape name.', 'src': [DWI_PO, POW]},
+    'taste': {'text': 'Redcurrant, raspberry, strawberry and sour cherry, with a little pepper. A light red with few tannins.', 'src': [DWI_PO]},
+    'serving': {'text': 'Red: 14–16 °C. Rosé: 9–13 °C.', 'src': [DWI_PO]},
+    'food': {'text': 'The German Wine Institute suggests stuffed pork rolls.', 'src': [DWI_PO]},
+    'food_tags': ['pork'],
+    'history': {'text': 'The name points to Portugal, but no proof was found. DNA tests show two parents from Central Europe, and it probably comes from the north-east of today’s Slovenia. It was in Austria in the 18th century and came to Germany in the 19th.', 'src': [DWI_PO, POW, VIVC9(9620, 'Blauer Portugieser')]},
+    'about': {'text': 'Mostly a simple red to drink young, or a rosé. Some wines from Hungary are darker and fuller. It was once the most grown red grape in Austria. Few growers there keep it now, and Slow Food lists the old Lower Austrian vines as a food to protect.', 'src': [DWI_PO, POW, POS]},
+    'try': [{'id': 'de-pfalz', 'why': 'Everyday reds and rosés', 'src': [DWI_PO, POW]}, {'id': 'hu-villany', 'why': 'Its main home in Hungary', 'src': [POW]}, {'id': 'de-ahr', 'why': 'Often mixed with Pinot Noir here', 'src': [POW]}],
+},
+})
+
 if __name__ == '__main__':
     PRICE_KEY = re.compile(r'price|cost|budget|prix|preis|precio|prezzo', re.I)
     PRICE_VAL = re.compile(r'\b(?:prices?|priced|pricing|per\s+bottle)\b|[€£]\s*\d|\d\s*[€£]|\$\s*\d|\b(?:EUR|USD|GBP)\s*\d|\d\s*(?:EUR|USD|GBP)\b', re.I)
