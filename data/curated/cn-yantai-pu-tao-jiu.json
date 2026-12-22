@@ -103,7 +103,16 @@
   ]
  },
  "food": {
-  "na": "Not available: neither the official EU eAmbrosia technical specification (Yantai Municipal Government / AQSIQ) nor an accessible official Yantai wine-body page publishes food pairings for Yantai wine (checked 2026-12-18)."
+  "text": "One Cabernet Gernischt, from Chateau Changyu Castel: pork, lamb and barbecue.",
+  "src": [
+   {
+    "url": "https://www.wynnresortsmacau.com/en/wynn-signature/chinese-wine-awards/wines/chateau-changyu-castel-g2-cabernet-gernischt",
+    "title": "Chateau Changyu Castel G2 Cabernet Gernischt",
+    "publisher": "Wynn Signature Chinese Wine Awards",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   }
+  ]
  },
  "try": [
   {
@@ -114,5 +123,49 @@
  "producers": {
   "tiers": [],
   "note": "Not available: the official EU eAmbrosia technical specification names the applicant (Yantai Municipal Government) and control body (AQSIQ) rather than individual wineries, and no official Yantai wine-body producer directory was accessible when checked on 2026-12-18."
- }
+ },
+ "decant": {
+  "text": "General guide by grape, not a rule of the region. Cabernet Sauvignon about an hour in a decanter. Chardonnay: no decanting needed.",
+  "general": true,
+  "src": [
+   {
+    "url": "https://winefolly.com/grapes/cabernet-sauvignon/",
+    "title": "Cabernet Sauvignon: how to serve",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-22",
+    "tier": "reliable"
+   },
+   {
+    "url": "https://winefolly.com/grapes/chardonnay/",
+    "title": "Chardonnay: how to serve",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-22",
+    "tier": "reliable"
+   }
+  ]
+ },
+ "age": {
+  "text": "General guide by grape, not a rule of the region. Good bottles can keep: Cabernet Sauvignon 10 or more years; Chardonnay 5–10 years.",
+  "general": true,
+  "src": [
+   {
+    "url": "https://winefolly.com/grapes/cabernet-sauvignon/",
+    "title": "Cabernet Sauvignon: how to serve",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-22",
+    "tier": "reliable"
+   },
+   {
+    "url": "https://winefolly.com/grapes/chardonnay/",
+    "title": "Chardonnay: how to serve",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-22",
+    "tier": "reliable"
+   }
+  ]
+ },
+ "foods": [
+  "meat",
+  "pork"
+ ]
 }

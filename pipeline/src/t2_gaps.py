@@ -186,3 +186,53 @@ FILL |= {
     'it-umbria': {'decant': dec('sangiovese', 'sagrantino'), 'glass': MIX_GLASS,
                   'age': T('Torgiano Rosso Riserva: enjoy it from about 10 years after the harvest. The checked sources give no figure for the other wines.', UMB_WF)},
 }
+
+# ---------------------------------------------------------------- Greece, the East, Asia, Oceania
+WOG_DEC = S('https://winesofgreece.org/?p=829', 'Serving Greek wine', 'Wines of Greece')
+GR_DEC = G('General guide for Greece: young, strong reds about two hours in a decanter. Old reds half an hour, and only if there is a deposit.', WOG_DEC)
+SAUSKA = S('https://hungary.guides.winefolly.com/wineries/sauska-villany-baranya/wines/cuvee-7-villany/', 'Sauska Cuvée 7 Villány', 'Sauska (producer), via Wine Folly Hungary guide', 'reliable')
+MUSAR = S('https://chateaumusar.com/wines/chateau-musar-red/', 'Chateau Musar Red', 'Chateau Musar (producer, Bekaa Valley)', 'reliable')
+_KF = {'blaufrankisch': 'Kékfrankos'}
+FILL |= {
+    'gr-kriti': {'decant': GR_DEC, 'glass': MIX_GLASS},
+    'gr-naousa': {'decant': GR_DEC},
+    'gr-nemea': {'decant': GR_DEC},
+    'gr-santorini': {'decant': T('A very young Santorini from Assyrtiko opens up after an hour in a decanter, says Wines of Greece.', WOG_DEC)},
+    'hr-hrvatska-istra': {'age': T('One red wine, Duro Istriano from the producer Damjanić: 7–10 years. The checked sources give no figure for the whites.', S('https://wineparis.com/newfront/product/77384', 'Duro Istriano 2021, Damjanić wines', 'Wine Paris (trade fair catalogue)', 'secondary'))},
+    'hu-eger': {'decant': dec('blaufrankisch', names=_KF), 'age': age('blaufrankisch', names=_KF)},
+    'hu-tokaj': {'decant': dec('furmint'), 'say': {'Tokaj': {'ipa': '[ˈtokɒj] (Hungarian)', 'easy': 'TOH-koy', 'src': [WP('Tokaj', 'Tokaj')]}}},
+    'hu-villany': {'decant': T('One red, Sauska Cuvée 7: while it is still young, pour it into your largest glass, or use a decanter, says the producer.', SAUSKA),
+                   'say': {'Villány': {'ipa': '[ˈvilːaːɲ] (Hungarian)', 'easy': 'VEEL-lahny', 'src': [WIKT('Villány')]}}},
+    'ro-dealu-mare': {'decant': dec('cabernet-sauvignon', 'merlot'), 'age': age('cabernet-sauvignon', 'merlot')},
+    'lb-bekaa-valley': {'decant': T('Chateau Musar Red: stand the bottle up the night before, decant it off its deposit, then let it breathe for an hour.', MUSAR),
+                        'temp': T('Chateau Musar Red: 18 °C, says the producer.', MUSAR),
+                        'food': T('Chateau Musar Red: roasts, grilled meat (above all lamb), stews, game and mature cheese.', MUSAR), 'foods': ['meat', 'cheese'],
+                        'say': {'Bekaa': {'ipa': '[bʔaːʕ] (Lebanese Arabic)', 'src': [WP('Beqaa_Valley', 'Beqaa Valley')]}}},
+}
+
+SULA_G = S('https://sulavineyards.com/wine-storing-and-wine-serving.php', 'Storing and serving wine', 'Sula Vineyards (producer, Nashik)', 'reliable')
+SULA_M = S('https://sulavineyards.com/sula-winemaking.php', 'Winemaking', 'Sula Vineyards (producer, Nashik)', 'reliable')
+XIGE = S('https://www.decanter.com/wine-reviews/china/ningxia/xige-estate-jade-dove-single-vineyard-cabernet-gernischt-35996/', 'Xige Estate, Jade Dove Cabernet Gernischt 2017', 'Decanter', 'reliable')
+WYNN = lambda slug, title: S(f'https://www.wynnresortsmacau.com/en/wynn-signature/chinese-wine-awards/wines/{slug}', title, 'Wynn Signature Chinese Wine Awards', 'secondary')
+ICE = S('https://winefolly.com/wines/ice-wine/', 'Ice wine: how to serve', 'Wine Folly', 'reliable')
+FILL |= {
+    'in-nashik': {'decant': dec('syrah', 'chenin-blanc', 'sauvignon-blanc'), 'glass': T('For reds, a large glass with a big bowl, says the producer Sula. It leaves more room between the wine and your nose.', SULA_G),
+                  'age': T('Drink most wines in their first few years, above all the whites. Reds can keep a little longer, says the producer Sula.', SULA_M)},
+    'in-karnataka': {'decant': dec('cabernet-sauvignon', 'syrah', 'viognier'), 'age': age('cabernet-sauvignon', 'syrah', 'viognier'), 'glass': MIX_GLASS},
+    'cn-helanshan-dong-lu-pu-tao-jiu': {'decant': dec('cabernet-sauvignon', 'chardonnay'), 'glass': MIX_GLASS, 'temp': MIX_TEMP,
+                                        'age': T('One tasted red, Xige Estate Jade Dove 2017: best from 2 to 6 years after the harvest, says Decanter.', XIGE)},
+    'cn-xinjiang': {'decant': dec('cabernet-sauvignon', 'chardonnay'), 'age': age('cabernet-sauvignon', 'chardonnay'), 'glass': MIX_GLASS, 'temp': MIX_TEMP,
+                    'food': T('One Cabernet Sauvignon, from Tangting Xialu Winery: beef, lamb and barbecue.', WYNN('tangting-xialu-winery-beiting-cabernet-sauvignon', 'Tangting Xialu Winery Beiting Cabernet Sauvignon')), 'foods': ['meat']},
+    'cn-yantai-pu-tao-jiu': {'decant': dec('cabernet-sauvignon', 'chardonnay'), 'age': age('cabernet-sauvignon', 'chardonnay'),
+                             'food': T('One Cabernet Gernischt, from Chateau Changyu Castel: pork, lamb and barbecue.', WYNN('chateau-changyu-castel-g2-cabernet-gernischt', 'Chateau Changyu Castel G2 Cabernet Gernischt')), 'foods': ['meat', 'pork']},
+    'cn-shacheng-pu-tao-jiu': {'decant': dec('cabernet-sauvignon'), 'age': age('cabernet-sauvignon'), 'glass': MIX_GLASS, 'temp': MIX_TEMP},
+    'cn-huanren-bing-jiu': {'decant': G('General guide for ice wine: no decanting needed.', ICE), 'temp': G('General guide for ice wine: 7–12 °C.', ICE), 'glass': G('General guide for ice wine: a small dessert wine glass.', ICE),
+                            'age': G('General guide for ice wine: 3–5 years.', ICE), 'say': {'Huanren': {'ipa': '/xu̯än³⁵ ɻən³⁵/ (Mandarin Huánrén)', 'easy': 'hwahn-RUN', 'src': [WIKT('桓仁')]}}},
+    'jp-hokkaido': {'decant': dec('pinot-noir'), 'glass': MIX_GLASS, 'temp': MIX_TEMP},
+    'jp-nagano-wine': {'decant': dec('merlot', 'concord', 'chardonnay'), 'age': age('merlot', 'chardonnay', 'concord'), 'glass': MIX_GLASS, 'temp': MIX_TEMP},
+    'jp-shan-li': {'temp': MIX_TEMP, 'say': {'Yamanashi': {'ipa': '[jamaꜜnaɕi] (Japanese)', 'easy': 'yah-MAH-nah-shee', 'src': [WP('Yamanashi_Prefecture', 'Yamanashi Prefecture')]}}},
+    'au-hunter-valley': {'decant': dec('syrah', 'semillon', 'chardonnay', names={'syrah': 'Shiraz'})},
+    'au-margaret-river': {'decant': T('Young Cabernet Sauvignon gains from air in a decanter. Decant wines of 10 years and older to leave the deposit behind, says Vasse Felix.', S('https://www.vassefelix.com.au/decanting-cabernet', 'Decanting Cabernet', 'Vasse Felix (producer, Margaret River)', 'reliable'))},
+    'nz-central-otago': {'decant': dec('pinot-noir')},
+    'nz-marlborough': {'decant': dec('sauvignon-blanc'), 'age': age('sauvignon-blanc')},
+}

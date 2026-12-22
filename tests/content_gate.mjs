@@ -1065,6 +1065,16 @@ for (const gid of [...b12Grapes, ...b13Grapes, ...b14Grapes, ...b15Grapes, ...b1
   if (SearchMod.capName('pineau d anjou') !== 'Pineau d’Anjou' || SearchMod.capName('trollinger x riesling') !== 'Trollinger × Riesling') hits.push('t21: synonym names are not capitalised');
   for (const gid of ['bacchus-weiss', 'gaillard-2', 'cynthiana', 'reichensteiner', 'optima', 'uvalino', 'brachetto'])
     if (/<dd>[^<]* X [^<]*<\/dd>/.test(await Panel.grapeSheet(gid))) hits.push(`t21:${gid}: a cross is written with X`);
+  // a general guide says so in its own words and by its label; a grape guide never reads as a rule of the region
+  for (const f of fs.readdirSync(path.join(ROOT, 'data/curated'))) {
+    const c = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/curated', f), 'utf8'));
+    for (const fld of ['temp', 'glass', 'decant', 'age', 'food']) {
+      const v = c[fld]; if (!v?.text) continue;
+      if (!v.src?.length) hits.push(`t21:${c.id}.${fld}: no source`);
+      if (/^General guid/.test(v.text) && !v.general && !/general guide for/i.test(v.text)) hits.push(`t21:${c.id}.${fld}: a general guide without its label`);
+      if (v.src.some(s => /winefolly\.com\/grapes\//.test(s.url)) && /how to serve/.test(v.src[0].title) && !(v.general && /not a rule of the region/.test(v.text))) hits.push(`t21:${c.id}.${fld}: a grape guide must be labelled as general`);
+    }
+  }
   for (const h of [await Panel.regionSheet('jp-shan-li', null), await Panel.grapeSheet('tannat'), await Panel.countrySheet('JP')]) {
     if (/<\/span><span class="tag/.test(h)) hits.push('t21: two tags without a space between them (screen readers join the words)');
     if (/-slash-/.test(h.replace(/<[^>]*>/g, ' '))) hits.push('t21: a register web slug is shown');
