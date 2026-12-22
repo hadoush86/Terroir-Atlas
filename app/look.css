@@ -737,6 +737,8 @@ body.immersive #hero { background: none; }
 #app:not(.mode-expert) #rail hr:not(.always),
 #rail hr:has(+ #btn-window[hidden]) { display: none !important; }
 #app.mode-expert #toolbar.map.mini #btn-study { display: inline-flex !important; }
+/* ta-v10-98: in Beginner the map has no layers to choose, so the toolbar (the "Layers" and "3D study" pills) is not shown */
+#app:not(.mode-expert) #toolbar.map { display: none !important; }
 #stage { background: #0b0f14; }
 :root[data-theme="light"] #stage { background: #dfe6ee; }
 #app.study #stage { background: #14181f; }

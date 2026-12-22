@@ -37,6 +37,9 @@ const state = { level: 'globe', country: null, region: null, study: false, study
   tile: null, terrainScene: null, labels: [], dirty: true, anim: null, paused: false, contextLost: false, tool: null, prof: [],
   vine: null, vineCfg: null, vineDay: 0, vineColour: 'noir', vinePreset: 'row', vinePlaying: false, vinePlayRaf: 0, vineStartLabel: 'At Budbreak' };
 const isExpert = () => app.classList.contains('mode-expert');
+// The map's "3D study" pill belongs to Expert: in Beginner it is taken out of the page, not only hidden (ta-v10-98).
+const studyPill = document.getElementById('btn-study'), studyPlace = document.createComment('3D pill: Expert');
+function placeStudyPill() { const [on, off] = isExpert() ? [studyPill, studyPlace] : [studyPlace, studyPill]; if (off.isConnected) off.replaceWith(on); }
 
 // ---------------------------------------------------------------- renderer, camera, controls
 let renderer, camera, controls, canvasRO = null;
@@ -505,7 +508,7 @@ async function showRegion(id) {
   // Expert-only 3D study (available on ALL regions) & Window view (requires terrain tile)
   resetLayers();
   state.hasTile = !!r.tile;
-  const st = $('#btn-study'); st.hidden = !hasWebGL || !isExpert(); st.textContent = '3D study'; st.removeAttribute('aria-pressed');
+  const st = studyPill; st.hidden = !hasWebGL || !isExpert(); st.textContent = '3D study'; st.removeAttribute('aria-pressed');
   $('#btn-window').hidden = !r.tile || !hasWebGL || !isExpert();
   $('#legend').hidden = true; clearLabels();
   const meta = r.tile ? getJSON((await tileBase(r.tile)) + 'meta.json').catch(() => null) : Promise.resolve(null);
@@ -992,10 +995,10 @@ async function enterStudy(kind = 'vineyard', opts = {}) {
     vt.id = 'btn-vine-tab'; vt.type = 'button'; vt.className = 'chip';
     vt.textContent = 'Vineyard season';
     vt.addEventListener('click', () => enterStudy('vineyard'));
-    tb.insertBefore(vt, $('#btn-study').nextSibling);
+    tb.insertBefore(vt, studyPill.nextSibling);
   }
   vt.hidden = false;
-  $('#btn-study').removeAttribute('aria-pressed'); $('#btn-study').textContent = '‹ Back to map';
+  studyPill.removeAttribute('aria-pressed'); studyPill.textContent = '‹ Back to map';
   $('#exag').textContent = `Vertical ×${tile.meta.exaggeration}`;
   $('#exag').setAttribute('aria-label', `Vertical exaggeration ${tile.meta.exaggeration} times`);
   updateLegend();
@@ -1021,7 +1024,7 @@ async function exitStudy() {
   state.study = false; state.studyKind = null; state.vineCfg = null;
   const vt = $('#btn-vine-tab'); if (vt) vt.hidden = true;
   const tb = $('#toolbar'); tb.classList.add('map'); tb.classList.remove('flat');
-  const st = $('#btn-study');
+  const st = studyPill;
   if (st) { st.removeAttribute('aria-pressed'); st.textContent = '3D study'; st.hidden = !hasWebGL || !isExpert() || state.level !== 'region'; }
   Object.assign(state.layers, LAYERS0);
   document.querySelectorAll('[data-layer]').forEach(x => x.setAttribute('aria-pressed', String(!!state.layers[x.dataset.layer])));
@@ -1032,7 +1035,7 @@ async function exitStudy() {
   app.classList.remove('study');
   document.body.classList.remove('vine-study');
 }
-$('#btn-study').addEventListener('click', () => { state.study ? exitStudy() : enterStudy('vineyard'); });
+studyPill.addEventListener('click', () => { state.study ? exitStudy() : enterStudy('vineyard'); });
 
 async function memberGeom(id) {
   const reg = await getJSON(`data/regions/${id}.json`);
@@ -1349,13 +1352,14 @@ $('#mode').addEventListener('click', e => {
 function setMode(m) {
   const expert = m === 'expert';
   app.classList.toggle('mode-expert', expert);
+  placeStudyPill();
   if (!expert) {
     if (M.subBorders?.()) setSub(false);
     if (Win.on) Win.exit(true);
     if (state.study) exitStudy();
   }
   if (state.level === 'region') {
-    const st = $('#btn-study'); if (st) st.hidden = !hasWebGL || !expert;
+    const st = studyPill; if (st) st.hidden = !hasWebGL || !expert;
     const wb = $('#btn-window'); if (wb) wb.hidden = !state.hasTile || !hasWebGL || !expert;
   }
   document.querySelectorAll('#mode [data-mode]').forEach(x => x.setAttribute('aria-checked', String(x.dataset.mode === m)));
