@@ -17,7 +17,7 @@ sessions and are kept as they were written, so where they disagree, the newer se
   register still shows the older document (two grapes); the page follows the decree of 2024 and says so.
 - austrianwine.com and oesterreichwein.at refuse automated reading, so Austria rests on RIS, Statistik Austria, the agriculture
   ministry, Vinea Wachau, Weinkultur Kamptal and Wein Burgenland.
-- Open gaps, shown on the pages: no founding year for Baden or Burgenland; no decanting advice for these areas; no IPA for Kamptal;
+- Open gaps, shown on the pages: no founding year for Franken, Baden or Burgenland; no keeping time for Franken, Baden or Ahr; no decanting advice for these areas; no IPA for Kamptal;
   Austrian serving advice is the German Wine Institute's general guide by wine type; VIVC gives only one parent for Grüner Veltliner.
 - `app/search.js`: an exact grape synonym ranks before a longer one that contains it (Trollinger).
 
