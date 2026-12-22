@@ -18,7 +18,16 @@
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11792",
+     "title": "Malokarpatská: official single document (in Slovak)",
+     "publisher": "European Commission, eAmbrosia",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "Not in the sources read. The EU register dates its protection from 17 February 2006."
   },
   "governing_body": null,
   "eu_protection_date": "2006-02-17"
@@ -117,7 +126,7 @@
    "gewuerztraminer"
   ],
   "unresolved": [],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 1 name in that list could not be matched to a variety in the atlas: 10 Tramín červený.",
+  "note": "Every variety the rule book permits. Frankovka modrá is the local name for Blaufränkisch.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -199,9 +208,7 @@
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-SK-A1360_sd0.txt."
   },
-  "principal_unresolved": [
-   "10 Tramín červený"
-  ]
+  "principal_unresolved": []
  },
  "styles": {
   "eu_categories": [
@@ -215,9 +222,17 @@
    "Wine From Raisined Grapes"
   ],
   "rules": {
-   "max_yield_kg_ha": 18000.0
+   "max_yield_kg_ha": 18000.0,
+   "note": "The yield limit is for the basic level. The official document ties no grape to a single level, except that a wine named after a grape must be made from it."
   },
   "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11792",
+    "title": "Malokarpatská: official single document (in Slovak)",
+    "publisher": "European Commission, eAmbrosia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
     "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
@@ -230,11 +245,11 @@
  },
  "official_texts": {
   "wine": {
-   "text": "Wine with a protected designation of origin (PDO wine) Analytical characteristics: Wine from the Small Carpathian wine region shall be the product obtained exclusively by the total or partial alcoholic fermentation of fresh grapes or grape must originating in that region. Grapes achieve high sugariness, wines are full, with intense flavor, with pleasant acids, suitable for archiving. Analytical characteristics: an actual alcoholic strength of not less than 9,5% vol. of titratable acids of not less than 3,5 g/l total sulphur dioxide content of not more than 150 mg/l for red and 200 mg/l for white and rosé wines if the residual sugar content is more than 5 g/l not more than 200 mg/l for red and 250 mg/l for white and rosé wines, a total volatile acid content of not more than 1,1 g/l for white and 1,2 g/l for red wines Organoleptic properties: Clarity: clear with sparkle, rare fibres of filter matter and rare particles of cork, fine wine stone crystals and lightly precipitated dye for red wines. Colour: white, pink and red corresponding to the designation and vintage, allowed in white wines a weaker brownish-yellow or pinkish shade and in red wines a brownish shade. Fragrances: typical, pronounced, according to the variety concerned, or, where appropriate, the brand, less pronounced smell is allowed. Taste: pure, typical for variety, full-bodied, harmonious, distinctive, allowed less harmonious. ...",
+   "text": "The grapes get very ripe here. The wines are full and strong in flavour, with pleasant acidity, and are good for keeping. Reds can be tannic when young and turn velvety with age.\n\nWines are ranked by how ripe the grapes were, on the °NM scale, which counts the kilos of sugar in 100 litres of juice. The basic level needs 16 and quality wine 16.5. Above them come “kabinetné” at 19 and late harvest at 21. Selected grapes need 23, 26 or 28. For ice wine the grapes must be frozen on the vine, at −7 °C or colder.",
    "original": "Víno s chráneným označením pôvodu (víno CHOP) Analytické vlastnosti: Víno z Malokarpatskej vinohradníckej oblasti je produkt získaný výhradne úplným alebo čiastočným alkoholovým kvasením čerstvého hrozna alebo hroznového muštu, ktorý pochádza z tejto oblasti. Hrozno dosahuje vysokú cukornatosť, vína sú plné, s intenzívnou chuťou, s príjemnými kyselinkami, vhodné aj na archiváciu. Analytické vlastnosti: skutočný obsah alkoholu najmenej 9,5 % obj. obsah titrovateľných kyselín najmenej 3,5 g/l celkový obsah oxidu siričitého najviac 150 mg/l pre červené a 200 mg/l pre biele a ružové vína ak je obsah zvyškového cukru vyšší ako 5 g/l najviac 200 mg/l pre červené a 250 mg/l pre biele a ružové vína celkový obsah prchavých kyselín najviac 1,1 g/l pre biele a 1,2 g/l pre červené vína Organoleptické vlastnosti: Čírosť: číre s iskrou, pripúšťajú sa ojedinelé vlákna filtračnej hmoty a ojedinelé čiastočky z korku, jemné kryštáliky vínneho kameňa a pri červených vínach slabo vyzrážané farbivo. Farba: biela, ružová a červená zodpovedajúca označeniu a ročníku, pripúšťa sa v bielych vínach slabší hnedožltý alebo ružovkastý odtieň a v červených vínach hnedastý odtieň. Vôňa: typická, výrazná, podľa príslušnej odrody, poprípade značky, pripúšťa sa menej výrazná vôňa. Chuť: čistá, typická pre odrodu, plná, harmonická, výrazná, pripúšťa sa menej harmonická. …",
    "lang": "sk",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -242,20 +257,35 @@
      "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
      "accessed": "2026-12-12",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PDO-SK-A1360_sd0.txt. Machine translation (Argos Translate, offline) of the official Slovak text; the original is shown alongside."
+     "note": "Text saved as pipeline/raw/specs/PDO-SK-A1360_sd0.txt. Translated for this atlas from the official Slovak text; the original is shown alongside."
     }
    ]
+  },
+  "link": {
+   "text": "Summary, in our own words, of tourism pages and articles in Decanter. Our copy of the official document has no text on the land.\n\nThe vineyards follow the foot of the Small Carpathians, a chain of low, wooded hills. They run from Bratislava through Svätý Jur, Pezinok and Modra to Trnava.\n\nTo the south-east the soils are heavier loam. To the north-west they are lighter, from sandy to stony. Around Svätý Jur the vines grow on granite and sand.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://slovakia.travel/en/little-carpathian-wine-route",
+     "title": "Little Carpathian wine route",
+     "publisher": "Slovakia Travel (national tourism)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.decanter.com/sponsored/slovakias-viajur-where-the-past-meets-the-future-526774/",
+     "title": "Slovakia’s ViaJur (sponsored article)",
+     "publisher": "Decanter",
+     "accessed": "2026-12-22",
+     "tier": "secondary"
+    }
+   ],
+   "translated_by": "editorial"
   }
  },
  "gaps": {
   "items": [
-   {
-    "what": "Grape names not linked to a variety",
-    "names": [
-     "10 Tramín červený"
-    ],
-    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
-   },
    {
     "what": "Wine colour",
     "names": [
@@ -276,13 +306,49 @@
      "Značkové víno"
     ],
     "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 2006-02-17; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
-  "checked": "2026-12-15"
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "Written records of vineyards at Rača, now part of Bratislava, begin in the 13th century. Svätý Jur is first named in 1209 and became a free royal town in 1647. In 1767 Empress Maria Theresa gave Rača the right to supply its wine to the imperial court. The best-known wine there is Frankovka, a red. In the 1950s and 1960s local researchers bred new grapes such as Devín, Hron and Váh. In the 1990s vineyards went back to private owners.",
+  "key_dates": [
+   {
+    "year": 1209,
+    "event": "Svätý Jur is first named"
+   },
+   {
+    "year": 1647,
+    "event": "Svätý Jur becomes a free royal town"
+   },
+   {
+    "year": 1767,
+    "event": "Rača may supply wine to the imperial court"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://staryweb.raca.sk/5149-en/viticulture-and-winemaking",
+    "title": "Viticulture and winemaking",
+    "publisher": "Bratislava-Rača (city district)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.decanter.com/sponsored/slovakias-viajur-where-the-past-meets-the-future-526774/",
+    "title": "Slovakia’s ViaJur (sponsored article)",
+    "publisher": "Decanter",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://www.decanter.com/wine/central-eastern-europe/the-little-carpathian-wine-region-the-history-behind-the-glass/",
+    "title": "The Little Carpathian wine region: the history behind the glass",
+    "publisher": "Decanter",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   }
+  ]
  }
 }

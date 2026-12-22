@@ -2886,6 +2886,57 @@ C['lu-moselle-luxembourgeoise'] = {
     'producers': NO_TIERS8('Luxembourg'),
 }
 
+C['si-goriska-brda'] = {
+    'checked': '2026-12-22',
+    'wine': 'Brda Rebula', 'colour': 'White, amber and red', 'grape': 'Ribolla Gialla (Rebula), Merlot, Chardonnay',
+    'say': NOSAY3('Brda', 'Gorizia_Hills', 'the Gorizia Hills, the English name for Brda'),
+    'taste': {'text': 'Rebula: lemon, green apple, grapefruit and acacia flowers, often with a salty touch.', 'src': [s4.SI_BR, s4.SI_JR]},
+    'style': {'text': 'Rebula is a fresh, dry white with lively acidity. It has thick skins, so it also suits orange wine, a white wine that ferments with its skins. The reds are deep and strong.', 'src': [s4.SI_JR, s4.SI_SD]},
+    'grapes': {'text': 'Rebula, known in Italy as Ribolla Gialla, leads with about a fifth of the vines. Other whites include Chardonnay, Pinot Gris and Friulano. Among the reds are Merlot and Cabernet Sauvignon.', 'src': [s4.SI_JR, s4.SI_SD]},
+    'levels': {'text': 'One protected name, Goriška Brda. Wines are also ranked by quality: “kakovostno vino” is quality wine, and “vrhunsko vino” is top-quality wine.', 'src': [s4.SI_SD]},
+    'area': {'text': 'Steep, terraced hills in the far west of Slovenia, beside the Italian border. The hills carry on in Italy, where they are called Collio. Cold air from the Alps meets warm air from the sea.', 'src': [s4.SI_JR, s4.SI_KB, s4.SI_SD]},
+    'temp': {'text': '12–14 °C for one single-vineyard Rebula, says its producer.', 'src': [s4.SI_KB]},
+    'glass': MIX_GLASS9, 'decant': DEC('chardonnay', 'merlot'),
+    'age': {'text': 'Good Rebula can be drunk over about 4 to 10 years, going by the advice for wines in one paid article in Decanter.', 'src': [s4.SI_DC]},
+    'food': {'text': 'Rebula with seafood, fish, chicken, vegetable risotto or pasta, or before the meal.', 'src': [s4.SI_BR, s4.SI_KB]},
+    'foods': ['seafood', 'poultry', 'pasta', 'veg'],
+    'try': [{'id': 'it-soave', 'why': 'A fresh Italian white from hills not far away'}, {'id': 'hr-hrvatska-istra', 'why': 'White Malvasia from the nearby coast'}, {'id': 'ge-kakheti-kakhuri', 'why': 'The old home of amber wine'}],
+    'producers': NO_TIERS8('Goriška Brda'),
+}
+C['cz-morava'] = {
+    'checked': '2026-12-22',
+    'wine': 'Moravian Riesling and Grüner Veltliner', 'colour': 'Mostly white', 'grape': 'Grüner Veltliner, Riesling, Blaufränkisch',
+    'say': SAY4('Moravia', '/məˈreɪviə/', 'mə-RAY-vee-ə', 'Moravia', 'Moravia'),
+    'taste': {'text': 'Whites: green apple, pear, quince, meadow flowers and citrus. Reds: cherry, sour cherry and dried plum.', 'src': [s4.CZ_SD]},
+    'style': {'text': 'Scented, fresh white wines are the speciality. Reds are light to medium, with soft tannins. Late-harvest wines are fuller.', 'src': [s4.CZ_SD, s4.CZ_MW]},
+    'grapes': {'text': 'Grüner Veltliner and Riesling are the most common grapes. Welschriesling does well at Mikulov. The reds include Blaufränkisch, Saint Laurent and André, a Czech crossing.', 'src': [s4.CZ_MW]},
+    'levels': {'text': 'One protected name with four parts: Znojmo, Mikulov, Velké Pavlovice and Slovácko. Labels also show how ripe the grapes were, from quality wine to “kabinetní víno” and “pozdní sběr” (late harvest).', 'src': [s4.CZ_SD, s4.CZ_VC]},
+    'area': {'text': 'The south-east of the Czech Republic, with about 96% of the country’s vines. Cool Znojmo gives scented whites, the limestone hills of Pálava rise above Mikulov, and sunny Velké Pavlovice is best for reds.', 'src': [s4.CZ_VC, s4.CZ_MW]},
+    'temp': {'text': 'Whites at 8–12 °C, says the Czech wine body. Reds at 16–17 °C, a general guide.', 'src': [s4.CZ_WF, BIVB_TEMP]},
+    'glass': MIX_GLASS9, 'decant': DEC('riesling', 'pinot-noir'),
+    'age': {'text': 'Most whites are enjoyed young but keep for several years, and many can age longer. This is the advice of the Czech wine body for white wine in general.', 'src': [s4.CZ_WF]},
+    'food': {'text': 'Riesling with schnitzel, trout or carp and potato salad. Grüner Veltliner with river fish. Young red wine with roast goose, and fuller reds with goulash, game or roast pork.', 'src': [s4.CZ_FD]},
+    'foods': ['seafood', 'poultry', 'pork', 'meat'],
+    'try': [{'id': 'at-kamptal', 'why': 'Grüner Veltliner and Riesling just over the border'}, {'id': 'sk-malokarpatska', 'why': 'Many of the same grapes, in Slovakia'}, {'id': 'at-burgenland', 'why': 'For richer Blaufränkisch'}],
+    'producers': NO_TIERS8('Moravian'),
+}
+C['sk-malokarpatska'] = {
+    'checked': '2026-12-22',
+    'wine': 'Small Carpathian whites and Frankovka', 'colour': 'White and red', 'grape': 'Grüner Veltliner, Welschriesling, Blaufränkisch',
+    'say': NOSAY3('Malokarpatská', 'Little_Carpathians', 'the Little Carpathians'),
+    'taste': {'text': 'Frankovka (Blaufränkisch) aged in oak: sour cherry, red plum and mocha. The official document gives no flavours for the whites.', 'src': [s4.SK_DW, s4.SK_SD]},
+    'style': {'text': 'Full-flavoured whites with pleasant acidity. Reds can be firm when young and turn velvety with age. The area also makes sparkling wine in the traditional way.', 'src': [s4.SK_SD, s4.SK_SM]},
+    'grapes': {'text': 'The main whites include Grüner Veltliner, Welschriesling, Riesling, Pinot Blanc and Müller-Thurgau. The main reds are Blaufränkisch, called Frankovka modrá here, and Saint Laurent. Devín is a local crossing.', 'src': [s4.SK_SD, s4.SK_WR, s4.SK_DH]},
+    'levels': {'text': 'One protected name with steps for ripeness: quality wine, then “kabinetné”, late harvest and selected grapes, up to sweet ice wine and straw wine.', 'src': [s4.SK_SD]},
+    'area': {'text': 'The foot of low, wooded hills that run north-east from Bratislava, the capital, through Svätý Jur, Pezinok and Modra to Trnava. A wine route joins about 120 towns and villages.', 'src': [s4.SK_WR]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': DEC('riesling', 'cabernet-sauvignon'),
+    'age': NA('Not available: the official document says the wines are good for keeping, but gives no years, and no other checked source does.'),
+    'food': {'text': 'Roast goose or duck, often with potato pancakes and red cabbage, is the classic local dish with these wines. Smoked trout is another speciality.', 'src': [s4.SK_WR, s4.SK_SM, s4.SK_DW]},
+    'foods': ['poultry', 'seafood'],
+    'try': [{'id': 'cz-morava', 'why': 'Many of the same grapes, just to the north-west'}, {'id': 'at-burgenland', 'why': 'Blaufränkisch in its best-known home'}, {'id': 'hu-eger', 'why': 'Red blends led by the same grape, Kékfrankos'}],
+    'producers': NO_TIERS8('Small Carpathian'),
+}
+
 # Tier 2-1: sourced and general-guide fills for the rows that were empty
 import t2_gaps
 t2_gaps.apply(C)

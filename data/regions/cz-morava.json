@@ -14,7 +14,16 @@
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/17075",
+     "title": "Morava: official single document (in Czech)",
+     "publisher": "European Commission, eAmbrosia",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "Not in the sources read. The EU register dates its protection from 17 February 2006."
   },
   "governing_body": null,
   "eu_protection_date": "2006-02-17"
@@ -165,7 +174,7 @@
     "why": "ambiguous: [16157, 22521]"
    }
   ],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 5 names in that list could not be matched to a variety in the atlas: Sylvánské zelené (syn. Sylvánské, Grüner Silvaner), smyslu článku 120A NR č.1234/2007, 14 Tramín červený, 08 Sauvignon, Tramín Cervený.",
+  "note": "Every variety the rule book permits.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -314,11 +323,7 @@
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-CZ-A0899_sd0.txt."
   },
   "principal_unresolved": [
-   "Sylvánské zelené (syn. Sylvánské, Grüner Silvaner)",
-   "smyslu článku 120A NR č.1234/2007",
-   "14 Tramín červený",
-   "08 Sauvignon",
-   "Tramín Cervený B"
+   "Sylvánské zelené (syn. Sylvánské, Grüner Silvaner)"
   ]
  },
  "styles": {
@@ -335,9 +340,17 @@
    "Wine Of Overripe Grapes"
   ],
   "rules": {
-   "max_yield_kg_ha": 14000.0
+   "max_yield_kg_ha": 14000.0,
+   "note": "Our copy of the official document stops after the late-harvest wines, so rules for the higher levels are missing here."
   },
   "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/17075",
+    "title": "Morava: official single document (in Czech)",
+    "publisher": "European Commission, eAmbrosia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
     "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
@@ -350,11 +363,11 @@
  },
  "official_texts": {
   "wine": {
-   "text": "white quality wine Brief text description Quality wine shall be made from grapes harvested in a vineyard suitable for quality wine of the specified regions which have been harvested in the same wine-growing region. Grapes for the production of quality wine must reach a sugar content of at least 15 ° NM. White quality wine is characterised by a distinctive floral-fruit aromatic character. The fragrance and taste features distinctive tones of green apple, pears, quinces, flowering meadow flowers, jasmine and fine tones of citrus fruits. The taste of wine is delicate, full-bodied, with spicy acid. The colour of the wine is yellow to green and yellow. There is also a subtle hint of mineral tones in quality white wines. General analytical characteristics Maximum total alcoholic strength (% vol.): Minimum actual alcoholic strength (% vol.): Minimum total acidity: Maximum content of 18 volatile acids (in milliequivalents per litre): Maximum total sulphur dioxide content (in milligrams per litre): Pink quality wine Brief text description Quality wine is made from grapes harvested on the vineyard suitable for quality wine of the specified regions which have been harvested in the same wine-growing area. Grapes for the production of quality wine must reach a sugar content of at least 15 ° NM. Pink quality wine is characterized by the tones of cherries and forest fruits, especially forest strawberries and raspberries....",
+   "text": "White wines smell of flowers and fruit: green apple, pear, quince, meadow flowers, jasmine and a little citrus. They are delicate, with spicy acidity.\n\nRosé tastes of cherry and forest fruit, above all wild strawberry and raspberry. Reds show cherry, sour cherry and dried plum, with soft tannins.\n\nWines are ranked by how ripe the grapes were. The Czech scale, °NM, counts the kilos of sugar in 100 litres of juice: 15 for quality wine, 19 for “kabinetní víno” and 21 for “pozdní sběr”, or late harvest.",
    "original": "bílé jakostní víno Stručný textový popis Jakostní víno je vyrobeno z vinných hroznů, sklizených na vinici vhodné pro jakostní víno stanovené oblasti, které byly sklizeny ve stejné vinařské oblasti. Hrozny pro výrobu jakostního vína musí dosáhnout cukernatost nejméně 15°NM. Bílé jakostní víno se vyznačuje výrazným květinově-ovocným aromatickým charakterem. Ve vůni a chuti jsou výrazné tóny zeleného jablka, hrušky, kdoule, rozkvetlých lučních květin, jasmínu a jemné tóny citrusových plodů. Chuť vína je jemná, plná, s pikantní kyselinkou. Barva vína je žlutozelená až zelenožlutá. V jakostních bílých vínech se projevuje také jemný náznak minerálních tónů. Všeobecné analytické vlastnosti Maximální celkový obsah alkoholu (v % objemových): Minimální skutečný obsah 4,5 alkoholu (v % objemových): Minimální celková kyselost: Maximální obsah 18 těkavých kyselin (v miliekvivalentech na litr): Maximální celkový obsah oxidu siřičitého (v miligramech na litr): růžové jakostní víno Stručný textový popis Jakostní víno je vyrobeno z vinných hroznů, sklizených na vinici vhodné pro jakostní víno stanovené oblasti, které byly sklizeny ve stejné vinařské oblasti. Hrozny pro výrobu jakostního vína musí dosáhnout cukernatost nejméně 15°NM. Růžové jakostní víno se ve vůni a chuti vyznačuje tóny třešní a lesních plodů, zejména lesních jahod a malin. …",
    "lang": "cs",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -362,9 +375,31 @@
      "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
      "accessed": "2026-12-12",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PDO-CZ-A0899_sd0.txt. Machine translation (Argos Translate, offline) of the official Czech text; the original is shown alongside."
+     "note": "Text saved as pipeline/raw/specs/PDO-CZ-A0899_sd0.txt. Translated for this atlas from the official Czech text; the original is shown alongside."
     }
    ]
+  },
+  "link": {
+   "text": "Summary, in our own words, of pages by the National Wine Centre and CzechTourism. Our copy of the official document has no text on the land.\n\nMoravia is the south-east of the Czech Republic and holds about 96% of the country’s vines. It has four parts.\n\nZnojmo, in the west, is known for scented white wines. Mikulov lies around the limestone hills of Pálava. Velké Pavlovice, in the middle, is sunny and the home of red wine. Slovácko, in the east, grows many local grapes.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.visitczechia.com/en-us/campaigns/2024/wine-tourism-in-czechia/moravia-wine-region",
+     "title": "Moravia wine region",
+     "publisher": "CzechTourism",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://vinarskecentrum.cz/en/o-vine/historie-a-soucasnost",
+     "title": "History and present",
+     "publisher": "National Wine Centre, Valtice",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "translated_by": "editorial"
   }
  },
  "gaps": {
@@ -392,17 +427,9 @@
    {
     "what": "Grape names not linked to a variety",
     "names": [
-     "Sylvánské zelené (syn. Sylvánské, Grüner Silvaner)",
-     "smyslu článku 120A NR č.1234/2007",
-     "14 Tramín červený",
-     "08 Sauvignon",
-     "Tramín Cervený"
+     "Sylvánské zelené (syn. Sylvánské, Grüner Silvaner)"
     ],
     "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 2006-02-17; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [
@@ -417,6 +444,32 @@
     "why": "VIVC classes them as crosses with other vine species; the rules for this name permit them."
    }
   ],
-  "checked": "2026-12-15"
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "The story of wine here is linked to the Roman Tenth Legion, which had a camp near today’s Mušov in the 2nd century. The great age came between the 14th and 16th centuries, when vineyards surrounded many towns and monasteries. Around 1900 the vine pest phylloxera did great damage, and early in the 20th century only 3,800 hectares were left. A wine school opened in Valtice in 1873. A new wine law came in 1995, and in 2004 the country joined the European Union.",
+  "key_dates": [
+   {
+    "year": 1873,
+    "event": "A wine school opens in Valtice"
+   },
+   {
+    "year": 1995,
+    "event": "A new wine law"
+   },
+   {
+    "year": 2004,
+    "event": "The Czech Republic joins the European Union"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://vinarskecentrum.cz/en/o-vine/historie-a-soucasnost",
+    "title": "History and present",
+    "publisher": "National Wine Centre, Valtice",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }
