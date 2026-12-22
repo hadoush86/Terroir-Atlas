@@ -2278,6 +2278,52 @@ C['cn-shacheng-pu-tao-jiu'] = {
     'producers': PROD11('Shacheng'),
 }
 
+from batch14_asia import HR_PC, HR_W, HR_D, IN_D, IN_GI, NS_W, NS_S, IN_B, KA_T, KA_V, KA_I
+C['cn-huanren-bing-jiu'] = {
+    'checked': '2026-12-22',
+    'wine': 'Huanren Icewine', 'colour': 'Golden, sweet', 'grape': 'Vidal Blanc',
+    'say': [{'text': 'Huanren', 'na': 'The checked pages show no pronunciation for this name.', 'src': [WIKT5('Huanren')]}],
+    'taste': {'text': 'Honey, peach and apricot. Very sweet, but fresh, with a long finish.', 'src': [HR_PC]},
+    'style': {'text': 'Only one style: sweet ice wine, pressed from grapes that froze on the vine.', 'src': [HR_PC]},
+    'grapes': {'text': 'Only Vidal, a white grape.', 'src': [HR_PC, HR_D]},
+    'levels': {'text': 'The rules know only one level. Wineries use their own names for their better bottles.', 'src': [HR_PC, HR_D]},
+    'area': {'text': 'Slopes around a lake in the cold north-east of China.', 'src': [HR_PC]},
+    'temp': NA('Not available: no checked source gives a temperature for Huanren Icewine.'), 'glass': NA('Not available: no checked source gives a glass for Huanren Icewine.'), 'decant': NO_DEC9('Huanren Icewine'), 'age': NO_AGE9('Huanren'),
+    'food': {'text': 'Chocolate desserts and cakes with berries. Also spicy Sichuan dishes.', 'src': [HR_W]},
+    'try': [{'id': 'ca-niagara-peninsula', 'why': 'In Canada, also famous for ice wine from Vidal'}, {'id': 'cn-yantai-pu-tao-jiu', 'why': 'By the sea, with dry reds'}],
+    'producers': PROD11('Huanren'),
+}
+C['in-nashik'] = {
+    'checked': '2026-12-22',
+    'wine': 'Nashik', 'colour': 'White, red and sparkling', 'grape': 'Chenin blanc, Sauvignon Blanc, Syrah',
+    'say': [{'text': 'Nashik', 'na': 'The checked dictionary page shows no pronunciation.', 'src': [WIKT5('Nashik')]}],
+    'taste': {'text': 'Chenin Blanc: pear, pineapple and citrus. Shiraz: berries and soft tannin.', 'src': [NS_S, IN_B]},
+    'style': {'text': 'Fruity whites, full reds and fresh sparkling wines, many of them from Chenin Blanc.', 'src': [IN_D, NS_S]},
+    'grapes': {'text': 'French grapes do well: Chenin Blanc, Sauvignon Blanc, Shiraz and Cabernet Sauvignon.', 'src': [NS_W]},
+    'levels': {'text': 'One protected name, Nashik Valley Wine, with no steps.', 'src': [IN_GI]},
+    'area': {'text': 'Hills in the west of India, 180 km from Mumbai.', 'src': [IN_D, NS_W]},
+    'temp': {'text': 'Sauvignon Blanc: 8–10 °C. Shiraz: 16–18 °C.', 'src': [IN_B]},
+    'glass': NA('Not available: no checked source gives a glass for Nashik wine.'), 'decant': NO_DEC9('Nashik'), 'age': NO_AGE9('Nashik'),
+    'food': {'text': 'Chenin Blanc: fish curry and paneer tikka. Shiraz: kebabs, dal makhni and spicy chicken.', 'src': [NS_S, IN_B]},
+    'try': [{'id': 'in-karnataka', 'why': 'The other main wine state of India, farther south'}, {'id': 'za-stellenbosch', 'why': 'In South Africa, also known for Chenin Blanc and Shiraz'}],
+    'producers': PROD11('Nashik'),
+}
+C['in-karnataka'] = {
+    'checked': '2026-12-22',
+    'wine': 'Karnataka', 'colour': 'Red, white and sparkling', 'grape': 'Cabernet Sauvignon, Syrah, Viognier',
+    'say': [{'text': 'Karnataka', 'ipa': '/kəɹˈnɑːtəkə/ (English)', 'easy': 'kur-NAH-tuh-kuh', 'src': [WIKT5('Karnataka')]}],
+    'taste': {'text': 'One Viognier from Grover: peach, apricot, tropical fruit, flowers and a little honey.', 'src': [IN_B]},
+    'style': {'text': 'The best-known wine is La Réserve, a red blend of Cabernet Sauvignon and Shiraz.', 'src': [IN_D]},
+    'grapes': {'text': 'More than 12 wine grapes grow here, among them Cabernet Sauvignon, Merlot, Shiraz and Chenin Blanc.', 'src': [KA_I]},
+    'levels': NA('Not available: no checked source shows official quality levels for Karnataka wine.'),
+    'area': {'text': 'South-west India. The best-known vineyards are in the Nandi Hills, near Bengaluru.', 'src': [KA_T, IN_D]},
+    'temp': {'text': 'Viognier: 8–10 °C.', 'src': [IN_B]},
+    'glass': NA('Not available: no checked source gives a glass for Karnataka wine.'), 'decant': NO_DEC9('Karnataka'), 'age': NO_AGE9('Karnataka'),
+    'food': {'text': 'Viognier: yellow dal with garlic, or dhansak, a Parsi stew.', 'src': [IN_B]},
+    'try': [{'id': 'in-nashik', 'why': 'The best-known wine region of India'}, {'id': 'au-coonawarra', 'why': 'In Australia, also known for Cabernet and Shiraz'}],
+    'producers': PROD11('Karnataka'),
+}
+
 FOOD_TAGS = {'meat': 'Red meat and grills', 'poultry': 'Poultry and veal', 'pork': 'Pork and charcuterie', 'seafood': 'Fish and seafood',
              'pasta': 'Pasta and pizza', 'veg': 'Salads and vegetables', 'cheese': 'Cheese'}
 

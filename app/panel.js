@@ -47,6 +47,8 @@ const WRB_PLAIN = { Acrisols: 'weathered acid clay soils', Alisols: 'acid clay s
   Regosols: 'loose weakly developed soils', Retisols: 'soils with tongued clay', Solonchaks: 'salty soils', Solonetz: 'sodium-rich soils',
   Stagnosols: 'soils with stagnant water', Technosols: 'artificial soils', Umbrisols: 'dark acid soils', Vertisols: 'swelling clay soils' };
 export const wrbPlain = c => WRB_PLAIN[c] || c;
+// the word “official” only where every source of the text is a register, a rule book or a public body
+const isOfficial = t => !!t.sources?.length && t.sources.every(s => s.tier === 'official');
 const STATUS_LABEL = { registered: 'Registered', national_only: 'National name (no separate EU registration)', unregulated: 'Not regulated', none_found: 'No protected name found',
   applied: 'Application pending', published: 'Published, not yet registered' };
 const statusLabel = s => STATUS_LABEL[s] || s;
@@ -684,7 +686,7 @@ export async function regionSheet(id, meta) {
     const tt = sm.tasting, nose = [...(tt.nose?.primary || []), ...(tt.nose?.tertiary || [])];
     if (nose.length || tt.quality_readiness) expTasteParts.push(`<h3>Typical wine (official description)</h3>${nose.length ? `<p>${nose.map(esc).join('; ')}.</p>` : ''}${tt.quality_readiness ? `<p>${esc(tt.quality_readiness)}</p>` : ''}`);
   }
-  if (ot?.wine) expTasteParts.push(`<h3>The wine (official description)</h3>${officialText(ot.wine)}`);
+  if (ot?.wine) expTasteParts.push(`<h3>The wine${isOfficial(ot.wine) ? ' (official description)' : ''}</h3>${officialText(ot.wine)}`);
   const expTaste = expTasteParts.join('') || '<p class="note na">Not available: no official or regional wine-body tasting description has been loaded for this area yet. Checked: official GI register and regional wine bodies.</p>';
 
   // ---- Serving
@@ -719,12 +721,12 @@ export async function regionSheet(id, meta) {
   // ---- Story and history
   const hiHTML = hi ? `<p>${esc(hi.text)}</p>${hi.key_dates ? `<ul class="list">${hi.key_dates.map(k => `<li><b>${k.year}</b> ${esc(k.event)}</li>`).join('')}</ul>` : ''}` : '';
   const hlHTML = hl ? `<p>${(hl.styles || []).map(esc).join('; ')}</p>${hl.note ? `<p class="note">${escN(hl.note)}</p>` : ''}` : '';
-  const otLinkFold = ot?.link ? `<details class="fold"${!hi ? ' open' : ''}><summary>The place and its story${['unregulated', 'none_found'].includes(cl.status) ? '' : ' (official text)'}</summary>${officialText(ot.link)}</details>` : '';
+  const otLinkFold = ot?.link ? `<details class="fold"${!hi ? ' open' : ''}><summary>The place and its story${isOfficial(ot.link) ? ' (official text)' : ''}</summary>${officialText(ot.link)}</details>` : '';
   const begStory = [hiHTML + (hi ? srcList(hi.sources) : ''), hlHTML, otLinkFold].filter(Boolean).join('');
   const expStoryParts = [];
   if (cu && (cu.area || cu.oldvines)) expStoryParts.push(`<dl class="cu">${cuRow('The area', cu.area)}${cuRow('Old vines', cu.oldvines)}</dl>`);
   if (hiHTML) expStoryParts.push(`<h3>History</h3>${hiHTML}${hi.expert_note ? `<p class="note">${escN(hi.expert_note)}</p>` : ''}${srcList(hi.sources)}`);
-  if (ot?.link) expStoryParts.push(`<h3>Link to the place: history and land (official)</h3>${officialText(ot.link)}`);
+  if (ot?.link) expStoryParts.push(`<h3>Link to the place: history and land${isOfficial(ot.link) ? ' (official)' : ''}</h3>${officialText(ot.link)}`);
   if (hlHTML) expStoryParts.push(`<h3>Highlights</h3>${hlHTML}`);
   if (cl.year_created?.value != null) expStoryParts.push(`<p class="note">Established: ${cl.year_created.value}.${cl.year_created?.note ? ' ' + escN(cl.year_created.note) : ''}</p>`);
   const expStory = expStoryParts.join('') || '<p class="note na">Not available: no historical or geographical story text has been loaded from an official or regional wine-body source yet. Checked: official GI register.</p>';

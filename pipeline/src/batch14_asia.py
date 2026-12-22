@@ -37,6 +37,19 @@ XJ_G = S('https://www.decanterchina.com/en/news/first-xinjiang-wine-regions-expe
 XJ_D = S('https://www.decanter.com/sponsored/china-producer-profile-tiansai-vineyards-yanqi-basin-541338/', 'Producer profile: Tiansai Vineyards, Yanqi Basin', 'Decanter (sponsored)', 'secondary')
 HB_S = S('https://www.jamessuckling.com/wine-tasting-reports/poised-and-elegant-chinese-wines-huailai-could-hold-key-to-unlocking-greatness/', 'Poised and elegant Chinese wines: Huailai', 'JamesSuckling.com', 'secondary')
 LY_D = S('https://www.decanterchina.com/en/columns/demeis-view-wine-communication-from-a-chinese-winemaker/dragon-eyes', 'Dragon Eyes (Longyan), by Li Demei', 'Decanter China', 'secondary')
+HR_PC = S(EA + '65626', 'Technical specifications: Huanren Bing Jiu (Huanren Icewine)', 'People’s Government of Huanren Manchu Autonomous County' + VIA)
+HR_W = WYNN('northeastern-china', 'Chinese wine region: north-eastern China')
+HR_D = S('https://www.decanter.com/sponsored/china-producer-profile-golden-icewine-valley-huanren-541341/', 'Producer profile: Golden Icewine Valley, Huanren', 'Decanter (sponsored)', 'secondary')
+IN_GI = S('https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/123', 'GI application 123: Nashik Valley Wine', 'Geographical Indications Registry, Intellectual Property India')
+IN_D = S('https://www.decanter.com/premium/an-introduction-to-indian-wine-533603/', 'An introduction to Indian wine', 'Decanter', 'secondary')
+NS_W = S('https://en.wikipedia.org/wiki/Nashik_valley_wine', 'Nashik valley wine', 'Wikipedia', 'secondary')
+NS_S = S('https://sulavineyards.com/pdf/The-wines-of-sula-vineyards.pdf', 'The wines of Sula Vineyards', 'Sula Vineyards (winery)', 'secondary')
+IN_B = S('https://businesstoday.in/magazine/food/story/five-indian-wines-for-indian-food-38099-2013-02-21', 'Five Indian wines for Indian food', 'Business Today (India)', 'secondary')
+KA_T = S('https://karnatakatourism.org/en/experiences/grover-zampa-vineyards', 'Grover Zampa Vineyards', 'Karnataka Tourism')
+KA_V = S('https://www.deccanherald.com/content/532363/nandi-valley-set-wine-tourism.html', 'Nandi valley set for wine tourism', 'Deccan Herald', 'secondary')
+KA_I = S('https://www.karnataka.com/industry/wine/', 'Wine industry in Karnataka', 'Karnataka.com', 'secondary')
+BC_N = S('https://news.bjd.com.cn/2022/09/29/10171903.shtml', 'The team behind the “Beijing grapes” (in Chinese)', 'Beijing Daily', 'secondary')
+BC_I = S('https://ishs.org/ishs-article/754_8/', 'Grape breeding at the Institute of Botany, Chinese Academy of Sciences', 'S.H. Li and others, Acta Horticulturae 754 (ISHS)', 'scholarly')
 
 b13.LIKE.update({'CN': ('cn-shacheng-pu-tao-jiu', 'China'), 'IN': ('cn-shacheng-pu-tao-jiu', 'India')})
 
@@ -50,6 +63,8 @@ COUNTRY = {'jp': 'Japan', 'cn': 'China'}
 NEW_GRAPES = {
     'longyan': {'prime': 'LONGYAN', 'name': 'Longyan', 'vivc': 6896, 'colour': 'rouge', 'country': 'CHINA', 'species': 'VITIS VINIFERA LINNÉ SUBSP. SATIVA (DE CANDOLLE) HEGI', 'cls': 'vinifera',
                 'syn': ['CZHI-PU-TAO', 'DRACHENAUGE', 'DRAGON EYES', 'HINPY TAO', 'HUN-JUAN-SIN', 'LON YE', 'LONG YAN', 'LOUN IAGNE', 'LOUNIAN', 'LUN JAN', 'LUNGYEN', 'OEIL DE DRAGON', 'RYUGAN']},
+    'beichun': {'prime': 'BEICHUN', 'name': 'Beichun', 'vivc': 1086, 'colour': 'noir', 'country': 'CHINA', 'species': 'VITIS INTERSPECIFIC CROSSING', 'cls': 'interspecific', 'use': 'WINE GRAPE', 'syn': ['BEI CHUN'],
+                'parents': ['MUSCAT HAMBURG', 'VITIS AMURENSIS'], 'pedigree': 'MUSCAT HAMBURG X VITIS AMURENSIS', 'breeder': 'Beijing Botanical Garden', 'year': 1954},
 }
 # grapes a summary sheet names that can now be linked: area -> {grape: name in the sheet}
 LINK = {'cn-helanshan-dong-lu-pu-tao-jiu': {'longyan': 'Longyan'}, 'cn-shacheng-pu-tao-jiu': {'longyan': 'Longan', 'trebbiano-toscano': 'Ugni Blanc'}}
@@ -79,6 +94,12 @@ NEW = {
         'scheme': 'Autonomous region of China; its wine areas are described by the wine trade',
         'status_note': 'No checked source shows a protected wine name for Xinjiang as a whole. Two smaller areas, Turpan and Hoxud, applied for one in China. The result is not in the checked sources.',
         'sources': [XJ_W, XJ_G], 'grapes_why': 'No official grape list was found for Xinjiang.'},
+    'in-nashik': {'name': 'Nashik', 'country': 'IN', 'geonames': (1261731, 'Nashik'), 'xy': (73.79096, 19.99727), 'half': 0.3, 'level': 'Geographical indication (India)', 'status': 'national_only',
+        'scheme': 'Geographical indication, India (application 123)', 'status_note': '“Nashik Valley Wine” is a registered geographical indication of India since 4 August 2010.', 'body': 'National Horticulture Board and Nashik Valley Wine Producers Association (applicants)',
+        'sources': [IN_GI], 'grapes_why': 'The public register page shows no grape list.'},
+    'in-karnataka': {'name': 'Karnataka', 'country': 'IN', 'geonames': (6640022, 'Nandi Hills'), 'xy': (77.68278, 13.36833), 'half': 0.4, 'level': 'Wine-growing area', 'status': 'none_found',
+        'scheme': 'State of India; the Karnataka Wine Board names its wine valleys', 'status_note': 'No checked source shows a protected wine name for Karnataka. The Karnataka Wine Board names three wine valleys: Nandi, Krishna and Hampi.', 'body': 'Karnataka Wine Board',
+        'sources': [KA_V, KA_I], 'grapes_why': 'No official grape list was found for Karnataka.'},
 }
 
 A = {
@@ -165,10 +186,42 @@ A = {
         'producers': (['Amethyard', 'Canaan Winery', 'Chateau Sungod', 'Domaine Franco-Chinois', 'Martin Vineyard'], HB_S, 'A selection, not a ranking; each one is named in the source shown under it.'),
         'search': ['Shacheng', 'Hebei', 'Huailai', '河北', '怀来'],
     },
+    'cn-huanren-bing-jiu': {
+        'history': ('The first vineyards for ice wine were planted in Huanren only in 2001. The big wine company Changyu was one of the first to come. It built its own estate, Golden Icewine Valley, in 2006. China protected the name in the same year. Today a large share of the ice wine of the world comes from here, though few bottles reach the West.',
+                    [(2001, 'The first vineyards for ice wine are planted'), (2006, 'Changyu builds the estate Golden Icewine Valley'), (2006, 'China protects the name (31 December)'), (2021, 'The EU adds the name to its register (1 March)')], [HR_D, HR_PC]),
+        'year': (2006, 'China protected the name on 31 December 2006 (AQSIQ Notice (2006) No. 221). The EU register followed on 1 March 2021.', [HR_PC]),
+        'body': 'People’s Government of Huanren Manchu Autonomous County (applicant)',
+        'land': ('Huanren lies in Liaoning, in the cold north-east of China. The vines grow on gentle slopes around a lake, the Huanlong Lake.\n\nWinters are cold but not dry, and that is rare. Every year it gets cold enough, -8 °C, to freeze the grapes on the vine. The damp air keeps juice in the berries.\n\nThe soils are rich in plant food and minerals.', [HR_PC, HR_W]),
+        'wine': ('The wine is golden and clear. It smells of honey, peach and apricot. It is full and mellow, with a good balance of sweet and sour, and a long finish.', [HR_PC]),
+        'styles': {'rules': {'ageing': [RULE('Grape', 'Only Vidal'), RULE('Frost', 'The grapes freeze on the vine for more than 6 hours at -8 °C, then they are pressed'), RULE('Sugar in the juice', 'At least 36%'), RULE('Alcohol', '9–13%'), RULE('Sugar in the wine', 'At least 150 g/L'),
+                                          RULE('Fermentation', 'Slow and cool, at 10–15 °C'), RULE('Making', 'Grown, pressed, made, bottled and stored inside the area')],
+                             'note': 'Read from the English text in the EU register.'}, 'sources': [HR_PC]},
+        'list': [style('Huanren Icewine', 'Sweet white wine from frozen grapes', 'white', STILL, 'Vidal', [('vidal-blanc', 'Vidal')])],
+        'list_note': 'Read from the English text in the EU register.',
+        'producers': (['Changyu Golden Icewine Valley'], HR_D, 'The winery with a full profile in the checked source; not a ranking.'),
+        'search': ['Huanren', 'Huanren Ice Wine', 'Liaoning', '辽宁'],
+    },
+    'in-nashik': {
+        'history': ('Grapes have grown around Nashik since the 1950s, mostly to eat. A co-operative made some wine from 1987. Rajeev Samant came home from California, planted wine grapes in 1996 and founded Sula Vineyards. The first Sula wines came out in 2000. Many others followed, and people now call Nashik the wine capital of India.',
+                    [(1987, 'The co-operative Pimpane begins to make wine'), (1996, 'Rajeev Samant plants wine grapes'), (2000, 'The first Sula wines go on sale'), (2010, 'India protects the name Nashik Valley Wine (4 August)')], [NS_W, IN_D, IN_GI]),
+        'year': (2010, 'India registered the name on 4 August 2010. The application dates from 22 April 2008.', [IN_GI]),
+        'land': ('Nashik lies in the state of Maharashtra, about 180 km north-east of Mumbai. The land is hilly, 610–730 metres high, so it stays cooler.\n\nVines never sleep here, because there is no cold winter. Heavy monsoon rain falls in summer. Growers prune when the rain ends, between late August and early October. The grapes then grow through the dry, mild winter and are picked from late December on: first those for sparkling wine, then the whites, then the reds.', [NS_W, IN_D]),
+        'styles': {'rules': {'ageing': [RULE('Grapes', 'At least 80% must come from the Nashik district')], 'note': 'As told by Wikipedia from the journal of the Indian register. The public register page itself does not print the rules.'}, 'sources': [NS_W, IN_GI]},
+        'producers': (['Charosa Vineyards', 'Grover Zampa', 'Sula Vineyards', 'Vallonné Vineyards'], IN_D, 'A selection, not a ranking; each one is named in the source shown under it.'),
+        'search': ['Nashik', 'Nasik', 'Nashik Valley', 'Nashik Valley Wine', 'Dindori', 'Maharashtra'],
+    },
+    'in-karnataka': {
+        'history': ('Kanwal Grover, a businessman, fell in love with wine on trips to France. He set up vineyards in the Nandi Hills near Bengaluru in 1988, with help from Champagne. The first wines came out in 1996. In 2008, the state wrote its own wine policy, to help growers and wineries.',
+                    [(1988, 'Grover starts its vineyards in the Nandi Hills'), (1996, 'The first Grover wines go on sale'), (2008, 'The state adopts a wine policy')], [IN_D, KA_T, KA_I]),
+        'land': ('Karnataka is a large state in the south-west of India. The best-known vineyards lie in the Nandi Hills, about 920 metres high and an hour by car from Bengaluru. The height keeps them mild.\n\nFarther north, around Bijapur, the land is lower. The grapes get riper there, and the wines are fuller.\n\nThere is no cold winter, so the vines never sleep. Harvest runs from February to April.', [IN_D, KA_T, KA_I]),
+        'styles': {'rules': {'ageing': [], 'note': 'No wine rules for Karnataka were found in the checked sources.'}, 'sources': [KA_I]},
+        'producers': (['Grover Zampa Vineyards'], KA_T, 'The winery shown by the state tourist board; not a ranking.'),
+        'search': ['Karnataka', 'Nandi Hills', 'Nandi Valley', 'Bangalore', 'Bengaluru'],
+    },
 }
 YANTAI_NAMES = ['Yantai', 'Shandong', 'Penglai', '山东']
 RENAME = [('koshu', 'Kōshū', 'Koshu')]
-KNOWN_AS = {'koshu': ['Kōshū', 'Koshu'], 'muscat-bailey-a': ['MBA', 'Muscat Bailey'], 'kerner': ['Kerner'], 'longyan': ['Dragon Eyes', 'Ryugan', '龙眼'], 'marselan': ['Marselan'], 'manseng-petit-blanc': ['Petit Manseng']}
+KNOWN_AS = {'koshu': ['Kōshū', 'Koshu'], 'muscat-bailey-a': ['MBA', 'Muscat Bailey'], 'kerner': ['Kerner'], 'longyan': ['Dragon Eyes', 'Ryugan', '龙眼'], 'beichun': ['Bei Chun', '北醇'], 'welschriesling': ['Graševina', 'Olaszrizling', 'Italian Riesling', 'Laški Rizling'], 'delaware': ['Delaware'], 'marselan': ['Marselan'], 'manseng-petit-blanc': ['Petit Manseng']}
 
 
 def latin():
@@ -227,6 +280,28 @@ def link_grapes(rid, names):
     b13.b8.grape_indexes(rid, names)
 
 
+def huanren():
+    """The summary sheet says Vidal, the ice wine grape. An older step had linked the word to Merlot, which has a synonym “Vidal”."""
+    rid = 'cn-huanren-bing-jiu'
+    d = load(f'data/regions/{rid}.json')
+    d['grapes'].update(permitted=['vidal-blanc'], spec_names={'vidal-blanc': 'Vidal'})
+    save(f'data/regions/{rid}.json', d, 1)
+    m = load('data/grapes/merlot-noir.json')
+    m['regions'] = [r for r in m['regions'] if r != rid]
+    save('data/grapes/merlot-noir.json', m, 1)
+    web, fam, fac = load('data/web/grapes.json'), load('data/web/families.json'), load('data/web/facets.json')
+    web['merlot-noir'][2] = len(m['regions'])
+    for f in fam['families']:
+        for x in f['members']:
+            if x['id'] == 'merlot-noir':
+                x['regions'] = [r for r in x['regions'] if r != rid]
+    fac[rid].update(g=['vidal-blanc'], sk=['white'])
+    save('data/web/grapes.json', web)
+    save('data/web/families.json', fam)
+    save('data/web/facets.json', fac)
+    b13.b8.grape_indexes(rid, {'vidal-blanc': 'Vidal'})
+
+
 def grape_list(rid, names, note, src):
     names = {g: n for g, n in names.items()}
     for g in names:
@@ -249,6 +324,7 @@ if __name__ == '__main__':
         new_grape(gid, x)
     for rid, x in LINK.items():
         link_grapes(rid, x)
+    huanren()
     b13.place('cn-helanshan-dong-lu-pu-tao-jiu', 1797693, 'Qingtongxia', (106.01, 37.89667), 0.3)
     for rid, x in NEW.items():
         b13.new_area(rid, x)

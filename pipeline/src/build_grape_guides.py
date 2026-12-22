@@ -1757,6 +1757,47 @@ G.update({
 },
 })
 
+from batch14_asia import BC_N, BC_I, KO_D as KOD14
+LIB14 = S5('https://libationswinery.com/wine-list/', 'Wine list: Delaware', 'Libations Winery (Ohio)', 'secondary')
+SYS14 = S5('https://www.systembolaget.se/produkt/vin/640501', 'Graševina, Kutjevo 2025 (in Swedish)', 'Systembolaget', 'secondary')
+WFG14 = S5('https://winefolly.com/grapes/grasevina/', 'Graševina', 'Wine Folly', 'secondary')
+WDE14, WWE14 = WK14('Delaware_(grape)', 'Delaware (grape)'), WK14('Welschriesling', 'Welschriesling')
+G.update({
+'delaware': {
+    'grown_in': 'North-eastern United States and Japan',
+    'say': {'text': 'Delaware', 'ipa': '/ˈdɛləwɛɹ/ (English)', 'easy': 'DEL-uh-wair', 'src': [S5('https://en.wiktionary.org/wiki/Delaware', '“Delaware”, pronunciation', 'Wiktionary (CC BY-SA 4.0)', 'reliable')]},
+    'taste': {'text': 'A scent of fresh grapes. Light, fruity and often a little sweet.', 'src': [LIB14]},
+    'serving': {'na': 'Not available: no checked source gives a temperature or a glass for Delaware.', 'src': [LIB14, WDE14]},
+    'food': {'text': 'Light food: chicken, fish, mild cheese and pasta, says a winery in Ohio.', 'src': [LIB14]},
+    'food_tags': ['poultry', 'seafood', 'cheese'],
+    'history': {'text': 'It was probably found in Frenchtown, New Jersey. Abram Thomson of Delaware, a town in Ohio, made it known in the 1850s, and it took the name of the town. Its parents are not known for sure.', 'src': [WDE14, VIVC9(3498, 'Delaware')]},
+    'about': {'text': 'The berries are small and pink, and the wine is white or light pink. It becomes dry, sweet, sparkling and ice wine. In Japan and Korea, people also eat it fresh.', 'src': [WDE14]},
+    'try': [{'id': 'jp-shan-li', 'why': 'The second white grape here, after Koshu', 'src': [KOD14]}, {'id': 'jp-hokkaido', 'why': 'The rules allow it here too', 'src': [HK_PC]}],
+},
+'beichun': {
+    'grown_in': 'China, above all the south',
+    'say': {'text': 'Beichun', 'na': 'The checked pages show no pronunciation for this grape name.', 'src': [BC_N, BC_I]},
+    'taste': {'na': 'no checked source describes the taste of Beichun wine. The breeders say only that the red colour is good.', 'src': [BC_I, BC_N]},
+    'serving': {'na': 'Not available: no checked source gives a temperature or a glass for Beichun.', 'src': [BC_I, BC_N]},
+    'food': {'na': 'no checked source gives food for Beichun.', 'src': [BC_I, BC_N]},
+    'food_tags': [],
+    'history': {'text': 'Scientists in Beijing crossed Muscat Hamburg with a very hardy wild Asian vine in 1954. In the 1960s and 1970s, China had few wine grapes, and Beichun filled the gap. For a time, almost all red wine in China came from it. In 1978 it won two big science prizes.', 'src': [BC_N, VIVC9(1086, 'Beichun')]},
+    'about': {'text': 'It stands cold, damp weather and disease very well. In the north of China, growers do not have to bury it in winter. Today it is also used as a root for other vines.', 'src': [BC_I, BC_N]},
+    'try': [{'id': 'cn-helanshan-dong-lu-pu-tao-jiu', 'why': 'The rules here allow Beihong and Beimei, two grapes of the same family', 'src': [HL_PC]}],
+},
+'welschriesling': {
+    'grown_in': 'Croatia, Hungary, Austria, Slovenia and Romania; also China',
+    'say': {'text': 'Welschriesling', 'na': 'Wikipedia and Wiktionary show no pronunciation for this grape name.', 'src': [WWE14]},
+    'taste': {'text': 'Yellow pear, gooseberry, white peach and lime. Light and very fresh.', 'src': [SYS14, WFG14]},
+    'serving': {'text': '8–10 °C.', 'src': [SYS14]},
+    'food': {'text': 'Fish, shellfish, sushi, cured meat and vegetable dishes.', 'src': [SYS14, WFG14]},
+    'food_tags': ['seafood', 'vegetables'],
+    'history': {'text': 'Nobody knows for sure where it comes from. The German name means “Roman Riesling”. The vine catalogue VIVC gives Italy, and one parent, Coccalona Nera. It reached China in the 1800s.', 'src': [WWE14, VIVC9(13217, 'Welschriesling')]},
+    'about': {'text': 'In spite of its name, it is not related to the Riesling of Germany. It has many names: Graševina in Croatia, Olaszrizling in Hungary and Italian Riesling in China. It makes dry, sparkling and very sweet wines.', 'src': [WWE14, WFG14]},
+    'try': [{'id': 'hr-slavonija', 'why': 'The most planted white grape of Croatia, at home around Kutjevo', 'src': [WWE14]}, {'id': 'hu-csopak', 'why': 'On Lake Balaton, a classic place for Olaszrizling', 'src': [WWE14]}, {'id': 'cn-helanshan-dong-lu-pu-tao-jiu', 'why': 'Called Italian Riesling in the rules here', 'src': [HL_PC]}],
+},
+})
+
 if __name__ == '__main__':
     PRICE_KEY = re.compile(r'price|cost|budget|prix|preis|precio|prezzo', re.I)
     PRICE_VAL = re.compile(r'\b(?:prices?|priced|pricing|per\s+bottle)\b|[€£]\s*\d|\d\s*[€£]|\$\s*\d|\b(?:EUR|USD|GBP)\s*\d|\d\s*(?:EUR|USD|GBP)\b', re.I)

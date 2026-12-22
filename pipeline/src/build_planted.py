@@ -266,6 +266,16 @@ ASIA14_PLANTED = {
         ['cn-shacheng-pu-tao-jiu', None, 'Shacheng, Hebei (Decanter China)'],
         ['cn-helanshan-dong-lu-pu-tao-jiu', None, 'Ningxia (rule book, EU register)'],
     ],
+    'delaware': [
+        ['jp-shan-li', None, 'Yamanashi (10.3% of the white vines; Decanter)'],
+        ['jp-hokkaido', None, 'Hokkaido (rule book, UK register)'],
+        ['jp-nagano-wine', None, 'Nagano (rule book, UK register)'],
+    ],
+    'welschriesling': [
+        ['hr-slavonija', None, 'Slavonia, Croatia (Wikipedia)'],
+        ['hu-csopak', None, 'Csopak, Hungary (Wikipedia)'],
+        ['cn-helanshan-dong-lu-pu-tao-jiu', None, 'Ningxia, as Italian Riesling (rule book, EU register)'],
+    ],
 }
 
 ENCA13_PLANTED = {
