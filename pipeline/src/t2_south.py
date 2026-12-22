@@ -49,7 +49,7 @@ R = {
         'history': ('John Horrocks and Edward Gleeson planted the first vines in the 1840s. Gleeson named the town of Clare after his home county in Ireland. Jesuit priests founded the first winery, Sevenhill, in 1851 to make wine for church services, and it still works today. In 2000 a group of 13 winemakers, led by Jeffrey Grosset, chose screw caps for their best Riesling.',
                     [(1851, 'Jesuits found Sevenhill, the first winery'), (1893, 'Wendouree is founded'), (1999, 'Clare Valley is registered as a geographical indication'), (2000, '13 winemakers choose screw caps for fine Riesling')], [CVG, GIR]),
         'land': (OWN + 'the region guide by Wine Australia.\n\nThe valley lies about 130 km north of Adelaide, in the Mount Lofty Ranges. The climate is warm, with an average of 22.3 °C in January, but breezes make the nights cool. About 232 mm of rain falls in the growing season. The guide counts 11 kinds of soil, which can change within a few steps. Watervale has red earth over limestone; Polish Hill River has poor soil with broken slate.', [CVG]),
-        'rules': b10.AU_RULES('Clare Valley'), 'law': [b10.AUBL], 'search': ['clare'],
+        'rules': b10.AU_RULES('Clare Valley'), 'law': [b10.AUBL], 'search': ['clare', 'watervale', 'polish hill river'],
     },
     'au-coonawarra': {
         'history': ('John Riddoch came to the area in 1861 and planted the first vines in 1891, mostly Cabernet Sauvignon and Shiraz. A bad economy from 1901 left the wine trade weak for about 50 years. In 1951 Samuel and David Wynn bought his old property and named it Wynns Coonawarra Estate, and the region began to grow again. Its exact borders were argued over for almost ten years, until 2003.',
@@ -61,13 +61,13 @@ R = {
         'history': ('Vines first reached the island with William Bligh in 1788, but they died. Bartholomew Broughton planted the first important vineyard in 1823. The gold rush on the mainland drew people away, and the vineyards faded. The modern story began when Jean Miguet planted vines near Launceston in 1956 and Claudio Alcorso near Hobart in 1958. In 1974 Andrew Pirie founded the vineyard at Pipers River.',
                     [(1823, 'First important vineyard'), (1956, 'Jean Miguet plants vines near Launceston'), (1958, 'Claudio Alcorso plants Moorilla, near Hobart'), (1974, 'Andrew Pirie founds Pipers Brook'), (1994, 'Tasmania is registered as a geographical indication')], [TAG, GIR]),
         'land': (OWN + 'the region guide by Wine Australia.\n\nTasmania is an island south of the mainland, with sea on every side. It is Australia’s coolest wine area: the average in January is 15.6 °C. About 477 mm of rain falls in the growing season. Most vineyards lie below 100 m. The soils change from place to place: basalt gravel in the Tamar Valley, deep, loose soil at Pipers River, sandstone and schist in the Derwent Valley.', [TAG]),
-        'rules': b10.AU_RULES('Tasmania'), 'law': [b10.AUBL], 'search': ['tassie'],
+        'rules': b10.AU_RULES('Tasmania'), 'law': [b10.AUBL], 'search': ['tassie', 'tamar valley', 'pipers river'],
     },
     'nz-hawke-s-bay': {
         'history': ('Catholic missionaries of the Marist order planted the first vines in 1851. Their Mission winery, at Taradale, is still there. The stony land of Gimblett Gravels was once thought too dry for vines. It was marked out as a wine area in 2001, and is now one of New Zealand’s top areas for red wine.',
                     [(1851, 'Marist missionaries plant the first vines'), (2001, 'Gimblett Gravels is marked out'), (2018, 'Hawke’s Bay is registered as a geographical indication')], [HBP, HBF, b10.NZT, IPNZ]),
         'land': (OWN + 'the pages and guide of New Zealand Winegrowers.\n\nHawke’s Bay is on the east coast of the North Island. It is sunny, with about 2,180 hours of sun and 1,051 mm of rain a year, and the sea cools the hot summer days. Four rivers left many kinds of soil: deep gravel at Gimblett Gravels, old, poor soils at Bridge Pa, clay and limestone on the hills, and gravel along the coast. Inland, in Central Hawke’s Bay, vines grow at up to 300 m, where it is cooler.', [HBP, HBF, b10.NZT]),
-        'rules': b10.NZ_RULES('Hawke’s Bay'), 'law': [b10.NZT], 'search': ['hawkes bay', 'gimblett gravels'],
+        'rules': b10.NZ_RULES('Hawke’s Bay'), 'law': [b10.NZT], 'search': ['hawkes bay', 'gimblett gravels', 'bridge pa triangle'],
     },
     'nz-martinborough': {
         'history': ('Vines were first planted in the wider Wairarapa in 1883, but a movement against alcohol ended the trade in 1905. Much later the soil scientist Derek Milne studied the land here and found it very like Burgundy. Dry River was planted in 1979. Around 1980 a few more growers planted on the terrace beside the village, among them Ata Rangi and Martinborough Vineyard. Their Pinot Noir made the village famous.',
