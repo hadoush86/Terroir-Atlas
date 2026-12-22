@@ -104,6 +104,9 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['22 December 2026', '10.93', ['Batch 13 (England and Canada): complete pages for Sussex, Niagara Peninsula, Fraser Valley, Lake Erie North Shore and Vancouver Island, and new pages for Kent, Hampshire, Prince Edward County and the Annapolis Valley.',
+    'The four new pages are marked with one approximate point on the map. They have no outline and no satellite view yet. Lake Erie North Shore now has a point on the map too.',
+    'Grape guides for Bacchus, Ortega, Siegerrebe, Maréchal Foch, Baco Noir, Frontenac, Marquette, L’Acadie Blanc and Solaris. “Bacchus” now finds the white grape first.']],
   ['22 December 2026', '10.92', ['Batch 12 (East Europe, Georgia and Lebanon): complete pages for Kakheti, Atenuri (Kartli), Bekaa, Tokaj, Eger, Villány, Dealu Mare, Cotnari and Istria. Facts were read from the current rule books and wine offices.',
     'Grape guides for Saperavi, Rkatsiteli, Chinuri, Furmint, Hárslevelű, Kadarka, Fetească neagră, Fetească albă and Malvazija.',
     '“Istria”, “Malvazija” and “Leányka” now find the right page first. Hungarian letters are restored in grape names.']],

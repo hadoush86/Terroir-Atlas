@@ -8,6 +8,16 @@ longer works). Extra terrain tiles are served from the second site https://hadou
 sessions and are kept as they were written, so where they disagree, the newer section wins.
 
 
+## Batch 13: England and Canada (22 Dec, ta-v10-93)
+
+- `pipeline/src/batch13_england_canada.py` holds the facts, and the helper that adds a page for an area without one (`new_area`). Run it after `batch12_east.py`,
+  then `build_curated.py`, `build_grape_guides.py` and `build_planted.py`.
+- Substitutions: Okanagan was done already (Prince Edward County took its place). Simcoe is only an emerging area without a name of its own in the VQA rules: Lake Erie North Shore was done instead.
+  Vancouver Island was added as the ninth region. The Geisenheim 318 grown in Canada has no record in the atlas or in the vine catalogue searches: Solaris was done instead.
+- New pages have one approximate point (GeoNames), no outline and no satellite tile.
+- British Columbia changed the share of local grapes for a named area from 95% to 85% in July 2025 (B.C. Reg. 118/2025). Many web pages still give the old figure.
+- Gaps shown as “Not available”: serving for the Canadian regions and most of the nine grapes, food for Hampshire and Fraser Valley, and the pronunciation of four grapes.
+
 ## Batch 12: East Europe, Georgia and Lebanon (22 Dec, ta-v10-92)
 
 - `pipeline/src/batch12_east.py` holds the facts, wine lists, tasting words, ageing steps and search names. Run it after `batch11_spain_italy.py`,
