@@ -215,7 +215,7 @@ def apply(rid, x):
                 s['note'] = re.sub(rf'Machine translation \(Argos Translate, offline\) of the official {lang} text;', f'Translated for this atlas from the official {lang} text;', s['note'])
     if not d.get('styles'):  # Crete: no rules record yet
         d['styles'] = {'eu_categories': x['eu_categories'], 'rules': {}, 'sources': []}
-    d['styles']['rules'] = {**{k: v for k, v in (d['styles'].get('rules') or {}).items() if k.startswith(('max_yield', 'min_'))}, **x['rules']}
+    d['styles']['rules'] = {**{k: v for k, v in (d['styles'].get('rules') or {}).items() if k.startswith(('max_yield', 'min_', 'irrigation', 'yields'))}, **x['rules']}
     d['styles']['sources'] = [sp] + [s for s in d['styles'].get('sources', []) if s['url'] != sp['url']]
     g = d['grapes']
     for i, n in (x.get('add') or {}).items():

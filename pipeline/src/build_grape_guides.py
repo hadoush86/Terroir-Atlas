@@ -1799,7 +1799,7 @@ G.update({
 })
 
 # ---- Batch 15: France and Italy, third round ----
-from batch15_france_italy import AN_PC as ANJ15, CA_PC as CAH15
+from batch15_france_italy import LG_PC as LGP15, AN_PC as ANJ15, CA_PC as CAH15
 WPR15 = lambda page, name: S5(f'https://en.wikipedia.org/wiki/{page}', name, 'Wikipedia', 'secondary')
 VGR15 = S5('https://vinsdeloire.fr/en/grape-varieties/grolleau', 'Grolleau', 'Vins de Loire (InterLoire)')
 VAN15 = S5('https://www.vinsdeloire.fr/en/wine/anjou', 'Anjou', 'Vins de Loire (InterLoire)')
@@ -1808,7 +1808,6 @@ TCT15 = S5('https://tablascreek.com/story/vineyard_and_winemaking/grapes/tannat'
 WFT15 = S5('https://winefolly.com/grapes/tannat/', 'Tannat', 'Wine Folly', 'secondary')
 MDH15 = S5('https://www.hachette-vins.com/tout-sur-le-vin/appellations-vins/307/madiran', 'AOC Madiran (in French)', 'Hachette Vins (wine guide)', 'secondary')
 SCA15 = S5('https://www.systembolaget.se/225711', 'Carignan Vieilles Vignes 2023 (in Swedish)', 'Systembolaget', 'secondary')
-CIV15 = S5('https://www.languedoc-wines.com/en/aoc/languedoc', 'AOP Languedoc (in French)', 'Conseil Interprofessionnel des Vins du Languedoc (CIVL)')
 IRC15 = S5('https://www.vins-rhone.com/en/carignan-grape-variety', 'Carignan', 'Inter Rhône')
 G.update({
 'grolleau-noir': {
@@ -1842,7 +1841,51 @@ G.update({
     'food_tags': ['meat'],
     'history': {'text': 'It probably comes from Aragón in Spain and is named after the town of Cariñena. After the vine pest of the 1800s, it spread in France. In 1988 it was the most planted grape of the country. Then the EU paid growers to pull out vines, and many were lost.', 'src': [WCA15]},
     'about': {'text': 'It needs a lot of heat, but it can live with drought and wind. Good wines come from poor, dry hillsides, often from old vines. In Rioja it is called Mazuelo, in Catalonia Samsó or Carinyena, in Sardinia Carignano.', 'src': [IRC15, WCA15]},
-    'try': [{'id': 'fr-languedoc', 'why': 'Carignan is one of the main red grapes here', 'src': [CIV15]}, {'id': 'es-priorat', 'why': 'Strong Spanish reds with Garnacha', 'src': [WCA15]}, {'id': 'it-carignano-del-sulcis', 'why': 'The Carignan of Sardinia', 'src': [WCA15]}],
+    'try': [{'id': 'fr-languedoc', 'why': 'Carignan is part of many red blends here', 'src': [LGP15]}, {'id': 'es-priorat', 'why': 'Strong Spanish reds with Garnacha', 'src': [WCA15]}, {'id': 'it-carignano-del-sulcis', 'why': 'The Carignan of Sardinia', 'src': [WCA15]}],
+},
+})
+
+VBE15 = S5('https://hachette-vins.com/tout-sur-le-vin/appellations-vins/266/clairette-de-bellegarde', 'AOC Clairette de Bellegarde (in French)', 'Hachette Vins (wine guide)', 'secondary')
+IRB15 = S5('https://www.vins-rhone.com/en/clairette-blanche-grape-variety', 'Clairette blanche', 'Inter Rhône')
+WCL15, WPE15, WMO15 = WPR15('Clairette_blanche', 'Clairette blanche'), WPR15('Pecorino_(grape)', 'Pecorino (grape)'), WPR15('Montepulciano_(grape)', 'Montepulciano (grape)')
+SPE15 = S5('https://www.systembolaget.se/79185', 'Boira Pecorino (in Swedish)', 'Systembolaget', 'secondary')
+SMO15 = S5('https://www.systembolaget.se/9494001', 'Cirelli Montepulciano d’Abruzzo 2025 (in Swedish)', 'Systembolaget', 'secondary')
+ABR15 = S5('https://aisitalia.it/Disciplinari/Abruzzo/DOC/Abruzzo.pdf', 'Disciplinare di produzione: Abruzzo (in Italian)', 'Associazione Italiana Sommelier', 'reliable')
+CER15 = S5('https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625', 'Cerasuolo d’Abruzzo, rule books of Italian wines (in Italian)', 'MASAF, Italian Ministry of Agriculture')
+MAB15 = S5('https://aisitalia.it/Disciplinari/Abruzzo/DOC/Montepulciano%20d%27Abruzzo.pdf', 'Disciplinare di produzione: Montepulciano d’Abruzzo (in Italian)', 'Associazione Italiana Sommelier', 'reliable')
+G.update({
+'clairette-blanche': {
+    'grown_in': 'Southern France: Rhône, Languedoc and Provence',
+    'say': {'text': 'Clairette', 'ipa': '[klɛʁɛt] (French)', 'easy': 'kleh-RET', 'src': [WCL15]},
+    'taste': {'text': 'Apple, lime blossom, fennel, apricot and peach. Round, with low acidity and a slightly bitter end.', 'src': [IRB15, VBE15]},
+    'serving': {'text': '8–10 °C for Clairette de Bellegarde.', 'src': [VBE15]},
+    'food': {'text': 'Shellfish, fish in sauce, and goat’s cheese.', 'src': [VBE15]},
+    'food_tags': ['seafood', 'cheese'],
+    'history': {'text': 'It is one of the oldest grapes of southern France. The underside of its leaves has white hairs, and the name comes from there. It was often used to make vermouth, a wine with herbs.', 'src': [IRB15, WCL15]},
+    'about': {'text': 'It likes dry land. The wine is high in alcohol and low in acidity, so growers often mix it with fresher grapes. Clairette de Bellegarde is made from Clairette alone.', 'src': [WCL15, VBE15]},
+    'try': [{'id': 'fr-clairette-de-bellegarde', 'why': 'Dry white wine from Clairette alone', 'src': [VBE15]}, {'id': 'fr-clairette-du-languedoc', 'why': 'Mostly dry, sometimes sweet', 'src': [S5('https://www.hachette-vins.com/tout-sur-le-vin/appellations-vins/267/clairette-du-languedoc', 'AOC Clairette du Languedoc (in French)', 'Hachette Vins (wine guide)', 'secondary')]}, {'id': 'fr-chateauneuf-du-pape', 'why': 'One of the white grapes in a famous blend', 'src': [WCL15]}],
+},
+'pecorino': {
+    'grown_in': 'Central Italy: Marche and Abruzzo',
+    'say': {'text': 'Pecorino', 'ipa': '/pe.koˈri.no/ (Italian)', 'easy': 'peh-koh-REE-noh', 'src': [WIKT5('pecorino')]},
+    'taste': {'text': 'Pear, peach, almond, white flowers and citrus.', 'src': [SPE15]},
+    'serving': {'text': '8–10 °C.', 'src': [SPE15]},
+    'food': {'text': 'Fish, shellfish, salads, and pasta with tomato.', 'src': [SPE15]},
+    'food_tags': ['seafood', 'vegetables', 'pasta'],
+    'history': {'text': 'It is an old grape from the hills around Arquata del Tronto in the Marche. In the 1980s, the grower Guido Cocci Grifoni began to use it widely. In 1997, Luigi Cataldi Madonna was the first in Abruzzo to print its name on a label.', 'src': [WPE15]},
+    'about': {'text': 'The name is like that of the sheep’s cheese. People say that sheep (“pecore”) liked to eat the grapes. In 2000, only 87 hectares were left in Italy.', 'src': [WPE15]},
+    'try': [{'id': 'it-offida', 'why': 'Here Pecorino is at least 85% of the wine', 'src': [WPE15]}, {'id': 'it-abruzzo', 'why': 'The rules allow a wine named after Pecorino', 'src': [ABR15]}, {'id': 'it-falerio', 'why': 'Another white of the Marche with Pecorino', 'src': [WPE15]}],
+},
+'montepulciano': {
+    'grown_in': 'Central Italy: Abruzzo and the Marche',
+    'say': {'text': 'Montepulciano', 'ipa': '[ˌmontepulˈtʃaːno] (Italian)', 'easy': 'mon-teh-pool-CHAH-noh', 'src': [WMO15]},
+    'taste': {'text': 'Dark cherry, raspberry and blueberry, with spice and liquorice. Deep colour and soft acidity.', 'src': [SMO15, WMO15]},
+    'serving': {'text': '16–18 °C.', 'src': [SMO15]},
+    'food': {'text': 'Pork, lamb, pizza and vegetable dishes.', 'src': [SMO15]},
+    'food_tags': ['meat', 'vegetables'],
+    'history': {'text': 'The grape has the name of a town in Tuscany, but it probably comes from Abruzzo. Many people took it for Sangiovese, until DNA tests showed that they are different.', 'src': [WMO15]},
+    'about': {'text': 'Do not mix it up with Vino Nobile di Montepulciano: that Tuscan wine is made mostly from Sangiovese. The grape ripens late, so it is rare in the cool north. In Abruzzo it also gives a pink wine, Cerasuolo.', 'src': [WMO15, CER15]},
+    'try': [{'id': 'it-montepulciano-d-abruzzo', 'why': 'The best-known red from this grape', 'src': [MAB15]}, {'id': 'it-rosso-conero', 'why': 'Red from the Marche, near the sea', 'src': [WMO15]}, {'id': 'it-cerasuolo-d-abruzzo', 'why': 'The pink wine of Abruzzo', 'src': [CER15]}],
 },
 })
 

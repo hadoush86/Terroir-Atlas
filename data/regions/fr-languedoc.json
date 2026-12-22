@@ -23,10 +23,27 @@
   "register_id": "PDO-FR-A0922",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1985,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-0b3e8099-c716-4fba-aa3a-bf1572cf9fab/telechargement",
+     "title": "Cahier des charges: Languedoc, 6 December 2019 (in French)",
+     "publisher": "Ministère de l'Agriculture (BO Agri)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.languedoc-wines.com/en/aoc/languedoc",
+     "title": "AOP Languedoc (in French)",
+     "publisher": "Conseil Interprofessionnel des Vins du Languedoc (CIVL)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "First recognised on 24 December 1985 as Coteaux du Languedoc. A decree of 30 April 2007 gave it the name Languedoc and a larger area."
   },
-  "governing_body": null,
+  "governing_body": "Conseil Interprofessionnel des Vins du Languedoc (CIVL)",
   "eu_protection_date": "2009-08-01",
   "status_note": "INAO categories: Vin primeur, Vin tranquille"
  },
@@ -117,7 +134,7 @@
    "viura"
   ],
   "unresolved": [],
-  "note": "Every variety the product specification permits. Which of them are the main grapes, and any blending rules, are not read from the specification yet.",
+  "note": "Every variety the rule book permits, with its part in the wine shown below.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -165,7 +182,154 @@
    "assyrtiko": "Assyrtiko",
    "carignan-gris": "Carignan Gris"
   },
-  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)"
+  "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
+  "roles": [
+   {
+    "wine": "rouges",
+    "wine_en": "red wines",
+    "principal": [
+     {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
+     },
+     {
+      "name": "Lledoner Pelut",
+      "id": "garnacha-peluda"
+     },
+     {
+      "name": "Mourvèdre",
+      "id": "monastrell"
+     },
+     {
+      "name": "Syrah",
+      "id": "syrah"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Carignan",
+      "id": "carignan-noir"
+     },
+     {
+      "name": "Cinsaut",
+      "id": "cinsaut"
+     },
+     {
+      "name": "Counoise",
+      "id": "counoise"
+     },
+     {
+      "name": "Grenache Gris",
+      "id": "garnacha-roja"
+     },
+     {
+      "name": "Morrastel",
+      "id": "graciano"
+     },
+     {
+      "name": "Piquepoul Noir",
+      "id": "piquepoul-noir"
+     },
+     {
+      "name": "Rivairenc",
+      "id": "aspiran-noir"
+     },
+     {
+      "name": "Terret Noir",
+      "id": "terret-noir"
+     },
+     {
+      "name": "Agiorgitiko",
+      "id": "agiorgitiko"
+     },
+     {
+      "name": "Calabrese",
+      "id": "calabrese"
+     },
+     {
+      "name": "Marselan",
+      "id": "marselan"
+     }
+    ]
+   },
+   {
+    "wine": "blancs",
+    "wine_en": "white wines",
+    "principal": [
+     {
+      "name": "Bourboulenc",
+      "id": "bourboulenc"
+     },
+     {
+      "name": "Clairette",
+      "id": "clairette-blanche"
+     },
+     {
+      "name": "Grenache Blanc",
+      "id": "garnacha-blanca"
+     },
+     {
+      "name": "Marsanne",
+      "id": "marsanne"
+     },
+     {
+      "name": "Piquepoul Blanc",
+      "id": "piquepoul-blanc"
+     },
+     {
+      "name": "Roussanne",
+      "id": "roussanne"
+     },
+     {
+      "name": "Tourbat",
+      "id": "tourbat"
+     },
+     {
+      "name": "Vermentino",
+      "id": "vermentino"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Carignan Blanc",
+      "id": "carignan-blanc"
+     },
+     {
+      "name": "Grenache Gris",
+      "id": "garnacha-roja"
+     },
+     {
+      "name": "Macabeu",
+      "id": "viura"
+     },
+     {
+      "name": "Muscat À Petits Grains Blancs",
+      "id": "muscat-a-petits-grains-blancs"
+     },
+     {
+      "name": "Terret Blanc",
+      "id": "terret-blanc"
+     },
+     {
+      "name": "Viognier",
+      "id": "viognier"
+     },
+     {
+      "name": "Assyrtiko",
+      "id": "assyrtiko"
+     }
+    ]
+   }
+  ],
+  "roles_not_in_version": [],
+  "roles_source": {
+   "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-0b3e8099-c716-4fba-aa3a-bf1572cf9fab/telechargement",
+   "title": "Cahier des charges: Languedoc, 6 December 2019 (in French)",
+   "publisher": "Ministère de l'Agriculture (BO Agri)",
+   "accessed": "2026-12-22",
+   "tier": "official"
+  },
+  "roles_version": "6 December 2019"
  },
  "styles": {
   "eu_categories": [
@@ -174,9 +338,30 @@
   "rules": {
    "max_yield_hl_ha": 70.0,
    "min_planting_density_vines_ha": 4000.0,
-   "irrigation": "allowed"
+   "irrigation": "allowed",
+   "ageing": [
+    {
+     "term": "Primeur",
+     "rule": "The word “primeur” or “nouveau” may stand on young wines of the year"
+    },
+    {
+     "term": "Village and area names",
+     "rule": "Red wine with one of these names must age longer, for most until 15 May or 15 August after the harvest"
+    },
+    {
+     "term": "Yield",
+     "rule": "At most 60 hl per hectare for red and rosé, 70 for white"
+    }
+   ]
   },
   "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-0b3e8099-c716-4fba-aa3a-bf1572cf9fab/telechargement",
+    "title": "Cahier des charges: Languedoc, 6 December 2019 (in French)",
+    "publisher": "Ministère de l'Agriculture (BO Agri)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
     "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
@@ -188,17 +373,74 @@
   ]
  },
  "gaps": {
-  "items": [
+  "items": [],
+  "checks": [],
+  "checked": "2026-12-22"
+ },
+ "official_texts": {
+  "wine": {
+   "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-0b3e8099-c716-4fba-aa3a-bf1572cf9fab/telechargement",
+     "title": "Cahier des charges: Languedoc, 6 December 2019 (in French)",
+     "publisher": "Ministère de l'Agriculture (BO Agri)",
+     "accessed": "2026-12-22",
+     "tier": "official",
+     "note": "Translated for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "text": "Languedoc can be red, rosé or white. All are dry blends of two or more grapes.\n\nReds have a medium to deep colour. They smell of red and black fruit, spice and toast, and the tannins are ripe. Most keep for two to five years. Reds with a village or area name on the label are more concentrated and must age before they are sold.\n\nRosés are bright, tasty and round. Syrah, Cinsaut and Grenache are the main grapes.\n\nWhites are pale and round, with exotic fruit, citrus, white flowers or dried fruit.",
+   "translated_by": "editorial",
+   "original": "La production se décline dans les trois couleurs, répartie pour 60 % en vins rouges, 20 % en vins rosés et 20 % en vins blancs. Les natures des sols, les conditions climatiques, générant en particulier le rationnement hydrique durant la maturité du raisin, les critères définis pour la délimitation parcellaire, l’encépagement, les méthodes culturales et les rendements donnent une famille de vins marqués par leur milieu naturel. Les vins rouges, toujours issus de l’assemblage de plusieurs cépages, offrent une couleur d’intensité moyenne à profonde, une palette d’arômes allant des fruits rouges et noirs jusqu’aux notes épicées et torréfiées et une structure soutenue avec des tanins mûrs. Leur potentiel de conservation se situe en moyenne entre 2 ans et 5 ans. Les vins rouges bénéficiant d’une dénomination géographique complémentaire, produits avec des règles de production affinées, sont concentrés, avec des nuances plus spécifiques et une structure tannique qui nécessite un élevage. Les vins rosés, sont issus d’un assemblage d’au moins deux cépages, principalement les cépages syrah N, cinsaut N et grenache N. Vinifiés par pressurage direct, courte macération ou saignée, leur robe est naturellement brillante. Ils affichent une complexité aromatique, et sont friands et ronds au goût. Les vins blancs sont, eux aussi, secs. Ils sont issus d’un assemblage principalement des cépages clairette B, grenache blanc B, marsanne B, roussanne B, vermentino B. Ils présentent le plus souvent une robe claire, une rondeur typiquement languedocienne et des arômes qui évoquent les fruits exotiques, les agrumes, les fleurs blanches ou les fruits secs.",
+   "lang": "fr",
+   "machine_translated": true
+  },
+  "link": {
+   "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-0b3e8099-c716-4fba-aa3a-bf1572cf9fab/telechargement",
+     "title": "Cahier des charges: Languedoc, 6 December 2019 (in French)",
+     "publisher": "Ministère de l'Agriculture (BO Agri)",
+     "accessed": "2026-12-22",
+     "tier": "official",
+     "note": "Translated for this atlas from the official French text; the original is shown alongside."
+    }
+   ],
+   "text": "The area follows the Mediterranean Sea for 200 kilometres, from Nîmes to the Spanish border. Mountains stand behind it, from the Cévennes to the Pyrenees.\n\nSummers are hot and dry, and winters are mild. Rain falls mostly in autumn: 400 millimetres a year in the driest places, 900 near the mountains. The winds Mistral, Cers and Tramontane bring sun. Damp air from the sea cools the grapes before the harvest.\n\nThere are many kinds of ground: river terraces, schist and limestone. The soils are poor and stony, and water drains away well. Around the vines grow pines, green oaks, olive trees and the wild herbs of the garrigue.",
+   "translated_by": "editorial",
+   "original": "Le long du Golfe du Lion, sur 200 kilomètres de Nîmes à la frontière espagnole, la zone géographique de l’appellation d’origine contrôlée « Languedoc » s’étend en arc de cercle sur les départements de l’Aude, du Gard, de l’Hérault et des Pyrénées-Orientales, limitée, du nord-est au sud, par un relief continu des Cévennes aux Pyrénées, regroupant les monts du Larzac, de l’Espinouse, la Montagne Noire et le massif des Corbières. Le réseau hydrographique est dense avec une vingtaine de fleuves côtiers et de rivières, tous convergents vers la mer Méditerranée, et dont les principaux sont le Vidourle, l’Hérault, l’Orb, l’Aude, l’Agly, le Tech et la Têt. Ce réseau hydrographique a modelé les reliefs et les paysages. Le climat, typiquement méditerranéen, est caractérisé par des étés chauds et secs, avec un creux pluviométrique estival marqué et déterminant dans le cycle de la vigne et, des hivers doux. Il connait deux périodes de pluies, une principale en automne qui revêt parfois des caractères diluviens et une plus étalée au printemps. En limite nord-ouest de la zone géographique, autour de Limoux et de la zone géographique de l’appellation d’origine contrôlée « Cabardès », les influences océaniques sont plus marquées, avec des pluies étalées tout au long de l’année. La pluviométrie augmente avec l’altitude et la distance à la mer, mais aussi de l’ouest vers l’est. Les zones les plus sèches disposent d’une pluviométrie annuelle de 400 millimètres, alors que celle-ci est de 900 millimètres en piémont, tout en gardant la même répartition. La somme des températures, durant le cycle végétatif de la vigne, est particulièrement élevée. La période favorable à la végétation est longue et varie en fonction de l’altitude. Compte tenu des objectifs de rendement, éclairement et température ne sont pas des facteurs limitants. […]",
+   "lang": "fr",
+   "machine_translated": true
+  }
+ },
+ "history": {
+  "text": "Greeks brought vines here about seven centuries before our era, close to ports such as Agde. Then the Roman road Via Domitia passed through, and Roman jars show a busy wine trade. From 1680, a canal, the Canal du Midi, took wine to new markets, and in the 19th century the railway did. The plains filled with vines. Then phylloxera came, and in the early 20th century wine sold badly. Growers built co-operative cellars. From 1951, the best hill villages planted Grenache, Mourvèdre and Syrah again.",
+  "key_dates": [
    {
-    "what": "Wine types",
-    "why": "No single document for this appellation in the EU register, so its styles are not listed here yet."
+    "year": 1680,
+    "event": "Wine begins to travel on the Canal du Midi"
    },
    {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 2009-08-01; that is the register's date, often later than the name's own history."
+    "year": 1951,
+    "event": "The first hill villages win the quality label VDQS (1951–1955)"
+   },
+   {
+    "year": 1985,
+    "event": "Recognised as Coteaux du Languedoc (24 December)"
+   },
+   {
+    "year": 2007,
+    "event": "New name, Languedoc, and a larger area (30 April)"
    }
   ],
-  "checks": [],
-  "checked": "2026-12-15"
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-0b3e8099-c716-4fba-aa3a-bf1572cf9fab/telechargement",
+    "title": "Cahier des charges: Languedoc, 6 December 2019 (in French)",
+    "publisher": "Ministère de l'Agriculture (BO Agri)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }

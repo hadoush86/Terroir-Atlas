@@ -22,6 +22,15 @@ CA_PC = CDC(3920, 'Cahors')
 CA_HI = S('https://vindecahors.fr/en/cahors-vineyard/history/', 'History of Cahors wine', 'Union Interprofessionnelle du Vin de Cahors (UIVC)')
 CA_V = S('https://vindecahors.fr/en/cahors-vineyard', 'Cahors vineyard', 'Union Interprofessionnelle du Vin de Cahors (UIVC)')
 
+MD_PC = S('https://info.agriculture.gouv.fr/boagri/document_administratif-394c9c74-735a-4ba0-a779-2e713e1a1801/telechargement', 'Cahier des charges: Madiran, 26 November 2025 (in French)', "Ministère de l'Agriculture (BO Agri)")
+LG_PC = S('https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-0b3e8099-c716-4fba-aa3a-bf1572cf9fab/telechargement', 'Cahier des charges: Languedoc, 6 December 2019 (in French)', "Ministère de l'Agriculture (BO Agri)")
+LG_C = S('https://www.languedoc-wines.com/en/aoc/languedoc', 'AOP Languedoc (in French)', 'Conseil Interprofessionnel des Vins du Languedoc (CIVL)')
+PR_PC = CDC(3911, 'Côtes de Provence')
+PR_C = S('https://www.vinsdeprovence.com/en/appellations/cotes-de-provence', 'Côtes de Provence', 'Conseil Interprofessionnel des Vins de Provence (CIVP)')
+PR_T = S('https://www.tastefrance.com/essentials/wine-and-spirits/cotes-de-provence', 'Côtes de Provence', 'Taste France (French Ministry of Agriculture)')
+LG_H, PR_H = HACH(270, 'languedoc', 'Languedoc'), HACH(281, 'cotes-de-provence', 'Côtes de Provence')
+GR, SY, MO, CI, CA = ('garnacha-tinta', 'Grenache'), ('syrah', 'Syrah'), ('monastrell', 'Mourvèdre'), ('cinsaut', 'Cinsaut'), ('carignan-noir', 'Carignan')
+LL, CL = ('garnacha-peluda', 'Lledoner Pelut'), ('clairette-blanche', 'Clairette')
 CF, CS, CHEN, CHAR, SAUV = ('cabernet-franc', 'Cabernet franc'), ('cabernet-sauvignon', 'Cabernet-sauvignon'), ('chenin-blanc', 'Chenin'), ('chardonnay-blanc', 'Chardonnay'), ('sauvignon-blanc', 'Sauvignon')
 
 R = {
@@ -67,14 +76,72 @@ R = {
         'version': '24 October 2011', 'roles': [('rouges', 'all wines', [('cot', 'Cot')], [('merlot-noir', 'Merlot'), ('tannat', 'Tannat')])],
         'styles': {'Cahors': 'Dry red wine, sold from 15 March after the harvest'},
         'rule': {'Cahors': 'At least 70% Malbec; Merlot and Tannat for the rest'},
-        'rules': {'ageing': [RULE('All wines', 'Aged until at least 1 March after the harvest; on sale from 15 March'), RULE('Making', 'The berries must be taken off their stems'), RULE('Yield', 'At most 60 hl per hectare')]},
+        'rules': {'ageing': [RULE('All wines', 'Aged until at least 1 March after the harvest; on sale from 15 March'), RULE('Making', 'The berries must be taken off their stems')]},
         'note': 'Read from the rule book of 2011.',
         'summary': 'Dark reds from Malbec with black fruit and spice and often strong tannin; with age, dried fruit and truffle.',
     },
+    # ---- chunk 2 ----
+    'fr-madiran': {
+        'spec': MD_PC, 'body': 'Section Madiran of the Interprofession des Vins du Sud-Ouest (IVSO)',
+        'year': (1948, 'Recognised by the decree of 10 July 1948.', [MD_PC]),
+        'history': ('The papers of the priory of Madiran show vines everywhere at the start of the 13th century. From the 15th century, the wine went up the valley to the people of the Pyrenees, who wanted dark, strong red wine. They paid with wood and later with building stone. In the 17th century, the wine also sailed to the French Antilles. It was strong enough for the long, hot journey. Tannat joined the older grapes in the 18th century. In the 20th century, plant disease, two wars and maize fields made the vineyard small. Since the 1980s it has slowly grown again.',
+                    [(1744, 'The wine is first called “Madiran” in writing'), (1906, 'Growers of Madiran found their association'), (1948, 'Madiran is recognised (10 July)'), (1950, 'The co-operative cellar of Crouseilles opens')], [MD_PC]),
+        'wine': 'Madiran is a still red wine, made mostly from Tannat.\n\nThe berries are taken off their stems, and the wine must rest until 15 April. This makes the tannins softer before the wine is sold.\n\nThe young wine often smells of red and black fruit. It is fresh and fruity. Later it shows candied fruit and spices. It is round and rich, but the finish is always fresh. It has the structure to age well.',
+        'link': 'The area lies south and west of the river Adour, at the foot of the Pyrenees. Five long ridges run from north to south. It covers 37 villages in three départements.\n\nThe weather is mild and rather wet, with cool springs. Summers and autumns are warm and often dry. In late summer and autumn, a warm, dry wind blows from the south about one day in three.\n\nThe steep slopes face west and have clay and limestone soils. The gentle slopes and the tops have acidic, silty soils, with pebbles in some places. Vines grow in small plots between woods and maize fields.',
+        'version': '26 November 2025', 'roles': [('rouges', 'all wines', [('tannat', 'Tannat')], [CF, CS, ('fer', 'Fer'), ('manseng-noir', 'Manseng Noir')])],
+        'add': {'manseng-noir': 'Manseng Noir'},
+        'styles': {'Madiran': 'Dry red wine, sold from 1 May after the harvest'},
+        'rule': {'Madiran': 'At least 60% Tannat; Cabernet Franc, Cabernet Sauvignon, Fer and Manseng Noir for the rest'},
+        'rules': {'ageing': [RULE('All wines', 'Aged until at least 15 April after the harvest; on sale from 1 May'), RULE('Making', 'The berries must be taken off their stems')]},
+        'note': 'Read from the rule book of November 2025.',
+        'shares': [{'wine': 'all wines (red)', 'grapes': [{'name': 'Tannat', 'min': 60, 'role': 'principal'}, *[{'name': n, 'role': 'accessory'} for n in ('Cabernet Franc', 'Cabernet Sauvignon', 'Fer', 'Manseng Noir')]], 'basis': 'blend', 'src': 'Le cépage tannat N représente au moins 60 % de l’assemblage des vins.'}],
+        'tasting': [wine('Madiran', 'Red', 'red', 'still', None, 'red and black fruit, fresh and fruity; later candied fruit and spices', 'round and rich, always with a fresh finish; keeps well', 'Leur profil aromatique souvent marqué par les fruits rouges et noirs donne des vins frais et fruités. Il évolue généralement vers des arômes complexes de fruits confits, d’épices. Ils possèdent un bon potentiel de garde, grâce à leur structure. En bouche, ces vins allient rondeur et richesse, mais toujours avec une finale fraîche.')],
+        'steps': [], 'somm_notes': 'Tasting words and shares read from the rule book of November 2025.',
+        'summary': 'Reds led by Tannat with red and black fruit, later candied fruit and spice; rich, with a fresh finish, and made to keep.',
+    },
+    'fr-languedoc': {
+        'spec': LG_PC, 'body': 'Conseil Interprofessionnel des Vins du Languedoc (CIVL)',
+        'year': (1985, 'First recognised on 24 December 1985 as Coteaux du Languedoc. A decree of 30 April 2007 gave it the name Languedoc and a larger area.', [LG_PC, LG_C]),
+        'history': ('Greeks brought vines here about seven centuries before our era, close to ports such as Agde. Then the Roman road Via Domitia passed through, and Roman jars show a busy wine trade. From 1680, a canal, the Canal du Midi, took wine to new markets, and in the 19th century the railway did. The plains filled with vines. Then phylloxera came, and in the early 20th century wine sold badly. Growers built co-operative cellars. From 1951, the best hill villages planted Grenache, Mourvèdre and Syrah again.',
+                    [(1680, 'Wine begins to travel on the Canal du Midi'), (1951, 'The first hill villages win the quality label VDQS (1951–1955)'), (1985, 'Recognised as Coteaux du Languedoc (24 December)'), (2007, 'New name, Languedoc, and a larger area (30 April)')], [LG_PC]),
+        'wine': 'Languedoc can be red, rosé or white. All are dry blends of two or more grapes.\n\nReds have a medium to deep colour. They smell of red and black fruit, spice and toast, and the tannins are ripe. Most keep for two to five years. Reds with a village or area name on the label are more concentrated and must age before they are sold.\n\nRosés are bright, tasty and round. Syrah, Cinsaut and Grenache are the main grapes.\n\nWhites are pale and round, with exotic fruit, citrus, white flowers or dried fruit.',
+        'link': 'The area follows the Mediterranean Sea for 200 kilometres, from Nîmes to the Spanish border. Mountains stand behind it, from the Cévennes to the Pyrenees.\n\nSummers are hot and dry, and winters are mild. Rain falls mostly in autumn: 400 millimetres a year in the driest places, 900 near the mountains. The winds Mistral, Cers and Tramontane bring sun. Damp air from the sea cools the grapes before the harvest.\n\nThere are many kinds of ground: river terraces, schist and limestone. The soils are poor and stony, and water drains away well. Around the vines grow pines, green oaks, olive trees and the wild herbs of the garrigue.',
+        'version': '6 December 2019',
+        'roles': [('rouges', 'red wines', [GR, LL, MO, SY], [CA, CI, ('counoise', 'Counoise'), ('garnacha-roja', 'Grenache Gris'), ('graciano', 'Morrastel'), ('piquepoul-noir', 'Piquepoul Noir'), ('aspiran-noir', 'Rivairenc'), ('terret-noir', 'Terret Noir'), ('agiorgitiko', 'Agiorgitiko'), ('calabrese', 'Calabrese'), ('marselan', 'Marselan')]),
+                  ('blancs', 'white wines', [('bourboulenc', 'Bourboulenc'), CL, ('garnacha-blanca', 'Grenache Blanc'), ('marsanne', 'Marsanne'), ('piquepoul-blanc', 'Piquepoul Blanc'), ('roussanne', 'Roussanne'), ('tourbat', 'Tourbat'), ('vermentino', 'Vermentino')],
+                   [('carignan-blanc', 'Carignan Blanc'), ('garnacha-roja', 'Grenache Gris'), ('viura', 'Macabeu'), ('muscat-a-petits-grains-blancs', 'Muscat À Petits Grains'), ('terret-blanc', 'Terret Blanc'), ('viognier', 'Viognier'), ('assyrtiko', 'Assyrtiko')])],
+        'list': [style('Languedoc rouge', 'Dry red wine', 'red', STILL, 'Two or more grapes; at least 40% Grenache, Lledoner Pelut, Mourvèdre and Syrah together, and none above 80%', [GR, SY, MO, CA, CI]),
+                 style('Languedoc rosé', 'Dry rosé wine', 'rose', STILL, 'Two or more grapes; at least 40% Grenache, Lledoner Pelut, Mourvèdre and Syrah together, and none above 80%', [GR, SY, CI, MO]),
+                 style('Languedoc blanc', 'Dry white wine', 'white', STILL, 'At least two main white grapes, and none above 80%', [CL, ('garnacha-blanca', 'Grenache Blanc'), ('marsanne', 'Marsanne'), ('roussanne', 'Roussanne'), ('vermentino', 'Vermentino')])],
+        'styles': {},
+        'rules': {'ageing': [RULE('Primeur', 'The word “primeur” or “nouveau” may stand on young wines of the year'), RULE('Village and area names', 'Red wine with one of these names must age longer, for most until 15 May or 15 August after the harvest'), RULE('Yield', 'At most 60 hl per hectare for red and rosé, 70 for white')]},
+        'grapes_note': 'Every variety the rule book permits, with its part in the wine shown below.',
+        'note': 'Read from the rule book of 2019. Village and area names such as Pézenas, Cabrières or Sommières have stricter rules of their own.',
+        'summary': 'Dry blends: spicy reds with ripe tannin, round rosés, and round whites with citrus, white flowers and exotic fruit.',
+        'tasting': [wine('Languedoc rouge', 'Red', 'red', 'still', 'medium to deep colour', 'red and black fruit to spicy and toasted notes', 'firm structure with ripe tannins; keeps two to five years on average', 'une couleur d’intensité moyenne à profonde, une palette d’arômes allant des fruits rouges et noirs jusqu’aux notes épicées et torréfiées et une structure soutenue avec des tanins mûrs'),
+                    wine('Languedoc rosé', 'Rosé', 'rose', 'still', 'bright', 'complex', 'tasty and round', 'leur robe est naturellement brillante. Ils affichent une complexité aromatique, et sont friands et ronds au goût'),
+                    wine('Languedoc blanc', 'White', 'white', 'still', 'pale', 'exotic fruit, citrus, white flowers or dried fruit', 'dry and round', 'Ils présentent le plus souvent une robe claire, une rondeur typiquement languedocienne et des arômes qui évoquent les fruits exotiques, les agrumes, les fleurs blanches ou les fruits secs')],
+        'steps': [], 'somm_notes': 'Tasting words read from the rule book of 2019, part X.',
+    },
+    'fr-cotes-de-provence': {
+        'spec': PR_PC, 'body': 'Conseil Interprofessionnel des Vins de Provence (CIVP)',
+        'year': (1977, 'AOC recognised on 24 October 1977.', [PR_PC]),
+        'history': ('Greek sailors, the Phocaeans, planted the first vines about 600 years before our era. Under the Romans the vineyard grew. Divers in the bay of Toulon have found wine jars from the 2nd century that carry the name of the seller. After phylloxera, villages rebuilt their vineyards and founded co-operative cellars. From 1936, workers in France had paid holidays. Many came to the coast in summer and learned to love the fresh rosé.',
+                    [(1858, 'The name “Côtes de Provence” is first used officially'), (1951, 'Côtes de Provence becomes a VDQS wine'), (1955, 'A list of 23 estates may use the words “cru classé”'), (1977, 'AOC recognised (24 October)')], [PR_PC, PR_T]),
+        'wine': 'Almost nine bottles in ten are rosé. The colour is pale pink. The scent can be white fruit, citrus, exotic fruit, red fruit or flowers. The wine is round and lively at the same time.\n\nThere are two kinds of red. Some are fruity and best young. Others are made to keep: they smell of black fruit, cocoa and spices, and their tannins are strong but silky.\n\nWhites are dry, with citrus, white flowers, resin or honey.',
+        'link': 'The area runs from the limestone of lower Provence in the west to old crystalline rock in the east, the hills of the Maures and the Tanneron near the sea.\n\nVines grow in very different places: by the coast, in the valley inland, on terraces in the hills behind it, and at the foot of the mountain Sainte-Victoire.\n\nThe climate is Mediterranean, but it changes from place to place. The strong wind Mistral blows hard in the west. Because each grape reacts differently to heat and drought, growers mix many of them.',
+        'version': '22 September 2011',
+        'roles': [('rouges et rosés', 'red and rosé wines', [CI, GR, MO, SY, ('tibouren', 'Tibouren')], [CS, CA, CL, ('semillon', 'Semillon'), ('trebbiano-toscano', 'Ugni Blanc'), ('vermentino', 'Vermentino')]), ('blancs', 'white wines', [CL, ('semillon', 'Semillon'), ('trebbiano-toscano', 'Ugni Blanc'), ('vermentino', 'Vermentino')], [])],
+        'styles': {'Côtes de Provence rosé': 'Dry rosé wine', 'Côtes de Provence rouge': 'Dry red wine', 'Côtes de Provence blanc': 'Dry white wine'},
+        'rule': {'Côtes de Provence rosé': 'At least 70% of the vines are main grapes: Cinsaut, Grenache, Mourvèdre, Syrah, Tibouren', 'Côtes de Provence rouge': 'At least 70% of the vines are main grapes: Cinsaut, Grenache, Mourvèdre, Syrah, Tibouren', 'Côtes de Provence blanc': 'Clairette, Semillon, Ugni Blanc and Vermentino (Rolle)'},
+        'rules': {'ageing': [RULE('Vineyard', 'Main grapes make up at least 70% of the vines, and none more than 90%'), RULE('Sub-areas', 'Sainte-Victoire, Fréjus, La Londe and Pierrefeu may stand on the label under stricter rules')]},
+        'note': 'Read from the rule book of 2011. “Cru classé” is an old word for certain estates, not a style.',
+        'summary': 'Pale dry rosés with fruit and flowers; reds for early drinking or for keeping; dry whites with citrus and white flowers.',
+    },
 }
 A = {}
-KNOWN_AS = {'grolleau-noir': ['Groslot', 'Grolleau Noir'], 'tannat': ['Harriague'], 'carignan-noir': ['Cariñena', 'Carignane', 'Carignano', 'Mazuelo', 'Samsó']}
-REGION_NAMES = {'fr-anjou': ['Loire Anjou']}
+KNOWN_AS = {'clairette-blanche': ['Clairette'], 'grolleau-noir': ['Groslot', 'Grolleau Noir'], 'tannat': ['Harriague'], 'carignan-noir': ['Cariñena', 'Carignane', 'Carignano', 'Mazuelo', 'Samsó']}
+REGION_NAMES = {'fr-anjou': ['Loire Anjou'], 'fr-cotes-de-provence': ['Provence']}
 
 
 ORIGINALS = load('pipeline/src/batch15_originals.json')  # the passages behind the plain English texts, copied from the rule books
@@ -93,10 +160,22 @@ def run(areas):
             g.update(roles_not_in_version=[], roles_source=x['spec'], roles_version=x['version'], note='Every variety the rule book permits, with its part in the wine shown below.')
             g.pop('proportion_rules', None)
             (ROOT / f'data/regions/{rid}.json').write_text(json.dumps(d, ensure_ascii=False, indent=1))
-        # areas without a list of gaps yet
+        for k in ('wine', 'link'):  # Languedoc had no official texts at all
+            d.setdefault('official_texts', {}).setdefault(k, {'sources': []})
+        # areas without a list of gaps or a service record yet
+        if not (ROOT / f'data/somm/{rid}.json').exists():
+            (ROOT / f'data/somm/{rid}.json').write_text(json.dumps({'id': rid, 'about': 'Read from the official text named in source; each entry quotes the words it rests on (src). Colours, kinds and English renderings were added by reading those words.'}))
+            ix = load('data/web/somm.json')
+            ix['regions'][rid] = 't'
+            ix['regions'] = dict(sorted(ix['regions'].items()))
+            ix['counts']['regions'] += 1
+            ix['counts']['tasting'] += 1
+            (ROOT / 'data/web/somm.json').write_text(json.dumps(ix, ensure_ascii=False, separators=(',', ':')))
         if 'gaps' not in d:
             d['gaps'] = {'items': [], 'checked': '2026-12-22'}
-            (ROOT / f'data/regions/{rid}.json').write_text(json.dumps(d, ensure_ascii=False, indent=1))
+        if x.get('list'):
+            d['gaps']['items'] = [i for i in d['gaps']['items'] if i['what'] != 'Wine types']
+        (ROOT / f'data/regions/{rid}.json').write_text(json.dumps(d, ensure_ascii=False, indent=1))
     b11.run(areas)
 
 

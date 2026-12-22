@@ -2379,6 +2379,58 @@ C['fr-cahors'] = {
     'producers': PROD11('Cahors'),
 }
 
+C['fr-madiran'] = {
+    'checked': '2026-12-22',
+    'wine': 'Madiran', 'colour': 'Dark red', 'grape': 'Tannat',
+    'say': [{'text': 'Madiran', 'ipa': '/ma.di.ʁɑ̃/ (French)', 'easy': 'mah-dee-RAHN', 'src': [FRW('Madiran')]}],
+    'taste': {'text': 'Raspberry, black fruit, juniper and spice. Rich and firm, with a fresh finish.', 'src': [b15.MD_H, b15.MD_PC]},
+    'style': {'text': 'Always a dry red wine. Most are strong and made to keep; some are soft and fruity for early drinking.', 'src': [b15.MD_H, b15.MD_PC]},
+    'grapes': {'text': 'At least 60% Tannat. The rest: Cabernet Franc, Cabernet Sauvignon, Fer or Manseng Noir.', 'src': [b15.MD_PC]},
+    'levels': {'text': 'One level only. The rules know no crus.', 'src': [b15.MD_PC]},
+    'area': {'text': 'Steep ridges near the river Adour, at the foot of the Pyrenees. About 1,300 hectares.', 'src': [b15.MD_PC]},
+    'temp': {'text': '16–17 °C.', 'src': [b15.MD_H]},
+    'glass': NA('Not available: no checked source gives a glass for Madiran.'), 'decant': NO_DEC9('Madiran'),
+    'age': {'text': '5–10 years.', 'src': [b15.MD_H]},
+    'food': {'text': 'Bean stew (cassoulet), duck, game, sheep’s cheese from the Pyrenees and blue cheese.', 'src': [b15.MD_H]},
+    'foods': ['meat', 'poultry', 'cheese'],
+    'try': [{'id': 'fr-irouleguy', 'why': 'Tannat from the Basque mountains'}, {'id': 'fr-cahors', 'why': 'The other dark red of the south-west, from Malbec'}],
+    'producers': PROD11('Madiran'),
+}
+C['fr-languedoc'] = {
+    'checked': '2026-12-22',
+    'wine': 'Languedoc', 'colour': 'Rosé, red and white', 'grape': 'Grenache, Syrah, Mourvèdre',
+    'say': [{'text': 'Languedoc', 'ipa': '/lɑ̃ɡ.dɔk/ (French)', 'easy': 'lahng-DOK', 'src': [WIKT5('Languedoc')]}],
+    'taste': {'text': 'Red: raspberry, blackcurrant, spice and pepper. Rosé: flowers and cherry. White: apricot, citrus and honey.', 'src': [b15.LG_H, b15.LG_PC]},
+    'style': {'text': 'Dry blends of two or more grapes. Half is rosé, about 40% is red, and the rest is white.', 'src': [b15.LG_PC, b15.LG_C]},
+    'grapes': {'text': 'Red and rosé: Grenache, Syrah and Mourvèdre, often with Carignan and Cinsaut. White: Grenache Blanc, Clairette, Roussanne, Marsanne, Vermentino and others.', 'src': [b15.LG_PC, b15.LG_C]},
+    'levels': {'text': 'The regional name is the base. Some villages and areas may add their own name, such as Pézenas or Cabrières, with stricter rules.', 'src': [b15.LG_PC]},
+    'area': {'text': 'About 7,900 hectares along the Mediterranean, from Nîmes to the Spanish border.', 'src': [b15.LG_C]},
+    'temp': {'text': 'Red: 15–17 °C. White: 10–12 °C. Rosé: 8–10 °C.', 'src': [b15.LG_H]},
+    'glass': NA('Not available: no checked source gives a glass for Languedoc.'), 'decant': NO_DEC9('Languedoc'),
+    'age': {'text': 'Red: 2–4 years; the best years 8–10. White and rosé: 1–3 years.', 'src': [b15.LG_H]},
+    'food': {'text': 'Red: red or white meat. Rosé: cold meats, stuffed tomatoes, squid and North African dishes. White: fish and fish soup.', 'src': [b15.LG_H]},
+    'foods': ['meat', 'seafood', 'vegetables'],
+    'try': [{'id': 'fr-corbieres', 'why': 'Red blends from the hills nearer to Spain'}, {'id': 'fr-cotes-du-rhone', 'why': 'Also Grenache and Syrah, from the Rhône'}],
+    'producers': PROD11('Languedoc'),
+}
+C['fr-cotes-de-provence'] = {
+    'checked': '2026-12-22',
+    'wine': 'Côtes de Provence', 'colour': 'Mostly pale rosé, some red and white', 'grape': 'Grenache, Cinsaut, Syrah',
+    'say': [{'text': 'Provence', 'ipa': '/pʁɔ.vɑ̃s/ (French)', 'easy': 'proh-VAHNS', 'src': [WIKT5('Provence')]}],
+    'taste': {'text': 'Rosé: citrus, red fruit, exotic fruit and flowers, dry and fresh. Red: strawberry, cherry and blackcurrant. White: lemon and white flowers.', 'src': [b15.PR_T, b15.PR_H]},
+    'style': {'text': 'Almost nine bottles in ten are dry, pale rosé. Reds are light and fruity, or strong and made to keep.', 'src': [b15.PR_PC]},
+    'grapes': {'text': 'Rosé and red: mostly Grenache, Cinsaut, Syrah, Mourvèdre and Tibouren. White: Vermentino (Rolle), Clairette, Semillon and Ugni Blanc.', 'src': [b15.PR_PC]},
+    'levels': {'text': 'Some areas may add their name under stricter rules: Sainte-Victoire, Fréjus, La Londe and Pierrefeu. “Cru classé” stands on a few estates listed in 1955.', 'src': [b15.PR_PC, b15.PR_C]},
+    'area': {'text': 'About 20,300 hectares between Marseille and Nice, from the sea to the hills. Limestone in the west, crystalline rock in the east.', 'src': [b15.PR_C, b15.PR_H]},
+    'temp': {'text': 'Rosé and white: 10–12 °C. Red: 14 °C.', 'src': [b15.PR_H]},
+    'glass': NA('Not available: no checked source gives a glass for Côtes de Provence.'), 'decant': NO_DEC9('Côtes de Provence'),
+    'age': {'text': 'Rosé and white: drink them young. Red: 5–8 years.', 'src': [b15.PR_H]},
+    'food': {'text': 'Rosé: cold starters, fish soup, grilled meat and soft cheese. Red: lamb and beef stew. White: grilled fish and goat’s cheese.', 'src': [b15.PR_H, b15.PR_T]},
+    'foods': ['seafood', 'meat', 'cheese', 'vegetables'],
+    'try': [{'id': 'fr-bandol', 'why': 'Strong reds from Mourvèdre on the same coast'}, {'id': 'fr-coteaux-d-aix-en-provence', 'why': 'The neighbour in the west, also known for rosé'}],
+    'producers': PROD11('Côtes de Provence'),
+}
+
 FOOD_TAGS = {'meat': 'Red meat and grills', 'poultry': 'Poultry and veal', 'pork': 'Pork and charcuterie', 'seafood': 'Fish and seafood',
              'pasta': 'Pasta and pizza', 'veg': 'Salads and vegetables', 'cheese': 'Cheese'}
 

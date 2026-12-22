@@ -241,6 +241,23 @@ US9_PLANTED = {
     'traminette': [['us-finger-lakes', None, 'Finger Lakes, its principal AVA (no current area in the checked sources; New York Wine & Grape Foundation)']],
 }
 FRIT15_PLANTED = {
+    'clairette-blanche': [
+        ['fr-clairette-de-bellegarde', None, 'Clairette de Bellegarde, the only grape (Hachette)'],
+        ['fr-clairette-du-languedoc', None, 'Clairette du Languedoc (Hachette)'],
+        ['fr-chateauneuf-du-pape', None, 'Châteauneuf-du-Pape, 2.5% of the vines in 2004 (Wikipedia)'],
+        ['fr-languedoc', None, 'Languedoc, one of the main white grapes (rule book)'],
+    ],
+    'pecorino': [
+        ['it-offida', None, 'Offida, at least 85% of the wine named Pecorino (Wikipedia)'],
+        ['it-abruzzo', None, 'Abruzzo (rule book)'],
+        ['it-falerio', None, 'Falerio (Wikipedia)'],
+    ],
+    'montepulciano': [
+        ['it-montepulciano-d-abruzzo', None, 'Montepulciano d’Abruzzo, the main grape (rule book)'],
+        ['it-cerasuolo-d-abruzzo', None, 'Cerasuolo d’Abruzzo, the main grape (rule book)'],
+        ['it-rosso-conero', None, 'Rosso Conero (Wikipedia)'],
+        ['it-biferno', None, 'Biferno, 60–70% of the red (Wikipedia)'],
+    ],
     'grolleau-noir': [
         ['fr-rose-d-anjou', None, 'Rosé d’Anjou, the main grape (InterLoire)'],
         ['fr-anjou', None, 'Anjou, at most 10% of the red vineyard (rule book)'],
