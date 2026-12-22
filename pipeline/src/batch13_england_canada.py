@@ -170,6 +170,10 @@ RENAME = [('l-acadie-blanc', "L'Acadie blanc", 'L’Acadie Blanc'), ('marechal-f
 KNOWN_AS = {'marquette': ['Marquette'], 'solaris': ['Solaris'], 'marechal-foch': ['Foch', 'Maréchal Foch', 'Marechal Foch'], 'baco-noir': ['Baco'], 'l-acadie-blanc': ['L’Acadie', "L'Acadie Blanc", 'Acadie Blanc'], 'bacchus-weiss': ['Bacchus Weiss', 'English Bacchus']}
 
 
+# an area whose map rank a new area borrows, and the country name shown in search
+LIKE = {'GB': ('gb-sussex', 'United Kingdom'), 'CA': ('ca-niagara-peninsula', 'Canada')}
+
+
 def save(p, d, indent=None):
     (ROOT / p).write_text(json.dumps(d, ensure_ascii=False, indent=1) if indent else json.dumps(d, ensure_ascii=False, separators=(',', ':')))
 
@@ -198,7 +202,7 @@ def new_area(rid, x):
     put(ix, {'id': rid, 'name': x['name'], 'alt': None, 'translit': None, 'country': x['country'], 'type': x['level'], 'status': x['status'], 'register_id': None})
     (ROOT / 'data/regions/index.json').write_text(json.dumps(ix, ensure_ascii=False, indent=0))
     regs = load('data/web/regions.json')
-    like = next(r for r in regs if r['id'] == {'GB': 'gb-sussex', 'CA': 'ca-niagara-peninsula'}[x['country']])
+    like = next(r for r in regs if r['id'] == LIKE[x['country']][0])
     put(regs, {'id': rid, 'local': x['name'], 'en': None, 'tr': None, 'alt': None, 'c': x['country'], 'lvl': x['level'], 'eu': None, 'st': x['status'], 'parent': None, 'kids': [],
                'xy': [lon, lat], 'bbox': box, 'bsrc': 'approx', 'tile': None, 'rk': like['rk']})
     save('data/web/regions.json', sorted(regs, key=lambda r: r['id'] + '.json'))
@@ -211,7 +215,7 @@ def new_area(rid, x):
     fc[rid] = {'lvl': x['level'], 'w': fc[like['id']]['w']}
     save('data/web/facets.json', fc)
     s = load('data/web/search.json')
-    put(s, {'k': 'region', 'id': rid, 't': x['name'], 's': f"{x['level']} · {({'GB': 'United Kingdom', 'CA': 'Canada'})[x['country']]}", 'n': [norm(x['name'])]})
+    put(s, {'k': 'region', 'id': rid, 't': x['name'], 's': f"{x['level']} · {LIKE[x['country']][1]}", 'n': [norm(x['name'])]})
     save('data/web/search.json', s)
 
 

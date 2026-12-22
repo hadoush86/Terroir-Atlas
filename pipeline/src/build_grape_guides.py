@@ -1668,6 +1668,49 @@ G.update({
 },
 })
 
+from batch14_asia import YM_P, YM_D, KO_D, NG_PC, HK_PC, HK_Y
+RIE14 = S5('https://jp.gaultmillau.com/en/news/%E3%80%90news%E3%80%91%E3%83%AA%E3%83%BC%E3%83%87%E3%83%AB%E3%81%8B%E3%82%89%E6%97%A5%E6%9C%AC%E5%9B%BA%E6%9C%89%E3%81%B6%E3%81%A9%E3%81%86%E7%A8%AE%E3%80%8C%E7%94%B2%E5%B7%9E%E3%80%8D%E3%81%AB%E3%83%99%E3%82%B9%E3%83%88%E3%83%9E%E3%83%83%E3%83%81%E3%81%AA%E3%82%B0%E3%83%A9%E3%82%B9%E3%81%8C%E7%99%BB%E5%A0%B4', 'Riedel unveils the glass that best matches “Koshu”', 'Gault&Millau Japan', 'secondary')
+WCO14 = S5('https://wine-connection-web.vercel.app/en/wine-journey/varieties/muscat-bailey-a', 'Muscat Bailey A', 'Wine Connection', 'secondary')
+WST14 = S5('https://www.weinstrasse.com/en/highlights/wine/wines-and-grape-varieties/kerner', 'Kerner', 'South Tyrolean Wine Road (tourist guide)', 'secondary')
+KLN14 = S5('https://www.kloster-neustift.it/en/winery/wine/kerner/', 'Kerner', 'Kloster Neustift (winery, South Tyrol)', 'secondary')
+KIS14 = S5('https://www.kirari-ishikari.pref.hokkaido.lg.jp/en/visit/food-en/northern-wine-cerner', 'Northern Wine Kerner', 'Hokkaido Government, Ishikari')
+WK14 = lambda page, title: S5(f'https://en.wikipedia.org/wiki/{page}', title, 'Wikipedia', 'secondary')
+G.update({
+'koshu': {
+    'grown_in': 'Japan, almost only in Yamanashi',
+    'say': {'text': 'Koshu', 'na': 'The checked pages show no pronunciation. The “o” is long: the full spelling is Kōshū.', 'src': [WK14('Koshu_(grape)', 'Koshu (grape)')]},
+    'taste': {'text': 'Citrus, pear and white peach. Pale, dry and delicate, with a crisp finish.', 'src': [KO_D]},
+    'serving': {'text': 'Glass: an egg-shaped champagne wine glass, chosen by wine experts in Katsunuma. No checked source gives a temperature.', 'src': [RIE14]},
+    'food': {'text': 'Sushi, seafood, tempura and noodles in light broth.', 'src': [KO_D, YM_P, S5('https://www.decanter.com/sponsored/discovering-the-magic-of-koshu-566300/', 'Discovering the magic of Koshu', 'Decanter (sponsored by Koshu of Japan)', 'secondary')]},
+    'food_tags': ['seafood'],
+    'history': {'text': 'Its European ancestors came to China along the Silk Road and crossed with a wild Asian vine. The vine reached Japan long ago and was first written about in 1186. For centuries people ate the grapes. Wine came in the late 1800s.', 'src': [KO_D, WK14('Koshu_(grape)', 'Koshu (grape)')]},
+    'about': {'text': 'The skin is pink, but the wine is white. The thick skin helps against damp weather. Growers often train the vines on high roofs of leaves. In 2010 it became the first Japanese grape on the list of the world wine body, the OIV.', 'src': [KO_D, YM_D, RIE14]},
+    'try': [{'id': 'jp-shan-li', 'why': 'About 96% of Koshu wine comes from here', 'src': [KO_D]}, {'id': 'jp-nagano-wine', 'why': 'The rules allow Koshu here too', 'src': [NG_PC]}],
+},
+'muscat-bailey-a': {
+    'grown_in': 'Japan: Yamanashi, Nagano, Yamagata and other regions',
+    'say': {'text': 'Muscat', 'ipa': '/ˈmʌskæt/ (English)', 'easy': 'MUS-kat', 'src': [S5('https://en.wiktionary.org/wiki/Muscat', '“Muscat”, pronunciation', 'Wiktionary (CC BY-SA 4.0)', 'reliable')]},
+    'taste': {'text': 'Strawberry, cherry, raspberry and a scent of sweets. Soft, with little tannin.', 'src': [WCO14, YM_P]},
+    'serving': {'text': 'Slightly cool: 14–16 °C.', 'src': [WCO14]},
+    'food': {'text': 'Sweet and salty Japanese dishes: teriyaki meat, sukiyaki and yakitori (grilled chicken).', 'src': [YM_P, WCO14]},
+    'food_tags': ['red meat', 'poultry'],
+    'history': {'text': 'Zenbei Kawakami, called the father of Japanese wine, created it in 1927. He crossed the American grape Bailey with Muscat Hamburg.', 'src': [WCO14, YM_P]},
+    'about': {'text': 'The classic red grape of Japan. In Yamanashi, some of it becomes a young wine that goes on sale every year on 3 November.', 'src': [WCO14, YM_P]},
+    'try': [{'id': 'jp-shan-li', 'why': 'The main red grape of the region', 'src': [YM_P]}, {'id': 'jp-nagano-wine', 'why': 'The rules allow it here too', 'src': [NG_PC]}],
+},
+'kerner': {
+    'grown_in': 'Germany, South Tyrol in Italy, and Hokkaido in Japan',
+    'say': {'text': 'Kerner', 'na': 'Wiktionary and Wikipedia show no pronunciation for this grape name.', 'src': [S5('https://en.wiktionary.org/wiki/Kerner', 'Kerner (dictionary entry)', 'Wiktionary (CC BY-SA 4.0)', 'reliable'), WK14('Kerner_(grape)', 'Kerner (grape)')]},
+    'taste': {'text': 'Apple, pear, peach and apricot. Close to Riesling, but softer and fuller.', 'src': [WST14, KLN14, WK14('Kerner_(grape)', 'Kerner (grape)')]},
+    'serving': {'text': '8–10 °C, says a winery in South Tyrol.', 'src': [KLN14]},
+    'food': {'text': 'Starters, fish and cheese.', 'src': [WST14, KIS14]},
+    'food_tags': ['seafood', 'cheese'],
+    'history': {'text': 'August Herold crossed the red grape Trollinger with Riesling in 1929, at Lauffen in Germany. The name honours Justinus Kerner, a doctor and poet who lived nearby. Growers could plant it from 1969.', 'src': [VIVC9(6123, 'Kerner'), WK14('Kerner_(grape)', 'Kerner (grape)')]},
+    'about': {'text': 'It wakes up late in spring and stands cold winters well. That is why it suits the north of Japan and high valleys in the Alps.', 'src': [WK14('Kerner_(grape)', 'Kerner (grape)'), HK_PC]},
+    'try': [{'id': 'jp-hokkaido', 'why': 'Yoichi Winery makes a white wine from it', 'src': [HK_Y]}, {'id': 'de-pfalz', 'why': 'One of the German regions with the most Kerner', 'src': [WK14('Kerner_(grape)', 'Kerner (grape)')]}],
+},
+})
+
 if __name__ == '__main__':
     PRICE_KEY = re.compile(r'price|cost|budget|prix|preis|precio|prezzo', re.I)
     PRICE_VAL = re.compile(r'\b(?:prices?|priced|pricing|per\s+bottle)\b|[€£]\s*\d|\d\s*[€£]|\$\s*\d|\b(?:EUR|USD|GBP)\s*\d|\d\s*(?:EUR|USD|GBP)\b', re.I)

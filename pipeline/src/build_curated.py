@@ -2182,6 +2182,55 @@ C['ca-vancouver-island'] = {
     'producers': PROD11('Vancouver Island'),
 }
 
+from batch14_asia import YM_T, YM_P, YM_D, KO_D, NG_PC, HK_PC, HK_N, KIRIN
+RIE14 = S5('https://jp.gaultmillau.com/en/news/%E3%80%90news%E3%80%91%E3%83%AA%E3%83%BC%E3%83%87%E3%83%AB%E3%81%8B%E3%82%89%E6%97%A5%E6%9C%AC%E5%9B%BA%E6%9C%89%E3%81%B6%E3%81%A9%E3%81%86%E7%A8%AE%E3%80%8C%E7%94%B2%E5%B7%9E%E3%80%8D%E3%81%AB%E3%83%99%E3%82%B9%E3%83%88%E3%83%9E%E3%83%83%E3%83%81%E3%81%AA%E3%82%B0%E3%83%A9%E3%82%B9%E3%81%8C%E7%99%BB%E5%A0%B4', 'Riedel unveils the glass that best matches “Koshu”', 'Gault&Millau Japan', 'secondary')
+KIS14 = S5('https://www.kirari-ishikari.pref.hokkaido.lg.jp/en/visit/food-en/northern-wine-cerner', 'Northern Wine Kerner', 'Hokkaido Government, Ishikari')
+
+C['jp-shan-li'] = {
+    'checked': '2026-12-22',
+    'wine': 'Yamanashi', 'colour': 'White and red', 'grape': 'Koshu, Muscat Bailey A, Chardonnay',
+    'say': [{'text': 'Yamanashi', 'na': 'The checked dictionary pages show no pronunciation that this atlas could use.', 'src': [WIKT5('Yamanashi')]}],
+    'taste': {'text': 'White Koshu is pale and delicate, with citrus, pear and white peach. Red Muscat Bailey A smells sweet and fruity and has little tannin.', 'src': [KO_D, YM_P]},
+    'style': {'text': 'Light, dry white wine is the classic. Sparkling, orange and oak-aged Koshu also exist.', 'src': [KO_D, YM_D]},
+    'grapes': {'text': 'Koshu leads for white wine and Muscat Bailey A for red. The rules allow 42 grapes.', 'src': [YM_P, YM_T]},
+    'levels': {'text': 'Only wine that has passed a quality check may show “GI Yamanashi” on the bottle.', 'src': [YM_T]},
+    'area': {'text': 'A basin among high mountains near Mount Fuji, west of Tokyo.', 'src': [KO_D, YM_T]},
+    'temp': NA('Not available: no checked source gives a temperature for Yamanashi wine.'),
+    'glass': {'text': 'Koshu: a champagne wine glass shaped like an egg. Wine experts chose it at a tasting in Katsunuma.', 'src': [RIE14]},
+    'decant': NO_DEC9('Yamanashi'), 'age': NO_AGE9('Yamanashi'),
+    'food': {'text': 'Koshu: sushi, seafood and noodles in light broth. Muscat Bailey A: teriyaki meat.', 'src': [YM_P, KO_D]},
+    'try': [{'id': 'jp-nagano-wine', 'why': 'The mountain region next door, known for Merlot'}, {'id': 'jp-hokkaido', 'why': 'The cool north of Japan'}],
+    'producers': PROD11('Yamanashi'),
+}
+C['jp-nagano-wine'] = {
+    'checked': '2026-12-22',
+    'wine': 'Nagano', 'colour': 'Red and white', 'grape': 'Merlot, Chardonnay, Concord',
+    'say': [{'text': 'Nagano', 'na': 'The checked dictionary pages show no pronunciation that this atlas could use.', 'src': [WIKT5('Nagano')]}],
+    'taste': {'text': 'Reds: deep colour, firm tannin and moderate acidity. Whites: the clear scent of their grape, fresh and lively.', 'src': [NG_PC]},
+    'style': {'text': 'Dry wines from European grapes, grown high in the mountains. Older vineyards also grow American grapes such as Concord.', 'src': [NG_PC]},
+    'grapes': {'text': 'Merlot from Kikyogahara made the region famous. Chardonnay is the other grape with the strictest rules.', 'src': [NG_PC]},
+    'levels': {'text': 'Two levels: Nagano Wine, and Nagano Wine Premium from riper grapes.', 'src': [NG_PC]},
+    'area': {'text': 'Mountain valleys in the middle of Japan, mostly above 500 metres.', 'src': [NG_PC]},
+    'temp': NA('Not available: no checked source gives a temperature for Nagano wine.'), 'glass': NA('Not available: no checked source gives a glass for Nagano wine.'), 'decant': NO_DEC9('Nagano'), 'age': NO_AGE9('Nagano'),
+    'food': {'text': 'Local habits: grilled chicken, soba noodles, salmon and game.', 'src': [NG_PC]},
+    'try': [{'id': 'jp-shan-li', 'why': 'The region next door, the home of Koshu'}, {'id': 'jp-hokkaido', 'why': 'Also cool, with more white wine'}],
+    'producers': PROD11('Nagano'),
+}
+C['jp-hokkaido'] = {
+    'checked': '2026-12-22',
+    'wine': 'Hokkaido', 'colour': 'White, light red, rosé and sparkling', 'grape': 'Kerner, Müller-Thurgau, Pinot noir',
+    'say': [{'text': 'Hokkaido', 'ipa': '/hɒˈkaɪdəʊ/ (English)', 'easy': 'ho-KY-doh', 'src': [WIKT5('Hokkaido')]}],
+    'taste': {'text': 'Whites: flowers, green apple or orange, with rich acidity. Reds: light, fruity or spicy.', 'src': [HK_PC]},
+    'style': {'text': 'Fresh, light wines from the coldest wine region of Japan.', 'src': [HK_PC]},
+    'grapes': {'text': 'German grapes such as Kerner and Müller-Thurgau do well. Yoichi is known for Pinot Noir.', 'src': [HK_PC, HK_N]},
+    'levels': {'text': 'Only wine that has passed a test may show “GI Hokkaido” on the bottle.', 'src': [HK_PC]},
+    'area': {'text': 'The large northern island of Japan. Yoichi, on the west coast, is the best-known wine town.', 'src': [HK_PC, HK_N]},
+    'temp': NA('Not available: no checked source gives one temperature for all the wines of Hokkaido.'), 'glass': NA('Not available: no checked source gives a glass for Hokkaido wine.'), 'decant': NO_DEC9('Hokkaido'), 'age': NO_AGE9('Hokkaido'),
+    'food': {'text': 'Kerner: cheese and other local food, says the winery that makes it.', 'src': [KIS14]},
+    'try': [{'id': 'jp-nagano-wine', 'why': 'Also cool, but high in the mountains'}, {'id': 'de-pfalz', 'why': 'In Germany, one of the main homes of Kerner'}],
+    'producers': PROD11('Hokkaido'),
+}
+
 FOOD_TAGS = {'meat': 'Red meat and grills', 'poultry': 'Poultry and veal', 'pork': 'Pork and charcuterie', 'seafood': 'Fish and seafood',
              'pasta': 'Pasta and pizza', 'veg': 'Salads and vegetables', 'cheese': 'Cheese'}
 

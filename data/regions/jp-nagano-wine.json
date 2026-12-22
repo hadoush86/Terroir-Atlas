@@ -1,8 +1,8 @@
 {
  "id": "jp-nagano-wine",
  "name": {
-  "local": "長野/",
-  "translit": "Nagano (wine)"
+  "local": "長野",
+  "translit": "Nagano"
  },
  "country": "JP",
  "parent": null,
@@ -14,10 +14,27 @@
   "register_id": "UK chang-ye-slash-nagano-wine",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The national creation date is not in the sources loaded so far."
+   "value": 2021,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://assets.publishing.service.gov.uk/media/673a8590abe1d74ea7dade5c/Nagano__wine__product_specification.pdf",
+     "title": "Product specification: Nagano (wine)",
+     "publisher": "Nagano Appellation Control Committee, via DEFRA, UK geographical indications register (GOV.UK)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.nta.go.jp/english/taxes/liquor_administration/geographical/02.htm",
+     "title": "Information on GIs protected in Japan",
+     "publisher": "National Tax Agency, Japan",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "Japan protected the name for wine on 30 June 2021. The UK register followed on 20 December 2024."
   },
-  "governing_body": null,
+  "governing_body": "Nagano Appellation Control Committee",
   "status_note": "UK registration 2024-12-20"
  },
  "identity_sources": [
@@ -34,21 +51,14 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "national register cross-check",
-   "hierarchy",
    "boundary",
-   "all content groups"
+   "soil units from an official soil map"
   ]
  },
  "gaps": {
-  "items": [
-   {
-    "what": "Grape varieties",
-    "why": "This name is listed here from the UK register of protected names, which records the name only, without grape rules."
-   }
-  ],
+  "items": [],
   "checks": [],
-  "checked": "2026-12-15"
+  "checked": "2026-12-22"
  },
  "location": {
   "boundary_file": null,
@@ -75,5 +85,203 @@
    }
   ],
   "boundary_note": "Point at the GeoNames feature the area is named after (Nagano-ken, ADM1); position approximate, no defined boundary in the data."
+ },
+ "grapes": {
+  "permitted": [
+   "alvarinho",
+   "bacchus-weiss",
+   "barbera-nera",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "cascade",
+   "chardonnay-blanc",
+   "chenin-blanc",
+   "concord",
+   "cot",
+   "delaware",
+   "dornfelder",
+   "gewuerztraminer",
+   "kerner",
+   "koshu",
+   "manseng-petit-blanc",
+   "marselan",
+   "merlot-noir",
+   "mueller-thurgau-weiss",
+   "muscat-bailey-a",
+   "niagara",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "riesling-weiss",
+   "sangiovese",
+   "sauvignon-blanc",
+   "schoenburger",
+   "semillon",
+   "syrah",
+   "tannat",
+   "verdelet",
+   "verdot-petit",
+   "viognier",
+   "zweigeltrebe-blau"
+  ],
+  "unresolved": [],
+  "spec_names": {
+   "merlot-noir": "Merlot",
+   "chardonnay-blanc": "Chardonnay",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "pinot-noir": "Pinot Noir",
+   "kerner": "Kerner",
+   "sauvignon-blanc": "Sauvignon blanc",
+   "pinot-blanc": "Pinot Blanc",
+   "cabernet-franc": "Cabernet Franc",
+   "semillon": "Semillon",
+   "mueller-thurgau-weiss": "Muller Thurgau",
+   "sangiovese": "Sangiovese",
+   "syrah": "Syrah",
+   "viognier": "Viognier",
+   "barbera-nera": "Barbera",
+   "pinot-gris": "Pinot Gris",
+   "gewuerztraminer": "Gewurztraminer",
+   "riesling-weiss": "Riesling",
+   "bacchus-weiss": "Bacchus",
+   "cot": "Malbec",
+   "verdot-petit": "Petit Verdot",
+   "tannat": "Tannat",
+   "manseng-petit-blanc": "Petit Manseng",
+   "alvarinho": "Albarino",
+   "marselan": "Marselan",
+   "chenin-blanc": "Chenin blanc",
+   "schoenburger": "Schonburger",
+   "zweigeltrebe-blau": "Zweigelt-Rebe",
+   "dornfelder": "Dornfelder",
+   "cascade": "Seibel 13053",
+   "verdelet": "Seibel 9110",
+   "delaware": "Delaware",
+   "concord": "Concord",
+   "niagara": "Niagara",
+   "muscat-bailey-a": "Muscat Bailey A",
+   "koshu": "Koshu"
+  },
+  "sources": [
+   {
+    "url": "https://assets.publishing.service.gov.uk/media/673a8590abe1d74ea7dade5c/Nagano__wine__product_specification.pdf",
+    "title": "Product specification: Nagano (wine)",
+    "publisher": "Nagano Appellation Control Committee, via DEFRA, UK geographical indications register (GOV.UK)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ],
+  "note": "Every grape of the rule book that has a page in the atlas. The book also names Japanese crossings such as Black Queen, Shokoshi, Shinano Riesling and Ryugan, which have no page yet."
+ },
+ "history": {
+  "text": "People near Matsumoto already grew Koshu grapes in the Edo period. American vines came in 1879, and from 1890 many Concord vines were planted at Kikyogahara, in Shiojiri. The wine was sweet and simple. Goichi Hayashi began to grow Merlot there in 1951. In 1989, a Merlot from this plateau, made by Château Mercian, won a top medal abroad, and the place became famous.",
+  "key_dates": [
+   {
+    "year": 1879,
+    "event": "An American vine is grown with success near Matsumoto"
+   },
+   {
+    "year": 1890,
+    "event": "Concord is planted on a larger scale at Kikyogahara"
+   },
+   {
+    "year": 1951,
+    "event": "Goichi Hayashi starts to grow Merlot"
+   },
+   {
+    "year": 1989,
+    "event": "A Merlot from Kikyogahara wins a top medal in Ljubljana"
+   },
+   {
+    "year": 2021,
+    "event": "Japan protects the wine name Nagano (30 June)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://assets.publishing.service.gov.uk/media/673a8590abe1d74ea7dade5c/Nagano__wine__product_specification.pdf",
+    "title": "Product specification: Nagano (wine)",
+    "publisher": "Nagano Appellation Control Committee, via DEFRA, UK geographical indications register (GOV.UK)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.kirinholdings.com/en/journal/alcohol/stories/20220427_01/",
+    "title": "Growing with regions: Mercian",
+    "publisher": "Kirin Holdings (owner of Château Mercian)",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "Red wines are deep in colour, with firm tannin and moderate acidity. White wines show the scent of their grape clearly and have fresh, lively acidity. “Nagano Wine Premium” follows stricter rules. It has a rich scent and a long finish.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://assets.publishing.service.gov.uk/media/673a8590abe1d74ea7dade5c/Nagano__wine__product_specification.pdf",
+     "title": "Product specification: Nagano (wine)",
+     "publisher": "Nagano Appellation Control Committee, via DEFRA, UK geographical indications register (GOV.UK)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ]
+  },
+  "link": {
+   "text": "Nagano is a land of mountains in the middle of Japan. The Japanese Alps stand around it, with peaks of 2,000 to 3,000 metres.\n\nThe vineyards lie in valleys, mostly above 500 metres. It is generally cool there, with warm days and cold nights. About 1,000 mm of rain falls in a year, which is little for Japan. Water runs off fast through soils of sand and pebbles.\n\nThe region has four wine valleys: Kikyogahara, Chikumagawa, Japan Alps and Tenryugawa.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://assets.publishing.service.gov.uk/media/673a8590abe1d74ea7dade5c/Nagano__wine__product_specification.pdf",
+     "title": "Product specification: Nagano (wine)",
+     "publisher": "Nagano Appellation Control Committee, via DEFRA, UK geographical indications register (GOV.UK)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ]
+  }
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "Grapes",
+     "rule": "Only the grapes on the list, all grown in Nagano"
+    },
+    {
+     "term": "Making",
+     "rule": "Made, stored and bottled in Nagano, with no added water"
+    },
+    {
+     "term": "Nagano Wine: sugar in the grapes",
+     "rule": "At least 17% for most European grapes, 16% for Koshu and Ryugan, 15% for Concord, Niagara and Delaware"
+    },
+    {
+     "term": "Nagano Wine Premium: sugar in the grapes",
+     "rule": "At least 19% for Merlot and Chardonnay, 18% for most other European grapes, 17% for Koshu"
+    },
+    {
+     "term": "Nagano Wine Premium: added acid",
+     "rule": "At most 2 g/L, and only to keep the wine stable"
+    },
+    {
+     "term": "Added sugar",
+     "rule": "Allowed within limits; the wine must then stay below 15% alcohol"
+    }
+   ],
+   "note": "In a year of bad weather, each sugar level may be 1 point lower."
+  },
+  "sources": [
+   {
+    "url": "https://assets.publishing.service.gov.uk/media/673a8590abe1d74ea7dade5c/Nagano__wine__product_specification.pdf",
+    "title": "Product specification: Nagano (wine)",
+    "publisher": "Nagano Appellation Control Committee, via DEFRA, UK geographical indications register (GOV.UK)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }

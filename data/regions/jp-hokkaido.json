@@ -14,10 +14,27 @@
   "register_id": "UK bei-hai-dao-hokkaido",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The national creation date is not in the sources loaded so far."
+   "value": 2018,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://assets.publishing.service.gov.uk/media/62bd9347e90e075f1f32b8fb/product_specification_hokkaido.pdf",
+     "title": "Product specification: Hokkaido",
+     "publisher": "GI Hokkaido Use Management Committee, via DEFRA, UK geographical indications register (GOV.UK)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.nta.go.jp/english/taxes/liquor_administration/geographical/02.htm",
+     "title": "Information on GIs protected in Japan",
+     "publisher": "National Tax Agency, Japan",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "Japan protected the name for wine on 28 June 2018. The UK register followed on 8 March 2024."
   },
-  "governing_body": null,
+  "governing_body": "Management Commission for GI “Hokkaido”",
   "status_note": "UK registration 2024-03-08"
  },
  "identity_sources": [
@@ -34,21 +51,14 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "national register cross-check",
-   "hierarchy",
    "boundary",
-   "all content groups"
+   "soil units from an official soil map"
   ]
  },
  "gaps": {
-  "items": [
-   {
-    "what": "Grape varieties",
-    "why": "This name is listed here from the UK register of protected names, which records the name only, without grape rules."
-   }
-  ],
+  "items": [],
   "checks": [],
-  "checked": "2026-12-15"
+  "checked": "2026-12-22"
  },
  "location": {
   "boundary_file": null,
@@ -75,5 +85,199 @@
    }
   ],
   "boundary_note": "Point at the GeoNames feature the area is named after (Hokkaido, ADM1); position approximate, no defined boundary in the data."
+ },
+ "grapes": {
+  "permitted": [
+   "acolon",
+   "aurore",
+   "auxerrois",
+   "bacchus-weiss",
+   "blaufraenkisch",
+   "cabernet-cubin",
+   "cabernet-dorsa",
+   "cabernet-franc",
+   "cabernet-mitos",
+   "cabernet-sauvignon",
+   "cascade",
+   "chardonnay-blanc",
+   "concord",
+   "delaware",
+   "dornfelder",
+   "gewuerztraminer",
+   "irsai-oliver",
+   "kerner",
+   "merlot-noir",
+   "morio-muskat",
+   "mueller-thurgau-weiss",
+   "muscat-ottonel",
+   "new-york-muscat",
+   "niagara",
+   "palas",
+   "perle",
+   "pinot-blanc",
+   "pinot-gris",
+   "pinot-noir",
+   "regent",
+   "riesling-weiss",
+   "rondo",
+   "sauvignon-blanc",
+   "schiava-grossa",
+   "siegerrebe",
+   "verdelet",
+   "zweigeltrebe-blau"
+  ],
+  "unresolved": [],
+  "spec_names": {
+   "mueller-thurgau-weiss": "Muller Thurgau",
+   "kerner": "Kerner",
+   "bacchus-weiss": "Bacchus",
+   "perle": "Perle",
+   "gewuerztraminer": "Gewurztraminer",
+   "riesling-weiss": "Riesling",
+   "morio-muskat": "Morio-Muscat",
+   "siegerrebe": "Siegerrebe",
+   "irsai-oliver": "Irsai Olivér",
+   "chardonnay-blanc": "Chardonnay",
+   "sauvignon-blanc": "Sauvignon Blanc",
+   "pinot-blanc": "Pinot Blanc",
+   "pinot-gris": "Pinot Gris",
+   "muscat-ottonel": "Muscat (Muscat Ottonel)",
+   "auxerrois": "Auxerrois",
+   "zweigeltrebe-blau": "Zweigelt",
+   "blaufraenkisch": "Lemberger",
+   "schiava-grossa": "Trollinger",
+   "dornfelder": "Dornfelder",
+   "pinot-noir": "Pinot-Noir (Spätburgunder)",
+   "merlot-noir": "Merlot",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-cubin": "Cabernet Cubin",
+   "cabernet-mitos": "Cabernet Mitos",
+   "cabernet-dorsa": "Cabernet Dorsa",
+   "acolon": "Acolon",
+   "palas": "Palas",
+   "niagara": "Niagara",
+   "delaware": "Delaware",
+   "new-york-muscat": "New York Muscat",
+   "concord": "Concord",
+   "verdelet": "Seibel 9110",
+   "aurore": "Seibel 5279",
+   "cascade": "Seibel 13053",
+   "rondo": "Rondo",
+   "regent": "Regent"
+  },
+  "sources": [
+   {
+    "url": "https://assets.publishing.service.gov.uk/media/62bd9347e90e075f1f32b8fb/product_specification_hokkaido.pdf",
+    "title": "Product specification: Hokkaido",
+    "publisher": "GI Hokkaido Use Management Committee, via DEFRA, UK geographical indications register (GOV.UK)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ],
+  "note": "Every grape of the rule book that has a page in the atlas. The book also names Muskateller, Portland, Campbell Early, wild vines and local crossings such as Kiyomi and Yamasachi."
+ },
+ "history": {
+  "text": "American vines reached Sapporo in 1875, and a government winery followed in 1876. It worked with wild grapes and Concord, and closed in 1913. New trials with vines for cold places began around 1965. In 1983, apple farmers in Yoichi could no longer live from apples. Seven of them agreed to plant wine grapes instead. Domaine Takahiko, set up there in 2010, made Yoichi Pinot Noir famous.",
+  "key_dates": [
+   {
+    "year": 1876,
+    "event": "The first winery is set up in Sapporo"
+   },
+   {
+    "year": 1983,
+    "event": "Seven apple farmers in Yoichi agree to plant wine grapes"
+   },
+   {
+    "year": 2010,
+    "event": "Domaine Takahiko is set up in Yoichi"
+   },
+   {
+    "year": 2018,
+    "event": "Japan protects the wine name Hokkaido (28 June)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://assets.publishing.service.gov.uk/media/62bd9347e90e075f1f32b8fb/product_specification_hokkaido.pdf",
+    "title": "Product specification: Hokkaido",
+    "publisher": "GI Hokkaido Use Management Committee, via DEFRA, UK geographical indications register (GOV.UK)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.nippon.com/en/japan-topics/g02526/",
+    "title": "The seven samurai of Yoichi’s wine world",
+    "publisher": "Nippon.com",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "White wines are almost clear or pale yellow, with scents of flowers, green apple or orange, and rich acidity. Red wines are mostly light in colour, fruity or spicy, with clear acidity and mild tannin. Rosé wines are fruity and crisp. Dry and sweet wines are both light.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://assets.publishing.service.gov.uk/media/62bd9347e90e075f1f32b8fb/product_specification_hokkaido.pdf",
+     "title": "Product specification: Hokkaido",
+     "publisher": "GI Hokkaido Use Management Committee, via DEFRA, UK geographical indications register (GOV.UK)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ]
+  },
+  "link": {
+   "text": "Hokkaido is the cold northern island of Japan. The main wine areas are Yoichi, Iwamizawa, Furano and Ikeda.\n\nIt is cooler and drier than the other wine regions of Japan, so vines suffer less from mould. The grapes keep a lot of acidity, even near sea level.\n\nWinters are hard. Where much snow falls, growers train the vines at a slant, so that the snow covers them and does not break them. In places with little snow, they bury the vines in the soil.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://assets.publishing.service.gov.uk/media/62bd9347e90e075f1f32b8fb/product_specification_hokkaido.pdf",
+     "title": "Product specification: Hokkaido",
+     "publisher": "GI Hokkaido Use Management Committee, via DEFRA, UK geographical indications register (GOV.UK)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ]
+  }
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "Grapes",
+     "rule": "Only the grapes on the list, all grown in Hokkaido"
+    },
+    {
+     "term": "Sugar in the grapes",
+     "rule": "At least 16% for European grapes, 13% for American grapes and 15% for hybrids; 1 point lower in a bad year"
+    },
+    {
+     "term": "Making",
+     "rule": "Made, stored and bottled in Hokkaido, as a rule without added water or alcohol"
+    },
+    {
+     "term": "Added sugar",
+     "rule": "No more than the sugar the grapes had themselves"
+    },
+    {
+     "term": "Added acid",
+     "rule": "Not allowed as a rule, because the grapes are fresh enough"
+    }
+   ],
+   "note": "A commission tests each wine before it may use the name."
+  },
+  "sources": [
+   {
+    "url": "https://assets.publishing.service.gov.uk/media/62bd9347e90e075f1f32b8fb/product_specification_hokkaido.pdf",
+    "title": "Product specification: Hokkaido",
+    "publisher": "GI Hokkaido Use Management Committee, via DEFRA, UK geographical indications register (GOV.UK)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }
