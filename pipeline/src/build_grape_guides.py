@@ -1135,7 +1135,7 @@ EMP10 = WOFA10('news/lifestyle-news-2/the-dna-of-the-argentine-table-empanadas-p
 G.update({
     'carmenere': {
         'grown_in': 'Chile, above all Colchagua (about 3,657 ha) and Maule (2,201 ha)',
-        'say': {'text': 'Carménère', 'na': 'the Chilean wine bodies give no pronunciation, and Wiktionary shows none.', 'src': [WOC10, S5('https://en.wiktionary.org/wiki/Carm%C3%A9n%C3%A8re', '“Carménère” entry', 'Wiktionary (CC BY-SA 4.0)', 'reliable')]},
+        'say': {'text': 'Carménère', 'na': 'the Chilean wine bodies give no pronunciation, and Wiktionary shows none.', 'src': [WOC10, S5('https://en.wiktionary.org/wiki/carm%C3%A9n%C3%A8re', '“carménère” entry', 'Wiktionary (CC BY-SA 4.0)', 'reliable')]},
         'taste': {'text': 'Red fruit, damp earth and spices, sometimes a green, paprika-like note. Deep red, with softer tannins than Cabernet Sauvignon.', 'src': [WOC10, MCC10, MCT10]},
         'serving': {'na': 'the checked Chilean pages give no serving temperature for Carménère. One advises drinking it young.', 'src': [MCT10, WOC10]},
         'history': {'text': 'An old grape of Bordeaux. Phylloxera, a vine pest, struck France in the 1860s, and growers there gave it up; it was thought lost. Vines sent to Chile before that lived on, mistaken for Merlot, until the French vine expert Jean-Michel Boursiquot recognised them in 1994.', 'src': [MCC10, MCT10]},

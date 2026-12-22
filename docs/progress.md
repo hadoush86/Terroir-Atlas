@@ -8,6 +8,16 @@ longer works). Extra terrain tiles are served from the second site https://hadou
 sessions and are kept as they were written, so where they disagree, the newer section wins.
 
 
+## Batch 10: Southern Hemisphere (22 Dec, ta-v10-90)
+
+- `pipeline/src/batch10_south.py` holds history, land summary, label rules, Salta’s producers, search names and the corrections from the review of v89.
+  Run it after `batch9_usa.py`, then `build_curated.py`, `build_grape_guides.py` and `build_planted.py`.
+- Label law: Chile 75% (Decreto 464), Argentina 85% (INV Resolución 37/2025), South Africa 100% area and 85% grape or vintage, Australia and New Zealand 85%.
+- Honest gaps: no taste for País, no taste or food for the Uco Valley, no food for Swartland or Margaret River, few serving temperatures, no
+  sourced founding date for the Chilean areas, and no demarcation date for Swartland.
+- Argentine Bonarda is the record `corbeau` (VIVC 2826). The bare name “Bonarda” opens it; “Bonarda Piemontese” opens the Italian grape.
+- `countryCase` in `app/util.js` writes VIVC’s capital country names. A grape guide may now say why its taste is missing (`taste.na`).
+
 ## Batch 9: United States (22 Dec, ta-v10-89)
 
 - `pipeline/src/batch9_usa.py` holds the history, land summary, label rules, start dates, producers (Texas Hill Country, Monticello, Long Island)

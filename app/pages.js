@@ -104,6 +104,9 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['2026-12-22', '10.90', ['Batch 10 (Southern Hemisphere): complete pages for Maipo, Colchagua and Casablanca in Chile, the Uco Valley and Salta in Argentina, Swartland in South Africa, Hunter Valley and Margaret River in Australia, and Central Otago in New Zealand. The label laws of the five countries are under Expert.',
+    'Grape guides for Carménère, País, Torrontés, Bonarda, Pinotage, Muscat of Alexandria, Fiano, Vermentino and Arneis.',
+    'Small corrections: “Cayuga” finds the grape first; Petite Sirah no longer points to Syrah as well; País has its accent; country names on grape pages are written properly, as in United States of America; and Willamette Valley explains its nine sub-regions and the two inside Chehalem Mountains.']],
   ['2026-12-22', '10.89', ['Batch 9 (United States): complete pages for Sonoma Valley, Paso Robles, Willamette Valley, Columbia Valley, Walla Walla Valley, Finger Lakes, Texas Hill Country, Monticello and Long Island, from the federal rulings that set up each wine area, the TTB label rules and the wine bodies. Start dates that were wrong are corrected; Texas Hill Country dates from 1991, not 1993.',
     'Grape guides for Zinfandel, Petite Sirah, Vidal Blanc, Cayuga White, Traminette, Norton, Blanc du Bois, Chambourcin and Seyval Blanc.',
     'Search now says “also called” when you type a grape’s second name, such as Loureiro, Zinfandel, Petite Sirah or Norton. The photo credit for Assyrtiko shows its Greek letters again.']],
