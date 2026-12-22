@@ -1815,6 +1815,59 @@ C['es-conca-de-barbera'] = {
     'producers': PROD11('Conca de Barberà'),
 }
 
+from batch11_spain_italy import MF_PC, MF_D, SG_D, CV_PC, GA_PC, GA_D, GA_D2, GA_V, GA_LINK
+TERRI11 = S5('https://terra.regione.sicilia.it/wp-content/uploads/2023/04/TERRITORI-VINI-DI-SICILIA-2023.pdf', 'Territori: vini di Sicilia (in Italian)', 'Regione Siciliana, Dipartimento dell’Agricoltura')
+TERRA11 = S5('https://terra.regione.sicilia.it/cerasuolo-di-vittoria-docg-il-rosso-non-rosso-a-slow-wine-fair-2026/', 'Cerasuolo di Vittoria DOCG: il “rosso non rosso” (in Italian)', 'Terrà, Regione Siciliana')
+LMR11 = S5('https://www.visitlmr.it/en/vini/gavi-o-cortese-di-gavi-docg', 'Gavi o Cortese di Gavi DOCG', 'Ente Turismo Langhe Monferrato Roero')
+
+C['it-montefalco'] = {
+    'checked': '2026-12-22',
+    'wine': 'Montefalco Rosso', 'colour': 'Mostly red; also white', 'grape': 'Sangiovese, Sagrantino, Trebbiano Spoletino',
+    'say': [{'text': 'Montefalco', 'na': 'The checked pages give no pronunciation, and Wiktionary shows none for this name.', 'src': [WIKT5('Montefalco')]}],
+    'taste': {'text': 'Red: woodland fruit, raspberry and blueberry, with vanilla from the wood. Full and slightly tannic. White: yellow fruit, citrus and flowers, fresh and savoury.', 'src': [MF_PC]},
+    'style': {'text': 'A dry red blend that joins structure and elegance. Montefalco Sagrantino, made on the same hills from Sagrantino alone, is a different wine with its own page.', 'src': [MF_D, SG_D]},
+    'grapes': {'text': 'Red: 60–80% Sangiovese with 10–25% Sagrantino. White: at least 50% Trebbiano Spoletino, or at least 85% Grechetto for wines with that name.', 'src': [MF_PC]},
+    'levels': {'text': 'Rosso ages for at least 18 months. Rosso Riserva ages for at least 30 months, 12 of them in wood.', 'src': [MF_PC]},
+    'area': {'text': 'Hills in the centre of Umbria, around the town of Montefalco. Vines grow on chalky clay at 220 to 472 m. Summers are hot and winters fairly cold.', 'src': [MF_PC]},
+    'temp': {'text': 'Red: 16 °C. White and Grechetto: 10 °C.', 'src': [MF_D]},
+    'glass': RED_GLASS, 'decant': NO_DEC9('Montefalco'),
+    'age': {'text': 'Red: 5 years or more if kept well. White and Grechetto: best young, up to 2 or 3 years.', 'src': [MF_PC]},
+    'food': {'text': 'Red: stuffed pasta, steak, roast beef, medium-aged cheese, pizza. White: starters, risotto, fish, white meat, ham.', 'src': [MF_D]},
+    'try': [{'id': 'it-montefalco-sagrantino', 'why': 'The powerful red from Sagrantino alone'}, {'id': 'it-chianti-classico', 'why': 'Also led by Sangiovese'}],
+    'producers': PROD11('Montefalco'),
+}
+C['it-cerasuolo-di-vittoria'] = {
+    'checked': '2026-12-22',
+    'wine': 'Cerasuolo di Vittoria', 'colour': 'Red', 'grape': 'Nero d’Avola, Frappato',
+    'say': [{'text': 'Vittoria', 'ipa': '/vitˈtɔ.rja/', 'easy': 'veet-TOR-yah', 'src': [WIKT5('Vittoria')]}],
+    'taste': {'text': 'Strawberry, cherry and sour cherry, with flowers. Velvety and balanced, with a fruity finish.', 'src': [TERRI11, CV_PC]},
+    'style': {'text': 'A dry, cherry-red wine. Nero d’Avola gives structure and Frappato gives floral scent. It is fresher than many other Sicilian reds.', 'src': [TERRA11, CV_PC]},
+    'grapes': {'text': '50–70% Nero d’Avola and 30–50% Frappato, by the rules.', 'src': [CV_PC]},
+    'levels': {'text': 'Cerasuolo di Vittoria may be sold from June of the year after the harvest. The Classico waits until the end of March of the second year.', 'src': [CV_PC]},
+    'area': {'text': 'South-east Sicily, around the town of Vittoria, from the sea to the hills. It is hot and dry, with red earth over chalky rock.', 'src': [CV_PC]},
+    'temp': {'text': 'The Sicilian region says that it can be drunk cooler than most reds, and suits summer. It gives no exact temperature.', 'src': [TERRA11]},
+    'glass': RED_GLASS, 'decant': NO_DEC9('Cerasuolo di Vittoria'), 'age': NO_AGE9('Cerasuolo di Vittoria'),
+    'food': {'na': 'No checked official source names dishes for Cerasuolo di Vittoria.', 'src': [CV_PC, TERRA11]},
+    'try': [{'id': 'it-vittoria', 'why': 'Frappato or Nero d’Avola on its own, from the same area'}, {'id': 'it-eloro', 'why': 'The same two grapes, further east'}],
+    'producers': PROD11('Cerasuolo di Vittoria'),
+}
+C['it-gavi'] = {
+    'checked': '2026-12-22',
+    'wine': 'Gavi (Cortese di Gavi)', 'colour': 'White', 'grape': 'Cortese',
+    'say': [{'text': 'Gavi', 'ipa': '/ˈɡa.vi/', 'easy': 'GAH-vee', 'src': [WIKT5('Gavi')]}],
+    'taste': {'text': 'Fresh fruit, white flowers, citrus and bitter almond. Dry, fresh and elegant. Older wines gain mineral scents.', 'src': [GA_D]},
+    'style': {'text': 'A delicate, dry white wine. Most is still; there are also lightly sparkling and sparkling wines, and a fuller Riserva.', 'src': [GA_D, GA_PC]},
+    'grapes': {'text': '100% Cortese, by the rules.', 'src': [GA_PC]},
+    'levels': {'text': 'Riserva ages for at least 1 year, with 6 months in bottle. Sparkling Riserva ages for at least 2 years, with 18 months on its yeast.', 'src': [GA_PC]},
+    'area': {'text': 'Hills in south-east Piedmont, in 11 towns around Gavi. Sea wind from Liguria meets the cold of the Apennines. Soils are red earth and white clay marl.', 'src': [GA_D, GA_V, GA_LINK]},
+    'temp': {'text': 'Still Gavi: 12 °C. Lightly sparkling Gavi: 6–8 °C.', 'src': [LMR11]},
+    'glass': WHITE_GLASS, 'decant': NO_DEC9('Gavi'),
+    'age': {'text': 'The producers’ body calls the Riserva a long-lived white wine. No checked source gives a number of years.', 'src': [GA_D]},
+    'food': {'text': 'Fish, white meat and vegetables; also thin egg pasta (tajarin) with truffles.', 'src': [LMR11, GA_D2]},
+    'try': [{'id': 'it-colli-tortonesi', 'why': 'Hills nearby that also grow Cortese'}, {'id': 'it-cortese-dell-alto-monferrato', 'why': 'Another Piedmont wine from Cortese'}],
+    'producers': PROD11('Gavi'),
+}
+
 FOOD_TAGS = {'meat': 'Red meat and grills', 'poultry': 'Poultry and veal', 'pork': 'Pork and charcuterie', 'seafood': 'Fish and seafood',
              'pasta': 'Pasta and pizza', 'veg': 'Salads and vegetables', 'cheese': 'Cheese'}
 

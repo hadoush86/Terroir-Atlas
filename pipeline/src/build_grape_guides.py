@@ -1366,6 +1366,47 @@ G.update({
 },
 })
 
+from batch11_spain_italy import MF_PC, MF_D, SG_D, SG_PC, CV_PC, VT_PC, GA_PC, GA_D, GA_D2, GA_T, GA_LINK
+UMT11 = S5('https://www.umbriatourism.it/en/-/vini-doc-e-docg-montefalco-sagrantino-en', 'Montefalco Sagrantino', 'Umbriatourism, Regione Umbria')
+ITS11 = S5('https://www.italia.it/en/umbria/things-to-do/enotour-umbria', 'Enotour in Umbria', 'Italia.it, Ministero del Turismo')
+P3A11 = S5('https://biodiversita.umbria.parco3a.org/wp-content/uploads/2020/04/Scheda-Iscrizione-Registro-Regionale-vite-Sagrantino.pdf', 'Regional register sheet: Sagrantino (in Italian)', '3A-Parco Tecnologico Agroalimentare dell’Umbria')
+TERRA11 = S5('https://terra.regione.sicilia.it/cerasuolo-di-vittoria-docg-il-rosso-non-rosso-a-slow-wine-fair-2026/', 'Cerasuolo di Vittoria DOCG: il “rosso non rosso” (in Italian)', 'Terrà, Regione Siciliana')
+LMR11 = S5('https://www.visitlmr.it/en/vini/gavi-o-cortese-di-gavi-docg', 'Gavi o Cortese di Gavi DOCG', 'Ente Turismo Langhe Monferrato Roero')
+G.update({
+'sagrantino': {
+    'grown_in': 'Umbria in central Italy, almost only around the town of Montefalco',
+    'say': {'text': 'Sagrantino', 'na': 'the checked pages give no pronunciation, and Wiktionary has no entry for this name.', 'src': [UMT11]},
+    'taste': {'text': 'Blackberry and other dark fruit, then chocolate, black pepper, liquorice and a hint of eucalyptus. Very strong tannins, pleasant acidity and a long finish.', 'src': [SG_PC, ITS11]},
+    'serving': {'text': 'Dry: 18 °C. Sweet Passito: 12 °C.', 'src': [SG_D]},
+    'food': {'text': 'Dry: aged cheese, steak, braised and stewed meat, game. Sweet Passito: aged cheese, biscuits, pies, dark chocolate.', 'src': [SG_D]},
+    'food_tags': ['red meat', 'game', 'cheese'],
+    'history': {'text': 'The first record of the grape at Montefalco dates from 1549. The name may come from the Latin word for “sacred”: for centuries it made a sweet wine for religious feasts. A dry version was shown in 1925, but it spread only from the 1970s. The wine became a DOCG in 1992. The grape’s parents are not known in the international vine catalogue.', 'src': [SG_PC, UMT11, VIVC9(10457, 'Sagrantino')]},
+    'about': {'text': 'Small, compact bunches that ripen late. In tests from 2002 to 2004, its wines had more than twice the tannin of Sangiovese grown for comparison. The bunches are easily harmed by mildew.', 'src': [P3A11]},
+    'try': [{'id': 'it-montefalco-sagrantino', 'why': 'Sagrantino alone, dry or sweet', 'src': [SG_PC]}, {'id': 'it-montefalco', 'why': 'Blended with Sangiovese', 'src': [MF_PC]}],
+},
+'frappato-di-vittoria': {
+    'grown_in': 'South-east Sicily, around the town of Vittoria',
+    'say': {'text': 'Frappato', 'na': 'the checked pages give no pronunciation, and Wiktionary shows none for this name.', 'src': [WIKT5('frappato')]},
+    'taste': {'text': 'Strong scent of fruit and flowers. Dry, with moderate tannins.', 'src': [VT_PC, TERRA11]},
+    'serving': {'na': 'no checked official source gives a temperature for Frappato.', 'src': [VT_PC, TERRA11]},
+    'food': {'na': 'no checked official source names dishes for Frappato.', 'src': [VT_PC, TERRA11]},
+    'history': {'text': 'Travellers described the grape around Vittoria in 1808 and 1812, together with Nero d’Avola. The two are still blended in Cerasuolo di Vittoria. DNA shows that Sangiovese is one of its parents.', 'src': [CV_PC, VIVC9(4225, 'Frappato')]},
+    'about': {'text': 'In Cerasuolo it brings the floral scent, while Nero d’Avola brings the structure. Vines grow on red earth over chalky rock, in a hot, dry climate.', 'src': [TERRA11, CV_PC]},
+    'try': [{'id': 'it-cerasuolo-di-vittoria', 'why': '30–50% Frappato, with Nero d’Avola', 'src': [CV_PC]}, {'id': 'it-vittoria', 'why': 'Frappato under its own name', 'src': [VT_PC]}],
+},
+'cortese': {
+    'grown_in': 'Piedmont in north-west Italy, above all around Gavi',
+    'say': {'text': 'Cortese', 'ipa': '/korˈte.ze/', 'easy': 'kor-TEH-zeh', 'src': [WIKT5('cortese')]},
+    'taste': {'text': 'As Gavi: fresh fruit, white flowers, citrus and bitter almond. Dry, delicate and fresh.', 'src': [GA_D]},
+    'serving': {'text': 'Still Gavi: 12 °C. Lightly sparkling Gavi: 6–8 °C.', 'src': [LMR11]},
+    'food': {'text': 'Fish, white meat and vegetables; also thin egg pasta (tajarin) with truffles.', 'src': [LMR11, GA_D2]},
+    'food_tags': ['seafood', 'poultry'],
+    'history': {'text': 'Vineyards planted only with Cortese are mentioned near Gavi in 1659. In 1798 a count from Turin described the grape under its dialect name, Corteis. Its parents are not known in the international vine catalogue.', 'src': [GA_T, GA_LINK, VIVC9(2856, 'Cortese')]},
+    'about': {'text': 'A white grape with fairly long bunches and rather large berries, which turn yellow when ripe. The description of 1798 already says that it gives good, plentiful wine that keeps.', 'src': [GA_LINK]},
+    'try': [{'id': 'it-gavi', 'why': 'The best-known Cortese, made from this grape alone', 'src': [GA_PC]}],
+},
+})
+
 if __name__ == '__main__':
     PRICE_KEY = re.compile(r'price|cost|budget|prix|preis|precio|prezzo', re.I)
     PRICE_VAL = re.compile(r'\b(?:prices?|priced|pricing|per\s+bottle)\b|[€£]\s*\d|\d\s*[€£]|\$\s*\d|\b(?:EUR|USD|GBP)\s*\d|\d\s*(?:EUR|USD|GBP)\b', re.I)

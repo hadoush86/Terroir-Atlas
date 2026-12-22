@@ -33,6 +33,22 @@ CO_C = 'Consejo Regulador DO Conca de Barberà'
 CO_D = S('https://www.doconcadebarbera.com/d-o-conca-de-barbera/?lang=es', 'D.O. Conca de Barberà (in Spanish)', CO_C)
 CO_H = S('https://www.doconcadebarbera.com/la-d-o-en-la-historia/?lang=es', 'La D.O. en la historia (in Spanish)', CO_C)
 CO_I = S('https://incavi.gencat.cat/ca/coneix-el-vi-catala/denominacions-dorigen-catalanes/do-conca-de-barbera', 'DO Conca de Barberà (in Catalan)', INCAVI)
+AIS = lambda path, title: S(f'https://aisitalia.it/Disciplinari/{path}.pdf', title + ' (in Italian; ministry text, copy kept by the Italian sommelier association)', "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)")
+MF_PC = AIS('Umbria/DOC/Montefalco', 'Disciplinare di produzione: Montefalco, 2023')
+SG_PC = AIS('Umbria/DOCG/Montefalco%20Sagrantino', 'Disciplinare di produzione: Montefalco Sagrantino')
+CV_PC = AIS('Sicilia/DOCG/Cerasuolo%20di%20Vittoria', 'Disciplinare di produzione: Cerasuolo di Vittoria, 2020')
+CV_GU = S('https://www.gazzettaufficiale.it/eli/gu/2023/06/07/131/sg/pdf', 'Decree of 29 May 2023 confirming the consortium of Cerasuolo di Vittoria and Vittoria (in Italian)', 'Gazzetta Ufficiale della Repubblica Italiana, no. 131')
+VT_PC = AIS('Sicilia/DOC/Vittoria', 'Disciplinare di produzione: Vittoria')
+GA_LINK = AIS('Piemonte/DOCG/Gavi%20o%20Cortese%20di%20Gavi', 'Disciplinare di produzione: Gavi')
+MF_C = 'Consorzio Tutela Vini Montefalco'
+MF_D = S('https://www.consorziomontefalco.it/en/montefalco-doc/', 'Montefalco DOC', MF_C)
+SG_D = S('https://www.consorziomontefalco.it/en/montefalco-sagrantino-docg/', 'Montefalco Sagrantino DOCG', MF_C)
+GA_C = 'Consorzio Tutela del Gavi'
+GA_PC = S('https://www.consorziogavi.com/wp-content/uploads/disciplinare-2021.pdf', 'Disciplinare di produzione: Gavi o Cortese di Gavi, 2021 (in Italian)', GA_C)
+GA_T = S('https://www.consorziogavi.com/wp-content/uploads/timeline-gavi-.pdf', 'La storia della viticoltura a Gavi (in Italian)', GA_C)
+GA_D = S('https://www.consorziogavi.com/en/gavi-docg/', 'Gavi DOCG', GA_C)
+GA_D2 = S('https://www.consorziogavi.com/en/gavi-docg-2/', 'Gavi: the territory', GA_C)
+GA_V = S('https://www.consorziogavi.com/en/viticoltura/', 'Viticulture', GA_C)
 STILL, SPARK, FORT, OXI = ['still'], ['sparkling'], ['fortified'], ['fortified', 'oxidative']
 
 
@@ -239,6 +255,59 @@ R = {
         'somm_notes': 'White and rosé Crianza and Reserva have shorter times, given under the legal rules.',
     },
     # ---- chunk 3 ----
+    'it-montefalco': {
+        'spec': MF_PC, 'body': 'Consorzio Tutela Vini Montefalco',
+        'year': (1979, 'Approved as a DOC by decree of 30 October 1979.', [MF_PC]),
+        'history': ('Vines on this hill are recorded as early as 1088. From the first half of the 14th century, town laws protected them. In 1622 a cardinal even threatened anyone who cut a vine with the gallows. At a wine show in 1925, Montefalco was called the most important wine town in Umbria. The wine became a DOC in 1979.',
+                    [(1088, 'First record of land planted with vines'), (1622, 'Cutting a vine may be punished with the gallows'), (1925, 'Named the leading wine town of Umbria'), (1979, 'Montefalco becomes a DOC'), (2023, 'Current rule book')], [MF_PC]),
+        'wine': ('Montefalco Rosso is a blend led by Sangiovese, with support from powerful Sagrantino. It is deep, bright ruby with violet tints. It smells of woodland fruit, raspberry and blueberry, with vanilla from the wood. It is full and slightly tannic. Kept well, it can develop in bottle for five years or more.\n\nThe Riserva is intense and fruity, sometimes with spice and balsamic notes. It has good structure and a long finish.\n\nBianco is straw yellow. It smells of yellow fruit, citrus, tropical fruit and flowers. It is fresh and savoury, with a pleasant slight bitterness at the end.\n\nGrechetto smells of apple, pear and peach, with hawthorn flowers. It is fresh, with good structure and a slight bitterness. Both whites are good young and keep for two or three years.',
+                 'Il Montefalco Rosso è un blend che vede come protagonista il Sangiovese sostenuto dalla struttura possente del Sagrantino, il vitigno protagonista del territorio. […] L’aroma è molto persistente al naso con tipici sentori di frutti di bosco, lampone e mirtillo che si legano perfettamente con la vaniglia data dal legno. Il gusto è pieno e leggermente tannico. Il “Montefalco” rosso è un vino con capacità di invecchiamento che può evolvere in bottiglia, se ben conservato, per 5 e più anni.'),
+        'link': ('The area lies in the centre of Umbria. It covers all of the town of Montefalco and part of four towns nearby. The hills are gentle, and vines grow at 220 to 472 metres.\n\nSummers are hot but not sticky. Winters are fairly cold and rainy. Rainfall is 750 to 1,300 mm a year, mostly in autumn.\n\nMost vines grow on chalky clay with few stones. The soil holds water well, so the vines can stand dry summers. Harvest is usually late, because the local grapes ripen slowly.',
+                 'La fascia altimetrica di coltivazione oscilla tra i 220 ed i 472 metri dei rilievi collinari più elevati […] Il clima presenta caratteri sostanzialmente mediterranei – sub continentali, con estati calde ma non afose e inverni abbastanza freddi e discretamente piovosi. […] i terreni maggiormente coltivati a vite all’interno dell’areale sono di chiara matrice argilloso calcarea, con una presenza di scheletro comunque contenuta.'),
+        'list': [style('Montefalco Rosso', 'Red wine, aged at least 18 months', 'red', STILL, '60–80% Sangiovese and 10–25% Sagrantino; other red grapes allowed in Umbria may join', [('sangiovese', 'Sangiovese'), ('sagrantino', 'Sagrantino')]),
+                 style('Montefalco Rosso Riserva', 'Red wine, aged at least 30 months, 12 of them in wood', 'red', STILL, 'As for Montefalco Rosso', [('sangiovese', 'Sangiovese'), ('sagrantino', 'Sagrantino')]),
+                 style('Montefalco Bianco', 'White wine', 'white', STILL, 'At least 50% Trebbiano Spoletino; other white grapes allowed in Umbria may join', [('trebbiano-spoletino', 'Trebbiano Spoletino')]),
+                 style('Montefalco Grechetto', 'White wine led by Grechetto', 'white', STILL, 'At least 85% Grechetto')],
+        'styles': {}, 'add': {'sangiovese': 'Sangiovese'}, 'principal': ['sangiovese', 'sagrantino', 'trebbiano-spoletino'],
+        'rules': {'max_yield_hl_ha': 84, 'max_yield_kg_ha': 12000, 'ageing': [RULE('Rosso', 'At least 18 months; on sale from 1 May of the second year after the harvest'), RULE('Rosso Riserva', 'At least 30 months, 12 in wood; on sale from 1 May of the third year after the harvest')],
+                  'note': 'The figure above is for the whites. Reds may give at most 11,000 kg (77 hl) per hectare. Ageing is counted from 1 November of the harvest year.'},
+        'note': 'Read from the rule book of 2023. It changed the white: older texts still describe a blend led by Grechetto.',
+        'summary': 'Reds led by Sangiovese with powerful Sagrantino: woodland fruit, raspberry and vanilla, full and slightly tannic. Fresh, savoury whites.',
+    },
+    'it-cerasuolo-di-vittoria': {
+        'spec': CV_PC, 'body': 'Consorzio di tutela Cerasuolo di Vittoria DOCG e Vittoria DOC',
+        'year': (1973, 'DOC by decree of 29 May 1973; raised to DOCG by decree of 13 September 2005. The ministry confirmed the consortium in its role on 29 May 2023.', [CV_PC, CV_GU]),
+        'history': ('Greek settlers brought the vine to this part of Sicily. A rolled lead sheet from the 3rd century BC records the sale of a vineyard here, to a woman who owned a wine shop. In 1606 Vittoria Colonna Henriquez, Countess of Modica, decided to found the town of Vittoria. She gave the first 75 settlers a hectare of land each, on condition that they planted another with vines. By 1860 the area exported 300,000 hectolitres. The vine pest phylloxera then ruined thousands of small growers. Lighter, fragrant table wines followed, the forerunners of today’s Cerasuolo.',
+                    [(1606, 'The town of Vittoria is founded; settlers must plant vines'), (1860, 'Exports reach 300,000 hectolitres'), (1973, 'Recognised as a DOC'), (2005, 'Raised to DOCG')], [CV_PC]),
+        'wine': ('Cerasuolo di Vittoria is a dry red wine. It is cherry red to violet, and smells of flowers and fruit.\n\nCerasuolo di Vittoria Classico is cherry red, turning to garnet. It smells of cherry. With age it can also show dried plum, chocolate, leather and tobacco.\n\nBoth are full, soft and balanced.',
+                 '«Cerasuolo di Vittoria»: colore: da rosso ciliegia a violaceo; odore: da floreale a fruttato; sapore: secco, pieno, morbido, armonico; «Cerasuolo di Vittoria Classico»: colore: rosso ciliegia tendente al granato; odore: di ciliegia, che nei vini invecchiati può tendere anche a note sensoriali di prugna secca, cioccolato, cuoio, tabacco; sapore: secco, pieno, morbido, armonico;'),
+        'link': ('The area lies in south-east Sicily, between the Mediterranean and the Iblei hills. There is a coastal strip, a middle belt at 200 to 350 metres, and higher hills above that.\n\nThe climate is hot and dry, with almost no rain in summer. In July and August, days are much hotter than nights, most of all in the middle belt.\n\nBright red, shallow earth rich in iron lies over chalky rock. Where the two meet, the roots find a little coolness and water. This helps the grapes to ripen without stress. Harvest on the coast comes two to three weeks before harvest in the high hills.',
+                 'I suoli che si formano sui calcarei sono infatti, quasi sempre , poco profondi , di colore rosso vivo, ricchi di ferro e di minerali metallici; le radici della vite si approfondiscono sino a raggiungere il calcare ed, al contatto fra questo e la terra rossa , trovano un po’ di frescura e un grado maggiore di umidità'),
+        'list': [style('Cerasuolo di Vittoria', 'Red wine', 'red', STILL, '50–70% Nero d’Avola and 30–50% Frappato', [('calabrese', "Nero d'Avola"), ('frappato-di-vittoria', 'Frappato')]),
+                 style('Cerasuolo di Vittoria Classico', 'Red wine, released later', 'red', STILL, '50–70% Nero d’Avola and 30–50% Frappato', [('calabrese', "Nero d'Avola"), ('frappato-di-vittoria', 'Frappato')])],
+        'styles': {}, 'principal': ['calabrese', 'frappato-di-vittoria'],
+        'rules': {'ageing': [RULE('Cerasuolo di Vittoria', 'On sale from 1 June of the year after the harvest'), RULE('Classico', 'On sale from 31 March of the second year after the harvest')]},
+        'note': 'Read from the rule book as amended in 2020.',
+        'summary': 'Cherry-red wine that smells of strawberry, cherry and flowers; dry, full and soft. Aged Classico can show dried plum, chocolate and leather.',
+    },
+    'it-gavi': {
+        'spec': GA_PC, 'body': 'Consorzio Tutela del Gavi',
+        'year': (1974, 'DOC by decree of 26 June 1974; raised to DOCG by decree of 29 July 1998.', [GA_PC]),
+        'history': ('A document of 3 June 972 records that the bishop of Genoa rented out vineyards at Gavi. The first mention of vines “all of Cortese” dates from 1659, in letters between the castle of Montaldeo and the Marquis Doria. In 1782 the marquis planned to ship the wine to South America. Great families of Genoa had summer homes here, and the white wine went well with their fish dishes. A guide of 1924 already spoke of “whites of the Gavi type”.',
+                    [(972, 'Vineyards at Gavi are rented out by the bishop of Genoa'), (1659, 'First mention of vines “all of Cortese”'), (1974, 'Recognised as a DOC'), (1998, 'Raised to DOCG'), (2021, 'Current rule book')], [GA_T, GA_D, GA_D2, GA_PC]),
+        'wine': ('Gavi is a white wine from Cortese alone. It is straw yellow, with a delicate scent. The taste is dry, fresh and balanced.\n\nThere are still, lightly sparkling and fully sparkling wines. The Riserva is aged for a year. A sparkling Riserva, made by the classic method, ages for two years.',
+                 'Tipologia tranquillo: colore: giallo paglierino più o meno intenso; odore: caratteristico, delicato; sapore: secco, gradevole, di gusto fresco ed armonico;'),
+        'link': ('Gavi lies in the far south-east of Piedmont, where the great plain meets the mountains and the sea is not far away.\n\nWinters are long and cold, often with snow. Summers are cooler and windier than on the plain nearby.\n\nThere are three bands of land: red earth, then layers of marl and sandstone, then white clay marl in the south. The mix gives the Cortese grape its different shades. Vines on the valley floor are not allowed.',
+                 'Il clima può essere considerato di transizione, moderatamente continentale e caratterizzato da inverni lunghi e rigidi, con nevicate abbastanza frequenti ed abbondanti […] la stagione estiva, in compenso, rispetto alla vicina area sub-padana, è più fresca e ventilata. […] Il terroir dal punto di vista geologico si divide in tre fasce: le terre rosse, un’alternanza di marne e arenarie, e una terza fascia nella parte meridionale, composta da marne argillose bianche.'),
+        'list': [style('Gavi Tranquillo', 'Still white wine', 'white', STILL, '100% Cortese', [('cortese', 'Cortese')]), style('Gavi Frizzante', 'Lightly sparkling white wine', 'white', ['semi-sparkling'], '100% Cortese', [('cortese', 'Cortese')]),
+                 style('Gavi Spumante', 'Sparkling white wine, bone dry to off-dry', 'white', SPARK, '100% Cortese', [('cortese', 'Cortese')]), style('Gavi Riserva', 'White wine, aged at least 1 year, 6 months of it in bottle', 'white', STILL, '100% Cortese', [('cortese', 'Cortese')]),
+                 style('Gavi Riserva Spumante Metodo Classico', 'Classic-method sparkling wine, aged at least 2 years, 18 months of it on the lees', 'white', SPARK, '100% Cortese', [('cortese', 'Cortese')])],
+        'styles': {},
+        'rules': {'ageing': [RULE('Riserva', 'At least 1 year, 6 months of it in bottle'), RULE('Riserva Spumante Metodo Classico', 'At least 2 years, 18 months of it on the lees in bottle')],
+                  'note': 'Riserva wines have a lower yield limit: 45.5 hl per hectare, the producers’ body says. Ageing is counted from 15 October after the harvest.'},
+        'note': 'Read from the rule book of 2021. A single vineyard (“vigna”) may be named under extra rules.',
+        'summary': 'Straw-yellow, delicate white wine with fresh fruit, white flowers, citrus and bitter almond; dry, fresh and balanced.',
+    },
 }
 # well-known names that must find the page first
 REGION_NAMES = {'es-getariako-txakolina': ['Txakoli', 'Txakolina', 'Chacolí', 'Txakoli de Getaria', 'Getaria']}
@@ -294,7 +363,13 @@ def names():
 if __name__ == '__main__':
     for rid, x in R.items():
         specification(rid, x)
+        x.setdefault('somm_notes', load(f'data/somm/{rid}.json').get('notes'))
         b8.apply(rid, x)
+        if x.get('principal'):
+            d = load(f'data/regions/{rid}.json')
+            d['grapes']['principal'] = x['principal']
+            d['grapes']['principal_source'] = x['spec']
+            (ROOT / f'data/regions/{rid}.json').write_text(json.dumps(d, ensure_ascii=False, indent=1))
         if x.get('resolved'):
             d = load(f'data/regions/{rid}.json')
             d['grapes']['unresolved'] = [u for u in d['grapes']['unresolved'] if u['name'] not in x['resolved']]

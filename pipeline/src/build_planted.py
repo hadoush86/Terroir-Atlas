@@ -84,6 +84,17 @@ IT_PLANTED = {
         ['it-taurasi', None, 'Taurasi DOCG (at least 85% of the vineyard by the rules)'],
         ['it-aglianico-del-vulture', None, 'Aglianico del Vulture DOC (100% by the rules)'],
     ],
+    'sagrantino': [
+        ['it-montefalco-sagrantino', None, 'Montefalco Sagrantino DOCG (100% by the rules)'],
+        ['it-montefalco', None, 'Montefalco DOC (10–25% of the red by the rules)'],
+    ],
+    'frappato-di-vittoria': [
+        ['it-cerasuolo-di-vittoria', None, 'Cerasuolo di Vittoria DOCG (30–50% of the vineyard by the rules)'],
+        ['it-vittoria', None, 'Vittoria DOC (a varietal wine by the rules)'],
+    ],
+    'cortese': [
+        ['it-gavi', None, 'Gavi DOCG (100% by the rules)'],
+    ],
     'calabrese': [
         ['it-cerasuolo-di-vittoria', None, 'Cerasuolo di Vittoria DOCG (50–70% of the vineyard by the rules)'],
         ['it-noto', None, 'Noto DOC (at least 65% of Noto rosso by the rules)'],

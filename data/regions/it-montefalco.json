@@ -13,10 +13,20 @@
   "register_id": "PDO-IT-A0845",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1979,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://aisitalia.it/Disciplinari/Umbria/DOC/Montefalco.pdf",
+     "title": "Disciplinare di produzione: Montefalco, 2023 (in Italian; ministry text, copy kept by the Italian sommelier association)",
+     "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "Approved as a DOC by decree of 30 October 1979."
   },
-  "governing_body": null,
+  "governing_body": "Consorzio Tutela Vini Montefalco",
   "eu_protection_date": "1981-06-11",
   "national_tier": "DOC",
   "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
@@ -90,6 +100,13 @@
   "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Umbria in a minor share, which are not listed here. It names Grechetto without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
   "sources": [
    {
+    "url": "https://aisitalia.it/Disciplinari/Umbria/DOC/Montefalco.pdf",
+    "title": "Disciplinare di produzione: Montefalco, 2023 (in Italian; ministry text, copy kept by the Italian sommelier association)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
     "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
     "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
@@ -117,24 +134,22 @@
   "spec_names": {
    "grechetto-bianco": "Grechetto",
    "grechetto-rosso": "Grechetto Rosso",
-   "sangiovese": "Prugnolo Gentile",
+   "sangiovese": "Sangiovese",
    "sagrantino": "Sagrantino",
    "trebbiano-spoletino": "Trebbiano Spoletino"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [
-   "grechetto-bianco",
-   "trebbiano-toscano",
    "sangiovese",
-   "sagrantino"
+   "sagrantino",
+   "trebbiano-spoletino"
   ],
   "principal_source": {
-   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-   "title": "eAmbrosia single document PDO-IT-A0845",
-   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
-   "accessed": "2026-12-13",
-   "tier": "official",
-   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0845_sd0.txt."
+   "url": "https://aisitalia.it/Disciplinari/Umbria/DOC/Montefalco.pdf",
+   "title": "Disciplinare di produzione: Montefalco, 2023 (in Italian; ministry text, copy kept by the Italian sommelier association)",
+   "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+   "accessed": "2026-12-22",
+   "tier": "official"
   },
   "named_as": {
    "grechetto-bianco": "Grechetto"
@@ -149,10 +164,28 @@
    "Wine"
   ],
   "rules": {
-   "max_yield_hl_ha": 96.3,
-   "max_yield_kg_ha": 13000.0
+   "max_yield_hl_ha": 84,
+   "max_yield_kg_ha": 12000,
+   "ageing": [
+    {
+     "term": "Rosso",
+     "rule": "At least 18 months; on sale from 1 May of the second year after the harvest"
+    },
+    {
+     "term": "Rosso Riserva",
+     "rule": "At least 30 months, 12 in wood; on sale from 1 May of the third year after the harvest"
+    }
+   ],
+   "note": "The figure above is for the whites. Reds may give at most 11,000 kg (77 hl) per hectare. Ageing is counted from 1 November of the harvest year."
   },
   "sources": [
+   {
+    "url": "https://aisitalia.it/Disciplinari/Umbria/DOC/Montefalco.pdf",
+    "title": "Disciplinare di produzione: Montefalco, 2023 (in Italian; ministry text, copy kept by the Italian sommelier association)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
     "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
@@ -165,48 +198,77 @@
  },
  "official_texts": {
   "wine": {
-   "text": "MONTEFALCO White Short description textual color: yellow hair; smell: slightly vinous, fruity; taste: dry, slightly fruity, characteristic. The white Montefalco, wine based in Grechetto (no less than 50%) and Trebbiano Toscano (from 20 to 35%), has a straw yellow color with golden reflections. The organoleptic characteristics that result are: slightly vinous, fine smell, with fruity and floral notes, characteristic flavor, sapid, dry and slightly fruity. The aroma is intense. The taste is persistent. The white Montefalco is a good wine in youth and has an aging capacity of two or three years. Tit. total min:11,00% vol. Minimum non-reducer extract: 17 g/l General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): 5.5 in grams per liter expressed in acid Minimum total acidity: tartaric Maximum volatile acidity (in millivalents per liter): Maximum sulphur dioxide (in milligrams per liter): MONTEFALCO Rosso Short description textual color: ruby red; odor: characteristic vinous, delicate; flavor: harmonic, dry of right body. Montefalco Rosso, wine based in Sangiovese, shows an intense and brilliant ruby red color with violet hues. ...",
-   "original": "MONTEFALCO Bianco Breve descrizione testuale colore: giallo peglierino; odore: leggermente vinoso, fruttato; sapore: secco, leggermente fruttato, caratteristico. Il Montefalco bianco, vino a base di Grechetto (non meno del 50%) e Trebbiano Toscano (dal 20 al 35%), presenta un colore giallo paglierino con riflessi dorati. Le caratteristiche organolettiche che ne risultano sono: odore leggermente vinoso, fine, con note fruttate e floreali, sapore caratteristico, sapido, secco e leggermente fruttato. L’aroma è intenso. Il gusto è persistente. Il Montefalco bianco è un vino buono in gioventù ed ha una capacità di invecchiamento di due o tre anni. Tit. alc. vol. totale min:11,00% vol. Estratto non riduttore minimo: 17 g/l Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): 5,5 in grammi per litro espresso in acido Acidità totale minima: tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): MONTEFALCO Rosso Breve descrizione testuale colore: rosso rubino; odore: vinoso caratteristico, delicato; sapore: armonico, asciutto di giusto corpo. Il Montefalco Rosso, vino a base Sangiovese, presenta un colore rosso rubino intenso e brillante con sfumature violacee. …",
+   "text": "Montefalco Rosso is a blend led by Sangiovese, with support from powerful Sagrantino. It is deep, bright ruby with violet tints. It smells of woodland fruit, raspberry and blueberry, with vanilla from the wood. It is full and slightly tannic. Kept well, it can develop in bottle for five years or more.\n\nThe Riserva is intense and fruity, sometimes with spice and balsamic notes. It has good structure and a long finish.\n\nBianco is straw yellow. It smells of yellow fruit, citrus, tropical fruit and flowers. It is fresh and savoury, with a pleasant slight bitterness at the end.\n\nGrechetto smells of apple, pear and peach, with hawthorn flowers. It is fresh, with good structure and a slight bitterness. Both whites are good young and keep for two or three years.",
+   "original": "Il Montefalco Rosso è un blend che vede come protagonista il Sangiovese sostenuto dalla struttura possente del Sagrantino, il vitigno protagonista del territorio. […] L’aroma è molto persistente al naso con tipici sentori di frutti di bosco, lampone e mirtillo che si legano perfettamente con la vaniglia data dal legno. Il gusto è pieno e leggermente tannico. Il “Montefalco” rosso è un vino con capacità di invecchiamento che può evolvere in bottiglia, se ben conservato, per 5 e più anni.",
    "lang": "it",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
-     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-     "title": "eAmbrosia single document PDO-IT-A0845",
-     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
-     "accessed": "2026-12-12",
+     "url": "https://aisitalia.it/Disciplinari/Umbria/DOC/Montefalco.pdf",
+     "title": "Disciplinare di produzione: Montefalco, 2023 (in Italian; ministry text, copy kept by the Italian sommelier association)",
+     "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+     "accessed": "2026-12-22",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0845_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+     "note": "Translated for this atlas from the official Italian text; the original is shown alongside."
     }
    ]
   },
   "link": {
-   "text": "MONTEFALCO DOC The production area is very small with soils that gently decay from 220 to 472 m. s.l. The slope of the living plots and the general exposure is variable. The climate of the city of Montefalco and the surrounding hills is continental. The cultivation of the vine was widespread since the time of the Romans. To make these wines of strong personality are the ampelographic composition, the area and the soils in which the grapes are born and mature and the work of man that with commitment and experience makes them softer in the mouth.",
-   "original": "MONTEFALCO DOC L'areale produttivo è molto piccolo con terreni che digradano dolcemente dai 220 ai 472 m. s.l.m. La pendenza degli appezzamenti vitati e l’esposizione generale è variabile. Il clima della città di Montefalco e delle colline circostanti è di tipo continentale. La coltivazione della vite era molto diffusa fin dal tempo dei Romani. A rendere questi vini di spiccata personalità sono la composizione ampelografica, la zona ed i terreni in cui le uve nascono e maturano e l’opera dell’uomo che con impegno ed esperienza li rende più morbidi in bocca.",
+   "text": "The area lies in the centre of Umbria. It covers all of the town of Montefalco and part of four towns nearby. The hills are gentle, and vines grow at 220 to 472 metres.\n\nSummers are hot but not sticky. Winters are fairly cold and rainy. Rainfall is 750 to 1,300 mm a year, mostly in autumn.\n\nMost vines grow on chalky clay with few stones. The soil holds water well, so the vines can stand dry summers. Harvest is usually late, because the local grapes ripen slowly.",
+   "original": "La fascia altimetrica di coltivazione oscilla tra i 220 ed i 472 metri dei rilievi collinari più elevati […] Il clima presenta caratteri sostanzialmente mediterranei – sub continentali, con estati calde ma non afose e inverni abbastanza freddi e discretamente piovosi. […] i terreni maggiormente coltivati a vite all’interno dell’areale sono di chiara matrice argilloso calcarea, con una presenza di scheletro comunque contenuta.",
    "lang": "it",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
-     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-     "title": "eAmbrosia single document PDO-IT-A0845",
-     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
-     "accessed": "2026-12-12",
+     "url": "https://aisitalia.it/Disciplinari/Umbria/DOC/Montefalco.pdf",
+     "title": "Disciplinare di produzione: Montefalco, 2023 (in Italian; ministry text, copy kept by the Italian sommelier association)",
+     "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+     "accessed": "2026-12-22",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0845_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+     "note": "Translated for this atlas from the official Italian text; the original is shown alongside."
     }
    ]
   }
  },
  "gaps": {
-  "items": [
+  "items": [],
+  "checks": [],
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "Vines on this hill are recorded as early as 1088. From the first half of the 14th century, town laws protected them. In 1622 a cardinal even threatened anyone who cut a vine with the gallows. At a wine show in 1925, Montefalco was called the most important wine town in Umbria. The wine became a DOC in 1979.",
+  "key_dates": [
    {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1981-06-11; that is the register's date, often later than the name's own history."
+    "year": 1088,
+    "event": "First record of land planted with vines"
+   },
+   {
+    "year": 1622,
+    "event": "Cutting a vine may be punished with the gallows"
+   },
+   {
+    "year": 1925,
+    "event": "Named the leading wine town of Umbria"
+   },
+   {
+    "year": 1979,
+    "event": "Montefalco becomes a DOC"
+   },
+   {
+    "year": 2023,
+    "event": "Current rule book"
    }
   ],
-  "checks": [],
-  "checked": "2026-12-15"
+  "sources": [
+   {
+    "url": "https://aisitalia.it/Disciplinari/Umbria/DOC/Montefalco.pdf",
+    "title": "Disciplinare di produzione: Montefalco, 2023 (in Italian; ministry text, copy kept by the Italian sommelier association)",
+    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }

@@ -302,6 +302,8 @@ const EXPECTED_SEARCH = [
   ['Xarel·lo', 'grape', 'xarello'], ['Xarello', 'grape', 'xarello'], ['Macabeo', 'grape', 'viura'], ['Macabeu', 'grape', 'viura'], ['Viura', 'grape', 'viura'], ['Parellada', 'grape', 'parellada'],
   ['Valdeorras', 'region', 'es-valdeorras'], ['Txakoli', 'region', 'es-getariako-txakolina'], ['Txakolina', 'region', 'es-getariako-txakolina'], ['Chacolí', 'region', 'es-getariako-txakolina'], ['Conca de Barbera', 'region', 'es-conca-de-barbera'],
   ['Trepat', 'grape', 'trepat'], ['Hondarrabi Zuri', 'grape', 'courbu-blanc'], ['Ondarrabi Zuri', 'grape', 'courbu-blanc'], ['Caíño', 'grape', 'borracal'],
+  ['Montefalco', 'region', 'it-montefalco'], ['Cerasuolo di Vittoria', 'region', 'it-cerasuolo-di-vittoria'], ['Gavi', 'region', 'it-gavi'],
+  ['Sagrantino', 'grape', 'sagrantino'], ['Frappato', 'grape', 'frappato-di-vittoria'], ['Cortese', 'grape', 'cortese'],
   ['Sauvignon', 'grape', 'sauvignon-blanc'],
   ['Sauvignon Blanc', 'grape', 'sauvignon-blanc'],
   ['Cabernet Sauvignon', 'grape', 'cabernet-sauvignon'],
@@ -967,8 +969,8 @@ if (/ in <span class="typ">/.test(await Panel.grapeSheet('cayuga-white'))) hits.
 if (/εγώ|Original uploader/.test(fs.readFileSync(path.join(ROOT, 'data/web/grape_images/a.json'), 'utf8'))) hits.push('Assyrtiko: the picture credit still says “εγώ Original uploader”');
 
 // 20. Batch 11 (Spain and Italy, second round): the current rule books in plain English, complete pages, honest gaps
-const b11Regions = ['es-rueda', 'es-cava', 'es-montsant', 'es-valdeorras', 'es-getariako-txakolina', 'es-conca-de-barbera'];
-const b11Grapes = ['xarello', 'viura', 'parellada', 'trepat', 'courbu-blanc', 'borracal'];
+const b11Regions = ['es-rueda', 'es-cava', 'es-montsant', 'es-valdeorras', 'es-getariako-txakolina', 'es-conca-de-barbera', 'it-montefalco', 'it-cerasuolo-di-vittoria', 'it-gavi'];
+const b11Grapes = ['xarello', 'viura', 'parellada', 'trepat', 'courbu-blanc', 'borracal', 'sagrantino', 'frappato-di-vittoria', 'cortese'];
 for (const rid of b11Regions) {
   const rec = JSON.parse(fs.readFileSync(path.join(ROOT, `data/regions/${rid}.json`), 'utf8'));
   const cur = JSON.parse(fs.readFileSync(path.join(ROOT, `data/curated/${rid}.json`), 'utf8'));
