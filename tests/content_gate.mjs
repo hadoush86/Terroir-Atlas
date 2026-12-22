@@ -438,6 +438,16 @@ const EXPECTED_SEARCH = [
   ['Xinomavro', 'grape', 'xynomavro'],
   ['Xynomavro', 'grape', 'xynomavro'],
   ['Vidiano', 'grape', 'vidiano'],
+  ['Sonoma', 'region', 'us-sonoma-valley'],
+  ['Sonoma Valley', 'region', 'us-sonoma-valley'],
+  ['Paso Robles', 'region', 'us-paso-robles'],
+  ['Willamette', 'region', 'us-willamette-valley'],
+  ['Willamette Valley', 'region', 'us-willamette-valley'],
+  ['Zinfandel', 'grape', 'primitivo'],
+  ['Primitivo', 'grape', 'primitivo'],
+  ['Petite Sirah', 'grape', 'durif'],
+  ['Vidal Blanc', 'grape', 'vidal-blanc'],
+  // @@B9-SEARCH@@
 ];
 for (const [q, k, id] of EXPECTED_SEARCH) {
   const top = Search.query(q, 5)[0];
@@ -827,8 +837,51 @@ for (const gid of b8Grapes) {
   for (const n of ['Tinta Roriz', 'Aragonez']) for (const c of ['expert-only', 'beginner-only']) if (!stripClass(html, c).includes(n)) hits.push(`b8:tempranillo-tinto: the Portuguese name ${n} is missing (without ${c})`);
 }
 
+// 18. Batch 9 (United States): AVA start dates from the Federal Register, TTB label rules in Expert only, honest gaps
+const b9Regions = { 'us-sonoma-valley': '4 January 1982', 'us-paso-robles': '3 November 1983', 'us-willamette-valley': '3 January 1984' };
+const b9Grapes = ['primitivo', 'durif', 'vidal-blanc'];
+for (const [rid, day] of Object.entries(b9Regions)) {
+  const rec = JSON.parse(fs.readFileSync(path.join(ROOT, `data/regions/${rid}.json`), 'utf8'));
+  const cur = JSON.parse(fs.readFileSync(path.join(ROOT, `data/curated/${rid}.json`), 'utf8'));
+  const yr = rec.classification?.year_created;
+  if (!yr?.note?.includes(`took effect on ${day}`) || String(yr.value) !== day.slice(-4)) hits.push(`b9:${rid}: AVA start date is not ${day} (Federal Register)`);
+  if (!rec.history?.sources?.length || !rec.official_texts?.link?.sources?.length) hits.push(`b9:${rid}: sourced history or land summary missing`);
+  if ((rec.styles?.rules?.ageing || []).length < 4 || !rec.styles.sources?.length) hits.push(`b9:${rid}: TTB label rules or their sources missing`);
+  const own = JSON.stringify([rec.history, rec.official_texts.link, rec.styles, cur]);
+  const m = checkGarble(own) || own.match(/D EPARTM|Viticultura!|\b(\w+)(?: \1){2}/);
+  if (m) hits.push(`b9:${rid}: scan or import residue: "${m[0]}"`);
+  if (cur.grape.split(',').length > 3) hits.push(`b9:${rid}: more than 3 main grapes for Beginner`);
+  if (cur.checked !== '2026-12-22') hits.push(`b9:${rid}: curated page not checked`);
+  const html = await Panel.regionSheet(rid, null);
+  const beg = stripClass(html, 'expert-only'), exp = stripClass(html, 'beginner-only');
+  for (const h of [...FOUR, 'Pronunciation']) for (const [m, v] of [['beginner', beg], ['expert', exp]]) if (!v.includes(`<h2>${h}</h2>`)) hits.push(`b9:${rid} (${m}): missing <h2>${h}</h2>`);
+  if (/27 CFR 4\.\d|Estate bottled|At least (75|85|95)%/i.test(beg)) hits.push(`b9:${rid} (beginner): legal detail leaked into Beginner`);
+  if (!/27 CFR 4\.25/.test(exp) || !/Estate bottled/.test(exp)) hits.push(`b9:${rid} (expert): TTB label rules not shown`);
+  if (/data-open-study/i.test(beg)) hits.push(`b9:${rid} (beginner): 3D study leaked into Beginner`);
+  if (/“\s*”/.test(html)) hits.push(`b9:${rid}: empty pronunciation quotes`);
+}
+for (const gid of b9Grapes) {
+  const html = await Panel.grapeSheet(gid);
+  const beg = stripClass(html, 'expert-only'), exp = stripClass(html, 'beginner-only');
+  for (const h of [...FOUR, 'Pronunciation']) for (const [m, v] of [['beginner', beg], ['expert', exp]]) if (!v.includes(`<h2>${h}</h2>`)) hits.push(`b9:${gid} (${m}): missing <h2>${h}</h2>`);
+  if (!/<dt>Parents \(DNA\)<\/dt><dd[^>]*>[^<]{4,}/i.test(exp)) hits.push(`b9:${gid} (expert): missing Parents (DNA) row`);
+  if (/“\s*”/.test(html)) hits.push(`b9:${gid}: empty pronunciation quotes`);
+}
+// a result found through a second name says so
+for (const [q, id, label] of [['Loureiro', 'loureiro-blanco', 'Loureiro'], ['Zinfandel', 'primitivo', 'Zinfandel'], ['Petite Sirah', 'durif', 'Petite Sirah']]) {
+  const r = Search.query(q, 3).find(x => x.id === id);
+  if (r?.why !== `also called “${label}”`) hits.push(`search "${q}": ${id} is not labelled as also called ${label} (got ${JSON.stringify(r?.why)})`);
+}
+// photo credits: no UTF-8 read as Latin-1 ("Îµ" for "ε")
+const MOJIBAKE_RE = /[\u00c2-\u00f4][\u0080-\u009f]|(?:[\u00c3\u00ce\u00cf\u00d0\u00d1][\u00a0-\u00bf]){2}/;
+if (!MOJIBAKE_RE.test('ÎµÎ³Ï\u008e Original uploader') || MOJIBAKE_RE.test('εγώ Original uploader, Ursula Brühl, Léon Moreau')) hits.push('photo-credit mojibake self-test failed');
+for (const f of [path.join(ROOT, 'data/web/grape_images.json'), ...files(path.join(ROOT, 'data/web/grape_images'), '.json')]) {
+  const m = fs.readFileSync(f, 'utf8').match(MOJIBAKE_RE);
+  if (m) hits.push(`${path.relative(ROOT, f)}: garbled photo credit near "${m[0]}"`);
+}
+
 if (hits.length) {
   console.error(`Content gate: ${hits.length} item(s) must not be published:\n` + hits.slice(0, 60).join('\n'));
   process.exit(1);
 }
-console.log(`Content gate: passed (${nData} data files, ${nCode} app files, ${countriesList.length} countries, ${sampleRegions.length} regions/subregions, ${sampleGrapes.length} grapes, ${EXPECTED_SEARCH.length} search checks, garble gate + self-test, Batch 4, 5, 6, 7 and 8 checks, price self-test, and all grapes origin-centered).`);
+console.log(`Content gate: passed (${nData} data files, ${nCode} app files, ${countriesList.length} countries, ${sampleRegions.length} regions/subregions, ${sampleGrapes.length} grapes, ${EXPECTED_SEARCH.length} search checks, garble gate + self-test, Batch 4, 5, 6, 7, 8 and 9 checks, price self-test, and all grapes origin-centered).`);

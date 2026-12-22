@@ -26,27 +26,18 @@
   "register_id": "27 CFR § 9.90",
   "status": "registered",
   "year_created": {
-   "value": 1983,
+   "value": 1984,
    "unit": "year",
    "sources": [
     {
-     "url": "https://github.com/UCDavisLibrary/ava",
-     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
-     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
-     "accessed": "2026-12-13",
-     "tier": "scholarly",
-     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
-    },
-    {
-     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.90",
-     "title": "27 CFR § 9.90 Willamette Valley",
-     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-     "accessed": "2026-12-13",
-     "tier": "official",
-     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+     "url": "https://www.govinfo.gov/content/pkg/FR-1983-12-01/pdf/FR-1983-12-01.pdf",
+     "title": "T.D. ATF-162, Willamette Valley viticultural area, 48 FR 54220",
+     "publisher": "Federal Register (US Government Publishing Office, govinfo.gov)",
+     "accessed": "2026-12-22",
+     "tier": "official"
     }
    ],
-   "note": "The AVA took effect on 1983-12-01."
+   "note": "The AVA took effect on 3 January 1984 (T.D. ATF-162, published 1 December 1983; boundary changed in 2016)."
   },
   "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
   "eu_register_id": "PGI-US-02439",
@@ -86,8 +77,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -154,6 +145,20 @@
      "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
     }
    ]
+  },
+  "link": {
+   "text": "Summary, in our own words, of the federal ruling that set up the AVA.\n\nThe valley runs from the Columbia River in the north to the Calapooya Mountains in the south, between the Coast Range and the Cascades. The AVA covered 5,200 square miles (13,500 km²) when it began. Vines grow on land up to 1,000 feet (300 m). The climate is mild: on average about 40 °F (4 °C) in winter and 68 °F (20 °C) in summer, with some 40 inches (1,000 mm) of rain. Soils are silty loams and clay loams.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.govinfo.gov/content/pkg/FR-1983-12-01/pdf/FR-1983-12-01.pdf",
+     "title": "T.D. ATF-162, Willamette Valley viticultural area, 48 FR 54220",
+     "publisher": "Federal Register (US Government Publishing Office, govinfo.gov)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ]
   }
  },
  "gaps": {
@@ -165,5 +170,87 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "In February 1965 David Lett planted the valley’s first Pinot noir, against the advice of the time. Charles Coury was another early believer. By 1983 the valley had 27 wineries and about 2,000 acres (800 ha) of vines. David Adelsheim asked for the official wine area, which began in January 1984.",
+  "key_dates": [
+   {
+    "year": 1965,
+    "event": "David Lett plants Pinot noir"
+   },
+   {
+    "year": 1984,
+    "event": "Willamette Valley becomes an AVA"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.govinfo.gov/content/pkg/FR-1983-12-01/pdf/FR-1983-12-01.pdf",
+    "title": "T.D. ATF-162, Willamette Valley viticultural area, 48 FR 54220",
+    "publisher": "Federal Register (US Government Publishing Office, govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.oregonwine.org/discover/oregon-wine-varieties/",
+    "title": "Oregon Wine Varieties",
+    "publisher": "Oregon Wine Board",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“Willamette Valley” on the label",
+     "rule": "At least 85% of the wine must come from grapes grown inside the AVA, and it must be fully finished in Oregon (27 CFR 4.25)."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 75% of the wine must be that grape, and all of that 75% must be grown in the AVA (27 CFR 4.23)."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "With an AVA name, at least 95% of the wine must be from that harvest (27 CFR 4.27)."
+    },
+    {
+     "term": "“Estate bottled”",
+     "rule": "The winery must be in the AVA, grow all the grapes there on land it owns or controls, and make and bottle the wine without it leaving the winery (27 CFR 4.26)."
+    }
+   ],
+   "note": "The AVA law sets no grape list, yield or ageing time. State wine laws may add to the federal rules; they have not been loaded here."
+  },
+  "sources": [
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-23.xml",
+    "title": "27 CFR § 4.23 Varietal (grape type) labeling",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-25.xml",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-26.xml",
+    "title": "27 CFR § 4.26 Estate bottled",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-27.xml",
+    "title": "27 CFR § 4.27 Vintage wine",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }

@@ -51,7 +51,14 @@ KIND_FIX = {"agawam": "illustration", "aligote": "illustration", "roussanne": "i
 
 def plain(s):
     s = re.sub(r"<[^>]+>", "", s or "")
-    return re.sub(r"\s+", " ", html.unescape(s)).strip()
+    # UTF-8 that was read as Latin-1 somewhere upstream ("Îµ..." for "ε..."): decode those runs once more
+    def again(m):
+        try:
+            return m[0].encode("latin-1").decode("utf-8")
+        except UnicodeError:
+            return m[0]
+    s = re.sub(r"(?:[\u00c2-\u00f4][\u0080-\u00bf]+)+", again, html.unescape(s))
+    return re.sub(r"\s+", " ", s).strip()
 
 
 def kind(name, em):

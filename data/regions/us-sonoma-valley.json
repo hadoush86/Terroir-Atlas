@@ -23,23 +23,14 @@
    "unit": "year",
    "sources": [
     {
-     "url": "https://github.com/UCDavisLibrary/ava",
-     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
-     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
-     "accessed": "2026-12-13",
-     "tier": "scholarly",
-     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
-    },
-    {
-     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.29",
-     "title": "27 CFR § 9.29 Sonoma Valley",
-     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-     "accessed": "2026-12-13",
-     "tier": "official",
-     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+     "url": "https://www.govinfo.gov/content/pkg/FR-1981-12-04/pdf/FR-1981-12-04.pdf",
+     "title": "T.D. ATF-96, Sonoma Valley viticultural area, 46 FR 59237",
+     "publisher": "Federal Register (US Government Publishing Office, govinfo.gov)",
+     "accessed": "2026-12-22",
+     "tier": "official"
     }
    ],
-   "note": "The AVA took effect on 1982-01-04."
+   "note": "The AVA took effect on 4 January 1982 (T.D. ATF-96, published 4 December 1981)."
   },
   "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
   "also_within": [
@@ -71,8 +62,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -139,6 +130,20 @@
      "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
     }
    ]
+  },
+  "link": {
+   "text": "Summary, in our own words, of the federal ruling that set up the AVA.\n\nThe valley lies between the Sonoma Mountains in the west and the Mayacamas Mountains in the east. The Sonoma Mountains keep out much of the fog that comes in past Petaluma. San Pablo Bay, at the southern end, keeps temperatures mild. The valley gets less rain than the land north of Santa Rosa.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.govinfo.gov/content/pkg/FR-1981-12-04/pdf/FR-1981-12-04.pdf",
+     "title": "T.D. ATF-96, Sonoma Valley viticultural area, 46 FR 59237",
+     "publisher": "Federal Register (US Government Publishing Office, govinfo.gov)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ]
   }
  },
  "gaps": {
@@ -150,5 +155,102 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "The first vines went in around 1825 at the Mission San Francisco de Solano in Sonoma, the last and northernmost of the California missions. General Vallejo enlarged the vineyard from 1834. The first big plantings of European wine grapes followed in the 1850s, and by 1900 the valley had about 4,000 acres (1,600 ha) of vines. It became an official wine area in 1982.",
+  "key_dates": [
+   {
+    "year": 1825,
+    "event": "First grapes at the Sonoma mission"
+   },
+   {
+    "year": 1834,
+    "event": "General Vallejo enlarges the vineyard"
+   },
+   {
+    "year": 1982,
+    "event": "Sonoma Valley becomes an AVA"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.govinfo.gov/content/pkg/FR-1981-12-04/pdf/FR-1981-12-04.pdf",
+    "title": "T.D. ATF-96, Sonoma Valley viticultural area, 46 FR 59237",
+    "publisher": "Federal Register (US Government Publishing Office, govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://sonomavalleywine.com/history/",
+    "title": "History",
+    "publisher": "Sonoma Valley Vintners & Growers Alliance",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“Sonoma Valley” on the label",
+     "rule": "At least 85% of the wine must come from grapes grown inside the AVA, and it must be fully finished in California (27 CFR 4.25)."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 75% of the wine must be that grape, and all of that 75% must be grown in the AVA (27 CFR 4.23)."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "With an AVA name, at least 95% of the wine must be from that harvest (27 CFR 4.27)."
+    },
+    {
+     "term": "“Estate bottled”",
+     "rule": "The winery must be in the AVA, grow all the grapes there on land it owns or controls, and make and bottle the wine without it leaving the winery (27 CFR 4.26)."
+    },
+    {
+     "term": "“Sonoma County”",
+     "rule": "State law also asks for “Sonoma County” on the label of wine from any AVA inside the county, in type at least 2 mm high. It has applied since 1 January 2011, with three years to adapt (Sonoma County Vintners)."
+    }
+   ],
+   "note": "The AVA law sets no grape list, yield or ageing time. Sonoma County is not itself an AVA; Sonoma Valley is one of the AVAs within it."
+  },
+  "sources": [
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-23.xml",
+    "title": "27 CFR § 4.23 Varietal (grape type) labeling",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-25.xml",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-26.xml",
+    "title": "27 CFR § 4.26 Estate bottled",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-27.xml",
+    "title": "27 CFR § 4.27 Vintage wine",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://sonomawine.com/decoding-a-sonoma-county-wine-label/",
+    "title": "Decoding a Sonoma County wine label",
+    "publisher": "Sonoma County Vintners",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }

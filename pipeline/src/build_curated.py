@@ -1377,6 +1377,64 @@ C['gr-kriti'] = {
     'try': [{'id': 'gr-chandakas-candia', 'why': 'Protected wines from around Heraklion, with Vidiano and Vilana'}, {'id': 'gr-dafnes', 'why': 'Reds from the local Liatiko'}, {'id': 'gr-santorini', 'why': 'Dry Assyrtiko from the volcanic island to the north'}],
     'producers': NO_TIERS8('Crete'),
 }
+# ---- Batch 9 (22 Dec 2026): United States, from the state and AVA wine bodies and the Federal Register ----
+SVV9 = lambda path, title: S5(f'https://sonomavalleywine.com/{path}/', title, 'Sonoma Valley Vintners & Growers Alliance')
+SCV9 = S5('https://sonomawine.com/sonoma-county-wine/', 'Sonoma County wine: grapes and styles', 'Sonoma County Vintners')
+PASO9 = lambda path, title: S5(f'https://pasowine.com/{path}/', title, 'Paso Robles Wine Country Alliance')
+OWB9 = lambda path, title: S5(f'https://www.oregonwine.org/discover/{path}/', title, 'Oregon Wine Board')
+FR9 = lambda day, cite, td: S5(f'https://www.govinfo.gov/content/pkg/FR-{day}/pdf/FR-{day}.pdf', f'{td}, {cite}', 'Federal Register (US Government Publishing Office, govinfo.gov)')
+AVA9 = S5('https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-25.xml', '27 CFR § 4.25 Appellations of origin', 'TTB, Code of Federal Regulations (govinfo.gov)')
+MIX_TEMP9 = {'text': 'General guide: 10–12 °C for lively whites, 12–14 °C for fuller whites, 16–17 °C for reds.', 'general': True, 'src': [BIVB_TEMP]}
+MIX_GLASS9 = {'text': 'General guidance: a stemmed glass that closes in at the top, with a wide bowl for reds and a narrower one for whites; fill it to about a third.', 'general': True, 'src': [BIVB_GLASS]}
+NO_DEC9 = lambda name: NA(f'Not available: no checked source gives decanting advice for {name}.')
+NO_AGE9 = lambda name: NA(f'Not available: no checked source says how long wines from {name} keep.')
+
+C['us-sonoma-valley'] = {
+    'checked': '2026-12-22',
+    'wine': 'Sonoma Valley Chardonnay, Pinot Noir and Cabernet Sauvignon', 'colour': 'White and red', 'grape': 'Chardonnay, Pinot Noir, Cabernet Sauvignon',
+    'say': [{'text': 'Sonoma', 'na': 'Not available: Wiktionary has no pronunciation for Sonoma, and the wine bodies give none.', 'src': [WIKT5('Sonoma')]}],
+    'taste': {'text': 'Chardonnay: baked apple, pear and lemon, from crisp to creamy. Pinot Noir: red and black cherry, strawberry and a hint of earth. Cabernet Sauvignon: blackcurrant, anise and cedar.', 'src': [SCV9]},
+    'style': {'text': 'Described for Sonoma County as a whole: Chardonnay often has toasty, spicy oak; Pinot Noir is elegant but can be surprisingly structured; Cabernet Sauvignon is concentrated and structured. In the valley itself, Cabernet does best on the hillsides and Pinot Noir and Chardonnay in the cool south.', 'src': [SCV9, SVV9('region', 'Region')]},
+    'grapes': {'text': 'Dozens are grown. Chardonnay, Pinot Noir, Cabernet Sauvignon and Merlot are the most notable. Old Zinfandel stands on Moon Mountain, at the historic Monte Rosso vineyard.', 'src': [SVV9('region', 'Region')]},
+    'levels': {'text': 'One official wine area (AVA), with smaller ones inside or overlapping it: Bennett Valley, Los Carneros, Moon Mountain District and Sonoma Mountain. An AVA says where the grapes grew, not how good the wine is.', 'src': [SVV9('region', 'Region'), AVA9]},
+    'area': {'text': 'The “Valley of the Moon”, between the Sonoma Mountains and the Mayacamas. Cool air comes in from both ends, from the Pacific and from San Pablo Bay. More than 15 kinds of soil are farmed here.', 'src': [SVV9('region', 'Region')]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Sonoma Valley wines'),
+    'age': {'text': 'Cabernet Sauvignon is often best after a few years. The checked sources give no figure for the other wines.', 'src': [SCV9]},
+    'food': NA('Not available: the Sonoma wine bodies’ pages that were checked name no dishes.'),
+    'try': [{'id': 'us-napa-valley', 'why': 'Cabernet Sauvignon from the other side of the Mayacamas'}, {'id': 'us-los-carneros', 'why': 'Cool-climate Chardonnay and Pinot Noir at the southern end'}, {'id': 'us-willamette-valley', 'why': 'Pinot noir from a cooler valley in Oregon'}],
+    'producers': NO_TIERS8('Sonoma Valley'),
+}
+C['us-paso-robles'] = {
+    'checked': '2026-12-22',
+    'wine': 'Paso Robles Cabernet Sauvignon', 'colour': 'Mostly red', 'grape': 'Cabernet Sauvignon, Zinfandel, Syrah',
+    'say': [{'text': 'Paso Robles', 'na': 'Not available: Wiktionary has no pronunciation for Paso Robles, and the wine alliance gives none.', 'src': [WIKT5('Paso_Robles')]}],
+    'taste': NA('Not available: the Paso Robles wine alliance describes the land and the grapes, but no typical taste.'),
+    'style': {'text': 'Many styles: single-grape reds, Bordeaux-style and Rhône-style blends, and blends of the area’s own that mix grapes freely. The alliance credits warm days, cool nights and a long season for balanced wines.', 'src': [PASO9('faq', 'FAQ')]},
+    'grapes': {'text': 'Cabernet Sauvignon covers 39% of the vineyard, Merlot 14%, Syrah 9%, Zinfandel 8% and Chardonnay 5%. More than 60 grapes are grown. Zinfandel is called the area’s heritage grape.', 'src': [PASO9('paso-robles/varieties-produced', 'Varieties Produced'), PASO9('paso-robles/geography-climate', 'Geography & Climate')]},
+    'levels': {'text': 'One official wine area (AVA) with eleven smaller ones inside it, such as Adelaida and Willow Creek. An AVA says where the grapes grew, not how good the wine is.', 'src': [PASO9('paso-robles/ava', 'AVA'), AVA9]},
+    'area': {'text': 'Halfway between San Francisco and Los Angeles, behind the coastal mountains. More than 200 wineries and 40,000 acres (16,000 ha) of vines. Days are hot, nights are cool, and much of the soil is chalky.', 'src': [PASO9('paso-robles/geography-climate', 'Geography & Climate')]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': NO_DEC9('Paso Robles wines'), 'age': NO_AGE9('Paso Robles'),
+    'food': NA('Not available: the Paso Robles wine alliance’s pages that were checked name no dishes.'),
+    'try': [{'id': 'us-napa-valley', 'why': 'California’s best-known Cabernet Sauvignon'}, {'id': 'us-lodi', 'why': 'California Zinfandel and Petite Sirah'}, {'id': 'fr-chateauneuf-du-pape', 'why': 'The classic home of Rhône blends'}],
+    'producers': NO_TIERS8('Paso Robles'),
+}
+C['us-willamette-valley'] = {
+    'checked': '2026-12-22',
+    'wine': 'Willamette Valley Pinot noir', 'colour': 'Red; also white', 'grape': 'Pinot noir, Pinot gris, Chardonnay',
+    'say': [{'text': 'Willamette', 'ipa': '/wɪˈlæmɪt/', 'easy': 'wil-LAM-it', 'src': [WIKT5('Willamette')]}],
+    'taste': {'text': 'Pinot noir: red and black fruit with a spicy touch of cinnamon, sassafras or mint, fresh and lively. Pinot gris: lemon and light flowers.', 'src': [OWB9('oregon-wine-varieties', 'Oregon Wine Varieties')]},
+    'style': {'text': 'As described for Oregon: Pinot noir is usually fresher, with higher acidity, and often more intensely fruity. Pinot gris runs from tangy and light to rich and full. Chardonnay runs from creamy to fresh and tart, with apple, lemon, peach or tropical fruit.', 'src': [OWB9('oregon-wine-varieties', 'Oregon Wine Varieties')]},
+    'grapes': {'text': 'Pinot noir leads, followed by Pinot gris, Chardonnay and Riesling. In Oregon as a whole Pinot noir is 59% of the vineyard, Pinot gris 14% and Chardonnay 7%.', 'src': [OWB9('oregon-wine-varieties', 'Oregon Wine Varieties')]},
+    'levels': {'text': 'One official wine area (AVA) with eleven smaller ones inside it, such as Dundee Hills and Chehalem Mountains. An AVA says where the grapes grew, not how good the wine is.', 'src': [AVA9]},
+    'area': {'text': 'A valley 150 miles (240 km) long between the Coast Range and the Cascades, with a mild climate and wet winters. It has more than 700 wineries.', 'src': [S5('https://www.oregonwine.org/regions/willamette-valley/', 'Willamette Valley', 'Oregon Wine Board'), FR9('1983-12-01', '48 FR 54220', 'T.D. ATF-162')]},
+    'temp': {'text': 'General guide: 16–17 °C for reds, 10–12 °C for lively whites, 12–14 °C for fuller whites.', 'general': True, 'src': [BIVB_TEMP]}, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Willamette Valley wines'),
+    'age': {'text': 'Oregon Pinot gris made in the Alsace style can age, says the Oregon Wine Board. The checked sources give no years, and no figure for Pinot noir.', 'src': [OWB9('oregon-wine-varieties', 'Oregon Wine Varieties')]},
+    'food': {'text': 'Oregon Pinot noir with whole roast chicken and mushrooms; Pinot gris with sautéed sole; Chardonnay with seared scallops and cacio e pepe pasta.', 'src': [OWB9('wine-pairing-recipes', 'Wine Pairing Recipes')]},
+    'foods': ['poultry', 'seafood', 'pasta'],
+    'try': [{'id': 'us-dundee-hills', 'why': 'A smaller area inside the valley'}, {'id': 'fr-bourgogne', 'why': 'Pinot Noir and Chardonnay from Burgundy, the grapes’ classic home'}, {'id': 'nz-central-otago', 'why': 'New Zealand’s best-known Pinot Noir area'}],
+    'producers': NO_TIERS8('Willamette Valley'),
+}
+# @@B9-CUR@@
 FOOD_TAGS = {'meat': 'Red meat and grills', 'poultry': 'Poultry and veal', 'pork': 'Pork and charcuterie', 'seafood': 'Fish and seafood',
              'pasta': 'Pasta and pizza', 'veg': 'Salads and vegetables', 'cheese': 'Cheese'}
 

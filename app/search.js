@@ -13,7 +13,7 @@ export async function load() {
       PAGE_SEARCH.map(([id, t, s, n]) => ({ k: 'page', id, t, s, n: n.map(norm) })),
       GLOSS_SEARCH().map(([id, t, s, n]) => ({ k: 'term', id, t, s, n: n.map(norm) })));
   // trigrams computed once here, not on every keystroke (audit item 9)
-  items = raw.map(x => { const nt = norm(x.t), idNorm = x.k === 'grape' ? norm(x.id.replace(/-/g, ' ')) : ''; return { ...x, nt, tt: tri(nt), tris: x.n.map(k => tri(k)), idNorm, idTri: idNorm ? tri(idNorm) : null }; });
+  items = raw.map(x => { const nt = norm(x.t), idNorm = x.k === 'grape' ? norm(x.id.replace(/-/g, ' ')) : ''; return { ...x, nt, tt: tri(nt), tris: x.n.map(k => tri(k)), idNorm, idTri: idNorm ? tri(idNorm) : null, al: (x.a || []).map(n => ({ n, k: norm(n), t: tri(norm(n)) })) }; });
   byId = new Map(items.map(x => [x.k + ':' + x.id, x]));
   // French villages inside official appellation areas (Phase 5: "Épernay" found nothing): each opens the smallest area
   // that contains it, labelled "village in …", so a village is never mistaken for the name of a wine
@@ -24,7 +24,7 @@ export async function load() {
       if (!areas.length) continue;
       const nt = norm(name);
       if (byId.has('region:' + ids[0]) && norm(areas[0].t) === nt) continue; // the village is itself an appellation name
-      items.push({ k: 'village', id: areas[0].id, t: name, s: areas.map(a => a.t).join(' · '), n: [], nt, tt: tri(nt), tris: [],
+      items.push({ k: 'village', id: areas[0].id, t: name, s: areas.map(a => a.t).join(' · '), n: [], nt, tt: tri(nt), tris: [], al: [],
         via: `village ${inside ? 'in' : 'next to'} ${areas[0].t}` });
     }
   } catch { /* villages are an extra; search works without them */ }
@@ -57,6 +57,7 @@ function nameScore(k, nq, qt, kt) {
 
 // A grape found only through one of its VIVC synonyms (e.g. "Champagne" is a historical synonym of several grapes) is
 // never ranked above a place or a grape matched by its own name, and only a few of them are shown, each labelled.
+const capName = s => s.replace(/(^| )(\p{L})/gu, (m, a, b) => a + b.toUpperCase());
 const SYN_CAP = 3, SYN_MAX = 52;
 
 /** Results: [{k, id, t, s, score, why}] where why says why a result is there when its own name does not match. */
@@ -67,7 +68,11 @@ export function query(q, limit = 12) {
   const direct = [], syn = [];
   for (const it of items) {
     let own = nameScore(it.nt, nq, qt, it.tt);
-    if (it.idTri) own = Math.max(own, nameScore(it.idNorm, nq, qt, it.idTri));
+    // a hit on the VIVC name behind the title ("Loureiro" -> Loureira) or on a well-known second name ("Zinfandel" ->
+    // Primitivo) counts as the grape's own name, and the result says which name was matched
+    let aka = null;
+    if (it.idTri) { const s = nameScore(it.idNorm, nq, qt, it.idTri); if (s > own) { own = s; if (s >= 68) aka = capName(it.n.find(n => n === nq) || it.idNorm); } }
+    for (const x of it.al) { const s = nameScore(x.k, nq, qt, x.t); if (s > own) { own = s; aka = x.n; } }
     let best = own, via = null;
     for (let j = 0; j < it.n.length; j++) {
       const s = nameScore(it.n[j], nq, qt, it.tris[j]);
@@ -82,7 +87,7 @@ export function query(q, limit = 12) {
     const isSyn = it.k === 'grape' && synCap > own;
     const base = it.k === 'grape' ? (isSyn ? synCap : own) : best;
     if (!base) continue;
-    const r = { ...it, tris: undefined, tt: undefined, idTri: undefined, idNorm: undefined, score: base + kindBoost, why: isSyn ? `also called “${via}”` : it.via || null };
+    const r = { ...it, tris: undefined, tt: undefined, idTri: undefined, idNorm: undefined, al: undefined, score: base + kindBoost, why: isSyn ? `also called “${via}”` : aka ? `also called “${aka}”` : it.via || null };
     (isSyn ? syn : direct).push(r);
   }
   const order = (a, b) => b.score - a.score || (b.w || 0) - (a.w || 0) || a.nt.length - b.nt.length || a.t.localeCompare(b.t) || a.id.length - b.id.length;

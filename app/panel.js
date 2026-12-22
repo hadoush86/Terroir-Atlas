@@ -487,7 +487,7 @@ function rulesDetailBlock(r) {
       ${[['enrichment', 'Enrichment'], ['sweetening', 'Sweetening'], ['prohibited_for_praedikat', 'Not allowed for Prädikatswein'],
          ['blending', 'Blending'], ['min_alcohol_detail', 'Minimum alcohol'], ['harvest', 'Harvest'],
          ['varieties_note', 'Variety list changes'], ['single_vineyard', 'Single-vineyard wines'], ['vineyard_practice', 'Vineyard rules'], ['note', 'Note']].filter(([k]) => ru[k])
-         .map(([k, lbl]) => `<p><b>${lbl}:</b> ${esc(ru[k])}</p>`).join('')}`);
+         .map(([k, lbl]) => `<p><b>${lbl}:</b> ${esc(ru[k])}</p>`).join('')}${r.country === 'US' && r.styles?.sources?.length ? srcList(r.styles.sources) : ''}`);
   if (sm?.label_terms?.length) out.push(`<h3>Label decoder</h3><dl>${sm.label_terms.map(t => `<dt lang="${esc(t.lang || '')}">${esc(t.term)}</dt><dd>${t.en && t.en.toLowerCase() !== t.term.toLowerCase() ? esc(t.en) + ': ' : ''}${esc(t.meaning)}</dd>`).join('')}</dl>`);
   if (sm?.winemaking?.length) out.push(`<h3>Winemaking</h3><ul class="list">${sm.winemaking.map(w => `<li><b>${esc(w.method)}</b>: ${escN(w.note)}</li>`).join('')}</ul>`);
   if (sm && (sm.label_terms?.length || sm.winemaking?.length)) out.push(srcList(sm.sources));
@@ -672,7 +672,8 @@ export async function regionSheet(id, meta) {
     ? `<p class="typ-label"><span class="typ">${legal ? 'Official rules' : 'Typical, not a rule'}</span> ${legal ? 'Read from the area’s own rule book.' : 'What the region’s wine bodies and named sources say is usual.'}</p>
        <p>${esc(cu.taste.text)}</p>${cu.taste.src?.length ? `<p class="cu-src">Source: ${srcMini(cu.taste.src)}</p>` : ''}`
     : sd?.summary ? `<p class="typ-label"><span class="typ">Official</span> Plain-English summary of the tasting description in the area’s official rule book.</p>
-       <p>${esc(sd.summary)}</p>${srcList([{ ...sd.source, tier: 'official' }])}` : '';
+       <p>${esc(sd.summary)}</p>${srcList([{ ...sd.source, tier: 'official' }])}`
+    : cu?.taste?.na ? `<p class="note gap-honest">Not available — ${esc(cu.taste.na.replace(/^Not available\s*[:—–-]\s*/i, ''))}</p>` : '';
   const expTasteParts = [];
   if (cu && (cu.taste || cu.style || cu.oak)) {
     const rows = [cuRow('Taste', cu.taste), cuRow('Style', cu.style), cuRow('Oak', cu.oak)].filter(Boolean).join('');

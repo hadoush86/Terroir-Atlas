@@ -30,23 +30,14 @@
    "unit": "year",
    "sources": [
     {
-     "url": "https://github.com/UCDavisLibrary/ava",
-     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
-     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
-     "accessed": "2026-12-13",
-     "tier": "scholarly",
-     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
-    },
-    {
-     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.84",
-     "title": "27 CFR § 9.84 Paso Robles",
-     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-     "accessed": "2026-12-13",
-     "tier": "official",
-     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+     "url": "https://www.govinfo.gov/content/pkg/FR-1983-10-04/pdf/FR-1983-10-04.pdf",
+     "title": "T.D. ATF-148, Paso Robles viticultural area, 48 FR 45239",
+     "publisher": "Federal Register (US Government Publishing Office, govinfo.gov)",
+     "accessed": "2026-12-22",
+     "tier": "official"
     }
    ],
-   "note": "The AVA took effect on 1983-11-03."
+   "note": "The AVA took effect on 3 November 1983 (T.D. ATF-148, published 4 October 1983; enlarged in 1996 and 2009)."
   },
   "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
   "us_states": [
@@ -75,8 +66,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -143,6 +134,20 @@
      "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
     }
    ]
+  },
+  "link": {
+   "text": "Summary, in our own words, of the federal ruling that set up the AVA.\n\nThe Santa Lucia Mountains shut out the sea fog, so summer days are hot. Nights are cool: the temperature drops by 40 to 50 °F (22 to 28 °C). Rain is 10 to 25 inches (250 to 640 mm) a year. The growing season is warm, at 3,001 to 3,500 degree days (°F, Region III). Most of the land lies 600 to 1,000 feet (180 to 300 m) above the sea.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.govinfo.gov/content/pkg/FR-1983-10-04/pdf/FR-1983-10-04.pdf",
+     "title": "T.D. ATF-148, Paso Robles viticultural area, 48 FR 45239",
+     "publisher": "Federal Register (US Government Publishing Office, govinfo.gov)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ]
   }
  },
  "gaps": {
@@ -154,5 +159,109 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Grapes came with Mission San Miguel at the end of the 18th century. Andrew York started a winery in 1882 and planted some of the area’s first Zinfandel. In the 1920s the Polish pianist Ignace Paderewski planted Petite Sirah and Zinfandel here. Large plantings of Cabernet Sauvignon followed from the late 1960s. The AVA dates from 1983 and has been enlarged twice since.",
+  "key_dates": [
+   {
+    "year": 1882,
+    "event": "Andrew York’s winery, with early Zinfandel"
+   },
+   {
+    "year": 1983,
+    "event": "Paso Robles becomes an AVA"
+   },
+   {
+    "year": 2014,
+    "event": "Eleven smaller AVAs are approved inside it"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.govinfo.gov/content/pkg/FR-1983-10-04/pdf/FR-1983-10-04.pdf",
+    "title": "T.D. ATF-148, Paso Robles viticultural area, 48 FR 45239",
+    "publisher": "Federal Register (US Government Publishing Office, govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://pasowine.com/paso-robles/region-history/",
+    "title": "Region History",
+    "publisher": "Paso Robles Wine Country Alliance",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://pasowine.com/paso-robles/ava/",
+    "title": "AVA",
+    "publisher": "Paso Robles Wine Country Alliance",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“Paso Robles” on the label",
+     "rule": "At least 85% of the wine must come from grapes grown inside the AVA, and it must be fully finished in California (27 CFR 4.25)."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 75% of the wine must be that grape, and all of that 75% must be grown in the AVA (27 CFR 4.23)."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "With an AVA name, at least 95% of the wine must be from that harvest (27 CFR 4.27)."
+    },
+    {
+     "term": "“Estate bottled”",
+     "rule": "The winery must be in the AVA, grow all the grapes there on land it owns or controls, and make and bottle the wine without it leaving the winery (27 CFR 4.26)."
+    },
+    {
+     "term": "A smaller AVA on the label",
+     "rule": "State law (AB 87, 2007) also asks for “Paso Robles” on wine from any of the smaller AVAs inside it (Paso Robles Wine Country Alliance)."
+    }
+   ],
+   "note": "The AVA law sets no grape list, yield or ageing time."
+  },
+  "sources": [
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-23.xml",
+    "title": "27 CFR § 4.23 Varietal (grape type) labeling",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-25.xml",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-26.xml",
+    "title": "27 CFR § 4.26 Estate bottled",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-27.xml",
+    "title": "27 CFR § 4.27 Vintage wine",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://pasowine.com/paso-robles/region-history/",
+    "title": "Region History",
+    "publisher": "Paso Robles Wine Country Alliance",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }

@@ -982,6 +982,62 @@ G.update({
     },
 })
 
+# ---- Batch 9 (22 Dec 2026): United States, from state wine boards, grape associations and universities ----
+MO9 = lambda slug, name: S5(f'https://missouriwine.org/education/learn-the-basics/varietals/{slug}', name, 'Missouri Wine & Grape Board')
+MOP9 = S5('https://missouriwine.org/node/27806', 'A guide to varietal pairings', 'Missouri Wine & Grape Board')
+ZAP9 = S5('https://zinfandel.org/learn/history/', 'History of Zinfandel', 'Zinfandel Advocates & Producers (ZAP)')
+CWA9 = S5('https://www.calaveraswines.org/amp/calaveras-grape-varietal-of-the-month-zinfandel', 'Grape varietal of the month: Zinfandel', 'Calaveras Winegrape Alliance')
+SCV9 = S5('https://sonomawine.com/sonoma-county-wine/', 'Sonoma County wine: grapes and styles', 'Sonoma County Vintners')
+PSI9 = lambda path, title: S5(f'https://www.psiloveyou.org/{path}/', title, 'P.S. I Love You (Petite Sirah association)')
+TX9 = S5('https://www.txwines.org/texas-wine-grape-varieties/', 'Texas wine grape varieties', 'Texas Wine and Grape Growers Association')
+NYG9 = S5('https://newyorkwines.org/wp-content/uploads/2026/03/New-York-Wine-Reference-Guide-2026-v1.pdf', 'New York Wine Reference Guide 2026', 'New York Wine & Grape Foundation')
+NYW9 = S5('https://newyorkwines.org/grapes/', 'The grapes of New York', 'New York Wine & Grape Foundation')
+G.update({
+    'primitivo': {
+        'also_called': 'Zinfandel (its name in California); Tribidrag or Crljenak Kaštelanski (in Croatia)',
+        'grown_in': 'California as Zinfandel (more than 39,000 acres, about 16,000 ha); southern Italy as Primitivo; also Croatia',
+        'say': {'text': 'Zinfandel', 'ipa': '/ˈzɪnfn̩dɛl/', 'easy': 'ZIN-fun-del', 'src': [S5('https://en.wiktionary.org/wiki/zinfandel', '“zinfandel”, pronunciation', 'Wiktionary (CC BY-SA 4.0)', 'reliable')]},
+        'taste': {'text': 'Jammy blackberry, blueberry, plum and dark cherry, with hints of cinnamon, black pepper and licorice. Full, soft and high in alcohol.', 'src': [CWA9, SCV9]},
+        'serving': {'text': 'Red Zinfandel slightly cooler than room temperature: about 20 minutes in the refrigerator. Too warm, and the alcohol takes over. White Zinfandel chilled.', 'src': [CWA9]},
+        'history': {'text': 'Zinfandel reached the United States in the 1820s, when George Gibbs brought vines from Vienna to Long Island. It arrived in California in the early 1850s and became a favourite of the Gold Rush years. For a long time nobody knew where it came from. DNA tests then showed that it is the same grape as Primitivo in Italy and an old Croatian grape, Tribidrag.', 'src': [ZAP9, CWA9]},
+        'about': {'text': 'Zinfandel and Primitivo are one variety under two names; the grape catalogue VIVC files both under Primitivo. Bunches ripen unevenly, so raisins and green berries can hang side by side. White Zinfandel is a light, sweet pink wine from the same grape.', 'src': [CWA9, ZAP9]},
+        'food': {'text': 'Saucy barbecue, caramelised vegetables and creamy cheeses.', 'src': [CWA9]},
+        'try': [
+            {'id': 'us-dry-creek-valley', 'why': 'Known for its Zinfandel', 'src': [S5('https://sonomawine.com/appellations/', 'Sonoma County appellations', 'Sonoma County Vintners')]},
+            {'id': 'us-paso-robles', 'why': 'Calls it its heritage grape', 'src': [S5('https://pasowine.com/paso-robles/geography-climate/', 'Geography & Climate', 'Paso Robles Wine Country Alliance')]},
+        ],
+    },
+    'durif': {
+        'also_called': 'Petite Sirah (its usual name in the United States)',
+        'grown_in': 'California first of all, as Petite Sirah; also a little in southern France and Portugal',
+        'say': {'text': 'Petite Sirah', 'na': 'neither Wiktionary nor the grape’s own association gives a pronunciation for Petite Sirah or Durif.', 'src': [PSI9('f-a-q', 'F.A.Q.')]},
+        'taste': {'text': 'Spicy and plummy, with very deep colour and plenty of tannin.', 'src': [TX9, PSI9('petite-sirah-historical-timeline', 'Petite Sirah Historical Timeline')]},
+        'serving': {'na': 'no checked source gives a serving temperature for Petite Sirah.', 'src': [PSI9('f-a-q', 'F.A.Q.')]},
+        'history': {'text': 'François Durif, a botanist in Montpellier, found it as a seedling of the old grape Peloursin and named it after himself. Charles McIver brought it to California in the 1880s. In 1961 Concannon in Livermore Valley made the first wine sold under the grape’s name.', 'src': [PSI9('petite-sirah-historical-timeline', 'Petite Sirah Historical Timeline')]},
+        'about': {'text': 'It is not a small Syrah but a child of Syrah: DNA shows Peloursin as the other parent. Nearly all vines sold as Petite Sirah in California are Durif. Since 2011 US labels may use either name.', 'src': [PSI9('f-a-q', 'F.A.Q.'), PSI9('petite-sirah-historical-timeline', 'Petite Sirah Historical Timeline')]},
+        'food': {'text': 'Grilled steak, beef burgers, short ribs, smoked brisket, steak tacos and lasagna.', 'src': [PSI9('food-recommendations', 'Food Recommendations')]},
+        'try': [
+            {'id': 'us-livermore-valley', 'why': 'Where the first wine labelled Petite Sirah was made', 'src': [PSI9('petite-sirah-historical-timeline', 'Petite Sirah Historical Timeline')]},
+            {'id': 'us-paso-robles', 'why': 'Grown here since the 1920s', 'src': [S5('https://pasowine.com/paso-robles/region-history/', 'Region History', 'Paso Robles Wine Country Alliance')]},
+        ],
+    },
+    'vidal-blanc': {
+        'also_called': 'Vidal',
+        'grown_in': 'The colder parts of the United States, such as Missouri (about 99 acres, 40 ha) and New York',
+        'say': {'text': 'Vidal Blanc', 'easy': 'vee-dahl-blahnc', 'src': [MOP9]},
+        'taste': {'text': 'Pear, apple and citrus, with a touch of honeysuckle. Medium-bodied, crisp and clean.', 'src': [MO9('vidal-blanc', 'Vidal Blanc'), NYG9]},
+        'serving': {'text': '44–55 °F (7–13 °C).', 'src': [MO9('vidal-blanc', 'Vidal Blanc')]},
+        'history': {'text': 'The French breeder Jean-Louis Vidal created it in the 1930s. It found a new home in the cold winters of North America.', 'src': [MO9('vidal-blanc', 'Vidal Blanc'), S5('https://www.vivc.de/index.php?r=passport%2Fview&id=13047', 'VIVC passport 13047: Vidal Blanc', 'Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof', 'scholarly')]},
+        'about': {'text': 'A hybrid: one parent is the European grape Trebbiano Toscano (Ugni Blanc), the other the hybrid Rayon d’Or. Thick skins help it through the cold. It makes dry, semi-dry, late-harvest and ice wines, and some sparkling ones.', 'src': [NYG9, MO9('vidal-blanc', 'Vidal Blanc')]},
+        'food': {'text': 'Grilled chicken and seafood, sushi, mozzarella, and pasta in a cream sauce.', 'src': [MO9('vidal-blanc', 'Vidal Blanc'), MOP9]},
+        'try': [
+            {'id': 'us-hermann', 'why': 'In Missouri, where Vidal Blanc has a firm place', 'src': [MO9('vidal-blanc', 'Vidal Blanc')]},
+            {'id': 'us-augusta', 'why': 'Also in Missouri', 'src': [MO9('vidal-blanc', 'Vidal Blanc')]},
+        ],
+    },
+    # @@B9-GUI@@
+})
+
 if __name__ == '__main__':
     PRICE_KEY = re.compile(r'price|cost|budget|prix|preis|precio|prezzo', re.I)
     PRICE_VAL = re.compile(r'\b(?:prices?|priced|pricing|per\s+bottle)\b|[€£]\s*\d|\d\s*[€£]|\$\s*\d|\b(?:EUR|USD|GBP)\s*\d|\d\s*(?:EUR|USD|GBP)\b', re.I)
