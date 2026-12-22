@@ -103,6 +103,10 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['22 December 2026', '10.96', ['Batch 16 (Argentina, Brazil and Chile): complete pages for Patagonia, San Juan, La Rioja Argentina, Serra Gaúcha, Campanha Gaúcha, Elqui, Limarí, Itata and Biobío.',
+    'Grape guides for Criolla Grande, Pedro Giménez, Moscatel Rosado, Ancellotta, Isabella, Niagara, Goethe, Alicante Bouschet and Cereza.',
+    'You can search for Tintorera, Isabel, Bio Bio or Serra Gaucha and find the right page. “La Rioja” finds the Spanish region first.',
+    'Corrected: Anjou, Languedoc, Côtes de Provence and Puglia are back in the food filter for vegetables.']],
   ['22 December 2026', '10.95', ['Batch 15 (France and Italy): complete pages for Anjou, Chinon, Cahors, Madiran, Languedoc, Côtes de Provence, Umbria, Abruzzo and Puglia.',
     'Grape guides for Grolleau, Tannat, Carignan, Clairette, Pecorino, Montepulciano, Negroamaro, Susumaniello and Nero di Troia.',
     'You can search for Provence, Apulia, Clairette, Cariñena or Nero di Troia and find the right page.',

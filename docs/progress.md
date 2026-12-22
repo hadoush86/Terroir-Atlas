@@ -8,6 +8,16 @@ longer works). Extra terrain tiles are served from the second site https://hadou
 sessions and are kept as they were written, so where they disagree, the newer section wins.
 
 
+## Batch 16: rest of the Americas (22 Dec, ta-v10-96)
+
+- `pipeline/src/batch16_americas.py` holds the facts. Run it after `batch15_france_italy.py`.
+- Serra Gaúcha is a new page (`br-serra-gaucha`). The region is not a protected name; six smaller areas inside it are. The page says so and sits on a point at Bento Gonçalves, without an outline.
+- Substitutions, as the owner named them: Vale dos Vinhedos, Tannat and Torrontés were done already, so Campanha Gaúcha, Ancellotta and Pedro Giménez took their place.
+  The owner's list had eight grapes; Cereza was added as the ninth. Tintorera is the page Alicante Bouschet.
+- `build_curated.py` now stops when a page uses a food tag the filter does not know.
+- Planted areas from the INV are written as hectares in the label, not as a share, because the share column means the part of the region's own vineyard.
+- Gaps shown as “Not available”: food for Patagonia, Serra Gaúcha and Campanha Gaúcha; decanting for all nine areas; the sound of Biobío and Ancellotta; serving for Criolla Grande, Pedro Giménez, Moscatel Rosado, Isabella and Goethe; food for Criolla Grande and Isabella.
+
 ## Batch 15: France and Italy (22 Dec, ta-v10-95)
 
 - `pipeline/src/batch15_france_italy.py` holds the facts; the original passages for the French areas are in `batch15_originals.json`. Run it after `batch14_asia.py`.
