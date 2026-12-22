@@ -103,6 +103,10 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['22 December 2026', '10.94', ['Batch 14 (Asia): complete pages for Yamanashi, Nagano, Hokkaido, Ningxia, Shacheng (Hebei) and Huanren Icewine, and new pages for Xinjiang, Nashik and Karnataka. India is now the 47th country.',
+    'Grape guides for Koshu, Muscat Bailey A, Kerner, Marselan, Petit Manseng, Longyan, Delaware, Beichun and Welschriesling. Longyan and Beichun are new to the atlas.',
+    'Japanese and Chinese areas show a plain English name first, with the original name beside it. You can search for Ningxia, Hebei or Shandong.',
+    'Corrected: Huanren ice wine is made from Vidal, not Merlot. A text is now called “official” only when all its sources are official.']],
   ['22 December 2026', '10.93', ['Batch 13 (England and Canada): complete pages for Sussex, Niagara Peninsula, Fraser Valley, Lake Erie North Shore and Vancouver Island, and new pages for Kent, Hampshire, Prince Edward County and the Annapolis Valley.',
     'The four new pages are marked with one approximate point on the map. They have no outline and no satellite view yet. Lake Erie North Shore now has a point on the map too.',
     'Grape guides for Bacchus, Ortega, Siegerrebe, Maréchal Foch, Baco Noir, Frontenac, Marquette, L’Acadie Blanc and Solaris. “Bacchus” now finds the white grape first.']],

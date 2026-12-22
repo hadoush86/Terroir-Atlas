@@ -8,6 +8,17 @@ longer works). Extra terrain tiles are served from the second site https://hadou
 sessions and are kept as they were written, so where they disagree, the newer section wins.
 
 
+## Batch 14: Asia (22 Dec, ta-v10-94)
+
+- `pipeline/src/batch14_asia.py` holds the facts and three new helpers: `latin` (plain names first), `new_grape` (a page for a grape from the vine catalogue) and `link_grapes`.
+  Run it after `batch13_england_canada.py`. `add_india.py` runs last and needs the Natural Earth file; it was run once.
+- Substitutions: Shandong (Yantai) was done already: Huanren took its place. Vidal and Cabernet Gernischt (Carménère) were done already, and Shine Muscat has no wine source: Kerner,
+  Beichun (as asked) and Welschriesling (the “Italian Riesling” of China) complete the nine.
+- New status `none_found` (“No protected name found”) for areas where the checked sources show no protected name, but where we cannot say that no rules exist: Xinjiang and Karnataka.
+- New pages have one approximate point (GeoNames), no outline and no satellite tile. Ningxia now has a point on the map too.
+- The English text of the Helan Mountain rules gives two different ageing times for red wine; the page says so.
+- Gaps shown as “Not available”: serving for most areas, food for Xinjiang, taste, serving and food for Beichun, and several pronunciations.
+
 ## Batch 13: England and Canada (22 Dec, ta-v10-93)
 
 - `pipeline/src/batch13_england_canada.py` holds the facts, and the helper that adds a page for an area without one (`new_area`). Run it after `batch12_east.py`,
