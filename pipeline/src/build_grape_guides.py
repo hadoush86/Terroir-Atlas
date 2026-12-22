@@ -991,6 +991,7 @@ SCV9 = S5('https://sonomawine.com/sonoma-county-wine/', 'Sonoma County wine: gra
 PSI9 = lambda path, title: S5(f'https://www.psiloveyou.org/{path}/', title, 'P.S. I Love You (Petite Sirah association)')
 TX9 = S5('https://www.txwines.org/texas-wine-grape-varieties/', 'Texas wine grape varieties', 'Texas Wine and Grape Growers Association')
 NYG9 = S5('https://newyorkwines.org/wp-content/uploads/2026/03/New-York-Wine-Reference-Guide-2026-v1.pdf', 'New York Wine Reference Guide 2026', 'New York Wine & Grape Foundation')
+VIVC9 = lambda n, name: S5(f'https://www.vivc.de/index.php?r=passport%2Fview&id={n}', f'VIVC passport {n}: {name}', 'Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof', 'scholarly')
 NYW9 = S5('https://newyorkwines.org/grapes/', 'The grapes of New York', 'New York Wine & Grape Foundation')
 G.update({
     'primitivo': {
@@ -1033,6 +1034,46 @@ G.update({
         'try': [
             {'id': 'us-hermann', 'why': 'In Missouri, where Vidal Blanc has a firm place', 'src': [MO9('vidal-blanc', 'Vidal Blanc')]},
             {'id': 'us-augusta', 'why': 'Also in Missouri', 'src': [MO9('vidal-blanc', 'Vidal Blanc')]},
+        ],
+    },
+    'cayuga-white': {
+        'grown_in': 'New York, above all the Finger Lakes',
+        'say': {'text': 'Cayuga', 'ipa': '/kəˈjuːɡə/', 'easy': 'kuh-YOO-guh', 'src': [S5('https://en.wiktionary.org/wiki/Cayuga', '“Cayuga”, pronunciation', 'Wiktionary (CC BY-SA 4.0)', 'reliable')]},
+        'taste': {'text': 'Green apple with a sweet, candy-like scent. Medium-bodied, with balancing acidity.', 'src': [NYW9]},
+        'serving': {'na': 'no checked source gives a serving temperature for Cayuga White.', 'src': [NYW9, NYG9]},
+        'history': {'text': 'Cornell University in New York bred it from the hybrids Seyval Blanc and Schuyler. The cross was made in 1945, and the grape was introduced in 1972.', 'src': [NYG9, VIVC9(2359, 'Cayuga White')]},
+        'about': {'text': 'It ripens early, stands cold winters, resists disease and gives big crops. It makes fresh wines with a little sweetness, dry wines, oak-aged wines and sparkling wines, mostly on its own.', 'src': [NYW9]},
+        'food': {'na': 'no checked source names dishes for Cayuga White.', 'src': [NYW9, NYG9]},
+        'try': [
+            {'id': 'us-finger-lakes', 'why': 'Its main wine area', 'src': [NYG9]},
+            {'id': 'us-cayuga-lake', 'why': 'The smaller area around Cayuga Lake', 'src': [S5('https://newyorkwines.org/avas/', 'New York AVAs', 'New York Wine & Grape Foundation')]},
+        ],
+    },
+    'traminette': {
+        'grown_in': 'New York, above all the Finger Lakes; also Missouri',
+        'say': {'text': 'Traminette', 'na': 'Wiktionary has no entry for Traminette, and the wine boards of New York and Missouri give no pronunciation.', 'src': [S5('https://en.wiktionary.org/wiki/Traminette', 'Traminette (no entry)', 'Wiktionary (CC BY-SA 4.0)', 'reliable')]},
+        'taste': {'text': 'Flowers and citrus, with tangy acidity and a touch of spice. Much like its parent Gewürztraminer.', 'src': [MO9('traminette', 'Traminette')]},
+        'serving': {'text': '44–55 °F (7–13 °C).', 'src': [MO9('traminette', 'Traminette')]},
+        'history': {'text': 'Bred at the University of Illinois in 1965 from Gewürztraminer and the French hybrid Joannes Seyve 23-416. It was released at Geneva, New York, in 1996.', 'src': [NYG9, VIVC9(14321, 'Traminette')]},
+        'about': {'text': 'It buds late and ripens late, stands cold winters and resists disease. Its acidity is naturally high, so some wines keep a little sugar for balance. Styles run from dry to semi-sweet.', 'src': [NYG9, MO9('traminette', 'Traminette')]},
+        'food': {'text': 'Grilled chicken, dishes with cream sauce, seafood or vegetable curry, Muenster cheese, and many Asian and Mexican dishes.', 'src': [MO9('traminette', 'Traminette')]},
+        'try': [
+            {'id': 'us-finger-lakes', 'why': 'Its main wine area', 'src': [NYG9]},
+            {'id': 'fr-alsace', 'why': 'For its parent, Gewürztraminer', 'src': [VIVC9(14321, 'Traminette')]},
+        ],
+    },
+    'cynthiana': {
+        'also_called': 'Norton (its usual name today)',
+        'grown_in': 'Missouri first of all, where it is the state grape; also Virginia, where it was found',
+        'say': {'text': 'Norton / Cynthiana', 'easy': 'nore-tuhn / sin-thee-ana', 'src': [MOP9]},
+        'taste': {'text': 'Berries, ripe cherries and currants, with spice, vanilla and chocolate. Bold, full-bodied and dry.', 'src': [MO9('norton', 'Norton')]},
+        'serving': {'text': '65 °F (18 °C), or cellar temperature.', 'src': [MO9('norton', 'Norton')]},
+        'history': {'text': 'An American grape, found in 1835 near Richmond, Virginia, and linked with the name of D. N. Norton. It made its fame in Missouri, which later chose it as its state grape.', 'src': [MO9('norton', 'Norton'), VIVC9(3304, 'Cynthiana')]},
+        'about': {'text': 'Norton and Cynthiana are one variety; the grape catalogue VIVC files it as Cynthiana. It descends from the wild American vine Vitis aestivalis with a European grape in its family. It is hardy and resists disease.', 'src': [VIVC9(3304, 'Cynthiana'), MO9('norton', 'Norton')]},
+        'food': {'text': 'Lamb, venison, beef and smoked meats; Cheddar and blue cheese; barbecue and tomato sauces.', 'src': [MO9('norton', 'Norton')]},
+        'try': [
+            {'id': 'us-hermann', 'why': 'In Missouri, whose state grape it is', 'src': [MO9('norton', 'Norton')]},
+            {'id': 'us-augusta', 'why': 'Also in Missouri', 'src': [MO9('norton', 'Norton')]},
         ],
     },
     # @@B9-GUI@@

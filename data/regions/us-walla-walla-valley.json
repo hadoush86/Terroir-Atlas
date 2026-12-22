@@ -20,23 +20,21 @@
    "unit": "year",
    "sources": [
     {
-     "url": "https://github.com/UCDavisLibrary/ava",
-     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
-     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
-     "accessed": "2026-12-13",
-     "tier": "scholarly",
-     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+     "url": "https://www.govinfo.gov/content/pkg/FR-1984-02-06/pdf/FR-1984-02-06.pdf",
+     "title": "T.D. ATF-165, Walla Walla Valley viticultural area, 49 FR 4374",
+     "publisher": "Federal Register (US Government Publishing Office, govinfo.gov)",
+     "accessed": "2026-12-22",
+     "tier": "official"
     },
     {
-     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.91",
-     "title": "27 CFR § 9.91 Walla Walla Valley",
-     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-     "accessed": "2026-12-13",
-     "tier": "official",
-     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+     "url": "https://www.govinfo.gov/content/pkg/FR-2001-02-26/pdf/FR-2001-02-26.pdf",
+     "title": "T.D. ATF-441, Walla Walla Valley expansion, 66 FR 11542",
+     "publisher": "Federal Register (US Government Publishing Office, govinfo.gov)",
+     "accessed": "2026-12-22",
+     "tier": "official"
     }
    ],
-   "note": "The AVA took effect on 1984-01-12."
+   "note": "The AVA took effect on 7 March 1984 (T.D. ATF-165, published 6 February 1984; enlarged in 2001)."
   },
   "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
   "us_states": [
@@ -66,8 +64,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -134,6 +132,27 @@
      "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
     }
    ]
+  },
+  "link": {
+   "text": "Summary, in our own words, of the federal ruling that set up the AVA.\n\nThe valley lies at the foot of the Blue Mountains, partly in Washington and partly in Oregon. The growing season is 190 to 220 days long, and about 12.5 inches (320 mm) of rain falls in a year. The soils are mostly loess, a fine dust laid down by the wind.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.govinfo.gov/content/pkg/FR-1984-02-06/pdf/FR-1984-02-06.pdf",
+     "title": "T.D. ATF-165, Walla Walla Valley viticultural area, 49 FR 4374",
+     "publisher": "Federal Register (US Government Publishing Office, govinfo.gov)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.govinfo.gov/content/pkg/FR-2001-02-26/pdf/FR-2001-02-26.pdf",
+     "title": "T.D. ATF-441, Walla Walla Valley expansion, 66 FR 11542",
+     "publisher": "Federal Register (US Government Publishing Office, govinfo.gov)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ]
   }
  },
  "gaps": {
@@ -145,5 +164,98 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Italian immigrants planted the first wine grapes in the 1850s. Prohibition ended winemaking here. In 1974 Gary Figgins began planting again, and in 1977 his Leonetti Cellar became the first commercial winery. The wine area followed in 1984. From about 20 wineries in 1998 the valley passed 100 in 2010.",
+  "key_dates": [
+   {
+    "year": 1977,
+    "event": "Leonetti Cellar, the first commercial winery"
+   },
+   {
+    "year": 1984,
+    "event": "Walla Walla Valley becomes an AVA"
+   },
+   {
+    "year": 2015,
+    "event": "The Rocks District of Milton-Freewater is approved inside it"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.govinfo.gov/content/pkg/FR-1984-02-06/pdf/FR-1984-02-06.pdf",
+    "title": "T.D. ATF-165, Walla Walla Valley viticultural area, 49 FR 4374",
+    "publisher": "Federal Register (US Government Publishing Office, govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/FR-2001-02-26/pdf/FR-2001-02-26.pdf",
+    "title": "T.D. ATF-441, Walla Walla Valley expansion, 66 FR 11542",
+    "publisher": "Federal Register (US Government Publishing Office, govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wallawallawine.com/wine-region/about-the-ava/",
+    "title": "About the Appellation and Valley",
+    "publisher": "Walla Walla Valley Wine Alliance",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“Walla Walla Valley” on the label",
+     "rule": "At least 85% of the wine must come from grapes grown inside the AVA, and it must be fully finished in Washington or Oregon (27 CFR 4.25)."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 75% of the wine must be that grape, and all of that 75% must be grown in the AVA (27 CFR 4.23)."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "With an AVA name, at least 95% of the wine must be from that harvest (27 CFR 4.27)."
+    },
+    {
+     "term": "“Estate bottled”",
+     "rule": "The winery must be in the AVA, grow all the grapes there on land it owns or controls, and make and bottle the wine without it leaving the winery (27 CFR 4.26)."
+    }
+   ],
+   "note": "The AVA law sets no grape list, yield or ageing time. The area lies in two States, so the wine may be finished in either. State wine laws may add to the federal rules; they have not been loaded here."
+  },
+  "sources": [
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-23.xml",
+    "title": "27 CFR § 4.23 Varietal (grape type) labeling",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-25.xml",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-26.xml",
+    "title": "27 CFR § 4.26 Estate bottled",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-27.xml",
+    "title": "27 CFR § 4.27 Vintage wine",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }

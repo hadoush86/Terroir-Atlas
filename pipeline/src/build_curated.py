@@ -1434,6 +1434,55 @@ C['us-willamette-valley'] = {
     'try': [{'id': 'us-dundee-hills', 'why': 'A smaller area inside the valley'}, {'id': 'fr-bourgogne', 'why': 'Pinot Noir and Chardonnay from Burgundy, the grapes’ classic home'}, {'id': 'nz-central-otago', 'why': 'New Zealand’s best-known Pinot Noir area'}],
     'producers': NO_TIERS8('Willamette Valley'),
 }
+WSW9 = lambda path, title: S5(f'https://www.washingtonwine.org/{path}/', title, 'Washington State Wine Commission')
+WWV9 = lambda path, title: S5(f'https://www.wallawallawine.com/{path}/', title, 'Walla Walla Valley Wine Alliance')
+NYS9 = lambda slug, name: S5(f'https://newyorkwines.org/wp-content/uploads/2023/08/NYW-One-Sheet-{slug}-M3-HR.pdf', f'{name} one-sheet', 'New York Wine & Grape Foundation')
+NYP9 = S5('https://newyorkwines.org/how-to-pair-new-york-wines-holiday-feasts/', 'How to pair New York wines and holiday feasts', 'New York Wine & Grape Foundation')
+
+C['us-columbia-valley'] = {
+    'checked': '2026-12-22',
+    'wine': 'Columbia Valley Cabernet Sauvignon and Riesling', 'colour': 'Red and white', 'grape': 'Cabernet Sauvignon, Merlot, Riesling',
+    'say': [{'text': 'Columbia', 'ipa': '/kəˈlʌm.bi.ə/', 'easy': 'kuh-LUM-bee-uh', 'src': [WIKT5('Columbia')]}],
+    'taste': {'text': 'Ripe, plush fruit with fresh acidity. That is how the state wine commission describes eastern Washington’s wines as a whole; it gives no flavours grape by grape for this area.', 'src': [WSW9('grapes-soil-sun', 'Grapes, Soil & Sun')]},
+    'style': {'text': 'Long summer days, with up to 17 hours of sun, ripen the fruit. Nights are 35 to 47 °F (19 to 26 °C) cooler and keep the acidity. The commission calls the result a mixture of Old World and New World styles, with small differences from year to year.', 'src': [WSW9('grapes-soil-sun', 'Grapes, Soil & Sun'), WSW9('resource/columbia-valley-ava', 'Columbia Valley AVA')]},
+    'grapes': {'text': 'The top grapes are Cabernet Sauvignon, Chardonnay, Merlot, Riesling and Syrah. Many vines grow on their own roots, which is rare in the wine world.', 'src': [WSW9('resource/columbia-valley-ava', 'Columbia Valley AVA')]},
+    'levels': {'text': 'One very large official wine area (AVA). Most of Washington’s other AVAs, such as Yakima Valley, Red Mountain and Walla Walla Valley, lie inside it. An AVA says where the grapes grew, not how good the wine is.', 'src': [WSW9('resource/columbia-valley-ava', 'Columbia Valley AVA'), AVA9]},
+    'area': {'text': 'A dry basin of 11 million acres (4.5 million ha) east of the Cascade Mountains, with a small part in Oregon. More than 99% of Washington’s European wine grapes grow here. Huge ice-age floods left the soils, over dark volcanic rock.', 'src': [WSW9('resource/columbia-valley-ava', 'Columbia Valley AVA')]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Columbia Valley wines'), 'age': NO_AGE9('Columbia Valley'),
+    'food': NA('Not available: the Washington State Wine Commission’s pages that were checked name no dishes for this area.'),
+    'try': [{'id': 'us-walla-walla-valley', 'why': 'A cooler, wetter valley inside it, best known for reds'}, {'id': 'us-napa-valley', 'why': 'California’s best-known Cabernet Sauvignon'}, {'id': 'us-finger-lakes', 'why': 'Riesling from the other side of the country'}],
+    'producers': NO_TIERS8('Columbia Valley'),
+}
+C['us-walla-walla-valley'] = {
+    'checked': '2026-12-22',
+    'wine': 'Walla Walla Valley Cabernet Sauvignon and Syrah', 'colour': 'Mostly red', 'grape': 'Cabernet Sauvignon, Syrah, Merlot',
+    'say': [{'text': 'Walla Walla', 'ipa': '/ˌwɒlə ˈwɒlə/', 'easy': 'WOL-uh WOL-uh', 'src': [WIKT5('Walla_Walla')]}],
+    'taste': NA('Not available: the valley’s wine alliance says that taste changes with the soil, but gives no typical flavours.'),
+    'style': {'text': 'Mostly dry reds. The state wine commission says that wines from the stony south, the Blue Mountain foothills and the north of the valley are very different from each other.', 'src': [WSW9('resource/walla-walla-valley-ava', 'Walla Walla Valley AVA')]},
+    'grapes': {'text': 'Cabernet Sauvignon is 36% of the vineyard, Syrah 18%, Merlot 16%, Cabernet Franc 7% and Malbec 4%.', 'src': [WWV9('media-kit', 'Media Kit')]},
+    'levels': {'text': 'One official wine area (AVA), itself inside Columbia Valley. The Rocks District of Milton-Freewater is a smaller AVA within it. An AVA says where the grapes grew, not how good the wine is.', 'src': [WSW9('resource/walla-walla-valley-ava', 'Walla Walla Valley AVA'), AVA9]},
+    'area': {'text': 'A valley on the border of Washington and Oregon, with more than 120 wineries. Its name means “many waters”. Rain rises from about 7 inches (180 mm) in the west to 22 inches (560 mm) near the Blue Mountains. In the south, dark river stones store the sun’s heat.', 'src': [WSW9('resource/walla-walla-valley-ava', 'Walla Walla Valley AVA'), WWV9('wine-region/about-the-ava', 'About the Appellation and Valley')]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': NO_DEC9('Walla Walla Valley wines'), 'age': NO_AGE9('Walla Walla Valley'),
+    'food': {'text': 'Winemakers’ own ideas: Syrah with blueberry and blue cheese burgers, Cabernet Sauvignon with a beet salad, a red blend with lamb ragù, and Cabernet Franc with gnocchi in red sauce.', 'src': [WWV9('the-walla-walla-way/recipes-for-success', 'Recipes for Success')]},
+    'foods': ['meat', 'pasta', 'veg', 'cheese'],
+    'try': [{'id': 'us-the-rocks-district-of-milton-freewater', 'why': 'The stony area inside the valley'}, {'id': 'fr-cornas', 'why': 'Syrah from its home, the northern Rhône'}, {'id': 'us-red-mountain', 'why': 'Another small Washington area inside Columbia Valley'}],
+    'producers': NO_TIERS8('Walla Walla Valley'),
+}
+C['us-finger-lakes'] = {
+    'checked': '2026-12-22',
+    'wine': 'Finger Lakes Riesling', 'colour': 'White; also red', 'grape': 'Riesling, Chardonnay, Cabernet Franc',
+    'say': [{'text': 'Finger Lakes', 'na': 'Not available: no checked source gives a pronunciation; it is said like the two English words.', 'src': [WIKT5('Finger_Lakes')]}],
+    'taste': {'text': 'Riesling: fresh and aromatic, light to medium-bodied, with racy acidity. Cabernet Franc: light in colour and tannin, fruity or with a hint of bell pepper.', 'src': [NYS9('Fingerlakes', 'Finger Lakes')]},
+    'style': {'text': 'Cool-climate wines, first of all Riesling, from dry to sweet and sparkling. Cabernet Franc is the main red.', 'src': [NYS9('Fingerlakes', 'Finger Lakes'), NYP9]},
+    'grapes': {'text': 'Among European grapes Riesling leads with 849 acres (344 ha), then Chardonnay with 351 and Cabernet Franc with 236. Pinot Noir and Gewürztraminer follow. Hybrids such as Cayuga White and Traminette were made for this climate or are at home in it.', 'src': [NYS9('Fingerlakes', 'Finger Lakes'), S5('https://newyorkwines.org/wp-content/uploads/2026/03/New-York-Wine-Reference-Guide-2026-v1.pdf', 'New York Wine Reference Guide 2026', 'New York Wine & Grape Foundation')]},
+    'levels': {'text': 'One official wine area (AVA), with two smaller ones inside it: Cayuga Lake and Seneca Lake. An AVA says where the grapes grew, not how good the wine is.', 'src': [S5('https://newyorkwines.org/avas/', 'New York AVAs', 'New York Wine & Grape Foundation'), AVA9]},
+    'area': {'text': 'Eleven long, narrow lakes in New York State. Their deep water keeps the slopes warmer in winter and cooler in summer. Seneca Lake is more than 600 feet (180 m) deep. There are 10,709 acres (4,334 ha) of vines.', 'src': [NYS9('Fingerlakes', 'Finger Lakes'), FR9('1982-09-01', '47 FR 38516', 'T.D. ATF-113')]},
+    'temp': {'text': 'General guide: 10–12 °C for lively whites, 16–17 °C for reds. For Cabernet Franc, a New York wine shop advises 20 minutes in the refrigerator first.', 'general': True, 'src': [BIVB_TEMP, NYP9]}, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Finger Lakes wines'), 'age': NO_AGE9('the Finger Lakes'),
+    'food': {'text': 'Dry Riesling with oysters, shrimp and other seafood. Cabernet Franc with black cod, turkey, pork tenderloin or stuffed mushrooms.', 'src': [NYP9]},
+    'foods': ['seafood', 'poultry', 'pork', 'veg'],
+    'try': [{'id': 'de-mosel', 'why': 'Light, fresh Riesling from Germany'}, {'id': 'us-seneca-lake', 'why': 'A smaller area inside the Finger Lakes'}, {'id': 'fr-chinon', 'why': 'Cabernet Franc from the Loire'}],
+    'producers': NO_TIERS8('the Finger Lakes'),
+}
 # @@B9-CUR@@
 FOOD_TAGS = {'meat': 'Red meat and grills', 'poultry': 'Poultry and veal', 'pork': 'Pork and charcuterie', 'seafood': 'Fish and seafood',
              'pasta': 'Pasta and pizza', 'veg': 'Salads and vegetables', 'cheese': 'Cheese'}

@@ -447,6 +447,14 @@ const EXPECTED_SEARCH = [
   ['Primitivo', 'grape', 'primitivo'],
   ['Petite Sirah', 'grape', 'durif'],
   ['Vidal Blanc', 'grape', 'vidal-blanc'],
+  ['Columbia Valley', 'region', 'us-columbia-valley'],
+  ['Walla Walla', 'region', 'us-walla-walla-valley'],
+  ['Walla Walla Valley', 'region', 'us-walla-walla-valley'],
+  ['Finger Lakes', 'region', 'us-finger-lakes'],
+  ['Cayuga White', 'grape', 'cayuga-white'],
+  ['Traminette', 'grape', 'traminette'],
+  ['Norton', 'grape', 'cynthiana'],
+  ['Cynthiana', 'grape', 'cynthiana'],
   // @@B9-SEARCH@@
 ];
 for (const [q, k, id] of EXPECTED_SEARCH) {
@@ -838,8 +846,9 @@ for (const gid of b8Grapes) {
 }
 
 // 18. Batch 9 (United States): AVA start dates from the Federal Register, TTB label rules in Expert only, honest gaps
-const b9Regions = { 'us-sonoma-valley': '4 January 1982', 'us-paso-robles': '3 November 1983', 'us-willamette-valley': '3 January 1984' };
-const b9Grapes = ['primitivo', 'durif', 'vidal-blanc'];
+const b9Regions = { 'us-sonoma-valley': '4 January 1982', 'us-paso-robles': '3 November 1983', 'us-willamette-valley': '3 January 1984',
+  'us-columbia-valley': '13 December 1984', 'us-walla-walla-valley': '7 March 1984', 'us-finger-lakes': '1 October 1982' };
+const b9Grapes = ['primitivo', 'durif', 'vidal-blanc', 'cayuga-white', 'traminette', 'cynthiana'];
 for (const [rid, day] of Object.entries(b9Regions)) {
   const rec = JSON.parse(fs.readFileSync(path.join(ROOT, `data/regions/${rid}.json`), 'utf8'));
   const cur = JSON.parse(fs.readFileSync(path.join(ROOT, `data/curated/${rid}.json`), 'utf8'));
@@ -868,7 +877,7 @@ for (const gid of b9Grapes) {
   if (/“\s*”/.test(html)) hits.push(`b9:${gid}: empty pronunciation quotes`);
 }
 // a result found through a second name says so
-for (const [q, id, label] of [['Loureiro', 'loureiro-blanco', 'Loureiro'], ['Zinfandel', 'primitivo', 'Zinfandel'], ['Petite Sirah', 'durif', 'Petite Sirah']]) {
+for (const [q, id, label] of [['Loureiro', 'loureiro-blanco', 'Loureiro'], ['Zinfandel', 'primitivo', 'Zinfandel'], ['Petite Sirah', 'durif', 'Petite Sirah'], ['Norton', 'cynthiana', 'Norton']]) {
   const r = Search.query(q, 3).find(x => x.id === id);
   if (r?.why !== `also called “${label}”`) hits.push(`search "${q}": ${id} is not labelled as also called ${label} (got ${JSON.stringify(r?.why)})`);
 }

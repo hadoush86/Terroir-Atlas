@@ -30,6 +30,9 @@ def label_rules(name, where):
 SVV = lambda path, title: S(f'https://sonomavalleywine.com/{path}/', title, 'Sonoma Valley Vintners & Growers Alliance')
 PASO = lambda path, title: S(f'https://pasowine.com/paso-robles/{path}/', title, 'Paso Robles Wine Country Alliance')
 OWB = lambda path, title: S(f'https://www.oregonwine.org/discover/{path}/', title, 'Oregon Wine Board')
+WSW = lambda path, title: S(f'https://www.washingtonwine.org/resource/{path}/', title, 'Washington State Wine Commission')
+WWV = lambda path, title: S(f'https://www.wallawallawine.com/{path}/', title, 'Walla Walla Valley Wine Alliance')
+NYS = S('https://newyorkwines.org/wp-content/uploads/2023/08/NYW-One-Sheet-Fingerlakes-M3-HR.pdf', 'Finger Lakes one-sheet', 'New York Wine & Grape Foundation')
 R = {
     # ---- chunk 1 ----
     'us-sonoma-valley': {
@@ -63,9 +66,36 @@ R = {
         'note': 'The AVA law sets no grape list, yield or ageing time. State wine laws may add to the federal rules; they have not been loaded here.',
         'search': ['willamette'],
     },
+    # ---- chunk 2 ----
+    'us-columbia-valley': {
+        'name': 'Columbia Valley', 'where': 'Washington or Oregon',
+        'effective': (1984, '13 December 1984', 'T.D. ATF-190, published 13 November 1984; boundary changed later, last in 2016'), 'fr': [FR('1984-11-13', '49 FR 44895', 'T.D. ATF-190, Columbia Valley viticultural area')],
+        'history': ('The valley is named after its river, and the river after the ship of Captain Robert Gray, the first to sail up it, in 1792. The oldest European wine grapes noted in the federal ruling were planted in 1871 near Union Gap. The wine area was requested by Walter Clore, a Washington grape scientist working for Chateau Ste. Michelle, and by William Blosser of Sokol Blosser in Oregon. It began in December 1984.',
+                    [(1871, 'European wine grapes planted near Union Gap'), (1984, 'Columbia Valley becomes an AVA')], [WSW('columbia-valley-ava', 'Columbia Valley AVA')]),
+        'land': 'Summary, in our own words, of the federal ruling that set up the AVA.\n\nThis is a very large, dry basin of about 18,000 square miles (46,600 km²) when the AVA began, mostly in Washington with a part in Oregon. It has more than 150 days without frost, more than 2,000 degree days (°F), and 15 inches (380 mm) of rain a year or less. Because it is so dry, most vineyards are irrigated.',
+        'note': 'The AVA law sets no grape list, yield or ageing time. The area lies in two States, so the wine may be finished in either. State wine laws may add to the federal rules; they have not been loaded here.',
+    },
+    'us-walla-walla-valley': {
+        'name': 'Walla Walla Valley', 'where': 'Washington or Oregon',
+        'effective': (1984, '7 March 1984', 'T.D. ATF-165, published 6 February 1984; enlarged in 2001'), 'fr': [FR('1984-02-06', '49 FR 4374', 'T.D. ATF-165, Walla Walla Valley viticultural area'), FR('2001-02-26', '66 FR 11542', 'T.D. ATF-441, Walla Walla Valley expansion')],
+        'history': ('Italian immigrants planted the first wine grapes in the 1850s. Prohibition ended winemaking here. In 1974 Gary Figgins began planting again, and in 1977 his Leonetti Cellar became the first commercial winery. The wine area followed in 1984. From about 20 wineries in 1998 the valley passed 100 in 2010.',
+                    [(1977, 'Leonetti Cellar, the first commercial winery'), (1984, 'Walla Walla Valley becomes an AVA'), (2015, 'The Rocks District of Milton-Freewater is approved inside it')], [WWV('wine-region/about-the-ava', 'About the Appellation and Valley')]),
+        'land': 'Summary, in our own words, of the federal ruling that set up the AVA.\n\nThe valley lies at the foot of the Blue Mountains, partly in Washington and partly in Oregon. The growing season is 190 to 220 days long, and about 12.5 inches (320 mm) of rain falls in a year. The soils are mostly loess, a fine dust laid down by the wind.',
+        'note': 'The AVA law sets no grape list, yield or ageing time. The area lies in two States, so the wine may be finished in either. State wine laws may add to the federal rules; they have not been loaded here.',
+        'search': ['walla walla'],
+    },
+    'us-finger-lakes': {
+        'name': 'Finger Lakes', 'where': 'New York',
+        'effective': (1982, '1 October 1982', 'T.D. ATF-113, published 1 September 1982'), 'fr': [FR('1982-09-01', '47 FR 38516', 'T.D. ATF-113, Finger Lakes viticultural area')],
+        'history': ('Vines were planted at Hammondsport on Keuka Lake in 1829. In 1936 the Frenchman Charles Fournier brought in hybrids, crosses of French and American vines that could stand the cold. In 1953 Dr Konstantin Frank, a Ukrainian winemaker, showed that European grapes could grow here too. In the 1960s and 1970s the Rieslings began to win attention abroad.',
+                    [(1829, 'First vines at Hammondsport'), (1953, 'Dr Konstantin Frank begins with European grapes'), (1982, 'Finger Lakes becomes an AVA')], [NYS]),
+        'land': 'Summary, in our own words, of the federal ruling that set up the AVA.\n\nEleven long, narrow lakes in western New York give the area its name. The deep water warms and cools slowly. This “lake effect” protects the vines on the slopes from sudden cold and stretches the growing season. The AVA covers a little under 4,000 square miles (10,400 km²).',
+        'note': 'The AVA law sets no grape list, yield or ageing time. State wine laws may add to the federal rules; they have not been loaded here.',
+        'search': ['finger lakes new york'],
+    },
 }
 # names people search for that VIVC files as synonyms of another prime name
-KNOWN_AS = {'primitivo': ['Zinfandel'], 'durif': ['Petite Sirah']}
+KNOWN_AS = {'primitivo': ['Zinfandel'], 'durif': ['Petite Sirah'], 'cynthiana': ['Norton']}
 
 
 def apply(rid, x):
