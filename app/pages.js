@@ -103,6 +103,8 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['22 December 2026', '10.99', ['Complete pages for nine more regions: McLaren Vale, Yarra Valley, Clare Valley, Coonawarra and Tasmania in Australia; Hawke’s Bay and Martinborough in New Zealand; Paarl and Constantia in South Africa.',
+    'You can search for places such as Watervale or Gimblett Gravels and find the region they belong to.']],
   ['22 December 2026', '10.98', ['Grape guides for Pinot Blanc, Müller-Thurgau, Blauer Portugieser, Trebbiano, Muscat Ottonel, Petit Verdot, Grenache Blanc, Marsanne and Roussanne.',
     'You can search for Pinot Bianco, Weissburgunder, Rivaner, Ugni Blanc or Garnacha Blanca and find the right page first.',
     'The “Layers” and “3D study” buttons on the map are now only in Expert.']],

@@ -8,6 +8,16 @@ longer works). Extra terrain tiles are served from the second site https://hadou
 sessions and are kept as they were written, so where they disagree, the newer section wins.
 
 
+## Tier 2-3: Australia, New Zealand, South Africa (22 Dec, ta-v10-99)
+
+- Nine regions, no grapes: McLaren Vale, Yarra Valley, Clare Valley, Coonawarra, Tasmania, Hawke’s Bay, Martinborough, Paarl, Constantia.
+- `pipeline/src/t2_south.py` holds history, land, rules, law and search names. Run it before `build_curated.py`.
+- Main sources: the Wine Australia regional guides, the Australian and New Zealand GI registers, the New Zealand wine textbook, Wines of South Africa.
+- Gaps shown as such: the sound of Yarra, Coonawarra, Hawke’s Bay, Martinborough and Constantia; food for Paarl. Paarl has a taste note for one wine only, and the page says so.
+- Sources disagree, and the page says so: the most planted grape in Wairarapa (New Zealand Winegrowers: Pinot Noir; Decanter: Sauvignon Blanc).
+- Decanting is mostly a labelled general guide by grape.
+- Next: T2-4 (Valais, Lavaux, and one region each for Slovenia, Cyprus, Czechia, Slovakia, Bulgaria, Luxembourg).
+
 ## Tier 2-2: nine grapes (22 Dec, ta-v10-98)
 
 - Scope as the owner corrected it: nine pages per step. This step has grapes only, no regions.
