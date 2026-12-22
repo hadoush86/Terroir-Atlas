@@ -2087,6 +2087,54 @@ C['gb-hampshire'] = {
     'producers': PROD11('Hampshire'),
 }
 
+from batch13_england_canada import V_NIA, V_PEC, V_STD, V_LAB, LCBO, D_ON, NS_R, NS_S, NS_T, D_NS
+CC13 = S5('https://www.nataliemaclean.com/wine-reviews/closson-chase-vineyard-pinot-noir-2021/339602', 'Closson Chase Vineyard Pinot Noir 2021', 'Natalie MacLean', 'secondary')
+NS_SP = S5('https://winesofnovascotia.ca/discover-nova-scotia-wine/sparkling-wine/', 'Sparkling wine', 'Wine Growers Nova Scotia', 'official')
+ON_LEVELS13 = 'Every wine with this name carries the letters VQA. It is tested in a laboratory and tasted before it may be sold under the name.'
+
+C['ca-niagara-peninsula'] = {
+    'checked': '2026-12-22',
+    'wine': 'Niagara Peninsula', 'colour': 'White, red and sweet Icewine', 'grape': 'Chardonnay, Riesling, Cabernet franc',
+    'say': [{'text': 'Niagara', 'ipa': '/naɪˈæɡ(ə)ɹə/ (English)', 'easy': 'ny-AG-ruh', 'src': [WIKT5('Niagara')]}],
+    'taste': {'text': 'Examples: a local Riesling with lemon, lime and pear; a Gamay with peppery sour cherry; Icewine with honey, tropical fruit and stone fruit.', 'src': [LCBO]},
+    'style': {'text': 'Fresh, cool-climate wines. The best known is Icewine, a very sweet wine with lively acidity.', 'src': [V_NIA, LCBO]},
+    'grapes': {'text': 'Most common: Chardonnay, Riesling, Cabernet Franc, Cabernet Sauvignon, Merlot and Pinot Noir. More than 46 grapes grow here.', 'src': [V_NIA]},
+    'levels': {'text': ON_LEVELS13 + ' Two regional names and ten small areas inside the peninsula may also be named.', 'src': [V_STD, V_NIA]},
+    'area': {'text': 'A strip of land in Ontario between Lake Ontario and a long cliff, near Niagara Falls. It is the largest wine area in Canada.', 'src': [V_NIA]},
+    'temp': NA('Not available: no checked source gives one temperature for all the wines of Niagara.'), 'glass': NA('Not available: no checked source gives a glass for Niagara wine.'), 'decant': NO_DEC9('Niagara'), 'age': NO_AGE9('Niagara'),
+    'food': {'text': 'Icewine: rough pâté, ripe blue cheese, tandoori chicken and desserts. Gamay: cold meats and pizza. Off-dry Riesling: a light lunch.', 'src': [LCBO]},
+    'try': [{'id': 'ca-prince-edward-county', 'why': 'Cooler vineyards on limestone, on the other side of Lake Ontario'}, {'id': 'us-finger-lakes', 'why': 'Riesling and Cabernet Franc beside deep lakes, across the border'}],
+    'producers': PROD11('Niagara'),
+}
+C['ca-prince-edward-county'] = {
+    'checked': '2026-12-22',
+    'wine': 'Prince Edward County', 'colour': 'White, red and sparkling', 'grape': 'Chardonnay, Pinot noir, Pinot gris',
+    'say': [{'text': 'Prince Edward County', 'ipa': '/ˈpɹɪns ˈɛd.wɚd ˈkaʊn.ti/ (English)', 'easy': 'prinss ED-wurd KOWN-tee', 'src': [WIKT5('Prince_Edward_County')]}],
+    'taste': {'text': 'Whites: flowers, sometimes herbs, with balanced acidity. Pinot Noir: cherry, cranberry and flowers, with a mineral finish.', 'src': [V_PEC, LCBO]},
+    'style': {'text': 'Elegant, cool-climate wines from limestone. Some wineries are known for sparkling wine.', 'src': [V_PEC, D_ON]},
+    'grapes': {'text': 'Most common: Chardonnay, Pinot Noir, Pinot Gris and Cabernet Franc.', 'src': [V_PEC]},
+    'levels': {'text': ON_LEVELS13, 'src': [V_STD]},
+    'area': {'text': 'Land almost surrounded by the water of Lake Ontario. It is the most northern wine area of Ontario.', 'src': [V_PEC]},
+    'temp': NA('Not available: no checked source gives one temperature for all the wines of the County.'), 'glass': NA('Not available: no checked source gives a glass for Prince Edward County wine.'), 'decant': NO_DEC9('Prince Edward County'), 'age': NO_AGE9('Prince Edward County'),
+    'food': {'text': 'For a Pinot Noir from Closson Chase, one reviewer suggests roast chicken, veal chops and slow-cooked lamb.', 'src': [CC13]},
+    'try': [{'id': 'ca-niagara-peninsula', 'why': 'The larger and warmer neighbour across the lake'}, {'id': 'fr-bourgogne', 'why': 'The same two grapes, also on limestone'}],
+    'producers': PROD11('Prince Edward County'),
+}
+C['ca-annapolis-valley'] = {
+    'checked': '2026-12-22',
+    'wine': 'Annapolis Valley', 'colour': 'White and sparkling, some red and rosé', 'grape': 'L’Acadie Blanc, Chardonnay, Pinot noir',
+    'say': [{'text': 'Annapolis', 'ipa': '/əˈnæpəlɪs/ (English)', 'easy': 'uh-NAP-uh-liss', 'src': [WIKT5('Annapolis')]}],
+    'taste': {'text': 'Tidal Bay: citrus and orchard fruit, light scent, lively acidity and a mineral finish. Sparkling wine: light, fresh and a little salty.', 'src': [NS_T, D_NS]},
+    'style': {'text': 'Sparkling wine made with a second fermentation in the bottle, and Tidal Bay, a crisp and scented white wine.', 'src': [NS_SP, NS_T]},
+    'grapes': {'text': 'In Nova Scotia, L’Acadie Blanc leads, then New York Muscat and Chardonnay. Pinot Noir and Maréchal Foch grow here too.', 'src': [D_NS, NS_R]},
+    'levels': {'text': 'The valley has no protected wine name. Tidal Bay wines must come from Nova Scotia and pass a blind tasting each year.', 'src': [NS_T]},
+    'area': {'text': 'A valley in Nova Scotia, on the Atlantic coast of Canada. It has the most wineries in the province.', 'src': [NS_R]},
+    'temp': NA('Not available: no checked source gives a temperature for wines from the Annapolis Valley.'), 'glass': NA('Not available: no checked source gives a glass for Annapolis Valley wine.'), 'decant': NO_DEC9('the Annapolis Valley'), 'age': NO_AGE9('the Annapolis Valley'),
+    'food': {'text': 'Tidal Bay: lobster, oysters, scallops, mussels, sushi, salads and soft cheese.', 'src': [NS_T]},
+    'try': [{'id': 'gb-sussex', 'why': 'Also cool, near the sea, and known for sparkling wine'}, {'id': 'fr-champagne', 'why': 'The same way of making sparkling wine'}],
+    'producers': PROD11('the Annapolis Valley'),
+}
+
 FOOD_TAGS = {'meat': 'Red meat and grills', 'poultry': 'Poultry and veal', 'pork': 'Pork and charcuterie', 'seafood': 'Fish and seafood',
              'pasta': 'Pasta and pizza', 'veg': 'Salads and vegetables', 'cheese': 'Cheese'}
 

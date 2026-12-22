@@ -20,6 +20,24 @@ D_KENT = S('https://www.decanter.com/wine-travel/kent-wine-tour-top-wineries-to-
 D_HANTS = S('https://www.decanter.com/premium/regional-profile-six-of-hampshires-finest-sparkling-wines-to-try-558458', 'Regional profile: Hampshire', 'Decanter', 'secondary')
 VH = S('https://www.visit-hampshire.co.uk/food-and-drink/vineyards', 'Vineyards in Hampshire', 'Visit Hampshire (tourist board)')
 
+VQA = 'Ontario Wine Appellation Authority (VQA Ontario)'
+V_STD = S('https://vqaontario.ca/vqa-wine-program/wine-standards/', 'Wine standards', VQA)
+V_LAB = S('https://vqaontario.ca/vqa-wine-program/wine-categories-and-labelling/', 'Wine categories and labelling', VQA)
+V_NIA = S('https://vqaontario.ca/ontario-appellations/niagara-peninsula/', 'Niagara Peninsula', VQA)
+V_PEC = S('https://vqaontario.ca/ontario-appellations/prince-edward-county/', 'Prince Edward County', VQA)
+LCBO = S('https://www.lcbo.com/content/lcbo/en/food-and-drink/ontario-wine-country.html', 'Ontario wine country', 'LCBO, Food & Drink', 'secondary')
+GRV = S('https://grapevinemagazine.ca/?p=387', 'PEC’s oldest winery celebrates a birthday', 'Grapevine Magazine (Prince Edward County)', 'secondary')
+D_ON = S('https://www.destinationontario.com/en-ca/articles/the-wine-lovers-guide-prince-edward-county', 'The wine lover’s guide to Prince Edward County', 'Destination Ontario (tourist board)')
+NS_R = S('https://winesofnovascotia.ca/nova-scotia-wine-regions/', 'Nova Scotia wine regions', 'Wine Growers Nova Scotia')
+NS_S = S('https://winesofnovascotia.ca/nova-scotia-wine-story/', 'Nova Scotia wine story', 'Wine Growers Nova Scotia')
+NS_T = S('https://winesofnovascotia.ca/discover-nova-scotia-wine/tidal-bay/', 'Tidal Bay', 'Wine Growers Nova Scotia')
+NS_W = S('https://winesofnovascotia.ca/wineries/', 'Explore Nova Scotia wineries', 'Wine Growers Nova Scotia')
+D_NS = S('https://www.decanter.com/premium/regional-profile-nova-scotia-wines-426262/', 'Regional profile: Nova Scotia', 'Decanter', 'secondary')
+
+ONTARIO = {'ageing': [RULE('Grapes', 'All from Ontario, and at least 85% from the area named on the label'), RULE('Vintage year', 'At least 85% from the year on the label'), RULE('Check', 'Every wine is tested in a laboratory and by a tasting panel')],
+           'note': 'These are the VQA rules of Ontario, which have the force of law. They are the same for every area of the province, and every permitted grape may be grown in every area.'}
+ON_GRAPES = 'Ontario’s rules allow every permitted grape in every area, so there is no list for this area alone.'
+
 ENGLISH_NOTE = 'The county has no protected wine name of its own. The rules shown are those of the national name “English”, which its wines may carry.'
 ENGLISH = {'max_yield_hl_ha': 80, 'ageing': [RULE('Quality sparkling wine', 'Made sparkling in the bottle, with at least 9 months on the lees'), RULE('Still wine', 'The rule book sets no minimum ageing')], 'note': ENGLISH_NOTE + ' Vines must grow below 220 metres.'}
 
@@ -31,6 +49,11 @@ def county(name, gid, xy, half, wines, src):
 
 NEW = {
     'gb-kent': county('Kent', 3333158, (0.66667, 51.16667), 0.3, 'Its wines may use the national names “English” (PDO) or “English Regional” (PGI).', [KD_V, EN_PC]),
+    'ca-prince-edward-county': {'name': 'Prince Edward County', 'country': 'CA', 'geonames': (6113354, 'Prince Edward County'), 'xy': (-77.24946, 44.00012), 'half': 0.25, 'level': 'Wine-growing area', 'status': 'national_only',
+        'scheme': 'VQA appellation of origin, Ontario', 'status_note': 'A regulated appellation of Ontario since 2007. It has no separate registration in the UK or EU registers.', 'body': VQA, 'sources': [V_PEC], 'grapes_why': ON_GRAPES},
+    'ca-annapolis-valley': {'name': 'Annapolis Valley', 'country': 'CA', 'geonames': (5885423, 'Annapolis Valley'), 'xy': (-64.91549, 45.00015), 'half': 0.3, 'level': 'Wine-growing area', 'status': 'unregulated',
+        'scheme': 'Wine region named by the Nova Scotia wine growers', 'status_note': 'The Annapolis Valley is not a protected wine name. The name “Tidal Bay”, for one style of white wine, covers the whole province of Nova Scotia.', 'body': 'Wine Growers Nova Scotia', 'sources': [NS_R],
+        'grapes_why': 'No official grape list exists for this area alone.'},
     'gb-hampshire': county('Hampshire', 2647554, (-1.25, 51.0), 0.3, 'Its wines may use the national names “English” (PDO) or “English Regional” (PGI).', [VH, EN_PC]),
 }
 
@@ -71,9 +94,35 @@ A = {
         'producers': (['Black Chalk', 'Exton Park', 'Hambledon', 'Hattingley Valley', 'Louis Pommery England', 'Raimes'], D_HANTS, 'A selection, not a ranking; each one is named in the source shown under it.'),
         'search': ['Hampshire', 'Hambledon', 'Test Valley'],
     },
+    'ca-niagara-peninsula': {
+        'history': ('For a long time, few people believed that European vines could live through a Canadian winter. From 1944 to 1961, Adhémar de Chaunac tested them here for Brights Wines, and showed that they could. In 1975 Inniskillin received the first new winery licence in Ontario since 1929. In 1991 it won a top prize at the Vinexpo fair in Bordeaux, and the world noticed.',
+                    [(1944, 'Adhémar de Chaunac begins research at Brights Wines'), (1975, 'Inniskillin receives a winery licence'), (1991, 'Inniskillin wins the Grand Prix d’Honneur at Vinexpo')], [LCBO]),
+        'body': VQA,
+        'land': ('The Niagara Peninsula lies between Lake Ontario, the Niagara River and the Welland River. It has the largest vineyard area in Canada, about 5,500 hectares (13,600 acres).\n\nA long cliff, the Niagara Escarpment, crosses it and rises to 177 metres. Wind from the deep lake moves round between the water and the cliff. In autumn it keeps the vines warm. In spring it holds back the buds until the frost has passed.\n\nGlaciers left many soils here: clay, silt and sand. The area has two regional names, Niagara Escarpment and Niagara-on-the-Lake, and ten smaller ones.', [V_NIA]),
+        'styles': {'rules': ONTARIO, 'sources': [V_STD, V_LAB]}, 'grapes_why': ON_GRAPES,
+        'search': ['Niagara Peninsula', 'VQA Niagara Peninsula'],
+    },
+    'ca-prince-edward-county': {
+        'history': ('In the early 1990s, Ed Neuser and Rita Kaimins planted half an acre of vines at Waupoos, to see if they could live through the winter. They did. Growers learned to cover their vines with earth every autumn and to uncover them every spring. In June 2001 Waupoos sold the first wine made from grapes of the County. The official name followed in 2007.',
+                    [(1993, 'Vines are growing at Waupoos'), (2001, 'Waupoos sells its first bottle (15 June)'), (2007, 'Prince Edward County becomes an official VQA name')], [GRV, LCBO, V_PEC]),
+        'year': (2007, 'Officially defined in 2007 as a VQA appellation of origin.', [V_PEC]),
+        'land': ('People here just call it the County. It lies in Lake Ontario, cut off from the mainland by the Bay of Quinte, and it is the most northern wine area of Ontario.\n\nThe vines grow in thin, stony clay over limestone. Water runs away through the broken rock in spring, and the rock then works like a wet sponge in summer. The roots go deep and give few but concentrated grapes.\n\nWind from the lake keeps summer days at about 22 °C on average.', [V_PEC]),
+        'styles': {'rules': ONTARIO, 'sources': [V_STD, V_LAB]},
+        'producers': (['Closson Chase', 'Hinterland', 'Huff Estates', 'Karlo Estates', 'Lighthall', 'Rosehall Run', 'Sandbanks', 'Waupoos'], D_ON, 'A selection, not a ranking; each one is named in the source shown under it.'),
+        'search': ['Prince Edward County', 'The County', 'PEC', 'VQA Prince Edward County'],
+    },
+    'ca-annapolis-valley': {
+        'history': ('French settlers planted vines in Nova Scotia in the early 1600s. The modern story began much later. Roger Dial set up Grand Pré, the first commercial winery of the province, in 1979. He gave a new local grape the name L’Acadie Blanc, after the Acadians who once settled here. In 2012 the wineries launched Tidal Bay, a fresh white wine that shows the style of the province.',
+                    [(1979, 'Grand Pré, the first commercial winery of Nova Scotia, is founded'), (2012, 'The first Tidal Bay wines are launched')], [NS_S, D_NS, NS_T]),
+        'land': ('The valley lies between two ridges, the North Mountain and the South Mountain, which keep out the cold sea wind. The Bay of Fundy, with the highest tides in the world, makes the air milder. Grapes can ripen until the end of October.\n\nStill, winters are hard and late spring frost is a serious danger. In 2018 it destroyed 40% of the crop of Nova Scotia. That is why strong hybrid vines matter here.\n\nMost wineries of the province are in this valley and in the small Gaspereau Valley beside it.', [D_NS, NS_R, NS_S]),
+        'styles': {'rules': {'ageing': [RULE('Tidal Bay: grapes', 'All from Nova Scotia; the blend is led by L’Acadie Blanc, Seyval Blanc, Vidal Blanc or Geisenheim 318'), RULE('Tidal Bay: strength', '9% to 11% alcohol, and at most 20 g of sugar per litre'), RULE('Tidal Bay: check', 'A blind tasting every year')],
+                             'note': 'There are no rules for the name Annapolis Valley itself. These rules are for Tidal Bay, a white wine that any winery in Nova Scotia may make.'}, 'sources': [NS_T, D_NS]},
+        'producers': (['Blomidon Estate', 'Domaine de Grand Pré', 'Lightfoot & Wolfville', 'Mercator', 'Planters Ridge'], NS_W, 'Wineries that the growers’ association lists under Annapolis Valley, in alphabetical order. This is not a ranking.'),
+        'search': ['Annapolis Valley', 'Nova Scotia', 'Tidal Bay'],
+    },
 }
-RENAME = [('bacchus-weiss', 'Bacchus Weiss', 'Bacchus')]
-KNOWN_AS = {'bacchus-weiss': ['Bacchus Weiss', 'English Bacchus']}
+RENAME = [('l-acadie-blanc', "L'Acadie blanc", 'L’Acadie Blanc'), ('marechal-foch', 'Marechal Foch', 'Maréchal Foch'), ('bacchus-weiss', 'Bacchus Weiss', 'Bacchus')]
+KNOWN_AS = {'marechal-foch': ['Foch', 'Maréchal Foch', 'Marechal Foch'], 'baco-noir': ['Baco'], 'l-acadie-blanc': ['L’Acadie', "L'Acadie Blanc", 'Acadie Blanc'], 'bacchus-weiss': ['Bacchus Weiss', 'English Bacchus']}
 
 
 def save(p, d, indent=None):
@@ -145,6 +194,8 @@ def area(rid, x):
             g['spec_names'][gid] = n
         g['note'] = x['grapes_note']
         g['sources'] = x['styles']['sources'] + [s for s in g['sources'] if s['url'] != x['styles']['sources'][0]['url']]
+    if 'grapes_why' in x:
+        d['gaps']['items'] = [{'what': 'Grape varieties', 'why': x['grapes_why']}]
     d['completeness']['missing'] = ['boundary', 'soil units from an official soil map']
     d['gaps']['checked'] = '2026-12-22'
     save(p, d, 1)

@@ -16,7 +16,7 @@
    "value": null,
    "note": "The national creation date is not in the sources loaded so far."
   },
-  "governing_body": null,
+  "governing_body": "Ontario Wine Appellation Authority (VQA Ontario)",
   "status_note": "UK registration 2021-04-01"
  },
  "identity_sources": [
@@ -33,21 +33,19 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "national register cross-check",
-   "hierarchy",
    "boundary",
-   "all content groups"
+   "soil units from an official soil map"
   ]
  },
  "gaps": {
   "items": [
    {
     "what": "Grape varieties",
-    "why": "This name is listed here from the UK register of protected names, which records the name only, without grape rules."
+    "why": "Ontario’s rules allow every permitted grape in every area, so there is no list for this area alone."
    }
   ],
   "checks": [],
-  "checked": "2026-12-15"
+  "checked": "2026-12-22"
  },
  "location": {
   "boundary_file": null,
@@ -74,5 +72,82 @@
    }
   ],
   "boundary_note": "Point at the GeoNames feature the area is named after (Niagara Peninsula, AREA); position approximate, no defined boundary in the data."
+ },
+ "history": {
+  "text": "For a long time, few people believed that European vines could live through a Canadian winter. From 1944 to 1961, Adhémar de Chaunac tested them here for Brights Wines, and showed that they could. In 1975 Inniskillin received the first new winery licence in Ontario since 1929. In 1991 it won a top prize at the Vinexpo fair in Bordeaux, and the world noticed.",
+  "key_dates": [
+   {
+    "year": 1944,
+    "event": "Adhémar de Chaunac begins research at Brights Wines"
+   },
+   {
+    "year": 1975,
+    "event": "Inniskillin receives a winery licence"
+   },
+   {
+    "year": 1991,
+    "event": "Inniskillin wins the Grand Prix d’Honneur at Vinexpo"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.lcbo.com/content/lcbo/en/food-and-drink/ontario-wine-country.html",
+    "title": "Ontario wine country",
+    "publisher": "LCBO, Food & Drink",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "The Niagara Peninsula lies between Lake Ontario, the Niagara River and the Welland River. It has the largest vineyard area in Canada, about 5,500 hectares (13,600 acres).\n\nA long cliff, the Niagara Escarpment, crosses it and rises to 177 metres. Wind from the deep lake moves round between the water and the cliff. In autumn it keeps the vines warm. In spring it holds back the buds until the frost has passed.\n\nGlaciers left many soils here: clay, silt and sand. The area has two regional names, Niagara Escarpment and Niagara-on-the-Lake, and ten smaller ones.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://vqaontario.ca/ontario-appellations/niagara-peninsula/",
+     "title": "Niagara Peninsula",
+     "publisher": "Ontario Wine Appellation Authority (VQA Ontario)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ]
+  }
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "Grapes",
+     "rule": "All from Ontario, and at least 85% from the area named on the label"
+    },
+    {
+     "term": "Vintage year",
+     "rule": "At least 85% from the year on the label"
+    },
+    {
+     "term": "Check",
+     "rule": "Every wine is tested in a laboratory and by a tasting panel"
+    }
+   ],
+   "note": "These are the VQA rules of Ontario, which have the force of law. They are the same for every area of the province, and every permitted grape may be grown in every area."
+  },
+  "sources": [
+   {
+    "url": "https://vqaontario.ca/vqa-wine-program/wine-standards/",
+    "title": "Wine standards",
+    "publisher": "Ontario Wine Appellation Authority (VQA Ontario)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://vqaontario.ca/vqa-wine-program/wine-categories-and-labelling/",
+    "title": "Wine categories and labelling",
+    "publisher": "Ontario Wine Appellation Authority (VQA Ontario)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }

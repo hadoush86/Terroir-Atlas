@@ -1578,6 +1578,52 @@ G.update({
 },
 })
 
+from batch13_england_canada import LCBO, D_NS, NS_R
+UMN_F13 = S5('https://mnhardy.umn.edu/frontenac', 'Frontenac grape cultivar', 'University of Minnesota, Grape Breeding and Enology')
+UMN_X13 = S5('https://extension.umn.edu/node/176216', 'Wine grape varieties for Minnesota vineyards', 'University of Minnesota Extension')
+WK13 = lambda page, title: S5('https://en.wikipedia.org/wiki/' + page, title, 'Wikipedia', 'secondary')
+QG13 = S5('https://www.straight.com/node/1460396', 'Quails’ Gate Old Vines Foch 2022', 'The Georgia Straight (Vancouver)', 'secondary')
+GPF13 = S5('https://www.nataliemaclean.com/wine-reviews/domaine-de-grand-pre-marechal-foch-2011/209821', 'Domaine de Grand Pré Marechal Foch 2011', 'Natalie MacLean', 'secondary')
+HOP13 = S5('https://www.nataliemaclean.com/wine-reviews/henry-of-pelham-baco-noir-2018/306633', 'Henry of Pelham Baco Noir 2018', 'Natalie MacLean', 'secondary')
+MWP13 = S5('https://midwestwinepress.com/?p=34696', 'Food pairing with Frontenac', 'Midwest Wine Press', 'secondary')
+VI13 = S5('https://winebc.com/discover-bc-wine-country/vancouver-island/', 'Vancouver Island', 'Wine Growers British Columbia')
+NSR13 = S5('https://winesofnovascotia.ca/discover-nova-scotia-wine/red-wine/', 'Red wine', 'Wine Growers Nova Scotia')
+G.update({
+'marechal-foch': {
+    'grown_in': 'Canada (Nova Scotia, Vancouver Island) and the northern United States',
+    'say': {'text': 'Maréchal Foch', 'ipa': '[maʁeʃal fɔʃ] (French)', 'easy': 'ma-ray-shal FOSH', 'src': [WK13('Marechal_Foch_(grape)', 'Marechal Foch (grape)')]},
+    'taste': {'text': 'Raspberry, pomegranate, earth and light coffee. Old vines and oak give darker wines, with sour cherry and spice.', 'src': [UMN_X13, QG13]},
+    'serving': {'na': 'no checked source gives a serving temperature for Maréchal Foch.', 'src': [GPF13, UMN_X13]},
+    'food': {'text': 'Grilled meat, lamb, pasta with tomato sauce and strong cheese.', 'src': [GPF13, QG13]},
+    'food_tags': ['red meat', 'cheese'],
+    'history': {'text': 'Eugène Kuhlmann bred it in Alsace, in 1911. It later took the name of Marshal Ferdinand Foch, a French leader of the First World War. It reached North America in 1946. In the 1980s many old vines in Canada were pulled out.', 'src': [VIVC9(7388, 'Marechal Foch'), WK13('Marechal_Foch_(grape)', 'Marechal Foch (grape)')]},
+    'about': {'text': 'A hybrid: part European vine, part American vine. DNA shows that Goldriesling is one of its parents. It is the fourth most planted grape in Nova Scotia.', 'src': [VIVC9(7388, 'Marechal Foch'), D_NS]},
+    'try': [{'id': 'ca-vancouver-island', 'why': 'One of the main grapes of the island', 'src': [VI13]}, {'id': 'ca-annapolis-valley', 'why': 'One of the established red grapes of Nova Scotia', 'src': [NSR13]}],
+},
+'baco-noir': {
+    'grown_in': 'Canada, mainly Ontario, and the eastern United States',
+    'say': {'text': 'Baco Noir', 'easy': 'BA-koh NWAR', 'src': [WK13('Baco_noir', 'Baco noir')]},
+    'taste': {'text': 'Blackberry, blueberry, dark cherry and plum, with smoke. Full and smooth.', 'src': [HOP13]},
+    'serving': {'na': 'no checked source gives a serving temperature for Baco Noir.', 'src': [HOP13]},
+    'food': {'text': 'Grilled steak and ribs, game, beef with mustard, spicy dishes and old Cheddar.', 'src': [HOP13]},
+    'food_tags': ['red meat', 'game', 'spicy', 'cheese'],
+    'history': {'text': 'François Baco bred it in France in 1902, from Folle Blanche and a wild American vine. Adhémar de Chaunac helped to bring it to Canada, where he worked in Niagara.', 'src': [VIVC9(870, 'Baco Noir'), LCBO]},
+    'about': {'text': 'A hybrid: part European vine, part American vine. Few old vines are left in Canada, because many were pulled out in the 1980s.', 'src': [WK13('Baco_noir', 'Baco noir')]},
+    'try': [{'id': 'ca-niagara-peninsula', 'why': 'It was brought to Canada through research here', 'src': [LCBO]}, {'id': 'ca-annapolis-valley', 'why': 'One of the established red grapes of Nova Scotia', 'src': [NSR13]}],
+},
+'frontenac': {
+    'grown_in': 'The northern United States: Minnesota, Wisconsin and Iowa',
+    'say': {'text': 'Frontenac', 'na': 'Wiktionary and Wikipedia show no pronunciation for this name.', 'src': [WK13('Frontenac_(grape)', 'Frontenac (grape)'), S5('https://en.wiktionary.org/wiki/Frontenac', '“Frontenac”, entry', 'Wiktionary (CC BY-SA 4.0)', 'reliable')]},
+    'taste': {'text': 'Bold cherry, with hints of black currant, plum and cocoa. High acidity and little tannin.', 'src': [UMN_F13, UMN_X13]},
+    'serving': {'na': 'no checked source gives a serving temperature for Frontenac.', 'src': [UMN_F13, MWP13]},
+    'food': {'text': 'Spanish-style dishes: tapas, chorizo, dry-cured ham and Manchego cheese. Also roast pork with paprika and garlic.', 'src': [MWP13]},
+    'food_tags': ['red meat', 'spicy', 'cheese'],
+    'history': {'text': 'Bred at the University of Minnesota in 1978 and released in 1996. It set off the planting of vineyards in Minnesota, Wisconsin and Iowa.', 'src': [VIVC9(15904, 'Frontenac'), UMN_F13]},
+    'about': {'text': 'It is made for hard winters and can live through about −37 °C. It makes red, rosé and sweet wines, and even ice wine. The grapes must hang long, so that their acidity falls.', 'src': [UMN_F13]},
+    'try': [{'id': 'us-upper-mississippi-river-valley', 'why': 'This large area covers parts of the states where Frontenac took off', 'src': [UMN_F13]}],
+},
+})
+
 if __name__ == '__main__':
     PRICE_KEY = re.compile(r'price|cost|budget|prix|preis|precio|prezzo', re.I)
     PRICE_VAL = re.compile(r'\b(?:prices?|priced|pricing|per\s+bottle)\b|[€£]\s*\d|\d\s*[€£]|\$\s*\d|\b(?:EUR|USD|GBP)\s*\d|\d\s*(?:EUR|USD|GBP)\b', re.I)
