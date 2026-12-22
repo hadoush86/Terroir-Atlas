@@ -328,7 +328,7 @@ function memberBlocks(id, meta, heading = 'h3') {
 function glanceRows(r, c, gn, t, cu, sd) {
   const cl = r.classification, st = r.styles, g = r.grapes;
   const rows = [];
-  rows.push(`<dt>What it is</dt><dd>${esc(tierLabel(cl, r.country))}${c ? ' in ' + esc(c.name) : ''}</dd>`);
+  rows.push(`<dt>What it is</dt><dd>${esc(tierLabel(cl, r.country))}${c ? ' in ' + (/^United /.test(c.name) ? 'the ' : '') + esc(c.name) : ''}</dd>`);
   if (cu?.colour) rows.push(`<dt>Colour <span class="typ">typical</span></dt><dd>${esc(CU_COLOUR[cu.colour] || cu.colour)}</dd>`);
   else if (st?.colours?.length) rows.push(`<dt>Colour</dt><dd>${st.colours.map(x => esc(COLOUR_WORD[x] || x)).join(', ')}</dd>`);
   if (st?.types?.length) rows.push(`<dt>Wine types</dt><dd>${st.types.map(typeLabel).map(esc).join('; ')}</dd>`);

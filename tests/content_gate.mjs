@@ -308,6 +308,7 @@ const EXPECTED_SEARCH = [
   ['Saperavi', 'grape', 'saperavi'], ['Rkatsiteli', 'grape', 'rkatsiteli'], ['Chinuri', 'grape', 'chinuri'],
   ['Tokaj', 'region', 'hu-tokaj'], ['Eger', 'region', 'hu-eger'], ['Villany', 'region', 'hu-villany'], ['Egri Bikaver', 'region', 'hu-eger'], ['Furmint', 'grape', 'furmint'], ['Harslevelu', 'grape', 'harslevelue'], ['Kadarka', 'grape', 'kadarka-kek'],
   ['Dealu Mare', 'region', 'ro-dealu-mare'], ['Cotnari', 'region', 'ro-cotnari'], ['Istria', 'region', 'hr-hrvatska-istra'], ['Feteasca Neagra', 'grape', 'feteasca-neagra'], ['Feteasca Alba', 'grape', 'feteasca-alba'], ['Malvazija', 'grape', 'malvasia-istriana'],
+  ['Sussex', 'region', 'gb-sussex'], ['Kent', 'region', 'gb-kent'], ['Hampshire', 'region', 'gb-hampshire'], ['Bacchus', 'grape', 'bacchus-weiss'], ['Ortega', 'grape', 'ortega'], ['Siegerrebe', 'grape', 'siegerrebe'],
   ['Sauvignon', 'grape', 'sauvignon-blanc'],
   ['Sauvignon Blanc', 'grape', 'sauvignon-blanc'],
   ['Cabernet Sauvignon', 'grape', 'cabernet-sauvignon'],
@@ -1007,8 +1008,11 @@ for (const gid of b11Grapes) {
 // 21. Batch 12 (Georgia, Lebanon, Hungary, Romania, Croatia): complete pages in plain English, honest gaps
 const b12Areas = ['ge-kakheti-kakhuri', 'ge-atenuri', 'lb-bekaa-valley'];
 const b12Regions = ['hu-tokaj', 'hu-eger', 'hu-villany', 'ro-dealu-mare', 'ro-cotnari', 'hr-hrvatska-istra'];
+// Batch 13 (England and Canada): areas without an EU single document, checked like the Batch 12 areas
+const b13Areas = ['gb-sussex', 'gb-kent', 'gb-hampshire'];
+const b13Grapes = ['bacchus-weiss', 'ortega', 'siegerrebe'];
 const b12Grapes = ['saperavi', 'rkatsiteli', 'chinuri', 'furmint', 'harslevelue', 'kadarka-kek', 'feteasca-neagra', 'feteasca-alba', 'malvasia-istriana'];
-for (const rid of [...b12Areas, ...b12Regions]) {
+for (const rid of [...b12Areas, ...b13Areas, ...b12Regions]) {
   const rec = JSON.parse(fs.readFileSync(path.join(ROOT, `data/regions/${rid}.json`), 'utf8'));
   const cur = JSON.parse(fs.readFileSync(path.join(ROOT, `data/curated/${rid}.json`), 'utf8'));
   if (!rec.history?.sources?.length || !rec.official_texts?.link?.sources?.length) hits.push(`b12:${rid}: sourced history or land summary missing`);
@@ -1033,7 +1037,7 @@ for (const rid of [...b12Areas, ...b12Regions]) {
   if (/data-open-study/i.test(beg)) hits.push(`b12:${rid} (beginner): 3D study leaked into Beginner`);
   if (/“\s*”/.test(html)) hits.push(`b12:${rid}: empty pronunciation quotes`);
 }
-for (const gid of b12Grapes) {
+for (const gid of [...b12Grapes, ...b13Grapes]) {
   const html = await Panel.grapeSheet(gid);
   const beg = stripClass(html, 'expert-only'), exp = stripClass(html, 'beginner-only');
   for (const h of [...FOUR, 'Pronunciation']) for (const [m, v] of [['beginner', beg], ['expert', exp]]) if (!v.includes(`<h2>${h}</h2>`)) hits.push(`b12:${gid} (${m}): missing <h2>${h}</h2>`);

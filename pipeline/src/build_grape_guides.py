@@ -1532,6 +1532,52 @@ G.update({
 },
 })
 
+from batch13_england_canada import SX_PC, KD_V, D_KENT
+D_BAC13 = S5('https://www.decanter.com/learn/bacchus-wine-how-it-tastes-369423/', 'English Bacchus wine: how it tastes', 'Decanter', 'secondary')
+GIFF13 = S5('https://giffordshall.co.uk/products/giffords-hall-english-bacchus-2023', 'Giffords Hall English Bacchus 2023', 'Giffords Hall (Suffolk winery)', 'secondary')
+CDOWN13 = S5('https://chapeldown.com/pages/food-pairing', 'Food pairing', 'Chapel Down (Kent winery)', 'secondary')
+DWI_ORT13 = S5('https://www.winesofgermany.com/our-wine/grape-varieties/grape-variety/119/ortega', 'Ortega', 'German Wine Institute (Wines of Germany)')
+BIDO13 = S5('https://biddendenvineyards.com/product/ortega/', 'Biddenden Ortega', 'Biddenden Vineyards (Kent)', 'secondary')
+BALF13 = S5('https://balfourwinery.com/journal/introducing-sages-ortega-englands-rising-star/', 'Introducing Sage’s Ortega', 'Balfour Winery (Kent)', 'secondary')
+GBW13 = S5('https://www.greatbritishwine.com/grapevariety/siegerrebe', 'Siegerrebe', 'Great British Wine', 'secondary')
+FUCHS13 = S5('https://weingut-fuchs.de/en/sieger.php', 'Siegerrebe', 'Weingut Fuchs (winery, Rheinhessen)', 'secondary')
+CEL13 = S5('https://www.nataliemaclean.com/winepicks/wine-reviews/celista-estate-winery-siegerrebe-2021/346113', 'Celista Estate Winery Siegerrebe 2021', 'Natalie MacLean', 'secondary')
+G.update({
+'bacchus-weiss': {
+    'grown_in': 'Germany and England',
+    'say': {'text': 'Bacchus', 'ipa': '/ˈbækəs/ (English)', 'easy': 'BACK-us', 'src': [S5('https://en.wiktionary.org/wiki/Bacchus', '“Bacchus”, pronunciation', 'Wiktionary (CC BY-SA 4.0)', 'reliable')]},
+    'taste': {'text': 'In England: elderflower, hedgerow, pear, gooseberry and cut grass. The style runs from light and floral to richly tropical.', 'src': [D_BAC13]},
+    'serving': {'na': 'no checked source gives a serving temperature for Bacchus.', 'src': [GIFF13, D_BAC13]},
+    'food': {'text': 'Prawns, oysters and white fish, salads, goat’s cheese, asparagus, and fresh Thai or Indian dishes.', 'src': [GIFF13]},
+    'food_tags': ['seafood', 'vegetables', 'spicy', 'cheese'],
+    'history': {'text': 'Peter Morio crossed it in Germany in 1933. Its parents are a Silvaner and Riesling cross, and Müller-Thurgau. It is named after the Roman god of wine. It came into sale only in the 1970s.', 'src': [VIVC9(851, 'Bacchus Weiss'), D_BAC13]},
+    'about': {'text': 'It ripens early. In warm places it loses its freshness, but in the cool English climate it stays crisp. It has been called England’s answer to Sauvignon Blanc.', 'src': [D_BAC13]},
+    'try': [{'id': 'gb-kent', 'why': 'Elderflower, grapefruit and melon', 'src': [CDOWN13]}, {'id': 'gb-sussex', 'why': 'One of the 26 grapes allowed for still wine', 'src': [SX_PC]}],
+},
+'ortega': {
+    'grown_in': 'Germany, mainly Rheinhessen and the Pfalz; also England',
+    'say': {'text': 'Ortega', 'na': 'Wikipedia shows no pronunciation for this name.', 'src': [S5('https://en.wikipedia.org/wiki/Ortega_(grape)', 'Ortega (grape)', 'Wikipedia', 'secondary')]},
+    'taste': {'text': 'Peach and fine fruit. In England also green apple, grapefruit and cut grass.', 'src': [DWI_ORT13, BIDO13]},
+    'serving': {'na': 'no checked source gives a serving temperature for Ortega.', 'src': [BIDO13, BALF13]},
+    'food': {'text': 'Oysters, prawns and scallops, goat’s cheese, mild Thai curry, roast chicken, vegetable risotto and asparagus.', 'src': [BALF13]},
+    'food_tags': ['seafood', 'poultry', 'spicy', 'vegetables', 'cheese'],
+    'history': {'text': 'Hans Breider bred it in Bavaria in 1948, from Müller-Thurgau and Siegerrebe. He named it after the Spanish philosopher José Ortega y Gasset. Biddenden in Kent planted it in 1969.', 'src': [DWI_ORT13, VIVC9(8811, 'Ortega'), BIDO13]},
+    'about': {'text': 'It ripens very early and with a lot of sugar, even in poor years. In warm years it soon loses its acidity. It makes dry whites and sweet wines.', 'src': [DWI_ORT13, BIDO13]},
+    'try': [{'id': 'gb-kent', 'why': 'Biddenden calls it its signature wine', 'src': [BIDO13]}, {'id': 'gb-sussex', 'why': 'One of the 26 grapes allowed for still wine', 'src': [SX_PC]}],
+},
+'siegerrebe': {
+    'grown_in': 'Germany; also England and western Canada',
+    'say': {'text': 'Siegerrebe', 'na': 'Wikipedia shows no pronunciation for this name.', 'src': [S5('https://en.wikipedia.org/wiki/Siegerrebe', 'Siegerrebe', 'Wikipedia', 'secondary')]},
+    'taste': {'text': 'Very scented: lychee, spice, Turkish delight and marzipan, a little like Gewürztraminer. Low in acidity.', 'src': [GBW13]},
+    'serving': {'text': 'Chilled, says one winery in British Columbia. No checked source gives a temperature.', 'src': [CEL13]},
+    'food': {'text': 'Glazed ham. Sweet versions: blue cheese, scented cheeses and desserts.', 'src': [CEL13, FUCHS13]},
+    'food_tags': ['cheese', 'dessert'],
+    'history': {'text': 'Georg Scheu bred it at Alzey in Germany in 1929. DNA confirms its parents: Madeleine Angevine and Gewürztraminer.', 'src': [VIVC9(11781, 'Siegerrebe'), FUCHS13]},
+    'about': {'text': 'The berries turn pink when ripe, but the juice is white. It ripens extremely early, so it suits cool places. Wasps and birds love it, and the crop is small.', 'src': [GBW13, FUCHS13]},
+    'try': [{'id': 'gb-sussex', 'why': 'One of the 26 grapes allowed for still wine', 'src': [SX_PC]}],
+},
+})
+
 if __name__ == '__main__':
     PRICE_KEY = re.compile(r'price|cost|budget|prix|preis|precio|prezzo', re.I)
     PRICE_VAL = re.compile(r'\b(?:prices?|priced|pricing|per\s+bottle)\b|[€£]\s*\d|\d\s*[€£]|\$\s*\d|\b(?:EUR|USD|GBP)\s*\d|\d\s*(?:EUR|USD|GBP)\b', re.I)

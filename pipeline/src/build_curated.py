@@ -2036,6 +2036,57 @@ C['hr-hrvatska-istra'] = {
     'producers': PROD11('Istria'),
 }
 
+from batch13_england_canada import SX_PC, SX_R, EN_PC, KD_V, KD_A, BID, D_KENT, D_HANTS, VH
+SPARK_TEMP = {'text': 'General guide for sparkling wine: 6–8 °C.', 'general': True, 'src': [BIVB_TEMP]}
+RATH13 = S5('https://rathfinnyestate.com/about/news/festive-feasts-with-rathfinny-sparkling-perfect-pairings-for-christmas/', 'Perfect pairings for Christmas', 'Rathfinny (Sussex winery)', 'secondary')
+RIDGE13 = S5('https://www.ridgeview.co.uk/news/ridgeviews-food-and-wine-pairing-guide/', 'Food and wine pairing guide', 'Ridgeview (Sussex winery)', 'secondary')
+CDOWN13 = S5('https://chapeldown.com/pages/food-pairing', 'Food pairing', 'Chapel Down (Kent winery)', 'secondary')
+BIDO13 = S5('https://biddendenvineyards.com/product/ortega/', 'Biddenden Ortega', 'Biddenden Vineyards (Kent)', 'secondary')
+
+C['gb-sussex'] = {
+    'checked': '2026-12-22',
+    'wine': 'Sussex', 'colour': 'Mostly sparkling: white and rosé; also still wine', 'grape': 'Chardonnay, Pinot noir, Pinot Meunier',
+    'say': [{'text': 'Sussex', 'ipa': '/ˈsʌs.ɪks/ (English)', 'easy': 'SUSS-iks', 'src': [WIKT5('Sussex')]}],
+    'taste': {'text': 'Sparkling: lemon, green apple, red berries and baked apple, with brioche, toast and honey from time in the bottle. Still white: elderflower, pear and gooseberry.', 'src': [SX_PC]},
+    'style': {'text': 'Crisp sparkling wine made like Champagne, with a second fermentation in the bottle. Also light, fresh still wines.', 'src': [SX_PC]},
+    'grapes': {'text': 'Sparkling wine comes mainly from Chardonnay, Pinot Noir and Meunier. Still wine may use 26 grapes, among them Bacchus and Ortega.', 'src': [SX_PC]},
+    'levels': {'text': 'There is one level. Every wine must pass a tasting panel and a laboratory test before it may use the name.', 'src': [SX_PC]},
+    'area': {'text': 'Two counties on the south coast of England. Vines grow on the chalk hills of the South Downs and on greensand.', 'src': [SX_PC]},
+    'temp': SPARK_TEMP, 'glass': NA('Not available: no checked source gives a glass for Sussex wine.'), 'decant': NO_DEC9('Sussex'), 'age': NO_AGE9('Sussex'),
+    'food': {'text': 'Sparkling: smoked salmon, white fish and small savoury bites. Sparkling rosé: turkey. Sparkling from dark grapes: goose and duck.', 'src': [RATH13, RIDGE13]},
+    'try': [{'id': 'gb-kent', 'why': 'The county next door, also with chalk hills'}, {'id': 'gb-hampshire', 'why': 'Sparkling wine from the same band of chalk'}],
+    'producers': PROD11('Sussex'),
+}
+C['gb-kent'] = {
+    'checked': '2026-12-22',
+    'wine': 'Kent', 'colour': 'White and rosé: sparkling and still', 'grape': 'Chardonnay, Pinot noir, Bacchus',
+    'say': [{'text': 'Kent', 'ipa': '/kɛnt/ (English)', 'easy': 'kent', 'src': [WIKT5('Kent')]}],
+    'taste': {'text': 'As one Kent winery describes its wines: sparkling with apple, citrus and strawberry; still Bacchus with elderflower, grapefruit and melon.', 'src': [CDOWN13]},
+    'style': {'text': 'Fresh sparkling wine from chalk hills, and scented still whites from grapes such as Bacchus and Ortega.', 'src': [KD_V, BIDO13]},
+    'grapes': {'text': 'Chardonnay and Pinot Noir for sparkling wine. Bacchus and Ortega for still white wine. No official list exists for Kent alone.', 'src': [KD_V, BIDO13]},
+    'levels': {'text': 'Kent has no protected wine name of its own. Its wines may be labelled “English”.', 'src': [EN_PC]},
+    'area': {'text': 'The south-east corner of England, sunnier and warmer than much of the country.', 'src': [D_KENT]},
+    'temp': {'text': 'General guide: 6–8 °C for sparkling wine, 10–12 °C for lively whites.', 'general': True, 'src': [BIVB_TEMP]}, 'glass': NA('Not available: no checked source gives a glass for Kent wine.'),
+    'decant': NO_DEC9('Kent'), 'age': NO_AGE9('Kent'),
+    'food': {'text': 'Sparkling: fish and chips, or as an aperitif. Still Ortega: seafood and lightly spiced dishes.', 'src': [CDOWN13, BIDO13]},
+    'try': [{'id': 'gb-sussex', 'why': 'The county next door, with a protected name of its own'}, {'id': 'fr-champagne', 'why': 'The same chalk and the same grapes across the sea'}],
+    'producers': PROD11('Kent'),
+}
+C['gb-hampshire'] = {
+    'checked': '2026-12-22',
+    'wine': 'Hampshire', 'colour': 'Mostly sparkling: white and rosé', 'grape': 'Chardonnay, Pinot noir, Pinot Meunier',
+    'say': [{'text': 'Hampshire', 'ipa': '/ˈhæmpʃə/ (English)', 'easy': 'HAMP-shuh', 'src': [WIKT5('Hampshire')]}],
+    'taste': {'text': 'Elegant and crisp sparkling wine. Tasters often note a salty, mineral side.', 'src': [D_HANTS]},
+    'style': {'text': 'Sparkling wine made the traditional way, like Champagne, from the same three grapes.', 'src': [VH, D_HANTS]},
+    'grapes': {'text': 'Chardonnay, Pinot Noir and Meunier. Growers here are proud of their Meunier from chalk. No official list exists for Hampshire alone.', 'src': [D_HANTS]},
+    'levels': {'text': 'Hampshire has no protected wine name of its own. Its wines may be labelled “English”.', 'src': [EN_PC]},
+    'area': {'text': 'A county in the middle of southern England. Most vineyards are on the chalk hills in the east.', 'src': [VH]},
+    'temp': SPARK_TEMP, 'glass': NA('Not available: no checked source gives a glass for Hampshire wine.'), 'decant': NO_DEC9('Hampshire'), 'age': NO_AGE9('Hampshire'),
+    'food': NA('Not available: no checked source gives food for wines from Hampshire as a group.'),
+    'try': [{'id': 'gb-sussex', 'why': 'Sparkling wine from the same band of chalk, with its own rule book'}, {'id': 'fr-champagne', 'why': 'The same chalk and the same grapes across the sea'}],
+    'producers': PROD11('Hampshire'),
+}
+
 FOOD_TAGS = {'meat': 'Red meat and grills', 'poultry': 'Poultry and veal', 'pork': 'Pork and charcuterie', 'seafood': 'Fish and seafood',
              'pasta': 'Pasta and pizza', 'veg': 'Salads and vegetables', 'cheese': 'Cheese'}
 

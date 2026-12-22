@@ -1,0 +1,172 @@
+{
+ "id": "gb-kent",
+ "name": {
+  "local": "Kent"
+ },
+ "country": "GB",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "County without a protected wine name of its own",
+  "level": "Wine-growing area",
+  "eu_type": null,
+  "status": "unregulated",
+  "status_note": "Kent is not a protected wine name. Its wines may use the national names “English” (PDO) or “English Regional” (PGI).",
+  "governing_body": null
+ },
+ "identity_sources": [
+  {
+   "url": "https://kentdowns.org.uk/blog/2025/06/vineyards-of-the-kent-downs/",
+   "title": "Vineyards of the Kent Downs",
+   "publisher": "Kent Downs National Landscape",
+   "accessed": "2026-12-22",
+   "tier": "official"
+  },
+  {
+   "url": "https://assets.publishing.service.gov.uk/media/5fd361f48fa8f54d6545da82/pfn-english-wine-pdo.pdf",
+   "title": "English wine: protected designation of origin (2011)",
+   "publisher": "DEFRA, UK geographical indications register (GOV.UK)",
+   "accessed": "2026-12-22",
+   "tier": "official"
+  }
+ ],
+ "completeness": {
+  "phase": "index",
+  "expert_reviewed": false,
+  "missing": [
+   "boundary",
+   "soil units from an official soil map"
+  ]
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   0.66667,
+   51.16667
+  ],
+  "bbox": [
+   0.36667,
+   50.86667,
+   0.96667,
+   51.46667
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/3333158",
+    "title": "Kent",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Point at the place the area is named after (GeoNames: Kent); position approximate, no outline in the data."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Grape varieties",
+    "why": "No official grape list exists for this area alone; the national rules apply."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "Kent is called the Garden of England, for its fruit. Its modern wine story began in 1969, when the Barnes family of Biddenden planted a third of an acre of vines in an apple orchard. Their first wine was bottled in 1972. Newer names followed, among them Simpsons in 2014. Domaine Evremond, near Canterbury, was set up by the Champagne house Taittinger with British partners. Eight producers now work together as the Wine Garden of England.",
+  "key_dates": [
+   {
+    "year": 1969,
+    "event": "Biddenden plants its first vines"
+   },
+   {
+    "year": 1972,
+    "event": "The first Biddenden wine is bottled"
+   },
+   {
+    "year": 2014,
+    "event": "Simpsons plants its first vines"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://biddendenvineyards.com/pages/our-story",
+    "title": "Our story",
+    "publisher": "Biddenden Vineyards (Kent)",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://kentdowns.org.uk/blog/2025/06/vineyards-of-the-kent-downs/",
+    "title": "Vineyards of the Kent Downs",
+    "publisher": "Kent Downs National Landscape",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.decanter.com/wine-travel/kent-wine-tour-top-wineries-to-visit-412661/",
+    "title": "Kent wine tour: top wineries to visit",
+    "publisher": "Decanter",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "Kent is the south-east corner of England, with sea on much of its edge. It gets more sun and warmth than much of the country.\n\nThe chalk hills of the Kent Downs run across the county. The same chalk passes under the sea to northern France. It drains well and lets roots grow deep.\n\nIn 2020, 36 vineyards with 685 hectares stood in or beside the Kent Downs.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://kentdowns.org.uk/blog/2025/06/vineyards-of-the-kent-downs/",
+     "title": "Vineyards of the Kent Downs",
+     "publisher": "Kent Downs National Landscape",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://kentdowns.org.uk/wp-content/uploads/2021/07/Appendix-XI-Viticulture-Test-and-Trial-Opportunities-for-Public-Goods-in-Protected-Landscapes-June-2020.pdf",
+     "title": "Viticulture test and trial, June 2020 (Vinescapes)",
+     "publisher": "Kent Downs National Landscape",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.decanter.com/wine-travel/kent-wine-tour-top-wineries-to-visit-412661/",
+     "title": "Kent wine tour: top wineries to visit",
+     "publisher": "Decanter",
+     "accessed": "2026-12-22",
+     "tier": "secondary"
+    }
+   ]
+  }
+ },
+ "styles": {
+  "rules": {
+   "max_yield_hl_ha": 80,
+   "ageing": [
+    {
+     "term": "Quality sparkling wine",
+     "rule": "Made sparkling in the bottle, with at least 9 months on the lees"
+    },
+    {
+     "term": "Still wine",
+     "rule": "The rule book sets no minimum ageing"
+    }
+   ],
+   "note": "The county has no protected wine name of its own. The rules shown are those of the national name “English”, which its wines may carry. Vines must grow below 220 metres."
+  },
+  "sources": [
+   {
+    "url": "https://assets.publishing.service.gov.uk/media/5fd361f48fa8f54d6545da82/pfn-english-wine-pdo.pdf",
+    "title": "English wine: protected designation of origin (2011)",
+    "publisher": "DEFRA, UK geographical indications register (GOV.UK)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ }
+}
