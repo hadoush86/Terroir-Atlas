@@ -1458,7 +1458,7 @@ C['us-walla-walla-valley'] = {
     'wine': 'Walla Walla Valley Cabernet Sauvignon and Syrah', 'colour': 'Mostly red', 'grape': 'Cabernet Sauvignon, Syrah, Merlot',
     'say': [{'text': 'Walla Walla', 'ipa': '/ˌwɒlə ˈwɒlə/', 'easy': 'WOL-uh WOL-uh', 'src': [WIKT5('Walla_Walla')]}],
     'taste': NA('Not available: the valley’s wine alliance says that taste changes with the soil, but gives no typical flavours.'),
-    'style': {'text': 'Mostly dry reds. The state wine commission says that wines from the stony south, the Blue Mountain foothills and the north of the valley are very different from each other.', 'src': [WSW9('resource/walla-walla-valley-ava', 'Walla Walla Valley AVA')]},
+    'style': {'text': 'Mostly red wines. The state wine commission says that wines from the stony south, the Blue Mountain foothills and the north of the valley are very different from each other.', 'src': [WSW9('resource/walla-walla-valley-ava', 'Walla Walla Valley AVA')]},
     'grapes': {'text': 'Cabernet Sauvignon is 36% of the vineyard, Syrah 18%, Merlot 16%, Cabernet Franc 7% and Malbec 4%.', 'src': [WWV9('media-kit', 'Media Kit')]},
     'levels': {'text': 'One official wine area (AVA), itself inside Columbia Valley. The Rocks District of Milton-Freewater is a smaller AVA within it. An AVA says where the grapes grew, not how good the wine is.', 'src': [WSW9('resource/walla-walla-valley-ava', 'Walla Walla Valley AVA'), AVA9]},
     'area': {'text': 'A valley on the border of Washington and Oregon, with more than 120 wineries. Its name means “many waters”. Rain rises from about 7 inches (180 mm) in the west to 22 inches (560 mm) near the Blue Mountains. In the south, dark river stones store the sun’s heat.', 'src': [WSW9('resource/walla-walla-valley-ava', 'Walla Walla Valley AVA'), WWV9('wine-region/about-the-ava', 'About the Appellation and Valley')]},
@@ -1473,7 +1473,7 @@ C['us-finger-lakes'] = {
     'wine': 'Finger Lakes Riesling', 'colour': 'White; also red', 'grape': 'Riesling, Chardonnay, Cabernet Franc',
     'say': [{'text': 'Finger Lakes', 'na': 'Not available: no checked source gives a pronunciation; it is said like the two English words.', 'src': [WIKT5('Finger_Lakes')]}],
     'taste': {'text': 'Riesling: fresh and aromatic, light to medium-bodied, with racy acidity. Cabernet Franc: light in colour and tannin, fruity or with a hint of bell pepper.', 'src': [NYS9('Fingerlakes', 'Finger Lakes')]},
-    'style': {'text': 'Cool-climate wines, first of all Riesling, from dry to sweet and sparkling. Cabernet Franc is the main red.', 'src': [NYS9('Fingerlakes', 'Finger Lakes'), NYP9]},
+    'style': {'text': 'Cool-climate wines, first of all Riesling, both still and sparkling. Cabernet Franc is the main red.', 'src': [NYS9('Fingerlakes', 'Finger Lakes'), NYP9]},
     'grapes': {'text': 'Among European grapes Riesling leads with 849 acres (344 ha), then Chardonnay with 351 and Cabernet Franc with 236. Pinot Noir and Gewürztraminer follow. Hybrids such as Cayuga White and Traminette were made for this climate or are at home in it.', 'src': [NYS9('Fingerlakes', 'Finger Lakes'), S5('https://newyorkwines.org/wp-content/uploads/2026/03/New-York-Wine-Reference-Guide-2026-v1.pdf', 'New York Wine Reference Guide 2026', 'New York Wine & Grape Foundation')]},
     'levels': {'text': 'One official wine area (AVA), with two smaller ones inside it: Cayuga Lake and Seneca Lake. An AVA says where the grapes grew, not how good the wine is.', 'src': [S5('https://newyorkwines.org/avas/', 'New York AVAs', 'New York Wine & Grape Foundation'), AVA9]},
     'area': {'text': 'Eleven long, narrow lakes in New York State. Their deep water keeps the slopes warmer in winter and cooler in summer. Seneca Lake is more than 600 feet (180 m) deep. There are 10,709 acres (4,334 ha) of vines.', 'src': [NYS9('Fingerlakes', 'Finger Lakes'), FR9('1982-09-01', '47 FR 38516', 'T.D. ATF-113')]},
@@ -1483,7 +1483,53 @@ C['us-finger-lakes'] = {
     'try': [{'id': 'de-mosel', 'why': 'Light, fresh Riesling from Germany'}, {'id': 'us-seneca-lake', 'why': 'A smaller area inside the Finger Lakes'}, {'id': 'fr-chinon', 'why': 'Cabernet Franc from the Loire'}],
     'producers': NO_TIERS8('the Finger Lakes'),
 }
-# @@B9-CUR@@
+THC9 = S5('https://texashillcountrywineries.org/pages/about-texas-wine', 'About Texas wine', 'Texas Hill Country Wineries')
+WFT9 = lambda path, title: S5(f'https://texashillcountry.guides.winefolly.com/{path}', title, 'Wine Folly region guide, with Texas Hill Country Wineries', 'reliable')
+MWT9 = lambda path, title: S5(f'https://monticellowinetrail.com/{path}', title, 'Monticello Wine Trail')
+LIW9 = lambda path, title: S5(f'https://liwines.com/{path}/', title, 'Long Island Wine Country')
+
+C['us-texas-hill-country'] = {
+    'checked': '2026-12-22',
+    'wine': 'Texas Hill Country Tempranillo', 'colour': 'Mostly red; also white', 'grape': 'Tempranillo, Cabernet Sauvignon, Viognier',
+    'say': [{'text': 'Texas', 'ipa': '/ˈtɛk.səs/', 'easy': 'TEK-sus', 'src': [WIKT5('Texas')]}],
+    'taste': {'text': 'Tempranillo: savoury, with cherry, plum, leather and tobacco. Viognier: honeysuckle, peach and apricot.', 'src': [WFT9('wines/', 'Wines')]},
+    'style': {'text': 'Warm-climate wines, led by grapes from Spain, the Rhône and Italy. Tempranillo has bold tannins and is often aged in American or French oak. Viognier is the leading white, creamy with oak or crisp without.', 'src': [WFT9('wines/', 'Wines'), WFT9('', 'Overview')]},
+    'grapes': {'text': 'Tempranillo is the most planted. Cabernet Sauvignon, Mourvèdre, Black Spanish, Sangiovese, Tannat and Viognier follow. Blanc du Bois belongs to the damper south-east of Texas, not to the Hill Country first of all.', 'src': [WFT9('wines/', 'Wines'), S5('https://www.txwines.org/texas-wine-grape-varieties/', 'Texas wine grape varieties', 'Texas Wine and Grape Growers Association')]},
+    'levels': {'text': 'One very large official wine area (AVA), with two smaller ones inside it: Bell Mountain and Fredericksburg in the Texas Hill Country. An AVA says where the grapes grew, not how good the wine is.', 'src': [THC9, AVA9]},
+    'area': {'text': 'Hills of limestone and granite west of Austin and north of San Antonio. The area measures about 9 million acres (3.6 million ha), but only about 2,000 acres (800 ha) are vines. More than 100 wineries work here.', 'src': [THC9, WFT9('', 'Overview')]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Texas Hill Country wines'), 'age': NO_AGE9('Texas Hill Country'),
+    'food': NA('Not available: the pages of the Texas Hill Country wineries that were checked name no dishes.'),
+    'try': [{'id': 'es-ribera-del-duero', 'why': 'Tempranillo from its home in Spain'}, {'id': 'us-texas-high-plains', 'why': 'The other big wine area of Texas'}, {'id': 'fr-condrieu', 'why': 'Viognier from its classic home, the northern Rhône'}],
+    'producers': NO_TIERS8('Texas Hill Country'),
+}
+C['us-monticello'] = {
+    'checked': '2026-12-22',
+    'wine': 'Monticello Cabernet Franc', 'colour': 'Red and white', 'grape': 'Cabernet Franc',
+    'say': [{'text': 'Monticello', 'ipa': '/ˌmɑntɨˈt͡ʃɛloʊ/', 'easy': 'mon-tuh-CHEL-oh', 'src': [WIKT5('Monticello')]}],
+    'taste': NA('Not available: the Monticello Wine Trail’s pages that were checked describe no typical taste.'),
+    'style': {'text': 'Dry reds and whites. Cabernet Franc stands out in the local prizes: it won both the 2026 Monticello Cup and the 2026 Virginia Governor’s Cup.', 'src': [MWT9('in-the-press', 'In the Press')]},
+    'grapes': {'text': 'No checked source gives planted areas. Besides Cabernet Franc, prize-winning wines here came from Nebbiolo, Cabernet Sauvignon, Albariño and Roussanne, and from Bordeaux-style blends.', 'src': [MWT9('in-the-press', 'In the Press')]},
+    'levels': {'text': 'One official wine area (AVA). An AVA says where the grapes grew, not how good the wine is.', 'src': [AVA9]},
+    'area': {'text': 'Hills around Charlottesville, Virginia, at the foot of the Blue Ridge Mountains. More than 40 wineries belong to its wine trail.', 'src': [MWT9('', 'Monticello Wine Trail'), S5('https://www.govinfo.gov/content/pkg/FR-2018-12-14/pdf/2018-27125.pdf', 'T.D. TTB-154, 83 FR 64272', 'Federal Register (US Government Publishing Office, govinfo.gov)')]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Monticello wines'), 'age': NO_AGE9('Monticello'),
+    'food': NA('Not available: the Monticello Wine Trail’s pages that were checked name no dishes.'),
+    'try': [{'id': 'fr-chinon', 'why': 'Cabernet Franc from the Loire'}, {'id': 'us-long-island', 'why': 'Cabernet Franc and Merlot further up the East Coast'}, {'id': 'us-finger-lakes', 'why': 'Lighter Cabernet Franc from New York State'}],
+    'producers': NO_TIERS8('Monticello'),
+}
+C['us-long-island'] = {
+    'checked': '2026-12-22',
+    'wine': 'Long Island Merlot', 'colour': 'Red and white', 'grape': 'Merlot, Chardonnay, Cabernet Franc',
+    'say': [{'text': 'Long Island', 'ipa': '/ˌlɔŋ ˈaɪlənd/', 'easy': 'long EYE-lund', 'src': [WIKT5('Long_Island')]}],
+    'taste': {'text': 'Merlot: black cherry, blackcurrant, blackberry, blueberry and plum, with earth and flowers. The wines are usually restrained, crisp and strong in aroma.', 'src': [NYS9('Long-Island', 'Long Island'), LIW9('trade', 'Trade')]},
+    'style': {'text': 'Bordeaux-style reds built on Merlot, light to medium-bodied Chardonnay, light-coloured Cabernet Franc, and Sauvignon Blanc from grassy to fruity.', 'src': [NYS9('Long-Island', 'Long Island'), S5('https://newyorkwines.org/wp-content/uploads/2026/03/New-York-Wine-Reference-Guide-2026-v1.pdf', 'New York Wine Reference Guide 2026', 'New York Wine & Grape Foundation')]},
+    'grapes': {'text': 'Almost only European grapes: Merlot with 658 acres (266 ha), Chardonnay 440 (178 ha), Cabernet Franc 215 (87 ha) and Cabernet Sauvignon 143 (58 ha). More than 25 grapes are grown.', 'src': [NYS9('Long-Island', 'Long Island'), LIW9('trade', 'Trade')]},
+    'levels': {'text': 'One official wine area (AVA), with two smaller ones inside it: North Fork of Long Island and The Hamptons. An AVA says where the grapes grew, not how good the wine is.', 'src': [NYS9('Long-Island', 'Long Island'), AVA9]},
+    'area': {'text': 'A long, low island east of New York City, between the Atlantic and Long Island Sound. The sea makes the climate mild, and the wine growers compare it with Bordeaux. Most vineyards lie on the sandy North Fork.', 'src': [LIW9('trade', 'Trade'), NYS9('Long-Island', 'Long Island')]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Long Island wines'), 'age': NO_AGE9('Long Island'),
+    'food': NA('Not available: the Long Island wine bodies’ pages that were checked name no dishes.'),
+    'try': [{'id': 'fr-pomerol', 'why': 'Merlot from its classic home, Bordeaux'}, {'id': 'us-north-fork-of-long-island', 'why': 'The smaller area with most of the vineyards'}, {'id': 'us-monticello', 'why': 'Another East Coast area known for Cabernet Franc'}],
+    'producers': NO_TIERS8('Long Island'),
+}
 FOOD_TAGS = {'meat': 'Red meat and grills', 'poultry': 'Poultry and veal', 'pork': 'Pork and charcuterie', 'seafood': 'Fish and seafood',
              'pasta': 'Pasta and pizza', 'veg': 'Salads and vegetables', 'cheese': 'Cheese'}
 

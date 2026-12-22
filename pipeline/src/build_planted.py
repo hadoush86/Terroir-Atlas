@@ -205,6 +205,8 @@ PT_GR_PLANTED = {
     ],
 }
 US9_PLANTED = {
+    'seyval-blanc': [['us-finger-lakes', None, 'Finger Lakes (no current area in the checked sources; New York Wine & Grape Foundation)'],
+                     ['us-hudson-river-region', None, 'Hudson Valley (no current area in the checked sources; New York Wine & Grape Foundation)']],
     'cayuga-white': [['us-finger-lakes', None, 'Finger Lakes, its principal AVA (no current area in the checked sources; New York Wine & Grape Foundation)']],
     'traminette': [['us-finger-lakes', None, 'Finger Lakes, its principal AVA (no current area in the checked sources; New York Wine & Grape Foundation)']],
 }

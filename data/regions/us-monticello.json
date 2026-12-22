@@ -18,23 +18,21 @@
    "unit": "year",
    "sources": [
     {
-     "url": "https://github.com/UCDavisLibrary/ava",
-     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
-     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
-     "accessed": "2026-12-13",
-     "tier": "scholarly",
-     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
+     "url": "https://www.govinfo.gov/content/pkg/FR-1984-01-23/pdf/FR-1984-01-23.pdf",
+     "title": "T.D. ATF-164, Monticello viticultural area, 49 FR 2757",
+     "publisher": "Federal Register (US Government Publishing Office, govinfo.gov)",
+     "accessed": "2026-12-22",
+     "tier": "official"
     },
     {
-     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.48",
-     "title": "27 CFR § 9.48 Monticello",
-     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-     "accessed": "2026-12-13",
-     "tier": "official",
-     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+     "url": "https://www.govinfo.gov/content/pkg/FR-2018-12-14/pdf/2018-27125.pdf",
+     "title": "T.D. TTB-154, Expansion of the Monticello viticultural area, 83 FR 64272",
+     "publisher": "Federal Register (US Government Publishing Office, govinfo.gov)",
+     "accessed": "2026-12-22",
+     "tier": "official"
     }
    ],
-   "note": "The AVA took effect on 1984-01-23."
+   "note": "The AVA took effect on 22 February 1984 (T.D. ATF-164, published 23 January 1984; enlarged on 14 January 2019)."
   },
   "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
   "us_states": [
@@ -63,8 +61,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -131,6 +129,27 @@
      "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
     }
    ]
+  },
+  "link": {
+   "text": "Summary, in our own words, of the federal rulings on the AVA.\n\nMonticello lies around Charlottesville, on the eastern side of the Blue Ridge Mountains, in Albemarle, Greene, Nelson, Orange and Fluvanna counties. It covers about 1,320 square miles (3,400 km²). The season lasts 190 to 200 days, and some 42 inches (1,080 mm) of rain falls in a year. Soils are silty loams, known locally as Nason, Manteo, Tatum and Louisburg.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.govinfo.gov/content/pkg/FR-1984-01-23/pdf/FR-1984-01-23.pdf",
+     "title": "T.D. ATF-164, Monticello viticultural area, 49 FR 2757",
+     "publisher": "Federal Register (US Government Publishing Office, govinfo.gov)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.govinfo.gov/content/pkg/FR-2018-12-14/pdf/2018-27125.pdf",
+     "title": "T.D. TTB-154, Expansion of the Monticello viticultural area, 83 FR 64272",
+     "publisher": "Federal Register (US Government Publishing Office, govinfo.gov)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ]
   }
  },
  "gaps": {
@@ -142,5 +161,98 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "The area is named after Monticello, the home of President Thomas Jefferson, who planted wine grapes there. Between 1873 and 1920 the Monticello Wine Company of Charlottesville won medals in Europe. The modern wine area dates from 1984. The local wine trail calls it the “Birthplace of American Wine”.",
+  "key_dates": [
+   {
+    "year": 1873,
+    "event": "The Monticello Wine Company’s medal years begin"
+   },
+   {
+    "year": 1984,
+    "event": "Monticello becomes an AVA"
+   },
+   {
+    "year": 2019,
+    "event": "The AVA is enlarged into Fluvanna County"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.govinfo.gov/content/pkg/FR-1984-01-23/pdf/FR-1984-01-23.pdf",
+    "title": "T.D. ATF-164, Monticello viticultural area, 49 FR 2757",
+    "publisher": "Federal Register (US Government Publishing Office, govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/FR-2018-12-14/pdf/2018-27125.pdf",
+    "title": "T.D. TTB-154, Expansion of the Monticello viticultural area, 83 FR 64272",
+    "publisher": "Federal Register (US Government Publishing Office, govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://monticellowinetrail.com/",
+    "title": "Monticello Wine Trail",
+    "publisher": "Monticello Wine Trail",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“Monticello” on the label",
+     "rule": "At least 85% of the wine must come from grapes grown inside the AVA, and it must be fully finished in Virginia (27 CFR 4.25)."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 75% of the wine must be that grape, and all of that 75% must be grown in the AVA (27 CFR 4.23)."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "With an AVA name, at least 95% of the wine must be from that harvest (27 CFR 4.27)."
+    },
+    {
+     "term": "“Estate bottled”",
+     "rule": "The winery must be in the AVA, grow all the grapes there on land it owns or controls, and make and bottle the wine without it leaving the winery (27 CFR 4.26)."
+    }
+   ],
+   "note": "The AVA law sets no grape list, yield or ageing time. State wine laws may add to the federal rules; they have not been loaded here."
+  },
+  "sources": [
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-23.xml",
+    "title": "27 CFR § 4.23 Varietal (grape type) labeling",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-25.xml",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-26.xml",
+    "title": "27 CFR § 4.26 Estate bottled",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-27.xml",
+    "title": "27 CFR § 4.27 Vintage wine",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }

@@ -992,6 +992,8 @@ PSI9 = lambda path, title: S5(f'https://www.psiloveyou.org/{path}/', title, 'P.S
 TX9 = S5('https://www.txwines.org/texas-wine-grape-varieties/', 'Texas wine grape varieties', 'Texas Wine and Grape Growers Association')
 NYG9 = S5('https://newyorkwines.org/wp-content/uploads/2026/03/New-York-Wine-Reference-Guide-2026-v1.pdf', 'New York Wine Reference Guide 2026', 'New York Wine & Grape Foundation')
 VIVC9 = lambda n, name: S5(f'https://www.vivc.de/index.php?r=passport%2Fview&id={n}', f'VIVC passport {n}: {name}', 'Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof', 'scholarly')
+UFA9 = S5('https://programs.ifas.ufl.edu/plant-breeding/grape', 'Grape breeding', 'University of Florida, IFAS')
+UFN9 = S5('https://blogs.ifas.ufl.edu/news/?p=1499', 'Blanc du Bois in Texas (news release)', 'University of Florida, IFAS')
 NYW9 = S5('https://newyorkwines.org/grapes/', 'The grapes of New York', 'New York Wine & Grape Foundation')
 G.update({
     'primitivo': {
@@ -1064,11 +1066,11 @@ G.update({
     },
     'cynthiana': {
         'also_called': 'Norton (its usual name today)',
-        'grown_in': 'Missouri first of all, where it is the state grape; also Virginia, where it was found',
+        'grown_in': 'Missouri first of all, where it is the state grape',
         'say': {'text': 'Norton / Cynthiana', 'easy': 'nore-tuhn / sin-thee-ana', 'src': [MOP9]},
         'taste': {'text': 'Berries, ripe cherries and currants, with spice, vanilla and chocolate. Bold, full-bodied and dry.', 'src': [MO9('norton', 'Norton')]},
         'serving': {'text': '65 °F (18 °C), or cellar temperature.', 'src': [MO9('norton', 'Norton')]},
-        'history': {'text': 'An American grape, found in 1835 near Richmond, Virginia, and linked with the name of D. N. Norton. It made its fame in Missouri, which later chose it as its state grape.', 'src': [MO9('norton', 'Norton'), VIVC9(3304, 'Cynthiana')]},
+        'history': {'text': 'An American grape, found in 1835 near Richmond, Virginia, and linked with the name of D. N. Norton. Today it is the state grape of Missouri and that state’s premium red.', 'src': [MO9('norton', 'Norton'), VIVC9(3304, 'Cynthiana')]},
         'about': {'text': 'Norton and Cynthiana are one variety; the grape catalogue VIVC files it as Cynthiana. It descends from the wild American vine Vitis aestivalis with a European grape in its family. It is hardy and resists disease.', 'src': [VIVC9(3304, 'Cynthiana'), MO9('norton', 'Norton')]},
         'food': {'text': 'Lamb, venison, beef and smoked meats; Cheddar and blue cheese; barbecue and tomato sauces.', 'src': [MO9('norton', 'Norton')]},
         'try': [
@@ -1076,7 +1078,45 @@ G.update({
             {'id': 'us-augusta', 'why': 'Also in Missouri', 'src': [MO9('norton', 'Norton')]},
         ],
     },
-    # @@B9-GUI@@
+    'blanc-du-bois': {
+        'grown_in': 'Texas, above all the south-east; also Florida and other warm southern States',
+        'say': {'text': 'Blanc du Bois', 'na': 'the University of Florida and the Texas growers give no pronunciation.', 'src': [UFA9, TX9]},
+        'taste': {'text': 'Fruity, with a strong, spicy scent. Usually a dry white.', 'src': [UFN9]},
+        'serving': {'na': 'no checked source gives a serving temperature for Blanc du Bois.', 'src': [UFN9, TX9]},
+        'history': {'text': 'John Mortensen of the University of Florida made the cross in 1968, and the grape was released in 1987. Lakeridge in Florida made the first wine. The name honours Emile Dubois, who made wine near Tallahassee in the late 1800s.', 'src': [UFA9, UFN9]},
+        'about': {'text': 'It was bred to resist Pierce’s disease, which kills European vines in the warm, humid South. Its family includes native Florida grapes and European ones, Muscat among them. Its exact parents are not confirmed by DNA in the grape catalogue VIVC.', 'src': [UFA9, TX9, VIVC9(14458, 'Blanc du Bois')]},
+        'food': {'na': 'no checked source names dishes for Blanc du Bois.', 'src': [UFN9, TX9]},
+        'try': [
+            {'id': 'us-texas-hill-country', 'why': 'The best-known wine area of Texas; most Blanc du Bois grows further south-east', 'src': [TX9]},
+        ],
+    },
+    'chambourcin': {
+        'grown_in': 'Eastern and central United States, such as Missouri (about 196 acres, 79 ha); also Australia',
+        'say': {'text': 'Chambourcin', 'easy': 'sham-bor-san', 'src': [MOP9]},
+        'taste': {'text': 'Dark cherry and plum, earthy and a little spicy. Medium-bodied, with soft tannins.', 'src': [MO9('Chambourcin', 'Chambourcin'), TX9]},
+        'serving': {'text': '65 °F (18 °C), or cellar temperature.', 'src': [MO9('Chambourcin', 'Chambourcin')]},
+        'history': {'text': 'A French hybrid from the breeder Joannès Seyve. It is now easier to find in the United States and Australia than in France.', 'src': [VIVC9(2436, 'Chambourcin'), TX9]},
+        'about': {'text': 'Its juice is red, not clear as with most black grapes, so the wine is very dark; winemakers also use it to deepen blends. It resists fungal disease well and is a parent of the German grape Regent.', 'src': [NYG9, MO9('Chambourcin', 'Chambourcin')]},
+        'food': {'text': 'Pork loin, burgers, short ribs, mushrooms, Brie and Camembert.', 'src': [MO9('Chambourcin', 'Chambourcin')]},
+        'try': [
+            {'id': 'us-hermann', 'why': 'In Missouri, where Chambourcin is a leading red', 'src': [MO9('Chambourcin', 'Chambourcin')]},
+            {'id': 'us-augusta', 'why': 'Also in Missouri', 'src': [MO9('Chambourcin', 'Chambourcin')]},
+        ],
+    },
+    'seyval-blanc': {
+        'also_called': 'Seyval',
+        'grown_in': 'New York (Finger Lakes and Hudson Valley) and Missouri (about 42 acres, 17 ha)',
+        'say': {'text': 'Seyval Blanc', 'easy': 'say-vahl-blahnc', 'src': [MOP9]},
+        'taste': {'text': 'Apple, pear, citrus and melon, with a fresh, herbal side. Medium-bodied, clean and crisp.', 'src': [MO9('seyval-blanc', 'Seyval Blanc'), NYG9]},
+        'serving': {'text': '38–45 °F (3–7 °C).', 'src': [MO9('seyval-blanc', 'Seyval Blanc')]},
+        'history': {'text': 'A French hybrid by the breeder Bertille Seyve-Villard. It became one of the grapes that made wine possible in the cold parts of North America, and it is a parent of Cayuga White.', 'src': [VIVC9(11558, 'Seyval Blanc'), NYG9]},
+        'about': {'text': 'Styles run from dry to semi-dry. The New York growers compare it with Sancerre; fermented in barrel, it takes on oak and more depth.', 'src': [NYG9, MO9('seyval-blanc', 'Seyval Blanc')]},
+        'food': {'text': 'Grilled chicken and fish, green vegetables, sushi, white cheeses, and pasta in a cream sauce.', 'src': [MO9('seyval-blanc', 'Seyval Blanc')]},
+        'try': [
+            {'id': 'us-hudson-river-region', 'why': 'One of its main homes in New York', 'src': [NYG9]},
+            {'id': 'us-finger-lakes', 'why': 'Its other New York home', 'src': [NYG9]},
+        ],
+    },
 })
 
 if __name__ == '__main__':

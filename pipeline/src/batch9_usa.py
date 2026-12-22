@@ -33,6 +33,8 @@ OWB = lambda path, title: S(f'https://www.oregonwine.org/discover/{path}/', titl
 WSW = lambda path, title: S(f'https://www.washingtonwine.org/resource/{path}/', title, 'Washington State Wine Commission')
 WWV = lambda path, title: S(f'https://www.wallawallawine.com/{path}/', title, 'Walla Walla Valley Wine Alliance')
 NYS = S('https://newyorkwines.org/wp-content/uploads/2023/08/NYW-One-Sheet-Fingerlakes-M3-HR.pdf', 'Finger Lakes one-sheet', 'New York Wine & Grape Foundation')
+NYL = S('https://newyorkwines.org/wp-content/uploads/2023/08/NYW-One-Sheet-Long-Island-M3-HR.pdf', 'Long Island one-sheet', 'New York Wine & Grape Foundation')
+THC = lambda path, title: S(f'https://texashillcountrywineries.org/pages/{path}', title, 'Texas Hill Country Wineries')
 R = {
     # ---- chunk 1 ----
     'us-sonoma-valley': {
@@ -92,6 +94,37 @@ R = {
         'land': 'Summary, in our own words, of the federal ruling that set up the AVA.\n\nEleven long, narrow lakes in western New York give the area its name. The deep water warms and cools slowly. This “lake effect” protects the vines on the slopes from sudden cold and stretches the growing season. The AVA covers a little under 4,000 square miles (10,400 km²).',
         'note': 'The AVA law sets no grape list, yield or ageing time. State wine laws may add to the federal rules; they have not been loaded here.',
         'search': ['finger lakes new york'],
+    },
+    # ---- chunk 3 ----
+    'us-texas-hill-country': {
+        'name': 'Texas Hill Country', 'where': 'Texas',
+        'effective': (1991, '30 December 1991', 'T.D. ATF-318, published 29 November 1991; changed in 1993'), 'fr': [FR('1991-11-29', '56 FR 60920', 'T.D. ATF-318, Texas Hill Country viticultural area')],
+        'history': ('People have grown grapes and made wine here on a small scale for about 150 years, but European wine grapes only since the mid-1970s. When the wine area began in 1991 it had 10 wineries and 37 vineyards. Today it has more than 100 wineries. Two smaller areas inside it are older: Bell Mountain (1986) and Fredericksburg (1988).',
+                    [(1986, 'Bell Mountain becomes an AVA, the first in Texas'), (1991, 'Texas Hill Country becomes an AVA')], [THC('about-texas-wine', 'About Texas wine')]),
+        'land': 'Summary, in our own words, of the federal ruling that set up the AVA.\n\nThe area takes in the eastern two-thirds of the Edwards Plateau, about 15,000 square miles (39,000 km²) west of Austin and San Antonio. A line of hills, the Balcones Fault, marks its edge. The land rises from about 650 to 2,550 feet (200 to 780 m). The rocks are limestone, sandstone and granite, under chalky sandy and clay loams. Rain is 24 to 28 inches (610 to 710 mm) a year.',
+        'note': 'The AVA law sets no grape list, yield or ageing time. State wine laws may add to the federal rules; they have not been loaded here.',
+        'producers': ([('Becker Vineyards', 'https://www.beckervineyards.com/'), ('Bending Branch Winery', 'https://www.bendingbranchwinery.com/'), ('Duchman Family Winery', 'https://duchmanwinery.com/'), ('Pedernales Cellars', 'https://www.pedernalescellars.com/'), ('Perissos Vineyard and Winery', 'https://www.perissosvineyards.com/')], THC('winery-listing-page', 'Winery listing')),
+        'search': ['texas'],
+    },
+    'us-monticello': {
+        'name': 'Monticello', 'where': 'Virginia',
+        'effective': (1984, '22 February 1984', 'T.D. ATF-164, published 23 January 1984; enlarged on 14 January 2019'), 'fr': [FR('1984-01-23', '49 FR 2757', 'T.D. ATF-164, Monticello viticultural area'), S('https://www.govinfo.gov/content/pkg/FR-2018-12-14/pdf/2018-27125.pdf', 'T.D. TTB-154, Expansion of the Monticello viticultural area, 83 FR 64272', 'Federal Register (US Government Publishing Office, govinfo.gov)')],
+        'history': ('The area is named after Monticello, the home of President Thomas Jefferson, who planted wine grapes there. Between 1873 and 1920 the Monticello Wine Company of Charlottesville won medals in Europe. The modern wine area dates from 1984. The local wine trail calls it the “Birthplace of American Wine”.',
+                    [(1873, 'The Monticello Wine Company’s medal years begin'), (1984, 'Monticello becomes an AVA'), (2019, 'The AVA is enlarged into Fluvanna County')], [S('https://monticellowinetrail.com/', 'Monticello Wine Trail', 'Monticello Wine Trail')]),
+        'land': 'Summary, in our own words, of the federal rulings on the AVA.\n\nMonticello lies around Charlottesville, on the eastern side of the Blue Ridge Mountains, in Albemarle, Greene, Nelson, Orange and Fluvanna counties. It covers about 1,320 square miles (3,400 km²). The season lasts 190 to 200 days, and some 42 inches (1,080 mm) of rain falls in a year. Soils are silty loams, known locally as Nason, Manteo, Tatum and Louisburg.',
+        'note': 'The AVA law sets no grape list, yield or ageing time. State wine laws may add to the federal rules; they have not been loaded here.',
+        'producers': ([('Barboursville Vineyards', 'https://www.bbvwine.com/'), ('Hark Vineyards', 'https://www.harkvineyards.com/'), ('Pollak Vineyards', 'https://pollakvineyards.com/'), ('Valley Road Vineyards', 'https://valleyroadwines.com/')], S('https://monticellowinetrail.com/members', 'Members', 'Monticello Wine Trail')),
+        'search': ['monticello virginia', 'virginia'],
+    },
+    'us-long-island': {
+        'name': 'Long Island', 'where': 'New York',
+        'effective': (2001, '16 July 2001', 'T.D. ATF-453, published 15 May 2001'), 'fr': [FR('2001-05-15', '66 FR 26789', 'T.D. ATF-453, Long Island viticultural area')],
+        'history': ('Moses Fournier, a French immigrant, brought wine grapes to eastern Long Island in the 18th century. The modern story begins with Louisa and Alex Hargrave. In 1972 they bought a potato farm on the North Fork, and planted 17 acres (7 ha) of Cabernet Sauvignon, Pinot Noir and Sauvignon Blanc. In 1979 the South Fork followed. The whole island became a wine area in 2001.',
+                    [(1973, 'First vineyard on the North Fork'), (1979, 'First European grapes on the South Fork'), (2001, 'Long Island becomes an AVA')], [NYL]),
+        'land': 'Summary, in our own words, of the federal ruling that set up the AVA.\n\nThe AVA covers Nassau and Suffolk counties, 1,170 square miles (3,030 km²) of island surrounded by salt water. Ice-age glaciers left sandy, well-drained loam. The sea keeps the climate mild, with about 204 days without frost and 42 inches (1,070 mm) of rain a year.',
+        'note': 'The AVA law sets no grape list, yield or ageing time. State wine laws may add to the federal rules; they have not been loaded here.',
+        'producers': ([('Channing Daughters Winery', 'https://www.channingdaughters.com/'), ('Lenz Winery', 'https://lenzwine.com/'), ('Paumanok Vineyards', 'https://www.paumanok.com/'), ('Wölffer Estate Vineyard', 'https://www.wolffer.com/')], S('https://liwines.com/visit/', 'Visit: member wineries', 'Long Island Wine Country')),
+        'search': ['long island new york'],
     },
 }
 # names people search for that VIVC files as synonyms of another prime name

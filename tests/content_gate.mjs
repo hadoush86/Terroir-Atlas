@@ -455,7 +455,14 @@ const EXPECTED_SEARCH = [
   ['Traminette', 'grape', 'traminette'],
   ['Norton', 'grape', 'cynthiana'],
   ['Cynthiana', 'grape', 'cynthiana'],
-  // @@B9-SEARCH@@
+  ['Texas Hill Country', 'region', 'us-texas-hill-country'],
+  ['Texas', 'region', 'us-texas-hill-country'],
+  ['Monticello', 'region', 'us-monticello'],
+  ['Monticello Virginia', 'region', 'us-monticello'],
+  ['Long Island', 'region', 'us-long-island'],
+  ['Blanc du Bois', 'grape', 'blanc-du-bois'],
+  ['Chambourcin', 'grape', 'chambourcin'],
+  ['Seyval Blanc', 'grape', 'seyval-blanc'],
 ];
 for (const [q, k, id] of EXPECTED_SEARCH) {
   const top = Search.query(q, 5)[0];
@@ -847,8 +854,9 @@ for (const gid of b8Grapes) {
 
 // 18. Batch 9 (United States): AVA start dates from the Federal Register, TTB label rules in Expert only, honest gaps
 const b9Regions = { 'us-sonoma-valley': '4 January 1982', 'us-paso-robles': '3 November 1983', 'us-willamette-valley': '3 January 1984',
-  'us-columbia-valley': '13 December 1984', 'us-walla-walla-valley': '7 March 1984', 'us-finger-lakes': '1 October 1982' };
-const b9Grapes = ['primitivo', 'durif', 'vidal-blanc', 'cayuga-white', 'traminette', 'cynthiana'];
+  'us-columbia-valley': '13 December 1984', 'us-walla-walla-valley': '7 March 1984', 'us-finger-lakes': '1 October 1982',
+  'us-texas-hill-country': '30 December 1991', 'us-monticello': '22 February 1984', 'us-long-island': '16 July 2001' };
+const b9Grapes = ['primitivo', 'durif', 'vidal-blanc', 'cayuga-white', 'traminette', 'cynthiana', 'blanc-du-bois', 'chambourcin', 'seyval-blanc'];
 for (const [rid, day] of Object.entries(b9Regions)) {
   const rec = JSON.parse(fs.readFileSync(path.join(ROOT, `data/regions/${rid}.json`), 'utf8'));
   const cur = JSON.parse(fs.readFileSync(path.join(ROOT, `data/curated/${rid}.json`), 'utf8'));
