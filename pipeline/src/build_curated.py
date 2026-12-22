@@ -2340,7 +2340,7 @@ C['fr-anjou'] = {
     'glass': NA('Not available: no checked source gives a glass for Anjou.'), 'decant': NO_DEC9('Anjou'),
     'age': {'text': 'Drink it young. Reds are best within three years.', 'src': [b15.AN_PC, b15.AN_H]},
     'food': {'text': 'White: fish, asparagus risotto and young Comté cheese. Red: white or red meat, roasted vegetables and goat’s cheese.', 'src': [b15.AN_L, b15.AN_H]},
-    'foods': ['seafood', 'cheese', 'meat', 'vegetables'],
+    'foods': ['seafood', 'cheese', 'meat', 'veg'],
     'try': [{'id': 'fr-saumur', 'why': 'The neighbour in the east, with the same grapes on chalk'}, {'id': 'fr-savennieres', 'why': 'Dry Chenin from slate slopes near Angers'}, {'id': 'fr-rose-d-anjou', 'why': 'The light rosé of the same land'}],
     'producers': PROD11('Anjou'),
 }
@@ -2409,7 +2409,7 @@ C['fr-languedoc'] = {
     'glass': NA('Not available: no checked source gives a glass for Languedoc.'), 'decant': NO_DEC9('Languedoc'),
     'age': {'text': 'Red: 2–4 years; the best years 8–10. White and rosé: 1–3 years.', 'src': [b15.LG_H]},
     'food': {'text': 'Red: red or white meat. Rosé: cold meats, stuffed tomatoes, squid and North African dishes. White: fish and fish soup.', 'src': [b15.LG_H]},
-    'foods': ['meat', 'seafood', 'vegetables'],
+    'foods': ['meat', 'seafood', 'veg'],
     'try': [{'id': 'fr-corbieres', 'why': 'Red blends from the hills nearer to Spain'}, {'id': 'fr-cotes-du-rhone', 'why': 'Also Grenache and Syrah, from the Rhône'}],
     'producers': PROD11('Languedoc'),
 }
@@ -2426,7 +2426,7 @@ C['fr-cotes-de-provence'] = {
     'glass': NA('Not available: no checked source gives a glass for Côtes de Provence.'), 'decant': NO_DEC9('Côtes de Provence'),
     'age': {'text': 'Rosé and white: drink them young. Red: 5–8 years.', 'src': [b15.PR_H]},
     'food': {'text': 'Rosé: cold starters, fish soup, grilled meat and soft cheese. Red: lamb and beef stew. White: grilled fish and goat’s cheese.', 'src': [b15.PR_H, b15.PR_T]},
-    'foods': ['seafood', 'meat', 'cheese', 'vegetables'],
+    'foods': ['seafood', 'meat', 'cheese', 'veg'],
     'try': [{'id': 'fr-bandol', 'why': 'Strong reds from Mourvèdre on the same coast'}, {'id': 'fr-coteaux-d-aix-en-provence', 'why': 'The neighbour in the west, also known for rosé'}],
     'producers': PROD11('Côtes de Provence'),
 }
@@ -2488,9 +2488,66 @@ C['it-puglia'] = {
     'glass': NA('Not available: no checked source gives a glass for Puglia.'), 'decant': NO_DEC9('Puglia'),
     'age': NA('Not available: no checked source says how long Puglia IGT keeps.'),
     'food': {'text': 'Red: lasagna, pasta with meat sauce, steak and medium-aged cheese. White and rosé: fish, white meat and vegetable dishes.', 'src': [NDT15, VER15, LAP15]},
-    'foods': ['pasta', 'meat', 'cheese', 'seafood', 'vegetables'],
+    'foods': ['pasta', 'meat', 'cheese', 'seafood', 'veg'],
     'try': [{'id': 'it-salice-salentino', 'why': 'Reds led by Negroamaro, from the south of the region'}, {'id': 'it-primitivo-di-manduria', 'why': 'Red from Primitivo, from the same region'}],
     'producers': PROD11('Puglia'),
+}
+
+INS16 = S5('https://argentina.gob.ar/sites/default/files/2018/10/anuario_superficie_2024.pdf', 'Informe anual de superficie 2024 (in Spanish)', 'Instituto Nacional de Vitivinicultura (INV)')
+PAT16 = S5('https://eeeuu.cancilleria.gob.ar/userfiles/treasure_hunting_for_wines_in_patagonia_0.pdf', 'Treasure hunting for wines in Patagonia (slides)', 'Embassy of Argentina in the United States')
+PAD16 = S5('https://www.decanter.com/argentina-2014-coverage/patagonia-the-southernmost-region-in-argentina-30598/', 'Patagonia: the southernmost region in Argentina (with Wines of Argentina)', 'Decanter', 'secondary')
+CAN16 = S5('https://www.decanter.com/wine-reviews/argentina/patagonia/humberto-canale-estate-pinot-noir-rio-negro-2016-27312', 'Humberto Canale Estate Pinot Noir, Río Negro 2016', 'Decanter', 'secondary')
+SJB16 = S5('https://blog.winesofargentina.com/?p=13664', 'The wines of San Juan: the road to freshness (in Spanish)', 'Wines of Argentina')
+SJP16 = S5('https://api.winesofargentina.org/uploads/web/regiones/cuyo/san-juan/pdf/PROVINCE-SAN-JUAN-ENG.pdf', 'San Juan (INV figures, end of 2024)', 'Wines of Argentina')
+MOR16 = S5('https://southamericawineguide.com/tasting-note/finca-las-moras-gran-syrah/', 'Finca Las Moras Gran Syrah: tasting note', 'South America Wine Guide', 'secondary')
+LRB16 = S5('https://blog.winesofargentina.com/?p=20980', 'La Rioja and the Famatina Valley', 'Wines of Argentina')
+LRV16 = S5('https://blog.winesofargentina.com/?p=15342', 'The valleys of La Rioja', 'Wines of Argentina')
+LRP16 = S5('https://api.winesofargentina.org/uploads/web/regiones/cuyo/la-rioja/pdf/PROVINCE-LA-RIOJA-ENG.pdf', 'La Rioja (INV figures, end of 2024)', 'Wines of Argentina')
+LRS16 = S5('https://la-riojana.squarespace.com/santa-florentina', 'Santa Florentina wines', 'La Riojana (producer)', 'secondary')
+LRE16 = S5('https://www.systembolaget.se/623108', 'Ecologica Familias Torrontés Chardonnay 2026, Famatina (in Swedish)', 'Systembolaget', 'secondary')
+C['ar-patagonia'] = {
+    'checked': '2026-12-22',
+    'wine': 'Patagonia Pinot Noir and Malbec', 'colour': 'Mostly red', 'grape': 'Malbec, Merlot, Pinot Noir',
+    'say': [{'text': 'Patagonia', 'ipa': '/pataˈɡonja/', 'easy': 'pah-tah-GOH-nyah', 'src': [WIKT5('Patagonia')]}],
+    'taste': {'text': 'Pinot Noir from Río Negro: sour cherry, a savoury side, sweet spice from oak, and soft tannins.', 'src': [CAN16]},
+    'style': {'text': 'Fruity, scented wines with a strong colour and fresh acidity. The grapes ripen slowly, because the nights are cool.', 'src': [PAD16, PAT16]},
+    'grapes': {'text': 'In the four provinces, Malbec leads with about 1,072 hectares. Pinot Noir has 404, Merlot 402 and Cabernet Sauvignon 342. Chardonnay and Sauvignon Blanc are the main fine whites.', 'src': [INS16, PAD16]},
+    'levels': {'text': 'One official wine area (I.G.) that covers several provinces. Río Negro, Neuquén, La Pampa and Chubut also have names of their own. The name says where the grapes grew, not how good the wine is.', 'src': [INV10, PAT16]},
+    'area': {'text': 'The far south of Argentina. Most vines grow in the river valleys of Neuquén and Río Negro. A few grow in Chubut, as far south as 45.5°, which is very far south for wine.', 'src': [PAT16, S5('https://blog.winesofargentina.com/destacadas/patagonia/', 'Patagonian valleys, the last southern frontier', 'Wines of Argentina')]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Patagonia'), 'age': NO_AGE9('Patagonia'),
+    'food': NA('Not available: the checked pages name no dishes for the wines of Patagonia.'),
+    'try': [{'id': 'ar-mendoza', 'why': 'Argentina’s largest wine region, with much more Malbec'}, {'id': 'nz-central-otago', 'why': 'Pinot Noir from another far southern place'}, {'id': 'ar-valle-de-uco', 'why': 'Fresh wines, but from high in the Andes'}],
+    'producers': PROD11('Patagonia'),
+}
+C['ar-san-juan'] = {
+    'checked': '2026-12-22',
+    'wine': 'San Juan Syrah and Malbec', 'colour': 'Red and white', 'grape': 'Malbec, Bonarda, Syrah',
+    'say': [{'text': 'San Juan', 'ipa': '/ˌsan ˈxwan/', 'easy': 'sahn HWAHN', 'src': [WIKT5('San_Juan')]}],
+    'taste': {'text': 'Syrah: juicy black fruit, pepper and a meaty note, with a full body. White Chardonnay from Pedernal: citrus and pear.', 'src': [MOR16, SJB16]},
+    'style': {'text': 'Warm valleys give soft, fruity wines to drink young. High valleys such as Pedernal and Calingasta give fresher wines with more depth.', 'src': [SJB16, UCO10]},
+    'grapes': {'text': 'Malbec, Bonarda and Syrah are the main red grapes. The pink Cereza covers even more land, but it mostly goes into simple wine. Pedro Giménez leads the whites.', 'src': [SJP16, INS16]},
+    'levels': {'text': 'One official wine area (I.G.) with smaller ones inside it, such as Valle del Tulum, Valle del Pedernal and Calingasta. The name says where the grapes grew, not how good the wine is.', 'src': [INV10, SJP16]},
+    'area': {'text': 'The province north of Mendoza, at the foot of the Andes. It is the second-largest wine province of Argentina. It is dry and sunny, and vines grow from 550 m up to 2,000 m.', 'src': [SJP16]},
+    'temp': {'text': 'San Juan Syrah: 15–18 °C.', 'src': [MOR16]}, 'glass': MIX_GLASS9, 'decant': NO_DEC9('San Juan'), 'age': NO_AGE9('San Juan'),
+    'food': {'text': 'Syrah: lamb, spicy food, or a choripán, a grilled sausage in bread.', 'src': [MOR16]},
+    'foods': ['meat', 'pork'],
+    'try': [{'id': 'ar-mendoza', 'why': 'The larger neighbour to the south, led by Malbec'}, {'id': 'ar-la-rioja-argentina', 'why': 'The neighbour to the north, led by white Torrontés'}, {'id': 'au-barossa-valley', 'why': 'Full Syrah, called Shiraz, from another warm place'}],
+    'producers': PROD11('San Juan'),
+}
+C['ar-la-rioja-argentina'] = {
+    'checked': '2026-12-22',
+    'wine': 'La Rioja Argentina Torrontés', 'colour': 'White and red', 'grape': 'Torrontés Riojano, Malbec, Cabernet Sauvignon',
+    'say': [{'text': 'La Rioja', 'ipa': '/la ˈrjoxa/', 'easy': 'lah ree-OH-hah', 'src': [WIKT5('La_Rioja')]}],
+    'taste': {'text': 'Torrontés: orange blossom and rose, with tropical and citrus fruit. Reds: rich fruit and ripe tannins.', 'src': [LRV16]},
+    'style': {'text': 'Scented white wines, now picked earlier so that they stay fresh. The reds have a deep colour and a full flavour.', 'src': [LRV16]},
+    'grapes': {'text': 'Torrontés Riojano covers 1,680 hectares, about 29% of the wine vineyard. Malbec, Cabernet Sauvignon, Bonarda and Syrah follow.', 'src': [LRP16]},
+    'levels': {'text': 'One official wine area (I.G.) with smaller ones inside it, such as Valles del Famatina. The name says where the grapes grew, not how good the wine is.', 'src': [INV10, LRP16]},
+    'area': {'text': 'A dry, warm province in the north-west of Argentina. It is not the Spanish Rioja. Most vines grow near Chilecito, between two mountain chains, from 770 m up to 1,850 m.', 'src': [LRP16, LRV16]},
+    'temp': {'text': 'White with Torrontés and Chardonnay: 8–10 °C.', 'src': [LRE16]}, 'glass': MIX_GLASS9, 'decant': NO_DEC9('La Rioja Argentina'), 'age': NO_AGE9('La Rioja Argentina'),
+    'food': {'text': 'White: fish, chicken or pasta with a creamy sauce. Malbec: spaghetti bolognese, grilled steak or cheese.', 'src': [LRS16, LRE16]},
+    'foods': ['seafood', 'poultry', 'pasta', 'meat', 'cheese'],
+    'try': [{'id': 'ar-salta', 'why': 'Torrontés from even higher vineyards'}, {'id': 'ar-san-juan', 'why': 'The neighbour to the south, known for Syrah'}, {'id': 'ar-mendoza', 'why': 'Argentina’s largest wine region'}],
+    'producers': PROD11('La Rioja Argentina'),
 }
 
 FOOD_TAGS = {'meat': 'Red meat and grills', 'poultry': 'Poultry and veal', 'pork': 'Pork and charcuterie', 'seafood': 'Fish and seafood',
@@ -2518,6 +2575,7 @@ if __name__ == '__main__':
         no_price(c, rid)
     for rid, c in C.items():
         assert (ROOT / f'data/regions/{rid}.json').exists(), rid
+        assert set(c.get('foods', [])) <= set(FOOD_TAGS), f'{rid}: unknown food tag'
         for t in c.get('try', []):
             assert (ROOT / f'data/regions/{t["id"]}.json').exists(), t['id']
         c = {'id': rid, 'kind': 'typical', 'checked': ACC, **c}

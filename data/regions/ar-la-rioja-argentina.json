@@ -54,9 +54,8 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "boundary (INV resolutions describe limits in text)",
-   "permitted varieties per IG (INV list of varieties suitable for IG/DOC wines, RESOL-2026-3-APN-INV#MEC)",
-   "all content groups"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -94,5 +93,96 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Monks planted the first vines in the north of the province, around Anillaco. The first vineyards date from 1617. Today most of the wine comes from further south, near Chilecito. The largest producer is a cooperative, La Riojana. The white grape Torrontés Riojano comes from here and carries the name of the province.",
+  "key_dates": [
+   {
+    "year": 1617,
+    "event": "First vineyards in the province, according to a local winery"
+   },
+   {
+    "year": 2002,
+    "event": "Argentina protects the name La Rioja Argentina"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://blog.winesofargentina.com/?p=20980",
+    "title": "La Rioja and the Famatina Valley",
+    "publisher": "Wines of Argentina",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.argentina.gob.ar/sites/default/files/2022/04/i.g._y_d.o.c._de_la_republica_argentina.pdf",
+    "title": "Indicaciones Geográficas y Denominaciones de Origen (in Spanish)",
+    "publisher": "Instituto Nacional de Vitivinicultura (INV), Argentina",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "Summary, in our own words, of three texts by Wines of Argentina.\n\nMost vineyards lie in the Famatina Valleys, in the west of the province, between two mountain chains: the Sierra de Velasco and the Sierra de Famatina. Vines grow from 770 m up to 1,850 m. Chilecito lies at about 900 m, Chañarmuyo at about 1,600 m.\n\nThe climate is warm and dry, with about 130 mm of rain a year. The high mountains bring cool nights.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://api.winesofargentina.org/uploads/web/regiones/cuyo/la-rioja/pdf/PROVINCE-LA-RIOJA-ENG.pdf",
+     "title": "La Rioja (INV figures, end of 2024)",
+     "publisher": "Wines of Argentina",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://blog.winesofargentina.com/?p=15342",
+     "title": "The valleys of La Rioja",
+     "publisher": "Wines of Argentina",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://blog.winesofargentina.com/?p=20980",
+     "title": "La Rioja and the Famatina Valley",
+     "publisher": "Wines of Argentina",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ]
+  }
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“La Rioja Argentina” on the label",
+     "rule": "A place name may be used only if it is registered, for example as an I.G. (geographical indication), and the winery has been given the right to use it for that wine."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 85% of the wine must be that grape. Two or three grapes may be named in order of their share if together they reach 85%; any below 10% needs its percentage."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "At least 85% of the wine must be from that harvest."
+    },
+    {
+     "term": "“Gran Reserva”",
+     "rule": "For a red, at least 18 months of ageing once the wine is stable, and at least 140 kg of listed grapes for every 100 litres of wine."
+    }
+   ],
+   "note": "The law sets no yield or ageing time for this area alone."
+  },
+  "sources": [
+   {
+    "url": "https://www.argentina.gob.ar/inv/consultas-inv/etiquetado-de-productos-vitivinicolas",
+    "title": "Etiquetado de productos vitivinícolas: Resolución 37/2025, Anexo D (in Spanish)",
+    "publisher": "Instituto Nacional de Vitivinicultura (INV), Argentina",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }

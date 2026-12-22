@@ -64,9 +64,8 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "boundary (INV resolutions describe limits in text)",
-   "permitted varieties per IG (INV list of varieties suitable for IG/DOC wines, RESOL-2026-3-APN-INV#MEC)",
-   "all content groups"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -104,5 +103,103 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Wine has been made in San Juan since the 17th century. For a long time the province was known for light, scented wines for every day. In the 1990s growers planted a new, high valley, Pedernal. Since then many wineries have changed to fresher wines, and old vineyards in Calingasta have been saved.",
+  "key_dates": [
+   {
+    "year": 2002,
+    "event": "Argentina protects the name San Juan"
+   },
+   {
+    "year": 2007,
+    "event": "The Pedernal Valley gets its own protected name"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://blog.winesofargentina.com/?p=13664",
+    "title": "The wines of San Juan: the road to freshness (in Spanish)",
+    "publisher": "Wines of Argentina",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.argentina.gob.ar/sites/default/files/2022/04/i.g._y_d.o.c._de_la_republica_argentina.pdf",
+    "title": "Indicaciones Geográficas y Denominaciones de Origen (in Spanish)",
+    "publisher": "Instituto Nacional de Vitivinicultura (INV), Argentina",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "Summary, in our own words, of the INV vineyard report and two texts by Wines of Argentina.\n\nSan Juan has 39,684 hectares of vines, 20% of the country. Only Mendoza has more. Part of them are table grapes and raisins; 27,924 hectares are for wine.\n\nMountains cover more than 80% of the province. The vines grow in valleys from 550 m up to 2,000 m. The climate is dry, warm and very sunny, with about 150 mm of rain a year. The Tulum Valley, at about 600 m, is hot, with deep sand and clay. Pedernal, at 1,200 to 1,400 m, is cool and has soils with limestone. Calingasta is high, cool and windy.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://argentina.gob.ar/sites/default/files/2018/10/anuario_superficie_2024.pdf",
+     "title": "Informe anual de superficie 2024 (in Spanish)",
+     "publisher": "Instituto Nacional de Vitivinicultura (INV), Argentina",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://api.winesofargentina.org/uploads/web/regiones/cuyo/san-juan/pdf/PROVINCE-SAN-JUAN-ENG.pdf",
+     "title": "San Juan (INV figures, end of 2024)",
+     "publisher": "Wines of Argentina",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://blog.winesofargentina.com/?p=13664",
+     "title": "The wines of San Juan: the road to freshness (in Spanish)",
+     "publisher": "Wines of Argentina",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://blog.winesofargentina.com/news/terroir-de-contrastes-valle-de-uco-y-pedernal-vs-este-de-mendoza-y-valle-de-tulum/",
+     "title": "Terroir of contrasts: Uco Valley and Pedernal vs. East of Mendoza and Tulum Valley",
+     "publisher": "Wines of Argentina",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ]
+  }
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“San Juan” on the label",
+     "rule": "A place name may be used only if it is registered, for example as an I.G. (geographical indication), and the winery has been given the right to use it for that wine."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 85% of the wine must be that grape. Two or three grapes may be named in order of their share if together they reach 85%; any below 10% needs its percentage."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "At least 85% of the wine must be from that harvest."
+    },
+    {
+     "term": "“Gran Reserva”",
+     "rule": "For a red, at least 18 months of ageing once the wine is stable, and at least 140 kg of listed grapes for every 100 litres of wine."
+    }
+   ],
+   "note": "The law sets no yield or ageing time for this area alone."
+  },
+  "sources": [
+   {
+    "url": "https://www.argentina.gob.ar/inv/consultas-inv/etiquetado-de-productos-vitivinicolas",
+    "title": "Etiquetado de productos vitivinícolas: Resolución 37/2025, Anexo D (in Spanish)",
+    "publisher": "Instituto Nacional de Vitivinicultura (INV), Argentina",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }

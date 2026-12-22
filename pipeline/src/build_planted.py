@@ -240,6 +240,11 @@ US9_PLANTED = {
     'cayuga-white': [['us-finger-lakes', None, 'Finger Lakes, its principal AVA (no current area in the checked sources; New York Wine & Grape Foundation)']],
     'traminette': [['us-finger-lakes', None, 'Finger Lakes, its principal AVA (no current area in the checked sources; New York Wine & Grape Foundation)']],
 }
+AMER16_PLANTED = {
+    'criolla-grande-sanjuanina': [['ar-mendoza', None, 'Mendoza (11,322 ha; INV 2024)'], ['ar-san-juan', None, 'San Juan (345 ha; INV 2024)']],
+    'pedro-gimenez': [['ar-mendoza', None, 'Mendoza (6,417 ha; INV 2024)'], ['ar-san-juan', None, 'San Juan (1,925 ha; INV 2024)']],
+    'moscatel-rosado': [['ar-mendoza', None, 'Mendoza (4,253 ha; INV 2024)'], ['ar-san-juan', None, 'San Juan (37 ha; INV 2024)']],
+}
 FRIT15_PLANTED = {
     'negro-amaro': [
         ['it-salice-salentino', None, 'Salice Salentino, at least 75% of the red (rule book)'],
@@ -396,7 +401,7 @@ SOUTH10_PLANTED = {
     'listan-prieto': [['cl-valle-del-maule', None, 'Valle del Maule (5,991 ha; Wines of Chile)'], ['cl-valle-del-itata', None, 'Valle del Itata (3,877 ha; Wines of Chile)']],
     'pinotage': [['za-swartland', None, 'Swartland (no current area in the checked sources; Wines of South Africa)']],
 }
-for gid, rows in [*FRIT15_PLANTED.items(), *ASIA14_PLANTED.items(), *ENCA13_PLANTED.items(), *EAST12_PLANTED.items(), *SOUTH10_PLANTED.items(), *ES_PLANTED.items(), *IT_PLANTED.items(), *FR_PLANTED.items(), *DE_AT_PLANTED.items(), *PT_GR_PLANTED.items(), *US9_PLANTED.items()]:
+for gid, rows in [*AMER16_PLANTED.items(), *FRIT15_PLANTED.items(), *ASIA14_PLANTED.items(), *ENCA13_PLANTED.items(), *EAST12_PLANTED.items(), *SOUTH10_PLANTED.items(), *ES_PLANTED.items(), *IT_PLANTED.items(), *FR_PLANTED.items(), *DE_AT_PLANTED.items(), *PT_GR_PLANTED.items(), *US9_PLANTED.items()]:
     existing = {x[0] for x in out.setdefault(gid, [])}
     for row in rows:
         if row[0] not in existing:

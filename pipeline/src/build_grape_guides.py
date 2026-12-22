@@ -1936,6 +1936,49 @@ G.update({
 },
 })
 
+INS16 = S5('https://argentina.gob.ar/sites/default/files/2018/10/anuario_superficie_2024.pdf', 'Informe anual de superficie 2024 (in Spanish)', 'Instituto Nacional de Vitivinicultura (INV), Argentina')
+IVP16 = S5('https://www.argentina.gob.ar/sites/default/files/informe_variedad_pedro_gimenez_.pdf', 'Pedro Giménez: grape report (in Spanish)', 'Instituto Nacional de Vitivinicultura (INV), Argentina')
+IVM16 = S5('https://www.argentina.gob.ar/sites/default/files/moscatel_rosado.pdf', 'Moscatel Rosado: grape report (in Spanish)', 'Instituto Nacional de Vitivinicultura (INV), Argentina')
+PAR16 = S5('https://www.argentina.gob.ar/sites/default/files/identity_and_parentage_of_some_south_american_grapevine_cultivars_present_in_argentina.pdf', 'Identity and parentage of some South American grapevine cultivars present in Argentina', 'Aliquó and others, 2017 (copy on the site of the Argentine government)', 'scholarly')
+MAR16 = S5('https://dutchwineapprentice.com/review/pedro-ximenez-2021-martino-wines/', 'Martino Wines, white from the Uco Valley 2021', 'Dutch Wine Apprentice', 'secondary')
+NKD16 = S5('https://us.nakedwines.com/wines/mauricio-lorca-moscatel-rosado-2020', 'Mauricio Lorca Moscatel Rosado 2020', 'Naked Wines', 'secondary')
+JAM16 = S5('https://jamaicaobserver.com/food/criolla-argentinas-historical-native-variety', 'Criolla: Argentina’s historical native variety', 'Jamaica Observer', 'secondary')
+WKT16 = lambda w: S5(f'https://en.wiktionary.org/wiki/{w}', f'“{w}”, pronunciation', 'Wiktionary (CC BY-SA 4.0)', 'reliable')
+G.update({
+'criolla-grande-sanjuanina': {
+    'grown_in': 'Argentina, almost all of it in Mendoza (11,322 of 11,695 ha)',
+    'say': {'text': 'Criolla Grande', 'ipa': '/ˈkɾjoʝa ˈɡɾande/', 'easy': 'kree-OH-yah GRAHN-day', 'src': [WKT16('criolla'), WKT16('grande')]},
+    'taste': {'na': 'the checked sources describe blends, but not the taste of this grape alone.', 'src': [JAM16, VAR10]},
+    'serving': {'na': 'no checked source gives a serving temperature for Criolla Grande.', 'src': [JAM16, VAR10]},
+    'food': {'na': 'no checked source names dishes for Criolla Grande.', 'src': [JAM16, VAR10]},
+    'history': {'text': 'It was born in Argentina. Its parents came with the Spanish: Listán Prieto, which Argentina calls Criolla Chica, and Muscat of Alexandria. For a long time it was a main grape for everyday wine. Now it is shrinking: from 2015 to 2024 it lost 4,140 hectares, more than any other wine grape in Mendoza.', 'src': [PAR16, VIVC9(3241, 'Criolla Grande Sanjuanina'), INS16]},
+    'about': {'text': 'The big bunches have pink grapes, so it can give white, rosé or light red wine. It often grows side by side with Cereza, and the two are mixed. The catalogue VIVC lists the skin as dark; the Argentine wine institute lists it as pink.', 'src': [JAM16, INS16, VIVC9(3241, 'Criolla Grande Sanjuanina')]},
+    'try': [{'id': 'ar-mendoza', 'why': 'Home of almost all of it', 'src': [INS16]}, {'id': 'ar-san-juan', 'why': 'A smaller share, 345 hectares', 'src': [INS16]}],
+},
+'pedro-gimenez': {
+    'grown_in': 'Argentina: Mendoza (6,417 ha) and San Juan (1,925 ha)',
+    'say': {'text': 'Giménez', 'ipa': '/xiˈmenes/', 'easy': 'hee-MEH-ness', 'src': [WKT16('Gim%C3%A9nez')]},
+    'taste': {'text': 'White flowers, citrus and green apple. Light and fresh, with a slightly bitter touch.', 'src': [MAR16]},
+    'serving': {'na': 'no checked source gives a serving temperature for a wine from this grape alone.', 'src': [MAR16, IVP16]},
+    'food': {'text': 'Light fish dishes and vegetables, or on its own before a meal.', 'src': [MAR16]},
+    'food_tags': ['seafood', 'veg'],
+    'history': {'text': 'People long mixed it up with Pedro Ximénez, the sherry grape of Spain. DNA tests showed that the two are different grapes. This one was born in South America from Muscat of Alexandria and Criolla Chica.', 'src': [IVP16, VIVC9(24977, 'Pedro Giménez')]},
+    'about': {'text': 'It is the most planted white wine grape in Argentina, with 8,413 hectares. It gives big crops and mostly goes into simple white wine. Some labels still write “Pedro Ximénez”. The planted area is getting smaller.', 'src': [IVP16, INS16, MAR16]},
+    'try': [{'id': 'ar-mendoza', 'why': 'Three quarters of it grows here', 'src': [INS16]}, {'id': 'ar-san-juan', 'why': 'The most planted white grape of the province', 'src': [INS16]}],
+},
+'moscatel-rosado': {
+    'also_called': 'Moscatel Rosada; Moscatel Rosada de Talca (Chile); Rosada del Perú (Peru)',
+    'grown_in': 'Argentina, almost all of it in Mendoza (4,253 of 4,357 ha)',
+    'say': {'text': 'Rosada', 'ipa': '/roˈsada/', 'easy': 'roh-SAH-dah', 'src': [WKT16('rosada')]},
+    'taste': {'text': 'A strong, flowery Muscat scent. One white wine from Mendoza tastes of peach and pear and is light and refreshing.', 'src': [IVM16, NKD16]},
+    'serving': {'na': 'no checked source gives a serving temperature for Moscatel Rosado.', 'src': [IVM16, NKD16]},
+    'food': {'text': 'Sweet things with nuts: an almond, ricotta and lemon tart, or a hazelnut macaroon.', 'src': [NKD16]},
+    'history': {'text': 'An old grape of South America. One parent is Muscat of Alexandria; the other is not known. In Chile it is one of the grapes allowed for pisco, a strong drink made from wine.', 'src': [PAR16, VIVC9(8040, 'Moscatel Rosado')]},
+    'about': {'text': 'The big, tight bunches have pink grapes with a hard skin. People eat them fresh, but most go into simple wine. The vine cannot set fruit alone: it needs other vines nearby. In Mendoza it often grows mixed with Criolla Grande, Cereza and Pedro Giménez.', 'src': [IVM16]},
+    'try': [{'id': 'ar-mendoza', 'why': 'Home of almost all of it', 'src': [INS16]}],
+},
+})
+
 if __name__ == '__main__':
     PRICE_KEY = re.compile(r'price|cost|budget|prix|preis|precio|prezzo', re.I)
     PRICE_VAL = re.compile(r'\b(?:prices?|priced|pricing|per\s+bottle)\b|[€£]\s*\d|\d\s*[€£]|\$\s*\d|\b(?:EUR|USD|GBP)\s*\d|\d\s*(?:EUR|USD|GBP)\b', re.I)

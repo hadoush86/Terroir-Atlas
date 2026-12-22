@@ -47,9 +47,8 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "boundary (INV resolutions describe limits in text)",
-   "permitted varieties per IG (INV list of varieties suitable for IG/DOC wines, RESOL-2026-3-APN-INV#MEC)",
-   "all content groups"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "gaps": {
@@ -87,5 +86,108 @@
    }
   ],
   "boundary_note": "Point at the GeoNames feature the area is named after (Patagonia, RGN); position approximate, no defined boundary in the data."
+ },
+ "history": {
+  "text": "Italian engineer Cesare Cipolletti planned canals for the Río Negro valley in the early 1900s. With water, the dry valley could grow fruit and wine grapes. Humberto Canale started there in 1909. Neuquén followed much later, around San Patricio del Chañar, on land watered by a new canal 20 km long. In Chubut, further south, Bernardo Weinert was the pioneer.",
+  "key_dates": [
+   {
+    "year": 1909,
+    "event": "Humberto Canale starts in Río Negro"
+   },
+   {
+    "year": 1998,
+    "event": "Bernardo Weinert starts in Chubut"
+   },
+   {
+    "year": 1999,
+    "event": "Julio Viola starts in Neuquén"
+   },
+   {
+    "year": 2002,
+    "event": "Argentina protects the name Patagonia"
+   },
+   {
+    "year": 2009,
+    "event": "“Patagonia Argentina” is accepted as the same name"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://eeeuu.cancilleria.gob.ar/userfiles/treasure_hunting_for_wines_in_patagonia_0.pdf",
+    "title": "Treasure hunting for wines in Patagonia (slides)",
+    "publisher": "Embassy of Argentina in the United States",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.argentina.gob.ar/sites/default/files/2022/04/i.g._y_d.o.c._de_la_republica_argentina.pdf",
+    "title": "Indicaciones Geográficas y Denominaciones de Origen (in Spanish)",
+    "publisher": "Instituto Nacional de Vitivinicultura (INV), Argentina",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "Summary, in our own words, of the INV list of protected names, the INV vineyard report and a presentation on the site of the Argentine embassy in the United States.\n\nThe area covers several provinces. Neuquén has 1,499 hectares of vines, Río Negro 1,287, La Pampa 322 and Chubut 117.\n\nThe vineyards lie low for Argentina: about 30 to 400 m above the sea. The air is dry, with only 150 to 200 mm of rain a year, so the vines need river water. Summers are hot in the north of the area and winters are cold. Nights are much cooler than days. The soils are mostly river soils of sand, clay and loam.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.argentina.gob.ar/sites/default/files/2022/04/i.g._y_d.o.c._de_la_republica_argentina.pdf",
+     "title": "Indicaciones Geográficas y Denominaciones de Origen (in Spanish)",
+     "publisher": "Instituto Nacional de Vitivinicultura (INV), Argentina",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://argentina.gob.ar/sites/default/files/2018/10/anuario_superficie_2024.pdf",
+     "title": "Informe anual de superficie 2024 (in Spanish)",
+     "publisher": "Instituto Nacional de Vitivinicultura (INV), Argentina",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://eeeuu.cancilleria.gob.ar/userfiles/treasure_hunting_for_wines_in_patagonia_0.pdf",
+     "title": "Treasure hunting for wines in Patagonia (slides)",
+     "publisher": "Embassy of Argentina in the United States",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ]
+  }
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“Patagonia” on the label",
+     "rule": "A place name may be used only if it is registered, for example as an I.G. (geographical indication), and the winery has been given the right to use it for that wine."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 85% of the wine must be that grape. Two or three grapes may be named in order of their share if together they reach 85%; any below 10% needs its percentage."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "At least 85% of the wine must be from that harvest."
+    },
+    {
+     "term": "“Gran Reserva”",
+     "rule": "For a red, at least 18 months of ageing once the wine is stable, and at least 140 kg of listed grapes for every 100 litres of wine."
+    }
+   ],
+   "note": "The law sets no yield or ageing time for this area alone."
+  },
+  "sources": [
+   {
+    "url": "https://www.argentina.gob.ar/inv/consultas-inv/etiquetado-de-productos-vitivinicolas",
+    "title": "Etiquetado de productos vitivinícolas: Resolución 37/2025, Anexo D (in Spanish)",
+    "publisher": "Instituto Nacional de Vitivinicultura (INV), Argentina",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }
