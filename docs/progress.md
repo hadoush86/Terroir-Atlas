@@ -8,6 +8,16 @@ longer works). Extra terrain tiles are served from the second site https://hadou
 sessions and are kept as they were written, so where they disagree, the newer section wins.
 
 
+## Tier 2-4: Switzerland to Luxembourg (22 Dec, ta-v10-100)
+
+- Eight regions, no grapes, done in three chunks with a gate run and commit each: Valais, Lavaux, Luxembourg Moselle; Goriška Brda (Slovenia), Moravia (Czechia), Small Carpathians (Slovakia); Commandaria (Cyprus), Thracian Lowlands (Bulgaria).
+- `pipeline/src/t2_central.py` holds history, land, rules, law and search names. Run it before `build_curated.py`.
+- The owner named Valais and Lavaux. The one region per other country was the builder's choice.
+- Gaps shown as such: the sound of Lavaux, Brda, Malokarpatská, Commandaria and Trakiyska nizina; keeping times for the Small Carpathians; decanting for Lavaux and Commandaria; the founding year for Brda, Moravia, the Small Carpathians and Luxembourg; planted shares for the Small Carpathians.
+- The Czech and Slovak official documents have no land text, so land comes from tourism bodies and the page names them.
+- Some serving advice comes from single producers, importers or trade magazines, and is named as such. The rest is a labelled general guide.
+- Next: T2-5 (Bairrada, Lisboa, Alicante, Calatayud, Kremstal, Südsteiermark, Mittelrhein, Hessische Bergstraße, Aloxe-Corton).
+
 ## Tier 2-3: Australia, New Zealand, South Africa (22 Dec, ta-v10-99)
 
 - Nine regions, no grapes: McLaren Vale, Yarra Valley, Clare Valley, Coonawarra, Tasmania, Hawke’s Bay, Martinborough, Paarl, Constantia.

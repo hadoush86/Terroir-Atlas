@@ -103,6 +103,8 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['22 December 2026', '10.100', ['Complete pages for eight more regions: Valais and Lavaux in Switzerland, Goriška Brda in Slovenia, Commandaria in Cyprus, Moravia in Czechia, the Small Carpathians in Slovakia, the Thracian Lowlands in Bulgaria and the Luxembourg Moselle.',
+    'You can search for Wallis, Mikulov, Znojmo or Thracian Valley and find the right page.']],
   ['22 December 2026', '10.99', ['Complete pages for nine more regions: McLaren Vale, Yarra Valley, Clare Valley, Coonawarra and Tasmania in Australia; Hawke’s Bay and Martinborough in New Zealand; Paarl and Constantia in South Africa.',
     'You can search for places such as Watervale or Gimblett Gravels and find the region they belong to.']],
   ['22 December 2026', '10.98', ['Grape guides for Pinot Blanc, Müller-Thurgau, Blauer Portugieser, Trebbiano, Muscat Ottonel, Petit Verdot, Grenache Blanc, Marsanne and Roussanne.',
