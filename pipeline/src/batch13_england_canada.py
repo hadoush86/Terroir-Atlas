@@ -34,6 +34,22 @@ NS_T = S('https://winesofnovascotia.ca/discover-nova-scotia-wine/tidal-bay/', 'T
 NS_W = S('https://winesofnovascotia.ca/wineries/', 'Explore Nova Scotia wineries', 'Wine Growers Nova Scotia')
 D_NS = S('https://www.decanter.com/premium/regional-profile-nova-scotia-wines-426262/', 'Regional profile: Nova Scotia', 'Decanter', 'secondary')
 
+V_LE = S('https://vqaontario.ca/ontario-appellations/lake-erie-north-shore/', 'Lake Erie North Shore', VQA)
+V_SI = S('https://vqaontario.ca/ontario-appellations/lake-erie-north-shore/south-islands/', 'South Islands', VQA)
+GVM = S('https://thegrapevinemagazine.net/lake-erie-northshore/', 'Lake Erie Northshore', 'The Grapevine Magazine', 'secondary')
+WGBC = 'Wine Growers British Columbia'
+BC_F = S('https://winebc.com/discover-bc-wine-country/fraser-valley/', 'Fraser Valley', WGBC)
+BC_V = S('https://winebc.com/discover-bc-wine-country/vancouver-island/', 'Vancouver Island', WGBC)
+BC_R = S('https://free.bcpublications.ca/civix/document/id/complete/statreg/168_2018', 'Wines of Marked Quality Regulation, B.C. Reg. 168/2018 (current to 15 December 2026)', 'Government of British Columbia')
+BC_CH = S('https://www2.gov.bc.ca/gov/content/export-catalogue/bc-agrifood-seafood-export-catalogue/alcoholic-beverage-companies/chaberton-estate-winery', 'Chaberton Estate Winery', 'Government of British Columbia, export catalogue')
+MWP_CH = S('https://mywinepal.com/2026/08/06/a-visit-to-chaberton-estate-winery-tasting-their-wines/', 'A visit to Chaberton Estate Winery', 'MyWinePal', 'secondary')
+SCH = S('https://johnschreiner.blogspot.com/2025/05/cowichan-valley-wine-tasting.html', 'Cowichan Valley wine tasting', 'John Schreiner on wine', 'secondary')
+ANO = S('https://wineanorak.com/?p=8591', 'Canada’s exciting western edge: the Wine Islands', 'wineanorak.com', 'secondary')
+
+BC = {'ageing': [RULE('Grapes', 'All from British Columbia, and at least 85% from the area named on the label'), RULE('One grape on the label', 'At least 85% of that grape'), RULE('Vintage year', 'At least 85% from the year on the label'), RULE('Check', 'Trained tasters try each wine blind')],
+      'note': 'These are the BC VQA rules of the province. They are the same for every area. The share of local grapes was changed to 85% in 2025.'}
+BC_GRAPES = 'The rules of British Columbia set no grape list for this area alone.'
+
 ONTARIO = {'ageing': [RULE('Grapes', 'All from Ontario, and at least 85% from the area named on the label'), RULE('Vintage year', 'At least 85% from the year on the label'), RULE('Check', 'Every wine is tested in a laboratory and by a tasting panel')],
            'note': 'These are the VQA rules of Ontario, which have the force of law. They are the same for every area of the province, and every permitted grape may be grown in every area.'}
 ON_GRAPES = 'Ontario’s rules allow every permitted grape in every area, so there is no list for this area alone.'
@@ -120,9 +136,38 @@ A = {
         'producers': (['Blomidon Estate', 'Domaine de Grand Pré', 'Lightfoot & Wolfville', 'Mercator', 'Planters Ridge'], NS_W, 'Wineries that the growers’ association lists under Annapolis Valley, in alphabetical order. This is not a ranking.'),
         'search': ['Annapolis Valley', 'Nova Scotia', 'Tidal Bay'],
     },
+    'ca-fraser-valley': {
+        'history': ('Claude and Inge Violet sold their winery in France and began again near Vancouver. They found that south Langley had the right climate for early grapes. Vines of Bacchus were planted there in 1984, and the winery, now called Chaberton, opened in 1991. It is one of the oldest and largest in the valley. The Violets sold it in 2005.',
+                    [(1984, 'Bacchus vines are planted at Chaberton'), (1991, 'The Chaberton winery is set up in Langley')], [BC_CH, MWP_CH]),
+        'body': 'BC Wine Authority',
+        'land': ('The Fraser Valley lies beside Vancouver, between the Coast Mountains and the Cascade Mountains. The Fraser River runs through it.\n\nThe Pacific Ocean is close, so the climate is mild and wetter than in the inland valleys of British Columbia. Days and nights differ little in temperature.\n\nThe soils are silty and rich, and they hold water. Early grapes such as Bacchus and Siegerrebe do well.', [BC_F]),
+        'styles': {'rules': BC, 'sources': [BC_R]}, 'grapes_why': BC_GRAPES,
+        'producers': (['Backyard Vineyards', 'Cannon Estate Winery', 'Chaberton Estate Winery', 'Glass House Estate Winery', 'Lulu Island Winery', 'Singletree Winery', 'Whispering Horse Winery'], BC_F, 'A selection, not a ranking; each one is named in the source shown under it.'),
+        'search': ['Fraser Valley', 'Langley'],
+    },
+    'ca-lake-erie-north-shore': {
+        'history': ('This is where the wine trade of Canada began. In 1866, a group of men from Kentucky planted vines on Pelee Island and built Vin Villa, the first commercial winery of the country. Later, most growers changed to tobacco and tomatoes. Wine came back in 1980, when the Colio winery was set up on the shore and Pelee Island was planted again. The islands got a name of their own, South Islands, in 2015.',
+                    [(1866, 'Vin Villa, Canada’s first commercial winery, opens on Pelee Island'), (1980, 'Colio is founded, and Pelee Island is planted again'), (2015, 'South Islands becomes a named part of the area')], [V_SI, LCBO, GVM]),
+        'body': VQA,
+        'land': ('The area follows the shore of Lake Erie, in the far south-west of Ontario. Water lies on almost every side.\n\nLake Erie is shallow and warms up quickly. The area gets more warmth than any other wine area of Ontario. Picking often starts at the end of August.\n\nThe land is gentle, at 172 to 196 metres. The soils near the shore are sandy loam and gravel over limestone, and water drains away well.\n\nPelee Island and eight smaller islands belong to the area too.', [V_LE, V_SI]),
+        'styles': {'rules': ONTARIO, 'sources': [V_STD, V_LAB]}, 'grapes_why': ON_GRAPES,
+        'producers': (['Colio Estate Wines', 'Hounds of Erie Winery', 'Pelee Island Winery'], GVM, 'A selection, not a ranking; each one is named in the source shown under it.'),
+        'search': ['Lake Erie North Shore', 'VQA Lake Erie North Shore', 'South Islands'],
+    },
+    'ca-vancouver-island': {
+        'history': ('Settlers from Europe tried to grow grapes on the island in the 1800s. The modern story began with the Duncan Project, a trial paid for by the province. In 1983, 31 kinds of vine were planted on the farm of Dennis Zanatta, south of Duncan. Pinot Gris, Auxerrois and Ortega did well. In 1992 the Zanatta family opened the first new commercial winery on the island in 65 years.',
+                    [(1983, 'The Duncan Project plants 31 kinds of vine'), (1992, 'Vigneti Zanatta opens'), (2020, 'Cowichan Valley becomes a named part of the island')], [BC_V, SCH, BC_F, BC_R]),
+        'body': 'BC Wine Authority',
+        'land': ('Most vineyards are in the south-east of the island. High mountains in the middle keep off the rain from the west.\n\nWinters are wet, and summers are warm and dry. The wine growers call it the only maritime Mediterranean climate in Canada.\n\nGlaciers, volcanoes and the sea left many kinds of soil, and most drain well. The best-known part is the Cowichan Valley, near Duncan. Its name means “the warm land”.', [BC_V, ANO]),
+        'styles': {'rules': BC, 'sources': [BC_R]}, 'grapes_why': BC_GRAPES,
+        'producers': (['40 Knots Winery', 'Beaufort Vineyard & Estate Winery', 'Blue Grouse Estate Winery', 'Church & State Wines', 'Unsworth Vineyards'], BC_V, 'A selection, not a ranking; each one is named in the source shown under it.'),
+        'search': ['Vancouver Island', 'Cowichan Valley', 'Wine Islands'],
+    },
 }
+# areas that had a page but no place on the map: a village inside the area
+PLACE = {'ca-lake-erie-north-shore': (5971462, 'Harrow', (-82.91654, 42.03339), 0.1)}
 RENAME = [('l-acadie-blanc', "L'Acadie blanc", 'L’Acadie Blanc'), ('marechal-foch', 'Marechal Foch', 'Maréchal Foch'), ('bacchus-weiss', 'Bacchus Weiss', 'Bacchus')]
-KNOWN_AS = {'marechal-foch': ['Foch', 'Maréchal Foch', 'Marechal Foch'], 'baco-noir': ['Baco'], 'l-acadie-blanc': ['L’Acadie', "L'Acadie Blanc", 'Acadie Blanc'], 'bacchus-weiss': ['Bacchus Weiss', 'English Bacchus']}
+KNOWN_AS = {'marquette': ['Marquette'], 'solaris': ['Solaris'], 'marechal-foch': ['Foch', 'Maréchal Foch', 'Marechal Foch'], 'baco-noir': ['Baco'], 'l-acadie-blanc': ['L’Acadie', "L'Acadie Blanc", 'Acadie Blanc'], 'bacchus-weiss': ['Bacchus Weiss', 'English Bacchus']}
 
 
 def save(p, d, indent=None):
@@ -168,6 +213,23 @@ def new_area(rid, x):
     s = load('data/web/search.json')
     put(s, {'k': 'region', 'id': rid, 't': x['name'], 's': f"{x['level']} · {({'GB': 'United Kingdom', 'CA': 'Canada'})[x['country']]}", 'n': [norm(x['name'])]})
     save('data/web/search.json', s)
+
+
+def place(rid, gid, name, xy, h):
+    (lon, lat), box = xy, [round(xy[0] - h, 5), round(xy[1] - h, 5), round(xy[0] + h, 5), round(xy[1] + h, 5)]
+    d = load(f'data/regions/{rid}.json')
+    d['location'] = {'boundary_file': None, 'boundary_source_tier': 'approx', 'approx': True, 'resolution': 'approx', 'centroid': [lon, lat], 'bbox': box,
+                     'sources': [S(f'https://www.geonames.org/{gid}', name, 'GeoNames (CC BY 4.0)', 'secondary')],
+                     'boundary_note': f'Point at {name}, a village inside the area (GeoNames); position approximate, no outline in the data.'}
+    save(f'data/regions/{rid}.json', d, 1)
+    regs = load('data/web/regions.json')
+    r = next(r for r in regs if r['id'] == rid)
+    r.update(xy=[lon, lat], bbox=box, bsrc='approx')
+    save('data/web/regions.json', regs)
+    lab = load('data/web/borders/labels.json')
+    lab['features'] = [f for f in lab['features'] if f['properties']['id'] != rid] + [{'type': 'Feature', 'properties': {'id': rid, 'n': r['local'], 'c': r['c'], 'l': r['lvl'], 'd': 0, 'rk': r['rk'], 'z': 9.0, 'o': 0},
+                                                                                         'geometry': {'type': 'Point', 'coordinates': [lon, lat]}}]
+    save('data/web/borders/labels.json', lab)
 
 
 def area(rid, x):
@@ -251,6 +313,8 @@ def names():
 if __name__ == '__main__':
     for rid, x in NEW.items():
         new_area(rid, x)
+    for rid, x in PLACE.items():
+        place(rid, *x)
     for rid, x in A.items():
         area(rid, x)
     plain_names()

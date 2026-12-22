@@ -2135,6 +2135,53 @@ C['ca-annapolis-valley'] = {
     'producers': PROD11('the Annapolis Valley'),
 }
 
+from batch13_england_canada import V_LE, V_SI, BC_F, BC_V, BC_R, MWP_CH, ANO
+EDI13 = S5('https://ediblevancouverisland.ediblecommunities.com/food-thought/corks-bait', 'Corks & bait', 'Edible Vancouver Island', 'secondary')
+BC_LEVELS13 = 'Every wine with this name carries the words BC VQA. Trained tasters must pass it first.'
+
+C['ca-fraser-valley'] = {
+    'checked': '2026-12-22',
+    'wine': 'Fraser Valley', 'colour': 'Mostly white, some light red and sparkling', 'grape': 'Bacchus, Siegerrebe, Pinot noir',
+    'say': [{'text': 'Fraser', 'ipa': '/ˈfɹeɪzə(ɹ)/ (English)', 'easy': 'FRAY-zur', 'src': [WIKT5('Fraser')]}],
+    'taste': {'text': 'Fresh and delicate. One taster found peach and orange in a local Bacchus, and honey and ripe peach in a Siegerrebe.', 'src': [BC_F, MWP_CH]},
+    'style': {'text': 'Crisp white wines and light reds from a cool, mild climate. Some sparkling and fortified wines too.', 'src': [BC_F]},
+    'grapes': {'text': 'Early grapes such as Bacchus and Siegerrebe, with Pinot Noir and Pinot Gris.', 'src': [BC_F]},
+    'levels': {'text': BC_LEVELS13, 'src': [BC_R]},
+    'area': {'text': 'A green farming valley next to the city of Vancouver, in western Canada.', 'src': [BC_F]},
+    'temp': NA('Not available: no checked source gives a temperature for Fraser Valley wine.'), 'glass': NA('Not available: no checked source gives a glass for Fraser Valley wine.'), 'decant': NO_DEC9('the Fraser Valley'), 'age': NO_AGE9('the Fraser Valley'),
+    'food': NA('Not available: no checked source gives food for wines from the Fraser Valley as a group.'),
+    'try': [{'id': 'ca-vancouver-island', 'why': 'Also cool and close to the Pacific Ocean'}, {'id': 'gb-kent', 'why': 'Another cool home of Bacchus'}],
+    'producers': PROD11('the Fraser Valley'),
+}
+C['ca-lake-erie-north-shore'] = {
+    'checked': '2026-12-22',
+    'wine': 'Lake Erie North Shore', 'colour': 'Red and white', 'grape': 'Riesling, Cabernet sauvignon, Cabernet franc',
+    'say': [{'text': 'Erie', 'ipa': '/ˈɪɹi/ (English)', 'easy': 'EER-ee', 'src': [WIKT5('Erie')]}],
+    'taste': {'text': 'Riesling and Pinot Gris: flowers, tropical fruit and a little spice. Reds: ripe fruit and a soft feel.', 'src': [V_LE]},
+    'style': {'text': 'Ripe, balanced wines from the warmest wine area of Ontario.', 'src': [V_LE]},
+    'grapes': {'text': 'Most common: Riesling, Cabernet Sauvignon, Cabernet Franc and Chardonnay.', 'src': [V_LE]},
+    'levels': {'text': ON_LEVELS13 + ' Wines from the islands may use the name South Islands.', 'src': [V_STD, V_SI]},
+    'area': {'text': 'The shore of Lake Erie in the far south of Canada, with Pelee Island.', 'src': [V_LE, V_SI]},
+    'temp': NA('Not available: no checked source gives one temperature for all the wines of this area.'), 'glass': NA('Not available: no checked source gives a glass for wine from Lake Erie North Shore.'), 'decant': NO_DEC9('Lake Erie North Shore'), 'age': NO_AGE9('Lake Erie North Shore'),
+    'food': {'text': 'Cabernet Franc: meat pies and cold meats. A soft red blend: burgers and grilled vegetables.', 'src': [LCBO]},
+    'try': [{'id': 'ca-niagara-peninsula', 'why': 'The same grapes, in a cooler place'}, {'id': 'ca-pelee-island', 'why': 'The island where the wine trade of Canada began'}],
+    'producers': PROD11('Lake Erie North Shore'),
+}
+C['ca-vancouver-island'] = {
+    'checked': '2026-12-22',
+    'wine': 'Vancouver Island', 'colour': 'White, light red, rosé and sparkling', 'grape': 'Pinot gris, Pinot noir, Maréchal Foch',
+    'say': [{'text': 'Vancouver', 'ipa': '/vænˈkuː.vɚ/ (English)', 'easy': 'van-KOO-vur', 'src': [WIKT5('Vancouver')]}],
+    'taste': {'text': 'Lively acidity and delicate scent. One local Pinot Gris shows pear, green apple, orange and fresh herbs.', 'src': [BC_V, EDI13]},
+    'style': {'text': 'Delicate red, white, rosé and sparkling wines from a cool island.', 'src': [BC_V]},
+    'grapes': {'text': 'The main grapes include Pinot Gris, Pinot Noir and Maréchal Foch. Ortega also did well in early trials.', 'src': [BC_V, BC_F]},
+    'levels': {'text': BC_LEVELS13 + ' Wines from the Cowichan Valley may use that name.', 'src': [BC_R]},
+    'area': {'text': 'A large island in the Pacific Ocean, off the west coast of Canada. Most vines grow in the south-east.', 'src': [BC_V]},
+    'temp': NA('Not available: no checked source gives one temperature for all the wines of the island.'), 'glass': NA('Not available: no checked source gives a glass for Vancouver Island wine.'), 'decant': NO_DEC9('Vancouver Island'), 'age': NO_AGE9('Vancouver Island'),
+    'food': {'text': 'Pinot Gris: crab, prawns and salmon. Sparkling wine: oysters. Chardonnay without oak: fish and chips.', 'src': [EDI13]},
+    'try': [{'id': 'ca-fraser-valley', 'why': 'Also cool and close to the Pacific Ocean'}, {'id': 'us-willamette-valley', 'why': 'Pinot Noir and Pinot Gris, further south on the same coast'}],
+    'producers': PROD11('Vancouver Island'),
+}
+
 FOOD_TAGS = {'meat': 'Red meat and grills', 'poultry': 'Poultry and veal', 'pork': 'Pork and charcuterie', 'seafood': 'Fish and seafood',
              'pasta': 'Pasta and pizza', 'veg': 'Salads and vegetables', 'cheese': 'Cheese'}
 

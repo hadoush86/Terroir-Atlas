@@ -1613,7 +1613,7 @@ G.update({
 },
 'frontenac': {
     'grown_in': 'The northern United States: Minnesota, Wisconsin and Iowa',
-    'say': {'text': 'Frontenac', 'na': 'Wiktionary and Wikipedia show no pronunciation for this name.', 'src': [WK13('Frontenac_(grape)', 'Frontenac (grape)'), S5('https://en.wiktionary.org/wiki/Frontenac', '“Frontenac”, entry', 'Wiktionary (CC BY-SA 4.0)', 'reliable')]},
+    'say': {'text': 'Frontenac', 'na': 'Wiktionary and Wikipedia show no pronunciation for this name.', 'src': [WK13('Frontenac_(grape)', 'Frontenac (grape)'), S5('https://en.wiktionary.org/wiki/Frontenac', 'Frontenac (dictionary entry)', 'Wiktionary (CC BY-SA 4.0)', 'reliable')]},
     'taste': {'text': 'Bold cherry, with hints of black currant, plum and cocoa. High acidity and little tannin.', 'src': [UMN_F13, UMN_X13]},
     'serving': {'na': 'no checked source gives a serving temperature for Frontenac.', 'src': [UMN_F13, MWP13]},
     'food': {'text': 'Spanish-style dishes: tapas, chorizo, dry-cured ham and Manchego cheese. Also roast pork with paprika and garlic.', 'src': [MWP13]},
@@ -1621,6 +1621,50 @@ G.update({
     'history': {'text': 'Bred at the University of Minnesota in 1978 and released in 1996. It set off the planting of vineyards in Minnesota, Wisconsin and Iowa.', 'src': [VIVC9(15904, 'Frontenac'), UMN_F13]},
     'about': {'text': 'It is made for hard winters and can live through about −37 °C. It makes red, rosé and sweet wines, and even ice wine. The grapes must hang long, so that their acidity falls.', 'src': [UMN_F13]},
     'try': [{'id': 'us-upper-mississippi-river-valley', 'why': 'This large area covers parts of the states where Frontenac took off', 'src': [UMN_F13]}],
+},
+})
+
+from batch13_england_canada import GVM, NS_T
+UMN_M13 = S5('https://mnhardy.umn.edu/marquette', 'Marquette grape cultivar', 'University of Minnesota, Grape Breeding and Enology')
+MO13 = S5('https://missouriwine.org/node/40331', 'Marquette', 'Missouri Wine and Grape Board')
+PLW13 = S5('https://www.parleylakewinery.com/wines/red/marquette', 'Marquette', 'Parley Lake Winery (Minnesota)', 'secondary')
+BIS13 = S5('https://bishopscellar.com/?p=1742', 'L’Acadie Blanc', 'Bishop’s Cellar (Halifax)', 'secondary')
+GPA13 = S5('https://bishopscellar.com/product/grand-pre-lacadie-blanc', 'Grand Pré L’Acadie Blanc', 'Bishop’s Cellar (Halifax)', 'secondary')
+COW13 = S5('https://www.circleofwinewriters.org/?p=52686', 'L’Acadie Blanc bubbling away nicely', 'Circle of Wine Writers', 'secondary')
+WIN13 = S5('https://www.greatbritishwine.com/wines/winbirri-solaris-2022/', 'Winbirri Solaris 2022', 'Great British Wine', 'secondary')
+G.update({
+'marquette': {
+    'grown_in': 'The northern United States; also a little in Ontario',
+    'say': {'text': 'Marquette', 'ipa': '/mɑːˈkɛt/ (English)', 'easy': 'mar-KET', 'src': [S5('https://en.wiktionary.org/wiki/Marquette', '“Marquette”, pronunciation', 'Wiktionary (CC BY-SA 4.0)', 'reliable')]},
+    'taste': {'text': 'Cherry, berries, black pepper and spice, sometimes earth and smoke. Dry and medium-bodied.', 'src': [UMN_M13, MO13]},
+    'serving': {'na': 'no checked source gives a serving temperature for Marquette.', 'src': [UMN_M13, MO13]},
+    'food': {'text': 'Lamb, roast duck, steak, goat’s cheese and walnuts.', 'src': [MO13, PLW13]},
+    'food_tags': ['red meat', 'poultry', 'cheese'],
+    'history': {'text': 'Bred at the University of Minnesota by Peter Hemstad and James Luby in 1989. It came out in 2006 and became one of the most popular grapes for cold places.', 'src': [VIVC9(22714, 'Marquette'), UMN_M13]},
+    'about': {'text': 'It can live through winter cold of about −29 to −34 °C, but the buds may suffer. The buds open early, so spring frost is a risk. The wine ages well in oak.', 'src': [UMN_M13]},
+    'try': [{'id': 'us-upper-mississippi-river-valley', 'why': 'This large area covers part of Minnesota, where Marquette was bred', 'src': [UMN_M13]}, {'id': 'ca-lake-erie-north-shore', 'why': 'Grown at the Hounds of Erie winery', 'src': [GVM]}],
+},
+'l-acadie-blanc': {
+    'grown_in': 'Nova Scotia; a little in Quebec and Ontario',
+    'say': {'text': 'L’Acadie', 'ipa': '/a.ka.di/ (French, for Acadie)', 'easy': 'la-ka-DEE', 'src': [S5('https://en.wiktionary.org/wiki/Acadie', '“Acadie”, pronunciation', 'Wiktionary (CC BY-SA 4.0)', 'reliable')]},
+    'taste': {'text': 'Apple, pear and citrus, with light flower scents. Fresh and clean.', 'src': [BIS13, GPA13, D_NS]},
+    'serving': {'na': 'no checked source gives a serving temperature for L’Acadie Blanc.', 'src': [BIS13, GPA13]},
+    'food': {'text': 'Fish, seafood and Italian starters. It is also good as an aperitif.', 'src': [GPA13]},
+    'food_tags': ['seafood'],
+    'history': {'text': 'Ollie Bradt bred it at Vineland, Ontario, in 1953. For years it only had a number, V 53261. Roger Dial, who set up Grand Pré in Nova Scotia, named it after the Acadians, early French settlers.', 'src': [VIVC9(17638, "L'Acadie Blanc"), D_NS]},
+    'about': {'text': 'The leading grape of Nova Scotia, with about 30% of the crop. It is a hybrid, made for cold and damp places. Its high acidity suits sparkling wine.', 'src': [D_NS, COW13]},
+    'try': [{'id': 'ca-annapolis-valley', 'why': 'The home of its best-known sparkling and white wines', 'src': [D_NS]}],
+},
+'solaris': {
+    'grown_in': 'Germany, England, Denmark, Sweden and other cool places',
+    'say': {'text': 'Solaris', 'na': 'Wiktionary and Wikipedia show no pronunciation for this grape name.', 'src': [WK13('Solaris_(grape)', 'Solaris (grape)'), S5('https://en.wiktionary.org/wiki/Solaris', 'Solaris (dictionary entry)', 'Wiktionary (CC BY-SA 4.0)', 'reliable')]},
+    'taste': {'text': 'Gooseberry, citrus and elderflower, with high acidity. English wines also show pear, honeysuckle and a hint of peach.', 'src': [WK13('Solaris_(grape)', 'Solaris (grape)'), S5('https://www.greatbritishwine.com/grapevariety/solaris', 'Solaris', 'Great British Wine', 'secondary')]},
+    'serving': {'na': 'no checked source gives a serving temperature for Solaris.', 'src': [WIN13, WK13('Solaris_(grape)', 'Solaris (grape)')]},
+    'food': {'text': 'Dry: fish, prawns and chicken. One reviewer liked it with sweet and salty chicken teriyaki.', 'src': [WK13('Solaris_(grape)', 'Solaris (grape)'), WIN13]},
+    'food_tags': ['seafood', 'poultry'],
+    'history': {'text': 'Norbert Becker bred it at Freiburg in Germany in 1975.', 'src': [VIVC9(20340, 'Solaris'), WK13('Solaris_(grape)', 'Solaris (grape)')]},
+    'about': {'text': 'It resists vine disease and frost, and it ripens early and with much sugar. That is why growers in cool northern countries like it. It makes dry and sweet wines.', 'src': [WK13('Solaris_(grape)', 'Solaris (grape)')]},
+    'try': [{'id': 'gb-sussex', 'why': 'One of the 26 grapes allowed for still wine', 'src': [SX_PC]}, {'id': 'de-baden', 'why': 'The region around Freiburg, where the grape was bred', 'src': [WK13('Solaris_(grape)', 'Solaris (grape)')]}],
 },
 })
 

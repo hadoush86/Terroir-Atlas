@@ -310,6 +310,7 @@ const EXPECTED_SEARCH = [
   ['Dealu Mare', 'region', 'ro-dealu-mare'], ['Cotnari', 'region', 'ro-cotnari'], ['Istria', 'region', 'hr-hrvatska-istra'], ['Feteasca Neagra', 'grape', 'feteasca-neagra'], ['Feteasca Alba', 'grape', 'feteasca-alba'], ['Malvazija', 'grape', 'malvasia-istriana'],
   ['Sussex', 'region', 'gb-sussex'], ['Kent', 'region', 'gb-kent'], ['Hampshire', 'region', 'gb-hampshire'], ['Bacchus', 'grape', 'bacchus-weiss'], ['Ortega', 'grape', 'ortega'], ['Siegerrebe', 'grape', 'siegerrebe'],
   ['Niagara Peninsula', 'region', 'ca-niagara-peninsula'], ['Prince Edward County', 'region', 'ca-prince-edward-county'], ['Annapolis Valley', 'region', 'ca-annapolis-valley'], ['Marechal Foch', 'grape', 'marechal-foch'], ['Baco Noir', 'grape', 'baco-noir'], ['Frontenac', 'grape', 'frontenac'],
+  ['Fraser Valley', 'region', 'ca-fraser-valley'], ['Lake Erie North Shore', 'region', 'ca-lake-erie-north-shore'], ['Vancouver Island', 'region', 'ca-vancouver-island'], ['Marquette', 'grape', 'marquette'], ["L'Acadie Blanc", 'grape', 'l-acadie-blanc'], ['Solaris', 'grape', 'solaris'],
   ['Sauvignon', 'grape', 'sauvignon-blanc'],
   ['Sauvignon Blanc', 'grape', 'sauvignon-blanc'],
   ['Cabernet Sauvignon', 'grape', 'cabernet-sauvignon'],
@@ -1010,8 +1011,8 @@ for (const gid of b11Grapes) {
 const b12Areas = ['ge-kakheti-kakhuri', 'ge-atenuri', 'lb-bekaa-valley'];
 const b12Regions = ['hu-tokaj', 'hu-eger', 'hu-villany', 'ro-dealu-mare', 'ro-cotnari', 'hr-hrvatska-istra'];
 // Batch 13 (England and Canada): areas without an EU single document, checked like the Batch 12 areas
-const b13Areas = ['gb-sussex', 'gb-kent', 'gb-hampshire', 'ca-niagara-peninsula', 'ca-prince-edward-county', 'ca-annapolis-valley'];
-const b13Grapes = ['marechal-foch', 'baco-noir', 'frontenac', 'bacchus-weiss', 'ortega', 'siegerrebe'];
+const b13Areas = ['gb-sussex', 'gb-kent', 'gb-hampshire', 'ca-niagara-peninsula', 'ca-prince-edward-county', 'ca-annapolis-valley', 'ca-fraser-valley', 'ca-lake-erie-north-shore', 'ca-vancouver-island'];
+const b13Grapes = ['marquette', 'l-acadie-blanc', 'solaris', 'marechal-foch', 'baco-noir', 'frontenac', 'bacchus-weiss', 'ortega', 'siegerrebe'];
 const b12Grapes = ['saperavi', 'rkatsiteli', 'chinuri', 'furmint', 'harslevelue', 'kadarka-kek', 'feteasca-neagra', 'feteasca-alba', 'malvasia-istriana'];
 for (const rid of [...b12Areas, ...b13Areas, ...b12Regions]) {
   const rec = JSON.parse(fs.readFileSync(path.join(ROOT, `data/regions/${rid}.json`), 'utf8'));

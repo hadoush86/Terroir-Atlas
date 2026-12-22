@@ -241,6 +241,12 @@ US9_PLANTED = {
     'traminette': [['us-finger-lakes', None, 'Finger Lakes, its principal AVA (no current area in the checked sources; New York Wine & Grape Foundation)']],
 }
 ENCA13_PLANTED = {
+    'marquette': [
+        ['ca-lake-erie-north-shore', None, 'Lake Erie North Shore (named at one winery)'],
+    ],
+    'solaris': [
+        ['gb-sussex', None, 'Sussex (rule book, UK register)'],
+    ],
     'marechal-foch': [
         ['ca-annapolis-valley', None, 'Nova Scotia (fourth most planted grape, Decanter)'],
         ['ca-vancouver-island', None, 'Vancouver Island (a main grape, Wine Growers British Columbia)'],

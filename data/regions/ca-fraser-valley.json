@@ -16,7 +16,7 @@
    "value": null,
    "note": "The national creation date is not in the sources loaded so far."
   },
-  "governing_body": null,
+  "governing_body": "BC Wine Authority",
   "status_note": "UK registration 2021-04-01"
  },
  "identity_sources": [
@@ -33,21 +33,19 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "national register cross-check",
-   "hierarchy",
    "boundary",
-   "all content groups"
+   "soil units from an official soil map"
   ]
  },
  "gaps": {
   "items": [
    {
     "what": "Grape varieties",
-    "why": "This name is listed here from the UK register of protected names, which records the name only, without grape rules."
+    "why": "The rules of British Columbia set no grape list for this area alone."
    }
   ],
   "checks": [],
-  "checked": "2026-12-15"
+  "checked": "2026-12-22"
  },
  "location": {
   "boundary_file": null,
@@ -74,5 +72,82 @@
    }
   ],
   "boundary_note": "Point at the GeoNames feature the area is named after (Fraser Valley Regional District, ADM2); position approximate, no defined boundary in the data."
+ },
+ "history": {
+  "text": "Claude and Inge Violet sold their winery in France and began again near Vancouver. They found that south Langley had the right climate for early grapes. Vines of Bacchus were planted there in 1984, and the winery, now called Chaberton, opened in 1991. It is one of the oldest and largest in the valley. The Violets sold it in 2005.",
+  "key_dates": [
+   {
+    "year": 1984,
+    "event": "Bacchus vines are planted at Chaberton"
+   },
+   {
+    "year": 1991,
+    "event": "The Chaberton winery is set up in Langley"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www2.gov.bc.ca/gov/content/export-catalogue/bc-agrifood-seafood-export-catalogue/alcoholic-beverage-companies/chaberton-estate-winery",
+    "title": "Chaberton Estate Winery",
+    "publisher": "Government of British Columbia, export catalogue",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://mywinepal.com/2026/08/06/a-visit-to-chaberton-estate-winery-tasting-their-wines/",
+    "title": "A visit to Chaberton Estate Winery",
+    "publisher": "MyWinePal",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "The Fraser Valley lies beside Vancouver, between the Coast Mountains and the Cascade Mountains. The Fraser River runs through it.\n\nThe Pacific Ocean is close, so the climate is mild and wetter than in the inland valleys of British Columbia. Days and nights differ little in temperature.\n\nThe soils are silty and rich, and they hold water. Early grapes such as Bacchus and Siegerrebe do well.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://winebc.com/discover-bc-wine-country/fraser-valley/",
+     "title": "Fraser Valley",
+     "publisher": "Wine Growers British Columbia",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ]
+  }
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "Grapes",
+     "rule": "All from British Columbia, and at least 85% from the area named on the label"
+    },
+    {
+     "term": "One grape on the label",
+     "rule": "At least 85% of that grape"
+    },
+    {
+     "term": "Vintage year",
+     "rule": "At least 85% from the year on the label"
+    },
+    {
+     "term": "Check",
+     "rule": "Trained tasters try each wine blind"
+    }
+   ],
+   "note": "These are the BC VQA rules of the province. They are the same for every area. The share of local grapes was changed to 85% in 2025."
+  },
+  "sources": [
+   {
+    "url": "https://free.bcpublications.ca/civix/document/id/complete/statreg/168_2018",
+    "title": "Wines of Marked Quality Regulation, B.C. Reg. 168/2018 (current to 15 December 2026)",
+    "publisher": "Government of British Columbia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }
