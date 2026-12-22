@@ -241,6 +241,23 @@ US9_PLANTED = {
     'traminette': [['us-finger-lakes', None, 'Finger Lakes, its principal AVA (no current area in the checked sources; New York Wine & Grape Foundation)']],
 }
 FRIT15_PLANTED = {
+    'negro-amaro': [
+        ['it-salice-salentino', None, 'Salice Salentino, at least 75% of the red (rule book)'],
+        ['it-negroamaro-di-terra-d-otranto', None, 'Negroamaro di Terra d’Otranto, at least 90% (rule book)'],
+        ['it-brindisi', None, 'Brindisi, at least 70% of the red and the rosé (rule book)'],
+        ['it-puglia', None, 'Puglia (EU single document)'],
+    ],
+    'susumaniello': [
+        ['it-brindisi', None, 'Brindisi, at least 85% of the wine named after it (rule book)'],
+        ['it-salento', None, 'Salento (San Marzano, producer)'],
+        ['it-puglia', None, 'Puglia (EU single document)'],
+    ],
+    'uva-di-troia': [
+        ['it-castel-del-monte-nero-di-troia-riserva', None, 'Castel del Monte Nero di Troia Riserva, at least 90% (rule book)'],
+        ['it-castel-del-monte-rosso-riserva', None, 'Castel del Monte Rosso Riserva, at least 65% (rule book)'],
+        ['it-barletta', None, 'Barletta, the main grape (Wikipedia)'],
+        ['it-puglia', None, 'Puglia (EU single document)'],
+    ],
     'clairette-blanche': [
         ['fr-clairette-de-bellegarde', None, 'Clairette de Bellegarde, the only grape (Hachette)'],
         ['fr-clairette-du-languedoc', None, 'Clairette du Languedoc (Hachette)'],

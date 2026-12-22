@@ -2431,6 +2431,68 @@ C['fr-cotes-de-provence'] = {
     'producers': PROD11('Côtes de Provence'),
 }
 
+SHEET15 = lambda url, title, who: S5(url, title, who, 'secondary')
+CAP15 = SHEET15('https://www.arnaldocaprai.it/en/vino/red-belvedere-knoll', 'Poggio Belvedere Rosso, Umbria Rosso IGT', 'Arnaldo Caprai (producer)')
+CEV15 = SHEET15('https://www.terrecevico.com/wp-content/uploads/2019/08/Colli-Amerini-Umbria-Rosso-IGT.pdf', 'Colli Amerini, Umbria Rosso IGT: technical sheet', 'Terre Cevico (producer)')
+GRE15 = SHEET15('https://www.terrecevico.com/wp-content/uploads/2019/08/Colli-Amerini-Grechetto-Umbria-IGT.pdf', 'Colli Amerini, Grechetto Umbria IGT: technical sheet', 'Terre Cevico (producer)')
+FOL15 = SHEET15('https://winefolly.com/deep-dive/a-guide-to-umbrian-wine/', 'A simple guide to wines of Umbria', 'Wine Folly')
+MAS15 = SHEET15('https://www.masciarelli.it/wp-content/uploads/2024/03/CS_pecorino_eng.pdf', 'Castello di Semivicoli, Abruzzo Pecorino DOC: technical sheet', 'Masciarelli (producer)')
+VAL15 = SHEET15('https://vinopolis.mx/wp-content/uploads/2024/01/Valori-Masciarelli_Pecorino_EN.pdf', 'Valori, Abruzzo Pecorino DOC: technical sheet', 'Valori (producer)')
+VER15 = SHEET15('https://irp.cdn-website.com/e45a57db/files/uploaded/Giada+Verdeca+TS.pdf', 'Giada, Verdeca IGP Puglia: technical sheet', 'Giada (producer sheet)')
+LAP15 = SHEET15('https://irp.cdn-website.com/e45a57db/files/uploaded/Lapis+Susumaniello+Rose+TS.pdf', 'Lapis, Susumaniello Rosato IGP Puglia: technical sheet', 'Lapis (producer sheet)')
+NDT15 = SHEET15('https://sanmarzano.wine/technical-sheet/talo-nero-di-troia_eng.pdf', 'Talò Nero di Troia, Puglia IGP: technical sheet', 'San Marzano (producer)')
+C['it-umbria'] = {
+    'checked': '2026-12-22',
+    'wine': 'Umbria (IGT)', 'colour': 'Red, white and rosé', 'grape': 'Many grapes are allowed',
+    'say': [{'text': 'Umbria', 'ipa': '/ˈum.brja/ (Italian)', 'easy': 'OOM-bryah', 'src': [WIKT5('Umbria')]}],
+    'taste': {'text': 'Red: ruby, savoury, with good body; many smell of red fruit. White: fresh and lightly fruity.', 'src': [b15.UM_PC, CEV15]},
+    'style': {'text': 'Mostly easy dry wines. The rules also allow sweet, lightly sparkling and dried-grape (passito) wines.', 'src': [b15.UM_PC, CEV15]},
+    'grapes': {'text': 'Any grape allowed in Umbria. Sangiovese is the most common in the region, then Trebbiano and Grechetto. A grape named on the label is at least 85% of the wine.', 'src': [b15.UM_I, b15.UM_R]},
+    'levels': {'text': 'This is a regional wine with broad rules. Some growers choose it to be free to try other blends. Smaller areas, such as Montefalco or Orvieto, have stricter rules.', 'src': [b15.UM_D, b15.UM_PC]},
+    'area': {'text': 'The whole region, in the centre of Italy: hills with many kinds of soil. About 2,800 hectares made this wine in 2018.', 'src': [b15.UM_PC, b15.UM_I]},
+    'temp': {'text': 'Red: 16–18 °C. White from Grechetto: 10–12 °C.', 'src': [CEV15, CAP15, GRE15]},
+    'glass': NA('Not available: no checked source gives a glass for Umbria.'), 'decant': NO_DEC9('Umbria'),
+    'age': NA('Not available: no checked source says how long Umbria IGT keeps.'),
+    'food': {'text': 'Red: red meat, roasts, game and aged cheese. White from Grechetto: shellfish and seafood starters.', 'src': [CEV15, CAP15, GRE15]},
+    'foods': ['meat', 'cheese', 'seafood'],
+    'try': [{'id': 'it-montefalco', 'why': 'Reds from Sangiovese with some Sagrantino'}, {'id': 'it-orvieto', 'why': 'The best-known white of Umbria'}],
+    'producers': PROD11('Umbria'),
+}
+C['it-abruzzo'] = {
+    'checked': '2026-12-22',
+    'wine': 'Abruzzo', 'colour': 'White, red and rosé', 'grape': 'Montepulciano, Trebbiano',
+    'say': [{'text': 'Abruzzo', 'ipa': '/aˈbrut.t͡so/ (Italian)', 'easy': 'ah-BROOT-tsoh', 'src': [WIKT5('Abruzzo')]}],
+    'taste': {'text': 'Red: red fruit and spice, with some tannin. White: fruity and fresh. Pecorino: sage, thyme, peach and citrus.', 'src': [b15.AB_PC, MAS15, VAL15, b15.AB_D]},
+    'style': {'text': 'Mostly dry white, red and rosé. There are also sparkling wines, and strong wines from dried grapes, from dry to sweet.', 'src': [b15.AB_PC]},
+    'grapes': {'text': 'White: at least 85% Trebbiano. Red and rosé: at least 85% Montepulciano. Some whites carry the name of one local grape, such as Pecorino or Passerina.', 'src': [b15.AB_PC]},
+    'levels': {'text': 'Superiore and Riserva exist only for wines from four sub-areas: Terre di Chieti, Terre Aquilane, Colline Pescaresi and Colline Teramane.', 'src': [b15.AB_PC]},
+    'area': {'text': 'Hills between the Adriatic Sea and the high mountains, up to 1,000 metres. Hot days, cool nights.', 'src': [b15.AB_PC]},
+    'temp': {'text': 'Pecorino: 10–12 °C. For the red, no checked source gives a number.', 'src': [MAS15, VAL15]},
+    'glass': NA('Not available: no checked source gives a glass for Abruzzo.'), 'decant': NO_DEC9('Abruzzo'),
+    'age': NA('Not available: no checked source gives a number of years for Abruzzo.'),
+    'food': {'text': 'Pecorino: starters, raw fish, other fish dishes and cheese.', 'src': [MAS15, VAL15]},
+    'foods': ['seafood', 'cheese'],
+    'try': [{'id': 'it-montepulciano-d-abruzzo', 'why': 'The famous red of the same region'}, {'id': 'it-cerasuolo-d-abruzzo', 'why': 'A deep pink wine from Montepulciano'}],
+    'producers': PROD11('Abruzzo'),
+}
+C['it-puglia'] = {
+    'checked': '2026-12-22',
+    'wine': 'Puglia (IGT)', 'colour': 'Red, rosé and white', 'grape': 'Many grapes are allowed',
+    'say': [{'text': 'Puglia', 'ipa': '/ˈpuʎ.ʎa/ (Italian)', 'easy': 'POOL-yah', 'src': [WIKT5('Puglia')]}],
+    'taste': {'text': 'Red from Nero di Troia: violet, cherry, blackberry and pepper. Rosé: strawberry, rose and grapefruit. White from Verdeca: white fruit and citrus.', 'src': [NDT15, LAP15, VER15]},
+    'style': {'text': 'Red, rosé and white, from dry to sweet. The rules also allow sparkling, very young (novello) and dried-grape wines.', 'src': [b15.PU_PC]},
+    'grapes': {'text': 'Any grape allowed in Puglia, such as Negroamaro, Primitivo, Nero di Troia and Susumaniello for red. A grape named on the label is at least 85% of the wine.', 'src': [b15.PU_PC, b15.PU_I]},
+    'levels': {'text': 'This is a regional wine with broad rules. Smaller areas, such as Castel del Monte or Salice Salentino, have stricter rules.', 'src': [b15.PU_PC, b15.PU_R]},
+    'area': {'text': 'The whole region, the heel of Italy: low, sunny land by the sea. About 8,000 hectares made this wine in 2018.', 'src': [b15.PU_PC, b15.PU_R, b15.PU_I]},
+    'temp': {'text': 'Red from Nero di Troia: 16–18 °C. White from Verdeca: 8–10 °C. Rosé: 5–10 °C.', 'src': [NDT15, VER15, LAP15]},
+    'glass': NA('Not available: no checked source gives a glass for Puglia.'), 'decant': NO_DEC9('Puglia'),
+    'age': NA('Not available: no checked source says how long Puglia IGT keeps.'),
+    'food': {'text': 'Red: lasagna, pasta with meat sauce, steak and medium-aged cheese. White and rosé: fish, white meat and vegetable dishes.', 'src': [NDT15, VER15, LAP15]},
+    'foods': ['pasta', 'meat', 'cheese', 'seafood', 'vegetables'],
+    'try': [{'id': 'it-salice-salentino', 'why': 'Reds led by Negroamaro, from the south of the region'}, {'id': 'it-primitivo-di-manduria', 'why': 'Red from Primitivo, from the same region'}],
+    'producers': PROD11('Puglia'),
+}
+
 FOOD_TAGS = {'meat': 'Red meat and grills', 'poultry': 'Poultry and veal', 'pork': 'Pork and charcuterie', 'seafood': 'Fish and seafood',
              'pasta': 'Pasta and pizza', 'veg': 'Salads and vegetables', 'cheese': 'Cheese'}
 

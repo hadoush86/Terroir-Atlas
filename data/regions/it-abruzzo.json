@@ -13,8 +13,18 @@
   "register_id": "PDO-IT-A0880",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 2010,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://aisitalia.it/Disciplinari/Abruzzo/DOC/Abruzzo.pdf",
+     "title": "Disciplinare di produzione: Abruzzo, as amended on 31 July 2024 (in Italian)",
+     "publisher": "Associazione Italiana Sommelier",
+     "accessed": "2026-12-22",
+     "tier": "reliable"
+    }
+   ],
+   "note": "Approved as a DOC by decree of 9 August 2010."
   },
   "governing_body": null,
   "eu_protection_date": "2011-12-16",
@@ -147,31 +157,23 @@
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [
-   "cococciola",
-   "chardonnay-blanc",
+   "montepulciano",
+   "trebbiano-abruzzese",
+   "trebbiano-toscano",
    "pecorino",
    "passerina",
-   "muscat-a-petits-grains-blancs",
+   "cococciola",
    "montonico-bianco",
-   "montepulciano",
-   "malvasia-istriana",
-   "malvasia-del-lazio",
-   "malvasia-bianca-lunga",
    "malvasia-bianca-di-candia",
-   "sauvignon-blanc",
-   "trebbiano-toscano",
-   "trebbiano-abruzzese",
-   "gewuerztraminer",
-   "riesling-weiss",
-   "pinot-noir"
+   "malvasia-bianca-lunga",
+   "malvasia-istriana"
   ],
   "principal_source": {
-   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-   "title": "eAmbrosia single document PDO-IT-A0880",
-   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
-   "accessed": "2026-12-13",
-   "tier": "official",
-   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0880_sd0.txt."
+   "url": "https://aisitalia.it/Disciplinari/Abruzzo/DOC/Abruzzo.pdf",
+   "title": "Disciplinare di produzione: Abruzzo, as amended on 31 July 2024 (in Italian)",
+   "publisher": "Associazione Italiana Sommelier",
+   "accessed": "2026-12-22",
+   "tier": "reliable"
   },
   "principal_unresolved": [
    "Riesling Italico B"
@@ -196,12 +198,34 @@
    "Wine From Raisined Grapes"
   ],
   "rules": {
-   "max_yield_hl_ha": 98.0,
-   "max_yield_kg_ha": 14000.0,
-   "min_planting_density_vines_ha": 2000.0,
-   "irrigation": "allowed"
+   "max_yield_hl_ha": 140,
+   "max_yield_kg_ha": 20000,
+   "min_planting_density_vines_ha": 2400,
+   "irrigation": "allowed",
+   "ageing": [
+    {
+     "term": "Yield",
+     "rule": "Red and rosé: at most 18,500 kg of grapes per hectare. White named after a grape: 18,000 kg"
+    },
+    {
+     "term": "Height",
+     "rule": "Vines grow at 1,000 metres at most"
+    },
+    {
+     "term": "Superiore and Riserva",
+     "rule": "Only for wines from the four sub-areas: Terre di Chieti, Terre Aquilane, Colline Pescaresi and Colline Teramane"
+    }
+   ],
+   "note": "The yield above is for the plain white. The density is for new vines in rows; vines on a pergola need 1,600."
   },
   "sources": [
+   {
+    "url": "https://aisitalia.it/Disciplinari/Abruzzo/DOC/Abruzzo.pdf",
+    "title": "Disciplinare di produzione: Abruzzo, as amended on 31 July 2024 (in Italian)",
+    "publisher": "Associazione Italiana Sommelier",
+    "accessed": "2026-12-22",
+    "tier": "reliable"
+   },
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
     "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
@@ -214,36 +238,36 @@
  },
  "official_texts": {
   "wine": {
-   "text": "Abruzzo White Short text description Color: straw yellow more or less intense, sometimes with reflections from verdognoli to golden; Odor: fruity, characteristic, delicate, pleasing; Flavour: dry, fresh, harmonious; Minimum total volume alcoholic strength: 11% vol; Minimum non-reducer extract: 16 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.5 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): Abruzzo red Short text description Color: intense ruby red with slight purple hues, tending to garnet with ageing; Bouquet: red fruits, spices, intense, ethereal; Flavor: full-bodied, dry, harmonious, rightly tannic; Minimum total volume alcoholic strength: 12% vol; Minimum non-reducer extract: 22 g/l. ...",
-   "original": "Abruzzo bianco Breve descrizione testuale Colore: giallo paglierino più o meno intenso, talvolta con riflessi da verdognoli a dorati; Odore: fruttato, caratteristico, delicato, gradevole; Sapore: secco, fresco, armonico; Titolo alcolometrico volumico totale minimo: 11% vol; Estratto non riduttore minimo: 16 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Abruzzo rosso Breve descrizione testuale Colore: rosso rubino intenso con lievi sfumature violacee, tendente al granato con l’invecchiamento; Odore: frutti rossi, spezie, intenso, etereo; Sapore: corposo, secco, armonico, giustamente tannico; Titolo alcolometrico volumico totale minimo: 12% vol; Estratto non riduttore minimo: 22 g/l. …",
+   "text": "White wine is straw yellow, with a fruity and delicate scent. It is fresh.\n\nRed wine is ruby, sometimes with a violet tint. It smells of red fruit and spice, and it has some tannin.\n\nRosé smells of red fruit, flowers and spice.\n\nWhites named after Pecorino, Passerina, Cococciola or Montonico are dry. There are also sparkling wines, and wines from dried grapes (passito), from dry to sweet.",
+   "original": "“Abruzzo” bianco: colore: giallo paglierino più o meno intenso; odore: fruttato, caratteristico, delicato, gradevole; sapore: da secco ad abboccato, fresco, armonico; […] “Abruzzo” rosso: colore: rosso rubino anche intenso con possibili sfumature violacee, tendente al granato con l’invecchiamento; odore: profumi di frutti rossi, spezie, intenso, etereo; sapore: da secco ad abboccato, armonico, giustamente tannico",
    "lang": "it",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
-     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-     "title": "eAmbrosia single document PDO-IT-A0880",
-     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
-     "accessed": "2026-12-12",
-     "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0880_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+     "url": "https://aisitalia.it/Disciplinari/Abruzzo/DOC/Abruzzo.pdf",
+     "title": "Disciplinare di produzione: Abruzzo, as amended on 31 July 2024 (in Italian)",
+     "publisher": "Associazione Italiana Sommelier",
+     "accessed": "2026-12-22",
+     "tier": "reliable",
+     "note": "Translated for this atlas from the official Italian text; the original is shown alongside."
     }
    ]
   },
   "link": {
-   "text": "Abruzzo The geographical area concerned, covering about one third of the entire regional territory, although there is a rather homogeneous orography and pedology, is in fact characterized by slightly different climatic conditions that associated with the different nature of the soil and the exposure significantly influence the quality of the grapes of the different vines concerned. The autochthonous vines have clearly defined and easily recognizable characters that, thanks to the positive interactions between the environmental factors and the cultivation and wine practices used, give rise to wines with strong elements of typicality and allow to identify the products in an unequivocal manner.",
-   "original": "Abruzzo L’area geografica interessata, che copre circa un terzo dell’intero territorio regionale, sebbene presenti un’orografia ed una pedologia piuttosto omogenea, di fatto è caratterizzata da condizioni climatiche leggermente differenti che associate alla diversa natura dei terreni ed all’esposizione influenzano in maniera significativa la qualità delle uve dei diversi vitigni interessati. I vitigni autoctoni presentano caratteri ben definiti e facilmente riconoscibili che, grazie alle positive interazioni tra i fattori ambientali e le pratiche colturali ed enologiche utilizzate, danno origine a vini con forti elementi di tipicità e permettono di identificare i prodotti in maniera inequivocabile.",
+   "text": "The area is a belt of hills between the Adriatic Sea and the mountains. It is about 25 kilometres wide and 125 kilometres long, with some high valleys inland. It covers about a third of the region.\n\nMost soils are a loose mix of sand and clay, with more clay in the north. Vines may grow up to 1,000 metres.\n\nJuly and August are hot and dry. The high mountains Gran Sasso and Maiella bring cool nights and wind. This keeps the grapes healthy and full of scent.",
+   "original": "La zona geografica delimitata dall’art.3 comprende l’intera fascia collinare costiera e pedemontana della regione Abruzzo […] Notevoli anche le escursioni termiche tra giorno e notte, favorite dalla vicinanza dei massicci del Gran Sasso e della Maiella, così come la ventilazione che determinano le condizioni ottimali per la sanità delle uve e l’accumulo di sostanze aromatiche.",
    "lang": "it",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
-     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-     "title": "eAmbrosia single document PDO-IT-A0880",
-     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
-     "accessed": "2026-12-12",
-     "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PDO-IT-A0880_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+     "url": "https://aisitalia.it/Disciplinari/Abruzzo/DOC/Abruzzo.pdf",
+     "title": "Disciplinare di produzione: Abruzzo, as amended on 31 July 2024 (in Italian)",
+     "publisher": "Associazione Italiana Sommelier",
+     "accessed": "2026-12-22",
+     "tier": "reliable",
+     "note": "Translated for this atlas from the official Italian text; the original is shown alongside."
     }
    ]
   }
@@ -263,13 +287,39 @@
      "Abruzzo Malvasia - Abruzzo Malvasia superiore: Malvasia"
     ],
     "why": "The specification names them for that wine, but each fits no single variety in VIVC."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 2011-12-16; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
-  "checked": "2026-12-15"
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "The Greek historian Polybius told how Hannibal’s army came here after the battle of Cannae in 216 BC. He praised the local wine, because it healed the wounded and gave the men new strength. In 1792 Michele Torcia wrote for the first time about the Montepulciano grape in Abruzzo. From the early 1900s, that grape became the symbol of the region. After the Second World War, Trebbiano replaced many old white grapes. Some of them, such as Pecorino and Passerina, have now come back.",
+  "key_dates": [
+   {
+    "year": 1596,
+    "event": "Andrea Bacci writes about the wines of Sulmona"
+   },
+   {
+    "year": 1792,
+    "event": "First record of Montepulciano in Abruzzo"
+   },
+   {
+    "year": 2010,
+    "event": "Abruzzo becomes a DOC (9 August)"
+   },
+   {
+    "year": 2024,
+    "event": "Latest change of the rules (31 July)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://aisitalia.it/Disciplinari/Abruzzo/DOC/Abruzzo.pdf",
+    "title": "Disciplinare di produzione: Abruzzo, as amended on 31 July 2024 (in Italian)",
+    "publisher": "Associazione Italiana Sommelier",
+    "accessed": "2026-12-22",
+    "tier": "reliable"
+   }
+  ]
  }
 }

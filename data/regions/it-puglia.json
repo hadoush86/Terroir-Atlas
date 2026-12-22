@@ -13,8 +13,18 @@
   "register_id": "PGI-IT-A0601",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1995,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://italianwinecentral.com/denomination/igp-puglia/",
+     "title": "IGP Puglia",
+     "publisher": "Italian Wine Central",
+     "accessed": "2026-12-22",
+     "tier": "secondary"
+    }
+   ],
+   "note": "Established as an IGT in 1995, says Italian Wine Central. The EU document does not give the year."
   },
   "governing_body": null,
   "eu_protection_date": "1999-02-19"
@@ -110,7 +120,7 @@
     "why": "not in VIVC"
    }
   ],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 2 names in that list could not be matched to a variety in the atlas: Negroamaro Precoce, RIESLING ITALICO.",
+  "note": "Every variety the EU document names for this wine. The rules do not say which of them must lead.",
   "sources": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -306,36 +316,36 @@
  },
  "official_texts": {
   "wine": {
-   "text": "Wine (1) IGT “Puglia”, White also with the specification of the vine Short text description Color: straw yellow more or less intense; Odor: pleasant, delicate; Flavour: fresh, dry to sweet; Total volume alcohol content minimum:10% vol. Extract not reducer minimum 15.0 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.5 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): Sparkling wine (4) IGT “Puglia”, White sparkling also with the specification of the vine Short text description Spuma: fine and persistent; Color: straw yellow more or less intense with any golden reflections; Odore: fragrant, complex, characteristic of refermentation; Flavour: fresh, savory, fine, harmonious, until sweet; Total volume alcohol content minimum:9.5% vol. Extract not reducer minimum 14.0 g/l. ...",
-   "original": "Vino (1) IGT “Puglia”, Bianco anche con la specificazione del vitigno Breve descrizione testuale Colore: giallo paglierino più o meno intenso; Odore: gradevole, delicato; Sapore: fresco, da secco a dolce; Titolo alcolometrico volumico totale minimo:10% vol. Estratto non riduttore minimo:15,0 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Vino spumante (4) IGT “Puglia”, Bianco spumante anche con la specificazione del vitigno Breve descrizione testuale Spuma: fine e persistente; Colore: giallo paglierino più o meno intenso con eventuali riflessi dorati; Odore: fragrante, complesso, caratteristico della rifermentazione; Sapore: fresco, sapido, fine, armonico, fino al dolce; Titolo alcolometrico volumico totale minimo:9,5% vol. Estratto non riduttore minimo:14,0 g/l. …",
+   "text": "White wine is straw yellow, delicate and fresh.\n\nRosé smells of fruit and is well balanced.\n\nRed wine is ruby to garnet, with a pleasant scent.\n\nAll three can be dry, sweet or anything between. The rules also allow fully and lightly sparkling wine, young wine (novello), and sweet or strong wine from very ripe or dried grapes.",
+   "original": "IGT “Puglia”, Bianco: Colore: giallo paglierino più o meno intenso; Odore: gradevole, delicato; Sapore: fresco, da secco a dolce; Rosato: Odore: caratteristico, fruttato; Sapore: da secco a dolce, armonico; Rosso: Colore: dal rosso rubino al granato; Odore: gradevole, caratteristico; Sapore: da secco a dolce, armonico;",
    "lang": "it",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
-     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-     "title": "eAmbrosia single document PGI-IT-A0601",
-     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
-     "accessed": "2026-12-12",
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/24816",
+     "title": "Puglia: single document (in Italian)",
+     "publisher": "European Commission, DG AGRI (eAmbrosia)",
+     "accessed": "2026-12-22",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0601_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+     "note": "Translated for this atlas from the official Italian text; the original is shown alongside."
     }
    ]
   },
   "link": {
-   "text": "IGT wine “Puglia”: sparkling wine; raisins; novello; Passed. The area has different characteristics from a historical and naturalistic point of view. The wine, with the vine, has very ancient origins, a link that has always characterized together with the oil and olive the culture and tradition of this region, documents, historical findings, the discovery of vinary amphoras unconfutable proof of the connection and interaction between human/environmental and the quality and peculiar characteristics of the wine \"Puglia\", whether white, red or pink. testifies to the intervention of man in the territory in question has, over the centuries, handed down first, developed then, the traditional techniques of cultivation of the vine and wine.",
-   "original": "Vino IGT “Puglia”: spumante; frizzante; uve stramature; novello; passito. L’areale presenta caratteristiche differenti da un punto di vista storico e naturalistico.Il vino, con la vite, ha origini antichissime, un legame che da sempre ha caratterizzato unitamente all'olio e all'olivo la cultura e la tradizione di questa regione, documenti, reperti storici, il ritrovamento di anfore vinarie prova inconfutabile della connessione ed interazione esistente tra umani/ambientali e la qualità e le peculiari caratteristiche del vino “Puglia”, sia esso bianco, rosso o rosato. testimonia l’intervento dell’uomo nel territorio in questione abbia, nel corso dei secoli, tramandato prima, sviluppato poi, le tradizionali tecniche di coltivazione della vite ed enologiche.",
+   "text": "The name covers the whole region of Puglia. It has six provinces: Bari, Barletta-Andria-Trani, Brindisi, Foggia, Lecce and Taranto.\n\nVines and olive trees have grown here since very old times. Old papers and finds of wine jars prove it.\n\nOver the centuries, people have passed on how to grow vines and make wine.",
+   "original": "Il vino, con la vite, ha origini antichissime, un legame che da sempre ha caratterizzato unitamente all’olio e all’olivo la cultura e la tradizione di questa regione, documenti, reperti storici, il ritrovamento di anfore vinarie",
    "lang": "it",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
-     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-     "title": "eAmbrosia single document PGI-IT-A0601",
-     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
-     "accessed": "2026-12-12",
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/24816",
+     "title": "Puglia: single document (in Italian)",
+     "publisher": "European Commission, DG AGRI (eAmbrosia)",
+     "accessed": "2026-12-22",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PGI-IT-A0601_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+     "note": "Translated for this atlas from the official Italian text; the original is shown alongside."
     }
    ]
   }
@@ -356,13 +366,73 @@
      "RIESLING ITALICO"
     ],
     "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
-  "checked": "2026-12-15"
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "Wine and olive oil have marked this land since ancient times, and old wine jars prove it. For a long time, Puglia made huge amounts of simple wine, and most was sold in bulk. The winemaker Severino Garofano helped to change that with fine wine in bottle. At the end of the 20th century, small growers began to make good wine from local grapes, and big names from Tuscany came to plant vines.",
+  "key_dates": [
+   {
+    "year": 1995,
+    "event": "Puglia becomes an IGT"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/24816",
+    "title": "Puglia: single document (in Italian)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.decanter.com/magazine/italy-southern-stars-wine-revolution-249760/",
+    "title": "Italy: southern stars of the wine revolution",
+    "publisher": "Decanter",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://italianwinecentral.com/denomination/igp-puglia/",
+    "title": "IGP Puglia",
+    "publisher": "Italian Wine Central",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   }
+  ]
+ },
+ "styles": {
+  "eu_categories": [
+   "Wine",
+   "Sparkling Wine",
+   "Semi-Sparkling Wine",
+   "Wine Of Overripe Grapes"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 208,
+   "max_yield_kg_ha": 26000,
+   "ageing": [
+    {
+     "term": "Grape named on the label",
+     "rule": "At least 85% of that grape"
+    },
+    {
+     "term": "Primitivo and Aleatico",
+     "rule": "At most 22,000 kg of grapes (176 hl) per hectare"
+    }
+   ],
+   "note": "The rules set no minimum ageing, says Italian Wine Central."
+  },
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/24816",
+    "title": "Puglia: single document (in Italian)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }

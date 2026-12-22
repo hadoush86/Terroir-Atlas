@@ -33,6 +33,16 @@ GR, SY, MO, CI, CA = ('garnacha-tinta', 'Grenache'), ('syrah', 'Syrah'), ('monas
 LL, CL = ('garnacha-peluda', 'Lledoner Pelut'), ('clairette-blanche', 'Clairette')
 CF, CS, CHEN, CHAR, SAUV = ('cabernet-franc', 'Cabernet franc'), ('cabernet-sauvignon', 'Cabernet-sauvignon'), ('chenin-blanc', 'Chenin'), ('chardonnay-blanc', 'Chardonnay'), ('sauvignon-blanc', 'Sauvignon')
 
+EAMB = lambda n, name: S(f'https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/{n}', f'{name}: single document (in Italian)', 'European Commission, DG AGRI (eAmbrosia)')
+IWC = lambda path, name: S(f'https://italianwinecentral.com/{path}', name, 'Italian Wine Central', 'secondary')
+UM_PC, UM_I, UM_R = EAMB(23557, 'Umbria'), IWC('denomination/igp-umbria/', 'IGP Umbria'), IWC('region/umbria/', 'Umbria')
+UM_D = S('https://www.decanter.com/features/the-essence-of-umbria-regional-profile-248118/', 'The essence of Umbria: regional profile', 'Decanter', 'secondary')
+AB_PC = S('https://aisitalia.it/Disciplinari/Abruzzo/DOC/Abruzzo.pdf', 'Disciplinare di produzione: Abruzzo, as amended on 31 July 2024 (in Italian)', 'Associazione Italiana Sommelier', 'reliable')
+AB_D = S('https://www.decanter.com/features/regional-profile-abruzzo-245788/', 'Regional profile: Abruzzo', 'Decanter', 'secondary')
+PU_PC, PU_I, PU_R = EAMB(24816, 'Puglia'), IWC('denomination/igp-puglia/', 'IGP Puglia'), IWC('region/puglia/', 'Puglia')
+PU_D = S('https://www.decanter.com/magazine/italy-southern-stars-wine-revolution-249760/', 'Italy: southern stars of the wine revolution', 'Decanter', 'secondary')
+FRIZZ, SWEET = ['semi_sparkling'], ['sweet']
+
 R = {
     # ---- chunk 1 ----
     'fr-anjou': {
@@ -138,10 +148,70 @@ R = {
         'note': 'Read from the rule book of 2011. “Cru classé” is an old word for certain estates, not a style.',
         'summary': 'Pale dry rosés with fruit and flowers; reds for early drinking or for keeping; dry whites with citrus and white flowers.',
     },
+    # ---- chunk 3 ----
+    'it-umbria': {
+        'spec': UM_PC, 'body': 'Regione Umbria (regional government), which applied for the name',
+        'year': (1995, 'Established as an IGT in 1995, says Italian Wine Central. The EU document does not give the year.', [UM_I]),
+        'history': ('The Etruscans already took great care of their vines in Umbria. Their ways of pruning stayed in use for a long time. In the 1st century, the Roman writer Pliny the Elder described how far local winegrowing had come. In the early 1960s, Giorgio Lungarotti planted vineyards and made Umbrian wine known abroad. In the 1970s, many farmers turned from wheat to vines.',
+                    [(1995, 'Umbria becomes an IGT')], [UM_PC, UM_D, UM_I]),
+        'wine': ('White wine is straw yellow, with a pleasant scent. It is fresh and lightly fruity.\n\nRed wine is ruby. It has a delicate, winy scent, good body and a savoury taste.\n\nBoth can be dry, sweet or anything between. When a grape is named on the label, the wine should show the character of that grape.',
+                 'Vino Bianco: colore: giallo paglierino; odore: gradevole, caratteristico; sapore: dall’asciutto al dolce, fresco, di gusto leggermente fruttato; Vino Rosso: colore: rosso rubino più o meno intenso; odore: vinoso, delicato, con profumo caratteristico; sapore: dall’asciutto al dolce, sapido, di buon corpo.'),
+        'link': ('The name covers the whole region of Umbria: the provinces of Perugia and Terni.\n\nThe land has many kinds of soil, because the rocks, the slopes and the height change from place to place.\n\nVines have been part of the Umbrian countryside for many centuries.',
+                 'La Regione Umbria è caratterizzata da numerosi tipi di suolo come conseguenza delle diverse litologie affioranti, della morfologia e dell’altimetria. […] La coltivazione della vite caratterizza da molti secoli il paesaggio agrario umbro.'),
+        'styles': {}, 'eu_categories': ['Wine', 'Semi-Sparkling Wine'],
+        'rules': {'ageing': [RULE('Grape named on the label', 'At least 85% of that grape'), RULE('Yield', 'At most 17,000 kg of grapes per hectare for red, and 14,000 when a grape is named')],
+                  'note': 'The rules set no minimum ageing, says Italian Wine Central.'},
+        'grapes_note': 'Every variety the EU document names for this wine. The rules do not say which of them must lead.',
+        'note': 'Read from the document in the EU register, sent in 2014.',
+        'summary': 'Straw-yellow whites, fresh and lightly fruity; ruby reds, savoury and of good body. From dry to sweet.',
+    },
+    'it-abruzzo': {
+        'spec': AB_PC, 'body': None,
+        'year': (2010, 'Approved as a DOC by decree of 9 August 2010.', [AB_PC]),
+        'history': ('The Greek historian Polybius told how Hannibal’s army came here after the battle of Cannae in 216 BC. He praised the local wine, because it healed the wounded and gave the men new strength. In 1792 Michele Torcia wrote for the first time about the Montepulciano grape in Abruzzo. From the early 1900s, that grape became the symbol of the region. After the Second World War, Trebbiano replaced many old white grapes. Some of them, such as Pecorino and Passerina, have now come back.',
+                    [(1596, 'Andrea Bacci writes about the wines of Sulmona'), (1792, 'First record of Montepulciano in Abruzzo'), (2010, 'Abruzzo becomes a DOC (9 August)'), (2024, 'Latest change of the rules (31 July)')], [AB_PC]),
+        'wine': ('White wine is straw yellow, with a fruity and delicate scent. It is fresh.\n\nRed wine is ruby, sometimes with a violet tint. It smells of red fruit and spice, and it has some tannin.\n\nRosé smells of red fruit, flowers and spice.\n\nWhites named after Pecorino, Passerina, Cococciola or Montonico are dry. There are also sparkling wines, and wines from dried grapes (passito), from dry to sweet.',
+                 '“Abruzzo” bianco: colore: giallo paglierino più o meno intenso; odore: fruttato, caratteristico, delicato, gradevole; sapore: da secco ad abboccato, fresco, armonico; […] “Abruzzo” rosso: colore: rosso rubino anche intenso con possibili sfumature violacee, tendente al granato con l’invecchiamento; odore: profumi di frutti rossi, spezie, intenso, etereo; sapore: da secco ad abboccato, armonico, giustamente tannico'),
+        'link': ('The area is a belt of hills between the Adriatic Sea and the mountains. It is about 25 kilometres wide and 125 kilometres long, with some high valleys inland. It covers about a third of the region.\n\nMost soils are a loose mix of sand and clay, with more clay in the north. Vines may grow up to 1,000 metres.\n\nJuly and August are hot and dry. The high mountains Gran Sasso and Maiella bring cool nights and wind. This keeps the grapes healthy and full of scent.',
+                 'La zona geografica delimitata dall’art.3 comprende l’intera fascia collinare costiera e pedemontana della regione Abruzzo […] Notevoli anche le escursioni termiche tra giorno e notte, favorite dalla vicinanza dei massicci del Gran Sasso e della Maiella, così come la ventilazione che determinano le condizioni ottimali per la sanità delle uve e l’accumulo di sostanze aromatiche.'),
+        'list': [style('Abruzzo Bianco', 'White wine', 'white', STILL, 'At least 85% Trebbiano (Abruzzese or Toscano)', [('trebbiano-abruzzese', 'Trebbiano Abruzzese'), ('trebbiano-toscano', 'Trebbiano Toscano')]),
+                 style('Abruzzo Rosso', 'Red wine', 'red', STILL, 'At least 85% Montepulciano', [('montepulciano', 'Montepulciano')]),
+                 style('Abruzzo Rosato', 'Rosé wine', 'rose', STILL, 'At least 85% Montepulciano', [('montepulciano', 'Montepulciano')]),
+                 *[style(f'Abruzzo {n}', f'White wine from {n}', 'white', STILL, f'At least 85% {n}', [(i, n)]) for n, i in (('Cococciola', 'cococciola'), ('Montonico', 'montonico-bianco'), ('Passerina', 'passerina'), ('Pecorino', 'pecorino'))],
+                 style('Abruzzo Malvasia', 'White wine from Malvasia', 'white', STILL, 'At least 85% Malvasia (di Candia, Bianca Lunga or Istriana)'),
+                 style('Abruzzo Spumante Bianco', 'White sparkling wine, by tank or classic method', 'white', SPARK, 'At least 60% Trebbiano, Chardonnay, Cococciola, Montonico, Passerina, Pecorino and Pinot Nero, alone or together'),
+                 style('Abruzzo Spumante Rosé', 'Rosé sparkling wine, by tank or classic method', 'rose', SPARK, 'At least 60% Montepulciano and Pinot Nero, alone or together', [('montepulciano', 'Montepulciano'), ('pinot-noir', 'Pinot Nero')]),
+                 style('Abruzzo Passito Bianco', 'White wine from dried grapes, dry to sweet', 'white', STILL, 'At least 60% from a list of white grapes, such as Malvasia, Moscato, Passerina and Pecorino'),
+                 style('Abruzzo Passito Rosso', 'Red wine from dried grapes, dry to sweet', 'red', STILL, 'At least 85% Montepulciano', [('montepulciano', 'Montepulciano')])],
+        'styles': {},
+        'rules': {'max_yield_hl_ha': 140, 'max_yield_kg_ha': 20000, 'min_planting_density_vines_ha': 2400,
+                  'ageing': [RULE('Yield', 'Red and rosé: at most 18,500 kg of grapes per hectare. White named after a grape: 18,000 kg'), RULE('Height', 'Vines grow at 1,000 metres at most'), RULE('Superiore and Riserva', 'Only for wines from the four sub-areas: Terre di Chieti, Terre Aquilane, Colline Pescaresi and Colline Teramane')],
+                  'note': 'The yield above is for the plain white. The density is for new vines in rows; vines on a pergola need 1,600.'},
+        'note': 'Read from the rule book as amended in 2024. Older texts give lower yields. Montepulciano d’Abruzzo, Trebbiano d’Abruzzo and Cerasuolo d’Abruzzo are names of their own.',
+        'summary': 'Fresh, fruity whites from Trebbiano or from local grapes; ruby reds with red fruit and spice; rosé, sparkling and dried-grape wines.',
+        'principal': ['montepulciano', 'trebbiano-abruzzese', 'trebbiano-toscano', 'pecorino', 'passerina', 'cococciola', 'montonico-bianco', 'malvasia-bianca-di-candia', 'malvasia-bianca-lunga', 'malvasia-istriana'],
+    },
+    'it-puglia': {
+        'spec': PU_PC, 'body': None,
+        'year': (1995, 'Established as an IGT in 1995, says Italian Wine Central. The EU document does not give the year.', [PU_I]),
+        'history': ('Wine and olive oil have marked this land since ancient times, and old wine jars prove it. For a long time, Puglia made huge amounts of simple wine, and most was sold in bulk. The winemaker Severino Garofano helped to change that with fine wine in bottle. At the end of the 20th century, small growers began to make good wine from local grapes, and big names from Tuscany came to plant vines.',
+                    [(1995, 'Puglia becomes an IGT')], [PU_PC, PU_D, PU_I]),
+        'wine': ('White wine is straw yellow, delicate and fresh.\n\nRosé smells of fruit and is well balanced.\n\nRed wine is ruby to garnet, with a pleasant scent.\n\nAll three can be dry, sweet or anything between. The rules also allow fully and lightly sparkling wine, young wine (novello), and sweet or strong wine from very ripe or dried grapes.',
+                 'IGT “Puglia”, Bianco: Colore: giallo paglierino più o meno intenso; Odore: gradevole, delicato; Sapore: fresco, da secco a dolce; Rosato: Odore: caratteristico, fruttato; Sapore: da secco a dolce, armonico; Rosso: Colore: dal rosso rubino al granato; Odore: gradevole, caratteristico; Sapore: da secco a dolce, armonico;'),
+        'link': ('The name covers the whole region of Puglia. It has six provinces: Bari, Barletta-Andria-Trani, Brindisi, Foggia, Lecce and Taranto.\n\nVines and olive trees have grown here since very old times. Old papers and finds of wine jars prove it.\n\nOver the centuries, people have passed on how to grow vines and make wine.',
+                 'Il vino, con la vite, ha origini antichissime, un legame che da sempre ha caratterizzato unitamente all’olio e all’olivo la cultura e la tradizione di questa regione, documenti, reperti storici, il ritrovamento di anfore vinarie'),
+        'styles': {'Puglia Bianco spumante': 'White sparkling wine', 'Puglia Bianco Frizzante': 'Lightly sparkling white', 'Puglia Rosato spumante': 'Rosé sparkling wine', 'Puglia Rosato Frizzante': 'Lightly sparkling rosé', 'Puglia Rosso Frizzante': 'Lightly sparkling red'},
+        'eu_categories': ['Wine', 'Sparkling Wine', 'Semi-Sparkling Wine', 'Wine Of Overripe Grapes'],
+        'rules': {'max_yield_hl_ha': 208, 'max_yield_kg_ha': 26000,
+                  'ageing': [RULE('Grape named on the label', 'At least 85% of that grape'), RULE('Primitivo and Aleatico', 'At most 22,000 kg of grapes (176 hl) per hectare')], 'note': 'The rules set no minimum ageing, says Italian Wine Central.'},
+        'grapes_note': 'Every variety the EU document names for this wine. The rules do not say which of them must lead.',
+        'note': 'Read from the document in the EU register.',
+        'summary': 'Delicate, fresh whites; fruity rosés; ruby to garnet reds. From dry to sweet, also sparkling, novello and dried-grape wines.',
+    },
 }
 A = {}
-KNOWN_AS = {'clairette-blanche': ['Clairette'], 'grolleau-noir': ['Groslot', 'Grolleau Noir'], 'tannat': ['Harriague'], 'carignan-noir': ['Cariñena', 'Carignane', 'Carignano', 'Mazuelo', 'Samsó']}
-REGION_NAMES = {'fr-anjou': ['Loire Anjou'], 'fr-cotes-de-provence': ['Provence']}
+KNOWN_AS = {'clairette-blanche': ['Clairette'], 'grolleau-noir': ['Groslot', 'Grolleau Noir'], 'tannat': ['Harriague'], 'carignan-noir': ['Cariñena', 'Carignane', 'Carignano', 'Mazuelo', 'Samsó'], 'uva-di-troia': ['Nero di Troia'], 'negro-amaro': ['Negro Amaro']}
+REGION_NAMES = {'fr-anjou': ['Loire Anjou'], 'fr-cotes-de-provence': ['Provence'], 'it-puglia': ['Apulia']}
 
 
 ORIGINALS = load('pipeline/src/batch15_originals.json')  # the passages behind the plain English texts, copied from the rule books

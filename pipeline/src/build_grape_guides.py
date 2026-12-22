@@ -1889,6 +1889,53 @@ G.update({
 },
 })
 
+WNE15, WSU15, WTR15 = WPR15('Negroamaro', 'Negroamaro'), WPR15('Susumaniello', 'Susumaniello'), WPR15('Uva_di_Troia', 'Uva di Troia')
+SNE15 = S5('https://www.systembolaget.se/9024401', 'L’Archetipo Niuru Maru Negroamaro 2024 (in Swedish)', 'Systembolaget', 'secondary')
+SMS15 = S5('https://sanmarzano.wine/technical-sheet/talo-susumaniello_eng.pdf', 'Talò Susumaniello, Salento IGP: technical sheet', 'San Marzano (producer)', 'secondary')
+SMN15 = S5('https://sanmarzano.wine/technical-sheet/talo-nero-di-troia_eng.pdf', 'Talò Nero di Troia, Puglia IGP: technical sheet', 'San Marzano (producer)', 'secondary')
+GRO15 = S5('https://www.gamberorossointernational.com/?p=370231', 'A full Susumaniello experience', 'Gambero Rosso International', 'secondary')
+TTS15 = S5('https://www.tastingtable.com/1142475/susumaniello-is-the-italian-wine-variety-youre-likely-missing-out-on', 'Susumaniello, the Italian wine variety', 'Tasting Table', 'secondary')
+DIS15 = lambda path, name: S5(f'https://aisitalia.it/Disciplinari/Puglia/{path}.pdf', f'Disciplinare di produzione: {name} (in Italian)', 'Associazione Italiana Sommelier', 'reliable')
+SAL15, BRI15 = DIS15('DOC/Salice%20Salentino', 'Salice Salentino'), DIS15('DOC/Brindisi', 'Brindisi')
+TDO15 = DIS15('DOC/Negroamaro%20di%20Terra%20d%27Otranto', 'Negroamaro di Terra d’Otranto')
+CDN15, CDR15 = DIS15('DOCG/Castel%20del%20Monte%20Nero%20di%20Troia%20Riserva', 'Castel del Monte Nero di Troia Riserva'), DIS15('DOCG/Castel%20del%20Monte%20Rosso%20Riserva', 'Castel del Monte Rosso Riserva')
+PUG15 = S5('https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/24816', 'Puglia: single document (in Italian)', 'European Commission, DG AGRI (eAmbrosia)')
+G.update({
+'negro-amaro': {
+    'grown_in': 'Puglia, in the south of Italy, most of all in Salento',
+    'say': {'na': 'no checked source gives the sound of Negroamaro.', 'src': [WNE15]},
+    'taste': {'text': 'Raspberry, strawberry, cherry, violet, herbs and blood orange. Often earthy, with a bitter touch.', 'src': [SNE15, WNE15]},
+    'serving': {'text': '16–18 °C.', 'src': [SNE15]},
+    'food': {'text': 'Lamb, beef and vegetarian dishes.', 'src': [SNE15]},
+    'food_tags': ['meat', 'vegetables'],
+    'history': {'text': '“Negro” means black. “Amaro” may mean bitter, or it may come from “mavro”, the Greek word for black. The grape could be thousands of years old here, but nobody knows for sure.', 'src': [WNE15]},
+    'about': {'text': 'The grapes have thick, black-violet skins and stand heat and drought well. It is often mixed with Malvasia Nera, which adds scent. It also gives rosé.', 'src': [WNE15]},
+    'try': [{'id': 'it-salice-salentino', 'why': 'The best-known name: at least 75% Negroamaro in the red', 'src': [SAL15]}, {'id': 'it-negroamaro-di-terra-d-otranto', 'why': 'At least 90% Negroamaro', 'src': [TDO15]}, {'id': 'it-brindisi', 'why': 'Red and rosé with at least 70% Negroamaro', 'src': [BRI15]}],
+},
+'susumaniello': {
+    'grown_in': 'Puglia, in the south of Italy, mostly near Brindisi',
+    'say': {'na': 'no checked source gives the sound of Susumaniello.', 'src': [WSU15]},
+    'taste': {'text': 'Flowers, fruit, spice and light balsamic notes. Deep, bright red, with clear tannin and pleasant acidity.', 'src': [SMS15]},
+    'serving': {'text': '16–18 °C.', 'src': [SMS15]},
+    'food': {'text': 'Roast veal, light braised meat, lasagna, pasta with meat sauce, and medium-aged cheese.', 'src': [SMS15]},
+    'food_tags': ['meat', 'pasta', 'cheese'],
+    'history': {'text': 'For a long time it only gave colour to blends. In 1999, the Rubino family began to work with a few old rows of it near Brindisi. Their first wine from this grape alone was sold in 2001.', 'src': [GRO15, TTS15, S5('https://www.gamberorossointernational.com/?p=373317', 'Tenute Rubino and the Susumaniello', 'Gambero Rosso International', 'secondary')]},
+    'about': {'text': 'The name is linked to the word for a little donkey: people say the vine carried as many grapes as a loaded donkey. It ripens late. It also gives rosé and sparkling wine.', 'src': [WSU15, TTS15, GRO15]},
+    'try': [{'id': 'it-brindisi', 'why': 'The rules allow a wine with at least 85% Susumaniello', 'src': [BRI15]}, {'id': 'it-salento', 'why': 'Reds named after the grape', 'src': [SMS15]}, {'id': 'it-puglia', 'why': 'Red and rosé named after the grape', 'src': [PUG15]}],
+},
+'uva-di-troia': {
+    'grown_in': 'Puglia, in the south of Italy, around Andria, Barletta and Bari',
+    'say': {'na': 'no checked source gives the sound of Nero di Troia.', 'src': [WTR15]},
+    'taste': {'text': 'Violet, cherry, blackberry, coriander, black pepper and liquorice. Firm but elegant tannin, and fresh acidity.', 'src': [SMN15]},
+    'serving': {'text': '16–18 °C.', 'src': [SMN15]},
+    'food': {'text': 'Lasagna, pasta with meat sauce, stewed veal, grilled steak and medium-aged cheese.', 'src': [SMN15]},
+    'food_tags': ['pasta', 'meat', 'cheese'],
+    'history': {'text': 'The name probably comes from Troia, a town near Foggia. A legend says that the Greek hero Diomedes founded the town after the fall of ancient Troy.', 'src': [WTR15]},
+    'about': {'text': 'Uva di Troia and Nero di Troia are the same grape. It grows on many kinds of soil and stands the heat of Puglia well. It can stand alone or join Montepulciano and Sangiovese.', 'src': [WTR15]},
+    'try': [{'id': 'it-castel-del-monte-nero-di-troia-riserva', 'why': 'At least 90% Nero di Troia', 'src': [CDN15]}, {'id': 'it-castel-del-monte-rosso-riserva', 'why': 'At least 65% Nero di Troia', 'src': [CDR15]}, {'id': 'it-barletta', 'why': 'A red where this grape leads', 'src': [WTR15]}],
+},
+})
+
 if __name__ == '__main__':
     PRICE_KEY = re.compile(r'price|cost|budget|prix|preis|precio|prezzo', re.I)
     PRICE_VAL = re.compile(r'\b(?:prices?|priced|pricing|per\s+bottle)\b|[€£]\s*\d|\d\s*[€£]|\$\s*\d|\b(?:EUR|USD|GBP)\s*\d|\d\s*(?:EUR|USD|GBP)\b', re.I)
