@@ -6,6 +6,7 @@ field says "Not available" and why. Wording is our own summary of the source, no
 
 Run: python3 pipeline/src/build_curated.py
 """
+from urllib.parse import unquote
 import json, pathlib, re
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
@@ -21,7 +22,7 @@ def S3(url, title, publisher, tier='official'):
     return {**S(url, title, publisher, tier), 'accessed': '2026-12-18'}
 
 
-WIKT3 = lambda word: S3(f'https://en.wiktionary.org/wiki/{word}', f'“{word}”, pronunciation', 'Wiktionary (CC BY-SA 4.0)', 'reliable')
+WIKT3 = lambda word: S3(f'https://en.wiktionary.org/wiki/{word}', f'“{unquote(word)}”, pronunciation', 'Wiktionary (CC BY-SA 4.0)', 'reliable')
 
 
 # ---------------------------------------------------------------- sources (all read on 2026-12-16; Champagne, Barolo, Napa refreshed 2026-12-18)
@@ -62,7 +63,7 @@ VISIT_NAPA = S('https://www.napavalley.com/blog/napa-valley-cabernet-sauvignon/'
 
 
 def WIKT(word):
-    return S(f'https://en.wiktionary.org/wiki/{word}', f'“{word}”, pronunciation', 'Wiktionary (CC BY-SA 4.0)', 'reliable')
+    return S(f'https://en.wiktionary.org/wiki/{word}', f'“{unquote(word)}”, pronunciation', 'Wiktionary (CC BY-SA 4.0)', 'reliable')
 
 
 NA = lambda why: {'na': why}
@@ -481,7 +482,7 @@ C['it-chianti'] = {
 
 # ---- Batch 4, Chunk 1: Spain (2026-12-20) ----
 S4 = lambda url, title, pub, tier='official': {'url': url, 'title': title, 'publisher': pub, 'accessed': '2026-12-20', 'tier': tier}
-WIKT4 = lambda word: S4(f'https://en.wiktionary.org/wiki/{word}', f'“{word}”, pronunciation', 'Wiktionary (CC BY-SA 4.0)', 'reliable')
+WIKT4 = lambda word: S4(f'https://en.wiktionary.org/wiki/{word}', f'“{unquote(word)}”, pronunciation', 'Wiktionary (CC BY-SA 4.0)', 'reliable')
 
 # DO Ribera del Duero
 RD_WINES = S4('https://www.riberadelduero.es/la-do-ribera-del-duero/nuestros-vinos', 'Nuestros vinos (wine types & grape minima)', 'Consejo Regulador D.O. Ribera del Duero')
@@ -649,7 +650,7 @@ C['es-penedes'] = {
 
 # ---- Batch 5, Chunk 1: Italy (2026-12-22) ----
 S5 = lambda url, title, pub, tier='official': {'url': url, 'title': title, 'publisher': pub, 'accessed': '2026-12-22', 'tier': tier}
-WIKT5 = lambda word: S5(f'https://en.wiktionary.org/wiki/{word}', f'“{word}”, pronunciation', 'Wiktionary (CC BY-SA 4.0)', 'reliable')
+WIKT5 = lambda word: S5(f'https://en.wiktionary.org/wiki/{word}', f'“{unquote(word)}”, pronunciation', 'Wiktionary (CC BY-SA 4.0)', 'reliable')
 # article-by-article rules already read for the sommelier layer (data/somm/<id>.json)
 DISC5 = lambda name: {**S5('https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625', f'Disciplinare di produzione: {name}', 'MASAF (Italian Ministry of Agriculture)'), 'accessed': '2026-12-13'}
 
@@ -1027,7 +1028,7 @@ C['fr-muscadet-sevre-et-maine'] = {
     'producers': {'tiers': [], 'note': 'Tiers not given: Muscadet has no official classification of its estates. Any names under “Producers to know” are unranked.'},
 }
 
-WIKTDE = lambda word: S5(f'https://de.wiktionary.org/wiki/{word}', f'“{word}”, pronunciation', 'Wiktionary, German edition (CC BY-SA 4.0)', 'reliable')
+WIKTDE = lambda word: S5(f'https://de.wiktionary.org/wiki/{word}', f'“{unquote(word)}”, pronunciation', 'Wiktionary, German edition (CC BY-SA 4.0)', 'reliable')
 DWI7 = lambda path, title: S5(f'https://www.winesofgermany.com/{path}', title, DWI)
 AREA7 = lambda n, slug, name: DWI7(f'our-regions/growing-area/{n}/{slug}', f'{name} (growing area)')
 GRAPE7 = lambda path, name: DWI7(f'our-wine/grape-varieties/grape-variety/{path}', f'{name} (grape variety)')
@@ -2548,6 +2549,64 @@ C['ar-la-rioja-argentina'] = {
     'foods': ['seafood', 'poultry', 'pasta', 'meat', 'cheese'],
     'try': [{'id': 'ar-salta', 'why': 'Torrontés from even higher vineyards'}, {'id': 'ar-san-juan', 'why': 'The neighbour to the south, known for Syrah'}, {'id': 'ar-mendoza', 'why': 'Argentina’s largest wine region'}],
     'producers': PROD11('La Rioja Argentina'),
+}
+
+EMG16 = S5('https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1142177/1/IGs-RS-Cap5.pdf', 'The wine names of Rio Grande do Sul, chapter 5 (in Portuguese)', 'Embrapa Uva e Vinho')
+EMI16 = S5('https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/543122/1/101652008p.6390.pdf', 'Grape varieties for wine and juice (in Portuguese)', 'Embrapa Uva e Vinho')
+EMT16 = S5('https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/543899/1/temperaturavinho.pdf', 'The serving temperature of wine (in Portuguese)', 'Embrapa Uva e Vinho')
+EMP16 = S5('https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/943803/1/142412012p.12.pdf', 'Pinot Noir in the south of Brazil (in Portuguese)', 'Embrapa Uva e Vinho')
+SGD16 = S5('https://www.decanter.com/wine-travel/south-america/brazil-wineries-serra-gaucha-413347/', 'Serra Gaúcha: travel guide', 'Decanter', 'secondary')
+CGF16 = S5('https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/fichas-tecnicas-de-indicacoes-geograficas/CampanhaGachaalteracao27maio25.pdf', 'Technical sheet: Campanha Gaúcha (in Portuguese)', 'INPI, Brazil')
+CGC16 = S5('https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1186413/1/Cap12-IGCampanha-toniettoEtal.pdf', 'Rule book of the wines of Campanha Gaúcha (in Portuguese)', 'Embrapa Uva e Vinho')
+ELW16 = S5('https://en.wikipedia.org/wiki/Elqui_Valley_(wine_region)', 'Elqui Valley (wine region)', 'Wikipedia', 'secondary')
+ELC16 = S5('https://www.cellartours.com/chile/wine-regions/elqui', 'Elqui: wine region guide', 'Cellar Tours', 'secondary')
+ELM16 = S5('https://www.meteored.cl/noticias/ocio/vinos-de-altura-en-chile-conoce-tres-vinas-emplazadas-a-mas-de-900-metros-de-altitud.html', 'High-altitude wines of Chile (in Spanish)', 'Meteored Chile', 'secondary')
+FAL16 = S5('https://decanter.com/wine-reviews/chile/elqui-valley/falernia-titon-reserva-syrah-elqui-valley-chile-2019-76623', 'Falernia, Titón Reserva Syrah, Elqui Valley 2019', 'Decanter', 'secondary')
+FAM16 = S5('https://www.decanter.com/reviews/elqui-valley/falernia-syrah-elqui-valley-chile-2010/', 'Falernia, Syrah, Elqui Valley 2010', 'Decanter', 'secondary')
+C['br-serra-gaucha'] = {
+    'checked': '2026-12-22',
+    'wine': 'Serra Gaúcha sparkling wine and Merlot', 'colour': 'Sparkling, red and white', 'grape': 'Merlot, Chardonnay, Pinot Noir',
+    'say': [{'text': 'Serra Gaúcha', 'ipa': '/ˈsɛ.ʁɐ ɡaˈu.ʃɐ/', 'easy': 'SEH-hah gah-OO-shah', 'src': [WIKT5('serra'), WIKT5('ga%C3%BAcho')]}],
+    'taste': {'text': 'Brut sparkling wine: lemon, with a little yeast and toast, and crisp acidity. Sweet Moscatel sparkling: flowers. Merlot: raspberry and blackberry.', 'src': [EMG16]},
+    'style': {'text': 'Best known for sparkling wine. The grapes for it are picked early, which suits the humid summers. Merlot is the leading fine red.', 'src': [SGD16, EMP16]},
+    'grapes': {'text': 'Merlot, Chardonnay and Pinot Noir lead the fine wines. American grapes such as Isabella go into grape juice and simple table wine.', 'src': [SGD16, EMP16, EMI16]},
+    'levels': {'text': 'The name Serra Gaúcha is not protected itself. Six smaller areas inside it are, such as Vale dos Vinhedos, Pinto Bandeira and Altos Montes.', 'src': [EMG16]},
+    'area': {'text': 'Green hills in the far south of Brazil, near the town of Bento Gonçalves. About 80% of the wine of the country is made here.', 'src': [SGD16]},
+    'temp': {'text': 'Brut sparkling wine: about 8 °C, says the Brazilian wine institute Embrapa. Colder than that, the bubbles feel sharp.', 'src': [EMT16]},
+    'glass': MIX_GLASS9, 'decant': NO_DEC9('Serra Gaúcha'), 'age': {'text': 'Drink most sparkling wines young. In Vale dos Vinhedos they are best within three years.', 'src': [EMG16]},
+    'food': NA('Not available: the checked pages name no dishes for the wines of Serra Gaúcha.'),
+    'try': [{'id': 'br-vale-dos-vinhedos', 'why': 'The first protected wine name of Brazil, inside Serra Gaúcha'}, {'id': 'br-campanha-gaucha', 'why': 'Warmer and drier, on the border with Uruguay'}],
+    'producers': PROD11('Serra Gaúcha'),
+}
+C['br-campanha-gaucha'] = {
+    'checked': '2026-12-22',
+    'wine': 'Campanha Gaúcha Tannat', 'colour': 'Red, white, rosé and sparkling', 'grape': 'Tannat, Cabernet Sauvignon, Chardonnay',
+    'say': [{'text': 'Campanha Gaúcha', 'ipa': '/kɐ̃ˈpɐ̃.ɲɐ ɡaˈu.ʃɐ/', 'easy': 'kahm-PAH-nyah gah-OO-shah', 'src': [WIKT5('campanha'), WIKT5('ga%C3%BAcho')]}],
+    'taste': {'text': 'Reds: ripe fruit and a soft, full body. Tannat adds mint and spice. Chardonnay smells of pineapple.', 'src': [EMG16]},
+    'style': {'text': 'Soft reds with a good body, and light, easy whites to drink young. Tannat is the strong one, with a deep colour and firm tannins. Sparkling wines are light and fresh.', 'src': [EMG16]},
+    'grapes': {'text': 'Main reds: Merlot, Cabernet Sauvignon and Tannat. Main white: Chardonnay. The rules allow 36 grapes, all of them European.', 'src': [CGC16, CGF16]},
+    'levels': {'text': 'One protected name (an IP, a “place of origin”), with no steps inside it.', 'src': [CGF16]},
+    'area': {'text': 'Open grassland in the far south of Brazil, on the borders with Uruguay and Argentina. It is the warmest wine region in the south of the country.', 'src': [EMG16]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Campanha Gaúcha'),
+    'age': {'text': 'Most whites are made to drink young. Tannat can age longer and grows more complex.', 'src': [EMG16]},
+    'food': NA('Not available: the checked pages name no dishes for the wines of Campanha Gaúcha.'),
+    'try': [{'id': 'br-serra-gaucha', 'why': 'Cooler, wetter hills, known for sparkling wine'}, {'id': 'fr-madiran', 'why': 'The French home of Tannat'}],
+    'producers': PROD11('Campanha Gaúcha'),
+}
+C['cl-valle-del-elqui'] = {
+    'checked': '2026-12-22',
+    'wine': 'Elqui Syrah', 'colour': 'Red and white', 'grape': 'Syrah, Sauvignon Blanc, Chardonnay',
+    'say': [{'text': 'Elqui', 'ipa': '/ˈelki/', 'easy': 'EL-kee', 'src': [WIKT5('Elqui')]}],
+    'taste': {'text': 'Syrah: black fruit, black pepper and herbs, spicy and savoury.', 'src': [FAL16, FAM16]},
+    'style': {'text': 'Peppery reds and fresh whites. Strong sun gives a lot of fruit, and cool nights keep the wines fresh.', 'src': [ELC16, WOC10]},
+    'grapes': {'text': 'Syrah leads the reds and Sauvignon Blanc the whites. Chardonnay, Carménère and Pinot Noir grow here too. Muscat goes into pisco, a strong drink.', 'src': [WOC10, ELC16]},
+    'levels': {'text': 'One official wine area (D.O.). The name says where the grapes grew, not how good the wine is.', 'src': [S5('https://www.sag.gob.cl/sites/default/files/decreto_ndeg_464.pdf', 'Decreto N° 464 (in Spanish)', 'Servicio Agrícola y Ganadero (SAG), Chile')]},
+    'area': {'text': 'A narrow desert valley in the north of Chile, famous for its clear skies and star watching. Vines grow from near the ocean up to about 2,000 m.', 'src': [WOC10, ELW16, ELM16]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Elqui'), 'age': NO_AGE9('Elqui'),
+    'food': {'text': 'Syrah: a big piece of grilled meat, or game such as venison.', 'src': [FAL16, FAM16]},
+    'foods': ['meat'],
+    'try': [{'id': 'cl-valle-de-casablanca', 'why': 'Fresh whites, cooled by the ocean'}, {'id': 'ar-san-juan', 'why': 'Syrah from the other side of the Andes'}],
+    'producers': PROD11('Elqui'),
 }
 
 FOOD_TAGS = {'meat': 'Red meat and grills', 'poultry': 'Poultry and veal', 'pork': 'Pork and charcuterie', 'seafood': 'Fish and seafood',

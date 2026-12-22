@@ -48,7 +48,8 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "all content groups"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -87,5 +88,106 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "In the 20th century, farmers in Elqui grew Muscat grapes for pisco, the strong drink of Chile. Vineyards for wine followed in the 1990s, when wineries looked for new places outside the centre of the country. Chile put the valley on its official wine map in 1994. Viña Falernia was one of the pioneers.",
+  "key_dates": [
+   {
+    "year": 1994,
+    "event": "Chile puts Valle del Elqui on its wine map (Decreto 464)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.cellartours.com/chile/wine-regions/elqui",
+    "title": "Elqui: wine region guide",
+    "publisher": "Cellar Tours",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Elqui_Valley_(wine_region)",
+    "title": "Elqui Valley (wine region)",
+    "publisher": "Wikipedia",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=13601",
+    "title": "Decreto 464 de 1994, consolidated text (in Spanish)",
+    "publisher": "Biblioteca del Congreso Nacional de Chile (LeyChile)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "Summary, in our own words, of texts by Wines of Chile, Cellar Tours and Wikipedia.\n\nThe narrow valley lies about 400 km north of Santiago, at the southern edge of the Atacama Desert. It runs from the Pacific Ocean up into the Andes. The skies are so clear that some of the most important observatories in the world stand here.\n\nLess than 100 mm of rain falls in a year, so the vines drink melted snow from the mountains. Days are sunny, nights are cool, and strong winds blow from the sea and the mountains. Vines grow up to about 2,000 m, and one estate goes even a little higher. Clay, silt and chalk are found in the soils, with thin granite further inland.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.winesofchile.org/winegrowing-regions/",
+     "title": "Winegrowing Regions",
+     "publisher": "Wines of Chile",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.cellartours.com/chile/wine-regions/elqui",
+     "title": "Elqui: wine region guide",
+     "publisher": "Cellar Tours",
+     "accessed": "2026-12-22",
+     "tier": "secondary"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Elqui_Valley_(wine_region)",
+     "title": "Elqui Valley (wine region)",
+     "publisher": "Wikipedia",
+     "accessed": "2026-12-22",
+     "tier": "secondary"
+    },
+    {
+     "url": "https://www.meteored.cl/noticias/ocio/vinos-de-altura-en-chile-conoce-tres-vinas-emplazadas-a-mas-de-900-metros-de-altitud.html",
+     "title": "High-altitude wines of Chile (in Spanish)",
+     "publisher": "Meteored Chile",
+     "accessed": "2026-12-22",
+     "tier": "secondary"
+    }
+   ]
+  }
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“Valle del Elqui” on the label",
+     "rule": "At least 75% of the wine must come from grapes grown in the area (Decreto 464, Article 3)."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 75% of the wine must be that grape, and it must be on the decree’s list for wines with a denomination of origin."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "At least 75% of the wine must be from that harvest (Article 5)."
+    },
+    {
+     "term": "“Embotellado en Origen” (bottled at origin)",
+     "rule": "The winery must own or hold the vineyards and the bottling plant, both inside the area, and make, bottle and store the wine itself in one continuous process (Article 6)."
+    }
+   ],
+   "note": "The law sets no yield or ageing time for this area alone."
+  },
+  "sources": [
+   {
+    "url": "https://www.sag.gob.cl/sites/default/files/decreto_ndeg_464.pdf",
+    "title": "Decreto N° 464: zonificación vitícola y denominación de origen (in Spanish)",
+    "publisher": "Servicio Agrícola y Ganadero (SAG), Chile",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }

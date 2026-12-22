@@ -5,7 +5,8 @@ import batch10_south as b10
 import batch13_england_canada as b13
 import batch14_asia as b14
 from batch9_usa import S
-from batch10_south import AR_RULES, INVL, UCOB, WOFA
+from batch9_usa import RULE
+from batch10_south import AR_RULES, CL_RULES, CLBCN, CLLAW, CTR, INVL, UCOB, WOC, WOFA
 
 INVS = S('https://argentina.gob.ar/sites/default/files/2018/10/anuario_superficie_2024.pdf', 'Informe anual de superficie 2024 (in Spanish)', 'Instituto Nacional de Vitivinicultura (INV), Argentina')
 INVI = S('https://www.argentina.gob.ar/sites/default/files/2022/04/i.g._y_d.o.c._de_la_republica_argentina.pdf', 'Indicaciones Geográficas y Denominaciones de Origen (in Spanish)', 'Instituto Nacional de Vitivinicultura (INV), Argentina')
@@ -16,6 +17,26 @@ SJP = S('https://api.winesofargentina.org/uploads/web/regiones/cuyo/san-juan/pdf
 LRB = S('https://blog.winesofargentina.com/?p=20980', 'La Rioja and the Famatina Valley', 'Wines of Argentina')
 LRV = S('https://blog.winesofargentina.com/?p=15342', 'The valleys of La Rioja', 'Wines of Argentina')
 LRP = S('https://api.winesofargentina.org/uploads/web/regiones/cuyo/la-rioja/pdf/PROVINCE-LA-RIOJA-ENG.pdf', 'La Rioja (INV figures, end of 2024)', 'Wines of Argentina')
+
+BRF = S('https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/fichas-tecnicas-de-indicacoes-geograficas/CampanhaGachaalteracao27maio25.pdf', 'Technical sheet: Campanha Gaúcha (in Portuguese)', 'Instituto Nacional da Propriedade Industrial (INPI), Brazil')
+BRC = S('https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1186413/1/Cap12-IGCampanha-toniettoEtal.pdf', 'Rule book of the wines of Campanha Gaúcha (in Portuguese)', 'Embrapa Uva e Vinho')
+BRG = S('https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1142177/1/IGs-RS-Cap5.pdf', 'The wine names of Rio Grande do Sul, chapter 5 (in Portuguese)', 'Embrapa Uva e Vinho')
+BRM = S('https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/542747/1/cir076.pdf', 'Monte Belo: the character of the area (Circular Técnica 76, in Portuguese)', 'Embrapa Uva e Vinho')
+BRT = S('https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/539833/1/61232003p.9.pdf', 'A new crop of Brazilian wines (in Portuguese)', 'Jorge Tonietto, Embrapa Uva e Vinho')
+BRI = S('https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/543122/1/101652008p.6390.pdf', 'Grape varieties for wine and juice (in Portuguese)', 'Embrapa Uva e Vinho')
+BRD = S('https://www.decanter.com/wine-travel/south-america/brazil-wineries-serra-gaucha-413347/', 'Serra Gaúcha: travel guide', 'Decanter', 'secondary')
+ELW = S('https://en.wikipedia.org/wiki/Elqui_Valley_(wine_region)', 'Elqui Valley (wine region)', 'Wikipedia', 'secondary')
+ELC = S('https://www.cellartours.com/chile/wine-regions/elqui', 'Elqui: wine region guide', 'Cellar Tours', 'secondary')
+ELM = S('https://www.meteored.cl/noticias/ocio/vinos-de-altura-en-chile-conoce-tres-vinas-emplazadas-a-mas-de-900-metros-de-altitud.html', 'High-altitude wines of Chile (in Spanish)', 'Meteored Chile', 'secondary')
+
+# Serra Gaúcha is the well-known wine region; Brazil protects smaller areas inside it, not the name itself
+b13.LIKE['BR'] = ('br-pinto-bandeira', 'Brazil')
+NEW = {
+    'br-serra-gaucha': {'name': 'Serra Gaúcha', 'country': 'BR', 'geonames': (6319219, 'Bento Gonçalves'), 'xy': (-51.51917, -29.17139), 'half': 0.4, 'level': 'Wine-growing area', 'status': 'none_found',
+        'scheme': 'Hill country in Rio Grande do Sul; Brazil registers smaller wine areas inside it',
+        'status_note': 'Serra Gaúcha is the common name of the region. The protected names are smaller areas inside it: Vale dos Vinhedos, Pinto Bandeira, Altos de Pinto Bandeira, Altos Montes, Monte Belo and Farroupilha.',
+        'sources': [BRG, BRM], 'grapes_why': 'Each protected area inside Serra Gaúcha has its own grape list; the region as a whole has none.'},
+}
 
 NEW_GRAPES = {
     'moscatel-rosado': {'prime': 'MOSCATEL ROSADO', 'name': 'Moscatel Rosado', 'vivc': 8040, 'colour': 'rose', 'country': 'ARGENTINA', 'species': 'VITIS VINIFERA LINNÉ SUBSP. SATIVA (DE CANDOLLE) HEGI', 'cls': 'vinifera',
@@ -42,14 +63,42 @@ R = {
         'land': ('Summary, in our own words, of three texts by Wines of Argentina.\n\nMost vineyards lie in the Famatina Valleys, in the west of the province, between two mountain chains: the Sierra de Velasco and the Sierra de Famatina. Vines grow from 770 m up to 1,850 m. Chilecito lies at about 900 m, Chañarmuyo at about 1,600 m.\n\nThe climate is warm and dry, with about 130 mm of rain a year. The high mountains bring cool nights.', [LRP, LRV, LRB]),
         'rules': AR_RULES('La Rioja Argentina'), 'law': [INVL], 'search': ['la rioja argentina', 'famatina', 'chilecito wine'],
     },
+    # ---- chunk 2 ----
+    'br-campanha-gaucha': {
+        'history': ('Jesuits from Spain and settlers from Portugal brought vines here long ago, for their own use. Around 1900 there was some wine in Uruguaiana and Bagé. The wine region of today began in the 1970s, when investors planted large vineyards in Santana do Livramento. After 2000 it grew quickly. The growers formed an association in 2010, and Brazil protected the name in 2020.',
+                    [(1970, 'Large vineyards are planted from the 1970s on'), (2010, 'The growers form an association'), (2020, 'Brazil protects the name (5 May)'), (2025, 'The registration is changed (27 May)')], [BRG, BRC, BRF]),
+        'land': ('Summary, in our own words, of two texts by Embrapa, the Brazilian farm research institute, and of the INPI sheet.\n\nThe area covers 44,365 km² in the south-west of Rio Grande do Sul, along the borders with Uruguay and Argentina. It is open grassland, called pampa, with low, round hills.\n\nMost vineyards lie on gentle slopes between 160 and 220 m. It is the warmest wine region in the south of Brazil, and drier than the others there. Summers are sunny. The vineyard soils are mostly deep, drain well and are not very fertile. In 2015 there were more than 1,500 hectares of vines.', [BRG, BRC, BRF]),
+        'rules': [RULE('Grapes', 'All of them must grow inside the area. Only European wine grapes (Vitis vinifera) from the official list; no American grapes or hybrids.'), RULE('One grape or a year on the label', 'At least 85% of that grape or that harvest'),
+                  RULE('Vines', 'Trained upright on wires (espaldeira)'), RULE('Check', 'Each wine must pass a laboratory test and a tasting')],
+        'law': [BRC, BRF], 'search': ['campanha gaucha', 'campanha wine', 'santana do livramento'],
+    },
+    'cl-valle-del-elqui': {
+        'history': ('In the 20th century, farmers in Elqui grew Muscat grapes for pisco, the strong drink of Chile. Vineyards for wine followed in the 1990s, when wineries looked for new places outside the centre of the country. Chile put the valley on its official wine map in 1994. Viña Falernia was one of the pioneers.',
+                    [(1994, 'Chile puts Valle del Elqui on its wine map (Decreto 464)')], [ELC, ELW, CLBCN]),
+        'land': ('Summary, in our own words, of texts by Wines of Chile, Cellar Tours and Wikipedia.\n\nThe narrow valley lies about 400 km north of Santiago, at the southern edge of the Atacama Desert. It runs from the Pacific Ocean up into the Andes. The skies are so clear that some of the most important observatories in the world stand here.\n\nLess than 100 mm of rain falls in a year, so the vines drink melted snow from the mountains. Days are sunny, nights are cool, and strong winds blow from the sea and the mountains. Vines grow up to about 2,000 m, and one estate goes even a little higher. Clay, silt and chalk are found in the soils, with thin granite further inland.', [WOC, ELC, ELW, ELM]),
+        'rules': CL_RULES('Valle del Elqui'), 'law': [CLLAW], 'search': ['elqui', 'elqui valley'],
+    },
 }
-KNOWN_AS = {'criolla-grande-sanjuanina': ['Criolla Grande Sanjuanina', 'Criolla Sanjuanina'], 'pedro-gimenez': ['Pedro Jiménez'], 'moscatel-rosado': ['Moscatel Rosada', 'Moscatel Rosada de Talca']}
+# the new area, in the form batch 13 uses for areas without a register entry
+SG = {
+    'history': ('Farmers from Germany settled here from 1824, and farmers from northern Italy from 1875. The Italians brought their wine culture, and the American grape Isabella became the base of Brazilian wine. Over time it became the largest wine region of Brazil. From the 1970s, wineries planted more European grapes for fine wine. In 2002, Vale dos Vinhedos became the first protected wine name of the country.',
+                [(1875, 'Farmers from northern Italy settle in the hills'), (1970, 'More European grapes from the 1970s on'), (2002, 'Vale dos Vinhedos becomes the first protected wine name of Brazil')], [BRG, BRT, BRI, BRD, S('https://en.wikipedia.org/wiki/Serra_Ga%C3%BAcha', 'Serra Gaúcha', 'Wikipedia', 'secondary')]),
+    'land': ('Summary, in our own words, of two texts by Embrapa, the Brazilian farm research institute.\n\nSerra Gaúcha is hill country in the north-east of Rio Grande do Sul, about two hours by car from Porto Alegre. The wine areas lie between about 120 and 885 m, many of them above 400 m, on hills of volcanic rock.\n\nSummers are mild and humid. About 1,770 mm of rain falls in a year, spread over all twelve months. Growers do not need to water the vines, but rain near the harvest can make a year difficult. Grapes for sparkling wine are picked early, which suits this climate.', [BRG, BRM, BRD]),
+    'styles': {'rules': {'ageing': [], 'note': 'No rules exist for Serra Gaúcha as a whole. Each protected area inside it has its own rule book.'}, 'sources': [BRG]},
+    'producers': (['Almaúnica', 'Casa Perini', 'Cave Geisse', 'Lidio Carraro', 'Miolo', 'Pizzato', 'Salton'], BRD, 'The wineries visited in one travel guide, in A–Z order; not a ranking.'),
+    'search': ['Serra Gaucha', 'Bento Gonçalves', 'Bento Goncalves', 'Garibaldi', 'Caxias do Sul'],
+}
+KNOWN_AS = {'criolla-grande-sanjuanina': ['Criolla Grande Sanjuanina', 'Criolla Sanjuanina'], 'pedro-gimenez': ['Pedro Jiménez'], 'moscatel-rosado': ['Moscatel Rosada', 'Moscatel Rosada de Talca'],
+            'isabella': ['Isabel', 'Uva Fragola'], 'niagara': ['Niágara Branca'], 'ancellotta': ['Lancellotta']}
 
 if __name__ == '__main__':
     for gid, x in NEW_GRAPES.items():
         b14.new_grape(gid, x)
     for rid, x in R.items():
         b10.apply(rid, x)
-    b13.A, b13.KNOWN_AS = R, KNOWN_AS
+    for rid, x in NEW.items():
+        b13.new_area(rid, x)
+    b13.area('br-serra-gaucha', SG)
+    b13.A, b13.KNOWN_AS = {**R, 'br-serra-gaucha': SG}, KNOWN_AS
     b13.names()
-    print(len(R), 'regions')
+    print(len(R) + len(NEW), 'regions')

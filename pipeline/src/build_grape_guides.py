@@ -4,6 +4,7 @@ Every line is TYPICAL guidance from a named wine body or reliable source, summar
 Where-it-is-planted and where-the-rules-allow-it come from the atlas's own data (planted.json, the permitted lists).
 Read 2026-12-17. Output: data/web/grape_guides.json
 """
+from urllib.parse import unquote
 import json, re
 from pathlib import Path
 
@@ -367,7 +368,7 @@ G = {
 
 # ---- Batch 5, Chunk 1: Italy (2026-12-22) ----
 S5 = lambda url, title, publisher, tier='official': {'url': url, 'title': title, 'publisher': publisher, 'accessed': '2026-12-22', 'tier': tier}
-WIKT5 = lambda word: S5(f'https://en.wiktionary.org/wiki/{word}', f'“{word}”, pronunciation', 'Wiktionary (CC BY-SA 4.0)', 'reliable')
+WIKT5 = lambda word: S5(f'https://en.wiktionary.org/wiki/{word}', f'“{unquote(word)}”, pronunciation', 'Wiktionary (CC BY-SA 4.0)', 'reliable')
 WP5 = lambda page, name: S5(f'https://en.wikipedia.org/wiki/{page}', f'{name} (pronunciation)', 'Wikipedia (CC BY-SA 4.0)', 'reliable')
 VIVC5 = lambda n, name: S5(f'https://www.vivc.de/index.php?r=passport%2Fview&id={n}', f'VIVC passport {n} — {name}', 'Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof', 'scholarly')
 DISC5 = lambda name: {**S5('https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625', f'Disciplinare di produzione: {name}', 'MASAF (Italian Ministry of Agriculture)'), 'accessed': '2026-12-13'}
@@ -671,7 +672,7 @@ G.update({
 
 # ---------------------------------------------------------------- Batch 7 (22 Dec 2026): Germany and Austria
 DWI5 = 'Deutsches Weininstitut (Wines of Germany)'
-WIKTDE = lambda word: S5(f'https://de.wiktionary.org/wiki/{word}', f'“{word}”, pronunciation', 'Wiktionary, German edition (CC BY-SA 4.0)', 'reliable')
+WIKTDE = lambda word: S5(f'https://de.wiktionary.org/wiki/{word}', f'“{unquote(word)}”, pronunciation', 'Wiktionary, German edition (CC BY-SA 4.0)', 'reliable')
 DW7 = lambda path, title: S5(f'https://www.winesofgermany.com/{path}', title, DWI5)
 D7 = lambda path, name: DW7(f'our-wine/grape-varieties/grape-variety/{path}', f'{name} (grape variety)')
 D_TEMP = DW7('our-wine/wine-tasting/wine-tasting/170/wine-tasting', 'Wine tasting (serving temperatures)')
@@ -1943,7 +1944,7 @@ PAR16 = S5('https://www.argentina.gob.ar/sites/default/files/identity_and_parent
 MAR16 = S5('https://dutchwineapprentice.com/review/pedro-ximenez-2021-martino-wines/', 'Martino Wines, white from the Uco Valley 2021', 'Dutch Wine Apprentice', 'secondary')
 NKD16 = S5('https://us.nakedwines.com/wines/mauricio-lorca-moscatel-rosado-2020', 'Mauricio Lorca Moscatel Rosado 2020', 'Naked Wines', 'secondary')
 JAM16 = S5('https://jamaicaobserver.com/food/criolla-argentinas-historical-native-variety', 'Criolla: Argentina’s historical native variety', 'Jamaica Observer', 'secondary')
-WKT16 = lambda w: S5(f'https://en.wiktionary.org/wiki/{w}', f'“{w}”, pronunciation', 'Wiktionary (CC BY-SA 4.0)', 'reliable')
+WKT16 = lambda w: S5(f'https://en.wiktionary.org/wiki/{w}', f'“{unquote(w)}”, pronunciation', 'Wiktionary (CC BY-SA 4.0)', 'reliable')
 G.update({
 'criolla-grande-sanjuanina': {
     'grown_in': 'Argentina, almost all of it in Mendoza (11,322 of 11,695 ha)',
@@ -1976,6 +1977,52 @@ G.update({
     'history': {'text': 'An old grape of South America. One parent is Muscat of Alexandria; the other is not known. In Chile it is one of the grapes allowed for pisco, a strong drink made from wine.', 'src': [PAR16, VIVC9(8040, 'Moscatel Rosado')]},
     'about': {'text': 'The big, tight bunches have pink grapes with a hard skin. People eat them fresh, but most go into simple wine. The vine cannot set fruit alone: it needs other vines nearby. In Mendoza it often grows mixed with Criolla Grande, Cereza and Pedro Giménez.', 'src': [IVM16]},
     'try': [{'id': 'ar-mendoza', 'why': 'Home of almost all of it', 'src': [INS16]}],
+},
+})
+
+IVA16 = S5('https://www.argentina.gob.ar/sites/default/files/2018/10/ancellotta_2022.pdf', 'Ancellotta: grape report 2022 (in Spanish)', 'Instituto Nacional de Vitivinicultura (INV), Argentina')
+ANV16 = S5('https://www.vinerra.com/education/wines/ancellotta-an-in-depth-wine-profile', 'Ancellotta: an in-depth wine profile', 'Vinerra', 'secondary')
+ANW16 = S5('https://en.wikipedia.org/wiki/Ancellotta', 'Ancellotta', 'Wikipedia', 'secondary')
+EMI16 = S5('https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/543122/1/101652008p.6390.pdf', 'Grape varieties for wine and juice (in Portuguese)', 'Embrapa Uva e Vinho')
+ISW16 = S5('https://en.wikipedia.org/wiki/Isabella_(grape)', 'Isabella (grape)', 'Wikipedia', 'secondary')
+ISF16 = S5('https://lifeinitaly.com/?p=98819', 'Fragolino wine', 'Life in Italy', 'secondary')
+NIW16 = S5('https://en.wikipedia.org/wiki/Niagara_(grape)', 'Niagara (grape)', 'Wikipedia', 'secondary')
+NID16 = S5('https://shopsenecawine.com/pages/widmer-lake-niagara-white', 'Widmer Lake Niagara White', 'Seneca Wine and Liquor, New York', 'secondary')
+CGC16 = S5('https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1186413/1/Cap12-IGCampanha-toniettoEtal.pdf', 'Rule book of the wines of Campanha Gaúcha (in Portuguese)', 'Embrapa Uva e Vinho')
+G.update({
+'ancellotta': {
+    'grown_in': 'Emilia-Romagna in Italy, and Argentina (2,429 ha)',
+    'say': {'text': 'Ancellotta', 'na': 'The checked pages show no pronunciation for this grape name.', 'src': [ANW16, ANV16]},
+    'taste': {'text': 'Plum, blackberry and blueberry, with violets and a little spice. Very dark, with ripe tannins and low acidity.', 'src': [ANV16]},
+    'serving': {'text': 'About 18 °C, in a large red-wine glass.', 'src': [ANV16]},
+    'food': {'text': 'Steak, slow-cooked meat, sausage casserole, lasagne, or old Parmesan cheese.', 'src': [ANV16]},
+    'food_tags': ['meat', 'pork', 'pasta', 'cheese'],
+    'history': {'text': 'An old grape of Emilia, in the north of Italy. It is said to be named after the Lancellotti family. In Argentina the planted area grew more than five times in Mendoza in about ten years.', 'src': [ANV16, IVA16]},
+    'about': {'text': 'Winemakers use it like ink: a small part makes a pale red wine dark. In Italy it goes into some kinds of Lambrusco. In Brazil and Argentina some wineries also bottle it alone.', 'src': [ANW16, ANV16, IVA16]},
+    'try': [{'id': 'it-reggiano', 'why': 'Lambrusco country; the rules allow this grape', 'src': [ANW16]}, {'id': 'ar-mendoza', 'why': 'Most of the Argentine vines, 2,043 hectares in 2022', 'src': [IVA16]}, {'id': 'br-campanha-gaucha', 'why': 'On the list of allowed grapes', 'src': [CGC16]}],
+},
+'isabella': {
+    'also_called': 'Isabel (Brazil); Uva Fragola, “strawberry grape” (Italy)',
+    'grown_in': 'Southern Brazil, above all Rio Grande do Sul',
+    'say': {'text': 'Isabella', 'ipa': '/ɪzəˈbɛlə/ (English)', 'easy': 'iz-uh-BEL-uh', 'src': [WKT16('Isabella')]},
+    'taste': {'text': 'Strawberry and fresh grape juice, often a little sweet. This special taste is typical of American grapes.', 'src': [ISF16, EMI16]},
+    'serving': {'na': 'no reliable checked source gives a serving temperature for Isabella.', 'src': [ISF16, EMI16]},
+    'food': {'na': 'no reliable checked source names dishes for Isabella.', 'src': [ISF16, EMI16]},
+    'history': {'text': 'It was found in South Carolina before 1800, a natural cross of a wild American vine and a European one. DNA tests show that the European parent is Petit Meslier. It came to the south of Brazil around 1840, and Brazilian wine was built on it.', 'src': [EMI16, ISW16, VIVC9(5560, 'Isabella')]},
+    'about': {'text': 'In Brazil it gives grape juice, simple red wine and table grapes. In Italy, Fragolino was made from it, and in Austria, Uhudler. France has not allowed new vines of it since the 1930s.', 'src': [EMI16, ISW16, ISF16]},
+    'try': [{'id': 'br-serra-gaucha', 'why': 'The first grape of the Italian settlers', 'src': [EMI16]}, {'id': 'ar-colonia-caroya', 'why': 'A corner of Argentina where it is common', 'src': [INS16]}],
+},
+'niagara': {
+    'also_called': 'Niágara Branca (Brazil); White Concord',
+    'grown_in': 'New York State and other parts of the United States, southern Brazil and Japan',
+    'say': {'text': 'Niagara', 'ipa': '/naɪˈæɡ(ə)ɹə/ (English)', 'easy': 'nye-AG-ruh', 'src': [WKT16('Niagara')]},
+    'taste': {'text': 'Like fresh green grapes and white grape juice, with a little apple or pear. Often semi-sweet, with low acidity.', 'src': [NID16]},
+    'serving': {'text': 'Well chilled, about 7–10 °C, says a wine shop in New York State. No special glass is needed.', 'src': [NID16]},
+    'food': {'text': 'Fresh fruit with Brie or Cheddar, sweet-and-sour chicken, spicy food, or a fruit tart.', 'src': [NID16]},
+    'food_tags': ['cheese', 'poultry'],
+    'history': {'text': 'It was bred in Niagara County, New York, in 1868, from Concord and Cassady. It came to São Paulo in Brazil in 1894.', 'src': [EMI16, VIVC9(8537, 'Niagara')]},
+    'about': {'text': 'A white American grape. It is the leading green grape of the United States for juice, jam, wine and the table. In Brazil the white kind mostly becomes wine. A pink kind, Niágara Rosada, is a popular table grape there.', 'src': [NIW16, EMI16]},
+    'try': [{'id': 'us-finger-lakes', 'why': 'Home of a well-known semi-sweet Niagara', 'src': [NID16]}, {'id': 'jp-hokkaido', 'why': 'The rules of this Japanese area allow it', 'src': [HK_PC]}],
 },
 })
 

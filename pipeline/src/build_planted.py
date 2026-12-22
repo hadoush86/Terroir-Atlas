@@ -241,6 +241,7 @@ US9_PLANTED = {
     'traminette': [['us-finger-lakes', None, 'Finger Lakes, its principal AVA (no current area in the checked sources; New York Wine & Grape Foundation)']],
 }
 AMER16_PLANTED = {
+    'ancellotta': [['ar-mendoza', None, 'Mendoza (2,043 ha; INV 2022)'], ['ar-san-juan', None, 'San Juan (246 ha; INV 2022)']],
     'criolla-grande-sanjuanina': [['ar-mendoza', None, 'Mendoza (11,322 ha; INV 2024)'], ['ar-san-juan', None, 'San Juan (345 ha; INV 2024)']],
     'pedro-gimenez': [['ar-mendoza', None, 'Mendoza (6,417 ha; INV 2024)'], ['ar-san-juan', None, 'San Juan (1,925 ha; INV 2024)']],
     'moscatel-rosado': [['ar-mendoza', None, 'Mendoza (4,253 ha; INV 2024)'], ['ar-san-juan', None, 'San Juan (37 ha; INV 2024)']],
