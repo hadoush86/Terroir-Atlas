@@ -2666,6 +2666,10 @@ C['cl-valle-del-limari'] = {
     'producers': PROD11('Limarí'),
 }
 
+# Tier 2-1: sourced and general-guide fills for the rows that were empty
+import t2_gaps
+t2_gaps.apply(C)
+
 FOOD_TAGS = {'meat': 'Red meat and grills', 'poultry': 'Poultry and veal', 'pork': 'Pork and charcuterie', 'seafood': 'Fish and seafood',
              'pasta': 'Pasta and pizza', 'veg': 'Salads and vegetables', 'cheese': 'Cheese'}
 

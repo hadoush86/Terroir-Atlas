@@ -1,0 +1,132 @@
+"""Tier 2-1 (22 Dec 2026): fills for the empty Serving, keeping, food and pronunciation rows of the full region pages.
+
+Three kinds of answer, never mixed up:
+  1. sourced for the region (a wine body, a producer or a named guide that speaks of this place),
+  2. a general guide, marked 'general': True, which the page labels "general guide",
+  3. no answer: the field is left out here and the page keeps its honest "Not available".
+A fill may only go where the page had a gap: apply() stops the build otherwise, so nothing sourced is overwritten.
+"""
+from urllib.parse import quote
+
+S = lambda url, title, pub, tier='official': {'url': url, 'title': title, 'publisher': pub, 'accessed': '2026-12-22', 'tier': tier}
+WIKT = lambda w: S(f'https://en.wiktionary.org/wiki/{quote(w)}', f'“{w}”, pronunciation', 'Wiktionary (CC BY-SA 4.0)', 'reliable')
+WP = lambda page, name: S(f'https://en.wikipedia.org/wiki/{quote(page)}', f'{name} (pronunciation)', 'Wikipedia (CC BY-SA 4.0)', 'reliable')
+T = lambda text, *src: {'text': text, 'src': list(src)}
+G = lambda text, *src: {'text': text, 'general': True, 'src': list(src)}
+
+# "How to serve" cards of Wine Folly's grape guides, read on 22 Dec 2026: name shown, time in a decanter (0 = none), years
+CARDS = {
+    'agiorgitiko': ('Agiorgitiko', 60, '10 or more'), 'blaufrankisch': ('Blaufränkisch', 30, '5–10'), 'bonarda': ('Bonarda', 30, '5–10'),
+    'cabernet-franc': ('Cabernet Franc', 30, '5–10'), 'cabernet-sauvignon': ('Cabernet Sauvignon', 60, '10 or more'),
+    'carignan': ('Carignan', 30, '5–10'), 'carmenere': ('Carménère', 30, '5–10'), 'chardonnay': ('Chardonnay', 0, '5–10'),
+    'chenin-blanc': ('Chenin Blanc', 0, '10 or more'), 'cinsault': ('Cinsault', 30, '5–10'), 'concord': ('Concord', 30, '1–3'),
+    'cortese': ('Cortese', 0, '3–5'), 'furmint': ('Furmint', 0, '10 or more'), 'garganega': ('Garganega', 0, '5–10'),
+    'gamay': ('Gamay', 30, '3–5'), 'gewurztraminer': ('Gewürztraminer', 0, '3–5'), 'godello': ('Godello', 0, '3–5'),
+    'grenache': ('Grenache', 30, '10 or more'), 'gruner-veltliner': ('Grüner Veltliner', 0, '10 or more'), 'malbec': ('Malbec', 30, '5–10'),
+    'mencia': ('Mencía', 60, '5–10 or more'), 'merlot': ('Merlot', 30, '10 or more'), 'montepulciano': ('Montepulciano', 60, '10 or more'),
+    'negroamaro': ('Negroamaro', 30, '5–10'), 'nero-davola': ('Nero d’Avola', 60, '10 or more'), 'frappato': ('Frappato', 0, '1–3'),
+    'nerello-mascalese': ('Nerello Mascalese', 30, '10 or more'), 'pais': ('País', 30, '1–3'), 'pinot-noir': ('Pinot Noir', 30, '10 or more'),
+    'riesling': ('Riesling', 0, '10 or more'), 'sagrantino': ('Sagrantino', 60, '10 or more'), 'sangiovese': ('Sangiovese', 30, '10 or more'),
+    'sauvignon-blanc': ('Sauvignon Blanc', 0, '3–5'), 'semillon': ('Semillon', 0, '5–10'), 'silvaner': ('Silvaner', 0, '3–5'),
+    'syrah': ('Syrah', 60, '10 or more'), 'tannat': ('Tannat', 60, '10 or more'), 'tempranillo': ('Tempranillo', 60, '10 or more'),
+    'torrontes': ('Torrontés', 0, '3–5'), 'touriga-nacional': ('Touriga Nacional', 60, '10 or more'),
+    'trebbiano-toscano': ('Trebbiano', 0, '3–5'), 'verdejo': ('Verdejo', 0, '3–5'), 'vidal': ('Vidal', 0, '5–10'),
+    'viognier': ('Viognier', 0, '3–5'), 'xarel-lo': ('Xarel·lo', 0, '3–5'), 'zinfandel': ('Zinfandel', 30, '5–10'), 'zweigelt': ('Zweigelt', 30, '3–5'),
+}
+CARD = lambda g: S(f'https://winefolly.com/grapes/{g}/', f'{CARDS[g][0]}: how to serve', 'Wine Folly', 'reliable')
+_and = lambda xs: xs[0] if len(xs) == 1 else ', '.join(xs[:-1]) + ' and ' + xs[-1]
+
+
+def dec(*grapes, names=None):
+    """Decanting, general guide by grape."""
+    nm = lambda g: (names or {}).get(g, CARDS[g][0])
+    by = {m: [nm(g) for g in grapes if CARDS[g][1] == m] for m in (30, 60, 0)}
+    parts = [f'{_and(by[m])} about {t}' for m, t in ((30, '30 minutes'), (60, 'an hour')) if by[m]]
+    out = []
+    if parts:
+        out.append('; '.join(parts) + ' in a decanter.')
+    if by[0]:
+        out.append(f'{_and(by[0])}: no decanting needed.')
+    return G('General guide by grape, not a rule of the region. ' + ' '.join(out), *[CARD(g) for g in grapes])
+
+
+def age(*grapes, names=None):
+    """Keeping, general guide by grape."""
+    nm = lambda g: (names or {}).get(g, CARDS[g][0])
+    by = {}
+    for g in grapes:
+        by.setdefault(CARDS[g][2], []).append(nm(g))
+    return G('General guide by grape, not a rule of the region. Good bottles can keep: ' + '; '.join(f'{_and(v)} {k} years' for k, v in by.items()) + '.', *[CARD(g) for g in grapes])
+
+
+BIVB = 'BIVB, bourgogne-wines.com'
+_b = 'https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/'
+B_TEMP = S(_b + 'what-temperature/serving-temperature-revealing-aromas,3465,17603.html', 'Serving temperature, revealing aromas (general guide by wine type)', BIVB)
+B_GLASS = S(_b + 'what-kind-of-glass/choosing-the-right-wine-glass-for-an-intense-tasting-experience,3464,17602.html', 'Choosing the right wine glass (general guide)', BIVB)
+RED_GLASS = G('General guidance for red wine: a stemmed glass with a wide, rounded bowl that closes in at the top; fill it to about a third and hold it by the foot.', B_GLASS)
+MIX_GLASS = G('General guidance: a stemmed glass that closes in at the top, with a wide bowl for reds and a narrower one for whites; fill it to about a third.', B_GLASS)
+MIX_TEMP = G('General guide: 10–12 °C for lively whites, 12–14 °C for fuller whites, 16–17 °C for reds.', B_TEMP)
+SPARK_MIX_TEMP = G('General guide: sparkling 6–8 °C; white 10–12 °C (12–14 °C for fuller whites); red 16–17 °C.', B_TEMP)
+
+FILL = {}
+
+
+def is_gap(v):
+    return not v or (isinstance(v, dict) and 'na' in v) or (isinstance(v, list) and any('na' in x for x in v))
+
+
+def apply(C):
+    for rid, fields in FILL.items():
+        for k, v in fields.items():
+            if k == 'foods':
+                C[rid]['foods'] = C[rid].get('foods') or v
+                continue
+            assert is_gap(C[rid].get(k)), f'{rid}.{k} is not a gap: it already has a sourced answer'
+            if k == 'say':  # only the names that had no answer are replaced; the others stay
+                old = [x for x in C[rid].get('say') or []]
+                C[rid]['say'] = [{'text': x['text'], **v[x['text']]} if x['text'] in v else x for x in old]
+                assert set(v) <= {x['text'] for x in old}, f'{rid}: unknown name in say'
+            else:
+                C[rid][k] = v
+    return C
+
+# ---------------------------------------------------------------- France, Germany, Austria, England
+LOIRE = S('https://www.vinsdeloire.fr/en/wine-encyclopedia/conservation/uncork-refresh-and-decant-loire-wine', 'Uncork, refresh and decant a Loire wine', 'InterLoire (Vins de Loire)')
+LOIRE_DEC = G('General guide for the Loire: open a young wine one to two hours ahead and pour it into a decanter. Old wines are fragile: pour them gently.', LOIRE)
+FILL |= {
+    'fr-anjou': {'decant': LOIRE_DEC, 'glass': MIX_GLASS},
+    'fr-chinon': {'decant': LOIRE_DEC, 'glass': RED_GLASS},
+    'fr-sancerre': {'decant': LOIRE_DEC},
+    'fr-muscadet': {'decant': LOIRE_DEC},
+    'fr-muscadet-sevre-et-maine': {'decant': LOIRE_DEC},
+    'fr-alsace': {'decant': dec('riesling', 'gewurztraminer')},
+    'fr-beaujolais': {'decant': dec('gamay', 'chardonnay')},
+    'fr-cahors': {'decant': dec('malbec'), 'glass': RED_GLASS},
+    'fr-madiran': {'decant': dec('tannat'), 'glass': RED_GLASS},
+    'fr-languedoc': {'decant': dec('grenache', 'syrah'), 'glass': MIX_GLASS},
+    'fr-cotes-de-provence': {'decant': dec('grenache', 'cinsault', 'syrah', names={'grenache': 'Red wines from Grenache'}), 'glass': MIX_GLASS},
+}
+
+DWI_KEEP = S('https://www.winesofgermany.com/our-wine/wine-and-food/wine-and-food/190/weinlagerung', 'Storing wine', 'Deutsches Weininstitut (DWI)')
+DE_AGE = G('General guide for Germany: drink simple dry wines within 3 years. Better dry wines keep 5–10 years. The best reds with a lot of tannin can keep for decades.', DWI_KEEP)
+FILL |= {
+    'de-ahr': {'decant': dec('pinot-noir', 'riesling', names={'pinot-noir': 'Spätburgunder (Pinot Noir)'}), 'age': DE_AGE},
+    'de-baden': {'decant': dec('pinot-noir', names={'pinot-noir': 'Spätburgunder (Pinot Noir)'}), 'age': DE_AGE},
+    'de-franken': {'decant': dec('silvaner'), 'age': DE_AGE},
+    'de-mosel': {'decant': dec('riesling')},
+    'de-nahe': {'decant': dec('riesling')},
+    'de-pfalz': {'decant': dec('riesling')},
+    'de-rheingau': {'decant': dec('pinot-noir', 'riesling', names={'pinot-noir': 'Spätburgunder (Pinot Noir)'})},
+    'at-burgenland': {'decant': dec('blaufrankisch', 'zweigelt', 'gruner-veltliner')},
+    'at-kamptal': {'decant': dec('gruner-veltliner', 'riesling')},
+    'at-wachau': {'decant': dec('gruner-veltliner', 'riesling')},
+}
+
+HAMB = S('https://hambledonvineyard.co.uk/blogs/news/how-to-serve-english-sparkling-wine-perfectly', 'How to serve English sparkling wine perfectly', 'Hambledon Vineyard (producer, Hampshire)', 'reliable')
+BOLN = S('https://bolneywineestate.com/how-to-drink-sparkling-wine', 'How to drink sparkling wine', 'Bolney Wine Estate (producer, Sussex)', 'reliable')
+FILL |= {
+    'gb-hampshire': {'glass': T('Sparkling: a tulip glass, not a narrow flute, says Hambledon Vineyard in Hampshire.', HAMB),
+                     'food': T('Sparkling: as an aperitif, or with light seafood. This is the advice of Hambledon Vineyard for its Classic Cuvée.', HAMB), 'foods': ['seafood']},
+    'gb-sussex': {'glass': T('Sparkling: a Champagne flute or a white wine glass, says Bolney Wine Estate in Sussex.', BOLN)},
+    'gb-kent': {'glass': G('General guide for English sparkling wine: a tulip glass, not a narrow flute.', HAMB)},
+}
