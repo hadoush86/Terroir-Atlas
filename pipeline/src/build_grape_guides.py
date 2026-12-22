@@ -1451,6 +1451,44 @@ G.update({
 },
 })
 
+from batch12_east import TO_PC, EG_PC, EG_BK, VI_PC, BOR, TO_B, EG_B
+FUR12, HAR12, KAD12 = BOR('furmint', 'Furmint'), BOR('harslevelu', 'Hárslevelű'), BOR('kadarka', 'Kadarka')
+G.update({
+'furmint': {
+    'grown_in': 'Hungary, above all Tokaj; also Somló and the north shore of Lake Balaton',
+    'say': {'text': 'Furmint', 'na': 'Wikipedia shows no pronunciation for this name, and no other checked page does.', 'src': [S5('https://en.wikipedia.org/wiki/Furmint', 'Furmint', 'Wikipedia', 'secondary')]},
+    'taste': {'text': 'Quince, peach and apricot, with a fairly full body and high acidity. Sweet wines add the honey and dried fruit of noble rot.', 'src': [FUR12, TO_PC]},
+    'serving': {'text': 'Light dry wines: 8–10 °C. Serious dry wines: 10–12 °C. Sweet late-harvest wines: 8–10 °C in a small glass.', 'src': [FUR12]},
+    'food': {'text': 'Dry: creamy dishes, soups, poultry, game birds, fish and pork. Late harvest: fruit salad and light, fruity desserts.', 'src': [FUR12]},
+    'food_tags': ['poultry', 'seafood'],
+    'history': {'text': 'It most likely comes from Tokaj, where records name it in 1571 or 1623. DNA shows that one parent is Heunisch Weiss, also called Gouais Blanc. That makes it a relative of Riesling and Chardonnay.', 'src': [FUR12, VIVC9(4292, 'Furmint')]},
+    'about': {'text': 'One grape for almost every style, from bone dry to the sweetest Eszencia. Its own scent is quiet, so dry wines show the place they come from. In Slovenia it is called Šipon.', 'src': [FUR12]},
+    'try': [{'id': 'hu-tokaj', 'why': 'Dry wines and the great sweet aszú', 'src': [TO_PC]}, {'id': 'hu-somloi', 'why': 'Dry wine from an old volcano', 'src': [FUR12]}],
+},
+'harslevelue': {
+    'grown_in': 'Hungary: Tokaj, Eger and Villány',
+    'say': {'text': 'Hárslevelű', 'na': 'the checked pages give no pronunciation for this name.', 'src': [HAR12]},
+    'taste': {'text': 'Linden blossom, honey, pear and apricot. Silky, with medium body and soft acidity.', 'src': [HAR12]},
+    'serving': {'text': 'Dry wines: 8–10 °C in a tulip-shaped glass. Sweet wines: 6–8 °C in a small glass.', 'src': [HAR12]},
+    'food': {'text': 'Dry: poultry, pork and veal, also with a creamy sauce. Sweet: fruit salad, rich cakes, honey cake.', 'src': [HAR12]},
+    'food_tags': ['poultry'],
+    'history': {'text': 'First named in the mid-1700s in Hungary. The name means “linden leaf”. DNA shows that it is a child of Furmint and an old grape called Tsimlyanskii Belyi.', 'src': [HAR12, VIVC9(5314, 'Hárslevelű')]},
+    'about': {'text': 'More scented and softer than Furmint, so the two are often blended. It goes into dry wine as well as aszú. Hungary has about 1,630 hectares.', 'src': [HAR12]},
+    'try': [{'id': 'hu-debroi-harslevelu', 'why': 'A protected wine made mostly from this grape', 'src': [HAR12]}, {'id': 'hu-tokaj', 'why': 'Dry and sweet, often with Furmint', 'src': [TO_PC]}],
+},
+'kadarka-kek': {
+    'grown_in': 'Hungary: Szekszárd and Kunság; also Bulgaria, Romania and Serbia',
+    'say': {'text': 'Kadarka', 'na': 'the checked pages give no pronunciation for this name.', 'src': [KAD12]},
+    'taste': {'text': 'Cherry and red berries, fresh spice, paprika and gingerbread. Pale in colour, light to medium in body, with little tannin and bright acidity.', 'src': [KAD12]},
+    'serving': {'text': '14–16 °C, in a glass with a wide bowl and a narrow rim.', 'src': [KAD12]},
+    'food': {'text': 'Light roast meat, vegetable dishes, stews, goulash soup, spicy fish soup, pizza, duck and goose.', 'src': [KAD12]},
+    'food_tags': ['poultry', 'game'],
+    'history': {'text': 'Its exact origin is unknown, but it most likely comes from the Balkans. Serbs who fled the Ottomans probably brought it to Hungary. In the 19th century it was the most common grape there. Its parents are not known in the international vine catalogue.', 'src': [KAD12, VIVC9(5898, 'Kadarka')]},
+    'about': {'text': 'People often compare it to Pinot Noir because it is pale and elegant. It is hard to grow. Most bottles are best within a year or two. In Bulgaria it is called Gamza.', 'src': [KAD12]},
+    'try': [{'id': 'hu-szekszard', 'why': 'Its leading home, alone or in Bikavér', 'src': [KAD12]}, {'id': 'hu-eger', 'why': 'An old part of the red wines of Eger', 'src': [EG_PC]}],
+},
+})
+
 if __name__ == '__main__':
     PRICE_KEY = re.compile(r'price|cost|budget|prix|preis|precio|prezzo', re.I)
     PRICE_VAL = re.compile(r'\b(?:prices?|priced|pricing|per\s+bottle)\b|[€£]\s*\d|\d\s*[€£]|\$\s*\d|\b(?:EUR|USD|GBP)\s*\d|\d\s*(?:EUR|USD|GBP)\b', re.I)

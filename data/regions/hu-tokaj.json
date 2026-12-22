@@ -16,10 +16,27 @@
   "register_id": "PDO-HU-A1254",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1737,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://boraszat.kormany.hu/download/b/85/53000/TOKAJ%20term%C3%A9kle%C3%ADr%C3%A1s%20%2810%20v%C3%A1ltozat%29%20kn.pdf",
+     "title": "Tokaj: product specification, version 10, for grapes picked after 1 August 2025 (in Hungarian)",
+     "publisher": "Ministry of Agriculture of Hungary",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://bor.hu/en/tokaji-wine-district/",
+     "title": "Tokaj wine district",
+     "publisher": "Wines of Hungary (bor.hu, Hungarian wine marketing agency)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "A royal decree of 1737 set the borders of the wine area. The name was entered in the international register of the Lisbon Agreement in 1970. The EU register dates its protection from 2006."
   },
-  "governing_body": null,
+  "governing_body": "Tokaji Borvidék Hegyközségi Tanácsa (council of the Tokaj wine district)",
   "eu_protection_date": "2006-02-17"
  },
  "identity_sources": [
@@ -80,7 +97,7 @@
    "zeta"
   ],
   "unresolved": [],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 2 names in that list could not be matched to a variety in the atlas: Ügyiratszám: PDO-HU-A1254-AM01, Sárgamuskotály.",
+  "note": "Six grapes are allowed: Furmint, Hárslevelű, Sárgamuskotály (Yellow Muscat), Zéta, Kövérszőlő and Kabar. The last three are far less planted.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -101,27 +118,27 @@
   ],
   "spec_names": {
    "furmint": "Furmint",
-   "harslevelue": "Hárslevelü",
+   "harslevelue": "Hárslevelű",
    "kabar": "Kabar",
-   "grasa-de-cotnari": "Kövérszölö",
-   "muscat-a-petits-grains-blancs": "Sárga Muskotály",
+   "grasa-de-cotnari": "Kövérszőlő",
+   "muscat-a-petits-grains-blancs": "Sárgamuskotály",
    "zeta": "Zéta"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [
-   "zeta",
    "furmint",
-   "kabar",
    "harslevelue",
-   "grasa-de-cotnari"
+   "muscat-a-petits-grains-blancs",
+   "zeta",
+   "grasa-de-cotnari",
+   "kabar"
   ],
   "principal_source": {
-   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-   "title": "eAmbrosia single document PDO-HU-A1254",
-   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
-   "accessed": "2026-12-13",
-   "tier": "official",
-   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-HU-A1254_sd0.txt."
+   "url": "https://boraszat.kormany.hu/download/b/85/53000/TOKAJ%20term%C3%A9kle%C3%ADr%C3%A1s%20%2810%20v%C3%A1ltozat%29%20kn.pdf",
+   "title": "Tokaj: product specification, version 10, for grapes picked after 1 August 2025 (in Hungarian)",
+   "publisher": "Ministry of Agriculture of Hungary",
+   "accessed": "2026-12-22",
+   "tier": "official"
   },
   "principal_unresolved": [
    "Ügyiratszám: PDO-HU-A1254-AM01",
@@ -135,7 +152,8 @@
   ],
   "rules": {
    "max_yield_hl_ha": 100,
-   "min_planting_density_vines_ha": 4000.0,
+   "min_planting_density_vines_ha": 4000,
+   "max_yield_kg_ha": 14000,
    "must_weight": [
     {
      "term": "Aszú berries for Eszencia and Aszú: minimum sugar",
@@ -145,31 +163,32 @@
    ],
    "ageing": [
     {
-     "term": "Aszú",
-     "rule": "Botrytised berries, hand-picked, macerated in must, fermenting must or wine of the same vintage; at least 18 months in wooden barrels. 'puttonyos' (3-6) is now an optional label indication; '6 puttonyos' requires at least 150 g/L residual sugar."
+     "term": "Eszencia and Aszú",
+     "rule": "On sale from 1 January of the third year after the harvest at the earliest. Aszú needs at least 18 months in barrel."
     },
     {
-     "term": "Szamorodni (dry or sweet)",
-     "rule": "Whole bunches with botrytised and healthy berries; at least 6 months in wood. Now two separate types, labelled 'száraz' or 'édes'."
+     "term": "Dry Szamorodni",
+     "rule": "At least 24 months in barrel (Hungarian rule book, for grapes picked from August 2025); the EU text published in 2026 gives 6 months. On sale from 1 January of the third year after the harvest"
     },
     {
-     "term": "Fordítás / Máslás",
-     "rule": "Must or wine poured over pressed aszú paste (Fordítás) or over aszú or szamorodni lees (Máslás); at least 6 months in wood. The dry versions were abolished in 2026."
+     "term": "Sweet Szamorodni, Fordítás and Máslás",
+     "rule": "At least 6 months in barrel; on sale from 1 January of the second year after the harvest"
     },
     {
-     "term": "Eszencia",
-     "rule": "Maximum 2,000 kg of grapes/ha"
-    },
-    {
-     "term": "Sparkling",
-     "rule": "Bottle fermentation only (the tank method was removed in 2026); at least 9 months in bottle, including 90 days on lees"
+     "term": "Sparkling wine",
+     "rule": "At least 9 months in bottle, 90 days of it on the lees"
     }
    ],
-   "harvest": "Mechanical harvesting removed from the rules (2026). Aszú berries are picked by hand.",
-   "note": "Maximum yields: white wine and sparkling 100 hl/ha (14,000 kg/ha); Aszú, Szamorodni, Fordítás, Máslás and late-harvest 70 hl/ha (10,000 kg/ha); Eszencia 2,000 kg/ha. 2026 changes: Aszúeszencia, dry Fordítás and dry Máslás abolished; barrel ageing reduced and harmonised; higher minimum sugar for late-harvest and white-wine grapes (17° on the Hungarian must scale); sweetening of white wines banned; residual sugar must be stated on whites above 18 g/L.",
-   "varieties_note": "Main varieties: Furmint, Hárslevelű, Kabar, Kövérszőlő, Sárga Muskotály and Zéta."
+   "note": "The yield limits are for white wine. Other wines are limited to 10,000 kg of grapes and 70 hl per hectare. “6 puttonyos” may be shown only on aszú with at least 150 g of sugar per litre. All wines must show their vintage."
   },
   "sources": [
+   {
+    "url": "https://boraszat.kormany.hu/download/b/85/53000/TOKAJ%20term%C3%A9kle%C3%ADr%C3%A1s%20%2810%20v%C3%A1ltozat%29%20kn.pdf",
+    "title": "Tokaj: product specification, version 10, for grapes picked after 1 August 2025 (in Hungarian)",
+    "publisher": "Ministry of Agriculture of Hungary",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
     "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
@@ -231,48 +250,38 @@
   ]
  },
  "history": {
-  "text": "Written records of viticulture go back to the 13th century, when the underground cellars began. Aszú is first recorded in 1571. Tradition credits Máté Szepsi Laczkó with the first aszú, made in 1631 from the Oremus vineyard. A 1737 regulation demarcated the region. The region is a UNESCO World Heritage cultural landscape (2002), and since 2004 Hungarian law has reserved 'aszú' for Tokaj.",
+  "text": "Written records of vines here go back to the 13th century, when people also began to dig the cellars. The first record of aszú, the sweet wine from shrivelled grapes, dates from 1571. In 1631 the priest Máté Szepsi Laczkó made an aszú from the Oremus vineyard. Louis XIV of France is said to have called it “the king of wines, and the wine of kings”. In 1737 a royal decree fixed the borders of the wine area, one of the first such rules in the world. From 1886, phylloxera, a pest that kills vines, destroyed 90% of the vineyards within ten years. In 2002, UNESCO made the area a World Heritage Site.",
   "key_dates": [
    {
     "year": 1571,
-    "event": "First written record of aszú wine (Garay family register)"
-   },
-   {
-    "year": 1631,
-    "event": "Traditional date of the first aszú (Szepsi Laczkó, Oremus vineyard)"
-   },
-   {
-    "year": 1707,
-    "event": "National classification places only Tokaj-Hegyalja in Class I"
+    "event": "First written record of aszú wine"
    },
    {
     "year": 1737,
-    "event": "Regulation demarcating the region"
+    "event": "A royal decree fixes the borders of the area"
    },
    {
     "year": 1886,
-    "event": "Phylloxera arrives, destroying about 90 % of vines over ten years"
-   },
-   {
-    "year": 1993,
-    "event": "EC–Hungary agreement reserving 'Tokaj' for Hungary (phasing out Tocai and Tokay elsewhere)"
+    "event": "Phylloxera arrives and destroys 90% of the vines in ten years"
    },
    {
     "year": 2002,
-    "event": "UNESCO World Heritage listing"
-   },
-   {
-    "year": 2026,
-    "event": "Union amendment approved (Reg. (EU) 2026/1556)"
+    "event": "UNESCO World Heritage Site"
    }
   ],
-  "expert_note": "The single document calls the 1737 regulation the world's first regulation on designation of origin. Related claims exist for Chianti (1716 edict) and the Douro (1756), so the app reports all three as the regions' own claims. Part of the historic region lies in Slovakia, which has its own Tokaj denomination (see the Slovak records); the 1920 Trianon border is mentioned in the specification.",
   "sources": [
    {
-    "url": "http://data.europa.eu/eli/C/2026/1380/oj",
-    "title": "Publication of an application for a Union amendment, PDO 'Tokaj / Tokaji' (C/2026/1380), with the amended single document",
-    "publisher": "Official Journal of the European Union",
-    "accessed": "2026-12-11",
+    "url": "https://boraszat.kormany.hu/download/b/85/53000/TOKAJ%20term%C3%A9kle%C3%ADr%C3%A1s%20%2810%20v%C3%A1ltozat%29%20kn.pdf",
+    "title": "Tokaj: product specification, version 10, for grapes picked after 1 August 2025 (in Hungarian)",
+    "publisher": "Ministry of Agriculture of Hungary",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://bor.hu/en/tokaji-wine-district/",
+    "title": "Tokaj wine district",
+    "publisher": "Wines of Hungary (bor.hu, Hungarian wine marketing agency)",
+    "accessed": "2026-12-22",
     "tier": "official"
    }
   ]
@@ -375,36 +384,36 @@
  },
  "official_texts": {
   "wine": {
-   "text": "Wine - Eszencia Short text description Color: bright golden yellow to deep amber yellow. Fragrance: the honey, dried fruity grasses of extremely concentrated, rich botrytic grapes are supplemented by flavourings derived from maturation. Tastes: thick, oily texture, complex with almost undetectable alcohol, in which honey, dried fruit marks typical of botryred grapes mix with the flavours that develop during maturation. High residual sugar in balance with vivid acids. General analytical characteristics Maximum total alcoholic strength by weight: Minimum total 1,2 alcoholic strength (% w / w): minimum total tartaric acid content (g / l) Minimum total acidity: Maximum volatile acid content 35 (milliequivalents / litre): Maximum total sulphur-400 dioxide content (mg / l): wine-Assuescence Short text description Colour: clear golden yellow to deep amber yellow. The odour: the primer grape flavourings (fresh flowers, honey tickets), the succulent (Botrytis) character of the wine specialities, with the secondary (dried fruity) marks formed during fermentation and maturation. This complex drink changes during maturation. Taste: complex in which flowering and honey marks typical of primary grapes and fruity flavours of botrytic grapes are mixed with those formed during fermentation and maturation....",
-   "original": "bor -Eszencia Rövid szöveges leírás Színe: világos aranysárgától a mély borostyán sárgáig. Illata: rendkívül koncentrált, gazdag botrytiszes szőlő mézes, aszalt gyümölcsös jegyeit az érlelés jellegéből származó aromák egészítik ki. Íze: sűrű, olajos textúrájú, komplex szinte észrevehetetlen alkoholtartalommal, melyben a botrytiszes szőlőre jellemző mézes, aszalt gyümölcsös jegyek keverednek az érlelés során képződő ízekkel. Magas maradék cukor, élénk savakkal egyensúlyban. Általános analitikai jellemzők Maximális teljes alkoholtartalom (tömegszázalék): Minimális teljes 1,2 alkoholtartalom (tömegszázalék): Minimális teljes 8,0 borkősavtartalomban (g/l) kifejezve Minimális teljes savtartalom: Maximális illósavtartalom 35 (milliekvivalens/liter): Maximális teljes kén-400 dioxid-tartalom (mg/l): bor -Aszúeszencia Rövid szöveges leírás Színe: világos aranysárgától a mély borostyán sárgáig. Illata: a primer szőlőaromák (friss virágok, mézes jegyek), a borkülönlegességekre jellemző aszús (Botrytisz) jelleg kiegészül, az erjedés és érlelés során képződő szekunder (aszalt gyümölcsös) jegyekkel. E komplex ital az érlelés során változik. Íze: komplex, melyben a primer szőlőre jellemző virágos és mézes jegyek, valamint a botrytiszes szőlő gyümölcsös ízei keverednek az erjedés és érlelés során képződő ízekkel. …",
+   "text": "Tokaj makes both dry and very sweet white wines.\n\nThe sweet ones come from grapes that shrivel on the vine, helped by a mould called noble rot. Aszú is the most famous: the shrivelled berries are picked one by one and soaked in must or wine. It tastes of honey, flowers and dried fruit, with fine acidity.\n\nEszencia is the thick juice that runs from the berries by itself. It has almost no taste of alcohol. Szamorodni is made from whole bunches, dry or sweet. The dry one ages under a layer of yeast and can taste of walnut.\n\nThe ordinary white wine is fresh, with flowers and fruit, a full body and lively acidity.",
+   "original": "Aszú. Illata: a primer szőlőaromák (friss virágok, mézes jegyek), valamint az erjedés és érlelés során képződő szekunder (aszalt gyümölcsös) jegyek és az aszú (Botrytisz) jelleg komplex keveréke jellemzi […] Édes olajosság, finom savak. Fehér bor. Illata: üde, virágos, gyümölcsös […] Íze: testes […] Élénk, kerek savak, gazdag, telt ízek.",
    "lang": "hu",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
-     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-     "title": "eAmbrosia single document PDO-HU-A1254",
-     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
-     "accessed": "2026-12-12",
+     "url": "https://boraszat.kormany.hu/download/b/85/53000/TOKAJ%20term%C3%A9kle%C3%ADr%C3%A1s%20%2810%20v%C3%A1ltozat%29%20kn.pdf",
+     "title": "Tokaj: product specification, version 10, for grapes picked after 1 August 2025 (in Hungarian)",
+     "publisher": "Ministry of Agriculture of Hungary",
+     "accessed": "2026-12-22",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PDO-HU-A1254_sd0.txt. Machine translation (Argos Translate, offline) of the official Hungarian text; the original is shown alongside."
+     "note": "Translated for this atlas from the official Hungarian text; the original is shown alongside."
     }
    ]
   },
   "link": {
-   "text": "wine Tokaj has a unique microclimate in the world, which is particularly beneficial for the growth of Botrytis cinerea in mature grapes. In this way, there is a tradition of the production of sweet wines and also of too high quality dry white wines that dates back to the 16th century. It is important to have the effect of basic rock and diverse soils, which can be displayed directly by mineral flavors. The wine maturing has a vital role to play in traditional basins, which are largely carved into tufa, with a temperature close to 8-12 ° C, regardless of the season. Great value is the tree of the forests of the mindless oak located in the higher zones of the Zemplénius Mountains, which is an excellent material of barrel making. sparkling wine The climatic conditions of the Tokaj wine region lead to a long growing period, which is also supported by volcanic soil. This does not allow the vegetative balance of the grapes to be tilted towards the foliage. In this way, the vine is equipped with an optimal rate of the variety-specific species barrier, and in addition to the ripe fruity, the fine acidity is maintained: for the preparation of sparkling wines, an optimal ripe grapes can be harvested, with a moderated alcoholic strength of high but mature acidity. Acid composition is also perfect for the preparation of champagne, since the quantity of malic acid is not excessive, mature, holding and well integrated. The vine varieties produced in the wine region lend rich fruit to these sparkling wines.",
-   "original": "bor Tokaj a világon egyedülálló mikroklímával rendelkezik, ami kimondottan kedvez a Botrytis cinerea érett szőlőn való elszaporodásának. Ennek révén a XVI. századra visszanyúló hagyománya van az édes borok, valamint ezen túl magas minőségű száraz fehérborok készítésének. Fontos az alapkőzet és a változatos talajok hatása, amely közvetlenül is megmutatkozik az ásványos ízek által. A bor érlelésében nélkülözhetetlen szerepet játszanak a hagyományos, nagyrészt tufába vájt pincék, melyek hőmérséklete évszaktól függetlenül közel állandó, 8-12 °C között alakul. Nagy érték a Zempléni-hegység magasabb övezeteiben megtelepült kocsánytalan tölgy erdőinek fája, amely a hordókészítés kiváló anyaga. pezsgő A Tokaji borvidék klimatikus viszonyai nyomán a szőlő érési időszaka hosszú, amelyet a vulkanikus talaj is segít. Ez nem engedi a szőlő vegetatív egyensúlyát a lombozat felé megbillenni. Így a szőlőben optimális ütemben épül fel a fajtákra jellemző fajtakarakter, és az érett gyümölcsösség mellett is megmarad a finom savtartalom: a pezsgőkészítés szempontjából optimálisan érett szőlő szüretelhető, melynek moderált alkoholtartalma mellett magas, de érett a savtartalma. A savösszetétel is tökéletes a pezsgőkészítés szempontjából, hiszen az almasav mennyisége nem túlzó, érett, tartást adó és jól integrált. A borvidéken termelt szőlőfajták pedig gazdag gyümölcsösséget kölcsönöznek e pezsgőknek.",
+   "text": "Tokaj lies in north-east Hungary, on the southern edge of the Zemplén mountains. Vines grow at 100 to 300 metres.\n\nTwo rivers, the Bodrog and the Tisza, bring mist in autumn. The mist helps noble rot to grow on the grapes. The mountains shelter the vines from the north.\n\nThe rocks and soils vary a lot, and many of them come from old volcanoes. The average temperature is 10.8 °C over the year, with 525 mm of rain and about 2,000 hours of sun.",
+   "original": "a térség klímája, mikroklímája, amelyet jelentősen alakítanak a térséget érintő folyók (Bodrog, Tisza) […] rendkívül fontos az őszi, aszúsodást segítő időjárási feltételek rendszeres kialakulása […] a borvidék domborzata, klimatikusan védett elhelyezkedése a Zempléni-hegység déli, dél-keleti szegélyén […] rendkívül színes, jelentős mértékben vulkanikus eredetű kőzet és talaj összetétele […] Éves hőmérsékleti átlag 10,8 °C",
    "lang": "hu",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
-     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-     "title": "eAmbrosia single document PDO-HU-A1254",
-     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
-     "accessed": "2026-12-12",
+     "url": "https://boraszat.kormany.hu/download/b/85/53000/TOKAJ%20term%C3%A9kle%C3%ADr%C3%A1s%20%2810%20v%C3%A1ltozat%29%20kn.pdf",
+     "title": "Tokaj: product specification, version 10, for grapes picked after 1 August 2025 (in Hungarian)",
+     "publisher": "Ministry of Agriculture of Hungary",
+     "accessed": "2026-12-22",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PDO-HU-A1254_sd0.txt. Machine translation (Argos Translate, offline) of the official Hungarian text; the original is shown alongside."
+     "note": "Translated for this atlas from the official Hungarian text; the original is shown alongside."
     }
    ]
   }
@@ -412,26 +421,14 @@
  "gaps": {
   "items": [
    {
-    "what": "Grape names not linked to a variety",
-    "names": [
-     "Ügyiratszám: PDO-HU-A1254-AM01",
-     "Sárgamuskotály"
-    ],
-    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
-   },
-   {
     "what": "Wine colour",
     "names": [
      "Pezsgő"
     ],
     "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 2006-02-17; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
-  "checked": "2026-12-15"
+  "checked": "2026-12-22"
  }
 }

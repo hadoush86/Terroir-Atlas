@@ -253,6 +253,19 @@ EAST12_PLANTED = {
     'chinuri': [
         ['ge-atenuri', None, 'Atenuri PDO (main grape, National Wine Agency of Georgia)'],
     ],
+    'furmint': [
+        ['hu-tokaj', None, 'Tokaj (about 65% of the vineyards, Wines of Hungary)'],
+        ['hu-somloi', None, 'Somló (Wines of Hungary)'],
+    ],
+    'harslevelue': [
+        ['hu-tokaj', None, 'Tokaj (about 20% of Hungary’s Hárslevelű, Wines of Hungary)'],
+        ['hu-eger', None, 'Eger (Wines of Hungary)'],
+        ['hu-villany', None, 'Villány (Wines of Hungary)'],
+    ],
+    'kadarka-kek': [
+        ['hu-szekszard', None, 'Szekszárd (Wines of Hungary)'],
+        ['hu-kunsag', None, 'Kunság (Wines of Hungary)'],
+    ],
 }
 SOUTH10_PLANTED = {
     'carmenere': [['cl-valle-de-colchagua', None, 'Valle de Colchagua (3,657 ha; Wines of Chile)'], ['cl-valle-del-maule', None, 'Valle del Maule (2,201 ha; Wines of Chile)'],

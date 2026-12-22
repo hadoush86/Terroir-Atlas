@@ -1927,6 +1927,62 @@ C['lb-bekaa-valley'] = {
     'producers': PROD11('the Bekaa Valley'),
 }
 
+from batch12_east import TO_PC, EG_PC, EG_BK, EG_CS, VI_PC, BOR, TO_B, EG_B, VI_B, EG_W
+ASZ12 = BOR('magazine/tokaji-aszu-traditional-modern-simply-incomparable', 'Tokaji Aszú: traditional, modern, simply incomparable')
+FUR12, HAR12, KAD12, CFR12, POR12 = BOR('furmint', 'Furmint'), BOR('harslevelu', 'Hárslevelű'), BOR('kadarka', 'Kadarka'), BOR('cabernet-franc', 'Cabernet Franc'), BOR('portugieser', 'Portugieser')
+VIE12 = S5('https://visiteger.com/en/wine-gastronomy/wine-tasting', 'Wine tasting', 'Visit Eger (tourist office)')
+EGF12 = S5('https://www.egriborvidek.hu/milyen-eteleket-parositsunk-az-egri-bikaverhez/', 'Which dishes go with Egri Bikavér? (in Hungarian)', 'Eger wine region (Egri Borvidék)')
+VFR12 = BOR('magazine/retrospective-summary-of-villanyi-franc', 'Retrospective summary of Villányi Franc')
+
+C['hu-tokaj'] = {
+    'checked': '2026-12-22',
+    'wine': 'Tokaj (Tokaji)', 'colour': 'White: dry and sweet', 'grape': 'Furmint, Hárslevelű, Sárgamuskotály',
+    'say': [{'text': 'Tokaj', 'na': 'Wiktionary and Wikipedia show no pronunciation that this atlas could check.', 'src': [WIKT5('Tokaj')]}],
+    'taste': {'text': 'Aszú, the famous sweet wine: apricot jam, honeycomb, citrus peel, ginger and saffron, with vivid acidity. Dry Furmint: quince, peach and apricot, full and fresh.', 'src': [ASZ12, FUR12]},
+    'style': {'text': 'Home of one of the world’s great sweet wines. Aszú is made from berries that shrivel on the vine with noble rot, a helpful mould. They are picked one by one. Dry white wine is made too.', 'src': [ASZ12, TO_PC, TO_B]},
+    'grapes': {'text': 'Six white grapes are allowed. Furmint covers about 65% of the vineyards. Hárslevelű is next, then Sárgamuskotály (Yellow Muscat).', 'src': [TO_PC, FUR12]},
+    'levels': {'text': 'From dry to sweetest: white wine, dry Szamorodni, late harvest, sweet Szamorodni, Aszú, Eszencia. Aszú holds at least 120 g of sugar per litre; “6 puttonyos” means at least 150 g.', 'src': [TO_PC]},
+    'area': {'text': 'North-east Hungary, below the Zemplén mountains. Autumn mist from the rivers Bodrog and Tisza brings the noble rot. Much of the ground comes from old volcanoes.', 'src': [TO_PC, TO_B]},
+    'temp': {'text': 'Light dry wines: 8–10 °C. Serious dry wines: 10–12 °C. Late-harvest and sweet wines: 6–10 °C.', 'src': [FUR12, HAR12]},
+    'glass': {'text': 'Dry: a tulip-shaped white wine glass. Sweet: a small one, or a dessert wine glass.', 'src': [FUR12]},
+    'decant': NO_DEC9('Tokaj'),
+    'age': {'text': 'Aszú can age for a very long time, some bottles for over 100 years. Serious dry Furmint gains from a few years.', 'src': [ASZ12, FUR12]},
+    'food': {'text': 'Aszú: blue cheese, goose liver, duck, spicy Asian dishes, apricot desserts. Dry wines: poultry, fish, pork, creamy dishes.', 'src': [ASZ12, FUR12]},
+    'try': [{'id': 'at-ruster-ausbruch', 'why': 'Sweet noble-rot wine from Austria, near the Hungarian border'}, {'id': 'hu-somloi', 'why': 'Another Hungarian home of dry Furmint'}],
+    'producers': PROD11('Tokaj'),
+}
+C['hu-eger'] = {
+    'checked': '2026-12-22',
+    'wine': 'Eger (Egri)', 'colour': 'Red, white and rosé', 'grape': 'Kékfrankos, Hárslevelű, Kadarka',
+    'say': [{'text': 'Eger', 'ipa': '/ˈɛɡər/ (English)', 'easy': 'EG-er', 'src': [S5('https://en.wikipedia.org/wiki/Eger', 'Eger', 'Wikipedia', 'secondary')]}],
+    'taste': {'text': 'Egri Bikavér: sour cherry, fresh cherry, spice and a touch of dark chocolate, with little tannin. The whites are fresh and lively, with fruit and flowers.', 'src': [EGF12, EG_BK, EG_PC]},
+    'style': {'text': 'Home of Egri Bikavér, “bull’s blood”: a dry red blend of at least four grapes. Its white partner is Egri Csillag, “Star of Eger”.', 'src': [EG_BK, EG_W, EG_CS]},
+    'grapes': {'text': 'Kékfrankos leads every Bikavér, with 30 to 65% of the blend. Kadarka is an old red grape here. Hárslevelű is one of the white grapes. Almost 50 grapes are allowed.', 'src': [EG_BK, EG_PC, HAR12]},
+    'levels': {'text': 'Three steps: Classicus, Superior (riper grapes, smaller crop) and Grand Superior (from one named vineyard).', 'src': [EG_PC, EG_W]},
+    'area': {'text': 'North-east Hungary, at the foot of the Bükk mountains. Days are warm and nights are cool. Many cellars are cut into soft volcanic rock below the town.', 'src': [EG_PC, EG_B]},
+    'temp': {'text': 'Egri Bikavér: 15–17 °C. Egri Csillag: 10–12 °C.', 'src': [VIE12]},
+    'glass': RED_GLASS, 'decant': NO_DEC9('Eger'), 'age': NO_AGE9('Eger'),
+    'food': {'text': 'Bikavér: spicy meat dishes, game, steak, paprika chicken. Csillag: poultry and white meat, or as an aperitif.', 'src': [VIE12, EGF12]},
+    'try': [{'id': 'hu-szekszard', 'why': 'The other Hungarian home of Bikavér'}, {'id': 'hu-villany', 'why': 'Fuller Hungarian reds from the warm south'}],
+    'producers': PROD11('Eger'),
+}
+C['hu-villany'] = {
+    'checked': '2026-12-22',
+    'wine': 'Villány (Villányi)', 'colour': 'Mostly red; also rosé and white', 'grape': 'Cabernet Franc, Portugieser, Merlot',
+    'say': [{'text': 'Villány', 'na': 'The checked dictionary pages show no pronunciation for this name.', 'src': [WIKT5('Vill%C3%A1ny')]}],
+    'taste': {'text': 'Cabernet Franc: blackberry, raspberry and forest fruit, a hint of jam and spice; full-bodied and mellow. Portugieser: young, light and fruity, with soft tannin.', 'src': [CFR12, POR12]},
+    'style': {'text': 'The warmest reds of Hungary. The top wine is Villányi Franc, made only from Cabernet Franc and aged at least two years at the highest level.', 'src': [VI_PC, VI_B]},
+    'grapes': {'text': 'Cabernet Franc is the star. Portugieser is the traditional grape, and Merlot is widely used. White wines are often made from Olaszrizling, Hárslevelű or Chardonnay.', 'src': [VI_PC, VI_B]},
+    'levels': {'text': 'Four steps: Villány, Classicus, Premium (reds spend a year in barrel) and Super Premium (Cabernet Franc only).', 'src': [VI_PC]},
+    'area': {'text': 'The far south of Hungary, on sunny limestone hills near the border with Croatia. Spring comes here first in the country.', 'src': [VI_PC, VI_B]},
+    'temp': {'text': 'Portugieser: 14–16 °C. No checked source gives a temperature for Villányi Franc.', 'src': [POR12]},
+    'glass': RED_GLASS, 'decant': NO_DEC9('Villány'),
+    'age': {'text': 'Young Portugieser: within a couple of years. Super Premium wines are made to age, but no checked source gives a figure.', 'src': [POR12, VI_PC]},
+    'food': {'text': 'Villányi Franc: venison steak. Portugieser: light roast meat, stews, pizza and pasta with tomato sauce.', 'src': [VFR12, POR12]},
+    'try': [{'id': 'hu-szekszard', 'why': 'The neighbouring red wine area to the north'}, {'id': 'hu-eger', 'why': 'Cooler, spicier Hungarian reds'}],
+    'producers': PROD11('Villány'),
+}
+
 FOOD_TAGS = {'meat': 'Red meat and grills', 'poultry': 'Poultry and veal', 'pork': 'Pork and charcuterie', 'seafood': 'Fish and seafood',
              'pasta': 'Pasta and pizza', 'veg': 'Salads and vegetables', 'cheese': 'Cheese'}
 
