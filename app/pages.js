@@ -104,6 +104,9 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['22 December 2026', '10.92', ['Batch 12 (East Europe, Georgia and Lebanon): complete pages for Kakheti, Atenuri (Kartli), Bekaa, Tokaj, Eger, Villány, Dealu Mare, Cotnari and Istria. Facts were read from the current rule books and wine offices.',
+    'Grape guides for Saperavi, Rkatsiteli, Chinuri, Furmint, Hárslevelű, Kadarka, Fetească neagră, Fetească albă and Malvazija.',
+    '“Istria”, “Malvazija” and “Leányka” now find the right page first. Hungarian letters are restored in grape names.']],
   ['22 December 2026', '10.91', ['Batch 11 (Spain and Italy): complete pages for Rueda, Cava, Montsant, Valdeorras, Getariako Txakolina and Conca de Barberà in Spain, and for Montefalco, Cerasuolo di Vittoria and Gavi in Italy. Wine lists, grape shares and ageing rules were read again from the current rule books.',
     'Grape guides for Xarel·lo, Macabeo, Parellada, Trepat, Hondarrabi Zuri, Caíño Tinto, Sagrantino, Frappato and Cortese.',
     '“Txakoli” now finds the wine of Getaria first, and “Caíño” finds the red grape of Galicia.']],

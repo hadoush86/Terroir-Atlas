@@ -8,6 +8,16 @@ longer works). Extra terrain tiles are served from the second site https://hadou
 sessions and are kept as they were written, so where they disagree, the newer section wins.
 
 
+## Batch 12: East Europe, Georgia and Lebanon (22 Dec, ta-v10-92)
+
+- `pipeline/src/batch12_east.py` holds the facts, wine lists, tasting words, ageing steps and search names. Run it after `batch11_spain_italy.py`,
+  then `build_curated.py`, `build_grape_guides.py` and `build_planted.py`.
+- Kartli is shown on the Atenuri page. Obaideh has no record in the vine catalogue: it is explained on the Bekaa page, and Chinuri takes its place as a grape guide.
+- Bikavér and Csillag have had rule books of their own since 2023. They stay on the Eger page.
+- Sources that differ: 24 or 6 months in wood for dry Szamorodni from Tokaj. Both are shown.
+- Gaps shown as “Not available”: serving and food for Bekaa, a founding year for Dealu Mare and Cotnari, producers in Romania,
+  decanting for most regions, and several pronunciations.
+
 ## Batch 11: Spain and Italy 2 (22 Dec, ta-v10-91)
 
 - `pipeline/src/batch11_spain_italy.py` holds the facts, wine lists, tasting words, ageing steps and search names. Run it after `batch10_south.py`,
