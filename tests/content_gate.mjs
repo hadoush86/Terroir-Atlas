@@ -300,6 +300,8 @@ await Search.load();
 const EXPECTED_SEARCH = [
   ['Commandaria', 'region', 'cy-koumandaria'], ['Thracian Lowlands', 'region', 'bg-trakiyska-nizina'], ['Thracian Valley', 'region', 'bg-trakiyska-nizina'],
   ['Bairrada', 'region', 'pt-bairrada'], ['Lisboa', 'region', 'pt-lisboa'], ['Estremadura', 'region', 'pt-lisboa'], ['Alicante', 'region', 'es-alicante'], ['Fondillon', 'region', 'es-alicante'], ['Calatayud', 'region', 'es-calatayud'],
+  ['Kremstal', 'region', 'at-kremstal'], ['Krems', 'region', 'at-kremstal'], ['Südsteiermark', 'region', 'at-sudsteiermark'], ['South Styria', 'region', 'at-sudsteiermark'], ['Mittelrhein', 'region', 'de-mittelrhein'], ['Middle Rhine', 'region', 'de-mittelrhein'],
+  ['Hessische Bergstrasse', 'region', 'de-hessische-bergstrasse'], ['Heppenheim', 'region', 'de-hessische-bergstrasse'], ['Aloxe-Corton', 'region', 'fr-aloxe-corton'], ['Aloxe', 'region', 'fr-aloxe-corton'],
   ['Brda', 'region', 'si-goriska-brda'], ['Moravia', 'region', 'cz-morava'], ['Mikulov', 'region', 'cz-morava'], ['Znojmo', 'region', 'cz-morava'], ['Small Carpathians', 'region', 'sk-malokarpatska'], ['Little Carpathians', 'region', 'sk-malokarpatska'],
   ['Valais', 'region', 'ch-valais-wallis'], ['Wallis', 'region', 'ch-valais-wallis'], ['Lavaux', 'region', 'ch-lavaux'], ['Luxembourg Moselle', 'region', 'lu-moselle-luxembourgeoise'], ['Moselle Luxembourgeoise', 'region', 'lu-moselle-luxembourgeoise'],
   ['McLaren Vale', 'region', 'au-mclaren-vale'], ['Yarra Valley', 'region', 'au-yarra-valley'], ['Yarra', 'region', 'au-yarra-valley'], ['Clare Valley', 'region', 'au-clare-valley'], ['Coonawarra', 'region', 'au-coonawarra'], ['Tasmania', 'region', 'au-tasmania'], ['Hawkes Bay', 'region', 'nz-hawke-s-bay'], ["Hawke's Bay", 'region', 'nz-hawke-s-bay'], ['Gimblett Gravels', 'region', 'nz-hawke-s-bay'], ['Watervale', 'region', 'au-clare-valley'], ['Tamar Valley', 'region', 'au-tasmania'], ['Martinborough', 'region', 'nz-martinborough'], ['Paarl', 'region', 'za-paarl'], ['Constantia', 'region', 'za-constantia'],
@@ -1031,7 +1033,7 @@ const t23Areas = ['au-mclaren-vale', 'au-yarra-valley', 'au-clare-valley', 'au-c
 const t24Areas = ['ch-valais-wallis', 'ch-lavaux', 'bg-trakiyska-nizina']; // Bulgaria's wide name has no service record
 const t24Regions = ['lu-moselle-luxembourgeoise', 'si-goriska-brda', 'cz-morava', 'sk-malokarpatska', 'cy-koumandaria'];
 // Tier 2-5 (Portugal to Burgundy)
-const t25Regions = ['pt-bairrada', 'pt-lisboa', 'es-alicante', 'es-calatayud'];
+const t25Regions = ['pt-bairrada', 'pt-lisboa', 'es-alicante', 'es-calatayud', 'at-kremstal', 'at-sudsteiermark', 'de-mittelrhein', 'de-hessische-bergstrasse', 'fr-aloxe-corton'];
 const t22Grapes = ['pinot-blanc', 'mueller-thurgau-weiss', 'portugieser-blau', 'trebbiano-toscano', 'muscat-ottonel', 'verdot-petit', 'garnacha-blanca', 'marsanne', 'roussanne'];
 const b15Areas = ['fr-anjou', 'fr-chinon', 'fr-cahors', 'fr-madiran', 'fr-languedoc', 'fr-cotes-de-provence', 'it-umbria', 'it-abruzzo', 'it-puglia'];
 const b15Grapes = ['grolleau-noir', 'tannat', 'carignan-noir', 'clairette-blanche', 'pecorino', 'montepulciano', 'negro-amaro', 'susumaniello', 'uva-di-troia'];

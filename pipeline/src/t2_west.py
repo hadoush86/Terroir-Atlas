@@ -42,6 +42,45 @@ CA_FW = FWS('regions/ebro-river-valley/calatayud_do', 'Calatayud DO')
 CA_AR = S('https://www.aragon.es/documents/20127/674325/CALATAYUD_25_ANOS_PUBLICACION.pdf/d7025cfa-8136-f8f8-48fe-8c8e7b3678f0', 'Calatayud, 25 years (in Spanish)', 'Government of Aragon')
 CA_RG = S('https://cdn.shopify.com/s/files/1/0604/5702/5674/files/Ficha_tecnica_Garnacha_Esp-Eng_compressed.pdf', 'Raíces Garnacha, Calatayud (technical sheet)', 'Producer', 'secondary')
 
+# Austria
+KR_SD = EA(11380, 'Kremstal', 'German')
+KR_WP = S('https://magazine.wein.plus/great-vineyards-between-high-culture-and-lustiness-wine-growing-regions-in-austria-kremstal', 'Wine-growing regions in Austria: Kremstal', 'wein.plus magazine', 'reliable')
+KR_GL = S('https://glossary.wein.plus/kremstal-dac-2', 'Kremstal DAC', 'wein.plus wine glossary', 'reliable')
+KR_FA = S('https://falstaff.com/en/regions/austria-kremstal', 'Kremstal', 'Falstaff', 'reliable')
+KR_DC = S('https://www.decanter.com/wine-news/austrias-kremstal-adopts-dac-appellation-85640', 'Austria’s Kremstal adopts DAC appellation', 'Decanter', 'reliable')
+KR_WK = S('https://www.winzerkrems.at/en/range/white-wine/gruener-veltliner-kremstal-dac-reserve', 'Grüner Veltliner Kremstal DAC Reserve', 'Winzer Krems (producer)', 'secondary')
+SS_SD = EA(11012, 'Südsteiermark', 'German')
+SS_WB = S('https://steiermark.wine/en/original/winegrowing-regions/sudsteiermark/', 'Südsteiermark', 'Wein Steiermark (regional wine body)')
+SS_DE = S('https://www.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2018_II_299/BGBLA_2018_II_299.pdfsig', 'Decree on the Styrian DAC wines, Federal Law Gazette II No. 299/2018 (in German)', 'Rechtsinformationssystem des Bundes (RIS), Republic of Austria')
+SS_GL = S('https://glossary.wein.plus/south-styria-dac', 'South Styria DAC', 'wein.plus wine glossary', 'reliable')
+SS_FA = S('https://falstaff.com/en/regions/austria-southern-styria', 'Southern Styria', 'Falstaff', 'reliable')
+SS_SJ = S('https://sommjournal.com/alpine-sauvignon-blancs-of-styria/', 'Alpine Sauvignon Blancs of Styria', 'The SOMM Journal', 'reliable')
+SS_ST = S('https://www.steiermark.com/de/Magazin/Wissenswertes-ueber-den-steirischen-Wein_mad_87641112', 'About Styrian wine (in German)', 'Styria tourism office')
+# Germany
+DWI = 'Deutsches Weininstitut (Wines of Germany)'
+MR_SD = EA(11672, 'Mittelrhein', 'German')
+MR_DW = S('https://www.winesofgermany.com/our-regions/growing-area/71/mittelrhein/', 'Mittelrhein (growing area)', DWI)
+MR_VD = S('https://www.vdp.de/en/the-wines/the-vdpregions/mittelrhein', 'Mittelrhein', 'VDP, the association of leading German estates')
+MR_GO = S('https://gold.rlp.de/en/wine/middle-rhine', 'Middle Rhine', 'State of Rhineland-Palatinate')
+MR_EN = S('https://en.wikipedia.org/wiki/Mittelrhein_(wine_region)', 'Mittelrhein (wine region)', 'Wikipedia (CC BY-SA 4.0)', 'secondary')
+HB_SD = EA(11671, 'Hessische Bergstraße', 'German')
+HB_DW = S('https://www.winesofgermany.com/our-regions/growing-area/67/hessische-bergstrasse', 'Hessische Bergstraße (growing area)', DWI)
+HB_LO = S('https://www.winesofgermany.com/our-regions/highlight-of-wine-culture/152/lorsch-abbey', 'Lorsch Abbey', DWI)
+HB_HE = S('https://heppenheim.de/en/heppenheim-erleben/weinbau', 'Wine growing', 'Town of Heppenheim')
+HB_FA = S('https://www.falstaff.com/en/regions/germany-hessian-mountain-road', 'Hessian Mountain Road', 'Falstaff', 'reliable')
+HB_WG = S('https://www.heppenheim.de/pdf/heppenheim-erleben/tourismus/broschueren/23-weinfuehrer-bergstrasse.pdf?cid=8j', 'Bergstrasse wine guide (in German)', 'Town of Heppenheim')
+# Burgundy
+AC_SD = EA(11573, 'Aloxe-Corton', 'French')
+AC_CC = EA(6074, 'Aloxe-Corton rule book', 'French')
+AC_EN = S('https://en.wikipedia.org/wiki/Aloxe-Corton_wine', 'Aloxe-Corton wine', 'Wikipedia (CC BY-SA 4.0)', 'secondary')
+AC_BR = S('https://www.burgundy-report.com/discover-burgundy/9-an-a-z-of-burgundian-appellations/aoc-aloxe-corton/', 'AOC Aloxe-Corton', 'Burgundy Report', 'reliable')
+AC_IN = S('https://www.inao.gouv.fr/node/2139/printable/pdf', 'Aloxe-Corton (in French)', 'INAO')
+AC_LL = S('https://louislatour.com/en/wines/231/aloxe-corton/2014', 'Aloxe-Corton 2014', 'Maison Louis Latour (producer)', 'secondary')
+AC_AB = S('https://www.albert-bichot.com/en/aloxe-corton_151', 'Aloxe-Corton', 'Albert Bichot (producer)', 'secondary')
+
+OECHSLE = 'Must weight (degrees Oechsle) measures how much sugar the grape juice holds.'
+NUMBERED = {'01 Weißer Riesling': 'riesling-weiss', '03 Blauer Spätburgunder': 'pinot-noir', '05 Grüner Silvaner': 'silvaner-gruen', '06 Ruländer': 'pinot-gris', '08 Weißer Burgunder': 'pinot-blanc'}
+
 R = {
     'pt-bairrada': {
         'spec': BA_SD, 'body': None,
@@ -98,9 +137,75 @@ R = {
         'note': 'Read from the single document in the EU register and the product specification.', 'summary': None,
         'grapes_note': 'Every variety the rule book permits. Its main grapes are Garnacha, Tempranillo, Macabeo (Viura), Garnacha Blanca and Chardonnay.',
     },
+    'at-kremstal': {
+        'spec': KR_SD, 'body': None,
+        'year': (2007, 'Kremstal wines have carried the DAC name since the 2007 vintage. The EU register dates its protection from 15 November 1996.', [KR_DC, KR_FA, KR_GL, KR_SD]),
+        'history': ('The oldest records of vineyards here date from 973. Göttweig Abbey, founded in 1072, still looks down on the valley. In 1929 Laurenz Moser III of Rohrendorf came up with a new way to train vines, which carries the family’s name. Kremstal became Austria’s fourth DAC area with the 2007 vintage, and the first bottles went on sale in February 2008.',
+                    [(973, 'First record of vineyards'), (1072, 'Göttweig Abbey is founded'), (1929, 'Laurenz Moser III’s way of training vines'), (2007, 'First Kremstal DAC vintage')], [KR_GL, KR_FA, KR_DC]),
+        'wine': 'Grüner Veltliner is fresh and fruity, with fine spice. Riesling is scented and elegant, with stone fruit and a mineral side.\n\nWines labelled Reserve are stronger. They may show a light touch of noble rot and oak.\n\nThe label gives 12.0% or 12.5% alcohol, and 13% in exceptional years. Reserve has at least 13%. Acidity is at least 4 g per litre.',
+        'link': 'West of the town of Krems, vines grow on old, weathered rock. These wines are mineral in style. To the east lie terraces of loess, a fine, wind-blown soil, and the wines are rounder and fuller. Near the river there is also gravel.\n\nMild, dry air from the Pannonian plain meets rough air from the hills of the Waldviertel. The average temperature is 9.4 °C, and about 540 mm of rain falls in a year.',
+        'styles': {}, 'rules': {'ageing': [RULE('Reserve', 'At least 13% alcohol; a light touch of noble rot and oak is allowed')], 'note': 'The grape juice must reach at least 15° KMW, the Austrian measure of sugar. wein.plus describes three levels today: regional, village and single-vineyard wine.'},
+        'note': 'Read from the older single document in the EU register. The text of the Austrian decree in force today could not be read, so newer rules may be missing.', 'summary': None,
+        'principal': ['veltliner-gruen', 'riesling-weiss'],
+        'grapes_note': 'Kremstal DAC may come only from these two grapes, as the document in the EU register says. Other grapes that grow here are sold under wider names.',
+    },
+    'at-sudsteiermark': {
+        'spec': SS_SD, 'body': 'Wein Steiermark',
+        'year': (2018, 'The year of the decree that made Südsteiermark a DAC. The EU register dates its protection from 15 November 1996.', [SS_DE, SS_GL, SS_SD]),
+        'history': ('Vines have grown here since the 4th century BC. In the 19th century Archduke Johann of Austria set up a trial vineyard near Maribor and helped to spread grapes such as Sauvignon Blanc and Morillon, the local name for Chardonnay. Towards the end of that century Lower Styria, which included land now in Slovenia, had about 35,000 hectares of vines. In 1993 a group of leading growers, the STK, came together. The DAC rules followed in 2018.',
+                    [(1993, 'Leading estates form the STK group'), (2018, 'Südsteiermark DAC is created')], [SS_GL, SS_ST, SS_SJ, SS_DE]),
+        'wine': 'Most of the wine is white. It runs from fresh young wines that smell of flowers to rich, powerful wines from single vineyards.\n\nThe document asks for at least 9% alcohol and 4 g of acidity per litre.\n\nSince 2018 the DAC name has had stricter rules: the wines are dry, with 4 g of sugar per litre at most, and the grapes must be picked by hand.',
+        'link': 'The area lies at the southern edge of the Graz basin, sheltered by the Koralpe and Poßruck hills and open to the south-east.\n\nThe climate is warm and damp, with a Mediterranean touch and a long growing season. Cool nights help the grapes to build up scent.\n\nSoils include slate, sand, marl and limestone made from old sea shells.',
+        'styles': {'Weißwein': 'White wine'},
+        'rules': {'ageing': [RULE('Südsteiermark DAC regional wine', 'Welschriesling, Pinot Blanc, Chardonnay (Morillon), Pinot Gris, Riesling, Gelber Muskateller, Sauvignon Blanc, Traminer, and blends of them')],
+                  'note': 'Village wines come from Kitzeck-Sausal, Eichberg, Leutschach, Gamlitz and Ehrenhausen, each with its own leading grapes. Regional wine goes on sale from 1 March after the harvest (Welschriesling earlier), village and single-vineyard wine from 1 May.'},
+        'law': SS_DE,
+        'note': 'Read from the older single document in the EU register and from the Austrian decree of 2018. Later changes to the decree may be missing.', 'summary': None,
+        'principal': ['sauvignon-blanc', 'welschriesling', 'pinot-blanc', 'muscat-a-petits-grains-blancs', 'chardonnay-blanc'],
+        'grapes_note': 'Every variety the rule book permits. The old EU document names only Grüner Veltliner as its main grape, which does not fit this area. The main grapes shown are the five most planted ones named by the regional wine body.',
+    },
+    'de-mittelrhein': {
+        'spec': MR_SD, 'body': None,
+        'year': (None, 'No founding year is given: the checked sources do not name one. The EU register dates its protection from 18 September 1973.', [MR_SD]),
+        'history': ('The Romans were the first to grow vines here. Around 1900 there were about 2,200 hectares. Working the slopes by hand is hard, and many were given up, so only 439 hectares were left in 2025. The best estates joined the VDP in 1987. In 2002 UNESCO made the Upper Middle Rhine Valley, with its castles and terraces, a World Heritage Site.',
+                    [(1987, 'The local VDP group is founded'), (2002, 'UNESCO lists the Upper Middle Rhine Valley')], [MR_DW, MR_EN, MR_VD]),
+        'wine': 'White wines have a mineral side and firm acidity. They recall apple, citrus, grapefruit, peach and apricot. With age come honey and petrol notes, which are typical of old Riesling.\n\nRosés are fresh and light. Reds smell of red fruit or blackberry, and run from fresh to full.\n\nQuality wine has at least 7% alcohol. The very sweet wines may have as little as 5.5%.',
+        'link': 'The area follows the Rhine for over 110 km, from Bingen to Bonn. Vines grow at 55 to 350 m, on slopes that face south-south-east on average.\n\nMost soils come from old slate and hard sandstone. Around Königswinter there is volcanic rock, and lower down there is loess.\n\nThe average temperature is 9.7 °C, and 14.2 °C in the growing season. About 665 mm of rain falls in a year.',
+        'styles': {'Weißwein': 'White wine', 'Rotwein': 'Red wine', 'Weissherbst': 'Rosé from a single red grape', 'Classic': 'Dry-tasting wine from a typical local grape'},
+        'rules': {'enrichment': 'General wine law applies. Wines with a Prädikat may not be enriched.',
+                  'note': 'Lowest must weights: Qualitätswein 55° Oechsle for Riesling, 68° for Dornfelder and 60° for others; Beerenauslese and Eiswein 110°; Trockenbeerenauslese 150°. In the small part in North Rhine-Westphalia they differ slightly.'},
+        'note': OECHSLE, 'summary': None,
+        'grapes_note': 'Main grapes as the single document lists them; the full list is every variety the product specification permits. Riesling leads by far, with 271 of 439 hectares in 2025.',
+    },
+    'de-hessische-bergstrasse': {
+        'spec': HB_SD, 'body': None,
+        'year': (1971, 'The Hessische Bergstraße has been a wine region of its own since 1971. The EU register dates its protection from 18 September 1973.', [HB_DW, HB_SD]),
+        'history': ('The Romans called the old road along these hills “strata montana”, the mountain road. Lorsch Abbey was founded in 764, and by about 850 it had vines in over 900 places, many of them along the Bergstraße. The area became a wine region of its own in 1971. The rare grape Red Riesling is a local pride: the state of Hesse licensed it in 2002.',
+                    [(764, 'Lorsch Abbey is founded'), (1971, 'A wine region of its own'), (2002, 'Red Riesling is licensed in Hesse')], [HB_HE, HB_LO, HB_DW]),
+        'wine': 'White wines are light green to yellow and recall peach, apricot and citrus.\n\nReds taste of cherry or dark berries. Rosés have the scent of red berries.\n\nThe wines run from dry to very sweet. The sweetest may have as little as 4.5% alcohol.',
+        'link': 'Vines grow on the western side of the Odenwald hills, facing the Rhine valley, from Seeheim-Jugenheim to Heppenheim. Groß-Umstadt and Roßdorf, further north-east, belong to the area too. Many plots are steep or terraced and face south to west.\n\nSoils are very mixed: granite and other hard rocks, sandstone, wind-blown sand and loess, and even old volcanic rock.\n\nThe climate is mild, with an average of 10.8 °C, 697 mm of rain and 1,685 hours of sun a year.',
+        'styles': {'Weißwein': 'White wine', 'Rotwein': 'Red wine', 'Roséwein': 'Rosé wine'},
+        'rules': {'enrichment': 'General wine law applies. Wines with a Prädikat may not be enriched.',
+                  'note': 'Lowest must weights: Qualitätswein 57 to 66° Oechsle, by grape; Kabinett 75 to 80°; Spätlese 85 to 90°; Auslese 95 to 105°; Beerenauslese and Eiswein 125°; Trockenbeerenauslese 150°.'},
+        'note': OECHSLE, 'summary': None,
+        'grapes_note': 'Main grapes as the single document lists them; the full list is every variety the product specification permits. Riesling leads with 149 of 440 hectares in 2025, and Pinot Gris follows with 56.',
+    },
+    'fr-aloxe-corton': {
+        'spec': AC_SD, 'body': None,
+        'year': (1938, 'The protected name was created by a decree of 11 March 1938.', [AC_CC]),
+        'history': ('Vines here are first recorded in the 9th century. In 775, it is said, Charlemagne gave vines at Aloxe to the church of Saulieu. In the 12th century the monks of Cîteaux had an estate here. In 1862 the village of Aloxe added the name of its most famous vineyard, Corton. The growers formed a union in 1902, the protected name came in 1938, and the first list of Premier Cru sites in 1943.',
+                    [(1862, 'Aloxe adds the name Corton'), (1902, 'The growers form a union'), (1938, 'The AOC is created'), (1943, 'First list of Premier Cru sites')], [AC_CC]),
+        'wine': 'Reds are elegant, with some body and balanced tannins. They taste of red or black fruit.\n\nThe rare whites are mineral, with fresh fruit.\n\nBoth can keep remarkably well.',
+        'link': 'Aloxe-Corton lies at the northern end of the Côte de Beaune, on the hill of Corton. The land is shared by three villages.\n\nLower down, the soil is thin, stony clay over hard limestone. Higher up there is marl, which is softer and full of lime. Woods cover the top of the hill, at about 385 m.\n\nThe average temperature is 10.5 °C, and about 750 mm of rain falls in a year.',
+        'styles': {'Vin rouge': 'Red wine', 'Vin blanc': 'White wine'},
+        'rules': {'ageing': [RULE('All wines', 'Aged at least until 15 June after the harvest, and sold from 30 June')], 'note': 'Natural alcohol of at least 10.5% for reds and 11% for whites. Whites may contain up to 10% Pinot Blanc.'},
+        'note': 'Read from the single document and the French rule book in the EU register.', 'summary': None,
+    },
 }
 
-NAMES = {'pt-lisboa': ['lisbon', 'lisbon wine', 'estremadura', 'vinho regional lisboa'], 'es-alicante': ['fondillon', 'alacant', 'vinalopo'],
+NAMES = {'at-sudsteiermark': ['south styria', 'southern styria', 'gamlitz', 'leutschach'], 'at-kremstal': ['krems'], 'de-mittelrhein': ['middle rhine', 'bacharach', 'boppard', 'bopparder hamm'],
+         'de-hessische-bergstrasse': ['hessian bergstrasse', 'heppenheim', 'bensheim'], 'fr-aloxe-corton': ['aloxe'],
+         'pt-lisboa': ['lisbon', 'lisbon wine', 'estremadura', 'vinho regional lisboa'], 'es-alicante': ['fondillon', 'alacant', 'vinalopo'],
          'es-calatayud': ['calatayud superior']}
 
 
@@ -131,6 +236,16 @@ def prepare():
                 i['names'] = [n.replace(bad, 'Moscatel Aromática') for n in i['names']]
     edit('es-alicante', alicante)
 
+    def german(d):  # main grapes the older import could not match because the document numbers them
+        g = d['grapes']
+        for n in g.pop('principal_unresolved', None) or []:
+            assert NUMBERED[n] in g['permitted'], n
+            if NUMBERED[n] not in g['principal']:
+                g['principal'].append(NUMBERED[n])
+        d['gaps']['items'] = [i for i in d['gaps']['items'] if not str(i.get('why', '')).startswith('Named as a main grape')]
+    edit('de-mittelrhein', german)
+    edit('de-hessische-bergstrasse', german)
+
 
 def names():
     s = load('data/web/search.json')
@@ -144,5 +259,6 @@ def names():
 if __name__ == '__main__':
     prepare()
     b15.run(R)
+    edit('at-sudsteiermark', lambda d: d['grapes'].update(principal_source=SS_WB))
     names()
     print(len(R), 'regions')

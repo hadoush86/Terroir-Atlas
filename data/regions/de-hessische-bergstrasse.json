@@ -13,8 +13,25 @@
   "register_id": "PDO-DE-A1268",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1971,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.winesofgermany.com/our-regions/growing-area/67/hessische-bergstrasse",
+     "title": "Hessische Bergstraße (growing area)",
+     "publisher": "Deutsches Weininstitut (Wines of Germany)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11671",
+     "title": "Hessische Bergstraße: official single document (in German)",
+     "publisher": "European Commission, eAmbrosia",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "The Hessische Bergstraße has been a wine region of its own since 1971. The EU register dates its protection from 18 September 1973."
   },
   "governing_body": null,
   "eu_protection_date": "1973-09-18"
@@ -208,7 +225,7 @@
     "why": "not found in VIVC"
    }
   ],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 5 names in that list could not be matched to a variety in the atlas: 08 Weißer Burgunder, 06 Ruländer, 05 Grüner Silvaner, 03 Blauer Spätburgunder, 01 Weißer Riesling.",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. Riesling leads with 149 of 440 hectares in 2025, and Pinot Gris follows with 56.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -362,7 +379,12 @@
    "kerner",
    "portugieser-blau",
    "dornfelder",
-   "mueller-thurgau-weiss"
+   "mueller-thurgau-weiss",
+   "pinot-blanc",
+   "pinot-gris",
+   "silvaner-gruen",
+   "pinot-noir",
+   "riesling-weiss"
   ],
   "principal_source": {
    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -371,14 +393,7 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-DE-A1268_sd0.txt."
-  },
-  "principal_unresolved": [
-   "08 Weißer Burgunder",
-   "06 Ruländer",
-   "05 Grüner Silvaner",
-   "03 Blauer Spätburgunder",
-   "01 Weißer Riesling"
-  ]
+  }
  },
  "styles": {
   "eu_categories": [
@@ -387,9 +402,18 @@
    "Wine"
   ],
   "rules": {
-   "max_yield_hl_ha": 100.0
+   "max_yield_hl_ha": 100.0,
+   "enrichment": "General wine law applies. Wines with a Prädikat may not be enriched.",
+   "note": "Lowest must weights: Qualitätswein 57 to 66° Oechsle, by grape; Kabinett 75 to 80°; Spätlese 85 to 90°; Auslese 95 to 105°; Beerenauslese and Eiswein 125°; Trockenbeerenauslese 150°."
   },
   "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11671",
+    "title": "Hessische Bergstraße: official single document (in German)",
+    "publisher": "European Commission, eAmbrosia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
     "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
@@ -402,11 +426,11 @@
  },
  "official_texts": {
   "wine": {
-   "text": "Analytical characteristics: The following analytical values, which are to be determined on the basis of a physical and chemical analysis in accordance with Article 26 of Regulation (EC) No 607/2009, are bindingly prescribed minimum values, which must be reached for the specified wine varieties in order to be able to use the designation “Hessische Bergstraße”: • Total alcohol content after enrichment max. 15 %vol • Alcohol content at least. 4,5 %vol • Sugar content according to Regulation (EC) No 607/2009 Annex XIV Part A and B • Without prejudice to the conditions of use mentioned above in Annex XIV Part B, the sugar content may not differ by more than 1 g/l from the indication on the label of the product. Flavour indication for still wine Dry sugar content If its sugar content does not exceed the following values: -4 g/l or -9 g/l litre, if the total acidity expressed in g/l tartaric acid content is not more than 2 g/l lower than the residual sugar semi-dry If the sugar content exceeds the abovementioned maximum, the following values not exceed: -12 g/l or -18 g/l, if the total acidity expressed in g/l tartaric acid is not more than 10 g/l lower than the residual sugar content sweet If its sugar content exceeds the abovementioned maximum, not more than 45 g/l sweet If its sugar content is not less than 45 g/l flavour indications for sparkling wine psr ...",
+   "text": "White wines are light green to yellow and recall peach, apricot and citrus.\n\nReds taste of cherry or dark berries. Rosés have the scent of red berries.\n\nThe wines run from dry to very sweet. The sweetest may have as little as 4.5% alcohol.",
    "original": "Analysemerkmale: Nachfolgend aufgeführte Analysewerte, die anhand einer physikalischen und chemi-schen Analyse gemäß Artikel 26 der VO (EG) Nr. 607/2009 zu ermitteln sind, sind ver-bindlich vorgegebene Mindestwerte, die bei den angegebenen Weinsorten erreicht wer-den müssen, um die Bezeichnung „Hessische Bergstraße“ verwenden zu dürfen: • Gesamtalkoholgehalt nach Anreicherung max. 15 %vol • Vorhandener Alkoholgehalt mind. 4,5 %vol • Zuckergehalt nach VO (EG) Nr. 607/2009 Anhang XIV Teil A und B • Unbeschadet der u. g. Verwendungsbedingungen in Anhang XIV Teil B darf der Zuckergehalt um nicht mehr als 1g/l von der Angabe auf dem Etikett des Erzeug-nisses abweichen. Geschmacksangabe bei Stillwein Zuckergehalt trocken Wenn sein Zuckergehalt folgende Werte nicht überschreitet: -4 g/l oder -9 g/l Liter, sofern der in g/l Weinsäuregehalt ausgedrückte Gesamtsäuregehalt höchstens um 2 g/l niedriger ist als der Restzucker halbtrocken Wenn der Zuckergehalt den vorgenannten Höchstwert überschreitet, folgende Werte nicht überschreitet: -12 g/l oder -18 g/l, sofern der in g/l Weinsäure ausgedrückte Gesamtsäuregehalt höchstens um 10 g/l niedriger ist als der Restzuckergehalt lieblich Wenn sein Zuckergehalt den vorgenannten Höchstwert überschreitet, nicht mehrals 45 g/l beträgt süß Wenn sein Zuckergehalt mindestens 45 g/ beträgt Geschmacksangaben bei Sekt b. A. …",
    "lang": "de",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -414,16 +438,16 @@
      "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
      "accessed": "2026-12-12",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PDO-DE-A1268_sd0.txt. Machine translation (Argos Translate, offline) of the official German text; the original is shown alongside."
+     "note": "Text saved as pipeline/raw/specs/PDO-DE-A1268_sd0.txt. Translated for this atlas from the official German text; the original is shown alongside."
     }
    ]
   },
   "link": {
-   "text": "Geographical area details 8.1. Geographical conditions 8.1.1. Landscape and morphology The majority of the growing area extends on the western side of the Odenwald to the Rhine Valley in a narrow strip from north to south, framed by the municipalities of Seeheim-Jugenheim in the north and Heppenheim in the south. The many side valleys, which run from west to east, result in a highly rugged landscape with a high proportion of steep and terrace locations. In addition, there are vineyards around Groß-Umstadt and near Roßdorf. Due to the topography, it is mainly south-to-west oriented locations. Overall, the winegrowing region has a planted vineyard of 436.1 hectares (as of 31.07.2010), where the grape varieties Weißer Riesling (47.5 % of the vineyard), Blauer Spätburgunder (10.4 %), Grauer Burgundy (9.0 %) and Müller-Thurgau (6.7 %) are cultivated. 8.1.2. Geology The area of the Hessian mountain road is characterized by the geological structure of the Upper Rhine Trench. With the break-in of the Upper Rhine Trench in the Tertiary, the lateral trench shoulders rose. Crystalline deep rocks of the carboniferous were raised several thousand meters and today form the underground of the mountain road. Vineyard soils containing relevant proportions of Plutonic solid rock or its weathering material are found in Seeheim (Gabbro), Gronau, Unter-Hambach and Heppenheim (Diorit, Granodiorit), Bensheim, Zwingenberg and Auerbach (Granit). In the area around the Heppenheimer Starkenburg and the Hambacher valley, the rest of a sandstone floe (Buntsandstein) has been preserved. The vineyard soils here consist of coarse sandstone weathering material. The slopes of the mountain road are generally covered by powerful quaternary sediment layers. In the lower area (transition of the Rhine plain to the mountain road) these are flight sands that merge with increasing altitude into sandloss or loess. The fertile vineyard soils developed mainly from rocky, calcareous and fine earth-rich sedimentary blankets. In the higher hanging areas, the solid rock component generally increases and the lime content decreases. The vines at Roßdorf stand below a younger basalt cone. The vineyard soils evolved from powerful loess loam ceilings, followed by volcanic rocks in the deeper underground. Small and large surroundings belong geologically to the northern Crystalline Odenwald. Granite and granite ice form the underground. ...",
+   "text": "Vines grow on the western side of the Odenwald hills, facing the Rhine valley, from Seeheim-Jugenheim to Heppenheim. Groß-Umstadt and Roßdorf, further north-east, belong to the area too. Many plots are steep or terraced and face south to west.\n\nSoils are very mixed: granite and other hard rocks, sandstone, wind-blown sand and loess, and even old volcanic rock.\n\nThe climate is mild, with an average of 10.8 °C, 697 mm of rain and 1,685 hours of sun a year.",
    "original": "Angaben zum geografischen Gebiet 8.1. Geografische Verhältnisse 8.1.1. Landschaft und Morphologie Der überwiegende Teil des Anbaugebietes erstreckt sich an der Westseite des Odenwaldes zum Rheintal hin in einem schmalen Streifen von Nord nach Süd, eingerahmt von den Gemeinden Seeheim-Jugenheim im Norden und Heppenheim im Süden. Durch die vielen Seitentäler, die von West nach Ost verlaufen, ergibt sich eine stark zerklüftete Landschaft mit einem hohen Anteil an Steil-und Terrassenlagen. Daneben bestehen Rebflächen um Groß-Umstadt sowie bei Roßdorf. Aufgrund der Topographie handelt es sich überwiegend um süd-bis westlich ausgerichtete Lagen. Insgesamt weist das Weinbaugebiet eine bestockte Rebfläche von 436,1 Hektar (Stand: 31.07.2010), auf der vorwiegend die Rebsorten Weißer Riesling (47,5 % der Rebfläche), Blauer Spätburgunder (10,4 %), Grauer Burgunder (9,0 %) sowie Müller-Thurgau (6,7 %) angebaut werden. 8.1.2. Geologie Das Gebiet der hessischen Bergstraße ist von der geologischen Großstruktur des Oberrheingrabens geprägt. Mit dem Einbruch des Oberrheingrabens im Tertiär stiegen die seitlichen Grabenschultern auf. Kristalline Tiefengesteine des Karbon wurden dadurch mehrere Tausend Meter emporgehoben und bilden heute den Untergrund der Bergstraße. Weinbergsböden, die in relevanten Anteilen plutonisches Festgestein oder dessen Verwitterungsmaterial enthalten, finden sich in Seeheim (Gabbro), Gronau, Unter-Hambach und Heppenheim (Diorit, Granodiorit), Bensheim, Zwingenberg und Auerbach (Granit). Im Gebiet um die Heppenheimer Starkenburg und das Hambacher Tal hat sich der Rest einer Sandsteinscholle (Buntsandstein) erhalten. Die Weinbergsböden bestehen hier aus grobsandigem Sandstein-Verwitterungsmaterial. Die Hänge der Bergstraße sind im Allgemeinen von mächtigen quartären Sedimentschichten bedeckt. Im unteren Bereich (Übergang der Rheinebene zur Bergstraße) sind dies Flugsande, die mit zunehmender Höhe in Sandlöss bzw. Löss übergehen. Die fruchtbaren Weinbergsböden entwickelten sich überwiegend aus gesteinsarmen, kalkreichen und feinerdereichen Sedimentdecken. In den höher gelegenen hängigen Arealen nimmt im Allgemeinen die Festgesteinskomponente zu und der Kalkgehalt ab. Die Reben bei Roßdorf stehen unterhalb eines jungtertiären Basaltkegels. Die Weinbergsböden entwickelten sich aus mächtigen Lösslehmdecken, denen im tieferen Untergrund vulkanisches Gestein folgt. Klein-und Groß-Umstadt gehört geologisch zum nördlichen Kristallinen Odenwald. Granit und Granitgneis (Oberdevon) bilden den Untergrund. …",
    "lang": "de",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -431,7 +455,7 @@
      "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
      "accessed": "2026-12-12",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PDO-DE-A1268_sd0.txt. Machine translation (Argos Translate, offline) of the official German text; the original is shown alongside."
+     "note": "Text saved as pipeline/raw/specs/PDO-DE-A1268_sd0.txt. Translated for this atlas from the official German text; the original is shown alongside."
     }
    ]
   }
@@ -454,17 +478,6 @@
     "why": "VIVC, the international variety catalogue, has no variety by this name."
    },
    {
-    "what": "Grape names not linked to a variety",
-    "names": [
-     "08 Weißer Burgunder",
-     "06 Ruländer",
-     "05 Grüner Silvaner",
-     "03 Blauer Spätburgunder",
-     "01 Weißer Riesling"
-    ],
-    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
-   },
-   {
     "what": "Wine colour",
     "names": [
      "Qualitätswein",
@@ -479,13 +492,49 @@
      "Qualitätsperlwein"
     ],
     "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
-  "checked": "2026-12-15"
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "The Romans called the old road along these hills “strata montana”, the mountain road. Lorsch Abbey was founded in 764, and by about 850 it had vines in over 900 places, many of them along the Bergstraße. The area became a wine region of its own in 1971. The rare grape Red Riesling is a local pride: the state of Hesse licensed it in 2002.",
+  "key_dates": [
+   {
+    "year": 764,
+    "event": "Lorsch Abbey is founded"
+   },
+   {
+    "year": 1971,
+    "event": "A wine region of its own"
+   },
+   {
+    "year": 2002,
+    "event": "Red Riesling is licensed in Hesse"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://heppenheim.de/en/heppenheim-erleben/weinbau",
+    "title": "Wine growing",
+    "publisher": "Town of Heppenheim",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.winesofgermany.com/our-regions/highlight-of-wine-culture/152/lorsch-abbey",
+    "title": "Lorsch Abbey",
+    "publisher": "Deutsches Weininstitut (Wines of Germany)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.winesofgermany.com/our-regions/growing-area/67/hessische-bergstrasse",
+    "title": "Hessische Bergstraße (growing area)",
+    "publisher": "Deutsches Weininstitut (Wines of Germany)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }
