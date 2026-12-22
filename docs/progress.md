@@ -8,6 +8,16 @@ longer works). Extra terrain tiles are served from the second site https://hadou
 sessions and are kept as they were written, so where they disagree, the newer section wins.
 
 
+## Tier 2-5: Portugal, Spain, Austria, Germany, Burgundy (22 Dec, ta-v10-101)
+
+- Nine regions, no grapes, done in two chunks with a gate run and commit each: Bairrada, Lisboa, Alicante, Calatayud; Kremstal, Südsteiermark, Mittelrhein, Hessische Bergstraße, Aloxe-Corton.
+- `pipeline/src/t2_west.py` holds history, land, rules, law and search names. Run it before `build_curated.py`.
+- It also repairs main grapes: the German documents number their grapes (“03 Blauer Spätburgunder”), so four names per region had not been matched. The old EU text for Südsteiermark names only Grüner Veltliner; the page shows the five leading grapes of the regional wine body and says why. Riesling was missing for Kremstal.
+- Gaps shown as such: the sound of Bairrada, Alicante and Kremstal; decanting for Lisboa; keeping years for the reds of Lisboa and for the Hessische Bergstraße; a founding year for Mittelrhein. The text of the current Kremstal decree could not be read, so its rules come from the EU document and wein.plus.
+- Some serving advice comes from single producers and is named as such. The rest is a labelled general guide.
+- Older faults seen, not fixed: `es-valdeorras` has Alicante’s map point; on a narrow phone in Expert the “3D study” label sits off centre in the map toolbar.
+- Tier 2 is complete. Next, by date: Toro on or after 30 Dec 2026; Conneaut and Mendocino on or after 6 Jan 2027.
+
 ## Tier 2-4: Switzerland to Luxembourg (22 Dec, ta-v10-100)
 
 - Eight regions, no grapes, done in three chunks with a gate run and commit each: Valais, Lavaux, Luxembourg Moselle; Goriška Brda (Slovenia), Moravia (Czechia), Small Carpathians (Slovakia); Commandaria (Cyprus), Thracian Lowlands (Bulgaria).
