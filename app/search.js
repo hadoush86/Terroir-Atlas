@@ -77,7 +77,8 @@ export function query(q, limit = 12) {
     if (it.k === 'village' && best < 74) continue; // villages: whole-word matches only, never fuzzy
     const kindBoost = it.k === 'country' ? 3 : it.k === 'region' || it.k === 'style' ? 2 : it.k === 'village' ? -1 : 1;
     // other spellings of a place (local or alternative names) count as its own name; for grapes they are VIVC synonyms
-    const synCap = it.k === 'grape' && via && best > own ? Math.min(best, SYN_MAX) : 0;
+    // a whole synonym ("Trollinger" = Schiava) comes before a longer one that only contains it ("Trollinger x Riesling" = Kerner)
+    const synCap = it.k === 'grape' && via && best > own ? (best === 100 ? SYN_MAX : Math.min(best, SYN_MAX - 1)) : 0;
     const isSyn = it.k === 'grape' && synCap > own;
     const base = it.k === 'grape' ? (isSyn ? synCap : own) : best;
     if (!base) continue;
