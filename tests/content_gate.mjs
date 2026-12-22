@@ -299,6 +299,7 @@ for (const gid of sampleGrapes) {
 await Search.load();
 const EXPECTED_SEARCH = [
   ['Commandaria', 'region', 'cy-koumandaria'], ['Thracian Lowlands', 'region', 'bg-trakiyska-nizina'], ['Thracian Valley', 'region', 'bg-trakiyska-nizina'],
+  ['Bairrada', 'region', 'pt-bairrada'], ['Lisboa', 'region', 'pt-lisboa'], ['Estremadura', 'region', 'pt-lisboa'], ['Alicante', 'region', 'es-alicante'], ['Fondillon', 'region', 'es-alicante'], ['Calatayud', 'region', 'es-calatayud'],
   ['Brda', 'region', 'si-goriska-brda'], ['Moravia', 'region', 'cz-morava'], ['Mikulov', 'region', 'cz-morava'], ['Znojmo', 'region', 'cz-morava'], ['Small Carpathians', 'region', 'sk-malokarpatska'], ['Little Carpathians', 'region', 'sk-malokarpatska'],
   ['Valais', 'region', 'ch-valais-wallis'], ['Wallis', 'region', 'ch-valais-wallis'], ['Lavaux', 'region', 'ch-lavaux'], ['Luxembourg Moselle', 'region', 'lu-moselle-luxembourgeoise'], ['Moselle Luxembourgeoise', 'region', 'lu-moselle-luxembourgeoise'],
   ['McLaren Vale', 'region', 'au-mclaren-vale'], ['Yarra Valley', 'region', 'au-yarra-valley'], ['Yarra', 'region', 'au-yarra-valley'], ['Clare Valley', 'region', 'au-clare-valley'], ['Coonawarra', 'region', 'au-coonawarra'], ['Tasmania', 'region', 'au-tasmania'], ['Hawkes Bay', 'region', 'nz-hawke-s-bay'], ["Hawke's Bay", 'region', 'nz-hawke-s-bay'], ['Gimblett Gravels', 'region', 'nz-hawke-s-bay'], ['Watervale', 'region', 'au-clare-valley'], ['Tamar Valley', 'region', 'au-tasmania'], ['Martinborough', 'region', 'nz-martinborough'], ['Paarl', 'region', 'za-paarl'], ['Constantia', 'region', 'za-constantia'],
@@ -1029,6 +1030,8 @@ const t23Areas = ['au-mclaren-vale', 'au-yarra-valley', 'au-clare-valley', 'au-c
 // Tier 2-4 (Switzerland to Bulgaria): areas like Batch 12 areas, regions with an EU document like Batch 12 regions
 const t24Areas = ['ch-valais-wallis', 'ch-lavaux', 'bg-trakiyska-nizina']; // Bulgaria's wide name has no service record
 const t24Regions = ['lu-moselle-luxembourgeoise', 'si-goriska-brda', 'cz-morava', 'sk-malokarpatska', 'cy-koumandaria'];
+// Tier 2-5 (Portugal to Burgundy)
+const t25Regions = ['pt-bairrada', 'pt-lisboa', 'es-alicante', 'es-calatayud'];
 const t22Grapes = ['pinot-blanc', 'mueller-thurgau-weiss', 'portugieser-blau', 'trebbiano-toscano', 'muscat-ottonel', 'verdot-petit', 'garnacha-blanca', 'marsanne', 'roussanne'];
 const b15Areas = ['fr-anjou', 'fr-chinon', 'fr-cahors', 'fr-madiran', 'fr-languedoc', 'fr-cotes-de-provence', 'it-umbria', 'it-abruzzo', 'it-puglia'];
 const b15Grapes = ['grolleau-noir', 'tannat', 'carignan-noir', 'clairette-blanche', 'pecorino', 'montepulciano', 'negro-amaro', 'susumaniello', 'uva-di-troia'];
@@ -1036,13 +1039,13 @@ const b14Grapes = ['koshu', 'muscat-bailey-a', 'kerner', 'marselan', 'manseng-pe
 const b13Areas = ['gb-sussex', 'gb-kent', 'gb-hampshire', 'ca-niagara-peninsula', 'ca-prince-edward-county', 'ca-annapolis-valley', 'ca-fraser-valley', 'ca-lake-erie-north-shore', 'ca-vancouver-island'];
 const b13Grapes = ['marquette', 'l-acadie-blanc', 'solaris', 'marechal-foch', 'baco-noir', 'frontenac', 'bacchus-weiss', 'ortega', 'siegerrebe'];
 const b12Grapes = ['saperavi', 'rkatsiteli', 'chinuri', 'furmint', 'harslevelue', 'kadarka-kek', 'feteasca-neagra', 'feteasca-alba', 'malvasia-istriana'];
-for (const rid of [...b12Areas, ...b13Areas, ...b14Areas, ...b15Areas, ...b16Areas, ...t23Areas, ...t24Areas, ...b12Regions, ...t24Regions]) {
+for (const rid of [...b12Areas, ...b13Areas, ...b14Areas, ...b15Areas, ...b16Areas, ...t23Areas, ...t24Areas, ...b12Regions, ...t24Regions, ...t25Regions]) {
   const rec = JSON.parse(fs.readFileSync(path.join(ROOT, `data/regions/${rid}.json`), 'utf8'));
   const cur = JSON.parse(fs.readFileSync(path.join(ROOT, `data/curated/${rid}.json`), 'utf8'));
   if (!rec.history?.sources?.length || !rec.official_texts?.link?.sources?.length) hits.push(`b12:${rid}: sourced history or land summary missing`);
   if (cur.grape.split(',').length > 3) hits.push(`b12:${rid}: more than 3 main grapes for Beginner`);
   const recs = [rec, cur];
-  if (b12Regions.includes(rid) || t24Regions.includes(rid)) {
+  if (b12Regions.includes(rid) || t24Regions.includes(rid) || t25Regions.includes(rid)) {
     const somm = JSON.parse(fs.readFileSync(path.join(ROOT, `data/somm/${rid}.json`), 'utf8'));
     const wines = JSON.parse(fs.readFileSync(path.join(ROOT, `data/wines/${rid}.json`), 'utf8'));
     recs.push(somm, wines);

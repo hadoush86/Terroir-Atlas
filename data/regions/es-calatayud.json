@@ -14,7 +14,37 @@
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "The EU register gives only the date of EU protection; the date of the national recognition (Spanish or regional order) is not in the sources loaded so far."
+   "sources": [
+    {
+     "url": "https://assets.publishing.service.gov.uk/media/6682b7cb5b0d63b556a4b545/Calatayud_DOP_20.pdf",
+     "title": "Calatayud: product specification (in Spanish)",
+     "publisher": "UK Government register of protected names",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.foodswinesfromspain.com/en/wine/regions/ebro-river-valley/calatayud_do",
+     "title": "Calatayud DO",
+     "publisher": "Foods and Wines from Spain (ICEX)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.aragon.es/documents/20127/674325/CALATAYUD_25_ANOS_PUBLICACION.pdf/d7025cfa-8136-f8f8-48fe-8c8e7b3678f0",
+     "title": "Calatayud, 25 years (in Spanish)",
+     "publisher": "Government of Aragon",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/29796",
+     "title": "Calatayud: official single document (in Spanish)",
+     "publisher": "European Commission, eAmbrosia",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "Sources disagree: the product specification gives 1989, while the Spanish trade office and the anniversary book give 1990. The EU register dates its protection from 20 June 1992."
   },
   "governing_body": null,
   "eu_protection_date": "1992-06-20"
@@ -42,11 +72,11 @@
  },
  "official_texts": {
   "wine": {
-   "text": "White wine\n\nA brief textual description Visual phase: pale yellow, clear and bright colors with potential tidal tones. olfactory phase: clear and fresh primal flavors with medium-high intensity. Fancy phase: fresh, tasty and aromatic, slightly acid with a good balance Sulfurous anhydride maximum: 180 mg / l if sugars < 5 g / l and 240 mg / l if greater or equal to 5 g / l\n\nGeneral analytics\n\n10.5\n\nTECHNICAL FUNCH\n\nminimum (as% vol): 4.5 grams per litre expressed as tartaric acid Maximum volatile acid (as 13.33 milliequivalents per litre):\n\nMinimum total diversity:\n\nMaximum total sulfurous anhydride content (milligrams per litre): rosé wines\n\nA brief textual description Visual phase: pink strawberry to raspberry, bright and vivid with violaceous irisations. olfactory phase: intense aromas, very floral and fruit with strawberry memories, raspberry, Red fruits, pink petals. Fancy phase: fresh, fruity and with light acidity, tasty and powerful....",
+   "text": "Whites are pale straw yellow, sometimes with a green tint. They are fresh and fruity, with a little acidity.\n\nRosés run from strawberry to raspberry pink. They smell strongly of flowers and red fruit, such as strawberry, raspberry and rose petal.\n\nReds are fruity and fleshy, with soft tannins. Calatayud Superior is the top red: deep in colour, with notes of herbs, stone, toast and spice.\n\nSweet, late-harvest, lightly sparkling, sparkling and liqueur wines are allowed too.",
    "original": "Vino blanco\n\nBreve descripción textual Fase visual: colores amarillos pálido pajizo, limpio, brillante, con posibles tonalidades verdosas. Fase olfativa: aromas primarios limpios y frescos, afrutados de intensidad media-alta. Fase gustativa: se muestra fresco, sabroso y aromático, ligeramente ácido con un buen equilibrio Anhídrido sulfuroso máximo: 180 mg/l si el contenido en azúcares es < 5 g/l y 240 mg/l si es mayor o igual a 5 g/l\n\nCaracterísticas analíticas generales Grado alcohólico volumétrico total máximo (en % vol): Grado alcohólico volumétrico adquirido\n\n10,5\n\nFICHA TÉCNICA\n\nmínimo (en % vol): 4,5 en gramos por litro expresado en ácido tartárico Acidez volátil máxima (en 13,33 miliequivalentes por litro):\n\nAcidez total mínima:\n\nContenido máximo total de anhídrido sulfuroso (en miligramos por litro): Vino rosado\n\nBreve descripción textual Fase visual: color rosa fresa a frambuesa, brillante y vivo, con irisaciones violáceas. Fase olfativa: aromas intensos, muy floral y frutal con recuerdos de fresa, frambuesa, frutos rojos, pétalos de rosa. Fase gustativa: fresco, afrutado y con ligera acidez, sabroso, potente. …",
    "lang": "es",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -54,16 +84,16 @@
      "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
      "accessed": "2026-12-12",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PDO-ES-A0247_sd0.txt. Machine translation (Argos Translate, offline) of the official Spanish text; the original is shown alongside."
+     "note": "Text saved as pipeline/raw/specs/PDO-ES-A0247_sd0.txt. Translated for this atlas from the official Spanish text; the original is shown alongside."
     }
    ]
   },
   "link": {
-   "text": "The link of these wines with their geographical area dates back to the second century before Christ and their high quality throughout centuries is described. The climate characteristics, altitude and great difference of soils give wines great aromatic wealth, structure and minerality traits. Night and day temperature differences in maturation generate flavour precursors in grapes. The slow maturation of the grapes develops phenolic compounds by bringing color, structure, elegance and long life to the wines. The vineyards at height have an insolation, leading to a more thick frying of the grapes, with an increased content of antocian and polyphenole to wine",
+   "text": "People have linked good wine with this place since the 2nd century BC.\n\nVines grow high up, in many different soils. The days are hot and the nights cold, which builds up scent in the grapes. They ripen slowly, and this gives colour, structure and long life.\n\nThe strong mountain sun thickens the grape skins. Thicker skins hold more colour and tannin.",
    "original": "El vínculo de estos vinos con su zona geográfica data del siglo II antes de Cristo, siendo descrita su gran calidad a través de los siglos. Las características climáticas, la altitud y la gran diferencia de suelos confieren a los vinos gran riqueza aromática, estructura y rasgos de mineralidad. Las diferencias de temperaturas entre noche y día en la maduración generan precursores de aromas en uva. La lenta maduración de la uva desarrolla compuestos fenólicos aportando color, estructura, elegancia y larga vida a los vinos. Los viñedos en altura sufren insolación, provocando en la uva un hollejo más grueso de lo habitual, aportando mayor contenido de antocianos y polifenoles al vino",
    "lang": "es",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -71,7 +101,7 @@
      "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
      "accessed": "2026-12-12",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PDO-ES-A0247_sd0.txt. Machine translation (Argos Translate, offline) of the official Spanish text; the original is shown alongside."
+     "note": "Text saved as pipeline/raw/specs/PDO-ES-A0247_sd0.txt. Translated for this atlas from the official Spanish text; the original is shown alongside."
     }
    ]
   }
@@ -135,7 +165,7 @@
    "garnacha-blanca",
    "chardonnay-blanc"
   ],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits."
+  "note": "Every variety the rule book permits. Its main grapes are Garnacha, Tempranillo, Macabeo (Viura), Garnacha Blanca and Chardonnay."
  },
  "styles": {
   "eu_categories": [
@@ -148,9 +178,27 @@
    "max_yield_hl_ha": 56.0,
    "max_yield_kg_ha": 8000.0,
    "min_planting_density_vines_ha": 1300.0,
-   "irrigation": "allowed"
+   "irrigation": "allowed",
+   "ageing": [
+    {
+     "term": "Calatayud Superior",
+     "rule": "At least 6 months in barrel, and sold no sooner than 10 months"
+    },
+    {
+     "term": "Quality sparkling wine",
+     "rule": "At least 9 months"
+    }
+   ],
+   "note": "Calatayud Superior needs at least 85% Garnacha from vines over 50 years old, 14% alcohol and no more than 3,500 kg per hectare. “Viñas Viejas” means vines over 35 years old, with 4,500 kg at most."
   },
   "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/29796",
+    "title": "Calatayud: official single document (in Spanish)",
+    "publisher": "European Commission, eAmbrosia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
     "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
@@ -208,13 +256,38 @@
      "Vinos blancos y tintos de licor"
     ],
     "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1992-06-20; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
-  "checked": "2026-12-15"
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "A wine press from the 2nd century BC was found at Segeda, an old Celtiberian town in this valley. The Roman poet Martial was born nearby, in Bílbilis, and wrote about the local wine. Cistercian monks settled at the Monasterio de Piedra in 1195 and grew vines. In 1922 there were 11,600 hectares, over three times as many as today. The protected name came around 1990.",
+  "key_dates": [
+   {
+    "year": 1195,
+    "event": "Cistercian monks found the Monasterio de Piedra"
+   },
+   {
+    "year": 1922,
+    "event": "Vineyards cover 11,600 hectares"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://assets.publishing.service.gov.uk/media/6682b7cb5b0d63b556a4b545/Calatayud_DOP_20.pdf",
+    "title": "Calatayud: product specification (in Spanish)",
+    "publisher": "UK Government register of protected names",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.aragon.es/documents/20127/674325/CALATAYUD_25_ANOS_PUBLICACION.pdf/d7025cfa-8136-f8f8-48fe-8c8e7b3678f0",
+    "title": "Calatayud, 25 years (in Spanish)",
+    "publisher": "Government of Aragon",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }

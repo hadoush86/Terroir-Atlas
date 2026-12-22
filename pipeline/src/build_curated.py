@@ -2972,6 +2972,77 @@ C['bg-trakiyska-nizina'] = {
     'producers': NO_TIERS8('Thracian Lowlands'),
 }
 
+# Tier 2-5 (22 Dec 2026): Portugal, Spain, Austria, Germany and Burgundy
+import t2_west as s5
+C['pt-bairrada'] = {
+    'checked': '2026-12-22',
+    'wine': 'Baga reds and sparkling wine', 'colour': 'Red, white and sparkling', 'grape': 'Baga, Bical, Maria Gomes',
+    'say': NOSAY3('Bairrada', 'Bairrada_DOC', 'Bairrada DOC'),
+    'taste': {'text': 'Baga: red cherry, plum, pomegranate, violet and spice. With age: resin, honey and smoke. Bical, a white grape: stone fruit.', 'src': [s5.BA_BG, s5.BA_SD, s5.BA_DC]},
+    'style': {'text': 'Reds are fresh and firm, with plenty of tannin, and they live long. Whites are crisp, and those fermented in barrels are richer. The sparkling wines are made like Champagne, with the bubbles formed in the bottle.', 'src': [s5.BA_SD, s5.BA_DC]},
+    'grapes': {'text': 'Baga is the local red star. The main whites are Maria Gomes, called Fernão Pires elsewhere in Portugal, and Bical. Since 2003 many other grapes are allowed too.', 'src': [s5.BA_WP, s5.BA_DC]},
+    'levels': {'text': 'One protected name for still and sparkling wine. Red “Clássico” is stricter: at least half Baga, more alcohol and longer ageing.', 'src': [s5.BA_SD, s5.BA_DC]},
+    'area': {'text': 'Low, open hills near the Atlantic, between Coimbra and Aveiro. Nights are cool, even in summer. The best-known reds come from clay soils with lime.', 'src': [s5.BA_SD, s5.BA_WP]},
+    'temp': {'text': 'Baga reds 15–18 °C, whites 10–12 °C and sparkling wine 6–8 °C, says one guide for travellers.', 'src': [s5.BA_PE]},
+    'glass': MIX_GLASS9,
+    'decant': {'text': 'Give Baga reds about an hour in a decanter.', 'src': [s5.BA_WF, s5.BA_PE]},
+    'age': {'text': 'The top Baga reds can improve for decades. Fresh whites and young sparkling wines are best within 3 to 5 years.', 'src': [s5.BA_BG, s5.BA_PE]},
+    'food': {'text': 'Roast suckling pig is the famous local dish, with Baga or with sparkling wine. Older reds suit goat stewed in wine. Whites go with seafood.', 'src': [s5.BA_BG, s5.BA_PE]},
+    'foods': ['pork', 'meat', 'seafood'],
+    'try': [{'id': 'pt-dao', 'why': 'The neighbour in the hills, with softer reds'}, {'id': 'it-barolo', 'why': 'Another firm, long-lived red with fresh acidity'}, {'id': 'es-cava', 'why': 'Sparkling wine made in the same way'}],
+    'producers': NO_TIERS8('Bairrada'),
+}
+C['pt-lisboa'] = {
+    'checked': '2026-12-22',
+    'wine': 'Lisboa reds and whites', 'colour': 'Red, white and rosé', 'grape': 'Arinto, Fernão Pires, Castelão',
+    'say': SAY4('Lisboa', '/liʒˈβoɐ/', 'leezh-BOH-uh', 'Lisbon', 'Lisbon'),
+    'taste': {'text': 'Reds: ripe cherry, plum and blackcurrant, with a little spice. Arinto whites: lemon, lime, white peach and pear.', 'src': [s5.LX_WA, s5.LX_SB, s5.LX_AL]},
+    'style': {'text': 'Easy, fruity reds and fresh whites, cooled by the ocean. “Vinho leve” is a very light local wine, with 10% alcohol at most.', 'src': [s5.LX_SD, s5.LX_WA]},
+    'grapes': {'text': 'About 90 grapes are allowed. Well-known whites are Arinto and Fernão Pires. Reds include Castelão, Aragonez (Tempranillo) and Touriga Nacional, and also Syrah.', 'src': [s5.LX_SD, s5.LX_WP]},
+    'levels': {'text': 'Lisboa is a wide regional name (PGI). Nine smaller areas inside it have stricter rules and their own names. Bucelas, Colares and Carcavelos are the most famous.', 'src': [s5.LX_WP]},
+    'area': {'text': 'A strip of hills about 150 km long beside the Atlantic, from Lisbon to the north. The coast is cool and windy. Behind the hills it is warmer.', 'src': [s5.LX_WA, s5.LX_SD]},
+    'temp': {'text': 'Reds at 16–18 °C, says Sweden’s wine shop about one Lisboa red. For whites, a general guide: 10–12 °C.', 'src': [s5.LX_SB, BIVB_TEMP]},
+    'glass': MIX_GLASS9, 'decant': NO_DEC9('Lisboa'),
+    'age': {'text': 'The official document says the reds improve with age, but gives no years. White Bucelas can also age well.', 'src': [s5.LX_SD, s5.LX_BU]},
+    'food': {'text': 'Reds with lamb, beef or rich vegetable dishes. Arinto whites with clams, mussels and other shellfish. White Colares goes with octopus salad.', 'src': [s5.LX_SB, s5.LX_AL, s5.LX_NG]},
+    'foods': ['meat', 'veg', 'seafood'],
+    'try': [{'id': 'pt-tejo', 'why': 'The warmer, flatter neighbour inland'}, {'id': 'pt-vinho-verde', 'why': 'Even lighter, crisper whites from the north'}, {'id': 'pt-alentejo', 'why': 'Riper, fuller reds from the south'}],
+    'producers': NO_TIERS8('Lisboa'),
+}
+C['es-alicante'] = {
+    'checked': '2026-12-22',
+    'wine': 'Monastrell reds, Moscatel and Fondillón', 'colour': 'Red, white and rosé', 'grape': 'Monastrell, Moscatel de Alejandría',
+    'say': NOSAY3('Alicante', 'Alicante_(DO)', 'Alicante DO'),
+    'taste': {'text': 'Monastrell: black and red fruit, spice and dried herbs. Whites: white flowers, citrus and fresh fruit. Fondillón: nuts and wood.', 'src': [s5.AL_MO, s5.AL_SD]},
+    'style': {'text': 'Full, ripe reds and fresh, scented Moscatel whites. Fondillón is a rare old red wine from overripe grapes. It is strong without any added alcohol, and spends at least ten years in oak.', 'src': [s5.AL_MO, s5.AL_SD]},
+    'grapes': {'text': 'Monastrell, called Mourvèdre in France, is the main red. Moscatel de Alejandría is the main white and grows mostly near the coast.', 'src': [s5.AL_SD, s5.AL_FW]},
+    'levels': {'text': 'One protected name. Fondillón has its own strict rules: only Monastrell, at least 16% natural alcohol and at least ten years in oak.', 'src': [s5.AL_SD]},
+    'area': {'text': 'South-east Spain. The Vinalopó valley runs inland and grows most of the reds. La Marina lies on the coast to the north. It is dry and sunny, with about 2,800 hours of sun a year.', 'src': [s5.AL_FW]},
+    'temp': {'text': 'Monastrell at 15–20 °C. For whites, a general guide: 10–12 °C.', 'src': [s5.AL_WF, BIVB_TEMP]},
+    'glass': MIX_GLASS9,
+    'decant': {'text': 'General guide by grape, not a rule of the region. Monastrell about an hour in a decanter.', 'general': True, 'src': [s5.AL_WF]},
+    'age': {'text': 'General guide by grape, not a rule of the region. Good Monastrell can keep ten years or more.', 'general': True, 'src': [s5.AL_WF]},
+    'food': {'text': 'Monastrell with roast pork, ribs, or rice and lentils. Fondillón with dark chocolate, blue cheese or crème brûlée.', 'src': [s5.AL_MO, s5.AL_FP]},
+    'foods': ['pork', 'veg', 'cheese'],
+    'try': [{'id': 'es-jumilla', 'why': 'Monastrell again, from the higher, drier land inland'}, {'id': 'fr-bandol', 'why': 'The same red grape in France, where it is called Mourvèdre'}, {'id': 'es-jerez-xeres-sherry', 'why': 'More nutty wines, aged for years in oak'}],
+    'producers': NO_TIERS8('Alicante'),
+}
+C['es-calatayud'] = {
+    'checked': '2026-12-22',
+    'wine': 'Calatayud Garnacha', 'colour': 'Mostly red', 'grape': 'Garnacha, Tempranillo, Macabeo',
+    'say': SAY4('Calatayud', '/kalataˈʝuð/', 'kah-lah-tah-YOOTH', 'Calatayud', 'Calatayud'),
+    'taste': {'text': 'Reds: ripe fruit and flowers, with herbs, toast and spice in the best. Rosés: strawberry, raspberry and rose petal.', 'src': [s5.CA_SP]},
+    'style': {'text': 'Fruity, smooth reds from old Garnacha vines high in the hills. The cold nights keep them fresh, though they are strong in alcohol. There are also fresh whites and bright rosés.', 'src': [s5.CA_SP, s5.CA_SD]},
+    'grapes': {'text': 'Red Garnacha (Grenache) is the heart of the area, and many vines are very old. Tempranillo is next. The main whites are Macabeo, also called Viura, Garnacha Blanca and Chardonnay.', 'src': [s5.CA_SP, s5.CA_FW]},
+    'levels': {'text': '“Viñas Viejas” means old vines, over 35 years. “Calatayud Superior” is the top red: mostly Garnacha from vines over 50 years old, aged at least six months in barrel.', 'src': [s5.CA_SP]},
+    'area': {'text': 'In Aragon, in north-east Spain, around the town of Calatayud. Most vines grow at 650 to 900 m, on slate, clay, limestone and other soils. Summer days are hot and nights are cold.', 'src': [s5.CA_SP]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': DEC('grenache'), 'age': AGE('grenache'),
+    'food': {'text': 'Old-vine Garnacha with roast lamb or pork, says one producer.', 'src': [s5.CA_RG]},
+    'foods': ['meat', 'pork'],
+    'try': [{'id': 'es-campo-de-borja', 'why': 'More old Garnacha, just to the north'}, {'id': 'es-priorat', 'why': 'Deeper, stronger Garnacha from slate hills'}, {'id': 'fr-chateauneuf-du-pape', 'why': 'The most famous French red based on the same grape'}],
+    'producers': NO_TIERS8('Calatayud'),
+}
+
 # Tier 2-1: sourced and general-guide fills for the rows that were empty
 import t2_gaps
 t2_gaps.apply(C)

@@ -14,7 +14,30 @@
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "sources": [
+    {
+     "url": "https://www.decanter.com/premium/regional-profile-bairrada-plus-top-wines-worth-seeking-out-446871/",
+     "title": "Regional profile: Bairrada",
+     "publisher": "Decanter",
+     "accessed": "2026-12-22",
+     "tier": "reliable"
+    },
+    {
+     "url": "https://www.intowine.com/bairrada-home-portugals-baga-grape",
+     "title": "Bairrada, home of Portugal’s Baga grape",
+     "publisher": "IntoWine",
+     "accessed": "2026-12-22",
+     "tier": "secondary"
+    },
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11155",
+     "title": "Bairrada: official single document (in Portuguese)",
+     "publisher": "European Commission, eAmbrosia",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "Sources disagree. Decanter says the area was marked out in 1986, and IntoWine gives 1979 for its borders. The EU register dates its protection from 24 December 1991."
   },
   "governing_body": null,
   "eu_protection_date": "1991-12-24",
@@ -108,7 +131,7 @@
    "verdelho-branco"
   ],
   "unresolved": [],
-  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "note": "Every variety the rule book permits. The official document names no main grapes. Only red Clássico has a fixed share: at least 50% Baga.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -164,9 +187,27 @@
   ],
   "rules": {
    "max_yield_hl_ha": 70.0,
-   "min_planting_density_vines_ha": 3000.0
+   "min_planting_density_vines_ha": 3000.0,
+   "ageing": [
+    {
+     "term": "Sparkling wine",
+     "rule": "Second fermentation in the bottle, and at least 9 months in the cellar before sale"
+    },
+    {
+     "term": "Clássico (red)",
+     "rule": "Decanter gives 30 months of ageing before sale. The official document shown does not mention it."
+    }
+   ],
+   "note": "Reds may give up to 55 hl per hectare; whites, rosés and sparkling wines up to 70. Vines must be at least four years old."
   },
   "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11155",
+    "title": "Bairrada: official single document (in Portuguese)",
+    "publisher": "European Commission, eAmbrosia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
     "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
@@ -179,11 +220,11 @@
  },
  "official_texts": {
   "wine": {
-   "text": "Wine (white, red and rosé) and Bairrada sparkling wine Analytical characteristics: DOC wines Bairrada must have an actual alcoholic strength of at least: White, red and rosé wines — 11% vol.; Red wine entitled to ‘classic’ —12.5% vol.; Sparkling wine — 11% vol. Organoleptic characteristics: Red wines are structured by tannins and alcoholic content. When young, they present fruity aromas more or less intense to berries, bergamot and spices. With a unique longevity, guaranteed by a good balance alcohol-acidity-tannins, they develop tertiary aromas (bouquet) that resemble wild berries, resins, spices, honey and smoked aromas. White wines are usually citrus-pallid, sometimes with greenish belves. They are naturally fresh of flavor and exude delicate aromas (floral or fruity), sometimes intense (terpenic aromas). When fermented in new wood barrels, they reveal slightly golden color; a good structure in the mouth, a good natural balance between acidity and alcohol and often intense tropical and buttery aromas. The rosé wines, whose color ranges from orange to reddish, have fruity aromas, revealing the varieties from which they come, especially the typicalness of the Baga variety. The acidity is moderately high, leaving great freshness in the mouth. ...",
+   "text": "Red wines have plenty of tannin and alcohol. Young ones smell of blackberry, bergamot and spice. They live very long, and with age they gain notes of wild berries, resin, honey and smoke.\n\nWhites are pale lemon in colour, sometimes with a green tint. They are fresh, with a light scent of flowers or fruit. Whites fermented in new barrels are more golden, with tropical and buttery notes.\n\nRosés are fruity and very fresh, and often show the character of Baga.\n\nSparkling wines are fresh and fruity, and turn toasty with age. The bubbles are fine.\n\nStill and sparkling wines have at least 11% alcohol, and reds called Clássico at least 12.5%.",
    "original": "Vinho (branco, tinto e rosado) e vinho espumante DO Bairrada Características analíticas: Os vinhos DOC Bairrada devem possuir um título alcoométrico volúmico adquirido mínimo de: Vinho branco, tinto e rosado — 11% vol.; Vinho tinto com direito à menção «Clássico» —12,5% vol.; Vinho espumante — 11% vol. Características organolépticas: Os vinhos tintos são estruturados pelos taninos e pelo teor alcoólico. Quando jovens, apresentam aromas frutados mais ou menos intensos a amoras, bergamota e especiarias. Com uma ímpar longevidade, garantida por um bom balanço álcool-acidez-taninos, desenvolvem aromas terciários (bouquet) que lembram bagas silvestres, resinas, especiarias, mel e aromas fumados. Os vinhos brancos são, geralmente de cor citrina-pálida, por vezes com laivos esverdeados. São naturalmente frescos de sabor e exalam aromas delicados (florais ou frutados), por vezes intensos (aromas terpénicos). Quando fermentados em barricas de madeira nova, revelam cor ligeiramente dourada; uma boa estrutura na boca, um bom equilíbrio natural entre acidez e álcool e frequentemente aromas intensos tropicais e amanteigados. Os vinhos rosados, cuja cor vai do alaranjado ao avermelhado, apresentam aromas frutados, revelando as castas donde provêm, notando-se em particular a tipicidade da casta Baga. A acidez é moderadamente elevada, deixando grande frescura na boca. …",
    "lang": "pt",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -191,16 +232,16 @@
      "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
      "accessed": "2026-12-12",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PDO-PT-A1537_sd0.txt. Machine translation (Argos Translate, offline) of the official Portuguese text; the original is shown alongside."
+     "note": "Text saved as pipeline/raw/specs/PDO-PT-A1537_sd0.txt. Translated for this atlas from the official Portuguese text; the original is shown alongside."
     }
    ]
   },
   "link": {
-   "text": "Vine and sparkling wine from Bairrada Details of the geographical area: Bairrada is bounded to the north by the river Vouga and to the south by the river Mondego, the source by the mountains of Bussaco and Caramulo and the west by the Atlantic Ocean. It is therefore under a strong maritime influence, which is generally reflected in the characteristics of the freshness (acidity) of its wines, which result in well balanced, not passing on excess alcohol sensation, even when the alcohol content is high. With a Mediterranean/Atlantic climate, characterized by summers with hot days and fresh nights, Bairrada, a country of grapes, vineyards and great wines, is a region of soft hills, sunny and barrettes, whose natural limits are the sandy shores and the mountains of Buçaco (Bussaco-Bos Sacrum dos romanos) and Caramulo. The region consists of mineral-based soils from different geological periods where poor land predominates, ranging from sandy to clayy soils, and the Franco-Sarnoses are also present. The vineyard is predominantly cultivated in clay and clay-lime soils. Product data: Red wines are structured by tannins and alcoholic content. When young, they present fruity aromas more or less intense to berries, bergamot and spices. With a unique longevity, guaranteed by a good balance alcohol-acidity-tannins, they develop tertiary aromas (bouquet) that resemble wild berries, resins, spices, honey and smoked aromas. White wines are usually citrus-pallid, sometimes with greenish belves. They are naturally fresh of flavor and exude delicate aromas (floral or fruity), sometimes intense (terpenic aromas). When fermented in new wood barrels, they reveal slightly golden color; a good structure in the mouth, a good natural balance between acidity and alcohol and often intense tropical and buttery aromas. The rosé wines, whose color ranges from orange to reddish, have fruity aromas, revealing the varieties from which they come, especially the typicalness of the Baga variety. The acidity is moderately high, leaving great freshness in the mouth. The sparkling wines are fresh and have fruity aromas and, when more aged, have roasted aromas. Regardless of these two styles result very fine aroma and with excellent freshness and mousse on the palate. ...",
+   "text": "Bairrada lies between two rivers, the Vouga in the north and the Mondego in the south. The hills of Bussaco and Caramulo stand to the east, and the Atlantic to the west.\n\nThe sea is close, so nights are cool even when summer days are hot. This gives the wines their fresh acidity.\n\nThe land is low, open hills. Soils are mostly poor and run from sand to clay. Most vines grow on clay, or on clay with lime.",
    "original": "Vinh e vinho espumante DO Bairrada Elementos relativos à área geográfica: A Bairrada é delimitada a norte pelo rio Vouga e a sul pelo rio Mondego, a nascente pelas serras do Bussaco e Caramulo e a poente pelo Oceano Atlântico. Por conseguinte está sob uma forte influência marítima, que se reflecte, de uma maneira geral, nas características da frescura (acidez) dos seus vinhos, que resultam bem equilibrados, não transmitindo excesso de sensação alcoólica, mesmo quando o teor alcoólico é elevado. Com um clima mediterrânico/atlântico, caracterizado por Verões com dias quentes e noites frescas, a Bairrada, país das uvas, das vinhas e de grandes vinhos, é uma região de colinas suaves, soalheiras e barrentas, cujos limites naturais são os areais da orla marítima e as serras do Buçaco (Bussaco-Bos Sacrum dos romanos) e a do Caramulo. A região é formada por solos de constituição mineral de diferentes épocas geológicas onde predominam os terrenos pobres, que variam desde os arenosos aos argilosos, encontrando-se também os franco-arenosos. A vinha é cultivada predominantemente em solos de natureza argilosa e argilo-calcária. Dados sobre o produto: Os vinhos tintos são estruturados pelos taninos e pelo teor alcoólico. Quando jovens, apresentam aromas frutados mais ou menos intensos a amoras, bergamota e especiarias. Com uma ímpar longevidade, garantida por um bom balanço álcool-acidez-taninos, desenvolvem aromas terciários (bouquet) que lembram bagas silvestres, resinas, especiarias, mel e aromas fumados. Os vinhos brancos são, geralmente de cor citrina-pálida, por vezes com laivos esverdeados. São naturalmente frescos de sabor e exalam aromas delicados (florais ou frutados), por vezes intensos (aromas terpénicos). Quando fermentados em barricas de madeira nova, revelam cor ligeiramente dourada; uma boa estrutura na boca, um bom equilíbrio natural entre acidez e álcool e frequentemente aromas intensos tropicais e amanteigados. Os vinhos rosados, cuja cor vai do alaranjado ao avermelhado, apresentam aromas frutados, revelando as castas donde provêm, notando-se em particular a tipicidade da casta Baga. A acidez é moderadamente elevada, deixando grande frescura na boca. Os vinhos espumantes são frescos e de aromas frutados e quando mais estagiados, apresentam aromas tostados. Independentemente destes dois estilos resultam muito finos de aroma e com uma excelente frescura e mousse no paladar. …",
    "lang": "pt",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -208,7 +249,7 @@
      "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
      "accessed": "2026-12-12",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PDO-PT-A1537_sd0.txt. Machine translation (Argos Translate, offline) of the official Portuguese text; the original is shown alongside."
+     "note": "Text saved as pipeline/raw/specs/PDO-PT-A1537_sd0.txt. Translated for this atlas from the official Portuguese text; the original is shown alongside."
     }
    ]
   }
@@ -221,13 +262,67 @@
      "Bairrada espumante"
     ],
     "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1991-12-24; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
-  "checked": "2026-12-15"
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "In 1137 Portugal’s first king, D. Afonso Henriques, allowed vines to be planted here, in return for a quarter of the wine. In the 18th century the Marquis of Pombal, the king’s powerful minister, ordered part of the vines to be pulled up. They were planted again under Queen Maria I. A wine school opened in 1887, and in 1890 came the first sparkling wine made like Champagne. Sparkling wine is still a trademark of the area. In 2003 the rules were opened to more grapes.",
+  "key_dates": [
+   {
+    "year": 1137,
+    "event": "The king allows vines to be planted"
+   },
+   {
+    "year": 1887,
+    "event": "A wine school opens"
+   },
+   {
+    "year": 1890,
+    "event": "First traditional-method sparkling wine"
+   },
+   {
+    "year": 2003,
+    "event": "New rules allow more grapes"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://winesofportugal.com/en/discover/wine-regions/bairrada/",
+    "title": "Bairrada",
+    "publisher": "Wines of Portugal (ViniPortugal)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11155",
+    "title": "Bairrada: official single document (in Portuguese)",
+    "publisher": "European Commission, eAmbrosia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.intowine.com/bairrada-home-portugals-baga-grape",
+    "title": "Bairrada, home of Portugal’s Baga grape",
+    "publisher": "IntoWine",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://centerofportugal.com/poi/bairrada-wines",
+    "title": "Bairrada wines",
+    "publisher": "Centro de Portugal tourism office",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.decanter.com/premium/regional-profile-bairrada-plus-top-wines-worth-seeking-out-446871/",
+    "title": "Regional profile: Bairrada",
+    "publisher": "Decanter",
+    "accessed": "2026-12-22",
+    "tier": "reliable"
+   }
+  ]
  }
 }
