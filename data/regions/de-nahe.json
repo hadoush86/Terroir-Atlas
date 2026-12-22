@@ -13,11 +13,34 @@
   "register_id": "PDO-DE-A1271",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1971,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.weinland-nahe.de/de/unsere-nahe/geschichte/index.html",
+     "title": "Unsere Nahe: Geschichte",
+     "publisher": "Weinland Nahe e.V.",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "The Nahe has been a wine region of its own since 1971; before that its wine was sold as Rhine wine."
   },
-  "governing_body": null,
-  "eu_protection_date": "1973-09-18"
+  "governing_body": "Schutzgemeinschaft Nahe",
+  "eu_protection_date": "1973-09-18",
+  "spec_version": {
+   "text": "Produktspezifikation Nahe (file of 19 November 2025)",
+   "year": 2025,
+   "sources": [
+    {
+     "url": "https://www.ble.de/SharedDocs/Downloads/DE/Ernaehrung-Lebensmittel/EU-Qualitaetskennzeichen/Wein/Antraege/Bestimmte_Anbaugebiete/01_Produktspezifiaktion_Anbaugebiete/Produktspezifikation_Nahe.pdf?__blob=publicationFile",
+     "title": "Produktspezifikation Nahe (file of 19 November 2025)",
+     "publisher": "Bundesanstalt für Landwirtschaft und Ernährung (BLE)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ]
+  }
  },
  "identity_sources": [
   {
@@ -146,7 +169,7 @@
    "savagnin-rose"
   ],
   "unresolved": [],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 4 names in that list could not be matched to a variety in the atlas: 08 Weißer Burgunder, 06 Ruländer, 05 Grüner Silvaner, 03 Blauer Spätburgunder.",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -243,14 +266,18 @@
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [
-   "regent",
-   "blaufraenkisch",
-   "pinot-meunier",
-   "kerner",
-   "portugieser-blau",
-   "dornfelder",
+   "riesling-weiss",
    "mueller-thurgau-weiss",
-   "riesling-weiss"
+   "pinot-noir",
+   "dornfelder",
+   "silvaner-gruen",
+   "pinot-gris",
+   "portugieser-blau",
+   "pinot-blanc",
+   "kerner",
+   "pinot-meunier",
+   "blaufraenkisch",
+   "regent"
   ],
   "principal_source": {
    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -259,13 +286,7 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-DE-A1271_sd0.txt."
-  },
-  "principal_unresolved": [
-   "08 Weißer Burgunder",
-   "06 Ruländer",
-   "05 Grüner Silvaner",
-   "03 Blauer Spätburgunder"
-  ]
+  }
  },
  "styles": {
   "eu_categories": [
@@ -274,43 +295,121 @@
    "Wine"
   ],
   "rules": {
-   "max_yield_hl_ha": 105.0
+   "max_yield_hl_ha": 105.0,
+   "must_weight": [
+    {
+     "term": "Qualitätswein: Riesling",
+     "value": 57,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Qualitätswein: Dornfelder (65 in exceptional years)",
+     "value": 68,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Qualitätswein: other grapes",
+     "value": 60,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Kabinett",
+     "value": 73,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Spätlese: Riesling",
+     "value": 78,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Spätlese: Müller-Thurgau, Silvaner, red grapes",
+     "value": 82,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Spätlese: other white grapes",
+     "value": 87,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Auslese: Riesling",
+     "value": 85,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Auslese: Müller-Thurgau, Silvaner, red grapes",
+     "value": 92,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Auslese: other white grapes",
+     "value": 95,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Beerenauslese and Eiswein",
+     "value": 120,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Trockenbeerenauslese",
+     "value": 150,
+     "unit": "Oechsle"
+    }
+   ],
+   "enrichment": "General wine law applies. Wines with a Prädikat may not be enriched.",
+   "single_vineyard": "A single-vineyard name may be used only when at least 85% of the wine comes from Pinot Noir, Chardonnay, Silvaner, Pinot Gris, Sauvignon Blanc, Pinot Blanc or Riesling. For Beerenauslese, Trockenbeerenauslese and Eiswein every permitted grape will do.",
+   "note": "Every wine must first pass an official test, and its test number (A.P. number) goes on the label. The VDP growers’ association also has a classification of its own (VDP.Grosse Lage, Erste Lage, Ortswein, Gutswein). It is a private rule of the association, not wine law."
   },
   "sources": [
    {
-    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
-    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
-    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
-    "accessed": "2026-12-11",
-    "tier": "scholarly",
-    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+    "url": "https://www.ble.de/SharedDocs/Downloads/DE/Ernaehrung-Lebensmittel/EU-Qualitaetskennzeichen/Wein/Antraege/Bestimmte_Anbaugebiete/01_Produktspezifiaktion_Anbaugebiete/Produktspezifikation_Nahe.pdf?__blob=publicationFile",
+    "title": "Produktspezifikation Nahe (file of 19 November 2025)",
+    "publisher": "Bundesanstalt für Landwirtschaft und Ernährung (BLE)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.winesofgermany.com/our-wine/quality-standards/quality-standard/462/new-origin-pyramid-for-qualit%C3%A4t-and-pr%C3%A4dikat-wines",
+    "title": "New origin pyramid for Qualität and Prädikat wines",
+    "publisher": "Deutsches Weininstitut (Wines of Germany)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.vdp.de/de/die-weine/klassifikation",
+    "title": "VDP.Klassifikation",
+    "publisher": "VDP.Die Prädikatsweingüter",
+    "accessed": "2026-12-22",
+    "tier": "official"
    }
   ]
  },
  "official_texts": {
   "wine": {
-   "text": "Analytical values listed below, which are to be determined on the basis of a physical and chemical analysis in accordance with Article 26 of Regulation (EC) No 607/2009, are mandatory minimum values which have to be achieved for the wine varieties indicated in order to be able to use the designation: • Existing alcohol content of at least 5.5% vol. 7.0%vol for quality wine • Total alcoholic strength after enrichment max. 15% vol • Total sugar content according to Annex XIV part A +B of Regulation (EC) No 607/2009 Taste indication for still wine sugar content: dry If the sugar content does not exceed the following values: -4g/l or 9g/l, if the total acid content expressed in g/l of tartaric acid is not more than 2 g/l lower than the residual sugar content semi-dry If the sugar content exceeds the abovementioned maximum, but does not exceed the following values: -12 g/l or -18 g/l, if the total acid content expressed in g per litre of tartaric acid is not more than 10 g/l lower than the residual sugar content. If its sugar content exceeds the abovementioned maximum but does not exceed 45 g/l. sweet If its sugar content is at least 45 g/l. Flavour indication for sugar content sparkling wine psr ...",
-   "original": "Analysemerkmale: 2.1. Analytisch Nachfolgend aufgeführte Analysewerte, die anhand einer physikalischen und chemischen Analyse gemäß Artikel 26 der VO (EG) Nr. 607/2009 zu ermitteln sind, sind verbindlich vorgegebene Mindestwerte, die bei den angegebenen Weinsorten erreicht werden müssen, um die Bezeichnung verwenden zu dürfen: •· Vorhandener Alkoholgehalt von mindestens 5,5%vol bei Beerenauslese etc. bzw. 7,0%vol bei Qualitätswein •· Gesamtalkoholgehalt nach Anreicherung max. 15%vol •· Gesamtzuckergehalt gemäß Anhang XIV Teil A +B der VO (EG) Nr. 607/2009 Geschmacksangabe bei Stillwein Zuckergehalt: trocken Wenn der Zuckergehalt folgende Werte nicht überschreitet: -4g/l oder 9g/l, sofern der in g/l Weinsäure ausgedrückte Gesamtsäuregehalt höchstens um 2 g/l niedriger ist als der Restzuckergehalt halbtrocken Wenn der Zuckergehalt den vorgenannten Höchstwert überschreitet, folgende Werte aber nicht überschreitet: -12g/l oder -18g/l, sofern der in g je Liter Weinsäure ausgedrückte Gesamtsäuregehalt höchstens um 10 g/l niedriger ist als der Restzuckergehalt. lieblich Wenn sein Zuckergehalt den vorgenannten Höchstwert überschreitet, aber nicht mehr als 45 g/l beträgt. süß Wenn sein Zuckergehalt mindestens 45 g/l beträgt. Geschmacksangabe bei Zuckergehalt Sekt b.A. …",
+   "text": "Whites are pale yellow, sometimes with green glints, to straw and golden yellow. Fresh fruit leads the scent: apple, gooseberry, peach, citrus, pear, apricot, quince, sometimes tropical fruit. Flowers, spice or herbs can join in, with earthy, mineral notes (such as slate) that depend on the soil. The taste runs from light, delicate and lively wines through powerful ones to complex sweet and noble-sweet wines. Riesling shows the different Nahe soils especially well. Marked acidity and minerality are the rule.\n\nReds run from light red to almost black. They smell of cherry, red and black berries, blackcurrant or dried fruit. Medium-weight wines are very fruity, with mild to noticeable acidity and restrained tannin; fuller ones have a softer acidity but a firmer tannin frame, and often fine toast from the barrel.",
+   "original": "Die Farben reichen in der Regel von blassgelb mit zum Teil grünen Reflexen über grünlich-gelb bis hin zu strohgelb und goldgelb. […] Je nach Rebsorte erinnert der Duft insbesondere an (exotisch) fruchtig frische Primäraromen (z. B. Apfel, Stachelbeere, Pfirsich, Zitrusfrüchte Birne, Aprikose, Quitte […]) […] untermalt je nach Bodenart auf dem die Reben gewachsen sind mit erdig mineralischen Noten (z. B. Schiefer). […] Das geschmackliche Spektrum reicht in der Regel von leichten, filigranen, frischen, spritzigen, über kräftige, gehaltvolle Gewächse mit feinen Röstaromen bis hin zu komplexen, fruchtsüßen und edelsüßen Weinen. Weine aus der Rebsorte Riesling sind besonders geeignet um die Unterschiede der verschiedenen Terroirs der Nahe widerzuspiegeln. Die Weine sind in der Regel von prägnanter Säure und Mineralität geprägt.\n\n[Rotweine:] Je nach Rebsorte und Ausbaustil reichen die Farben der Rotweine meist von hellrot über rubin- und granatrot bis schwarzrot […]. Weine mit einem mittleren Gehalt haben meist eine milde bis spürbare Säure und zurückhaltende Tanninstruktur bei hoher Fruchtigkeit.",
    "lang": "de",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
-     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-     "title": "eAmbrosia single document PDO-DE-A1271",
-     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
-     "accessed": "2026-12-12",
+     "url": "https://www.ble.de/SharedDocs/Downloads/DE/Ernaehrung-Lebensmittel/EU-Qualitaetskennzeichen/Wein/Antraege/Bestimmte_Anbaugebiete/01_Produktspezifiaktion_Anbaugebiete/Produktspezifikation_Nahe.pdf?__blob=publicationFile",
+     "title": "Produktspezifikation Nahe (file of 19 November 2025)",
+     "publisher": "Bundesanstalt für Landwirtschaft und Ernährung (BLE)",
+     "accessed": "2026-12-22",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PDO-DE-A1271_sd0.txt. Machine translation (Argos Translate, offline) of the official German text; the original is shown alongside."
+     "note": "Translated for this atlas from the official German text; the original is shown alongside."
     }
    ]
   },
   "link": {
-   "text": "Geographical area details 8.1. Geographical conditions 8.1.1. Landscape and morphology The winegrowing area Nahe is located in the triangle of the villages of Bingen-Alsenz-Monzingen in simplified terms. The area has shares in three natural units. In the extreme northeast rich foothills of the Hunsrück (Soonwald) into the winegrowing region. The north belongs to the northern Upper Rhine lowlands (lower Near Hillland, lower Near Plain), the southern part of the growing area is to be counted to the Saar-Nahe-Bergland (northern Palatinate mountain country). The natural spatial structure traces geology in rough outlines. On average, the vineyard in the wine-growing region Nahe is about 210 meters above NN. Wine cultivation in the vicinity is also carried out in steep or steep locations, such as on Rotenfels near Bad Münster am Stein or on Steinberg near Niederhausen. The average slope for the vineyard of the near is 12.5% (slope). 8.1.2. Geology The oldest rocks in the wine-growing region of Nahe come from the Devon. These are, on the one hand, old, solidified marine deposits (sandstones, slate, quartzites) and, on the other hand, metamorphic rocks (green slate, phyllite). By far the widest distribution, however, have rocks from the red lying, also volcanic red lying rocks (Latite, Andesite and Basalte) can be found. Vines are also rooted on tertiary deposits. Both fluviatile sands, coastal sands and marine marls are represented. 8.2.Natural influences Weather data indicate average daily temperatures of 9.3° C, in the growing season itself the average temperature is even 13.8° C. Annual precipitation averages 580 mm, with 60 % of precipitation falling during the growing season. 8.3.Human influences The winegrowers cultivate large contiguous parcels, i.e. that a good mechanization and economic processing of the land is possible. The winemakers love the variety of grape varieties and their development potential through the different soil profiles, which can offer the consumer a wide variety of aromas. The wine industry has developed a special dynamic in the last 20 years. An increasing number of young top producers proves this dynamic. Human influence is based on a centuries-old winemaking tradition. ...",
+   "text": "Put simply, the Nahe area lies in the triangle between Bingen, Alsenz and Monzingen. It touches three landscapes: the last hills of the Hunsrück (Soonwald) in the far north-east, the northern Upper Rhine lowland in the north, and the hills between the Saar and the Nahe in the south. The vineyards lie at about 210 metres on average, with a mean slope of 12.5%. Some are steep or very steep, such as the Rotenfels at Bad Münster am Stein and the Steinberg at Niederhausen.\n\nThe oldest rocks are Devonian: hardened sea deposits (sandstone, slate, quartzite) and changed rocks (greenschist and phyllite). By far the most widespread are rocks of the Rotliegend, among them volcanic ones (latite, andesite and basalt). Vines also root in Tertiary river sands, coastal sands and marine marl.\n\nThe mean temperature is 9.3 °C, and 13.8 °C in the growing season. About 580 mm of rain falls in a year, 60% of it while the vines are growing.\n\nMany plots are large and joined up, so machines can be used. Growers like to plant many grape varieties, which the varied soils allow. A growing number of young leading producers has given the region new energy in the past 20 years, on top of a wine-growing tradition that goes back centuries.",
    "original": "Angaben zum geografischen Gebiet 8.1. Geografische Verhältnisse 8.1.1. Landschaft und Morphologie Das Weinbaugebiet Nahe liegt vereinfacht betrachtet im Dreieck der Ortschaften Bingen-Alsenz-Monzingen. Das Gebiet hat Anteil an drei naturräumlichen Einheiten. Im äußersten Nordosten reichen Ausläufer des Hunsrücks (Soonwald) in das Weinbaugebiet. Der Norden gehört zum Nördlichen Oberrheintiefland (Unteres Nahehügelland, Untere Naheebene), der südliche Teil des Anbaugebietes ist zum Saar-Nahe-Bergland (Nordpfälzer Bergland) zu rechnen. Die naturräumliche Gliederung zeichnet in groben Umrissen die Geologie nach. Im Durchschnitt liegt die Rebfläche im Weinbaugebiet Nahe auf etwa 210 Metern über NN. Weinanbau an der Nahe wird auch in Steil-oder Steilstlagen betrieben, wie beispielsweise am Rotenfels bei Bad Münster am Stein oder am Steinberg bei Niederhausen. Die durchschnittliche Hangneigung für die Rebfläche der Nahe beträgt 12,5% (Hanglage). 8.1.2. Geologie Die ältesten Gesteine im Weinbaugebiet Nahe stammen aus dem Devon. Es handelt sich hierbei einerseits um alte, verfestigte Meeresablagerungen (Sandsteine, Tonschiefer, Quarzite), andererseits um metamorphe Gesteine (Grünschiefer, Phyllite). Die mit Abstand weiteste Verbreitung besitzen jedoch Gesteine aus dem Rotliegend, auch vulkanische Rotliegend-Gesteine (Latite, Andesite und Basalte) sind zu finden. Auch auf tertiären Ablagerungen wurzeln Rebstöcke. Sowohl fluviatile Sande, als auch Küstensande und marine Mergel sind vertreten. 8.2. Natürliche Einflüsse Die Wetterdaten stellen mit Tagesdurchschnittstemperaturen von 9,3° C, in der Vegetationsperiode selbst beträgt die Durchschnittstemperatur sogar 13,8 ° C. Die Jahresniederschlagsmenge liegt durchschnittlich bei 580 mm, wobei 60 % der Niederschläge in der Vegetationsperiode fallen. 8.3. Menschliche Einflüsse Die Winzer bewirtschaften große zusammenhängende Parzellen, d.h., dass eine gute Mechanisierung und ökonomische Bearbeitung der Flächen ist möglich. Die Winzer lieben die Vielfalt der Rebsorten und deren Entwicklungspotential durch die verschiedenartigen Bodenprofile, wodurch dem Konsumenten eine breite Aromenvielfalt geboten werden kann. Die Weinwirtschaft hat in den letzten 20 Jahren eine besondere Dynamik entwickelt. Eine zunehmende Zahl junger Top-Erzeuger belegt diese Dynamik. Der menschliche Einfluss stützt sich auf eine Jahrhunderte alte Weinbautradition. …",
    "lang": "de",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -318,23 +417,13 @@
      "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
      "accessed": "2026-12-12",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PDO-DE-A1271_sd0.txt. Machine translation (Argos Translate, offline) of the official German text; the original is shown alongside."
+     "note": "Text saved as pipeline/raw/specs/PDO-DE-A1271_sd0.txt. Translated for this atlas from the official German text; the original is shown alongside."
     }
    ]
   }
  },
  "gaps": {
   "items": [
-   {
-    "what": "Grape names not linked to a variety",
-    "names": [
-     "08 Weißer Burgunder",
-     "06 Ruländer",
-     "05 Grüner Silvaner",
-     "03 Blauer Spätburgunder"
-    ],
-    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
-   },
    {
     "what": "Wine colour",
     "names": [
@@ -352,13 +441,39 @@
      "Classic"
     ],
     "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
-  "checked": "2026-12-15"
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "Roman glasses and vine knives found at Bad Kreuznach show that wine was enjoyed here in antiquity. From the early Middle Ages the monasteries ran the vineyards; a charter of Lorsch abbey from 766 names the village of Norheim. The first wine known to be exported was the “fire wine” of Monzingen, around 1500, shipped down the Rhine. From 1901 a Prussian state estate at Niederhausen worked to raise quality. Only in 1971 did the Nahe become a wine region in its own right.",
+  "key_dates": [
+   {
+    "year": 766,
+    "event": "A charter of Lorsch abbey names Norheim"
+   },
+   {
+    "year": 1500,
+    "event": "Wine from Monzingen is shipped down the Rhine (around 1500)"
+   },
+   {
+    "year": 1901,
+    "event": "The Prussian state estate at Niederhausen begins work"
+   },
+   {
+    "year": 1971,
+    "event": "The Nahe becomes a wine region of its own"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.weinland-nahe.de/de/unsere-nahe/geschichte/index.html",
+    "title": "Unsere Nahe: Geschichte",
+    "publisher": "Weinland Nahe e.V.",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }

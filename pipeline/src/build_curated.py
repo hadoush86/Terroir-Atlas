@@ -1008,6 +1008,98 @@ C['fr-muscadet'] = {
     'producers': {'tiers': [], 'note': 'Tiers not given: Muscadet has no official classification of its estates. Any names under “Producers to know” are unranked.'},
 }
 
+# ---------------------------------------------------------------- Batch 7 (22 Dec 2026): Germany and Austria; Muscadet Sèvre et Maine food
+C['fr-muscadet-sevre-et-maine'] = {
+    'checked': '2026-12-22',
+    'wine': 'Muscadet Sèvre et Maine', 'colour': 'white', 'grape': 'Melon de Bourgogne',
+    'say': [{'text': 'Muscadet', 'ipa': '/ˌmʌskəˈdeɪ/; French [myskadɛ]', 'easy': 'mus-kuh-DAY', 'src': [WP6('Muscadet', 'Muscadet')]}],
+    'taste': {'text': 'Dry and still, balanced between roundness and freshness, with mostly fruity or floral aromas. Wines labelled “sur lie” (aged on their lees, the spent yeast) are rounder and can have a slight prickle.', 'src': [MU_SM6]},
+    'style': {'text': 'Dry white, aged on its lees until at least 1 March after the harvest. Wines from seven named areas, such as Clisson, Gorges and Le Pallet, are aged much longer and can keep well.', 'src': [MU_SM6]},
+    'grapes': {'text': 'Melon de Bourgogne only.', 'src': [MU_SM6]},
+    'area': {'text': 'Slopes along the Sèvre and the Maine, south-east of Nantes: some 6,000 ha with about 390 growers in 2023. Mild winters, cool summers near the Atlantic, and mostly stony soils that drain well.', 'src': [MU_SM6]},
+    'temp': {'text': '10–12 °C.', 'src': [MU_TEMP]},
+    'glass': WHITE_GLASS,
+    'decant': NA('Not available: no checked source advises decanting Muscadet.'),
+    'age': {'text': 'Wines from the seven named areas can keep well after their long ageing on the lees. No keeping time in years is given for the others.', 'src': [MU_SM6]},
+    'food': {'text': 'Fish and shellfish, raw or cooked: mussels, prawns with avocado and grapefruit, salmon pasta, or fish and chips. Also cold chicken, vegetarian starters and grilled vegetables.', 'src': [MU_FOOD]},
+    'foods': ['seafood', 'poultry', 'veg'],
+    'try': [{'id': 'fr-muscadet-sevre-et-maine-clisson', 'why': 'One of the seven named areas, aged longer on its lees'}, {'id': 'fr-muscadet', 'why': 'The simpler regional wine from the same grape'}, {'id': 'fr-muscadet-cotes-de-grandlieu', 'why': 'The same grape, grown around the lake of Grandlieu'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: Muscadet has no official classification of its estates. Any names under “Producers to know” are unranked.'},
+}
+
+WIKTDE = lambda word: S5(f'https://de.wiktionary.org/wiki/{word}', f'“{word}”, pronunciation', 'Wiktionary, German edition (CC BY-SA 4.0)', 'reliable')
+DWI7 = lambda path, title: S5(f'https://www.winesofgermany.com/{path}', title, DWI)
+AREA7 = lambda n, slug, name: DWI7(f'our-regions/growing-area/{n}/{slug}', f'{name} (growing area)')
+GRAPE7 = lambda path, name: DWI7(f'our-wine/grape-varieties/grape-variety/{path}', f'{name} (grape variety)')
+BLE7 = lambda name, date: S5('https://www.ble.de/SharedDocs/Downloads/DE/Ernaehrung-Lebensmittel/EU-Qualitaetskennzeichen/Wein/Antraege/Bestimmte_Anbaugebiete/01_Produktspezifiaktion_Anbaugebiete/'
+                             f'Produktspezifikation_{name}.pdf?__blob=publicationFile', f'Produktspezifikation {name} (file of {date})', 'Bundesanstalt für Landwirtschaft und Ernährung (BLE)')
+D_TEMP = DWI7('our-wine/wine-tasting/wine-tasting/170/wine-tasting', 'Wine tasting (serving temperatures)')
+D_GLASS = DWI7('our-wine/wine-tasting/wine-tasting/188/wine-glasses', 'Wine glasses')
+D_SEA = DWI7('our-wine/wine-and-food/wine-and-food/199/ocean-meets-wine', 'Ocean meets wine')
+D_MUSH = DWI7('our-wine/wine-and-food/wine-and-food/196/mushrooms-wine', 'Mushrooms and wine')
+D_BBQ = DWI7('our-wine/wine-and-food/wine-and-food/200/barbecue-wine', 'Barbecue and wine')
+D_NOBLE = DWI7('our-wine/wine-tasting/wine-tasting/192/noble-sweet-wines', 'Noble sweet wines')
+D_CHEESE = S5('https://www.deutscheweine.de/wein-speise/1513/k%C3%A4se-wein', 'Käse und Wein', DWI)
+D_PYR = DWI7('our-wine/quality-standards/quality-standard/462/new-origin-pyramid-for-qualit%C3%A4t-and-pr%C3%A4dikat-wines', 'New origin pyramid for Qualität and Prädikat wines')
+D_RI, D_PN = GRAPE7('105/riesling', 'Riesling'), GRAPE7('94/sp%C3%A4tburgunder-pinot-noir', 'Spätburgunder / Pinot Noir')
+D_SI, D_DO = GRAPE7('108/silvaner', 'Silvaner'), GRAPE7('87/dornfelder', 'Dornfelder')
+DE_WHITE_TEMP = {'text': '9–11 °C for young, light whites such as a Riesling Kabinett; 11–13 °C for ripe, fuller ones.', 'src': [D_TEMP]}
+DE_MIX_TEMP = {'text': 'White 9–11 °C when young and light, 11–13 °C when ripe and full. Rosé 9–13 °C. Red 14–16 °C when light, 16–18 °C when ripe and full.', 'src': [D_TEMP]}
+DE_WHITE_GLASS = {'text': 'A fairly small, tulip-shaped glass: it keeps the delicate aromas together and the wine cool.', 'src': [D_GLASS]}
+DE_MIX_GLASS = {'text': 'White: a fairly small, tulip-shaped glass. Full reds such as Pinot Noir or Dornfelder: a round, wide-bowled one. Fill it no further than its widest point.', 'src': [D_GLASS]}
+DE_LEVELS = {'text': 'By law, the smaller the place on the label, the stricter the rules: region, village, single vineyard, then Erstes Gewächs and Großes Gewächs (both dry) at the top. Kabinett, Spätlese, Auslese, Beerenauslese, Trockenbeerenauslese and Eiswein tell how ripe the grapes were.', 'src': [D_PYR]}
+DE_TIERS = lambda name: {'tiers': [], 'note': f'Tiers not given: no official ranking of {name} estates exists. The VDP growers’ association grades its members’ vineyards, not the estates. Any names under “Producers to know” are unranked.'}
+DE_DECANT = lambda name: NA(f'Not available: no checked source gives decanting advice for {name}.')
+
+C['de-rheingau'] = {
+    'checked': '2026-12-22',
+    'wine': 'Rheingau Riesling', 'colour': 'Mostly white (85 %)', 'grape': 'Riesling, Spätburgunder (Pinot Noir)',
+    'say': [{'text': 'Rheingau', 'ipa': '[ˈʁaɪ̯nˌɡaʊ̯]', 'easy': 'RINE-gow (rhymes with cow)', 'src': [WIKTDE('Rheingau')]}],
+    'taste': {'text': 'Riesling with fine acidity and delicate aromas, often of peach, apricot or citrus. Reds, mostly Pinot Noir, taste of cherry or dark berries.', 'src': [AREA7(69, 'rheingau', 'Rheingau'), BLE7('Rheingau', '2011')]},
+    'style': {'text': 'Dry to noble-sweet Riesling. Spätlese, a wine from late-picked grapes, was born here at Johannisberg in 1775 and is still a signature. The best-known reds come from Assmannshausen.', 'src': [AREA7(69, 'rheingau', 'Rheingau'), D_RI]},
+    'grapes': {'text': 'Riesling 2,355 ha of 3,117 ha (2025), the highest share of any German region; Pinot Noir about 390 ha.', 'src': [AREA7(69, 'rheingau', 'Rheingau')]},
+    'levels': DE_LEVELS,
+    'area': {'text': 'About 50 km along the right bank of the Rhine, from near Frankfurt to Lorch. The river turns west here for some 30 km, so the slopes face south, and the Taunus hills keep cold winds away. Soils range from loess, clay and sand to quartzite and slate.', 'src': [AREA7(69, 'rheingau', 'Rheingau')]},
+    'temp': DE_MIX_TEMP, 'glass': DE_MIX_GLASS, 'decant': DE_DECANT('Rheingau wines'),
+    'age': {'text': 'Riesling is best from a year after the harvest, and many need a few years; top wines keep almost without limit.', 'src': [D_RI]},
+    'food': {'text': 'Dry Riesling: prawn cocktail, grilled fish, or porcini fried in butter. Off-dry Riesling: Thai curry or an Asian-style barbecue. Sweet Riesling: blue cheese.', 'src': [D_SEA, D_MUSH, D_BBQ, D_CHEESE]},
+    'foods': ['seafood', 'veg', 'cheese'],
+    'try': [{'id': 'de-mosel', 'why': 'Riesling from steep slate slopes, lighter in alcohol'}, {'id': 'de-nahe', 'why': 'Riesling from a patchwork of soils'}, {'id': 'de-pfalz', 'why': 'Germany’s largest Riesling region, with fuller wines'}],
+    'producers': DE_TIERS('Rheingau'),
+}
+C['de-pfalz'] = {
+    'checked': '2026-12-22',
+    'wine': 'Pfalz wines', 'colour': 'White (69 %) and red (31 %)', 'grape': 'Riesling, Dornfelder, Grauburgunder (Pinot Gris)',
+    'say': [{'text': 'Pfalz', 'ipa': '[p͡falt͡s]', 'easy': 'pfahlts', 'src': [WIKTDE('Pfalz')]}],
+    'taste': {'text': 'Whites are mostly fresh and fruity, sometimes exotic, with a full body and balanced acidity. Reds are full and taste of berries and red fruit.', 'src': [BLE7('Pfalz', '5 November 2025')]},
+    'style': {'text': 'Everything from simple, fresh Riesling to complex single-vineyard wines that can age. Pinot Gris, Pinot Blanc and Pinot Noir are just as important; Dornfelder is the most planted red.', 'src': [S5('https://www.pfalz.de/wein/weinreisen/weinanbaugebiet-pfalz/rebsorten', 'Rebsorten der Pfalz', 'Pfalzwein (pfalz.de)')]},
+    'grapes': {'text': 'Riesling 5,883 ha of 23,640 ha (2025), then Dornfelder, Pinot Gris, Müller-Thurgau and Pinot Noir (1,760 ha). Together the Pinot grapes now cover more land than Riesling. Largest German plantings of Sauvignon Blanc.', 'src': [AREA7(68, 'pfalz', 'Pfalz'), S5('https://www.pfalz.de/wein/weinreisen/weinanbaugebiet-pfalz/rebsorten', 'Rebsorten der Pfalz', 'Pfalzwein (pfalz.de)')]},
+    'levels': DE_LEVELS,
+    'area': {'text': 'Germany’s second-largest wine region: 130 wine villages along 85 km, between the forested Haardt hills and the Rhine plain, down to the French border. Sunny and dry, about 11 °C on average. Loess covers 62 % of the vineyards.', 'src': [AREA7(68, 'pfalz', 'Pfalz'), S5('https://www.pfalz.de/wein/weinreisen/weinanbaugebiet-pfalz/terroir', 'Terroir der Pfalz', 'Pfalzwein (pfalz.de)')]},
+    'temp': DE_MIX_TEMP, 'glass': DE_MIX_GLASS, 'decant': DE_DECANT('Pfalz wines'),
+    'age': {'text': 'The best single-vineyard Rieslings and Pinot Noirs can age for a long time. No keeping time in years is given.', 'src': [S5('https://www.pfalz.de/wein/weinreisen/weinanbaugebiet-pfalz/rebsorten', 'Rebsorten der Pfalz', 'Pfalzwein (pfalz.de)')]},
+    'food': {'text': 'Barrel-aged Pinot Blanc or Chardonnay from the Pfalz: grilled lobster or crayfish. Dry Riesling: grilled fish or pork steaks. Dornfelder: lamb cutlets, or medium-aged hard cheese.', 'src': [D_SEA, D_BBQ, D_CHEESE]},
+    'foods': ['seafood', 'pork', 'meat', 'cheese'],
+    'try': [{'id': 'fr-alsace', 'why': 'Just over the French border, with Riesling and Pinot Gris too'}, {'id': 'de-rheingau', 'why': 'Riesling country on the Rhine'}, {'id': 'de-baden', 'why': 'Germany’s home of the Pinot grapes'}],
+    'producers': DE_TIERS('Pfalz'),
+}
+C['de-nahe'] = {
+    'checked': '2026-12-22',
+    'wine': 'Nahe wines', 'colour': 'Mostly white (77 %)', 'grape': 'Riesling, Müller-Thurgau, Grauburgunder (Pinot Gris)',
+    'say': [{'text': 'Nahe', 'ipa': '[ˈnaːə]', 'easy': 'NAH-uh', 'src': [WIKTDE('Nahe')]}],
+    'taste': {'text': 'Mostly whites with marked acidity and a mineral side: apple, gooseberry, peach and citrus lead. Reds show cherry and dark berries.', 'src': [BLE7('Nahe', '19 November 2025')]},
+    'style': {'text': 'From light, lively whites to complex sweet ones. Riesling shows the differences between the many soils best; on the cooler upper Nahe it is slim and racy.', 'src': [BLE7('Nahe', '19 November 2025'), S5('https://www.weinland-nahe.de/de/unsere-nahe/fakten/index.html', 'Unsere Nahe: Fakten', 'Weinland Nahe e.V.')]},
+    'grapes': {'text': 'Riesling 1,225 ha of 4,166 ha (2025). The Pinot grapes together reach 1,107 ha; Müller-Thurgau and Dornfelder follow.', 'src': [AREA7(73, 'nahe', 'Nahe')]},
+    'levels': DE_LEVELS,
+    'area': {'text': 'Along the river Nahe and its side valleys, between the Rhine and the Mosel. The Hunsrück hills keep cold winds off this dry, sunny valley. Its soils are unusually varied: slate, volcanic porphyry, loess and loam.', 'src': [AREA7(73, 'nahe', 'Nahe')]},
+    'temp': DE_MIX_TEMP, 'glass': DE_MIX_GLASS, 'decant': DE_DECANT('Nahe wines'),
+    'age': {'text': 'Riesling is best from a year after the harvest, and many need a few years; top wines keep almost without limit.', 'src': [D_RI]},
+    'food': {'text': 'For Riesling, the main grape. Dry: prawn cocktail, grilled fish, or mushrooms in cream sauce. Off-dry: Thai curry. Sweet: blue cheese.', 'src': [D_SEA, D_MUSH, D_BBQ, D_CHEESE]},
+    'foods': ['seafood', 'veg', 'cheese'],
+    'try': [{'id': 'de-rheingau', 'why': 'Riesling from south-facing slopes on the Rhine'}, {'id': 'de-mosel', 'why': 'Lighter Riesling from steep slate slopes'}, {'id': 'de-pfalz', 'why': 'A warmer, larger region with fuller wines'}],
+    'producers': DE_TIERS('Nahe'),
+}
+
 FOOD_TAGS = {'meat': 'Red meat and grills', 'poultry': 'Poultry and veal', 'pork': 'Pork and charcuterie', 'seafood': 'Fish and seafood',
              'pasta': 'Pasta and pizza', 'veg': 'Salads and vegetables', 'cheese': 'Cheese'}
 

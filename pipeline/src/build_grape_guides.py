@@ -669,6 +669,67 @@ G.update({
 })
 
 
+# ---------------------------------------------------------------- Batch 7 (22 Dec 2026): Germany and Austria
+DWI5 = 'Deutsches Weininstitut (Wines of Germany)'
+WIKTDE = lambda word: S5(f'https://de.wiktionary.org/wiki/{word}', f'“{word}”, pronunciation', 'Wiktionary, German edition (CC BY-SA 4.0)', 'reliable')
+DW7 = lambda path, title: S5(f'https://www.winesofgermany.com/{path}', title, DWI5)
+D7 = lambda path, name: DW7(f'our-wine/grape-varieties/grape-variety/{path}', f'{name} (grape variety)')
+D_TEMP = DW7('our-wine/wine-tasting/wine-tasting/170/wine-tasting', 'Wine tasting (serving temperatures)')
+D_NOBLE = DW7('our-wine/wine-tasting/wine-tasting/192/noble-sweet-wines', 'Noble sweet wines')
+D_SEA = DW7('our-wine/wine-and-food/wine-and-food/199/ocean-meets-wine', 'Ocean meets wine')
+D_BBQ = DW7('our-wine/wine-and-food/wine-and-food/200/barbecue-wine', 'Barbecue and wine')
+D_CHEESE = S5('https://www.deutscheweine.de/wein-speise/1513/k%C3%A4se-wein', 'Käse und Wein', DWI5)
+D_SI, D_SCH = D7('108/silvaner', 'Silvaner'), D7('107/scheurebe', 'Scheurebe')
+A7 = lambda n, slug, name: DW7(f'our-regions/growing-area/{n}/{slug}', f'{name} (growing area)')
+JULI = S5('https://www.juliusspital-weingut.de/einkaufen/edelsuess/5043.2024-JULIUSSPITAL-Rieslaner-Auslese.html', '2024 Rieslaner Auslese', 'Weingut Juliusspital, Würzburg (VDP estate)', 'reliable')
+WPDE_RIES = S5('https://de.wikipedia.org/wiki/Rieslaner', 'Rieslaner', 'Wikipedia, German edition (CC BY-SA 4.0)', 'reliable')
+
+G.update({
+    'silvaner-gruen': {
+        'also_called': 'Grüner Silvaner; Sylvaner in Alsace',
+        'grown_in': 'Germany, above all Rheinhessen and Franken',
+        'say': {'text': 'Silvaner', 'ipa': '[zɪlˈvaːnɐ]', 'easy': 'zil-VAH-ner', 'src': [WIKTDE('Silvaner')]},
+        'taste': {'text': 'Usually light and gently scented, with herbs, gooseberry and sometimes fresh hay, and mild acidity. From heavy soils it can be full-bodied, with ripe pear and artichoke.', 'src': [D_SI]},
+        'serving': {'text': '10–12 °C.', 'src': [D_SI]},
+        'food': {'text': 'Asparagus and fish are the classics. Also mussels, seafood carpaccio, whole fish with herbs, grilled vegetables, young Gouda and mild goat’s cheese.', 'src': [D_SI, D_SEA, D_BBQ, D_CHEESE]},
+        'history': {'text': 'It probably came to Franken from Austria with Cistercian monks. The first vines on record in Germany were planted at Castell, near Würzburg, in 1659. Until the 1970s it was Germany’s most planted grape.', 'src': [D_SI]},
+        'about': {'text': 'A white grape, a natural cross of Savagnin Blanc (Traminer) and Österreichisch Weiss. It shows its soil clearly. Germany has 4,419 ha (2022): Rheinhessen 1,932 ha, Franken 1,559 ha and Pfalz 468 ha.', 'src': [D_SI, VIVC5(11805, 'SILVANER GRUEN')]},
+        'try': [
+            {'id': 'de-franken', 'why': 'Its flagship home: about a quarter of the vineyards', 'src': [A7(66, 'franken', 'Franken')]},
+            {'id': 'de-rheinhessen', 'why': 'The largest plantings in Germany', 'src': [D_SI]},
+        ],
+    },
+    'rieslaner': {
+        'also_called': 'Mainriesling (an old name)',
+        'grown_in': 'Germany: mostly Franken, some in the Pfalz',
+        'say': {'text': 'Rieslaner', 'ipa': '[ʁiːsˈlaːnɐ]', 'easy': 'rees-LAH-ner', 'src': [WIKTDE('Rieslaner')]},
+        'taste': {'text': 'High acidity, and often sweet. One Würzburg estate describes its sweet Auslese as pineapple, ripe peach and citrus.', 'src': [WPDE_RIES, JULI]},
+        'serving': {'na': 'no wine body gives a serving temperature for this rare grape.', 'src': [D_TEMP]},
+        'food': {'text': 'No wine body names dishes for the grape itself. As it is often made sweet, the general guide for noble-sweet wines helps: fruity desserts, ice cream, sorbets or fruit cake.', 'src': [D_NOBLE]},
+        'history': {'text': 'August Ziegler bred it in 1921 at the Bavarian state institute in Franken. It has been on the official list of varieties since 1957.', 'src': [VIVC5(10073, 'RIESLANER'), WPDE_RIES]},
+        'about': {'text': 'A white grape, a cross of Silvaner and Riesling, confirmed by DNA tests. It is rare, ripens late and is often sold only as Spätlese or Auslese.', 'src': [VIVC5(10073, 'RIESLANER'), WPDE_RIES]},
+        'try': [
+            {'id': 'de-franken', 'why': 'Where it was bred and where most of it grows', 'src': [WPDE_RIES]},
+            {'id': 'de-pfalz', 'why': 'Its second home', 'src': [WPDE_RIES]},
+        ],
+    },
+    'scheurebe': {
+        'also_called': 'Sämling 88; once also Dr.-Wagner-Rebe',
+        'grown_in': 'Germany: Rheinhessen, Pfalz, Franken and Nahe',
+        'say': {'text': 'Scheurebe', 'ipa': '[ˈʃɔɪ̯ˌʁeːbə]', 'easy': 'SHOY-ray-buh', 'src': [WIKTDE('Scheurebe')]},
+        'taste': {'text': 'Very aromatic: mostly blackcurrant, sometimes mango, tangerine, lime, peach or very ripe pear, with lively acidity. Often made off-dry or sweet; noble-sweet wines keep for a long time.', 'src': [D_SCH]},
+        'serving': {'text': 'No guide for this grape alone. The German Wine Institute serves young, light whites at 9–11 °C and ripe, fuller ones at 11–13 °C.', 'src': [D_TEMP]},
+        'food': {'text': 'Dry to off-dry: spicy fish or poultry stews and Asian dishes such as Thai curry. Sweet: fruity desserts.', 'src': [D_SCH, D_SEA]},
+        'history': {'text': 'Georg Scheu bred it in 1916 at Alzey in Rheinhessen. It was long thought to be Silvaner × Riesling. DNA tests in 2012 showed that the other parent is Bukettrebe. It took its breeder’s name after 1945.', 'src': [D_SCH]},
+        'about': {'text': 'A white grape, a cross of Riesling and Bukettrebe. It wants good sites, almost as much as Riesling does. Germany has 1,499 ha (2023): Rheinhessen 743 ha, Pfalz about 328 ha, Franken 208 ha and Nahe 101 ha.', 'src': [D_SCH, VIVC5(10818, 'SCHEUREBE')]},
+        'try': [
+            {'id': 'de-rheinhessen', 'why': 'Where it was bred; half of the German plantings', 'src': [D_SCH]},
+            {'id': 'de-pfalz', 'why': 'The second-largest plantings', 'src': [D_SCH]},
+        ],
+    },
+})
+
+
 if __name__ == '__main__':
     PRICE_KEY = re.compile(r'price|cost|budget|prix|preis|precio|prezzo', re.I)
     PRICE_VAL = re.compile(r'\b(?:prices?|priced|pricing|per\s+bottle)\b|[€£]\s*\d|\d\s*[€£]|\$\s*\d|\b(?:EUR|USD|GBP)\s*\d|\d\s*(?:EUR|USD|GBP)\b', re.I)

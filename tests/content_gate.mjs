@@ -391,6 +391,13 @@ const EXPECTED_SEARCH = [
   ['Hermitage', 'region', 'fr-hermitage'],
   ['Napa', 'region', 'us-napa-valley'],
   ['Napa Valley', 'region', 'us-napa-valley'],
+  // Batch 7 (Germany and Austria), with the local names and spellings without umlauts
+  ['Rheingau', 'region', 'de-rheingau'],
+  ['Pfalz', 'region', 'de-pfalz'],
+  ['Nahe', 'region', 'de-nahe'],
+  ['Silvaner', 'grape', 'silvaner-gruen'],
+  ['Rieslaner', 'grape', 'rieslaner'],
+  ['Scheurebe', 'grape', 'scheurebe'],
 ];
 for (const [q, k, id] of EXPECTED_SEARCH) {
   const top = Search.query(q, 5)[0];
@@ -690,8 +697,52 @@ for (const [gid, gg] of Object.entries(JSON.parse(fs.readFileSync(path.join(ROOT
 }
 if (!nPicks) hits.push('try: no stored picks found, so nothing was checked');
 
+// 16. Batch 7 (Germany and Austria): clean English official texts, complete pages, honest gaps, at most 3 grapes for Beginner
+// words the offline translator left behind in the German texts
+const DE_GARBLE_RE = /right-rhine|sea angle|\bPern Age\b|\b(?:flight|sight) sand\b|forecourt zone|Rhine Mountains|Rheinknies|verebnung|verfnung|trench quarry|Covered Riedels|\bRiedels\b|\bRotlegend\b|\bmussel lime\b|Almost exotic rocks|which are to be determined|Naturr[aä]umlich|\bVegen\b|must be binding|Old Paleozoic|\b\d\d [A-ZÄÖÜ][a-zäöüß]+ [A-ZÄÖÜ][a-zäöüß]+er\b/;
+for (const bad of ['extends right-rhine, mainly west', 'The Rhine and Mainterrassenverfnungen', 'covered with flight sand', 'limestones of mussel lime', '08 Weißer Burgunder']) if (!DE_GARBLE_RE.test(bad)) hits.push(`German garble self-test FAILED to catch "${bad}"`);
+for (const ok of ['on the right bank of the Rhine', 'covered with deep loess', 'Pinot Blanc 1,640 ha']) if (DE_GARBLE_RE.test(ok)) hits.push(`German garble self-test: false alarm on "${ok}"`);
+const b7Regions = ['de-rheingau', 'de-pfalz', 'de-nahe'];
+const b7Grapes = ['silvaner-gruen', 'rieslaner', 'scheurebe'];
+for (const rid of b7Regions) {
+  const rec = JSON.parse(fs.readFileSync(path.join(ROOT, `data/regions/${rid}.json`), 'utf8'));
+  const cur = JSON.parse(fs.readFileSync(path.join(ROOT, `data/curated/${rid}.json`), 'utf8'));
+  for (const [k, t] of Object.entries(rec.official_texts || {})) {
+    if (t.translated_by !== 'editorial') hits.push(`b7:${rid}: official_texts.${k} is still raw machine translation`);
+    const m = t.text.match(DE_GARBLE_RE) || checkGarble(t.text);
+    if (m) hits.push(`b7:${rid}: garbled text in official_texts.${k}: "${m[0]}"`);
+  }
+  const yr = rec.classification?.year_created;
+  if (!(yr?.value ?? yr?.note) || !yr?.sources?.length || !rec.history?.sources?.length) hits.push(`b7:${rid}: sourced founding year (or a note why there is none) or history missing`);
+  const noTexts = JSON.stringify({ ...rec, official_texts: null }).match(DE_GARBLE_RE);
+  if (noTexts) hits.push(`b7:${rid}: German import residue in the record: "${noTexts[0]}"`);
+  if (cur.grape.split(',').length > 3) hits.push(`b7:${rid}: more than 3 main grapes for Beginner`);
+  if (cur.checked !== '2026-12-22') hits.push(`b7:${rid}: curated page not re-checked`);
+  const html = await Panel.regionSheet(rid, null);
+  const beg = stripClass(html, 'expert-only'), exp = stripClass(html, 'beginner-only');
+  for (const h of [...FOUR, 'Pronunciation']) for (const [m, v] of [['beginner', beg], ['expert', exp]]) if (!v.includes(`<h2>${h}</h2>`)) hits.push(`b7:${rid} (${m}): missing <h2>${h}</h2>`);
+  if (/Minimum density|Maximum yield|Permitted grapes|Oechsle|°\s?Oe\b|KMW|hl\/ha/i.test(beg)) hits.push(`b7:${rid} (beginner): legal detail leaked into Beginner`);
+  if (/data-open-study/i.test(beg)) hits.push(`b7:${rid} (beginner): 3D study leaked into Beginner`);
+  if (/“\s*”/.test(html)) hits.push(`b7:${rid}: empty pronunciation quotes`);
+}
+for (const gid of b7Grapes) {
+  const html = await Panel.grapeSheet(gid);
+  const beg = stripClass(html, 'expert-only'), exp = stripClass(html, 'beginner-only');
+  for (const h of [...FOUR, 'Pronunciation']) for (const [m, v] of [['beginner', beg], ['expert', exp]]) if (!v.includes(`<h2>${h}</h2>`)) hits.push(`b7:${gid} (${m}): missing <h2>${h}</h2>`);
+  if (!/<dt>Parents \(DNA\)<\/dt><dd[^>]*>[^<]{4,}/i.test(exp)) hits.push(`b7:${gid} (expert): missing Parents (DNA) row`);
+  if (/“\s*”/.test(html)) hits.push(`b7:${gid}: empty pronunciation quotes`);
+}
+// Muscadet Sèvre et Maine: the Food section for Beginner is there and sourced to the growers' federation
+{
+  const html = await Panel.regionSheet('fr-muscadet-sevre-et-maine', null);
+  for (const c of ['expert-only', 'beginner-only']) {
+    const food = stripClass(html, c).split('<h2>Food pairings</h2>')[1]?.split('<h2>')[0] || '';
+    if (!/shellfish/i.test(food) || !food.includes('muscadet.fr')) hits.push(`mu:fr-muscadet-sevre-et-maine: sourced Food pairings missing (without ${c})`);
+  }
+}
+
 if (hits.length) {
   console.error(`Content gate: ${hits.length} item(s) must not be published:\n` + hits.slice(0, 60).join('\n'));
   process.exit(1);
 }
-console.log(`Content gate: passed (${nData} data files, ${nCode} app files, ${countriesList.length} countries, ${sampleRegions.length} regions/subregions, ${sampleGrapes.length} grapes, ${EXPECTED_SEARCH.length} search checks, garble gate + self-test, Batch 4, 5 and 6 checks, price self-test, and all grapes origin-centered).`);
+console.log(`Content gate: passed (${nData} data files, ${nCode} app files, ${countriesList.length} countries, ${sampleRegions.length} regions/subregions, ${sampleGrapes.length} grapes, ${EXPECTED_SEARCH.length} search checks, garble gate + self-test, Batch 4, 5, 6 and 7 checks, price self-test, and all grapes origin-centered).`);

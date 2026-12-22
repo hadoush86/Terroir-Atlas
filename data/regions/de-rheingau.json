@@ -13,11 +13,34 @@
   "register_id": "PDO-DE-A1273",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1936,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.ble.de/SharedDocs/Downloads/DE/Ernaehrung-Lebensmittel/EU-Qualitaetskennzeichen/Wein/Antraege/Bestimmte_Anbaugebiete/01_Produktspezifiaktion_Anbaugebiete/Produktspezifikation_Rheingau.pdf?__blob=publicationFile",
+     "title": "Produktspezifikation Rheingau (file of 2011)",
+     "publisher": "Bundesanstalt für Landwirtschaft und Ernährung (BLE)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "The specification names a wine-labelling notice of 7 January 1936 as the national decision behind the protected name. The name itself is older."
   },
   "governing_body": null,
-  "eu_protection_date": "1973-09-18"
+  "eu_protection_date": "1973-09-18",
+  "spec_version": {
+   "text": "Produktspezifikation Rheingau (file of 2011)",
+   "year": 2011,
+   "sources": [
+    {
+     "url": "https://www.ble.de/SharedDocs/Downloads/DE/Ernaehrung-Lebensmittel/EU-Qualitaetskennzeichen/Wein/Antraege/Bestimmte_Anbaugebiete/01_Produktspezifiaktion_Anbaugebiete/Produktspezifikation_Rheingau.pdf?__blob=publicationFile",
+     "title": "Produktspezifikation Rheingau (file of 2011)",
+     "publisher": "Bundesanstalt für Landwirtschaft und Ernährung (BLE)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ]
+  }
  },
  "identity_sources": [
   {
@@ -208,7 +231,7 @@
     "why": "not found in VIVC"
    }
   ],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 5 names in that list could not be matched to a variety in the atlas: 08 Weißer Burgunder, 06 Ruländer, 05 Grüner Silvaner, 03 Blauer Spätburgunder, 01 Weißer Riesling.",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -354,15 +377,20 @@
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [
-   "chasselas-blanc",
-   "regent",
-   "blaufraenkisch",
-   "pinot-meunier",
-   "schiava-grossa",
-   "kerner",
-   "portugieser-blau",
+   "riesling-weiss",
+   "mueller-thurgau-weiss",
+   "pinot-noir",
    "dornfelder",
-   "mueller-thurgau-weiss"
+   "silvaner-gruen",
+   "pinot-gris",
+   "portugieser-blau",
+   "pinot-blanc",
+   "kerner",
+   "schiava-grossa",
+   "pinot-meunier",
+   "blaufraenkisch",
+   "regent",
+   "chasselas-blanc"
   ],
   "principal_source": {
    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -371,14 +399,7 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-DE-A1273_sd0.txt."
-  },
-  "principal_unresolved": [
-   "08 Weißer Burgunder",
-   "06 Ruländer",
-   "05 Grüner Silvaner",
-   "03 Blauer Spätburgunder",
-   "01 Weißer Riesling"
-  ]
+  }
  },
  "styles": {
   "eu_categories": [
@@ -387,43 +408,122 @@
    "Wine"
   ],
   "rules": {
-   "max_yield_hl_ha": 100.0
+   "max_yield_hl_ha": 100.0,
+   "must_weight": [
+    {
+     "term": "Qualitätswein, white",
+     "value": 57,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Qualitätswein, Spätburgunder red",
+     "value": 66,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Qualitätswein, other red and rosé",
+     "value": 62,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Kabinett, white",
+     "value": 75,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Kabinett, red",
+     "value": 80,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Spätlese, white and rosé",
+     "value": 85,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Spätlese, red",
+     "value": 90,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Auslese, Riesling",
+     "value": 95,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Auslese, other white and rosé",
+     "value": 100,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Auslese, red",
+     "value": 105,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Beerenauslese and Eiswein",
+     "value": 125,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Trockenbeerenauslese",
+     "value": 150,
+     "unit": "Oechsle"
+    }
+   ],
+   "enrichment": "Qualitätswein may be enriched, up to 15% vol of total alcohol. Wines with a Prädikat may not.",
+   "sweetening": "Only with grape must.",
+   "prohibited_for_praedikat": "Enrichment, concentration, partial removal of alcohol, and oak chips.",
+   "note": "Every wine must first pass an official test, and its test number (A.P. number) goes on the label. The VDP growers’ association also has a classification of its own (VDP.Grosse Lage, Erste Lage, Ortswein, Gutswein). It is a private rule of the association, not wine law."
   },
   "sources": [
    {
-    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
-    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
-    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
-    "accessed": "2026-12-11",
-    "tier": "scholarly",
-    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+    "url": "https://www.ble.de/SharedDocs/Downloads/DE/Ernaehrung-Lebensmittel/EU-Qualitaetskennzeichen/Wein/Antraege/Bestimmte_Anbaugebiete/01_Produktspezifiaktion_Anbaugebiete/Produktspezifikation_Rheingau.pdf?__blob=publicationFile",
+    "title": "Produktspezifikation Rheingau (file of 2011)",
+    "publisher": "Bundesanstalt für Landwirtschaft und Ernährung (BLE)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.winesofgermany.com/our-wine/quality-standards/quality-standard/462/new-origin-pyramid-for-qualit%C3%A4t-and-pr%C3%A4dikat-wines",
+    "title": "New origin pyramid for Qualität and Prädikat wines",
+    "publisher": "Deutsches Weininstitut (Wines of Germany)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.vdp.de/de/die-weine/klassifikation",
+    "title": "VDP.Klassifikation",
+    "publisher": "VDP.Die Prädikatsweingüter",
+    "accessed": "2026-12-22",
+    "tier": "official"
    }
   ]
  },
  "official_texts": {
   "wine": {
-   "text": "Analytical characteristics: 2.2 Analytical values listed below, which are to be determined on the basis of a physical and chemical analysis in accordance with Article 26 of Regulation (EC) No 607/2009, are mandatory minimum values which must be achieved for the wine varieties indicated in order to be able to use the designation “Rheingau”: • Total alcoholic strength after enrichment max. 15 % vol. • Alcohol content at least. 4.5% vol. • Sugar content according to Regulation (EC) No 607/2009 Annex XIV Parts A and B • Without prejudice to the conditions of use mentioned above in Annex XIV Part B, the sugar content may not differ by more than 1g/l from the indication on the label of the product. Taste for still wine sugar content dry If its sugar content does not exceed the following values: • 4 g/l or • 9 g/l, provided that the total acidity expressed in g/l of tartaric acid is not more than 2 g/l lower than the residual sugar content. Semi-dry if its sugar content exceeds the abovementioned maximum but does not exceed the following: 12 g/l or 18 g/l, provided that the total acidity expressed in g/l of tartaric acid is not more than 10 g/l lower than the residual sugar content. If its sugar content exceeds the abovementioned maximum but does not exceed 45 g per litre. sweet If its sugar content is at least 45 g per litre. Taste indications for sparkling wine b. ...",
-   "original": "Analysemerkmale: 2.2 Analytisch Nachfolgend aufgeführte Analysewerte, die anhand einer physikalischen und chemischen Analyse gemäß Artikel 26 der VO (EG) Nr. 607/2009 zu ermitteln sind, sind verbindlich vorgegebene Mindestwerte, die bei den angegebenen Weinsorten erreicht werden müssen, um die Bezeichnung „Rheingau“ verwenden zu dürfen: • Gesamtalkoholgehalt nach Anreicherung max. 15 % vol. • Vorhandener Alkoholgehalt mind. 4,5 % vol. • Zuckergehalt nach VO (EG) Nr. 607/2009 Anhang XIV Teil A und B • Unbeschadet der u. g. Verwendungsbedingungen in Anhang XIV Teil B darf der Zuckergehalt um nicht mehr als 1g/l von der Angabe auf dem Etikett des Erzeugnisses abweichen. Geschmacksangabe bei Stillwein Zuckergehalt trocken Wenn sein Zuckergehalt folgende Werte nicht überschreitet: • 4 g/l oder • 9 g/l, sofern der in g/l Weinsäure ausgedrückte Ge-samtsäuregehalt höchstens um 2 g/l niedriger ist als der Restzuckergehalt. halbtrocken Wenn sein Zuckergehalt den vorgenannten Höchstwert überschreitet, folgende Werte aber nicht überschreitet: • 12 g/l oder • 18 g/l, sofern der in g/l Weinsäure ausgedrückte Gesamtsäuregehalt höchstens um 10 g/l niedriger ist als der Restzuckergehalt. lieblich Wenn sein Zuckergehalt den vorgenannten Höchstwert überschreitet, aber nicht mehr als 45 g je Liter beträgt. süß Wenn sein Zuckergehalt mindestens 45 g je Liter be-trägt. Geschmacksangaben bei Sekt b. …",
+   "text": "The wines reflect where they grow, with its rocks, land forms and climate, and the grower’s work in vineyard and cellar. Whites are light green to yellowish and often smell of peach, apricot or citrus. Reds are light to dark red, marked by cherry or dark berries. Weißherbst and rosé wines are pale to light red and mostly recall red berries. How strong the aromas and the mineral side are depends on the site and the grape.\n\nNo other wine landscape in the world, the rule book says, has tied its success so closely to a single grape as the Rheingau has to Riesling.",
+   "original": "Die Weine spiegeln ihren Standort mit seinen geologischen, morphologischen und natürlichen Einflüssen […] sowie die Arbeit des Winzers in Weinberg und Keller wider. Weißweine zeigen hellgrüne bis gelbliche Farbtöne und weisen oft Pfirsich-, Aprikosen- oder Zitrusaromen auf. Rotweine sind von hell- bis dunkelroter Farbe und werden durch Kirscharomen oder den Aromen dunkler Beerenfrüchte geprägt. Weißherbste und Roséweine sind von heller bis blassroter Farbe, ihre Aromen erinnern meist an rötliche Beerenfrüchte. Je nach Standort und Rebsorte sind die aromatischen und mineralischen Komponenten unterschiedlich stark ausgeprägt.\n\nKeine andere Weinlandschaft der Welt hat ihren wirtschaftlichen Erfolg, und damit auch ihre sozialen und gesellschaftlichen Strukturen so mit einer einzigen Rebsorte verbunden, wie der Rheingau mit dem Riesling.",
    "lang": "de",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
-     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-     "title": "eAmbrosia single document PDO-DE-A1273",
-     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
-     "accessed": "2026-12-12",
+     "url": "https://www.ble.de/SharedDocs/Downloads/DE/Ernaehrung-Lebensmittel/EU-Qualitaetskennzeichen/Wein/Antraege/Bestimmte_Anbaugebiete/01_Produktspezifiaktion_Anbaugebiete/Produktspezifikation_Rheingau.pdf?__blob=publicationFile",
+     "title": "Produktspezifikation Rheingau (file of 2011)",
+     "publisher": "Bundesanstalt für Landwirtschaft und Ernährung (BLE)",
+     "accessed": "2026-12-22",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PDO-DE-A1273_sd0.txt. Machine translation (Argos Translate, offline) of the official German text; the original is shown alongside."
+     "note": "Translated for this atlas from the official German text; the original is shown alongside."
     }
    ]
   },
   "link": {
-   "text": "Geographical area details 8.1. Geographical conditions 8.1.1. Landscape and morphology Natural Spatially the Rheingau is counted to the Rhine-Main lowlands. The Rheingau stretches right-rhine, mainly west of the Rheinknies near Wiesbaden and runs on a narrow strip as a gently waved hill country from the heights of the Taunus main ridge down to the Rhine, which is deflected here for 30 kilometers from its general north direction and flows west to the Binger Loch. The dominant terrain form in the Rheingau is the southern slope here. However, it also closes the vineyards of the steep incision of the Rhine in the Taunus main ridge from Binger Loch to Lorch or Lorchhausen, as well as the vineyards of the state capital Wiesbaden and on the northern bank of Main between Flörsheim and Hochheim to Frankfurt am Main and Felsberg. 8.1.2. Geology The Rheingau winegrowing region contributes to the two large geological structures of the Mainz Basin and the Rheinisches Schiefergebirge (Taunus). The subsoil of the Upper and Middle Rhine Mountains is built up by sandy and clayy marine and brackish loose sediments of the Tertiary. Tones are mainly found on the western-exposed valley slopes of the Rhine tributary streams, “sea sands” are spread on the raised trench shoulders. Small occurrences of limestone (tertiary) are limited to the Upper Rheingau. The Rhine and Mainterrassenverfnungen make up the largest part of the growing area. They are covered with mighty loess or loess clay. The forecourt zone in front of the main ridge of the Taunus consists of phyllite or phyllitic slate (lower devonium). In the Lower Rheingau, from the breakthrough valley of the Rhine, quartzites and quartzite sandstones, phyllites and slate (lower Devonia) are common. The vineyard soils here are mainly formed as rock-rich debris ceilings, in the lower areas with increasing loess component. 8.2. Natural influences The climate in Rheingau is very mild. It is characterized by dry warm summers and mild winters. The Rheingau lies in the rain shadow of the forested heights of the Rheingaugebirge oriented from southwest to northeast, a part of the Hohe Taunus. The forests slow down the runoff of cold air at night into the vineyards below. Due to the fact that the Rhine runs west to Rüdesheim, there are mainly southern slopes in the Rheingau, which are exposed to strong sunlight, and thus provide optimal conditions for viticulture. ...",
+   "text": "The Rheingau belongs to the Rhine-Main lowlands. It lies on the right bank of the Rhine, mostly west of the river’s bend at Wiesbaden: a narrow strip of gentle hills running from the ridge of the Taunus down to the water. Here the Rhine leaves its northward course for 30 kilometres and flows west as far as the narrows at Bingen, so most slopes face south. The area also takes in the steep valley from there to Lorch and Lorchhausen, the vineyards of Wiesbaden, and those on the north bank of the Main from Flörsheim and Hochheim to Frankfurt and Felsberg.\n\nUnder the upper and middle Rheingau lie loose sands and clays left by a Tertiary sea. The old river terraces of the Rhine and Main make up the largest part of the area; they are covered with deep loess and loess loam. The foothills below the Taunus ridge are phyllite. In the lower Rheingau, where the river breaks through the hills, the rocks are quartzite, quartzitic sandstone, phyllite and slate, and the soils are mostly stony.\n\nThe climate is very mild, with warm, dry summers and mild winters. The wooded hills keep off the rain, and the forests slow the cold night air that flows down towards the vines. Because the river runs west as far as Rüdesheim, the slopes face south and take in a great deal of sun.",
    "original": "Angaben zum geografischen Gebiet 8.1. Geografische Verhältnisse 8.1.1. Landschaft und Morphologie Naturräumlich wird der Rheingau zum Rhein-Main-Tiefland gezählt. Der Rheingau erstreckt sich rechtsrheinisch, hauptsächlich westlich des Rheinknies bei Wiesbaden und zieht sich auf einem schmalen Streifen als sanft gewelltes Hügelland von den Höhen des Taunushauptkammes hinunter bis zum Rhein, der hier für 30 Kilometer aus seiner allgemeinen Nordrichtung abgelenkt wird und bis zum Binger Loch nach Westen fließt. Die dominierende Geländeform im Rheingau ist hier der Südhang. Er schließt aber auch die Rebflächen des steilen Einschnitts des Rheins in den Taunushauptkamm vom Binger Loch bis Lorch bzw. Lorchhausen, als auch die Rebflächen der Landeshauptstadt Wiesbaden und am nördlichen Mainufer zwischen Flörsheim und Hochheim bis nach Frankfurt am Main und Felsberg ein. 8.1.2. Geologie Das Weinbaugebiet Rheingau hat Anteil an den beiden geologischen Großstrukturen Mainzer Becken und Rheinisches Schiefergebirge (Taunus). Der Untergrund des Oberen und des Mittleren Rheingaus wird von sandigen und tonigen marinen und brackischen Lockersedimenten des Tertiärs aufgebaut. Tone treten hauptsächlich an den westexponierten Talhängen der dem Rhein tributären Bäche zu Tage, „Meeressande“ sind auf den gehobenen Grabenschultern verbreitet. Kleine Vorkommen von Kalksteinen (Tertiär) beschränken sich auf den Oberen Rheingau. Die Rhein-und Mainterrassenverebnungen machen flächenmäßig den größten Teil des Anbaugebietes aus. Sie sind mit mächtigem Löss bzw. Lösslehm bedeckt. Die Vorbergzone vor dem Taunushauptkamm besteht aus Phyllit bzw. phyllitischen Tonschiefern (Unterdevon). Im Unteren Rheingau sind ab dem Durchbruchstal des Rheins Quarzite und quarzitische Sandsteine, Phyllite und Tonschiefer (Unterdevon) verbreitet. Die Weinbergsböden sind hier überwiegend als gesteinsreiche Schuttdecken ausgebildet, in den tiefer gelegenen Arealen mit zunehmender Lösskomponente. 8.2. Natürliche Einflüsse Das Klima im Rheingau ist sehr mild. Es ist geprägt durch trocken-warme Sommer und milde Winter. Der Rheingau liegt im Regenschatten der bewaldeten Höhen des von Südwesten nach Nordosten ausgerichteten Rheingaugebirges, einem Teil des Hohen Taunus. Die Wälder bremsen den Abfluss nächtlicher Kaltluft in die darunter gelegenen Weinberge. Dadurch, dass der Rhein bis Rüdesheim nach Westen verläuft, gibt es im Rheingau vorwiegend Südhänge, die einer starken Sonneneinstrahlung ausgesetzt sind, und somit optimale Bedingungen für den Weinbau bereit stellen. …",
    "lang": "de",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -431,7 +531,7 @@
      "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
      "accessed": "2026-12-12",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PDO-DE-A1273_sd0.txt. Machine translation (Argos Translate, offline) of the official German text; the original is shown alongside."
+     "note": "Text saved as pipeline/raw/specs/PDO-DE-A1273_sd0.txt. Translated for this atlas from the official German text; the original is shown alongside."
     }
    ]
   }
@@ -454,17 +554,6 @@
     "why": "VIVC, the international variety catalogue, has no variety by this name."
    },
    {
-    "what": "Grape names not linked to a variety",
-    "names": [
-     "08 Weißer Burgunder",
-     "06 Ruländer",
-     "05 Grüner Silvaner",
-     "03 Blauer Spätburgunder",
-     "01 Weißer Riesling"
-    ],
-    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
-   },
-   {
     "what": "Wine colour",
     "names": [
      "Qualitätswein",
@@ -480,13 +569,38 @@
      "Qualitätsperlwein"
     ],
     "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
-  "checked": "2026-12-15"
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "In 1775 the monks of Johannisberg discovered what a late harvest could do, and the hill is known as the birthplace of Spätlese. The Cistercian abbey of Kloster Eberbach is one of the best-preserved medieval monasteries in Germany; wine auctions are still held there. The research institute at Geisenheim still works on wine quality today.",
+  "key_dates": [
+   {
+    "year": 1775,
+    "event": "Late harvest at Johannisberg, the beginning of Spätlese"
+   },
+   {
+    "year": 1936,
+    "event": "Notice of 7 January on the labelling of wine, named in the rule book"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.winesofgermany.com/our-regions/growing-area/69/rheingau",
+    "title": "Rheingau (growing area)",
+    "publisher": "Deutsches Weininstitut (Wines of Germany)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ble.de/SharedDocs/Downloads/DE/Ernaehrung-Lebensmittel/EU-Qualitaetskennzeichen/Wein/Antraege/Bestimmte_Anbaugebiete/01_Produktspezifiaktion_Anbaugebiete/Produktspezifikation_Rheingau.pdf?__blob=publicationFile",
+    "title": "Produktspezifikation Rheingau (file of 2011)",
+    "publisher": "Bundesanstalt für Landwirtschaft und Ernährung (BLE)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }

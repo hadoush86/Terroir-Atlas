@@ -119,7 +119,25 @@ FR_PLANTED = {
         ['fr-bourgogne-aligote', None, 'Bourgogne Aligoté AOC (BIVB)'],
     ],
 }
-for gid, rows in [*ES_PLANTED.items(), *IT_PLANTED.items(), *FR_PLANTED.items()]:
+# German and Austrian areas where the wine bodies report the grape (Batch 7, 2026-12-22); hectares are in the grape guides
+DE_AT_PLANTED = {
+    'silvaner-gruen': [
+        ['de-rheinhessen', None, 'Rheinhessen (1,932 ha in 2022, German Wine Institute)'],
+        ['de-franken', None, 'Franken (1,536 ha in 2025, German Wine Institute)'],
+        ['de-pfalz', None, 'Pfalz (468 ha in 2022, German Wine Institute)'],
+    ],
+    'rieslaner': [
+        ['de-franken', None, 'Franken (most of the plantings)'],
+        ['de-pfalz', None, 'Pfalz (small plantings)'],
+    ],
+    'scheurebe': [
+        ['de-rheinhessen', None, 'Rheinhessen (743 ha in 2023, German Wine Institute)'],
+        ['de-pfalz', None, 'Pfalz (about 328 ha in 2023, German Wine Institute)'],
+        ['de-franken', None, 'Franken (208 ha in 2023, German Wine Institute)'],
+        ['de-nahe', None, 'Nahe (101 ha in 2023, German Wine Institute)'],
+    ],
+}
+for gid, rows in [*ES_PLANTED.items(), *IT_PLANTED.items(), *FR_PLANTED.items(), *DE_AT_PLANTED.items()]:
     existing = {x[0] for x in out.setdefault(gid, [])}
     for row in rows:
         if row[0] not in existing:

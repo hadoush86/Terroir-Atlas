@@ -13,11 +13,34 @@
   "register_id": "PDO-DE-A1272",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1993,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.pfalz.de/wein/weinreisen/weinanbaugebiet-pfalz/weingeschichte",
+     "title": "Weingeschichte der Pfalz",
+     "publisher": "Pfalzwein (pfalz.de)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "In 1993 the area took the name Pfalz; until then it was called Rheinpfalz."
   },
-  "governing_body": null,
-  "eu_protection_date": "1973-09-18"
+  "governing_body": "Schutzgemeinschaft Pfalz",
+  "eu_protection_date": "1973-09-18",
+  "spec_version": {
+   "text": "Produktspezifikation Pfalz (file of 5 November 2025)",
+   "year": 2025,
+   "sources": [
+    {
+     "url": "https://www.ble.de/SharedDocs/Downloads/DE/Ernaehrung-Lebensmittel/EU-Qualitaetskennzeichen/Wein/Antraege/Bestimmte_Anbaugebiete/01_Produktspezifiaktion_Anbaugebiete/Produktspezifikation_Pfalz.pdf?__blob=publicationFile",
+     "title": "Produktspezifikation Pfalz (file of 5 November 2025)",
+     "publisher": "Bundesanstalt für Landwirtschaft und Ernährung (BLE)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ]
+  }
  },
  "identity_sources": [
   {
@@ -162,7 +185,7 @@
     "why": "ambiguous: [4053, 4380, 12304]"
    }
   ],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 4 names in that list could not be matched to a variety in the atlas: 08 Weißer Burgunder, 06 Ruländer, 05 Grüner Silvaner, 03 Blauer Spätburgunder.",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -270,16 +293,20 @@
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [
-   "chasselas-blanc",
-   "regent",
-   "blaufraenkisch",
-   "pinot-meunier",
-   "schiava-grossa",
-   "kerner",
-   "portugieser-blau",
-   "dornfelder",
+   "riesling-weiss",
    "mueller-thurgau-weiss",
-   "riesling-weiss"
+   "pinot-noir",
+   "dornfelder",
+   "silvaner-gruen",
+   "pinot-gris",
+   "portugieser-blau",
+   "pinot-blanc",
+   "kerner",
+   "schiava-grossa",
+   "pinot-meunier",
+   "blaufraenkisch",
+   "regent",
+   "chasselas-blanc"
   ],
   "principal_source": {
    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -288,13 +315,7 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-DE-A1272_sd0.txt."
-  },
-  "principal_unresolved": [
-   "08 Weißer Burgunder",
-   "06 Ruländer",
-   "05 Grüner Silvaner",
-   "03 Blauer Spätburgunder"
-  ]
+  }
  },
  "styles": {
   "eu_categories": [
@@ -303,43 +324,116 @@
    "Wine"
   ],
   "rules": {
-   "max_yield_hl_ha": 105.0
+   "max_yield_hl_ha": 105.0,
+   "must_weight": [
+    {
+     "term": "Qualitätswein: Riesling, Portugieser, Morio-Muskat",
+     "value": 60,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Qualitätswein: Dornfelder (65 in exceptional years)",
+     "value": 68,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Qualitätswein: other grapes",
+     "value": 62,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Kabinett: Riesling, Müller-Thurgau, Silvaner",
+     "value": 73,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Kabinett: other grapes",
+     "value": 76,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Spätlese: Riesling",
+     "value": 85,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Spätlese: other grapes",
+     "value": 90,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Auslese: Riesling",
+     "value": 92,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Auslese: other grapes",
+     "value": 100,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Beerenauslese and Eiswein",
+     "value": 120,
+     "unit": "Oechsle"
+    },
+    {
+     "term": "Trockenbeerenauslese",
+     "value": 150,
+     "unit": "Oechsle"
+    }
+   ],
+   "enrichment": "General wine law applies. Wines with a Prädikat may not be enriched. Wine made without enrichment may hold more than 15% vol of total alcohol.",
+   "single_vineyard": "A single-vineyard name may be used only when at least 85% of the wine comes from Chardonnay, Gewürztraminer (Roter Traminer), Pinot Gris, Pinot Blanc, Riesling, Pinot Noir or Dornfelder. For Beerenauslese, Trockenbeerenauslese and Eiswein every permitted grape will do.",
+   "note": "Every wine must first pass an official test, and its test number (A.P. number) goes on the label. The VDP growers’ association also has a classification of its own (VDP.Grosse Lage, Erste Lage, Ortswein, Gutswein). It is a private rule of the association, not wine law."
   },
   "sources": [
    {
-    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
-    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
-    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
-    "accessed": "2026-12-11",
-    "tier": "scholarly",
-    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+    "url": "https://www.ble.de/SharedDocs/Downloads/DE/Ernaehrung-Lebensmittel/EU-Qualitaetskennzeichen/Wein/Antraege/Bestimmte_Anbaugebiete/01_Produktspezifiaktion_Anbaugebiete/Produktspezifikation_Pfalz.pdf?__blob=publicationFile",
+    "title": "Produktspezifikation Pfalz (file of 5 November 2025)",
+    "publisher": "Bundesanstalt für Landwirtschaft und Ernährung (BLE)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.winesofgermany.com/our-wine/quality-standards/quality-standard/462/new-origin-pyramid-for-qualit%C3%A4t-and-pr%C3%A4dikat-wines",
+    "title": "New origin pyramid for Qualität and Prädikat wines",
+    "publisher": "Deutsches Weininstitut (Wines of Germany)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.vdp.de/de/die-weine/klassifikation",
+    "title": "VDP.Klassifikation",
+    "publisher": "VDP.Die Prädikatsweingüter",
+    "accessed": "2026-12-22",
+    "tier": "official"
    }
   ]
  },
  "official_texts": {
   "wine": {
-   "text": "Analytical values listed below, which are to be determined on the basis of a physical and chemical analysis in accordance with Article 26 of Regulation (EC) No 607/2009, are mandatory minimum values, which must be reached for the specified wine varieties in order to be able to use the designation: •Existing alcohol content of at least 5.5% vol. for Beerenauslese etc. or 7.0% vol. for quality wine •Total alcohol content after enrichment max. 15% vol •Total sugar content according to Part A + B of Annex XIV to Regulation (EC) No 607/2009 Without prejudice to the conditions of use mentioned above in Part A of Annex XIV, the sugar content may not differ by more than 3 g/l and from Part B by more than 1 g/l from the indication on the label of the product. Flavour indication for still wine sugar content: dry If the sugar content does not exceed the following values: -4g/l or 9g/l, if the total acidity expressed in g/l of tartaric acid is not more than 2 g/l lower than the residual sugar content semi-dry If the sugar content exceeds the abovementioned maximum but does not exceed the following values: -12 g/l or -18 g/l, if the total acidity expressed in g per litre of tartaric acid is not more than 10 g/l lower than the residual sugar content. ...",
-   "original": "Analysemerkmale: Beschreibung des Weines/der Weine 2.1. Analytisch Nachfolgend aufgeführte Analysewerte, die anhand einer physikalischen und chemischen Analyse gemäß Artikel 26 der VO (EG) Nr. 607/2009 zu ermitteln sind, sind verbindlich vorgegebene Mindestwerte, die bei den angegebenen Weinsorten erreicht werden müssen, um die Bezeichnung verwenden zu dürfen: •Vorhandener Alkoholgehalt von mindestens 5,5%vol bei Beerenauslese etc. bzw. 7,0% vol bei Qualitätswein •Gesamtalkoholgehalt nach Anreicherung max. 15%vol •Gesamtzuckergehalt gemäß Anhang XIV Teil A +B der VO (EG) Nr. 607/2009 Unbeschadet der u. g. Verwendungsbedingungen in Anhang XIV Teil A darf der Zuckergehalt um nicht mehr als 3g/l und von Teil B um nicht mehr als 1g/l von der Angabe auf dem Etikett des Erzeugnisses abweichen. Geschmacksangabe bei Stillwein Zuckergehalt: trocken Wenn der Zuckergehalt folgende Werte nicht überschreitet: -4g/l oder 9g/l, sofern der in g/l Weinsäure ausgedrückte Gesamtsäuregehalt höchstens um 2 g/l niedriger ist als der Restzuckergehalt halbtrocken Wenn der Zuckergehalt den vorgenannten Höchstwert überschreitet, folgende Werte aber nicht überschreitet: -12g/l oder -18g/l, sofern der in g je Liter Weinsäure ausgedrückte Gesamtsäuregehalt höchstens um 10 g/l niedriger ist als der Restzuckergehalt. …",
+   "text": "Whites usually smell fresh and fruity, sometimes exotic. Depending on the grape and the way they are made, green, spicy, smoky or mineral notes join in, and wood can add vanilla, toast and coconut. Sweetness and acidity are in balance, the body is mostly full, and the acidity moderate to marked. The colour runs from pale yellow with green glints to straw and golden yellow.\n\nReds are marked by berries and red fruit. Wood ageing can add vanilla, toast, chocolate and coconut. Most are full-bodied, with mild to noticeable acidity, and light cherry red to deep elderberry in colour.\n\nRosé, Weißherbst and Blanc de Noir are pressed pale from red grapes. They mostly smell fresh and fruity, of berries and of red and yellow fruit. Rotling is made from red and white grapes together and is much like rosé.",
+   "original": "In der Regel weisen Weißweine fruchtig frische bis hin zu exotisch fruchtige Aromen auf. Je nach Rebsorte und Ausbaustil treten grüne Aromen, würzige Aspekte und rauchige sowie mineralische Noten auf. […] Sie zeichnen sich durch eine ausgewogene Säure-Süße Balance aus, bei meist kräftigem Körper in Verbindung mit einer ausgeprägten bis moderaten Säure. Die Farbgebung ist meist von einem blassen Gelb mit grünen Reflexen bis hin zu strohgelben und goldgelber Ausprägung. […]\n\nRotweine zeichnen sich insbesondere durch Aromen nach Beeren und roten Früchten aus. […] Die meist körperbetonten Weine zeichnen sich durch eine milde bis spürbare Säure aus. Die rote Farbgebung ist meist leicht kirschrot bis hin zu tiefdunklem Holunderfarben.\n\n[Roséwein, Weißherbst, Blanc de Noir:] Diese Weintypen werden aus roten Rebsorten hell gekeltert. […] Der Verschnitt roter und weißer Trauben oder Maischen erzielt Weine, die sich sensorisch eng an die Spezifikationen von Roséweinen anlehnen.",
    "lang": "de",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
-     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-     "title": "eAmbrosia single document PDO-DE-A1272",
-     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
-     "accessed": "2026-12-12",
+     "url": "https://www.ble.de/SharedDocs/Downloads/DE/Ernaehrung-Lebensmittel/EU-Qualitaetskennzeichen/Wein/Antraege/Bestimmte_Anbaugebiete/01_Produktspezifiaktion_Anbaugebiete/Produktspezifikation_Pfalz.pdf?__blob=publicationFile",
+     "title": "Produktspezifikation Pfalz (file of 5 November 2025)",
+     "publisher": "Bundesanstalt für Landwirtschaft und Ernährung (BLE)",
+     "accessed": "2026-12-22",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PDO-DE-A1272_sd0.txt. Machine translation (Argos Translate, offline) of the official German text; the original is shown alongside."
+     "note": "Translated for this atlas from the official German text; the original is shown alongside."
     }
    ]
   },
   "link": {
-   "text": "Geographical area Information giving the link in accordance with Article 118b(1)(a)(i) of Regulation (EC) No 1234/2007 8.1. Geographical conditions 8.1.1. Landscape and morphology Structural geologically, the Haardtrand and the Vorderpfälzer lowland belong to the Upper Rhine Trench, a tectonic trench quarry laid out in the NNE-SSW direction. The viticulture in the Pfalz region is limited to the Vorderpfalz or Rhine Palatinate; i.e. from the mountain edge of the Palatinate Forest in the west via the Haardtrand to the Vorderpfälzer Tiefland, which occupies the central and eastern part. The average altitude of the vineyard is about 170 meters above NN. The viticulture dominates in the area of the Haardtrand and on the lössbe Covered Riedels and plates. The largest slopes of up to 60% (steep slope) can be found in the west, in the edge regions of the Palatinate Forest and on the Haardtrand. On the Riedels and plates dominates the flat position (< 10% slope). The average slope for the entire vineyard of the Palatinate is about 4.5%. Calculating an average exposure result gives 140° (southeast) 8.1.2. Geology To the east, the Palatinate Forest passes into the hillside of the Haardtrand, which represents the actual breaking zone of the Upper Rhine Trench. This zone, which is only a few kilometres wide, shows a very heterogeneous geological structure. In addition to tertiary sediments, Mesozoic rocks are also found here in places. These rocks, in turn, are often overlaid in their entirety by more or less powerful quaternary deck sediments. A large part of the vines in the Pfalz wine-growing region stands on loess or loess loam. Also on the quaternary fluviatile clays, sands and gravel one finds the vine. In third place are the tertiary lime and marl. Growing areas on sandstones of the Rotlegend and Buntsandstein are of low overall distribution. Almost exotic rocks represent the limestones, marls and dolomites of mussel lime, Keupers and Juras. As absolute individual occurrences also appear volcanites of the Rotlegend and Tertiary as well as rocks of the Old Paleozoic. For soil formation, the loess or loess loam is the most important sediment. In it, parabrown earths, chernosems or pararendzines have developed. On the fluviatile sediments you find mainly regosols and brown earths, in alluvial areas also Vegen and Gley vegen. ...",
+   "text": "The Haardt edge and the lowland in front of it belong to the Upper Rhine Graben, a long trench where the earth’s crust has sunk. Vines grow from the edge of the Pfälzerwald forest in the west, over the Haardt edge, down to the lowland in the centre and east. The vineyards lie at about 170 metres on average. The steepest slopes, up to 60%, are in the west by the forest. On the loess-covered ridges and plateaus the land is mostly flat, and the average slope is only about 4.5%.\n\nThe Haardt edge is the actual fault zone. It is only a few kilometres wide and its rocks are very mixed. A large part of the vines stands on loess or loess loam. River loams, sands and gravels come next, then limestone and marl from the Tertiary. Sandstone (Rotliegend and Buntsandstein) covers little land. Shell limestone, Keuper and Jurassic rocks are rarer still, and volcanic rock turns up in single spots.\n\nLoess is the most important material for the soils. On the river deposits the soils are mainly raw or brown earths.",
    "original": "Angaben zum geografischen Gebiet Angaben, aus denen sich der Zusammenhang gemäß Verordnung (EG) Nr. 1234/2007 Artikel 118b Absatz 1 Buch-stabe a Ziffer i ergibt 8.1. Geografische Verhältnisse 8.1.1. Landschaft und Morphologie Strukturgeologisch gehören der Haardtrand und das Vorderpfälzer Tiefland zum Oberrheingraben, einem in NNE-SSW-Richtung angelegten tektonischen Grabenbruch. Der Weinbau im Anbaugebiet Pfalz beschränkt sich auf die Vorderpfalz bzw. Rheinpfalz; d.h. vom Gebirgsrand des Pfälzerwaldes im Westen über den Haardtrand zum Vorderpfälzer Tiefland, welches den zentralen und östlichen Teil einnimmt. Die durchschnittliche Höhenlage der Rebfläche beträgt etwa 170 Meter über NN. Der Weinbau dominiert im Bereich des Haardtrandes und auf den lössbedeckten Riedeln und Platten. Die größten Hangneigungen von bis zu 60% (Steillage) findet man im Westen, in den Randbereichen des Pfälzerwaldes und am Haardtrand. Auf den Riedeln und Platten dominiert die Flachlage (< 10% Hangneigung). Die durchschnittliche Hangneigung für die gesamte Rebfläche der Pfalz liegt bei ca. 4,5%. Berechnet man einen Durchschnittswert für die Exposition so erhält man als Ergebnis 140° (Südost) 8.1.2. Geologie Nach Osten geht der Pfälzerwald in den Hügelsaum des Haardtrandes über, der die eigentliche Bruchzone des Oberrheingrabens darstellt. Diese nur wenige Kilometer breite Zone zeigt einen sehr heterogenen geologischen Aufbau. Neben tertiären Sedimenten findet man hier auch stellenweise mesozoische Gesteine. Diese Gesteine wiederum sind in ihrer Gesamtheit häufig durch mehr oder weniger mächtige quartäre Decksedimente überlagert. Ein großer Teil der Reben im Weinbaugebiet Pfalz stockt auf Löss bzw. Lößlehm. Auch auf den quartären fluviatilen Lehmen, Sanden und Kiesen findet man die Weinrebe. Flächenmäßig an dritter Stelle sind die tertiären Kalke und Mergel zu nennen. Von insgesamt geringer Verbreitung sind Anbauflächen auf Sandsteinen des Rotliegend und Buntsandstein. Fast schon exotische Gesteine stellen die Kalke, Mergel und Dolomite des Muschelkalkes, Keupers und Juras dar. Als absolute Einzelvorkommen tauchen zudem Vulkanite des Rotliegend und Tertiärs sowie Gesteine des Altpaläozoikums auf. Für die Bodenbildung stellt der Löss bzw. Lösslehm das wichtigste Sediment dar. In ihm haben sich Parabraunerden, Tschernoseme oder Pararendzinen entwickelt. Auf den fluviatilen Sedimenten findet man überwiegend Regosole und Braunerden, in Auenbereichen auch Vegen und Gley-Vegen. …",
    "lang": "de",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -347,7 +441,7 @@
      "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
      "accessed": "2026-12-12",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PDO-DE-A1272_sd0.txt. Machine translation (Argos Translate, offline) of the official German text; the original is shown alongside."
+     "note": "Text saved as pipeline/raw/specs/PDO-DE-A1272_sd0.txt. Translated for this atlas from the official German text; the original is shown alongside."
     }
    ]
   }
@@ -360,16 +454,6 @@
      "Färbertraube"
     ],
     "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
-   },
-   {
-    "what": "Grape names not linked to a variety",
-    "names": [
-     "08 Weißer Burgunder",
-     "06 Ruländer",
-     "05 Grüner Silvaner",
-     "03 Blauer Spätburgunder"
-    ],
-    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
    },
    {
     "what": "Wine colour",
@@ -387,13 +471,39 @@
      "Classic"
     ],
     "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
-  "checked": "2026-12-15"
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "Finds from Celtic princely graves near Bad Dürkheim show that wine was imported here some 2,500 years ago. The Romans brought organised wine growing; the remains of a Roman press house can be seen at Ungstein. Monasteries led the way in the Middle Ages. Around 1800, under French rule, church vineyards passed into private hands. In Deidesheim, Andreas Jordan then began to bottle his best sites one by one. The Bavarian kingdom graded the vineyards into 65 classes from 1828. The German Wine Route opened in 1935, under the Nazis, who used it for propaganda while Jewish wine merchants were driven out of business.",
+  "key_dates": [
+   {
+    "year": 1828,
+    "event": "The Bavarian state begins to grade the vineyards for tax"
+   },
+   {
+    "year": 1898,
+    "event": "First growers’ cooperative of the Pfalz, in Deidesheim"
+   },
+   {
+    "year": 1935,
+    "event": "The German Wine Route opens"
+   },
+   {
+    "year": 1993,
+    "event": "The area is renamed from Rheinpfalz to Pfalz"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.pfalz.de/wein/weinreisen/weinanbaugebiet-pfalz/weingeschichte",
+    "title": "Weingeschichte der Pfalz",
+    "publisher": "Pfalzwein (pfalz.de)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }
