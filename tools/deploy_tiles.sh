@@ -15,6 +15,7 @@ python3 tools/tile_sites.py
 if ! python3 tools/tile_sites.py --missing >/dev/null; then
   echo "This checkout lacks $(python3 tools/tile_sites.py --missing | wc -l) second-site tiles; not deploying the tile site." >&2; exit 1; fi
 python3 tools/tile_sites.py --remote | while read -r t; do [ -n "$t" ] || continue; cp -r "data/web/tiles/$t" "$OUT/tiles/"; done
+python3 tools/tile_sites.py --manifest   # what the second site holds; commit it, tests/tile_gate.mjs checks against it
 N=$(ls "$OUT/tiles" | wc -l)
 cat > "$OUT/index.html" <<EOF
 <!doctype html><meta charset="utf-8"><title>Terroir Atlas terrain tiles</title>

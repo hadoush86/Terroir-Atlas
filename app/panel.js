@@ -650,8 +650,9 @@ export async function regionSheet(id, meta) {
 
   // ---- Pronunciation
   const sayStr = sayRowsHTML(cu);
-  const begPron = sayStr ? `<p>${sayStr}</p>` : '';
   const sayNa = (cu?.say || []).filter(x => x.na);
+  const begPron = sayStr ? `<p>${sayStr}</p>`
+    : sayNa.length ? `<p class="note gap-honest">Not available — ${sayNa.map(x => esc(x.na.replace(/^Not available\s*[:—–-]\s*/i, ''))).join(' ')}</p>` : '';
   const expPron = sayStr ? `<p>${sayStr}</p>`
     : sayNa.length ? `<p class="note na">${sayNa.map(x => esc(x.na)).join(' ')}</p>`
     : '<p class="note na">Not available: no authoritative pronunciation guide has been checked for this area yet. Checked: Wiktionary and regional wine bodies.</p>';
@@ -987,6 +988,7 @@ export async function grapeSheet(id) {
   const pronHTML = (gg?.say && !gg.say.na && (gg.say.easy || gg.say.ipa))
     ? `<p><b>${esc(gg.say.text)}</b>${gg.say.easy ? ` “${esc(gg.say.easy)}”` : ''}${gg.say.ipa ? ` <span class="ipa">${esc(gg.say.ipa)}</span>` : ''}<br><span class="cu-src">Source: ${srcMini(gg.say.src)}</span></p>`
     : '';
+  const begPronHTML = pronHTML || (gg?.say?.na ? `<p class="note gap-honest">Not available — ${esc(gg.say.na)}${gg.say.src?.length ? ` <span class="cu-src">Checked: ${srcMini(gg.say.src)}</span>` : ''}</p>` : '');
   const expPronHTML = pronHTML
     || (gg?.say?.na ? `<p class="note na">Not available: ${esc(gg.say.na)}${gg.say.src?.length ? ` <span class="cu-src">Source: ${srcMini(gg.say.src)}</span>` : ''}</p>`
     : '<p class="note na">Not available: no authoritative pronunciation entry has been checked for this grape yet. Checked: Wiktionary.</p>');
@@ -1010,7 +1012,7 @@ export async function grapeSheet(id) {
 
   const begBody = [
     sec('At a glance', begGlanceRows ? `<dl>${begGlanceRows}</dl>` : ''),
-    sec('Pronunciation', pronHTML),
+    sec('Pronunciation', begPronHTML),
     sec('Taste', tasteHTML),
     sec('Serving', begServingHTML),
     sec('Food pairings', begFoodHTML),
@@ -1083,7 +1085,7 @@ function legendBase(layers, meta, id) {
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v10-82';
+export const APP_VERSION = 'ta-v10-83';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]

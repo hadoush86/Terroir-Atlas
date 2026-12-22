@@ -393,7 +393,7 @@ G.update({
         'also_called': 'Corvina Veronese, Cruina',
         'grown_in': 'Valpolicella and Bardolino, near Verona',
         'say': {'text': 'Corvina', 'na': 'Wiktionary lists Corvina as an Italian grape but gives no Italian pronunciation, and Wikipedia’s Corvina page gives none either.', 'src': [WIKT5('corvina')]},
-        'taste': {'text': 'Cherry and rose with a hint of bitter almond in fresh Valpolicella. Dried for Amarone, it turns to dried and red fruit, spice and tobacco in a full, velvety wine. The Consorzio scores it 4 out of 5 for aroma and 3 out of 5 for colour, tannin, body and acidity.', 'src': [VP_VIT, VP_DOC, VP_AMA]},
+        'taste': {'text': 'Cherry and rose with a hint of bitter almond in fresh Valpolicella. Dried for Amarone (appassimento), it turns to dried and red fruit, spice and tobacco in a full, velvety wine. The Consorzio scores it 4 out of 5 for aroma and 3 out of 5 for colour, tannin, body and acidity.', 'src': [VP_VIT, VP_DOC, VP_AMA]},
         'serving': {'text': 'By wine: Valpolicella 12–14 °C, Ripasso 14–16 °C, Amarone 16–18 °C.', 'src': [VP_DOC, VP_RIP, VP_AMA]},
         'food': {'text': 'Light Valpolicella with starters, pasta and white meat; Ripasso with grilled and cured meats; Amarone with game, stews and mature cheese.', 'src': [VP_DOC, VP_RIP, VP_AMA]},
         'history': {'text': 'One of the three native grapes, with Corvinone and Rondinella, behind every Valpolicella red, and the backbone of the blend. Drying grapes for wine is an old habit here: Cassiodorus described the area’s dried-grape wine, Acinatico, around the time of King Theodoric (489–526). The name Amarone goes back to 1936.', 'src': [VP_VIT, VP_STORIA]},

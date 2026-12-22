@@ -1,7 +1,7 @@
 """Split the terrain tiles between the two GitHub Pages sites and write data/web/tile_sites.json for the app.
 
-Main site (hadoush86/Terroir-Atlas, gh-pages): the tiles listed in pipeline/config/main_site_tiles.json (the 559 tiles
-built up to 12 Dec 2026, about 580 MB) plus the app and data.
+Main site (hadoush86/Terroir-Atlas, gh-pages): the tiles listed in pipeline/config/main_site_tiles.json (tiles
+built up to 12 Dec 2026, less the 20 Chilean ones moved on 22 Dec 2026) plus the app and data. Moved tiles stay in git.
 Second site (hadoush86/Terroir-Atlas-Tiles, gh-pages): every other baked tile, at the same full quality. GitHub Pages
 limits each site to 1 GB, which is why the tiles are split (Hadoush's decision, 12 Dec 2026).
 
@@ -10,6 +10,8 @@ setup, and the service worker caches them like local tiles. app/util.js tileBase
 
 Usage: python3 tools/tile_sites.py            (writes data/web/tile_sites.json, prints the split)
        python3 tools/tile_sites.py --remote   (prints the second site's tile ids, one per line, for deploy_tiles.sh)
+       python3 tools/tile_sites.py --manifest (records the second site's files and sizes from this checkout, which must hold
+                                               them all, in pipeline/config/tile_site_manifest.json; tests/tile_gate.mjs reads it)
        python3 tools/tile_sites.py --missing  (second-site tiles absent from this checkout; exit code 1 if any)
 """
 import json, sys
@@ -43,6 +45,20 @@ if __name__ == "__main__":
         if m:
             print("\n".join(m))
         sys.exit(1 if m else 0)
+    if "--manifest" in sys.argv:
+        if missing_local():
+            sys.exit("this checkout lacks second-site tiles; manifest not written")
+        def not_json(c):
+            raise ValueError(f"{c} is not JSON; browsers cannot read this file")
+        for t in remote:
+            files = json.loads((TILES / t / "meta.json").read_text(), parse_constant=not_json).get("files", {})
+            lost = [f for f in files.values() if not (TILES / t / f).exists()]
+            if lost:
+                sys.exit(f"{t}: {lost} named in meta.json but missing; manifest not written")
+        man = {t: {f.name: f.stat().st_size for f in sorted((TILES / t).iterdir()) if f.is_file()} for t in remote}
+        (ROOT / "pipeline/config/tile_site_manifest.json").write_text(json.dumps(man, separators=(",", ":")).replace("},", "},\n") + "\n")
+        print(f"manifest: {len(man)} tiles")
+        sys.exit(0)
     if "--remote" in sys.argv:
         if remote:
             print("\n".join(remote))

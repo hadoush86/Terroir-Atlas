@@ -104,6 +104,8 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['2026-12-22', '10.83', ['Terrain for 20 Chilean areas is now served from the atlas’s second terrain site, at the same full quality; nothing changes on the map. The 3D terrain of Chile’s Atacama region, which could not open, is repaired.',
+    'Corvina, Glera and Franciacorta say in Beginner too when no pronunciation was found; Valpolicella names appassimento (drying the grapes) and Franciacorta the traditional method.']],
   ['2026-12-22', '10.82', ['Batch 5 Chunk 1 (Italy): Barbaresco, Brunello di Montalcino and Valpolicella (with Amarone and Ripasso) from their consortia and official production rules, plus grape guides for Corvina, Aglianico and Nero d’Avola. The machine-translated official texts on these pages are replaced by clean English.',
     'Batch 5 Chunk 2 (Italy): Etna, Franciacorta and Soave from their consortia and official production rules, plus grape guides for Garganega, Glera and Verdicchio.',
     'Grape pages with a guide can show “Grown mainly in” at a glance, now also on Godello.']],

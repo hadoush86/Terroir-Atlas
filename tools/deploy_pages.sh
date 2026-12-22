@@ -7,8 +7,10 @@ ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 OUT="${TMPDIR:-/tmp}/terroir-atlas-site"
 rm -rf "$OUT" && mkdir -p "$OUT/data"
 cd "$ROOT"
+node tests/version.mjs        # version.json, sw.js and the app must name the same release
 node tests/content_gate.mjs   # publish checklist: no working notes or placeholders may ship
 python3 tools/tile_sites.py   # data/web/tile_sites.json: which tiles the second site serves
+node tests/tile_gate.mjs --online   # every referenced tile resolves, and the second site really serves its share
 cp -r index.html manifest.webmanifest sw.js version.json app vendor icons "$OUT/"
 cp -r data/web data/regions data/wines data/typical data/curated data/somm data/grapes data/boundaries data/countries.json "$OUT/data/"
 find "$OUT/data/web/tiles" -maxdepth 1 -name "*.partial" -exec rm -rf {} +   # tiles still being baked

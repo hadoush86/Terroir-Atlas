@@ -42,6 +42,15 @@ TODAY = time.strftime("%Y-%m-%d")
 HEIGHT_STEP_DM = 10
 
 
+def strict(o):
+    """NaN is not JSON and stops the browser from reading the whole tile (cl-region-atacama, 22 Dec 2026): store null."""
+    if isinstance(o, dict):
+        return {k: strict(v) for k, v in o.items()}
+    if isinstance(o, (list, tuple)):
+        return [strict(v) for v in o]
+    return None if isinstance(o, float) and (o != o or o in (float("inf"), float("-inf"))) else o
+
+
 def member_geoms(ids):
     out = {}
     for rid in ids:
@@ -145,7 +154,7 @@ def refresh_vineyards(tid):
          f"({vy_info.get('endpoint')}), data as of {vy_info.get('osm_timestamp')}",
          "publisher": "© OpenStreetMap contributors (ODbL 1.0)", "accessed": TODAY, "tier": "secondary"}]
     meta["vineyards_refreshed_at"] = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
-    (d / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, separators=(",", ":")))
+    (d / "meta.json").write_text(json.dumps(strict(meta), ensure_ascii=False, separators=(",", ":"), allow_nan=False))
     return True, vy_info.get("features")
 
 
@@ -165,7 +174,7 @@ def redo_imagery(tid, img_px):
     meta["imagery"] = {"product": "Sentinel-2 L2A", **{k: imeta[k] for k in ("date_range", "n_used", "mgrs_tiles", "holes_pct")},
                        "composite": "per-pixel median of SCL-masked TCI scenes, common percentile stretch",
                        "rebuilt_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")}
-    (d / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, separators=(",", ":")))
+    (d / "meta.json").write_text(json.dumps(strict(meta), ensure_ascii=False, separators=(",", ":"), allow_nan=False))
 
 
 SKIP_VINEYARDS = False
@@ -263,7 +272,7 @@ def bake_tile(t, max_px, img_px):
                         "publisher": "© OpenStreetMap contributors (ODbL 1.0)", "accessed": TODAY, "tier": "secondary"}]
                       if (vy_info or {}).get("endpoint") else [])],
     }
-    (tmp / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, separators=(",", ":")))
+    (tmp / "meta.json").write_text(json.dumps(strict(meta), ensure_ascii=False, separators=(",", ":"), allow_nan=False))
     if out.exists():
         shutil.rmtree(out)
     tmp.rename(out)

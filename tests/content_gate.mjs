@@ -570,6 +570,8 @@ for (const rid of b5Regions) {
   const beg = stripClass(html, 'expert-only'), exp = stripClass(html, 'beginner-only');
   for (const h of ['Taste', 'Serving', 'Food pairings', 'Story and history']) for (const [m, v] of [['beginner', beg], ['expert', exp]]) if (!v.includes(`<h2>${h}</h2>`)) hits.push(`b5:${rid} (${m}): missing <h2>${h}</h2>`);
   if (!exp.includes('<h2>Pronunciation</h2>')) hits.push(`b5:${rid} (expert): missing Pronunciation`);
+  if (rid === 'it-valpolicella') for (const [m, v] of [['beginner', beg], ['expert', exp]]) if (!/appassimento/.test(v)) hits.push(`b5:${rid} (${m}): appassimento not named`);
+  if (rid === 'it-franciacorta') for (const [m, v] of [['beginner', beg], ['expert', exp]]) if (!/traditional.method/i.test(v)) hits.push(`b5:${rid} (${m}): traditional method not named`);
   if (/\bDOCG rules|Minimum density|Maximum yield/i.test(beg)) hits.push(`b5:${rid} (beginner): legal detail leaked into Beginner`);
   if (/“\s*”/.test(html)) hits.push(`b5:${rid}: empty pronunciation quotes`);
 }
@@ -578,6 +580,8 @@ for (const gid of b5Grapes) {
   const beg = stripClass(html, 'expert-only'), exp = stripClass(html, 'beginner-only');
   for (const h of ['Taste', 'Serving', 'Food pairings', 'Story and history']) if (!beg.includes(`<h2>${h}</h2>`)) hits.push(`b5:${gid} (beginner): missing <h2>${h}</h2>`);
   if (!exp.includes('<h2>Pronunciation</h2>')) hits.push(`b5:${gid} (expert): missing Pronunciation`);
+  if (!beg.includes('<h2>Pronunciation</h2>')) hits.push(`b5:${gid} (beginner): missing Pronunciation row`);
+  if (['corvina-veronese', 'glera'].includes(gid) && !/<h2>Pronunciation<\/h2>[\s\S]{0,60}Not available —/.test(beg)) hits.push(`b5:${gid} (beginner): pronunciation gap not stated`);
   if (!/<dt>Parents \(DNA\)<\/dt><dd[^>]*>[^<]{4,}/i.test(exp)) hits.push(`b5:${gid} (expert): missing Parents (DNA) row`);
   if (/“\s*”/.test(html)) hits.push(`b5:${gid}: empty pronunciation quotes`);
 }
