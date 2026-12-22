@@ -161,21 +161,14 @@
   ]
  },
  "food": {
-  "na": "Not available: the Consorzio Etna DOC pages on its wines, terroir and work name no food pairings, and neither do the official rules.",
+  "text": "Red Nerello Mascalese: poultry or pork with roasted tomato or red pepper, and herbs such as oregano, thyme and sage.",
   "src": [
    {
-    "url": "https://thewinesofetna.com/wines/",
-    "title": "Wines and grapes",
-    "publisher": "Consorzio Etna DOC",
+    "url": "https://winefolly.com/deep-dive/nerello-mascalese/",
+    "title": "Nerello Mascalese: the red wine of Etna",
+    "publisher": "Wine Folly",
     "accessed": "2026-12-22",
-    "tier": "official"
-   },
-   {
-    "url": "https://thewinesofetna.com/terroir/",
-    "title": "Terroir",
-    "publisher": "Consorzio Etna DOC",
-    "accessed": "2026-12-22",
-    "tier": "official"
+    "tier": "reliable"
    }
   ]
  },
@@ -188,5 +181,22 @@
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official or reliable source that ranks Etna producers has been checked. The names under “Producers to know” are Consorzio members, unranked."
- }
+ },
+ "age": {
+  "text": "General guide by grape, not a rule of the region. Good bottles can keep: Nerello Mascalese 10 or more years.",
+  "general": true,
+  "src": [
+   {
+    "url": "https://winefolly.com/grapes/nerello-mascalese/",
+    "title": "Nerello Mascalese: how to serve",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-22",
+    "tier": "reliable"
+   }
+  ]
+ },
+ "foods": [
+  "poultry",
+  "pork"
+ ]
 }

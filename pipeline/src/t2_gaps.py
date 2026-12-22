@@ -130,3 +130,59 @@ FILL |= {
     'gb-sussex': {'glass': T('Sparkling: a Champagne flute or a white wine glass, says Bolney Wine Estate in Sussex.', BOLN)},
     'gb-kent': {'glass': G('General guide for English sparkling wine: a tulip glass, not a narrow flute.', HAMB)},
 }
+
+# ---------------------------------------------------------------- Spain, Portugal, Italy
+WFW = lambda slug, name: S(f'https://winefolly.com/wines/{slug}/', f'{name}: how to serve', 'Wine Folly', 'reliable')
+_ES = {'grenache': 'Garnacha', 'carignan': 'Cariñena'}
+FILL |= {
+    'es-bierzo': {'age': age('mencia', 'godello')},
+    'es-cava': {'decant': T('Cava is served without decanting, says one wine guide (Wine Folly).', WFW('cava', 'Cava'))},
+    'es-conca-de-barbera': {'say': {'Conca de Barberà': {'ipa': '[ˈkoŋkə ðə βəɾβəˈɾa] (Catalan)', 'easy': 'KON-kuh duh bur-buh-RAH', 'src': [WP('Conca_de_Barberà', 'Conca de Barberà')]}}},
+    'es-getariako-txakolina': {'decant': T('No decanter: pour it so that the wine breaks in the glass. This lets out its scents, says the Basque tourist office.',
+                                           S('https://tourism.euskadi.eus/en/basque-products/getaria-txakoli/webtur00-content/en/', 'Getaria Txakoli', 'Basque Government, Tourism (Euskadi)'))},
+    'es-jerez-xeres-sherry': {'decant': T('Sherry is served without decanting, says one wine guide (Wine Folly).', WFW('sherry', 'Sherry'))},
+    'es-montsant': {'decant': dec('grenache', 'carignan', names=_ES), 'age': age('grenache', 'carignan', names=_ES)},
+    'es-penedes': {'decant': dec('xarel-lo'), 'age': age('xarel-lo'),
+                   'say': {'Penedès': {'ipa': '[pənəˈðɛs] (Catalan)', 'easy': 'puh-nuh-DESS', 'src': [WP('Penedès', 'Penedès')]}}},
+    'es-priorat': {'age': age('grenache', 'carignan', names=_ES)},
+    'es-rias-baixas': {'decant': G('General guide by grape, not a rule of the region. Albariño: no decanting needed.', S('https://winefolly.com/grapes/albarino/', 'Albariño: how to serve', 'Wine Folly', 'reliable')),
+                       'age': T('Albariño is usually best a year or two after the harvest. Many keep 5–7 years, and the best can improve for 10.',
+                                S('https://winefolly.com/deep-dive/all-about-albarino-wine/', 'All about Albariño wine', 'Wine Folly', 'reliable'),
+                                S('https://www.decanter.com/features/r-as-baixas-grows-up-245821/', 'Rías Baixas grows up', 'Decanter', 'reliable'))},
+    'es-ribera-del-duero': {'age': age('tempranillo')},
+    'es-rueda': {'decant': dec('verdejo', 'sauvignon-blanc'), 'age': age('verdejo', 'sauvignon-blanc')},
+    'es-valdeorras': {'decant': dec('mencia', 'godello'), 'age': age('godello', 'mencia')},
+}
+
+ALE = S('https://www.portugalexpert.de/alentejo-guia-de-vinhos-terroir-e-enoturismo/', 'Alentejo: guide to wines, terroir and wine tourism (in Portuguese)', 'Portugal Expert', 'secondary')
+COSS = S('https://www.cossartgordon.com/our-wines/tasting.html', 'Tasting Madeira', 'Cossart Gordon (Madeira producer)', 'reliable')
+FILL |= {
+    'pt-alentejo': {'decant': T('Young, dense wines from Alicante Bouschet, and Garrafeira wines: 45 to 60 minutes in a decanter, to soften the tannin.', ALE),
+                    'age': T('Drink everyday reds and fresh whites within 2 to 4 years. The great Reservas, and wines mostly from Alicante Bouschet, can keep 10 to 20 years or more.', ALE)},
+    'pt-dao': {'decant': dec('touriga-nacional')},
+    'pt-madeira': {'temp': T('Dry and medium dry: 12 °C. Medium rich and rich: 16 °C. This is the advice of the producer Cossart Gordon.', COSS),
+                   'glass': T('A normal port glass, says the producer Cossart Gordon.', COSS),
+                   'decant': T('Decant old vintages, to leave the deposit in the bottle. Open them well ahead: one day for every 10 years in bottle, says the producer Cossart Gordon.', COSS)},
+    'pt-vinho-verde': {'decant': T('Vinho Verde is served without decanting, says one wine guide (Wine Folly).', WFW('vinho-verde', 'Vinho Verde'))},
+}
+
+ETNA_WF = S('https://winefolly.com/deep-dive/nerello-mascalese/', 'Nerello Mascalese: the red wine of Etna', 'Wine Folly', 'reliable')
+UMB_WF = S('https://winefolly.com/deep-dive/a-guide-to-umbrian-wine/', 'A guide to Umbrian wine', 'Wine Folly', 'reliable')
+_PR = {'zinfandel': 'Primitivo'}
+FILL |= {
+    'it-abruzzo': {'decant': dec('montepulciano'), 'age': age('montepulciano'), 'glass': MIX_GLASS},
+    'it-brunello-di-montalcino': {'say': {'Montalcino': {'ipa': '[montalˈtʃiːno] (Italian)', 'easy': 'mon-tal-CHEE-noh', 'src': [WP('Montalcino', 'Montalcino')]}}},
+    'it-cerasuolo-di-vittoria': {'decant': dec('nero-davola', 'frappato'),
+                                 'age': T('Drink one well-known bottle, from the producer Gulfi, within 5 years, says a wine shop.', S('https://bottleofitaly.com/products/cerasuolo-di-vittoria-docg-gulfi', 'Cerasuolo di Vittoria DOCG, Gulfi (in Italian)', 'Bottle of Italy (wine shop)', 'secondary')),
+                                 'food': T('Roast white and red meat, braised beef, small game from the spit, and strong aged cheese.', S('https://www.infoagro.com/Denominaciones/denominacion_origen.asp?id=579&idp=39&p=16', 'Cerasuolo di Vittoria DOCG (in Italian)', 'Infoagro', 'secondary')),
+                                 'foods': ['meat', 'poultry', 'cheese']},
+    'it-etna': {'age': age('nerello-mascalese'), 'food': T('Red Nerello Mascalese: poultry or pork with roasted tomato or red pepper, and herbs such as oregano, thyme and sage.', ETNA_WF), 'foods': ['poultry', 'pork']},
+    'it-franciacorta': {'decant': T('Franciacorta is served without decanting, says one wine guide (Wine Folly).', WFW('franciacorta', 'Franciacorta')),
+                        'age': T('Good bottles can keep 5–10 years, says one wine guide (Wine Folly).', WFW('franciacorta', 'Franciacorta'))},
+    'it-gavi': {'decant': dec('cortese')},
+    'it-montefalco': {'decant': dec('sagrantino', 'sangiovese')},
+    'it-puglia': {'decant': dec('negroamaro', 'zinfandel', names=_PR), 'age': age('negroamaro', 'zinfandel', names=_PR), 'glass': MIX_GLASS},
+    'it-soave': {'decant': dec('garganega')},
+    'it-umbria': {'decant': dec('sangiovese', 'sagrantino'), 'glass': MIX_GLASS,
+                  'age': T('Torgiano Rosso Riserva: enjoy it from about 10 years after the harvest. The checked sources give no figure for the other wines.', UMB_WF)},
+}

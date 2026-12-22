@@ -121,27 +121,46 @@
   ]
  },
  "decant": {
-  "na": "Not available: no checked source gives decanting advice for Cerasuolo di Vittoria."
- },
- "age": {
-  "na": "Not available: no checked source says how long wines from Cerasuolo di Vittoria keep."
- },
- "food": {
-  "na": "No checked official source names dishes for Cerasuolo di Vittoria.",
+  "text": "General guide by grape, not a rule of the region. Nero d’Avola about an hour in a decanter. Frappato: no decanting needed.",
+  "general": true,
   "src": [
    {
-    "url": "https://aisitalia.it/Disciplinari/Sicilia/DOCG/Cerasuolo%20di%20Vittoria.pdf",
-    "title": "Disciplinare di produzione: Cerasuolo di Vittoria, 2020 (in Italian; ministry text, copy kept by the Italian sommelier association)",
-    "publisher": "Ministero dell'agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "url": "https://winefolly.com/grapes/nero-davola/",
+    "title": "Nero d’Avola: how to serve",
+    "publisher": "Wine Folly",
     "accessed": "2026-12-22",
-    "tier": "official"
+    "tier": "reliable"
    },
    {
-    "url": "https://terra.regione.sicilia.it/cerasuolo-di-vittoria-docg-il-rosso-non-rosso-a-slow-wine-fair-2026/",
-    "title": "Cerasuolo di Vittoria DOCG: il “rosso non rosso” (in Italian)",
-    "publisher": "Terrà, Regione Siciliana",
+    "url": "https://winefolly.com/grapes/frappato/",
+    "title": "Frappato: how to serve",
+    "publisher": "Wine Folly",
     "accessed": "2026-12-22",
-    "tier": "official"
+    "tier": "reliable"
+   }
+  ]
+ },
+ "age": {
+  "text": "Drink one well-known bottle, from the producer Gulfi, within 5 years, says a wine shop.",
+  "src": [
+   {
+    "url": "https://bottleofitaly.com/products/cerasuolo-di-vittoria-docg-gulfi",
+    "title": "Cerasuolo di Vittoria DOCG, Gulfi (in Italian)",
+    "publisher": "Bottle of Italy (wine shop)",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   }
+  ]
+ },
+ "food": {
+  "text": "Roast white and red meat, braised beef, small game from the spit, and strong aged cheese.",
+  "src": [
+   {
+    "url": "https://www.infoagro.com/Denominaciones/denominacion_origen.asp?id=579&idp=39&p=16",
+    "title": "Cerasuolo di Vittoria DOCG (in Italian)",
+    "publisher": "Infoagro",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
    }
   ]
  },
@@ -158,5 +177,10 @@
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Cerasuolo di Vittoria estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "foods": [
+  "meat",
+  "poultry",
+  "cheese"
+ ]
 }
