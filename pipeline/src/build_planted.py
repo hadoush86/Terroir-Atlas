@@ -252,6 +252,20 @@ ASIA14_PLANTED = {
     'kerner': [
         ['jp-hokkaido', None, 'Hokkaido (rule book, UK register)'],
     ],
+    'marselan': [
+        ['cn-shacheng-pu-tao-jiu', None, 'Shacheng, Hebei (first planted in China in 2001; Wynn Signature)'],
+        ['cn-helanshan-dong-lu-pu-tao-jiu', None, 'Ningxia (Decanter)'],
+        ['cn-xinjiang', None, 'Xinjiang (Decanter)'],
+    ],
+    'manseng-petit-blanc': [
+        ['fr-jurancon', None, 'Jurançon (Guide Hachette des Vins)'],
+        ['cn-shacheng-pu-tao-jiu', None, 'Shacheng, Hebei (rule book, EU register)'],
+        ['cn-helanshan-dong-lu-pu-tao-jiu', None, 'Ningxia (rule book, EU register)'],
+    ],
+    'longyan': [
+        ['cn-shacheng-pu-tao-jiu', None, 'Shacheng, Hebei (Decanter China)'],
+        ['cn-helanshan-dong-lu-pu-tao-jiu', None, 'Ningxia (rule book, EU register)'],
+    ],
 }
 
 ENCA13_PLANTED = {

@@ -2,10 +2,10 @@
  "id": "cn-shacheng-pu-tao-jiu",
  "name": {
   "local": "沙城葡萄酒",
+  "translit": "Shacheng (Hebei)",
   "alt": [
    "Shacheng Pu Tao Jiu"
-  ],
-  "translit": "Shacheng Pu Tao Jiu"
+  ]
  },
  "country": "CN",
  "parent": null,
@@ -17,10 +17,20 @@
   "register_id": "PGI-CN-2725",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 2002,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/65636",
+     "title": "Technical specifications: Shacheng Pu Tao Jiu (Shacheng Wine)",
+     "publisher": "People’s Government of Huailai County, via European Commission eAmbrosia",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "China protected the name on 9 December 2002 (AQSIQ Notice (2002) No. 125). The EU register followed on 1 March 2021."
   },
-  "governing_body": null,
+  "governing_body": "People’s Government of Huailai County (applicant)",
   "eu_protection_date": "2021-03-01"
  },
  "identity_sources": [
@@ -37,10 +47,8 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
-   "hierarchy",
    "boundary",
-   "all content groups"
+   "soil units from an official soil map"
   ]
  },
  "grapes": {
@@ -58,17 +66,11 @@
    "syrah",
    "marselan",
    "verdot-petit",
-   "cot"
+   "cot",
+   "longyan",
+   "trebbiano-toscano"
   ],
   "unresolved": [
-   {
-    "name": "Longan",
-    "why": "the summary sheet names it, but it fits no single variety in the atlas grape list"
-   },
-   {
-    "name": "Ugni Blanc",
-    "why": "the summary sheet names it, but it fits no single variety in the atlas grape list"
-   },
    {
     "name": "Muscat",
     "why": "the summary sheet names it, but it fits no single variety in the atlas grape list"
@@ -88,7 +90,9 @@
    "syrah": "Shiraz",
    "marselan": "Marselen",
    "verdot-petit": "Petit Verdot",
-   "cot": "Malbec"
+   "cot": "Malbec",
+   "longyan": "Longan",
+   "trebbiano-toscano": "Ugni Blanc"
   },
   "sources": [
    {
@@ -107,19 +111,13 @@
    {
     "what": "Grape names not linked to a variety",
     "names": [
-     "Longan",
-     "Ugni Blanc",
      "Muscat"
     ],
     "why": "The official document names it, but it fits no single variety in the atlas grape list."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 2021-03-01; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
-  "checked": "2026-12-15"
+  "checked": "2026-12-22"
  },
  "location": {
   "boundary_file": null,
@@ -146,5 +144,137 @@
    }
   ],
   "boundary_note": "Point at the GeoNames feature the area is named after (Shacheng, ADM4); position approximate, no defined boundary in the data."
+ },
+ "history": {
+  "text": "Huailai, the county around Shacheng, has grown grapes for more than 1,200 years. Its Longyan grapes once went to the emperor’s court. In 1978, experts chose it for a national wine project. The first dry white wine of China came from here in 1979, made from Longyan. In 1999, China and France set up a model vineyard. The first Marselan vines of China were planted here in 2001.",
+  "key_dates": [
+   {
+    "year": 1978,
+    "event": "Experts choose Huailai for a national wine project"
+   },
+   {
+    "year": 1979,
+    "event": "Great Wall makes the first dry white wine of China"
+   },
+   {
+    "year": 1999,
+    "event": "China and France set up a model vineyard, now Domaine Franco-Chinois"
+   },
+   {
+    "year": 2001,
+    "event": "Marselan arrives in China"
+   },
+   {
+    "year": 2002,
+    "event": "China protects the name Shacheng (9 December)"
+   },
+   {
+    "year": 2021,
+    "event": "The EU adds the name to its register (1 March)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.wynnresortsmacau.com/en/wynn-signature/chinese-wine-awards/chinese-wine-regions/jingjinji",
+    "title": "Chinese wine region: Beijing, Hebei and Inner Mongolia",
+    "publisher": "Wynn Signature Chinese Wine Awards",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://www.decanterchina.com/en/columns/demeis-view-wine-communication-from-a-chinese-winemaker/dragon-eyes",
+    "title": "Dragon Eyes (Longyan), by Li Demei",
+    "publisher": "Decanter China",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://www.jamessuckling.com/wine-tasting-reports/poised-and-elegant-chinese-wines-huailai-could-hold-key-to-unlocking-greatness/",
+    "title": "Poised and elegant Chinese wines: Huailai",
+    "publisher": "JamesSuckling.com",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/65636",
+    "title": "Technical specifications: Shacheng Pu Tao Jiu (Shacheng Wine)",
+    "publisher": "People’s Government of Huailai County, via European Commission eAmbrosia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "White wines are almost clear to golden, fruity and fresh. Red wines are purple to ruby, with a rich body. Rosé wines are pink, soft and fruity.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/65636",
+     "title": "Technical specifications: Shacheng Pu Tao Jiu (Shacheng Wine)",
+     "publisher": "People’s Government of Huailai County, via European Commission eAmbrosia",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ]
+  },
+  "link": {
+   "text": "Shacheng lies north-west of Beijing, in Hebei province. The vineyards fill a basin between two mountain ranges, where two rivers meet. They cover 26 towns in the counties of Huailai and Zhuolu.\n\nMost vines grow on flat land or gentle south slopes, about 700 metres high. The soil is slightly alkaline.\n\nSeptember and October are sunny, cool and dry, so the grapes ripen slowly. A large lake, the Guanting Reservoir, keeps the air moist. Winters are freezing, and growers bury the vines.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/65636",
+     "title": "Technical specifications: Shacheng Pu Tao Jiu (Shacheng Wine)",
+     "publisher": "People’s Government of Huailai County, via European Commission eAmbrosia",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.jamessuckling.com/wine-tasting-reports/poised-and-elegant-chinese-wines-huailai-could-hold-key-to-unlocking-greatness/",
+     "title": "Poised and elegant Chinese wines: Huailai",
+     "publisher": "JamesSuckling.com",
+     "accessed": "2026-12-22",
+     "tier": "secondary"
+    }
+   ]
+  }
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "Grapes",
+     "rule": "Only the grapes on the list"
+    },
+    {
+     "term": "Alcohol, white wine",
+     "rule": "At least 10%"
+    },
+    {
+     "term": "Alcohol, rosé wine",
+     "rule": "At least 8%"
+    },
+    {
+     "term": "Alcohol, red wine",
+     "rule": "At least 11%"
+    },
+    {
+     "term": "Area",
+     "rule": "26 towns in Huailai and Zhuolu counties"
+    }
+   ],
+   "note": "Read from the English text in the EU register."
+  },
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/65636",
+    "title": "Technical specifications: Shacheng Pu Tao Jiu (Shacheng Wine)",
+    "publisher": "People’s Government of Huailai County, via European Commission eAmbrosia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }

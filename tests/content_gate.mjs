@@ -311,6 +311,7 @@ const EXPECTED_SEARCH = [
   ['Sussex', 'region', 'gb-sussex'], ['Kent', 'region', 'gb-kent'], ['Hampshire', 'region', 'gb-hampshire'], ['Bacchus', 'grape', 'bacchus-weiss'], ['Ortega', 'grape', 'ortega'], ['Siegerrebe', 'grape', 'siegerrebe'],
   ['Niagara Peninsula', 'region', 'ca-niagara-peninsula'], ['Prince Edward County', 'region', 'ca-prince-edward-county'], ['Annapolis Valley', 'region', 'ca-annapolis-valley'], ['Marechal Foch', 'grape', 'marechal-foch'], ['Baco Noir', 'grape', 'baco-noir'], ['Frontenac', 'grape', 'frontenac'],
   ['Yamanashi', 'region', 'jp-shan-li'], ['Nagano', 'region', 'jp-nagano-wine'], ['Hokkaido', 'region', 'jp-hokkaido'], ['Koshu', 'grape', 'koshu'], ['Muscat Bailey A', 'grape', 'muscat-bailey-a'], ['Kerner', 'grape', 'kerner'],
+  ['Ningxia', 'region', 'cn-helanshan-dong-lu-pu-tao-jiu'], ['Xinjiang', 'region', 'cn-xinjiang'], ['Hebei', 'region', 'cn-shacheng-pu-tao-jiu'], ['Shacheng', 'region', 'cn-shacheng-pu-tao-jiu'], ['Shandong', 'region', 'cn-yantai-pu-tao-jiu'], ['Marselan', 'grape', 'marselan'], ['Petit Manseng', 'grape', 'manseng-petit-blanc'], ['Longyan', 'grape', 'longyan'],
   ['Fraser Valley', 'region', 'ca-fraser-valley'], ['Lake Erie North Shore', 'region', 'ca-lake-erie-north-shore'], ['Vancouver Island', 'region', 'ca-vancouver-island'], ['Marquette', 'grape', 'marquette'], ["L'Acadie Blanc", 'grape', 'l-acadie-blanc'], ['Solaris', 'grape', 'solaris'],
   ['Sauvignon', 'grape', 'sauvignon-blanc'],
   ['Sauvignon Blanc', 'grape', 'sauvignon-blanc'],
@@ -1012,8 +1013,8 @@ for (const gid of b11Grapes) {
 const b12Areas = ['ge-kakheti-kakhuri', 'ge-atenuri', 'lb-bekaa-valley'];
 const b12Regions = ['hu-tokaj', 'hu-eger', 'hu-villany', 'ro-dealu-mare', 'ro-cotnari', 'hr-hrvatska-istra'];
 // Batch 13 (England and Canada): areas without an EU single document, checked like the Batch 12 areas
-const b14Areas = ['jp-shan-li', 'jp-nagano-wine', 'jp-hokkaido'];
-const b14Grapes = ['koshu', 'muscat-bailey-a', 'kerner'];
+const b14Areas = ['jp-shan-li', 'jp-nagano-wine', 'jp-hokkaido', 'cn-helanshan-dong-lu-pu-tao-jiu', 'cn-xinjiang', 'cn-shacheng-pu-tao-jiu'];
+const b14Grapes = ['koshu', 'muscat-bailey-a', 'kerner', 'marselan', 'manseng-petit-blanc', 'longyan'];
 const b13Areas = ['gb-sussex', 'gb-kent', 'gb-hampshire', 'ca-niagara-peninsula', 'ca-prince-edward-county', 'ca-annapolis-valley', 'ca-fraser-valley', 'ca-lake-erie-north-shore', 'ca-vancouver-island'];
 const b13Grapes = ['marquette', 'l-acadie-blanc', 'solaris', 'marechal-foch', 'baco-noir', 'frontenac', 'bacchus-weiss', 'ortega', 'siegerrebe'];
 const b12Grapes = ['saperavi', 'rkatsiteli', 'chinuri', 'furmint', 'harslevelue', 'kadarka-kek', 'feteasca-neagra', 'feteasca-alba', 'malvasia-istriana'];

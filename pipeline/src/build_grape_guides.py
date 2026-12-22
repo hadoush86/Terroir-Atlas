@@ -1711,6 +1711,52 @@ G.update({
 },
 })
 
+from batch14_asia import HL_PC, SC_PC, NX_D, XJ_D, HB_W, LY_D
+DWM14 = S5('https://www.decanter.com/decanter-world-wine-awards/marselan-day-10-wines-to-try-502502/', 'World Marselan Day', 'Decanter', 'secondary')
+GAR14 = S5('https://bodegagarzon.com/en/wine/marselan-2019', 'Marselan Reserve 2019', 'Bodega Garzón (winery, Uruguay)', 'secondary')
+HAM14 = S5('https://hachette-vins.com/guide-vins/actualite-vin/343/cepages-le-gros-manseng-et-le-petit-manseng', 'Gros Manseng and Petit Manseng (in French)', 'Guide Hachette des Vins', 'secondary')
+HAJ14 = S5('https://www.hachette-vins.com/tout-sur-le-vin/appellations-vins/304/jurancon', 'Jurançon (in French)', 'Guide Hachette des Vins', 'secondary')
+TAB14 = S5('https://blog.tablascreek.com/2017/12/petit-manseng-a-royal-heritage-and-a-new-life-in-california/', 'Petit Manseng: a royal heritage and a new life in California', 'Tablas Creek Vineyard', 'secondary')
+LGR14 = lambda page, title: S5('https://www.decanterchina.com/en/wine-reviews/' + page, title, 'Decanter China', 'secondary')
+LG21 = LGR14('2023-dwwa-award-winning-chinese-wines-bronze-i/china-great-wall-three-star-longyan-zhangjiakou-hebei-china-2021', 'Great Wall Three Star Longyan 2021')
+LG18 = LGR14('2019-dwwa-award-winning-chinese-wines-bronze-ii/greatwall-longyan-huailai-hebei-china-2018', 'Great Wall Longyan 2018')
+IWC14 = S5('https://internationalwinechallenge.com/canopy/beverage_details?wid=152778', 'Great Wall Longyan White 2019', 'International Wine Challenge', 'secondary')
+G.update({
+'marselan': {
+    'grown_in': 'Southern France and China; also Uruguay, Brazil and Spain',
+    'say': {'text': 'Marselan', 'na': 'Wikipedia and Wiktionary show no pronunciation for this grape name.', 'src': [WK14('Marselan', 'Marselan')]},
+    'taste': {'text': 'Ripe red fruit, with some mint. Soft in the mouth, usually with a medium body.', 'src': [GAR14, WK14('Marselan', 'Marselan')]},
+    'serving': {'text': '14–16 °C, says a winery in Uruguay.', 'src': [GAR14]},
+    'food': {'text': 'Grilled lamb, roast duck, spicy stews and hard, ripe cheese.', 'src': [DWM14]},
+    'food_tags': ['red meat', 'poultry', 'cheese'],
+    'history': {'text': 'Paul Truel crossed Cabernet Sauvignon with Grenache in 1961, in the south of France. The berries were too small for the time, so the vine was put aside. It was allowed for sale only in 1990. China planted it first in 2001.', 'src': [WK14('Marselan', 'Marselan'), DWM14, HB_W]},
+    'about': {'text': 'It takes its name from the town of Marseillan. The skins are thick, so the vine resists disease well. Many people now call it the flagship grape of China.', 'src': [WK14('Marselan', 'Marselan'), DWM14]},
+    'try': [{'id': 'cn-shacheng-pu-tao-jiu', 'why': 'The first Marselan vines of China grew here', 'src': [HB_W]}, {'id': 'cn-helanshan-dong-lu-pu-tao-jiu', 'why': 'Seen as a possible star grape of Ningxia', 'src': [NX_D]}],
+},
+'manseng-petit-blanc': {
+    'grown_in': 'South-west France, above all Jurançon; also Virginia (USA) and China',
+    'say': {'text': 'Petit', 'ipa': '/pə.ti/ (French)', 'easy': 'puh-TEE', 'src': [S5('https://en.wiktionary.org/wiki/petit', '“petit”, pronunciation', 'Wiktionary (CC BY-SA 4.0)', 'reliable')]},
+    'taste': {'text': 'Peach, apricot, pineapple, honey and spice. Often sweet, but always fresh.', 'src': [HAM14]},
+    'serving': {'text': '10–12 °C for Jurançon.', 'src': [HAJ14]},
+    'food': {'text': 'Sweet wines: foie gras, blue cheese and dessert. Dry wines: fish, shellfish and hard cheese.', 'src': [HAM14]},
+    'food_tags': ['seafood', 'cheese'],
+    'history': {'text': 'An old grape from the foot of the Pyrenees. The story says that a few drops of Jurançon wine touched the lips of the baby who became King Henri IV of France.', 'src': [HAM14, HAJ14]},
+    'about': {'text': 'The berries are small, with thick skins. In a warm autumn they dry on the vine and turn very sweet, while the wine keeps its acidity.', 'src': [HAM14, TAB14]},
+    'try': [{'id': 'fr-jurancon', 'why': 'Its most famous home', 'src': [HAM14]}, {'id': 'cn-shacheng-pu-tao-jiu', 'why': 'The rules allow it here', 'src': [SC_PC]}],
+},
+'longyan': {
+    'grown_in': 'China, above all Hebei',
+    'say': {'text': 'Longyan', 'na': 'The checked pages show no pronunciation. The Chinese name means “dragon eye”.', 'src': [LY_D]},
+    'taste': {'text': 'White peach, pear, green plum or grapefruit. Light to medium body, fresh, at times a little rough at the end.', 'src': [LG18, LG21, LY_D]},
+    'serving': {'na': 'Not available: no checked source gives a temperature or a glass for Longyan.', 'src': [LY_D, LG21]},
+    'food': {'text': 'Spicy food, says a wine competition about a blend with Longyan.', 'src': [IWC14]},
+    'food_tags': ['spicy'],
+    'history': {'text': 'People in China have grown it for more than 800 years, mostly to eat. In 1979, Great Wall used it for the first dry white wine of China.', 'src': [LY_D]},
+    'about': {'text': 'The skin is red, but the wine is white. The vine catalogue VIVC lists the Japanese grape Ryugan as the same variety.', 'src': [LY_D, VIVC9(6896, 'Longyan')]},
+    'try': [{'id': 'cn-shacheng-pu-tao-jiu', 'why': 'Its home, where the first wine was made', 'src': [LY_D]}, {'id': 'cn-helanshan-dong-lu-pu-tao-jiu', 'why': 'The rules allow it here too', 'src': [HL_PC]}],
+},
+})
+
 if __name__ == '__main__':
     PRICE_KEY = re.compile(r'price|cost|budget|prix|preis|precio|prezzo', re.I)
     PRICE_VAL = re.compile(r'\b(?:prices?|priced|pricing|per\s+bottle)\b|[€£]\s*\d|\d\s*[€£]|\$\s*\d|\b(?:EUR|USD|GBP)\s*\d|\d\s*(?:EUR|USD|GBP)\b', re.I)

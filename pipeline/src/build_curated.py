@@ -2231,6 +2231,53 @@ C['jp-hokkaido'] = {
     'producers': PROD11('Hokkaido'),
 }
 
+from batch14_asia import HL_PC, SC_PC, NX_D, NX_F, NX_W, XJ_W, XJ_T, XJ_C, XJ_D, HB_W, HB_S, LY_D
+DCN14 = lambda page, title: S5('https://www.decanterchina.com/en/wine-reviews/' + page, title, 'Decanter China', 'secondary')
+XJ_R1 = DCN14('2016-decanter-asia-wine-awards-bronze-winning-chinese-wines/tiansai-vineyards-skyline-of-gobi-reserve-cabernet-sauvignon-yanqi-xinjiang-china-2014', 'Tiansai Vineyards, Reserve Cabernet Sauvignon 2014')
+XJ_R2 = DCN14('2019-dwwa-award-winning-chinese-wines-gold-and-silver/tiansai-vineyards-skyline-of-gobi-red-label-selection-cabernet-sauvignon-yanqi-xinjiang-china-2015', 'Tiansai Vineyards, Red Label Cabernet Sauvignon 2015')
+C['cn-helanshan-dong-lu-pu-tao-jiu'] = {
+    'checked': '2026-12-22',
+    'wine': 'Ningxia', 'colour': 'Red and white', 'grape': 'Cabernet Sauvignon, Marselan, Chardonnay',
+    'say': [{'text': 'Ningxia', 'ipa': '/nɪŋˈʃjɑː/ (English)', 'easy': 'ning-SHYAH', 'src': [WIKT5('Ningxia')]}],
+    'taste': {'text': 'Reds: deep, ripe and round, with dark fruit. Whites: fresh and balanced.', 'src': [HL_PC, NX_W, NX_D]},
+    'style': {'text': 'Mostly full, dry reds in the style of Bordeaux. Newer wines are gentler, with less taste of oak.', 'src': [NX_D]},
+    'grapes': {'text': 'Cabernet Sauvignon leads. Marselan is the rising star, and Chardonnay is the main white.', 'src': [NX_W, NX_D]},
+    'levels': {'text': 'Ningxia ranks its wineries in steps, as Bordeaux does. The ranking is checked again every two years.', 'src': [NX_W]},
+    'area': {'text': 'A dry, sunny strip in northern China, between Helan Mountain and the Yellow River.', 'src': [HL_PC]},
+    'temp': NA('Not available: no checked source gives a temperature for Ningxia wine.'), 'glass': NA('Not available: no checked source gives a glass for Ningxia wine.'), 'decant': NO_DEC9('Ningxia'), 'age': NO_AGE9('Ningxia'),
+    'food': {'text': 'Reds: grilled mutton skewers, beef and lamb.', 'src': [NX_F]},
+    'try': [{'id': 'cn-xinjiang', 'why': 'Also dry and sunny, in the far north-west of China'}, {'id': 'cn-shacheng-pu-tao-jiu', 'why': 'The older wine region near Beijing'}],
+    'producers': PROD11('Ningxia'),
+}
+C['cn-xinjiang'] = {
+    'checked': '2026-12-22',
+    'wine': 'Xinjiang', 'colour': 'Red, white and sweet', 'grape': 'Cabernet Sauvignon, Marselan, Chardonnay',
+    'say': [{'text': 'Xinjiang', 'ipa': '/ˈʃɪnˈd͡ʒ(j)ɑŋ/ (English)', 'easy': 'SHIN-JAHNG', 'src': [WIKT5('Xinjiang')]}],
+    'taste': {'text': 'Two tasted Cabernet Sauvignon reds: ripe blackcurrant, plum, spice and dark chocolate.', 'src': [XJ_R1, XJ_R2]},
+    'style': {'text': 'Dry reds from the Yanqi Basin are the best known in the checked sources. The very sweet grapes of Turpan suit sweet wine.', 'src': [XJ_D, XJ_C]},
+    'grapes': {'text': 'One leading winery is known for Marselan, Syrah and Chardonnay. In Turpan, most grapes are Sultana, for raisins.', 'src': [XJ_D, XJ_T]},
+    'levels': NA('Not available: no checked source shows official quality levels for Xinjiang wine.'),
+    'area': {'text': 'The far north-west of China: deserts, high mountains and very little rain.', 'src': [XJ_W, XJ_T]},
+    'temp': NA('Not available: no checked source gives a temperature for Xinjiang wine.'), 'glass': NA('Not available: no checked source gives a glass for Xinjiang wine.'), 'decant': NO_DEC9('Xinjiang'), 'age': NO_AGE9('Xinjiang'),
+    'food': NA('Not available: no reliable checked source gives food for Xinjiang wine.'),
+    'try': [{'id': 'cn-helanshan-dong-lu-pu-tao-jiu', 'why': 'The most famous wine region of China, also dry'}, {'id': 'cn-shacheng-pu-tao-jiu', 'why': 'Cooler, near Beijing'}],
+    'producers': PROD11('Xinjiang'),
+}
+C['cn-shacheng-pu-tao-jiu'] = {
+    'checked': '2026-12-22',
+    'wine': 'Shacheng', 'colour': 'Red, white and rosé', 'grape': 'Longyan, Cabernet Sauvignon, Marselan',
+    'say': [{'text': 'Shacheng', 'na': 'The checked pages show no pronunciation for this name.', 'src': [SC_PC]}, {'text': 'Hebei', 'ipa': '/ˈhɜːbeɪ/ (English)', 'easy': 'HUR-bay', 'src': [WIKT5('Hebei')]}],
+    'taste': {'text': 'Whites: fruity and fresh, with natural acidity. Reds: rich, with a good body. Rosés: soft and fruity.', 'src': [SC_PC]},
+    'style': {'text': 'Balanced, fresh wines, says a winemaker of the area. Ningxia wines are often fuller.', 'src': [HB_S]},
+    'grapes': {'text': 'Longyan is the local grape. Marselan grew here first in China. Many French grapes are allowed too.', 'src': [LY_D, HB_W, SC_PC]},
+    'levels': {'text': 'One name, Shacheng, with no official steps in its rules.', 'src': [SC_PC]},
+    'area': {'text': 'A basin between mountains in Hebei province, north-west of Beijing.', 'src': [HB_W, SC_PC]},
+    'temp': NA('Not available: no checked source gives a temperature for Shacheng wine.'), 'glass': NA('Not available: no checked source gives a glass for Shacheng wine.'), 'decant': NO_DEC9('Shacheng'), 'age': NO_AGE9('Shacheng'),
+    'food': {'text': 'A white blend with Longyan: spicy food, says a wine competition.', 'src': [S5('https://internationalwinechallenge.com/canopy/beverage_details?wid=152778', 'Great Wall Longyan White 2019', 'International Wine Challenge', 'secondary')]},
+    'try': [{'id': 'cn-helanshan-dong-lu-pu-tao-jiu', 'why': 'Fuller reds from the dry north-west'}, {'id': 'cn-yantai-pu-tao-jiu', 'why': 'By the sea, in Shandong'}],
+    'producers': PROD11('Shacheng'),
+}
+
 FOOD_TAGS = {'meat': 'Red meat and grills', 'poultry': 'Poultry and veal', 'pork': 'Pork and charcuterie', 'seafood': 'Fish and seafood',
              'pasta': 'Pasta and pizza', 'veg': 'Salads and vegetables', 'cheese': 'Cheese'}
 

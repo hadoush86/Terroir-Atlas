@@ -22,11 +22,37 @@ NG_GO = S('https://www.go-nagano.net/en/trip-idea/wineries-in-nagano', 'Explorin
 HK_PC = S('https://assets.publishing.service.gov.uk/media/62bd9347e90e075f1f32b8fb/product_specification_hokkaido.pdf', 'Product specification: Hokkaido', 'GI Hokkaido Use Management Committee, via ' + GOV)
 HK_Y = S('https://www.town.yoichi.hokkaido.jp/wine-tourism/en/winery/', 'Wineries of Yoichi', 'Yoichi Town (Hokkaido)')
 HK_N = S('https://www.nippon.com/en/japan-topics/g02526/', 'The seven samurai of Yoichi’s wine world', 'Nippon.com', 'secondary')
+EA = 'https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/'
+VIA = ', via European Commission eAmbrosia'
+HL_PC = S(EA + '65625', 'Technical specifications: Helanshan Dong Lu Pu Tao Jiu (Wine in Helan Mountain East Region)', 'People’s Government of Ningxia Hui Autonomous Region' + VIA)
+SC_PC = S(EA + '65636', 'Technical specifications: Shacheng Pu Tao Jiu (Shacheng Wine)', 'People’s Government of Huailai County' + VIA)
+NX_D = S('https://www.decanter.com/premium/ningxia-chinas-rapidly-emerging-fine-wine-region-535584', 'Ningxia: China’s rapidly emerging fine wine region', 'Decanter', 'secondary')
+NX_P = S('https://en.people.cn/n3/2026/0804/c90000-20484958.html', 'Vineyards along the eastern foothills of Helan Mountain', 'Xinhua, via People’s Daily Online', 'secondary')
+NX_F = S('https://en.people.cn/n3/2026/0202/c90000-20421461.html', 'China’s leading wine-producing region spurs wine economy via wine pairing', 'Xinhua, via People’s Daily Online', 'secondary')
+WYNN = lambda page, title: S('https://www.wynnresortsmacau.com/en/wynn-signature/chinese-wine-awards/chinese-wine-regions/' + page, title, 'Wynn Signature Chinese Wine Awards', 'secondary')
+NX_W, XJ_W, HB_W = WYNN('ningxia', 'Chinese wine region: Ningxia'), WYNN('xinjiang', 'Chinese wine region: Xinjiang'), WYNN('jingjinji', 'Chinese wine region: Beijing, Hebei and Inner Mongolia')
+XJ_T = S('https://www.awri.com.au/wp-content/uploads/2018/07/Turpan.pdf', 'Vineyards of the world: the Turpan Depression', 'Peter Dry, Wine Industry Journal (1999), via the Australian Wine Research Institute', 'secondary')
+XJ_C = S('https://news.cgtn.com/news/2021-08-28/Vibrant-Xinjiang-The-desert-vineyards-of-Turpan-135cP2u0DgA/index.html', 'The desert vineyards of Turpan', 'CGTN', 'secondary')
+XJ_G = S('https://www.decanterchina.com/en/news/first-xinjiang-wine-regions-expected-to-receive-geographic-indication-protection', 'First Xinjiang wine regions expected to receive geographic indication protection', 'Decanter China', 'secondary')
+XJ_D = S('https://www.decanter.com/sponsored/china-producer-profile-tiansai-vineyards-yanqi-basin-541338/', 'Producer profile: Tiansai Vineyards, Yanqi Basin', 'Decanter (sponsored)', 'secondary')
+HB_S = S('https://www.jamessuckling.com/wine-tasting-reports/poised-and-elegant-chinese-wines-huailai-could-hold-key-to-unlocking-greatness/', 'Poised and elegant Chinese wines: Huailai', 'JamesSuckling.com', 'secondary')
+LY_D = S('https://www.decanterchina.com/en/columns/demeis-view-wine-communication-from-a-chinese-winemaker/dragon-eyes', 'Dragon Eyes (Longyan), by Li Demei', 'Decanter China', 'secondary')
 
 b13.LIKE.update({'CN': ('cn-shacheng-pu-tao-jiu', 'China'), 'IN': ('cn-shacheng-pu-tao-jiu', 'India')})
 
 # names as the registers and the wine bodies write them in Latin letters
-LATIN = {'jp-shan-li': ('山梨', 'Yamanashi'), 'jp-nagano-wine': ('長野', 'Nagano'), 'jp-osaka': ('大阪', 'Osaka'), 'jp-shan-xing': ('山形', 'Yamagata')}
+LATIN = {'jp-shan-li': ('山梨', 'Yamanashi'), 'jp-nagano-wine': ('長野', 'Nagano'), 'jp-osaka': ('大阪', 'Osaka'), 'jp-shan-xing': ('山形', 'Yamagata'),
+         'cn-helanshan-dong-lu-pu-tao-jiu': ('贺兰山东麓葡萄酒', 'Ningxia (Helan Mountain East)'), 'cn-shacheng-pu-tao-jiu': ('沙城葡萄酒', 'Shacheng (Hebei)'),
+         'cn-huanren-bing-jiu': ('桓仁冰酒', 'Huanren Icewine'), 'cn-yantai-pu-tao-jiu': ('烟台葡萄酒', 'Yantai (Shandong)')}
+COUNTRY = {'jp': 'Japan', 'cn': 'China'}
+
+# grapes without a page until now, from the vine catalogue (VIVC)
+NEW_GRAPES = {
+    'longyan': {'prime': 'LONGYAN', 'name': 'Longyan', 'vivc': 6896, 'colour': 'rouge', 'country': 'CHINA', 'species': 'VITIS VINIFERA LINNÉ SUBSP. SATIVA (DE CANDOLLE) HEGI', 'cls': 'vinifera',
+                'syn': ['CZHI-PU-TAO', 'DRACHENAUGE', 'DRAGON EYES', 'HINPY TAO', 'HUN-JUAN-SIN', 'LON YE', 'LONG YAN', 'LOUN IAGNE', 'LOUNIAN', 'LUN JAN', 'LUNGYEN', 'OEIL DE DRAGON', 'RYUGAN']},
+}
+# grapes a summary sheet names that can now be linked: area -> {grape: name in the sheet}
+LINK = {'cn-helanshan-dong-lu-pu-tao-jiu': {'longyan': 'Longyan'}, 'cn-shacheng-pu-tao-jiu': {'longyan': 'Longan', 'trebbiano-toscano': 'Ugni Blanc'}}
 
 # grapes a rule book names, for areas that had no list
 LISTS = {
@@ -48,7 +74,12 @@ LISTS = {
                     'Every grape of the rule book that has a page in the atlas. The book also names Muskateller, Portland, Campbell Early, wild vines and local crossings such as Kiyomi and Yamasachi.', [HK_PC]),
 }
 
-NEW = {}
+NEW = {
+    'cn-xinjiang': {'name': 'Xinjiang', 'country': 'CN', 'geonames': (1529031, 'Yanqi'), 'xy': (86.57185, 42.06321), 'half': 0.4, 'level': 'Wine-growing area', 'status': 'none_found',
+        'scheme': 'Autonomous region of China; its wine areas are described by the wine trade',
+        'status_note': 'No checked source shows a protected wine name for Xinjiang as a whole. Two smaller areas, Turpan and Hoxud, applied for one in China. The result is not in the checked sources.',
+        'sources': [XJ_W, XJ_G], 'grapes_why': 'No official grape list was found for Xinjiang.'},
+}
 
 A = {
     'jp-shan-li': {
@@ -96,9 +127,48 @@ A = {
         'producers': (['Domaine Atsushi Suzuki', 'Domaine Takahiko', 'Hirakawa Winery', 'Nobori Jozo Winery', 'OcciGabi Winery', 'Rita Farm & Winery', 'Yoichi Winery'], HK_Y, 'Wineries in the town of Yoichi; a selection, not a ranking. Each one is named in the source shown under it.'),
         'search': ['Hokkaido', 'GI Hokkaido', 'Yoichi', 'Furano'],
     },
+    'cn-helanshan-dong-lu-pu-tao-jiu': {
+        'history': ('Vines have grown in this part of China for about 2,000 years, but the wine region is young. In 1998, about 3,000 hectares of wine grapes were planted on poor, stony land between the mountain and the Yellow River. In 2011, a red wine from Helan Qingxue won a top trophy in London. That surprised the wine world, and many new wineries followed. Today about 40,000 hectares are planted or being prepared.',
+                    [(1998, 'About 3,000 hectares of wine grapes are planted'), (2011, 'China protects the name (30 January)'), (2011, 'A wine from Helan Qingxue wins a top trophy in London'), (2013, 'Ningxia starts to rank its wineries, as Bordeaux does'), (2021, 'The EU adds the name to its register (1 March)')], [NX_D, NX_P, HL_PC]),
+        'year': (2011, 'China protected the name on 30 January 2011 (AQSIQ Notice (2011) No. 14). The EU register followed on 1 March 2021.', [HL_PC]),
+        'body': 'People’s Government of Ningxia Hui Autonomous Region (applicant)',
+        'land': ('The vineyards lie in a long strip in the north of China, with Helan Mountain to the west and the Yellow River to the east. The mountain keeps out the desert storms.\n\nThe climate is dry and sunny. Only about 193 mm of rain falls in a year, so growers water the vines with river water. In late summer, days are 10–15 °C warmer than nights.\n\nThe soils are sandy, with gravel, and hold little plant food. Winters can fall below -20 °C, so growers bury the vines in autumn and dig them out in spring.', [HL_PC, NX_D]),
+        'wine': ('White wines are almost clear to golden and taste fresh and balanced. Red wines are deep purple to deep ruby. They taste rich and round. The scent of the grape is clear and strong.', [HL_PC]),
+        'styles': {'rules': {'ageing': [RULE('Grapes', 'Only the 22 grapes on the list, all grown in the area'), RULE('Sugar in the grapes', 'At least 190 g/L'), RULE('Alcohol, white wine', '11–14%'), RULE('Alcohol, red wine', '12–15%'),
+                                          RULE('Ageing', 'White wine at least 6 months, red wine at least 18 months, below 18 °C'), RULE('Red wine', 'Fermented on the skins; the second, softening fermentation is required'), RULE('Making', 'Made and bottled inside the area')],
+                             'note': 'Read from the English text in the EU register. In another part, the text gives “fresh” red wine a shorter time: 6 months to 2 years.'}, 'sources': [HL_PC]},
+        'list': [style('Helan Mountain East white', 'Dry white wine', 'white', STILL, 'Ten white grapes on the list', [('chardonnay-blanc', 'Chardonnay'), ('welschriesling', 'Italian Riesling')]), style('Helan Mountain East red', 'Dry red wine', 'red', STILL, 'Twelve red grapes on the list', [('cabernet-sauvignon', 'Cabernet Sauvignon'), ('marselan', 'Marselan')])],
+        'list_note': 'Read from the English text in the EU register.',
+        'producers': (['Changyu Longyu Estate', 'Helan Qingxue', 'Lansai Winery', 'Silver Heights', 'Xige Estate'], NX_D, 'A selection, not a ranking; each one is named in the source shown under it.'),
+        'search': ['Ningxia', 'Helan Mountain', 'Helan Mountain East', 'Helanshan', 'Yinchuan', '宁夏'],
+    },
+    'cn-xinjiang': {
+        'history': ('Grapes have grown in Xinjiang for more than 2,000 years. The old Silk Road ran through it. Most of the grapes became raisins, and many still do. In 1959, a first modern winery was built in Turpan. Large vineyards for wine followed from 1997 on.',
+                    [(1959, 'The first modern winery is built in Turpan'), (1964, 'A winery opens in the Ili Valley'), (1997, 'Large-scale wine growing begins'), (2010, 'Tiansai Vineyards is set up in the Yanqi Basin')], [XJ_W, XJ_T, XJ_D]),
+        'land': ('Xinjiang is the far north-west of China, a land of deserts and high mountains. The Tianshan range cuts it in two.\n\nThere are four wine areas: the north foot of the Tianshan, which is the largest, the Ili Valley, the Yanqi Basin, and Turpan and Hami in the east.\n\nTurpan is one of the hottest and driest places in China, and part of it lies below sea level. Less than 16 mm of rain falls there in a year. Water comes from the mountains, through old tunnels called karez. Winters are bitterly cold.', [XJ_W, XJ_T, XJ_C]),
+        'styles': {'rules': {'ageing': [], 'note': 'No wine rules for Xinjiang as a whole were found in the checked sources.'}, 'sources': [XJ_W]},
+        'producers': (['Tiansai Vineyards'], XJ_D, 'The one winery with a full profile in the checked sources; not a ranking.'),
+        'search': ['Xinjiang', 'Turpan', 'Yanqi', 'Yanqi Basin', 'Ili Valley', 'Manas', 'Tianshan', '新疆'],
+    },
+    'cn-shacheng-pu-tao-jiu': {
+        'history': ('Huailai, the county around Shacheng, has grown grapes for more than 1,200 years. Its Longyan grapes once went to the emperor’s court. In 1978, experts chose it for a national wine project. The first dry white wine of China came from here in 1979, made from Longyan. In 1999, China and France set up a model vineyard. The first Marselan vines of China were planted here in 2001.',
+                    [(1978, 'Experts choose Huailai for a national wine project'), (1979, 'Great Wall makes the first dry white wine of China'), (1999, 'China and France set up a model vineyard, now Domaine Franco-Chinois'), (2001, 'Marselan arrives in China'), (2002, 'China protects the name Shacheng (9 December)'), (2021, 'The EU adds the name to its register (1 March)')], [HB_W, LY_D, HB_S, SC_PC]),
+        'year': (2002, 'China protected the name on 9 December 2002 (AQSIQ Notice (2002) No. 125). The EU register followed on 1 March 2021.', [SC_PC]),
+        'body': 'People’s Government of Huailai County (applicant)',
+        'land': ('Shacheng lies north-west of Beijing, in Hebei province. The vineyards fill a basin between two mountain ranges, where two rivers meet. They cover 26 towns in the counties of Huailai and Zhuolu.\n\nMost vines grow on flat land or gentle south slopes, about 700 metres high. The soil is slightly alkaline.\n\nSeptember and October are sunny, cool and dry, so the grapes ripen slowly. A large lake, the Guanting Reservoir, keeps the air moist. Winters are freezing, and growers bury the vines.', [SC_PC, HB_S]),
+        'wine': ('White wines are almost clear to golden, fruity and fresh. Red wines are purple to ruby, with a rich body. Rosé wines are pink, soft and fruity.', [SC_PC]),
+        'styles': {'rules': {'ageing': [RULE('Grapes', 'Only the grapes on the list'), RULE('Alcohol, white wine', 'At least 10%'), RULE('Alcohol, rosé wine', 'At least 8%'), RULE('Alcohol, red wine', 'At least 11%'), RULE('Area', '26 towns in Huailai and Zhuolu counties')],
+                             'note': 'Read from the English text in the EU register.'}, 'sources': [SC_PC]},
+        'list': [style('Shacheng white', 'White wine', 'white', STILL, 'Any white grape on the list, and Pinot Noir', [('longyan', 'Longan')]), style('Shacheng red', 'Red wine', 'red', STILL, 'Any red grape on the list', [('cabernet-sauvignon', 'Cabernet Sauvignon'), ('marselan', 'Marselen')]),
+                 style('Shacheng rosé', 'Rosé wine', 'rosé', STILL, 'Cabernet Sauvignon, Merlot, Muscat, Longyan or Pinot Noir')],
+        'list_note': 'Read from the English text in the EU register.',
+        'producers': (['Amethyard', 'Canaan Winery', 'Chateau Sungod', 'Domaine Franco-Chinois', 'Martin Vineyard'], HB_S, 'A selection, not a ranking; each one is named in the source shown under it.'),
+        'search': ['Shacheng', 'Hebei', 'Huailai', '河北', '怀来'],
+    },
 }
+YANTAI_NAMES = ['Yantai', 'Shandong', 'Penglai', '山东']
 RENAME = [('koshu', 'Kōshū', 'Koshu')]
-KNOWN_AS = {'koshu': ['Kōshū', 'Koshu'], 'muscat-bailey-a': ['MBA', 'Muscat Bailey'], 'kerner': ['Kerner']}
+KNOWN_AS = {'koshu': ['Kōshū', 'Koshu'], 'muscat-bailey-a': ['MBA', 'Muscat Bailey'], 'kerner': ['Kerner'], 'longyan': ['Dragon Eyes', 'Ryugan', '龙眼'], 'marselan': ['Marselan'], 'manseng-petit-blanc': ['Petit Manseng']}
 
 
 def latin():
@@ -110,12 +180,51 @@ def latin():
         save(f'data/regions/{rid}.json', d, 1)
         next(r for r in regs if r['id'] == rid).update(local=local, tr=en)
         next(r for r in ix if r['id'] == rid).update(name=local, translit=en)
-        next(f for f in lab['features'] if f['properties']['id'] == rid)['properties']['n'] = en
-        next(e for e in s if e['k'] == 'region' and e['id'] == rid).update(t=en, s=f'PGI · Japan · {local}')
+        for f in lab['features']:
+            if f['properties']['id'] == rid:
+                f['properties']['n'] = en
+        next(e for e in s if e['k'] == 'region' and e['id'] == rid).update(t=en, s=f'PGI · {COUNTRY[rid[:2]]} · {local}')
     save('data/web/regions.json', regs)
     save('data/web/borders/labels.json', lab)
     save('data/web/search.json', s)
     (ROOT / 'data/regions/index.json').write_text(json.dumps(ix, ensure_ascii=False, indent=0))
+
+
+def new_grape(gid, x):
+    """A page for a grape the vine catalogue lists and the atlas did not have."""
+    src = {**S(f"https://www.vivc.de/index.php?r=passport%2Fview&id={x['vivc']}", f"VIVC passport {x['vivc']} — {x['prime']}", 'Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof'), 'tier': 'scholarly'}
+    p = ROOT / f'data/grapes/{gid}.json'
+    old = load(f'data/grapes/{gid}.json')['regions'] if p.exists() else []
+    save(f'data/grapes/{gid}.json', {
+        'id': gid, 'prime_name': x['prime'], 'display_name': x['name'], 'vivc': x['vivc'], 'berry_colour': x['colour'], 'utilization': x.get('use'), 'species': x['species'], 'species_class': x['cls'], 'piwi': None,
+        'synonyms': [{'name': n, 'source': 'vivc', 'search': True, 'curated_note': 'uncurated VIVC synonym'} for n in x['syn']],
+        'origin': {'country': x['country'], 'parents': x.get('parents', []), 'pedigree_confirmed_by_markers': x.get('confirmed'), 'pedigree_as_given': x.get('pedigree'), 'breeder': x.get('breeder'), 'year_crossed': x.get('year'), 'sources': [src]},
+        'identity_sources': [src], 'regions': old, 'inclusion': {'reasons': ['named in a wine rule book or by a wine body (batch 14)']},
+        'completeness': {'phase': 'index', 'expert_reviewed': False, 'missing': ['synonym curation', 'viticulture', 'area_by_country']}}, 1)
+    ix = load('data/grapes/index.json')
+    put(ix, {'id': gid, 'prime': x['prime'], 'name': x['name'], 'vivc': x['vivc'], 'colour': x['colour'], 'origin': x['country'], 'species': x['cls'], 'syn': x['syn'], 'n_regions': 0})
+    raw = (ROOT / 'data/grapes/index.json').read_text()
+    (ROOT / 'data/grapes/index.json').write_text(json.dumps(ix, ensure_ascii=False, indent=0) if raw.startswith('[\n{\n') else json.dumps(ix, ensure_ascii=False, separators=(',', ':')) if raw.startswith('[{"id":"') else json.dumps(ix, ensure_ascii=False))
+    w = load('data/web/grapes.json')
+    w[gid] = [x['name'], x['colour'], len(old)]
+    save('data/web/grapes.json', dict(sorted(w.items())))
+    s = load('data/web/search.json')
+    put(s, {'k': 'grape', 'id': gid, 't': x['name'], 's': f"grape · {x['colour']} · {x['country'].title()}", 'n': sorted({norm(n) for n in [x['name'], *x['syn']]}), 'w': 0})
+    save('data/web/search.json', s)
+
+
+def link_grapes(rid, names):
+    """Link the names a summary sheet prints to grapes that now have a page."""
+    d = load(f'data/regions/{rid}.json')
+    g, done = d['grapes'], set(names.values())
+    g['permitted'] += [k for k in names if k not in g['permitted']]
+    g['spec_names'].update(names)
+    g['unresolved'] = [u for u in g['unresolved'] if u['name'] not in done]
+    for i in d['gaps']['items']:
+        if i['what'] == 'Grape names not linked to a variety':
+            i['names'] = [n for n in i['names'] if n not in done]
+    save(f'data/regions/{rid}.json', d, 1)
+    b13.b8.grape_indexes(rid, names)
 
 
 def grape_list(rid, names, note, src):
@@ -136,6 +245,11 @@ def grape_list(rid, names, note, src):
 
 if __name__ == '__main__':
     latin()
+    for gid, x in NEW_GRAPES.items():
+        new_grape(gid, x)
+    for rid, x in LINK.items():
+        link_grapes(rid, x)
+    b13.place('cn-helanshan-dong-lu-pu-tao-jiu', 1797693, 'Qingtongxia', (106.01, 37.89667), 0.3)
     for rid, x in NEW.items():
         b13.new_area(rid, x)
     for rid, x in LISTS.items():
@@ -144,5 +258,10 @@ if __name__ == '__main__':
         b13.area(rid, x)
     b13.A, b13.RENAME, b13.KNOWN_AS = A, RENAME, KNOWN_AS
     b13.plain_names()
+    b13.place('cn-xinjiang', 1529031, 'Yanqi', (86.57185, 42.06321), 0.4)
     b13.names()
+    s = load('data/web/search.json')
+    e = next(e for e in s if e['id'] == 'cn-yantai-pu-tao-jiu')
+    e['n'] += [k for k in (norm(n) for n in YANTAI_NAMES) if k not in e['n']]
+    save('data/web/search.json', s)
     print(len(A), 'regions,', len(NEW), 'of them new')

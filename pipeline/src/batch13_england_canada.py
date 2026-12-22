@@ -224,14 +224,14 @@ def place(rid, gid, name, xy, h):
     d = load(f'data/regions/{rid}.json')
     d['location'] = {'boundary_file': None, 'boundary_source_tier': 'approx', 'approx': True, 'resolution': 'approx', 'centroid': [lon, lat], 'bbox': box,
                      'sources': [S(f'https://www.geonames.org/{gid}', name, 'GeoNames (CC BY 4.0)', 'secondary')],
-                     'boundary_note': f'Point at {name}, a village inside the area (GeoNames); position approximate, no outline in the data.'}
+                     'boundary_note': f'Point at {name}, a place inside the area (GeoNames); position approximate, no outline in the data.'}
     save(f'data/regions/{rid}.json', d, 1)
     regs = load('data/web/regions.json')
     r = next(r for r in regs if r['id'] == rid)
     r.update(xy=[lon, lat], bbox=box, bsrc='approx')
     save('data/web/regions.json', regs)
     lab = load('data/web/borders/labels.json')
-    lab['features'] = [f for f in lab['features'] if f['properties']['id'] != rid] + [{'type': 'Feature', 'properties': {'id': rid, 'n': r['local'], 'c': r['c'], 'l': r['lvl'], 'd': 0, 'rk': r['rk'], 'z': 9.0, 'o': 0},
+    lab['features'] = [f for f in lab['features'] if f['properties']['id'] != rid] + [{'type': 'Feature', 'properties': {'id': rid, 'n': r['tr'] or r['local'], 'c': r['c'], 'l': r['lvl'], 'd': 0, 'rk': r['rk'], 'z': 9.0, 'o': 0},
                                                                                          'geometry': {'type': 'Point', 'coordinates': [lon, lat]}}]
     save('data/web/borders/labels.json', lab)
 

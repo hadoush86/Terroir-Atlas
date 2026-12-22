@@ -47,7 +47,7 @@ const WRB_PLAIN = { Acrisols: 'weathered acid clay soils', Alisols: 'acid clay s
   Regosols: 'loose weakly developed soils', Retisols: 'soils with tongued clay', Solonchaks: 'salty soils', Solonetz: 'sodium-rich soils',
   Stagnosols: 'soils with stagnant water', Technosols: 'artificial soils', Umbrisols: 'dark acid soils', Vertisols: 'swelling clay soils' };
 export const wrbPlain = c => WRB_PLAIN[c] || c;
-const STATUS_LABEL = { registered: 'Registered', national_only: 'National name (no separate EU registration)', unregulated: 'Not regulated',
+const STATUS_LABEL = { registered: 'Registered', national_only: 'National name (no separate EU registration)', unregulated: 'Not regulated', none_found: 'No protected name found',
   applied: 'Application pending', published: 'Published, not yet registered' };
 const statusLabel = s => STATUS_LABEL[s] || s;
 const IRRIGATION = { allowed: 'Allowed (conditions in the specification)', prohibited: 'Not allowed', 'allowed/prohibited': 'Depends on the wine (see the specification)' };
@@ -719,7 +719,7 @@ export async function regionSheet(id, meta) {
   // ---- Story and history
   const hiHTML = hi ? `<p>${esc(hi.text)}</p>${hi.key_dates ? `<ul class="list">${hi.key_dates.map(k => `<li><b>${k.year}</b> ${esc(k.event)}</li>`).join('')}</ul>` : ''}` : '';
   const hlHTML = hl ? `<p>${(hl.styles || []).map(esc).join('; ')}</p>${hl.note ? `<p class="note">${escN(hl.note)}</p>` : ''}` : '';
-  const otLinkFold = ot?.link ? `<details class="fold"${!hi ? ' open' : ''}><summary>The place and its story${cl.status === 'unregulated' ? '' : ' (official text)'}</summary>${officialText(ot.link)}</details>` : '';
+  const otLinkFold = ot?.link ? `<details class="fold"${!hi ? ' open' : ''}><summary>The place and its story${['unregulated', 'none_found'].includes(cl.status) ? '' : ' (official text)'}</summary>${officialText(ot.link)}</details>` : '';
   const begStory = [hiHTML + (hi ? srcList(hi.sources) : ''), hlHTML, otLinkFold].filter(Boolean).join('');
   const expStoryParts = [];
   if (cu && (cu.area || cu.oldvines)) expStoryParts.push(`<dl class="cu">${cuRow('The area', cu.area)}${cuRow('Old vines', cu.oldvines)}</dl>`);
@@ -749,7 +749,7 @@ export async function regionSheet(id, meta) {
   const expGrapes = gpParts.join('') || `<p class="note na">Not available: ${esc(r.gaps?.items?.find(x => x.what === 'Grape varieties')?.why || 'no permitted-variety list or vineyard planting breakdown is loaded for this area yet.')} Checked: official GI register and loaded planting statistics.</p>`;
 
   const legalParts = [keyRules(r, 'h3'), rulesDetailBlock(r), sommBlock(sd, r, gn, { heading: 'h3' })].filter(Boolean);
-  const expLegal = legalParts.join('') || (cl.status === 'unregulated' ? '<p class="note na">Not available: no wine law sets rules for this area, so there are no limits on yield, alcohol or ageing to show.</p>' : '<p class="note na">Not available: this area’s official register entry sets geographic boundaries without published yield, alcohol or ageing rules (common in New World AVAs and GIs). Checked: official national register.</p>');
+  const expLegal = legalParts.join('') || (cl.status === 'none_found' ? '<p class="note na">Not available: no wine rules for this area were found in the checked sources.</p>' : cl.status === 'unregulated' ? '<p class="note na">Not available: no wine law sets rules for this area, so there are no limits on yield, alcohol or ageing to show.</p>' : '<p class="note na">Not available: this area’s official register entry sets geographic boundaries without published yield, alcohol or ageing rules (common in New World AVAs and GIs). Checked: official national register.</p>');
 
   const ctsParts = [memberBlocks(id, meta, 'h3'), geoSoilClimateBlocks(r), vb].filter(Boolean);
   const expCTS = ctsParts.join('');
@@ -811,7 +811,7 @@ export async function regionSheet(id, meta) {
       ${bk?.areas[id]?.bank ? `<span class="tag bank">${esc(bk.zones[bk.areas[id].bank].name)}</span>` : ''}
       ${loc.boundary_source_tier === 'approx' && !loc.boundary_file ? '<span class="tag warn expert-only">approximate position: no official boundary</span>' : loc.boundary_source_tier ? `<span class="tag expert-only ${loc.boundary_source_tier === 'official' ? '' : 'warn'}">boundary: ${esc(loc.boundary_source_tier.replace('_', ' '))}</span>` : '<span class="tag warn expert-only">no official boundary</span>'}</div>
     ${r.political_note ? `<p class="note">${escN(r.political_note)}</p>` : ''}
-    ${cl.status === 'unregulated' && cl.status_note ? `<p class="note">${escN(cl.status_note)}</p>` : ''}
+    ${['unregulated', 'none_found'].includes(cl.status) && cl.status_note ? `<p class="note">${escN(cl.status_note)}</p>` : ''}
     ${loc.boundary_note ? `<p class="note expert-only">${escN(loc.boundary_note)}</p>` : ''}
     ${loc.boundary_warning ? `<p class="flag expert-only">${esc(loc.boundary_warning)}</p>` : ''}
     <div class="beginner-only">
