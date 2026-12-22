@@ -8,6 +8,19 @@ longer works). Extra terrain tiles are served from the second site https://hadou
 sessions and are kept as they were written, so where they disagree, the newer section wins.
 
 
+## Batch 7: Germany and Austria (22 Dec, ta-v10-87)
+
+- `pipeline/src/batch7_germany_austria.py` holds the region, wine and `data/somm` edits for Rheingau, Pfalz, Nahe, Franken, Baden, Ahr,
+  Wachau, Kamptal and Burgenland. Run it after any rebuild of those records, then `build_curated.py`, `build_grape_guides.py` and
+  `build_planted.py`. Mosel and Riesling were done earlier and are untouched.
+- German rules come from the specifications published by the BLE, Austrian ones from the DAC decrees in RIS. For Kamptal the EU
+  register still shows the older document (two grapes); the page follows the decree of 2024 and says so.
+- austrianwine.com and oesterreichwein.at refuse automated reading, so Austria rests on RIS, Statistik Austria, the agriculture
+  ministry, Vinea Wachau, Weinkultur Kamptal and Wein Burgenland.
+- Open gaps, shown on the pages: no founding year for Baden or Burgenland; no decanting advice for these areas; no IPA for Kamptal;
+  Austrian serving advice is the German Wine Institute's general guide by wine type; VIVC gives only one parent for Grüner Veltliner.
+- `app/search.js`: an exact grape synonym ranks before a longer one that contains it (Trollinger).
+
 ## Catch-up after Batch 6 (22 Dec, ta-v10-86)
 
 - Muscadet: Sèvre et Maine, Coteaux de la Loire, Côtes de Grandlieu and the pages for Clisson, Gorges and Le Pallet follow the

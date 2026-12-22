@@ -104,6 +104,9 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['2026-12-22', '10.87', ['Batch 7 (Germany and Austria): complete pages for Rheingau, Pfalz, Nahe, Franken, Baden, Ahr, Wachau, Kamptal and Burgenland, from their wine bodies and official rules, with clean English in place of the machine-translated official texts. Kamptal now follows its 2024 decree: five grapes and three levels of origin.',
+    'Grape guides for Silvaner, Rieslaner, Scheurebe, Dornfelder, Trollinger (Schiava Grossa), Grüner Veltliner, Zweigelt and Blaufränkisch. Pinot Noir now explains its German name, Spätburgunder.',
+    'Muscadet Sèvre et Maine: food pairings from the growers’ federation. Search: a grape’s full second name now comes before longer names that contain it.']],
   ['2026-12-22', '10.86', ['Muscadet Sèvre et Maine, Coteaux de la Loire and Côtes de Grandlieu, and the named areas Clisson, Gorges and Le Pallet, now follow their official rules of November 2025, with clean English texts, history and tasting words.',
     'Grape pages now show the regions to try under “If you like this”; they were stored but not displayed.',
     'Italy (Expert): a note on the new rules for the consortia that protect wine names, published in the Gazzetta Ufficiale on 3 December 2026.']],
