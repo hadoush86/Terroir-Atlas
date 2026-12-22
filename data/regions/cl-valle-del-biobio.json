@@ -36,7 +36,8 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "all content groups"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -75,5 +76,96 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "The Spanish brought País and Muscat to the south of Chile in the 16th century. For a long time small farmers grew grapes here for bulk wine. The south was thought too cold and too wet for fine wine. Around the year 2000, larger wineries began to plant Pinot Noir, Chardonnay and Sauvignon Blanc, and the valley became known for fresh wines. Some very old vines are still alive.",
+  "key_dates": [
+   {
+    "year": 1994,
+    "event": "Chile puts Valle del Biobío on its wine map (Decreto 464)"
+   },
+   {
+    "year": 2000,
+    "event": "Larger wineries start to invest around this time"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.cellartours.com/chile/wine-regions/bio-bio",
+    "title": "Bío Bío: wine region guide",
+    "publisher": "Cellar Tours",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://www.winesofchile.org/winegrowing-regions/",
+    "title": "Winegrowing Regions",
+    "publisher": "Wines of Chile",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=13601",
+    "title": "Decreto 464 de 1994, consolidated text (in Spanish)",
+    "publisher": "Biblioteca del Congreso Nacional de Chile (LeyChile)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "Summary, in our own words, of texts by Wines of Chile and Cellar Tours.\n\nThe valley lies in the south of Chile, more than 420 km from Santiago, between the coastal hills and the Andes. It takes its name from the river Biobío.\n\nIt is cool and windy, even in summer. Up to 1,100 mm of rain falls in a year, and frost is a danger. The soils are mostly sandy and stony, with material left by the river, and there are volcanic soils too.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.winesofchile.org/winegrowing-regions/",
+     "title": "Winegrowing Regions",
+     "publisher": "Wines of Chile",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.cellartours.com/chile/wine-regions/bio-bio",
+     "title": "Bío Bío: wine region guide",
+     "publisher": "Cellar Tours",
+     "accessed": "2026-12-22",
+     "tier": "secondary"
+    }
+   ]
+  }
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“Valle del Biobío” on the label",
+     "rule": "At least 75% of the wine must come from grapes grown in the area (Decreto 464, Article 3)."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 75% of the wine must be that grape, and it must be on the decree’s list for wines with a denomination of origin."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "At least 75% of the wine must be from that harvest (Article 5)."
+    },
+    {
+     "term": "“Embotellado en Origen” (bottled at origin)",
+     "rule": "The winery must own or hold the vineyards and the bottling plant, both inside the area, and make, bottle and store the wine itself in one continuous process (Article 6)."
+    }
+   ],
+   "note": "The law sets no yield or ageing time for this area alone."
+  },
+  "sources": [
+   {
+    "url": "https://www.sag.gob.cl/sites/default/files/decreto_ndeg_464.pdf",
+    "title": "Decreto N° 464: zonificación vitícola y denominación de origen (in Spanish)",
+    "publisher": "Servicio Agrícola y Ganadero (SAG), Chile",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }

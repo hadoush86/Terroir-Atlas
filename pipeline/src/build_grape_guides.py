@@ -2026,6 +2026,53 @@ G.update({
 },
 })
 
+GOX16 = S5('https://connectamericas.com/sites/default/files/company_files/Uva%20goethe.pdf', 'Uva Goethe: brochure (in Portuguese)', 'ProGoethe, the association of Goethe growers', 'reliable')
+GOC16 = S5('https://blogs.correiobraziliense.com.br/lianasabo/a-uva-que-so-santa-catarina-tem/', 'The grape that only Santa Catarina has (in Portuguese)', 'Correio Braziliense', 'secondary')
+GOW16 = S5('https://en.wikipedia.org/wiki/Goethe_(grape)', 'Goethe (grape)', 'Wikipedia', 'secondary')
+ABW16 = S5('https://en.wikipedia.org/wiki/Alicante_Bouschet', 'Alicante Bouschet', 'Wikipedia', 'secondary')
+ALM16 = S5('https://denominacion-origen-almansa.com/en/garnacha-tintorera-2/', 'Garnacha Tintorera', 'Denominación de Origen Almansa')
+PEN16 = S5('https://guiapenin.wine/en-garnacha-tintorera', 'Garnacha Tintorera', 'Guía Peñín', 'secondary')
+SIL16 = S5('https://www.winemonthclub.com/sillares-almansa-garnacha-tintorera-2017', 'Sillares Almansa Garnacha Tintorera 2017', 'Wine of the Month Club', 'secondary')
+ICE16 = S5('https://www.argentina.gob.ar/sites/default/files/cereza.pdf', 'Cereza: grape report (in Spanish)', 'Instituto Nacional de Vitivinicultura (INV), Argentina')
+SAC16 = S5('https://southamericawineguide.com/a-guide-to-the-cereza-grape-variety-wines/', 'A guide to the Cereza grape variety and wines', 'South America Wine Guide', 'secondary')
+CSU16 = S5('https://winereviewonline.com/?p=290141', 'Cara Sucia Cereza 2019, Mendoza', 'Wine Review Online', 'secondary')
+WOC16 = S5('https://www.winesofchile.org/winegrowing-regions/', 'Winegrowing Regions', 'Wines of Chile')
+G.update({
+'goethe': {
+    'grown_in': 'The south of Santa Catarina, Brazil (about 55 ha)',
+    'say': {'text': 'Goethe', 'ipa': '/ˈɡe.t͡ʃi/ (Brazilian Portuguese)', 'easy': 'GEH-chee', 'src': [WKT16('Goethe')]},
+    'taste': {'text': 'White wine with peach, passion fruit and pineapple, and some flowers and citrus. Light and fresh.', 'src': [GOX16]},
+    'serving': {'na': 'no checked source gives a serving temperature for Goethe.', 'src': [GOX16, GOC16]},
+    'food': {'text': 'Seafood, white meat and cheese, or Thai, Japanese and Indian food. The sparkling kind goes with sweets.', 'src': [GOX16]},
+    'food_tags': ['seafood', 'poultry', 'cheese'],
+    'history': {'text': 'Edward Rogers of Salem, Massachusetts, bred it in the 1850s from the American vine Carter and the European grape Schiava Grossa. It is named after the German poet. It reached Urussanga in Brazil in 1893. In 2012 its home became a protected wine name.', 'src': [GOW16, GOX16, VIVC9(4851, 'Goethe')]},
+    'about': {'text': 'The grapes are green to pink, with a thin skin. In the 20th century it almost disappeared, because coal mining took over the area. Growers have brought it back. Slow Food lists it as a rare food to protect.', 'src': [GOX16, GOC16]},
+    'try': [{'id': 'br-vales-da-uva-goethe', 'why': 'The protected area named after this grape', 'src': [GOX16]}],
+},
+'alicante-henri-bouschet': {
+    'also_called': 'Tintorera (Chile); Garnacha Tintorera (Spain)',
+    'grown_in': 'Spain, southern Portugal, and a little in Chile and Argentina',
+    'say': {'text': 'Alicante Bouschet', 'ipa': '/alikɑ̃t buʃɛ/ (French)', 'easy': 'ah-lee-KAHNT boo-SHEH', 'src': [ABW16]},
+    'taste': {'text': 'Very dark. Ripe black fruit, sometimes like jam, with a full, firm body.', 'src': [PEN16]},
+    'serving': {'text': 'One Spanish wine from this grape: 13–16 °C.', 'src': [SIL16]},
+    'food': {'text': 'Red meat, grilled, fried or roasted; sausages; and half-aged cheese.', 'src': [ALM16]},
+    'food_tags': ['meat', 'pork', 'cheese'],
+    'history': {'text': 'Henri Bouschet bred it in France from Petit Bouschet and Garnacha. The vine catalogue VIVC gives the year 1855; growers have planted it since 1866. They liked its big crops and dark juice. During Prohibition, much of it travelled by train from California to the East Coast, for wine made at home.', 'src': [ABW16, VIVC9(304, 'Alicante Henri Bouschet')]},
+    'about': {'text': 'One of the few wine grapes with red flesh, not only a red skin. That is why the Spanish name means “the one that dyes”. For long it only gave colour to other wines. Today Almansa in Spain and Alentejo in Portugal bottle it alone too.', 'src': [ALM16, PEN16, ABW16]},
+    'try': [{'id': 'es-almansa', 'why': 'Here it is the main grape', 'src': [ALM16]}, {'id': 'pt-alentejo', 'why': 'Its best-known home in Portugal', 'src': [ABW16]}, {'id': 'cl-valle-del-itata', 'why': 'Tintorera from the south of Chile', 'src': [WOC16]}],
+},
+'cereza': {
+    'grown_in': 'Argentina: Mendoza (12,706 ha) and San Juan (9,748 ha)',
+    'say': {'text': 'Cereza', 'ipa': '/seˈɾesa/', 'easy': 'seh-REH-sah', 'src': [WKT16('cereza')]},
+    'taste': {'text': 'One light red from Mendoza: strawberry, rose and dried herbs. Light and juicy, with soft tannins.', 'src': [CSU16]},
+    'serving': {'text': 'A little chilled, above all with spicy food. No checked source gives a number in degrees.', 'src': [CSU16]},
+    'food': {'text': 'Spicy food of all kinds.', 'src': [CSU16]},
+    'history': {'text': 'It was born in South America from two of the first grapes the Spanish brought: Muscat of Alexandria and Listán Prieto. In the 1980s Argentina had more than 40,000 hectares of it. In 2024 there were 23,803.', 'src': [SAC16, INS16, VIVC9(2390, 'Cereza')]},
+    'about': {'text': 'The name is Spanish for cherry. The big, loose bunches have pink grapes, so the wine is white or rosé, rarely light red. The vine is strong and stands dry, salty soil. Most of it becomes simple wine and grape juice, and the name is almost never on a label. The catalogue VIVC lists the skin as dark.', 'src': [SAC16, ICE16, VIVC9(2390, 'Cereza')]},
+    'try': [{'id': 'ar-san-juan', 'why': 'The most planted grape of the province', 'src': [INS16]}, {'id': 'ar-mendoza', 'why': 'More than half of it grows here', 'src': [INS16]}],
+},
+})
+
 if __name__ == '__main__':
     PRICE_KEY = re.compile(r'price|cost|budget|prix|preis|precio|prezzo', re.I)
     PRICE_VAL = re.compile(r'\b(?:prices?|priced|pricing|per\s+bottle)\b|[€£]\s*\d|\d\s*[€£]|\$\s*\d|\b(?:EUR|USD|GBP)\s*\d|\d\s*(?:EUR|USD|GBP)\b', re.I)

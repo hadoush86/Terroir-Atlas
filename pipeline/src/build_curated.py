@@ -2609,6 +2609,63 @@ C['cl-valle-del-elqui'] = {
     'producers': PROD11('Elqui'),
 }
 
+SAG16 = S5('https://www.sag.gob.cl/sites/default/files/decreto_ndeg_464.pdf', 'Decreto N° 464 (in Spanish)', 'Servicio Agrícola y Ganadero (SAG), Chile')
+ITC16 = S5('https://www.cellartours.com/chile/wine-regions/itata', 'Itata: wine region guide', 'Cellar Tours', 'secondary')
+TIR16 = S5('https://cdn.shopify.com/s/files/1/0021/0400/0577/files/LA_TIRANA_-_FT_RV_PN_2021_B.pdf', 'La Tirana Pinot Noir 2021, Itata, data sheet', 'La Tirana (producer)', 'secondary')
+UND16 = S5('https://undurraga.cl/wp-content/uploads/2024/11/FT-ESPUMANTE-DULCE-ESP.pdf', 'Sweet sparkling Cinsault, Itata, data sheet (in Spanish)', 'Undurraga (producer)', 'secondary')
+BBC16 = S5('https://www.cellartours.com/chile/wine-regions/bio-bio', 'Bío Bío: wine region guide', 'Cellar Tours', 'secondary')
+ADB16 = S5('https://www.emiliana.cl/cms/wp-content/uploads/2025/06/ADOBE-PN-2023-ENG-4.pdf', 'Adobe Pinot Noir 2023, data sheet', 'Emiliana (producer)', 'secondary')
+CSR16 = S5('https://www.decanter.com/wine-reviews/chile/bio-bio-valley/cono-sur-reserva-especial-bio-bio-valley-chile-2022-70593', 'Cono Sur Reserva Especial Riesling, Bío Bío 2022', 'Decanter', 'secondary')
+COR16 = S5('https://fells.co.uk/wp-content/uploads/Torres-Chile-Cordillera-Chardonnay-2019.pdf', 'Cordillera Chardonnay 2019, Limarí, data sheet', 'Miguel Torres Chile (producer)', 'secondary')
+MAY16 = S5('https://www.emiliana.cl/cms/wp-content/uploads/2025/12/MAYCAS-CH-2023-ESP-VALLE-DEL-LIMARI-2.pdf', 'Maycas del Limarí Chardonnay 2023, data sheet (in Spanish)', 'Emiliana (producer)', 'secondary')
+CTC16 = S5('https://www.winesofchile.org/winegrowing-regions/', 'Winegrowing Regions', 'Wines of Chile')
+C['cl-valle-del-itata'] = {
+    'checked': '2026-12-22',
+    'wine': 'Itata Cinsault, País and Muscat', 'colour': 'Red and white', 'grape': 'País, Muscat of Alexandria, Cinsault',
+    'say': [{'text': 'Itata', 'ipa': '/iˈtata/', 'easy': 'ee-TAH-tah', 'src': [WIKT5('Itata')]}],
+    'taste': {'text': 'Cinsault: light and fruity, a little like Beaujolais. País: soft, with fresh red fruit such as raspberry. Pinot Noir: cherry, blueberry and a touch of pepper.', 'src': [ITC16, TIR16]},
+    'style': {'text': 'Light, fresh reds from old vines, and scented white Muscat. There is also some sweet sparkling Cinsault.', 'src': [ITC16, UND16]},
+    'grapes': {'text': 'País (3,877 hectares) and Muscat of Alexandria (3,675) lead by far. Cinsault has 831. Tintorera, a dark red grape, grows here too.', 'src': [WOC10]},
+    'levels': {'text': 'One official wine area (D.O.) with four smaller zones: Chillán, Quillón, Portezuelo and Coelemu. The name says where the grapes grew, not how good the wine is.', 'src': [SAG16]},
+    'area': {'text': 'Green hills in the south of Chile, near the ocean. It is one of the oldest wine areas of the country, and many vines are very old.', 'src': [WOC10, ITC16]},
+    'temp': {'text': 'Sweet sparkling Cinsault: 7–9 °C.', 'src': [UND16]}, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Itata'), 'age': NO_AGE9('Itata'),
+    'food': {'text': 'Pinot Noir: cheese, red or white meat, and pasta with sauce.', 'src': [TIR16]},
+    'foods': ['cheese', 'meat', 'poultry', 'pasta'],
+    'try': [{'id': 'cl-valle-del-biobio', 'why': 'The neighbour to the south, even cooler'}, {'id': 'fr-beaujolais', 'why': 'Light, fruity reds in a similar style'}],
+    'producers': PROD11('Itata'),
+}
+C['cl-valle-del-biobio'] = {
+    'checked': '2026-12-22',
+    'wine': 'Bío Bío Pinot Noir and Riesling', 'colour': 'Red and white', 'grape': 'Pinot Noir, Chardonnay, País',
+    'say': [{'text': 'Biobío', 'na': 'The checked pages show no pronunciation for this name.', 'src': [WIKT5('Biob%C3%ADo')]}],
+    'taste': {'text': 'Pinot Noir: strawberry and spice, fresh and juicy. Riesling: peach and citrus, with a light smoky touch.', 'src': [ADB16, CSR16]},
+    'style': {'text': 'Cool-climate wines: light, fresh reds and scented whites with bright acidity.', 'src': [BBC16, WOC10]},
+    'grapes': {'text': 'Pinot Noir (615 hectares) and Chardonnay (417) lead, then País (315). These figures include the small Malleco Valley. Riesling and Sauvignon Blanc also do well.', 'src': [WOC10]},
+    'levels': {'text': 'One official wine area (D.O.) with two smaller zones: Yumbel and Mulchén. The name says where the grapes grew, not how good the wine is.', 'src': [SAG16]},
+    'area': {'text': 'A cool, windy and rainy valley in the south of Chile, on the river Biobío.', 'src': [WOC10, BBC16]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Bío Bío'), 'age': NO_AGE9('Bío Bío'),
+    'food': {'text': 'Pinot Noir: oily fish such as tuna, or white meat. Riesling: food with a bit of spice.', 'src': [ADB16, CSR16]},
+    'foods': ['seafood', 'poultry'],
+    'try': [{'id': 'cl-valle-del-itata', 'why': 'The neighbour to the north, with very old vines'}, {'id': 'cl-valle-de-casablanca', 'why': 'Also cool, but close to Santiago and much drier'}],
+    'producers': PROD11('Bío Bío'),
+}
+C['cl-valle-del-limari'] = {
+    'checked': '2026-12-22',
+    'wine': 'Limarí Chardonnay', 'colour': 'White, red and sparkling', 'grape': 'Chardonnay, Syrah, Pinot Noir',
+    'say': [{'text': 'Limarí', 'ipa': '/limaˈɾi/', 'easy': 'lee-mah-REE', 'src': [WIKT5('Limar%C3%AD')]}],
+    'taste': {'text': 'Chardonnay: peach and lychee, juicy and fresh, with a slightly salty touch from the chalky soil.', 'src': [COR16]},
+    'style': {'text': 'Fresh Chardonnay with a chalky side. There is good Syrah too, and sparkling wine made like Champagne, with bubbles born in the bottle.', 'src': [WOC10]},
+    'grapes': {'text': 'Chardonnay leads with 780 hectares, then Syrah with 332. Sauvignon Blanc and Pinot Noir grow near the coast.', 'src': [WOC10]},
+    'levels': {'text': 'One official wine area (D.O.) with four smaller zones: Ovalle, Monte Patria, Punitaqui and Río Hurtado. The name says where the grapes grew, not how good the wine is.', 'src': [SAG16]},
+    'area': {'text': 'A dry valley in the north of Chile. Sea fog cools it every morning. It has chalky soils, which are rare in Chile.', 'src': [WOC10]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Limarí'),
+    'age': {'text': 'Two tasted Chardonnays: one keeps 5 to 6 years, the other up to 10, say their producers.', 'src': [COR16, MAY16]},
+    'food': {'text': 'Chardonnay: goat cheese, oysters, smoked salmon, trout, white meat, or a creamy vegetable soup.', 'src': [MAY16, COR16]},
+    'foods': ['cheese', 'seafood', 'poultry', 'veg'],
+    'try': [{'id': 'fr-chablis', 'why': 'Fresh Chardonnay from chalky soil in France'}, {'id': 'cl-valle-del-elqui', 'why': 'The next valley to the north, known for Syrah'}],
+    'producers': PROD11('Limarí'),
+}
+
 FOOD_TAGS = {'meat': 'Red meat and grills', 'poultry': 'Poultry and veal', 'pork': 'Pork and charcuterie', 'seafood': 'Fish and seafood',
              'pasta': 'Pasta and pizza', 'veg': 'Salads and vegetables', 'cheese': 'Cheese'}
 

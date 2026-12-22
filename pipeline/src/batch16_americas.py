@@ -28,6 +28,11 @@ BRD = S('https://www.decanter.com/wine-travel/south-america/brazil-wineries-serr
 ELW = S('https://en.wikipedia.org/wiki/Elqui_Valley_(wine_region)', 'Elqui Valley (wine region)', 'Wikipedia', 'secondary')
 ELC = S('https://www.cellartours.com/chile/wine-regions/elqui', 'Elqui: wine region guide', 'Cellar Tours', 'secondary')
 ELM = S('https://www.meteored.cl/noticias/ocio/vinos-de-altura-en-chile-conoce-tres-vinas-emplazadas-a-mas-de-900-metros-de-altitud.html', 'High-altitude wines of Chile (in Spanish)', 'Meteored Chile', 'secondary')
+ITC = S('https://www.cellartours.com/chile/wine-regions/itata', 'Itata: wine region guide', 'Cellar Tours', 'secondary')
+BBC = S('https://www.cellartours.com/chile/wine-regions/bio-bio', 'Bío Bío: wine region guide', 'Cellar Tours', 'secondary')
+LMW = S('https://en.wikipedia.org/wiki/Limar%C3%AD_Valley', 'Limarí Province: the wine valley', 'Wikipedia', 'secondary')
+LMM = S('https://www.emiliana.cl/cms/wp-content/uploads/2025/12/MAYCAS-CH-2023-ESP-VALLE-DEL-LIMARI-2.pdf', 'Maycas del Limarí Chardonnay 2023, data sheet (in Spanish)', 'Emiliana (producer)', 'secondary')
+ADB = S('https://www.emiliana.cl/cms/wp-content/uploads/2025/06/ADOBE-PN-2023-ENG-4.pdf', 'Adobe Pinot Noir 2023, data sheet', 'Emiliana (producer)', 'secondary')
 
 # Serra Gaúcha is the well-known wine region; Brazil protects smaller areas inside it, not the name itself
 b13.LIKE['BR'] = ('br-pinto-bandeira', 'Brazil')
@@ -39,7 +44,7 @@ NEW = {
 }
 
 NEW_GRAPES = {
-    'moscatel-rosado': {'prime': 'MOSCATEL ROSADO', 'name': 'Moscatel Rosado', 'vivc': 8040, 'colour': 'rose', 'country': 'ARGENTINA', 'species': 'VITIS VINIFERA LINNÉ SUBSP. SATIVA (DE CANDOLLE) HEGI', 'cls': 'vinifera',
+    'moscatel-rosado': {'prime': 'MOSCATEL ROSADO', 'name': 'Moscatel Rosado', 'vivc': 8040, 'colour': 'rose', 'country': '', 'species': 'VITIS VINIFERA LINNÉ SUBSP. SATIVA (DE CANDOLLE) HEGI', 'cls': 'vinifera',
                         'syn': ['MOSCATEL ROSADA', 'MOSCATEL ROSADA DE TALCA', 'MUSCAT ROSE PASTILLA'], 'parents': ['MUSCAT OF ALEXANDRIA'], 'confirmed': True},
 }
 
@@ -78,6 +83,25 @@ R = {
         'land': ('Summary, in our own words, of texts by Wines of Chile, Cellar Tours and Wikipedia.\n\nThe narrow valley lies about 400 km north of Santiago, at the southern edge of the Atacama Desert. It runs from the Pacific Ocean up into the Andes. The skies are so clear that some of the most important observatories in the world stand here.\n\nLess than 100 mm of rain falls in a year, so the vines drink melted snow from the mountains. Days are sunny, nights are cool, and strong winds blow from the sea and the mountains. Vines grow up to about 2,000 m, and one estate goes even a little higher. Clay, silt and chalk are found in the soils, with thin granite further inland.', [WOC, ELC, ELW, ELM]),
         'rules': CL_RULES('Valle del Elqui'), 'law': [CLLAW], 'search': ['elqui', 'elqui valley'],
     },
+    # ---- chunk 3 ----
+    'cl-valle-del-itata': {
+        'history': ('Spanish settlers planted vines here in the 16th century, near the port of Concepción. That makes Itata one of the oldest wine areas of Chile. The grapes were País and Muscat. After the great earthquake of 1939, farmers also planted Cinsault. For many years most of the wine was simple and sold in bulk. Now winemakers have found the old vines again and bottle them with care.',
+                    [(1939, 'Cinsault comes after the earthquake of Chillán'), (1994, 'Chile puts Valle del Itata on its wine map (Decreto 464)')], [ITC, BBC, WOC, CTR, CLBCN]),
+        'land': ('Summary, in our own words, of texts by Wines of Chile and Cellar Tours.\n\nItata lies about 400 km south of Santiago, in green, rolling hills between the Pacific Ocean and the Andes. In the language of the Mapuche people, the name means “abundant pastures”.\n\nThe climate is Mediterranean but humid, and cooler than in most other Chilean valleys. Air from the ocean softens the summer. There is enough rain to grow vines without watering them. Many soils are sandy and come from granite; there is also clay and loam.', [WOC, ITC]),
+        'rules': CL_RULES('Valle del Itata'), 'law': [CLLAW], 'search': ['itata', 'itata valley'],
+    },
+    'cl-valle-del-biobio': {
+        'history': ('The Spanish brought País and Muscat to the south of Chile in the 16th century. For a long time small farmers grew grapes here for bulk wine. The south was thought too cold and too wet for fine wine. Around the year 2000, larger wineries began to plant Pinot Noir, Chardonnay and Sauvignon Blanc, and the valley became known for fresh wines. Some very old vines are still alive.',
+                    [(1994, 'Chile puts Valle del Biobío on its wine map (Decreto 464)'), (2000, 'Larger wineries start to invest around this time')], [BBC, WOC, CLBCN]),
+        'land': ('Summary, in our own words, of texts by Wines of Chile and Cellar Tours.\n\nThe valley lies in the south of Chile, more than 420 km from Santiago, between the coastal hills and the Andes. It takes its name from the river Biobío.\n\nIt is cool and windy, even in summer. Up to 1,100 mm of rain falls in a year, and frost is a danger. The soils are mostly sandy and stony, with material left by the river, and there are volcanic soils too.', [WOC, BBC]),
+        'rules': CL_RULES('Valle del Biobío'), 'law': [CLLAW], 'search': ['bio bio', 'bío bío', 'biobio', 'bio bio valley', 'bio-bio'],
+    },
+    'cl-valle-del-limari': {
+        'history': ('The first vines came in the middle of the 16th century. Later the valley was best known for pisco, goat cheese and old rock drawings. In the 1990s, growers planted Chardonnay and Sauvignon Blanc, and within about 15 years Limarí became one of the best-known places for fresh Chilean Chardonnay.',
+                    [(1994, 'Chile puts Valle del Limarí on its wine map (Decreto 464)')], [LMW, WOC, CLBCN]),
+        'land': ('Summary, in our own words, of texts by Wines of Chile, a producer and Wikipedia.\n\nThe valley lies in the dry north of Chile, near the town of Ovalle. Only about 95 mm of rain falls in a year, so the vines need drip watering.\n\nEvery morning a sea fog called camanchaca comes in from the Pacific Ocean. It burns off later, and a sea breeze cools the afternoon. Limarí is one of the few places in Chile with chalky soils. High up near Río Hurtado, Malbec grows between 1,600 and 1,800 m.', [WOC, LMW, LMM]),
+        'rules': CL_RULES('Valle del Limarí'), 'law': [CLLAW], 'search': ['limari', 'limarí', 'limari valley'],
+    },
 }
 # the new area, in the form batch 13 uses for areas without a register entry
 SG = {
@@ -89,16 +113,23 @@ SG = {
     'search': ['Serra Gaucha', 'Bento Gonçalves', 'Bento Goncalves', 'Garibaldi', 'Caxias do Sul'],
 }
 KNOWN_AS = {'criolla-grande-sanjuanina': ['Criolla Grande Sanjuanina', 'Criolla Sanjuanina'], 'pedro-gimenez': ['Pedro Jiménez'], 'moscatel-rosado': ['Moscatel Rosada', 'Moscatel Rosada de Talca'],
-            'isabella': ['Isabel', 'Uva Fragola'], 'niagara': ['Niágara Branca'], 'ancellotta': ['Lancellotta']}
+            'isabella': ['Isabel', 'Uva Fragola'], 'niagara': ['Niágara Branca'], 'ancellotta': ['Lancellotta'],
+            'alicante-henri-bouschet': ['Tintorera', 'Garnacha Tintorera']}
 
 if __name__ == '__main__':
     for gid, x in NEW_GRAPES.items():
         b14.new_grape(gid, x)
+    # the vine catalogue names no country for Moscatel Rosado
+    s = b14.load('data/web/search.json')
+    for e in s:
+        if e['id'] in NEW_GRAPES:
+            e['s'] = e['s'].removesuffix(' · ')
+    b14.save('data/web/search.json', s)
     for rid, x in R.items():
         b10.apply(rid, x)
     for rid, x in NEW.items():
         b13.new_area(rid, x)
     b13.area('br-serra-gaucha', SG)
-    b13.A, b13.KNOWN_AS = {**R, 'br-serra-gaucha': SG}, KNOWN_AS
+    b13.A, b13.KNOWN_AS = {**R, 'br-serra-gaucha': SG, 'es-rioja': {'search': ['La Rioja']}}, KNOWN_AS
     b13.names()
     print(len(R) + len(NEW), 'regions')

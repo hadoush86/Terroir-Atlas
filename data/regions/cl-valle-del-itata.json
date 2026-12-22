@@ -38,7 +38,8 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "all content groups"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -77,5 +78,110 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Spanish settlers planted vines here in the 16th century, near the port of Concepción. That makes Itata one of the oldest wine areas of Chile. The grapes were País and Muscat. After the great earthquake of 1939, farmers also planted Cinsault. For many years most of the wine was simple and sold in bulk. Now winemakers have found the old vines again and bottle them with care.",
+  "key_dates": [
+   {
+    "year": 1939,
+    "event": "Cinsault comes after the earthquake of Chillán"
+   },
+   {
+    "year": 1994,
+    "event": "Chile puts Valle del Itata on its wine map (Decreto 464)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.cellartours.com/chile/wine-regions/itata",
+    "title": "Itata: wine region guide",
+    "publisher": "Cellar Tours",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://www.cellartours.com/chile/wine-regions/bio-bio",
+    "title": "Bío Bío: wine region guide",
+    "publisher": "Cellar Tours",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://www.winesofchile.org/winegrowing-regions/",
+    "title": "Winegrowing Regions",
+    "publisher": "Wines of Chile",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://chile.travel/en/blog/wine-tourism-in-chile-5-unmissable-valleys-to-discover-national-wine/",
+    "title": "Wine tourism in Chile: 5 valleys",
+    "publisher": "Chile Travel (Sernatur, national tourism service)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=13601",
+    "title": "Decreto 464 de 1994, consolidated text (in Spanish)",
+    "publisher": "Biblioteca del Congreso Nacional de Chile (LeyChile)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "Summary, in our own words, of texts by Wines of Chile and Cellar Tours.\n\nItata lies about 400 km south of Santiago, in green, rolling hills between the Pacific Ocean and the Andes. In the language of the Mapuche people, the name means “abundant pastures”.\n\nThe climate is Mediterranean but humid, and cooler than in most other Chilean valleys. Air from the ocean softens the summer. There is enough rain to grow vines without watering them. Many soils are sandy and come from granite; there is also clay and loam.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.winesofchile.org/winegrowing-regions/",
+     "title": "Winegrowing Regions",
+     "publisher": "Wines of Chile",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.cellartours.com/chile/wine-regions/itata",
+     "title": "Itata: wine region guide",
+     "publisher": "Cellar Tours",
+     "accessed": "2026-12-22",
+     "tier": "secondary"
+    }
+   ]
+  }
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“Valle del Itata” on the label",
+     "rule": "At least 75% of the wine must come from grapes grown in the area (Decreto 464, Article 3)."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 75% of the wine must be that grape, and it must be on the decree’s list for wines with a denomination of origin."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "At least 75% of the wine must be from that harvest (Article 5)."
+    },
+    {
+     "term": "“Embotellado en Origen” (bottled at origin)",
+     "rule": "The winery must own or hold the vineyards and the bottling plant, both inside the area, and make, bottle and store the wine itself in one continuous process (Article 6)."
+    }
+   ],
+   "note": "The law sets no yield or ageing time for this area alone."
+  },
+  "sources": [
+   {
+    "url": "https://www.sag.gob.cl/sites/default/files/decreto_ndeg_464.pdf",
+    "title": "Decreto N° 464: zonificación vitícola y denominación de origen (in Spanish)",
+    "publisher": "Servicio Agrícola y Ganadero (SAG), Chile",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }
