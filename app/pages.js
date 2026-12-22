@@ -103,6 +103,10 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['22 December 2026', '10.95', ['Batch 15 (France and Italy): complete pages for Anjou, Chinon, Cahors, Madiran, Languedoc, Côtes de Provence, Umbria, Abruzzo and Puglia.',
+    'Grape guides for Grolleau, Tannat, Carignan, Clairette, Pecorino, Montepulciano, Negroamaro, Susumaniello and Nero di Troia.',
+    'You can search for Provence, Apulia, Clairette, Cariñena or Nero di Troia and find the right page.',
+    'Corrected: Abruzzo now follows the rules of 2024. The irrigation rule is back on six pages that had lost it.']],
   ['22 December 2026', '10.94', ['Batch 14 (Asia): complete pages for Yamanashi, Nagano, Hokkaido, Ningxia, Shacheng (Hebei) and Huanren Icewine, and new pages for Xinjiang, Nashik and Karnataka. India is now the 47th country.',
     'Grape guides for Koshu, Muscat Bailey A, Kerner, Marselan, Petit Manseng, Longyan, Delaware, Beichun and Welschriesling. Longyan and Beichun are new to the atlas.',
     'Japanese and Chinese areas show a plain English name first, with the original name beside it. You can search for Ningxia, Hebei or Shandong.',

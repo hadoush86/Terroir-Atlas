@@ -8,6 +8,16 @@ longer works). Extra terrain tiles are served from the second site https://hadou
 sessions and are kept as they were written, so where they disagree, the newer section wins.
 
 
+## Batch 15: France and Italy (22 Dec, ta-v10-95)
+
+- `pipeline/src/batch15_france_italy.py` holds the facts; the original passages for the French areas are in `batch15_originals.json`. Run it after `batch14_asia.py`.
+- `roles` replaces the grape roles of a French area by a clean reading of the rule book; `list` replaces the list of wine types.
+- Substitutions, as the owner named them: Cabernet Franc, Malbec, Mourvèdre and Vermentino were done already, so Grolleau, Tannat, Carignan and Clairette took their place.
+  Primitivo (with its Zinfandel note) was done in batch 9: Nero di Troia took its place.
+- `batch8_portugal_greece.py` apply() no longer drops the irrigation and base-yield lines. Restored on Conca de Barberà, Montsant, Rueda, Cerasuolo di Vittoria, Cotnari and Dealu Mare.
+- Umbria and Puglia (IGT) rest on the EU single documents: the Italian rule books could not be opened. The year 1995 comes from Italian Wine Central.
+- Gaps shown as “Not available”: glass and decanting for most areas, keeping time for the three Italian ones, serving for red Abruzzo, producers, and the sound of Grolleau, Negroamaro, Susumaniello and Nero di Troia.
+
 ## Batch 14: Asia (22 Dec, ta-v10-94)
 
 - `pipeline/src/batch14_asia.py` holds the facts and three new helpers: `latin` (plain names first), `new_grape` (a page for a grape from the vine catalogue) and `link_grapes`.
