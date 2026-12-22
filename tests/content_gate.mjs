@@ -415,6 +415,14 @@ const EXPECTED_SEARCH = [
   ['Blaufränkisch', 'grape', 'blaufraenkisch'],
   ['Blaufrankisch', 'grape', 'blaufraenkisch'],
   ['Trollinger', 'grape', 'schiava-grossa'],
+  ['Douro', 'region', 'pt-douro'],
+  ['Dão', 'region', 'pt-dao'],
+  ['Dao', 'region', 'pt-dao'],
+  ['Vinho Verde', 'region', 'pt-vinho-verde'],
+  ['Touriga Nacional', 'grape', 'touriga-nacional'],
+  ['Tinta Roriz', 'grape', 'tempranillo-tinto'],
+  ['Aragonez', 'grape', 'tempranillo-tinto'],
+  ['Loureiro', 'grape', 'loureiro-blanco'],
 ];
 for (const [q, k, id] of EXPECTED_SEARCH) {
   const top = Search.query(q, 5)[0];
@@ -763,8 +771,49 @@ for (const gid of b7Grapes) {
   }
 }
 
+// 17. Batch 8 (Portugal and Greece): clean English official texts, complete pages, honest gaps, at most 3 grapes for Beginner
+// words the offline translator left behind in the Portuguese and Greek texts
+const PG_GARBLE_RE = /\b(\w+)(?: \1){3}|\bmesological\b|\bburping\b|Mass wine|rugged continental winds|indication of a caste|Great Choice|\bplanura\b|\(sockets built|perfect maintenance of grapes|Nexo causal|\bSertial\b|Half-dried\/Green|Flat acidity|Vulnerable acidity|Sweet Lust|gives it a frame|characteristic metallicity|before the melted|Semi-glucose|\bN\. EMEA\b|\bP\.O\.P\b|\bW\.O\.P\b|biocompose|\bdry-black\b|after the percussion|load per drum|cargo of the shrubs|maleic acid/;
+for (const bad of ['red red red red red red', 'soil stains after the burping of the land', 'The characteristic planura of Alentejo', 'Flat acidity expression in acetic acid', 'the name ‘dry-black’ is consistent', 'PDO wines P.O.P. N. EMEA']) if (!PG_GARBLE_RE.test(bad)) hits.push(`Portuguese/Greek garble self-test FAILED to catch "${bad}"`);
+for (const ok of ['Red, white and rosé', 'the plains of the Alentejo', 'volatile acidity', 'malic acid', 'a Mass was said here']) if (PG_GARBLE_RE.test(ok)) hits.push(`Portuguese/Greek garble self-test: false alarm on "${ok}"`);
+const b8Regions = ['pt-douro', 'pt-dao', 'pt-vinho-verde'];
+const b8Grapes = ['touriga-nacional', 'tempranillo-tinto', 'loureiro-blanco'];
+for (const rid of b8Regions) {
+  const rec = JSON.parse(fs.readFileSync(path.join(ROOT, `data/regions/${rid}.json`), 'utf8'));
+  const cur = JSON.parse(fs.readFileSync(path.join(ROOT, `data/curated/${rid}.json`), 'utf8'));
+  for (const [k, t] of Object.entries(rec.official_texts || {})) {
+    if (t.translated_by !== 'editorial') hits.push(`b8:${rid}: official_texts.${k} is still raw machine translation`);
+    const m = t.text.match(PG_GARBLE_RE) || checkGarble(t.text);
+    if (m) hits.push(`b8:${rid}: garbled text in official_texts.${k}: "${m[0]}"`);
+  }
+  const yr = rec.classification?.year_created;
+  if (!(yr?.value ?? yr?.note) || !yr?.sources?.length || !rec.history?.sources?.length) hits.push(`b8:${rid}: sourced founding year (or a note why there is none) or history missing`);
+  const noTexts = JSON.stringify({ ...rec, official_texts: null }).match(PG_GARBLE_RE);
+  if (noTexts) hits.push(`b8:${rid}: Portuguese/Greek import residue in the record: "${noTexts[0]}"`);
+  if (cur.grape.split(',').length > 3) hits.push(`b8:${rid}: more than 3 main grapes for Beginner`);
+  if (cur.checked !== '2026-12-22') hits.push(`b8:${rid}: curated page not re-checked`);
+  const html = await Panel.regionSheet(rid, null);
+  const beg = stripClass(html, 'expert-only'), exp = stripClass(html, 'beginner-only');
+  for (const h of [...FOUR, 'Pronunciation']) for (const [m, v] of [['beginner', beg], ['expert', exp]]) if (!v.includes(`<h2>${h}</h2>`)) hits.push(`b8:${rid} (${m}): missing <h2>${h}</h2>`);
+  if (/Minimum density|Maximum yield|Permitted grapes|Oechsle|°\s?Oe\b|KMW|hl\/ha/i.test(beg)) hits.push(`b8:${rid} (beginner): legal detail leaked into Beginner`);
+  if (/data-open-study/i.test(beg)) hits.push(`b8:${rid} (beginner): 3D study leaked into Beginner`);
+  if (/“\s*”/.test(html)) hits.push(`b8:${rid}: empty pronunciation quotes`);
+}
+for (const gid of b8Grapes) {
+  const html = await Panel.grapeSheet(gid);
+  const beg = stripClass(html, 'expert-only'), exp = stripClass(html, 'beginner-only');
+  for (const h of [...FOUR, 'Pronunciation']) for (const [m, v] of [['beginner', beg], ['expert', exp]]) if (!v.includes(`<h2>${h}</h2>`)) hits.push(`b8:${gid} (${m}): missing <h2>${h}</h2>`);
+  if (!/<dt>Parents \(DNA\)<\/dt><dd[^>]*>[^<]{4,}/i.test(exp)) hits.push(`b8:${gid} (expert): missing Parents (DNA) row`);
+  if (/“\s*”/.test(html)) hits.push(`b8:${gid}: empty pronunciation quotes`);
+}
+// Tinta Roriz and Aragonez are Tempranillo under its Portuguese names: the page must say so to Beginner and Expert
+{
+  const html = await Panel.grapeSheet('tempranillo-tinto');
+  for (const n of ['Tinta Roriz', 'Aragonez']) for (const c of ['expert-only', 'beginner-only']) if (!stripClass(html, c).includes(n)) hits.push(`b8:tempranillo-tinto: the Portuguese name ${n} is missing (without ${c})`);
+}
+
 if (hits.length) {
   console.error(`Content gate: ${hits.length} item(s) must not be published:\n` + hits.slice(0, 60).join('\n'));
   process.exit(1);
 }
-console.log(`Content gate: passed (${nData} data files, ${nCode} app files, ${countriesList.length} countries, ${sampleRegions.length} regions/subregions, ${sampleGrapes.length} grapes, ${EXPECTED_SEARCH.length} search checks, garble gate + self-test, Batch 4, 5, 6 and 7 checks, price self-test, and all grapes origin-centered).`);
+console.log(`Content gate: passed (${nData} data files, ${nCode} app files, ${countriesList.length} countries, ${sampleRegions.length} regions/subregions, ${sampleGrapes.length} grapes, ${EXPECTED_SEARCH.length} search checks, garble gate + self-test, Batch 4, 5, 6, 7 and 8 checks, price self-test, and all grapes origin-centered).`);

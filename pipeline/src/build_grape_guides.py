@@ -828,6 +828,59 @@ G.update({
 })
 
 
+# ---- Batch 8: Portugal and Greece (22 Dec 2026) ----
+WOPG8 = lambda slug, name: S5(f'https://www.winesofportugal.com/en/portuguese-wines/grape-varieties-wine/{slug}/', name, 'Wines of Portugal (ViniPortugal)')
+WOPS8 = S5('https://www.winesofportugal.com/en/portuguese-wines/wine-styles/', 'Wine styles', 'Wines of Portugal (ViniPortugal)')
+IVVC8 = S5('https://www.ivv.gov.pt/wp-content/uploads/2026/03/Castas_continente_2025.xlsx', 'Vineyard area by grape, mainland Portugal, 2025', 'Instituto da Vinha e do Vinho (IVV)')
+IVVR8 = S5('https://www.ivv.gov.pt/wp-content/uploads/2026/03/Castas_Regiao_2025.xlsx', 'Vineyard area by grape and wine region, 2025', 'Instituto da Vinha e do Vinho (IVV)')
+DAOC8 = S5('https://www.cvrdao.pt/pt/castas/', 'Castas', 'Comissão Vitivinícola Regional do Dão')
+VVG8 = S5('https://www.vinhoverde.pt/en/vineyard/vineyard-establishment/grape-varieties/', 'Grape varieties', 'Comissão de Viticultura da Região dos Vinhos Verdes (CVRVV)')
+VVL8 = S5('https://www.vinhoverde.pt/en/region/designation-of-origin-vinho-verde/', 'Designation of Origin Vinho Verde', 'Comissão de Viticultura da Região dos Vinhos Verdes (CVRVV)')
+DZW8 = S5('https://www.ivdp.pt/en/wines/douro-wines/wines/', 'The wines of the Douro', 'Instituto dos Vinhos do Douro e do Porto (IVDP)')
+G['tempranillo-tinto'].update({
+    'also_called': 'Tinta Roriz (Douro and Dão) and Aragonez (rest of Portugal)',
+    'grown_in': 'Spain (above all Rioja and Ribera del Duero) and Portugal',
+    'serving': {'text': 'Portuguese wines: young Douro reds at 13–15 °C, aged ones at 16–18 °C (IVDP guide for Douro reds).', 'src': [DZW8]},
+    'about': {'text': 'Thick-skinned black grape with a short growing cycle, sensitive to pests and diseases and low in drought resistance; versatile across rosés, young carbonic reds and long-ageing reds. Tinta Roriz and Aragonez are the same grape under its Portuguese names. It is mainland Portugal’s most planted grape, with 16,706 ha in 2025, and is usually blended there with Touriga Nacional, Touriga Franca or Trincadeira.', 'src': [RJ_TEMP, WOPG8('aragonez-tinta-roriz', 'Aragonez / Tinta Roriz'), IVVC8]},
+    'food': {'text': 'Younger oak-aged styles (such as Rioja Crianza) with pasta, grilled meats, soft cheeses and barbecues; older, more structured styles (such as Reserva) with more elaborate dishes and red meat. Portuguese wines: cod, oily fish or a red-meat stew.', 'src': [RJ_CR, WOPG8('aragonez-tinta-roriz', 'Aragonez / Tinta Roriz')]},
+    'try': [
+        {'id': 'es-rioja', 'why': 'Its historic home', 'src': [RJ_TEMP]},
+        {'id': 'pt-douro', 'why': 'As Tinta Roriz, the valley’s second most planted grape', 'src': [IVVR8]},
+        {'id': 'pt-alentejo', 'why': 'As Aragonez, in rich, round reds', 'src': [IVVR8, WOPS8]},
+    ],
+})
+G.update({
+    'touriga-nacional': {
+        'grown_in': 'Portugal: above all the Douro and the Dão',
+        'say': {'text': 'Touriga Nacional', 'ipa': '/to(w)ˈɾi.ɡɐ nɐ.sjuˈnal/', 'easy': 'toh-REE-guh nah-syoo-NAHL', 'src': [WIKT5('touriga'), WIKT5('nacional')]},
+        'taste': {'text': 'Deep, dark colour. Blackcurrant, raspberry and blackberry with flowers, wild herbs and liquorice, and firm tannin.', 'src': [WOPG8('touriga-nacional', 'Touriga Nacional'), DAOC8]},
+        'serving': {'text': 'Young Douro reds at 13–15 °C, aged ones at 16–18 °C (IVDP guide for Douro reds).', 'src': [DZW8]},
+        'history': {'text': 'Both the Dão and the Douro claim to be its birthplace. In the Dão it was the main grape before the phylloxera pest struck in the 19th century.', 'src': [WOPG8('touriga-nacional', 'Touriga Nacional'), DAOC8]},
+        'about': {'text': 'Many call it Portugal’s finest red grape. Yields are low, and thick skins give much colour and tannin. It covered 11,528 ha of mainland Portugal in 2025, about 5,180 of them in the Douro and 1,870 in the Dão.', 'src': [WOPG8('touriga-nacional', 'Touriga Nacional'), IVVC8, IVVR8]},
+        'food': {'text': 'Red meat, above all beef, barbecue, charcuterie, hard cheese and rich pasta dishes.', 'src': [WOPG8('touriga-nacional', 'Touriga Nacional'), WOPS8]},
+        'try': [
+            {'id': 'pt-dao', 'why': 'Elegant and perfumed, from granite hills', 'src': [WOPS8]},
+            {'id': 'pt-douro', 'why': 'Big blends from schist terraces', 'src': [WOPS8]},
+            {'id': 'pt-alentejo', 'why': 'Riper and rounder, in the hot south', 'src': [WOPS8, IVVR8]},
+        ],
+    },
+    'loureiro-blanco': {
+        'also_called': 'Loureiro in Portugal, Loureira in Galicia (Spain)',
+        'grown_in': 'Portugal: the Vinho Verde region; Spain: Galicia',
+        'say': {'text': 'Loureiro', 'ipa': '/lo(w)ˈɾɐj.ɾu/', 'easy': 'loh-RAY-roo', 'src': [WIKT5('loureiro')]},
+        'taste': {'text': 'Very fragrant: laurel flower, orange and lime blossom, with lemon, apple and peach. Fresh, with gentle acidity.', 'src': [WOPG8('loureiro', 'Loureiro'), VVG8]},
+        'serving': {'na': 'no checked source gives a serving temperature for Loureiro.', 'src': [WOPG8('loureiro', 'Loureiro'), VVG8]},
+        'history': {'text': 'The name means laurel, or bay tree. Wines of Portugal places its home in the valley of the river Lima in northern Portugal; the grape catalogue VIVC lists Spain as its origin.', 'src': [WOPG8('loureiro', 'Loureiro'), VIVC5(6912, 'LOUREIRO BLANCO')]},
+        'about': {'text': 'The most planted grape of the Vinho Verde region: 24% of the vineyards, about 5,660 ha in 2025. It does best near the coast, crops well and is made alone or in blends.', 'src': [IVVR8, VVG8]},
+        'food': {'text': 'As a light Vinho Verde: seafood, fish, salads and Thai dishes.', 'src': [WOPS8]},
+        'try': [
+            {'id': 'pt-vinho-verde', 'why': 'Its home; look for Lima on the label', 'src': [VVL8]},
+            {'id': 'pt-minho', 'why': 'The regional wine of the same corner of Portugal', 'src': [VVG8]},
+            {'id': 'es-rias-baixas', 'why': 'As Loureira, in Galician white blends', 'src': [S5('https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/', 'eAmbrosia register entry for Rías Baixas', 'European Commission, DG AGRI (eAmbrosia)')]},
+        ],
+    },
+})
+
 if __name__ == '__main__':
     PRICE_KEY = re.compile(r'price|cost|budget|prix|preis|precio|prezzo', re.I)
     PRICE_VAL = re.compile(r'\b(?:prices?|priced|pricing|per\s+bottle)\b|[€£]\s*\d|\d\s*[€£]|\$\s*\d|\b(?:EUR|USD|GBP)\s*\d|\d\s*(?:EUR|USD|GBP)\b', re.I)

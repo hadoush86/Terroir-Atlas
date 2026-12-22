@@ -1211,6 +1211,67 @@ C['at-burgenland'] = {
     'producers': AT_TIERS('Burgenland'),
 }
 
+# ---- Batch 8: Portugal and Greece (22 Dec 2026). IVV rule books, IVDP, CVR Dão, CVRVV, Wines of Portugal; Greek wine bodies and EU texts ----
+IVV8 = lambda f, name: S5(f'https://www.ivv.gov.pt/wp-content/uploads/2026/02/DO_{f}.pdf', f'Caderno de Especificações DO “{name}” (rule book)', 'Instituto da Vinha e do Vinho (IVV)')
+IVV_AREA8 = S5('https://www.ivv.gov.pt/wp-content/uploads/2026/03/Castas_Regiao_2025.xlsx', 'Vineyard area by grape and wine region, 2025', 'Instituto da Vinha e do Vinho (IVV)')
+DZ8 = lambda path, title: S5(f'https://www.ivdp.pt/en/{path}/', title, 'Instituto dos Vinhos do Douro e do Porto (IVDP)')
+WOP8 = lambda path, title: S5(f'https://www.winesofportugal.com/en/{path}/', title, 'Wines of Portugal (ViniPortugal)')
+WOPS8 = WOP8('portuguese-wines/wine-styles', 'Wine styles')
+DAO8 = lambda path, title: S5(f'https://www.cvrdao.pt/pt/{path}/', title, 'Comissão Vitivinícola Regional do Dão')
+VV8 = lambda path, title: S5(f'https://www.vinhoverde.pt/en/{path}/', title, 'Comissão de Viticultura da Região dos Vinhos Verdes (CVRVV)')
+DZW8 = DZ8('wines/douro-wines/wines', 'The wines of the Douro')
+NO_TIERS8 = lambda name: {'tiers': [], 'note': f'Tiers not given: no official ranking of {name} estates exists. Any names under “Producers to know” are unranked.'}
+C['pt-douro'] = {
+    'checked': '2026-12-22',
+    'wine': 'Douro reds and whites', 'colour': 'Red, white, rosé and sparkling', 'grape': 'Touriga Franca, Tinta Roriz, Touriga Nacional',
+    'say': [{'text': 'Douro', 'ipa': '/ˈdo(w).ɾu/', 'easy': 'DOH-roo', 'src': [WIKT5('Douro')]}],
+    'taste': {'text': 'Young reds: raspberry and strawberry with flowers. Reds made to age: black fruit, chocolate, violets and herbs. Whites: citrus, orchard fruit and flowers; oak-aged ones are toasty.', 'src': [DZW8]},
+    'style': {'text': 'Dry table wines from the valley that also makes Port. Top reds are big, firm and complex, often from many grapes blended together. Port has its own page.', 'src': [WOPS8, DZW8]},
+    'grapes': {'text': 'Touriga Franca covers 29% of the region’s vineyards, Tinta Roriz (Tempranillo) 15% and Touriga Nacional 12% (2025). For whites the main names are Rabigato, Viosinho, Gouveio and Malvasia Fina.', 'src': [IVV_AREA8, DZW8]},
+    'levels': {'text': 'No vineyard ranking on the label. A tasting panel judges the wines: Reserva means very good quality, Grande Reserva and Reserva Especial high quality. All three come from one harvest.', 'src': [IVV8('Douro', 'Douro')]},
+    'area': {'text': 'Steep schist terraces along the river Douro, a UNESCO World Heritage Site. Three parts: Baixo Corgo is the coolest and wettest, Cima Corgo the heart, Douro Superior the hottest and driest.', 'src': [WOP8('discover-portugal/wine-regions/porto-e-douro', 'Porto e Douro (wine region)')]},
+    'temp': {'text': 'Young reds 13–15 °C, aged reds 16–18 °C. Young whites 8–10 °C, oak-aged whites about 12 °C. Rosé 10–12 °C.', 'src': [DZW8]},
+    'glass': {'text': 'A stemmed glass that is narrower at the rim than at the base.', 'src': [DZ8('wines/douro-wines/choose-and-enjoy', 'Choose and enjoy')]},
+    'decant': {'text': 'Decant aged reds that have thrown a deposit. Some young reds also gain from the air.', 'src': [DZ8('wines/douro-wines/choose-and-enjoy', 'Choose and enjoy')]},
+    'age': {'text': 'Reds made to age can peak at ten years or more. Drink rosé within one or two years. Oak-aged whites keep for several years.', 'src': [DZW8]},
+    'food': {'text': 'Young red: simple meat dishes, salt cod, pasta or pizza. Aged red: red meat, roast kid or game. White: fish, seafood and salads.', 'src': [DZW8, DZ8('wines/pairings', 'Pairings')]},
+    'foods': ['meat', 'seafood', 'pasta'],
+    'try': [{'id': 'pt-dao', 'why': 'Touriga Nacional and Tinta Roriz again, cooler and more elegant'}, {'id': 'pt-porto', 'why': 'The sweet, fortified wine of the same valley'}, {'id': 'pt-tras-os-montes', 'why': 'The mountain neighbour to the north, with similar big reds'}],
+    'producers': NO_TIERS8('Douro'),
+}
+C['pt-dao'] = {
+    'checked': '2026-12-22',
+    'wine': 'Dão reds and whites', 'colour': 'Red, white, rosé and sparkling', 'grape': 'Touriga Nacional, Jaen, Encruzado',
+    'say': [{'text': 'Dão', 'ipa': '/ˈdɐ̃w̃/', 'easy': 'downg (rhymes with town, said through the nose)', 'src': [WIKT5('Dão')]}],
+    'taste': {'text': 'Reds: ripe fruit and flowers, soft tannins and lively acidity. Whites: fresh, fruity and mineral.', 'src': [DAO8('vinhos', 'Vinhos'), IVV8('Dao', 'Dão')]},
+    'style': {'text': 'Elegant, balanced reds from cool, high granite vineyards; they turn velvety with age. The best whites come from Encruzado and can be rich and long-lived.', 'src': [WOPS8, DAO8('vinhos', 'Vinhos'), WOP8('portuguese-wines/grape-varieties-wine/encruzado', 'Encruzado')]},
+    'grapes': {'text': 'Jaen (Mencía) and Touriga Nacional each cover about 19% of the vineyards and Tinta Roriz (Tempranillo) 15% (2025). Encruzado is the leading white, with 7%.', 'src': [IVV_AREA8]},
+    'levels': {'text': 'Reserva, Garrafeira and Nobre on the label mean longer ageing. Nobre is the top step: the wine must be of outstanding quality.', 'src': [IVV8('Dao', 'Dão'), S5('https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/', 'eAmbrosia single document PDO-PT-A1534 (Dão)', 'European Commission, DG AGRI (eAmbrosia)')]},
+    'area': {'text': 'A high plateau in central Portugal, ringed by mountains that keep out sea damp and harsh inland winds. Most vines grow at 400–500 m on granite, often between pine woods.', 'src': [DAO8('terroir', 'Terroir'), WOP8('discover-portugal/wine-regions/dao-e-lafoes', 'Dão e Lafões (wine region)')]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': NA('Not available: no checked source gives decanting advice for Dão wines.'),
+    'age': {'text': 'The reds have great ageing potential, says the regional wine body. The checked sources give no exact number of years.', 'src': [DAO8('vinhos', 'Vinhos')]},
+    'food': {'text': 'Reds are easy with many dishes: poultry, red meat or cheese. Encruzado whites suit cod, oily fish, game birds and risotto.', 'src': [WOPS8, WOP8('portuguese-wines/grape-varieties-wine/encruzado', 'Encruzado')]},
+    'foods': ['poultry', 'meat', 'cheese', 'seafood'],
+    'try': [{'id': 'pt-douro', 'why': 'The same red grapes, bigger and firmer'}, {'id': 'pt-bairrada', 'why': 'The western neighbour, home of the Baga grape'}, {'id': 'es-bierzo', 'why': 'Jaen under its Spanish name, Mencía'}],
+    'producers': NO_TIERS8('Dão'),
+}
+C['pt-vinho-verde'] = {
+    'checked': '2026-12-22',
+    'wine': 'Vinho Verde', 'colour': 'Mostly white; also rosé, red and sparkling', 'grape': 'Loureiro, Alvarinho, Arinto',
+    'say': [{'text': 'Vinho Verde', 'ipa': '/ˈvi.ɲu ˈveɾ.dɨ/', 'easy': 'VEEN-yoo VAIRD', 'src': [WIKT5('vinho_verde')]}],
+    'taste': {'text': 'Whites are fresh and light, with citrus, fruit or flowers. Fuller ones are mineral, with honey and ripe fruit. Rosés taste of red berries.', 'src': [IVV8('Vinho-Verde', 'Vinho Verde')]},
+    'style': {'text': 'Light, crisp whites with little alcohol, often with a slight prickle of fizz, dry or medium-dry. Alvarinho makes a fuller, richer style. The name means “green wine”, for its freshness or its green landscape.', 'src': [WOPS8, WOP8('discover-portugal/wine-regions/vinho-verde', 'Vinho Verde (wine region)')]},
+    'grapes': {'text': 'Loureiro covers 24% of the region’s vineyards, Alvarinho 13% and Arinto, here called Pedernã, 12% (2025). The main red is Vinhão, with 12%.', 'src': [IVV_AREA8]},
+    'levels': {'text': 'No ranking of vineyards. A label may name one of nine smaller areas, such as Lima or Monção e Melgaço; the grapes must then come from there. Escolha, Superior and Reserva mark selected wines.', 'src': [IVV8('Vinho-Verde', 'Vinho Verde')]},
+    'area': {'text': 'The green, rainy north-west of Portugal, from the river Minho to south of the Douro. River valleys let in the Atlantic winds, and most soils are granite.', 'src': [IVV8('Vinho-Verde', 'Vinho Verde')]},
+    'temp': WHITE_TEMP, 'glass': WHITE_GLASS, 'decant': NA('Not available: no checked source gives decanting advice for Vinho Verde.'),
+    'age': {'text': 'Drink most of them young, ideally from the latest harvest. Alvarinho can age well, often for ten years or more.', 'src': [WOPS8, WOP8('portuguese-wines/grape-varieties-wine/alvarinho', 'Alvarinho')]},
+    'food': {'text': 'Lovely as an aperitif, with salads, seafood and fish, or with Thai food. The local red goes with pork and sardines, slightly chilled.', 'src': [WOPS8]},
+    'foods': ['seafood', 'veg', 'pork'],
+    'try': [{'id': 'es-rias-baixas', 'why': 'Alvarinho across the border, as Albariño'}, {'id': 'pt-minho', 'why': 'The same corner of Portugal, with more grapes allowed'}, {'id': 'es-ribeiro', 'why': 'Fresh Galician whites from related grapes'}],
+    'producers': NO_TIERS8('Vinho Verde'),
+}
+
 FOOD_TAGS = {'meat': 'Red meat and grills', 'poultry': 'Poultry and veal', 'pork': 'Pork and charcuterie', 'seafood': 'Fish and seafood',
              'pasta': 'Pasta and pizza', 'veg': 'Salads and vegetables', 'cheese': 'Cheese'}
 

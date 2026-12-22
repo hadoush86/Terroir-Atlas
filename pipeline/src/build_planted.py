@@ -164,7 +164,23 @@ DE_AT_PLANTED = {
         ['de-wurttemberg', None, 'Württemberg (1,757 ha, as Lemberger, German Wine Institute)'],
     ],
 }
-for gid, rows in [*ES_PLANTED.items(), *IT_PLANTED.items(), *FR_PLANTED.items(), *DE_AT_PLANTED.items()]:
+# Batch 8: Portugal and Greece. Hectares are for the whole wine region (IVV, 2025), so they stay in the label.
+PT_GR_PLANTED = {
+    'touriga-nacional': [
+        ['pt-douro', None, 'Douro (about 5,180 ha in 2025, IVV)'],
+        ['pt-dao', None, 'Dão (about 1,870 ha in 2025, IVV)'],
+        ['pt-alentejo', None, 'Alentejo (about 1,590 ha in 2025, IVV)'],
+    ],
+    'tempranillo-tinto': [
+        ['pt-douro', None, 'Douro, as Tinta Roriz (about 6,760 ha in 2025, IVV)'],
+        ['pt-alentejo', None, 'Alentejo, as Aragonez (about 4,270 ha in 2025, IVV)'],
+        ['pt-dao', None, 'Dão, as Tinta Roriz (about 1,500 ha in 2025, IVV)'],
+    ],
+    'loureiro-blanco': [
+        ['pt-vinho-verde', None, 'Vinho Verde (about 5,660 ha in 2025, IVV)'],
+    ],
+}
+for gid, rows in [*ES_PLANTED.items(), *IT_PLANTED.items(), *FR_PLANTED.items(), *DE_AT_PLANTED.items(), *PT_GR_PLANTED.items()]:
     existing = {x[0] for x in out.setdefault(gid, [])}
     for row in rows:
         if row[0] not in existing:
