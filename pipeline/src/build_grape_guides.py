@@ -335,6 +335,7 @@ G = {
         ],
     },
     'godello': {
+        'grown_in': 'Valdeorras and Bierzo, north-west Spain',
         'say': {'text': 'Godello', 'na': 'No Wiktionary IPA entry was loaded for Godello.', 'src': [{'url': 'https://dovaldeorras.gal/en/vinos/', 'title': 'Wines — DO Valdeorras', 'publisher': 'Consejo Regulador DO Valdeorras', 'accessed': '2026-12-20', 'tier': 'official'}]},
         'taste': {'text': 'Straw-yellow, perfumed, full-bodied white wines with apple, fruit and mineral notes, good palate structure and strong potential for slow evolution and barrel ageing (CRDO Rías Baixas; CRDO Valdeorras).', 'src': [
             {'url': 'https://doriasbaixas.com/en/rias-baixas-grape-varieties/', 'title': 'Rías Baixas grape varieties', 'publisher': 'Consejo Regulador DO Rías Baixas', 'accessed': '2026-12-20', 'tier': 'official'},
@@ -364,6 +365,73 @@ G = {
     },
 }
 
+# ---- Batch 5, Chunk 1: Italy (2026-12-22) ----
+S5 = lambda url, title, publisher, tier='official': {'url': url, 'title': title, 'publisher': publisher, 'accessed': '2026-12-22', 'tier': tier}
+WIKT5 = lambda word: S5(f'https://en.wiktionary.org/wiki/{word}', f'“{word}”, pronunciation', 'Wiktionary (CC BY-SA 4.0)', 'reliable')
+WP5 = lambda page, name: S5(f'https://en.wikipedia.org/wiki/{page}', f'{name} (pronunciation)', 'Wikipedia (CC BY-SA 4.0)', 'reliable')
+VIVC5 = lambda n, name: S5(f'https://www.vivc.de/index.php?r=passport%2Fview&id={n}', f'VIVC passport {n} — {name}', 'Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof', 'scholarly')
+DISC5 = lambda name: {**S5('https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625', f'Disciplinare di produzione: {name}', 'MASAF (Italian Ministry of Agriculture)'), 'accessed': '2026-12-13'}
+SD5 = lambda reg, name: {**S5('https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/', f'eAmbrosia single document {reg} ({name})', 'European Commission, eAmbrosia (EU geographical indications register)'), 'accessed': '2026-12-12'}
+BIVB_T5 = {'url': 'https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-temperature/serving-temperature-revealing-aromas,3465,17603.html', 'title': 'Serving temperature, revealing aromas (general guide by wine type)', 'publisher': 'BIVB, bourgogne-wines.com', 'accessed': '2026-12-16', 'tier': 'official'}
+BIVB_G5 = {'url': 'https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-kind-of-glass/choosing-the-right-wine-glass-for-an-intense-tasting-experience,3464,17602.html', 'title': 'Choosing the right wine glass (general guide)', 'publisher': 'BIVB, bourgogne-wines.com', 'accessed': '2026-12-16', 'tier': 'official'}
+
+VP5 = 'Consorzio Tutela Vini Valpolicella'
+VP_VIT = S5('https://consorziovalpolicella.it/vini-di-eccellenza-con-una-qualita-certificata-garantita', 'Vitigni (grape varieties and training)', VP5)
+VP_DOC = S5('https://consorziovalpolicella.it/valpolicella-doc', 'Valpolicella DOC', VP5)
+VP_RIP = S5('https://consorziovalpolicella.it/valpolicella-ripasso-doc', 'Valpolicella Ripasso DOC', VP5)
+VP_AMA = S5('https://consorziovalpolicella.it/amarone-della-valpolicella-docg', 'Amarone della Valpolicella DOCG', VP5)
+VP_REST = S5('https://consorziovalpolicella.it/il-rito-della-messa-a-riposo-delle-uve-della-valpolicella', 'The resting (drying) of the grapes', VP5)
+VP_STORIA = S5('https://consorziovalpolicella.it/storia-della-viticoltura-della-valpolicella', 'Storia della viticoltura della Valpolicella', VP5)
+IRP = 'Consorzio Tutela Vini d’Irpinia'
+IRP_AGL = S5('https://consorziovinidirpinia.it/vitigni/aglianico-vitigno/', 'Aglianico (vitigno)', IRP)
+IRP_TAU = S5('https://consorziovinidirpinia.it/vini/taurasi-docg-vino/', 'Taurasi DOCG', IRP)
+IRP_FAQ = S5('https://consorziovinidirpinia.it/faq-vini-irpinia/', 'FAQ: vini d’Irpinia (serving and food)', IRP)
+GP_NERO = S5('https://www.granapadano.it/en-en/?p=34852', 'Sicilia Nero d’Avola (wine and cheese pairing)', 'Consorzio Tutela Grana Padano', 'reliable')
+
+G.update({
+    'corvina-veronese': {
+        'also_called': 'Corvina Veronese, Cruina',
+        'grown_in': 'Valpolicella and Bardolino, near Verona',
+        'say': {'text': 'Corvina', 'na': 'Wiktionary lists Corvina as an Italian grape but gives no Italian pronunciation, and Wikipedia’s Corvina page gives none either.', 'src': [WIKT5('corvina')]},
+        'taste': {'text': 'Cherry and rose with a hint of bitter almond in fresh Valpolicella. Dried for Amarone, it turns to dried and red fruit, spice and tobacco in a full, velvety wine. The Consorzio scores it 4 out of 5 for aroma and 3 out of 5 for colour, tannin, body and acidity.', 'src': [VP_VIT, VP_DOC, VP_AMA]},
+        'serving': {'text': 'By wine: Valpolicella 12–14 °C, Ripasso 14–16 °C, Amarone 16–18 °C.', 'src': [VP_DOC, VP_RIP, VP_AMA]},
+        'food': {'text': 'Light Valpolicella with starters, pasta and white meat; Ripasso with grilled and cured meats; Amarone with game, stews and mature cheese.', 'src': [VP_DOC, VP_RIP, VP_AMA]},
+        'history': {'text': 'One of the three native grapes, with Corvinone and Rondinella, behind every Valpolicella red, and the backbone of the blend. Drying grapes for wine is an old habit here: Cassiodorus described the area’s dried-grape wine, Acinatico, around the time of King Theodoric (489–526). The name Amarone goes back to 1936.', 'src': [VP_VIT, VP_STORIA]},
+        'about': {'text': 'Corvina and/or Corvinone must make up 45–95 % of the vineyard for Valpolicella and Amarone. Grown on the traditional pergola, whose canopy shades the bunches, or on Guyot. For Amarone the hand-picked bunches rest at least 90 days and lose 30–50 % of their weight: acidity falls while polyphenols and glycerine become more concentrated.', 'src': [DISC5('Valpolicella'), DISC5('Amarone della Valpolicella'), VP_VIT, VP_REST]},
+        'try': [
+            {'id': 'it-valpolicella', 'why': 'The home of Corvina, from light reds to Ripasso', 'src': [VP_VIT]},
+            {'id': 'it-amarone-della-valpolicella', 'why': 'Corvina’s most powerful form, from dried grapes', 'src': [VP_AMA]},
+        ],
+    },
+    'aglianico': {
+        'grown_in': 'Campania (Taurasi) and Basilicata (Vulture)',
+        'say': {'text': 'Aglianico', 'ipa': '/aʎˈʎa.ni.ko/ (Italian)', 'easy': 'ah-LYAH-nee-koh', 'src': [WIKT5('aglianico')]},
+        'taste': {'text': 'Firm, savoury reds with plenty of tannin and acidity. Taurasi, its best-known wine in Campania, shows red and black fruit jam, liquorice, tobacco and spice with a very long finish, turning garnet with age. Aglianico del Vulture is ruby red, intense and tannic.', 'src': [IRP_TAU, IRP_FAQ, DISC5('Aglianico del Vulture')]},
+        'serving': {'text': '16–18 °C for Taurasi, in a wide Burgundy-type glass. Open it 30–60 minutes ahead, or decant younger bottles; pour wines over 10 years old gently because of sediment.', 'src': [IRP_FAQ]},
+        'food': {'text': 'Red meat, game such as hare and wild boar, lamb and kid, grilled or braised, and well-aged cheese.', 'src': [IRP_TAU, IRP_FAQ]},
+        'history': {'text': 'A very old grape that the Consorzio says probably came from Greece and reached Italy around the 7th–6th century BC. Taurasi, named after the town the Romans called Taurasia, was recognised as a DOC in 1970 and became southern Italy’s first DOCG in 1993.', 'src': [IRP_AGL, IRP_TAU]},
+        'about': {'text': 'Buds late and ripens very late: Taurasi is picked from the second half of October to the first half of November. Medium to low vigour, small thin-skinned blue-violet berries; best on clay-limestone soils, fairly sensitive to downy mildew, resistant to rot. Taurasi must come from at least 85 % Aglianico and age 3 years (1 in wood), or 4 years (18 months in wood) for Riserva. Aglianico del Vulture is 100 % Aglianico, from the slopes of an extinct volcano.', 'src': [IRP_AGL, IRP_TAU, DISC5('Taurasi'), DISC5('Aglianico del Vulture'), SD5('PDO-IT-A0222', 'Aglianico del Vulture')]},
+        'try': [
+            {'id': 'it-taurasi', 'why': 'Campania’s long-lived Aglianico', 'src': [IRP_TAU]},
+            {'id': 'it-aglianico-del-vulture', 'why': 'Pure Aglianico from volcanic slopes in Basilicata', 'src': [DISC5('Aglianico del Vulture')]},
+        ],
+    },
+    'calabrese': {
+        'also_called': 'Calabrese (its official name in VIVC)',
+        'grown_in': 'Sicily, first of all around Avola, Noto and Vittoria in the south-east',
+        'say': {'text': 'Nero d’Avola', 'ipa': '[ˈneːro ˈdaːvola] (Italian)', 'easy': 'NEH-roh DAH-voh-lah', 'src': [WP5('Nero_d%27Avola', 'Nero d’Avola')]},
+        'taste': {'text': 'Deep ruby with purple lights and a full body: rose and geranium, candied orange peel, clove and roasted coffee; soft and warming on the palate, balanced by freshness and clear tannins. With Frappato, in Cerasuolo di Vittoria, it runs from cherry red to violet, floral to fruity, dry and soft.', 'src': [GP_NERO, DISC5('Cerasuolo di Vittoria')]},
+        'serving': {'text': '18 °C in a wide glass.', 'src': [GP_NERO]},
+        'food': {'text': 'Mature hard cheese such as long-aged Grana Padano. This pairing comes from the Grana Padano consortium; no pairing from a Sicilian wine body was available.', 'src': [GP_NERO]},
+        'history': {'text': 'Named after the town of Avola in south-east Sicily. The official text for Noto, next door, says it is now established that the variety was born in that area. It is the most widely grown grape on the island and is used alone or in blends across Sicily.', 'src': [GP_NERO, SD5('PDO-IT-A0790', 'Noto')]},
+        'about': {'text': 'Share required by the rules: 50–70 % in Cerasuolo di Vittoria (with 30–50 % Frappato), at least 65 % in Noto rosso, and at least 90 % for a varietal Eloro Nero d’Avola. The Noto text points to limestone soils, a hot, dry climate, little rain and wide temperature swings.', 'src': [DISC5('Cerasuolo di Vittoria'), DISC5('Noto'), DISC5('Eloro'), SD5('PDO-IT-A0790', 'Noto')]},
+        'try': [
+            {'id': 'it-cerasuolo-di-vittoria', 'why': 'Nero d’Avola with Frappato; Sicily’s DOCG red', 'src': [DISC5('Cerasuolo di Vittoria')]},
+            {'id': 'it-eloro', 'why': 'South-eastern reds led by Nero d’Avola', 'src': [DISC5('Eloro')]},
+        ],
+    },
+})
+
 if __name__ == '__main__':
     PRICE_KEY = re.compile(r'price|cost|budget|prix|preis|precio|prezzo', re.I)
     PRICE_VAL = re.compile(r'\b(?:prices?|priced|pricing|per\s+bottle)\b|[€£]\s*\d|\d\s*[€£]|\$\s*\d|\b(?:EUR|USD|GBP)\s*\d|\d\s*(?:EUR|USD|GBP)\b', re.I)
@@ -379,5 +447,5 @@ if __name__ == '__main__':
                 no_price(v, f'{where}[{i}]')
     for gid, g in G.items():
         no_price(g, gid)
-    OUT.write_text(json.dumps({'checked': '2026-12-18', 'grapes': G}, ensure_ascii=False, indent=1))
+    OUT.write_text(json.dumps({'checked': '2026-12-22', 'grapes': G}, ensure_ascii=False, indent=1))
     print(len(G), 'grape guides written')

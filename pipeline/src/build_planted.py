@@ -54,7 +54,24 @@ ES_PLANTED = {
         ['es-bierzo', 16.7, 'DO Bierzo (CRDO Bierzo)'],
     ],
 }
-for gid, rows in ES_PLANTED.items():
+# Italian areas whose rules or wine body make the grape the main one (Batch 5, 2026-12-22); no planting shares are given
+IT_PLANTED = {
+    'corvina-veronese': [
+        ['it-amarone-della-valpolicella', None, 'Amarone della Valpolicella DOCG (main grape, Consorzio Valpolicella)'],
+        ['it-valpolicella-ripasso', None, 'Valpolicella Ripasso DOC (main grape, Consorzio Valpolicella)'],
+        ['it-recioto-della-valpolicella', None, 'Recioto della Valpolicella DOCG (main grape, Consorzio Valpolicella)'],
+    ],
+    'aglianico': [
+        ['it-taurasi', None, 'Taurasi DOCG (at least 85% of the vineyard by the rules)'],
+        ['it-aglianico-del-vulture', None, 'Aglianico del Vulture DOC (100% by the rules)'],
+    ],
+    'calabrese': [
+        ['it-cerasuolo-di-vittoria', None, 'Cerasuolo di Vittoria DOCG (50–70% of the vineyard by the rules)'],
+        ['it-noto', None, 'Noto DOC (at least 65% of Noto rosso by the rules)'],
+        ['it-eloro', None, 'Eloro DOC (at least 90% of the varietal wine by the rules)'],
+    ],
+}
+for gid, rows in [*ES_PLANTED.items(), *IT_PLANTED.items()]:
     existing = {x[0] for x in out[gid]}
     for row in rows:
         if row[0] not in existing:

@@ -337,6 +337,16 @@ const EXPECTED_SEARCH = [
   ['Alvarinho', 'grape', 'alvarinho'],
   ['Verdejo', 'grape', 'verdejo-blanco'],
   ['Godello', 'grape', 'godello'],
+  ['Barbaresco', 'region', 'it-barbaresco'],
+  ['Brunello', 'region', 'it-brunello-di-montalcino'],
+  ['Brunello di Montalcino', 'region', 'it-brunello-di-montalcino'],
+  ['Valpolicella', 'region', 'it-valpolicella'],
+  ['Amarone', 'region', 'it-amarone-della-valpolicella'],
+  ['Corvina', 'grape', 'corvina-veronese'],
+  ['Aglianico', 'grape', 'aglianico'],
+  ['Nero d’Avola', 'grape', 'calabrese'],
+  ['Nero d\'Avola', 'grape', 'calabrese'],
+  ['Calabrese', 'grape', 'calabrese'],
   ['Yantai', 'region', 'cn-yantai-pu-tao-jiu'],
   ['Bourgogne', 'region', 'fr-bourgogne'],
   ['Burgundy', 'region', 'fr-bourgogne'],
@@ -373,6 +383,7 @@ const EXPECTED_ORIGIN = [
   ['merlot-noir', 'FR'], ['chenin-blanc', 'FR'], ['garnacha-tinta', 'ES'], ['cabernet-franc', 'FR'],
   ['monastrell', 'ES'], ['palomino-fino', 'ES'], ['mencia', 'ES'],
   ['alvarinho', 'PT'], ['verdejo-blanco', 'ES'], ['godello', 'ES'],
+  ['corvina-veronese', 'IT'], ['aglianico', 'IT'], ['calabrese', 'IT'],
 ];
 for (const [gid, iso] of EXPECTED_ORIGIN) {
   const gObj = JSON.parse(fs.readFileSync(path.join(ROOT, `data/grapes/${gid}.json`), 'utf8'));
@@ -530,8 +541,41 @@ if (!albS || !/Spain/i.test(albS.s) || !/Portugal/i.test(albS.s)) hits.push('sea
 const tejS = searchDoc.find(x => x.k === 'region' && x.id === 'pt-dotejo');
 if (!tejS || tejS.t !== 'DO Tejo') hits.push(`search.json: pt-dotejo title expected "DO Tejo", got "${tejS?.t}"`);
 
+// 11. ta-v10-82 Batch 5 (Italy): clean English official texts, complete pages, honest gaps, no prices
+const PRICE_SELFTEST = ['€ 12', '15 EUR', 'priced at the top', 'a price range'];
+for (const bad of PRICE_SELFTEST) if (!PRICE_TEXT.test(bad) && !CURRENCY_RANGE.test(bad)) hits.push(`price-gate self-test FAILED to catch "${bad}"`);
+for (const ok of ['12–14 °C', '45–95 %', 'prized locally']) if (PRICE_TEXT.test(ok) || CURRENCY_RANGE.test(ok)) hits.push(`price-gate self-test: false alarm on "${ok}"`);
+// words the offline translator left behind in these texts
+const IT_GARBLE_RE = /philhexera|rade to the ground|acom?etric title|Marnous|sandy marne|straterellate|Terziaria|\bOdore\b|\bSapid taste|milleesimato|shady reflections|climate here is tropical|breeding systems|in prov\. of|Question of a new modification|Data di creazione|extract not reduc/i;
+for (const bad of ['the philhexera rade', 'sandy marne', 'Odore: intense', 'The climate here is tropical']) if (!IT_GARBLE_RE.test(bad)) hits.push(`Italian garble self-test FAILED to catch "${bad}"`);
+const b5Regions = ['it-barbaresco', 'it-brunello-di-montalcino', 'it-valpolicella'];
+const b5Grapes = ['corvina-veronese', 'aglianico', 'calabrese'];
+for (const rid of b5Regions) {
+  const rec = JSON.parse(fs.readFileSync(path.join(ROOT, `data/regions/${rid}.json`), 'utf8'));
+  for (const [k, t] of Object.entries(rec.official_texts || {})) {
+    if (t.translated_by !== 'editorial') hits.push(`b5:${rid}: official_texts.${k} is still raw machine translation`);
+    const m = t.text.match(IT_GARBLE_RE) || checkGarble(t.text);
+    if (m) hits.push(`b5:${rid}: garbled text in official_texts.${k}: "${m[0]}"`);
+  }
+  if (!rec.classification?.year_created?.value || !rec.history?.sources?.length) hits.push(`b5:${rid}: founding year or sourced history missing`);
+  const html = await Panel.regionSheet(rid, null);
+  const beg = stripClass(html, 'expert-only'), exp = stripClass(html, 'beginner-only');
+  for (const h of ['Taste', 'Serving', 'Food pairings', 'Story and history']) for (const [m, v] of [['beginner', beg], ['expert', exp]]) if (!v.includes(`<h2>${h}</h2>`)) hits.push(`b5:${rid} (${m}): missing <h2>${h}</h2>`);
+  if (!exp.includes('<h2>Pronunciation</h2>')) hits.push(`b5:${rid} (expert): missing Pronunciation`);
+  if (/\bDOCG rules|Minimum density|Maximum yield/i.test(beg)) hits.push(`b5:${rid} (beginner): legal detail leaked into Beginner`);
+  if (/“\s*”/.test(html)) hits.push(`b5:${rid}: empty pronunciation quotes`);
+}
+for (const gid of b5Grapes) {
+  const html = await Panel.grapeSheet(gid);
+  const beg = stripClass(html, 'expert-only'), exp = stripClass(html, 'beginner-only');
+  for (const h of ['Taste', 'Serving', 'Food pairings', 'Story and history']) if (!beg.includes(`<h2>${h}</h2>`)) hits.push(`b5:${gid} (beginner): missing <h2>${h}</h2>`);
+  if (!exp.includes('<h2>Pronunciation</h2>')) hits.push(`b5:${gid} (expert): missing Pronunciation`);
+  if (!/<dt>Parents \(DNA\)<\/dt><dd[^>]*>[^<]{4,}/i.test(exp)) hits.push(`b5:${gid} (expert): missing Parents (DNA) row`);
+  if (/“\s*”/.test(html)) hits.push(`b5:${gid}: empty pronunciation quotes`);
+}
+
 if (hits.length) {
   console.error(`Content gate: ${hits.length} item(s) must not be published:\n` + hits.slice(0, 60).join('\n'));
   process.exit(1);
 }
-console.log(`Content gate: passed (${nData} data files, ${nCode} app files, ${countriesList.length} countries, ${sampleRegions.length} regions/subregions, ${sampleGrapes.length} grapes, ${EXPECTED_SEARCH.length} search checks, garble gate + self-test, Batch 4 checks, and all grapes origin-centered).`);
+console.log(`Content gate: passed (${nData} data files, ${nCode} app files, ${countriesList.length} countries, ${sampleRegions.length} regions/subregions, ${sampleGrapes.length} grapes, ${EXPECTED_SEARCH.length} search checks, garble gate + self-test, Batch 4 and Batch 5 checks, price self-test, and all grapes origin-centered).`);

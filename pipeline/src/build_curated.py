@@ -642,6 +642,87 @@ C['es-penedes'] = {
     'producers': {'tiers': [], 'note': 'Five verified DO Penedès wineries are listed under Producers to know; no official producer ranking exists.'},
 }
 
+# ---- Batch 5, Chunk 1: Italy (2026-12-22) ----
+S5 = lambda url, title, pub, tier='official': {'url': url, 'title': title, 'publisher': pub, 'accessed': '2026-12-22', 'tier': tier}
+WIKT5 = lambda word: S5(f'https://en.wiktionary.org/wiki/{word}', f'“{word}”, pronunciation', 'Wiktionary (CC BY-SA 4.0)', 'reliable')
+# article-by-article rules already read for the sommelier layer (data/somm/<id>.json)
+DISC5 = lambda name: {**S5('https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625', f'Disciplinare di produzione: {name}', 'MASAF (Italian Ministry of Agriculture)'), 'accessed': '2026-12-13'}
+
+LV5 = 'Consorzio di Tutela Barolo Barbaresco Alba Langhe e Dogliani'
+BB_MAIN = S5('https://www.langhevini.it/en/le-denominazioni-tutelate-dal-consorzio/barbaresco-docg/', 'Barbaresco DOCG', LV5)
+BB_CLIMA = S5('https://www.langhevini.it/en/clima/', 'Climate and Geology', LV5)
+BB_LANGHE = S5('https://www.langhevini.it/en/langhe/', 'The Langhe (gastronomic pairings)', LV5)
+
+C['it-barbaresco'] = {
+    'checked': '2026-12-22',
+    'wine': 'Barbaresco', 'colour': 'red', 'grape': 'Nebbiolo',
+    'say': [{'text': 'Barbaresco', 'ipa': '/bar.baˈres.ko/ (Italian)', 'easy': 'bar-bah-RES-koh', 'src': [WIKT5('Barbaresco')]}],
+    'taste': {'text': 'Bright ruby to garnet red. Raspberry and red-fruit jam, geranium and violet, then green pepper, cinnamon, nutmeg, hay, toasted hazelnut, vanilla and sometimes anise. Dry and full on the palate.', 'src': [BB_MAIN, DISC5('Barbaresco')]},
+    'style': {'text': 'A pure Nebbiolo red that the Consorzio describes as elegant and aromatically complex; the sister wine of Barolo, from the hills on the other side of Alba.', 'src': [BB_MAIN]},
+    'grapes': {'text': '100 % Nebbiolo, by the rules.', 'src': [DISC5('Barbaresco')]},
+    'levels': {'text': 'Barbaresco: at least 26 months of ageing, 9 of them in wood, on sale from 1 January of the third year after the harvest. Riserva: at least 50 months, 9 in wood, on sale from 1 January of the fifth year. Both are counted from 1 November of the harvest year. Additional Geographical Mentions (named vineyard areas) were delimited in 2010 and may appear on the label.', 'src': [DISC5('Barbaresco'), BB_MAIN]},
+    'area': {'text': 'All of the communes of Barbaresco, Treiso and Neive, plus part of Alba. The Consorzio describes this zone as more uniform than the Barolo zone, with milder temperatures, less rain, and narrow valleys that let the wind through. Soils are mainly Sant’Agata Fossili marls (silt and clay, little sand), with the more calcareous Lequio formation around San Rocco Seno d’Elvio and Treiso.', 'src': [BB_MAIN, BB_CLIMA]},
+    'temp': RED_TEMP, 'decant': RED_DECANT, 'glass': RED_GLASS,
+    'age': {'text': 'Usually at its best between 5 and 10 years, though it can live much longer.', 'src': [BB_MAIN]},
+    'food': {'text': 'Langhe dishes (the Consorzio’s pairings for the whole area, not Barbaresco alone): carne all’albese (raw veal), vitello tonnato, tajarin egg pasta and ravioli del plin, with Alba white truffle in season.', 'src': [BB_LANGHE]},
+    'foods': ['meat', 'poultry', 'pasta'],
+    'try': [{'id': 'it-barolo', 'why': 'Also 100 % Nebbiolo by its rules, from the hills on the other side of Alba'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official or reliable source that ranks Barbaresco producers has been checked. The names under “Producers to know” are Consorzio members, unranked.'},
+}
+
+BM = 'Consorzio del Vino Brunello di Montalcino'
+BM_WINES = S5('https://www.consorziobrunellodimontalcino.it/en/583/wines', 'Montalcino wines: characteristics, rules, serving and food', BM)
+BM_TERR = S5('https://www.consorziobrunellodimontalcino.it/en/567/territory', 'Montalcino: territory and history', BM)
+
+C['it-brunello-di-montalcino'] = {
+    'checked': '2026-12-22',
+    'wine': 'Brunello di Montalcino', 'colour': 'red', 'grape': 'Sangiovese',
+    'say': [{'text': 'Brunello', 'ipa': '/bruˈnɛl.lo/ (Italian)', 'easy': 'broo-NEL-loh', 'src': [WIKT5('Brunello')]},
+            {'text': 'Montalcino', 'na': 'Wiktionary has an entry for Montalcino but gives no pronunciation.', 'src': [WIKT5('Montalcino')]}],
+    'taste': {'text': 'Bright garnet red with an intense, lasting nose of undergrowth, aromatic wood, berries, light vanilla and jam. Dry, lightly tannic, elegant and harmonious, with a long finish.', 'src': [BM_WINES]},
+    'style': {'text': 'A long-lived red from Sangiovese alone, which is known locally as Brunello. Rosso di Montalcino is the younger, fresher red from the same grape and town.', 'src': [BM_WINES]},
+    'grapes': {'text': '100 % Sangiovese, by the rules.', 'src': [DISC5('Brunello di Montalcino'), BM_WINES]},
+    'levels': {'text': 'Brunello: at least 2 years in oak and 4 months in bottle, on sale from 1 January of the year after the fifth year counted from the harvest. Riserva: at least 2 years in oak and 6 months in bottle, on sale one year later. Maximum crop 8 t/ha, minimum alcohol 12.5 % vol, and bottling only inside the production area.', 'src': [DISC5('Brunello di Montalcino'), BM_WINES]},
+    'area': {'text': 'The historic borders of the commune of Montalcino, about 40 km south of Siena: 24,000 ha, of which only about 15 % is vineyard, roughly a square between the Ombrone, Asso and Orcia rivers. Vineyards face every direction, between 120 and 650 m. The low ground has looser soils; higher up they are denser and stony, from decomposed marl and limestone. The climate is Mediterranean and tends to be dry, with about 700 mm of rain a year, mostly in spring and late autumn; Monte Amiata (1,740 m) shelters the area from storms and hail.', 'src': [BM_TERR]},
+    'temp': {'text': '18–20 °C.', 'src': [BM_WINES]},
+    'glass': {'text': 'A large, rounded crystal glass that gathers the bouquet.', 'src': [BM_WINES]},
+    'decant': {'text': 'Very old bottles should be decanted into a crystal jug to give them air.', 'src': [BM_WINES]},
+    'age': {'text': 'Improves for at least 10 years and up to about 30, sometimes more, depending on the vintage. Keep bottles lying down in a cool, dark, quiet cellar at a steady temperature.', 'src': [BM_WINES]},
+    'food': {'text': 'Red meat and game, with mushrooms or truffles if you like; meat dishes in sauce; mature cheeses such as aged tomes and Tuscan pecorino. Also good on its own after a meal.', 'src': [BM_WINES]},
+    'foods': ['meat', 'cheese'],
+    'try': [{'id': 'it-rosso-di-montalcino', 'why': 'The younger red from the same grape and the same commune'}, {'id': 'it-chianti-classico', 'why': 'Tuscany’s other flagship Sangiovese red'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official or reliable source that ranks Brunello producers has been checked. The names under “Producers to know” come from the Consorzio, unranked.'},
+}
+
+VP = 'Consorzio Tutela Vini Valpolicella'
+VP_DOC = S5('https://consorziovalpolicella.it/valpolicella-doc', 'Valpolicella DOC', VP)
+VP_RIP = S5('https://consorziovalpolicella.it/valpolicella-ripasso-doc', 'Valpolicella Ripasso DOC', VP)
+VP_AMA = S5('https://consorziovalpolicella.it/amarone-della-valpolicella-docg', 'Amarone della Valpolicella DOCG', VP)
+VP_VIT = S5('https://consorziovalpolicella.it/vini-di-eccellenza-con-una-qualita-certificata-garantita', 'Vitigni (grape varieties and training)', VP)
+VP_TERR = S5('https://consorziovalpolicella.it/il-territorio-della-valpolicella', 'Il territorio della Valpolicella', VP)
+VP_SUOLO = S5('https://consorziovalpolicella.it/suolo', 'Suolo (soils)', VP)
+VP_CLIMA = S5('https://consorziovalpolicella.it/clima', 'Clima (climate)', VP)
+VP_REST = S5('https://consorziovalpolicella.it/il-rito-della-messa-a-riposo-delle-uve-della-valpolicella', 'The resting (drying) of the grapes', VP)
+
+C['it-valpolicella'] = {
+    'checked': '2026-12-22',
+    'wine': 'Valpolicella', 'colour': 'red', 'grape': 'Corvina, Corvinone, Rondinella',
+    'say': [{'text': 'Valpolicella', 'ipa': '/val.po.liˈt͡ʃɛl.la/ (Italian)', 'easy': 'val-poh-lee-CHEL-lah', 'src': [WIKT5('Valpolicella')]},
+            {'text': 'Amarone', 'ipa': '/ˌaməˈɹəʊneɪ/ (UK)', 'easy': 'am-uh-ROH-nay', 'src': [WIKT5('Amarone')]}],
+    'taste': {'text': 'Valpolicella is a fresh, lively ruby red with cherry, rose and a hint of bitter almond. Amarone, made from dried grapes, is deep, full and velvety: dried and red fruit, spice, tobacco and coffee, dry but powerful.', 'src': [VP_DOC, VP_AMA]},
+    'style': {'text': 'One set of grapes, four wines: light Valpolicella; Ripasso, refermented on the skins left from Amarone or Recioto for more body and alcohol; dry, powerful Amarone; and sweet Recioto. For Amarone, hand-picked bunches rest at least 90 days on cane racks (arele) or in crates in airy lofts called fruttai, losing 30–50 % of their weight, and are then fermented slowly in winter.', 'src': [VP_DOC, VP_RIP, VP_AMA, VP_REST]},
+    'grapes': {'text': 'Corvina and/or Corvinone 45–95 % and Rondinella 5–30 %. Up to 25 % may be other red grapes: at most 15 % non-aromatic varieties allowed in the province of Verona (10 % each) and the rest native Italian varieties. Molinara, Oseleta, Croatina, Dindarella and Spigamonti are among the minor grapes.', 'src': [DISC5('Valpolicella'), VP_VIT]},
+    'levels': {'text': 'Valpolicella: minimum 11 % vol. Superiore: 12 % vol and at least one year of ageing from 1 January after the harvest. Amarone della Valpolicella is a separate DOCG from the same grapes: at least 14 % vol and two years of ageing, or four for Riserva. “Classico” and “Valpantena” name the zone the grapes come from.', 'src': [DISC5('Valpolicella'), DISC5('Amarone della Valpolicella'), VP_TERR]},
+    'area': {'text': 'The foothills north of Verona, between Lake Garda and the Lessini mountains: 19 communes over about 300 km², 5 of them in the Classico zone (Sant’Ambrogio, San Pietro in Cariano, Fumane, Marano and Negrar). Valleys run north to south like a fan. Soils range from white marly limestone (Biancone) and pinkish Scaglia Rossa to basalt and river gravels. Climate is mild continental, softened by the lake, with 900–1,100 mm of rain a year. About 61 % of vines are on traditional pergolas and 39 % on Guyot.', 'src': [VP_TERR, VP_SUOLO, VP_CLIMA, VP_VIT]},
+    'temp': {'text': 'Valpolicella 12–14 °C, Ripasso 14–16 °C, Amarone 16–18 °C.', 'src': [VP_DOC, VP_RIP, VP_AMA]},
+    'glass': RED_GLASS, 'decant': RED_DECANT,
+    'age': {'text': 'Young Valpolicella is made to drink fresh. Amarone can keep and develop for decades.', 'src': [VP_DOC, VP_AMA]},
+    'food': {'text': 'Valpolicella: starters, light pasta dishes, white meat and fresh summer food. Superiore: red meat and medium-aged cheese. Ripasso: winter pasta dishes, grilled meat, cured meats and medium-aged cheese. Amarone: game, braises and stews, mature cheese, or on its own.', 'src': [VP_DOC, VP_RIP, VP_AMA]},
+    'foods': ['meat', 'poultry', 'pork', 'pasta', 'cheese'],
+    'try': [{'id': 'it-amarone-della-valpolicella', 'why': 'The powerful dried-grape red from the same grapes and hills'}, {'id': 'it-valpolicella-ripasso', 'why': 'The richer style refermented on Amarone or Recioto skins'}, {'id': 'it-bardolino', 'why': 'Another Corvina-based red, from the shore of Lake Garda'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: no official or reliable source that ranks Valpolicella producers has been checked. The names under “Producers to know” are Consorzio members, unranked.'},
+}
+
 FOOD_TAGS = {'meat': 'Red meat and grills', 'poultry': 'Poultry and veal', 'pork': 'Pork and charcuterie', 'seafood': 'Fish and seafood',
              'pasta': 'Pasta and pizza', 'veg': 'Salads and vegetables', 'cheese': 'Cheese'}
 

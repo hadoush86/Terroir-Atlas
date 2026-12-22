@@ -104,6 +104,10 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['2026-12-22', '10.82', ['Batch 5 Chunk 1 (Italy): Barbaresco, Brunello di Montalcino and Valpolicella (with Amarone and Ripasso) from their consortia and official production rules, plus grape guides for Corvina, Aglianico and Nero d’Avola. The machine-translated official texts on these pages are replaced by clean English.',
+    'Grape pages with a guide can show “Grown mainly in” at a glance, now also on Godello.']],
+  ['2026-12-21', '10.81', ['Batch 4 fixes: garbled machine-translated and run-together text replaced on the six Spanish regions and their grapes, food pairings and serving advice added for Beginner, and clearer names in search (Monastrell, Mencía, Albariño, DO Tejo).',
+    '3D vineyard: better framing on phones, a visible slope for the Mosel, and recovery when the graphics card drops out.']],
   ['2026-12-20', '10.80', ['v79 checkpoint: improved narrow 3D default framing so trunk bases and fruiting zone stay unoccluded on phones, steeper lateral cross-slope and oblique camera for Mosel legibility, higher narrow sheet contrast, hero top-margin fix, and empty Places strip hidden until populated.',
     'Batch 4 (Spain, 6+6): Ribera del Duero, Priorat, Jerez-Xérès-Sherry, Rías Baixas, Bierzo and Penedès (noting Clàssic Penedès and linking the separate Cava DO page without duplicating it), plus grape guides for Monastrell, Palomino Fino, Mencía, Albariño / Alvarinho, Verdejo and Godello, cited from each DO Consejo Regulador, Foods and Wines from Spain / ICEX (citing MAPA), VIVC and Wiktionary.']],
   ['2026-12-20', '10.79', ['Fixed 3D vineyard grounding and shading: trunks and posts now use outward-facing bark geometry extending 35 cm into continuous tilled soil with earth contact mounds and directional cast shadows, removed the floating collar ring and pale spur caps, and replaced hairline trellis lines with dark galvanized wire tubes.',

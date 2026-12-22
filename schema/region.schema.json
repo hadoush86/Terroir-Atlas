@@ -189,7 +189,7 @@
         "original": {"type": ["string", "null"], "description": "The official text in its original language"},
         "lang": {"type": "string", "description": "ISO 639-1 code of the official text"},
         "machine_translated": {"type": "boolean"},
-        "translated_by": {"enum": ["argos", "assistant", null], "description": "argos = Argos Translate offline model; assistant = translated for this atlas from the official text"},
+        "translated_by": {"enum": ["argos", "assistant", "editorial", null], "description": "argos = Argos Translate offline model; assistant = translated for this atlas from the official text"},
         "sources": {"$ref": "common.schema.json#/$defs/sources"}
       }
     },
