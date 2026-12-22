@@ -19,6 +19,20 @@ CA_PC = S('https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/pl
 MO_PC = S(PLEC + 'do-montsant/PLECS_CTROL_CANVIS_MONTSANT_07102026_ROSAT.pdf', 'Pliego de condiciones DOP Montsant, version of October 2026 with changes marked (in Spanish)', INCAVI)
 MO_H = S('https://www.domontsant.com/historia-i-tradicio/', 'Història i tradició (in Catalan)', 'Consell Regulador DO Montsant')
 MO_I = S('https://incavi.gencat.cat/ca/coneix-el-vi-catala/denominacions-dorigen-catalanes/do-montsant', 'DO Montsant (in Catalan)', INCAVI)
+AGACAL = 'Axencia Galega da Calidade Alimentaria (Xunta de Galicia)'
+VA_PC = S('https://agacal.xunta.gal/sites/default/files/calidade-alimentaria/vinos/DOP_VALDEORRAS_Pliego_Condiciones_octubre_2024_ES.pdf', 'Pliego de condiciones DOP Valdeorras, October 2024 (in Spanish)', AGACAL)
+VA_H = S('https://dovaldeorras.gal/en/do/', 'The D.O.', 'Consejo Regulador DO Valdeorras')
+VA_T = S('https://dovaldeorras.gal/en/territorio/', 'Territory', 'Consejo Regulador DO Valdeorras')
+GE_C = 'Consejo Regulador DO Getariako Txakolina'
+GE_PC = S('https://www.getariakotxakolina.eus/wp-content/uploads/2025/07/r83766_pliego-cr-gt.pdf', 'Pliego de condiciones DOP Getariako Txakolina (in Spanish)', GE_C)
+GE_O = S('https://www.getariakotxakolina.eus/en/designation-of-origin/', 'Designation of Origin', GE_C)
+GE_D = S('https://www.getariakotxakolina.eus/en/the-d-o-in-data/', 'The D.O. in data', GE_C)
+GE_M = S('https://www.getariakotxakolina.eus/en/', 'Getariako Txakolina', GE_C)
+CO_PC = S(PLEC + 'do-conca-barbera/Conca-de-Barbera-modificacio-PC-AM05-2024.pdf', 'Pliego de condiciones DOP Conca de Barberà, version 2024 (in Spanish)', INCAVI)
+CO_C = 'Consejo Regulador DO Conca de Barberà'
+CO_D = S('https://www.doconcadebarbera.com/d-o-conca-de-barbera/?lang=es', 'D.O. Conca de Barberà (in Spanish)', CO_C)
+CO_H = S('https://www.doconcadebarbera.com/la-d-o-en-la-historia/?lang=es', 'La D.O. en la historia (in Spanish)', CO_C)
+CO_I = S('https://incavi.gencat.cat/ca/coneix-el-vi-catala/denominacions-dorigen-catalanes/do-conca-de-barbera', 'DO Conca de Barberà (in Catalan)', INCAVI)
 STILL, SPARK, FORT, OXI = ['still'], ['sparkling'], ['fortified'], ['fortified', 'oxidative']
 
 
@@ -115,7 +129,7 @@ R = {
         'styles': {},
         'rules': {'ageing': [RULE('Minimum-intervention wine', 'Organic grapes picked by hand; natural yeast only, no winemaking additives, at most a light filtering')],
                   'note': 'The figures above are for white grapes. Red grapes may give at most 10,000 kg (74 hl) per hectare. The rule book sets no ageing times of its own for still wines.'},
-        'add': {'garnacha-roja': 'Garnacha roja'},
+        'add': {'garnacha-roja': 'Garnacha roja', 'muscat-a-petits-grains-blancs': 'Moscatel de grano menudo'},
         'note': 'Read from the version of October 2026 on INCAVI’s website. It marks proposed and past changes, and the page does not say whether the latest ones are in force yet.',
         'summary': 'Reds with fresh or ripe fruit, flowers, spice and herbs; whites with fruit and flowers; traditional sweet strong wines with fruit, honey and nuts.',
         'tasting': [wine('Tinto', 'Red', 'red', 'still', 'violet red to brown, medium to deep', 'fresh or ripe fruit, flowers, spice, herbs; wood in aged wines', None, 'tonalidades que van del rojo violáceo al marrón. […] Aromas de fruta fresca y/o vegetales, fruta madura, lácticos, florales, especiados, balsámicos.'),
@@ -129,11 +143,106 @@ R = {
         'somm_notes': 'Alcohol figures are the minimums in the finished wine.',
     },
     # ---- chunk 2 ----
+    'es-valdeorras': {
+        'spec': VA_PC, 'body': 'Consejo Regulador de la Denominación de Origen Valdeorras',
+        'year': (1945, 'The regulatory council gives 1945, by ministerial decree. The current rule book says that the wines were declared protected as a denomination of origin in 1957. The two official sources differ.', [VA_H, VA_PC]),
+        'history': ('The Romans came here for gold and brought the vine with them. A grape seed from the 4th century, found near Vilamartín, shows that vines grew here. More than 1,000 small old cellars, called “covas”, are still in the area. In 1882 the vine pest phylloxera destroyed thousands of hectares, and growers replanted with vines that gave big crops but plain wine. From the 1970s the “Revival” programme brought the local grapes back, above all Godello, which had almost been lost.',
+                    [(1882, 'Phylloxera destroys the vineyards'), (1945, 'Valdeorras is recognised by ministerial decree'), (1974, 'The idea of the “Revival” programme for local grapes is born'), (2024, 'Current rule book')], [VA_H, VA_PC]),
+        'wine': ('White wines are pale yellow, with green or amber tints. They have clear, strong fruit, and are balanced and long. Godello is the leading grape. Its wines have good structure, and a natural acidity that keeps them fresh and elegant.\n\nReds are deep purple-cherry to ruby. They smell of red fruit and are balanced and long. Mencía is the main red grape.\n\nRosés are pink to cherry red, with red fruit.\n\nA rare sweet wine, Tostado, is made from grapes dried under cover for at least 30 days. It has fruit, honey, caramel and raisins. There is also sparkling wine, with fresh fruit.',
+                 'En los blancos destaca la variedad godello, propia de la zona, que da lugar a vinos de colores amarillo-pálido con matices verdosos con aromas primarios limpios, afrutados de intensidad media. En boca se muestran perfectamente estructurados, con una acidez natural que los hace frescos y elegantes, resultando vinos plenos, con postgusto largo y satisfactorio.'),
+        'link': ('Valdeorras is the natural gateway to Galicia from the east. The river Sil crosses it from east to west, in a deep, bright valley of granite and slate. The slopes on the left bank are very steep. Those on the right are gentler. Many vines grow on terraces held up by walls.\n\nThere are five kinds of soil: slate, limestone, granite, clay with iron, and river soils. Slate is shallow and warm, and gives riper, more complex grapes. Limestone gives wines that age well. Granite gives more floral wines.\n\nThe climate is Mediterranean with Atlantic influence. Winters are cold and summers warm. Rainfall is 850 to 1,000 mm a year, and the vines grow at 300 to 700 metres.',
+                 'Está moldeada por un profundo valle fértil y luminoso por el que discurre el río Sil, dominando un paisaje de granito y pizarra. […] El clima de la comarca es mediterráneo-oceánico (con influencia atlántica), con inviernos fríos, veranos cálidos y otoños y primaveras suaves, con temperaturas mínimas de 8 ºC y máximas de 33 ºC. La temperatura media es de 11 ºC y el índice de lluvias oscila entre los 850 y los 1.000 mm anuales.'),
+        'list': [style('Valdeorras Godello', 'White wine from Godello alone', 'white', STILL, '100% Godello', [('godello', 'Godello')]),
+                 style('Valdeorras Mencía', 'Red wine led by Mencía', 'red', STILL, 'At least 85% Mencía', [('mencia', 'Mencía')]),
+                 style('Castes Nobres / Variedades Nobles (blanco)', 'White wine from the preferred local grapes', 'white', STILL, 'At least 85% preferred white grapes: Godello, Loureira, Treixadura, Dona Branca, Albariño, Torrontés and Lado', [('godello', 'Godello')]),
+                 style('Castes Nobres / Variedades Nobles (tinto)', 'Red wine from the preferred local grapes', 'red', STILL, 'At least 85% preferred red grapes, such as Mencía, Merenzao, Brancellao, Sousón and Caíño tinto', [('mencia', 'Mencía')]),
+                 style('Vino blanco', 'White wine', 'white', STILL), style('Vino tinto', 'Red wine', 'red', STILL), style('Vino rosado', 'Rosé wine', 'rose', STILL),
+                 style('Valdeorras Espumoso', 'Quality sparkling wine', None, SPARK, 'White: at least 85% Godello', [('godello', 'Godello')]),
+                 style('Valdeorras Tostado', 'Sweet wine from dried grapes, white or red', None, ['sweet'], 'Godello alone, or permitted red grapes', [('godello', 'Godello')])],
+        'styles': {},
+        'rules': {'ageing': [RULE('Tostado', 'Grapes dried under cover for at least 30 days; at most 40 litres of wine from 100 kg of dried grapes; no added sugar or alcohol'),
+                             RULE('Producción controlada', 'Red wine or white Godello from registered low-yield vineyards; at least 12.5% alcohol'),
+                             RULE('Barrica, Crianza, Reserva, Gran Reserva', 'For white and red wine aged in oak, as the general Spanish and EU rules set; Crianza, Reserva and Gran Reserva need at least 12.5% alcohol')],
+                  'note': 'The figure above is for the other grapes. The preferred grapes, among them Godello and Mencía, may give at most 12,500 kg (90 hl) per hectare.'},
+        'add': {'borracal': 'Caíño tinto', 'siria': 'Dona Branca', 'palomino-fino': 'Palomino', 'mouraton': 'Mouratón'}, 'resolved': ['Caíño Tinto N'],
+        'grapes_note': 'The rule book also names Torrontés, a white Galician grape. Several different varieties carry that name, so it is not linked to one here.',
+        'note': 'Read from the rule book of October 2024.',
+        'summary': 'Pale whites with clear fruit, good structure and fresh acidity; reds with red fruit; a rare sweet wine, Tostado, with honey, caramel and raisins.',
+        'tasting': [wine('Valdeorras Godello', 'White', 'white', 'still', 'pale yellow with green tints', 'clean fruit of medium intensity', 'good structure, fresh and elegant, with a long finish', 'colores amarillo-pálido con matices verdosos con aromas primarios limpios, afrutados de intensidad media. En boca se muestran perfectamente estructurados, con una acidez natural que los hace frescos y elegantes'),
+                    wine('Vino tinto', 'Red', 'red', 'still', 'purple-cherry red to ruby, deep', 'intense red fruit', 'red fruit, balanced and long', 'Color desde rojo picota morado a rubí, limpio, brillante con capa. […] Aromas a frutos rojos con intensidad. […] equilibrado en su estructura y persistente.'),
+                    wine('Vino rosado', 'Rosé', 'rose', 'still', 'pink to cherry red', 'red fruit', 'red fruit, long and balanced', 'Colores de rosáceos a rojo cereza, limpio y brillante. […] Aromas a frutos rojos'),
+                    wine('Valdeorras Tostado', 'Sweet, from dried grapes', None, 'sweet', 'yellow with golden tints, or intense red with violet tints', 'fruit, with honey, caramel or raisins', 'balanced, sweet and long', 'recuerdo a miel, caramelo o uva pasificada, con intensidad. […] Equilibrado paso de boca con dulzor y persistencia.'),
+                    wine('Valdeorras Espumoso', 'Sparkling', None, 'sparkling', 'yellow, cherry red or pink', 'fresh fruit', 'fruity, long and balanced, with well-blended bubbles', 'Afrutado, persistente, equilibrado en su estructura y con carbónico bien integrado.')],
+        'steps': [{'term': 'White, red or rosé', 'min_total_alcohol': 10.5, 'src': 'Grado alcohólico volumétrico adquirido mínimo (en % vol.): 10,5'}, {'term': 'Godello, Mencía, Castes Nobres', 'min_total_alcohol': 11.5, 'src': 'Grado alcohólico volumétrico adquirido mínimo (en % vol): 11,5'},
+                  {'term': 'Producción controlada, Crianza, Reserva, Gran Reserva', 'min_total_alcohol': 12.5, 'src': 'tendrán una graduación alcohólica mínima de 12,5.'}, {'term': 'Tostado and sparkling wine', 'min_total_alcohol': 11, 'src': 'Grado alcohólico volumétrico adquirido mínimo (en % vol): 11'}],
+        'shares': [{'wine': 'Valdeorras Godello', 'grapes': [{'name': 'Godello', 'min': 100}], 'basis': 'blend', 'src': 'En los Valdeorras "godello" se empleará exclusivamente esta variedad'}, {'wine': 'Valdeorras Mencía', 'grapes': [{'name': 'Mencía', 'min': 85}], 'basis': 'blend', 'src': 'en los “mencía”, al menos un 85 % de dicha variedad.'},
+                   {'wine': 'White sparkling wine', 'grapes': [{'name': 'Godello', 'min': 85}], 'basis': 'blend', 'src': 'Los espumosos blancos se elaborarán al menos con un 85% de godello.'}],
+        'somm_notes': 'Alcohol figures are the minimums in the finished wine.',
+    },
+    'es-getariako-txakolina': {
+        'spec': GE_PC, 'body': 'Consejo Regulador de la Denominación de Origen Getariako Txakolina',
+        'year': (1989, 'Recognised in 1989. The national order with its rules is dated 6 April 1990. Since 2007 the area has covered the whole province of Gipuzkoa.', [GE_O, GE_PC]),
+        'history': ('Vines were already protected here in the Middle Ages: the province’s laws of 1397 threatened anyone who destroyed them with death. By the 19th century the vines survived only near the coast, on about 250 hectares. New rules, foreign wines and vine diseases then almost ended them, and by the 1980s only 21 hectares were left. A few growers of Getaria and Zarautz saved the wine. It was recognised as a denomination of origin in 1989, and vines now cover 458 hectares.',
+                    [(1397, 'Provincial laws protect the vines'), (1520, 'A court record names “chacolín”, the local wine'), (1989, 'Recognised as a denomination of origin'), (2007, 'The area grows to the whole of Gipuzkoa')], [GE_O, GE_D, GE_PC]),
+        'wine': ('Almost all the wine is white. It is pale greenish yellow to gold. It smells fresh, of green fruit and plants. It has balanced acidity, a light sparkle and a slightly bitter finish.\n\nRosé is bright pink to fuchsia, with citrus, green fruit and tart red fruit.\n\nThe rare red smells of woodland fruit, blackberry and raspberry. It has light acidity and small bubbles.\n\nWhite wine fermented in barrel is yellow to gold, with notes of new wood.',
+                 'Txakoli blanco: Fase visual: color amarillo verde pálido a dorado. Fase olfativa: fresco con aromas a frutas verdes, herbáceo. Fase gustativa: armónico con un toque de equilibrada acidez, fina sensación de carbónico con cierto postgusto amargo.'),
+        'link': ('This is wine from the edge of the sea. The vines grow on slopes that are sheltered from the north-west wind and face the sun.\n\nThe Atlantic climate is mild, with no spring frost. It is also very wet: about 1,600 mm of rain a year, on 185 days. So most vines are trained on high pergolas. The bunches hang in the air, away from the damp ground, and growers remove leaves so that the grapes ripen well.\n\nThe rain explains the fresh acidity of the wine. In early autumn, warm, dry winds from the south help the grapes to ripen. The wine rests on its yeast and keeps some of the gas from its fermentation, which gives the light sparkle.',
+                 'La acidez en tartárico superior a 7 gr./l. es debida principalmente a la alta pluviometría de la zona con 1.600 mm anuales […] En este tipo de formación en parral, los racimos quedan colgando, aireados y alejados de la humedad del suelo, de cara a conseguir una óptima maduración. […] Tradicionalmente se ha elaborado sobre las propias lías con un control de la temperatura en todo el proceso, conservando parte del CO2 natural producto de la fermentación.'),
+        'list': [style('Txakoli blanco', 'White wine, fresh and lightly sparkling', 'white', STILL, 'Mainly Hondarrabi Zuri; the other permitted grapes fill at most 20% of a winery’s vineyards', [('courbu-blanc', 'Hondarrabi Zuri')]),
+                 style('Txakoli blanco fermentado en barrica', 'White wine fermented in barrel', 'white', STILL, 'The rules for white Txakoli', [('courbu-blanc', 'Hondarrabi Zuri')]),
+                 style('Txakoli rosado', 'Rosé wine', 'rose', STILL, 'At least 50% Hondarrabi Beltza', [('ondarrabi-beltza', 'Hondarrabi Beltza')]), style('Txakoli tinto', 'Red wine', 'red', STILL, None, [('ondarrabi-beltza', 'Hondarrabi Beltza')]),
+                 style('Vendimia tardía', 'Late-harvest wine from very ripe grapes', None, ['sweet'], 'At least 12% alcohol'), style('Espumoso', 'Sparkling wine made in the area’s own wineries', None, SPARK)],
+        'styles': {},
+        'rules': {'ageing': [RULE('Wine with a grape name', 'At least 85% of that grape, which must be Hondarrabi Zuri or Hondarrabi Beltza'), RULE('Fermentado en barrica', 'The juice must ferment in barrels'), RULE('Vendimia tardía', 'Late harvest: very ripe grapes and at least 12% alcohol')],
+                  'note': 'The council may raise the yield limit by up to 25% in a given year. All wine must be bottled in the area. The rule book sets no ageing times.'},
+        'note': 'Read from the rule book on the regulatory council’s website. Its text carries no date.',
+        'summary': 'Pale, fresh white wine with green fruit, lively acidity, a light sparkle and a slightly bitter finish.',
+        'tasting': [wine('Txakoli blanco', 'White', 'white', 'still', 'pale greenish yellow to gold', 'fresh, with green fruit and plants', 'balanced acidity, a light sparkle, a slightly bitter finish', 'color amarillo verde pálido a dorado […] fresco con aromas a frutas verdes, herbáceo […] armónico con un toque de equilibrada acidez, fina sensación de carbónico con cierto postgusto amargo.'),
+                    wine('Txakoli rosado', 'Rosé', 'rose', 'still', 'bright pink to fuchsia', 'citrus and green fruit', 'tart red fruit and a light sparkle', 'tonos rosados a fucsia, brillante, cristalino […] notas cítricas, frutas verdes […] armonioso con recuerdos a frutas rojas ácida, sensación carbónico'),
+                    wine('Txakoli tinto', 'Red', 'red', 'still', 'garnet red with small bubbles', 'woodland fruit, blackberry, raspberry', 'light acidity and a light sparkle', 'rojos-granate, apreciándose pequeñas burbujas de carbónico […] aromas a frutos del bosque, mora, frambuesa […] ligera acidez y presencia de carbónico'),
+                    wine('Txakoli blanco fermentado en barrica', 'White, fermented in barrel', 'white', 'still', 'yellow to gold', 'medium intensity', 'balanced, with new wood', 'amarillo a tonos dorados […] intensidad media […] equilibrado con notas de madera nueva')],
+        'steps': [{'term': 'All wines', 'min_total_alcohol': 9.5, 'src': 'Graduación alcohólica adquirida mínima: 9,5 % vol'}, {'term': 'Vendimia tardía', 'min_total_alcohol': 12, 'src': 'vendimia tardía […] con una graduación alcohólica adquirida (mínima) de 12% vol.'}],
+        'shares': [{'wine': 'Rosé', 'grapes': [{'name': 'Hondarrabi Beltza', 'min': 50}], 'basis': 'blend', 'src': 'La elaboración de vinos rosados se efectuará con un mínimo del 50% de la variedad tinta recomendada en este Pliego de Condiciones.'}],
+        'somm_notes': 'The rule book says that the usual strength is 11% to 11.5% alcohol.',
+    },
+    'es-conca-de-barbera': {
+        'spec': CO_PC, 'body': 'Consejo Regulador de la Denominación de Origen Conca de Barberà',
+        'year': (1985, 'The first rules were approved by the Catalan government on 19 November 1985. The Spanish ministry confirmed them on 14 December 1989.', [CO_D]),
+        'history': ('Wine jars from Roman times were found in this basin. In the 12th century the monks of Poblet and the Knights Templar taught growers how to make better wine. Exports to northern Europe and America later made the vine almost the only crop. When the vine pest phylloxera struck, growers joined forces. In 1894 they founded a union at Barberà to make wine together, and in 1903 they built the first cooperative winery in Spain. The fine wineries of 1912 to 1919 are known as “wine cathedrals”.',
+                    [(1894, 'Growers at Barberà join to make wine together'), (1903, 'First purpose-built cooperative winery in Spain'), (1985, 'First rules of the denomination of origin'), (1989, 'Confirmed for the whole of Spain')], [CO_H, CO_PC, CO_D]),
+        'wine': ('Young whites are light and fresh, with fruit and flowers. Those from the barrel are richer, with vanilla or toast.\n\nRosés are bright red to onion-skin, with clear fruit and flowers. They are light and fresh.\n\nYoung reds are light and tasty, with clean fruit. Barrel-aged reds are rounder and longer, with vanilla, toast and spice.\n\nThe local red grape Trepat gives rosé, red and pink sparkling wines with a character of their own.\n\nSparkling wines are fresh and creamy. There are also sweet strong wines, with raisins, honey and ripe fruit.',
+                 'Vino blanco: […] En boca es ligero y fresco, en su versión de vino joven […] Vino rosado: […] En nariz será franco, con intensas notas frutales y/o florales en su juventud […] Vino tinto: […] Los jóvenes serán sabrosos y ligeros en boca. […] Como la variedad trepat es autóctona y prácticamente exclusiva de la Conca de Barberà ha servido tradicionalmente para elaborar vinos rosados y tintos, espumosos de calidad rosados y de aguja rosados con una personalidad única.'),
+        'link': ('“Conca” means basin. The rivers Francolí and Anguera carved this one out, and mountains ring it on every side.\n\nThe climate is between that of the mild coast and that of the harsher inland plain. Damp, mild winds reach it through a gap in the hills. Winters are cold and summers not too hot, and nights are much cooler than days. Rainfall is 450 to 550 mm a year.\n\nThere are three kinds of land. The centre has chalky clay, which gives body. River terraces with many pebbles give softer whites and rosés. Slate on the slopes of the Prades mountains gives reds more colour and structure.',
+                 'Conca de Barberà, como bien dice su nombre, es una depresión excavada en las rocas blandas del margen oriental de la depresión del Ebro […] Los cursos fluviales que han excavado la zona son el Francolí y su afluente, el Anguera. […] Este hecho hace que exista un diferencial térmico notable entre el día y la noche, con unos inviernos fríos y unos veranos no demasiado calurosos.'),
+        'list': [style('Vino blanco', 'White wine', 'white', STILL, None, [('viura', 'Macabeo'), ('parellada', 'Parellada')]), style('Vino blanco brisado', 'White wine fermented with the grape skins', 'white', STILL),
+                 style('Vino rosado', 'Rosé wine', 'rose', STILL, None, [('trepat', 'Trepat')]), style('Vino tinto', 'Red wine', 'red', STILL, None, [('trepat', 'Trepat')]),
+                 style('Vino espumoso de calidad', 'Sparkling wine, by the traditional or the ancestral method', None, SPARK), style('Vino de aguja', 'Lightly sparkling wine', None, ['semi-sparkling']),
+                 style('Vino dulce natural, Mistela', 'Sweet strong wine', None, FORT), style('Vino rancio', 'Dry strong wine aged in wood in contact with air', None, OXI)],
+        'styles': {},
+        'rules': {'ageing': [RULE('Crianza', 'Red: 24 months, at least 6 in oak. White and rosé: 18 months, at least 6 in oak'), RULE('Reserva', 'Red: 36 months, at least 12 in oak. White and rosé: 24 months, at least 6 in oak'), RULE('Gran Reserva', 'Red: 60 months, at least 24 in oak and 36 in bottle'), RULE('Quality sparkling wine', 'At least 9 months on the lees')],
+                  'note': 'The oak barrels for Crianza, Reserva and Gran Reserva may hold at most 330 litres. Ageing is counted from 1 December of the harvest year.'},
+        'add': {'muscat-a-petits-grains-blancs': 'Moscatel de grano menudo', 'muscat-of-alexandria': 'Moscatel de Alejandría', 'carignan-noir': 'Samsó', 'garro': 'Garró (Mandó)', 'tempranillo-tinto': 'Ull de Llebre', 'chenin-blanc': 'Chenin'},
+        'grapes_note': 'The rule book also permits the rare red grape Querol, which has no page in this atlas yet.',
+        'note': 'Read from the 2024 version of the rule book (amendment 5).',
+        'summary': 'Light, fresh whites and rosés with fruit and flowers; light young reds, and rounder barrel-aged reds with vanilla, toast and spice.',
+        'tasting': [wine('Vino rosado', 'Rosé', 'rose', 'still', 'bright red with violet tints to onion skin', 'intense fruit and flowers', 'balanced, fresh and light', 'el color podrá oscilar entre el rojo vivo con matices violáceos y los tonos de piel de cebolla […] con intensas notas frutales y/o florales en su juventud […] Equilibrado en boca fresco y ligero.'),
+                    wine('Vino tinto', 'Red', 'red', 'still', 'deep cherry with a violet rim to ruby', 'clean fruit; vanilla, toast and spice with age', 'young: tasty and light; aged: round, soft and longer', 'Presentará aromas limpios e intensos, claramente frutales los jóvenes, y con más toques avainillados, tostados y sazonados […] Los jóvenes serán sabrosos y ligeros en boca. Redondos suaves, estructurados y con más persistencia los que fermentan y/o tienen un envejecimiento en barrica.'),
+                    wine('Vino blanco', 'White', 'white', 'still', 'pale greenish yellow to deep gold', 'fruit and flowers; vanilla or toast from wood', 'young: light and fresh; barrel-aged: richer', 'Con notas frutales y/o florales cuando sea joven […] En boca es ligero y fresco, en su versión de vino joven, y más untuoso'),
+                    wine('Vino espumoso de calidad', 'Sparkling', None, 'sparkling', None, 'fresh fruit', 'fresh, creamy and balanced', 'Presentan aromas frescos y de fruta […] En boca son frescos, cremosos y tienen un buen equilibrio entre dulzura, acidez y alcohol.'),
+                    wine('Vino dulce natural, Mistela', 'Sweet strong wine', None, 'fortified', None, 'raisins, honey, ripe fruit', 'warm, silky and long', 'Son vinos sedosos con aromas a pasas, miel, frutas maduras […] En boca acostumbran a ser cálidos, untosos y persistentes.'),
+                    wine('Vino rancio', 'Aged in contact with air', None, 'fortified', 'amber with copper glints', 'toasted nuts', 'dry and intense', 'De colores ámbar con reflejos de cobre. Con aromas y sabor a frutos secos tostados. En boca son secos e intensos.')],
+        'steps': [{'term': 'White and rosé', 'min_total_alcohol': 10, 'src': 'Blanc 10 10 […] Rosat 10 10'}, {'term': 'Red', 'min_total_alcohol': 10.5, 'src': 'Negre 10,5 10,5'},
+                  {'term': 'Red Crianza', 'min_ageing_months': 24, 'wood_months': 6, 'src': 'Crianza: el proceso de envejecimiento para los vinos tintos será de veinticuatro meses (dos años), con una permanencia mínima de seis meses en barrica de madera de roble'},
+                  {'term': 'Red Reserva', 'min_ageing_months': 36, 'wood_months': 12, 'src': 'Reserva: el proceso de envejecimiento para los vinos tintos no será inferior a los treinta y seis meses (tres años), con una permanencia mínima de doce meses en barrica'},
+                  {'term': 'Red Gran Reserva', 'min_ageing_months': 60, 'wood_months': 24, 'bottle_months': 36, 'src': 'Gran reserva: […] no será inferior a los 60 meses (cinco años), con una permanencia mínima de veinticuatro meses en barrica de madera de roble […] y un envejecimiento en botella, como mínimo, de treinta y seis meses.'},
+                  {'term': 'Sparkling wine', 'min_total_alcohol': 9.5, 'min_ageing_months': 9, 'src': 'una duración de nueve meses de envejecimiento, contado desde la fecha del tiraje hasta el degüelle'}],
+        'somm_notes': 'White and rosé Crianza and Reserva have shorter times, given under the legal rules.',
+    },
     # ---- chunk 3 ----
 }
 # well-known names that must find the page first
-REGION_NAMES = {}
-KNOWN_AS = {'viura': ['Macabeo', 'Viura', 'Macabeu'], 'xarello': ['Xarel·lo', 'Xarello', 'Pansa Blanca']}
+REGION_NAMES = {'es-getariako-txakolina': ['Txakoli', 'Txakolina', 'Chacolí', 'Txakoli de Getaria', 'Getaria']}
+KNOWN_AS = {'borracal': ['Caíño', 'Caíño Tinto', 'Borraçal'], 'courbu-blanc': ['Hondarrabi Zuri', 'Ondarrabi Zuri', 'Hondarribi Zuri', 'Courbu Blanc'], 'viura': ['Macabeo', 'Viura', 'Macabeu'], 'xarello': ['Xarel·lo', 'Xarello', 'Pansa Blanca']}
 
 
 def specification(rid, x):
@@ -164,8 +273,14 @@ def norm(t):
 
 
 def names():
+    d = load('data/grapes/borracal.json')  # the accent was on the wrong letters
+    d['display_name'] = 'Caíño Tinto'
+    (ROOT / 'data/grapes/borracal.json').write_text(json.dumps(d, ensure_ascii=False, indent=1))
+    for f in ('data/grapes/index.json', 'data/web/grapes.json'):
+        (ROOT / f).write_text((ROOT / f).read_text().replace('"Caiño tinto"', '"Caíño Tinto"'))
     search = load('data/web/search.json')
     by = {(e['k'], e['id']): e for e in search}
+    by['grape', 'borracal']['t'] = 'Caíño Tinto'
     for gid, ns in KNOWN_AS.items():
         e = by['grape', gid]
         e['a'] = sorted({*e.get('a', []), *[n for n in ns if n != e['t']]})
@@ -180,5 +295,9 @@ if __name__ == '__main__':
     for rid, x in R.items():
         specification(rid, x)
         b8.apply(rid, x)
+        if x.get('resolved'):
+            d = load(f'data/regions/{rid}.json')
+            d['grapes']['unresolved'] = [u for u in d['grapes']['unresolved'] if u['name'] not in x['resolved']]
+            (ROOT / f'data/regions/{rid}.json').write_text(json.dumps(d, ensure_ascii=False, indent=1))
     names()
     print(len(R), 'regions')

@@ -1710,6 +1710,7 @@ ICEX11 = lambda path, title: S5(f'https://www.foodswinesfromspain.com/en/{path}'
 MO_X11 = ICEX11('wine/regions/the-mediterranean-coast/montsant-do', 'Montsant DO')
 BBQ11 = ICEX11('food/articles/2026/January/bbqs-aren-t-just-for-summer--grilling-and-chilling-with-a-spanis', 'BBQs Aren’t Just for Summer')
 CHO11 = ICEX11('food/articles/2026/march/say-it-with-chocolate-and-wine---romantic-pairings-from-spain', 'Spanish chocolate and wine')
+TAULA11 = S5('https://incavi.gencat.cat/content/dam/incavi/home/coneix-el-vi-catal%C3%A0/llibres-divulgatius/a-taula-vins-catalans.pdf', 'A taula! Vins catalans, guide for restaurants (in Catalan)', 'Institut Català de la Vinya i el Vi')
 PROD11 = lambda name: {'tiers': [], 'note': f'Tiers not given: no official ranking of {name} estates exists. Any names under “Producers to know” are unranked.'}
 
 C['es-rueda'] = {
@@ -1754,10 +1755,64 @@ C['es-montsant'] = {
     'grapes': {'text': 'Red Garnacha and Cariñena lead, with white Garnacha and Macabeo among the whites. Together these four fill more than 65% of the vineyards. Tempranillo, Syrah, Merlot and Cabernet Sauvignon are also grown.', 'src': [MO_V11]},
     'levels': {'text': 'The rule book sets no quality ladder. It covers red, white and rosé wine, whites fermented on their skins, and several strong wines, dry to sweet.', 'src': [MO_PC]},
     'area': {'text': 'A horseshoe of steep, rough hills around Priorat, in the south of Catalonia. Vines grow from 50 to 700 m, on chalky clay, granite sand or slate.', 'src': [MO_X11, MO_V11, MO_PC]},
-    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': NO_DEC9('Montsant'), 'age': NO_AGE9('Montsant'),
+    'temp': {'text': '14–16 °C for full-bodied reds: the Catalan wine institute’s guide.', 'general': True, 'src': [TAULA11]}, 'glass': RED_GLASS, 'decant': NO_DEC9('Montsant'), 'age': NO_AGE9('Montsant'),
     'food': {'text': 'Grilled spring onions or other vegetables with romesco, a tomato and nut sauce. Garnacha also goes with salted dark chocolate.', 'src': [BBQ11, CHO11]},
     'try': [{'id': 'es-priorat', 'why': 'The neighbour it surrounds, with the same red grapes on slate'}, {'id': 'fr-chateauneuf-du-pape', 'why': 'Another warm home of Garnacha (Grenache)'}],
     'producers': PROD11('Montsant'),
+}
+
+from batch11_spain_italy import VA_PC, VA_H, VA_T, GE_PC, GE_O, GE_D, GE_M, CO_PC, CO_D, CO_H, CO_I
+VA_V11 = S5('https://dovaldeorras.gal/en/vinos/', 'Wines', 'Consejo Regulador DO Valdeorras')
+GOD11 = ICEX11('wine/articles/2021/february/getting-to-know-the-grapes-godello', 'Getting to Know the Grapes: Godello')
+TXF11 = ICEX11('wine/articles/2020/september/txakoli-spains-not-so-secret-weapon-for-food-wine-pairing', 'Txakoli and food')
+TXR11 = ICEX11('wine/regions/green-spain/chacoli-de-guetaria-getariako-txakolina-txakoli-de-getaria-do', 'Getariako Txakolina DO')
+CHILL11 = ICEX11('wine/news/2026/September/popular-chilled-spanish-red-wines-to-try', 'Popular chilled Spanish red wines')
+
+C['es-valdeorras'] = {
+    'checked': '2026-12-22',
+    'wine': 'Valdeorras', 'colour': 'White and red', 'grape': 'Godello, Mencía',
+    'say': [{'text': 'Valdeorras', 'ipa': '/baldeˈora̝s/ (Galician)', 'easy': 'bahl-deh-OH-rahs', 'src': [WIKT5('Valdeorras')]}],
+    'taste': {'text': 'White Godello: clean fruit, good structure and fresh acidity, with a long finish. Red Mencía: strong scent of ripe red fruit and medium acidity.', 'src': [VA_PC]},
+    'style': {'text': 'Dry whites with body as well as freshness, and balanced, fruity reds. Some are aged in oak. The rare Tostado is a sweet wine from dried grapes.', 'src': [VA_PC, VA_V11]},
+    'grapes': {'text': 'Godello is the leading white grape and Mencía the main red. Other local grapes include white Loureira, Treixadura and Dona Branca, and red Merenzao, Brancellao, Sousón and Caíño tinto.', 'src': [VA_PC]},
+    'levels': {'text': 'A wine called “Godello” is made from that grape alone; “Mencía” needs at least 85%. “Castes Nobres” needs at least 85% of the preferred local grapes.', 'src': [VA_PC]},
+    'area': {'text': 'The eastern gateway to Galicia, in the province of Ourense. Vines grow on slopes and terraces of slate, granite and limestone above the river Sil, at 300 to 700 m.', 'src': [VA_PC, VA_T]},
+    'temp': WHITE_TEMP, 'glass': WHITE_GLASS, 'decant': NO_DEC9('Valdeorras'), 'age': NO_AGE9('Valdeorras'),
+    'food': {'text': 'Godello with seafood, with dishes made with lime or coriander, or with a rich cheese.', 'src': [GOD11]},
+    'try': [{'id': 'es-bierzo', 'why': 'The next valley to the east, with the same two grapes'}, {'id': 'es-rias-baixas', 'why': 'Galicia’s fresh white from the coast'}],
+    'producers': PROD11('Valdeorras'),
+}
+C['es-getariako-txakolina'] = {
+    'checked': '2026-12-22',
+    'wine': 'Txakoli (Txakolina)', 'colour': 'Mostly white; a little rosé and red', 'grape': 'Hondarrabi Zuri, Hondarrabi Beltza',
+    'say': [{'text': 'Txakoli', 'ipa': '/t͡ʃakoˈli/ (Spanish)', 'easy': 'chah-koh-LEE', 'src': [WIKT5('txakoli')]}, {'text': 'Getaria', 'ipa': '/ɡetaɾia/ (Basque)', 'easy': 'geh-tah-ree-ah', 'src': [WIKT5('Getaria')]}],
+    'taste': {'text': 'Lemon, lime and green fruit, with lively acidity and a light sparkle. Often a little salty, with a slightly bitter finish.', 'src': [GE_PC, TXF11]},
+    'style': {'text': 'A light, fresh, low-alcohol white wine from the Basque coast, meant to be drunk young. Locally it is poured a little at a time into flat-bottomed tumblers and drunk before the sparkle fades.', 'src': [GE_PC, GE_M, TXR11]},
+    'grapes': {'text': 'White Hondarrabi Zuri makes almost all the wine; Hondarrabi Beltza is the red grape. Petit Courbu, Gros Manseng, Riesling and Chardonnay are allowed in small amounts.', 'src': [GE_PC, GE_M]},
+    'levels': {'text': 'The rule book sets no quality ladder. Labels may say “Fermentado en barrica” (fermented in barrel) or “Vendimia tardía” (late harvest).', 'src': [GE_PC]},
+    'area': {'text': 'The Basque province of Gipuzkoa in northern Spain. About 90% of the 458 hectares lie near the coast, most of all around Getaria, Aia and Zarautz. It is mild and very wet, so the vines grow high on pergolas.', 'src': [GE_D, GE_M, GE_PC]},
+    'temp': {'text': '6–10 °C.', 'src': [GE_M]},
+    'glass': {'text': 'The wine council advises a wine glass, to enjoy all the scents. The local custom is a flat-bottomed tumbler.', 'src': [GE_M, TXR11]},
+    'decant': NO_DEC9('Getariako Txakolina'),
+    'age': {'text': 'The council describes it as a young wine. No checked source says how long it keeps.', 'src': [GE_M]},
+    'food': {'text': 'Oysters, clams, grilled prawns, tuna and other fish; light tapas and snacks.', 'src': [TXF11, TXR11]},
+    'try': [{'id': 'es-rias-baixas', 'why': 'Another fresh Atlantic white made for seafood'}, {'id': 'pt-vinho-verde', 'why': 'Light, fresh white, sometimes with a light sparkle'}, {'id': 'es-bizkaiko-txakolina', 'why': 'Txakoli from the province next door'}],
+    'producers': PROD11('Getariako Txakolina'),
+}
+C['es-conca-de-barbera'] = {
+    'checked': '2026-12-22',
+    'wine': 'Conca de Barberà', 'colour': 'Red, white, rosé and sparkling', 'grape': 'Trepat, Macabeo, Parellada',
+    'say': [{'text': 'Conca de Barberà', 'na': 'The checked pages give no pronunciation, and Wiktionary shows none for this name.', 'src': [WIKT5('Conca_de_Barber%C3%A0')]}],
+    'taste': {'text': 'Red Trepat: red berries and spice, delicate and fresh. Rosés: light, fruity and fresh. Whites: light, with fine fruit scents.', 'src': [CO_I, CHILL11]},
+    'style': {'text': 'Light, fresh wines with moderate alcohol. Reds aged in barrel have more body and a longer finish. Much of the fruit also goes into Cava.', 'src': [CO_I, ICEX11('wine/regions/the-mediterranean-coast/conca-de-barbera-do', 'Conca de Barberà DO')]},
+    'grapes': {'text': 'Trepat, a red grape native to this area, leads. With white Macabeo and Parellada it fills 70% of the vineyards. Tempranillo (Ull de Llebre), Cabernet Sauvignon and Chardonnay follow.', 'src': [CO_I]},
+    'levels': {'text': 'Red Crianza ages for 2 years, Reserva for 3 and Gran Reserva for 5, each with time in oak and in bottle.', 'src': [CO_PC]},
+    'area': {'text': 'A basin ringed by mountains in southern Catalonia, between the coast and the inland plain. Vines grow at 350 to 900 m, mostly on chalky clay. Nights are cool, which keeps the wines fresh.', 'src': [CO_I]},
+    'temp': {'text': 'Young red Trepat: around 14 °C, lightly chilled. Whites and rosés: 6–8 °C, the Catalan wine institute’s general guide.', 'src': [CHILL11, TAULA11]},
+    'glass': RED_GLASS, 'decant': NO_DEC9('Conca de Barberà'), 'age': NO_AGE9('Conca de Barberà'),
+    'food': {'text': 'Lightly chilled red Trepat with mixed paella or cold pickled skewers.', 'src': [CHILL11]},
+    'try': [{'id': 'es-cava', 'why': 'Uses the same grapes, Trepat for rosé among them'}, {'id': 'es-montsant', 'why': 'Fuller Catalan reds to the south'}],
+    'producers': PROD11('Conca de Barberà'),
 }
 
 FOOD_TAGS = {'meat': 'Red meat and grills', 'poultry': 'Poultry and veal', 'pork': 'Pork and charcuterie', 'seafood': 'Fish and seafood',

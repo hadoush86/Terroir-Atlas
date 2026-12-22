@@ -62,6 +62,12 @@ ES_PLANTED = {
         ['es-cava', None, 'DOP Cava (most planted grape, Cava council)'],
         ['es-rioja', None, 'DOCa Rioja (white wines)'],
     ],
+    'trepat': [
+        ['es-conca-de-barbera', None, 'DO Conca de Barberà (dominant red grape, INCAVI)'],
+    ],
+    'courbu-blanc': [
+        ['es-getariako-txakolina', None, 'DO Getariako Txakolina (main grape, DO council)'],
+    ],
     'parellada': [
         ['es-cava', None, 'DOP Cava (one of three main grapes, Cava council)'],
         ['es-conca-de-barbera', None, 'DO Conca de Barberà (one of the main grapes, INCAVI)'],

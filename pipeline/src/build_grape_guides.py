@@ -1284,6 +1284,7 @@ ICE11 = lambda path, title: S5(f'https://www.foodswinesfromspain.com/en/{path}',
 TWELVE11 = ICE11('wine/articles/2025/twelve-grapes-for-2026--spanish-wine-spiration-for-the-holidays-', 'Twelve grapes for 2026')
 WHITES11 = ICE11('wine/articles/2017/august/spanish-white-wine-grapes', 'Spanish white wine grapes')
 CHEESE11 = ICE11('food/articles/2022/april/host-a-spanish-wine-and-cheese-party', 'Host a Spanish wine and cheese party')
+TAULA11 = S5('https://incavi.gencat.cat/content/dam/incavi/home/coneix-el-vi-catal%C3%A0/llibres-divulgatius/a-taula-vins-catalans.pdf', 'A taula! Vins catalans, guide for restaurants (in Catalan)', 'Institut Català de la Vinya i el Vi')
 COI11 = S5('https://incavi.gencat.cat/ca/coneix-el-vi-catala/denominacions-dorigen-catalanes/do-conca-de-barbera', 'DO Conca de Barberà (in Catalan)', 'Institut Català de la Vinya i el Vi')
 G.update({
 'xarello': {
@@ -1291,7 +1292,7 @@ G.update({
     'grown_in': 'Catalonia in north-east Spain, above all Penedès; the second most planted Cava grape',
     'say': {'text': 'Xarel·lo', 'ipa': '[ʃəˈɾɛl.lu] (Catalan)', 'easy': 'shuh-REL-loo', 'src': [WIKT5('xarel·lo')]},
     'taste': {'text': 'Fruity, fresh and silky when young, with good acidity and a light bitter note. Wines from old vines are fuller, with earthy and herbal notes.', 'src': [PEN11, CA_PC, TWELVE11]},
-    'serving': {'na': 'the checked wine bodies give no temperature for still Xarel·lo.', 'src': [PEN11, CAG11]},
+    'serving': {'text': 'Young white wine: 6–8 °C. White wine aged in oak: 10–13 °C (the Catalan wine institute’s general guide).', 'src': [TAULA11]},
     'food': {'text': 'Aged Manchego cheese with quince jelly.', 'src': [TWELVE11]},
     'food_tags': ['cheese'],
     'history': {'text': 'It comes from the Penedès area. The first written record is from Sitges, in 1785. With Macabeo and Parellada it makes the classic blend for Cava. DNA shows that its parents are Hebén and Brustiano Faux, the same as those of Macabeo.', 'src': [CAG11, VIVC9(13270, 'Xarello'), VIVC9(13127, 'Viura')]},
@@ -1303,7 +1304,7 @@ G.update({
     'grown_in': 'Catalonia, Rioja and Rueda, in Spain; also in southern France',
     'say': {'text': 'Macabeo', 'ipa': '/makaˈbeo/ (Spanish)', 'easy': 'mah-kah-BEH-oh', 'src': [WIKT5('macabeo')]},
     'taste': {'text': 'Flowers, apple and other white fruit, and citrus. Light, fresh and balanced; richer and fuller when aged.', 'src': [MOV11, CAG11, CHEESE11]},
-    'serving': {'na': 'the checked wine bodies give no temperature for still Macabeo.', 'src': [CAG11, MOV11]},
+    'serving': {'text': 'Young white wine: 6–8 °C. White wine aged in oak: 10–13 °C (the Catalan wine institute’s general guide).', 'src': [TAULA11]},
     'food': {'text': 'Many kinds of cheese, such as Los Cameros, a Rioja cheese made from three milks.', 'src': [CHEESE11]},
     'food_tags': ['cheese'],
     'history': {'text': 'It is thought to come from Vilafranca, in the Penedès area, and was first mentioned in 1617. DNA shows that its parents are Hebén and Brustiano Faux. It is now the most planted grape for Cava.', 'src': [CAG11, VIVC9(13127, 'Viura')]},
@@ -1314,11 +1315,54 @@ G.update({
     'grown_in': 'Catalonia in north-east Spain, above all the higher parts of Penedès; also Conca de Barberà',
     'say': {'text': 'Parellada', 'na': 'the Cava council gives no pronunciation, and Wiktionary has no entry for it.', 'src': [CAG11]},
     'taste': {'text': 'Light flowers and fruit. Fine and smooth, with a light body and moderate acidity.', 'src': [CA_PC, CAG11]},
-    'serving': {'na': 'the checked wine bodies give no temperature for still Parellada.', 'src': [CAG11]},
+    'serving': {'text': 'Young white wine: 6–8 °C. White wine aged in oak: 10–13 °C (the Catalan wine institute’s general guide).', 'src': [TAULA11]},
     'food': {'na': 'the checked wine bodies name no dishes for Parellada alone.', 'src': [CAG11, WHITES11]},
     'history': {'text': 'It was grown in Spain as early as the 14th century. DNA shows that Hebén, an old Spanish grape, is one of its parents. It is the third grape of the classic Cava blend, and makes it finer and fresher.', 'src': [CAG11, VIVC9(8938, 'Parellada')]},
     'about': {'text': 'Large bunches and thick skins. The buds open early and the grapes ripen late. It does well on high ground.', 'src': [CAG11]},
     'try': [{'id': 'es-cava', 'why': 'It gives the blend softness', 'src': [CAG11]}, {'id': 'es-conca-de-barbera', 'why': 'One of its main white grapes', 'src': [COI11]}],
+},
+})
+
+from batch11_spain_italy import CO_PC, CO_I, GE_PC, GE_M, VA_PC
+CHILL11 = ICE11('wine/news/2026/September/popular-chilled-spanish-red-wines-to-try', 'Popular chilled Spanish red wines')
+TRE11 = S5('https://www.doconcadebarbera.com/el-trepat/?lang=es', 'El Trepat (in Spanish)', 'Consejo Regulador DO Conca de Barberà')
+TXA11 = ICE11('wine/articles/2024/february/txakoli--poised-to-take-its-place-amongst-the-world-s-signature-', 'Txakoli: Poised to Take its Place')
+TXF11 = ICE11('wine/articles/2020/september/txakoli-spains-not-so-secret-weapon-for-food-wine-pairing', 'Txakoli and food')
+MVG11 = lambda path, title: S5(f'https://museovinogalicia.xunta.gal/en/o-vino/uvas-e-vinos-de-galicia/{path}', title, 'Museo do Viño de Galicia (Xunta de Galicia)')
+G.update({
+'trepat': {
+    'grown_in': 'Conca de Barberà in Catalonia, north-east Spain; almost nowhere else',
+    'say': {'text': 'Trepat', 'ipa': '[tɾəˈpat] (Catalan)', 'easy': 'truh-PAHT', 'src': [WIKT5('trepat')]},
+    'taste': {'text': 'Red berries, spice and herbs. Light and fresh, with lively acidity and moderate alcohol. As a rosé: light and fruity.', 'src': [CO_I, TRE11, CHILL11]},
+    'serving': {'text': 'Around 14 °C for young red Trepat: half an hour in the fridge. Rosé: 6–8 °C.', 'src': [CHILL11, TAULA11]},
+    'food': {'text': 'Mixed paella, or cold pickled skewers, with a lightly chilled red.', 'src': [CHILL11]},
+    'food_tags': ['seafood'],
+    'history': {'text': 'It was already recorded in Catalonia in 1871. After the vine pest phylloxera, it was replanted mainly in Conca de Barberà and vanished from the areas nearby. For a long time it made mostly rosé and pink Cava. The first red came in 1987, and reds have grown since 2004. DNA shows that Hebén, an old Spanish grape, is one of its parents.', 'src': [CO_PC, TRE11, VIVC9(12633, 'Trepat')]},
+    'about': {'text': 'A strong vine with large, compact bunches. The buds open early, so spring frost can harm it, and the grapes ripen late. It likes cool soils and does not like drought.', 'src': [TRE11]},
+    'try': [{'id': 'es-conca-de-barbera', 'why': 'Its home, for red and rosé', 'src': [CO_I]}, {'id': 'es-cava', 'why': 'It makes light, crisp pink Cava', 'src': [CAG11]}],
+},
+'courbu-blanc': {
+    'also_called': 'Ondarrabi Zuri (Basque Country), Courbu Blanc (south-west France)',
+    'grown_in': 'The Basque Country in northern Spain; also in south-west France',
+    'say': {'text': 'Hondarrabi Zuri', 'na': 'the wine council gives no pronunciation, and Wiktionary has no entry for this name.', 'src': [GE_M]},
+    'taste': {'text': 'Lemon, lime and green fruit, white flowers and a touch of sea salt. Very fresh, with lively acidity.', 'src': [TXA11, GE_PC]},
+    'serving': {'text': '6–10 °C for Txakoli from Getaria.', 'src': [GE_M]},
+    'food': {'text': 'Oysters, clams, grilled prawns and other fish and shellfish; light tapas.', 'src': [TXF11]},
+    'food_tags': ['seafood'],
+    'history': {'text': 'This is the white grape of Txakoli. It survived the 20th century on a few hectares of Basque coast. The name covers more than one variety: DNA tests on Basque vines found Courbu Blanc, Crouchen and Noah. This atlas follows the international vine catalogue, which lists the name under Courbu Blanc. Its parents are not known there.', 'src': [TXA11, GE_PC, VIVC9(3211, 'Courbu Blanc')]},
+    'about': {'text': 'A very vigorous vine that needs long pruning. On the wet coast it is trained high on pergolas, so that air reaches the bunches.', 'src': [GE_PC]},
+    'try': [{'id': 'es-getariako-txakolina', 'why': 'The classic Txakoli, by the sea', 'src': [GE_M]}, {'id': 'es-bizkaiko-txakolina', 'why': 'Txakoli in more varied styles, some aged on the lees', 'src': [TXA11]}],
+},
+'borracal': {
+    'also_called': 'Caíño, Tinta Femia (Galicia), Borraçal (Portugal)',
+    'grown_in': 'Galicia in north-west Spain and the north of Portugal',
+    'say': {'text': 'Caíño Tinto', 'na': 'the checked pages give no pronunciation, and Wiktionary has no entry for this name.', 'src': [MVG11('caino-tinto', 'Caíño tinto')]},
+    'taste': {'text': 'Young wines: strong scents of fruit and flowers, and fresh. Aged wines: cherry red, full-bodied, with ripe red berries.', 'src': [MVG11('caino-tinto', 'Caíño tinto')]},
+    'serving': {'na': 'no checked wine body gives a temperature for Caíño Tinto.', 'src': [MVG11('caino-tinto', 'Caíño tinto')]},
+    'food': {'na': 'no checked source names dishes for Caíño Tinto.', 'src': [MVG11('caino-tinto', 'Caíño tinto')]},
+    'history': {'text': 'The wine museum of Galicia calls it native to Galicia; the international vine catalogue gives Portugal as its origin. It is usually blended with grapes that have more structure. Do not confuse it with Caíño Blanco, a different, white grape.', 'src': [MVG11('caino-tinto', 'Caíño tinto'), VIVC9(1564, 'Borraçal'), MVG11('caino-branco', 'Caíño branco')]},
+    'about': {'text': 'The buds open early, so frost can harm it, and the grapes need a long season to ripen. It is sensitive to rot and mildew. The berries are round and blue-black.', 'src': [MVG11('caino-tinto', 'Caíño tinto')]},
+    'try': [{'id': 'es-valdeorras', 'why': 'One of the preferred red grapes of its rule book', 'src': [VA_PC]}],
 },
 })
 
