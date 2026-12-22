@@ -855,6 +855,78 @@ C['fr-alsace'] = {
     'producers': {'tiers': [], 'note': 'Tiers not given: no official or reliable source that ranks Alsace producers has been checked. The name under “Producers to know” comes from the CIVA, unranked.'},
 }
 
+SE_BODY = 'Conseil des Vins de Saint-Émilion'
+SEU = 'https://vins-saint-emilion.com/en/'
+SE_CDC = S5('https://info.agriculture.gouv.fr/boagri/document_administratif-2208c553-2ecb-4616-8577-5b7408762f09/telechargement', 'Cahier des charges: Saint-Émilion (arrêté of 27 July 2023)', 'INAO / Ministère de l’Agriculture (Bulletin officiel)')
+SE_TWO = S5(SEU + 'welcome-in-the-vineyard/saint-emilion-and-grand-cru/', 'Saint-Émilion and Saint-Émilion Grand Cru', SE_BODY)
+SE_CLA = S5(SEU + 'welcome-in-the-vineyard/saint-emilion-wine-classification/', 'Saint-Émilion wine classification', SE_BODY)
+CIVB6 = 'Conseil Interprofessionnel du Vin de Bordeaux (bordeaux.com)'
+CB_SE = S5('https://www.bordeaux.com/en/designations/saint-emilion-pomerol-fronsac/saint-emilion/', 'Saint-Émilion', CIVB6)
+CB_POM = S5('https://www.bordeaux.com/en/designations/saint-emilion-pomerol-fronsac/pomerol/', 'Pomerol', CIVB6)
+
+C['fr-saint-emilion'] = {
+    'checked': '2026-12-22',
+    'wine': 'Saint-Émilion', 'colour': 'red', 'grape': 'Merlot, Cabernet Franc, Cabernet Sauvignon',
+    'say': [{'text': 'Saint-Émilion', 'ipa': '[sɛ̃t‿emiljɔ̃] (French)', 'easy': 'san-tay-mee-LYOHN', 'src': [WP6('Saint-%C3%89milion', 'Saint-Émilion')]}],
+    'taste': {'text': 'Round, smooth and fresh red with red and black fruit: wild strawberry and redcurrant, with sweet spice and vanilla, sometimes leather or smoke. The tannins are silky.', 'src': [CB_SE, SE_CDC]},
+    'style': {'text': 'Supple blends led by Merlot. Cabernet Franc adds fine, lightly spicy aromas, freshness and firmer tannins; the less common Cabernet Sauvignon adds spice and staying power.', 'src': [SE_CDC]},
+    'grapes': {'text': 'Main grapes: Cabernet Franc, Cabernet Sauvignon, Carmenère, Malbec (Cot) and Merlot, with Merlot by far the most used and Cabernet Franc on almost a third of the vines. Petit Verdot may be at most 10 % of the blend.', 'src': [SE_CDC, CB_SE]},
+    'levels': {'text': 'Saint-Émilion and Saint-Émilion Grand Cru are two appellations on the same land. Grand Cru has a lower yield limit (46 against 53 hl/ha) and longer ageing. The terms Grand Cru Classé and Premier Grand Cru Classé belong to Grand Cru: the 2022 classification lists 85 estates.', 'src': [SE_TWO, SE_CLA, SE_CDC, CDC6(5903, 'Saint-Émilion Grand Cru')]},
+    'area': {'text': 'About 5,450 ha for the two appellations together, with 700 growers. Limestone plateau and slopes, with gravel in the north-west and sand and gravel by the Dordogne. The climate is mild and oceanic.', 'src': [SE_TWO, SE_CDC]},
+    'temp': {'text': '18 °C, and never above 20 °C.', 'src': [S5(SEU + 'a-taste-of-saint-emilion/serving-wine/', 'Serving wine', SE_BODY)]},
+    'glass': {'text': 'A tulip glass of 25–30 cl.', 'src': [S5(SEU + 'a-taste-of-saint-emilion/serving-wine/', 'Serving wine', SE_BODY)]},
+    'decant': {'text': 'Open a young, powerful wine at least an hour ahead, or 3–4 hours if very tannic; pour young wines into a wide carafe. Decant an old wine only just before serving, in a narrow one.', 'src': [S5(SEU + 'a-taste-of-saint-emilion/serving-wine/', 'Serving wine', SE_BODY)]},
+    'age': {'text': 'Good vintages keep 10, 15, 20 years or more.', 'src': [S5(SEU + 'a-taste-of-saint-emilion/keeping-wine/', 'Keeping wine', SE_BODY)]},
+    'food': {'text': 'Beef Wellington, duck breast with green pepper sauce, guinea fowl with apple and chestnuts, a Mediterranean vegetable tart, or salmon.', 'src': [S5(SEU + 'a-taste-of-saint-emilion/food-and-wine-matches/', 'Food and wine matches', SE_BODY)]},
+    'foods': ['meat', 'poultry', 'veg', 'seafood'],
+    'try': [{'id': 'fr-saint-emilion-grand-cru', 'why': 'The same land with stricter rules, including the classified growths'}, {'id': 'fr-pomerol', 'why': 'The neighbour, also led by Merlot'}, {'id': 'fr-pauillac', 'why': 'Bordeaux’s left bank, led by Cabernet Sauvignon'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: the official classification covers Saint-Émilion Grand Cru, not plain Saint-Émilion. The names under “Producers to know” are unranked.'},
+}
+
+C['fr-pomerol'] = {
+    'checked': '2026-12-22',
+    'wine': 'Pomerol', 'colour': 'red', 'grape': 'Merlot, Cabernet Franc, Cabernet Sauvignon',
+    'say': [{'text': 'Pomerol', 'ipa': '[pɔmʁɔl] (French)', 'easy': 'pom-ROHL', 'src': [WP6('Pomerol', 'Pomerol')]}],
+    'taste': {'text': 'Velvety and deep, with elegance and a long finish. Truffle, violet petals and red berries on the nose.', 'src': [CB_POM]},
+    'style': {'text': 'Rich, smooth reds led by Merlot, often aged 12–18 months in oak barrels, which adds to their complex aromas.', 'src': [CB_POM]},
+    'grapes': {'text': 'Vineyard: 80 % Merlot, 15 % Cabernet Franc, 5 % Cabernet Sauvignon. Malbec (Cot) and Petit Verdot are also allowed.', 'src': [CB_POM, CDC6(3329, 'Pomerol')]},
+    'levels': {'text': 'Pomerol has no official classification of its estates. The wine is aged until at least 1 November of the year after the harvest, and goes on sale from 15 November.', 'src': [CB_POM, CDC6(3329, 'Pomerol')]},
+    'area': {'text': 'A small area of 813 ha with 138 growers, only 0.7 % of the Bordeaux vineyard. Gravel mixed with clay or sand lies over a subsoil with iron-rich “crasse de fer”. The climate is mild and oceanic, with warm summers and autumns.', 'src': [CB_POM, CDC6(3329, 'Pomerol')]},
+    'temp': RED_TEMP,
+    'glass': RED_GLASS,
+    'decant': RED_DECANT,
+    'age': {'text': 'At its best after 5–10 years in the cellar.', 'src': [CB_POM]},
+    'food': {'text': 'Meats, game and fresh cheeses.', 'src': [CB_POM]},
+    'foods': ['meat', 'cheese'],
+    'try': [{'id': 'fr-lalande-de-pomerol', 'why': 'Just across the Barbanne stream, also led by Merlot'}, {'id': 'fr-saint-emilion', 'why': 'The larger neighbour, also led by Merlot'}, {'id': 'fr-fronsac', 'why': 'Nearby hills west of Libourne, also led by Merlot'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: Pomerol has never had an official classification. The names under “Producers to know” are unranked.'},
+}
+
+CP = 'ODG Châteauneuf-du-Pape (Syndicat des Vignerons)'
+CPU = 'https://www.chateauneuf.com/appellation-chateauneuf-du-pape/'
+CP_RED = S5(CPU + 'chateauneuf-du-pape-vin/chateauneuf-du-pape-vin-rouge/', 'Les rouges', CP)
+CP_WHITE = S5(CPU + 'chateauneuf-du-pape-vin/chateauneuf-du-pape-blanc/', 'Les blancs', CP)
+CP_TERR = S5(CPU + 'terroir-carte-du-vignoble/', 'Le terroir', CP)
+CP_CDC = CDC6(3028, 'Châteauneuf-du-Pape')
+
+C['fr-chateauneuf-du-pape'] = {
+    'checked': '2026-12-22',
+    'wine': 'Châteauneuf-du-Pape', 'colour': 'red, with some white', 'grape': 'Grenache, Syrah, Mourvèdre',
+    'say': [{'text': 'Châteauneuf-du-Pape', 'ipa': '[ʃɑtonœf dy pap] (French)', 'easy': 'shah-toh-NUF doo PAP', 'src': [WP6('Ch%C3%A2teauneuf-du-Pape_AOC', 'Châteauneuf-du-Pape AOC')]}],
+    'taste': {'text': 'Red: powerful and complex, with ripe fruit, blackcurrant, blackberry, spice, liquorice, prune and leather. White: white fruit and flowers such as honeysuckle, turning to honey and toast with age; fresh, long and smooth.', 'src': [CP_RED, CP_WHITE]},
+    'style': {'text': 'Generous, structured reds, about 95 % of the wine, and full, expressive whites. The soil matters: rounded pebbles give round, structured reds, sand gives finer ones with silky tannins, and limestone suits the whites.', 'src': [CP_CDC, CP_TERR]},
+    'grapes': {'text': 'Eighteen varieties are allowed, often planted together, and Grenache dominates. Whites are mostly Grenache Blanc, Clairette and Roussanne. No shares are set.', 'src': [CP_CDC]},
+    'area': {'text': 'About 3,200 ha in five communes between Avignon and Orange, with some 320 growers. Hot, dry and windy: under 650 mm of rain and about 2,800 hours of sun a year. The famous rounded stones store the day’s heat and release it at night.', 'src': [CP_CDC, CP_TERR]},
+    'temp': {'text': 'Red: about 15 °C when young, 17 °C for older vintages. White: 11–12 °C when young, 13–14 °C for old vintages.', 'src': [CP_RED, CP_WHITE]},
+    'glass': RED_GLASS,
+    'decant': RED_DECANT,
+    'age': {'text': 'Reds can be enjoyed from two years and live for decades. Whites are lovely at 2–3 years, and also have great ageing potential.', 'src': [CP_RED, CP_WHITE]},
+    'food': {'text': 'Red: red meat, lamb, game and spicy Asian dishes. Young white: fine fish, shellfish, white meat and foie gras. Mature white: fattened chicken, ceps, truffles, and old Comté, Beaufort or Roquefort.', 'src': [CP_RED, CP_WHITE]},
+    'foods': ['meat', 'poultry', 'seafood', 'cheese'],
+    'try': [{'id': 'fr-gigondas', 'why': 'A neighbouring Grenache-based Rhône cru'}, {'id': 'fr-vacqueyras', 'why': 'Another southern Rhône cru led by Grenache'}, {'id': 'fr-lirac', 'why': 'Across the Rhône, with similar grapes'}],
+    'producers': {'tiers': [], 'note': 'Tiers not given: Châteauneuf-du-Pape has no official classification of its estates. The names under “Producers to know” are unranked.'},
+}
+
 FOOD_TAGS = {'meat': 'Red meat and grills', 'poultry': 'Poultry and veal', 'pork': 'Pork and charcuterie', 'seafood': 'Fish and seafood',
              'pasta': 'Pasta and pizza', 'veg': 'Salads and vegetables', 'cheese': 'Cheese'}
 

@@ -968,11 +968,13 @@ export async function grapeSheet(id) {
 
   const cleanParents = (o.parents || []).filter(x => x && !/see below|bibliography to pedigree/i.test(x));
   const parentsText = cleanParents.map(x => esc(titleCase(x))).join(' × ') + (cleanParents.length && o.pedigree_note ? ` (${esc(o.pedigree_note)})` : '');
+  const mutationText = `Not a cross: a natural mutation of ${o.mutation_of}`;
   const begGlanceRows = [
     gg?.also_called ? `<dt>Also called</dt><dd>${esc(gg.also_called)}</dd>` : '',
     originCountry ? `<dt>Origin</dt><dd>${esc(originCountry)}</dd>` : '',
     gg?.grown_in ? `<dt>Grown mainly in <span class="typ">typical</span></dt><dd>${esc(gg.grown_in)}</dd>` : '',
     cleanParents.length ? `<dt>Parents</dt><dd>${parentsText}</dd>`
+      : o.mutation_of ? `<dt>Parents</dt><dd>${esc(mutationText)}</dd>`
       : o.pedigree_note ? `<dt>Parents</dt><dd>Not recorded in VIVC</dd>` : '',
     SKIN_WORD[g.berry_colour] ? `<dt>Berry colour</dt><dd>${esc(SKIN_WORD[g.berry_colour])}</dd>` : '',
   ].filter(Boolean).join('');
@@ -980,6 +982,7 @@ export async function grapeSheet(id) {
     ${gg?.also_called ? `<dt>Also called</dt><dd>${esc(gg.also_called)}</dd>` : ''}
     ${gg?.grown_in ? `<dt>Grown mainly in <span class="typ">typical</span></dt><dd>${esc(gg.grown_in)}</dd>` : ''}
     ${cleanParents.length ? `<dt>Parents (DNA)</dt><dd>${parentsText}</dd>`
+      : o.mutation_of ? `<dt>Parents (DNA)</dt><dd>${esc(mutationText)}, confirmed by DNA markers (VIVC)</dd>`
       : o.pedigree_note ? `<dt>Parents (DNA)</dt><dd class="na">${esc(o.pedigree_note)}</dd>`
       : `<dt>Parents (DNA)</dt><dd class="na">Not available: no DNA-confirmed parent varieties recorded in VIVC.</dd>`}
     ${o.pedigree_as_given ? `<dt>Pedigree as given</dt><dd>${esc(o.pedigree_as_given)}</dd>` : ''}

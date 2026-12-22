@@ -102,9 +102,13 @@ FR_PLANTED = {
         ['fr-moulin-a-vent', None, 'Moulin-à-Vent AOC (a Beaujolais cru, Inter Beaujolais)'],
         ['fr-fleurie', None, 'Fleurie AOC (a Beaujolais cru, Inter Beaujolais)'],
     ],
+    'aligote': [
+        ['fr-bouzeron', None, 'Bouzeron AOC (only Aligoté, BIVB)'],
+        ['fr-bourgogne-aligote', None, 'Bourgogne Aligoté AOC (BIVB)'],
+    ],
 }
 for gid, rows in [*ES_PLANTED.items(), *IT_PLANTED.items(), *FR_PLANTED.items()]:
-    existing = {x[0] for x in out[gid]}
+    existing = {x[0] for x in out.setdefault(gid, [])}
     for row in rows:
         if row[0] not in existing:
             out[gid].append(row)

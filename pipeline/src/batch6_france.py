@@ -13,6 +13,20 @@ CDC = lambda n, name: S(f'https://ec.europa.eu/geographical-indications-register
 STYLE_TAIL = ' Style names are as the specification gives them; the English labels and grape rules are our translation.'
 
 
+MONTHS = dict(zip('janvier février mars avril mai juin juillet août septembre octobre novembre décembre'.split(), 'January February March April May June July August September October November December'.split()))
+
+
+def english_months(o):
+    """English month names in the notes and version lines (the original French texts are left alone)."""
+    if isinstance(o, dict):
+        return {k: v if k == 'original' else english_months(v) for k, v in o.items()}
+    if isinstance(o, list):
+        return [english_months(v) for v in o]
+    if isinstance(o, str):
+        return re.sub(r'\b(' + '|'.join(MONTHS) + r') (?=\d{4}\b)', lambda m: MONTHS[m[1]] + ' ', o)
+    return o
+
+
 def load(p):
     return json.loads((ROOT / p).read_text())
 
@@ -59,10 +73,74 @@ R = {
     },
 }
 
+# ---------------------------------------------------------------- Chunk 2: Saint-Émilion, Pomerol, Châteauneuf-du-Pape
+BO = lambda uid, title: S(f'https://info.agriculture.gouv.fr/boagri/document_administratif-{uid}/telechargement', f'Cahier des charges: {title}', "INAO / Ministère de l'Agriculture (Bulletin officiel)")
+SE_CDC = BO('2208c553-2ecb-4616-8577-5b7408762f09', 'Saint-Émilion (arrêté of 27 July 2023)')
+CVSE = 'Conseil des Vins de Saint-Émilion'
+SE_HIS = S('https://vins-saint-emilion.com/en/unesco-heritage/the-history-of-saint-emilion-winegrowing/', 'The history of Saint-Émilion winegrowing', CVSE)
+SE_CLA = S('https://vins-saint-emilion.com/en/welcome-in-the-vineyard/saint-emilion-wine-classification/', 'Saint-Émilion wine classification', CVSE)
+CIVB = 'Conseil Interprofessionnel du Vin de Bordeaux (CIVB)'
+FCP = 'ODG Châteauneuf-du-Pape (Syndicat des Vignerons)'
+CP_HIS = S('https://www.chateauneuf.com/appellation-chateauneuf-du-pape/histoire-chateauneuf-du-pape/', 'Histoire', FCP)
+
+
+def fix_saint_emilion(d):
+    """The EU register files the Saint-Émilion Grand Cru specification (attachment 5991) under plain Saint-Émilion.
+    Take year, version and key rules from the right document, published by the ministry of agriculture."""
+    d['classification']['spec_version'] = {'text': 'Cahier des charges approved by the arrêté of 27 July 2023 (JORF 9 August 2023)', 'year': 2023, 'sources': [SE_CDC],
+        'note': 'The copy linked in the EU register under this name is the text of Saint-Émilion Grand Cru, so the ministry’s own copy is used here.'}
+    d['styles']['rules'] = {'max_yield_hl_ha': 65.0, 'min_planting_density_vines_ha': 5500.0, 'irrigation': 'allowed',
+        'yields': [{'wine': '', 'wine_en': 'all wines', 'base_hl_ha': 53.0, 'ceiling_hl_ha': 65.0}],
+        'yields_source': {**SE_CDC, 'note': 'Version approved on 27 July 2023; later amendments may change these figures.'},
+        'irrigation_rule': 'may_be_authorised_D645-5', 'irrigation_source': SE_CDC,
+        'note': 'Aged until at least 31 March, and sold from 15 April, of the year after the harvest. Petit Verdot may be at most 10% of the vineyard and of the blend. Saint-Émilion Grand Cru, with stricter rules, is a separate appellation on the same land; the classified growths belong to it.'}
+
+
+R.update({
+    'fr-saint-emilion': {
+        'year': (1936, 'AOC recognised by the decree of 14 November 1936. (The decree of 7 October 1954 created the separate Saint-Émilion Grand Cru.)', [SE_CDC, SE_HIS]),
+        'body': CVSE,
+        'history': ('Vines probably arrived with the Romans, and the poet Ausonius is thought to have lived here. The town takes its name from the monk Émilion, a hermit who died in the 8th century. In 1152 Eleanor of Aquitaine’s marriage brought the region under English rule; the Charter of Falaise of 1199 gave the town its rights and its council, the Jurade, and trade with England made the vineyard grow. The port of Libourne opened the way for shipping from 1269. English and Dutch demand doubled the vineyard in the early 18th century. In 1884 growers founded the first wine-growers’ union in France here.',
+                    [('1199', 'Charter of Falaise; the Jurade is founded'), ('1884', 'First wine-growers’ union in France'), ('1931', 'First cooperative winery in the Bordeaux region'), ('1936', 'AOC Saint-Émilion'), ('1954', 'Saint-Émilion Grand Cru becomes an appellation of its own'), ('1955', 'First classification of the estates'), ('1999', 'UNESCO lists the Jurisdiction of Saint-Émilion as World Heritage')], [SE_CDC, SE_HIS, SE_CLA]),
+        'wine': 'Saint-Émilion is a still, dry red wine.\n\nAnalysis: natural alcohol at least 11% vol; total alcohol after enrichment at most 13.5% vol. Wine sold in bulk or bottled holds at most 0.30 g/L of malic acid and at most 3 g/L of fermentable sugar (glucose and fructose). In wine sold in bulk, volatile acidity is at most 0.79 g/L, expressed as acetic acid, and total sulphur dioxide at most 140 mg/L.\n\nMerlot, by far the main variety, gives the wine its deep red colour, richness, complex aromas of red and black fruit, and suppleness, roundness and silky tannins.',
+        'link': 'The area lies east of Libourne, around the town of Saint-Émilion: a limestone plateau above the Dordogne to the south, bounded by the Barbanne stream to the north. It covers eight communes and part of Libourne, in the Gironde.\n\nAlong the Dordogne valley stands a first line of steep slopes, cut by combes, valleys shaped like amphitheatres. The medieval limestone town was built in one of them, facing south. The rim of the plateau reaches 100 m.\n\nIn the middle lies a plateau of Tertiary starfish limestone (calcaire à astéries). Its soils vary: thin, light limestone soils west of the town, mostly thin clay-limestone to the east, and a rather thick silty clay cover in the centre. Around it, the soft rock called molasse du Fronsadais crops out on the slopes, steeper to the south and west, usually under limestone soils of clay and silt.\n\nIn the north-west the ground is sandy, with subsoils that are in places extremely rich in clay. Near Pomerol, on the Figeac terrace, there is a series of gravel ridges. In the south, by the Dordogne, lie gravels, sands and silts.\n\nStone has always been quarried here, leaving about 100 km of galleries under the town and its plateaus. Many serve as cellars: a constant 12 to 16 °C and the right humidity suit wine well.',
+        'styles': {'Saint-Emilion': 'Dry red'},
+        'rule': 'Mainly Cabernet Franc, Cabernet Sauvignon, Carmenère, Malbec (Cot) and Merlot, with Merlot by far the most used; Petit Verdot at most 10%',
+        'note': 'Saint-Émilion Grand Cru is a separate appellation with a page of its own.', 'more_src': [SE_CDC], 'fix': [fix_saint_emilion],
+    },
+    'fr-pomerol': {
+        'year': (1936, 'AOC recognised by the decree of 8 December 1936.', [CDC(3329, 'Pomerol')]),
+        'body': CIVB,
+        'history': ('Two Roman roads crossed the plateau, but the vineyard really grew from the 12th century, when the Knights Hospitaller of Saint John set up a house here. Its hospice was a stop for pilgrims to Santiago de Compostela. The Hundred Years’ War destroyed the vines. In the middle of the 18th century growers renewed the vineyard: a report of 7 May 1761 shows a Libourne merchant replacing white grapes with Malbec, Cabernet Franc and Merlot. After phylloxera, at the end of the 19th century, Merlot became dominant. Merchants from the Corrèze and the Libourne–Paris railway then carried the wines to northern France and Belgium.',
+                    [('1761', 'Report describes a vineyard replanted with red grapes'), ('1900', 'Growers form the Syndicat Viticole et Agricole'), ('1928', 'Court ruling of 29 December sets the limits of the name'), ('1936', 'AOC Pomerol')], [CDC(3329, 'Pomerol')]),
+        'wine': 'Pomerol is a still, dry red wine.\n\nAnalysis: natural alcohol at least 11% vol; total alcohol after enrichment at most 13.5% vol. Wine sold in bulk or bottled holds at most 0.30 g/L of malic acid and at most 2 g/L of fermentable sugar (glucose and fructose). In wine sold in bulk, volatile acidity, expressed as acetic acid, is at most 0.79 g/L until 31 July of the year after the harvest and at most 0.97 g/L after that; total sulphur dioxide is at most 140 mg/L.',
+        'link': 'The area takes in the commune of Pomerol and the northern part of Libourne, in the north-east of the Gironde. It borders Saint-Émilion to the south-east, and the Barbanne stream separates it from Lalande-de-Pomerol to the north.\n\nThe land is rather flat and slopes gently towards the valley of the Isle, where that river meets the Dordogne. The Isle once wore away the older limestone completely, then left layers of gravel and sand from the Massif Central, in terraces running north to south. The high terrace, at 30 to 40 m, has reddened sand, grit and pebbles over clays rich in smectite. The middle terraces, at 20 to 25 m, hold sand, grit and pebbles in sandy clay. The slopes below carry sandy-clay and gravelly material washed down from above.\n\nThe climate is temperate and oceanic, with small swings in temperature, evened out further by the two rivers. Being in the north-east of the Gironde adds a continental touch: warmer summers and autumns, which help the grapes ripen.\n\nThe landscape is plain and even, covered in vines on gentle ground, dotted with châteaux and humbler houses of white limestone, under the spire of the village church.\n\nTwo Roman roads crossed the plateau. That period marks the start of wine drinking in Gaul and the planting of vines.',
+        'styles': {'Pomerol': 'Dry red, aged until at least 1 November of the year after the harvest'},
+        'rule': 'Cabernet Franc, Cabernet Sauvignon, Malbec (Cot), Merlot and Petit Verdot; no shares are set',
+        'note': 'The grape list and ageing rule are from the cahier des charges. Pomerol has no official classification.', 'more_src': [CDC(3329, 'Pomerol')],
+    },
+    'fr-chateauneuf-du-pape': {
+        'year': (1936, 'AOC recognised by the decree of 15 May 1936.', [CDC(3028, 'Châteauneuf-du-Pape')]),
+        'body': FCP,
+        'history': ('The vineyard probably goes back at least to the 11th century. It grew in the 14th century, when the popes lived in Avignon; John XXII (1316–1334) built the castle whose ruins still stand, and helped make the wine known. Trade took off in the 18th century, with wine sent across France and to Italy, Germany, England and the United States. In 1923 the growers and Baron Le Roy de Boiseaumarié formed a union to defend the name. In 1929 a court in Avignon fixed the area, the grapes, the minimum strength and the sorting of the harvest: a model for the French appellation system.',
+                    [('1817', 'The village council bans mixing in grapes from elsewhere'), ('1870', 'Around this year, Joseph Ducos studies what each grape variety brings'), ('1923', 'First growers’ union, with Baron Le Roy'), ('1929', 'Avignon court ruling of 28 June sets the rules'), ('1936', 'AOC Châteauneuf-du-Pape'), ('1937', 'The embossed bottle is created')], [CDC(3028, 'Châteauneuf-du-Pape'), CP_HIS]),
+        'wine': 'Châteauneuf-du-Pape is a still, dry wine, red or white.\n\nAnalysis: natural alcohol at least 12.5% vol; whites may not pass 14.5% vol total alcohol after enrichment. Fermentable sugar (glucose and fructose) is at most 3 g/L when natural alcohol is below 14% vol, and at most 4 g/L from 14% up. Reds hold at most 0.4 g/L of malic acid when bottled, at most 18.37 milliequivalents per litre of volatile acidity, and a modified colour intensity of at least 4.\n\nThe wines come from a list of eighteen grape varieties, often planted together in the same plot.',
+        'link': 'The area lies in the Rhône corridor, on the left bank of the river, about 15 km north of Avignon and west of the Comtat Venaissin plain. It covers five communes of the Vaucluse: Bédarrides, Châteauneuf-du-Pape, Courthézon, Orange and Sorgues.\n\nIt rests on marine molasse, a soft Miocene rock, set against thick Urgonian limestone in the west, which forms a plateau at about 100 m. At the end of the Pliocene the Rhône covered this plateau with coarse deposits. These “Villafranchian terraces”, the emblem of Châteauneuf-du-Pape, are made of rounded stones from the Alps, often large and often in deep layers. The soils are stony, with many rounded pebbles in reddish clay. In the north-east the molasse comes to the surface as sandy soils (safres) and red sandstone.\n\nThe climate is Mediterranean, under the influence of the Mistral, a cold, dry north wind that clears the sky and cuts the rain to less than 650 mm a year. This is one of the driest parts of the Rhône valley, with about 2,800 hours of sun a year.\n\nThe vineyard probably goes back at least to the 11th century. It spread from the 14th century, when the popes settled in Avignon, above all under John XXII (1316–1334), who had the castle built and did much for the vineyard and the name of its wines.',
+        'styles': {'Châteauneuf-du-Pape rouge': 'Dry red', 'Châteauneuf-du-Pape blanc': 'Dry white'},
+        'rule': {'Châteauneuf-du-Pape rouge': 'Any of the 18 permitted varieties; Grenache dominates the vineyard (no shares are set)', 'Châteauneuf-du-Pape blanc': 'Mainly Grenache Blanc, Clairette and Roussanne (no shares are set)'},
+        'note': 'The specification lists one set of 18 varieties for both colours.', 'more_src': [CDC(3028, 'Châteauneuf-du-Pape')],
+    },
+})
+
 VIVC_NONE = lambda n, name: f'Not available: VIVC (passport {n}) records no DNA-confirmed parent varieties for {name}, only that it has a parent–offspring link to another variety.'
 GRAPES = {
     'viognier': VIVC_NONE(13106, 'Viognier'),
     'semillon': VIVC_NONE(11480, 'Sémillon'),
+}
+# colour mutations: not a cross, so there are no two parents to name (VIVC, read 2026-12-22)
+MUTATIONS = {
+    'pinot-gris': 'Pinot Noir',
+    'gewuerztraminer': 'Savagnin Rose',
 }
 
 if __name__ == '__main__':
@@ -86,7 +164,7 @@ if __name__ == '__main__':
             d['gaps']['checked'] = ACC
         for f in x.get('fix', []):
             f(d)
-        (ROOT / p).write_text(json.dumps(d, ensure_ascii=False, indent=1))
+        (ROOT / p).write_text(json.dumps(english_months(d), ensure_ascii=False, indent=1))
         p = f'data/wines/{rid}.json'
         w = load(p)
         for s in w['styles']['list']:
@@ -102,5 +180,10 @@ if __name__ == '__main__':
         p = f'data/grapes/{gid}.json'
         d = load(p)
         d['origin']['pedigree_note'] = note
+        (ROOT / p).write_text(json.dumps(d, ensure_ascii=False, indent=1))
+    for gid, of in MUTATIONS.items():
+        p = f'data/grapes/{gid}.json'
+        d = load(p)
+        d['origin']['mutation_of'] = of
         (ROOT / p).write_text(json.dumps(d, ensure_ascii=False, indent=1))
     print(len(R), 'regions,', len(GRAPES), 'grapes')

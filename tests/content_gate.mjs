@@ -361,6 +361,14 @@ const EXPECTED_SEARCH = [
   ['Sémillon', 'grape', 'semillon'],
   ['Semillon', 'grape', 'semillon'],
   ['Gamay', 'grape', 'gamay-noir'],
+  ['Saint-Émilion', 'region', 'fr-saint-emilion'],
+  ['Saint-Emilion', 'region', 'fr-saint-emilion'],
+  ['Pomerol', 'region', 'fr-pomerol'],
+  ['Châteauneuf-du-Pape', 'region', 'fr-chateauneuf-du-pape'],
+  ['Pinot Gris', 'grape', 'pinot-gris'],
+  ['Gewürztraminer', 'grape', 'gewuerztraminer'],
+  ['Gewurztraminer', 'grape', 'gewuerztraminer'],
+  ['Aligoté', 'grape', 'aligote'],
   ['Yantai', 'region', 'cn-yantai-pu-tao-jiu'],
   ['Bourgogne', 'region', 'fr-bourgogne'],
   ['Burgundy', 'region', 'fr-bourgogne'],
@@ -400,6 +408,7 @@ const EXPECTED_ORIGIN = [
   ['corvina-veronese', 'IT'], ['aglianico', 'IT'], ['calabrese', 'IT'],
   ['garganega', 'IT'], ['glera', 'IT'], ['verdicchio-bianco', 'IT'],
   ['viognier', 'FR'], ['semillon', 'FR'], ['gamay-noir', 'FR'],
+  ['pinot-gris', 'FR'], ['gewuerztraminer', 'DE'], ['aligote', 'FR'],
 ];
 for (const [gid, iso] of EXPECTED_ORIGIN) {
   const gObj = JSON.parse(fs.readFileSync(path.join(ROOT, `data/grapes/${gid}.json`), 'utf8'));
@@ -599,8 +608,8 @@ for (const gid of b5Grapes) {
 const FR_GARBLE_RE = /\bquiet,? (?:and |dry |white |red |ros[eé] )*wines?\b|\bquiet, (?:white|red)|peaks peak|\bMarnous\b|\bmarnous\b|impermeable marne|\bressault\b|comma oysters|controlled designation of origin|fermentable sugar content \(glucose \+|milliequivalents per litre, or|Detailed information on the geographical area|Description of (?:the )?(?:natural|human) factors|\b(?:janvier|février|mars|avril|juin|juillet|août|septembre|octobre|novembre|décembre) \d{4}/;
 for (const bad of ['The wines are quiet, white, red', 'hills whose peaks peak between', 'small comma oysters', 'by decree of 14 novembre 1936']) if (!FR_GARBLE_RE.test(bad)) hits.push(`French garble self-test FAILED to catch "${bad}"`);
 for (const ok of ['still, dry white wines', 'decree of 14 November 1936']) if (FR_GARBLE_RE.test(ok)) hits.push(`French garble self-test: false alarm on "${ok}"`);
-const b6Regions = ['fr-chablis', 'fr-sancerre', 'fr-alsace'];
-const b6Grapes = ['viognier', 'semillon', 'gamay-noir'];
+const b6Regions = ['fr-chablis', 'fr-sancerre', 'fr-alsace', 'fr-saint-emilion', 'fr-pomerol', 'fr-chateauneuf-du-pape'];
+const b6Grapes = ['viognier', 'semillon', 'gamay-noir', 'pinot-gris', 'gewuerztraminer', 'aligote'];
 const FOUR = ['Taste', 'Serving', 'Food pairings', 'Story and history'];
 for (const rid of b6Regions) {
   const rec = JSON.parse(fs.readFileSync(path.join(ROOT, `data/regions/${rid}.json`), 'utf8'));
@@ -612,7 +621,8 @@ for (const rid of b6Regions) {
   }
   const yr = rec.classification?.year_created;
   if (!yr?.value || !rec.history?.sources?.length) hits.push(`b6:${rid}: founding year or sourced history missing`);
-  if (FR_GARBLE_RE.test(yr?.note || '')) hits.push(`b6:${rid}: French left in the founding note`);
+  const noTexts = JSON.stringify({ ...rec, official_texts: null }).match(FR_GARBLE_RE);
+  if (noTexts) hits.push(`b6:${rid}: French left in the record: "${noTexts[0]}"`);
   if (cur.grape.split(',').length > 3) hits.push(`b6:${rid}: more than 3 main grapes for Beginner`);
   if (cur.checked !== '2026-12-22') hits.push(`b6:${rid}: curated page not re-checked`);
   const html = await Panel.regionSheet(rid, null);

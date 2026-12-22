@@ -534,7 +534,7 @@ G.update({
         'taste': {'text': 'Round and full, with low acidity and a long finish: pear, quince, mango and apricot, with honey and acacia blossom. In sweet wines it is silky and rich, with candied fruit and spice.', 'src': [CB_SEM, CB_STY]},
         'serving': {'text': 'General guide for white wine: 10–12 °C for lively whites, 12–14 °C for fuller ones, in a stemmed white-wine glass. Great sweet wines keep for 10–20 years or more.', 'src': [BIVB_T5, BIVB_G5, CB_STY]},
         'food': {'text': 'Sweet wines: foie gras, blue cheese, roast chicken, spiced dishes and fruit desserts. Dry, rounded blends: grilled fish, seafood, poultry and risotto.', 'src': [CB_SAU, CB_STY]},
-        'history': {'text': 'The star of Bordeaux’s sweet wines. In Sauternes, morning fog from the Ciron river and afternoon sun bring noble rot, and the grapes are picked by hand in several passes. Sauternes and Barsac are the only white wines in the famous 1855 classification.', 'src': [CB_SEM, CB_SAU]},
+        'history': {'text': 'The star of Bordeaux’s sweet wines. In Sauternes, morning fog from the Ciron river and afternoon sun bring noble rot, and the grapes are picked by hand in several passes. Sauternes wines are the only whites in the famous 1855 classification.', 'src': [CB_SEM, CB_SAU]},
         'about': {'text': 'Moderately vigorous and fairly early to ripen; sensitive to spring frost and summer drought. It makes up a little over 40 % of Bordeaux’s white vineyard. Noble rot (Botrytis cinerea) dries the berries and concentrates sugar and aroma: one vine then gives barely a glass of wine. Usually blended with Sauvignon Blanc, which adds freshness, and Muscadelle.', 'src': [CB_SEM, CB_ALL]},
         'try': [
             {'id': 'fr-sauternes', 'why': 'Sweet wine from noble-rot Sémillon', 'src': [CB_SAU]},
@@ -556,6 +556,57 @@ G.update({
         ],
     },
 })
+
+# Batch 6, chunk 2: Pinot Gris, Gewürztraminer, Aligoté
+CIVA6 = 'Conseil Interprofessionnel des Vins d’Alsace (CIVA)'
+AG = 'https://www.vinsalsace.com/en/tastes-and-colours/grapes-varieties/'
+AL_PG = S5(AG + 'powerful-and-intense/pinot-gris-dalsace/', 'Pinot Gris d’Alsace', CIVA6)
+AL_GW = S5(AG + 'powerful-and-intense/gewurztraminer-dalsace/', 'Gewurztraminer d’Alsace', CIVA6)
+AL_BR = S5('https://www.vinsalsace.com/assets/files/pro-formateurs/6941/d8-gb-2020_bat.pdf', 'Alsace wines (brochure, 2020)', CIVA6)
+AL_FD = S5('https://www.vinsalsace.com/assets/files/pro-formateurs/6935/accord_mets-vins_alsace__c10_gb.pdf', 'Alsace wines with food (chart, 2019)', CIVA6)
+BV_ALI = S5('https://www.bourgogne-wines.com/wine-and-terroir/our-grape-varietals-our-colors/aligote/aligote-a-100-bourgogne-varietal,2799,10609.html', 'Aligoté: a 100% Bourgogne varietal', 'BIVB (Bureau Interprofessionnel des Vins de Bourgogne)')
+
+G.update({
+    'pinot-gris': {
+        'grown_in': 'Alsace in France; also California and British Columbia',
+        'say': {'text': 'Pinot Gris', 'ipa': '/ˌpiːnoʊ ˈɡriː/', 'easy': 'pee-noh GREE', 'src': [WP5('Pinot_gris', 'Pinot gris')]},
+        'taste': {'text': 'As made in Alsace: full, round and velvety, with a long finish. Often smoky, with dried fruit, apricot, honey, beeswax and gingerbread, kept in balance by good acidity.', 'src': [AL_PG]},
+        'serving': {'text': 'As in Alsace: 8–10 °C, in a long-stemmed tulip glass. Give it a little time in the glass to open up.', 'src': [AL_BR, AL_PG]},
+        'food': {'text': 'Foie gras, roast pork or veal, duck and game, mushrooms and risotto, tagine with prunes or apricots, and rich cheeses such as Comté, Beaufort and Gruyère.', 'src': [AL_PG]},
+        'history': {'text': 'Originally from Burgundy. A legend says Baron Lazare de Schwendi brought it to Alsace from Tokaj in Hungary around 1565, but grape experts doubt that his vines were Pinot Gris. The wine was long sold as Tokay d’Alsace, then Tokay Pinot Gris, and only as Pinot Gris since 1 April 2007.', 'src': [AL_PG]},
+        'about': {'text': 'A natural mutation of Pinot Noir with greyish-pink to greyish-blue berries, small in tight bunches. The white wine it gives can be powerful, and can match dishes that usually call for a red.', 'src': [VIVC5(9275, 'PINOT GRIS'), AL_PG]},
+        'try': [
+            {'id': 'fr-alsace', 'why': 'Rich, smoky Pinot Gris, named on the label', 'src': [AL_PG]},
+        ],
+    },
+    'gewuerztraminer': {
+        'also_called': 'Gewurztraminer (the spelling used in Alsace)',
+        'grown_in': 'Alsace in France; also California',
+        'say': {'text': 'Gewürztraminer', 'ipa': '[ɡəˈvʏʁtstʁaˌmiːnɐ] (German)', 'easy': 'guh-VURTS-trah-mee-ner', 'src': [WP5('Gew%C3%BCrztraminer', 'Gewürztraminer')]},
+        'taste': {'text': 'As made in Alsace: very aromatic, with lychee, passion fruit, pineapple, mango, rose, citrus and spice. Rich and full-bodied, with gentler freshness than other Alsace wines.', 'src': [AL_GW]},
+        'serving': {'text': 'As in Alsace: 8–10 °C, in a long-stemmed tulip glass.', 'src': [AL_BR]},
+        'food': {'text': 'Spicy or sweet-and-sour dishes from Asia, India, Mexico or Morocco; strong cheeses such as Munster, Maroilles and Livarot; apricot tart or crème caramel. Also good on its own as an aperitif.', 'src': [AL_GW]},
+        'history': {'text': 'An especially aromatic selection of the old Traminer Rose, grown in Alsace for a very long time. In the past the wine was simply called Traminer, and was a little less powerful. The name Gewürztraminer means “spicy Traminer”.', 'src': [AL_GW]},
+        'about': {'text': 'Small, pink to light red berries in rather loose, small bunches; the juice has a light musky scent. The pink skin deepens the colour of the white wine. Its close relative Savagnin Rose makes Klevener de Heiligenstein, a speciality of the Barr area.', 'src': [AL_GW, VIVC5(12609, 'GEWUERZTRAMINER')]},
+        'try': [
+            {'id': 'fr-alsace', 'why': 'Rich, very aromatic Gewurztraminer, named on the label', 'src': [AL_GW]},
+        ],
+    },
+    'aligote': {
+        'grown_in': 'Burgundy, with more than 1,800 of France’s 2,000 hectares',
+        'say': {'text': 'Aligoté', 'ipa': '[a.li.ɡɔ.te] (French)', 'easy': 'ah-lee-goh-TAY', 'src': [S5('https://fr.wiktionary.org/wiki/aligot%C3%A9', '“aligoté”, pronunciation', 'Wiktionary (CC BY-SA 4.0)', 'reliable')]},
+        'taste': {'text': 'Fresh, dry white with lively acidity and a touch of salt: white fruit and blossom, peach, lemon, green apple, hazelnut and acacia.', 'src': [BV_ALI]},
+        'serving': {'text': 'General guide for lively white wine: 10–12 °C, in a stemmed white-wine glass. Lovely young, but it can be kept for a few years.', 'src': [BIVB_T5, BIVB_G5, BV_ALI]},
+        'food': {'text': 'Oysters, shellfish and sea bass, poultry or roast pork, and fresh or aged cheese such as Crottin de Chavignol. A classic aperitif.', 'src': [BV_ALI]},
+        'history': {'text': 'It appeared in Burgundy in the 17th century. Until phylloxera struck in the late 19th century, it grew next to Chardonnay even in Corton-Charlemagne and Montrachet. The appellation Bourgogne Aligoté was created in 1937, and in 1997 Bouzeron became the only village appellation for Aligoté alone.', 'src': [BV_ALI]},
+        'about': {'text': 'A natural cross of Gouais Blanc and Pinot, which makes it a close relative of Chardonnay. Its grapes are bigger and more plentiful than Chardonnay’s. Mostly aged briefly in steel tanks, though some growers use oak.', 'src': [BV_ALI, VIVC5(312, 'ALIGOTE')]},
+        'try': [
+            {'id': 'fr-bouzeron', 'why': 'The only village appellation made just from Aligoté', 'src': [BV_ALI]},
+            {'id': 'fr-bourgogne-aligote', 'why': 'Grown all over Burgundy', 'src': [BV_ALI]},
+        ],
+    },
+})
+
 
 if __name__ == '__main__':
     PRICE_KEY = re.compile(r'price|cost|budget|prix|preis|precio|prezzo', re.I)
