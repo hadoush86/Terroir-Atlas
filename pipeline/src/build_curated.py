@@ -1325,6 +1325,58 @@ C['gr-santorini'].update({
     'try': [{'id': 'gr-plagies-melitona', 'why': 'Assyrtiko in a northern Greek blend'}, {'id': 'gr-chandakas-candia', 'why': 'Assyrtiko and Vidiano whites from Crete'}, {'id': 'gr-kyklades', 'why': 'The regional wine of the Cyclades, the islands around it'}],
     'producers': NO_TIERS8('Santorini'),
 })
+# ---- Batch 8, chunk 3: Nemea, Naoussa, Crete ----
+NEM8, NAO8, CRE8 = EU8('10693', 'PDO-GR-A1573 (Nemea)'), EU8('11098', 'PDO-GR-A1610 (Naoussa)'), EU8('11872', 'PGI-GR-A1605 (Crete)')
+WON8 = lambda page, title: S5(f'https://www.winesofnaoussa.com/en/{page}.html', title, 'Winemakers and Winegrowers Association of Naoussa')
+WOC8 = lambda path, title: S5(f'https://www.winesofcrete.gr/{path}/', title, 'Wines of Crete (Winemakers’ Network of Crete)')
+C['gr-nemea'] = {
+    'checked': '2026-12-22',
+    'wine': 'Nemea reds', 'colour': 'Red: mostly dry, some sweet', 'grape': 'Agiorgitiko',
+    'say': [{'text': 'Nemea', 'ipa': '/neˈme.a/', 'easy': 'neh-MEH-ah', 'src': [WIKT5('Νεμέα')]}],
+    'taste': {'text': 'Fresh red fruit, above all redcurrant. Oak-aged wines turn to plum jam and fig, with pepper and clove. Soft and rich, with gentle tannins.', 'src': [NEM8, WOG8('varieties/agiorgitiko', 'Agiorgitiko')]},
+    'style': {'text': 'From juicy young reds to deep, firm ones aged in oak. Rare sweet versions are fortified or made from dried grapes.', 'src': [NEM8, WOG8('varieties/agiorgitiko', 'Agiorgitiko')]},
+    'grapes': {'text': 'Only Agiorgitiko. Nemea has 7,400 acres of it, about 3,000 ha.', 'src': [NEM8, WOG8('regions/corinthia', 'Corinthia')]},
+    'levels': {'text': 'No vineyard ranking. Réserve means at least two years of ageing and Grande Réserve at least four, partly in oak barrels.', 'src': [NEM8]},
+    'area': {'text': 'The largest Greek zone for protected wines, in the north-east of the Peloponnese. Vines climb from a warm plain to cool mountain slopes at about 850 m, so styles differ a lot.', 'src': [NEM8, WOG8('regions/corinthia', 'Corinthia')]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': NA('Not available: no checked source gives decanting advice for Nemea.'),
+    'age': {'text': 'Wines with a short time in oak keep for about five years; the most structured ones keep longer.', 'src': [WOG8('varieties/agiorgitiko', 'Agiorgitiko')]},
+    'food': {'text': 'A flexible red for a wide range of dishes and for shared, family-style meals. The checked sources name no single classic dish.', 'src': [WOG8('varieties/agiorgitiko', 'Agiorgitiko'), WOG8('greek-wine-modern-gastronomy', 'Greek Wine & Modern Gastronomy')]},
+    'try': [{'id': 'gr-argolida', 'why': 'Agiorgitiko from the region next door'}, {'id': 'gr-naousa', 'why': 'Greece’s other great red, firmer and sharper'}, {'id': 'gr-dafnes', 'why': 'Reds from Crete, dry or sweet from sun-dried grapes'}],
+    'producers': NO_TIERS8('Nemea'),
+}
+C['gr-naousa'] = {
+    'checked': '2026-12-22',
+    'wine': 'Naoussa reds', 'colour': 'Red: mostly dry', 'grape': 'Xinomavro',
+    'say': [{'text': 'Naoussa', 'ipa': '/ˈnausa/', 'easy': 'NAH-oo-sah', 'src': [WIKT5('Νάουσα')]}],
+    'taste': {'text': 'Sour cherry, strawberry, tomato and olive, with spice. High acidity and firm, grippy tannins. With age: dried fruit, mushroom and truffle.', 'src': [WON8('xinomavro', 'Xinomavro: the grape of Naoussa PDO'), NAO8]},
+    'style': {'text': 'Pale in colour but strong in structure. Some cellars pick early and age the wine long in barrel; others go for riper fruit, deeper colour and softer tannins.', 'src': [WON8('xinomavro', 'Xinomavro: the grape of Naoussa PDO')]},
+    'grapes': {'text': 'Only Xinomavro.', 'src': [NAO8]},
+    'levels': {'text': 'No official vineyard ranking. Réserve means at least two years of ageing and Grande Réserve at least four, partly in oak barrels.', 'src': [NAO8, WON8('region', 'The Naoussa PDO zone')]},
+    'area': {'text': 'About 500 ha in northern Greece, on the lower slopes of Mount Vermio, mostly at 150–400 m. The mountain keeps summers mild, so grapes ripen slowly and are picked from mid-September through October.', 'src': [WON8('region', 'The Naoussa PDO zone')]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': NA('Not available: no checked source gives decanting advice for Naoussa.'),
+    'age': {'text': 'Well-made wines can develop for decades.', 'src': [WON8('xinomavro', 'Xinomavro: the grape of Naoussa PDO')]},
+    'food': {'text': 'Roast lamb is the classic. Also moussaka, grilled meat, pork, mushrooms, aubergine and dishes in tomato sauce.', 'src': [WON8('xinomavro', 'Xinomavro: the grape of Naoussa PDO')]},
+    'foods': ['meat', 'pork'],
+    'try': [{'id': 'gr-amyntaio', 'why': 'Xinomavro from a higher, cooler place, also rosé and sparkling'}, {'id': 'gr-goumenissa', 'why': 'Xinomavro blended with Negoska'}, {'id': 'gr-rapsani', 'why': 'A Xinomavro blend from the slopes of Mount Olympus'}],
+    'producers': NO_TIERS8('Naoussa'),
+}
+C['gr-kriti'] = {
+    'checked': '2026-12-22',
+    'wine': 'Cretan whites, reds and rosés', 'colour': 'White, red and rosé; dry to sweet', 'grape': 'Vidiano, Vilana, Kotsifali',
+    'say': [{'text': 'Crete', 'ipa': '/ˈkɹiːt/', 'easy': 'kreet', 'src': [WIKT5('Crete')]}, {'text': 'Κρήτη (Kriti)', 'ipa': '/ˈkri.ti/', 'easy': 'KREE-tee', 'src': [WIKT5('Κρήτη')]}],
+    'taste': {'text': 'Whites: flowers, citrus and fresh fruit. Reds: plum, redcurrant and sweet spice, round and lively. Rosés: strawberry, cherry and rose.', 'src': [CRE8]},
+    'style': {'text': 'A wide family of wines, from light and dry to sweet, made from local grapes alone or blended with international ones.', 'src': [CRE8, WOC8('en/crete/pgi-crete', 'P.G.I. Crete')]},
+    'grapes': {'text': 'Whites from Vidiano, Vilana, Thrapsathiri, Dafni and Plyto; reds from Kotsifali, Liatiko, Mandilaria and Romeiko. International grapes such as Syrah and Cabernet Sauvignon are allowed too.', 'src': [CRE8, WOC8('en/crete/pgi-crete', 'P.G.I. Crete')]},
+    'levels': {'text': 'A regional wine name (PGI) for the whole island. Smaller places such as Peza, Archanes, Dafnes and Siteia have protected names of their own with stricter rules.', 'src': [WOC8('en/crete/pgi-crete', 'P.G.I. Crete'), CRE8]},
+    'area': {'text': 'The largest and southernmost Greek island, hot, dry and sunny. Most vineyards lie on the north side, where sea winds cool them, some as high as 1,000 m.', 'src': [CRE8, WOG8('regions/crete', 'Crete'), WOC8('en/crete/pgi-crete', 'P.G.I. Crete')]},
+    'temp': {'text': 'General guide: 10–12 °C for lively whites, 12–14 °C for fuller whites, 16–17 °C for reds.', 'general': True, 'src': [BIVB_TEMP]}, 'glass': NO_GLASS,
+    'decant': NA('Not available: no checked source gives decanting advice for Cretan wines.'),
+    'age': {'text': 'Vidiano whites are thought to keep five years or more. The checked sources give no figure for the other wines.', 'src': [WOG8('varieties/vidiano', 'Vidiano')]},
+    'food': {'text': 'Vidiano whites suit seafood pasta and charcoal-grilled fish. The checked sources name no dishes for the reds.', 'src': [WOG8('varieties/vidiano', 'Vidiano')]},
+    'foods': ['seafood'],
+    'try': [{'id': 'gr-chandakas-candia', 'why': 'Protected wines from around Heraklion, with Vidiano and Vilana'}, {'id': 'gr-dafnes', 'why': 'Reds from the local Liatiko'}, {'id': 'gr-santorini', 'why': 'Dry Assyrtiko from the volcanic island to the north'}],
+    'producers': NO_TIERS8('Crete'),
+}
 FOOD_TAGS = {'meat': 'Red meat and grills', 'poultry': 'Poultry and veal', 'pork': 'Pork and charcuterie', 'seafood': 'Fish and seafood',
              'pasta': 'Pasta and pizza', 'veg': 'Salads and vegetables', 'cheese': 'Cheese'}
 

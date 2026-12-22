@@ -122,6 +122,7 @@ R = {
                  'Οίνος Λευκός Ξηρός: Ελάχιστος φυσικός αλκοολικός τίτλος: 12,0 % vol. […] Περιεκτικότητα σε ολικά σάκχαρα: 0-4 g/l. Ολική οξύτητα έκφραση σε τρυγικό οξύ (g/l): Ελάχιστη 5,5 […]. 1. Όψη: Λαμπερό πρασινοκίτρινο χρώμα. 2. Οσμή: Σύνθετη μύτη με αρώματα κίτρινων φρούτων νότες φλούδας πορτοκαλιού και λεμονιού και τη χαρακτηριστική μεταλλικότητα στο φόντο. 3. Γεύση: Πλούσια γεύση με οξύτητα που το ισορροπεί και του δίνει σκελετό, εξασφαλίζοντάς του δροσερή επίγευση. Οίνος Λευκός Φυσικώς Γλυκύς Λιαστός: Ελάχιστος φυσικός πριν το λιάσιμο αλκοολικός τίτλος: 15,0% vol. Ελάχιστος φυσικός μετά το λιάσιμο αλκοολικός τίτλος: 21,0% vol. […] Ελάχιστος αποκτημένος αλκοολικός τίτλος: 9,0 % vol […]. 1. Όψη: Πορτοκαλοκίτρινο με χρυσαφί ανταύγειες, που με τη διάρκεια της παλαίωσης οι ανταύγειες γίνονται καφέ.'),
         'link': ('Santorini has one of the oldest vineyards in the world: vines have been grown here for at least 3,500 years. The vineyard covers about 1,300 hectares, from the sea up to terraces at 300 metres.\n\nThe climate is typically Mediterranean, with much sun, hot, dry summers and mild winters. Only 300–370 mm of rain falls in a year. Almost the whole island is volcanic ash, pumice and lava. The soil is sandy, with very little clay and few nutrients; it is rich in potassium, but the vines can take up little of it, and this keeps the acidity of the wines high.\n\nIn summer, sea mist rises over the crater rim and eases the drought. Strong north winds, the meltemia, dry the grapes by day; at night the volcanic soil takes in moisture. Growers prune the vines low, in the shape of a wreath, so that the grapes grow inside it, safe from the wind. The vines stand on their own roots, because phylloxera never harmed them here.',
                  'Η Σαντορίνη διαθέτει έναν από τους πιο παλιούς αμπελώνες σε όλο το κόσμο που έχει τις ρίζες του από τα προϊστορικά χρόνια. Η παράδοση στην αμπελουργία, υφίσταται εδώ και τουλάχιστον 3.500 χρόνια. […] Η έκταση του αμπελώνα είναι περίπου 13.000 στρέμματα. Ξεκινά ομαλά από τη θάλασσα και καταλήγει με αναβαθμίδες μέχρι ύψος 300 μέτρα. Το κλίμα της περιοχής είναι το τυπικό μεσογειακό με έντονη ηλιοφάνεια, με ζεστά και ξηρά καλοκαίρια και ήπιους χειμώνες. […] Το συνολικό ύψος ετήσιας βροχόπτωσης είναι 300 - 370 mm. Το σύνολο σχεδόν της Σαντορίνης αποτελείται από τριτογενείς αποθέσεις θηραϊκής γης, κίσηρη και λάβα. Το έδαφος της Σαντορίνης είναι αμμώδες […]. Είναι επίσης φτωχό σε οργανική ουσία […]. […] τις ανάγκες των φυτών σε νερό ανακουφίζουν οι ομίχλες που δημιουργούνται από την εξάτμιση της θάλασσας και σκεπάζουν το νησί, ανεβαίνοντας από την καλντέρα. Παράλληλα όμως το νησί μαστιγώνεται ανελέητα και από τους βόρειους ανέμους, τα μελτέμια, που εμποδίζουν τη συσσώρευση υγρασίας πάνω στα σταφύλια μέσα στην ημέρα. […] οι σαντορινιοί κλαδεύουν τα αμπέλια με έναν τέτοιο τρόπο, ώστε να παίρνουν το σχήμα στεφανιού και τα σταφύλια να μεγαλώνουν στο εσωτερικό του. […] Τα πρέμνα του αμπελώνα είναι αυτόριζα, δεν είναι εμβολιασμένα σε αμερικάνικα υποκείμενα αμπέλου.'),
+        'grapes_note': 'Every variety the rule book permits. It names two of them, Assyrtiko and Roditis, as main grapes, but dry Santorini must be at least 75% Assyrtiko.',
         'styles': {'Οίνος Λευκός Ξηρός': 'Dry white wine', 'Οίνος Λικέρ Από Λιασμένα Σταφύλια (Vinsanto)': 'Vinsanto, fortified: sweet wine from sun-dried grapes, aged at least 24 months in oak', 'Οίνος Λευκός Φυσικώς Γλυκύς Λιαστός (Vinsanto)': 'Vinsanto, naturally sweet: from sun-dried grapes, aged at least 24 months in oak', 'Νυχτέρι': 'Nykteri: a traditional label term the rule book lists without describing'},
         'rule': {'Νυχτέρι': 'Not stated for this term'},
         'rules': {'max_yield_hl_ha': 60, 'max_yield_kg_ha': 8000,
@@ -130,6 +131,61 @@ R = {
         'note': 'Vinsanto covers both the naturally sweet wine from sun-dried grapes and the fortified one. Nykteri is only listed as a traditional term.',
         'summary': None,
         'somm_notes': 'For the naturally sweet wine the natural alcohol shown is the minimum before drying (15% vol); after drying it is 21%. The rule book names Vinsanto and Nykteri among the traditional terms and describes only the first.',
+    },
+    # ---- chunk 3 ----
+    'gr-nemea': {
+        'spec': EU('10693', 'PDO-GR-A1573 (Nemea)'), 'body': None,
+        'year': (1971, 'Royal Decree 539 of 4 August 1971. The rule book also mentions a law of 1932 on the first Greek names of origin.', [EU('10693', 'PDO-GR-A1573 (Nemea)')]),
+        'history': ('In ancient times this was the land of Phlius, a city that put symbols of Dionysus, the god of wine, on its coins. Visitors to the Nemean Games drank its wine. Later the main village was called Agios Georgios (Saint George), and both the wine and the grape became “Agiorgitiko”. Travellers in the 18th and 19th centuries praised this dark, strong wine. The village took the name Nemea in 1923.',
+                    [(1923, 'The village of Agios Georgios is renamed Nemea'), (1971, 'Royal Decree 539 creates the protected name')], [EU('10693', 'PDO-GR-A1573 (Nemea)')]),
+        'wine': ('Dry and semi-sweet reds need at least 11% vol of alcohol and 3.5 g/l of acidity. The dry wine has at most 4 g/l of sugar, the semi-sweet 17.5 to 45 g/l.\n\nThe dry red is bright and deep in colour, with purple and violet glints when young and brick or brown tones after long ageing. Young wines smell strongly of fresh red fruit, above all redcurrant. Wines matured in barrel smell of plum jam and fig, with black pepper, clove and allspice. The taste is balanced, soft and rich, with a long finish.\n\nThe fortified sweet wines have 15 to 22% vol. The naturally sweet wine comes from dried grapes and has at least 9% vol. These wines are deep red with brick and brown tones. They smell of sour cherry preserve, dried figs and plums, raisins, cinnamon and clove.',
+                 '1. Οίνος Ερυθρός Ξηρός - Ελάχιστος φυσικός αλκοολικός τίτλος: 11.0 % vol […] Περιεκτικότητα σε ολικά σάκχαρα: Μέγιστη 4,0 g/l. Ολική οξύτητα έκφραση σε τρυγικό οξύ (g/l): Ελάχιστη 3,5 […]. 2. Οίνος Ερυθρός Ημίγλυκος […] Περιεκτικότητα σε ολικά σάκχαρα: 17,5 – 45,0 gr/l […]. Όψη: φωτεινό, βαθύχρωμο ερυθρό με πορφυρές, ιώδεις και κυανές ανταύγειες στους φρέσκους οίνους και σπανιότερα με κεραμιδί ή καφέ αποχρώσεις, όταν ο οίνος έχει παλαιώσει επί μακρύ χρονικό διάστημα. Οσμή: […] Τα νεαρά κρασιά από αγιωργίτικο έχουν έντονα αρώματα φρέσκων κόκκινων φρούτων με πιο εμφανές το Φραγκοστάφυλο. Τα κρασιά που έχουν ωριμάσει σε βαρέλι έχουν βαθύ χρώμα, ενώ η μύτη τους αποκαλύπτει συμπυκνωμένα και πολυσύνθετα αρώματα κόκκινων φρούτων που παραπέμπουν σε μαρμελάδα δαμάσκηνο, σύκο αλλά και αρώματα μπαχαρικών με επικρατέστερα το μαύρο πιπέρι, το γαρύφαλλο και το μπαχάρι. Γεύση: αρμονικά ισορροπημένη γεύση, με μαλακό και πλούσιο σώμα και αρωματική επίγευση μακράς διάρκειας. […] Οίνοι Λικέρ […] Αποκτημένος αλκοολικός τίτλος: 15,0 – 22,0 % vol. […] Οίνος από λιασμένα σταφύλια […] Αποκτημένος αλκοολικός τίτλος: 9.0 % vol. […] fruit confit (ξερά σύκα, ξερά δαμάσκηνα, σταφίδες) και μπαχαρικά όπως κανέλα & γαρίφαλο.'),
+        'link': ('The vineyards lie between 200 and 850 metres, most of them on slopes. The climate is typically Mediterranean, with a yearly mean of 17 °C and 750 mm of rain. Soils are moderately alkaline and fairly rich in limestone.\n\nThe zone falls into three height bands: the plain (200–320 m), the slopes (320–550 m) and the mountains (550–850 m). The plain is picked from about mid-September. The slopes follow, and the mountains come 20 to 25 days later. Colour and acidity change from band to band, so each suits different kinds of wine.\n\nThe rule book calls Agiorgitiko the noblest grape of southern Greece. High mountains surround the plateau, and until 1960 there were no roads for vehicles. For a long time the grape grew almost nowhere else.\n\nEvery vintage goes before an official tasting panel. Wines that fail may not be sold as Nemea.',
+                 'Η ζώνη παραγωγής είναι αρκετά εκτεταμένη αρχίζοντας από υψόμετρο 200 μέτρων και φθάνοντας μέχρι τα 850 μέτρα. Οι περισσότεροι αμπελώνες της περιοχής εκτείνονται σε πλαγιές. Το κλίμα της περιοχής είναι το τυπικό μεσογειακό κλίμα, με μέση ετήσια θερμοκρασία 17°C, και μέση ετήσια βροχόπτωση 750mm. Τα εδάφη των αμπελώνων είναι μέσης περιεκτικότητας σε οργανική ουσία, με μέτρια αλκαλικά pH, και με σχετικά υψηλή περιεκτικότητα σε ανθρακικό ασβέστιο. […] Στη πρώτη ζώνη (ορεινή) κατατάσσονται αμπελώνες που βρίσκονται σε υψόμετρο 550-850 μέτρα. […] Η δεύτερη ζώνη (ημιορεινή) περιλαμβάνει τις πλαγιές και εκτείνεται σε υψόμετρο 320-550 μέτρα ενώ η τρίτη ζώνη (πεδινή) περιλαμβάνει αμπελώνες σε υψόμετρο 200-320 μέτρα. Ο τρυγητός ξεκινάει περίπου μετά τα μέσα του Σεπτέμβρη στην πεδινή ζώνη […]. Η ποικιλία Αγιωργίτικο θεωρείται ως η ευγενέστερη ποικιλία της Νοτίου Ελλάδας. […] οι οίνοι κάθε χρονιάς υποβάλλονται σε οργανοληπτική εξέταση από θεσμοθετημένη επιτροπή. Οίνοι που δεν ανταποκρίνονται στις σχετικές προδιαγραφές, δεν μπορούν να διατεθούν ως οίνοι Π.Ο.Π. ΝΕΜΕΑ.'),
+        'styles': {'Οίνος Ερυθρός Ξηρός': 'Dry red wine'},
+        'rules': {'max_yield_hl_ha': 96, 'max_yield_kg_ha': 12000, 'ageing': [RULE('Réserve (Epilegmenos)', 'Dry red: at least 2 years, with 12 months in oak barrels and 6 in bottle'), RULE('Grande Réserve (Eidika Epilegmenos)', 'Dry red: at least 4 years, with 18 months in oak barrels and 18 in bottle')],
+                  'vineyard_practice': 'Bush vines or rows on wires, pruned short.',
+                  'note': 'All wines may use up to 12,000 kg of grapes per hectare. That gives at most 96 hl/ha of still wine, 114.4 hl/ha of fortified wine (99 for vin doux naturel) and 75.6 hl/ha of wine from dried grapes.'},
+        'note': 'Agiorgitiko is the only grape in the rule book. Terms such as “Old Reserve” (Palaiotheis Epilegmenos) are listed without a definition and are left out.',
+        'summary': None,
+        'somm_notes': 'No grape shares are stated; Agiorgitiko is the only variety listed. Sun-dried wine: natural alcohol 14% vol before drying, 17.6% after. Dry wine is fermented below 30 °C.',
+    },
+    'gr-naousa': {
+        'spec': EU('11098', 'PDO-GR-A1610 (Naoussa)'), 'body': None,
+        'year': (1971, 'Royal Decree 502 of 16 July 1971.', [EU('11098', 'PDO-GR-A1610 (Naoussa)')]),
+        'history': ('A tax register of 1528 already lists vineyards here. A French traveller wrote in 1831 that Naoussa wine was to Macedonia what Burgundy was to France. Around 1900 it travelled to central and eastern Europe and to Alexandria. Then phylloxera, the vine pest, and two world wars destroyed the vineyards. Replanting began in the late 1960s, and in 1971 Naoussa became a protected name.',
+                    [(1528, 'Tax register lists Naoussa as a place of vineyards'), (1831, 'Cousinéry compares its wine with Burgundy'), (1971, 'Royal Decree 502 creates the protected name'), (1987, 'Naoussa is named an International City of Vine and Wine')],
+                    [EU('11098', 'PDO-GR-A1610 (Naoussa)'), S('https://www.winesofnaoussa.com/en/region.html', 'The Naoussa PDO zone: history, Vermio, climate, soils', 'Winemakers and Winegrowers Association of Naoussa')]),
+        'wine': ('Naoussa is always red. It may be dry (up to 4 g/l of sugar), semi-dry (4.5 to 17.5 g/l) or semi-sweet (17.5 to 45 g/l). Each needs at least 11% vol of alcohol and 3.5 g/l of acidity.\n\nA classic dry Naoussa has high acidity, medium colour and a quiet scent of tomato paste and olive. Its tannins are hard at first and need time to soften. Some sites give deeper colour, more fruit and a softer feel.\n\nIn short: ruby to deep red, with brown glints when old. The nose joins tomato and olive to red fruit, spice, dried plum, smoke and nuts. The body is full, with structure and finesse, and the wine can age for a long time.',
+                 'Οίνος ερυθρός ξηρός, ημίξηρος, ημίγλυκος. […] Μια περιγραφή η οποία χαρακτηρίζει μια κλασσική Νάουσα είναι ότι πρόκειται για οίνο με υψηλή οξύτητα, μέτριας έντασης χρώμα, διακριτικό άρωμα που κυριαρχείται από φυτικούς χαρακτήρες (ντοματοπολτός, ελιά), σκληρές και πολλές φορές επιθετικές τανίνες, που απαιτούν περισσότερο χρόνο παλαίωσης για να «μαλακώσουν». […] Όψη: έντονο κόκκινο, ρουμπινί έως και βαθυκόκκινο χρώμα, καστανές ανταύγειες στην παλαίωση. Οσμή: πολύπλοκα αρώματα που συνδυάζουν τους τυπικούς χαρακτήρες ντοματοπολτού και ελιάς με αυτά των κόκκινων φρούτων και μπαχαρικών, αποξηραμένου δαμάσκηνου, καπνού και ξηρών καρπών ενώ κατά την παλαίωση αναπτύσσεται σύνθετο μπουκέτο. Γεύση: σώμα γεμάτο, με δομή, φινέτσα και αρωματική ένταση που διαρκεί, μεγάλη επιδεκτικότητα στην παλαίωση.'),
+        'link': ('The name of the grape means “sour-black”, and it fits: the wine has much acidity and much tannin. The grapes are rather poor in colour, so the tannins do most of the work. They make the wine sturdy and let it age for many years. With time it gains scents of plum, jam and honey.\n\nThe climate is Mediterranean with a continental touch. About 650 mm of rain falls a year, mostly in autumn and winter. A soil and climate study split the zone into 13 soil areas and six climate areas. The warmest lies at Trilofos and Stenimachos, at 100–150 metres. The coldest lies at Fytia and in the hills above Naoussa, over 350 metres up, where the vines bud late.\n\nThe soils are mostly medium to heavy and hold water well. Beneath them lie many kinds of rock, among them limestone, marl, schist, serpentine and river gravel. Most soils are neutral to alkaline; a few in the Polla Nera area are acid.',
+                 'Τα υφιστάμενα επιστημονικά δεδομένα για την ποικιλία τεκμηριώνουν την άποψη ότι η ονομασία της «ξινό-μαύρο» συνάδει με τα βασικά χαρακτηριστικά των σταφυλιών και των οίνων της. […] Ο έντονα τανικός χαρακτήρας της ποικιλίας προσδιορίζει το «ρωμαλέο» χαρακτήρα των οίνων της και καθιστά δυνατή τη μακρόχρονη παλαίωσή τους. […] Τα εδάφη της περιοχής είναι κυρίως μέσης ως βαριάς μηχανικής σύστασης με μεγάλη υδατοχωρητικότητα […]. Τα εδάφη της ζώνης είναι στην πλειονότητά τους ουδέτερης ως αλκαλικής αντίδρασης (με εξαίρεση κάποιες περιοχές των Πολλών Νερών […]). Η μελέτη όλων των διαθέσιμων χαρακτηριστικών του εδάφους, επέτρεψε τη διάκριση της ζώνης σε 13 υποπεριοχές. […] Το κλίμα της περιοχής χαρακτηρίζεται […] ως εύκρατο μεσογειακό, με τάσεις ηπειρωτικού κλίματος. Οι βροχοπτώσεις φθάνουν τα 650 mm, και κατανέμονται κυρίως στη διάρκεια του φθινοπώρου-χειμώνα […]. […] συνηγορούν στη διάκριση της αμπελουργικής ζώνης σε 6 «κλιματικές» περιοχές.'),
+        'styles': {'Οίνος Ερυθρός Ξηρός': 'Dry red wine'},
+        'rules': {'max_yield_hl_ha': 80, 'max_yield_kg_ha': 10000, 'ageing': [RULE('Réserve (Epilegmenos)', 'Dry red: at least 2 years, with 12 months in oak barrels and 6 in bottle'), RULE('Grande Réserve (Eidika Epilegmenos)', 'Dry red: at least 4 years, with 18 months in oak barrels and 18 in bottle')],
+                  'vineyard_practice': 'Bush vines or rows on wires, pruned short.', 'note': 'Maximum yield is 80 hl/ha (10,000 kg/ha). The rules set no minimum ageing for standard Naoussa.'},
+        'note': 'Xinomavro is the only grape in the rule book. “Old Reserve” (Palaiotheis Epilegmenos) is listed without a definition and is left out. Rosé, white and sparkling wines from the area cannot be called Naoussa.',
+        'summary': None,
+        'somm_notes': 'Semi-dry and semi-sweet wines also need 11% vol natural alcohol. No grape shares are stated; Xinomavro is the only variety listed. Fermentation stays below 30 °C.',
+    },
+    'gr-kriti': {
+        'spec': EU('11872', 'PGI-GR-A1605 (Crete)'), 'body': None,
+        'year': (1989, 'Ministerial decision of 1 September 1989.', [EU('11872', 'PGI-GR-A1605 (Crete)'), S('https://www.winesofcrete.gr/en/crete/pgi-crete/', 'P.G.I. Crete', 'Wines of Crete (Winemakers’ Network of Crete)')]),
+        'history': ('Vines have been grown on Crete for about 4,000 years. The oldest known grape press, more than 3,500 years old, was found at Vathypetro. The laws of ancient Gortyn already had rules for vineyards. In Roman times sweet Cretan wine was shipped far and wide: a jar found in Pompeii is marked “excellent Cretan wine” in Latin. Exports peaked under Venice, with over 20,000 barrels a year by 1415, and fell after the Ottoman conquest of 1669.',
+                    [(1415, 'More than 20,000 barrels exported each year'), (1669, 'Ottoman conquest; wine exports decline'), (1989, 'Crete becomes a protected regional wine name')], [EU('11872', 'PGI-GR-A1605 (Crete)')]),
+        'wine': ('Crete makes white, red and rosé wine from dry to sweet, plus fortified wine and wine from sun-dried grapes. A dry white needs at least 10.5% vol of alcohol, a dry rosé 11% and a dry red 11.5%.\n\nWhites are bright and pale yellow, with lively scents of flowers and citrus and a fresh, fruity taste. Reds are bright purple-red and smell of sweet spice, plum and redcurrant; they feel round and lively. Rosés smell of rose, strawberry, pomegranate and cherry.\n\nFortified wines have 15 to 22% vol and smell of dried fruit. Wine from sun-dried grapes is deep red with brown glints, sweet and full, with at least 10% vol.',
+                 '1. Οίνος λευκός ξηρός - Ελάχιστος αποκτημένος αλκοολικός τίτλος: 10.5% Vol. […] Λευκοκίτρινο λαμπερό χρώμα. Ντελικάτα και ζωηρά αρώματα λουλουδιών με νότες εσπεριδοειδών […]. Στόμα με φρουτώδη φρεσκάδα και ευχάριστη δροσιά. 1. Οίνος Ερυθρός ξηρός - Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11.5 % Vol. […] Λαμπερό πορφυρό χρώμα. Αρώματα γλυκών μπαχαρικών, δαμάσκηνου και φραγκοστάφυλου. […] 1. Οίνος Ερυθρωπός ξηρός - Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11,0 % Vol. […] Λαμπερό ροζέ χρώμα. Ελκυστικές ευωδίες τριαντάφυλλου συνδυασμένες με αρώματα φράουλας, ροδιού, κερασιού και νύξεις μπανάνας. […] Οίνοι λικέρ: Aποκτημένος αλκοολικός τίτλος: 15.0 – 22,0 % Vol. […] Οίνος Λιαστός: Βαθύ ερυθρό χρώμα με καφέ ανταύγειες. […] Ισορροπημένη γεύση, γλυκιά, με γεμάτο στόμα και αρωματική επίγευση με διάρκεια.'),
+        'link': ('Most vineyards lie on the north side of the island, where sea winds from the north and north-east cool them. They stand on plains and high plateaus, up to 1,000 metres. Most vines now grow in rows, but many old bush vines remain.\n\nThree mountain ranges, the White Mountains, Ida and Dikti, cross Crete from west to east. They form large plateaus and gorges, and with them an endless variety of vineyard sites.\n\nThe climate is very hot and dry. The sun shines on 70% of the days in a year, and less than 50 mm of rain falls in summer. The seas to the north and south soften the heat, and so does height.\n\nHot, sunny weather at the end of summer is ideal for drying grapes. Fortified wines and wines from sun-dried grapes make up 10–15% of the island’s output.',
+                 'Οι αμπελώνες στην Κρήτη εντοπίζονται κυρίως στη βόρεια πλευρά, η οποία δέχεται την ευνοϊκή επίδραση των βόρειων-βορειοανατολικών θαλασσινών ανέμων. Έτσι συγκεντρώνονται κυρίως σε πεδινές εκτάσεις και οροπέδια, σε υψόμετρο έως και 1.000μ. και είναι πλέον διαμορφωμένοι σε γραμμικά σχήματα, αν και διατηρούνται ακόμη πολλά παραδοσιακά κύπελλα. Οι οροσειρές των Λευκών Ορέων, της Ίδης και της Δίκτυς, με πολλές δεκάδες κορυφές, διατρέχουν την Κρήτη, από δύση προς ανατολή, σχηματίζοντας μεγάλα οροπέδια και χαράδρες και δημιουργώντας μια ατελείωτη ποικιλομορφία από αμπελοτόπια. Το ιδιαίτερα ξηροθερμικό κλίμα της Κρήτης, με την ηλιοφάνεια να καλύπτει το 70% των ημερών του έτους και την ελάχιστη θερινή βροχόπτωση (μικρότερη από 50mm), μετριάζεται από τη γειτνίαση με το Κρητικό πέλαγος στο βορρά και το Λυβικό στο νότο […] και από το υψόμετρο […]. […] Σήμερα η παραγωγή τους αντιπροσωπεύει το 10 – 15% της συνολικής παραγωγής οίνων της περιοχής.'),
+        'eu_categories': ['Wine', 'Liqueur Wine', 'Wine From Raisined Grapes'],
+        'add': {'assyrtiko': 'Assyrtiko', 'cabernet-sauvignon': 'Cabernet Sauvignon'},
+        'grapes_note': 'Every variety the rule book permits. It names two of them, Assyrtiko and Cabernet Sauvignon, as main grapes.',
+        'styles': {'Οίνος λευκός ξηρός': 'Dry white wine', 'Οίνος λευκός ημίξηρος': 'Semi-dry white wine', 'Οίνος λευκός ημίγλυκος': 'Semi-sweet white wine', 'Οίνος λευκός γλυκός': 'Sweet white wine',
+                   'Οίνος Ερυθρός ξηρός': 'Dry red wine', 'Οίνος Ερυθρός ημίξηρος': 'Semi-dry red wine', 'Οίνος Ερυθρός ημίγλυκος': 'Semi-sweet red wine', 'Οίνος Ερυθρός γλυκός': 'Sweet red wine',
+                   'Οίνος Ερυθρωπός ξηρός': 'Dry rosé wine', 'Οίνος Ερυθρωπός ημίξηρος': 'Semi-dry rosé wine', 'Οίνος Ερυθρωπός ημίγλυκος': 'Semi-sweet rosé wine', 'Οίνος Ερυθρωπός γλυκός': 'Sweet rosé wine',
+                   'Οίνος λικέρ': 'Fortified wine: white, red or from sun-dried grapes'},
+        'rules': {'note': 'Maximum yields differ by grape. The rule book points to separate ministerial decisions and prints no figures.', 'vineyard_practice': 'Whatever training is usual in the area.'},
+        'note': 'The rule book lists the permitted grapes but does not tie them to wine types. It names Assyrtiko and Cabernet Sauvignon as main grapes; many local varieties, such as Vidiano, Vilana, Kotsifali and Liatiko, are permitted too.',
+        'summary': None, 'somm_notes': None,
     },
 }
 LANG = {'pt': 'Portuguese', 'gr': 'Greek'}
@@ -155,6 +211,8 @@ def apply(rid, x):
         for s in ot[k]['sources']:
             if s.get('note'):
                 s['note'] = re.sub(rf'Machine translation \(Argos Translate, offline\) of the official {lang} text;', f'Translated for this atlas from the official {lang} text;', s['note'])
+    if not d.get('styles'):  # Crete: no rules record yet
+        d['styles'] = {'eu_categories': x['eu_categories'], 'rules': {}, 'sources': []}
     d['styles']['rules'] = {**{k: v for k, v in (d['styles'].get('rules') or {}).items() if k.startswith(('max_yield', 'min_'))}, **x['rules']}
     d['styles']['sources'] = [sp] + [s for s in d['styles'].get('sources', []) if s['url'] != sp['url']]
     g = d['grapes']
@@ -164,6 +222,8 @@ def apply(rid, x):
         g['spec_names'][i] = n
         if sp['url'] not in [s['url'] for s in g['sources']]:
             g['sources'] = [sp] + g['sources']
+    if x.get('grapes_note'):
+        g['note'] = x['grapes_note']
     d['gaps']['items'] = [i for i in d['gaps']['items'] if i['what'] != 'Year the name was first recognised']
     d['gaps']['checked'] = ACC
     (ROOT / p).write_text(json.dumps(d, ensure_ascii=False, indent=1))
@@ -180,6 +240,10 @@ def apply(rid, x):
     (ROOT / p).write_text(json.dumps(w, ensure_ascii=False, separators=(',', ':')))
 
     p = f'data/somm/{rid}.json'
+    if not (ROOT / p).exists():  # Crete has no service record
+        if x.get('add'):
+            grape_indexes(rid, x['add'])
+        return
     s = load(p)
     s['summary'] = x['summary'] or s.get('summary')
     s['notes'] = x['somm_notes']
@@ -214,7 +278,28 @@ def grape_indexes(rid, added):
     compact('data/web/facets.json', fac)
 
 
+
+# names as the official files and wine bodies print them in English ("Νάουσα (Naoussa)"; "PGI Crete")
+ENGLISH = {'gr-naousa': 'Naoussa', 'gr-kriti': 'Crete'}
+
+
+def english_names():
+    web, search = load('data/web/regions.json'), load('data/web/search.json')
+    for rid, n in ENGLISH.items():
+        p = f'data/regions/{rid}.json'
+        d = load(p)
+        d['name']['alt'] = [n]
+        (ROOT / p).write_text(json.dumps(d, ensure_ascii=False, indent=1))
+        next(r for r in web if r['id'] == rid)['alt'] = [n]
+        e = next(s for s in search if s['k'] == 'region' and s['id'] == rid)
+        if n.lower() not in e['n']:
+            e['n'].append(n.lower())
+    for f, o in (('regions', web), ('search', search)):
+        (ROOT / f'data/web/{f}.json').write_text(json.dumps(o, ensure_ascii=False, separators=(',', ':')))
+
+
 if __name__ == '__main__':
     for rid, x in R.items():
         apply(rid, x)
+    english_names()
     print(len(R), 'regions')

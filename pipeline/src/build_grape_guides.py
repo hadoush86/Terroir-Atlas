@@ -930,6 +930,57 @@ G.update({
         ],
     },
 })
+# chunk 3: Agiorgitiko, Xinomavro, Vidiano
+WONG8 = lambda page, title: S5(f'https://www.winesofnaoussa.com/en/{page}.html', title, 'Winemakers and Winegrowers Association of Naoussa')
+WOCG8 = lambda path, title: S5(f'https://www.winesofcrete.gr/{path}/', title, 'Wines of Crete (Winemakers’ Network of Crete)')
+NEMG8 = S5('https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/10693', 'Technical file PDO-GR-A1573 (Nemea)', 'European Commission, DG AGRI (eAmbrosia)')
+NAOG8 = S5('https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11098', 'Technical file PDO-GR-A1610 (Naoussa)', 'European Commission, DG AGRI (eAmbrosia)')
+XINO8 = WONG8('xinomavro', 'Xinomavro: the grape of Naoussa PDO')
+G.update({
+    'agiorgitiko': {
+        'also_called': 'St George (the meaning of its name)',
+        'grown_in': 'Greece: Nemea first, also the rest of the Peloponnese, Attica and Macedonia',
+        'say': {'text': 'Agiorgitiko', 'easy': 'ah-yor-YEE-tee-koh', 'src': [GR_SAY8('10693', 'PDO-GR-A1573 (Nemea)', 'Αγιωργίτικο')]},
+        'taste': {'text': 'Fresh red fruit such as redcurrant, with medium acidity and soft tannins. Oak ageing adds sweet spice, chocolate and plum jam.', 'src': [WOGG8('varieties/agiorgitiko', 'Agiorgitiko'), NEMG8]},
+        'serving': {'na': 'no checked source gives a serving temperature for Agiorgitiko.', 'src': [WOGG8('varieties/agiorgitiko', 'Agiorgitiko'), NEMG8]},
+        'history': {'text': 'It is named after Agios Georgios (Saint George), the old name of the town of Nemea. The high mountains around kept it there for centuries, and only in recent decades has it spread to other parts of Greece.', 'src': [NEMG8, WOGG8('varieties/agiorgitiko', 'Agiorgitiko')]},
+        'about': {'text': 'One grape, many wines: rosé, light young reds, firm oak-aged reds and sweet wines from dried grapes. It is the only grape allowed in Nemea, which has about 3,000 ha of it. Rosé cannot be called Nemea.', 'src': [WOGG8('varieties/agiorgitiko', 'Agiorgitiko'), WOGG8('regions/corinthia', 'Corinthia'), NEMG8]},
+        'food': {'text': 'Wines of Greece calls it a match for a wide range of dishes and shared meals, but names no single classic.', 'src': [WOGG8('varieties/agiorgitiko', 'Agiorgitiko'), WOGG8('greek-wine-modern-gastronomy', 'Greek Wine & Modern Gastronomy')]},
+        'try': [
+            {'id': 'gr-nemea', 'why': 'Its home, where it is the only grape', 'src': [NEMG8]},
+            {'id': 'gr-argolida', 'why': 'The regional wine of the district next door', 'src': [WOGG8('varieties/agiorgitiko', 'Agiorgitiko')]},
+        ],
+    },
+    'xynomavro': {
+        'also_called': 'Xynomavro (another spelling)',
+        'grown_in': 'Greece: the north and centre, above all Naoussa, Amyntaio, Goumenissa and Rapsani',
+        'say': {'text': 'Xinomavro', 'easy': 'ksee-NOH-mah-vroh', 'src': [GR_SAY8('11098', 'PDO-GR-A1610 (Naoussa)', 'Ξινόμαυρο')]},
+        'taste': {'text': 'Sour cherry, strawberry, tomato, olive and spice, with vivid acidity and grippy tannins. With age: mushroom, truffle and dried fruit.', 'src': [XINO8]},
+        'serving': {'na': 'no checked source gives a serving temperature for Xinomavro.', 'src': [XINO8, WOGG8('varieties/xinomavro', 'Xinomavro')]},
+        'history': {'text': 'The name joins the Greek words for “sour” and “black”. Naoussa is one of its oldest homes: vineyards there are on record since 1528. People often compare it with Nebbiolo, but the two are not related.', 'src': [XINO8, NAOG8]},
+        'about': {'text': 'A demanding grape: it grows strongly, falls ill easily and ripens late. Thin skins give a pale wine, yet the tannins are firm and good bottles develop for decades. It also makes rosé, sparkling and sweet wines.', 'src': [XINO8, WOGG8('varieties/xinomavro', 'Xinomavro')]},
+        'food': {'text': 'Roast lamb, moussaka, grilled meat, mushrooms, aubergine and tomato sauces.', 'src': [XINO8]},
+        'try': [
+            {'id': 'gr-naousa', 'why': 'The classic: only Xinomavro, made to age', 'src': [XINO8]},
+            {'id': 'gr-amyntaio', 'why': 'Reds, rosés and sparkling wine', 'src': [WOGG8('varieties/xinomavro', 'Xinomavro')]},
+            {'id': 'gr-goumenissa', 'why': 'Blended with Negoska and softer when young', 'src': [WOGG8('varieties/xinomavro', 'Xinomavro')]},
+        ],
+    },
+    'vidiano': {
+        'grown_in': 'Greece: Crete, first of all Rethymno',
+        'say': {'text': 'Vidiano', 'easy': 'vee-thyah-NOH', 'src': [WOCG8('varieties/vidiano', 'Βιδιανό (the Greek accent marks the stressed syllable)')]},
+        'taste': {'text': 'Apricot and other stone fruit, flowers and sometimes sweet herbs. Creamy and full, with medium to high acidity.', 'src': [WOGG8('varieties/vidiano', 'Vidiano'), WOCG8('en/varieties/vidiano', 'Vidiano')]},
+        'serving': {'na': 'no checked source gives a serving temperature for Vidiano.', 'src': [WOGG8('varieties/vidiano', 'Vidiano'), WOCG8('en/varieties/vidiano', 'Vidiano')]},
+        'history': {'text': 'It comes from Rethymno on Crete and was little known until a short time ago. Commercial wines are recent, but plantings are spreading over Crete and to the Greek mainland.', 'src': [WOGG8('varieties/vidiano', 'Vidiano')]},
+        'about': {'text': 'Growers are still learning how to handle it. It ripens late and loses structure when it carries too many grapes. The wines are dry, sometimes aged in oak, and seem able to age five years or more.', 'src': [WOGG8('varieties/vidiano', 'Vidiano')]},
+        'food': {'text': 'Seafood pasta and charcoal-grilled fish.', 'src': [WOGG8('varieties/vidiano', 'Vidiano')]},
+        'try': [
+            {'id': 'gr-kriti', 'why': 'Most pure Vidiano wines carry this name', 'src': [WOGG8('varieties/vidiano', 'Vidiano')]},
+            {'id': 'gr-chandakas-candia', 'why': 'A small part of the white blend', 'src': [WOGG8('varieties/vidiano', 'Vidiano')]},
+            {'id': 'gr-rethymno', 'why': 'The district it comes from', 'src': [WOGG8('varieties/vidiano', 'Vidiano')]},
+        ],
+    },
+})
 
 if __name__ == '__main__':
     PRICE_KEY = re.compile(r'price|cost|budget|prix|preis|precio|prezzo', re.I)

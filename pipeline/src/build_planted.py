@@ -189,6 +189,17 @@ PT_GR_PLANTED = {
     'assyrtiko': [
         ['gr-santorini', None, 'Santorini (1,700 acres, about 690 ha, Wines of Greece)'],
     ],
+    'agiorgitiko': [
+        ['gr-nemea', None, 'Nemea (7,400 acres, about 3,000 ha, Wines of Greece)'],
+    ],
+    'xynomavro': [
+        ['gr-naousa', None, 'Naoussa (about 500 ha, Naoussa winegrowers’ association)'],
+        ['gr-amyntaio', None, 'Amyntaio (no area in the checked sources)'],
+        ['gr-goumenissa', None, 'Goumenissa (no area in the checked sources)'],
+    ],
+    'vidiano': [
+        ['gr-kriti', None, 'Crete, first of all Rethymno (no area in the checked sources)'],
+    ],
     'loureiro-blanco': [
         ['pt-vinho-verde', None, 'Vinho Verde (about 5,660 ha in 2025, IVV)'],
     ],

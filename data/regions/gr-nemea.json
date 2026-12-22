@@ -14,8 +14,18 @@
   "register_id": "PDO-GR-A1573",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1971,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/10693",
+     "title": "Technical file PDO-GR-A1573 (Nemea)",
+     "publisher": "European Commission, DG AGRI (eAmbrosia)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "Royal Decree 539 of 4 August 1971. The rule book also mentions a law of 1932 on the first Greek names of origin."
   },
   "governing_body": null,
   "eu_protection_date": "1981-06-11"
@@ -105,9 +115,29 @@
    "Wine From Raisined Grapes"
   ],
   "rules": {
-   "max_yield_kg_ha": 12000.0
+   "max_yield_kg_ha": 12000,
+   "max_yield_hl_ha": 96,
+   "ageing": [
+    {
+     "term": "Réserve (Epilegmenos)",
+     "rule": "Dry red: at least 2 years, with 12 months in oak barrels and 6 in bottle"
+    },
+    {
+     "term": "Grande Réserve (Eidika Epilegmenos)",
+     "rule": "Dry red: at least 4 years, with 18 months in oak barrels and 18 in bottle"
+    }
+   ],
+   "vineyard_practice": "Bush vines or rows on wires, pruned short.",
+   "note": "All wines may use up to 12,000 kg of grapes per hectare. That gives at most 96 hl/ha of still wine, 114.4 hl/ha of fortified wine (99 for vin doux naturel) and 75.6 hl/ha of wine from dried grapes."
   },
   "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/10693",
+    "title": "Technical file PDO-GR-A1573 (Nemea)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
     "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
@@ -120,48 +150,65 @@
  },
  "official_texts": {
   "wine": {
-   "text": "Category 1 dry red wine and semi-sweet: 1. Red Dry Wine - Minimum natural alcoholic strength: 11.0 % vol - Total alcoholic strength: Minimum 11.0 % vol - Minimum obtained alcoholic strength: 11.0 % vol. - Total sugar content: Maximum 4,0 g/l - Total acidity expression in tartaric acid(g/l) : Minimum 3,5-Flat acidity expression in acetic acid (g/l) : Maximum 1,2-Maximum sulphur dioxide (total): 150 mg/l 2. Red wine Semi-glucose - Minimum natural alcoholic strength: 11,0 % vol. 11,0 % vol. - Total sugar content: 17,5 – 45,0 gr/l - Total acidity expression in tartaric acid (g/l) : Minimum 3,5-Flat acidity expression in acetic acid (g/l) : Maximum 1,2-Maximum sulphur dioxide (total): 200 mg/l 1. Red Dry Wine View: : bright, deep red with purple, violet and blue hues in fresh wines and rarer with tile or brown shades when wine has aged for a long time. Smell: developed and complex with complexity characteristic of wines derived from the Agiorgitiko variety. ...",
-   "original": "Οίνος ερυθρός ξηρός και ημίγλυκος της Κατηγορίας 1 Αναλυτικά χαρακτηριστικά: 1. Οίνος Ερυθρός Ξηρός -Ελάχιστος φυσικός αλκοολικός τίτλος: 11.0 % vol -Ολικός αλκοολικός τίτλος: Ελάχιστος 11.0 % vol -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11.0 % vol. -Περιεκτικότητα σε ολικά σάκχαρα : Μέγιστη 4,0 g/l -Ολική οξύτητα έκφραση σε τρυγικό οξύ(g/l) : Ελάχιστη 3,5 -Πτητική οξύτητα έκφραση σε οξικό οξύ (g/l) : Μέγιστη 1,2 -Μέγιστη περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 150 mg/l 2. Οίνος Ερυθρός Ημίγλυκος -Ελάχιστος φυσικός αλκοολικός τίτλος: 11,0 % vol. -Ελάχιστος αποκτημένος αλκοολικός τίτλος: 11,0 % vol. -Περιεκτικότητα σε ολικά σάκχαρα : 17,5 – 45,0 gr/l -Ολική οξύτητα έκφραση σε τρυγικό οξύ (g/l) : Ελάχιστη 3,5 -Πτητική οξύτητα έκφραση σε οξικό οξύ (g/l) : Μέγιστη 1,2 -Μέγιστη περιεκτικότητα των οίνων σε διοξείδιο του θείου (ολικό): 200 mg/l Οργανοληπτικά χαρακτηριστικά: 1. Οίνος Ερυθρός Ξηρός Όψη: : φωτεινό, βαθύχρωμο ερυθρό με πορφυρές, ιώδεις και κυανές ανταύγειες στους φρέσκους οίνους και σπανιότερα με κεραμιδί ή καφέ αποχρώσεις, όταν ο οίνος έχει παλαιώσει επί μακρύ χρονικό διάστημα. Οσμή: αναπτυγμένο και σύνθετο με πολυπλοκότητα χαρακτηριστική των οίνων που προέρχονται από την ποικιλία Αγιωργίτικο. …",
+   "text": "Dry and semi-sweet reds need at least 11% vol of alcohol and 3.5 g/l of acidity. The dry wine has at most 4 g/l of sugar, the semi-sweet 17.5 to 45 g/l.\n\nThe dry red is bright and deep in colour, with purple and violet glints when young and brick or brown tones after long ageing. Young wines smell strongly of fresh red fruit, above all redcurrant. Wines matured in barrel smell of plum jam and fig, with black pepper, clove and allspice. The taste is balanced, soft and rich, with a long finish.\n\nThe fortified sweet wines have 15 to 22% vol. The naturally sweet wine comes from dried grapes and has at least 9% vol. These wines are deep red with brick and brown tones. They smell of sour cherry preserve, dried figs and plums, raisins, cinnamon and clove.",
+   "original": "1. Οίνος Ερυθρός Ξηρός - Ελάχιστος φυσικός αλκοολικός τίτλος: 11.0 % vol […] Περιεκτικότητα σε ολικά σάκχαρα: Μέγιστη 4,0 g/l. Ολική οξύτητα έκφραση σε τρυγικό οξύ (g/l): Ελάχιστη 3,5 […]. 2. Οίνος Ερυθρός Ημίγλυκος […] Περιεκτικότητα σε ολικά σάκχαρα: 17,5 – 45,0 gr/l […]. Όψη: φωτεινό, βαθύχρωμο ερυθρό με πορφυρές, ιώδεις και κυανές ανταύγειες στους φρέσκους οίνους και σπανιότερα με κεραμιδί ή καφέ αποχρώσεις, όταν ο οίνος έχει παλαιώσει επί μακρύ χρονικό διάστημα. Οσμή: […] Τα νεαρά κρασιά από αγιωργίτικο έχουν έντονα αρώματα φρέσκων κόκκινων φρούτων με πιο εμφανές το Φραγκοστάφυλο. Τα κρασιά που έχουν ωριμάσει σε βαρέλι έχουν βαθύ χρώμα, ενώ η μύτη τους αποκαλύπτει συμπυκνωμένα και πολυσύνθετα αρώματα κόκκινων φρούτων που παραπέμπουν σε μαρμελάδα δαμάσκηνο, σύκο αλλά και αρώματα μπαχαρικών με επικρατέστερα το μαύρο πιπέρι, το γαρύφαλλο και το μπαχάρι. Γεύση: αρμονικά ισορροπημένη γεύση, με μαλακό και πλούσιο σώμα και αρωματική επίγευση μακράς διάρκειας. […] Οίνοι Λικέρ […] Αποκτημένος αλκοολικός τίτλος: 15,0 – 22,0 % vol. […] Οίνος από λιασμένα σταφύλια […] Αποκτημένος αλκοολικός τίτλος: 9.0 % vol. […] fruit confit (ξερά σύκα, ξερά δαμάσκηνα, σταφίδες) και μπαχαρικά όπως κανέλα & γαρίφαλο.",
    "lang": "el",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
-     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-     "title": "eAmbrosia single document PDO-GR-A1573",
-     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
-     "accessed": "2026-12-12",
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/10693",
+     "title": "Technical file PDO-GR-A1573 (Nemea)",
+     "publisher": "European Commission, DG AGRI (eAmbrosia)",
+     "accessed": "2026-12-22",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PDO-GR-A1573_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+     "note": "Translated for this atlas from the official Greek text; the original is shown alongside."
     }
    ]
   },
   "link": {
-   "text": "Historical, cultural, social bond for category 1 product (wine) and geographical environment Details of the geographical area: a. Quality Agiorgitiko variety is considered as the noblest variety of Southern Greece. It is a multivalent variety that can give excellent wines with high quality characteristics in a wide range: red fresh and aged, dry, semi-sweet, sweet as well as red and white from red grapes. Since the beginning of the 20th century, it has been recognized that “NEMEA” is one of the most quality red wines in Greece, together with Xinomavros, the vanguard of Greek red wines P.O.P. This quality reputation of Nemea wines lies within the philosophy of Law 5506/1932 and the first Ministerial Decision No 110822/16.09.32 that recognize and protect the first Greek wines of designation of origin. “NEMEA – P.O.P.” is a wine that every year that passes wins in quality, a wine that lives many years. This quality, rare for Greek wines, ranks it among large wines on a global scale. These days, in order to ensure the link between P.O.P. N. EMEA wines and quality, the wines of each year are subjected to organoleptic examination by an institutionalized committee. Wines which do not meet the relevant specifications may not be marketed as PDO wines. b. Historical link The heart of the wine-growing zone of Nemea, consisting of the vineyards of 10 communities of Nemea Municipality, was called in classical antiquity \"Fliasia country\". In its vineyards was grown Fliasia vine, from grapes of which Fliasios wine was produced (Antiphanes at Athens I 29 e-f). The city – state of Flies cut coins with symbols of Dionysus, god of Abel and Wine. Besides, Flias, a settler of the city – state of Flies, refers to the springs as rich thanks to the vineyards that Dionysus' father had given the area (Apollonius Rodius, Argonaut I 115-117). Fliasios wine was known to a \"international\" audience, which contributed to the struggles of neighboring Nemea, one of the four national games of Greek antiquity (Olympia, Pythia, Isthmia, Nemea). Since the sacred valley of Nemea, where the magnificent temple of Nemeus Zeus, was not inhabited, was not inhabited, in the \"holy feast of Nemean games\", where wine flowed abundantly, as at all festivals, drank the wine of neighboring Fliasia. ...",
-   "original": "Ιστορικός, πολιτιστικός, κοινωνικός δεσμός για το προϊόν της κατηγορίας 1 (Οίνος) και γεωγραφικό περιβάλλον Λεπτομέρειες της γεωγραφικής περιοχής: α. Ποιότητα Η ποικιλία Αγιωργίτικο θεωρείται ως η ευγενέστερη ποικιλία της Νοτίου Ελλάδας. Είναι μία πολυδυναμική ποικιλία η οποία μπορεί να δώσει εξαιρετικούς οίνους με υψηλά ποιοτικά χαρακτηριστικά σε μία ευρεία γκάμα: ερυθρούς φρέσκους και παλαιωμένους, ξηρούς, ημίγλυκους, γλυκούς καθώς και ερυθρωπούς, ακόμα και λευκούς από ερυθρά σταφύλια. Από τις ου αρχές του 20 αιώνα αναγνωρίζεται ότι ο «ΝΕΜΕΑ» είναι από τους πιο ποιοτικούς ερυθρούς οίνους της Ελλάδας, αποτελώντας μαζί με το Ξινόμαυρο την εμπροσθοφυλακή των ελληνικών ερυθρών οίνων Π.Ο.Π. Η ποιοτική αυτή φήμη των οίνων της Νεμέας βρίσκεται μέσα στη φιλοσοφία του νόμου 5506/1932 και της πρώτης Υπουργικής απόφασης αριθ.110822/16.09.32 που αναγνωρίζουν και προστατεύουν τους πρώτους ελληνικούς οίνους ονομασίας προέλευσης. Ο «ΝΕΜΕΑ – Π.Ο.Π.» είναι ένα κρασί που κάθε χρόνος που περνά κερδίζει σε ποιότητα, ένα κρασί που ζει πολλά χρόνια. Αυτή η ιδιότητά του, σπάνια για ελληνικά κρασιά, το κατατάσσει μεταξύ των μεγάλων κρασιών σε παγκόσμια κλίμακα. Στις ημέρες μας, προκειμένου να διασφαλισθεί ο δεσμός των οίνων Π.Ο.Π. ΝΕΜΕΑ με την ποιότητα, οι οίνοι κάθε χρονιάς υποβάλλονται σε οργανοληπτική εξέταση από θεσμοθετημένη επιτροπή. Οίνοι που δεν ανταποκρίνονται στις σχετικές προδιαγραφές, δεν μπορούν να διατεθούν ως οίνοι Π.Ο.Π. ΝΕΜΕΑ. β. Ιστορικός δεσμός Η καρδιά της αμπελουργικής ζώνης της Νεμέας, που αποτελείται από τους αμπελώνες 10 κοινοτήτων του Δήμου Νεμέας, λεγόταν στην κλασσική αρχαιότητα «Φλιασία χώρα». Στους αμπελώνες της καλλιεργείτο η Φλιασία άμπελος, από σταφύλια της οποίας παραγόταν ο Φλιάσιος οίνος (Αντιφάνης στον Αθηναίον Ι 29 e-f). Η πόλη – κράτος Φλιούς έκοψε νομίσματα με σύμβολα του Διονύσου, θεού της Αμπέλου και του Οίνου. Εξάλλου ο Φλίας, οικιστής της πόλης – κράτους Φλιούς, αναφέρεται στις πηγές ως πλούσιος χάρη στ’ αμπέλια που είχε χαρίσει στην περιοχή ο πατέρας του Διόνυσος (Απολλώνιος ο Ρόδιος, Αργοναυτικά Ι 115-117). Ο Φλιάσιος οίνος ήταν γνωστός σ’ ένα «διεθνές» κοινό, που συνέρρεε στους αγώνες της γειτονικής Νεμέας, ένας από τους τέσσερις πανελλήνιους αγώνες της ελληνικής αρχαιότητας (Ολύμπια, Πύθια, Ίσθμια, Νέμεα). Δεδομένου ότι η ιερή κοιλάδα της Νεμέας, όπου ο μεγαλοπρεπής ναός του Νέμειου Δία, δεν κατοικείτο, στην «ιερά πανήγυριν των Νεμείων αγώνων», όπου έρεε άφθονο το κρασί, όπως σε όλα τα πανηγύρια, έπιναν τον οίνο της γειτονικής Φλιασίας. …",
+   "text": "The vineyards lie between 200 and 850 metres, most of them on slopes. The climate is typically Mediterranean, with a yearly mean of 17 °C and 750 mm of rain. Soils are moderately alkaline and fairly rich in limestone.\n\nThe zone falls into three height bands: the plain (200–320 m), the slopes (320–550 m) and the mountains (550–850 m). The plain is picked from about mid-September. The slopes follow, and the mountains come 20 to 25 days later. Colour and acidity change from band to band, so each suits different kinds of wine.\n\nThe rule book calls Agiorgitiko the noblest grape of southern Greece. High mountains surround the plateau, and until 1960 there were no roads for vehicles. For a long time the grape grew almost nowhere else.\n\nEvery vintage goes before an official tasting panel. Wines that fail may not be sold as Nemea.",
+   "original": "Η ζώνη παραγωγής είναι αρκετά εκτεταμένη αρχίζοντας από υψόμετρο 200 μέτρων και φθάνοντας μέχρι τα 850 μέτρα. Οι περισσότεροι αμπελώνες της περιοχής εκτείνονται σε πλαγιές. Το κλίμα της περιοχής είναι το τυπικό μεσογειακό κλίμα, με μέση ετήσια θερμοκρασία 17°C, και μέση ετήσια βροχόπτωση 750mm. Τα εδάφη των αμπελώνων είναι μέσης περιεκτικότητας σε οργανική ουσία, με μέτρια αλκαλικά pH, και με σχετικά υψηλή περιεκτικότητα σε ανθρακικό ασβέστιο. […] Στη πρώτη ζώνη (ορεινή) κατατάσσονται αμπελώνες που βρίσκονται σε υψόμετρο 550-850 μέτρα. […] Η δεύτερη ζώνη (ημιορεινή) περιλαμβάνει τις πλαγιές και εκτείνεται σε υψόμετρο 320-550 μέτρα ενώ η τρίτη ζώνη (πεδινή) περιλαμβάνει αμπελώνες σε υψόμετρο 200-320 μέτρα. Ο τρυγητός ξεκινάει περίπου μετά τα μέσα του Σεπτέμβρη στην πεδινή ζώνη […]. Η ποικιλία Αγιωργίτικο θεωρείται ως η ευγενέστερη ποικιλία της Νοτίου Ελλάδας. […] οι οίνοι κάθε χρονιάς υποβάλλονται σε οργανοληπτική εξέταση από θεσμοθετημένη επιτροπή. Οίνοι που δεν ανταποκρίνονται στις σχετικές προδιαγραφές, δεν μπορούν να διατεθούν ως οίνοι Π.Ο.Π. ΝΕΜΕΑ.",
    "lang": "el",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
-     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-     "title": "eAmbrosia single document PDO-GR-A1573",
-     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
-     "accessed": "2026-12-12",
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/10693",
+     "title": "Technical file PDO-GR-A1573 (Nemea)",
+     "publisher": "European Commission, DG AGRI (eAmbrosia)",
+     "accessed": "2026-12-22",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PDO-GR-A1573_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+     "note": "Translated for this atlas from the official Greek text; the original is shown alongside."
     }
    ]
   }
  },
  "gaps": {
-  "items": [
+  "items": [],
+  "checks": [],
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "In ancient times this was the land of Phlius, a city that put symbols of Dionysus, the god of wine, on its coins. Visitors to the Nemean Games drank its wine. Later the main village was called Agios Georgios (Saint George), and both the wine and the grape became “Agiorgitiko”. Travellers in the 18th and 19th centuries praised this dark, strong wine. The village took the name Nemea in 1923.",
+  "key_dates": [
    {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1981-06-11; that is the register's date, often later than the name's own history."
+    "year": 1923,
+    "event": "The village of Agios Georgios is renamed Nemea"
+   },
+   {
+    "year": 1971,
+    "event": "Royal Decree 539 creates the protected name"
    }
   ],
-  "checks": [],
-  "checked": "2026-12-15"
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/10693",
+    "title": "Technical file PDO-GR-A1573 (Nemea)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }

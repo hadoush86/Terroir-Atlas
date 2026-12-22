@@ -988,7 +988,7 @@ export async function grapeSheet(id) {
     gg?.grown_in ? `<dt>Grown mainly in <span class="typ">typical</span></dt><dd>${esc(gg.grown_in)}</dd>` : '',
     cleanParents.length ? `<dt>Parents</dt><dd>${parentsText}</dd>`
       : o.mutation_of ? `<dt>Parents</dt><dd>${esc(mutationText)}</dd>`
-      : o.pedigree_note ? `<dt>Parents</dt><dd>Not recorded in VIVC</dd>` : '',
+      : `<dt>Parents</dt><dd>Not recorded in VIVC</dd>`,
     SKIN_WORD[g.berry_colour] ? `<dt>Berry colour</dt><dd>${esc(SKIN_WORD[g.berry_colour])}</dd>` : '',
   ].filter(Boolean).join('');
   const expGlanceRows = `<dt>Country/area</dt><dd>${esc(originCountry || 'not recorded in VIVC')}</dd>
