@@ -104,6 +104,9 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['2026-12-22', '10.88', ['Batch 8 (Portugal and Greece): complete pages for Douro, Dão, Vinho Verde, Alentejo, Madeira, Santorini, Nemea, Naoussa and Crete, from their official rule books and wine bodies, with clean English in place of the machine-translated official texts.',
+    'Grape guides for Touriga Nacional, Loureiro, Baga, Arinto, Assyrtiko, Agiorgitiko, Xinomavro and Vidiano. Tempranillo now explains its Portuguese names, Tinta Roriz and Aragonez.',
+    'Search finds Crete and Naoussa under these spellings. Beginner grape pages now say when the parents, or a serving temperature, are not recorded.']],
   ['2026-12-22', '10.87', ['Batch 7 (Germany and Austria): complete pages for Rheingau, Pfalz, Nahe, Franken, Baden, Ahr, Wachau, Kamptal and Burgenland, from their wine bodies and official rules, with clean English in place of the machine-translated official texts. Kamptal now follows its 2024 decree: five grapes and three levels of origin.',
     'Grape guides for Silvaner, Rieslaner, Scheurebe, Dornfelder, Trollinger (Schiava Grossa), Grüner Veltliner, Zweigelt and Blaufränkisch. Pinot Noir now explains its German name, Spätburgunder.',
     'Muscadet Sèvre et Maine: food pairings from the growers’ federation. Search: a grape’s full second name now comes before longer names that contain it.']],

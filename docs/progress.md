@@ -8,6 +8,19 @@ longer works). Extra terrain tiles are served from the second site https://hadou
 sessions and are kept as they were written, so where they disagree, the newer section wins.
 
 
+## Batch 8: Portugal and Greece (22 Dec, ta-v10-88)
+
+- `pipeline/src/batch8_portugal_greece.py` holds the region, wine and `data/somm` edits for Douro, Dão, Vinho Verde, Alentejo, Madeira,
+  Santorini, Nemea, Naoussa and Crete, and the English search names of Naoussa and Crete. Run it after any rebuild of those records, then
+  `build_curated.py`, `build_grape_guides.py` and `build_planted.py`.
+- Portuguese rules come from the IVV rule books (Douro also from IVDP), Greek ones from the EU technical files. Portuguese areas are IVV 2025.
+- The Madeira PDF turned “≤” and “≥” into “£” and “³”; the script puts the signs back.
+- minagric.gr, vinhosdoalentejo.pt, vinhomadeira.com, nemeanwineland.com and clubeviticultura.pt refuse or do not answer automated
+  reading, so other official pages were used.
+- Open gaps, shown on the pages: no founding year for Alentejo or Madeira; no governing body for the four Greek areas; no serving temperature
+  for Madeira or for most of the grapes; no sound guide for Arinto; no dish named for Nemea or for red Crete; no decanting advice; no
+  producer ranking; no maximum yield printed for Crete; five Cretan grape names not in VIVC; VIVC gives no or only one parent for most of the grapes.
+
 ## Batch 7: Germany and Austria (22 Dec, ta-v10-87)
 
 - `pipeline/src/batch7_germany_austria.py` holds the region, wine and `data/somm` edits for Rheingau, Pfalz, Nahe, Franken, Baden, Ahr,
