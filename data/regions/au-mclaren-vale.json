@@ -44,9 +44,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "boundary",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "grapes": {
@@ -98,5 +97,83 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "The first vines were planted by John Reynell in 1838 and 1839. In 1850 Thomas Hardy came to work for him, and in 1853 he started his own property. In the 1990s the growers became known for saving water: they protect the water under the ground and use cleaned waste water on the vines. A law in force since 2013 keeps the city of Adelaide from building over the vineyards.",
+  "key_dates": [
+   {
+    "year": 1838,
+    "event": "The settlement is founded and the first vines follow"
+   },
+   {
+    "year": 1853,
+    "event": "Thomas Hardy starts his own estate"
+   },
+   {
+    "year": 1997,
+    "event": "McLaren Vale is registered as a geographical indication"
+   },
+   {
+    "year": 1999,
+    "event": "A large network for recycled water is built"
+   },
+   {
+    "year": 2013,
+    "event": "A law against city growth comes into force"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.australianwine.com/getContentAsset/24b48db9-4d6a-42af-a924-dd947c8be0fe/2a6464f5-7547-4f96-aacf-a0c3da1718f8/AWD_McLarenVale_Guide.pdf",
+    "title": "McLaren Vale region guide",
+    "publisher": "Wine Australia (Australian Wine Discovered)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "Summary, in our own words, of the region guide by Wine Australia.\n\nThe region lies on the Fleurieu Peninsula, about 40 km south of Adelaide. The climate is Mediterranean: the average in January is 21.3 °C, and about 226 mm of rain falls in the growing season. Vines grow at 10 to 350 m. There are more than 40 kinds of rock and soil, from about 15,000 to over 550 million years old. Sandy loams, sand and clay with lime are common, and most drain well.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.australianwine.com/getContentAsset/24b48db9-4d6a-42af-a924-dd947c8be0fe/2a6464f5-7547-4f96-aacf-a0c3da1718f8/AWD_McLarenVale_Guide.pdf",
+     "title": "McLaren Vale region guide",
+     "publisher": "Wine Australia (Australian Wine Discovered)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ]
+  }
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“McLaren Vale” on the label",
+     "rule": "At least 85% of the wine must come from grapes grown inside the registered area."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 85% of the wine must be that grape. A blend names its grapes in order of their share, and those named must reach 85% together."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "At least 85% of the wine must be from that harvest."
+    }
+   ],
+   "note": "The law sets no yield or ageing time for this area alone."
+  },
+  "sources": [
+   {
+    "url": "https://www.wineaustralia.com/getmedia/fb571392-5d0c-4f9e-95fd-b7501076280a/REG_BlendingRules_v2.pdf",
+    "title": "The blending rules (sections 25 to 27 of the Regulations)",
+    "publisher": "Wine Australia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }

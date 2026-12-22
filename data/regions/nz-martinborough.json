@@ -43,7 +43,8 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "all content groups"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -80,5 +81,125 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Vines were first planted in the wider Wairarapa in 1883, but a movement against alcohol ended the trade in 1905. Much later the soil scientist Derek Milne studied the land here and found it very like Burgundy. Dry River was planted in 1979. Around 1980 a few more growers planted on the terrace beside the village, among them Ata Rangi and Martinborough Vineyard. Their Pinot Noir made the village famous.",
+  "key_dates": [
+   {
+    "year": 1883,
+    "event": "First vines in the Wairarapa"
+   },
+   {
+    "year": 1905,
+    "event": "The first wine trade ends"
+   },
+   {
+    "year": 1979,
+    "event": "Dry River is planted"
+   },
+   {
+    "year": 1980,
+    "event": "Ata Rangi and others plant vines"
+   },
+   {
+    "year": 2018,
+    "event": "Martinborough is registered as a geographical indication"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.nzwine.com/en/regions/wairarapa/",
+    "title": "Wairarapa",
+    "publisher": "New Zealand Winegrowers",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wairarapawine.co.nz/wineregion",
+    "title": "The wine region",
+    "publisher": "Wairarapa Wine Region",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.decanter.com/wine/new-zealand/small-but-mighty-why-pinot-noir-thrives-in-martinborough/",
+    "title": "Why Pinot Noir thrives in Martinborough",
+    "publisher": "Decanter",
+    "accessed": "2026-12-22",
+    "tier": "reliable"
+   },
+   {
+    "url": "https://www.iponz.govt.nz/get-ip/geographical-indications/register/downloadExport",
+    "title": "Geographical Indications Register",
+    "publisher": "Intellectual Property Office of New Zealand (IPONZ)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "Summary, in our own words, of the regional wine bodies and an article in Decanter.\n\nMartinborough is a small village in the south of the Wairarapa, a region about an hour from Wellington. It is cool and dry, with a lot of sun, cool nights and cold winds from the south, which keep the crop small. The heart of the area is an old river terrace, about 5 km long and 1 km wide. The soil is thin silt over deep gravel, with clay in places, and drains very well.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.nzwine.com/en/regions/wairarapa/",
+     "title": "Wairarapa",
+     "publisher": "New Zealand Winegrowers",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.wairarapawine.co.nz/wineregion",
+     "title": "The wine region",
+     "publisher": "Wairarapa Wine Region",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.decanter.com/wine/new-zealand/small-but-mighty-why-pinot-noir-thrives-in-martinborough/",
+     "title": "Why Pinot Noir thrives in Martinborough",
+     "publisher": "Decanter",
+     "accessed": "2026-12-22",
+     "tier": "reliable"
+    },
+    {
+     "url": "https://www.nzwine.com/media/gjcpxwb5/new-zealand-wine-textbook.pdf",
+     "title": "New Zealand Wine: a comprehensive guide to the regions and varieties",
+     "publisher": "New Zealand Winegrowers",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ]
+  }
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“Martinborough” on the label",
+     "rule": "At least 85% of the wine must come from the area."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 85% of the wine must be that grape."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "At least 85% of the wine must be from that harvest."
+    }
+   ],
+   "note": "The law sets no yield or ageing time for this area alone."
+  },
+  "sources": [
+   {
+    "url": "https://www.nzwine.com/media/gjcpxwb5/new-zealand-wine-textbook.pdf",
+    "title": "New Zealand Wine: a comprehensive guide to the regions and varieties",
+    "publisher": "New Zealand Winegrowers",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }

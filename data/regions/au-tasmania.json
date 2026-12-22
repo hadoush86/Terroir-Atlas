@@ -43,9 +43,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "boundary",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "grapes": {
@@ -97,5 +96,90 @@
    }
   ],
   "boundary_note": "Point at the GeoNames feature the area is named after (State of Tasmania, ADM1); position approximate, no defined boundary in the data."
+ },
+ "history": {
+  "text": "Vines first reached the island with William Bligh in 1788, but they died. Bartholomew Broughton planted the first important vineyard in 1823. The gold rush on the mainland drew people away, and the vineyards faded. The modern story began when Jean Miguet planted vines near Launceston in 1956 and Claudio Alcorso near Hobart in 1958. In 1974 Andrew Pirie founded the vineyard at Pipers River.",
+  "key_dates": [
+   {
+    "year": 1823,
+    "event": "First important vineyard"
+   },
+   {
+    "year": 1956,
+    "event": "Jean Miguet plants vines near Launceston"
+   },
+   {
+    "year": 1958,
+    "event": "Claudio Alcorso plants Moorilla, near Hobart"
+   },
+   {
+    "year": 1974,
+    "event": "Andrew Pirie founds Pipers Brook"
+   },
+   {
+    "year": 1994,
+    "event": "Tasmania is registered as a geographical indication"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.australianwine.com/getContentAsset/cc14b005-00bc-484e-9d8b-731b0b52c814/2a6464f5-7547-4f96-aacf-a0c3da1718f8/AWD_Tasmania_Guide.pdf",
+    "title": "Tasmania region guide",
+    "publisher": "Wine Australia (Australian Wine Discovered)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://wineaustralia.com/labelling/register-of-protected-gis-and-other-terms/geographical-indications",
+    "title": "Register of Protected GIs",
+    "publisher": "Wine Australia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "Summary, in our own words, of the region guide by Wine Australia.\n\nTasmania is an island south of the mainland, with sea on every side. It is Australia’s coolest wine area: the average in January is 15.6 °C. About 477 mm of rain falls in the growing season. Most vineyards lie below 100 m. The soils change from place to place: basalt gravel in the Tamar Valley, deep, loose soil at Pipers River, sandstone and schist in the Derwent Valley.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.australianwine.com/getContentAsset/cc14b005-00bc-484e-9d8b-731b0b52c814/2a6464f5-7547-4f96-aacf-a0c3da1718f8/AWD_Tasmania_Guide.pdf",
+     "title": "Tasmania region guide",
+     "publisher": "Wine Australia (Australian Wine Discovered)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ]
+  }
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“Tasmania” on the label",
+     "rule": "At least 85% of the wine must come from grapes grown inside the registered area."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 85% of the wine must be that grape. A blend names its grapes in order of their share, and those named must reach 85% together."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "At least 85% of the wine must be from that harvest."
+    }
+   ],
+   "note": "The law sets no yield or ageing time for this area alone."
+  },
+  "sources": [
+   {
+    "url": "https://www.wineaustralia.com/getmedia/fb571392-5d0c-4f9e-95fd-b7501076280a/REG_BlendingRules_v2.pdf",
+    "title": "The blending rules (sections 25 to 27 of the Regulations)",
+    "publisher": "Wine Australia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }

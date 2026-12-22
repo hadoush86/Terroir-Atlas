@@ -298,6 +298,7 @@ for (const gid of sampleGrapes) {
 // 5. Exact search ranking check
 await Search.load();
 const EXPECTED_SEARCH = [
+  ['McLaren Vale', 'region', 'au-mclaren-vale'], ['Yarra Valley', 'region', 'au-yarra-valley'], ['Yarra', 'region', 'au-yarra-valley'], ['Clare Valley', 'region', 'au-clare-valley'], ['Coonawarra', 'region', 'au-coonawarra'], ['Tasmania', 'region', 'au-tasmania'], ['Hawkes Bay', 'region', 'nz-hawke-s-bay'], ["Hawke's Bay", 'region', 'nz-hawke-s-bay'], ['Gimblett Gravels', 'region', 'nz-hawke-s-bay'], ['Martinborough', 'region', 'nz-martinborough'], ['Paarl', 'region', 'za-paarl'], ['Constantia', 'region', 'za-constantia'],
   ['Pinot Blanc', 'grape', 'pinot-blanc'], ['Pinot Bianco', 'grape', 'pinot-blanc'], ['Weissburgunder', 'grape', 'pinot-blanc'], ['Müller-Thurgau', 'grape', 'mueller-thurgau-weiss'], ['Rivaner', 'grape', 'mueller-thurgau-weiss'],
   ['Portugieser', 'grape', 'portugieser-blau'], ['Blauer Portugieser', 'grape', 'portugieser-blau'], ['Trebbiano', 'grape', 'trebbiano-toscano'], ['Ugni Blanc', 'grape', 'trebbiano-toscano'], ['Muscat Ottonel', 'grape', 'muscat-ottonel'],
   ['Petit Verdot', 'grape', 'verdot-petit'], ['Grenache Blanc', 'grape', 'garnacha-blanca'], ['Garnacha Blanca', 'grape', 'garnacha-blanca'], ['Marsanne', 'grape', 'marsanne'], ['Roussanne', 'grape', 'roussanne'],
@@ -1020,6 +1021,8 @@ const b12Regions = ['hu-tokaj', 'hu-eger', 'hu-villany', 'ro-dealu-mare', 'ro-co
 const b14Areas = ['jp-shan-li', 'jp-nagano-wine', 'jp-hokkaido', 'cn-helanshan-dong-lu-pu-tao-jiu', 'cn-xinjiang', 'cn-shacheng-pu-tao-jiu', 'cn-huanren-bing-jiu', 'in-nashik', 'in-karnataka'];
 const b16Areas = ['ar-patagonia', 'ar-san-juan', 'ar-la-rioja-argentina', 'br-serra-gaucha', 'br-campanha-gaucha', 'cl-valle-del-elqui', 'cl-valle-del-itata', 'cl-valle-del-biobio', 'cl-valle-del-limari'];
 const b16Grapes = ['criolla-grande-sanjuanina', 'pedro-gimenez', 'moscatel-rosado', 'ancellotta', 'isabella', 'niagara', 'goethe', 'alicante-henri-bouschet', 'cereza'];
+// Tier 2-3 (Australia, New Zealand, South Africa): checked like the Batch 12 areas
+const t23Areas = ['au-mclaren-vale', 'au-yarra-valley', 'au-clare-valley', 'au-coonawarra', 'au-tasmania', 'nz-hawke-s-bay', 'nz-martinborough', 'za-paarl', 'za-constantia'];
 const t22Grapes = ['pinot-blanc', 'mueller-thurgau-weiss', 'portugieser-blau', 'trebbiano-toscano', 'muscat-ottonel', 'verdot-petit', 'garnacha-blanca', 'marsanne', 'roussanne'];
 const b15Areas = ['fr-anjou', 'fr-chinon', 'fr-cahors', 'fr-madiran', 'fr-languedoc', 'fr-cotes-de-provence', 'it-umbria', 'it-abruzzo', 'it-puglia'];
 const b15Grapes = ['grolleau-noir', 'tannat', 'carignan-noir', 'clairette-blanche', 'pecorino', 'montepulciano', 'negro-amaro', 'susumaniello', 'uva-di-troia'];
@@ -1027,7 +1030,7 @@ const b14Grapes = ['koshu', 'muscat-bailey-a', 'kerner', 'marselan', 'manseng-pe
 const b13Areas = ['gb-sussex', 'gb-kent', 'gb-hampshire', 'ca-niagara-peninsula', 'ca-prince-edward-county', 'ca-annapolis-valley', 'ca-fraser-valley', 'ca-lake-erie-north-shore', 'ca-vancouver-island'];
 const b13Grapes = ['marquette', 'l-acadie-blanc', 'solaris', 'marechal-foch', 'baco-noir', 'frontenac', 'bacchus-weiss', 'ortega', 'siegerrebe'];
 const b12Grapes = ['saperavi', 'rkatsiteli', 'chinuri', 'furmint', 'harslevelue', 'kadarka-kek', 'feteasca-neagra', 'feteasca-alba', 'malvasia-istriana'];
-for (const rid of [...b12Areas, ...b13Areas, ...b14Areas, ...b15Areas, ...b16Areas, ...b12Regions]) {
+for (const rid of [...b12Areas, ...b13Areas, ...b14Areas, ...b15Areas, ...b16Areas, ...t23Areas, ...b12Regions]) {
   const rec = JSON.parse(fs.readFileSync(path.join(ROOT, `data/regions/${rid}.json`), 'utf8'));
   const cur = JSON.parse(fs.readFileSync(path.join(ROOT, `data/curated/${rid}.json`), 'utf8'));
   if (!rec.history?.sources?.length || !rec.official_texts?.link?.sources?.length) hits.push(`b12:${rid}: sourced history or land summary missing`);

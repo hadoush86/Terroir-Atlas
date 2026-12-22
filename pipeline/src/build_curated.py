@@ -2666,6 +2666,170 @@ C['cl-valle-del-limari'] = {
     'producers': PROD11('Limarí'),
 }
 
+# ---- Tier 2-3: Australia, New Zealand and South Africa, second round (2026-12-22) ----
+import t2_south as s3
+from t2_gaps import dec as DEC, age as AGE, SPARK_MIX_TEMP as SPARK_TEMP3
+_SH = {'syrah': 'Shiraz'}
+NOSAY3 = lambda text, page, name: [{'text': text, 'na': f'Wikipedia’s page on {name} gives no pronunciation, and no other checked source does.', 'src': [S5(f'https://en.wikipedia.org/wiki/{page}', name, 'Wikipedia (CC BY-SA 4.0)', 'reliable')]}]
+AUGI3 = lambda kind: {'text': f'{kind} The name says where the grapes grew, not how good the wine is.', 'src': [GIR10]}
+DANM3 = S5('https://www.danmurphys.com.au/dans-daily/vine-guide/mclaren-vale-edition/5-mclaren-vale-food-and-wine-pairings-to-try-at-home', 'Five McLaren Vale food and wine pairings', 'Dan Murphy’s (wine shop)', 'secondary')
+YERF3 = S5('https://www.yering.com/a-guide-to-pairing-pinot-noir/', 'A guide to pairing Pinot Noir', 'Yering Station (producer, Yarra Valley)', 'reliable')
+MOFO3 = S5('https://www.vinomofo.com/articles/the-mofo-guide-to-or-clare-valley-riesling/', 'Guide to Clare Valley Riesling', 'Vinomofo (wine shop)', 'secondary')
+WYNN3 = S5('https://www.nataliemaclean.com/wine-reviews/wynns-coonawarra-estate-black-label-cabernet-sauvignon-2022/351119', 'Wynns Coonawarra Estate Black Label Cabernet Sauvignon 2022', 'Natalie MacLean (wine writer)', 'secondary')
+HBWF3 = S5('https://plus.winefolly.com/deep-dive/guide-to-hawkes-bay/', 'Guide to Hawke’s Bay', 'Wine Folly', 'reliable')
+VILLA3 = S5('https://villamariawines.com/products/cellar-selection-syrah/', 'Cellar Selection Hawke’s Bay Syrah', 'Villa Maria (producer)', 'reliable')
+ATA3 = S5('https://atarangi.co.nz/journal/34-years-of-ata-rangi-pinot-noir', '34 years of Ata Rangi Pinot Noir', 'Ata Rangi (producer, Martinborough)', 'reliable')
+FAIR3 = S5('https://www.libertywines.co.uk/our-portfolio/FA227-shiraz', 'Fairview Shiraz', 'Liberty Wines (importer)', 'secondary')
+KCSB3 = S5('https://www.kleinconstantia.com/wine/sauvignon-blanc/', 'Sauvignon Blanc', 'Klein Constantia (producer)', 'reliable')
+KCVW3 = S5('https://frederickwildman.com/producers/klein-constantia/2014-klein-constantia-muscat-vin-de-constance', 'Klein Constantia Vin de Constance 2014', 'Frederick Wildman (importer)', 'secondary')
+KCVT3 = S5('https://houseoftownend.com/product/specsheet/klein-constantia-vin-de-constance', 'Klein Constantia Vin de Constance', 'House of Townend (wine merchant)', 'secondary')
+COB3 = S5('https://wosa.co.za/WOSA-News/Blogs/Cape-Chatter/Historic-Constantia/', 'Historic Constantia', 'Wines of South Africa (WOSA)')
+
+C['au-mclaren-vale'] = {
+    'checked': '2026-12-22',
+    'wine': 'McLaren Vale Shiraz and Grenache', 'colour': 'Mostly red', 'grape': 'Shiraz, Cabernet Sauvignon, Grenache',
+    'say': [{'text': 'McLaren', 'ipa': '/məˈklærən/', 'easy': 'muh-KLARR-un', 'src': [WP6('McLaren', 'McLaren')]}],
+    'taste': {'text': 'Shiraz: blackcurrant, blueberry, dark chocolate, liquorice and spice. Grenache: cherry, dark raspberry, strawberry and white pepper.', 'src': [s3.MVG]},
+    'style': {'text': 'Generous, ripe reds, often with 13.5 to 15.5% alcohol. Shiraz goes from medium-bodied to very full. Grenache is juicy and spicy; some of its vines date from the late 1800s.', 'src': [s3.MVG]},
+    'grapes': {'text': 'Shiraz gave 58% of the harvest from 2015 to 2019, Cabernet Sauvignon 19%, and Grenache and Chardonnay 5% each. About 90% of the vines are red. Newer grapes include Fiano, Vermentino and Sangiovese.', 'src': [s3.MVG]},
+    'levels': AUGI3('One official wine region, on the Fleurieu Peninsula. Growers speak of 19 smaller districts inside it, but these are not legal names.'),
+    'area': {'text': 'Hills and plains between mountains and sea, about 40 km south of Adelaide. Summers are warm and dry, winters mild and wet.', 'src': [s3.MVG]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': DEC('syrah', 'cabernet-sauvignon', 'grenache', names=_SH), 'age': AGE('syrah', 'cabernet-sauvignon', 'grenache', names=_SH),
+    'food': {'text': 'Grenache with grilled lamb chops, Shiraz with smoked beef brisket, white Fiano with prawn pasta. This is the advice of an Australian wine shop.', 'src': [DANM3]},
+    'foods': ['meat', 'seafood', 'pasta'],
+    'try': [{'id': 'au-barossa-valley', 'why': 'Big, rich Shiraz from the other side of Adelaide'}, {'id': 'fr-chateauneuf-du-pape', 'why': 'Grenache in its famous French home'}, {'id': 'za-swartland', 'why': 'Shiraz from warm hills in South Africa'}],
+    'producers': NO_TIERS8('McLaren Vale'),
+}
+C['au-yarra-valley'] = {
+    'checked': '2026-12-22',
+    'wine': 'Yarra Valley Pinot Noir and Chardonnay', 'colour': 'Red and white', 'grape': 'Pinot Noir, Chardonnay, Shiraz',
+    'say': NOSAY3('Yarra', 'Yarra_River', 'the Yarra River'),
+    'taste': {'text': 'Pinot Noir: strawberry, cherry, plum, violets and earth. Chardonnay: apple, pear, peach and melon, with toast or nuts from oak.', 'src': [s3.YVG]},
+    'style': {'text': 'Scented, silky Pinot Noir, light to medium in body. Chardonnay is fine and fresh, since the grapes are often picked early. Cabernet Sauvignon blends are medium to full, with soft tannins.', 'src': [s3.YVG]},
+    'grapes': {'text': 'Pinot Noir gave 36% of the harvest from 2015 to 2019 and Chardonnay 33%. Shiraz (8%), Cabernet Sauvignon (6%) and Pinot Gris (5%) followed.', 'src': [s3.YVG]},
+    'levels': AUGI3('One official wine region, in the Port Phillip zone.'),
+    'area': {'text': 'Green hills about 45 km north-east of Melbourne, and the oldest wine area of its state, Victoria. The low, northern part is warmer; the high, southern part is cooler.', 'src': [s3.YVG]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': DEC('pinot-noir', 'chardonnay'),
+    'age': {'text': 'Well-kept Cabernet Sauvignon can age for 10 to 20 years or more. The guide gives no years for Pinot Noir or Chardonnay.', 'src': [s3.YVG]},
+    'food': {'text': 'Pinot Noir with roast duck, mushroom risotto, grilled salmon or spiced lamb, says the producer Yering Station.', 'src': [YERF3]},
+    'foods': ['poultry', 'seafood', 'meat', 'veg'],
+    'try': [{'id': 'au-tasmania', 'why': 'Cooler still, with the same two grapes'}, {'id': 'nz-martinborough', 'why': 'Savoury Pinot Noir from New Zealand'}, {'id': 'fr-bourgogne', 'why': 'Pinot Noir and Chardonnay in their classic home'}],
+    'producers': NO_TIERS8('Yarra Valley'),
+}
+C['au-clare-valley'] = {
+    'checked': '2026-12-22',
+    'wine': 'Clare Valley Riesling', 'colour': 'White and red', 'grape': 'Riesling, Shiraz, Cabernet Sauvignon',
+    'say': [{'text': 'Clare', 'ipa': '/ˈklɛər/', 'easy': 'CLAIR', 'src': [WP6('County_Clare', 'County Clare, the Irish county that the town is named after')]}],
+    'taste': {'text': 'Riesling: lemon, apple and orange blossom, turning to honey, toast and lemon curd with age. Shiraz: blackberry, black cherry, plum and liquorice.', 'src': [s3.CVG]},
+    'style': {'text': 'Riesling is usually bone dry, light to medium in body and very crisp, without oak. The reds are rich but balanced. Cabernet Sauvignon is often blended with Shiraz.', 'src': [s3.CVG]},
+    'grapes': {'text': 'From 2015 to 2019 Shiraz gave 32% of the harvest, Riesling 29% and Cabernet Sauvignon 18%. Merlot and Chardonnay followed.', 'src': [s3.CVG]},
+    'levels': AUGI3('One official wine region. Names such as Watervale and Polish Hill River are often seen on labels, but the region has no official smaller areas.'),
+    'area': {'text': 'A line of high valleys about 130 km north of Adelaide. Summer days can be very hot, but the nights are cool, which keeps the Riesling fresh.', 'src': [s3.CVG]},
+    'temp': {'text': '7–10 °C for Clare Valley Riesling. This is the advice of an Australian wine shop.', 'src': [MOFO3]},
+    'glass': MIX_GLASS9, 'decant': DEC('riesling', 'syrah', 'cabernet-sauvignon', names=_SH),
+    'age': {'text': 'Many Rieslings can keep for decades, though they are lovely young too. Shiraz and Cabernet Sauvignon also age well. The guide gives no exact years.', 'src': [s3.CVG]},
+    'food': {'text': 'Riesling with fish, sushi, oysters or prawns, with Thai and Vietnamese dishes, or with fried chicken. This is the advice of an Australian wine shop.', 'src': [MOFO3]},
+    'foods': ['seafood', 'poultry'],
+    'try': [{'id': 'de-mosel', 'why': 'Riesling in a lighter style, often with some sweetness'}, {'id': 'fr-alsace', 'why': 'Dry Riesling from France'}, {'id': 'au-barossa-valley', 'why': 'For fuller, softer Shiraz nearby'}],
+    'producers': NO_TIERS8('Clare Valley'),
+}
+C['au-coonawarra'] = {
+    'checked': '2026-12-22',
+    'wine': 'Coonawarra Cabernet Sauvignon', 'colour': 'Mostly red', 'grape': 'Cabernet Sauvignon, Shiraz, Merlot',
+    'say': NOSAY3('Coonawarra', 'Coonawarra,_South_Australia', 'Coonawarra'),
+    'taste': {'text': 'Cabernet Sauvignon: blackcurrant, black cherry, mint and eucalyptus, with cedar from oak. With age: cedar, tobacco and earth.', 'src': [s3.CWG]},
+    'style': {'text': 'Cabernet Sauvignon is medium to full in body, with fine tannins. Shiraz is medium-bodied, peppery and elegant. Reds spend six months to three years in oak barrels.', 'src': [s3.CWG]},
+    'grapes': {'text': 'Cabernet Sauvignon gave 55% of the harvest from 2015 to 2019. Shiraz (24%), Merlot (7%), Chardonnay (6%) and Sauvignon Blanc (3%) followed.', 'src': [s3.CWG]},
+    'levels': AUGI3('One official wine region, in the Limestone Coast zone.'),
+    'area': {'text': 'A flat, narrow strip about 375 km from Adelaide and 450 km from Melbourne. It is known for “terra rossa”, thin red soil over limestone. The sea keeps it fairly cool.', 'src': [s3.CWG]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': DEC('cabernet-sauvignon', 'syrah', 'merlot', names=_SH),
+    'age': {'text': 'Cabernet Sauvignon can age for decades, but many are pleasant when young.', 'src': [s3.CWG]},
+    'food': {'text': 'One Cabernet Sauvignon, Wynns Black Label: grilled rib-eye steak, chilli with meat, game or hard cheese, says a wine writer.', 'src': [WYNN3]},
+    'foods': ['meat', 'cheese'],
+    'try': [{'id': 'au-margaret-river', 'why': 'Australia’s other great area for Cabernet Sauvignon'}, {'id': 'fr-pauillac', 'why': 'Cabernet Sauvignon in its home, Bordeaux'}, {'id': 'za-stellenbosch', 'why': 'Cabernet Sauvignon from South Africa'}],
+    'producers': NO_TIERS8('Coonawarra'),
+}
+C['au-tasmania'] = {
+    'checked': '2026-12-22',
+    'wine': 'Tasmanian sparkling wine and Pinot Noir', 'colour': 'Sparkling, red and white', 'grape': 'Pinot Noir, Chardonnay, Sauvignon Blanc',
+    'say': [{'text': 'Tasmania', 'ipa': '/tæzˈmeɪniə/', 'easy': 'taz-MAY-nee-uh', 'src': [WP6('Tasmania', 'Tasmania')]}],
+    'taste': {'text': 'Sparkling: red apple, citrus, toast and brioche. Pinot Noir: cherry and strawberry. Chardonnay: crisp apple and pear.', 'src': [s3.TAG]},
+    'style': {'text': 'Fresh, fine wines from a cool climate. The best sparkling wine gets its bubbles in the bottle, as in Champagne. Pinot Noir is delicate and scented. Riesling is made from dry to sweet.', 'src': [s3.TAG]},
+    'grapes': {'text': 'Pinot Noir gave 43% of the harvest from 2015 to 2019 and Chardonnay 28%. Sauvignon Blanc (11%), Pinot Gris (8%) and Riesling (6%) followed. More than 40% of the wine is sparkling.', 'src': [s3.TAG]},
+    'levels': AUGI3('The whole island is one official wine area. People also speak of seven smaller areas, such as the Tamar Valley and Pipers River, but these are not legal names.'),
+    'area': {'text': 'An island south of the Australian mainland, and the country’s coolest place for wine. The sea is close everywhere.', 'src': [s3.TAG]},
+    'temp': SPARK_TEMP3, 'glass': MIX_GLASS9, 'decant': DEC('pinot-noir', 'chardonnay', 'riesling'), 'age': AGE('chardonnay', 'pinot-noir', 'riesling'),
+    'food': {'text': 'Sparkling wine with oysters, Pinot Noir with local beef, Chardonnay with fresh fish and shellfish.', 'src': [s3.TAG]},
+    'foods': ['seafood', 'meat'],
+    'try': [{'id': 'fr-champagne', 'why': 'The model for sparkling wine from the same two grapes'}, {'id': 'gb-sussex', 'why': 'Sparkling wine from another cool island'}, {'id': 'au-yarra-valley', 'why': 'Pinot Noir and Chardonnay from the mainland'}],
+    'producers': NO_TIERS8('Tasmania'),
+}
+C['nz-hawke-s-bay'] = {
+    'checked': '2026-12-22',
+    'wine': 'Hawke’s Bay red blends, Syrah and Chardonnay', 'colour': 'Red and white', 'grape': 'Chardonnay, Merlot, Syrah',
+    'say': NOSAY3('Hawke’s Bay', 'Hawke%27s_Bay_Region', 'the Hawke’s Bay Region'),
+    'taste': {'text': 'Chardonnay: peach, melon and grapefruit. Merlot and Cabernet Sauvignon: black cherry and blackcurrant. Syrah: dark berries, violet and white pepper.', 'src': [s3.HBF, HBWF3]},
+    'style': {'text': 'Chardonnay is full and rich but fresh. Blends of Merlot and Cabernet Sauvignon have soft, ripe tannins. Syrah is scented and elegant, closer to the Rhône than to Barossa.', 'src': [s3.HBP, s3.HBF, HBWF3]},
+    'grapes': {'text': 'Chardonnay (1,060 ha) and Sauvignon Blanc (1,011 ha) are the most planted, then Merlot (975 ha), Pinot Gris (676 ha) and Syrah (343 ha). The region is best known for its red blends and Chardonnay.', 'src': [s3.HBF, s3.HBP]},
+    'levels': {'text': 'One registered wine area. Central Hawke’s Bay, inside it, is registered too. The name says where the grapes grew, not how good the wine is.', 'src': [s3.IPNZ]},
+    'area': {'text': 'A sunny bay on the east coast of the North Island, and New Zealand’s second largest wine region. Best-known places inside it are Gimblett Gravels and the Bridge Pa Triangle.', 'src': [s3.HBP, s3.HBF]},
+    'temp': {'text': 'New Zealand guide: about 15 °C for Syrah, 17 °C for Merlot and Cabernet blends, 10 °C for Chardonnay with oak and 7 °C without.', 'src': [NZT10]},
+    'glass': MIX_GLASS9, 'decant': DEC('syrah', 'merlot', 'chardonnay'),
+    'age': {'text': 'Strong years of the Cabernet and Merlot blends often age for 10 to 20 years. Most Chardonnay is best in its first years; the finest gains with time.', 'src': [HBWF3, s3.HBF]},
+    'food': {'text': 'New Zealand guide: Syrah with Peking duck, barbecue or tomato dishes; Merlot and Cabernet blends with red meat, stews or strong cheese; Chardonnay with seafood or chicken in a creamy sauce.', 'src': [NZT10]},
+    'foods': ['poultry', 'meat', 'pasta', 'cheese', 'seafood'],
+    'try': [{'id': 'fr-saint-emilion', 'why': 'Merlot blends in their home, Bordeaux'}, {'id': 'nz-central-otago', 'why': 'For New Zealand’s fruity Pinot Noir'}, {'id': 'nz-marlborough', 'why': 'For sharper, greener Sauvignon Blanc'}],
+    'producers': NO_TIERS8('Hawke’s Bay'),
+}
+C['nz-martinborough'] = {
+    'checked': '2026-12-22',
+    'wine': 'Martinborough Pinot Noir', 'colour': 'Red and white', 'grape': 'Pinot Noir, Sauvignon Blanc, Chardonnay',
+    'say': NOSAY3('Martinborough', 'Martinborough', 'Martinborough'),
+    'taste': {'text': 'Pinot Noir: cherry, dried leaves and spice, with a savoury, earthy side. Sauvignon Blanc of the wider Wairarapa: herbs and tropical fruit.', 'src': [ATA3, s3.WAP, s3.WAW]},
+    'style': {'text': 'Elegant, savoury Pinot Noir with a firm frame. The crop is small, which makes the taste stronger. Makers now use less new oak than in the 1990s.', 'src': [s3.DMB]},
+    'grapes': {'text': 'Pinot Noir made the village famous. In the wider Wairarapa it covers 517 of 1,105 ha, ahead of Sauvignon Blanc (416 ha), Chardonnay (63 ha) and Pinot Gris (48 ha). Decanter’s figures put Sauvignon Blanc first.', 'src': [NZT10, s3.DMB]},
+    'levels': {'text': 'A registered wine area inside a bigger one, Wairarapa. The name says where the grapes grew, not how good the wine is.', 'src': [s3.IPNZ]},
+    'area': {'text': 'A small wine village in the south of the North Island, with mostly family vineyards close together on a stony river terrace. The climate is cool and dry.', 'src': [s3.WAP, s3.DMB]},
+    'temp': {'text': 'About 15 °C for New Zealand Pinot Noir.', 'src': [NZP10]},
+    'glass': {'text': 'A large, round glass, which collects the scent of Pinot Noir.', 'src': [NZP10]},
+    'decant': {'text': 'One wine, Ata Rangi Pinot Noir 2021: a decanter helps while it is young, says the producer.', 'src': [ATA3]},
+    'age': {'text': 'New Zealand Pinot Noir is best after 2 to 5 years. The best from Martinborough last longer: at one tasting, Ata Rangi’s 1991 was still good after more than 30 years.', 'src': [NZP10, ATA3]},
+    'food': {'text': 'Pinot Noir with salmon, chicken, duck, quail or turkey; also with pork, veal, lamb or venison. This is a guide for all of New Zealand.', 'src': [NZP10]},
+    'foods': ['seafood', 'poultry', 'pork', 'meat'],
+    'try': [{'id': 'nz-central-otago', 'why': 'Fruitier Pinot Noir from the far south'}, {'id': 'fr-bourgogne', 'why': 'Pinot Noir in its classic home'}, {'id': 'au-yarra-valley', 'why': 'Silky Pinot Noir from Australia'}],
+    'producers': NO_TIERS8('Martinborough'),
+}
+C['za-paarl'] = {
+    'checked': '2026-12-22',
+    'wine': 'Paarl Shiraz, Cabernet Sauvignon and Chenin Blanc', 'colour': 'Red and white', 'grape': 'Shiraz, Cabernet Sauvignon, Chenin Blanc',
+    'say': [{'text': 'Paarl', 'ipa': '/ˈpɑːrl/; [ˈpæːrəl] in Afrikaans', 'easy': 'PARL', 'src': [WP6('Paarl', 'Paarl')]}],
+    'taste': {'text': 'One Shiraz, from Fairview, mostly grown on Paarl Mountain: blackcurrant, rosemary, savoury spice and plum. The checked sources describe no taste for the whole district.', 'src': [FAIR3]},
+    'style': {'text': 'Rich, strong reds from warm summers. The whites are mostly Chenin Blanc and Chardonnay. Sparkling, sweet and fortified wines are made here too.', 'src': [s3.PAP]},
+    'grapes': {'text': 'Cabernet Sauvignon, Pinotage, Shiraz, Chardonnay and Chenin Blanc do best here. Other grapes from the Rhône, such as Viognier and Grenache, also grow well.', 'src': [s3.WOW, s3.PAP, s3.PAT]},
+    'levels': {'text': 'An official wine district, with three smaller wards inside it: Simonsberg-Paarl, Agter-Paarl and Voor Paardeberg. The name says where the grapes grew, not how good the wine is.', 'src': [s3.WOW]},
+    'area': {'text': 'A warm, inland valley north of Stellenbosch, along the Berg River. “Paarl” means pearl, after a huge granite rock that shines when it is wet.', 'src': [s3.WOW, s3.PAT]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': DEC('syrah', 'cabernet-sauvignon', 'chenin-blanc', names=_SH), 'age': AGE('syrah', 'cabernet-sauvignon', 'chenin-blanc', names=_SH),
+    'food': NA('Not available: the checked pages of Wines of South Africa name no dishes for Paarl.'),
+    'try': [{'id': 'za-stellenbosch', 'why': 'The famous neighbour, a little cooler'}, {'id': 'za-swartland', 'why': 'Shiraz and Chenin Blanc from the next district'}, {'id': 'au-mclaren-vale', 'why': 'Warm-climate Shiraz from Australia'}],
+    'producers': NO_TIERS8('Paarl'),
+}
+C['za-constantia'] = {
+    'checked': '2026-12-22',
+    'wine': 'Constantia Sauvignon Blanc and sweet Muscat', 'colour': 'White, sweet and red', 'grape': 'Sauvignon Blanc, Muscat Blanc à Petits Grains, Merlot',
+    'say': NOSAY3('Constantia', 'Constantia,_Cape_Town', 'Constantia'),
+    'taste': {'text': 'Two wines from Klein Constantia. Sauvignon Blanc: lime, pink grapefruit and white peach, with a salty touch. Vin de Constance, the sweet wine: apricot, orange peel and blossom.', 'src': [KCSB3, KCVW3]},
+    'style': {'text': 'Crisp Sauvignon Blanc and red blends in the style of Bordeaux. The famous wine is sweet but not fortified, made from ripe Muscat grapes.', 'src': [s3.COF, s3.COV, COB3]},
+    'grapes': {'text': 'The cool climate suits white grapes, above all Sauvignon Blanc. The sweet wine is made from Muscat de Frontignan, the local name for Muscat Blanc à Petits Grains. Merlot and the other Bordeaux reds grow here too.', 'src': [s3.WOW, COB3]},
+    'levels': {'text': 'An official ward, a small area inside the Cape Town district. The name says where the grapes grew, not how good the wine is.', 'src': [s3.WOW]},
+    'area': {'text': 'A green valley on the edge of Cape Town, below Table Mountain, with about ten wineries. Sea breezes keep it cool. Wine has been made here since 1685.', 'src': [s3.WOW, s3.COF]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': DEC('sauvignon-blanc', 'merlot'),
+    'age': {'text': 'One sweet wine, Klein Constantia’s Vin de Constance: a wine merchant suggests drinking one vintage from 2020 to 2035. The checked sources give no years for the dry wines.', 'src': [KCVT3]},
+    'food': {'text': 'Vin de Constance with Asian-style roast duck, salmon with ginger and orange, crème brûlée or berry desserts, says its importer.', 'src': [KCVW3]},
+    'foods': ['poultry', 'seafood'],
+    'try': [{'id': 'fr-sauternes', 'why': 'The most famous sweet wine of France'}, {'id': 'hu-tokaj', 'why': 'Another historic sweet wine loved by kings'}, {'id': 'za-stellenbosch', 'why': 'For fuller red wine nearby'}],
+    'producers': NO_TIERS8('Constantia'),
+}
+
 # Tier 2-1: sourced and general-guide fills for the rows that were empty
 import t2_gaps
 t2_gaps.apply(C)
