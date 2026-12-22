@@ -1,5 +1,5 @@
 // Info sheets (level 4). Only data from the pipeline is shown.
-import { getJSON, esc, escN, plainNote, fmt, srcList, rname, nname, localAlt, lvlName } from './util.js';
+import { getJSON, esc, escN, countryCase, plainNote, fmt, srcList, rname, nname, localAlt, lvlName } from './util.js';
 import { SLOPE_STOPS, ASPECT_COLS } from './terrain.js';
 import { sommData, sommBlock, familyLink, vintageBlock } from './somm.js';
 import { levelMeaning } from './pages.js';
@@ -487,7 +487,7 @@ function rulesDetailBlock(r) {
       ${[['enrichment', 'Enrichment'], ['sweetening', 'Sweetening'], ['prohibited_for_praedikat', 'Not allowed for Prädikatswein'],
          ['blending', 'Blending'], ['min_alcohol_detail', 'Minimum alcohol'], ['harvest', 'Harvest'],
          ['varieties_note', 'Variety list changes'], ['single_vineyard', 'Single-vineyard wines'], ['vineyard_practice', 'Vineyard rules'], ['note', 'Note']].filter(([k]) => ru[k])
-         .map(([k, lbl]) => `<p><b>${lbl}:</b> ${esc(ru[k])}</p>`).join('')}${r.country === 'US' && r.styles?.sources?.length ? srcList(r.styles.sources) : ''}`);
+         .map(([k, lbl]) => `<p><b>${lbl}:</b> ${esc(ru[k])}</p>`).join('')}${['US', 'CL', 'AR', 'ZA', 'AU', 'NZ'].includes(r.country) && r.styles?.sources?.length ? srcList(r.styles.sources) : ''}`);
   if (sm?.label_terms?.length) out.push(`<h3>Label decoder</h3><dl>${sm.label_terms.map(t => `<dt lang="${esc(t.lang || '')}">${esc(t.term)}</dt><dd>${t.en && t.en.toLowerCase() !== t.term.toLowerCase() ? esc(t.en) + ': ' : ''}${esc(t.meaning)}</dd>`).join('')}</dl>`);
   if (sm?.winemaking?.length) out.push(`<h3>Winemaking</h3><ul class="list">${sm.winemaking.map(w => `<li><b>${esc(w.method)}</b>: ${escN(w.note)}</li>`).join('')}</ul>`);
   if (sm && (sm.label_terms?.length || sm.winemaking?.length)) out.push(srcList(sm.sources));
@@ -978,7 +978,7 @@ export async function grapeSheet(id) {
   const gg = allGuides.grapes?.[id] || null;
   const o = g.origin || {};
   const syn = (g.synonyms || []).filter(s => s.search !== false), conf = (g.synonyms || []).filter(s => s.search === false);
-  const originCountry = o.country ? o.country.charAt(0) + o.country.slice(1).toLowerCase() : null;
+  const originCountry = o.country ? countryCase(o.country) : null;
 
   const cleanParents = (o.parents || []).filter(x => x && !/see below|bibliography to pedigree/i.test(x));
   const parentsText = cleanParents.map(x => esc(titleCase(x))).join(' × ') + (cleanParents.length && o.pedigree_note ? ` (${esc(o.pedigree_note)})` : '');
@@ -986,7 +986,7 @@ export async function grapeSheet(id) {
   const begGlanceRows = [
     gg?.also_called ? `<dt>Also called</dt><dd>${esc(gg.also_called)}</dd>` : '',
     originCountry ? `<dt>Origin</dt><dd>${esc(originCountry)}</dd>` : '',
-    gg?.grown_in ? `<dt>Grown mainly in <span class="typ">typical</span></dt><dd>${esc(gg.grown_in)}</dd>` : '',
+    gg?.grown_in ? `<dt>Typically grown in</dt><dd>${esc(gg.grown_in)}</dd>` : '',
     cleanParents.length ? `<dt>Parents</dt><dd>${parentsText}</dd>`
       : o.mutation_of ? `<dt>Parents</dt><dd>${esc(mutationText)}</dd>`
       : `<dt>Parents</dt><dd>Not recorded in VIVC</dd>`,
@@ -994,7 +994,7 @@ export async function grapeSheet(id) {
   ].filter(Boolean).join('');
   const expGlanceRows = `<dt>Country/area</dt><dd>${esc(originCountry || 'not recorded in VIVC')}</dd>
     ${gg?.also_called ? `<dt>Also called</dt><dd>${esc(gg.also_called)}</dd>` : ''}
-    ${gg?.grown_in ? `<dt>Grown mainly in <span class="typ">typical</span></dt><dd>${esc(gg.grown_in)}</dd>` : ''}
+    ${gg?.grown_in ? `<dt>Typically grown in</dt><dd>${esc(gg.grown_in)}</dd>` : ''}
     ${cleanParents.length ? `<dt>Parents (DNA)</dt><dd>${parentsText}</dd>`
       : o.mutation_of ? `<dt>Parents (DNA)</dt><dd>${esc(mutationText)}, confirmed by DNA markers (VIVC)</dd>`
       : o.pedigree_note ? `<dt>Parents (DNA)</dt><dd class="na">${esc(o.pedigree_note)}</dd>`
@@ -1009,7 +1009,7 @@ export async function grapeSheet(id) {
   const expPronHTML = pronHTML
     || (gg?.say?.na ? `<p class="note na">Not available: ${esc(gg.say.na)}${gg.say.src?.length ? ` <span class="cu-src">Source: ${srcMini(gg.say.src)}</span>` : ''}</p>`
     : '<p class="note na">Not available: no authoritative pronunciation entry has been checked for this grape yet. Checked: Wiktionary.</p>');
-  const tasteHTML = gg?.taste?.text ? `<p class="typ-label"><span class="typ">Typical, not a rule</span> What wine bodies say is usual; place, producer and vintage change it.</p><p>${esc(gg.taste.text)}</p><p class="cu-src">Source: ${srcMini(gg.taste.src)}</p>` : '';
+  const tasteHTML = gg?.taste?.text ? `<p class="typ-label"><span class="typ">Typical, not a rule</span> What wine bodies say is usual; place, producer and vintage change it.</p><p>${esc(gg.taste.text)}</p><p class="cu-src">Source: ${srcMini(gg.taste.src)}</p>` : (gg?.taste?.na ? `<p class="note gap-honest">Not available — ${esc(gg.taste.na)}${gg.taste.src?.length ? ` <span class="cu-src">Checked: ${srcMini(gg.taste.src)}</span>` : ''}</p>` : '');
   const servingHTML = gg?.serving?.text ? `<p class="typ-label"><span class="typ">Typical, not a rule</span></p><p>${esc(gg.serving.text)}</p><p class="cu-src">Source: ${srcMini(gg.serving.src)}</p>` : '';
   const begServingHTML = servingHTML || (gg?.serving?.na ? `<p class="note gap-honest">Not available — ${esc(gg.serving.na.replace(/^Not available\s*[:—–-]\s*/i, ''))}${gg.serving.src?.length ? ` <span class="cu-src">Checked: ${srcMini(gg.serving.src)}</span>` : ''}</p>` : '');
   const foodHTML = gg?.food?.text ? `<p class="typ-label"><span class="typ">Typical, not a rule</span></p><p>${esc(gg.food.text)}</p><p class="cu-src">Source: ${srcMini(gg.food.src)}</p>` : '';

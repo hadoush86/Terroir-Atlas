@@ -463,6 +463,20 @@ const EXPECTED_SEARCH = [
   ['Blanc du Bois', 'grape', 'blanc-du-bois'],
   ['Chambourcin', 'grape', 'chambourcin'],
   ['Seyval Blanc', 'grape', 'seyval-blanc'],
+  ['Cayuga', 'grape', 'cayuga-white'],
+  ['Cayuga White', 'grape', 'cayuga-white'],
+  ['Cayuga Lake', 'region', 'us-cayuga-lake'],
+  // Batch 10 (Southern Hemisphere)
+  ['Maipo', 'region', 'cl-valle-del-maipo'],
+  ['Maipo Valley', 'region', 'cl-valle-del-maipo'],
+  ['Colchagua', 'region', 'cl-valle-de-colchagua'],
+  ['Casablanca', 'region', 'cl-valle-de-casablanca'],
+  ['Carmenere', 'grape', 'carmenere'],
+  ['Pais', 'grape', 'listan-prieto'],
+  ['País', 'grape', 'listan-prieto'],
+  ['Torrontes', 'grape', 'torrontes-riojano'],
+  // chunk 2
+  // chunk 3
 ];
 for (const [q, k, id] of EXPECTED_SEARCH) {
   const top = Search.query(q, 5)[0];
@@ -885,7 +899,7 @@ for (const gid of b9Grapes) {
   if (/“\s*”/.test(html)) hits.push(`b9:${gid}: empty pronunciation quotes`);
 }
 // a result found through a second name says so
-for (const [q, id, label] of [['Loureiro', 'loureiro-blanco', 'Loureiro'], ['Zinfandel', 'primitivo', 'Zinfandel'], ['Petite Sirah', 'durif', 'Petite Sirah'], ['Norton', 'cynthiana', 'Norton']]) {
+for (const [q, id, label] of [['Loureiro', 'loureiro-blanco', 'Loureiro'], ['Zinfandel', 'primitivo', 'Zinfandel'], ['Petite Sirah', 'durif', 'Petite Sirah'], ['Norton', 'cynthiana', 'Norton'], ['Cayuga', 'cayuga-white', 'Cayuga']]) {
   const r = Search.query(q, 3).find(x => x.id === id);
   if (r?.why !== `also called “${label}”`) hits.push(`search "${q}": ${id} is not labelled as also called ${label} (got ${JSON.stringify(r?.why)})`);
 }
@@ -897,8 +911,42 @@ for (const f of [path.join(ROOT, 'data/web/grape_images.json'), ...files(path.jo
   if (m) hits.push(`${path.relative(ROOT, f)}: garbled photo credit near "${m[0]}"`);
 }
 
+// 19. Batch 10 (Southern Hemisphere): label law in Expert only, sourced story, honest gaps
+const b10Regions = { 'cl-valle-del-maipo': '75%', 'cl-valle-de-colchagua': '75%', 'cl-valle-de-casablanca': '75%' };
+const b10Grapes = ['carmenere', 'listan-prieto', 'torrontes-riojano'];
+for (const [rid, share] of Object.entries(b10Regions)) {
+  const rec = JSON.parse(fs.readFileSync(path.join(ROOT, `data/regions/${rid}.json`), 'utf8'));
+  const cur = JSON.parse(fs.readFileSync(path.join(ROOT, `data/curated/${rid}.json`), 'utf8'));
+  if (!rec.history?.sources?.length || !rec.official_texts?.link?.sources?.length) hits.push(`b10:${rid}: sourced history or land summary missing`);
+  const rules = rec.styles?.rules?.ageing || [];
+  if (rules.length < 3 || !rec.styles.sources?.length || !rules.some(x => x.rule.includes(`At least ${share} of the wine must be that grape`))) hits.push(`b10:${rid}: label rules (${share}) or their sources missing`);
+  const own = JSON.stringify([rec.history, rec.official_texts?.link, rec.styles, cur]);
+  const m = checkGarble(own) || own.match(/\b(\w+)(?: \1){2}/);
+  if (m) hits.push(`b10:${rid}: scan or import residue: "${m[0]}"`);
+  if (cur.grape.split(',').length > 3) hits.push(`b10:${rid}: more than 3 main grapes for Beginner`);
+  const html = await Panel.regionSheet(rid, null);
+  const beg = stripClass(html, 'expert-only'), exp = stripClass(html, 'beginner-only');
+  for (const h of [...FOUR, 'Pronunciation']) for (const [m, v] of [['beginner', beg], ['expert', exp]]) if (!v.includes(`<h2>${h}</h2>`)) hits.push(`b10:${rid} (${m}): missing <h2>${h}</h2>`);
+  if (/At least (75|85)% of the wine|Decreto 464, Article/i.test(beg)) hits.push(`b10:${rid} (beginner): legal detail leaked into Beginner`);
+  if (!exp.includes(`At least ${share} of the wine must be that grape`)) hits.push(`b10:${rid} (expert): label rules not shown`);
+  if (/data-open-study/i.test(beg)) hits.push(`b10:${rid} (beginner): 3D study leaked into Beginner`);
+  if (/“\s*”/.test(html)) hits.push(`b10:${rid}: empty pronunciation quotes`);
+}
+for (const gid of b10Grapes) {
+  const html = await Panel.grapeSheet(gid);
+  const beg = stripClass(html, 'expert-only'), exp = stripClass(html, 'beginner-only');
+  for (const h of [...FOUR, 'Pronunciation']) for (const [m, v] of [['beginner', beg], ['expert', exp]]) if (!v.includes(`<h2>${h}</h2>`)) hits.push(`b10:${gid} (${m}): missing <h2>${h}</h2>`);
+  if (!/<dt>Parents \(DNA\)<\/dt><dd[^>]*>[^<]{4,}/i.test(exp)) hits.push(`b10:${gid} (expert): missing Parents (DNA) row`);
+  if (/“\s*”/.test(html)) hits.push(`b10:${gid}: empty pronunciation quotes`);
+}
+// review of v89: Petite Sirah is Durif only; country names in capitals; no "typical" label stuck to a word; Greek "me" is not a credit
+if (Search.query('Petite Sirah', 5).some(x => x.id === 'syrah' && /also called “petite/i.test(x.why || ''))) hits.push('search "Petite Sirah": Syrah is still offered as another name');
+if (!/Origin<\/dt><dd>United States of America</.test(await Panel.grapeSheet('cayuga-white'))) hits.push('cayuga-white: origin country is not written “United States of America”');
+if (/ in <span class="typ">/.test(await Panel.grapeSheet('cayuga-white'))) hits.push('grape page: “Grown mainly in” runs into its label again');
+if (/εγώ|Original uploader/.test(fs.readFileSync(path.join(ROOT, 'data/web/grape_images/a.json'), 'utf8'))) hits.push('Assyrtiko: the picture credit still says “εγώ Original uploader”');
+
 if (hits.length) {
   console.error(`Content gate: ${hits.length} item(s) must not be published:\n` + hits.slice(0, 60).join('\n'));
   process.exit(1);
 }
-console.log(`Content gate: passed (${nData} data files, ${nCode} app files, ${countriesList.length} countries, ${sampleRegions.length} regions/subregions, ${sampleGrapes.length} grapes, ${EXPECTED_SEARCH.length} search checks, garble gate + self-test, Batch 4, 5, 6, 7, 8 and 9 checks, price self-test, and all grapes origin-centered).`);
+console.log(`Content gate: passed (${nData} data files, ${nCode} app files, ${countriesList.length} countries, ${sampleRegions.length} regions/subregions, ${sampleGrapes.length} grapes, ${EXPECTED_SEARCH.length} search checks, garble gate + self-test, Batch 4, 5, 6, 7, 8, 9 and 10 checks, price self-test, and all grapes origin-centered).`);

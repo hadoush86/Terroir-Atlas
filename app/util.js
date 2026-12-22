@@ -125,3 +125,6 @@ export function plainNote(t) {
   return s.replace(/\s{2,}/g, ' ').trim();
 }
 export const escN = t => esc(plainNote(t));
+
+/** VIVC writes countries in capitals: "UNITED STATES OF AMERICA" becomes "United States of America". */
+export const countryCase = c => c.toLowerCase().replace(/(^|[\s\-(/])(\p{L}+)/gu, (m, gap, w) => gap + (gap && /^(of|and|the)$/.test(w) ? w : w[0].toUpperCase() + w.slice(1)));

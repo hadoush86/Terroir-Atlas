@@ -4,7 +4,7 @@
 //    minimum alcohol, must weight and ageing, each with the words of the specification it rests on.
 //  - data/web/families.json (pipeline/src/grape_families.py): grapes grouped by the name they share in VIVC.
 //  - data/web/vintages.json (pipeline/src/vintage_notes.py): vintage ratings or declarations by official bodies.
-import { getJSON, esc, escN, norm, srcList } from './util.js';
+import { getJSON, esc, escN, countryCase, norm, srcList } from './util.js';
 
 let ixP = null;
 const sommIndex = () => (ixP ||= getJSON('data/web/somm.json').catch(() => ({ regions: {} })));
@@ -145,7 +145,7 @@ export async function familySheet(id, regionLinks) {
   const mem = fam.members.slice().sort((a, b) => b.regions.length - a.regions.length || a.name.localeCompare(b.name));
   // Phase 5 (Pinot: thousands of links in the page): each grape's areas are built only when its fold is opened
   const parts = await Promise.all(mem.map(async m => `<details class="fold"><summary>${esc(m.name)} · ${m.regions.length ? `${m.regions.length} appellation${m.regions.length === 1 ? '' : 's'}` : 'no appellation lists it'}</summary>
-      <p><a class="link" href="#/g/${esc(m.id)}">Grape page</a>${m.colour ? ` · ${esc(SKIN[m.colour] || m.colour)} berries` : ''}${m.origin ? ` · origin ${esc(m.origin.charAt(0) + m.origin.slice(1).toLowerCase())}` : ''} · VIVC ${m.vivc}</p>
+      <p><a class="link" href="#/g/${esc(m.id)}">Grape page</a>${m.colour ? ` · ${esc(SKIN[m.colour] || m.colour)} berries` : ''}${m.origin ? ` · origin ${esc(countryCase(m.origin))}` : ''} · VIVC ${m.vivc}</p>
       ${m.regions.length ? `<div data-lazy-links="${esc(m.regions.join(','))}" data-home="${esc(m.origin || '')}"></div>` : ''}</details>`));
   return `<h1>${esc(fam.name)} family</h1><p class="sub">${mem.length} grapes that share the name in VIVC</p>
     <p class="note">${escN(fam.note)}</p>${parts.join('')}${srcList([f.source])}`;

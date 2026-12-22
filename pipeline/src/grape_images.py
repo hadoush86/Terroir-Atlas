@@ -58,7 +58,9 @@ def plain(s):
         except UnicodeError:
             return m[0]
     s = re.sub(r"(?:[\u00c2-\u00f4][\u0080-\u00bf]+)+", again, html.unescape(s))
-    return re.sub(r"\s+", " ", s).strip()
+    # "εγώ" is Greek for "me": a self-credit, not a name; the uploader's name follows it
+    s = re.sub(r"^εγώ\s+Original uploader was\s+", "", re.sub(r"\s+", " ", s).strip())
+    return s
 
 
 def kind(name, em):

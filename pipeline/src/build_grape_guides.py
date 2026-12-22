@@ -1119,6 +1119,62 @@ G.update({
     },
 })
 
+# ---- Batch 10 (Southern Hemisphere), 22 Dec 2026 ----
+WOC10 = S5('https://www.winesofchile.org/winegrowing-regions/', 'Winegrowing Regions', 'Wines of Chile')
+WOCF10 = S5('https://www.winesofchile.org/chilean-wine-and-mediterranean-diet-an-encounter-of-flavors-for-a-healthy-lifestyle/', 'Chilean wine and Mediterranean diet', 'Wines of Chile')
+MCC10 = S5('https://www.marcachile.cl/en/carmenere-un-vino-chileno-unico/', 'Carménère: a unique Chilean wine', 'Marca Chile (Fundación Imagen de Chile)')
+MCT10 = S5('https://www.marcachile.cl/en/tipos-de-vino-en-chile/', 'Types of wine in Chile', 'Marca Chile (Fundación Imagen de Chile)')
+INDAP10 = S5('https://www.indap.gob.cl/noticias/la-travesia-del-pipeno-invita-hacer-un-salud-con-el-mas-tradicional-de-los-vinos-chilenos', 'La Travesía del Pipeño (in Spanish)', 'INDAP, Chilean Ministry of Agriculture')
+WOFA10 = lambda path, title: S5(f'https://blog.winesofargentina.com/{path}/', title, 'Wines of Argentina')
+NORP10 = S5('https://api.winesofargentina.org/uploads/web/regiones/norte/pdf/pdf-viejos/-NORTH-REGION-ENG.pdf', 'North Region (INV figures, end of 2021)', 'Wines of Argentina')
+VAR10 = S5('https://winesofargentina.org/assets/pdf/en/varieties.pdf', 'Argentine grape varieties (INV figures, end of 2024)', 'Wines of Argentina')
+TOR10 = WOFA10('news/torrontes-argentinas-iconic-white-grape', 'Torrontés: Argentina’s iconic white grape')
+TOP10 = WOFA10('destacadas/plates-with-torrontes', 'Torrontés on the plate')
+EMP10 = WOFA10('news/lifestyle-news-2/the-dna-of-the-argentine-table-empanadas-paired-with-wine', 'Empanadas paired with wine')
+
+G.update({
+    'carmenere': {
+        'grown_in': 'Chile, above all Colchagua (about 3,657 ha) and Maule (2,201 ha)',
+        'say': {'text': 'Carménère', 'na': 'the Chilean wine bodies give no pronunciation, and Wiktionary shows none.', 'src': [WOC10, S5('https://en.wiktionary.org/wiki/Carm%C3%A9n%C3%A8re', '“Carménère” entry', 'Wiktionary (CC BY-SA 4.0)', 'reliable')]},
+        'taste': {'text': 'Red fruit, damp earth and spices, sometimes a green, paprika-like note. Deep red, with softer tannins than Cabernet Sauvignon.', 'src': [WOC10, MCC10, MCT10]},
+        'serving': {'na': 'the checked Chilean pages give no serving temperature for Carménère. One advises drinking it young.', 'src': [MCT10, WOC10]},
+        'history': {'text': 'An old grape of Bordeaux. Phylloxera, a vine pest, struck France in the 1860s, and growers there gave it up; it was thought lost. Vines sent to Chile before that lived on, mistaken for Merlot, until the French vine expert Jean-Michel Boursiquot recognised them in 1994.', 'src': [MCC10, MCT10]},
+        'about': {'text': 'It is now the grape that Chile is known for. It ripens late and needs many hours of sun. Picked too early, it tastes green. DNA tests of its parents do not agree, so VIVC names none.', 'src': [MCC10, VIVC9(2109, 'Carménère')]},
+        'food': {'text': 'Grilled salmon, and Chilean dishes with spices.', 'src': [WOCF10, WOC10]},
+        'try': [
+            {'id': 'cl-valle-de-colchagua', 'why': 'The Chilean valley with the most Carménère', 'src': [WOC10]},
+            {'id': 'cl-valle-del-cachapoal', 'why': 'Spicy Carménère with soft tannins', 'src': [WOCF10]},
+        ],
+    },
+    'listan-prieto': {
+        'also_called': 'Listán Prieto (Spain), Criolla Chica (Argentina), Mission (California)',
+        'grown_in': 'Southern Chile, above all Maule (about 5,991 ha) and Itata (3,877 ha)',
+        'say': {'text': 'País', 'ipa': '/paˈis/', 'easy': 'pah-EES', 'src': [S5('https://en.wiktionary.org/wiki/pa%C3%ADs', '“país” (Spanish), pronunciation', 'Wiktionary (CC BY-SA 4.0)', 'reliable')]},
+        'taste': {'na': 'the checked official pages describe its history and vineyards but not its taste.', 'src': [WOC10, INDAP10]},
+        'serving': {'na': 'no checked source gives a serving temperature for País.', 'src': [WOC10, INDAP10]},
+        'history': {'text': 'It came to Chile with the Spanish missions in the 16th century: the missionaries needed a wine for mass that would keep all year. It comes from Spain, where it is called Listán Prieto. With Muscat of Alexandria it is one of the parents of Torrontés Riojano.', 'src': [WOC10, VIVC9(6860, 'Listán Prieto'), VIVC9(15162, 'Torrontés Riojano')]},
+        'about': {'text': 'A hardy grape that copes with a harsh, dry climate; some vineyards are more than 200 years old. In the Itata Valley it makes pipeño, Chile’s country wine, named after the wooden “pipas” that once carried it.', 'src': [WOC10, INDAP10]},
+        'food': {'na': 'no checked source names dishes for País.', 'src': [WOC10, INDAP10]},
+        'try': [
+            {'id': 'cl-valle-del-itata', 'why': 'Its traditional home in southern Chile', 'src': [WOC10]},
+        ],
+    },
+    'torrontes-riojano': {
+        'also_called': 'Torrontés',
+        'grown_in': 'Argentina: Mendoza (about 3,207 ha), La Rioja (1,680 ha) and Salta (842 ha)',
+        'say': {'text': 'Torrontés', 'na': 'Wines of Argentina gives no pronunciation; the accent mark shows that the stress is on “-tés”.', 'src': [TOR10]},
+        'taste': {'text': 'Strong scents of rose, jasmine and geranium, with stone fruit and citrus. It smells sweet but is usually dry, with fresh acidity.', 'src': [VAR10, TOR10, TOP10]},
+        'serving': {'na': 'the pages that could be checked give no serving temperature for Torrontés.', 'src': [VAR10, TOR10]},
+        'history': {'text': 'A natural cross, born in Argentina, between Muscat of Alexandria and Criolla Chica, the grape that Chile calls País. The Spanish had brought Criolla Chica in the 16th century.', 'src': [TOR10, TOP10, VIVC9(15162, 'Torrontés Riojano')]},
+        'about': {'text': 'It is Argentina’s most planted white grape and the emblem of Salta. Better vineyards and winemaking since the 1980s have made the wines fresher and less bitter. Two related grapes, Torrontés Sanjuanino and Torrontés Mendocino, are also grown.', 'src': [TOR10, NORP10, VAR10]},
+        'food': {'text': 'Fish and seafood, empanadas from Tucumán, and spicy Thai, Indian, Chinese or Vietnamese dishes.', 'src': [VAR10, EMP10]},
+        'try': [
+            {'id': 'ar-salta', 'why': 'Its best-known home, high in the Andes', 'src': [NORP10]},
+            {'id': 'ar-cafayate', 'why': 'The best-known wine town in Salta', 'src': [TOR10]},
+        ],
+    },
+})
+
 if __name__ == '__main__':
     PRICE_KEY = re.compile(r'price|cost|budget|prix|preis|precio|prezzo', re.I)
     PRICE_VAL = re.compile(r'\b(?:prices?|priced|pricing|per\s+bottle)\b|[€£]\s*\d|\d\s*[€£]|\$\s*\d|\b(?:EUR|USD|GBP)\s*\d|\d\s*(?:EUR|USD|GBP)\b', re.I)

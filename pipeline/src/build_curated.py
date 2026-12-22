@@ -1425,7 +1425,7 @@ C['us-willamette-valley'] = {
     'taste': {'text': 'Pinot noir: red and black fruit with a spicy touch of cinnamon, sassafras or mint, fresh and lively. Pinot gris: lemon and light flowers.', 'src': [OWB9('oregon-wine-varieties', 'Oregon Wine Varieties')]},
     'style': {'text': 'As described for Oregon: Pinot noir is usually fresher, with higher acidity, and often more intensely fruity. Pinot gris runs from tangy and light to rich and full. Chardonnay runs from creamy to fresh and tart, with apple, lemon, peach or tropical fruit.', 'src': [OWB9('oregon-wine-varieties', 'Oregon Wine Varieties')]},
     'grapes': {'text': 'Pinot noir leads, followed by Pinot gris, Chardonnay and Riesling. In Oregon as a whole Pinot noir is 59% of the vineyard, Pinot gris 14% and Chardonnay 7%.', 'src': [OWB9('oregon-wine-varieties', 'Oregon Wine Varieties')]},
-    'levels': {'text': 'One official wine area (AVA) with eleven smaller ones inside it, such as Dundee Hills and Chehalem Mountains. An AVA says where the grapes grew, not how good the wine is.', 'src': [AVA9]},
+    'levels': {'text': 'One official wine area (AVA) with nine smaller ones directly inside it, such as Dundee Hills and Chehalem Mountains. Two more, Ribbon Ridge and Laurelwood District, lie inside Chehalem Mountains: eleven in all. An AVA says where the grapes grew, not how good the wine is.', 'src': [AVA9]},
     'area': {'text': 'A valley 150 miles (240 km) long between the Coast Range and the Cascades, with a mild climate and wet winters. It has more than 700 wineries.', 'src': [S5('https://www.oregonwine.org/regions/willamette-valley/', 'Willamette Valley', 'Oregon Wine Board'), FR9('1983-12-01', '48 FR 54220', 'T.D. ATF-162')]},
     'temp': {'text': 'General guide: 16–17 °C for reds, 10–12 °C for lively whites, 12–14 °C for fuller whites.', 'general': True, 'src': [BIVB_TEMP]}, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Willamette Valley wines'),
     'age': {'text': 'Oregon Pinot gris made in the Alsace style can age, says the Oregon Wine Board. The checked sources give no years, and no figure for Pinot noir.', 'src': [OWB9('oregon-wine-varieties', 'Oregon Wine Varieties')]},
@@ -1530,6 +1530,58 @@ C['us-long-island'] = {
     'try': [{'id': 'fr-pomerol', 'why': 'Merlot from its classic home, Bordeaux'}, {'id': 'us-north-fork-of-long-island', 'why': 'The smaller area with most of the vineyards'}, {'id': 'us-monticello', 'why': 'Another East Coast area known for Cabernet Franc'}],
     'producers': NO_TIERS8('Long Island'),
 }
+# ---- Batch 10 (Southern Hemisphere), 22 Dec 2026 ----
+WOC10 = S5('https://www.winesofchile.org/winegrowing-regions/', 'Winegrowing Regions', 'Wines of Chile')
+WOCF10 = S5('https://www.winesofchile.org/chilean-wine-and-mediterranean-diet-an-encounter-of-flavors-for-a-healthy-lifestyle/', 'Chilean wine and Mediterranean diet', 'Wines of Chile')
+CTR10 = S5('https://chile.travel/en/blog/wine-tourism-in-chile-5-unmissable-valleys-to-discover-national-wine/', 'Wine tourism in Chile: 5 valleys', 'Chile Travel (Sernatur, national tourism service)')
+CLD10 = S5('https://www.bcn.cl/leychile/navegar?idNorma=13601', 'Decreto 464 de 1994, consolidated text (in Spanish)', 'Biblioteca del Congreso Nacional de Chile (LeyChile)')
+
+C['cl-valle-del-maipo'] = {
+    'checked': '2026-12-22',
+    'wine': 'Maipo Cabernet Sauvignon', 'colour': 'Red', 'grape': 'Cabernet Sauvignon, Merlot, Carménère',
+    'say': [{'text': 'Maipo', 'ipa': '/ˈmaipo/', 'easy': 'MY-poh', 'src': [WIKT5('Maipo')]}],
+    'taste': {'text': 'Cabernet Sauvignon: red fruit, blackcurrant and figs, with cocoa and truffle. Strong black fruit and a firm body.', 'src': [WOC10, WOCF10]},
+    'style': {'text': 'Complex reds with well-structured tannins. Merlot, Syrah and Carménère do well here too.', 'src': [WOC10]},
+    'grapes': {'text': 'Cabernet Sauvignon is the main grape. Merlot, Syrah and Carménère follow.', 'src': [WOC10]},
+    'levels': {'text': 'One official wine area, with thirteen smaller ones inside it, such as Pirque, Puente Alto and Buin. The name says where the grapes grew, not how good the wine is.', 'src': [CLD10]},
+    'area': {'text': 'The country around Santiago, from the foothills of the Andes to the coastal range. Summers are hot and dry, winters cold and wet.', 'src': [WOC10]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': NO_DEC9('Maipo wines'), 'age': NO_AGE9('Maipo'),
+    'food': {'text': 'Loin of lamb with rosemary.', 'src': [WOCF10]},
+    'foods': ['meat'],
+    'try': [{'id': 'cl-valle-de-colchagua', 'why': 'Another Chilean valley for red wine, with more Carménère'}, {'id': 'us-napa-valley', 'why': 'California’s best-known Cabernet Sauvignon'}, {'id': 'fr-pauillac', 'why': 'Cabernet Sauvignon in its home, Bordeaux'}],
+    'producers': NO_TIERS8('Maipo'),
+}
+C['cl-valle-de-colchagua'] = {
+    'checked': '2026-12-22',
+    'wine': 'Colchagua Carménère and Cabernet Sauvignon', 'colour': 'Mostly red', 'grape': 'Carménère, Cabernet Sauvignon, Merlot',
+    'say': [{'text': 'Colchagua', 'ipa': '/kolˈt͡ʃaɡwa/', 'easy': 'kol-CHAH-gwah', 'src': [WIKT5('Colchagua')]}],
+    'taste': {'text': 'Carménère: red fruit, damp earth and spices, with soft tannins. Syrah is big, with black fruit.', 'src': [WOC10, WOCF10]},
+    'style': {'text': 'Mostly reds with deep colour and a fresh side. The cool winds make the grapes ripen slowly, so they keep their acidity.', 'src': [WOC10]},
+    'grapes': {'text': 'Above all Carménère, Cabernet Sauvignon and Merlot; also Syrah. White grapes are planted near the coast.', 'src': [WOC10]},
+    'levels': {'text': 'One official wine area inside the Rapel Valley, with fourteen smaller ones inside it, such as Apalta and Santa Cruz. The name says where the grapes grew, not how good the wine is.', 'src': [CLD10]},
+    'area': {'text': 'The southern half of the Rapel Valley, about 150 km south of Santiago. Breezes from the Pacific and winds from the Andes cool it.', 'src': [WOC10, CTR10]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': NO_DEC9('Colchagua wines'),
+    'age': {'text': 'Wines of Chile says that the reds keep very well, but gives no number of years.', 'src': [WOC10]},
+    'food': {'text': 'Carménère goes with Chilean dishes, whose spices match its own. The checked pages name no dish for Colchagua alone.', 'src': [WOC10]},
+    'try': [{'id': 'cl-valle-del-maipo', 'why': 'Chile’s best-known Cabernet Sauvignon'}, {'id': 'cl-valle-de-casablanca', 'why': 'For Chile’s cool-climate whites'}, {'id': 'fr-pomerol', 'why': 'Merlot in its home, Bordeaux'}],
+    'producers': NO_TIERS8('Colchagua'),
+}
+C['cl-valle-de-casablanca'] = {
+    'checked': '2026-12-22',
+    'wine': 'Casablanca Sauvignon Blanc and Chardonnay', 'colour': 'Mostly white', 'grape': 'Sauvignon Blanc, Chardonnay, Pinot Noir',
+    'say': [{'text': 'Casablanca', 'ipa': '/kæsəˈblæŋkə/', 'easy': 'kas-uh-BLANG-kuh', 'src': [WIKT5('Casablanca')]}],
+    'taste': {'text': 'Sauvignon Blanc: citrus, green apple, crisp pear or pineapple, with a stony, steely edge.', 'src': [WOC10]},
+    'style': {'text': 'Fresh, very aromatic whites, light in body and high in acidity. Merlot and Syrah grow on the warmer slopes.', 'src': [WOC10, WOCF10]},
+    'grapes': {'text': 'Sauvignon Blanc and Chardonnay are the best known. Pinot Noir, Merlot and Syrah are grown too.', 'src': [WOC10]},
+    'levels': {'text': 'One official wine area, with no smaller ones inside it. The name says where the grapes grew, not how good the wine is.', 'src': [CLD10]},
+    'area': {'text': 'A cool valley between Santiago and Valparaíso. The Pacific sends in fog in the morning. The soils are old granite and clay.', 'src': [WOC10, CTR10]},
+    'temp': WHITE_TEMP, 'glass': WHITE_GLASS, 'decant': NO_DEC9('Casablanca wines'), 'age': NO_AGE9('Casablanca'),
+    'food': {'text': 'Sauvignon Blanc with ceviche of white fish or a Greek salad with feta; Chardonnay with oily fish.', 'src': [WOCF10, WOC10]},
+    'foods': ['seafood', 'cheese'],
+    'try': [{'id': 'nz-marlborough', 'why': 'The world’s best-known Sauvignon Blanc from a cool climate'}, {'id': 'fr-sancerre', 'why': 'Sauvignon Blanc from its home, the Loire'}, {'id': 'cl-valle-del-maipo', 'why': 'For Chile’s classic reds'}],
+    'producers': NO_TIERS8('Casablanca'),
+}
+
 FOOD_TAGS = {'meat': 'Red meat and grills', 'poultry': 'Poultry and veal', 'pork': 'Pork and charcuterie', 'seafood': 'Fish and seafood',
              'pasta': 'Pasta and pizza', 'veg': 'Salads and vegetables', 'cheese': 'Cheese'}
 
