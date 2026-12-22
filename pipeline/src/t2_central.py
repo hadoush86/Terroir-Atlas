@@ -72,6 +72,20 @@ SK_DV = S('https://www.decanter.com/sponsored/slovakias-viajur-where-the-past-me
 SK_DH = S('https://www.decanter.com/wine/central-eastern-europe/the-little-carpathian-wine-region-the-history-behind-the-glass/', 'The Little Carpathian wine region: the history behind the glass', 'Decanter', 'secondary')
 SK_DW = S('https://www.decanter.com/wine/central-eastern-europe/the-little-carpathian-wine-region-slovak-wineries-to-watch/', 'The Little Carpathian wine region: Slovak wineries to watch', 'Decanter', 'secondary')
 
+# Cyprus
+CY_SD = EA(11435, 'Koumandaria', 'Greek')
+CY_WP = S('https://en.wikipedia.org/wiki/Commandaria', 'Commandaria', 'Wikipedia (CC BY-SA 4.0)', 'secondary')
+CY_FW = S('https://worldoffinewine.com/travel/commandaria-ancient-sweet-cyprus-wine', 'Commandaria: the ancient sweet wine of Cyprus', 'The World of Fine Wine', 'reliable')
+CY_EH = S('https://insights.ehotelier.com/insights/2024/10/21/commandaria-the-wine-for-kings-the-king-of-wines/', 'Commandaria: the wine for kings', 'eHotelier', 'secondary')
+CY_CM = S('https://cyprus-mail.com/2026/12/09/what-to-pour-with-meze-a-course-by-course-guide-to-cypriot-wines', 'What to pour with meze: a guide to Cypriot wines', 'Cyprus Mail', 'reliable')
+# Bulgaria
+BG_SD = EA(11830, 'Trakiyska nizina', 'Bulgarian')
+BG_FA = S('https://www.falstaff.com/nordics/regions/bulgaria-upper-thracian-plain', 'Upper Thracian Plain', 'Falstaff', 'reliable')
+BG_WP = S('https://en.wikipedia.org/wiki/Bulgarian_wine', 'Bulgarian wine', 'Wikipedia (CC BY-SA 4.0)', 'secondary')
+BG_JR = S('https://jancisrobinson.com/articles/bulgarian-wine-today', 'Bulgarian wine today', 'JancisRobinson.com', 'reliable')
+BG_AO = S('https://www.atlasobscura.com/foods/mavrud-wine-bulgaria', 'Mavrud', 'Atlas Obscura', 'secondary')
+BG_IM = S('https://bulgarianwine.com/?p=420', 'Mavrud', 'BulgarianWine.com (importer)', 'secondary')
+
 R = {
     'lu-moselle-luxembourgeoise': {
         'spec': LU_SD, 'body': 'Institut viti-vinicole (IVV), Remich',
@@ -120,9 +134,36 @@ R = {
         'note': 'Read from the single document in the EU register. Each level may be white, rosé or red. The document names some more sparkling and sweet types without describing them.', 'summary': None,
         'grapes_note': 'Every variety the rule book permits. Frankovka modrá is the local name for Blaufränkisch.',
     },
+    'cy-koumandaria': {
+        'spec': CY_SD, 'body': None,
+        'year': (1990, 'A national law of 1990 fixed the 14 villages, and the yield limits were set in the same year. The EU register dates its protection from 17 February 2006.', [CY_FW, CY_SD]),
+        'history': ('Sweet wine from sun-dried grapes is very old in Cyprus. The official document compares it to a method that the Greek poet Hesiod described in ancient times. Tradition says it was poured at the wedding of King Richard the Lionheart, held on the island in the 12th century. The name comes from the “Grande Commanderie”, the lands near Limassol held by crusader knights: first the Templars, then the Knights of Saint John. From the 1920s growers worked together in cooperatives.',
+                    [(1312, 'The Knights of Saint John take over from the Templars'), (1571, 'The Ottomans conquer Cyprus'), (1990, 'A law fixes the 14 villages')], [CY_SD, CY_WP, CY_FW]),
+        'wine': 'There are two types, and both are sweet.\n\nThe liqueur wine has alcohol added. On average it has 14.5% alcohol and 180 g of sugar per litre. It is deep in colour, full and rich, with a strong, complex smell and a very long finish.\n\nThe other type has no alcohol added. On average it has 12% alcohol and 220 g of sugar per litre. It is rich and complex too, with a finish of medium length.\n\nIn both, good acidity balances the sugar.',
+        'link': 'The vineyards lie in the hills north of Limassol, at 400 to 900 metres.\n\nIn the west the slopes are gentle, on poor limestone soil. In the east they are the steep, rocky end of the Troodos mountains, on volcanic ground, and growers build terraces.\n\nSummers are hot and dry. The yearly average is 17.7 °C, and about 650 mm of rain falls, mostly from December to March. The grapes are picked very ripe and then dry in the sun, which makes the juice far sweeter.',
+        'styles': {},
+        'rules': {'ageing': [RULE('Both types', 'At least two years in oak barrels')], 'note': 'At harvest, Xynisteri needs at least 212 g of sugar per litre of juice and Mavro 258 g. After drying in the sun it must be 390 to 450 g.'},
+        'note': 'Read from the single document in the EU register. No shares are fixed for the two grapes, and the document states no colour.', 'summary': None,
+        'grapes_note': 'Only these two grapes are allowed. The document calls the red one “Ntopio Mavro”, the local Mavro.',
+        'principal': ['xynisteri', 'mauro'],
+    },
 }
 
-NAMES = {'si-goriska-brda': ['brda', 'goriska brda', 'brda hills'], 'cz-morava': ['moravia', 'mikulov', 'znojmo', 'velke pavlovice', 'slovacko'],
+BG = {
+    'spec': BG_SD, 'body': None, 'eu_categories': ['Wine'],
+    'year': (2005, 'Bulgaria has used this wide regional name, and one for the Danube plain, since 2005. The EU register dates its protection from 28 April 2007.', [BG_JR, BG_SD]),
+    'history': ('People have probably made wine in Bulgaria for about 6,000 years, and Homer wrote about the wine of ancient Thrace. In 1947 the state took over the vineyards and wineries. In the 1970s and 1980s most of the wine went to the Soviet Union. When democracy came back, many of these policies were reversed. Two wide regional names came in 2005, the Thracian Lowlands and the Danubian Plain. In 2007 Bulgaria joined the European Union.',
+                [(1947, 'The state takes over the wine trade'), (2005, 'The two regional names begin'), (2007, 'Bulgaria joins the European Union')], [BG_FA, BG_WP, BG_JR, BG_AO]),
+    'wine': 'White wines are golden with a green tint. The smell is strong, with flowers and sweet notes, and the taste is full and fruity.\n\nRosé smells of wild strawberry and cherry. It is fresh and juicy.\n\nReds are dark ruby. They smell of red and black fruit and are full in body, with ripe, soft tannins.\n\nEvery wine has at least 10% alcohol. Each colour may be dry, medium-dry, medium-sweet or sweet.',
+    'link': 'This very large area covers the south of Bulgaria. It runs from the Struma valley in the west to the Black Sea in the east. The Balkan Mountains close it off to the north, and the Rila, Rhodope and Strandzha mountains to the south.\n\nVines grow on flat or gently rolling land at 100 to 500 metres. The northern mountains block cold air, so winters are mild, with an average of about 0 °C in January. Summers are hot and dry, at 21.5 to 24.5 °C in the warmest month. About 500 to 650 mm of rain falls each year. Warm air from the Mediterranean comes up the river valleys.\n\nThe most common soil is reddish-brown forest soil. There are also soils rich in lime, and river soils.',
+    'styles': {}, 'rules': {'note': 'The document shown gives no yield limit or planting density.'},
+    'note': 'Read from the single document in the EU register. White wine may also be made from the dark grapes Mavrud, Pinot Noir and Pamid.', 'summary': None,
+    'grapes_note': 'The main grapes that the official document lists. The full permitted list is not in the sources read.', 'somm_notes': None,
+}
+
+NAMES = {'cy-koumandaria': ['commandaria', 'koumandaria', 'cyprus sweet wine'],
+         'bg-trakiyska-nizina': ['thracian lowlands', 'thracian valley', 'thracian plain', 'upper thracian plain', 'thrace', 'trakia'],
+         'si-goriska-brda': ['brda', 'goriska brda', 'brda hills'], 'cz-morava': ['moravia', 'mikulov', 'znojmo', 'velke pavlovice', 'slovacko'],
          'sk-malokarpatska': ['small carpathians', 'little carpathians', 'male karpaty', 'pezinok', 'modra'], 'lu-moselle-luxembourgeoise': ['luxembourg moselle', 'moselle luxembourg', 'cremant de luxembourg']}
 
 
@@ -140,6 +181,22 @@ def prepare():
         d = json.loads(p.read_text())
         d['official_texts']['link'] = {'text': '', 'lang': 'en', 'machine_translated': False, 'sources': src}
         p.write_text(json.dumps(d, ensure_ascii=False, indent=1))
+    p = ROOT / 'data/regions/cy-koumandaria.json'
+    d = json.loads(p.read_text())
+    d['grapes'].pop('principal_unresolved', None)  # “Ntopio Mavro” is Mavro, which the list already has
+    d['grapes']['spec_names'] = {'xynisteri': 'Xynisteri', 'mauro': 'Ntopio Mavro'}
+    d['gaps']['items'] = [i for i in d['gaps']['items'] if i['what'] != 'Grape names not linked to a variety']
+    p.write_text(json.dumps(d, ensure_ascii=False, indent=1))
+    p = ROOT / 'data/regions/bg-trakiyska-nizina.json'
+    d = json.loads(p.read_text())
+    num = lambda n: re.sub(r'^\d+ ', '', n)
+    d['grapes']['spec_names'] = {k: num(v) for k, v in d['grapes']['spec_names'].items()}
+    d['grapes']['principal_unresolved'] = [num(n) for n in d['grapes']['principal_unresolved']]
+    for i in d['gaps']['items']:
+        if i.get('names'):
+            i['names'] = [num(n) for n in i['names']]
+    d['completeness']['missing'] = [m for m in d['completeness']['missing'] if m != 'all content groups']
+    p.write_text(json.dumps(d, ensure_ascii=False, indent=1))
     # list numbers and stray law text that the extract kept as grape names
     linked = {'Tramín červený', 'Tramín Cervený', 'Tramín Cervený B', 'Sauvignon'}  # Gewürztraminer and Sauvignon Blanc, already in both lists
     for rid in ('cz-morava', 'sk-malokarpatska'):
@@ -168,5 +225,6 @@ if __name__ == '__main__':
     for rid, x in G.items():
         b12.area(rid, x)
     b11.run(R)
+    b8.apply('bg-trakiyska-nizina', BG)
     names()
-    print(len(G) + len(R), 'regions')
+    print(len(G) + len(R) + 1, 'regions')

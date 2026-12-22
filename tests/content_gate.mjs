@@ -298,6 +298,7 @@ for (const gid of sampleGrapes) {
 // 5. Exact search ranking check
 await Search.load();
 const EXPECTED_SEARCH = [
+  ['Commandaria', 'region', 'cy-koumandaria'], ['Thracian Lowlands', 'region', 'bg-trakiyska-nizina'], ['Thracian Valley', 'region', 'bg-trakiyska-nizina'],
   ['Brda', 'region', 'si-goriska-brda'], ['Moravia', 'region', 'cz-morava'], ['Mikulov', 'region', 'cz-morava'], ['Znojmo', 'region', 'cz-morava'], ['Small Carpathians', 'region', 'sk-malokarpatska'], ['Little Carpathians', 'region', 'sk-malokarpatska'],
   ['Valais', 'region', 'ch-valais-wallis'], ['Wallis', 'region', 'ch-valais-wallis'], ['Lavaux', 'region', 'ch-lavaux'], ['Luxembourg Moselle', 'region', 'lu-moselle-luxembourgeoise'], ['Moselle Luxembourgeoise', 'region', 'lu-moselle-luxembourgeoise'],
   ['McLaren Vale', 'region', 'au-mclaren-vale'], ['Yarra Valley', 'region', 'au-yarra-valley'], ['Yarra', 'region', 'au-yarra-valley'], ['Clare Valley', 'region', 'au-clare-valley'], ['Coonawarra', 'region', 'au-coonawarra'], ['Tasmania', 'region', 'au-tasmania'], ['Hawkes Bay', 'region', 'nz-hawke-s-bay'], ["Hawke's Bay", 'region', 'nz-hawke-s-bay'], ['Gimblett Gravels', 'region', 'nz-hawke-s-bay'], ['Watervale', 'region', 'au-clare-valley'], ['Tamar Valley', 'region', 'au-tasmania'], ['Martinborough', 'region', 'nz-martinborough'], ['Paarl', 'region', 'za-paarl'], ['Constantia', 'region', 'za-constantia'],
@@ -1026,8 +1027,8 @@ const b16Grapes = ['criolla-grande-sanjuanina', 'pedro-gimenez', 'moscatel-rosad
 // Tier 2-3 (Australia, New Zealand, South Africa): checked like the Batch 12 areas
 const t23Areas = ['au-mclaren-vale', 'au-yarra-valley', 'au-clare-valley', 'au-coonawarra', 'au-tasmania', 'nz-hawke-s-bay', 'nz-martinborough', 'za-paarl', 'za-constantia'];
 // Tier 2-4 (Switzerland to Bulgaria): areas like Batch 12 areas, regions with an EU document like Batch 12 regions
-const t24Areas = ['ch-valais-wallis', 'ch-lavaux'];
-const t24Regions = ['lu-moselle-luxembourgeoise', 'si-goriska-brda', 'cz-morava', 'sk-malokarpatska'];
+const t24Areas = ['ch-valais-wallis', 'ch-lavaux', 'bg-trakiyska-nizina']; // Bulgaria's wide name has no service record
+const t24Regions = ['lu-moselle-luxembourgeoise', 'si-goriska-brda', 'cz-morava', 'sk-malokarpatska', 'cy-koumandaria'];
 const t22Grapes = ['pinot-blanc', 'mueller-thurgau-weiss', 'portugieser-blau', 'trebbiano-toscano', 'muscat-ottonel', 'verdot-petit', 'garnacha-blanca', 'marsanne', 'roussanne'];
 const b15Areas = ['fr-anjou', 'fr-chinon', 'fr-cahors', 'fr-madiran', 'fr-languedoc', 'fr-cotes-de-provence', 'it-umbria', 'it-abruzzo', 'it-puglia'];
 const b15Grapes = ['grolleau-noir', 'tannat', 'carignan-noir', 'clairette-blanche', 'pecorino', 'montepulciano', 'negro-amaro', 'susumaniello', 'uva-di-troia'];
@@ -1053,6 +1054,7 @@ for (const rid of [...b12Areas, ...b13Areas, ...b14Areas, ...b15Areas, ...b16Are
   const shown = JSON.stringify(recs, (k, v) => ['text_original', 'src', 'sources', 'source'].includes(k) ? undefined : v);
   const m = checkGarble(shown) || shown.match(/\b(\w+)(?: \1){2}/);
   if (m) hits.push(`b12:${rid}: import residue: "${m[0]}"`);
+  if (rid === 'bg-trakiyska-nizina' && Object.values(rec.official_texts).some(t => t.translated_by !== 'editorial')) hits.push(`t24:${rid}: raw machine translation`);
   const html = await Panel.regionSheet(rid, null);
   const beg = stripClass(html, 'expert-only'), exp = stripClass(html, 'beginner-only');
   for (const h of [...FOUR, 'Pronunciation']) for (const [m, v] of [['beginner', beg], ['expert', exp]]) if (!v.includes(`<h2>${h}</h2>`)) hits.push(`b12:${rid} (${m}): missing <h2>${h}</h2>`);

@@ -2937,6 +2937,41 @@ C['sk-malokarpatska'] = {
     'producers': NO_TIERS8('Small Carpathian'),
 }
 
+C['cy-koumandaria'] = {
+    'checked': '2026-12-22',
+    'wine': 'Commandaria', 'colour': 'Sweet, gold to dark brown', 'grape': 'Xynisteri, Mavro',
+    'say': NOSAY3('Commandaria', 'Commandaria', 'Commandaria'),
+    'taste': {'text': 'Younger wines: dried apricot, fig, raisin and orange peel. Older ones: marmalade, nuts, caramel, coffee and dark chocolate.', 'src': [s4.CY_FW, s4.CY_CM]},
+    'style': {'text': 'A rich, sweet wine from grapes dried in the sun, with good acidity to balance the sugar. Some bottles have alcohol added, and others do not. All spend at least two years in oak barrels.', 'src': [s4.CY_SD]},
+    'grapes': {'text': 'Two local grapes: Xynisteri, which is white, and Mavro, which is red. Most of the wine is usually Xynisteri.', 'src': [s4.CY_SD, s4.CY_FW]},
+    'levels': {'text': 'One protected name for two types: liqueur wine, with alcohol added, and wine from sun-dried grapes, without it. Only 14 villages may make it.', 'src': [s4.CY_SD, s4.CY_FW]},
+    'area': {'text': 'Fourteen villages in the hills north of Limassol, at 400 to 900 m, on the southern side of the Troodos mountains. Summers are hot and dry.', 'src': [s4.CY_SD, s4.CY_FW]},
+    'temp': {'text': '10–14 °C, lightly chilled, says a hotel trade magazine.', 'src': [s4.CY_EH, s4.CY_CM]},
+    'glass': {'text': 'A small glass, such as a sherry glass or a small brandy glass.', 'src': [s4.CY_EH, s4.CY_CM]},
+    'decant': NO_DEC9('Commandaria'),
+    'age': {'text': 'The best can keep for more than 40 years, says a hotel trade magazine.', 'src': [s4.CY_EH]},
+    'food': {'text': 'Blue cheese, hard salty cheese, dark chocolate, dried fruit and sweets with walnuts.', 'src': [s4.CY_EH, s4.CY_CM]},
+    'foods': ['cheese'],
+    'try': [{'id': 'pt-madeira', 'why': 'Another long-lived island wine, with sharper acidity'}, {'id': 'es-jerez-xeres-sherry', 'why': 'Dark, sweet Pedro Ximénez is also made from sun-dried grapes'}, {'id': 'gr-santorini', 'why': 'Vinsanto, a sweet wine from sun-dried white grapes'}],
+    'producers': NO_TIERS8('Commandaria'),
+}
+C['bg-trakiyska-nizina'] = {
+    'checked': '2026-12-22',
+    'wine': 'Thracian Lowlands reds', 'colour': 'Red, white and rosé', 'grape': 'Mavrud, Merlot, Cabernet Sauvignon',
+    'say': NOSAY3('Trakiyska nizina', 'Bulgarian_wine', 'Bulgarian wine'),
+    'taste': {'text': 'Mavrud: cherry, mulberry, prune and chocolate. Rosé: wild strawberry and cherry.', 'src': [s4.BG_AO, s4.BG_SD]},
+    'style': {'text': 'Dark, ripe, full reds are the strong point. Mavrud, the local star, has firm tannins, but modern versions are smoother. Whites are full and fruity.', 'src': [s4.BG_SD, s4.BG_JR]},
+    'grapes': {'text': 'Main reds include Mavrud, Merlot, Cabernet Sauvignon and Pamid. Whites include Dimyat, Red Misket, Rkatsiteli and Chardonnay. Mavrud is famous but rare: it has under 2% of Bulgaria’s vines.', 'src': [s4.BG_SD, s4.BG_AO]},
+    'levels': {'text': 'A wide regional name (PGI), not a small protected area. Bulgaria uses only two such names: this one, and the Danubian Plain in the north.', 'src': [s4.BG_JR, s4.BG_SD]},
+    'area': {'text': 'Nearly all of southern Bulgaria, from the hot Struma valley to the Black Sea. Mountains in the north keep out the cold, so winters are mild, and summers are hot and dry.', 'src': [s4.BG_SD, s4.BG_JR]},
+    'temp': {'text': '16–18 °C for Mavrud, says an importer of Bulgarian wine.', 'src': [s4.BG_IM]},
+    'glass': MIX_GLASS9, 'decant': DEC('cabernet-sauvignon', 'merlot', 'chardonnay'), 'age': AGE('cabernet-sauvignon', 'merlot', 'chardonnay'),
+    'food': {'text': 'Mavrud with red meat, game or cheese, says an importer of Bulgarian wine.', 'src': [s4.BG_IM]},
+    'foods': ['meat', 'cheese'],
+    'try': [{'id': 'ro-dealu-mare', 'why': 'Ripe reds from the next country north'}, {'id': 'gr-naousa', 'why': 'A firm local red from northern Greece'}, {'id': 'hu-villany', 'why': 'Full reds from Merlot and Cabernet in Hungary'}],
+    'producers': NO_TIERS8('Thracian Lowlands'),
+}
+
 # Tier 2-1: sourced and general-guide fills for the rows that were empty
 import t2_gaps
 t2_gaps.apply(C)
