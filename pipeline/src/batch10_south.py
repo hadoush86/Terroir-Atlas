@@ -66,9 +66,29 @@ R = {
         'land': ('Summary, in our own words, of the wine zoning decree and of the description by Wines of Chile.\n\nThe legal area is the municipality of Casablanca. The Pacific brings cool fog in the morning. The soils are old granite and clay. Higher slopes are warmer and free of frost, and suit red grapes such as Merlot and Syrah. The lower, cooler land suits Sauvignon Blanc and Chardonnay.', [CLBCN, WOC]),
         'rules': CL_RULES('Valle de Casablanca'), 'law': [CLLAW], 'search': ['casablanca', 'casablanca valley'],
     },
+    # ---- chunk 2 ----
+    'ar-valle-de-uco': {
+        'history': ('Growth here began in the 1990s, when drip irrigation let growers plant higher up the slopes. Later, winemakers began to study and name smaller places within the valley, such as Paraje Altamira. Altamira’s first vines were planted in 1900.',
+                    [(1900, 'First vines at Altamira, in San Carlos'), (2002, 'Valle de Uco is registered as a geographical indication (I.G.)')], [UCOB, MZAP]),
+        'land': ('Summary, in our own words, of the descriptions by Wines of Argentina.\n\nThe valley lies south-west of the city of Mendoza, at the foot of the Andes. It covers the departments of Tupungato, Tunuyán and San Carlos. It is a desert, watered by rivers and streams from the mountains; the Tunuyán is the largest. The soils were laid down by rivers, wind and volcanoes. Vines grow from about 900 m, in places up to about 1,600 m. For each 100 m of height the average temperature drops by almost 1 °C.', [UCOB, MZAP]),
+        'rules': AR_RULES('Valle de Uco'), 'law': [INVL], 'search': ['uco'],
+    },
+    'ar-salta': {
+        'history': ('Vines have been grown in the Calchaquí valleys, the heart of Salta’s wine country, since the 18th century. The Diaguita-Calchaquí people had lived there for some 2,000 years. Growth has been quick: across the valleys, which also reach into Tucumán and Catamarca, the vineyard grew from 2,303 ha in 2000 to 4,182 ha.',
+                    [(2002, 'Salta is registered as a geographical indication (I.G.)')], [NORP, CALB]),
+        'land': ('Summary, in our own words, of the descriptions by Wines of Argentina.\n\nThe vineyards lie in deep, high valleys. Around Cafayate they start at 1,650 m; at Payogasta, in Cachi, they reach 3,111 m, among the highest in the world. Days are sunny and nights are cool. The soils are mostly sand or sandy loam over stones, so water drains fast. Rivers and springs feed the irrigation. Spring storms and hail are a risk.', [NORP, CALB]),
+        'rules': AR_RULES('Salta'), 'law': [INVL], 'search': [],
+        'producers': ([('El Esteco', None), ('El Porvenir de Cafayate', None), ('Domingo Molina', None), ('Agustín Lanús Wines', None)], CALB),
+    },
+    'za-swartland': {
+        'history': ('The name means “the black land”, after the dark renosterbos, or rhino bush, that covers the hills. For a long time this was grain country, and its wines were mostly strong reds and fortified wines. New estates changed its name for wine around the year 2000, among them Spice Route in 1998 and Sadie in 2000.',
+                    [(1973, 'South Africa’s Wine of Origin scheme begins'), (1998, 'Spice Route starts'), (2000, 'Sadie starts')], [WOSW, WOSC, WO('introduction', 'Wine of Origin: introduction')]),
+        'land': ('Summary, in our own words, of the descriptions by Wines of South Africa.\n\nVineyards lie on the foothills of the mountains at Piketberg, Porterville, Riebeek and Perdeberg, and along the Berg River. The climate is Mediterranean and mostly hot; the Atlantic cools some parts. Soils include granite, schist and iron-rich ground. Many vines grow as low bushes, whose leaves shade the grapes.', [WOSW, WOSC, S('https://www.wosa.co.za/WOSA-News/Blogs/Cape-Chatter/Swartland-Shiraz/', 'Swartland Shiraz', 'Wines of South Africa (WOSA)')]),
+        'rules': ZA_RULES('Swartland'), 'law': [WO('scheme', 'Wine of Origin scheme'), WO('cultivar', 'Wine of Origin: cultivar'), WO('vintage', 'Wine of Origin: vintage'), WO('seal', 'The certification seal')], 'search': [],
+    },
 }
 # well-known second names of a grape: they count as its own name in the search
-KNOWN_AS = {'syrah': ['Shiraz'], 'cayuga-white': ['Cayuga'], 'torrontes-riojano': ['Torrontés'], 'listan-prieto': ['Listán Prieto', 'Criolla Chica']}
+KNOWN_AS = {'syrah': ['Shiraz'], 'cayuga-white': ['Cayuga'], 'corbeau': ['Bonarda', 'Argentine Bonarda'], 'torrontes-riojano': ['Torrontés'], 'listan-prieto': ['Listán Prieto', 'Criolla Chica']}
 # 'Petite Sirah' means Durif (VIVC, US label law), so Syrah gives up its old names of that kind
 PETITE = re.compile(r'^petite? |^chiraz petite$', re.I)
 

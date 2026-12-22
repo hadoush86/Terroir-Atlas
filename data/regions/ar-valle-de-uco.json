@@ -45,9 +45,8 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "boundary (INV resolutions describe limits in text)",
-   "permitted varieties per IG (INV list of varieties suitable for IG/DOC wines, RESOL-2026-3-APN-INV#MEC)",
-   "all content groups"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -85,5 +84,89 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Growth here began in the 1990s, when drip irrigation let growers plant higher up the slopes. Later, winemakers began to study and name smaller places within the valley, such as Paraje Altamira. Altamira’s first vines were planted in 1900.",
+  "key_dates": [
+   {
+    "year": 1900,
+    "event": "First vines at Altamira, in San Carlos"
+   },
+   {
+    "year": 2002,
+    "event": "Valle de Uco is registered as a geographical indication (I.G.)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://blog.winesofargentina.com/news/terroir-de-contrastes-valle-de-uco-y-pedernal-vs-este-de-mendoza-y-valle-de-tulum/",
+    "title": "Terroir of contrasts: Uco Valley and Pedernal vs. East of Mendoza and Tulum Valley",
+    "publisher": "Wines of Argentina",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://api.winesofargentina.org/uploads/web/regiones/cuyo/mendoza/pdf/bu/PROVINCE-MENDOZA-ENG.pdf",
+    "title": "Province of Mendoza (INV figures, end of 2020)",
+    "publisher": "Wines of Argentina",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "Summary, in our own words, of the descriptions by Wines of Argentina.\n\nThe valley lies south-west of the city of Mendoza, at the foot of the Andes. It covers the departments of Tupungato, Tunuyán and San Carlos. It is a desert, watered by rivers and streams from the mountains; the Tunuyán is the largest. The soils were laid down by rivers, wind and volcanoes. Vines grow from about 900 m, in places up to about 1,600 m. For each 100 m of height the average temperature drops by almost 1 °C.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://blog.winesofargentina.com/news/terroir-de-contrastes-valle-de-uco-y-pedernal-vs-este-de-mendoza-y-valle-de-tulum/",
+     "title": "Terroir of contrasts: Uco Valley and Pedernal vs. East of Mendoza and Tulum Valley",
+     "publisher": "Wines of Argentina",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://api.winesofargentina.org/uploads/web/regiones/cuyo/mendoza/pdf/bu/PROVINCE-MENDOZA-ENG.pdf",
+     "title": "Province of Mendoza (INV figures, end of 2020)",
+     "publisher": "Wines of Argentina",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ]
+  }
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“Valle de Uco” on the label",
+     "rule": "A place name may be used only if it is registered, for example as an I.G. (geographical indication), and the winery has been given the right to use it for that wine."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 85% of the wine must be that grape. Two or three grapes may be named in order of their share if together they reach 85%; any below 10% needs its percentage."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "At least 85% of the wine must be from that harvest."
+    },
+    {
+     "term": "“Gran Reserva”",
+     "rule": "For a red, at least 18 months of ageing once the wine is stable, and at least 140 kg of listed grapes for every 100 litres of wine."
+    }
+   ],
+   "note": "The law sets no yield or ageing time for this area alone."
+  },
+  "sources": [
+   {
+    "url": "https://www.argentina.gob.ar/inv/consultas-inv/etiquetado-de-productos-vitivinicolas",
+    "title": "Etiquetado de productos vitivinícolas: Resolución 37/2025, Anexo D (in Spanish)",
+    "publisher": "Instituto Nacional de Vitivinicultura (INV), Argentina",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }

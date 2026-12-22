@@ -210,7 +210,13 @@ US9_PLANTED = {
     'cayuga-white': [['us-finger-lakes', None, 'Finger Lakes, its principal AVA (no current area in the checked sources; New York Wine & Grape Foundation)']],
     'traminette': [['us-finger-lakes', None, 'Finger Lakes, its principal AVA (no current area in the checked sources; New York Wine & Grape Foundation)']],
 }
-for gid, rows in [*ES_PLANTED.items(), *IT_PLANTED.items(), *FR_PLANTED.items(), *DE_AT_PLANTED.items(), *PT_GR_PLANTED.items(), *US9_PLANTED.items()]:
+SOUTH10_PLANTED = {
+    'carmenere': [['cl-valle-de-colchagua', None, 'Valle de Colchagua (3,657 ha; Wines of Chile)'], ['cl-valle-del-maule', None, 'Valle del Maule (2,201 ha; Wines of Chile)'],
+                  ['cl-valle-del-cachapoal', None, 'Valle del Cachapoal (2,003 ha; Wines of Chile)'], ['cl-valle-del-maipo', None, 'Valle del Maipo (709 ha; Wines of Chile)']],
+    'listan-prieto': [['cl-valle-del-maule', None, 'Valle del Maule (5,991 ha; Wines of Chile)'], ['cl-valle-del-itata', None, 'Valle del Itata (3,877 ha; Wines of Chile)']],
+    'pinotage': [['za-swartland', None, 'Swartland (no current area in the checked sources; Wines of South Africa)']],
+}
+for gid, rows in [*SOUTH10_PLANTED.items(), *ES_PLANTED.items(), *IT_PLANTED.items(), *FR_PLANTED.items(), *DE_AT_PLANTED.items(), *PT_GR_PLANTED.items(), *US9_PLANTED.items()]:
     existing = {x[0] for x in out.setdefault(gid, [])}
     for row in rows:
         if row[0] not in existing:

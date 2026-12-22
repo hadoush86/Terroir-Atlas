@@ -1175,6 +1175,54 @@ G.update({
     },
 })
 
+BON10 = WOFA10('destacadas/argentine-bonarda', 'Argentine Bonarda: the resilient variety')
+BOQ10 = WOFA10('destacadas/bonarda-argentina-the-silent-queen', 'Bonarda Argentina, the silent queen')
+PIN10 = lambda path, title: S5(f'https://pinotage.co.za/about/{path}/', title, 'Pinotage Association')
+WOSV10 = lambda c: S5(f'https://www.wosa.co.za/The-Industry/Varieties-and-Styles/{c}-Wine-Varieties/', f'{c}-wine varieties', 'Wines of South Africa (WOSA)')
+
+G.update({
+    'corbeau': {
+        'also_called': 'Bonarda or Argentine Bonarda (Argentina), Charbono (California), Douce Noire (Savoie)',
+        'grown_in': 'Argentina (about 16,774 ha), four fifths of it in Mendoza; also San Juan',
+        'say': {'text': 'Bonarda', 'ipa': '/boˈnaɾda/', 'easy': 'boh-NAR-dah', 'src': [WIKT5('bonarda')]},
+        'taste': {'text': 'Raspberry, with a light touch of aniseed. Fruity and juicy, with good colour and gentle tannins.', 'src': [VAR10, BON10]},
+        'serving': {'na': 'no checked source gives a serving temperature for Bonarda.', 'src': [VAR10, BON10]},
+        'history': {'text': 'European immigrants took it to Argentina at the end of the 19th century. It was long thought to be the Bonarda of Piedmont. In 2009 it was shown to be Corbeau, a grape from Savoie in the French Alps. Argentina kept the name it knew: Argentine Bonarda.', 'src': [BON10, BOQ10]},
+        'about': {'text': 'It is Argentina’s second most planted red after Malbec, and does well in hot places such as eastern Mendoza. Most wines are easy to drink; the best can age in barrels. It is not the same grape as Bonarda Piemontese in Italy.', 'src': [VAR10, BOQ10, BON10]},
+        'food': {'na': 'no checked source names dishes for Bonarda.', 'src': [VAR10, BON10]},
+        'try': [
+            {'id': 'ar-mendoza', 'why': 'Four fifths of Argentina’s Bonarda grows here', 'src': [VAR10]},
+        ],
+    },
+    'pinotage': {
+        'grown_in': 'South Africa, such as Stellenbosch and Swartland',
+        'say': {'text': 'Pinotage', 'ipa': '/ˈpɪnətɑːʒ/', 'easy': 'PIN-uh-tahzh', 'src': [WP5('Pinotage', 'Pinotage')]},
+        'taste': {'text': 'Fruity and often easy to drink when young; more complex with age. Wines aged in oak can taste of chocolate.', 'src': [WOSV10('Red'), PIN10('health-and-food', 'Health and food')]},
+        'serving': {'na': 'the checked pages of the Pinotage Association give no serving temperature.', 'src': [PIN10('health-and-food', 'Health and food')]},
+        'history': {'text': 'Professor Abraham Perold of Stellenbosch crossed Pinot Noir with Cinsaut in 1924 and planted the seeds in 1925. Cinsaut was then called Hermitage in South Africa, hence the name. The seedlings were nearly lost. The first wine was made in 1941.', 'src': [PIN10('heritage', 'Heritage'), VIVC9(9286, 'Pinotage')]},
+        'about': {'text': 'It is South Africa’s own grape: it joins the fine character of Pinot Noir with the reliability of Cinsaut. Styles run from medium-bodied and simple to full-bodied and oaky. A few vineyards exist elsewhere, for example in New Zealand and the United States.', 'src': [WOSV10('Red'), PIN10('health-and-food', 'Health and food'), PIN10('cultivation', 'Cultivation')]},
+        'food': {'text': 'Lighter wines: fish, sushi, bean soup, bobotie (spiced minced meat) or curry. Fuller ones: venison, barbecued ribs or osso buco.', 'src': [PIN10('health-and-food', 'Health and food')]},
+        'try': [
+            {'id': 'za-stellenbosch', 'why': 'Where the grape was created', 'src': [PIN10('heritage', 'Heritage')]},
+            {'id': 'za-swartland', 'why': 'Another district that grows it', 'src': [S5('https://www.wosa.co.za/The-Industry/Winegrowing-Areas/Winelands-of-South-Africa/', 'Winelands of South Africa', 'Wines of South Africa (WOSA)')]},
+        ],
+    },
+    'muscat-of-alexandria': {
+        'also_called': 'Hanepoot (South Africa), Moscatel de Alejandría (Spain, Chile, Argentina), Zibibbo (Sicily)',
+        'grown_in': 'many warm countries, such as South Africa, Chile (Itata), Argentina (about 1,713 ha), Spain and southern Italy',
+        'say': {'text': 'Alexandria', 'ipa': '/æləɡˈzændɹi.ə/', 'easy': 'al-ig-ZAN-dree-uh', 'src': [WIKT5('Alexandria')]},
+        'taste': {'text': 'A strong scent of flowers and an intense taste of honey.', 'src': [WOSV10('White')]},
+        'serving': {'na': 'no checked source gives a serving temperature for Muscat of Alexandria.', 'src': [WOSV10('White'), WOC10]},
+        'history': {'text': 'DNA shows that it is a cross between Muscat Blanc à Petits Grains and Heptakilo, a Greek grape. Cuttings probably reached South Africa with Jan van Riebeeck in the 1650s.', 'src': [VIVC9(8241, 'Muscat of Alexandria'), WOSV10('White')]},
+        'about': {'text': 'One of the most widely planted grapes in the world. It is used for sweet wines, dry wines, raisins and eating. With País it is a parent of Torrontés Riojano.', 'src': [WOSV10('White'), VIVC9(15162, 'Torrontés Riojano')]},
+        'food': {'na': 'no checked source names dishes for Muscat of Alexandria.', 'src': [WOSV10('White'), WOC10]},
+        'try': [
+            {'id': 'cl-valle-del-itata', 'why': 'Old vineyards in southern Chile', 'src': [WOC10]},
+            {'id': 'it-pantelleria', 'why': 'Zibibbo, its name on this Italian island', 'src': [VIVC9(8241, 'Muscat of Alexandria')]},
+        ],
+    },
+})
+
 if __name__ == '__main__':
     PRICE_KEY = re.compile(r'price|cost|budget|prix|preis|precio|prezzo', re.I)
     PRICE_VAL = re.compile(r'\b(?:prices?|priced|pricing|per\s+bottle)\b|[€£]\s*\d|\d\s*[€£]|\$\s*\d|\b(?:EUR|USD|GBP)\s*\d|\d\s*(?:EUR|USD|GBP)\b', re.I)

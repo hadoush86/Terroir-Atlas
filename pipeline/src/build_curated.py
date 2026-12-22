@@ -1582,6 +1582,63 @@ C['cl-valle-de-casablanca'] = {
     'producers': NO_TIERS8('Casablanca'),
 }
 
+WOFA10 = lambda path, title: S5(f'https://blog.winesofargentina.com/{path}/', title, 'Wines of Argentina')
+UCO10 = WOFA10('news/terroir-de-contrastes-valle-de-uco-y-pedernal-vs-este-de-mendoza-y-valle-de-tulum', 'Terroir of contrasts: Uco Valley and Pedernal')
+MZA10 = S5('https://api.winesofargentina.org/uploads/web/regiones/cuyo/mendoza/pdf/bu/PROVINCE-MENDOZA-ENG.pdf', 'Province of Mendoza (INV figures, end of 2020)', 'Wines of Argentina')
+NOR10 = S5('https://api.winesofargentina.org/uploads/web/regiones/norte/pdf/pdf-viejos/-NORTH-REGION-ENG.pdf', 'North Region (INV figures, end of 2021)', 'Wines of Argentina')
+CAL10 = WOFA10('destacadas/the-calchaqui-valleys', 'The Calchaquí Valleys')
+VAR10 = S5('https://winesofargentina.org/assets/pdf/en/varieties.pdf', 'Argentine grape varieties (INV figures, end of 2024)', 'Wines of Argentina')
+TRV10 = S5('https://www.argentina.travel/en/activities/cafayate', 'Cafayate', 'Visit Argentina (national tourism board)')
+INV10 = S5('https://www.argentina.gob.ar/sites/default/files/2022/04/i.g._y_d.o.c._de_la_republica_argentina.pdf', 'Indicaciones Geográficas y Denominaciones de Origen (in Spanish)', 'Instituto Nacional de Vitivinicultura (INV)')
+WOSW10 = S5('https://www.wosa.co.za/The-Industry/Winegrowing-Areas/Winelands-of-South-Africa/', 'Winelands of South Africa: Swartland', 'Wines of South Africa (WOSA)')
+SWS10 = S5('https://www.wosa.co.za/WOSA-News/Blogs/Cape-Chatter/Swartland-Shiraz/', 'Swartland Shiraz', 'Wines of South Africa (WOSA)')
+SWC10 = S5('https://www.wosa.co.za/WOSA-News/Blogs/Cape-Chatter/-Reasons-Not-to-Shy-Away-from-Swartland-Chenin-Blanc/', 'Reasons not to shy away from Swartland Chenin Blanc', 'Wines of South Africa (WOSA)')
+
+C['ar-valle-de-uco'] = {
+    'checked': '2026-12-22',
+    'wine': 'Uco Valley Malbec', 'colour': 'Mostly red', 'grape': 'Malbec, Chardonnay, Sauvignon Blanc',
+    'say': [{'text': 'Valle de Uco', 'na': 'Wines of Argentina gives no pronunciation, and Wiktionary has no entry for Uco.', 'src': [UCO10]}],
+    'taste': NA('Not available: the checked pages describe the style of the valley’s wines but name no flavours.'),
+    'style': {'text': 'Fresh, lively wines. The cool air keeps the acidity while the fruit ripens. Malbec here stands out for its texture and boldness.', 'src': [UCO10]},
+    'grapes': {'text': 'Malbec covers about half of the vineyard (15,701 ha at the end of 2020). Red grapes together make up 88%. Chardonnay and Sauvignon Blanc lead the whites.', 'src': [MZA10, UCO10]},
+    'levels': {'text': 'One official wine area (I.G.) that covers three districts: Tupungato, Tunuyán and San Carlos. Smaller official areas, such as Paraje Altamira, lie inside it. The name says where the grapes grew, not how good the wine is.', 'src': [INV10, MZA10]},
+    'area': {'text': 'A high desert valley at the foot of the Andes, south-west of the city of Mendoza. Vines grow from about 900 m, in places up to 1,600 m. It is the coolest part of Mendoza.', 'src': [UCO10]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Uco Valley wines'), 'age': NO_AGE9('the Uco Valley'),
+    'food': NA('Not available: the checked pages name no dishes for the Uco Valley. The Mendoza page has a line for Malbec in general.'),
+    'try': [{'id': 'ar-mendoza', 'why': 'The whole province, with Malbec in many styles'}, {'id': 'ar-salta', 'why': 'Malbec from even higher vineyards'}, {'id': 'fr-cahors', 'why': 'Malbec in its French home'}],
+    'producers': NO_TIERS8('Uco Valley'),
+}
+C['ar-salta'] = {
+    'checked': '2026-12-22',
+    'wine': 'Salta Torrontés and Malbec', 'colour': 'White and red', 'grape': 'Torrontés Riojano, Malbec, Cabernet Sauvignon',
+    'say': [{'text': 'Salta', 'ipa': '/ˈsalta/', 'easy': 'SAHL-tah', 'src': [WIKT5('Salta')]}],
+    'taste': {'text': 'Torrontés: rose, jasmine and geranium, fresh and usually dry. Reds: black fruit, black olives, herbs and spice, with strong tannins.', 'src': [VAR10, NOR10]},
+    'style': {'text': 'Very scented whites and powerful, dark reds. Strong sun at this height gives the grapes thick skins. In recent years the reds have become fresher and more elegant.', 'src': [NOR10, CAL10]},
+    'grapes': {'text': 'Malbec is the most planted grape. Torrontés Riojano, the emblem of the region, comes second, with 29% of the vineyard. Cabernet Sauvignon and Tannat follow.', 'src': [CAL10, NOR10]},
+    'levels': {'text': 'One official wine area (I.G.), with four smaller ones inside it: Cafayate, Cachi, Molinos and San Carlos. The name says where the grapes grew, not how good the wine is.', 'src': [INV10]},
+    'area': {'text': 'High valleys in the north-west of Argentina. Vineyards lie from 1,650 m around Cafayate up to 3,111 m near Cachi, among the highest in the world.', 'src': [NOR10]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Salta wines'), 'age': NO_AGE9('Salta'),
+    'food': {'text': 'Torrontés with fish and seafood, the regional cooking of the north-west, and spicy Asian dishes. Local dishes include empanadas, humitas, tamales and locro, a thick stew.', 'src': [VAR10, TRV10]},
+    'foods': ['seafood'],
+    'try': [{'id': 'ar-valle-de-uco', 'why': 'High-altitude Malbec further south'}, {'id': 'ar-mendoza', 'why': 'Argentina’s largest wine region'}, {'id': 'fr-madiran', 'why': 'For Tannat, which Salta grows too'}],
+    'producers': NO_TIERS8('Salta'),
+}
+C['za-swartland'] = {
+    'checked': '2026-12-22',
+    'wine': 'Swartland Shiraz and Chenin Blanc', 'colour': 'Red and white', 'grape': 'Shiraz, Chenin Blanc, Cabernet Sauvignon',
+    'say': [{'text': 'Swartland', 'na': 'Wines of South Africa gives no pronunciation, and Wiktionary has no entry for it.', 'src': [WOSW10]}],
+    'taste': {'text': 'Shiraz: flowers, dark spice and truffle, with a feeling of warm, red earth.', 'src': [SWS10]},
+    'style': {'text': 'Scented, powerful Shiraz with firm but not harsh tannins. Chenin Blanc comes in many styles, from fresh to barrel-aged and sweet.', 'src': [SWS10, SWC10]},
+    'grapes': {'text': 'Shiraz (1,624 ha) is the most planted red, ahead of Cabernet Sauvignon (1,365 ha). Chenin Blanc (2,488 ha) leads the whites. Pinotage, Chardonnay and Sauvignon Blanc are grown too.', 'src': [SWS10, SWC10, WOSW10]},
+    'levels': {'text': 'An official wine district, with eight smaller wards inside it, such as Malmesbury, Paardeberg and Riebeekberg. The name says where the grapes grew, not how good the wine is.', 'src': [WOSW10]},
+    'area': {'text': 'Mostly hot hills in the Coastal Region of the Western Cape, cooled in part by the Atlantic. The name means “the black land”, after the dark bushes on the hills. Many vines grow as low bushes, which shade their own grapes.', 'src': [WOSW10, SWC10, SWS10]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Swartland wines'),
+    'age': {'text': 'Shiraz can be enjoyed young, but has the structure to mature. The checked sources give no years.', 'src': [SWS10]},
+    'food': NA('Not available: the checked pages of Wines of South Africa name no dishes for Swartland.'),
+    'try': [{'id': 'za-stellenbosch', 'why': 'South Africa’s best-known area for Cabernet Sauvignon'}, {'id': 'fr-vouvray', 'why': 'Chenin Blanc in its home, the Loire'}, {'id': 'au-barossa-valley', 'why': 'Shiraz from another warm region'}],
+    'producers': NO_TIERS8('Swartland'),
+}
+
 FOOD_TAGS = {'meat': 'Red meat and grills', 'poultry': 'Poultry and veal', 'pork': 'Pork and charcuterie', 'seafood': 'Fish and seafood',
              'pasta': 'Pasta and pizza', 'veg': 'Salads and vegetables', 'cheese': 'Cheese'}
 
