@@ -1,9 +1,10 @@
 // Terrain tile gate: every tile a region points to resolves to exactly one site, with every file its meta.json names.
 //   main site    pipeline/config/main_site_tiles.json, files in data/web/tiles
-//   second site  data/web/tile_sites.json, files in pipeline/config/tile_site_manifest.json (tools/tile_sites.py --manifest)
+//   second and third site  data/web/tile_sites.json, files in pipeline/config/tile_site_manifest.json (tools/tile_sites.py --manifest)
 // Usage: node tests/tile_gate.mjs            offline checks and self-tests
-//        node tests/tile_gate.mjs --online   also asks the second site for every tile's meta.json, and for every file of
+//        node tests/tile_gate.mjs --online   also asks the tile sites for every tile's meta.json, and for every file of
 //                                            tiles that are also in this checkout (sizes compared); run by deploy_pages.sh
+//        --online=third (or second) asks that site alone; run by deploy_tiles.sh second before it drops moved tiles
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -18,22 +19,23 @@ const onDisk = id => fs.existsSync(path.join(TILES, id, 'meta.json'))
 // null when meta.json is not valid JSON (NaN, for instance): the browser could not open the tile
 const metaFiles = id => { try { return Object.values(JSON.parse(fs.readFileSync(path.join(TILES, id, 'meta.json'), 'utf8')).files || {}); } catch { return null; } };
 
-export function check({ refs, main, remote, manifest, disk, named }) {
-  const bad = [], m = new Set(main), r = new Set(remote);
-  for (const id of refs) if (!m.has(id) && !r.has(id)) bad.push(`${id}: referenced by a region but on neither site`);
+export function check({ refs, main, remote, third, manifest, disk, named }) {
+  const bad = [], m = new Set(main), r = new Set(remote), t = new Set(third);
+  for (const id of refs) if (!m.has(id) && !r.has(id) && !t.has(id)) bad.push(`${id}: referenced by a region but on no site`);
   for (const id of m) {
-    if (r.has(id)) bad.push(`${id}: listed for both sites`);
+    if (r.has(id) || t.has(id)) bad.push(`${id}: listed for the main site and a tile site`);
     const d = disk(id);
     if (!d) { bad.push(`${id}: main-site tile missing from data/web/tiles`); continue; }
     const want = named(id);
     if (!want) { bad.push(`${id}: meta.json is not valid JSON`); continue; }
     for (const f of want) if (!(d[f] > 0)) bad.push(`${id}: ${f} missing on the main site`);
   }
-  for (const id of r) {
+  for (const id of r) if (t.has(id)) bad.push(`${id}: listed for the second and the third site`);
+  for (const [site, ids] of [['second', r], ['third', t]]) for (const id of ids) {
     const f = manifest[id];
-    if (!f) { bad.push(`${id}: listed for the second site but not in its manifest`); continue; }
+    if (!f) { bad.push(`${id}: listed for the ${site} site but not in the manifest`); continue; }
     // terrain tiles need heights, picture and soil; flat satellite views (s-*) only the picture
-    for (const n of ['meta.json', 'image.webp', ...(id.startsWith('s-') ? [] : ['height.webp', 'soil.png'])]) if (!(f[n] > 0)) bad.push(`${id}: ${n} missing on the second site`);
+    for (const n of ['meta.json', 'image.webp', ...(id.startsWith('s-') ? [] : ['height.webp', 'soil.png'])]) if (!(f[n] > 0)) bad.push(`${id}: ${n} missing on the ${site} site`);
   }
   return bad;
 }
@@ -41,15 +43,19 @@ export function check({ refs, main, remote, manifest, disk, named }) {
 const regs = json('data/web/regions.json'), sites = json('data/web/tile_sites.json');
 const manifest = json('pipeline/config/tile_site_manifest.json');
 const state = { refs: new Set(regs.flatMap(r => [r.tile, r.sat].filter(Boolean))), main: json('pipeline/config/main_site_tiles.json').tiles,
-  remote: sites.remote, manifest, disk: onDisk, named: metaFiles };
+  remote: sites.remote, third: sites.third, manifest, disk: onDisk, named: metaFiles };
 const bad = check(state);
 
 // self-tests: each kind of breakage must be caught
-const [rm] = state.remote, [mm] = state.main;
-const { [rm]: _gone, ...lessManifest } = manifest;
+const [rm] = state.remote, [mm] = state.main, [tm] = state.third;
+const { [rm]: _gone, ...lessManifest } = manifest, { [tm]: _gone3, ...lessThird } = manifest;
 const breaks = {
   'a second-site tile lost from its site': { manifest: lessManifest },
   'a second-site tile without its picture': { manifest: { ...manifest, [rm]: { ...manifest[rm], 'image.webp': undefined } } },
+  'a third-site tile lost from its site': { manifest: lessThird },
+  'a third-site tile dropped from every list': { third: state.third.slice(1) },
+  'a tile listed for the second and the third site': { third: [...state.third, rm] },
+  'a tile listed for the main and the third site': { third: [...state.third, mm] },
   'a tile dropped from both lists': { remote: state.remote.slice(1) },
   'a main-site tile missing on disk': { disk: id => id === mm ? null : onDisk(id) },
   'a main-site file missing': { disk: id => id === mm ? { 'meta.json': 1 } : onDisk(id) },
@@ -59,23 +65,26 @@ const breaks = {
 for (const [what, change] of Object.entries(breaks)) if (!check({ ...state, ...change }).length) bad.push(`self-test FAILED to catch ${what}`);
 
 let online = '';
-if (process.argv.includes('--online') && !bad.length) {
-  const jobs = state.remote.flatMap(id => (onDisk(id) ? Object.keys(manifest[id]) : ['meta.json']).map(f => [id, f]));
-  const probe = async (id, f, want) => {
+const onlineArg = process.argv.find(a => /^--online(=(second|third))?$/.test(a));
+if (onlineArg && !bad.length) {
+  const SITES = { second: { base: sites.remote_base, tiles: state.remote }, third: { base: sites.third_base, tiles: state.third } };
+  const names = onlineArg.includes('=') ? [onlineArg.split('=')[1]] : Object.keys(SITES);
+  const jobs = names.flatMap(s => SITES[s].tiles.flatMap(id => (onDisk(id) ? Object.keys(manifest[id]) : ['meta.json']).map(f => [id, f, s])));
+  const probe = async (id, f, want, site) => {
     for (let k = 0; k < 3; k++) {
       try {
-        const res = await fetch(`${sites.remote_base}${id}/${f}`, { headers: { 'accept-encoding': 'identity' } });
-        if (res.status === 404) return `${id}/${f}: HTTP 404 on the second site`;
+        const res = await fetch(`${SITES[site].base}${id}/${f}`, { headers: { 'accept-encoding': 'identity' } });
+        if (res.status === 404) return `${id}/${f}: HTTP 404 on the ${site} site`;
         if (res.ok) { const n = (await res.arrayBuffer()).byteLength; return n === want ? null : `${id}/${f}: ${n} bytes online, ${want} expected`; }
       } catch (e) { /* try again */ }
       await new Promise(r => setTimeout(r, 1500 * (k + 1)));
     }
-    return `${id}/${f}: no answer from the second site`;
+    return `${id}/${f}: no answer from the ${site} site`;
   };
-  if (!(await probe('no-such-tile', 'meta.json', 1))) bad.push('self-test FAILED: a tile that does not exist was accepted online');
+  for (const s of names) if (!/HTTP 404/.test(await probe('no-such-tile', 'meta.json', 1, s))) bad.push(`self-test FAILED: a tile that does not exist did not answer 404 on the ${s} site`);
   let i = 0;
-  await Promise.all(Array.from({ length: 12 }, async () => { while (i < jobs.length) { const [id, f] = jobs[i++]; const e = await probe(id, f, manifest[id][f]); if (e) bad.push(e); } }));
-  online = `; ${jobs.length} files answered online`;
+  await Promise.all(Array.from({ length: 12 }, async () => { while (i < jobs.length) { const [id, f, s] = jobs[i++]; const e = await probe(id, f, manifest[id][f], s); if (e) bad.push(e); } }));
+  online = `; ${jobs.length} files answered online (${names.join(', ')})`;
 }
 if (bad.length) { console.error(`Tile gate: ${bad.length} problem(s):\n` + bad.slice(0, 40).join('\n')); process.exit(1); }
-console.log(`Tile gate: passed (${state.refs.size} referenced tiles: ${state.main.length} on the main site, ${state.remote.length} on the second${online}; ${Object.keys(breaks).length} self-tests).`);
+console.log(`Tile gate: passed (${state.refs.size} referenced tiles: ${state.main.length} on the main site, ${state.remote.length} on the second, ${state.third.length} on the third${online}; ${Object.keys(breaks).length} self-tests).`);

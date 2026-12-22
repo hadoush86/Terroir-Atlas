@@ -61,14 +61,14 @@ for (const [name, w, h] of VIEWPORTS) {
   // grape pictures are hot-linked from Wikimedia; serve a local stand-in so tests stay offline and deterministic
   const stand = await readFile(join(root, 'icons/icon-192.png'));
   await page.route('https://upload.wikimedia.org/**', r => r.fulfill({ contentType: 'image/png', body: stand }));
-  // tiles on the second Pages site (tools/tile_sites.py) are not in git; when this checkout lacks one, fetch it from there
+  // most tiles on the second and third Pages sites (tools/tile_sites.py) are not in git; when this checkout lacks one, fetch it from there
   const sites = JSON.parse(await readFile(join(root, 'data/web/tile_sites.json'), 'utf8'));
-  const remoteTiles = new Set(sites.remote || []);
+  const remoteTiles = new Map([...(sites.remote || []).map(t => [t, sites.remote_base]), ...(sites.third || []).map(t => [t, sites.third_base])]);
   await ctx.route(/\/data\/web\/tiles\/[^/]+\//, async r => {  // context level: also sees the service worker's fetches
     const m = new URL(r.request().url()).pathname.match(/\/data\/web\/tiles\/([^/]+)\/(.+)$/);
     const local = m && await readFile(join(root, 'data/web/tiles', m[1], 'meta.json')).then(() => true, () => false);
     if (!m || local || !remoteTiles.has(m[1])) return r.continue();
-    const res = await fetch(sites.remote_base + m[1] + '/' + m[2]).catch(() => null);
+    const res = await fetch(remoteTiles.get(m[1]) + m[1] + '/' + m[2]).catch(() => null);
     return res && res.ok ? r.fulfill({ status: 200, contentType: res.headers.get('content-type') || 'application/octet-stream', body: Buffer.from(await res.arrayBuffer()) }) : r.fulfill({ status: 404 });
   });
 

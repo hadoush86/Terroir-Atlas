@@ -8,6 +8,20 @@ longer works). Extra terrain tiles are served from the second site https://hadou
 sessions and are kept as they were written, so where they disagree, the newer section wins.
 
 
+## Tiles split over three sites (22 Dec, ta-v10-84)
+
+- The main site was at 896 MB and the second at 934 MB of GitHub Pages' 1 GB limit (our guard: 950 MB). A third site,
+  https://hadoush86.github.io/Terroir-Atlas-Tiles-2/ (repository hadoush86/Terroir-Atlas-Tiles-2), now takes 933 tiles
+  (`pipeline/config/third_site_tiles.json`): the 573 flat satellite views and Argentina (70) from the second site, and
+  Italy, France and Bulgaria (290) from the main site. Main keeps 248 tiles, the second site 560.
+- `data/web/tile_sites.json` lists both tile sites (`remote_base`/`remote`, `third_base`/`third`). New tiles go to the second
+  site unless they are added to `third_site_tiles.json`.
+- 757 regions on tile-site tiles still showed the old note "OSM vineyard layer could not be fetched ... (to be refreshed)"; they now
+  carry the wording the main-site tiles already had.
+- Deploy order: `tools/deploy_tiles.sh third`, `tools/deploy_tiles.sh second` (first checks that every third-site tile
+  answers), `tools/deploy_pages.sh`. The two tile deploys need all their tiles in `data/web/tiles`; those not in git can be
+  copied from the `gh-pages` branches of the tile repositories.
+
 ## Map labels session (15 Dec): region names on the map, terrain-link fix (branch `claude/labels-terrain-fix`, not deployed)
 
 - **ta-v9-10 (deployed 15 Dec):** region names on the map; broad official areas first. Nesting is by official delimited area (`pipeline/src/area_nesting.py`). Details in `tests/phase5_report.md` ("Region names on the map"). It was built on ta-v9-9, so the effects were kept; the wine styles (ta-v9-11) were merged on top of it afterwards.

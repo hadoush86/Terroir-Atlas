@@ -9,26 +9,27 @@ rm -rf "$OUT" && mkdir -p "$OUT/data"
 cd "$ROOT"
 node tests/version.mjs        # version.json, sw.js and the app must name the same release
 node tests/content_gate.mjs   # publish checklist: no working notes or placeholders may ship
-python3 tools/tile_sites.py   # data/web/tile_sites.json: which tiles the second site serves
-node tests/tile_gate.mjs --online   # every referenced tile resolves, and the second site really serves its share
+python3 tools/tile_sites.py   # data/web/tile_sites.json: which tiles the second and third sites serve
+node tests/tile_gate.mjs --online   # every referenced tile resolves, and the tile sites really serve their share
 cp -r index.html manifest.webmanifest sw.js version.json app vendor icons "$OUT/"
 cp -r data/web data/regions data/wines data/typical data/curated data/somm data/grapes data/boundaries data/countries.json "$OUT/data/"
 find "$OUT/data/web/tiles" -maxdepth 1 -name "*.partial" -exec rm -rf {} +   # tiles still being baked
-# tiles served by the second site (tools/deploy_tiles.sh) stay out of this one
+# tiles served by the second and third sites (tools/deploy_tiles.sh) stay out of this one
 python3 tools/tile_sites.py --remote | while read -r t; do [ -n "$t" ] || continue; rm -rf "$OUT/data/web/tiles/$t"; done
-# every tile a region points to must be on this site or listed for the second site, or the app shows "did not load"
+# every tile a region points to must be on this site or listed for a tile site, or the app shows "did not load"
 python3 - "$OUT" <<'PY'
 import json, sys, pathlib
 out = pathlib.Path(sys.argv[1]); web = out / "data/web"
-remote = set(json.loads((web / "tile_sites.json").read_text())["remote"])
+ts = json.loads((web / "tile_sites.json").read_text()); second, third = set(ts["remote"]), set(ts["third"]); remote = second | third
 regs = json.loads((web / "regions.json").read_text())
 ref = {r["tile"] for r in regs if r.get("tile")} | {r["sat"] for r in regs if r.get("sat")}
 lost = sorted(t for t in ref if t not in remote and not (web / "tiles" / t / "meta.json").exists())
 if lost:
-    sys.exit(f"{len(lost)} tiles are referenced but neither on this site nor on the second site, e.g. {lost[:5]}")
-print(f"tile check: {len(ref)} referenced tiles, {len(ref & remote)} on the second site, the rest here")
+    sys.exit(f"{len(lost)} tiles are referenced but on none of the three sites, e.g. {lost[:5]}")
+print(f"tile check: {len(ref)} referenced tiles, {len(ref & second)} on the second site, {len(ref & third)} on the third, the rest here")
 PY
 touch "$OUT/.nojekyll"   # serve files as-is (no Jekyll processing)
+find "$OUT" -name .DS_Store -delete
 du -sh "$OUT"
 SIZE_MB=$(du -sm "$OUT" | cut -f1)
 if [ "$SIZE_MB" -gt 950 ]; then echo "Site is ${SIZE_MB} MB: over the GitHub Pages 1 GB limit, aborting." >&2; exit 1; fi
