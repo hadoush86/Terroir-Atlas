@@ -56,6 +56,7 @@ sessions and are kept as they were written, so where they disagree, the newer se
 - C6e (ta-v10-138): clean English, chunk 2/2. Left: 0 in this country, 42 in all.
 - C6f (ta-v10-139): clean English, chunk 2/2. Left: 0 in this country, 30 in all.
 - C6g (ta-v10-140): clean English, chunk 2/2. Left: 0 in this country, 20 in all.
+- C6h (ta-v10-141): clean English, chunk 1/1. Left: 0 in this country, 11 in all.
 
 ## Rule changes of late 2026 (23 Dec, prepared as ta-v10-109)
 
