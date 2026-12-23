@@ -288,7 +288,7 @@ for (const [label, day, pred] of poseChecks) {
   ok(pred(st), `Pose check failed for ${label} (day ${day}): ${JSON.stringify(st)}`);
   let activeTris = 0;
   vine.scene.traverse(o => {
-    if (!o.isMesh || !o.geometry) return;
+    if (!o.isMesh || !o.geometry || /^rowVine-/.test(o.name)) return; // the rows behind have their own budget in 5c
     const gTris = o.geometry.index ? o.geometry.index.count / 3 : o.geometry.attributes.position.count / 3;
     if (o.isInstancedMesh) {
       const a = o.instanceMatrix.array;
@@ -297,7 +297,7 @@ for (const [label, day, pred] of poseChecks) {
       activeTris += gTris * vis;
     } else activeTris += gTris;
   });
-  ok(activeTris < 80000, `Performance budget exceeded at ${label}: ${Math.round(activeTris)} tris >= 80,000`);
+  ok(activeTris < 80000, `Front row and scene budget exceeded at ${label}: ${Math.round(activeTris)} tris >= 80,000`);
 }
 
 // Check non-black leaves & mosaic berry colors at veraison
@@ -386,6 +386,48 @@ for (const [vp, w, h, top, bottom] of VIEWPORTS) {
 {
   const phi = (v, slope) => { const p = Cam.vineCameraPose(v, { w: 1280, h: 720, slopeDeg: slope, groundY: ground(slope), top: 52, bottom: 191 }); return THREE.MathUtils.radToDeg(new THREE.Spherical().setFromVector3(p.toPos.clone().sub(p.toTgt)).phi); };
   ok(phi('aerial', 0) < 12 && phi('hillside', 13) > 60 && phi('hillside', 13) < 80 && phi('rows', 0) > 80, 'View angles: aerial from above, hillside from the side, rows at eye level');
+}
+
+// ---------------------------------------------------------------- 5c. Every row is real vines: leaves and bunches at every distance, inside the drawing budget
+{
+  const LEAF = [24, 14, 8], names = ['near', 'mid', 'far'], WHOLE = Math.round(1e3 * (Vines.VINES + Vines.DEPTH_ROWS * 20)) / 1e3;
+  let worstTris = 0, worstCalls = 0;
+  for (const [lbl, id] of [['bordeaux', 'fr-bordeaux'], ['mosel', 'de-mosel']]) {
+    const { slopeDeg, model } = cfgs[id], v = Vines.createVineyardScene({ south: false, slopeDeg, dark: false }), gy = ground(slopeDeg);
+    ok(!v.scene.getObjectByName('depthCanopy'), `${lbl}: rounded lumps are back in the rows behind`);
+    const drawn = cam => { // what one picture costs, as the renderer counts it
+      v.scene.updateMatrixWorld(true); cam.updateMatrixWorld(true); v.scene.onBeforeRender(null, v.scene, cam);
+      let tris = 0, calls = 0; const rows = [];
+      v.scene.traverseVisible(o => { if (!o.geometry) return; calls++; if (!o.isMesh) return; const g = o.geometry, n = Math.min(g.drawRange.count, (g.index || g.attributes.position).count) / 3; tris += n * (o.isInstancedMesh ? o.count : 1); if (/^rowVine-/.test(o.name)) rows.push(o); });
+      worstTris = Math.max(worstTris, tris); worstCalls = Math.max(worstCalls, calls);
+      ok(tris <= 320000 && calls <= 45, `${lbl}: one picture costs ${Math.round(tris)} triangles in ${calls} draw calls (limit 320,000 in 45)`);
+      return rows;
+    };
+    const parts = (o, u) => { const { index, attributes, drawRange } = o.geometry; let n = 0; for (let i = 0; i < drawRange.count; i += 3) if (Math.abs(attributes.uv.getX(index.getX(i)) - u) < 0.01) n++; return n; };
+    for (const [season, day, leaves, fruit] of [['winter', 15, false, false], ['flowering', model.flo, true, false], ['summer', model.ver + 20, true, true], ['ripe', model.ripe, true, true]]) {
+      const st = v.update(Season.vineStateAt(model, day), 'noir'), leafMeshNow = v.scene.getObjectByName('leaves');
+      const seenLevels = new Set();
+      const check = (rows, where) => { for (const o of rows) {
+        const [, lv, vi] = o.name.split('-'), d = names.indexOf(lv), [i0, i1] = leafMeshNow.userData.vineRange[vi], nl = parts(o, 0.125) / LEAF[d], nb = parts(o, 0.375); seenLevels.add(lv);
+        ok(nl === i1 - i0 && (leaves ? nl > 90 : nl === 0), `${lbl} ${season} ${where}: ${o.name} shows ${nl} leaves, its front-row vine ${i1 - i0}`);
+        ok(fruit ? nb >= 6 * 10 * 8 : nb === 0, `${lbl} ${season} ${where}: ${o.name} has ${nb} grape faces`);
+        for (const k of ['position', 'normal', 'color']) { const a = o.geometry.attributes[k].array; let bad = 0; for (let i = 0; i < a.length; i++) if (!Number.isFinite(a[i]) || Math.abs(a[i]) > 3) bad++; ok(!bad, `${o.name}: ${bad} broken ${k} values`); }
+      } };
+      for (const [vp, w, h, top, bottom] of VIEWPORTS) for (const { id: view } of Cam.VIEWS) check(drawn(makeCam(w, h, top, bottom, slopeDeg, view)), `${vp} ${view}`);
+      const high = drawn(makeCam(1280, 720, 52, 191, slopeDeg, 'aerial'));
+      ok(high.reduce((n, o) => n + o.count, 0) === WHOLE, `${lbl} ${season}: from the air ${high.reduce((n, o) => n + o.count, 0)} vines are drawn, not ${WHOLE}`);
+      // between the views: all round the block, low and high, close and far
+      for (let a = 0; a < 12; a++) for (const [r, y] of [[2, 1.4], [5, 1.6], [9, 3], [16, 7], [30, 20]]) {
+        const p = new THREE.Vector3(Math.sin(a * Math.PI / 6) * r, 0, -4 + Math.cos(a * Math.PI / 6) * r), t = new THREE.Vector3(0, gy(0, -4) + 1, -4); p.y = gy(p.x, p.z) + y;
+        Cam.keepInBounds(p, t, gy, 60);
+        const cam = new THREE.PerspectiveCamera(44, 1280 / 720, 0.08, 240); cam.position.copy(p); cam.lookAt(t); check(drawn(cam), `angle ${a * 30}, ${r} m`);
+      }
+      ok(seenLevels.size === 3, `${lbl} ${season}: only ${[...seenLevels]} were checked`);
+      ok(st.activeLeaves === leafMeshNow.count, `${lbl} ${season}: front-row leaf count changed while looking around`);
+    }
+    v.dispose();
+  }
+  console.log(`   every row in leaf and fruit; dearest picture ${Math.round(worstTris)} triangles in ${worstCalls} draw calls`);
 }
 
 // ---------------------------------------------------------------- 5b. Moving around: main.js itself, with the real OrbitControls and a stand-in page
@@ -538,4 +580,4 @@ if (fail.length) {
   console.error(`Vineyard gate FAILED (${fail.length}):\n` + fail.join('\n'));
   process.exit(1);
 }
-console.log('Vineyard gate: passed (ta-v10-81: grounding/normals/raycast, Mosel slate terraces & slope, dense non-black leaves, smooth 8-sided berries, <80k tris, 375–1280px framing, Places mask/eager, narrow dark contrast, 25-cycle dispose, lazy GL + GPU recovery, harvest/badge/parcel/pause logic, Beginner labels, negative price test; ta-v10-151: four views on 12 screens and 4 slopes, touch/mouse/wheel/keys on real OrbitControls, limits, reset, reduced motion, fold, 44 px buttons).');
+console.log('Vineyard gate: passed (ta-v10-81: grounding/normals/raycast, Mosel slate terraces & slope, dense non-black leaves, smooth 8-sided berries, front row <80k tris, 375–1280px framing, Places mask/eager, narrow dark contrast, 25-cycle dispose, lazy GL + GPU recovery, harvest/badge/parcel/pause logic, Beginner labels, negative price test; ta-v10-151: four views on 12 screens and 4 slopes, touch/mouse/wheel/keys on real OrbitControls, limits, reset, reduced motion, fold, 44 px buttons).');

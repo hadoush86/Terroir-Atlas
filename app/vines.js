@@ -1,4 +1,4 @@
-// Terroir Atlas: grounded human-scale 3D vineyard engine (ta-v10-79).
+// Terroir Atlas: grounded human-scale 3D vineyard engine (ta-v10-79; every row in real leaf and fruit since ta-v10-153).
 // One reusable scene rendered directly on the shared WebGLRenderer (#gl in main.js) — no second WebGL context.
 // Scale: 1 unit = 1 metre. Continuous hillside grade matches sourced regional mean slope (e.g. Mosel 12.8°),
 // every post and gnarled trunk uses outward-wound merged bark geometry anchored 35 cm deep into tilled soil
@@ -24,8 +24,18 @@ export const NODES = 8;
 export const BERRIES_PER_BUNCH = 16;
 export const FLORETS_PER_PANICLE = 20;
 export const FALLEN_LEAVES = 84;
+const FALLEN_PER_ROW = 70;
 const CORDON_Y = 0.78;
 const POST_XS = [-1.8, 1.8]; // between the vines, so no post hides a trunk
+
+// Every row is drawn from the front row's own vines, leaf by leaf and bunch by bunch. Only how finely each leaf and
+// berry is cut depends on the distance (metres, as seen through a 40 degree lens); nothing is ever left out for a shape.
+export const DETAIL = [
+  { name: 'near', upTo: 3.2 },
+  { name: 'mid', upTo: 8.5 },
+  { name: 'far', upTo: Infinity },
+];
+const HERO_SWAP = 7.5; // past this the front row is drawn the same way as the others
 
 const Y_AXIS = new THREE.Vector3(0, 1, 0);
 const M4 = new THREE.Matrix4();
@@ -109,6 +119,12 @@ export function groundY(x, z, slopeDeg = 1.5) {
     hills = k * backScale * (4.2 + 3.0 * Math.sin(x * 0.055 + 0.8) * Math.cos(z * 0.048 - 0.3) + 1.6 * Math.sin(z * 0.09 + x * 0.04));
   }
   return berm + micro + hillGrade + hills;
+}
+
+/** Height of the drawn soil: straight between the corners of its 0.67 x 1 m mesh, so flat things can lie on it. */
+function soilY(x, z, slopeDeg) {
+  const w = 28 / 42, x0 = Math.floor((x + 14) / w) * w - 14, z0 = Math.floor(z), u = (x - x0) / w, v = z - z0;
+  return mix(mix(groundY(x0, z0, slopeDeg), groundY(x0 + w, z0, slopeDeg), u), mix(groundY(x0, z0 + 1, slopeDeg), groundY(x0 + w, z0 + 1, slopeDeg), u), v);
 }
 
 /** Merge indexed BufferGeometries that share position, normal, color, and uv attributes. */
@@ -233,13 +249,20 @@ function woodTube(curve, tubularSegs, radialSegs, rFn, seed = 1, colBase = 0x624
   return geo;
 }
 
+// Lighter cuts of the same leaf: a point on each of the five lobes and in the gaps between them
+const LEAF_CUTS = {
+  mid: [-3.1416, -2.62, -2.08, -1.55, -1.02, -0.58, 0, 0.58, 1.02, 1.55, 2.08, 2.62, 3.1416],
+  far: [-3.1416, -2.08, -1.55, -1.02, 0, 1.02, 1.55, 2.08, 3.1416],
+};
+
 /**
  * Custom 3D curved 5-lobed ampelographic grape leaf + petiole BufferGeometry (24 tris).
  * Sculpted with petiolar sinus, toothed lobes, downward midrib arch, V-fold cupping,
  * organic undulation, bright palmate-vein vertex colours (no black silhouettes).
  */
-export function buildGrapeLeaf3D() {
-  const segs = 18;
+export function buildGrapeLeaf3D(detail = 'near') {
+  const thetas = LEAF_CUTS[detail] || Array.from({ length: 19 }, (_, i) => -Math.PI + (i / 18) * Math.PI * 2);
+  const segs = thetas.length - 1;
   const positions = [];
   const colors = [];
   const uvs = [];
@@ -273,8 +296,7 @@ export function buildGrapeLeaf3D() {
   };
 
   for (let i = 0; i <= segs; i++) {
-    const theta = -Math.PI + (i / segs) * Math.PI * 2;
-    const p = ringPoint(theta);
+    const p = ringPoint(thetas[i]);
     positions.push(p.x, p.y, p.z);
     uvs.push(0.5 + p.x * 0.65, 0.5 - p.z * 0.5);
     const v = 0.86 + 0.16 * p.vein; // >= 0.86 everywhere so blades stay luminous
@@ -287,7 +309,7 @@ export function buildGrapeLeaf3D() {
 
   // Petiole stalk (6 tris)
   const pBase = positions.length / 3;
-  const pPts = [
+  const pPts = detail === 'far' ? [] : [
     [0, -0.025, -0.20],
     [0.013, -0.01, -0.20],
     [-0.013, -0.01, -0.20],
@@ -300,7 +322,8 @@ export function buildGrapeLeaf3D() {
     uvs.push(0.5, 0);
     colors.push(0.84, 0.90, 0.68);
   }
-  indices.push(
+  if (detail === 'mid') indices.push(pBase + 1, pBase + 2, pBase + 5, pBase + 1, pBase + 5, pBase + 4);
+  if (detail === 'near') indices.push(
     pBase, pBase + 1, pBase + 4, pBase, pBase + 4, pBase + 3,
     pBase, pBase + 3, pBase + 5, pBase, pBase + 5, pBase + 2,
     pBase + 1, pBase + 2, pBase + 5, pBase + 1, pBase + 5, pBase + 4
@@ -327,17 +350,29 @@ function buildTendrilGeometry() {
   return new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 6, 0.0022, 3, false);
 }
 
-/** Soft low-poly organic canopy puff geometry for background depth rows (20 tris). */
-function buildCanopyPuffGeometry() {
-  const geo = new THREE.SphereGeometry(1, 5, 3);
-  const pos = geo.attributes.position;
-  const r = rng(42);
-  for (let i = 0; i < pos.count; i++) {
-    const x = pos.getX(i), y = pos.getY(i), z = pos.getZ(i);
-    const bump = 0.85 + 0.25 * Math.abs(Math.sin(x * 3.1 + y * 2.4 + z * 2.7)) + (r() - 0.5) * 0.08;
-    pos.setXYZ(i, x * bump * 1.15, y * bump * 0.85, z * bump * 0.72);
-  }
-  geo.computeVertexNormals();
+/** Small round shape for berries, buds and flowers in the rows behind: 20 faces close by, 8 further off, smoothly lit. */
+function buildBead(fine) {
+  const t = (1 + Math.sqrt(5)) / 2;
+  const v = fine
+    ? [-1, t, 0, 1, t, 0, -1, -t, 0, 1, -t, 0, 0, -1, t, 0, 1, t, 0, -1, -t, 0, 1, -t, t, 0, -1, t, 0, 1, -t, 0, -1, -t, 0, 1]
+    : [1, 0, 0, -1, 0, 0, 0, 1, 0, 0, -1, 0, 0, 0, 1, 0, 0, -1];
+  const ix = fine
+    ? [0, 11, 5, 0, 5, 1, 0, 1, 7, 0, 7, 10, 0, 10, 11, 1, 5, 9, 5, 11, 4, 11, 10, 2, 10, 7, 6, 7, 1, 8, 3, 9, 4, 3, 4, 2, 3, 2, 6, 3, 6, 8, 3, 8, 9, 4, 9, 5, 2, 4, 11, 6, 2, 10, 8, 6, 7, 9, 8, 1]
+    : [0, 2, 4, 4, 2, 1, 1, 2, 5, 5, 2, 0, 4, 3, 0, 1, 3, 4, 5, 3, 1, 0, 3, 5];
+  const l = fine ? Math.hypot(1, t) : 1;
+  const geo = new THREE.BufferGeometry();
+  geo.setAttribute('position', new THREE.Float32BufferAttribute(v.map(x => x / l), 3));
+  geo.setAttribute('normal', new THREE.Float32BufferAttribute(v.map(x => x / l), 3));
+  geo.setIndex(ix);
+  return geo;
+}
+
+/** One flat strip per shoot length, turned 45 degrees so it shows from the front and from the row's end (2 tris). */
+function buildShootStrip() {
+  const geo = new THREE.BufferGeometry(), w = 0.9, n = Math.SQRT1_2;
+  geo.setAttribute('position', new THREE.Float32BufferAttribute([-w, 0, w, w, 0, -w, w, 1, -w, -w, 1, w], 3));
+  geo.setAttribute('normal', new THREE.Float32BufferAttribute([n, 0, n, n, 0, n, n, 0, n, n, 0, n], 3));
+  geo.setIndex([0, 1, 2, 0, 2, 3]);
   return geo;
 }
 
@@ -689,10 +724,28 @@ export function createVineyardScene({ south = false, slopeDeg = 1.5, dark = fals
   const heroShadow = new THREE.Mesh(heroShadowGeo, heroShadowMat);
   shadowsGroup.add(heroShadow);
   rowShadowStrips.push(heroShadowMat);
+  // The same soft shadow under every row behind, as one mesh: full along the row, fading at both ends and sides
+  const rowShadowGeos = [];
+  for (let row = 1; row <= DEPTH_ROWS; row++) {
+    const g = new THREE.PlaneGeometry(DEPTH_HALF * 2 + 1.2, 1.45, 38, 4);
+    g.rotateX(-Math.PI / 2);
+    const gp = g.attributes.position, gu = g.attributes.uv;
+    for (let i = 0; i < gp.count; i++) {
+      const sx = gp.getX(i), sz = gp.getZ(i) - row * ROW_GAP + (south ? 0.25 : -0.25), end = DEPTH_HALF + 0.6 - Math.abs(sx);
+      gp.setXYZ(i, sx, soilY(sx, sz, slopeDeg) + 0.01, sz);
+      gu.setX(i, 0.5 - Math.sign(sx) * 0.5 * (1 - clamp(end / 1.4)));
+    }
+    rowShadowGeos.push(g);
+  }
+  const rowShadows = new THREE.Mesh(mergeGeometries(rowShadowGeos), heroShadowMat);
+  rowShadows.name = 'rowShadows';
+  shadowsGroup.add(rowShadows);
 
   // Merge all hero trunks into 1 mesh and all cordons/spurs into 1 mesh (outward normals, zero floating collars/caps)
   const trunkGeos = [];
   const cordonGeos = [];
+  const vineWood = Array.from({ length: VINES }, () => []); // each vine's trunk, arms and spurs, to be drawn again in the rows behind
+  const wood = (list, v, curve, tub, rad, ...rest) => { vineWood[v].push([curve, tub, rad, ...rest]); list.push(woodTube(curve, tub, rad, ...rest)); };
   for (let v = 0; v < VINES; v++) {
     const vx = (v - (VINES - 1) / 2) * SPACING;
     const gy = groundY(vx, 0, slopeDeg);
@@ -704,11 +757,11 @@ export function createVineyardScene({ south = false, slopeDeg = 1.5, dark = fals
       new THREE.Vector3(vx + (r() - 0.5) * 0.055, gy + 0.42, (r() - 0.5) * 0.035),
       new THREE.Vector3(vx + (r() - 0.5) * 0.02, gy + CORDON_Y - 0.01, 0),
     ]);
-    trunkGeos.push(woodTube(
+    wood(trunkGeos, v,
       tCurve, 10, 7,
       u => u <= 0.30 ? 0.068 : mix(0.068, 0.029, Math.pow((u - 0.30) / 0.70, 0.65)),
       100 + v * 13, 0x624a36, 0x3b2c20, 0.36
-    ));
+    );
     // Tilled soil contact mound wrapping trunk base
     moundGeos.push(trunkMoundGeo.clone().translate(vx, gy + 0.008, 0));
 
@@ -719,7 +772,7 @@ export function createVineyardScene({ south = false, slopeDeg = 1.5, dark = fals
         new THREE.Vector3(vx + dir * 0.30, gy + CORDON_Y + (r() - 0.5) * 0.022, (r() - 0.5) * 0.018),
         new THREE.Vector3(vx + dir * 0.59, gy + CORDON_Y + (r() - 0.5) * 0.025, (r() - 0.5) * 0.02),
       ]);
-      cordonGeos.push(woodTube(armCurve, 6, 6, [0.025, 0.016], 200 + v * 17 + dir, 0x624a36, 0x3d2e22, 0));
+      wood(cordonGeos, v, armCurve, 6, 6, [0.025, 0.016], 200 + v * 17 + dir, 0x624a36, 0x3d2e22, 0);
     }
 
     // 8 pruned 2-bud woody spurs along cordon (closed dark tips, zero cream caps)
@@ -734,7 +787,7 @@ export function createVineyardScene({ south = false, slopeDeg = 1.5, dark = fals
         new THREE.Vector3(sx + tiltX * 0.04, sy + 0.044, tiltZ * 0.03),
         spTop,
       ]);
-      cordonGeos.push(woodTube(spCurve, 3, 5, [0.011, 0.0075], 300 + v * 31 + sIdx, 0x6e5138, 0x463222, 0));
+      wood(cordonGeos, v, spCurve, 3, 5, [0.011, 0.0075], 300 + v * 31 + sIdx, 0x6e5138, 0x463222, 0);
 
       for (const frac of [0.46, 0.86]) {
         const bp = spCurve.getPointAt(frac);
@@ -805,6 +858,12 @@ export function createVineyardScene({ south = false, slopeDeg = 1.5, dark = fals
       seed: r() * 1e8,
     });
   }
+  // The same litter under the rows behind
+  const lr = rng(4242);
+  for (let i = 0; i < DEPTH_ROWS * FALLEN_PER_ROW; i++) {
+    const fx = (lr() - 0.5) * (DEPTH_HALF * 2 + 0.6), fz = -(1 + (i % DEPTH_ROWS)) * ROW_GAP + (lr() - 0.5) * 1.7;
+    fallenData.push({ x: fx, y: soilY(fx, fz, slopeDeg) + 0.016 + lr() * 0.008, z: fz, yaw: lr() * Math.PI * 2, scale: 0.15 + lr() * 0.09, thresh: lr(), seed: lr() * 1e8 });
+  }
 
   // Instanced meshes for hero row botanical elements
   const segGeo = new THREE.CylinderGeometry(1, 1.12, 1, 3, 1, true);
@@ -828,7 +887,7 @@ export function createVineyardScene({ south = false, slopeDeg = 1.5, dark = fals
   const leafMesh = new THREE.InstancedMesh(leafGeo, leafMat, shoots.length * NODES * 2);
   leafMesh.name = 'leaves';
 
-  const fallenMesh = new THREE.InstancedMesh(leafGeo, leafMat, FALLEN_LEAVES);
+  const fallenMesh = new THREE.InstancedMesh(leafGeo, leafMat, fallenData.length);
   fallenMesh.name = 'fallenLeaves';
 
   const tendrilGeo = buildTendrilGeometry();
@@ -892,8 +951,7 @@ export function createVineyardScene({ south = false, slopeDeg = 1.5, dark = fals
 
   // Depth rows fading behind (z = -2.0, -4.0, -6.0, -8.0, -10.0 m), all posts & trunks anchored 35 cm deep
   const depthPostMatrices = [];
-  const depthWoodMatrices = [];
-  const depthCanopyAnchors = [];
+  const depthVines = [];
   const depthWirePts = [];
   const dr = rng(777);
   for (let row = 1; row <= DEPTH_ROWS; row++) {
@@ -909,17 +967,16 @@ export function createVineyardScene({ south = false, slopeDeg = 1.5, dark = fals
         for (const ox of [0.6, 1.8]) {
           const tx = x + ox;
           const tgy = groundY(tx, rz, slopeDeg);
-          const tH = 1.13;
-          M4.compose(P.set(tx, tgy - 0.35 + tH / 2, rz), Q.identity(), S.set(0.038, tH, 0.038));
-          depthWoodMatrices.push(M4.clone());
-          M4.compose(P.set(tx, tgy + CORDON_Y, rz), Q.setFromEuler(E.set(0, 0, Math.PI / 2)), S.set(0.024, 1.12, 0.024));
-          depthWoodMatrices.push(M4.clone());
-          depthCanopyAnchors.push({ x: tx, y: tgy + 1.24, z: rz, seed: dr() * 1e7, scale: 0.44 + dr() * 0.22 });
+          // One of the seven front-row vines, a touch larger or smaller and turned a little, never the same as its neighbour
+          const n = i * 2 + (ox > 1 ? 1 : 0);
+          depthVines.push({ v: (n * 3 + row * 2 + Math.floor(n / VINES)) % VINES, x: tx, y: tgy, z: rz, yaw: (dr() - 0.5) * 0.12, size: 0.97 + dr() * 0.06, tone: 0.93 + dr() * 0.14 });
         }
       }
     }
-    for (let i = 0; i < DEPTH_BAYS; i++) {
-      for (const wx of [xStart + i * DEPTH_BAY, xStart + (i + 1) * DEPTH_BAY]) depthWirePts.push(new THREE.Vector3(wx, groundY(wx, rz, slopeDeg) + CORDON_Y, rz));
+    for (const wy of [CORDON_Y, 1.10, 1.48]) {
+      for (let i = 0; i < DEPTH_BAYS; i++) {
+        for (const wx of [xStart + i * DEPTH_BAY, xStart + (i + 1) * DEPTH_BAY]) depthWirePts.push(new THREE.Vector3(wx, groundY(wx, rz, slopeDeg) + wy, rz));
+      }
     }
   }
   depthGroup.add(new THREE.LineSegments(new THREE.BufferGeometry().setFromPoints(depthWirePts), depthWireMat));
@@ -927,11 +984,6 @@ export function createVineyardScene({ south = false, slopeDeg = 1.5, dark = fals
   depthPostMatrices.forEach((m, i) => dPostMesh.setMatrixAt(i, m));
   dPostMesh.instanceMatrix.needsUpdate = true;
   depthGroup.add(dPostMesh);
-
-  const dWoodMesh = new THREE.InstancedMesh(new THREE.CylinderGeometry(0.9, 1.1, 1, 4, 1, true), new THREE.MeshStandardMaterial({ color: 0x463526, roughness: 0.96 }), depthWoodMatrices.length);
-  depthWoodMatrices.forEach((m, i) => dWoodMesh.setMatrixAt(i, m));
-  dWoodMesh.instanceMatrix.needsUpdate = true;
-  depthGroup.add(dWoodMesh);
 
   // Stepped dry-stone slate terrace retaining walls on steep slopes (e.g. Mosel, Priorat)
   if (slopeDeg >= 8) {
@@ -980,12 +1032,151 @@ export function createVineyardScene({ south = false, slopeDeg = 1.5, dark = fals
     terracesGroup.add(wallMesh);
   }
 
-  const dCanopyMesh = new THREE.InstancedMesh(buildCanopyPuffGeometry(), new THREE.MeshStandardMaterial({ roughness: 0.84, emissive: 0x16240c, emissiveIntensity: 0.18 }), depthCanopyAnchors.length * 2);
-  dCanopyMesh.instanceMatrix.setUsage(THREE.DynamicDrawUsage);
-  dCanopyMesh.frustumCulled = false;
-  dCanopyMesh.setColorAt(0, PALETTE.leafMid);
-  dCanopyMesh.name = 'depthCanopy';
-  depthGroup.add(dCanopyMesh);
+  // ---- The rows behind: the front row's seven vines, drawn again from shared geometry ----
+  // One material for all of it. A four-texel strip says which part a vertex belongs to: leaf, berry, or wood and shoots.
+  const PART = { leaf: 0.125, berry: 0.375, wood: 0.625 };
+  const glowTex = new THREE.DataTexture(new Uint8Array(16), 4, 1);
+  glowTex.colorSpace = THREE.SRGBColorSpace;
+  const roughTex = new THREE.DataTexture(new Uint8Array([0, 158, 0, 255, 0, 87, 0, 255, 0, 222, 0, 255, 0, 222, 0, 255]), 4, 1);
+  roughTex.needsUpdate = true;
+  const vineMat = new THREE.MeshStandardMaterial({ vertexColors: true, side: THREE.DoubleSide, roughness: 1, metalness: 0, roughnessMap: roughTex, emissive: 0xffffff, emissiveIntensity: 0.34, emissiveMap: glowTex });
+
+  const strip = buildShootStrip(), bead = buildBead(true), dot = buildBead(false);
+  const midLeaf = buildGrapeLeaf3D('mid'), farLeaf = buildGrapeLeaf3D('far');
+  // [front-row mesh, parts per vine, shape at each distance, part, size at each distance, which to keep when far]
+  const PARTS = [
+    [leafMesh, [leafGeo, midLeaf, farLeaf], PART.leaf],
+    [segMesh, [segGeo, segGeo, strip], PART.wood],
+    [budMesh, [budGeo, dot, dot], PART.wood],
+    [tendrilMesh, [tendrilGeo, null, null], PART.wood],
+    [pedMesh, [pedGeo, pedGeo, null], PART.wood],
+    [floretMesh, [floretGeo, dot, dot], PART.wood, i => i % 2 === 0, 1.35],
+    [berryMesh, [berryGeo, bead, dot], PART.berry, i => ![2, 5, 8, 10, 12, 14].includes(i % BERRIES_PER_BUNCH), 1.2],
+  ].map(([mesh, shapes, part, keep, grow]) => ({ mesh, shapes: shapes.map(g => g && shapeOf(g)), part, keep, grow, per: mesh.instanceMatrix.count / VINES }));
+  const heroMeshes = [segMesh, budMesh, leafMesh, tendrilMesh, pedMesh, floretMesh, berryMesh, trunksMesh, cordonsMesh];
+  for (const g of [strip, bead, dot, midLeaf, farLeaf]) g.dispose();
+
+  const vineX = v => (v - (VINES - 1) / 2) * SPACING;
+  const WOOD_CUT = [[1, 1], [0.5, 0.7], [0.34, 0.5]];
+  /** Trunk, arms, spurs and the soil mound of front-row vine v, measured from its own foot. */
+  function woodOf(v, d) {
+    const [along, round] = WOOD_CUT[d];
+    const geos = vineWood[v].map(([curve, tub, rad, ...rest]) => woodTube(curve, Math.max(1, Math.round(tub * along)), Math.max(3, Math.round(rad * round)), ...rest));
+    const mound = new THREE.CylinderGeometry(0.065, 0.20, 0.055, [8, 7, 5][d], 1, true).translate(vineX(v), groundY(vineX(v), 0, slopeDeg) + 0.008, 0);
+    const mc = new Float32Array(mound.attributes.position.count * 3);
+    for (let i = 0; i < mc.length; i += 3) moundMat.color.toArray(mc, i);
+    mound.setAttribute('color', new THREE.Float32BufferAttribute(mc, 3));
+    const g = mergeGeometries([...geos, mound]).translate(-vineX(v), -groundY(vineX(v), 0, slopeDeg), 0);
+    const out = shapeOf(g); g.dispose();
+    return out;
+  }
+
+  const heroVines = Array.from({ length: VINES }, (_, v) => ({ v, x: vineX(v), y: groundY(vineX(v), 0, slopeDeg), z: 0, yaw: 0, size: 1, tone: 1, hero: true }));
+  const allVines = [...heroVines, ...depthVines].map(o => ({ ...o, m: new THREE.Matrix4().compose(P.set(o.x, o.y, o.z), Q.setFromEuler(E.set(0, o.yaw, 0, 'XYZ')), S.setScalar(o.size)).elements.slice(), dist: 0 }));
+  // One drawn mesh per vine and distance; its shape is only filled in when a vine at that distance is in view
+  const vineMeshes = DETAIL.map(({ name }, d) => Array.from({ length: VINES }, (_, v) => {
+    const mesh = new THREE.InstancedMesh(new THREE.BufferGeometry(), vineMat, allVines.filter(o => o.v === v).length);
+    mesh.name = `rowVine-${name}-${v}`;
+    mesh.instanceMatrix.setUsage(THREE.DynamicDrawUsage);
+    mesh.setColorAt(0, C.setScalar(1));
+    mesh.frustumCulled = false;
+    mesh.visible = false;
+    mesh.count = 0;
+    depthGroup.add(mesh);
+    return { mesh, d, v, wood: null, pose: -1 };
+  }));
+  let pose = 0;
+
+  /** Write front-row vine v, as it stands today, into the shared geometry for this distance. */
+  function fillVine(vm) {
+    const { mesh, d, v } = vm, geo = mesh.geometry;
+    if (!vm.wood) {
+      vm.wood = woodOf(v, d);
+      let nv = vm.wood.n, ni = vm.wood.ix.length;
+      for (const p of PARTS) if (p.shapes[d]) { nv += p.shapes[d].n * p.per; ni += p.shapes[d].ix.length * p.per; }
+      for (const [k, n] of [['position', 3], ['normal', 3], ['color', 3], ['uv', 2]]) {
+        geo.setAttribute(k, new THREE.Float32BufferAttribute(new Float32Array(nv * n), n));
+        geo.attributes[k].setUsage(THREE.DynamicDrawUsage);
+      }
+      geo.setIndex(new Array(ni).fill(0));
+    }
+    const pos = geo.attributes.position.array, nor = geo.attributes.normal.array, col = geo.attributes.color.array, uv = geo.attributes.uv.array, idx = geo.index.array;
+    let nv = 0, ni = 0;
+    const w = vm.wood;
+    pos.set(w.p); nor.set(w.q); col.set(w.c); idx.set(w.ix);
+    for (let i = 0; i < w.n; i++) { uv[i * 2] = PART.wood; uv[i * 2 + 1] = 0.5; }
+    nv = w.n; ni = w.ix.length;
+    const ox = vineX(v), oy = groundY(ox, 0, slopeDeg);
+    for (const { mesh: from, shapes, part, keep, grow } of PARTS) {
+      const g = shapes[d];
+      if (!g) continue;
+      const a = from.instanceMatrix.array, cc = from.instanceColor.array, [i0, i1] = from.userData.vineRange[v];
+      const thin = d === 2 && keep, k = thin ? grow : 1;
+      for (let i = i0; i < i1; i++) {
+        if (thin && !keep(i)) continue;
+        const o = i * 16, m0 = a[o] * k, m1 = a[o + 1] * k, m2 = a[o + 2] * k, m4 = a[o + 4] * k, m5 = a[o + 5] * k, m6 = a[o + 6] * k, m8 = a[o + 8] * k, m9 = a[o + 9] * k, m10 = a[o + 10] * k;
+        const tx = a[o + 12] - ox, ty = a[o + 13] - oy, tz = a[o + 14];
+        const s0 = 1 / (m0 * m0 + m1 * m1 + m2 * m2), s1 = 1 / (m4 * m4 + m5 * m5 + m6 * m6), s2 = 1 / (m8 * m8 + m9 * m9 + m10 * m10);
+        const r0 = cc[i * 3], g0 = cc[i * 3 + 1], b0 = cc[i * 3 + 2];
+        for (let j = 0; j < g.n; j++) {
+          const f = j * 3, t = (nv + j) * 3, x = g.p[f], y = g.p[f + 1], z = g.p[f + 2], nx = g.q[f] * s0, ny = g.q[f + 1] * s1, nz = g.q[f + 2] * s2;
+          pos[t] = m0 * x + m4 * y + m8 * z + tx; pos[t + 1] = m1 * x + m5 * y + m9 * z + ty; pos[t + 2] = m2 * x + m6 * y + m10 * z + tz;
+          const qx = m0 * nx + m4 * ny + m8 * nz, qy = m1 * nx + m5 * ny + m9 * nz, qz = m2 * nx + m6 * ny + m10 * nz, ql = 1 / (Math.sqrt(qx * qx + qy * qy + qz * qz) || 1);
+          nor[t] = qx * ql; nor[t + 1] = qy * ql; nor[t + 2] = qz * ql;
+          col[t] = r0 * g.c[f]; col[t + 1] = g0 * g.c[f + 1]; col[t + 2] = b0 * g.c[f + 2];
+          uv[(nv + j) * 2] = part; uv[(nv + j) * 2 + 1] = 0.5;
+        }
+        for (let j = 0; j < g.ix.length; j++) idx[ni + j] = g.ix[j] + nv;
+        nv += g.n; ni += g.ix.length;
+      }
+    }
+    geo.setDrawRange(0, ni);
+    for (const [at, n] of [[geo.attributes.position, nv * 3], [geo.attributes.normal, nv * 3], [geo.attributes.color, nv * 3], [geo.attributes.uv, nv * 2], [geo.index, ni]]) { at.clearUpdateRanges(); at.addUpdateRange(0, n); at.needsUpdate = true; }
+    vm.pose = pose;
+  }
+
+  /**
+   * Before each picture: which vines are in view, and how finely to cut each one. Same leaves, same places, same colours at
+   * every distance, so nothing changes shape as you move. Runs from the scene itself, so every camera move is covered.
+   */
+  const VP = new THREE.Matrix4(), lastVP = new THREE.Matrix4();
+  let lastPose = -1;
+  function fitDetail(camera) {
+    VP.multiplyMatrices(camera.projectionMatrix, camera.matrixWorldInverse);
+    if (!pose || (lastPose === pose && VP.equals(lastVP))) return;
+    lastVP.copy(VP); lastPose = pose;
+    const e = VP.elements, cw = camera.matrixWorld.elements, lens = Math.tan(((camera.fov || 40) * Math.PI) / 360) / Math.tan(Math.PI / 9) / (camera.zoom || 1);
+    let heroNear = Infinity;
+    for (const o of allVines) {
+      o.dist = Math.hypot(o.x - cw[12], o.y + 1.1 - cw[13], o.z - cw[14]) * lens;
+      if (o.hero) heroNear = Math.min(heroNear, o.dist);
+    }
+    const heroAsRow = heroNear > HERO_SWAP;
+    for (const m of heroMeshes) m.visible = !heroAsRow;
+    for (const row of vineMeshes) for (const vm of row) vm.mesh.count = 0;
+    allVines.sort((a, b) => a.dist - b.dist); // nearest first, so what they hide is skipped
+    for (const o of allVines) {
+      if (o.hero && !heroAsRow) continue;
+      let seen = true;
+      for (let r = 0; r < 3 && seen; r++) for (const sg of [1, -1]) {
+        const a = e[3] + sg * e[r], b = e[7] + sg * e[4 + r], c = e[11] + sg * e[8 + r], w = e[15] + sg * e[12 + r];
+        if (a * o.x + b * (o.y + 1.05) + c * o.z + w < -1.4 * Math.hypot(a, b, c)) { seen = false; break; }
+      }
+      if (!seen) continue;
+      const { mesh } = vineMeshes[DETAIL.findIndex(l => o.dist < l.upTo)][o.v];
+      mesh.instanceMatrix.array.set(o.m, mesh.count * 16);
+      mesh.instanceColor.array.fill(o.tone, mesh.count * 3, mesh.count * 3 + 3);
+      mesh.count++;
+    }
+    for (const row of vineMeshes) for (const vm of row) {
+      vm.mesh.visible = vm.mesh.count > 0;
+      if (!vm.mesh.visible) continue;
+      if (vm.pose !== pose) fillVine(vm);
+      vm.mesh.instanceMatrix.needsUpdate = true;
+      vm.mesh.instanceColor.needsUpdate = true;
+    }
+  }
+  scene.onBeforeRender = (renderer, sc, camera) => fitDetail(camera);
 
   const stats = { activeShoots: 0, activeLeaves: 0, activeFallen: 0, activeTendrils: 0, activeFlorets: 0, activeBerries: 0 };
 
@@ -1213,37 +1404,16 @@ export function createVineyardScene({ south = false, slopeDeg = 1.5, dark = fals
       fallenMesh.setColorAt(i, C);
     }
 
-    // 4. Depth rows seasonal canopy puffs
-    let dci = 0;
-    const depthShow = !st.pruned && st.shootGrow > 0.12 && st.leafFall < 0.96;
-    const depthDensity = depthShow ? clamp(st.shootGrow) * (1 - st.leafFall * 0.72) : 0;
-    for (let i = 0; i < depthCanopyAnchors.length; i++) {
-      const dc = depthCanopyAnchors[i];
-      for (let j = 0; j < 2; j++) {
-        if (!depthShow || (j === 1 && st.leafFall > 0.55)) {
-          dCanopyMesh.setMatrixAt(dci++, HIDE);
-          continue;
-        }
-        const dr2 = rng(dc.seed + j * 97);
-        const sx = dc.scale * (0.95 + 0.3 * depthDensity);
-        const sy = dc.scale * (0.72 + 0.42 * depthDensity);
-        const sz = 0.28 + 0.16 * depthDensity;
-        M4.compose(P.set(dc.x + (j ? 0.26 : -0.22), dc.y + (j ? 0.08 : -0.05) + (dr2() - 0.5) * 0.12, dc.z + (dr2() - 0.5) * 0.08), Q.identity(), S.set(sx, sy, sz));
-        dCanopyMesh.setMatrixAt(dci, M4);
-        C.copy(PALETTE.leafMid).multiplyScalar(0.92 + dr2() * 0.22);
-        if (st.autumn > 0) {
-          C2.copy(isNoir && dr2() < 0.32 ? PALETTE.autumnRusset : PALETTE.autumnGold);
-          C.lerp(C2, clamp(st.autumn * 0.95));
-        }
-        dCanopyMesh.setColorAt(dci++, C);
-      }
-    }
-
-    for (const m of [segMesh, budMesh, leafMesh, fallenMesh, tendrilMesh, pedMesh, floretMesh, berryMesh, dCanopyMesh]) {
+    for (const m of [segMesh, budMesh, leafMesh, fallenMesh, tendrilMesh, pedMesh, floretMesh, berryMesh]) {
       packVisible(m);
       m.instanceMatrix.needsUpdate = true;
       if (m.instanceColor) m.instanceColor.needsUpdate = true;
     }
+
+    // 4. The rows behind follow the front row: their shared vines are refilled when next seen
+    glowTex.image.data.set([...glow(leafMat.emissive, 1), ...glow(berryMat.emissive, berryMat.emissiveIntensity / vineMat.emissiveIntensity), 0, 0, 0, 255, 0, 0, 0, 255]);
+    glowTex.needsUpdate = true;
+    pose++;
 
     stats.activeShoots = segMesh.count;
     stats.activeLeaves = leafMesh.count;
@@ -1257,6 +1427,7 @@ export function createVineyardScene({ south = false, slopeDeg = 1.5, dark = fals
   function dispose() {
     groundTex?.dispose?.();
     shadowTex?.dispose?.();
+    glowTex.dispose(); roughTex.dispose();
     const seenGeos = new Set();
     const seenMats = new Set();
     scene.traverse(obj => {
@@ -1271,18 +1442,31 @@ export function createVineyardScene({ south = false, slopeDeg = 1.5, dark = fals
     });
   }
 
-  return { scene, update, dispose, stats, groundY: (x, z) => groundY(x, z, slopeDeg) };
+  return { scene, update, dispose, stats, fitDetail, groundY: (x, z) => groundY(x, z, slopeDeg) };
 }
 
-/** Move the parts that show today to the front and draw only those: hidden parts cost the graphics chip nothing. */
+/** sRGB bytes of a colour, for the small texture that gives each part its own glow. */
+function glow(color, k) { const h = C.copy(color).multiplyScalar(k).getHex(THREE.SRGBColorSpace); return [h >> 16, (h >> 8) & 255, h & 255, 255]; }
+
+/** Plain arrays of a geometry, ready to be stamped into a vine. */
+function shapeOf(g) {
+  const p = g.attributes.position, n = p.count;
+  return { n, p: Float32Array.from(p.array), q: Float32Array.from(g.attributes.normal.array), c: g.attributes.color ? Float32Array.from(g.attributes.color.array) : new Float32Array(n * 3).fill(1), ix: Array.from(g.index.array) };
+}
+
+/** Move the parts that show today to the front and draw only those: hidden parts cost the graphics chip nothing. Remembers which parts belong to which front-row vine. */
 function packVisible(m) {
-  const a = m.instanceMatrix.array, c = m.instanceColor.array, max = a.length / 16;
+  const a = m.instanceMatrix.array, c = m.instanceColor.array, max = a.length / 16, per = Math.ceil(max / VINES);
+  const ranges = (m.userData.vineRange ||= Array.from({ length: VINES }, () => [0, 0]));
   let n = 0;
   for (let i = 0; i < max; i++) {
+    if (i % per === 0) ranges[i / per][0] = n;
     const o = i * 16;
-    if (Math.abs(a[o]) + Math.abs(a[o + 5]) + Math.abs(a[o + 10]) <= 1e-6) continue;
-    if (n !== i) { a.copyWithin(n * 16, o, o + 16); c.copyWithin(n * 3, i * 3, i * 3 + 3); }
-    n++;
+    if (Math.abs(a[o]) + Math.abs(a[o + 5]) + Math.abs(a[o + 10]) > 1e-6) {
+      if (n !== i) { a.copyWithin(n * 16, o, o + 16); c.copyWithin(n * 3, i * 3, i * 3 + 3); }
+      n++;
+    }
+    if (i % per === per - 1 || i === max - 1) ranges[Math.floor(i / per)][1] = n;
   }
   m.count = n;
 }
