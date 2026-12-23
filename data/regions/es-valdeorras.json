@@ -220,34 +220,33 @@
   "approx": true,
   "resolution": "approx",
   "centroid": [
-   -0.29666,
-   38.69778
+   -7.04636,
+   42.38592
   ],
   "bbox": [
-   -1.355,
-   37.94872,
-   0.13861,
-   38.87897
+   -7.19324,
+   42.27667,
+   -6.8475,
+   42.47972
   ],
   "sources": [
    {
-    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
-    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
-    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
-    "accessed": "2026-12-11",
-    "tier": "scholarly",
-    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+    "url": "https://agacal.xunta.gal/sites/default/files/calidade-alimentaria/vinos/Documento_unico_DOP_Valdeorras_octubre_2024_ES.pdf",
+    "title": "Documento único, DOP Valdeorras (October 2024): demarcated area",
+    "publisher": "Agacal, Xunta de Galicia",
+    "accessed": "2026-12-23",
+    "tier": "official"
    },
    {
     "url": "https://query.wikidata.org/",
-    "title": "Wikidata: coordinates of Spanish municipalities",
+    "title": "Wikidata: coordinates of the eight municipalities",
     "publisher": "Wikidata (CC0)",
-    "accessed": "2026-12-13",
+    "accessed": "2026-12-23",
     "tier": "secondary",
-    "note": "Saved as pipeline/raw/es_wikidata/es_muni.json, es_muni_regional.json and es_ine.json"
+    "note": "Items Q1607428, Q1607619, Q1618272, Q1617349, Q1607709, Q1631787, Q670366, Q516631"
    }
   ],
-  "boundary_note": "Centre of the main cluster of the 94 municipalities placed from the product specification's list (10 names could not be placed). This is a marker, not the boundary."
+  "boundary_note": "Centre of the 8 municipalities in the province of Ourense that the single document names. This is a marker, not the boundary."
  },
  "gaps": {
   "items": [

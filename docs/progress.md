@@ -8,6 +8,13 @@ longer works). Extra terrain tiles are served from the second site https://hadou
 sessions and are kept as they were written, so where they disagree, the newer section wins.
 
 
+## Two older faults (23 Dec, ta-v10-102)
+
+- Valdeorras stood in Alicante. The Candiago table (`PDO_EU_id.csv`) has Alicante's municipality list in the Valdeorras row; no other Spanish area shared its list this way. `pipeline/src/fix_valdeorras_location.py` now places it at the centre of the eight municipalities named in the October 2024 single document. `add_es_us_au.py` uses the same position in a rebuild.
+- Its satellite view was remade there with `pipeline/src/bake_sat_light.py` (numpy and Pillow only; same recipe as `bake_sat.py`). This one view is served by the main site. The third site still holds the old picture, which nothing points to; the next `deploy_tiles.sh` run drops it.
+- The “3D study” label is centred on phones (`look.css`: the Expert rule changed the button to flex without centring).
+- The content gate checks both.
+
 ## Tier 2-5: Portugal, Spain, Austria, Germany, Burgundy (22 Dec, ta-v10-101)
 
 - Nine regions, no grapes, done in two chunks with a gate run and commit each: Bairrada, Lisboa, Alicante, Calatayud; Kremstal, Südsteiermark, Mittelrhein, Hessische Bergstraße, Aloxe-Corton.
@@ -15,7 +22,7 @@ sessions and are kept as they were written, so where they disagree, the newer se
 - It also repairs main grapes: the German documents number their grapes (“03 Blauer Spätburgunder”), so four names per region had not been matched. The old EU text for Südsteiermark names only Grüner Veltliner; the page shows the five leading grapes of the regional wine body and says why. Riesling was missing for Kremstal.
 - Gaps shown as such: the sound of Bairrada, Alicante and Kremstal; decanting for Lisboa; keeping years for the reds of Lisboa and for the Hessische Bergstraße; a founding year for Mittelrhein. The text of the current Kremstal decree could not be read, so its rules come from the EU document and wein.plus.
 - Some serving advice comes from single producers and is named as such. The rest is a labelled general guide.
-- Older faults seen, not fixed: `es-valdeorras` has Alicante’s map point; on a narrow phone in Expert the “3D study” label sits off centre in the map toolbar.
+- Older faults seen (both fixed in ta-v10-102): `es-valdeorras` has Alicante’s map point; on a narrow phone in Expert the “3D study” label sits off centre in the map toolbar.
 - Tier 2 is complete. Next, by date: Toro on or after 30 Dec 2026; Conneaut and Mendocino on or after 6 Jan 2027.
 
 ## Tier 2-4: Switzerland to Luxembourg (22 Dec, ta-v10-100)

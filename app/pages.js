@@ -103,6 +103,8 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['23 December 2026', '10.102', ['Valdeorras now stands in its right place on the map, in Galicia, with a new satellite picture. It was shown in Alicante by mistake.',
+    'On phones, the “3D study” label sits in the middle of its button.']],
   ['22 December 2026', '10.101', ['Complete pages for nine more regions: Bairrada and Lisboa in Portugal, Alicante and Calatayud in Spain, Kremstal and Südsteiermark in Austria, Mittelrhein and Hessische Bergstraße in Germany, and Aloxe-Corton in Burgundy.',
     'More search names, such as Fondillón, Estremadura, South Styria, Middle Rhine and Heppenheim.']],
   ['22 December 2026', '10.100', ['Complete pages for eight more regions: Valais and Lavaux in Switzerland, Goriška Brda in Slovenia, Commandaria in Cyprus, Moravia in Czechia, the Small Carpathians in Slovakia, the Thracian Lowlands in Bulgaria and the Luxembourg Moselle.',

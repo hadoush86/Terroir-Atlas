@@ -46,3 +46,5 @@ pipeline/raw/geonames/*.txt
 !pipeline/raw/geonames/readme.txt
 # flat satellite views (bake_sat.py) are served by the second Pages site, like the other second-site tiles
 data/web/tiles/s-*/
+# except this one, remade at the right place and served by the main site (fix_valdeorras_location.py, bake_sat_light.py)
+!data/web/tiles/s-es-valdeorras/

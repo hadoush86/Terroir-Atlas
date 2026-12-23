@@ -1108,6 +1108,15 @@ for (const gid of [...b12Grapes, ...b13Grapes, ...b14Grapes, ...b15Grapes, ...b1
   }
 }
 
+// ta-v10-102: Valdeorras stood in Alicante (the source table had Alicante's towns); its record, map label and view are in Galicia
+{
+  const J = f => JSON.parse(fs.readFileSync(path.join(ROOT, f), 'utf8')), inside = p => p[0] > -7.3 && p[0] < -6.7 && p[1] > 42.2 && p[1] < 42.6;
+  const id = 'es-valdeorras', b = J(`data/web/tiles/s-${id}/meta.json`).bounds;
+  if (!inside(J(`data/regions/${id}.json`).location.centroid) || !inside(J('data/web/regions.json').find(r => r.id === id).xy) ||
+      !inside(J('data/web/borders/labels.json').features.find(f => f.properties.id === id).geometry.coordinates) || !inside([(b[0] + b[2]) / 2, (b[1] + b[3]) / 2])) hits.push('v102: Valdeorras is not placed in Galicia');
+  if (!/#toolbar\.map\.mini #btn-study \{[^}]*justify-content: center/.test(fs.readFileSync(path.join(ROOT, 'app/look.css'), 'utf8'))) hits.push('v102: the "3D study" label is not centred on phones');
+}
+
 if (hits.length) {
   console.error(`Content gate: ${hits.length} item(s) must not be published:\n` + hits.slice(0, 60).join('\n'));
   process.exit(1);

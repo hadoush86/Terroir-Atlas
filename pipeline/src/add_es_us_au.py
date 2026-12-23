@@ -451,6 +451,9 @@ def es_records():
             cats = [c.strip() for c in (row["Category_of_wine_product"] or "").split("/") if c.strip()]
             rec["styles"] = {"eu_categories": cats, "rules": rules, "sources": [CAND]}
         loc = es_location(row, munis, wd.get(r["appUniqueId"]))
+        if row and row["PDOid"] == "PDO-ES-A1132":  # the table lists Alicante's towns for Valdeorras
+            import fix_valdeorras_location
+            loc = fix_valdeorras_location.location()
         if loc:
             rec["location"] = loc
         merged[key] = rec
