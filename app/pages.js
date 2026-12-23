@@ -103,6 +103,7 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['23 December 2026', '10.148', ['549 areas now have a small satellite photo of their own place. Before, the photo showed a neighbouring area or mostly sea.']],
   ['23 December 2026', '10.147', ['About 160 wine areas gained a place on the map or had a wrong one corrected; 19 more still have none, because no source says where they are.', '27 Italian pages now name the grapes their own wine rules put first, or say plainly that the rules name no single lead grape.']],
   ['23 December 2026', '10.146', ['A tidy-up: notes about missing information now agree with the general guide shown beside them, about 350 pages lost cut-off labels, stray capitals and odd spacing, and 18 pages name their main grapes more clearly.', 'Madeira, Santorini and Pomerol have photos of the place itself. Prosecco has its pronunciation, serving and food guidance from its wine body.']],
   ['23 December 2026', '10.145', ['Italy, France and Germany: the last plain colour names of wines, such as Rosso frizzante, now carry their English on 9 pages.']],
