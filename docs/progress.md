@@ -60,6 +60,7 @@ sessions and are kept as they were written, so where they disagree, the newer se
 - C6i (ta-v10-142): clean English, chunk 1/1. Left: 0 in this country, 4 in all.
 - C6j (ta-v10-143): clean English, chunk 1/1. Left: 0 in this country, 0 in all.
 - Colour labels (ta-v10-144): English on the plain colour labels of 46 pages, AT 6, SI 11, BG 29.
+- Colour labels (ta-v10-145): English on the plain colour labels of the last 9 pages, IT 5, FR 2, DE 2; second count over all 8,164 wine labels finds no more.
 
 ## Rule changes of late 2026 (23 Dec, prepared as ta-v10-109)
 

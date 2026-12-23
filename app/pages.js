@@ -103,6 +103,7 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['23 December 2026', '10.145', ['Italy, France and Germany: the last plain colour names of wines, such as Rosso frizzante, now carry their English on 9 pages.']],
   ['23 December 2026', '10.144', ['Austria, Slovenia and Bulgaria: plain colour names of wines, such as Rotwein, now carry their English on 46 pages.']],
   ['23 December 2026', '10.143', ['Denmark: its 4 wine areas are now in clear English in Expert, which finishes the clean-up. Plain colour names such as Rotwein also carry English in Germany, Spain, Portugal, Greece and Hungary, and the Romanian grape Băbească is spelled correctly']],
   ['23 December 2026', '10.142', ['Slovakia: the official wine rules and land descriptions of its 7 areas, Tokaj among them, are now in clear English in Expert, with the original Slovak text below']],

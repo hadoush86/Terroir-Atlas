@@ -37,6 +37,13 @@ EN = {
            'peneče vino (penina)': 'Sparkling wine'},
     'bg': {'бели вина': 'White wines', 'червени вина': 'Red wines', 'розе': 'Rosé wine'},
 }
+EN['it'] = {'rosso': 'Red wine', 'rosato': 'Rosé wine', 'bianco / bianco vergine': 'White / White Vergine',
+            'bianco frizzante': 'White semi-sparkling wine', 'rosso frizzante': 'Red semi-sparkling wine',
+            'rosato frizzante': 'Rosé semi-sparkling wine'}
+EN['fr'] = {'vin rouge': 'Red wine', 'vin rosé': 'Rosé wine', 'vin blanc': 'White wine',
+            'vin tranquille rouge': 'Still red wine', 'vin tranquille rosé': 'Still rosé wine',
+            'vin tranquille blanc': 'Still white wine'}
+EN['de'].update({'rosé': 'Rosé wine', 'weissherbst': 'Rosé, a traditional name'})
 for hu, en in {'fehér': 'White', 'vörös': 'Red', 'rozé': 'Rosé', 'rosé': 'Rosé'}.items():
     for a in (hu, f'{hu}bor', f'{hu} bor', f'bor - {hu}'):
         EN['hu'][a] = f'{en} wine'
