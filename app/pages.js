@@ -103,6 +103,7 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['23 December 2026', '10.117', ['Clear English for the official wine and land rules of the last 44 French pages, among them most Alsace Grand Cru sites. Every French page now has its official text in clear English.']],
   ['23 December 2026', '10.116', ['Clear English for the official wine and land rules of 90 more French pages, most of them IGP areas. The IGP areas, among them Pays d’Oc, Val de Loire, Méditerranée, Côtes de Gascogne and Île de Beauté, now show their official colours and kinds of wine, with serving advice.']],
   ['23 December 2026', '10.115', ['Clear English for the official wine and land rules of 90 more French pages, among them Pauillac, Saint-Estèphe, Saint-Julien, Sauternes, Pommard, Volnay, Vosne-Romanée, Romanée-Conti, Pouilly-Fuissé, Touraine and Vin de Savoie. Quincy and Saint-Mont now have a Colour line and serving advice. Outside Provence, the rosé line from the Provence wine board now says that it is a general guide, not a local rule.']],
   ['23 December 2026', '10.114', ['Clear English for the official wine and land rules of 90 more French pages, among them Margaux, Médoc, Meursault, Montrachet, La Tâche, Mercurey, Beaujolais, Gaillac and Jurançon. The Colour line names every still colour the official text allows, as on Bandol and Limoux, and Serving now has a line for rosé, with the Provence wine board as its source.']],
