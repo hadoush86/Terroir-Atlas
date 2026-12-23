@@ -18,7 +18,7 @@ const LANG_EN = { ca: 'Catalan', gl: 'Galician', eu: 'Basque', de: 'German', it:
 function officialText(t) {
   const paras = t.text.split(/\n\n+/).map(x => `<p>${esc(x)}</p>`).join('');
   const lang = LANG_EN[t.lang] || t.lang;
-  return `${paras}${t.machine_translated ? `<p class="note">${(t.translated_by === 'editorial' || t.translated_by === 'assistant') ? `Translated from the official ${esc(lang)} text for this atlas` : `Machine translation (offline) of the official ${esc(lang)} text; wording may be awkward`}. The original is authoritative.</p>
+  return `${paras}${t.machine_translated ? `<p class="note">${(t.translated_by === 'editorial' || t.translated_by === 'assistant') ? `${t.summary ? 'Summed up in English' : 'Translated'} from the official ${esc(lang)} text for this atlas${t.cut_short ? ', from the part of it that our copy holds' : ''}` : `Machine translation (offline) of the official ${esc(lang)} text; wording may be awkward`}. The original is authoritative.</p>
     <details class="orig"><summary>Original ${esc(lang)} text</summary>${t.original.split(/\n\n+/).map(x => `<p lang="${esc(t.lang)}">${esc(x)}</p>`).join('')}</details>`
     : t.lang && t.lang !== 'en' ? `<p class="note">The official ${esc(lang)} text, as published. No English translation is available.</p>` : ''}${srcList(t.sources)}`;
 }
@@ -427,7 +427,9 @@ function grapeRoles(g, H = 'h3') {
     .map(([k, lab]) => `${lab} ${names(x[k])}`).join('; ')}</li>`).join('')}</ul>
     ${g.roles_not_in_version?.length ? `<p class="note">Also permitted (role not read from this cahier): ${g.roles_not_in_version.map(id => `<a class="link" href="#/g/${esc(id)}">${esc(g.spec_names?.[id] || id.replace(/-\d+$/, '').replace(/-/g, ' '))}</a>`).join(', ')}.</p>` : ''}
     <p class="note">As the cahier des charges${g.roles_version ? ` homologated on ${esc(g.roles_version)}` : ''} lists them; later amendments may differ. Accessory varieties may only make up a minor share of the vineyard or blend.</p>
-    ${g.proportion_rules && g.proportion_rules.lang !== 'it' ? `<p class="note">Proportion rules, in the cahier's French: ${esc(g.proportion_rules.text)}</p>` : ''}`;
+    ${g.proportion_rules?.original ? `${g.proportion_rules.text.split(/\n\n+/).map(x => `<p>${esc(x)}</p>`).join('')}<p class="note">Vineyard shares, summed up in English from the cahier des charges. The original is authoritative.</p>
+    <details class="orig"><summary>Original French text of the shares</summary><p lang="fr">${esc(g.proportion_rules.original)}</p></details>`
+    : g.proportion_rules && g.proportion_rules.lang !== 'it' ? `<p class="note">Proportion rules, in the cahier's French: ${esc(g.proportion_rules.text)}</p>` : ''}`;
 }
 function yieldRows(ru) {
   return `<dt>Yield</dt><dd>${ru.yields.map(y => `${esc(wineLabel(y.wine_en, y.wine))}: ${y.base_hl_ha} hl/ha${y.ceiling_hl_ha !== y.base_hl_ha ? `, ceiling ${y.ceiling_hl_ha}` : ' (no higher ceiling)'}`).join('; ')}
@@ -1128,7 +1130,7 @@ function legendBase(layers, meta, id) {
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v10-109';
+export const APP_VERSION = 'ta-v10-110';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]

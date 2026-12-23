@@ -103,6 +103,9 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['23 December 2026', '10.110', ['The first 18 French pages have their official wine and land texts in clear English instead of machine English: Cassis, Les Baux de Provence, Saumur, Bandol, Champagne, Beaune, Gevrey-Chambertin, Chambolle-Musigny, Chassagne-Montrachet, Bordeaux Supérieur, Chablis Grand Cru, Corton-Charlemagne, Chambertin, Côte Rôtie, Tavel, Entre-deux-Mers, Corse and Clos de Vougeot. The French original stays under each text. More pages follow in groups.',
+    'On these pages the vineyard shares of each grape are in English too. Before, they were French text taken from a table.',
+    'Where our copy of an official text stops early, the note under it now says so.']],
   ['23 December 2026', '10.109', ['Expert pages now show recent rule changes under the legal rules, each marked “In force” or “Pending, not law yet”, with its source and the day it was checked.',
     'In force: Vermentino (Rolle) in Côtes du Rhône and Côtes du Rhône Villages, white wine in eleven more named villages, Seyssuel and Vienne in Côtes du Rhône, and the trial grapes Orellis and Serelis in Champagne. The term Gran Selezione is reserved from 24 December 2026.',
     'The named villages of Côtes du Rhône Villages now show their wine colours to Beginners too: ten make red, white and rosé, ten make red and white.',

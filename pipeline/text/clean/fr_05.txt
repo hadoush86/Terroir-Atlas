@@ -1,0 +1,163 @@
+def MAL4: Bottled wines hold at most 0.4 g/L of malic acid.
+def BCLIM: The climate is cool and oceanic, with continental and southern air coming along the Rhône and Saône. Rain is moderate and steady, about 750 mm a year, with no real summer drought. The yearly average is 10.5°C. The Morvan hills and the plateaus shelter the Côte, so it is warmer and drier than most of the region.
+def WSUG: Sugar (glucose and fructose) is at most 3 g/L, or 4 g/L where total acidity is at least 4.13 g/L, as tartaric acid.
+def BCOVER: The bedrock is hidden under rubble mixed with clay and silt from the slopes above.
+def CHECKALL: The shares are checked for each colour over all the plots of the estate that make this wine.
+## fr-beaune
+w: Beaune covers dry still white and red wines. Natural alcohol is at least 11% for whites and 10.5% for reds, and total alcohol at most 13.5% if the must is enriched. Bottled reds hold at most 0.4 g/L of malic acid.
+w: Sugar (glucose and fructose) is at most 2 g/L in reds and 3 g/L in whites, or 4 g/L in whites with at least 4.13 g/L of total acidity, as tartaric acid. {LIM3}
+w: Reds often have some power, on a balanced frame of tannin, with animal and red-fruit aromas.
+l: Beaune lies on the Côte de Beaune, a straight ridge between the limestone plateaus of the Hautes Côtes, at 400 to 500 m, and the plain of Bresse, at about 200 m. The area is the single commune of Beaune.
+l: The slope faces mostly east and south-east. A deep dry valley cuts it in two and smaller ones notch it, so some plots face south, south-west or north-east.
+l: The front of the Côte is Jurassic limestone. It starts with thin slabs dotted with old quarries, then harder layers, and ends in a ledge of hard limestone, often wooded, that marks the skyline. The foot of the slope is gravel and clay, always limey. {BCOVER} Soils are young, usually limey, thin and well drained.
+l: {BCLIM}
+g: White wines: Pinot Gris makes up at most 10% of the vineyard.
+g: Red wines: accessory grapes may be planted only among the main vines, up to 15% of each plot.
+## fr-bergerac
+w: Bergerac covers still red, white and rosé wines. Reds and whites are dry, and rosés are dry or medium-dry. Natural alcohol is at least 10.5% for whites and rosés and 11% for reds. If the must is enriched, total alcohol is at most 13.5% for reds and 13% for rosés and whites.
+w: Sugar is at most 3 g/L in reds and whites and 10 g/L in rosés. Bottled reds hold at most 0.4 g/L of malic acid. Limits for volatile acidity and total sulphur dioxide are those of EU law.
+w: Whites usually have both floral and fruity aromas with some acidity, and Sauvignon Blanc can sometimes be sensed. They can be drunk young.
+l: The area lies on hills on both sides of the Dordogne, in the south-west of Périgord: 90 communes in all. The valley is narrow above Bergerac and widens below it to 7 or 8 km.
+l: On the right bank it keeps to the first hills above the valley, up to the forest of the Landais. The rock changes from east to west: Cretaceous marine limestone above Bergerac, Périgord sand and gravelly clay down to Le Fleix, then clay and limestone left by a Tertiary sea. Hard limestone stands out as ledges topped with oak woods.
+l: On the left bank it runs to the valley of the Dropt. The rock is Tertiary: lake limestone, as at Castillon, Monbazillac and Issigeac, between softer layers.
+l: Typical soils are brown soils on limestone, washed silty soils called boulbènes, and clay and gravel on the river terraces. They are poor, which keeps yields in check, and supply water well. The climate is a softer oceanic one, drier and a little colder than on the coast.
+g: {CHECKALL}
+g: Red and rosé wines: the main grapes make up at least 75% of the estate's vineyard.
+g: White wines: the main grapes make up at least 75%. Ugni Blanc may not exceed the share of Sauvignon Blanc and Sauvignon Gris together. The accessory grapes make up at most 20%.
+## fr-bienvenues-batard-montrachet
+w: Bienvenues-Bâtard-Montrachet covers dry still white wines. Natural alcohol is at least 11.5%, and total alcohol at most 14.5% if the must is enriched. {WSUG} {LIM3}
+w: The wines are a fine golden yellow. They join great finesse with balanced roundness. The aromas are rich and complex and recall hazelnut and honey, with floral notes. They last very long on the palate, and keep and improve for many years.
+l: The grand cru lies on the Côte de Beaune, a straight ridge between the plateaus of the Hautes Côtes and the plain of Bresse. It is in the single commune of Puligny-Montrachet, south-west of Beaune.
+l: The plots are on the lower slope, at about 250 m, facing east to south-east. The bedrock, Middle Jurassic limestone in thin slabs, cannot be seen. It lies under an uneven cover of clay with few limestone pebbles.
+l: {BCLIM}
+## fr-blagny
+w: Blagny covers dry still red wines. Natural alcohol is at least 10.5%, and total alcohol at most 13.5% if the must is enriched. {MAL4} Sugar (glucose and fructose) is at most 2 g/L. {LIM3}
+w: The colour is deep, leaning to garnet. The tannins are often firm but velvety, carried by some liveliness. The fruit is fine, often small black berries with spice, and moves with age towards forest floor or game. A few years in the cellar soften their youthful edge.
+l: Blagny is a hamlet shared between the communes of Meursault and Puligny-Montrachet, on the Côte de Beaune south of Beaune. It sits in the heart of the main slope, on a small limestone shelf dotted with old quarries.
+l: The plots fill a gentle amphitheatre crowned with woods, at 300 to 380 m, and face the rising sun. The rock is mostly Upper Jurassic marl, with Middle Jurassic limestone, the “Dalle nacrée”, lower down. {BCOVER} That cover is thin and very stony at the top, and from a few decimetres to 1 m deep on the shelf.
+l: On marl the soils can be heavy, and the slope drains them. On the Dalle nacrée they are very stony, but roots get in easily, and the weathered limestone holds moisture in dry spells and drains well in wet ones.
+l: The climate is cool and oceanic, with continental and southern air coming along the Rhône and Saône.
+g: {BLOT}
+## fr-blaye
+w: Blaye covers dry still red wines. Natural alcohol is at least 12%, and total alcohol at most 14% if the must is enriched. Every lot sold holds at most 0.3 g/L of malic acid. Sugar is at most 3 g/L.
+w: Before bottling, volatile acidity is at most 13.27 milliequivalents per litre and total sulphur dioxide at most 140 mg/L. The limit for total acidity is that of EU law.
+w: The wines come mainly from Merlot, which suits the clay and limestone hills and ripens fully there. They are powerful and round, with a deep red colour. Intense red fruit often turns to spice with age.
+l: The area is in the north of the Gironde, on the right bank of the estuary: 41 communes in the cantons of Blaye, Saint-Ciers-sur-Gironde and Saint-Savin, more than 20,000 hectares. The estuary, sea air and long sunshine, 240 days a year, make a mild climate that suits vines. Some autumns are wet and others hot and sunny, so vintages differ clearly.
+l: The land has three parts: limestone hills by the estuary, cut by short, steep streams; a more clayey plateau inland; and sandier country to the north and east.
+l: Soils follow the same pattern. On limestone they are brown, thin and low in clay. On the plateau they hold more clay, with sand on the slopes. In the north and east most are grey to black acid sands, often over a hard iron-rich layer called “alios”.
+l: Vines dominate the hills above the estuary, around Blaye and its citadel. Further east they grow in clearings among cattle farms, heath and maritime pine.
+g: The main grapes make up at least 50% of the vineyard. Carmenère and Petit Verdot together make up at most 15%, and Carmenère at most 10%.
+g: The shares are checked over all the plots of the estate that make this wine.
+## fr-bonnes-mares
+w: Bonnes-Mares covers dry still red wines. Natural alcohol is at least 11.5%, and total alcohol at most 14.5% if the must is enriched. {MAL4} Sugar (glucose and fructose) is at most 2 g/L. {LIM3}
+w: The colour is usually dense and bright. The nose is very complex, often with cherry, blackberry and violet. The wines are powerful and rich. Their texture softens over the years and turns very smooth, and fine tannins let them age for a very long time.
+l: The grand cru lies on the Côte de Nuits, a straight ridge about 25 km long that runs from north to south. It is in the communes of Morey-Saint-Denis and Chambolle-Musigny, between Dijon and Nuits-Saint-Georges.
+l: The plots sit on a slight shelf at the foot of the ridge. The lower part is hard limestone, once cut for building stone. Above it comes a band of marl that shows as a slight hollow, and the plots stop at the top of that marl. All of it is Middle Jurassic.
+l: Rubble mixed with red clay and silt covers the rock, from a few decimetres to 1 m deep. Soils are young, usually limey and thin. They drain well despite plenty of clay, helped by the slope. The marl probably brings water at times, which makes up for the small reserves in the soil.
+l: {BCLIM}
+g: {BLOT}
+## fr-bonnezeaux
+w: Bonnezeaux covers still white wines from grapes that concentrate naturally on the vine. They are powerful and very sweet, with complex fruit: dried and exotic fruit and white flowers. The colour is lightly golden with green glints.
+w: Natural alcohol is at least 15% and actual alcohol at least 11%, with total alcohol at most 19%. Sugar is at least 51 g/L. Volatile acidity is at most 25 milliequivalents per litre.
+l: The vineyard is 3 steep slopes above the Layon, facing south-west, on shallow, stony soils. Chenin Blanc has its ideal home here.
+l: Mist, sun and wind take turns, and thin soils give the vines very little water, so the grapes concentrate. Growers learned long ago to make the most of this by picking late, in several passes. The wine is powerful and aromatic, and its balance of alcohol, sugar and acidity promises a long life.
+## fr-bordeaux-superieur
+w: Bordeaux Supérieur covers still white and red wines. Natural alcohol is at least 11% for reds and 12% for whites. If the must is enriched, total alcohol is at most 13.5% for reds and 15% for whites. Whites hold more than 17 g/L of sugar and reds at most 3 g/L. Malic acid is below 0.3 g/L in reds.
+w: Before bottling, volatile acidity is at most 13.26 milliequivalents per litre for both colours, and total sulphur dioxide at most 260 mg/L for whites and 140 mg/L for reds. After bottling, volatile acidity is at most 18 for whites and 20 for reds, and sulphur dioxide at most 300 mg/L for whites and 150 mg/L for reds. The limit for total acidity is that of EU law.
+l: The area covers 501 of the 542 communes of the Gironde. It leaves out the south-west of the department, which is forest and not wine country. It is the largest wine area with a protected name in France.
+l: The Atlantic, the estuary and the valleys of the Garonne and the Dordogne steady the temperature. That help against spring frost fades further from the water and nearer the forests, so few vines grow in the far north and south. Rain is 700 to 800 mm a year, well spread. Some autumns are wet and others hot and sunny, so vintages differ clearly.
+l: Two rivers drain the vineyard, the Dordogne in the north and the Garonne in the south, and meet to form the estuary. That gives three blocks: the right bank of the Dordogne and the estuary, the land between the rivers, and the left bank of the Garonne and the estuary.
+l: The rocks are fairly uniform: Tertiary marl, soft sandstone and limestone, and gravel and sand laid down by the rivers, often under a layer of silt. The soils that come from them are varied but form large blocks.
+g: White wines: the accessory grapes make up at most 30% of the estate's vineyard.
+## fr-bourgogne
+g: White wines: Pinot Gris makes up at most 30% of the vineyard.
+g: Red wines: César makes up at most 10% and Gamay at most 30%. Other accessory grapes may be planted only among the main vines, up to 15% of each plot.
+g: Rosé wines: César makes up at most 10%. Other accessory grapes may be planted only among the main vines, up to 15% of each plot.
+## fr-bourgogne-aligote
+w: Bourgogne Aligoté covers dry still white wines. Natural alcohol is at least 10%, and total alcohol at most 12.5% if the must is enriched. Sugar (glucose and fructose) is at most 3 g/L, or 4 g/L where total acidity is at least 55.10 milliequivalents per litre. {LIM3}
+w: The colour has clear green glints and the aromas are led by tart notes. Short ageing brings this out, and most are wines to drink young. Wines from hillside plots with low yields have real character and keep well.
+l: The area is a string of vineyards about 250 km long from north to south, in more than 300 communes of the Yonne, Côte d'Or, Saône-et-Loire and Rhône.
+l: In the north, the Yonne and the Châtillonnais grow vines on ridges of the Paris Basin, at 150 to 300 m, on the best-exposed sides of the valleys of the Yonne, the Seine and their tributaries. The rock is mostly Upper Jurassic marl with some limestone.
+l: From Dijon almost to Lyon the vines follow a nearly unbroken line of straight ridges, at 250 to 400 m. This is the western edge of the Bresse trench, which sank when the Alps rose. The rock is mostly Jurassic limestone and marl. Here and there, mainly in Saône-et-Loire, granite comes to the surface and gives acid soils.
+l: Each vineyard has its own landscape: wide valleys cut into the plateaus in the Paris Basin, a thin strip between plain and plateau on the Côte, and parallel ridges in the Mâconnais. The climate is oceanic and rather cool, with moderate, steady rain and no real summer drought.
+## fr-bourgogne-mousseux
+w: Bourgogne Mousseux covers red quality sparkling wines. If the must is enriched, total alcohol is at most 13.5% before the final dosage. Limits for total acidity, volatile acidity, total sulphur dioxide and gas pressure at 20°C are those of EU law.
+w: The wine is mainly fruity, depending on the leading grape: small red and black fruit, cherry or strawberry. It has powerful aromas, and the bubbles heighten its freshness.
+l: The area is a string of vineyards about 250 km long from north to south, in more than 300 communes of the Yonne, Côte-d'Or, Saône-et-Loire and Rhône.
+l: In the north, the Yonne and the Châtillonnais grow vines on ridges of the Paris Basin, at 150 to 300 m, mostly on Upper Jurassic marl with some limestone. From Dijon almost to Lyon the vines follow a nearly unbroken line of straight ridges, mostly Jurassic limestone and marl. Here and there, mainly in Saône-et-Loire, granite gives acid soils.
+l: The climate is oceanic and rather cool, with moderate, steady rain and no real summer drought. The yearly average is 11°C.
+g: The shares are checked over all the plots of the estate that make this wine. The accessory grapes, alone or together, make up at most 10% of the vineyard.
+g: Chardonnay, Pinot Blanc and Pinot Gris may also be planted among the other vines, up to 15% of each plot.
+## fr-bourgogne-passe-tout-grains
+g: {CHECKALL}
+g: Pinot Noir makes up more than 30% of the vineyard and Gamay more than 15%. Other accessory grapes may be planted only among the main vines, up to 15% of each plot.
+## fr-boutenac
+w: Corbières-Boutenac covers dry still red wines. Natural alcohol is at least 12%. Sugar (glucose and fructose) is at most 3 g/L, or 4 g/L where natural alcohol is above 14%. Wines ready for sale hold at most 0.4 g/L of malic acid. {EU}
+w: Carignan, Grenache and Mourvèdre together make up at least 70% of the blend. The wine is made to keep. It must age until 31 December of the year after the harvest, with at least 2 months in bottle, to refine its tannins. The colour is usually deep, with violet glints in youth. The aromas are spice and ripe fruit.
+l: The area is 10 communes around Boutenac, in the centre of the Aude between Carcassonne and Narbonne. It surrounds the Pinada de Boutenac, which rises to 273 m. The rivers Orbieu, Aussou and Nielle bound it to the north, east and west, and limestone plateaus to the south.
+l: The land faces south and south-west. Low hills and long ridges have pine woods on top, and vines cover most of the slopes up to about 180 m. The rise of the nearby Pyrenees brought rocks of many ages together.
+l: Most plots lie on Miocene soft sandstone. These soils are poor and well drained, full of rounded pebbles and flinty stones. Roots go deep, which limits drought stress. A few plots are on limestone and sandstone.
+l: The climate is Mediterranean, with hot, dry, windy summers and fairly mild winters. Rain rarely passes 500 mm a year, mostly in spring and autumn. The Cers, a dry and sometimes violent west wind, protects the vines from fungal disease. The Fontfroide hills hold back the damp wind from the sea. Vines share the land with garrigue, pine woods and a few olive trees.
+l: Vines have grown in the Corbières since the 1st century, under Augustus, when retired Roman soldiers were given land around Narbonne and planted vines and olives.
+g: The vineyard has at least 2 grapes. Carignan, Grenache and Mourvèdre together make up at least 70%, and Carignan 30% to 50%.
+## fr-bouzeron
+w: Bouzeron covers dry still white wines. Natural alcohol is at least 10%, and total alcohol at most 12.50% if the must is enriched. {WSUG} {LIM3}
+w: The colour is pale gold, sometimes a little green, up to light straw. The nose often recalls acacia, white flowers and hazelnut, with flint and lemon, and at times a touch of honey or warm croissant. The palate is round, lasting and lively. The wine keeps for several years and gains finesse and complexity.
+l: The area lies at the northern end of the Côte Chalonnaise, a limestone ridge that runs from north to south, about ten kilometres north-west of Chalon-sur-Saône. It is in the communes of Bouzeron and Chassey-le-Camp.
+l: It is a small dry valley that opens to the north-east, so its sides face east and west, at 250 to 350 m. The rock is mostly Upper Jurassic marl, with some Middle Jurassic limestone at the foot, partly under rubble from the hard limestone crests. Soils are usually very limey, shallow and very stony. Vines never reach the crests, where there is hardly any soil.
+l: The climate is oceanic with southern and continental touches. Mild air comes up the Saône valley. Summers are very sunny, and rain is less than 800 mm a year, evenly spread, with no summer drought. The opening to the north-east makes this corner cooler than its neighbours.
+l: The story of the wine is tied to the Côte Chalonnaise and to the nearby town of Chagny. The whites of Bouzeron seem to have had a good name since the 18th century, and Courtépée mentions them in his description of Burgundy in 1775.
+## fr-brouilly
+w: Brouilly covers dry still red wines. Natural alcohol is at least 10.5%, and total alcohol at most 13% if the must is enriched. {MAL4} Sugar (glucose and fructose) is at most 3 g/L, and volatile acidity at most 14.17 milliequivalents per litre. Limits for total acidity and sulphur dioxide are those of EU law.
+w: The colour is usually ruby, more purple from granite and darker from the east of the vineyard. The nose is fruity, led by red fruit. The palate joins suppleness, flesh and finesse. It is known as the most tender of the Beaujolais crus.
+l: The area rings Mont Brouilly, a small mountain apart from the eastern edge of the Beaujolais hills. It takes in 6 communes of the Rhône, 40 km north of Lyon, between Villefranche and Mâcon.
+l: The rock is mostly old and acid. To the west of the mount, granite gives thin, sandy soils. To the south, porphyry gives soils with more clay and stones. To the east and north, younger deposits cover the rock, with debris from the mountain in clay and silica. At the eastern edge there is some clay and limestone.
+l: The climate is a softened oceanic one with clear continental and above all southern touches: summer storms, freezing fog in winter, hot summers, and most rain in autumn and spring. The Beaujolais hills shelter it from west winds, and it faces mostly east. On slopes at 250 to 400 m, the vines usually escape spring frost and the morning fog of the Saône plain, at 175 m, get full sun and shed extra rain quickly.
+l: The name seems to come from Brulius, a Roman officer said to have settled on the mount in the 4th century. No village is called Brouilly. The hill, 485 m high, carries the name. Small vineyards stood on its lower southern slopes in the 4th and 5th centuries. In 1179 the lords of Beaujeu gave the new abbey of Belleville vines in the “clos de Brouilly”.
+g: {BLOT}
+## fr-brulhois
+w: Brulhois covers dry still red and rosé wines. Natural alcohol is at least 10.5% for rosés and 11% for reds. If the must is enriched, total alcohol is at most 13% for reds and 12.5% for rosés. Bottled reds hold at most 0.4 g/L of malic acid.
+w: Sugar is at most 4 g/L in rosés and in unenriched reds above 14% total alcohol, and 3 g/L in other reds. Volatile acidity is at most 15.30 milliequivalents per litre in reds and 12.24 in rosés. The limit for total sulphur dioxide is that of EU law.
+w: Tannat, from the foothills of the Pyrenees, brings blackcurrant and above all tannin. Fer and Malbec, from Marcillac and Cahors, add touches of spice.
+l: The area lies between Gascony and Quercy, on both sides of the Garonne from Agen to Valence d'Agen.
+l: On the right bank are the limestone plateaus of lower Quercy, between the Séoune and the Barguelonne. Streams have cut steep ridges that once carried vines and are now left wild or built on. On the left bank the hills are softer, with wide slopes that face many ways. High gravel terraces above the Garonne suit vines very well.
+l: There are three main soils. Clay and limestone on the plateaus could grow vines but mostly grow cereals. Brown soils on soft sandstone are fertile and need heavy washing before they suit vines. Deep, loose river soils, with reddened clay below, balance their water supply with low fertility.
+l: Halfway between Bordeaux and Toulouse, the climate is both oceanic and Mediterranean. Rain peaks in May and is lower in summer. Winters are fairly mild and great heat is rare. In autumn the Autan wind pushes back Atlantic weather, dries the air and lets the grapes ripen without rot.
+g: Tannat makes up 15% to 40% of the vineyard, the main grapes at least 70%, the complementary grapes at least 10% and the accessory grapes less than 10%. {CHECKALL}
+g: Growers with less than 1.5 hectares who do not make wine from their grapes are exempt if their main grapes make up at least 50%. A single main grape is then enough.
+## fr-bugey
+w: Bugey covers still white, red and rosé wines, sparkling and lightly sparkling whites and rosés, and aromatic sparkling rosés.
+w: Natural alcohol is at least 9.5% for whites, rosés and reds from Gamay or Pinot Noir, 9% for reds from Mondeuse, and 8.5% for aromatic sparkling wines.
+w: If the must is enriched, total alcohol is at most 12.5% for whites and rosés and for reds from Gamay or Pinot Noir, and 12% for reds from Mondeuse. For the base wines of sparkling wines it is 12% for whites from Chardonnay, Pinot Gris or Pinot Noir and for rosés from Pinot Gris or Pinot Noir, and 11.5% for the other grapes. Aromatic sparkling rosé has at most 11.5% after its second sparkle.
+l: The area is a group of small, broken mountains cut by narrow valleys, below the Grand Colombier at 1534 m. Forest covers much of it. The vines sit in three islands, in clearings that face mostly south-east to south-west and on domes shaped by glaciers.
+l: The Jura chain folded and broke here when the Alps rose, and Alpine glaciers later covered the whole region. In the south, around Belley, vines grow on well-exposed, well-drained slopes from the Colombier to the Rhône, on Jurassic and Cretaceous limestone and marl, marine sandstone, glacial rubble or old river deposits.
+l: West of there is Manicle, a small vineyard perched on a shelf on the mountainside, on limestone rubble. In the south-west, by the Rhône, Montagnieu has fine steep slopes facing south, on shallow clay and limestone. In the north-west, vines grow on limestone and marl, on very steep slopes facing south and west that pass 500 m.
+l: The climate is oceanic, with plentiful, steady rain of 1100 to 1300 mm a year.
+## fr-buzet
+w: Buzet covers dry still white, rosé and red wines. Natural alcohol is at least 10% for whites and 10.5% for reds and rosés. If the must is enriched, total alcohol is at most 12.5% for whites and 13% for reds and rosés. Sugar is at most 3 g/L. Bottled reds hold at most 0.4 g/L of malic acid. Limits for volatile acidity and total sulphur dioxide are those of EU law.
+w: Reds are 72% of the production and range from fruity and generous to aromatic and fleshy. The first kind, led by Merlot and Cabernet Franc, has mostly fruit on the nose and subtle tannins, to enjoy young.
+l: The area is 27 communes of the Lot-et-Garonne, in Gascony, near the meeting of the Garonne and the Lot. It is halfway between Toulouse and Bordeaux and matches part of the old duchy of Albret, whose capital was Nérac.
+l: It is about forty kilometres wide and fifteen deep. The Garonne valley closes it to the north and the pine forest of the Landes to the west. The rivers Gélise and Baïse stopped the wind-blown sand of the forest from moving further east.
+l: The rock is Tertiary soft sandstone with layers of white and grey limestone. The Garonne later laid down terraces of clay and gravel. The hills are gentle, with a wooded limestone ledge low on the slopes.
+l: On grey limestone the soils are brown, thin and well drained. On sandstone they are deeper, with more or less clay and good water, and are called “terrefort”. Middle terraces have washed silt, the boulbènes. Where the top has worn away, a red layer rich in clay and iron shows, called “rouget”. The highest terraces have clay and gravel with wind-blown silt.
+l: The climate is oceanic, a little southern. Mild, damp west winds bring rain, most of it in May and December.
+g: The accessory grapes together make up at most 10% of the vineyard. {CHECKALL}
+## fr-cabardes
+w: Cabardès covers dry still red and rosé wines. Natural alcohol is at least 12% for rosés and 12.5% for reds. Bottled reds hold at most 0.4 g/L of malic acid.
+w: Sugar is at most 4 g/L in rosés. In reds it is 3 g/L, or 4 g/L where alcohol is above 14%. Limits for total acidity, volatile acidity, total sulphur dioxide and total alcohol are those of EU law.
+l: The area leans against the Montagne Noire, below the Pic de Nore at 1211 m, and slopes gently like a balcony towards the Aude, facing the Pyrenees. It is 20 km long and 12 km wide. Streams from the mountain divide it, between the Lampy and the hills that part it from Minervois.
+l: The rise of the Pyrenees left very mixed rocks. From north to south come old schist and gneiss, broken and above 350 m; limestone plateaus, at 200 to 350 m; and hills of soft sandstone, at 100 to 200 m, covered in places by terraces of the Fresquel.
+l: Soils vary but are always stony: clay and sand on schist, granite sand on gneiss, red stony soils and marl on the limestone, sandy silt on the sandstone, and washed, well-drained stones on the old terraces.
+l: The climate is a cross between Mediterranean and Atlantic. The summer drought is milder. It usually lasts only from 15 July to 10 August, on a thirty-year average, so the soils keep a good reserve of water.
+g: Cabernet Franc, Cabernet Sauvignon and Merlot, alone or together, make up at least 40% of the vineyard. Grenache and Syrah, alone or together, make up at least 40%.
+## fr-cabernet-d-anjou
+w: Cabernet d'Anjou covers still rosé wines with sugar. Natural alcohol is at least 10.5% and actual alcohol at least 10%, with total alcohol at most 13% if the must is enriched. Sugar (glucose and fructose) is at least 10 g/L. {EU} Wine still in bulk that may be sold as “primeur” or “nouveau” has a volatile acidity of at most 10.2 milliequivalents per litre.
+w: The wines are more or less sweet. Their intense aromas show the grapes, always with fruit: peach, strawberry, citrus. The palate balances freshness and roundness, and the aromas last.
+l: The area lies on two great blocks of rock, with vines mostly on valley sides and a few plateaus. In the west is the old schist and slate of the Massif Armoricain, called “Anjou noir”. In the east is the chalky tuffeau of the Paris Basin, around Saumur, called “Anjou blanc”.
+l: It covers mostly the southern half of the Maine-et-Loire, 129 communes, with 15 in the Deux-Sèvres and 9 in the Vienne along the edge. A few islands remain in the north, from the time when vines grew all over the department.
+l: The soils are very different but usually poor, with modest reserves of water, and they warm up well.
+l: The climate is oceanic with small swings in temperature. People speak of the “douceur angevine”, the mildness of Anjou, above all in winter, in the long spring and in autumn. Great heat is common in summer. Rain is low, because the higher land of Cholet and Les Mauges keeps off the damp ocean air.
+## fr-cabernet-de-saumur
+w: Cabernet de Saumur covers still rosé wines. Natural and actual alcohol are both at least 10%, with total alcohol at most 12.5% if the must is enriched. Sugar is at most 7 g/L after fermentation. {EU} Wine still in bulk that may be sold as “primeur” or “nouveau” has a volatile acidity of at most 10.2 milliequivalents per litre.
+w: The colour is pale pink. The aromas are subtle and often recall red fruit. The palate is fresh, with long fruit. It is a light, balanced wine.
+same l: fr-saumur

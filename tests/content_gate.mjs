@@ -1199,6 +1199,29 @@ for (const gid of [...b12Grapes, ...b13Grapes, ...b14Grapes, ...b15Grapes, ...b1
   if (/Trebbiano di Soave/i.test(sheet)) hits.push('v107: the Marino page shows Trebbiano di Soave');
 }
 
+// ta-v10-110 on: pages in pipeline/text/clean/releases.list have clear English in the official texts, checked against the original
+{
+  const { execFileSync } = await import('node:child_process');
+  try { execFileSync('python3', [path.join(ROOT, 'pipeline/src/clean_english.py'), '--check'], { stdio: 'pipe' }); }
+  catch (e) { hits.push(`clean: ${`${e.stdout || ''}${e.stderr || ''}`.trim().split('\n').slice(0, 5).join(' / ')}`); }
+  const ids = fs.readFileSync(path.join(ROOT, 'pipeline/text/clean/releases.list'), 'utf8').split('\n').filter(l => l && !l.startsWith('#')).flatMap(l => l.split(':')[1].trim().split(/\s+/));
+  for (const id of ids) {
+    const r = JSON.parse(fs.readFileSync(path.join(ROOT, `data/regions/${id}.json`), 'utf8')), g = r.grapes?.proportion_rules;
+    const texts = [...Object.entries(r.official_texts || {}), ...(g && g.lang !== 'it' ? [['shares', g]] : [])];
+    for (const [k, t] of texts) {
+      if (t.translated_by !== 'editorial') { hits.push(`clean:${id}.${k}: still machine English or untranslated`); continue; }
+      const m = checkGarble(t.text) || t.text.match(/[{}]|\b(\w+) \1 \1\b|\b(?:l'encépagement|cépages?|teneurs?)\b/);
+      if (m) hits.push(`clean:${id}.${k}: import residue: "${m[0]}"`);
+      if (!t.original) hits.push(`clean:${id}.${k}: the original is missing`);
+      const tab = (t.original || '').match(/teneur maximale en sucres couleur des vins|Param[èe]tres analytiques Vins|COULEUR DES VINS R[ÈE]GLES|R[ÈE]GLES DE PROPORTION/i);
+      if (tab) hits.push(`clean:${id}.${k}: a flattened table in the original: "${tab[0]}"`);
+    }
+    const exp = stripClass(await Panel.regionSheet(id, null), 'beginner-only');
+    if (/Machine translation \(offline\)|Proportion rules, in the cahier/.test(exp)) hits.push(`clean:${id}: Expert still shows machine English or raw French shares`);
+    if (r.official_texts?.wine && !/Summed up in English from the official/.test(exp)) hits.push(`clean:${id}: Expert does not show the new text with its note`);
+  }
+}
+
 if (hits.length) {
   console.error(`Content gate: ${hits.length} item(s) must not be published:\n` + hits.slice(0, 60).join('\n'));
   process.exit(1);

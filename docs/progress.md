@@ -8,6 +8,15 @@ longer works). Extra terrain tiles are served from the second site https://hadou
 sessions and are kept as they were written, so where they disagree, the newer section wins.
 
 
+## Clear English for the official texts, C1 France (23 Dec, from ta-v10-110)
+
+- Goal: replace the offline machine English of the Expert wine and land texts on all pages (1,392 in 17 countries on 23 December: Italy 492, France 370, Greece 143, Spain 107, Bulgaria 53, Romania 40, Portugal 33, Germany 31, Hungary 31, Austria 22, Slovenia 16, Czechia 12, Netherlands 12, Cyprus 10, Belgium 9, Slovakia 7, Denmark 4). At most 18 pages a deploy, best-known first.
+- The English is written by hand in `pipeline/text/clean/*.txt`; `pipeline/src/clean_english.py` puts it on the pages named in `pipeline/text/clean/releases.list`, checks every figure against the original, and takes flattened tables out of the originals (`[table of figures left out]`). `--check` writes nothing. `--omitted` lists the figures the English leaves out. It prints the pages left per country. Run it last.
+- The figure check cannot see a rule that is dropped when its figure appears elsewhere in the text (Saumur whites, corrected before release), so read each batch against its originals.
+- French vineyard shares (`grapes.proportion_rules`) get English and keep `original`. `cut_short` marks texts whose original ends early in our copy; the page says so.
+- The content gate runs `--check` and looks at every page in the list.
+- C1a (ta-v10-110): the first 18 French pages. Left: 352 in France, 1,374 in all.
+
 ## Rule changes of late 2026 (23 Dec, prepared as ta-v10-109)
 
 - `pipeline/src/t3_rules.py` writes `rule_updates` on 38 regions (status in_force or pending, text, sources, check date) and patches grape lists, facets, grape counts and search weights. The panel shows them first in the Expert legal section. Run it after `t3_land.py`. Recheck the pending items before each release: US Farm Bill (signature), Portuguese bill 236/XVII (promulgation), Sancerre and Burgundy at the INAO.
