@@ -3108,7 +3108,7 @@ C['de-hessische-bergstrasse'] = {
 }
 C['fr-aloxe-corton'] = {
     'checked': '2026-12-22',
-    'wine': 'Aloxe-Corton', 'colour': 'Red (about 98%)', 'grape': 'Pinot Noir, Chardonnay',
+    'wine': 'Aloxe-Corton', 'colour': 'Red (about 98%) and white', 'grape': 'Pinot Noir, Chardonnay',
     'say': SAY4('Aloxe-Corton', '/alɔs kɔʁtɔ̃/', 'ah-LOSS kor-TOHN', 'Aloxe-Corton', 'Aloxe-Corton'),
     'taste': {'text': 'Cherry, raspberry and blackberry, sometimes with rose or peony.', 'src': [s5.AC_AB, s5.AC_SD]},
     'style': {'text': 'Elegant reds with some body and firm but balanced tannins. The rare whites are fresh and mineral.', 'src': [s5.AC_SD]},

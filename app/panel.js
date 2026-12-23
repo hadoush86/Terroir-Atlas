@@ -348,9 +348,11 @@ function glanceRows(r, c, gn, t, cu, sd) {
 }
 const BIVB_TEMP = { url: 'https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-temperature/serving-temperature-revealing-aromas,3465,17603.html', title: 'Serving temperature, revealing aromas (general guide by wine type)', publisher: 'BIVB (Burgundy wine board), bourgogne-wines.com', accessed: '2026-12-17', tier: 'reliable' };
 const BIVB_GLASS = { url: 'https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-kind-of-glass/choosing-the-right-wine-glass-for-an-intense-tasting-experience,3464,17602.html', title: 'Choosing the right wine glass (general guide)', publisher: 'BIVB (Burgundy wine board), bourgogne-wines.com', accessed: '2026-12-17', tier: 'reliable' };
+const CIVP_ROSE = { url: 'https://www.vinsdeprovence.com/en/a-table-neutral/les-5-regles-pour-un-aperitif-rose-reussi', title: 'The 5 rules of a successful rosé aperitif (temperature and glass)', publisher: 'CIVP (Provence wine board), vinsdeprovence.com', accessed: '2026-12-23', tier: 'official' };
 const SERVE = {
   sparkling: ['Sparkling', '6–8 °C, in a narrow glass such as a flute, which keeps the bubbles and aromas longer.'],
   white: ['White', '10–12 °C for lively, fruity whites, 12–14 °C for fuller ones, in a glass with a narrower bowl than a red-wine glass.'],
+  rose: ['Rosé', '8–10 °C, in a stemmed glass that narrows at the top, as the Provence wine board advises for its rosés.'],
   red: ['Red', '16–17 °C, in a glass with a wide, rounded bowl that closes in at the top; above about 18 °C the alcohol starts to taste hot.'] };
 /** Colours of one wine the official text describes: its colour field, else the words of its English name ("Red and rosé"). */
 const colsOf = w => w.colour ? [w.colour] : ['red', 'white', 'rose'].filter(k => (k === 'rose' ? /ros[eé]/i : new RegExp(`\\b${k}\\b`, 'i')).test(w.name_en || ''));
@@ -359,10 +361,11 @@ const SWEET_KINDS = new Set(['fortified', 'dried-grape', 'late-harvest', 'noble-
 function generalServeRows(r, sd) {
   const w = sd?.wines || [], st = r.styles;
   const still = w.filter(x => !SWEET_KINDS.has(x.kind));
-  const kinds = new Set([...(w.length ? still : []).flatMap(x => (x.kind === 'sparkling' || x.kind === 'semi-sparkling') ? ['sparkling'] : colsOf(x)),
-    ...(!w.length ? (st?.colours || []) : []),
+  const kinds = new Set([...(w.length ? still : []).flatMap(x => (x.kind === 'sparkling' || x.kind === 'semi-sparkling') ? ['sparkling'] : sd.colours || colsOf(x)),
+    ...(!w.length ? (sd?.colours || st?.colours || []) : []),
     ...(!w.length && (st?.eu_categories || []).some(x => /sparkling/i.test(x)) ? ['sparkling'] : [])]);
-  return ['sparkling', 'white', 'red'].filter(k => kinds.has(k)).map(k => `<dt>${SERVE[k][0]}</dt><dd>${SERVE[k][1]}</dd>`).join('');
+  const on = ['sparkling', 'white', 'rose', 'red'].filter(k => kinds.has(k));
+  return on.length ? `<dl>${on.map(k => `<dt>${SERVE[k][0]}</dt><dd>${SERVE[k][1]}</dd>`).join('')}</dl>${srcList([...(on.some(k => k !== 'rose') ? [BIVB_TEMP, BIVB_GLASS] : []), ...(on.includes('rose') ? [CIVP_ROSE] : [])])}` : '';
 }
 const COLOUR_WORD = { red: 'Red', white: 'White', rose: 'Rosé', orange: 'Amber (orange)' };
 /** One wine type as the specification names it: colour, then sweetness or style (e.g. "Red, naturally semi-sweet"). */
@@ -706,12 +709,12 @@ export async function regionSheet(id, meta) {
   const genServe = generalServeRows(r, sd);
   const begServing = cuBegServe ? `<dl class="cu">${cuBegServe}</dl>`
     : (cu?.temp?.na || cu?.glass?.na) ? `<p class="note gap-honest">Not available — ${esc((cu.temp?.na || cu.glass.na).replace(/^Not available\s*[:—–-]\s*/i, ''))}</p>`
-    : (!cu && genServe) ? `<p class="typ-label"><span class="typ">General guide</span> By wine colour, not specific to this area. Fill the glass to about a third and hold it by the foot.</p><dl>${genServe}</dl>${srcList([BIVB_TEMP, BIVB_GLASS])}` : '';
+    : (!cu && genServe) ? `<p class="typ-label"><span class="typ">General guide</span> By wine colour, not specific to this area. Fill the glass to about a third and hold it by the foot.</p>${genServe}` : '';
   const expServingParts = [];
   if (cu && (cu.temp || cu.glass || cu.decant || cu.age)) {
     const rows = [cuRow('Serve at', cu.temp), cuRow('Glass', cu.glass), cuRow('Decanting', cu.decant), cuRow('Keeps for', cu.age, cu.age_src)].filter(Boolean).join('');
     if (rows) expServingParts.push(`<dl class="cu">${rows}</dl>`);
-  } else if (genServe) expServingParts.push(`<p class="typ-label"><span class="typ">General guide</span> By wine colour, not specific to this area.</p><dl>${genServe}</dl>${srcList([BIVB_TEMP, BIVB_GLASS])}`);
+  } else if (genServe) expServingParts.push(`<p class="typ-label"><span class="typ">General guide</span> By wine colour, not specific to this area.</p>${genServe}`);
   if (sm?.service && (sm.service.windows?.length || sm.service.temp_c || sm.service.glass || sm.service.decant_minutes != null)) {
     const sv = sm.service, TIER = { entry: 'Entry level', village_regional: 'Village / regional', premier_grand_top: 'Premier, grand cru or top' };
     expServingParts.push(`<h3>Service (official specification)</h3><dl>${sv.temp_c ? `<dt>Serving temperature</dt><dd>${sv.temp_c[0]}–${sv.temp_c[1]} °C</dd>` : ''}

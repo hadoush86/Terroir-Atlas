@@ -1218,6 +1218,21 @@ for (const gid of [...b12Grapes, ...b13Grapes, ...b14Grapes, ...b15Grapes, ...b1
     }
     const exp = stripClass(await Panel.regionSheet(id, null), 'beginner-only');
     if (/Machine translation \(offline\)|Proportion rules, in the cahier/.test(exp)) hits.push(`clean:${id}: Expert still shows machine English or raw French shares`);
+    // Colour and Serving name every still colour that the French rule book opens with (Bandol said White alone)
+    if (id.startsWith('fr-')) {
+      const COL = { 'Red': 'rouges?', 'White': 'blancs?', 'Rosé': 'ros[ée]s?' }, any = '(?:rouges?|blancs?|ros[ée]s?|gris)', o = r.official_texts?.wine?.original || '';
+      const said = o.match(new RegExp(`\\bvins?(?: secs)? tranquilles?(?: secs)?,?(?: qui se déclinent en vins)? (${any}(?:(?:,| et| ou|, et|, ou) ${any})*)(?![\\wé])`));
+      const full = await Panel.regionSheet(id, null), sp = path.join(ROOT, `data/somm/${id}.json`);
+      const whites = fs.existsSync(sp) ? (JSON.parse(fs.readFileSync(sp, 'utf8')).wines || []).filter(w => w.colour === 'white') : [], sweetWhite = whites.length > 0 && whites.every(w => w.kind === 'sweet');
+      const line = (full.match(/<dt>Colour[\s\S]*?<\/dt><dd>([\s\S]*?)<\/dd>/) || [])[1], serve = [...full.matchAll(/General guide<\/span>[\s\S]*?<\/dl>/g)].map(m => m[0]);
+      for (const [name, re] of Object.entries(COL)) if (said && new RegExp(`(?:^|[ ,])${re}(?:$|[ ,])`).test(said[1])) {
+        if (line && !line.toLowerCase().includes(name.toLowerCase())) hits.push(`clean:${id}: the Colour line leaves out ${name}`);
+        // a white that is only sweet has no general serving line
+        if (name === 'White' && sweetWhite) continue;
+        for (const s of serve) if (!s.includes(`<dt>${name}</dt>`)) hits.push(`clean:${id}: Serving leaves out ${name}`);
+      }
+      if (id === 'fr-bandol' && (serve.length !== 2 || !/vinsdeprovence\.com/.test(full))) hits.push('clean:fr-bandol: Serving is not in both Beginner and Expert with its rosé source');
+    }
     if (r.official_texts?.wine && !new RegExp((r.official_texts.wine.summary ? 'Summed up in English' : 'Translated') + ' from the official').test(exp)) hits.push(`clean:${id}: Expert does not show the new text with its note`);
   }
 }

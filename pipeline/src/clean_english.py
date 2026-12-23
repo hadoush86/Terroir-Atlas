@@ -96,6 +96,13 @@ TABLES = [(r'[tT]eneur maximale en sucres [cC]ouleur des vins fermentescibles', 
           (r'Paramètres analytiques Vins blancs Vins rouges', r'-?Les normes analytiques|Les teneurs en acidité'),
           (r'Param[èe]tre analytique Teneur Teneur', r'-?Les teneurs en acidité|-?Les normes analytiques'),
           (r'Caractéristiques analytiques générales Titre alcoométrique', r'$')]
+
+
+def untable(t):
+    for a, b in TABLES:
+        t['original'] = re.sub(rf'(?:{a}).*?(?={b})', OUT + ' ', t['original'], flags=re.S)
+
+
 norm = lambda s: re.sub(r'\W+', '', html.unescape(s).lower())
 
 
@@ -150,8 +157,7 @@ def main():
                     continue
                 t['original'] = (o[:m.start()] + OUT + ' ' + o[e:]).strip()
             if k == 'w':
-                for a, b in TABLES:
-                    t['original'] = re.sub(rf'(?:{a}).*?(?={b})', OUT + ' ', t['original'], flags=re.S)
+                untable(t)
             if k == 'g' and OUT not in t['original']:
                 m = re.search(GRHEAD, t['original'])
                 if m:
@@ -172,6 +178,9 @@ def main():
                 if x.get('note'):
                     x['note'] = re.sub(r'Machine translation \(Argos Translate, offline\) of', 'Summed up in English for this atlas from', x['note'])
             done[k] += 1
+        w = d.get('official_texts', {}).get('wine')
+        if w and 'w' not in p['t'] and w.get('original'):   # the English was clean already, the original may still hold a table
+            untable(w)
         if d.get('grapes', {}).get('roles') and 'g' in p['t']:   # rows of a flattened table: the same name twice, cut-off names
             for role in d['grapes']['roles']:
                 for part in ('principal', 'complementary', 'accessory', 'other'):

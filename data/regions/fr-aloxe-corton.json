@@ -178,8 +178,10 @@
   ],
   "roles_version": "24 octobre 2011",
   "proportion_rules": {
-   "text": "La conformité de l'encépagement est appréciée, pour la couleur considérée, sur la totalité des parcelles de l'exploitation produisant le vin de l'appellation d'origine contrôlée. a) - Vins blancs : La proportion du cépage pinot blanc B est inférieure ou égale à 10 % de l'encépagement. b) - Vins rouges : Les cépages accessoires sont autorisés uniquement en mélange de plants dans les vignes. Leur proportion totale est limitée à 15 % au sein de chaque parcelle.",
-   "lang": "fr"
+   "text": "White wines: Pinot Blanc makes up at most 10% of the vineyard.\n\nRed wines: the accessory grapes may be planted only among the main grape, and together they are limited to 15% of the vines in each plot.",
+   "lang": "fr",
+   "original": "La conformité de l'encépagement est appréciée, pour la couleur considérée, sur la totalité des parcelles de l'exploitation produisant le vin de l'appellation d'origine contrôlée. a) - Vins blancs : La proportion du cépage pinot blanc B est inférieure ou égale à 10 % de l'encépagement. b) - Vins rouges : Les cépages accessoires sont autorisés uniquement en mélange de plants dans les vignes. Leur proportion totale est limitée à 15 % au sein de chaque parcelle.",
+   "translated_by": "editorial"
   },
   "roles_source": {
    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/6074",
@@ -241,8 +243,8 @@
  },
  "official_texts": {
   "wine": {
-   "text": "Reds are elegant, with some body and balanced tannins. They taste of red or black fruit.\n\nThe rare whites are mineral, with fresh fruit.\n\nBoth can keep remarkably well.",
-   "original": "Caractéristiques analytiques Les vins sont des vins secs tranquilles blancs ou rouges. Les vins blancs ont un titre alcoomérique volumique naturel minimum de 11%. Les vins rouges ont un titre alcoomérique volumique naturel minimum de 10,5%. Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13,5%. Les vins rouges présentent, au stade du conditionnement, une teneur maximale en acide malique de 0,4 gramme par litre. Les vins finis, prêts à être mis à la consommation présentent une teneur maximale en sucres fermentescibles (glucose + fructose) de : teneur maximale en sucres couleur des vins fermentescibles (glucose + fructose) -3 grammes par litre ; -ou 4 grammes par litre, si l’acidité totale est supérieure ou égale à 55,10 Vins blancs milliéquivalents par litre, soit 4,13 grammes par litre, exprimée en acide tartrique (ou 2,7 grammes par litre, exprimée en H SO ). 2 4 Vins rouges 2 grammes par litre Les teneurs en acidité totale, acidité volatile et anhydride sulfureux sont celles fixées par la réglementation communautaire Caractéristiques organoleptiques Les vins rouges sont souvent caractérisés par une élégance et une certaine corpulence reposant sur une structure tannique équilibrée faisant fréquemment ressortir des arômes de fruits rouges ou noirs. …",
+   "text": "Aloxe-Corton covers dry still white and red wines. Natural alcohol is at least 11% for whites and 10.5% for reds, and total alcohol at most 13.5% if the must is enriched. Bottled reds hold at most 0.4 g/L of malic acid. Sugar (glucose and fructose) is at most 2 g/L in reds and 3 g/L in whites, or 4 g/L in whites with at least 4.13 g/L of total acidity, as tartaric acid. Limits for total acidity, volatile acidity and total sulphur dioxide are those of EU law.\n\nReds are elegant, with some body and balanced tannins. They taste of red or black fruit. The rare whites are mineral, with fresh fruit. Both can keep remarkably well.",
+   "original": "Caractéristiques analytiques Les vins sont des vins secs tranquilles blancs ou rouges. Les vins blancs ont un titre alcoomérique volumique naturel minimum de 11%. Les vins rouges ont un titre alcoomérique volumique naturel minimum de 10,5%. Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13,5%. Les vins rouges présentent, au stade du conditionnement, une teneur maximale en acide malique de 0,4 gramme par litre. Les vins finis, prêts à être mis à la consommation présentent une teneur maximale en sucres fermentescibles (glucose + fructose) de : [table of figures left out] Les teneurs en acidité totale, acidité volatile et anhydride sulfureux sont celles fixées par la réglementation communautaire Caractéristiques organoleptiques Les vins rouges sont souvent caractérisés par une élégance et une certaine corpulence reposant sur une structure tannique équilibrée faisant fréquemment ressortir des arômes de fruits rouges ou noirs. …",
    "lang": "fr",
    "machine_translated": true,
    "translated_by": "editorial",
@@ -255,7 +257,9 @@
      "tier": "official",
      "note": "Text saved as pipeline/raw/specs/PDO-FR-A0932_sd0.txt. Translated for this atlas from the official French text; the original is shown alongside."
     }
-   ]
+   ],
+   "summary": true,
+   "cut_short": true
   },
   "link": {
    "text": "Aloxe-Corton lies at the northern end of the Côte de Beaune, on the hill of Corton. The land is shared by three villages.\n\nLower down, the soil is thin, stony clay over hard limestone. Higher up there is marl, which is softer and full of lime. Woods cover the top of the hill, at about 385 m.\n\nThe average temperature is 10.5 °C, and about 750 mm of rain falls in a year.",
