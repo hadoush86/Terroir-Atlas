@@ -31,6 +31,7 @@ sessions and are kept as they were written, so where they disagree, the newer se
 - C2e (ta-v10-123): clean English, chunk 10/10. Left: 42 in this country, 572 in all.
 - C2f (ta-v10-124): clean English, chunk 5/5. Left: 0 in this country, 530 in all.
 - T4-2 (ta-v10-125): nine Italian guides (Dogliani, Ghemme, Gattinara, Oltrepò Pavese, Collio, Alto Adige, Trentino, Bardolino, Custoza). Search: the list for a full name is shown at once, not after its related grapes load.
+- S (ta-v10-126): clean English, chunk 8/10.
 - S (ta-v10-126): clean English, chunk 7/10.
 - S (ta-v10-126): clean English, chunk 6/10.
 - S (ta-v10-126): clean English, chunk 5/10.
