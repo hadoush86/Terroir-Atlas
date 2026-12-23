@@ -103,6 +103,7 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['23 December 2026', '10.120', ['Clean English for 90 more Italian areas, among them Romagna, Verona, Elba and the Euganean Hills: the official wine and place texts are rewritten in plain words, with the original one tap below. Romagna and Verona now name their wine colours.']],
   ['23 December 2026', '10.119', ['Clean English for the first 90 Italian areas: the official wine and place texts are rewritten in plain words, with the original one tap below. Prosecco, Veneto and Trevenezie now name their wine colours.']],
   ['23 December 2026', '10.118', ['Nine French regions now have a full guide with food, serving and buying tips: Savennières, Bourgueil, Saumur-Champigny, Fleurie, Morgon, Moulin-à-Vent, Cornas, Condrieu and Château-Grillet.']],
   ['23 December 2026', '10.117', ['Clear English for the official wine and land rules of the last 44 French pages, among them most Alsace Grand Cru sites. Every French page now has its official text in clear English.']],
