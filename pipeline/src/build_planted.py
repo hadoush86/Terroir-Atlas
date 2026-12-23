@@ -240,6 +240,16 @@ US9_PLANTED = {
     'cayuga-white': [['us-finger-lakes', None, 'Finger Lakes, its principal AVA (no current area in the checked sources; New York Wine & Grape Foundation)']],
     'traminette': [['us-finger-lakes', None, 'Finger Lakes, its principal AVA (no current area in the checked sources; New York Wine & Grape Foundation)']],
 }
+ALPS34_PLANTED = {  # Tier 3-4 (23 Dec 2026)
+    'chasselas-blanc': [['ch-vaud', None, 'Vaud (65% of Swiss Chasselas; Swiss Wine)'], ['ch-geneve', None, 'Geneva (7% of Swiss Chasselas; Swiss Wine)'], ['de-baden', None, 'Baden (nearly all German Gutedel; Wikipedia)']],
+    'savagnin-blanc': [['fr-chateau-chalon', None, 'Château-Chalon (only grape; Decanter)'], ['fr-cotes-du-jura', None, 'Jura (about 15% of the vineyard; Decanter)']],
+    'poulsard-noir': [['fr-arbois', None, 'Arbois (Wikipedia)'], ['fr-arbois-pupillin', None, 'Pupillin (Wikipedia)'], ['fr-cotes-du-jura', None, 'Côtes du Jura (Wikipedia)']],
+    'trousseau-noir': [['fr-arbois', None, 'Jura, France (Wikipedia)'], ['pt-dao', None, 'Dão, as Bastardo (Wikipedia)'], ['es-ribeira-sacra', None, 'Ribeira Sacra, as Merenzao (Wikipedia)']],
+    'mondeuse-noire': [['fr-vin-de-savoie', None, 'Savoy (about 12% of the vineyard; Vinatis)'], ['fr-vin-de-savoie-arbin', None, 'Arbin (Vinatis)']],
+    'altesse': [['fr-roussette-de-savoie', None, 'Roussette de Savoie (only grape; INAO)'], ['fr-vin-de-savoie', None, 'Savoy (about 10% of the vineyard; Vinatis)']],
+    'jacquere': [['fr-vin-de-savoie', None, 'Savoy (about half of the vineyard; Vinatis)'], ['fr-vin-de-savoie-apremont', None, 'Apremont (Decanter)']],
+    'gringet': [['fr-vin-de-savoie-ayze', None, 'Ayze (20 to 25 hectares; Wine Anorak, Decanter)']],
+}
 AMER16_PLANTED = {
     'ancellotta': [['ar-mendoza', None, 'Mendoza (2,043 ha; INV 2022)'], ['ar-san-juan', None, 'San Juan (246 ha; INV 2022)']],
     'criolla-grande-sanjuanina': [['ar-mendoza', None, 'Mendoza (11,322 ha; INV 2024)'], ['ar-san-juan', None, 'San Juan (345 ha; INV 2024)']],
@@ -402,7 +412,7 @@ SOUTH10_PLANTED = {
     'listan-prieto': [['cl-valle-del-maule', None, 'Valle del Maule (5,991 ha; Wines of Chile)'], ['cl-valle-del-itata', None, 'Valle del Itata (3,877 ha; Wines of Chile)']],
     'pinotage': [['za-swartland', None, 'Swartland (no current area in the checked sources; Wines of South Africa)']],
 }
-for gid, rows in [*AMER16_PLANTED.items(), *FRIT15_PLANTED.items(), *ASIA14_PLANTED.items(), *ENCA13_PLANTED.items(), *EAST12_PLANTED.items(), *SOUTH10_PLANTED.items(), *ES_PLANTED.items(), *IT_PLANTED.items(), *FR_PLANTED.items(), *DE_AT_PLANTED.items(), *PT_GR_PLANTED.items(), *US9_PLANTED.items()]:
+for gid, rows in [*ALPS34_PLANTED.items(), *AMER16_PLANTED.items(), *FRIT15_PLANTED.items(), *ASIA14_PLANTED.items(), *ENCA13_PLANTED.items(), *EAST12_PLANTED.items(), *SOUTH10_PLANTED.items(), *ES_PLANTED.items(), *IT_PLANTED.items(), *FR_PLANTED.items(), *DE_AT_PLANTED.items(), *PT_GR_PLANTED.items(), *US9_PLANTED.items()]:
     existing = {x[0] for x in out.setdefault(gid, [])}
     for row in rows:
         if row[0] not in existing:

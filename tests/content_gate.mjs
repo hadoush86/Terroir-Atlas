@@ -298,6 +298,7 @@ for (const gid of sampleGrapes) {
 // 5. Exact search ranking check
 await Search.load();
 const EXPECTED_SEARCH = [
+  ['Chasselas', 'grape', 'chasselas-blanc'], ['Gutedel', 'grape', 'chasselas-blanc'], ['Petite Arvine', 'grape', 'arvine-petite'], ['Arvine', 'grape', 'arvine-petite'], ['Savagnin', 'grape', 'savagnin-blanc'], ['Poulsard', 'grape', 'poulsard-noir'], ['Ploussard', 'grape', 'poulsard-noir'], ['Trousseau', 'grape', 'trousseau-noir'], ['Bastardo', 'grape', 'trousseau-noir'], ['Merenzao', 'grape', 'trousseau-noir'], ['Mondeuse', 'grape', 'mondeuse-noire'], ['Altesse', 'grape', 'altesse'], ['Jacquère', 'grape', 'jacquere'], ['Jacquere', 'grape', 'jacquere'], ['Gringet', 'grape', 'gringet'], ['Gelber Muskateller', 'grape', 'muscat-a-petits-grains-blancs'],
   ['Utiel-Requena', 'region', 'es-utiel-requena'], ['Requena', 'region', 'es-utiel-requena'], ['Manchuela', 'region', 'es-manchuela'], ['Almansa', 'region', 'es-almansa'], ['La Mancha', 'region', 'es-la-mancha'], ['Marino', 'region', 'it-marino'],
   ['Somontano', 'region', 'es-somontano'], ['Barbastro', 'region', 'es-somontano'], ['Campo de Borja', 'region', 'es-campo-de-borja'], ['Jumilla', 'region', 'es-jumilla'], ['Yecla', 'region', 'es-yecla'], ['Bullas', 'region', 'es-bullas'],
   ['Orvieto', 'region', 'it-orvieto'], ['Orvieto Classico', 'region', 'it-orvieto'], ['Frascati', 'region', 'it-frascati'], ['Taurasi', 'region', 'it-taurasi'], ['Salice Salentino', 'region', 'it-salice-salentino'], ['Cannonau di Sardegna', 'region', 'it-cannonau-di-sardegna'],
@@ -1055,19 +1056,23 @@ const t24Regions = ['lu-moselle-luxembourgeoise', 'si-goriska-brda', 'cz-morava'
 // Tier 2-5 (Portugal to Burgundy)
 const t25Regions = ['pt-bairrada', 'pt-lisboa', 'es-alicante', 'es-calatayud', 'at-kremstal', 'at-sudsteiermark', 'de-mittelrhein', 'de-hessische-bergstrasse', 'fr-aloxe-corton'];
 const t22Grapes = ['pinot-blanc', 'mueller-thurgau-weiss', 'portugieser-blau', 'trebbiano-toscano', 'muscat-ottonel', 'verdot-petit', 'garnacha-blanca', 'marsanne', 'roussanne'];
+// Tier 3: nine regions a step (France, Italy, Spain), then nine grapes
+const t3Regions = ['fr-vouvray', 'fr-pouilly-fume', 'fr-crozes-hermitage', 'fr-saint-joseph', 'fr-gigondas', 'fr-vacqueyras', 'fr-picpoul-de-pinet', 'fr-minervois', 'fr-corbieres',
+  'it-roero', 'it-valtellina-superiore', 'it-lugana', 'it-verdicchio-dei-castelli-di-jesi', 'it-orvieto', 'it-frascati', 'it-taurasi', 'it-salice-salentino', 'it-cannonau-di-sardegna', 'es-somontano', 'es-campo-de-borja', 'es-jumilla', 'es-yecla', 'es-bullas', 'es-utiel-requena', 'es-manchuela', 'es-almansa', 'es-la-mancha'];
+const t34Grapes = ['chasselas-blanc', 'arvine-petite', 'savagnin-blanc', 'poulsard-noir', 'trousseau-noir', 'mondeuse-noire', 'altesse', 'jacquere', 'gringet'];
 const b15Areas = ['fr-anjou', 'fr-chinon', 'fr-cahors', 'fr-madiran', 'fr-languedoc', 'fr-cotes-de-provence', 'it-umbria', 'it-abruzzo', 'it-puglia'];
 const b15Grapes = ['grolleau-noir', 'tannat', 'carignan-noir', 'clairette-blanche', 'pecorino', 'montepulciano', 'negro-amaro', 'susumaniello', 'uva-di-troia'];
 const b14Grapes = ['koshu', 'muscat-bailey-a', 'kerner', 'marselan', 'manseng-petit-blanc', 'longyan', 'delaware', 'beichun', 'welschriesling'];
 const b13Areas = ['gb-sussex', 'gb-kent', 'gb-hampshire', 'ca-niagara-peninsula', 'ca-prince-edward-county', 'ca-annapolis-valley', 'ca-fraser-valley', 'ca-lake-erie-north-shore', 'ca-vancouver-island'];
 const b13Grapes = ['marquette', 'l-acadie-blanc', 'solaris', 'marechal-foch', 'baco-noir', 'frontenac', 'bacchus-weiss', 'ortega', 'siegerrebe'];
 const b12Grapes = ['saperavi', 'rkatsiteli', 'chinuri', 'furmint', 'harslevelue', 'kadarka-kek', 'feteasca-neagra', 'feteasca-alba', 'malvasia-istriana'];
-for (const rid of [...b12Areas, ...b13Areas, ...b14Areas, ...b15Areas, ...b16Areas, ...t23Areas, ...t24Areas, ...b12Regions, ...t24Regions, ...t25Regions]) {
+for (const rid of [...b12Areas, ...b13Areas, ...b14Areas, ...b15Areas, ...b16Areas, ...t23Areas, ...t24Areas, ...b12Regions, ...t24Regions, ...t25Regions, ...t3Regions]) {
   const rec = JSON.parse(fs.readFileSync(path.join(ROOT, `data/regions/${rid}.json`), 'utf8'));
   const cur = JSON.parse(fs.readFileSync(path.join(ROOT, `data/curated/${rid}.json`), 'utf8'));
   if (!rec.history?.sources?.length || !rec.official_texts?.link?.sources?.length) hits.push(`b12:${rid}: sourced history or land summary missing`);
   if (cur.grape.split(',').length > 3) hits.push(`b12:${rid}: more than 3 main grapes for Beginner`);
   const recs = [rec, cur];
-  if (b12Regions.includes(rid) || t24Regions.includes(rid) || t25Regions.includes(rid)) {
+  if (b12Regions.includes(rid) || t24Regions.includes(rid) || t25Regions.includes(rid) || t3Regions.includes(rid)) {
     const somm = JSON.parse(fs.readFileSync(path.join(ROOT, `data/somm/${rid}.json`), 'utf8'));
     const wines = JSON.parse(fs.readFileSync(path.join(ROOT, `data/wines/${rid}.json`), 'utf8'));
     recs.push(somm, wines);
@@ -1087,7 +1092,7 @@ for (const rid of [...b12Areas, ...b13Areas, ...b14Areas, ...b15Areas, ...b16Are
   if (/data-open-study/i.test(beg)) hits.push(`b12:${rid} (beginner): 3D study leaked into Beginner`);
   if (/“\s*”/.test(html)) hits.push(`b12:${rid}: empty pronunciation quotes`);
 }
-for (const gid of [...b12Grapes, ...b13Grapes, ...b14Grapes, ...b15Grapes, ...b16Grapes, ...t22Grapes]) {
+for (const gid of [...b12Grapes, ...b13Grapes, ...b14Grapes, ...b15Grapes, ...b16Grapes, ...t22Grapes, ...t34Grapes]) {
   const html = await Panel.grapeSheet(gid);
   const beg = stripClass(html, 'expert-only'), exp = stripClass(html, 'beginner-only');
   for (const h of [...FOUR, 'Pronunciation']) for (const [m, v] of [['beginner', beg], ['expert', exp]]) if (!v.includes(`<h2>${h}</h2>`)) hits.push(`b12:${gid} (${m}): missing <h2>${h}</h2>`);

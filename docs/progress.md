@@ -8,6 +8,17 @@ longer works). Extra terrain tiles are served from the second site https://hadou
 sessions and are kept as they were written, so where they disagree, the newer section wins.
 
 
+## Tier 3-4: grapes of Switzerland, the Jura and Savoy (23 Dec, ta-v10-106)
+
+- Nine grapes: Chasselas, Petite Arvine, Savagnin, Poulsard, Trousseau, Mondeuse Noire, Altesse, and Jacquère and Gringet in place of Welschriesling and Gelber Muskateller, which already have guides (Welschriesling, and Muscat Blanc à Petits Grains).
+- The guides are in `build_grape_guides.py`, the places where they grow in `build_planted.py`, the second names in `t3_grapes.py`. Run that one after `t2_grapes.py`.
+- Parents, from VIVC: Trousseau (Savagnin and an unknown grape), Mondeuse Noire (Mondeuse Blanche and Tressot Noir; Wikipedia is less sure which Mondeuse is the parent), Jacquère (Gouais Blanc and an unknown grape). For the other six they are not known, and the pages say so.
+- Gaps shown as such: pronunciation of Poulsard and Gringet; years of keeping for Altesse; a serving temperature for Jacquère alone (the figure is for white Savoy wines in general).
+- Serving and food for the Savoy grapes rest partly on wine shops and a French teaching guide, named in the text.
+- Fendant, Heida and Païen still open the Swiss wine pages of those names, not the grape.
+- `content_gate` now runs the full page checks on the 27 regions and nine grapes of Tier 3 as well. That found a jumbled table in the original French text of Vacqueyras (live since 10.103); it is left out now. Seven other Rhône pages have a similar table in their original text (Côtes du Rhône, Côtes du Rhône Villages, Ventoux, Luberon, Vinsobres, Côtes du Vivarais, Châtillon-en-Diois); not changed.
+- Next: T3-5 (Adelaide Hills, Eden Valley, Mornington Peninsula, Wairarapa, Gimblett Gravels, Robertson, Elgin, Walker Bay, Hemel-en-Aarde).
+
 ## Tier 3-3: Spain, from Somontano to La Mancha (23 Dec, ta-v10-105)
 
 - Nine regions, no grapes, done in two chunks with a gate run and commit each: Somontano, Campo de Borja, Jumilla, Yecla, Bullas; Utiel-Requena, Manchuela, Almansa, La Mancha.

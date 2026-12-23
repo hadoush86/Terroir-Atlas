@@ -5,6 +5,7 @@ The French documents are the rule books of 2011 in the EU register. Crozes-Hermi
 such file there, so their pages rest on the INAO product pages (INAO keeps the French list of protected names).
 """
 import json
+import re
 
 import batch8_portugal_greece as b8
 import batch11_spain_italy as b11
@@ -253,6 +254,11 @@ def prepare():
     def minervois(d):  # Macabeu is now linked to its variety
         d['gaps']['items'] = [i for i in d['gaps']['items'] if i['what'] != 'Grape names not linked to a variety']
     edit('fr-minervois', minervois)
+
+    def vacqueyras(d):  # the table of figures in the French text had come through as a jumble of cut words
+        w = d['official_texts']['wine']
+        w['original'] = re.sub(r'-Normes analytiques : TENEUR EN SUCRES.*?(?=-Les vins ne dépassent pas)', '[table of figures left out] ', w['original'], flags=re.S)
+    edit('fr-vacqueyras', vacqueyras)
 
 
 def names():

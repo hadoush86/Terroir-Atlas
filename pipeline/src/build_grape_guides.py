@@ -2216,6 +2216,138 @@ G.update({
 },
 })
 
+# Tier 3-4 (23 Dec 2026): Switzerland, the Jura and Savoy
+def S23(url, title, publisher, tier='official'):
+    return {'url': url, 'title': title, 'publisher': publisher, 'accessed': '2026-12-23', 'tier': tier}
+
+
+WP23 = lambda page, name: S23(f'https://en.wikipedia.org/wiki/{page}', name, 'Wikipedia (CC BY-SA 4.0)', 'reliable')
+VIVC23 = lambda n, name: S23(f'https://www.vivc.de/index.php?r=passport%2Fview&id={n}', f'VIVC passport {n}: {name}', 'Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof', 'scholarly')
+PG23 = lambda slug, name: S23(f'https://plantgrape.plantnet-project.org/en/cepage/{slug}', f'{name} (French vine catalogue)', 'PlantGrape: IFV, INRAE and Institut Agro Montpellier')
+SW_CH = S23('https://www.swisswine.com/en/swiss-vineyards/wine-grapes/chasselas-en', 'Chasselas', 'Swiss Wine Promotion (swisswine.com)')
+SW_PA = S23('https://www.swisswine.com/en/swiss-vineyards/wine-grapes/petite-arvine-en', 'Petite Arvine', 'Swiss Wine Promotion (swisswine.com)')
+JU_G = S23('https://www.jura-vins.com/medias/nos-vins/3-guide-vins-jura/VDJ-guide2015new-V2-Anglais.pdf', 'Guide to the wines of the Jura', 'Comité Interprofessionnel des Vins du Jura (jura-vins.com)')
+DC_SV = S23('https://www.decanter.com/learn/what-is-savagnin-ask-decanter-418276/', 'What is Savagnin? Ask Decanter', 'Decanter', 'reliable')
+DC_AP = S23('https://www.decanter.com/wine/france/forgotten-france-the-wines-born-on-the-fallen-mountain-of-apremont/', 'Forgotten France: the wines born on the fallen mountain of Apremont', 'Decanter', 'reliable')
+DC_GR = S23('https://www.decanter.com/premium/saving-gringet-haute-savoies-rarest-grape-554635', 'Saving Gringet: Haute-Savoie’s rare treasure', 'Decanter', 'reliable')
+AN_GR = S23('https://wineanorak.com/2024/11/18/domaine-du-gringet-taking-over-the-reins-of-domaine-belluard-making-remarkable-savoie-wines/', 'Domaine du Gringet', 'Wine Anorak', 'reliable')
+VN_GR = S23('https://www.vino.com/fr/dettaglio/vin-de-savoie-blanc-le-feu-domaine-du-gringet-2022.html', 'Le Feu 2022, Domaine du Gringet (in French)', 'Vino.com (wine shop)', 'secondary')
+VT_SA = S23('https://www.vinatis.com/blog-les-cepages-des-vins-de-savoie', 'The grapes of Savoy (in French)', 'Vinatis (wine shop)', 'secondary')
+JB_SA = S23('https://jeroboams.co.uk/?p=507359', 'An insider’s guide to Savoie wine', 'Jeroboams (wine shop)', 'secondary')
+SG_SA = S23('https://www.hotellerie-restauration.ac-versailles.fr/IMG/pdf/La_Savoie_gourmande.pdf', 'La Savoie gourmande (in French)', 'Académie de Versailles, hotel and restaurant teaching', 'reliable')
+SB_RO = S23('https://www.systembolaget.se/9416801', 'Roussette de Savoie La Dévire, Trosset 2024 (in Swedish)', 'Systembolaget (Swedish state wine shop)', 'secondary')
+VP_MO = S23('https://www.ventealapropriete.com/en/vente/ficheproduit/FTR0010', 'Hors Piste, Arbin Mondeuse 2023, Domaine Fabien Trosset', 'Vente à la Propriété (wine shop)', 'secondary')
+IN_RO = S23('https://www.inao.gouv.fr/node/6151/printable/pdf', 'Roussette de Savoie (in French)', 'INAO')
+G.update({
+'chasselas-blanc': {
+    'also_called': 'Fendant (Valais); Gutedel (Germany); Perlan (Geneva)',
+    'grown_in': 'Switzerland, above all around Lake Geneva, and Baden in Germany, the Loire in France, Portugal, Hungary and Romania',
+    'say': {'text': 'Chasselas', 'ipa': '[ʃasla] (French)', 'easy': 'shas-LAH', 'src': [WP23('Chasselas', 'Chasselas')]},
+    'taste': {'text': 'Apple, pear and lemon, with white flowers and sometimes a stony note. Light, dry and soft.', 'src': [SW_CH]},
+    'serving': {'text': '8–10 °C, say the Swiss growers.', 'src': [SW_CH]},
+    'food': {'text': 'Fondue, raclette, lake fish such as trout, oysters, mussels, poultry and white meat. Also good before a meal.', 'src': [SW_CH, WP23('Chasselas', 'Chasselas')]},
+    'food_tags': ['cheese', 'seafood', 'poultry'],
+    'history': {'text': 'DNA work from 2009 points to western Switzerland, around Lake Geneva. The French vine catalogue still says Burgundy or Switzerland. The first written mentions are from the 16th or 17th century, depending on the source. Its parents are not known.', 'src': [WP23('Chasselas', 'Chasselas'), PG23('Chasselas', 'Chasselas'), SW_CH, VIVC23(2473, 'Chasselas Blanc')]},
+    'about': {'text': 'Switzerland has 3,444 hectares, 65% of them in Vaud. The wine is quiet by nature, so it shows the soil it grew in. Most of it is for drinking within 2 to 3 years, but the best can keep for ten years or more. It is also a table grape. In France the vineyard fell from 24,400 hectares in 1958 to 958 in 2018.', 'src': [SW_CH, PG23('Chasselas', 'Chasselas')]},
+    'try': [{'id': 'ch-lavaux', 'why': 'Steep terraces above Lake Geneva', 'src': [SW_CH]}, {'id': 'ch-valais-wallis', 'why': 'Here it is called Fendant', 'src': [SW_CH]}, {'id': 'de-baden', 'why': 'Nearly all the German vines, under the name Gutedel', 'src': [WP23('Chasselas', 'Chasselas')]}],
+},
+'arvine-petite': {
+    'also_called': 'Arvine',
+    'grown_in': 'Valais in Switzerland, with 96% of the Swiss vines',
+    'say': {'text': 'Petite Arvine', 'ipa': '[pətit aʁvin] (French)', 'easy': 'puh-TEET ar-VEEN', 'src': [WP23('Petite_Arvine', 'Petite Arvine')]},
+    'taste': {'text': 'Grapefruit, rhubarb and passion fruit, with a salty finish. Fresh and lively, but almost creamy.', 'src': [SW_PA]},
+    'serving': {'text': '10–12 °C, say the Swiss growers.', 'src': [SW_PA]},
+    'food': {'text': 'Valais cheese, lake fish such as perch, asparagus, or Asian curry with coconut milk.', 'src': [SW_PA]},
+    'food_tags': ['cheese', 'seafood', 'veg', 'spicy'],
+    'history': {'text': 'It has been grown in Valais since 1602. The name may point to the valley of the river Arve in Savoy. Its parents are not known.', 'src': [WP23('Petite_Arvine', 'Petite Arvine'), VIVC23(664, 'Arvine Petite')]},
+    'about': {'text': 'Switzerland has about 270 hectares. Fully and Chamoson are the best-known villages. The vine is hard to grow: spring frost and wind harm it, and it wants steep, sunny slopes that drain well. Most of the wine is dry. Sweet wines from late grapes can keep for a long time. As the wine gets older, flowers and stony notes come forward.', 'src': [SW_PA]},
+    'try': [{'id': 'ch-valais-wallis', 'why': 'Almost all of it grows here', 'src': [SW_PA]}],
+},
+'savagnin-blanc': {
+    'also_called': 'Heida or Païen (Valais); Traminer (central Europe)',
+    'grown_in': 'The Jura in France, Valais in Switzerland, central Europe and Australia',
+    'say': {'text': 'Savagnin', 'ipa': '[savaɲɛ̃] (French)', 'easy': 'sa-va-NYAN', 'src': [WP23('Savagnin', 'Savagnin')]},
+    'taste': {'text': 'Fresh style: lemon and white flowers. Traditional style: walnut, almond, butter and spice. Powerful and dry.', 'src': [JU_G, DC_SV]},
+    'serving': {'text': 'Traditional whites at 12–15 °C and vin jaune at 14–16 °C, say the Jura growers. Vin jaune can be opened and decanted a few hours ahead.', 'src': [JU_G]},
+    'food': {'text': 'With vin jaune: Comté cheese, poultry, white meat or fish in cream sauce, mushrooms, crayfish and spicy dishes.', 'src': [JU_G, DC_SV]},
+    'food_tags': ['cheese', 'poultry', 'seafood', 'spicy'],
+    'history': {'text': 'A grape seed from the Middle Ages, found in Orléans, shows that it has grown in France for at least 900 years. Its birthplace is still debated. It is a parent of Sylvaner and of Trousseau, and Gewürztraminer is believed to be a scented form of it. Its own parents are not known.', 'src': [DC_SV, VIVC23(17636, 'Savagnin Blanc'), VIVC23(12668, 'Trousseau Noir')]},
+    'about': {'text': 'Its most famous wine is vin jaune, “yellow wine”. It stays in barrel for at least six years and three months under a film of yeast, and tastes of nuts. Fresh Savagnin comes from barrels that are kept full. The grape covers about 15% of the Jura. In 2009, tests showed that most “Albariño” in Australia was really Savagnin.', 'src': [DC_SV, JU_G]},
+    'try': [{'id': 'fr-chateau-chalon', 'why': 'Only vin jaune, and only from this grape', 'src': [JU_G]}, {'id': 'fr-cotes-du-jura', 'why': 'Fresh and traditional styles', 'src': [JU_G]}, {'id': 'ch-paien', 'why': 'The Swiss side, under the name Païen or Heida', 'src': [WP23('Savagnin', 'Savagnin')]}],
+},
+'poulsard-noir': {
+    'also_called': 'Ploussard (around Pupillin)',
+    'grown_in': 'The Jura in France, and a little in Bugey',
+    'say': {'na': 'no checked source gives the sound of Poulsard.', 'src': [WP23('Poulsard', 'Poulsard')]},
+    'taste': {'text': 'Cherry, blackcurrant, sloe and fresh pepper. Very pale, with soft tannins.', 'src': [JU_G, WP23('Poulsard', 'Poulsard')]},
+    'serving': {'text': '11–13 °C, say the Jura growers. That is cool for a red.', 'src': [JU_G]},
+    'food': {'text': 'Cured meats, smoked Morteau sausage or spiced dishes.', 'src': [JU_G]},
+    'food_tags': ['pork', 'spicy'],
+    'history': {'text': 'It is native to the Jura and has grown there since the 15th century. It was once the most planted grape of the region. Its parents are not known.', 'src': [PG23('Poulsard', 'Poulsard'), WP23('Poulsard', 'Poulsard'), VIVC23(9643, 'Poulsard Noir')]},
+    'about': {'text': 'The skins hold so little colour that the red wine can look like a rosé, sometimes with an onion-skin tone. It also goes into rosé and sparkling Crémant. The vine is delicate: it buds early, so spring frost can harm it. France had 257 hectares in 2018. The growers say to drink it within 5 to 8 years.', 'src': [WP23('Poulsard', 'Poulsard'), PG23('Poulsard', 'Poulsard'), JU_G]},
+    'try': [{'id': 'fr-arbois-pupillin', 'why': 'The village that calls it Ploussard', 'src': [WP23('Poulsard', 'Poulsard')]}, {'id': 'fr-arbois', 'why': 'Pale reds from the heart of the Jura', 'src': [WP23('Poulsard', 'Poulsard')]}, {'id': 'fr-bugey', 'why': 'Its small home outside the Jura', 'src': [WP23('Poulsard', 'Poulsard')]}],
+},
+'trousseau-noir': {
+    'also_called': 'Bastardo (Portugal); Merenzao or Maturana Tinta (Spain)',
+    'grown_in': 'Portugal, where most of it grows, the Jura in France, and Spain, Argentina, California and Australia',
+    'say': {'text': 'Trousseau', 'ipa': '[tʁuso] (French)', 'easy': 'troo-SOH', 'src': [WP23('Trousseau_(grape)', 'Trousseau')]},
+    'taste': {'text': 'Red fruit, violet and pepper. Fuller and firmer than Poulsard, with more tannin.', 'src': [JU_G, WP23('Trousseau_(grape)', 'Trousseau')]},
+    'serving': {'text': '13–16 °C, say the Jura growers.', 'src': [JU_G]},
+    'food': {'text': 'Grilled meat, small game in sauce or well-aged cheese.', 'src': [JU_G]},
+    'food_tags': ['meat', 'game', 'cheese'],
+    'history': {'text': 'It comes from eastern France. DNA tests show that one parent is Savagnin; the other is not known. It has grown in Spain and Portugal for at least 200 years, and nobody knows how it got there.', 'src': [PG23('Trousseau', 'Trousseau'), VIVC23(12668, 'Trousseau Noir'), WP23('Trousseau_(grape)', 'Trousseau')]},
+    'about': {'text': 'It ripens late, so in the Jura it gets the warmest gravel soils. The wine is strong and warm, but not always dark. In Portugal, as Bastardo, it is one of the grapes of Port. Portugal has 1,218 hectares, and France had 177 in 2016. The Jura growers say to drink it within ten years.', 'src': [JU_G, PG23('Trousseau', 'Trousseau'), WP23('Trousseau_(grape)', 'Trousseau')]},
+    'try': [{'id': 'fr-arbois', 'why': 'The French home of the grape', 'src': [WP23('Trousseau_(grape)', 'Trousseau')]}, {'id': 'pt-dao', 'why': 'Here it is called Bastardo', 'src': [WP23('Trousseau_(grape)', 'Trousseau')]}, {'id': 'es-ribeira-sacra', 'why': 'Here it is called Merenzao', 'src': [WP23('Trousseau_(grape)', 'Trousseau')]}],
+},
+'mondeuse-noire': {
+    'also_called': 'Mondeuse; Gros Rouge; Maldoux (an old name)',
+    'grown_in': 'Savoy in France, and a little in Switzerland, California, Australia and Argentina',
+    'say': {'text': 'Mondeuse Noire', 'ipa': '[mɔ̃døz nwaʁ] (French)', 'easy': 'mon-DUHZ NWAR', 'src': [WP23('Mondeuse_noire', 'Mondeuse noire')]},
+    'taste': {'text': 'Sour cherry, plum, black pepper and spice. Dark, with firm tannins and fresh acidity.', 'src': [JB_SA, VT_SA, PG23('Mondeuse', 'Mondeuse Noire')]},
+    'serving': {'text': '14–16 °C for one Arbin, says a wine shop, which suggests decanting a young bottle. A French teaching guide gives 12–15 °C for the reds of Savoy.', 'src': [VP_MO, SG_SA]},
+    'food': {'text': 'Savoy sausages, cured meats, red meat, hearty mountain dishes and Tomme cheese, say two wine shops.', 'src': [VP_MO, VT_SA]},
+    'food_tags': ['meat', 'pork', 'cheese'],
+    'history': {'text': 'The first written record is from 1731, under the name Maldoux. The vine catalogue VIVC gives its parents as Mondeuse Blanche and Tressot Noir. Other work is less sure which of the two Mondeuses is the parent. It is also related to Syrah. In California some vines were long taken for Refosco; a mistake put right in 2005.', 'src': [WP23('Mondeuse_noire', 'Mondeuse noire'), VIVC23(7921, 'Mondeuse Noire')]},
+    'about': {'text': 'This is the main red of Savoy. It likes stony slopes with lime, and ripens about three weeks after Chasselas. When it does not get fully ripe, the wine can be sharp. France had 1,066 hectares in 1958, only 173 in 1988, and 298 in 2016. Good bottles age well; one shop says five years or more.', 'src': [PG23('Mondeuse', 'Mondeuse Noire'), WP23('Mondeuse_noire', 'Mondeuse noire'), VP_MO, VT_SA]},
+    'try': [{'id': 'fr-vin-de-savoie-arbin', 'why': 'The best-known village for Mondeuse', 'src': [VT_SA, VP_MO]}, {'id': 'fr-vin-de-savoie-saint-jean-de-la-porte', 'why': 'The other village name for it', 'src': [VT_SA]}, {'id': 'fr-vin-de-savoie', 'why': 'The wider name, where about 12% of the vines are Mondeuse', 'src': [VT_SA]}],
+},
+'altesse': {
+    'also_called': 'Roussette',
+    'grown_in': 'Savoy and Bugey in France',
+    'say': {'text': 'Altesse', 'ipa': '[altɛs] (French)', 'easy': 'al-TESS', 'src': [WP23('Altesse', 'Altesse')]},
+    'taste': {'text': 'Honey, white and yellow fruit, flowers and nuts. Full and rich, but fresh.', 'src': [IN_RO, JB_SA, PG23('Altesse', 'Altesse')]},
+    'serving': {'text': '10–12 °C, say a French teaching guide and the Swedish state wine shop.', 'src': [SG_SA, SB_RO]},
+    'food': {'text': 'Lake fish, crayfish, poultry, grilled white meat or mature cheese, say three wine shops.', 'src': [JB_SA, VT_SA, SB_RO]},
+    'food_tags': ['seafood', 'poultry', 'cheese'],
+    'history': {'text': 'It has been known in Savoy since the 14th century, when its wine was kept for the tables of princes. An old story says that it came from Cyprus, but a French origin is more likely. Its parents are not known.', 'src': [IN_RO, WP23('Altesse', 'Altesse'), VIVC23(354, 'Altesse')]},
+    'about': {'text': 'The name Roussette comes from the reddish colour of the ripe grapes. Wine labelled Roussette de Savoie must be Altesse only. The vine gives small crops and ripens late. France had 129 hectares in 1979 and 398 in 2016. The wine ages well, but no checked source gives a number of years.', 'src': [IN_RO, WP23('Altesse', 'Altesse'), PG23('Altesse', 'Altesse')]},
+    'try': [{'id': 'fr-roussette-de-savoie', 'why': 'Always 100% Altesse', 'src': [IN_RO]}, {'id': 'fr-roussette-de-savoie-marestel', 'why': 'Riper and broader than the other village names', 'src': [IN_RO]}, {'id': 'fr-roussette-du-bugey', 'why': 'The same grape in the hills next door', 'src': [WP23('Altesse', 'Altesse')]}],
+},
+'jacquere': {
+    'grown_in': 'Savoy in France, and a little in Bugey',
+    'say': {'text': 'Jacquère', 'ipa': '[ʒakɛʁ] (French)', 'easy': 'zha-KAIR', 'src': [WP23('Jacqu%C3%A8re', 'Jacquère')]},
+    'taste': {'text': 'Green apple, pear, lemon and white flowers. Very light, dry and crisp.', 'src': [VT_SA, JB_SA, DC_AP]},
+    'serving': {'text': '10–12 °C for white wines from Savoy, says a French teaching guide. No checked source gives a figure for Jacquère alone.', 'src': [SG_SA]},
+    'food': {'text': 'Fondue, raclette, lake fish, oysters, grilled seafood or mountain cheese. Also good before a meal.', 'src': [DC_AP, VT_SA]},
+    'food_tags': ['cheese', 'seafood'],
+    'history': {'text': 'In 1248 part of Mont Granier fell and buried five villages. In time, farmers found that vines, above all Jacquère, would grow on the rubble. Apremont comes from there. DNA tests show that one parent is Gouais Blanc; the other is not known.', 'src': [DC_AP, VIVC23(5604, 'Jacquère')]},
+    'about': {'text': 'It is the most planted grape of Savoy, about half of the vineyard. The vine gives large crops, and the wine has only about 11% alcohol. France has about 1,000 hectares. It is also used for sparkling Crémant de Savoie.', 'src': [VT_SA, DC_AP, WP23('Jacqu%C3%A8re', 'Jacquère'), JB_SA]},
+    'try': [{'id': 'fr-vin-de-savoie-apremont', 'why': 'Grown on the fallen mountain', 'src': [DC_AP]}, {'id': 'fr-vin-de-savoie-abymes-ou-les-abymes', 'why': 'Another village name for this grape', 'src': [VT_SA]}, {'id': 'fr-vin-de-savoie-chignin', 'why': 'A third village known for it', 'src': [VT_SA]}],
+},
+'gringet': {
+    'grown_in': 'Ayze, in the Arve valley of Haute-Savoie, France',
+    'say': {'na': 'no checked source gives the sound of Gringet.', 'src': [WP23('Gringet', 'Gringet')]},
+    'taste': {'text': 'Pear, melon, mandarin, lime and white flowers, with a salty, stony note. Light and lively.', 'src': [AN_GR, JB_SA, PG23('Gringet', 'Gringet')]},
+    'serving': {'text': '10–12 °C in a medium-sized glass, says a wine shop.', 'src': [VN_GR]},
+    'food': {'text': 'Fish, shellfish, soft cheese or tartiflette, a baked dish of potato and cheese, says a wine shop.', 'src': [VN_GR]},
+    'food_tags': ['seafood', 'cheese'],
+    'history': {'text': 'It was first written about in 1766, but it is probably much older. People long thought it was a kind of Savagnin. DNA tests in 2007 showed that it is a grape of its own. Its parents are not known.', 'src': [DC_GR, WP23('Gringet', 'Gringet'), VIVC23(5061, 'Gringet')]},
+    'about': {'text': 'It is very rare: sources give 20 to 25 hectares in the world. Before the vine louse came, Ayze alone had about 600 hectares of vineyard. For a long time Gringet went mostly into sparkling wine. Riper grapes now also give still wines. One shop says that its still wine can improve for several years.', 'src': [AN_GR, DC_GR, PG23('Gringet', 'Gringet'), VN_GR]},
+    'try': [{'id': 'fr-vin-de-savoie-ayze', 'why': 'Almost all of it grows here', 'src': [DC_GR, AN_GR]}],
+},
+})
+
+
 if __name__ == '__main__':
     PRICE_KEY = re.compile(r'price|cost|budget|prix|preis|precio|prezzo', re.I)
     PRICE_VAL = re.compile(r'\b(?:prices?|priced|pricing|per\s+bottle)\b|[€£]\s*\d|\d\s*[€£]|\$\s*\d|\b(?:EUR|USD|GBP)\s*\d|\d\s*(?:EUR|USD|GBP)\b', re.I)
@@ -2231,5 +2363,5 @@ if __name__ == '__main__':
                 no_price(v, f'{where}[{i}]')
     for gid, g in G.items():
         no_price(g, gid)
-    OUT.write_text(json.dumps({'checked': '2026-12-22', 'grapes': G}, ensure_ascii=False, indent=1))
+    OUT.write_text(json.dumps({'checked': '2026-12-23', 'grapes': G}, ensure_ascii=False, indent=1))
     print(len(G), 'grape guides written')
