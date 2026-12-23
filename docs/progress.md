@@ -48,7 +48,7 @@ sessions and are kept as they were written, so where they disagree, the newer se
 - C4b (ta-v10-130): clean English, chunk 3/3. Left: 0 in this country, 370 in all.
 - C4c (ta-v10-131): clean English, chunk 4/4. Left: 0 in this country, 337 in all.
 - C4d (ta-v10-132): clean English, chunk 10/10. Left: 53 in this country, 247 in all.
-- C4e (ta-v10-133): clean English, chunk 2/6.
+- C4e (ta-v10-133): clean English, chunk 3/6.
 
 ## Rule changes of late 2026 (23 Dec, prepared as ta-v10-109)
 
