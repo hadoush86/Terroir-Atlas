@@ -68,6 +68,46 @@
    }
   ]
  },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   138.66527,
+   -34.42373
+  ],
+  "bbox": [
+   138.41527,
+   -34.67373,
+   138.91527,
+   -34.17373
+  ],
+  "sources": [
+   {
+    "url": "https://www.wikidata.org/wiki/Q353997",
+    "title": "Wikidata Q353997: Adelaide Hills (local government area in South Australia)",
+    "publisher": "Wikidata (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Q1538150",
+    "title": "Wikidata Q1538150: Adelaide Plains (local government area in South Australia)",
+    "publisher": "Wikidata (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Q1612687",
+    "title": "Wikidata Q1612687: Clare Valley (region of South Australia)",
+    "publisher": "Wikidata (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Middle of the points of Adelaide Hills, Adelaide Plains and Clare Valley. Position approximate, no defined boundary in the data."
+ },
  "gaps": {
   "items": [
    {

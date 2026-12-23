@@ -42,6 +42,39 @@
    "all content groups"
   ]
  },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   19.86207,
+   46.13017
+  ],
+  "bbox": [
+   19.74207,
+   46.01017,
+   19.98207,
+   46.25017
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/3193678",
+    "title": "Palić (PPL)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://www.geonames.org/3199348",
+    "title": "Horgoš (PPL)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Middle of the points of Палићко and Хоргошко. Position approximate, no defined boundary in the data."
+ },
  "gaps": {
   "items": [
    {

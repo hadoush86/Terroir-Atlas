@@ -67,6 +67,53 @@
    }
   ]
  },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   115.99586,
+   -32.0076
+  ],
+  "bbox": [
+   115.74586,
+   -32.2576,
+   116.24586,
+   -31.7576
+  ],
+  "sources": [
+   {
+    "url": "https://www.wikidata.org/wiki/Q1973683",
+    "title": "Wikidata Q1973683: Peel (administrative region of Western Australia)",
+    "publisher": "Wikidata (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Mundaring,_Western_Australia",
+    "title": "Mundaring, Western Australia",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-23",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://www.geonames.org/7839641",
+    "title": "Swan (ADM2)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Q641419",
+    "title": "Wikidata Q641419: Swan Valley (region in north eastern Perth, Western Australia.)",
+    "publisher": "Wikidata (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Middle of the points of Peel, Perth Hills, Swan District and Swan Valley. Position approximate, no defined boundary in the data."
+ },
  "gaps": {
   "items": [
    {

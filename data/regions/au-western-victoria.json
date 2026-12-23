@@ -67,6 +67,53 @@
    }
   ]
  },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   142.48801,
+   -37.29243
+  ],
+  "bbox": [
+   142.23801,
+   -37.54243,
+   142.73801,
+   -37.04243
+  ],
+  "sources": [
+   {
+    "url": "https://www.wikidata.org/wiki/Q5593940",
+    "title": "Wikidata Q5593940: Grampians (wine-producing region in Victoria, Australia)",
+    "publisher": "Wikidata (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Q5600179",
+    "title": "Wikidata Q5600179: Great Western (town in Victoria, Australia)",
+    "publisher": "Wikidata (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Q14935155",
+    "title": "Wikidata Q14935155: Henty (town in Victoria, Australia)",
+    "publisher": "Wikidata (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Q3411307",
+    "title": "Wikidata Q3411307: Pyrenees (wine region in Victoria, Australia)",
+    "publisher": "Wikidata (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Middle of the points of Grampians, Great Western, Henty and Pyrenees. Position approximate, no defined boundary in the data."
+ },
  "gaps": {
   "items": [
    {

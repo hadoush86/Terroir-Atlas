@@ -67,6 +67,53 @@
    }
   ]
  },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   148.41641,
+   -35.18641
+  ],
+  "bbox": [
+   148.16641,
+   -35.43641,
+   148.66641,
+   -34.93641
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/2177478",
+    "title": "Australian Capital Territory (ADM1)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Q2733575",
+    "title": "Wikidata Q2733575: Gundagai (town in New South Wales, Australia)",
+    "publisher": "Wikidata (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://www.geonames.org/12047274",
+    "title": "Hilltops (ADM2)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Q1444175",
+    "title": "Wikidata Q1444175: Tumbarumba (town in New South Wales, Australia)",
+    "publisher": "Wikidata (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Middle of the points of Canberra District, Gundagai, Hilltops and Tumbarumba. Position approximate, no defined boundary in the data."
+ },
  "gaps": {
   "items": [
    {

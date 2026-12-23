@@ -39,6 +39,53 @@
    "all content groups"
   ]
  },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   20.50804,
+   43.81038
+  ],
+  "bbox": [
+   20.25804,
+   43.56038,
+   20.75804,
+   44.06038
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/792078",
+    "title": "Čačak (PPLA2)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://www.geonames.org/788569",
+    "title": "Ljubić (PPL)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://www.geonames.org/784873",
+    "title": "Trstenik (PPLA3)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://www.geonames.org/789803",
+    "title": "Jelica (MTS)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Middle of the points of Чачански, Љубићко, Трстеничко and Јеличко/Jelica. Position approximate, no defined boundary in the data."
+ },
  "gaps": {
   "items": [
    {

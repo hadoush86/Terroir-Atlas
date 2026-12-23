@@ -39,6 +39,53 @@
    "all content groups"
   ]
  },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   9.52745,
+   47.11781
+  ],
+  "bbox": [
+   9.46745,
+   47.05781,
+   9.58745,
+   47.17781
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/3042074",
+    "title": "Balzers (ADM1)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://www.geonames.org/3042042",
+    "title": "Schaan (ADM1)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://www.geonames.org/3042036",
+    "title": "Triesen (ADM1)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://www.geonames.org/3042031",
+    "title": "Vaduz (ADM1)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Middle of the points of Balzers, Schaan, Triesen and Vaduz. Position approximate, no defined boundary in the data."
+ },
  "gaps": {
   "items": [
    {

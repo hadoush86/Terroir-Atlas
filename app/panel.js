@@ -338,6 +338,8 @@ function glanceRows(r, c, gn, t, cu, sd) {
   const main = g?.principal?.length ? g.principal : null;
   // lead: the grape or grapes the page's own official rules require for all its wines; the longer list stays under Expert
   if (g?.lead?.length && !cu?.grape) rows.push(`<dt>Main grapes</dt><dd>${g.lead.map(esc).join(', ')}&nbsp;<wbr><span class="src">(set by the wine rules; more under Expert)</span></dd>`);
+  // no_lead: the official rules were read and give no share to any one grape, so three names off a long list would mislead
+  else if (g?.no_lead && main && !cu?.grape) rows.push(`<dt>Main grapes</dt><dd>No single lead grape in the wine rules&nbsp;<wbr><span class="src">(the full list is under Expert)</span></dd>`);
   else if (main && !cu?.grape) rows.push(`<dt>Main grapes</dt><dd>${main.slice(0, 3).map(x => esc(g.spec_names?.[x] || gn[x]?.[0] || x.replace(/-/g, ' '))).join(', ')}${main.length > 3 ? `&nbsp;<wbr><span class="src">(top 3; all ${main.length} under Expert)</span>` : ''}</dd>`);
   else if (g?.permitted?.length && g.permitted.length <= 3 && !cu?.grape) rows.push(`<dt>Grapes allowed</dt><dd>${g.permitted.slice(0, 3).map(x => esc(g.spec_names?.[x] || gn[x]?.[0] || x.replace(/-/g, ' '))).join(', ')}</dd>`);
   const sdCol = ['red', 'white', 'rose', 'orange'].filter(k => sd?.colours ? sd.colours.includes(k) : (sd?.wines || []).some(w => colsOf(w).includes(k)));
@@ -1139,7 +1141,7 @@ function legendBase(layers, meta, id) {
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v10-146';
+export const APP_VERSION = 'ta-v10-147';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]

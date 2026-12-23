@@ -43,6 +43,53 @@
    "all content groups"
   ]
  },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   22.08563,
+   43.01236
+  ],
+  "bbox": [
+   21.83563,
+   42.76236,
+   22.33563,
+   43.26236
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/787657",
+    "title": "Niš (PPLA2)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://www.geonames.org/788709",
+    "title": "Leskovac (PPLA2)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://www.geonames.org/784227",
+    "title": "Vranje (PPLA2)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://www.geonames.org/7581803",
+    "title": "Pirot (ADM2)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Middle of the points of Нишки, Лесковачки/Leskovac, Врањски/Vranje and Пиротско. Position approximate, no defined boundary in the data."
+ },
  "gaps": {
   "items": [
    {

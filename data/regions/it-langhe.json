@@ -143,13 +143,15 @@
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [
+   "nebbiolo",
+   "barbera-nera",
+   "dolcetto",
    "viognier",
    "vespolina",
    "cabernet-sauvignon",
    "cabernet-franc",
    "bussanello",
    "persan",
-   "barbera-nera",
    "baratuciat",
    "avarengo",
    "avana",
@@ -161,7 +163,6 @@
    "favorita",
    "durasa",
    "doux-d-henri",
-   "dolcetto",
    "croatina",
    "cortese",
    "cornarea",
@@ -173,7 +174,6 @@
    "neretto-di-bairo",
    "neretta-cuneese",
    "ner-d-ala",
-   "nebbiolo",
    "nascetta",
    "mueller-thurgau-weiss",
    "merlot-noir",
@@ -217,7 +217,8 @@
   "proportion_rules": {
    "text": "Articolo 2 Base ampelografica 1. La denominazione di origine “Langhe” senza alcuna specificazione è riservata al vino rosso o bianco ottenuto da uve provenienti da vigneti composti in ambito aziendale da uno o più vitigni a bacca di colore analogo non aromatici, idonei alla coltivazione nella Regione Piemonte ed iscritti nel Registro Nazionale delle varietà di vite per uve da vino, approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. . 2. La denominazione di origine “Langhe”, seguita da una delle specificazioni di vitigno: Arneis, Barbera, Cabernet Sauvignon, Chardonnay, Dolcetto, Favorita, Freisa, Merlot, Nascetta, Nebbiolo, Pinot Nero, Riesling, Rossese bianco, Sauvignon, è riservata ai vini ottenuti dalle uve provenienti dai vigneti aventi nell’ambito aziendale almeno l’85% dei corrispondenti vitigni; possono concorrere altri vitigni, a bacca di colore analogo, non aromatici, idonei alla coltivazione nella regione Piemonte, fino ad un massimo del 15% . 3. La denominazione di origine \"Langhe\" rosso passito è riservata ai vini ottenuti dalle uve dei vitigni Barbera o Dolcetto o Nebbiolo provenienti dai vigneti aventi nell’ambito aziendale almeno l’85% del corrispondente vitigno; possono concorrere altri vitigni, a bacca di colore analogo, non aromatici, idonei alla coltivazione nella regione Piemonte, fino ad un massimo del 15%. 4. La denominazione di origine \"Langhe\" bianco passito è riservata ai vini ottenuti dalle uve dei vitigni Arneis o Chardonnay o Nascetta o Riesling provenienti dai vigneti aventi nell’ambito aziendale almeno il 60% del corrispondente vitigno; possono concorrere altri vitigni, a bacca di colore analogo, non aromatici, idonei alla coltivazione nella regione Piemonte, fino ad un massimo del 40% iscritti nel Registro Nazionale delle varietà di vite per uve da vino, approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. . 5. La denominazione di origine \"Langhe\" rosato è riservata ai vini ottenuti dalle uve dei vitigni Barbera o Dolcetto o Nebbiolo provenienti dai vigneti aventi nell’ambito aziendale almeno il 60% del corrispondente vitigno; possono concorrere altri vitigni, a bacca di colore analogo, non aromatici, idonei alla coltivazione nella regione Piemonte, fino ad un massimo del 40% iscritti nel Registro Nazionale delle varietà di vite per uve da vino, approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare.. 2",
    "lang": "it"
-  }
+  },
+  "order_basis": "rosato and rosso passito: Barbera, Dolcetto or Nebbiolo; each also a wine of its own at 85%"
  },
  "styles": {
   "eu_categories": [

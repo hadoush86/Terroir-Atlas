@@ -67,6 +67,53 @@
    }
   ]
  },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   144.06486,
+   -35.12181
+  ],
+  "bbox": [
+   143.81486,
+   -35.37181,
+   144.31486,
+   -34.87181
+  ],
+  "sources": [
+   {
+    "url": "https://www.wikidata.org/wiki/Q25182598",
+    "title": "Wikidata Q25182598: Murray Darling (wine region and Australian Geographical Indication)",
+    "publisher": "Wikidata (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Q63528990",
+    "title": "Wikidata Q63528990: Perricoota (parish of Cadell County, New South Wales, Australia)",
+    "publisher": "Wikidata (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Q2155625",
+    "title": "Wikidata Q2155625: Riverina (region of New South Wales, Australia)",
+    "publisher": "Wikidata (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Q2305836",
+    "title": "Wikidata Q2305836: Swan Hill (city in Victoria, Australia)",
+    "publisher": "Wikidata (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Middle of the points of Murray Darling, Perricoota, Riverina and Swan Hill. Position approximate, no defined boundary in the data."
+ },
  "gaps": {
   "items": [
    {

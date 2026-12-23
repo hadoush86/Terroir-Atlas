@@ -143,6 +143,9 @@
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [
+   "manzoni-bianco",
+   "marzemino",
+   "merlot-noir",
    "verdiso",
    "cabernet-sauvignon",
    "cabernet-franc",
@@ -150,9 +153,6 @@
    "glera",
    "manzoni-2-15",
    "chardonnay-blanc",
-   "merlot-noir",
-   "marzemino",
-   "manzoni-bianco",
    "sauvignon-blanc",
    "riesling-weiss",
    "refosco-dal-peduncolo-rosso",
@@ -172,7 +172,8 @@
   "proportion_rules": {
    "text": "Articolo 2 Base ampelografica La denominazione di origine controllata e garantita “Colli di Conegliano” senza altra qualificazione è riservata al vino bianco ottenuto dalle uve provenienti unicamente dai vitigni delle seguenti varietà presenti nei vigneti in ambito aziendale nelle seguenti proporzioni: - Manzoni bianco (I. M. 6.0.13): min. 30%; - Pinot Bianco e/o Chardonnay: min. 30%; - possono concorrere, inoltre, le uve della varietà Sauvignon e/o Riesling (Riesling renano) nella misura massima del 10% ; La denominazione di origine controllata e garantita “Colli di Conegliano” accompagnata obbligatoriamente dalla specificazione tipologica “rosso” è riservata al vino ottenuto dalle uve 1 provenienti unicamente dai vitigni delle seguenti varietà presenti in ambito aziendale nelle seguenti proporzioni: - Cabernet franc, Cabernet sauvignon, Marzemino e Merlot in misura non inferiore al 10% per ciascuna varietà. Il Merlot non può superare in ogni caso il limite massimo del 40%; - possono concorrere inoltre, nella misura massima del 20 % le uve della varietà Incrocio Manzoni 2.15 e/o Refosco p.r.; La denominazione di origine controllata e garantita “Colli di Conegliano” Refrontolo è riservata al vino rosso e rosso passito ottenuto con le uve provenienti dai vitigni delle seguenti varietà presenti nei vigneti in ambito aziendale, nelle seguenti proporzioni, e ubicati all’interno del territorio di cui al successivo art. 3, lettera C): - Marzemino minimo 95%; possono concorrere, inoltre, nella misura massima del 5% le uve provenienti da vitigni a bacca rossa, non aromatici, idonei alla coltivazione nella provincia di Treviso iscritti nel Registro Nazionale delle varietà di vite per uve da vino approvato con D.M. 7 maggio 2004, pubblicato nella Gazzetta Ufficiale n. 242 del 14 ottobre 2004, da ultimo aggiornato con DM 22 aprile 2011, pubblicato nella Gazzetta Ufficiale n. 170 del 23 luglio 2011. La denominazione di origine controllata e garantita “Colli di Conegliano” Torchiato di Fregona è riservata al vino passito bianco ottenuto con le uve provenienti dai vitigni delle seguenti varietà presenti nei vigneti in ambito aziendale nelle seguenti proporzioni e ubicati all’interno del territorio di cui al successivo art. 3, lettera B): - Glera, minimo 30%; - Verdiso, minimo 20%; - Boschera, minimo 25%; - possono concorrere, inoltre, nella misura massima del 15% le uve provenienti da vitigni a bacca bianca, non aromatici, idonei alla coltivazione per la provincia di Treviso, come sopra identificati. -",
    "lang": "it"
-  }
+  },
+  "order_basis": "bianco Manzoni bianco 30%; Refrontolo Marzemino 95%; rosso Merlot 10-40%"
  },
  "styles": {
   "eu_categories": [

@@ -66,6 +66,46 @@
    }
   ]
  },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   149.11537,
+   -33.2375
+  ],
+  "bbox": [
+   148.86537,
+   -33.4875,
+   149.36537,
+   -32.9875
+  ],
+  "sources": [
+   {
+    "url": "https://www.wikidata.org/wiki/Q1138239",
+    "title": "Wikidata Q1138239: Cowra (town in New South Wales, Australia)",
+    "publisher": "Wikidata (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Q59819",
+    "title": "Wikidata Q59819: Mudgee (town in the central west of New South Wales, Australia in the local council area of Mid-Western Regional Council)",
+    "publisher": "Wikidata (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Q580973",
+    "title": "Wikidata Q580973: Orange (city in New South Wales, Australia)",
+    "publisher": "Wikidata (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Middle of the points of Cowra, Mudgee and Orange. Position approximate, no defined boundary in the data."
+ },
  "gaps": {
   "items": [
    {

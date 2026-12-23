@@ -39,6 +39,33 @@
    "all content groups"
   ]
  },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   17.8457,
+   46.95758
+  ],
+  "bbox": [
+   17.7257,
+   46.83758,
+   17.9657,
+   47.07758
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312094.v1",
+    "title": "Wine PDO map (EU_PDO.gpkg), Candiago et al. 2022, Sci Data 9:394, doi:10.1038/s41597-022-01513-0",
+    "publisher": "Candiago S., Tscholl S., Bassani L., Fraga H., Egarter Vigl L. (Eurac Research) - figshare, CC0",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Reconstructed from municipality lists in eAmbrosia specifications; snapshot 2021-11-04"
+   }
+  ],
+  "boundary_note": "Point shared with Balatonfüred-Csopak, the area in the atlas on the same ground. Position approximate, no defined boundary in the data."
+ },
  "gaps": {
   "items": [
    {

@@ -12,6 +12,7 @@ sessions and are kept as they were written, so where they disagree, the newer se
 
 - P0 audit accepted by the reviewer (counts by type and country; nothing deployed). Order: labels and photos/pins first; no mass-fill of pronunciation or food; Tier 5 after the visible polish.
 - P5 labels + first photos (ta-v10-146): Expert notes no longer contradict the general guide shown above them (5,133 pages), 353 pages with label or spacing faults, 18 grape mismatches, own photos for Madeira, Santorini and Pomerol, Prosecco pronunciation, serving and food from the Consorzio. `pipeline/src/p5_labels.py` can be run again; `tools/area_thumbs.py` crops an area's own satellite image round its own point (`th` in data/web/regions.json).
+- ta-v10-147: pins (`pipeline/src/p3_pins.py`): 177 areas, 154 placed, 4 wrong pins corrected, 19 left without a pin (no reliable place found; list in the script). Grapes (`pipeline/src/p5_grapes.py`): 29 pages read by hand: 16 reordered and 2 given a lead from their own rules, 9 say that the rules name no single lead grape (`grapes.no_lead`), 2 already right (Greco di Bianco, Navarra). Locride's Montonico passito now links to Montonico bianco, not Trebbiano.
 
 ## Clear English for the official texts, C1 France (23 Dec, from ta-v10-110)
 

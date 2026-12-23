@@ -69,6 +69,67 @@
    }
   ]
  },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   145.1034,
+   -36.81029
+  ],
+  "bbox": [
+   144.8534,
+   -37.06029,
+   145.3534,
+   -36.56029
+  ],
+  "sources": [
+   {
+    "url": "https://www.wikidata.org/wiki/Q497793",
+    "title": "Wikidata Q497793: Bendigo (regional city in Victoria, Australia)",
+    "publisher": "Wikidata (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Q5588252",
+    "title": "Wikidata Q5588252: Goulburn Valley (sub-region of the Hume region in Victoria, Australia)",
+    "publisher": "Wikidata (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Q1592513",
+    "title": "Wikidata Q1592513: Heathcote (town in Victoria, Australia)",
+    "publisher": "Wikidata (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Nagambie",
+    "title": "Nagambie",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-23",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Q18166048",
+    "title": "Wikidata Q18166048: Strathbogie Ranges (mountains in Australia)",
+    "publisher": "Wikidata (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Alexandra,_Victoria",
+    "title": "Alexandra, Victoria",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-23",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Middle of the points of Bendigo, Goulburn Valley, Heathcote, Nagambie Lakes, Strathbogie Ranges and Upper Goulburn. Position approximate, no defined boundary in the data."
+ },
  "gaps": {
   "items": [
    {

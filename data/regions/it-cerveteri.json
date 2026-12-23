@@ -127,11 +127,11 @@
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [
+   "trebbiano-toscano",
+   "sangiovese",
    "montepulciano",
    "merlot-noir",
-   "malvasia-bianca-di-candia",
-   "sangiovese",
-   "trebbiano-toscano"
+   "malvasia-bianca-di-candia"
   ],
   "principal_source": {
    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -149,7 +149,8 @@
   "proportion_rules": {
    "text": "Articolo 2 Base ampelografica I vini a denominazione di origine controllata «Cerveteri» devono essere ottenuti esclusivamente mediante la vinificazione delle uve prodotte da vigneti situati nella zona indicata nel successivo art. 3 e che, nell'ambito aziendale presentino la seguente composizione ampelografica: - «Cerveteri» bianco: Trebbiano toscano (localmente detto Procanico) per almeno il 50%; Malvasia di Candia fino ad un massimo del 35%; 1 altri vitigni a bacca bianca, idonei alla coltivazione per la Regione Lazio, fino ad un massimo del 15%. - «Cerveteri» rosso: Sangiovese e Montepulciano congiuntamente in misura non inferiore al 60%, con un minimo di presenza dell'uno o dell'altro vitigno non inferiore al 25%; Merlot fino ad un massimo del 35%; altri vitigni a bacca rossa idonei alla coltivazione per la Regione Lazio, fino al 15%; - «Cerveteri» Trebbiano o Procanico Trebbiano toscano (localmente detto Procanico) per almeno l'85%; altri vitigni a bacca bianca, idonei alla coltivazione per la Regione Lazio, fino ad un massimo del 15%.",
    "lang": "it"
-  }
+  },
+  "order_basis": "bianco Trebbiano toscano 50%; rosso Sangiovese and Montepulciano 60%"
  },
  "styles": {
   "eu_categories": [

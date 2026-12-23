@@ -39,6 +39,46 @@
    "all content groups"
   ]
  },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   21.27111,
+   44.96593
+  ],
+  "bbox": [
+   21.02111,
+   44.71593,
+   21.52111,
+   45.21593
+  ],
+  "sources": [
+   {
+    "url": "https://www.geonames.org/784136",
+    "title": "Vršac (PPLA3)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://www.geonames.org/792794",
+    "title": "Bela Crkva (PPLA3)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-16",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Deliblatska_Pe%C5%A1%C4%8Dara",
+    "title": "Deliblatska Peščara",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-23",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Middle of the points of Вршачко/Vrsac, Белоцркванско/Bela Crkva and Делиблатска пешчара/Deliblato Sands. Position approximate, no defined boundary in the data."
+ },
  "gaps": {
   "items": [
    {

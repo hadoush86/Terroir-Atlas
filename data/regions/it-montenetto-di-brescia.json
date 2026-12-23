@@ -75,12 +75,12 @@
    }
   ],
   "principal": [
+   "marzemino",
+   "merlot-noir",
+   "chardonnay-blanc",
    "cabernet-sauvignon",
    "cabernet-franc",
    "barbera-nera",
-   "chardonnay-blanc",
-   "merlot-noir",
-   "marzemino",
    "sangiovese",
    "trebbiano-toscano",
    "trebbiano-romagnolo",
@@ -109,7 +109,8 @@
    "trebbiano-giallo": "Trebbiano Giallo",
    "verdicchio-bianco": "Trebbiano di Soave",
    "pinot-blanc": "Pinot Bianco"
-  }
+  },
+  "order_basis": "red list opens with Marzemino; novello Marzemino, Merlot, Sangiovese 70%; white list opens with Chardonnay"
  },
  "location": {
   "boundary_file": "boundaries/it/it-montenetto-di-brescia.geojson",

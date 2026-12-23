@@ -126,22 +126,22 @@
    "ciliegiolo": "Ciliegiolo",
    "malvasia-bianca-lunga": "Malvasia Bianca Lunga",
    "merlot-noir": "Merlot",
-   "sangiovese": "Prugnolo Gentile",
+   "sangiovese": "Sangiovese",
    "trebbiano-toscano": "Trebbiano Toscano",
    "vermentino": "Vermentino",
    "viognier": "Viognier"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [
-   "viognier",
    "vermentino",
-   "cabernet-sauvignon",
+   "sangiovese",
    "ansonica",
+   "viognier",
+   "cabernet-sauvignon",
    "aleatico",
    "ciliegiolo",
    "merlot-noir",
    "malvasia-bianca-lunga",
-   "sangiovese",
    "trebbiano-toscano"
   ],
   "principal_source": {
@@ -155,7 +155,8 @@
   "proportion_rules": {
    "text": "Articolo 2 (Base ampelografica) 2.1 I vini a denominazione di origine controllata «Val di Cornia» devono essere ottenuti dalle uve prodotte dai vigneti aventi, nell’ambito aziendale, la seguente composizione ampelografica: «Val di Cornia» bianco: Vermentino bianco: minimo il 50% Trebbiano toscano, Ansonica, Viognier e Malvasia bianca lunga, da soli o congiuntamente: massimo il 50%. Possono concorrere alla produzione di detto vino le uve a bacca bianca, da sole o congiuntamente, 1 provenienti da altri vitigni idonei alla coltivazione per la regione Toscana, fino ad un massimo del 15%. «Val di Cornia» rosato: Sangiovese: minimo il 40% Cabernet Sauvignon e Merlot: da soli o congiuntamente, fino ad un massimo del 60% . Possono concorrere alla produzione di detti vini le uve a bacca nera, da sole o congiuntamente, provenienti da altri vitigni idonei alla coltivazione per la regione Toscana, fino ad un massimo del 20%. «Val di Cornia» Ansonica: Ansonica, minimo l’85%. Possono concorrere alla produzione di detto vino le uve a bacca bianca, da sole o congiuntamente, provenienti da altri vitigni idonei alla coltivazione per la regione Toscana, fino ad un massimo del 15%. «Val di Cornia» Vermentino: Vermentino, minimo l’85%. Possono concorrere alla produzione di detto vino le uve a bacca bianca, da sole o congiuntamente, provenienti da altri vitigni idonei alla coltivazione per la regione Toscana, fino ad un massimo del 15%. «Val di Cornia» Cabernet Sauvignon: Cabernet Sauvignon, minimo l’85%. Possono concorrere alla produzione di detto vino le uve a bacca nera, da sole o congiuntamente, provenienti da altri vitigni idonei alla coltivazione per la regione Toscana, fino ad un massimo del 15%. «Val di Cornia» Ciliegiolo: Ciliegiolo, minimo l’85%. Possono concorrere alla produzione di detto vino le uve a bacca nera, da sole o congiuntamente, provenienti da altri vitigni idonei alla coltivazione per la regione Toscana, fino ad un massimo del 15%. «Val di Cornia» Merlot: Merlot, minimo l’85%. Possono concorrere alla produzione di detto vino le uve a bacca nera, da sole o congiuntamente, provenienti da altri vitigni idonei alla coltivazione per la regione Toscana, fino ad un massimo del 15%. «Val di Cornia» Sangiovese: Sangiovese, minimo l’85%. Possono concorrere alla produzione di detto vino le uve a bacca nera, da sole o congiuntamente, provenienti da altri vitigni idonei alla coltivazione per la regione Toscana, fino ad un massimo del 15%. «Val di Cornia» Aleatico passito: Aleatico, 100%. «Val di Cornia» Ansonica passito: Ansonica, minimo l’85%. Possono concorrere alla produzione di detto vino le uve a bacca bianca, da sole o congiuntamente, provenienti da altri vitigni idonei alla coltivazione per la regione Toscana, fino ad un massimo del 2 15%. 2.2 Si riportano nell’allegato 1 i vitigni complementari che possono essere utilizzati per la produzione dei vini a DOC Val di Cornia iscritti nel Registro Nazionale delle varietà di vite per uve da vino approvato con D.M. 7 maggio 2004 pubblicato nella Gazzetta Ufficiale n. 242 del 14 ottobre 2004, e successivi aggiornamenti.",
    "lang": "it"
-  }
+  },
+  "order_basis": "bianco Vermentino 50%; rosato Sangiovese 40%; Ansonica dry and passito 85%"
  },
  "styles": {
   "eu_categories": [

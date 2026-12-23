@@ -62,6 +62,39 @@
    }
   ]
  },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   142.85417,
+   -34.76111
+  ],
+  "bbox": [
+   142.60417,
+   -35.01111,
+   143.10417,
+   -34.51111
+  ],
+  "sources": [
+   {
+    "url": "https://www.wikidata.org/wiki/Q25182598",
+    "title": "Wikidata Q25182598: Murray Darling (wine region and Australian Geographical Indication)",
+    "publisher": "Wikidata (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Q2305836",
+    "title": "Wikidata Q2305836: Swan Hill (city in Victoria, Australia)",
+    "publisher": "Wikidata (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Middle of the points of Murray Darling and Swan Hill. Position approximate, no defined boundary in the data."
+ },
  "gaps": {
   "items": [
    {

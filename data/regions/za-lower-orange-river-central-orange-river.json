@@ -55,6 +55,40 @@
    "all content groups"
   ]
  },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   21.31288,
+   -28.67639
+  ],
+  "bbox": [
+   21.06288,
+   -28.92639,
+   21.56288,
+   -28.42639
+  ],
+  "sources": [
+   {
+    "url": "https://www.wosa.co.za/DocumentLibrary/DownloadDoc/32B8A60F-4513-476E-9CDE-D567DB3B5249",
+    "title": "Production areas defined in terms of the Wine of Origin Scheme (February 2026)",
+    "publisher": "Wines of South Africa (WOSA)",
+    "accessed": "2026-12-12",
+    "tier": "secondary",
+    "note": "The scheme's official list of production areas as republished by the industry body WOSA (linked from https://www.wosa.co.za/The-Industry/Winegrowing-Areas/Winelands-of-South-Africa); the regulator's site (SAWIS / Wine Certification Authority) is unreachable from this build environment. Saved as pipeline/raw/za_wosa/Production_areas_Eng_Afr_Feb26.pdf."
+   },
+   {
+    "url": "https://download.geonames.org/export/dump/ZA.zip",
+    "title": "GeoNames gazetteer, South Africa (ZA.zip)",
+    "publisher": "GeoNames (CC BY 4.0)",
+    "accessed": "2026-12-12",
+    "tier": "secondary"
+   }
+  ],
+  "boundary_note": "Middle of the points of Groblershoop, Grootdrink, Kakamas, Keimoes and Upington. Position approximate, no defined boundary in the data."
+ },
  "gaps": {
   "items": [
    {

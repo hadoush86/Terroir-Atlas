@@ -137,7 +137,7 @@
    "chardonnay-blanc": "Chardonnay",
    "garganega": "Garganega",
    "lagrein": "Lagrein",
-   "lambrusco-a-foglia-frastagliata": "Lambrusco A Foglia Frastagliata",
+   "lambrusco-a-foglia-frastagliata": "Enantio",
    "merlot-noir": "Merlot",
    "nosiola": "Nosiola",
    "pinot-blanc": "Pinot Bianco",
@@ -154,16 +154,17 @@
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [
+   "schiava-grossa",
+   "lambrusco-a-foglia-frastagliata",
+   "pinot-blanc",
    "cabernet-sauvignon",
    "cabernet-franc",
    "garganega",
-   "lambrusco-a-foglia-frastagliata",
    "chardonnay-blanc",
    "nosiola",
    "mueller-thurgau-weiss",
    "merlot-noir",
    "lagrein",
-   "schiava-grossa",
    "schiava-grigia",
    "schiava-gentile",
    "sauvignon-blanc",
@@ -171,7 +172,6 @@
    "teroldego",
    "pinot-noir",
    "pinot-gris",
-   "pinot-blanc",
    "welschriesling"
   ],
   "principal_source": {
@@ -185,7 +185,8 @@
   "proportion_rules": {
    "text": "Art. 2 Base ampelografica La denominazione di origine controllata «Valdadige» è riservata al vino bianco ottenuto dalle uve prodotte dai vigneti aventi, nell'ambito aziendale, la seguente composizione ampelografica: Pinot bianco, Pinot grigio, Riesling italico, Muller Thurgau e Chardonnay, da soli o congiuntamente, in misura non inferiore al 20%. Trebbiano toscano, Nosiola, Sauvignon e Garganega, da soli o congiuntamente, per la differenza. La denominazione di origine controllata «Valdadige» è riservata al vino rosso o rosato ottenuto dalle uve prodotte dai vigneti aventi, nell'ambito aziendale, la seguente composizione ampelografica: Enantio (Lambrusco a foglia frastagliata) e/o Schiave (sottovarietà e sinonimi), minimo 50%; Merlot, Pinot nero, Lagrein, Teroldego, Cabernet Franc e Cabernet Sauvignon, da soli o congiuntamente, per la differenza. La denominazione di origine controllata «Valdadige», con la specificazione di vitigno Chardonnay, Pinot bianco e Pinot grigio è riservata al vino ottenuto dal corrispondente vitigno per almeno l'85%. Possono concorrere le uve provenienti da altri vitigni a bacca bianca, non aromatici, idonei alla coltivazione nelle rispettive province, presenti nei vigneti in ambito aziendale fino ad un massimo del 15%. La denominazione di origine controllata «Valdadige» con la specificazione di vitigno «Schiava» è riservata al vino ottenuto dalle uve del corrispondente vitigno, nella varietà Schiava grossa, Schiava gentile e Schiava grigia, da sole o congiuntamente, per almeno l'85%. Possono concorrere le uve provenienti da altri vitigni a bacca nera, non aromatici, idonei alla coltivazione nelle rispettive province, presenti nei vigneti in ambito aziendale fino ad un massimo del 15%.",
    "lang": "it"
-  }
+  },
+  "order_basis": "rosso Enantio and/or Schiava 50%; bianco Pinot bianco first of its list"
  },
  "styles": {
   "eu_categories": [

@@ -128,20 +128,20 @@
    "malvasia-istriana": "Malvasia Istriana",
    "malvasia-nera-di-brindisi": "Malvasia Nera di Brindisi",
    "pinot-blanc": "Pinot Bianco",
-   "sangiovese": "Prugnolo Gentile",
+   "sangiovese": "Sangiovese",
    "sauvignon-blanc": "Sauvignon",
    "trebbiano-toscano": "Trebbiano Toscano",
    "vermentino": "Vermentino"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [
+   "trebbiano-toscano",
+   "malvasia-bianca-lunga",
+   "sangiovese",
    "vermentino",
    "grechetto-bianco",
    "chardonnay-blanc",
-   "malvasia-bianca-lunga",
    "sauvignon-blanc",
-   "sangiovese",
-   "trebbiano-toscano",
    "pinot-blanc"
   ],
   "principal_source": {
@@ -161,7 +161,8 @@
   "proportion_rules": {
    "text": "Articolo 2 (Base ampelografica) 2.1 I vini a Denominazione di Origine Controllata “Val d’Arbia” devono essere ottenuti dalle uve provenienti da vigneti aventi, nell’ambito aziendale, la seguente composizione ampelografica: «Val d’Arbia» bianco: Trebbiano toscano e Malvasia bianca lunga, da soli o congiuntamente dal 30 al 50% per ciascun vitigno. Possono concorrere alla produzione di detto vino altri vitigni a bacca bianca, non aromatici, idonei alla coltivazione nell’ambito della Regione Toscana 1 «Val d’Arbia» rosato: Sangiovese: minimo 50%. Possono concorrere alla produzione di detto vino, fino ad un massimo del 50% altri vitigni non aromatici, idonei alla coltivazione nell’ambito della Regione Toscana «Val d’Arbia» Chardonnay: Chardonnay: minimo 85%. Possono concorrere alla produzione di detto vino, fino a un massimo del 15% le uve a bacca bianca, non aromatiche, provenienti da altri vitigni idonei alla coltivazione nell’ambito della Regione Toscana. «Val d’Arbia» Grechetto: Grechetto: minimo 85%. Possono concorrere alla produzione di detto vino, fino a un massimo del 15% le uve a bacca bianca, non aromatiche, provenienti da altri vitigni idonei alla coltivazione nell’ambito della Regione Toscana. «Val d’Arbia» Pinot bianco: Pinot bianco: minimo 85%. Possono concorrere alla produzione di detto vino, fino a un massimo del 15% le uve a bacca bianca, non aromatiche, provenienti da altri vitigni idonei alla coltivazione nell’ambito della Regione Toscana. «Val d’Arbia» Sauvignon: Sauvignon: minimo 85%. Possono concorrere alla produzione di detto vino, fino a un massimo del 15 % le uve a bacca bianca, non aromatiche, provenienti da altri vitigni idonei alla coltivazione nell’ambito della Regione Toscana. «Val d’Arbia» Trebbiano: Trebbiano toscano: minimo 85%. Possono concorrere alla produzione di detto vino, fino a un massimo del 15%, le uve a bacca bianca, non aromatiche, provenienti da altri vitigni idonei alla coltivazione nell’ambito della Regione Toscana; «Val d’Arbia» Vermentino: Vermentino: minimo 85%. Possono concorrere alla produzione di detto vino, fino a un massimo del 15 % le uve a bacca bianca, non aromatiche, provenienti da altri vitigni idonei alla coltivazione nell’ambito della Regione Toscana. «Val d’Arbia» Vin Santo e «Val d’Arbia» Vin Santo riserva: Trebbiano toscano e Malvasia: da soli o congiuntamente, fino al 100%; Possono concorrere alla produzione di detti vini, fino a un massimo del 50%, le uve a bacca bianca provenienti da altri vitigni idonei alla coltivazione nell’ambito della Regione Toscana. 2.2 L’adeguamento della composizione ampelografica su base aziendale dei vigneti iscritti allo Schedario Viticolo della Denominazione di Origine Controllata «Val d’Arbia» dovrà essere effettuata entro cinque anni dalla data di entrata in vigore del presente disciplinare di produzione. 2.3 Si riportano nell’allegato 1 i vitigni complementari che possono essere utilizzati per la produzione dei vini a DOC Val d’Arbia iscritti nel Registro Nazionale delle varietà di vite per uve 2 da vino approvato con D.M. 7 maggio 2004 pubblicato nella Gazzetta Ufficiale n. 242 del 14 ottobre 2004, e successivi aggiornamenti.",
    "lang": "it"
-  }
+  },
+  "order_basis": "bianco Trebbiano toscano and Malvasia bianca lunga; rosato Sangiovese 50%"
  },
  "styles": {
   "eu_categories": [

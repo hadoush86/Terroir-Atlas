@@ -130,6 +130,9 @@
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [
+   "greco",
+   "gaglioppo",
+   "greco-nero",
    "muscat-of-alexandria",
    "verdicchio-bianco",
    "calabrese",
@@ -139,11 +142,8 @@
    "ansonica",
    "alicante-42205",
    "aglianico",
-   "gaglioppo",
    "guarnaccia",
    "guardavalle",
-   "greco-nero",
-   "greco",
    "chardonnay-blanc",
    "castiglione",
    "pecorello",
@@ -181,7 +181,8 @@
   "proportion_rules": {
    "text": "Articolo 2 Base ampelografica 1. I vini a denominazione di origine controllata “Lamezia” devono essere ottenuti da uve provenienti da vigneti aventi nell’ambito aziendale le seguenti composizioni ampelografiche: “Lamezia” bianco: Greco B.: minimo 50%; possono concorrere alla produzione di detto vino, fino ad un massimo del 50% le uve a bacca bianca provenienti da altri vitigni idonei alla coltivazione per la Regione Calabria iscritti nel Registro Nazionale delle varietà di vite per uve da vino approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. “Lamezia” rosso, rosato e novello: Gaglioppo e Magliocco da soli o congiuntamente dal 35 al 45%, Greco N. e Marsigliana da soli o congiuntamente dal 25 al 45%; possono concorrere alla produzione di detto vino, fino ad un massimo del 40% le uve a bacca nera provenienti da altri vitigni idonei alla coltivazione per la Regione Calabria iscritti nel Registro Nazionale delle varietà di vite per uve da vino approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. “Lamezia” Greco: Greco B. minimo: 85%; possono concorrere altri vitigni a bacca bianca non aromatici idonei alla coltivazione nella Regione Calabria fino ad un massimo del 15%. “Lamezia” Greco nero: Greco nero minimo: 85%; possono concorrere altri vitigni a bacca nera idonei alla coltivazione nella Regione Calabria fino ad un massimo del 15%. “Lamezia” Gaglioppo: Gaglioppo minimo: 85%; possono concorrere altri vitigni a bacca nera idonei alla coltivazione nella Regione Calabria fino ad un massimo del 15%. “Lamezia” Mantonico: Mantonico minimo: 85%; possono concorrere altri vitigni a bacca nera idonei alla coltivazione nella Regione Calabria fino ad un massimo del 15%. “Lamezia” passito: Greco 50%, Mantonico 35%; possono concorrere altri vitigni a bacca bianca idonei alla coltivazione nella Regione Calabria fino ad un massimo del 15%. “Lamezia” spumante: Greco B. e Mantonico da soli o congiuntamente fino all’85%; possono concorrere altri vitigni a bacca bianca non aromatici idonei alla coltivazione nella Regione Calabria fino ad un massimo del 15%. “Lamezia” spumante rosato: Greco B., Mantonico e Gaglioppo da soli o congiuntamente fino all’85%; possono concorrere altri vitigni a bacca nera non aromatici idonei alla coltivazione nella Regione Calabria fino ad un massimo del 15%. 2",
    "lang": "it"
-  }
+  },
+  "order_basis": "bianco Greco 50%; rosso Gaglioppo and Magliocco 35-45%, Greco nero and Marsigliana 25-45%"
  },
  "styles": {
   "eu_categories": [
