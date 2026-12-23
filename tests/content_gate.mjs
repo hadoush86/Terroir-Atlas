@@ -298,6 +298,7 @@ for (const gid of sampleGrapes) {
 // 5. Exact search ranking check
 await Search.load();
 const EXPECTED_SEARCH = [
+  ['Vouvray', 'region', 'fr-vouvray'], ['Pouilly-Fumé', 'region', 'fr-pouilly-fume'], ['Blanc Fumé', 'region', 'fr-pouilly-fume'], ['Crozes-Hermitage', 'region', 'fr-crozes-hermitage'], ['Crozes', 'region', 'fr-crozes-hermitage'], ['Saint-Joseph', 'region', 'fr-saint-joseph'], ['St Joseph', 'region', 'fr-saint-joseph'],
   ['Commandaria', 'region', 'cy-koumandaria'], ['Thracian Lowlands', 'region', 'bg-trakiyska-nizina'], ['Thracian Valley', 'region', 'bg-trakiyska-nizina'],
   ['Bairrada', 'region', 'pt-bairrada'], ['Lisboa', 'region', 'pt-lisboa'], ['Estremadura', 'region', 'pt-lisboa'], ['Alicante', 'region', 'es-alicante'], ['Fondillon', 'region', 'es-alicante'], ['Calatayud', 'region', 'es-calatayud'],
   ['Kremstal', 'region', 'at-kremstal'], ['Krems', 'region', 'at-kremstal'], ['Südsteiermark', 'region', 'at-sudsteiermark'], ['South Styria', 'region', 'at-sudsteiermark'], ['Mittelrhein', 'region', 'de-mittelrhein'], ['Middle Rhine', 'region', 'de-mittelrhein'],

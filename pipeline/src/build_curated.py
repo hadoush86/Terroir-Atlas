@@ -3124,6 +3124,80 @@ C['fr-aloxe-corton'] = {
     'producers': NO_TIERS8('Aloxe-Corton'),
 }
 
+# Tier 3-1: Loire, Rhône and Languedoc
+import t3_france as s6
+C['fr-vouvray'] = {
+    'checked': '2026-12-23',
+    'wine': 'Vouvray, dry to sweet, still or sparkling', 'colour': 'White only', 'grape': 'Chenin Blanc',
+    'say': SAY4('Vouvray', '/vuvʁɛ/', 'voo-VRAY', 'Vouvray_(wine)', 'Vouvray'),
+    'taste': {'text': 'Citrus, apple, peach, acacia flower and honey.', 'src': [s6.VO_TF, s6.VO_CC]},
+    'style': {'text': 'One grape, many styles: dry, half-dry, sweet, lightly sparkling and sparkling. The label often says which: sec is dry, demi-sec is half-dry, moelleux is sweet.', 'src': [s6.VO_CC, s6.VO_WK]},
+    'grapes': {'text': 'Chenin Blanc. The rules allow up to 5% of a rare local grape, Orbois.', 'src': [s6.VO_CC]},
+    'levels': {'text': 'One protected name, with no ranks. The styles differ by sweetness and by bubbles.', 'src': [s6.VO_CC]},
+    'area': {'text': 'Hills on the north bank of the Loire, just east of the city of Tours. Many cellars are caves cut into the soft white rock.', 'src': [s6.VO_CC]},
+    'temp': {'text': 'Dry at about 8 °C. Half-dry, sweet and sparkling at 11–12 °C.', 'src': [s6.VO_TF]},
+    'glass': WHITE_GLASS,
+    'decant': {'text': 'Half-dry and sweet wines gain from a decanter, says Taste France. It gives no advice for the others.', 'src': [s6.VO_TF]},
+    'age': {'text': 'Dry about 5 years, sweet 10 years or more, and top years for decades. Sparkling wine is for the next few years. Wikipedia gives dry wines from good years 15 to 20.', 'src': [s6.VO_TF, s6.VO_WK]},
+    'food': {'text': 'Dry with fish, seafood and goat cheese. Half-dry with fish or white meat in cream. Sweet with blue cheese, or an apple, pear or almond dessert.', 'src': [s6.VO_TF]},
+    'foods': ['seafood', 'poultry', 'cheese'],
+    'try': [{'id': 'fr-montlouis-sur-loire', 'why': 'The same grape, straight across the river'}, {'id': 'fr-savennieres', 'why': 'Dry, firm Chenin Blanc from further down the Loire'}, {'id': 'fr-coteaux-du-layon', 'why': 'Sweet wine from Chenin Blanc'}],
+    'producers': NO_TIERS8('Vouvray'),
+}
+C['fr-pouilly-fume'] = {
+    'checked': '2026-12-23',
+    'wine': 'Pouilly-Fumé', 'colour': 'White only', 'grape': 'Sauvignon Blanc',
+    'say': SAY4('Pouilly-Fumé', '/puji fyme/', 'poo-YEE foo-MAY', 'Pouilly-Fumé', 'Pouilly-Fumé'),
+    'taste': {'text': 'Grapefruit, green apple, gooseberry and white flowers, with a stony note.', 'src': [s6.PF_TF, s6.PF_CC]},
+    'style': {'text': 'Dry, fresh and elegant. Wines from white clay are fuller, and wines from flint are the most stony.', 'src': [s6.PF_CC]},
+    'grapes': {'text': 'Only Sauvignon Blanc. Pouilly-Fuissé sounds alike, but it is a Chardonnay from Burgundy.', 'src': [s6.PF_CC]},
+    'levels': {'text': 'One protected name, with no ranks. “Blanc Fumé de Pouilly” is the same wine. “Pouilly-sur-Loire” is a different one, from Chasselas.', 'src': [s6.PF_CC]},
+    'area': {'text': 'Seven villages on the right bank of the Loire, facing Sancerre across the river. There were about 1,250 hectares of vines in 2009.', 'src': [s6.PF_CC]},
+    'temp': {'text': '8–10 °C.', 'src': [s6.PF_TF]},
+    'glass': WHITE_GLASS, 'decant': DEC('sauvignon-blanc'),
+    'age': {'text': 'Good young, and it keeps for several years. The growers say it can be interesting after 5 or 10 years, or more.', 'src': [s6.PF_GR]},
+    'food': {'text': 'Seafood, river fish, smoked fish, white meat with lemon or cream, asparagus risotto, or the goat cheese Crottin de Chavignol.', 'src': [s6.PF_TF, s6.PF_GR]},
+    'foods': ['seafood', 'poultry', 'cheese'],
+    'try': [{'id': 'fr-sancerre', 'why': 'The same grape, on the other side of the river'}, {'id': 'fr-menetou-salon', 'why': 'Another fresh Sauvignon Blanc from close by'}, {'id': 'fr-quincy', 'why': 'Lighter Sauvignon Blanc from sandy land to the west'}],
+    'producers': NO_TIERS8('Pouilly-Fumé'),
+}
+C['fr-crozes-hermitage'] = {
+    'checked': '2026-12-23',
+    'wine': 'Crozes-Hermitage', 'colour': 'Red (about 90%) and white', 'grape': 'Syrah, Marsanne, Roussanne',
+    'say': SAY4('Crozes-Hermitage', '/kʁoz ɛʁmitaʒ/', 'krohz air-mee-TAHZH', 'Crozes-Hermitage', 'Crozes-Hermitage'),
+    'taste': {'text': 'Reds: cherry, blackberry and blackcurrant bud, sometimes with flowers and spice. Whites: flowers and fresh fruit.', 'src': [s6.CZ_IR, s6.CZ_GU, s6.CZ_JA]},
+    'style': {'text': 'Reds from the hills in the north are firmer. Those from the flat land in the south are softer and more fruity. Whites are fresh.', 'src': [s6.CZ_WS, s6.CZ_IR]},
+    'grapes': {'text': 'Reds come from Syrah, sometimes with a little Marsanne or Roussanne. Whites come from Marsanne and Roussanne.', 'src': [s6.CZ_IR, s6.CZ_WK]},
+    'levels': {'text': 'One protected name, with no ranks. It is one of the crus, the named top areas of the Rhône, and the largest in the north.', 'src': [s6.CZ_IR]},
+    'area': {'text': 'Eleven villages on the left bank of the Rhône, all around the hill of Hermitage.', 'src': [s6.CZ_IR]},
+    'temp': {'text': 'Reds at 16–18 °C, say two producers. For whites, a general guide: 10–12 °C.', 'src': [s6.CZ_GU, s6.CZ_JA, BIVB_TEMP]},
+    'glass': MIX_GLASS9,
+    'decant': {'text': 'A wine merchant suggests two hours in a carafe for reds aged in barrels.', 'src': [s6.CZ_CM]},
+    'age': {'text': 'INAO calls it a wine to keep for a medium time. Producers suggest about 8 years, and up to 20 for a top red.', 'src': [s6.CZ_IW, s6.CZ_GU, s6.CZ_JA]},
+    'food': {'text': 'Reds with red meat, game or cheese. Whites with scallops, sole or sushi.', 'src': [s6.CZ_GU, s6.CZ_CM]},
+    'foods': ['meat', 'seafood', 'cheese'],
+    'try': [{'id': 'fr-hermitage', 'why': 'The great hill in the middle: deeper wines that keep longer'}, {'id': 'fr-saint-joseph', 'why': 'The same grapes on steep granite across the river'}, {'id': 'fr-cornas', 'why': 'A darker, stronger Syrah from further south'}],
+    'producers': NO_TIERS8('Crozes-Hermitage'),
+}
+C['fr-saint-joseph'] = {
+    'checked': '2026-12-23',
+    'wine': 'Saint-Joseph', 'colour': 'Red (about 90%) and white', 'grape': 'Syrah, Marsanne, Roussanne',
+    'say': SAY4('Saint-Joseph', '/sɛ̃ ʒozɛf/', 'san zho-ZEF', 'Saint-Joseph_AOC', 'Saint-Joseph AOC'),
+    'taste': {'text': 'Reds: ripe fruit, spice, liquorice and forest floor. Whites: white flowers and honey.', 'src': [s6.SJ_CC, s6.SJ_IN]},
+    'style': {'text': 'Reds are elegant, with velvety tannins. Whites are dry but feel rich.', 'src': [s6.SJ_CC]},
+    'grapes': {'text': 'Reds are at least 90% Syrah. Whites are mostly Marsanne, with some Roussanne.', 'src': [s6.SJ_CC]},
+    'levels': {'text': 'One protected name, with no ranks. It is one of the crus, the named top areas of the Rhône.', 'src': [s6.SJ_IN]},
+    'area': {'text': 'A narrow strip of steep hills, about 60 km long, on the right bank of the northern Rhône.', 'src': [s6.SJ_CC]},
+    'temp': {'text': 'Reds at 16–18 °C, whites at 12–14 °C, says a wine shop.', 'src': [s6.SJ_VT]},
+    'glass': MIX_GLASS9,
+    'decant': {'text': 'No need to decant, says a wine shop.', 'src': [s6.SJ_VT]},
+    'age': {'text': 'Usually 3 to 10 years. The best reach about 12, says a wine shop.', 'src': [s6.SJ_VT]},
+    'food': {'text': 'Reds with grilled red meat, game, mushrooms or Comté. Whites with fish in cream, scallops, poultry curry or goat cheese.', 'src': [s6.SJ_VT]},
+    'foods': ['meat', 'poultry', 'seafood', 'cheese'],
+    'try': [{'id': 'fr-crozes-hermitage', 'why': 'The same grapes on the other bank, often softer'}, {'id': 'fr-cote-rotie', 'why': 'Fine, scented Syrah from the steep hills to the north'}, {'id': 'fr-condrieu', 'why': 'The rich white next door, from Viognier'}],
+    'producers': NO_TIERS8('Saint-Joseph'),
+}
+
 # Tier 2-1: sourced and general-guide fills for the rows that were empty
 import t2_gaps
 t2_gaps.apply(C)
