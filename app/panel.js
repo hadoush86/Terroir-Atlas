@@ -340,7 +340,7 @@ function glanceRows(r, c, gn, t, cu, sd) {
   if (g?.lead?.length && !cu?.grape) rows.push(`<dt>Main grapes</dt><dd>${g.lead.map(esc).join(', ')}&nbsp;<wbr><span class="src">(set by the wine rules; more under Expert)</span></dd>`);
   // no_lead: the official rules were read and give no share to any one grape, so three names off a long list would mislead
   else if (g?.no_lead && main && !cu?.grape) rows.push(`<dt>Main grapes</dt><dd>No single lead grape in the wine rules&nbsp;<wbr><span class="src">(the full list is under Expert)</span></dd>`);
-  else if (main && !cu?.grape) rows.push(`<dt>Main grapes</dt><dd>${main.slice(0, 3).map(x => esc(g.spec_names?.[x] || gn[x]?.[0] || x.replace(/-/g, ' '))).join(', ')}${main.length > 3 ? `&nbsp;<wbr><span class="src">(top 3; ${twoLists(g) ? `${main.length} main grapes` : `all ${main.length}`} under Expert)</span>` : ''}</dd>`);
+  else if (main && !cu?.grape) rows.push(`<dt>Main grapes</dt><dd>${main.slice(0, 3).map(x => esc(g.spec_names?.[x] || gn[x]?.[0] || x.replace(/-/g, ' '))).join(', ')}${main.length > 3 ? `&nbsp;<wbr><span class="src">(top 3 of ${twoLists(g) || !g.permitted?.length ? `${main.length} main grapes` : `${main.length} grapes allowed`}; the full list is under Expert)</span>` : ''}</dd>`);
   else if (g?.permitted?.length && g.permitted.length <= 3 && !cu?.grape) rows.push(`<dt>Grapes allowed</dt><dd>${g.permitted.slice(0, 3).map(x => esc(g.spec_names?.[x] || gn[x]?.[0] || x.replace(/-/g, ' '))).join(', ')}</dd>`);
   const sdCol = ['red', 'white', 'rose', 'orange'].filter(k => sd?.colours ? sd.colours.includes(k) : (sd?.wines || []).some(w => colsOf(w).includes(k)));
   if (!cu?.colour && !st?.colours?.length && sdCol.length) rows.push(`<dt>Colour&nbsp;<wbr><span class="typ">official</span></dt><dd>${sdCol.map(x => esc(COLOUR_WORD[x] || x)).join(', ')}&nbsp;<wbr><span class="src">(the wines the official rule book describes)</span></dd>`);
@@ -620,7 +620,11 @@ function winesBlock(w, gn, r, t, heading = 'h3') {
   const st = w.styles, pr = w.producers;
   const out = [];
   if (st?.list?.length) {
-    out.push(`<${heading}>Wines of this appellation</${heading}><ul class="list wines">${st.list.map(x => styleLine(x, gn)).join('')}</ul>
+    // a list of wines each named after a grape reads like a short grape list (Langhe: 15 wines, 59 grapes): say which list this is
+    const all = r?.grapes?.permitted?.length || 0, L = st.list.length;
+    const notGrapes = L > 2 && all > L && st.list.filter(x => x.grapes?.length === 1).length * 2 >= L
+      ? `<p class="note">This is a list of ${L} wines, not of grapes. The rules allow ${all} grapes, and all ${all} are named under Grapes and planting.</p>` : '';
+    out.push(`<${heading}>Wines of this appellation</${heading}>${notGrapes}<ul class="list wines">${st.list.map(x => styleLine(x, gn)).join('')}</ul>
       ${st.main_grapes?.length && !r?.grapes?.principal?.length ? `<p><b>${/leaves its list of main grapes empty/.test(r?.grapes?.note || '') ? 'Grapes named for these wines' : 'Main grapes'}:</b> ${st.main_grapes.map(gr => gr.id ? `<a class="link" href="#/g/${esc(gr.id)}">${esc(gr.name)}</a>` : esc(gr.name)).join(', ')}</p>` : ''}
       ${st.note ? `<p class="note">${escN(st.note)}</p>` : ''}${srcList(st.sources)}`);
   } else if (st?.note) out.push(`<${heading}>Wines of this appellation</${heading}><p class="note">${escN(st.note)}${t ? ' What is planted is shown under Grapes and planting.' : ''}</p>${srcList(st.sources)}`);
@@ -1152,7 +1156,7 @@ function legendBase(layers, meta, id) {
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v10-151';
+export const APP_VERSION = 'ta-v10-152';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]

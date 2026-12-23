@@ -83,6 +83,7 @@
    "aleatico",
    "barbera-bianca",
    "barbera-nera",
+   "bonarda-piemontese",
    "cabernet-franc",
    "cabernet-sauvignon",
    "chardonnay-blanc",
@@ -106,11 +107,10 @@
    "sauvignon-blanc",
    "silvaner-gruen",
    "timorasso",
-   "welschriesling",
-   "bonarda-piemontese"
+   "welschriesling"
   ],
   "unresolved": [],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Piemonte in a minor share, which are not listed here. It names Moscato without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them. 2 names in that list could not be matched to a variety in the atlas: Bonarda, Riesling Renano.",
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Piemonte in a minor share, which are not listed here. It names Moscato without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them. 1 name in that list could not be matched to a variety in the atlas: Bonarda.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -158,14 +158,14 @@
    "pinot-blanc": "Pinot Bianco",
    "pinot-gris": "Pinot Grigio",
    "pinot-noir": "Pinot Nero",
-   "welschriesling": "Riesling Italico",
-   "riesling-weiss": "Riesling Renano",
    "sangiovese": "Sangiovese",
    "sauvignon-blanc": "Sauvignon",
    "silvaner-gruen": "Sylvaner Verde",
    "timorasso": "Timorasso",
    "mueller-thurgau-weiss": "Mueller Thurgau",
-   "bonarda-piemontese": "Bonarda"
+   "bonarda-piemontese": "Bonarda",
+   "riesling-weiss": "Riesling Renano",
+   "welschriesling": "Riesling Italico"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [
@@ -193,7 +193,8 @@
    "barbera-nera",
    "aleatico",
    "welschriesling",
-   "sauvignon-blanc"
+   "sauvignon-blanc",
+   "riesling-weiss"
   ],
   "principal_source": {
    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -204,8 +205,7 @@
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1097_sd0.txt."
   },
   "principal_unresolved": [
-   "Bonarda",
-   "Riesling Renano"
+   "Bonarda"
   ],
   "named_as": {
    "moscato-nero-di-acqui": "Moscato"
@@ -281,8 +281,7 @@
    {
     "what": "Grape names not linked to a variety",
     "names": [
-     "Bonarda",
-     "Riesling Renano"
+     "Bonarda"
     ],
     "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
    },
