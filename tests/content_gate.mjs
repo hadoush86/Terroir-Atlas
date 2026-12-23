@@ -1064,6 +1064,23 @@ for (const f of ['cotes-du-rhone', 'cotes-du-rhone-villages', 'chatillon-en-dioi
   const w = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/regions', f), 'utf8')).official_texts?.wine;
   if (/TENEUR EN SUCRES|COULEUR DES VINS|HEAVY IN|KEEPING IN|COLOU?RANT INTENSITY|COLORING INTENSITY|Red cows/.test(`${w?.original} ${w?.text}`)) hits.push(`t35:${f}: a jumbled table of figures is shown`);
 }
+// ta-v10-108: the same on 19 more French pages; own English for their land texts and for those of the Rhône
+{
+  const more = ['ajaccio', 'alsace', 'bellet', 'bordeaux', 'bourg', 'bourgogne', 'bourgogne-passe-tout-grains', 'collioure', 'cote-de-beaune', 'cote-de-nuits-villages', 'coteaux-bourguignons', 'cotes-de-toul', 'graves-de-vayres', 'limoux', 'macon', 'morey-saint-denis', 'muscat-de-frontignan', 'patrimonio', 'sainte-foy-bordeaux'];
+  const rhone = ['cotes-du-rhone', 'cotes-du-rhone-villages', 'chatillon-en-diois', 'cotes-du-vivarais', 'luberon', 'ventoux', 'rasteau', 'costieres-de-nimes', 'hermitage', 'vinsobres'];
+  for (const id of [...more, ...rhone]) {
+    const t = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/regions', `fr-${id}.json`), 'utf8')).official_texts;
+    if (t.link.translated_by !== 'editorial') hits.push(`v108: ${id}: the land text is machine English`);
+    if (!more.includes(id)) continue;
+    if (t.wine.translated_by !== 'editorial') hits.push(`v108: ${id}: the wine text is machine English`);
+    if (/TENEUR MAXIMALE EN SUCRES|TENEUR MAXIMALE en sucres COULEUR|TITRE ALCOOMÉTRIQUE|COULEUR DES VINS|PARAM[EÈ]TRES? |APPELLATION D’ORIGINE/.test(t.wine.original)) hits.push(`v108: ${id}: a jumbled table of figures is shown`);
+  }
+  // a grape's usual name leads to that grape alone, apart from the 13 pairs that really share one
+  const shared = new Set(['boal|malvasia-fina', 'bianchetta genovese|albarola', 'chasselas|chasselas-rose', 'grolleau|grolleau-gris', 'silvaner|silvaner-rot', 'espadeiro|espadeiro-tinto', 'espadeiro|camaraou-noir', 'schiava|schiava-lombarda', 'verduzzo|verduzzo-trevigiano', 'mtsvane|goruli-mtsvane', 'piquepoul|folle-blanche', 'grechetto|pignoletto', 'ribier|alphonse-lavallee']);
+  const gs = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/web/search.json'), 'utf8')).filter(e => e.k === 'grape');
+  const owner = new Map(gs.map(e => [e.t.toLowerCase(), e.id]));
+  for (const e of gs) for (const n of e.n) if (owner.has(n) && owner.get(n) !== e.id && !e.t.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().startsWith(n) && !shared.has(`${n}|${e.id}`)) hits.push(`v108: ${e.id} is found as ${n}, the usual name of ${owner.get(n)}`);
+}
 // T3-5: nine areas of Australia, New Zealand and South Africa
 const t35Areas = ['au-adelaide-hills', 'au-eden-valley', 'au-mornington-peninsula', 'nz-wairarapa', 'nz-gimblett-gravels', 'za-robertson', 'za-elgin', 'za-walker-bay', 'za-hemel-en-aarde-valley'];
 const t34Grapes = ['chasselas-blanc', 'arvine-petite', 'savagnin-blanc', 'poulsard-noir', 'trousseau-noir', 'mondeuse-noire', 'altesse', 'jacquere', 'gringet'];

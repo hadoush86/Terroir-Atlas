@@ -145,14 +145,16 @@
   {
    "name": "MALBEC",
    "source": "vivc",
-   "search": true,
-   "curated_note": "uncurated VIVC synonym"
+   "search": false,
+   "curated_note": "VIVC lists the name here too, but it is the usual name of another variety, Malbec (VIVC 2889).",
+   "conflicts_with": "VIVC 2889"
   },
   {
    "name": "MERLOT",
    "source": "vivc",
-   "search": true,
-   "curated_note": "uncurated VIVC synonym"
+   "search": false,
+   "curated_note": "VIVC lists the name here too, but it is the usual name of another variety, Merlot (VIVC 7657).",
+   "conflicts_with": "VIVC 7657"
   },
   {
    "name": "MOINARD",

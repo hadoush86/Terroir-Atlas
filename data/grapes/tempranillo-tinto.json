@@ -562,8 +562,9 @@
   {
    "name": "TROUSSEAU",
    "source": "vivc",
-   "search": true,
-   "curated_note": "uncurated VIVC synonym"
+   "search": false,
+   "curated_note": "VIVC lists the name here too, but it is the usual name of another variety, Trousseau (VIVC 12668).",
+   "conflicts_with": "VIVC 12668"
   },
   {
    "name": "ULL DE LLEBRE",

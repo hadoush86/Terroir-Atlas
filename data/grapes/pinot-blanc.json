@@ -284,8 +284,9 @@
   {
    "name": "CHARDONNAY",
    "source": "vivc",
-   "search": true,
-   "curated_note": "uncurated VIVC synonym"
+   "search": false,
+   "curated_note": "VIVC lists the name here too, but it is the usual name of another variety, Chardonnay (VIVC 2455).",
+   "conflicts_with": "VIVC 2455"
   },
   {
    "name": "CHARDONNET PINOT BLANC",

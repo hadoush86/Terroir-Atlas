@@ -297,8 +297,9 @@
   {
    "name": "GAMAY",
    "source": "vivc",
-   "search": true,
-   "curated_note": "uncurated VIVC synonym"
+   "search": false,
+   "curated_note": "VIVC lists the name here too, but it is the usual name of another variety, Gamay (VIVC 4377).",
+   "conflicts_with": "VIVC 4377"
   },
   {
    "name": "GAMAY DEL TRASIMENO",

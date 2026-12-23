@@ -360,8 +360,9 @@
   {
    "name": "VERDEJO",
    "source": "vivc",
-   "search": true,
-   "curated_note": "uncurated VIVC synonym"
+   "search": false,
+   "curated_note": "VIVC lists the name here too, but it is the usual name of another variety, Verdejo (VIVC 12949).",
+   "conflicts_with": "VIVC 12949"
   },
   {
    "name": "VERDEJO NEGRO",

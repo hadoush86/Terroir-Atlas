@@ -115,8 +115,9 @@
   {
    "name": "RIESLING",
    "source": "vivc",
-   "search": true,
-   "curated_note": "uncurated VIVC synonym"
+   "search": false,
+   "curated_note": "VIVC lists the name here too, but it is the usual name of another variety, Riesling (VIVC 10077).",
+   "conflicts_with": "VIVC 10077"
   },
   {
    "name": "RIESLING CLARE",

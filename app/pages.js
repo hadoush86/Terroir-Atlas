@@ -103,6 +103,9 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['23 December 2026', '10.108', ['Eighteen more French pages: jumbled tables of figures are taken out of the French wine texts, and clear summaries replace the machine English: Ajaccio, Bellet, Bordeaux, Bourg, Bourgogne, Bourgogne Passe-tout-grains, Collioure, Côte de Beaune, Côte de Nuits-Villages, Coteaux Bourguignons, Côtes de Toul, Graves de Vayres, Limoux, Mâcon, Morey-Saint-Denis, Muscat de Frontignan, Patrimonio and Sainte-Foy-Bordeaux. Alsace lost only its jumbled tables.',
+    'The texts about the land are now clear English on those eighteen pages, and on Côtes du Rhône Villages, Châtillon-en-Diois, Côtes du Vivarais, Luberon, Ventoux, Rasteau, Costières de Nîmes, Hermitage and Vinsobres.',
+    'A search for a grape no longer brings up a different grape that only shares an old name with it. Savagnin, Trousseau, Merlot, Malbec and Riesling are among those put right.']],
   ['23 December 2026', '10.107', ['Complete pages for nine more regions: Adelaide Hills, Eden Valley and Mornington Peninsula in Australia, Wairarapa and Gimblett Gravels in New Zealand, and Robertson, Elgin, Walker Bay and Hemel-en-Aarde Valley in South Africa. Gimblett Gravels is a new page of its own.',
     'Walker Bay now stands at the town of Hermanus on the map, with a new satellite picture. Its marker used to stand in the sea.',
     'Nine pages in and around the Rhône: jumbled tables of figures are taken out of the French texts, and clear summaries replace the machine English: Côtes du Rhône Villages, Châtillon-en-Diois, Côtes du Vivarais, Luberon, Ventoux, Rasteau, Costières de Nîmes and Hermitage. Côtes du Rhône lost only its jumbled table.',

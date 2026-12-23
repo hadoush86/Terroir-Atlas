@@ -388,8 +388,9 @@
   {
    "name": "TREBBIANO",
    "source": "vivc",
-   "search": true,
-   "curated_note": "uncurated VIVC synonym"
+   "search": false,
+   "curated_note": "VIVC lists the name here too, but it is the usual name of another variety, Trebbiano (VIVC 12628).",
+   "conflicts_with": "VIVC 12628"
   },
   {
    "name": "TURCA DI BARI",
