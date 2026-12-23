@@ -3286,6 +3286,78 @@ C['fr-corbieres'] = {
     'producers': NO_TIERS8('Corbières'),
 }
 
+# Tier 3-2: Italy, from Piedmont to Sardinia
+import t3_italy as s7
+C['it-roero'] = {
+    'checked': '2026-12-23',
+    'wine': 'Roero, red and white', 'colour': 'White (Arneis) and red (Nebbiolo)', 'grape': 'Arneis, Nebbiolo',
+    'say': SAY4('Roero', '/roˈɛːro/', 'ro-EH-ro', 'Roero', 'Roero'),
+    'taste': {'text': 'White: white flowers, peach, apricot and apple, with an almond finish. Red: dark fruit, and spice as it ages.', 'src': [s7.RO_LA, s7.RO_LN]},
+    'style': {'text': 'Whites are dry, delicate and fresh. Reds are fragrant and dry, with good body and some tannin. There is some sparkling Arneis too.', 'src': [s7.RO_SD, s7.RO_LN]},
+    'grapes': {'text': 'White is at least 95% Arneis. Red is at least 95% Nebbiolo. There is far more Arneis: about 1,007 hectares, against 363 of Nebbiolo.', 'src': [s7.RO_IW, s7.RO_DC]},
+    'levels': {'text': 'One name with the top Italian rank, DOCG. Riserva is aged longer: 32 months for red and 16 for white. A named vineyard area may stand on the label.', 'src': [s7.RO_IW, s7.RO_DC]},
+    'area': {'text': 'Nineteen villages in Piedmont, on the left bank of the river Tanaro. Barolo and Barbaresco lie on the other side. The soils are sandy.', 'src': [s7.RO_SD]},
+    'temp': {'text': 'White at 8–10 °C. Red at 18–20 °C, says a regional guide; a wine shop says 16–18 °C.', 'src': [s7.RO_LA, s7.RO_LN, s7.RO_VM]},
+    'glass': MIX_GLASS9, 'decant': NO_DEC9('Roero'),
+    'age': {'text': 'Older reds can age as well as Barolo and Barbaresco, says Decanter. It gives no number of years, and no checked source gives one for the white.', 'src': [s7.RO_DC]},
+    'food': {'text': 'White with fish, fried food, risotto, white meat or fresh cheese. Red with filled pasta, lasagne, roasts or grilled meat.', 'src': [s7.RO_LA, s7.RO_LN]},
+    'foods': ['seafood', 'pasta', 'meat', 'cheese'],
+    'try': [{'id': 'it-langhe', 'why': 'Easy Nebbiolo and Arneis from the hills across the river'}, {'id': 'it-barbaresco', 'why': 'Firmer Nebbiolo from the other bank'}, {'id': 'it-gavi', 'why': 'Another crisp white from Piedmont'}],
+    'producers': NO_TIERS8('Roero'),
+}
+C['it-valtellina-superiore'] = {
+    'checked': '2026-12-23',
+    'wine': 'Valtellina Superiore', 'colour': 'Red only', 'grape': 'Nebbiolo',
+    'say': SAY4('Valtellina', '/valtelˈliːna/', 'val-tel-LEE-na', 'Valtellina', 'Valtellina'),
+    'taste': {'text': 'Cherry, rose and almond.', 'src': [s7.VS_DC]},
+    'style': {'text': 'Mountain Nebbiolo: scented and elegant, with a lighter body, light tannins and high acidity.', 'src': [s7.VS_DC]},
+    'grapes': {'text': 'At least 90% Nebbiolo. People here call it Chiavennasca.', 'src': [s7.VS_SD, s7.VS_IW]},
+    'levels': {'text': 'Superiore has the top Italian rank, DOCG. Five smaller areas may stand on the label: Sassella, Grumello, Inferno, Valgella and Maroggia. Riserva is aged for three years. Sforzato, from dried grapes, is a separate name.', 'src': [s7.VS_SD, s7.VS_IW]},
+    'area': {'text': 'Steep stone terraces in the Alps, close to Switzerland. They face south, 300 to 700 metres high.', 'src': [s7.VS_SD]},
+    'temp': {'text': '18–20 °C, says The Italian Taste.', 'src': [s7.VS_TI]},
+    'glass': RED_GLASS,
+    'decant': {'text': 'Open the bottle a few hours before serving, says The Italian Taste.', 'src': [s7.VS_TI]},
+    'age': {'text': '5 to 6 years, and up to 10 for Riserva, says The Italian Taste.', 'src': [s7.VS_TI]},
+    'food': {'text': 'Roast red meat, venison, game, aged cheese, or pizzoccheri, the local buckwheat pasta with cheese and greens.', 'src': [s7.VS_TI]},
+    'foods': ['meat', 'pasta', 'cheese'],
+    'try': [{'id': 'it-sforzato-di-valtellina', 'why': 'The strong wine of the same valley, from dried Nebbiolo'}, {'id': 'it-gattinara', 'why': 'Another northern Nebbiolo, from the foot of the Alps'}, {'id': 'it-barolo', 'why': 'Nebbiolo at its most powerful'}],
+    'producers': NO_TIERS8('Valtellina Superiore'),
+}
+C['it-lugana'] = {
+    'checked': '2026-12-23',
+    'wine': 'Lugana', 'colour': 'White only', 'grape': 'Turbiana (Trebbiano di Soave)',
+    'say': [{'text': 'Lugana', 'na': 'No checked source gives a pronunciation, and Wikipedia has no page on the wine.', 'src': [s7.LU_IW]}],
+    'taste': {'text': 'Flowers, almond, citrus, hazelnut and a stony note.', 'src': [s7.LU_SD]},
+    'style': {'text': 'Mostly dry, fresh and soft. Superiore and Riserva are fuller. A little sweet and sparkling wine is made too.', 'src': [s7.LU_SD, s7.LU_CO]},
+    'grapes': {'text': 'At least 90% Turbiana. It is the same grape as Verdicchio, and the rules call it Trebbiano di Soave.', 'src': [s7.LU_SD, s7.LU_DC]},
+    'levels': {'text': 'One protected name. Superiore is aged for at least one year and Riserva for two.', 'src': [s7.LU_IW, s7.LU_CO]},
+    'area': {'text': 'Flat clay land on the south shore of Lake Garda, between Lombardy and Veneto.', 'src': [s7.LU_SD]},
+    'temp': {'text': '8–10 °C, or 10–12 °C for fuller wines, says a wine shop.', 'src': [s7.LU_SU]},
+    'glass': WHITE_GLASS, 'decant': NO_DEC9('Lugana'),
+    'age': {'text': 'The growers say 2 to 3 years for basic wine and up to ten for Superiore. Decanter often finds it best at 4 to 5 years.', 'src': [s7.LU_CO, s7.LU_DC]},
+    'food': {'text': 'Fried fish, lake fish, raw fish or seafood pasta. Riserva with turbot, chicken or seafood risotto. Late harvest with cheese.', 'src': [s7.LU_DF]},
+    'foods': ['seafood', 'pasta', 'poultry', 'cheese'],
+    'try': [{'id': 'it-verdicchio-dei-castelli-di-jesi', 'why': 'The same grape under its other name, near the Adriatic'}, {'id': 'it-soave', 'why': 'Another almond-scented white from just to the east'}, {'id': 'it-custoza', 'why': 'A light blend from the hills next door'}],
+    'producers': NO_TIERS8('Lugana'),
+}
+C['it-verdicchio-dei-castelli-di-jesi'] = {
+    'checked': '2026-12-23',
+    'wine': 'Verdicchio dei Castelli di Jesi', 'colour': 'White only', 'grape': 'Verdicchio',
+    'say': SAY4('Verdicchio', '/verˈdikkjo/', 'vair-DEEK-kyo', 'Verdicchio', 'Verdicchio') + SAY4('Jesi', '/ˈjɛːzi/', 'YEH-zee', 'Jesi', 'Jesi'),
+    'taste': {'text': 'Apple, pear, almond and white pepper, with a slightly bitter finish.', 'src': [s7.VJ_DP, s7.VJ_SD]},
+    'style': {'text': 'Dry and fresh, from light to full. There is also sparkling wine, and sweet passito from dried grapes.', 'src': [s7.VJ_SD, s7.VJ_DP]},
+    'grapes': {'text': 'At least 85% Verdicchio. Other white grapes of the region may join it.', 'src': [s7.VJ_SD, s7.VJ_WK]},
+    'levels': {'text': 'Classico comes from the oldest part of the area. Superiore has a lower yield and more alcohol. The still Riserva is a separate name with the top rank, DOCG.', 'src': [s7.VJ_SD, s7.VJ_IW]},
+    'area': {'text': 'Hills along the river Esino in the Marche, between the Apennine mountains and the Adriatic Sea, around the town of Jesi.', 'src': [s7.VJ_SD, s7.VJ_WK]},
+    'temp': {'text': '8–10 °C for simple wine and 10–12 °C for fuller ones, says a wine shop.', 'src': [s7.VJ_SV, s7.VJ_SP]},
+    'glass': WHITE_GLASS, 'decant': NO_DEC9('Verdicchio dei Castelli di Jesi'),
+    'age': {'text': 'A wine shop suggests about 4 years for simple wine and 8 or more for some Superiore. The separate Riserva keeps 2 to 6 years, says the Grana Padano cheese body.', 'src': [s7.VJ_SV, s7.VJ_SP, s7.VJ_GP]},
+    'food': {'text': 'Mixed fried fish, spaghetti with clams, risotto or artichokes. Older wine with lobster, fish stew, pork, chicken or Pecorino.', 'src': [s7.VJ_DP]},
+    'foods': ['seafood', 'pasta', 'veg', 'poultry', 'cheese'],
+    'try': [{'id': 'it-verdicchio-di-matelica', 'why': 'The same grape in a higher valley inland'}, {'id': 'it-castelli-di-jesi-verdicchio-riserva', 'why': 'The top wine of the same hills, aged longer'}, {'id': 'it-lugana', 'why': 'The same grape by Lake Garda'}],
+    'producers': NO_TIERS8('Verdicchio'),
+}
+
 # Tier 2-1: sourced and general-guide fills for the rows that were empty
 import t2_gaps
 t2_gaps.apply(C)

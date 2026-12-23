@@ -13,10 +13,27 @@
   "register_id": "PDO-IT-A1261",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1985,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://italianwinecentral.com/denomination/roero-docg/",
+     "title": "Roero DOCG",
+     "publisher": "Italian Wine Central",
+     "accessed": "2026-12-22",
+     "tier": "secondary"
+    },
+    {
+     "url": "https://www.decanter.com/wine/piedmont/roero-a-renewed-source-of-great-value-nebbiolo/",
+     "title": "Roero: a renewed source of great value Nebbiolo",
+     "publisher": "Decanter",
+     "accessed": "2026-12-22",
+     "tier": "reliable"
+    }
+   ],
+   "note": "DOC recognised on 18 March 1985, and DOCG since 2004. The EU document gives only the date of the EU listing."
   },
-  "governing_body": null,
+  "governing_body": "Consorzio di Tutela Roero",
   "eu_protection_date": "1996-11-15",
   "national_tier": "DOCG",
   "tier_note": "Denominazione di origine controllata e garantita, Italy's top tier; registered in the EU as a PDO.",
@@ -84,7 +101,7 @@
    "nebbiolo"
   ],
   "unresolved": [],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Piemonte in a minor share, which are not listed here. Main grapes as the single document lists them.",
+  "note": "Red wine: at least 95% Nebbiolo. White and sparkling wine: at least 95% Arneis. Up to 5% may come from other grapes of the same colour, which are not listed here.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -141,9 +158,30 @@
   "rules": {
    "max_yield_hl_ha": 70.0,
    "max_yield_kg_ha": 10000.0,
-   "min_planting_density_vines_ha": 3500.0
+   "min_planting_density_vines_ha": 3500.0,
+   "ageing": [
+    {
+     "term": "Red",
+     "rule": "20 months, 6 of them in wood; Riserva 32 months, 6 in wood"
+    },
+    {
+     "term": "White",
+     "rule": "Riserva at least 16 months; with a named vineyard area at least 4 months"
+    },
+    {
+     "term": "Yield",
+     "rule": "At most 56 hl per hectare for red and 70 for white"
+    }
+   ]
   },
   "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/29438",
+    "title": "Roero: single document (in Italian)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
     "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
@@ -156,11 +194,11 @@
  },
  "official_texts": {
   "wine": {
-   "text": "Roero Short text description The Denomination Roero is reserved for red wine obtained from the wine making of Nebbiolo grapes. Color: ruby red or garnet; Odore: fruity characteristic with possible hint of wood; Taste: dry, good body, harmonic and possibly tannic Total minimum alcoholic strength: 12.50 % vol. Minimum non-reducer extract: 22,00 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Alcoholic title 12,00 effective minimum (in % vol): Minimum total acidity: 4.5 grams per litre expressed in tartaric acid Maximum volatile acidity (in milliquivalents per liter): Maximum sulphur dioxide (in milligrams per liter): Roero Arneis Short text description The Roero name includes the Arneis type, which is obtained from the vinification of the same vine, which is native to the area. Color: straw yellow; Odore: delicate, fresh, with possible hint of wood; Flavour: elegant harmonious and possibly tannic. Minimum total volume alcoholic strength: 11,00 % vol. Minimum non-reducer extract: 15,00 g/l. ...",
+   "text": "Red Roero comes from Nebbiolo. It is ruby or garnet, dry and fruity, with good body. It may show tannin and a touch of wood.\n\nWhite Roero comes from Arneis. It is straw yellow, delicate and fresh, with an elegant taste.\n\nSparkling Arneis is straw yellow and fresh. It can recall yeast, bread crust and vanilla, and it runs from bone dry to sweet.",
    "original": "Roero Breve descrizione testuale La Denominazione Roero è riservata al vino rosso ottenuto dalla vinificazione delle uve Nebbiolo. Colore: rosso rubino o granato; Odore: fruttato caratteristico con eventuale sentore di legno; Sapore: asciutto, di buon corpo, armonico ed eventualmente tannico Titolo alcolometrico volumico totale minimo: 12,50 % vol. Estratto non riduttore minimo: 22,00 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico 12,00 effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Roero Arneis Breve descrizione testuale La denominazione Roero, comprende al suo interno la tipologia Arneis, che è ottenuta dalla vinificazione del medesimo vitigno, che è autoctono della zona. Colore: giallo paglierino; Odore: delicato, fresco, con eventuale sentore di legno; Sapore: elegante armonico ed eventualmente tannico. Titolo alcolometrico volumico totale minimo: 11,00 % vol. Estratto non riduttore minimo: 15,00 g/l. …",
    "lang": "it",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -168,16 +206,16 @@
      "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
      "accessed": "2026-12-12",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1261_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1261_sd0.txt. Translated for this atlas from the official Italian text; the original is shown alongside."
     }
    ]
   },
   "link": {
-   "text": "ROMAN The Roero Territory extends to the golden left of the Tanaro River. The soils of this area derive from the dismantling and mixing of overlapping layers of different origin, deposited in remote times by the retreat of the Padano sea. The Nebbiolo vine has well adapted on the steepest slopes of the hills, in the most lean and sandy soils, where you get a fragrant and fragrant wine. Since 1400 is a white berry vine: the Arneis. Thanks to the rocks of the Roero, soft and permeable soils where the sandy layers are broken by marl, the Arneis acquires subtle and elegant aromas that recall white flowers and fresh fruit.",
+   "text": "The Roero hills rise on the left bank of the river Tanaro, in the province of Cuneo. The area takes in 19 villages.\n\nA sea once covered this land, the ancient Padano sea. As it drew back, it left layers of sand and marl, now mixed together.\n\nNebbiolo stands on the steepest slopes, in thin, sandy soil. There it gives a fragrant wine. Arneis likes the soft, dry sands between the layers of marl. They bring out scents of white flowers and fresh fruit.",
    "original": "ROERO Il Territorio del Roero si estende alla sinistra orografica del fiume Tanaro. I suoli di quest’area derivano dallo smantellamento e dal rimescolamento di strati sovrapposti di diversa provenienza, depositatisi in tempi remoti dal ritirarsi del mare Padano. Il vitigno Nebbiolo si è ben adattato sui versanti più ripidi delle colline, nei terreni più magri e sabbiosi, dove si ottiene un vino fragrante e profumato. Fin dal 1400 viene un vitigno a bacca bianca: l’Arneis. Grazie alle arenarie siccitose del Roero, terreni soffici e permeabili dove gli strati sabbiosi sono inframmezzati da marne, l’Arneis acquista profumi sottili ed eleganti che richiamano i fiori bianchi e frutta fresca.",
    "lang": "it",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -185,19 +223,69 @@
      "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
      "accessed": "2026-12-12",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1261_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1261_sd0.txt. Translated for this atlas from the official Italian text; the original is shown alongside."
     }
    ]
   }
  },
  "gaps": {
-  "items": [
+  "items": [],
+  "checks": [],
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "Nebbiolo is named in papers from Canale, in the Roero, as early as 1303. The white grape Arneis has grown here since the 15th century. It nearly vanished, because growers preferred Nebbiolo. In 1967 the winemaker Alfredo Currado made a dry wine from Arneis alone, and others followed. The red name came first, in 1985, and the top rank in 2004.",
+  "key_dates": [
    {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1996-11-15; that is the register's date, often later than the name's own history."
+    "year": 1303,
+    "event": "Nebbiolo is named in Canale"
+   },
+   {
+    "year": 1967,
+    "event": "Alfredo Currado makes a modern dry Arneis"
+   },
+   {
+    "year": 1985,
+    "event": "Roero becomes a DOC"
+   },
+   {
+    "year": 2004,
+    "event": "Roero becomes a DOCG"
+   },
+   {
+    "year": 2017,
+    "event": "134 named vineyard areas are listed"
    }
   ],
-  "checks": [],
-  "checked": "2026-12-15"
+  "sources": [
+   {
+    "url": "https://www.decanter.com/wine/piedmont/roero-a-renewed-source-of-great-value-nebbiolo/",
+    "title": "Roero: a renewed source of great value Nebbiolo",
+    "publisher": "Decanter",
+    "accessed": "2026-12-22",
+    "tier": "reliable"
+   },
+   {
+    "url": "https://langhe.net/en/wines/docg-roero-arneis/",
+    "title": "Roero Arneis DOCG",
+    "publisher": "Langhe.net (regional guide)",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/29438",
+    "title": "Roero: single document (in Italian)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://italianwinecentral.com/denomination/roero-docg/",
+    "title": "Roero DOCG",
+    "publisher": "Italian Wine Central",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   }
+  ]
  }
 }

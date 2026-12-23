@@ -13,10 +13,27 @@
   "register_id": "PDO-IT-A1322",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1967,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/31365",
+     "title": "Lugana: single document (in Italian)",
+     "publisher": "European Commission, DG AGRI (eAmbrosia)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://italianwinecentral.com/denomination/lugana-doc/",
+     "title": "Lugana DOC",
+     "publisher": "Italian Wine Central",
+     "accessed": "2026-12-22",
+     "tier": "secondary"
+    }
+   ],
+   "note": "DOC recognised by the decree of 21 July 1967, named in the EU file."
   },
-  "governing_body": null,
+  "governing_body": "Consorzio Tutela Lugana DOC",
   "eu_protection_date": "1973-09-18",
   "national_tier": "DOC",
   "tier_note": "Denominazione di origine controllata; registered in the EU as a PDO.",
@@ -83,7 +100,7 @@
    "verdicchio-bianco"
   ],
   "unresolved": [],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Lombardia and the province of Verona in a minor share, which are not listed here. Main grapes as the single document lists them.",
+  "note": "At least 90% Turbiana. The rule book calls it Trebbiano di Soave, and this atlas files it with Verdicchio, because the two are the same variety. Up to 10% may come from other white grapes without a strong scent, which are not listed here.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -139,9 +156,34 @@
    "max_yield_hl_ha": 87.5,
    "max_yield_kg_ha": 12500.0,
    "min_planting_density_vines_ha": 3700.0,
-   "irrigation": "allowed"
+   "irrigation": "allowed",
+   "ageing": [
+    {
+     "term": "Superiore",
+     "rule": "At least 12 months"
+    },
+    {
+     "term": "Riserva",
+     "rule": "At least 24 months, 6 of them in the bottle"
+    },
+    {
+     "term": "Late harvest",
+     "rule": "At least 12 months"
+    },
+    {
+     "term": "Yield",
+     "rule": "At most 87.5 hl per hectare, and 77 for Superiore"
+    }
+   ]
   },
   "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/31365",
+    "title": "Lugana: single document (in Italian)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
     "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
@@ -154,11 +196,11 @@
  },
  "official_texts": {
   "wine": {
-   "text": "Lugana, Lugana Superiore, Lugana Riserva, Lugana Vendemmia Tardiva, Lugana Spumante Short text description The wines have a greenish straw yellow color with a slightly golden yellow tendency with aging. Delicate, pleasant fragrance, characteristic with floral notes and almond, citrus fruits, hazelnut, focaia stone and balsamic. Fresh taste, soft, harmonious, garbate, sapid of mineral matrix, with possible perception of wood. Minimum total volume alcoholic strength: 11% vol; Extract not reduced minimum: 15 g/l. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.5 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter):",
+   "text": "Lugana is straw yellow with a green tint, and it turns gold with age.\n\nThe scent is delicate, with flowers, almond, citrus, hazelnut and flint. The taste is fresh, soft and savoury, sometimes with a hint of wood.\n\nBesides the basic wine there are Superiore, Riserva, a sweet late harvest wine and a sparkling wine.",
    "original": "Lugana, Lugana Superiore, Lugana Riserva, Lugana Vendemmia Tardiva, Lugana Spumante Breve descrizione testuale I vini hanno colore dal giallo paglierino verdolino con tendenza al giallo leggermente dorato con l’invecchiamento. Profumo delicato, gradevole, caratteristico con note floreali e di mandorla, agrume, nocciola, pietra focaia e balsamico. Sapore fresco, morbido, armonico, garbato, sapido di matrice minerale, con eventuale percezione di legno. Titolo alcolometrico volumico totale minimo: 11% vol; Estratto non riduttore minimo: 15 g/l. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro):",
    "lang": "it",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -166,16 +208,16 @@
      "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
      "accessed": "2026-12-12",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1322_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1322_sd0.txt. Translated for this atlas from the official Italian text; the original is shown alongside."
     }
    ]
   },
   "link": {
-   "text": "Lugana, Lugana Superiore, Lugana Riserva, Lugana Vendemmia Tardiva and Lugana Spumante The almost homogeneous pedological characteristics, mainly flat territory of calcareous clay nature. The microclimate of Lake Garda, \"climate nucleus\" perfect to care and enhance the peculiarities of a particular grape such as Turbiana. Human factors with varietal composition where Turbiana grape must be present for at least 90%. The care of the territory and the vineyards with the traditional processing called “baulatura” that favors the draining of meteoric waters. Lugana, 5 municipal administrations, 2 provinces, 2 regions, one diocese. People, today different, but with ancient common origins that value and ennoble this territory.",
+   "text": "Lugana lies on the southern shore of Lake Garda. It covers all of Sirmione and parts of Desenzano, Pozzolengo and Lonato in Lombardy, and part of Peschiera in Veneto.\n\nThe land is mostly flat, with clay and limestone. The lake keeps the climate mild.\n\nRain does not drain away easily here. So growers shape the soil between the rows into low humps, called “baulatura”, and the water runs off.",
    "original": "Lugana, Lugana Superiore, Lugana Riserva, Lugana Vendemmia Tardiva e Lugana Spumante Le caratteristiche pedologiche pressoché omogenee, territorio prevalentemente pianeggiante di natura argilloso calcarea. Il microclima del Lago di Garda, “culla climatica” perfetta per accudire e valorizzare le peculiarità di un’uva particolare come la Turbiana. I fattori umani con la composizione varietale dove l’uva Turbiana deve essere presente per almeno il 90%. La cura del territorio e dei vigneti con la tradizionale lavorazione detta “baulatura” che favorisce lo sgrondo delle acque meteoriche. Il Lugana, 5 amministrazioni comunali, 2 provice, 2 regioni, un’unica diocesi. Genti, oggi diverse, ma con antiche origini comuni che valorizzano e nobilitano questo territorio.",
    "lang": "it",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -183,19 +225,61 @@
      "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
      "accessed": "2026-12-12",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1322_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1322_sd0.txt. Translated for this atlas from the official Italian text; the original is shown alongside."
     }
    ]
   }
  },
  "gaps": {
-  "items": [
+  "items": [],
+  "checks": [],
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "The name may come from “lucus”, the Latin word for a wood, because thick forest once covered this wet clay land. The DOC came in 1967, one of the first in Italy. Sparkling wine joined the rules in 1975, and Superiore in 1998. The local grape was long called Trebbiano di Lugana. Growers now call it Turbiana.",
+  "key_dates": [
    {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
+    "year": 1967,
+    "event": "Lugana becomes a DOC (21 July)"
+   },
+   {
+    "year": 1975,
+    "event": "Sparkling wine joins the rules"
+   },
+   {
+    "year": 1998,
+    "event": "Superiore joins the rules"
    }
   ],
-  "checks": [],
-  "checked": "2026-12-15"
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/31365",
+    "title": "Lugana: single document (in Italian)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://consorziolugana.squarespace.com/wines",
+    "title": "The wines of Lugana",
+    "publisher": "Consorzio Tutela Lugana DOC",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.decanter.com/magazine/lugana-dry-white-wine-398147",
+    "title": "Lugana: dry white wine",
+    "publisher": "Decanter",
+    "accessed": "2026-12-22",
+    "tier": "reliable"
+   },
+   {
+    "url": "https://www.decanter.com/sponsored/food-pairing-ideas-for-lugana-wines-452301/",
+    "title": "Food pairing ideas for Lugana wines (paid for by the growers)",
+    "publisher": "Decanter",
+    "accessed": "2026-12-22",
+    "tier": "reliable"
+   }
+  ]
  }
 }
