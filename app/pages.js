@@ -103,6 +103,7 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['23 December 2026', '10.133', ['The last 53 Greek pages now read in clear English, with the official original kept under each text. Greece is finished.']],
   ['23 December 2026', '10.132', ['Ninety Greek pages now read in clear English, with the official original kept under each text. Colour and serving lines were added where the rule book gives the colours. German grape names lost their list numbers, Schleswig-Holstein gained rosé and Saale-Unstrut now lists 14 main grapes of 62 allowed.']],
   ['23 December 2026', '10.131', ['Portugal: the official wine and land texts of all 33 pages are rewritten in clear English, and the Colour line is completed on 14 of them']],
   ['23 December 2026', '10.130', ['Clear English on all 22 Austrian areas, with the original German text one tap away, and the full list of wine colours on three of them.']],
