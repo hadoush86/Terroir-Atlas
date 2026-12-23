@@ -1237,6 +1237,15 @@ for (const gid of [...b12Grapes, ...b13Grapes, ...b14Grapes, ...b15Grapes, ...b1
   }
 }
 
+// the rosé line of the Provence wine board is local advice in Provence only; elsewhere it says that it is a general guide
+{
+  const Panel = await import(`${ROOT}/app/panel.js`);
+  for (const [id, far] of [['fr-bandol', false], ['fr-palette', false], ['fr-saint-mont', true], ['fr-ventoux', true]]) {
+    const h = await Panel.regionSheet(id, null), all = h.split('as the Provence wine board advises').length - 1, said = h.split('General guide, not a local rule: 8–10 °C').length - 1;
+    if (all !== 2 || said !== (far ? 2 : 0)) hits.push(`rose:${id}: the rosé line ${far ? 'does not say that it is a general guide' : 'is not the local one'}`);
+  }
+}
+
 if (hits.length) {
   console.error(`Content gate: ${hits.length} item(s) must not be published:\n` + hits.slice(0, 60).join('\n'));
   process.exit(1);

@@ -349,6 +349,9 @@ function glanceRows(r, c, gn, t, cu, sd) {
 const BIVB_TEMP = { url: 'https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-temperature/serving-temperature-revealing-aromas,3465,17603.html', title: 'Serving temperature, revealing aromas (general guide by wine type)', publisher: 'BIVB (Burgundy wine board), bourgogne-wines.com', accessed: '2026-12-17', tier: 'reliable' };
 const BIVB_GLASS = { url: 'https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-kind-of-glass/choosing-the-right-wine-glass-for-an-intense-tasting-experience,3464,17602.html', title: 'Choosing the right wine glass (general guide)', publisher: 'BIVB (Burgundy wine board), bourgogne-wines.com', accessed: '2026-12-17', tier: 'reliable' };
 const CIVP_ROSE = { url: 'https://www.vinsdeprovence.com/en/a-table-neutral/les-5-regles-pour-un-aperitif-rose-reussi', title: 'The 5 rules of a successful rosé aperitif (temperature and glass)', publisher: 'CIVP (Provence wine board), vinsdeprovence.com', accessed: '2026-12-23', tier: 'official' };
+// the areas of Provence, where that line is local advice; everywhere else it is only a general guide, and says so
+const PROVENCE = new Set(['fr-cotes-de-provence', 'fr-cotes-de-provence-la-londe', 'fr-cotes-de-provence-sainte-victoire', 'fr-coteaux-d-aix-en-provence', 'fr-coteaux-varois-en-provence', 'fr-les-baux-de-provence', 'fr-bandol', 'fr-bellet', 'fr-cassis', 'fr-palette', 'fr-pierrevert',
+  'fr-alpes-de-haute-provence', 'fr-alpes-maritimes', 'fr-alpilles', 'fr-maures', 'fr-mont-caume', 'fr-pays-des-bouches-du-rhone', 'fr-var']);
 const SERVE = {
   sparkling: ['Sparkling', '6–8 °C, in a narrow glass such as a flute, which keeps the bubbles and aromas longer.'],
   white: ['White', '10–12 °C for lively, fruity whites, 12–14 °C for fuller ones, in a glass with a narrower bowl than a red-wine glass.'],
@@ -365,7 +368,8 @@ function generalServeRows(r, sd) {
     ...(!w.length ? (sd?.colours || st?.colours || []) : []),
     ...(!w.length && (st?.eu_categories || []).some(x => /sparkling/i.test(x)) ? ['sparkling'] : [])]);
   const on = ['sparkling', 'white', 'rose', 'red'].filter(k => kinds.has(k));
-  return on.length ? `<dl>${on.map(k => `<dt>${SERVE[k][0]}</dt><dd>${SERVE[k][1]}</dd>`).join('')}</dl>${srcList([...(on.some(k => k !== 'rose') ? [BIVB_TEMP, BIVB_GLASS] : []), ...(on.includes('rose') ? [CIVP_ROSE] : [])])}` : '';
+  const far = !PROVENCE.has(r.id);
+  return on.length ? `<dl>${on.map(k => `<dt>${SERVE[k][0]}</dt><dd>${k === 'rose' && far ? 'General guide, not a local rule: ' : ''}${SERVE[k][1]}</dd>`).join('')}</dl>${srcList([...(on.some(k => k !== 'rose') ? [BIVB_TEMP, BIVB_GLASS] : []), ...(on.includes('rose') ? [far ? { ...CIVP_ROSE, title: `${CIVP_ROSE.title}: a general guide here, not a local rule` } : CIVP_ROSE] : [])])}` : '';
 }
 const COLOUR_WORD = { red: 'Red', white: 'White', rose: 'Rosé', orange: 'Amber (orange)' };
 /** One wine type as the specification names it: colour, then sweetness or style (e.g. "Red, naturally semi-sweet"). */

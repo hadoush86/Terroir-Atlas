@@ -71,7 +71,7 @@ def parse():
             where = f'{f.name}:{n}'
             if line.startswith('def '):
                 k, v = line[4:].split(':', 1)
-                defs[k.strip()] = v.strip()
+                defs[k.strip()] = re.sub(r'\{(\w+)\}', lambda x: defs[x[1]], v.strip())   # a shared sentence may hold others
             elif line.startswith('## '):
                 cur = pages.setdefault(line[3:].strip(), {'t': collections.defaultdict(list), 'cut': [], 'num': collections.defaultdict(set), 'same': {}, 'where': where})
             else:
@@ -81,6 +81,8 @@ def parse():
                 k, v = m.groups()
                 if k in KEY:
                     cur['t'][k].append(re.sub(r'\{(\w+)\}', lambda x: defs[x[1]], v))
+                    if '{' in cur['t'][k][-1]:
+                        sys.exit(f'{where}: a shared sentence was not filled in')
                 elif k.startswith('same'):
                     cur['same'][k[-1]] = v.strip()
                 elif k.startswith('+num'):
