@@ -365,7 +365,7 @@ function generalServeRows(r, sd) {
   const w = sd?.wines || [], st = r.styles;
   const still = w.filter(x => !SWEET_KINDS.has(x.kind));
   const kinds = new Set([...(w.length ? still : []).flatMap(x => (x.kind === 'sparkling' || x.kind === 'semi-sparkling') ? ['sparkling'] : sd.colours || colsOf(x)),
-    ...(!w.length && !SWEET_KINDS.has(sd?.colours_kind) ? (sd?.colours || st?.colours || []) : []),
+    ...(!w.length && !SWEET_KINDS.has(sd?.colours_kind) ? (sd?.colours || st?.serve_colours || st?.colours || []) : []),
     ...(!w.length && (st?.eu_categories || []).some(x => /sparkling/i.test(x)) ? ['sparkling'] : [])]);
   const on = ['sparkling', 'white', 'rose', 'red'].filter(k => kinds.has(k));
   const far = !PROVENCE.has(r.id);
@@ -1137,7 +1137,7 @@ function legendBase(layers, meta, id) {
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v10-118';
+export const APP_VERSION = 'ta-v10-119';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]
