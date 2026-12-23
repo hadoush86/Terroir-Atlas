@@ -123,6 +123,9 @@ def released():
     return out
 
 
+LAND = json.loads((ROOT / 'pipeline/config/land_originals.json').read_text())
+
+
 def main():
     check = '--check' in sys.argv
     pages, bad, done = parse(), [], collections.Counter()
@@ -141,6 +144,8 @@ def main():
         raw = path.read_text()
         d = json.loads(raw)
         for k, paras in p['t'].items():
+            if k == 'l' and rid in LAND and 'link' not in d.get('official_texts', {}):   # the stored extract had no land section: take it from the official document
+                d.setdefault('official_texts', {})['link'] = json.loads(json.dumps(LAND[rid]))
             t = d['grapes'].get('proportion_rules') if k == 'g' else d.get('official_texts', {}).get(KEY[k])
             if not t:
                 bad.append(f"{p['where']} {rid}: no {KEY[k]} text to replace")
