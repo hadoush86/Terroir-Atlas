@@ -480,6 +480,15 @@ function geoSoilClimateBlocks(r) {
   return out.join('');
 }
 
+// dated rule changes and proposals (t3_rules.py): each says whether it is in force or still pending
+function ruleUpdates(r) {
+  const u = r.rule_updates;
+  if (!u?.length) return '';
+  return `<h3>Recent rule changes</h3>${u.map(x => `<p><span class="typ">${x.status === 'pending' ? 'Pending, not law yet' : 'In force'}</span> <b>${esc(x.title)}.</b> ${esc(x.text)}</p>`).join('')}
+    <p class="note">Checked on ${esc(new Date(u[0].checked + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }))}.</p>
+    ${srcList(u.flatMap(x => x.sources).filter((s, i, a) => a.findIndex(y => y.url === s.url) === i))}`;
+}
+
 function rulesDetailBlock(r) {
   const ru = r.styles?.rules, sm = r.sommelier, ot = r.official_texts;
   const out = [];
@@ -750,7 +759,7 @@ export async function regionSheet(id, meta) {
   if (t) gpParts.push(typicalBlock(t, 'h3'));
   const expGrapes = gpParts.join('') || `<p class="note na">Not available: ${esc(r.gaps?.items?.find(x => x.what === 'Grape varieties')?.why || 'no permitted-variety list or vineyard planting breakdown is loaded for this area yet.')} Checked: official GI register and loaded planting statistics.</p>`;
 
-  const legalParts = [keyRules(r, 'h3'), rulesDetailBlock(r), sommBlock(sd, r, gn, { heading: 'h3' })].filter(Boolean);
+  const legalParts = [ruleUpdates(r), keyRules(r, 'h3'), rulesDetailBlock(r), sommBlock(sd, r, gn, { heading: 'h3' })].filter(Boolean);
   const expLegal = legalParts.join('') || (cl.status === 'none_found' ? '<p class="note na">Not available: no wine rules for this area were found in the checked sources.</p>' : cl.status === 'unregulated' ? '<p class="note na">Not available: no wine law sets rules for this area, so there are no limits on yield, alcohol or ageing to show.</p>' : '<p class="note na">Not available: this area’s official register entry sets geographic boundaries without published yield, alcohol or ageing rules (common in New World AVAs and GIs). Checked: official national register.</p>');
 
   const ctsParts = [memberBlocks(id, meta, 'h3'), geoSoilClimateBlocks(r), vb].filter(Boolean);
@@ -1118,7 +1127,7 @@ function legendBase(layers, meta, id) {
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v10-108';
+export const APP_VERSION = 'ta-v10-109';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]

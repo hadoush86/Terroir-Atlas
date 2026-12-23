@@ -123,6 +123,7 @@
    "syrah",
    "terret-noir",
    "trebbiano-toscano",
+   "vermentino",
    "viognier"
   ],
   "unresolved": [],
@@ -135,6 +136,13 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-2b3c1d61-4ea1-402b-896b-048876002f81/telechargement",
+    "title": "Cahier des charges: Côtes du Rhône (arrêté of 27 November 2026)",
+    "publisher": "INAO / Ministère de l’Agriculture (Bulletin officiel)",
+    "accessed": "2026-12-23",
+    "tier": "official"
    }
   ],
   "spec_names": {
@@ -160,7 +168,8 @@
    "syrah": "Syrah",
    "terret-noir": "Terret Noir",
    "trebbiano-toscano": "Ugni Blanc",
-   "viognier": "Viognier"
+   "viognier": "Viognier",
+   "vermentino": "Vermentino"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal_source": {
@@ -285,5 +294,44 @@
     "tier": "official"
    }
   ]
- }
+ },
+ "rule_updates": [
+  {
+   "status": "in_force",
+   "title": "Vermentino (Rolle) is allowed",
+   "text": "The rules of 27 November 2026 add Vermentino, known in France as Rolle, as an accessory grape for white, red and rosé wines. In whites the six main grapes must fill at least 60% of the vineyard, so accessory grapes together stay at 40% or less. In reds and rosés, white grapes may fill at most 10%. On the label: EU law lets only wines from Italy, Australia, the United States and Croatia name the grape Vermentino. The EU table does not mention the name Rolle, so whether a label may use it is not settled here.",
+   "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-2b3c1d61-4ea1-402b-896b-048876002f81/telechargement",
+     "title": "Cahier des charges: Côtes du Rhône (arrêté of 27 November 2026)",
+     "publisher": "INAO / Ministère de l’Agriculture (Bulletin officiel)",
+     "accessed": "2026-12-23",
+     "tier": "official"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg_del/2019/33/oj",
+     "title": "Delegated Regulation (EU) 2019/33, article 50(4) and Annex IV, part B",
+     "publisher": "European Union, EUR-Lex",
+     "accessed": "2026-12-23",
+     "tier": "official"
+    }
+   ],
+   "checked": "2026-12-23"
+  },
+  {
+   "status": "in_force",
+   "title": "Seyssuel and Vienne join the area",
+   "text": "The rules of 27 November 2026 add three communes in Isère, Chasse-sur-Rhône, Seyssuel and Vienne, and Flaviac in Ardèche. Wine from there is plain Côtes du Rhône: the rules give no right to put the name Seyssuel on the label as an appellation. Our map outline is an INAO file of 30 November 2026 and does not reach Seyssuel yet.",
+   "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-2b3c1d61-4ea1-402b-896b-048876002f81/telechargement",
+     "title": "Cahier des charges: Côtes du Rhône (arrêté of 27 November 2026)",
+     "publisher": "INAO / Ministère de l’Agriculture (Bulletin officiel)",
+     "accessed": "2026-12-23",
+     "tier": "official"
+    }
+   ],
+   "checked": "2026-12-23"
+  }
+ ]
 }

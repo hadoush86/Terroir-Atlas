@@ -8,6 +8,13 @@ longer works). Extra terrain tiles are served from the second site https://hadou
 sessions and are kept as they were written, so where they disagree, the newer section wins.
 
 
+## Rule changes of late 2026 (23 Dec, prepared as ta-v10-109)
+
+- `pipeline/src/t3_rules.py` writes `rule_updates` on 38 regions (status in_force or pending, text, sources, check date) and patches grape lists, facets, grape counts and search weights. The panel shows them first in the Expert legal section. Run it after `t3_land.py`. Recheck the pending items before each release: US Farm Bill (signature), Portuguese bill 236/XVII (promulgation), Sancerre and Burgundy at the INAO.
+- Côtes du Rhône Villages: grape roles, shares, yields and version now follow the rule book of 27 November 2026 (they rested on the 2011 one). Yields did not change.
+- Champagne: Orellis and Serelis have no grape page (not in our VIVC list), so they are named in the text only.
+- Gaps: the map does not reach Seyssuel (INAO file of 30 November 2026). The Farm Bill’s own list of names was not read; the names come from the trade press.
+
 ## Clean-up after Tier 3 (23 Dec, ta-v10-108)
 
 - `pipeline/src/t3_leftovers.py`: jumbled tables out of the French originals of the 16 pages listed below, with own English summaries (Alsace already had its own English).

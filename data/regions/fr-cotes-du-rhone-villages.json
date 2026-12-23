@@ -51,18 +51,18 @@
   "eu_protection_date": "2011-12-14",
   "status_note": "INAO categories: Vin tranquille",
   "spec_version": {
-   "text": "Cahier des charges homologated by decree n° 2011-1351 of 24 octobre 2011",
-   "year": 2011,
+   "text": "Cahier des charges approved by the arrêté of 27 November 2026",
+   "year": 2026,
    "sources": [
     {
-     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2670",
-     "title": "Cahier des charges (PDO-FR-A0664, eAmbrosia attachment 2670)",
-     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
-     "accessed": "2026-12-11",
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-74366017-ee33-4789-9d4b-725123bcefc2/telechargement",
+     "title": "Cahier des charges: Côtes du Rhône Villages (arrêté of 27 November 2026)",
+     "publisher": "INAO / Ministère de l’Agriculture (Bulletin officiel)",
+     "accessed": "2026-12-23",
      "tier": "official"
     }
    ],
-   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+   "note": "Later amendments may exist."
   }
  },
  "identity_sources": [
@@ -117,6 +117,7 @@
   "permitted": [
    "bourboulenc",
    "brun-argente",
+   "caladoc",
    "carignan-noir",
    "cinsaut",
    "clairette-blanche",
@@ -126,14 +127,17 @@
    "garnacha-roja",
    "garnacha-tinta",
    "marsanne",
+   "marselan",
    "monastrell",
    "muscardin",
    "piquepoul-blanc",
    "piquepoul-noir",
+   "plant-de-couston",
    "roussanne",
    "syrah",
    "terret-noir",
    "trebbiano-toscano",
+   "vermentino",
    "viognier"
   ],
   "unresolved": [],
@@ -146,6 +150,13 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-74366017-ee33-4789-9d4b-725123bcefc2/telechargement",
+    "title": "Cahier des charges: Côtes du Rhône Villages (arrêté of 27 November 2026)",
+    "publisher": "INAO / Ministère de l’Agriculture (Bulletin officiel)",
+    "accessed": "2026-12-23",
+    "tier": "official"
    }
   ],
   "spec_names": {
@@ -168,7 +179,11 @@
    "syrah": "Syrah",
    "terret-noir": "Terret Noir",
    "trebbiano-toscano": "Ugni Blanc",
-   "viognier": "Viognier"
+   "viognier": "Viognier",
+   "vermentino": "Vermentino",
+   "caladoc": "Caladoc",
+   "marselan": "Marselan",
+   "plant-de-couston": "Couston"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "roles": [
@@ -203,12 +218,24 @@
     ],
     "accessory": [
      {
+      "name": "Clairette rose",
+      "id": "clairette-rose"
+     },
+     {
+      "name": "Grenache gris",
+      "id": "garnacha-roja"
+     },
+     {
       "name": "Piquepoul blanc",
       "id": "piquepoul-blanc"
      },
      {
       "name": "Ugni blanc",
       "id": "trebbiano-toscano"
+     },
+     {
+      "name": "Vermentino",
+      "id": "vermentino"
      }
     ]
    },
@@ -219,59 +246,7 @@
      {
       "name": "Grenache",
       "id": "garnacha-tinta"
-     }
-    ],
-    "complementary": [
-     {
-      "name": "Mourvèdre",
-      "id": "monastrell"
      },
-     {
-      "name": "Syrah",
-      "id": "syrah"
-     }
-    ],
-    "accessory": [
-     {
-      "name": "Brun argenté",
-      "id": "brun-argente"
-     },
-     {
-      "name": "Carignan",
-      "id": "carignan-noir"
-     },
-     {
-      "name": "Cinsaut",
-      "id": "cinsaut"
-     },
-     {
-      "name": "Counoise",
-      "id": "counoise"
-     },
-     {
-      "name": "Muscardin",
-      "id": "muscardin"
-     },
-     {
-      "name": "Piquepoul noir",
-      "id": "piquepoul-noir"
-     },
-     {
-      "name": "Terret noir",
-      "id": "terret-noir"
-     }
-    ]
-   },
-   {
-    "wine": "rosés",
-    "wine_en": "rosé wines",
-    "principal": [
-     {
-      "name": "Grenache",
-      "id": "garnacha-tinta"
-     }
-    ],
-    "complementary": [
      {
       "name": "Mourvèdre",
       "id": "monastrell"
@@ -289,6 +264,10 @@
      {
       "name": "Brun argenté",
       "id": "brun-argente"
+     },
+     {
+      "name": "Caladoc",
+      "id": "caladoc"
      },
      {
       "name": "Carignan",
@@ -311,6 +290,10 @@
       "id": "counoise"
      },
      {
+      "name": "Couston",
+      "id": "plant-de-couston"
+     },
+     {
       "name": "Grenache blanc",
       "id": "garnacha-blanca"
      },
@@ -321,6 +304,10 @@
      {
       "name": "Marsanne",
       "id": "marsanne"
+     },
+     {
+      "name": "Marselan",
+      "id": "marselan"
      },
      {
       "name": "Muscardin",
@@ -345,20 +332,128 @@
      {
       "name": "Ugni blanc",
       "id": "trebbiano-toscano"
+     },
+     {
+      "name": "Vermentino",
+      "id": "vermentino"
+     },
+     {
+      "name": "Viognier",
+      "id": "viognier"
+     }
+    ]
+   },
+   {
+    "wine": "rosés",
+    "wine_en": "rosé wines",
+    "principal": [
+     {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
+     },
+     {
+      "name": "Mourvèdre",
+      "id": "monastrell"
+     },
+     {
+      "name": "Syrah",
+      "id": "syrah"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Bourboulenc",
+      "id": "bourboulenc"
+     },
+     {
+      "name": "Brun argenté",
+      "id": "brun-argente"
+     },
+     {
+      "name": "Caladoc",
+      "id": "caladoc"
+     },
+     {
+      "name": "Carignan",
+      "id": "carignan-noir"
+     },
+     {
+      "name": "Cinsaut",
+      "id": "cinsaut"
+     },
+     {
+      "name": "Clairette",
+      "id": "clairette-blanche"
+     },
+     {
+      "name": "Clairette rose",
+      "id": "clairette-rose"
+     },
+     {
+      "name": "Counoise",
+      "id": "counoise"
+     },
+     {
+      "name": "Couston",
+      "id": "plant-de-couston"
+     },
+     {
+      "name": "Grenache blanc",
+      "id": "garnacha-blanca"
+     },
+     {
+      "name": "Grenache gris",
+      "id": "garnacha-roja"
+     },
+     {
+      "name": "Marsanne",
+      "id": "marsanne"
+     },
+     {
+      "name": "Marselan",
+      "id": "marselan"
+     },
+     {
+      "name": "Muscardin",
+      "id": "muscardin"
+     },
+     {
+      "name": "Piquepoul blanc",
+      "id": "piquepoul-blanc"
+     },
+     {
+      "name": "Piquepoul noir",
+      "id": "piquepoul-noir"
+     },
+     {
+      "name": "Roussanne",
+      "id": "roussanne"
+     },
+     {
+      "name": "Terret noir",
+      "id": "terret-noir"
+     },
+     {
+      "name": "Ugni blanc",
+      "id": "trebbiano-toscano"
+     },
+     {
+      "name": "Vermentino",
+      "id": "vermentino"
+     },
+     {
+      "name": "Viognier",
+      "id": "viognier"
      }
     ]
    }
   ],
-  "roles_version": "24 octobre 2011",
-  "proportion_rules": {
-   "text": "4 a) - La conformité de l'encépagement est appréciée pour la couleur considérée, sur les parcelles de l'exploitation produisant le vin de l'appellation d'origine contrôlée. b) - Vins blancs : La proportion de l'ensemble des cépages principaux est supérieure ou égale à 80 % de l'encépagement. c) - Vins rouges et rosés : - La proportion de l'ensemble cépage principal et cépages complémentaires est supérieure ou égale à 80 % de l'encépagement ; - La proportion du cépage grenache N est supérieure ou égale à 50 % de l'encépagement, - La proportion de l'ensemble des cépages mourvèdre N et syrah N est supérieure ou égale à 20 % ; - Ces obligations ne s'appliquent pas aux opérateurs producteurs de raisins ne vinifiant pas leur production et exploitant moins de 1,50 hectare en appellation d'origine contrôlée « Côtes du Rhône Villages».",
-   "lang": "fr"
-  },
+  "roles_version": "27 November 2026",
   "roles_source": {
-   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2670",
-   "title": "Cahier des charges (PDO-FR-A0664, eAmbrosia attachment 2670)",
-   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
-   "accessed": "2026-12-12",
+   "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-74366017-ee33-4789-9d4b-725123bcefc2/telechargement",
+   "title": "Cahier des charges: Côtes du Rhône Villages (arrêté of 27 November 2026)",
+   "publisher": "INAO / Ministère de l’Agriculture (Bulletin officiel)",
+   "accessed": "2026-12-23",
    "tier": "official"
   },
   "principal_source": {
@@ -392,12 +487,12 @@
     }
    ],
    "yields_source": {
-    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2670",
-    "title": "Cahier des charges (PDO-FR-A0664, eAmbrosia attachment 2670)",
-    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
-    "accessed": "2026-12-12",
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-74366017-ee33-4789-9d4b-725123bcefc2/telechargement",
+    "title": "Cahier des charges: Côtes du Rhône Villages (arrêté of 27 November 2026)",
+    "publisher": "INAO / Ministère de l’Agriculture (Bulletin officiel)",
+    "accessed": "2026-12-23",
     "tier": "official",
-    "note": "Version homologated by decree of 24 octobre 2011; later amendments may change these figures."
+    "note": "Version of 2026; later amendments may change these figures."
    },
    "irrigation_rule": "may_be_authorised_D645-5",
    "irrigation_source": {
@@ -406,7 +501,8 @@
     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
     "accessed": "2026-12-12",
     "tier": "official"
-   }
+   },
+   "note": "Share of the vineyard: in whites the main grapes fill at least 60%; in reds and rosés at least 80%, with white grapes at most 10%. A red blend holds at least two grapes, always with Grenache, and the main grapes make up at least two thirds of it. Trial grapes (Carignan Blanc and Floréal, and Vidoc in reds and rosés) need a signed agreement and may fill at most 5% of the vineyard (20% below 3 hectares) and 10% of a blend."
   },
   "sources": [
    {
@@ -464,5 +560,44 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
- }
+ },
+ "rule_updates": [
+  {
+   "status": "in_force",
+   "title": "Vermentino (Rolle) is allowed",
+   "text": "The rules of 27 November 2026 add Vermentino, known in France as Rolle, as an accessory grape for white, red and rosé wines. In whites the six main grapes must fill at least 60% of the vineyard, so accessory grapes together stay at 40% or less. In reds and rosés, white grapes may fill at most 10%. On the label: EU law lets only wines from Italy, Australia, the United States and Croatia name the grape Vermentino. The EU table does not mention the name Rolle, so whether a label may use it is not settled here.",
+   "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-74366017-ee33-4789-9d4b-725123bcefc2/telechargement",
+     "title": "Cahier des charges: Côtes du Rhône Villages (arrêté of 27 November 2026)",
+     "publisher": "INAO / Ministère de l’Agriculture (Bulletin officiel)",
+     "accessed": "2026-12-23",
+     "tier": "official"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg_del/2019/33/oj",
+     "title": "Delegated Regulation (EU) 2019/33, article 50(4) and Annex IV, part B",
+     "publisher": "European Union, EUR-Lex",
+     "accessed": "2026-12-23",
+     "tier": "official"
+    }
+   ],
+   "checked": "2026-12-23"
+  },
+  {
+   "status": "in_force",
+   "title": "All 21 named villages may now make white wine",
+   "text": "The rules of 27 November 2026 open white wine to eleven more names: Chusclan, Gadagne, Massif d’Uchaux, Nyons, Plan de Dieu, Puyméras, Saint-Andéol, Sainte-Cécile, Signargues, Suze-la-Rousse and Vaison-la-Romaine. Chusclan may now make white, red and rosé; the other ten make white and red, not rosé.",
+   "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-74366017-ee33-4789-9d4b-725123bcefc2/telechargement",
+     "title": "Cahier des charges: Côtes du Rhône Villages (arrêté of 27 November 2026)",
+     "publisher": "INAO / Ministère de l’Agriculture (Bulletin officiel)",
+     "accessed": "2026-12-23",
+     "tier": "official"
+    }
+   ],
+   "checked": "2026-12-23"
+  }
+ ]
 }

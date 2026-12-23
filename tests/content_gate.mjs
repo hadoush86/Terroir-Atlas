@@ -1081,6 +1081,13 @@ for (const f of ['cotes-du-rhone', 'cotes-du-rhone-villages', 'chatillon-en-dioi
   const owner = new Map(gs.map(e => [e.t.toLowerCase(), e.id]));
   for (const e of gs) for (const n of e.n) if (owner.has(n) && owner.get(n) !== e.id && !e.t.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().startsWith(n) && !shared.has(`${n}|${e.id}`)) hits.push(`v108: ${e.id} is found as ${n}, the usual name of ${owner.get(n)}`);
 }
+// ta-v10-109: dated rule changes carry a status, a source and a check date, and Expert shows them with that status
+{
+  const upd = fs.readdirSync(path.join(ROOT, 'data/regions')).map(f => JSON.parse(fs.readFileSync(path.join(ROOT, 'data/regions', f), 'utf8'))).filter(r => r.rule_updates);
+  if (upd.length < 38) hits.push(`v109: only ${upd.length} regions carry rule changes`);
+  for (const r of upd) for (const u of r.rule_updates) if (!['in_force', 'pending'].includes(u.status) || !u.text || !u.checked || !u.sources?.length) hits.push(`v109: ${r.id}: “${u.title}” lacks a status, text, source or date`);
+  for (const id of ['fr-bourgogne', 'fr-coteaux-bourguignons', 'fr-sancerre', 'pt-porto', 'it-barbera-d-asti']) if (!upd.find(r => r.id === id)?.rule_updates.some(u => u.status === 'pending')) hits.push(`v109: ${id}: the proposal is not marked pending`);
+}
 // T3-5: nine areas of Australia, New Zealand and South Africa
 const t35Areas = ['au-adelaide-hills', 'au-eden-valley', 'au-mornington-peninsula', 'nz-wairarapa', 'nz-gimblett-gravels', 'za-robertson', 'za-elgin', 'za-walker-bay', 'za-hemel-en-aarde-valley'];
 const t34Grapes = ['chasselas-blanc', 'arvine-petite', 'savagnin-blanc', 'poulsard-noir', 'trousseau-noir', 'mondeuse-noire', 'altesse', 'jacquere', 'gringet'];

@@ -65,6 +65,7 @@
   "permitted": [
    "bourboulenc",
    "brun-argente",
+   "caladoc",
    "carignan-noir",
    "cinsaut",
    "clairette-blanche",
@@ -74,14 +75,17 @@
    "garnacha-roja",
    "garnacha-tinta",
    "marsanne",
+   "marselan",
    "monastrell",
    "muscardin",
    "piquepoul-blanc",
    "piquepoul-noir",
+   "plant-de-couston",
    "roussanne",
    "syrah",
    "terret-noir",
    "trebbiano-toscano",
+   "vermentino",
    "viognier"
   ],
   "unresolved": [],
@@ -94,6 +98,13 @@
     "accessed": "2026-12-11",
     "tier": "scholarly",
     "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-74366017-ee33-4789-9d4b-725123bcefc2/telechargement",
+    "title": "Cahier des charges: Côtes du Rhône Villages (arrêté of 27 November 2026)",
+    "publisher": "INAO / Ministère de l’Agriculture (Bulletin officiel)",
+    "accessed": "2026-12-23",
+    "tier": "official"
    }
   ]
  },
@@ -106,5 +117,44 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
- }
+ },
+ "rule_updates": [
+  {
+   "status": "in_force",
+   "title": "White wine is allowed",
+   "text": "The rules of 27 November 2026 open this name to white wine. It may now stand on white and red wine, not rosé.",
+   "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-74366017-ee33-4789-9d4b-725123bcefc2/telechargement",
+     "title": "Cahier des charges: Côtes du Rhône Villages (arrêté of 27 November 2026)",
+     "publisher": "INAO / Ministère de l’Agriculture (Bulletin officiel)",
+     "accessed": "2026-12-23",
+     "tier": "official"
+    }
+   ],
+   "checked": "2026-12-23"
+  },
+  {
+   "status": "in_force",
+   "title": "Vermentino (Rolle) is allowed",
+   "text": "The rules of 27 November 2026 add Vermentino, known in France as Rolle, as an accessory grape for white, red and rosé wines. In whites the six main grapes must fill at least 60% of the vineyard, so accessory grapes together stay at 40% or less. In reds and rosés, white grapes may fill at most 10%. On the label: EU law lets only wines from Italy, Australia, the United States and Croatia name the grape Vermentino. The EU table does not mention the name Rolle, so whether a label may use it is not settled here.",
+   "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-74366017-ee33-4789-9d4b-725123bcefc2/telechargement",
+     "title": "Cahier des charges: Côtes du Rhône Villages (arrêté of 27 November 2026)",
+     "publisher": "INAO / Ministère de l’Agriculture (Bulletin officiel)",
+     "accessed": "2026-12-23",
+     "tier": "official"
+    },
+    {
+     "url": "https://eur-lex.europa.eu/eli/reg_del/2019/33/oj",
+     "title": "Delegated Regulation (EU) 2019/33, article 50(4) and Annex IV, part B",
+     "publisher": "European Union, EUR-Lex",
+     "accessed": "2026-12-23",
+     "tier": "official"
+    }
+   ],
+   "checked": "2026-12-23"
+  }
+ ]
 }
