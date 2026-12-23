@@ -338,7 +338,7 @@ function glanceRows(r, c, gn, t, cu, sd) {
   const main = g?.principal?.length ? g.principal : null;
   if (main && !cu?.grape) rows.push(`<dt>Main grapes</dt><dd>${main.slice(0, 3).map(x => esc(g.spec_names?.[x] || gn[x]?.[0] || x.replace(/-/g, ' '))).join(', ')}${main.length > 3 ? ` <span class="src">(top 3; all ${main.length} under Expert)</span>` : ''}</dd>`);
   else if (g?.permitted?.length && g.permitted.length <= 3 && !cu?.grape) rows.push(`<dt>Grapes allowed</dt><dd>${g.permitted.slice(0, 3).map(x => esc(g.spec_names?.[x] || gn[x]?.[0] || x.replace(/-/g, ' '))).join(', ')}</dd>`);
-  const sdCol = ['red', 'white', 'rose', 'orange'].filter(k => (sd?.wines || []).some(w => colsOf(w).includes(k)));
+  const sdCol = ['red', 'white', 'rose', 'orange'].filter(k => sd?.colours ? sd.colours.includes(k) : (sd?.wines || []).some(w => colsOf(w).includes(k)));
   if (!cu?.colour && !st?.colours?.length && sdCol.length) rows.push(`<dt>Colour <span class="typ">official</span></dt><dd>${sdCol.map(x => esc(COLOUR_WORD[x] || x)).join(', ')} <span class="src">(the wines the official rule book describes)</span></dd>`);
   else if (t && !cu?.colour && !st?.colours?.length) rows.push(`<dt>Colour <span class="typ">typical</span></dt><dd>${colourWords(t.colours)}</dd>`);
   if (t && !main && !g?.permitted?.length) rows.push(`<dt>Most planted <span class="typ">typical</span></dt><dd>${t.grapes.slice(0, 3).map(x => esc(x.name)).join(', ')}${t.area?.label ? ` <span class="src">(${esc(t.area.label)} figure)</span>` : ''}</dd>`);
@@ -1130,7 +1130,7 @@ function legendBase(layers, meta, id) {
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v10-113';
+export const APP_VERSION = 'ta-v10-114';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]

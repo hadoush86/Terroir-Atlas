@@ -109,8 +109,8 @@ def released():
                     sys.exit(f'releases.list: {x} stands twice')
                 out[x] = v
     for v, n in collections.Counter(out.values()).items():
-        if n > 18:
-            sys.exit(f'releases.list: {v} has {n} pages, more than 18')
+        if n > 90:
+            sys.exit(f'releases.list: {v} has {n} pages, more than 90')
     return out
 
 

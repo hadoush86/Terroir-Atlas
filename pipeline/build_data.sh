@@ -33,6 +33,7 @@ $PY pipeline/src/relink_grapes.py          # grape pages: region back-links rebu
 $PY pipeline/src/build_wines.py            # wine types and producers per region (pipeline/raw/wines)
 $PY pipeline/src/data_gaps.py              # 'Missing or unusual, and why' notes per region (needs data/wines)
 $PY pipeline/src/spec_sommelier.py        # sommelier layer read from the official specifications (pipeline/content/spec_layer -> data/somm)
+$PY pipeline/src/official_colours.py       # full colour list where the tasting notes describe only some colours
 $PY pipeline/src/grape_families.py         # grape families grouped by shared VIVC name (data/web/families.json)
 $PY pipeline/src/vintage_notes.py          # vintage ratings published by official bodies (pipeline/content/vintages.json)
 $PY pipeline/src/plan_tiles.py
