@@ -29,7 +29,7 @@ sessions and are kept as they were written, so where they disagree, the newer se
 - C2c (ta-v10-121): clean English, chunk 10/10. Left: 222 in this country, 752 in all.
 - C2d (ta-v10-122): clean English, chunk 10/10. Left: 132 in this country, 662 in all.
 - C2e (ta-v10-123): clean English, chunk 10/10. Left: 42 in this country, 572 in all.
-- C2f (ta-v10-124): clean English, chunk 1/5.
+- C2f (ta-v10-124): clean English, chunk 2/5.
 
 ## Rule changes of late 2026 (23 Dec, prepared as ta-v10-109)
 
