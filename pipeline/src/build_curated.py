@@ -3533,6 +3533,75 @@ C['es-bullas'] = {
     'producers': NO_TIERS8('Bullas'),
 }
 
+C['es-utiel-requena'] = {
+    'checked': '2026-12-23',
+    'wine': 'Utiel-Requena Bobal', 'colour': 'Mostly red, with rosé and some white', 'grape': 'Bobal',
+    'say': NOSAY3('Utiel-Requena', 'Utiel-Requena', 'Utiel-Requena'),
+    'taste': {'text': 'Reds: red and black fruit. One winery adds cherry, mint and black pepper. Rosés: strawberry and raspberry.', 'src': [s8.UR_SD, s8.UR_RA]},
+    'style': {'text': 'Reds with deep colour, full body and fresh acidity. The rosés are bright and lively.', 'src': [s8.UR_SD, s8.UR_DC]},
+    'grapes': {'text': 'Bobal, the local red, covers about three quarters of the vineyard. Tardana is a local white.', 'src': [s8.UR_UK, s8.UR_SD]},
+    'levels': {'text': 'Crianza reds are aged at least 2 years, Reserva 3 and Gran Reserva 5. Part of that time is in oak. “Superior” means at least 85% of the preferred grapes.', 'src': [s8.UR_UK]},
+    'area': {'text': 'Inland from Valencia, on a high plain at 600 to 900 metres. The soils are chalky.', 'src': [s8.UR_DC, s8.UR_SD]},
+    'temp': {'text': '16–18 °C for one Bobal, says a wine shop.', 'src': [s8.UR_BO]},
+    'glass': MIX_GLASS9, 'decant': NO_DEC9('Utiel-Requena'),
+    'age': {'text': 'Good Bobal is well suited to keeping, says Decanter. It gives no number of years.', 'src': [s8.UR_DC]},
+    'food': {'text': 'Venison, spaghetti or tapas, says a wine shop. One wine sheet suggests rice with chicken, or barbecued ribs.', 'src': [s8.UR_BO, s8.UR_RA]},
+    'foods': ['meat', 'pasta', 'poultry', 'pork'],
+    'try': [{'id': 'es-manchuela', 'why': 'More Bobal, just across the river Cabriel'}, {'id': 'es-valencia', 'why': 'The wider area between here and the sea'}, {'id': 'es-alicante', 'why': 'A warmer neighbour, led by Monastrell'}],
+    'producers': NO_TIERS8('Utiel-Requena'),
+}
+C['es-manchuela'] = {
+    'checked': '2026-12-23',
+    'wine': 'Manchuela Bobal', 'colour': 'Red, white and rosé', 'grape': 'Bobal, Macabeo',
+    'say': NOSAY3('Manchuela', 'Manchuela_DO', 'Manchuela'),
+    'taste': {'text': 'Reds: blackberry and other wild berries. Whites: apple. Rosés: raspberry.', 'src': [s8.MA_PE, s8.MA_SD]},
+    'style': {'text': 'Reds with bright colour, good scent and fresh acidity. Whites are pale and fruity, and rosés are light.', 'src': [s8.MA_SD]},
+    'grapes': {'text': 'Bobal is the most planted red and Macabeo the most planted white. Garnacha, Tempranillo and others are allowed.', 'src': [s8.MA_CW, s8.MA_SD]},
+    'levels': {'text': f'One protected name with no steps inside it. {_NOLIMIT}', 'src': [s8.MA_SD]},
+    'area': {'text': 'Between the rivers Júcar and Cabriel, east of La Mancha, at 600 to 1,000 metres. The soil is clay over limestone.', 'src': [s8.MA_SD, s8.MA_CW]},
+    'temp': {'text': '15–17 °C for one well-known red, says a wine shop.', 'src': [s8.MA_FS]},
+    'glass': MIX_GLASS9,
+    'decant': {'text': '45 to 60 minutes for one well-known red, says a wine shop.', 'src': [s8.MA_FS]},
+    'age': {'text': 'One well-known red can age, says a wine shop. It gives no number of years, and no other checked source does.', 'src': [s8.MA_FS]},
+    'food': {'text': 'Grilled red meat, game, Iberian ham or sheep’s cheese, says a wine shop.', 'src': [s8.MA_FS]},
+    'foods': ['meat', 'pork', 'cheese'],
+    'try': [{'id': 'es-utiel-requena', 'why': 'The best-known home of Bobal, across the river'}, {'id': 'es-ribera-del-jucar', 'why': 'A small neighbour on the river Júcar'}, {'id': 'es-la-mancha', 'why': 'The vast plain it once belonged to'}],
+    'producers': NO_TIERS8('Manchuela'),
+}
+C['es-almansa'] = {
+    'checked': '2026-12-23',
+    'wine': 'Almansa Garnacha Tintorera', 'colour': 'Mostly red', 'grape': 'Garnacha Tintorera, Monastrell',
+    'say': SAY4('Almansa', '/alˈmansa/', 'al-MAN-sa', 'Almansa', 'Almansa'),
+    'taste': {'text': 'Blackberry, black cherry, damson and liquorice, with some spice.', 'src': [s8.AL_AN, s8.AL_SP]},
+    'style': {'text': 'Very dark reds with firm tannin and good acidity. Whites and rosés are light.', 'src': [s8.AL_SP, s8.AL_SD]},
+    'grapes': {'text': 'Garnacha Tintorera leads. Its French name is Alicante Bouschet, and even its flesh is red. Monastrell is next. Verdejo is the main white.', 'src': [s8.AL_AN, s8.AL_SP, s8.AL_SD]},
+    'levels': {'text': 'Crianza is aged for 18 months, Reserva for 24 and Gran Reserva for 36.', 'src': [s8.AL_SD]},
+    'area': {'text': 'A high, dry plain in the east of Albacete province, at 700 to 1,000 metres. Winters are very cold and summers very hot.', 'src': [s8.AL_FW, s8.AL_SD]},
+    'temp': {'text': '16–18 °C for one full red, and 14–16 °C for a younger one, say two wine shops.', 'src': [s8.AL_AY, s8.AL_LY]},
+    'glass': RED_GLASS, 'decant': NO_DEC9('Almansa'),
+    'age': {'text': 'A wine shop says to drink one young red over 2 to 3 years. No checked source gives years for aged wines.', 'src': [s8.AL_LY]},
+    'food': {'text': 'Rice with game, stews, steak, lamb or aged cheese, says a wine shop.', 'src': [s8.AL_AY]},
+    'foods': ['meat', 'cheese'],
+    'try': [{'id': 'es-alicante', 'why': 'The next area towards the sea, led by Monastrell'}, {'id': 'es-jumilla', 'why': 'Rich Monastrell from just to the south'}, {'id': 'es-yecla', 'why': 'Another small neighbour, led by Monastrell'}],
+    'producers': NO_TIERS8('Almansa'),
+}
+C['es-la-mancha'] = {
+    'checked': '2026-12-23',
+    'wine': 'La Mancha, white and red', 'colour': 'White, red and rosé', 'grape': 'Airén, Tempranillo (Cencibel)',
+    'say': SAY4('La Mancha', '/la ˈmantʃa/', 'la MAN-cha', 'La_Mancha', 'La Mancha'),
+    'taste': {'text': 'White Airén: melon, banana, pineapple and apple. Tempranillo: cherry, prune and liquorice.', 'src': [s8.LM_PE, s8.LM_AI, s8.LM_TR]},
+    'style': {'text': 'Mostly light, fresh and fruity wines to drink young. Some reds are aged in oak and are softer and rounder.', 'src': [s8.LM_TR, s8.LM_SD]},
+    'grapes': {'text': 'Airén is the great white of the plain. Tempranillo, called Cencibel here, is the main red. Many others are allowed.', 'src': [s8.LM_FW, s8.LM_SD]},
+    'levels': {'text': f'One protected name with no steps inside it. {_NOLIMIT} “Joven” means young.', 'src': [s8.LM_SD]},
+    'area': {'text': 'The largest wine area with its own denomination in Spain: about 155,000 to 165,000 hectares, depending on the source. It is a dry plain south of Madrid, about 700 metres high.', 'src': [s8.LM_FW, s8.LM_PE, s8.LM_WK]},
+    'temp': {'text': 'Young white and rosé at 5–7 °C, and red at 10–12 °C, say the growers. That is cooler than most guides.', 'src': [s8.LM_TR]},
+    'glass': MIX_GLASS9, 'decant': DEC('tempranillo'), 'age': AGE('tempranillo'),
+    'food': {'text': 'White with seafood, white fish or fresh cheese. Red with meat or cheese.', 'src': [s8.LM_TR, s8.LM_AI]},
+    'foods': ['seafood', 'meat', 'cheese', 'veg'],
+    'try': [{'id': 'es-valdepenas', 'why': 'The next area to the south, with Tempranillo reds'}, {'id': 'es-manchuela', 'why': 'Fresher Bobal from higher land to the east'}, {'id': 'es-ucles', 'why': 'Tempranillo from a small area in the north of the plain'}],
+    'producers': NO_TIERS8('La Mancha'),
+}
+
 # Tier 2-1: sourced and general-guide fills for the rows that were empty
 import t2_gaps
 t2_gaps.apply(C)

@@ -103,6 +103,8 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['23 December 2026', '10.105', ['Complete pages for nine more regions of Spain: Somontano, Campo de Borja, Jumilla, Yecla, Bullas, Utiel-Requena, Manchuela, Almansa and La Mancha.',
+    'Marino, south of Rome, now stands at its own town on the map. Its marker used to fall in the centre of Rome.']],
   ['23 December 2026', '10.104', ['Complete pages for nine more regions of Italy: Roero, Valtellina Superiore, Lugana, Verdicchio dei Castelli di Jesi, Orvieto, Frascati, Taurasi, Salice Salentino and Cannonau di Sardegna.',
     'Frascati, Frascati Superiore and Cannellino di Frascati now stand on the Alban Hills on the map. Their marker used to fall in the centre of Rome.']],
   ['23 December 2026', '10.103', ['Complete pages for nine more regions of France: Vouvray, Pouilly-Fumé, Crozes-Hermitage, Saint-Joseph, Gigondas, Vacqueyras, Picpoul de Pinet, Minervois and Corbières.']],

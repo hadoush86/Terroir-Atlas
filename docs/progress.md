@@ -8,11 +8,22 @@ longer works). Extra terrain tiles are served from the second site https://hadou
 sessions and are kept as they were written, so where they disagree, the newer section wins.
 
 
+## Tier 3-3: Spain, from Somontano to La Mancha (23 Dec, ta-v10-105)
+
+- Nine regions, no grapes, done in two chunks with a gate run and commit each: Somontano, Campo de Borja, Jumilla, Yecla, Bullas; Utiel-Requena, Manchuela, Almansa, La Mancha.
+- `pipeline/src/t3_spain.py` holds history, land, rules, wines and search names. Run it after `t3_italy.py` and before `build_curated.py`.
+- Map check: all nine points were compared with the municipalities on the official lists and none is out of place. La Mancha sits about 5 km from Villaescusa de Haro, in Cuenca, which is on the list; it was left alone.
+- Marino (Italy), at the user's request: the marker moved from central Rome to the town of Marino. The outline is unchanged and the page says so.
+- The rules come from the EU documents that could be read. Newer changes are listed in the register for seven of the nine (not Somontano or Bullas); they were not read, and the pages say so.
+- Sources disagree on the founding year, and the pages say so: Jumilla (1961 or 1966), Manchuela (2000 or 2004), Almansa (1975 or 1966), Campo de Borja (1980 or 1977). Jumilla and Manchuela show no single year.
+- Gaps shown as such: decanting for Jumilla, Yecla, Bullas, Utiel-Requena and Almansa; keeping time for Jumilla; pronunciation for Somontano, Campo de Borja, Bullas, Utiel-Requena and Manchuela; producers for Yecla, Bullas, Utiel-Requena, Manchuela and Almansa. Much of the serving advice comes from one producer or a wine shop and is named as such.
+- Next: T3-4 grapes (Chasselas, Petite Arvine, Savagnin, Poulsard, Trousseau, Mondeuse, Altesse, with Jacquère and Gringet in place of Welschriesling and Gelber Muskateller, which already have guides).
+
 ## Tier 3-2: Italy, from Piedmont to Sardinia (23 Dec, ta-v10-104)
 
 - Nine regions, no grapes, done in two chunks with a gate run and commit each: Roero, Valtellina Superiore, Lugana, Verdicchio dei Castelli di Jesi; Orvieto, Frascati, Taurasi, Salice Salentino, Cannonau di Sardegna.
 - `pipeline/src/t3_italy.py` holds history, land, rules, wines and search names. Run it after `t3_france.py` and before `build_curated.py`.
-- Map check: eight points are right. The marker of Frascati, Frascati Superiore and Cannellino di Frascati fell in central Rome, because the table draws the whole city. It now stands at the centre of the three towns that belong in full; the outline is unchanged and the page says so. Marino has the same fault and is not repaired yet.
+- Map check: eight points are right. The marker of Frascati, Frascati Superiore and Cannellino di Frascati fell in central Rome, because the table draws the whole city. It now stands at the centre of the three towns that belong in full; the outline is unchanged and the page says so. Marino had the same fault; repaired in ta-v10-105.
 - Repairs: Verdeca was shown as Pampanuto in Salice Salentino; the colour of Cannonau Classico was missing.
 - The rules come from the EU single documents, mostly of 2014. Later changes (Orvieto July 2025, Salice Salentino May 2026) could not be read, and the pages say so.
 - Gaps shown as such: keeping time for Frascati, decanting for Orvieto, Frascati and Salice Salentino, a serving temperature in figures for simple Frascati, producers for Orvieto, Frascati and Cannonau. Some advice comes from one producer or a wine shop and is named as such.
