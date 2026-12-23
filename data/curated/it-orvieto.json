@@ -135,19 +135,30 @@
   ]
  },
  "decant": {
-  "na": "Not available: no checked source gives decanting advice for Orvieto."
- },
- "age": {
-  "text": "A wine shop suggests about 6 years for one Classico Superiore. No checked source gives a time for simple Orvieto.",
+  "text": "General guide by grape, not a rule of the region. Grechetto: no decanting needed.",
   "src": [
    {
-    "url": "https://www.superiore.de/en/wine/umbria/castello-della-sala-antinori/san-giovanni-della-sala-orvieto-classico-superiore-doc-2024.html",
-    "title": "San Giovanni della Sala, Orvieto Classico Superiore 2024",
-    "publisher": "Superiore.de (wine shop)",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "url": "https://winefolly.com/grapes/grechetto/",
+    "title": "Grechetto: how to serve",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-23",
+    "tier": "reliable"
    }
-  ]
+  ],
+  "general": true
+ },
+ "age": {
+  "text": "General guide by grape, not a rule of the region. Good bottles can keep: Grechetto 3–5 years.",
+  "src": [
+   {
+    "url": "https://winefolly.com/grapes/grechetto/",
+    "title": "Grechetto: how to serve",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-23",
+    "tier": "reliable"
+   }
+  ],
+  "general": true
  },
  "food": {
   "text": "Cured meats, raw shellfish, grilled fish, vegetables, chicken or risotto.",
@@ -190,6 +201,6 @@
  ],
  "producers": {
   "tiers": [],
-  "note": "Tiers not given: no official ranking of Orvieto estates exists. Any names under “Producers to know” are unranked."
+  "note": "Five wineries are listed under Producers to know; no official producer ranking exists."
  }
 }
