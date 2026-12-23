@@ -1,0 +1,247 @@
+def LISB: Young reds are vinous, lively and bright. With time in the cellar they become intense and balanced, with a rare bouquet. The whites are aromatic, full and long, which shows the Mediterranean influence on how the grapes ripen.
+def TASTE: The tasting rules ask for wines free of faults. They accept a range from simple, balanced wines, with little aroma in reds or light fruit in whites, up to very distinctive and very long ones.
+def COLLIS: Whites are lemon to golden straw, reds ruby to garnet.
+def HAZE: Slight haze is allowed only in wine still in tank or similar, never in bottled or packaged wine.
+def CLEAR: The wines must be clear or only slightly hazy. {HAZE}
+def SETU: The Setúbal Peninsula lies south of Lisbon, between the estuaries of the Tejo and the Sado.
+def PHOEN: Grape seeds from the 8th century BC were found at Almada, on the Tejo estuary. Research suggests that the Phoenicians brought the vine here along the two rivers and traded wine for precious metals.
+def SILV: More than a thousand wild vines (Vitis silvestris) have been found in the Sado valley.
+def SETCL: The climate is part subtropical, part Mediterranean and maritime, with little rain and average swings in temperature. The sea, the two river basins and the Arrábida hills all shape it.
+def ALGCL: Mountains keep out the cold north winds and the land opens to the south like an amphitheatre. The climate is therefore clearly Mediterranean: hot, dry, with little wind, small swings in temperature and more than 3,000 hours of sun a year.
+def ALGSO: The vines grow on sandstone soils, including Silves sandstone, on sandy soils and on red or yellow Mediterranean soils.
+def ALGGR: Many native grapes give a strong regional character. Well-adapted newer varieties of known worth are grown beside them.
+def AZWALL: The land is volcanic. Growers lift out lava stones until they reach earth, and use them to build walls around small plots called curraletas. The walls shelter the vines from wind and salt spray.
+def AZCANE: In the cold months the shoots are held down with heavy stones. In the warm months they are propped up with stones, canes or forked sticks.
+def AZHAND: All the vineyard work is done by hand, because the way the vines are trained leaves no room for machines.
+def FRAN: Franciscan friars saw early on that conditions here were much like those of Sicily.
+def TMRED: The reds are deep in colour, with intense, complex fruit. They are well structured and full, with soft tannins, a long finish and fairly high alcohol.
+def TMWH: The whites are usually lemon in colour, with fresh, fruity aromas, sound acidity and fairly high alcohol.
+def TMCL: Summers are very hot, with little rain. The grapes ripen fully and give deeply coloured wines high in alcohol.
+def TEJOF: The river still sets the terms for farming with its regular floods. The vine usually suffers least, and dams have made floods rarer.
+def TEJON: The region was first named Ribatejo, which means bank of the Tejo. It later went back to its original name, Tejo, to stress the quality of its wines, its tradition and its growers' new ambitions.
+def TEJOG: The region lies in the centre of Portugal and has 258,000 ha of farmland, about 7% of the national total. The Serra de Aires e Candeeiros is the main range of hills and divides the Upper from the Lower Tejo.
+def TEJOC: Young wines smell and taste of fresh fruit or flowers, and turn more complex with age.
+def TEJOV: Whites run from pale lemon to golden. Reds go from ruby to very dark red and turn garnet and brownish with age. Rosés run from pink to salmon.
+def POIO: The vineyards stand on terraces called poios, built to tame the island's steep slopes.
+def MADSITE: Growers have learned where each traditional grape shows its best, but the rules tie no grape to a place. Lower, sunnier sites are preferred for these wines.
+def MADSOIL: The soils are mostly basalt with a low pH. They give musts high in acidity, well balanced by alcohol, and this brings the wines their well-known freshness, above all the whites and rosés. Temperatures vary little and are mild at ripening, so the grapes need a longer time on the vine.
+## pt-porto
+w: Porto may be used only for fortified wine from the demarcated Douro region.
+w: The must needs a natural potential alcohol of at least 11% on average. The finished wine holds 19% to 22% alcohol. Dry light white Port may go down to 16.5%.
+l: The region covers 250,000 ha in north-east Portugal, in the Douro basin. It has three natural parts: Baixo Corgo, Cima Corgo and Douro Superior. The mountains around it give it a climate of its own.
+l: Vines are the main living for most farmers here. The weather is harsh and the stony ground suits no other use. Steep slopes had to be terraced before planting. Almond and olive trees often line the plots.
+l: Port comes in a huge variety of types, colours and levels of sweetness. It stands apart through its rich, intense aroma, its great length and its high alcohol. A set of traditional terms names the different types.
+## pt-setubal
+cutw: Parâmetro Analítico Unidades ||| \* É admitida uma tolerância
+w: This fortified wine must hold 16% to 22% alcohol, from must with at least 10% potential alcohol. Sugar may reach 280 g/L in wines up to 20 years old and 340 g/L in older ones.
+w: Volatile acidity may not pass 1.5 g/L in wines up to 10 years old and 1.8 g/L in older ones. Wine not yet bottled gets a margin of 20% on these two limits. Total sulphur dioxide is limited to 200 mg/L.
+w: The white, also called Moscatel de Setúbal, owes its unmistakable scent mainly to the grape of the same name, seen as one of the most aromatic in the world. It is golden, from light topaz to amber. Young wines smell of orange blossom and lime blossom, with touches of honey, dates and orange. Old ones are more complex and subtle, with hazelnut, almond and walnut.
+l: {SETU} The vine was grown here long before Portugal was founded. {PHOEN} {SILV}
+l: {SETCL}
+l: The wine has two kinds, Moscatel de Setúbal and Moscatel Roxo. It was already well known in the time of King Dinis (1261 to 1325). Moscatel Roxo is made in smaller amounts and so is less known. Its grape is fine, very aromatic and sweet, but delicate and low in yield.
+## pt-tejo
+w: Red, white and rosé wines must hold at least 11% alcohol. Vinho leve, the light style, holds 9% to 10.5% and has total acidity of 4 g/L. Lightly sparkling (frisante) wines may carry the name too.
+w: {CLEAR} {TEJOV}
+w: {TEJOC} They should stand out in structure and in the balance of aroma and taste.
+l: {TEJOG}
+l: {TEJON}
+l: {TEJOF}
+## pt-dotejo
+w: Reds and rosés must hold at least 11.5% alcohol, whites 11%, quality sparkling wine 10.5% and fortified wine 17.5%.
+w: {CLEAR} {TEJOV}
+w: {TEJOC} They must show no marked fault.
+l: {TEJOG}
+l: {TEJON}
+l: {TEJOF}
+l: The climate is moderate. The average temperature lies between 15.5 and 16.5 °C, with about 2,800 hours of sun and 750 mm of rain a year. The north, around Tomar, is a little wetter, and the south, around Coruche, a little drier.
+l: The region has three growing zones, known as Campo, Bairro and Charneca.
+## pt-alentejano
+w: Red, rosé, white and sparkling wines must hold at least 11% alcohol, and fortified wine at least 17.5%.
+w: {CLEAR} Fortified wine must be clear.
+w: Reds go from ruby to very dark red and turn garnet and brownish with age. Rosés run from pink to salmon. Whites go from pale lemon to light gold.
+l: The wines are fruity, soft, full and sturdy. Above all, they keep this character from one vintage to the next.
+l: The region covers three districts: Portalegre, Évora and Beja. Soils vary greatly. Portalegre has granite, schist, limestone and red or yellow Mediterranean soils. Évora adds sandstone, gneiss and river deposits. Beja also has heavy clay, marl and sandy soils.
+l: The climate is temperate, with Mediterranean and continental traits. Spring and summer are hot and dry. Rain, 550 to 650 mm a year, falls mostly in winter. The average temperature is 15.5 to 16 °C, with about 3,000 hours of sun. This favours sugar in the grapes and colour in their skins.
+## pt-duriense
+w: Whites, rosés and reds must hold at least 10% alcohol, or 10.5% at the higher of the two levels that the document sets. The tasting panel of the Douro and Port wine institute (IVDP) must grade the first level as quality wine and the second as very good quality wine.
+w: For sparkling wine, the base wine must itself qualify as Duriense and hold at least 11% alcohol before the final dosage. The second fermentation must take place in the bottle.
+l: The region covers 250,000 ha of the Douro basin in north-east Portugal, in three natural parts. Mountains surround it and give it a climate of its own.
+l: The soils are mostly schist, with patches of granite. In many vineyards deep digging and terracing have broken up the rock and changed the ground. In others only the top layer has been touched.
+l: The Marão and Montemuro ranges stop the damp west winds. Winters are very cold, summers very hot and dry. Most rain falls in December and January, the least in July or August.
+l: The north bank gets dry winds from the south. The south bank gets colder, damper north winds and less sun. Average temperatures run from 11.8 to 16.5 °C and are highest along the Douro and its side valleys.
+## pt-palmela
+w: Whites must hold at least 10.5% alcohol and reds 11.5%. Rosé, lightly sparkling (frisante) and sparkling wines need 10%, and fortified wine 16%.
+w: In reds, Castelão must make up at least 66.7% of the must. They are usually full, deep garnet, with red fruit and jam and hints of dried fruit and spice. They soften and grow finer with age.
+w: Whites are made mainly from Fernão Pires. They are lemon yellow, elegant and very fruity, with a fresh taste. Rosés are bright pink and smell of red fruit such as strawberry and redcurrant, with a fresh finish. Frisante and sparkling wines are balanced, long and fresh.
+l: {SETU} {PHOEN} {SILV}
+l: {SETCL}
+l: Most soils are light and sandy, but they change over short distances. The vines also grow on brown and red limestone soils and on loose sandstone soils.
+## pt-peninsula-de-setubal
+w: Whites must hold at least 9.5% alcohol, reds 10.5% and rosés 10%. Lightly sparkling (frisante) and sparkling wines need 9.5%, and fortified wine 16%.
+w: Reds are deep in colour, complex and well structured, with fruit and spice. Whites have plenty of colour, good acidity and intense fruit or floral aromas, with a strong character.
+l: {SETU} {PHOEN} {SILV}
+l: {SETCL}
+l: Many good grape varieties may be used, so the wines differ widely. Reds may come from one grape, aged in oak or not, and then show the intense aroma of that grape. Blends range from lighter to fuller, with red fruit, wild berries, dried fruit and spice.
+## pt-minho
+w: White, red and rosé wines must hold at least 8.5% alcohol, with a natural alcohol of at least 7% and a total of no more than 20%. Fixed acidity is at least 4.5 g/L. Carbon dioxide may reach 1 bar of pressure or 3 g/L.
+w: Reds run from ruby wines that are young and fresh to garnet ones with intense ripe red fruit, a full body and a long taste. Palhete is a light ruby red. Whites run from greenish yellow, delicate and fresh, to deeper yellow, intense, complex and long. Rosés are fruity and fresh.
+l: The area covers the north-west of Portugal below 700 metres. The river Minho bounds it in the north and the Atlantic in the west. The Douro and the Freita, Arada and Montemuro hills lie to the south, and the Peneda, Gerês, Cabreira and Marão hills to the east. It is the same area as that of Vinho Verde.
+l: The hills cut it off from the more Mediterranean inland. Rain is heavy, 1,200 mm a year on average, and falls mostly in winter and spring. Temperatures are mild.
+l: Many river valleys cut through the uneven land. Soils are mostly shallow and varied, so growers choose those of medium depth that drain well.
+l: The whites are known for a slight prickle, freshness and intense aromas, the reds for their youthful taste.
+## pt-beira-interior
+w: Reds must hold at least 12% alcohol, whites and rosés 11% and sparkling wine 11%. Red wine labelled palhete or palheto needs 11.5%. Clarete, a light red, may hold no more than 11.5%. Wines labelled Selecção need 13% for reds and 12% for whites.
+w: The whites are very aromatic and fresh. The reds are more complex, with spice and red fruit, and take their freshness mainly from the altitude. The sparkling wines are fresh and very aromatic.
+l: The area has three parts: Castelo Rodrigo, Cova da Beira and Pinhel. Most vines grow at 300 to 700 metres.
+l: Rain comes to 800 to 1,000 mm a year, mostly in winter and spring, when the soil often holds too much water. Summers are almost dry, with less than 10 mm on average in July and August. The soils come from schist, gneiss, greywacke and granite.
+l: Wine has been made here since Roman times, as presses cut into the granite show. In the 12th century Cistercian monks gave vine growing a great push, and rules were made to protect the wines.
+## pt-obidos
+w: Reds must hold at least 12% alcohol, and whites, rosés and sparkling wines 11%.
+w: Whites are lemon in colour, fresh, aromatic and balanced. Reds are light in colour and fruity, with a pleasant body and structure. White sparkling wines have fine, lasting foam and a fine, fruity scent.
+w: {TASTE}
+l: From the foot of the Serra de Montejunto, a string of hills runs north-west to Óbidos, covered in a patchwork of fields where the vine stands out. The area takes in parts of Bombarral, Cadaval, Caldas da Rainha and Óbidos.
+l: The soils are loam to clay on brown and red limestone, and Mediterranean soils without lime.
+l: The town still has its walls from the 14th century. The vine has always held the leading place in the farming around it.
+## pt-alenquer
+w: Reds must hold at least 11.5% alcohol and whites 11%.
+w: {LISB} {COLLIS}
+w: {TASTE}
+l: The best vineyards lie on limestone and Mediterranean soils on the slopes of hills and valleys, those halfway up the slopes above all. They form large, unbroken stretches that follow the land.
+l: Hills to the north and west stand between the vineyards and the Atlantic. They hold back the ocean and let Mediterranean air in. The sun brings easy ripening and alcohol, while Atlantic mist and summer breezes keep sugar and acidity in balance.
+l: The wines have long been famous, the whites above all. They were already prized in England in the 14th century and did very well at the London exhibition of 1890.
+## pt-arruda
+w: Reds must hold at least 11.5% alcohol and whites 11%.
+w: The wines must be clear. {COLLIS}
+w: {TASTE}
+l: The vines grow on brown limestone soils from marl and fine sandstone. The land is mostly slopes, and the climate has a maritime, Atlantic influence.
+l: The whites are aromatic and lightly fruity, with a slight sharpness that gives them their character. The reds develop early and soon turn velvety and soft, which sets them apart from other regions.
+## pt-torres-vedras
+w: Reds must hold at least 11.5% alcohol and whites 11%.
+w: The wines must be clear. {COLLIS}
+w: {TASTE}
+l: The land runs from hills to gentle slopes and river flats. The climate is mild, Mediterranean with an Atlantic influence, with 700 mm of rain a year on average. The soils are mostly clay and limestone, brown and red.
+l: Whites come from a wider area, nearer the coast and lower down. They are fruity and aromatic, fresh and slightly sharp. Reds come from the hills further inland, where the grapes ripen well. They are garnet, vinous and somewhat rough when young, and turn soft, elegant and velvety with age.
+l: Vines have been grown here at least since the Romans, usually trained low. Growing them as a main cash crop seems to date from the middle of the 18th century.
+## pt-bucelas
+w: Still and sparkling wines must hold at least 10.5% alcohol and 4 g/L of fixed acidity. Sparkling wine must be made by fermentation in the bottle. The wines must be clear.
+l: Bucelas is made mainly from Arinto, which must be at least 75%. The whites are lemon in colour and fruity, with the acidity typical of this grape. They are dry and soft, and turn golden and complex with age. Sparkling wines are fruity and very fresh, with fine, lasting bubbles.
+l: The vineyards lie mainly on the slopes of the Trancão valley. The local climate is quite cold in winter and mild in summer. The soils are poor, from marl and hard limestone, with coarse material.
+l: Wellington knew and valued the wine. After the Peninsular War it was very popular at the English court.
+## pt-colares
+w: Reds and whites must hold at least 10% alcohol. The wines must be clear. {COLLIS}
+w: Aromas run from slight or lightly fruity to very distinctive. The taste stands out for its balance, with tannin and acidity fully joined.
+l: Colares lies near Lisbon, between the Sintra hills and the Atlantic. The sea and its winds shape the climate, which is mild, and damp in summer.
+l: Vines grow on two kinds of ground. Chão de areia is sand over firm material, and chão rijo is brown limestone soil from marl. The deep clay covered with sand kept out phylloxera, which ruined vineyards at the end of the 19th century.
+l: Red wine from Ramisco is ruby and rough at first. It softens with age, turns a fine brownish shade and gains an extraordinary scent. White wine from Malvasia is lemon in colour and very fruity.
+## pt-carcavelos
+w: This is a fortified wine. It must hold 15% to 22% alcohol, with total alcohol of at least 17.5% and no more than 150 g/L of sugar.
+w: The wine must be clear and free of faults. The white is straw yellow to deep gold, the red ruby to topaz.
+l: Carcavelos is a very small, old area near Lisbon, close to the mouth of the Tejo. It has had its own rules for more than a hundred years. The climate is mild and Mediterranean, and the nearby sea keeps temperatures even.
+l: The wine is delicate and velvety. It must age for at least two years in wood and six months in bottle. With age its colour fades and its scent grows.
+l: The vines grow on red Mediterranean soils over limestone, on limestone soils and on reddish-brown clay. Some plots are stony, others heavy, and they are dry and face south-west.
+## pt-encostas-d-aire
+w: Reds must hold at least 11.5% alcohol, and whites and rosés 11%. Wines labelled Medieval de Ourém need 11.5%.
+w: The wines must be clear. Whites are lemon yellow and reds light in colour. {TASTE}
+l: The area lies between the coast and the limestone hills of the Serra de Aire, south of the Serra de Sicó, with Leiria at its centre. Alcobaça and Ourém are its two parts. The climate is mild, with many local differences.
+l: The soils vary: limestone soils, red or brown Mediterranean soils and sandy soils from sandstone. Ourém has sandy and light river soils in the north and thin, very stony red soils in the south and east.
+l: The reds are light ruby and light in body, at times with fruit and jam. They are slightly rough at first and soften with age. The rosés are clear, pink, balanced and fruity, with some freshness.
+## pt-lafoes
+w: The wines must hold at least 9.5% alcohol and 5 g/L of fixed acidity.
+w: Whites are clear, lemon to light gold, very aromatic, sharp and fruity. Reds are clear, ruby to violet, aromatic, sharp and somewhat rough. Both may show a little gas.
+l: Lafões follows the Vouga valley in the west of central Beira, between the Gralheira hills and the Caramulo. The rivers Sul and Ribamá join the Vouga near São Pedro do Sul.
+l: The vines stand on the terraces of small farms and mark the edges of the plots. Some are trained on overhead trellises. The soils come from schist, gneiss and granite.
+l: The land recalls the terraced Douro in some places and the green Minho in others. People have lived here since the Stone Age.
+## pt-tavora-varosa
+w: Reds must hold at least 11.5% alcohol, and whites and rosés 11%. The wines must be clear or only slightly hazy.
+w: Whites are light lemon to light yellow, soft, very fresh and fruity, with citrus. Reds are light ruby and turn brownish with age. They are fresh, lighter in body and low in acidity. Sparkling wines are easy to drink, develop very well and keep long.
+w: Wines from the Távora side are fresher than those from the Varosa side.
+l: The area is small but matters greatly for sparkling wine. It lies at the foot of the Serra da Nave, between the rivers Paiva and Távora, and borders the Douro in places. Vines grow high, at 500 to 800 metres, and face south.
+l: The soils are mostly granite, in places schist, poor in lime and acid. The climate is continental and dry, with very cold, damp winters.
+l: Cistercian monks built São João de Tarouca here in the 12th century, the first house of their order on the Iberian Peninsula.
+l: In the parishes furthest north, near the Douro, the reds gain a special character and structure.
+## pt-tras-os-montes
+w: Reds must hold at least 11.5% alcohol, and whites and rosés 11%. Sparkling wine needs 10% and fortified wine 16.5%.
+w: {TMRED}
+w: {TMWH}
+l: The area has three parts: Chaves, Planalto Mirandês and Valpaços. Their soils come mainly from granite, schist and gneiss. {TMCL}
+l: The reds are ruby to garnet with brownish glints, and smell of red fruit and vanilla. The whites smell of fresh tropical fruit and have a long finish.
+l: Sparkling wines are clear, with many fine bubbles. They are fresh, light and fruity. The red ones have pink foam and a slight vegetal note. The white ones smell of flowers and exotic fruit such as lychee.
+## pt-transmontano
+w: The wines must hold at least 10% alcohol.
+w: {TMRED}
+w: {TMWH}
+l: {TMCL} The document also points to several local climates.
+l: The document describes the soils in two ways: first as mostly schist with some granite, later as mostly granite with some schist. A small area has limestone, gneiss and river deposits.
+l: Grapes grown here for centuries stand beside new plantings of noble varieties. Together they give the wines structure and great complexity.
+## pt-algarve
+w: Reds must hold at least 11.5% alcohol, and whites and rosés 11%. Fortified reds need 19% and fortified whites 15.5%.
+w: {CLEAR} Whites are pale straw, delicate, soft and very fruity. Reds are ruby and turn topaz with age. They are dry, soft and full, with tropical fruit, low acidity and noticeable alcohol.
+w: The tasting panel must give at least 50 points.
+l: Most vines grow on limestone soils, which help to keep growth and grape health in check. Sand, sandstone, river deposits, schist and greywacke are allowed too. Hills to the north shelter the vines from hot winds, and the Atlantic cools the air.
+l: {ALGGR}
+l: Wines with a quality term on the label must stand out in structure and balance and earn at least 60 points.
+## pt-lagoa
+w: Reds must hold at least 12% alcohol and whites 11.5%.
+w: {CLEAR} Whites are lemon to straw yellow. Reds are ruby and turn topaz with age. The wines are easy to drink, develop well and keep very long.
+l: {ALGCL}
+l: The vineyards lie further inland on steeper ground, sheltered by the hills to the north, and feel the sea less. {ALGSO}
+l: The whites are soft but fairly robust, very fruity and rather dry. The reds are velvety, full, fruity and warm, with low acidity. {ALGGR}
+## pt-lagos
+w: Reds must hold at least 12% alcohol and whites 11.5%.
+w: {CLEAR} Whites are lemon to straw yellow, delicate and soft, with the taste of a hot area and some mineral notes. Reds are light ruby and turn topaz with age. They are more robust and tannic, velvety, not very full, slightly sharp and very fruity.
+l: {ALGCL}
+l: The vineyards lie in harsher places, on stonier, less fertile ground, mostly running north to south. They feel the Atlantic and its winds, so the air is damper and temperatures vary more. The harvest is usually later here. {ALGSO}
+l: In Aljezur the Odeceixe stream is the natural border of the area.
+## pt-portimao
+w: Reds must hold at least 12% alcohol and whites 11.5%.
+w: {CLEAR} Whites are pale straw, balanced, delicate and soft, with some floral notes. Reds are ruby and turn topaz with age. They are velvety, full and very fruity, with some floral notes too.
+l: {ALGCL}
+l: The vineyards lie in the Barrocal and feel the sea, from both the Atlantic and the Alvor lagoon. The vines are trained rather high, and the harvest usually starts 8 to 10 days later than in Lagoa. {ALGSO}
+l: {ALGGR}
+## pt-tavira
+w: Reds must hold at least 12% alcohol and whites 11.5%.
+w: {CLEAR} Whites are lemon to straw yellow, delicate, soft and aromatic, with a light body and the taste of a hot area. Reds are ruby and turn topaz with age. They are easy to drink, velvety, medium in body and fruity, with little tannin and slight acidity.
+l: The vineyards lie on sandier soils, fairly low and flat, and sheltered from the wind. There is less rain, and temperatures are even. More hours of heat mean that the harvest starts earlier than in the other areas. {ALGSO}
+l: {ALGGR}
+l: The tasting panel must give at least 60 points. Wines with a quality term on the label need at least 70.
+## pt-madeirense
+w: Whites and rosés must hold at least 10.5% alcohol and reds 11.5%.
+w: Whites are clear, greenish yellow to light gold, with tropical fruit such as pineapple and passion fruit and some flowers. More complex ones show vanilla, tangerine peel and honey. They are light to medium in body, fresh, mineral and long.
+w: Rosés run from violet pink to salmon, with red fruit, jam and flowers. They are fresh, medium in body and well balanced. Reds are deep, from ruby to garnet and violet. Young ones show red and wild fruit, jam, spice, vanilla and chocolate, and they grow more complex with age.
+l: {POIO} Altitude and the way each plot faces create many local climates. {MADSITE}
+l: {MADSOIL}
+l: Farmland is scarce, plots are small and slopes are steep. Machines can hardly be used, so most of the work is done by hand.
+## pt-terras-madeirenses
+w: White, red and rosé wines hold 10% alcohol.
+w: Whites are clear, greenish yellow to light gold, with tropical fruit such as pineapple and passion fruit and some flowers. They are harmonious, very fresh and mineral, with good acidity. Rosés run from violet pink to salmon, with delicate red fruit and flowers. They are very fresh and well balanced.
+l: {POIO} The nearby sea, the altitude and the way each plot faces create many local climates. The vines are trained mainly on pergolas or upright on wires. {MADSITE}
+l: {MADSOIL}
+l: The first settlers brought vines from mainland Portugal in the middle of the 15th century. Vineyards took the place of sugar cane and wild growth.
+## pt-acores
+w: The wines must hold at least 11% alcohol.
+w: Whites are of high quality: light, fresh, dry and fruity. Reds are not very deep in colour, fairly light in body and pleasantly structured.
+l: Vines may grow on several volcanic soils, most of them over basalt, trachyte or similar rock.
+l: The climate is mild and maritime, from 16 °C in winter to 26 °C in summer. The Gulf Stream keeps the sea at 14 to 22 °C on average. The sun shines three to four hours a day in winter and seven to eight in summer. Humidity averages about 75%.
+l: Rain falls all year, most of it from October to March, when each month brings more than 100 mm on about 20 days. It mostly comes in showers and rarely lasts all day.
+l: Vine growing on Terceira, Pico and Graciosa goes back to the first settlement in the middle of the 15th century. {FRAN} They are thought to have brought the vine, with the variety Verdelho, from Italy.
+## pt-pico
+cutw: Características analíticas gerais ||| $
+w: This is a fortified wine with total alcohol of at least 16%.
+w: It is usually dry or medium dry, though it can be sweet. It has a complex, spicy scent, a full body and good structure.
+l: Franciscan friars are thought to have brought the vine to Pico. They saw that conditions were like those of Sicily, and brought Verdelho plants from there.
+l: The area takes in parts of Madalena, São Roque and Lajes. The vines grow in cracks in the basalt behind loose walls of volcanic stone, only metres from the sea and up to 100 metres high. In 2004 UNESCO made this landscape a World Heritage site.
+l: {AZWALL} {AZCANE}
+l: The climate is mild and oceanic. The average air temperature rarely goes above 24 °C or down to 14 °C. Pico is a little drier than the other islands, so vines were planted widely from the 15th century on.
+## pt-biscoitos
+cutw: Características analíticas gerais ||| $
+w: This is a fortified wine with total alcohol of at least 16%.
+w: It has a complex, spicy scent, a full body and good structure. It is usually dry or medium dry, but can also be sweet.
+l: Biscoitos lies on the island of Terceira. It makes white fortified wine from traditional grapes, mainly Verdelho.
+l: {AZWALL} {AZCANE} {AZHAND}
+l: The soils are thin and stony, over recent lava of basalt, andesite and trachyte.
+l: The climate is strongly oceanic, with high humidity and rain. The year averages about 17 °C at sea level. The warmest months average 24 °C, and February, the coldest, about 14 °C. {FRAN}
+## pt-graciosa
+w: These white wines must have total alcohol of at least 10%. They are of high quality: light, fresh, dry and very fruity.
+l: {AZWALL} {AZCANE} {AZHAND}
+l: Graciosa lies in the far north-west of the central group of the Azores. It is the least hilly of the islands, with a highest point of 402 metres. This gives it a mild oceanic climate with the lowest rainfall of all the islands.
+l: Settlers were here by the middle of the 15th century, and in the 16th the island was already exporting wine. In 1836 it made 6,000 casks. In 1938 vines covered about a third of the farmed land, much of it Verdelho.
