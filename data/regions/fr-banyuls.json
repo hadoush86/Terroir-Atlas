@@ -120,8 +120,8 @@
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "roles": [
    {
-    "wine": "",
-    "wine_en": "all wines",
+    "wine": "ambré ou blanc",
+    "wine_en": "amber or white",
     "principal": [
      {
       "name": "Grenache blanc",
@@ -138,7 +138,39 @@
      {
       "name": "Tourbat",
       "id": "tourbat"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Marsanne",
+      "id": "marsanne"
      },
+     {
+      "name": "Muscat petits grains",
+      "id": "muscat-a-petits-grains-blancs"
+     },
+     {
+      "name": "Muscat d'Alexandrie",
+      "id": "muscat-of-alexandria"
+     },
+     {
+      "name": "Roussanne",
+      "id": "roussanne"
+     },
+     {
+      "name": "Vermentino",
+      "id": "vermentino"
+     },
+     {
+      "name": "Carignan blanc",
+      "id": "carignan-blanc"
+     }
+    ]
+   },
+   {
+    "wine": "rosé",
+    "wine_en": "rosé",
+    "principal": [
      {
       "name": "Grenache blanc",
       "id": "garnacha-blanca"
@@ -156,6 +188,62 @@
       "id": "viura"
      },
      {
+      "name": "Tourbat",
+      "id": "tourbat"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Muscat petits grains",
+      "id": "muscat-a-petits-grains-blancs"
+     },
+     {
+      "name": "Muscat d'Alexandrie",
+      "id": "muscat-of-alexandria"
+     }
+    ]
+   },
+   {
+    "wine": "rimage",
+    "wine_en": "rimage",
+    "principal": [
+     {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Carignan",
+      "id": "carignan-noir"
+     },
+     {
+      "name": "Cinsaut",
+      "id": "cinsaut"
+     },
+     {
+      "name": "Counoise",
+      "id": "counoise"
+     },
+     {
+      "name": "Grenache gris",
+      "id": "garnacha-roja"
+     },
+     {
+      "name": "Mourvèdre",
+      "id": "monastrell"
+     },
+     {
+      "name": "Syrah",
+      "id": "syrah"
+     }
+    ]
+   },
+   {
+    "wine": "traditionnel",
+    "wine_en": "traditional",
+    "principal": [
+     {
       "name": "Grenache",
       "id": "garnacha-tinta"
      },
@@ -166,7 +254,24 @@
     ],
     "accessory": [
      {
-      "name": "Muscat petits grains"
+      "name": "Carignan",
+      "id": "carignan-noir"
+     },
+     {
+      "name": "Cinsaut",
+      "id": "cinsaut"
+     },
+     {
+      "name": "Counoise",
+      "id": "counoise"
+     },
+     {
+      "name": "Mourvèdre",
+      "id": "monastrell"
+     },
+     {
+      "name": "Syrah",
+      "id": "syrah"
      }
     ]
    }

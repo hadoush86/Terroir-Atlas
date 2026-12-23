@@ -119,21 +119,103 @@
    "pinot-noir": "Pinot Noir",
    "sauvignon-blanc": "Sauvignon",
    "sauvignon-gris": "Sauvignon Gris",
-   "arbois-blanc": "Orbois B"
+   "arbois-blanc": "Orbois"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "roles": [
    {
-    "wine": "",
-    "wine_en": "all wines",
+    "wine": "Touraine, vins blancs",
+    "wine_en": "Touraine, white wines",
     "principal": [
      {
       "name": "Sauvignon",
       "id": "sauvignon-blanc"
-     },
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Sauvignon gris",
+      "id": "sauvignon-gris"
+     }
+    ]
+   },
+   {
+    "wine": "Touraine, vins rouges",
+    "wine_en": "Touraine, red wines",
+    "principal": [
      {
       "name": "Cabernet franc",
       "id": "cabernet-franc"
+     },
+     {
+      "name": "Cot",
+      "id": "cot"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Cabernet-sauvignon",
+      "id": "cabernet-sauvignon"
+     },
+     {
+      "name": "Gamay",
+      "id": "gamay-noir"
+     },
+     {
+      "name": "Pinot noir",
+      "id": "pinot-noir"
+     }
+    ]
+   },
+   {
+    "wine": "Touraine Gamay (indication « gamay »)",
+    "wine_en": "Touraine Gamay (label term “gamay”)",
+    "principal": [
+     {
+      "name": "Gamay",
+      "id": "gamay-noir"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Cabernet franc",
+      "id": "cabernet-franc"
+     },
+     {
+      "name": "Cabernet-sauvignon",
+      "id": "cabernet-sauvignon"
+     },
+     {
+      "name": "Cot",
+      "id": "cot"
+     },
+     {
+      "name": "Pinot noir",
+      "id": "pinot-noir"
+     }
+    ]
+   },
+   {
+    "wine": "Touraine primeur / nouveau, vins rouges",
+    "wine_en": "Touraine primeur or nouveau, red wines",
+    "principal": [
+     {
+      "name": "Gamay",
+      "id": "gamay-noir"
+     }
+    ]
+   },
+   {
+    "wine": "Touraine, vins rosés (tranquilles, mousseux, primeur ou nouveau)",
+    "wine_en": "Touraine, rosé wines (still, sparkling, primeur or nouveau)",
+    "other": [
+     {
+      "name": "Cabernet franc",
+      "id": "cabernet-franc"
+     },
+     {
+      "name": "Cabernet-sauvignon",
+      "id": "cabernet-sauvignon"
      },
      {
       "name": "Cot",
@@ -148,21 +230,209 @@
       "id": "grolleau-noir"
      },
      {
-      "name": "Cabernet franc",
-      "id": "cabernet-franc"
+      "name": "Grolleau gris",
+      "id": "grolleau-gris"
      },
      {
-      "name": "Cot",
-      "id": "cot"
+      "name": "Meunier",
+      "id": "pinot-meunier"
+     },
+     {
+      "name": "Pineau d'Aunis",
+      "id": "pineau-d-aunis"
+     },
+     {
+      "name": "Pinot gris",
+      "id": "pinot-gris"
+     },
+     {
+      "name": "Pinot noir",
+      "id": "pinot-noir"
+     }
+    ]
+   },
+   {
+    "wine": "Touraine, vins blancs mousseux",
+    "wine_en": "Touraine, sparkling white wines",
+    "other": [
+     {
+      "name": "Chardonnay",
+      "id": "chardonnay-blanc"
      },
      {
       "name": "Chenin",
       "id": "chenin-blanc"
      },
      {
+      "name": "Cabernet franc",
+      "id": "cabernet-franc"
+     },
+     {
+      "name": "Grolleau",
+      "id": "grolleau-noir"
+     },
+     {
+      "name": "Grolleau gris",
+      "id": "grolleau-gris"
+     },
+     {
+      "name": "Orbois",
+      "id": "arbois-blanc"
+     },
+     {
+      "name": "Pineau d'Aunis",
+      "id": "pineau-d-aunis"
+     },
+     {
+      "name": "Pinot noir",
+      "id": "pinot-noir"
+     }
+    ]
+   },
+   {
+    "wine": "Amboise, vins blancs",
+    "wine_en": "Amboise, white wines",
+    "principal": [
+     {
+      "name": "Chenin",
+      "id": "chenin-blanc"
+     }
+    ]
+   },
+   {
+    "wine": "Amboise, vins rouges et rosés",
+    "wine_en": "Amboise, red and rosé wines",
+    "other": [
+     {
+      "name": "Cabernet franc",
+      "id": "cabernet-franc"
+     },
+     {
+      "name": "Cabernet-sauvignon",
+      "id": "cabernet-sauvignon"
+     },
+     {
+      "name": "Cot",
+      "id": "cot"
+     },
+     {
       "name": "Gamay",
       "id": "gamay-noir"
+     }
+    ]
+   },
+   {
+    "wine": "Azay-le-Rideau, vins blancs",
+    "wine_en": "Azay-le-Rideau, white wines",
+    "principal": [
+     {
+      "name": "Chenin",
+      "id": "chenin-blanc"
+     }
+    ]
+   },
+   {
+    "wine": "Azay-le-Rideau, vins rosés",
+    "wine_en": "Azay-le-Rideau, rosé wines",
+    "principal": [
+     {
+      "name": "Grolleau",
+      "id": "grolleau-noir"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Cabernet franc",
+      "id": "cabernet-franc"
      },
+     {
+      "name": "Cabernet-sauvignon",
+      "id": "cabernet-sauvignon"
+     },
+     {
+      "name": "Cot",
+      "id": "cot"
+     },
+     {
+      "name": "Gamay",
+      "id": "gamay-noir"
+     }
+    ]
+   },
+   {
+    "wine": "Chenonceaux, vins blancs",
+    "wine_en": "Chenonceaux, white wines",
+    "principal": [
+     {
+      "name": "Sauvignon",
+      "id": "sauvignon-blanc"
+     }
+    ]
+   },
+   {
+    "wine": "Chenonceaux, vins rouges",
+    "wine_en": "Chenonceaux, red wines",
+    "principal": [
+     {
+      "name": "Cot",
+      "id": "cot"
+     },
+     {
+      "name": "Cabernet franc",
+      "id": "cabernet-franc"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Gamay",
+      "id": "gamay-noir"
+     }
+    ]
+   },
+   {
+    "wine": "Mesland, vins blancs",
+    "wine_en": "Mesland, white wines",
+    "principal": [
+     {
+      "name": "Chenin",
+      "id": "chenin-blanc"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Sauvignon",
+      "id": "sauvignon-blanc"
+     },
+     {
+      "name": "Chardonnay",
+      "id": "chardonnay-blanc"
+     }
+    ]
+   },
+   {
+    "wine": "Mesland, vins rouges",
+    "wine_en": "Mesland, red wines",
+    "principal": [
+     {
+      "name": "Gamay",
+      "id": "gamay-noir"
+     }
+    ],
+    "complementary": [
+     {
+      "name": "Cot",
+      "id": "cot"
+     },
+     {
+      "name": "Cabernet franc",
+      "id": "cabernet-franc"
+     }
+    ]
+   },
+   {
+    "wine": "Mesland, vins rosés",
+    "wine_en": "Mesland, rosé wines",
+    "principal": [
      {
       "name": "Gamay",
       "id": "gamay-noir"
@@ -170,45 +440,22 @@
     ],
     "accessory": [
      {
-      "name": "Sauvignon gris G. a) – Disposition générale :"
-     },
-     {
-      "name": "Cabernet-sauvignon",
-      "id": "cabernet-sauvignon"
-     },
-     {
-      "name": "Gamay",
-      "id": "gamay-noir"
-     },
-     {
-      "name": "Pinot noir N. b) – Disposition particulière :"
-     },
-     {
-      "name": "Cabernet franc",
-      "id": "cabernet-franc"
-     },
-     {
-      "name": "Cabernet- « gamay » sauvignon"
-     },
-     {
-      "name": "Cot",
-      "id": "cot"
-     },
-     {
-      "name": "Pinot noir",
-      "id": "pinot-noir"
-     },
-     {
-      "name": "Gamay",
-      "id": "gamay-noir"
-     },
-     {
       "name": "Cabernet franc",
       "id": "cabernet-franc"
      },
      {
       "name": "Cot",
       "id": "cot"
+     }
+    ]
+   },
+   {
+    "wine": "Oisly, vins blancs",
+    "wine_en": "Oisly, white wines",
+    "principal": [
+     {
+      "name": "Sauvignon",
+      "id": "sauvignon-blanc"
      }
     ]
    }

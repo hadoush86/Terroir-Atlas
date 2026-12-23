@@ -120,62 +120,121 @@
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "roles": [
    {
-    "wine": "",
-    "wine_en": "all wines",
+    "wine": "white « Brem »",
+    "wine_en": "white Brem",
     "principal": [
      {
-      "name": "Chenin B ; « Brem » - cépages complémentaires : chardonnay"
+      "name": "Chenin",
+      "id": "chenin-blanc"
+     }
+    ],
+    "complementary": [
+     {
+      "name": "Chardonnay",
+      "id": "chardonnay-blanc"
      },
      {
       "name": "Grolleau gris",
       "id": "grolleau-gris"
-     },
+     }
+    ]
+   },
+   {
+    "wine": "white « Vix »",
+    "wine_en": "white Vix",
+    "principal": [
      {
-      "name": "Chenin B ; « Chantonnay »"
-     },
+      "name": "Chenin",
+      "id": "chenin-blanc"
+     }
+    ],
+    "complementary": [
      {
-      "name": "« Mareuil »"
-     },
-     {
-      "name": "« Pissotte »"
-     },
-     {
-      "name": "Chenin B ; « Vix » - cépages complémentaires : chardonnay"
+      "name": "Chardonnay",
+      "id": "chardonnay-blanc"
      },
      {
       "name": "Sauvignon",
       "id": "sauvignon-blanc"
+     }
+    ]
+   },
+   {
+    "wine": "white « Chantonnay », « Mareuil », « Pissotte »",
+    "wine_en": "white Chantonnay, Mareuil, Pissotte",
+    "principal": [
+     {
+      "name": "Chenin",
+      "id": "chenin-blanc"
+     }
+    ],
+    "complementary": [
+     {
+      "name": "Chardonnay",
+      "id": "chardonnay-blanc"
+     }
+    ]
+   },
+   {
+    "wine": "red « Brem », « Pissotte »",
+    "wine_en": "red Brem, Pissotte",
+    "principal": [
+     {
+      "name": "Pinot noir",
+      "id": "pinot-noir"
      },
      {
       "name": "Cabernet franc",
       "id": "cabernet-franc"
      },
      {
-      "name": "Négrette « Brem »"
-     },
+      "name": "Négrette",
+      "id": "negrette"
+     }
+    ],
+    "accessory": [
      {
-      "name": "« Chantonnay »"
-     },
-     {
-      "name": "« Mareuil »"
-     },
-     {
-      "name": "N"
-     },
-     {
-      "name": "Pinot noir N ; « Pissotte »"
-     },
-     {
-      "name": "« Vix » - cépages accessoires : cabernet-sauvignon"
+      "name": "Cabernet-sauvignon",
+      "id": "cabernet-sauvignon"
      },
      {
       "name": "Gamay",
       "id": "gamay-noir"
+     }
+    ]
+   },
+   {
+    "wine": "red « Chantonnay », « Mareuil », « Vix »",
+    "wine_en": "red Chantonnay, Mareuil, Vix",
+    "principal": [
+     {
+      "name": "Cabernet franc",
+      "id": "cabernet-franc"
+     },
+     {
+      "name": "Pinot noir",
+      "id": "pinot-noir"
+     },
+     {
+      "name": "Négrette",
+      "id": "negrette"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Cabernet-sauvignon",
+      "id": "cabernet-sauvignon"
      },
      {
       "name": "Gamay",
       "id": "gamay-noir"
-     },
+     }
+    ]
+   },
+   {
+    "wine": "rosé « Brem »",
+    "wine_en": "rosé Brem",
+    "principal": [
      {
       "name": "Pinot noir",
       "id": "pinot-noir"
@@ -183,21 +242,6 @@
      {
       "name": "Gamay",
       "id": "gamay-noir"
-     },
-     {
-      "name": "Pinot noir N ; « Chantonnay »"
-     },
-     {
-      "name": "« Mareuil »"
-     },
-     {
-      "name": "« Pissotte »"
-     }
-    ],
-    "complementary": [
-     {
-      "name": "Chardonnay",
-      "id": "chardonnay-blanc"
      }
     ],
     "accessory": [
@@ -206,7 +250,8 @@
       "id": "cabernet-franc"
      },
      {
-      "name": "« Brem » cabernet-sauvignon"
+      "name": "Cabernet-sauvignon",
+      "id": "cabernet-sauvignon"
      },
      {
       "name": "Grolleau gris",
@@ -215,13 +260,58 @@
      {
       "name": "Négrette",
       "id": "negrette"
+     }
+    ]
+   },
+   {
+    "wine": "rosé « Chantonnay »",
+    "wine_en": "rosé Chantonnay",
+    "principal": [
+     {
+      "name": "Pinot noir",
+      "id": "pinot-noir"
      },
+     {
+      "name": "Gamay",
+      "id": "gamay-noir"
+     }
+    ],
+    "accessory": [
      {
       "name": "Cabernet franc",
       "id": "cabernet-franc"
      },
      {
-      "name": "« Vix » cabernet-sauvignon"
+      "name": "Cabernet-sauvignon",
+      "id": "cabernet-sauvignon"
+     },
+     {
+      "name": "Négrette",
+      "id": "negrette"
+     }
+    ]
+   },
+   {
+    "wine": "rosé « Mareuil », « Pissotte », « Vix »",
+    "wine_en": "rosé Mareuil, Pissotte, Vix",
+    "principal": [
+     {
+      "name": "Gamay",
+      "id": "gamay-noir"
+     },
+     {
+      "name": "Pinot noir",
+      "id": "pinot-noir"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Cabernet franc",
+      "id": "cabernet-franc"
+     },
+     {
+      "name": "Cabernet-sauvignon",
+      "id": "cabernet-sauvignon"
      },
      {
       "name": "Négrette",

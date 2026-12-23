@@ -138,8 +138,8 @@
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "roles": [
    {
-    "wine": "",
-    "wine_en": "all wines",
+    "wine": "red wines",
+    "wine_en": "red wines",
     "principal": [
      {
       "name": "Carignan",
@@ -156,7 +156,23 @@
      {
       "name": "Syrah",
       "id": "syrah"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Cinsaut",
+      "id": "cinsaut"
      },
+     {
+      "name": "Lledoner pelut",
+      "id": "garnacha-peluda"
+     }
+    ]
+   },
+   {
+    "wine": "rosé wines",
+    "wine_en": "rosé wines",
+    "principal": [
      {
       "name": "Carignan",
       "id": "carignan-noir"
@@ -172,7 +188,31 @@
      {
       "name": "Syrah",
       "id": "syrah"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Cinsaut",
+      "id": "cinsaut"
      },
+     {
+      "name": "Grenache gris",
+      "id": "garnacha-roja"
+     },
+     {
+      "name": "Lledoner pelut",
+      "id": "garnacha-peluda"
+     },
+     {
+      "name": "Macabeu",
+      "id": "viura"
+     }
+    ]
+   },
+   {
+    "wine": "white wines",
+    "wine_en": "white wines",
+    "principal": [
      {
       "name": "Grenache blanc",
       "id": "garnacha-blanca"
@@ -182,15 +222,8 @@
       "id": "viura"
      },
      {
-      "name": "Tourbat B (dénommé localement"
-     },
-     {
-      "name": "Grenache",
-      "id": "garnacha-tinta"
-     },
-     {
-      "name": "Mourvèdre",
-      "id": "monastrell"
+      "name": "Tourbat",
+      "id": "tourbat"
      }
     ],
     "complementary": [
@@ -209,28 +242,30 @@
      {
       "name": "Vermentino",
       "id": "vermentino"
+     }
+    ]
+   },
+   {
+    "wine": "Les Aspres red",
+    "wine_en": "Les Aspres red",
+    "principal": [
+     {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
      },
+     {
+      "name": "Mourvèdre",
+      "id": "monastrell"
+     },
+     {
+      "name": "Syrah",
+      "id": "syrah"
+     }
+    ],
+    "complementary": [
      {
       "name": "Carignan",
       "id": "carignan-noir"
-     }
-    ],
-    "accessory": [
-     {
-      "name": "Cinsaut",
-      "id": "cinsaut"
-     },
-     {
-      "name": "Lledoner pelut",
-      "id": "garnacha-peluda"
-     },
-     {
-      "name": "Cinsaut",
-      "id": "cinsaut"
-     },
-     {
-      "name": "Grenache gris",
-      "id": "garnacha-roja"
      }
     ]
    }

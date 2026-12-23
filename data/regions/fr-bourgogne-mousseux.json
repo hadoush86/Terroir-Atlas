@@ -97,8 +97,8 @@
    "aligote": "Aligoté",
    "chardonnay-blanc": "Chardonnay",
    "cesar": "César",
-   "gamay-teinturier-de-bouze": "Gamay De Bouze",
-   "gamay-teinturier-de-chaudenay": "Gamay De Chaudenay",
+   "gamay-teinturier-de-bouze": "Gamay de Bouze",
+   "gamay-teinturier-de-chaudenay": "Gamay de Chaudenay",
    "gamay-noir": "Gamay",
    "melon": "Melon",
    "pinot-blanc": "Pinot Blanc",
@@ -108,7 +108,7 @@
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "roles": [
    {
-    "wine": "",
+    "wine": "all wines",
     "wine_en": "all wines",
     "principal": [
      {
@@ -116,13 +116,12 @@
       "id": "gamay-noir"
      },
      {
-      "name": "Pinot noir N et"
+      "name": "Pinot noir",
+      "id": "pinot-noir"
      },
      {
-      "name": "Pour le seul département de l'Yonne"
-     },
-     {
-      "name": "Le cépage césar"
+      "name": "César",
+      "id": "cesar"
      }
     ],
     "accessory": [

@@ -99,7 +99,7 @@
   ],
   "unresolved": [
    {
-    "name": "Manseng B",
+    "name": "Manseng",
     "why": "not found in VIVC"
    }
   ],
@@ -131,16 +131,12 @@
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "roles": [
    {
-    "wine": "",
-    "wine_en": "all wines",
+    "wine": "vins rouges et rosés",
+    "wine_en": "red and rosé wines",
     "principal": [
      {
       "name": "Tannat",
       "id": "tannat"
-     },
-     {
-      "name": "Gros manseng",
-      "id": "manseng-gros-blanc"
      }
     ],
     "complementary": [
@@ -151,7 +147,29 @@
      {
       "name": "Fer",
       "id": "fer"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Cabernet franc",
+      "id": "cabernet-franc"
      },
+     {
+      "name": "Merlot",
+      "id": "merlot-noir"
+     }
+    ]
+   },
+   {
+    "wine": "vins blancs",
+    "wine_en": "white wines",
+    "principal": [
+     {
+      "name": "Gros manseng",
+      "id": "manseng-gros-blanc"
+     }
+    ],
+    "complementary": [
      {
       "name": "Arrufiac",
       "id": "arrufiac"
@@ -163,27 +181,12 @@
     ],
     "accessory": [
      {
-      "name": "Cabernet franc",
-      "id": "cabernet-franc"
-     },
-     {
-      "name": "Merlot N. b) – Vins blancs :"
-     },
-     {
       "name": "Courbu",
       "id": "courbu-blanc"
      },
      {
       "name": "Petit manseng",
       "id": "manseng-petit-blanc"
-     }
-    ],
-    "other": [
-     {
-      "name": "A) – Vins rouges"
-     },
-     {
-      "name": "Rosés :"
      }
     ]
    }

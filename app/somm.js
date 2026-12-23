@@ -129,7 +129,7 @@ export async function familyLink(gid, opt = {}) {
   if (!fam) return '';
   const H = opt.heading || 'h2';
   const others = fam.members.filter(m => m.id !== gid);
-  return `<${H}>Family: ${esc(fam.name)}</${H}><p>${others.slice(0, 8).map(m => `<a class="link" href="#/g/${esc(m.id)}">${esc(m.name)}</a>`).join(', ')}${others.length > 8 ? '…' : ''}</p>
+  return `<${H}>Family: ${esc(fam.name)}</${H}><p>${others.slice(0, 8).map(m => `<a class="link" href="#/g/${esc(m.id)}">${esc(m.name)}</a>`).join(', ')}${others.length > 8 ? ` and ${others.length - 8} more` : ''}</p>
     <p><a class="rowbtn" href="#/fam/${esc(fam.id)}" style="text-decoration:none">All ${fam.members.length} ${esc(fam.name)} grapes and where each is allowed ›</a></p>`;
 }
 const SKIN = { blanc: 'white', noir: 'black', rouge: 'red', rose: 'pink', gris: 'grey' };

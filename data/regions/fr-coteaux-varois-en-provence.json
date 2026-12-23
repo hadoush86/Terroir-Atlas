@@ -136,8 +136,8 @@
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "roles": [
    {
-    "wine": "",
-    "wine_en": "all wines",
+    "wine": "vins rouges et rosés",
+    "wine_en": "red and rosé wines",
     "principal": [
      {
       "name": "Cinsaut",
@@ -166,18 +166,34 @@
       "id": "carignan-noir"
      },
      {
-      "name": "Tibouren N. clairette"
-     },
+      "name": "Tibouren",
+      "id": "tibouren"
+     }
+    ]
+   },
+   {
+    "wine": "vins blancs",
+    "wine_en": "white wines",
+    "other": [
      {
-      "name": "Grenache blanc",
-      "id": "garnacha-blanca"
+      "name": "Vermentino",
+      "id": "vermentino"
      },
      {
       "name": "Semillon",
       "id": "semillon"
      },
      {
-      "name": "Ugni"
+      "name": "Ugni blanc",
+      "id": "trebbiano-toscano"
+     },
+     {
+      "name": "Clairette",
+      "id": "clairette-blanche"
+     },
+     {
+      "name": "Grenache blanc",
+      "id": "garnacha-blanca"
      }
     ]
    }

@@ -156,7 +156,7 @@
    "cabernet-sauvignon": "Cabernet Sauvignon",
    "chardonnay-blanc": "Chardonnay",
    "chasselas-blanc": "Chasselas",
-   "etraire-de-la-dui": "Etraire De La Dui",
+   "etraire-de-la-dui": "Etraire de La Dui",
    "gamay-noir": "Gamay",
    "gringet": "Gringet",
    "jacquere": "Jacquère",
@@ -176,27 +176,9 @@
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "roles": [
    {
-    "wine": "",
-    "wine_en": "all wines",
-    "principal": [
-     {
-      "name": "Jacquère",
-      "id": "jacquere"
-     },
-     {
-      "name": "Jacquère",
-      "id": "jacquere"
-     },
-     {
-      "name": "Gringet B ; « Ayze » (vins blancs tranquilles"
-     },
-     {
-      "name": "Vins"
-     },
-     {
-      "name": "Jacquère",
-      "id": "jacquere"
-     },
+    "wine": "Vins tranquilles rouges et rosés",
+    "wine_en": "still red and rosé wines",
+    "other": [
      {
       "name": "Gamay",
       "id": "gamay-noir"
@@ -206,60 +188,8 @@
       "id": "mondeuse-noire"
      },
      {
-      "name": "Pinot"
-     }
-    ],
-    "accessory": [
-     {
-      "name": "Aligoté",
-      "id": "aligote"
-     },
-     {
-      "name": "Altesse",
-      "id": "altesse"
-     },
-     {
-      "name": "Aligoté",
-      "id": "aligote"
-     },
-     {
-      "name": "Altesse",
-      "id": "altesse"
-     },
-     {
-      "name": "Complémentaires « Apremont »"
-     },
-     {
-      "name": "« Cruet »"
-     },
-     {
-      "name": "« chardonnay",
-      "id": "chardonnay-blanc"
-     },
-     {
-      "name": "Mondeuse",
-      "id": "mondeuse-noire"
-     },
-     {
-      "name": "Velteliner rouge"
-     },
-     {
-      "name": "Altesse",
-      "id": "altesse"
-     },
-     {
-      "name": "Roussette d'Ayze B blancs mousseux"
-     },
-     {
-      "name": "Pétillants)"
-     },
-     {
-      "name": "Aligoté",
-      "id": "aligote"
-     },
-     {
-      "name": "Altesse",
-      "id": "altesse"
+      "name": "Pinot",
+      "id": "pinot-noir"
      },
      {
       "name": "Cabernet franc",
@@ -274,6 +204,24 @@
       "id": "persan"
      },
      {
+      "name": "Étraire de la Dui",
+      "id": "etraire-de-la-dui"
+     },
+     {
+      "name": "Servanin",
+      "id": "servanin"
+     },
+     {
+      "name": "Joubertin",
+      "id": "joubertin"
+     }
+    ]
+   },
+   {
+    "wine": "Vins tranquilles blancs",
+    "wine_en": "still white wines",
+    "other": [
+     {
       "name": "Aligoté",
       "id": "aligote"
      },
@@ -282,13 +230,305 @@
       "id": "altesse"
      },
      {
-      "name": "Complémentaires « Crépy »"
+      "name": "Chardonnay",
+      "id": "chardonnay-blanc"
      },
      {
-      "name": "« Marignan »"
+      "name": "Jacquère",
+      "id": "jacquere"
      },
      {
-      "name": "« chardonnay",
+      "name": "Mondeuse blanche",
+      "id": "mondeuse-blanche"
+     },
+     {
+      "name": "Velteliner rouge précoce",
+      "id": "veltliner-fruehrot"
+     },
+     {
+      "name": "Chasselas",
+      "id": "chasselas-blanc"
+     },
+     {
+      "name": "Gringet",
+      "id": "gringet"
+     },
+     {
+      "name": "Roussette d'Ayze",
+      "id": "roussette-d-ayze"
+     },
+     {
+      "name": "Marsanne",
+      "id": "marsanne"
+     },
+     {
+      "name": "Verdesse",
+      "id": "verdesse"
+     }
+    ]
+   },
+   {
+    "wine": "Vins mousseux ou pétillants blancs ou rosés",
+    "wine_en": "sparkling or semi-sparkling white or rosé wines",
+    "other": [
+     {
+      "name": "Aligoté",
+      "id": "aligote"
+     },
+     {
+      "name": "Altesse",
+      "id": "altesse"
+     },
+     {
+      "name": "Chardonnay",
+      "id": "chardonnay-blanc"
+     },
+     {
+      "name": "Gamay",
+      "id": "gamay-noir"
+     },
+     {
+      "name": "Jacquère",
+      "id": "jacquere"
+     },
+     {
+      "name": "Mondeuse blanche",
+      "id": "mondeuse-blanche"
+     },
+     {
+      "name": "Mondeuse",
+      "id": "mondeuse-noire"
+     },
+     {
+      "name": "Pinot",
+      "id": "pinot-noir"
+     },
+     {
+      "name": "Velteliner rouge précoce",
+      "id": "veltliner-fruehrot"
+     },
+     {
+      "name": "Chasselas",
+      "id": "chasselas-blanc"
+     },
+     {
+      "name": "Gringet",
+      "id": "gringet"
+     },
+     {
+      "name": "Molette",
+      "id": "molette"
+     },
+     {
+      "name": "Roussette d'Ayze",
+      "id": "roussette-d-ayze"
+     },
+     {
+      "name": "Marsanne",
+      "id": "marsanne"
+     },
+     {
+      "name": "Verdesse",
+      "id": "verdesse"
+     }
+    ]
+   },
+   {
+    "wine": "Abymes / Les Abymes",
+    "wine_en": "Abymes / Les Abymes",
+    "principal": [
+     {
+      "name": "Jacquère",
+      "id": "jacquere"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Aligoté",
+      "id": "aligote"
+     },
+     {
+      "name": "Altesse",
+      "id": "altesse"
+     },
+     {
+      "name": "Chardonnay",
+      "id": "chardonnay-blanc"
+     },
+     {
+      "name": "Mondeuse blanche",
+      "id": "mondeuse-blanche"
+     },
+     {
+      "name": "Velteliner rouge précoce",
+      "id": "veltliner-fruehrot"
+     },
+     {
+      "name": "Marsanne",
+      "id": "marsanne"
+     },
+     {
+      "name": "Verdesse",
+      "id": "verdesse"
+     }
+    ]
+   },
+   {
+    "wine": "Apremont, Cruet, Montmélian, Saint-Jeoire-Prieuré",
+    "wine_en": "Apremont, Cruet, Montmélian, Saint-Jeoire-Prieuré",
+    "principal": [
+     {
+      "name": "Jacquère",
+      "id": "jacquere"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Aligoté",
+      "id": "aligote"
+     },
+     {
+      "name": "Altesse",
+      "id": "altesse"
+     },
+     {
+      "name": "Chardonnay",
+      "id": "chardonnay-blanc"
+     },
+     {
+      "name": "Mondeuse blanche",
+      "id": "mondeuse-blanche"
+     },
+     {
+      "name": "Velteliner rouge précoce",
+      "id": "veltliner-fruehrot"
+     }
+    ]
+   },
+   {
+    "wine": "Arbin, Saint-Jean-de-la-Porte",
+    "wine_en": "Arbin, Saint-Jean-de-la-Porte",
+    "principal": [
+     {
+      "name": "Mondeuse",
+      "id": "mondeuse-noire"
+     }
+    ]
+   },
+   {
+    "wine": "Ayze (white still, sparkling and semi-sparkling)",
+    "wine_en": "Ayze (white still, sparkling and semi-sparkling)",
+    "principal": [
+     {
+      "name": "Gringet",
+      "id": "gringet"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Altesse",
+      "id": "altesse"
+     },
+     {
+      "name": "Roussette d'Ayze",
+      "id": "roussette-d-ayze"
+     }
+    ]
+   },
+   {
+    "wine": "Chautagne, Chignin, Jongieux (white)",
+    "wine_en": "Chautagne, Chignin, Jongieux (white)",
+    "principal": [
+     {
+      "name": "Jacquère",
+      "id": "jacquere"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Aligoté",
+      "id": "aligote"
+     },
+     {
+      "name": "Altesse",
+      "id": "altesse"
+     },
+     {
+      "name": "Chardonnay",
+      "id": "chardonnay-blanc"
+     },
+     {
+      "name": "Mondeuse blanche",
+      "id": "mondeuse-blanche"
+     },
+     {
+      "name": "Velteliner rouge précoce",
+      "id": "veltliner-fruehrot"
+     }
+    ]
+   },
+   {
+    "wine": "Chautagne, Chignin, Jongieux (red)",
+    "wine_en": "Chautagne, Chignin, Jongieux (red)",
+    "principal": [
+     {
+      "name": "Gamay",
+      "id": "gamay-noir"
+     },
+     {
+      "name": "Mondeuse",
+      "id": "mondeuse-noire"
+     },
+     {
+      "name": "Pinot",
+      "id": "pinot-noir"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Cabernet franc",
+      "id": "cabernet-franc"
+     },
+     {
+      "name": "Cabernet sauvignon",
+      "id": "cabernet-sauvignon"
+     },
+     {
+      "name": "Persan",
+      "id": "persan"
+     }
+    ]
+   },
+   {
+    "wine": "Chignin-Bergeron",
+    "wine_en": "Chignin-Bergeron",
+    "principal": [
+     {
+      "name": "Roussanne",
+      "id": "roussanne"
+     }
+    ]
+   },
+   {
+    "wine": "Crépy, Marignan, Marin, Ripaille",
+    "wine_en": "Crépy, Marignan, Marin, Ripaille",
+    "principal": [
+     {
+      "name": "Chasselas",
+      "id": "chasselas-blanc"
+     }
+    ],
+    "accessory": [
+     {
+      "name": "Aligoté",
+      "id": "aligote"
+     },
+     {
+      "name": "Altesse",
+      "id": "altesse"
+     },
+     {
+      "name": "Chardonnay",
       "id": "chardonnay-blanc"
      },
      {
@@ -296,11 +536,16 @@
       "id": "gringet"
      },
      {
-      "name": "Mondeuse",
-      "id": "mondeuse-noire"
+      "name": "Mondeuse blanche",
+      "id": "mondeuse-blanche"
      },
      {
-      "name": "Roussette"
+      "name": "Roussette d'Ayze",
+      "id": "roussette-d-ayze"
+     },
+     {
+      "name": "Velteliner rouge précoce",
+      "id": "veltliner-fruehrot"
      }
     ]
    }

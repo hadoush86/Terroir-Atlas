@@ -106,34 +106,46 @@
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "roles": [
    {
-    "wine": "blancs",
-    "wine_en": "white wines",
+    "wine": "vins rouges",
+    "wine_en": "red wines",
+    "principal": [
+     {
+      "name": "Nielluccio",
+      "id": "sangiovese"
+     }
+    ]
+   },
+   {
+    "wine": "vins rosés",
+    "wine_en": "rosé wines",
     "principal": [
      {
       "name": "Nielluccio",
       "id": "sangiovese"
      }
     ],
-    "accessory": [
-     {
-      "name": "Grenache",
-      "id": "garnacha-tinta"
-     },
+    "other": [
      {
       "name": "Sciaccarello",
       "id": "sciaccarello"
      },
      {
+      "name": "Grenache",
+      "id": "garnacha-tinta"
+     },
+     {
       "name": "Vermentino",
       "id": "vermentino"
      }
-    ],
-    "other": [
+    ]
+   },
+   {
+    "wine": "vins blancs",
+    "wine_en": "white wines",
+    "principal": [
      {
-      "name": "Vermentino B . b) Les vins rouges"
-     },
-     {
-      "name": "Rosés sont issus des cépages suivants:"
+      "name": "Vermentino",
+      "id": "vermentino"
      }
     ]
    }

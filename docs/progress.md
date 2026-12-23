@@ -8,6 +8,11 @@ longer works). Extra terrain tiles are served from the second site https://hadou
 sessions and are kept as they were written, so where they disagree, the newer section wins.
 
 
+## Polish pass before Tier 5 (23 Dec, from ta-v10-146)
+
+- P0 audit accepted by the reviewer (counts by type and country; nothing deployed). Order: labels and photos/pins first; no mass-fill of pronunciation or food; Tier 5 after the visible polish.
+- P5 labels + first photos (ta-v10-146): Expert notes no longer contradict the general guide shown above them (5,133 pages), 353 pages with label or spacing faults, 18 grape mismatches, own photos for Madeira, Santorini and Pomerol, Prosecco pronunciation, serving and food from the Consorzio. `pipeline/src/p5_labels.py` can be run again; `tools/area_thumbs.py` crops an area's own satellite image round its own point (`th` in data/web/regions.json).
+
 ## Clear English for the official texts, C1 France (23 Dec, from ta-v10-110)
 
 - Goal: replace the offline machine English of the Expert wine and land texts on all pages (1,392 in 17 countries on 23 December: Italy 492, France 370, Greece 143, Spain 107, Bulgaria 53, Romania 40, Portugal 33, Germany 31, Hungary 31, Austria 22, Slovenia 16, Czechia 12, Netherlands 12, Cyprus 10, Belgium 9, Slovakia 7, Denmark 4). At most 18 pages a deploy, best-known first.

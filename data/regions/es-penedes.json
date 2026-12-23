@@ -1,296 +1,296 @@
 {
-  "id": "es-penedes",
-  "name": {
-    "local": "Penedès"
+ "id": "es-penedes",
+ "name": {
+  "local": "Penedès"
+ },
+ "country": "ES",
+ "parent": null,
+ "children": [],
+ "classification": {
+  "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
+  "level": "PDO",
+  "eu_type": "PDO",
+  "register_id": "PDO-ES-A1551",
+  "status": "registered",
+  "year_created": {
+   "value": null,
+   "note": "National DO creation date was not stated on the DO Penedès overview page read; EU protection date is in classification.eu_protection_date."
   },
-  "country": "ES",
-  "parent": null,
-  "children": [],
-  "classification": {
-    "scheme": "EU PDO/PGI (Reg. (EU) 2024/1143 & 1308/2013)",
-    "level": "PDO",
-    "eu_type": "PDO",
-    "register_id": "PDO-ES-A1551",
-    "status": "registered",
-    "year_created": {
-      "value": null,
-      "note": "National DO creation date was not stated on the DO Penedès overview page read; EU protection date is in classification.eu_protection_date."
-    },
-    "governing_body": {
-      "name": "Consell Regulador de la Denominació d’Origen Penedès",
-      "url": "https://dopenedes.cat/"
-    },
-    "eu_protection_date": "1986-06-13"
+  "governing_body": {
+   "name": "Consell Regulador de la Denominació d’Origen Penedès",
+   "url": "https://dopenedes.cat/"
   },
-  "identity_sources": [
-    {
-      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-      "title": "eAmbrosia PDO-ES-A1551 — Penedès",
-      "publisher": "European Commission, DG AGRI (eAmbrosia)",
-      "accessed": "2026-12-10",
-      "tier": "official",
-      "note": "Public API record id 7127"
-    }
-  ],
-  "completeness": {
-    "phase": "partial",
-    "expert_reviewed": false,
-    "missing": [
-      "boundary",
-      "hierarchy",
-      "ageing and must-weight rules",
-      "soil, history, highlights, food",
-      "sommelier layer"
-    ]
-  },
-  "official_texts": {
-    "wine": {
-      "text": "White and rosé wines\n\nBrief textual description: Whites: yellow ranging from pale to deep; wines made by the cold sweet method show amber, golden, red and toasted hues. Primary aromas of white and tropical fruit, with ripe fruit notes if barrel-aged; cold-sweet-method wines show varietal candied fruit aromas (minimum actual alcoholic strength 9.5% vol). Rosés: red tones from pale pink to cherry, with red-fruit aromas; fruity, lightly acidic, smooth and fresh. Aged wines may not exceed 20 mEq/L volatile acidity.\n\nRed wine\n\nBrief textual description: Garnet-red colour for young wines; toasted red hues for aged wines.",
-      "original": "Vino blanco y rosado\n\nBreve descripción textual Blanco: color amarillo entre pálido y oscuro. En el caso del vino elaborado con el método dulce de frío, color ámbar, dorado, rojo y tostado. De aromas primarios de fruta blanca, tropical; si tiene paso por barrica, aromas de frutas maduras. El vino pasado por el método dulce de frío, aromas de frutas confitadas propias de la variedad. Su graduación alcohólica adquirida mínima será de 9,5% vol Rosado: color rojo, desde el rosa pálido a cereza. Aroma frutal (frutas rojas). Afrutado, ligeramente ácido, tacto suave y fresco. Los vinos con envejecimiento no podrán superar una acidez volátil de 20 mEq/l\n\nCaracterísticas analíticas generales Grado alcohólico\n\nFICHA TÉCNICA\n\nvolumétrico total máximo (en % vol): Grado alcohólico volumétrico adquirido mínimo (en % vol):\n\nAcidez total mínima: Acidez volátil máxima (en 8,33 miliequivalentes por litro): Contenido máximo total de anhídrido sulfuroso (en miligramos por litro): Vino tinto\n\nBreve descripción textual Color grana para los vinos jóvenes. Color rojo tostado para vinos envejecidos. …",
-      "lang": "es",
-      "machine_translated": true,
-      "translated_by": "editorial",
-      "sources": [
-        {
-          "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-          "title": "eAmbrosia single document PDO-ES-A1551",
-          "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
-          "accessed": "2026-12-12",
-          "tier": "official",
-          "note": "Clean English translation of the official Spanish eAmbrosia single document; the original Spanish text is shown alongside."
-        }
-      ]
-    },
-    "link": {
-      "text": "White wine\n\nPenedès white wines are recognised for their freshness, acidity and fruit, shaped by the region’s distinctive soils, climate and vineyard work. White varieties reach their optimal ripeness for these styles within Penedès.\n\nRosé wines\n\nPenedès rosé wines are recognised for their colour, aroma and varietal fruit, reflecting the interplay of soil, climate and careful vineyard and cellar work.\n\nRed wine\n\nPenedès red wines are characterised by structure and body, rich anthocyanins, supple tannins, intense aromas and a long finish. The climate and soils — together with day-night temperature shifts in July and August — promote ripening rich in anthocyanins, tannins and red-fruit aromas.\n\nQuality sparkling wine\n\nPDO Penedès quality sparkling wines derive their distinctive character from the permitted varieties, climate, soils and traditional first and second fermentation methods.\n\nSemi-sparkling wines (vinos de aguja)\n\nSemi-sparkling wines are a traditional Penedès style well suited to local varieties, climate and soils.\n\nLiqueur wines and wines from overripe grapes\n\nPenedès’s climate, soils and varieties allow mature musts to be turned into liqueur wines and wines from overripe grapes, yielding aged, sweet and smooth wines that preserve ripe fruit alongside maturation aromas.",
-      "original": "Vino blanco\n\nLos vinos blancos del Penedès son reconocidos por su frescor, acidez y fruta debido al tipo de suelo y al clima único. El factor humano de las personas que trabajan las viñas hace que la elaboración de vinos iguales con las mismas variedades en otras zonas no sea posible. Las variedades de uva blanca del Penedès sólo pueden conseguir su punto óptimo de maduración para la elaboración de estos vinos en la zona del Penedès. La conjunción de suelo, clima y trabajo sólo se dan en el Penedès. Vino rosado\n\nEn el caso de los vinos rosados del Penedès su reconocimiento es debido a la coloración, aroma y fruta propia de las variedades que pueden dar estos vinos debido al suelo y al clima. El trabajo humano tanto en las viñas como en las bodegas hace que se pueda tener estas características únicas de los vinos rosados del Penedès. Vino tinto\n\nLos vinos tintos del Penedès se caracterizan por su estructura y cuerpo, antocianos, taninos suaves y sobre todo aroma intenso y gusto y postgusto largo. La suma del clima y el suelo del Penedès hacen que con una buena maduración debida, también al diferencial\n\nFICHA TÉCNICA\n\ntérmico de la noche y el día durante los meses de julio y agosto, que hace que la maduración de las uvas tintas en el Penedès proporcione uvas con muchos antocianos y taninos, y también ricas en aromas de frutas rojas. Vino espumoso de calidad\n\nLos vinos espumosos de calidad de la DOP Penedès, son únicos y muy diferentes de los que se pueden producir en otras zonas. Esta diferencia viene dada por las variedades, pero sobre todo por el clima, sol y método de elaboración en la primera y segunda fermentación. No es posible hacer éstos espumosos en otras zonas. Vino de aguja\n\nLos vinos de aguja son de elaboración tradicional en el Penedès. Son vinos muy adaptados a las variedades del Penedès, así como al clima y al suelo de la zona. Vino de licor y vino de uva sobremadurada\n\nEl clima del Penedès, sumado al tipo de suelo y a las variedades, permite elaborar, a partir de los mostos maduros, vinos de licor y vinos de uva sobremadurada. El envejecimiento propio del método y la climatología de la bodega, permiten obtener unos vinos envejecidos, dulces y suaves, conservando la fruta madura y los aromas propios del envejecimiento.",
-      "lang": "es",
-      "machine_translated": true,
-      "translated_by": "editorial",
-      "sources": [
-        {
-          "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-          "title": "eAmbrosia single document PDO-ES-A1551",
-          "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
-          "accessed": "2026-12-12",
-          "tier": "official",
-          "note": "Clean English translation of the official Spanish eAmbrosia single document; the original Spanish text is shown alongside."
-        }
-      ]
-    }
-  },
-  "grapes": {
-    "permitted": [
-      "alarije",
-      "cabernet-franc",
-      "cabernet-sauvignon",
-      "carignan-noir",
-      "chardonnay-blanc",
-      "chenin-blanc",
-      "forcada",
-      "garnacha-blanca",
-      "garnacha-tinta",
-      "gewuerztraminer",
-      "malvasia-dubrovacka",
-      "merlot-noir",
-      "monastrell",
-      "moneu",
-      "muscat-of-alexandria",
-      "parellada",
-      "pinot-noir",
-      "riesling-weiss",
-      "sauvignon-blanc",
-      "sumoll",
-      "sumoll-blanco",
-      "syrah",
-      "tempranillo-tinto",
-      "verdot-petit",
-      "viognier",
-      "viura",
-      "xarello",
-      "xarello-rosado",
-      "muscat-a-petits-grains-blancs"
-    ],
-    "unresolved": [],
-    "sources": [
-      {
-        "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
-        "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
-        "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
-        "accessed": "2026-12-11",
-        "tier": "scholarly",
-        "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
-      },
-      {
-        "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-        "title": "eAmbrosia single document PDO-ES-A1551",
-        "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
-        "accessed": "2026-12-13",
-        "tier": "official",
-        "note": "Downloaded from https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/29997; text saved as pipeline/raw/specs/PDO-ES-A1551_sd0.txt."
-      }
-    ],
-    "spec_names": {
-      "alarije": "Alarije",
-      "cabernet-franc": "Cabernet Franc",
-      "cabernet-sauvignon": "Cabernet Sauvignon",
-      "chardonnay-blanc": "Chardonnay",
-      "chenin-blanc": "Chenin Blanc",
-      "garnacha-blanca": "Garnacha Blanca",
-      "garnacha-tinta": "Garnacha Tinta",
-      "gewuerztraminer": "Gewürztraminer",
-      "viura": "Macabeo",
-      "malvasia-dubrovacka": "Malvasía Aromatica",
-      "carignan-noir": "Mazuela",
-      "merlot-noir": "Merlot",
-      "monastrell": "Monastrell",
-      "muscat-of-alexandria": "Moscatel De Alejandria",
-      "parellada": "Parellada",
-      "verdot-petit": "Petit Verdot",
-      "pinot-noir": "Pinot Noir",
-      "riesling-weiss": "Riesling",
-      "sauvignon-blanc": "Sauvignon Blanc",
-      "sumoll-blanco": "Sumoll Blanco",
-      "sumoll": "Sumoll Tinto",
-      "syrah": "Syrah",
-      "tempranillo-tinto": "Tempranillo",
-      "viognier": "Viognier",
-      "xarello": "Xarello",
-      "forcada": "Forcada",
-      "moneu": "Moneu",
-      "xarello-rosado": "Xarello Rosado",
-      "muscat-a-petits-grains-blancs": "Moscatel De Grano Menudo B"
-    },
-    "principal": [
-      "xarello",
-      "parellada",
-      "merlot-noir",
-      "viura"
-    ],
-    "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits."
-  },
-  "styles": {
-    "eu_categories": [
-      "Liqueur Wine",
-      "Quality Sparkling Wine",
-      "Semi-Sparkling Wine",
-      "Wine",
-      "Wine Of Overripe Grapes"
-    ],
-    "rules": {
-      "max_yield_hl_ha": 79.92,
-      "max_yield_kg_ha": 12000.0,
-      "irrigation": "allowed"
-    },
-    "sources": [
-      {
-        "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
-        "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
-        "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
-        "accessed": "2026-12-11",
-        "tier": "scholarly",
-        "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
-      }
-    ]
-  },
-  "location": {
-    "boundary_file": null,
-    "boundary_source_tier": "approx",
-    "approx": true,
-    "resolution": "approx",
-    "centroid": [
-      1.69258,
-      41.36199
-    ],
-    "bbox": [
-      1.32938,
-      41.16756,
-      1.9889,
-      41.56556
-    ],
-    "sources": [
-      {
-        "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
-        "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
-        "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
-        "accessed": "2026-12-11",
-        "tier": "scholarly",
-        "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
-      },
-      {
-        "url": "https://query.wikidata.org/",
-        "title": "Wikidata: coordinates of Spanish municipalities",
-        "publisher": "Wikidata (CC0)",
-        "accessed": "2026-12-13",
-        "tier": "secondary",
-        "note": "Saved as pipeline/raw/es_wikidata/es_muni.json, es_muni_regional.json and es_ine.json"
-      }
-    ],
-    "boundary_note": "Centre of the main cluster of the 60 municipalities placed from the product specification's list (1 names could not be placed). This is a marker, not the boundary."
-  },
-  "gaps": {
-    "items": [
-      {
-        "what": "Wine colour",
-        "names": [
-          "Vino espumoso",
-          "Vino de aguja",
-          "Vino de licor",
-          "Vino dulce de uvas sobremaduradas"
-        ],
-        "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
-      },
-      {
-        "what": "Year the name was first recognised",
-        "why": "Not in the sources loaded so far. The EU register dates its protection from 1986-06-13; that is the register's date, often later than the name's own history."
-      }
-    ],
-    "checks": [],
-    "checked": "2026-12-15"
-  },
-  "history": {
-    "text": "Phoenician traders introduced viticulture to Penedès around 678 BC (evidenced by 7th-century BC grape seeds at Font de la Canya, Avinyonet del Penedès). Expanded under Roman villae and medieval monasteries, the region established its first distillery in Vilafranca in 1692, connected by rail in 1865, and opened Spain’s second Viticulture and Enology Station in 1903. In the 1970s Penedès pioneered stainless steel and cold fermentation in Spain; Clàssic Penedès sparkling wine launched in 2014, and from the 2025 harvest the entire DO transitioned to 100 % organic viticulture.",
-    "key_dates": [
-      {
-        "year": "678 BC",
-        "event": "Phoenician arrival; 7th-century BC grape seeds at Font de la Canya"
-      },
-      {
-        "year": "1692",
-        "event": "First distillery opens in Vilafranca del Penedès"
-      },
-      {
-        "year": "1903",
-        "event": "Vilafranca Viticulture and Enology Station opens (Spain’s second)"
-      },
-      {
-        "year": "1970s",
-        "event": "First Spanish region to adopt stainless steel and cold fermentation"
-      },
-      {
-        "year": "2014",
-        "event": "Clàssic Penedès organic sparkling category established"
-      },
-      {
-        "year": "2025",
-        "event": "DO Penedès reaches 100 % organic harvest certification"
-      }
-    ],
-    "sources": [
-      {
-        "url": "https://dopenedes.cat/en/dopenedes/",
-        "title": "DO Penedès — History, organic & Clàssic Penedès",
-        "publisher": "Consell Regulador de la DO Penedès",
-        "accessed": "2026-12-20",
-        "tier": "official"
-      },
-      {
-        "url": "https://www.foodswinesfromspain.com/en/wine/regions/the-mediterranean-coast/penedes-do",
-        "title": "Penedés DO",
-        "publisher": "Foods and Wines from Spain (ICEX)",
-        "accessed": "2026-12-20",
-        "tier": "official"
-      }
-    ]
+  "eu_protection_date": "1986-06-13"
+ },
+ "identity_sources": [
+  {
+   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+   "title": "eAmbrosia PDO-ES-A1551 — Penedès",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-10",
+   "tier": "official",
+   "note": "Public API record id 7127"
   }
+ ],
+ "completeness": {
+  "phase": "partial",
+  "expert_reviewed": false,
+  "missing": [
+   "boundary",
+   "hierarchy",
+   "ageing and must-weight rules",
+   "soil, history, highlights, food",
+   "sommelier layer"
+  ]
+ },
+ "official_texts": {
+  "wine": {
+   "text": "White and rosé wines\n\nBrief textual description: Whites: yellow ranging from pale to deep; wines made by the cold sweet method show amber, golden, red and toasted hues. Primary aromas of white and tropical fruit, with ripe fruit notes if barrel-aged; cold-sweet-method wines show varietal candied fruit aromas (minimum actual alcoholic strength 9.5% vol). Rosés: red tones from pale pink to cherry, with red-fruit aromas; fruity, lightly acidic, smooth and fresh. Aged wines may not exceed 20 mEq/L volatile acidity.\n\nRed wine\n\nBrief textual description: Garnet-red colour for young wines; toasted red hues for aged wines.",
+   "original": "Vino blanco y rosado\n\nBreve descripción textual Blanco: color amarillo entre pálido y oscuro. En el caso del vino elaborado con el método dulce de frío, color ámbar, dorado, rojo y tostado. De aromas primarios de fruta blanca, tropical; si tiene paso por barrica, aromas de frutas maduras. El vino pasado por el método dulce de frío, aromas de frutas confitadas propias de la variedad. Su graduación alcohólica adquirida mínima será de 9,5% vol Rosado: color rojo, desde el rosa pálido a cereza. Aroma frutal (frutas rojas). Afrutado, ligeramente ácido, tacto suave y fresco. Los vinos con envejecimiento no podrán superar una acidez volátil de 20 mEq/l\n\nCaracterísticas analíticas generales Grado alcohólico\n\nFICHA TÉCNICA\n\nvolumétrico total máximo (en % vol): Grado alcohólico volumétrico adquirido mínimo (en % vol):\n\nAcidez total mínima: Acidez volátil máxima (en 8,33 miliequivalentes por litro): Contenido máximo total de anhídrido sulfuroso (en miligramos por litro): Vino tinto\n\nBreve descripción textual Color grana para los vinos jóvenes. Color rojo tostado para vinos envejecidos. …",
+   "lang": "es",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-ES-A1551",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Clean English translation of the official Spanish eAmbrosia single document; the original Spanish text is shown alongside."
+    }
+   ]
+  },
+  "link": {
+   "text": "White wine\n\nPenedès white wines are recognised for their freshness, acidity and fruit, shaped by the region’s distinctive soils, climate and vineyard work. White varieties reach their optimal ripeness for these styles within Penedès.\n\nRosé wines\n\nPenedès rosé wines are recognised for their colour, aroma and varietal fruit, reflecting the interplay of soil, climate and careful vineyard and cellar work.\n\nRed wine\n\nPenedès red wines are characterised by structure and body, rich anthocyanins, supple tannins, intense aromas and a long finish. The climate and soils — together with day-night temperature shifts in July and August — promote ripening rich in anthocyanins, tannins and red-fruit aromas.\n\nQuality sparkling wine\n\nPDO Penedès quality sparkling wines derive their distinctive character from the permitted varieties, climate, soils and traditional first and second fermentation methods.\n\nSemi-sparkling wines (vinos de aguja)\n\nSemi-sparkling wines are a traditional Penedès style well suited to local varieties, climate and soils.\n\nLiqueur wines and wines from overripe grapes\n\nPenedès’s climate, soils and varieties allow mature musts to be turned into liqueur wines and wines from overripe grapes, yielding aged, sweet and smooth wines that preserve ripe fruit alongside maturation aromas.",
+   "original": "Vino blanco\n\nLos vinos blancos del Penedès son reconocidos por su frescor, acidez y fruta debido al tipo de suelo y al clima único. El factor humano de las personas que trabajan las viñas hace que la elaboración de vinos iguales con las mismas variedades en otras zonas no sea posible. Las variedades de uva blanca del Penedès sólo pueden conseguir su punto óptimo de maduración para la elaboración de estos vinos en la zona del Penedès. La conjunción de suelo, clima y trabajo sólo se dan en el Penedès. Vino rosado\n\nEn el caso de los vinos rosados del Penedès su reconocimiento es debido a la coloración, aroma y fruta propia de las variedades que pueden dar estos vinos debido al suelo y al clima. El trabajo humano tanto en las viñas como en las bodegas hace que se pueda tener estas características únicas de los vinos rosados del Penedès. Vino tinto\n\nLos vinos tintos del Penedès se caracterizan por su estructura y cuerpo, antocianos, taninos suaves y sobre todo aroma intenso y gusto y postgusto largo. La suma del clima y el suelo del Penedès hacen que con una buena maduración debida, también al diferencial\n\nFICHA TÉCNICA\n\ntérmico de la noche y el día durante los meses de julio y agosto, que hace que la maduración de las uvas tintas en el Penedès proporcione uvas con muchos antocianos y taninos, y también ricas en aromas de frutas rojas. Vino espumoso de calidad\n\nLos vinos espumosos de calidad de la DOP Penedès, son únicos y muy diferentes de los que se pueden producir en otras zonas. Esta diferencia viene dada por las variedades, pero sobre todo por el clima, sol y método de elaboración en la primera y segunda fermentación. No es posible hacer éstos espumosos en otras zonas. Vino de aguja\n\nLos vinos de aguja son de elaboración tradicional en el Penedès. Son vinos muy adaptados a las variedades del Penedès, así como al clima y al suelo de la zona. Vino de licor y vino de uva sobremadurada\n\nEl clima del Penedès, sumado al tipo de suelo y a las variedades, permite elaborar, a partir de los mostos maduros, vinos de licor y vinos de uva sobremadurada. El envejecimiento propio del método y la climatología de la bodega, permiten obtener unos vinos envejecidos, dulces y suaves, conservando la fruta madura y los aromas propios del envejecimiento.",
+   "lang": "es",
+   "machine_translated": true,
+   "translated_by": "editorial",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+     "title": "eAmbrosia single document PDO-ES-A1551",
+     "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+     "accessed": "2026-12-12",
+     "tier": "official",
+     "note": "Clean English translation of the official Spanish eAmbrosia single document; the original Spanish text is shown alongside."
+    }
+   ]
+  }
+ },
+ "grapes": {
+  "permitted": [
+   "alarije",
+   "cabernet-franc",
+   "cabernet-sauvignon",
+   "carignan-noir",
+   "chardonnay-blanc",
+   "chenin-blanc",
+   "forcada",
+   "garnacha-blanca",
+   "garnacha-tinta",
+   "gewuerztraminer",
+   "malvasia-dubrovacka",
+   "merlot-noir",
+   "monastrell",
+   "moneu",
+   "muscat-of-alexandria",
+   "parellada",
+   "pinot-noir",
+   "riesling-weiss",
+   "sauvignon-blanc",
+   "sumoll",
+   "sumoll-blanco",
+   "syrah",
+   "tempranillo-tinto",
+   "verdot-petit",
+   "viognier",
+   "viura",
+   "xarello",
+   "xarello-rosado",
+   "muscat-a-petits-grains-blancs"
+  ],
+  "unresolved": [],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-ES-A1551",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-13",
+    "tier": "official",
+    "note": "Downloaded from https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/29997; text saved as pipeline/raw/specs/PDO-ES-A1551_sd0.txt."
+   }
+  ],
+  "spec_names": {
+   "alarije": "Alarije",
+   "cabernet-franc": "Cabernet Franc",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "chardonnay-blanc": "Chardonnay",
+   "chenin-blanc": "Chenin Blanc",
+   "garnacha-blanca": "Garnacha Blanca",
+   "garnacha-tinta": "Garnacha Tinta",
+   "gewuerztraminer": "Gewürztraminer",
+   "viura": "Macabeo",
+   "malvasia-dubrovacka": "Malvasía Aromatica",
+   "carignan-noir": "Mazuela",
+   "merlot-noir": "Merlot",
+   "monastrell": "Monastrell",
+   "muscat-of-alexandria": "Moscatel de Alejandria",
+   "parellada": "Parellada",
+   "verdot-petit": "Petit Verdot",
+   "pinot-noir": "Pinot Noir",
+   "riesling-weiss": "Riesling",
+   "sauvignon-blanc": "Sauvignon Blanc",
+   "sumoll-blanco": "Sumoll Blanco",
+   "sumoll": "Sumoll Tinto",
+   "syrah": "Syrah",
+   "tempranillo-tinto": "Tempranillo",
+   "viognier": "Viognier",
+   "xarello": "Xarello",
+   "forcada": "Forcada",
+   "moneu": "Moneu",
+   "xarello-rosado": "Xarello Rosado",
+   "muscat-a-petits-grains-blancs": "Moscatel de Grano Menudo"
+  },
+  "principal": [
+   "xarello",
+   "parellada",
+   "merlot-noir",
+   "viura"
+  ],
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits."
+ },
+ "styles": {
+  "eu_categories": [
+   "Liqueur Wine",
+   "Quality Sparkling Wine",
+   "Semi-Sparkling Wine",
+   "Wine",
+   "Wine Of Overripe Grapes"
+  ],
+  "rules": {
+   "max_yield_hl_ha": 79.92,
+   "max_yield_kg_ha": 12000.0,
+   "irrigation": "allowed"
+  },
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   }
+  ]
+ },
+ "location": {
+  "boundary_file": null,
+  "boundary_source_tier": "approx",
+  "approx": true,
+  "resolution": "approx",
+  "centroid": [
+   1.69258,
+   41.36199
+  ],
+  "bbox": [
+   1.32938,
+   41.16756,
+   1.9889,
+   41.56556
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
+    "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
+    "publisher": "Candiago S. et al. (Eurac Research), figshare, CC0; extracted from eAmbrosia product specifications",
+    "accessed": "2026-12-11",
+    "tier": "scholarly",
+    "note": "Snapshot of specifications as of 2021-11-04; later amendments not reflected"
+   },
+   {
+    "url": "https://query.wikidata.org/",
+    "title": "Wikidata: coordinates of Spanish municipalities",
+    "publisher": "Wikidata (CC0)",
+    "accessed": "2026-12-13",
+    "tier": "secondary",
+    "note": "Saved as pipeline/raw/es_wikidata/es_muni.json, es_muni_regional.json and es_ine.json"
+   }
+  ],
+  "boundary_note": "Centre of the main cluster of the 60 municipalities placed from the product specification's list (1 names could not be placed). This is a marker, not the boundary."
+ },
+ "gaps": {
+  "items": [
+   {
+    "what": "Wine colour",
+    "names": [
+     "Vino espumoso",
+     "Vino de aguja",
+     "Vino de licor",
+     "Vino dulce de uvas sobremaduradas"
+    ],
+    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
+   },
+   {
+    "what": "Year the name was first recognised",
+    "why": "Not in the sources loaded so far. The EU register dates its protection from 1986-06-13; that is the register's date, often later than the name's own history."
+   }
+  ],
+  "checks": [],
+  "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Phoenician traders introduced viticulture to Penedès around 678 BC (evidenced by 7th-century BC grape seeds at Font de la Canya, Avinyonet del Penedès). Expanded under Roman villae and medieval monasteries, the region established its first distillery in Vilafranca in 1692, connected by rail in 1865, and opened Spain’s second Viticulture and Enology Station in 1903. In the 1970s Penedès pioneered stainless steel and cold fermentation in Spain; Clàssic Penedès sparkling wine launched in 2014, and from the 2025 harvest the entire DO transitioned to 100 % organic viticulture.",
+  "key_dates": [
+   {
+    "year": "678 BC",
+    "event": "Phoenician arrival; 7th-century BC grape seeds at Font de la Canya"
+   },
+   {
+    "year": "1692",
+    "event": "First distillery opens in Vilafranca del Penedès"
+   },
+   {
+    "year": "1903",
+    "event": "Vilafranca Viticulture and Enology Station opens (Spain’s second)"
+   },
+   {
+    "year": "1970s",
+    "event": "First Spanish region to adopt stainless steel and cold fermentation"
+   },
+   {
+    "year": "2014",
+    "event": "Clàssic Penedès organic sparkling category established"
+   },
+   {
+    "year": "2025",
+    "event": "DO Penedès reaches 100 % organic harvest certification"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://dopenedes.cat/en/dopenedes/",
+    "title": "DO Penedès — History, organic & Clàssic Penedès",
+    "publisher": "Consell Regulador de la DO Penedès",
+    "accessed": "2026-12-20",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.foodswinesfromspain.com/en/wine/regions/the-mediterranean-coast/penedes-do",
+    "title": "Penedés DO",
+    "publisher": "Foods and Wines from Spain (ICEX)",
+    "accessed": "2026-12-20",
+    "tier": "official"
+   }
+  ]
+ }
 }
