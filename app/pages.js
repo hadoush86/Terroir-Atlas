@@ -103,6 +103,7 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['23 December 2026', '10.136', ['All 31 Hungarian pages now read in clear English, with the official original kept under each text. English place names such as Struma Valley, Danubian Plain, Tuscany and Sicily now find the right page first.']],
   ['23 December 2026', '10.135', ['Forty Romanian pages in Expert now have their official wine rules in clear English, from Murfatlar and Tarnave to Panciu; rosé is added to the Colour line where the rule book allows it']],
   ['23 December 2026', '10.134', ['All 53 Bulgarian pages now read in clear English, with the official original kept under each text. Colour and Serving were completed from the official documents on ten of them.']],
   ['23 December 2026', '10.133', ['The last 53 Greek pages now read in clear English, with the official original kept under each text. Greece is finished.']],
