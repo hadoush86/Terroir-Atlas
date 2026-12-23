@@ -82,6 +82,174 @@ PRODUCERS = {
 }
 
 
+# ---- Tier 1, with the hero and Tier 1 rows that rested only on a producer, a shop or a wine guide (replaced at the
+# owner's word: official source where there is one, otherwise the labelled general guide by grape or wine)
+WF = 'https://winefolly.com/grapes/'
+GRAPES = {  # name on the page: (Wine Folly page, keeps for, decanting); figures read on 23 Dec 2026
+    'Alicante Bouschet': ('alicante-bouschet', '5–10 years', '30'), 'Aragonez (Tempranillo)': ('tempranillo', '10 or more years', '60'),
+    'Cabernet Franc': ('cabernet-franc', '5–10 years', '30'), 'Cabernet Sauvignon': ('cabernet-sauvignon', '10 or more years', '60'),
+    'Chardonnay': ('chardonnay', '5–10 years', '0'), 'Chenin Blanc': ('chenin-blanc', '10 or more years', '0'), 'Frappato': ('frappato', '1–3 years', '0'),
+    'Malbec': ('malbec', '5–10 years', '30'), 'Merlot': ('merlot', '10 or more years', '30'), 'Nebbiolo': ('nebbiolo', '10 or more years', '60'),
+    'Nero d’Avola': ('nero-davola', '10 or more years', '60'), 'Pinot Noir': ('pinot-noir', '10 or more years', '30'),
+    'Sangiovese': ('sangiovese', '10 or more years', '30'), 'Sauvignon Blanc': ('sauvignon-blanc', '3–5 years', '0'),
+    'Shiraz': ('syrah', '10 or more years', '60'), 'Syrah': ('syrah', '10 or more years', '60'), 'Tempranillo': ('tempranillo', '10 or more years', '60')}
+
+
+def _and(xs): return xs[0] if len(xs) == 1 else ', '.join(xs[:-1]) + ' and ' + xs[-1]
+
+
+def _src(names):
+    seen = {}
+    for n in names: seen.setdefault(GRAPES[n][0], n)
+    return [S(f'{WF}{g}/', f'{n.split(" (")[-1].strip(")") if "(" in n else n}: how to serve', 'Wine Folly', 'reliable') for g, n in seen.items()]
+
+
+def keep_grape(*names, more=''):
+    by = {}
+    for n in names: by.setdefault(GRAPES[n][1], []).append(n)
+    return wide('General guide by grape, not a rule of the region. Good bottles can keep: ' + '; '.join(f'{_and(v)} {k}' for k, v in by.items()) + '.' + more, *_src(names))
+
+
+def decant_grape(*names):
+    t = {k: [n for n in names if GRAPES[n][2] == k] for k in ('30', '60', '0')}
+    a = [f'{_and(t[k])} about {w}' for k, w in (('30', '30 minutes'), ('60', 'an hour')) if t[k]]
+    s = ('; '.join(a) + ' in a decanter.') if a else ''
+    return wide(' '.join(x for x in ('General guide by grape, not a rule of the region.', s, f'{_and(t["0"])}: no decanting needed.' if t['0'] else '') if x), *_src(names))
+
+
+def no_decant(wine, slug): return wide(f'General guide for {wine}: no decanting needed.', S(f'https://winefolly.com/wines/{slug}/', f'{wine}: how to serve', 'Wine Folly', 'reliable'))
+
+
+ONT = S('https://winecountryontario.ca/wp-content/uploads/2025/09/ENGLISH-Wine-Country-Ontario-Our-Story-2015-Final.pdf', 'Wine Country Ontario: Our Story (2015)', 'Wine Country Ontario')
+GODELLO = S('https://www.foodswinesfromspain.com/en/wine/articles/2021/february/getting-to-know-the-grapes-godello', 'Getting to know the grapes: Godello (17 February 2021)', 'Foods and Wines from Spain (ICEX)')
+RIOJA_CLASS = S('https://riojawine.com/en-gb/the-designation/classification/', 'Classification (ageing categories)', 'Consejo Regulador DOCa Rioja (riojawine.com)')
+RIOJA_BLOG = S('https://riojawine.com/en-gb/blog/reserva-or-crianza-how-do-they-differ/', 'Reserva or Crianza? How do they differ?', 'Consejo Regulador DOCa Rioja (riojawine.com)')
+VALE_RULES = S('https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/cadernos-de-especificacoes-tecnicas/ValedosVinhedosDO.pdf', 'Caderno de Especificações Técnicas, D.O. Vale dos Vinhedos, Art. 5', 'INPI, Instituto Nacional da Propriedade Industrial (Brazil)')
+for _s in (RIOJA_CLASS, RIOJA_BLOG): _s['accessed'] = '2026-12-17'  # moved with their text, not read again
+VALE_RULES['accessed'] = '2026-12-18'
+ONTARIO_AGE = 'General guide for Ontario wine: some Chardonnay ages well for over 10 years, and Riesling often ages very well. Some Cabernet Franc is made to drink early; the more structured bottles can be kept. No figure is given for {} alone.'
+BC_AGE = 'General guide for British Columbia wine: the best bottles can keep for up to 10 years, and a few have been opened at 20. No figure is given for {} alone.'
+
+TIER1 = {
+    # "Keeps for" gave the ageing before sale: that rule stays in the official specification (or moves to Oak), and the row now says how long a bottle keeps
+    'br-vale-dos-vinhedos': {'age': local('Sparkling wine is best within 3 years. Reds named after a single grape age well in the bottle; no number of years is given.', S('https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1142177/1/IGs-RS-Cap5.pdf', 'The geographical indications of Rio Grande do Sul, chapter 5, pp. 83–84 (in Portuguese)', 'Embrapa (Brazilian Agricultural Research Corporation)')),
+        'oak': local('Barrels only, where wood is used. Before sale, reds age for at least 12 months, counted from 1 March of the harvest year, and sparkling wines spend at least 9 months on their yeast.', VALE_RULES),
+        'decant': decant_grape('Merlot', 'Chardonnay')},
+    'fr-champagne': {'age': local('It is ready to drink when you buy it, but it can keep for several more years. Store it at a steady 10–15 °C, away from light.', S('https://www.champagne.fr/en/enjoying-champagne/prepare-to-enjoy-champagne/storing-champagne', 'Storing Champagne', 'Comité Champagne'))},
+    'it-barolo': {'age': keep_grape('Nebbiolo')},
+    'it-chianti-classico': {'age': keep_grape('Sangiovese')},
+    'es-rioja': {'age': local('A Crianza is best in its first few years; a Reserva is ready to drink but can be kept a few years.', RIOJA_BLOG),
+        'oak': local('Ageing before sale, by the rules: Crianza at least 2 years, 1 of them in 225-litre oak casks; Reserva 3 years, at least 1 in oak and 6 months in bottle; Gran Reserva 5 years, 2 in oak and 2 in bottle.', RIOJA_CLASS)},
+    'it-chianti': {'age': local('Young Chianti is drunk fresh, while structured sub-zone and Riserva wines keep for medium to long ageing.',
+        dict(S('https://www.consorziovinochianti.it/le-tipologia-di-chianti/', 'Le tipologie di Chianti', 'Consorzio Vino Chianti (consorziovinochianti.it)'), accessed='2026-12-18'), dict(S('https://www.consorziovinochianti.it/identikit-chianti/', 'Identikit Chianti', 'Consorzio Vino Chianti (consorziovinochianti.it)'), accessed='2026-12-18'))},
+    'es-ribera-del-duero': {'age': local('Reserva and Gran Reserva can go on developing in the bottle for decades after they are released. No number of years is given for Joven or Crianza.', RRD)},
+    # other hero rows
+    'au-margaret-river': {'decant': wide('General guide for Australian wine: about 30 to 60 minutes in a decanter for young, heavier reds. Delicate older wines need less; taste first.', WA_SERVE)},
+    'pt-vinho-verde': {'decant': no_decant('Vinho Verde', 'vinho-verde')},
+    # Tier 1
+    'ar-valle-de-uco': {'age': wide('General guide for Mendoza wine: good Malbec keeps for ten years. No figure is given for the Valle de Uco alone.', WOFA_AGE), 'decant': decant_grape('Malbec', 'Chardonnay')},
+    'at-burgenland': {'decant': wide('General guide for Austrian red wine: air helps tannic reds that are still young and closed or that aged in barrel, from about 12.5% alcohol. It also costs scent, so most Pinot Noir is best without, and older wines need a narrower decanter. No time is given.', AUSTRIA)},
+    'at-kamptal': {'decant': wide('General guide for Austrian white wine: air helps powerful whites that are still young and closed or that aged in barrel, from about 12.5% alcohol. It can also cost scent, so use a narrow decanter for older wines. No time is given.', AUSTRIA)},
+    'au-hunter-valley': {'decant': wide('General guide for Australian wine: about 30 to 60 minutes in a decanter for young, heavier reds such as Shiraz. Delicate older wines need less; taste first.', WA_SERVE)},
+    'ca-fraser-valley': {'age': wide(BC_AGE.format('the Fraser Valley'), WBC)},
+    'ca-vancouver-island': {'age': wide(BC_AGE.format('Vancouver Island'), WBC)},
+    'ca-niagara-peninsula': {'age': wide(ONTARIO_AGE.format('the Niagara Peninsula'), ONT)},
+    'ca-lake-erie-north-shore': {'age': wide(ONTARIO_AGE.format('the Lake Erie North Shore'), ONT)},
+    'ca-prince-edward-county': {'age': wide(ONTARIO_AGE.format('Prince Edward County'), ONT)},
+    'cl-valle-del-limari': {'age': keep_grape('Chardonnay', 'Syrah', 'Pinot Noir')},
+    'cn-helanshan-dong-lu-pu-tao-jiu': {'age': keep_grape('Cabernet Sauvignon', 'Chardonnay')},
+    'es-bierzo': {'age': local('Reds from Mencía can age well; no number of years is given. Godello is usually at its best at 3 to 5 years old.', S('https://www.foodswinesfromspain.com/content/icex-foodswines/en/wine/articles/2020/november/getting-to-know-mencia-the-starring-red-grape-of-bierzo-do.html', 'Getting to know Mencía, the starring red grape of Bierzo DO (November 2020)', 'Foods and Wines from Spain (ICEX)'), GODELLO)},
+    'es-cava': {'decant': no_decant('Cava', 'cava')},
+    'es-jerez-xeres-sherry': {'decant': no_decant('Sherry', 'sherry')},
+    'es-penedes': {'age': local('Most whites: within the year after bottling. Whites aged in barrel: 2–5 years. Reds: 4–5 years, depending on the vintage and the grape.', S('https://dopenedes.cat/en/dopenedes/', 'DO Penedès: the wines', 'Consell Regulador DO Penedès'))},
+    'es-rias-baixas': {'age': local('Albariño’s good acidity lets it age much better than most white wines. No number of years is given.', S('https://doriasbaixas.com/en/the-wines-of-d-o-rias-baixas/', 'The wines of D.O. Rías Baixas', 'Consejo Regulador D.O. Rías Baixas'))},
+    'es-rueda': {'age': local('Most whites are made to drink soon. Verdejo with high acidity, or aged for longer or in oak, keeps better. No number of years is given.', S('https://riberaruedawine.com/article/cellared-wine-for-the-ages/', 'Cellared: wine for the ages', 'Ribera y Rueda (joint site of DO Ribera del Duero and DO Rueda)'))},
+    'es-valdeorras': {'age': wide('General guide for Spanish Godello: usually at its best at 3 to 5 years old. No figure is given for Valdeorras alone or for its reds.', GODELLO)},
+    'fr-anjou': {'age': None},
+    'fr-bordeaux': {'decant': local(BORDEAUX_DECANT.replace('General guide for Bordeaux wine: a young', 'A young'), CIVB)},
+    'fr-pomerol': {'decant': wide(BORDEAUX_DECANT, CIVB)},
+    'fr-cahors': {'age': local('Made to age, over the long term too. No number of years is given.', S('https://www.inao.gouv.fr/node/2108/printable/pdf', 'Cahors, product page (in French)', 'INAO'))},
+    'fr-madiran': {'age': local('Very well suited to ageing. No number of years is given.', S('https://www.inao.gouv.fr/node/37689/printable/pdf', 'Madiran, product page (in French)', 'INAO'))},
+    'fr-chinon': {'age': local('Red: 10 years. No figure is given for white or rosé.', S('https://www.vinsdeloire.fr/en/loire-wines/chinon', 'Chinon', 'InterLoire (Vins de Loire)'))},
+    'fr-cotes-de-provence': {'age': wide('General guide for Provence wine: rosés made for ageing are on average 3 to 5 years old. Reds grow fuller after a few years. No figure is given for reds, whites or young rosés.', S('https://www.vinsdeprovence.com/files/c283a3fa/12_2016_vins_de_provence_guide_pratique_fr.pdf', 'Practical guide to Provence wines, December 2016, pp. 22–23 and 32–33 (in French)', 'Conseil Interprofessionnel des Vins de Provence'))},
+    'fr-cotes-du-rhone': {'age': local('Syrah and Mourvèdre give reds a structure that suits ageing. No number of years is given.', S('https://www.vins-rhone.com/en/rhone-valley-vineyards/appellations/aoc-cotes-du-rhone', 'AOC Côtes du Rhône', 'Inter Rhône (Vins Rhône)')),
+        'decant': local('Pour young wines, reds above all, into a wide decanter, or open them a few hours ahead. Pour an old wine gently into a narrow one.', S('https://www.vins-rhone.com/en/rhone-valley-vineyards/appellations/aoc-cotes-du-rhone', 'AOC Côtes du Rhône', 'Inter Rhône (Vins Rhône)'))},
+    'fr-hermitage': {'decant': wide(RHONE_DECANT, RHONE)},
+    'fr-languedoc': {'age': local('Red AOC Languedoc: 2–5 years, and 4–8 years in great vintages. White and rosé: drink them young.', S('https://old.languedoc-wines.com/languedoc-degustation/conseils/conseils-en-matiere-de-conservation', 'Advice on keeping wine (in French)', 'CIVL (Conseil Interprofessionnel des Vins du Languedoc)'))},
+    'hr-hrvatska-istra': {'age': keep_grape('Merlot', 'Cabernet Sauvignon', more=' It gives no figure for Malvazija istarska or Teran.')},
+    'hu-eger': {'age': local('Bikavér Superior and Grand Superior gain from another 5–10 years in the cellar. No figure is given for other wines.', S('https://winesofhungary.hu/grape-varieties/black-grape-varieties-red-wine-styles/egri-bikaver', 'Egri Bikavér', 'Wines of Hungary'))},
+    'hu-villany': {'age': 'VILLANY', 'decant': decant_grape('Cabernet Franc', 'Merlot')},
+    'in-nashik': {'age': keep_grape('Sauvignon Blanc', 'Shiraz', 'Cabernet Sauvignon')},
+    'it-cerasuolo-di-vittoria': {'age': keep_grape('Nero d’Avola', 'Frappato', more=' It gives no figure for the blend.')},
+    'it-franciacorta': {'age': local('Basic bottles are best within a few years. Millesimato and Riserva can be at their best even after ten years.', S('https://franciacorta.wine/it/magazine/news/come-bere-franciacorta-servizio-calice-conservazione/', 'How to drink Franciacorta: serving, glass and keeping (in Italian)', 'Consorzio Franciacorta')), 'decant': no_decant('Franciacorta', 'franciacorta')},
+    'it-umbria': {'age': keep_grape('Sangiovese')},
+    'lb-bekaa-valley': {'decant': decant_grape('Syrah', 'Cabernet Sauvignon')},
+    'pt-alentejo': {'age': local('Can be drunk young or kept. The wines age well, above all those from Reguengos. No number of years is given.', S('https://issuu.com/vinhosdoalentejo/docs/descub_v_alentejo_2020_uk_lowres', 'Discover the wines of Alentejo (2020)', 'Vinhos do Alentejo (Comissão Vitivinícola Regional Alentejana)')), 'decant': decant_grape('Alicante Bouschet', 'Aragonez (Tempranillo)', 'Syrah')},
+    'pt-madeira': {'decant': no_decant('Madeira', 'madeira')},
+    'us-finger-lakes': {'age': local('It depends on the year. The 2019 whites should keep well, and the reds picked in September 2019 have the fruit and structure for it. No number of years is given.', S('https://newyorkwines.org/wp-content/uploads/2026/03/New-York-Wine-Reference-Guide-2026-v1.pdf', 'New York Wine Reference Guide 2026, p. 45', 'New York Wine & Grape Foundation'))},
+    'us-paso-robles': {'decant': local('Young reds: about 30 minutes, or two to three hours if they show little character. Reds of ten years or more: pour them off their deposit and serve soon. Whites generally need no decanting.', S('https://pasowine.com/tips-wine-tools/', 'Wine tools, by Joel Peterson (6 October 2015)', 'Paso Robles Wine Country Alliance'))},
+    'us-texas-hill-country': {'age': keep_grape('Tempranillo', 'Cabernet Sauvignon', 'Sangiovese'), 'decant': decant_grape('Sangiovese', 'Tempranillo', 'Cabernet Sauvignon')},
+    'us-walla-walla-valley': {'age': wide('General guide for Washington State wine: it depends on the year. The official notes gave the structured wines of 2007 about ten years. No figure is given for Walla Walla alone.', S('https://www.washingtonwine.org/resource/vintages-30-year-overview/', 'Vintages: 40-year overview', 'Washington State Wine Commission')), 'decant': decant_grape('Merlot', 'Cabernet Franc', 'Cabernet Sauvignon', 'Syrah')},
+    'za-swartland': {'decant': wide('General guide for South African wine: an aged wine can be decanted to leave its deposit behind. No time is given.', WOSA)},
+}
+_old = lambda i, k: json.loads((CUR / f'{i}.json').read_text('utf8'))[k]
+TIER1['fr-anjou']['age'] = local('Drink it young. Reds are best within three years.', *[s for s in _old('fr-anjou', 'age')['src'] if s['publisher'].startswith('INAO')], S('https://www.vinsdeloire.fr/en/loire-wines/anjou', 'Anjou', 'InterLoire (Vins de Loire)'))
+VILLANY = S('https://winesofhungary.hu/grape-varieties/black-grape-varieties-red-wine-styles/villanyi-franc', 'Villányi Franc', 'Wines of Hungary')
+TIER1['hu-villany']['age'] = local('Young Portugieser: within a couple of years. The best Villányi Franc can go on developing for 10–15 years.', *[s for s in _old('hu-villany', 'age')['src'] if s['url'] != VILLANY['url']], VILLANY)
+for _i, _r in TIER1.items(): ROWS.setdefault(_i, {}).update(_r)
+
+for _k, _d in {
+    'decant': {'hu-eger': 'Wines of Hungary', 'pt-alentejo': 'Vinhos do Alentejo, ViniPortugal', 'us-finger-lakes': 'New York Wine & Grape Foundation', 'us-walla-walla-valley': 'Washington State Wine Commission, Walla Walla Valley Wine Alliance',
+               'ca-nova-scotia': 'Wines of Nova Scotia', 'hr-hrvatska-istra': 'Istria tourist board, Vinistra', 'it-barolo': 'Consorzio, Strada del Barolo', 'it-chianti-classico': 'Consorzio Vino Chianti Classico',
+               'gb-sussex': 'WineGB', 'us-sonoma-valley': 'Sonoma County Vintners', 'es-cava': 'cava.wine (Consejo Regulador)', 'es-jerez-xeres-sherry': 'sherry.wine (Consejo Regulador)', 'it-franciacorta': 'franciacorta.wine (Consorzio)',
+               'pt-madeira': 'IVBAM, ViniPortugal', 'hu-villany': 'Wines of Hungary', 'us-texas-hill-country': 'Texas Wine and Grape Growers Association (web search)', 'lb-bekaa-valley': 'web search for Lebanon’s wine bodies', 'fr-cahors': 'INAO, IVSO', 'fr-madiran': 'INAO, IVSO'},
+    'age': {'it-barolo': 'Consorzio, Strada del Barolo', 'it-chianti-classico': 'Consorzio Vino Chianti Classico', 'hr-hrvatska-istra': 'Istria tourist board, Vinistra', 'it-cerasuolo-di-vittoria': 'official specification', 'it-umbria': 'Umbria tourism portal, Consorzio Montefalco',
+            'in-nashik': 'web search only; no official wine body gives advice', 'cn-helanshan-dong-lu-pu-tao-jiu': 'Ningxia government and press', 'cl-valle-del-limari': 'Wines of Chile', 'us-texas-hill-country': 'Texas Wine and Grape Growers Association (web search)', 'gb-sussex': 'WineGB'}}.items(): SEARCHED[_k].update(_d)
+
+UNRANKED = '{} wineries are listed under Producers to know; no official producer ranking exists.'
+WORDS = {2: 'Two', 3: 'Three', 4: 'Four', 5: 'Five'}
+
+
+def makers(lst, where): return {'list': lst, 'selection': f'A selection of wineries {where}, in no order of quality. Being named there does not mean that every wine a winery makes carries the protected name.', 'tiers': UNRANKED.format(WORDS[len(lst)])}
+
+
+MF = lambda slug, n: S(f'https://www.consorziomontefalco.it/{slug}/', f'{n}, member page (in Italian)', 'Consorzio Tutela Vini Montefalco')
+CR = lambda slug, n: S(f'https://www.winesofcrete.gr/en/wineries/{slug}/', f'{n}, member page', 'Wines of Crete')
+UM = lambda slug, n: S(f'https://www.umbriatourism.it/{slug}', f'{n}, producer page', 'Umbria Region tourism portal (umbriatourism.it)')
+GE = lambda slug, n: S(f'https://www.winesgeorgia.com/domaine/{slug}/', f'{n}, winery page', 'Wines of Georgia')
+PM = lambda slug, n: S(f'https://www.consorziotutelaprimitivo.com/soci/{slug}/', f'{n}, member page (in Italian)', 'Consorzio di Tutela del Primitivo di Manduria')
+GA = lambda slug, n: S(f'https://places.georgia.travel/en/establishments/{slug}', n, 'Georgian National Tourism Administration')
+ABR = S('https://www.vinidabruzzo.it/produttori/?lang=en', 'Producers', 'Consorzio Tutela Vini d’Abruzzo')
+PAT = S('https://blog.winesofargentina.com/destacadas/patagonian-wine-trail/', 'Patagonian wine trail (12 February 2025)', 'Wines of Argentina')
+SJ = S('https://sisanjuan.gob.ar/turismo-y-cultura/2019-04-11/13883-10-bodegas-sanjuaninas-fueron-distinguidas-por-su-excelente-oferta-enoturistica', 'San Juan wineries honoured for wine tourism, 11 April 2019 (in Spanish)', 'Government of San Juan')
+LR = S('https://turismo.larioja.gob.ar/bodegas-turisticas-2024', 'Wineries to visit, 2024 (in Spanish)', 'La Rioja Province, tourism')
+CB = S('https://www.doconcadebarbera.com/explore-our-wineries/?lang=en', 'Explore our wineries', 'Consell Regulador DO Conca de Barberà')
+SX = S('https://wsa.winegb.co.uk/approved-wine-list', 'Approved wine list', 'WineGB (Wines of Great Britain)')
+BL = S('https://bgld.lko.at/weinpr%C3%A4mierung-burgenland-2024-die-landessieger-des-gr%C3%B6%C3%9Ften-weinwettbewerbs-stehen-fest+2400+4044643', 'Burgenland wine awards 2024: the state winners (in German)', 'Burgenland Chamber of Agriculture')
+CG = S('https://api.pr.sebrae.com.br/storage/comunidade/anexos/3593/Rota%20dos%20Vinhos%20da%20Campanha%20Ga%C3%BAcha.pdf', 'Wine route of the Campanha Gaúcha, brochure (in Portuguese)', 'SEBRAE')
+CT = S('https://chile.travel/blog/valles-vitivinicolas-las-mejores-rutas-de-vino-en-chile-2/', 'Wine valleys: the best wine routes in Chile (in Spanish)', 'Chile Travel')
+CET = S('https://chileestuyo.cl/las-mejores-actividades-para-celebrar-el-dia-del-vino-2024-en-regiones/', 'Wine Day 2024 in the regions (in Spanish)', 'Chile es Tuyo (SERNATUR, Chile’s national tourism service)')
+
+PRODUCERS.update({
+    'it-montefalco': makers([(n, MF(s, n), w) for n, s, w in (('Antonelli San Marco', 'antonelli', 'http://www.antonellisanmarco.it'), ('Arnaldo Caprai', 'arnaldo-caprai', 'http://www.arnaldocaprai.it'), ('Paolo Bea', 'bea-paolo', 'http://www.paolobea.com'), ('Scacciadiavoli', 'scacciadiavoli', 'http://www.scacciadiavoli.it'), ('Tabarrini', 'tabarrini', 'http://tabarrini.com/it/'))], 'from the member list of the Montefalco wine consortium'),
+    'gr-kriti': makers([(n, CR(s, n), None) for n, s in (('Alexakis Winery', 'alexakis-winery'), ('Domaine Paterianakis', 'domaine-paterianakis'), ('Douloufakis Winery', 'douloufakis-winery'), ('Lyrarakis Wines', 'lyrarakis-wines-gea-sa'), ('Manousakis Winery', 'manousakiswinery'))], 'from the member list of Wines of Crete, the island’s winemakers’ network'),
+    'it-abruzzo': makers([(n, ABR, w) for n, w in (('Abbazia di Propezzano', 'http://www.abbaziadipropezzano.com'), ('Agriverde', 'http://www.cantineagriverde.com'), ('Amorotti', 'http://www.amorotti.it'), ('Ausonia', 'http://www.ausoniawines.com'), ('Francesco Cerulli Irelli', 'https://www.tenutapescarina.it'))], 'from the producer list of the Abruzzo wine consortium'),
+    'ar-patagonia': makers([(n, PAT, None) for n in ('Bodega Del Fin del Mundo', 'Bodega Miras', 'Bodega Otronia', 'Familia Schroeder', 'Humberto Canale')], 'that Wines of Argentina names on its Patagonian wine trail'),
+    'ar-san-juan': makers([(n, SJ, None) for n in ('Bodega Las Marianas', 'Bodega Merced del Estero', 'Bodegas Callia', 'Champañera Miguel Más', 'Viñas de Segisa')], 'that the provincial government honoured for wine tourism in 2019'),
+    'ar-la-rioja-argentina': makers([(n, LR, w) for n, w in (('Bodega de Aminga', None), ('Chañarmuyo', 'http://www.chanarmuyo.com'), ('Finca Lomas Blancas', 'http://www.fincalomasblancas.com'), ('La Riojana Cooperativa', None), ('Valle de la Puerta', 'http://www.valledelapuerta.com'))], 'that the province lists as open to visitors in 2024'),
+    'es-conca-de-barbera': makers([(n, CB, w) for n, w in (('Abadia de Poblet', None), ('Carles Andreu', 'http://cavandreu.com/'), ('Clos Montblanc', 'https://closmontblanc.com/'), ('Costador', 'http://www.costador.net/'), ('Mas Foraster', 'http://www.josepforaster.com/'))], 'from the winery list of the region’s regulating council'),
+    'gb-sussex': makers([(n, SX, None) for n in ('Ashling Park Estate', 'Leonardslee Family Vineyards', 'Mousehall Estate', 'Rathfinny Wine Estate', 'Weyborne')], 'with wines on the approved list of WineGB, the national wine body'),
+    'ge-atenuri': makers([('Chateau Ateni', GA('chateau-ateni', 'Chateau Ateni'), None), ('Nika Vacheishvili’s Wine Cellar', GA('nika-vacheishvilis-wine-cellar', 'Nika Vacheishvili’s Wine Cellar'), None)], 'in the Ateni valley that the national tourism office lists'),
+    'ge-kakheti-kakhuri': makers([(n, GE(s, n), w) for n, s, w in (('1929 Gurjaani', '1929-gurjaani', None), ('Aguna Georgian Wine Company', 'aguna-georgian-wine-company', 'http://agunawine.ge/'), ('Alaverdi Monastery Marani', 'alaverdi-monastery-marani', None), ('Schuchmann Wines', 'schuchmann-wines', None), ('Shalauri Cellars', 'shalauri-cellars', None))], 'in Kakheti from the Wines of Georgia directory'),
+    'at-burgenland': makers([(n, BL, None) for n in ('Vinum Pannonia Allacher', 'Weingut Angerhof Tschida', 'Weingut Ernst', 'Weingut Keringer', 'Weingut Mayer')], 'that were state winners at the 2024 wine awards of the Burgenland Chamber of Agriculture'),
+    'it-umbria': makers([(n, UM(s, n), w) for n, s, w in (('Cantina Altarocca', 'en/dettaglio-offerta/-/dettaglio/cantina-altarocca_7756_producer_it', 'https://www.altaroccawineresort.com'), ('Cantina Todini', 'en/dettaglio-offerta/-/dettaglio/cantina-todini_5992_producer_en', 'https://www.wearetodini.com'), ('Decugnano dei Barbi', 'en/dettaglio-offerta/-/dettaglio/decugnano-dei-barbi_9154_producer', 'https://www.decugnanodeibarbi.com/it'), ('Lungarotti', 'dettaglio-offerta/-/dettaglio/lungarotti_5952_producer', 'https://www.lungarotti.it'), ('Tenuta Le Velette', 'en/dettaglio-offerta/-/dettaglio/tenuta-le-velette_9320_producer_en', 'https://www.tenutalevelette.com/'))], 'from the tourism portal of the Umbria Region'),
+    'br-campanha-gaucha': makers([(n, CG, w) for n, w in (('Batalha', 'http://www.vinhosbatalha.com.br'), ('Campos de Cima', 'http://www.camposdecima.com.br'), ('Cerro Chapéu', 'http://www.cerrochapeu.com'), ('Guatambu', 'http://www.guatambuvinhos.com.br'), ('Peruzzo', 'http://www.vinicolaperuzzo.com.br'))], 'on the region’s wine route, published by SEBRAE, Brazil’s small-business support service'),
+    'cl-valle-del-elqui': makers([('Cavas del Valle', CT, None), ('Viña Falernia', CT, None), ('Viñedos de Alcohuaz', CET, None)], 'that Chile’s official tourism sites name in the Elqui valley'),
+    'cl-valle-del-biobio': makers([('Agustinos', CT, None), ('Veranda', CT, None)], 'that Chile’s official tourism site names in the Biobío valley'),
+    'it-puglia': makers([(n, PM(s, n), w) for n, s, w in (('Cantine Due Palme', 'cantine-due-palme', 'http://www.cantineduepalme.it'), ('Cantine San Marzano', 'cantine-san-marzano', 'http://www.sanmarzanowines.com'), ('Cantine Soloperto', 'cantine-soloperto', 'https://www.soloperto.it'), ('Leone de Castris', 'leone-de-castris', 'http://www.leonedecastris.com'), ('Produttori di Manduria', 'produttori-di-manduria', 'https://www.produttoridimanduria.it/'))], 'from the member list of the Primitivo di Manduria consortium, so all are in the south of Puglia'),
+})
+
+
 def save(p, d, web=False):
     p.write_text(json.dumps(d, ensure_ascii=False, separators=(',', ':')) if web else json.dumps(d, ensure_ascii=False, indent=1), encoding='utf8')
 
