@@ -19,14 +19,15 @@ def main():
         # the words may stand in the wine text, the land text or the grape rules, all from the same rule book
         t = [v.get('original') or '' for v in r['official_texts'].values()] + [json.dumps((r.get('grapes') or {}).get('proportion_rules') or '', ensure_ascii=False)]
         t = [re.sub(r'\s+', ' ', v) for v in t]
-        if not all(any(q in v for v in t) for q in x['src'].split(' | ')):
+        # 'source': our copy of the text is cut before the last colour, so the words come from the full rule book named there
+        if 'source' not in x and not all(any(q in v for v in t) for q in x['src'].split(' | ')):
             bad.append(rid)
             continue
         p = ROOT / f'data/somm/{rid}.json'
         if not p.exists():
             q = ROOT / f'data/regions/{rid}.json'
             d = json.loads(q.read_text())
-            o = d['official_texts']['wine']['sources'][0]
+            o = x.get('source') or d['official_texts']['wine']['sources'][0]
             d['styles'] = {**(d.get('styles') or {}), 'colours': x['colours'], 'eu_categories': x['styles'],
                            'colours_words': x['src'],
                            'colours_source': {k: o[k] for k in ('url', 'title', 'publisher', 'accessed', 'tier') if k in o}}
