@@ -32,6 +32,10 @@ EN = {
     'pt': {'vinho branco': 'White wine', 'vinho tinto': 'Red wine', 'vinho rosado': 'Rosé wine', 'vinho rosé': 'Rosé wine',
            'vinho rosado ou rosé': 'Rosé wine', 'vinho espumante': 'Sparkling wine', 'vinho frisante': 'Semi-sparkling wine'},
     'hu': {'vörösborok': 'Red wines'},
+    'at': {'weißwein': 'White wine', 'rotwein': 'Red wine'},
+    'si': {'belo vino': 'White wine', 'rdeče vino': 'Red wine', 'rose vino': 'Rosé wine', 'rose vina': 'Rosé wines',
+           'peneče vino (penina)': 'Sparkling wine'},
+    'bg': {'бели вина': 'White wines', 'червени вина': 'Red wines', 'розе': 'Rosé wine'},
 }
 for hu, en in {'fehér': 'White', 'vörös': 'Red', 'rozé': 'Rosé', 'rosé': 'Rosé'}.items():
     for a in (hu, f'{hu}bor', f'{hu} bor', f'bor - {hu}'):
