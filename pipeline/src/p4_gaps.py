@@ -95,7 +95,9 @@ GRAPES = {  # name on the page: (Wine Folly page, keeps for, decanting); figures
     'Garnacha': ('grenache', '10 or more years', '30'), 'Grenache': ('grenache', '10 or more years', '30'), 'Cannonau (Grenache)': ('grenache', '10 or more years', '30'), 'Monastrell': ('monastrell-mourvedre', '10 or more years', '60'),
     'Garnacha Tintorera (Alicante Bouschet)': ('alicante-bouschet', '5–10 years', '30'), 'Bobal': ('bobal', '5–10 years', '30'), 'Viognier': ('viognier', '3–5 years', '0'), 'Dolcetto': ('dolcetto', '3–5 years', '30'),
     'Aglianico': ('aglianico', '10 or more years', '60'), 'Negroamaro': ('negroamaro', '5–10 years', '30'), 'Verdicchio': ('verdicchio', '1–3 years', '0'), 'Turbiana (Verdicchio)': ('verdicchio', '1–3 years', '0'),
-    'Arneis': ('arneis', '0–3 years', '0'), 'Gamay': ('gamay', '3–5 years', '30'), 'Grechetto': ('grechetto', '3–5 years', '0'),
+    'Arneis': ('arneis', '0–3 years', '0'), 'Gamay': ('gamay', '3–5 years', '30'), 'Grechetto': ('grechetto', '3–5 years', '0'), 'Garganega': ('garganega', '5–10 years', '0'), 'Barbera': ('barbera', '5–10 years', '30'),
+    'Pinot Grigio (Pinot Gris)': ('pinot-gris', '3–5 years', '0'), 'Pinot Nero (Pinot Noir)': ('pinot-noir', '10 or more years', '30'), 'Friulano': ('friulano', '3–5 years', '0'),
+    'Ribolla Gialla': ('ribolla-gialla', '3–5 years', '0'), 'Schiava': ('schiava', '1–3 years', '0'), 'Gewürztraminer': ('gewurztraminer', '3–5 years', '0'),
     'Shiraz': ('syrah', '10 or more years', '60'), 'Syrah': ('syrah', '10 or more years', '60'), 'Tempranillo': ('tempranillo', '10 or more years', '60')}
 
 
@@ -375,6 +377,45 @@ PRODUCERS.update({
     'it-orvieto': makers([(n, UM(s, n), w) for n, s, w in (('Cantina Altarocca', 'en/dettaglio-offerta/-/dettaglio/cantina-altarocca_7756_producer_it', 'https://www.altaroccawineresort.com'), ('Cantina Custodi', 'dettaglio-offerta/-/dettaglio/cantina-custodi_9179_producer', 'https://www.cantinacustodi.it'), ('Castello di Montegiove', 'en/dettaglio-offerta/-/dettaglio/castello-di-montegiove_5974_producer', 'https://www.castellomontegiove.com'), ('Decugnano dei Barbi', 'en/dettaglio-offerta/-/dettaglio/decugnano-dei-barbi_9154_producer', 'https://www.decugnanodeibarbi.com/it'), ('Tenuta Le Velette', 'en/dettaglio-offerta/-/dettaglio/tenuta-le-velette_9320_producer', 'https://www.tenutalevelette.com'))], 'with an Orvieto Classico on the Umbria Region’s tourism portal'),
 })
 PRODUCERS['it-marino']['selection'] += ' Dino Limiti’s page there lists wines sold as IGT Lazio, not as Marino.'
+
+
+# ---- Tier 4 (ta-v10-160) ----
+LOIRE_AIR = wide('General guide for Loire wine: decant one to two hours before serving; powerful whites gain from it too. Pour old wines gently off their deposit.', LOIRE)
+ILW = lambda slug, n: S(f'https://www.vinsdeloire.fr/en/loire-wines/{slug}', n, 'Vins de Loire (InterLoire)')
+ERG = lambda slug, n: S(f'https://www.enotecaregionaledigattinara.it/denominazioni/{slug}-docg', f'{n} DOCG (in Italian)', 'Enoteca Regionale di Gattinara e dell’Alto Piemonte')
+BRD = S('https://consorziobardolino.it/en/the-wines-of-the-consortium/sottozone/', 'The sub-zones', 'Consorzio di Tutela Bardolino')
+TIER4 = {
+    'fr-bourgueil': {'age': local('Wines from gravel can be enjoyed young. Those from tuffeau, the soft local chalk, need a few years in the cellar, and the best years keep for many decades.', ILW('bourgueil/all-about-bourgueil', 'All about Bourgueil')), 'decant': LOIRE_AIR},
+    'fr-saumur-champigny': {'age': local('Most can be drunk young. Some bottles show their complexity after 5 to 20 years.', ILW('saumur-champigny', 'Saumur-Champigny'))},
+    'fr-savennieres': {'age': local('Best after several years in bottle. No number of years is given.', dict(ILW('savennieres', 'Savennières'), accessed='2026-12-22')), 'decant': LOIRE_AIR},
+    'fr-chateau-grillet': {'age': local('A wine to keep: it goes on developing for ten years or more.', VR('chateau-grillet', 'Château-Grillet'))},
+    'fr-condrieu': {'age': local('Admirable young, and it can also age exceptionally well. No number of years is given.', VR('condrieu', 'Condrieu'))},
+    'fr-cornas': {'age': local('At its best after long keeping. No number of years is given.', dict(S('https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/6021', 'Cahier des charges: Cornas, 2011 (in French)', 'INAO / French Ministry of Agriculture, via European Commission eAmbrosia'), accessed='2026-12-22'))},
+    'fr-fleurie': {'age': local('Wines from the lower slopes, which are rich in clay, are very suitable for ageing. No number of years is given.', S('https://www.beaujolais.com/wp-content/uploads/sites/2/2020/09/Carnet-Beaujolais-EN.pdf', 'Beaujolais: expressions of a vineyard, handbook (2020)', 'Inter Beaujolais (producers’ body)'))},
+    'fr-morgon': {'age': local('5 to 10 years.', dict(S('https://www.beaujolais.com/en/appellation/morgon/', 'Morgon', 'Inter Beaujolais (producers’ body)'), accessed='2026-12-22'))},
+    'it-gattinara': {'age': local('15 to 30 years.', ERG('gattinara', 'Gattinara')), 'decant': decant_grape('Nebbiolo')},
+    'it-ghemme': {'age': local('10 to 25 years.', ERG('ghemme', 'Ghemme')), 'decant': decant_grape('Nebbiolo')},
+    'it-bardolino': {'age': local('Wines from the three sub-zones are made to be drunk fairly young, and develop well for 3 to 5 years after the harvest. No time is given for simple Bardolino.', BRD),
+                     'decant': local('Not needed for the sub-zone wines. A short rest in the glass helps.', BRD)},
+    'it-custoza': {'age': local('Mostly to be drunk young. Wine from some selected vineyards keeps well. No number of years is given.', S('https://webgate.ec.europa.eu/eambrosia-api/api/v1/attachments/22779', 'Bianco di Custoza or Custoza: technical file (in Italian)', 'European Commission, DG AGRI (eAmbrosia)')), 'decant': decant_grape('Garganega')},
+    'it-dogliani': {'age': keep_grape('Dolcetto'), 'decant': decant_grape('Dolcetto')},
+    'it-alto-adige': {'decant': decant_grape('Schiava', 'Gewürztraminer')},
+    'it-collio-goriziano': {'age': keep_grape('Friulano', 'Ribolla Gialla', 'Pinot Grigio (Pinot Gris)'), 'decant': decant_grape('Friulano', 'Ribolla Gialla', 'Pinot Grigio (Pinot Gris)')},
+    'it-oltrepo-pavese': {'decant': decant_grape('Barbera', 'Pinot Nero (Pinot Noir)')},
+    'it-trentino': {'age': keep_grape('Pinot Grigio (Pinot Gris)', 'Chardonnay'), 'decant': decant_grape('Pinot Grigio (Pinot Gris)', 'Chardonnay')},
+}
+for _i, _r in TIER4.items(): ROWS.setdefault(_i, {}).update(_r)
+
+DGL = S('https://www.stradadelbarolo.it/en/vino/dogliani-docg/', 'Dogliani DOCG', 'Strada del Barolo e grandi vini di Langa')
+SDB = S('https://www.bardolino-stradadelvino.it/sommacampagna.php', 'Sommacampagna: wineries (in Italian)', 'Strada del Vino Bardolino DOC')
+PVC = S('https://www.pv.camcom.gov.it/files/Paviasviluppo/Emergente2013/Elenco%20espositori%202013.pdf', 'List of exhibitors, November 2013 (in Italian)', 'Pavia Chamber of Commerce')
+TNC = S('https://www.palazzoroccabruna.it/sites/default/files/uploads/documents/ListaVini45_11.pdf', 'Wine list of the provincial wine cellar (in Italian)', 'Enoteca Provinciale del Trentino, Trento Chamber of Commerce')
+PRODUCERS.update({
+    'it-custoza': makers([(n, SDB, None) for n in ('Aldo Adami', 'Cantina di Custoza', 'Gorgo', 'Monte del Frà', 'Tamburino Sardo')], 'in Sommacampagna, the home of Custoza, that the Bardolino wine route lists'),
+    'it-dogliani': makers([(n, DGL, None) for n in ('Abbona Anna Maria', 'Marziano Abbona', 'Poderi Luigi Einaudi')], 'in Dogliani and Farigliano that the Barolo wine route lists for Dogliani'),
+    'it-oltrepo-pavese': makers([(n, PVC, None) for n in ('Conte Vistarino', 'Giorgi', 'La Versa', 'Torrevilla', 'Travaglino')], 'that showed their wines at a Pavia Chamber of Commerce event in 2013'),
+    'it-trentino': makers([(n, TNC, None) for n in ('Bellaveder', 'Cantina d’Isera', 'Cantine Monfort', 'Cavit', 'Cembra Cantina di Montagna')], 'with a Trentino DOC wine on the list of the province’s public wine cellar'),
+})
 
 
 def save(p, d, web=False):
