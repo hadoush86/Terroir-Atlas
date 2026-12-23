@@ -8,6 +8,17 @@ longer works). Extra terrain tiles are served from the second site https://hadou
 sessions and are kept as they were written, so where they disagree, the newer section wins.
 
 
+## Tier 3-1: Loire, Rhône and Languedoc (23 Dec, ta-v10-103)
+
+- Nine regions, no grapes, done in two chunks with a gate run and commit each: Vouvray, Pouilly-Fumé (in place of Sancerre, already done), Crozes-Hermitage, Saint-Joseph; Gigondas, Vacqueyras, Picpoul de Pinet, Minervois, Corbières.
+- `pipeline/src/t3_france.py` holds history, land, rules, wines and search names. Run it after `t2_west.py` and before `build_curated.py`.
+- All nine map points were compared with the outlines and villages of the official parcels; none is misplaced.
+- Vouvray: the list of banned vine clones had run into the grape names. Minervois: Macabeu is now linked to its grape. Gigondas: white wine (approved 2022, first vintage 2023) is added, with Decanter as the source.
+- The rule books in the EU register date from 2011. It holds none for Crozes-Hermitage, Picpoul de Pinet and Minervois, so those pages rest on the INAO product pages. Newer EU texts (Crozes and Minervois 2021, Corbières 2020, Picpoul 2017) could not be opened.
+- Sources disagree, and the pages say so or keep to one named source: the serving temperature of Gigondas; how long dry Vouvray keeps; the date of the Vacqueyras decree (9 or 15 August 1990, both in the rule book). The share of white Vacqueyras is 3% in the rule book and 4% at INAO; the page gives only the red share.
+- Gap shown as such: decanting for Picpoul de Pinet. Some serving advice comes from single producers or a wine shop and is named as such.
+- Next: T3-2 (Roero, Valtellina, Lugana, Verdicchio dei Castelli di Jesi, Orvieto, Frascati, Taurasi, Salice Salentino, Cannonau di Sardegna).
+
 ## Two older faults (23 Dec, ta-v10-102)
 
 - Valdeorras stood in Alicante. The Candiago table (`PDO_EU_id.csv`) has Alicante's municipality list in the Valdeorras row; no other Spanish area shared its list this way. `pipeline/src/fix_valdeorras_location.py` now places it at the centre of the eight municipalities named in the October 2024 single document. `add_es_us_au.py` uses the same position in a rebuild.
