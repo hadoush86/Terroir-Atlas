@@ -103,6 +103,7 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['23 December 2026', '10.129', ['Clear English for all 31 German pages, Mosel, Rheinhessen and Württemberg among them, with the German original one tap away; 26 Landwein pages now show their official colours']],
   ['23 December 2026', '10.128', ['Guides for nine more grapes: Romorantin, Pineau d’Aunis, Pinot Meunier, Auxerrois, Elbling, Huxelrebe, Regner, Phoenix and Schönburger.']],
   ['23 December 2026', '10.127', ['The last 17 Spanish pages now have clear English in Expert. Znojmo, Piccadilly Valley and La Livinière now list their own page first in the search.']],
   ['23 December 2026', '10.126', ['Ninety Spanish pages now read in clear English, with the official original kept under each text. Colour and serving lines were added where the rule book gives the colours.']],

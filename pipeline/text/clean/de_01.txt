@@ -1,0 +1,224 @@
+def LW: The wine must hold at least 4.5% alcohol. If it is enriched, which means its natural alcohol is raised in the cellar, total alcohol may reach 11.5% in whites and rosés and 12% in reds.
+def DRY: Dry means at most 4 g/L of sugar, or 9 g/L when total acidity is no more than 2 g/L below the sugar. Medium dry goes up to 12 g/L, or 18 g/L when total acidity is no more than 10 g/L below the sugar.
+def TOL: The sugar may differ from the label by at most 1 g/L.
+def MAYDRY: The sugar may not go above the limit for medium dry.
+def BY: The wine must hold at least 8.5% alcohol. Natural alcohol must be at least 5.9%, which is 50° Oechsle in the must. If the wine is enriched, total alcohol may reach 11.5% in whites and 12% in reds. Without enrichment the limit is 15% for all wines.
+def SLATEG: Most of the rock is from the Devonian age. Sand settled near the coast of an ancient sea, and silt and clay further out. In the Carboniferous they were folded up into the Rhenish Slate Mountains. Today they are quartzite, quartzitic sandstone and slate. The Trier basin has sandstone too, laid down by rivers and wind.
+def BADW: The reds are clear, medium to dark red, at times with brown or blue tints. They smell mostly of fruit and spice, with noticeable tannin, and are usually full in taste. The rosés run from pale pink to light red, with a scent of flowers, fruit and spice.
+def NECK: The rivers Kocher and Jagst have cut deep into the shell limestone of the Hohenlohe plain. The soil on the steep slopes along the rivers is stony and full of fossils. The rest of Hohenlohe has reddish marl, rich in nutrients. The Neckar is the main artery of the area, with warm, steep slopes of shallow, stony shell limestone. Deep loess on the valley sides and higher plains, and soils on gypsum marl, are planted too.
+def NECKC: Kocher-Jagst-Tauber is the most northerly part. Its vineyards gain from facing south. The rough climate, felt mostly in autumn, suits early white grapes, which give light, firm, lively wines with fairly high acidity.
+## de-mosel
+w: Quality wine (Qualitätswein) must hold at least 7% alcohol. Beerenauslese and the like need only 5.5%. If the wine is enriched, which means its natural alcohol is raised in the cellar, total alcohol may reach 15%.
+w: The sugar may differ a little from what the label says: by at most 3 g/L or 1 g/L, depending on which European list of taste terms applies.
+l: Most vineyards lie along the Mosel and its side rivers Saar and Ruwer. From south-west to north-east come the Upper Mosel (Perl to Konz), the Trier valley (Konz to Schweich), the Middle Mosel (Schweich to Moselkern) and the Lower Mosel (Moselkern to Koblenz).
+l: In the first two, the river winds through the soft rocks of the Trier basin: coloured sandstone, shell limestone and Keuper marl. From the Middle Mosel on, it bends through a narrow V-shaped valley cut into Devonian rock. Vines grow from about 65 to 375 metres, at 180 metres on average. Half of the vineyards face south-east to south-west.
+l: {SLATEG} Only the Upper Mosel has Keuper and shell limestone.
+l: The year averages 9.7 °C, and the growing season 14.1 °C. About 760 mm of rain falls in a year, 60% of it in the growing season.
+## de-rheinhessen
+w: Quality wine (Qualitätswein) must hold at least 7% alcohol. Beerenauslese and the like need only 5.5%. If the wine is enriched, which means its natural alcohol is raised in the cellar, total alcohol may reach 15%.
+w: {DRY} Sweeter wines up to 45 g/L are called lieblich. The sugar may differ from the label by at most 3 g/L or 1 g/L, depending on which European list of taste terms applies.
+l: Rheinhessen covers much the same land as the hill country of the Mainz Basin. Plateaus of hard limestone are cut by broad valleys with gentle hills and lowlands. The highest plateaus reach 250 to 300 metres, and the lowlands lie at 100 to 150 metres.
+l: Vines keep to the slopes, at 175 metres on average, mostly facing south-east to south-west. The average slope is only about 7%. Steep vineyards are found mainly around Nierstein and in Bingen.
+l: Limestone forms the plateaus and softer marl the slopes and lowlands. Loess, slope debris or river deposits cover most of both. Beneath lies older Rotliegend rock, which comes to the surface only in the far south-west and near Nierstein. Quartzite and slate appear near Bingen. Loess and loess loam matter most for the soils.
+l: The year averages about 9.9 °C, and the growing season 14.6 °C. The coolest parts are in the south-west.
+## de-wurttemberg
+w: Quality wine (Qualitätswein) and the Kabinett, Spätlese and Auslese grades must hold at least 7% alcohol. Beerenauslese, Trockenbeerenauslese and ice wine need at least 5.5%, and sparkling Sekt b.A. at least 10%. If the wine is enriched, which means its natural alcohol is raised in the cellar, total alcohol may reach 15%.
+w: {DRY}
+l: The area runs from Weikersheim, near Bad Mergentheim, to Metzingen, east of Tübingen. It follows the Neckar valley past Heilbronn and Stuttgart. A small part lies on Lake Constance, between Friedrichshafen and Lindau.
+l: {NECK}
+l: {NECKC}
+l: Most vineyards lie between 150 and 430 metres, and those on the Upper Neckar and Lake Constance at 400 to 510 metres. The year averages 9.3 to 10.5 °C. Rain runs from 550 to 650 mm a year on the Tauber, Jagst and Kocher up to 1,000 to 1,050 mm on Lake Constance. The steep sites, which take much work, have a long tradition.
+## de-sachsen
+w: Quality wine (Qualitätswein) and the Kabinett, Spätlese and Auslese grades must hold at least 7% alcohol. Beerenauslese, Trockenbeerenauslese and ice wine need at least 5.5%. If the wine is enriched, which means its natural alcohol is raised in the cellar, total alcohol may reach 15%.
+w: {DRY} Sweeter wines up to 45 g/L are called lieblich, and those from 45 g/L up are sweet (süß).
+l: The vineyards lie in the Elbe valley of Saxony, between Pirna and Diesbar-Seußlitz, on both banks. Most are on south-facing slopes of the Elbe and its side rivers, some of them steep. Another part is around Jessen in Saxony-Anhalt, on land that tractors can work directly.
+l: The Elbe valley holds many kinds of rock. Granite and syenite of the Meissen massif rose when the Ore Mountains were folded, and still make up much of the rock you see. Sandstone, marly limestone (Pläner) and weathered soils from the Upper Cretaceous cover part of it, often thickly. Loess, clay and river sand from the ice age and after lie on top in places. Around Jessen the soils are sandy.
+l: The Dresden-Klotzsche weather station recorded an average of 9.4 °C, 663 mm of rain and about 1,663 hours of sun a year, for 1981 to 2010.
+l: Growers aiming for the higher grades can thin the bunches or strip leaves around them during the season. This gives better grapes with more concentrated contents.
+## de-saale-unstrut
+w: The rules set binding limits for alcohol, acidity, volatile acidity and sulphur dioxide in still wine, quality sparkling wine (Sekt b.A.) and quality semi-sparkling wine. The official text shown here names these limits but gives no figures for them. It says that the full product specification describes how the wines look, smell and taste.
+l: The vineyards face south, in river valleys and on the flat land and slopes beside them. Weathered shell limestone is the main soil. There is also coloured sandstone, loess loam and copper slate.
+l: The climate is continental, with about 9.6 °C, 500 mm of rain and 1,686 hours of sun in an average year. The official text says these conditions, together with the work of the growers, give the wines their character.
+## de-landwein-der-mosel
+w: {LW}
+w: {DRY} {TOL}
+l: The area follows the Mosel from Perl to Koblenz. The upper valley runs from Perl to Konz, the Trier valley from Konz to Schweich, the middle valley from Schweich to Moselkern and the lower valley from there to Koblenz.
+l: In the first two, the river winds through the soft rocks of the Trier basin. After that it bends through a narrow V-shaped valley cut into Devonian rock. Vines grow from about 65 to 375 metres, at 180 metres on average, and mostly face south-east to south-west.
+l: {SLATEG} River terraces and loess loam lie on it in places. Only the upper Mosel has Keuper and shell limestone.
+l: The year averages 9.7 °C, and the growing season 14.1 °C. About 760 mm of rain falls in a year, 60% of it in the growing season. The steep and very steep sites get the most sun.
+## de-landwein-der-ruwer
+w: {LW}
+w: {DRY} {TOL}
+l: The area follows the Ruwer valley from Ruwer in the north to Sommerau in the south. The Ruwer is a side river on the right bank of the Mosel. It rises near Osburg and joins the Mosel at Trier-Ruwer.
+l: The vineyards lie mainly on the slopes of the Ruwer and its side valleys, at 225 metres on average. The average slope is 27%, and about 70% of the vineyards face south-east to south-west.
+l: Almost all the rock is Devonian slate. Only near Trier do old river terraces cover it in places. Most vines root in brown earth that formed on the slate.
+l: The valley is sheltered, so it is warmer than the Hunsrück heights around it. The vineyards average 9.5 °C over the year and 13.9 °C in the growing season. About 760 to 830 mm of rain falls in a year. Steep slopes that face south get the most sun.
+## de-landwein-der-saar
+w: {LW}
+w: {DRY} {TOL}
+l: The area runs along the Saar from Konz to Serrig. Most vines grow in the Saar valley around Saarburg. Others stand on the steep slopes that lead up to the Hunsrück plateau in the east.
+l: Vines grow from about 135 to 380 metres, at 230 metres on average. The average slope is 23%, and about 75% of the vineyards face south-east to south-west.
+l: Old slate from the Devonian is by far the main rock. River deposits cover it only on the valley floor and the terraces. In the far west there is coloured sandstone, but less than 0.5% of the vineyards stand on soil from it.
+l: The Saar valley and its side valleys are sheltered, so they are warmer than the Hunsrück heights. The vineyards average about 9.5 °C over the year and about 14 °C in the growing season.
+## de-rheinburgen-landwein
+w: {LW} {DRY}
+w: Total acidity is at least 3.5 g/L. Volatile acidity is at most 18 milliequivalents per litre in whites and rosés, and 20 in reds.
+w: The whites are mineral, with well-knit acidity. Intense fresh fruit is typical: green and yellow apple, citrus, grapefruit, peach and apricot. The rosés are pressed lightly from red grapes and are light to pale red. They are fresher than the local reds, with less alcohol and less tannin.
+l: The area follows the Middle Rhine from Bingen to Bonn, with the Siebengebirge hills beside it, for more than about 110 km. The valley floor is narrow. The gorge opens into older, flatter levels only at 200 to 220 metres.
+l: Vines grow from about 55 to 350 metres, at 170 metres on average. In the upper part they mostly face south-east to south-west, and in the lower part south to south-west.
+l: Devonian rock dominates, mostly quartzitic sandstone and slate, and most vines root in soil from the slate. Around Königswinter there is volcanic rock: trachyte, basalt and latite.
+l: The year averages 9.7 °C, and the growing season 14.2 °C. About 665 mm of rain falls in a year, some 60% of it in the growing season.
+## de-landwein-rhein
+w: {LW}
+w: {DRY} Sweeter wines up to 45 g/L are called lieblich, and those from 45 g/L up are sweet (süß). Total acidity is at least 3.5 g/L.
+l: The area takes in the vineyards on the right bank of the Rhine from Frankfurt am Main to Bonn, those south of Darmstadt down to the border with Baden, and those around Groß-Umstadt and Roßdorf. In Rhineland-Palatinate it covers the Haardt edge and the plain in front of it, Rheinhessen, and the Nahe, Mosel, Ahr and Middle Rhine valleys. The Siebengebirge in North Rhine-Westphalia belongs to it too.
+l: Vines grow from about 50 to 410 metres, at about 175 metres on average. More than half of the vineyards face south-east to south-south-west.
+l: Such a wide area has many soils. Loess and river deposits are common, and so are limestone and marl. In places there is Rotliegend rock. The north is mostly Devonian: slate, sandstone and claystone, with some islands of loess.
+l: The vineyards average about 9.9 °C over the year. The coolest are in the far west of the Nahe valley. The warmest are on the lower Mosel, near the Neuwied basin, and in the Upper Rhine valley. About 620 mm of rain falls in a year.
+## de-pfalzer-landwein
+w: {LW}
+w: {DRY} {TOL}
+l: The area runs from the edge of the Pfälzerwald forest in the west, over the Haardt edge, to the plain in the centre and east. It is part of the Upper Rhine rift valley. Vineyards lie at about 170 metres on average. Vines dominate on the Haardt edge and on ridges and plates covered with loess.
+l: The Haardt edge marks the fault line of the rift. It is only a few kilometres wide and very mixed in rock. Many vines grow on loess and loess loam. River loam, sand and gravel come next, then limestone and marl. Only small areas stand on sandstone. Shell limestone, Keuper and Jura rock are rare, and volcanic rock is found only in single spots.
+l: The year averages about 10 °C, and the growing season 14.7 °C. It gets warmer from the Haardt edge in the west to the Rhine plain in the east. About 655 mm of rain falls in a year.
+## de-nahegauer-landwein
+w: {LW}
+w: {DRY} {TOL}
+w: The whites recall peach and apricot, with marked fruit acidity, and go on to yellow apple, often with a spicy, herbal note. The rosés are pressed lightly from red grapes and are light to pale red. They are fresher than the reds, with less alcohol and less tannin. The reds are light to dark red.
+l: The area lies roughly in the triangle between Bingen, Alsenz and Monzingen. In the far north-east it touches the Hunsrück. The north belongs to the lowland of the Upper Rhine, and the south to the hills between Saar and Nahe. Vineyards lie at about 210 metres on average, some of them steep or very steep.
+l: The oldest rocks are Devonian: sandstone, slate and quartzite, along with green schist and phyllite. Rotliegend rock is by far the most common, and some of it is volcanic. Vines also grow on river sand, coastal sand and marl.
+l: Soils shape the taste. Whites from light sandstone smell clearly of green apple, citrus and gooseberry, with hearty acidity. Upper Rotliegend soils bring apricot, honeydew melon and mango, and even dried fruit. Sand and gravel give lighter, finer wines with a soft scent of lemon, grapefruit and yellow apple.
+l: The year averages 9.3 °C, and the growing season 13.8 °C. About 580 mm of rain falls in a year, 60% of it in the growing season.
+## de-rheingauer-landwein
+w: The wine must hold at least 4.5% alcohol. If it is enriched, which means its natural alcohol is raised in the cellar, total alcohol may reach 11.5% in whites and 12% in reds. Total acidity is at least 3.5 g/L. Volatile acidity is at most 18 milliequivalents per litre in whites and rosés.
+w: {DRY} {TOL}
+l: The area lies on the right bank of the Rhine, mainly west of the bend at Wiesbaden. Here the river leaves its northward course and flows west for 30 kilometres, as far as the Binger Loch. Gentle hills run down from the Taunus ridge to the river, so most slopes face south.
+l: It also takes in the steep gorge from the Binger Loch to Lorch and Lorchhausen, the vineyards of the city of Wiesbaden, those on the north bank of the Main from Flörsheim and Hochheim to Frankfurt, and Felsberg.
+l: Sand and clay from an old sea lie under the upper and middle Rheingau, with a little limestone in the upper part. Most of the area stands on terraces of the Rhine and Main, under thick loess or loess loam. The foothills are phyllite and slate. In the lower Rheingau, from the gorge on, there is quartzite, quartzitic sandstone, phyllite and slate, mostly as stony debris.
+l: The climate is very mild, with warm, dry summers and mild winters. The wooded hills keep off rain and slow the cold night air that would flow down into the vineyards. The south-facing slopes get strong sun.
+## de-starkenburger-landwein
+w: The wine must hold at least 4.5% alcohol. If it is enriched, which means its natural alcohol is raised in the cellar, total alcohol may reach 11.5% in whites and 12% in reds. Total acidity is at least 3.5 g/L.
+w: {DRY} {TOL}
+l: Most of the area is a narrow strip on the west side of the Odenwald, facing the Rhine valley, from Seeheim-Jugenheim in the north to Heppenheim in the south. Many side valleys cut it up, so a large share of the vineyards is steep or terraced. Others lie around Groß-Umstadt and near Roßdorf. Most sites face south to west.
+l: When the Upper Rhine valley sank, its shoulders rose by several thousand metres. So old deep rock lies under the Bergstraße: gabbro at Seeheim, diorite and granodiorite around Heppenheim, granite at Bensheim, Zwingenberg and Auerbach. Around the Starkenburg castle hill at Heppenheim a block of coloured sandstone is left.
+l: Thick layers cover most slopes, with blown sand at the foot and loess higher up. They give fertile soils with much lime and few stones. At Roßdorf the vines stand below a basalt cone, on loess loam. Umstadt has granite and gneiss under a cover of volcanic rhyolite.
+## de-ahrtaler-landwein
+w: {LW} {DRY} {TOL}
+w: The reds are light to dark ruby. Their fruit recalls blueberry, dried fruit, strawberry and cherry. The rosés are pressed lightly from red grapes and are light to pale red. They are fresher than the reds, with less alcohol and less tannin. The whites are light green to yellow and recall peach and citrus, with clearly noticeable acidity.
+l: The area is in the Rhenish Slate Mountains, in the northern part of the eastern Eifel. Vines grow along about 18 km of the Ahr, between Altenahr and Bad Neuenahr. The valley floor lies at about 150 metres in the west and 100 metres in the east.
+l: In the west the valley is only 50 to 150 metres wide, with steep to very steep sides 150 to 200 metres high. Between Rech and Dernau it is 200 to 250 metres wide. In the east most vineyards are on gentle slopes and river terraces. The Lohrsdorfer Kopf and the Landskrone are exceptions, and mostly steep.
+l: The rock is mostly sandstone (greywacke), with some slate. In the west it is hard and grey. In the east it is deeply weathered, soft and often coloured. Gravel and loam of the river are common throughout, and thick loess often covers the terraces.
+l: An average year brings 9.8 °C, 650 mm of rain and about 1,450 hours of sun.
+## de-badischer-landwein
+w: The wine must hold at least 4.5% alcohol. If its natural alcohol is raised in the cellar, total alcohol may reach 12% in whites and rosés and 12.5% in reds. Total acidity is at least 3.5 g/L. Volatile acidity is at most 18 milliequivalents per litre in whites and rosés. {DRY} {TOL}
+w: {BADW} Blanc de noirs has the colour of a white wine. The whites are more or less pale yellow, at times with green or golden tints, and smell of flowers, fruit and spice. Whites and rosés run from light to substantial, usually with mild acidity.
+l: Baden lies between Lake Constance, the High Rhine, the Upper Rhine valley, the Bergstraße and Tauberfranken. Vines grow from about 115 to 520 metres. In river valleys and in the Black Forest foothills, slopes of up to about 60% are mostly worked by tractors that drive straight up and down. On the Upper Rhine, the Tuniberg and the Kaiserstuhl most vineyards are on terraces.
+l: Most soils come from granite, gneiss, shell limestone or volcanic rock, largely covered by loess of varying depth.
+l: Freiburg averages 10.8 °C, 955 mm of rain and 1,740 hours of sun a year. Dry, hot spells take turns with warm, damp ones in this most southerly German area. This is why the Pinot family is grown so much.
++num l: 955
+## de-bayerischer-bodensee-landwein
+w: {BY}
+w: {MAYDRY} Total acidity is at least 3.5 g/L. Volatile acidity is at most 18 milliequivalents per litre in whites and rosés, and 20 in reds. Sulphur dioxide is at most 150 mg/L in reds and 200 mg/L in whites and rosés. From 5 g/L of sugar up, the limits are 200 and 250 mg/L. In years with bad weather they may rise by up to 50 mg/L.
+l: The vineyards are scattered between meadows and orchards on the north-eastern shore of Lake Constance, on old lake terraces and the rolling hills of the western Allgäu. To the west and north the land runs on into the Württemberg and Baden parts of the lake. To the south lie the lake, the Rhine valley and the Alps.
+l: Glaciers from the Alps shaped the land in the last four great ice ages, between 2.6 million and about 10,000 years ago. They left gravel that became stony, slightly clayey loam and sandy, loamy gravel. These soils drain fast, which helps where rain is heavy.
+l: Moraine ridges run along the shore. Behind them lie many drumlins, long rounded hills left by the ice. Together they give the slopes and the south-facing sites that good wine needs here.
+l: The lake stores warmth, and water and land heat up at different speeds. So air moves between them day and night, from the lake by day and from the land at night. The warm Föhn wind that comes down the Rhine valley matters too.
+## de-brandenburger-landwein
+w: {LW} {DRY}
+w: Total acidity is at least 3.5 g/L. Volatile acidity is at most 18 milliequivalents per litre in whites and rosés, and 20 in reds.
+l: The last ice age shaped Brandenburg. Ridges take turns with broad old river valleys, channels cut by the ice, flat plates and many lakes. The plates and single hills lie at 50 to 150 metres, and the old valleys at 20 to 60 metres.
+l: Vineyards were once scattered over warm slopes, tied to the many estates of nobles and the church. Today most vines grow on flat to medium slopes that face south. Outside the lowlands the soils are mostly sandy, in part gravelly.
+l: The climate is noticeably continental, above all in Lusatia. The Potsdam weather station recorded averages of 9.2 to 10.2 °C, 1,600 to 1,800 hours of sun and 520 to 620 mm of rain a year for 2001 to 2010. Lower Lusatia is among the sunniest places in Germany.
+l: White and red grapes are grown and made into white, rosé and red wines. The light soils, low in minerals, give the wines an interesting fruitiness.
+## de-landwein-main
+w: {BY} Rosé, blanc de noirs and Rotling follow the limits for whites. {MAYDRY}
+w: Total acidity is at least 3.5 g/L. Volatile acidity is at most 18 milliequivalents per litre in whites, rosés, blanc de noirs and Rotling, and 20 in reds. Sulphur dioxide is at most 150 mg/L in reds and 200 mg/L in the others. From 5 g/L of sugar up, the limits are 200 and 250 mg/L.
+l: The area lies in the north of Bavaria, framed by the Spessart, Odenwald, Rhön, Haßberge and Steigerwald hills. The Main and its side rivers drain all of it.
+l: Three rocks of the Triassic step down from west to east: coloured sandstone, shell limestone and Keuper. Vines grow on all three, side by side. The flat plates between them, covered with loess, are mostly farmed. The far west, the Vorspessart, has gneiss and mica schist, and the Main valley has some sandy soils.
+l: The bends of the Main cut the steep slopes that mark the area. They usually face south to west and are often hollow, like a mirror. Old gullies break them up, so there are many small sites with their own climates. In the Steigerwald, steps of Keuper clay face south and west too.
+l: The climate changes from oceanic in the west to more continental in the east. Summers are dry and hot. With less than 550 mm of rain a year this is the driest region of Bavaria. In winter, cold air from the east brings winter frost and late frost.
+## de-landwein-neckar
+w: {LW} Total acidity is at least 3.5 g/L.
+w: {DRY} Sweeter wines up to 45 g/L are called lieblich, and those from 45 g/L up are sweet (süß). {TOL}
+w: White wine is made only from white grapes. It is greenish to golden yellow, with noticeable fruit and acidity.
+l: The area runs from Weikersheim, near Bad Mergentheim, to Metzingen, east of Tübingen. It follows the Neckar valley past Heilbronn and Stuttgart. A small part lies on Lake Constance, around Kressbronn.
+l: {NECK}
+l: {NECKC}
+l: Most vineyards lie between 150 and 430 metres, and those on the Upper Neckar and Lake Constance at 400 to 510 metres. The year averages 9.3 to 10.5 °C. Rain runs from 550 to 650 mm a year on the Tauber, Jagst and Kocher up to 1,000 to 1,050 mm on Lake Constance.
+## de-landwein-oberrhein
+w: The wine must hold at least 4.5% alcohol. If its natural alcohol is raised in the cellar, total alcohol may reach 12% in whites and rosés and 12.5% in reds. {DRY} Sweeter wines up to 45 g/L are called lieblich, and those from 45 g/L up are sweet (süß). {TOL}
+w: {BADW} Blanc de noirs has the colour of a white wine. The whites are more or less pale yellow, at times with green or golden tints. Whites and rosés run from light to substantial, usually with mild acidity.
+l: The area lies between Lake Constance, the High Rhine, the Upper Rhine valley, the Bergstraße and Tauberfranken. Vines grow from about 115 to 520 metres. In river valleys and in the Black Forest foothills, slopes of up to about 60% are mostly worked by tractors that drive straight up and down. On the Upper Rhine, the Tuniberg and the Kaiserstuhl most vineyards are on terraces.
+l: Most soils come from granite, gneiss, shell limestone or volcanic rock, largely covered by loess of varying depth. Freiburg averages 10.8 °C, 955 mm of rain and 1,740 hours of sun a year. Dry, hot spells take turns with warm, damp ones, and this is why the Pinot family is grown so much.
++num l: 955
+## de-landwein-rhein-neckar
+w: The wine must hold at least 4.5% alcohol. If its natural alcohol is raised in the cellar, total alcohol may reach 11.5% in whites and rosés and 12% in reds in the cooler growing zone A. In zone B the limits are 12% and 12.5%. Without this, the limit is 15%.
+w: {DRY} Sweeter wines up to 45 g/L are called lieblich. {TOL}
+w: {BADW} The whites are more or less pale yellow, at times with green or golden tints. Rotling runs from pale pink to clear red. Federweißer is grape must still fermenting. It is cloudy and fruity, with a clear taste of fermentation.
+l: The area covers the traditional wine land of Baden-Württemberg. It reaches from Lake Constance, the High Rhine and the Upper Rhine valley over the Bergstraße, Neckar, Enz and Kocher to Tauberfranken. Vines grow from about 115 to 520 metres.
+l: Most soils come from granite, gneiss, shell limestone or volcanic rock, partly covered by loess. The year averages 9.3 to 10.8 °C, with 550 to 1,050 mm of rain and up to 1,740 hours of sun. Dry, hot spells take turns with warm, damp ones.
+## de-mecklenburger-landwein
+w: The wine must hold at least 6% alcohol. Without enrichment, total alcohol may reach 15%.
+w: {DRY}
+l: The last ice age shaped the land of Mecklenburg-Vorpommern and left its moraines. The vineyards lie at the edge of the Brohm Hills and in the Linde valley, in rolling country with sandy loam. Most stand on flat to medium slopes that face the sun.
+l: Wine here was once tied to single estates of the church or of nobles. Sites are often known only by word of mouth or from old field names. When growing was taken up again, growers went back to these old sites first.
+l: The soils are sand, loamy sand and sandy loam, with varying amounts of stone. Many small lakes and branching rivers break up the hills and create mild pockets for vines.
+l: Summers are warm to hot and dry, with much sun into autumn. The growing season is a little shorter, so growers choose early grapes that stand frost. The soils warm up well. The wines have fairly high acidity and medium to higher alcohol.
+l: Whites, rosés and reds are made, mostly dry but also medium dry. Whites and rosés are clear with fine fruit, and the reds have light tannin.
+## de-mitteldeutscher-landwein
+w: {LW}
+w: {DRY}
+l: The area spans two states, Saxony-Anhalt and Thuringia. On the Unstrut the vineyards run from Memleben past Laucha and Freyburg to the mouth of the river at Großjena. On the Saale they run from Bad Kösen and Naumburg to Weißenfels in the north, and to Jena in the south. Others lie towards Weimar, around Höhnstedt near Halle, and on the Weiße Elster from Zeitz to Wetterzeube.
+l: Most vineyards are sheltered in the river valleys and on the land beside them, at 100 to 250 metres, and face south. Of the vineyards, 77% have a slope of 10 to 30%, and 18% are steeper than that.
+l: Weathered shell limestone is the main soil. It is dry to fairly moist, very rich in lime and in places very stony. There is also coloured sandstone, loess loam and copper slate.
+l: The climate has a continental touch. An average year brings about 9.6 °C, some 500 mm of rain, as the Harz mountains keep rain off, and about 1,686 hours of sun. The river valleys are small islands of warmth.
+l: The wines are uncomplicated, dry or medium dry. Whites and rosés are elegant with fine fruit, and the reds have light tannin.
+## de-regensburger-landwein
+w: {BY}
+w: {MAYDRY} Total acidity is at least 3.5 g/L. Volatile acidity is at most 18 milliequivalents per litre in whites and rosés, and 20 in reds.
+l: The vineyards lie in and around the city of Regensburg, almost all on slopes above the Danube, with gradients of up to 60%.
+l: The area falls into two parts, which meet at the Tegernheim gorge. A third of the vineyards is west of it, on Jura limestone. The soils there are rather heavy, rich in lime and hold water well. Two thirds are east of it, at Tegernheim, Bach, Kruckenberg and Wörth. There, coarse soils from granite and gneiss are poor in lime and nutrients and hold little water.
+l: The land warms up fast in spring. Regensburg lies at 339 metres and averages 8 °C. Many days of Föhn wind bring a fairly high 1,646 hours of sun a year. Influence from Bohemia and the Pannonian plain brings runs of fine days, but also cool nights and hard winter frost.
+l: Over the last 25 years, warmer weather has moved flowering and harvest clearly forward and raised the sugar in the grapes. Late grapes now ripen here too.
+l: Most wines are fermented dry. The Jura tends to give fuller wines with moderate acidity. Granite and gneiss give fine, mineral wines with good acidity. The whites are clearly fruity.
+## de-rheinischer-landwein
+w: {LW}
+w: {DRY} {TOL}
+l: The area lies at the northern end of the Upper Rhine valley, in the bend of the Rhine between Mainz, Bingen, Alzey and Worms. Plateaus of hard limestone are cut by broad valleys with gentle hills and lowlands. The highest plateaus reach 250 to 300 metres, and the lowlands lie at 100 to 150 metres. Vines keep to the slopes, at 175 metres on average, mostly facing south-east to south-west.
+l: Limestone forms the plateaus and softer marl the slopes and lowlands. Loess, slope debris or river deposits cover most of both. Beneath lies older Rotliegend rock, which comes to the surface only in the far south-west and near Nierstein. Quartzite and slate appear near Bingen. Loess and loess loam matter most for the soils.
+l: The year averages about 9.9 °C, and the growing season 14.6 °C. The south-west is coolest, and it gets warmer towards the Upper Rhine valley. About 550 mm of rain falls in a year, 65% of it (355 mm) in the growing season.
+## de-saarlandischer-landwein
+w: The wine must hold at least 5.5% alcohol. If it is enriched, which means its natural alcohol is raised in the cellar, total alcohol may reach 11.5% in whites and rosés and 12% in reds. The highest total alcohol is 15%.
+w: {DRY} {TOL}
+l: The area runs along the eastern edge of the Paris Basin in Saarland, where the valleys of the Saar, Nied and Blies offer south-facing slopes. Most soils are shell limestone and Keuper. Vines grow at 300 to 400 metres, with 800 to 1,000 mm of rain a year and many sunny days. The wines are lively.
+l: In the Bliesgau, and near Merzig in the Saargau, coloured sandstone reaches into the limestone and gives fine, delicate wines. Woods cover about a third of the land and even out warmth and moisture.
+l: The wines show the fruit and ripeness of their grapes, from plant-like to fruity, spicy or floral scents, with acidity and a mineral side. Sites near the rivers ripen slowly, which gives balanced fruit.
+## de-sachsischer-landwein
+w: {LW}
+w: {DRY}
+l: About 95% of the vineyards lie in the Elbe valley of Saxony, between Pirna and Diesbar-Seußlitz, on both banks. Most are on south-facing slopes of the Elbe and its side rivers, some of them steep. The others, in Saxony, Saxony-Anhalt and Brandenburg, are on land with a proven history of vines.
+l: The Elbe valley holds many kinds of rock. Granite and syenite of the Meissen massif rose when the Ore Mountains were folded, and still make up much of the rock you see. Sandstone, marly limestone (Pläner) and weathered soils from the Upper Cretaceous cover part of it, often thickly. Loess, clay and river sand from the ice age and after lie on top in places. So the soils differ greatly from site to site.
+l: The Dresden-Klotzsche weather station recorded an average of 9.4 °C, 663 mm of rain and about 1,663 hours of sun a year, for 1981 to 2010.
+l: Most wines are white, but rosé, red and Rotling are made by tradition too. They are delicate, not too strong and mineral, with fruity, balanced acidity. The whites are light green to yellow. The rosés are light to salmon red, and fresher and lighter than the reds, with less tannin.
+## de-schleswig-holsteinischer-landwein
+w: The wine must hold at least 8.5% alcohol. Natural alcohol must be at least 6%, or 50° Oechsle in the must. If the wine is enriched, total alcohol may reach 11.5% in whites and 12% in reds. Without enrichment the limit is 15% for all wines.
+w: The sugar may not go above the limit for medium dry. That is 12 g/L, or up to 18 g/L when total acidity is no more than 10 g/L below the sugar. Total acidity is at least 3.5 g/L.
+l: The area lies between two seas, the North Sea in the west and the Baltic in the east. Vines grow on two islands off the North Sea coast, Sylt and Föhr, on flat land from sea level up to 10 metres.
+l: They also grow in the hills of the east, in the Westensee nature park south of the Kiel Canal and in Holstein Switzerland. These vineyards lie at 30 to 80 metres, mostly on gentle slopes, with gradients of up to 22%.
+l: The soils go back to the last ice age. Most are sandy, with varying amounts of loam, and make the wines light in body. On the islands, tides and rivers laid down the ground after the ice age, as the sea rose. Vines there grow on sand, loamy sand and sandy loam.
+l: The sea makes the grapes ripen slowly, which helps to give the wines balanced fruit.
+## de-schwabischer-landwein
+w: {LW} Total acidity is at least 3.5 g/L.
+w: {DRY} {TOL}
+w: White wine is made only from white grapes. It is greenish to golden yellow, with noticeable fruit and acidity. Red wine is made only from red grapes. Its colour runs from light, brick, ruby and garnet red to purple, violet and almost black.
+l: The area runs from Weikersheim, near Bad Mergentheim, to Metzingen, east of Tübingen. It follows the Neckar valley past Heilbronn and Stuttgart.
+l: {NECK}
+l: {NECKC}
+l: Most vineyards lie between 150 and 430 metres, and those on the Upper Neckar and Lake Constance at 400 to 510 metres. The year averages 9.3 to 10.5 °C. Rain runs from 550 to 650 mm a year on the Tauber, Jagst and Kocher up to 1,000 to 1,050 mm on Lake Constance.
+## de-taubertaler-landwein
+w: The wine must hold at least 4.5% alcohol. If its natural alcohol is raised in the cellar, total alcohol may reach 11.5% in whites and rosés and 12% in reds in the cooler growing zone A. In zone B the limits are 12% and 12.5%. Without this, the limit is 15%.
+w: {DRY} {TOL} Total acidity is at least 3.5 g/L.
+w: The reds are clear, medium to dark red, at times with brown or blue tints. They recall fruit and spice and are usually full in taste. The rosés smell of flowers, fruit and spice. The whites are more or less pale yellow, at times with green or golden tints. They run from light to substantial, with acidity from mild to marked. Rotling is clear, pale pink to light red.
+l: The area takes in places in the Main-Tauber district of Baden-Württemberg and some in Bavaria. Most vineyards lie at 220 to 300 metres.
+l: Reddish coloured sandstone shows more and more down the Tauber below Tauberbischofsheim and in the north-west. Around Lauda, Beckstein and Bad Mergentheim, and further up the river, soils come mostly from lower and middle shell limestone. They are usually shallow and stony. Heaps and walls of stones picked from the vineyards are signs of an old wine tradition.
+l: The climate is like that of Franconia, with a slight continental touch. For 1971 to 2000 the averages were 600 mm of rain, 1,500 to 1,550 hours of sun and 9 to 9.5 °C a year. Summers are hot, winters can be quite cold, and late frost is not rare.
