@@ -103,6 +103,7 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['23 December 2026', '10.122', ['Clean English for 90 more Italian areas, among them Emilia, Marche, Campania, Alghero, Cagliari, Brindisi, Locorotondo and Torgiano: the official wine and place texts are rewritten in plain words, with the original one tap below.']],
   ['23 December 2026', '10.121', ['Clean English for 90 more Italian areas, among them Alta Langa, Dolcetto d’Asti, Freisa, Grignolino, the Oltrepò Pavese wines, Gutturnio and Modena: the official wine and place texts are rewritten in plain words, with the original one tap below.']],
   ['23 December 2026', '10.120', ['Clean English for 90 more Italian areas, among them Romagna, Verona, Elba and the Euganean Hills: the official wine and place texts are rewritten in plain words, with the original one tap below. Romagna and Verona now name their wine colours.']],
   ['23 December 2026', '10.119', ['Clean English for the first 90 Italian areas: the official wine and place texts are rewritten in plain words, with the original one tap below. Prosecco, Veneto and Trevenezie now name their wine colours.']],
