@@ -53,13 +53,13 @@
   ]
  },
  "age": {
-  "text": "By its rules: reds are sold only after at least 12 months of ageing, counted from 1 March of the harvest year; sparkling wines spend at least 9 months on their yeast. Wood ageing, where used, is in barrels only.",
+  "text": "Sparkling wine is best within 3 years. Reds named after a single grape age well in the bottle; no number of years is given.",
   "src": [
    {
-    "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/cadernos-de-especificacoes-tecnicas/ValedosVinhedosDO.pdf",
-    "title": "Caderno de Especificações Técnicas, D.O. Vale dos Vinhedos, Art. 5",
-    "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
-    "accessed": "2026-12-18",
+    "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1142177/1/IGs-RS-Cap5.pdf",
+    "title": "The geographical indications of Rio Grande do Sul, chapter 5, pp. 83–84 (in Portuguese)",
+    "publisher": "Embrapa (Brazilian Agricultural Research Corporation)",
+    "accessed": "2026-12-23",
     "tier": "official"
    }
   ]
@@ -139,20 +139,40 @@
   "note": "Five wineries are listed under Producers to know; no official producer ranking exists."
  },
  "decant": {
-  "text": "Casa Valduga Terroir Merlot: 15 to 30 minutes in a decanter, says the producer.",
+  "text": "General guide by grape, not a rule of the region. Merlot about 30 minutes in a decanter. Chardonnay: no decanting needed.",
   "src": [
    {
-    "url": "https://www.casavalduga.com.br/wp-content/uploads/2026/05/TERROIR-%E2%80%94-TERROIR-%C2%B7-MERLOT-Casa-Valduga-1.pdf",
-    "title": "Terroir Merlot, data sheet (in Portuguese)",
-    "publisher": "Casa Valduga (producer, Vale dos Vinhedos)",
-    "accessed": "2026-12-22",
+    "url": "https://winefolly.com/grapes/merlot/",
+    "title": "Merlot: how to serve",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-23",
+    "tier": "reliable"
+   },
+   {
+    "url": "https://winefolly.com/grapes/chardonnay/",
+    "title": "Chardonnay: how to serve",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-23",
     "tier": "reliable"
    }
-  ]
+  ],
+  "general": true
  },
  "foods": [
   "meat",
   "pasta",
   "cheese"
- ]
+ ],
+ "oak": {
+  "text": "Barrels only, where wood is used. Before sale, reds age for at least 12 months, counted from 1 March of the harvest year, and sparkling wines spend at least 9 months on their yeast.",
+  "src": [
+   {
+    "url": "https://www.gov.br/inpi/pt-br/servicos/indicacoes-geograficas/arquivos/cadernos-de-especificacoes-tecnicas/ValedosVinhedosDO.pdf",
+    "title": "Caderno de Especificações Técnicas, D.O. Vale dos Vinhedos, Art. 5",
+    "publisher": "INPI, Instituto Nacional da Propriedade Industrial (Brazil)",
+    "accessed": "2026-12-18",
+    "tier": "official"
+   }
+  ]
+ }
 }
