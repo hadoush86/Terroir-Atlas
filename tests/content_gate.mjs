@@ -1218,7 +1218,7 @@ for (const gid of [...b12Grapes, ...b13Grapes, ...b14Grapes, ...b15Grapes, ...b1
     }
     const exp = stripClass(await Panel.regionSheet(id, null), 'beginner-only');
     if (/Machine translation \(offline\)|Proportion rules, in the cahier/.test(exp)) hits.push(`clean:${id}: Expert still shows machine English or raw French shares`);
-    if (r.official_texts?.wine && !/Summed up in English from the official/.test(exp)) hits.push(`clean:${id}: Expert does not show the new text with its note`);
+    if (r.official_texts?.wine && !new RegExp((r.official_texts.wine.summary ? 'Summed up in English' : 'Translated') + ' from the official').test(exp)) hits.push(`clean:${id}: Expert does not show the new text with its note`);
   }
 }
 
