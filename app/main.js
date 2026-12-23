@@ -4,7 +4,7 @@ import { OrbitControls } from '../vendor/three/OrbitControls.js';
 import * as M from './map.js';
 import { TileLRU } from './terrain.js';
 import * as Search from './search.js';
-import { countrySheet, regionSheet, grapeSheet, grapeMapBox, corePointsBox, legendHTML, aboutHTML, APP_VERSION, regionLinks } from './panel.js';
+import { countrySheet, regionSheet, grapeSheet, grapeMapBox, corePointsBox, legendHTML, aboutHTML, APP_VERSION, regionLinks, syncTerrainNotes } from './panel.js';
 import * as Somm from './somm.js';
 import { plainId, storedId, getJSON, esc, makeUTM, reducedMotion, tileBase, rname, localAlt, lvlName, norm, fmt } from './util.js';
 import { themePref, setTheme, onTheme, sceneBg } from './theme.js';
@@ -428,7 +428,7 @@ async function showGlobe() {
   const n3d = (await getJSON('data/web/regions.json')).filter(r => r.tile).length;
   setSheet(`<h1>Terroir Atlas</h1><p class="sub">Wine regions on real terrain: satellite imagery over Copernicus elevation.</p>
     <p class="beginner-only">Tap a country or a wine area on the map, or search for a region, village or grape (synonyms work, e.g. Cannonau or Kékfrankos).
-    ${mapOK ? `Come closer and the names of the wine areas appear; tilt with two fingers to see the slopes. Expert mode adds borders and 3D study (growing season, plus soil, slope and aspect on ${n3d} terrain regions).` : `${n3d} regions also have 3D terrain under Expert on devices that can show it.`}</p>
+    ${mapOK ? `Come closer and the names of the wine areas appear; tilt with two fingers to see the slopes. Expert mode adds borders and more detail, with soil, slope and aspect for ${n3d} regions.` : `${n3d} regions also have a terrain view under Expert, on devices that can show it.`}</p>
     <p><a class="rowbtn" href="#/help" style="text-decoration:none">New here? <b>How to use the atlas</b> ›</a></p>
     <p><a class="rowbtn" href="#/s" style="text-decoration:none">Browse by <b>wine style</b>: red, white, sparkling, sweet… ›</a></p>
     ${Fav.list().length ? `<h2>Your favourites</h2>${Fav.rows(Fav.list().slice(0, 5))}${Fav.list().length > 5 ? `<a class="link" href="#/fav">All ${Fav.list().length} favourites ›</a>` : ''}` : ''}
@@ -1445,7 +1445,7 @@ $('#mode').addEventListener('click', e => {
 function setMode(m) {
   const expert = m === 'expert';
   app.classList.toggle('mode-expert', expert);
-  placeStudyPill();
+  placeStudyPill(); syncTerrainNotes();
   if (!expert) {
     if (M.subBorders?.()) setSub(false);
     if (Win.on) Win.exit(true);

@@ -67,7 +67,20 @@ const stopBody = mainJs.slice(mainJs.indexOf('function stopVinePlay()'), mainJs.
 ok(stopBody.includes("'Paused'") && stopBody.includes("startBadge.textContent = 'Paused'"), "stopVinePlay() must change 'Playing' badge to 'Paused'");
 
 // Beginner '3D terrain' label cleanup
-ok(panelJs.includes('<span class="beginner-only"> · terrain data</span><span class="expert-only"> · 3D terrain</span>'), 'panel.js regionButton must show terrain data in Beginner and 3D terrain in Expert');
+ok(panelJs.includes('r.tile ? `<span class="t3d">${terrainNote()}</span>`') && /terrainNote = \(\) => [^\n]*contains\('mode-expert'\) \? ' · 3D terrain' : ''/.test(panelJs) && !panelJs.includes('terrain data</span>'), 'panel.js regionButton must name 3D terrain in Expert only, and nothing in its place in Beginner');
+ok(mainJs.includes('placeStudyPill(); syncTerrainNotes();'), 'main.js setMode() must add or remove the 3D terrain notes when the mode changes');
+// Beginner reads no 3D or BBCH wording on the first page, in the tour, the guide, the settings notes or the credits (ta-v10-154)
+{
+  const asBeginner = html => { let s = html; for (;;) { const m = /<([a-z][a-z0-9]*)\b[^>]*\bclass="[^"]*\bexpert-only\b[^"]*"[^>]*>/i.exec(s); if (!m) return s;
+    const tags = new RegExp(`</?${m[1]}\\b[^>]*>`, 'gi'); tags.lastIndex = m.index; let depth = 0, end = s.length, t;
+    while ((t = tags.exec(s))) { depth += t[0][1] === '/' ? -1 : 1; if (!depth) { end = tags.lastIndex; break; } }
+    s = s.slice(0, m.index) + s.slice(end); } };
+  const cut = (s, a, b) => { const i = s.indexOf(a), j = s.indexOf(b, i); ok(i >= 0 && j > i, `Beginner wording check found no "${a}"`); return s.slice(i, j); };
+  const guideJs = fs.readFileSync(path.join(ROOT, 'app/guide.js'), 'utf8').replace(/^\s*\/\/.*$/gm, '');
+  for (const [where, html] of [['first page', cut(mainJs, 'setSheet(`<h1>Terroir Atlas</h1>', 'Browse by <b>wine style')], ['tour', cut(guideJs, "ill: 'globe'", 'let dlg')], ['guide', guideJs.slice(guideJs.indexOf('export function guideHTML'))],
+    ['settings notes', cut(lookJs, "stand: 'Stand view", 'const mode = ()')], ['credits', cut(panelJs, '<h2>Data and licences</h2>', '<li>Vineyard parcels')]])
+    { const hit = /.{0,60}(?:\b3-?D\b|BBCH).{0,40}/.exec(asBeginner(html)); ok(!hit, `Beginner must not read 3D wording in the ${where}: ${hit?.[0]}`); }
+}
 const globeStart = lookJs.indexOf("key = 'globe'");
 ok(!/in 3D/.test(lookJs.slice(globeStart, lookJs.indexOf('} else if', globeStart)).replace(/<span class="expert-only">[\s\S]*?<\/span>/g, '')), 'look.js globe hero must wrap in-3D count in .expert-only');
 ok(!/,\s*\$\{fmt\(n3\)\}\s+in 3D/.test(lookJs.replace(/<span class="expert-only">[^<]*<\/span>/g, '')), 'look.js country hero must wrap in-3D count in .expert-only');

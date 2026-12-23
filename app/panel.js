@@ -122,10 +122,13 @@ function bankBlock(id, bk, rs, heading = 'h2') {
   return '';
 }
 
+/** The "3D terrain" note after an area's name belongs to Expert: in Beginner the words are not in the page at all (ta-v10-154). */
+const terrainNote = () => globalThis.document?.getElementById?.('app')?.classList?.contains('mode-expert') ? ' · 3D terrain' : '';
+export function syncTerrainNotes() { document.querySelectorAll('.t3d').forEach(x => { x.textContent = terrainNote(); }); }
 function regionButton(r, cname) {
   const n = rname(r);
   return `<button class="rowbtn" data-go="#/r/${esc(r.id)}">${esc(n)}${r.tr && localAlt(r.local, r.c) ? `&nbsp;<wbr><span class="src">${esc(r.local)}</span>` : r.en && !sameName(r.en, n) ? `&nbsp;<wbr><span class="src">${esc(r.en)}</span>` : ''}
-   &nbsp;<wbr><span class="src"> · ${esc(lvlName(r.lvl, r.c))}${r.st !== 'registered' && r.st !== 'national_only' ? ' (' + esc(statusLabel(r.st).toLowerCase()) + ')' : ''}${cname ? ' · ' + esc(cname) : ''}${r.tile ? '<span class="beginner-only"> · terrain data</span><span class="expert-only"> · 3D terrain</span>' : r.sat ? ' · satellite view' : ''}</span></button>`;
+   &nbsp;<wbr><span class="src"> · ${esc(lvlName(r.lvl, r.c))}${r.st !== 'registered' && r.st !== 'national_only' ? ' (' + esc(statusLabel(r.st).toLowerCase()) + ')' : ''}${cname ? ' · ' + esc(cname) : ''}${r.tile ? `<span class="t3d">${terrainNote()}</span>` : r.sat ? ' · satellite view' : ''}</span></button>`;
 }
 
 // Phase 4 (17 Dec 2026): depth and limits, stated on the page for countries with thin official sources.
@@ -1156,7 +1159,7 @@ function legendBase(layers, meta, id) {
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v10-153';
+export const APP_VERSION = 'ta-v10-154';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]
@@ -1182,7 +1185,7 @@ export function aboutHTML(themePref = 'system') {
   <li>Map engine: MapLibre GL JS (BSD 3-Clause).</li>
   <li>ISRIC SoilGrids 2.0 (CC BY 4.0).</li>
   <li>Climate: TerraClimate (Abatzoglou et al. 2018, CC0); CHELSA V2.1 (Karger et al. 2017, CC BY 4.0).</li>
-  <li>3D study growing season (Expert only): seven principal BBCH grapevine stages (codes 00–97) from Lorenz et al. (1995), Australian Journal of Grape and Wine Research 1(2):100–103 (doi 10.1111/j.1755-0238.1995.tb00085.x) and Meier (ed., 2018), BBCH Monograph (Julius Kühn-Institut); modelled flowering, véraison and 200 g/L sugar dates from the GFV and GSR models in Parker et al. (2020), OENO One 54(4) (doi 10.20870/oeno-one.2020.54.4.3861), run on TerraClimate 1991–2020 normals (Southern Hemisphere uses an explicit six-month offset); annual vineyard tasks summarised from Comité Interprofessionnel du Vin de Champagne, “The vine growth cycle and tasks in the vineyard”. Budbreak, harvest, autumn leaf colour, leaf fall, winter pruning and the 3D trellis row are illustrative, not a scan of a specific parcel.</li>
+  <li class="expert-only">3D study growing season (Expert only): seven principal BBCH grapevine stages (codes 00–97) from Lorenz et al. (1995), Australian Journal of Grape and Wine Research 1(2):100–103 (doi 10.1111/j.1755-0238.1995.tb00085.x) and Meier (ed., 2018), BBCH Monograph (Julius Kühn-Institut); modelled flowering, véraison and 200 g/L sugar dates from the GFV and GSR models in Parker et al. (2020), OENO One 54(4) (doi 10.20870/oeno-one.2020.54.4.3861), run on TerraClimate 1991–2020 normals (Southern Hemisphere uses an explicit six-month offset); annual vineyard tasks summarised from Comité Interprofessionnel du Vin de Champagne, “The vine growth cycle and tasks in the vineyard”. Budbreak, harvest, autumn leaf colour, leaf fall, winter pruning and the 3D trellis row are illustrative, not a scan of a specific parcel.</li>
   <li>Vineyard parcels © OpenStreetMap contributors, ODbL 1.0.</li>
   <li>Appellations: European Commission eAmbrosia; EU PDO boundaries from Candiago et al. 2022 (Sci Data, CC0); IPONZ New Zealand GI register and boundary data.</li>
   <li>Commune maps (Champagne and Burgundy, Expert only): Maps © Vitaceae Observatory (vitaceae.fr), CC BY 4.0 — commune maps of lieux-dits, relief, hillside profiles, geology and natural areas (https://vitaceae.fr/en/observatory/, https://creativecommons.org/licenses/by/4.0/).</li>

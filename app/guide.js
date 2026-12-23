@@ -29,7 +29,11 @@ function steps() {
         <li>The relief is real everywhere: tilt the map and the slopes stand up.</li>
         <li>The photo strip at the bottom lists every country, then every area inside it.</li></ul>` },
     { ill: 'terrain', kicker: 'The land', title: 'Read the terrain',
-      body: `<ul class="pts">
+      body: `<ul class="pts beginner-only">
+        <li>Tilt the map and the hills stand up, so you can see which vineyards sit on a slope and which on flat land.</li>
+        <li>Each region page describes the place and its weather in plain words.</li>
+        <li>Switch to <b>Expert</b> when you want the soil, slope and aspect maps.</li></ul>
+      <ul class="pts expert-only">
         <li>In <b>Expert</b> mode, every region opens a <b>3D study</b>: a human-scale vineyard row moving through the seven principal BBCH growing-season stages (00–97), plus terrain layers where elevation data exist.</li>
         <li>Its terrain layers show <b>vineyards</b>, <b>soil</b>, <b>slope</b> and <b>aspect</b>, the four things a grower reads first.</li>
         <li><b>Profile</b> cuts a cross-section between two points; <b>Window</b> shows the terrain at eye level, in its own light (Expert).</li></ul>` },
@@ -129,7 +133,8 @@ export function guideHTML() {
   </ul>`)}
 
   ${sec('Reading the land like a grower', `
-  <p>Open a region and tilt the map to see its slopes. Under <b>Expert</b>, every region also opens a <b>3D study</b> with the human-scale vineyard growing season (BBCH 00–97) and, where elevation data exist, terrain layers showing the four things a viticulturist looks at first.</p>
+  <p class="beginner-only">Open a region and tilt the map to see its slopes. These are the things a grower looks at first.</p>
+  <p class="expert-only">Open a region and tilt the map to see its slopes. Every region also opens a <b>3D study</b> with the human-scale vineyard growing season (BBCH 00–97) and, where elevation data exist, terrain layers showing the four things a viticulturist looks at first.</p>
   <dl>
     <dt>Slope</dt><dd>Steeper ground drains water quickly and lets cold night air flow away downhill, so slopes escape the frost
       that settles in valley floors. Steep sites are worked by hand, and the steepest are terraced.</dd>
@@ -183,19 +188,19 @@ export function guideHTML() {
   </ul>`)}
 
   ${sec('Window view and Stand view', `
-  <p>Under <b>Expert</b>, <b>Window</b> lowers you to eye level over the terrain block, lit by the sun for the region's own time of day (or a classic golden hour), with a soft ambient sound made in the browser; its leaf button opens the human-scale <b>3D study</b> vineyard season. On a foldable held half open like a small laptop, <b>Stand view</b> puts the map on the upright half and the region's local time and details on the flat half. In Settings choose On, Off or Auto; Auto needs the browser to report the fold, which Safari does not, so on iPhone choose On. Opening a foldable plays a short reveal of the place you are looking at.</p>`)}
+  <p><span class="expert-only"><b>Window</b> lowers you to eye level over the terrain block, lit by the sun for the region's own time of day (or a classic golden hour), with a soft ambient sound made in the browser; its leaf button opens the human-scale <b>3D study</b> vineyard season. </span>On a foldable held half open like a small laptop, <b>Stand view</b> puts the map on the upright half and the region's local time and details on the flat half. In Settings choose On, Off or Auto; Auto needs the browser to report the fold, which Safari does not, so on iPhone choose On. Opening a foldable plays a short reveal of the place you are looking at.</p>`)}
 
   ${sec('How the atlas is made', `
   <p><b>The map</b> is one MapLibre GL map drawn in your browser:</p>
   <ul class="list">
     <li><b>Imagery</b>: EOxCloudless 2016, a cloud-free Sentinel-2 mosaic of the whole Earth at 10 m. In France and the United States the
       national aerial photographs take over as you come close (IGN BD ORTHO at 20 cm; USGS National Map), sharp enough to see the vine rows.</li>
-    <li><b>Relief</b>: AWS Terrain Tiles (SRTM, GMTED, ETOPO1 and national elevation models), shaded and raised in 3D wherever you tilt.</li>
+    <li><b>Relief</b>: AWS Terrain Tiles (SRTM, GMTED, ETOPO1 and national elevation models), shaded, and raised wherever you tilt.</li>
     <li><b>Borders</b>: every official outline in the atlas in one layer, simplified for each zoom and loaded in one-degree squares as you move,
       so neighbouring appellations meet along the same line.</li>
     <li><b>Context</b>: rivers, towns, roads and country borders from OpenStreetMap, served by OpenFreeMap.</li>
   </ul>
-  <p>Each <b>3D study</b> is a terrain block baked from open data:</p>
+  <p><span class="beginner-only">The figures for each region come from open data:</span><span class="expert-only">Each <b>3D study</b> is a terrain block baked from open data:</span></p>
   <ul class="list">
     <li><b>Elevation</b>: Copernicus DEM GLO-30 (30 m), or GLO-90 where needed, stored losslessly so no height is rounded away.</li>
     <li><b>Imagery</b>: a median of the least cloudy Sentinel-2 L2A scenes from the last five growing seasons. Clouds, cloud shadows and thin cirrus are masked

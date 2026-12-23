@@ -450,7 +450,7 @@ const NOTE = {
   stand: 'Stand view: half open like a small laptop, the map on the upright half, the time and details on the flat half. Auto needs the browser to report the fold (Chrome on Android does, Safari does not), so on iPhone choose On: it then uses any wide screen.',
   iris: 'Unfold reveal: when you open a foldable phone, the place opens as a round photo.',
   text: 'Text size: System follows the text size set on your iPhone or iPad. Large, Larger and Largest enlarge the reading panel on any device.',
-  saver: 'Data saver: turns off 3D relief, close-up aerial photos and extra-sharp drawing, so the map downloads less and uses less battery. Auto turns it on when your browser asks to save data.',
+  saver: 'Data saver: turns off raised relief, close-up aerial photos and extra-sharp drawing, so the map downloads less and uses less battery. Auto turns it on when your browser asks to save data.',
 };
 const mode = () => app.classList.contains('mode-expert') ? 'expert' : 'beginner';
 function tile(k, label, val, pressed) {
