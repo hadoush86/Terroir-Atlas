@@ -48,3 +48,5 @@ pipeline/raw/geonames/*.txt
 data/web/tiles/s-*/
 # except this one, remade at the right place and served by the main site (fix_valdeorras_location.py, bake_sat_light.py)
 !data/web/tiles/s-es-valdeorras/
+# and this one, whose marker stood in the sea (t3_south.py, bake_sat_light.py)
+!data/web/tiles/s-za-walker-bay/

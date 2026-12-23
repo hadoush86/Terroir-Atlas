@@ -67,7 +67,7 @@ R = {
         'history': ('Catholic missionaries of the Marist order planted the first vines in 1851. Their Mission winery, at Taradale, is still there. The stony land of Gimblett Gravels was once thought too dry for vines. It was marked out as a wine area in 2001, and is now one of New Zealand’s top areas for red wine.',
                     [(1851, 'Marist missionaries plant the first vines'), (2001, 'Gimblett Gravels is marked out'), (2018, 'Hawke’s Bay is registered as a geographical indication')], [HBP, HBF, b10.NZT, IPNZ]),
         'land': (OWN + 'the pages and guide of New Zealand Winegrowers.\n\nHawke’s Bay is on the east coast of the North Island. It is sunny, with about 2,180 hours of sun and 1,051 mm of rain a year, and the sea cools the hot summer days. Four rivers left many kinds of soil: deep gravel at Gimblett Gravels, old, poor soils at Bridge Pa, clay and limestone on the hills, and gravel along the coast. Inland, in Central Hawke’s Bay, vines grow at up to 300 m, where it is cooler.', [HBP, HBF, b10.NZT]),
-        'rules': b10.NZ_RULES('Hawke’s Bay'), 'law': [b10.NZT], 'search': ['hawkes bay', 'gimblett gravels', 'bridge pa triangle'],
+        'rules': b10.NZ_RULES('Hawke’s Bay'), 'law': [b10.NZT], 'search': ['hawkes bay', 'bridge pa triangle'],
     },
     'nz-martinborough': {
         'history': ('Vines were first planted in the wider Wairarapa in 1883, but a movement against alcohol ended the trade in 1905. Much later the soil scientist Derek Milne studied the land here and found it very like Burgundy. Dry River was planted in 1979. Around 1980 a few more growers planted on the terrace beside the village, among them Ata Rangi and Martinborough Vineyard. Their Pinot Noir made the village famous.',

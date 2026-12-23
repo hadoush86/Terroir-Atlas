@@ -45,7 +45,8 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "all content groups"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -82,5 +83,103 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "The Māori name means “glistening waters”. The first vines were planted near Masterton in 1883, but a movement against alcohol ended the trade in 1905. Vines came back in the late 1970s. Today the region is known above all for Pinot Noir.",
+  "key_dates": [
+   {
+    "year": 1883,
+    "event": "First vines"
+   },
+   {
+    "year": 1905,
+    "event": "A movement against alcohol ends the wine trade"
+   },
+   {
+    "year": 2018,
+    "event": "Wairarapa is registered as a geographical indication"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.nzwine.com/en/regions/wairarapa/",
+    "title": "Wairarapa",
+    "publisher": "New Zealand Winegrowers",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wairarapawine.co.nz/wineregion",
+    "title": "The wine region",
+    "publisher": "Wairarapa Wine Region",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.iponz.govt.nz/get-ip/geographical-indications/register/downloadExport",
+    "title": "Geographical Indications Register",
+    "publisher": "Intellectual Property Office of New Zealand (IPONZ)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "Summary, in our own words, of the regional wine bodies and an article in Decanter.\n\nWairarapa is in the south-east of the North Island, not far from Wellington. Summers are warm, winters are cold, and the wind is strong. It has three main parts. Martinborough is cool and dry, with silt over deep gravel. Gladstone lies on river terraces, with stony silt and some clay. Masterton, in the north, has hot summers and early frost; its Opaki area has limestone too. The region makes only about 1% of New Zealand’s wine.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.nzwine.com/en/regions/wairarapa/",
+     "title": "Wairarapa",
+     "publisher": "New Zealand Winegrowers",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.wairarapawine.co.nz/wineregion",
+     "title": "The wine region",
+     "publisher": "Wairarapa Wine Region",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.decanter.com/premium/regional-profile-wairarapa-446280/",
+     "title": "Regional profile: Wairarapa",
+     "publisher": "Decanter",
+     "accessed": "2026-12-23",
+     "tier": "reliable"
+    }
+   ]
+  }
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“Wairarapa” on the label",
+     "rule": "At least 85% of the wine must come from the area."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 85% of the wine must be that grape."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "At least 85% of the wine must be from that harvest."
+    }
+   ],
+   "note": "The law sets no yield or ageing time for this area alone."
+  },
+  "sources": [
+   {
+    "url": "https://www.nzwine.com/media/gjcpxwb5/new-zealand-wine-textbook.pdf",
+    "title": "New Zealand Wine: a comprehensive guide to the regions and varieties",
+    "publisher": "New Zealand Winegrowers",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }

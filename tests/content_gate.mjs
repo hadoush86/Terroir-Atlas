@@ -311,7 +311,7 @@ const EXPECTED_SEARCH = [
   ['Hessische Bergstrasse', 'region', 'de-hessische-bergstrasse'], ['Heppenheim', 'region', 'de-hessische-bergstrasse'], ['Aloxe-Corton', 'region', 'fr-aloxe-corton'], ['Aloxe', 'region', 'fr-aloxe-corton'],
   ['Brda', 'region', 'si-goriska-brda'], ['Moravia', 'region', 'cz-morava'], ['Mikulov', 'region', 'cz-morava'], ['Znojmo', 'region', 'cz-morava'], ['Small Carpathians', 'region', 'sk-malokarpatska'], ['Little Carpathians', 'region', 'sk-malokarpatska'],
   ['Valais', 'region', 'ch-valais-wallis'], ['Wallis', 'region', 'ch-valais-wallis'], ['Lavaux', 'region', 'ch-lavaux'], ['Luxembourg Moselle', 'region', 'lu-moselle-luxembourgeoise'], ['Moselle Luxembourgeoise', 'region', 'lu-moselle-luxembourgeoise'],
-  ['McLaren Vale', 'region', 'au-mclaren-vale'], ['Yarra Valley', 'region', 'au-yarra-valley'], ['Yarra', 'region', 'au-yarra-valley'], ['Clare Valley', 'region', 'au-clare-valley'], ['Coonawarra', 'region', 'au-coonawarra'], ['Tasmania', 'region', 'au-tasmania'], ['Hawkes Bay', 'region', 'nz-hawke-s-bay'], ["Hawke's Bay", 'region', 'nz-hawke-s-bay'], ['Gimblett Gravels', 'region', 'nz-hawke-s-bay'], ['Watervale', 'region', 'au-clare-valley'], ['Tamar Valley', 'region', 'au-tasmania'], ['Martinborough', 'region', 'nz-martinborough'], ['Paarl', 'region', 'za-paarl'], ['Constantia', 'region', 'za-constantia'],
+  ['McLaren Vale', 'region', 'au-mclaren-vale'], ['Yarra Valley', 'region', 'au-yarra-valley'], ['Yarra', 'region', 'au-yarra-valley'], ['Clare Valley', 'region', 'au-clare-valley'], ['Coonawarra', 'region', 'au-coonawarra'], ['Tasmania', 'region', 'au-tasmania'], ['Hawkes Bay', 'region', 'nz-hawke-s-bay'], ["Hawke's Bay", 'region', 'nz-hawke-s-bay'], ['Gimblett Gravels', 'region', 'nz-gimblett-gravels'], ['Gimblett', 'region', 'nz-gimblett-gravels'], ['Adelaide Hills', 'region', 'au-adelaide-hills'], ['Eden Valley', 'region', 'au-eden-valley'], ['High Eden', 'region', 'au-high-eden'], ['Mornington', 'region', 'au-mornington-peninsula'], ['Mornington Peninsula', 'region', 'au-mornington-peninsula'], ['Wairarapa', 'region', 'nz-wairarapa'], ['Robertson', 'region', 'za-robertson'], ['Elgin', 'region', 'za-elgin'], ['Elgin Valley', 'region', 'za-elgin'], ['Walker Bay', 'region', 'za-walker-bay'], ['Hermanus', 'region', 'za-walker-bay'], ['Hemel-en-Aarde', 'region', 'za-hemel-en-aarde-valley'], ['Hemel en Aarde', 'region', 'za-hemel-en-aarde-valley'], ['Hemel-en-Aarde Valley', 'region', 'za-hemel-en-aarde-valley'], ['Upper Hemel-en-Aarde', 'region', 'za-upper-hemel-en-aarde-valley'], ['Hemel-en-Aarde Ridge', 'region', 'za-hemel-en-aarde-ridge'], ['Castelli di Jesi', 'region', 'it-verdicchio-dei-castelli-di-jesi'], ['Castelli Jesi', 'region', 'it-verdicchio-dei-castelli-di-jesi'], ['Jesi', 'region', 'it-verdicchio-dei-castelli-di-jesi'], ['Verdicchio Castelli di Jesi', 'region', 'it-verdicchio-dei-castelli-di-jesi'], ['Castelli di Jesi Verdicchio Riserva', 'region', 'it-castelli-di-jesi-verdicchio-riserva'], ['Castelli Romani', 'region', 'it-castelli-romani'], ['Watervale', 'region', 'au-clare-valley'], ['Tamar Valley', 'region', 'au-tasmania'], ['Martinborough', 'region', 'nz-martinborough'], ['Paarl', 'region', 'za-paarl'], ['Constantia', 'region', 'za-constantia'],
   ['Pinot Blanc', 'grape', 'pinot-blanc'], ['Pinot Bianco', 'grape', 'pinot-blanc'], ['Weissburgunder', 'grape', 'pinot-blanc'], ['Müller-Thurgau', 'grape', 'mueller-thurgau-weiss'], ['Rivaner', 'grape', 'mueller-thurgau-weiss'],
   ['Portugieser', 'grape', 'portugieser-blau'], ['Blauer Portugieser', 'grape', 'portugieser-blau'], ['Trebbiano', 'grape', 'trebbiano-toscano'], ['Ugni Blanc', 'grape', 'trebbiano-toscano'], ['Muscat Ottonel', 'grape', 'muscat-ottonel'],
   ['Petit Verdot', 'grape', 'verdot-petit'], ['Grenache Blanc', 'grape', 'garnacha-blanca'], ['Garnacha Blanca', 'grape', 'garnacha-blanca'], ['Marsanne', 'grape', 'marsanne'], ['Roussanne', 'grape', 'roussanne'],
@@ -1059,6 +1059,13 @@ const t22Grapes = ['pinot-blanc', 'mueller-thurgau-weiss', 'portugieser-blau', '
 // Tier 3: nine regions a step (France, Italy, Spain), then nine grapes
 const t3Regions = ['fr-vouvray', 'fr-pouilly-fume', 'fr-crozes-hermitage', 'fr-saint-joseph', 'fr-gigondas', 'fr-vacqueyras', 'fr-picpoul-de-pinet', 'fr-minervois', 'fr-corbieres',
   'it-roero', 'it-valtellina-superiore', 'it-lugana', 'it-verdicchio-dei-castelli-di-jesi', 'it-orvieto', 'it-frascati', 'it-taurasi', 'it-salice-salentino', 'it-cannonau-di-sardegna', 'es-somontano', 'es-campo-de-borja', 'es-jumilla', 'es-yecla', 'es-bullas', 'es-utiel-requena', 'es-manchuela', 'es-almansa', 'es-la-mancha'];
+// T3-5 extra: no jumbled table of figures in the Rhône pages’ French texts (or in the English under them)
+for (const f of ['cotes-du-rhone', 'cotes-du-rhone-villages', 'chatillon-en-diois', 'cotes-du-vivarais', 'luberon', 'ventoux', 'rasteau', 'costieres-de-nimes', 'hermitage'].map(x => `fr-${x}.json`)) {
+  const w = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/regions', f), 'utf8')).official_texts?.wine;
+  if (/TENEUR EN SUCRES|COULEUR DES VINS|HEAVY IN|KEEPING IN|COLOU?RANT INTENSITY|COLORING INTENSITY|Red cows/.test(`${w?.original} ${w?.text}`)) hits.push(`t35:${f}: a jumbled table of figures is shown`);
+}
+// T3-5: nine areas of Australia, New Zealand and South Africa
+const t35Areas = ['au-adelaide-hills', 'au-eden-valley', 'au-mornington-peninsula', 'nz-wairarapa', 'nz-gimblett-gravels', 'za-robertson', 'za-elgin', 'za-walker-bay', 'za-hemel-en-aarde-valley'];
 const t34Grapes = ['chasselas-blanc', 'arvine-petite', 'savagnin-blanc', 'poulsard-noir', 'trousseau-noir', 'mondeuse-noire', 'altesse', 'jacquere', 'gringet'];
 const b15Areas = ['fr-anjou', 'fr-chinon', 'fr-cahors', 'fr-madiran', 'fr-languedoc', 'fr-cotes-de-provence', 'it-umbria', 'it-abruzzo', 'it-puglia'];
 const b15Grapes = ['grolleau-noir', 'tannat', 'carignan-noir', 'clairette-blanche', 'pecorino', 'montepulciano', 'negro-amaro', 'susumaniello', 'uva-di-troia'];
@@ -1066,7 +1073,7 @@ const b14Grapes = ['koshu', 'muscat-bailey-a', 'kerner', 'marselan', 'manseng-pe
 const b13Areas = ['gb-sussex', 'gb-kent', 'gb-hampshire', 'ca-niagara-peninsula', 'ca-prince-edward-county', 'ca-annapolis-valley', 'ca-fraser-valley', 'ca-lake-erie-north-shore', 'ca-vancouver-island'];
 const b13Grapes = ['marquette', 'l-acadie-blanc', 'solaris', 'marechal-foch', 'baco-noir', 'frontenac', 'bacchus-weiss', 'ortega', 'siegerrebe'];
 const b12Grapes = ['saperavi', 'rkatsiteli', 'chinuri', 'furmint', 'harslevelue', 'kadarka-kek', 'feteasca-neagra', 'feteasca-alba', 'malvasia-istriana'];
-for (const rid of [...b12Areas, ...b13Areas, ...b14Areas, ...b15Areas, ...b16Areas, ...t23Areas, ...t24Areas, ...b12Regions, ...t24Regions, ...t25Regions, ...t3Regions]) {
+for (const rid of [...b12Areas, ...b13Areas, ...b14Areas, ...b15Areas, ...b16Areas, ...t23Areas, ...t24Areas, ...t35Areas, ...b12Regions, ...t24Regions, ...t25Regions, ...t3Regions]) {
   const rec = JSON.parse(fs.readFileSync(path.join(ROOT, `data/regions/${rid}.json`), 'utf8'));
   const cur = JSON.parse(fs.readFileSync(path.join(ROOT, `data/curated/${rid}.json`), 'utf8'));
   if (!rec.history?.sources?.length || !rec.official_texts?.link?.sources?.length) hits.push(`b12:${rid}: sourced history or land summary missing`);
@@ -1143,6 +1150,26 @@ for (const gid of [...b12Grapes, ...b13Grapes, ...b14Grapes, ...b15Grapes, ...b1
   if (!inside(J(`data/regions/${id}.json`).location.centroid) || !inside(J('data/web/regions.json').find(r => r.id === id).xy) ||
       !inside(J('data/web/borders/labels.json').features.find(f => f.properties.id === id).geometry.coordinates) || !inside([(b[0] + b[2]) / 2, (b[1] + b[3]) / 2])) hits.push('v102: Valdeorras is not placed in Galicia');
   if (!/#toolbar\.map\.mini #btn-study \{[^}]*justify-content: center/.test(fs.readFileSync(path.join(ROOT, 'app/look.css'), 'utf8'))) hits.push('v102: the "3D study" label is not centred on phones');
+}
+
+// ta-v10-107: Walker Bay stood in the sea; its record, map label and view are at Hermanus
+{
+  const J = f => JSON.parse(fs.readFileSync(path.join(ROOT, f), 'utf8')), near = p => Math.abs(p[0] - 19.24) < .005 && Math.abs(p[1] + 34.413) < .003;
+  const id = 'za-walker-bay', b = J(`data/web/tiles/s-${id}/meta.json`).bounds;
+  if (!near(J(`data/regions/${id}.json`).location.centroid) || !near(J('data/web/regions.json').find(r => r.id === id).xy) ||
+      !near(J('data/web/borders/labels.json').features.find(f => f.properties.id === id).geometry.coordinates) || !near([(b[0] + b[2]) / 2, (b[1] + b[3]) / 2])) hits.push('v107: Walker Bay is not placed at Hermanus');
+}
+
+// ta-v10-107: Marino led with three minor grapes and had no Beginner entry; Silvaner was found as “Petite Arvine”
+{
+  const J = f => JSON.parse(fs.readFileSync(path.join(ROOT, f), 'utf8'));
+  const m = J('data/regions/it-marino.json'), c = J('data/curated/it-marino.json');
+  if (m.grapes.principal[0] !== 'malvasia-bianca-di-candia' || J('data/wines/it-marino.json').styles.main_grapes[0].id !== 'malvasia-bianca-di-candia' || !/^Malvasia Bianca di Candia/.test(c.grape)) hits.push('v107: Marino does not lead with Malvasia Bianca di Candia');
+  if (/Soave/.test(JSON.stringify(m.grapes.spec_names))) hits.push('v107: Marino names Trebbiano di Soave');
+  if (!c.food?.text || !c.say?.[0]?.easy) hits.push('v107: Marino has no food or pronunciation for Beginner');
+  if (J('data/web/search.json').some(e => e.k === 'grape' && e.id !== 'arvine-petite' && e.n.some(n => n === 'petite arvine'))) hits.push('v107: another grape is found as Petite Arvine');
+  const sheet = (await Panel.regionSheet('it-marino', null)).replace(/<[^>]*>/g, ' ');
+  if (/Trebbiano di Soave/i.test(sheet)) hits.push('v107: the Marino page shows Trebbiano di Soave');
 }
 
 if (hits.length) {

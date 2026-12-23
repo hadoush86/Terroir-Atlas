@@ -8,6 +8,20 @@ longer works). Extra terrain tiles are served from the second site https://hadou
 sessions and are kept as they were written, so where they disagree, the newer section wins.
 
 
+## Tier 3-5: Australia, New Zealand and South Africa (23 Dec, ta-v10-107)
+
+- Nine regions, no grapes: Adelaide Hills, Eden Valley, Mornington Peninsula, Wairarapa, Gimblett Gravels; Robertson, Elgin, Walker Bay, Hemel-en-Aarde Valley. `pipeline/src/t3_south.py` holds history, land, rules, wines and search names. Run it after `t3_grapes.py` and before `build_curated.py`.
+- Gimblett Gravels is a new page inside Hawke's Bay. It is a trademark of its growers, not a registered name, and the page says so. The search name moved there from Hawke's Bay.
+- Hemel-en-Aarde has three wards. The page is the Valley ward; Upper Hemel-en-Aarde Valley and Hemel-en-Aarde Ridge keep their own pages.
+- Map check: Walker Bay stood in the sea, because the gazetteer's name is the bay. It now stands at Hermanus with a new satellite view, served by the main site (`bake_sat_light.py` now works south of the equator too).
+- Sources disagree, and the pages say so: height of Eden Valley, start of Elgin (1986 or 1987) and its area (721 or 739 ha), start of Bouchard Finlayson (1989 or 1991).
+- Gaps shown as such: pronunciation for all but Wairarapa; keeping time in years for Adelaide Hills and Eden Valley Shiraz; year of demarcation for the South African areas. Some advice comes from one producer, a wine guide or a shop and is named as such; South African serving and keeping advice is mostly the general guide by grape.
+- Rhône, at the user's request (`t3_rhone.py`): jumbled tables taken out of the French originals of Côtes du Rhône, Côtes du Rhône Villages, Châtillon-en-Diois, Côtes du Vivarais, Luberon, Ventoux, Costières de Nîmes and Hermitage, stray letters repaired in Rasteau, and own English summaries for all but Côtes du Rhône. The machine English for Hermitage had turned a maximum into a minimum. Vinsobres was checked and needed no change.
+- 16 pages outside the Rhône have a flattened table of figures in their French original (Ajaccio, Alsace, Bellet, Bordeaux, Bourgogne, Bourgogne Passe-tout-grains, Collioure, Côte de Beaune, Côte de Nuits-Villages, Coteaux Bourguignons, Côtes de Toul, Graves de Vayres, Limoux, Mâcon, Morey-Saint-Denis, Patrimonio); not changed.
+- Search: “Castelli di Jesi” now puts Verdicchio dei Castelli di Jesi first (it was second, after the Riserva).
+- Marino (`t3_marino.py`): Beginner showed Trebbiano di Soave, Bombino and Bellone, because the EU document lists them first. The rules ask for at least 50% Malvasia Bianca di Candia, so it now leads; Trebbiano Verde has its right name. New Beginner entry with food, serving and pronunciation (from one producer and one wine guide, named as such; no phonetic spelling, decanting advice or keeping time found). Own summaries replace the machine English.
+- Petite Arvine: VIVC lists the name under Silvaner too. Silvaner no longer answers to “Petite Arvine” or “Arvine”; its Expert page shows them as names of another variety. About 65 other searchable names are shared by two grapes in the same way (for example Savagnin under Gewürztraminer, Trousseau under Tempranillo); not changed.
+
 ## Tier 3-4: grapes of Switzerland, the Jura and Savoy (23 Dec, ta-v10-106)
 
 - Nine grapes: Chasselas, Petite Arvine, Savagnin, Poulsard, Trousseau, Mondeuse Noire, Altesse, and Jacquère and Gringet in place of Welschriesling and Gelber Muskateller, which already have guides (Welschriesling, and Muscat Blanc à Petits Grains).

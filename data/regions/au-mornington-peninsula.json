@@ -44,9 +44,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "boundary",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "grapes": {
@@ -98,5 +97,118 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Vines were planted here in 1886, and six vineyards were known in 1891. By the 1920s they had been given up. The modern story began in 1972, when Baillieu Myer planted Elgee Park. Nat and Rosalie White founded Main Ridge, the first commercial winery, a few years later. Since 2003 the growers have held a well-known event for Pinot Noir.",
+  "key_dates": [
+   {
+    "year": 1886,
+    "event": "First vines"
+   },
+   {
+    "year": 1972,
+    "event": "Baillieu Myer plants Elgee Park"
+   },
+   {
+    "year": 1978,
+    "event": "Main Ridge, the first commercial winery, is founded"
+   },
+   {
+    "year": 1997,
+    "event": "Mornington Peninsula is registered as a geographical indication"
+   },
+   {
+    "year": 2003,
+    "event": "First Pinot Noir Celebration"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Mornington_Peninsula_wine_region",
+    "title": "Mornington Peninsula wine region",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-23",
+    "tier": "secondary"
+   },
+   {
+    "url": "https://www.winecompanion.com.au/wineries/victoria/mornington-peninsula",
+    "title": "Mornington Peninsula",
+    "publisher": "Wine Companion",
+    "accessed": "2026-12-23",
+    "tier": "reliable"
+   },
+   {
+    "url": "https://wineaustralia.com/labelling/register-of-protected-gis-and-other-terms/geographical-indications",
+    "title": "Register of Protected GIs",
+    "publisher": "Wine Australia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "Summary, in our own words, of the facts sheet and pages of Wine Australia, with an article in Decanter.\n\nThe peninsula lies about an hour south of Melbourne. No vineyard is more than 7 km from the coast. The average in January is 19.3 °C, frost is rare, and about 371 mm of rain falls in the growing season. Most vines grow at 10 to 260 m. Growers speak of “up the hill” and “down the hill”: Red Hill and Main Ridge are higher and cooler, with red volcanic soil. Lower down there is yellow and brown soil over clay, with deep sand in the north.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.australianwine.com/getContentAsset/2c45f1a8-5213-4896-8b4a-6720fd8407ab/2a6464f5-7547-4f96-aacf-a0c3da1718f8/AWD_Regions_A4_Mornington.pdf",
+     "title": "Mornington Peninsula: map and facts",
+     "publisher": "Wine Australia (Australian Wine Discovered)",
+     "accessed": "2026-12-23",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.wineaustralia.com/discover-australian-wine/victoria-wines/mornington-peninsula",
+     "title": "Mornington Peninsula",
+     "publisher": "Wine Australia",
+     "accessed": "2026-12-23",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.decanter.com/premium/ocean-drive-the-cool-climate-wines-of-mornington-peninsula-563320",
+     "title": "The cool-climate wines of Mornington Peninsula",
+     "publisher": "Decanter",
+     "accessed": "2026-12-23",
+     "tier": "reliable"
+    },
+    {
+     "url": "https://www.winecompanion.com.au/wineries/victoria/mornington-peninsula",
+     "title": "Mornington Peninsula",
+     "publisher": "Wine Companion",
+     "accessed": "2026-12-23",
+     "tier": "reliable"
+    }
+   ]
+  }
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“Mornington Peninsula” on the label",
+     "rule": "At least 85% of the wine must come from grapes grown inside the registered area."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 85% of the wine must be that grape. A blend names its grapes in order of their share, and those named must reach 85% together."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "At least 85% of the wine must be from that harvest."
+    }
+   ],
+   "note": "The law sets no yield or ageing time for this area alone."
+  },
+  "sources": [
+   {
+    "url": "https://www.wineaustralia.com/getmedia/fb571392-5d0c-4f9e-95fd-b7501076280a/REG_BlendingRules_v2.pdf",
+    "title": "The blending rules (sections 25 to 27 of the Regulations)",
+    "publisher": "Wine Australia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }

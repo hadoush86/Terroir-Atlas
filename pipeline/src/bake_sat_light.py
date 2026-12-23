@@ -3,7 +3,7 @@
 Same picture recipe as bake.bake_imagery: true-colour Sentinel-2 L2A, July and August of the last five years, least cloudy
 scenes, cloud mask from SCL, per-pixel median, the same stretch. The Cloud-Optimized GeoTIFFs are read directly over HTTP
 range requests, and the output grid is the scenes' own UTM zone, so no reprojection library is needed. An area must lie in
-the UTM zone of the scenes that cover it.
+the UTM zone of the scenes that cover it. South of the equator the scenes are from January and February.
 
 Run: python3 pipeline/src/bake_sat_light.py <region id>     then move the tile to a site list and run tools/make_thumbs.py
 """
@@ -116,14 +116,16 @@ def main(rid):
     side = 1000 * max(MIN_KM, min(MAX_KM, max((b[2] - b[0]) * 111.32 * math.cos(m), (b[3] - b[1]) * 110.57)))
     zone = int((lon + 180) // 6) + 1
     cx, cy = utm(lon, lat, zone)
+    south = 1e7 if lat < 0 else 0  # false northing of the southern UTM zones
+    cy += south
     px = int(min(MAX_PX, max(768, side / 10)))
     res, x0, y1 = side / px, cx - side / 2, cy + side / 2
-    cs = [lonlat(x, y, zone) for x in (x0, x0 + side) for y in (y1, y1 - side)]
+    cs = [lonlat(x, y - south, zone) for x in (x0, x0 + side) for y in (y1, y1 - side)]
     ll = [min(c[0] for c in cs), min(c[1] for c in cs), max(c[0] for c in cs), max(c[1] for c in cs)]
     items = {}
     Y = dt.date.today().year
-    for y in range(Y - 5, Y):
-        q = {"collections": ["sentinel-2-c1-l2a"], "bbox": ll, "datetime": f"{y}-07-01T00:00:00Z/{y}-08-31T23:59:59Z",
+    for y in range(Y - 5, Y + (1 if south else 0)):
+        q = {"collections": ["sentinel-2-c1-l2a"], "bbox": ll, "datetime": f"{y}-01-01T00:00:00Z/{y}-02-28T23:59:59Z" if south else f"{y}-07-01T00:00:00Z/{y}-08-31T23:59:59Z",
              "query": {"eo:cloud_cover": {"lt": 20}}, "limit": 250}
         d = json.load(urllib.request.urlopen(urllib.request.Request(STAC, json.dumps(q).encode(), {"Content-Type": "application/json", **UA}), timeout=60))
         for it in d["features"]:
@@ -161,7 +163,7 @@ def main(rid):
     days = sorted(i["properties"]["datetime"][:10] for i in chosen)
     meta = {"tile": tid, "flat": True, "region": rid,
             "note": "Satellite view around the area's approximate position. No official outline is available, so there is no 3D terrain.",
-            "bounds": [round(v, 6) for v in ll], "crs": f"EPSG:326{zone:02d}",
+            "bounds": [round(v, 6) for v in ll], "crs": f"EPSG:32{7 if south else 6}{zone:02d}",
             "bounds_utm": [round(v, 2) for v in (x0, y1 - side, x0 + side, y1)],
             "grid": {"width": 64, "height": 64, "res_m": round(side / 64, 3)}, "exaggeration": 1, "z_range_m": [0, 0],
             "files": {"image": "image.webp"},

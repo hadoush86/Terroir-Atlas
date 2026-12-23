@@ -44,9 +44,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "boundary",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "grapes": {
@@ -98,5 +97,97 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "John Barton Hack planted the first vines here in 1840. In 1843 a case of the wine was sent to Queen Victoria. More than 200 growers and winemakers worked in the hills between 1840 and 1900, but by the 1930s the vines were gone. Leigh and Jan Verrall planted again in 1971. In 1976 Brian Croser founded Petaluma. Today more than 90 labels are made here.",
+  "key_dates": [
+   {
+    "year": 1840,
+    "event": "John Barton Hack plants the first vines"
+   },
+   {
+    "year": 1843,
+    "event": "A case of wine goes to Queen Victoria"
+   },
+   {
+    "year": 1971,
+    "event": "Leigh and Jan Verrall plant vines again"
+   },
+   {
+    "year": 1976,
+    "event": "Brian Croser founds Petaluma"
+   },
+   {
+    "year": 1998,
+    "event": "Adelaide Hills is registered as a geographical indication"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.australianwine.com/getContentAsset/4facfcf7-403d-466d-afb5-67dc6a3d5c7b/2a6464f5-7547-4f96-aacf-a0c3da1718f8/AWD_AdelaideHills_Guide.pdf",
+    "title": "Adelaide Hills region guide",
+    "publisher": "Wine Australia (Australian Wine Discovered)",
+    "accessed": "2026-12-23",
+    "tier": "official"
+   },
+   {
+    "url": "https://wineaustralia.com/labelling/register-of-protected-gis-and-other-terms/geographical-indications",
+    "title": "Register of Protected GIs",
+    "publisher": "Wine Australia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "Summary, in our own words, of the region guide by Wine Australia.\n\nThe hills start less than half an hour east of Adelaide and run for about 75 km, from Mount Pleasant to Macclesfield. Most vineyards lie at 230 to 650 m. Height makes them cool: the average in January is 20.4 °C, and nights are much colder than days. About 268 mm of rain falls from October to April. The soils are mostly grey-brown or brown loamy sand over clay, with stony hilltops. Lenswood and Piccadilly Valley are named parts of the region.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.australianwine.com/getContentAsset/4facfcf7-403d-466d-afb5-67dc6a3d5c7b/2a6464f5-7547-4f96-aacf-a0c3da1718f8/AWD_AdelaideHills_Guide.pdf",
+     "title": "Adelaide Hills region guide",
+     "publisher": "Wine Australia (Australian Wine Discovered)",
+     "accessed": "2026-12-23",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.wineaustralia.com/discover-australian-wine/south-australia-wines/adelaide-hills",
+     "title": "Adelaide Hills",
+     "publisher": "Wine Australia",
+     "accessed": "2026-12-23",
+     "tier": "official"
+    }
+   ]
+  }
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“Adelaide Hills” on the label",
+     "rule": "At least 85% of the wine must come from grapes grown inside the registered area."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 85% of the wine must be that grape. A blend names its grapes in order of their share, and those named must reach 85% together."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "At least 85% of the wine must be from that harvest."
+    }
+   ],
+   "note": "The law sets no yield or ageing time for this area alone."
+  },
+  "sources": [
+   {
+    "url": "https://www.wineaustralia.com/getmedia/fb571392-5d0c-4f9e-95fd-b7501076280a/REG_BlendingRules_v2.pdf",
+    "title": "The blending rules (sections 25 to 27 of the Regulations)",
+    "publisher": "Wine Australia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }

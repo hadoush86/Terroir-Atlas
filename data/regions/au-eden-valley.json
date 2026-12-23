@@ -44,9 +44,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "boundary",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "grapes": {
@@ -98,5 +97,115 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Captain Joseph Gilbert planted Pewsey Vale in 1847; it was Eden Valley’s first Riesling vineyard. It was pulled up in 1929. The Henschke family bottled two famous single-vineyard Shiraz wines here for the first time: Mount Edelstone in 1952 and Hill of Grace in 1958. Yalumba planted Pewsey Vale again from 1961, and its first Riesling for sale came in 1969.",
+  "key_dates": [
+   {
+    "year": 1847,
+    "event": "Captain Joseph Gilbert plants Pewsey Vale"
+   },
+   {
+    "year": 1929,
+    "event": "The vines at Pewsey Vale are pulled up"
+   },
+   {
+    "year": 1952,
+    "event": "Mount Edelstone is first bottled"
+   },
+   {
+    "year": 1958,
+    "event": "Hill of Grace is first bottled"
+   },
+   {
+    "year": 1961,
+    "event": "Pewsey Vale is planted again"
+   },
+   {
+    "year": 1997,
+    "event": "Eden Valley is registered as a geographical indication"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.winecompanion.com.au/wineries/south-australia/eden-valley",
+    "title": "Eden Valley",
+    "publisher": "Wine Companion",
+    "accessed": "2026-12-23",
+    "tier": "reliable"
+   },
+   {
+    "url": "https://www.decanter.com/premium/pewsey-vale-eden-valley-riesling-393442/",
+    "title": "Pewsey Vale, Eden Valley Riesling",
+    "publisher": "Decanter",
+    "accessed": "2026-12-23",
+    "tier": "reliable"
+   },
+   {
+    "url": "https://wineaustralia.com/labelling/register-of-protected-gis-and-other-terms/geographical-indications",
+    "title": "Register of Protected GIs",
+    "publisher": "Wine Australia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "Summary, in our own words, of the pages of Wine Australia and Wine Companion.\n\nEden Valley lies high in the hills beside Barossa Valley, and is cooler. The average in January is 19.4 °C. Wine Australia gives heights from 219 to 632 m; Wine Companion puts the vineyards at 380 to 550 m. About 230 to 280 mm of rain falls in the growing season, depending on the source. The soils run from grey to brown, from loamy sand to clay loam, with ironstone and quartz gravel. High Eden, the highest part, has a registered name of its own.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.wineaustralia.com/discover-australian-wine/south-australia-wines/eden-valley",
+     "title": "Eden Valley",
+     "publisher": "Wine Australia",
+     "accessed": "2026-12-23",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.winecompanion.com.au/wineries/south-australia/eden-valley",
+     "title": "Eden Valley",
+     "publisher": "Wine Companion",
+     "accessed": "2026-12-23",
+     "tier": "reliable"
+    },
+    {
+     "url": "https://jeroboams.co.uk/advice-centre/buyers-guide/eden-valley-wine-guide/",
+     "title": "Eden Valley wine guide",
+     "publisher": "Jeroboams (wine merchant)",
+     "accessed": "2026-12-23",
+     "tier": "secondary"
+    }
+   ]
+  }
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“Eden Valley” on the label",
+     "rule": "At least 85% of the wine must come from grapes grown inside the registered area."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 85% of the wine must be that grape. A blend names its grapes in order of their share, and those named must reach 85% together."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "At least 85% of the wine must be from that harvest."
+    }
+   ],
+   "note": "The law sets no yield or ageing time for this area alone."
+  },
+  "sources": [
+   {
+    "url": "https://www.wineaustralia.com/getmedia/fb571392-5d0c-4f9e-95fd-b7501076280a/REG_BlendingRules_v2.pdf",
+    "title": "The blending rules (sections 25 to 27 of the Regulations)",
+    "publisher": "Wine Australia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }

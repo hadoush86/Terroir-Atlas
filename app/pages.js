@@ -103,6 +103,12 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['23 December 2026', '10.107', ['Complete pages for nine more regions: Adelaide Hills, Eden Valley and Mornington Peninsula in Australia, Wairarapa and Gimblett Gravels in New Zealand, and Robertson, Elgin, Walker Bay and Hemel-en-Aarde Valley in South Africa. Gimblett Gravels is a new page of its own.',
+    'Walker Bay now stands at the town of Hermanus on the map, with a new satellite picture. Its marker used to stand in the sea.',
+    'Nine pages in and around the Rhône: jumbled tables of figures are taken out of the French texts, and clear summaries replace the machine English: Côtes du Rhône Villages, Châtillon-en-Diois, Côtes du Vivarais, Luberon, Ventoux, Rasteau, Costières de Nîmes and Hermitage. Côtes du Rhône lost only its jumbled table.',
+    'A search for Castelli di Jesi now opens on Verdicchio dei Castelli di Jesi, before its Riserva.',
+    'Marino, near Rome: Beginner now has the right main grape, Malvasia Bianca di Candia, with food, serving and pronunciation. Clear summaries replace the machine English in Expert.',
+    'A search for Petite Arvine no longer brings up Silvaner, which is a different grape.']],
   ['23 December 2026', '10.106', ['Guides for nine more grapes, from Switzerland, the Jura and Savoy: Chasselas, Petite Arvine, Savagnin, Poulsard, Trousseau, Mondeuse Noire, Altesse, Jacquère and Gringet.',
     'More search names, such as Gutedel, Perlan, Ploussard, Bastardo and Merenzao.',
     'Vacqueyras: a jumbled table is taken out of the original French text.']],
