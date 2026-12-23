@@ -103,6 +103,9 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['23 December 2026', '10.104', ['Complete pages for nine more regions of Italy: Roero, Valtellina Superiore, Lugana, Verdicchio dei Castelli di Jesi, Orvieto, Frascati, Taurasi, Salice Salentino and Cannonau di Sardegna.',
+    'Frascati, Frascati Superiore and Cannellino di Frascati now stand on the Alban Hills on the map. Their marker used to fall in the centre of Rome.']],
+  ['23 December 2026', '10.103', ['Complete pages for nine more regions of France: Vouvray, Pouilly-Fumé, Crozes-Hermitage, Saint-Joseph, Gigondas, Vacqueyras, Picpoul de Pinet, Minervois and Corbières.']],
   ['23 December 2026', '10.102', ['Valdeorras now stands in its right place on the map, in Galicia, with a new satellite picture. It was shown in Alicante by mistake.',
     'On phones, the “3D study” label sits in the middle of its button.']],
   ['22 December 2026', '10.101', ['Complete pages for nine more regions: Bairrada and Lisboa in Portugal, Alicante and Calatayud in Spain, Kremstal and Südsteiermark in Austria, Mittelrhein and Hessische Bergstraße in Germany, and Aloxe-Corton in Burgundy.',

@@ -298,6 +298,7 @@ for (const gid of sampleGrapes) {
 // 5. Exact search ranking check
 await Search.load();
 const EXPECTED_SEARCH = [
+  ['Orvieto', 'region', 'it-orvieto'], ['Orvieto Classico', 'region', 'it-orvieto'], ['Frascati', 'region', 'it-frascati'], ['Taurasi', 'region', 'it-taurasi'], ['Salice Salentino', 'region', 'it-salice-salentino'], ['Cannonau di Sardegna', 'region', 'it-cannonau-di-sardegna'],
   ['Roero', 'region', 'it-roero'], ['Roero Arneis', 'region', 'it-roero'], ['Valtellina', 'region', 'it-valtellina-superiore'], ['Sassella', 'region', 'it-valtellina-superiore'], ['Lugana', 'region', 'it-lugana'], ['Verdicchio dei Castelli di Jesi', 'region', 'it-verdicchio-dei-castelli-di-jesi'],
   ['Gigondas', 'region', 'fr-gigondas'], ['Vacqueyras', 'region', 'fr-vacqueyras'], ['Picpoul de Pinet', 'region', 'fr-picpoul-de-pinet'], ['Picpoul', 'region', 'fr-picpoul-de-pinet'], ['Minervois', 'region', 'fr-minervois'], ['Corbières', 'region', 'fr-corbieres'],
   ['Vouvray', 'region', 'fr-vouvray'], ['Pouilly-Fumé', 'region', 'fr-pouilly-fume'], ['Blanc Fumé', 'region', 'fr-pouilly-fume'], ['Crozes-Hermitage', 'region', 'fr-crozes-hermitage'], ['Crozes', 'region', 'fr-crozes-hermitage'], ['Saint-Joseph', 'region', 'fr-saint-joseph'], ['St Joseph', 'region', 'fr-saint-joseph'],
@@ -526,6 +527,20 @@ for (const [q, k, id] of EXPECTED_SEARCH) {
   const top = Search.query(q, 5)[0];
   if (!top || top.k !== k || top.id !== id) {
     hits.push(`search "${q}": expected ${k}:${id} #1, got ${top ? `${top.k}:${top.id} (${top.t})` : 'none'}`);
+  }
+}
+
+// 5b. Every hand-checked region is #1 for its own name, typed with or without accents and hyphens ("Corbieres", 23 Dec 2026)
+{
+  const plain = t => t.normalize('NFKD').replace(/\p{M}/gu, ''), idx = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/web/search.json'), 'utf8'));
+  const title = new Map(idx.filter(x => x.k === 'region').map(x => [x.id, x.t]));
+  for (const f of fs.readdirSync(path.join(ROOT, 'data/curated'))) {
+    const id = f.replace(/\.json$/, ''), t = title.get(id);
+    if (!t) continue;
+    for (const q of new Set([t, plain(t), plain(t).replace(/-/g, ' ').toLowerCase()])) {
+      const top = (await Search.withRelated(Search.query(q)))[0];
+      if (!top || top.k !== 'region' || (top.id !== id && plain(top.t) !== plain(t))) hits.push(`search "${q}": expected region:${id} #1, got ${top ? `${top.k}:${top.id}` : 'none'}`);
+    }
   }
 }
 
@@ -1091,6 +1106,9 @@ for (const gid of [...b12Grapes, ...b13Grapes, ...b14Grapes, ...b15Grapes, ...b1
   const Pages = await import(path.join(ROOT, 'app/pages.js')), SearchMod = await import(path.join(ROOT, 'app/search.js'));
   for (const m of Pages.changesSheet().matchAll(/<h2>Version ([^<]*) <span class="src">· ([^<]*)<\/span>/g))
     if (!/^\d{1,2} (?:January|February|March|April|May|June|July|August|September|October|November|December) \d{4}$/.test(m[2])) hits.push(`t21: What’s new ${m[1]}: date "${m[2]}" is not written like "22 December 2026"`);
+  // the version being published has its own entry in What’s new, on top (10.103 went out without one)
+  const live = JSON.stringify(JSON.parse(fs.readFileSync(path.join(ROOT, 'version.json'), 'utf8'))).match(/ta-v(\d+)-(\d+)/), first = /<h2>Version ([^<]*?) </.exec(Pages.changesSheet());
+  if (!live || first?.[1] !== `${live[1]}.${live[2]}`) hits.push(`t31: What’s new starts with ${first?.[1]}, but version.json says ${live?.[0]}`);
   if (/United States Of/.test(fs.readFileSync(path.join(ROOT, 'data/web/search.json'), 'utf8'))) hits.push('t21: search.json: "United States Of"');
   if (SearchMod.capName('pineau d anjou') !== 'Pineau d’Anjou' || SearchMod.capName('trollinger x riesling') !== 'Trollinger × Riesling') hits.push('t21: synonym names are not capitalised');
   for (const gid of ['bacchus-weiss', 'gaillard-2', 'cynthiana', 'reichensteiner', 'optima', 'uvalino', 'brachetto'])

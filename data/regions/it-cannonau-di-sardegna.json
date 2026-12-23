@@ -13,8 +13,25 @@
   "register_id": "PDO-IT-A1099",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1972,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/24413",
+     "title": "Cannonau di Sardegna: single document (in Italian)",
+     "publisher": "European Commission, DG AGRI (eAmbrosia)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://italianwinecentral.com/denomination/cannonau-di-sardegna-doc/",
+     "title": "Cannonau di Sardegna DOC",
+     "publisher": "Italian Wine Central",
+     "accessed": "2026-12-22",
+     "tier": "secondary"
+    }
+   ],
+   "note": "DOC by the decree of 21 July 1972, named in the EU file."
   },
   "governing_body": null,
   "eu_protection_date": "1973-09-18",
@@ -83,7 +100,7 @@
    "garnacha-tinta"
   ],
   "unresolved": [],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Sardegna in a minor share, which are not listed here. Main grapes as the single document lists them.",
+  "note": "At least 85% Cannonau, the local name for Grenache, and 90% for Classico. The rest may come from other red grapes without a strong scent that are allowed in Sardinia, which are not listed here.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -139,9 +156,34 @@
   "rules": {
    "max_yield_kg_ha": 11000.0,
    "min_planting_density_vines_ha": 3500.0,
-   "irrigation": "allowed"
+   "irrigation": "allowed",
+   "ageing": [
+    {
+     "term": "Red",
+     "rule": "Sold from 1 April of the year after the harvest"
+    },
+    {
+     "term": "Riserva",
+     "rule": "At least 24 months, 6 of them in wood"
+    },
+    {
+     "term": "Classico",
+     "rule": "At least 24 months, 12 of them in wood"
+    },
+    {
+     "term": "Yield",
+     "rule": "At most 11,000 kg of grapes per hectare, and 9,000 for Classico"
+    }
+   ]
   },
   "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/24413",
+    "title": "Cannonau di Sardegna: single document (in Italian)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
     "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
@@ -154,11 +196,11 @@
  },
  "official_texts": {
   "wine": {
-   "text": "Cannonau di Sardegna -category wine Short description textual color ruby red more or less intense, pink more or less intense, ruby red tending to garnet with ageing. Pleasant smell, characteristic. Savoury taste, characteristic of the grapes of origin. Minimum total volume alcoholic strength varies from 12.5 % vol. 13.5 % vol. according to the types. Minimum non-reducer extract varies from 18 g/l to 24 g/l according to the types. General analytical characteristics Total maximum alcoholic strength (in % vol): Minimum actual alcoholic strength (% vol): Minimum total acidity: 4.5 in grams per liter expressed in tartaric acid Maximum volatile acidity (in milliquivalent per liter): Maximum sulphur dioxide (in milligrams per liter): Cannonau di Sardegna -category wine liqueur Brief textual description Red color tending to garnet with ageing. Intense smell, ethereal. Taste from dry sweet, full, harmonious. Minimum actual alcoholic strength: 18 % vol. for the dry type, 16 % vol. for the sweet guy. Reduced sugars: maximum 10 g/l for dry type and maximum 50 g/l for sweet type. Minimum non-reducer extract: 24 g/l. ...",
+   "text": "Cannonau di Sardegna is ruby, turning garnet with age, or pink. It has a pleasant scent of its own and a savoury taste.\n\nPassito comes from dried grapes. It is intense, sweet and full.\n\nLiquoroso is fortified. It has an intense scent and is full and balanced, from dry to sweet.",
    "original": "Cannonau di Sardegna -categoria vino Breve descrizione testuale Colore rosso rubino più o meno intenso, rosa più o meno intenso, rosso rubino tendente al granato con l’invecchiamento. Odore gradevole, caratteristico. Sapore sapido, caratteristico delle uve di provenienza. Titolo alcolometrico volumico totale minimo varia da 12,5 % vol. a 13,5 % vol. secondo le tipologie. Estratto non riduttore minimo varia da 18 g/l a 24 g/l secondo le tipologie. Caratteristiche analitiche generali Titolo alcolometrico totale massimo (in % vol): Titolo alcolometrico effettivo minimo (in % vol): Acidità totale minima: 4,5 in grammi per litro espresso in acido tartarico Acidità volatile massima (in milliequivalenti per litro): Tenore massimo di anidride solforosa totale (in milligrammi per litro): Cannonau di Sardegna -categoria vino liquoroso Breve descrizione testuale Colore rosso tendente al granato con l’invecchiamento. Odore intenso, etereo. Sapore dal secco dolce, pieno, armonico. Titolo alcolometrico volumico effettivo minimo: 18 % vol. per il tipo secco, 16 % vol. per il tipo dolce. Zuccheri riduttori: massimo 10 g/l per il tipo secco e massimo 50 g/l per il tipo dolce. Estratto non riduttore minimo: 24 g/l. …",
    "lang": "it",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -166,16 +208,16 @@
      "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
      "accessed": "2026-12-12",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1099_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1099_sd0.txt. Translated for this atlas from the official Italian text; the original is shown alongside."
     }
    ]
   },
   "link": {
-   "text": "Cannonau di Sardegna Geographical zone that coincides with the entire Sardinia. Mediterranean climate, mild winters, warm and dry summers. Variable rainfall 400-1000 mm. Winds relevant from NNO and SSE. Influence of the sea on the scents of wine. Vitiviniculture that is passed from the nuragic period. More common breeding forms: guyot and tree with reduced load of gems and limited vigory of strains. The human-environmental interaction has been handed down for thousands of years. Typical wines with analytical and organoleptic characteristics, influenced by the geographical environment, the climate, the soils of origin and the human factors consolidated in the forms of breeding, techniques of processing grapes and processing wines.",
+   "text": "The area is the whole island of Sardinia. Winters are mild, and summers are hot and dry. Rain runs from 400 to 1,000 millimetres a year, and strong winds blow from the north-west and the south-east. The sea leaves its mark on the scent of the wine.\n\nMany vines still grow as low bushes, with few buds and modest growth.\n\nClassico comes only from the provinces of Nuoro and Ogliastra. Three smaller areas may stand on the label: Oliena (or Nepente di Oliena), Jerzu and Capo Ferrato.",
    "original": "Cannonau di Sardegna Zona geografica che coincide con l’intera Sardegna. Clima mediterraneo, inverni miti, estati calde e asciutte. Piovosità variabile 400-1000 mm. Ventosità rilevante da NNO e SSE. Influenza del mare sui sentori del vino. Vitivinicoltura che si tramanda dal periodo nuragico. Forme di allevamento più diffuse: guyot e alberello con ridotto carico di gemme e limitata vigoria dei ceppi. L’interazione ambiente-uomo si tramanda da migliaia di anni. Vini tipici con caratteristiche analitiche ed organolettiche proprie, influenzate dall’ambiente geografico, dal clima, dai suoli di origine e dai fattori umani consolidati nelle forme di allevamento, tecniche di lavorazione uve ed elaborazione vini.",
    "lang": "it",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -183,26 +225,46 @@
      "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
      "accessed": "2026-12-12",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1099_sd0.txt. Machine translation (Argos Translate, offline) of the official Italian text; the original is shown alongside."
+     "note": "Text saved as pipeline/raw/specs/PDO-IT-A1099_sd0.txt. Translated for this atlas from the official Italian text; the original is shown alongside."
     }
    ]
   }
  },
  "gaps": {
-  "items": [
+  "items": [],
+  "checks": [],
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "Sardinia has grown vines since the Nuragic age, thousands of years ago. Cannonau is the same grape as Grenache, or Garnacha in Spain. Many think it came with the Spanish in the 14th century, while some in Sardinia hold that it is older on the island. The DOC came in 1972 and covers all of Sardinia.",
+  "key_dates": [
    {
-    "what": "Wine colour",
-    "names": [
-     "Cannonau di Sardegna classico"
-    ],
-    "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
+    "year": 1972,
+    "event": "Cannonau di Sardegna becomes a DOC (21 July)"
    }
   ],
-  "checks": [],
-  "checked": "2026-12-15"
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/24413",
+    "title": "Cannonau di Sardegna: single document (in Italian)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.decanter.com/learn/what-is-cannonau-413919/",
+    "title": "What is Cannonau?",
+    "publisher": "Decanter",
+    "accessed": "2026-12-22",
+    "tier": "reliable"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Grenache",
+    "title": "Grenache",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   }
+  ]
  }
 }

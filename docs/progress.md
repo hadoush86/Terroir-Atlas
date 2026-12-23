@@ -8,6 +8,19 @@ longer works). Extra terrain tiles are served from the second site https://hadou
 sessions and are kept as they were written, so where they disagree, the newer section wins.
 
 
+## Tier 3-2: Italy, from Piedmont to Sardinia (23 Dec, ta-v10-104)
+
+- Nine regions, no grapes, done in two chunks with a gate run and commit each: Roero, Valtellina Superiore, Lugana, Verdicchio dei Castelli di Jesi; Orvieto, Frascati, Taurasi, Salice Salentino, Cannonau di Sardegna.
+- `pipeline/src/t3_italy.py` holds history, land, rules, wines and search names. Run it after `t3_france.py` and before `build_curated.py`.
+- Map check: eight points are right. The marker of Frascati, Frascati Superiore and Cannellino di Frascati fell in central Rome, because the table draws the whole city. It now stands at the centre of the three towns that belong in full; the outline is unchanged and the page says so. Marino has the same fault and is not repaired yet.
+- Repairs: Verdeca was shown as Pampanuto in Salice Salentino; the colour of Cannonau Classico was missing.
+- The rules come from the EU single documents, mostly of 2014. Later changes (Orvieto July 2025, Salice Salentino May 2026) could not be read, and the pages say so.
+- Gaps shown as such: keeping time for Frascati, decanting for Orvieto, Frascati and Salice Salentino, a serving temperature in figures for simple Frascati, producers for Orvieto, Frascati and Cannonau. Some advice comes from one producer or a wine shop and is named as such.
+- Sources disagree: height of the Taurasi vineyards (400 to 700 m in the EU document, 300 to 700 m at Decanter).
+- What’s new had no entry for 10.103; it has one now, and `content_gate` stops a release whose version has no entry on top.
+- "Corbieres" without the accent was reported tenth in search. The live files put Corbières first, with and without the accent, so the fault was not reproduced. `content_gate` now types every hand-checked region name with and without accents and hyphens and expects it first.
+- Next: T3-3 (Somontano, Campo de Borja, Jumilla, Yecla, Bullas, Utiel-Requena, Manchuela, Almansa, La Mancha).
+
 ## Tier 3-1: Loire, Rhône and Languedoc (23 Dec, ta-v10-103)
 
 - Nine regions, no grapes, done in two chunks with a gate run and commit each: Vouvray, Pouilly-Fumé (in place of Sancerre, already done), Crozes-Hermitage, Saint-Joseph; Gigondas, Vacqueyras, Picpoul de Pinet, Minervois, Corbières.
