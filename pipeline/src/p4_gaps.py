@@ -86,7 +86,7 @@ PRODUCERS = {
 # owner's word: official source where there is one, otherwise the labelled general guide by grape or wine)
 WF = 'https://winefolly.com/grapes/'
 GRAPES = {  # name on the page: (Wine Folly page, keeps for, decanting); figures read on 23 Dec 2026
-    'Alicante Bouschet': ('alicante-bouschet', '5–10 years', '30'), 'Aragonez (Tempranillo)': ('tempranillo', '10 or more years', '60'),
+    'Baga': ('baga', '10 or more years', '60'), 'Alicante Bouschet': ('alicante-bouschet', '5–10 years', '30'), 'Aragonez (Tempranillo)': ('tempranillo', '10 or more years', '60'),
     'Cabernet Franc': ('cabernet-franc', '5–10 years', '30'), 'Cabernet Sauvignon': ('cabernet-sauvignon', '10 or more years', '60'),
     'Chardonnay': ('chardonnay', '5–10 years', '0'), 'Chenin Blanc': ('chenin-blanc', '10 or more years', '0'), 'Frappato': ('frappato', '1–3 years', '0'),
     'Malbec': ('malbec', '5–10 years', '30'), 'Merlot': ('merlot', '10 or more years', '30'), 'Nebbiolo': ('nebbiolo', '10 or more years', '60'),
@@ -101,7 +101,7 @@ def _and(xs): return xs[0] if len(xs) == 1 else ', '.join(xs[:-1]) + ' and ' + x
 def _src(names):
     seen = {}
     for n in names: seen.setdefault(GRAPES[n][0], n)
-    return [S(f'{WF}{g}/', f'{n.split(" (")[-1].strip(")") if "(" in n else n}: how to serve', 'Wine Folly', 'reliable') for g, n in seen.items()]
+    return [S(f'{WF}{g}/' if g != 'baga' else 'https://winefolly.com/baga/', f'{n.split(" (")[-1].strip(")") if "(" in n else n}: how to serve', 'Wine Folly', 'reliable') for g, n in seen.items()]
 
 
 def keep_grape(*names, more=''):
@@ -247,6 +247,67 @@ PRODUCERS.update({
     'cl-valle-del-elqui': makers([('Cavas del Valle', CT, None), ('Viña Falernia', CT, None), ('Viñedos de Alcohuaz', CET, None)], 'that Chile’s official tourism sites name in the Elqui valley'),
     'cl-valle-del-biobio': makers([('Agustinos', CT, None), ('Veranda', CT, None)], 'that Chile’s official tourism site names in the Biobío valley'),
     'it-puglia': makers([(n, PM(s, n), w) for n, s, w in (('Cantine Due Palme', 'cantine-due-palme', 'http://www.cantineduepalme.it'), ('Cantine San Marzano', 'cantine-san-marzano', 'http://www.sanmarzanowines.com'), ('Cantine Soloperto', 'cantine-soloperto', 'https://www.soloperto.it'), ('Leone de Castris', 'leone-de-castris', 'http://www.leonedecastris.com'), ('Produttori di Manduria', 'produttori-di-manduria', 'https://www.produttoridimanduria.it/'))], 'from the member list of the Primitivo di Manduria consortium, so all are in the south of Puglia'),
+})
+
+
+# ---- Tier 2 (read 23 Dec 2026)
+AT_GRAPES = S('https://www.austrianwine.com/fileadmin/user_upload/PDF/Broschueren/Rebsortenbroschuere_2019_EN.pdf', 'Grape varieties: a small guide (2019)', 'Austrian Wine (Österreich Wein Marketing)')
+AT_SB = S('https://www.austrianwine.com/our-wine/grape-varieties/white-wine/sauvignon-blanc', 'Sauvignon Blanc', 'Austrian Wine (Österreich Wein Marketing)')
+STMK = S('https://steiermark.wine/wp-content/uploads/2020/12/Broschuere_Web_EN.pdf', 'A little guide to the culture and history of the wines of the Steiermark', 'Wein Steiermark (regional wine body)')
+WA_AGE = S('https://australianwine.com/en-AU/experience/articles/which-wines-should-you-be-ageing', 'Which wines should you be ageing?', 'Wine Australia')
+CY_UN = S('https://unesco.org.cy/Programmes-Commandaria_and_the_Wine_Traditions_of_the_Commandaria_Villages,EN-PROGRAMMES-04-02-03-38,EN', 'Commandaria and the wine traditions of the Commandaria villages', 'Cyprus National Commission for UNESCO')
+CY_LT = S('https://www.limassoltourism.com/wineries/', 'Wineries', 'Limassol Tourism Development and Promotion Company')
+DWI_RI = S('https://www.winesofgermany.com/our-wine/grape-varieties/grape-variety/105/riesling', 'Riesling (grape variety)', 'Deutsches Weininstitut (Wines of Germany)')
+BIVB_AGE = S('https://www.bourgogne-wines.com/food-and-wine-combinations/choosing-and-serving-wine/vintages/when-should-one-drink-a-wine,3347,16882.html', 'The best date for uncorking my Bourgogne wine', 'BIVB, bourgogne-wines.com')
+VPT = S('https://winesofportugal.com/documents/173/BROCHURA_EN_2022_01_WEB.pdf', 'Wines of Portugal, brochure (January 2022)', 'ViniPortugal (Wines of Portugal)')
+NVC = S('https://www.vinarskecentrum.cz/o-vine/skladovani-a-degustace', 'Storing and tasting wine (in Czech)', 'National Wine Centre, Valtice')
+NZ_PN = [s for s in _old('nz-martinborough', 'age')['src'] if s['publisher'].startswith('New Zealand')][0]
+NZ_HB = [s for s in _old('nz-hawke-s-bay', 'age')['src'] if s['publisher'].startswith('New Zealand')][0]
+VAUD = [s for s in _old('ch-lavaux', 'age')['src'] if s['publisher'].startswith('Vaud')][0]
+AT_AIR = ROWS['at-kamptal']['decant']; AU_AIR = 'General guide for Australian wine: about 30 to 60 minutes in a decanter for young, heavier reds{}. Delicate older wines need less; taste first.'
+ZA_AIR = ROWS['za-swartland']['decant']; BU_AIR = 'General guide for Burgundy: decanting is optional. A very young or closed wine can spend a couple of hours in a wide carafe. Decant an old wine just before you taste it.'
+
+TIER2 = {
+    'at-kremstal': {'age': wide('General guide for Austrian wine: powerful Grüner Veltliner from the best vineyards ages for a long time, and reserve Riesling keeps developing slowly. No number of years is given.', AT_GRAPES), 'decant': AT_AIR},
+    'at-sudsteiermark': {'age': wide('General guide for Styrian wine: single-vineyard wines need time and suit the cellar, and Sauvignon Blanc from Styria can age very well. No number of years is given.', STMK, AT_SB), 'decant': AT_AIR},
+    'au-clare-valley': {'decant': wide(AU_AIR.format(' such as Shiraz'), WA_SERVE)},
+    'au-coonawarra': {'decant': wide(AU_AIR.format(''), WA_SERVE)},
+    'au-mclaren-vale': {'decant': wide(AU_AIR.format(' such as Shiraz'), WA_SERVE)},
+    'cy-koumandaria': {'age': local('Can last a very long time: the Cyprus National Commission for UNESCO tells of a 100-year-old Commandaria. No advised number of years is given.', CY_UN)},
+    'cz-morava': {'age': wide('General guide for Czech wine: everyday quality wines are best 1 to 3 years after harvest, richer late-harvest and selected wines after 3 to 6 years or more, and ice and straw wines after at least 3.', NVC),
+                  'decant': wide('General guide for Czech wine: decant older, full reds. Open reds some tens of minutes before you drink them.', NVC)},
+    'de-hessische-bergstrasse': {'age': wide('General guide for German Riesling: it is best from a year after the harvest, many need a few years, and top wines keep almost without limit. No figure is given for the Hessische Bergstraße alone.', DWI_RI)},
+    'fr-aloxe-corton': {'age': wide('General guide for Burgundy village wines: 3 to 5 years for a young style, 5 to 8 years when mature. They go on developing after that. No figure is given for Aloxe-Corton alone.', BIVB_AGE), 'decant': wide(BU_AIR, BIVB)},
+    'pt-bairrada': {'age': local('Bairrada wines can age extremely well: more than 10 years is common. Baga reds, firm when young, grow softer and more complex.', VPT),
+                    'decant': decant_grape('Baga')},
+    'si-goriska-brda': {'age': keep_grape('Merlot', 'Chardonnay')},
+    'za-constantia': {'age': keep_grape('Merlot', 'Sauvignon Blanc'), 'decant': ZA_AIR},
+    'za-paarl': {'decant': ZA_AIR},
+    'ch-lavaux': {'age': local('Dézaley shows its best after two to three years, says the local tourism office. No figure is given for the other wines.', VAUD)},
+    'nz-hawke-s-bay': {'age': local('Most Chardonnay is best in its first years; the finest gains with time. No figure is given for the reds.', NZ_HB)},
+    'nz-martinborough': {'age': wide('General guide for New Zealand Pinot Noir: best after 2 to 5 years. No figure is given for Martinborough alone.', NZ_PN), 'decant': decant_grape('Pinot Noir')},
+    'au-tasmania': {'age': local('Some carefully made Pinot Noir keeps for 5–15 years, and the best Chardonnay for five years or more. Wine Australia names Tasmania for both; most Australian Chardonnay is best within two to five years.', WA_AGE),
+                    'decant': wide('General guide for Australian wine: about 30 to 60 minutes in a decanter for young, heavier reds. Delicate older wines need less; taste first.', WA_SERVE)},
+    'au-margaret-river': {},
+}
+TIER2['au-mclaren-vale']['age'] = local('The best Shiraz can keep for 20 years and beyond, though many bottles are made to drink young. Wine Australia names McLaren Vale among the regions for it.', WA_AGE)
+del TIER2['au-margaret-river']
+for _i, _r in TIER2.items(): ROWS.setdefault(_i, {}).update(_r)
+for _k, _d in {'decant': {'ch-lavaux': 'Vaud tourism office, Swiss Wine', 'cy-koumandaria': 'Cyprus National Commission for UNESCO, Limassol tourism', 'pt-bairrada': 'ViniPortugal', 'si-goriska-brda': 'brda.si, official specification', 'pt-lisboa': 'ViniPortugal', 'de-hessische-bergstrasse': 'DWI'},
+               'age': {'si-goriska-brda': 'brda.si, official specification', 'za-constantia': 'WOSA', 'sk-malokarpatska': 'Malokarpatská vínna cesta'}}.items(): SEARCHED[_k].update(_d)
+
+BGT = S('https://visitbulgaria.com/wp-content/uploads/2021/09/Wine-tours-in-Bulgaria-MT_bulgariatravel_ENG.pdf', 'Wine tours in Bulgaria (2020)', 'Bulgaria’s Ministry of Tourism, with Trud')
+MVC = S('https://www.mvc.sk/clen?page=26', 'Members (in Slovak)', 'Malokarpatská vínna cesta (Small Carpathian Wine Route association)')
+NVC25 = S('https://www.vinarskecentrum.cz/en/novinky/1103-national-wine-competition-2025-the-sub-regions-already-have-winners-now-the-1st-round-of-the-wine-salon-2026-begins', 'National Wine Competition 2025: the sub-regions already have winners', 'National Wine Centre, Valtice')
+ALI = S('https://vinosalicantedop.org/wp-content/uploads/2026/10/BDD-Bodegas-certificadas-DO-ALICANTE-OCTUBRE-2026.pdf', 'Certified wineries, October 2026 (in Spanish)', 'Consejo Regulador DOP Alicante')
+HBS = S('https://www.heppenheim.de/pdf/heppenheim-erleben/tourismus/broschueren/23-weinfuehrer-bergstrasse.pdf?cid=8j', 'Weinführer Bergstraße, wine guide, January 2024 (in German)', 'City of Heppenheim')
+PRODUCERS.update({
+    'bg-trakiyska-nizina': makers([(n, BGT, None) for n in ('Domain Bessa Valley', 'Edoardo Miroglio', 'Katarzyna Estate', 'Midalidare Estate', 'Terra Tangra')], 'in the wine tour guide of Bulgaria’s Ministry of Tourism'),
+    'sk-malokarpatska': makers([(n, MVC, None) for n in ('Víno Rajníc', 'Víno Šimonovič', 'Víno Šmelko', 'Víno Vavrinský Brehler', 'Víno Žitný')], 'from the member list of the Small Carpathian Wine Route'),
+    'cy-koumandaria': makers([('Olympus Winery', CY_UN, None), ('Revecca Winery', CY_LT, None)], 'that Cyprus’s UNESCO commission or the Limassol tourism company names for Commandaria'),
+    'cz-morava': makers([(n, NVC25, None) for n in ('B\\V winery', 'DAVINUS', 'Vinařství Tichý', 'Vinné sklepy u Jeňoura')], 'that won the four Moravian sub-regions at the National Wine Competition 2025'),
+    'es-alicante': makers([(n, ALI, None) for n in ('Bodegas Enrique Mendoza', 'Bodegas Monóvar', 'Bodegas Sierra Salinas', 'Pepe Mendoza Casa Agrícola', 'Primitivo Quiles')], 'from the certified list of the region’s regulating council'),
+    'de-hessische-bergstrasse': makers([(n, HBS, None) for n in ('Bergsträßer Winzer eG', 'Hessische Staatsweingüter Domäne Bergstraße', 'Weingut Amthor', 'Weingut Rothweiler', 'Weingut Simon-Bürkle')], 'in the Bergstraße wine guide on the City of Heppenheim’s site'),
 })
 
 
