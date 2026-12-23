@@ -24,7 +24,7 @@ sessions and are kept as they were written, so where they disagree, the newer se
 - C1g (ta-v10-116): clean English, chunk 10/10. Left: 44 in this country, 1066 in all.
 - C1h (ta-v10-117): clean English, chunk 5/5. Left: 0 in this country, 1022 in all.
 - T4-1 (ta-v10-118): nine French regions with full guides: Savennières, Bourgueil, Saumur-Champigny, Fleurie, Morgon, Moulin-à-Vent, Cornas, Condrieu, Château-Grillet. No substitutions. Clean-English count unchanged: 1022.
-- C2a (ta-v10-119): clean English, chunk 3/10.
+- C2a (ta-v10-119): clean English, chunk 4/10.
 
 ## Rule changes of late 2026 (23 Dec, prepared as ta-v10-109)
 
