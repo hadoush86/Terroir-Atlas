@@ -17,7 +17,7 @@ sessions and are kept as they were written, so where they disagree, the newer se
 - The content gate runs `--check` and looks at every page in the list.
 - C1a (ta-v10-110): the first 18 French pages. Left: 352 in France, 1,374 in all.
 - C1b (ta-v10-111): 18 more pages, among them the nine of T4-1. Left: 334 in France, 1,356 in all.
-- C1c (ta-v10-112): nine French pages, first half.
+- C1c (ta-v10-112): 18 more French pages. Left: 316 in France, 1,338 in all.
 
 ## Rule changes of late 2026 (23 Dec, prepared as ta-v10-109)
 
