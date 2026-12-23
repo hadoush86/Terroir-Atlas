@@ -103,7 +103,7 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
-  ['23 December 2026', '10.111', ['Clear English instead of machine English in the official wine and land texts of these French pages: Savennières, Bourgueil, Saumur-Champigny, Fleurie, Morgon, Moulin-à-Vent, Cornas, Condrieu, Château-Grillet. The French original stays under each text.']],
+  ['23 December 2026', '10.111', ['Clear English instead of machine English in the official wine and land texts of these French pages: Savennières, Bourgueil, Saumur-Champigny, Fleurie, Morgon, Moulin-à-Vent, Cornas, Condrieu, Château-Grillet, Lirac, Barsac, Brouilly, Corton, Bâtard-Montrachet, Échezeaux, Bonnes-Mares, Banyuls and Coteaux du Layon. The French original stays under each text.']],
   ['23 December 2026', '10.110', ['The first 18 French pages have their official wine and land texts in clear English instead of machine English: Cassis, Les Baux de Provence, Saumur, Bandol, Champagne, Beaune, Gevrey-Chambertin, Chambolle-Musigny, Chassagne-Montrachet, Bordeaux Supérieur, Chablis Grand Cru, Corton-Charlemagne, Chambertin, Côte Rôtie, Tavel, Entre-deux-Mers, Corse and Clos de Vougeot. The French original stays under each text. More pages follow in groups.',
     'On these pages the vineyard shares of each grape are in English too. Before, they were French text taken from a table.',
     'Where our copy of an official text stops early, the note under it now says so.']],
