@@ -672,7 +672,7 @@ export function expertSummaryHTML(cfg) {
   ).join('');
   const varNote = `<p class="note">Row variety: <b>${esc(cfg.varieties.label)}</b> — ${esc(cfg.varieties.basis)}. ${esc(cfg.rowDisclaimer)}</p>`;
   const ctxNotes = cfg.notes.length ? `<p class="note">${cfg.notes.map(esc).join(' · ')}</p>` : '';
-  return `<div class="season-cta"><button class="chip sm study-open" type="button" data-open-study>3D study</button> <span class="src">Interactive human-scale vineyard row across BBCH 00–97</span></div>
+  return `<div class="season-cta"><button class="chip sm study-open" type="button" data-open-study>3D study</button> <span class="src">Interactive human-scale vineyard across BBCH 00–97, with four views: Aerial, Rows, Hillside and Close vine</span></div>
     <p>${timingLine}${esc(hemiNote)}</p>
     ${varNote}${ctxNotes}
     <h3>BBCH principal growth stages &amp; vineyard tasks</h3>

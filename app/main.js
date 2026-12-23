@@ -20,6 +20,7 @@ import * as Pages from './pages.js';
 import * as Nav from './nav.js';
 import * as Season from './season.js';
 import * as Vines from './vines.js';
+import * as Cam from './vinecam.js';
 
 const $ = s => document.querySelector(s);
 const app = $('#app'), sheetBody = $('#sheet-body'), statusEl = $('#status');
@@ -35,7 +36,7 @@ function resetLayers() {
 }
 const state = { level: 'globe', country: null, region: null, study: false, studyKind: null, hasTile: false, layers: { ...LAYERS0 },
   tile: null, terrainScene: null, labels: [], dirty: true, anim: null, paused: false, contextLost: false, tool: null, prof: [],
-  vine: null, vineCfg: null, vineDay: 0, vineColour: 'noir', vinePreset: 'row', vinePlaying: false, vinePlayRaf: 0, vineStartLabel: 'At Budbreak' };
+  vine: null, vineCfg: null, vineDay: 0, vineColour: 'noir', vineView: 'rows', vineDrag: 'turn', vineMoved: false, vineFit: null, vinePlaying: false, vinePlayRaf: 0, vineStartLabel: 'At Budbreak' };
 const isExpert = () => app.classList.contains('mode-expert');
 // The map's "3D study" pill belongs to Expert: in Beginner it is taken out of the page, not only hidden (ta-v10-98).
 const studyPill = document.getElementById('btn-study'), studyPlace = document.createComment('3D pill: Expert');
@@ -68,7 +69,7 @@ function resize() {
   if (!w || !h) return;
   renderer.setSize(w, h, false);
   FX.setResolution(w, h);
-  if (camera) { camera.aspect = w / h; frameVisible(); }
+  if (camera) { camera.aspect = w / h; frameVisible(); refitVine(); }
   state.dirty = true;
 }
 /** Shift the projection centre to the middle of the unobstructed viewport so the scene never sits under glass. */
@@ -83,7 +84,7 @@ function frameVisible() {
     const vd = document.querySelector('#vine-ui .v-dock')?.getBoundingClientRect();
     top = vt ? Math.max(0, vt.bottom - c.top) : 0;
     bottom = vd ? Math.max(0, c.bottom - vd.top) : 0;
-    dy = THREE.MathUtils.clamp((bottom - top) / 2, -h * 0.28, h * 0.36);
+    dy = Cam.centreShift(h, top, bottom);
   } else {
     const bar = document.getElementById('topbar').getBoundingClientRect();
     const sh = document.getElementById('sheet'), sr = sh.getBoundingClientRect();
@@ -111,7 +112,8 @@ function setupControls() {
   controls.enableDamping = !reducedMotion();
   controls.dampingFactor = 0.065;
   controls.addEventListener('change', () => { tuneGlobeSpeed(); requestRender(); });
-  controls.addEventListener('start', () => { cancelAnim(); grab.stop(); });
+  controls.addEventListener('start', () => { cancelAnim(); grab.stop(); if (vineOpen()) vineTouched(); });
+  controls.addEventListener('end', () => { if (vineOpen() && vineFrom?.distanceTo(camera.position) < 1e-3) state.vineMoved = false; }); // a tap moves nothing
 }
 
 // ---------------------------------------------------------------- render loop (on demand, paused when hidden)
@@ -122,6 +124,8 @@ function loop(t) {
   if (state.anim) { state.anim(t); state.dirty = true; }
   if (FX.tick(t)) state.dirty = true;
   if (grab.step(t)) state.dirty = true;
+  if (vineOpen() && controls && vineMotion.busy) { vineMotion.step(Math.min(t - vineT, 50), camera.position, controls.target, reducedMotion()); state.dirty = true; }
+  vineT = t;
   if (controls?.enableDamping) {
     ctlAcc = Math.min(ctlAcc + (t - ctlLast), 100); ctlLast = t;
     while (ctlAcc >= 16.67) { if (controls.update()) state.dirty = true; ctlAcc -= 16.67; }
@@ -135,6 +139,7 @@ function loop(t) {
   if (!scene) return;
   if (renderer.toneMapping !== THREE.ACESFilmicToneMapping) renderer.toneMapping = THREE.ACESFilmicToneMapping;
   if (isVine) renderer.toneMappingExposure = isDark() ? 0.96 : 1.0;
+  if (isVine) holdVineCamera();
   renderer.render(scene, camera);
   if (!win && !isVine) placeLabels();
   const dt = t - last; last = t;
@@ -142,7 +147,7 @@ function loop(t) {
   if (frames.length === 40) {
     const avg = frames.reduce((a, b) => a + b, 0) / 40;
     if (avg > 26 && pr > 1) { pr = Math.max(1, pr - 0.25); renderer.setPixelRatio(pr); resize(); frames = []; }
-    else if (avg < 12 && pr < maxPR) { pr = Math.min(maxPR, pr + 0.25); renderer.setPixelRatio(pr); resize(); frames = []; }
+    else if (avg < 12 && pr < (isVine ? Math.min(maxPR, 1.5) : maxPR)) { pr = Math.min(maxPR, pr + 0.25); renderer.setPixelRatio(pr); resize(); frames = []; }
   }
 }
 document.addEventListener('visibilitychange', () => {
@@ -528,6 +533,8 @@ async function showRegion(id) {
 const V_ICON = {
   play: '<path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/>',
   pause: '<path d="M8 5.5v13M16 5.5v13" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>',
+  move: '<path d="M12 3v18M3 12h18M9 6l3-3 3 3M9 18l3 3 3-3M6 9l-3 3 3 3M18 9l3 3-3 3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>',
+  reset: '<path d="M4.5 12a7.5 7.5 0 1 0 2.4-5.5M4.5 4v4.5H9" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>',
 };
 const vSvg = k => `<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none">${V_ICON[k]}</svg>`;
 let vUI = null;
@@ -544,20 +551,26 @@ function ensureVineUI() {
     <header class="v-top">
       <div class="v-left">
         <button type="button" class="chip v-back">‹ Back to region</button>
-        <div class="v-meta glass">
+        <div class="v-meta">
           <b class="v-title"></b>
           <span class="v-sub"></span>
         </div>
+        <button type="button" class="v-btn v-help" aria-label="How to move around" title="How to move around">?</button>
       </div>
-      <div class="v-acts">
-        <button type="button" class="chip sm v-parcel" hidden></button>
-        <button type="button" class="chip sm v-preset" aria-pressed="false">Close-up</button>
-        <button type="button" class="icon-btn v-zoom-in" aria-label="Zoom in" title="Zoom in">+</button>
-        <button type="button" class="icon-btn v-zoom-out" aria-label="Zoom out" title="Zoom out">−</button>
-        <button type="button" class="chip sm v-terrain" hidden>Terrain layers</button>
+      <div class="v-views" role="group" aria-label="Camera views">
+        ${Cam.VIEWS.map((v, i) => `<button type="button" class="v-view" data-view="${v.id}" aria-pressed="false" title="${esc(v.title)} (key ${i + 1})">${esc(v.label)}</button>`).join('')}
       </div>
     </header>
-    <section class="v-dock glass" aria-label="BBCH growing season controls">
+    <div class="v-mid">
+      <p class="v-hint" role="status" hidden><span></span><button type="button" class="v-hint-x" aria-label="Close this tip">×</button></p>
+      <div class="v-side" role="group" aria-label="Zoom, move and reset">
+        <button type="button" class="v-btn v-zoom-in" aria-label="Zoom in" title="Zoom in (+)">+</button>
+        <button type="button" class="v-btn v-zoom-out" aria-label="Zoom out" title="Zoom out (−)">−</button>
+        <button type="button" class="v-btn v-drag" aria-pressed="false" aria-label="Drag to move instead of turn" title="Drag to move instead of turn">${vSvg('move')}<span>Move</span></button>
+        <button type="button" class="v-btn v-reset" aria-label="Reset this view" title="Reset this view (0)">${vSvg('reset')}<span>Reset</span></button>
+      </div>
+    </div>
+    <section class="v-dock" aria-label="BBCH growing season controls">
       <div class="v-row">
         <button type="button" class="v-play" aria-label="Play the growing season">${vSvg('play')}</button>
         <div class="v-readout">
@@ -571,9 +584,12 @@ function ensureVineUI() {
             <span class="v-substage"></span>
           </div>
         </div>
+        <button type="button" class="chip v-more" aria-expanded="true" aria-label="Season details">Details</button>
         <div class="v-jumps">
           <button type="button" class="chip sm v-jump-bud">Budbreak</button>
           <button type="button" class="chip sm v-jump-today">Today</button>
+          <button type="button" class="chip sm v-parcel" hidden></button>
+          <button type="button" class="chip sm v-terrain" hidden>Terrain layers</button>
           <button type="button" class="chip sm v-info" aria-expanded="false">Method &amp; sources</button>
         </div>
       </div>
@@ -593,7 +609,12 @@ function ensureVineUI() {
     title: root.querySelector('.v-title'),
     sub: root.querySelector('.v-sub'),
     parcel: root.querySelector('.v-parcel'),
-    preset: root.querySelector('.v-preset'),
+    views: [...root.querySelectorAll('.v-view')],
+    drag: root.querySelector('.v-drag'),
+    hint: root.querySelector('.v-hint'),
+    more: root.querySelector('.v-more'),
+    top: root.querySelector('.v-top'),
+    dock: root.querySelector('.v-dock'),
     terrain: root.querySelector('.v-terrain'),
     play: root.querySelector('.v-play'),
     date: root.querySelector('.v-date'),
@@ -610,10 +631,10 @@ function ensureVineUI() {
     infoBtn: root.querySelector('.v-info'),
   };
   const vRO = new ResizeObserver(() => {
-    if (state.study && state.studyKind === 'vineyard') frameVisible();
+    if (state.study && state.studyKind === 'vineyard') { frameVisible(); refitVine(); }
   });
-  vRO.observe(root.querySelector('.v-top'));
-  vRO.observe(root.querySelector('.v-dock'));
+  vRO.observe(vUI.top);
+  vRO.observe(vUI.dock);
 
   root.querySelector('.v-back').addEventListener('click', () => exitStudy());
   vUI.play.addEventListener('click', () => state.vinePlaying ? stopVinePlay() : startVinePlay());
@@ -641,12 +662,15 @@ function ensureVineUI() {
     state.vineStartLabel = 'Scrubbing';
     setVineDay(+vUI.range.value);
   });
-  vUI.preset.addEventListener('click', () => {
-    const next = state.vinePreset === 'row' ? 'closeup' : 'row';
-    applyVinePreset(next, true);
-  });
-  root.querySelector('.v-zoom-in').addEventListener('click', () => zoomVine(0.76));
-  root.querySelector('.v-zoom-out').addEventListener('click', () => zoomVine(1.32));
+  vUI.views.forEach(b => b.addEventListener('click', () => applyVineView(b.dataset.view, true)));
+  root.querySelector('.v-zoom-in').addEventListener('click', () => nudgeVine({ zoom: -0.34 }));
+  root.querySelector('.v-zoom-out').addEventListener('click', () => nudgeVine({ zoom: 0.34 }));
+  root.querySelector('.v-reset').addEventListener('click', () => applyVineView(state.vineView, true));
+  vUI.drag.addEventListener('click', () => { setVineDrag(state.vineDrag === 'move' ? 'turn' : 'move'); if (!vUI.hint.hidden) showVineHint(); });
+  root.querySelector('.v-help').addEventListener('click', () => vUI.hint.hidden ? showVineHint() : hideVineHint());
+  root.querySelector('.v-hint-x').addEventListener('click', hideVineHint);
+  vUI.more.addEventListener('click', () => { state.vineFold = !vUI.root.classList.contains('folded'); foldVineDock(); });
+  matchMedia(VINE_SMALL).addEventListener('change', foldVineDock);
   vUI.terrain.addEventListener('click', () => {
     if (isExpert() && state.hasTile) enterStudy('terrain');
   });
@@ -660,7 +684,7 @@ function ensureVineUI() {
   addEventListener('keydown', e => {
     if (e.key === 'Escape' && state.study && state.studyKind === 'vineyard') {
       exitStudy();
-    }
+    } else onVineKey(e);
   });
   return vUI;
 }
@@ -680,88 +704,148 @@ function syncVineParcelBtn() {
   vUI.parcel.textContent = onAlt ? `Show ${v.colour === 'noir' ? 'red' : 'white'} parcel` : `Show ${v.alt.colour === 'noir' ? 'red' : 'white'} parcel`;
 }
 
-function vineCameraPose(preset, w, h, baseGroundY = 0, slopeDeg = 0) {
-  const aspect = w / Math.max(1, h);
-  const phonePortrait = aspect < 0.78;
-  const midAspect = aspect >= 0.78 && aspect < 1.15;
-  const narrowMid = midAspect && w < 720;
-  const shortLandscape = h <= 500 && aspect > 1.3;
-  const steep = preset === 'row' && slopeDeg >= 8;
-  if (preset === 'closeup') {
-    return {
-      fov: phonePortrait ? 44 : 36,
-      toPos: new THREE.Vector3(-0.28, baseGroundY + 1.02, phonePortrait ? 1.52 : 1.28),
-      toTgt: new THREE.Vector3(0, baseGroundY + 0.88, 0.03),
-    };
-  }
-  if (steep) {
-    const fov = phonePortrait ? 50 : narrowMid ? 46 : midAspect ? 44 : shortLandscape ? 48 : 44;
-    const toPos = phonePortrait
-      ? new THREE.Vector3(-0.75, baseGroundY + 1.40, 5.60)
-      : midAspect
-        ? new THREE.Vector3(-1.00, baseGroundY + 1.32, 5.30)
-        : shortLandscape
-          ? new THREE.Vector3(-1.10, baseGroundY + 1.25, 6.40)
-          : new THREE.Vector3(-1.15, baseGroundY + 1.28, 5.80);
-    const toTgt = phonePortrait
-      ? new THREE.Vector3(0.10, baseGroundY + 0.78, -1.20)
-      : midAspect
-        ? new THREE.Vector3(0.15, baseGroundY + 0.78, -1.40)
-        : shortLandscape
-          ? new THREE.Vector3(0.20, baseGroundY + 0.76, -1.40)
-          : new THREE.Vector3(0.20, baseGroundY + 0.80, -1.50);
-    return { fov, toPos, toTgt };
-  }
-  const fov = phonePortrait ? 47 : narrowMid ? 43 : midAspect ? 40 : shortLandscape ? 44 : 40;
-  const toPos = phonePortrait
-    ? new THREE.Vector3(-0.60, baseGroundY + 1.34, 4.90)
-    : midAspect
-      ? new THREE.Vector3(-0.80, baseGroundY + 1.28, 4.35)
-      : shortLandscape
-        ? new THREE.Vector3(-0.90, baseGroundY + 1.20, 5.25)
-        : new THREE.Vector3(-0.90, baseGroundY + 1.24, 4.65);
-  const toTgt = phonePortrait
-    ? new THREE.Vector3(0, baseGroundY + 0.80, -0.40)
-    : midAspect
-      ? new THREE.Vector3(0, baseGroundY + 0.82, -0.45)
-      : shortLandscape
-        ? new THREE.Vector3(0, baseGroundY + 0.80, -0.45)
-        : new THREE.Vector3(0, baseGroundY + 0.82, -0.45);
-  return { fov, toPos, toTgt };
+// Camera of the 3D vineyard: four preset views, one gentle set of controls, and limits that keep the visitor among the
+// vines and above ground. The arithmetic is in vinecam.js; this part joins it to the page.
+const VINE_SMALL = '(max-width: 719px), (max-height: 500px)';
+const vineMotion = Cam.createMotion(), vineLast = { r: 5 };
+let vineT = 0, vineHintTimer = 0, vineFrom = null;
+const vineOpen = () => !!(state.study && state.studyKind === 'vineyard' && state.vine);
+const vinePhone = () => matchMedia('(pointer: coarse)').matches;
+
+/** What a preset view needs to know: the picture size, the slope, and the space the panels leave free. */
+function vineFrame() {
+  const c = canvas.getBoundingClientRect(), w = canvas.clientWidth || innerWidth || 1024, h = canvas.clientHeight || innerHeight || 768;
+  const t = vUI?.top.getBoundingClientRect(), d = vUI?.dock.getBoundingClientRect();
+  return { w, h, top: t?.height ? Math.max(0, t.bottom - c.top) : 0, bottom: d?.height ? Math.max(0, c.bottom - d.top) : 0,
+    slopeDeg: state.vineCfg?.slopeDeg || 0, groundY: state.vine?.groundY || (() => 0) };
 }
 
-function applyVinePreset(preset, animate = false) {
-  state.vinePreset = preset;
-  if (vUI) {
-    vUI.preset.setAttribute('aria-pressed', String(preset === 'closeup'));
-    vUI.preset.textContent = preset === 'closeup' ? 'Row view' : 'Close-up';
-  }
-  const w = canvas?.clientWidth || innerWidth || 1024;
-  const h = canvas?.clientHeight || innerHeight || 768;
-  const { fov, toPos, toTgt } = vineCameraPose(preset, w, h, 0, state.vineCfg?.slopeDeg || 0);
-  camera.fov = fov;
+/** Show a preset view. Pressing the view that is already on, or Reset, brings it back to its starting place. */
+function applyVineView(id, animate = false) {
+  if (!state.vine || !controls) return;
+  const view = Cam.viewOf(id), f = vineFrame(), pose = Cam.vineCameraPose(view.id, f);
+  state.vineView = view.id; state.vineMoved = false; state.vineFit = f;
+  vineMotion.clear(); cancelAnim();
+  vUI?.views.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.view === view.id)));
+  setVineDrag(view.drag);
   camera.near = 0.08; camera.far = 240;
-  camera.updateProjectionMatrix();
-  frameVisible();
-  if (controls) {
-    controls.enableRotate = true; controls.enablePan = true;
-    controls.minDistance = 0.55; controls.maxDistance = 9.5;
-    controls.minPolarAngle = 0.12; controls.maxPolarAngle = Math.PI * 0.495;
-    controls.rotateSpeed = 0.65; controls.zoomSpeed = 0.85; controls.panSpeed = 0.65;
-    controls.zoomToCursor = false;
+  controls.enableRotate = true; controls.enablePan = true; controls.zoomToCursor = false;
+  controls.minDistance = Cam.LIMITS.minDistance; controls.maxDistance = Cam.maxDistanceFor(f);
+  controls.minPolarAngle = Cam.LIMITS.minPhi; controls.maxPolarAngle = Cam.LIMITS.maxPhi;
+  controls.rotateSpeed = 0.7; controls.zoomSpeed = 1; controls.panSpeed = 1;
+  const p0 = camera.position.clone(), t0 = controls.target.clone();
+  controls.enableDamping = false; controls.update(); controls.enableDamping = !reducedMotion(); // drop any glide left over…
+  camera.position.copy(p0); controls.target.copy(t0); // …without travelling it
+  const fov0 = camera.fov, set = (fov) => { camera.fov = fov; frameVisible(); };
+  if (!animate || reducedMotion()) {
+    camera.position.copy(pose.toPos); controls.target.copy(pose.toTgt); vineLast.r = pose.toPos.distanceTo(pose.toTgt);
+    set(pose.fov); controls.update(); requestRender();
+    return;
   }
-  if (animate && !reducedMotion()) fly(toPos, toTgt, 650, true);
-  else { camera.position.copy(toPos); controls?.target.copy(toTgt); controls?.update(); requestRender(); }
+  const path = Cam.vineFlight(p0, t0, pose.toPos, pose.toTgt), start = performance.now();
+  state.anim = t => {
+    const k = THREE.MathUtils.clamp((t - start) / 900, 0, 1), e = easeS(k);
+    path(e, camera.position, controls.target);
+    vineLast.r = camera.position.distanceTo(controls.target);
+    camera.fov = THREE.MathUtils.lerp(fov0, pose.fov, e); camera.updateProjectionMatrix();
+    if (k >= 1) { state.anim = null; set(pose.fov); }
+  };
+  requestRender();
 }
 
-function zoomVine(factor) {
+/** The screen turned, or a panel changed height: a view nobody has moved yet is fitted again to the new free space. */
+function refitVine() {
+  if (!vineOpen() || !controls || !state.vineFit) return;
+  const f = vineFrame(), o = state.vineFit;
+  if (f.w === o.w && f.h === o.h && Math.abs(f.top - o.top) < 14 && Math.abs(f.bottom - o.bottom) < 14) return;
+  if (!state.vineMoved) applyVineView(state.vineView, !!state.anim);
+  else { state.vineFit = f; controls.maxDistance = Cam.maxDistanceFor(f); }
+}
+
+/** Just before each picture: stay on the parcel, above the soil and out of the leaves. */
+function holdVineCamera() {
   if (!controls) return;
-  const off = camera.position.clone().sub(controls.target);
-  const dist = THREE.MathUtils.clamp(off.length() * factor, controls.minDistance, controls.maxDistance);
-  off.setLength(dist);
-  camera.position.copy(controls.target).add(off);
-  controls.update();
-  requestRender();
+  const p = camera.position, tg = controls.target, r = p.distanceTo(tg);
+  Cam.keepInBounds(p, tg, state.vine.groundY, controls.maxDistance, state.anim ? null : vineLast);
+  // from above and from afar a drag slides over the ground; close to the vines it also goes up and down
+  controls.screenSpacePanning = r < 8 && Math.acos(THREE.MathUtils.clamp((p.y - tg.y) / Math.max(r, 1e-6), -1, 1)) > 0.96;
+  camera.lookAt(tg);
+  if (state.vine.scene.fog) Cam.setHaze(state.vine.scene.fog, r);
+}
+
+/** What one finger or the left mouse button does; two fingers or the right button always do the other as well. */
+function setVineDrag(mode) {
+  state.vineDrag = mode;
+  const move = mode === 'move';
+  if (controls) {
+    controls.touches = { ONE: move ? THREE.TOUCH.PAN : THREE.TOUCH.ROTATE, TWO: move ? THREE.TOUCH.DOLLY_ROTATE : THREE.TOUCH.DOLLY_PAN };
+    controls.mouseButtons = { LEFT: move ? THREE.MOUSE.PAN : THREE.MOUSE.ROTATE, MIDDLE: THREE.MOUSE.DOLLY, RIGHT: move ? THREE.MOUSE.ROTATE : THREE.MOUSE.PAN };
+  }
+  vUI?.drag.setAttribute('aria-pressed', String(move));
+}
+
+/** The visitor has taken over: stop any flight or soft step, and let the tip go once it has been read. */
+function vineTouched() {
+  cancelAnim(); vineMotion.clear();
+  vineFrom = state.vineMoved ? null : camera.position.clone(); state.vineMoved = true;
+  letVineHintGo();
+}
+function letVineHintGo() {
+  if (vUI && !vUI.hint.hidden && !vineHintTimer) vineHintTimer = setTimeout(hideVineHint, 2500);
+}
+function nudgeVine(step) {
+  if (!vineOpen() || !controls) return;
+  cancelAnim(); state.vineMoved = true; letVineHintGo();
+  vineMotion.add(step); requestRender();
+}
+
+function showVineHint() {
+  clearTimeout(vineHintTimer); vineHintTimer = 0;
+  const move = state.vineDrag === 'move';
+  vUI.hint.firstElementChild.textContent = vinePhone()
+    ? (move ? 'One finger moves, two fingers turn and zoom. Move switches back to turning.' : 'One finger turns, two fingers move and zoom. Reset brings the view back.')
+    : `Drag to ${move ? 'move, right-drag to turn' : 'turn, right-drag to move'}, scroll to zoom. Keys: arrows turn, Shift and arrows move, + and − zoom, 1 to 4 views, 0 reset.`;
+  vUI.hint.hidden = false;
+}
+function hideVineHint() {
+  clearTimeout(vineHintTimer); vineHintTimer = 0;
+  if (vUI) vUI.hint.hidden = true;
+  try { localStorage.setItem('ta-vine-tip', '1'); } catch {}
+}
+
+/** On a small screen the season panel opens folded (date, stage and slider), so the vines keep most of the picture. */
+function foldVineDock() {
+  if (!vUI) return;
+  const folded = state.vineFold ?? matchMedia(VINE_SMALL).matches;
+  vUI.root.classList.toggle('folded', folded);
+  vUI.more.setAttribute('aria-expanded', String(!folded));
+  vUI.more.textContent = folded ? 'Details' : 'Less';
+}
+
+/** Keys work wherever the focus is, except on the season slider and in text fields. */
+function onVineKey(e) {
+  if (!vineOpen() || e.ctrlKey || e.metaKey || e.altKey || e.target.closest?.('input, select, textarea, dialog')) return;
+  const k = e.key, s = e.shiftKey, turn = 0.2, go = 0.13;
+  const step = { ArrowLeft: s ? { x: -go } : { theta: -turn }, ArrowRight: s ? { x: go } : { theta: turn },
+    ArrowUp: s ? { z: go } : { phi: -turn * 0.7 }, ArrowDown: s ? { z: -go } : { phi: turn * 0.7 },
+    '+': { zoom: -0.25 }, '=': { zoom: -0.25 }, '-': { zoom: 0.25 }, _: { zoom: 0.25 } }[k];
+  if (step) nudgeVine(step);
+  else if (k === '0' || k === 'Home') applyVineView(state.vineView, true);
+  else if (Cam.VIEWS[+k - 1]) applyVineView(Cam.VIEWS[+k - 1].id, true);
+  else return;
+  e.preventDefault();
+}
+// the wheel is taken before OrbitControls, which would jump by a fixed amount per notch
+document.getElementById('stage').addEventListener('wheel', e => {
+  if (!vineOpen() || e.target !== canvas) return;
+  e.preventDefault(); e.stopPropagation();
+  nudgeVine({ zoom: Cam.wheelStep(e) });
+}, { capture: true, passive: false });
+
+const GL_LABEL = canvas?.getAttribute('aria-label') || '';
+function labelCanvas(vineyard) {
+  canvas?.setAttribute('aria-label', vineyard
+    ? '3D vineyard. Arrow keys turn, Shift and arrow keys move, plus and minus zoom, 1 to 4 choose a view, 0 resets it.' : GL_LABEL);
 }
 
 function populateVineUI(cfg) {
@@ -860,7 +944,7 @@ function startVinePlay() {
     const dt = Math.min(0.1, (now - lastT) / 1000);
     lastT = now;
     acc = (acc + dt * 6.5) % 365;
-    setVineDay(acc);
+    if (Math.round(acc) % 365 !== state.vineDay) setVineDay(acc); // about 6 redraws a second, not 60
     state.vinePlayRaf = requestAnimationFrame(tick);
   };
   state.vinePlayRaf = requestAnimationFrame(tick);
@@ -941,7 +1025,7 @@ async function enterStudy(kind = 'vineyard', opts = {}) {
     state.vineColour = opts.colour || cfg.varieties.colour;
     disposeVine();
     try { tiles.dropGPU(); } catch {}
-    if (renderer && pr > 1.5) renderer.setPixelRatio(1.5);
+    if (renderer && pr > 1.5) { pr = 1.5; renderer.setPixelRatio(pr); }
     try {
       state.vine = Vines.createVineyardScene({ south: cfg.south, slopeDeg: cfg.slopeDeg, dark: isDark() });
     } catch (e) {
@@ -959,8 +1043,11 @@ async function enterStudy(kind = 'vineyard', opts = {}) {
     state.vineStartLabel = typeof opts.day === 'number' ? 'Restored' : 'At Budbreak';
     stopVinePlay();
     setVineDay(startDay);
-    applyVinePreset(state.vinePreset || 'row', false);
-    requestAnimationFrame(() => frameVisible());
+    foldVineDock(); labelCanvas(true);
+    applyVineView(state.vineView, false);
+    let seen = false; try { seen = !!localStorage.getItem('ta-vine-tip'); } catch {}
+    if (seen) vUI.hint.hidden = true; else showVineHint();
+    requestAnimationFrame(() => { frameVisible(); refitVine(); });
     requestRender();
     return true;
   }
@@ -969,6 +1056,7 @@ async function enterStudy(kind = 'vineyard', opts = {}) {
   if (!r.tile) return false;
   disposeVine();
   if (renderer) renderer.setPixelRatio(pr);
+  vineMotion.clear(); cancelAnim(); labelCanvas(false);
   document.body.classList.remove('vine-study');
   if (vUI) vUI.root.hidden = true;
   statusEl.textContent = 'Loading terrain layers…';
@@ -1012,6 +1100,7 @@ async function exitStudy() {
   const wasStudy = state.study || document.body.classList.contains('vine-study');
   stopVinePlay();
   disposeVine();
+  vineMotion.clear(); state.vineFit = null; labelCanvas(false);
   if (vUI) vUI.root.hidden = true;
   if (!wasStudy) {
     document.body.classList.remove('vine-study');
@@ -1095,6 +1184,10 @@ async function buildTerrainScene(tile, r, regs, keepView = false) {
   state.terrainScene = scene;
   // camera: oblique view from the equator side
   const zc = ((tile.meta.z_range_m[0] + tile.meta.z_range_m[1]) / 2) * tile.meta.exaggeration;
+  if (!keepView) camera.fov = 40; // the vineyard views use their own lens and drag settings: none of them stay on here
+  controls.touches = { ONE: THREE.TOUCH.ROTATE, TWO: THREE.TOUCH.DOLLY_PAN };
+  controls.mouseButtons = { LEFT: THREE.MOUSE.ROTATE, MIDDLE: THREE.MOUSE.DOLLY, RIGHT: THREE.MOUSE.PAN };
+  controls.minPolarAngle = 0;
   camera.near = span / 2000; camera.far = span * 12; camera.updateProjectionMatrix();
   controls.enableRotate = true; grab.stop();
   controls.minDistance = span * 0.03; controls.maxDistance = span * 2.2; controls.enablePan = true;
@@ -1206,7 +1299,7 @@ function pointReadout(ndc) {
 
 // keyboard on the map (audit item 11): arrows rotate, + and - zoom
 function onCanvasKeyDown(e) {
-  if (!controls || !state.study) return;
+  if (!controls || !state.study || vineOpen()) return; // the vineyard has its own keys (onVineKey)
   const k = e.key, off = camera.position.clone().sub(controls.target);
   const sph = new THREE.Spherical().setFromVector3(off);
   const step = state.level === 'region' ? 0.12 : 0.08 * Math.max(0.15, off.length() - 0.95);

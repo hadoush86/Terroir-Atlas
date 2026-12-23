@@ -103,6 +103,7 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['23 December 2026', '10.151', ['The 3D vineyard in Expert is easier to move around: four ready views (Aerial, Rows, Hillside and Close vine), smooth turning, moving and zooming, and a Reset button. A short help explains the touch, mouse and keyboard controls.', 'On phones the season panel folds away, so more of the vineyard shows. Vine growth is still an illustration, labelled as such, and Beginner is unchanged.']],
   ['23 December 2026', '10.150', ['28 areas on islands now have their pin on the right island or place, such as Kos, Ikaria, Thasos, Salina and Epomeo. The map opens on the area itself, and eight areas of Sardinia have a new photo to match.']],
   ['23 December 2026', '10.149', ['Every small satellite photo now shows its own area: islands and coasts fill the frame, and no area borrows a picture from another.', 'About 150 more areas have their name and pin on the map, and about 350 pages now give one clear grape count for each list.']],
   ['23 December 2026', '10.148', ['549 areas now have a small satellite photo of their own place. Before, the photo showed a neighbouring area or mostly sea.']],

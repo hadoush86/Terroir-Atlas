@@ -10,7 +10,7 @@
 // Run: node tests/vineyard_gate.mjs
 import fs from 'node:fs';
 import path from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 import { register } from 'node:module';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -58,7 +58,7 @@ ok(mainJs.includes('M.ensureAlive('), 'exitStudy() must call M.ensureAlive()');
 ok(mainJs.includes('tiles.dropGPU()'), 'enterStudy(vineyard) must drop cached DEM GPU textures before creating vineyard scene');
 
 // Small UI logic invariants in main.js
-const syncBody = mainJs.slice(mainJs.indexOf('function syncVineParcelBtn()'), mainJs.indexOf('function vineCameraPose('));
+const syncBody = mainJs.slice(mainJs.indexOf('function syncVineParcelBtn()'), mainJs.indexOf('// Camera of the 3D vineyard'));
 ok(syncBody.includes('vUI.sub.textContent =') && syncBody.includes('v.alt.label'), 'syncVineParcelBtn() must update header sub-label with active parcel variety');
 ok(mainJs.includes('const isMod = !!vs.bbch.modelled;'), 'setVineDay() must use authoritative vs.bbch.modelled');
 const playMatch = mainJs.match(/acc = \(acc \+ dt \* ([\d.]+)\) % 365/);
@@ -326,93 +326,152 @@ ok(seenGreen > 10 && seenDark > 10, `Veraison berries must show colour change in
 vine.dispose();
 
 // ---------------------------------------------------------------- 5. Viewport non-occlusion projection math & Mosel slope legibility
-const vinePose = (w, h, slopeDeg = 0) => {
-  const aspect = w / Math.max(1, h);
-  const phonePortrait = aspect < 0.78;
-  const midAspect = aspect >= 0.78 && aspect < 1.15;
-  const narrowMid = midAspect && w < 720;
-  const shortLandscape = h <= 500 && aspect > 1.3;
-  const steep = slopeDeg >= 8;
-  if (steep) {
-    const fov = phonePortrait ? 50 : narrowMid ? 46 : midAspect ? 44 : shortLandscape ? 48 : 44;
-    const toPos = phonePortrait
-      ? new THREE.Vector3(-0.75, 1.40, 5.60)
-      : midAspect
-        ? new THREE.Vector3(-1.00, 1.32, 5.30)
-        : shortLandscape
-          ? new THREE.Vector3(-1.10, 1.25, 6.40)
-          : new THREE.Vector3(-1.15, 1.28, 5.80);
-    const toTgt = phonePortrait
-      ? new THREE.Vector3(0.10, 0.78, -1.20)
-      : midAspect
-        ? new THREE.Vector3(0.15, 0.78, -1.40)
-        : shortLandscape
-          ? new THREE.Vector3(0.20, 0.76, -1.40)
-          : new THREE.Vector3(0.20, 0.80, -1.50);
-    return { fov, toPos, toTgt };
-  }
-  const fov = phonePortrait ? 47 : narrowMid ? 43 : midAspect ? 40 : shortLandscape ? 44 : 40;
-  const toPos = phonePortrait
-    ? new THREE.Vector3(-0.60, 1.34, 4.90)
-    : midAspect
-      ? new THREE.Vector3(-0.80, 1.28, 4.35)
-      : shortLandscape
-        ? new THREE.Vector3(-0.90, 1.20, 5.25)
-        : new THREE.Vector3(-0.90, 1.24, 4.65);
-  const toTgt = phonePortrait
-    ? new THREE.Vector3(0, 0.80, -0.40)
-    : midAspect
-      ? new THREE.Vector3(0, 0.82, -0.45)
-      : shortLandscape
-        ? new THREE.Vector3(0, 0.80, -0.45)
-        : new THREE.Vector3(0, 0.82, -0.45);
-  return { fov, toPos, toTgt };
-};
-const makeCam = (w, h, top, bottom, slopeDeg = 0) => {
-  const { fov, toPos, toTgt } = vinePose(w, h, slopeDeg);
+// The camera arithmetic is the visitor's own code (app/vinecam.js), not a copy of it.
+const Cam = await import(pathToFileURL(path.join(ROOT, 'app/vinecam.js')).href);
+const ground = slope => (x, z) => Vines.groundY(x, z, slope);
+const makeCam = (w, h, top, bottom, slopeDeg = 0, view = 'rows') => {
+  const { fov, toPos, toTgt } = Cam.vineCameraPose(view, { w, h, slopeDeg, groundY: ground(slopeDeg), top, bottom });
   const cam = new THREE.PerspectiveCamera(fov, w / h, 0.08, 240);
   cam.position.copy(toPos);
   cam.lookAt(toTgt);
   cam.updateMatrixWorld(true);
-  const dy = Math.max(-h * 0.28, Math.min(h * 0.36, (bottom - top) / 2));
-  cam.setViewOffset(w, h, 0, Math.round(dy), w, h);
+  cam.setViewOffset(w, h, 0, Math.round(Cam.centreShift(h, top, bottom)), w, h);
   cam.updateProjectionMatrix();
   return cam;
 };
-for (const [vp, w, h, top, bottom] of [
-  ['375x667', 375, 667, 88, 185],
-  ['390x844', 390, 844, 88, 185],
-  ['540x900', 540, 900, 84, 175],
-  ['822x900', 822, 900, 74, 150],
-  ['844x390', 844, 390, 44, 118],
-  ['1024x768', 1024, 768, 66, 145],
-  ['1280x720', 1280, 720, 66, 145],
-]) {
-  for (const [regLbl, slope] of [['bordeaux', cfgs['fr-bordeaux'].slopeDeg], ['mosel', cfgs['de-mosel'].slopeDeg]]) {
-    const cam = makeCam(w, h, top, bottom, slope);
-    const pts = [
-      ['trunk-base-left', -1.2, Vines.groundY(-1.2, 0, slope)],
-      ['soil-contact', 0, Vines.groundY(0, 0, slope)],
-      ['trunk-base-right', 1.2, Vines.groundY(1.2, 0, slope)],
-      ['fruiting-zone', 0, Vines.groundY(0, 0, slope) + 0.86],
-    ];
-    if (w >= 720) pts.unshift(['trunk-base-far-left', -2.4, Vines.groundY(-2.4, 0, slope)]);
-    for (const [ptLbl, px, py] of pts) {
-      const ndc = new THREE.Vector3(px, py, 0).project(cam);
-      const sy = ((1 - ndc.y) / 2) * h;
-      if (Math.abs(ndc.x) <= 1.0) {
-        ok(sy > top + 4 && sy < h - bottom - 4, `${vp} ${regLbl} ${ptLbl} occluded (sy=${sy.toFixed(1)}, clear=[${top + 4}, ${h - bottom - 4}])`);
-      }
+// panel heights as look.css sets them: folded on phones, open on tablets and computers; the last phone row has the notch
+// and home bar of an installed app
+const VIEWPORTS = [
+  ['320x568', 320, 568, 100, 102],
+  ['375x667', 375, 667, 100, 102],
+  ['390x844', 390, 844, 100, 102],
+  ['393x852 installed', 393, 852, 159, 136],
+  ['375x667 open', 375, 667, 100, 262],
+  ['540x900', 540, 900, 100, 102],
+  ['822x900', 822, 900, 102, 263],
+  ['667x375', 667, 375, 48, 60],
+  ['844x390', 844, 390, 48, 60],
+  ['1024x768', 1024, 768, 52, 213],
+  ['1280x720', 1280, 720, 52, 191],
+  ['1920x1080', 1920, 1080, 52, 191],
+];
+ok(Cam.VIEWS.map(v => v.label).join() === 'Aerial,Rows,Hillside,Close vine', 'The four preset views must be Aerial, Rows, Hillside, Close vine');
+const slopes = [['bordeaux', cfgs['fr-bordeaux'].slopeDeg], ['mosel', cfgs['de-mosel'].slopeDeg], ['flat', 0], ['steepest', 28]];
+for (const [vp, w, h, top, bottom] of VIEWPORTS) {
+  for (const [regLbl, slope] of slopes) {
+    const gy = ground(slope), o = { w, h, slopeDeg: slope, groundY: gy, top, bottom }, maxD = Cam.maxDistanceFor(o);
+    const seen = (cam, x, y, z, lbl, view, sidesToo = true) => {
+      const n = new THREE.Vector3(x, y, z).project(cam), sy = ((1 - n.y) / 2) * h;
+      if (!sidesToo && Math.abs(n.x) > 1) return;
+      ok(n.z < 1 && Math.abs(n.x) <= 1 && sy > top + 4 && sy < h - bottom - 4, `${vp} ${regLbl} ${view}: ${lbl} hidden (x=${n.x.toFixed(2)}, sy=${sy.toFixed(1)}, clear=[${top + 4}, ${h - bottom - 4}])`);
+    };
+    {
+      const cam = makeCam(w, h, top, bottom, slope);
+      for (const [lbl, px, up] of [['trunk-base-left', -1.2, 0], ['soil-contact', 0, 0], ['trunk-base-right', 1.2, 0], ['fruiting-zone', 0, 0.86]]) seen(cam, px, gy(px, 0) + up, 0, lbl, 'rows', false);
+    }
+    const near = makeCam(w, h, top, bottom, slope, 'close');
+    for (const dx of [-0.15, 0.15]) seen(near, Cam.CLOSE_X + dx, gy(Cam.CLOSE_X, 0) + 0.86, 0, 'bunches', 'close');
+    for (const view of ['aerial', 'hillside']) {
+      const cam = makeCam(w, h, top, bottom, slope, view);
+      for (const z of [0, -5, -10]) seen(cam, 0, gy(0, z) + 1, z, `row at ${z} m`, view);
+    }
+    for (const { id } of Cam.VIEWS) {
+      const p = Cam.vineCameraPose(id, o), a = p.toPos.clone(), t = p.toTgt.clone();
+      Cam.keepInBounds(a, t, gy, maxD, { r: a.distanceTo(t) });
+      ok(a.distanceTo(p.toPos) < 1e-6 && t.distanceTo(p.toTgt) < 1e-6, `${vp} ${regLbl} ${id}: the limits must leave a preset view where it is`);
     }
   }
 }
+// The view from above really is from above, and the hillside view shows the climb
+{
+  const phi = (v, slope) => { const p = Cam.vineCameraPose(v, { w: 1280, h: 720, slopeDeg: slope, groundY: ground(slope), top: 52, bottom: 191 }); return THREE.MathUtils.radToDeg(new THREE.Spherical().setFromVector3(p.toPos.clone().sub(p.toTgt)).phi); };
+  ok(phi('aerial', 0) < 12 && phi('hillside', 13) > 60 && phi('hillside', 13) < 80 && phi('rows', 0) > 80, 'View angles: aerial from above, hillside from the side, rows at eye level');
+}
+
+// ---------------------------------------------------------------- 5b. Moving around: main.js itself, with the real OrbitControls and a stand-in page
+{
+  const { OrbitControls } = await import(pathToFileURL(path.join(ROOT, 'vendor/three/OrbitControls.js')).href);
+  const src = mainJs.slice(mainJs.indexOf('// Camera of the 3D vineyard'), mainJs.indexOf('function populateVineUI(cfg)'));
+  const el = () => { const at = {}, cls = new Set(); return { at, hidden: false, textContent: '', dataset: {}, firstElementChild: { textContent: '' }, setAttribute: (k, v) => { at[k] = v; }, getAttribute: k => at[k],
+    classList: { toggle: (c, on) => (on ? cls.add(c) : cls.delete(c)), contains: c => cls.has(c) } }; };
+  const run = (slope, w, h, top, bottom, reduced) => {
+    const L = {}, on = (k, f) => { (L[k] ||= []).push(f); }, fire = (k, e) => [...(L[k] || [])].forEach(f => f(e));
+    const canvas = { ...el(), style: {}, clientWidth: w, clientHeight: h, addEventListener: on, removeEventListener: (k, f) => { L[k] = (L[k] || []).filter(x => x !== f); }, setPointerCapture() {}, releasePointerCapture() {},
+      getBoundingClientRect: () => ({ top: 0, left: 0, bottom: h, right: w, width: w, height: h }), getRootNode: () => ({ addEventListener() {}, removeEventListener() {} }), ownerDocument: { addEventListener() {}, removeEventListener() {} } };
+    const camera = new THREE.PerspectiveCamera(40, w / h, 0.001, 100); camera.position.set(0, 1, 3);
+    const controls = new OrbitControls(camera, canvas); controls.enableDamping = !reduced; controls.dampingFactor = 0.065;
+    const state = { study: true, studyKind: 'vineyard', vineView: 'rows', vineDrag: 'turn', vineMoved: false, vineFit: null, anim: null, vineCfg: { slopeDeg: slope }, vine: { groundY: ground(slope), scene: { fog: { near: 18, far: 122 } } } };
+    const vUI = { root: el(), top: { getBoundingClientRect: () => ({ bottom: top, top: 0, height: top }) }, dock: { getBoundingClientRect: () => ({ top: h - bottom, bottom: h, height: bottom }) }, views: Cam.VIEWS.map(v => { const b = el(); b.dataset.view = v.id; return b; }), drag: el(), hint: el(), more: el() };
+    vUI.hint.hidden = true;
+    let now = 0; const stage = {};
+    const api = new Function('THREE', 'Cam', 'state', 'canvas', 'camera', 'controls', 'vUI', 'reducedMotion', 'cancelAnim', 'frameVisible', 'requestRender', 'easeS', 'matchMedia', 'document', 'localStorage', 'performance', 'innerWidth', 'innerHeight', 'setTimeout', 'clearTimeout',
+      `${src}\nreturn { applyVineView, holdVineCamera, nudgeVine, setVineDrag, vineTouched, refitVine, onVineKey, showVineHint, hideVineHint, foldVineDock, vineMotion };`)(
+      THREE, Cam, state, canvas, camera, controls, vUI, () => reduced, () => { state.anim = null; }, () => camera.updateProjectionMatrix(), () => {}, k => k * k * (3 - 2 * k),
+      q => ({ matches: /max-width/.test(q) ? w <= 719 || h <= 500 : w <= 719, addEventListener() {} }), { getElementById: () => ({ addEventListener: (k, f) => { stage[k] = f; } }) }, { setItem() {} }, { now: () => now }, w, h, () => 1, () => {});
+    controls.addEventListener('start', api.vineTouched);
+    const gy = ground(slope); let jump = 0, lowest = 9, prev = null, prevT = null;
+    const frames = n => { for (let i = 0; i < n; i++) { now += 16.67; if (state.anim) state.anim(now); if (api.vineMotion.busy) api.vineMotion.step(16.67, camera.position, controls.target, reduced); if (controls.enableDamping) controls.update(); api.holdVineCamera();
+      lowest = Math.min(lowest, camera.position.y - Cam.floorAt(camera.position.x, camera.position.z, gy)); const d = camera.position.distanceTo(controls.target);
+      if (prev) jump = Math.max(jump, prev.distanceTo(camera.position) / Math.max(d, 1)); prev = camera.position.clone(); prevT = controls.target.clone(); } };
+    const ptr = (type, id, x, y, o = {}) => fire(type, { pointerId: id, pointerType: 'touch', pageX: x, pageY: y, clientX: x, clientY: y, button: 0, preventDefault() {}, ...o });
+    const drag = (dx, dy, o = {}) => { ptr('pointerdown', 1, w / 2, h / 2, o); for (let i = 1; i <= 12; i++) { ptr('pointermove', 1, w / 2 + (dx * i) / 12, h / 2 + (dy * i) / 12, o); frames(1); } ptr('pointerup', 1, w / 2 + dx, h / 2 + dy, o); frames(60); };
+    const pinch = f => { const r0 = 60; ptr('pointerdown', 1, w / 2 - r0, h / 2); ptr('pointerdown', 2, w / 2 + r0, h / 2); for (let i = 1; i <= 12; i++) { const r = r0 * (1 + ((f - 1) * i) / 12); ptr('pointermove', 1, w / 2 - r, h / 2); ptr('pointermove', 2, w / 2 + r, h / 2); frames(1); } ptr('pointerup', 1, 0, 0); ptr('pointerup', 2, 0, 0); frames(60); };
+    return { api, state, camera, controls, vUI, frames, drag, pinch, stage, canvas, key: (key, o = {}) => api.onVineKey({ key, target: {}, preventDefault() {}, ...o }), get jump() { return jump; }, clearJump() { jump = 0; prev = null; }, get lowest() { return lowest; }, dist: () => camera.position.distanceTo(controls.target) };
+  };
+  for (const [lbl, slope, w, h, top, bottom] of [['phone Mosel', cfgs['de-mosel'].slopeDeg, 390, 844, 100, 102], ['desktop Bordeaux', cfgs['fr-bordeaux'].slopeDeg, 1280, 720, 52, 191]]) {
+    for (const reduced of [false, true]) {
+      const t = run(slope, w, h, top, bottom, reduced), tag = `${lbl}${reduced ? ' reduced motion' : ''}`;
+      const at = id => { const p = Cam.vineCameraPose(id, { w, h, slopeDeg: slope, groundY: ground(slope), top, bottom }); return t.camera.position.distanceTo(p.toPos) < 1e-3 && t.controls.target.distanceTo(p.toTgt) < 1e-3 && Math.abs(t.camera.fov - p.fov) < 1e-6; };
+      t.api.applyVineView('rows', false); t.frames(2); ok(at('rows'), `${tag}: opens in Rows`);
+      for (const a of Cam.VIEWS) for (const b of Cam.VIEWS) {
+        t.api.applyVineView(a.id, true); t.frames(reduced ? 1 : 70); t.clearJump(); t.api.applyVineView(b.id, true); t.frames(reduced ? 1 : 70);
+        ok(at(b.id) && !t.state.anim, `${tag}: ${a.id} to ${b.id} must arrive exactly`);
+        if (!reduced) ok(t.jump < 0.16, `${tag}: ${a.id} to ${b.id} jumps ${t.jump.toFixed(2)} of its distance in one frame`);
+        ok(t.vUI.views.filter(v => v.at['aria-pressed'] === 'true').length === 1 && t.vUI.views.find(v => v.at['aria-pressed'] === 'true').dataset.view === b.id, `${tag}: exactly the chosen view must read as pressed`);
+      }
+      // drags, pinches, buttons and keys in every view: they answer, stay in bounds, and Reset undoes them
+      for (const v of Cam.VIEWS) {
+        const back = () => { t.api.applyVineView(v.id, true); t.frames(reduced ? 1 : 70); ok(at(v.id), `${tag} ${v.id}: reset must come back exactly`); };
+        back();
+        const p0 = t.camera.position.clone(), g0 = t.controls.target.clone(); t.drag(w * 0.25, 0);
+        ok((v.drag === 'move') === (g0.distanceTo(t.controls.target) > 0.05), `${tag} ${v.id}: one finger must ${v.drag}`); ok(p0.distanceTo(t.camera.position) > 0.05, `${tag} ${v.id}: a drag must answer`); back();
+        const d0 = t.dist(); t.pinch(1.8); ok(t.dist() < d0 * 0.8, `${tag} ${v.id}: spreading two fingers must zoom in (${d0.toFixed(2)} to ${t.dist().toFixed(2)})`); back();
+        t.pinch(0.6); ok(t.dist() > d0 * 1.1, `${tag} ${v.id}: pinching must zoom out`); back();
+        t.api.nudgeVine({ zoom: -0.34 }); t.frames(reduced ? 1 : 60); ok(Math.abs(t.dist() / d0 - Math.exp(-0.34)) < 0.02, `${tag} ${v.id}: the + button must zoom one step (${(t.dist() / d0).toFixed(3)})`);
+        t.key('ArrowLeft'); t.key('ArrowUp'); t.frames(40); t.key('ArrowRight', { shiftKey: true }); t.frames(40); t.key('0'); t.frames(reduced ? 1 : 70); ok(at(v.id), `${tag} ${v.id}: key 0 must reset`);
+        t.stage.wheel({ target: t.canvas, deltaY: -300, deltaMode: 0, preventDefault() {}, stopPropagation() {} }); t.frames(60); ok(t.dist() < d0 * 0.9, `${tag} ${v.id}: scrolling must zoom`);
+        for (const [dx, dy] of [[0, 600], [0, -900], [700, 300], [-1500, -200]]) { t.drag(dx, dy); t.api.setVineDrag(t.state.vineDrag === 'move' ? 'turn' : 'move'); }
+        for (let i = 0; i < 14; i++) { t.api.nudgeVine({ zoom: -0.34 }); t.frames(6); } t.frames(60);
+        for (let i = 0; i < 30; i++) { t.api.nudgeVine({ zoom: 0.34 }); t.frames(6); } t.frames(60);
+        const g = t.controls.target; ok(Math.abs(g.x) <= Cam.BLOCK.half + 1e-6 && g.z <= 2.2 + 1e-6 && g.z >= Cam.BLOCK.back - 0.81 && t.dist() <= t.controls.maxDistance + 1e-6, `${tag} ${v.id}: the visitor must stay on the parcel`);
+        back();
+      }
+      ok(t.lowest > -0.02, `${tag}: the camera must never go under the soil or into the leaves (${t.lowest.toFixed(2)} m)`);
+      // folding and turning the phone refit an untouched view only
+      t.api.foldVineDock(); ok(t.vUI.root.classList.contains('folded') === (w <= 719), `${tag}: the season panel starts folded on phones only`);
+      t.key('2'); t.frames(reduced ? 1 : 70); t.canvas.clientWidth = h; t.canvas.clientHeight = w; t.api.refitVine(); t.frames(reduced ? 1 : 70);
+      ok(!t.state.vineMoved && t.state.vineFit.w === h, `${tag}: turning the screen must fit the view again`);
+      t.api.showVineHint(); ok(!t.vUI.hint.hidden && /turn/.test(t.vUI.hint.firstElementChild.textContent) && (w > 719) === /Keys/.test(t.vUI.hint.firstElementChild.textContent), `${tag}: the tip must fit the device`);
+    }
+  }
+}
+// Reachable controls, no blur over the moving picture, Expert only, stored for offline
+const vineCss = lookCss.slice(lookCss.indexOf('/* ta-v10-151'), lookCss.indexOf('#gl-fallback { position'));
+for (const c of ['v-zoom-in', 'v-zoom-out', 'v-drag', 'v-reset', 'v-help', 'v-view', 'v-more']) ok(mainJs.includes(c), `main.js must offer .${c}`);
+ok(/\.v-btn \{[^}]*width: 48px; height: 48px/.test(vineCss) && /\.v-view \{[^}]*min-height: 44px/.test(vineCss) && /\.v-play \{[^}]*width: 44px; height: 44px/.test(vineCss) && /\.v-back \{[^}]*min-height: 44px/.test(vineCss), 'Vineyard buttons must be at least 44 px');
+ok(!/(?<!-webkit-)backdrop-filter:\s*blur/.test(vineCss), 'Vineyard panels must not blur the moving picture');
+ok(!/#(?:f6d58a|f2c862|e4c483)|228, 196, 131/i.test(vineCss), 'Vineyard panels must not use golden or yellow marks');
+ok([...vineCss.matchAll(/font: \d+ ([\d.]+)px|font-size: ([\d.]+)px/g)].every(m => +(m[1] || m[2]) >= 11), 'Vineyard text must be at least 11 px');
+ok(fs.readFileSync(path.join(ROOT, 'sw.js'), 'utf8').includes("'app/vinecam.js'"), 'sw.js must store app/vinecam.js for offline use');
+ok(/className = 'expert-only'/.test(mainJs.slice(mainJs.indexOf('function ensureVineUI()'))) && /async function enterStudy\([^\n]*\n\s*if \(!isExpert\(\)/.test(mainJs), 'The 3D vineyard must stay Expert only');
+ok((mainJs.match(/createVineyardScene\(/g) || []).length === 2 && !/createVineyardScene/.test(immJs), 'One reusable vineyard scene, opened from main.js only (first opening and theme change)');
 // Mosel default view slope legibility & dry-stone slate terraces
 const moselSlope = cfgs['de-mosel'].slopeDeg;
 const moselVineCheck = Vines.createVineyardScene({ south: false, slopeDeg: moselSlope, dark: false });
 const terracesGrp = moselVineCheck.scene.getObjectByName('terraces');
 ok(!!terracesGrp && terracesGrp.children.length > 0 && !!moselVineCheck.scene.getObjectByName('slateTerraceWalls'), 'Mosel steep slope scene must include dry-stone slate terrace walls');
 moselVineCheck.dispose();
-const moselCam = makeCam(1024, 768, 66, 145, moselSlope);
+const moselCam = makeCam(1024, 768, 52, 213, moselSlope);
 const pRowL = new THREE.Vector3(-2.4, Vines.groundY(-2.4, 0, moselSlope), 0).project(moselCam);
 const pRowR = new THREE.Vector3(2.4, Vines.groundY(2.4, 0, moselSlope), 0).project(moselCam);
 const pNear = new THREE.Vector3(0, Vines.groundY(0, 0, moselSlope), 0).project(moselCam);
@@ -479,4 +538,4 @@ if (fail.length) {
   console.error(`Vineyard gate FAILED (${fail.length}):\n` + fail.join('\n'));
   process.exit(1);
 }
-console.log('Vineyard gate: passed (ta-v10-81: grounding/normals/raycast, Mosel slate terraces & slope, dense non-black leaves, smooth 8-sided berries, <80k tris, 375–1280px framing, Places mask/eager, narrow dark contrast, 25-cycle dispose, lazy GL + GPU recovery, harvest/badge/parcel/pause logic, Beginner labels, negative price test).');
+console.log('Vineyard gate: passed (ta-v10-81: grounding/normals/raycast, Mosel slate terraces & slope, dense non-black leaves, smooth 8-sided berries, <80k tris, 375–1280px framing, Places mask/eager, narrow dark contrast, 25-cycle dispose, lazy GL + GPU recovery, harvest/badge/parcel/pause logic, Beginner labels, negative price test; ta-v10-151: four views on 12 screens and 4 slopes, touch/mouse/wheel/keys on real OrbitControls, limits, reset, reduced motion, fold, 44 px buttons).');

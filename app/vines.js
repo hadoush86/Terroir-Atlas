@@ -17,6 +17,7 @@ export const VINES = 7;
 export const SPACING = 1.2;
 export const ROW_GAP = 2.0;
 export const DEPTH_ROWS = 5; // rows at z = -2.0, -4.0, -6.0, -8.0, -10.0 m
+const DEPTH_HALF = 12, DEPTH_BAY = 2.4, DEPTH_BAYS = 10; // every row behind runs 24 m, so the block reads as a real parcel from the air
 export const SHOOTS_PER_VINE = 8;
 export const LATERALS_PER_VINE = 4;
 export const NODES = 8;
@@ -24,7 +25,7 @@ export const BERRIES_PER_BUNCH = 16;
 export const FLORETS_PER_PANICLE = 20;
 export const FALLEN_LEAVES = 84;
 const CORDON_Y = 0.78;
-const POST_XS = [-3.0, -1.5, 0.0, 1.5, 3.0];
+const POST_XS = [-1.8, 1.8]; // between the vines, so no post hides a trunk
 
 const Y_AXIS = new THREE.Vector3(0, 1, 0);
 const M4 = new THREE.Matrix4();
@@ -456,11 +457,10 @@ function makeGroundTexture(slopeDeg = 1.5, south = false) {
   // Depth rows posts & trunks
   for (let row = 1; row <= DEPTH_ROWS; row++) {
     const rz = -row * ROW_GAP;
-    const xStart = -6.5 - row * 1.8;
-    const xEnd = 6.5 + row * 1.8;
-    for (let x = xStart; x <= xEnd; x += 2.4) {
+    for (let i = 0; i <= DEPTH_BAYS; i++) {
+      const x = -DEPTH_HALF + i * DEPTH_BAY;
       drawContactAndShadow(x, rz, 0.14, 0.12, 0.95, 0.48);
-      if (x + 2.4 <= xEnd) {
+      if (i < DEPTH_BAYS) {
         drawContactAndShadow(x + 0.6, rz, 0.14, 0.12, 0.85, 0.44);
         drawContactAndShadow(x + 1.8, rz, 0.14, 0.12, 0.85, 0.44);
       }
@@ -615,11 +615,13 @@ export function createVineyardScene({ south = false, slopeDeg = 1.5, dark = fals
   const heroXMin = -((VINES - 1) * SPACING) / 2 - 0.65; // -4.25
   const heroXMax = ((VINES - 1) * SPACING) / 2 + 0.65;  // +4.25
 
-  // Tilled soil contact mound geometries
-  const postMoundGeo = new THREE.CylinderGeometry(0.055, 0.17, 0.05, 8);
-  const trunkMoundGeo = new THREE.CylinderGeometry(0.065, 0.20, 0.055, 8);
+  // Soil mounds and front-row wires are gathered here and drawn as one mesh each (ta-v10-151: fewer draw calls)
+  const moundGeos = [];
+  const wireGeos = [];
+  const postMoundGeo = new THREE.CylinderGeometry(0.055, 0.17, 0.05, 8, 1, true);
+  const trunkMoundGeo = new THREE.CylinderGeometry(0.065, 0.20, 0.055, 8, 1, true);
 
-  // 5 weathered dark-chestnut interior posts planted 35 cm deep below groundY
+  // Weathered dark-chestnut interior posts planted 35 cm deep below groundY
   for (const px of POST_XS) {
     const gy = groundY(px, 0, slopeDeg);
     const pH = 2.15;
@@ -627,9 +629,7 @@ export function createVineyardScene({ south = false, slopeDeg = 1.5, dark = fals
     const pm = new THREE.Mesh(pGeo, postMat);
     pm.position.set(px, gy - 0.35 + pH / 2, 0);
     postsGroup.add(pm);
-    const mound = new THREE.Mesh(postMoundGeo, moundMat);
-    mound.position.set(px, gy + 0.008, 0);
-    moundsGroup.add(mound);
+    moundGeos.push(postMoundGeo.clone().translate(px, gy + 0.008, 0));
   }
 
   // 2 end anchor posts with diagonal timber struts & guy wires planted 35 cm deep
@@ -641,9 +641,7 @@ export function createVineyardScene({ south = false, slopeDeg = 1.5, dark = fals
     endP.position.set(ex, gy - 0.35 + eH / 2, 0);
     endP.rotation.z = -sign * 0.10;
     postsGroup.add(endP);
-    const eMound = new THREE.Mesh(postMoundGeo, moundMat);
-    eMound.position.set(ex, gy + 0.008, 0);
-    moundsGroup.add(eMound);
+    moundGeos.push(postMoundGeo.clone().translate(ex, gy + 0.008, 0));
 
     const sxBase = ex - sign * 0.72;
     const strutCurve = new THREE.CatmullRomCurve3([
@@ -656,7 +654,7 @@ export function createVineyardScene({ south = false, slopeDeg = 1.5, dark = fals
       new THREE.Vector3(ex + sign * 0.08, gy + 1.56, 0),
       new THREE.Vector3(ax, groundY(ax, 0, slopeDeg) - 0.12, 0),
     ]);
-    wiresGroup.add(new THREE.Mesh(new THREE.TubeGeometry(guyCurve, 2, 0.0024, 4, false), wireTubeMat));
+    wireGeos.push(new THREE.TubeGeometry(guyCurve, 2, 0.0024, 4, false));
   }
 
   // 3D galvanized trellis wire tubes passing straight through posts (never floating hairlines)
@@ -667,8 +665,7 @@ export function createVineyardScene({ south = false, slopeDeg = 1.5, dark = fals
       const wx = mix(heroXMin, heroXMax, i / 10);
       pts.push(new THREE.Vector3(wx, groundY(wx, 0, slopeDeg) + wy, wz));
     }
-    const wGeo = new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 16, 0.0024, 4, false);
-    wiresGroup.add(new THREE.Mesh(wGeo, wireTubeMat));
+    wireGeos.push(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 16, 0.0024, 4, false));
   }
 
   // Subdivided terrain-conforming seasonal canopy cast shadow decal (white material * dark RGBA canvas)
@@ -713,9 +710,7 @@ export function createVineyardScene({ south = false, slopeDeg = 1.5, dark = fals
       100 + v * 13, 0x624a36, 0x3b2c20, 0.36
     ));
     // Tilled soil contact mound wrapping trunk base
-    const tMound = new THREE.Mesh(trunkMoundGeo, moundMat);
-    tMound.position.set(vx, gy + 0.008, 0);
-    moundsGroup.add(tMound);
+    moundGeos.push(trunkMoundGeo.clone().translate(vx, gy + 0.008, 0));
 
     // Continuous bilateral cordon arms spanning to ±0.59 m along fruiting wire
     for (const dir of [-1, 1]) {
@@ -792,6 +787,9 @@ export function createVineyardScene({ south = false, slopeDeg = 1.5, dark = fals
   const cordonsMesh = new THREE.Mesh(mergeGeometries(cordonGeos), barkMat);
   cordonsMesh.name = 'heroCordons';
   cordonsGroup.add(cordonsMesh);
+  wiresGroup.add(new THREE.Mesh(mergeGeometries(wireGeos), wireTubeMat));
+  moundsGroup.add(new THREE.Mesh(mergeGeometries(moundGeos), moundMat));
+  postMoundGeo.dispose(); trunkMoundGeo.dispose();
 
   // Fallen autumn leaf positions resting cleanly on the ground strip
   for (let i = 0; i < FALLEN_LEAVES; i++) {
@@ -896,18 +894,18 @@ export function createVineyardScene({ south = false, slopeDeg = 1.5, dark = fals
   const depthPostMatrices = [];
   const depthWoodMatrices = [];
   const depthCanopyAnchors = [];
+  const depthWirePts = [];
   const dr = rng(777);
   for (let row = 1; row <= DEPTH_ROWS; row++) {
     const rz = -row * ROW_GAP;
-    const xStart = -6.5 - row * 1.8;
-    const xEnd = 6.5 + row * 1.8;
-    const step = 2.4;
-    for (let x = xStart; x <= xEnd; x += step) {
+    const xStart = -DEPTH_HALF, xEnd = DEPTH_HALF;
+    for (let i = 0; i <= DEPTH_BAYS; i++) {
+      const x = xStart + i * DEPTH_BAY;
       const gy = groundY(x, rz, slopeDeg);
       const pH = 2.10;
       M4.compose(P.set(x, gy - 0.35 + pH / 2, rz), Q.identity(), S.set(0.046, pH, 0.046));
       depthPostMatrices.push(M4.clone());
-      if (x + step <= xEnd) {
+      if (i < DEPTH_BAYS) {
         for (const ox of [0.6, 1.8]) {
           const tx = x + ox;
           const tgy = groundY(tx, rz, slopeDeg);
@@ -920,13 +918,11 @@ export function createVineyardScene({ south = false, slopeDeg = 1.5, dark = fals
         }
       }
     }
-    const wPts = [];
-    for (let i = 0; i <= 8; i++) {
-      const wx = mix(xStart, xEnd, i / 8);
-      wPts.push(new THREE.Vector3(wx, groundY(wx, rz, slopeDeg) + CORDON_Y, rz));
+    for (let i = 0; i < DEPTH_BAYS; i++) {
+      for (const wx of [xStart + i * DEPTH_BAY, xStart + (i + 1) * DEPTH_BAY]) depthWirePts.push(new THREE.Vector3(wx, groundY(wx, rz, slopeDeg) + CORDON_Y, rz));
     }
-    depthGroup.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(wPts), depthWireMat));
   }
+  depthGroup.add(new THREE.LineSegments(new THREE.BufferGeometry().setFromPoints(depthWirePts), depthWireMat));
   const dPostMesh = new THREE.InstancedMesh(new THREE.CylinderGeometry(1, 1.12, 1, 5, 1, true), postMat, depthPostMatrices.length);
   depthPostMatrices.forEach((m, i) => dPostMesh.setMatrixAt(i, m));
   dPostMesh.instanceMatrix.needsUpdate = true;
@@ -953,8 +949,8 @@ export function createVineyardScene({ south = false, slopeDeg = 1.5, dark = fals
     };
     for (let row = 1; row <= DEPTH_ROWS; row++) {
       const wz = -(row - 0.5) * ROW_GAP;
-      const xStart = -6.5 - row * 1.6;
-      const xEnd = 6.5 + row * 1.6;
+      const xStart = -DEPTH_HALF - 0.6;
+      const xEnd = DEPTH_HALF + 0.6;
       for (let i = 0; i < segs; i++) {
         const x0 = mix(xStart, xEnd, i / segs);
         const x1 = mix(xStart, xEnd, (i + 1) / segs);
@@ -1050,8 +1046,6 @@ export function createVineyardScene({ south = false, slopeDeg = 1.5, dark = fals
       if (st.budSwelling > 0.65 && !st.pruned) C.lerp(PALETTE.budGreen, (st.budSwelling - 0.65) / 0.35);
       budMesh.setColorAt(i, C);
     }
-    budMesh.instanceMatrix.needsUpdate = true;
-    if (budMesh.instanceColor) budMesh.instanceColor.needsUpdate = true;
 
     // 2. Shoots, dense non-black layered 3D leaves, tendrils, peduncles, floral panicles & smooth bunches
     for (const sh of shoots) {
@@ -1245,17 +1239,18 @@ export function createVineyardScene({ south = false, slopeDeg = 1.5, dark = fals
       }
     }
 
-    for (const m of [segMesh, leafMesh, fallenMesh, tendrilMesh, pedMesh, floretMesh, berryMesh, dCanopyMesh]) {
+    for (const m of [segMesh, budMesh, leafMesh, fallenMesh, tendrilMesh, pedMesh, floretMesh, berryMesh, dCanopyMesh]) {
+      packVisible(m);
       m.instanceMatrix.needsUpdate = true;
       if (m.instanceColor) m.instanceColor.needsUpdate = true;
     }
 
-    stats.activeShoots = countVisible(segMesh);
-    stats.activeLeaves = countVisible(leafMesh);
+    stats.activeShoots = segMesh.count;
+    stats.activeLeaves = leafMesh.count;
     stats.activeFallen = fCount;
-    stats.activeTendrils = countVisible(tendrilMesh);
-    stats.activeFlorets = countVisible(floretMesh);
-    stats.activeBerries = countVisible(berryMesh);
+    stats.activeTendrils = tendrilMesh.count;
+    stats.activeFlorets = floretMesh.count;
+    stats.activeBerries = berryMesh.count;
     return stats;
   }
 
@@ -1279,12 +1274,15 @@ export function createVineyardScene({ south = false, slopeDeg = 1.5, dark = fals
   return { scene, update, dispose, stats, groundY: (x, z) => groundY(x, z, slopeDeg) };
 }
 
-function countVisible(instMesh) {
-  const arr = instMesh.instanceMatrix.array;
+/** Move the parts that show today to the front and draw only those: hidden parts cost the graphics chip nothing. */
+function packVisible(m) {
+  const a = m.instanceMatrix.array, c = m.instanceColor.array, max = a.length / 16;
   let n = 0;
-  for (let i = 0; i < instMesh.count; i++) {
+  for (let i = 0; i < max; i++) {
     const o = i * 16;
-    if (Math.abs(arr[o]) + Math.abs(arr[o + 5]) + Math.abs(arr[o + 10]) > 1e-6) n++;
+    if (Math.abs(a[o]) + Math.abs(a[o + 5]) + Math.abs(a[o + 10]) <= 1e-6) continue;
+    if (n !== i) { a.copyWithin(n * 16, o, o + 16); c.copyWithin(n * 3, i * 3, i * 3 + 3); }
+    n++;
   }
-  return n;
+  m.count = n;
 }
