@@ -13,8 +13,18 @@
   "register_id": "PDO-IT-A0468",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1971,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/22779",
+     "title": "Custoza: single document (in Italian)",
+     "publisher": "European Commission, DG AGRI (eAmbrosia)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "DOC recognised by the decree of 8 February 1971, named in the EU file."
   },
   "governing_body": null,
   "eu_protection_date": "1973-09-18",
@@ -93,7 +103,7 @@
    "riesling-weiss"
   ],
   "unresolved": [],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It names Malvasia without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
+  "note": "At least 70% comes from four grapes: Garganega, Trebbiano Toscano, Bianca Fernanda, which is Cortese, and Friulano, called Trebbianello here. None of them may pass 45%. Others, such as Malvasia, Riesling, Pinot Bianco, Chardonnay and Manzoni Bianco, may add up to 30%.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -135,22 +145,15 @@
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [
    "garganega",
-   "cortese",
-   "chardonnay-blanc",
-   "manzoni-bianco",
-   "malvasia-bianca-lunga",
    "trebbiano-toscano",
-   "friulano",
-   "welschriesling",
-   "pinot-blanc"
+   "cortese"
   ],
   "principal_source": {
-   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-   "title": "eAmbrosia single document PDO-IT-A0468",
-   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
-   "accessed": "2026-12-13",
-   "tier": "official",
-   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0468_sd0.txt."
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/22779",
+   "title": "Custoza: single document (in Italian)",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-22",
+   "tier": "official"
   },
   "named_as": {
    "malvasia-bianca": "Malvasia",
@@ -168,9 +171,34 @@
   ],
   "rules": {
    "max_yield_kg_ha": 13000.0,
-   "irrigation": "allowed"
+   "irrigation": "allowed",
+   "ageing": [
+    {
+     "term": "Superiore",
+     "rule": "At least 5 months, counted from 1 November of the harvest year"
+    },
+    {
+     "term": "Riserva",
+     "rule": "At least 12 months, counted the same way"
+    },
+    {
+     "term": "Passito",
+     "rule": "Sold from 1 September after the harvest"
+    },
+    {
+     "term": "Yield",
+     "rule": "At most 97.5 hl per hectare, and 78 for Superiore"
+    }
+   ]
   },
   "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/22779",
+    "title": "Custoza: single document (in Italian)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
     "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
@@ -220,13 +248,49 @@
   }
  },
  "gaps": {
-  "items": [
+  "items": [],
+  "checks": [],
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "The Romans already grew vines in these hills. Garganega is named here in 1495. Two battles for a free Italy were fought at Custoza, in 1848 and 1866. A study of 1939 marked out the wine area, the DOC came in 1971, and the growers formed their consortium in 1972. The wine was long sold as Bianco di Custoza, and both names are still allowed.",
+  "key_dates": [
    {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
+    "year": 1495,
+    "event": "Garganega is named here"
+   },
+   {
+    "year": 1848,
+    "event": "First battle of Custoza"
+   },
+   {
+    "year": 1866,
+    "event": "Second battle of Custoza"
+   },
+   {
+    "year": 1971,
+    "event": "Custoza becomes a DOC (8 February)"
+   },
+   {
+    "year": 1972,
+    "event": "The growers form a consortium"
    }
   ],
-  "checks": [],
-  "checked": "2026-12-15"
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/22779",
+    "title": "Custoza: single document (in Italian)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.thedrinksbusiness.com/2022/04/spotlight-consorzio-custoza/",
+    "title": "Spotlight: Consorzio Custoza",
+    "publisher": "The Drinks Business",
+    "accessed": "2026-12-22",
+    "tier": "reliable"
+   }
+  ]
  }
 }

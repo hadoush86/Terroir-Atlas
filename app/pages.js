@@ -103,6 +103,7 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['23 December 2026', '10.125', ['Nine new Italian guides: Dogliani, Ghemme, Gattinara, Oltrepò Pavese, Collio, Alto Adige, Trentino, Bardolino and Custoza.', 'Search: the list for a full name such as Dolcetto d’Asti now appears at once, with that area first.']],
   ['23 December 2026', '10.124', ['Clean English for the last 42 Italian areas, among them Atina, Grance Senesi, Costa Viola, Frusinate, Valcamonica and Val di Magra: the official wine and place texts are rewritten in plain words, with the original one tap below. Italy is now finished.']],
   ['23 December 2026', '10.123', ['Clean English for 90 more Italian areas, among them Colli Albani, Velletri, Cesanese di Olevano Romano, Avola, Colli Perugini, Friuli Annia, Rubicone and Paestum: the official wine and place texts are rewritten in plain words, with the original one tap below.']],
   ['23 December 2026', '10.122', ['Clean English for 90 more Italian areas, among them Emilia, Marche, Campania, Alghero, Cagliari, Brindisi, Locorotondo and Torgiano: the official wine and place texts are rewritten in plain words, with the original one tap below.']],

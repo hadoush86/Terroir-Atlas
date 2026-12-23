@@ -18,8 +18,18 @@
   "register_id": "PDO-IT-A0293",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1975,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/21873",
+     "title": "Alto Adige: single document (in Italian)",
+     "publisher": "European Commission, DG AGRI (eAmbrosia)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "DOC recognised by the decree of 14 April 1975, named in the EU file."
   },
   "governing_body": null,
   "eu_protection_date": "1976-03-29",
@@ -123,7 +133,7 @@
     "why": "ambiguous: [10823, 10825]"
    }
   ],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in the region in a minor share, which are not listed here. It names Schiava without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
+  "note": "The rules allow some twenty grapes. The three shown first, Schiava, Lagrein and Gewürztraminer, are the ones the growers call native. A wine named after a grape holds at least 85% of it. Schiava stands for a small family of grapes.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -174,35 +184,16 @@
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [
-   "cabernet-sauvignon",
-   "cabernet-franc",
-   "kerner",
-   "chardonnay-blanc",
-   "mueller-thurgau-weiss",
-   "muscat-a-petits-grains-roses",
-   "moscato-giallo",
-   "merlot-noir",
-   "malvasia-22968",
-   "lagrein",
-   "silvaner-gruen",
    "schiava-grossa",
-   "schiava-grigia",
-   "schiava-gentile",
-   "sauvignon-blanc",
-   "veltliner-gruen",
-   "gewuerztraminer",
-   "riesling-weiss",
-   "pinot-noir",
-   "pinot-gris",
-   "pinot-blanc"
+   "lagrein",
+   "gewuerztraminer"
   ],
   "principal_source": {
-   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-   "title": "eAmbrosia single document PDO-IT-A0293",
-   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
-   "accessed": "2026-12-13",
-   "tier": "official",
-   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0293_sd0.txt."
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/21873",
+   "title": "Alto Adige: single document (in Italian)",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-22",
+   "tier": "official"
   },
   "principal_unresolved": [
    "RIESLING ITALICO B."
@@ -227,9 +218,30 @@
   "rules": {
    "max_yield_kg_ha": 14000.0,
    "min_planting_density_vines_ha": 3300.0,
-   "irrigation": "allowed"
+   "irrigation": "allowed",
+   "ageing": [
+    {
+     "term": "Riserva",
+     "rule": "At least 24 months, counted from 1 October of the harvest year"
+    },
+    {
+     "term": "Sparkling",
+     "rule": "At least 15 months in the bottle, or 36 for Riserva"
+    },
+    {
+     "term": "Passito",
+     "rule": "Sold from 1 June of the year after the harvest"
+    }
+   ]
   },
   "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/21873",
+    "title": "Alto Adige: single document (in Italian)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
     "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
@@ -315,13 +327,60 @@
      "Alto Adige Schiava: Schiava"
     ],
     "why": "The specification names them for that wine, but each fits no single variety in VIVC."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1976-03-29; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
-  "checked": "2026-12-15"
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "The Romans came in 15 BC, and monasteries grew vines here from the 8th century. The abbey of Novacella has been active since 1142, and a vine planted in 1601 still gives grapes. Around 1850, grapes from Burgundy arrived. The first co-operative cellar opened in Andriano in 1893. In 1910 there were about 10,000 hectares of vines, almost twice as many as today. The land passed from Austria to Italy after the First World War. The DOC came in 1975.",
+  "key_dates": [
+   {
+    "year": 1142,
+    "event": "The abbey of Novacella begins"
+   },
+   {
+    "year": 1850,
+    "event": "Grapes from Burgundy arrive (about 1850)"
+   },
+   {
+    "year": 1893,
+    "event": "First co-operative cellar, in Andriano"
+   },
+   {
+    "year": 1975,
+    "event": "Alto Adige becomes a DOC (14 April)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/21873",
+    "title": "Alto Adige: single document (in Italian)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.bolzano-bozen.it/images/pdf/alto-adige-wines-leaf-through.pdf",
+    "title": "Alto Adige wines (brochure, 2018)",
+    "publisher": "Alto Adige Wine / IDM Südtirol",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.decanter.com/wine/alto-adige-for-winelovers-482909/",
+    "title": "Alto Adige for wine lovers",
+    "publisher": "Decanter",
+    "accessed": "2026-12-22",
+    "tier": "reliable"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/South_Tyrol",
+    "title": "South Tyrol",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-22",
+    "tier": "secondary"
+   }
+  ]
  }
 }

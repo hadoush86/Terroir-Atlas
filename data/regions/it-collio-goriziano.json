@@ -16,8 +16,18 @@
   "register_id": "PDO-IT-A0908",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1968,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/28455",
+     "title": "Collio Goriziano o Collio: single document (in Italian)",
+     "publisher": "European Commission, DG AGRI (eAmbrosia)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "DOC recognised by the decree of 24 May 1968, named in the EU file."
   },
   "governing_body": null,
   "eu_protection_date": "1973-09-18",
@@ -104,7 +114,7 @@
    "welschriesling"
   ],
   "unresolved": [],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It names Malvasia without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
+  "note": "The first Collio Bianco was a blend of Friulano, Ribolla Gialla and Malvasia Istriana. Today any listed white grape may go into the blend, and most grapes can give their own name to a wine.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -154,30 +164,16 @@
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [
-   "cabernet-sauvignon",
-   "cabernet-franc",
-   "chardonnay-blanc",
-   "carmenere",
-   "mueller-thurgau-weiss",
-   "merlot-noir",
-   "malvasia-istriana",
-   "sauvignon-blanc",
-   "gewuerztraminer",
    "friulano",
-   "riesling-weiss",
    "ribolla-gialla",
-   "pinot-noir",
-   "pinot-gris",
-   "pinot-blanc",
-   "picolit"
+   "malvasia-istriana"
   ],
   "principal_source": {
-   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-   "title": "eAmbrosia single document PDO-IT-A0908",
-   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
-   "accessed": "2026-12-13",
-   "tier": "official",
-   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0908_sd0.txt."
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/28455",
+   "title": "Collio Goriziano o Collio: single document (in Italian)",
+   "publisher": "European Commission, DG AGRI (eAmbrosia)",
+   "accessed": "2026-12-22",
+   "tier": "official"
   },
   "principal_unresolved": [
    "RIESLING ITALICO B."
@@ -198,9 +194,23 @@
   "rules": {
    "max_yield_kg_ha": 11000.0,
    "min_planting_density_vines_ha": 4000.0,
-   "irrigation": "allowed"
+   "irrigation": "allowed",
+   "ageing": [
+    {
+     "term": "Alcohol",
+     "rule": "At least 11.5% for most wines"
+    }
+   ],
+   "note": "At least 4,000 vines per hectare."
   },
   "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/28455",
+    "title": "Collio Goriziano o Collio: single document (in Italian)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
     "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
@@ -265,13 +275,49 @@
      "Collio Goriziano o Collio Malvasia: Malvasia"
     ],
     "why": "The specification names them for that wine, but each fits no single variety in VIVC."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
-  "checked": "2026-12-15"
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "Vines have grown here since Roman times. Under the Habsburgs, white wine became the speciality of these hills. The growers formed their consortium in 1964, and the DOC came in 1968. Its star was Collio Bianco, a blend of Friulano, Ribolla Gialla and Malvasia Istriana. In the 1990s the rules were opened to more grapes. Since 2007 the EU no longer lets the grape Friulano be called Tocai.",
+  "key_dates": [
+   {
+    "year": 1964,
+    "event": "The growers form a consortium"
+   },
+   {
+    "year": 1968,
+    "event": "Collio becomes a DOC (24 May)"
+   },
+   {
+    "year": 2007,
+    "event": "Tocai becomes Friulano"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/28455",
+    "title": "Collio Goriziano o Collio: single document (in Italian)",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.decanter.com/wine/friuli-venezia-giulia/what-if-friulanos-true-vocation-was-not-as-a-monovariety-at-all-but-as-a-component-in-a-blend-of-local-grapes/",
+    "title": "Friulano as part of a blend of local grapes",
+    "publisher": "Decanter",
+    "accessed": "2026-12-22",
+    "tier": "reliable"
+   },
+   {
+    "url": "https://www.quotidiano.net/itinerari/vini/collio-la-culla-dei-grandi-bianchi-alla-sfida-della-modernita-himuzhda",
+    "title": "Collio, cradle of great whites (in Italian, 14 February 2023)",
+    "publisher": "Quotidiano Nazionale",
+    "accessed": "2026-12-22",
+    "tier": "reliable"
+   }
+  ]
  }
 }

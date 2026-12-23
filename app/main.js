@@ -1430,12 +1430,19 @@ q.addEventListener('focus', () => { Search.load(); if (q.value.trim().length > 1
 addEventListener('hashchange', () => { if (document.activeElement !== q) clearSearch(); });
 let qTimer = 0;
 q.addEventListener('input', () => { clearTimeout(qTimer); if (q.value.trim().length < 2) { current = []; results.innerHTML = ''; results.hidden = true; q.setAttribute('aria-expanded', 'false'); return; } qTimer = setTimeout(runSearch, 120); });
+let shownFor = null; // the text the list on screen answers
 async function runSearch() {
   await Search.load();
-  const asked = q.value;
-  const res = await Search.withRelated(Search.query(asked));
-  if (q.value !== asked) return; // typed on meanwhile
-  current = res;
+  const asked = q.value, res = Search.query(asked);
+  // shown at once: the grapes that follow an exact place name need a file of their own, and while that loaded the list for
+  // the half-typed name stayed on screen ("Dolcetto d'A" lists Alba first, Dolcetto d'Asti lists Asti first)
+  showResults(asked, res);
+  const full = await Search.withRelated(res);
+  if (full === res || q.value !== asked || sel >= 0 || results.hidden) return; // typed on, moved into the list, or closed it meanwhile
+  showResults(asked, full);
+}
+function showResults(asked, res) {
+  current = res; shownFor = asked;
   sel = -1;
   const KIND = { country: 'Country', region: 'Wine area', grape: 'Grape', style: 'Wine style', page: 'Page', village: 'Village', term: 'Glossary' };
   results.innerHTML = current.map((r, i) => `<li role="option" id="opt-${i}" aria-selected="false" data-i="${i}">
@@ -1466,7 +1473,8 @@ q.addEventListener('keydown', e => {
   } else if (e.key === 'Enter') {
     // Enter opens the highlighted result, or the top one: always for the text as typed now, never a stale list
     e.preventDefault(); const pick = sel;
-    clearTimeout(qTimer); qTimer = 0; runSearch().then(() => choose(pick >= 0 ? pick : 0));
+    clearTimeout(qTimer); qTimer = 0;
+    if (pick >= 0 && shownFor === q.value) choose(pick); else runSearch().then(() => choose(0));
   }
   else if (e.key === 'Escape') { results.hidden = true; q.setAttribute('aria-expanded', 'false'); }
 });

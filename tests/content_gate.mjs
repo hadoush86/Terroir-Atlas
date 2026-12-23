@@ -298,6 +298,7 @@ for (const gid of sampleGrapes) {
 // 5. Exact search ranking check
 await Search.load();
 const EXPECTED_SEARCH = [
+  ['Dogliani', 'region', 'it-dogliani'], ['Dolcetto di Dogliani', 'region', 'it-dogliani'], ['Ghemme', 'region', 'it-ghemme'], ['Gattinara', 'region', 'it-gattinara'], ['Oltrepò Pavese', 'region', 'it-oltrepo-pavese'], ['Oltrepo Pavese', 'region', 'it-oltrepo-pavese'], ['Collio', 'region', 'it-collio-goriziano'], ['Collio Goriziano', 'region', 'it-collio-goriziano'], ['Alto Adige', 'region', 'it-alto-adige'], ['Südtirol', 'region', 'it-alto-adige'], ['South Tyrol', 'region', 'it-alto-adige'], ['Trentino', 'region', 'it-trentino'], ['Bardolino', 'region', 'it-bardolino'], ['Chiaretto', 'region', 'it-bardolino'], ['Custoza', 'region', 'it-custoza'], ['Bianco di Custoza', 'region', 'it-custoza'],
   ['Savennières', 'region', 'fr-savennieres'], ['Bourgueil', 'region', 'fr-bourgueil'], ['Saumur-Champigny', 'region', 'fr-saumur-champigny'], ['Saumur Champigny', 'region', 'fr-saumur-champigny'], ['Fleurie', 'region', 'fr-fleurie'], ['Morgon', 'region', 'fr-morgon'], ['Côte du Py', 'region', 'fr-morgon'], ['Moulin-à-Vent', 'region', 'fr-moulin-a-vent'], ['Moulin a Vent', 'region', 'fr-moulin-a-vent'], ['Cornas', 'region', 'fr-cornas'], ['Condrieu', 'region', 'fr-condrieu'], ['Château-Grillet', 'region', 'fr-chateau-grillet'], ['Chateau Grillet', 'region', 'fr-chateau-grillet'],
   ['Seyssuel', 'region', 'fr-cotes-du-rhone'], ['Vienne-Seyssuel', 'region', 'fr-cotes-du-rhone'], ['Côtes du Rhône Villages Chusclan', 'region', 'fr-cotes-du-rhone-villages-chusclan'], ['Cotes du Rhone Villages Vaison-la-Romaine', 'region', 'fr-cotes-du-rhone-villages-vaison-la-romaine'],
   ['Chasselas', 'grape', 'chasselas-blanc'], ['Gutedel', 'grape', 'chasselas-blanc'], ['Petite Arvine', 'grape', 'arvine-petite'], ['Arvine', 'grape', 'arvine-petite'], ['Savagnin', 'grape', 'savagnin-blanc'], ['Poulsard', 'grape', 'poulsard-noir'], ['Ploussard', 'grape', 'poulsard-noir'], ['Trousseau', 'grape', 'trousseau-noir'], ['Bastardo', 'grape', 'trousseau-noir'], ['Merenzao', 'grape', 'trousseau-noir'], ['Mondeuse', 'grape', 'mondeuse-noire'], ['Altesse', 'grape', 'altesse'], ['Jacquère', 'grape', 'jacquere'], ['Jacquere', 'grape', 'jacquere'], ['Gringet', 'grape', 'gringet'], ['Gelber Muskateller', 'grape', 'muscat-a-petits-grains-blancs'],
@@ -527,12 +528,22 @@ const EXPECTED_SEARCH = [
   ['Vermentino', 'grape', 'vermentino'],
   ['Rolle', 'grape', 'vermentino'],
   ['Arneis', 'grape', 'arneis'],
+  ["Dolcetto d'Asti", 'region', 'it-dolcetto-d-asti'],
+  ['Dolcetto d’Asti', 'region', 'it-dolcetto-d-asti'],
+  ["Dolcetto d'Alba", 'region', 'it-dolcetto-d-alba'],
 ];
 for (const [q, k, id] of EXPECTED_SEARCH) {
   const top = Search.query(q, 5)[0];
   if (!top || top.k !== k || top.id !== id) {
     hits.push(`search "${q}": expected ${k}:${id} #1, got ${top ? `${top.k}:${top.id} (${top.t})` : 'none'}`);
   }
+}
+
+// 5a. The list for a full name is shown at once, before any related grapes load (else the half-typed name's list stays up)
+{
+  const src = fs.readFileSync(path.join(ROOT, 'app/main.js'), 'utf8'), fn = src.slice(src.indexOf('async function runSearch()'), src.indexOf('function showResults('));
+  const first = fn.indexOf('showResults(asked, res)'), rel = fn.indexOf('await Search.withRelated');
+  if (first < 0 || rel < 0 || first > rel) hits.push('search: the list waits for related grapes before it is shown');
 }
 
 // 5b. Every hand-checked region is #1 for its own name, typed with or without accents and hyphens ("Corbieres", 23 Dec 2026)
@@ -1060,7 +1071,7 @@ const t25Regions = ['pt-bairrada', 'pt-lisboa', 'es-alicante', 'es-calatayud', '
 const t22Grapes = ['pinot-blanc', 'mueller-thurgau-weiss', 'portugieser-blau', 'trebbiano-toscano', 'muscat-ottonel', 'verdot-petit', 'garnacha-blanca', 'marsanne', 'roussanne'];
 // Tier 3: nine regions a step (France, Italy, Spain), then nine grapes
 // Tier 4: nine regions a step
-const t4Regions = ['fr-savennieres', 'fr-bourgueil', 'fr-saumur-champigny', 'fr-fleurie', 'fr-morgon', 'fr-moulin-a-vent', 'fr-cornas', 'fr-condrieu', 'fr-chateau-grillet'];
+const t4Regions = ['it-dogliani', 'it-ghemme', 'it-gattinara', 'it-oltrepo-pavese', 'it-collio-goriziano', 'it-alto-adige', 'it-trentino', 'it-bardolino', 'it-custoza', 'fr-savennieres', 'fr-bourgueil', 'fr-saumur-champigny', 'fr-fleurie', 'fr-morgon', 'fr-moulin-a-vent', 'fr-cornas', 'fr-condrieu', 'fr-chateau-grillet'];
 const t3Regions = ['fr-vouvray', 'fr-pouilly-fume', 'fr-crozes-hermitage', 'fr-saint-joseph', 'fr-gigondas', 'fr-vacqueyras', 'fr-picpoul-de-pinet', 'fr-minervois', 'fr-corbieres',
   'it-roero', 'it-valtellina-superiore', 'it-lugana', 'it-verdicchio-dei-castelli-di-jesi', 'it-orvieto', 'it-frascati', 'it-taurasi', 'it-salice-salentino', 'it-cannonau-di-sardegna', 'es-somontano', 'es-campo-de-borja', 'es-jumilla', 'es-yecla', 'es-bullas', 'es-utiel-requena', 'es-manchuela', 'es-almansa', 'es-la-mancha'];
 // T3-5 extra: no jumbled table of figures in the Rhône pages’ French texts (or in the English under them)
