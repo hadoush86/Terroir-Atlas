@@ -415,7 +415,7 @@ export function init(el, opts) {
   map = new maplibregl.Map({
     container: el, style: style(opts.dark), center: opts.center || [10, 35], zoom: opts.zoom ?? 1.6,
     attributionControl: { compact: true }, maxPitch: 78, renderWorldCopies: false, fadeDuration: 180,
-    pixelRatio: Math.min(devicePixelRatio || 1, 2), cooperativeGestures: false, dragRotate: true, pitchWithRotate: true,
+    pixelRatio: sharpness(), cooperativeGestures: false, dragRotate: true, pitchWithRotate: true,
     canvasContextAttributes: { antialias: true }, maxTileCacheZoomLevels: 6, localIdeographFontFamily: 'sans-serif',
   });
   const mcv = map.getCanvas?.();
@@ -510,7 +510,18 @@ function applySaver() {
   map.setTerrain(saver ? null : { source: 'dem', exaggeration: 1.4 });
   if (map.getLayer('relief')) map.setLayoutProperty('relief', 'visibility', saver ? 'none' : 'visible');
   photosOn = null; photos();
-  map.setPixelRatio?.(saver ? 1 : Math.min(devicePixelRatio || 1, 2));
+  map.setPixelRatio?.(sharpness());
+}
+// While the 3D vineyard covers the map, the hidden map keeps its place but gives back most of its graphics memory
+// (ta-v10-156): its picture is drawn at a quarter of normal sharpness until the vineyard closes. exitStudy() in main.js
+// restores it after the vineyard has let go of its own memory and before the map is shown again.
+const REST = 0.25;
+let resting = false;
+function sharpness() { return resting ? REST : saver ? 1 : Math.min(devicePixelRatio || 1, 2); }
+export function rest(on) {
+  if (resting === !!on) return;
+  resting = !!on;
+  try { map?.setPixelRatio?.(sharpness()); } catch (e) { console.warn('Map sharpness', e); } // a lost map is built anew, sharp, by ensureAlive()
 }
 // the close-up aerial photos (IGN, USGS) only in a flat or gently tilted view: tilted, they covered only the near part of
 // the view in different colours, a sharp horizontal slice across the land (review: Napa, Champagne)

@@ -55,6 +55,10 @@ const retryBody = mainJs.slice(mainJs.indexOf('async function retryWebGL()'), ma
 ok(retryBody.indexOf('state.contextLost = false') > -1 && retryBody.indexOf('state.contextLost = false') < retryBody.indexOf('makeRenderer('), 'retryWebGL() must clear state.contextLost BEFORE makeRenderer()');
 ok(retryBody.includes('antialias: false') && retryBody.includes('pr = 1'), 'retryWebGL() must fall back to pr=1 and antialias:false');
 ok(mainJs.includes('M.ensureAlive('), 'exitStudy() must call M.ensureAlive()');
+// ta-v10-156: the hidden map gives back its graphics memory while the vineyard is open, and is sharp again before it shows
+const restOff = mainJs.indexOf('M.rest(false)');
+ok(mainJs.includes('M.rest(true)') && restOff > -1 && restOff < mainJs.indexOf('await M.ensureAlive(', restOff) && mainJs.lastIndexOf('releaseGL()', restOff) > mainJs.indexOf('async function exitStudy()'), 'map must rest while the vineyard is open and be restored in exitStudy() after releaseGL() and before ensureAlive()');
+ok(/pixelRatio: sharpness\(\)/.test(mapJs) && /setPixelRatio\?\.\(sharpness\(\)\)/.test(mapJs), 'map.js must take every pixel ratio from sharpness()');
 ok(mainJs.includes('tiles.dropGPU()'), 'enterStudy(vineyard) must drop cached DEM GPU textures before creating vineyard scene');
 
 // Small UI logic invariants in main.js

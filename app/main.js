@@ -1034,6 +1034,7 @@ async function enterStudy(kind = 'vineyard', opts = {}) {
       return false;
     }
     state.study = true; state.studyKind = 'vineyard';
+    if (mapOK) M.rest(true); // the map behind is hidden: free its graphics memory before the first vineyard picture
     app.classList.add('study');
     document.body.classList.add('vine-study');
     const ui = ensureVineUI();
@@ -1119,6 +1120,7 @@ async function exitStudy() {
   document.querySelectorAll('[data-layer]').forEach(x => x.setAttribute('aria-pressed', String(!!state.layers[x.dataset.layer])));
   $('#legend').hidden = true;
   if (camera) camera.clearViewOffset();
+  M.rest(false);
   const mv = state.mapView; state.mapView = null;
   await M.ensureAlive(mv).catch(() => {});
   app.classList.remove('study');
