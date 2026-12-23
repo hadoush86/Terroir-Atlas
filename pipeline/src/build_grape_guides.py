@@ -2348,6 +2348,139 @@ G.update({
 })
 
 
+
+# Tier 4-3 (23 Dec 2026): Loire, Champagne, Alsace, the Mosel and four German crossings
+DE23 = lambda path, name: S23(f'https://www.winesofgermany.com/our-wine/grape-varieties/grape-variety/{path}', f'{name} (grape variety)', DWI5)
+RH23 = lambda slug, name: S23(f'https://www.rheinhessen.de/en/{slug}', name, 'Rheinhessenwein e.V. (rheinhessen.de)')
+VL23 = lambda slug, name: S23(f'https://www.vinsdeloire.fr/en/grape-varieties/{slug}', f'{name} (grape variety)', 'Vins de Loire / InterLoire (vinsdeloire.fr)')
+HA_CC = S23('https://www.hachette-vins.com/tout-sur-le-vin/appellations-vins/54/cour-cheverny', 'Cour-Cheverny (in French)', 'Hachette Vins', 'reliable')
+HA_CV = S23('https://www.hachette-vins.com/tout-sur-le-vin/appellations-vins/498/coteaux-du-vendomois', 'Coteaux du Vendômois (in French)', 'Hachette Vins', 'reliable')
+WF_RO = S23('https://worldoffinewine.com/news-features/the-new-romorantin-5014969', 'The new Romorantin', 'The World of Fine Wine', 'reliable')
+BS_ME = S23('https://www.champagne-billecart.fr/en/les-rendez-vous/meunier-extra-brut', 'Les Rendez-Vous, Meunier Extra Brut', 'Champagne Billecart-Salmon (producer)', 'reliable')
+RW_ME = S23('https://www.rewe.de/shop/p/lauffener-bio-rotwein-schwarzriesling-qba-trocken-0-75l/1261002', 'Lauffener Schwarzriesling, dry (in German)', 'REWE (shop)', 'secondary')
+VS_AU = S23('https://www.vinoscout.de/en/collections/auxerrois', 'Auxerrois', 'Vinoscout (wine shop)', 'secondary')
+HL_AU = S23('https://vincod.com/NBC7RE/get/tech-sheet', 'Auxerrois, AOP Alsace, Louis Hauller', 'Louis Hauller (producer’s data sheet)', 'reliable')
+LU_V = S23('https://luxembourg.public.lu/en/visit/flavours/vintages-vineyard.html', 'Luxembourg’s vineyards: small but excellent', 'Government of Luxembourg (luxembourg.public.lu)')
+RI_EL = S23('https://www.rindchen.de/datenblatt/rindchen-Elbling-Urgestein-7003205023.pdf', 'Elbling Urgestein, data sheet (in German)', 'Rindchen’s Weinkontor (wine shop)', 'secondary')
+RW_HU = S23('https://www.rewe.de/shop/p/raabe-weisswein-huxelrebe-lieblich-0-75l/2353441', 'Raabe Huxelrebe, medium sweet (in German)', 'REWE (shop)', 'secondary')
+WPDE_RE = S23('https://dewiki.de/Lexikon/Regner', 'Regner (in German)', 'Wikipedia, German edition, copy at dewiki.de (CC BY-SA)', 'reliable')
+GB_RE = S23('https://www.gbvg.uk/grape/regner', 'Regner', 'Great British Vineyards Guide (gbvg.uk)', 'reliable')
+JKI_PH = S23('https://www.julius-kuehn.de/media/Veroeffentlichungen/Flyer/Rebsorte-Phoenix_.pdf', 'The grape variety Phoenix (in German)', 'Julius Kühn-Institut, Germany’s federal plant research centre')
+BE_PH = S23('https://www.on-wine.com/en/phoenix-trocken.html', 'Phoenix, dry, Weingut Beth', 'on-wine.com (wine shop)', 'secondary')
+WL_PH = S23('https://wanderlustwine.co.uk/?p=5921', 'Grape profile: Phoenix', 'Wanderlust Wine (wine shop)', 'secondary')
+BO_SC = S23('https://bolneywineestate.com/?p=234782', 'Schönburger', 'Bolney Wine Estate, Sussex (producer)', 'reliable')
+BI_SC = S23('https://biddendenvineyards.com/product/schonburger/', 'Biddenden Schönburger 2025', 'Biddenden Vineyards, Kent (producer)', 'reliable')
+W_RO, W_PA, W_PM = WP23('Romorantin', 'Romorantin'), WP23('Pineau_d%27Aunis', 'Pineau d’Aunis'), WP23('Pinot_Meunier', 'Pinot Meunier')
+W_AU, W_EL, W_HU = WP23('Auxerrois_blanc', 'Auxerrois blanc'), WP23('Elbling', 'Elbling'), WP23('Huxelrebe', 'Huxelrebe')
+W_PH, W_SC = WP23('Phoenix_(grape)', 'Phoenix (grape)'), WP23('Sch%C3%B6nburger', 'Schönburger')
+D_ME, D_EL, D_HU = DE23('93/schwarzriesling', 'Schwarzriesling (Pinot Meunier)'), DE23('99/elbling', 'Elbling'), DE23('118/huxelrebe', 'Huxelrebe')
+G.update({
+'romorantin': {
+    'grown_in': 'Cour-Cheverny, in the Loire Valley, France',
+    'say': {'na': 'no checked source gives the sound of Romorantin.', 'src': [W_RO]},
+    'taste': {'text': 'Green apple, lemon and white flowers, with lively acidity. With age it turns to honey and dried fruit.', 'src': [VL23('romorantin', 'Romorantin'), HA_CC]},
+    'serving': {'text': '8–10 °C for Cour-Cheverny, the wine made from it, says Hachette.', 'src': [HA_CC]},
+    'food': {'text': 'Charcuterie, seafood, fish or grilled young chicken.', 'src': [HA_CC]},
+    'food_tags': ['seafood', 'poultry', 'pork'],
+    'history': {'text': 'A story says that King François I brought it from Burgundy in 1519, but no document proves that. The first written mention is from 1868. DNA tests show that it comes from Gouais Blanc and a grape of the Pinot family, so it is a sibling of Chardonnay.', 'src': [WF_RO, W_RO, VIVC23(10185, 'Romorantin')]},
+    'about': {'text': 'It is rare: about 60 hectares, most of them in Cour-Cheverny, where it is the only grape allowed. It once grew more widely in the Loire. One very old plot belongs to Henry Marionnet, whose estate says it is the oldest vineyard in France. Hachette says that a dry wine keeps about 5 years, and a sweet one up to 10.', 'src': [WF_RO, W_RO, HA_CC]},
+    'try': [{'id': 'fr-cour-cheverny', 'why': 'Always 100% Romorantin', 'src': [HA_CC, W_RO]}],
+},
+'pineau-d-aunis': {
+    'also_called': 'Chenin Noir',
+    'grown_in': 'The Loire Valley in France, around Anjou and Touraine and along the Loir',
+    'say': {'text': 'Pineau d’Aunis', 'ipa': '[pino donis] (French)', 'easy': 'pee-noh doh-NEES', 'src': [W_PA]},
+    'taste': {'text': 'White pepper, violet, raspberry and wild strawberry. Light tannins and bright acidity.', 'src': [VL23('pineau-daunis', 'Pineau d’Aunis')]},
+    'serving': {'text': 'About 15 °C for reds and 10 °C for rosés, says Hachette for Coteaux du Vendômois.', 'src': [HA_CV]},
+    'food': {'text': 'Charcuterie and rillettes, a soft pork spread. Also red meat with the reds, and fish or seafood with the rosés.', 'src': [HA_CV]},
+    'food_tags': ['pork', 'meat', 'seafood'],
+    'history': {'text': 'It is said that King Henry III of England had its wine shipped over in 1246, but one historian calls this a story without proof. Its parents are not known. Despite its names, DNA tests show that it is not related to Chenin Blanc or Pinot Noir.', 'src': [W_PA, VIVC23(9264, 'Pineau d’Aunis')]},
+    'about': {'text': 'A red grape, used for peppery reds and for pale rosés, still or sparkling. France had 1,741 hectares in 1958, but only 435 in 2009. The crop changes a lot from year to year. Hachette says to drink Coteaux du Vendômois within a year or two.', 'src': [W_PA, HA_CV]},
+    'try': [{'id': 'fr-coteaux-du-vendomois', 'why': 'Peppery reds and pale rosés', 'src': [HA_CV]}, {'id': 'fr-coteaux-du-loir', 'why': 'The rules make it the main grape of the reds and the rosés', 'src': [VL23('pineau-daunis', 'Pineau d’Aunis')]}],
+},
+'pinot-meunier': {
+    'also_called': 'Meunier; Schwarzriesling or Müllerrebe (Germany)',
+    'grown_in': 'Champagne in France and Württemberg in Germany, and a little in Oregon, California and Canada',
+    'say': {'text': 'Pinot Meunier', 'ipa': '[pino mønje] (French)', 'easy': 'pee-noh muhn-YAY', 'src': [W_PM]},
+    'taste': {'text': 'As a red: currant, cherry, raspberry and blackberry. In Champagne, one maker finds white cherry, pear and redcurrant.', 'src': [D_ME, BS_ME]},
+    'serving': {'text': '10–12 °C for a Meunier Champagne, says its maker. 16–18 °C for a German red, says a shop.', 'src': [BS_ME, RW_ME]},
+    'food': {'text': 'Red wine with pork, lamb or mild cheese. Meunier Champagne with pâté en croûte, a meat pie served cold.', 'src': [D_ME, BS_ME]},
+    'food_tags': ['pork', 'meat', 'cheese'],
+    'history': {'text': 'It is a natural change (a mutation) of Pinot Noir. Meunier is French for miller: the undersides of the leaves look dusted with flour. The German name Schwarzriesling means black Riesling, but the grape is not related to Riesling.', 'src': [W_PM, D_ME, VIVC23(9278, 'Pinot Meunier')]},
+    'about': {'text': 'It is one of the three main grapes of Champagne and about a third of the vines there. It buds late, which helps it to escape spring frost. Germany had 1,664 hectares in 2023, 1,175 of them in Württemberg, where it makes red wine. The best-known use is Champagne, though the grape itself is black.', 'src': [W_PM, D_ME]},
+    'try': [{'id': 'fr-champagne', 'why': 'One of the three main grapes', 'src': [W_PM]}, {'id': 'de-wurttemberg', 'why': 'Red wine, sold as Schwarzriesling', 'src': [D_ME]}],
+},
+'auxerrois': {
+    'also_called': 'Auxerrois; Auxerrois de Laquenexy',
+    'grown_in': 'Alsace and Lorraine in France, Luxembourg, and Baden and the Pfalz in Germany',
+    'say': {'text': 'Auxerrois Blanc', 'ipa': '[o.sɛ.ʁwa blɑ̃] (French)', 'easy': 'oh-sair-WAH BLAHN', 'src': [W_AU]},
+    'taste': {'text': 'Ripe pear, quince, apple and yellow plum, with mild acidity. Soft and round.', 'src': [VS_AU, RH23('auxerrois', 'Auxerrois'), HL_AU]},
+    'serving': {'text': '8–10 °C for an Alsace Auxerrois, says its maker.', 'src': [HL_AU]},
+    'food': {'text': 'Fish, asparagus, poultry, quiche or soft cheese. In Luxembourg, it goes with the smoked specialities of the country.', 'src': [RH23('auxerrois', 'Auxerrois'), HL_AU, LU_V]},
+    'food_tags': ['seafood', 'poultry', 'cheese'],
+    'history': {'text': 'DNA tests show that its parents are Gouais Blanc and Pinot, the same as for Chardonnay. Sources disagree on its home: Lorraine, or Burgundy. The name points to the town of Auxerre. After 1950 the vine station in Colmar spread it through Alsace.', 'src': [W_AU, VIVC23(792, 'Auxerrois'), RH23('auxerrois', 'Auxerrois'), S23('https://www.plantgrape.fr/en/varieties/fruit-varieties/26', 'Auxerrois (French vine catalogue)', 'PlantGrape: IFV, INRAE and Institut Agro Montpellier')]},
+    'about': {'text': 'In Alsace, a wine sold as Pinot Blanc is often partly or even all Auxerrois. It also goes into sparkling Crémant d’Alsace. France has 1,950 hectares, most of them in Alsace. In Luxembourg and Germany it is usually sold under its own name. One Alsace maker says to drink it within 3 to 5 years.', 'src': [W_AU, HL_AU]},
+    'try': [{'id': 'lu-moselle-luxembourgeoise', 'why': 'Sold here under its own name', 'src': [LU_V, W_AU]}, {'id': 'fr-cremant-d-alsace', 'why': 'Often part of the sparkling blend', 'src': [W_AU]}, {'id': 'fr-cotes-de-toul', 'why': 'The small Lorraine home of the grape', 'src': [W_AU]}],
+},
+'elbling-weiss': {
+    'also_called': 'Weisser Elbling; Gelber Elbling',
+    'grown_in': 'The upper Mosel in Germany and the Moselle in Luxembourg',
+    'say': {'text': 'Elbling', 'ipa': '[ˈɛlplɪŋ] (German)', 'easy': 'ELP-ling', 'src': [W_EL]},
+    'taste': {'text': 'Green apple, citrus and redcurrant. Light, very fresh and low in alcohol.', 'src': [D_EL, LU_V]},
+    'serving': {'text': '4–10 °C, so well chilled, says a German wine shop for a Mosel bottle.', 'src': [RI_EL]},
+    'food': {'text': 'Light snacks, fish and seafood. The same shop adds trout, chicken, pasta and Asian dishes.', 'src': [D_EL, RI_EL]},
+    'food_tags': ['seafood', 'poultry', 'spicy'],
+    'history': {'text': 'It is often said that the Romans brought it to the Mosel about 2,000 years ago, but this is not proven. It was Germany’s most planted grape until the early 20th century. DNA tests show that one parent is Gouais Blanc.', 'src': [D_EL, W_EL, VIVC23(3865, 'Elbling Weiss')]},
+    'about': {'text': 'Germany had 440 hectares in 2023, 425 of them on the Mosel. Luxembourg had 122.9 hectares in 2006. The wine is quite neutral and high in acid, so much of it is made into sparkling wine. The still wine is light and simple.', 'src': [D_EL, W_EL]},
+    'try': [{'id': 'de-mosel', 'why': 'Nearly all of Germany’s Elbling grows here', 'src': [D_EL]}, {'id': 'lu-moselle-luxembourgeoise', 'why': 'The other bank of the river', 'src': [LU_V, W_EL]}],
+},
+'huxelrebe': {
+    'grown_in': 'Rheinhessen and the Pfalz in Germany, and a little in England',
+    'say': {'na': 'no checked source gives the sound of Huxelrebe.', 'src': [W_HU]},
+    'taste': {'text': 'Passion fruit and mango, with spice and lively acidity. Riper grapes add a note of muscat.', 'src': [D_HU, RH23('huxelrebe', 'Huxelrebe'), W_HU]},
+    'serving': {'text': '8–10 °C, says a shop for a medium sweet bottle.', 'src': [RW_HU]},
+    'food': {'text': 'Sweet wines with desserts or blue cheese. Also spicy poultry dishes and fish.', 'src': [D_HU, RH23('huxelrebe', 'Huxelrebe')]},
+    'food_tags': ['dessert', 'cheese', 'poultry', 'seafood'],
+    'history': {'text': 'Georg Scheu bred it at Alzey, in Rheinhessen, in 1927. It is named after Fritz Huxel, a grower from Westhofen who planted it widely in the 1950s. Older books give Gutedel as a parent. The vine catalogue VIVC now gives Elbling and Muscat Précoce de Saumur.', 'src': [W_HU, RH23('huxelrebe', 'Huxelrebe'), VIVC23(5463, 'Huxelrebe')]},
+    'about': {'text': 'The vine ripens early and gives large crops. When growers keep the crop small, it often reaches the sweetness of an Auslese, even in a poor year. Germany had 322 hectares in 2023: 224 in Rheinhessen and 86 in the Pfalz. The growers of Rheinhessen say that the acidity helps the wine to keep well.', 'src': [W_HU, D_HU, RH23('huxelrebe', 'Huxelrebe')]},
+    'try': [{'id': 'de-rheinhessen', 'why': 'Its birthplace, and most of the vines', 'src': [D_HU, RH23('huxelrebe', 'Huxelrebe')]}, {'id': 'de-pfalz', 'why': 'The second-largest area', 'src': [D_HU]}],
+},
+'regner': {
+    'grown_in': 'Rheinhessen in Germany, and a little in England',
+    'say': {'na': 'no checked source gives the sound of Regner.', 'src': [WPDE_RE]},
+    'taste': {'text': 'Flowery, with a light touch of muscat and low acidity. Close to Müller-Thurgau.', 'src': [WPDE_RE]},
+    'serving': {'text': 'No checked source gives a figure for Regner alone. General guide for white wine: 9–11 °C when young and light.', 'src': [D_TEMP]},
+    'food': {'na': 'no checked source gives dishes for Regner.', 'src': [WPDE_RE, GB_RE]},
+    'history': {'text': 'Georg Scheu bred it at Alzey, in Rheinhessen, in 1929. It is named after Anne-Marie Regner. Older books give the table grape Seidentraube and Gamay as parents. DNA work published in 2012 showed that this was wrong: the parents are a muscat grape and Müller-Thurgau.', 'src': [WPDE_RE, VIVC23(10000, 'Regner')]},
+    'about': {'text': 'It has almost gone. Germany had 124 hectares in 2001 and about 12 in 2019, all in Rheinhessen. The United Kingdom had 3.7 hectares in 2015, where some of it goes into sparkling blends.', 'src': [WPDE_RE, GB_RE]},
+    'try': [{'id': 'de-rheinhessen', 'why': 'All of Germany’s Regner grows here', 'src': [WPDE_RE]}, {'id': 'gb-english', 'why': 'A few hectares, mostly for blends', 'src': [GB_RE]}],
+},
+'phoenix': {
+    'grown_in': 'Rheinhessen, the Nahe and the Pfalz in Germany, and a little in England, Wales and Belgium',
+    'say': {'na': 'no checked source gives the sound of Phoenix as a grape name.', 'src': [W_PH]},
+    'taste': {'text': 'Yellow apple, honeydew melon and yellow plum in Germany. Elderflower, sage and citrus in Britain. A light touch of muscat and fresh acidity.', 'src': [BE_PH, WL_PH, JKI_PH]},
+    'serving': {'text': '8–10 °C, says a shop for a dry German bottle.', 'src': [BE_PH]},
+    'food': {'text': 'Poultry, light fish dishes, seafood, white meat or soft cheese. Also good before a meal, say two wine shops.', 'src': [BE_PH, WL_PH]},
+    'food_tags': ['poultry', 'seafood', 'cheese'],
+    'history': {'text': 'Gerhardt Alleweldt bred it in 1964 at the Geilweilerhof vine institute in the Pfalz. Its parents are Bacchus and Villard Blanc. It was entered in the German list of varieties in 1992.', 'src': [W_PH, JKI_PH, VIVC23(9224, 'Phoenix')]},
+    'about': {'text': 'Villard Blanc is a hybrid that gave Phoenix strong resistance to mildew. The institute that bred it says that growers can spray up to 60% less. This also helps in the damp British climate. Germany had 48 hectares in 2008: 21 in Rheinhessen, 14 on the Nahe and 9 in the Pfalz.', 'src': [JKI_PH, W_PH, WL_PH]},
+    'try': [{'id': 'de-rheinhessen', 'why': 'The largest plantings in Germany', 'src': [W_PH]}, {'id': 'de-nahe', 'why': 'The second-largest area', 'src': [W_PH]}, {'id': 'gb-welsh-regional', 'why': 'Growers here like that it ripens every year', 'src': [WL_PH]}],
+},
+'schoenburger': {
+    'also_called': 'Schoenburger; Schonburger',
+    'grown_in': 'Germany and England, and a little in Canada and the north-west of the United States',
+    'say': {'na': 'no checked source gives the sound of Schönburger.', 'src': [W_SC]},
+    'taste': {'text': 'Flowers, spice and a light touch of muscat, with low acidity. Sweet wines have honey, lychee and elderflower.', 'src': [BO_SC, BI_SC]},
+    'serving': {'text': '10–13 °C, says Bolney in Sussex. Biddenden in Kent gives 7–9 °C for its sweet wine.', 'src': [BO_SC, BI_SC]},
+    'food': {'text': 'Roast or grilled chicken, spiced dishes, firm cheese, or oily and smoked fish.', 'src': [BO_SC]},
+    'food_tags': ['poultry', 'spicy', 'cheese', 'seafood'],
+    'history': {'text': 'Heinrich Birk bred it at Geisenheim, in the Rheingau, from Pinot Noir and the table grape Pirovano 1. It was released in 1979.', 'src': [VIVC23(10833, 'Schönburger'), W_SC]},
+    'about': {'text': 'The grapes turn pink when they are ripe, but the wine is white, or a very light blush. It ripens early, which suits cool places. Bolney gives about 16 hectares in Germany, 9 in England and 14 in Canada.', 'src': [W_SC, BO_SC, S23('https://www.gbvg.uk/node/10750', 'Schönburger 2018, Biddenden', 'Great British Vineyards Guide (gbvg.uk)', 'reliable')]},
+    'try': [{'id': 'gb-english', 'why': 'Its strongest home outside Germany', 'src': [BO_SC]}, {'id': 'gb-kent', 'why': 'Sweet wine from Biddenden', 'src': [BI_SC]}],
+},
+})
+
+
 if __name__ == '__main__':
     PRICE_KEY = re.compile(r'price|cost|budget|prix|preis|precio|prezzo', re.I)
     PRICE_VAL = re.compile(r'\b(?:prices?|priced|pricing|per\s+bottle)\b|[€£]\s*\d|\d\s*[€£]|\$\s*\d|\b(?:EUR|USD|GBP)\s*\d|\d\s*(?:EUR|USD|GBP)\b', re.I)

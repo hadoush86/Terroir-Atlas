@@ -43,6 +43,7 @@ sessions and are kept as they were written, so where they disagree, the newer se
 - S (ta-v10-126): clean English, chunk 3/10.
 - S (ta-v10-126): clean English, chunk 2/10.
 - S (ta-v10-126): clean English, chunk 1/10.
+- T4-3 (ta-v10-128): nine grape guides: Romorantin, Pineau d'Aunis, Pinot Meunier, Auxerrois, Elbling, Huxelrebe, Regner, Phoenix, and Schönburger in place of Kerner, which already has a guide. Guides in `build_grape_guides.py`, places in `build_planted.py`, second names in `t4_grapes.py` (run after `t3_grapes.py`). Gaps shown as such: pronunciation of Romorantin, Huxelrebe, Regner, Phoenix and Schönburger; food for Regner; a serving temperature for Regner alone (general guide shown).
 
 ## Rule changes of late 2026 (23 Dec, prepared as ta-v10-109)
 

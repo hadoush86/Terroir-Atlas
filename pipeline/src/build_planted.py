@@ -250,6 +250,18 @@ ALPS34_PLANTED = {  # Tier 3-4 (23 Dec 2026)
     'jacquere': [['fr-vin-de-savoie', None, 'Savoy (about half of the vineyard; Vinatis)'], ['fr-vin-de-savoie-apremont', None, 'Apremont (Decanter)']],
     'gringet': [['fr-vin-de-savoie-ayze', None, 'Ayze (20 to 25 hectares; Wine Anorak, Decanter)']],
 }
+T43_PLANTED = {  # Tier 4-3 (23 Dec 2026)
+    'romorantin': [['fr-cour-cheverny', None, 'Cour-Cheverny (only grape; Hachette Vins)']],
+    'pineau-d-aunis': [['fr-coteaux-du-vendomois', None, 'Coteaux du Vendômois (Hachette Vins)'], ['fr-coteaux-du-loir', None, 'Coteaux du Loir, main grape of reds and rosés (Vins de Loire)']],
+    'pinot-meunier': [['de-wurttemberg', None, 'Württemberg, as Schwarzriesling (1,175 ha in 2023; Wines of Germany)']],
+    'auxerrois': [['lu-moselle-luxembourgeoise', None, 'Luxembourg Moselle (Government of Luxembourg)'], ['fr-cremant-d-alsace', None, 'Alsace, for Crémant (Wikipedia)'],
+                  ['fr-cotes-de-toul', None, 'Côtes de Toul, Lorraine (Wikipedia)'], ['de-baden', None, 'Baden (Wikipedia)'], ['de-pfalz', None, 'Pfalz (Wikipedia)']],
+    'elbling-weiss': [['de-mosel', None, 'Mosel (425 ha in 2023; Wines of Germany)'], ['lu-moselle-luxembourgeoise', None, 'Luxembourg Moselle (122.9 ha in 2006; Wikipedia)']],
+    'huxelrebe': [['de-rheinhessen', None, 'Rheinhessen (224 ha in 2023; Wines of Germany)'], ['de-pfalz', None, 'Pfalz (86 ha in 2023; Wines of Germany)']],
+    'regner': [['de-rheinhessen', None, 'Rheinhessen (about 12 ha in 2019; Wikipedia)'], ['gb-english', None, 'United Kingdom (3.7 ha in 2015; Great British Vineyards Guide)']],
+    'phoenix': [['de-rheinhessen', None, 'Rheinhessen (21 ha in 2008; Wikipedia)'], ['de-nahe', None, 'Nahe (14 ha in 2008; Wikipedia)'], ['de-pfalz', None, 'Pfalz (9 ha in 2008; Wikipedia)']],
+    'schoenburger': [['gb-english', None, 'England (about 9 ha; Bolney Wine Estate)'], ['gb-kent', None, 'Kent (Biddenden Vineyards)']],
+}
 AMER16_PLANTED = {
     'ancellotta': [['ar-mendoza', None, 'Mendoza (2,043 ha; INV 2022)'], ['ar-san-juan', None, 'San Juan (246 ha; INV 2022)']],
     'criolla-grande-sanjuanina': [['ar-mendoza', None, 'Mendoza (11,322 ha; INV 2024)'], ['ar-san-juan', None, 'San Juan (345 ha; INV 2024)']],
@@ -412,7 +424,7 @@ SOUTH10_PLANTED = {
     'listan-prieto': [['cl-valle-del-maule', None, 'Valle del Maule (5,991 ha; Wines of Chile)'], ['cl-valle-del-itata', None, 'Valle del Itata (3,877 ha; Wines of Chile)']],
     'pinotage': [['za-swartland', None, 'Swartland (no current area in the checked sources; Wines of South Africa)']],
 }
-for gid, rows in [*ALPS34_PLANTED.items(), *AMER16_PLANTED.items(), *FRIT15_PLANTED.items(), *ASIA14_PLANTED.items(), *ENCA13_PLANTED.items(), *EAST12_PLANTED.items(), *SOUTH10_PLANTED.items(), *ES_PLANTED.items(), *IT_PLANTED.items(), *FR_PLANTED.items(), *DE_AT_PLANTED.items(), *PT_GR_PLANTED.items(), *US9_PLANTED.items()]:
+for gid, rows in [*T43_PLANTED.items(), *ALPS34_PLANTED.items(), *AMER16_PLANTED.items(), *FRIT15_PLANTED.items(), *ASIA14_PLANTED.items(), *ENCA13_PLANTED.items(), *EAST12_PLANTED.items(), *SOUTH10_PLANTED.items(), *ES_PLANTED.items(), *IT_PLANTED.items(), *FR_PLANTED.items(), *DE_AT_PLANTED.items(), *PT_GR_PLANTED.items(), *US9_PLANTED.items()]:
     existing = {x[0] for x in out.setdefault(gid, [])}
     for row in rows:
         if row[0] not in existing:
