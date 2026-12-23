@@ -92,8 +92,10 @@ def parse():
 
 GRHEAD = r'(?:RÈGLES|REGLES) DE PROPORTION|COULEURS? DES VINS|AOC / COULEUR'
 # flattened tables found on many pages: from the first pattern up to the second
-TABLES = [(r'teneur maximale en sucres couleur des vins fermentescibles', r'(?:[a-z]\) ?-? ?)?-?Les teneurs en acidité'),
-          (r'Paramètres analytiques Vins blancs Vins rouges', r'-?Les normes analytiques|Les teneurs en acidité')]
+TABLES = [(r'[tT]eneur maximale en sucres [cC]ouleur des vins fermentescibles', r'(?:[a-z]\) ?-? ?)?-?Les teneurs en acidité'),
+          (r'Paramètres analytiques Vins blancs Vins rouges', r'-?Les normes analytiques|Les teneurs en acidité'),
+          (r'Param[èe]tre analytique Teneur Teneur', r'-?Les teneurs en acidité|-?Les normes analytiques'),
+          (r'Caractéristiques analytiques générales Titre alcoométrique', r'$')]
 norm = lambda s: re.sub(r'\W+', '', html.unescape(s).lower())
 
 

@@ -1213,7 +1213,7 @@ for (const gid of [...b12Grapes, ...b13Grapes, ...b14Grapes, ...b15Grapes, ...b1
       const m = checkGarble(t.text) || t.text.match(/[{}]|\b(\w+) \1 \1\b|\b(?:l'encépagement|cépages?|teneurs?)\b/);
       if (m) hits.push(`clean:${id}.${k}: import residue: "${m[0]}"`);
       if (!t.original) hits.push(`clean:${id}.${k}: the original is missing`);
-      const tab = (t.original || '').match(/teneur maximale en sucres couleur des vins|Param[èe]tres analytiques Vins|COULEUR DES VINS R[ÈE]GLES|R[ÈE]GLES DE PROPORTION/i);
+      const tab = (t.original || '').match(/teneur maximale en sucres couleur des vins|Param[èe]tres analytiques Vins|Param[èe]tre analytique Teneur|analytiques générales Titre|COULEUR DES VINS R[ÈE]GLES|R[ÈE]GLES DE PROPORTION/i);
       if (tab) hits.push(`clean:${id}.${k}: a flattened table in the original: "${tab[0]}"`);
     }
     const exp = stripClass(await Panel.regionSheet(id, null), 'beginner-only');

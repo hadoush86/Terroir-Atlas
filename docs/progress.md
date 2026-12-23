@@ -16,6 +16,7 @@ sessions and are kept as they were written, so where they disagree, the newer se
 - French vineyard shares (`grapes.proportion_rules`) get English and keep `original`. `cut_short` marks texts whose original ends early in our copy; the page says so.
 - The content gate runs `--check` and looks at every page in the list.
 - C1a (ta-v10-110): the first 18 French pages. Left: 352 in France, 1,374 in all.
+- C1b (ta-v10-111): the next French pages, up to 18.
 
 ## Rule changes of late 2026 (23 Dec, prepared as ta-v10-109)
 
