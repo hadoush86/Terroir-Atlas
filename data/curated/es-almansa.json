@@ -149,19 +149,44 @@
   ]
  },
  "decant": {
-  "na": "Not available: no checked source gives decanting advice for Almansa."
- },
- "age": {
-  "text": "A wine shop says to drink one young red over 2 to 3 years. No checked source gives years for aged wines.",
+  "text": "General guide by grape, not a rule of the region. Garnacha Tintorera (Alicante Bouschet) about 30 minutes; Monastrell about an hour in a decanter.",
   "src": [
    {
-    "url": "https://vino-vi.com/en/red-wine/895-laya-2022.html",
-    "title": "Laya 2022",
-    "publisher": "Vino & Vi (wine shop)",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "url": "https://winefolly.com/grapes/alicante-bouschet/",
+    "title": "Alicante Bouschet: how to serve",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-23",
+    "tier": "reliable"
+   },
+   {
+    "url": "https://winefolly.com/grapes/monastrell-mourvedre/",
+    "title": "Monastrell: how to serve",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-23",
+    "tier": "reliable"
    }
-  ]
+  ],
+  "general": true
+ },
+ "age": {
+  "text": "General guide by grape, not a rule of the region. Good bottles can keep: Garnacha Tintorera (Alicante Bouschet) 5–10 years; Monastrell 10 or more years.",
+  "src": [
+   {
+    "url": "https://winefolly.com/grapes/alicante-bouschet/",
+    "title": "Alicante Bouschet: how to serve",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-23",
+    "tier": "reliable"
+   },
+   {
+    "url": "https://winefolly.com/grapes/monastrell-mourvedre/",
+    "title": "Monastrell: how to serve",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-23",
+    "tier": "reliable"
+   }
+  ],
+  "general": true
  },
  "food": {
   "text": "Rice with game, stews, steak, lamb or aged cheese, says a wine shop.",
@@ -195,6 +220,6 @@
  ],
  "producers": {
   "tiers": [],
-  "note": "Tiers not given: no official ranking of Almansa estates exists. Any names under “Producers to know” are unranked."
+  "note": "Five wineries are listed under Producers to know; no official producer ranking exists."
  }
 }

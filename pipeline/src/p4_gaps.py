@@ -92,6 +92,10 @@ GRAPES = {  # name on the page: (Wine Folly page, keeps for, decanting); figures
     'Malbec': ('malbec', '5–10 years', '30'), 'Merlot': ('merlot', '10 or more years', '30'), 'Nebbiolo': ('nebbiolo', '10 or more years', '60'),
     'Nero d’Avola': ('nero-davola', '10 or more years', '60'), 'Pinot Noir': ('pinot-noir', '10 or more years', '30'),
     'Sangiovese': ('sangiovese', '10 or more years', '30'), 'Sauvignon Blanc': ('sauvignon-blanc', '3–5 years', '0'),
+    'Garnacha': ('grenache', '10 or more years', '30'), 'Grenache': ('grenache', '10 or more years', '30'), 'Cannonau (Grenache)': ('grenache', '10 or more years', '30'), 'Monastrell': ('monastrell-mourvedre', '10 or more years', '60'),
+    'Garnacha Tintorera (Alicante Bouschet)': ('alicante-bouschet', '5–10 years', '30'), 'Bobal': ('bobal', '5–10 years', '30'), 'Viognier': ('viognier', '3–5 years', '0'), 'Dolcetto': ('dolcetto', '3–5 years', '30'),
+    'Aglianico': ('aglianico', '10 or more years', '60'), 'Negroamaro': ('negroamaro', '5–10 years', '30'), 'Verdicchio': ('verdicchio', '1–3 years', '0'), 'Turbiana (Verdicchio)': ('verdicchio', '1–3 years', '0'),
+    'Arneis': ('arneis', '0–3 years', '0'), 'Gamay': ('gamay', '3–5 years', '30'), 'Grechetto': ('grechetto', '3–5 years', '0'),
     'Shiraz': ('syrah', '10 or more years', '60'), 'Syrah': ('syrah', '10 or more years', '60'), 'Tempranillo': ('tempranillo', '10 or more years', '60')}
 
 
@@ -309,6 +313,68 @@ PRODUCERS.update({
     'es-alicante': makers([(n, ALI, None) for n in ('Bodegas Enrique Mendoza', 'Bodegas Monóvar', 'Bodegas Sierra Salinas', 'Pepe Mendoza Casa Agrícola', 'Primitivo Quiles')], 'from the certified list of the region’s regulating council'),
     'de-hessische-bergstrasse': makers([(n, HBS, None) for n in ('Bergsträßer Winzer eG', 'Hessische Staatsweingüter Domäne Bergstraße', 'Weingut Amthor', 'Weingut Rothweiler', 'Weingut Simon-Bürkle')], 'in the Bergstraße wine guide on the City of Heppenheim’s site'),
 })
+
+
+# ---- Tier 3 (ta-v10-159) ----
+UTK = S('https://utielrequena.org/comprar-regalar-conservar-vino/', 'Buying, giving and keeping wine (in Spanish)', 'Consejo Regulador DO Utiel-Requena')
+UTD = S('https://utielrequena.org/hay-que-decantar-el-vino/', 'Should wine be decanted? (in Spanish)', 'Consejo Regulador DO Utiel-Requena')
+CIVL = S('https://old.languedoc-wines.com/languedoc-degustation/conseils/conseils-en-matiere-de-conservation', 'Advice on keeping wine (in French)', 'CIVL (Conseil Interprofessionnel des Vins du Languedoc)')
+BIVC = S('https://www.vins-centre-loire.com/files/Dossier-Wines_Centre-Loire_.pdf', 'A family of terroirs: the wines of Centre-Loire', 'BIVC (Bureau Interprofessionnel des Vins du Centre-Loire)')
+VR = lambda slug, n: S(f'https://www.vins-rhone.com/en/cotes-du-rhone-cru-aoc-{slug}', n, 'Inter Rhône (Vins Rhône)')
+TIER3 = {
+    'au-mornington-peninsula': {'age': local('Some Chardonnays age for ten years or more. Some carefully made Pinot Noir keeps for 5–15 years; Wine Australia names this region among those for it.', dict(S('https://www.australianwine.com/our-places/victoria/mornington-peninsula-wine-region', 'Mornington Peninsula wine region', 'Wine Australia (australianwine.com)'), accessed='2026-12-23'), WA_AGE)},
+    'es-almansa': {'age': keep_grape('Garnacha Tintorera (Alicante Bouschet)', 'Monastrell'), 'decant': decant_grape('Garnacha Tintorera (Alicante Bouschet)', 'Monastrell')},
+    'es-bullas': {'age': keep_grape('Monastrell'), 'decant': decant_grape('Monastrell')},
+    'es-jumilla': {'age': keep_grape('Monastrell'), 'decant': decant_grape('Monastrell')},
+    'es-yecla': {'age': keep_grape('Monastrell'), 'decant': decant_grape('Monastrell')},
+    'es-campo-de-borja': {'age': keep_grape('Garnacha')},
+    'es-manchuela': {'age': keep_grape('Bobal'), 'decant': decant_grape('Bobal')},
+    'es-somontano': {'age': keep_grape('Cabernet Sauvignon', 'Merlot', 'Chardonnay')},
+    'es-utiel-requena': {'age': local('Young wine is best in the year or two after harvest. A crianza keeps several years more, and a gran reserva can improve for a decade.', UTK),
+                         'decant': local('Young Bobal almost never needs it. An aged Bobal gains from some air, and a closed, full young red from 30 to 60 minutes. Decant old gran reservas only to leave the deposit behind.', UTD)},
+    'fr-crozes-hermitage': {'age': local('INAO calls it a wine to keep for a medium time. The Rhône growers’ body says to enjoy it young or keep it for a short time. Neither gives a number of years.', dict(S('https://www.inao.gouv.fr/node/31887/printable/pdf', 'Crozes-Hermitage: product page (in French)', 'INAO (French institute of protected names)'), accessed='2026-12-22'), VR('crozes-hermitage', 'Crozes-Hermitage')), 'decant': wide(RHONE_DECANT, VR('crozes-hermitage', 'Crozes-Hermitage'))},
+    'fr-gigondas': {'age': local('Full-bodied, with very good ageing potential. No number of years is given.', VR('gigondas', 'Gigondas')), 'decant': wide(RHONE_DECANT, VR('gigondas', 'Gigondas'))},
+    'fr-vacqueyras': {'age': local('The darker, more intense reds age well. No number of years is given.', VR('vacqueyras', 'Vacqueyras')), 'decant': wide(RHONE_DECANT, VR('vacqueyras', 'Vacqueyras'))},
+    'fr-saint-joseph': {'age': keep_grape('Syrah'), 'decant': wide(RHONE_DECANT, VR('saint-joseph', 'Saint-Joseph'))},
+    'fr-minervois': {'age': local('Reds 2 to 4 years, and 4 to 8 in great vintages. Drink whites and rosés young.', CIVL), 'decant': decant_grape('Grenache', 'Syrah')},
+    'fr-picpoul-de-pinet': {'age': local('“Patience” wines can keep for a few years in the bottle, according to press articles that the growers’ body republishes. No checked source gives a time for the others.', S('https://picpoul-de-pinet.com/laop-picpoul-de-pinet-se-met-a-table-avec-patience/', 'Picpoul de Pinet comes to the table with Patience, 2 December 2022 (in French)', 'Picpoul de Pinet growers’ body (picpoul-de-pinet.com)'))},
+    'fr-pouilly-fume': {'age': local('It can be drunk very young, and some vintages keep very well. In Centre-Loire, Sauvignon from marl and flinty clay keeps for 2 to 5 years, or even 10.', BIVC)},
+    'fr-vouvray': {'age': local('Dry about 5 years, sweet 10 years or more, and top years for decades. Sparkling wine is for the next few years.', dict(S('https://www.tastefrance.com/us/french-products/wine-spirits/vouvray-pdo', 'Vouvray PDO', 'Taste France (French Ministry of Agriculture)'), accessed='2026-12-22'))},
+    'it-cannonau-di-sardegna': {'age': keep_grape('Cannonau (Grenache)'), 'decant': decant_grape('Cannonau (Grenache)')},
+    'it-frascati': {'age': local('The growers call Frascati Superiore Riserva an excellent wine to keep. They give no number of years, and no time for the other wines.', S('https://consorziofrascati.it/i-vini/', 'The wines (in Italian)', 'Consorzio Tutela Denominazioni Vini Frascati'))},
+    'it-lugana': {'age': local('The growers say 2 to 3 years for basic wine and about ten for Superiore and Riserva.', S('https://www.consorziolugana.it/wines', 'The wines of Lugana', 'Consorzio Tutela Lugana DOC')), 'decant': decant_grape('Turbiana (Verdicchio)')},
+    'it-orvieto': {'age': keep_grape('Grechetto'), 'decant': decant_grape('Grechetto')},
+    'it-roero': {'age': local('Red Roero is ideal after two or three years, says the local tourist board. No checked source gives a time for the white.', S('https://www.visitlmr.it/it/vini/roero-docg', 'Roero DOCG (in Italian)', 'Ente Turismo Langhe Monferrato Roero')), 'decant': decant_grape('Nebbiolo', 'Arneis')},
+    'it-salice-salentino': {'age': keep_grape('Negroamaro'), 'decant': decant_grape('Negroamaro')},
+    'it-taurasi': {'age': local('One of the few Italian wines worth very long keeping, says the Campania Region. The critics it quotes give ten years easily, and even 20 to 30.', S('https://agricoltura.regione.campania.it/pubblicazioni/pdf/DOCGTAU1.PDF', 'Taurasi DOCG, brochure (in Italian)', 'Campania Region, Department of Agriculture')), 'decant': decant_grape('Aglianico')},
+    'it-valtellina-superiore': {'age': local('Wine from Grumello, one of its sub-areas, is suited to long keeping, says the Lombardy Region. It gives no number of years.', S('https://www.buonalombardia.regione.lombardia.it/wps/portal/site/buonalombardia/DettaglioRedazionale/vini/docg/eee', 'Valtellina Superiore DOCG (in Italian)', 'Lombardy Region (Buona Lombardia)')), 'decant': decant_grape('Nebbiolo')},
+    'it-verdicchio-dei-castelli-di-jesi': {'age': local('The separate Riserva can go on developing for more than ten years after the harvest, says the Marche Region. It gives no time for the other wines.', S('https://www.letsmarche.it/-/castelli-di-jesi-verdicchio-riserva-docg', 'Castelli di Jesi Verdicchio Riserva DOCG (in Italian)', 'Marche Region tourism (letsmarche.it)')), 'decant': decant_grape('Verdicchio')},
+    'nz-gimblett-gravels': {'age': wide('General guide for Hawke’s Bay wine: the best red blends can age very well. No number of years is given, and nothing for the Gimblett Gravels alone.', S('https://hawkesbaywine.co.nz/wp-content/uploads/2026/05/Masterclass-Red-Wine-tasting-notes.pdf', 'Red wine masterclass: tasting notes', 'Hawke’s Bay Wine'))},
+    'za-hemel-en-aarde-valley': {'age': keep_grape('Pinot Noir', 'Chardonnay', 'Sauvignon Blanc')},
+}
+for _i, _r in TIER3.items(): ROWS.setdefault(_i, {}).update(_r)
+for _k, _d in {'decant': {'fr-picpoul-de-pinet': 'picpoul-de-pinet.com, CIVL', 'it-frascati': 'Consorzio Frascati, ARSIAL', 'it-marino': 'ARSIAL, visitlazio.com, visitcastelliromani.it'},
+               'age': {'it-marino': 'ARSIAL, visitlazio.com, visitcastelliromani.it'}}.items(): SEARCHED[_k].update(_d)
+
+ALM = S('https://denominacion-origen-almansa.com/en/wineries/', 'Wineries', 'DO Almansa')
+YEC = S('https://yeclavino.com/bodegas/', 'Wineries (in Spanish)', 'Consejo Regulador DO Yecla')
+BUL = S('https://vinosdebullas.es/article/la-d-o-p-bullas-deslumbra-en-londres-presentando-sus-vinos-ante-compradores-britanicos/', 'DOP Bullas in London, 5 December 2025 (in Spanish)', 'Consejo Regulador DOP Bullas')
+MAN = S('https://rutadelvinolamanchuela.com/bodegas/', 'Wineries (in Spanish)', 'Ruta del Vino La Manchuela')
+UTP = S('https://utielrequena.org/?p=207751', 'Wineries that bottle wine (in Spanish)', 'Consejo Regulador DO Utiel-Requena')
+FRC = lambda slug, n: S(f'https://consorziofrascati.it/{slug}-nel-consorzio-tutela-denominazioni-vini-frascati/', f'{n}, member page (in Italian)', 'Consorzio Tutela Denominazioni Vini Frascati')
+BNU = S('https://www.cuoredellasardegna.it/binu/premi/2017-oristano/', 'BINU wine competition, 6th edition, 2017: awards (in Italian)', 'Nuoro Chamber of Commerce')
+PRODUCERS.update({
+    'es-almansa': makers([(n, ALM, None) for n in ('Bodega Santa Cruz de Alpera', 'Bodegas Atalaya', 'Bodegas Cano', 'Bodegas Piqueras', 'Tintoralba')], 'from the winery list of the region’s own wine body'),
+    'es-yecla': makers([(n, YEC, None) for n in ('Antonio Candela', 'Barahonda', 'Castaño', 'Evine', 'La Purísima')], 'from the winery list of the region’s regulating council'),
+    'es-bullas': makers([(n, BUL, None) for n in ('Bodega Balcona', 'Bodega Pura Viña', 'Bodegas del Rosario', 'Bodegas Hydria', 'Bodegas Lavia')], 'that the region’s regulating council took to its London tasting in December 2025'),
+    'es-manchuela': makers([(n, MAN, w) for n, w in (('Bodega Andrés Iniesta', 'https://www.bodegainiesta.es/'), ('Bodega Finca Carril Cruzado', 'https://carrilcruzado.es/'), ('Bodega Vega Tolosa', 'http://www.vegatolosa.com/'), ('Bodega y Viñedos Moratalla', 'https://bodegas-moratalla.es/'), ('Bodegas Villavid', 'https://villavid.com/'))], 'on the wine route of La Manchuela'),
+    'es-utiel-requena': makers([(n, UTP, None) for n in ('Bodega Vera de Estenas', 'Bodegas Hispano Suizas', 'Bodegas Murviedro', 'Chozas Carrascal', 'Vicente Gandía')], 'from the winery list of the region’s regulating council'),
+    'it-cannonau-di-sardegna': makers([(n, BNU, None) for n in ('Attilio Contini', 'Cantina Sociale di Dorgali', 'F.lli Puddu')], 'that won gold for a Cannonau at the Nuoro Chamber of Commerce’s 2017 wine competition'),
+    'it-frascati': makers([(n, FRC(s, n), w) for n, s, w in (('Casale Vallechiesa', 'casale-vallechiesa', 'http://www.vallechiesa.it'), ('Gabriele Magno', 'gabriele-magno', 'http://www.gabrielemagno.it'), ('L’Olivella', 'lolivella', 'http://www.olivella.it'), ('Valle Vermiglia', 'valle-vermiglia', 'http://www.eremotuscolano.it'), ('Villa Simone', 'villa-simone', 'https://www.villasimone.it'))], 'from the member list of the Frascati wine consortium'),
+    'it-marino': makers([('Dino Limiti', S('https://www.ice.it/en/my-home/find-your-italian-partner/company-details/605220/DINO-LIMITI', 'Dino Limiti, company page', 'ICE, Italian Trade Agency'), 'https://www.dinolimiti.it'), ('Gotto d’Oro', S('https://italiancompaniesforlargescaledistribution.digital.ice.it/azienda/gotto-doro-societa-cooperativa', 'Gotto d’Oro, company page', 'ICE, Italian Trade Agency'), 'https://www.gottodoro.it/')], 'in the town of Marino that the Italian Trade Agency lists'),
+    'it-orvieto': makers([(n, UM(s, n), w) for n, s, w in (('Cantina Altarocca', 'en/dettaglio-offerta/-/dettaglio/cantina-altarocca_7756_producer_it', 'https://www.altaroccawineresort.com'), ('Cantina Custodi', 'dettaglio-offerta/-/dettaglio/cantina-custodi_9179_producer', 'https://www.cantinacustodi.it'), ('Castello di Montegiove', 'en/dettaglio-offerta/-/dettaglio/castello-di-montegiove_5974_producer', 'https://www.castellomontegiove.com'), ('Decugnano dei Barbi', 'en/dettaglio-offerta/-/dettaglio/decugnano-dei-barbi_9154_producer', 'https://www.decugnanodeibarbi.com/it'), ('Tenuta Le Velette', 'en/dettaglio-offerta/-/dettaglio/tenuta-le-velette_9320_producer', 'https://www.tenutalevelette.com'))], 'with an Orvieto Classico on the Umbria Region’s tourism portal'),
+})
+PRODUCERS['it-marino']['selection'] += ' Dino Limiti’s page there lists wines sold as IGT Lazio, not as Marino.'
 
 
 def save(p, d, web=False):
