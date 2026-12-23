@@ -1,5 +1,6 @@
 """English for the plain Romanian colour labels ("vinuri albe", "Vin roşu") in data/wines/ro-*.json, and the stray n
-that the scholarly table adds to Fetească Neagră in the grape names of data/regions/ro-*.json. Safe to run again."""
+that the scholarly table adds to Fetească Neagră in the grape names of data/regions/ro-*.json, plus its misspelling
+Băbeasacă for Băbească (the official Romanian specifications print Băbească). Safe to run again."""
 import json, re
 from pathlib import Path
 
@@ -29,4 +30,10 @@ for p in sorted((ROOT / 'data/regions').glob('ro-*.json')):
     raw = p.read_text()
     if 'Neagrăn' in raw:
         p.write_text(re.sub(r'Neagrăn\b', 'Neagră', raw)); grapes.append(p.stem)
+spelling = []
+for p in sorted((ROOT / 'data/regions').glob('ro-*.json')):
+    raw = p.read_text()
+    if 'Băbeasacă' in raw:
+        p.write_text(raw.replace('Băbeasacă', 'Băbească')); spelling.append(p.stem)
+print('Băbească spelling:', len(spelling), *spelling)
 print('labels:', len(labels), *labels, '\nstray n:', len(grapes), *grapes)
