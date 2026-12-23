@@ -112,12 +112,19 @@
   {
    "status": "in_force",
    "title": "Vermentino (Rolle) is allowed",
-   "text": "The rules of 27 November 2026 add Vermentino, known in France as Rolle, as an accessory grape for white, red and rosé wines. In whites the six main grapes must fill at least 60% of the vineyard, so accessory grapes together stay at 40% or less. In reds and rosés, white grapes may fill at most 10%. On the label: EU law lets only wines from Italy, Australia, the United States and Croatia name the grape Vermentino. The EU table does not mention the name Rolle, so whether a label may use it is not settled here.",
+   "text": "The rules of 27 November 2026 make Vermentino, known in France as Rolle, an accessory grape for white, red and rosé wines. Before, it was only a trial grape, listed under the name Rolle. In whites the six main grapes must fill at least 60% of the vineyard, down from 80%, so accessory grapes together stay at 40% or less. In reds and rosés, white grapes may fill at most 10%. On the label: EU law lets only wines from Italy, Australia, the United States and Croatia name the grape Vermentino. The EU table does not mention the name Rolle, so whether a label may use it is not settled here.",
    "sources": [
     {
      "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-74366017-ee33-4789-9d4b-725123bcefc2/telechargement",
      "title": "Cahier des charges: Côtes du Rhône Villages (arrêté of 27 November 2026)",
      "publisher": "INAO / Ministère de l’Agriculture (Bulletin officiel)",
+     "accessed": "2026-12-23",
+     "tier": "official"
+    },
+    {
+     "url": "https://extranet.inao.gouv.fr/fichier/PNO2024CotesduRhoneVillages.pdf",
+     "title": "Côtes du Rhône Villages: the earlier rules and their 2024 changes (Rolle as a trial grape; main white grapes at least 80%)",
+     "publisher": "INAO (national opposition procedure)",
      "accessed": "2026-12-23",
      "tier": "official"
     },
@@ -130,6 +137,35 @@
     }
    ],
    "checked": "2026-12-23"
+  },
+  {
+   "status": "in_force",
+   "title": "Caladoc, Couston and Marselan for reds and rosés",
+   "text": "The rules of 27 November 2026 list Caladoc, Couston and Marselan among the accessory grapes for red and rosé wines. The main grapes, Grenache, Syrah and Mourvèdre, must fill at least 80% of the vineyard.",
+   "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-74366017-ee33-4789-9d4b-725123bcefc2/telechargement",
+     "title": "Cahier des charges: Côtes du Rhône Villages (arrêté of 27 November 2026)",
+     "publisher": "INAO / Ministère de l’Agriculture (Bulletin officiel)",
+     "accessed": "2026-12-23",
+     "tier": "official"
+    }
+   ],
+   "checked": "2026-12-23"
   }
- ]
+ ],
+ "styles": {
+  "colours": [
+   "red",
+   "white",
+   "rose"
+  ],
+  "colours_source": {
+   "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-74366017-ee33-4789-9d4b-725123bcefc2/telechargement",
+   "title": "Cahier des charges: Côtes du Rhône Villages (arrêté of 27 November 2026)",
+   "publisher": "INAO / Ministère de l’Agriculture (Bulletin officiel)",
+   "accessed": "2026-12-23",
+   "tier": "official"
+  }
+ }
 }

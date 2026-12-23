@@ -298,6 +298,7 @@ for (const gid of sampleGrapes) {
 // 5. Exact search ranking check
 await Search.load();
 const EXPECTED_SEARCH = [
+  ['Seyssuel', 'region', 'fr-cotes-du-rhone'], ['Vienne-Seyssuel', 'region', 'fr-cotes-du-rhone'], ['Côtes du Rhône Villages Chusclan', 'region', 'fr-cotes-du-rhone-villages-chusclan'], ['Cotes du Rhone Villages Vaison-la-Romaine', 'region', 'fr-cotes-du-rhone-villages-vaison-la-romaine'],
   ['Chasselas', 'grape', 'chasselas-blanc'], ['Gutedel', 'grape', 'chasselas-blanc'], ['Petite Arvine', 'grape', 'arvine-petite'], ['Arvine', 'grape', 'arvine-petite'], ['Savagnin', 'grape', 'savagnin-blanc'], ['Poulsard', 'grape', 'poulsard-noir'], ['Ploussard', 'grape', 'poulsard-noir'], ['Trousseau', 'grape', 'trousseau-noir'], ['Bastardo', 'grape', 'trousseau-noir'], ['Merenzao', 'grape', 'trousseau-noir'], ['Mondeuse', 'grape', 'mondeuse-noire'], ['Altesse', 'grape', 'altesse'], ['Jacquère', 'grape', 'jacquere'], ['Jacquere', 'grape', 'jacquere'], ['Gringet', 'grape', 'gringet'], ['Gelber Muskateller', 'grape', 'muscat-a-petits-grains-blancs'],
   ['Utiel-Requena', 'region', 'es-utiel-requena'], ['Requena', 'region', 'es-utiel-requena'], ['Manchuela', 'region', 'es-manchuela'], ['Almansa', 'region', 'es-almansa'], ['La Mancha', 'region', 'es-la-mancha'], ['Marino', 'region', 'it-marino'],
   ['Somontano', 'region', 'es-somontano'], ['Barbastro', 'region', 'es-somontano'], ['Campo de Borja', 'region', 'es-campo-de-borja'], ['Jumilla', 'region', 'es-jumilla'], ['Yecla', 'region', 'es-yecla'], ['Bullas', 'region', 'es-bullas'],
@@ -1087,6 +1088,8 @@ for (const f of ['cotes-du-rhone', 'cotes-du-rhone-villages', 'chatillon-en-dioi
   if (upd.length < 38) hits.push(`v109: only ${upd.length} regions carry rule changes`);
   for (const r of upd) for (const u of r.rule_updates) if (!['in_force', 'pending'].includes(u.status) || !u.text || !u.checked || !u.sources?.length) hits.push(`v109: ${r.id}: “${u.title}” lacks a status, text, source or date`);
   for (const id of ['fr-bourgogne', 'fr-coteaux-bourguignons', 'fr-sancerre', 'pt-porto', 'it-barbera-d-asti']) if (!upd.find(r => r.id === id)?.rule_updates.some(u => u.status === 'pending')) hits.push(`v109: ${id}: the proposal is not marked pending`);
+  for (const r of upd.filter(r => r.id.startsWith('fr-cotes-du-rhone-villages'))) if (!r.styles?.colours?.includes('white') || !r.styles.colours_source) hits.push(`v109: ${r.id}: white wine is missing from the colours`);
+  if (upd.find(r => r.id === 'it-chianti-classico')?.rule_updates[0].effective !== '2026-12-24') hits.push('v109: Gran Selezione lacks its start date');
 }
 // T3-5: nine areas of Australia, New Zealand and South Africa
 const t35Areas = ['au-adelaide-hills', 'au-eden-valley', 'au-mornington-peninsula', 'nz-wairarapa', 'nz-gimblett-gravels', 'za-robertson', 'za-elgin', 'za-walker-bay', 'za-hemel-en-aarde-valley'];

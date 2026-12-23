@@ -481,11 +481,12 @@ function geoSoilClimateBlocks(r) {
 }
 
 // dated rule changes and proposals (t3_rules.py): each says whether it is in force or still pending
+const longDay = d => esc(new Date(d + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }));
 function ruleUpdates(r) {
   const u = r.rule_updates;
   if (!u?.length) return '';
-  return `<h3>Recent rule changes</h3>${u.map(x => `<p><span class="typ">${x.status === 'pending' ? 'Pending, not law yet' : 'In force'}</span> <b>${esc(x.title)}.</b> ${esc(x.text)}</p>`).join('')}
-    <p class="note">Checked on ${esc(new Date(u[0].checked + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }))}.</p>
+  return `<h3>Recent rule changes</h3>${u.map(x => `<p><span class="typ">${x.status === 'pending' ? 'Pending, not law yet' : x.effective && new Date().toISOString().slice(0, 10) < x.effective ? `Effective ${longDay(x.effective)}, not in force yet` : 'In force'}</span> <b>${esc(x.title)}.</b> ${esc(x.text)}</p>`).join('')}
+    <p class="note">Checked on ${longDay(u[0].checked)}.</p>
     ${srcList(u.flatMap(x => x.sources).filter((s, i, a) => a.findIndex(y => y.url === s.url) === i))}`;
 }
 
@@ -781,7 +782,7 @@ export async function regionSheet(id, meta) {
   const allCuSrc = collectSources(cu);
   const expSources = `${allCuSrc.length ? `<details class="fold"><summary>All sources for typical guidance (${allCuSrc.length})</summary>${srcList(allCuSrc)}<p class="note">Checked ${esc(cu.checked)}. Summaries are in our own words; figures marked “our division” or “our weighting” are worked out from the published totals.</p></details>` : ''}
     ${srcList(collectSources(r.identity_sources, seasonCfg.sources))}${vitSrc.length ? srcList(vitSrc) : ''}${meta ? srcList(meta.sources) : ''}${gapsBlock(r.gaps)}`;
-  const begSources = collectSources(r.identity_sources, cu, sd?.source, seasonCfg.begSources);
+  const begSources = collectSources(r.identity_sources, r.styles?.colours_source, cu, sd?.source, seasonCfg.begSources);
 
   const begBody = [
     isSub ? sec('Parent region', parentHTML) : '',

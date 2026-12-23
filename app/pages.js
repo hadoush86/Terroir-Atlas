@@ -104,8 +104,11 @@ export async function coverageSheet() {
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
   ['23 December 2026', '10.109', ['Expert pages now show recent rule changes under the legal rules, each marked “In force” or “Pending, not law yet”, with its source and the day it was checked.',
-    'In force: Vermentino (Rolle) in Côtes du Rhône and Côtes du Rhône Villages, white wine in eleven more named villages, Seyssuel and Vienne in Côtes du Rhône, the trial grapes Orellis and Serelis in Champagne, and the term Gran Selezione, reserved from 24 December.',
-    'Pending: more grapes in Bourgogne and Coteaux Bourguignons, bottling inside Sancerre, Douro-only spirit for Port, and Italian wine names in the US Farm Bill.',
+    'In force: Vermentino (Rolle) in Côtes du Rhône and Côtes du Rhône Villages, white wine in eleven more named villages, Seyssuel and Vienne in Côtes du Rhône, and the trial grapes Orellis and Serelis in Champagne. The term Gran Selezione is reserved from 24 December 2026.',
+    'The named villages of Côtes du Rhône Villages now show their wine colours to Beginners too: ten make red, white and rosé, ten make red and white.',
+    'A search for Seyssuel or Vienne-Seyssuel leads to Côtes du Rhône.',
+    'Champagne: Chardonnay Rose joined the rules in 2025, not 2026. That year is put right.',
+    'Pending: a cru for Seyssuel, more grapes in Bourgogne and Coteaux Bourguignons, bottling inside Sancerre, Douro-only spirit for Port, and Italian wine names in the US Farm Bill.',
     'The grape rules of Côtes du Rhône Villages now follow the rule book of November 2026 instead of the one of 2011.']],
   ['23 December 2026', '10.108', ['Eighteen more French pages: jumbled tables of figures are taken out of the French wine texts, and clear summaries replace the machine English: Ajaccio, Bellet, Bordeaux, Bourg, Bourgogne, Bourgogne Passe-tout-grains, Collioure, Côte de Beaune, Côte de Nuits-Villages, Coteaux Bourguignons, Côtes de Toul, Graves de Vayres, Limoux, Mâcon, Morey-Saint-Denis, Muscat de Frontignan, Patrimonio and Sainte-Foy-Bordeaux. Alsace lost only its jumbled tables.',
     'The texts about the land are now clear English on those eighteen pages, and on Côtes du Rhône Villages, Châtillon-en-Diois, Côtes du Vivarais, Luberon, Ventoux, Rasteau, Costières de Nîmes, Hermitage and Vinsobres.',

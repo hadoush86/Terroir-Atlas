@@ -1,7 +1,8 @@
 """Rule changes of late 2026 (user request of 23 December), each checked at its official source on 23 December 2026.
 
 `rule_updates` on a region holds dated changes for Expert: status 'in_force' (with the act and its date) or 'pending' (not law
-yet, shown with that label). Where the grape lists change, the lists change too. Beginner facts are untouched.
+yet, shown with that label). Where the grape lists change, the lists change too. `effective` is a start date: before it the page says when the rule takes effect.
+Beginner changes in one place: the wine colours of the Villages page and its named villages.
 Not a full rebuild of the web indexes: only the entries touched here are patched.
 Recheck the pending items at their sources before each release. Safe to run again.
 """
@@ -20,6 +21,11 @@ def src(url, title, publisher, tier='official', note=None):
 MIN = 'INAO / Ministère de l’Agriculture (Bulletin officiel)'
 CDR = src(BO + '2b3c1d61-4ea1-402b-896b-048876002f81/telechargement', 'Cahier des charges: Côtes du Rhône (arrêté of 27 November 2026)', MIN)
 CDRV = src(BO + '74366017-ee33-4789-9d4b-725123bcefc2/telechargement', 'Cahier des charges: Côtes du Rhône Villages (arrêté of 27 November 2026)', MIN)
+CDRV24 = src('https://extranet.inao.gouv.fr/fichier/PNO2024CotesduRhoneVillages.pdf', 'Côtes du Rhône Villages: the earlier rules and their 2024 changes (Rolle as a trial grape; main white grapes at least 80%)', 'INAO (national opposition procedure)')
+CDR26P = src('https://extranet.inao.gouv.fr/fichier/PNO2026CDCAOPCotesduRhone.pdf', 'Côtes du Rhône: the changes of 2026 against the earlier rules (Rolle from trial grape to accessory grape)', 'INAO (national opposition procedure)')
+VINETUR = src('https://www.vinetur.com/en/20261209112886/france-adds-vineyards-around-vienne-to-the-cotes-du-rhone-appellation.html', 'France Adds Vineyards Around Vienne to the Côtes du Rhône Appellation', 'Vinetur (trade press)', 'reliable')
+REUSSIR = src('https://www.reussir.fr/articles/vins-de-la-vallee-du-rhone-les-aop-souvrent-de-nouveaux-terroirs-et-couleurs', 'Vins de la vallée du Rhône : les AOP s’ouvrent à de nouveaux terroirs et couleurs', 'Réussir Vigne (trade press)', 'reliable')
+CHAMP25 = src('https://www.sgv-champagne.fr/wp-content/uploads/2025/08/CDC_Champagne_.pdf', 'Cahier des charges: Champagne (arrêté of 31 July 2025), with Chardonnay Rose', 'Ministère de l’Agriculture (Bulletin officiel), copy at the Syndicat général des vignerons')
 CHAMP = src(BO + 'f02f0133-1e1a-4ad1-b47f-8051af71ae8c/telechargement', 'Cahier des charges: Champagne (arrêté of 24 November 2026)', MIN)
 BOURG = src(BO + 'ec178d00-67b7-43a8-8f37-7f79bedf3a3d/telechargement', 'Cahier des charges: Bourgogne (arrêté of 27 October 2026)', MIN)
 EU33 = src('https://eur-lex.europa.eu/eli/reg_del/2019/33/oj', 'Delegated Regulation (EU) 2019/33, article 50(4) and Annex IV, part B', 'European Union, EUR-Lex')
@@ -31,9 +37,13 @@ BILL = src('https://www.govinfo.gov/content/pkg/BILLS-119hr11270rds/html/BILLS-1
 WN = src('https://winenews.it/en/italy-revolt-against-usa-farm-bill-which-considers-made-in-italy-excellences-as-common-names_611051/', 'Italy revolt against USA “Farm Bill”', 'WineNews (trade press)', 'reliable')
 
 ROLLE = {'status': 'in_force', 'title': 'Vermentino (Rolle) is allowed',
-         'text': 'The rules of 27 November 2026 add Vermentino, known in France as Rolle, as an accessory grape for white, red and rosé wines. In whites the six main grapes must fill at least 60% of the vineyard, '
+         'text': 'The rules of 27 November 2026 make Vermentino, known in France as Rolle, an accessory grape for white, red and rosé wines. Before, it was only a trial grape, listed under the name Rolle. In whites the six main grapes must fill at least 60% of the vineyard, '
                  'so accessory grapes together stay at 40% or less. In reds and rosés, white grapes may fill at most 10%. '
                  'On the label: EU law lets only wines from Italy, Australia, the United States and Croatia name the grape Vermentino. The EU table does not mention the name Rolle, so whether a label may use it is not settled here.'}
+SHARE = 'In whites the six main grapes must fill at least 60% of the vineyard'
+ROLLE_V = dict(ROLLE, text=ROLLE['text'].replace(SHARE, SHARE + ', down from 80%'))
+MORE_RED = {'status': 'in_force', 'title': 'Caladoc, Couston and Marselan for reds and rosés',
+            'text': 'The rules of 27 November 2026 list Caladoc, Couston and Marselan among the accessory grapes for red and rosé wines. The main grapes, Grenache, Syrah and Mourvèdre, must fill at least 80% of the vineyard.', 'sources': [CDRV]}
 ALL = ['chusclan', 'roaix', 'rochegude', 'rousset-les-vignes', 'sablet', 'saint-gervais', 'saint-maurice', 'saint-pantaleon-les-vignes', 'seguret', 'valreas']
 RED_WHITE = ['gadagne', 'massif-d-uchaux', 'nyons', 'plan-de-dieu', 'puymeras', 'saint-andeol', 'sainte-cecile', 'signargues', 'suze-la-rousse', 'vaison-la-romaine']
 FARM = {'status': 'pending', 'title': 'United States: “{0}” as a common name',
@@ -49,17 +59,19 @@ BURG = {'status': 'pending', 'title': 'Request for more grapes',
         'text': 'The growers’ union has asked the INAO to allow more grapes, among them the old varieties Sacy and Tressot and a disease-resistant one, Pinot Kors, in small shares. This is a request, reported by the trade press.'}
 
 UPDATES = {
-    'fr-cotes-du-rhone': [dict(ROLLE, sources=[CDR, EU33]),
+    'fr-cotes-du-rhone': [dict(ROLLE, sources=[CDR, CDR26P, EU33]),
         {'status': 'in_force', 'title': 'Seyssuel and Vienne join the area',
          'text': 'The rules of 27 November 2026 add three communes in Isère, Chasse-sur-Rhône, Seyssuel and Vienne, and Flaviac in Ardèche. Wine from there is plain Côtes du Rhône: the rules give no right to put the name Seyssuel on the label as an appellation. '
-                 'Our map outline is an INAO file of 30 November 2026 and does not reach Seyssuel yet.', 'sources': [CDR]}],
-    'fr-cotes-du-rhone-villages': [dict(ROLLE, sources=[CDRV, EU33]),
+                 'Our map outline is an INAO file of 30 November 2026 and does not reach Seyssuel yet.', 'sources': [CDR]},
+        {'status': 'pending', 'title': 'A cru of its own for Seyssuel',
+         'text': 'The growers around Vienne and Seyssuel want a cru of their own later on. This is a plan reported by the trade press: we found no application or decision at the INAO, and the name is not settled.', 'sources': [VINETUR, REUSSIR]}],
+    'fr-cotes-du-rhone-villages': [dict(ROLLE_V, sources=[CDRV, CDRV24, EU33]), MORE_RED,
         {'status': 'in_force', 'title': 'All 21 named villages may now make white wine',
          'text': 'The rules of 27 November 2026 open white wine to eleven more names: Chusclan, Gadagne, Massif d’Uchaux, Nyons, Plan de Dieu, Puyméras, Saint-Andéol, Sainte-Cécile, Signargues, Suze-la-Rousse and Vaison-la-Romaine. '
                  'Chusclan may now make white, red and rosé; the other ten make white and red, not rosé.', 'sources': [CDRV]}],
     'fr-champagne': [{'status': 'in_force', 'title': 'Orellis and Serelis on trial',
-         'text': 'The rules of 24 November 2026 allow two more disease-resistant white grapes, Orellis and Serelis, beside Voltis. They are trial grapes, not main ones: the three together may fill at most 5% of a grower’s vineyard and 10% of a blend, and the grower must sign an agreement first.', 'sources': [CHAMP]}],
-    'it-chianti-classico': [{'status': 'in_force', 'title': 'Gran Selezione is reserved',
+         'text': 'The rules of 24 November 2026 allow two more disease-resistant white grapes, Orellis and Serelis, beside Voltis. That makes 11 grapes in the rules: eight main ones and three on trial. The three trial grapes together may fill at most 5% of a grower’s vineyard and 10% of a blend, so no Champagne can be made from them alone. The grower must sign an agreement with the INAO and the growers’ union first.', 'sources': [CHAMP]}],
+    'it-chianti-classico': [{'status': 'in_force', 'effective': '2026-12-24', 'title': 'Gran Selezione is reserved',
          'text': 'From 24 December 2026, Italian law (no. 228 of 27 November 2026) keeps the words “Gran Selezione” for wines whose rules already used them before 1 January 2026. The law does not name Chianti Classico, but this wine’s own rules already have a Gran Selezione, so it keeps the term. '
                  'For the other DOCG wines the law now offers the word “Supremo” instead.', 'sources': [LEGGE]}],
     'fr-bourgogne': [dict(BURG, text=BURG['text'] + ' The rules in force, of 27 October 2026, do not list Sacy or Pinot Kors, and allow Tressot only in plots planted before 31 July 2009.', sources=[BOURG, VITI])],
@@ -74,7 +86,7 @@ for v in ALL + RED_WHITE:
     col = 'white, red and rosé wine' if v in ALL else 'white and red wine, not rosé'
     UPDATES[f'fr-cotes-du-rhone-villages-{v}'] = [
         *([{'status': 'in_force', 'title': 'White wine is allowed', 'text': f'The rules of 27 November 2026 open this name to white wine. It may now stand on {col}.', 'sources': [CDRV]}] if new else []),
-        dict(ROLLE, sources=[CDRV, EU33])]
+        dict(ROLLE_V, sources=[CDRV, CDRV24, EU33]), MORE_RED]
 
 N = {'grenache': 'garnacha-tinta', 'mourvèdre': 'monastrell', 'syrah': 'syrah', 'bourboulenc': 'bourboulenc', 'clairette': 'clairette-blanche', 'grenache blanc': 'garnacha-blanca', 'marsanne': 'marsanne',
      'roussanne': 'roussanne', 'viognier': 'viognier', 'clairette rose': 'clairette-rose', 'grenache gris': 'garnacha-roja', 'piquepoul blanc': 'piquepoul-blanc', 'ugni blanc': 'trebbiano-toscano', 'Vermentino': 'vermentino',
@@ -137,6 +149,15 @@ def main():
                 a = v.index(' Voltis B,')
                 d['styles']['rules']['varieties_note'] = v[:a] + (' Three disease-resistant varieties are allowed on trial, ‘of interest for adaptation’: Voltis B since 2023, Orellis B and Serelis B since November 2026. '
                     'Together they may fill at most 5 % of the holding’s plantings and 10 % of a blend, never alone.')
+            d['styles']['rules']['varieties_note'] = d['styles']['rules']['varieties_note'].replace('Chardonnay Rose was added in 2026.', 'Chardonnay Rose was added in 2025.')
+            s = d['sommelier']['note']
+            s['expert'] = s['expert'].replace('Chardonnay Rose since 2026', 'Chardonnay Rose since 2025')
+            g['sources'] = [x for x in g['sources'] if x['url'] != CHAMP25['url']] + [CHAMP25]
+        if rid.startswith('fr-cotes-du-rhone-villages'):  # Beginner sees the colours too
+            st = d.get('styles') or {}
+            st['colours'] = ['red', 'white'] if rid.removeprefix('fr-cotes-du-rhone-villages-') in RED_WHITE else ['red', 'white', 'rose']
+            st['colours_source'] = CDRV
+            d['styles'] = st
         new = set(g.get('permitted') or []) - before
         for x in new:
             added.setdefault(x, set()).add(rid)
@@ -160,6 +181,16 @@ def main():
         for e in S:
             if e['k'] == 'grape' and e['id'] == x and 'w' in e:
                 e['w'] += n
+    for e in S:  # Seyssuel has no page: the name leads to Côtes du Rhône
+        if e['k'] == 'region' and e['id'] == 'fr-cotes-du-rhone':
+            e['n'] = [*dict.fromkeys([*e['n'], 'seyssuel', 'vienne seyssuel'])]
+    yp = ROOT / 'data/web/styles.json'
+    yraw = yp.read_text()
+    Y = json.loads(yraw)
+    for y in Y['styles']:
+        if y['key'] in ('red', 'white', 'rose'):
+            y['ids'] = sorted(set(y['ids']) | {f'fr-cotes-du-rhone-villages-{v}' for v in ALL + (RED_WHITE if y['key'] != 'rose' else [])})
+    write(yp, Y, yraw, True)
     write(gp, G, graw, True)
     write(sp, S, sraw, True)
     print(len(UPDATES), 'regions;', {k: len(v) for k, v in added.items()})
