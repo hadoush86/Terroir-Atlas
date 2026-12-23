@@ -19,7 +19,7 @@ sessions and are kept as they were written, so where they disagree, the newer se
 - C1b (ta-v10-111): 18 more pages, among them the nine of T4-1. Left: 334 in France, 1,356 in all.
 - C1c (ta-v10-112): 18 more French pages. Left: 316 in France, 1,338 in all.
 - C1d (ta-v10-113): 18 more French pages. Left: 298 in France, 1,320 in all.
-- C1e (ta-v10-114): clean English, chunk 7/10.
+- C1e (ta-v10-114): clean English, chunk 8/10.
 
 ## Rule changes of late 2026 (23 Dec, prepared as ta-v10-109)
 
