@@ -119,7 +119,7 @@
     "why": "not in VIVC"
    }
   ],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 8 names in that list could not be matched to a variety in the atlas: Zöldszilváni, Cabernet sauv., Ezerfürtű, Cserszegi fűszeres, Csabagyöngye, Ügyiratszám: PGI-HU-A1329-AM01 and others.",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 2 names in that list could not be matched to a variety in the atlas: Zöldszilváni, Leányka.",
   "sources": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -187,7 +187,11 @@
    "mueller-thurgau-weiss",
    "riesling-weiss",
    "pinot-noir",
-   "pinot-blanc"
+   "pinot-blanc",
+   "cabernet-sauvignon",
+   "ezerfuertue",
+   "cserszegi-fueszeres",
+   "csaba-gyoengye"
   ],
   "principal_source": {
    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -199,12 +203,6 @@
   },
   "principal_unresolved": [
    "Zöldszilváni",
-   "Cabernet sauv.",
-   "Ezerfürtű",
-   "Cserszegi fűszeres",
-   "Csabagyöngye",
-   "Ügyiratszám: PGI-HU-A1329-AM01",
-   "Ügyiratszám: PGI-HU-A1329-AM01",
    "Leányka"
   ],
   "spec_names": {
@@ -257,7 +255,10 @@
    "riesling-weiss": "Rajnai rizling",
    "pinot-noir": "Pinot noir",
    "pinot-blanc": "Pinot blanc",
-   "cabernet-sauvignon": "Cabernet sauv"
+   "cabernet-sauvignon": "Cabernet sauv",
+   "ezerfuertue": "Ezerfürtű",
+   "cserszegi-fueszeres": "Cserszegi fűszeres",
+   "csaba-gyoengye": "Csabagyöngye"
   }
  },
  "location": {
@@ -347,11 +348,6 @@
     "what": "Grape names not linked to a variety",
     "names": [
      "Zöldszilváni",
-     "Cabernet sauv.",
-     "Ezerfürtű",
-     "Cserszegi fűszeres",
-     "Csabagyöngye",
-     "Ügyiratszám: PGI-HU-A1329-AM01",
      "Leányka"
     ],
     "why": "Named as a main grape, but it fits no single variety in the atlas grape list."

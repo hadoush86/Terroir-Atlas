@@ -108,7 +108,7 @@
    "budai-zoeld"
   ],
   "unresolved": [],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 4 names in that list could not be matched to a variety in the atlas: Ügyiratszám: PDO-HU-A1506-AM01, Cabernet sauv., Cserszegi fűszeres, Rózsakő.",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -171,7 +171,10 @@
    "muscat-a-petits-grains-blancs",
    "savagnin-blanc",
    "riesling-weiss",
-   "pinot-noir"
+   "pinot-noir",
+   "cabernet-sauvignon",
+   "cserszegi-fueszeres",
+   "rozsakoe"
   ],
   "principal_source": {
    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -180,13 +183,7 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-HU-A1506_sd0.txt."
-  },
-  "principal_unresolved": [
-   "Ügyiratszám: PDO-HU-A1506-AM01",
-   "Cabernet sauv.",
-   "Cserszegi fűszeres",
-   "Rózsakő"
-  ]
+  }
  },
  "styles": {
   "eu_categories": [
@@ -248,16 +245,6 @@
  },
  "gaps": {
   "items": [
-   {
-    "what": "Grape names not linked to a variety",
-    "names": [
-     "Ügyiratszám: PDO-HU-A1506-AM01",
-     "Cabernet sauv.",
-     "Cserszegi fűszeres",
-     "Rózsakő"
-    ],
-    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
-   },
    {
     "what": "Year the name was first recognised",
     "why": "Not in the sources loaded so far. The EU register dates its protection from 2006-02-17; that is the register's date, often later than the name's own history."

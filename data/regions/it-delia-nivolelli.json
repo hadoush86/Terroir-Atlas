@@ -147,7 +147,9 @@
    "sauvignon-blanc",
    "perricone",
    "sangiovese",
-   "cabernet-sauvignon"
+   "cabernet-sauvignon",
+   "calabrese",
+   "ansonica"
   ],
   "principal_source": {
    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -157,10 +159,6 @@
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0777_sd0.txt."
   },
-  "principal_unresolved": [
-   "CALABRESE O NERO D'AVOLA",
-   "ANSONICA O INZOLIA"
-  ],
   "proportion_rules": {
    "text": "Articolo 2 Base ampelografica a) La denominazione di origine controllata \"Delia Nivolelli\", con la specificazione di uno dei seguenti vitigni: Grillo; Grecanico; Damaschino; Inzolia; Chardonnay; Muller Thurgau; Sauvignon; Nero d'Avola; Pignatello o Perricone; Merlot; Cabernet-Sauvignon; Syrah; Sangiovese, e' riservata ai vini ottenuti con almeno l'85% dalle uve provenienti dai vigneti costituiti dai corrispondenti vitigni. Possono concorrere alla produzione dei suddetti vini, in misura non superiore al 15%, anche le uve di altri vitigni, purche' a bacca di colore analogo, idonei alla coltivazione nella regione Sicilia, iscritti nel registro nazionale delle varietà di vite per uve da vino approvato, con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. b) La denominazione di origine controllata \"Delia Nivolelli\" seguita dalla specificazione \"bianco\" e' riservata al vino ottenuto dalle uve provenienti dai vigneti aventi, in ambito aziendale, la seguente composizione ampelografica: Grecanico, Inzolia e Grillo, da sole o congiuntamente, in misura non inferiore al 65%. Possono concorrere alla produzione di tale vino anche altri vitigni a bacca bianca, idonei alla coltivazione nella regione Sicilia, come sopra specificato, da soli o congiuntamente, fino ad un massimo del 35%. c) La denominazione di origine controllata \"Delia Nivolelli\", seguita dalla specificazione \"rosso\" e' riservata al vino ottenuto dalle uve provenienti dai vigneti aventi, in ambito aziendale, la seguente composizione ampelografica: Nero d'Avola, Pignatello o Perricone, Merlot, Cabernet sauvignon, Syrah e Sangiovese da sole o congiuntamente, in misura non inferiore al 65%. Possono concorrere alla produzione di detto vino anche le uve provenienti da altri vitigni a bacca nera, idonei alla coltivazione nella regione Sicilia, come sopra specificato, autorizzati o raccomandati nella provincia di Trapani, da soli o congiuntamente e fino ad un massimo del 35%. d) La denominazione di origine controllata \"Delia Nivolelli\" seguita dalla specificazione \"spumante\" e' riservata al prodotto ottenuto dalle uve delle varieta' appresso indicate provenienti dai vigneti presenti in ambito aziendale: Grecanico, Chardonnay, Inzolia, Damaschino e Grillo, da sole o congiuntamente. Nel caso che uno dei suddetti vitigni sia rappresentato per almeno l'85%, la denominazione di origine controllata \"Delia Nivolelli\" spumante può essere seguita dalla specificazione del relativo vitigno. 2",
    "lang": "it"
@@ -228,14 +226,6 @@
  },
  "gaps": {
   "items": [
-   {
-    "what": "Grape names not linked to a variety",
-    "names": [
-     "CALABRESE O NERO D'AVOLA",
-     "ANSONICA O INZOLIA"
-    ],
-    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
-   },
    {
     "what": "Year the name was first recognised",
     "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."

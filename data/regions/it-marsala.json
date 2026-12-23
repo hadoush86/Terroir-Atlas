@@ -90,7 +90,7 @@
    "planta-fina"
   ],
   "unresolved": [],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It names Catarratto without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It names Catarratto without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them. 2 names in that list could not be matched to a variety in the atlas: spumanti di qualità), spumanti di qualità).",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -132,7 +132,9 @@
    "grillo",
    "planta-fina",
    "nerello-mascalese",
-   "perricone"
+   "perricone",
+   "calabrese",
+   "ansonica"
   ],
   "principal_source": {
    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -143,8 +145,6 @@
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0785_sd0.txt."
   },
   "principal_unresolved": [
-   "CALABRESE O NERO D'AVOLA",
-   "ANSONICA O INZOLIA",
    "spumanti di qualità)",
    "spumanti di qualità)"
   ],
@@ -220,8 +220,6 @@
    {
     "what": "Grape names not linked to a variety",
     "names": [
-     "CALABRESE O NERO D'AVOLA",
-     "ANSONICA O INZOLIA",
      "spumanti di qualità)"
     ],
     "why": "Named as a main grape, but it fits no single variety in the atlas grape list."

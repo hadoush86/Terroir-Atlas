@@ -139,7 +139,9 @@
    "sauvignon-blanc",
    "sangiovese",
    "syrah",
-   "merlot-noir"
+   "merlot-noir",
+   "calabrese",
+   "ansonica"
   ],
   "principal_source": {
    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -149,10 +151,6 @@
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0797_sd0.txt."
   },
-  "principal_unresolved": [
-   "CALABRESE O NERO D'AVOLA",
-   "ANSONICA O INZOLIA"
-  ],
   "proportion_rules": {
    "text": "Articolo 2 Base ampelografica 1. La denominazione d'origine controllata \"Sambuca di Sicilia\" bianco, rosso, e rosato è riservata ai vini ottenuti dalle uve provenienti da vigneti, aventi, nell'ambito aziendale, la seguente 1 composizione ampelografica: \"Sambuca di Sicilia\" bianco: Ansonica (o Inzolia o Insolia) non meno del 50%; la restante percentuale deve essere rappresentata, congiuntamente o disgiuntamente, dai vitigni, presenti in ambito aziendale, a bacca bianca non aromatici, idonei alla coltivazione nella regione Sicilia, iscritti nel registro nazionale delle varietà di vite per uve da vino approvato, con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. \"Sambuca di Sicilia\" rosso e rosato: Nero d'Avola non meno del 50%; la restante percentuale deve essere rappresentata, congiuntamente o disgiuntamente, da vitigni, a bacca nera, presenti nell'ambito aziendale, non aromatici, idonei alla coltivazione nella regione Sicilia, come sopra specificato. 2. La denominazione d'origine controllata \"Sambuca di Sicilia\", con la specificazione di uno dei seguenti vitigni: \"Chardonnay\", \"Grecanico\", \"Ansonica\" o \"Inzolia\" o \"Insolia\" è riservata ai vini ottenuti da uve provenienti da vigneti costituiti per almeno l'85% dal corrispondente vitigno. Possono concorrere alla produzione di detti vini le uve di altri vitigni, presenti in ambito aziendale non aromatici, idonei alla coltivazione nella regione Sicilia, come sopra specificato, fino ad un massimo del 15%. 3. La denominazione d'origine controllata \"Sambuca di Sicilia\", con la specificazione di uno dei seguenti vitigni: \"Nero D'Avola\", \"Cabernet-Sauvignon\", \"Sangiovese\", \"Merlot\", \"Sirah\" è riservata ai vini ottenuti da uve provenienti da vigneti costituiti, per almeno l'85%, dal corrispondente vitigno. Possono concorrere alla produzione di detti vini le uve di altri vitigni a bacca nera, presenti nell'ambito aziendale, non aromatici, idonei alla coltivazione nella regione Sicilia, come sopra specificato, fino ad un massimo del 15%. 4. La denominazione d'origine controllata \"Sambuca di Sicilia\", passito è riservata ai vini ottenuti da uve del vitigno Ansonica o Inzolia o Insolia per almeno il 50%. Possono concorrere alla produzione di detto vino le uve dei vitigni Grillo, Sauvignon.",
    "lang": "it"
@@ -220,14 +218,6 @@
  },
  "gaps": {
   "items": [
-   {
-    "what": "Grape names not linked to a variety",
-    "names": [
-     "CALABRESE O NERO D'AVOLA",
-     "ANSONICA O INZOLIA"
-    ],
-    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
-   },
    {
     "what": "Year the name was first recognised",
     "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-14; that is the register's date, often later than the name's own history."

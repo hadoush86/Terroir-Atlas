@@ -91,7 +91,7 @@
    "syrah"
   ],
   "unresolved": [],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 11 names in that list could not be matched to a variety in the atlas: ΣΟΒΙΝΙΟΝ, ΣΕΜΙΓΙΟΝ, ΜΕΡΛΟ ΝΟΥΑΡ, ΛΕΥΚΑΔΑ, ΣΙΑΡΤΟΝΕΥ, ΜΑΡΑΘΕΥΤΙΚΟ and others.",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 1 name in that list could not be matched to a variety in the atlas: ΛΕΥΚΑΔΑ.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -134,7 +134,17 @@
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [
    "ophtalmo",
-   "xynisteri"
+   "xynisteri",
+   "sauvignon-blanc",
+   "semillon",
+   "merlot-noir",
+   "chardonnay-blanc",
+   "maratheftico",
+   "monastrell",
+   "syrah",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "mauro"
   ],
   "principal_source": {
    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -145,17 +155,7 @@
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-CY-A1627_sd0.txt."
   },
   "principal_unresolved": [
-   "ΣΟΒΙΝΙΟΝ",
-   "ΣΕΜΙΓΙΟΝ",
-   "ΜΕΡΛΟ ΝΟΥΑΡ",
-   "ΛΕΥΚΑΔΑ",
-   "ΣΙΑΡΤΟΝΕΥ",
-   "ΜΑΡΑΘΕΥΤΙΚΟ",
-   "ΜΑΤΑΡΟ",
-   "ΣΙΗΡΑΖ",
-   "ΚΑΠΕΡΝΕ ΣΩΒΙΝΙΟ",
-   "ΚΑΠΕΡΝΕ ΦΡΑΝ",
-   "ΝΤΟΠΙΟ ΜΑΥΡΟ"
+   "ΛΕΥΚΑΔΑ"
   ]
  },
  "styles": {
@@ -179,11 +179,11 @@
  },
  "official_texts": {
   "wine": {
-   "text": "Analytical characteristics: 1. In red wines of the variety Marathetiko: Average 13.0%vol -anagent sugars: Average 1,5 g/l -total sulphuric acid: Average 70 mg/l -ptetic acidity: Average 6.5 meq/l -total acidity: Average 75 meq/l 2. Average 12.8% vol -anagent sugars: Average 2.0 g/l -total sulphuric acid: Average 90 mg/l -ptetic acidity: Average 4.5 meq/l -total acidity: Average 72 meq/l Organoleptic characteristics: 1. White wines are characterized by: -fruit perfumes, -typicality, -rich body, -tasteful balance, -lemonate acidity, -intense aftertaste 2. -Red wines are characterized by: - intense bouquet, -rich condensation, -excellent structure, -full body, -tasteful and aromatic duration, -excellent aging dynamics, -stard tannins",
+   "text": "Pitsilia is a protected designation of origin (PDO) for still red, white and rosé wine from the high eastern Troodos mountains. Reds need at least 12% natural alcohol, whites and rosés 11%, and the wine must be made inside the area.\n\nWhite wines smell of citrus. They are true to type, with a rich body, good balance, lemony acidity and an intense finish. Xynisteri whites average 12.8% alcohol, 2.0 g/l sugar, 90 mg/l total sulphur dioxide, 4.5 meq/l volatile acidity and 72 meq/l total acidity.\n\nRed wines have an intense bouquet, rich concentration, excellent structure, a full body and robust tannins, with lasting flavour and aroma and excellent potential to age. Every red must rest 6 months in bottle.\n\nMaratheftiko reds average 13.0% alcohol, 1.5 g/l sugar, 70 mg/l total sulphur dioxide, 6.5 meq/l volatile acidity and 75 meq/l total acidity, and must first spend at least 6 months in oak barrels.\n\nChardonnay, Riesling, Sauvignon Blanc and Sémillon may yield 8,500 kg/ha and other whites 10,000 kg/ha. Cabernet Franc, Cabernet Sauvignon, Merlot, Shiraz and Lefkada may yield 6,000 kg/ha and other reds 7,500 kg/ha.",
    "original": "Αναλυτικά χαρακτηριστικά: 1. Σε ερυθρούς οίνους της ποικιλίας Μαραθεύτικο: -κτηθείς αλκοολικός τίτλος: Μέσος όρος 13,0%vol -ανάγοντα σάκχαρα: Μέσος όρος 1,5 g/l -ολικό θειώδες οξύ: Μέσος όρος 70 mg/l -πτητική οξύτητα: Μέσος όρος 6,5 meq/l -ολική οξύτητα: Μέσος όρος 75 meq/l 2. Σε λευκούς οίνους της ποικιλίας Ξυνιστέρι: -κτηθείς αλκοολικός τίτλος: Μέσος όρος 12,8% vol -ανάγοντα σάκχαρα: Μέσος όρος 2,0 g/l -ολικό θειώδες οξύ: Μέσος όρος 90 mg/l -πτητική οξύτητα: Μέσος όρος 4,5 meq/l -ολική οξύτητα: Μέσος όρος 72 meq/l Οργανοληπτικά χαρακτηριστικά: 1. Οι λευκοί οίνοι χαρακτηρίζονται από: -αρώματα εσπεριδοειδών, -τυπικότητα, -πλούσιο σώμα, -γευστική ισορροπία, -λεμονάτη οξύτητα, -έντονη επίγευση 2. Οι ερυθροί οίνοι χαρακτηρίζονται από: -έντονο μπουκέτο, -πλούσια συμπύκνωση, -εξαιρετική δομή, -γεμάτο σώμα, -γευστική και αρωματική διάρκεια, -εξαιρετική δυναμική παλαίωσης, -στιβαρές τανίνες",
    "lang": "el",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -191,16 +191,17 @@
      "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
      "accessed": "2026-12-12",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PDO-CY-A1627_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+     "note": "Text saved as pipeline/raw/specs/PDO-CY-A1627_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
     }
-   ]
+   ],
+   "summary": true
   },
   "link": {
-   "text": "Details of the geographical area: 1. Natural factors: Pitsilia is located in the eastern area of the Troodois mountain range covering the northeastern part of Limassol Province and the south of Nicosia Province. The main characteristic is the high altitude, the particularly sloped relief of the area and the low temperatures especially in winter. Climatic characteristics: Relatively mild climate during the summer months and cold in the winter season. Based on measurements from 1991 to 2005, the average daily temperature is 14.4 degrees Celsius. The average daily temperature during the summer ranges between 21.3 and 24.5 degrees Celsius, while in winter ranges between 5.1 and 6.8 degrees Celsius. Relief/ soil characteristics: mountain terrain relief, intense natural slope at altitudes ranging from 600m to 1400m, with mean slope from 20 to 40 , with many ravines and multiple mountain ranges, with volcanic, rocky and barren soils. The average daily sunshine duration is 7.6 hours a day. The average annual rainfall ranges to 744,5mm. The months of December, January, February and March present the highest rainfall while the remaining months show minimal rainfall. 2. Anthropogenic agents: The soil is formed into terraces in order to enable the establishment of vineyards. The vine with few requirements was the ideal cultivation for these soils while the most fertile and accessible were intended for crops with greater requirements. By the elementary means they carry out the crop care needed to preserve their vineyards. The plant layout is at irregular distances due to the intense relief of the area. The fight against weeds is carried out as by manual means, with some vineyards irrigated by the method of surface bed. The formation of vineyards is mainly in a cuplike system and the diverse structure consists almost exclusively of Local Black and Xynisteri and to a lesser extent, of Marathon and Ophthalmos. The maximum yields were determined by their own producers (vine growers and winemakers) on the basis of empirical data collected over time and established in 2004 through national decrees. ...",
+   "text": "Pitsilia covers the north-east of the Limassol district and the south of the Nicosia district. The official list names 32 villages, among them Agros, Kyperounta, Pelendri, Alona, Palaichori, Farmakas and Odou.\n\nThis is high, steep country: 600 to 1,400 m, on slopes that average 20 to 40°, with many ravines. The soils are volcanic, stony and barren, and terraces make planting possible. Vines were given this ground because they ask for little, and the more fertile plots went to needier crops.\n\nSummers are fairly mild and winters cold. Records from 1991 to 2005 give a mean of 14.4 °C, with 21.3 to 24.5 °C in summer and 5.1 to 6.8 °C in winter, 7.6 hours of sun a day and 744.5 mm of rain a year, most of it from December to March.\n\nThe vineyards are almost entirely Mavro and Xynisteri, with a little Maratheftiko and Ofthalmo. Most vines are bushes set at uneven distances on the slopes, and weeds are cleared mainly by hand. Vines must be at least 5 years old, with at least 220 plants per 1,000 m², and watering must stop a month before harvest.",
    "original": "Λεπτομέρειες της γεωγραφικής περιοχής: 1. Φυσικοί παράγοντες: Η Πιτσιλιά βρίσκεται στην ανατολική περιοχή της οροσειράς του Τρόοδους καλύπτοντας το βορειοανατολικό μέρος της επαρχίας Λεμεσού και το νότιο της επαρχίας Λευκωσίας. Κύριο χαρακτηριστικό είναι το μεγάλο υψόμετρο, το ιδιαίτερα επικλινές ανάγλυφο της περιοχής και οι χαμηλές θερμοκρασίες ειδικά το χειμώνα. Κλιματολογικά χαρακτηριστικά: Σχετικά ήπιο κλίμα κατά τους καλοκαιρινούς μήνες και ψυχρό τη χειμερινή περίοδο. Με βάση καταμετρήσεις την περίοδο 1991 – 2005, η μέση ημερήσια θερμοκρασία κυμαίνεται στους 14,4 βαθμούς Κελσίου. Η μέση ημερήσια θερμοκρασία κατά τη διάρκεια του καλοκαιριού κυμαίνεται μεταξύ 21,3 και 24,5 βαθμών Κελσίου, ενώ το χειμώνα κυμαίνεται μεταξύ 5,1 και 6,8 βαθμών Κελσίου. Ανάγλυφο/ εδαφολογικά χαρακτηριστικά: ορεινό εδαφικό ανάγλυφο, έντονης φυσικής κλίσης σε υψόμετρα που κυμαίνονται από 600μ μέχρι 1400μ., με μέση ο ο κλίση από 20 έως 40 , με πολλές χαράδρες και πολλαπλές οροσειρές, με ηφαιστειογενή, πετρώδη και άγονα εδάφη. Η μέση ημερήσια διάρκεια ηλιοφάνειας ανέρχεται στις 7.6 ώρες την ημέρα. Η μέση ετήσια βροχόπτωση κυμαίνεται στα 744,5mm. Οι μήνες Δεκέμβριος, Ιανουάριος, Φεβρουάριος και Μάρτιος παρουσιάζουν την πιο ψηλή βροχόπτωση ενώ οι υπόλοιποι μήνες παρουσιάζουν ελάχιστη βροχόπτωση. 2. Ανθρωπογενείς παράγοντες: Το έδαφος διαμορφώνεται σε αναβαθμίδες προκειμένου να είναι εφικτή η εγκατάσταση αμπελώνων. Το αμπέλι με λιγοστές απαιτήσεις ήταν η ιδανική καλλιέργεια για αυτά τα εδάφη ενώ τα πιο γόνιμα και προσβάσιμα προορίζονταν για καλλιέργειες με μεγαλύτερες απαιτήσεις. Με τα στοιχειώδη μέσα διενεργούν τις καλλιεργητικές φροντίδες που απαιτούνται για τη διατήρηση των αμπελώνων τους. Η διάταξη των φυτών είναι σε ακανόνιστες αποστάσεις λόγω του έντονου ανάγλυφου της περιοχής. Η καταπολέμηση των ζιζανίων γίνεται ως επί το πλείστο με χειρονακτικά μέσα, με ορισμένους αμπελώνες να αρδεύονται με την μέθοδο της επιφανειακής κατάκλισης. Η διαμόρφωση των αμπελώνων γίνεται κυρίως σε κυπελλοειδές σύστημα και η ποικιλιακή δομή αποτελείται σχεδόν αποκλειστικά από Ντόπιο Μαύρο και Ξυνιστέρι και σε μικρότερο βαθμό, από Μαραθεύτικο και Όφθαλμο. Οι μέγιστες αποδόσεις καθορίστηκαν από τους ιδίους τους παραγωγούς (αμπελοκαλλιεργητές και οινοποιούς) στη βάση εμπειρικών στοιχείων που συλλέχθηκαν διαχρονικά και θεσμοθετήθηκαν το 2004 μέσω εθνικών διαταγμάτων. …",
    "lang": "el",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -208,9 +209,11 @@
      "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
      "accessed": "2026-12-12",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PDO-CY-A1627_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+     "note": "Text saved as pipeline/raw/specs/PDO-CY-A1627_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
     }
-   ]
+   ],
+   "summary": true,
+   "cut_short": true
   }
  },
  "gaps": {
@@ -218,17 +221,7 @@
    {
     "what": "Grape names not linked to a variety",
     "names": [
-     "ΣΟΒΙΝΙΟΝ",
-     "ΣΕΜΙΓΙΟΝ",
-     "ΜΕΡΛΟ ΝΟΥΑΡ",
-     "ΛΕΥΚΑΔΑ",
-     "ΣΙΑΡΤΟΝΕΥ",
-     "ΜΑΡΑΘΕΥΤΙΚΟ",
-     "ΜΑΤΑΡΟ",
-     "ΣΙΗΡΑΖ",
-     "ΚΑΠΕΡΝΕ ΣΩΒΙΝΙΟ",
-     "ΚΑΠΕΡΝΕ ΦΡΑΝ",
-     "ΝΤΟΠΙΟ ΜΑΥΡΟ"
+     "ΛΕΥΚΑΔΑ"
     ],
     "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
    },

@@ -158,7 +158,9 @@
    "raboso-veronese",
    "pinot-noir",
    "pinot-gris",
-   "pinot-blanc"
+   "pinot-blanc",
+   "muscat-a-petits-grains-blancs",
+   "welschriesling"
   ],
   "principal_source": {
    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -168,10 +170,6 @@
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0476_sd0.txt."
   },
-  "principal_unresolved": [
-   "MOSCATO BIANCO B.",
-   "RIESLING ITALICO B."
-  ],
   "proportion_rules": {
    "text": "Articolo 2 Vitigni ammessi I vini a denominazione di origine controllata «Vicenza» con uno dei seguenti riferimenti Sauvignon, Pinot bianco, Pinot grigio, Chardonnay, Manzoni bianco, Moscato (da Moscato bianco e/o Moscato giallo), Garganego (da Garganega), Riesling (da Riesling renano e/o Riesling italico), Merlot, Cabernet Sauvignon, Pinot nero, Raboso (da Raboso veronese) e Cabernet (da Cabernet franc, Cabernet Sauvignon e Carmenére), (i vini rossi anche in versione riserva) devono essere ottenuti da uve provenienti dai corrispondenti vitigni per almeno l'85%. Possono concorrere, fino a un massimo del 15%, le uve di altri vitigni di colore analogo non aromatici, raccomandati o autorizzati per la provincia di Vicenza. Il vino a denominazione di origine controllata «Vicenza» bianco (anche in versione frizzante, spumante e passito) è ottenuto dalle uve, dai mosti e dai vini delle seguenti varietà, provenienti dai vigneti di un unico ambito aziendale, idonei alla produzione dei vini di cui al comma 1 per la seguente composizione: Garganega per almeno il 50%, altre varietà a bacca bianca congiuntamente o disgiuntamente, non aromatiche, elencate al precedente comma 1, fino a un massimo del 50%. Il vino a denominazione di origine controllata «Vicenza» rosso (anche in versione novello, rosato e rosato frizzante) è ottenuto dalle uve, dai mosti e dai vini delle seguenti varietà, provenienti dai vigneti di un unico ambito aziendale, idonei alla produzione dei vini di cui al comma 1 per la seguente composizione: Merlot, per almeno il 50%, altre varietà a bacca rossa congiuntamente o disgiuntamente, non aromatiche, elencate al precedente comma 1, fino a un massimo del 50%. Inoltre potranno essere designati come Cabernet, le uve o i vini provenienti da vigneti idonei alla produzione delle varietà Cabernet Sauvignon, purché siano stati oggetto di scelta vendemmiale, evidenziando tale operazione nella denuncia delle uve, oppure mediante scelta di cantina, evidenziando in tal caso l'operazione nei registri di commercializzazione.",
    "lang": "it"
@@ -242,14 +240,6 @@
  },
  "gaps": {
   "items": [
-   {
-    "what": "Grape names not linked to a variety",
-    "names": [
-     "MOSCATO BIANCO",
-     "RIESLING ITALICO"
-    ],
-    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
-   },
    {
     "what": "Grapes named for a wine but not linked",
     "names": [

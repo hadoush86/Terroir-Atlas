@@ -150,7 +150,10 @@
    "merlot-noir",
    "perricone",
    "syrah",
-   "cabernet-sauvignon"
+   "cabernet-sauvignon",
+   "calabrese",
+   "ansonica",
+   "sauvignon-blanc"
   ],
   "principal_source": {
    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -160,11 +163,6 @@
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0779_sd0.txt."
   },
-  "principal_unresolved": [
-   "CALABRESE O NERO D'AVOLA",
-   "ANSONICA O INZOLIA",
-   "Sauvignon"
-  ],
   "proportion_rules": {
    "text": "Articolo 2 Base ampelografica I vini di cui all'art. 1 devono essere ottenuti dalle uve prodotte da vigneti aventi, nell'ambito aziendale, la seguente composizione ampelografica: «Erice» Bianco: Catarratti: minimo 60%. Possono concorrere alla produzione di detto vino le uve di altri vitigni a bacca bianca non aromatici, idonei, alla coltivazione nella regione Sicilia, iscritti nel registro nazionale delle varietà di vite per uve da vino approvato, con D.M. 7 maggio 2004, pubblicato nella Gazzetta Ufficiale n. 1 242 del 14 ottobre 2004, e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare, fino ad un massimo del 40%. La denominazione di origine controllata «Erice» con la menzione di uno dei seguenti vitigni Chardonnay, Muller Thurgau, Sauvignon, Ansonica o Inzolia, Grecanico dorato o Grecanico, Grillo, Catarratti, Moscato di Alessandria o Zibibbo, e' riservata ai vini ottenuti da uve provenienti da vigneti costituiti per almeno l'85% dal corrispondente vitigno. Possono concorrere alla produzione di detti vini altri vitigni idonei alla coltivazione nella regione Sicilia, come sopra specificato, fino ad un massimo del 15%. «Erice» Vendemmia Tardiva Zibibbo: Moscato di Alessandria o Zibibbo minimo 95%. Possono concorrere alla produzione di detto vino altri vitigni idonei alla coltivazione nella regione Sicilia, come sopra specificato, fino ad un massimo del 5%. «Erice» Vendemmia Tardiva Sauvignon: Sauvignon B. minimo 95%. Possono concorrere alla produzione di detto vino altri vitigni idonei alla coltivazione nella regione Sicilia, come sopra specificato, fino ad un massimo del 5%. «Erice» Passito: Moscato di Alessandria o Zibibbo minimo 95%. Possono concorrere alla produzione di detto vino altri vitigni idonei alla coltivazione nella regione Sicilia, come sopra specificato, fino ad un massimo del 5%. «Erice» Moscato: Moscato di Alessandria minimo 95%. Possono concorrere alla produzione di detto vino altri vitigni idonei alla coltivazione nella regione Sicilia, come sopra specificato, fino ad un massimo del 5%. «Erice» Rosso (anche nella tipologia Riserva): Calabrese o Nero d'Avola: minimo 60%. Possono concorrere alla produzione di detto vino le uve di altri vitigni a bacca di colore analogo, idonei alla coltivazione nella regione Sicilia, come sopra specificato, fino ad un massimo del 40%. La denominazione di origine controllata «Erice» con la menzione di uno dei seguenti vitigni Calabrese o Nero d'Avola, Frappato, Cabernet Sauvignon, Perricone o Pignatello, Syrah, Merlot, e' riservata ai vini ottenuti da uve provenienti da vigneti costituiti per almeno l'85% dal corrispondente vitigno. Possono concorrere alla produzione di detti vini altri vitigni idonei alla coltivazione nella regione Sicilia, come sopra specificato, fino ad un massimo del 15%. «Erice» Spumante: per la tipologia Dolce: Moscato di Alessandria o Zibibbo minimo 95%. Possono concorrere alla produzione di detto vino altri vitigni idonei alla coltivazione nella regione Sicilia, come sopra specificato, fino ad un massimo del 5%; per la tipologia Brut: Chardonnay minimo 70%. Possono concorrere alla produzione di detto spumante altri vitigni idonei alla coltivazione nella 2 regione Sicilia, come sopra specificato, fino ad un massimo del 30%.",
    "lang": "it"
@@ -234,15 +232,6 @@
  },
  "gaps": {
   "items": [
-   {
-    "what": "Grape names not linked to a variety",
-    "names": [
-     "CALABRESE O NERO D'AVOLA",
-     "ANSONICA O INZOLIA",
-     "Sauvignon"
-    ],
-    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
-   },
    {
     "what": "Year the name was first recognised",
     "why": "Not in the sources loaded so far. The EU register dates its protection from 2006-02-17; that is the register's date, often later than the name's own history."

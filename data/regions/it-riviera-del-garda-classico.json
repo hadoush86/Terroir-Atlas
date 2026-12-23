@@ -139,7 +139,8 @@
    "groppello-di-mocasina",
    "marzemino",
    "sangiovese",
-   "riesling-weiss"
+   "riesling-weiss",
+   "welschriesling"
   ],
   "principal_source": {
    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -149,9 +150,6 @@
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1137_sd0.txt."
   },
-  "principal_unresolved": [
-   "RIESLING ITALICO B."
-  ],
   "proportion_rules": {
    "text": "Art. 2 Base ampelografia 1.Il vino Riviera del Garda Classico bianco deve essere ottenuto dalle uve provenienti in << >> ambito aziendale dai vigneti aventi la seguente composizione varietale: Riesling (Riesling italico e/o Riesling renano) minimo 50%. 1 Possono concorrere alla produzione di detto vino fino ad un massimo del 50% altri vitigni a bacca bianca idonei alla coltivazione nella Regione Lombardia iscritti nel Registro nazionale delle varietà di vite per uve da vino, approvato con decreto ministeriale 7 maggio 2004, pubblicato nella Gazzetta Ufficiale n. 242 del 14 ottobre 2004 e successivi aggiornamenti, riportati nell'allegato 2 del presente disciplinare, ivi compresi i vitigni aromatici che non possono superare il 5%. 2. I vini Riviera del Garda Classico nelle tipologie rosso, rosso superiore, chiaretto devono essere ottenuti dalle uve provenienti in ambito aziendale dai vigneti aventi la seguente composizione varietale: Groppello (nei biotipi Gentile, Mocasina, S. Stefano) per un minimo del 30%. Possono concorrere alla produzione di detto vino anche le uve provenienti dai vitigni Marzemino, Barbera, Sangiovese da soli o congiuntamente, fino ad un massimo del 70%, ciascuno dei quali non può concorrere più del 25%. Possono altresì concorrere alla produzione di detto vino fino ad un massimo del 25%, le uve provenienti dai vitigni a bacca nera non aromatici, idonei alla coltivazione nella Regione Lombardia, iscritti nel Registro nazionale delle varietà di vite per uve da vino, approvato con decreto ministeriale 7 maggio 2004, pubblicato nella Gazzetta Ufficiale n. 242 del 14 ottobre 2004 e successivi aggiornamenti, riportati nell'allegato 2 del presente disciplinare. Nell'ambito di detto 25%, i vitigni Cabernet sauvignon, Cabernet franc, Carmenere e Merlot non possono concorrere complessivamente per più del 10%. 3. Il vino «Riviera del Garda Classico» Groppello deve essere ottenuto dalle uve provenienti in ambito aziendale da vigneti aventi la seguente composizione varietale: Groppello (nei biotipi: Gentile, Mocasina e S. Stefano) per almeno l'85%. Possono concorrere alla produzione di detto vino altri vitigni a bacca nera non aromatici, idonei alla coltivazione nella Regione Lombardia, fino ad un massimo del 15% ed iscritti nel Registro Nazionale delle varietà di vite per uve da vino, approvato con un decreto ministeriale 7 maggio 2004, pubblicato nella Gazzetta Ufficiale n. 242 del 14 ottobre 2004 e successivi aggiornamenti, riportati nell'allegato 2 del presente disciplinare.",
    "lang": "it"
@@ -220,13 +218,6 @@
  },
  "gaps": {
   "items": [
-   {
-    "what": "Grape names not linked to a variety",
-    "names": [
-     "RIESLING ITALICO"
-    ],
-    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
-   },
    {
     "what": "Year the name was first recognised",
     "why": "Not in the sources loaded so far. The EU register dates its protection from 1982-12-31; that is the register's date, often later than the name's own history."

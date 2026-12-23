@@ -103,7 +103,7 @@
    "zweigeltrebe-blau"
   ],
   "unresolved": [],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 6 names in that list could not be matched to a variety in the atlas: Cabernet sauv., Cserszegi fűszeres, Ügyiratszám: PDO-HU-A1509-AM01, Sauvignon, Rózsakő, Rozália.",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 1 name in that list could not be matched to a variety in the atlas: Rozália.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -176,7 +176,11 @@
    "savagnin-blanc",
    "mueller-thurgau-weiss",
    "pinot-noir",
-   "pinot-blanc"
+   "pinot-blanc",
+   "cabernet-sauvignon",
+   "cserszegi-fueszeres",
+   "sauvignon-blanc",
+   "rozsakoe"
   ],
   "principal_source": {
    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -187,11 +191,6 @@
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-HU-A1509_sd0.txt."
   },
   "principal_unresolved": [
-   "Cabernet sauv.",
-   "Cserszegi fűszeres",
-   "Ügyiratszám: PDO-HU-A1509-AM01",
-   "Sauvignon",
-   "Rózsakő",
    "Rozália"
   ]
  },
@@ -259,11 +258,6 @@
    {
     "what": "Grape names not linked to a variety",
     "names": [
-     "Cabernet sauv.",
-     "Cserszegi fűszeres",
-     "Ügyiratszám: PDO-HU-A1509-AM01",
-     "Sauvignon",
-     "Rózsakő",
      "Rozália"
     ],
     "why": "Named as a main grape, but it fits no single variety in the atlas grape list."

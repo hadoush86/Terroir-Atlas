@@ -171,7 +171,8 @@
    "teroldego",
    "pinot-noir",
    "pinot-gris",
-   "pinot-blanc"
+   "pinot-blanc",
+   "welschriesling"
   ],
   "principal_source": {
    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -181,9 +182,6 @@
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0474_sd0.txt."
   },
-  "principal_unresolved": [
-   "RIESLING ITALICO B."
-  ],
   "proportion_rules": {
    "text": "Art. 2 Base ampelografica La denominazione di origine controllata «Valdadige» è riservata al vino bianco ottenuto dalle uve prodotte dai vigneti aventi, nell'ambito aziendale, la seguente composizione ampelografica: Pinot bianco, Pinot grigio, Riesling italico, Muller Thurgau e Chardonnay, da soli o congiuntamente, in misura non inferiore al 20%. Trebbiano toscano, Nosiola, Sauvignon e Garganega, da soli o congiuntamente, per la differenza. La denominazione di origine controllata «Valdadige» è riservata al vino rosso o rosato ottenuto dalle uve prodotte dai vigneti aventi, nell'ambito aziendale, la seguente composizione ampelografica: Enantio (Lambrusco a foglia frastagliata) e/o Schiave (sottovarietà e sinonimi), minimo 50%; Merlot, Pinot nero, Lagrein, Teroldego, Cabernet Franc e Cabernet Sauvignon, da soli o congiuntamente, per la differenza. La denominazione di origine controllata «Valdadige», con la specificazione di vitigno Chardonnay, Pinot bianco e Pinot grigio è riservata al vino ottenuto dal corrispondente vitigno per almeno l'85%. Possono concorrere le uve provenienti da altri vitigni a bacca bianca, non aromatici, idonei alla coltivazione nelle rispettive province, presenti nei vigneti in ambito aziendale fino ad un massimo del 15%. La denominazione di origine controllata «Valdadige» con la specificazione di vitigno «Schiava» è riservata al vino ottenuto dalle uve del corrispondente vitigno, nella varietà Schiava grossa, Schiava gentile e Schiava grigia, da sole o congiuntamente, per almeno l'85%. Possono concorrere le uve provenienti da altri vitigni a bacca nera, non aromatici, idonei alla coltivazione nelle rispettive province, presenti nei vigneti in ambito aziendale fino ad un massimo del 15%.",
    "lang": "it"
@@ -250,13 +248,6 @@
  },
  "gaps": {
   "items": [
-   {
-    "what": "Grape names not linked to a variety",
-    "names": [
-     "RIESLING ITALICO"
-    ],
-    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
-   },
    {
     "what": "Wine colour",
     "names": [

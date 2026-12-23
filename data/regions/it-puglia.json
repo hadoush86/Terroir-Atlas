@@ -120,7 +120,7 @@
     "why": "not in VIVC"
    }
   ],
-  "note": "Every variety the EU document names for this wine. The rules do not say which of them must lead.",
+  "note": "Every variety the EU document names for this wine. The rules do not say which of them must lead. 1 name in that list could not be matched to a variety in the atlas: Negroamaro Precoce N.",
   "sources": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -201,7 +201,8 @@
    "pinot-blanc",
    "piedirosso",
    "verdot-petit",
-   "calabrese"
+   "calabrese",
+   "welschriesling"
   ],
   "principal_source": {
    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -212,8 +213,7 @@
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0601_sd0.txt."
   },
   "principal_unresolved": [
-   "Negroamaro Precoce N",
-   "RIESLING ITALICO B."
+   "Negroamaro Precoce N"
   ],
   "spec_names": {
    "vermentino": "Vermentino B.",
@@ -277,7 +277,8 @@
    "pinot-blanc": "PINOT BIANCO B.",
    "piedirosso": "PIEDIROSSO N.",
    "verdot-petit": "PETIT VERDOT N.",
-   "calabrese": "Calabrese"
+   "calabrese": "Calabrese",
+   "welschriesling": "Riesling Italico"
   }
  },
  "location": {
@@ -362,8 +363,7 @@
    {
     "what": "Grape names not linked to a variety",
     "names": [
-     "Negroamaro Precoce",
-     "RIESLING ITALICO"
+     "Negroamaro Precoce"
     ],
     "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
    }

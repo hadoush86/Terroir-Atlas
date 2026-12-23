@@ -94,7 +94,7 @@
    "barbera-nera"
   ],
   "unresolved": [],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 2 names in that list could not be matched to a variety in the atlas: Manzoni Rosa, RIESLING ITALICO.",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 1 name in that list could not be matched to a variety in the atlas: Manzoni Rosa Rs.",
   "sources": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -163,7 +163,8 @@
    "pinot-gris",
    "pinot-blanc",
    "verdot-petit",
-   "barbera-nera"
+   "barbera-nera",
+   "welschriesling"
   ],
   "principal_source": {
    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -174,8 +175,7 @@
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0522_sd0.txt."
   },
   "principal_unresolved": [
-   "Manzoni Rosa Rs",
-   "RIESLING ITALICO B."
+   "Manzoni Rosa Rs"
   ],
   "spec_names": {
    "wildbacher-blau": "Wildbacher N",
@@ -228,7 +228,8 @@
    "pinot-blanc": "PINOT BIANCO B.",
    "verdot-petit": "Petit Verdot N",
    "barbera-nera": "Barbera",
-   "recantina": "Recantina"
+   "recantina": "Recantina",
+   "welschriesling": "Riesling Italico"
   }
  },
  "location": {
@@ -309,8 +310,7 @@
    {
     "what": "Grape names not linked to a variety",
     "names": [
-     "Manzoni Rosa",
-     "RIESLING ITALICO"
+     "Manzoni Rosa"
     ],
     "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
    },

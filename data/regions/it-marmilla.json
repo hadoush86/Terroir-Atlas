@@ -132,7 +132,7 @@
     "why": "fits more than one variety in VIVC"
    }
   ],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 5 names in that list could not be matched to a variety in the atlas: Greco Bianco, CALABRESE O NERO D'AVOLA, ANSONICA O INZOLIA, Vernaccia di S Gimignano, RIESLING ITALICO.",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 2 names in that list could not be matched to a variety in the atlas: Greco Bianco, Vernaccia di S Gimignano b..",
   "sources": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -202,7 +202,10 @@
    "sauvignon-blanc",
    "sangiovese",
    "riesling-weiss",
-   "refosco-dal-peduncolo-rosso"
+   "refosco-dal-peduncolo-rosso",
+   "calabrese",
+   "ansonica",
+   "welschriesling"
   ],
   "principal_source": {
    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -214,10 +217,7 @@
   },
   "principal_unresolved": [
    "Greco Bianco",
-   "CALABRESE O NERO D'AVOLA",
-   "ANSONICA O INZOLIA",
-   "Vernaccia di S Gimignano b.",
-   "RIESLING ITALICO B."
+   "Vernaccia di S Gimignano b."
   ],
   "spec_names": {
    "malvasia-bianca-di-candia": "MALVASIA BIANCA DI CANDIA",
@@ -273,7 +273,8 @@
    "refosco-dal-peduncolo-rosso": "REFOSCO DAL PEDUNCOLO ROSSO N.",
    "calabrese": "CALABRESE O NERO D'AVOLA",
    "ansonica": "ANSONICA O INZOLIA",
-   "vernaccia-di-san-gimignano": "Vernaccia di S Gimignano"
+   "vernaccia-di-san-gimignano": "Vernaccia di S Gimignano",
+   "welschriesling": "Riesling Italico"
   }
  },
  "location": {
@@ -365,10 +366,7 @@
     "what": "Grape names not linked to a variety",
     "names": [
      "Greco Bianco",
-     "CALABRESE O NERO D'AVOLA",
-     "ANSONICA O INZOLIA",
-     "Vernaccia di S Gimignano b.",
-     "RIESLING ITALICO"
+     "Vernaccia di S Gimignano b."
     ],
     "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
    },

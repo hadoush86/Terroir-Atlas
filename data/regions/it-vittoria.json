@@ -119,7 +119,9 @@
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [
-   "frappato-di-vittoria"
+   "frappato-di-vittoria",
+   "calabrese",
+   "ansonica"
   ],
   "principal_source": {
    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -129,10 +131,6 @@
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0803_sd0.txt."
   },
-  "principal_unresolved": [
-   "CALABRESE O NERO D'AVOLA",
-   "ANSONICA O INZOLIA"
-  ],
   "proportion_rules": {
    "text": "Articolo 2 Piattaforma ampelografica I vini a denominazione di origine controllata «Vittoria» devono essere ottenuti da vigneti che nell'ambito aziendale hanno la seguente composizione varietale: «Vittoria» Rosso: dal 50% al 70% di Calabrese o Nero d'Avola e dal 30% al 50% di Frappato; «Vittoria» Calabrese o Nero d'Avola: Calabrese o Nero d'Avola minimo 85%, altri vitigni a bacca nera, non aromatici, idonei alla coltivazione nella Regione Sicilia, massimo 15%; «Vittoria» Frappato: Frappato minimo 85%, altri vitigni a bacca nera, non aromatici, idonei alla coltivazione nella Regione Sicilia, massimo 15%; 1 «Vittoria» Ansonica o Inzolia o Insolia: Ansonica o Inzolia o Insolia minimo 85%, altri vitigni a bacca bianca idonei alla coltivazione nella Regione Sicilia, massimo 15%; «Vittoria» Novello: Calabrese o Nero d'Avola e/o Frappato minimo 80%, altri vitigni a bacca nera idonei alla coltivazione nella Regione Sicilia ed iscritti nel Registro Nazionale delle varietà di vite per uve da vino, approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare, massimo 20%.",
    "lang": "it"
@@ -199,14 +197,6 @@
  },
  "gaps": {
   "items": [
-   {
-    "what": "Grape names not linked to a variety",
-    "names": [
-     "CALABRESE O NERO D'AVOLA",
-     "ANSONICA O INZOLIA"
-    ],
-    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
-   },
    {
     "what": "Year the name was first recognised",
     "why": "Not in the sources loaded so far. The EU register dates its protection from 2009-08-08; that is the register's date, often later than the name's own history."

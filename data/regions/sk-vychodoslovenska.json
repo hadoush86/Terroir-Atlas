@@ -117,7 +117,7 @@
    "gewuerztraminer"
   ],
   "unresolved": [],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 2 names in that list could not be matched to a variety in the atlas: 10 Tramín červený, TECHNICKÁ ZLOŽKA.",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -189,7 +189,8 @@
    "mueller-thurgau-weiss",
    "blaufraenkisch",
    "welschriesling",
-   "veltliner-gruen"
+   "veltliner-gruen",
+   "gewuerztraminer"
   ],
   "principal_source": {
    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -198,11 +199,7 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-SK-A1354_sd0.txt."
-  },
-  "principal_unresolved": [
-   "10 Tramín červený",
-   "TECHNICKÁ ZLOŽKA"
-  ]
+  }
  },
  "styles": {
   "eu_categories": [
@@ -250,14 +247,6 @@
  },
  "gaps": {
   "items": [
-   {
-    "what": "Grape names not linked to a variety",
-    "names": [
-     "10 Tramín červený",
-     "TECHNICKÁ ZLOŽKA"
-    ],
-    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
-   },
    {
     "what": "Wine colour",
     "names": [

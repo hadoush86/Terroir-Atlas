@@ -95,7 +95,7 @@
    "syrah"
   ],
   "unresolved": [],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 11 names in that list could not be matched to a variety in the atlas: ΣΟΒΙΝΙΟΝ, ΣΕΜΙΓΙΟΝ, ΜΕΡΛΟ ΝΟΥΑΡ, ΛΕΥΚΑΔΑ, ΣΙΑΡΤΟΝΕΥ, ΜΑΡΑΘΕΥΤΙΚΟ and others.",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 1 name in that list could not be matched to a variety in the atlas: ΛΕΥΚΑΔΑ.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -141,7 +141,17 @@
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [
    "ophtalmo",
-   "xynisteri"
+   "xynisteri",
+   "sauvignon-blanc",
+   "semillon",
+   "merlot-noir",
+   "chardonnay-blanc",
+   "maratheftico",
+   "monastrell",
+   "syrah",
+   "cabernet-sauvignon",
+   "cabernet-franc",
+   "mauro"
   ],
   "principal_source": {
    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -152,17 +162,7 @@
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-CY-A1625_sd0.txt."
   },
   "principal_unresolved": [
-   "ΣΟΒΙΝΙΟΝ",
-   "ΣΕΜΙΓΙΟΝ",
-   "ΜΕΡΛΟ ΝΟΥΑΡ",
-   "ΛΕΥΚΑΔΑ",
-   "ΣΙΑΡΤΟΝΕΥ",
-   "ΜΑΡΑΘΕΥΤΙΚΟ",
-   "ΜΑΤΑΡΟ",
-   "ΣΙΗΡΑΖ",
-   "ΚΑΠΕΡΝΕ ΣΩΒΙΝΙΟ",
-   "ΚΑΠΕΡΝΕ ΦΡΑΝ",
-   "ΝΤΟΠΙΟ ΜΑΥΡΟ"
+   "ΛΕΥΚΑΔΑ"
   ]
  },
  "styles": {
@@ -187,11 +187,11 @@
  },
  "official_texts": {
   "wine": {
-   "text": "Analytical characteristics: 1. In red wines of the variety Marathetiko: Average 14.0% vol — reducing sugars: Average 2,5 g/l-total sulphuric acid: Mean 55 mg/l -ptetic acidity: Average 8.5 meq/l -total acidity: Average 70 meq/l 2.In red wines of the local Black variety: Average 13% vol — reducing sugars: Average 3,5 g/l-total sulphuric acid: Average 80 mg/l -ptetic acidity: Average 8 meq/l -total acidity: Average 60 meq/l Organoleptic characteristics: Red wines are characterized by: - moderate color intensity, - complex aromatic character, -balanced acidity, -soft tannins,",
+   "text": "Vouni Panagias, also labelled Ampelitis, is a protected designation of origin (PDO) for still wine from the mountains of north-east Paphos. The rules set at least 12% natural alcohol for reds and 11% for whites and rosés, and the wine must be made inside the area.\n\nThe official text describes only the reds: medium in colour, complex in aroma, with balanced acidity and soft tannins. Every red must rest 6 months in bottle.\n\nMaratheftiko reds average 14.0% alcohol, 2.5 g/l sugar, 55 mg/l total sulphur dioxide, 8.5 meq/l volatile acidity and 70 meq/l total acidity, and must first spend at least 6 months in oak barrels.\n\nMavro reds average 13% alcohol, 3.5 g/l sugar, 80 mg/l total sulphur dioxide, 8 meq/l volatile acidity and 60 meq/l total acidity.\n\nChardonnay, Riesling, Sauvignon Blanc and Sémillon may yield 8,500 kg/ha and other whites 10,000 kg/ha. Cabernet Franc, Cabernet Sauvignon, Merlot, Shiraz and Lefkada may yield 6,000 kg/ha and other reds 7,500 kg/ha.",
    "original": "Αναλυτικά χαρακτηριστικά: 1. Σε ερυθρούς οίνους της ποικιλίας Μαραθεύτικο: -κτηθείς αλκοολικός τίτλος: Μέσος όρος 14,0% vol -ανάγοντα σάκχαρα: Μέσος όρος 2,5 g/l -ολικό θειώδες οξύ: Μέσος όρος 55 mg/l -πτητική οξύτητα: Μέσος όρος 8,5 meq/l -ολική οξύτητα: Μέσος όρος 70 meq/l 2.Σε ερυθρούς οίνους της ποικιλίας Ντόπιο Μαύρο: -κτηθείς αλκοολικός τίτλος: Μέσος όρος 13% vol -ανάγοντα σάκχαρα: Μέσος όρος 3,5 g/l -ολικό θειώδες οξύ: Μέσος όρος 80 mg/l -πτητική οξύτητα: Μέσος όρος 8 meq/l -ολική οξύτητα: Μέσος όρος 60 meq/l Οργανοληπτικά χαρακτηριστικά: Οι ερυθροί οίνοι χαρακτηρίζονται από: -μέτριας χρωματικής έντασης, -πολύπλοκο αρωματικό χαρακτήρα, -ισορροπημένη οξύτητα, -μαλακές τανίνες,",
    "lang": "el",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -199,16 +199,17 @@
      "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
      "accessed": "2026-12-12",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PDO-CY-A1625_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+     "note": "Text saved as pipeline/raw/specs/PDO-CY-A1625_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
     }
-   ]
+   ],
+   "summary": true
   },
   "link": {
-   "text": "Details of the geographical area: 1. Natural factors: The \"Vuni Panagia\" is located in the northeast of the province of Pafos, the vineyards of which are located in the majority at an altitude of between 800 m and 1150 m.A relief/ soil characteristics: mountain terrain relief, moderate the natural slope primarily with an average slope of 10 to 25 and with rough stone limestone soil. Climatic characteristics: Summer is mild while winter from mild to cold. The average daily temperature is estimated to be 15 degrees Celsius. The average daily temperature during summer ranges between 22 and 25 degrees Celsius, while in winter ranges between 6 and 8 degrees Celsius. The average daily sunshine duration is around 7.5 hours a day. It is estimated that the average annual rainfall is 700 mm. The months of December, January, February and March present the highest rainfall while the remaining months show minimal rainfall. 2. Anthropogenic agents: The cultivation of Xynisteri variety thrives with excellent results. At times the growers have tried to replant other wine-producing varieties, but the results have been deterrences (e.g. impossible whisks with yellow foliage, reduced grape production, sometimes fruitless). For these results primary role is soil morphology and secondary weather conditions. Irrigation in the area is impossible. The Xynisteri variety by its nature has strong rooting and deep, so it can survive. Apart from the Xynisteri variety, the Black and Marathon varieties are of particular interest. Premnes are formed by majority in cuplike form. Mechanical cultivation is very limited due to the inability to grow wild vegetation. Handpicks are used to a limited extent in vineyards on the mountain slopes. The maximum yields were determined by their own producers (vine growers and winemakers) on the basis of empirical data collected over time and established in 2004 through national decrees. The permitted oenological practices are laid down in Community legislation, but traditional practices concerning acidification, addition of sulphite and clarification and stabilization of wines are mainly applied. ...",
+   "text": "The area is made up of plots in Galataria, Koilinia, Panagia and Statos Agios Fotios. Most vineyards stand between 800 and 1,150 m, on moderate slopes that average 10 to 25°, in rugged, stony limestone.\n\nSummers are mild and winters mild to cold. The estimated mean is 15 °C, with 22 to 25 °C in summer and 6 to 8 °C in winter, about 7.5 hours of sun a day and about 700 mm of rain a year, most of it from December to March.\n\nXynisteri does extremely well here, because its strong, deep roots let it survive where watering is impossible. Growers have tried replanting with other grapes, but the vines were weak, with yellowish leaves and small or even failed crops, mainly because of the ground. Mavro and Maratheftiko are the other grapes of special interest.\n\nMost vines are trained as bushes. Machines are little used, since few weeds grow, and some mountain slopes are worked by hand. Vines must be at least 5 years old, with at least 220 plants per 1,000 m².",
    "original": "Λεπτομέρειες της γεωγραφικής περιοχής: 1. Φυσικοί παράγοντες: Το «Βουνί Παναγιάς» βρίσκεται στα βορειοανατολικά της επαρχίας Πάφου, οι αμπελώνες της οποίας βρίσκονται στην πλειοψηφία τους σε υψόμετρο μεταξύ 800 μ και 1150 μ. Ανάγλυφο/ εδαφολογικά χαρακτηριστικά: ορεινό εδαφικό ανάγλυφο, μέτριας ο ο φυσικής κλίσης κατά κύριο λόγο με μέση κλίση από 10 έως 25 και με κακοτράχηλο πετρώδες ασβεστολιθικό έδαφος. Κλιματολογικά χαρακτηριστικά: Το καλοκαίρι είναι ήπιο ενώ το χειμώνα από ήπιο μέχρι ψυχρό. Η μέση ημερήσια θερμοκρασία εκτιμάται ότι κυμαίνεται στους 15 βαθμούς Κελσίου. Η μέση ημερήσια θερμοκρασία κατά τη διάρκεια του καλοκαιριού κυμαίνεται μεταξύ 22 και 25 βαθμών Κελσίου, ενώ το χειμώνα κυμαίνεται μεταξύ 6 και 8 βαθμών Κελσίου. Η μέση ημερήσια διάρκεια ηλιοφάνειας ανέρχεται περίπου στις 7,5 ώρες την ημέρα. Εκτιμάται ότι η μέση ετήσια βροχόπτωση κυμαίνεται στα 700 mm. Οι μήνες Δεκέμβριος, Ιανουάριος, Φεβρουάριος και Μάρτιος παρουσιάζουν την πιο ψηλή βροχόπτωση ενώ οι υπόλοιποι μήνες παρουσιάζουν ελάχιστη βροχόπτωση. 2. Ανθρωπογενείς παράγοντες: Η καλλιέργεια της ποικιλίας Ξυνιστέρι ευδοκιμεί με εξαιρετικά αποτελέσματα. Κατά καιρούς οι καλλιεργητές, έχουν δοκιμάσει να επαναφυτεύσουν άλλες οινοποιήσιμες ποικιλίες όμως τα αποτελέσματα ήταν αποτρεπτικά (αδύνατα πρέμνα με κιτρινωπό φύλλωμα, μειωμένη παραγωγή σταφυλιών, ενίοτε και ακαρπία). Για τα αποτελέσματα αυτά πρωτεύων ρόλο έχει η μορφολογία του εδάφους και δευτερεύων οι καιρικές συνθήκες. Η άρδευση στην περιοχή είναι αδύνατη. Η ποικιλία Ξυνιστέρι εκ φύσεως της, έχει δυνατό ρίζωμα και βαθύ, γι’ αυτό και μπορεί να επιβιώνει. Πέραν της ποικιλίας Ξυνιστέρι, ιδιαίτερο ενδιαφέρον παρουσιάζουν οι ποικιλίες Μαύρο και Μαραθεύτικο. Η διαμόρφωση των πρεμνών γίνεται κατά πλειοψηφία σε κυπελλοειδής μορφή. Η καλλιέργεια με μηχανικά μέσα είναι πολύ περιορισμένη λόγω της αδυναμίας ανάπτυξης άγρια βλάστησης. Χειρονακτικά μέσα χρησιμοποιούνται σε περιορισμένο βαθμό σε αμπελώνες στις πλαγιές του βουνού. Οι μέγιστες αποδόσεις καθορίστηκαν από τους ιδίους τους παραγωγούς (αμπελοκαλλιεργητές και οινοποιούς) στη βάση εμπειρικών στοιχείων που συλλέχθηκαν διαχρονικά και θεσμοθετήθηκαν το 2004 μέσω εθνικών διαταγμάτων. Οι επιτρεπόμενες οινολογικές πρακτικές ορίζονται στην κοινοτική νομοθεσία, όμως παραδοσιακά εφαρμόζονται κατά κύριο λόγο οι πρακτικές που αφορούν την αυξομείωση της οξύτητας, την προσθήκη θειώδους και τη διαύγαση και σταθεροποίηση των οίνων. …",
    "lang": "el",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -216,9 +217,11 @@
      "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
      "accessed": "2026-12-12",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PDO-CY-A1625_sd0.txt. Machine translation (Argos Translate, offline) of the official Greek text; the original is shown alongside."
+     "note": "Text saved as pipeline/raw/specs/PDO-CY-A1625_sd0.txt. Summed up in English for this atlas from the official Greek text; the original is shown alongside."
     }
-   ]
+   ],
+   "summary": true,
+   "cut_short": true
   }
  },
  "gaps": {
@@ -226,17 +229,7 @@
    {
     "what": "Grape names not linked to a variety",
     "names": [
-     "ΣΟΒΙΝΙΟΝ",
-     "ΣΕΜΙΓΙΟΝ",
-     "ΜΕΡΛΟ ΝΟΥΑΡ",
-     "ΛΕΥΚΑΔΑ",
-     "ΣΙΑΡΤΟΝΕΥ",
-     "ΜΑΡΑΘΕΥΤΙΚΟ",
-     "ΜΑΤΑΡΟ",
-     "ΣΙΗΡΑΖ",
-     "ΚΑΠΕΡΝΕ ΣΩΒΙΝΙΟ",
-     "ΚΑΠΕΡΝΕ ΦΡΑΝ",
-     "ΝΤΟΠΙΟ ΜΑΥΡΟ"
+     "ΛΕΥΚΑΔΑ"
     ],
     "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
    },

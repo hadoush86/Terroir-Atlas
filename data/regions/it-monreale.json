@@ -136,7 +136,9 @@
    "sangiovese",
    "pinot-noir",
    "pinot-blanc",
-   "perricone"
+   "perricone",
+   "calabrese",
+   "ansonica"
   ],
   "principal_source": {
    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -146,10 +148,6 @@
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0787_sd0.txt."
   },
-  "principal_unresolved": [
-   "CALABRESE O NERO D'AVOLA",
-   "ANSONICA O INZOLIA"
-  ],
   "named_as": {
    "catarratto-bianco-comune": "Catarratto",
    "catarratto-bianco-lucido": "Catarratto"
@@ -221,14 +219,6 @@
  },
  "gaps": {
   "items": [
-   {
-    "what": "Grape names not linked to a variety",
-    "names": [
-     "CALABRESE O NERO D'AVOLA",
-     "ANSONICA O INZOLIA"
-    ],
-    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
-   },
    {
     "what": "Grapes named for a wine but not linked",
     "names": [

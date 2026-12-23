@@ -75,7 +75,7 @@
    "viognier"
   ],
   "unresolved": [],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 2 names in that list could not be matched to a variety in the atlas: Viogner, RIESLING ITALICO.",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
   "sources": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -125,7 +125,9 @@
    "pinot-gris",
    "pinot-blanc",
    "verdot-petit",
-   "manseng-petit-blanc"
+   "manseng-petit-blanc",
+   "viognier",
+   "welschriesling"
   ],
   "principal_source": {
    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -135,10 +137,6 @@
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0295_sd0.txt."
   },
-  "principal_unresolved": [
-   "Viogner B",
-   "RIESLING ITALICO B."
-  ],
   "spec_names": {
    "zweigeltrebe-blau": "Zweigelt",
    "cabernet-sauvignon": "CABERNET SAUVIGNON N.",
@@ -171,7 +169,8 @@
    "pinot-blanc": "PINOT BIANCO B.",
    "verdot-petit": "PETIT VERDOT N.",
    "manseng-petit-blanc": "Petit manseng",
-   "viognier": "Viogner"
+   "viognier": "Viogner",
+   "welschriesling": "Riesling Italico"
   }
  },
  "location": {
@@ -249,14 +248,6 @@
  },
  "gaps": {
   "items": [
-   {
-    "what": "Grape names not linked to a variety",
-    "names": [
-     "Viogner",
-     "RIESLING ITALICO"
-    ],
-    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
-   },
    {
     "what": "Wine colour",
     "names": [

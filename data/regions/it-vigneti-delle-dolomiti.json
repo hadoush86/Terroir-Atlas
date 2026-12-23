@@ -112,7 +112,7 @@
     "why": "not in VIVC"
    }
   ],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 2 names in that list could not be matched to a variety in the atlas: NEGRARA, RIESLING ITALICO.",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 1 name in that list could not be matched to a variety in the atlas: NEGRARA N..",
   "sources": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -165,7 +165,8 @@
    "schiava-gentile",
    "sauvignon-blanc",
    "riesling-weiss",
-   "rebo"
+   "rebo",
+   "welschriesling"
   ],
   "principal_source": {
    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -176,8 +177,7 @@
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0755_sd0.txt."
   },
   "principal_unresolved": [
-   "NEGRARA N.",
-   "RIESLING ITALICO B."
+   "NEGRARA N."
   ],
   "spec_names": {
    "pinot-noir": "PINOT NERO N.",
@@ -214,7 +214,8 @@
    "sauvignon-blanc": "SAUVIGNON B.",
    "riesling-weiss": "RIESLING B.",
    "rebo": "REBO",
-   "viognier": "Viogner"
+   "viognier": "Viogner",
+   "welschriesling": "Riesling Italico"
   }
  },
  "location": {
@@ -310,8 +311,7 @@
    {
     "what": "Grape names not linked to a variety",
     "names": [
-     "NEGRARA",
-     "RIESLING ITALICO"
+     "NEGRARA"
     ],
     "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
    },

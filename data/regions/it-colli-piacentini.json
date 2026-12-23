@@ -163,7 +163,8 @@
    "trebbiano-romagnolo",
    "pinot-noir",
    "pinot-gris",
-   "barbera-nera"
+   "barbera-nera",
+   "sauvignon-blanc"
   ],
   "principal_source": {
    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -173,9 +174,6 @@
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0312_sd0.txt."
   },
-  "principal_unresolved": [
-   "Sauvignon"
-  ],
   "proportion_rules": {
    "text": "Articolo 2 Base ampelografica I vini a denominazione di origine controllata \"Colli Piacentini\" di cui all'articolo 1 devono essere ottenuti da uve provenienti da vigneti aventi, in ambito aziendale, la seguente composizione ampelografica: \"Colli Piacentini\" Monterosso Val d'Arda Malvasia di Candia aromatica e Moscato bianco: dal 20 al 50%; Trebbiano Romagnolo e Ortrugo: dal 20 al 50%; possono concorrere alla produzione di detto vino le uve di Bervedino e/o Sauvignon ed altri vitigni a bacca bianca, idonei alla coltivazione in Emilia-Romagna, iscritti nel registro nazionale delle varietà di vite per uve da vino approvato con DM 7 maggio 2004, e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare, fino ad un massimo del 30%; \"Colli Piacentini\" Novello Pinot nero e/o Barbera e/o Croatina (localmente denominata Bonarda): minimo 60%; possono concorrere alla produzione di detto vino le uve provenienti da altri vitigni a bacca rossa idonei alla coltivazione in Emilia-Romagna, iscritti nel registro nazionale delle varietà di vite per uve da vino approvato con DM 7 maggio 2004, pubblicato nella Gazzetta Ufficiale n° 242 del 14 ottobre 2004, e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare, fino ad un massimo del 40%; \"Colli Piacentini\" Trebbianino Val Trebbia Ortrugo: dal 35 al 65% Malvasia di Candia aromatica e Moscato bianco: dal 10 al 20%; Trebbiano Romagnolo e Sauvignon: dal 15 al 30% ; possono concorrere alla produzione di detto vino le uve provenienti da altri vitigni a bacca bianca idonei alla coltivazione in Emilia-Romagna, fino ad un massimo 15%; \"Colli Piacentini\" Valnure Malvasia di Candia aromatica: dal 20 al 50%; Trebbiano Romagnolo e Ortrugo: dal 20 al 65%; possono concorrere alla produzione di detto vino le uve provenienti da altri vitigni a bacca bianca, idonei alla coltivazione in Emilia-Romagna, fino ad un massimo del 15%; \"Colli Piacentini\" Vin Santo Malvasia di Candia aromatica e/o Ortrugo e/o Sauvignon e/o Marsanne e/o Trebbiano Romagnolo: minimo 80%; possono concorrere alla produzione di detto vino le uve provenienti da altri vitigni a bacca bianca idonei alla coltivazione in Emilia-Romagna, iscritti nel registro nazionale delle varietà di vite per uve da vino approvato con DM 7 maggio 2004, pubblicato nella Gazzetta Ufficiale n° 242 del 14 ottobre 2004, e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare, fino ad un massimo del 20%; \"Colli Piacentini\" Vin Santo di Vigoleno 2 Santa Maria e Melara minimo 60%; possono concorrere alla produzione di detto vino le uve dei vitigni Bervedino e/o Ortrugo e/o Trebbiano Romagnolo, nella misura massima del 40%; \"Colli Piacentini\" seguita da una delle seguenti menzioni di vitigno: Barbera, Bonarda, Cabernet Sauvignon, Chardonnay, Pinot Nero, Pinot Grigio, Sauvignon corrispondente vitigno: minimo 85%; possono concorrere alla produzione di detti vini anche le uve dei vitigni a bacca di colore analogo, non aromatiche, idonei alla coltivazione in Emilia-Romagna, fino ad un massimo del 15%; \"Colli Piacentini\" Malvasia Malvasia di Candia aromatica: minimo 85%; possono concorrere alla produzione di detto vino anche le uve dei vitigni a bacca di colore analogo idonei alla coltivazione in Emilia-Romagna, fino ad un massimo del 15%.",
    "lang": "it"
@@ -254,13 +252,6 @@
      "Bonarda"
     ],
     "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
-   },
-   {
-    "what": "Grape names not linked to a variety",
-    "names": [
-     "Sauvignon"
-    ],
-    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
    },
    {
     "what": "Wine colour",

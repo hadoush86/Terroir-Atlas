@@ -120,7 +120,8 @@
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [
    "frappato-di-vittoria",
-   "perricone"
+   "perricone",
+   "calabrese"
   ],
   "principal_source": {
    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -130,9 +131,6 @@
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0778_sd0.txt."
   },
-  "principal_unresolved": [
-   "CALABRESE O NERO D'AVOLA"
-  ],
   "proportion_rules": {
    "text": "Articolo 2 Base ampelografica La denominazione di origine controllata “Eloro” è riservata ai vini rossi e rosati, ottenuti da uve provenienti da vigneti aventi, nell’ambito aziendale, almeno il 90% dei vitigni Nero d’Avola, Frappato e Pignatello, da soli o congiuntamente. Possono concorrere le uve provenienti da altri vitigni idonei alla coltivazione nella regione Sicilia. La denominazione di origine controllata “Eloro” può essere seguita da una specificazione dei seguenti vitigni: Nero d’Avola, Frappato e Pignatello, se i vini sono ottenuti da uve provenienti per almeno il 90% dal corrispondente vitigno. Possono concorrere le uve provenienti da altri vitigni, purché idonei alla coltivazione nella regione Sicilia. La denominazione di origine controllata “Eloro” con la menzione della sottozona “Pachino” è riservata al vino rosso ottenuto da uve provenienti per almeno l’80% dal vitigno Nero d’Avola e per la rimanente percentuale da uve provenienti dai vitigni Frappato e/o Pignatello. 1",
    "lang": "it"
@@ -199,13 +197,6 @@
  },
  "gaps": {
   "items": [
-   {
-    "what": "Grape names not linked to a variety",
-    "names": [
-     "CALABRESE O NERO D'AVOLA"
-    ],
-    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
-   },
    {
     "what": "Year the name was first recognised",
     "why": "Not in the sources loaded so far. The EU register dates its protection from 1996-11-15; that is the register's date, often later than the name's own history."

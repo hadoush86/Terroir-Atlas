@@ -125,7 +125,7 @@
     "why": "not found in VIVC"
    }
   ],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 7 names in that list could not be matched to a variety in the atlas: Cabernet sauv., Ezerfürtű, Cserszegi fűszeres, Csabagyöngye, Ügyiratszám: PDO-HU-A1500-AM01, Leányka and others.",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 1 name in that list could not be matched to a variety in the atlas: Leányka.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -210,7 +210,12 @@
    "savagnin-blanc",
    "mueller-thurgau-weiss",
    "pinot-noir",
-   "pinot-blanc"
+   "pinot-blanc",
+   "cabernet-sauvignon",
+   "ezerfuertue",
+   "cserszegi-fueszeres",
+   "csaba-gyoengye",
+   "sauvignon-blanc"
   ],
   "principal_source": {
    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -221,13 +226,7 @@
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-HU-A1500_sd0.txt."
   },
   "principal_unresolved": [
-   "Cabernet sauv.",
-   "Ezerfürtű",
-   "Cserszegi fűszeres",
-   "Csabagyöngye",
-   "Ügyiratszám: PDO-HU-A1500-AM01",
-   "Leányka",
-   "Sauvignon"
+   "Leányka"
   ]
  },
  "styles": {
@@ -300,13 +299,7 @@
    {
     "what": "Grape names not linked to a variety",
     "names": [
-     "Cabernet sauv.",
-     "Ezerfürtű",
-     "Cserszegi fűszeres",
-     "Csabagyöngye",
-     "Ügyiratszám: PDO-HU-A1500-AM01",
-     "Leányka",
-     "Sauvignon"
+     "Leányka"
     ],
     "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
    },

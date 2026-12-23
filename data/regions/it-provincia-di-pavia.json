@@ -123,7 +123,7 @@
     "why": "fits more than one variety in VIVC"
    }
   ],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 5 names in that list could not be matched to a variety in the atlas: BONARDA, NEGRARA, MOSCATO BIANCO, RIESLING ITALICO, Pignola.",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 3 names in that list could not be matched to a variety in the atlas: BONARDA N., NEGRARA N., Pignola N.",
   "sources": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -212,7 +212,9 @@
    "pinot-noir",
    "pinot-gris",
    "pinot-blanc",
-   "verdot-petit"
+   "verdot-petit",
+   "muscat-a-petits-grains-blancs",
+   "welschriesling"
   ],
   "principal_source": {
    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -225,8 +227,6 @@
   "principal_unresolved": [
    "BONARDA N.",
    "NEGRARA N.",
-   "MOSCATO BIANCO B.",
-   "RIESLING ITALICO B.",
    "Pignola N"
   ],
   "spec_names": {
@@ -299,7 +299,9 @@
    "pinot-noir": "PINOT NERO N.",
    "pinot-gris": "PINOT GRIGIO G.",
    "pinot-blanc": "PINOT BIANCO B.",
-   "verdot-petit": "PETIT VERDOT N."
+   "verdot-petit": "PETIT VERDOT N.",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "welschriesling": "Riesling Italico"
   }
  },
  "location": {
@@ -390,8 +392,6 @@
     "names": [
      "BONARDA",
      "NEGRARA",
-     "MOSCATO BIANCO",
-     "RIESLING ITALICO",
      "Pignola"
     ],
     "why": "Named as a main grape, but it fits no single variety in the atlas grape list."

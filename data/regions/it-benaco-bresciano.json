@@ -61,7 +61,7 @@
    "pinot-blanc"
   ],
   "unresolved": [],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 1 name in that list could not be matched to a variety in the atlas: RIESLING ITALICO.",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
   "sources": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -98,7 +98,8 @@
    "rebo",
    "pinot-noir",
    "pinot-gris",
-   "pinot-blanc"
+   "pinot-blanc",
+   "welschriesling"
   ],
   "principal_source": {
    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -108,9 +109,6 @@
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A1205_sd0.txt."
   },
-  "principal_unresolved": [
-   "RIESLING ITALICO B."
-  ],
   "spec_names": {
    "cabernet-sauvignon": "CABERNET SAUVIGNON N.",
    "cabernet-franc": "CABERNET FRANC N.",
@@ -129,7 +127,8 @@
    "rebo": "REBO",
    "pinot-noir": "PINOT NERO N.",
    "pinot-gris": "PINOT GRIGIO G.",
-   "pinot-blanc": "PINOT BIANCO B."
+   "pinot-blanc": "PINOT BIANCO B.",
+   "welschriesling": "Riesling Italico"
   }
  },
  "location": {
@@ -207,13 +206,6 @@
  },
  "gaps": {
   "items": [
-   {
-    "what": "Grape names not linked to a variety",
-    "names": [
-     "RIESLING ITALICO"
-    ],
-    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
-   },
    {
     "what": "Year the name was first recognised",
     "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."

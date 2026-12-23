@@ -110,7 +110,7 @@
    "bonarda-piemontese"
   ],
   "unresolved": [],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Piemonte in a minor share, which are not listed here. It names Moscato without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Piemonte in a minor share, which are not listed here. It names Moscato without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them. 2 names in that list could not be matched to a variety in the atlas: Bonarda N, Rieslin renano B..",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -191,7 +191,9 @@
    "chardonnay-blanc",
    "barbera-bianca",
    "barbera-nera",
-   "aleatico"
+   "aleatico",
+   "welschriesling",
+   "sauvignon-blanc"
   ],
   "principal_source": {
    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -203,9 +205,7 @@
   },
   "principal_unresolved": [
    "Bonarda N",
-   "RIESLING ITALICO B.",
-   "Rieslin renano B.",
-   "Sauvignon"
+   "Rieslin renano B."
   ],
   "named_as": {
    "moscato-nero-di-acqui": "Moscato"
@@ -282,9 +282,7 @@
     "what": "Grape names not linked to a variety",
     "names": [
      "Bonarda",
-     "RIESLING ITALICO",
-     "Rieslin renano",
-     "Sauvignon"
+     "Rieslin renano"
     ],
     "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
    },

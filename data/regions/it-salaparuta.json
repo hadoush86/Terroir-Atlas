@@ -134,7 +134,8 @@
    "merlot-noir",
    "syrah",
    "calabrese",
-   "cabernet-sauvignon"
+   "cabernet-sauvignon",
+   "ansonica"
   ],
   "principal_source": {
    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -144,9 +145,6 @@
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0795_sd0.txt."
   },
-  "principal_unresolved": [
-   "ANSONICA O INZOLIA"
-  ],
   "proportion_rules": {
    "text": "Articolo 2 Base ampelografica La denominazione di origine controllata «Salaparuta» con o senza alcuna specificazione e' riservata ai vini rossi e bianchi ottenuti da uve provenienti da vigneti aventi nell'ambito aziendale, rispettivamente per le varie tipologie, la seguente composizione ampelografica: «Salaparuta» Bianco: Catarratto minimo: 60%, per la rimanente parte possono concorrere alla produzione di detto vino altri vitigni a bacca bianca, non aromatici, idonei alla coltivazione nella regione Siciliana iscritti nel 1 registro nazionale delle varietà di vite per uve da vino approvato, con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare, con esclusione del Trebbiano toscano. «Salaparuta» Rosso e «Salaparuta» Rosso Riserva: Nero d'Avola: minimo per il 65%; per la rimanente parte possono concorrere alla produzione di detto vino altri vitigni a bacca nera, non aromatici, idonei alla coltivazione nella regione Siciliana, come sopra specificato. «Salaparuta» Novello: Nero d'Avola: minimo 50%; Merlot minimo 20%, per la rimanente parte possono concorrere alla produzione di detto vino altri vitigni a bacca nera, non aromatici, idonei alla coltivazione nella regione Siciliana, come sopra specificato. La denominazione di origine controllata «Salaparuta» seguita da una delle seguenti specificazioni di vitigno «Inzolia», «Grillo», «Chardonnay», «Catarratto» «Nero d'Avola» anche nella tipologia Riserva, «Merlot» anche nella tipologia Riserva, «Cabernet Sauvignon» anche nella tipologia Riserva, «Syrah» anche nella tipologia Riserva, e' riservata ai vini ottenuti da vigneti composti dai corrispondenti vitigni per almeno l'85%, possono concorrere alla produzione di detti vini, per la restante percentuale, le uve di altri vitigni, a bacca di colore analogo non aromatici, idonei alla coltivazione nella regione Siciliana, come sopra specificato con esclusione per i vini bianchi del Trebbiano toscano.",
    "lang": "it"
@@ -213,13 +211,6 @@
  },
  "gaps": {
   "items": [
-   {
-    "what": "Grape names not linked to a variety",
-    "names": [
-     "ANSONICA O INZOLIA"
-    ],
-    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
-   },
    {
     "what": "Grapes named for a wine but not linked",
     "names": [

@@ -99,7 +99,7 @@
     "why": "not in VIVC"
    }
   ],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 10 names in that list could not be matched to a variety in the atlas: Cabernet sauv., Ügyiratszám: PGI-HU-A1342-AM01, Aletta, Ezerfürtű, Csillám, Cserszegi fűszeres and others.",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 6 names in that list could not be matched to a variety in the atlas: Aletta, Csillám, Orpheus, Odüsszeusz, Kunleány, Kunleány.",
   "sources": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -151,7 +151,10 @@
    "pozsonyi",
    "poeloeske-muskotaly",
    "pinot-noir",
-   "pinot-blanc"
+   "pinot-blanc",
+   "cabernet-sauvignon",
+   "ezerfuertue",
+   "cserszegi-fueszeres"
   ],
   "principal_source": {
    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -162,12 +165,8 @@
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-HU-A1342_sd0.txt."
   },
   "principal_unresolved": [
-   "Cabernet sauv.",
-   "Ügyiratszám: PGI-HU-A1342-AM01",
    "Aletta",
-   "Ezerfürtű",
    "Csillám",
-   "Cserszegi fűszeres",
    "Orpheus",
    "Odüsszeusz",
    "Kunleány",
@@ -207,7 +206,9 @@
    "poeloeske-muskotaly": "Pölöskei muskotály",
    "pinot-noir": "Pinot noir",
    "pinot-blanc": "Pinot blanc",
-   "cabernet-sauvignon": "Cabernet sauv"
+   "cabernet-sauvignon": "Cabernet sauv",
+   "ezerfuertue": "Ezerfürtű",
+   "cserszegi-fueszeres": "Cserszegi fűszeres"
   }
  },
  "location": {
@@ -299,12 +300,8 @@
    {
     "what": "Grape names not linked to a variety",
     "names": [
-     "Cabernet sauv.",
-     "Ügyiratszám: PGI-HU-A1342-AM01",
      "Aletta",
-     "Ezerfürtű",
      "Csillám",
-     "Cserszegi fűszeres",
      "Orpheus",
      "Odüsszeusz",
      "Kunleány"

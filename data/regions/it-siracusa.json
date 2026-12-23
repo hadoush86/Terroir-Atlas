@@ -120,7 +120,8 @@
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [
    "syrah",
-   "calabrese"
+   "calabrese",
+   "muscat-a-petits-grains-blancs"
   ],
   "principal_source": {
    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -130,9 +131,6 @@
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0802_sd0.txt."
   },
-  "principal_unresolved": [
-   "Moscato Bianco B"
-  ],
   "proportion_rules": {
    "text": "Articolo 2 Base ampelografica 1.I vini di cui all’art. 1 devono essere ottenuti da uve provenienti da vigneti aventi nell’ambito aziendale la seguente composizione ampelografica: “Siracusa” Moscato e “Siracusa” Passito: Moscato bianco per almeno l’85%; possono concorrere per un massimo del 15% altri vitigni a bacca bianca, idonei alla coltivazione nella regione Siciliana. “Siracusa” Moscato Spumante: Moscato bianco per almeno l’85%; 1 possono concorrere per un massimo del 15% altri vitigni aromatici a bacca bianca, idonei alla coltivazione nella regione Siciliana. “Siracusa” Nero d’Avola: Nero d’Avola per almeno l’85%; possono concorrere per un massimo del 15% altri vitigni a bacca rossa, idonei alla coltivazione nella regione Siciliana. “Siracusa” Syrah: Syrah per almeno l’85%; possono concorrere fino a un massimo del 15% altri vitigni a bacca rossa, idonei alla coltivazione nella regione Siciliana. “Siracusa” bianco: Moscato bianco per almeno il 40%; possono concorrere fino a un massimo del 60% altri vitigni a bacca bianca, idonei alla coltivazione nella regione Siciliana ed iscritti nel Registro Nazionale delle varietà di vite per uve da vino, approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. “Siracusa” Rosso: Nero d’Avola per almeno il 65%; possono concorrere fino a un massimo del 35% altri vitigni a bacca rossa, idonei alla coltivazione nella regione Siciliana ed iscritti nel Registro Nazionale delle varietà di vite per uve da vino, approvato con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare.",
    "lang": "it"
@@ -201,13 +199,6 @@
  },
  "gaps": {
   "items": [
-   {
-    "what": "Grape names not linked to a variety",
-    "names": [
-     "Moscato Bianco"
-    ],
-    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
-   },
    {
     "what": "Year the name was first recognised",
     "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."

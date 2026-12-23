@@ -131,7 +131,9 @@
    "nerello-mascalese",
    "syrah",
    "merlot-noir",
-   "cabernet-sauvignon"
+   "cabernet-sauvignon",
+   "calabrese",
+   "ansonica"
   ],
   "principal_source": {
    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -141,10 +143,6 @@
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0793_sd0.txt."
   },
-  "principal_unresolved": [
-   "CALABRESE O NERO D'AVOLA",
-   "ANSONICA O INZOLIA"
-  ],
   "proportion_rules": {
    "text": "Articolo 2 Base ampelografica I vini di cui all’art.1 devono essere ottenuti dalle uve prodotte dai vigneti aventi, nell’ambito aziendale, la seguente composizione ampelografica: “RIESI” rosso (anche nella tipologia novello): Calabrese (o Nero D'Avola) e Cabernet Sauvignon congiuntamente o disgiuntamente minimo 80%; possono concorrere alla produzione di detto vino per la restante percentuale le uve di altri vitigni a bacca rossa non aromatici idonei alla coltivazione nella regione Sicilia, iscritti nel registro nazionale delle varietà di vite per uve da vino approvato, con D.M. 7 maggio 2004 e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare. “RIESI” rosato : Calabrese (o Nero D'Avola) min.50% max.75% , Nerello Mascalese e/o Cabernet Sauvignon min.25% max.50% - possono concorrere alla produzione di detto vino per la restante percentuale le uve di altri vitigni non aromatici idonei alla coltivazione nella regione Sicilia, come sopra specificato. “RIESI” bianco (anche nella tipologia \"spumante\" e \"vendemmia tardiva\"): Ansonica (o Insolia) e Chardonnay congiuntamente o disgiuntamente minimo 75%, possono concorrere alla produzione di detto vino per la restante percentuale le uve di altri vitigni, a bacca bianca, non aromatici, idonei alla coltivazione nella regione Sicilia, come sopra specificato. “RIESI” superiore ( anche nella tipologia \"riserva superiore\"): Calabrese (o Nero D'Avola) minimo 85%, possono concorrere alla produzione di detto vino per la restante percentuale le uve di altri vitigni, a bacca rossa, non aromatici, idonei alla coltivazione nella regione Sicilia, come sopra specificato. La denominazione “RIESI”, seguita da una delle seguenti specificazioni di vitigno “Insolia”,”Chardonnay”,”Nero d’Avola”,”Merlot”,”Syrah”, “Cabernet Sauvignon” è riservata ai vini ottenuti da vigneti composti, in ambito aziendale, per almeno l’85% dai corrispondenti vitigni; possono concorrere alla produzione di detti vini le uve di altri vitigni, di corrispondente colore, non aromatici, idonei alla coltivazione nella regione Sicilia, come sopra specificato.",
    "lang": "it"
@@ -213,14 +211,6 @@
  },
  "gaps": {
   "items": [
-   {
-    "what": "Grape names not linked to a variety",
-    "names": [
-     "CALABRESE O NERO D'AVOLA",
-     "ANSONICA O INZOLIA"
-    ],
-    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
-   },
    {
     "what": "Year the name was first recognised",
     "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-14; that is the register's date, often later than the name's own history."

@@ -104,7 +104,7 @@
     "why": "not in VIVC"
    }
   ],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 6 names in that list could not be matched to a variety in the atlas: Viogner, CABERNET SOUVIGNON, ANSONICA O INZOLIA, Greco Bianco, Negroamaro Precoce, MOSCATO BIANCO.",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 2 names in that list could not be matched to a variety in the atlas: Greco Bianco, Negroamaro Precoce N.",
   "sources": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -171,7 +171,9 @@
    "pinot-noir",
    "pinot-gris",
    "pinot-blanc",
-   "verdot-petit"
+   "verdot-petit",
+   "viognier",
+   "muscat-a-petits-grains-blancs"
   ],
   "principal_source": {
    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -182,12 +184,8 @@
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0531_sd0.txt."
   },
   "principal_unresolved": [
-   "Viogner B",
-   "CABERNET SOUVIGNON B",
-   "ANSONICA O INZOLIA",
    "Greco Bianco",
-   "Negroamaro Precoce N",
-   "MOSCATO BIANCO B."
+   "Negroamaro Precoce N"
   ],
   "spec_names": {
    "cabernet-sauvignon": "CABERNET SAUVIGNON N.",
@@ -238,7 +236,8 @@
    "pinot-gris": "PINOT GRIGIO G.",
    "pinot-blanc": "PINOT BIANCO B.",
    "verdot-petit": "PETIT VERDOT N.",
-   "viognier": "Viogner"
+   "viognier": "Viogner",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco"
   }
  },
  "location": {
@@ -334,12 +333,8 @@
    {
     "what": "Grape names not linked to a variety",
     "names": [
-     "Viogner",
-     "CABERNET SOUVIGNON",
-     "ANSONICA O INZOLIA",
      "Greco Bianco",
-     "Negroamaro Precoce",
-     "MOSCATO BIANCO"
+     "Negroamaro Precoce"
     ],
     "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
    },

@@ -141,7 +141,8 @@
    "montepulciano",
    "cabernet-sauvignon",
    "cabernet-franc",
-   "aglianico"
+   "aglianico",
+   "sauvignon-blanc"
   ],
   "principal_source": {
    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -151,9 +152,6 @@
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0545_sd0.txt."
   },
-  "principal_unresolved": [
-   "Sauvignon"
-  ],
   "proportion_rules": {
    "text": "Articolo 2 Base ampelografica I vini a denominazione di origine controllata “Castel del Monte” devono essere ottenuti dalle uve provenienti dai vigneti aventi, nell’ambito aziendale, la seguente composizione ampelografica: “Castel del Monte”: Bianco, anche Frizzante e Spumante: Pampanuto (o Pampanino) fino al 100%; Chardonnay fino al 100%; Bombino bianco fino al 100%. Possono concorrere alla produzione di detti vini, da sole o congiuntamente, nella misura massima del 35%, anche le uve di altri vitigni a bacca bianca non aromatici, idonei alla coltivazione nella regione Puglia per la zona di produzione omogenea “Murgia Centrale” - iscritti nel registro nazionale delle varietà di vite per uve da vino approvato con D.M. 7 maggio 2004, pubblicato nella Gazzetta Ufficiale n° 242 del 14 ottobre 2004, e successivi aggiornamenti riportati nell’allegato 1 del presente disciplinare. “Castel del Monte” Rosso, anche Novello: Nero di Troia fino al 100%; Aglianico fino al 100%; Montepulciano fino al 100%. Possono concorrere alla produzione di detto vino, da sole o congiuntamente, nella misura massima del 35% anche le uve di altri vitigni a bacca nera non aromatici, idonei alla coltivazione nella regione Puglia per la zona di produzione omogenea “Murgia Centrale”, iscritti nel registro nazionale delle varietà di vite per uve da vino approvato con D.M. 7 maggio 2004, pubblicato nella Gazzetta Ufficiale n° 242 del 14 ottobre 2004, e successivi aggiornamenti riportati nell’allegato 1 del presente disciplinare. “Castel del Monte” Rosato, anche Frizzante e Spumante: Bombino Nero fino al 100%; Aglianico fino al 100; Nero di Troia fino al 100%. Possono concorrere alla produzione di detti vini, da sole o congiuntamente, nella misura massima del 35% anche le uve di altri vitigni a bacca nera non aromatici, idonei alla coltivazione nella regione Puglia per la zona di produzione omogenea “Murgia Centrale”, iscritti nel registro nazionale delle varietà di vite per uve da vino approvato con D.M. 7 maggio 2004, pubblicato nella Gazzetta Ufficiale n° 242 del 14 ottobre 2004, e successivi aggiornamenti riportati nell’allegato 1 del presente disciplinare. I vini a denominazione di origine controllata “Castel del Monte”, con le seguenti specificazioni: - Bombino Bianco, anche Frizzante e Spumante - Chardonnay, anche Frizzante - Sauvignon, anche Frizzante - Nero di Troia - Cabernet (da Cabernet franc e/o Cabernet Sauvignon) , anche Riserva - Aglianico, anche Riserva - Aglianico Rosato, anche Frizzante devono essere ottenuti dalle uve dei vitigni corrispondenti presenti nei vigneti, in ambito aziendale, per almeno il 90%. Possono concorrere alla produzione di detti vini, da sole o congiuntamente, nella misura massima del 10% anche le uve di altri vitigni a bacca di colore analogo non aromatici, idonei alla coltivazione nella regione Puglia per la zona di produzione omogenea “Murgia Centrale”.",
    "lang": "it"
@@ -221,13 +219,6 @@
  },
  "gaps": {
   "items": [
-   {
-    "what": "Grape names not linked to a variety",
-    "names": [
-     "Sauvignon"
-    ],
-    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
-   },
    {
     "what": "Year the name was first recognised",
     "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."

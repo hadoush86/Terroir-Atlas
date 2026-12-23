@@ -98,7 +98,7 @@
    "syrah"
   ],
   "unresolved": [],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Sicilia in a minor share, which are not listed here. Main grapes as the single document lists them.",
+  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Sicilia in a minor share, which are not listed here. Main grapes as the single document lists them. 2 names in that list could not be matched to a variety in the atlas: spumanti di qualità), spumanti di qualità).",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -152,7 +152,9 @@
    "mueller-thurgau-weiss",
    "syrah",
    "merlot-noir",
-   "cabernet-sauvignon"
+   "cabernet-sauvignon",
+   "calabrese",
+   "sauvignon-blanc"
   ],
   "principal_source": {
    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -163,8 +165,6 @@
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0774_sd0.txt."
   },
   "principal_unresolved": [
-   "CALABRESE O NERO D'AVOLA",
-   "Sauvignon",
    "spumanti di qualità)",
    "spumanti di qualità)"
   ],
@@ -239,8 +239,6 @@
    {
     "what": "Grape names not linked to a variety",
     "names": [
-     "CALABRESE O NERO D'AVOLA",
-     "Sauvignon",
      "spumanti di qualità)"
     ],
     "why": "Named as a main grape, but it fits no single variety in the atlas grape list."

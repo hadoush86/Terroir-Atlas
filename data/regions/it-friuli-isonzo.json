@@ -174,7 +174,8 @@
    "pinot-noir",
    "pinot-gris",
    "pinot-blanc",
-   "pignolo"
+   "pignolo",
+   "welschriesling"
   ],
   "principal_source": {
    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -184,9 +185,6 @@
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0959_sd0.txt."
   },
-  "principal_unresolved": [
-   "Riesling Italico B"
-  ],
   "proportion_rules": {
    "text": "Articolo 2 Base ampelografica La denominazione di origine controllata «Friuli Isonzo» o «Isonzo del Friuli» con la specificazione di una delle seguenti indicazioni di vitigno: Chardonnay; Malvasia (da Malvasia istriana); Moscato giallo; Pinot bianco Pinot grigio; Riesling (da Riesling renano); Riesling italico; Sauvignon; Friulano; Traminer aromatico; Verduzzo friulano; Cabernet (da Cabernet franc e/o Cabernet sauvignon); Cabernet franc; Cabernet sauvignon; Franconia; Merlot; Moscato rosa; Pignolo; Pinot nero; Refosco dal peduncolo rosso; Schioppettino, e' riservata ai vini ottenuti dalle uve dei vigneti costituiti dai corrispondenti vitigni. La denominazione di origine controllata «Friuli Isonzo» o «Isonzo del Friuli» seguita dalla specificazione «bianco» e' riservata ai vini ottenuti da uve a bacca bianca e relativi mosti e vini, elencati nel precedente elenco di indicazioni di vitigno, esclusa la varieta' «Moscato giallo». La denominazione di origine controllata «Friuli Isonzo» o «Isonzo del Friuli» seguita dalla specificazione «rosso» e riservata al vino ottenuto dalle uve di vitigni a bacca rossa e relativi mosti e vini, elencati nel precedente elenco di indicazioni di vitigno, esclusa la varieta' «Moscato rosa». La denominazione di origine controllata «Friuli Isonzo» o «Isonzo del Friuli», seguita dalla specificazione «rosato» e' riservata al vino ottenuto dalle uve di vitigni a bacca rossa, elencati nel precedente elenco di indicazioni di vitigno esclusa la varieta' «Moscato rosa» o dalla vinificazione di un coacervo di uve rosse e bianche anche separatamente, escluse le varieta' aromatiche. Nella produzione del vino a denominazione di origine controllata «Friuli Isonzo» o «Isonzo del Friuli» Cabernet possono concorrere, disgiuntamente o congiuntamente, le uve dei vitigni Cabernet franc e Cabernet sauvignon. La denominazione di origine controllata «Friuli Isonzo» o «Isonzo del Friuli» seguita dalla specificazione «vendemmia tardiva» e' riservata al vino ottenuto dalle uve di Friulano, Sauvignon, Verduzzo friulano, Pinot bianco, Chardonnay, Malvasia istriana, vinificate in purezza o in uvaggio tra loro dopo aver subito un appassimento naturale e vendemmiate tardivamente. Nella tipologia Chardonnay «spumante» e' consentita l'aggiunta di uve di Pinot nero, aventi diritto alla denominazione di cui all'art. 1, fino ad un massimo del 15 % del totale. 3",
    "lang": "it"
@@ -258,13 +256,6 @@
  },
  "gaps": {
   "items": [
-   {
-    "what": "Grape names not linked to a variety",
-    "names": [
-     "Riesling Italico"
-    ],
-    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
-   },
    {
     "what": "Year the name was first recognised",
     "why": "Not in the sources loaded so far. The EU register dates its protection from 1999-02-19; that is the register's date, often later than the name's own history."

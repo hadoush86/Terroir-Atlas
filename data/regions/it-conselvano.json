@@ -76,7 +76,7 @@
    "barbera-nera"
   ],
   "unresolved": [],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 3 names in that list could not be matched to a variety in the atlas: Moscato Bianco, Manzoni Rosa, Riesling Italico.",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 1 name in that list could not be matched to a variety in the atlas: Manzoni Rosa Rs.",
   "sources": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -125,7 +125,9 @@
    "pinot-blanc",
    "pinella",
    "verdot-petit",
-   "barbera-nera"
+   "barbera-nera",
+   "muscat-a-petits-grains-blancs",
+   "welschriesling"
   ],
   "principal_source": {
    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -136,9 +138,7 @@
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0519_sd0.txt."
   },
   "principal_unresolved": [
-   "Moscato Bianco B",
-   "Manzoni Rosa Rs",
-   "Riesling Italico B"
+   "Manzoni Rosa Rs"
   ],
   "spec_names": {
    "cabernet-sauvignon": "CABERNET SAUVIGNON N.",
@@ -170,7 +170,9 @@
    "pinot-blanc": "Pinot Bianco B",
    "pinella": "Pinella B",
    "verdot-petit": "Petit Verdot N",
-   "barbera-nera": "Barbera"
+   "barbera-nera": "Barbera",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "welschriesling": "Riesling Italico"
   }
  },
  "location": {
@@ -251,9 +253,7 @@
    {
     "what": "Grape names not linked to a variety",
     "names": [
-     "Moscato Bianco",
-     "Manzoni Rosa",
-     "Riesling Italico"
+     "Manzoni Rosa"
     ],
     "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
    },

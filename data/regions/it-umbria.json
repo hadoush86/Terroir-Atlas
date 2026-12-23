@@ -132,7 +132,7 @@
     "why": "fits more than one variety in VIVC"
    }
   ],
-  "note": "Every variety the EU document names for this wine. The rules do not say which of them must lead.",
+  "note": "Every variety the EU document names for this wine. The rules do not say which of them must lead. 3 names in that list could not be matched to a variety in the atlas: Vernaccia di S Gimignano b., BIANCAME B., Greco Bianco.",
   "sources": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -221,7 +221,9 @@
    "pinot-noir",
    "pinot-gris",
    "pinot-blanc",
-   "verdot-petit"
+   "verdot-petit",
+   "viognier",
+   "welschriesling"
   ],
   "principal_source": {
    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -232,11 +234,9 @@
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0857_sd0.txt."
   },
   "principal_unresolved": [
-   "Viogner B",
    "Vernaccia di S Gimignano b.",
    "BIANCAME B.",
-   "Greco Bianco",
-   "RIESLING ITALICO B."
+   "Greco Bianco"
   ],
   "spec_names": {
    "vernaccia-nera": "Vernaccia Nera N",
@@ -309,7 +309,8 @@
    "pinot-gris": "PINOT GRIGIO G.",
    "pinot-blanc": "PINOT BIANCO B.",
    "verdot-petit": "PETIT VERDOT N.",
-   "viognier": "Viogner"
+   "viognier": "Viogner",
+   "welschriesling": "Riesling Italico"
   }
  },
  "location": {
@@ -395,11 +396,9 @@
    {
     "what": "Grape names not linked to a variety",
     "names": [
-     "Viogner",
      "Vernaccia di S Gimignano b.",
      "BIANCAME",
-     "Greco Bianco",
-     "RIESLING ITALICO"
+     "Greco Bianco"
     ],
     "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
    }

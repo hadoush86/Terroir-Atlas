@@ -104,7 +104,7 @@
     "why": "not in VIVC"
    }
   ],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 4 names in that list could not be matched to a variety in the atlas: Viogner, Vernaccia di S Gimignano, MOSCATO BIANCO, Minnella Bianca.",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 2 names in that list could not be matched to a variety in the atlas: Vernaccia di S Gimignano b., Minnella Bianca B.",
   "sources": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -175,7 +175,9 @@
    "pinot-gris",
    "pinot-blanc",
    "verdot-petit",
-   "perricone"
+   "perricone",
+   "viognier",
+   "muscat-a-petits-grains-blancs"
   ],
   "principal_source": {
    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -186,9 +188,7 @@
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0810_sd0.txt."
   },
   "principal_unresolved": [
-   "Viogner B",
    "Vernaccia di S Gimignano b.",
-   "MOSCATO BIANCO B.",
    "Minnella Bianca B"
   ],
   "spec_names": {
@@ -246,7 +246,8 @@
    "perricone": "Perricone N",
    "viognier": "Viogner",
    "korinthiaki-mavro": "Corinto Nero",
-   "vernaccia-di-san-gimignano": "Vernaccia di S Gimignano"
+   "vernaccia-di-san-gimignano": "Vernaccia di S Gimignano",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco"
   }
  },
  "location": {
@@ -334,9 +335,7 @@
    {
     "what": "Grape names not linked to a variety",
     "names": [
-     "Viogner",
      "Vernaccia di S Gimignano b.",
-     "MOSCATO BIANCO",
      "Minnella Bianca"
     ],
     "why": "Named as a main grape, but it fits no single variety in the atlas grape list."

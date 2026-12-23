@@ -133,7 +133,9 @@
    "merlot-noir",
    "chardonnay-blanc",
    "cabernet-sauvignon",
-   "barbera-nera"
+   "barbera-nera",
+   "welschriesling",
+   "sauvignon-blanc"
   ],
   "principal_source": {
    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -143,10 +145,6 @@
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0289_sd0.txt."
   },
-  "principal_unresolved": [
-   "RIESLING ITALICO B.",
-   "Sauvignon"
-  ],
   "proportion_rules": {
    "text": "Articolo 2 Base ampelografica 1. La denominazione di origine controllata «Colli Bolognesi» seguita dalle specificazione di vitigno: Barbera, anche nelle versioni Frizzante e Riserva; Merlot; Cabernet Sauvignon; Chardonnay; Sauvignon; Riesling Italico; Pinot Bianco, nelle diverse tipologie previste, è riservata ai vini ottenuti da uve provenienti da vigneti composti, in ambito aziendale, dai corrispondenti vitigni per almeno l'85%. Possono concorrere alla produzione di ognuno di detti vini anche le uve dei vitigni a bacca di colore analogo, non aromatici, di cui all'elenco della regione Emilia-Romagna delle varietà di vite per uva da vino, presenti nei vigneti in ambito aziendale, da soli o congiuntamente, fino ad un massimo del 15%.",
    "lang": "it"
@@ -217,14 +215,6 @@
  },
  "gaps": {
   "items": [
-   {
-    "what": "Grape names not linked to a variety",
-    "names": [
-     "RIESLING ITALICO",
-     "Sauvignon"
-    ],
-    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
-   },
    {
     "what": "Wine colour",
     "names": [

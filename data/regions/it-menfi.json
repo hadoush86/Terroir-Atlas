@@ -175,7 +175,8 @@
    "sauvignon-blanc",
    "sangiovese",
    "calabrese",
-   "chardonnay-blanc"
+   "chardonnay-blanc",
+   "ansonica"
   ],
   "principal_source": {
    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -185,9 +186,6 @@
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0786_sd0.txt."
   },
-  "principal_unresolved": [
-   "ANSONICA O INZOLIA"
-  ],
   "named_as": {
    "catarratto-bianco-comune": "Catarratto",
    "catarratto-bianco-lucido": "Catarratto"
@@ -261,13 +259,6 @@
  },
  "gaps": {
   "items": [
-   {
-    "what": "Grape names not linked to a variety",
-    "names": [
-     "ANSONICA O INZOLIA"
-    ],
-    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
-   },
    {
     "what": "Year the name was first recognised",
     "why": "Not in the sources loaded so far. The EU register dates its protection from 2004-04-14; that is the register's date, often later than the name's own history."

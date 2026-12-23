@@ -116,7 +116,7 @@
     "why": "not in VIVC"
    }
   ],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 3 names in that list could not be matched to a variety in the atlas: MOSCATO BIANCO, Vernaccia di S Gimignano, RIESLING ITALICO.",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 1 name in that list could not be matched to a variety in the atlas: Vernaccia di S Gimignano b..",
   "sources": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -182,7 +182,9 @@
    "semillon",
    "sauvignon-blanc",
    "sangiovese",
-   "riesling-weiss"
+   "riesling-weiss",
+   "muscat-a-petits-grains-blancs",
+   "welschriesling"
   ],
   "principal_source": {
    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -193,9 +195,7 @@
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-IT-A0770_sd0.txt."
   },
   "principal_unresolved": [
-   "MOSCATO BIANCO B.",
-   "Vernaccia di S Gimignano b.",
-   "RIESLING ITALICO B."
+   "Vernaccia di S Gimignano b."
   ],
   "spec_names": {
    "malvasia-bianca-di-candia": "MALVASIA BIANCA DI CANDIA",
@@ -246,7 +246,9 @@
    "sangiovese": "SANGIOVESE N.",
    "riesling-weiss": "RIESLING B.",
    "viognier": "Viogner",
-   "vernaccia-di-san-gimignano": "Vernaccia di S Gimignano"
+   "vernaccia-di-san-gimignano": "Vernaccia di S Gimignano",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "welschriesling": "Riesling Italico"
   }
  },
  "location": {
@@ -335,9 +337,7 @@
    {
     "what": "Grape names not linked to a variety",
     "names": [
-     "MOSCATO BIANCO",
-     "Vernaccia di S Gimignano b.",
-     "RIESLING ITALICO"
+     "Vernaccia di S Gimignano b."
     ],
     "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
    },

@@ -181,7 +181,7 @@
     "why": "not among the grapes in this atlas yet"
    }
   ],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 6 names in that list could not be matched to a variety in the atlas: NEGRARA, MOSCATO BIANCO, Manzoni Rosa, Trevisana Nera, RIESLING ITALICO, Piculit-Neri.",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 4 names in that list could not be matched to a variety in the atlas: NEGRARA N., Manzoni Rosa Rs, Trevisana Nera N, Piculit-Neri N.",
   "sources": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -306,7 +306,9 @@
    "picolit",
    "piccola-nera",
    "verdot-petit",
-   "barbera-nera"
+   "barbera-nera",
+   "muscat-a-petits-grains-blancs",
+   "welschriesling"
   ],
   "principal_source": {
    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -318,10 +320,8 @@
   },
   "principal_unresolved": [
    "NEGRARA N.",
-   "MOSCATO BIANCO B.",
    "Manzoni Rosa Rs",
    "Trevisana Nera N",
-   "RIESLING ITALICO B.",
    "Piculit-Neri N"
   ],
   "spec_names": {
@@ -432,7 +432,9 @@
    "verdot-petit": "PETIT VERDOT N.",
    "barbera-nera": "Barbera",
    "recantina": "Recantina",
-   "saint-laurent": "Saint Laurent"
+   "saint-laurent": "Saint Laurent",
+   "muscat-a-petits-grains-blancs": "Moscato Bianco",
+   "welschriesling": "Riesling Italico"
   }
  },
  "location": {
@@ -537,10 +539,8 @@
     "what": "Grape names not linked to a variety",
     "names": [
      "NEGRARA",
-     "MOSCATO BIANCO",
      "Manzoni Rosa",
      "Trevisana Nera",
-     "RIESLING ITALICO",
      "Piculit-Neri"
     ],
     "why": "Named as a main grape, but it fits no single variety in the atlas grape list."

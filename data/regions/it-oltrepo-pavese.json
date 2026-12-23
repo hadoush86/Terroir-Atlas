@@ -159,7 +159,9 @@
   "principal": [
    "barbera-nera",
    "croatina",
-   "pinot-noir"
+   "pinot-noir",
+   "muscat-a-petits-grains-blancs",
+   "welschriesling"
   ],
   "principal_source": {
    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/26788",
@@ -168,10 +170,6 @@
    "accessed": "2026-12-22",
    "tier": "official"
   },
-  "principal_unresolved": [
-   "MOSCATO BIANCO B.",
-   "RIESLING ITALICO B."
-  ],
   "named_as": {
    "malvasia-bianca-di-candia": "Malvasia",
    "moscato-di-scanzo": "Moscato",
@@ -267,14 +265,6 @@
  },
  "gaps": {
   "items": [
-   {
-    "what": "Grape names not linked to a variety",
-    "names": [
-     "MOSCATO BIANCO",
-     "RIESLING ITALICO"
-    ],
-    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
-   },
    {
     "what": "Grapes named for a wine but not linked",
     "names": [

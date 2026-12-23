@@ -92,7 +92,7 @@
    "zweigeltrebe-blau"
   ],
   "unresolved": [],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 2 names in that list could not be matched to a variety in the atlas: Cabernet sauv., Cserszegi fűszeres.",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -126,7 +126,9 @@
    "merlot-noir",
    "mueller-thurgau-weiss",
    "riesling-weiss",
-   "pinot-noir"
+   "pinot-noir",
+   "cabernet-sauvignon",
+   "cserszegi-fueszeres"
   ],
   "principal_source": {
    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -136,10 +138,6 @@
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-HU-A1507_sd0.txt."
   },
-  "principal_unresolved": [
-   "Cabernet sauv.",
-   "Cserszegi fűszeres"
-  ],
   "spec_names": {
    "zweigeltrebe-blau": "Zweigelt",
    "veltliner-gruen": "Zöld veltelini",
@@ -155,7 +153,9 @@
    "merlot-noir": "Merlot",
    "mueller-thurgau-weiss": "Rizlingszilváni",
    "riesling-weiss": "Rajnai rizling",
-   "pinot-noir": "Pinot noir"
+   "pinot-noir": "Pinot noir",
+   "cabernet-sauvignon": "Cabernet Sauvignon",
+   "cserszegi-fueszeres": "Cserszegi fűszeres"
   }
  },
  "styles": {
@@ -231,14 +231,6 @@
  },
  "gaps": {
   "items": [
-   {
-    "what": "Grape names not linked to a variety",
-    "names": [
-     "Cabernet sauv.",
-     "Cserszegi fűszeres"
-    ],
-    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
-   },
    {
     "what": "Year the name was first recognised",
     "why": "Not in the sources loaded so far. The EU register dates its protection from 2006-02-17; that is the register's date, often later than the name's own history."

@@ -132,7 +132,7 @@
     "why": "fits more than one variety in VIVC"
    }
   ],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 7 names in that list could not be matched to a variety in the atlas: Vernaccia di S Gimignano, CALABRESE O NERO D'AVOLA, Bovale Grande, ANSONICA O INZOLIA, Greco Bianco, Caricagiola and others.",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 4 names in that list could not be matched to a variety in the atlas: Vernaccia di S Gimignano b., Bovale Grande N, Greco Bianco, Caricagiola N.",
   "sources": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -224,7 +224,10 @@
    "primitivo",
    "pinot-noir",
    "pinot-gris",
-   "pinot-blanc"
+   "pinot-blanc",
+   "calabrese",
+   "ansonica",
+   "welschriesling"
   ],
   "principal_source": {
    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -236,12 +239,9 @@
   },
   "principal_unresolved": [
    "Vernaccia di S Gimignano b.",
-   "CALABRESE O NERO D'AVOLA",
    "Bovale Grande N",
-   "ANSONICA O INZOLIA",
    "Greco Bianco",
-   "Caricagiola N",
-   "RIESLING ITALICO B."
+   "Caricagiola N"
   ],
   "spec_names": {
    "vernaccia-di-oristano": "Vernaccia di Oristano B.",
@@ -319,7 +319,8 @@
    "pinot-blanc": "PINOT BIANCO B.",
    "calabrese": "CALABRESE O NERO D'AVOLA",
    "ansonica": "ANSONICA O INZOLIA",
-   "vernaccia-di-san-gimignano": "Vernaccia di S Gimignano"
+   "vernaccia-di-san-gimignano": "Vernaccia di S Gimignano",
+   "welschriesling": "Riesling Italico"
   }
  },
  "location": {
@@ -410,12 +411,9 @@
     "what": "Grape names not linked to a variety",
     "names": [
      "Vernaccia di S Gimignano b.",
-     "CALABRESE O NERO D'AVOLA",
      "Bovale Grande",
-     "ANSONICA O INZOLIA",
      "Greco Bianco",
-     "Caricagiola",
-     "RIESLING ITALICO"
+     "Caricagiola"
     ],
     "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
    },

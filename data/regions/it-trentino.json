@@ -182,7 +182,8 @@
   "principal": [
    "pinot-gris",
    "chardonnay-blanc",
-   "marzemino"
+   "marzemino",
+   "welschriesling"
   ],
   "principal_source": {
    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/22715",
@@ -191,9 +192,6 @@
    "accessed": "2026-12-22",
    "tier": "official"
   },
-  "principal_unresolved": [
-   "RIESLING ITALICO B."
-  ],
   "proportion_rules": {
    "text": "Articolo 2 Base ampelografica La denominazione di origine controllata “Trentino” nelle tipologie bianco, rosso e kretzer, o rosato è riservata ai vini ottenuti dai seguenti vitigni: Trentino bianco: Chardonnay e/o Pinot bianco minimo 80%; Sauvignon, Müller Thurgau, Manzoni bianco, da soli o congiuntamente, in percentuale non superiore al 20%; Trentino rosso: Cabernet franc e/o Cabernet Sauvignon e/o Carmenère da soli o congiuntamente e Merlot; Trentino kretzer o rosato: Enantio e/o Schiava e/o Teroldego e/o Lagrein, almeno in coppia, presenti ciascuno in misura non superiore al 70%. La denominazione di origine controllata “Trentino” con la specificazione di uno dei seguenti vitigni: a frutto bianco: Chardonnay; Kerner; Manzoni bianco; Moscato giallo; Müller Thurgau; Nosiola; Pinot bianco; Pinot grigio; Riesling italico; Riesling renano; Sauvignon; Traminer aromatico; a frutto rosso: Moscato rosa (localmente detto delle rose); Cabernet; Cabernet franc; Cabernet Sauvignon; Lagrein (rubino o rosato); 3 Marzemino; Merlot; Pinot nero; Rebo; Schiava gentile; Schiava è riservata ai vini ottenuti per almeno l’85% dal corrispondente vitigno; possono concorrere per il restante 15% uve di colore analogo, idonee alla coltivazione nella provincia di Trento con esclusione delle varietà Moscato giallo, Moscato rosa e Traminer aromatico. La denominazione di origine controllata “Trentino” Vino Santo è riservata al vino ottenuto da uve della varietà di vite Nosiola per almeno l’85%; possono concorrere per il restante 15% uve di colore analogo, idonee alla coltivazione nella provincia di Trento ad eccezione del Traminer aromatico e del Moscato giallo. La denominazione di origine controllata “Trentino” con la specificazione di due vitigni, è riservata al vino ottenuto dal taglio di mosti o vini, di colore analogo, delle varietà di vite di seguito elencate: a frutto bianco: Chardonnay; Pinot bianco; Pinot grigio; Sauvignon; a frutto rosso: Cabernet; Cabernet franc; Cabernet Sauvignon; Merlot; Lagrein. Il vino così ottenuto deve derivare integralmente dai due vitigni indicati. La varietà che concorre in misura minore deve rappresentare almeno il 25% del totale e nella designazione e presentazione del prodotto la sua indicazione deve seguire il nome della varietà prevalente. La specificazione “Cabernet” è riservata ai vini ottenuti da uve provenienti dai vitigni Cabernet franc e/o Cabernet Sauvignon e/o Carmenère. La specificazione “Schiava” è riservata ai vini ottenuti da uve provenienti dai vitigni Schiava gentile e/o Schiava grigia e/o Schiava grossa.",
    "lang": "it"
@@ -291,13 +289,6 @@
      "Schiava"
     ],
     "why": "VIVC, the international variety catalogue, uses the name for more than one variety, and the rules don't say which."
-   },
-   {
-    "what": "Grape names not linked to a variety",
-    "names": [
-     "RIESLING ITALICO"
-    ],
-    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
    }
   ],
   "checks": [],

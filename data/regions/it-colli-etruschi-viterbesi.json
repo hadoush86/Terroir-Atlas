@@ -143,7 +143,8 @@
    "malvasia-bianca-lunga",
    "sangiovese",
    "trebbiano-toscano",
-   "trebbiano-giallo"
+   "trebbiano-giallo",
+   "muscat-a-petits-grains-blancs"
   ],
   "principal_source": {
    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -153,9 +154,6 @@
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0703_sd0.txt."
   },
-  "principal_unresolved": [
-   "MOSCATO BIANCO B."
-  ],
   "named_as": {
    "grechetto-bianco": "Grechetto",
    "grechetto-rosso": "Grechetto"
@@ -228,13 +226,6 @@
  },
  "gaps": {
   "items": [
-   {
-    "what": "Grape names not linked to a variety",
-    "names": [
-     "MOSCATO BIANCO"
-    ],
-    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
-   },
    {
     "what": "Grapes named for a wine but not linked",
     "names": [
