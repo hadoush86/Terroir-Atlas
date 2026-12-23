@@ -340,7 +340,7 @@ function glanceRows(r, c, gn, t, cu, sd) {
   if (g?.lead?.length && !cu?.grape) rows.push(`<dt>Main grapes</dt><dd>${g.lead.map(esc).join(', ')}&nbsp;<wbr><span class="src">(set by the wine rules; more under Expert)</span></dd>`);
   // no_lead: the official rules were read and give no share to any one grape, so three names off a long list would mislead
   else if (g?.no_lead && main && !cu?.grape) rows.push(`<dt>Main grapes</dt><dd>No single lead grape in the wine rules&nbsp;<wbr><span class="src">(the full list is under Expert)</span></dd>`);
-  else if (main && !cu?.grape) rows.push(`<dt>Main grapes</dt><dd>${main.slice(0, 3).map(x => esc(g.spec_names?.[x] || gn[x]?.[0] || x.replace(/-/g, ' '))).join(', ')}${main.length > 3 ? `&nbsp;<wbr><span class="src">(top 3; all ${main.length} under Expert)</span>` : ''}</dd>`);
+  else if (main && !cu?.grape) rows.push(`<dt>Main grapes</dt><dd>${main.slice(0, 3).map(x => esc(g.spec_names?.[x] || gn[x]?.[0] || x.replace(/-/g, ' '))).join(', ')}${main.length > 3 ? `&nbsp;<wbr><span class="src">(top 3; ${twoLists(g) ? `${main.length} main grapes` : `all ${main.length}`} under Expert)</span>` : ''}</dd>`);
   else if (g?.permitted?.length && g.permitted.length <= 3 && !cu?.grape) rows.push(`<dt>Grapes allowed</dt><dd>${g.permitted.slice(0, 3).map(x => esc(g.spec_names?.[x] || gn[x]?.[0] || x.replace(/-/g, ' '))).join(', ')}</dd>`);
   const sdCol = ['red', 'white', 'rose', 'orange'].filter(k => sd?.colours ? sd.colours.includes(k) : (sd?.wines || []).some(w => colsOf(w).includes(k)));
   if (!cu?.colour && !st?.colours?.length && sdCol.length) rows.push(`<dt>Colour&nbsp;<wbr><span class="typ">official</span></dt><dd>${sdCol.map(x => esc(COLOUR_WORD[x] || x)).join(', ')}&nbsp;<wbr><span class="src">(the wines the official rule book describes)</span></dd>`);
@@ -410,22 +410,33 @@ function kidsNote(kids, r) {
   return m && +m[1] > kids.length ? `<p class="note">The rules name ${m[1]} premier cru climats; ${kids.filter(k => !/premier-cru$/.test(k.id)).length} of them have their own boundary in the atlas.</p>` : '';
 }
 
+/** Pages with two official lists that differ: the main grapes (EU single document) and the grapes the national rules name. */
+const twoLists = g => g?.principal?.length > 3 && g.permitted?.length > 0 && (g.principal.length !== g.permitted.length || g.principal.some(x => !g.permitted.includes(x)));
+
 function grapeBlock(r, gn = {}, heading = 'h3') {
   const g = r.grapes, st = r.styles;
   const Hsub = heading === 'h3' ? 'h4' : 'h3';
   const why = r.gaps?.items?.find(x => x.what === 'Grape varieties')?.why;
   if (!g) return why ? `<p class="note">${esc(why)}</p>` : '';
   const gname = x => g.spec_names?.[x] || gn[x]?.[0] || x.replace(/-\d+$/, '').replace(/-/g, ' ');
-  return `<${heading}>${g.permitted?.length ? `Permitted grapes (${g.permitted.length})` : g.principal?.length ? 'Main grapes' : 'Grapes'}</${heading}>
+  // both lists, each with its own count, so the number in the summary is always the number shown here
+  const two = twoLists(g), wider = two && g.principal.some(x => !g.permitted.includes(x));
+  const mainList = two ? `<details class="fold"><summary>Main grapes on the official list (${g.principal.length})</summary><p>${g.principal.map(x => [x, gname(x)]).sort((a, b) => a[1].localeCompare(b[1]))
+    .map(([x, n]) => `<a class="link" href="#/g/${esc(x)}">${esc(n)}</a>`).join(', ')}</p></details>` : '';
+  const note = !wider ? g.note : (g.note || '')
+    .replace(/the full list is every variety the product specification permits\./, 'the production rules, as read here, name a different set, so both lists are shown.')
+    .replace(/^Permitted grapes are the varieties article 2 of the disciplinare names\./, 'The first list holds the varieties article 2 of the disciplinare names.');
+  return `<${heading}>${g.permitted?.length ? `${wider ? 'Grapes named in the production rules' : 'Permitted grapes'} (${g.permitted.length})` : g.principal?.length ? 'Main grapes' : 'Grapes'}</${heading}>
     ${!g?.permitted?.length && g?.principal?.length ? `<p>${g.principal.map(x => `<a class="link" href="#/g/${esc(x)}">${esc(gname(x))}</a>`).join(', ')}</p>` : ''}
     ${g?.permitted?.length ? `<p>${g.permitted.map(x => [x, g.spec_names?.[x] || gn[x]?.[0] || x.replace(/-\d+$/, '').replace(/-/g, ' '), gn[x]?.[0]])
       .sort((a, b) => a[1].localeCompare(b[1]))
       .map(([x, n, intl]) => `<a class="link" href="#/g/${esc(x)}">${esc(n)}</a>${intl && !sameName(intl, n) ? `&nbsp;<wbr><span class="src">(${esc(intl)})</span>` : ''}${g.named_as?.[x] && !sameName(g.named_as[x], n) ? `&nbsp;<wbr><span class="src">(named in the rules as ${esc(g.named_as[x])})</span>` : ''}`).join(', ')}</p>
       ${g.spec_names ? '<p class="note">Names from the product specification; the international variety name follows in brackets where it differs.</p>' : ''}` : ''}
+    ${mainList}
     ${grapeRoles(g, Hsub)}
     ${g?.proportion_rules?.lang === 'it' ? `<details class="fold"><summary>Grape rules, in the disciplinare's Italian (article 2)</summary><p class="note">${esc(g.proportion_rules.text)}</p></details>` : ''}
-    ${g?.note && !g?.roles ? `<p class="note">${g.permitted?.length === 1 && /leaves its list of main grapes empty/.test(g.note)
-      ? 'The only variety the product specification permits.' : escN(g.note)}</p>` : ''}
+    ${note && !g?.roles ? `<p class="note">${g.permitted?.length === 1 && /leaves its list of main grapes empty/.test(g.note)
+      ? 'The only variety the product specification permits.' : escN(note)}</p>` : ''}
     ${srcList((g?.sources || []).concat(st?.sources || [], g?.roles_source ? [g.roles_source] : []))}`;
 }
 const wineLabel = (en, fr) => en ? en.charAt(0).toUpperCase() + en.slice(1) : `“${fr}” (as written in the cahier)`;

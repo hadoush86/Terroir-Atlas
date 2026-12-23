@@ -238,7 +238,7 @@ function checkRendered(label, html, expectedKind) {
     if (mode === 'beginner') {
       if (/Not available:|class="[^"]*\bna\b/i.test(view)) hits.push(`${label} (beginner): "Not available" shown in Beginner`);
       if (expectedKind === 'region' || expectedKind === 'subregion') {
-        if (/<h[23]\b[^>]*>(?:Permitted grapes|Where the rules allow it)/i.test(view)) hits.push(`${label} (beginner): legal grape list leaked into Beginner`);
+        if (/<h[23]\b[^>]*>(?:Permitted grapes|Grapes named in the production rules|Where the rules allow it)/i.test(view)) hits.push(`${label} (beginner): legal grape list leaked into Beginner`);
         const gRow = view.match(/<dt>(?:Main grapes?|Most planted|Grapes allowed)[\s\S]*?<\/dt><dd>([\s\S]*?)<\/dd>/i);
         if (gRow) {
           const clean = gRow[1].replace(/<span\b[^>]*class="src"[^>]*>[\s\S]*?<\/span>/gi, '');

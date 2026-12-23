@@ -55,24 +55,31 @@
   "approx": true,
   "resolution": "approx",
   "centroid": [
-   22.25,
-   44.36667
+   22.09591,
+   44.07488
   ],
   "bbox": [
-   22.13,
-   44.24667,
-   22.37,
-   44.48667
+   21.99591,
+   43.97488,
+   22.19591,
+   44.17488
   ],
   "sources": [
    {
-    "url": "https://www.geonames.org/7581582",
-    "title": "Bor (ADM2)",
+    "url": "https://www.geonames.org/792456/bor.html",
+    "title": "Bor (town)",
     "publisher": "GeoNames (CC BY 4.0)",
-    "accessed": "2026-12-16",
+    "accessed": "2026-12-23",
     "tier": "secondary"
+   },
+   {
+    "url": "https://faolex.fao.org/docs/pdf/srb154548.pdf",
+    "title": "Serbian regulation on the zoning of vineyard areas: names the vineyard area",
+    "publisher": "Government of Serbia, copy at FAOLEX",
+    "accessed": "2026-12-23",
+    "tier": "official"
    }
   ],
-  "boundary_note": "Point at the GeoNames feature the area is named after (Bor, ADM2); position approximate, no defined boundary in the data."
+  "boundary_note": "Point at Bor, the town this vineyard area is named after. Position approximate, no defined boundary in the data."
  }
 }

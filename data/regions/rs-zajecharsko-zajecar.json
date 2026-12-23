@@ -55,24 +55,31 @@
   "approx": true,
   "resolution": "approx",
   "centroid": [
-   21.98778,
-   43.69917
+   22.26405,
+   43.90358
   ],
   "bbox": [
-   21.86778,
-   43.57917,
-   22.10778,
-   43.81917
+   22.16405,
+   43.80358,
+   22.36405,
+   44.00358
   ],
   "sources": [
    {
-    "url": "https://www.geonames.org/7581910",
-    "title": "Zaječar (ADM2)",
-    "publisher": "GeoNames (CC BY 4.0)",
-    "accessed": "2026-12-16",
+    "url": "https://www.geodatos.net/en/coordinates/serbia/zajecar",
+    "title": "Zaječar (town)",
+    "publisher": "Geodatos",
+    "accessed": "2026-12-23",
     "tier": "secondary"
+   },
+   {
+    "url": "https://faolex.fao.org/docs/pdf/srb154548.pdf",
+    "title": "Serbian regulation on the zoning of vineyard areas: names the vineyard area",
+    "publisher": "Government of Serbia, copy at FAOLEX",
+    "accessed": "2026-12-23",
+    "tier": "official"
    }
   ],
-  "boundary_note": "Point at the GeoNames feature the area is named after (Zaječar, ADM2); position approximate, no defined boundary in the data."
+  "boundary_note": "Point at Zaječar, the town this vineyard area is named after. Position approximate, no defined boundary in the data."
  }
 }
