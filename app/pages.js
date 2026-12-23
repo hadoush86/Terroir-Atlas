@@ -103,6 +103,7 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['23 December 2026', '10.127', ['The last 17 Spanish pages now have clear English in Expert. Znojmo, Piccadilly Valley and La Livinière now list their own page first in the search.']],
   ['23 December 2026', '10.126', ['Ninety Spanish pages now read in clear English, with the official original kept under each text. Colour and serving lines were added where the rule book gives the colours.']],
   ['23 December 2026', '10.125', ['Nine new Italian guides: Dogliani, Ghemme, Gattinara, Oltrepò Pavese, Collio, Alto Adige, Trentino, Bardolino and Custoza.', 'Search: the list for a full name such as Dolcetto d’Asti now appears at once, with that area first.']],
   ['23 December 2026', '10.124', ['Clean English for the last 42 Italian areas, among them Atina, Grance Senesi, Costa Viola, Frusinate, Valcamonica and Val di Magra: the official wine and place texts are rewritten in plain words, with the original one tap below. Italy is now finished.']],
