@@ -124,8 +124,8 @@ function bankBlock(id, bk, rs, heading = 'h2') {
 
 function regionButton(r, cname) {
   const n = rname(r);
-  return `<button class="rowbtn" data-go="#/r/${esc(r.id)}">${esc(n)}${r.tr && localAlt(r.local, r.c) ? ` <span class="src">${esc(r.local)}</span>` : r.en && !sameName(r.en, n) ? ` <span class="src">${esc(r.en)}</span>` : ''}
-    <span class="src"> · ${esc(lvlName(r.lvl, r.c))}${r.st !== 'registered' && r.st !== 'national_only' ? ' (' + esc(statusLabel(r.st).toLowerCase()) + ')' : ''}${cname ? ' · ' + esc(cname) : ''}${r.tile ? '<span class="beginner-only"> · terrain data</span><span class="expert-only"> · 3D terrain</span>' : r.sat ? ' · satellite view' : ''}</span></button>`;
+  return `<button class="rowbtn" data-go="#/r/${esc(r.id)}">${esc(n)}${r.tr && localAlt(r.local, r.c) ? `&nbsp;<wbr><span class="src">${esc(r.local)}</span>` : r.en && !sameName(r.en, n) ? `&nbsp;<wbr><span class="src">${esc(r.en)}</span>` : ''}
+   &nbsp;<wbr><span class="src"> · ${esc(lvlName(r.lvl, r.c))}${r.st !== 'registered' && r.st !== 'national_only' ? ' (' + esc(statusLabel(r.st).toLowerCase()) + ')' : ''}${cname ? ' · ' + esc(cname) : ''}${r.tile ? '<span class="beginner-only"> · terrain data</span><span class="expert-only"> · 3D terrain</span>' : r.sat ? ' · satellite view' : ''}</span></button>`;
 }
 
 // Phase 4 (17 Dec 2026): depth and limits, stated on the page for countries with thin official sources.
@@ -250,7 +250,7 @@ function groupedList(list, iso) {
   return `<p class="note">${fmt(top.length)} appellations and IGP names, grouped by France’s official wine basins. The ${fmt(list.length - top.length)} premier cru climats and other named sites (dénominations géographiques complémentaires) are listed on the page of the appellation they belong to.</p>
     <div id="c-list">${order.map(k => {
       const g = groups.get(k).sort(byName), inner = g.reduce((n, r) => n + (kids.get(r.id) || 0), 0);
-      return `<details class="fold"><summary>${esc(label(k))} · ${fmt(g.length)}${inner ? ` <span class="src">+ ${fmt(inner)} named sites</span>` : ''}</summary>${g.map(btn).join('')}</details>`;
+      return `<details class="fold"><summary>${esc(label(k))} · ${fmt(g.length)}${inner ? `&nbsp;<wbr><span class="src">+ ${fmt(inner)} named sites</span>` : ''}</summary>${g.map(btn).join('')}</details>`;
     }).join('')}</div>${flat}`;
 }
 
@@ -331,19 +331,19 @@ function glanceRows(r, c, gn, t, cu, sd) {
   const cl = r.classification, st = r.styles, g = r.grapes;
   const rows = [];
   rows.push(`<dt>What it is</dt><dd>${esc(tierLabel(cl, r.country))}${c ? ' in ' + (/^United /.test(c.name) ? 'the ' : '') + esc(c.name) : ''}</dd>`);
-  if (cu?.colour) rows.push(`<dt>Colour <span class="typ">typical</span></dt><dd>${esc(CU_COLOUR[cu.colour] || cu.colour)}</dd>`);
+  if (cu?.colour) rows.push(`<dt>Colour&nbsp;<wbr><span class="typ">typical</span></dt><dd>${esc(CU_COLOUR[cu.colour] || cu.colour)}</dd>`);
   else if (st?.colours?.length) rows.push(`<dt>Colour</dt><dd>${st.colours.map(x => esc(COLOUR_WORD[x] || x)).join(', ')}</dd>`);
   if (st?.types?.length) rows.push(`<dt>Wine types</dt><dd>${st.types.map(typeLabel).map(esc).join('; ')}</dd>`);
   if (st?.eu_categories?.length && !cu) rows.push(`<dt>Style</dt><dd>${st.eu_categories.map(x => esc(STYLE_WORD[x] || x)).join(', ')}</dd>`);
   const main = g?.principal?.length ? g.principal : null;
-  if (main && !cu?.grape) rows.push(`<dt>Main grapes</dt><dd>${main.slice(0, 3).map(x => esc(g.spec_names?.[x] || gn[x]?.[0] || x.replace(/-/g, ' '))).join(', ')}${main.length > 3 ? ` <span class="src">(top 3; all ${main.length} under Expert)</span>` : ''}</dd>`);
+  if (main && !cu?.grape) rows.push(`<dt>Main grapes</dt><dd>${main.slice(0, 3).map(x => esc(g.spec_names?.[x] || gn[x]?.[0] || x.replace(/-/g, ' '))).join(', ')}${main.length > 3 ? `&nbsp;<wbr><span class="src">(top 3; all ${main.length} under Expert)</span>` : ''}</dd>`);
   else if (g?.permitted?.length && g.permitted.length <= 3 && !cu?.grape) rows.push(`<dt>Grapes allowed</dt><dd>${g.permitted.slice(0, 3).map(x => esc(g.spec_names?.[x] || gn[x]?.[0] || x.replace(/-/g, ' '))).join(', ')}</dd>`);
   const sdCol = ['red', 'white', 'rose', 'orange'].filter(k => sd?.colours ? sd.colours.includes(k) : (sd?.wines || []).some(w => colsOf(w).includes(k)));
-  if (!cu?.colour && !st?.colours?.length && sdCol.length) rows.push(`<dt>Colour <span class="typ">official</span></dt><dd>${sdCol.map(x => esc(COLOUR_WORD[x] || x)).join(', ')} <span class="src">(the wines the official rule book describes)</span></dd>`);
-  else if (t && !cu?.colour && !st?.colours?.length) rows.push(`<dt>Colour <span class="typ">typical</span></dt><dd>${colourWords(t.colours)}</dd>`);
-  if (t && !main && !g?.permitted?.length) rows.push(`<dt>Most planted <span class="typ">typical</span></dt><dd>${t.grapes.slice(0, 3).map(x => esc(x.name)).join(', ')}${t.area?.label ? ` <span class="src">(${esc(t.area.label)} figure)</span>` : ''}</dd>`);
+  if (!cu?.colour && !st?.colours?.length && sdCol.length) rows.push(`<dt>Colour&nbsp;<wbr><span class="typ">official</span></dt><dd>${sdCol.map(x => esc(COLOUR_WORD[x] || x)).join(', ')}&nbsp;<wbr><span class="src">(the wines the official rule book describes)</span></dd>`);
+  else if (t && !cu?.colour && !st?.colours?.length) rows.push(`<dt>Colour&nbsp;<wbr><span class="typ">typical</span></dt><dd>${colourWords(t.colours)}</dd>`);
+  if (t && !main && !g?.permitted?.length) rows.push(`<dt>Most planted&nbsp;<wbr><span class="typ">typical</span></dt><dd>${t.grapes.slice(0, 3).map(x => esc(x.name)).join(', ')}${t.area?.label ? `&nbsp;<wbr><span class="src">(${esc(t.area.label)} figure)</span>` : ''}</dd>`);
   const said = rows.join('');
-  if (cu?.grape && !/<dt>(Main grapes|Most planted)/.test(said)) rows.push(`<dt>Main grape${/[,;]| and /.test(cu.grape) ? 's' : ''} <span class="typ">${cu.kind === 'legal' ? 'official' : 'typical'}</span></dt><dd>${esc(cu.grape)}</dd>`);
+  if (cu?.grape && !/<dt>(Main grapes|Most planted)/.test(said)) rows.push(`<dt>Main grape${/[,;]| and /.test(cu.grape) ? 's' : ''}&nbsp;<wbr><span class="typ">${cu.kind === 'legal' ? 'official' : 'typical'}</span></dt><dd>${esc(cu.grape)}</dd>`);
   return `<dl>${rows.join('')}</dl>`;
 }
 const BIVB_TEMP = { url: 'https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-temperature/serving-temperature-revealing-aromas,3465,17603.html', title: 'Serving temperature, revealing aromas (general guide by wine type)', publisher: 'BIVB (Burgundy wine board), bourgogne-wines.com', accessed: '2026-12-17', tier: 'reliable' };
@@ -416,7 +416,7 @@ function grapeBlock(r, gn = {}, heading = 'h3') {
     ${!g?.permitted?.length && g?.principal?.length ? `<p>${g.principal.map(x => `<a class="link" href="#/g/${esc(x)}">${esc(gname(x))}</a>`).join(', ')}</p>` : ''}
     ${g?.permitted?.length ? `<p>${g.permitted.map(x => [x, g.spec_names?.[x] || gn[x]?.[0] || x.replace(/-\d+$/, '').replace(/-/g, ' '), gn[x]?.[0]])
       .sort((a, b) => a[1].localeCompare(b[1]))
-      .map(([x, n, intl]) => `<a class="link" href="#/g/${esc(x)}">${esc(n)}</a>${intl && !sameName(intl, n) ? ` <span class="src">(${esc(intl)})</span>` : ''}${g.named_as?.[x] && !sameName(g.named_as[x], n) ? ` <span class="src">(named in the rules as ${esc(g.named_as[x])})</span>` : ''}`).join(', ')}</p>
+      .map(([x, n, intl]) => `<a class="link" href="#/g/${esc(x)}">${esc(n)}</a>${intl && !sameName(intl, n) ? `&nbsp;<wbr><span class="src">(${esc(intl)})</span>` : ''}${g.named_as?.[x] && !sameName(g.named_as[x], n) ? `&nbsp;<wbr><span class="src">(named in the rules as ${esc(g.named_as[x])})</span>` : ''}`).join(', ')}</p>
       ${g.spec_names ? '<p class="note">Names as written in the product specification; the international variety name follows in brackets where it differs.</p>' : ''}` : ''}
     ${grapeRoles(g, Hsub)}
     ${g?.proportion_rules?.lang === 'it' ? `<details class="fold"><summary>Grape rules, in the disciplinare's Italian (article 2)</summary><p class="note">${esc(g.proportion_rules.text)}</p></details>` : ''}
@@ -440,13 +440,13 @@ function grapeRoles(g, H = 'h3') {
 }
 function yieldRows(ru) {
   return `<dt>Yield</dt><dd>${ru.yields.map(y => `${esc(wineLabel(y.wine_en, y.wine))}: ${y.base_hl_ha} hl/ha${y.ceiling_hl_ha !== y.base_hl_ha ? `, ceiling ${y.ceiling_hl_ha}` : ' (no higher ceiling)'}`).join('; ')}
-    <span class="src">Base yield (rendement) and ceiling (rendement butoir) from the cahier des charges${ru.yields_source?.note ? '. ' + escN(ru.yields_source.note) : ''}</span></dd>`;
+   &nbsp;<wbr><span class="src">Base yield (rendement) and ceiling (rendement butoir) from the cahier des charges${ru.yields_source?.note ? '. ' + escN(ru.yields_source.note) : ''}</span></dd>`;
 }
 
 function keyRules(r, heading = 'h3') {
   const st = r.styles, ru = st?.rules || {};
   const rows = `${st?.eu_categories?.length ? `<dt>EU categories</dt><dd>${st.eu_categories.map(esc).join(', ')}</dd>` : ''}
-      ${ru.yields?.length ? yieldRows(ru) : ru.max_yield_hl_ha != null ? `<dt>Maximum yield</dt><dd>${ru.max_yield_hl_ha} hl/ha${ru.max_yield_kg_ha ? ` (${ru.max_yield_kg_ha} kg/ha)` : ''}${ru.note ? '' : ' <span class="src">highest limit in the specification; a colour or wine type may have a lower one</span>'}</dd>`
+      ${ru.yields?.length ? yieldRows(ru) : ru.max_yield_hl_ha != null ? `<dt>Maximum yield</dt><dd>${ru.max_yield_hl_ha} hl/ha${ru.max_yield_kg_ha ? ` (${ru.max_yield_kg_ha} kg/ha)` : ''}${ru.note ? '' : '&nbsp;<wbr><span class="src">highest limit in the specification; a colour or wine type may have a lower one</span>'}</dd>`
         : ru.max_yield_kg_ha != null ? `<dt>Maximum yield</dt><dd>${ru.max_yield_kg_ha.toLocaleString('en')} kg of grapes/ha</dd>` : ''}
       ${ru.min_planting_density_vines_ha != null ? `<dt>Minimum density</dt><dd>${ru.min_planting_density_vines_ha} vines/ha</dd>` : ''}
       ${ru.max_yield_by_variety?.length ? `<dt>Maximum yield</dt><dd>${ru.max_yield_by_variety.map(v => `${esc(v.variety)} ${v.kg_ha.toLocaleString('en')} kg/ha`).join('; ')}</dd>` : ''}
@@ -464,7 +464,7 @@ function keyRules(r, heading = 'h3') {
 function geoSoilClimateBlocks(r) {
   const out = [], so = r.soil, cl = r.climate, tp = r.topography;
   if (so?.main) out.push(`<h3>Soils and geology</h3><ul class="list">${[...so.main, ...(so.secondary || [])].map(u =>
-      `<li><b>${esc(u.plain)}</b>${u.geological_age ? ` · ${esc(u.geological_age)}` : ''}${u.origin ? ` <span class="src">${esc(u.origin)}</span>` : ''}</li>`).join('')}</ul>
+      `<li><b>${esc(u.plain)}</b>${u.geological_age ? ` · ${esc(u.geological_age)}` : ''}${u.origin ? `&nbsp;<wbr><span class="src">${esc(u.origin)}</span>` : ''}</li>`).join('')}</ul>
       ${so.drainage_note ? `<p class="note">${escN(so.drainage_note)}</p>` : ''}${srcList(so.sources)}`);
   if (cl?.official_reference) {
     const o = cl.official_reference;
@@ -566,7 +566,7 @@ const srcMini = src => {
 function cuRow(label, v, extraSrc) {
   if (!v) return '';
   if (v.na) return `<dt>${label}</dt><dd class="na">${esc(v.na)}${extraSrc ? `<span class="cu-src">Source: ${srcMini(extraSrc)}</span>` : ''}</dd>`;
-  return `<dt>${label}</dt><dd>${esc(v.text)}${v.general ? ' <span class="typ">general guide</span>' : ''}<span class="cu-src">Source: ${srcMini(v.src)}</span></dd>`;
+  return `<dt>${label}</dt><dd>${esc(v.text)}${v.general ? '&nbsp;<wbr><span class="typ">general guide</span>' : ''}<span class="cu-src">Source: ${srcMini(v.src)}</span></dd>`;
 }
 const cuGrapeIds = (cu, gn = {}) => (cu?.grape || '').split(/[,;()]| and /).map(x => x.trim().toLowerCase()).filter(Boolean)
   .map(n => n === 'meunier' ? 'pinot-meunier' : Object.keys(gn).find(id => (gn[id]?.[0] || '').toLowerCase() === n)).filter(Boolean);
@@ -585,7 +585,7 @@ const KIND_WORD = { still: 'Still', sparkling: 'Sparkling', 'semi-sparkling': 'S
 function styleLine(x, gn) {
   const tags = [x.colour && (COLOUR_WORD[x.colour] || x.colour) + (x.colour_basis === 'grapes' ? ' (the rules name only white grapes)' : ''), ...(x.kinds || []).map(k => KIND_WORD[k] || k)].filter(Boolean);
   const grapes = x.grapes?.length ? x.grapes.map(gr => gr.id ? `<a class="link" href="#/g/${esc(gr.id)}">${esc(gr.name)}</a>` : esc(gr.name)).join(', ') : '';
-  return `<li><b>${esc(x.name)}</b>${x.name_en ? ` <span class="src">(${esc(x.name_en)})</span>` : ''}${tags.length ? ` · ${tags.map(esc).join(', ')}` : ''}
+  return `<li><b>${esc(x.name)}</b>${x.name_en ? `&nbsp;<wbr><span class="src">(${esc(x.name_en)})</span>` : ''}${tags.length ? ` · ${tags.map(esc).join(', ')}` : ''}
     ${x.grapes_rule ? `<br><span class="wine-grapes">${esc(x.grapes_rule)}</span>` : grapes ? `<br><span class="wine-grapes">${grapes}</span>` : ''}
     ${plainNote(x.note) ? `<br><span class="src">${escN(x.note)}</span>` : ''}</li>`;
 }
@@ -1137,7 +1137,7 @@ function legendBase(layers, meta, id) {
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v10-131';
+export const APP_VERSION = 'ta-v10-132';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]

@@ -121,7 +121,7 @@
    "savagnin-rose"
   ],
   "unresolved": [],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 4 names in that list could not be matched to a variety in the atlas: 14 Gutedel, 08 Weißer Burgunder, 06 Ruländer, 03 Blauer Spätburgunder.",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
   "sources": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -141,14 +141,18 @@
    }
   ],
   "principal": [
-   "regent",
-   "blaufraenkisch",
-   "pinot-meunier",
-   "kerner",
-   "portugieser-blau",
-   "dornfelder",
+   "riesling-weiss",
    "mueller-thurgau-weiss",
-   "riesling-weiss"
+   "pinot-noir",
+   "dornfelder",
+   "pinot-gris",
+   "portugieser-blau",
+   "pinot-blanc",
+   "kerner",
+   "pinot-meunier",
+   "blaufraenkisch",
+   "regent",
+   "chasselas-blanc"
   ],
   "principal_source": {
    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -158,24 +162,21 @@
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-DE-A1283_sd0.txt."
   },
-  "principal_unresolved": [
-   "14 Gutedel",
-   "08 Weißer Burgunder",
-   "06 Ruländer",
-   "03 Blauer Spätburgunder"
-  ],
   "spec_names": {
-   "regent": "13 Regent",
-   "blaufraenkisch": "12 Blauer Limberger",
-   "pinot-meunier": "11 Schwarzriesling",
-   "kerner": "09 Kerner",
-   "portugieser-blau": "07 Blauer Portugieser",
-   "dornfelder": "04 Dornfelder",
-   "mueller-thurgau-weiss": "02 Müller Thurgau",
-   "riesling-weiss": "01 Weißer Riesling",
+   "regent": "Regent",
+   "blaufraenkisch": "Blauer Limberger",
+   "pinot-meunier": "Schwarzriesling",
+   "kerner": "Kerner",
+   "portugieser-blau": "Blauer Portugieser",
+   "dornfelder": "Dornfelder",
+   "mueller-thurgau-weiss": "Müller Thurgau",
+   "riesling-weiss": "Weißer Riesling",
    "chasselas-blanc": "Gutedel",
    "muscat-a-petits-grains-rouges": "Roter Muskateller",
-   "savagnin-rose": "Roter Traminer"
+   "savagnin-rose": "Roter Traminer",
+   "pinot-blanc": "Weißer Burgunder",
+   "pinot-gris": "Ruländer",
+   "pinot-noir": "Blauer Spätburgunder"
   }
  },
  "location": {
@@ -254,16 +255,6 @@
  },
  "gaps": {
   "items": [
-   {
-    "what": "Grape names not linked to a variety",
-    "names": [
-     "14 Gutedel",
-     "08 Weißer Burgunder",
-     "06 Ruländer",
-     "03 Blauer Spätburgunder"
-    ],
-    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
-   },
    {
     "what": "Year the name was first recognised",
     "why": "Not in the sources loaded so far. The EU register dates its protection from 1983-12-09; that is the register's date, often later than the name's own history."

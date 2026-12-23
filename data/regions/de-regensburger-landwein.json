@@ -144,7 +144,7 @@
    "veltliner-fruehrot"
   ],
   "unresolved": [],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 4 names in that list could not be matched to a variety in the atlas: 08 Weißer Burgunder, 06 Ruländer, 05 Grüner Silvaner, 03 Blauer Spätburgunder.",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
   "sources": [
    {
     "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -164,16 +164,20 @@
    }
   ],
   "principal": [
-   "chasselas-blanc",
-   "regent",
-   "blaufraenkisch",
-   "pinot-meunier",
-   "schiava-grossa",
-   "kerner",
-   "portugieser-blau",
-   "dornfelder",
+   "riesling-weiss",
    "mueller-thurgau-weiss",
-   "riesling-weiss"
+   "pinot-noir",
+   "dornfelder",
+   "silvaner-gruen",
+   "pinot-gris",
+   "portugieser-blau",
+   "pinot-blanc",
+   "kerner",
+   "schiava-grossa",
+   "pinot-meunier",
+   "blaufraenkisch",
+   "regent",
+   "chasselas-blanc"
   ],
   "principal_source": {
    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -183,27 +187,25 @@
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-DE-A1296_sd0.txt."
   },
-  "principal_unresolved": [
-   "08 Weißer Burgunder",
-   "06 Ruländer",
-   "05 Grüner Silvaner",
-   "03 Blauer Spätburgunder"
-  ],
   "spec_names": {
-   "chasselas-blanc": "14 Gutedel",
-   "regent": "13 Regent",
-   "blaufraenkisch": "12 Blauer Limberger",
-   "pinot-meunier": "11 Schwarzriesling",
-   "schiava-grossa": "10 Blauer Trollinger",
-   "kerner": "09 Kerner",
-   "portugieser-blau": "07 Blauer Portugieser",
-   "dornfelder": "04 Dornfelder",
-   "mueller-thurgau-weiss": "02 Müller Thurgau",
-   "riesling-weiss": "01 Weißer Riesling",
+   "chasselas-blanc": "Gutedel",
+   "regent": "Regent",
+   "blaufraenkisch": "Blauer Limberger",
+   "pinot-meunier": "Schwarzriesling",
+   "schiava-grossa": "Blauer Trollinger",
+   "kerner": "Kerner",
+   "portugieser-blau": "Blauer Portugieser",
+   "dornfelder": "Dornfelder",
+   "mueller-thurgau-weiss": "Müller Thurgau",
+   "riesling-weiss": "Weißer Riesling",
    "muscat-a-petits-grains-rouges": "Roter Muskateller",
    "chasselas-rose": "Roter Gutedel",
    "savagnin-rose": "Roter Traminer",
-   "veltliner-fruehrot": "Früher Roter Malvasier"
+   "veltliner-fruehrot": "Früher Roter Malvasier",
+   "pinot-blanc": "Weißer Burgunder",
+   "pinot-gris": "Ruländer",
+   "silvaner-gruen": "Grüner Silvaner",
+   "pinot-noir": "Blauer Spätburgunder"
   }
  },
  "location": {
@@ -282,16 +284,6 @@
  },
  "gaps": {
   "items": [
-   {
-    "what": "Grape names not linked to a variety",
-    "names": [
-     "08 Weißer Burgunder",
-     "06 Ruländer",
-     "05 Grüner Silvaner",
-     "03 Blauer Spätburgunder"
-    ],
-    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
-   },
    {
     "what": "Wine colour",
     "names": [

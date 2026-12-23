@@ -86,8 +86,8 @@
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PGI-DE-A1304_sd0.txt."
   },
   "spec_names": {
-   "regent": "13 Regent",
-   "mueller-thurgau-weiss": "02 Müller Thurgau"
+   "regent": "Regent",
+   "mueller-thurgau-weiss": "Müller Thurgau"
   }
  },
  "location": {
@@ -126,7 +126,7 @@
  },
  "official_texts": {
   "wine": {
-   "text": "The wine must hold at least 8.5% alcohol. Natural alcohol must be at least 6%, or 50° Oechsle in the must. If the wine is enriched, total alcohol may reach 11.5% in whites and 12% in reds. Without enrichment the limit is 15% for all wines.\n\nThe sugar may not go above the limit for medium dry. That is 12 g/L, or up to 18 g/L when total acidity is no more than 10 g/L below the sugar. Total acidity is at least 3.5 g/L.",
+   "text": "The wine must hold at least 8.5% alcohol. Natural alcohol must be at least 6%, or 50° Oechsle in the must. If the wine is enriched, total alcohol may reach 11.5% in whites and 12% in reds. Without enrichment the limit is 15% for all wines.\n\nThe sugar may not go above the limit for medium dry. That is 12 g/L, or up to 18 g/L when total acidity is no more than 10 g/L below the sugar. Total acidity is at least 3.5 g/L.\n\nThe area makes mostly white and red wines, and rosé too. Whites are light green to yellow, with peach, apricot or banana, clear acidity and a light body.\n\nReds run from light to dark red, with strawberry, blueberry, elderberry and cherry and discreet tannins. Rosé comes only from red grapes and is light to pale red, fresher and lighter than the reds, with less tannin.",
    "original": "Analysemerkmale: Beschreibung des Weines 2.1 Analytisch Nachfolgend aufgeführte Analysewerte, die anhand einer physikalischen und chemischen Analyse gemäß Artikel 26 der VO (EG) Nr. 607/2009 zu ermitteln sind, sind verbindlich vorgegebene Werte und beschreiben die Voraussetzungen für die Verwendung der geschützten geografischen Angabe Schleswig-Holsteinischer Landwein. 2.1.1 Vorhandener Alkoholgehalt Der vorhandene Alkoholgehalt beträgt mindestens 8,5 % vol. 2.1.2 Natürlicher Alkoholgehalt Der natürliche Alkoholgehalt beträgt mindestens 6 % vol oder 50° Oechsle. 2.1.3 Gesamtalkoholgehalt a) weiße Weine, nach Anreicherung max. 11,5 % vol b) rote Weine, nach Anreicherung max. 12 % vol c) alle Weine, ohne Anreicherung max. 15 % vol 2.1.4 Gesamtzuckergehalt Der Zuckergehalt darf bei einem unter der Bezeichnung „Schleswig-Holsteinischer Landwein“ in Verkehr gebrachten Wein nicht den für die Angabe „halbtrocken“ (gemäß Anhang XIV Teil B der VO (EG) Nr. 607/2009) höchstzulässigen Wert übersteigen. Dieser Grenzwert beträgt 12g/l oder maximal 18g/l, sofern der in g/l Weinsäure ausgedrückte Gesamtsäuregehalt höchstens um 10 g/l niedriger ist als der Restzuckergehalt. 2.1.5 Gesamtsäure Die Gesamtsäure ausgedrückt in g pro Liter Weinsäure, beträgt mindestens 3,5 g/l. …",
    "lang": "de",
    "machine_translated": true,
@@ -177,17 +177,18 @@
  "styles": {
   "colours": [
    "red",
-   "white"
+   "white",
+   "rose"
   ],
   "eu_categories": [
    "Wine"
   ],
-  "colours_words": "weiße Weine | rote Weine",
+  "colours_words": "In Schleswig-Holstein werden insbesondere Weiß- und Rotweine, aber auch Roséweine erzeugt",
   "colours_source": {
-   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-   "title": "eAmbrosia single document PGI-DE-A1304",
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/10876",
+   "title": "Single document PGI-DE-A1304",
    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
-   "accessed": "2026-12-12",
+   "accessed": "2026-12-23",
    "tier": "official"
   }
  }

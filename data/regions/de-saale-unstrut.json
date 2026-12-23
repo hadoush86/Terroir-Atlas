@@ -134,7 +134,7 @@
    "savagnin-rose"
   ],
   "unresolved": [],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits. 12 names in that list could not be matched to a variety in the atlas: Weißer Burgunder, Blauer Spätburgunder, Blauer Frühburgunder, 08 Weißer Burgunder, 06 Ruländer, 05 Grüner Silvaner and others.",
+  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -220,60 +220,19 @@
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [
    "riesling-weiss",
-   "chasselas-blanc",
-   "elbling-weiss",
-   "villaris",
-   "cabertin",
-   "cabernet-mitos",
-   "cabernet-jura",
-   "cabernet-dorsa",
-   "cabernet-dorio",
-   "cabernet-cortis",
-   "cabernet-blanc",
-   "zweigeltrebe-blau",
-   "schiava-grossa",
-   "silvaner-blau",
-   "portugieser-blau",
-   "blaufraenkisch",
-   "bacchus-weiss",
-   "auxerrois",
-   "andre",
-   "acolon",
-   "regent",
-   "pinot-meunier",
-   "kerner",
-   "dornfelder",
    "mueller-thurgau-weiss",
+   "pinot-noir",
+   "dornfelder",
+   "silvaner-gruen",
    "pinot-gris",
-   "muscat-a-petits-grains-blancs",
-   "faberrebe",
-   "dunkelfelder",
-   "domina",
-   "kernling",
-   "johanniter",
-   "huxelrebe",
-   "helios",
-   "veltliner-gruen",
-   "chardonnay-blanc",
-   "ortega",
-   "muscat-ottonel",
-   "muscaris",
-   "morio-muskat",
-   "merzling",
-   "merlot-noir",
-   "solaris",
-   "schoenburger",
-   "scheurebe",
-   "sauvignon-blanc",
-   "saphira",
-   "saint-laurent",
-   "riesling-rot",
-   "chasselas-rose",
-   "elbling-rot",
-   "rondo",
-   "rieslaner",
-   "pinotin",
-   "phoenix"
+   "portugieser-blau",
+   "pinot-blanc",
+   "kerner",
+   "schiava-grossa",
+   "pinot-meunier",
+   "blaufraenkisch",
+   "regent",
+   "chasselas-blanc"
   ],
   "principal_source": {
    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -282,21 +241,7 @@
    "accessed": "2026-12-13",
    "tier": "official",
    "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-DE-A1275_sd0.txt."
-  },
-  "principal_unresolved": [
-   "Weißer Burgunder B",
-   "Blauer Spätburgunder N",
-   "Blauer Frühburgunder N",
-   "08 Weißer Burgunder",
-   "06 Ruländer",
-   "05 Grüner Silvaner",
-   "03 Blauer Spätburgunder",
-   "Hölder B",
-   "Grüner Silvaner B",
-   "Müllerrebe N",
-   "Roter Traminer Rs",
-   "Roter Muskateller"
-  ]
+  }
  },
  "styles": {
   "eu_categories": [
@@ -358,24 +303,6 @@
  },
  "gaps": {
   "items": [
-   {
-    "what": "Grape names not linked to a variety",
-    "names": [
-     "Weißer Burgunder",
-     "Blauer Spätburgunder",
-     "Blauer Frühburgunder",
-     "08 Weißer Burgunder",
-     "06 Ruländer",
-     "05 Grüner Silvaner",
-     "03 Blauer Spätburgunder",
-     "Hölder",
-     "Grüner Silvaner",
-     "Müllerrebe",
-     "Roter Traminer",
-     "Roter Muskateller"
-    ],
-    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
-   },
    {
     "what": "Wine colour",
     "names": [

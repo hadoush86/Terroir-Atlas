@@ -44,7 +44,7 @@ function share(g) {
 
 function wineTitle(w) {
   const bits = [w.colour && COLOUR[w.colour], w.kind && KIND[w.kind]].filter(Boolean).join(', ');
-  return `${esc(w.name || w.name_en || 'Wine')}${bits ? ` · <span class="src">${esc(bits)}</span>` : ''}`;
+  return `${esc(w.name || w.name_en || 'Wine')}${bits ? ` ·&nbsp;<wbr><span class="src">${esc(bits)}</span>` : ''}`;
 }
 
 function tastingHTML(s, lang, H = 'h3') {
@@ -61,11 +61,11 @@ function tastingHTML(s, lang, H = 'h3') {
 
 function sharesHTML(s, link, lang, H = 'h3') {
   if (!s.shares?.length) return '';
-  return `<${H}>Grape shares</${H}><ul class="list shares">${s.shares.map(x => `<li><b>${esc(x.wine || 'All wines')}</b>${x.basis ? ` <span class="src">${BASIS[x.basis]}</span>` : ''}
+  return `<${H}>Grape shares</${H}><ul class="list shares">${s.shares.map(x => `<li><b>${esc(x.wine || 'All wines')}</b>${x.basis ? `&nbsp;<wbr><span class="src">${BASIS[x.basis]}</span>` : ''}
       <ul class="bars">${x.grapes.map(g => {
         const lo = g.min ?? 0, hi = g.max ?? (g.min != null ? 100 : null);
         const bar = hi != null ? `<span class="bar" aria-hidden="true"><i style="left:${lo}%;width:${Math.max(hi - lo, 2)}%"></i><b style="left:${lo}%;width:${Math.max(lo, 0)}%"></b></span>` : '';
-        return `<li><span class="gname">${link(g.name)}${g.role ? ` <span class="src">${esc(ROLE[g.role] || g.role)}</span>` : ''}</span><span class="pct">${esc(share(g)) || '<span class="src">share not set</span>'}</span>${bar}</li>`;
+        return `<li><span class="gname">${link(g.name)}${g.role ? `&nbsp;<wbr><span class="src">${esc(ROLE[g.role] || g.role)}</span>` : ''}</span><span class="pct">${esc(share(g)) || '<span class="src">share not set</span>'}</span>${bar}</li>`;
       }).join('')}</ul>
       ${x.others ? `<p class="note">${esc(x.others)}</p>` : ''}${quote(x.src, lang)}</li>`).join('')}</ul>`;
 }
@@ -161,7 +161,7 @@ export async function vintageBlock(id, opt = {}) {
   const body = v.bodies[e.body];
   const rows = e.years.slice().sort((a, b) => b.year - a.year);
   const head = rows.slice(0, 12), rest = rows.slice(12);
-  const li = y => `<dt>${y.year}</dt><dd>${esc(y.rating)}${y.note ? ` <span class="src">${escN(y.note)}</span>` : ''}</dd>`;
+  const li = y => `<dt>${y.year}</dt><dd>${esc(y.rating)}${y.note ? `&nbsp;<wbr><span class="src">${escN(y.note)}</span>` : ''}</dd>`;
   return `<${H}>Vintages (${esc(body.name)})</${H}><p class="note">${esc(e.what)}</p>
     <dl class="vintages">${head.map(li).join('')}</dl>
     ${rest.length ? `<details class="more"><summary>Earlier years</summary><dl class="vintages">${rest.map(li).join('')}</dl></details>` : ''}
