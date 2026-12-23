@@ -92,7 +92,9 @@ export function query(q, limit = 12) {
     const r = { ...it, tris: undefined, tt: undefined, idTri: undefined, idNorm: undefined, al: undefined, score: base + kindBoost, why: isSyn ? `also called “${capName(via)}”` : aka ? `also called “${aka}”` : it.via || null };
     (isSyn ? syn : direct).push(r);
   }
-  const order = (a, b) => b.score - a.score || (b.w || 0) - (a.w || 0) || a.nt.length - b.nt.length || a.t.localeCompare(b.t) || a.id.length - b.id.length;
+  // at the same score, the place that carries the name itself comes before one that only lists it ("Znojmo" before Moravia)
+  const ownName = x => x.k === 'region' && x.nt === nq ? 1 : 0;
+  const order = (a, b) => b.score - a.score || ownName(b) - ownName(a) || (b.w || 0) - (a.w || 0) || a.nt.length - b.nt.length || a.t.localeCompare(b.t) || a.id.length - b.id.length;
   direct.sort(order); syn.sort(order);
   const vil = direct.filter(x => x.k === 'village').slice(0, 4), rest = direct.filter(x => x.k !== 'village');
   return [...rest, ...vil, ...syn.slice(0, SYN_CAP)].sort(order).slice(0, limit);
