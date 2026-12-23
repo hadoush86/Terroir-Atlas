@@ -18,13 +18,13 @@
    "sources": [
     {
      "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/6021",
-     "title": "Cahier des charges (PDO-FR-A0697, eAmbrosia attachment 6021)",
-     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
-     "accessed": "2026-12-11",
+     "title": "Cahier des charges: Cornas, 2011 (in French)",
+     "publisher": "INAO / French Ministry of Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-22",
      "tier": "official"
     }
    ],
-   "note": "AOC initially recognised by decree of 5 août 1938 (cahier des charges, chapter I)"
+   "note": "The protected name was created by a decree of 5 August 1938."
   },
   "governing_body": null,
   "eu_protection_date": "1973-09-18",
@@ -97,7 +97,7 @@
    "syrah"
   ],
   "unresolved": [],
-  "note": "Main grapes as the single document lists them; the full list is every variety the product specification permits.",
+  "note": "Cornas is made only from Syrah.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -124,13 +124,34 @@
    "syrah"
   ],
   "principal_source": {
-   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-   "title": "eAmbrosia single document PDO-FR-A0697",
-   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
-   "accessed": "2026-12-13",
-   "tier": "official",
-   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-FR-A0697_sd0.txt."
-  }
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/6021",
+   "title": "Cahier des charges: Cornas, 2011 (in French)",
+   "publisher": "INAO / French Ministry of Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-22",
+   "tier": "official"
+  },
+  "roles": [
+   {
+    "wine": "",
+    "wine_en": "all wines",
+    "principal": [
+     {
+      "name": "Syrah",
+      "id": "syrah"
+     }
+    ],
+    "accessory": []
+   }
+  ],
+  "roles_not_in_version": [],
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/6021",
+   "title": "Cahier des charges: Cornas, 2011 (in French)",
+   "publisher": "INAO / French Ministry of Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-22",
+   "tier": "official"
+  },
+  "roles_version": "7 December 2011"
  },
  "styles": {
   "eu_categories": [
@@ -154,9 +175,17 @@
     "accessed": "2026-12-12",
     "tier": "official",
     "note": "Version homologated by decree of 7 décembre 2011; later amendments may change these figures."
-   }
+   },
+   "note": "The grapes must be picked by hand. At least 4,400 vines per hectare. The usual limit is 40 hl per hectare, and never more than 46 hl."
   },
   "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/6021",
+    "title": "Cahier des charges: Cornas, 2011 (in French)",
+    "publisher": "INAO / French Ministry of Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
     "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
@@ -206,5 +235,35 @@
    "summary": true,
    "cut_short": true
   }
+ },
+ "gaps": {
+  "items": [],
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "The oldest written trace of vines at Cornas dates from about the 10th century, when a plot was given to a churchman. Mules carried the wine west into the hills, where it was traded for wheat. A new canal opened the road to Paris at the end of the 18th century. In 1937 Cornas became part of Côtes du Rhône, and in 1938 it got a name of its own. Merchants made most of the wine until 1952, when a grower first bottled his own. In 2009 there were about 115 hectares of vines.",
+  "key_dates": [
+   {
+    "year": 1937,
+    "event": "Part of the new AOC Côtes du Rhône (19 November)"
+   },
+   {
+    "year": 1938,
+    "event": "The AOC is created (5 August)"
+   },
+   {
+    "year": 1952,
+    "event": "First bottling by a grower"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/6021",
+    "title": "Cahier des charges: Cornas, 2011 (in French)",
+    "publisher": "INAO / French Ministry of Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }

@@ -18,13 +18,13 @@
    "sources": [
     {
      "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3008",
-     "title": "Cahier des charges (PDO-FR-A0147, eAmbrosia attachment 3008)",
-     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
-     "accessed": "2026-12-11",
+     "title": "Cahier des charges: Saumur-Champigny, 2011 (in French)",
+     "publisher": "INAO / French Ministry of Agriculture, via European Commission eAmbrosia",
+     "accessed": "2026-12-22",
      "tier": "official"
     }
    ],
-   "note": "AOC initially recognised by decree of 31 décembre 1957 (cahier des charges, chapter I)"
+   "note": "The protected name was created by a decree of 31 December 1957."
   },
   "governing_body": null,
   "eu_protection_date": "1976-03-29",
@@ -85,7 +85,7 @@
    "pineau-d-aunis"
   ],
   "unresolved": [],
-  "note": "Every variety the product specification permits. The main grapes, and any accessory grapes and blending rules, are read from the official specification and shown below.",
+  "note": "Every variety the rule book permits, with its part in the wine shown below.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -108,43 +108,46 @@
     "wine_en": "all wines",
     "principal": [
      {
-      "name": "Cabernet franc",
+      "name": "Cabernet Franc",
       "id": "cabernet-franc"
      }
     ],
     "accessory": [
      {
-      "name": "Cabernet-sauvignon",
+      "name": "Cabernet Sauvignon",
       "id": "cabernet-sauvignon"
      },
      {
-      "name": "Pineau d'Aunis",
+      "name": "Pineau D'Aunis",
       "id": "pineau-d-aunis"
      }
     ]
    }
   ],
-  "roles_version": null,
+  "roles_version": "8 June 2011",
+  "roles_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3008",
+   "title": "Cahier des charges: Saumur-Champigny, 2011 (in French)",
+   "publisher": "INAO / French Ministry of Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-22",
+   "tier": "official"
+  },
+  "principal_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3008",
+   "title": "Cahier des charges: Saumur-Champigny, 2011 (in French)",
+   "publisher": "INAO / French Ministry of Agriculture, via European Commission eAmbrosia",
+   "accessed": "2026-12-22",
+   "tier": "official"
+  },
+  "roles_not_in_version": [],
+  "principal": [
+   "cabernet-franc"
+  ],
   "proportion_rules": {
    "text": "The accessory grapes together make up at most 15% of the vineyard.",
    "lang": "fr",
    "original": "La proportion de l'ensemble des cépages accessoires est inférieure ou égale à 15% de l'encépagement.",
    "translated_by": "editorial"
-  },
-  "roles_source": {
-   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3008",
-   "title": "Cahier des charges (PDO-FR-A0147, eAmbrosia attachment 3008)",
-   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
-   "accessed": "2026-12-12",
-   "tier": "official"
-  },
-  "principal_source": {
-   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-   "title": "eAmbrosia single document PDO-FR-A0147",
-   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
-   "accessed": "2026-12-13",
-   "tier": "official",
-   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-FR-A0147_sd0.txt."
   }
  },
  "styles": {
@@ -178,9 +181,17 @@
     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
     "accessed": "2026-12-12",
     "tier": "official"
-   }
+   },
+   "note": "Cabernet Sauvignon and Pineau d’Aunis together may make up at most 15% of the vines and of the blend. Watering the vines is not allowed."
   },
   "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3008",
+    "title": "Cahier des charges: Saumur-Champigny, 2011 (in French)",
+    "publisher": "INAO / French Ministry of Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
     "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
@@ -229,5 +240,35 @@
    "summary": true,
    "cut_short": true
   }
+ },
+ "gaps": {
+  "items": [],
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "In 1066 the monks of Saint-Florent cleared a hillside above the Loire and planted it. For centuries the place was known for white wine. Around 1630 Cardinal Richelieu sent thousands of Cabernet Franc vines here, though the grape may have come earlier. Red wine grew slowly. At the end of the 19th century Antoine Cristal, a grower at Parnay, showed how good it could be. A co-operative cellar followed in 1957, the same year as the protected name.",
+  "key_dates": [
+   {
+    "year": 1066,
+    "event": "Monks clear and plant the first hillside"
+   },
+   {
+    "year": 1630,
+    "event": "Richelieu sends Cabernet Franc vines (about 1630)"
+   },
+   {
+    "year": 1957,
+    "event": "A co-operative cellar and the AOC (31 December)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3008",
+    "title": "Cahier des charges: Saumur-Champigny, 2011 (in French)",
+    "publisher": "INAO / French Ministry of Agriculture, via European Commission eAmbrosia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }
