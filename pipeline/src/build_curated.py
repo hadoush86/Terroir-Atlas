@@ -3445,6 +3445,94 @@ C['it-cannonau-di-sardegna'] = {
     'producers': NO_TIERS8('Cannonau di Sardegna'),
 }
 
+# Tier 3-3: Spain, from Somontano to La Mancha
+import t3_spain as s8
+_NOLIMIT = 'Crianza, Reserva and Gran Reserva on the label mean the wine was aged.'
+C['es-somontano'] = {
+    'checked': '2026-12-23',
+    'wine': 'Somontano, white and red', 'colour': 'Red, white and rosé', 'grape': 'Cabernet Sauvignon, Merlot, Chardonnay',
+    'say': NOSAY3('Somontano', 'Somontano', 'Somontano'),
+    'taste': {'text': 'Whites: fruit and flowers. Reds: fresh and fruity; one producer finds blackcurrant, blackberry and violet. The local red grapes taste of ripe strawberry and red fruit.', 'src': [s8.SO_SD, s8.SO_EN, s8.SO_DC]},
+    'style': {'text': 'Fresh wines in a modern style, with lively acidity. Some reds are made to age. There is a little sparkling and sweet wine too.', 'src': [s8.SO_SD, s8.SO_DC]},
+    'grapes': {'text': 'Fifteen grapes are allowed. French ones came in the 19th century: Cabernet Sauvignon, Merlot and Chardonnay. Gewürztraminer was added in 1997. Moristel and Parraleta are the local reds.', 'src': [s8.SO_DC, s8.SO_HI]},
+    'levels': {'text': f'One protected name with no steps inside it. {_NOLIMIT}', 'src': [s8.SO_SD]},
+    'area': {'text': 'Foothills of the Pyrenees in Aragon, around the town of Barbastro. Vines grow at 350 to 1,000 metres.', 'src': [s8.SO_FW, s8.SO_SD]},
+    'temp': {'text': 'Rosé at 8–10 °C and red at 14–16 °C, says one producer. Another serves its young red at 13–15 °C.', 'src': [s8.SO_ER, s8.SO_EN, s8.SO_VV]},
+    'glass': MIX_GLASS9, 'decant': DEC('cabernet-sauvignon', 'merlot', 'chardonnay'),
+    'age': {'text': 'One producer says its Cabernet and Merlot blend improves for 5 years.', 'src': [s8.SO_EN]},
+    'food': {'text': 'Red with meat, cheese or fish in a rich sauce. Rosé with pasta or white meat. The ideas come from one producer.', 'src': [s8.SO_EN, s8.SO_ER]},
+    'foods': ['meat', 'poultry', 'pasta', 'cheese', 'seafood'],
+    'try': [{'id': 'es-navarra', 'why': 'Another northern area that grows French grapes beside Spanish ones'}, {'id': 'es-costers-del-segre', 'why': 'A mix of local and French grapes, just over the border in Catalonia'}, {'id': 'es-campo-de-borja', 'why': 'Warmer, riper Garnacha from the same region, Aragon'}],
+    'producers': NO_TIERS8('Somontano'),
+}
+C['es-campo-de-borja'] = {
+    'checked': '2026-12-23',
+    'wine': 'Campo de Borja Garnacha', 'colour': 'Mostly red', 'grape': 'Garnacha',
+    'say': NOSAY3('Campo de Borja', 'Campo_de_Borja_(DO)', 'Campo de Borja'),
+    'taste': {'text': 'Ripe fruit and flowers. In one well-known wine a shop finds blackberry, plum, leather and vanilla.', 'src': [s8.CB_SD, s8.CB_BB]},
+    'style': {'text': 'Smooth, fleshy and warm reds. Vineyards higher up the slope give finer, more elegant wine.', 'src': [s8.CB_SD, s8.CB_UK]},
+    'grapes': {'text': 'Garnacha (Grenache) covers about half the land. The oldest plots date from 1890. Tempranillo, Syrah and Macabeo grow here too.', 'src': [s8.CB_DO, s8.CB_UK, s8.CB_SD]},
+    'levels': {'text': f'One protected name with no steps inside it. {_NOLIMIT} The rule book asks for more than 90 days in oak for an oak-aged red.', 'src': [s8.CB_SD, s8.CB_UK]},
+    'area': {'text': 'In Aragon, at the foot of the Moncayo mountain, at 350 to 700 metres. It is dry, and a strong wind called the cierzo blows.', 'src': [s8.CB_UK, s8.CB_SD]},
+    'temp': {'text': '16–18 °C for one well-known red, says a wine shop.', 'src': [s8.CB_BB]},
+    'glass': MIX_GLASS9, 'decant': DEC('grenache', names={'grenache': 'Garnacha'}),
+    'age': {'text': 'Up to about 10 years for one well-known red, says a wine shop.', 'src': [s8.CB_BB]},
+    'food': {'text': 'Locals pair it with roast lamb, or with chilindrón, a chicken and pepper stew. Wine sellers add grilled red meat, pork cheeks and cured sausage.', 'src': [s8.CB_DO, s8.CB_BO, s8.CB_BB]},
+    'foods': ['meat', 'poultry', 'pork'],
+    'try': [{'id': 'es-calatayud', 'why': 'More old Garnacha, from higher hills to the south'}, {'id': 'es-carinena', 'why': 'The neighbour, with Garnacha and Cariñena'}, {'id': 'es-priorat', 'why': 'Deeper, stronger Garnacha from slate hills'}],
+    'producers': NO_TIERS8('Campo de Borja'),
+}
+C['es-jumilla'] = {
+    'checked': '2026-12-23',
+    'wine': 'Jumilla Monastrell', 'colour': 'Mostly red', 'grape': 'Monastrell',
+    'say': SAY4('Jumilla', '/xuˈmiʎa/', 'hoo-MEEL-ya', 'Jumilla', 'Jumilla'),
+    'taste': {'text': 'Ripe black fruit. Young wines can taste of cherry, strawberry, plum and spice.', 'src': [s8.JU_PE, s8.JU_LU]},
+    'style': {'text': 'Full, rich reds, often with 14.5% alcohol. Newer wines are fresher and more precise. There are sweet reds too.', 'src': [s8.JU_DC, s8.JU_SD]},
+    'grapes': {'text': 'Monastrell is the main grape. In France it is called Mourvèdre. Wines that name it on the label hold at least 85%.', 'src': [s8.JU_SD, s8.JU_UK, s8.JU_GR]},
+    'levels': {'text': f'One protected name with no steps inside it. {_NOLIMIT} “Pie franco” means vines on their own roots, which are rare in Europe.', 'src': [s8.JU_SD, s8.JU_DC]},
+    'area': {'text': 'Dry, high land in south-east Spain, at 320 to 900 metres. It lies partly in Murcia and partly in Albacete.', 'src': [s8.JU_UK, s8.JU_SD]},
+    'temp': {'text': '14–16 °C, say one producer and a wine shop.', 'src': [s8.JU_BS, s8.JU_LU]},
+    'glass': RED_GLASS, 'decant': NO_DEC9('Jumilla'), 'age': NO_AGE9('Jumilla'),
+    'food': {'text': 'Red with lamb, game, roasts, stews or pasta. Sweet Monastrell with chocolate or blue cheese.', 'src': [s8.JU_LU, s8.JU_BS, s8.JU_DC]},
+    'foods': ['meat', 'pasta', 'cheese'],
+    'try': [{'id': 'es-yecla', 'why': 'The same grape next door'}, {'id': 'es-alicante', 'why': 'Monastrell from closer to the sea'}, {'id': 'fr-bandol', 'why': 'The most famous French red from this grape'}],
+    'producers': NO_TIERS8('Jumilla'),
+}
+C['es-yecla'] = {
+    'checked': '2026-12-23',
+    'wine': 'Yecla Monastrell', 'colour': 'Mostly red', 'grape': 'Monastrell',
+    'say': SAY4('Yecla', '/ˈɟʝekla/', 'YEH-kla', 'Yecla', 'Yecla'),
+    'taste': {'text': 'Ripe fruit. Wine sellers find red cherry, plum, blueberry, spice, olive and cocoa.', 'src': [s8.YE_PE, s8.YE_CA, s8.YE_HE]},
+    'style': {'text': 'Fleshy, warm and smooth reds.', 'src': [s8.YE_PE, s8.YE_SD]},
+    'grapes': {'text': 'Monastrell is the main grape. In France it is called Mourvèdre. Other red and white grapes are allowed too.', 'src': [s8.YE_SD, s8.JU_GR]},
+    'levels': {'text': 'One protected name with no steps inside it. Wines from Campo Arriba, the higher ground, are richer.', 'src': [s8.YE_SD, s8.YE_FW]},
+    'area': {'text': 'One single town in the north of Murcia, on a high plain. Sources put the vines at 400 to 800 metres.', 'src': [s8.YE_SD, s8.YE_PE, s8.YE_FW]},
+    'temp': {'text': '13–15 °C for a young red, says a wine shop.', 'src': [s8.YE_CA]},
+    'glass': RED_GLASS, 'decant': NO_DEC9('Yecla'),
+    'age': {'text': 'One importer sells its Monastrell as made for early drinking. No checked source gives years for aged wines.', 'src': [s8.YE_HE]},
+    'food': {'text': 'Red meat, game or goat’s cheese, says a wine shop.', 'src': [s8.YE_CA]},
+    'foods': ['meat', 'cheese'],
+    'try': [{'id': 'es-jumilla', 'why': 'The bigger neighbour, with the same grape'}, {'id': 'es-bullas', 'why': 'Monastrell from the hills of Murcia'}, {'id': 'es-alicante', 'why': 'Monastrell from the next area to the east'}],
+    'producers': NO_TIERS8('Yecla'),
+}
+C['es-bullas'] = {
+    'checked': '2026-12-23',
+    'wine': 'Bullas Monastrell', 'colour': 'Mostly red', 'grape': 'Monastrell',
+    'say': NOSAY3('Bullas', 'Bullas_(DO)', 'Bullas'),
+    'taste': {'text': 'Ripe fruit with a touch of spice. Wine shops find blackberry, plum, cherry and violet.', 'src': [s8.BU_SD, s8.BU_LA, s8.BU_FL]},
+    'style': {'text': 'Broad, fleshy reds with deep colour and a long finish. Whites and rosés are lighter and fresh.', 'src': [s8.BU_SD]},
+    'grapes': {'text': 'Monastrell covers 80% of the vineyard. In France it is called Mourvèdre.', 'src': [s8.BU_SD, s8.JU_GR]},
+    'levels': {'text': f'One protected name with no steps inside it. {_NOLIMIT}', 'src': [s8.BU_SD]},
+    'area': {'text': 'Inland hills of Murcia, in the south-east. The vines climb to over 800 metres, and the highest land, in the west, is seen as the best.', 'src': [s8.BU_SD, s8.BU_PE]},
+    'temp': {'text': '16–18 °C, says a wine shop.', 'src': [s8.BU_LA]},
+    'glass': RED_GLASS, 'decant': NO_DEC9('Bullas'),
+    'age': {'text': 'One shop says to drink its young red within a year. No checked source gives years for aged wines.', 'src': [s8.BU_LA]},
+    'food': {'text': 'Lamb chops, roast lamb or meat stews. Locals pair the wine with cured goat’s cheese.', 'src': [s8.BU_FL, s8.BU_LA, s8.BU_SP]},
+    'foods': ['meat', 'cheese'],
+    'try': [{'id': 'es-jumilla', 'why': 'Richer Monastrell from the best-known area'}, {'id': 'es-yecla', 'why': 'Smooth Monastrell from the north of Murcia'}, {'id': 'fr-bandol', 'why': 'The French classic from the same grape'}],
+    'producers': NO_TIERS8('Bullas'),
+}
+
 # Tier 2-1: sourced and general-guide fills for the rows that were empty
 import t2_gaps
 t2_gaps.apply(C)

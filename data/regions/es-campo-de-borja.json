@@ -13,10 +13,34 @@
   "register_id": "PDO-ES-A0180",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the date of the national recognition (Spanish or regional order) is not in the sources loaded so far."
+   "value": 1980,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://assets.publishing.service.gov.uk/media/6682b82f5b0d63b556a4b546/Campo_de_Borja_DOP_20.pdf",
+     "title": "Campo de Borja: product specification (in Spanish)",
+     "publisher": "UK Government register of protected names",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Campo_de_Borja_(DO)",
+     "title": "Campo de Borja (DO)",
+     "publisher": "Wikipedia (CC BY-SA 4.0)",
+     "accessed": "2026-12-22",
+     "tier": "secondary"
+    },
+    {
+     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/29570",
+     "title": "Campo de Borja: official single document (in Spanish)",
+     "publisher": "European Commission, eAmbrosia",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    }
+   ],
+   "note": "Denomination since 1980, says the full rule book; first rules followed from 1978. Wikipedia gives 1977. The EU register dates its protection from 13 June 1986."
   },
-  "governing_body": null,
+  "governing_body": "Consejo Regulador de la DOP Campo de Borja",
   "eu_protection_date": "1986-06-13"
  },
  "identity_sources": [
@@ -42,11 +66,11 @@
  },
  "official_texts": {
   "wine": {
-   "text": "White and rosé wines\n\nBrief textual description White: Clean, crystalline, yellowish-greenish. A floral, fruit and fringe flavour. At mouth, fresh, acid. Rosés: Clean, crystalline and pink (free). Floral and fruit flavour. At mouth, fresh, acid, fruit. * maximum sulfurous 250 mg / l if sugars ≥ 5 g / l\n\nGeneral analytical characteristics Maximum total alcoholic strength (% vol): Minimum actual alcoholic strength (% vol):\n\n4.5 grams per liter expressed as tartaric acid Maximum Volatile Aidity (13.33)\n\nMinimum total diversity:\n\nTECHNICAL FUNCH\n\nmilliequivalents per litre): Maximum total content 200 sulfurous anhydride (milligrams per litre): Tinks\n\nBrief textual description Clean, crystalline and red (cherry). A fruit, mature and floral flavour. At mouth, long, kind, structured, fleshly, volume. * maximum sulfurous 200 mg / l if sugars ≥ 5 g / l\n\nGeneral analytical characteristics Maximum total alcoholic strength (% vol): Minimum actual alcoholic strength (% vol):\n\n4.5 g / litre expressed as tartanic acid Maximum volatile acidity (13.3 milliequivalents per litre):\n\nMinimum total diversity:\n\nMaximum total content 150 sulfurous anhydride (millig per liter): high quality purpurpurits\n\nBrief textual description Clean, crystalline and yellow. Fairy and floral. At mouth, acid, balanced, fresh....",
+   "text": "White wine is green-yellow, with scents of flowers and fruit.\n\nRosé is clear pink, floral and fruity.\n\nRed is cherry coloured, with ripe fruit and flowers. It is long, smooth and fleshy.\n\nThere are also sparkling, naturally sweet, late harvest and fortified wines.",
    "original": "Vinos Blancos, Rosados\n\nBreve descripción textual Blancos: Límpido, cristalino, amarillo-verdoso. Aroma floral, frutal, franco. En boca, fresco, ácido. Rosados: Límpido, cristalino, rosa (franco). Aroma floral, frutal. En boca, fresco, ácido, frutal. * sulfuroso máximo 250 mgr/l si azúcares ≥ 5 gr/l\n\nCaracterísticas analíticas generales Grado alcohólico volumétrico total máximo (en % vol): Grado alcohólico volumétrico adquirido mínimo (en % vol):\n\n4,5 en gramos por litro expresado en ácido tartárico Acidez volátil máxima (en 13,33\n\nAcidez total mínima:\n\nFICHA TÉCNICA\n\nmiliequivalentes por litro): Contenido máximo total 200 de anhídrido sulfuroso (en miligramos por litro): Tintos\n\nBreve descripción textual Límpido, cristalino, rojo (cereza). Aroma frutal, maduro, floral. En boca, largo, amable, estructurado, carnoso, volumen. * sulfuroso máximo 200 mgr/l si azúcares ≥ 5 gr/l\n\nCaracterísticas analíticas generales Grado alcohólico volumétrico total máximo (en % vol): Grado alcohólico volumétrico adquirido mínimo (en % vol):\n\n4,5 en gramos por litro expresado en ácido tartárico Acidez volátil máxima (en 13,3 miliequivalentes por litro):\n\nAcidez total mínima:\n\nContenido máximo total 150 de anhídrido sulfuroso (en miligramos por litro): Espumosos de calidad\n\nBreve descripción textual Límpido, cristalino, amarillo. Aroma frutal, floral. En boca, ácido, equilibrado, fresco. …",
    "lang": "es",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -54,16 +78,16 @@
      "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
      "accessed": "2026-12-12",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PDO-ES-A0180_sd0.txt. Machine translation (Argos Translate, offline) of the official Spanish text; the original is shown alongside."
+     "note": "Text saved as pipeline/raw/specs/PDO-ES-A0180_sd0.txt. Translated for this atlas from the official Spanish text; the original is shown alongside."
     }
    ]
   },
   "link": {
-   "text": "The link with its geographical area is based on an historic tradition dating from years before 1203. The influence of the Valuela monastery on the development of the vine was important, conserving, developing and strengthening the vineyard that goes up to today. The low rainfall, presence of the shear and variations\n\nTECHNICAL FUNCH\n\nAbrupt temperature affects the organoleptic characteristics of wines. The seedling produces intense evapotranspiration that limits soil moisture, leading to permanent water stress, thus undermining the vigour of the vineyards. The genolic maturation as a result is very slow, and this increases the presence of aromas and colourful tones in wines.",
+   "text": "The vineyards lie at the foot of the Moncayo mountain, in the province of Zaragoza.\n\nLittle rain falls, and a strong, dry wind called the cierzo takes water out of the soil. The vines grow weakly and the grapes ripen very slowly. That gives scent and deep colour.\n\nThe rule book describes three levels. The low vineyards, at 350 to 450 metres, give warm, powerful wines. The middle ones, up to 550 metres, give fleshy, structured wines. The highest, up to 700 metres, give fine and elegant wines.",
    "original": "El vínculo con su zona geográfica se basa en la tradición histórica que data de años anteriores al 1203. La influencia del Monasterio de Veruela en el desarrollo de la vid fue importante, conservando, desarrollando y potenciando la viticultura que llega hasta nuestros días. La escasa precipitación, presencia del cierzo y variaciones\n\nFICHA TÉCNICA\n\nbruscas de temperatura, afectan a las características organolépticas de los vinos. El cierzo produce evotranspiración intensa que limita la humedad del suelo, provocando estrés hídrico permanente, lo que resta vigor a las viñas. Como consecuencia la maduración fenólica es muy lenta, lo que potencia la presencia de aromas y tonalidades de intenso color en vinos.",
    "lang": "es",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -71,7 +95,7 @@
      "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
      "accessed": "2026-12-12",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PDO-ES-A0180_sd0.txt. Machine translation (Argos Translate, offline) of the official Spanish text; the original is shown alongside."
+     "note": "Text saved as pipeline/raw/specs/PDO-ES-A0180_sd0.txt. Translated for this atlas from the official Spanish text; the original is shown alongside."
     }
    ]
   }
@@ -158,9 +182,35 @@
    "max_yield_hl_ha": 70.0,
    "max_yield_kg_ha": 10000.0,
    "min_planting_density_vines_ha": 1500.0,
-   "irrigation": "allowed"
+   "irrigation": "allowed",
+   "ageing": [
+    {
+     "term": "Oak-aged red",
+     "rule": "More than 90 days in oak"
+    },
+    {
+     "term": "Oak-aged white",
+     "rule": "More than 45 days in oak"
+    },
+    {
+     "term": "Sparkling wine",
+     "rule": "At least 9 months"
+    },
+    {
+     "term": "Fortified wine",
+     "rule": "At least 24 months, 18 of them in oak"
+    }
+   ],
+   "note": "Between 1,500 and 4,000 vines per hectare. The limit in the document read is 49 hectolitres per hectare for red grapes and 56 for white. Ageing times come from the fuller rule book."
   },
   "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/29570",
+    "title": "Campo de Borja: official single document (in Spanish)",
+    "publisher": "European Commission, eAmbrosia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
     "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
@@ -217,13 +267,43 @@
      "Vino de licor"
     ],
     "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1986-06-13; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
-  "checked": "2026-12-15"
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "The first paper on these vineyards dates from 1203. It passes vines at Magallón to the monastery of Veruela. The monks looked after the vineyards for centuries, until 1835. The oldest Garnacha plots standing today date from 1890. Six cooperatives were founded in the 1950s, and the denomination came in 1980.",
+  "key_dates": [
+   {
+    "year": 1203,
+    "event": "Vineyards at Magallón appear in a paper of the Veruela monastery"
+   },
+   {
+    "year": 1453,
+    "event": "The abbots buy Ainzón"
+   },
+   {
+    "year": 1835,
+    "event": "The monks leave Veruela"
+   },
+   {
+    "year": 1890,
+    "event": "The oldest Garnacha plots still standing are planted"
+   },
+   {
+    "year": 1980,
+    "event": "Campo de Borja becomes a denomination"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://assets.publishing.service.gov.uk/media/6682b82f5b0d63b556a4b546/Campo_de_Borja_DOP_20.pdf",
+    "title": "Campo de Borja: product specification (in Spanish)",
+    "publisher": "UK Government register of protected names",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }

@@ -298,6 +298,7 @@ for (const gid of sampleGrapes) {
 // 5. Exact search ranking check
 await Search.load();
 const EXPECTED_SEARCH = [
+  ['Somontano', 'region', 'es-somontano'], ['Barbastro', 'region', 'es-somontano'], ['Campo de Borja', 'region', 'es-campo-de-borja'], ['Jumilla', 'region', 'es-jumilla'], ['Yecla', 'region', 'es-yecla'], ['Bullas', 'region', 'es-bullas'],
   ['Orvieto', 'region', 'it-orvieto'], ['Orvieto Classico', 'region', 'it-orvieto'], ['Frascati', 'region', 'it-frascati'], ['Taurasi', 'region', 'it-taurasi'], ['Salice Salentino', 'region', 'it-salice-salentino'], ['Cannonau di Sardegna', 'region', 'it-cannonau-di-sardegna'],
   ['Roero', 'region', 'it-roero'], ['Roero Arneis', 'region', 'it-roero'], ['Valtellina', 'region', 'it-valtellina-superiore'], ['Sassella', 'region', 'it-valtellina-superiore'], ['Lugana', 'region', 'it-lugana'], ['Verdicchio dei Castelli di Jesi', 'region', 'it-verdicchio-dei-castelli-di-jesi'],
   ['Gigondas', 'region', 'fr-gigondas'], ['Vacqueyras', 'region', 'fr-vacqueyras'], ['Picpoul de Pinet', 'region', 'fr-picpoul-de-pinet'], ['Picpoul', 'region', 'fr-picpoul-de-pinet'], ['Minervois', 'region', 'fr-minervois'], ['Corbières', 'region', 'fr-corbieres'],
