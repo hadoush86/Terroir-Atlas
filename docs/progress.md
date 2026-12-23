@@ -22,7 +22,7 @@ sessions and are kept as they were written, so where they disagree, the newer se
 - C1e (ta-v10-114): clean English, chunk 10/10. Left: 221 in this country, 1243 in all (earlier counts were 13 too low: 13 cleaned pages had no machine English to begin with).
 - C1f (ta-v10-115): clean English, chunk 10/10. Left: 134 in this country, 1156 in all.
 - C1g (ta-v10-116): clean English, chunk 10/10. Left: 44 in this country, 1066 in all.
-- C1h (ta-v10-117): clean English, chunk 1/5.
+- C1h (ta-v10-117): clean English, chunk 2/5.
 
 ## Rule changes of late 2026 (23 Dec, prepared as ta-v10-109)
 
