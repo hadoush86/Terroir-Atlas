@@ -1263,6 +1263,17 @@ for (const gid of [...b12Grapes, ...b13Grapes, ...b14Grapes, ...b15Grapes, ...b1
   }
 }
 
+// every area's photo file is its own: named after the area itself, never after another one, and the file exists (10.148 review)
+{
+  const regs = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/web/regions.json'), 'utf8'));
+  for (const r of regs) {
+    const f = r.th || r.tile || r.sat;
+    if (!f) continue;
+    if (f.replace(/^[ast]-/, '') !== r.id && f !== r.id) hits.push(`photo:${r.id}: shows the file of another area (${f})`);
+    if (!fs.existsSync(path.join(ROOT, `data/web/thumbs/${f}.webp`))) hits.push(`photo:${r.id}: ${f}.webp is missing`);
+  }
+}
+
 if (hits.length) {
   console.error(`Content gate: ${hits.length} item(s) must not be published:\n` + hits.slice(0, 60).join('\n'));
   process.exit(1);

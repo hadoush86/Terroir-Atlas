@@ -5,13 +5,14 @@ this cuts the same tile image (Copernicus Sentinel-2) round the area's own point
 and sets "th" in data/web/regions.json, which app/look.js shows first.
 Run: python3 tools/area_thumbs.py [--only id,id] [--out dir]   (--out: write there and leave regions.json alone)"""
 import argparse, concurrent.futures as cf, io, json, math, pathlib, urllib.request
+import threading
 from PIL import Image, ImageEnhance
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 WEB = ROOT / 'data/web'
 ap = argparse.ArgumentParser(); ap.add_argument('--only', default=''); ap.add_argument('--out', default=''); a = ap.parse_args()
 raw = (WEB / 'regions.json').read_text(encoding='utf-8'); regs = json.loads(raw); by = {r['id']: r for r in regs}
-cfg = json.loads((ROOT / 'tools/area_thumbs.json').read_text(encoding='utf-8'))    # id -> {} or {"km": side, "xy": [lon, lat]}
+cfg = json.loads((ROOT / 'tools/area_thumbs.json').read_text(encoding='utf-8'))    # id -> {} or {"km": side, "xy": [lon, lat], "tile": another tile that covers it}
 todo = [i for i in cfg if not a.only or i in a.only.split(',')]
 sites = json.loads((WEB / 'tile_sites.json').read_text())
 base = {**{t: sites['remote_base'] for t in sites['remote']}, **{t: sites['third_base'] for t in sites['third']}}
@@ -23,10 +24,13 @@ def get(t, name):
     loc = WEB / 'tiles' / t / name
     if loc.exists():
         return loc.read_bytes()
+    own = ROOT / 'tools/thumb_src' / t / name      # a view baked only for a photo (bake_sat_light.py), where the tile had cloud or no data
+    if own.exists():
+        return own.read_bytes()
     c = cache / f'{t}-{name}'
     if not c.exists():
         with urllib.request.urlopen(urllib.request.Request(base[t] + t + '/' + name, headers={'User-Agent': 'terroir-atlas-build'}), timeout=60) as r:
-            c.write_bytes(r.read())
+            tmp = c.with_name(f'{c.name}.{threading.get_ident()}'); tmp.write_bytes(r.read()); tmp.replace(c)  # never half a file
     return c.read_bytes()
 
 
@@ -46,7 +50,7 @@ def utm(lon, lat, epsg):
 def one(i):
     try:
         r, o = by[i], cfg[i]
-        t = r.get('tile') or r.get('sat')
+        t = o.get('tile') or r.get('tile') or r.get('sat')
         m = json.loads(get(t, 'meta.json')); x0, y0, x1, y1 = m['bounds_utm']
         im = Image.open(io.BytesIO(get(t, 'image.webp'))).convert('RGB'); W, H = im.size
         lon, lat = o.get('xy') or r['xy']; b = r.get('bbox')

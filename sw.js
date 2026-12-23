@@ -1,8 +1,8 @@
 // Terroir Atlas service worker: precache the app shell and the first view; cache viewed regions (tiles, region JSON) on first use.
-const VERSION = 'ta-v10-148';
+const VERSION = 'ta-v10-149';
 // Code is fetched with cache: 'reload' so an update never stores stale files. Data files for the first view are added
-// with the default cache mode, so the copy the page just downloaded is reused from the HTTP cache instead of being
-// downloaded a second time (audit item 12: the first visit no longer downloads ~2 MB twice).
+// from the HTTP cache, but data files are first checked with the server ('no-cache': an unchanged file is not downloaded
+// again), so a new release never stores the area list or photos of the one before (10.148 review, 23 Dec).
 const SHELL = ['./', 'index.html', 'app/app.css', 'app/main.js', 'app/map.js', 'vendor/maplibre/maplibre-gl.css', 'app/terrain.js', 'app/panel.js', 'app/search.js',
   'app/util.js', 'app/fx.js', 'app/immersive.js', 'app/light.js', 'app/ambient.js', 'app/season.js', 'app/vines.js', 'vendor/three/lines/LineSegments2.js', 'vendor/three/lines/LineSegmentsGeometry.js', 'vendor/three/lines/LineMaterial.js', 'app/entry.js', 'app/explore.js', 'app/styles.js', 'app/pages.js', 'app/favs.js', 'app/theme.js', 'app/guide.js', 'app/look.js', 'app/look.css', 'app/somm.js', 'app/nav.js', 'data/web/villages.json', 'data/web/planted.json', 'data/web/grape_guides.json', 'data/web/vitaceae.json', 'app/fonts/cormorant-garamond-500-latin.woff2', 'app/fonts/cormorant-garamond-500i-latin.woff2', 'manifest.webmanifest'];
 // three.js and the icon never change between releases, so they take the HTTP-cache path too.
@@ -15,7 +15,7 @@ FIRST_VIEW.push(...EARTH);
 // used to fail the whole install, and the visitor then stayed on the old release (device test, 15 Dec).
 self.addEventListener('install', e => e.waitUntil(caches.open(VERSION).then(c => Promise.all([
   ...SHELL.map(u => c.add(new Request(u, { cache: 'reload' })).catch(() => {})),
-  ...FIRST_VIEW.map(u => c.add(u).catch(() => {}))])).then(() => self.skipWaiting())));
+  ...FIRST_VIEW.map(u => c.add(/^data\//.test(u) ? new Request(u, { cache: 'no-cache' }) : u).catch(() => {}))])).then(() => self.skipWaiting())));
 // Map pictures from the tile services (satellite, relief, street map, aerial photos) are kept in their own store, which
 // survives app updates, so places already seen or saved for offline still show without a connection. The store keeps
 // the most recent TILE_MAX tiles (about 150 MB at most) and drops the oldest beyond that.
@@ -58,7 +58,7 @@ self.addEventListener('fetch', e => {
   const isDoc = e.request.mode === 'navigate' || url.pathname.endsWith('.json');
   if (e.request.mode === 'navigate') behind = checkRelease();
   if (isDoc) { // network first for the page, fall back to cache offline
-    e.respondWith(fetch(e.request).then(r => { if (r.ok) { const copy = r.clone(); caches.open(VERSION).then(c => c.put(e.request, copy)); } return r; })
+    e.respondWith((url.pathname.endsWith('.json') ? fetch(e.request, { cache: 'no-cache' }) : fetch(e.request)).then(r => { if (r.ok) { const copy = r.clone(); caches.open(VERSION).then(c => c.put(e.request, copy)); } return r; })
       .catch(() => caches.match(e.request).then(hit => hit || (e.request.mode === 'navigate' ? caches.match('index.html') : Response.error()))));
     return;
   }
@@ -70,7 +70,7 @@ self.addEventListener('fetch', e => {
   e.respondWith(fromCache(e.request));
 });
 function fromCache(req) {
-  return caches.match(req).then(hit => hit || fetch(req).then(r => {
+  return caches.match(req).then(hit => hit || fetch(req, /\/data\/web\/thumbs\//.test(req.url) ? { cache: 'no-cache' } : {}).then(r => {
     if (r.ok) { const copy = r.clone(); caches.open(VERSION).then(c => c.put(req, copy)); }
     return r;
   }));
