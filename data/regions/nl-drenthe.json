@@ -75,11 +75,11 @@
  },
  "official_texts": {
   "wine": {
-   "text": "Analytical characteristics: The wines have a minimum alcohol content of 6.5% Full of Organoleptic characteristics: The white wines are fresh, with mainly green tones. The red wines are characterized by red fruit and are full of fruity.",
+   "text": "Drenthe is the regional wine (PGI, landwijn) of this north-eastern Dutch province. The whites are fresh, with mostly green notes. The reds are full and fruity, marked by red fruit. All wines need at least 6.5% alcohol.\n\nStill, sparkling, quality sparkling and semi-sparkling wine may carry the name, the last with natural or added gas.\n\nThe limit is 90 hl/ha for white grapes and 75 hl/ha for red. The permitted grapes are those on the national list in the Dutch wine regulation of 2009.",
    "original": "Analytische kenmerken: De wijnen hebben een minimaal alcohol gehalte van 6,5% Vol Organoleptische kenmerken: De witte wijnen zijn fris, met vooral groene tonen. De rode wijnen worden gekenmerkt door rood fruit en zijn vol fruitig.",
    "lang": "nl",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -87,16 +87,17 @@
      "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
      "accessed": "2026-12-12",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PGI-NL-A0969_sd0.txt. Machine translation (Argos Translate, offline) of the official Dutch text; the original is shown alongside."
+     "note": "Text saved as pipeline/raw/specs/PGI-NL-A0969_sd0.txt. Summed up in English for this atlas from the official Dutch text; the original is shown alongside."
     }
-   ]
+   ],
+   "summary": true
   },
   "link": {
-   "text": "Data on the geographical area: A large part of Drenthe consists of Pleistocene deposits consisting of a fine sand deck with keileem within 120 cm. Northeast and east on the border with Groningen and in the southwest there are high bogs The sandback, which runs from Emmen to Groningen (a few meters above the surrounding ground) originated in the Ice Age vnl. from coarse to fine sand and weak silt clay (pot clay) The climate is characterised by: Average precipitation of 861 MM/year 1550 solar hours (Eeld) per year An average temperature of 9.4 C for one year, and in summer 16.4 C A difference between day and night temperature in September of 9.3 C Product data: The white wines are fresh, with mainly green tones. The red wines are characterized by red fruit and are full of fruity. Causal bandage: The climate makes it possible to achieve the stated yield, and a ripeness, which is reflected in a fresh white wine with green aromas, and red fruit for red wine.",
+   "text": "Much of the province is a cover of fine Ice Age sand with boulder clay less than 120 cm down. A sandy ridge runs from Emmen to Groningen, a few metres above the land around it. It also dates from the Ice Age and is mainly coarse to fine sand and slightly silty clay. Raised bog occurs in the north-east and east, towards Groningen, and in the south-west.\n\nWith a mean of 9.4 °C over the year and 16.4 °C in summer, Drenthe is the coolest of the twelve provinces by the figures in their official files. It has 861 mm of rain a year, 1,550 hours of sun, measured at Eelde, and 9.3 °C between day and night in September.\n\nThe official text links this climate to the permitted yield and to a ripeness that gives fresh whites with green aromas and reds with red fruit.",
    "original": "Gegevens over het geografische gebied: Een groot deel van Drenthe bestaat uit Pleistocene afzettingen bestaande uit een fijn zanddek met keileem binnen 120 cm. Noordoost en oost op de grens met Groningen en in het zuidwesten komt hoogveen voor De zandrug, die loopt van Emmen naar Groningen (enkele meter boven het omliggende maaiveld) ontstaan in de IJstijd bestaat vnl. uit grof tot fijn zand en zwak siltige klei (potklei) Het klimaat wordt gekenmerkt door: Een gemiddelde neerslag van 861 MM / jaar 1550 zonne-uren (Eelde) per jaar Een gemiddelde temperatuur van 9,4 C voor een jaar, en in de zomer 16,4 C Een verschil tussen de dag en nacht temperatuur in september van 9,3 C Gegevens van het product: De witte wijnen zijn fris, met vooral groene tonen. De rode wijnen worden gekenmerkt door rood fruit en zijn vol fruitig. Causaal verband: Het klimaat maakt het mogelijk om tot de vermelde opbrengst, en een rijpheid te komen, die tot uiting komt in een frisse witte wijn met groene aromas, en rood fruit voor de rode wijn.",
    "lang": "nl",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -104,9 +105,10 @@
      "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
      "accessed": "2026-12-12",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PGI-NL-A0969_sd0.txt. Machine translation (Argos Translate, offline) of the official Dutch text; the original is shown alongside."
+     "note": "Text saved as pipeline/raw/specs/PGI-NL-A0969_sd0.txt. Summed up in English for this atlas from the official Dutch text; the original is shown alongside."
     }
-   ]
+   ],
+   "summary": true
   }
  },
  "gaps": {
@@ -122,5 +124,22 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "De witte wijnen zijn fris, met vooral groene tonen. / De rode wijnen worden gekenmerkt door rood fruit en zijn vol",
+  "colours_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11487",
+   "title": "Technical file PGI-NL-A0969",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-23",
+   "tier": "official"
+  }
  }
 }

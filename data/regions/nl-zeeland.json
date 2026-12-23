@@ -75,11 +75,11 @@
  },
  "official_texts": {
   "wine": {
-   "text": "Analytical characteristics: The wines have a minimum alcohol content of 6.5% Full of Organoleptic characteristics: The white wines have fresh acids, are full of fruity with also green aromas. The red wines are characterized by red fruit and are full of fruity.",
+   "text": "Zeeland is the regional wine (PGI, landwijn) of the Dutch province on the south-west coast. The whites have fresh acidity and plenty of fruit, with green aromas too. The reds are full and fruity, led by red fruit. The minimum alcohol is 6.5%.\n\nIt can be a still wine, a sparkling or quality sparkling wine, or a semi-sparkling wine with natural or added gas.\n\nThe yield may reach 100 hl/ha for white grapes and 85 hl/ha for red. The permitted grapes are those on the national list in the Dutch wine regulation of 2009.",
    "original": "Analytische kenmerken: De wijnen hebben een minimaal alcohol gehalte van 6,5% Vol Organoleptische kenmerken: De witte wijnen hebben frisse zuren, zijn vol fruitig met ook groene aromas. De rode wijnen worden gekenmerkt door rood fruit en zijn vol fruitig.",
    "lang": "nl",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -87,16 +87,17 @@
      "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
      "accessed": "2026-12-12",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PGI-NL-A0963_sd0.txt. Machine translation (Argos Translate, offline) of the official Dutch text; the original is shown alongside."
+     "note": "Text saved as pipeline/raw/specs/PGI-NL-A0963_sd0.txt. Summed up in English for this atlas from the official Dutch text; the original is shown alongside."
     }
-   ]
+   ],
+   "summary": true
   },
   "link": {
-   "text": "Data on the geographical area: Mainly holeclay and sea sand deposits, often on a peat base Along the coast dune (sand) deposits with in it often a strip of sea sand mixed with clay or peat (so-called spirit soils) The climate is characterised by: An average precipitation is 825 MM / year 1739 Sun hours (Flissingen and Wilhelminadorp) ) / year An average temperature of 10.6 C for one year, and in summer 17.1 C A difference between day and night temperature in September of 7.5 C Product data: The white wines have fresh acids, are full of fruity with also green aromas. The red wines are characterized by red fruit and are full of fruity. Causal bandage: The climate makes it possible to achieve the stated yield, and a ripeness, which is reflected in a fresh full of fruity wine with also green notes, and red fruit for the red wine.",
+   "text": "The land is mainly clay and sand left by the sea, often with peat beneath. Along the coast run sand dunes, usually with a strip behind them where sea sand is mixed with clay or peat, known locally as geestgrond.\n\nZeeland is the sunniest and mildest of the twelve provinces by the figures in their official files: 1,739 hours of sun a year, measured at Vlissingen and Wilhelminadorp, and a mean of 10.6 °C. Summer averages 17.1 °C and rainfall 825 mm a year. September days are only 7.5 °C warmer than the nights.\n\nThe official text ties this climate to the permitted yield and to a ripeness that gives fresh, fruity whites with some green notes and reds with red fruit.",
    "original": "Gegevens over het geografische gebied: Voornamelijk holecene zeeklei-en zeezandafzettingen, vaak op een veenondergrond Langs de kust duin (zand) afzettingen met daarbinnen veelal een strook zeezand vermengd met klei of veen (zgn. geestgronden) Het klimaat wordt gekenmerkt door: Een gemiddelde neerslag is 825 MM / jaar 1739 Zonne-uren (Vlissingen en Wilhelminadorp) ) / jaar Een gemiddelde temperatuur van 10,6 C voor een jaar, en in de zomer 17,1 C Een verschil tussen de dag en nacht temperatuur in september van 7,5 C Gegevens van het product: De witte wijnen hebben frisse zuren, zijn vol fruitig met ook groene aromas. De rode wijnen worden gekenmerkt door rood fruit en zijn vol fruitig. Causaal verband: Het klimaat maakt het mogelijk om tot de vermelde opbrengst, en een rijpheid te komen, die tot uiting komt in een frisse vol fruitige wijn met ook groene tonen, en rood fruit voor de rode wijn.",
    "lang": "nl",
    "machine_translated": true,
-   "translated_by": "argos",
+   "translated_by": "editorial",
    "sources": [
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
@@ -104,9 +105,10 @@
      "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
      "accessed": "2026-12-12",
      "tier": "official",
-     "note": "Text saved as pipeline/raw/specs/PGI-NL-A0963_sd0.txt. Machine translation (Argos Translate, offline) of the official Dutch text; the original is shown alongside."
+     "note": "Text saved as pipeline/raw/specs/PGI-NL-A0963_sd0.txt. Summed up in English for this atlas from the official Dutch text; the original is shown alongside."
     }
-   ]
+   ],
+   "summary": true
   }
  },
  "gaps": {
@@ -122,5 +124,22 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "styles": {
+  "colours": [
+   "red",
+   "white"
+  ],
+  "eu_categories": [
+   "Wine"
+  ],
+  "colours_words": "De witte wijnen hebben frisse zuren, zijn vol fruitig met ook groene aromas. / De rode wijnen worden gekenmerkt door rood fruit en zijn vol",
+  "colours_source": {
+   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11209",
+   "title": "Technical file PGI-NL-A0963",
+   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+   "accessed": "2026-12-23",
+   "tier": "official"
+  }
  }
 }
