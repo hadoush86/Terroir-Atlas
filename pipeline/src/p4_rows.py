@@ -37,6 +37,7 @@ WCO_F = S('https://winecountryontario.ca/food-pairings/', 'Food pairings (genera
 WCO_V = S('https://winecountryontario.ca/signature-varieties/', 'Signature varieties', 'Wine Country Ontario')
 
 
+def EUR(n, title): return S(f'https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/{n}', title, 'European Commission, eAmbrosia')
 def WF(slug, name, part='grapes'): return S(f'https://winefolly.com/{part}/{slug}/', f'{name}: taste and food', 'Wine Folly', 'reliable')
 
 
@@ -199,7 +200,7 @@ put('es-calatayud', eat(own('Garnacha from Calatayud: Serrano ham with quince pa
 put('es-campo-de-borja',
     eat(trim('Locals pair it with roast lamb, or with chilindrón, a chicken and pepper stew.'), 'meat poultry'),
     taste=trim('Reds: ripe fruit and flowers, smooth and full. Whites and rosés: fresh and fruity.'), temp=ALL3)
-put('es-jumilla', food('Monastrell'), taste=trim('Reds: ripe black fruit, sometimes with a raisin note, powerful and firm. Rosés: fruity. Whites: moderately fruity, with some body.'), temp=ALL3)
+put('es-jumilla', food('Monastrell'), taste=own('Reds: fresh or ripe fruit; older ones add spice, balsam and a hint of oak. Rosés and whites: fruity and balanced. Sweet reds: candied and dried fruit.', EUR(26908, 'Jumilla: product specification (in Spanish)')), temp=ALL3)
 put('es-la-mancha', area=trim('The largest wine area with its own denomination in Spain, with about 164,500 hectares. It is a dry plain south of Madrid, about 700 metres high.', drop=('guiapenin',)))
 put('es-manchuela', food('Bobal'), temp=RED)
 put('es-utiel-requena', food('Bobal', after=' Dishes of the area include ajoarriero, a cod and garlic paste, and morteruelo, a warm meat pâté.'),
@@ -207,13 +208,13 @@ put('es-utiel-requena', food('Bobal', after=' Dishes of the area include ajoarri
 ROWS310['es-utiel-requena']['food']['src'].append(S('https://utielrequena.org/wp-content/uploads/2026/02/Libro-corporativo-DO-UR.pdf', 'Book of the denomination (in Spanish)', 'Consejo Regulador DO Utiel-Requena'))
 put('es-yecla',
     eat(own('Red Monastrell with gazpachos yeclanos, a local stew, or with rice, rabbit and snails. White or rosé with fried cheese and tomato.', S('https://www.spain.info/en/oenology/wine-route-yecla/', 'Yecla wine route', 'Turespaña (spain.info)'), S('https://turismo.yecla.es/wp-content/uploads/folleto_gastronomia_ES_2024_web.pdf', 'Food in Yecla, 2024 (in Spanish)', 'Yecla tourist office')), 'meat cheese'),
-    taste=trim('Reds: ripe fruit, sometimes raisin, warm and smooth. Rosés: fruity and fresh. Whites: fruity, with soft acidity.'), temp=ALL3)
+    taste=own('Reds: fruity, full and warm, with tannin but a smooth feel. Rosés: very fruity and fresh. For still whites, the rules describe only the colour.', EUR(29956, 'Yecla: product specification (in Spanish)')), temp=ALL3)
 
 # ================================================================ Italy
 CB = lambda slug, title: S(f'https://consorziobardolino.it/en/the-wines-of-the-consortium/{slug}/', title, 'Consorzio di Tutela Bardolino')
 put('it-abruzzo', food('Montepulciano', 'Trebbiano Toscano', after=' No food guide was found for Trebbiano Abruzzese.'),
     taste=own('Red: red fruit and spice. White Pecorino: fruity, flowery and fresh.', S('https://www.vinidabruzzo.it/wp-content/uploads/2024/04/ABRUZZO-o-DABRUZZO-DOC.pdf', 'Abruzzo DOC: rules (in Italian)', 'Consorzio Tutela Vini d’Abruzzo')), temp=BOTH)
-put('it-alto-adige', area=trim('Italy’s northernmost province, in the Alps. Vines climb from 200 to 1,000 metres, with about 300 sunny days a year.'))
+put('it-alto-adige', area=own('Italy’s northernmost wine area, sheltered by the Alps. Vines grow from 200 to 1,000 metres high, with about 300 sunny days a year.', S('https://www.bolzano-bozen.it/images/pdf/alto-adige-wines-leaf-through.pdf', 'Alto Adige wines (brochure, 2018)', 'Alto Adige Wine / IDM Südtirol')))
 put('it-bardolino',
     eat(own('Red: pasta with tomato, light white meat, fresh cheese, pizza and mild risotto. Chiaretto, the rosé: fish, risotto with herbs, grilled vegetables and spicy dishes.', BD := CB('bardolino', 'Bardolino'), CH := CB('chiaretto-di-bardolino', 'Chiaretto di Bardolino')), 'pasta poultry cheese seafood veg'),
     levels=trim('No ranks. Classico comes from six villages by Lake Garda and just behind it, Bardolino and Lazise among them. Since 2021, three sub-zones may stand on the label: La Rocca, Montebaldo and Sommacampagna.', CB('sottozone', 'The sub-zones')),
@@ -222,10 +223,10 @@ put('it-bardolino',
 SARD = S('https://www.sardegnaturismo.it/it/node/29001', 'Cannonau di Sardegna (in Italian)', 'Sardegna Turismo, Region of Sardinia')
 put('it-cannonau-di-sardegna',
     eat(own('Game, roast meat, pecorino and goat’s cheese.', SARD), 'meat cheese'),
-    grapes=trim('Cannonau, the same grape as Grenache.'),
+    grapes=trim('Cannonau, the same grape as Grenache.', EUR(24413, 'Cannonau di Sardegna: product specification (in Italian)')),
     levels=trim('One name for the whole island. Classico comes only from the provinces of Nuoro and Ogliastra. There is also a Riserva.'),
     style=trim('Warm reds with medium to full body, soft acidity and light tannins. A little is sweet or fortified.'),
-    taste=trim('Red berries, cherry and plum, with flowers and white pepper.'), temp=RED)
+    taste=own('Soft and full-bodied, with a savoury taste. The official sources name no single fruit.', SARD, EUR(24413, 'Cannonau di Sardegna: product specification (in Italian)')), temp=RED)
 put('it-cerasuolo-di-vittoria', food('Nero d’Avola', after=' No guide was checked for the blend with Frappato.'))
 COL = lambda slug, n: S(f'https://www.collio.it/en/vino/{slug}/', n, 'Consorzio Tutela Vini Collio')
 put('it-collio-goriziano', food('Friulano'), say=NO_SAY('Collio'),
@@ -345,7 +346,7 @@ put('au-eden-valley', food('Riesling', SHIRAZ, 'Cabernet Sauvignon'),
 put('au-mclaren-vale', food(SHIRAZ, 'Cabernet Sauvignon', 'Grenache'))
 HB = S('https://www.nzwine.com/media/19386/hawkes-bay.pdf', 'Hawke’s Bay: fact sheet', 'New Zealand Winegrowers')
 put('nz-gimblett-gravels', food('Merlot', 'Syrah', 'Cabernet Sauvignon'),
-    levels=trim('A trademark of the growers, not a registered wine name. At least 95% of the grapes must come from the area. The legal name around it is Hawke’s Bay.'),
+    levels=own('A trademark of the growers’ association, used only by its members. At least 95% of the grapes must come from the district, which lies in Hawke’s Bay.', S('https://thegimblettgravels.com/about-us/the-association/', 'The association and its rules', 'Gimblett Gravels Winegrowers Association'), HB),
     say=NO_SAY('Gimblett Gravels'),
     style=own('Bold reds with firm tannin from stony, well-drained soil. Merlot and Cabernet Sauvignon are blended, and Syrah is scented and elegant. The best keep well.', HB),
     taste=own('Syrah: ripe fruit and spice. Merlot: soft and fleshy. Cabernet Sauvignon: black cherry and blackcurrant.', HB))
@@ -379,7 +380,7 @@ ROWS310['za-constantia']['food']['src'].reverse()
 put('za-elgin', area=trim('A high, cool area about an hour east of Cape Town. It is one of the coolest wine areas of South Africa.', drop=('winesofelgin',)))
 HEM = S('https://www.wosa.co.za/WOSA-News/Blogs/Cape-Chatter/Hemel-en-Aarde-Past-Present-and-Future/', 'Hemel-en-Aarde: past, present and future', 'Wines of South Africa (WOSA)')
 put('za-hemel-en-aarde-valley',
-    area=trim('A valley behind the seaside town of Hermanus, close to the ocean. Cool breezes blow in. The Afrikaans name means “heaven and earth”.'),
+    area=own('A valley behind the seaside town of Hermanus, in the Walker Bay district. Ocean winds cool the vineyards. The Afrikaans name means “heaven and earth”.', S('https://www.wosa.co.za/WOSA-News/Blogs/Cape-Chatter/Finding-heaven-and-earth-in-the-Hemel-en-Aarde-Valley/', 'Finding heaven and earth in the Hemel-en-Aarde Valley', 'Wines of South Africa (WOSA)'), S('https://www.wosa.co.za/The-Industry/Winegrowing-Areas/Winelands-of-South-Africa/', 'Winelands of South Africa', 'Wines of South Africa (WOSA)')),
     grapes=own('Pinot Noir and Chardonnay lead: about 105 and 85 hectares in the three Hemel-en-Aarde wards together.', HEM),
     style=trim('Known for the two grapes of Burgundy, Pinot Noir and Chardonnay. The first vines came in 1975.', HEM))
 put('za-paarl', taste=taste('Shiraz', 'Cabernet Sauvignon', 'Chenin Blanc', table=CAPE))
@@ -415,24 +416,26 @@ put('gb-sussex', eat(guide('General guide for English wine. Sparkling: fish and 
 DIN = S('https://www.decanter.com/premium/an-introduction-to-indian-wine-533603/', 'An introduction to Indian wine', 'Decanter', 'reliable')
 put('in-karnataka', food('Cabernet Sauvignon', 'Syrah', 'Viognier'),
     area=trim('South-west India. The best-known vineyards are in the Nandi Hills, at about 920 metres near Bengaluru. Others are in the Hampi Hills.', DIN),
-    grapes=own('Shiraz and Cabernet Sauvignon stand out. Merlot, Chenin Blanc, Sauvignon Blanc and Chardonnay grow here too.', DIN),
-    style=own('Best known for red blends of Shiraz and Cabernet Sauvignon.', DIN),
-    taste=own('Reds: dark fruit. For whites, no checked source describes the taste of the region.', DIN), temp=BOTH)
+    grapes=guide('General guide from a wine magazine, not an official page: Shiraz and Cabernet Sauvignon stand out. Merlot, Chenin Blanc, Sauvignon Blanc and Chardonnay grow here too.', DIN),
+    style=guide('General guide from a wine magazine, not an official page: best known for red blends of Shiraz and Cabernet Sauvignon.', DIN),
+    taste=guide('General guide from a wine magazine, not an official page: Cabernet Sauvignon has raspberry, cherry and blackcurrant. Shiraz has blueberry and cherry, with a meaty note.', DIN), temp=BOTH)
 FAL = S('https://www.falstaff.com/en/nd/wines-from-the-indian-subcontinent-the-nashik-valley-in-maharashtra/', 'The Nashik Valley in Maharashtra', 'Falstaff', 'reliable')
 put('in-nashik', food('Chenin Blanc', 'Sauvignon Blanc', 'Syrah'),
-    area=own('Hills in the west of India, about 180 km from Mumbai, roughly 550 to 670 metres high on the Deccan Plateau.', DIN, FAL),
-    grapes=own('Chenin Blanc is the most important white. Sauvignon Blanc, Shiraz and Cabernet Sauvignon grow here too.', DIN),
-    style=own('Fresh, fruity wines. Many of the sparkling wines are based on Chenin Blanc.', DIN),
+    area=own('Hilly land in Maharashtra, in the west of India, with a cooler climate. Most of India’s wineries are here. A magazine puts the vineyards at about 550 to 670 metres.', S('https://agriexchange.apeda.gov.in/MarketReport/Wine_Production_and_Trade_Update_New_Delhi_India_8-7-2019.pdf', 'India: wine production and trade update, 2019', 'USDA Foreign Agricultural Service, on the site of APEDA, Government of India'), DIN, FAL),
+    grapes=guide('General guide from a wine magazine, not an official page: Chenin Blanc is the most important white. Sauvignon Blanc, Shiraz and Cabernet Sauvignon grow here too.', DIN),
+    style=guide('General guide from a wine magazine, not an official page: fresh, fruity wines. Many of the sparkling wines are based on Chenin Blanc.', DIN),
     taste=taste('Chenin Blanc', after=' Indian wine in general is fresh and full of fruit.'), temp=BOTH)
 ROWS310['in-nashik']['taste']['src'].append(DIN)
 
 # ================================================================ China, Japan
 DCH = S('https://www.decanter.com/sponsored/china-around-the-regions-540147/', 'China: around the regions (sponsored article)', 'Decanter', 'reliable')
+NXA = S('https://nynct.nx.gov.cn/zwgk/zfxxgkml/gsgg/202511/W020251125401549589728.pdf', 'Plan for the grape and wine sector of Ningxia, 2023 (in Chinese)', 'Department of Agriculture and Rural Affairs of Ningxia')
+XJG = S('https://gxt.xinjiang.gov.cn/gxt/gfxwj/201905/45c4f8f7b4d64fa096562f6df76d1b8a/files/%E6%96%B0%E7%96%86%E7%BB%B4%E5%90%BE%E5%B0%94%E8%87%AA%E6%B2%BB%E5%8C%BA%E8%91%A1%E8%90%84%E9%85%92%E4%BA%A7%E4%B8%9A%E5%8F%91%E5%B1%95%E8%A7%84%E5%88%92%282019-2025%E5%B9%B4%29.pdf', 'Plan for the wine sector of Xinjiang, 2019 to 2025 (in Chinese)', 'Government of Xinjiang')
 DNX = S('https://www.decanter.com/premium/ningxia-chinas-rapidly-emerging-fine-wine-region-535584', 'Ningxia: China’s rapidly emerging fine wine region', 'Decanter', 'reliable')
 put('cn-helanshan-dong-lu-pu-tao-jiu', food('Cabernet Sauvignon', 'Chardonnay', after=' No food guide was found for Marselan.'),
-    grapes=own('Cabernet Sauvignon leads many of the reds. Merlot, Marselan and Cabernet Gernischt follow, and Chardonnay is the main white.', DNX),
-    levels=own('Ningxia has ranked its wineries in steps since 2013, on the model of Bordeaux. In 2021, 57 wineries were ranked. The ranking is checked again every two years.', DNX, S('https://www.chinadaily.com.cn/a/202109/27/WS6151bd58a310cdd39bc6be42.html', 'Ningxia wineries ranked, 27 September 2021', 'China Daily', 'reliable')),
-    style=own('Mostly dry reds. Newer wines are gentler, with less new oak.', DNX),
+    grapes=own('About 90% red. The main reds are Cabernet Sauvignon, Cabernet Gernischt and Merlot. Whites include Chardonnay, Welschriesling and Riesling.', NXA),
+    levels=own('Ningxia ranks its wineries. The press says that the ranking began in 2013, on the model of Bordeaux, covered 57 wineries in 2021 and is checked every two years.', NXA, DNX, S('https://www.chinadaily.com.cn/a/202109/27/WS6151bd58a310cdd39bc6be42.html', 'Ningxia wineries ranked, 27 September 2021', 'China Daily', 'reliable')),
+    style=own('Mostly dry reds. The regional plan asks for more dry white and rosé.', NXA),
     taste=trim('Reds: rich, ripe and round. Whites: fresh and balanced.'))
 put('cn-huanren-bing-jiu', eat(guide('General guide for ice wine: fruit desserts, cheesecake, ice cream, Brie or Stilton cheese.', ICE), 'cheese'),
     grapes=trim('Vidal, a white grape.'), levels=trim('The rules know only one level.'))
@@ -441,11 +444,10 @@ put('cn-shacheng-pu-tao-jiu', food('Cabernet Sauvignon', after=' No food guide w
     area=trim('A basin about 700 metres high in Hebei province, along the Sanggan and Yang rivers.'),
     grapes=trim('Longyan (Dragon Eyes) is the main local grape. Marselan was first planted in China here. Many French grapes are allowed too.', DCH),
     style=trim('Whites are fresh, with rich fruit. Reds are full and firm. Rosés are soft and fruity.', like='grapes'))
-XJ = S('https://winefolly.com/deep-dive/a-primer-to-chinese-wine-regional-guide-with-maps/', 'A primer to Chinese wine, with maps', 'Wine Folly', 'reliable')
 put('cn-xinjiang', food('Cabernet Sauvignon', 'Chardonnay', after=' No food guide was found for Marselan.'),
-    area=own('The far north-west of China, with the largest vineyard area in the country. Much of it is very dry.', DCH),
-    grapes=own('Cabernet Sauvignon, Cabernet Franc and Chardonnay are the grapes named most.', XJ),
-    style=own('Very ripe grapes, high in sugar and low in acidity. Turpan and Hami, the driest part, are known for sweet wine.', XJ, DCH),
+    area=own('The far north-west of China, with about a third of the country’s wine grapes in 2018. The air is dry, with long sunshine and cool nights.', XJG),
+    grapes=own('Cabernet Sauvignon leads the reds, and Chardonnay leads the whites.', XJG),
+    style=own('The regional plan names dry wine for the Yanqi Basin, dry wine and ice wine for the Ili Valley, and sweet and dry wine for Turpan and Hami.', XJG),
     taste=none('no official page or wine magazine we checked describes the taste of Xinjiang wine as a whole.'))
 put('cn-yantai-pu-tao-jiu', food('Cabernet Sauvignon', ('Cabernet Gernischt', 'Carmenère'), 'Chardonnay', after=' Cabernet Gernischt is the same grape as Carmenère.'))
 put('jp-hokkaido',
@@ -468,9 +470,10 @@ CHA = S('https://swisswine.com/en/swiss-vineyards/wine-grapes/chasselas-en', 'Ch
 put('ch-lavaux',
     eat(own('Chasselas: cheese dishes such as fondue and raclette, lake fish, oysters, mussels and white meat.', CHA), 'cheese seafood poultry'),
     taste=own('Chasselas: apple, pear, citrus and lime blossom, light and elegant, with a mineral touch. Older wines can be nutty.', CHA), temp=own('Chasselas: 8–10 °C.', CHA))
+CYM = S('https://cyprus-mail.com/2026/12/09/what-to-pour-with-meze-a-course-by-course-guide-to-cypriot-wines', 'What to pour with meze: a course-by-course guide to Cypriot wines', 'Cyprus Mail', 'reliable')
 put('cy-koumandaria',
-    eat(trim('Hard salty cheese, dark chocolate, dried fruit and sweets with walnuts.'), 'cheese'),
-    glass=trim('A small glass.'), temp=trim('Lightly chilled. No checked source gives an official figure.'))
+    eat(guide('General guide from a newspaper, not a rule of the region: hard salty cheese, dark chocolate, dried fruit and sweets with walnuts.', CYM), 'cheese'),
+    glass=guide('General guide from a newspaper: a small glass.', CYM), temp=guide('General guide from a newspaper: lightly chilled. No official figure was found.', CYM))
 put('ge-kakheti-kakhuri', say=[{'text': 'Kakheti', 'ipa': '[kʼäχe̞tʰi] (Georgian)', 'easy': 'kah-kheh-tee (kh as in Scottish “loch”)', 'src': [WIKT('კახეთი')]}])
 put('hr-hrvatska-istra',
     eat(own('Malvazija: fresh fish and seafood. Teran: dry-cured ham, pasta with a sauce of local Boškarin beef, and meat dishes.', S('https://istra.hr/en/gourmet/800', 'Wines of Istria', 'Istria Tourist Board')), 'seafood pork pasta meat'), temp=BOTH)

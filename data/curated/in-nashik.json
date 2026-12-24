@@ -41,7 +41,7 @@
   "general": true
  },
  "style": {
-  "text": "Fresh, fruity wines. Many of the sparkling wines are based on Chenin Blanc.",
+  "text": "General guide from a wine magazine, not an official page: fresh, fruity wines. Many of the sparkling wines are based on Chenin Blanc.",
   "src": [
    {
     "url": "https://www.decanter.com/premium/an-introduction-to-indian-wine-533603/",
@@ -50,10 +50,11 @@
     "accessed": "2026-12-24",
     "tier": "reliable"
    }
-  ]
+  ],
+  "general": true
  },
  "grapes": {
-  "text": "Chenin Blanc is the most important white. Sauvignon Blanc, Shiraz and Cabernet Sauvignon grow here too.",
+  "text": "General guide from a wine magazine, not an official page: Chenin Blanc is the most important white. Sauvignon Blanc, Shiraz and Cabernet Sauvignon grow here too.",
   "src": [
    {
     "url": "https://www.decanter.com/premium/an-introduction-to-indian-wine-533603/",
@@ -62,7 +63,8 @@
     "accessed": "2026-12-24",
     "tier": "reliable"
    }
-  ]
+  ],
+  "general": true
  },
  "levels": {
   "text": "One protected name, Nashik Valley Wine, with no steps.",
@@ -77,8 +79,15 @@
   ]
  },
  "area": {
-  "text": "Hills in the west of India, about 180 km from Mumbai, roughly 550 to 670 metres high on the Deccan Plateau.",
+  "text": "Hilly land in Maharashtra, in the west of India, with a cooler climate. Most of India’s wineries are here. A magazine puts the vineyards at about 550 to 670 metres.",
   "src": [
+   {
+    "url": "https://agriexchange.apeda.gov.in/MarketReport/Wine_Production_and_Trade_Update_New_Delhi_India_8-7-2019.pdf",
+    "title": "India: wine production and trade update, 2019",
+    "publisher": "USDA Foreign Agricultural Service, on the site of APEDA, Government of India",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   },
    {
     "url": "https://www.decanter.com/premium/an-introduction-to-indian-wine-533603/",
     "title": "An introduction to Indian wine",
