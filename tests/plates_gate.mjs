@@ -11,7 +11,7 @@ const OK = { leaf: scale, cut: scale, teeth: scale, bunch: scale, dense: scale, 
   sinus: v => list(SINUS).includes(v), form: v => list(FORMS).includes(v), wings: v => [0, 1, 1.5, 2, 3, 3.5].includes(v), shape: v => list(SHAPES).includes(v) };
 const PART = { leaf: LEAF_TRAITS, bunch: BUNCH_TRAITS, berry: BERRY_TRAITS };
 const COLOURS = ['blanc', 'noir', 'rouge', 'rose', 'gris'];
-const bad = [], drawn = new Map(), n = { all: 0, part: 0, none: 0 };
+const bad = [], drawn = new Map(), n = { all: 0, part: 0, none: 0, form: 0, outline: 0 };
 let most = 0, bytes = 0;
 const sha = x => createHash('sha256').update(x).digest('hex');
 for (const f of fs.readdirSync(new URL('data/web/grape_plates/', root))) {
@@ -49,15 +49,17 @@ for (const f of fs.readdirSync(new URL('data/web/grape_plates/', root))) {
     const w = plateWords(name, colour, e.t, 'VIVC'), text = `${w.begin} ${w.expert} ${w.typical}`;
     if (!w.begin.startsWith('Illustration painted for this app, not a photo.') || /undefined|NaN/.test(text)) say('caption is broken');
     if (TRAITS.some(k => !(k in e.t)) !== !!w.typical) say('caption hides what is only typical');
-    // the one-line Beginner caption names every part, and the leaf outline, that is typical and not this grape's own
-    const told = w.begin.split('.').filter(x => /typical/.test(x) || /So is the outline/.test(x)).join('.'), sourced = partsSourced(e.t);
+    // the one-line Beginner caption names every part, the leaf outline and the bunch shape, when typical and not this grape's own
+    const told = w.begin.split('.').filter(x => /typical/.test(x)).join('.'), sourced = partsSourced(e.t);
     for (const part of ['leaf', 'bunch', sourced.length ? 'berries' : 'berry shape']) if (!sourced.includes(part) && !told.includes(part)) say(`caption does not say the ${part} is typical`);
     if (sourced.includes('leaf') && !('blade' in e.t) && !('lobes' in e.t) && !/outline of the leaf/.test(told)) say('caption does not say the leaf outline is typical');
+    if (sourced.includes('bunch') && !('form' in e.t) && !/shape of the bunch/.test(told)) say('caption does not say the bunch shape is typical');
+    if (!('form' in e.t)) n.form++; if (!('blade' in e.t) && !('lobes' in e.t)) n.outline++;
     const same = sha(b); if (drawn.has(same)) say(`same picture as ${drawn.get(same)}`);
     drawn.set(same, id); most = Math.max(most, b.length); bytes += b.length;
     const p = partsSourced(e.t).length; n[p === 3 ? 'all' : p ? 'part' : 'none']++;
   }
 }
 for (const f of fs.readdirSync(new URL('app/img/plates/', root))) if (![...drawn.values()].includes(f.replace(/\.webp$/, ''))) bad.push(`${f}: picture without an entry in data/web/grape_plates`);
-console.log(`plates: ${drawn.size} painted; leaf, bunch and berries sourced ${n.all}, partly ${n.part}, typical only ${n.none}; heaviest ${Math.round(most / 1000)} KB, average ${Math.round(bytes / drawn.size / 1000)} KB`);
+console.log(`plates: ${drawn.size} painted; leaf, bunch and berries sourced ${n.all}, partly ${n.part}, typical only ${n.none}; typical bunch shape ${n.form}, typical leaf outline ${n.outline}; heaviest ${Math.round(most / 1000)} KB, average ${Math.round(bytes / drawn.size / 1000)} KB`);
 if (bad.length) { console.error(bad.join('\n')); process.exit(1); }

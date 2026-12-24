@@ -55,11 +55,13 @@ export function plateAlt(name, colour, own) {
 export function plateWords(name, colour, own, colourFrom) {
   const parts = partsSourced(own), miss = guessed(own), typical = ['leaf', 'bunch', 'berries'].filter(n => !parts.includes(n));
   const lead = 'Illustration painted for this app, not a photo.', be = a => a.length > 1 || a[0] === 'berries';
-  // a leaf known only by its size or teeth still has a typical outline, and the caption says so
-  const outline = parts.includes('leaf') && own.blade === undefined && own.lobes === undefined;
+  // a leaf known only by its size or teeth still has a typical outline, and a bunch known only by its size a typical shape: the caption says so
+  const outline = parts.includes('leaf') && own.blade === undefined && own.lobes === undefined, form = parts.includes('bunch') && own.form === undefined;
+  const drawn = [outline && 'the outline of the leaf', form && 'the shape of the bunch'].filter(Boolean), cap = t => t[0].toUpperCase() + t.slice(1);
+  const also = drawn.length ? ` ${cap(and(drawn))} ${be(drawn) ? 'are' : 'is'}${typical.length ? ' typical too.' : ' typical of a grapevine, not of this grape.'}` : '';
   const begin = !parts.length ? `${lead} Only the berry colour is that of ${name}: no official description of its shape was found, so the leaf, the bunch and the berry shape are typical of a grapevine, not of this grape.`
-    : typical.length ? `${lead} The ${and(parts)} follow${be(parts) ? '' : 's'} an official description or photo of ${name}. The ${and(typical)} ${be(typical) ? 'are' : 'is'} typical of a grapevine, not of this grape.${outline ? ' So is the outline of the leaf.' : ''}`
-      : `${lead} Leaf, bunch and berries follow official descriptions or photos of ${name}.${outline ? ' The outline of the leaf is typical of a grapevine, not of this grape.' : miss.length ? ' Details they leave out are painted as typical for a grapevine.' : ''}`;
+    : typical.length ? `${lead} The ${and(parts)} follow${be(parts) ? '' : 's'} an official description or photo of ${name}. The ${and(typical)} ${be(typical) ? 'are' : 'is'} typical of a grapevine, not of this grape.${also}`
+      : `${lead} Leaf, bunch and berries follow official descriptions or photos of ${name}.${also || (miss.length ? ' Details they leave out are painted as typical for a grapevine.' : '')}`;
   const rows = [['Leaf', LEAF_TRAITS], ['Bunch', BUNCH_TRAITS], ['Berries', BERRY_SAID]].map(([n, k]) => [n, listed(own, k)]).filter(([, a]) => a.length).map(([n, a]) => `${n}: ${a.join(', ')}.`);
   return { begin, expert: `${rows.join(' ')}${rows.length ? ' ' : ''}Berry colour: ${COLOUR[colour]} (${colourFrom}).`, typical: miss.length ? `Painted as typical, no source found: ${miss.join(', ')}.` : '' };
 }
