@@ -13,8 +13,18 @@
   "register_id": "PDO-IT-A0236",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1970,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+     "title": "Disciplinare di produzione: Greco di Tufo (in Italian)",
+     "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+     "accessed": "2026-12-24",
+     "tier": "official"
+    }
+   ],
+   "note": "DOC created by the decree of 26 March 1970. DOCG since the decree of 18 July 2003."
   },
   "governing_body": null,
   "eu_protection_date": "1973-09-18",
@@ -27,6 +37,20 @@
    "accessed": "2026-12-12",
    "tier": "official",
    "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  },
+  "spec_version": {
+   "text": "Disciplinare as last changed by the decree of 13 October 2020",
+   "year": 2020,
+   "sources": [
+    {
+     "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+     "title": "Disciplinare di produzione: Greco di Tufo (in Italian)",
+     "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+     "accessed": "2026-12-24",
+     "tier": "official"
+    }
+   ],
+   "note": "The version on the page of the Italian ministry on 24 December 2026."
   }
  },
  "identity_sources": [
@@ -84,7 +108,7 @@
    "greco"
   ],
   "unresolved": [],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It names Greco without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
+  "note": "At least 85% Greco. Coda di Volpe may make up the other 15%.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -117,16 +141,14 @@
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [
-   "greco",
-   "coda-di-volpe-bianca"
+   "greco"
   ],
   "principal_source": {
-   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-   "title": "eAmbrosia single document PDO-IT-A0236",
-   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
-   "accessed": "2026-12-13",
-   "tier": "official",
-   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0236_sd0.txt."
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Disciplinare di produzione: Greco di Tufo (in Italian)",
+   "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+   "accessed": "2026-12-24",
+   "tier": "official"
   },
   "principal_unresolved": [],
   "named_as": {
@@ -148,9 +170,44 @@
   "rules": {
    "max_yield_kg_ha": 10000.0,
    "min_planting_density_vines_ha": 2500.0,
-   "irrigation": "allowed"
+   "irrigation": "allowed",
+   "min_alcohol": "11.5%; 12% for Riserva and sparkling wine",
+   "max_yield_hl_ha": 70.0,
+   "irrigation_source": {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinare di produzione: Greco di Tufo (in Italian)",
+    "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   },
+   "ageing": [
+    {
+     "term": "Riserva",
+     "rule": "At least 12 months from 1 November of the harvest year"
+    },
+    {
+     "term": "Spumante",
+     "rule": "At least 18 months in bottle on the yeast"
+    },
+    {
+     "term": "Spumante Riserva",
+     "rule": "At least 36 months in bottle on the yeast"
+    },
+    {
+     "term": "Yield",
+     "rule": "At most 10,000 kg of grapes per hectare"
+    }
+   ],
+   "note": "Hillside vineyards only, with at least 2,500 vines per hectare. At most 70 litres of wine from 100 kg of grapes, or 70 hl per hectare. The wine must be made in the province of Avellino. Watering the vines is allowed only in an emergency."
   },
   "sources": [
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinare di produzione: Greco di Tufo (in Italian)",
+    "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   },
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
     "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
@@ -170,6 +227,14 @@
    "translated_by": "editorial",
    "sources": [
     {
+     "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+     "title": "Disciplinare di produzione: Greco di Tufo (in Italian)",
+     "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+     "accessed": "2026-12-24",
+     "tier": "official",
+     "note": "The figures in the English were checked against this version. The Italian shown is from the older EU document below."
+    },
+    {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
      "title": "eAmbrosia single document PDO-IT-A0236",
      "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
@@ -188,6 +253,14 @@
    "translated_by": "editorial",
    "sources": [
     {
+     "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+     "title": "Disciplinare di produzione: Greco di Tufo (in Italian)",
+     "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+     "accessed": "2026-12-24",
+     "tier": "official",
+     "note": "The figures in the English were checked against this version. The Italian shown is from the older EU document below."
+    },
+    {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
      "title": "eAmbrosia single document PDO-IT-A0236",
      "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
@@ -200,20 +273,34 @@
   }
  },
  "gaps": {
-  "items": [
+  "items": [],
+  "checks": [],
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "The vineyards lie along the river Sabato, once the land of the Samnites. Montefusco took a toll on wine in 1592, and in 1704 vines covered 61% of one estate surveyed here. Sulphur mines opened at Tufo in the 1800s, and the sulphur helped to protect the vines from disease. A railway built through the valley became known as the wine railway. The DOC came in 1970 and the DOCG in 2003.",
+  "key_dates": [
    {
-    "what": "Grape names not linked to a variety",
-    "names": [
-     "Greco Bianco"
-    ],
-    "why": "Named as a main grape, but it fits no single variety in the atlas grape list."
+    "year": 1592,
+    "event": "Montefusco takes a toll on wine"
    },
    {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
+    "year": 1970,
+    "event": "Greco di Tufo becomes a DOC (26 March)"
+   },
+   {
+    "year": 2003,
+    "event": "It becomes a DOCG (18 July)"
    }
   ],
-  "checks": [],
-  "checked": "2026-12-15"
+  "sources": [
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinare di produzione: Greco di Tufo (in Italian)",
+    "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   }
+  ]
  }
 }

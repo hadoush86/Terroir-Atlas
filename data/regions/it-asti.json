@@ -13,8 +13,18 @@
   "register_id": "PDO-IT-A1396",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1967,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+     "title": "Disciplinare di produzione: Asti (in Italian)",
+     "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+     "accessed": "2026-12-24",
+     "tier": "official"
+    }
+   ],
+   "note": "DOC created by the decree of 9 July 1967. DOCG since the decree of 29 November 1993."
   },
   "governing_body": null,
   "eu_protection_date": "1973-09-18",
@@ -27,6 +37,20 @@
    "accessed": "2026-12-12",
    "tier": "official",
    "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  },
+  "spec_version": {
+   "text": "Disciplinare as last changed by the decree of 13 March 2026",
+   "year": 2026,
+   "sources": [
+    {
+     "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+     "title": "Disciplinare di produzione: Asti (in Italian)",
+     "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+     "accessed": "2026-12-24",
+     "tier": "official"
+    }
+   ],
+   "note": "The version on the page of the Italian ministry on 24 December 2026."
   }
  },
  "identity_sources": [
@@ -84,7 +108,7 @@
    "brachetto"
   ],
   "unresolved": [],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Piemonte in a minor share, which are not listed here. It also names Moscato without saying which variety, so it could not be matched to one grape. Main grapes as the single document lists them.",
+  "note": "White Asti and Moscato d’Asti are at least 97% Moscato Bianco. Rosé Asti adds 10 to 30% Brachetto.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -119,12 +143,11 @@
    "muscat-a-petits-grains-blancs"
   ],
   "principal_source": {
-   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-   "title": "eAmbrosia single document PDO-IT-A1396",
-   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
-   "accessed": "2026-12-13",
-   "tier": "official",
-   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1396_sd0.txt."
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Disciplinare di produzione: Asti (in Italian)",
+   "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+   "accessed": "2026-12-24",
+   "tier": "official"
   },
   "proportion_rules": {
    "text": "Articolo 2 Base ampelografica 1. I vini designati con la Denominazione di Origine Controllata e Garantita «Asti» o «Asti» spumante, «Asti» o «Asti» spumante metodo classico (metodo tradizionale), «Moscato d’Asti», «Moscato d’Asti» vendemmia tardiva, devono essere ottenuti da uve provenienti da vigneti composti per non meno del 97% dal vitigno Moscato bianco e per il restante 3% provenienti da vitigni a bacca bianca aromatici idonei alla coltivazione nella Regione Piemonte. 2. I vini designati con la Denominazione di Origine Controllata e Garantita «Asti» o «Asti» spumante rosato o rosé e «Asti» o «Asti» spumante metodo classico (metodo tradizionale) rosato o rosé devono essere ottenuti, in ambito aziendale, dalla seguente composizione ampelografica: uve del vitigno Moscato bianco da un minimo del 70% fino ad un massimo del 90%; uve da vitigno Brachetto da un minimo del 10% fino ad un massimo del 30%. 3. Il prodotto destinato alla pratica disciplinata dal successivo articolo 5, comma 11, per ottenere i vini 2 «Asti» spumante rosé, deve essere ottenuto dalle uve provenienti da vigneti costituiti dal vitigno Brachetto e da vigneti costituiti dal vitigno Moscato, ubicati all’interno dell’area di produzione di cui all’articolo 3 e idonei a essere iscritti alla denominazione. Tali vigneti devono rispondere alle caratteristiche di cui al successivo articolo 4.",
@@ -139,9 +162,44 @@
   "rules": {
    "max_yield_kg_ha": 10000.0,
    "min_planting_density_vines_ha": 4000.0,
-   "irrigation": "allowed"
+   "irrigation": "allowed",
+   "min_alcohol": "counted with the sugar left in the wine: 11.5% for Asti, 12% for metodo classico, 11% for Moscato d’Asti and 14% for late harvest. Moscato d’Asti holds 4.5 to 6.5% actual alcohol",
+   "max_yield_hl_ha": 75.0,
+   "irrigation_source": {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinare di produzione: Asti (in Italian)",
+    "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   },
+   "ageing": [
+    {
+     "term": "Asti",
+     "rule": "At least one month in the making"
+    },
+    {
+     "term": "Metodo classico",
+     "rule": "At least 9 months in bottle on the yeast"
+    },
+    {
+     "term": "Moscato d’Asti vendemmia tardiva",
+     "rule": "At least one year"
+    },
+    {
+     "term": "Yield",
+     "rule": "At most 10,000 kg of Moscato per hectare, and 8,000 of Brachetto"
+    }
+   ],
+   "note": "Hillside vineyards only, with at least 4,000 vines per hectare. At most 75 litres of wine from 100 kg of grapes, or 75 hl per hectare; 50 litres for the late harvest. Moscato d’Asti may hold at most 2.5 bar of pressure. Two subzones, Santa Vittoria d’Alba and Strevi, have stricter rules of their own. Watering the vines is allowed only in an emergency."
   },
   "sources": [
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinare di produzione: Asti (in Italian)",
+    "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   },
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
     "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
@@ -160,6 +218,14 @@
    "machine_translated": true,
    "translated_by": "editorial",
    "sources": [
+    {
+     "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+     "title": "Disciplinare di produzione: Asti (in Italian)",
+     "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+     "accessed": "2026-12-24",
+     "tier": "official",
+     "note": "The Italian shown is from the older EU document below, which knows only sweet Asti. The rule book in force lets Asti run from bone dry to sweet."
+    },
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
      "title": "eAmbrosia single document PDO-IT-A1396",
@@ -180,6 +246,14 @@
    "translated_by": "editorial",
    "sources": [
     {
+     "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+     "title": "Disciplinare di produzione: Asti (in Italian)",
+     "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+     "accessed": "2026-12-24",
+     "tier": "official",
+     "note": "The Italian shown is from the older EU document below, which knows only sweet Asti. The rule book in force lets Asti run from bone dry to sweet."
+    },
+    {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
      "title": "eAmbrosia single document PDO-IT-A1396",
      "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
@@ -192,13 +266,34 @@
   }
  },
  "gaps": {
-  "items": [
+  "items": [],
+  "checks": [],
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "Asti and Moscato d’Asti became a DOC in 1967 and a DOCG in 1993. The vines cover more than 10,000 hectares of hills in 51 towns and villages. A quarter of them stand on slopes steeper than 30%. The rule book of March 2026 lets sparkling Asti run from bone dry (pas dosé) to sweet, white or rosé.",
+  "key_dates": [
    {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
+    "year": 1967,
+    "event": "Asti becomes a DOC (9 July)"
+   },
+   {
+    "year": 1993,
+    "event": "It becomes a DOCG (29 November)"
+   },
+   {
+    "year": 2026,
+    "event": "The rule book in force is published (March)"
    }
   ],
-  "checks": [],
-  "checked": "2026-12-15"
+  "sources": [
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinare di produzione: Asti (in Italian)",
+    "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   }
+  ]
  }
 }

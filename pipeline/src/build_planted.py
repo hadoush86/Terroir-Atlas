@@ -17,10 +17,12 @@ for f in sorted((ROOT / 'data/typical').glob('*.json')):
 names = {v[0].lower(): k for k, v in json.loads((ROOT / 'data/web/grapes.json').read_text()).items()}
 names['shiraz'] = 'syrah'  # Australia's name for Syrah (VIVC synonym)
 names['meunier'] = 'pinot-meunier'  # Champagne's name for Pinot Meunier (VIVC synonym)
+names['moscato bianco'] = 'muscat-a-petits-grains-blancs'  # Italy's name for it (VIVC synonym)
+names['inzolia'] = 'ansonica'  # Sicily's name for Ansonica (VIVC synonym)
 import re
 for f in sorted((ROOT / 'data/curated').glob('*.json')):
     c = json.loads(f.read_text())
-    if c.get('kind') == 'legal' or c['id'] == 'it-prosecco':  # Prosecco is listed below with its sourced share, as published
+    if c.get('kind') == 'legal' or c['id'] in ('it-prosecco', 'it-conegliano-valdobbiadene-prosecco'):  # both are listed below with its sourced share, as published
         continue
     for n in re.split(r'[,;()]| and ', c.get('grape', '')):
         gid = names.get(n.strip().lower())

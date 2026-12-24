@@ -4338,6 +4338,150 @@ C['fr-puligny-montrachet'].update({
     'producers': NO_TIERS8('Puligny-Montrachet'),
 })
 
+# ---------------------------------------------------------------- Tier 5, third nine: Italy (24 Dec 2026)
+import t5_italy as t5i
+S24 = lambda url, title, pub, tier='official': dict(S5(url, title, pub, tier), accessed='2026-12-24')
+IT_WP = lambda page, name: S24(f'https://en.wikipedia.org/wiki/{page}', f'{name} (pronunciation)', 'Wikipedia (CC BY-SA 4.0)', 'reliable')
+IT_SAY = lambda text, ipa, easy, page, name: [{'text': text, 'ipa': ipa, 'easy': easy, 'src': [IT_WP(page, name)]}]
+IT_NOSAY = lambda text, page, name: [dict(x, src=[dict(s, accessed='2026-12-24') for s in x['src']]) for x in NOSAY3(text, page, name)]
+TOS_B = S24('https://prodtrad.regione.toscana.it/spaw2/uploads/files/TOSCANA%20TERRA%20DI%20VINI%20WEB.pdf', 'Toscana, terra di vini (booklet, 2019, in Italian)', 'Regione Toscana')
+SG_PL = S24('https://sangimignano.com/en/the-wine-of-san-gimignano', 'The wine of San Gimignano', 'Pro Loco San Gimignano (tourist office)')
+LMR_AS = S24('https://www.visitlmr.it/en/vini/asti-docg', 'Asti DOCG', 'Ente Turismo Langhe Monferrato Roero')
+VCON = S24('https://www.visitconegliano.it/en/conegliano/traditional-products/prosecco-docg-of-conegliano-and-valdobbiadene/', 'Prosecco DOCG of Conegliano and Valdobbiadene', 'Visit Conegliano (tourist office of the town)')
+ITALIA = S24('https://www.italia.it/it/puglia/cosa-fare/itinerario-da-taranto-a-manduria', 'From Taranto to Manduria (in Italian)', 'Italia.it (national tourism site of Italy)')
+SIC_V = S24('https://www.visitsicily.info/en/itinerario/western-sicily-wines/', 'Western Sicily wines', 'Regione Siciliana, Department of Tourism')
+SIC_S = S24('https://stradavinomarsala.it/i-vini/', 'The wines (in Italian)', 'Strada del vino di Marsala')
+IRP_V = S5('https://consorziovinidirpinia.it/vini/fiano-di-avellino-docg-vino/', 'Fiano di Avellino DOCG (in Italian)', 'Consorzio Tutela Vini d’Irpinia')
+IRP_F = S5('https://consorziovinidirpinia.it/guide/abbinamenti-fiano-di-avellino-docg/', 'Fiano di Avellino: food pairings (in Italian)', 'Consorzio Tutela Vini d’Irpinia')
+IT_OLD = lambda name, src='a Campania Region booklet whose list dates from 2003': {'tiers': [], 'note': f'Tiers not given: no official ranking of {name} estates exists. The names under “Producers to know” come from {src}, and are unranked.'}
+IT_NOGL = lambda name: NA(f'Not available: no checked source gives a glass for {name}.')
+
+C['it-bolgheri'] = {
+    'checked': '2026-12-24', 'wine': 'Bolgheri', 'colour': 'Red, white and rosé', 'grape': 'Cabernet Sauvignon, Merlot, Cabernet Franc',
+    'say': IT_SAY('Bolgheri', '/ˈbolgeri/ (Italian)', 'BOL-geh-ree', 'Bolgheri', 'Bolgheri'),
+    'taste': {'text': 'The red is dry, full, robust and balanced, says the Tuscany Region. Its sources name no fruit. The whites are fine and delicate.', 'src': [TOS_B, t5i.BO]},
+    'style': {'text': 'Best known for dry, full reds from French grapes grown near the Tuscan coast. Dry whites and rosé are made too.', 'src': [t5i.BO, TOS_B]},
+    'grapes': {'text': 'Reds and rosé: Cabernet Sauvignon, Merlot and Cabernet Franc in any mix, with up to half Syrah or half Sangiovese. Whites: Vermentino, Sauvignon and Viognier.', 'src': [t5i.BO]},
+    'levels': {'text': 'Bolgheri Rosso and, one step up, Superiore, aged for at least two years, one of them in oak. Bolgheri Sassicaia is a separate name.', 'src': [t5i.BO]},
+    'area': {'text': 'One town, Castagneto Carducci, between the sea and hills of 250 to 400 metres. Mild and rather dry, with 27 kinds of soil on record.', 'src': [t5i.BO]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': RED_DECANT, 'age': NO_AGE9('Bolgheri'),
+    'food': {'text': 'The red goes with white and red meat, and best of all with Florentine steak, says the Tuscany Region.', 'src': [TOS_B]}, 'foods': ['meat', 'poultry'],
+    'try': [{'id': 'it-bolgheri-sassicaia', 'why': 'The famous single estate, now a name of its own'}, {'id': 'it-carmignano', 'why': 'Another Tuscan red with a share of Cabernet'}, {'id': 'it-vino-nobile-di-montepulciano', 'why': 'Tuscany’s local grape, Sangiovese, instead of French ones'}],
+    'producers': NO_TIERS8('Bolgheri'),
+}
+C['it-vino-nobile-di-montepulciano'] = {
+    'checked': '2026-12-24', 'wine': 'Vino Nobile di Montepulciano', 'colour': 'Red only', 'grape': 'Sangiovese',
+    'say': IT_SAY('Montepulciano', '/ˌmontepulˈtʃaːno/ (Italian)', 'mon-teh-pool-CHAH-noh', 'Montepulciano', 'Montepulciano'),
+    'taste': {'text': 'Sour cherry, violet and spice, with a dry, lasting finish and sometimes a touch of wood.', 'src': [t5i.VN, TOS_B]},
+    'style': {'text': 'Dry red, ruby turning garnet with age. Firmly built and balanced, with tannin that you notice.', 'src': [t5i.VN]},
+    'grapes': {'text': 'At least 70% Sangiovese, called Prugnolo Gentile here. The grape called Montepulciano is a different one.', 'src': [t5i.VN]},
+    'levels': {'text': 'Vino Nobile is aged for at least two years, Riserva for three. Pieve, the newest type, is also aged for three and names a part of the area.', 'src': [t5i.VN]},
+    'area': {'text': 'Hills of 250 to 600 metres around the town of Montepulciano, in the south-east of Tuscany.', 'src': [t5i.VN]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': RED_DECANT,
+    'age': {'text': 'Keeps well, says the rule book, thanks to its firm tannin. It gives no number of years.', 'src': [t5i.VN]},
+    'food': {'text': 'Red meat, roasts and aged cheese, says the Tuscany Region.', 'src': [TOS_B]}, 'foods': ['meat', 'cheese'],
+    'try': [{'id': 'it-rosso-di-montepulciano', 'why': 'The younger, simpler red from the same hills'}, {'id': 'it-brunello-di-montalcino', 'why': 'Pure Sangiovese, aged for longer'}, {'id': 'it-chianti-classico', 'why': 'Sangiovese from further north'}],
+    'producers': IT_OLD('Vino Nobile di Montepulciano', 'the growers’ consortium’s tasting catalogue of 2024'),
+}
+C['it-vernaccia-di-san-gimignano'] = {
+    'checked': '2026-12-24', 'wine': 'Vernaccia di San Gimignano', 'colour': 'White only', 'grape': 'Vernaccia di San Gimignano',
+    'say': IT_SAY('San Gimignano', '/san dʒimiɲˈɲaːno/ (Italian)', 'san jee-mee-NYAH-noh', 'San_Gimignano', 'San Gimignano'),
+    'taste': {'text': 'Delicate, with light fruit and flowers and often a taste of almond at the end. Age can bring mineral notes such as flint.', 'src': [t5i.VE, SG_PL]},
+    'style': {'text': 'Dry white, straw yellow with golden glints that deepen with age. Balanced and savoury.', 'src': [t5i.VE]},
+    'grapes': {'text': 'At least 85% Vernaccia di San Gimignano. Other white grapes may make up the rest, with at most 10% Sauvignon and Riesling.', 'src': [t5i.VE]},
+    'levels': {'text': 'One name with the top Italian rank, DOCG. Riserva is aged for at least 11 months, then 3 more in bottle.', 'src': [t5i.VE]},
+    'area': {'text': 'Hills around the town of San Gimignano, in the province of Siena, with vines at 70 to 500 metres.', 'src': [t5i.VE]},
+    'temp': WHITE_TEMP, 'glass': WHITE_GLASS, 'decant': NO_DEC9('Vernaccia di San Gimignano'),
+    'age': {'text': 'Can age, says the rule book, and gains mineral notes as it does. It gives no number of years.', 'src': [t5i.VE]},
+    'food': {'text': 'Fish, white meat, vegetables, Tuscan ham and ribollita, a thick bread and vegetable soup. The Tuscany Region adds fried food, eggs, and fresh or medium-aged cheese.', 'src': [SG_PL, TOS_B]}, 'foods': ['seafood', 'poultry', 'veg', 'cheese'],
+    'try': [{'id': 'it-chianti-classico', 'why': 'The red from the hills to the east'}, {'id': 'it-verdicchio-dei-castelli-di-jesi', 'why': 'Another dry white of central Italy'}, {'id': 'it-soave', 'why': 'A dry white from the north'}],
+    'producers': NO_TIERS8('Vernaccia di San Gimignano'),
+}
+C['it-asti'] = {
+    'checked': '2026-12-24', 'wine': 'Asti and Moscato d’Asti', 'colour': 'White, sparkling or lightly fizzy; a little rosé', 'grape': 'Moscato Bianco',
+    'say': IT_SAY('Asti', '/ˈasti/ (Italian)', 'AH-stee', 'Asti', 'Asti'),
+    'taste': {'text': 'Aromatic, fine and gently sweet, with the scent of the Moscato grape and of flowers.', 'src': [LMR_AS, t5i.AS]},
+    'style': {'text': 'Asti is sparkling, from very dry to sweet, though sweet is the classic style. Moscato d’Asti is sweet, still or only lightly fizzy, and low in alcohol.', 'src': [t5i.AS]},
+    'grapes': {'text': 'At least 97% Moscato Bianco. The rosé mixes it with 10 to 30% Brachetto.', 'src': [t5i.AS]},
+    'levels': {'text': 'One name with the top Italian rank, DOCG, for two wines, Asti and Moscato d’Asti. There is also a late harvest wine, aged for at least a year.', 'src': [t5i.AS]},
+    'area': {'text': 'Fifty-one towns in the provinces of Asti, Cuneo and Alessandria, in Piedmont. Vines stand at 150 to 600 metres, some on very steep slopes.', 'src': [t5i.AS]},
+    'temp': {'text': '6–8 °C.', 'src': [LMR_AS]}, 'glass': {'text': 'A goblet, says the local tourist board.', 'src': [LMR_AS]},
+    'decant': NO_DEC9('Asti'), 'age': NO_AGE9('Asti'),
+    'food': {'text': 'Fresh or dry pastries, above all hazelnut cake and maize biscuits (paste di meliga).', 'src': [LMR_AS]}, 'foods': [],
+    'try': [{'id': 'it-canelli', 'why': 'Moscato from the heart of the area, now a name of its own'}, {'id': 'it-brachetto-d-acqui', 'why': 'A sweet, fizzy red from next door'}, {'id': 'it-prosecco', 'why': 'A drier, less scented sparkling wine'}],
+    'producers': NO_TIERS8('Asti'),
+}
+C['it-conegliano-valdobbiadene-prosecco'] = {
+    'checked': '2026-12-24', 'wine': 'Conegliano Valdobbiadene Prosecco', 'colour': 'White, nearly always sparkling', 'grape': 'Glera',
+    'say': [{'text': 'Conegliano', 'ipa': '/koneʎˈʎaːno/ (Italian)', 'easy': 'koh-neh-LYAH-noh', 'src': [IT_WP('Conegliano', 'Conegliano')]},
+            {'text': 'Valdobbiadene', 'ipa': '/ˌvaldobˈbjaːdene/ (Italian)', 'easy': 'val-dohb-BYAH-deh-neh', 'src': [IT_WP('Valdobbiadene', 'Valdobbiadene')]}],
+    'taste': {'text': 'White fruit, white and acacia flowers and a hint of citrus. Light, with lively acidity.', 'src': [t5i.CV, VCON]},
+    'style': {'text': 'More than nine bottles in ten are sparkling, from very dry to fairly sweet. Lightly fizzy and still wines are made too.', 'src': [t5i.CV]},
+    'grapes': {'text': 'At least 85% Glera. Old local grapes such as Verdiso, Bianchetta and Perera may join it.', 'src': [t5i.CV]},
+    'levels': {'text': 'Superiore is the sparkling wine. Rive names one steep village site or hamlet. Superiore di Cartizze comes from a small hill area in Valdobbiadene.', 'src': [t5i.CV]},
+    'area': {'text': 'Fifteen towns in the hills between Conegliano and Valdobbiadene, north of Venice. Rows often follow the curve of the slopes.', 'src': [t5i.CV]},
+    'temp': SPARK_TEMP, 'glass': {'text': 'General guide for sparkling wine: a narrow glass such as a flute, which keeps the bubbles and aromas longer.', 'general': True, 'src': [BIVB_GLASS]},
+    'decant': NO_DEC9('Conegliano Valdobbiadene'), 'age': NO_AGE9('Conegliano Valdobbiadene'),
+    'food': {'text': 'Brut with fish and vegetable starters and seafood pasta. Extra Dry before a meal or with shellfish soup. Cartizze with desserts and small pastries.', 'src': [VCON]}, 'foods': ['seafood', 'pasta', 'veg'],
+    'try': [{'id': 'it-prosecco', 'why': 'The much wider Prosecco area around these hills'}, {'id': 'it-asolo-prosecco', 'why': 'The other hill Prosecco, across the river Piave'}, {'id': 'it-franciacorta', 'why': 'A sparkling wine made in the bottle'}],
+    'producers': NO_TIERS8('Conegliano Valdobbiadene Prosecco'),
+}
+C['it-greco-di-tufo'] = {
+    'checked': '2026-12-24', 'wine': 'Greco di Tufo', 'colour': 'White, still or sparkling', 'grape': 'Greco',
+    'say': IT_NOSAY('Greco di Tufo', 'Tufo', 'Tufo'),
+    'taste': {'text': 'Intense, fine and fresh. The official documents name no fruit or flowers.', 'src': [t5i.GR]},
+    'style': {'text': 'Dry white, straw yellow, fresh and balanced. A sparkling wine is made too, with a light scent of yeast.', 'src': [t5i.GR]},
+    'grapes': {'text': 'At least 85% Greco. The rest may be Coda di Volpe Bianca.', 'src': [t5i.GR]},
+    'levels': {'text': 'One name with the top Italian rank, DOCG. Riserva is aged for at least a year, and sparkling Riserva for three.', 'src': [t5i.GR]},
+    'area': {'text': 'Eight hill villages in the province of Avellino, inland from Naples, on clay, sand and limestone.', 'src': [t5i.GR]},
+    'temp': WHITE_TEMP, 'glass': WHITE_GLASS, 'decant': NO_DEC9('Greco di Tufo'), 'age': NO_AGE9('Greco di Tufo'),
+    'food': NA('Not available: no checked official source gives food for Greco di Tufo.'), 'foods': [],
+    'try': [{'id': 'it-fiano-di-avellino', 'why': 'The other great white of the same hills'}, {'id': 'it-taurasi', 'why': 'The red of the same hills'}, {'id': 'it-irpinia', 'why': 'Simpler wines from the wider area'}],
+    'producers': IT_OLD('Greco di Tufo'),
+}
+C['it-fiano-di-avellino'] = {
+    'checked': '2026-12-24', 'wine': 'Fiano di Avellino', 'colour': 'White, still or sparkling', 'grape': 'Fiano',
+    'say': [{'text': 'Fiano', 'ipa': '/ˈfja.no/ (Italian)', 'easy': 'FYAH-noh', 'src': [dict(WIKT5('fiano'), accessed='2026-12-24')]},
+            {'text': 'Avellino', 'ipa': '/avelˈliːno/ (Italian)', 'easy': 'ah-vel-LEE-noh', 'src': [IT_WP('Avellino', 'Avellino')]}],
+    'taste': {'text': 'White-fleshed fruit, yellow flowers and toasted hazelnut, with a mineral note and a nutty finish.', 'src': [IRP_V]},
+    'style': {'text': 'Dry white, fresh and balanced. Since 2025 there is also a sparkling wine, made in the bottle.', 'src': [t5i.FI]},
+    'grapes': {'text': 'At least 85% Fiano. Greco, Coda di Volpe Bianca and Trebbiano Toscano may make up the rest.', 'src': [t5i.FI]},
+    'levels': {'text': 'One name with the top Italian rank, DOCG. Riserva is aged for at least a year, and sparkling Riserva for three.', 'src': [t5i.FI]},
+    'area': {'text': 'Hill villages around Avellino, inland from Naples. Lapio is the historic centre.', 'src': [t5i.FI]},
+    'temp': {'text': '10–12 °C; 12–13 °C for a Riserva.', 'src': [IRP_F]}, 'glass': WHITE_GLASS, 'decant': NO_DEC9('Fiano di Avellino'),
+    'age': {'text': '5 to 8 years for the basic wine, 10 to 15 or more for a Riserva, says the growers’ body. Notes of honey and beeswax come with time.', 'src': [IRP_V]},
+    'food': {'text': 'Baked sea bass, grilled bream, spaghetti with clams, buffalo mozzarella and other fresh cheeses, and white meat.', 'src': [IRP_V, IRP_F]}, 'foods': ['seafood', 'pasta', 'cheese', 'poultry'],
+    'try': [{'id': 'it-greco-di-tufo', 'why': 'The other great white of the same hills'}, {'id': 'it-taurasi', 'why': 'The red of the same hills'}, {'id': 'it-irpinia', 'why': 'Simpler wines from the wider area'}],
+    'producers': IT_OLD('Fiano di Avellino'),
+}
+C['it-primitivo-di-manduria'] = {
+    'checked': '2026-12-24', 'wine': 'Primitivo di Manduria', 'colour': 'Red only', 'grape': 'Primitivo',
+    'say': IT_NOSAY('Primitivo di Manduria', 'Manduria', 'Manduria'),
+    'taste': {'text': 'Intense and fruity, with a velvety feel. Riserva sometimes smells of plum.', 'src': [ITALIA, t5i.PR]},
+    'style': {'text': 'Deep red, turning garnet with age. Dry or slightly sweet, and high in alcohol, at least 13.5%.', 'src': [t5i.PR, ITALIA]},
+    'grapes': {'text': 'At least 85% Primitivo. Other red grapes of the area may make up the rest.', 'src': [t5i.PR]},
+    'levels': {'text': 'Primitivo di Manduria and Riserva, aged for two years, at least nine months of them in wood. The sweet Dolce Naturale is a separate name.', 'src': [t5i.PR]},
+    'area': {'text': 'Towns around Manduria, in the provinces of Taranto and Brindisi, from the Ionian coast inland, in the heel of Italy.', 'src': [t5i.PR]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': RED_DECANT, 'age': NO_AGE9('Primitivo di Manduria'),
+    'food': {'text': 'Local dishes and blue cheese. Pastries go with the sweeter version.', 'src': [ITALIA]}, 'foods': ['cheese'],
+    'try': [{'id': 'it-primitivo-di-manduria-dolce-naturale', 'why': 'The sweet wine of the same area'}, {'id': 'it-gioia-del-colle', 'why': 'Primitivo from higher land further north'}, {'id': 'it-salice-salentino', 'why': 'The neighbour, from Negroamaro'}],
+    'producers': NO_TIERS8('Primitivo di Manduria'),
+}
+C['it-marsala'] = {
+    'checked': '2026-12-24', 'wine': 'Marsala', 'colour': 'Fortified: golden, amber or ruby', 'grape': 'Grillo, Catarratto, Inzolia',
+    'say': IT_SAY('Marsala', '/marˈsaːla/ (Italian)', 'mar-SAH-lah', 'Marsala,_Sicily', 'Marsala, Sicily'),
+    'taste': {'text': 'Superiore has an intense, lasting scent and is full and gently sweet. Vergine is very dry, with a deep, full scent.', 'src': [SIC_S]},
+    'style': {'text': 'Strong wine with grape spirit added, aged in wood. Dry, medium or sweet, and golden, amber or ruby.', 'src': [t5i.MA]},
+    'grapes': {'text': 'Golden and amber wines come from Grillo, Catarratto, Inzolia (Ansonica) and Damaschino. Ruby wines come mostly from Nero d’Avola, Perricone and Nerello Mascalese.', 'src': [t5i.MA]},
+    'levels': {'text': 'By time in wood: Fine 1 year, Superiore 2, Superiore Riserva 4, Vergine 5, and Vergine Stravecchio or Riserva 10.', 'src': [t5i.MA]},
+    'area': {'text': 'The province of Trapani, at the western tip of Sicily, without Alcamo and the islands of Pantelleria and Favignana.', 'src': [t5i.MA]},
+    'temp': NO_TEMP8('Marsala'), 'glass': IT_NOGL('Marsala'), 'decant': NO_DEC9('Marsala'),
+    'age': {'text': 'Very long-lived, says the rule book. It gives no number of years, and no time for an open bottle.', 'src': [t5i.MA]},
+    'food': {'text': 'A wine for the end of a meal. The dry Vergine also works before a meal, with blue cheese, says the Sicily Region.', 'src': [SIC_V]}, 'foods': ['cheese'],
+    'try': [{'id': 'pt-madeira', 'why': 'Another strong wine from an island, aged with warmth'}, {'id': 'it-pantelleria', 'why': 'Sweet Zibibbo from an island nearby'}, {'id': 'it-alcamo', 'why': 'Table wines from the same end of Sicily'}],
+    'producers': IT_OLD('Marsala', 'a Sicily Region guide from 2023'),
+}
+
 # Pages kept as a file: written straight into data/curated once, with no entry in this script (Prosecco, 10.153)
 for _f in sorted((ROOT / 'pipeline/config/curated_pages').glob('*.json')):
     assert _f.stem not in C, f'{_f.stem} is both a file and an entry here'

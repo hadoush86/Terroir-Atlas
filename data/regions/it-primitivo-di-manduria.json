@@ -13,8 +13,18 @@
   "register_id": "PDO-IT-A0565",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1974,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+     "title": "Disciplinare di produzione: Primitivo di Manduria (in Italian)",
+     "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+     "accessed": "2026-12-24",
+     "tier": "official"
+    }
+   ],
+   "note": "DOC created by the decree of 30 October 1974."
   },
   "governing_body": null,
   "eu_protection_date": "1976-03-29",
@@ -27,6 +37,20 @@
    "accessed": "2026-12-12",
    "tier": "official",
    "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  },
+  "spec_version": {
+   "text": "Disciplinare as last changed by the decree of 7 March 2014",
+   "year": 2014,
+   "sources": [
+    {
+     "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+     "title": "Disciplinare di produzione: Primitivo di Manduria (in Italian)",
+     "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+     "accessed": "2026-12-24",
+     "tier": "official"
+    }
+   ],
+   "note": "The version on the page of the Italian ministry on 24 December 2026."
   }
  },
  "identity_sources": [
@@ -83,7 +107,7 @@
    "primitivo"
   ],
   "unresolved": [],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in the province of Taranto in a minor share, which are not listed here. Main grapes as the single document lists them.",
+  "note": "At least 85% Primitivo. Other red grapes allowed in the provinces of Taranto and Brindisi may make up the rest; the rule book does not name them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -118,12 +142,11 @@
    "primitivo"
   ],
   "principal_source": {
-   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-   "title": "eAmbrosia single document PDO-IT-A0565",
-   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
-   "accessed": "2026-12-13",
-   "tier": "official",
-   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0565_sd0.txt."
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Disciplinare di produzione: Primitivo di Manduria (in Italian)",
+   "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+   "accessed": "2026-12-24",
+   "tier": "official"
   },
   "proportion_rules": {
    "text": "Articolo 2 Base ampelografica 1. I vini della Denominazione di Origine Controllata \"Primitivo di Manduria\" devono essere ottenuti dalle uve provenienti dai vigneti aventi, nell'ambito aziendale, la seguente composizione ampelografia: Primitivo: minimo 85%. Possono concorrere, da sole o congiuntamente, alla produzione dei suddetti vini, le uve dei vitigni a bacca nera non aromatici, idonei alla coltivazione nelle province di Taranto e Brindisi, fino a un massimo del 15%. 1",
@@ -138,9 +161,39 @@
    "max_yield_hl_ha": 63.0,
    "max_yield_kg_ha": 9000.0,
    "min_planting_density_vines_ha": 3500.0,
-   "irrigation": "allowed"
+   "irrigation": "allowed",
+   "min_alcohol": "13.5%; 14% for Riserva",
+   "irrigation_source": {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinare di produzione: Primitivo di Manduria (in Italian)",
+    "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   },
+   "ageing": [
+    {
+     "term": "Primitivo di Manduria",
+     "rule": "Sold after 31 March following the harvest"
+    },
+    {
+     "term": "Riserva",
+     "rule": "At least 24 months from 1 November of the harvest year, at least 9 of them in wood"
+    },
+    {
+     "term": "Yield",
+     "rule": "At most 9,000 kg of grapes per hectare"
+    }
+   ],
+   "note": "At least 3,500 vines per hectare, as bushes or on wires. At most 70 litres of wine from 100 kg of grapes, or 63 hl per hectare. Only the first crop of the vine may be used. Sugar left in the wine: at most 18 g/L. Watering the vines is allowed only in an emergency."
   },
   "sources": [
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinare di produzione: Primitivo di Manduria (in Italian)",
+    "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   },
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
     "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
@@ -160,6 +213,14 @@
    "translated_by": "editorial",
    "sources": [
     {
+     "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+     "title": "Disciplinare di produzione: Primitivo di Manduria (in Italian)",
+     "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+     "accessed": "2026-12-24",
+     "tier": "official",
+     "note": "The figures in the English were checked against this version. The Italian shown is from the older EU document below."
+    },
+    {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
      "title": "eAmbrosia single document PDO-IT-A0565",
      "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
@@ -178,6 +239,14 @@
    "translated_by": "editorial",
    "sources": [
     {
+     "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+     "title": "Disciplinare di produzione: Primitivo di Manduria (in Italian)",
+     "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+     "accessed": "2026-12-24",
+     "tier": "official",
+     "note": "The figures in the English were checked against this version. The Italian shown is from the older EU document below."
+    },
+    {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
      "title": "eAmbrosia single document PDO-IT-A0565",
      "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
@@ -190,13 +259,26 @@
   }
  },
  "gaps": {
-  "items": [
+  "items": [],
+  "checks": [],
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "In the late 1700s Don Filippo Indelicati picked out this grape among the vines of Gioia del Colle. He called it Primitivo because it ripens early. It then spread towards Manduria and the coast near Taranto. The DOC came in 1974.",
+  "key_dates": [
    {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1976-03-29; that is the register's date, often later than the name's own history."
+    "year": 1974,
+    "event": "Primitivo di Manduria becomes a DOC (30 October)"
    }
   ],
-  "checks": [],
-  "checked": "2026-12-15"
+  "sources": [
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinare di produzione: Primitivo di Manduria (in Italian)",
+    "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   }
+  ]
  }
 }

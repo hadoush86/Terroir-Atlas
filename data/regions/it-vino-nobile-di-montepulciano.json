@@ -13,8 +13,18 @@
   "register_id": "PDO-IT-A1308",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1966,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+     "title": "Disciplinare di produzione: Vino Nobile di Montepulciano (in Italian)",
+     "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+     "accessed": "2026-12-24",
+     "tier": "official"
+    }
+   ],
+   "note": "DOC created by the decree of 12 July 1966. DOCG since the decree of 1 July 1980."
   },
   "governing_body": null,
   "eu_protection_date": "1973-09-18",
@@ -27,6 +37,20 @@
    "accessed": "2026-12-12",
    "tier": "official",
    "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  },
+  "spec_version": {
+   "text": "Disciplinare as last changed by the decree of 21 January 2025",
+   "year": 2025,
+   "sources": [
+    {
+     "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+     "title": "Disciplinare di produzione: Vino Nobile di Montepulciano (in Italian)",
+     "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+     "accessed": "2026-12-24",
+     "tier": "official"
+    }
+   ],
+   "note": "The version on the page of the Italian ministry on 24 December 2026."
   }
  },
  "identity_sources": [
@@ -83,12 +107,11 @@
    "abrusco",
    "canaiolo-nero",
    "ciliegiolo",
-   "montepulciano",
    "sangiovese",
    "sciaccarello"
   ],
   "unresolved": [],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It also allows other varieties authorised for cultivation in Toscana in a minor share, which are not listed here. Main grapes as the single document lists them.",
+  "note": "At least 70% Sangiovese, called Prugnolo Gentile here. For Pieve it is 85%, and only Canaiolo, Ciliegiolo, Mammolo and Colorino may join it. The other wines may use any grape allowed in Tuscany for up to 30%. The town of Montepulciano has nothing to do with the grape of that name.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -120,7 +143,6 @@
    "ciliegiolo": "Ciliegiolo",
    "abrusco": "Colorino",
    "sciaccarello": "Mammolo",
-   "montepulciano": "Montepulciano",
    "sangiovese": "Prugnolo Gentile"
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
@@ -128,12 +150,11 @@
    "sangiovese"
   ],
   "principal_source": {
-   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-   "title": "eAmbrosia single document PDO-IT-A1308",
-   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
-   "accessed": "2026-12-13",
-   "tier": "official",
-   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A1308_sd0.txt."
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Disciplinare di produzione: Vino Nobile di Montepulciano (in Italian)",
+   "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+   "accessed": "2026-12-24",
+   "tier": "official"
   },
   "proportion_rules": {
    "text": "Art.2 Base ampelografica 2.1 Il vino a denominazione di origine controllata e garantita \"Vino Nobile di Montepulciano\" deve essere ottenuto dai vigneti aventi, nell'ambito aziendale, la seguente composizione ampelografica: - Sangiovese (denominato localmente a prugnolo gentile): minimo 70%. Possono inoltre concorrere fino ad un massimo del 30%, i vitigni complementari idonei alla coltivazione nella Regione Toscana, iscritti nel registro nazionale delle varietà di vite per uve da vino approvato con D.M. 7 maggio 2004, pubblicato nella Gazzetta Ufficiale n° 242 del 14 ottobre 2004, e successivi aggiornamenti, riportati nell’allegato 1 del presente disciplinare, purché la percentuale dei vitigni a bacca bianca non superi il 5%. Ministero dell'agricoltura, della sovranità alimentare e delle foreste DIPARTIMENTO DELLA SOVRANITA’ ALIMENTARE E DELL’IPPICA DIREZIONE GENERALE PER LA PROMOZIONE DELLA QUALITÀ AGROALIMENTARE UFFICIO PQA I Il Vino Nobile Di Montepulciano designato con la menzione “Pieve” di cui all’articolo 7 comma 5 deve essere ottenuto dai vigneti aventi la seguente composizione ampelografica: Sangiovese (denominato localmente a Prugnolo gentile): minimo 85%. Possono inoltre concorrere fino ad un massimo del 15%, i seguenti vitigni complementari: Canaiolo nero, Ciliegiolo nero, Mammolo nero, Colorino nero (solo per quest’ultimo max 5%.) 2.2 Sono esclusi i vitigni aromatici ad eccezione della Malvasia Bianca Lunga. 2.3 È consentito che i vigneti, con la composizione ampelografica sopra indicata, iscritti allo schedario viticolo della denominazione di origine controllata e garantita “Vino Nobile di Montepulciano” siano anche iscritti allo schedario dei vigneti del vino a denominazione di origine controllata “Rosso di Montepulciano”.",
@@ -147,10 +168,44 @@
   "rules": {
    "max_yield_hl_ha": 56.0,
    "max_yield_kg_ha": 8000.0,
-   "min_planting_density_vines_ha": 3300.0,
-   "irrigation": "allowed"
+   "min_planting_density_vines_ha": 3330.0,
+   "irrigation": "allowed",
+   "min_alcohol": "12.5%; 13% for Riserva and Pieve",
+   "irrigation_source": {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinare di produzione: Vino Nobile di Montepulciano (in Italian)",
+    "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   },
+   "ageing": [
+    {
+     "term": "Vino Nobile",
+     "rule": "At least two years from 1 January after the harvest: 24 months in wood, or at least 18 in wood, or at least 12 in wood and 6 in bottle"
+    },
+    {
+     "term": "Riserva",
+     "rule": "At least three years, 6 months of them in bottle"
+    },
+    {
+     "term": "Pieve",
+     "rule": "At least three years, with at least 12 months in wood and 12 in bottle"
+    },
+    {
+     "term": "Yield",
+     "rule": "At most 8,000 kg of grapes per hectare, and 7,000 for Pieve"
+    }
+   ],
+   "note": "At least 3,330 vines per hectare, between 250 and 600 metres. At most 70 litres of wine from 100 kg of grapes: 56 hl per hectare, and 49 for Pieve. Pieve comes from vines at least 15 years old. “Toscana” and the vintage must stand on the label. Watering the vines is allowed only in an emergency."
   },
   "sources": [
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinare di produzione: Vino Nobile di Montepulciano (in Italian)",
+    "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   },
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
     "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
@@ -170,6 +225,14 @@
    "translated_by": "editorial",
    "sources": [
     {
+     "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+     "title": "Disciplinare di produzione: Vino Nobile di Montepulciano (in Italian)",
+     "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+     "accessed": "2026-12-24",
+     "tier": "official",
+     "note": "The figures in the English were checked against this version. The Italian shown is from the older EU document below."
+    },
+    {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
      "title": "eAmbrosia single document PDO-IT-A1308",
      "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
@@ -188,6 +251,14 @@
    "translated_by": "editorial",
    "sources": [
     {
+     "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+     "title": "Disciplinare di produzione: Vino Nobile di Montepulciano (in Italian)",
+     "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+     "accessed": "2026-12-24",
+     "tier": "official",
+     "note": "The figures in the English were checked against this version. The Italian shown is from the older EU document below."
+    },
+    {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
      "title": "eAmbrosia single document PDO-IT-A1308",
      "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
@@ -200,13 +271,42 @@
   }
  },
  "gaps": {
-  "items": [
+  "items": [],
+  "checks": [],
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "A deed of 789 already names a vineyard here, and the town had rules for the wine trade in 1350. The poet Francesco Redi called it the king of every wine in the 17th century. The words “Vino Nobile” are first known from 1787. It was one of the first wines to become a DOCG, and the first to be sold with the state seal on its closure.",
+  "key_dates": [
    {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
+    "year": 789,
+    "event": "The first record of a vineyard here"
+   },
+   {
+    "year": 1350,
+    "event": "The town sets rules for the wine trade"
+   },
+   {
+    "year": 1787,
+    "event": "The first known use of the name Vino Nobile"
+   },
+   {
+    "year": 1966,
+    "event": "Vino Nobile becomes a DOC (12 July)"
+   },
+   {
+    "year": 1980,
+    "event": "It becomes a DOCG (1 July)"
    }
   ],
-  "checks": [],
-  "checked": "2026-12-15"
+  "sources": [
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinare di produzione: Vino Nobile di Montepulciano (in Italian)",
+    "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   }
+  ]
  }
 }

@@ -13,8 +13,18 @@
   "register_id": "PDO-IT-A0785",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1969,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+     "title": "Disciplinare di produzione: Marsala (in Italian)",
+     "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+     "accessed": "2026-12-24",
+     "tier": "official"
+    }
+   ],
+   "note": "DOC created by the decree of 2 April 1969."
   },
   "governing_body": null,
   "eu_protection_date": "1973-09-18",
@@ -27,6 +37,20 @@
    "accessed": "2026-12-12",
    "tier": "official",
    "note": "Column 'Menzione tradizionale' (DOCG or DOC) matched to the record by eAmbrosia file number. PDF kept as pipeline/raw/masaf/elenco_vini_dop.pdf."
+  },
+  "spec_version": {
+   "text": "Disciplinare as last changed by the decree of 5 August 2026",
+   "year": 2026,
+   "sources": [
+    {
+     "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+     "title": "Disciplinare di produzione: Marsala (in Italian)",
+     "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+     "accessed": "2026-12-24",
+     "tier": "official"
+    }
+   ],
+   "note": "The version on the page of the Italian ministry on 24 December 2026."
   }
  },
  "identity_sources": [
@@ -90,7 +114,7 @@
    "planta-fina"
   ],
   "unresolved": [],
-  "note": "Permitted grapes are the varieties article 2 of the disciplinare names. It names Catarratto without the full variety name; the varieties of that family on this DOC's list in the EU single document are shown, marked as named that way. Main grapes as the single document lists them.",
+  "note": "Golden and amber Marsala come from Grillo, Catarratto, Ansonica (Inzolia) and Damaschino. Ruby Marsala comes from Perricone (Pignatello), Nero d’Avola and Nerello Mascalese, with at most 30% white grapes.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -130,19 +154,20 @@
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal": [
    "grillo",
+   "catarratto-bianco-comune",
+   "catarratto-bianco-lucido",
+   "ansonica",
    "planta-fina",
-   "nerello-mascalese",
    "perricone",
    "calabrese",
-   "ansonica"
+   "nerello-mascalese"
   ],
   "principal_source": {
-   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-   "title": "eAmbrosia single document PDO-IT-A0785",
-   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
-   "accessed": "2026-12-13",
-   "tier": "official",
-   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-IT-A0785_sd0.txt."
+   "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+   "title": "Disciplinare di produzione: Marsala (in Italian)",
+   "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+   "accessed": "2026-12-24",
+   "tier": "official"
   },
   "principal_unresolved": [],
   "named_as": {
@@ -160,9 +185,56 @@
   ],
   "rules": {
    "max_yield_kg_ha": 10000.0,
-   "irrigation": "allowed"
+   "irrigation": "allowed",
+   "min_alcohol": "17.5% for Fine; 18% for all the others",
+   "max_yield_hl_ha": 75.0,
+   "irrigation_source": {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinare di produzione: Marsala (in Italian)",
+    "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   },
+   "ageing": [
+    {
+     "term": "Fine",
+     "rule": "At least one year; after the first four months it must be in wood"
+    },
+    {
+     "term": "Superiore",
+     "rule": "At least two years in wood"
+    },
+    {
+     "term": "Superiore Riserva",
+     "rule": "At least four years in wood"
+    },
+    {
+     "term": "Vergine or Soleras",
+     "rule": "At least five years in wood"
+    },
+    {
+     "term": "Vergine Riserva or Stravecchio",
+     "rule": "At least ten years in wood"
+    },
+    {
+     "term": "Sweetness",
+     "rule": "Secco under 40 g/L of sugar, semisecco 40 to 100, dolce over 100"
+    },
+    {
+     "term": "Yield",
+     "rule": "At most 10,000 kg of white grapes per hectare, and 9,000 of red"
+    }
+   ],
+   "note": "At most 75 litres of base wine from 100 kg of grapes. The vines may be bushes or stand on wires, but not on overhead frames. Amber Marsala must hold at least 1% cooked must; golden and ruby Marsala may hold none. Vergine holds no cooked or concentrated must and less than 4% sugar. Watering the vines is allowed only in an emergency."
   },
   "sources": [
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinare di produzione: Marsala (in Italian)",
+    "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   },
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
     "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
@@ -181,6 +253,14 @@
    "machine_translated": true,
    "translated_by": "editorial",
    "sources": [
+    {
+     "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+     "title": "Disciplinare di produzione: Marsala (in Italian)",
+     "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+     "accessed": "2026-12-24",
+     "tier": "official",
+     "note": "The figures in the English were checked against this version. The Italian shown is from the older EU document below."
+    },
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
      "title": "eAmbrosia single document PDO-IT-A0785",
@@ -201,6 +281,14 @@
    "translated_by": "editorial",
    "sources": [
     {
+     "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+     "title": "Disciplinare di produzione: Marsala (in Italian)",
+     "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+     "accessed": "2026-12-24",
+     "tier": "official",
+     "note": "The figures in the English were checked against this version. The Italian shown is from the older EU document below."
+    },
+    {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
      "title": "eAmbrosia single document PDO-IT-A0785",
      "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
@@ -213,13 +301,34 @@
   }
  },
  "gaps": {
-  "items": [
+  "items": [],
+  "checks": [],
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "Wineries were set up at Marsala from the late 1700s, and big walled farmsteads called bagli were built around the town over the last 250 years. Marsala became a DOC in 1969. A law of 1984 set the types that are still used today, from Fine to Vergine. The rule book was last changed in August 2026.",
+  "key_dates": [
    {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
+    "year": 1969,
+    "event": "Marsala becomes a DOC (2 April)"
+   },
+   {
+    "year": 1984,
+    "event": "A national law sets the types of Marsala (28 November)"
+   },
+   {
+    "year": 2026,
+    "event": "The rule book is changed (5 August)"
    }
   ],
-  "checks": [],
-  "checked": "2026-12-15"
+  "sources": [
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinare di produzione: Marsala (in Italian)",
+    "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   }
+  ]
  }
 }
