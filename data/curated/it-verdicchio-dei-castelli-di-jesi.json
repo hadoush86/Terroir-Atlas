@@ -74,7 +74,7 @@
   ]
  },
  "grapes": {
-  "text": "At least 85% Verdicchio. Other white grapes of the region may join it.",
+  "text": "Verdicchio is the main grape.",
   "src": [
    {
     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/52022",
@@ -82,18 +82,11 @@
     "publisher": "European Commission, DG AGRI (eAmbrosia)",
     "accessed": "2026-12-22",
     "tier": "official"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Verdicchio",
-    "title": "Verdicchio",
-    "publisher": "Wikipedia (CC BY-SA 4.0)",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
    }
   ]
  },
  "levels": {
-  "text": "Classico comes from the oldest part of the area. Superiore has a lower yield and more alcohol. The still Riserva is a separate name with the top rank, DOCG.",
+  "text": "Three steps for still wine: the simple wine, Classico, and Classico Superiore, which has a lower yield. There are sweet (passito) and sparkling wines too.",
   "src": [
    {
     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/52022",
@@ -101,18 +94,11 @@
     "publisher": "European Commission, DG AGRI (eAmbrosia)",
     "accessed": "2026-12-22",
     "tier": "official"
-   },
-   {
-    "url": "https://italianwinecentral.com/denomination/verdicchio-dei-castelli-di-jesi-doc/",
-    "title": "Verdicchio dei Castelli di Jesi DOC",
-    "publisher": "Italian Wine Central",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
    }
   ]
  },
  "area": {
-  "text": "Hills along the river Esino in the Marche, between the Apennine mountains and the Adriatic Sea, around the town of Jesi.",
+  "text": "Hills along the river Esino in the Marche, in the provinces of Ancona and Macerata.",
   "src": [
    {
     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/52022",
@@ -120,34 +106,21 @@
     "publisher": "European Commission, DG AGRI (eAmbrosia)",
     "accessed": "2026-12-22",
     "tier": "official"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Verdicchio",
-    "title": "Verdicchio",
-    "publisher": "Wikipedia (CC BY-SA 4.0)",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
    }
   ]
  },
  "temp": {
-  "text": "8–10 °C for simple wine and 10–12 °C for fuller ones, says a wine shop.",
+  "text": "General guide for white wine: 10–12 °C for lively whites, 12–14 °C for fuller ones.",
   "src": [
    {
-    "url": "https://www.superiore.de/en/wine/marche/umani-ronchi/villa-bianchi-verdicchio-dei-castelli-di-jesi-classico-doc-2025.html",
-    "title": "Villa Bianchi, Verdicchio Classico 2025, Umani Ronchi",
-    "publisher": "Superiore.de (wine shop)",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
-   },
-   {
-    "url": "https://www.superiore.de/en/wine/marche/garofoli/podium-verdicchio-dei-castelli-di-jesi-classico-superiore-doc-2023.html",
-    "title": "Podium, Verdicchio Classico Superiore 2023, Garofoli",
-    "publisher": "Superiore.de (wine shop)",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "url": "https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-temperature/serving-temperature-revealing-aromas,3465,17603.html",
+    "title": "Serving temperature, revealing aromas (general guide by wine type)",
+    "publisher": "BIVB, bourgogne-wines.com",
+    "accessed": "2026-12-24",
+    "tier": "official"
    }
-  ]
+  ],
+  "general": true
  },
  "glass": {
   "text": "General guidance for white wine: a stemmed glass with a narrower bowl than a red-wine glass, closing in at the top; fill it to about a third and hold it by the foot.",

@@ -22,15 +22,8 @@
   }
  ],
  "taste": {
-  "text": "Syrah: juicy black fruit, pepper and a meaty note, with a full body. White Chardonnay from Pedernal: citrus and pear.",
+  "text": "Syrah: deep and concentrated, yet fresh. White Chardonnay from Pedernal: fresh, with citrus and white pear.",
   "src": [
-   {
-    "url": "https://southamericawineguide.com/tasting-note/finca-las-moras-gran-syrah/",
-    "title": "Finca Las Moras Gran Syrah: tasting note",
-    "publisher": "South America Wine Guide",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
-   },
    {
     "url": "https://blog.winesofargentina.com/?p=13664",
     "title": "The wines of San Juan: the road to freshness (in Spanish)",
@@ -110,16 +103,17 @@
   ]
  },
  "temp": {
-  "text": "San Juan Syrah: 15–18 °C.",
+  "text": "General guide: 10–12 °C for lively whites, 12–14 °C for fuller whites, 16–17 °C for reds.",
   "src": [
    {
-    "url": "https://southamericawineguide.com/tasting-note/finca-las-moras-gran-syrah/",
-    "title": "Finca Las Moras Gran Syrah: tasting note",
-    "publisher": "South America Wine Guide",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "url": "https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-temperature/serving-temperature-revealing-aromas,3465,17603.html",
+    "title": "Serving temperature, revealing aromas (general guide by wine type)",
+    "publisher": "BIVB, bourgogne-wines.com",
+    "accessed": "2026-12-24",
+    "tier": "official"
    }
-  ]
+  ],
+  "general": true
  },
  "glass": {
   "text": "General guidance: a stemmed glass that closes in at the top, with a wide bowl for reds and a narrower one for whites; fill it to about a third.",
@@ -189,20 +183,37 @@
   "general": true
  },
  "food": {
-  "text": "Syrah: lamb, spicy food, or a choripán, a grilled sausage in bread.",
+  "text": "General guide by grape, not a rule of the region. Malbec: lean red meat, burgers and blue cheese. Bonarda: empanadas, pork tacos and curried potatoes. Syrah: grilled or roast lamb, beef, game and firm aged cheese.",
   "src": [
    {
-    "url": "https://southamericawineguide.com/tasting-note/finca-las-moras-gran-syrah/",
-    "title": "Finca Las Moras Gran Syrah: tasting note",
-    "publisher": "South America Wine Guide",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "url": "https://winefolly.com/grapes/malbec/",
+    "title": "Malbec: taste and food",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-24",
+    "tier": "reliable"
+   },
+   {
+    "url": "https://winefolly.com/grapes/bonarda/",
+    "title": "Bonarda: taste and food",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-24",
+    "tier": "reliable"
+   },
+   {
+    "url": "https://www.wineaustralia.com/getmedia/598f7973-7adc-4706-be7e-54e5e35dac13/DIGI_Web_Discover-booklet-E.pdf",
+    "title": "Discover Australian Wine: grape varieties, with food (booklet)",
+    "publisher": "Wine Australia",
+    "accessed": "2026-12-24",
+    "tier": "official"
    }
-  ]
+  ],
+  "general": true
  },
  "foods": [
+  "cheese",
   "meat",
-  "pork"
+  "pork",
+  "veg"
  ],
  "try": [
   {

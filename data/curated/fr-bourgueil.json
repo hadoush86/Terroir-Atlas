@@ -34,7 +34,7 @@
   ]
  },
  "style": {
-  "text": "Elegant dry reds. Wines from gravel are light and ready early. Wines from the chalk slopes are fuller and keep longer.",
+  "text": "Dry reds and a little dry rosé. Wines from gravel are supple and ready early. Wines from the chalk slopes are fuller.",
   "src": [
    {
     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2917",
@@ -42,13 +42,6 @@
     "publisher": "INAO / French Ministry of Agriculture, via European Commission eAmbrosia",
     "accessed": "2026-12-22",
     "tier": "official"
-   },
-   {
-    "url": "https://www.vinatis.com/conseils/meilleurs-accords-mets-vins-bourgueil-aoc",
-    "title": "Bourgueil: food and wine guide (in French)",
-    "publisher": "Vinatis (wine shop)",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
    }
   ]
  },
@@ -89,23 +82,17 @@
   ]
  },
  "temp": {
-  "text": "Young reds at 14–16 °C, firmer ones around 16 °C, says a wine shop. For rosé, a general Loire guide: 6–8 °C.",
+  "text": "General guide for Loire wine: rosé 6–8 °C, light reds 14–16 °C, firmer reds 15–17 °C.",
   "src": [
    {
-    "url": "https://www.vinatis.com/conseils/meilleurs-accords-mets-vins-bourgueil-aoc",
-    "title": "Bourgueil: food and wine guide (in French)",
-    "publisher": "Vinatis (wine shop)",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
-   },
-   {
     "url": "https://www.vinsdeloire.fr/en/wine-encyclopedia/conservation/uncork-refresh-and-decant-loire-wine",
-    "title": "Uncork, refresh and decant a Loire wine (general guide)",
-    "publisher": "Vins de Loire (InterLoire)",
-    "accessed": "2026-12-22",
+    "title": "Uncork, refresh and decant a Loire wine",
+    "publisher": "InterLoire (Vins de Loire)",
+    "accessed": "2026-12-24",
     "tier": "official"
    }
-  ]
+  ],
+  "general": true
  },
  "glass": {
   "text": "General guidance for red wine: a stemmed glass with a wide, rounded bowl that closes in at the top; fill it to about a third and hold it by the foot.",
@@ -146,22 +133,21 @@
   ]
  },
  "food": {
-  "text": "Lighter reds with cold meats, white meat or mushroom risotto. Fuller ones with lamb, beef or stews. Also goat cheese such as Sainte-Maure.",
+  "text": "Seared duck breast, poultry, barbecued tuna, local goat’s cheese or a fruity Comté.",
   "src": [
    {
-    "url": "https://www.vinatis.com/conseils/meilleurs-accords-mets-vins-bourgueil-aoc",
-    "title": "Bourgueil: food and wine guide (in French)",
-    "publisher": "Vinatis (wine shop)",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "url": "https://www.vinsdeloire.fr/en/loire-wines/bourgueil",
+    "title": "Bourgueil",
+    "publisher": "InterLoire (Vins de Loire)",
+    "accessed": "2026-12-24",
+    "tier": "official"
    }
   ]
  },
  "foods": [
-  "meat",
+  "cheese",
   "poultry",
-  "veg",
-  "cheese"
+  "seafood"
  ],
  "try": [
   {

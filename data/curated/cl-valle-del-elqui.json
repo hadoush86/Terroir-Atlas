@@ -22,34 +22,20 @@
   }
  ],
  "taste": {
-  "text": "Syrah: black fruit, black pepper and herbs, spicy and savoury.",
+  "text": "Syrah: spicy and complex. The official page names no fruit.",
   "src": [
    {
-    "url": "https://decanter.com/wine-reviews/chile/elqui-valley/falernia-titon-reserva-syrah-elqui-valley-chile-2019-76623",
-    "title": "Falernia, Titón Reserva Syrah, Elqui Valley 2019",
-    "publisher": "Decanter",
+    "url": "https://www.winesofchile.org/winegrowing-regions/",
+    "title": "Winegrowing Regions",
+    "publisher": "Wines of Chile",
     "accessed": "2026-12-22",
-    "tier": "secondary"
-   },
-   {
-    "url": "https://www.decanter.com/reviews/elqui-valley/falernia-syrah-elqui-valley-chile-2010/",
-    "title": "Falernia, Syrah, Elqui Valley 2010",
-    "publisher": "Decanter",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "tier": "official"
    }
   ]
  },
  "style": {
-  "text": "Peppery reds and fresh whites. Strong sun gives a lot of fruit, and cool nights keep the wines fresh.",
+  "text": "Spicy, complex Syrah and fresh whites from a dry, sunny valley.",
   "src": [
-   {
-    "url": "https://www.cellartours.com/chile/wine-regions/elqui",
-    "title": "Elqui: wine region guide",
-    "publisher": "Cellar Tours",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
-   },
    {
     "url": "https://www.winesofchile.org/winegrowing-regions/",
     "title": "Winegrowing Regions",
@@ -60,7 +46,7 @@
   ]
  },
  "grapes": {
-  "text": "Syrah leads the reds and Sauvignon Blanc the whites. Chardonnay, Carménère and Pinot Noir grow here too. Muscat goes into pisco, a strong drink.",
+  "text": "Syrah leads the reds and Sauvignon Blanc the whites.",
   "src": [
    {
     "url": "https://www.winesofchile.org/winegrowing-regions/",
@@ -68,13 +54,6 @@
     "publisher": "Wines of Chile",
     "accessed": "2026-12-22",
     "tier": "official"
-   },
-   {
-    "url": "https://www.cellartours.com/chile/wine-regions/elqui",
-    "title": "Elqui: wine region guide",
-    "publisher": "Cellar Tours",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
    }
   ]
  },
@@ -91,7 +70,7 @@
   ]
  },
  "area": {
-  "text": "A narrow desert valley in the north of Chile, famous for its clear skies and star watching. Vines grow from near the ocean up to about 2,000 m.",
+  "text": "A dry valley in the north of Chile, famous for its clear skies and observatories.",
   "src": [
    {
     "url": "https://www.winesofchile.org/winegrowing-regions/",
@@ -99,20 +78,6 @@
     "publisher": "Wines of Chile",
     "accessed": "2026-12-22",
     "tier": "official"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Elqui_Valley_(wine_region)",
-    "title": "Elqui Valley (wine region)",
-    "publisher": "Wikipedia",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
-   },
-   {
-    "url": "https://www.meteored.cl/noticias/ocio/vinos-de-altura-en-chile-conoce-tres-vinas-emplazadas-a-mas-de-900-metros-de-altitud.html",
-    "title": "High-altitude wines of Chile (in Spanish)",
-    "publisher": "Meteored Chile",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
    }
   ]
  },
@@ -197,26 +162,24 @@
   "general": true
  },
  "food": {
-  "text": "Syrah: a big piece of grilled meat, or game such as venison.",
+  "text": "General guide by grape, not a rule of the region. Syrah: grilled or roast lamb, beef, game and firm aged cheese. Sauvignon Blanc: shellfish, white fish, chicken and goat’s cheese. Chardonnay: white fish, prawns, crab, chicken and pork.",
   "src": [
    {
-    "url": "https://decanter.com/wine-reviews/chile/elqui-valley/falernia-titon-reserva-syrah-elqui-valley-chile-2019-76623",
-    "title": "Falernia, Titón Reserva Syrah, Elqui Valley 2019",
-    "publisher": "Decanter",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
-   },
-   {
-    "url": "https://www.decanter.com/reviews/elqui-valley/falernia-syrah-elqui-valley-chile-2010/",
-    "title": "Falernia, Syrah, Elqui Valley 2010",
-    "publisher": "Decanter",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "url": "https://www.wineaustralia.com/getmedia/598f7973-7adc-4706-be7e-54e5e35dac13/DIGI_Web_Discover-booklet-E.pdf",
+    "title": "Discover Australian Wine: grape varieties, with food (booklet)",
+    "publisher": "Wine Australia",
+    "accessed": "2026-12-24",
+    "tier": "official"
    }
-  ]
+  ],
+  "general": true
  },
  "foods": [
-  "meat"
+  "cheese",
+  "meat",
+  "pork",
+  "poultry",
+  "seafood"
  ],
  "try": [
   {

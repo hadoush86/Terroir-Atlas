@@ -22,7 +22,7 @@
   }
  ],
  "taste": {
-  "text": "Rosé: citrus, red fruit, exotic fruit and flowers, dry and fresh. Red: strawberry, cherry and blackcurrant. White: lemon and white flowers.",
+  "text": "Rosé: citrus, flowers, red fruit and exotic fruit. Red: cherry, strawberry, raspberry and blackcurrant, then spice. White: fruit, white flowers and herbs.",
   "src": [
    {
     "url": "https://www.tastefrance.com/essentials/wine-and-spirits/cotes-de-provence",
@@ -30,13 +30,6 @@
     "publisher": "Taste France (French Ministry of Agriculture)",
     "accessed": "2026-12-22",
     "tier": "official"
-   },
-   {
-    "url": "https://www.hachette-vins.com/tout-sur-le-vin/appellations-vins/281/cotes-de-provence",
-    "title": "AOC Côtes de Provence (in French)",
-    "publisher": "Hachette Vins (wine guide)",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
    }
   ]
  },
@@ -84,7 +77,7 @@
   ]
  },
  "area": {
-  "text": "About 20,300 hectares between Marseille and Nice, from the sea to the hills. Limestone in the west, crystalline rock in the east.",
+  "text": "About 20,300 hectares, mostly in the Var and Bouches-du-Rhône, from the sea to the hills. Limestone in the north and west, crystalline rock in the south and east.",
   "src": [
    {
     "url": "https://www.vinsdeprovence.com/en/appellations/cotes-de-provence",
@@ -92,27 +85,21 @@
     "publisher": "Conseil Interprofessionnel des Vins de Provence (CIVP)",
     "accessed": "2026-12-22",
     "tier": "official"
-   },
-   {
-    "url": "https://www.hachette-vins.com/tout-sur-le-vin/appellations-vins/281/cotes-de-provence",
-    "title": "AOC Côtes de Provence (in French)",
-    "publisher": "Hachette Vins (wine guide)",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
    }
   ]
  },
  "temp": {
-  "text": "Rosé and white: 10–12 °C. Red: 14 °C.",
+  "text": "General guide: 10–12 °C for lively whites and rosés, 12–14 °C for fuller whites, 16–17 °C for reds.",
   "src": [
    {
-    "url": "https://www.hachette-vins.com/tout-sur-le-vin/appellations-vins/281/cotes-de-provence",
-    "title": "AOC Côtes de Provence (in French)",
-    "publisher": "Hachette Vins (wine guide)",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "url": "https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-temperature/serving-temperature-revealing-aromas,3465,17603.html",
+    "title": "Serving temperature, revealing aromas (general guide by wine type)",
+    "publisher": "BIVB, bourgogne-wines.com",
+    "accessed": "2026-12-24",
+    "tier": "official"
    }
-  ]
+  ],
+  "general": true
  },
  "glass": {
   "text": "General guidance: a stemmed glass that closes in at the top, with a wide bowl for reds and a narrower one for whites; fill it to about a third.",
@@ -168,15 +155,8 @@
   "general": true
  },
  "food": {
-  "text": "Rosé: cold starters, fish soup, grilled meat and soft cheese. Red: lamb and beef stew. White: grilled fish and goat’s cheese.",
+  "text": "Rosé: cured salmon, eggs with asparagus and baked vegetables. Red: lamb with herbs, grilled beef and beef stew. White: raw tuna and scallops.",
   "src": [
-   {
-    "url": "https://www.hachette-vins.com/tout-sur-le-vin/appellations-vins/281/cotes-de-provence",
-    "title": "AOC Côtes de Provence (in French)",
-    "publisher": "Hachette Vins (wine guide)",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
-   },
    {
     "url": "https://www.tastefrance.com/essentials/wine-and-spirits/cotes-de-provence",
     "title": "Côtes de Provence",
@@ -187,9 +167,8 @@
   ]
  },
  "foods": [
-  "seafood",
   "meat",
-  "cheese",
+  "seafood",
   "veg"
  ],
  "try": [

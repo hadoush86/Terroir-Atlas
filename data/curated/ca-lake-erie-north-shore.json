@@ -162,16 +162,17 @@
   "general": true
  },
  "food": {
-  "text": "Cabernet Franc: meat pies and cold meats. A soft red blend: burgers and grilled vegetables.",
+  "text": "General guide for Ontario wine by grape. Riesling: green curry, pad thai and roast chicken with lemon. Cabernet Franc: lasagna and small Middle Eastern dishes (mezze). Cabernet and Merlot blends: grilled steak.",
   "src": [
    {
-    "url": "https://www.lcbo.com/content/lcbo/en/food-and-drink/ontario-wine-country.html",
-    "title": "Ontario wine country",
-    "publisher": "LCBO, Food & Drink",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "url": "https://winecountryontario.ca/food-pairings/",
+    "title": "Food pairings (general guide)",
+    "publisher": "Wine Country Ontario",
+    "accessed": "2026-12-24",
+    "tier": "official"
    }
-  ]
+  ],
+  "general": true
  },
  "try": [
   {
@@ -186,5 +187,11 @@
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Lake Erie North Shore estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "foods": [
+  "meat",
+  "pasta",
+  "poultry",
+  "veg"
+ ]
 }

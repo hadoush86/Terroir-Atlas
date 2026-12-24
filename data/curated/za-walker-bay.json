@@ -21,19 +21,26 @@
   }
  ],
  "taste": {
-  "text": "Pinot Noir: red cherry, raspberry and a savoury, earthy note. Chardonnay: citrus, green apple and stone fruit.",
+  "text": "Pinot Noir: light in colour, with a clear plant-like note. Chardonnay: lime, green apple, pear and melon.",
   "src": [
    {
-    "url": "https://www.winewithseth.com/winewiki/walker-bay/",
-    "title": "Walker Bay: wine guide",
-    "publisher": "Wine with Seth",
-    "accessed": "2026-12-23",
-    "tier": "secondary"
+    "url": "https://www.wosa.co.za/The-Industry/Varieties-and-Styles/Red-Wine-Varieties/",
+    "title": "Red wine varieties",
+    "publisher": "Wines of South Africa (WOSA)",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wosa.co.za/wosadocs/WINE_WISE_English.pdf",
+    "title": "Wine Wise, training book: grapes and food",
+    "publisher": "Wines of South Africa",
+    "accessed": "2026-12-24",
+    "tier": "official"
    }
   ]
  },
  "style": {
-  "text": "Fresh wines shaped by the wind from the ocean. The best-known Pinot Noir and Chardonnay come from the Hemel-en-Aarde valley.",
+  "text": "Best known for Pinot Noir and Chardonnay, above all from Hemel-en-Aarde. Sauvignon Blanc, Pinotage, Merlot and Shiraz grow here too.",
   "src": [
    {
     "url": "https://www.wosa.co.za/The-Industry/Winegrowing-Areas/Winelands-of-South-Africa/",
@@ -41,13 +48,6 @@
     "publisher": "Wines of South Africa (WOSA)",
     "accessed": "2026-12-22",
     "tier": "official"
-   },
-   {
-    "url": "https://www.winewithseth.com/winewiki/walker-bay/",
-    "title": "Walker Bay: wine guide",
-    "publisher": "Wine with Seth",
-    "accessed": "2026-12-23",
-    "tier": "secondary"
    }
   ]
  },
@@ -90,7 +90,7 @@
   ]
  },
  "area": {
-  "text": "The coast and hills around the town of Hermanus, about 100 km south-east of Cape Town.",
+  "text": "The coast and hills around the seaside town of Hermanus, with several small wards such as Bot River and Stanford Foothills.",
   "src": [
    {
     "url": "https://www.wosa.co.za/The-Industry/Winegrowing-Areas/Winelands-of-South-Africa/",
@@ -98,13 +98,6 @@
     "publisher": "Wines of South Africa (WOSA)",
     "accessed": "2026-12-22",
     "tier": "official"
-   },
-   {
-    "url": "https://www.winewithseth.com/winewiki/walker-bay/",
-    "title": "Walker Bay: wine guide",
-    "publisher": "Wine with Seth",
-    "accessed": "2026-12-23",
-    "tier": "secondary"
    }
   ]
  },
@@ -189,22 +182,33 @@
   "general": true
  },
  "food": {
-  "text": "Chardonnay with salmon or kingklip, a local fish. Pinot Noir with duck or mushroom risotto. Sauvignon Blanc with oysters. Reds from Bot River with lamb. The advice comes from a wine guide.",
+  "text": "General guide by grape, not a rule of the region. Pinot Noir: pork, chicken, game birds, beef and salmon. Chardonnay: fish, oysters, chicken, pork and creamy pasta. Sauvignon Blanc: seafood, goat’s cheese, green salads, asparagus and smoked fish.",
   "src": [
    {
-    "url": "https://www.winewithseth.com/winewiki/walker-bay/",
-    "title": "Walker Bay: wine guide",
-    "publisher": "Wine with Seth",
-    "accessed": "2026-12-23",
-    "tier": "secondary"
+    "url": "https://www.wineaustralia.com/getmedia/598f7973-7adc-4706-be7e-54e5e35dac13/DIGI_Web_Discover-booklet-E.pdf",
+    "title": "Discover Australian Wine: grape varieties, with food (booklet)",
+    "publisher": "Wine Australia",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wosa.co.za/wosadocs/WINE_WISE_English.pdf",
+    "title": "Wine Wise, training book: grapes and food",
+    "publisher": "Wines of South Africa",
+    "accessed": "2026-12-24",
+    "tier": "official"
    }
-  ]
+  ],
+  "general": true
  },
  "foods": [
-  "seafood",
+  "cheese",
+  "meat",
+  "pasta",
+  "pork",
   "poultry",
-  "veg",
-  "meat"
+  "seafood",
+  "veg"
  ],
  "try": [
   {

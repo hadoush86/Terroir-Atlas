@@ -21,15 +21,8 @@
   }
  ],
  "taste": {
-  "text": "Mavrud: cherry, mulberry, prune and chocolate. Rosé: wild strawberry and cherry.",
+  "text": "Reds: cherry, sour cherry, blackberry and plum, with spice and chocolate. Rosé: wild strawberry and cherry. Whites: flowers and fruit.",
   "src": [
-   {
-    "url": "https://www.atlasobscura.com/foods/mavrud-wine-bulgaria",
-    "title": "Mavrud",
-    "publisher": "Atlas Obscura",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
-   },
    {
     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11830",
     "title": "Trakiyska nizina: official single document (in Bulgarian)",
@@ -59,7 +52,7 @@
   ]
  },
  "grapes": {
-  "text": "Main reds include Mavrud, Merlot, Cabernet Sauvignon and Pamid. Whites include Dimyat, Red Misket, Rkatsiteli and Chardonnay. Mavrud is famous but rare: it has under 2% of Bulgaria’s vines.",
+  "text": "Reds include Mavrud, Pamid, Merlot, Cabernet Sauvignon and Pinot Noir. Whites include Dimyat, Red Misket and Chardonnay.",
   "src": [
    {
     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/11830",
@@ -67,13 +60,6 @@
     "publisher": "European Commission, eAmbrosia",
     "accessed": "2026-12-22",
     "tier": "official"
-   },
-   {
-    "url": "https://www.atlasobscura.com/foods/mavrud-wine-bulgaria",
-    "title": "Mavrud",
-    "publisher": "Atlas Obscura",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
    }
   ]
  },
@@ -116,16 +102,17 @@
   ]
  },
  "temp": {
-  "text": "16–18 °C for Mavrud, says an importer of Bulgarian wine.",
+  "text": "General guide: 10–12 °C for lively whites and rosés, 12–14 °C for fuller whites, 16–17 °C for reds.",
   "src": [
    {
-    "url": "https://bulgarianwine.com/?p=420",
-    "title": "Mavrud",
-    "publisher": "BulgarianWine.com (importer)",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "url": "https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-temperature/serving-temperature-revealing-aromas,3465,17603.html",
+    "title": "Serving temperature, revealing aromas (general guide by wine type)",
+    "publisher": "BIVB, bourgogne-wines.com",
+    "accessed": "2026-12-24",
+    "tier": "official"
    }
-  ]
+  ],
+  "general": true
  },
  "glass": {
   "text": "General guidance: a stemmed glass that closes in at the top, with a wide bowl for reds and a narrower one for whites; fill it to about a third.",
@@ -195,20 +182,29 @@
   "general": true
  },
  "food": {
-  "text": "Mavrud with red meat, game or cheese, says an importer of Bulgarian wine.",
+  "text": "General guide by grape, not a rule of the region. Merlot: pizza and barbecue chicken. Cabernet Sauvignon: lamb, beef, game and firm cheese. No food guide was found for Mavrud.",
   "src": [
    {
-    "url": "https://bulgarianwine.com/?p=420",
-    "title": "Mavrud",
-    "publisher": "BulgarianWine.com (importer)",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "url": "https://winefolly.com/grapes/merlot/",
+    "title": "Merlot: taste and food",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-24",
+    "tier": "reliable"
+   },
+   {
+    "url": "https://www.wineaustralia.com/getmedia/598f7973-7adc-4706-be7e-54e5e35dac13/DIGI_Web_Discover-booklet-E.pdf",
+    "title": "Discover Australian Wine: grape varieties, with food (booklet)",
+    "publisher": "Wine Australia",
+    "accessed": "2026-12-24",
+    "tier": "official"
    }
-  ]
+  ],
+  "general": true
  },
  "foods": [
+  "cheese",
   "meat",
-  "cheese"
+  "poultry"
  ],
  "try": [
   {

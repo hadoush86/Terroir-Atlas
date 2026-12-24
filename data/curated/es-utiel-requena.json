@@ -21,7 +21,7 @@
   }
  ],
  "taste": {
-  "text": "Reds: red and black fruit. One winery adds cherry, mint and black pepper. Rosés: strawberry and raspberry.",
+  "text": "Reds: red and black fruit, with body and lively acidity. Rosés: strawberry and raspberry. Whites: flowers and white fruit.",
   "src": [
    {
     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/28867",
@@ -29,13 +29,6 @@
     "publisher": "European Commission, eAmbrosia",
     "accessed": "2026-12-22",
     "tier": "official"
-   },
-   {
-    "url": "https://cdn.shopify.com/s/files/1/0604/5702/5674/files/Ficha_tecnica_Bobal_Esp-Eng_compressed.pdf",
-    "title": "Raíces Bobal: wine sheet",
-    "publisher": "Wine sheet hosted by a wine shop",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
    }
   ]
  },
@@ -109,16 +102,17 @@
   ]
  },
  "temp": {
-  "text": "16–18 °C for one Bobal, says a wine shop.",
+  "text": "General guide: 10–12 °C for lively whites and rosés, 12–14 °C for fuller whites, 16–17 °C for reds.",
   "src": [
    {
-    "url": "https://privateceller.es/en/red-wine/4551441-red-wine-hispano-suizas-bobos-finca-casa-la-borracha-aged-do-utiel-requena-valencian-community-spain-bobal-75-cl-8437008397078.html",
-    "title": "Bobos Finca Casa la Borracha",
-    "publisher": "Private Celler (wine shop)",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "url": "https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-temperature/serving-temperature-revealing-aromas,3465,17603.html",
+    "title": "Serving temperature, revealing aromas (general guide by wine type)",
+    "publisher": "BIVB, bourgogne-wines.com",
+    "accessed": "2026-12-24",
+    "tier": "official"
    }
-  ]
+  ],
+  "general": true
  },
  "glass": {
   "text": "General guidance: a stemmed glass that closes in at the top, with a wide bowl for reds and a narrower one for whites; fill it to about a third.",
@@ -158,29 +152,27 @@
   ]
  },
  "food": {
-  "text": "Venison, spaghetti or tapas, says a wine shop. One wine sheet suggests rice with chicken, or barbecued ribs.",
+  "text": "General guide by grape, not a rule of the region. Bobal: roast chicken with pomegranate, or chicken with orange. Dishes of the area include ajoarriero, a cod and garlic paste, and morteruelo, a warm meat pâté.",
   "src": [
    {
-    "url": "https://privateceller.es/en/red-wine/4551441-red-wine-hispano-suizas-bobos-finca-casa-la-borracha-aged-do-utiel-requena-valencian-community-spain-bobal-75-cl-8437008397078.html",
-    "title": "Bobos Finca Casa la Borracha",
-    "publisher": "Private Celler (wine shop)",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "url": "https://winefolly.com/grapes/bobal/",
+    "title": "Bobal: taste and food",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-24",
+    "tier": "reliable"
    },
    {
-    "url": "https://cdn.shopify.com/s/files/1/0604/5702/5674/files/Ficha_tecnica_Bobal_Esp-Eng_compressed.pdf",
-    "title": "Raíces Bobal: wine sheet",
-    "publisher": "Wine sheet hosted by a wine shop",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "url": "https://utielrequena.org/wp-content/uploads/2026/02/Libro-corporativo-DO-UR.pdf",
+    "title": "Book of the denomination (in Spanish)",
+    "publisher": "Consejo Regulador DO Utiel-Requena",
+    "accessed": "2026-12-24",
+    "tier": "official"
    }
-  ]
+  ],
+  "general": true
  },
  "foods": [
-  "meat",
-  "pasta",
-  "poultry",
-  "pork"
+  "poultry"
  ],
  "try": [
   {

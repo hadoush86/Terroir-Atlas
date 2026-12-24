@@ -96,16 +96,17 @@
   ]
  },
  "temp": {
-  "text": "White with Torrontés and Chardonnay: 8–10 °C.",
+  "text": "General guide: 10–12 °C for lively whites, 12–14 °C for fuller whites, 16–17 °C for reds.",
   "src": [
    {
-    "url": "https://www.systembolaget.se/623108",
-    "title": "Ecologica Familias Torrontés Chardonnay 2026, Famatina (in Swedish)",
-    "publisher": "Systembolaget",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "url": "https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-temperature/serving-temperature-revealing-aromas,3465,17603.html",
+    "title": "Serving temperature, revealing aromas (general guide by wine type)",
+    "publisher": "BIVB, bourgogne-wines.com",
+    "accessed": "2026-12-24",
+    "tier": "official"
    }
-  ]
+  ],
+  "general": true
  },
  "glass": {
   "text": "General guidance: a stemmed glass that closes in at the top, with a wide bowl for reds and a narrower one for whites; fill it to about a third.",
@@ -175,30 +176,38 @@
   "general": true
  },
  "food": {
-  "text": "White: fish, chicken or pasta with a creamy sauce. Malbec: spaghetti bolognese, grilled steak or cheese.",
+  "text": "General guide by grape, not a rule of the region. Torrontés Riojano: chicken, fish, tofu and dishes with spices or fresh herbs. Malbec: lean red meat, burgers and blue cheese. Cabernet Sauvignon: lamb, beef, game and firm cheese.",
   "src": [
    {
-    "url": "https://la-riojana.squarespace.com/santa-florentina",
-    "title": "Santa Florentina wines",
-    "publisher": "La Riojana (producer)",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "url": "https://winefolly.com/grapes/torrontes/",
+    "title": "Torrontés: taste and food",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-24",
+    "tier": "reliable"
    },
    {
-    "url": "https://www.systembolaget.se/623108",
-    "title": "Ecologica Familias Torrontés Chardonnay 2026, Famatina (in Swedish)",
-    "publisher": "Systembolaget",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "url": "https://winefolly.com/grapes/malbec/",
+    "title": "Malbec: taste and food",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-24",
+    "tier": "reliable"
+   },
+   {
+    "url": "https://www.wineaustralia.com/getmedia/598f7973-7adc-4706-be7e-54e5e35dac13/DIGI_Web_Discover-booklet-E.pdf",
+    "title": "Discover Australian Wine: grape varieties, with food (booklet)",
+    "publisher": "Wine Australia",
+    "accessed": "2026-12-24",
+    "tier": "official"
    }
-  ]
+  ],
+  "general": true
  },
  "foods": [
-  "seafood",
-  "poultry",
-  "pasta",
+  "cheese",
   "meat",
-  "cheese"
+  "poultry",
+  "seafood",
+  "veg"
  ],
  "try": [
   {

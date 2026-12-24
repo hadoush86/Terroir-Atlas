@@ -41,34 +41,27 @@
   ]
  },
  "style": {
-  "text": "Best known for sparkling wine. The grapes for it are picked early, which suits the humid summers. Merlot is the leading fine red.",
+  "text": "Known for sparkling wine since the 1980s. The Pinot Noir for it is picked early. Merlot leads the reds of the Vale dos Vinhedos.",
   "src": [
-   {
-    "url": "https://www.decanter.com/wine-travel/south-america/brazil-wineries-serra-gaucha-413347/",
-    "title": "Serra Gaúcha: travel guide",
-    "publisher": "Decanter",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
-   },
    {
     "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/943803/1/142412012p.12.pdf",
     "title": "Pinot Noir in the south of Brazil (in Portuguese)",
     "publisher": "Embrapa Uva e Vinho",
     "accessed": "2026-12-22",
     "tier": "official"
+   },
+   {
+    "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1142177/1/IGs-RS-Cap5.pdf",
+    "title": "Wine regions with a protected name in Rio Grande do Sul, chapter 5 (in Portuguese)",
+    "publisher": "Embrapa",
+    "accessed": "2026-12-24",
+    "tier": "official"
    }
   ]
  },
  "grapes": {
-  "text": "Merlot, Chardonnay and Pinot Noir lead the fine wines. American grapes such as Isabella go into grape juice and simple table wine.",
+  "text": "Many European grapes grow here, among them Merlot, Chardonnay, Riesling Itálico and Pinot Noir. American grapes such as Isabella go into grape juice and simple table wine.",
   "src": [
-   {
-    "url": "https://www.decanter.com/wine-travel/south-america/brazil-wineries-serra-gaucha-413347/",
-    "title": "Serra Gaúcha: travel guide",
-    "publisher": "Decanter",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
-   },
    {
     "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/943803/1/142412012p.12.pdf",
     "title": "Pinot Noir in the south of Brazil (in Portuguese)",
@@ -81,6 +74,13 @@
     "title": "Grape varieties for wine and juice (in Portuguese)",
     "publisher": "Embrapa Uva e Vinho",
     "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1142177/1/IGs-RS-Cap5.pdf",
+    "title": "Wine regions with a protected name in Rio Grande do Sul, chapter 5 (in Portuguese)",
+    "publisher": "Embrapa",
+    "accessed": "2026-12-24",
     "tier": "official"
    }
   ]
@@ -98,14 +98,14 @@
   ]
  },
  "area": {
-  "text": "Green hills in the far south of Brazil, near the town of Bento Gonçalves. About 80% of the wine of the country is made here.",
+  "text": "Hills in the north-east of Rio Grande do Sul, in the far south of Brazil. Vines grow up to about 900 metres.",
   "src": [
    {
-    "url": "https://www.decanter.com/wine-travel/south-america/brazil-wineries-serra-gaucha-413347/",
-    "title": "Serra Gaúcha: travel guide",
-    "publisher": "Decanter",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1142177/1/IGs-RS-Cap5.pdf",
+    "title": "Wine regions with a protected name in Rio Grande do Sul, chapter 5 (in Portuguese)",
+    "publisher": "Embrapa",
+    "accessed": "2026-12-24",
+    "tier": "official"
    }
   ]
  },
@@ -174,16 +174,24 @@
   ]
  },
  "food": {
-  "text": "Merlot: barbecue (churrasco) with salty, juicy meat. Both the grape and the dish are specialities of this state, says a newspaper from Porto Alegre.",
+  "text": "General guide by grape, not a rule of the region. Merlot: pizza and barbecue chicken. Chardonnay: white fish, prawns, crab, chicken and pork. Pinot Noir: pork, chicken, game birds, beef and salmon.",
   "src": [
    {
-    "url": "https://www.jornaldocomercio.com/_conteudo/2017/05/especiais/gastronomia_e_vinhos_2017/561058-equilibrio-e-a-chave-para-combinar-vinhos-e-pratos.html",
-    "title": "Balance is the key to pairing wine and food (in Portuguese)",
-    "publisher": "Jornal do Comércio, Porto Alegre",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "url": "https://winefolly.com/grapes/merlot/",
+    "title": "Merlot: taste and food",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-24",
+    "tier": "reliable"
+   },
+   {
+    "url": "https://www.wineaustralia.com/getmedia/598f7973-7adc-4706-be7e-54e5e35dac13/DIGI_Web_Discover-booklet-E.pdf",
+    "title": "Discover Australian Wine: grape varieties, with food (booklet)",
+    "publisher": "Wine Australia",
+    "accessed": "2026-12-24",
+    "tier": "official"
    }
-  ]
+  ],
+  "general": true
  },
  "try": [
   {
@@ -200,6 +208,9 @@
   "note": "Tiers not given: no official ranking of Serra Gaúcha estates exists. Any names under “Producers to know” are unranked."
  },
  "foods": [
-  "meat"
+  "meat",
+  "pork",
+  "poultry",
+  "seafood"
  ]
 }

@@ -22,38 +22,38 @@
   }
  ],
  "taste": {
-  "text": "One Viognier from Grover: peach, apricot, tropical fruit, flowers and a little honey.",
-  "src": [
-   {
-    "url": "https://businesstoday.in/magazine/food/story/five-indian-wines-for-indian-food-38099-2013-02-21",
-    "title": "Five Indian wines for Indian food",
-    "publisher": "Business Today (India)",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
-   }
-  ]
- },
- "style": {
-  "text": "The best-known wine is La Réserve, a red blend of Cabernet Sauvignon and Shiraz.",
+  "text": "Reds: dark fruit. For whites, no checked source describes the taste of the region.",
   "src": [
    {
     "url": "https://www.decanter.com/premium/an-introduction-to-indian-wine-533603/",
     "title": "An introduction to Indian wine",
     "publisher": "Decanter",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "accessed": "2026-12-24",
+    "tier": "reliable"
+   }
+  ]
+ },
+ "style": {
+  "text": "Best known for red blends of Shiraz and Cabernet Sauvignon.",
+  "src": [
+   {
+    "url": "https://www.decanter.com/premium/an-introduction-to-indian-wine-533603/",
+    "title": "An introduction to Indian wine",
+    "publisher": "Decanter",
+    "accessed": "2026-12-24",
+    "tier": "reliable"
    }
   ]
  },
  "grapes": {
-  "text": "More than 12 wine grapes grow here, among them Cabernet Sauvignon, Merlot, Shiraz and Chenin Blanc.",
+  "text": "Shiraz and Cabernet Sauvignon stand out. Merlot, Chenin Blanc, Sauvignon Blanc and Chardonnay grow here too.",
   "src": [
    {
-    "url": "https://www.karnataka.com/industry/wine/",
-    "title": "Wine industry in Karnataka",
-    "publisher": "Karnataka.com",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "url": "https://www.decanter.com/premium/an-introduction-to-indian-wine-533603/",
+    "title": "An introduction to Indian wine",
+    "publisher": "Decanter",
+    "accessed": "2026-12-24",
+    "tier": "reliable"
    }
   ]
  },
@@ -61,7 +61,7 @@
   "na": "Not available: no checked source shows official quality levels for Karnataka wine."
  },
  "area": {
-  "text": "South-west India. The best-known vineyards are in the Nandi Hills, near Bengaluru.",
+  "text": "South-west India. The best-known vineyards are in the Nandi Hills, at about 920 metres near Bengaluru. Others are in the Hampi Hills.",
   "src": [
    {
     "url": "https://karnatakatourism.org/en/experiences/grover-zampa-vineyards",
@@ -74,22 +74,23 @@
     "url": "https://www.decanter.com/premium/an-introduction-to-indian-wine-533603/",
     "title": "An introduction to Indian wine",
     "publisher": "Decanter",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "accessed": "2026-12-24",
+    "tier": "reliable"
    }
   ]
  },
  "temp": {
-  "text": "Viognier: 8–10 °C.",
+  "text": "General guide: 10–12 °C for lively whites, 12–14 °C for fuller whites, 16–17 °C for reds.",
   "src": [
    {
-    "url": "https://businesstoday.in/magazine/food/story/five-indian-wines-for-indian-food-38099-2013-02-21",
-    "title": "Five Indian wines for Indian food",
-    "publisher": "Business Today (India)",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "url": "https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-temperature/serving-temperature-revealing-aromas,3465,17603.html",
+    "title": "Serving temperature, revealing aromas (general guide by wine type)",
+    "publisher": "BIVB, bourgogne-wines.com",
+    "accessed": "2026-12-24",
+    "tier": "official"
    }
-  ]
+  ],
+  "general": true
  },
  "glass": {
   "text": "General guidance: a stemmed glass that closes in at the top, with a wide bowl for reds and a narrower one for whites; fill it to about a third.",
@@ -159,16 +160,24 @@
   "general": true
  },
  "food": {
-  "text": "Viognier: yellow dal with garlic, or dhansak, a Parsi stew.",
+  "text": "General guide by grape, not a rule of the region. Cabernet Sauvignon: lamb, beef, game and firm cheese. Syrah: grilled or roast lamb, beef, game and firm aged cheese. Viognier: scallops, mild chicken tagine and dishes with fruit, almonds or herbs.",
   "src": [
    {
-    "url": "https://businesstoday.in/magazine/food/story/five-indian-wines-for-indian-food-38099-2013-02-21",
-    "title": "Five Indian wines for Indian food",
-    "publisher": "Business Today (India)",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "url": "https://www.wineaustralia.com/getmedia/598f7973-7adc-4706-be7e-54e5e35dac13/DIGI_Web_Discover-booklet-E.pdf",
+    "title": "Discover Australian Wine: grape varieties, with food (booklet)",
+    "publisher": "Wine Australia",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   },
+   {
+    "url": "https://winefolly.com/grapes/viognier/",
+    "title": "Viognier: taste and food",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-24",
+    "tier": "reliable"
    }
-  ]
+  ],
+  "general": true
  },
  "try": [
   {
@@ -183,5 +192,11 @@
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Karnataka estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "foods": [
+  "cheese",
+  "meat",
+  "poultry",
+  "seafood"
+ ]
 }

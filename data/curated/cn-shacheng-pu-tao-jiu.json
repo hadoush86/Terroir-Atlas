@@ -47,40 +47,33 @@
   ]
  },
  "style": {
-  "text": "Balanced, fresh wines, says a winemaker of the area. Ningxia wines are often fuller.",
+  "text": "Whites are fresh, with rich fruit. Reds are full and firm. Rosés are soft and fruity.",
   "src": [
-   {
-    "url": "https://www.jamessuckling.com/wine-tasting-reports/poised-and-elegant-chinese-wines-huailai-could-hold-key-to-unlocking-greatness/",
-    "title": "Poised and elegant Chinese wines: Huailai",
-    "publisher": "JamesSuckling.com",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
-   }
-  ]
- },
- "grapes": {
-  "text": "Longyan is the local grape. Marselan grew here first in China. Many French grapes are allowed too.",
-  "src": [
-   {
-    "url": "https://www.decanterchina.com/en/columns/demeis-view-wine-communication-from-a-chinese-winemaker/dragon-eyes",
-    "title": "Dragon Eyes (Longyan), by Li Demei",
-    "publisher": "Decanter China",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
-   },
-   {
-    "url": "https://www.wynnresortsmacau.com/en/wynn-signature/chinese-wine-awards/chinese-wine-regions/jingjinji",
-    "title": "Chinese wine region: Beijing, Hebei and Inner Mongolia",
-    "publisher": "Wynn Signature Chinese Wine Awards",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
-   },
    {
     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/65636",
     "title": "Technical specifications: Shacheng Pu Tao Jiu (Shacheng Wine)",
     "publisher": "People’s Government of Huailai County, via European Commission eAmbrosia",
     "accessed": "2026-12-22",
     "tier": "official"
+   }
+  ]
+ },
+ "grapes": {
+  "text": "Longyan (Dragon Eyes) is the main local grape. Marselan was first planted in China here. Many French grapes are allowed too.",
+  "src": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/65636",
+    "title": "Technical specifications: Shacheng Pu Tao Jiu (Shacheng Wine)",
+    "publisher": "People’s Government of Huailai County, via European Commission eAmbrosia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.decanter.com/sponsored/china-around-the-regions-540147/",
+    "title": "China: around the regions (sponsored article)",
+    "publisher": "Decanter",
+    "accessed": "2026-12-24",
+    "tier": "reliable"
    }
   ]
  },
@@ -97,15 +90,8 @@
   ]
  },
  "area": {
-  "text": "A basin between mountains in Hebei province, north-west of Beijing.",
+  "text": "A basin about 700 metres high in Hebei province, along the Sanggan and Yang rivers.",
   "src": [
-   {
-    "url": "https://www.wynnresortsmacau.com/en/wynn-signature/chinese-wine-awards/chinese-wine-regions/jingjinji",
-    "title": "Chinese wine region: Beijing, Hebei and Inner Mongolia",
-    "publisher": "Wynn Signature Chinese Wine Awards",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
-   },
    {
     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/65636",
     "title": "Technical specifications: Shacheng Pu Tao Jiu (Shacheng Wine)",
@@ -168,16 +154,17 @@
   "general": true
  },
  "food": {
-  "text": "A white blend with Longyan: spicy food, says a wine competition.",
+  "text": "General guide by grape, not a rule of the region. Cabernet Sauvignon: lamb, beef, game and firm cheese. No food guide was found for Longyan or Marselan.",
   "src": [
    {
-    "url": "https://internationalwinechallenge.com/canopy/beverage_details?wid=152778",
-    "title": "Great Wall Longyan White 2019",
-    "publisher": "International Wine Challenge",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "url": "https://www.wineaustralia.com/getmedia/598f7973-7adc-4706-be7e-54e5e35dac13/DIGI_Web_Discover-booklet-E.pdf",
+    "title": "Discover Australian Wine: grape varieties, with food (booklet)",
+    "publisher": "Wine Australia",
+    "accessed": "2026-12-24",
+    "tier": "official"
    }
-  ]
+  ],
+  "general": true
  },
  "try": [
   {
@@ -192,5 +179,9 @@
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Shacheng estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "foods": [
+  "cheese",
+  "meat"
+ ]
 }

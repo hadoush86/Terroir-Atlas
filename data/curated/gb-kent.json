@@ -22,19 +22,27 @@
   }
  ],
  "taste": {
-  "text": "As one Kent winery describes its wines: sparkling with apple, citrus and strawberry; still Bacchus with elderflower, grapefruit and melon.",
+  "text": "General guide for English wine. Sparkling: complex, elegant and very fresh. Bacchus: grassy and herbal, or full of fruit.",
   "src": [
    {
-    "url": "https://chapeldown.com/pages/food-pairing",
-    "title": "Food pairing",
-    "publisher": "Chapel Down (Kent winery)",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "url": "https://winegb.co.uk/wines/styles/sparkling-wines/",
+    "title": "Sparkling wines",
+    "publisher": "WineGB (Wines of Great Britain)",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   },
+   {
+    "url": "https://winegb.co.uk/?p=675",
+    "title": "Still white wines",
+    "publisher": "WineGB (Wines of Great Britain)",
+    "accessed": "2026-12-24",
+    "tier": "official"
    }
-  ]
+  ],
+  "general": true
  },
  "style": {
-  "text": "Fresh sparkling wine from chalk hills, and scented still whites from grapes such as Bacchus and Ortega.",
+  "text": "Fresh sparkling wine made the traditional way, and a newer wave of still wines from grapes such as Bacchus and Chardonnay.",
   "src": [
    {
     "url": "https://kentdowns.org.uk/blog/2025/06/vineyards-of-the-kent-downs/",
@@ -44,16 +52,16 @@
     "tier": "official"
    },
    {
-    "url": "https://biddendenvineyards.com/product/ortega/",
-    "title": "Biddenden Ortega",
-    "publisher": "Biddenden Vineyards (Kent)",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "url": "https://winegb.co.uk/wines/regions/",
+    "title": "Wine regions of Great Britain",
+    "publisher": "WineGB (Wines of Great Britain)",
+    "accessed": "2026-12-24",
+    "tier": "official"
    }
   ]
  },
  "grapes": {
-  "text": "Chardonnay and Pinot Noir for sparkling wine. Bacchus and Ortega for still white wine. No official list exists for Kent alone.",
+  "text": "Chardonnay does very well here. Pinot Noir and Bacchus are the other names to know. No official list exists for Kent alone.",
   "src": [
    {
     "url": "https://kentdowns.org.uk/blog/2025/06/vineyards-of-the-kent-downs/",
@@ -63,11 +71,11 @@
     "tier": "official"
    },
    {
-    "url": "https://biddendenvineyards.com/product/ortega/",
-    "title": "Biddenden Ortega",
-    "publisher": "Biddenden Vineyards (Kent)",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "url": "https://winegb.co.uk/wines/regions/",
+    "title": "Wine regions of Great Britain",
+    "publisher": "WineGB (Wines of Great Britain)",
+    "accessed": "2026-12-24",
+    "tier": "official"
    }
   ]
  },
@@ -84,14 +92,14 @@
   ]
  },
  "area": {
-  "text": "The south-east corner of England, sunnier and warmer than much of the country.",
+  "text": "The south-east corner of England, with chalk hills called the Kent Downs and a mild climate.",
   "src": [
    {
-    "url": "https://www.decanter.com/wine-travel/kent-wine-tour-top-wineries-to-visit-412661/",
-    "title": "Kent wine tour: top wineries to visit",
-    "publisher": "Decanter",
+    "url": "https://kentdowns.org.uk/blog/2025/06/vineyards-of-the-kent-downs/",
+    "title": "Vineyards of the Kent Downs",
+    "publisher": "Kent Downs National Landscape",
     "accessed": "2026-12-22",
-    "tier": "secondary"
+    "tier": "official"
    }
   ]
  },
@@ -128,23 +136,24 @@
   "na": "Not available: no checked source says how long wines from Kent keep."
  },
  "food": {
-  "text": "Sparkling: fish and chips, or as an aperitif. Still Ortega: seafood and lightly spiced dishes.",
+  "text": "General guide for English wine. Sparkling: fish and chips. Bacchus: asparagus, seafood, and Thai or Indian dishes. Chardonnay: smoked salmon, fish and goat’s cheese.",
   "src": [
    {
-    "url": "https://chapeldown.com/pages/food-pairing",
-    "title": "Food pairing",
-    "publisher": "Chapel Down (Kent winery)",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "url": "https://winegb.co.uk/blog/the-a-to-z-of-english-wine-week-2026/",
+    "title": "The A to Z of English Wine Week 2026",
+    "publisher": "WineGB (Wines of Great Britain)",
+    "accessed": "2026-12-24",
+    "tier": "official"
    },
    {
-    "url": "https://biddendenvineyards.com/product/ortega/",
-    "title": "Biddenden Ortega",
-    "publisher": "Biddenden Vineyards (Kent)",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "url": "https://winegb.co.uk/?p=675",
+    "title": "Still white wines",
+    "publisher": "WineGB (Wines of Great Britain)",
+    "accessed": "2026-12-24",
+    "tier": "official"
    }
-  ]
+  ],
+  "general": true
  },
  "try": [
   {
@@ -159,5 +168,10 @@
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Kent estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "foods": [
+  "cheese",
+  "seafood",
+  "veg"
+ ]
 }

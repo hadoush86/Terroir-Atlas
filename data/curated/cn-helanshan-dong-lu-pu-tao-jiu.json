@@ -22,7 +22,7 @@
   }
  ],
  "taste": {
-  "text": "Reds: deep, ripe and round, with dark fruit. Whites: fresh and balanced.",
+  "text": "Reds: rich, ripe and round. Whites: fresh and balanced.",
   "src": [
    {
     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/65625",
@@ -30,63 +30,49 @@
     "publisher": "People’s Government of Ningxia Hui Autonomous Region, via European Commission eAmbrosia",
     "accessed": "2026-12-22",
     "tier": "official"
-   },
-   {
-    "url": "https://www.wynnresortsmacau.com/en/wynn-signature/chinese-wine-awards/chinese-wine-regions/ningxia",
-    "title": "Chinese wine region: Ningxia",
-    "publisher": "Wynn Signature Chinese Wine Awards",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
-   },
-   {
-    "url": "https://www.decanter.com/premium/ningxia-chinas-rapidly-emerging-fine-wine-region-535584",
-    "title": "Ningxia: China’s rapidly emerging fine wine region",
-    "publisher": "Decanter",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
    }
   ]
  },
  "style": {
-  "text": "Mostly full, dry reds in the style of Bordeaux. Newer wines are gentler, with less taste of oak.",
+  "text": "Mostly dry reds. Newer wines are gentler, with less new oak.",
   "src": [
    {
     "url": "https://www.decanter.com/premium/ningxia-chinas-rapidly-emerging-fine-wine-region-535584",
     "title": "Ningxia: China’s rapidly emerging fine wine region",
     "publisher": "Decanter",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "accessed": "2026-12-24",
+    "tier": "reliable"
    }
   ]
  },
  "grapes": {
-  "text": "Cabernet Sauvignon leads. Marselan is the rising star, and Chardonnay is the main white.",
+  "text": "Cabernet Sauvignon leads many of the reds. Merlot, Marselan and Cabernet Gernischt follow, and Chardonnay is the main white.",
   "src": [
-   {
-    "url": "https://www.wynnresortsmacau.com/en/wynn-signature/chinese-wine-awards/chinese-wine-regions/ningxia",
-    "title": "Chinese wine region: Ningxia",
-    "publisher": "Wynn Signature Chinese Wine Awards",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
-   },
    {
     "url": "https://www.decanter.com/premium/ningxia-chinas-rapidly-emerging-fine-wine-region-535584",
     "title": "Ningxia: China’s rapidly emerging fine wine region",
     "publisher": "Decanter",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "accessed": "2026-12-24",
+    "tier": "reliable"
    }
   ]
  },
  "levels": {
-  "text": "Ningxia ranks its wineries in steps, as Bordeaux does. The ranking is checked again every two years.",
+  "text": "Ningxia has ranked its wineries in steps since 2013, on the model of Bordeaux. In 2021, 57 wineries were ranked. The ranking is checked again every two years.",
   "src": [
    {
-    "url": "https://www.wynnresortsmacau.com/en/wynn-signature/chinese-wine-awards/chinese-wine-regions/ningxia",
-    "title": "Chinese wine region: Ningxia",
-    "publisher": "Wynn Signature Chinese Wine Awards",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "url": "https://www.decanter.com/premium/ningxia-chinas-rapidly-emerging-fine-wine-region-535584",
+    "title": "Ningxia: China’s rapidly emerging fine wine region",
+    "publisher": "Decanter",
+    "accessed": "2026-12-24",
+    "tier": "reliable"
+   },
+   {
+    "url": "https://www.chinadaily.com.cn/a/202109/27/WS6151bd58a310cdd39bc6be42.html",
+    "title": "Ningxia wineries ranked, 27 September 2021",
+    "publisher": "China Daily",
+    "accessed": "2026-12-24",
+    "tier": "reliable"
    }
   ]
  },
@@ -169,16 +155,17 @@
   "general": true
  },
  "food": {
-  "text": "Reds: grilled mutton skewers, beef and lamb.",
+  "text": "General guide by grape, not a rule of the region. Cabernet Sauvignon: lamb, beef, game and firm cheese. Chardonnay: white fish, prawns, crab, chicken and pork. No food guide was found for Marselan.",
   "src": [
    {
-    "url": "https://en.people.cn/n3/2026/0202/c90000-20421461.html",
-    "title": "China’s leading wine-producing region spurs wine economy via wine pairing",
-    "publisher": "Xinhua, via People’s Daily Online",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "url": "https://www.wineaustralia.com/getmedia/598f7973-7adc-4706-be7e-54e5e35dac13/DIGI_Web_Discover-booklet-E.pdf",
+    "title": "Discover Australian Wine: grape varieties, with food (booklet)",
+    "publisher": "Wine Australia",
+    "accessed": "2026-12-24",
+    "tier": "official"
    }
-  ]
+  ],
+  "general": true
  },
  "try": [
   {
@@ -193,5 +180,12 @@
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Ningxia estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "foods": [
+  "cheese",
+  "meat",
+  "pork",
+  "poultry",
+  "seafood"
+ ]
 }

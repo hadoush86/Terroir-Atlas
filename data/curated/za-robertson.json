@@ -21,19 +21,20 @@
   }
  ],
  "taste": {
-  "text": "Chardonnay without oak: citrus and green apple, with a chalky touch. Sparkling wine: apple, lemon curd and brioche.",
+  "text": "General guide by grape, not a rule of the region. Chardonnay: lime, green apple, pear and melon, with butter, toast and vanilla from oak. Sauvignon Blanc: asparagus, kiwi, lemon, lime, passion fruit and gooseberry. Shiraz: black pepper, blackberry, plum, violet and black olive.",
   "src": [
    {
-    "url": "https://www.winewithseth.com/winewiki/robertson/",
-    "title": "Robertson: wine guide",
-    "publisher": "Wine with Seth",
-    "accessed": "2026-12-23",
-    "tier": "secondary"
+    "url": "https://www.wosa.co.za/wosadocs/WINE_WISE_English.pdf",
+    "title": "Wine Wise, training book: grapes and food",
+    "publisher": "Wines of South Africa",
+    "accessed": "2026-12-24",
+    "tier": "official"
    }
-  ]
+  ],
+  "general": true
  },
  "style": {
-  "text": "Known for Chardonnay grown on lime-rich soil, and for sparkling wine made like Champagne, called Cap Classique here. There are full reds too, and sweet fortified wines, the old speciality of the area.",
+  "text": "Known for Chardonnay from lime-rich soil. There are reds from Shiraz and Cabernet Sauvignon too, and sweet fortified wines, the old speciality of the area.",
   "src": [
    {
     "url": "https://www.wosa.co.za/The-Industry/Winegrowing-Areas/Winelands-of-South-Africa/",
@@ -41,18 +42,11 @@
     "publisher": "Wines of South Africa (WOSA)",
     "accessed": "2026-12-22",
     "tier": "official"
-   },
-   {
-    "url": "https://www.winewithseth.com/winewiki/robertson/",
-    "title": "Robertson: wine guide",
-    "publisher": "Wine with Seth",
-    "accessed": "2026-12-23",
-    "tier": "secondary"
    }
   ]
  },
  "grapes": {
-  "text": "Chardonnay leads the way. Sauvignon Blanc came later. Shiraz and Cabernet Sauvignon make good reds. Muscadel, a Muscat grape, gives the sweet wines.",
+  "text": "Chardonnay, Sauvignon Blanc, Shiraz and Cabernet Sauvignon are the names to know. The area also makes fortified dessert wine.",
   "src": [
    {
     "url": "https://www.wosa.co.za/The-Industry/Winegrowing-Areas/Winelands-of-South-Africa/",
@@ -60,13 +54,6 @@
     "publisher": "Wines of South Africa (WOSA)",
     "accessed": "2026-12-22",
     "tier": "official"
-   },
-   {
-    "url": "https://www.winewithseth.com/winewiki/robertson/",
-    "title": "Robertson: wine guide",
-    "publisher": "Wine with Seth",
-    "accessed": "2026-12-23",
-    "tier": "secondary"
    }
   ]
  },
@@ -83,7 +70,7 @@
   ]
  },
  "area": {
-  "text": "A warm, dry valley along the Breede River, about 160 km east of Cape Town. It is called the “valley of vines and roses”.",
+  "text": "A valley along the Breede River, east of Cape Town, with soil rich in lime.",
   "src": [
    {
     "url": "https://www.wosa.co.za/The-Industry/Winegrowing-Areas/Winelands-of-South-Africa/",
@@ -91,13 +78,6 @@
     "publisher": "Wines of South Africa (WOSA)",
     "accessed": "2026-12-22",
     "tier": "official"
-   },
-   {
-    "url": "https://www.winewithseth.com/winewiki/robertson/",
-    "title": "Robertson: wine guide",
-    "publisher": "Wine with Seth",
-    "accessed": "2026-12-23",
-    "tier": "secondary"
    }
   ]
  },
@@ -182,28 +162,25 @@
   "general": true
  },
  "food": {
-  "text": "Chardonnay with grilled fish, roast chicken, or chicken in a coconut sauce. Cabernet Sauvignon with lamb chops. Sweet Muscadel with dark chocolate or dried figs. The advice comes from a wine guide and a shop.",
+  "text": "General guide by grape, not a rule of the region. Chardonnay: fish, oysters, chicken, pork and creamy pasta. Sauvignon Blanc: seafood, goat’s cheese, green salads, asparagus and smoked fish. Shiraz: grilled pork ribs, sausages, aubergine with feta and aged cheddar.",
   "src": [
    {
-    "url": "https://www.winewithseth.com/winewiki/robertson/",
-    "title": "Robertson: wine guide",
-    "publisher": "Wine with Seth",
-    "accessed": "2026-12-23",
-    "tier": "secondary"
-   },
-   {
-    "url": "https://www.woolworths.co.za/content/5-ways/wcellar/great-chardonnay/_/A-cmp213278?isFromPLP=true",
-    "title": "Great Chardonnay",
-    "publisher": "Woolworths (shop)",
-    "accessed": "2026-12-23",
-    "tier": "secondary"
+    "url": "https://www.wosa.co.za/wosadocs/WINE_WISE_English.pdf",
+    "title": "Wine Wise, training book: grapes and food",
+    "publisher": "Wines of South Africa",
+    "accessed": "2026-12-24",
+    "tier": "official"
    }
-  ]
+  ],
+  "general": true
  },
  "foods": [
-  "seafood",
+  "cheese",
+  "pasta",
+  "pork",
   "poultry",
-  "meat"
+  "seafood",
+  "veg"
  ],
  "try": [
   {

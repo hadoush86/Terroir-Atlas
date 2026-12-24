@@ -52,19 +52,19 @@
   ]
  },
  "grapes": {
-  "text": "At least 85% Aglianico. Other red grapes may join it.",
+  "text": "Mostly Aglianico. Up to 15% of other red grapes may join it.",
   "src": [
    {
-    "url": "https://italianwinecentral.com/denomination/taurasi-docg/",
-    "title": "Taurasi DOCG",
-    "publisher": "Italian Wine Central",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "url": "https://agricoltura.regione.campania.it/pubblicazioni/pdf/DOCGTAU1.PDF",
+    "title": "Taurasi DOCG (in Italian)",
+    "publisher": "Region of Campania, agriculture",
+    "accessed": "2026-12-24",
+    "tier": "official"
    }
   ]
  },
  "levels": {
-  "text": "One name with the top Italian rank, DOCG. Riserva is aged for at least four years.",
+  "text": "One name with the top Italian rank, DOCG. It is aged for at least three years, and Riserva for at least four.",
   "src": [
    {
     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/26840",
@@ -72,13 +72,6 @@
     "publisher": "European Commission, DG AGRI (eAmbrosia)",
     "accessed": "2026-12-22",
     "tier": "official"
-   },
-   {
-    "url": "https://italianwinecentral.com/denomination/taurasi-docg/",
-    "title": "Taurasi DOCG",
-    "publisher": "Italian Wine Central",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
    }
   ]
  },
@@ -95,16 +88,17 @@
   ]
  },
  "temp": {
-  "text": "16–18 °C, says a wine shop about one Riserva.",
+  "text": "General guide for red wine: 16–17 °C.",
   "src": [
    {
-    "url": "https://bottleofitaly.com/en-us/products/taurasi-docg-riserva-radici-mastroberardino",
-    "title": "Taurasi Riserva Radici, Mastroberardino",
-    "publisher": "Bottle of Italy (wine shop)",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "url": "https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-temperature/serving-temperature-revealing-aromas,3465,17603.html",
+    "title": "Serving temperature, revealing aromas (general guide by wine type)",
+    "publisher": "BIVB, bourgogne-wines.com",
+    "accessed": "2026-12-24",
+    "tier": "official"
    }
-  ]
+  ],
+  "general": true
  },
  "glass": {
   "text": "General guidance for red wine: a stemmed glass with a wide, rounded bowl that closes in at the top; fill it to about a third and hold it by the foot.",
@@ -145,21 +139,20 @@
   ]
  },
  "food": {
-  "text": "Roast meat, braised game, aged cheese or mushrooms.",
+  "text": "Game, roast red meat, and strong or spicy cheese.",
   "src": [
    {
-    "url": "https://bottleofitaly.com/en-us/products/taurasi-docg-riserva-radici-mastroberardino",
-    "title": "Taurasi Riserva Radici, Mastroberardino",
-    "publisher": "Bottle of Italy (wine shop)",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "url": "https://agricoltura.regione.campania.it/pubblicazioni/pdf/DOCGTAU1.PDF",
+    "title": "Taurasi DOCG (in Italian)",
+    "publisher": "Region of Campania, agriculture",
+    "accessed": "2026-12-24",
+    "tier": "official"
    }
   ]
  },
  "foods": [
-  "meat",
   "cheese",
-  "veg"
+  "meat"
  ],
  "try": [
   {

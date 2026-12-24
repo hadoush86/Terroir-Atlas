@@ -46,7 +46,7 @@
   ]
  },
  "grapes": {
-  "text": "Only Vidal, a white grape.",
+  "text": "Vidal, a white grape.",
   "src": [
    {
     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/65626",
@@ -54,18 +54,11 @@
     "publisher": "People’s Government of Huanren Manchu Autonomous County, via European Commission eAmbrosia",
     "accessed": "2026-12-22",
     "tier": "official"
-   },
-   {
-    "url": "https://www.decanter.com/sponsored/china-producer-profile-golden-icewine-valley-huanren-541341/",
-    "title": "Producer profile: Golden Icewine Valley, Huanren",
-    "publisher": "Decanter (sponsored)",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
    }
   ]
  },
  "levels": {
-  "text": "The rules know only one level. Wineries use their own names for their better bottles.",
+  "text": "The rules know only one level.",
   "src": [
    {
     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/65626",
@@ -73,13 +66,6 @@
     "publisher": "People’s Government of Huanren Manchu Autonomous County, via European Commission eAmbrosia",
     "accessed": "2026-12-22",
     "tier": "official"
-   },
-   {
-    "url": "https://www.decanter.com/sponsored/china-producer-profile-golden-icewine-valley-huanren-541341/",
-    "title": "Producer profile: Golden Icewine Valley, Huanren",
-    "publisher": "Decanter (sponsored)",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
    }
   ]
  },
@@ -148,16 +134,17 @@
   ]
  },
  "food": {
-  "text": "Chocolate desserts and cakes with berries. Also spicy Sichuan dishes.",
+  "text": "General guide for ice wine: fruit desserts, cheesecake, ice cream, Brie or Stilton cheese.",
   "src": [
    {
-    "url": "https://www.wynnresortsmacau.com/en/wynn-signature/chinese-wine-awards/chinese-wine-regions/northeastern-china",
-    "title": "Chinese wine region: north-eastern China",
-    "publisher": "Wynn Signature Chinese Wine Awards",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "url": "https://winefolly.com/wines/ice-wine/",
+    "title": "Ice wine: taste, food and how to serve",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-24",
+    "tier": "reliable"
    }
-  ]
+  ],
+  "general": true
  },
  "try": [
   {
@@ -172,5 +159,8 @@
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Huanren estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "foods": [
+  "cheese"
+ ]
 }

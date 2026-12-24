@@ -22,15 +22,8 @@
   }
  ],
  "taste": {
-  "text": "Prune, blackberry and blackcurrant, with spice and cocoa. Full, with firm tannin.",
+  "text": "Red and black fruit with spice, and firm tannin. With age, dried fruit and truffle, and the tannin softens.",
   "src": [
-   {
-    "url": "https://www.hachette-vins.com/tout-sur-le-vin/appellations-vins/291/cahors",
-    "title": "AOC Cahors (in French)",
-    "publisher": "Hachette Vins (wine guide)",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
-   },
    {
     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3920",
     "title": "Cahier des charges: Cahors",
@@ -89,16 +82,17 @@
   ]
  },
  "temp": {
-  "text": "17–18 °C.",
+  "text": "General guide for red wine: 16–17 °C.",
   "src": [
    {
-    "url": "https://www.hachette-vins.com/tout-sur-le-vin/appellations-vins/291/cahors",
-    "title": "AOC Cahors (in French)",
-    "publisher": "Hachette Vins (wine guide)",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "url": "https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-temperature/serving-temperature-revealing-aromas,3465,17603.html",
+    "title": "Serving temperature, revealing aromas (general guide by wine type)",
+    "publisher": "BIVB, bourgogne-wines.com",
+    "accessed": "2026-12-24",
+    "tier": "official"
    }
-  ]
+  ],
+  "general": true
  },
  "glass": {
   "text": "General guidance for red wine: a stemmed glass with a wide, rounded bowl that closes in at the top; fill it to about a third and hold it by the foot.",
@@ -139,21 +133,23 @@
   ]
  },
  "food": {
-  "text": "Duck confit, game, bean stew (cassoulet), mushrooms, and blue cheese such as Roquefort.",
+  "text": "Young wines with cold meats. After 3–5 years, duck confit or cassoulet, a bean and meat stew. Also rack of lamb, beef stew, mushrooms or hard mountain cheese.",
   "src": [
    {
-    "url": "https://www.hachette-vins.com/tout-sur-le-vin/appellations-vins/291/cahors",
-    "title": "AOC Cahors (in French)",
-    "publisher": "Hachette Vins (wine guide)",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "url": "https://vindecahors.fr/accords-mets-vins-les-vins-du-sud-ouest/",
+    "title": "Matching food with the wines of the south-west (in French)",
+    "publisher": "UIVC, the Cahors wine body (vindecahors.fr)",
+    "accessed": "2026-12-24",
+    "tier": "official"
    }
   ]
  },
  "foods": [
-  "meat",
   "cheese",
-  "poultry"
+  "meat",
+  "pork",
+  "poultry",
+  "veg"
  ],
  "try": [
   {

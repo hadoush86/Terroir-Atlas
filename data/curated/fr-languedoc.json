@@ -22,15 +22,8 @@
   }
  ],
  "taste": {
-  "text": "Red: raspberry, blackcurrant, spice and pepper. Rosé: flowers and cherry. White: apricot, citrus and honey.",
+  "text": "Red: red and black fruit, with spicy and toasted notes. White: citrus, exotic fruit and white flowers. Rosé: round and full of flavour.",
   "src": [
-   {
-    "url": "https://www.hachette-vins.com/tout-sur-le-vin/appellations-vins/270/languedoc",
-    "title": "AOC Languedoc (in French)",
-    "publisher": "Hachette Vins (wine guide)",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
-   },
    {
     "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-0b3e8099-c716-4fba-aa3a-bf1572cf9fab/telechargement",
     "title": "Cahier des charges: Languedoc, 6 December 2019 (in French)",
@@ -103,16 +96,17 @@
   ]
  },
  "temp": {
-  "text": "Red: 15–17 °C. White: 10–12 °C. Rosé: 8–10 °C.",
+  "text": "General guide: 10–12 °C for lively whites and rosés, 12–14 °C for fuller whites, 16–17 °C for reds.",
   "src": [
    {
-    "url": "https://www.hachette-vins.com/tout-sur-le-vin/appellations-vins/270/languedoc",
-    "title": "AOC Languedoc (in French)",
-    "publisher": "Hachette Vins (wine guide)",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "url": "https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-temperature/serving-temperature-revealing-aromas,3465,17603.html",
+    "title": "Serving temperature, revealing aromas (general guide by wine type)",
+    "publisher": "BIVB, bourgogne-wines.com",
+    "accessed": "2026-12-24",
+    "tier": "official"
    }
-  ]
+  ],
+  "general": true
  },
  "glass": {
   "text": "General guidance: a stemmed glass that closes in at the top, with a wide bowl for reds and a narrower one for whites; fill it to about a third.",
@@ -167,21 +161,27 @@
   ]
  },
  "food": {
-  "text": "Red: red or white meat. Rosé: cold meats, stuffed tomatoes, squid and North African dishes. White: fish and fish soup.",
+  "text": "Local examples: red Montpeyroux with rack of lamb, red Saint-Christol with grilled lamb chops, and white Picpoul with raclette, a melted cheese.",
   "src": [
    {
-    "url": "https://www.hachette-vins.com/tout-sur-le-vin/appellations-vins/270/languedoc",
-    "title": "AOC Languedoc (in French)",
-    "publisher": "Hachette Vins (wine guide)",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "url": "https://languedoc-wines.com/vins-repas-de-paques/",
+    "title": "Wines for the Easter meal (in French)",
+    "publisher": "CIVL (Conseil Interprofessionnel des Vins du Languedoc)",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   },
+   {
+    "url": "https://languedoc-wines.com/quel-vin-du-languedoc-avec-les-plats-dhiver/",
+    "title": "Which Languedoc wine with winter dishes? (in French)",
+    "publisher": "CIVL (Conseil Interprofessionnel des Vins du Languedoc)",
+    "accessed": "2026-12-24",
+    "tier": "official"
    }
   ]
  },
  "foods": [
-  "meat",
-  "seafood",
-  "veg"
+  "cheese",
+  "meat"
  ],
  "try": [
   {

@@ -22,40 +22,34 @@
   }
  ],
  "taste": {
-  "text": "Cinsault: light and fruity, a little like Beaujolais. País: soft, with fresh red fruit such as raspberry. Pinot Noir: cherry, blueberry and a touch of pepper.",
+  "text": "General guide by grape, not a rule of the region. País: cherry, anise and sage. Cinsault: raspberry, redcurrant, tart cherry and violet.",
   "src": [
    {
-    "url": "https://www.cellartours.com/chile/wine-regions/itata",
-    "title": "Itata: wine region guide",
-    "publisher": "Cellar Tours",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "url": "https://winefolly.com/grapes/pais/",
+    "title": "País: taste and food",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-24",
+    "tier": "reliable"
    },
    {
-    "url": "https://cdn.shopify.com/s/files/1/0021/0400/0577/files/LA_TIRANA_-_FT_RV_PN_2021_B.pdf",
-    "title": "La Tirana Pinot Noir 2021, Itata, data sheet",
-    "publisher": "La Tirana (producer)",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "url": "https://winefolly.com/grapes/cinsault/",
+    "title": "Cinsault: taste and food",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-24",
+    "tier": "reliable"
    }
-  ]
+  ],
+  "general": true
  },
  "style": {
-  "text": "Light, fresh reds from old vines, and scented white Muscat. There is also some sweet sparkling Cinsault.",
+  "text": "Easy, fresh and fruity Cinsault, reds from País, and white wine from Muscat of Alexandria.",
   "src": [
    {
-    "url": "https://www.cellartours.com/chile/wine-regions/itata",
-    "title": "Itata: wine region guide",
-    "publisher": "Cellar Tours",
+    "url": "https://www.winesofchile.org/winegrowing-regions/",
+    "title": "Winegrowing Regions",
+    "publisher": "Wines of Chile",
     "accessed": "2026-12-22",
-    "tier": "secondary"
-   },
-   {
-    "url": "https://undurraga.cl/wp-content/uploads/2024/11/FT-ESPUMANTE-DULCE-ESP.pdf",
-    "title": "Sweet sparkling Cinsault, Itata, data sheet (in Spanish)",
-    "publisher": "Undurraga (producer)",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "tier": "official"
    }
   ]
  },
@@ -84,7 +78,7 @@
   ]
  },
  "area": {
-  "text": "Green hills in the south of Chile, near the ocean. It is one of the oldest wine areas of the country, and many vines are very old.",
+  "text": "A green, humid valley in the south of Chile. It is one of the oldest wine areas of the country.",
   "src": [
    {
     "url": "https://www.winesofchile.org/winegrowing-regions/",
@@ -92,27 +86,21 @@
     "publisher": "Wines of Chile",
     "accessed": "2026-12-22",
     "tier": "official"
-   },
-   {
-    "url": "https://www.cellartours.com/chile/wine-regions/itata",
-    "title": "Itata: wine region guide",
-    "publisher": "Cellar Tours",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
    }
   ]
  },
  "temp": {
-  "text": "Sweet sparkling Cinsault: 7–9 °C.",
+  "text": "General guide: 10–12 °C for lively whites, 12–14 °C for fuller whites, 16–17 °C for reds.",
   "src": [
    {
-    "url": "https://undurraga.cl/wp-content/uploads/2024/11/FT-ESPUMANTE-DULCE-ESP.pdf",
-    "title": "Sweet sparkling Cinsault, Itata, data sheet (in Spanish)",
-    "publisher": "Undurraga (producer)",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "url": "https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-temperature/serving-temperature-revealing-aromas,3465,17603.html",
+    "title": "Serving temperature, revealing aromas (general guide by wine type)",
+    "publisher": "BIVB, bourgogne-wines.com",
+    "accessed": "2026-12-24",
+    "tier": "official"
    }
-  ]
+  ],
+  "general": true
  },
  "glass": {
   "text": "General guidance: a stemmed glass that closes in at the top, with a wide bowl for reds and a narrower one for whites; fill it to about a third.",
@@ -182,22 +170,30 @@
   "general": true
  },
  "food": {
-  "text": "Pinot Noir: cheese, red or white meat, and pasta with sauce.",
+  "text": "General guide by grape, not a rule of the region. País: tapas, oily fish, duck, chicken, mushrooms and grilled vegetables. Cinsault: snails, stews and beef cooked in red wine. No food guide was checked for Muscat of Alexandria.",
   "src": [
    {
-    "url": "https://cdn.shopify.com/s/files/1/0021/0400/0577/files/LA_TIRANA_-_FT_RV_PN_2021_B.pdf",
-    "title": "La Tirana Pinot Noir 2021, Itata, data sheet",
-    "publisher": "La Tirana (producer)",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "url": "https://winefolly.com/grapes/pais/",
+    "title": "País: taste and food",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-24",
+    "tier": "reliable"
+   },
+   {
+    "url": "https://winefolly.com/grapes/cinsault/",
+    "title": "Cinsault: taste and food",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-24",
+    "tier": "reliable"
    }
-  ]
+  ],
+  "general": true
  },
  "foods": [
-  "cheese",
   "meat",
   "poultry",
-  "pasta"
+  "seafood",
+  "veg"
  ],
  "try": [
   {

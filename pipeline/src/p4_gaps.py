@@ -10,6 +10,7 @@ Run: python3 pipeline/src/p4_gaps.py [page id ...]   writes the producer lists i
      python3 pipeline/src/build_curated.py           writes the rows
 """
 import json, pathlib, sys
+import p4_rows
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 WIN, WEB = ROOT / 'data/wines', ROOT / 'data/web'
@@ -592,6 +593,7 @@ def apply(C):
     """Put these rows and the producer notes on the curated pages; build_curated.py calls this last."""
     for i, rows in ROWS.items():
         C[i].update(rows)
+    p4_rows.apply(C)
     for i, x in PRODUCERS.items():
         if i in C and x['tiers']:
             C[i]['producers'] = {'tiers': (C[i].get('producers') or {}).get('tiers') or [], 'note': x['tiers']}

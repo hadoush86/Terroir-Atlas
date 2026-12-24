@@ -22,7 +22,7 @@
   }
  ],
  "taste": {
-  "text": "Whites: flowers, sometimes herbs, with balanced acidity. Pinot Noir: cherry, cranberry and flowers, with a mineral finish.",
+  "text": "Whites: flowers, sometimes herbs, with balanced acidity. Pinot Noir: elegant, with a mineral finish.",
   "src": [
    {
     "url": "https://vqaontario.ca/ontario-appellations/prince-edward-county/",
@@ -30,13 +30,6 @@
     "publisher": "Ontario Wine Appellation Authority (VQA Ontario)",
     "accessed": "2026-12-22",
     "tier": "official"
-   },
-   {
-    "url": "https://www.lcbo.com/content/lcbo/en/food-and-drink/ontario-wine-country.html",
-    "title": "Ontario wine country",
-    "publisher": "LCBO, Food & Drink",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
    }
   ]
  },
@@ -162,16 +155,17 @@
   "general": true
  },
  "food": {
-  "text": "For a Pinot Noir from Closson Chase, one reviewer suggests roast chicken, veal chops and slow-cooked lamb.",
+  "text": "General guide for Ontario wine by grape. Pinot Noir: crispy duck and mushroom risotto. Pinot Gris: quiche, or tomato and mozzarella salad. Sparkling wine: sushi or fried chicken.",
   "src": [
    {
-    "url": "https://www.nataliemaclean.com/wine-reviews/closson-chase-vineyard-pinot-noir-2021/339602",
-    "title": "Closson Chase Vineyard Pinot Noir 2021",
-    "publisher": "Natalie MacLean",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "url": "https://winecountryontario.ca/food-pairings/",
+    "title": "Food pairings (general guide)",
+    "publisher": "Wine Country Ontario",
+    "accessed": "2026-12-24",
+    "tier": "official"
    }
-  ]
+  ],
+  "general": true
  },
  "try": [
   {
@@ -186,5 +180,11 @@
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Prince Edward County estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "foods": [
+  "cheese",
+  "poultry",
+  "seafood",
+  "veg"
+ ]
 }

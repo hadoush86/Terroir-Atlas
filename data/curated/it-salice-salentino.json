@@ -52,33 +52,26 @@
   ]
  },
  "grapes": {
-  "text": "Red and rosé are at least 85% Negroamaro. Malvasia Nera has long been its partner.",
+  "text": "Red and rosé are at least 75% Negroamaro, or 90% when the label names it. Other red grapes make up the rest.",
   "src": [
    {
-    "url": "https://italianwinecentral.com/denomination/salice-salentino-doc/",
-    "title": "Salice Salentino DOC",
-    "publisher": "Italian Wine Central",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
-   },
-   {
-    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/27025",
-    "title": "Salice Salentino: single document (in Italian)",
-    "publisher": "European Commission, DG AGRI (eAmbrosia)",
-    "accessed": "2026-12-22",
+    "url": "https://www.regione.puglia.it/documents/2096627/0/Salice+Salentino.pdf/acae3ad0-5c5e-4ef0-1f12-d5ec3861c7e9?t=1654793687108",
+    "title": "Salice Salentino DOP: rules (in Italian)",
+    "publisher": "Region of Puglia",
+    "accessed": "2026-12-24",
     "tier": "official"
    }
   ]
  },
  "levels": {
-  "text": "One protected name. Red Superiore is aged for one year and Riserva for two.",
+  "text": "One protected name. Riserva is aged for at least two years, six months of it in wood.",
   "src": [
    {
-    "url": "https://italianwinecentral.com/denomination/salice-salentino-doc/",
-    "title": "Salice Salentino DOC",
-    "publisher": "Italian Wine Central",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "url": "https://www.regione.puglia.it/documents/2096627/0/Salice+Salentino.pdf/acae3ad0-5c5e-4ef0-1f12-d5ec3861c7e9?t=1654793687108",
+    "title": "Salice Salentino DOP: rules (in Italian)",
+    "publisher": "Region of Puglia",
+    "accessed": "2026-12-24",
+    "tier": "official"
    }
   ]
  },
@@ -95,23 +88,17 @@
   ]
  },
  "temp": {
-  "text": "Red at 16–18 °C, says one producer. A wine shop gives the same for a Riserva.",
+  "text": "General guide: 10–12 °C for lively whites and rosés, 12–14 °C for fuller whites, 16–17 °C for reds.",
   "src": [
    {
-    "url": "https://sanmarzano.wine/technical-sheet/talo-salice_eng.pdf",
-    "title": "Talò Salice Salentino: technical sheet",
-    "publisher": "San Marzano (producer)",
-    "accessed": "2026-12-22",
-    "tier": "reliable"
-   },
-   {
-    "url": "https://www.superiore.de/en/wine/puglia/leone-de-castris/salice-salentino-50-vendemmia-riserva-doc-2021.html",
-    "title": "Salice Salentino Riserva 50° Vendemmia 2021, Leone de Castris",
-    "publisher": "Superiore.de (wine shop)",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "url": "https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-temperature/serving-temperature-revealing-aromas,3465,17603.html",
+    "title": "Serving temperature, revealing aromas (general guide by wine type)",
+    "publisher": "BIVB, bourgogne-wines.com",
+    "accessed": "2026-12-24",
+    "tier": "official"
    }
-  ]
+  ],
+  "general": true
  },
  "glass": {
   "text": "General guidance for red wine: a stemmed glass with a wide, rounded bowl that closes in at the top; fill it to about a third and hold it by the foot.",
@@ -153,29 +140,21 @@
   "general": true
  },
  "food": {
-  "text": "Salami, pasta with a meat sauce, red meat, game or mature cheese.",
+  "text": "General guide by grape, not a rule of the region. Negroamaro: pulled pork, teriyaki dishes and barbecue chicken pizza.",
   "src": [
    {
-    "url": "https://sanmarzano.wine/technical-sheet/talo-salice_eng.pdf",
-    "title": "Talò Salice Salentino: technical sheet",
-    "publisher": "San Marzano (producer)",
-    "accessed": "2026-12-22",
+    "url": "https://winefolly.com/grapes/negroamaro/",
+    "title": "Negroamaro: taste and food",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-24",
     "tier": "reliable"
-   },
-   {
-    "url": "https://www.superiore.de/en/negroamaro/",
-    "title": "Negroamaro",
-    "publisher": "Superiore.de (wine shop)",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
    }
-  ]
+  ],
+  "general": true
  },
  "foods": [
-  "meat",
   "pork",
-  "pasta",
-  "cheese"
+  "poultry"
  ],
  "try": [
   {

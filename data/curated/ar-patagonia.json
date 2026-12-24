@@ -22,27 +22,28 @@
   }
  ],
  "taste": {
-  "text": "Pinot Noir from Río Negro: sour cherry, a savoury side, sweet spice from oak, and soft tannins.",
+  "text": "General guide by grape, not a rule of the region. Malbec: plum and blackberry. Merlot: cherry and plum. No official page describes the taste of the region’s Pinot Noir.",
   "src": [
    {
-    "url": "https://www.decanter.com/wine-reviews/argentina/patagonia/humberto-canale-estate-pinot-noir-rio-negro-2016-27312",
-    "title": "Humberto Canale Estate Pinot Noir, Río Negro 2016",
-    "publisher": "Decanter",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "url": "https://winefolly.com/grapes/malbec/",
+    "title": "Malbec: taste and food",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-24",
+    "tier": "reliable"
+   },
+   {
+    "url": "https://winefolly.com/grapes/merlot/",
+    "title": "Merlot: taste and food",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-24",
+    "tier": "reliable"
    }
-  ]
+  ],
+  "general": true
  },
  "style": {
-  "text": "Fruity, scented wines with a strong colour and fresh acidity. The grapes ripen slowly, because the nights are cool.",
+  "text": "Elegant, balanced wines. There is a lot of sun and a big difference between day and night, and the grapes ripen slowly.",
   "src": [
-   {
-    "url": "https://www.decanter.com/argentina-2014-coverage/patagonia-the-southernmost-region-in-argentina-30598/",
-    "title": "Patagonia: the southernmost region in Argentina (with Wines of Argentina)",
-    "publisher": "Decanter",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
-   },
    {
     "url": "https://eeeuu.cancilleria.gob.ar/userfiles/treasure_hunting_for_wines_in_patagonia_0.pdf",
     "title": "Treasure hunting for wines in Patagonia (slides)",
@@ -53,21 +54,14 @@
   ]
  },
  "grapes": {
-  "text": "In the four provinces, Malbec leads with about 1,072 hectares. Pinot Noir has 404, Merlot 402 and Cabernet Sauvignon 342. Chardonnay and Sauvignon Blanc are the main fine whites.",
+  "text": "Malbec and Merlot are named for all four provinces, and Pinot Noir for three. Chardonnay, Torrontés and Sauvignon Blanc are among the whites.",
   "src": [
    {
-    "url": "https://argentina.gob.ar/sites/default/files/2018/10/anuario_superficie_2024.pdf",
-    "title": "Informe anual de superficie 2024 (in Spanish)",
-    "publisher": "Instituto Nacional de Vitivinicultura (INV)",
+    "url": "https://eeeuu.cancilleria.gob.ar/userfiles/treasure_hunting_for_wines_in_patagonia_0.pdf",
+    "title": "Treasure hunting for wines in Patagonia (slides)",
+    "publisher": "Embassy of Argentina in the United States",
     "accessed": "2026-12-22",
     "tier": "official"
-   },
-   {
-    "url": "https://www.decanter.com/argentina-2014-coverage/patagonia-the-southernmost-region-in-argentina-30598/",
-    "title": "Patagonia: the southernmost region in Argentina (with Wines of Argentina)",
-    "publisher": "Decanter",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
    }
   ]
  },
@@ -190,16 +184,31 @@
   "general": true
  },
  "food": {
-  "text": "Pinot Noir: Patagonian trout, smoked cheese, salmon or venison, and pasta with a light sauce or mushrooms. This is the advice of a Patagonian winemaker.",
+  "text": "General guide by grape, not a rule of the region. Malbec: lean red meat, burgers and blue cheese. Merlot: pizza and barbecue chicken. Pinot Noir: pork, chicken, game birds, beef and salmon.",
   "src": [
    {
-    "url": "https://www.iprofesional.com/vinos/200642-el-abc-del-pinot-noir-10-claves-para-conocer-mejor-las-cualidades-de-esta-variedad",
-    "title": "The ABC of Pinot Noir, with Marcelo Miras, winemaker at Bodega del Fin del Mundo (in Spanish)",
-    "publisher": "iProfesional",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "url": "https://winefolly.com/grapes/malbec/",
+    "title": "Malbec: taste and food",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-24",
+    "tier": "reliable"
+   },
+   {
+    "url": "https://winefolly.com/grapes/merlot/",
+    "title": "Merlot: taste and food",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-24",
+    "tier": "reliable"
+   },
+   {
+    "url": "https://www.wineaustralia.com/getmedia/598f7973-7adc-4706-be7e-54e5e35dac13/DIGI_Web_Discover-booklet-E.pdf",
+    "title": "Discover Australian Wine: grape varieties, with food (booklet)",
+    "publisher": "Wine Australia",
+    "accessed": "2026-12-24",
+    "tier": "official"
    }
-  ]
+  ],
+  "general": true
  },
  "try": [
   {
@@ -220,9 +229,10 @@
   "note": "Five wineries are listed under Producers to know; no official producer ranking exists."
  },
  "foods": [
-  "seafood",
-  "pasta",
   "cheese",
-  "meat"
+  "meat",
+  "pork",
+  "poultry",
+  "seafood"
  ]
 }

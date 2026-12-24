@@ -22,7 +22,7 @@
   }
  ],
  "taste": {
-  "text": "Ripe fruit. Wine sellers find red cherry, plum, blueberry, spice, olive and cocoa.",
+  "text": "Reds: ripe fruit, sometimes raisin, warm and smooth. Rosés: fruity and fresh. Whites: fruity, with soft acidity.",
   "src": [
    {
     "url": "https://guiapenin.wine/en-yecla-do-dop",
@@ -30,20 +30,6 @@
     "publisher": "Guía Peñín",
     "accessed": "2026-12-22",
     "tier": "reliable"
-   },
-   {
-    "url": "https://www.vinissimus.com/en/wine/castano-ecologico-monastrell",
-    "title": "Castaño Ecológico Monastrell",
-    "publisher": "Vinissimus (wine shop)",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
-   },
-   {
-    "url": "https://www.libertywines.co.uk/our-portfolio/CA408-hecula-organic-monastrell",
-    "title": "Hécula Organic Monastrell",
-    "publisher": "Liberty Wines (importer)",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
    }
   ]
  },
@@ -131,16 +117,17 @@
   ]
  },
  "temp": {
-  "text": "13–15 °C for a young red, says a wine shop.",
+  "text": "General guide: 10–12 °C for lively whites and rosés, 12–14 °C for fuller whites, 16–17 °C for reds.",
   "src": [
    {
-    "url": "https://www.vinissimus.com/en/wine/castano-ecologico-monastrell",
-    "title": "Castaño Ecológico Monastrell",
-    "publisher": "Vinissimus (wine shop)",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "url": "https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-temperature/serving-temperature-revealing-aromas,3465,17603.html",
+    "title": "Serving temperature, revealing aromas (general guide by wine type)",
+    "publisher": "BIVB, bourgogne-wines.com",
+    "accessed": "2026-12-24",
+    "tier": "official"
    }
-  ]
+  ],
+  "general": true
  },
  "glass": {
   "text": "General guidance for red wine: a stemmed glass with a wide, rounded bowl that closes in at the top; fill it to about a third and hold it by the foot.",
@@ -182,20 +169,27 @@
   "general": true
  },
  "food": {
-  "text": "Red meat, game or goat’s cheese, says a wine shop.",
+  "text": "Red Monastrell with gazpachos yeclanos, a local stew, or with rice, rabbit and snails. White or rosé with fried cheese and tomato.",
   "src": [
    {
-    "url": "https://www.vinissimus.com/en/wine/castano-ecologico-monastrell",
-    "title": "Castaño Ecológico Monastrell",
-    "publisher": "Vinissimus (wine shop)",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "url": "https://www.spain.info/en/oenology/wine-route-yecla/",
+    "title": "Yecla wine route",
+    "publisher": "Turespaña (spain.info)",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   },
+   {
+    "url": "https://turismo.yecla.es/wp-content/uploads/folleto_gastronomia_ES_2024_web.pdf",
+    "title": "Food in Yecla, 2024 (in Spanish)",
+    "publisher": "Yecla tourist office",
+    "accessed": "2026-12-24",
+    "tier": "official"
    }
   ]
  },
  "foods": [
-  "meat",
-  "cheese"
+  "cheese",
+  "meat"
  ],
  "try": [
   {

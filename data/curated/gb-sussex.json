@@ -113,23 +113,24 @@
   "na": "Not available: no checked source says how long wines from Sussex keep."
  },
  "food": {
-  "text": "Sparkling: smoked salmon, white fish and small savoury bites. Sparkling rosé: turkey. Sparkling from dark grapes: goose and duck.",
+  "text": "General guide for English wine. Sparkling: fish and chips. Still Chardonnay: smoked salmon, seafood, salads and goat’s cheese.",
   "src": [
    {
-    "url": "https://rathfinnyestate.com/about/news/festive-feasts-with-rathfinny-sparkling-perfect-pairings-for-christmas/",
-    "title": "Perfect pairings for Christmas",
-    "publisher": "Rathfinny (Sussex winery)",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "url": "https://winegb.co.uk/blog/the-a-to-z-of-english-wine-week-2026/",
+    "title": "The A to Z of English Wine Week 2026",
+    "publisher": "WineGB (Wines of Great Britain)",
+    "accessed": "2026-12-24",
+    "tier": "official"
    },
    {
-    "url": "https://www.ridgeview.co.uk/news/ridgeviews-food-and-wine-pairing-guide/",
-    "title": "Food and wine pairing guide",
-    "publisher": "Ridgeview (Sussex winery)",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "url": "https://winegb.co.uk/?p=675",
+    "title": "Still white wines",
+    "publisher": "WineGB (Wines of Great Britain)",
+    "accessed": "2026-12-24",
+    "tier": "official"
    }
-  ]
+  ],
+  "general": true
  },
  "try": [
   {
@@ -144,5 +145,10 @@
  "producers": {
   "tiers": [],
   "note": "Five wineries are listed under Producers to know; no official producer ranking exists."
- }
+ },
+ "foods": [
+  "cheese",
+  "seafood",
+  "veg"
+ ]
 }

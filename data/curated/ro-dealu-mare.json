@@ -8,16 +8,7 @@
  "say": [
   {
    "text": "Dealu Mare",
-   "na": "Wikipedia shows no pronunciation for this name.",
-   "src": [
-    {
-     "url": "https://en.wikipedia.org/wiki/Dealu_Mare",
-     "title": "Dealu Mare",
-     "publisher": "Wikipedia",
-     "accessed": "2026-12-22",
-     "tier": "secondary"
-    }
-   ]
+   "na": "No checked source gives a pronunciation of this name."
   }
  ],
  "taste": {
@@ -147,16 +138,24 @@
   "general": true
  },
  "food": {
-  "text": "Red Fetească neagră: roast beef, lamb steak, game stew or roast duck.",
+  "text": "General guide by grape, not a rule of the region. Merlot: pizza and barbecue chicken. Cabernet Sauvignon: lamb, beef, game and firm cheese. No food guide was found for Fetească neagră.",
   "src": [
    {
-    "url": "https://revino.ro/en/feteasca-neagra-grape-wine-romania-a105.html",
-    "title": "Fetească neagră",
-    "publisher": "Revino (Romanian wine guide)",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "url": "https://winefolly.com/grapes/merlot/",
+    "title": "Merlot: taste and food",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-24",
+    "tier": "reliable"
+   },
+   {
+    "url": "https://www.wineaustralia.com/getmedia/598f7973-7adc-4706-be7e-54e5e35dac13/DIGI_Web_Discover-booklet-E.pdf",
+    "title": "Discover Australian Wine: grape varieties, with food (booklet)",
+    "publisher": "Wine Australia",
+    "accessed": "2026-12-24",
+    "tier": "official"
    }
-  ]
+  ],
+  "general": true
  },
  "try": [
   {
@@ -171,5 +170,10 @@
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Dealu Mare estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "foods": [
+  "cheese",
+  "meat",
+  "poultry"
+ ]
 }

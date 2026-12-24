@@ -22,19 +22,19 @@
   }
  ],
  "taste": {
-  "text": "Examples: a local Riesling with lemon, lime and pear; a Gamay with peppery sour cherry; Icewine with honey, tropical fruit and stone fruit.",
+  "text": "Riesling: citrus, peach and flowers, with lively acidity. Cabernet Franc: redcurrant, raspberry and herbs. Pinot Noir: cherry, with earthy notes.",
   "src": [
    {
-    "url": "https://www.lcbo.com/content/lcbo/en/food-and-drink/ontario-wine-country.html",
-    "title": "Ontario wine country",
-    "publisher": "LCBO, Food & Drink",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "url": "https://winecountryontario.ca/signature-varieties/",
+    "title": "Signature varieties",
+    "publisher": "Wine Country Ontario",
+    "accessed": "2026-12-24",
+    "tier": "official"
    }
   ]
  },
  "style": {
-  "text": "Fresh, cool-climate wines. The best known is Icewine, a very sweet wine with lively acidity.",
+  "text": "Cool-climate wines with strong, layered flavours. Icewine, a very sweet wine, comes from Riesling and Cabernet Franc.",
   "src": [
    {
     "url": "https://vqaontario.ca/ontario-appellations/niagara-peninsula/",
@@ -44,11 +44,11 @@
     "tier": "official"
    },
    {
-    "url": "https://www.lcbo.com/content/lcbo/en/food-and-drink/ontario-wine-country.html",
-    "title": "Ontario wine country",
-    "publisher": "LCBO, Food & Drink",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "url": "https://winecountryontario.ca/signature-varieties/",
+    "title": "Signature varieties",
+    "publisher": "Wine Country Ontario",
+    "accessed": "2026-12-24",
+    "tier": "official"
    }
   ]
  },
@@ -162,16 +162,17 @@
   "general": true
  },
  "food": {
-  "text": "Icewine: rough pâté, ripe blue cheese, tandoori chicken and desserts. Gamay: cold meats and pizza. Off-dry Riesling: a light lunch.",
+  "text": "General guide for Ontario wine by grape. Riesling: green curry, pad thai and roast chicken with lemon. Cabernet Franc: lasagna and small Middle Eastern dishes (mezze). Pinot Noir: crispy duck and mushroom risotto. Sparkling wine: sushi or fried chicken.",
   "src": [
    {
-    "url": "https://www.lcbo.com/content/lcbo/en/food-and-drink/ontario-wine-country.html",
-    "title": "Ontario wine country",
-    "publisher": "LCBO, Food & Drink",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "url": "https://winecountryontario.ca/food-pairings/",
+    "title": "Food pairings (general guide)",
+    "publisher": "Wine Country Ontario",
+    "accessed": "2026-12-24",
+    "tier": "official"
    }
-  ]
+  ],
+  "general": true
  },
  "try": [
   {
@@ -186,5 +187,11 @@
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Niagara estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "foods": [
+  "pasta",
+  "poultry",
+  "seafood",
+  "veg"
+ ]
 }

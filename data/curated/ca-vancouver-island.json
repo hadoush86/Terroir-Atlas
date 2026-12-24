@@ -22,7 +22,7 @@
   }
  ],
  "taste": {
-  "text": "Lively acidity and delicate scent. One local Pinot Gris shows pear, green apple, orange and fresh herbs.",
+  "text": "Lively acidity and delicate scent. The local wine body names no flavours.",
   "src": [
    {
     "url": "https://winebc.com/discover-bc-wine-country/vancouver-island/",
@@ -30,13 +30,6 @@
     "publisher": "Wine Growers British Columbia",
     "accessed": "2026-12-22",
     "tier": "official"
-   },
-   {
-    "url": "https://ediblevancouverisland.ediblecommunities.com/food-thought/corks-bait",
-    "title": "Corks & bait",
-    "publisher": "Edible Vancouver Island",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
    }
   ]
  },
@@ -155,16 +148,17 @@
   "general": true
  },
  "food": {
-  "text": "Pinot Gris: crab, prawns and salmon. Sparkling wine: oysters. Chardonnay without oak: fish and chips.",
+  "text": "General guide for British Columbia wine by grape. Pinot Gris: Asian and Latin American dishes. Pinot Noir: fish, game birds, grilled beef and lamb. Sparkling wine: oysters, smoked salmon and sushi.",
   "src": [
    {
-    "url": "https://ediblevancouverisland.ediblecommunities.com/food-thought/corks-bait",
-    "title": "Corks & bait",
-    "publisher": "Edible Vancouver Island",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "url": "https://winebc.com/our-wines/wine-food-pairing/",
+    "title": "Wine and food pairing (general guide)",
+    "publisher": "Wines of British Columbia",
+    "accessed": "2026-12-24",
+    "tier": "official"
    }
-  ]
+  ],
+  "general": true
  },
  "try": [
   {
@@ -179,5 +173,10 @@
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Vancouver Island estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "foods": [
+  "meat",
+  "poultry",
+  "seafood"
+ ]
 }

@@ -22,7 +22,7 @@
   }
  ],
  "taste": {
-  "text": "Reds: cherry, blackberry and blackcurrant bud, sometimes with flowers and spice. Whites: flowers and fresh fruit.",
+  "text": "Reds: fresh fruit when young, sometimes with flowers and spice. Whites: fresh and flowery.",
   "src": [
    {
     "url": "https://www.inao.gouv.fr/node/31888/printable/pdf",
@@ -30,20 +30,6 @@
     "publisher": "INAO (French institute of protected names)",
     "accessed": "2026-12-22",
     "tier": "official"
-   },
-   {
-    "url": "https://www.guigal.com/wp-content/uploads/FT_EN_Crozes-Hermitage-Red.pdf",
-    "title": "Crozes-Hermitage red (technical sheet)",
-    "publisher": "E. Guigal (producer)",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
-   },
-   {
-    "url": "https://jaboulet.com/storage/2024/02/Crozes-Hermitage-%E2%80%98Domaine-de-Thalabert-2022.pdf",
-    "title": "Domaine de Thalabert 2022, Crozes-Hermitage (technical sheet)",
-    "publisher": "Paul Jaboulet Aîné (producer)",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
    }
   ]
  },
@@ -67,7 +53,7 @@
   ]
  },
  "grapes": {
-  "text": "Reds come from Syrah, sometimes with a little Marsanne or Roussanne. Whites come from Marsanne and Roussanne.",
+  "text": "Reds come mostly from Syrah. Whites come from Marsanne and Roussanne.",
   "src": [
    {
     "url": "https://www.inao.gouv.fr/node/31888/printable/pdf",
@@ -75,13 +61,6 @@
     "publisher": "INAO (French institute of protected names)",
     "accessed": "2026-12-22",
     "tier": "official"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Crozes-Hermitage",
-    "title": "Crozes-Hermitage",
-    "publisher": "Wikipedia (CC BY-SA 4.0)",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
    }
   ]
  },
@@ -110,30 +89,17 @@
   ]
  },
  "temp": {
-  "text": "Reds at 16–18 °C, say two producers. For whites, a general guide: 10–12 °C.",
+  "text": "General guide: 10–12 °C for lively whites, 12–14 °C for fuller whites, 16–17 °C for reds.",
   "src": [
-   {
-    "url": "https://www.guigal.com/wp-content/uploads/FT_EN_Crozes-Hermitage-Red.pdf",
-    "title": "Crozes-Hermitage red (technical sheet)",
-    "publisher": "E. Guigal (producer)",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
-   },
-   {
-    "url": "https://jaboulet.com/storage/2024/02/Crozes-Hermitage-%E2%80%98Domaine-de-Thalabert-2022.pdf",
-    "title": "Domaine de Thalabert 2022, Crozes-Hermitage (technical sheet)",
-    "publisher": "Paul Jaboulet Aîné (producer)",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
-   },
    {
     "url": "https://www.bourgogne-wines.com/tips-and-tastings/choosing-and-serving-wine/serving-wine/what-temperature/serving-temperature-revealing-aromas,3465,17603.html",
     "title": "Serving temperature, revealing aromas (general guide by wine type)",
     "publisher": "BIVB, bourgogne-wines.com",
-    "accessed": "2026-12-16",
+    "accessed": "2026-12-24",
     "tier": "official"
    }
-  ]
+  ],
+  "general": true
  },
  "glass": {
   "text": "General guidance: a stemmed glass that closes in at the top, with a wide bowl for reds and a narrower one for whites; fill it to about a third.",
@@ -181,28 +147,37 @@
   ]
  },
  "food": {
-  "text": "Reds with red meat, game or cheese. Whites with scallops, sole or sushi.",
+  "text": "General guide by grape, not a rule of the region. Syrah: grilled or roast lamb, beef, game and firm aged cheese. Marsanne: prawns and Thai or Vietnamese dishes. Roussanne: lobster, crab and pâté.",
   "src": [
    {
-    "url": "https://www.guigal.com/wp-content/uploads/FT_EN_Crozes-Hermitage-Red.pdf",
-    "title": "Crozes-Hermitage red (technical sheet)",
-    "publisher": "E. Guigal (producer)",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "url": "https://www.wineaustralia.com/getmedia/598f7973-7adc-4706-be7e-54e5e35dac13/DIGI_Web_Discover-booklet-E.pdf",
+    "title": "Discover Australian Wine: grape varieties, with food (booklet)",
+    "publisher": "Wine Australia",
+    "accessed": "2026-12-24",
+    "tier": "official"
    },
    {
-    "url": "https://www.comptoirdesmillesimes.com/blog/quels-plats-avec-vin-crozes-hermitage/",
-    "title": "Dishes for Crozes-Hermitage (in French)",
-    "publisher": "Comptoir des Millésimes (wine merchant)",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "url": "https://winefolly.com/grapes/marsanne/",
+    "title": "Marsanne: taste and food",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-24",
+    "tier": "reliable"
+   },
+   {
+    "url": "https://winefolly.com/grapes/roussanne/",
+    "title": "Roussanne: taste and food",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-24",
+    "tier": "reliable"
    }
-  ]
+  ],
+  "general": true
  },
  "foods": [
+  "cheese",
   "meat",
-  "seafood",
-  "cheese"
+  "pork",
+  "seafood"
  ],
  "try": [
   {

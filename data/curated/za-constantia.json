@@ -21,26 +21,20 @@
   }
  ],
  "taste": {
-  "text": "Two wines from Klein Constantia. Sauvignon Blanc: lime, pink grapefruit and white peach, with a salty touch. Vin de Constance, the sweet wine: apricot, orange peel and blossom.",
+  "text": "General guide by grape, not a rule of the region. Sauvignon Blanc: asparagus, kiwi, lemon, lime, passion fruit and gooseberry. No checked official page describes the taste of the sweet Muscat wine.",
   "src": [
    {
-    "url": "https://www.kleinconstantia.com/wine/sauvignon-blanc/",
-    "title": "Sauvignon Blanc",
-    "publisher": "Klein Constantia (producer)",
-    "accessed": "2026-12-22",
-    "tier": "reliable"
-   },
-   {
-    "url": "https://frederickwildman.com/producers/klein-constantia/2014-klein-constantia-muscat-vin-de-constance",
-    "title": "Klein Constantia Vin de Constance 2014",
-    "publisher": "Frederick Wildman (importer)",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "url": "https://www.wosa.co.za/wosadocs/WINE_WISE_English.pdf",
+    "title": "Wine Wise, training book: grapes and food",
+    "publisher": "Wines of South Africa",
+    "accessed": "2026-12-24",
+    "tier": "official"
    }
-  ]
+  ],
+  "general": true
  },
  "style": {
-  "text": "Crisp Sauvignon Blanc and red blends in the style of Bordeaux. The famous wine is sweet but not fortified, made from ripe Muscat grapes.",
+  "text": "Best known for Sauvignon Blanc and for a historic dessert wine. Vin de Constance is naturally sweet, not fortified, and made from ripe Muscat grapes.",
   "src": [
    {
     "url": "https://falstaff.com/en/regions/south-africa-constantia",
@@ -50,15 +44,15 @@
     "tier": "reliable"
    },
    {
-    "url": "https://en.wikipedia.org/wiki/Vin_de_Constance",
-    "title": "Vin de Constance",
-    "publisher": "Wikipedia (CC BY-SA 4.0)",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
-   },
-   {
     "url": "https://wosa.co.za/WOSA-News/Blogs/Cape-Chatter/Historic-Constantia/",
     "title": "Historic Constantia",
+    "publisher": "Wines of South Africa (WOSA)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wosa.co.za/The-Industry/Winegrowing-Areas/Winelands-of-South-Africa/",
+    "title": "Winelands of South Africa",
     "publisher": "Wines of South Africa (WOSA)",
     "accessed": "2026-12-22",
     "tier": "official"
@@ -182,20 +176,30 @@
   "general": true
  },
  "food": {
-  "text": "Vin de Constance with Asian-style roast duck, salmon with ginger and orange, crème brûlée or berry desserts, says its importer.",
+  "text": "General guide by grape, not a rule of the region. Sauvignon Blanc: seafood, goat’s cheese, green salads, asparagus and smoked fish. Merlot: pizza and barbecue chicken. Sweet wine: blue cheese, or a dessert that is less sweet than the wine.",
   "src": [
    {
-    "url": "https://frederickwildman.com/producers/klein-constantia/2014-klein-constantia-muscat-vin-de-constance",
-    "title": "Klein Constantia Vin de Constance 2014",
-    "publisher": "Frederick Wildman (importer)",
-    "accessed": "2026-12-22",
-    "tier": "secondary"
+    "url": "https://winefolly.com/grapes/merlot/",
+    "title": "Merlot: taste and food",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-24",
+    "tier": "reliable"
+   },
+   {
+    "url": "https://www.wosa.co.za/wosadocs/WINE_WISE_English.pdf",
+    "title": "Wine Wise, training book: grapes and food",
+    "publisher": "Wines of South Africa",
+    "accessed": "2026-12-24",
+    "tier": "official"
    }
-  ]
+  ],
+  "general": true
  },
  "foods": [
+  "cheese",
   "poultry",
-  "seafood"
+  "seafood",
+  "veg"
  ],
  "try": [
   {
