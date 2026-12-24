@@ -5,7 +5,10 @@ scenes, cloud mask from SCL, per-pixel median, the same stretch. The Cloud-Optim
 range requests, and the output grid is the scenes' own UTM zone, so no reprojection library is needed. An area must lie in
 the UTM zone of the scenes that cover it. South of the equator the scenes are from January and February.
 
-Run: python3 pipeline/src/bake_sat_light.py <region id>     then move the tile to a site list and run tools/make_thumbs.py
+"bright" is for desert, which is pure white in the ready-made true-colour file: it reads the red, green and blue bands instead.
+
+Run: python3 pipeline/src/bake_sat_light.py <region id> [zone] [bright]     (zone: only where the scenes near a zone edge are filed in the next one)
+     then move the tile to a site list and run tools/make_thumbs.py
 """
 import datetime as dt, json, math, struct, sys, urllib.request, zlib
 from concurrent.futures import ThreadPoolExecutor
@@ -56,7 +59,7 @@ def get(url, a, b):
 
 
 class Cog:
-    """Full-resolution level of a tiled, deflate-compressed, 8-bit GeoTIFF."""
+    """Full-resolution level of a tiled, deflate-compressed, 8 or 16-bit GeoTIFF."""
     SIZE = {1: 1, 2: 1, 3: 2, 4: 4, 5: 8, 12: 8, 16: 8}
     FMT = {1: "B", 3: "H", 4: "I", 12: "d", 16: "Q"}
 
@@ -84,22 +87,23 @@ class Cog:
         self.pred, self.planar, self.res = t.get(317, (1,))[0], t.get(284, (1,))[0], t[33550][0]
         self.x0, self.y0 = t[33922][3], t[33922][4]
         assert t[259][0] in (8, 32946), f"compression {t[259][0]}"
-        assert t[258][0] == 8 and (self.planar == 1 or self.n == 1), "layout not supported"
+        self.dt = {8: np.uint8, 16: np.uint16}[t[258][0]]
+        assert (self.planar == 1 or self.n == 1), "layout not supported"
 
     def tile(self, r, c):
         i = r * math.ceil(self.w / self.tw) + c
-        out = np.zeros((self.th, self.tw, self.n), np.uint8)
+        out = np.zeros((self.th, self.tw, self.n), self.dt)
         if self.cnt[i]:
-            d = np.frombuffer(zlib.decompress(get(self.url, self.off[i], self.off[i] + self.cnt[i] - 1)), np.uint8)
+            d = np.frombuffer(zlib.decompress(get(self.url, self.off[i], self.off[i] + self.cnt[i] - 1)), self.dt)
             out = d.reshape(self.th, self.tw, self.n)
             if self.pred == 2:
-                out = np.cumsum(out, axis=1, dtype=np.uint8)
+                out = np.cumsum(out, axis=1, dtype=self.dt)
         return out
 
     def sample(self, xs, ys):
         """Nearest pixels at the UTM columns xs and rows ys; 0 outside the scene."""
         ci, ri = np.floor((xs - self.x0) / self.res).astype(int), np.floor((self.y0 - ys) / self.res).astype(int)
-        out = np.zeros((len(ys), len(xs), self.n), np.uint8)
+        out = np.zeros((len(ys), len(xs), self.n), self.dt)
         okc, okr = (ci >= 0) & (ci < self.w), (ri >= 0) & (ri < self.h)
         for r in np.unique(ri[okr] // self.th):
             for c in np.unique(ci[okc] // self.tw):
@@ -109,12 +113,12 @@ class Cog:
         return out
 
 
-def main(rid):
+def main(rid, zone=None, bright=False):
     r = next(x for x in json.loads((WEB / "regions.json").read_text()) if x["id"] == rid)
     (lon, lat), b = r["xy"], r["bbox"]
     m = math.radians((b[1] + b[3]) / 2)
     side = 1000 * max(MIN_KM, min(MAX_KM, max((b[2] - b[0]) * 111.32 * math.cos(m), (b[3] - b[1]) * 110.57)))
-    zone = int((lon + 180) // 6) + 1
+    zone = zone or int((lon + 180) // 6) + 1
     cx, cy = utm(lon, lat, zone)
     south = 1e7 if lat < 0 else 0  # false northing of the southern UTM zones
     cy += south
@@ -132,14 +136,26 @@ def main(rid):
             t = it["properties"]["grid:code"]
             if t.startswith(f"MGRS-{zone}") and it["properties"].get("s2:nodata_pixel_percentage", 100) <= 50:
                 items.setdefault(t, []).append(it)
+    # one tile that holds the whole square is better than two: no seam where their dates differ (it shows on lakes)
+    for t in sorted(items, key=lambda t: -len(items[t])):
+        g = Cog(items[t][0]["assets"]["visual"]["href"])
+        if len(items) > 1 and len(items[t]) >= PER_TILE and g.x0 <= x0 and g.y0 >= y1 and g.x0 + g.w * g.res >= x0 + side and g.y0 - g.h * g.res <= y1 - side:
+            items = {t: items[t]}
+            break
     chosen = [i for t in sorted(items) for i in sorted(items[t], key=lambda i: i["properties"]["eo:cloud_cover"] + i["properties"]["s2:nodata_pixel_percentage"])[:PER_TILE]]
+    if not chosen:
+        sys.exit(f"{rid}: no clear scenes in UTM zone {zone}")
     # two samples a pixel each way, averaged: the output pixel is about twice the 10 m source pixel
     fx, fy = x0 + (np.arange(px * 2) + .5) * res / 2, y1 - (np.arange(px * 2) + .5) * res / 2
 
     def scene(it):
-        rgb = Cog(it["assets"]["visual"]["href"]).sample(fx, fy).astype(np.uint16)
+        if bright:  # surface reflectance on the scale of the true-colour file, but not cut off at 255
+            rgb = np.concatenate([Cog(it["assets"][b]["href"]).sample(fx, fy) for b in ("red", "green", "blue")], 2).astype(np.int32)
+            rgb = np.where(rgb == 0, 0, np.maximum((rgb - 1000) * 255 // 3558, 1))
+        else:
+            rgb = Cog(it["assets"]["visual"]["href"]).sample(fx, fy).astype(np.uint16)
         none = (rgb.sum(2) == 0).reshape(px, 2, px, 2).any((1, 3))
-        rgb = (rgb.reshape(px, 2, px, 2, 3).sum((1, 3)) / 4).round().astype(np.uint8)
+        rgb = (rgb.reshape(px, 2, px, 2, 3).sum((1, 3)) / 4).round().astype(np.uint16 if bright else np.uint8)
         scl = Cog(it["assets"]["scl"]["href"]).sample(x0 + (np.arange(px) + .5) * res, y1 - (np.arange(px) + .5) * res)[..., 0]
         rgb = np.maximum(rgb, 1)
         rgb[none | np.isin(scl, (0, 1, 3, 8, 9, 10))] = 0
@@ -155,7 +171,7 @@ def main(rid):
             comp[y:y + 128] = np.nanmedian(k, axis=0)
     holes = ~np.isfinite(comp).all(2)
     lo, hi = np.percentile(comp[~holes], 0.5), np.percentile(comp[~holes], 99.7)
-    img = (np.clip((np.nan_to_num(comp) - lo) / max(hi - lo, 1), 0, 1) ** 0.9 * 255).astype(np.uint8)
+    img = (np.clip((np.nan_to_num(comp) - lo) / max(hi - lo, 1), 0, 1) ** (0.6 if bright else 0.9) * 255).astype(np.uint8)
     tid = "s-" + rid
     out = WEB / "tiles" / tid
     out.mkdir(parents=True, exist_ok=True)
@@ -179,4 +195,4 @@ S2 = {"url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-c
       "title": "Sentinel-2 L2A Collection 1 (Earth Search STAC, Element 84; COGs on AWS Open Data)",
       "publisher": "Contains modified Copernicus Sentinel data, ESA", "tier": "official", "accessed": dt.date.today().isoformat()}
 if __name__ == "__main__":
-    main(sys.argv[1])
+    main(sys.argv[1], next((int(a) for a in sys.argv[2:] if a.isdigit()), None), "bright" in sys.argv[2:])

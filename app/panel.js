@@ -869,6 +869,7 @@ export async function regionSheet(id, meta) {
       ${loc.boundary_source_tier === 'approx' && !loc.boundary_file ? '<span class="tag warn expert-only">approximate position: no official boundary</span>' : loc.boundary_source_tier ? `<span class="tag expert-only ${loc.boundary_source_tier === 'official' ? '' : 'warn'}">boundary: ${esc(loc.boundary_source_tier.replace('_', ' '))}</span>` : '<span class="tag warn expert-only">no official boundary</span>'}</div>
     ${r.political_note ? `<p class="note">${escN(r.political_note)}</p>` : ''}
     ${['unregulated', 'none_found'].includes(cl.status) && cl.status_note ? `<p class="note">${escN(cl.status_note)}</p>` : ''}
+    ${loc.photo_note ? `<p class="note">${escN(loc.photo_note)}</p>` : ''}
     ${loc.boundary_note ? `<p class="note expert-only">${escN(loc.boundary_note)}</p>` : ''}
     ${loc.boundary_warning ? `<p class="flag expert-only">${esc(loc.boundary_warning)}</p>` : ''}
     <div class="beginner-only">

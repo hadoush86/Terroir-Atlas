@@ -41,6 +41,10 @@
    {
     "what": "Grape varieties",
     "why": "A Wine of Origin area certifies where the grapes were grown; it has no grape list of its own (the national list of approved varieties applies)."
+   },
+   {
+    "what": "Position on the map",
+    "why": "No position is shown. This ward belongs to the Robertson district; the GeoNames points of this name are farms in other districts."
    }
   ],
   "checks": [],
@@ -48,28 +52,7 @@
  },
  "location": {
   "boundary_file": null,
-  "boundary_source_tier": "approx",
-  "approx": true,
-  "resolution": "approx",
-  "centroid": [
-   19.64133,
-   -34.14531
-  ],
-  "bbox": [
-   19.58133,
-   -34.20531,
-   19.70133,
-   -34.08531
-  ],
-  "sources": [
-   {
-    "url": "https://www.geonames.org/3367610",
-    "title": "Goedemoed (FRM)",
-    "publisher": "GeoNames (CC BY 4.0)",
-    "accessed": "2026-12-16",
-    "tier": "secondary"
-   }
-  ],
-  "boundary_note": "Point at the GeoNames feature the area is named after (Goedemoed, FRM); position approximate, no defined boundary in the data."
+  "boundary_source_tier": null,
+  "photo_note": "This ward has no photo of its own. The picture is of Robertson, the district it belongs to."
  }
 }
