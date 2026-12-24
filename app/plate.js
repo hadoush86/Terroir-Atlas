@@ -44,7 +44,7 @@ function curve(p) {
 }
 
 /* ---- Leaf: an outline in polar form around the point where the stalk joins, 0° = tip of the middle lobe ---- */
-function leaf(t, rnd, size) {
+function leaf(t, rnd, size, look) {
   const B = BLADES[t.blade], n = t.lobes, deep = (t.cut - 1) / 8;
   // lobe tips [angle, reach] and the notches between them [angle, reach]; a leaf with fewer lobes has shallower notches
   const up = n === 1 ? .04 : n === 3 ? mix(.12, .5, deep) : mix(.12, .62, deep);
@@ -99,13 +99,13 @@ function leaf(t, rnd, size) {
   const mains = [0, 54, -54, 103, -103, 148, -148].map(a => ({ a, r: edge(a) * .95 }));
   const main = [], sideV = [], web = [];
   for (const { a, r } of mains) {
-    const bend = a ? Math.sign(a) * -4 : 0;
+    const bend = a ? Math.sign(a) * -look.bend : look.mid;
     const pts = [stalk, P(a + bend, r * .4), P(a + bend * .4, r * .75), P(a, r)];
     main.push([curve(pts), Math.abs(a) > 140 ? .55 : Math.abs(a) > 90 ? .8 : 1]);
-    const k = Math.abs(a) > 140 ? 2 : 6;
+    const k = Math.abs(a) > 140 ? 2 : look.veins;
     for (let i = 0; i < k; i++) for (const s of [-1, 1]) {
-      const u = .2 + i * (.66 / k) + (s > 0 ? .05 : 0), base = P(a + bend * (1 - u), r * u);
-      const ang = a + s * mix(47, 34, u), reach = (Math.abs(a) > 90 ? .2 : .32) * (1 - u * .72);
+      const u = .2 + i * (.66 / k) + (s > 0 ? look.step : 0), base = P(a + bend * (1 - u), r * u);
+      const ang = a + s * (mix(47, 34, u) + look.fan), reach = (Math.abs(a) > 90 ? .2 : .32) * (1 - u * .72);
       let end = [base[0] + Math.sin(rad(ang)) * reach * size, base[1] - Math.cos(rad(ang)) * reach * size];
       const th = Math.atan2(end[0], -end[1]) * 180 / Math.PI, rr = Math.hypot(...end) / size, lim = edge(th) * .96;
       if (Math.abs(th) > 180 - pet / 2 - 3) continue;
@@ -168,9 +168,12 @@ export function plateSVG(id, name, colour, own, label) {
   const skin = SKIN[colour]; if (!skin) return '';
   const t = traitsOf(own), rnd = seeded(id), u = 'p' + id.replace(/[^a-z0-9]/gi, '');
   const flip = rnd() < .5 ? -1 : 1, W = 600, H = 700;
-  const size = mix(118, 186, (t.leaf - 1) / 8), lf = leaf(t, rnd, size), bn = bunch(t, rnd);
-  const topY = 150, cx = 300 - flip * 92, tilt = flip * (24 + 10 * rnd());
-  const node = [cx + flip * 6, 62], reach = size * .96 + 22, leafAt = [clamp(cx + flip * (bn.wide * .8 + size * .92), reach, W - reach), 214];
+  // small differences for looks only, never a trait: how the leaf hangs, a few per cent in scale (under half a step of
+  // the leaf size scale) and how its veins branch. Seeded on their own, so the same grape always draws the same way.
+  const lr = seeded(`${id}/leaf`), look = { veins: 5 + Math.floor(lr() * 3), fan: mix(-6, 6, lr()), bend: mix(1.5, 7, lr()), mid: mix(-3, 3, lr()), step: mix(.02, .08, lr()) };
+  const size = mix(118, 186, (t.leaf - 1) / 8) * mix(.97, 1.03, lr()), lf = leaf(t, rnd, size, look), bn = bunch(t, rnd);
+  const topY = 150, cx = 300 - flip * 92, tilt = flip * mix(8, 44, lr());
+  const node = [cx + flip * 6, 62], reach = size * .96 + 22, leafAt = [clamp(cx + flip * (bn.wide * .8 + size * .92), reach, W - reach), 206 + 18 * lr()];
   // cane across the top, tendril on the far side
   const cane = [[cx - flip * 172, 78 + 8 * rnd()], [cx - flip * 88, 58], node, [cx + flip * 130, 46], [cx + flip * 348, 62 - 14 * rnd()]];
   const caneD = curve(cane), tn = [cx - flip * 84, 60], turns = 2.4 + rnd();
