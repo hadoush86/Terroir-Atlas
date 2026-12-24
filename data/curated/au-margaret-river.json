@@ -140,7 +140,24 @@
   ]
  },
  "food": {
-  "na": "Not available: Wine Australia’s guide says that the white blends go very well with food, but names no dishes."
+  "text": "General guide by grape, not a rule of the region. Cabernet Sauvignon: lamb, beef, game and firm cheese. Chardonnay: white fish, prawns, crab, chicken and pork. Sauvignon Blanc: shellfish, white fish, chicken and goat’s cheese. Semillon: sushi, meaty fish and goat’s cheese salad.",
+  "src": [
+   {
+    "url": "https://www.wineaustralia.com/getmedia/598f7973-7adc-4706-be7e-54e5e35dac13/DIGI_Web_Discover-booklet-E.pdf",
+    "title": "Discover Australian Wine: grape varieties, with food (booklet)",
+    "publisher": "Wine Australia",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   },
+   {
+    "url": "https://winefolly.com/grapes/semillon/",
+    "title": "Sémillon: taste and food",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-24",
+    "tier": "reliable"
+   }
+  ],
+  "general": true
  },
  "try": [
   {
@@ -159,5 +176,13 @@
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Margaret River estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "foods": [
+  "cheese",
+  "meat",
+  "pork",
+  "poultry",
+  "seafood",
+  "veg"
+ ]
 }

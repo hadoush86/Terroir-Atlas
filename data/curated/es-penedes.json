@@ -156,16 +156,24 @@
   "general": true
  },
  "food": {
-  "na": "No official DO Penedès food-pairing guide is published on the Consell Regulador pages checked.",
+  "text": "General guide by grape, not a rule of the region. Sparkling wine from Xarel·lo and its partners: asparagus, salads, fried food, seafood or a simple cheese plate. Young Macabeu: coconut curries and noodle bowls. Aged Macabeu: roast meat with herbs. No food guide was found for Parellada alone.",
   "src": [
    {
-    "url": "https://dopenedes.cat/en/dopenedes/",
-    "title": "DO Penedès — History, zones, 100 % organic & Clàssic Penedès",
-    "publisher": "Consell Regulador de la DO Penedès",
-    "accessed": "2026-12-20",
-    "tier": "official"
+    "url": "https://winefolly.com/grapes/xarel-lo/",
+    "title": "Xarel·lo: taste and food",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-24",
+    "tier": "reliable"
+   },
+   {
+    "url": "https://winefolly.com/grapes/viura/",
+    "title": "Viura (Macabeo): taste and food",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-24",
+    "tier": "reliable"
    }
-  ]
+  ],
+  "general": true
  },
  "try": [
   {
@@ -192,5 +200,11 @@
     "tier": "official"
    }
   ]
- }
+ },
+ "foods": [
+  "cheese",
+  "meat",
+  "seafood",
+  "veg"
+ ]
 }

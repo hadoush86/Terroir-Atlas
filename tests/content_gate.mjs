@@ -765,7 +765,8 @@ for (const gid of b5Grapes) {
   for (const h of ['Taste', 'Serving', 'Food pairings', 'Story and history']) if (!beg.includes(`<h2>${h}</h2>`)) hits.push(`b5:${gid} (beginner): missing <h2>${h}</h2>`);
   if (!exp.includes('<h2>Pronunciation</h2>')) hits.push(`b5:${gid} (expert): missing Pronunciation`);
   if (!beg.includes('<h2>Pronunciation</h2>')) hits.push(`b5:${gid} (beginner): missing Pronunciation row`);
-  if (['corvina-veronese', 'glera'].includes(gid) && !/<h2>Pronunciation<\/h2>[\s\S]{0,60}Not available —/.test(beg)) hits.push(`b5:${gid} (beginner): pronunciation gap not stated`);
+  if (gid === 'corvina-veronese' && !/<h2>Pronunciation<\/h2>[\s\S]{0,200}kor-VEE-nah/.test(beg)) hits.push(`b5:${gid} (beginner): sourced pronunciation not shown`);
+  if (gid === 'glera' && !/<h2>Pronunciation<\/h2>[\s\S]{0,60}Not available —/.test(beg)) hits.push(`b5:${gid} (beginner): pronunciation gap not stated`);
   if (!/<dt>Parents \(DNA\)<\/dt><dd[^>]*>[^<]{4,}/i.test(exp)) hits.push(`b5:${gid} (expert): missing Parents (DNA) row`);
   if (/“\s*”/.test(html)) hits.push(`b5:${gid}: empty pronunciation quotes`);
 }

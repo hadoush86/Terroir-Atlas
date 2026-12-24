@@ -177,7 +177,31 @@
   "general": true
  },
  "food": {
-  "na": "Not available: the checked pages of Wines of South Africa name no dishes for Paarl."
+  "text": "General guide by grape, not a rule of the region. Shiraz: grilled pork ribs, sausages, aubergine with feta and aged cheddar. Cabernet Sauvignon: steak, lamb, venison, short ribs and hard cheese. Chenin Blanc: sweet and sour dishes, roast chicken and turkey. Pinotage: beef stew, pepperoni pizza, roast duck, mushroom risotto and barbecue. Chardonnay: fish, oysters, chicken, pork and creamy pasta.",
+  "src": [
+   {
+    "url": "https://www.wosa.co.za/wosadocs/WINE_WISE_English.pdf",
+    "title": "Wine Wise, training book: grapes and food",
+    "publisher": "Wines of South Africa",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   },
+   {
+    "url": "https://winefolly.com/grapes/chenin-blanc/",
+    "title": "Chenin Blanc: taste and food",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-24",
+    "tier": "reliable"
+   },
+   {
+    "url": "https://winefolly.com/grapes/pinotage/",
+    "title": "Pinotage: taste and food",
+    "publisher": "Wine Folly",
+    "accessed": "2026-12-24",
+    "tier": "reliable"
+   }
+  ],
+  "general": true
  },
  "try": [
   {
@@ -196,5 +220,14 @@
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of Paarl estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "foods": [
+  "cheese",
+  "meat",
+  "pasta",
+  "pork",
+  "poultry",
+  "seafood",
+  "veg"
+ ]
 }

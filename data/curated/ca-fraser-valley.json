@@ -134,7 +134,31 @@
   "general": true
  },
  "food": {
-  "na": "Not available: no checked source gives food for wines from the Fraser Valley as a group."
+  "text": "General guide by grape, not a rule of the valley. Pinot Noir: fish, game birds, grilled beef and lamb. Pinot Gris: Asian and Latin American dishes. Bacchus, as served in England: asparagus, seafood, Thai and Indian dishes. No food guide was found for Siegerrebe.",
+  "src": [
+   {
+    "url": "https://winebc.com/our-wines/wine-food-pairing/",
+    "title": "Wine and food pairing (general guide)",
+    "publisher": "Wines of British Columbia",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   },
+   {
+    "url": "https://winegb.co.uk/blog/the-a-to-z-of-english-wine-week-2026/",
+    "title": "The A to Z of English Wine Week 2026",
+    "publisher": "WineGB (Wines of Great Britain)",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   },
+   {
+    "url": "https://winegb.co.uk/?p=675",
+    "title": "Still white wines",
+    "publisher": "WineGB (Wines of Great Britain)",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   }
+  ],
+  "general": true
  },
  "try": [
   {
@@ -149,5 +173,11 @@
  "producers": {
   "tiers": [],
   "note": "Tiers not given: no official ranking of the Fraser Valley estates exists. Any names under “Producers to know” are unranked."
- }
+ },
+ "foods": [
+  "meat",
+  "poultry",
+  "seafood",
+  "veg"
+ ]
 }

@@ -2482,6 +2482,8 @@ G.update({
 
 
 if __name__ == '__main__':
+    import p4_sounds
+    p4_sounds.apply_grapes(G)
     PRICE_KEY = re.compile(r'price|cost|budget|prix|preis|precio|prezzo', re.I)
     PRICE_VAL = re.compile(r'\b(?:prices?|priced|pricing|per\s+bottle)\b|[€£]\s*\d|\d\s*[€£]|\$\s*\d|\b(?:EUR|USD|GBP)\s*\d|\d\s*(?:EUR|USD|GBP)\b', re.I)
     def no_price(o, where):

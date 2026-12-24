@@ -11,6 +11,7 @@ Run: python3 pipeline/src/p4_gaps.py [page id ...]   writes the producer lists i
 """
 import json, pathlib, sys
 import p4_rows
+import p4_sounds
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 WIN, WEB = ROOT / 'data/wines', ROOT / 'data/web'
@@ -594,6 +595,7 @@ def apply(C):
     for i, rows in ROWS.items():
         C[i].update(rows)
     p4_rows.apply(C)
+    p4_sounds.apply(C)
     for i, x in PRODUCERS.items():
         if i in C and x['tiers']:
             C[i]['producers'] = {'tiers': (C[i].get('producers') or {}).get('tiers') or [], 'note': x['tiers']}
