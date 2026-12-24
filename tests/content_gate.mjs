@@ -1312,6 +1312,27 @@ for (const gid of [...b12Grapes, ...b13Grapes, ...b14Grapes, ...b15Grapes, ...b1
   console.log(`Borrowed photos with a caption in both modes: ${borrowed}; areas without a position, opening on a larger area or the country: ${unplaced}`);
 }
 
+// three names off a longer official list are "3 of N", never a top three: that list's order is not a ranking (24 Dec 2026)
+{
+  const Panel = await import(`${ROOT}/app/panel.js`);
+  let three = 0;
+  for (const f of fs.readdirSync(path.join(ROOT, 'data/regions')).filter(f => f.endsWith('.json'))) {
+    const r = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/regions', f), 'utf8')), g = r.grapes;
+    if (!(g?.principal?.length > 3) || g.lead?.length || g.no_lead) continue;
+    const html = await Panel.regionSheet(r.id, null);
+    for (const [mode, h] of [['Beginner', stripClass(html, 'expert-only')], ['Expert', stripClass(html, 'beginner-only')]]) {
+      const text = h.replace(/<[^>]*>/g, ' ').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ');
+      if (/\btop (3|three)\b/i.test(text)) hits.push(`three:${r.id}: ${mode} calls the first three names of a list the top three`);
+      const row = h.match(/<dt>Main grapes<\/dt><dd>([\s\S]*?)<\/dd>/)?.[1].replace(/&nbsp;/g, ' ').replace(/<[^>]*>/g, '');
+      const at = row?.match(/^(.*?)\s*\((3 of .*)\)$/);
+      if (!at) { if (!fs.existsSync(path.join(ROOT, `data/curated/${r.id}.json`))) hits.push(`three:${r.id}: ${mode} does not say that three of ${g.principal.length} grapes are shown`); continue; }
+      if (mode === 'Beginner') three++;
+      if (!new RegExp(`^3 of ${g.principal.length} (main grapes|grapes allowed), not a ranking; the full list is under Expert$`).test(at[2])) hits.push(`three:${r.id}: ${mode} label “${at[2]}”`);
+    }
+  }
+  console.log(`Pages that show three grapes off a longer list and say that it is not a ranking: ${three}`);
+}
+
 if (hits.length) {
   console.error(`Content gate: ${hits.length} item(s) must not be published:\n` + hits.slice(0, 60).join('\n'));
   process.exit(1);
