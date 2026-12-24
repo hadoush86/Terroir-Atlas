@@ -43,7 +43,8 @@ G={
 }
 # Berry colour used on the plate where a national wine body and VIVC disagree (the page shows both).
 INV=('National Institute of Viticulture (INV), Argentina, vineyard yearbook 2016','https://argentina.gob.ar/sites/default/files/anuario_superficie_2016_compaginado.pdf')
-SKIN={'cereza':('rose',*INV),'criolla-grande-sanjuanina':('rose',*INV)}
+VDB='Italian Vitis Database (National Research Council of Italy and partner universities)'
+SKIN={'mayolet':('noir',VDB,'https://vitisdb.it/varieties/ampelography/1014'),'cereza':('rose',*INV),'criolla-grande-sanjuanina':('rose',*INV)}
 
 
 # Larger groups read from one structured official source: {grape: {"t": traits, "s": sources}} per file.

@@ -6,7 +6,7 @@
 /** Traits on OIV-like 1 to 9 scales (5 = medium). lobes: 1, 3, 5 or 7. */
 export const TYPICAL = { leaf: 5, blade: 'pentagonal', lobes: 5, cut: 5, sinus: 'open', teeth: 5, bunch: 5, form: 'conical', wings: 1, dense: 5, berry: 4, shape: 'round' };
 export const TRAITS = Object.keys(TYPICAL);
-export const LEAF_TRAITS = ['leaf', 'blade', 'lobes', 'cut', 'sinus', 'teeth'], BUNCH_TRAITS = ['bunch', 'form', 'wings', 'dense'], BERRY_TRAITS = ['berry', 'shape'];
+export const LEAF_TRAITS = ['leaf', 'blade', 'lobes', 'cut', 'sinus', 'teeth'], BUNCH_TRAITS = ['bunch', 'form', 'wings', 'dense'], BERRY_TRAITS = ['berry', 'shape'], BERRY_SAID = [...BERRY_TRAITS, 'tone'];
 // width : length of a berry
 export const SHAPES = { flat: 1.1, round: 1, 'short oval': .9, 'blunt oval': .88, 'egg-shaped': .84, oval: .8, long: .66 };
 // reach of the four lobe tips on each side (middle, upper, lower, base) for each blade shape
@@ -31,6 +31,7 @@ const SAY = {
   dense: v => v <= 3 ? 'loosely packed' : v < 5 ? 'fairly loosely packed' : v === 5 ? 'medium density' : v < 7 ? 'fairly densely packed' : 'densely packed',
   berry: v => `${size(v)} berries`,
   shape: v => ({ flat: 'slightly flattened', round: 'round', 'short oval': 'short oval', 'blunt oval': 'blunt oval', 'egg-shaped': 'egg-shaped', oval: 'oval', long: 'long oval' }[v]),
+  tone: v => ({ violet: 'dark red-violet skin' }[v]),
 };
 const PLAIN = { leaf: 'leaf size', blade: 'leaf outline', lobes: 'number of lobes', cut: 'depth of the lobes', sinus: 'gap at the leaf stalk', teeth: 'leaf teeth', bunch: 'bunch size', form: 'bunch shape', wings: 'bunch wings', dense: 'how tightly the berries sit', berry: 'berry size', shape: 'berry shape' };
 // span: the source gives a range of lobes ([3, 5], or [7, 9] for seven or more); the plate draws one of them, the words give both
@@ -38,6 +39,7 @@ const N = { 1: 'no lobes', 3: 'three', 5: 'five', 7: 'seven', 9: 'nine' };
 const lobeWords = ([a, b]) => a === 1 ? `${N[1]} or ${b === 3 ? 'three' : `up to ${N[b]}`} lobes` : `${N[a]} ${b - a > 2 ? 'to' : 'or'} ${N[b]} lobes`;
 // long: the source gives the length of the bunch, not its overall size
 const lengthWords = v => v < 3 ? 'very short' : v === 3 ? 'short' : v < 5 ? 'short to medium-long' : v === 5 ? 'medium-long' : v < 7 ? 'medium-long to long' : v < 9 ? 'long' : 'very long';
+// tone: a black or red grape whose skin the source calls dark red-violet, not blue-black
 export const listed = (own, keys) => keys.filter(k => own?.[k] !== undefined).map(k => k === 'lobes' && own.span ? lobeWords(own.span) : k === 'bunch' && own.long ? `${lengthWords(own.bunch)} bunch` : SAY[k](own[k]));
 export const guessed = own => TRAITS.filter(k => own?.[k] === undefined).map(k => PLAIN[k]);
 const and = a => a.length < 2 ? a.join('') : `${a.slice(0, -1).join(', ')} and ${a[a.length - 1]}`;
@@ -46,7 +48,7 @@ export const partsSourced = own => [['leaf', LEAF_TRAITS], ['bunch', BUNCH_TRAIT
 
 /** Text for screen readers: the plate in words, sourced traits first. */
 export function plateAlt(name, colour, own) {
-  const seen = listed(own, TRAITS);
+  const seen = listed(own, [...TRAITS, 'tone']);
   return `Illustration, not a photo: botanical plate of ${name} with ${COLOUR[colour]} berries. ${seen.length ? `Described for this grape: ${seen.join(', ')}.` : 'No description of its shape was found, so a typical leaf and bunch are painted.'}`;
 }
 /** Captions as plain text: one line for Beginner, the full account for Expert. */
@@ -58,6 +60,6 @@ export function plateWords(name, colour, own, colourFrom) {
   const begin = !parts.length ? `${lead} Only the berry colour is that of ${name}: no official description of its shape was found, so the leaf, the bunch and the berry shape are typical of a grapevine, not of this grape.`
     : typical.length ? `${lead} The ${and(parts)} follow${be(parts) ? '' : 's'} an official description or photo of ${name}. The ${and(typical)} ${be(typical) ? 'are' : 'is'} typical of a grapevine, not of this grape.${outline ? ' So is the outline of the leaf.' : ''}`
       : `${lead} Leaf, bunch and berries follow official descriptions or photos of ${name}.${outline ? ' The outline of the leaf is typical of a grapevine, not of this grape.' : miss.length ? ' Details they leave out are painted as typical for a grapevine.' : ''}`;
-  const rows = [['Leaf', LEAF_TRAITS], ['Bunch', BUNCH_TRAITS], ['Berries', BERRY_TRAITS]].map(([n, k]) => [n, listed(own, k)]).filter(([, a]) => a.length).map(([n, a]) => `${n}: ${a.join(', ')}.`);
+  const rows = [['Leaf', LEAF_TRAITS], ['Bunch', BUNCH_TRAITS], ['Berries', BERRY_SAID]].map(([n, k]) => [n, listed(own, k)]).filter(([, a]) => a.length).map(([n, a]) => `${n}: ${a.join(', ')}.`);
   return { begin, expert: `${rows.join(' ')}${rows.length ? ' ' : ''}Berry colour: ${COLOUR[colour]} (${colourFrom}).`, typical: miss.length ? `Painted as typical, no source found: ${miss.join(', ')}.` : '' };
 }

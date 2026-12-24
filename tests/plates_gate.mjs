@@ -25,6 +25,7 @@ for (const f of fs.readdirSync(new URL('data/web/grape_plates/', root))) {
     if (!COLOURS.includes(colour)) { say('no known berry colour, so it must keep "Not available"'); continue; }
     for (const [k, v] of Object.entries(e.t)) {
       if (k === 'span') { if (!(Array.isArray(v) && v.length === 2 && v[0] < v[1] && v.every(n => [1, 3, 5, 7, 9].includes(n)) && e.t.lobes >= v[0] && e.t.lobes <= v[1])) say(`the drawn lobes do not fit the range ${v}`); }
+      else if (k === 'tone') { if (v !== 'violet' || !['noir', 'rouge'].includes(colour) || !e.s.some(s => s.for.includes('berry'))) say('a red-violet skin goes with a black or red grape and a berry source'); }
       else if (k === 'long') { if (v !== true || !e.t.bunch) say('long goes with a bunch length only'); }
       else if (!TRAITS.includes(k)) say(`unknown trait ${k}`); else if (!OK[k](v)) say(`${k} cannot be ${v}`);
     }

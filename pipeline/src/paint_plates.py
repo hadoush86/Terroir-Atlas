@@ -52,6 +52,7 @@ C = lambda *a: [hexc(x) for x in a]
 SKIN = {
  'noir': dict(ramp=[(0, '#0d0e22'), (.22, '#20254f'), (.45, '#3a4279'), (.7, '#6771a8'), (1, '#a3aed6')], bloom='#b9c6e4', blush='#5b2247', rim='#8c92bd', edge='#15132b', b=.68),
  'rouge': dict(ramp=[(0, '#34121f'), (.22, '#6d2c40'), (.45, '#a05468'), (.7, '#c98a96'), (1, '#e8c3c1')], bloom='#e9d3dc', blush='#b98a6a', rim='#dba39c', edge='#421525', b=.44),
+ 'violet': dict(ramp=[(0, '#1f0f22'), (.22, '#43264f'), (.45, '#694a7c'), (.7, '#977ba4'), (1, '#c9b3cc')], bloom='#c6c3e2', blush='#8a3f52', rim='#b592b4', edge='#27122b', b=.66),
  'rose': dict(ramp=[(0, '#5a2426'), (.25, '#94484a'), (.5, '#c47a70'), (.75, '#dfa48f'), (1, '#f2cdb4')], bloom='#f4dcd8', blush='#c2b264', rim='#f0bfa0', edge='#6b2c2c', b=.3),
  'gris': dict(ramp=[(0, '#37222f'), (.25, '#634656'), (.5, '#91717f'), (.75, '#b799a0'), (1, '#dcc6c4')], bloom='#dcd6e4', blush='#a98a5c', rim='#d2b2a8', edge='#3f2835', b=.45),
  'blanc': dict(ramp=[(0, '#35430f'), (.2, '#7f8f3c'), (.42, '#b4c169'), (.68, '#d5de9b'), (1, '#edf1c6')], bloom='#eff4e2', blush='#c3ad62', rim='#e6eda9', edge='#56681f', b=.32),
@@ -59,6 +60,7 @@ SKIN = {
 
 class Plate:
     def __init__(s, gid, colour, own):
+        colour = own.get('tone') or colour      # tone: dark red-violet skin (code 5 of OIV 225), between red and blue-black
         s.id, s.t, s.skin = gid, {**TYPICAL, **own}, SKIN[colour]; s.colour = colour; q = hexc(s.skin['ramp'][1][1]); s.tint = (q / q.max()) ** 1.25 * (.42 if colour in ('blanc', 'rose') else .22)
         s.rng = np.random.default_rng(int.from_bytes(hashlib.sha256(gid.encode()).digest()[:8], 'big'))
         s.img = np.ones((H, W, 3), F); s.a = np.zeros((H, W), F)
@@ -289,7 +291,7 @@ class Plate:
         for i in range(min(wn, 3)):
             q = [.42, .33, .27][i]; sd = S0 * [1, -1, 1][i]; l = ln * q; parts.append((sd * wide * .55, ln * [.06, .09, .22][i], l, sd * 30, lambda u, l=l: l * .33 * (1 - .5 * u) * np.sqrt(np.clip(u / .14, 0, 1)) * np.sqrt(np.clip((1 - u) / .2, 0, 1))))
         sp = mix(1.10, .93, (t['dense'] - 1) / 8) * 2 * br; Ps, Pt = [], []
-        fill = mix(.34, .74, (t['dense'] - 1) / 8)
+        fill = mix(.47, .54, (t['dense'] - 1) / 4) if t['dense'] < 5 else mix(.34, .74, (t['dense'] - 1) / 8)      # a loose bunch still hides most of its stalk
         for pi, (px, py, l, tilt, pf) in enumerate(parts):
             us = np.linspace(0, 1, 200); vol = np.trapezoid(np.pi * np.maximum(0, pf(us)) ** 2, us * l); N = int(max(4, fill * vol / (4 / 3 * np.pi * br ** 3)))
             u = rng.choice(us, N, p=(pf(us) + 1e-6) ** 2 / ((pf(us) + 1e-6) ** 2).sum()); a = rng.uniform(0, 2 * np.pi, N); r = pf(u) * np.sqrt(rng.uniform(.25, 1, N))
@@ -354,8 +356,11 @@ class Plate:
         if s.colour in ('rose', 'rouge'):       # no two pink berries ripen alike: some greener, some more mauve
             k = float(np.clip(rng.normal(0, .26), -.55, .5)); oth = SKIN['blanc' if k < 0 else 'gris' if s.colour == 'rose' else 'noir']['ramp']
             col = mix(col, ramp([(a, hexc(h)) for a, h in oth], np.clip(l, 0, 1)), abs(k) * (.75 if k < 0 else .8) * (1 if s.colour == 'rose' else .6))
+        if s.colour == 'violet':                # the sunny berries stay redder, the ripest turn blue
+            k = float(np.clip(rng.normal(0, .3), -.62, .55)); oth = SKIN['rouge' if k < 0 else 'noir']['ramp']
+            col = mix(col, ramp([(a, hexc(h)) for a, h in oth], np.clip(l, 0, 1)), abs(k))
         # patches where the skin shows another tint
-        bl = sm(.2, 2.0, g2 + rng.normal(0, .8) + .5 * (1 - dep)) * (.55 if s.colour == 'noir' else .38) * sm(1, .5, e); col = mix(col, col * .55 + hexc(K['blush']) * .45 * (.35 + l[..., None] * 1.3), bl[..., None])
+        bl = sm(.2, 2.0, g2 + rng.normal(0, .8) + .5 * (1 - dep)) * (.55 if s.colour in ('noir', 'violet') else .38) * sm(1, .5, e); col = mix(col, col * .55 + hexc(K['blush']) * .45 * (.35 + l[..., None] * 1.3), bl[..., None])
         if s.colour in ('blanc', 'rose', 'rouge'): # light passes through and gathers on the far side
             gl = np.clip(-(N[..., 0] * -.5 + N[..., 1] * -.62), 0, 1) ** 2 * sm(1, .8, e) * (.36 if s.colour == 'blanc' else .2) * dep; col = mix(col, np.broadcast_to(hexc(K['rim']), col.shape), gl[..., None])
         # bloom: a pale film, rubbed off in places, strongest towards the light
