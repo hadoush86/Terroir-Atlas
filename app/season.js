@@ -133,7 +133,7 @@ function finalizeMilestones(base) {
   const fruitSet = flo + 9;
   const ver = Math.max(fruitSet + 20, base.ver);
   const ripe = Math.max(ver + 18, base.ripe);
-  const harvest = Math.min(314, Math.max(ripe + 8, ver + 28));
+  const harvest = Math.min(LAST_HARVEST, Math.max(ripe + 8, ver + 28));
   const autumnStart = harvest + 2;
   const autumnPeak = Math.min(316, Math.max(harvest + 18, 284));
   const fallStart = Math.min(autumnPeak - 4, Math.max(harvest + 12, 278));
@@ -584,13 +584,28 @@ export function resolveGrapeColour({ reg, cu, typ, gn }) {
   };
 }
 
+/** Latest season day on which the calendar above lets a harvest start (finalizeMilestones caps it there). */
+const LAST_HARVEST = 314;
+
+/**
+ * Whether the modelled dates can be true for vines. Some areas are drawn as a whole mountain district, so their
+ * temperature average takes in peaks without vines: the heat sums then never reach ripe grapes, or only in winter.
+ */
+export function believable(m) {
+  return !!m && m.ripeRaw != null && m.ripeRaw + 8 <= LAST_HARVEST;
+}
+
+const TOO_COLD = 'The average temperatures of this area look too cold for the usual calculation to reach ripe grapes in time, often because they take in high ground without vines. So only general months are shown.';
+
 /** Build the complete per-region growing-season configuration for panel.js and the 3D engine. */
 export function buildRegionSeason({ id, r, me, meta, gn, cu, typ }) {
   const lat = me?.xy?.[1] ?? r?.location?.centroid?.[1] ?? null;
   const iso = r?.country || me?.c || '';
   const cl = meta?.members?.[id]?.climate || null;
   const tm = cl?.monthly_tmean_c || null;
-  const m = model(tm, lat, iso) || illustrativeModel(lat, iso);
+  const worked = model(tm, lat, iso);
+  const m = believable(worked) ? worked : illustrativeModel(lat, iso);
+  if (worked && m !== worked) m.why = TOO_COLD;
   const varieties = resolveGrapeColour({ reg: r, cu, typ, gn });
 
   // Strictly sourced landscape / training context notes (never invented)
@@ -655,7 +670,7 @@ export function beginnerSummaryHTML(cfg) {
   const m = cfg.model;
   const caveat = m.modelled
     ? `Estimated average-year rhythm from regional temperatures (modelled flowering, colour change and sugar ripeness; other timing is illustrative).`
-    : `Illustrative ${m.south ? 'Southern' : 'Northern'} Hemisphere seasonal rhythm.`;
+    : `Illustrative ${m.south ? 'Southern' : 'Northern'} Hemisphere seasonal rhythm.${m.why ? ` ${m.why}` : ''}`;
   return `<p>${esc(beginnerSummary(cfg))}</p><p class="note">${esc(caveat)}</p>`;
 }
 
@@ -665,7 +680,7 @@ export function expertSummaryHTML(cfg) {
   const d = (s, isMod) => `${label(s, m, { day: 'numeric', month: 'long' })} (${isMod ? 'modelled' : 'illustrative'})`;
   const timingLine = m.modelled
     ? `Typical-year milestones${cfg.koppen ? ` (${esc(cfg.koppen)})` : ''}: budbreak ${esc(d(m.bud, false))}, flowering ${esc(d(m.flo, m.floModelled))}, véraison ${esc(d(m.ver, m.verModelled))}, 200 g/L sugar ripeness ${esc(d(m.ripe, m.ripeModelled))}, harvest ${esc(d(m.harvest, false))}, leaf fall complete ${esc(d(m.fallEnd, false))}.`
-    : `Illustrative ${m.south ? 'Southern' : 'Northern'} Hemisphere calendar (monthly climate grid not available for this area): budbreak ${esc(label(m.bud, m, { month: 'long' }))}, flowering ${esc(label(m.flo, m, { month: 'long' }))}, véraison ${esc(label(m.ver, m, { month: 'long' }))}, harvest ${esc(label(m.harvest, m, { month: 'long' }))}.`;
+    : `Illustrative ${m.south ? 'Southern' : 'Northern'} Hemisphere calendar ${m.why ? '(general months, not worked out for this area)' : '(monthly climate grid not available for this area)'}: budbreak ${esc(label(m.bud, m, { month: 'long' }))}, flowering ${esc(label(m.flo, m, { month: 'long' }))}, véraison ${esc(label(m.ver, m, { month: 'long' }))}, harvest ${esc(label(m.harvest, m, { month: 'long' }))}.${m.why ? ` ${esc(m.why)}` : ''}`;
   const hemiNote = m.south ? ' Southern Hemisphere uses a six-month offset (1 September GFV / 1 October GSR start days, atlas assumption).' : '';
   const rows = BBCH_STAGES.map((st, idx) =>
     `<li><b>BBCH ${esc(st.range)} · ${esc(st.name)}</b> (${esc(label(stageDay(m, idx), m, { month: 'short' }))})<br><span class="src">${esc(st.tasks)}</span></li>`

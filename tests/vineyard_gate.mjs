@@ -118,6 +118,30 @@ const pilots = [
   { id: 'za-stellenbosch', south: true, colour: 'noir', tm: null },
 ];
 const cfgs = {};
+const metaCache = new Map();
+
+// Areas drawn as a whole mountain district average in peaks without vines; their worked out dates put flowering in late
+// January and the harvest in winter (seen on Luján de Cuyo and Valle de Uco, ta-v10-180). Such dates must never be shown.
+{
+  const LUJAN_TM = [11.0, 10.3, 8.6, 4.1, -0.8, -4.8, -5.7, -4.0, -2.1, 1.0, 4.6, 8.6]; // Terroir-Atlas-Tiles-2 ar-lujan-de-cuyo
+  const at = (id, xy, c, tm) => Season.buildRegionSeason({ id, r: { country: c }, me: { xy, c }, meta: { members: { [id]: { climate: { monthly_tmean_c: tm } } } }, gn: {}, cu: null, typ: null });
+  const cold = at('ar-lujan-de-cuyo', [-69.7, -33], 'AR', LUJAN_TM), warm = at('ar-mendoza', [-68.5, -33], 'AR', MENDOZA_TM);
+  ok(cold.model.modelled === false && /only general months are shown/.test(Season.beginnerSummaryHTML(cold)) && /only general months are shown/.test(Season.expertSummaryHTML(cold)), 'a too cold average must fall back to general months and say why');
+  ok(!/January, flower|harvested in (?:May|June)/.test(Season.beginnerSummaryHTML(cold)) && /March–April/.test(Season.beginnerSummaryHTML(cold)), 'a too cold average must show the general southern months');
+  ok(warm.model.modelled === true && !/only general months/.test(Season.beginnerSummaryHTML(warm)), 'a believable average must keep its worked out dates');
+  let shown = 0;
+  for (const r of webRegions.values()) {
+    const f = r.tile && path.join(ROOT, `data/web/tiles/${r.tile}/meta.json`);
+    if (!f || !fs.existsSync(f)) continue;
+    const tm = (metaCache.get(f) || metaCache.set(f, JSON.parse(fs.readFileSync(f, 'utf8'))).get(f)).members?.[r.id]?.climate?.monthly_tmean_c;
+    if (!tm) continue;
+    const m = at(r.id, r.xy, r.c, tm).model;
+    if (!m.modelled) continue;
+    shown++;
+    ok(m.ripeModelled && m.ripe < m.harvest && m.harvest <= 314, `${r.id}: worked out season is not believable (ripe ${Season.label(m.ripe, m)}, harvest ${Season.label(m.harvest, m)})`);
+  }
+  console.log(`  ${shown} areas show worked out season dates, all believable`);
+}
 
 for (const p of pilots) {
   const me = webRegions.get(p.id);
