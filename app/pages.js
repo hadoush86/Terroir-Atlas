@@ -103,6 +103,7 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['24 December 2026', '10.167', ['On 106 area pages, the advice on food, serving temperature, taste and glass, and a few other lines, no longer rests on a shop, a producer or a wine guide. Each line now follows an official or regional page, or it is labelled as a general guide, or it says “Not available”. Examples: Cahors, Marino, Roero, Walker Bay and Nashik. The food filter follows the new advice.']],
   ['24 December 2026', '10.166', ['23 grapes without a free photo, for example Arneis, Godello, Verdejo, Longyan and Cereza, now show a painted botanical plate instead of the plain bunch drawing: bunch, leaf and berries follow official descriptions and photos of that grape. Each is labelled as an illustration, and the caption says which parts are only typical. In Expert the sources are named, and for Cereza and Criolla Grande the disagreement between sources about the berry colour is shown.']],
   ['24 December 2026', '10.165', ['The US Farm Bill was signed into law on 23 December 2026. Nine Italian pages, for example Barbera d’Asti, Fiano di Avellino and Sicilia, no longer call it pending. In Expert they now say what the law does about grape names, from the law itself and the official US list of grape names.']],
   ['24 December 2026', '10.164', ['In Expert, every producer list now says above the names that they are as given by the source, from which year where we noted one, and that the list is not a complete ranking.']],
