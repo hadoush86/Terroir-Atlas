@@ -2,6 +2,7 @@
 import * as THREE from 'three';
 import { OrbitControls } from '../vendor/three/OrbitControls.js';
 import * as M from './map.js';
+import * as Off from './offline.js';
 import { TileLRU } from './terrain.js';
 import * as Search from './search.js';
 import { countrySheet, regionSheet, grapeSheet, grapeMapBox, corePointsBox, legendHTML, aboutHTML, APP_VERSION, regionLinks, syncTerrainNotes } from './panel.js';
@@ -518,11 +519,12 @@ async function showRegion(id) {
   $('#legend').hidden = true; clearLabels();
   const meta = r.tile ? getJSON((await tileBase(r.tile)) + 'meta.json').catch(() => null) : Promise.resolve(null);
   const flight = r.xy || r.bbox ? M.toRegion(r) : wineBox(r.c).then(b => b && M.toCountry(b));
-  const off = offlineBtn(r);
+  const [offSt, body] = await Promise.all([offState(r), meta.then(m => regionSheet(id, m))]);
+  const off = offSt ? offButtons(id, offSt) : '', offLine = offSt ? offNote(offSt) : '';
   const fv = fromVillage && fromVillage.id === id ? fromVillage : null; fromVillage = null;
   setSheet((fv ? `<p class="from-village"><b>${esc(fv.t)}</b> — ${fv.near ? 'a village next to' : 'a village in'} ${esc(rname(r))}</p>` : '')
-    + compareBtn(id, off) + (off ? '<p class="note" id="offline-note" role="status" hidden></p>' : '') + subRow()
-    + await regionSheet(id, await meta), rname(r), ['r', id, rname(r)]);
+    + compareBtn(id, off) + (off ? `<p class="note" id="offline-note" role="status"${offLine ? '' : ' hidden'}>${offLine}</p>` : '') + subRow()
+    + body, rname(r), ['r', id, rname(r)]);
   if (state.region !== id) return;
   crumbs([[cn, `#/c/${r.c}`], [rname(r), `#/r/${id}`]]);
   setPins([{ id, label: `${rname(r)} (current region)` }, ...r.kids.map(k => ({ id: k, label: rname(regs.find(x => x.id === k)) || k }))]);
@@ -1341,52 +1343,76 @@ netPill.id = 'netpill'; netPill.setAttribute('role', 'status'); netPill.hidden =
 let netTimer = 0;
 function showNet() {
   clearTimeout(netTimer);
-  if (!navigator.onLine) { netPill.textContent = 'Offline: places you have opened or saved still work'; netPill.hidden = false; }
+  if (!navigator.onLine) { netPill.textContent = 'Offline: places you saved still work, and those opened since the last update'; netPill.hidden = false; }
   else if (!netPill.hidden) { netPill.textContent = 'Back online'; netTimer = setTimeout(() => { netPill.hidden = true; }, 2500); }
 }
 addEventListener('online', showNet); addEventListener('offline', showNet); if (!navigator.onLine) showNet();
 
 // ---------------------------------------------------------------- save an area for offline use (cellars, poor Wi-Fi)
-// areas saved, remembered on the device so the button still says so after leaving and coming back (review: the label
-// went back to "Save for offline" on the next visit, though the pictures were kept)
-const savedAreas = () => { try { return JSON.parse(localStorage.getItem('ta-offline') || '{}'); } catch { return {}; } };
-function offlineBtn(r) {
-  if (!('serviceWorker' in navigator) || !(r.bbox || r.xy)) return '';
-  const done = savedAreas()[r.id];
-  return `<button class="chip sm${done ? ' on' : ''}" type="button" data-save-offline="${esc(r.id)}"${done ? ` aria-label="Saved for offline on ${esc(done.d)}. Tap to save again"` : ''}>${done ? '✓ Saved for offline' : 'Save for offline'}</button>${
-    done ? `<button class="chip sm" type="button" data-unsave-offline="${esc(r.id)}">Remove offline copy</button>` : ''}`;
+// app/offline.js keeps the files and says what is really on the device; here are the buttons and their words
+const offlineOK = 'serviceWorker' in navigator && 'caches' in window;
+const areaBox = r => r.bbox || [r.xy[0] - 0.08, r.xy[1] - 0.06, r.xy[0] + 0.08, r.xy[1] + 0.06];
+const OFF_LABEL = { none: 'Save for offline', part: 'Finish saving for offline', saved: '✓ Saved for offline' };
+const savedOn = at => at ? new Date(at).toLocaleDateString(undefined, { day: 'numeric', month: 'long', year: 'numeric' }) : '';
+function offButtons(id, st) {
+  const done = st.s === 'saved';
+  return `<button class="chip sm${done ? ' on' : ''}" type="button" data-save-offline="${esc(id)}"${done && st.at ? ` aria-label="Saved for offline on ${esc(savedOn(st.at))}. Tap to save again"` : ''}>${OFF_LABEL[st.s]}</button>${
+    st.s === 'none' ? '' : `<button class="chip sm" type="button" data-unsave-offline="${esc(id)}">Remove offline copy</button>`}`;
+}
+function offNote(st) {
+  if (st.s !== 'part') return '';
+  if (!st.text) return 'This saved copy is not complete: the page’s text is not on this device. Connect, then finish saving.';
+  if (st.missing == null) return 'This page’s text is kept on this device. Finish saving to check its map pictures too.';
+  return `This saved copy is not complete: ${st.missing} of ${st.total} map pictures are not on this device. Connect, then finish saving.`;
+}
+async function offState(r) {
+  if (!offlineOK || !(r.bbox || r.xy)) return null;
+  return Off.state(r.id).catch(() => ({ s: 'none' }));
+}
+/** The buttons and the line under them, as the device stands now; `say` replaces the line. */
+async function paintOffline(id, say) {
+  const st = await Off.state(id).catch(() => ({ s: 'none' })), b = sheetBody.querySelector(`[data-save-offline="${CSS.escape(id)}"]`);
+  if (!b) return;
+  // a button that was pressed is switched off while it works, which drops the focus: give it back
+  const act = document.activeElement, had = act?.matches?.('[data-save-offline], [data-unsave-offline]') || (say != null && (!act || act === document.body));
+  sheetBody.querySelector(`[data-unsave-offline="${CSS.escape(id)}"]`)?.remove();
+  b.insertAdjacentHTML('beforebegin', offButtons(id, st)); b.remove();
+  if (had) sheetBody.querySelector(`[data-save-offline="${CSS.escape(id)}"]`)?.focus({ preventScroll: true });
+  const n = $('#offline-note'), t = say ?? offNote(st);
+  if (n) { n.hidden = !t; n.textContent = t; }
 }
 sheetBody.addEventListener('click', async e => {
   const u = e.target.closest('[data-unsave-offline]');
-  if (u) { // remove a saved area: its map pictures leave the device store, the button goes back to Save
-    const id = u.dataset.unsaveOffline, all = savedAreas(); delete all[id];
-    try { localStorage.setItem('ta-offline', JSON.stringify(all)); } catch {}
+  if (u) { // remove a saved area: its page files and map pictures leave the device, the button goes back to Save
+    const id = u.dataset.unsaveOffline; u.disabled = true;
     const r = (await getJSON('data/web/regions.json')).find(x => x.id === id);
-    if (r) await M.unsaveArea(r.bbox || [r.xy[0] - 0.08, r.xy[1] - 0.06, r.xy[0] + 0.08, r.xy[1] + 0.06]).catch(() => {});
-    const b = sheetBody.querySelector(`[data-save-offline="${CSS.escape(id)}"]`);
-    if (b) { b.textContent = 'Save for offline'; b.classList.remove('on'); b.removeAttribute('aria-label'); }
-    u.remove(); const n = $('#offline-note'); if (n) { n.hidden = false; n.textContent = 'Removed from this device.'; }
-    return;
+    await Off.remove(id, keep => M.unsaveArea(areaBox(r), keep)).catch(() => {});
+    return paintOffline(id, 'Removed from this device.');
   }
   const b = e.target.closest('[data-save-offline]'); if (!b || b.disabled) return;
   const id = b.dataset.saveOffline, note = $('#offline-note'); note.hidden = false;
   if (!navigator.onLine) { note.textContent = 'You are offline now. Connect, then save.'; return; }
-  b.disabled = true; b.textContent = 'Saving…';
+  const un = sheetBody.querySelector(`[data-unsave-offline="${CSS.escape(id)}"]`); if (un) un.disabled = true;
+  b.disabled = true; b.textContent = 'Saving…'; note.textContent = 'Saving this page and its map pictures.';
   try {
-    const regs = await getJSON('data/web/regions.json'), r = regs.find(x => x.id === id);
-    const bb = r.bbox || [r.xy[0] - 0.08, r.xy[1] - 0.06, r.xy[0] + 0.08, r.xy[1] + 0.06];
-    // the page's own files are already kept by the service worker once opened; the map pictures are fetched here
-    const res = await M.saveArea(bb, (d, t) => { b.textContent = `Saving… ${Math.round(d / t * 100)}%`; });
-    b.textContent = res.failed ? 'Saved (some pictures missing)' : '✓ Saved for offline'; b.classList.add('on');
-    if (!sheetBody.querySelector(`[data-unsave-offline="${CSS.escape(id)}"]`)) b.insertAdjacentHTML('afterend', `<button class="chip sm" type="button" data-unsave-offline="${esc(id)}">Remove offline copy</button>`);
-    if (res.done - res.failed > 0) {
-      const all = savedAreas(); all[id] = { d: new Date().toLocaleDateString(), n: res.done - res.failed };
-      try { localStorage.setItem('ta-offline', JSON.stringify(all)); } catch {}
-    }
-    b.disabled = false;
-    note.textContent = `This page and ${res.done - res.failed} map pictures are kept on this device for use with no signal.`;
-  } catch (err) { b.disabled = false; b.textContent = 'Save for offline'; note.textContent = 'Could not save now. Try again with a connection.'; }
+    const r = (await getJSON('data/web/regions.json')).find(x => x.id === id);
+    const st = await Off.save(id, APP_VERSION, () => M.saveArea(areaBox(r), (d, t) => { b.textContent = `Saving… ${Math.round(d / t * 100)}%`; }));
+    await paintOffline(id, st.s === 'saved' ? (st.total ? `This page and its map pictures (${st.total} files) are kept on this device for use with no signal. App updates do not remove them.`
+      : 'This page is kept on this device for use with no signal, without its map.')
+      : `Not complete yet: ${st.text ? `${st.missing} of ${st.total} map pictures` : 'parts of the page'} could not be saved. Tap “Finish saving for offline” to try again.`);
+  } catch (err) {
+    console.error('Save for offline failed', id, err);
+    await paintOffline(id, 'Could not save now: not every part of the page arrived. Try again with a better connection.');
+  }
 });
+/** After an update, saved areas get the new text (and get back what an older release had cleared). */
+async function refreshSaved() {
+  if (!offlineOK || !navigator.onLine || !await Off.any().catch(() => false)) return;
+  const v = await fetch('version.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).catch(() => null);
+  if (v?.version !== APP_VERSION) return; // a newer release is on its way: it does this itself
+  const done = await Off.refresh(APP_VERSION).catch(() => []);
+  if (done.includes(state.region) && !sheetBody.querySelector('[data-save-offline]:disabled')) paintOffline(state.region);
+}
 
 // ---------------------------------------------------------------- sheet, mode, crumbs, about
 // while a page's data loads, grey lines stand where it will be (only if it takes longer than a moment)
@@ -1657,7 +1683,7 @@ sheetBody.addEventListener('input', e => {
 sheetBody.addEventListener('click', e => {
   if (e.target.closest('[data-open-study]')) { if (isExpert()) enterStudy('vineyard'); return; }
   const c = e.target.closest('[data-compare]');
-  if (c) { X.toggleCompare(c.dataset.compare); syncMarks(); const keep = c.parentElement.querySelector('[data-save-offline]')?.outerHTML || '';
+  if (c) { X.toggleCompare(c.dataset.compare); syncMarks(); const keep = [...c.parentElement.querySelectorAll('[data-save-offline], [data-unsave-offline]')].map(b => b.outerHTML).join('');
     c.parentElement.outerHTML = compareBtn(c.dataset.compare, keep); return; }
   if (e.target.closest('[data-subtoggle]')) { setSub(!M.subBorders()); return; }
   const u = e.target.closest('[data-uncompare]');
@@ -1951,7 +1977,7 @@ $('#map').addEventListener('keydown', e => {
       if (reloading) return;
       reloading = true;
       if (clear) try {
-        await Promise.all((await caches.keys()).filter(k => k !== 'ta-tiles-1').map(k => caches.delete(k))); // saved map pictures stay
+        await Promise.all((await caches.keys()).filter(k => k !== Off.PICS && k !== Off.SAVED).map(k => caches.delete(k))); // map pictures and saved areas stay
         await Promise.all((await navigator.serviceWorker.getRegistrations()).map(r => r.unregister()));
       } catch (e) { /* reload anyway */ }
       location.reload();
@@ -1983,6 +2009,7 @@ $('#map').addEventListener('keydown', e => {
         setTimeout(() => { if (!$('#update-bar')) offer(v, true); }, 15000);
       });
       check(); setInterval(() => { reg.update().catch(() => {}); check(); }, 30 * 60 * 1000);
+      setTimeout(refreshSaved, 8000); addEventListener('online', () => setTimeout(refreshSaved, 4000));
       document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') { reg.update().catch(() => {}); check(); } });
     }).catch(() => {});
   }

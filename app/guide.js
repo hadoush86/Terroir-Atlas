@@ -47,7 +47,7 @@ function steps() {
       body: `<ul class="pts">
         <li>${tap} the <b>‹</b> on any panel to fold it into a small pill; ${tap.toLowerCase()} the pill to open it again. The atlas remembers.</li>
         <li><b>Beginner</b> keeps pages short; <b>Expert</b> adds rule texts, raw values and sources.</li>
-        <li>Add it to your Home Screen to use it like an app; places you have opened work offline.</li></ul>` },
+        <li>Add it to your Home Screen to use it like an app. Places you save for offline work with no signal.</li></ul>` },
   ];
 }
 
@@ -210,7 +210,7 @@ export function guideHTML() {
     <li><b>Satellite views</b> for areas without an outline use the same imagery method, up to 1,536 pixels across at 10–31 m per pixel.</li>
   </ul>
   <p>The app is a web app built to behave like a native one: WebGL terrain (three.js), shadows baked once per region, and a service worker that
-  keeps the app and every place you open available offline. Add it to your Home Screen (on iPhone: Share, then Add to Home Screen) and it opens full screen.
+  keeps the app available offline. A place you have opened stays available until the next update; one you save for offline stays until you remove it. Add it to your Home Screen (on iPhone: Share, then Add to Home Screen) and it opens full screen.
   There are no accounts and no tracking: favourites and settings stay in this browser. Grape photos load from Wikimedia when you open a grape.</p>
   <p>Light, Dark or System appearance, Reduce Motion and Reduce Transparency are all respected.</p>`)}
 

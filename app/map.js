@@ -556,15 +556,20 @@ function areaUrls(bbox, cap = 160) {
   }
   return [...new Set(urls)];
 }
-/** Remove a saved area's map pictures from the device store. */
-export async function unsaveArea(bbox) {
+/** Removes the map pictures of an area saved before lists were written (10.163), but none in `keep`. */
+export async function unsaveArea(bbox, keep = new Set()) {
   if (!map) return;
   const store = await caches.open('ta-tiles-1');
-  await Promise.all(areaUrls(bbox).map(u => store.delete(u, { ignoreVary: true })));
+  await Promise.all(areaUrls(bbox).filter(u => !keep.has(u)).map(u => store.delete(u, { ignoreVary: true })));
 }
+/** Fetches the map pictures of an area into the picture store: { urls, failed }. Without a map on this device there are
+ *  none to fetch. The street map's own list and its letters are saved too: without them its pieces cannot be drawn. */
 export async function saveArea(bbox, onStep = () => {}, cap = 160) {
-  if (!map) throw new Error('no map');
-  const jobs = areaUrls(bbox, cap);
+  if (!map) return { urls: [], failed: 0 };
+  // the street map's address is known only once its list has been read, so wait for it rather than save without it
+  for (let i = 0; i < 40 && !['satlo', 'sat', 'dem', 'ofm'].every(id => map.getSource(id)?.tiles?.[0]); i++) await new Promise(r => setTimeout(r, 200));
+  const urls = [...new Set([OFM, ...[FONT, FONT_I, FONT_B].flatMap(f => ['0-255', '256-511'].map(n => `https://tiles.openfreemap.org/fonts/${encodeURIComponent(f[0])}/${n}.pbf`)), ...areaUrls(bbox, cap)])];
+  const jobs = [...urls];
   // stored straight into the service worker's picture store (the same name as in sw.js), so it works even on the
   // first visit, before the service worker has taken charge of the page
   const store = await caches.open('ta-tiles-1');
@@ -578,7 +583,7 @@ export async function saveArea(bbox, onStep = () => {}, cap = 160) {
     } catch (e) { failed++; }
     onStep(++done, total); } };
   await Promise.all(Array.from({ length: 6 }, run));
-  return { done, failed };
+  return { urls, failed };
 }
 
 export function select({ id = null, kids = [], country = null, labelAll = null } = {}) {

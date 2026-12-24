@@ -11,6 +11,7 @@ node tests/version.mjs        # version.json, sw.js and the app must name the sa
 python3 tests/page_lock.py    # no page file changed that nobody accepted by name (tools/accept_pages.py)
 python3 tests/rebuild_gate.py # a rebuild on a copy gives exactly these pages, so it cannot bring older text back
 python3 tests/facts_gate.py   # guide figures, sources, dates and producer lists against the reviewed copy
+node tests/offline_gate.mjs    # areas saved for offline: every file of a page is kept, and a release never clears them
 node tests/content_gate.mjs   # publish checklist: no working notes or placeholders may ship
 python3 tools/tile_sites.py   # data/web/tile_sites.json: which tiles the second and third sites serve
 node tests/tile_gate.mjs --online   # every referenced tile resolves, and the tile sites really serve their share
