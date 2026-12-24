@@ -35,7 +35,6 @@ G={
 'regner':(dict(leaf=5,lobes=5,sinus='overlapping',bunch=5,dense=8,berry=4,shape='round'),[('leaf bunch berry','German Federal Plant Variety Office (Bundessortenamt), vine list 2024','https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_rebe_2024.pdf')]),
 'muscat-bailey-a':(dict(berry=7),[('berry','American Journal of Enology and Viticulture, volume 76 (2025)','https://www.ajevonline.org/content/76/1/0760011')]),
 # searched on 24 Dec 2026, no readable official description of the shape yet: drawn as typical, and the caption says so
-'sagrantino':({},[]),
 'frappato-di-vittoria':({},[]),
 'cereza':({},[]),
 }
