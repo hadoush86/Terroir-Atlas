@@ -919,7 +919,7 @@ export async function regionLinks(ids, home) {
       ${rest.length ? `<details class="more"><summary>Show all ${list.length}</summary><p data-lazy-plain="${esc(rest.map(r => r.id).join(','))}"></p></details>` : ''}</details>`;
   }).join('');
 }
-const titleCase = n => /[a-z]/.test(n) ? n : n.toLowerCase().replace(/(^|[\s\-'’(.])(\p{L})/gu, (m, a, b) => a + b.toUpperCase())
+const titleCase = n => /[a-z]/.test(n) ? n : n.toLowerCase().replace(/(^|[\s\-'’(.])(\p{L})/gu, (m, a, b) => a + b.toUpperCase()).replace(/(\p{L}['’])S(?![\p{L}])/gu, '$1s')
   .replace(/ X /g, ' × ').replace(/([ (-])([DL])(?=['’]\p{L})/gu, (m, a, b) => a + b.toLowerCase()).replace(/ (De|Du|Des|Di|Del|Della|Of)(?= )/g, m => m.toLowerCase());
 /** One parent of a grape: a parent that is itself a cross goes in brackets, "(Silvaner × Riesling)". */
 const PARENT_NAME = { 'MUELLER THURGAU WEISS': 'Müller-Thurgau', 'MUELLER THURGAU': 'Müller-Thurgau' };
@@ -1189,7 +1189,7 @@ function legendBase(layers, meta, id) {
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v10-167';
+export const APP_VERSION = 'ta-v10-168';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]
