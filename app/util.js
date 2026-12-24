@@ -133,3 +133,29 @@ export const escN = t => esc(plainNote(t));
 
 /** VIVC writes countries in capitals: "UNITED STATES OF AMERICA" becomes "United States of America". */
 export const countryCase = c => c.toLowerCase().replace(/(^|[\s\-(/])(\p{L}+)/gu, (m, gap, w) => gap + (gap && /^(of|and|the)$/.test(w) ? w : w[0].toUpperCase() + w.slice(1)));
+
+// ---------------------------------------------------------------- areas that borrow a picture or a view
+// Two old satellite crops are mostly night-black or empty sea (checked by mean brightness, 17 Dec 2026) and are never shown.
+const DARK = new Set(['cl-rapa-nui-isla-de-pascua', 'za-western-cape']);
+/** The file name of an area's own round photo: its own crop (tools/area_thumbs.py), else its 3D tile, else its flat satellite view. */
+export const ownPhoto = r => { const t = r?.th || r?.tile || r?.sat; return t && !DARK.has(t) ? t : ''; };
+/** The first area, from `r` up through the areas it belongs to, that passes `ok`; null when none does. */
+export function nearestArea(r, by, ok) {
+  for (let x = r, d = 0; x && d <= 4; x = by.get(x.parent), d++) if (ok(x)) return x;
+  return null;
+}
+export const placed = r => !!(r.xy || r.bbox);
+const KIND = { 'WO ward': 'ward', 'WO district': 'district', 'WO region': 'region' };
+/** Beginner and Expert: what the picture and the opening view show when they are not the area's own. It reads the same
+ *  functions that choose them, so it cannot say anything else. `landmark` is the subject of the
+ *  country's picture: '' when the country has none (a letter shows instead), null when the list could not be read. */
+export function borrowedNote(r, by, landmark) {
+  const kind = KIND[r.lvl] || 'area', out = [];
+  const larger = x => `${rname(x)}, the ${KIND[x.lvl] || 'larger area'} it belongs to`;
+  const pic = nearestArea(r, by, ownPhoto), at = nearestArea(r, by, placed);
+  if (pic !== r) out.push(`This ${kind} has no photo of its own. ${pic ? `The picture is of ${larger(pic)}.`
+    : landmark === '' ? 'There is none for the country either, so the area’s first letter is shown instead.'
+      : `The picture is the one used for the whole country${landmark ? `: ${landmark}` : ''}.`}`);
+  if (at !== r) out.push(`No confirmed position was found for this ${kind}, so it has no pin and the map opens on ${at ? at === pic ? rname(at) : larger(at) : 'the country’s wine areas'}.`);
+  return out.join(' ');
+}

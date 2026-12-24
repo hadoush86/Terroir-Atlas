@@ -1279,6 +1279,39 @@ for (const gid of [...b12Grapes, ...b13Grapes, ...b14Grapes, ...b15Grapes, ...b1
   }
 }
 
+// a photo or an opening view borrowed from a larger area or the country is said on the page, in Beginner and Expert, naming what
+// is shown; an area with its own never says so; the map opens on the nearest area with a position (10.171 review, Bovlei).
+// What is borrowed is worked out here again from the raw list, not with the app's own functions.
+{
+  const Panel = await import(`${ROOT}/app/panel.js`), { rname, nearestArea, placed } = await import(`${ROOT}/app/util.js`);
+  const regs = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/web/regions.json'), 'utf8')), by = new Map(regs.map(r => [r.id, r]));
+  const land = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/web/badges.json'), 'utf8')).countries;
+  const up = (r, has) => { let x = r, n = 0; while (x && !has(x)) { x = by.get(x.parent); if (++n > 4) return null; } return x || null; };
+  const main = fs.readFileSync(path.join(ROOT, 'app/main.js'), 'utf8'), look = fs.readFileSync(path.join(ROOT, 'app/look.js'), 'utf8');
+  if (!main.includes('const flight = at ? M.toRegion(at)') || !main.includes('nearestArea(r, new Map(regs.map(x => [x.id, x])), placed)')) hits.push('view: main.js no longer opens an area without a position on the nearest larger area');
+  if (!look.includes('nearestArea(r, BY, ownPhoto)')) hits.push('photo: look.js no longer picks the photo with the function that the caption reads');
+  for (const c of new Set(regs.map(r => r.c))) if (!land[c] && regs.some(r => r.c === c && (r.tile || r.sat))) hits.push(`photo:${c}: no landmark picture, so look.js shows a crop of its main area, which the caption does not name`);
+  for (const [c, l] of Object.entries(land)) if (!fs.existsSync(path.join(ROOT, `data/web/badges/${l.file}`)) || !l.landmark) hits.push(`photo:${c}: the landmark picture or its name is missing`);
+  let borrowed = 0, unplaced = 0;
+  for (const r of regs) {
+    const pic = up(r, x => x.th || x.tile || x.sat), at = up(r, x => x.xy || x.bbox);
+    if (nearestArea(r, by, placed) !== at) hits.push(`view:${r.id}: opens on the wrong area`);
+    if (r.xy && r.bbox && !(r.xy[0] >= r.bbox[0] && r.xy[0] <= r.bbox[2] && r.xy[1] >= r.bbox[1] && r.xy[1] <= r.bbox[3])) hits.push(`view:${r.id}: the pin is outside the box the map opens on`);
+    const own = pic === r && at === r;
+    if (own && !/no photo of its own|opens on/.test(JSON.parse(fs.readFileSync(path.join(ROOT, `data/regions/${r.id}.json`), 'utf8')).location?.photo_note || '')) continue;
+    if (own) { hits.push(`photo:${r.id}: has its own photo and position, but its note says that it has not`); continue; }
+    const html = await Panel.regionSheet(r.id, null);
+    const want = [];
+    if (pic !== r) { borrowed++; want.push(pic ? `The picture is of ${rname(pic)}, the ` : !land[r.c] ? 'There is none for the country either, so the area’s first letter is shown instead.' : `The picture is the one used for the whole country: ${land[r.c]?.landmark}.`); }
+    if (at !== r) { unplaced++; want.push(at ? `it has no pin and the map opens on ${rname(at)}` : 'it has no pin and the map opens on the country’s wine areas'); }
+    for (const [mode, h] of [['Beginner', stripClass(html, 'expert-only')], ['Expert', stripClass(html, 'beginner-only')]]) {
+      const text = h.replace(/<[^>]*>/g, ' ').replace(/&#39;/g, "'").replace(/&amp;/g, '&').replace(/&quot;/g, '"');
+      for (const t of want) if (text.split(t).length !== 2) hits.push(`photo:${r.id}: ${mode} ${text.includes(t) ? 'says twice' : 'does not say'} “${t}”`);
+    }
+  }
+  console.log(`Borrowed photos with a caption in both modes: ${borrowed}; areas without a position, opening on a larger area or the country: ${unplaced}`);
+}
+
 if (hits.length) {
   console.error(`Content gate: ${hits.length} item(s) must not be published:\n` + hits.slice(0, 60).join('\n'));
   process.exit(1);

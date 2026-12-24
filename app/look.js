@@ -1,7 +1,7 @@
 /* Terroir Atlas v10.4 look: the Holo Atlas design language (title block, glass tool rail, round photos, tile settings,
  * stand view and unfold reveal). It sits beside main.js and follows the page from the outside: the route (location.hash),
  * the breadcrumbs main.js writes and the sheet. The styles are in look.css. */
-import { storedId, getJSON, esc, reducedMotion, rname, localAlt, lvlName } from './util.js';
+import { storedId, getJSON, esc, reducedMotion, rname, localAlt, lvlName, ownPhoto, nearestArea } from './util.js';
 import { localClock, timeZone } from './light.js';
 import { themePref, setTheme } from './theme.js';
 
@@ -59,17 +59,13 @@ async function data() {
   }));
 }
 const nameOf = r => rname(r);
-// Phase 5 (audit: black tiles in the strip): these satellite crops are mostly night-black or empty sea (checked by mean
-// brightness, 17 Dec 2026), so the strip shows the country's photo instead
-const DARK = new Set(['cl-rapa-nui-isla-de-pascua', 'za-western-cape']);
-const thumb = t => t && !DARK.has(t) ? `data/web/thumbs/${t}.webp` : '';
-// an area's round photo: its own crop (tools/area_thumbs.py), else its 3D tile, else its flat satellite view (bake_sat.py), else the area it lies in; an area with
-// no position at all shows its country's photo, so the strip never falls back to a letter
-function pic(r, d = 0) {
-  if (!r) return '';
-  const own = thumb(r.th || r.tile || r.sat); if (own) return own;
-  return d < 4 && r.parent ? pic(BY.get(r.parent), d + 1) || cImg(r.c) : cImg(r.c);
-}
+const thumb = t => t ? `data/web/thumbs/${t}.webp` : '';
+// an area's round photo: its own (ownPhoto in util.js), else that of the nearest area it belongs to, else its country's, so the
+// strip never falls back to a letter; borrowedNote (util.js) says so on the page
+const photoArea = r => nearestArea(r, BY, ownPhoto);
+const pic = r => { const a = photoArea(r); return a ? thumb(ownPhoto(a)) : cImg(r.c); };
+// what a borrowed photo shows, in a few words ('' when the photo is the area's own)
+const borrowed = r => { const a = photoArea(r); return a === r ? '' : a ? nameOf(a) : LAND[r.c]?.landmark || ''; };
 // a country's badge: its landmark photo (data/web/badges.json, v10.12), else the satellite crop of its main area
 const cImg = iso => LAND[iso] ? `data/web/badges/${LAND[iso].file}` : thumb(FACE.get(iso));
 const cTitle = iso => LAND[iso] ? `${CN.get(iso)?.name || iso}: ${LAND[iso].landmark}` : '';
@@ -189,11 +185,12 @@ function item(o) {
   const src = o.src || thumb(o.img);
   const fb = o.fb && o.fb !== src ? ` data-fb="${esc(o.fb)}"` : '';
   // a landmark photo says which landmark it is in text too (it used to be in the hover tooltip only)
-  const alt = o.title && o.title !== o.label ? `Photo: ${o.title.split(': ').slice(1).join(': ')}` : '';
+  const shows = o.shows ?? (o.title && o.title !== o.label ? o.title.split(': ').slice(1).join(': ') : ''), alt = shows ? `Photo: ${shows}` : '';
   const img = src ? `<img src="${src}"${fb} alt="${esc(alt)}" loading="eager" decoding="async">` : `<i class="ph" aria-hidden="true">${esc((o.label || '?').trim()[0] || '?')}</i>`;
   return `<a href="${o.href}"${o.cur ? ' aria-current="page"' : ''} class="${o.ov ? 'ov' : ''}" title="${esc(o.title || o.label)}">${img}<span>${esc(o.label)}</span>${o.n ? `<span class="sr-only">, ${o.n} area${o.n === 1 ? '' : 's'}</span>` : ''}</a>`;
 }
-const regItem = (r, cur) => item({ href: `#/r/${r.id}`, src: pic(r), fb: cImg(r.c), label: nameOf(r), cur, n: kidsN(r) || 0, ov: kidsN(r) > 0, title: `${nameOf(r)}, ${lvlName(r.lvl, r.c)}` });
+const regItem = (r, cur) => item({ href: `#/r/${r.id}`, src: pic(r), fb: cImg(r.c), label: nameOf(r), cur, n: kidsN(r) || 0, ov: kidsN(r) > 0, shows: borrowed(r),
+  title: `${nameOf(r)}, ${lvlName(r.lvl, r.c)}${borrowed(r) ? ` (photo: ${borrowed(r)})` : ''}` });
 function renderPlaces(w) {
   const key = w.kind === 'globe' ? 'g' : w.kind === 'c' ? 'c' + w.id : w.kind === 'r' ? 'r' + w.id : 'p';
   if (key === placesKey) return; placesKey = key;
@@ -422,7 +419,7 @@ new MutationObserver(() => {
   const w = where();
   const r = w.kind === 'r' ? BY.get(w.id) : null, iso = r ? r.c : w.kind === 'c' ? w.id : null;
   const src = r ? pic(r) : iso ? cImg(iso) : ''; if (!src) return;
-  iris.innerHTML = `<figure><img src="${src}" alt=""></figure><div class="it"><p class="eb">${esc(r ? CN.get(r.c)?.name || '' : 'Terroir Atlas')}</p><h2>${esc(r ? nameOf(r) : CN.get(iso)?.name || '')}</h2></div>`;
+  iris.innerHTML = `<figure><img src="${src}" alt=""></figure><div class="it"><p class="eb">${esc(r ? [CN.get(r.c)?.name || '', borrowed(r) && `photo: ${borrowed(r)}`].filter(Boolean).join(' · ') : 'Terroir Atlas')}</p><h2>${esc(r ? nameOf(r) : CN.get(iso)?.name || '')}</h2></div>`;
   iris.classList.remove('on'); void iris.offsetWidth; iris.classList.add('on');
   clearTimeout(irisT); irisT = setTimeout(() => iris.classList.remove('on'), 2000);
 }).observe(stage, { attributes: true, attributeFilter: ['class'] });

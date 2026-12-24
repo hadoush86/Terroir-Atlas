@@ -1,5 +1,5 @@
 // Info sheets (level 4). Only data from the pipeline is shown.
-import { getJSON, esc, escN, countryCase, plainNote, fmt, srcList, rname, nname, localAlt, lvlName } from './util.js';
+import { getJSON, esc, escN, countryCase, plainNote, fmt, srcList, rname, nname, localAlt, lvlName, ownPhoto, nearestArea, borrowedNote } from './util.js';
 import { SLOPE_STOPS, ASPECT_COLS } from './terrain.js';
 import { sommData, sommBlock, familyLink, vintageBlock } from './somm.js';
 import { levelMeaning } from './pages.js';
@@ -685,6 +685,9 @@ export async function regionSheet(id, meta) {
   const kids = rs.filter(x => x.parent === id), parent = r.parent ? by.get(r.parent) : null;
   const isSub = !!parent, kind = isSub ? 'subregion' : 'region';
   const me = by.get(id), inside = me?.in ? by.get(me.in) : null, inner = rs.filter(x => x.in === id);
+  // a picture or an opening view that is not the area's own is said so, in both modes; an area with its own keeps its own note
+  const land = me && !nearestArea(me, by, ownPhoto) ? await getJSON('data/web/badges.json').then(b => b.countries?.[me.c]?.landmark || '', () => null) : null;
+  const photoNote = (me && borrowedNote(me, by, land)) || r.location?.photo_note;
   const loc = r.location || {}, sm = r.sommelier, ot = r.official_texts, hi = r.history, hl = r.highlights;
   const gIds = cuGrapeIds(cu, gn).slice(0, 3);
   const legal = cu?.kind === 'legal';
@@ -869,7 +872,7 @@ export async function regionSheet(id, meta) {
       ${loc.boundary_source_tier === 'approx' && !loc.boundary_file ? '<span class="tag warn expert-only">approximate position: no official boundary</span>' : loc.boundary_source_tier ? `<span class="tag expert-only ${loc.boundary_source_tier === 'official' ? '' : 'warn'}">boundary: ${esc(loc.boundary_source_tier.replace('_', ' '))}</span>` : '<span class="tag warn expert-only">no official boundary</span>'}</div>
     ${r.political_note ? `<p class="note">${escN(r.political_note)}</p>` : ''}
     ${['unregulated', 'none_found'].includes(cl.status) && cl.status_note ? `<p class="note">${escN(cl.status_note)}</p>` : ''}
-    ${loc.photo_note ? `<p class="note">${escN(loc.photo_note)}</p>` : ''}
+    ${photoNote ? `<p class="note">${escN(photoNote)}</p>` : ''}
     ${loc.boundary_note ? `<p class="note expert-only">${escN(loc.boundary_note)}</p>` : ''}
     ${loc.boundary_warning ? `<p class="flag expert-only">${esc(loc.boundary_warning)}</p>` : ''}
     <div class="beginner-only">
@@ -1190,7 +1193,7 @@ function legendBase(layers, meta, id) {
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v10-174';
+export const APP_VERSION = 'ta-v10-175';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]

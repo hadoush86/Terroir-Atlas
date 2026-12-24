@@ -7,7 +7,7 @@ import { TileLRU } from './terrain.js';
 import * as Search from './search.js';
 import { countrySheet, regionSheet, grapeSheet, grapeMapBox, corePointsBox, legendHTML, aboutHTML, APP_VERSION, regionLinks, syncTerrainNotes } from './panel.js';
 import * as Somm from './somm.js';
-import { plainId, storedId, getJSON, esc, makeUTM, reducedMotion, tileBase, rname, localAlt, lvlName, norm, fmt } from './util.js';
+import { plainId, storedId, getJSON, esc, makeUTM, reducedMotion, tileBase, rname, localAlt, lvlName, norm, fmt, nearestArea, placed } from './util.js';
 import { themePref, setTheme, onTheme, sceneBg } from './theme.js';
 import { maybeTour, startTour, guideHTML } from './guide.js';
 import * as X from './explore.js';
@@ -518,7 +518,9 @@ async function showRegion(id) {
   $('#btn-window').hidden = !r.tile || !hasWebGL || !isExpert();
   $('#legend').hidden = true; clearLabels();
   const meta = r.tile ? getJSON((await tileBase(r.tile)) + 'meta.json').catch(() => null) : Promise.resolve(null);
-  const flight = r.xy || r.bbox ? M.toRegion(r) : wineBox(r.c).then(b => b && M.toCountry(b));
+  // an area without a confirmed position opens on the nearest area it belongs to; only without any, on the country's wine areas
+  const at = nearestArea(r, new Map(regs.map(x => [x.id, x])), placed);
+  const flight = at ? M.toRegion(at) : wineBox(r.c).then(b => b && M.toCountry(b));
   const [offSt, body] = await Promise.all([offState(r), meta.then(m => regionSheet(id, m))]);
   const off = offSt ? offButtons(id, offSt) : '', offLine = offSt ? offNote(offSt) : '';
   const fv = fromVillage && fromVillage.id === id ? fromVillage : null; fromVillage = null;
@@ -527,7 +529,7 @@ async function showRegion(id) {
     + body, rname(r), ['r', id, rname(r)]);
   if (state.region !== id) return;
   crumbs([[cn, `#/c/${r.c}`], [rname(r), `#/r/${id}`]]);
-  setPins([{ id, label: `${rname(r)} (current region)` }, ...r.kids.map(k => ({ id: k, label: rname(regs.find(x => x.id === k)) || k }))]);
+  setPins([...(at === r ? [{ id, label: `${rname(r)} (current region)` }] : at ? [{ id: at.id, label: rname(at) }] : []), ...r.kids.map(k => ({ id: k, label: rname(regs.find(x => x.id === k)) || k }))]);
   await flight;
 }
 
