@@ -4482,6 +4482,159 @@ C['it-marsala'] = {
     'producers': IT_OLD('Marsala', 'a Sicily Region guide from 2023'),
 }
 
+# ---- Tier 5, fifth nine: New World (24 Dec 2026) ----
+import t5_new_world as t5w
+NVV_WIDE = lambda text, *src: {'text': f'General guide for Napa Valley Cabernet Sauvignon: {text}', 'general': True, 'src': [dict(NVV_CS, accessed='2026-12-24'), *src]}
+NW_CAL = S24('https://discovercaliforniawines.com/wine-food/wine-101/', 'Wine 101', 'California Wines (Wine Institute)')
+NW_CPN = S24('https://discovercaliforniawines.com/blog/california-pinot-noir-elegant-expressive-and-food-friendly/', 'California Pinot Noir: elegant, expressive and food-friendly', 'California Wines (Wine Institute)')
+CAL_TEMP = {'text': 'General guide for California: 7–13 °C for whites, 13–16 °C for reds.', 'general': True, 'src': [NW_CAL]}
+RRV_N = S24('https://russianrivervalley.org/about/neighborhoods/', 'Neighborhoods', 'Russian River Valley Winegrowers')
+RRV_V = S24('https://russianrivervalley.org/about/varietals/', 'Varietals', 'Russian River Valley Winegrowers')
+RRV_C = S24('https://russianrivervalley.org/about/climate/', 'Climate', 'Russian River Valley Winegrowers')
+SCV24 = S24('https://sonomawine.com/appellations/', 'Appellations', 'Sonoma County Vintners')
+SCT24 = S24('https://sonomacounty.com/articles/wine-guide-thanksgiving', 'Wine guide for Thanksgiving', 'Sonoma County Tourism')
+SCW24 = S24('https://sonomawinegrape.org/a-closer-look-at-wine-cheese-pairings/', 'A closer look at wine and cheese pairings', 'Sonoma County Winegrowers')
+OAK_VAR = S24('https://oakvillewinegrowers.com/Varietals', 'Varietals', 'Oakville Winegrowers')
+RUT_A = S24('https://www.rutherforddust.org/about-2/', 'About', 'Rutherford Dust Society')
+SLD_T, SLD_N = S24('https://stagsleapdistrict.com/terroir', 'Terroir', 'Stags Leap District Winegrowers'), S24('https://www.stagsleapdistrict.com/tasting_notes', 'Tasting notes, 2019 vintage', 'Stags Leap District Winegrowers')
+SBC_S = S24('https://sbcountywines.com/portfolio_page/sta-rita-hills-2/', 'Sta. Rita Hills', 'Santa Barbara Vintners')
+SBC_R = S24('https://sbcountywines.com/wp-content/uploads/2020/04/Winegrowing-Region-Roundup.pdf', 'Winegrowing region roundup', 'Santa Barbara Vintners')
+VCA24 = S24('https://www.visitcalifornia.com/experience/santa-barbara-santa-rita-hills-wine-trail/', 'Santa Barbara: Santa Rita Hills Wine Trail', 'Visit California (state tourist board)')
+SBC_P = S24('https://sbcountywines.com/your-holiday-pairing-playbook/', 'Your holiday pairing playbook', 'Santa Barbara Vintners')
+WOFA24 = lambda path, title: S24(f'https://blog.winesofargentina.com/{path}/', title, 'Wines of Argentina')
+LUJ_T = WOFA24('destacadas/rules-for-wine-temperature-guide', 'The new rules for wine temperature: a guide')
+LUJ_F1, LUJ_F2 = WOFA24('news/malbec-at-the-table', 'Malbec at the table'), WOFA24('destacadas/malbec-a-partner-for-all-dishes', 'Malbec: a partner for all dishes')
+LEY_P = S24('https://www.winesofchile.org/wine-regions-map/', 'Wine regions map', 'Wines of Chile')
+LEY_S = S24('https://www.winesofchile.org/sauvignon-blanc-the-white-gold-of-chilean-winemaking/', 'Sauvignon Blanc, the white gold of Chilean winemaking', 'Wines of Chile')
+RUG_P = lambda path, title: S24(f'https://winemakers.com.au/{path}/', title, 'Winemakers of Rutherglen')
+RUG_M, RUG_T, RUG_D = RUG_P('muscat-of-rutherglen', 'Muscat of Rutherglen'), RUG_P('topaque-of-rutherglen', 'Topaque of Rutherglen'), RUG_P('durif-of-rutherglen', 'Durif of Rutherglen')
+AU_SERVE = S24('https://www.australianwine.com/experience/articles/how-to-serve-wine-like-an-expert', 'How to serve wine like an expert', 'Wine Australia')
+NW_NOSAY = lambda text, src: [{'text': text, 'na': 'Not available: no checked source gives a pronunciation.', 'src': [src]}]
+
+C['us-russian-river-valley'] = {
+    'checked': '2026-12-24', 'wine': 'Russian River Valley Pinot Noir and Chardonnay', 'colour': 'White and red', 'grape': 'Chardonnay, Pinot Noir',
+    'say': NW_NOSAY('Russian River Valley', RRV_C),
+    'taste': {'text': 'Pinot Noir: from cranberry, herbs and earth to deep black cherry and cola with baking spice.', 'src': [SCT24]},
+    'style': {'text': 'Pinot Noir from light and herbal to dark and full. In Chardonnay, fresh acidity balances the richness that comes from oak. Warm days and cold nights keep the wines lively.', 'src': [SCT24, RRV_C, RRV_N]},
+    'grapes': {'text': 'Chardonnay is about 42% of the harvest and Pinot Noir about 29%.', 'src': [RRV_V]},
+    'levels': {'text': 'One official wine area (AVA). The growers divide it into six “neighborhoods”. Only one of them, Green Valley, is an AVA of its own. An AVA says where the grapes grew, not how good the wine is.', 'src': [RRV_N, AVA9]},
+    'area': {'text': 'About 10 miles (16 km) from the Pacific, in Sonoma County. Fog can bring the temperature down by 35 to 40 °F (19 to 22 °C), and the season is long. Goldridge soil lies under three of the six neighborhoods.', 'src': [RRV_C, SCV24, RRV_N]},
+    'temp': CAL_TEMP, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Russian River Valley wines'), 'age': NO_AGE9('the Russian River Valley'),
+    'food': {'text': 'Pinot Noir with Gruyère, other hard cheeses and aged goat’s cheese. Chardonnay from Green Valley with turkey, even deep-fried.', 'src': [SCT24, SCW24]}, 'foods': ['poultry', 'cheese'],
+    'try': [{'id': 'us-sta-rita-hills', 'why': 'The same two grapes, cooled by the sea further south'}, {'id': 'us-willamette-valley', 'why': 'Pinot noir from a cooler valley in Oregon'}, {'id': 'fr-volnay', 'why': 'Fine, silky Pinot Noir from Burgundy'}],
+    'producers': NO_TIERS8('Russian River Valley'),
+}
+C['us-oakville'] = {
+    'checked': '2026-12-24', 'wine': 'Oakville Cabernet Sauvignon', 'colour': 'Mostly red', 'grape': 'Cabernet Sauvignon, Sauvignon Blanc, Merlot',
+    'say': NW_NOSAY('Oakville', OAK_VAR),
+    'taste': {'text': 'Cabernet Sauvignon: ripe blackcurrant first, say the growers. Blackberry, black cherry, mint, dried herbs or cedar can join it, depending on where the vines stand.', 'src': [OAK_VAR]},
+    'style': {'text': 'Three faces: ripe, powerful and lively wines from the valley floor, dark and mineral ones from the western hillside, and dusty ones with a hint of dried fruit from the east.', 'src': [t5w.OAK_V]},
+    'grapes': {'text': 'Cabernet Sauvignon leads. Sauvignon Blanc, Merlot and Cabernet Franc follow.', 'src': [t5w.OAK_V]},
+    'levels': {'text': 'One official wine area (AVA) inside the Napa Valley. An AVA says where the grapes grew, not how good the wine is.', 'src': [t5w.OAK_V, AVA9]},
+    'area': {'text': 'A strip across the middle of the Napa Valley, at 130 to 1,000 feet (40 to 305 m). Gravelly soils lie in the west, heavier volcanic ones in the east. Fog in the evening and early morning keeps the wines fresh.', 'src': [t5w.OAK_V]},
+    'temp': NVV_WIDE('16–20 °C (60–68 °F).'), 'glass': RED_GLASS, 'decant': NVV_WIDE('1–2 hours, above all for young, firm wines.'),
+    'age': NVV_WIDE('10 to 20 years or more. The Oakville growers say that the tannin helps the wine to age, and give no number of years.', OAK_VAR),
+    'food': NVV_WIDE('young wines with game or braised lamb; older ones with a simple roast, steak or aged cheese.'), 'foods': ['meat', 'cheese'],
+    'try': [{'id': 'us-rutherford', 'why': 'The next area to the north, a little warmer'}, {'id': 'us-stags-leap-district', 'why': 'A softer Cabernet from the east side of the valley'}, {'id': 'fr-pauillac', 'why': 'Cabernet Sauvignon in Bordeaux'}],
+    'producers': NO_TIERS8('Oakville'),
+}
+C['us-rutherford'] = {
+    'checked': '2026-12-24', 'wine': 'Rutherford Cabernet Sauvignon', 'colour': 'Mostly red', 'grape': 'Cabernet Sauvignon, Merlot, Sauvignon Blanc',
+    'say': NW_NOSAY('Rutherford', RUT_A),
+    'taste': {'text': 'Cabernet Sauvignon: dense, ripe fruit with a fine, dusty feel that people here call “Rutherford dust”. Sauvignon Blanc: tropical fruit.', 'src': [t5w.RUT_V]},
+    'style': {'text': 'Ripe, full reds with soft but clearly grainy tannins.', 'src': [t5w.RUT_V]},
+    'grapes': {'text': 'Cabernet Sauvignon rules. Merlot and Sauvignon Blanc are grown too.', 'src': [t5w.RUT_V]},
+    'levels': {'text': 'One official wine area (AVA) inside the Napa Valley. An AVA says where the grapes grew, not how good the wine is.', 'src': [t5w.RUT_V, AVA9]},
+    'area': {'text': 'The heart of the Napa Valley: about 6 square miles (16 km²), at 155 to 500 feet (47 to 152 m). The soils are gravel, sand and loam washed down from the hills. The air cools quickly after sunset.', 'src': [RUT_A, t5w.RUT_V]},
+    'temp': NVV_WIDE('16–20 °C (60–68 °F).'), 'glass': RED_GLASS, 'decant': NVV_WIDE('1–2 hours, above all for young, firm wines.'), 'age': NVV_WIDE('10 to 20 years or more. No figure for Rutherford alone was found.'),
+    'food': NVV_WIDE('young wines with game or braised lamb; older ones with a simple roast, steak or aged cheese.'), 'foods': ['meat', 'cheese'],
+    'try': [{'id': 'us-oakville', 'why': 'The next area to the south, a little cooler'}, {'id': 'us-napa-valley', 'why': 'The whole valley, with many styles'}, {'id': 'fr-saint-julien', 'why': 'Cabernet Sauvignon from Bordeaux'}],
+    'producers': NO_TIERS8('Rutherford'),
+}
+C['us-stags-leap-district'] = {
+    'checked': '2026-12-24', 'wine': 'Stags Leap District Cabernet Sauvignon', 'colour': 'Mostly red', 'grape': 'Cabernet Sauvignon, Merlot, Sauvignon Blanc',
+    'say': NW_NOSAY('Stags Leap District', SLD_T),
+    'taste': {'text': 'Cabernet Sauvignon: dark cherry, blackberry, blackcurrant and plum, with violet, cedar and baking spice.', 'src': [SLD_N]},
+    'style': {'text': 'Known as “an iron fist in a velvet glove”: strong, but soft to the touch, with rich fruit and ripe, silky tannins.', 'src': [t5w.SLD_V, SLD_N]},
+    'grapes': {'text': 'Cabernet Sauvignon leads by far. Merlot and Sauvignon Blanc are grown too.', 'src': [t5w.SLD_V]},
+    'levels': {'text': 'One official wine area (AVA) inside the Napa Valley. An AVA says where the grapes grew, not how good the wine is.', 'src': [t5w.SLD_V, AVA9]},
+    'area': {'text': 'A small place, about 1 mile wide and 3 miles long (1.6 by 5 km), under a wall of rock north of the town of Napa. The rocks give back the heat of the day; cool air from San Pablo Bay follows in the evening. Soils come from volcanoes and an old river.', 'src': [SLD_T]},
+    'temp': NVV_WIDE('16–20 °C (60–68 °F).'), 'glass': RED_GLASS, 'decant': NVV_WIDE('1–2 hours, above all for young, firm wines.'),
+    'age': NVV_WIDE('10 to 20 years or more. In the growers’ notes on their 2019 wines, one winery expects its own to age for at least ten more years.', SLD_N),
+    'food': {'text': 'With their own Cabernets, wineries here suggest braised short rib risotto, baby back ribs, aubergine parmesan, or salmon glazed with maple and soy.', 'src': [SLD_N]}, 'foods': ['meat', 'pork', 'veg', 'seafood'],
+    'try': [{'id': 'us-oakville', 'why': 'A firmer Cabernet from the middle of the valley'}, {'id': 'fr-margaux', 'why': 'The gentler side of Cabernet in Bordeaux'}, {'id': 'it-bolgheri', 'why': 'The same grapes on the coast of Tuscany'}],
+    'producers': NO_TIERS8('Stags Leap District'),
+}
+C['us-sta-rita-hills'] = {
+    'checked': '2026-12-24', 'wine': 'Sta. Rita Hills Pinot Noir and Chardonnay', 'colour': 'Red and white', 'grape': 'Pinot Noir, Chardonnay',
+    'say': NW_NOSAY('Sta. Rita Hills (Sta. is short for Santa)', t5w.SRH_A),
+    'taste': {'text': 'Pinot Noir: earthy, with dark fruit and berries. Some wines are fruitier, others closer to game.', 'src': [SBC_R]},
+    'style': {'text': 'Balanced wines from a cool place. Vineyards side by side can give quite different wines, and some winemakers here aim for a lighter style.', 'src': [SBC_R, VCA24]},
+    'grapes': {'text': 'Pinot Noir and Chardonnay are the hallmark. A little Syrah and Viognier is grown too.', 'src': [SBC_S, VCA24]},
+    'levels': {'text': 'One official wine area (AVA) in Santa Barbara County. An AVA says where the grapes grew, not how good the wine is.', 'src': [SBC_S, AVA9]},
+    'area': {'text': 'Two valleys that run from east to west and lie open to the Pacific. Mornings are foggy and a sea breeze blows in the afternoon. The soils were once sea bed, with chalky and limestone layers.', 'src': [SBC_R, SBC_S]},
+    'temp': CAL_TEMP, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Sta. Rita Hills wines'), 'age': NO_AGE9('the Sta. Rita Hills'),
+    'food': {'text': 'The county’s winegrowers serve the Pinot Noir with roast quail, figs and thyme. A wider guide to Californian Pinot Noir adds chicken, turkey, salmon, duck, pork and mushroom risotto.', 'src': [SBC_P, NW_CPN]}, 'foods': ['poultry', 'seafood', 'pork', 'veg'],
+    'try': [{'id': 'us-russian-river-valley', 'why': 'The same two grapes, cooled by fog further north'}, {'id': 'nz-central-otago', 'why': 'Pinot Noir with more ripe fruit'}, {'id': 'fr-gevrey-chambertin', 'why': 'A firm, dark Pinot Noir from Burgundy'}],
+    'producers': NO_TIERS8('Sta. Rita Hills'),
+}
+C['ar-lujan-de-cuyo'] = {
+    'checked': '2026-12-24', 'wine': 'Luján de Cuyo Malbec', 'colour': 'Mostly red', 'grape': 'Malbec',
+    'say': NW_NOSAY('Luján de Cuyo', LUJ_T),
+    'taste': {'text': 'Malbec: ripe plum and other dark fruit, with violet and sweet spice.', 'src': [t5w.LUJ_A, LUJ_T]},
+    'style': {'text': 'Ripe, velvety and broad, with good body and sweet tannins.', 'src': [t5w.LUJ_A, t5w.LUJ_B]},
+    'grapes': {'text': 'Malbec made the name of this place, and has a D.O.C. of its own here.', 'src': [t5w.LUJ_A]},
+    'levels': {'text': 'One registered area name (I.G.), with smaller ones inside it: Agrelo, Alto Agrelo, Las Compuertas and Vistalba. The stricter D.O.C. Luján de Cuyo, for Malbec, has a page of its own. An I.G. says where the grapes grew, not how good the wine is.', 'src': [t5w.LUJ_INV]},
+    'area': {'text': 'High, dry land at the foot of the Andes, just south of the city of Mendoza, at about 800 to 1,100 m. Only about 250 mm of rain falls in a year.', 'src': [t5w.LUJ_B, t5w.LUJ_C]},
+    'temp': {'text': '16–17 °C, says Wines of Argentina, for Malbec from Luján de Cuyo.', 'src': [LUJ_T]}, 'glass': RED_GLASS, 'decant': NO_DEC9('Luján de Cuyo Malbec'), 'age': NO_AGE9('Luján de Cuyo'),
+    'food': {'text': 'For Malbec in general, Wines of Argentina suggests asado (Argentine barbecue), chorizo, roast red meat, ravioli and pizza. An old Malbec goes with Brie, Comté or Manchego.', 'general': True, 'src': [LUJ_F1, LUJ_F2]}, 'foods': ['meat', 'pork', 'pasta', 'cheese'],
+    'try': [{'id': 'ar-valle-de-uco', 'why': 'Fresher Malbec from higher up'}, {'id': 'ar-mendoza', 'why': 'The whole province, with many styles'}, {'id': 'fr-cahors', 'why': 'Malbec in its French home'}],
+    'producers': NO_TIERS8('Luján de Cuyo'),
+}
+C['cl-valle-de-leyda'] = {
+    'checked': '2026-12-24', 'wine': 'Leyda Sauvignon Blanc and Pinot Noir', 'colour': 'White and red', 'grape': 'Sauvignon Blanc, Pinot Noir, Chardonnay',
+    'say': NW_NOSAY('Leyda', t5w.LEY_R),
+    'taste': {'text': 'A general description of Sauvignon Blanc from Chile: citrus and tropical fruit with fresh green notes. No description of Leyda alone was found.', 'src': [LEY_S]},
+    'style': {'text': 'Whites with a mineral edge and very lively acidity. This describes the whole San Antonio Valley, of which Leyda is one of three main parts.', 'src': [t5w.LEY_R]},
+    'grapes': {'text': 'In the San Antonio Valley as a whole, Sauvignon Blanc covers 1,008 ha, Pinot Noir 527 ha and Chardonnay 266 ha. Syrah comes next. No figures for Leyda alone were found.', 'src': [LEY_P]},
+    'levels': {'text': 'An official wine area inside the San Antonio Valley, with two smaller ones inside it, San Juan and Santo Domingo. The name says where the grapes grew, not how good the wine is.', 'src': [CLD10]},
+    'area': {'text': 'Steep hills near the coast. Vineyards in the San Antonio Valley lie only 3 to 14 km from the Pacific. The soils are thin and rocky.', 'src': [t5w.LEY_M, t5w.LEY_R]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Leyda wines'), 'age': NO_AGE9('Leyda'),
+    'food': {'text': 'For Chilean Sauvignon Blanc in general: salads, seafood, ceviche, and empanadas filled with cheese or seafood.', 'general': True, 'src': [LEY_S]}, 'foods': ['seafood', 'veg', 'cheese'],
+    'try': [{'id': 'cl-valle-de-casablanca', 'why': 'The next cool valley to the north'}, {'id': 'nz-marlborough', 'why': 'The world’s best-known cool Sauvignon Blanc'}, {'id': 'za-durbanville', 'why': 'Sauvignon Blanc cooled by another ocean breeze'}],
+    'producers': NO_TIERS8('Leyda'),
+}
+C['au-rutherglen'] = {
+    'checked': '2026-12-24', 'wine': 'Rutherglen Muscat, Topaque and Durif', 'colour': 'Sweet fortified wines and dry reds', 'grape': 'Muscat, Muscadelle, Durif',
+    'say': NW_NOSAY('Rutherglen', RUG_M),
+    'taste': {'text': 'Muscat: raisin, dried fig, roasted nuts, toffee and dark chocolate. Topaque: honey, toffee, malt and cold tea. Durif: cherry and dark fruit, violets, dark chocolate and leather.', 'src': [RUG_M, RUG_T, RUG_D]},
+    'style': {'text': 'Muscat and Topaque are rich, sweet and strengthened with spirit; Topaque has about 18% alcohol. Durif is an inky, full, dry red with firm tannins.', 'src': [RUG_M, RUG_T, RUG_D]},
+    'grapes': {'text': 'Shiraz leads (22%), then Durif (16%) and the red form of the small-berried Muscat (10%), in Wine Australia’s figures for 2025. Topaque is made from Muscadelle and used to be called Tokay.', 'src': [t5w.RUG_W, RUG_T]},
+    'levels': {'text': 'Muscat comes in four steps by average age: Rutherglen (3 to 5 years), Classic (6 to 10), Grand (11 to 19) and Rare (20 or more). The area name itself says where the grapes grew, not how good the wine is.', 'src': [t5w.RUG_W]},
+    'area': {'text': 'Inland Victoria, beside the Murray River. Summers are hot and the autumn is long and dry. Red loam over clay is the main soil.', 'src': [t5w.RUG_W]},
+    'temp': {'text': 'Topaque at room temperature or over ice; Muscat may be poured over ice before a meal. Durif at about 16 °C.', 'src': [RUG_T, RUG_M, RUG_D]},
+    'glass': {'text': 'Muscat: a large glass, say the winemakers, not a tiny one. No advice for the reds was found.', 'src': [RUG_M]},
+    'decant': {'text': 'General guide from Wine Australia: 30 to 60 minutes; young, big reds gain the most, so taste first. It says nothing on Muscat or Topaque.', 'general': True, 'src': [AU_SERVE]},
+    'age': {'text': 'Muscat and Topaque are ready to drink now, say the winemakers: the ageing is done before they are sold. Durif keeps for up to 10 years.', 'src': [RUG_M, RUG_T, RUG_D]},
+    'food': {'text': 'Durif with grilled or roast beef, lamb, game and aged cheese. Muscat with nuts, fruit desserts and cheese; the older ones with chocolate or coffee.', 'src': [RUG_D, RUG_M]}, 'foods': ['meat', 'cheese'],
+    'try': [{'id': 'pt-madeira', 'why': 'Another strengthened wine that ages for decades'}, {'id': 'es-jerez-xeres-sherry', 'why': 'Strengthened wines from very dry to very sweet'}, {'id': 'it-marsala', 'why': 'Sicily’s strengthened wine'}],
+    'producers': NO_TIERS8('Rutherglen'),
+}
+C['za-durbanville'] = {
+    'checked': '2026-12-24', 'wine': 'Durbanville Sauvignon Blanc and Pinotage', 'colour': 'White and red', 'grape': 'Sauvignon Blanc, Pinotage',
+    'say': NW_NOSAY('Durbanville', t5w.DUR_H),
+    'taste': {'text': 'Sauvignon Blanc: tropical fruit, citrus and passion fruit, says the cellarmaster of De Grendel, a farm in the valley.', 'src': [t5w.WOSA_SB]},
+    'style': {'text': 'The valley speaks of the “gentle nature” of its Sauvignon Blanc and Pinotage. The sea keeps the ripening slow and even.', 'src': [t5w.DUR_B, t5w.WOSA_SB]},
+    'grapes': {'text': 'Sauvignon Blanc and Pinotage are the valley’s greatest successes. Chardonnay, Merlot and Cabernet Sauvignon are grown too.', 'src': [t5w.DUR_B, t5w.WOSA_W]},
+    'levels': {'text': 'A ward, the smallest kind of official wine area, inside the district of Cape Town. The name says where the grapes grew, not how good the wine is.', 'src': [t5w.WOSA_W]},
+    'area': {'text': 'The rolling Tygerberg Hills, about 20 minutes by car from Cape Town, with some vineyards up to 380 m. Sea breezes and night mist from the Atlantic keep them cool.', 'src': [t5w.DUR_H, t5w.WOSA_W]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Durbanville wines'),
+    'age': {'text': 'A good Sauvignon Blanc goes on drinking well for five to ten years, says the winemaker of Nitida, a farm in the valley. No figure for the reds was found.', 'src': [t5w.WOSA_SB]},
+    'food': {'text': 'Nitida, a farm in the valley, suggests seared scallops with a lemon pepper sauce for its Sauvignon Blanc, and roast duck for its oaked blend of Semillon and Sauvignon Blanc.', 'src': [t5w.WOSA_SB]}, 'foods': ['seafood', 'poultry'],
+    'try': [{'id': 'za-constantia', 'why': 'Another cool part of Cape Town, known for white wine'}, {'id': 'cl-valle-de-leyda', 'why': 'Sauvignon Blanc from hills beside the Pacific'}, {'id': 'za-stellenbosch', 'why': 'For South Africa’s classic reds'}],
+    'producers': NO_TIERS8('Durbanville'),
+}
+
 # Pages kept as a file: written straight into data/curated once, with no entry in this script (Prosecco, 10.153)
 for _f in sorted((ROOT / 'pipeline/config/curated_pages').glob('*.json')):
     assert _f.stem not in C, f'{_f.stem} is both a file and an entry here'

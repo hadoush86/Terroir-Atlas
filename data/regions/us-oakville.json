@@ -18,23 +18,14 @@
    "unit": "year",
    "sources": [
     {
-     "url": "https://github.com/UCDavisLibrary/ava",
-     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
-     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
-     "accessed": "2026-12-13",
-     "tier": "scholarly",
-     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
-    },
-    {
-     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.134",
-     "title": "27 CFR § 9.134 Oakville",
-     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-     "accessed": "2026-12-13",
-     "tier": "official",
-     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+     "url": "https://www.ttb.gov/system/files/2025-01/Oakville_final_rule.pdf",
+     "title": "T.D. ATF-343, 58 FR 35877: Oakville viticultural area",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), copy of the Federal Register",
+     "accessed": "2026-12-24",
+     "tier": "official"
     }
    ],
-   "note": "The AVA took effect on 1993-08-02."
+   "note": "The AVA took effect on 2 August 1993 (T.D. ATF-343, published 2 July 1993)."
   },
   "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
   "also_within": [
@@ -66,8 +57,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -134,6 +125,20 @@
      "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
     }
    ]
+  },
+  "link": {
+   "text": "Summary, in our own words, of the federal ruling that set up the AVA.\n\nOakville crosses the floor of the Napa Valley, between Yountville to the south and Rutherford to the north. It is a little warmer than Yountville and a little cooler than Rutherford: 3,039 degree days (°F), against 3,389. Fog is stronger at the southern end. About 35 inches (890 mm) of rain fall in a year. The soils are deep and laid down by streams, and the fans at the foot of the hills carry volcanic stones. The boundary mostly follows the 500 foot line (152 m); one vineyard on the east side goes higher.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.ttb.gov/system/files/2025-01/Oakville_final_rule.pdf",
+     "title": "T.D. ATF-343, 58 FR 35877: Oakville viticultural area",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), copy of the Federal Register",
+     "accessed": "2026-12-24",
+     "tier": "official"
+    }
+   ]
   }
  },
  "gaps": {
@@ -145,5 +150,91 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Oakville had a post office in 1867 and the railway a year later. In 1868 Hamilton Crabb bought 240 acres (97 ha) here. By 1877 he had 130 acres (53 ha) of vines, and he called his vineyard To Kalon. Far Niente made its first wine in 1876. By 1880 Oakville had 430 acres (174 ha) of vines. It became an official wine area in 1993.",
+  "key_dates": [
+   {
+    "year": 1868,
+    "event": "Hamilton Crabb buys the land of To Kalon"
+   },
+   {
+    "year": 1876,
+    "event": "First wine at Far Niente"
+   },
+   {
+    "year": 1993,
+    "event": "Oakville becomes an AVA"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ttb.gov/system/files/2025-01/Oakville_final_rule.pdf",
+    "title": "T.D. ATF-343, 58 FR 35877: Oakville viticultural area",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), copy of the Federal Register",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   },
+   {
+    "url": "https://oakvillewinegrowers.com/About",
+    "title": "About Oakville",
+    "publisher": "Oakville Winegrowers",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   }
+  ]
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“Oakville” on the label",
+     "rule": "At least 85% of the wine must come from grapes grown inside the AVA, and it must be fully finished in California (27 CFR 4.25)."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 75% of the wine must be that grape, and all of that 75% must be grown in the AVA (27 CFR 4.23)."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "With an AVA name, at least 95% of the wine must be from that harvest (27 CFR 4.27)."
+    },
+    {
+     "term": "“Estate bottled”",
+     "rule": "The winery must be in the AVA, grow all the grapes there on land it owns or controls, and make and bottle the wine without it leaving the winery (27 CFR 4.26)."
+    }
+   ],
+   "note": "The AVA law sets no grape list, yield or ageing time."
+  },
+  "sources": [
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-23.xml",
+    "title": "27 CFR § 4.23 Varietal (grape type) labeling",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-25.xml",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-26.xml",
+    "title": "27 CFR § 4.26 Estate bottled",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-27.xml",
+    "title": "27 CFR § 4.27 Vintage wine",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }

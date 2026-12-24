@@ -18,23 +18,14 @@
    "unit": "year",
    "sources": [
     {
-     "url": "https://github.com/UCDavisLibrary/ava",
-     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
-     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
-     "accessed": "2026-12-13",
-     "tier": "scholarly",
-     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
-    },
-    {
-     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.117",
-     "title": "27 CFR § 9.117 Stags Leap District",
-     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-     "accessed": "2026-12-13",
-     "tier": "official",
-     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+     "url": "https://www.ttb.gov/system/files/2025-01/Stags_Leap_final_rule.pdf",
+     "title": "T.D. ATF-281, 54 FR 4009: Stags Leap District viticultural area",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), copy of the Federal Register",
+     "accessed": "2026-12-24",
+     "tier": "official"
     }
    ],
-   "note": "The AVA took effect on 1989-02-27."
+   "note": "The AVA took effect on 27 February 1989 (T.D. ATF-281, published 27 January 1989)."
   },
   "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
   "also_within": [
@@ -66,8 +57,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -134,6 +125,20 @@
      "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
     }
    ]
+  },
+  "link": {
+   "text": "Summary, in our own words, of the federal ruling that set up the AVA.\n\nThe district is small: about 2,700 acres (1,090 ha) on the east side of the Napa Valley, half of it planted when the ruling was made. The soil is the main thing that sets it apart from the land around it. About 25 to 30 inches (640 to 760 mm) of rain fall in a year.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.ttb.gov/system/files/2025-01/Stags_Leap_final_rule.pdf",
+     "title": "T.D. ATF-281, 54 FR 4009: Stags Leap District viticultural area",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), copy of the Federal Register",
+     "accessed": "2026-12-24",
+     "tier": "official"
+    }
+   ]
   }
  },
  "gaps": {
@@ -145,5 +150,95 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Vines have grown here since the middle of the 19th century. The Occidental Winery opened in 1878; today it is Regusci. In 1893 Horace Chase opened the first winery to carry the Stags’ Leap name, after the legend of a stag that jumped to safety over the rocks. In 1976 the 1973 Cabernet Sauvignon of Stag’s Leap Wine Cellars came first among the reds at a blind tasting in Paris. The district became an official wine area in 1989.",
+  "key_dates": [
+   {
+    "year": 1878,
+    "event": "The Occidental Winery opens"
+   },
+   {
+    "year": 1893,
+    "event": "First winery with the Stags’ Leap name"
+   },
+   {
+    "year": 1976,
+    "event": "A Stags Leap Cabernet comes first in Paris"
+   },
+   {
+    "year": 1989,
+    "event": "Stags Leap District becomes an AVA"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ttb.gov/system/files/2025-01/Stags_Leap_final_rule.pdf",
+    "title": "T.D. ATF-281, 54 FR 4009: Stags Leap District viticultural area",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), copy of the Federal Register",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   },
+   {
+    "url": "https://stagsleapdistrict.com/history",
+    "title": "History",
+    "publisher": "Stags Leap District Winegrowers",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   }
+  ]
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“Stags Leap District” on the label",
+     "rule": "At least 85% of the wine must come from grapes grown inside the AVA, and it must be fully finished in California (27 CFR 4.25)."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 75% of the wine must be that grape, and all of that 75% must be grown in the AVA (27 CFR 4.23)."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "With an AVA name, at least 95% of the wine must be from that harvest (27 CFR 4.27)."
+    },
+    {
+     "term": "“Estate bottled”",
+     "rule": "The winery must be in the AVA, grow all the grapes there on land it owns or controls, and make and bottle the wine without it leaving the winery (27 CFR 4.26)."
+    }
+   ],
+   "note": "The AVA law sets no grape list, yield or ageing time."
+  },
+  "sources": [
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-23.xml",
+    "title": "27 CFR § 4.23 Varietal (grape type) labeling",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-25.xml",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-26.xml",
+    "title": "27 CFR § 4.26 Estate bottled",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-27.xml",
+    "title": "27 CFR § 4.27 Vintage wine",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }

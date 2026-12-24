@@ -44,9 +44,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "boundary",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "grapes": {
@@ -98,5 +97,83 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "The first vines were planted in 1851, and gold was found in 1860. Wines from here won medals in Vienna and London in 1873. By 1884 there were about 3,000 acres (1,200 ha) of vines in 50 vineyards. The vine louse phylloxera arrived in 1899; growers replanted on American roots, which saved the industry. François de Castella planted the first Durif in 1908.",
+  "key_dates": [
+   {
+    "year": 1851,
+    "event": "First vines"
+   },
+   {
+    "year": 1873,
+    "event": "Medals in Vienna and London"
+   },
+   {
+    "year": 1899,
+    "event": "Phylloxera arrives"
+   },
+   {
+    "year": 1908,
+    "event": "First Durif"
+   },
+   {
+    "year": 1997,
+    "event": "Rutherglen is registered as a geographical indication"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://winemakers.com.au/history-and-heritage/",
+    "title": "History and heritage",
+    "publisher": "Winemakers of Rutherglen",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "Summary, in our own words, of the region sheet by Wine Australia.\n\nRutherglen lies inland, beside the Murray River in the north-east of Victoria, at 122 to 592 m. Summers are hot: the average in January is 23.7 °C, with about 330 mm of rain in the growing season. Autumn is long and dry, which suits sweet fortified wine. Soils are red loam over clay, and sandier near the river. About 780 ha are planted.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://wineaustralia.com/getmedia/494f076c-7919-4181-b7a2-405aea97ebf8/AWD_InfoSheets_Rutherglen-A4.pdf",
+     "title": "Rutherglen: region sheet",
+     "publisher": "Wine Australia",
+     "accessed": "2026-12-24",
+     "tier": "official"
+    }
+   ]
+  }
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“Rutherglen” on the label",
+     "rule": "At least 85% of the wine must come from grapes grown inside the registered area."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 85% of the wine must be that grape. A blend names its grapes in order of their share, and those named must reach 85% together."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "At least 85% of the wine must be from that harvest."
+    }
+   ],
+   "note": "The law sets no yield or ageing time for this area alone."
+  },
+  "sources": [
+   {
+    "url": "https://www.wineaustralia.com/getmedia/fb571392-5d0c-4f9e-95fd-b7501076280a/REG_BlendingRules_v2.pdf",
+    "title": "The blending rules (sections 25 to 27 of the Regulations)",
+    "publisher": "Wine Australia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }

@@ -22,23 +22,14 @@
    "unit": "year",
    "sources": [
     {
-     "url": "https://github.com/UCDavisLibrary/ava",
-     "title": "American Viticultural Areas, digitised boundaries (avas.geojson)",
-     "publisher": "UC Davis Library, AVA Digitizing Project (CC0)",
-     "accessed": "2026-12-13",
-     "tier": "scholarly",
-     "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
-    },
-    {
-     "url": "https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-9/subpart-C/section-9.66",
-     "title": "27 CFR § 9.66 Russian River Valley",
-     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), Electronic Code of Federal Regulations",
-     "accessed": "2026-12-13",
-     "tier": "official",
-     "note": "Legal reference. The build could not download eCFR pages directly; the section number, date and boundary text come from the UC Davis dataset, which copies them from the CFR."
+     "url": "https://www.federalregister.gov/documents/2011/11/16/2011-29519/expansions-of-the-russian-river-valley-and-northern-sonoma-viticultural-areas",
+     "title": "T.D. TTB-97, 16 November 2011: expansion of the Russian River Valley viticultural area",
+     "publisher": "Federal Register (US Government)",
+     "accessed": "2026-12-24",
+     "tier": "official"
     }
    ],
-   "note": "The AVA took effect on 1983-11-21."
+   "note": "The AVA took effect on 21 November 1983 (T.D. ATF-159, published 21 October 1983; enlarged in 2003, 2005 and 2011)."
   },
   "governing_body": "Alcohol and Tobacco Tax and Trade Bureau (TTB), US Department of the Treasury",
   "also_within": [
@@ -71,8 +62,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -139,6 +130,20 @@
      "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
     }
    ]
+  },
+  "link": {
+   "text": "Summary, in our own words, of the federal ruling that enlarged the AVA in 2011, which also quotes the ruling of 1983.\n\nFog from the Pacific is what ties the valley together: it moves inland along the river and through the low hills. The climate is called “coastal cool”, at 2,000 to 2,800 degree days (°F). After the last enlargement the AVA covers 169,028 acres (about 68,400 ha) of land, not all of it vines. The land added in 2011 lies in the south, from 75 to 715 feet (23 to 218 m) above the sea, partly on the flat Santa Rosa Plain.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.federalregister.gov/documents/2011/11/16/2011-29519/expansions-of-the-russian-river-valley-and-northern-sonoma-viticultural-areas",
+     "title": "T.D. TTB-97, 16 November 2011: expansion of the Russian River Valley viticultural area",
+     "publisher": "Federal Register (US Government)",
+     "accessed": "2026-12-24",
+     "tier": "official"
+    }
+   ]
   }
  },
  "gaps": {
@@ -150,5 +155,110 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "The growers’ own history starts in 1836, when Russian settlers planted vines at Graton. The Korbel brothers finished their winery in 1882, the Martinelli family planted a steep hill from 1887, and Foppiano opened in 1896. In 1959 Joe Rochioli Jr. planted Sauvignon Blanc that still bears fruit. Joseph Swan released his first Pinot Noir in 1973, and Iron Horse its first sparkling wine in 1980. It became an official wine area in 1983 and has been enlarged three times.",
+  "key_dates": [
+   {
+    "year": 1836,
+    "event": "Russian settlers plant vines at Graton"
+   },
+   {
+    "year": 1882,
+    "event": "The Korbel winery is finished"
+   },
+   {
+    "year": 1973,
+    "event": "Joseph Swan releases his first Pinot Noir"
+   },
+   {
+    "year": 1983,
+    "event": "Russian River Valley becomes an AVA"
+   },
+   {
+    "year": 2011,
+    "event": "Third enlargement, to about 169,000 acres (68,400 ha)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.federalregister.gov/documents/2011/11/16/2011-29519/expansions-of-the-russian-river-valley-and-northern-sonoma-viticultural-areas",
+    "title": "T.D. TTB-97, 16 November 2011: expansion of the Russian River Valley viticultural area",
+    "publisher": "Federal Register (US Government)",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   },
+   {
+    "url": "https://russianrivervalley.org/about/history/",
+    "title": "History",
+    "publisher": "Russian River Valley Winegrowers",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   }
+  ]
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“Russian River Valley” on the label",
+     "rule": "At least 85% of the wine must come from grapes grown inside the AVA, and it must be fully finished in California (27 CFR 4.25)."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 75% of the wine must be that grape, and all of that 75% must be grown in the AVA (27 CFR 4.23)."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "With an AVA name, at least 95% of the wine must be from that harvest (27 CFR 4.27)."
+    },
+    {
+     "term": "“Estate bottled”",
+     "rule": "The winery must be in the AVA, grow all the grapes there on land it owns or controls, and make and bottle the wine without it leaving the winery (27 CFR 4.26)."
+    },
+    {
+     "term": "“Sonoma County”",
+     "rule": "State law also asks for “Sonoma County” on the label of wine from any AVA inside the county, in type at least 2 mm high. It has applied since 1 January 2011, with three years to adapt (Sonoma County Vintners)."
+    }
+   ],
+   "note": "The AVA law sets no grape list, yield or ageing time."
+  },
+  "sources": [
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-23.xml",
+    "title": "27 CFR § 4.23 Varietal (grape type) labeling",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-25.xml",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-26.xml",
+    "title": "27 CFR § 4.26 Estate bottled",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-27.xml",
+    "title": "27 CFR § 4.27 Vintage wine",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://sonomawine.com/decoding-a-sonoma-county-wine-label/",
+    "title": "Decoding a Sonoma County wine label",
+    "publisher": "Sonoma County Vintners",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   }
+  ]
  }
 }

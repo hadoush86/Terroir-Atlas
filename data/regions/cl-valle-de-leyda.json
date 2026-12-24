@@ -44,7 +44,8 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "all content groups"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -83,5 +84,96 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Leyda is part of the San Antonio Valley, which Wines of Chile calls small and fairly new. The checked sources do not say who planted the first vines here, or when.",
+  "key_dates": [
+   {
+    "year": 1994,
+    "event": "Decreto 464 sets up Chile’s wine zones"
+   },
+   {
+    "year": 2018,
+    "event": "Decreto 56 sets the present wording for this area"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.winesofchile.org/winegrowing-regions/",
+    "title": "Winegrowing Regions",
+    "publisher": "Wines of Chile",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=13601",
+    "title": "Decreto 464 de 1994, consolidated text (in Spanish)",
+    "publisher": "Biblioteca del Congreso Nacional de Chile (LeyChile)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "Summary, in our own words, of the wine zoning decree and of the descriptions by Wines of Chile.\n\nThe legal area is the municipalities of San Antonio and Santo Domingo. San Antonio is the wine valley closest to the sea in this part of Chile, with vineyards 3 to 14 km from the Pacific. The soils are thin and rocky. Steep hills near the coast carry white grapes and Pinot Noir; Syrah grows further inland.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.bcn.cl/leychile/navegar?idNorma=13601",
+     "title": "Decreto 464 de 1994, consolidated text (in Spanish)",
+     "publisher": "Biblioteca del Congreso Nacional de Chile (LeyChile)",
+     "accessed": "2026-12-22",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.winesofchile.org/winegrowing-regions/",
+     "title": "Winegrowing Regions",
+     "publisher": "Wines of Chile",
+     "accessed": "2026-12-24",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.winesofchile.org/wine-tourism-throughout-chile-vineyards-amid-history-and-nature/",
+     "title": "Wine tourism throughout Chile",
+     "publisher": "Wines of Chile",
+     "accessed": "2026-12-24",
+     "tier": "official"
+    }
+   ]
+  }
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“Valle de Leyda” on the label",
+     "rule": "At least 75% of the wine must come from grapes grown in the area (Decreto 464, Article 3)."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 75% of the wine must be that grape, and it must be on the decree’s list for wines with a denomination of origin."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "At least 75% of the wine must be from that harvest (Article 5)."
+    },
+    {
+     "term": "“Embotellado en Origen” (bottled at origin)",
+     "rule": "The winery must own or hold the vineyards and the bottling plant, both inside the area, and make, bottle and store the wine itself in one continuous process (Article 6)."
+    }
+   ],
+   "note": "The law sets no yield or ageing time for this area alone."
+  },
+  "sources": [
+   {
+    "url": "https://www.sag.gob.cl/sites/default/files/decreto_ndeg_464.pdf",
+    "title": "Decreto N° 464: zonificación vitícola y denominación de origen (in Spanish)",
+    "publisher": "Servicio Agrícola y Ganadero (SAG), Chile",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }

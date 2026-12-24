@@ -10,6 +10,11 @@ sessions and are kept as they were written, so where they disagree, the newer se
 
 ## Polish pass before Tier 5 (23 Dec, from ta-v10-146)
 
+- TIER 5, FIFTH AND LAST NINE (ta-v10-180, 24 Dec; same order): full guides for Russian River Valley, Oakville, Rutherford, Stags Leap District, Sta. Rita Hills, Luján de Cuyo, Leyda, Rutherglen and Durbanville. Region facts in `pipeline/src/t5_new_world.py`, guides in `build_curated.py`.
+  - Sources: the federal rulings behind the five AVAs, the growers' own bodies (Napa Valley Vintners, Oakville, Rutherford Dust, Stags Leap, Russian River Valley, Santa Barbara), Wines of Argentina, INV, Government of Mendoza, Wines of Chile, Wine Australia, Winemakers of Rutherglen, WOSA and the Durbanville Wine Valley.
+  - General guides, labelled: Napa serving, decanting and keeping (Napa Valley Vintners, for Cabernet of the whole valley), California temperatures, Rutherglen decanting (Wine Australia), Leyda and Durbanville serving (BIVB), food of Luján de Cuyo and Leyda (national wine bodies).
+  - Not available: pronunciation for all nine; decanting for Russian River Valley, Sta. Rita Hills, Luján de Cuyo, Leyda and Durbanville; keeping for Russian River Valley, Sta. Rita Hills, Luján de Cuyo and Leyda.
+  - Said openly: Leyda's taste, style and grape figures are for Chile or the whole San Antonio Valley; the Durbanville keeping figure is one winemaker's word. Producers added only for Luján de Cuyo (13 members of the D.O.C. council, Government of Mendoza, 2 Nov 2023) and Durbanville (12 farms of the valley's own list).
 - TIER 5, FOURTH NINE (ta-v10-179, 24 Dec; same order): full guides for nine grapes: Touriga Franca, Encruzado, Nerello Mascalese, Dolcetto, Graciano, Bobal, Falanghina, Moschofilero and St. Laurent (160 guides, was 151). Written in `build_grape_guides.py`; the areas shown first are `T54_PLANTED` in `build_planted.py`.
   - Sources: official wine bodies, tourist boards, the national vineyard table of Portugal (IVV, 2025), the EU rule books and the VIVC catalogue. Wikipedia only for the sound of Dolcetto.
   - Not available: the sound of seven of the nine (only Dolcetto and Moschofilero have one), and food for Falanghina. Serving for six is the labelled general guide of Burgundy's wine board or the German Wine Institute.
