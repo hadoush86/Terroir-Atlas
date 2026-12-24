@@ -426,7 +426,23 @@ SOUTH10_PLANTED = {
     'listan-prieto': [['cl-valle-del-maule', None, 'Valle del Maule (5,991 ha; Wines of Chile)'], ['cl-valle-del-itata', None, 'Valle del Itata (3,877 ha; Wines of Chile)']],
     'pinotage': [['za-swartland', None, 'Swartland (no current area in the checked sources; Wines of South Africa)']],
 }
-for gid, rows in [*T43_PLANTED.items(), *ALPS34_PLANTED.items(), *AMER16_PLANTED.items(), *FRIT15_PLANTED.items(), *ASIA14_PLANTED.items(), *ENCA13_PLANTED.items(), *EAST12_PLANTED.items(), *SOUTH10_PLANTED.items(), *ES_PLANTED.items(), *IT_PLANTED.items(), *FR_PLANTED.items(), *DE_AT_PLANTED.items(), *PT_GR_PLANTED.items(), *US9_PLANTED.items()]:
+T54_PLANTED = {  # Tier 5, fourth nine (24 Dec 2026): Portuguese figures from the IVV's 2025 table, share times area of the wine region
+    'touriga-franca': [['pt-douro', None, 'Douro (about 12,700 ha, 29% of the vineyard in 2025; IVV)'], ['pt-porto', None, 'Port (the same vineyards as the Douro)'],
+                       ['pt-beira-interior', None, 'Beira Interior (about 670 ha in 2025; IVV)'], ['pt-tras-os-montes', None, 'Trás-os-Montes (about 300 ha in 2025; IVV)'], ['pt-tavora-varosa', None, 'Távora-Varosa (about 260 ha in 2025; IVV)']],
+    'encruzado': [['pt-dao', None, 'Dão (about 670 ha in 2025; IVV)']],
+    'nerello-mascalese': [['it-etna', None, 'Etna (its most planted grape; Consorzio Etna DOC)'], ['it-faro', None, 'Faro (Visit Sicily)']],
+    'dolcetto': [['it-dogliani', None, 'Dogliani (Regione Piemonte)'], ['it-dolcetto-d-alba', None, 'Dolcetto d’Alba (Regione Piemonte)'], ['it-dolcetto-di-diano-d-alba', None, 'Diano d’Alba (Regione Piemonte)'],
+                 ['it-dolcetto-di-ovada-superiore', None, 'Ovada (Regione Piemonte)'], ['it-dolcetto-d-acqui', None, 'Dolcetto d’Acqui (Regione Piemonte)'], ['it-dolcetto-d-asti', None, 'Dolcetto d’Asti (Regione Piemonte)']],
+    'graciano': [['es-rioja', None, 'Rioja (about 2% of the vineyard; Consejo Regulador DOCa Rioja)'], ['es-navarra', None, 'Navarra (Foods and Wines from Spain)']],
+    'bobal': [['es-utiel-requena', None, 'Utiel-Requena (18,933 ha; Consejo Regulador)'], ['es-manchuela', None, 'Manchuela (rule book)']],
+    'falanghina-flegrea': [['it-falanghina-del-sannio', None, 'Falanghina del Sannio (rule book)'], ['it-campi-flegrei', None, 'Campi Flegrei (rule book)']],
+    'moschofilero': [['gr-mantineia', None, 'Mantinia (Wines of Greece)']],
+    'saint-laurent': [['at-thermenregion', None, 'Thermenregion (Austrian Wine)'], ['at-neusiedlersee', None, 'Northern Burgenland (Austrian Wine)'], ['de-pfalz', None, 'Pfalz (255 ha in 2023; German Wine Institute)'],
+                      ['de-rheinhessen', None, 'Rheinhessen (246 ha in 2023; German Wine Institute)'], ['cz-morava', None, 'Moravia (about 690 ha in all of Czechia; National Wine Centre)']],
+}
+for gid, rows in T54_PLANTED.items():  # a row with a named source takes the place of an older bare one
+    out[gid] = [x for x in out.get(gid, []) if x[1] is not None or x[0] not in {r[0] for r in rows}]
+for gid, rows in [*T54_PLANTED.items(), *T43_PLANTED.items(), *ALPS34_PLANTED.items(), *AMER16_PLANTED.items(), *FRIT15_PLANTED.items(), *ASIA14_PLANTED.items(), *ENCA13_PLANTED.items(), *EAST12_PLANTED.items(), *SOUTH10_PLANTED.items(), *ES_PLANTED.items(), *IT_PLANTED.items(), *FR_PLANTED.items(), *DE_AT_PLANTED.items(), *PT_GR_PLANTED.items(), *US9_PLANTED.items()]:
     existing = {x[0] for x in out.setdefault(gid, [])}
     for row in rows:
         if row[0] not in existing:

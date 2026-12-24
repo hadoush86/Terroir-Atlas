@@ -2480,6 +2480,152 @@ G.update({
 },
 })
 
+# Tier 5, fourth nine (24 Dec 2026): Touriga Franca, Encruzado, Nerello Mascalese, Dolcetto, Graciano, Bobal, Falanghina,
+# Moschofilero and St. Laurent. Taste, serving and food rest on official wine bodies, tourist boards and rule books only;
+# where none says it, the row is a labelled general guide or says so.
+def S24(url, title, publisher, tier='official', accessed='2026-12-24'):
+    return {'url': url, 'title': title, 'publisher': publisher, 'accessed': accessed, 'tier': tier}
+
+
+V24 = lambda n, name: S24(f'https://www.vivc.de/index.php?r=passport%2Fview&id={n}', f'VIVC passport {n}: {name}', 'Vitis International Variety Catalogue (VIVC), JKI Geilweilerhof', 'scholarly', '2026-12-10')
+RULES24 = lambda pdo, name: S24('https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/', f'eAmbrosia single document {pdo}: {name}', 'European Commission, eAmbrosia (EU geographical indications register)', accessed='2026-12-12')
+WOP24 = lambda slug, name: S24(f'https://winesofportugal.com/en/portuguese-wines/grape-varieties/{slug}/', name, 'Wines of Portugal (ViniPortugal)')
+IVV24 = S24('https://www.ivv.gov.pt/wp-content/uploads/2026/03/Castas_Regiao_2025.xlsx', 'Vineyard area by grape and wine region, 2025 (in Portuguese)', 'Instituto da Vinha e do Vinho (IVV)')
+IVDP24 = S24('https://www.ivdp.pt/en/wines/douro-wines/wines/', 'The wines of the Douro', 'Instituto dos Vinhos do Douro e do Porto (IVDP)')
+DAO24 = S24('https://www.cvrdao.pt/en/grape-varieties/', 'Grape varieties', 'Comissão Vitivinícola Regional do Dão')
+ETNA24 = S24('https://thewinesofetna.com/wines/', 'Wines (grapes of Etna)', 'Consorzio Tutela Vini Etna DOC')
+ETNAT24 = S24('https://thewinesofetna.com/terroir/', 'Terroir', 'Consorzio Tutela Vini Etna DOC')
+SIC24 = S24('https://siciliadoc.wine/en/the-grapes/', 'The grapes', 'Consorzio di Tutela Vini DOC Sicilia')
+FARO24 = S24('https://www.visitsicily.info/itinerario/i-vini-del-nord-est/', 'I vini del nord-est della Sicilia (in Italian)', 'Visit Sicily (Regione Siciliana, tourism department)')
+FAROI24 = S24('https://www.italia.it/en/sicily/things-to-do/wine-tour-north-east-sicily-things-do-see', 'Wine tour of north-east Sicily', 'Italia.it (Italian Ministry of Tourism)')
+PIE24 = S24('https://www.regione.piemonte.it/web/media/10790/download', 'Dolcetto, grape of the year 2019 (in Italian)', 'Regione Piemonte')
+LMR24 = S24('https://www.visitlmr.it/it/vitigni/dolcetto', 'Dolcetto (in Italian)', 'Visit Langhe Monferrato Roero (tourist board)')
+LMRA24 = S24('https://www.visitlmr.it/it/vini/dolcetto-d-alba-superiore-doc', 'Dolcetto d’Alba Superiore DOC (in Italian)', 'Visit Langhe Monferrato Roero (tourist board)')
+LMRD24 = S24('https://www.visitlmr.it/it/vini/dogliani-docg', 'Dogliani DOCG (in Italian)', 'Visit Langhe Monferrato Roero (tourist board)')
+RIO24 = S24('https://riojawine.com/en-us/the-designation/grape-varieties/graciano/', 'Graciano', 'Consejo Regulador DOCa Rioja (riojawine.com)')
+RIOF24 = S24('https://riojawine.com/en-gb/blog/reserva-or-crianza-how-do-they-differ/', 'Reserva or Crianza? How do they differ?', 'Consejo Regulador DOCa Rioja (riojawine.com)', accessed='2026-12-17')
+ICE24 = S24('https://www.foodswinesfromspain.com/content/icex-foodswines/en/wine/articles/2018/april/calling-all-wine-lovers-graciano-grape-is-worth-a-second-look.html', 'Graciano grape is worth a second look (April 2018)', 'Foods and Wines from Spain (ICEX)')
+UTI24 = S24('https://utielrequena.org/en/grape-bobal/', 'The Bobal grape', 'Consejo Regulador DO Utiel-Requena')
+UTIB24 = S24('https://utielrequena.org/la-uva-bobal-variedad-utiel-requena/', 'La uva Bobal (in Spanish)', 'Consejo Regulador DO Utiel-Requena')
+UTIF24 = S24('https://utielrequena.org/maridaje-vinos-bobal/', 'What to eat with each kind of Bobal (in Spanish)', 'Consejo Regulador DO Utiel-Requena')
+GRM24 = S24('https://winesofgreece.org/varieties/moschofilero/', 'Moschofilero', 'Wines of Greece (National Inter-Professional Organization of Vine and Wine of Greece)')
+GRP24 = S24('https://winesofgreece.org/pdo/pdo-mantinia/', 'PDO Mantinia', 'Wines of Greece (National Inter-Professional Organization of Vine and Wine of Greece)')
+GRA24 = S24('https://winesofgreece.org/articles/moschofilero-mantinia/', 'Moschofilero, Mantinia', 'Wines of Greece (National Inter-Professional Organization of Vine and Wine of Greece)')
+GRV24 = S24('https://www.visitgreece.gr/en/blog/travel-tips/top-6-wines-you-need-to-try-on-your-next-trip-to-greece', 'Top 6 wines you need to try on your next trip to Greece', 'Visit Greece (Greek National Tourism Organisation)')
+AUT24 = S24('https://www.austrianwine.com/our-wine/grape-varieties/red-wine/st-laurent', 'Sankt Laurent', 'Austrian Wine Marketing Board (austrianwine.com)')
+DWI24 = S24('https://symphonia-typo3-prod.deutscheweine.de/en/our-wine/grape-varieties/grape-variety/95/st-laurent', 'St. Laurent (grape variety)', 'Deutsches Weininstitut (Wines of Germany)')
+DWIT24 = S24('https://www.winesofgermany.com/our-wine/wine-tasting/wine-tasting/170/wine-tasting', 'Wine tasting (serving temperatures)', 'Deutsches Weininstitut (Wines of Germany)', accessed='2026-12-22')
+CZ24 = S24('https://www.vinarskecentrum.cz/en/o-vine/modre-odrudy', 'Main red varieties', 'National Wine Centre, Czech Republic (vinarskecentrum.cz)')
+
+G.update({
+'touriga-franca': {
+    'also_called': 'Touriga Francesa, its older name',
+    'grown_in': 'Northern Portugal, above all the Douro',
+    'say': {'na': 'the checked sources give the sound of Touriga (toh-REE-guh) but not of Franca.', 'src': [S24('https://en.wiktionary.org/wiki/touriga', '“touriga”, pronunciation', 'Wiktionary (CC BY-SA 4.0)', 'reliable', '2026-12-22')]},
+    'taste': {'text': 'Lots of blackberry, with rose, rock rose and wild flowers. Deep in colour, with firm but velvety tannin.', 'src': [WOP24('touriga-franca', 'Touriga Franca')]},
+    'serving': {'text': 'Young Douro reds at 13–15 °C, aged ones at 16–18 °C (IVDP guide for Douro reds, not for this grape alone).', 'src': [IVDP24]},
+    'food': {'text': 'Red meat, barbecue and cold cuts. Wines of Portugal also suggests cod and octopus.', 'src': [WOP24('touriga-franca', 'Touriga Franca')]},
+    'food_tags': ['meat', 'pork', 'seafood'],
+    'history': {'text': 'Its old name means “French”, but it comes from Portugal. DNA work shows that it is a cross of two Portuguese grapes, Marufo and Touriga Nacional.', 'src': [V24(12593, 'Touriga Franca')]},
+    'about': {'text': 'It is the most planted grape in the Douro: 29% of the vineyard in 2025, about 12,700 hectares. It is one of the five grapes officially recommended for Port. Growers like it because it resists disease and crops well every year. It is mostly blended, often with Touriga Nacional and Tinta Roriz.', 'src': [IVV24, WOP24('touriga-franca', 'Touriga Franca')]},
+    'try': [{'id': 'pt-douro', 'why': 'The most planted grape, in most red blends', 'src': [IVV24, WOP24('touriga-franca', 'Touriga Franca')]}, {'id': 'pt-porto', 'why': 'One of the five recommended Port grapes', 'src': [WOP24('touriga-franca', 'Touriga Franca')]}, {'id': 'pt-tavora-varosa', 'why': '12% of the vineyard, just south of the Douro', 'src': [IVV24]}],
+},
+'encruzado': {
+    'also_called': 'Salgueirinho',
+    'grown_in': 'The Dão, in the centre of Portugal, and almost nowhere else',
+    'say': {'na': 'no checked source gives the sound of Encruzado.', 'src': [WOP24('encruzado', 'Encruzado')]},
+    'taste': {'text': 'Rose, violet and light citrus, with a touch of pine resin and sometimes a mineral note. Hazelnut and pine nut come with age. Rich, but fresh and well balanced.', 'src': [WOP24('encruzado', 'Encruzado'), DAO24]},
+    'serving': {'text': 'General guide for white wine: 10–12 °C for a lively young wine, 12–14 °C for a fuller or older one.', 'src': [BIVB_T5]},
+    'food': {'text': 'Cod, oily fish and strong seafood, white meat stew, game birds, risotto and sheep’s cheese.', 'src': [WOP24('encruzado', 'Encruzado')]},
+    'food_tags': ['seafood', 'poultry', 'cheese'],
+    'history': {'text': 'It is a grape of the Dão. The vine catalogue lists it as Portuguese, but its parents are not known.', 'src': [DAO24, V24(3909, 'Encruzado')]},
+    'about': {'text': 'Wines of Portugal calls it one of the country’s very best white grapes. The Dão had about 670 hectares in 2025, 7% of its vineyard. It keeps sugar and acidity in balance as it ripens, so the wines can age very well. It is bottled alone or leads a blend.', 'src': [WOP24('encruzado', 'Encruzado'), IVV24, DAO24]},
+    'try': [{'id': 'pt-dao', 'why': 'Its home, and the leading white grape there', 'src': [DAO24]}],
+},
+'nerello-mascalese': {
+    'also_called': 'Niureddu Mascalese',
+    'grown_in': 'Sicily, above all on the slopes of Mount Etna',
+    'say': {'na': 'no checked source gives the sound of Nerello Mascalese.', 'src': [SIC24]},
+    'taste': {'text': 'Light ruby red, turning garnet, with fruit and a mineral note. High acidity and a dry grip of tannin, but fine and elegant.', 'src': [ETNA24, SIC24]},
+    'serving': {'text': 'General guide for red wine: 16–17 °C. No checked source gives a figure for this grape.', 'src': [BIVB_T5]},
+    'food': {'text': 'For Faro, the red it makes near Messina: meat with Mediterranean herbs, game, aubergine and aged cheese.', 'src': [FARO24, FAROI24]},
+    'food_tags': ['meat', 'game', 'cheese'],
+    'history': {'text': 'It is thought to take its name from the old county of Mascali, on the east side of Etna. The writer Sestini described the “Nigrelli” vines in 1760. DNA work gives its parents as Sangiovese and Mantonico Bianco.', 'src': [ETNA24, SIC24, V24(8480, 'Nerello Mascalese')]},
+    'about': {'text': 'It ripens very late, in the middle of October. The Etna growers compare it to Nebbiolo for that, and to Pinot Noir for the way it shows each site. A red Etna is at least 80% Nerello Mascalese. The wines suit ageing.', 'src': [ETNA24, SIC24]},
+    'try': [{'id': 'it-etna', 'why': 'At least 80% of every red Etna', 'src': [ETNA24]}, {'id': 'it-faro', 'why': 'Blended with Nerello Cappuccio and Nocera, by the Strait of Messina', 'src': [FAROI24]}],
+},
+'dolcetto': {
+    'also_called': 'Ormeasco; Uva di Ovada, an old name',
+    'grown_in': 'Piedmont, in north-west Italy: the Langhe and Monferrato hills',
+    'say': {'text': 'Dolcetto', 'ipa': '[dolˈtʃetto] (Italian)', 'easy': 'dol-CHET-toh', 'src': [S24('https://en.wikipedia.org/wiki/Dolcetto', 'Dolcetto', 'Wikipedia (CC BY-SA 4.0)', 'reliable')]},
+    'taste': {'text': 'Ruby red and fruity, with an almond note and a pleasant bitter touch. Dry, with fairly low acidity.', 'src': [LMRA24, LMR24, PIE24]},
+    'serving': {'text': '16–18 °C for a Dolcetto d’Alba Superiore, in a wide, rounded glass. Dogliani at 16–20 °C.', 'src': [LMRA24, LMRD24]},
+    'food': {'text': 'An everyday red: thin egg pasta with meat sauce, small filled pasta, mushrooms, boiled meats, white meat, cold cuts and fresh cheese.', 'src': [LMRA24, LMRD24]},
+    'food_tags': ['pasta', 'meat', 'pork', 'cheese'],
+    'history': {'text': 'A document of 1593 from Dogliani is the first known to name it. The name probably comes from a Piedmontese word for the sweet, soft pulp. The wine itself is dry.', 'src': [LMR24]},
+    'about': {'text': 'It ripens in the middle of September. Three places have the top Italian rank, DOCG, for Dolcetto alone: Dogliani, Diano d’Alba and Ovada. Dolcetto d’Alba is the one made most.', 'src': [LMR24, PIE24, LMRA24]},
+    'try': [{'id': 'it-dogliani', 'why': 'Known for structure and body', 'src': [PIE24]}, {'id': 'it-dolcetto-d-alba', 'why': 'The Dolcetto made most', 'src': [LMRA24]}, {'id': 'it-dolcetto-di-ovada-superiore', 'why': 'Here it was once called Uva di Ovada', 'src': [PIE24]}],
+},
+'graciano': {
+    'also_called': 'Tintilla de Rota; Morrastel',
+    'grown_in': 'Rioja and Navarra, in northern Spain',
+    'say': {'na': 'no checked source gives the sound of Graciano.', 'src': [RIO24]},
+    'taste': {'text': 'Red and black fruit, flowers, liquorice and a menthol note. Deep red with violet glints, fresh and tannic. Age brings leather and balsamic notes.', 'src': [RIO24, ICE24]},
+    'serving': {'text': 'General guide for red wine: 16–17 °C. No checked source gives a figure for this grape.', 'src': [BIVB_T5]},
+    'food': {'text': 'General guide for Rioja reds, not for this grape alone: pasta, grilled meat and barbecue with a Crianza, red meat with a Reserva.', 'src': [RIOF24]},
+    'food_tags': ['meat', 'pasta'],
+    'history': {'text': 'Rioja counts it as its own native grape. It gives few grapes and was hard to ripen, and in Navarra it had almost disappeared. Better work in the vineyard and warmer years have brought it back.', 'src': [RIO24, ICE24]},
+    'about': {'text': 'It is only about 2% of the vines in Rioja. A little goes into Tempranillo wines made for ageing, where it adds colour, freshness and scent. A few makers bottle it alone. It likes cool clay and limestone soils, and stands up well to mildew.', 'src': [RIO24, ICE24]},
+    'try': [{'id': 'es-rioja', 'why': 'Its home, mostly in blends with Tempranillo', 'src': [RIO24]}, {'id': 'es-navarra', 'why': 'Some makers bottle it alone', 'src': [ICE24]}],
+},
+'bobal': {
+    'also_called': 'Tinto de Requena',
+    'grown_in': 'Eastern Spain: the hills inland from Valencia, and Manchuela next door',
+    'say': {'na': 'no checked source gives the sound of Bobal.', 'src': [UTIB24]},
+    'taste': {'text': 'Reds: red and black fruit, then ripe cherry with age, with deep colour, good body and fresh acidity. Rosés: strawberry and raspberry.', 'src': [UTIB24, UTI24]},
+    'serving': {'text': '14–16 °C for a young red, 16–17 °C for a Crianza, 17–18 °C for a Gran Reserva and 10–12 °C for a rosé.', 'src': [UTIF24]},
+    'food': {'text': 'Young red: paella, oven-baked rice, tapas and cured sausage. Crianza: steak, roast lamb, stews and mushrooms. Rosé: seafood rice, grilled fish and warm salads.', 'src': [UTIF24]},
+    'food_tags': ['meat', 'pork', 'seafood', 'vegetables'],
+    'history': {'text': 'It is the native red grape of Utiel-Requena. In the early 1800s the botanist Simón de Rojas Clemente gave it a Latin name that means “very austere”. Wine has been made in the district without a break since the time of the ancient Iberians.', 'src': [UTIB24]},
+    'about': {'text': 'Utiel-Requena has 18,933 hectares of it, by far its most planted grape. Many vines are over 40 years old and grow as low bushes with no watering. Their deep roots find water in the dry summers. The best reds keep well.', 'src': [UTI24, UTIB24]},
+    'try': [{'id': 'es-utiel-requena', 'why': 'Its home, with 18,933 hectares', 'src': [UTI24]}, {'id': 'es-manchuela', 'why': 'Scented wines with bright acidity', 'src': [RULES24('PDO-ES-A0046', 'Manchuela')]}],
+},
+'falanghina-flegrea': {
+    'grown_in': 'Campania, around Naples and Benevento in southern Italy',
+    'say': {'na': 'no checked source gives the sound of Falanghina.', 'src': [V24(4049, 'Falanghina Flegrea')]},
+    'taste': {'text': 'Flowers and fruit, pale straw yellow. Dry, fresh and balanced (Falanghina del Sannio rule book).', 'src': [RULES24('PDO-IT-A0248', 'Falanghina del Sannio')]},
+    'serving': {'text': 'General guide for white wine: 10–12 °C for a lively young wine, 12–14 °C for a fuller one. No checked source gives a figure for this grape.', 'src': [BIVB_T5]},
+    'food': {'na': 'no official source that we could read gives food for Falanghina.', 'src': [RULES24('PDO-IT-A0248', 'Falanghina del Sannio')]},
+    'history': {'text': 'The name probably comes from the “falanga”, the local word for the wooden stake that holds up the vine. In the Campi Flegrei, by the sea west of Naples, some vines are a century old and still trained the old way.', 'src': [RULES24('PDO-IT-A0239', 'Campi Flegrei')]},
+    'about': {'text': 'Two different grapes share the name: Falanghina Flegrea and Falanghina Beneventana. The wine rules just say “Falanghina”. This page is about the Flegrea. Falanghina del Sannio must be at least 85% Falanghina, and is also made sparkling and sweet.', 'src': [V24(4049, 'Falanghina Flegrea'), RULES24('PDO-IT-A0248', 'Falanghina del Sannio')]},
+    'try': [{'id': 'it-falanghina-del-sannio', 'why': 'The area named after the grape', 'src': [RULES24('PDO-IT-A0248', 'Falanghina del Sannio')]}, {'id': 'it-campi-flegrei', 'why': 'Volcanic soils by the sea at Naples', 'src': [RULES24('PDO-IT-A0239', 'Campi Flegrei')]}],
+},
+'moschofilero': {
+    'also_called': 'Fileri',
+    'grown_in': 'The Peloponnese in southern Greece, above all the high plain of Mantinia',
+    'say': {'text': 'Moschofilero', 'easy': 'mos-koh-FEE-leh-roh', 'src': [S24('https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/', 'eAmbrosia single document PDO-GR-A1554 (Mantinia): Greek name Μοσχοφίλερο, whose accent marks the stressed syllable', 'European Commission, eAmbrosia (EU geographical indications register)', accessed='2026-12-12')]},
+    'taste': {'text': 'Rose petals, citrus and green fruit. Light, with crisp acidity and not much alcohol. The wine is pale lemon, at times with a hint of pink.', 'src': [GRM24, GRP24]},
+    'serving': {'text': 'General guide for lively white wine: 10–12 °C. No checked source gives a figure for this grape.', 'src': [BIVB_T5]},
+    'food': {'text': 'Seafood and sushi, chicken, green salads, white cheese, and dishes from the Middle East and Asia. Also good before a meal.', 'src': [GRV24, GRA24]},
+    'food_tags': ['seafood', 'poultry', 'cheese', 'vegetables', 'spicy'],
+    'history': {'text': 'It has grown in Greece for centuries. Mantinia, in Arkadia, became a protected wine area in 1971.', 'src': [GRA24, GRP24]},
+    'about': {'text': 'The skins are pink or greyish, but the wine is nearly always white. Mantinia must be at least 85% Moschofilero. Its vineyards lie about 660 metres up, and higher on the slopes, so the grapes ripen late and stay fresh. Some of it is made sparkling. Most is for drinking young.', 'src': [GRM24, GRP24]},
+    'try': [{'id': 'gr-mantineia', 'why': 'Its home, on a high plain at about 660 metres', 'src': [GRP24]}],
+},
+'saint-laurent': {
+    'also_called': 'Sankt Laurent (Austria); Svatovavřinecké (Czechia)',
+    'grown_in': 'Austria, Czechia and Germany',
+    'say': {'na': 'no checked source gives the sound of St. Laurent.', 'src': [AUT24]},
+    'taste': {'text': 'Sour cherry above all, with elderberry, plum jam or blackcurrant. Dark, dense and fruity, turning velvety with age.', 'src': [AUT24, DWI24, CZ24]},
+    'serving': {'text': 'General guide for red wine: 14–16 °C for a light one, 16–18 °C when ripe and full.', 'src': [DWIT24]},
+    'food': {'text': 'Game, red meat, and mature or soft blue cheese. In Czechia, the roast goose of St. Martin’s day.', 'src': [CZ24, DWI24]},
+    'food_tags': ['game', 'meat', 'poultry', 'cheese'],
+    'history': {'text': 'It is named after St. Lawrence’s day, 10 August, when the grapes start to change colour. Pinot Noir is one of its parents. Its home is not settled: Austria’s wine body says probably Lower Austria, Germany’s says Alsace or elsewhere in France.', 'src': [AUT24, DWI24, V24(10470, 'Saint Laurent')]},
+    'about': {'text': 'Austria has 588 hectares, mostly in the Thermenregion and northern Burgenland. Czechia has about 690 hectares, 4% of its vines, and uses it for young St. Martin’s wine. Germany almost lost it in the 1960s: it had 68 hectares in 1995 and 561 in 2023.', 'src': [AUT24, CZ24, DWI24]},
+    'try': [{'id': 'at-thermenregion', 'why': 'One of its two main homes in Austria', 'src': [AUT24]}, {'id': 'cz-morava', 'why': 'The Czech home of the grape, and of St. Martin’s wine', 'src': [CZ24]}, {'id': 'de-pfalz', 'why': 'The most in Germany: 255 hectares', 'src': [DWI24]}],
+},
+})
+
 
 if __name__ == '__main__':
     import p4_sounds
@@ -2498,5 +2644,5 @@ if __name__ == '__main__':
                 no_price(v, f'{where}[{i}]')
     for gid, g in G.items():
         no_price(g, gid)
-    OUT.write_text(json.dumps({'checked': '2026-12-23', 'grapes': G}, ensure_ascii=False, indent=1))
+    OUT.write_text(json.dumps({'checked': '2026-12-24', 'grapes': G}, ensure_ascii=False, indent=1))
     print(len(G), 'grape guides written')

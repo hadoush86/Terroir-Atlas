@@ -10,6 +10,12 @@ sessions and are kept as they were written, so where they disagree, the newer se
 
 ## Polish pass before Tier 5 (23 Dec, from ta-v10-146)
 
+- TIER 5, FOURTH NINE (ta-v10-179, 24 Dec; same order): full guides for nine grapes: Touriga Franca, Encruzado, Nerello Mascalese, Dolcetto, Graciano, Bobal, Falanghina, Moschofilero and St. Laurent (160 guides, was 151). Written in `build_grape_guides.py`; the areas shown first are `T54_PLANTED` in `build_planted.py`.
+  - Sources: official wine bodies, tourist boards, the national vineyard table of Portugal (IVV, 2025), the EU rule books and the VIVC catalogue. Wikipedia only for the sound of Dolcetto.
+  - Not available: the sound of seven of the nine (only Dolcetto and Moschofilero have one), and food for Falanghina. Serving for six is the labelled general guide of Burgundy's wine board or the German Wine Institute.
+  - Said openly on the pages: two grapes are called Falanghina and the wine rules do not say which; Austria and Germany disagree on the home of St. Laurent.
+  - Touriga Franca was shown as Touriga Francesa, its older name. `t5_grapes.py` and `audit_fixes.json` hold the new one; the old one still finds the page.
+  - The decanting rows of Bolgheri, Vino Nobile and Primitivo (10.178) rest on the general guide of the BIVB, the official Burgundy wine board. The six Italian pages not looked at before 10.178 were opened after it; no fault.
 - TIER 5, THIRD NINE (ta-v10-178, 24 Dec; same order): full pages for Bolgheri, Vino Nobile di Montepulciano, Vernaccia di San Gimignano, Asti, Conegliano Valdobbiadene Prosecco, Greco di Tufo, Fiano di Avellino, Primitivo di Manduria and Marsala (239 curated areas, was 230). Written in `pipeline/src/t5_italy.py` (rules, history, grapes) and the Tier 5 Italy block of `build_curated.py`.
   - Rule books: the versions on the ministry's page on 24 December 2026. Newest: Asti (decree of 13 March 2026), Marsala (5 August 2026), Fiano (EU regulation 2025/1086), Vino Nobile (21 January 2025), Vernaccia (15 October 2024).
   - Corrected: Vernaccia listed four grapes its rule book bans (Moscato Bianco, Müller Thurgau, Malvasia Istriana, Incrocio Bruni 54). Vino Nobile listed the grape Montepulciano, only the town's name. Fiano now shows its sparkling wine (2025), and Asti may now be dry. Canelli has a name of its own and left the Asti wine list.
