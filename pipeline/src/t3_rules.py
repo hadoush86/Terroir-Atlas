@@ -1,4 +1,5 @@
-"""Rule changes of late 2026 (user request of 23 December), each checked at its official source on 23 December 2026.
+"""Rule changes of late 2026 (user request of 23 December), each checked at its official source on 23 December 2026
+(the US Farm Bill again on 24 December, after it was signed; an item's own `checked` date wins over DAY).
 
 `rule_updates` on a region holds dated changes for Expert: status 'in_force' (with the act and its date) or 'pending' (not law
 yet, shown with that label). Where the grape lists change, the lists change too. `effective` is a start date: before it the page says when the rule takes effect.
@@ -33,8 +34,10 @@ LEGGE = src('https://www.gazzettaufficiale.it/eli/gu/2026/12/09/286/sg/pdf', 'La
 VITI = src('https://www.vitisphere.com/actualite-107788-sacy-tressot-cesar-pinot-kors-les-vins-de-bourgogne-veulent-elargir-leur-boite-a-outils-.html', 'Burgundy growers ask for forgotten grapes and a resistant Pinot', 'Vitisphere (trade press)', 'reliable', 'Headline and search summary read; the page itself could not be opened.')
 MEIN = src('https://www.meininger.de/en/news/sancerre-aims-sharpen-its-profile', 'Sancerre Aims to Sharpen Its Profile', 'Meininger’s (trade press)', 'reliable')
 ECO = src('https://eco.sapo.pt/2026/12/18/parlamento-aprova-uso-exclusivo-de-aguardente-do-douro-no-vinho-do-porto-e-moscatel/', 'Parliament approves the exclusive use of Douro spirit in Port and Moscatel', 'ECO (Portuguese press)', 'reliable')
-BILL = src('https://www.govinfo.gov/content/pkg/BILLS-119hr11270rds/html/BILLS-119hr11270rds.htm', 'H.R. 11270, Farm, Food, and National Security Act of 2026, section 3202 (title read in the table of contents)', 'U.S. Government Publishing Office, govinfo')
-WN = src('https://winenews.it/en/italy-revolt-against-usa-farm-bill-which-considers-made-in-italy-excellences-as-common-names_611051/', 'Italy revolt against USA “Farm Bill”', 'WineNews (trade press)', 'reliable')
+FARM_DAY = '2026-12-24'
+SIGNED = dict(src('https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-11270-signed-into-law/', 'Congressional Bill H.R. 11270 Signed into Law (23 December 2026)', 'The White House'), accessed=FARM_DAY)
+BILL = dict(src('https://www.govinfo.gov/content/pkg/BILLS-119hr11270enr/xhtml/BILLS-119hr11270enr.html', 'H.R. 11270, Farm, Food, and National Security Act of 2026, text as passed by both houses, section 3202', 'U.S. Government Publishing Office, govinfo'), accessed=FARM_DAY)
+NAMES = dict(src('https://www.ecfr.gov/current/title-27/chapter-I/subchapter-A/part-4/subpart-J/section-4.91', '27 CFR 4.91, List of approved names (grape names for American wines)', 'Electronic Code of Federal Regulations'), accessed=FARM_DAY)
 
 ROLLE = {'status': 'in_force', 'title': 'Vermentino (Rolle) is allowed',
          'text': 'The rules of 27 November 2026 make Vermentino, known in France as Rolle, an accessory grape for white, red and rosé wines. Before, it was only a trial grape, listed under the name Rolle. In whites the six main grapes must fill at least 60% of the vineyard, '
@@ -46,10 +49,12 @@ MORE_RED = {'status': 'in_force', 'title': 'Caladoc, Couston and Marselan for re
             'text': 'The rules of 27 November 2026 list Caladoc, Couston and Marselan among the accessory grapes for red and rosé wines. The main grapes, Grenache, Syrah and Mourvèdre, must fill at least 80% of the vineyard.', 'sources': [CDRV]}
 ALL = ['chusclan', 'roaix', 'rochegude', 'rousset-les-vignes', 'sablet', 'saint-gervais', 'saint-maurice', 'saint-pantaleon-les-vignes', 'seguret', 'valreas']
 RED_WHITE = ['gadagne', 'massif-d-uchaux', 'nyons', 'plan-de-dieu', 'puymeras', 'saint-andeol', 'sainte-cecile', 'signargues', 'suze-la-rousse', 'vaison-la-romaine']
-FARM = {'status': 'pending', 'title': 'United States: “{0}” as a common name',
-        'text': 'The US Farm Bill of 2026 (H.R. 11270) passed Congress on 18 December 2026. Its section 3202 is about defending “priority terms” in foreign markets. '
-                'The trade press reports that {0} is one of the names on that list. We have not read the list itself. The bill was waiting for the President’s signature when this was checked on 23 December 2026. '
-                'It does not change the rules of this area.'}
+# Section 3202 prints no grape names: it points to the list in 27 CFR 4.91, where all six names below were read. No public law number was out on 24 December.
+FARM = {'status': 'in_force', 'checked': FARM_DAY, 'title': 'United States: “{0}” as a “priority term”',
+        'text': 'The US Farm Bill of 2026 (H.R. 11270) was signed into law on 23 December 2026. Its section 3202 is about keeping foreign markets open to American goods sold under “priority terms”. '
+                'For wine, these include the grape names approved for American wine labels, and {0} is on that official list. '
+                'The law tells the US agriculture secretary to support efforts to win the right to use such terms abroad through trade agreements, and it counts a foreign ban on them as an unfair trade practice. '
+                'The section gives no date for such agreements. It does not change the rules of this area.'}
 FARM_ON = {'it-montepulciano-d-abruzzo': 'Montepulciano', 'it-barbera-d-asti': 'Barbera', 'it-barbera-d-alba': 'Barbera', 'it-lambrusco-di-sorbara': 'Lambrusco',
            'it-lambrusco-grasparossa-di-castelvetro': 'Lambrusco', 'it-lambrusco-salamino-di-santa-croce': 'Lambrusco', 'it-aglianico-del-vulture': 'Aglianico', 'it-fiano-di-avellino': 'Fiano', 'it-sicilia': 'Nero d’Avola'}
 PORT = {'status': 'pending', 'title': 'Only Douro spirit for Port and Moscatel do Douro',
@@ -79,7 +84,7 @@ UPDATES = {
     'fr-sancerre': [{'status': 'pending', 'title': 'Bottling inside the area',
          'text': 'The Sancerre growers’ union has asked the INAO to make bottling in Sancerre and its immediate surroundings compulsory. The trade press reports that the INAO has set up a commission to study it. We found no decision and no date for one.', 'sources': [MEIN]}],
     'pt-porto': [PORT], 'pt-douro': [PORT],
-    **{r: [dict(FARM, title=FARM['title'].format(n), text=FARM['text'].format(n), sources=[BILL, WN])] for r, n in FARM_ON.items()},
+    **{r: [dict(FARM, title=FARM['title'].format(n), text=FARM['text'].format(n), sources=[SIGNED, BILL, NAMES])] for r, n in FARM_ON.items()},
 }
 for v in ALL + RED_WHITE:
     new = v == 'chusclan' or v in RED_WHITE
@@ -120,7 +125,7 @@ def main():
         p = ROOT / f'data/regions/{rid}.json'
         raw = p.read_text()
         d = json.loads(raw)
-        d['rule_updates'] = [{**u, 'checked': DAY} for u in ups]
+        d['rule_updates'] = [{**u, 'checked': u.get('checked', DAY)} for u in ups]
         g = d.get('grapes') or {}
         before = set(g.get('permitted') or [])
         if rid == 'fr-cotes-du-rhone' or rid.startswith('fr-cotes-du-rhone-villages'):

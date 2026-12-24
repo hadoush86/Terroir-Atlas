@@ -1103,7 +1103,11 @@ for (const f of ['cotes-du-rhone', 'cotes-du-rhone-villages', 'chatillon-en-dioi
   const upd = fs.readdirSync(path.join(ROOT, 'data/regions')).map(f => JSON.parse(fs.readFileSync(path.join(ROOT, 'data/regions', f), 'utf8'))).filter(r => r.rule_updates);
   if (upd.length < 38) hits.push(`v109: only ${upd.length} regions carry rule changes`);
   for (const r of upd) for (const u of r.rule_updates) if (!['in_force', 'pending'].includes(u.status) || !u.text || !u.checked || !u.sources?.length) hits.push(`v109: ${r.id}: “${u.title}” lacks a status, text, source or date`);
-  for (const id of ['fr-bourgogne', 'fr-coteaux-bourguignons', 'fr-sancerre', 'pt-porto', 'it-barbera-d-asti']) if (!upd.find(r => r.id === id)?.rule_updates.some(u => u.status === 'pending')) hits.push(`v109: ${id}: the proposal is not marked pending`);
+  for (const id of ['fr-bourgogne', 'fr-coteaux-bourguignons', 'fr-sancerre', 'pt-porto']) if (!upd.find(r => r.id === id)?.rule_updates.some(u => u.status === 'pending')) hits.push(`v109: ${id}: the proposal is not marked pending`);
+  // ta-v10-165: the US Farm Bill was signed on 23 December 2026; its nine pages say so from the official record only
+  const farm = upd.filter(r => r.rule_updates.some(u => /Farm Bill/.test(u.text)));
+  if (farm.length !== 9) hits.push(`v165: ${farm.length} pages speak of the US Farm Bill, not 9`);
+  for (const r of farm) for (const u of r.rule_updates.filter(u => /Farm Bill/.test(u.text))) if (u.status !== 'in_force' || !/signed into law on 23 December 2026/.test(u.text) || /waiting|trade press|have not read/i.test(u.text) || u.checked < '2026-12-24' || u.sources.some(s => s.tier !== 'official')) hits.push(`v165: ${r.id}: the Farm Bill item is not the signed law from official sources`);
   for (const r of upd.filter(r => r.id.startsWith('fr-cotes-du-rhone-villages'))) if (!r.styles?.colours?.includes('white') || !r.styles.colours_source) hits.push(`v109: ${r.id}: white wine is missing from the colours`);
   if (upd.find(r => r.id === 'it-chianti-classico')?.rule_updates[0].effective !== '2026-12-24') hits.push('v109: Gran Selezione lacks its start date');
 }
