@@ -31,6 +31,8 @@ CASES = [  # what is broken, page file, how, words the gate must say
     ('missing date on a producer', W.format('es-yecla'), lambda p: first(p)['source'].pop('accessed'), 'no reading date'),
     ('old list that hides its year', W.format('it-chianti'), lambda p: p['producers'].__setitem__('selection_note', 'A selection of well-known producers.'), 'does not say so'),
     ('magazine list passed off as official', W.format('in-nashik'), lambda p: p['producers'].__setitem__('selection_note', 'A selection.'), 'comes from a magazine'),
+    ('list year misread', 'data/web/list_dates.json', lambda d: d.update({k: '1999' for k in list(d)[:1]}), 'nowhere on the source'),
+    ('list year left out', 'data/web/list_dates.json', lambda d: d.pop(next(iter(d))), 'does not have'),
     ('repeated producer', W.format('es-yecla'), lambda p: p['producers']['list'].append(first(p)), 'same producer twice'),
     ('repeated producer, spelled differently', W.format('za-stellenbosch'), lambda p: p['producers']['list'].append({**first(p), 'name': 'The Kanonkop', 'website': None}), 'same producer twice'),
     ('one website for two producers', W.format('za-stellenbosch'), lambda p: p['producers']['list'][1].__setitem__('website', first(p)['website']), 'one website for two'),
@@ -46,6 +48,7 @@ def main():
     with tempfile.TemporaryDirectory() as t:
         t = pathlib.Path(t)
         for d in ('data/curated', 'data/wines'): shutil.copytree(ROOT / d, t / d)
+        (t / 'data/web').mkdir(); shutil.copy(ROOT / 'data/web/list_dates.json', t / 'data/web')
         (t / 'tests').mkdir(); shutil.copy(ROOT / 'tests/facts_reviewed.json', t / 'tests')
         r = gate(t)
         if r.returncode: sys.exit('the unbroken copy already fails:\n' + r.stdout + r.stderr)

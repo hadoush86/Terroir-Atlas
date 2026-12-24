@@ -596,7 +596,21 @@ let winesIndexP = null;
 const winesIndex = () => (winesIndexP ||= getJSON('data/web/wines.json').catch(() => ({})));
 async function wineData(id) {
   const ix = await winesIndex();
-  return ix[id] ? getJSON(`data/wines/${id}.json`).catch(() => null) : null;
+  const w = ix[id] ? await getJSON(`data/wines/${id}.json`).catch(() => null) : null;
+  return w?.producers?.list?.length ? { ...w, listDates: await getJSON('data/web/list_dates.json').catch(() => null) } : w;
+}
+/** What a producer list is, in one short paragraph: names as its source gives them, from which year, and not a complete
+ *  ranking (Hadoush, 24 Dec 2026). The page's own note keeps its words; only what it leaves unsaid is added. The years are in
+ *  data/web/list_dates.json, by the address of the source; a source that is not there shows no year that we noted. */
+export function listCaption(pr, dates) {
+  const std = /^(?:A selection of well-known producers|A selection, not a ranking); each one is named (?:on|in) the (official )?source shown under it\.\s*/;
+  const m = (pr.selection_note || '').match(std), own = m ? pr.selection_note.slice(m[0].length) : pr.selection_note || '';
+  const years = pr.list.map(p => dates?.[p.source?.url]), known = [...new Set(years.filter(Boolean))].sort();
+  const from = !known.length ? 'no year noted' : `from ${known.length > 1 ? `${known.slice(0, -1).join(', ')} and ${known.at(-1)}` : known[0]}${years.every(Boolean) ? '' : ', no year noted for the rest'}`;
+  const told = !dates || /\b20\d\d\b|carries no date/.test(own); // the note gives the year itself, or the years did not load
+  const plain = /not a ranking|order of quality/.test(own);
+  if (m || !own) return `As given by the ${m?.[1] || ''}source under each name${told ? '' : `, ${from}`}. ${own ? own.trim() + ' ' : ''}A selection, not a complete ranking.`;
+  return `${own.trim()}${told ? '' : ` Year of the list: ${known.length ? from.replace(/^from /, '') : 'not noted'}.`}${plain ? '' : ' Not a complete ranking.'}`;
 }
 const KIND_WORD = { still: 'Still', sparkling: 'Sparkling', 'semi-sparkling': 'Semi-sparkling', fortified: 'Fortified', sweet: 'Sweet',
   'dried-grape': 'From dried grapes', 'late-harvest': 'Late harvest', 'noble-rot': 'Botrytis (noble rot)', flor: 'Aged under flor', oxidative: 'Oxidative ageing' };
@@ -632,8 +646,8 @@ function winesBlock(w, gn, r, t, heading = 'h3') {
       ${st.note ? `<p class="note">${escN(st.note)}</p>` : ''}${srcList(st.sources)}`);
   } else if (st?.note) out.push(`<${heading}>Wines of this appellation</${heading}><p class="note">${escN(st.note)}${t ? ' What is planted is shown under Grapes and planting.' : ''}</p>${srcList(st.sources)}`);
   if (pr?.list?.length) {
-    out.push(`<${heading}>Producers to know (${pr.list.length})</${heading}><ul class="list producers">${pr.list.map(producerCard).join('')}</ul>
-      <p class="note">${escN(pr.selection_note || 'Our pick of well-known producers here; each one is named on the official source shown under it.')}</p>
+    out.push(`<${heading}>Producers to know (${pr.list.length})</${heading}><p class="note list-from">${escN(listCaption(pr, w.listDates))}</p>
+      <ul class="list producers">${pr.list.map(producerCard).join('')}</ul>
       ${pr.note ? `<p class="note">${escN(pr.note)}</p>` : ''}`);
   } else if (pr?.note) out.push(`<${heading}>Producers to know</${heading}><p class="note">${escN(pr.note)}</p>`);
   return out.join('');
@@ -805,7 +819,7 @@ export async function regionSheet(id, meta) {
   const tiers = cuProds?.tiers || [];
   const cuProdHTML = (tiers.length || cuProds?.note) ? `<h3>Producers by tier</h3>
     ${tiers.length ? `<ul class="list tiers">${tiers.map(x => `<li><span class="typ">${esc(x.tier)}</span> <b>${esc(x.name)}</b><br><span class="src">${esc(x.why)} Source: ${srcMini(x.src)}</span></li>`).join('')}</ul>` : ''}
-    ${cuProds?.note ? `<p class="note">${esc(cuProds.note)}</p>` : ''}` : '';
+    ${cuProds?.note ? `<p class="note">${esc(cuProds.note)}</p>` : '<p class="note">Groups as given by the source in each line, not a complete ranking.</p>'}` : '';
   const expWines = [winesBlock(w, gn, r, t, 'h3'), cuProdHTML].filter(Boolean).join('');
 
   const vitHTML = vitaceaeBlock(vit, vitEntry);
@@ -1159,7 +1173,7 @@ function legendBase(layers, meta, id) {
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v10-163';
+export const APP_VERSION = 'ta-v10-164';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]

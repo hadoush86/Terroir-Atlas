@@ -10,6 +10,8 @@
    shop, producer or wine guide are a fixed list that may only get shorter.
 3. Missing date: every source needs a link, title, publisher and a real reading date, and on region pages its kind.
    A producer list from 2024 or earlier, or from a magazine, has to state its year on the page.
+   data/web/list_dates.json holds the year of each list for the caption on the page: a source that shows a year must be in it,
+   with that year, and nothing else may be.
 4. Repeated producer: no name twice in one list (also spelled a little differently), no website twice, no new plain-http link.
 
 Run: python3 tests/facts_gate.py                    check
@@ -102,6 +104,7 @@ def main():
     known, used, weak, only = R['sites'], {}, set(), {}
     today = datetime.date.today() + datetime.timedelta(days=1)
     n = {'guide': 0, 'sources': 0, 'lists': 0}
+    dates, dated = json.loads((ROOT / 'data/web/list_dates.json').read_text('utf8')), set()
 
     def source(where, place, s, kinds):
         n['sources'] += 1
@@ -136,6 +139,11 @@ def main():
         for at, s in sources({k: v for k, v in w.items() if k != 'producers'}): source(f'{i} wines', 'other', s, False)
         for x in lst:
             s = x.get('source') or {}; source(f'{i}: {x.get("name")}', 'key', s, False)
+            u, words = s.get('url') or '', f'{s.get("url")} {s.get("title")}'
+            if u in dates:
+                dated.add(u)
+                if dates[u] not in words: bad.append(f'{i}: the year {dates[u]} in list_dates.json is nowhere on the source {u}')
+            elif re.search(r'(?<!\d)20[0-4]\d(?!\d)', words): bad.append(f'{i}: the source shows a year that list_dates.json does not have: {u}')
             k = plain(x['name'])
             if k in names_seen: bad.append(f'{i}: the same producer twice: {names_seen[k]} / {x["name"]}')
             names_seen[k] = x['name']
@@ -149,6 +157,8 @@ def main():
                 y = [int(y) for y in re.findall(r'(?<!\d)(20[0-4]\d)(?!\d)', f'{s.get("url")} {s.get("title")}')]
                 if y and max(y) <= DATED and not any(str(a) in note for a in y): bad.append(f'{i}: the list is from {max(y)} and does not say so')
                 if site(s.get('url')).endswith(MAGAZINES) and not re.search(r'wine magazine.*20\d\d', note): bad.append(f'{i}: the list comes from a magazine and does not say so, with its year')
+
+    for u in sorted(set(dates) - dated): bad.append(f'list_dates.json has a year for a source that no list uses: {u}')
 
     if '--site' in args:
         s = args[args.index('--site') + 1]
@@ -165,7 +175,7 @@ def main():
     if bad:
         print(*bad[:40], sep='\n'); print(f'facts gate: {len(bad)} problems'); sys.exit(1)
     print(f'facts gate: {n["guide"]} guide rows match the reviewed figures and name every main grape; {n["sources"]} sources complete, {len(used)} sites reviewed; '
-          f'{n["lists"]} producer lists without repeats; {len(weak)} other rows still use a shop, producer or wine guide (reviewed list: {len(R["weak"])}), alone on ' + ', '.join(
+          f'{n["lists"]} producer lists without repeats, {len(dates)} of their sources with a year; {len(weak)} other rows still use a shop, producer or wine guide (reviewed list: {len(R["weak"])}), alone on ' + ', '.join(
               f'{sum(r == k and v == {"secondary"} for (r, _), v in only.items())} {w}' for k, w in (('food', 'food'), ('temp', 'temperature'), ('taste', 'taste'), ('glass', 'glass'))) + ' rows')
 
 
