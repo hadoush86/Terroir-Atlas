@@ -145,6 +145,83 @@
 }
 ]
 },
+"baroque": {
+"t": {
+"blade": "pentagonal",
+"lobes": 3,
+"sinus": "closed",
+"teeth": 5,
+"bunch": 5,
+"dense": 7,
+"berry": 5,
+"shape": "round",
+"span": [
+1,
+5
+]
+},
+"s": [
+{
+"for": [
+"leaf",
+"bunch",
+"berry"
+],
+"name": "Plantgrape, the French grapevine catalogue (IFV, INRAE, Institut Agro)",
+"url": "https://www.plantgrape.fr/en/varieties/fruit-varieties/30/export",
+"checked": "2026-12-24"
+}
+]
+},
+"biancu-gentile": {
+"t": {
+"leaf": 7,
+"lobes": 7,
+"cut": 7,
+"sinus": "closed",
+"teeth": 7,
+"bunch": 7,
+"berry": 7,
+"shape": "round",
+"span": [
+7,
+9
+]
+},
+"s": [
+{
+"for": [
+"leaf",
+"bunch",
+"berry"
+],
+"name": "Plantgrape, the French grapevine catalogue (IFV, INRAE, Institut Agro)",
+"url": "https://www.plantgrape.fr/en/varieties/fruit-varieties/33/export",
+"checked": "2026-12-24"
+}
+]
+},
+"bouillet": {
+"t": {
+"lobes": 3,
+"sinus": "open",
+"bunch": 7,
+"berry": 7,
+"shape": "round"
+},
+"s": [
+{
+"for": [
+"leaf",
+"bunch",
+"berry"
+],
+"name": "Plantgrape, the French grapevine catalogue (IFV, INRAE, Institut Agro)",
+"url": "https://www.plantgrape.fr/en/varieties/fruit-varieties/36/export",
+"checked": "2026-12-24"
+}
+]
+},
 "carignan-blanc": {
 "t": {
 "leaf": 7,
@@ -330,6 +407,33 @@
 }
 ]
 },
+"crouchen": {
+"t": {
+"blade": "round",
+"lobes": 5,
+"sinus": "open",
+"teeth": 4,
+"bunch": 5,
+"berry": 3,
+"shape": "short oval",
+"span": [
+5,
+7
+]
+},
+"s": [
+{
+"for": [
+"leaf",
+"bunch",
+"berry"
+],
+"name": "Plantgrape, the French grapevine catalogue (IFV, INRAE, Institut Agro)",
+"url": "https://www.plantgrape.fr/en/varieties/fruit-varieties/83/export",
+"checked": "2026-12-24"
+}
+]
+},
 "cudiverta": {
 "t": {
 "blade": "round",
@@ -459,6 +563,30 @@
 ],
 "name": "Plantgrape, the French grapevine catalogue (IFV, INRAE, Institut Agro)",
 "url": "https://plantgrape.plantnet-project.org/en/cepage/Florental",
+"checked": "2026-12-24"
+}
+]
+},
+"folignan": {
+"t": {
+"blade": "round",
+"lobes": 5,
+"cut": 6,
+"sinus": "overlapping",
+"teeth": 5,
+"bunch": 5,
+"berry": 5,
+"shape": "round"
+},
+"s": [
+{
+"for": [
+"leaf",
+"bunch",
+"berry"
+],
+"name": "Plantgrape, the French grapevine catalogue (IFV, INRAE, Institut Agro)",
+"url": "https://www.plantgrape.fr/en/varieties/fruit-varieties/100/export",
 "checked": "2026-12-24"
 }
 ]
@@ -658,6 +786,29 @@
 }
 ]
 },
+"landal": {
+"t": {
+"blade": "round",
+"lobes": 5,
+"sinus": "open",
+"teeth": 7,
+"bunch": 3,
+"berry": 3,
+"shape": "round"
+},
+"s": [
+{
+"for": [
+"leaf",
+"bunch",
+"berry"
+],
+"name": "Plantgrape, the French grapevine catalogue (IFV, INRAE, Institut Agro)",
+"url": "https://www.plantgrape.fr/fr/varietes/varietes-a-fruits/133/export",
+"checked": "2026-12-24"
+}
+]
+},
 "lauzet": {
 "t": {
 "leaf": 4,
@@ -706,6 +857,28 @@
 ],
 "name": "Plantgrape, the French grapevine catalogue (IFV, INRAE, Institut Agro)",
 "url": "https://plantgrape.plantnet-project.org/en/cepage/Liliorila",
+"checked": "2026-12-24"
+}
+]
+},
+"mancin": {
+"t": {
+"lobes": 5,
+"sinus": "closed",
+"teeth": 3,
+"bunch": 7,
+"berry": 5,
+"shape": "round"
+},
+"s": [
+{
+"for": [
+"leaf",
+"bunch",
+"berry"
+],
+"name": "Plantgrape, the French grapevine catalogue (IFV, INRAE, Institut Agro)",
+"url": "https://www.plantgrape.fr/fr/varietes/varietes-a-fruits/153/export",
 "checked": "2026-12-24"
 }
 ]
@@ -1161,6 +1334,23 @@
 }
 ]
 },
+"trousseau-gris": {
+"t": {
+"bunch": 3,
+"berry": 5
+},
+"s": [
+{
+"for": [
+"bunch",
+"berry"
+],
+"name": "Plantgrape, the French grapevine catalogue (IFV, INRAE, Institut Agro)",
+"url": "https://www.plantgrape.fr/en/varieties/fruit-varieties/312/export",
+"checked": "2026-12-24"
+}
+]
+},
 "varousset": {
 "t": {
 "blade": "round",
@@ -1214,6 +1404,30 @@
 ],
 "name": "Plantgrape, the French grapevine catalogue (IFV, INRAE, Institut Agro)",
 "url": "https://plantgrape.plantnet-project.org/en/cepage/Villard%20blanc",
+"checked": "2026-12-24"
+}
+]
+},
+"villard-noir": {
+"t": {
+"leaf": 3,
+"blade": "round",
+"lobes": 1,
+"sinus": "open",
+"teeth": 6,
+"bunch": 5,
+"berry": 5,
+"shape": "oval"
+},
+"s": [
+{
+"for": [
+"leaf",
+"bunch",
+"berry"
+],
+"name": "Plantgrape, the French grapevine catalogue (IFV, INRAE, Institut Agro)",
+"url": "https://www.plantgrape.fr/en/varieties/fruit-varieties/287/export",
 "checked": "2026-12-24"
 }
 ]
