@@ -23,7 +23,18 @@ appear in the grape encyclopedia with their true origin.
   - `expert_review.md`: wine-authority checklist required before any record is marked complete
 - `data/`: baked static data used by the app.
 
-## Rebuild (Phase 1)
+## Rebuild
+After a change to a page's text in `pipeline/src`, run these three, then the two checks:
+```
+python3 pipeline/src/build_curated.py && python3 pipeline/src/build_grape_guides.py && python3 pipeline/src/build_planted.py
+python3 tests/rebuild_gate.py                 # a rebuild gives exactly the pages in data/
+python3 tools/accept_pages.py <page id> ...   # shows old and new text, then accepts these pages; tests/page_lock.py checks it
+```
+Never type a correction only into `data/`: the next rebuild would undo it, and the rebuild gate fails.
+The first-pass steps below (and `pipeline/build_data.sh`) stop on their own, because later passes corrected what they
+wrote; see `pipeline/src/published.py`.
+
+## First build (Phase 1)
 ```
 NODE_PATH=$(npm root -g) node pipeline/src/fetch_oiv.js      # OIV export via headless Chromium
 .venv/bin/python pipeline/src/fetch_eambrosia.py

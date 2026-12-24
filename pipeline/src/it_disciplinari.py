@@ -7,6 +7,9 @@ names, records the regional-varieties clause as a note, and keeps the article's 
 proportion rules. Input: pipeline/raw/it_disciplinari/art2.json (see its _about). A report goes to
 data/derived/it_disciplinari.json. Safe to run again: a trimmed list stays the same.
 """
+if __name__ == '__main__':  # before the imports: these need packages the check may not have
+    from published import base_step
+    base_step(__file__)
 import glob
 import json
 import os

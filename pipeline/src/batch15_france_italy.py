@@ -4,6 +4,9 @@ Same job as batch11_spain_italy.py, whose run() it uses. The machine translation
 English ones made for the atlas; the original stays next to them. Safe to run again: every value is set.
 Run after batch14_asia.py and before build_curated.py.
 """
+if __name__ == '__main__':  # before the imports: these need packages the check may not have
+    from published import base_step
+    base_step(__file__)
 import json
 import batch11_spain_italy as b11
 from batch6_france import CDC

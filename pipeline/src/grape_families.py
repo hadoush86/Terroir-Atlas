@@ -9,6 +9,9 @@ permitted-variety lists already on the grape records (data/grapes/<id>.json, "re
 Writes data/web/families.json: {families: [{id, name, note, members: [{id, name, colour, origin, vivc, regions}]}],
 of: {grape id: family id}, source}. Safe to run again.
 """
+if __name__ == '__main__':  # before the imports: these need packages the check may not have
+    from published import base_step
+    base_step(__file__)
 import glob
 import json
 import os

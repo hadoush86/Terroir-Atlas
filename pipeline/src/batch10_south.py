@@ -4,6 +4,9 @@ Australia and New Zealand, from the wine laws and the national and regional wine
 These laws fix a boundary and the share of grapes that a label claim needs. None sets a grape list, yield or ageing time for one
 area. Also corrects small faults found in the review of v89 (search names). Safe to run again: every value is set, not appended.
 """
+if __name__ == '__main__':  # before the imports: these need packages the check may not have
+    from published import base_step
+    base_step(__file__)
 import json, re
 from batch9_usa import ROOT, S, RULE, load
 

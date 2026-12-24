@@ -13,6 +13,9 @@ regions have which parts). Region files are left untouched.
 Nothing here is written by us: where the text has no description, the region
 has no tasting entry.
 """
+if __name__ == '__main__':  # before the imports: these need packages the check may not have
+    from published import base_step
+    base_step(__file__)
 import json, glob, os, re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))

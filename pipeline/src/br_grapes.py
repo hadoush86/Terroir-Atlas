@@ -1,6 +1,8 @@
 """Brazil: permitted grapes of the 13 wine GIs from their INPI Cadernos de Especificações Técnicas.
 The lists and name mappings are in pipeline/raw/br_inpi/cadernos/varieties.json (transcribed by hand from the
 PDFs, OCR for scanned ones). Usage: .venv/bin/python pipeline/src/br_grapes.py"""
+from published import base_step
+base_step(__file__)
 import json
 from pathlib import Path
 

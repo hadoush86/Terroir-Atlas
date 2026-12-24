@@ -10,6 +10,9 @@ Variety names are resolved to VIVC numbers:
   3. ambiguous or not found -> kept as text in `grapes.unresolved` and listed in pipeline/grape_link_report.md.
 Writes pipeline/raw/eu_variety_resolution.json (cache) and updates data/regions/*.json (grapes, styles.rules).
 """
+if __name__ == '__main__':  # before the imports: these need packages the check may not have
+    from published import base_step
+    base_step(__file__)
 import csv
 import html
 import json

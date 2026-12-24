@@ -7,6 +7,9 @@ had (wine-expert review E3 and E4, additions 2 and 4). French wine labels are ke
 label only when every word is in the small glossary below; otherwise the app shows the French words.
 Run after fr_tiers / extract_specs, before apply_content.
 """
+if __name__ == '__main__':  # before the imports: these need packages the check may not have
+    from published import base_step
+    base_step(__file__)
 import json
 import pathlib
 import re

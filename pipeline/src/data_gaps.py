@@ -9,6 +9,9 @@ record and its wine file and writes two short lists that the region panel shows 
 
 Nothing is filled in here; this step only explains. Run after build_wines.py (it reads data/wines) and before build_web.
 """
+if __name__ == '__main__':  # before the imports: these need packages the check may not have
+    from published import base_step
+    base_step(__file__)
 import json
 import pathlib
 import re
@@ -210,5 +213,5 @@ def main():
     print(stats)
 
 
-if __name__ == "__main__":
+if __name__ == '__main__':
     main()

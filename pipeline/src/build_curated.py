@@ -4092,10 +4092,19 @@ C['it-custoza'] = {
 FOOD_TAGS = {'meat': 'Red meat and grills', 'poultry': 'Poultry and veal', 'pork': 'Pork and charcuterie', 'seafood': 'Fish and seafood',
              'pasta': 'Pasta and pizza', 'veg': 'Salads and vegetables', 'cheese': 'Cheese'}
 
+# Pages kept as a file: written straight into data/curated once, with no entry in this script (Prosecco, 10.153)
+for _f in sorted((ROOT / 'pipeline/config/curated_pages').glob('*.json')):
+    assert _f.stem not in C, f'{_f.stem} is both a file and an entry here'
+    C[_f.stem] = {k: v for k, v in json.loads(_f.read_text('utf8')).items() if k != 'id'}
+
+# Polish pass P4: official or labelled general rows. Always last, so that a rebuild never brings an older row back.
+import p4_gaps
+p4_gaps.apply(C)
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
-    for f in OUT.glob('*.json'):
-        f.unlink()
+    lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
+    assert not lost, f'these published pages have no source here and would be deleted: {lost}. Nothing was changed.'
     # owner decision, 17 Dec 2026: no prices anywhere in the app (the owner has no price information to stand behind).
     # Fail instead of silently dropping, so a price can never be written into the source again unnoticed.
     PRICE_KEY = re.compile(r'price|cost|budget|prix|preis|precio|prezzo', re.I)
@@ -4112,15 +4121,18 @@ if __name__ == '__main__':
                 no_price(v, f'{where}[{i}]')
     for rid, c in C.items():
         no_price(c, rid)
-    for rid, c in C.items():
+    pages = {}  # everything is checked before the first file is written
+    for rid, c in sorted(C.items()):
         assert (ROOT / f'data/regions/{rid}.json').exists(), rid
         assert set(c.get('foods', [])) <= set(FOOD_TAGS), f'{rid}: unknown food tag'
         for t in c.get('try', []):
             assert (ROOT / f'data/regions/{t["id"]}.json').exists(), t['id']
         c = {'id': rid, 'kind': 'typical', 'checked': ACC, **c}
-        (OUT / f'{rid}.json').write_text(json.dumps(c, ensure_ascii=False, indent=1))
-    (ROOT / 'data/web/curated.json').write_text(json.dumps(sorted(C)))
+        pages[rid] = json.dumps(c, ensure_ascii=False, indent=1)
+    for rid, text in pages.items():
+        (OUT / f'{rid}.json').write_text(text)
+    (ROOT / 'data/web/curated.json').write_text(json.dumps(sorted(C), separators=(',', ':')))
     # small index for the filter page: food tags per covered region
     (ROOT / 'data/web/curated_facets.json').write_text(json.dumps({'food_tags': FOOD_TAGS, 'regions': {
-        rid: {k: v for k, v in (('fd', c.get('foods')),) if v} for rid, c in C.items()}}, ensure_ascii=False))
+        rid: {k: v for k, v in (('fd', c.get('foods')),) if v} for rid, c in sorted(C.items())}}, ensure_ascii=False))
     print(f'{len(C)} curated regions written')

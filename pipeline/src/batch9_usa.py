@@ -5,6 +5,9 @@ law does say about labels goes in the Expert rules; the land and history come fr
 The start dates copied from the UC Davis dataset were wrong for several AVAs (publication, approval or amendment dates);
 they are set here from the "effective" line of each ruling. Safe to run again: every value is set, not appended.
 """
+if __name__ == '__main__':  # before the imports: these need packages the check may not have
+    from published import base_step
+    base_step(__file__)
 import json, pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]

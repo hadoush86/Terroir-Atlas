@@ -5,6 +5,9 @@ France (cahiers des charges):
   - specification version: "homologué par le décret n° ... du <date>" -> classification.spec_version.
 Only exact pattern matches are used; anything else stays null with a note. Run after build_fr_boundaries.py.
 """
+if __name__ == '__main__':  # before the imports: these need packages the check may not have
+    from published import base_step
+    base_step(__file__)
 import json
 import pathlib
 import re

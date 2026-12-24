@@ -3,6 +3,9 @@
 # build_regions.py rewrites every region file, so every later step must run after it.
 set -euo pipefail
 cd "$(dirname "$0")/.."
+# Stopped by default (24 Dec 2026): the later passes corrected these files, and this order does not run them again.
+# See pipeline/src/published.py for the routine rebuild and for how to run this one on purpose.
+[ "${TERROIR_FULL_REBUILD:-}" = "1" ] || { echo "stopped, nothing was changed: a full rebuild would put older text back on published pages; see pipeline/src/published.py" >&2; exit 1; }
 PY=.venv/bin/python
 $PY pipeline/src/build_countries.py
 $PY pipeline/src/build_regions.py          # EU eAmbrosia + NZ IPONZ + UK register (third countries)

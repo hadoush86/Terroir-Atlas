@@ -9,6 +9,9 @@ style only when an official text names that style for it:
   - data/web/facets.json   EU product categories (cat)
 Typical (planted) colours from data/typical are kept apart and labelled.
 """
+if __name__ == '__main__':  # before the imports: these need packages the check may not have
+    from published import base_step
+    base_step(__file__)
 import glob, json, os, re
 from collections import defaultdict
 

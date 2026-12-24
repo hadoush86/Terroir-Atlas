@@ -4,6 +4,9 @@ A grape page lists the areas whose rules name it: permitted, main or secondary g
 role lists. Steps that change those lists (the Italian article 2 trim, the single-document reads) run before this, so the
 back-links always follow the region records. Run before build_web.
 """
+if __name__ == '__main__':  # before the imports: these need packages the check may not have
+    from published import base_step
+    base_step(__file__)
 import json
 import pathlib
 
@@ -68,5 +71,5 @@ def main():
     print(f"grape back-links rebuilt: {changed} grape files changed")
 
 
-if __name__ == "__main__":
+if __name__ == '__main__':
     main()

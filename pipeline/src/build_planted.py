@@ -20,7 +20,7 @@ names['meunier'] = 'pinot-meunier'  # Champagne's name for Pinot Meunier (VIVC s
 import re
 for f in sorted((ROOT / 'data/curated').glob('*.json')):
     c = json.loads(f.read_text())
-    if c.get('kind') == 'legal':
+    if c.get('kind') == 'legal' or c['id'] == 'it-prosecco':  # Prosecco is listed below with its sourced share, as published
         continue
     for n in re.split(r'[,;()]| and ', c.get('grape', '')):
         gid = names.get(n.strip().lower())

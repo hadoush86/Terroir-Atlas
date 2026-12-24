@@ -1,6 +1,9 @@
 """Chile: the label terms "Andes", "Entre Cordilleras" and "Costa" of Decreto 464, art. 5 bis (LeyChile consolidated
 text in pipeline/raw/cl_sag/). Sets classification.label_term on each area the article lists, and on the Valle de
 Casablanca subregion (Costa). Keeps each file's trailing newline."""
+if __name__ == '__main__':  # before the imports: these need packages the check may not have
+    from published import base_step
+    base_step(__file__)
 import json
 import pathlib
 import re

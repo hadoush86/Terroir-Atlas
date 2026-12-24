@@ -3,6 +3,9 @@
 Content files are written and reviewed by the lead wine authority; every block carries its own sources. Run last in
 the data build (after link_eu_grapes.py), because build_regions.py rewrites region records.
 """
+if __name__ == '__main__':  # before the imports: these need packages the check may not have
+    from published import base_step
+    base_step(__file__)
 import json
 import pathlib
 
@@ -39,5 +42,5 @@ def main():
     print("content applied to", n, "regions")
 
 
-if __name__ == "__main__":
+if __name__ == '__main__':
     main()

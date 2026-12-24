@@ -5,6 +5,9 @@ Sources loaded in Phase 1:
 - IPONZ New Zealand GI register (official xlsx export).
 Writes data/regions/<id>.json and data/regions/index.json. Fails on any record from an excluded country.
 """
+if __name__ == '__main__':  # before the imports: these need packages the check may not have
+    from published import base_step
+    base_step(__file__)
 import datetime as dt
 import json
 import pathlib
@@ -237,5 +240,5 @@ def main():
     print(len(index), "regions;", dict(sorted(by.items())))
 
 
-if __name__ == "__main__":
+if __name__ == '__main__':
     main()

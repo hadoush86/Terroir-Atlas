@@ -4,6 +4,9 @@ Identity facts (prime name, berry colour, species, origin, DNA-confirmed parenta
 Wikidata supplies the candidate list and the common display label (secondary).
 VIVC synonym lists are stored as `source: vivc` and are NOT yet curated (see expert_review.md, section E).
 """
+if __name__ == '__main__':  # before the imports: these need packages the check may not have
+    from published import base_step
+    base_step(__file__)
 import json
 import pathlib
 import re
@@ -161,5 +164,5 @@ def main():
     print("grapes:", len(index), "| excluded (VIVC utilization not wine / unknown):", len(skipped))
 
 
-if __name__ == "__main__":
+if __name__ == '__main__':
     main()

@@ -8,6 +8,9 @@ Outputs:
   data/wines/<region>.json  loaded when a region page opens
   data/web/wines.json       {region: {s: styles, p: producers}}
 """
+if __name__ == '__main__':  # before the imports: these need packages the check may not have
+    from published import base_step
+    base_step(__file__)
 import json, glob, os, re, shutil, unicodedata, ast
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))

@@ -11,6 +11,9 @@ Idempotent: safe to run on already-corrected data. Driven by pipeline/config/aud
   7. rebuilds the grape -> region back-links and the grape index counts
 Run: python3 pipeline/src/audit_fixes.py
 """
+if __name__ == '__main__':  # before the imports: these need packages the check may not have
+    from published import base_step
+    base_step(__file__)
 import json, os, re, sys, unicodedata
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))

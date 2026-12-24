@@ -10,6 +10,9 @@ composition is not on file), the area is left without a basin and listed under "
 
 Config: pipeline/config/fr_basins.json. Writes data/derived/fr_basins.json. Run build_web.py regions() after.
 """
+if __name__ == '__main__':  # before the imports: these need packages the check may not have
+    from published import base_step
+    base_step(__file__)
 import json
 import pathlib
 import unicodedata

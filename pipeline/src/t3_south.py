@@ -3,6 +3,9 @@
 Gimblett Gravels is a trademark of its growers, not a registered geographical indication; the page says so. Walker Bay's marker
 stood in the bay itself and moves to Hermanus. Run after t2_south.py. Safe to run again: every value is set, not appended.
 """
+if __name__ == '__main__':  # before the imports: these need packages the check may not have
+    from published import base_step
+    base_step(__file__)
 import batch10_south as b10
 import batch13_england_canada as b13
 from batch9_usa import RULE

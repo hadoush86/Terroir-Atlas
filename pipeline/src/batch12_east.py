@@ -4,6 +4,9 @@ G holds areas without an EU rule book (Georgia keeps its own specifications, Leb
 R holds the EU areas; they go through the same steps as Batch 11. Also corrects “Obaideh”, which pointed to Chardonnay.
 Safe to run again: every value is set, not appended. Run after batch11_spain_italy and before build_curated.
 """
+if __name__ == '__main__':  # before the imports: these need packages the check may not have
+    from published import base_step
+    base_step(__file__)
 import json
 import batch8_portugal_greece as b8
 import batch11_spain_italy as b11

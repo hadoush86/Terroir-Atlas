@@ -3,6 +3,9 @@
 It uses the helpers of batch 13 (new_area, area, put). NEW holds areas that had no page yet: one approximate point each, no outline.
 Run after batch13_england_canada and before build_curated. Safe to run again: every value is set, not appended.
 """
+if __name__ == '__main__':  # before the imports: these need packages the check may not have
+    from published import base_step
+    base_step(__file__)
 import json
 import batch13_england_canada as b13
 from batch9_usa import ROOT, S, RULE, load

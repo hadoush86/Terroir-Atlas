@@ -4,14 +4,15 @@ A row about the region itself is a plain sourced row. Advice that a body gives f
 Austria) or for a grape in general keeps the "general guide" label and names that area in its first words.
 Where no official advice was found the row that was there stays; SEARCHED says where we looked. No prices.
 The page's own "checked" date is the day the whole page was read again, so it stays; each new row carries its own date.
-Rows changed by hand afterwards are not touched by other scripts; this one can be run again.
+The rows reach the pages through build_curated.py, which applies this file last. Change a row here, never in data/curated.
 
-Run: python3 pipeline/src/p4_gaps.py [page id ...]   (all pages when none is named)
+Run: python3 pipeline/src/p4_gaps.py [page id ...]   writes the producer lists in data/wines (all when none is named)
+     python3 pipeline/src/build_curated.py           writes the rows
 """
 import json, pathlib, sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
-CUR, WIN, WEB = ROOT / 'data/curated', ROOT / 'data/wines', ROOT / 'data/web'
+WIN, WEB = ROOT / 'data/wines', ROOT / 'data/web'
 ACC = '2026-12-23'
 
 
@@ -198,10 +199,11 @@ TIER1 = {
     'us-walla-walla-valley': {'age': wide('General guide for Washington State wine: it depends on the year. The official notes gave the structured wines of 2007 about ten years. No figure is given for Walla Walla alone.', S('https://www.washingtonwine.org/resource/vintages-30-year-overview/', 'Vintages: 40-year overview', 'Washington State Wine Commission')), 'decant': decant_grape('Merlot', 'Cabernet Franc', 'Cabernet Sauvignon', 'Syrah')},
     'za-swartland': {'decant': wide('General guide for South African wine: an aged wine can be decanted to leave its deposit behind. No time is given.', WOSA)},
 }
-_old = lambda i, k: json.loads((CUR / f'{i}.json').read_text('utf8'))[k]
-TIER1['fr-anjou']['age'] = local('Drink it young. Reds are best within three years.', *[s for s in _old('fr-anjou', 'age')['src'] if s['publisher'].startswith('INAO')], S('https://www.vinsdeloire.fr/en/loire-wines/anjou', 'Anjou', 'InterLoire (Vins de Loire)'))
+# sources that already stood under these rows (read 2026-12-22), written out so that this file does not read its own output
+SEEN = lambda url, title, publisher: dict(S(url, title, publisher), accessed='2026-12-22')
+TIER1['fr-anjou']['age'] = local('Drink it young. Reds are best within three years.', SEEN('https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5342', 'Cahier des charges: Anjou', "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia"), S('https://www.vinsdeloire.fr/en/loire-wines/anjou', 'Anjou', 'InterLoire (Vins de Loire)'))
 VILLANY = S('https://winesofhungary.hu/grape-varieties/black-grape-varieties-red-wine-styles/villanyi-franc', 'Villányi Franc', 'Wines of Hungary')
-TIER1['hu-villany']['age'] = local('Young Portugieser: within a couple of years. The best Villányi Franc can go on developing for 10–15 years.', *[s for s in _old('hu-villany', 'age')['src'] if s['url'] != VILLANY['url']], VILLANY)
+TIER1['hu-villany']['age'] = local('Young Portugieser: within a couple of years. The best Villányi Franc can go on developing for 10–15 years.', SEEN('https://bor.hu/en/portugieser/', 'Portugieser', 'Wines of Hungary (bor.hu, Hungarian wine marketing agency)'), SEEN('https://boraszat.kormany.hu/download/6/6c/62000/VILL%C3%81NY_term%C3%A9kle%C3%ADr%C3%A1s%205-v%C3%A1ltozat%20kn.pdf', 'Villány: product specification, version 5, for grapes picked after 1 August 2019 (in Hungarian)', 'Ministry of Agriculture of Hungary'), VILLANY)
 for _i, _r in TIER1.items(): ROWS.setdefault(_i, {}).update(_r)
 
 for _k, _d in {
@@ -267,9 +269,9 @@ DWI_RI = S('https://www.winesofgermany.com/our-wine/grape-varieties/grape-variet
 BIVB_AGE = S('https://www.bourgogne-wines.com/food-and-wine-combinations/choosing-and-serving-wine/vintages/when-should-one-drink-a-wine,3347,16882.html', 'The best date for uncorking my Bourgogne wine', 'BIVB, bourgogne-wines.com')
 VPT = S('https://winesofportugal.com/documents/173/BROCHURA_EN_2022_01_WEB.pdf', 'Wines of Portugal, brochure (January 2022)', 'ViniPortugal (Wines of Portugal)')
 NVC = S('https://www.vinarskecentrum.cz/o-vine/skladovani-a-degustace', 'Storing and tasting wine (in Czech)', 'National Wine Centre, Valtice')
-NZ_PN = [s for s in _old('nz-martinborough', 'age')['src'] if s['publisher'].startswith('New Zealand')][0]
-NZ_HB = [s for s in _old('nz-hawke-s-bay', 'age')['src'] if s['publisher'].startswith('New Zealand')][0]
-VAUD = [s for s in _old('ch-lavaux', 'age')['src'] if s['publisher'].startswith('Vaud')][0]
+NZ_PN = SEEN('https://www.nzwine.com/en/winestyles/pinot-noir/', 'Pinot Noir', 'New Zealand Winegrowers')
+NZ_HB = SEEN('https://www.nzwine.com/media/5ucfksng/hawkes-bay.pdf', 'Hawke’s Bay fact sheet', 'New Zealand Winegrowers')
+VAUD = SEEN('https://www.vaud.ch/en/tourism/activites/dezaley-grand-cru-aoc', 'Dézaley Grand Cru AOC', 'Vaud tourism office')
 AT_AIR = ROWS['at-kamptal']['decant']; AU_AIR = 'General guide for Australian wine: about 30 to 60 minutes in a decanter for young, heavier reds{}. Delicate older wines need less; taste first.'
 ZA_AIR = ROWS['za-swartland']['decant']; BU_AIR = 'General guide for Burgundy: decanting is optional. A very young or closed wine can spend a couple of hours in a wide carafe. Decant an old wine just before you taste it.'
 
@@ -422,26 +424,28 @@ def save(p, d, web=False):
     p.write_text(json.dumps(d, ensure_ascii=False, separators=(',', ':')) if web else json.dumps(d, ensure_ascii=False, indent=1), encoding='utf8')
 
 
-def main():
-    n = 0; only = set(sys.argv[1:])
+def apply(C):
+    """Put these rows and the producer notes on the curated pages; build_curated.py calls this last."""
     for i, rows in ROWS.items():
-        if only and i not in only: continue
-        p = CUR / f'{i}.json'; d = json.loads(p.read_text('utf8'))
-        for k, v in rows.items(): d[k] = v; n += 1
-        save(p, d)
+        C[i].update(rows)
+    for i, x in PRODUCERS.items():
+        if i in C:
+            C[i]['producers'] = {'tiers': (C[i].get('producers') or {}).get('tiers') or [], 'note': x['tiers']}
+
+
+def main():
+    """The producer lists in data/wines and their counts. The curated rows are written by build_curated.py."""
+    only = set(sys.argv[1:]); n = 0
     ip = WEB / 'wines.json'; ix = json.loads(ip.read_text('utf8'))
     for i, x in PRODUCERS.items():
         if only and i not in only: continue
         p = WIN / f'{i}.json'; w = json.loads(p.read_text('utf8')) if p.exists() else {'id': i}
         w['producers'] = {'list': [{'name': nm, 'website': web, 'photo': None, 'source': {k: s[k] for k in ('url', 'title', 'publisher', 'accessed')}} for nm, s, web in x['list']],
                           'selection_note': x['selection'], 'note': x.get('note')}
-        p.write_text(json.dumps(w, ensure_ascii=False, separators=(',', ':')), encoding='utf8')
-        ix[i] = {'s': len((w.get('styles') or {}).get('list') or []), 'p': len(x['list'])}
-        c = CUR / f'{i}.json'
-        if c.exists():
-            d = json.loads(c.read_text('utf8')); d['producers'] = {'tiers': (d.get('producers') or {}).get('tiers') or [], 'note': x['tiers']}; save(c, d)
+        save(p, w, True)
+        ix[i] = {'s': len((w.get('styles') or {}).get('list') or []), 'p': len(x['list'])}; n += 1
     save(ip, ix, True)
-    print(n, 'rows written')
+    print(n, 'producer lists written')
 
 
 if __name__ == '__main__': main()

@@ -4,6 +4,9 @@ NEW holds areas that had no page yet. Each one is a single approximate point (Ge
 A is every area of the batch: history, land, rules and search names. Safe to run again: every value is set, not appended.
 Run after batch12_east and before build_curated.
 """
+if __name__ == '__main__':  # before the imports: these need packages the check may not have
+    from published import base_step
+    base_step(__file__)
 import json
 from batch9_usa import ROOT, S, RULE, load
 import batch8_portugal_greece as b8

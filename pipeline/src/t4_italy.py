@@ -4,6 +4,9 @@ Run after t4_france.py and before build_curated.py. Safe to run again: every val
 The wine and land texts stay as they are: clear English from pipeline/text/clean (see clean_english.py).
 The official documents are the Italian single documents in the EU register (2014); each names the decrees that made the DOC and DOCG.
 """
+if __name__ == '__main__':  # before the imports: these need packages the check may not have
+    from published import base_step
+    base_step(__file__)
 import batch11_spain_italy as b11
 import batch15_france_italy as b15
 import t3_france as f3

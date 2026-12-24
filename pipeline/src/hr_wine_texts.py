@@ -2,6 +2,9 @@
 only the line "ZOI - zaštićena oznaka izvornosti" (audit 15 Dec 2026). Reads the section from
 pipeline/raw/hr_sd/hr_wine_desc.json (eAmbrosia PDFs) and its English from pipeline/config/hr_wine_text_en.json,
 translated by the AI assistant that built this dataset; the Croatian original is kept and shown with it."""
+if __name__ == '__main__':  # before the imports: these need packages the check may not have
+    from published import base_step
+    base_step(__file__)
 import glob, json, os
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))

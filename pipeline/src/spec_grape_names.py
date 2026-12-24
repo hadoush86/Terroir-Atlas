@@ -7,6 +7,9 @@ shows the specification's name first and the international (VIVC display) name a
 permitted list itself; a name is only kept when it resolves to a variety that is already on that list.
 Run: python pipeline/src/spec_grape_names.py
 """
+if __name__ == '__main__':  # before the imports: these need packages the check may not have
+    from published import base_step
+    base_step(__file__)
 import csv, json, re
 from pathlib import Path
 
@@ -60,5 +63,5 @@ def main():
     print("regions with specification grape names:", n_reg, "names:", n_names)
 
 
-if __name__ == "__main__":
+if __name__ == '__main__':
     main()

@@ -1,0 +1,96 @@
+"""Rebuild gate: a rebuild must leave every published page exactly as it is. Runs on a scratch copy, never on the repository.
+
+1. The routine rebuild and every other text step that is safe to repeat run for real, in a row; every page file must
+   come out byte for byte as published.
+2. The first-pass steps (region, wine, sommelier files) must refuse to run, see pipeline/src/published.py.
+A page corrected only in data/, or only in its source, fails here: the next rebuild would bring the older text back.
+It cannot see a page whose source and data were both put back; tests/page_lock.py does that.
+
+Run: python3 tests/rebuild_gate.py
+"""
+import json, os, pathlib, shutil, subprocess, sys, tempfile
+
+ROOT = pathlib.Path(__file__).resolve().parents[1]
+ROUTINE = ['build_curated', 'p4_gaps', 'build_grape_guides', 'build_planted']
+SAFE = """batch5_italy batch6_france batch7_germany_austria batch8_portugal_greece batch11_spain_italy t3_france t3_italy t3_spain t3_marino
+t3_leftovers t3_land t3_rhone t3_rules t4_france muscadet_subareas english_search_names colour_labels ro_labels clean_english official_colours
+main_grapes_eu grape_codes_fix p3_pins p5_labels p6_pins_langhe p7_island_pins p8_minors vintage_notes rule_notes ge_styles at_dac fr_tiers
+it_tiers pt_tiers build_country_grapes""".split()
+# at least these must refuse; every other step that carries the stop is checked too
+MUST_REFUSE = {'build_wines', 'spec_sommelier', 'build_regions', 'build_grapes', 'data_gaps', 'add_es_us_au', 'spec_grape_names', 'it_disciplinari', 'audit_fixes'}
+SKIP_DIRS = {'data/web/tiles', 'data/web/thumbs', 'data/tiles', 'data/boundaries', 'data/sources'}
+
+
+def copy(dst):
+    for top in ('pipeline/src', 'pipeline/config', 'pipeline/content', 'pipeline/text', 'tools', 'data'):
+        for d, dirs, files in os.walk(ROOT / top):
+            rel = os.path.relpath(d, ROOT)
+            (dst / rel).mkdir(parents=True, exist_ok=True)
+            for x in list(dirs):
+                if x == '__pycache__': dirs.remove(x)
+                elif f'{rel}/{x}' in SKIP_DIRS: dirs.remove(x); os.symlink(ROOT / rel / x, dst / rel / x)
+            for f in files:
+                shutil.copyfile(f'{d}/{f}', dst / rel / f)
+    os.symlink(ROOT / 'pipeline/raw', dst / 'pipeline/raw')  # read only: no step listed here writes to it, and main() checks
+
+
+def newest(root):
+    return max((os.stat(os.path.join(d, f)).st_mtime_ns for d, _, files in os.walk(root) for f in files), default=0)
+
+
+def snapshot(root):
+    out = {}
+    for d, dirs, files in os.walk(root / 'data'):
+        dirs[:] = [x for x in dirs if not os.path.islink(f'{d}/{x}')]
+        for f in files:
+            if f.endswith('.json'):
+                out[os.path.relpath(f'{d}/{f}', root)] = pathlib.Path(d, f).read_bytes()
+    return out
+
+
+def first_change(a, b, at=''):
+    if isinstance(a, dict) and isinstance(b, dict):
+        for k in {**a, **b}:
+            if a.get(k) != b.get(k):
+                return first_change(a.get(k), b.get(k), f'{at}.{k}')
+    return f'{at}: now {json.dumps(a, ensure_ascii=False)[:110]} / after a rebuild {json.dumps(b, ensure_ascii=False)[:110]}'
+
+
+def compare(step, now, after, bad):
+    diff = sorted(k for k in {**now, **after} if now.get(k) != after.get(k))
+    if diff:
+        bad.append(f'{step} would change {len(diff)} published files:')
+        for k in diff[:6]:
+            if k not in after: bad.append(f'    {k}: would be deleted')
+            elif k not in now: bad.append(f'    {k}: would be added')
+            else: bad.append(f'    {k}{first_change(json.loads(now[k]), json.loads(after[k]))}')
+    return bool(diff)
+
+
+def main():
+    env = {k: v for k, v in os.environ.items() if k != 'TERROIR_FULL_REBUILD'}
+    env['PYTHONDONTWRITEBYTECODE'] = '1'
+    bad = []; raw0 = newest(ROOT / 'pipeline/raw')
+    stopped = {p.stem for p in (ROOT / 'pipeline/src').glob('*.py') if 'base_step(__file__)' in p.read_text('utf8')}
+    for s in sorted(MUST_REFUSE - stopped): bad.append(f'{s}.py has lost its stop (pipeline/src/published.py)')
+    with tempfile.TemporaryDirectory(prefix='rebuild-gate-') as tmp:
+        tmp = pathlib.Path(tmp); copy(tmp)
+        now = snapshot(tmp)
+        for s in ROUTINE + SAFE + sorted(stopped):  # all in a row, as a rebuild would
+            r = subprocess.run([sys.executable, f'pipeline/src/{s}.py'], cwd=tmp, env=env, capture_output=True, text=True, timeout=120)
+            if s in stopped and (r.returncode == 0 or 'stopped, nothing was changed' not in r.stderr):
+                bad.append(f'{s}.py did not refuse to run')
+            elif s not in stopped and r.returncode:
+                bad.append(f'{s}.py failed: {(r.stderr.strip().splitlines() or ["no message"])[-1][:200]}')
+            if s in ROUTINE:
+                after = snapshot(tmp)
+                if compare(f'{s}.py', now, after, bad): now = after
+        compare('the other steps, run after them,', now, snapshot(tmp), bad)
+    if newest(ROOT / 'pipeline/raw') != raw0: bad.append('a step wrote into pipeline/raw')
+    if bad:
+        print('rebuild gate FAILED: a rebuild would not give the published pages', *bad, sep='\n'); sys.exit(1)
+    print(f'rebuild gate: {len(ROUTINE + SAFE)} steps rerun on a copy, all {len(now)} files as published; {len(stopped)} first-pass steps refuse to run')
+
+
+if __name__ == '__main__':
+    main()

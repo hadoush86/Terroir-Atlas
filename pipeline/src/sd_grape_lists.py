@@ -8,6 +8,9 @@ words are kept as unresolved names. Only areas with no grape list at all are tou
 
 Input: pipeline/raw/specs/<register id>_sd0.txt (fetched from the eAmbrosia public API).
 """
+if __name__ == '__main__':  # before the imports: these need packages the check may not have
+    from published import base_step
+    base_step(__file__)
 import json
 import pathlib
 import re

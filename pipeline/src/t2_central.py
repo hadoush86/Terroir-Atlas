@@ -3,6 +3,9 @@
 Two Swiss areas (no EU document) and one leading region each for Luxembourg, Slovenia, Czechia, Slovakia, Cyprus and Bulgaria.
 Run after t2_south.py. Safe to run again: every value is set, not appended.
 """
+if __name__ == '__main__':  # before the imports: these need packages the check may not have
+    from published import base_step
+    base_step(__file__)
 import json
 import re
 

@@ -6,6 +6,9 @@ when of the varieties it fits exactly one is already on the area's list (the nam
 already listed). The specification's own spelling is kept in spec_names, so the panel shows it with the international
 name beside it. Everything else stays unresolved, with the reason in plain words.
 """
+if __name__ == '__main__':  # before the imports: these need packages the check may not have
+    from published import base_step
+    base_step(__file__)
 import json
 import pathlib
 import re

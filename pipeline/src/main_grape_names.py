@@ -5,6 +5,9 @@ NAMES holds only clear cases: an abbreviation, a printing slip or a transliterat
 A name is matched only when its variety is already on that page's list of permitted grapes, so no grape is ever added
 to a page. Matched grapes go to the end of the main list. Lines that are not grape names (file numbers, headings) are
 dropped from the "could not be matched" list. Re-runnable: a second run changes nothing."""
+if __name__ == '__main__':  # before the imports: these need packages the check may not have
+    from published import base_step
+    base_step(__file__)
 import json, pathlib, re
 
 R = pathlib.Path(__file__).resolve().parents[2] / 'data' / 'regions'
@@ -64,4 +67,5 @@ def main():
         if new: added[c] = added.get(c, 0) + 1
     print('main grape names repaired on pages:', pages, '; grapes added to the main list on:', added)
 
-if __name__ == '__main__': main()
+if __name__ == '__main__':
+    main()

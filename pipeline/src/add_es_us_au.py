@@ -14,6 +14,9 @@ Sources (all saved under pipeline/raw/, see the meta.json next to each):
   only, Wikidata coordinates of the place a GI region is named after (pipeline/raw/au_gi/wikidata_places.json).
 Nothing is estimated: where a source has no value the record says so.
 """
+if __name__ == '__main__':  # before the imports: these need packages the check may not have
+    from published import base_step
+    base_step(__file__)
 import csv
 import datetime as dt
 import json
@@ -672,5 +675,5 @@ def main():
           "| ES official texts:", sum(1 for r in recs if r["country"] == "ES" and r.get("official_texts")))
 
 
-if __name__ == "__main__":
+if __name__ == '__main__':
     main()
