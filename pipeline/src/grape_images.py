@@ -49,6 +49,10 @@ REJECTED = json.loads((Path(__file__).resolve().parents[1] / "raw/commons/grape_
 KIND_FIX = {"agawam": "illustration", "aligote": "illustration", "roussanne": "illustration"}
 
 
+# file pages opened one by one: a bunch of the grape is in view, the page names the variety, the licence is open
+REVIEWED = json.loads((Path(__file__).resolve().parents[1] / "raw/commons/reviewed_files.json").read_text())
+
+
 def plain(s):
     s = re.sub(r"<[^>]+>", "", s or "")
     # UTF-8 that was read as Latin-1 somewhere upstream ("Îµ..." for "ε..."): decode those runs once more
@@ -261,7 +265,7 @@ def main():
     wd = {k: v for k, v in json.load(open(RAW / "grape_files.json")).items() if k in G and k not in EXCLUDE}
     J, Pl, S, W, K = jki(G), plates(G), searched(G), wikipedia(), categorised(G)
     Dr = {k: v for k, v in json.loads((RAW / "drawings.json").read_text()).items() if k in G} if (RAW / "drawings.json").exists() else {}
-    info = imageinfo(set(wd.values()) | set(J.values()) | set(Pl.values()) | set(S.values()) | set(W.values()) | set(K.values())
+    info = imageinfo(set(REVIEWED.values()) | set(wd.values()) | set(J.values()) | set(Pl.values()) | set(S.values()) | set(W.values()) | set(K.values())
                      | {v["file"] for v in Dr.values()})
     man, skipped, why = {}, {}, {}
 
@@ -277,7 +281,7 @@ def main():
         return ii, None
 
     for k in sorted(G):
-        cands = []
+        cands = [(REVIEWED[k], "photo", "Commons, file looked at and chosen by hand")] if k in REVIEWED else []
         if k in J: cands.append((J[k], "photo", "JKI reference collection photo (VIVC)"))
         if k in wd and kind(wd[k], (info.get(wd[k]) or {}).get("extmetadata", {})) == "photo": cands.append((wd[k], "photo", "Wikidata image"))
         if k in S: cands.append((S[k], "photo", "Commons search, title names the variety"))
@@ -302,6 +306,18 @@ def main():
                                                               ensure_ascii=False, indent=1, sort_keys=True))
     from collections import Counter
     print("pictures:", len(man), "of", len(G), Counter(v["via"] for v in man.values()), Counter(v["kind"] for v in man.values()))
+
+
+def add_reviewed():
+    """Put only the hand-chosen files into the manifest. A full run would undo the corrections made in the manifest since."""
+    info, man = json.loads((RAW / "commons_imageinfo.json").read_text()), json.loads(MANIFEST.read_text())
+    for k, f in REVIEWED.items():
+        ii = info[f]
+        assert FREE.match(ii["extmetadata"]["LicenseShortName"]["value"]), f
+        man[k] = {**entry(ii, f, "photo"), "via": "Commons, file looked at and chosen by hand"}
+    MANIFEST.write_text(json.dumps(man, ensure_ascii=False, separators=(",", ":"), sort_keys=True))
+    split_manifest()
+    print("pictures:", len(man), "hand-chosen:", len(REVIEWED))
 
 
 def bucket(gid):
@@ -329,5 +345,7 @@ def split_manifest():
 if __name__ == "__main__":
     if "--split-only" in sys.argv:
         split_manifest()
+    elif "--reviewed" in sys.argv:
+        add_reviewed()
     else:
         main()

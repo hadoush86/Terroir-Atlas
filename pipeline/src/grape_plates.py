@@ -71,13 +71,14 @@ def size(gid):
 
 def main():
     files, every = {}, {}
+    photos = {k for k in json.loads((ROOT / "data/web/grape_images.json").read_text())}   # a grape with a picture needs no painting
     for gid, (traits, sources) in sorted(G.items()):
         e = {"t": traits, "s": [{"for": f.split(), "name": n, "url": u, "checked": D} for f, n, u in sources]}
         if gid in SKIN:
             colour, name, url = SKIN[gid]
             e["skin"] = {"colour": colour, "name": name, "url": url, "checked": D}
         every[gid] = dict(e)
-        if size(gid):
+        if size(gid) and gid not in photos:
             files.setdefault(bucket(gid), {})[gid] = {"pic": size(gid), **e}
     OUT.mkdir(exist_ok=True)
     for old in OUT.glob("*.json"):
