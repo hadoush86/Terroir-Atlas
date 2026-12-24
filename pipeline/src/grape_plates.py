@@ -19,7 +19,6 @@ G={
 'parellada':(dict(leaf=7,blade='round',lobes=5,cut=2,teeth=3,bunch=8,wings=1,berry=5,shape='round'),[('leaf bunch berry',*PG('Parellada'))]),
 'chambourcin':(dict(blade='round',lobes=3,sinus='open',teeth=7,bunch=6,berry=5,shape='round'),[('leaf bunch berry',*PG('Chambourcin'))]),
 'godello':(dict(leaf=6,blade='pentagonal',lobes=5,cut=3,sinus='open',teeth=5,bunch=4,form='conical',wings=1.5,dense=7,berry=3,shape='short oval'),[('leaf bunch berry','Spanish Ministry of Agriculture, variety sheet','https://servicio.mapa.gob.es/ministerio/pags/exposiciones/vid/www/imagenes/pdf/GODELLO.pdf'),('bunch','Madrid Region, El Encín vine collection','https://www.comunidad.madrid/info/coleccion-vid/esp080-bgvcam1666')]),
-'loureiro-blanco':(dict(leaf=5,blade='pentagonal',lobes=5,bunch=5,form='conical',wings=1.5,dense=5,berry=5,shape='round'),[('leaf bunch berry','Portuguese vine and wine institute (IVV)','https://www.ivv.gov.pt/casta/loureiro/')]),
 'vidiano':(dict(leaf=5,blade='pentagonal',lobes=5,cut=4,bunch=6,form='cylindrical',dense=6,berry=4,shape='oval'),[('leaf bunch berry','Agricultural University of Athens, thesis (Daskalaki)','http://dspace.aua.gr/xmlui/bitstream/handle/10329/8224/Daskalaki%20E.pdf?sequence=3')]),
 'cayuga-white':(dict(bunch=6,form='cylindrical',dense=5,berry=6,shape='short oval'),[('bunch berry','Cornell University, New York State Agricultural Experiment Station bulletin','https://blogs.cornell.edu/grapes/files/2024/09/cayuga_white.pdf')]),
 'blanc-du-bois':(dict(leaf=3,blade='pentagonal',dense=5,berry=5,shape='round'),[('leaf bunch berry','University of Florida IFAS, Circular S-340 (1987)','https://vintagetexas.com/wp-content/uploads/2019/08/Blanc-Du-Bois-circularS-340-1987.pdf')]),
@@ -43,6 +42,14 @@ G={
 # Berry colour used on the plate where a national wine body and VIVC disagree (the page shows both).
 INV=('National Institute of Viticulture (INV), Argentina, vineyard yearbook 2016','https://argentina.gob.ar/sites/default/files/anuario_superficie_2016_compaginado.pdf')
 SKIN={'cereza':('rose',*INV),'criolla-grande-sanjuanina':('rose',*INV)}
+
+
+# Larger groups read from one structured official source: {grape: {"t": traits, "s": sources}} per file.
+for f in sorted((ROOT / "pipeline/raw/grape_plates").glob("*.json")):
+    for gid, e in json.loads(f.read_text()).items():
+        if gid in G and G[gid][0]:
+            continue   # read by hand above
+        G[gid] = (e["t"], [(" ".join(x["for"]), x["name"], x["url"]) for x in e["s"]])
 
 
 def bucket(gid):

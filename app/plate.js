@@ -9,11 +9,11 @@ export const TYPICAL = { leaf: 5, blade: 'pentagonal', lobes: 5, cut: 5, sinus: 
 export const TRAITS = Object.keys(TYPICAL);
 export const LEAF_TRAITS = ['leaf', 'blade', 'lobes', 'cut', 'sinus', 'teeth'], BUNCH_TRAITS = ['bunch', 'form', 'wings', 'dense'], BERRY_TRAITS = ['berry', 'shape'];
 // width : length of a berry
-export const SHAPES = { flat: 1.1, round: 1, 'short oval': .9, oval: .8, long: .66 };
+export const SHAPES = { flat: 1.1, round: 1, 'short oval': .9, 'blunt oval': .88, 'egg-shaped': .84, oval: .8, long: .66 };
 // reach of the four lobe tips on each side (middle, upper, lower, base) for each blade shape
 export const BLADES = { pentagonal: [1, .9, .74, .6], round: [.96, .93, .86, .72], wedge: [1, .92, .6, .46], heart: [1, .82, .72, .62], kidney: [.84, .96, .88, .7] };
 export const FORMS = ['cylindrical', 'conical', 'funnel'];
-export const SINUS = ['wide', 'open', 'closed', 'overlapping'];
+export const SINUS = ['wide', 'open', 'narrow', 'closed', 'overlapping'];
 
 // Berry skins: light, body, shade, line, bloom (the pale film on ripe berries)
 const SKIN = {
@@ -49,7 +49,7 @@ function leaf(t, rnd, size) {
   // lobe tips [angle, reach] and the notches between them [angle, reach]; a leaf with fewer lobes has shallower notches
   const up = n === 1 ? .04 : n === 3 ? mix(.12, .42, deep) : mix(.16, .62, deep);
   const low = n <= 3 ? .03 : mix(.08, .46, deep), extra = n === 7 ? mix(.1, .3, deep) : 0;
-  const pet = { wide: 52, open: 26, closed: 9, overlapping: 3 }[t.sinus];
+  const pet = { wide: 52, open: 26, narrow: 16, closed: 9, overlapping: 3 }[t.sinus];
   const side = s => {
     const j = () => (rnd() - .5);
     const T = [[0, B[0]], [s * (54 + 3 * j()), B[1] + .03 * j()], [s * (103 + 4 * j()), B[2] + .03 * j()], [s * (146 + 3 * j()), B[3]]];
@@ -135,7 +135,7 @@ function bunch(t, rnd) {
   const parts = [{ x: 0, y: 0, len, prof, tilt: 0 }];
   const wing = (s, k, y) => { const l = len * k; parts.push({ x: s * wide * .62, y, len: l, tilt: s * 21, prof: u => l * .3 * (1 - .55 * u) * Math.sqrt(clamp(u / .12, 0, 1)) * Math.sqrt(clamp((1 - u) / .15, 0, 1)) }); };
   const s0 = rnd() < .5 ? -1 : 1;
-  const wn = t.wings === 1.5 ? (rnd() < .5 ? 1 : 2) : t.wings;                    // 1.5 = "one or two wings"
+  const wn = t.wings === 1.5 ? (rnd() < .5 ? 1 : 2) : Math.floor(t.wings);        // 1.5 = "one or two wings", 3.5 = "three or four"
   if (wn >= 1) wing(s0, .4, len * .02);
   if (wn >= 2) wing(-s0, .32, len * .05);
   if (wn >= 3) wing(s0, .26, len * .2);
@@ -221,14 +221,14 @@ const SAY = {
   blade: v => ({ pentagonal: 'five-sided blade', round: 'round blade', wedge: 'wedge-shaped blade', heart: 'heart-shaped blade', kidney: 'kidney-shaped blade' }[v]),
   lobes: v => v === 1 ? 'no lobes' : `${{ 3: 'three', 5: 'five', 7: 'seven' }[v]} lobes`,
   cut: v => v <= 3 ? 'shallow cuts between the lobes' : v <= 5 ? 'medium-deep cuts between the lobes' : 'deep cuts between the lobes',
-  sinus: v => `${v} gap where the stalk joins`,
+  sinus: v => v === 'overlapping' ? 'lobes overlapping where the stalk joins' : `${v} gap where the stalk joins`,
   teeth: v => v <= 3 ? 'short teeth' : v <= 5 ? 'medium teeth' : 'long teeth',
   bunch: v => `${size(v)} bunch`,
   form: v => ({ cylindrical: 'cylindrical shape', conical: 'conical shape', funnel: 'funnel shape' }[v]),
-  wings: v => v === 0 ? 'no wings' : v === 1 ? 'one wing' : v === 1.5 ? 'one or two wings' : `${{ 2: 'two', 3: 'three' }[v]} wings`,
+  wings: v => v === 0 ? 'no wings' : v === 1 ? 'one wing' : v === 1.5 ? 'one or two wings' : v === 3.5 ? 'three or four wings' : `${{ 2: 'two', 3: 'three' }[v]} wings`,
   dense: v => v <= 3 ? 'loosely packed' : v < 5 ? 'fairly loosely packed' : v === 5 ? 'medium density' : v < 7 ? 'fairly densely packed' : 'densely packed',
   berry: v => `${size(v)} berries`,
-  shape: v => ({ flat: 'slightly flattened', round: 'round', 'short oval': 'short oval', oval: 'oval', long: 'long oval' }[v]),
+  shape: v => ({ flat: 'slightly flattened', round: 'round', 'short oval': 'short oval', 'blunt oval': 'blunt oval', 'egg-shaped': 'egg-shaped', oval: 'oval', long: 'long oval' }[v]),
 };
 const PLAIN = { leaf: 'leaf size', blade: 'leaf outline', lobes: 'number of lobes', cut: 'depth of the lobes', sinus: 'gap at the leaf stalk', teeth: 'leaf teeth', bunch: 'bunch size', form: 'bunch shape', wings: 'bunch wings', dense: 'how tightly the berries sit', berry: 'berry size', shape: 'berry shape' };
 export const listed = (own, keys) => keys.filter(k => own?.[k] !== undefined).map(k => SAY[k](own[k]));

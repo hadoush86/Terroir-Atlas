@@ -7,7 +7,7 @@ const root = new URL('../', import.meta.url), read = p => JSON.parse(fs.readFile
 const list = o => Array.isArray(o) ? o : Object.keys(o);
 const scale = v => Number.isFinite(v) && v >= 1 && v <= 9;
 const OK = { leaf: scale, cut: scale, teeth: scale, bunch: scale, dense: scale, berry: scale, blade: v => list(BLADES).includes(v), lobes: v => [1, 3, 5, 7].includes(v),
-  sinus: v => list(SINUS).includes(v), form: v => list(FORMS).includes(v), wings: v => [0, 1, 1.5, 2, 3].includes(v), shape: v => list(SHAPES).includes(v) };
+  sinus: v => list(SINUS).includes(v), form: v => list(FORMS).includes(v), wings: v => [0, 1, 1.5, 2, 3, 3.5].includes(v), shape: v => list(SHAPES).includes(v) };
 const PART = { leaf: LEAF_TRAITS, bunch: BUNCH_TRAITS, berry: BERRY_TRAITS };
 const COLOURS = ['blanc', 'noir', 'rouge', 'rose', 'gris'];
 const bad = [], drawn = new Map(), n = { all: 0, part: 0, none: 0 };
