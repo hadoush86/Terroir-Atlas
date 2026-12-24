@@ -4089,6 +4089,135 @@ C['it-custoza'] = {
     'producers': NO_TIERS8('Custoza'),
 }
 
+# ---------------------------------------------------------------- Tier 5, first nine: Bordeaux and Côte-Rôtie (24 Dec 2026)
+import t5_bordeaux_rhone as t5f
+import p4_gaps
+import p4_rows
+BX_G = lambda text, *src: {'text': f'General guide for Bordeaux wine: {text}', 'src': list(src), 'general': True}
+BX_RED_T = BX_G('structured reds and reds to keep at 16–18 °C, light reds at 13–15 °C.', t5f.SERVE)
+BX_BOTH_T = BX_G('structured reds at 16–18 °C, light reds at 13–15 °C, dry whites at 8–12 °C.', t5f.SERVE)
+BX_RED_GL = BX_G('a big glass with a round bowl that narrows at the rim.', t5f.SERVE)
+BX_BOTH_GL = BX_G('for reds, a big glass with a round bowl that narrows at the rim. For dry whites, a slimmer one with a gentle curve.', t5f.SERVE)
+BX_AGE = 'elegant, complex reds keep 10, 15 or even 20 years.'
+BX_RED_F = BX_G('structured reds go with burgers, stews, red meat and firm fish.', t5f.STYLES)
+BX_BOTH_F = BX_G('structured reds go with stews, red meat and firm fish. Dry whites go with seafood, grilled fish, poultry and risotto.', t5f.STYLES)
+BX_DEC = p4_gaps.wide(p4_gaps.BORDEAUX_DECANT, p4_gaps.CIVB)
+C1855_NOTE = lambda n: {'tiers': [], 'note': f'{n} Five of them are listed under “Producers to know” in Expert view. That is a selection, not a ranking.'}
+for _r in ('fr-margaux', 'fr-saint-julien', 'fr-saint-estephe', 'fr-haut-medoc', 'fr-medoc'):
+    C[_r] = {'checked': '2026-12-24', 'colour': 'Red only', 'grape': 'Cabernet Sauvignon, Merlot', 'temp': BX_RED_T, 'glass': BX_RED_GL, 'decant': BX_DEC, 'food': BX_RED_F, 'foods': ['meat', 'seafood']}
+
+C['fr-margaux'].update({
+    'wine': 'Margaux', 'say': SAY4('Margaux', '/maʁɡo/', 'mar-GOH', 'Margaux_AOC', 'Margaux AOC'),
+    'taste': {'text': 'Fruity and delicate, with smooth tannins.', 'src': [t5f.MA_CV]},
+    'style': {'text': 'Dry red with an intense colour and a certain finesse. Made to keep.', 'src': [t5f.MA_CC]},
+    'grapes': {'text': 'Cabernet Sauvignon is close to 60% of the vines, with Merlot second. Cabernet Franc, Petit Verdot, Malbec and Carmenère are also allowed.', 'src': [t5f.MA_CC, t5f.MA_CV]},
+    'levels': {'text': 'One protected name. On top of it, 21 estates are Grands Crus Classés in the 1855 list, which ranks estates and not land.', 'src': [t5f.MA_CV, t5f.C1855]},
+    'area': {'text': 'Four villages on the left bank of the Gironde, about 1,500 hectares. The vines stand on low terraces of deep gravel that drain fast.', 'src': [t5f.MA_CC, t5f.MA_CV]},
+    'age': {'text': 'Made to keep for a long time, says the rule book, which gives no number of years. A general guide for Bordeaux wine: ' + BX_AGE, 'src': [t5f.MA_CC, t5f.STYLES], 'general': True},
+    'try': [{'id': 'fr-saint-julien', 'why': 'The next famous village to the north, with firmer wines'}, {'id': 'fr-moulis', 'why': 'A small neighbour inland, from the same grapes'}, {'id': 'fr-haut-medoc', 'why': 'The wider area around the village'}],
+    'producers': C1855_NOTE('No ranking by the area itself. The list of 1855 names 21 Margaux estates.'),
+})
+C['fr-saint-julien'].update({
+    'wine': 'Saint-Julien', 'say': SAY4('Saint-Julien', '/sɛ̃ ʒyljɛ̃/', 'san zhool-YAN', 'Saint-Julien_AOC', 'Saint-Julien AOC'),
+    'taste': {'text': 'Blueberry, blackcurrant, blackberry and prune. With age come tobacco, truffle and leather.', 'src': [t5f.SJ_CV]},
+    'style': {'text': 'Dry red, very dark, with body and silky tannins. It joins finesse and power.', 'src': [t5f.SJ_CC, t5f.SJ_CV]},
+    'grapes': {'text': 'Cabernet Sauvignon is more than 60% of the vines, with Merlot second. Cabernet Franc, Petit Verdot, Malbec and Carmenère are also allowed.', 'src': [t5f.SJ_CV, t5f.SJ_CC]},
+    'levels': {'text': 'One protected name. On top of it, 11 estates are Grands Crus Classés in the 1855 list. They make about 90% of the wine.', 'src': [t5f.SJ_CV]},
+    'area': {'text': 'One village on the left bank of the Gironde and a few plots next to it, about 910 hectares. Two gravel hills with a small valley between them.', 'src': [t5f.SJ_CC, t5f.SJ_CV]},
+    'age': {'text': 'Very long: up to several decades for the greatest years.', 'src': [t5f.SJ_CV]},
+    'food': {'text': 'Mature cheese or roast chicken.', 'src': [t5f.SJ_CV]}, 'foods': ['poultry', 'cheese'],
+    'try': [{'id': 'fr-pauillac', 'why': 'The neighbour to the north, more powerful'}, {'id': 'fr-margaux', 'why': 'Softer and more scented, a little to the south'}, {'id': 'fr-saint-estephe', 'why': 'Fuller and sturdier, further north'}],
+    'producers': C1855_NOTE('No ranking by the area itself. The list of 1855 names 11 Saint-Julien estates.'),
+})
+C['fr-saint-estephe'].update({
+    'wine': 'Saint-Estèphe', 'say': SAY4('Saint-Estèphe', '/sɛ̃t‿ɛstɛf/', 'san-tess-TEF', 'Saint-Estèphe_AOC', 'Saint-Estèphe AOC'),
+    'taste': {'text': 'Blackcurrant, blackberry and violet, with mocha, vanilla, spice and liquorice.', 'src': [t5f.SE_CV]},
+    'style': {'text': 'Dry red, intense in colour, full-bodied and powerful, with ample tannins.', 'src': [t5f.SE_CC, t5f.SE_CV]},
+    'grapes': {'text': 'Cabernet Sauvignon is about half of the vines and Merlot about 40%. Cabernet Franc and Petit Verdot make up the rest.', 'src': [t5f.SE_CV]},
+    'levels': {'text': 'One protected name. Five estates are Grands Crus Classés in the 1855 list. Another list, renewed every five years, names the Crus Bourgeois.', 'src': [t5f.SE_CV, t5f.CBOURG]},
+    'area': {'text': 'One village, the most northerly of the famous Médoc villages, about 1,200 hectares. Gravel lies over marl and limestone, right beside the Gironde.', 'src': [t5f.SE_CC, t5f.SE_CV]},
+    'age': {'text': 'It needs several years to become round, fruity and fine, says the rule book. A general guide for Bordeaux wine: ' + BX_AGE, 'src': [t5f.SE_CC, t5f.STYLES], 'general': True},
+    'try': [{'id': 'fr-pauillac', 'why': 'The neighbour to the south, on deeper gravel'}, {'id': 'fr-haut-medoc', 'why': 'The wider area around the village'}, {'id': 'fr-medoc', 'why': 'The same grapes, further north towards the sea'}],
+    'producers': {'tiers': [], 'note': 'No ranking by the area itself. The list of 1855 names five Saint-Estèphe estates; all five are listed under “Producers to know” in Expert view.'},
+})
+C['fr-haut-medoc'].update({
+    'wine': 'Haut-Médoc', 'say': SAY4('Haut-Médoc', '/o medɔk/', 'oh may-DOCK', 'Haut-Médoc_AOC', 'Haut-Médoc AOC'),
+    'taste': {'text': 'Spice from Cabernet Sauvignon, red fruit from Merlot, and often vanilla from the barrel.', 'src': [t5f.HM_CV, t5f.HM_CC]},
+    'style': {'text': 'Dry red, deep in colour and firm in tannin. Merlot makes it rounder.', 'src': [t5f.HM_CC]},
+    'grapes': {'text': 'Cabernet Sauvignon often leads, with Merlot. Cabernet Franc, Petit Verdot, Malbec and Carmenère are also allowed, and four newer grapes in small amounts.', 'src': [t5f.HM_CC]},
+    'levels': {'text': 'One protected name. Five estates of the area are Grands Crus Classés in the 1855 list. Another list, renewed every five years, names the Crus Bourgeois.', 'src': [t5f.HM_CV, t5f.C1855, t5f.CBOURG]},
+    'area': {'text': 'A strip nearly 50 km long on the left bank, from just north of Bordeaux. It covers 28 villages, on gravel, sand and clay over limestone.', 'src': [t5f.HM_CC]},
+    'age': {'text': 'It ages very well, says the rule book, which gives no number of years. A general guide for Bordeaux wine: balanced reds keep 5 to 10 years, and complex ones 10, 15 or even 20.', 'src': [t5f.HM_CC, t5f.STYLES], 'general': True},
+    'try': [{'id': 'fr-medoc', 'why': 'The northern half, often with more Merlot'}, {'id': 'fr-listrac-medoc', 'why': 'A village inside the area with its own name'}, {'id': 'fr-margaux', 'why': 'The most famous village in its south'}],
+    'producers': {'tiers': [], 'note': 'No ranking by the area itself. The list of 1855 names five estates here; all five are listed under “Producers to know” in Expert view.'},
+})
+C['fr-medoc'].update({
+    'wine': 'Médoc', 'colour': 'Red and dry white', 'say': SAY4('Médoc', '/medɔk/', 'may-DOCK', 'Médoc_AOC', 'Médoc AOC'),
+    'taste': {'text': 'Red: red fruit and spice. White: exotic fruit and citrus, with acacia and apricot.', 'src': [t5f.ME_CC, t5f.ME_CV]},
+    'style': {'text': 'Mostly dry red: deep in colour and firm, made rounder by Merlot. The rule book of 2025 also covers a fresh, golden dry white, partly aged in wood.', 'src': [t5f.ME_CC]},
+    'grapes': {'text': 'Reds: mainly Cabernet Sauvignon, with Merlot. Whites: Sémillon, Sauvignon Blanc, Sauvignon Gris and Muscadelle. A few newer grapes are allowed in small amounts.', 'src': [t5f.ME_CC]},
+    'levels': {'text': 'One protected name. A list renewed every five years names the Crus Bourgeois in three levels.', 'src': [t5f.CBOURG]},
+    'area': {'text': 'The strip of land between the Atlantic and the Gironde, nearly 80 km long, in 50 villages. Low hills of gravel, and older clay with limestone.', 'src': [t5f.ME_CC]},
+    'temp': BX_BOTH_T, 'glass': BX_BOTH_GL, 'food': BX_BOTH_F, 'foods': ['meat', 'poultry', 'seafood'],
+    'age': {'text': 'Whites can age for up to 10 years, says the rule book. For reds, a general guide for Bordeaux wine: balanced ones keep 5 to 10 years, and complex ones 10, 15 or even 20.', 'src': [t5f.ME_CC, t5f.STYLES], 'general': True},
+    'try': [{'id': 'fr-haut-medoc', 'why': 'The southern half, nearer to Bordeaux'}, {'id': 'fr-saint-estephe', 'why': 'The famous village just to the south'}, {'id': 'fr-graves', 'why': 'Red and white south of Bordeaux'}],
+    'producers': {'tiers': [], 'note': 'Names under “Producers to know” in Expert view come from the 2025 list of Crus Bourgeois du Médoc. That list has three levels; here the names stand without a rank.'},
+})
+C['fr-pessac-leognan'] = {
+    'checked': '2026-12-24', 'wine': 'Pessac-Léognan', 'colour': 'Red and dry white', 'grape': 'Cabernet Sauvignon, Sauvignon Blanc, Sémillon',
+    'say': SAY4('Pessac-Léognan', '/pɛsak leɔɲɑ̃/', 'peh-SACK lay-oh-NYAHN', 'Pessac-Léognan', 'Pessac-Léognan'),
+    'taste': {'text': 'Red: blackcurrant, then smoke, spice, leather and prune. White: white fruit and citrus, then lime blossom and broom.', 'src': [t5f.PL_CV, t5f.PL_CC]},
+    'style': {'text': 'Mostly dry red: dark, firm and made to keep. Also dry white: fruity, juicy and lively, richer in very ripe years.', 'src': [t5f.PL_CC, t5f.PL_CV]},
+    'grapes': {'text': 'Reds: mainly Cabernet Sauvignon, with Merlot. Whites: mainly Sauvignon Blanc and Sémillon.', 'src': [t5f.PL_CC]},
+    'levels': {'text': 'One protected name. The 14 Crus Classés de Graves, a list last changed in 1959, are all here. Château Haut-Brion is also in the 1855 list.', 'src': [t5f.PL_CV, t5f.CGRAVES]},
+    'area': {'text': 'Ten towns west and south of Bordeaux, about 1,880 hectares. Gravel hills, some of them inside the city.', 'src': [t5f.PL_CC, t5f.PL_CV]},
+    'temp': BX_BOTH_T, 'glass': BX_BOTH_GL, 'decant': BX_DEC, 'food': BX_BOTH_F, 'foods': ['meat', 'poultry', 'seafood'],
+    'age': {'text': 'Reds can age for very many years, says the rule book. For whites, a general guide for Bordeaux wine: round, oak-aged dry whites keep 3 to 5 years.', 'src': [t5f.PL_CC, t5f.STYLES], 'general': True},
+    'try': [{'id': 'fr-graves', 'why': 'The rest of the same gravel land, to the south'}, {'id': 'fr-margaux', 'why': 'Cabernet Sauvignon on gravel, north of the city'}, {'id': 'fr-pauillac', 'why': 'A more powerful Cabernet Sauvignon'}],
+    'producers': {'tiers': [], 'note': 'The growers’ own site lists its estates without a rank, and so does this page. The Crus Classés de Graves are a separate list, last changed in 1959.'},
+}
+C['fr-graves'] = {
+    'checked': '2026-12-24', 'wine': 'Graves', 'colour': 'Red, dry white and sweet white', 'grape': 'Merlot, Cabernet Sauvignon, Sémillon',
+    'say': SAY4('Graves', '/ɡʁav/', 'GRAHV', 'Graves_(wine_region)', 'Graves (wine region)'),
+    'taste': {'text': 'Red: red fruit, spice and toast, smoky with age. Dry white: flowers and citrus. Sweet white: candied fruit.', 'src': [t5f.GR_CC, t5f.GR_CV]},
+    'style': {'text': 'Mostly elegant, structured dry red. Dry whites are fleshy but fresh, some aged in oak. Sweet whites are round and golden.', 'src': [t5f.GR_CC, t5f.GR_CV]},
+    'grapes': {'text': 'Red vines: about 59% Merlot and 33% Cabernet Sauvignon. White vines: about 48% Sémillon and 45% Sauvignon Blanc.', 'src': [t5f.GR_CV]},
+    'levels': {'text': 'One protected name, with no ranks. Until the harvest of 2028, sweet whites may still say Graves Supérieures on the label.', 'src': [t5f.GR_CC]},
+    'area': {'text': 'A strip on the left bank of the Garonne, south of Bordeaux, in 42 villages. The name means gravel, and gravel hills are what you see.', 'src': [t5f.GR_CC]},
+    'temp': BX_G('structured reds at 16–18 °C, light reds at 13–15 °C, dry whites at 8–12 °C, sweet whites at 6–8 °C.', t5f.SERVE), 'glass': BX_BOTH_GL, 'decant': BX_DEC, 'food': BX_BOTH_F, 'foods': ['meat', 'poultry', 'seafood'],
+    'age': {'text': 'Reds are usually at their best 5 to 10 years after the harvest. Sweet whites are good young or after a few years.', 'src': [t5f.GR_CC]},
+    'try': [{'id': 'fr-pessac-leognan', 'why': 'The northern part, with its own name since 1987'}, {'id': 'fr-sauternes', 'why': 'The famous sweet white, surrounded by Graves'}, {'id': 'fr-cadillac', 'why': 'Sweet white from the other bank of the Garonne'}],
+    'producers': {'tiers': [], 'note': 'No official ranking of Graves estates exists. Names under “Producers to know” in Expert view come from the growers’ own site, most of them from its open-days guide of 2021. They are unranked, and a newer guide may differ.'},
+}
+C['fr-sauternes'] = {
+    'checked': '2026-12-24', 'wine': 'Sauternes', 'colour': 'White only', 'grape': 'Sémillon, Sauvignon Blanc, Sauvignon Gris',
+    'say': SAY4('Sauternes', '/sotɛʁn/', 'soh-TAIRN', 'Sauternes_(wine)', 'Sauternes (wine)'),
+    'taste': {'text': 'White flowers, citrus, apple and pear. With age: honey, candied fruit, toast, saffron and fig.', 'src': [t5f.SA_CV, t5f.SA_CC]},
+    'style': {'text': 'Sweet, rich and velvety, golden and later amber. Noble rot, a helpful mould, dries the grapes on the vine, and pickers go through several times.', 'src': [t5f.SA_CC, t5f.SA_CV]},
+    'grapes': {'text': 'Sémillon leads. Sauvignon Blanc and Sauvignon Gris bring freshness, and there is a little Muscadelle.', 'src': [t5f.SA_CV]},
+    'levels': {'text': 'One protected name. On top of it, 27 estates of the area are in the 1855 list. Château d’Yquem alone holds its highest rank, Premier Cru Supérieur.', 'src': [t5f.C1855]},
+    'area': {'text': 'Five villages south-east of Bordeaux: Barsac, Bommes, Fargues, Preignac and Sauternes. Damp nights and airy days help noble rot.', 'src': [t5f.SA_CC]},
+    'temp': BX_G('sweet whites at 6–8 °C.', t5f.SERVE), 'glass': NA('Not available: the Bordeaux wine body names no glass for sweet wine.'), 'decant': NA('Not available: the Bordeaux wine body gives no advice on decanting sweet wine.'),
+    'age': {'text': 'Several decades, though it is already very good when bottled.', 'src': [t5f.SA_CC]},
+    'food': {'text': 'Foie gras, cheese, chicken, tapas, seafood or sushi.', 'src': [t5f.SA_CV]}, 'foods': ['poultry', 'seafood', 'cheese'],
+    'try': [{'id': 'fr-barsac', 'why': 'One of the five villages, which also has its own name'}, {'id': 'fr-loupiac', 'why': 'Sweet white across the Garonne'}, {'id': 'fr-cadillac', 'why': 'Another sweet white from the other bank'}],
+    'producers': C1855_NOTE('No ranking by the area itself. The list of 1855 names 27 estates of Sauternes and Barsac.'),
+}
+C['fr-cote-rotie'] = {
+    'checked': '2026-12-24', 'wine': 'Côte-Rôtie', 'colour': 'Red only', 'grape': 'Syrah (sometimes a little Viognier)',
+    'say': SAY4('Côte-Rôtie', '/kot ʁoti/', 'koht roh-TEE', 'Côte-Rôtie_AOC', 'Côte-Rôtie AOC'),
+    'taste': {'text': 'Red and black berries, spice and violet. With age: smoke, toast, coffee and cocoa.', 'src': [t5f.CR_VR, t5f.CR_CC]},
+    'style': {'text': 'Dry red, almost black when young, with fine, silky tannins.', 'src': [t5f.CR_CC, t5f.CR_VR]},
+    'grapes': {'text': 'Syrah, at least 80%. A little white Viognier may grow among it, and is made into wine together with it.', 'src': [t5f.CR_CC]},
+    'levels': {'text': 'One protected name, with no ranks. It is one of the crus, the named top areas of the Rhône. The Rhône wine body counts 73 named plots.', 'src': [t5f.CR_VR]},
+    'area': {'text': 'Three villages on the right bank of the Rhône, south of Vienne, with 342 hectares in 2025. Narrow terraces on very steep slopes, over 60° in places.', 'src': [t5f.CR_CC, t5f.CR_VR]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': p4_gaps.wide(p4_gaps.RHONE_DECANT, p4_gaps.RHONE),
+    'age': NA('Not available: neither the rule book nor the Rhône wine body says how many years it keeps.'),
+    **p4_rows.food('Syrah'),
+    'try': [{'id': 'fr-hermitage', 'why': 'The other great Syrah hill, further south'}, {'id': 'fr-condrieu', 'why': 'The white of the villages next door, from Viognier'}, {'id': 'fr-saint-joseph', 'why': 'Softer Syrah from the same bank'}],
+    'producers': NO_TIERS8('Côte-Rôtie'),
+}
+
 FOOD_TAGS = {'meat': 'Red meat and grills', 'poultry': 'Poultry and veal', 'pork': 'Pork and charcuterie', 'seafood': 'Fish and seafood',
              'pasta': 'Pasta and pizza', 'veg': 'Salads and vegetables', 'cheese': 'Cheese'}
 

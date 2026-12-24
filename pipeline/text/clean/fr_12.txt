@@ -15,13 +15,16 @@ l: The plots kept for the appellation, 9,871 hectares, are barely half of the ar
 g: Colombard makes up at most 10% of the vineyard. The accessory grapes together make up at most 25%, and no more than Sauvignon Blanc and Sauvignon Gris together.
 g: {PLOTS}
 ## fr-graves
-w: Graves covers still red wines and dry still white wines. Reds have at least 11% natural alcohol, and total alcohol at most 13.5% if the must is enriched. They must go through malolactic fermentation, and every lot sold holds at most 0.30 g/L of malic acid.
-w: Dry whites have at least 10.5% natural alcohol, and total alcohol at most 13% if the must is enriched.
-+num w: 10.5, 13.5
-l: Graves and Graves Supérieures share one area: a strip about 10 km wide on the left bank of the Garonne, from the north of Bordeaux to the south-east of Langon, around the enclave of Sauternes and Barsac. It covers 43 communes of the Gironde.
+w: Graves covers still wines: red, dry white and sweet white. Reds have at least 11% natural alcohol, and total alcohol at most 13.5% if the must is enriched. They must go through malolactic fermentation, and every lot sold holds at most 0.30 g/L of malic acid.
+w: Dry whites have at least 10.5% natural alcohol, and total alcohol at most 13% if the must is enriched. They hold less than 4 g/L of sugar.
+w: Sweet whites come from overripe grapes. They have at least 13.5% natural alcohol and hold more than 34 g/L of sugar. They are round, full and golden, with candied fruit, and are good young or after a few years.
+w: Reds are elegant and structured, with red fruit, spice and toast when young. They are usually at their best at 5 to 10 years. Dry whites are elegant and fleshy, with flowers and citrus.
++num w: 4, 5, 10, 10.5, 13.5, 34
+l: Graves and Graves Supérieures share one area: a strip about 10 km wide on the left bank of the Garonne, from the north of Bordeaux to the south-east of Langon, around the enclave of Sauternes and Barsac. It covers 42 communes of the Gironde.
 l: The name says what the ground is: pebbles, stones and gravel, with sand, silt and clay. Below there is limestone in places, but mostly pure sand, clay or “alios”, sand bound together by iron.
 l: The gravel comes from the long history of the Garonne. In the ice ages the glaciers of the Pyrenees broke up rock, and rivers rolled it down to Bordeaux. What remains are gravel mounds of every size. They let water through fast, their slopes shed the rest, and many small streams carry it off. So the vines get a closely rationed supply.
 l: The pine forest to the west shelters the vines and evens out the temperature. The Garonne nearby brings air that limits great heat and damp, and the ocean softens spring frost. On the gentle slopes, pale polished stones reflect light onto the grapes.
++num l: 42
 ## fr-grignan-les-adhemar
 w: Grignan-les-Adhémar covers still red, rosé and white wines. Natural alcohol is at least 11%, and total alcohol at most 13% if the must is enriched. Sugar (glucose and fructose) is at most 4 g/L in whites and rosés. In reds it is at most 3 g/L, or 4 g/L where natural alcohol is above 14%.
 w: At bottling, reds hold at most 0.4 g/L of malic acid. Volatile acidity is at most 18.37 milliequivalents per litre in reds and 14.28 in whites and rosés. The text also sets a minimum for tannin and colour: a total polyphenol index of at least 40 and a colour intensity above 5. Limits for total acidity and total sulphur dioxide are those of EU law.
@@ -45,12 +48,14 @@ l: The Loire estuary lets the ocean air in, so temperatures change little over t
 l: In the Middle Ages this was one of the largest vineyards in France. From the 16th century, Dutch traders turned it towards distilling.
 g: The main grape makes up at least 70% of the vineyard, and Colombard at most 10%. The shares are checked over all the plots of the estate that make this wine.
 ## fr-haut-medoc
-w: Haut-Médoc covers still red wines. Natural alcohol is at least 11%, and total alcohol at most 13% if the must is enriched. Every lot sold holds at most 0.20 g/L of malic acid and 3 g/L of sugar. Total sulphur dioxide is at most 140 mg/L in wine sold in bulk.
+w: Haut-Médoc covers still red wines. Natural alcohol is at least 11%, and total alcohol at most 13.5% if the must is enriched. Every lot sold holds at most 0.30 g/L of malic acid and 3 g/L of sugar. Total sulphur dioxide is at most 140 mg/L in wine sold in bulk.
 w: Volatile acidity is at most 12.25 milliequivalents per litre before 1 October of the year after the harvest, and 16.33 after that date.
-w: The wines are deep in colour and tannic. They are usually blends in which Cabernet Sauvignon often leads.
-l: The area runs along the left bank of the Garonne and then the Gironde, for nearly 50 km from Le Taillan-Médoc in the south to Saint-Seurin-de-Cadourne in the north, and little more than 10 km across. It is the upstream part of the Médoc, which explains the name, and covers 29 communes.
+w: The wines are deep in colour and tannic. They are usually blends in which Cabernet Sauvignon often leads. Merlot adds roundness, suppleness and red fruit. They age very well.
+l: The area runs along the left bank of the Garonne and then the Gironde, for nearly 50 km from Le Taillan-Médoc in the south to Saint-Seurin-de-Cadourne in the north, and little more than 10 km across. It is the upstream part of the Médoc, which explains the name, and covers 28 communes.
 l: The climate is mostly Atlantic, but the ocean and the estuary even it out. Seasons swing less than further north in the Médoc, and rain is moderate.
 l: The soil matters most. In the Tertiary, the sea left layers of clay and limestone, such as the bank of Listrac. In the ice ages, rivers brought gravel, sand and silt. Erosion then turned what had been the low ground into hills, and left gravel mounds in terraces, with stones from the size of a sweet to large pebbles. The Garonne and its side streams, the “esteys” and “jalles”, cut them into the clear humps called “cos”.
++num w: 0.3, 13.5
++num l: 28
 ## fr-haut-montravel
 w: Haut-Montravel covers still white wines with 25 to 51 g/L of sugar (glucose and fructose). Natural alcohol is at least 12.5% and actual alcohol at least 10.5%. Total alcohol is at most 14.5% if the must is enriched. {VASO}
 w: The wines are fine, smooth and very concentrated, and keep very well. They are semi-sweet when the grapes concentrated on the vine, and can be sweet when noble rot (Botrytis cinerea) touched them. Fresh, fruity semi-sweet wines come from blends led by the main grapes.

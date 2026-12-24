@@ -17,31 +17,31 @@
    "unit": "year",
    "sources": [
     {
-     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2731",
-     "title": "Cahier des charges (PDO-FR-A0178, eAmbrosia attachment 2731)",
-     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
-     "accessed": "2026-12-11",
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-6284af8e-1e67-4d23-a17d-b90768b8ec97/telechargement",
+     "title": "Cahier des charges: Saint-Estèphe, order of 27 April 2026 (in French)",
+     "publisher": "French Ministry of Agriculture, Bulletin officiel",
+     "accessed": "2026-12-24",
      "tier": "official"
     }
    ],
-   "note": "AOC initially recognised by decree of 14 novembre 1936 (cahier des charges, chapter I)"
+   "note": "The protected name was created by decree in 1936."
   },
   "governing_body": null,
   "eu_protection_date": "1973-09-18",
   "status_note": "INAO categories: Vin tranquille",
   "spec_version": {
-   "text": "Cahier des charges homologated by decree n° 2011-1365 of 24 octobre 2011",
-   "year": 2011,
+   "text": "Cahier des charges set by an order of 27 April 2026",
+   "year": 2026,
    "sources": [
     {
-     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2731",
-     "title": "Cahier des charges (PDO-FR-A0178, eAmbrosia attachment 2731)",
-     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
-     "accessed": "2026-12-11",
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-6284af8e-1e67-4d23-a17d-b90768b8ec97/telechargement",
+     "title": "Cahier des charges: Saint-Estèphe, order of 27 April 2026 (in French)",
+     "publisher": "French Ministry of Agriculture, Bulletin officiel",
+     "accessed": "2026-12-24",
      "tier": "official"
     }
    ],
-   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+   "note": "Published in the official bulletin of the French Ministry of Agriculture; checked on 24 December 2026."
   }
  },
  "identity_sources": [
@@ -102,7 +102,7 @@
    "verdot-petit"
   ],
   "unresolved": [],
-  "note": "Every variety the product specification permits. The single document leaves its list of main grapes empty, so no variety is singled out as a main grape.",
+  "note": "Cabernet Sauvignon leads most blends, and Merlot suits the limestone in the west of the village. The rule book describes this; it is not a rule.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -123,13 +123,58 @@
   },
   "spec_names_source": "Variety names as written in the product specification (Candiago et al. 2022, PDO_EU_id.csv, from eAmbrosia)",
   "principal_source": {
-   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-   "title": "eAmbrosia single document PDO-FR-A0178",
-   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
-   "accessed": "2026-12-13",
-   "tier": "official",
-   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-FR-A0178_sd0.txt."
-  }
+   "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-6284af8e-1e67-4d23-a17d-b90768b8ec97/telechargement",
+   "title": "Cahier des charges: Saint-Estèphe, order of 27 April 2026 (in French)",
+   "publisher": "French Ministry of Agriculture, Bulletin officiel",
+   "accessed": "2026-12-24",
+   "tier": "official"
+  },
+  "roles": [
+   {
+    "wine": "",
+    "wine_en": "all wines",
+    "accessory": [],
+    "other": [
+     {
+      "name": "Cabernet Sauvignon",
+      "id": "cabernet-sauvignon"
+     },
+     {
+      "name": "Merlot",
+      "id": "merlot-noir"
+     },
+     {
+      "name": "Cabernet Franc",
+      "id": "cabernet-franc"
+     },
+     {
+      "name": "Petit Verdot",
+      "id": "verdot-petit"
+     },
+     {
+      "name": "Cot",
+      "id": "cot"
+     },
+     {
+      "name": "Carmenère",
+      "id": "carmenere"
+     }
+    ]
+   }
+  ],
+  "roles_not_in_version": [],
+  "roles_source": {
+   "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-6284af8e-1e67-4d23-a17d-b90768b8ec97/telechargement",
+   "title": "Cahier des charges: Saint-Estèphe, order of 27 April 2026 (in French)",
+   "publisher": "French Ministry of Agriculture, Bulletin officiel",
+   "accessed": "2026-12-24",
+   "tier": "official"
+  },
+  "roles_version": "27 April 2026",
+  "principal": [
+   "cabernet-sauvignon",
+   "merlot-noir"
+  ]
  },
  "styles": {
   "eu_categories": [
@@ -138,7 +183,6 @@
   "rules": {
    "max_yield_hl_ha": 63.0,
    "min_planting_density_vines_ha": 7000.0,
-   "irrigation": "allowed",
    "yields": [
     {
      "wine": "",
@@ -148,23 +192,51 @@
     }
    ],
    "yields_source": {
-    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2731",
-    "title": "Cahier des charges (PDO-FR-A0178, eAmbrosia attachment 2731)",
-    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
-    "accessed": "2026-12-12",
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-6284af8e-1e67-4d23-a17d-b90768b8ec97/telechargement",
+    "title": "Cahier des charges: Saint-Estèphe, order of 27 April 2026 (in French)",
+    "publisher": "French Ministry of Agriculture, Bulletin officiel",
+    "accessed": "2026-12-24",
     "tier": "official",
-    "note": "Version homologated by decree of 24 octobre 2011; later amendments may change these figures."
+    "note": "Version of 27 April 2026."
    },
+   "min_alcohol_pct": 11.0,
+   "must_weight": [
+    {
+     "term": "Merlot: minimum grape sugar",
+     "value": 189,
+     "unit": "g/L sugar"
+    },
+    {
+     "term": "Other varieties: minimum grape sugar",
+     "value": 180,
+     "unit": "g/L sugar"
+    }
+   ],
+   "ageing": [
+    {
+     "term": "Red",
+     "rule": "Aged at least until 1 June of the year after the harvest, bottled from that day at the earliest, and sold from 1 September"
+    }
+   ],
+   "note": "Red wine only. At least 7,000 vines per hectare. The usual limit is 57 hl per hectare, and never more than 63 hl. Watering the vines may be authorised. If the must is enriched, total alcohol is at most 13.5%.",
+   "irrigation": "allowed",
    "irrigation_rule": "may_be_authorised_D645-5",
    "irrigation_source": {
-    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2731",
-    "title": "Cahier des charges (PDO-FR-A0178, eAmbrosia attachment 2731)",
-    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
-    "accessed": "2026-12-12",
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-6284af8e-1e67-4d23-a17d-b90768b8ec97/telechargement",
+    "title": "Cahier des charges: Saint-Estèphe, order of 27 April 2026 (in French)",
+    "publisher": "French Ministry of Agriculture, Bulletin officiel",
+    "accessed": "2026-12-24",
     "tier": "official"
    }
   },
   "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-6284af8e-1e67-4d23-a17d-b90768b8ec97/telechargement",
+    "title": "Cahier des charges: Saint-Estèphe, order of 27 April 2026 (in French)",
+    "publisher": "French Ministry of Agriculture, Bulletin officiel",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   },
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
     "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
@@ -177,12 +249,20 @@
  },
  "official_texts": {
   "wine": {
-   "text": "Saint-Estèphe covers still red wines. Natural alcohol is at least 11%, and total alcohol at most 13.5% if the must is enriched. Every lot sold holds at most 0.30 g/L of malic acid and 2 g/L of sugar (glucose and fructose).\n\nIn wine sold in bulk, volatile acidity is at most 13.26 milliequivalents per litre until 31 July of the year after the harvest, and at most 16.33 after that. Limits for total acidity and total sulphur dioxide are those of EU law.\n\nThe colour is an intense red. Most wines are blends led by Cabernet Sauvignon, which gives them a sturdy frame and ample tannins.",
+   "text": "Saint-Estèphe covers still red wines. Natural alcohol is at least 11%, and total alcohol at most 13.5% if the must is enriched. Every lot sold holds at most 0.30 g/L of malic acid and 2 g/L of sugar (glucose and fructose).\n\nIn wine sold in bulk, volatile acidity is at most 13.26 milliequivalents per litre until 31 July of the year after the harvest, and at most 16.33 after that. Limits for total acidity and total sulphur dioxide are those of EU law.\n\nThe colour is an intense red. Most wines are blends led by Cabernet Sauvignon, which gives them a sturdy frame and ample tannins. They are full-bodied and powerful, and need several years to become round, fruity and fine.",
    "original": "Caractéristiques analytiques Les vins sont des vins tranquilles rouges. Les vins présentent un titre alcoométrique volumique naturel minimum de 11 % et ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13, 5 %. Tout lot de vin commercialisé présente une teneur en acide malique inférieure ou égale à 0,30 gramme par litre. Tout lot de vin commercialisé présente une teneur en sucres fermentescibles (glucose et fructose) inférieure ou égale à 2 grammes par litre. Tout lot de vin commercialisé en vrac présente une teneur en acidité volatile inférieure ou égale à 13, 26 milliéquivalents par litre, soit 0,79 gramme par litre exprimé en acide acétique (0,65 gramme par litre exprimé en H SO ) jusqu’au 31 2 4 juillet de l’année qui suit celle de la récolte, et inférieure ou égale à 16,33 milliéquivalents par litre, soit 0,98 gramme par litre exprimé en acide acétique (0,80 gramme par litre exprimé en H SO ) après cette date. 2 4 Les teneurs en acidité totale et en anhydride sulfureux total sont celles fixées par la règlementation communautaire. Caractéristiques organoleptiques Les vins sont de couleur rouge intense. Ils sont le plus souvent issus d’assemblages où le cépage cabernet-sauvignon N est majoritaire. Ce cépage confère aux vins une charpente robuste avec une structure tannique ample. …",
    "lang": "fr",
    "machine_translated": true,
    "translated_by": "editorial",
    "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-6284af8e-1e67-4d23-a17d-b90768b8ec97/telechargement",
+     "title": "Cahier des charges: Saint-Estèphe, order of 27 April 2026 (in French)",
+     "publisher": "French Ministry of Agriculture, Bulletin officiel",
+     "accessed": "2026-12-24",
+     "tier": "official",
+     "note": "Figures in the English that changed were put right from this version. The French shown is from the older EU document below."
+    },
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
      "title": "eAmbrosia single document PDO-FR-A0178",
@@ -203,6 +283,14 @@
    "translated_by": "editorial",
    "sources": [
     {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-6284af8e-1e67-4d23-a17d-b90768b8ec97/telechargement",
+     "title": "Cahier des charges: Saint-Estèphe, order of 27 April 2026 (in French)",
+     "publisher": "French Ministry of Agriculture, Bulletin officiel",
+     "accessed": "2026-12-24",
+     "tier": "official",
+     "note": "Figures in the English that changed were put right from this version. The French shown is from the older EU document below."
+    },
+    {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
      "title": "eAmbrosia single document PDO-FR-A0178",
      "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
@@ -214,5 +302,38 @@
    "summary": true,
    "cut_short": true
   }
+ },
+ "gaps": {
+  "items": [],
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "In the 13th century the lord of Calon ran the church district, and the village became known for its “good vines”. In the 17th and 18th centuries the tithe of Saint-Estèphe was the largest in the Médoc. Merchants of Bordeaux aged and sold the wines. The great estates and their houses date from the 19th century. Five were classed in 1855. The name became protected in 1936.",
+  "key_dates": [
+   {
+    "year": 1855,
+    "event": "Five estates are classed"
+   },
+   {
+    "year": 1936,
+    "event": "The AOC is created"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-6284af8e-1e67-4d23-a17d-b90768b8ec97/telechargement",
+    "title": "Cahier des charges: Saint-Estèphe, order of 27 April 2026 (in French)",
+    "publisher": "French Ministry of Agriculture, Bulletin officiel",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.bordeaux.com/en/designations/medoc/saint-estephe/",
+    "title": "Saint-Estèphe",
+    "publisher": "Conseil Interprofessionnel du Vin de Bordeaux (bordeaux.com)",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   }
+  ]
  }
 }

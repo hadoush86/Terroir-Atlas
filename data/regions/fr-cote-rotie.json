@@ -17,31 +17,31 @@
    "unit": "year",
    "sources": [
     {
-     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2282",
-     "title": "Cahier des charges (PDO-FR-A0199, eAmbrosia attachment 2282)",
-     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
-     "accessed": "2026-12-11",
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-dceb7462-aee6-4db6-a6f7-a7d5cb91349e/telechargement",
+     "title": "Cahier des charges: Côte Rôtie, order of 4 July 2024 (in French)",
+     "publisher": "French Ministry of Agriculture, Bulletin officiel",
+     "accessed": "2026-12-24",
      "tier": "official"
     }
    ],
-   "note": "AOC initially recognised by decree of 18 octobre 1940 (cahier des charges, chapter I)"
+   "note": "The protected name was created by a decree of 18 October 1940, for two villages. Saint-Cyr-sur-Rhône was added on 21 December 1966."
   },
   "governing_body": null,
   "eu_protection_date": "1973-09-18",
   "status_note": "INAO categories: Vin tranquille",
   "spec_version": {
-   "text": "Cahier des charges homologated by decree n° 2011-1363 of 24 octobre 2011",
-   "year": 2011,
+   "text": "Cahier des charges set by an order of 4 July 2024",
+   "year": 2024,
    "sources": [
     {
-     "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2282",
-     "title": "Cahier des charges (PDO-FR-A0199, eAmbrosia attachment 2282)",
-     "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
-     "accessed": "2026-12-11",
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-dceb7462-aee6-4db6-a6f7-a7d5cb91349e/telechargement",
+     "title": "Cahier des charges: Côte Rôtie, order of 4 July 2024 (in French)",
+     "publisher": "French Ministry of Agriculture, Bulletin officiel",
+     "accessed": "2026-12-24",
      "tier": "official"
     }
    ],
-   "note": "Later amendments may exist; check the publications listed in eAmbrosia."
+   "note": "Published in the official bulletin of the French Ministry of Agriculture; checked on 24 December 2026."
   }
  },
  "identity_sources": [
@@ -98,7 +98,7 @@
    "viognier"
   ],
   "unresolved": [],
-  "note": "Every variety the product specification permits. The main grapes, and any accessory grapes and blending rules, are read from the official specification and shown below.",
+  "note": "Syrah leads by rule. A little white Viognier may grow among it and is made into wine together with it.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -132,27 +132,30 @@
     ]
    }
   ],
-  "roles_version": "24 octobre 2011",
+  "roles_version": "4 July 2024",
+  "roles_source": {
+   "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-dceb7462-aee6-4db6-a6f7-a7d5cb91349e/telechargement",
+   "title": "Cahier des charges: Côte Rôtie, order of 4 July 2024 (in French)",
+   "publisher": "French Ministry of Agriculture, Bulletin officiel",
+   "accessed": "2026-12-24",
+   "tier": "official"
+  },
+  "principal_source": {
+   "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-dceb7462-aee6-4db6-a6f7-a7d5cb91349e/telechargement",
+   "title": "Cahier des charges: Côte Rôtie, order of 4 July 2024 (in French)",
+   "publisher": "French Ministry of Agriculture, Bulletin officiel",
+   "accessed": "2026-12-24",
+   "tier": "official"
+  },
+  "roles_not_in_version": [],
+  "principal": [
+   "syrah"
+  ],
   "proportion_rules": {
    "text": "Syrah makes up at least 80% of the vineyard. The accessory grape may be planted among the Syrah, up to 20% of the vines in a plot. The shares are checked over all the plots of the estate that make this wine, counting the mixed plots.",
    "lang": "fr",
    "original": "a) - La proportion du cépage syrah N est supérieure ou égale à 80% de l'encépagement de l'exploitation ; b) - La présence du cépage accessoire est autorisée en mélange de plants dans les parcelles plantées en cépage syrah N, dans la limite d'une proportion de 20 % des pieds ; c) - La conformité de l'encépagement de l'exploitation est appréciée sur la totalité des parcelles de l'exploitation produisant le vin de l'appellation d'origine contrôlée, et en prenant en compte la situation des parcelles complantées en cépage blanc.",
    "translated_by": "editorial"
-  },
-  "roles_source": {
-   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2282",
-   "title": "Cahier des charges (PDO-FR-A0199, eAmbrosia attachment 2282)",
-   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
-   "accessed": "2026-12-12",
-   "tier": "official"
-  },
-  "principal_source": {
-   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-   "title": "eAmbrosia single document PDO-FR-A0199",
-   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
-   "accessed": "2026-12-13",
-   "tier": "official",
-   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-FR-A0199_sd0.txt."
   }
  },
  "styles": {
@@ -171,15 +174,31 @@
     }
    ],
    "yields_source": {
-    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2282",
-    "title": "Cahier des charges (PDO-FR-A0199, eAmbrosia attachment 2282)",
-    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
-    "accessed": "2026-12-12",
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-dceb7462-aee6-4db6-a6f7-a7d5cb91349e/telechargement",
+    "title": "Cahier des charges: Côte Rôtie, order of 4 July 2024 (in French)",
+    "publisher": "French Ministry of Agriculture, Bulletin officiel",
+    "accessed": "2026-12-24",
     "tier": "official",
-    "note": "Version homologated by decree of 24 octobre 2011; later amendments may change these figures."
-   }
+    "note": "Version of 4 July 2024."
+   },
+   "min_alcohol_pct": 10.5,
+   "must_weight": [
+    {
+     "term": "Minimum grape sugar",
+     "value": 171,
+     "unit": "g/L sugar"
+    }
+   ],
+   "note": "Red wine only, picked by hand. At least 6,000 vines per hectare. The usual limit is 40 hl per hectare, and never more than 46 hl. Pieces of wood may not be used in the winemaking."
   },
   "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-dceb7462-aee6-4db6-a6f7-a7d5cb91349e/telechargement",
+    "title": "Cahier des charges: Côte Rôtie, order of 4 July 2024 (in French)",
+    "publisher": "French Ministry of Agriculture, Bulletin officiel",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   },
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
     "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
@@ -198,6 +217,14 @@
    "machine_translated": true,
    "translated_by": "editorial",
    "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-dceb7462-aee6-4db6-a6f7-a7d5cb91349e/telechargement",
+     "title": "Cahier des charges: Côte Rôtie, order of 4 July 2024 (in French)",
+     "publisher": "French Ministry of Agriculture, Bulletin officiel",
+     "accessed": "2026-12-24",
+     "tier": "official",
+     "note": "Figures in the English that changed were put right from this version. The French shown is from the older EU document below."
+    },
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
      "title": "eAmbrosia single document PDO-FR-A0199",
@@ -218,6 +245,14 @@
    "translated_by": "editorial",
    "sources": [
     {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-dceb7462-aee6-4db6-a6f7-a7d5cb91349e/telechargement",
+     "title": "Cahier des charges: Côte Rôtie, order of 4 July 2024 (in French)",
+     "publisher": "French Ministry of Agriculture, Bulletin officiel",
+     "accessed": "2026-12-24",
+     "tier": "official",
+     "note": "Figures in the English that changed were put right from this version. The French shown is from the older EU document below."
+    },
+    {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
      "title": "eAmbrosia single document PDO-FR-A0199",
      "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
@@ -229,5 +264,42 @@
    "summary": true,
    "cut_short": true
   }
+ },
+ "gaps": {
+  "items": [],
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "These vines are probably among the oldest in the Rhône valley. A Roman mosaic found at Saint-Romain-en-Gal, next door, shows the harvest. In the 17th century the wine went to Paris along the Loire, to avoid the high taxes of Lyon and Mâcon. Phylloxera, war and factory jobs then almost ended the vineyard: about 60 hectares were left in 1960. It was brought back from the 1960s on, and had 342 hectares in 2025.",
+  "key_dates": [
+   {
+    "year": 1940,
+    "event": "The AOC is created (18 October)"
+   },
+   {
+    "year": 1960,
+    "event": "Only about 60 hectares of vines are left"
+   },
+   {
+    "year": 1966,
+    "event": "Saint-Cyr-sur-Rhône joins (21 December)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-dceb7462-aee6-4db6-a6f7-a7d5cb91349e/telechargement",
+    "title": "Cahier des charges: Côte Rôtie, order of 4 July 2024 (in French)",
+    "publisher": "French Ministry of Agriculture, Bulletin officiel",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.vins-rhone.com/en/cotes-du-rhone-cru-aoc-cote-rotie",
+    "title": "Côte-Rôtie",
+    "publisher": "Inter Rhône (Vins Rhône)",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   }
+  ]
  }
 }
