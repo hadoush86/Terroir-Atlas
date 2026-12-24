@@ -237,7 +237,9 @@ const PLAIN = { leaf: 'leaf size', blade: 'leaf outline', lobes: 'number of lobe
 // span: the source gives a range of lobes ([3, 5], or [7, 9] for seven or more); the plate draws one of them, the words give both
 const N = { 1: 'no lobes', 3: 'three', 5: 'five', 7: 'seven', 9: 'nine' };
 const lobeWords = ([a, b]) => a === 1 ? `${N[1]} or ${b === 3 ? 'three' : `up to ${N[b]}`} lobes` : `${N[a]} ${b - a > 2 ? 'to' : 'or'} ${N[b]} lobes`;
-export const listed = (own, keys) => keys.filter(k => own?.[k] !== undefined).map(k => k === 'lobes' && own.span ? lobeWords(own.span) : SAY[k](own[k]));
+// long: the source gives the length of the bunch, not its overall size
+const lengthWords = v => v < 3 ? 'very short' : v === 3 ? 'short' : v < 5 ? 'short to medium-long' : v === 5 ? 'medium-long' : v < 7 ? 'medium-long to long' : v < 9 ? 'long' : 'very long';
+export const listed = (own, keys) => keys.filter(k => own?.[k] !== undefined).map(k => k === 'lobes' && own.span ? lobeWords(own.span) : k === 'bunch' && own.long ? `${lengthWords(own.bunch)} bunch` : SAY[k](own[k]));
 export const guessed = own => TRAITS.filter(k => own?.[k] === undefined).map(k => PLAIN[k]);
 const and = a => a.length < 2 ? a.join('') : `${a.slice(0, -1).join(', ')} and ${a[a.length - 1]}`;
 /** Which of leaf, bunch and berries rest on a source for this variety. */
