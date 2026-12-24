@@ -1,6 +1,6 @@
 // Botanical plates: original drawings of a grape's bunch, leaf and berries, made for this app by the code below.
 // Nothing is copied or traced from a photo or an existing plate: every outline is worked out from numbers. The numbers
-// are the variety's own where an official description gives them (data/web/grape_plates.json, on the scales of the OIV
+// are the variety's own where an official description gives them (data/web/grape_plates/<letter>.json, on the scales of the OIV
 // descriptor list); where none does, the plate uses the typical value in TYPICAL and the caption says so.
 // Pure functions, no DOM, so tests/plates_gate.mjs can draw every plate in Node.
 
@@ -11,7 +11,7 @@ export const LEAF_TRAITS = ['leaf', 'blade', 'lobes', 'cut', 'sinus', 'teeth'], 
 // width : length of a berry
 export const SHAPES = { flat: 1.1, round: 1, 'short oval': .9, 'blunt oval': .88, 'egg-shaped': .84, oval: .8, long: .66 };
 // reach of the four lobe tips on each side (middle, upper, lower, base) for each blade shape
-export const BLADES = { pentagonal: [1, .9, .74, .6], round: [.96, .93, .86, .72], wedge: [1, .92, .6, .46], heart: [1, .82, .72, .62], kidney: [.84, .96, .88, .7] };
+export const BLADES = { pentagonal: [1, .9, .74, .58], round: [.92, .95, .92, .82], wedge: [1, .98, .55, .34], heart: [1.1, .74, .74, .74], kidney: [.74, .95, 1, .84] };
 export const FORMS = ['cylindrical', 'conical', 'funnel'];
 export const SINUS = ['wide', 'open', 'narrow', 'closed', 'overlapping'];
 
@@ -47,9 +47,9 @@ function curve(p) {
 function leaf(t, rnd, size) {
   const B = BLADES[t.blade], n = t.lobes, deep = (t.cut - 1) / 8;
   // lobe tips [angle, reach] and the notches between them [angle, reach]; a leaf with fewer lobes has shallower notches
-  const up = n === 1 ? .04 : n === 3 ? mix(.12, .42, deep) : mix(.16, .62, deep);
-  const low = n <= 3 ? .03 : mix(.08, .46, deep), extra = n === 7 ? mix(.1, .3, deep) : 0;
-  const pet = { wide: 52, open: 26, narrow: 16, closed: 9, overlapping: 3 }[t.sinus];
+  const up = n === 1 ? .04 : n === 3 ? mix(.12, .5, deep) : mix(.12, .62, deep);
+  const low = n <= 3 ? .03 : mix(.07, .5, deep), extra = n === 7 ? mix(.2, .44, deep) : 0;
+  const pet = { wide: 74, open: 36, narrow: 17, closed: 5, overlapping: -16 }[t.sinus];
   const side = s => {
     const j = () => (rnd() - .5);
     const T = [[0, B[0]], [s * (54 + 3 * j()), B[1] + .03 * j()], [s * (103 + 4 * j()), B[2] + .03 * j()], [s * (146 + 3 * j()), B[3]]];
@@ -72,13 +72,13 @@ function leaf(t, rnd, size) {
   };
   const P = (a, r) => [Math.sin(rad(a)) * r * size, -Math.cos(rad(a)) * r * size];
   // teeth: walk along the outline and push it out into points
-  const bite = mix(.022, .066, (t.teeth - 1) / 8);
+  const bite = mix(.014, .088, (t.teeth - 1) / 8);
   const toothed = s => {
     const e = env(s), pts = e.map(([a, r]) => P(a, r)), L = [0];
     for (let i = 1; i < pts.length; i++) L.push(L[i - 1] + Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]));
     const total = L[L.length - 1], out = [], tips = [];
     const at = d => { let i = 1; while (i < L.length - 1 && L[i] < d) i++; const u = (d - L[i - 1]) / (L[i] - L[i - 1] || 1); return [mix(e[i - 1][0], e[i][0], u), mix(e[i - 1][1], e[i][1], u)]; };
-    let d = 0; const step = size * .1;
+    let d = 0; const step = size * mix(.085, .118, (t.teeth - 1) / 8);
     while (d < total - step * .3) {
       const w = Math.min(step * (.72 + .62 * rnd()), total - d), h = bite * (.7 + .6 * rnd());
       const [a0, r0] = at(d), [am, rm] = at(d + w * .42), [ae, re] = at(d + w * .86);
@@ -169,11 +169,11 @@ export function plateSVG(id, name, colour, own, label) {
   const t = traitsOf(own), rnd = seeded(id), u = 'p' + id.replace(/[^a-z0-9]/gi, '');
   const flip = rnd() < .5 ? -1 : 1, W = 600, H = 700;
   const size = mix(118, 186, (t.leaf - 1) / 8), lf = leaf(t, rnd, size), bn = bunch(t, rnd);
-  const topY = 150, cx = 300 - flip * 62, tilt = flip * (24 + 10 * rnd());
-  const node = [cx + flip * 6, 62], leafAt = [clamp(cx + flip * 172, 176, 424), 214];
+  const topY = 150, cx = 300 - flip * 92, tilt = flip * (24 + 10 * rnd());
+  const node = [cx + flip * 6, 62], reach = size * .96 + 22, leafAt = [clamp(cx + flip * (bn.wide * .8 + size * .92), reach, W - reach), 214];
   // cane across the top, tendril on the far side
-  const cane = [[cx - flip * 215, 80 + 8 * rnd()], [cx - flip * 90, 58], node, [cx + flip * 130, 46], [cx + flip * 285, 60 - 14 * rnd()]];
-  const caneD = curve(cane), tn = [cx - flip * 104, 60], turns = 2.4 + rnd();
+  const cane = [[cx - flip * 172, 78 + 8 * rnd()], [cx - flip * 88, 58], node, [cx + flip * 130, 46], [cx + flip * 348, 62 - 14 * rnd()]];
+  const caneD = curve(cane), tn = [cx - flip * 84, 60], turns = 2.4 + rnd();
   const tend = [tn, [tn[0] - flip * 26, 106], [tn[0] - flip * 44, 152]];
   for (let i = 1; i <= 16; i++) { const a = i / 16 * turns * 2 * Math.PI, r = 19 * (1 - i / 21); tend.push([tn[0] - flip * (44 + 19) + flip * Math.cos(a) * r, 156 + Math.sin(a) * r + i * 1.7]); }
   const stalkEnd = [leafAt[0], leafAt[1]];
@@ -244,10 +244,13 @@ export function plateAlt(name, colour, own) {
 }
 /** Captions as plain text: one line for Beginner, the full account for Expert. */
 export function plateWords(name, colour, own, colourFrom) {
-  const parts = partsSourced(own), miss = guessed(own);
-  const begin = parts.length === 3 ? `Illustration drawn for this app, not a photo. Leaf, bunch and berries follow published descriptions of ${name}${miss.length ? '; details they leave out are drawn as typical for a grapevine' : ''}.`
-    : parts.length ? `Illustration drawn for this app, not a photo. The ${and(parts)} follow${parts.length === 1 && parts[0] !== 'berries' ? 's' : ''} a published description of ${name}; the rest is drawn as typical for a grapevine.`
-      : `Illustration drawn for this app, not a photo. Only the berry colour is that of ${name}: no official description of its leaf and bunch was found, so both are drawn as typical for a grapevine.`;
+  const parts = partsSourced(own), miss = guessed(own), typical = ['leaf', 'bunch', 'berries'].filter(n => !parts.includes(n));
+  const lead = 'Illustration drawn for this app, not a photo.', be = a => a.length > 1 || a[0] === 'berries';
+  // a leaf known only by its size or teeth still has a typical outline, and the caption says so
+  const outline = parts.includes('leaf') && own.blade === undefined && own.lobes === undefined;
+  const begin = !parts.length ? `${lead} Only the berry colour is that of ${name}: no official description of its shape was found, so the leaf, the bunch and the berry shape are typical of a grapevine, not of this grape.`
+    : typical.length ? `${lead} The ${and(parts)} follow${be(parts) ? '' : 's'} a published description of ${name}. The ${and(typical)} ${be(typical) ? 'are' : 'is'} typical of a grapevine, not of this grape.${outline ? ' So is the outline of the leaf.' : ''}`
+      : `${lead} Leaf, bunch and berries follow published descriptions of ${name}.${outline ? ' The outline of the leaf is typical of a grapevine, not of this grape.' : miss.length ? ' Details they leave out are drawn as typical for a grapevine.' : ''}`;
   const rows = [['Leaf', LEAF_TRAITS], ['Bunch', BUNCH_TRAITS], ['Berries', BERRY_TRAITS]].map(([n, k]) => [n, listed(own, k)]).filter(([, a]) => a.length).map(([n, a]) => `${n}: ${a.join(', ')}.`);
   return { begin, expert: `${rows.join(' ')}${rows.length ? ' ' : ''}Berry colour: ${COLOUR[colour]} (${colourFrom}).`, typical: miss.length ? `Drawn as typical, no source found: ${miss.join(', ')}.` : '' };
 }

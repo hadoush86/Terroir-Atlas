@@ -40,6 +40,10 @@ for (const f of fs.readdirSync(new URL('data/web/grape_plates/', root))) {
     const w = plateWords(name, colour, e.t, 'VIVC'), text = `${w.begin} ${w.expert} ${w.typical}`;
     if (!w.begin.startsWith('Illustration drawn for this app, not a photo.') || /undefined|NaN/.test(text)) say('caption is broken');
     if (TRAITS.some(k => !(k in e.t)) !== !!w.typical) say('caption hides what is only typical');
+    // the one-line Beginner caption names every part, and the leaf outline, that is typical and not this grape's own
+    const told = w.begin.split('.').filter(x => /typical/.test(x) || /So is the outline/.test(x)).join('.'), sourced = partsSourced(e.t);
+    for (const part of ['leaf', 'bunch', sourced.length ? 'berries' : 'berry shape']) if (!sourced.includes(part) && !told.includes(part)) say(`caption does not say the ${part} is typical`);
+    if (sourced.includes('leaf') && !('blade' in e.t) && !('lobes' in e.t) && !/outline of the leaf/.test(told)) say('caption does not say the leaf outline is typical');
     const shape = svg.replace(/aria-label="[^"]*"/, '').replaceAll(id, '').replaceAll(name, '');
     if (drawn.has(shape)) say(`same drawing as ${drawn.get(shape)}`);
     drawn.set(shape, id); most = Math.max(most, svg.length); traitsOf(e.t);
