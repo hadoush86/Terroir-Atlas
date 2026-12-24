@@ -1255,7 +1255,7 @@ for (const gid of [...b12Grapes, ...b13Grapes, ...b14Grapes, ...b15Grapes, ...b1
       }
       if (id === 'fr-bandol' && (serve.length !== 2 || !/vinsdeprovence\.com/.test(full))) hits.push('clean:fr-bandol: Serving is not in both Beginner and Expert with its rosé source');
     }
-    if (r.official_texts?.wine && !new RegExp((r.official_texts.wine.summary ? 'Summed up in English' : 'Translated') + ' from the official').test(exp)) hits.push(`clean:${id}: Expert does not show the new text with its note`);
+    if (r.official_texts?.wine && !new RegExp((r.official_texts.wine.summary ? 'Summed up in English' : 'Translated') + ' from the (older )?official').test(exp)) hits.push(`clean:${id}: Expert does not show the new text with its note`);
   }
 }
 
@@ -1331,6 +1331,43 @@ for (const gid of [...b12Grapes, ...b13Grapes, ...b14Grapes, ...b15Grapes, ...b1
     }
   }
   console.log(`Pages that show three grapes off a longer list and say that it is not a ranking: ${three}`);
+}
+
+// Wine colours and styles tell one story (review of 24 Dec 2026: Médoc's white beside a French text of 2011 that knew only red; White 1,256 on
+// its page, 1,263 in the Filter):
+//   a. the Wine styles list, the style's own page and the Filter show the same number of areas
+//   b. an area whose wine list names a red, white, rosé or sparkling wine is listed under that style
+//   c. a French original that names only red may not stand under a page with white unless it is marked as the older version, and the reverse
+{
+  const Styles = await import(`${ROOT}/app/styles.js`), Explore = await import(`${ROOT}/app/explore.js`), { styleAreas, fmt } = await import(`${ROOT}/app/util.js`);
+  const S = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/web/styles.json'), 'utf8')).styles, by = Object.fromEntries(S.map(s => [s.key, new Set(styleAreas(s))]));
+  const { facets } = await Explore.loadFacets(), list = await Styles.stylesSheet(), shown = [];
+  for (const s of S) {
+    const n = by[s.key].size, filter = Explore.match(facets, { style: s.key }).ids.size, page = await Styles.styleSheet(s.key, async ids => `<i data-n="${ids.length}"></i>`);
+    const head = page.match(/<p class="sub">([\d,]+) areas?/)?.[1], row = list.match(new RegExp(`href="#/s/${s.key}"[^>]*><b>[^<]*</b> · ([\\d,]+) area`))?.[1];
+    const linked = [...page.matchAll(/data-n="(\d+)"/g)].reduce((t, m) => t + +m[1], 0);
+    if (head !== fmt(n) || row !== fmt(n) || filter !== n || linked !== n) hits.push(`styles:${s.key}: page says ${head}, list ${row}, Filter ${filter}, areas linked ${linked}, all should be ${n}`);
+    if (s.ids.length !== n && !page.includes(`The Filter counts the same ${fmt(n)}.`)) hits.push(`styles:${s.key}: the page does not say what its ${n} are made of`);
+    shown.push(`${s.key} ${n}`);
+  }
+  let olds = 0;
+  for (const f of fs.readdirSync(path.join(ROOT, 'data/wines'))) {
+    const w = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/wines', f), 'utf8')), L = w.styles?.list || [];
+    if (!w.id) continue;
+    const cols = new Set(L.map(x => x.colour === 'rosé' ? 'rose' : x.colour).filter(c => ['red', 'white', 'rose'].includes(c)));
+    if (L.some(x => x.kinds?.includes('sparkling'))) cols.add('sparkling');
+    for (const c of cols) if (!by[c].has(w.id)) hits.push(`styles:${w.id}: its wine list names a ${c} wine, but the ${c} style page and the Filter leave it out`);
+    const t = JSON.parse(fs.readFileSync(path.join(ROOT, `data/regions/${w.id}.json`), 'utf8')).official_texts?.wine;
+    if (t?.original_older) olds++;
+    if (t?.lang !== 'fr' || !t.original || t.original_older) continue;
+    for (const x of t.original.split(/(?<=[.!?])\s+/)) {   // only a sentence that says which wines the name is for
+      if (!/réservée?s? aux (?:différents )?vins|vins sont des vins/i.test(x) || /mention|doux naturels/i.test(x)) continue;
+      const red = /\brouges?\b/i.test(x), white = /\bblancs?\b/i.test(x);
+      if (cols.has('white') && red && !white) hits.push(`original:${w.id}: the page lists white wine, its French original is for red only`);
+      if (cols.has('red') && white && !red) hits.push(`original:${w.id}: the page lists red wine, its French original is for white only`);
+    }
+  }
+  console.log(`Areas per wine style, the same on the list, the page and the Filter: ${shown.join(', ')}; older originals marked as such: ${olds}`);
 }
 
 if (hits.length) {

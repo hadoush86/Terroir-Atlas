@@ -156,6 +156,7 @@ def rest(rid, x):
             for t in ('wine', 'link'):
                 src = [s for s in d['official_texts'][t]['sources'] if s['url'] != spec['url']]
                 d['official_texts'][t]['sources'] = [{**spec, 'note': 'The figures in the English were checked against this version. The French shown is from the older EU document below.'}] + src
+                d['official_texts'][t]['original_older'] = True
     edit(rid, region)
 
 

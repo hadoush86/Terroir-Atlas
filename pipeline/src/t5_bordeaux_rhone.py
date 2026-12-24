@@ -1,7 +1,7 @@
 """Tier 5-1 (24 Dec 2026): eight Bordeaux areas and Côte-Rôtie, read from the French rule books in force.
 
 Run after t4_france.py and clean_english.py, before build_curated.py. Safe to run again: every value is set, not appended.
-Eight of the nine rule books changed between 2023 and 2026. The EU register still holds those of 2011, so the pages now rest on
+Eight of the nine rule books changed between 2023 and 2026. Our EU documents are those of 2011, so the pages now rest on
 the texts in the official bulletin of the French Ministry of Agriculture. Saint-Julien alone still has its rule book of 2011.
 The wine and land texts come from pipeline/text/clean, where the figures that changed were put right by hand.
 """
@@ -25,6 +25,7 @@ SJ_CC = S('https://ec.europa.eu/geographical-indications-register/eambrosia-publ
 SE_CC = BO('boagri', '6284af8e-1e67-4d23-a17d-b90768b8ec97', 'Saint-Estèphe', '27 April 2026')
 HM_CC = BO('boagri', 'f1b84e6a-7c8c-4bdb-916f-9cae0b31ba08', 'Haut-Médoc', '31 July 2025')
 ME_CC = BO('boagri', '215c7e43-3794-4aea-b062-4ed370573b8c', 'Médoc', '31 July 2025')
+ME_OJ = S('https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=OJ:C_202601140', 'Médoc: approved change to the rule book, single document, Official Journal C/2026/1140, 2 March 2026 (in French)', 'European Union, EUR-Lex')
 PL_CC = BO('boagri', 'eafa5b1a-119b-4042-814b-a0a10646c996', 'Pessac-Léognan', '10 December 2024')
 GR_CC = BO('boagri', '58781a8e-a41e-41df-a9eb-4b9ca4353e75', 'Graves', '19 September 2025')
 SA_CC = BO('boagri', 'eadb5a1d-5cbd-4817-90a8-05163683bb05', 'Sauternes', '25 March 2026')
@@ -47,7 +48,7 @@ REDS, WHITES = [CSV, MER, CFR, PVE, COT, CAR], [SEM, SAU, SGR, MUS]
 SIX = 'Cabernet Sauvignon, Merlot, Cabernet Franc, Petit Verdot, Cot (Malbec) and Carmenère; the rule book sets no share for each'
 FOUR = 'Sémillon, Sauvignon Blanc, Sauvignon Gris and Muscadelle; the rule book sets no share for each'
 ADAPT = 'at most 5% of an estate’s vines and 10% of a blend'
-NEW = lambda day: f'Read from the French rule book in force, set by an order of {day}. The EU register still holds the version of 2011.'
+NEW = lambda day: f'Read from the French rule book in force, set by an order of {day}.'
 
 
 def ladder(term, alc, release, src, must=None):
@@ -229,6 +230,8 @@ R = {
         'somm_notes': 'The rule book states no shortest ageing and no first date of sale of its own.',
     },
 }
+# older originals that say less than the version in force: said next to the text itself
+OLDER = {('fr-graves', 'wine'): 'This older text knows only red and dry white Graves. The rule book in force, set by an order of 19 September 2025, also has sweet white.'}
 PASSED = {'fr-medoc': ('white',), 'fr-graves': ('sweet',)}   # style pages these areas now belong to
 NAMES = {'fr-medoc': ['medoc rouge', 'medoc blanc'], 'fr-graves': ['graves rouge', 'graves blanc'], 'fr-pessac-leognan': ['pessac leognan', 'pessac leognan blanc', 'pessac leognan rouge'],
          'fr-cote-rotie': ['cote rotie', 'cote rotie rouge'], 'fr-saint-estephe': ['saint estephe'], 'fr-saint-julien': ['saint julien'], 'fr-haut-medoc': ['haut medoc']}
@@ -265,6 +268,13 @@ def rest(rid, x):
             for t in ('wine', 'link'):
                 src = [s for s in d['official_texts'][t]['sources'] if s['url'] != spec['url']]
                 d['official_texts'][t]['sources'] = [{**spec, 'note': 'Figures in the English that changed were put right from this version. The French shown is from the older EU document below.'}] + src
+                d['official_texts'][t]['original_older'] = OLDER.get((rid, t), True)
+        if rid == 'fr-medoc':   # the EU notice of 2026 holds the description in force, white wine included
+            w = d['official_texts']['wine']
+            w['original'] = (ROOT / 'pipeline/text/official/fr-medoc_wine_C_202601140.fr.txt').read_text('utf8').strip()
+            w['sources'] = [{**ME_OJ, 'note': 'Summed up in English for this atlas from this text; the original is shown alongside.'}, spec]
+            w.pop('cut_short', None)
+            w.pop('original_older', None)
     edit(rid, region)
 
 

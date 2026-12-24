@@ -231,6 +231,11 @@ def drop_grapes(rid, ids):
     compact('data/web/facets.json', fac)
 
 
+# older originals that say less than the version in force: said next to the text itself
+OLDER = {('it-asti', 'wine'): 'This older text knows only sweet Asti. The rule book in force lets Asti run from bone dry to sweet.',
+         ('it-fiano-di-avellino', 'wine'): 'This older text does not have the sparkling wine that the rule book in force allows.'}
+
+
 def rest(rid, x):
     """What the shared code does not set: the version of the rule book, limits, and the text's own source."""
     spec, day = x['spec'], x['version']
@@ -252,6 +257,7 @@ def rest(rid, x):
         for t in ('wine', 'link'):
             src = [s for s in d['official_texts'][t]['sources'] if s['url'] != spec['url']]
             d['official_texts'][t]['sources'] = [{**spec, 'note': note}] + src
+            d['official_texts'][t]['original_older'] = OLDER.get((rid, t), True)
     edit(rid, region)
     if rid in DATED:
         p = ROOT / f'data/wines/{rid}.json'

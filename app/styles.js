@@ -1,6 +1,6 @@
 // Wine style pages (#/s and #/s/<key>), Phase 2. Lists come from data/web/styles.json, built by
 // pipeline/src/build_styles.py from official texts only; typical (planted) lists are labelled apart.
-import { getJSON, esc, escN, fmt, srcList } from './util.js';
+import { getJSON, esc, escN, fmt, srcList, styleAreas } from './util.js';
 
 let stP = null;
 const load = () => (stP ||= getJSON('data/web/styles.json'));
@@ -21,14 +21,14 @@ export const STYLE_SEARCH = [
 export async function stylesSheet() {
   const d = await load();
   return `<h1>Wine styles</h1><p class="sub">Find the areas that make each kind of wine</p>
-    ${d.styles.map(s => `<a class="rowbtn" href="#/s/${esc(s.key)}" style="text-decoration:none"><b>${esc(s.name)}</b> · ${fmt(s.ids.length)} area${s.ids.length === 1 ? '' : 's'} ›</a>`).join('')}
+    ${d.styles.map(s => `<a class="rowbtn" href="#/s/${esc(s.key)}" style="text-decoration:none"><b>${esc(s.name)}</b> · ${fmt(styleAreas(s).length)} area${styleAreas(s).length === 1 ? '' : 's'} ›</a>`).join('')}
     <p class="note">${escN(d.about)}</p>`;
 }
 
 /** The area ids a style page lists (to frame them on the map). */
 export async function styleIds(key) {
   const d = await load(), s = d.styles.find(x => x.key === key);
-  return s ? [...s.ids, ...(s.semi || []), ...(s.typical || [])] : [];
+  return s ? styleAreas(s) : [];
 }
 
 // Phase 5 (audit: say plainly which style names are legal): the legal status of each name, from the texts the style pages cite
@@ -42,13 +42,16 @@ const LEGAL_NOTE = {
 export async function styleSheet(key, regionLinks) {
   const d = await load(), s = d.styles.find(x => x.key === key);
   if (!s) return null;
-  const n = s.ids.length;
-  return `<h1>${esc(s.name)}</h1><p class="sub">${fmt(n)} area${n === 1 ? '' : 's'} where an official text names this style${s.semi?.length ? `, plus ${fmt(s.semi.length)} that make only lightly sparkling wine (${fmt(n + s.semi.length)} in all, the number the Filter counts)` : ''}</p>
+  const n = s.ids.length, all = styleAreas(s).length;
+  const parts = [`${fmt(n)} where an official text names this style`, s.semi?.length ? `${fmt(s.semi.length)} that make only lightly sparkling wine` : '',
+    s.typical?.length ? `${fmt(s.typical.length)} known only from planting statistics, listed apart below as typical` : ''].filter(Boolean);
+  return `<h1>${esc(s.name)}</h1><p class="sub">${fmt(all)} area${all === 1 ? '' : 's'}${parts.length > 1 ? '' : ' where an official text names this style'}</p>
+    ${parts.length > 1 ? `<p class="note">${parts.join(', and ')}. The Filter counts the same ${fmt(all)}.</p>` : ''}
     ${LEGAL_NOTE[key] ? `<p class="flag"><b>Is this a legal term?</b> ${LEGAL_NOTE[key]}</p>` : ''}
     <p>${escN(s.what)}</p>
     ${n ? await regionLinks(s.ids) : '<p class="note">No area in the atlas has an official text naming this style.</p>'}
     ${s.semi?.length ? `<h2>Semi-sparkling only (${fmt(s.semi.length)})</h2><p class="note">Lightly fizzy wines (EU category 8, 1 to 2.5 bar), in areas that do not also list a fully sparkling wine.</p>${await regionLinks(s.semi)}` : ''}
-    ${s.typical?.length ? `<h2>From planting statistics <span class="typ">typical</span></h2><p class="note">${escN(s.typical_what)} These areas' rules do not name wine styles.</p>${await regionLinks(s.typical)}` : ''}
+    ${s.typical?.length ? `<h2>From planting statistics (${fmt(s.typical.length)}) <span class="typ">typical</span></h2><p class="note">${escN(s.typical_what)} These areas' rules do not name wine styles.</p>${await regionLinks(s.typical)}` : ''}
     <p class="note">Not every area is listed: the atlas includes an area under a style only when it has read an official text that names the style. An area missing here may still make it.</p>
     ${srcList(s.sources)}
     <p><a class="link" href="#/s">All wine styles ›</a></p>`;

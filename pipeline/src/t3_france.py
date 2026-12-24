@@ -38,6 +38,7 @@ GI_CC, GI_IN = CC(2878, 'Gigondas'), IN(31889, 'Gigondas')
 GI_VT = VT('les-meilleurs-accords-mets-vins-du-gigondas', 'Gigondas')
 GI_GU = S('https://fells.co.uk/wp-content/uploads/Gigondas-Red-Wine-Vintages-2018-_-E.GUIGAL.pdf', 'Gigondas 2018 (technical sheet)', 'E. Guigal (producer), via Fells', 'secondary')
 GI_CH = S('https://www.chapoutier.com/media/produit_ft_import/gigondas.pdf', 'Gigondas (technical sheet)', 'M. Chapoutier (producer)', 'secondary')
+GI_OJ = S('https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:52023XC0616(03)', 'Gigondas: approved change to the rule book, single document, Official Journal C 211, 16 June 2023 (in French)', 'European Union, EUR-Lex') | {'accessed': '2026-12-24'}
 GI_DC = S('https://www.decanter.com/wine/andrew-jefford-clairette-is-the-brother-of-grenache-and-the-perfect-variety-for-revealing-terroir-here-560428', 'Andrew Jefford on white Gigondas', 'Decanter', 'reliable')
 GI_WA = S('https://wineanorak.com/?p=21873', 'White Gigondas', 'The Wine Anorak', 'reliable')
 VQ_CC, VQ_IN = CC(2922, 'Vacqueyras'), IN(5769, 'Vacqueyras')
@@ -142,19 +143,19 @@ R = {
         'year': (1971, 'The protected name was created by a decree of 6 January 1971.', [GI_CC]),
         'history': ('Soldiers of the Roman Second Legion are said to have settled here. The old name, Jucunditas, means joy. In 1771 a rule already set the date of the harvest. In the 19th century Eugène Raspail did much for the vines. In 1956 a hard frost killed the olive trees, and vines took their place. After years of work the village won a name of its own in 1971. White Gigondas was approved in 2022, and the first vintage is 2023.',
                     [(1771, 'A rule sets the date of the harvest'), (1956, 'Frost kills the olive trees, and vines spread'), (1971, 'The AOC is created (6 January)'), (2023, 'First vintage of white Gigondas')], [GI_CC, GI_DC, GI_WA]),
-        'wine': 'Red Gigondas runs from ruby to dark garnet. It is firm and generous, with very ripe red and black fruit. With age come forest floor and truffle. It is made to keep.\n\nRosé is rare. It has a deep pink colour, smells of almond and small cooked fruit, and feels strong but balanced.\n\nAbout 99% of the wine was red in 2009. White wine joined with the 2023 vintage, so this rule book does not describe it.',
+        'wine': 'Red Gigondas runs from ruby to dark garnet. It is firm and generous, with very ripe red and black fruit. With age come forest floor and truffle. It is made to keep.\n\nRosé is rare. It has a deep pink colour, smells of almond and small cooked fruit, and feels strong but balanced.\n\nWhite wine was added in 2023. It has at least 12% natural alcohol and at least 70% Clairette Blanche. It is pale with green tints, more golden with age, and mineral and fresh.',
         'link': 'Gigondas is a single village in the Vaucluse, at the foot of the jagged limestone peaks called the Dentelles de Montmirail. The peaks hold back the morning sun, so grapes ripen slowly.\n\nVines climb from 160 to about 400 metres and face west or north-west. The upper land has sand and limestone. The lower terraces of the river Ouvèze have red clay and stones.\n\nThe weather is Mediterranean: hot, dry and sunny. A strong north wind, the Mistral, keeps the vines healthy.',
         'list': [style('Gigondas rouge', 'Dry red wine', 'red', STILL, 'At least 50% Grenache, and at least 15% Syrah and Mourvèdre together. These three make up at least 90% of the vines', [GR, SY, MO]),
                  style('Gigondas rosé', 'Dry rosé wine', 'rose', STILL, 'The same rule as for the red', [GR, SY, MO]),
-                 style('Gigondas blanc', 'Dry white wine, since the 2023 vintage', 'white', STILL, 'At least 70% Clairette, says Decanter. This is newer than the rule book used here', [CLB])],
+                 style('Gigondas blanc', 'Dry white wine, since the 2023 vintage', 'white', STILL, 'At least 70% Clairette Blanche', [CLB])],
         'styles': {},
         'roles': [('', 'red and rosé wines', [GR, SY, MO], [i for i in MINOR[:9]] + [CI, ('piquepoul-blanc', 'Piquepoul Blanc')] + MINOR[9:] + [('trebbiano-toscano', 'Ugni Blanc')])],
         'rules': {'ageing': [RULE('Red', 'Sold from 31 March after the harvest'), RULE('Rosé', 'Sold from 15 January after the harvest')],
                   'note': 'Natural alcohol of at least 12.5%, and at most 14.5% in total after any added sugar.'},
         'grapes_note': 'Every variety the rule book permits. Grenache leads, and Syrah and Mourvèdre are its official partners. The list is from 2011, before white wine was allowed.',
         'principal': ['garnacha-tinta', 'syrah', 'monastrell'],
-        'note': OLD + ' White wine was added in 2022, so the facts on it come from Decanter.', 'summary': None,
-        'somm_notes': 'The words on taste cover red and rosé. The rule book in the register is older than the white wine.',
+        'note': OLD + ' White wine was added later: its rules come from the EU notice of 16 June 2023.', 'summary': None,
+        'somm_notes': 'The words on taste cover red and rosé. The EU notice of 2023 calls the white pale with green tints, mineral and fresh.',
         'ladder': {'Gigondas (rosé)': {'release': 'from 15 January after the harvest'}, 'Gigondas (red)': {'release': 'from 31 March after the harvest'}},
     },
     'fr-vacqueyras': {
@@ -276,5 +277,13 @@ if __name__ == '__main__':
     for rid, src in LAND.items():
         edit(rid, lambda d: d['official_texts']['link'].update(sources=src))
     edit('fr-minervois', lambda d: d['grapes'].update(principal_source=MI_WK))
+    # the EU notice of 2023 holds the description in force, white wine included; our older copy said red and rosé only
+    edit('fr-gigondas', lambda d: d['official_texts']['wine'].update(
+        original=(ROOT / 'pipeline/text/official/fr-gigondas_wine_C_2023_211.fr.txt').read_text('utf8').strip(),
+        sources=[{**GI_OJ, 'note': 'Translated for this atlas from this text; the original is shown alongside.'}]))
+    p = ROOT / 'data/wines/fr-gigondas.json'
+    w = json.loads(p.read_text('utf8'))
+    w['styles']['sources'] = [x for x in w['styles']['sources'] if x['url'] != GI_OJ['url']] + [GI_OJ]
+    p.write_text(json.dumps(w, ensure_ascii=False, separators=(',', ':')), 'utf8')
     names()
     print(len(R), 'regions')

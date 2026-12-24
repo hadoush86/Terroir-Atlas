@@ -41,13 +41,13 @@ STYLES = [
 SWEET_KINDS = {'sweet', 'late-harvest', 'noble-rot', 'dried-grape'}
 
 
-def main():
+def compute():
     ids = defaultdict(set)
     facets = json.load(open(os.path.join(ROOT, 'data', 'web', 'facets.json')))
     for f in glob.glob(os.path.join(ROOT, 'data', 'wines', '*.json')):
         w = json.load(open(f))
         for x in (w.get('styles') or {}).get('list') or []:
-            c, k = x.get('colour'), set(x.get('kinds') or [])
+            c, k = {'rosé': 'rose'}.get(x.get('colour'), x.get('colour')), set(x.get('kinds') or [])
             if c in ('red', 'white', 'rose'):
                 ids[c].add(w['id'])
             if 'sparkling' in k:
@@ -115,6 +115,11 @@ def main():
             e['typical_what'] = ('Also, from planting statistics (typical, not a rule): areas where '
                                  + ('red' if key == 'red' else 'white') + ' grapes are at least half of the wine-grape area.')
         out['styles'].append(e)
+    return out
+
+
+def main():
+    out = compute()
     json.dump(out, open(os.path.join(ROOT, 'data', 'web', 'styles.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
     print({e['key']: (len(e['ids']), len(e.get('semi', [])), len(e.get('typical', []))) for e in out['styles']})
 

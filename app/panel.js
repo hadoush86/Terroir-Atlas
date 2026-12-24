@@ -18,8 +18,8 @@ const LANG_EN = { ca: 'Catalan', gl: 'Galician', eu: 'Basque', de: 'German', it:
 function officialText(t) {
   const paras = t.text.split(/\n\n+/).map(x => `<p>${esc(x)}</p>`).join('');
   const lang = LANG_EN[t.lang] || t.lang;
-  return `${paras}${t.machine_translated ? `<p class="note">${(t.translated_by === 'editorial' || t.translated_by === 'assistant') ? `${t.summary ? 'Summed up in English' : 'Translated'} from the official ${esc(lang)} text for this atlas${t.cut_short ? ', from the part of it that our copy holds' : ''}` : `Machine translation (offline) of the official ${esc(lang)} text; wording may be awkward`}. The original is authoritative.</p>
-    <details class="orig"><summary>Original ${esc(lang)} text</summary>${t.original.split(/\n\n+/).map(x => `<p lang="${esc(t.lang)}">${esc(x)}</p>`).join('')}</details>`
+  return `${paras}${t.machine_translated ? `<p class="note">${(t.translated_by === 'editorial' || t.translated_by === 'assistant') ? `${t.summary ? 'Summed up in English' : 'Translated'} from the ${t.original_older ? 'older ' : ''}official ${esc(lang)} text for this atlas${t.cut_short ? ', from the part of it that our copy holds' : ''}${t.original_older ? ', then checked against the version in force' : ''}` : `Machine translation (offline) of the official ${esc(lang)} text; wording may be awkward`}. ${t.original_older ? 'The version in force' : 'The original'} is authoritative.</p>
+    <details class="orig"><summary>${t.original_older ? `Older ${esc(lang)} text, not the version in force` : `Original ${esc(lang)} text`}</summary>${typeof t.original_older === 'string' ? `<p class="note">${esc(t.original_older)}</p>` : ''}${t.original.split(/\n\n+/).map(x => `<p lang="${esc(t.lang)}">${esc(x)}</p>`).join('')}</details>`
     : t.lang && t.lang !== 'en' ? `<p class="note">The official ${esc(lang)} text, as published. No English translation is available.</p>` : ''}${srcList(t.sources)}`;
 }
 
@@ -1194,7 +1194,7 @@ function legendBase(layers, meta, id) {
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v10-180';
+export const APP_VERSION = 'ta-v10-181';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]

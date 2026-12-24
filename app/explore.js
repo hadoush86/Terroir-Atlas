@@ -1,7 +1,7 @@
 // Phase 5 tools: filter sheet (grape, skin colour, category, soil, GDD band, altitude, classification, Old/New World),
 // compare view (2-3 regions) and the elevation-profile chart. Facets come from data/web/facets.json (build_web.py):
 // climate, soil and altitude exist only for regions with a terrain model; nothing is estimated for the rest.
-import { getJSON, esc, norm, fmt, rname } from './util.js';
+import { getJSON, esc, norm, fmt, rname, styleAreas } from './util.js';
 import { sommData, cmpShares, cmpLadder, cmpTaste } from './somm.js';
 
 // WRB reference soil groups gathered into a few plain families for the filter (audit item 4); the WRB name stays
@@ -41,7 +41,7 @@ export function loadFacets() {
     getJSON('data/web/styles.json'), getJSON('data/web/curated_facets.json').catch(() => ({ food_tags: {}, regions: {} }))])
     .then(([facets, regs, grapes, st, cf]) => {
       for (const r of regs) if (facets[r.id]) facets[r.id].c = r.c;
-      for (const s of st.styles) for (const id of [...s.ids, ...(s.semi || []), ...(s.typical || [])]) if (facets[id]) (facets[id].st ||= []).push(s.key);
+      for (const s of st.styles) for (const id of styleAreas(s)) if (facets[id]) (facets[id].st ||= []).push(s.key);
       for (const [id, x] of Object.entries(cf.regions)) if (facets[id] && x.fd) facets[id].fd = x.fd;
       return { facets, regs, grapes, styles: st.styles.map(s => [s.key, s.key === 'sparkling' ? 'Sparkling, incl. lightly sparkling' : s.name]), foodTags: cf.food_tags };
     }));

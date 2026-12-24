@@ -159,3 +159,7 @@ export function borrowedNote(r, by, landmark) {
   if (at !== r) out.push(`No confirmed position was found for this ${kind}, so it has no pin and the map opens on ${at ? at === pic ? rname(at) : larger(at) : 'the country’s wine areas'}.`);
   return out.join(' ');
 }
+
+/** Every area of a wine style: named by an official text, only lightly sparkling, or known from planting statistics.
+ *  The Wine styles list, the style's own page, the map frame and the Filter all count with this, so they show one number. */
+export const styleAreas = s => [...new Set([...s.ids, ...(s.semi || []), ...(s.typical || [])])];
