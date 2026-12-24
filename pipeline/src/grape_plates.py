@@ -1,0 +1,70 @@
+"""Shape traits behind the botanical plates of the grape pages (drawn in the browser by app/plate.js).
+
+Every trait is typed in by hand from the page named beside it (read on the date in D), never copied from a picture.
+Scales follow the OIV descriptors, 1 to 9 (3 small, 5 medium, 7 large). A trait nobody describes is left out: the
+plate then draws a typical value and its caption says so. A grape gets a plate only once it is listed here.
+Output: data/web/grape_plates/<first letter>.json. Check: node tests/plates_gate.mjs
+Usage: python3 pipeline/src/grape_plates.py
+"""
+import json
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+OUT = ROOT / "data/web/grape_plates"
+D='2026-12-24'
+PG=lambda n:(f'Plantgrape, the French grapevine catalogue (IFV, INRAE, Institut Agro)',f'https://plantgrape.plantnet-project.org/en/cepage/{n}')
+IT=lambda c:('Italian national register of vine varieties (Ministry of Agriculture)',f'http://catalogoviti.politicheagricole.it/scheda.php?codice={c}')
+G={
+'verdejo-blanco':(dict(leaf=3,blade='round',lobes=5,teeth=3,bunch=5,dense=7,berry=5,shape='oval'),[('leaf bunch berry',*PG('Verdejo'))]),
+'parellada':(dict(leaf=7,blade='round',lobes=5,cut=2,teeth=3,bunch=8,wings=1,berry=5,shape='round'),[('leaf bunch berry',*PG('Parellada'))]),
+'chambourcin':(dict(blade='round',lobes=3,sinus='open',teeth=7,bunch=6,berry=5,shape='round'),[('leaf bunch berry',*PG('Chambourcin'))]),
+'godello':(dict(leaf=6,blade='pentagonal',lobes=5,cut=3,sinus='open',teeth=5,bunch=4,form='conical',wings=1.5,dense=7,berry=3,shape='short oval'),[('leaf bunch berry','Spanish Ministry of Agriculture, variety sheet','https://servicio.mapa.gob.es/ministerio/pags/exposiciones/vid/www/imagenes/pdf/GODELLO.pdf'),('bunch','Madrid Region, El Encín vine collection','https://www.comunidad.madrid/info/coleccion-vid/esp080-bgvcam1666')]),
+'loureiro-blanco':(dict(leaf=5,blade='pentagonal',lobes=5,bunch=5,form='conical',wings=1.5,dense=5,berry=5,shape='round'),[('leaf bunch berry','Portuguese vine and wine institute (IVV)','https://www.ivv.gov.pt/casta/loureiro/')]),
+'vidiano':(dict(leaf=5,blade='pentagonal',lobes=5,cut=4,bunch=6,form='cylindrical',dense=6,berry=4,shape='oval'),[('leaf bunch berry','Agricultural University of Athens, thesis (Daskalaki)','http://dspace.aua.gr/xmlui/bitstream/handle/10329/8224/Daskalaki%20E.pdf?sequence=3')]),
+'cayuga-white':(dict(bunch=6,form='cylindrical',dense=5,berry=6,shape='short oval'),[('bunch berry','Cornell University, New York State Agricultural Experiment Station bulletin','https://blogs.cornell.edu/grapes/files/2024/09/cayuga_white.pdf')]),
+'blanc-du-bois':(dict(leaf=3,blade='pentagonal',dense=5,berry=5,shape='round'),[('leaf bunch berry','University of Florida IFAS, Circular S-340 (1987)','https://vintagetexas.com/wp-content/uploads/2019/08/Blanc-Du-Bois-circularS-340-1987.pdf')]),
+'arneis':(dict(blade='wedge',lobes=5,cut=5,sinus='closed',form='conical',wings=1.5,shape='round'),[('leaf bunch berry','National Research Council of Italy (CNR), Grinzane Cavour vine collection','https://vitisgrinzane.ipsp.cnr.it/node/9322')]),
+'chinuri':(dict(leaf=5,blade='round',bunch=5,form='cylindrical',dense=4,berry=5,shape='round'),[('leaf bunch berry','National Parliamentary Library of Georgia, from Georgian Ampelography','https://www.nplg.gov.ge/wikidict/index.php/Chinuri')]),
+'malvasia-istriana':(dict(leaf=6,blade='pentagonal',lobes=3,cut=2,sinus='open',teeth=7,bunch=5,form='cylindrical',wings=1,dense=4,berry=5,shape='round'),[('leaf bunch berry',*IT('138'))]),
+'l-acadie-blanc':(dict(dense=3),[('bunch','Perennia, Nova Scotia Grape Production Guide (2022)','https://www.perennia.ca/wp-content/uploads/2022/05/Grape-Production-Guide-2022-MAY-web.pdf')]),
+'longyan':(dict(leaf=7,lobes=5,cut=3,bunch=8,form='conical',wings=1.5,dense=7,berry=7,shape='short oval'),[('leaf bunch berry','Science China, China Association for Science and Technology','https://www.kepuchina.cn/xc/201712/t20171218_307515.shtml')]),
+'beichun':(dict(bunch=5,form='conical',dense=7,berry=3,shape='round'),[('bunch berry','Science China, China Association for Science and Technology','https://cloud.kepuchina.cn/newSearch/imgText?id=6974134804312227840')]),
+'susumaniello':(dict(leaf=5,blade='pentagonal',lobes=5,bunch=5,form='conical',wings=1,dense=7,berry=5,shape='round'),[('leaf bunch berry',*IT('229')),('bunch','Italian Academy of Vine and Wine, De Palma','https://www.aivv.it/download/atti/r029_1003_2038_depalma.pdf')]),
+'criolla-grande-sanjuanina':(dict(blade='round',lobes=5,cut=5,bunch=7,dense=3,shape='round'),[('leaf bunch berry','National Institute of Viticulture (INV), Argentina, 2019','https://www.argentina.gob.ar/sites/default/files/criolla_grande.pdf')]),
+'moscatel-rosado':(dict(bunch=7,dense=7,shape='round'),[('bunch berry','National Institute of Viticulture (INV), Argentina','https://www.argentina.gob.ar/noticias/moscatel-rosado-en-argentina-ampelografia-superficie-produccion-y-usos')]),
+'ancellotta':(dict(leaf=5,lobes=5,cut=7,sinus='wide',teeth=7,bunch=5,form='conical',wings=1,dense=3,berry=3,shape='round'),[('leaf bunch berry',*IT('012'))]),
+'regner':(dict(leaf=5,lobes=5,sinus='overlapping',bunch=5,dense=8,berry=4,shape='round'),[('leaf bunch berry','German Federal Plant Variety Office (Bundessortenamt), vine list 2024','https://www.bundessortenamt.de/bsa/media/Files/BSL/bsl_rebe_2024.pdf')]),
+'muscat-bailey-a':(dict(berry=7),[('berry','American Journal of Enology and Viticulture, volume 76 (2025)','https://www.ajevonline.org/content/76/1/0760011')]),
+# searched on 24 Dec 2026, no readable official description of the shape yet: drawn as typical, and the caption says so
+'sagrantino':({},[]),
+'frappato-di-vittoria':({},[]),
+'cereza':({},[]),
+}
+# Berry colour used on the plate where a national wine body and VIVC disagree (the page shows both).
+INV=('National Institute of Viticulture (INV), Argentina, vineyard yearbook 2016','https://argentina.gob.ar/sites/default/files/anuario_superficie_2016_compaginado.pdf')
+SKIN={'cereza':('rose',*INV),'criolla-grande-sanjuanina':('rose',*INV)}
+
+
+def bucket(gid):
+    return gid[0] if "a" <= gid[0] <= "z" else "_"   # same rule as grapeBucket() in app/panel.js
+
+
+def main():
+    files = {}
+    for gid, (traits, sources) in sorted(G.items()):
+        e = {"t": traits, "s": [{"for": f.split(), "name": n, "url": u, "checked": D} for f, n, u in sources]}
+        if gid in SKIN:
+            colour, name, url = SKIN[gid]
+            e["skin"] = {"colour": colour, "name": name, "url": url, "checked": D}
+        files.setdefault(bucket(gid), {})[gid] = e
+    OUT.mkdir(exist_ok=True)
+    for old in OUT.glob("*.json"):
+        if old.stem not in files:
+            old.unlink()
+    for b, d in files.items():
+        (OUT / f"{b}.json").write_text("{\n" + ",\n".join(json.dumps(k) + ": " + json.dumps(v, ensure_ascii=False, separators=(",", ":")) for k, v in d.items()) + "\n}\n")
+    print(f"{len(G)} plates in {len(files)} files")
+
+
+if __name__ == "__main__":
+    main()

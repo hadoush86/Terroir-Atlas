@@ -5,11 +5,13 @@
 // Pure functions, no DOM, so tests/plates_gate.mjs can draw every plate in Node.
 
 /** Traits on OIV-like 1 to 9 scales (5 = medium). lobes: 1, 3, 5 or 7. */
-export const TYPICAL = { leaf: 5, lobes: 5, cut: 5, sinus: 'open', teeth: 5, bunch: 5, form: 'conical', wings: 1, dense: 5, berry: 4, shape: 'round' };
+export const TYPICAL = { leaf: 5, blade: 'pentagonal', lobes: 5, cut: 5, sinus: 'open', teeth: 5, bunch: 5, form: 'conical', wings: 1, dense: 5, berry: 4, shape: 'round' };
 export const TRAITS = Object.keys(TYPICAL);
-export const LEAF_TRAITS = ['leaf', 'lobes', 'cut', 'sinus', 'teeth'], BUNCH_TRAITS = ['bunch', 'form', 'wings', 'dense'], BERRY_TRAITS = ['berry', 'shape'];
+export const LEAF_TRAITS = ['leaf', 'blade', 'lobes', 'cut', 'sinus', 'teeth'], BUNCH_TRAITS = ['bunch', 'form', 'wings', 'dense'], BERRY_TRAITS = ['berry', 'shape'];
 // width : length of a berry
 export const SHAPES = { flat: 1.1, round: 1, 'short oval': .9, oval: .8, long: .66 };
+// reach of the four lobe tips on each side (middle, upper, lower, base) for each blade shape
+export const BLADES = { pentagonal: [1, .9, .74, .6], round: [.96, .93, .86, .72], wedge: [1, .92, .6, .46], heart: [1, .82, .72, .62], kidney: [.84, .96, .88, .7] };
 export const FORMS = ['cylindrical', 'conical', 'funnel'];
 export const SINUS = ['wide', 'open', 'closed', 'overlapping'];
 
@@ -43,16 +45,16 @@ function curve(p) {
 
 /* ---- Leaf: an outline in polar form around the point where the stalk joins, 0° = tip of the middle lobe ---- */
 function leaf(t, rnd, size) {
-  const n = t.lobes, deep = (t.cut - 1) / 8;
+  const B = BLADES[t.blade], n = t.lobes, deep = (t.cut - 1) / 8;
   // lobe tips [angle, reach] and the notches between them [angle, reach]; a leaf with fewer lobes has shallower notches
   const up = n === 1 ? .04 : n === 3 ? mix(.12, .42, deep) : mix(.16, .62, deep);
   const low = n <= 3 ? .03 : mix(.08, .46, deep), extra = n === 7 ? mix(.1, .3, deep) : 0;
   const pet = { wide: 52, open: 26, closed: 9, overlapping: 3 }[t.sinus];
   const side = s => {
     const j = () => (rnd() - .5);
-    const T = [[0, 1], [s * (54 + 3 * j()), .9 + .03 * j()], [s * (103 + 4 * j()), .74 + .03 * j()], [s * (146 + 3 * j()), .6]];
-    const V = [[s * (27 + 2 * j()), (.93 - .02) * (1 - up)], [s * (79 + 2 * j()), .8 * (1 - low)], [s * (126 + 2 * j()), .66 * (1 - extra)]];
-    const end = [s * (180 - pet / 2), .5];
+    const T = [[0, B[0]], [s * (54 + 3 * j()), B[1] + .03 * j()], [s * (103 + 4 * j()), B[2] + .03 * j()], [s * (146 + 3 * j()), B[3]]];
+    const V = [[s * (27 + 2 * j()), (B[0] + B[1]) * .479 * (1 - up)], [s * (79 + 2 * j()), (B[1] + B[2]) * .488 * (1 - low)], [s * (126 + 2 * j()), (B[2] + B[3]) * .493 * (1 - extra)]];
+    const end = [s * (180 - pet / 2), B[3] * .83];
     return [T[0], V[0], T[1], V[1], T[2], V[2], T[3], end];
   };
   const env = s => {
@@ -133,9 +135,10 @@ function bunch(t, rnd) {
   const parts = [{ x: 0, y: 0, len, prof, tilt: 0 }];
   const wing = (s, k, y) => { const l = len * k; parts.push({ x: s * wide * .62, y, len: l, tilt: s * 21, prof: u => l * .3 * (1 - .55 * u) * Math.sqrt(clamp(u / .12, 0, 1)) * Math.sqrt(clamp((1 - u) / .15, 0, 1)) }); };
   const s0 = rnd() < .5 ? -1 : 1;
-  if (t.wings >= 1) wing(s0, .4, len * .02);
-  if (t.wings >= 2) wing(-s0, .32, len * .05);
-  if (t.wings >= 3) wing(s0, .26, len * .2);
+  const wn = t.wings === 1.5 ? (rnd() < .5 ? 1 : 2) : t.wings;                    // 1.5 = "one or two wings"
+  if (wn >= 1) wing(s0, .4, len * .02);
+  if (wn >= 2) wing(-s0, .32, len * .05);
+  if (wn >= 3) wing(s0, .26, len * .2);
   const gap = mix(1.12, .74, (t.dense - 1) / 8) * 2 * br;      // distance between berry centres
   const B = [], S = SHAPES[t.shape], cell = new Map(), key = (x, y) => Math.floor(x / gap) + ',' + Math.floor(y / gap);
   for (const [pi, p] of parts.entries()) {
@@ -164,18 +167,18 @@ export const traitsOf = own => ({ ...TYPICAL, ...(own || {}) });
 export function plateSVG(id, name, colour, own, label) {
   const skin = SKIN[colour]; if (!skin) return '';
   const t = traitsOf(own), rnd = seeded(id), u = 'p' + id.replace(/[^a-z0-9]/gi, '');
-  const flip = rnd() < .5 ? -1 : 1, W = 600, H = 760;
+  const flip = rnd() < .5 ? -1 : 1, W = 600, H = 700;
   const size = mix(118, 186, (t.leaf - 1) / 8), lf = leaf(t, rnd, size), bn = bunch(t, rnd);
-  const topY = 176, cx = 300 - flip * 62, tilt = flip * (24 + 10 * rnd());
-  const node = [cx + flip * 6, 78], leafAt = [clamp(cx + flip * 172, 176, 424), 236];
+  const topY = 150, cx = 300 - flip * 62, tilt = flip * (24 + 10 * rnd());
+  const node = [cx + flip * 6, 62], leafAt = [clamp(cx + flip * 172, 176, 424), 214];
   // cane across the top, tendril on the far side
-  const cane = [[cx - flip * 215, 96 + 8 * rnd()], [cx - flip * 90, 74], node, [cx + flip * 130, 60], [cx + flip * 285, 74 - 14 * rnd()]];
-  const caneD = curve(cane), tn = [cx - flip * 104, 76], turns = 2.4 + rnd();
-  const tend = [tn, [tn[0] - flip * 26, 122], [tn[0] - flip * 44, 168]];
-  for (let i = 1; i <= 16; i++) { const a = i / 16 * turns * 2 * Math.PI, r = 19 * (1 - i / 21); tend.push([tn[0] - flip * (44 + 19) + flip * Math.cos(a) * r, 172 + Math.sin(a) * r + i * 1.7]); }
+  const cane = [[cx - flip * 215, 80 + 8 * rnd()], [cx - flip * 90, 58], node, [cx + flip * 130, 46], [cx + flip * 285, 60 - 14 * rnd()]];
+  const caneD = curve(cane), tn = [cx - flip * 104, 60], turns = 2.4 + rnd();
+  const tend = [tn, [tn[0] - flip * 26, 106], [tn[0] - flip * 44, 152]];
+  for (let i = 1; i <= 16; i++) { const a = i / 16 * turns * 2 * Math.PI, r = 19 * (1 - i / 21); tend.push([tn[0] - flip * (44 + 19) + flip * Math.cos(a) * r, 156 + Math.sin(a) * r + i * 1.7]); }
   const stalkEnd = [leafAt[0], leafAt[1]];
   const petiole = curve([[node[0] + flip * 8, node[1] - 2], [mix(node[0], stalkEnd[0], .45), node[1] + 44], [stalkEnd[0] - flip * 16, stalkEnd[1] - 46], stalkEnd]);
-  const px = cx, stem = curve([node, [px + flip * 5, 116], [px - flip * 2, 148], [px, topY + 14]]);
+  const px = cx, stem = curve([node, [px + flip * 5, 96], [px - flip * 2, 124], [px, topY + 14]]);
   // stems inside the bunch, seen between loose berries
   const rachis = curve([[0, 0], [flip * 3, bn.len * .3], [-flip * 2, bn.len * .62], [0, bn.len * .9]]);
   const loose = t.dense <= 5;
@@ -193,7 +196,7 @@ export function plateSVG(id, name, colour, own, label) {
   // three depths: x in front, y behind it, z deep in the bunch and in shade
   const berryDef = [['x', 0], ['y', .3], ['z', .62]].map(([k, w]) => skin.map(c => [hex(c[0], c[2], w), hex(c[1], c[2], w), c[2]]).map((c, i) => `<radialGradient id="${u}g${i}${k}" cx=".36" cy=".3" r=".78"><stop offset="0" stop-color="${c[0]}"/><stop offset=".42" stop-color="${c[1]}"/><stop offset="1" stop-color="${c[2]}"/></radialGradient>
 <g id="${u}b${i}${k}"><ellipse rx="${n1(rx)}" ry="${n1(ry)}" fill="url(#${u}g${i}${k})" stroke="${c[2]}" stroke-width=".9"/>${[.62, .76, .9].map((v, q) => `<path d="M${n1(rx * v * .96)} ${n1(-ry * .22 + q * 2)}A${n1(rx * v)} ${n1(ry * v)} 0 0 1 ${n1(-rx * .28)} ${n1(ry * v * .95)}" fill="none" stroke="${c[2]}" stroke-width=".7" opacity="${[.3, .42, .55][q]}"/>`).join('')}<ellipse cx="${n1(-rx * .34)}" cy="${n1(-ry * .4)}" rx="${n1(rx * .26)}" ry="${n1(ry * .15)}" fill="#fff" opacity="${[.5, .32, .14]['xyz'.indexOf(k)]}" transform="rotate(-34 ${n1(-rx * .34)} ${n1(-ry * .4)})"/><circle cx="${n1(rx * .12)}" cy="${n1(ry * .78)}" r="${n1(Math.max(1, bn.br * .07))}" fill="${c[2]}" opacity=".8"/></g>`).join('')).join('');
-  const bottom = Math.max(...bn.B.map(b => b.y)) + ry, scale = Math.min(1, (650 - topY) / bottom);
+  const bottom = Math.max(...bn.B.map(b => b.y)) + ry, scale = Math.min(1, (618 - topY) / bottom);
   const fs = clamp(620 / Math.max(12, name.length) * 1.15, 17, 30);
   const E = s => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   return `<svg class="plate" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="${E(label)}"><g aria-hidden="true">
@@ -207,5 +210,44 @@ export function plateSVG(id, name, colour, own, label) {
 <path d="${lf.web}" fill="none" stroke="#3f5a26" stroke-width=".7" opacity=".5"/><path d="${lf.side}" fill="none" stroke="#3f5a26" stroke-width="2.3" opacity=".45"/><path d="${lf.side}" fill="none" stroke="#c9d59a" stroke-width="1.2"/>${lf.main.map(([d, w]) => `<path d="${d}" fill="none" stroke="#3f5a26" stroke-width="${n1(4.6 * w)}" opacity=".5"/><path d="${d}" fill="none" stroke="#dbe3b0" stroke-width="${n1(2.7 * w)}" stroke-linecap="round"/>`).join('')}</g>
 <path d="${stem}" fill="none" stroke="#4f5528" stroke-width="7.5" stroke-linecap="round"/><path d="${stem}" fill="none" stroke="#9aa256" stroke-width="5" stroke-linecap="round"/>
 <g transform="translate(${n1(px)} ${topY})scale(${scale.toFixed(3)})"><path d="${rachis}${wingStems}" fill="none" stroke="#7f8b45" stroke-width="5" stroke-linecap="round"/>${loose ? `<path d="${ped}" fill="none" stroke="#87934c" stroke-width="2"/>` : ''}${berries}</g>
-<text x="${W / 2}" y="707" text-anchor="middle" font-family="'Cormorant Garamond', Georgia, serif" font-style="italic" font-weight="500" font-size="${n1(fs)}" fill="${INK}">${E(name)}</text><text x="${W / 2}" y="730" text-anchor="middle" font-family="'Cormorant Garamond', Georgia, serif" font-weight="500" font-size="15" letter-spacing="1.6" fill="${INK}" opacity=".78">Illustration</text></g></svg>`;
+<text x="${W / 2}" y="652" text-anchor="middle" font-family="'Cormorant Garamond', Georgia, serif" font-style="italic" font-weight="500" font-size="${n1(fs)}" fill="${INK}">${E(name)}</text><text x="${W / 2}" y="674" text-anchor="middle" font-family="'Cormorant Garamond', Georgia, serif" font-weight="500" font-size="15" letter-spacing="1.6" fill="${INK}" opacity=".78">Illustration</text></g></svg>`;
+}
+
+/* ---- Words: what the plate shows and where each trait comes from ---- */
+const size = v => v <= 2 ? 'very small' : v <= 3 ? 'small' : v < 5 ? 'small to medium' : v === 5 ? 'medium' : v < 7 ? 'medium to large' : v < 9 ? 'large' : 'very large';
+const COLOUR = { noir: 'black', rouge: 'red', rose: 'pink', gris: 'grey', blanc: 'white' };
+const SAY = {
+  leaf: v => `${size(v)} leaf`,
+  blade: v => ({ pentagonal: 'five-sided blade', round: 'round blade', wedge: 'wedge-shaped blade', heart: 'heart-shaped blade', kidney: 'kidney-shaped blade' }[v]),
+  lobes: v => v === 1 ? 'no lobes' : `${{ 3: 'three', 5: 'five', 7: 'seven' }[v]} lobes`,
+  cut: v => v <= 3 ? 'shallow cuts between the lobes' : v <= 5 ? 'medium-deep cuts between the lobes' : 'deep cuts between the lobes',
+  sinus: v => `${v} gap where the stalk joins`,
+  teeth: v => v <= 3 ? 'short teeth' : v <= 5 ? 'medium teeth' : 'long teeth',
+  bunch: v => `${size(v)} bunch`,
+  form: v => ({ cylindrical: 'cylindrical shape', conical: 'conical shape', funnel: 'funnel shape' }[v]),
+  wings: v => v === 0 ? 'no wings' : v === 1 ? 'one wing' : v === 1.5 ? 'one or two wings' : `${{ 2: 'two', 3: 'three' }[v]} wings`,
+  dense: v => v <= 3 ? 'loosely packed' : v < 5 ? 'fairly loosely packed' : v === 5 ? 'medium density' : v < 7 ? 'fairly densely packed' : 'densely packed',
+  berry: v => `${size(v)} berries`,
+  shape: v => ({ flat: 'slightly flattened', round: 'round', 'short oval': 'short oval', oval: 'oval', long: 'long oval' }[v]),
+};
+const PLAIN = { leaf: 'leaf size', blade: 'leaf outline', lobes: 'number of lobes', cut: 'depth of the lobes', sinus: 'gap at the leaf stalk', teeth: 'leaf teeth', bunch: 'bunch size', form: 'bunch shape', wings: 'bunch wings', dense: 'how tightly the berries sit', berry: 'berry size', shape: 'berry shape' };
+export const listed = (own, keys) => keys.filter(k => own?.[k] !== undefined).map(k => SAY[k](own[k]));
+export const guessed = own => TRAITS.filter(k => own?.[k] === undefined).map(k => PLAIN[k]);
+const and = a => a.length < 2 ? a.join('') : `${a.slice(0, -1).join(', ')} and ${a[a.length - 1]}`;
+/** Which of leaf, bunch and berries rest on a source for this variety. */
+export const partsSourced = own => [['leaf', LEAF_TRAITS], ['bunch', BUNCH_TRAITS], ['berries', BERRY_TRAITS]].filter(([, k]) => k.some(x => own?.[x] !== undefined)).map(([n]) => n);
+
+/** Text for screen readers: the plate in words, sourced traits first. */
+export function plateAlt(name, colour, own) {
+  const seen = listed(own, TRAITS);
+  return `Illustration, not a photo: botanical plate of ${name} with ${COLOUR[colour]} berries. ${seen.length ? `Described for this grape: ${seen.join(', ')}.` : 'No description of its shape was found, so a typical leaf and bunch are drawn.'}`;
+}
+/** Captions as plain text: one line for Beginner, the full account for Expert. */
+export function plateWords(name, colour, own, colourFrom) {
+  const parts = partsSourced(own), miss = guessed(own);
+  const begin = parts.length === 3 ? `Illustration drawn for this app, not a photo. Leaf, bunch and berries follow published descriptions of ${name}${miss.length ? '; details they leave out are drawn as typical for a grapevine' : ''}.`
+    : parts.length ? `Illustration drawn for this app, not a photo. The ${and(parts)} follow${parts.length === 1 && parts[0] !== 'berries' ? 's' : ''} a published description of ${name}; the rest is drawn as typical for a grapevine.`
+      : `Illustration drawn for this app, not a photo. Only the berry colour is that of ${name}: no official description of its leaf and bunch was found, so both are drawn as typical for a grapevine.`;
+  const rows = [['Leaf', LEAF_TRAITS], ['Bunch', BUNCH_TRAITS], ['Berries', BERRY_TRAITS]].map(([n, k]) => [n, listed(own, k)]).filter(([, a]) => a.length).map(([n, a]) => `${n}: ${a.join(', ')}.`);
+  return { begin, expert: `${rows.join(' ')}${rows.length ? ' ' : ''}Berry colour: ${COLOUR[colour]} (${colourFrom}).`, typical: miss.length ? `Drawn as typical, no source found: ${miss.join(', ')}.` : '' };
 }

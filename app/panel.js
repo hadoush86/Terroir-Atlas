@@ -934,7 +934,17 @@ const parentName = p => {
 const registerLabel = (id, r) => /^UK [a-z]/.test(id) ? `UK GI register: ${nname(r.name) || r.id}` : id;
 
 const SKIN_WORD = { blanc: 'white (blanc)', noir: 'black (noir)', rouge: 'red (rouge)', rose: 'pink (rose)', gris: 'grey (gris)' };
-function grapePic(p, name, colour, search) {
+const plateMod = () => (plateMod.p ||= import('./plate.js'));
+/** Botanical plate drawn by app/plate.js from the traits in data/web/grape_plates (sourced ones per grape, the rest typical). */
+function platePic({ mod, id, own, skin }, name, colour) {
+  const tint = skin?.colour || colour, w = mod.plateWords(name, tint, own.t, skin ? skin.name : 'VIVC');
+  const link = x => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}</a> (checked ${esc(x.checked)})`;
+  const src = `${own.s.length ? ` Shape from: ${own.s.map(link).join('; ')}.` : ''}${skin ? ` Colour from: ${link(skin)}; VIVC lists ${esc(SKIN_WORD[colour] || 'no colour')}.` : ''}`;
+  return `<figure class="grape-pic plate-pic">${mod.plateSVG(id, name, tint, own.t, mod.plateAlt(name, tint, own.t))}
+    <figcaption><span>${esc(w.begin)}</span><span class="expert-only"> ${esc(w.expert)}${w.typical ? ` ${esc(w.typical)}` : ''}${src}</span></figcaption></figure>`;
+}
+function grapePic(p, name, colour, search, plate) {
+  if (!p && plate && SKIN_WORD[plate.skin?.colour || colour]) return platePic(plate, name, colour);
   if (!p) {
     // Owner's decision (12 Dec 2026): where no photo or drawing of the variety itself exists, show a drawing in the
     // variety's berry colour from VIVC, labelled as an illustration. VIVC gives no bunch shape, so the shape is standard.
@@ -1035,14 +1045,17 @@ export function grapeMapBox(grape, countriesList, regionsList, plantedMap) {
 
 export async function grapeSheet(id) {
   guidesP ||= getJSON('data/web/grape_guides.json').catch(() => ({ grapes: {} }));
-  const [g, pics, allGuides, plantedHTML, famHTML, rs] = await Promise.all([
+  const [g, pics, plates, allGuides, plantedHTML, famHTML, rs] = await Promise.all([
     getJSON(`data/grapes/${id}.json`),
     getJSON(`data/web/grape_images/${grapeBucket(id)}.json`).catch(() => ({})),
+    getJSON(`data/web/grape_plates/${grapeBucket(id)}.json`).catch(() => ({})),
     guidesP,
     plantedBody(id),
     familyLink(id, { heading: 'h3' }).catch(() => ''),
     regions(),
   ]);
+  // the drawing code is loaded only for a grape that needs it; if it cannot load, the plain drawing shows instead
+  const plate = !pics[id] && plates[id] ? await plateMod().then(mod => ({ mod, id, own: plates[id], skin: plates[id].skin }), () => { plateMod.p = null; return null; }) : null;
   const by = new Map(rs.map(x => [x.id, x]));
   const gg = allGuides.grapes?.[id] || null;
   const o = g.origin || {};
@@ -1059,7 +1072,7 @@ export async function grapeSheet(id) {
     cleanParents.length ? `<dt>Parents</dt><dd>${parentsText}</dd>`
       : o.mutation_of ? `<dt>Parents</dt><dd>${esc(mutationText)}</dd>`
       : `<dt>Parents</dt><dd>Not recorded in VIVC</dd>`,
-    SKIN_WORD[g.berry_colour] ? `<dt>Berry colour</dt><dd>${esc(SKIN_WORD[g.berry_colour])}</dd>` : '',
+    SKIN_WORD[g.berry_colour] ? `<dt>Berry colour</dt><dd>${plate?.skin ? `${esc(SKIN_WORD[plate.skin.colour])} by the ${esc(plate.skin.name.split(',')[0])}; VIVC says ${esc(SKIN_WORD[g.berry_colour])}` : esc(SKIN_WORD[g.berry_colour])}</dd>` : '',
   ].filter(Boolean).join('');
   const expGlanceRows = `<dt>Country/area</dt><dd>${esc(originCountry || 'not recorded in VIVC')}</dd>
     ${gg?.also_called ? `<dt>Also called</dt><dd>${esc(gg.also_called)}</dd>` : ''}
@@ -1124,7 +1137,7 @@ export async function grapeSheet(id) {
 
   return `<div class="sheet-tpl" data-page-kind="grape">
     <h1>${esc(g.display_name)}</h1><p class="sub expert-only">VIVC prime name ${esc(titleCase(g.prime_name))} · VIVC ${g.vivc}</p>
-    ${grapePic(pics[id], g.display_name, g.berry_colour, g.berry_colour_search)}
+    ${grapePic(pics[id], g.display_name, g.berry_colour, g.berry_colour_search, plate)}
     <div class="tags expert-only"><span class="tag">${esc(g.berry_colour || 'berry colour not recorded in VIVC')}</span> <span class="tag">${esc(g.species_class || 'species not recorded in VIVC')}</span>
       ${g.utilization ? `<span class="tag">${esc(g.utilization.toLowerCase())}</span>` : ''}</div>
     <div class="beginner-only">
@@ -1216,8 +1229,8 @@ export function aboutHTML(themePref = 'system') {
   village locations from GeoNames (CC BY 4.0) and districts from Natural Earth; United Kingdom GI register for other origins.</li>
   <li>Grape pictures: Wikimedia Commons, each under the free licence named in its caption (public domain, CC0, CC BY or CC BY-SA);
   images found through Wikidata (CC0) and loaded from Wikimedia's servers when you open a grape. Some are reference photos from the JKI grapevine collection (VIVC); many are plates from Viala &amp; Vermorel, <i>Ampélographie</i> (1901–1910, public domain); a few are the Kreuzers' ampelographic drawings or USDA pomological watercolours (public domain).
-  Every picture was checked by eye. Where no free picture of the variety itself exists, a drawing made for this app (CC0) shows
-  a standard bunch in the berry colour VIVC gives, captioned as an illustration.</li>
+  Every picture was checked by eye. Where no free picture of the variety itself exists, an original drawing made for this app (CC0) is shown,
+  captioned as an illustration: a botanical plate drawn from published descriptions of that grape, or a standard bunch in the berry colour VIVC gives. No plate copies or traces a photo or another drawing.</li>
   <li id="badge-credits">Country photos in the round badges: landmark photos from Wikimedia Commons, each under its own free licence, cropped for this app.</li>
   <li>Window view: sun position from the low-precision formulas of the Astronomical Almanac. Ambient sound is made in the browser,
   with no recordings.</li></ul>
