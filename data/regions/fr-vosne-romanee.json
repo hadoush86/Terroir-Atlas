@@ -29,12 +29,36 @@
   "register_id": "PDO-FR-A0504",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1936,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-aa3dec41-6530-42d2-b806-f02074478fba/telechargement",
+     "title": "Cahier des charges: Vosne-Romanée, order of 24 December 2024 (in French)",
+     "publisher": "French Ministry of Agriculture, Bulletin officiel",
+     "accessed": "2026-12-24",
+     "tier": "official"
+    }
+   ],
+   "note": "The protected name was created by a decree of 11 September 1936."
   },
   "governing_body": null,
   "eu_protection_date": "1973-09-18",
-  "status_note": "INAO categories: Vin tranquille"
+  "status_note": "INAO categories: Vin tranquille",
+  "spec_version": {
+   "text": "Cahier des charges set by an order of 24 December 2024",
+   "year": 2024,
+   "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-aa3dec41-6530-42d2-b806-f02074478fba/telechargement",
+     "title": "Cahier des charges: Vosne-Romanée, order of 24 December 2024 (in French)",
+     "publisher": "French Ministry of Agriculture, Bulletin officiel",
+     "accessed": "2026-12-24",
+     "tier": "official"
+    }
+   ],
+   "note": "Published in the official bulletin of the French Ministry of Agriculture; checked on 24 December 2026."
+  }
  },
  "identity_sources": [
   {
@@ -92,7 +116,7 @@
    "pinot-noir"
   ],
   "unresolved": [],
-  "note": "Every variety the product specification permits. The main grapes, and any accessory grapes and blending rules, are read from the official specification and shown below.",
+  "note": "The main grape is Pinot Noir. The other three grapes may only be mixed in among them.",
   "sources": [
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
@@ -116,7 +140,7 @@
     "wine_en": "all wines",
     "principal": [
      {
-      "name": "Pinot noir",
+      "name": "Pinot Noir",
       "id": "pinot-noir"
      }
     ],
@@ -126,37 +150,40 @@
       "id": "chardonnay-blanc"
      },
      {
-      "name": "Pinot blanc",
+      "name": "Pinot Blanc",
       "id": "pinot-blanc"
      },
      {
-      "name": "Pinot gris",
+      "name": "Pinot Gris",
       "id": "pinot-gris"
      }
     ]
    }
   ],
-  "roles_version": "15 novembre 2011",
+  "roles_version": "24 December 2024",
+  "roles_source": {
+   "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-aa3dec41-6530-42d2-b806-f02074478fba/telechargement",
+   "title": "Cahier des charges: Vosne-Romanée, order of 24 December 2024 (in French)",
+   "publisher": "French Ministry of Agriculture, Bulletin officiel",
+   "accessed": "2026-12-24",
+   "tier": "official"
+  },
+  "principal_source": {
+   "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-aa3dec41-6530-42d2-b806-f02074478fba/telechargement",
+   "title": "Cahier des charges: Vosne-Romanée, order of 24 December 2024 (in French)",
+   "publisher": "French Ministry of Agriculture, Bulletin officiel",
+   "accessed": "2026-12-24",
+   "tier": "official"
+  },
+  "roles_not_in_version": [],
+  "principal": [
+   "pinot-noir"
+  ],
   "proportion_rules": {
    "text": "In red-wine vineyards the accessory grapes may be planted only among the main grape, and together they are limited to 15% of the vines in each plot.",
    "lang": "fr",
    "original": "Les cépages accessoires sont autorisés uniquement en mélange de plants dans les vignes. Leur proportion totale est limitée à 15 % au sein de chaque parcelle.",
    "translated_by": "editorial"
-  },
-  "roles_source": {
-   "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4688",
-   "title": "Cahier des charges (PDO-FR-A0504, eAmbrosia attachment 4688)",
-   "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
-   "accessed": "2026-12-12",
-   "tier": "official"
-  },
-  "principal_source": {
-   "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
-   "title": "eAmbrosia single document PDO-FR-A0504",
-   "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
-   "accessed": "2026-12-13",
-   "tier": "official",
-   "note": "Section 6 (main wine grape varieties); text saved as pipeline/raw/specs/PDO-FR-A0504_sd0.txt."
   }
  },
  "styles": {
@@ -169,14 +196,63 @@
    "irrigation": "prohibited",
    "irrigation_rule": "prohibited",
    "irrigation_source": {
-    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/4688",
-    "title": "Cahier des charges (PDO-FR-A0504, eAmbrosia attachment 4688)",
-    "publisher": "INAO / Ministère de l'Agriculture, via European Commission eAmbrosia",
-    "accessed": "2026-12-12",
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-aa3dec41-6530-42d2-b806-f02074478fba/telechargement",
+    "title": "Cahier des charges: Vosne-Romanée, order of 24 December 2024 (in French)",
+    "publisher": "French Ministry of Agriculture, Bulletin officiel",
+    "accessed": "2026-12-24",
     "tier": "official"
-   }
+   },
+   "min_alcohol": "10.5%; 11% for premier cru",
+   "yields": [
+    {
+     "wine": "rouge",
+     "wine_en": "red",
+     "base_hl_ha": 50.0,
+     "ceiling_hl_ha": 58.0
+    },
+    {
+     "wine": "premier cru rouge",
+     "wine_en": "red, premier cru",
+     "base_hl_ha": 48.0,
+     "ceiling_hl_ha": 56.0
+    }
+   ],
+   "yields_source": {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-aa3dec41-6530-42d2-b806-f02074478fba/telechargement",
+    "title": "Cahier des charges: Vosne-Romanée, order of 24 December 2024 (in French)",
+    "publisher": "French Ministry of Agriculture, Bulletin officiel",
+    "accessed": "2026-12-24",
+    "tier": "official",
+    "note": "Version of 24 December 2024."
+   },
+   "must_weight": [
+    {
+     "term": "Red: minimum grape sugar",
+     "value": 180,
+     "unit": "g/L sugar"
+    },
+    {
+     "term": "Red, premier cru: minimum grape sugar",
+     "value": 189,
+     "unit": "g/L sugar"
+    }
+   ],
+   "ageing": [
+    {
+     "term": "Red",
+     "rule": "Aged at least until 15 June of the year after the harvest, and sold from 30 June"
+    }
+   ],
+   "note": "Red wine only. At least 9,000 vines per hectare. The figures for premier cru cover 14 named sites. If the must is enriched, total alcohol is at most 13.5%, or 14% for premier cru. Wood chips and watering the vines are banned."
   },
   "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-aa3dec41-6530-42d2-b806-f02074478fba/telechargement",
+    "title": "Cahier des charges: Vosne-Romanée, order of 24 December 2024 (in French)",
+    "publisher": "French Ministry of Agriculture, Bulletin officiel",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   },
    {
     "url": "https://doi.org/10.6084/m9.figshare.19312100.v1",
     "title": "Wine PDO regulatory information by PDO (PDO_EU_id.csv), Candiago et al. 2022, Sci Data 9:394",
@@ -189,12 +265,20 @@
  },
  "official_texts": {
   "wine": {
-   "text": "Vosne-Romanée covers dry still red wines. Natural alcohol is at least 10.5%, and total alcohol at most 13.5% if the must is enriched. Bottled wines hold at most 0.4 g/L of malic acid. Sugar (glucose and fructose) is at most 2 g/L. Limits for total acidity, volatile acidity and total sulphur dioxide are those of EU law.\n\nThe wines are usually ruby, and above all elegant. Velvety tannins and fairly discreet acidity make them feel soft. They are very aromatic, with cherry or even peony, then forest floor with age, and a very long finish. They are wines to keep for several years.",
+   "text": "Vosne-Romanée covers dry still red wines. Natural alcohol is at least 10.5% (11% for premier cru), and total alcohol at most 13.5% if the must is enriched (14% for premier cru). Bottled wines hold at most 0.4 g/L of malic acid. Sugar (glucose and fructose) is at most 2 g/L. Limits for total acidity, volatile acidity and total sulphur dioxide are those of EU law.\n\nThe wines are usually ruby, and above all elegant. Velvety tannins and fairly discreet acidity make them feel soft. They are very aromatic, with cherry or even peony, then forest floor with age, and a very long finish. They are wines to keep for several years.",
    "original": "Caractéristiques analytiques Les vins sont des vins secs tranquilles rouges. Les vins ont un titre alcoométrique volumique naturel minimum de 10,5%. Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13,5%. Les vins présentent, au stade du conditionnement, une teneur maximale en acide malique de 0,4 gramme par litre. Les vins finis prêts à être mis à la consommation présentent une teneur maximale en sucres fermentescibles (glucose + fructose) de 2 grammes par litre. Les teneurs en acidité totale, acidité volatile et anhydride sulfureux sont celles fixées par la réglementation communautaire. Caractéristiques organoleptiques Les vins arborent le plus souvent une robe rubis. Ils se caractérisent avant tout par l’élégance. Une structure tannique veloutée et une acidité relativement discrète leur confèrent une dominante moelleuse. Ils sont très aromatiques, exprimant des notes de cerise voire de pivoine, puis au vieillissement des nuances de sous-bois, soutenues par une grande persistance. Ce sont des vins de garde, qui gagnent à se conserver plusieurs années.",
    "lang": "fr",
    "machine_translated": true,
    "translated_by": "editorial",
    "sources": [
+    {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-aa3dec41-6530-42d2-b806-f02074478fba/telechargement",
+     "title": "Cahier des charges: Vosne-Romanée, order of 24 December 2024 (in French)",
+     "publisher": "French Ministry of Agriculture, Bulletin officiel",
+     "accessed": "2026-12-24",
+     "tier": "official",
+     "note": "The figures in the English were checked against this version. The French shown is from the older EU document below."
+    },
     {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
      "title": "eAmbrosia single document PDO-FR-A0504",
@@ -214,6 +298,14 @@
    "translated_by": "editorial",
    "sources": [
     {
+     "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-aa3dec41-6530-42d2-b806-f02074478fba/telechargement",
+     "title": "Cahier des charges: Vosne-Romanée, order of 24 December 2024 (in French)",
+     "publisher": "French Ministry of Agriculture, Bulletin officiel",
+     "accessed": "2026-12-24",
+     "tier": "official",
+     "note": "The figures in the English were checked against this version. The French shown is from the older EU document below."
+    },
+    {
      "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
      "title": "eAmbrosia single document PDO-FR-A0504",
      "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
@@ -227,13 +319,38 @@
   }
  },
  "gaps": {
-  "items": [
+  "items": [],
+  "checks": [],
+  "checked": "2026-12-22"
+ },
+ "history": {
+  "text": "The monks of Saint-Vivant, an abbey founded around 890, had vines and a cellar here, and the cellar buildings still stand. The abbey of Cîteaux held Flagey-Echézeaux from the 12th century. The Prince of Conti later owned the vineyard that carries his name. In 1866 the village added “la Romanée” to its name. The name became protected in 1936.",
+  "key_dates": [
    {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
+    "year": 890,
+    "event": "The abbey of Saint-Vivant is founded (about 890)"
+   },
+   {
+    "year": 1866,
+    "event": "Vosne becomes Vosne-Romanée"
+   },
+   {
+    "year": 1936,
+    "event": "The AOC is created (11 September)"
+   },
+   {
+    "year": 1943,
+    "event": "The premier cru sites are listed"
    }
   ],
-  "checks": [],
-  "checked": "2026-12-15"
+  "sources": [
+   {
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-aa3dec41-6530-42d2-b806-f02074478fba/telechargement",
+    "title": "Cahier des charges: Vosne-Romanée, order of 24 December 2024 (in French)",
+    "publisher": "French Ministry of Agriculture, Bulletin officiel",
+    "accessed": "2026-12-24",
+    "tier": "official"
+   }
+  ]
  }
 }

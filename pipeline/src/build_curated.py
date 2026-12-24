@@ -4221,6 +4221,123 @@ C['fr-cote-rotie'] = {
 FOOD_TAGS = {'meat': 'Red meat and grills', 'poultry': 'Poultry and veal', 'pork': 'Pork and charcuterie', 'seafood': 'Fish and seafood',
              'pasta': 'Pasta and pizza', 'veg': 'Salads and vegetables', 'cheese': 'Cheese'}
 
+# ---------------------------------------------------------------- Tier 5, second nine: villages of the Côte d'Or in Burgundy (24 Dec 2026)
+import t5_burgundy as t5b
+BU_DEC = p4_gaps.wide(p4_gaps.BU_AIR, p4_gaps.BIVB)
+BU_G = lambda text, *src: {'text': f'General guide for Burgundy wine: {text}', 'src': list(src), 'general': True}
+BU_BOTH_T = BU_G('reds at 16–17 °C; whites at 10–12 °C when lively and 12–14 °C when fuller.', BIVB_TEMP)
+BU_BOTH_GL = BU_G('a wide, rounded bowl for reds and a narrower one for whites, both closing in at the top. Fill it to about a third.', BIVB_GLASS)
+BU_RED_F = BU_G('simple red Bourgogne goes with meat or poultry tarts, slow-cooked beef, veal and hard cheese.', BIVB_BGN_AOC)
+BU_BOTH_F = BU_G('simple red Bourgogne goes with slow-cooked beef, veal and hard cheese. White Bourgogne goes with fish, shellfish and soft or hard cheese.', BIVB_BGN_AOC)
+BU_WHITE_F = BU_G('white Bourgogne goes with fish, shellfish, onion tart and soft or hard cheese.', BIVB_BGN_AOC)
+BU_PN = lambda src: {'text': 'Pinot Noir. A few Chardonnay, Pinot Blanc or Pinot Gris vines may stand among it, at most 15% of a plot.', 'src': [src]}
+for _r in ('fr-gevrey-chambertin', 'fr-chambolle-musigny', 'fr-vosne-romanee', 'fr-pommard', 'fr-volnay'):
+    C[_r] = {'checked': '2026-12-24', 'colour': 'Red only', 'grape': 'Pinot Noir', 'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': BU_DEC, 'food': BU_RED_F, 'foods': ['meat', 'poultry', 'cheese']}
+for _r in ('fr-nuits-saint-georges', 'fr-beaune'):
+    C[_r] = {'checked': '2026-12-24', 'grape': 'Pinot Noir, Chardonnay', 'temp': BU_BOTH_T, 'glass': BU_BOTH_GL, 'decant': BU_DEC, 'food': BU_BOTH_F, 'foods': ['meat', 'seafood', 'cheese']}
+for _r in ('fr-meursault', 'fr-puligny-montrachet'):
+    C[_r] = {'checked': '2026-12-24', 'grape': 'Chardonnay, Pinot Noir', 'temp': WHITE_TEMP, 'glass': WHITE_GLASS, 'decant': BU_DEC, 'food': BU_WHITE_F, 'foods': ['seafood', 'cheese']}
+
+C['fr-gevrey-chambertin'].update({
+    'wine': 'Gevrey-Chambertin', 'say': SAY4('Gevrey-Chambertin', '/ʒəvʁɛ ʃɑ̃bɛʁtɛ̃/', 'zhuh-VRAY shahn-behr-TAN', 'Gevrey-Chambertin', 'Gevrey-Chambertin'),
+    'taste': {'text': 'Lots of small red and black fruit, with power behind it.', 'src': [t5b.GE_IN, t5b.GE_CC]},
+    'style': {'text': 'Dry red, ruby in colour and powerful, with dense but velvety tannins. Made to keep.', 'src': [t5b.GE_CC, t5b.GE_IN]},
+    'grapes': BU_PN(t5b.GE_CC),
+    'levels': {'text': 'Village wine and, one step up, Premier Cru from 26 named sites. Above them are 9 Grands Crus with names of their own, led by Chambertin.', 'src': [t5b.GE_IN, t5b.GE_CC]},
+    'area': {'text': 'Two villages south of Dijon, Gevrey-Chambertin and Brochon, about 410 hectares. The vines stand on a limestone slope and on a wide fan of stones below a dry valley.', 'src': [t5b.GE_CC]},
+    'age': {'text': 'Very well suited to keeping, says the rule book, and a few years bring out all its aroma. It gives no number of years.', 'src': [t5b.GE_CC]},
+    'try': [{'id': 'fr-chambertin', 'why': 'The most famous Grand Cru of the village'}, {'id': 'fr-morey-saint-denis', 'why': 'The next village to the south'}, {'id': 'fr-fixin', 'why': 'A less known neighbour to the north'}],
+    'producers': NO_TIERS8('Gevrey-Chambertin'),
+})
+C['fr-chambolle-musigny'].update({
+    'wine': 'Chambolle-Musigny', 'say': SAY4('Chambolle-Musigny', '/ʃɑ̃bɔl myziɲi/', 'shahn-BOL moo-zee-NYEE', 'Chambolle-Musigny', 'Chambolle-Musigny'),
+    'taste': {'text': 'Raspberry and candied strawberry, often with violet or forest floor.', 'src': [t5b.CH_CC, t5b.CH_IN]},
+    'style': {'text': 'Dry red, bright ruby and round, with very fine tannins. Long known for its elegance. Premier Cru wines are firmer.', 'src': [t5b.CH_CC]},
+    'grapes': BU_PN(t5b.CH_CC),
+    'levels': {'text': 'Village wine and, one step up, Premier Cru from 24 named sites. Above them are two Grands Crus: Musigny and most of Bonnes-Mares.', 'src': [t5b.CH_IN, t5b.CH_CC]},
+    'area': {'text': 'One village between Dijon and Nuits-Saint-Georges, about 150 hectares, 60 of them Premier Cru. Thin, stony, limey soils on a limestone slope.', 'src': [t5b.CH_CC]},
+    'age': {'text': 'Good for keeping, says the rule book. It depends on the year and the site. No number of years is given.', 'src': [t5b.CH_CC]},
+    'try': [{'id': 'fr-musigny', 'why': 'The great Grand Cru of the village'}, {'id': 'fr-volnay', 'why': 'Another red known for finesse, further south'}, {'id': 'fr-gevrey-chambertin', 'why': 'More power, just to the north'}],
+    'producers': NO_TIERS8('Chambolle-Musigny'),
+})
+C['fr-vosne-romanee'].update({
+    'wine': 'Vosne-Romanée', 'say': SAY4('Vosne-Romanée', '/von ʁɔmane/', 'vohn roh-mah-NAY', 'Vosne-Romanée', 'Vosne-Romanée'),
+    'taste': {'text': 'Cherry and even peony. With age comes forest floor, and the finish is very long.', 'src': [t5b.VR_CC, t5b.VR_IN]},
+    'style': {'text': 'Dry red, ruby in colour and above all elegant, with velvety tannins and a soft feel.', 'src': [t5b.VR_CC, t5b.VR_IN]},
+    'grapes': BU_PN(t5b.VR_CC),
+    'levels': {'text': 'Village wine and, one step up, Premier Cru from 14 named sites. Above them are 8 Grands Crus with names of their own, such as Romanée-Conti and Richebourg.', 'src': [t5b.VR_IN, t5b.VR_CC]},
+    'area': {'text': 'Two villages just north of Nuits-Saint-Georges, Vosne-Romanée and Flagey-Echézeaux, about 155 hectares. Thin, stony soils over limestone, facing east.', 'src': [t5b.VR_CC]},
+    'age': {'text': 'A wine to keep, which gains from several years in bottle, says the rule book. It gives no exact number.', 'src': [t5b.VR_CC, t5b.VR_IN]},
+    'try': [{'id': 'fr-romanee-conti', 'why': 'The most famous Grand Cru of the village'}, {'id': 'fr-nuits-saint-georges', 'why': 'The southern neighbour, firmer'}, {'id': 'fr-chambolle-musigny', 'why': 'Another elegant red, to the north'}],
+    'producers': NO_TIERS8('Vosne-Romanée'),
+})
+C['fr-nuits-saint-georges'].update({
+    'wine': 'Nuits-Saint-Georges', 'colour': 'Red, with a little white (about 2%)', 'say': SAY4('Nuits-Saint-Georges', '/nɥi sɛ̃ ʒɔʁʒ/', 'nwee san ZHORZH', 'Nuits-Saint-Georges', 'Nuits-Saint-Georges'),
+    'taste': {'text': 'Cherry, strawberry and blackcurrant when young. Later come leather, truffle and game.', 'src': [t5b.NU_CC, t5b.NU_IN]},
+    'style': {'text': 'Dry red of a deep purple, rounder with age. Premier Cru reds are powerful, with a lot of tannin. The rare whites are balanced and full.', 'src': [t5b.NU_CC, t5b.NU_IN]},
+    'grapes': {'text': 'Reds come from Pinot Noir. Whites come from Chardonnay and Pinot Blanc.', 'src': [t5b.NU_CC]},
+    'levels': {'text': 'Village wine and, one step up, Premier Cru from 41 named sites. Nearly half of the vineyard is Premier Cru.', 'src': [t5b.NU_IN, t5b.NU_CC]},
+    'area': {'text': 'Two villages south of Dijon, Nuits-Saint-Georges and Premeaux-Prissey, about 300 hectares. A limestone slope is cut in two by the valley of a small river, the Meuzin.', 'src': [t5b.NU_CC]},
+    'age': {'text': 'Good for keeping, says the rule book. Premier Cru wines open slowly and stand a long time in bottle. No number of years is given.', 'src': [t5b.NU_CC]},
+    'try': [{'id': 'fr-vosne-romanee', 'why': 'The northern neighbour, softer'}, {'id': 'fr-cote-de-nuits-villages', 'why': 'A simpler wine from the same slope'}, {'id': 'fr-pommard', 'why': 'Another firm red, south of Beaune'}],
+    'producers': NO_TIERS8('Nuits-Saint-Georges'),
+})
+C['fr-beaune'].update({
+    'wine': 'Beaune', 'colour': 'Red (about 85%) and white', 'say': SAY4('Beaune', '/bon/', 'bohn', 'Beaune', 'Beaune'),
+    'taste': {'text': 'Reds of red fruit with a wild, animal note. Lively whites.', 'src': [t5b.BE_CC, t5b.BE_IN]},
+    'style': {'text': 'Dry reds with some power on balanced tannins: some silky, others sterner. Dry whites, lively with some richness.', 'src': [t5b.BE_CC]},
+    'grapes': {'text': 'Reds come from Pinot Noir. Whites come from Chardonnay and Pinot Blanc, with at most 10% Pinot Gris.', 'src': [t5b.BE_CC]},
+    'levels': {'text': 'Village wine and, one step up, Premier Cru from 42 named sites.', 'src': [t5b.BE_IN, t5b.BE_CC]},
+    'area': {'text': 'The slope right beside the town of Beaune, the old centre of the Burgundy wine trade, about 410 hectares. Limestone and marl, facing mostly east and south-east.', 'src': [t5b.BE_CC]},
+    'age': {'text': 'Good for keeping, says the rule book; how long depends on the year and the site. It gives no number of years.', 'src': [t5b.BE_CC, t5b.BE_IN]},
+    'try': [{'id': 'fr-pommard', 'why': 'The southern neighbour, darker and firmer'}, {'id': 'fr-savigny-les-beaune', 'why': 'A neighbour to the north'}, {'id': 'fr-cote-de-beaune-villages', 'why': 'A red from many villages of the same slope'}],
+    'producers': NO_TIERS8('Beaune'),
+})
+C['fr-pommard'].update({
+    'wine': 'Pommard', 'say': SAY4('Pommard', '/pɔmaʁ/', 'poh-MAR', 'Pommard', 'Pommard'),
+    'taste': {'text': 'Blackberry, blueberry, redcurrant, cherry stone and ripe plum.', 'src': [t5b.PO_IN]},
+    'style': {'text': 'Dry red, deep in colour and powerful. The frame is solid, with velvet and fruit around it.', 'src': [t5b.PO_CC, t5b.PO_IN]},
+    'grapes': BU_PN(t5b.PO_CC),
+    'levels': {'text': 'Village wine and, one step up, Premier Cru from 28 named sites.', 'src': [t5b.PO_IN, t5b.PO_CC]},
+    'area': {'text': 'One village just south of Beaune, about 320 hectares, on two hills with a valley between them. Limestone, marl and a fan of stones.', 'src': [t5b.PO_CC]},
+    'age': {'text': 'Keeps very well, says the rule book. It gives no number of years.', 'src': [t5b.PO_CC, t5b.PO_IN]},
+    'try': [{'id': 'fr-volnay', 'why': 'The southern neighbour, known for finesse'}, {'id': 'fr-beaune', 'why': 'The northern neighbour, some of it silkier'}, {'id': 'fr-nuits-saint-georges', 'why': 'Another firm red, further north'}],
+    'producers': NO_TIERS8('Pommard'),
+})
+C['fr-volnay'].update({
+    'wine': 'Volnay', 'say': SAY4('Volnay', '/vɔlnɛ/', 'vol-NAY', 'Volnay,_C%C3%B4te-d%27Or', 'Volnay, Côte-d’Or'),
+    'taste': {'text': 'Fresh fruit when young. With age come spice and game.', 'src': [t5b.VO_CC, t5b.VO_IN]},
+    'style': {'text': 'Dry red, ruby in colour, known for its great finesse. Tannin and gentle acidity balance each other.', 'src': [t5b.VO_CC, t5b.VO_IN]},
+    'grapes': BU_PN(t5b.VO_CC),
+    'levels': {'text': 'Village wine and, one step up, Premier Cru from 29 named sites. About two thirds of the vineyard is Premier Cru.', 'src': [t5b.VO_IN, t5b.VO_CC]},
+    'area': {'text': 'One village south of Beaune, with a small part of Meursault, about 210 hectares. Limestone and marl under a thin cover of clay and stones.', 'src': [t5b.VO_CC, t5b.VO_IN]},
+    'age': {'text': 'About 10 years, and up to 20 for Premier Cru. It is also good young.', 'src': [t5b.VO_CC, t5b.VO_IN]},
+    'try': [{'id': 'fr-pommard', 'why': 'The northern neighbour, darker and firmer'}, {'id': 'fr-monthelie', 'why': 'A small neighbour, less known'}, {'id': 'fr-chambolle-musigny', 'why': 'Another name for elegance, further north'}],
+    'producers': NO_TIERS8('Volnay'),
+})
+C['fr-meursault'].update({
+    'wine': 'Meursault', 'colour': 'White (about 98%) and red', 'say': SAY4('Meursault', '/mœʁso/', 'mur-SOH', 'Meursault', 'Meursault'),
+    'taste': {'text': 'Toast and almond, soft and full, with a long finish.', 'src': [t5b.ME_CC, t5b.ME_IN]},
+    'style': {'text': 'Dry white, mellow but lifted by the acidity a wine needs to age. The rare reds are fresh and fine, with black cherry.', 'src': [t5b.ME_CC, t5b.ME_IN]},
+    'grapes': {'text': 'Whites come from Chardonnay and Pinot Blanc. Reds come from Pinot Noir. Since June 2026 growers may also try Aligoté, Melon, Sacy and César on small areas, under an agreement.', 'src': [t5b.ME_CC]},
+    'levels': {'text': 'Village wine and, one step up, Premier Cru from 19 named sites. Perrières, Charmes and Genevrières have been famous since the 18th century.', 'src': [t5b.ME_IN, t5b.ME_CC]},
+    'area': {'text': 'One village south of Beaune, about 400 hectares, 130 of them Premier Cru. Thin soils over marl and broken limestone.', 'src': [t5b.ME_CC]},
+    'age': {'text': 'The whites keep well, thanks to their acidity, says the rule book. It depends on the year and the site. No number of years is given.', 'src': [t5b.ME_CC]},
+    'try': [{'id': 'fr-puligny-montrachet', 'why': 'The southern neighbour, with lemongrass and honey'}, {'id': 'fr-pouilly-fuisse', 'why': 'Chardonnay from the south of Burgundy'}, {'id': 'fr-chablis', 'why': 'Chardonnay from the cool north'}],
+    'producers': NO_TIERS8('Meursault'),
+})
+C['fr-puligny-montrachet'].update({
+    'wine': 'Puligny-Montrachet', 'colour': 'White (about 99%) and red', 'say': SAY4('Puligny-Montrachet', '/pyliɲi mɔ̃ʁaʃɛ/', 'poo-lee-NYEE mohn-rah-SHAY', 'Puligny-Montrachet', 'Puligny-Montrachet'),
+    'taste': {'text': 'Lemongrass, fern and spice over honey. With age come almond, toast and candied fruit.', 'src': [t5b.PU_CC, t5b.PU_IN]},
+    'style': {'text': 'Dry white, pale with green glints, balanced, rich and fresh. The rare reds are fruity and supple.', 'src': [t5b.PU_CC]},
+    'grapes': {'text': 'Whites come from Chardonnay and Pinot Blanc. Reds come from Pinot Noir, which covers about 1% of the vineyard.', 'src': [t5b.PU_CC]},
+    'levels': {'text': 'Village wine and, one step up, Premier Cru from 17 named sites. Above them are 4 Grands Crus with names of their own: Montrachet, Chevalier-Montrachet, Bâtard-Montrachet and Bienvenues-Bâtard-Montrachet.', 'src': [t5b.PU_IN, t5b.PU_CC]},
+    'area': {'text': 'One village south of Beaune, about 210 hectares, 120 of them Premier Cru, on a gentle limestone slope.', 'src': [t5b.PU_CC]},
+    'age': {'text': 'It can be kept, says the rule book; how long depends on the year and the site. No number of years is given.', 'src': [t5b.PU_CC]},
+    'try': [{'id': 'fr-montrachet', 'why': 'The most famous Grand Cru of the village'}, {'id': 'fr-meursault', 'why': 'The northern neighbour, with toast and almond'}, {'id': 'fr-saint-aubin', 'why': 'A less known neighbour'}],
+    'producers': NO_TIERS8('Puligny-Montrachet'),
+})
+
 # Pages kept as a file: written straight into data/curated once, with no entry in this script (Prosecco, 10.153)
 for _f in sorted((ROOT / 'pipeline/config/curated_pages').glob('*.json')):
     assert _f.stem not in C, f'{_f.stem} is both a file and an entry here'
