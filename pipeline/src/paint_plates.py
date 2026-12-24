@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Paints a grape's botanical plate as a picture. Everything is worked out from numbers: the grape's own traits
 (data/web/grape_plates) over typical ones, and a random source seeded by the grape's id. No picture is read or traced.
-Usage: python3 pipeline/src/paint_plates.py <grape id> ...   (writes app/img/plates/<id>.webp, about 8 seconds each)
+Usage: python3 pipeline/src/grape_plates.py --all <file>; python3 pipeline/src/paint_plates.py <file> <grape id> ...   (writes app/img/plates/<id>.webp, about 8 seconds each)
 """
 import sys, json, hashlib, math
 from pathlib import Path
@@ -390,11 +390,17 @@ class Plate:
         low = np.where(s.a.max(1) > .5)[0].max(); h = int(min(H, max(low + 34 * S,   .9 * W)))       # the sheet ends a little below the bunch
         return Image.fromarray((np.clip(out[24 * S:h], 0, 1) * 255 + .5).astype(np.uint8))
 
+def stamp(traits, colour):
+    """Mark of the traits a picture was painted from; tests/plates_gate.mjs compares it with the data."""
+    return 'ta-plate:' + hashlib.sha256(json.dumps([colour, traits], separators=(',', ':'), ensure_ascii=False).encode()).hexdigest()[:16]
+
+
 if __name__ == '__main__':
-    ROOT = Path(__file__).resolve().parents[2]
-    out = Path(sys.argv[1]) if len(sys.argv) > 1 and '/' in sys.argv[1] else None      # a folder: full size PNGs to look at, nothing is changed in the app
-    for gid in sys.argv[2 if out else 1:]:
-        g = json.loads((ROOT / f'data/grapes/{gid}.json').read_text()); e = json.loads((ROOT / f'data/web/grape_plates/{gid[0]}.json').read_text())[gid]
-        im = Plate(gid, (e.get('skin') or {}).get('colour') or g['berry_colour'], e['t']).paint()
+    ROOT = Path(__file__).resolve().parents[2]; every = json.loads(Path(sys.argv[1]).read_text())
+    out = Path(sys.argv[2]) if len(sys.argv) > 2 and '/' in sys.argv[2] else None      # a folder: full size PNGs to look at, nothing is changed in the app
+    for gid in sys.argv[3 if out else 2:]:
+        g = json.loads((ROOT / f'data/grapes/{gid}.json').read_text()); e = every[gid]; colour = (e.get('skin') or {}).get('colour') or g['berry_colour']
+        im = Plate(gid, colour, e['t']).paint()
         if out: im.save(out / f'{gid}.png'); continue
-        d = ROOT / 'app/img/plates'; d.mkdir(exist_ok=True); im.resize((1000, round(im.height * 1000 / im.width)), Image.LANCZOS).save(d / f'{gid}.webp', quality=80, method=6)
+        d = ROOT / 'app/img/plates'; d.mkdir(exist_ok=True); note = Image.Exif(); note[0x010e] = 'Illustration, not a photo. ' + stamp(e['t'], colour)
+        im.resize((1000, round(im.height * 1000 / im.width)), Image.LANCZOS).save(d / f'{gid}.webp', quality=80, method=6, exif=note)

@@ -1,7 +1,8 @@
-// Botanical plates: every grape listed in data/web/grape_plates is drawn and checked. Exit 1 with a list on any fault.
+// Painted botanical plates: every grape listed in data/web/grape_plates, its traits, sources, caption and picture are checked. Exit 1 with a list on any fault.
 // Usage: node tests/plates_gate.mjs
 import fs from 'node:fs';
-import { plateSVG, plateAlt, plateWords, traitsOf, partsSourced, TRAITS, LEAF_TRAITS, BUNCH_TRAITS, BERRY_TRAITS, SHAPES, BLADES, FORMS, SINUS } from '../app/plate.js';
+import { createHash } from 'node:crypto';
+import { plateAlt, plateWords, partsSourced, TRAITS, LEAF_TRAITS, BUNCH_TRAITS, BERRY_TRAITS, SHAPES, BLADES, FORMS, SINUS } from '../app/plate.js';
 
 const root = new URL('../', import.meta.url), read = p => JSON.parse(fs.readFileSync(new URL(p, root), 'utf8'));
 const list = o => Array.isArray(o) ? o : Object.keys(o);
@@ -11,7 +12,8 @@ const OK = { leaf: scale, cut: scale, teeth: scale, bunch: scale, dense: scale, 
 const PART = { leaf: LEAF_TRAITS, bunch: BUNCH_TRAITS, berry: BERRY_TRAITS };
 const COLOURS = ['blanc', 'noir', 'rouge', 'rose', 'gris'];
 const bad = [], drawn = new Map(), n = { all: 0, part: 0, none: 0 };
-let most = 0;
+let most = 0, bytes = 0;
+const sha = x => createHash('sha256').update(x).digest('hex');
 for (const f of fs.readdirSync(new URL('data/web/grape_plates/', root))) {
   const pics = fs.existsSync(new URL(`data/web/grape_images/${f}`, root)) ? read(`data/web/grape_images/${f}`) : {};
   for (const [id, e] of Object.entries(read(`data/web/grape_plates/${f}`))) {
@@ -34,24 +36,27 @@ for (const f of fs.readdirSync(new URL('data/web/grape_plates/', root))) {
       if (!/^https?:\/\/[^\s"<>]+$/.test(s.url) || !s.name || !/^\d{4}-\d\d-\d\d$/.test(s.checked)) say('source needs a name, an address and a date');
       if (/wikipedia|wine-searcher|winefolly|amazon|nursery|\bshop\b/i.test(s.url)) say(`not an official source: ${s.url}`);
     }
-    const name = g.display_name, svg = plateSVG(id, name, colour, e.t, plateAlt(name, colour, e.t));
-    if (svg !== plateSVG(id, name, colour, e.t, plateAlt(name, colour, e.t))) say('draws differently each time');
-    if (/NaN|undefined|Infinity/.test(svg)) say('broken number in the drawing');
-    if (/<image|<script|href="(?!#)|url\((?!#)/.test(svg)) say('the drawing loads something from outside');
-    if (!svg.includes('>Illustration<') || !/role="img"/.test(svg) || !/aria-label="Illustration, not a photo/.test(svg)) say('not labelled as an illustration');
+    // the picture: there, painted from exactly these traits, of the stated size, light enough, and like no other
+    const name = g.display_name, file = new URL(`app/img/plates/${id}.webp`, root);
+    if (!fs.existsSync(file)) { say('no painted picture'); continue; }
+    const b = fs.readFileSync(file), stamp = `ta-plate:${sha(JSON.stringify([colour, e.t])).slice(0, 16)}`;
+    if (b.toString('latin1', 0, 4) !== 'RIFF' || b.toString('latin1', 8, 16) !== 'WEBPVP8X') { say('picture is not in the expected format'); continue; }
+    if (!Array.isArray(e.pic) || e.pic[0] !== 1 + b.readUIntLE(24, 3) || e.pic[1] !== 1 + b.readUIntLE(27, 3) || e.pic[0] !== 1000) say(`size ${e.pic} is not the size of the picture`);
+    if (!b.includes(stamp)) say('painted from other traits or another colour: paint it again');
+    if (b.length > 130000) say(`picture is ${b.length} bytes (limit 130,000)`);
+    if (!/^Illustration, not a photo: /.test(plateAlt(name, colour, e.t)) || !plateAlt(name, colour, e.t).includes(name)) say('not labelled as an illustration');
     const w = plateWords(name, colour, e.t, 'VIVC'), text = `${w.begin} ${w.expert} ${w.typical}`;
-    if (!w.begin.startsWith('Illustration drawn for this app, not a photo.') || /undefined|NaN/.test(text)) say('caption is broken');
+    if (!w.begin.startsWith('Illustration painted for this app, not a photo.') || /undefined|NaN/.test(text)) say('caption is broken');
     if (TRAITS.some(k => !(k in e.t)) !== !!w.typical) say('caption hides what is only typical');
     // the one-line Beginner caption names every part, and the leaf outline, that is typical and not this grape's own
     const told = w.begin.split('.').filter(x => /typical/.test(x) || /So is the outline/.test(x)).join('.'), sourced = partsSourced(e.t);
     for (const part of ['leaf', 'bunch', sourced.length ? 'berries' : 'berry shape']) if (!sourced.includes(part) && !told.includes(part)) say(`caption does not say the ${part} is typical`);
     if (sourced.includes('leaf') && !('blade' in e.t) && !('lobes' in e.t) && !/outline of the leaf/.test(told)) say('caption does not say the leaf outline is typical');
-    const shape = svg.replace(/aria-label="[^"]*"/, '').replaceAll(id, '').replaceAll(name, '');
-    if (drawn.has(shape)) say(`same drawing as ${drawn.get(shape)}`);
-    drawn.set(shape, id); most = Math.max(most, svg.length); traitsOf(e.t);
+    const same = sha(b); if (drawn.has(same)) say(`same picture as ${drawn.get(same)}`);
+    drawn.set(same, id); most = Math.max(most, b.length); bytes += b.length;
     const p = partsSourced(e.t).length; n[p === 3 ? 'all' : p ? 'part' : 'none']++;
   }
 }
-if (most > 70000) bad.push(`heaviest drawing is ${most} characters (limit 70,000)`);
-console.log(`plates: ${drawn.size} drawn; leaf, bunch and berries sourced ${n.all}, partly ${n.part}, typical only ${n.none}; heaviest ${Math.round(most / 1000)} KB`);
+for (const f of fs.readdirSync(new URL('app/img/plates/', root))) if (![...drawn.values()].includes(f.replace(/\.webp$/, ''))) bad.push(`${f}: picture without an entry in data/web/grape_plates`);
+console.log(`plates: ${drawn.size} painted; leaf, bunch and berries sourced ${n.all}, partly ${n.part}, typical only ${n.none}; heaviest ${Math.round(most / 1000)} KB, average ${Math.round(bytes / drawn.size / 1000)} KB`);
 if (bad.length) { console.error(bad.join('\n')); process.exit(1); }

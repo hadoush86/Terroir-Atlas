@@ -1,13 +1,14 @@
-"""Shape traits behind the botanical plates of the grape pages (drawn in the browser by app/plate.js).
+"""Shape traits behind the botanical plates of the grape pages (painted by paint_plates.py, put into words by app/plate.js).
 
 Every trait is typed in by hand from the page named beside it (read on the date in D), never copied from a picture.
 Where the source is a photo in an official collection, only what it plainly shows is typed in (outline, wings, teeth).
 Scales follow the OIV descriptors, 1 to 9 (3 small, 5 medium, 7 large). A trait nobody describes is left out: the
-plate then draws a typical value and its caption says so. A grape gets a plate only once it is listed here.
+plate then shows a typical value and its caption says so. A grape gets a plate on its page only once it is listed here AND
+painted (app/img/plates/<id>.webp); the others wait. After a change of traits, paint that grape again and run this once more.
 Output: data/web/grape_plates/<first letter>.json. Check: node tests/plates_gate.mjs
-Usage: python3 pipeline/src/grape_plates.py
+Usage: python3 pipeline/src/grape_plates.py [--all <file>]   (--all: also write every listed grape, painted or not, to one file for the painter)
 """
-import json
+import json, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -58,21 +59,35 @@ def bucket(gid):
     return gid[0] if "a" <= gid[0] <= "z" else "_"   # same rule as grapeBucket() in app/panel.js
 
 
+def size(gid):
+    """Width and height of the painted picture, or None when the grape is not painted yet."""
+    f = ROOT / f"app/img/plates/{gid}.webp"
+    if not f.exists():
+        return None
+    b = f.read_bytes()
+    assert b[12:16] == b"VP8X", f
+    return [1 + int.from_bytes(b[24:27], "little"), 1 + int.from_bytes(b[27:30], "little")]
+
+
 def main():
-    files = {}
+    files, every = {}, {}
     for gid, (traits, sources) in sorted(G.items()):
         e = {"t": traits, "s": [{"for": f.split(), "name": n, "url": u, "checked": D} for f, n, u in sources]}
         if gid in SKIN:
             colour, name, url = SKIN[gid]
             e["skin"] = {"colour": colour, "name": name, "url": url, "checked": D}
-        files.setdefault(bucket(gid), {})[gid] = e
+        every[gid] = dict(e)
+        if size(gid):
+            files.setdefault(bucket(gid), {})[gid] = {"pic": size(gid), **e}
     OUT.mkdir(exist_ok=True)
     for old in OUT.glob("*.json"):
         if old.stem not in files:
             old.unlink()
     for b, d in files.items():
         (OUT / f"{b}.json").write_text("{\n" + ",\n".join(json.dumps(k) + ": " + json.dumps(v, ensure_ascii=False, separators=(",", ":")) for k, v in d.items()) + "\n}\n")
-    print(f"{len(G)} plates in {len(files)} files")
+    if "--all" in sys.argv:
+        Path(sys.argv[sys.argv.index("--all") + 1]).write_text(json.dumps(every))
+    print(f"{sum(map(len, files.values()))} painted plates in {len(files)} files; {len(G)} grapes listed")
 
 
 if __name__ == "__main__":

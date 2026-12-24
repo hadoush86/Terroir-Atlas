@@ -935,12 +935,15 @@ const registerLabel = (id, r) => /^UK [a-z]/.test(id) ? `UK GI register: ${nname
 
 const SKIN_WORD = { blanc: 'white (blanc)', noir: 'black (noir)', rouge: 'red (rouge)', rose: 'pink (rose)', gris: 'grey (gris)' };
 const plateMod = () => (plateMod.p ||= import('./plate.js'));
-/** Botanical plate drawn by app/plate.js from the traits in data/web/grape_plates (sourced ones per grape, the rest typical). */
+/** Painted botanical plate (app/img/plates) with its caption from the traits in data/web/grape_plates: sourced ones per grape, the rest typical. */
 function platePic({ mod, id, own, skin }, name, colour) {
-  const tint = skin?.colour || colour, w = mod.plateWords(name, tint, own.t, skin ? skin.name : 'VIVC');
+  const tint = skin?.colour || colour, w = mod.plateWords(name, tint, own.t, skin ? skin.name : 'VIVC'), [wide, high] = own.pic;
   const link = x => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}</a> (checked ${esc(x.checked)})`;
   const src = `${own.s.length ? ` Shape from: ${own.s.map(link).join('; ')}.` : ''}${skin ? ` Colour from: ${link(skin)}; VIVC lists ${esc(SKIN_WORD[colour] || 'no colour')}.` : ''}`;
-  return `<figure class="grape-pic plate-pic">${mod.plateSVG(id, name, tint, own.t, mod.plateAlt(name, tint, own.t))}
+  return `<figure class="grape-pic plate-pic"><img src="app/img/plates/${esc(id)}.webp" width="${wide}" height="${high}" decoding="async" alt="${esc(mod.plateAlt(name, tint, own.t))}"
+      onerror="this.closest('figure').classList.add('no-pic')">
+    <p class="plate-missing" role="status">The illustration could not be loaded. It shows the next time you open this page with a connection.</p>
+    <p class="plate-name"><i>${esc(name)}</i> <span>Illustration</span></p>
     <figcaption><span>${esc(w.begin)}</span><span class="expert-only"> ${esc(w.expert)}${w.typical ? ` ${esc(w.typical)}` : ''}${src}</span></figcaption></figure>`;
 }
 function grapePic(p, name, colour, search, plate) {
@@ -1054,7 +1057,7 @@ export async function grapeSheet(id) {
     familyLink(id, { heading: 'h3' }).catch(() => ''),
     regions(),
   ]);
-  // the drawing code is loaded only for a grape that needs it; if it cannot load, the plain drawing shows instead
+  // the caption code is loaded only for a grape that needs it; if it cannot load, the plain drawing shows instead
   const plate = !pics[id] && plates[id] ? await plateMod().then(mod => ({ mod, id, own: plates[id], skin: plates[id].skin }), () => { plateMod.p = null; return null; }) : null;
   const by = new Map(rs.map(x => [x.id, x]));
   const gg = allGuides.grapes?.[id] || null;
@@ -1186,7 +1189,7 @@ function legendBase(layers, meta, id) {
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v10-165';
+export const APP_VERSION = 'ta-v10-166';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]
@@ -1230,7 +1233,7 @@ export function aboutHTML(themePref = 'system') {
   <li>Grape pictures: Wikimedia Commons, each under the free licence named in its caption (public domain, CC0, CC BY or CC BY-SA);
   images found through Wikidata (CC0) and loaded from Wikimedia's servers when you open a grape. Some are reference photos from the JKI grapevine collection (VIVC); many are plates from Viala &amp; Vermorel, <i>Ampélographie</i> (1901–1910, public domain); a few are the Kreuzers' ampelographic drawings or USDA pomological watercolours (public domain).
   Every picture was checked by eye. Where no free picture of the variety itself exists, an original drawing made for this app (CC0) is shown,
-  captioned as an illustration: a botanical plate drawn from published descriptions of that grape, or a standard bunch in the berry colour VIVC gives. No plate copies or traces a photo or another drawing.</li>
+  captioned as an illustration: a botanical plate painted by our own program from published descriptions of that grape, or a standard bunch in the berry colour VIVC gives. No plate copies or traces a photo or another drawing.</li>
   <li id="badge-credits">Country photos in the round badges: landmark photos from Wikimedia Commons, each under its own free licence, cropped for this app.</li>
   <li>Window view: sun position from the low-precision formulas of the Astronomical Almanac. Ambient sound is made in the browser,
   with no recordings.</li></ul>
