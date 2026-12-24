@@ -24,9 +24,10 @@ appear in the grape encyclopedia with their true origin.
 - `data/`: baked static data used by the app.
 
 ## Rebuild
-After a change to a page's text in `pipeline/src`, run these three, then the two checks:
+After a change to a page's text in `pipeline/src`, run these four, then the three checks:
 ```
-python3 pipeline/src/build_curated.py && python3 pipeline/src/build_grape_guides.py && python3 pipeline/src/build_planted.py
+python3 pipeline/src/build_curated.py && python3 pipeline/src/p4_gaps.py && python3 pipeline/src/build_grape_guides.py && python3 pipeline/src/build_planted.py
+python3 tests/facts_gate.py                   # figures, sources, dates and producer lists against the reviewed copy
 python3 tests/rebuild_gate.py                 # a rebuild gives exactly the pages in data/
 python3 tools/accept_pages.py <page id> ...   # shows old and new text, then accepts these pages; tests/page_lock.py checks it
 ```

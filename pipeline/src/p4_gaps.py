@@ -419,6 +419,170 @@ PRODUCERS.update({
     'it-trentino': makers([(n, TNC, None) for n in ('Bellaveder', 'Cantina d’Isera', 'Cantine Monfort', 'Cavit', 'Cembra Cantina di Montagna')], 'with a Trentino DOC wine on the list of the province’s public wine cellar'),
 })
 
+# ---- review findings (ta-v10-162): old producer lists, and guide rows that skipped a main grape ----
+NOW = lambda url, title, publisher: dict(S(url, title, publisher), accessed='2026-12-24')
+
+# Lists read again on 24 Dec 2026 against a newer official source. Same shape as PRODUCERS; 'tiers' None keeps the note on the page.
+OFFICIAL = 'A selection of well-known producers; each one is named on the official source shown under it.'
+UNR = 'A selection, not a ranking; each one is named on the official source shown under it.'
+RB = lambda q, t='Wineries: search results': NOW(f'https://www.riberadelduero.es/en/{q}', t, 'Consejo Regulador D.O. Ribera del Duero')
+GG = NOW('https://thegimblettgravels.com/wp-content/uploads/2024/09/Gimblett-Gravels-map-2024.pdf', 'Gimblett Gravels map 2024', 'Gimblett Gravels winegrowers’ association')
+DO = lambda q, t: NOW(f'https://www.destinationontario.com/en-ca/articles/the-wine-lovers-guide-{q}', t, 'Destination Ontario (Ontario’s tourism agency)')
+DO_N, DO_L = DO('niagara-canada', 'Guide to Niagara Region wineries'), DO('lake-erie-north-shore', 'Ontario’s southernmost wineries near Windsor')
+PSW = NOW('https://steiermark.wine/wp-content/uploads/2023/05/WS_PSW2024_Kostkatalog_A5_web.pdf', 'Styrian wine presentation, tasting catalogue, April 2024 (in German)', 'Wein Steiermark')
+SWR = lambda q, t: NOW(f'https://wineroute.co.za/{q}/', f'{t} – Stellenbosch Wine Routes', 'Stellenbosch Wine Routes')
+IRP = NOW('https://www.irpiniasannio.camcom.it/sites/default/files/contenuto_redazione/pagina_base/allegati/Comunicato%20Stampa%20Vinitaly%202026%20Irpinia%20sannio.pdf', 'Vinitaly 2026: Irpinia and Sannio wineries (in Italian)', 'Irpinia Sannio Chamber of Commerce')
+CAM03 = dict(S('https://agricoltura.regione.campania.it/pubblicazioni/pdf/DOCGTAU1.PDF', 'D.O.C.G. Taurasi, booklet, wineries listed up to 2003 (in Italian)', 'Campania Region'), accessed='2026-12-15')
+OPV = NOW('https://www.classeseoltrepopavese.it/en/producers/', 'Producers', 'Consorzio Tutela Vini Oltrepò Pavese')
+SJ25 = NOW('https://sisanjuan.gob.ar/23-turismo-y-cultura/2025-07-20/62986-ruta-del-vino-una-experiencia-sensorial-para-disfrutar-en-vacaciones-de-invierno', 'San Juan wine route, 20 July 2025 (in Spanish)', 'Government of San Juan')
+BG24 = NOW('https://visitbulgaria.com/wp-content/uploads/2025/02/Vine%20tours-eng-2024-MT-2.pdf', 'Wine tours in Bulgaria (2024 edition)', 'Bulgaria’s Ministry of Tourism')
+WGBC = NOW('https://winebc.com/industry/wgbc-membership/wgbc-members-by-region/', 'WGBC Members by Region', 'Wine Growers British Columbia')
+KENT = NOW('https://www.visitkent.co.uk/businesses/wine-garden-of-england', 'Wine Garden of England', 'Visit Kent')
+HANTS = NOW('https://www.vineyardsofhampshire.co.uk/', 'Vineyards of Hampshire', 'Vineyards of Hampshire (the county’s group of vineyards)')
+NZW = lambda q, t: NOW(f'https://www.nzwine.com/en/winery/{q}', f'{t}, winery page', 'New Zealand Winegrowers')
+YMN = NOW('https://www.yamanashi-kankou.jp/wine-ken/index.html', 'Yamanashi, the wine prefecture (in Japanese)', 'Yamanashi Tourism Organization')
+KOSHU = NOW('https://www.city.koshu.yamanashi.jp/docs/2025093000025/', '72nd Koshu City Katsunuma Grape Festival, 2025: wineries (in Japanese)', 'Koshu City')
+AABKK = NOW('https://www.advantageaustria.org/th/news/Austrian_Wine_Tasting_2025_Tasting_Brochure.pdf', 'Austrian Wine Tasting, 22 May 2025: brochure', 'Advantage Austria (Austrian Federal Economic Chamber)')
+AWM = lambda n, h, t: NOW(f'https://www.austrianwine.com/wines-wineries/winery?tx_wineapi_wineriesdetail%5Bwinery%5D=winery_{n}&cHash={h}', f'{t}, winery page', 'Austrian Wine (Österreich Wein Marketing)')
+ASI19 = dict(S('https://www.oesterreichwein.at/fileadmin/user_upload/PDF/ASI_Booklet-final_WEB.pdf', 'Best Sommelier of the World 2019, booklet with addresses of wineries', 'Austrian Wine (Österreich Wein Marketing)'), accessed='2026-12-13')
+BENTO = NOW('https://bento.tur.br/2021/07/21/wine-south-america-promove-circuito-do-vinho-inedito-que-contempla-visitas-a-14-vinicolas-da-serra-gaucha/', 'Wine circuit with visits to 14 Serra Gaúcha wineries, 21 July 2021 (in Portuguese)', 'Bento Gonçalves tourism office')
+GAVI24 = NOW('https://www.consorziogavi.com/en/maurizio-montobbio-confermato-alla-guida-del-consorzio-tutela-del-gavi/', 'The Consorzio’s new board, 30 April 2024 (in Italian)', 'Consorzio Tutela del Gavi')
+GAVI21 = dict(S('https://www.consorziogavi.com/wp-content/uploads/Programma-Di-Gavi-in-Gavi-Festival.pdf', 'Di Gavi in Gavi festival, summer 2021: programme (in Italian)', 'Consorzio Tutela del Gavi'), accessed='2026-12-13')
+
+
+def listed(lst, selection, tiers=None): return {'list': lst, 'selection': selection, 'tiers': tiers}
+
+
+PRODUCERS.update({
+    'es-ribera-del-duero': listed([
+        ('Vega Sicilia', RB('node/310', 'Bodegas Vega Sicilia, winery page'), None), ('Dominio de Pingus', RB('bodegas/resultados?page=16'), None),
+        ('Alejandro Fernández – Tinto Pesquera', RB('bodegas/resultados'), None),
+        ('Aalto Bodegas y Viñedos', dict(RB('node/492', 'Aalto Bodegas y Viñedos, winery page'), accessed='2026-12-13'), None), ('Bodegas Emilio Moro', RB('bodegas/resultados?page=5'), 'https://www.emiliomoro.com/')], OFFICIAL),
+    'nz-gimblett-gravels': listed([(n, GG, None) for n in ('Church Road', 'Craggy Range', 'Elephant Hill', 'Smith & Sheth', 'Stonecroft', 'Trinity Hill')],
+        UNR + ' That source is a map from 2024.'),
+    'ca-niagara-peninsula': listed([(n, DO_N, None) for n in ('Inniskillin', 'Château des Charmes', 'Henry of Pelham Family Estate', 'Cave Spring Vineyard', 'Tawse Winery')], OFFICIAL),
+    'at-sudsteiermark': listed([(n, PSW, w) for n, w in (('Tement', 'https://www.tement.at/'), ('Sattlerhof', 'https://www.sattlerhof.at/'), ('Gross', 'https://www.gross.at/'), ('Polz', 'https://weingutpolz.at/'), ('Wohlmuth', 'https://www.wohlmuth.at/'))],
+        OFFICIAL + ' That source dates from 2024.'),
+    'za-stellenbosch': listed([
+        ('Kanonkop Wine Estate', dict(SWR('wineries/kanonkop-wine-estate-2', 'Kanonkop Wine Estate'), accessed='2026-12-13'), 'https://www.kanonkop.co.za/'),
+        ('Meerlust Estate', dict(SWR('wineries/meerlust-wine-estate-2', 'Meerlust Wine Estate'), accessed='2026-12-13'), 'https://www.meerlust.co.za/'),
+        ('Thelema Mountain Vineyards', SWR('wineries/thelema-mountain-vineyards-2', 'Thelema Mountain Vineyards'), 'https://www.thelema.co.za/'),
+        ('Warwick Estate', SWR('about-us/five-sub-routes/greater-simonsberg', 'Greater Simonsberg'), 'https://www.warwickwine.com/'),
+        ('Simonsig Wine Estate', SWR('wineries/simonsig-wine-estate-2', 'Simonsig Wine Estate'), 'https://www.simonsig.co.za/')], OFFICIAL),
+    'it-taurasi': listed([
+        ('Mastroberardino', CAM03, 'https://www.mastroberardino.com/'), ('Feudi di San Gregorio', IRP, 'https://www.feudi.it/'), ('Antonio Caggiano', IRP, 'https://www.cantinecaggiano.it/'),
+        ('Salvatore Molettieri', IRP, None), ('Terredora Di Paolo', IRP, 'https://www.terredora.com/')],
+        OFFICIAL + ' For four of them it is a 2026 list for the whole of Irpinia, not for Taurasi alone; for Mastroberardino it is a booklet on Taurasi from 2003.'),
+    'it-oltrepo-pavese': makers([(n, OPV, None) for n in ('Conte Vistarino', 'Frecciarossa', 'Giorgi', 'Torrevilla', 'Travaglino')], 'from the producer list of the region’s own wine body'),
+    'ar-san-juan': makers([(n, SJ25, None) for n in ('Bodega Merced del Estero', 'Bodegas Callia', 'Champañera Miguel Más', 'Viñas de Segisa')], 'that the provincial government put on its wine route in July 2025'),
+    'bg-trakiyska-nizina': makers([(n, BG24, None) for n in ('Domain Bessa Valley', 'Edoardo Miroglio', 'Katarzyna Estate', 'Midalidare Estate', 'Terra Tangra')], 'in the 2024 wine tour guide of Bulgaria’s Ministry of Tourism'),
+    'ca-okanagan-valley': listed([(n, WGBC, None) for n in ('Mission Hill Family Estate', 'Quails’ Gate', 'CedarCreek Estate Winery', 'Painted Rock Estate Winery', 'Tantalus Vineyards')],
+        'A selection of producers that the official member list shown under each one places in the Okanagan Valley. This is not a ranking.'),
+    'gb-kent': listed([(n, KENT, None) for n in ('Balfour', 'Biddenden', 'Chapel Down', 'Domaine Evremond', 'Gusbourne', 'Simpsons', 'Squerryes', 'Westwell', 'Yotes Court')],
+        'The nine members of the Wine Garden of England group, in alphabetical order. This is not a ranking.'),
+    'gb-hampshire': listed([(n, HANTS, None) for n in ('Black Chalk', 'Exton Park', 'Hambledon', 'Hattingley Valley', 'Louis Pommery England', 'Raimes')],
+        'A selection of members of the Vineyards of Hampshire group. This is not a ranking.'),
+    'nz-wairarapa': listed([('Johner Estate', NZW('johner-estate', 'Johner Estate'), 'https://www.johner-estate.com'), ('Matahiwi Estate', NZW('matahiwi-estate', 'Matahiwi Estate'), 'https://www.matahiwi.co.nz'),
+        ('Schubert Wines', NZW('schubert-wines', 'Schubert Wines'), 'https://www.schubert.co.nz'), ('Urlar', NOW('https://www.wairarapawine.co.nz/gladstone', 'Gladstone', 'Wairarapa Wine (regional wine body)'), None)], UNR),
+    'ca-lake-erie-north-shore': listed([(n, DO_L, None) for n in ('Colio Estate Winery', 'Cooper’s Hawk Vineyards', 'North 42 Degrees Estate Winery', 'Pelee Island Winery', 'Viewpointe Estate Winery')], UNR),
+    'jp-shan-li': listed([('Château Mercian', KOSHU, None), ('Fujiclair', KOSHU, None),
+        ('Grace Wine (Chuo Budoshu)', KOSHU, None), ('Iwasaki Jyozo', KOSHU, None), ('Lumière', YMN, None), ('Suntory Tomi no Oka Winery', YMN, None)], UNR),
+    'at-kamptal': listed([('Bründlmayer', AABKK, 'https://www.bruendlmayer.at/'), ('Schloss Gobelsburg', AWM(17808, 'a7427a647b00b03b5e58b2d788ecfb25', 'Schloss Gobelsburg'), 'https://www.gobelsburg.at/'),
+        ('Hirsch', AWM(1825, '7672255c2056fb69d98ccff59a416381', 'Hirsch'), 'https://www.weingut-hirsch.at/'), ('Jurtschitsch', AABKK, 'https://www.jurtschitsch.com/'), ('Rabl', ASI19, 'https://www.weingut-rabl.at/')],
+        OFFICIAL + ' The source for Rabl dates from 2019.'),
+    'at-kremstal': listed([('Nigl', ASI19, 'https://www.weingutnigl.at/'), ('Stift Göttweig', ASI19, 'https://www.weingutstiftgoettweig.at/'), ('Salomon Undhof', AABKK, 'https://www.salomonwines.com/'),
+        ('Malat', AABKK, 'https://www.malat.at/'), ('Vitikultur Moser', AWM(37775, '83c8e6ee0e830f614e3fd1b8be133c44', 'Vitikultur Moser'), None)],
+        OFFICIAL + ' The source for Nigl and Stift Göttweig dates from 2019.'),
+    'br-serra-gaucha': listed([(n, BENTO, None) for n in ('Casa Perini', 'Casa Valduga', 'Lidio Carraro', 'Miolo', 'Pizzato')], UNR + ' That source dates from 2021.'),
+    'it-gavi': listed([('Cantina Produttori del Gavi', GAVI24, None), ('Castellari Bergaglio', GAVI24, None), ('La Mesma', GAVI24, None), ('La Raia', GAVI21, None), ('Picollo Ernesto', GAVI24, None), ('Villa Sparina', GAVI24, None)],
+        OFFICIAL + ' For La Raia it dates from 2021, for the others from 2024.'),
+})
+
+# Lists that stay as they are: no newer official list was found, or the list is the current one. Only the line above the list changes, so that it states the year.
+_mag = 'A selection, not a ranking; each one is named in the source shown under it, a wine magazine article from {}. No official list that names them was found.'
+SELECTION = {
+    'fr-saint-emilion': OFFICIAL + ' That source is the 2022 classification, the current one.',
+    'fr-languedoc': OFFICIAL + ' That source dates from 2023.', 'fr-minervois': OFFICIAL + ' That source dates from 2023.', 'it-bardolino': OFFICIAL + ' That source dates from 2023.',
+    'es-la-mancha': OFFICIAL + ' Those sources date from 2023 and 2024.', 'es-montsant': OFFICIAL + ' That source dates from 2024.',
+    'it-brunello-di-montalcino': OFFICIAL + ' The producer map dates from 2024.', 'it-chianti': OFFICIAL + ' That source dates from 2024.',
+    'it-chianti-classico': OFFICIAL + ' That source dates from 2024.', 'pt-bairrada': OFFICIAL + ' That source dates from 2024.',
+    'in-nashik': _mag.format(2024), 'cn-helanshan-dong-lu-pu-tao-jiu': _mag.format(2024), 'cn-shacheng-pu-tao-jiu': _mag.format(2021),
+    'cn-huanren-bing-jiu': 'The winery with a full profile in the checked source, a paid article in a wine magazine from 2024; not a ranking. No official list was found.',
+    'cn-xinjiang': 'The one winery with a full profile in the checked source, a paid article in a wine magazine from 2024; not a ranking. No official list was found.',
+    'es-cava': OFFICIAL + ' That list carries no date.', 'au-tasmania': OFFICIAL + ' That map carries no date.', 'ar-salta': UNR + ' That article carries no date.',
+}
+PRODUCERS['de-hessische-bergstrasse']['selection'] = PRODUCERS['de-hessische-bergstrasse']['selection'].replace('guide on the', 'guide of January 2024 on the', 1)
+PRODUCERS['cl-valle-del-elqui']['selection'] += ' One of the two sources dates from 2024.'
+PRODUCERS['br-campanha-gaucha']['selection'] += ' The brochure carries no date.'
+
+# Every "by grape" guide row covers all the main grapes the page names, or says for which no figure was found.
+_24 = '2026-12-24'
+FIG = {}  # Wine Folly page: (keeps for, minutes in a decanter, name, day read)
+for _n, (_g, _k, _d) in GRAPES.items(): FIG.setdefault(_g, (_k, _d, _n.split(' (')[-1].strip(')'), ACC))
+FIG.update({g: (k, d, n, _24) for g, k, d, n in (
+    ('airen', '1–3 years', '0', 'Airén'), ('albarino', '3–5 years', '0', 'Albariño'), ('blaufrankisch', '5–10 years', '30', 'Blaufränkisch'), ('bonarda', '5–10 years', '30', 'Bonarda'),
+    ('carignan', '5–10 years', '30', 'Carignan'), ('carmenere', '5–10 years', '30', 'Carménère'), ('chasselas', '3–5 years', '0', 'Chasselas'), ('cinsault', '5–10 years', '30', 'Cinsault'),
+    ('concord', '1–3 years', '30', 'Concord'), ('cortese', '3–5 years', '0', 'Cortese'), ('encruzado', '5–10 years', '0', 'Encruzado'), ('fernao-pires', '1–3 years', '0', 'Fernão Pires'),
+    ('furmint', '10 or more years', '0', 'Furmint'), ('godello', '3–5 years', '0', 'Godello'), ('grasevina', '10 or more years', '0', 'Graševina (Welschriesling)'), ('grenache-blanc', '3–5 years', '0', 'Grenache Blanc'),
+    ('gruner-veltliner', '10 or more years', '0', 'Grüner Veltliner'), ('loureiro', '3–5 years', '0', 'Loureiro'), ('marsanne', '10 or more years', '0', 'Marsanne'), ('mencia', '5–10 or more years', '60', 'Mencía'),
+    ('montepulciano', '10 or more years', '60', 'Montepulciano'), ('muller-thurgau', '1–3 years', '0', 'Müller-Thurgau'), ('muscat-blanc', '3–5 years', '0', 'Muscat Blanc'),
+    ('muscat-of-alexandria', '3–5 years', '0', 'Muscat of Alexandria'), ('nerello-mascalese', '10 or more years', '30', 'Nerello Mascalese'), ('pais', '1–3 years', '30', 'País'), ('pinot-blanc', '1–3 years', '0', 'Pinot Blanc'),
+    ('pinot-gris', '3–5 years', '0', 'Pinot Gris'), ('riesling', '10 or more years', '0', 'Riesling'), ('roussanne', '5–10 years', '0', 'Roussanne'), ('sagrantino', '10 or more years', '60', 'Sagrantino'),
+    ('silvaner', '3–5 years', '0', 'Silvaner'), ('tannat', '10 or more years', '60', 'Tannat'), ('torrontes', '3–5 years', '0', 'Torrontés'), ('touriga-nacional', '10 or more years', '60', 'Touriga Nacional'),
+    ('trebbiano-toscano', '3–5 years', '0', 'Trebbiano Toscano'), ('verdejo', '3–5 years', '0', 'Verdejo'), ('viura', '10 or more years', '0', 'Viura (Macabeo)'), ('xarel-lo', '3–5 years', '0', 'Xarel·lo'),
+    ('zinfandel', '5–10 years', '30', 'Zinfandel (Primitivo)'))})
+FIG.update(grenache=(*FIG['grenache'][:2], 'Grenache', ACC), syrah=(*FIG['syrah'][:2], 'Syrah', ACC))
+NAMES = {n: v[0] for n, v in GRAPES.items()}  # the name a page uses: its Wine Folly page
+NAMES.update({
+    'Garnacha Tintorera': 'alicante-bouschet', 'Airén': 'airen', 'Albariño': 'albarino', 'Aragonez': 'tempranillo', 'Tempranillo (Cencibel)': 'tempranillo', 'Blaufränkisch': 'blaufrankisch', 'Kékfrankos': 'blaufrankisch', 'Bonarda': 'bonarda',
+    'Cabernet Gernischt': 'carmenere', 'Cariñena': 'carignan', 'Carignan': 'carignan', 'Carménère': 'carmenere', 'Chasselas': 'chasselas', 'Cinsault': 'cinsault', 'Cinsaut': 'cinsault', 'Concord': 'concord', 'Cortese': 'cortese',
+    'Encruzado': 'encruzado', 'Maria Gomes': 'fernao-pires', 'Furmint': 'furmint', 'Godello': 'godello', 'Welschriesling': 'grasevina', 'Garnacha Blanca': 'grenache-blanc', 'Grüner Veltliner': 'gruner-veltliner',
+    'Jaen': 'mencia', 'Loureira': 'loureiro', 'Macabeo': 'viura', 'Macabeu': 'viura', 'Viura': 'viura', 'Marsanne': 'marsanne', 'Mencía': 'mencia', 'Montepulciano': 'montepulciano', 'Mourvèdre': 'monastrell-mourvedre',
+    'Moscatel de Alejandría': 'muscat-of-alexandria', 'Muscat of Alexandria': 'muscat-of-alexandria', 'Muscat Blanc à Petits Grains': 'muscat-blanc', 'Sárgamuskotály': 'muscat-blanc', 'Müller-Thurgau': 'muller-thurgau',
+    'Müller-Thurgau (Rivaner)': 'muller-thurgau', 'Nerello Mascalese': 'nerello-mascalese', 'País': 'pais', 'Pinot Gris': 'pinot-gris', 'Pinot Grigio': 'pinot-gris', 'Grauburgunder (Pinot Gris)': 'pinot-gris', 'Pinot Nero': 'pinot-noir',
+    'Spätburgunder (Pinot Noir)': 'pinot-noir', 'Weißburgunder (Pinot Blanc)': 'pinot-blanc', 'Primitivo': 'zinfandel', 'Zinfandel': 'zinfandel', 'Ribolla Gialla (Rebula)': 'ribolla-gialla', 'Riesling': 'riesling', 'Roussanne': 'roussanne',
+    'Sagrantino': 'sagrantino', 'Silvaner': 'silvaner', 'Tannat': 'tannat', 'Torrontés Riojano': 'torrontes', 'Touriga Nacional': 'touriga-nacional', 'Trebbiano Toscano': 'trebbiano-toscano',
+    'Turbiana (Trebbiano di Soave)': 'verdicchio', 'Verdejo': 'verdejo', 'Xarel·lo': 'xarel-lo'})
+# looked for on Wine Folly on 24 Dec 2026, no page with a figure
+NOFIG = ('Antão Vaz', 'Bacchus', 'Bical', 'Carricante', 'Croatina', 'Dornfelder', 'Fetească neagră', 'Frühburgunder (Pinot Noir Précoce)', 'Hárslevelű', 'Kadarka', 'Kerner', 'Lagrein', 'Longyan', 'L’Acadie Blanc',
+         'Malvasia Istriana', 'Malvasia Istriana (Malvazija istarska)', 'Marselan', 'Marzemino', 'Maréchal Foch', 'Mavrud', 'Obaideh', 'Parellada', 'Petite Arvine', 'Portugieser', 'Siegerrebe', 'Terrano (Teran)',
+         'Trebbiano', 'Trebbiano Spoletino', 'Treixadura')
+SHOWN = {n.casefold(): n for n in (*NAMES, *NOFIG)}
+# grapes that a row covers beside the page's main ones
+ALSO = {
+    'bg-trakiyska-nizina': ('Chardonnay',), 'ch-valais-wallis': ('Syrah',), 'hr-hrvatska-istra': ('Cabernet Sauvignon',), 'in-nashik': ('Cabernet Sauvignon',), 'it-collio-goriziano': ('Pinot Grigio (Pinot Gris)',),
+    'it-puglia': ('Negroamaro', 'Primitivo'), 'it-umbria': ('Sangiovese', 'Sagrantino'), 'lu-moselle-luxembourgeoise': ('Pinot Noir',), 'pt-alentejo': ('Syrah',), 'sk-malokarpatska': ('Cabernet Sauvignon', 'Riesling'),
+    'us-texas-hill-country': ('Sangiovese',), 'us-walla-walla-valley': ('Cabernet Franc',)}
+BY_GRAPE = 'General guide by grape, not a rule of the region.'
+MORE = {('za-constantia', 'age'): ' The Muscat figure is for the grape in general, not for Constantia’s sweet wine.', ('it-cerasuolo-di-vittoria', 'age'): ' No figure was found for the blend.'}
+LABEL = {  # the name most readers know, added where the page's own name for the grape is a local one
+    'Aragonez': 'Aragonez (Tempranillo)', 'Cabernet Gernischt': 'Cabernet Gernischt (Carménère)', 'Garnacha Tintorera': 'Garnacha Tintorera (Alicante Bouschet)', 'Jaen': 'Jaen (Mencía)',
+    'Kékfrankos': 'Kékfrankos (Blaufränkisch)', 'Maria Gomes': 'Maria Gomes (Fernão Pires)', 'Pinot Grigio': 'Pinot Grigio (Pinot Gris)', 'Pinot Nero': 'Pinot Nero (Pinot Noir)',
+    'Sárgamuskotály': 'Sárgamuskotály (Muscat Blanc)', 'Turbiana (Trebbiano di Soave)': 'Turbiana (Verdicchio)'}
+RED_ONLY = {'fr-cotes-de-provence'}  # mostly rosé: the times are for its reds
+
+
+def main_grapes(page):
+    """The grapes the page names as its main ones, spelled as in SHOWN. A name that is not in SHOWN stops the build."""
+    g = page['grape']; t = g if isinstance(g, str) else g['text']
+    if t.startswith('Many grapes'): return []
+    return [SHOWN[x.replace(' (white)', '').strip().casefold()] for x in t.replace(' and ', ', ').split(', ')]
+
+
+def guide_row(i, page, k):
+    names = list(dict.fromkeys([*main_grapes(page), *ALSO.get(i, ())]))
+    has, no = [n for n in names if n in NAMES], [n for n in names if n not in NAMES]
+    by = {}
+    for n in has: by.setdefault(FIG[NAMES[n]][0 if k == 'age' else 1], []).append(LABEL.get(n, n))
+    if k == 'age': t = 'Good bottles can keep: ' + '; '.join(f'{_and(v)} {y}' for y, v in by.items()) + '.'
+    else:
+        a = [f'{_and(by[m])} about {w}' for m, w in (('30', '30 minutes'), ('60', 'an hour')) if m in by]
+        t = ' '.join(x for x in ((('For red wines: ' if i in RED_ONLY else '') + '; '.join(a) + ' in a decanter.') if a else '', f'{_and(by["0"])}: no decanting needed.' if '0' in by else '') if x)
+    if no: t += f' No figure was found for {" or ".join([", ".join(no[:-1]), no[-1]] if len(no) > 1 else no)}.'
+    src = [dict(S(f'{WF}{g}/' if g != 'baga' else 'https://winefolly.com/baga/', f'{FIG[g][2]}: how to serve', 'Wine Folly', 'reliable'), accessed=FIG[g][3]) for g in dict.fromkeys(NAMES[n] for n in has)]
+    return wide(f'{BY_GRAPE} {t}{MORE.get((i, k), "")}', *src)
+
+
 
 def save(p, d, web=False):
     p.write_text(json.dumps(d, ensure_ascii=False, separators=(',', ':')) if web else json.dumps(d, ensure_ascii=False, indent=1), encoding='utf8')
@@ -429,8 +593,11 @@ def apply(C):
     for i, rows in ROWS.items():
         C[i].update(rows)
     for i, x in PRODUCERS.items():
-        if i in C:
+        if i in C and x['tiers']:
             C[i]['producers'] = {'tiers': (C[i].get('producers') or {}).get('tiers') or [], 'note': x['tiers']}
+    for i, p in C.items():
+        for k in ('age', 'decant'):
+            if (p.get(k) or {}).get('text', '').startswith(BY_GRAPE): p[k] = guide_row(i, p, k)
 
 
 def main():
@@ -444,6 +611,9 @@ def main():
                           'selection_note': x['selection'], 'note': x.get('note')}
         save(p, w, True)
         ix[i] = {'s': len((w.get('styles') or {}).get('list') or []), 'p': len(x['list'])}; n += 1
+    for i, t in SELECTION.items():
+        if only and i not in only: continue
+        p = WIN / f'{i}.json'; w = json.loads(p.read_text('utf8')); w['producers']['selection_note'] = t; save(p, w, True)
     save(ip, ix, True)
     print(n, 'producer lists written')
 
