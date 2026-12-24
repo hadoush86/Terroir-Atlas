@@ -1233,7 +1233,7 @@ export function aboutHTML(themePref = 'system') {
   <li>Grape pictures: Wikimedia Commons, each under the free licence named in its caption (public domain, CC0, CC BY or CC BY-SA);
   images found through Wikidata (CC0) and loaded from Wikimedia's servers when you open a grape. Some are reference photos from the JKI grapevine collection (VIVC); many are plates from Viala &amp; Vermorel, <i>Ampélographie</i> (1901–1910, public domain); a few are the Kreuzers' ampelographic drawings or USDA pomological watercolours (public domain).
   Every picture was checked by eye. Where no free picture of the variety itself exists, an original drawing made for this app (CC0) is shown,
-  captioned as an illustration: a botanical plate painted by our own program from published descriptions of that grape, or a standard bunch in the berry colour VIVC gives. No plate copies or traces a photo or another drawing.</li>
+  captioned as an illustration: a botanical plate painted by our own program from official descriptions and photos of that grape, or a standard bunch in the berry colour VIVC gives. No plate copies or traces a photo or another drawing.</li>
   <li id="badge-credits">Country photos in the round badges: landmark photos from Wikimedia Commons, each under its own free licence, cropped for this app.</li>
   <li>Window view: sun position from the low-precision formulas of the Astronomical Almanac. Ambient sound is made in the browser,
   with no recordings.</li></ul>
