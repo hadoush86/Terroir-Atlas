@@ -465,7 +465,13 @@ for (const [vp, w, h, top, bottom] of VIEWPORTS) {
       for (const [lbl, px, up] of [['trunk-base-left', -1.2, 0], ['soil-contact', 0, 0], ['trunk-base-right', 1.2, 0], ['fruiting-zone', 0, 0.86]]) seen(cam, px, gy(px, 0) + up, 0, lbl, 'rows', false);
     }
     const near = makeCam(w, h, top, bottom, slope, 'close');
-    for (const dx of [-0.15, 0.15]) seen(near, Cam.CLOSE_X + dx, gy(Cam.CLOSE_X, 0) + 0.86, 0, 'bunches', 'close');
+    for (const dx of [-0.55, -0.15, 0, 0.15, 0.55]) seen(near, Cam.CLOSE_X + dx, gy(Cam.CLOSE_X, 0) + 0.86, 0, 'close vine cordon/bunches', 'close');
+    const cMid = new THREE.Vector3(Cam.CLOSE_X, gy(Cam.CLOSE_X, 0) + 0.88, 0).project(near);
+    ok(Math.abs(cMid.x) < 0.05, `${vp} ${regLbl} close: vine must be horizontally centred (ndc.x=${cMid.x.toFixed(3)})`);
+    for (const px of [-1.8, 1.8]) {
+      const pp = new THREE.Vector3(px, gy(px, 0) + 0.88, 0).project(near);
+      ok(Math.abs(pp.x) > 1.0, `${vp} ${regLbl} close: trellis post at x=${px} must stay outside isolated Close vine frame (ndc.x=${pp.x.toFixed(2)})`);
+    }
     for (const view of ['aerial', 'hillside']) {
       const cam = makeCam(w, h, top, bottom, slope, view);
       for (const z of [0, -5, -10]) seen(cam, 0, gy(0, z) + 1, z, `row at ${z} m`, view);
@@ -477,10 +483,12 @@ for (const [vp, w, h, top, bottom] of VIEWPORTS) {
     }
   }
 }
-// The view from above really is from above, and the hillside view shows the climb
+// The view from above really is from above, and the hillside view is a true low side slope profile
 {
-  const phi = (v, slope) => { const p = Cam.vineCameraPose(v, { w: 1280, h: 720, slopeDeg: slope, groundY: ground(slope), top: 52, bottom: 191 }); return THREE.MathUtils.radToDeg(new THREE.Spherical().setFromVector3(p.toPos.clone().sub(p.toTgt)).phi); };
-  ok(phi('aerial', 0) < 12 && phi('hillside', 13) > 60 && phi('hillside', 13) < 80 && phi('rows', 0) > 80, 'View angles: aerial from above, hillside from the side, rows at eye level');
+  const sphOf = (v, slope) => { const p = Cam.vineCameraPose(v, { w: 1280, h: 720, slopeDeg: slope, groundY: ground(slope), top: 52, bottom: 191 }); const s = new THREE.Spherical().setFromVector3(p.toPos.clone().sub(p.toTgt)); return { phi: THREE.MathUtils.radToDeg(s.phi), theta: THREE.MathUtils.radToDeg(s.theta) }; };
+  const hMosel = sphOf('hillside', 13);
+  ok(sphOf('aerial', 0).phi < 12 && hMosel.phi > 82 && hMosel.phi < 106 && Math.abs(hMosel.theta) >= 80 && sphOf('rows', 0).phi > 80, `View angles: aerial from above, hillside true side slope profile (phi=${hMosel.phi.toFixed(1)}, theta=${hMosel.theta.toFixed(1)}), rows at eye level`);
+  ok(Cam.CLOSE_X === 0, 'Close vine must target the isolated centre vine (x=0, 1.8 m clear of posts)');
 }
 
 // ---------------------------------------------------------------- 5c. Every row is real vines: leaves and bunches at every distance, inside the drawing budget

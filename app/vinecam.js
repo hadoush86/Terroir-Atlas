@@ -14,8 +14,8 @@ export const viewOf = id => VIEWS.find(v => v.id === id) || VIEWS[1];
 
 /** The planted block, in metres: the detailed front row on z = 0 and the rows behind it (kept in step with vines.js). */
 export const BLOCK = { heroHalf: 4.35, half: 12.2, front: 0, back: -10 };
-/** The vine of the Close vine view (metres along the front row). */
-export const CLOSE_X = 1.2;
+/** The vine of the Close vine view (metres along the front row): the exact middle vine, 1.8 m clear of both posts. */
+export const CLOSE_X = 0;
 export const LIMITS = { minDistance: 0.55, minPhi: 0.05, maxPhi: Math.PI * 0.6 };
 
 const clamp = THREE.MathUtils.clamp, lerp = THREE.MathUtils.lerp;
@@ -70,20 +70,29 @@ function fit(dir, target, pts, fov, w, h, top, bottom, groundY) {
   return { fov, toPos: eye, toTgt: eye.clone().addScaledVector(fwd, a) };
 }
 
-/** Step back in small steps until the feet of the middle vines are clear of the season panel (steep slopes, open panel). */
+/** Step back in small steps until the feet of the front-row vines sit visibly clear of the bottom panel (including on narrow screens). */
 function standBack(pose, w, h, top, bottom, groundY) {
-  const cam = new THREE.PerspectiveCamera(pose.fov, w / h, 0.08, 240), p = V(0, 0, 0), room = (h - top - bottom) / h;
-  for (let i = 0; i < 24; i++) {
+  const cam = new THREE.PerspectiveCamera(pose.fov, w / h, 0.08, 240), p = V(0, 0, 0);
+  const dy = Math.round(centreShift(h, top, bottom));
+  for (let i = 0; i < 30; i++) {
     cam.position.copy(pose.toPos); cam.lookAt(pose.toTgt); cam.updateMatrixWorld(true);
-    if ([-1.2, 0, 1.2].every(x => { p.set(x, groundY(x, 0), 0).project(cam); return Math.abs(p.x) > 1 || p.y > 0.03 - room; })) break;
-    pose.toPos.sub(pose.toTgt).multiplyScalar(1.04).add(pose.toTgt);
+    if (Math.abs(dy) >= 2) cam.setViewOffset(w, h, 0, dy, w, h); else cam.clearViewOffset();
+    cam.updateProjectionMatrix();
+    const clear = [-1.2, 0, 1.2].every(x => {
+      p.set(x, groundY(x, 0), 0).project(cam);
+      const sy = ((1 - p.y) / 2) * h;
+      return Math.abs(p.x) > 1 || (p.z < 1 && sy > top + 8 && sy < h - bottom - 16);
+    });
+    if (clear) break;
+    pose.toPos.sub(pose.toTgt).multiplyScalar(1.045).add(pose.toTgt);
   }
   return pose;
 }
 
 /**
  * Where a preset view puts the camera, for this canvas size, slope and panel heights.
- * `rows` and `close` stand at human height by the front row; `aerial` and `hillside` fit the block to the free space.
+ * `rows` stands at eye level by the front row; `close` isolates and centres one vine at every width;
+ * `hillside` frames a true side slope profile across all rows; `aerial` fits the block from above.
  */
 export function vineCameraPose(view, { w, h, slopeDeg = 0, groundY = () => 0, top = 0, bottom = 0 }) {
   const aspect = w / Math.max(1, h);
@@ -91,22 +100,51 @@ export function vineCameraPose(view, { w, h, slopeDeg = 0, groundY = () => 0, to
   const midAspect = aspect >= 0.78 && aspect < 1.15;
   const narrowMid = midAspect && w < 720;
   const shortLandscape = h <= 500 && aspect > 1.3;
-  if (view === 'aerial' || view === 'hillside') {
+  if (view === 'aerial') {
     // a narrow screen shows the middle of the long rows at a useful size instead of a thin strip of all of them
-    const half = clamp(aspect * 9.5, view === 'aerial' ? 5 : 4.6, BLOCK.half);
+    const half = clamp(aspect * 9.5, 5, BLOCK.half);
     const pts = [];
     for (const x of [-half, 0, half]) for (const z of [-2, BLOCK.back - 0.4]) pts.push(V(x, groundY(x, z), z), V(x, groundY(x, z) + 1.9, z));
     for (const x of [-Math.min(half, 4.6), Math.min(half, 4.6)]) pts.push(V(x, groundY(x, 0.6), 0.6), V(x, groundY(x, 0) + 1.9, 0));
     const mid = V(0, groundY(0, -5) + 0.8, -5);
-    return view === 'aerial'
-      ? fit(V(0, Math.cos(0.16), Math.sin(0.16)), mid, pts, 40, w, h, top, bottom, groundY)
-      // from the lower side and the low end of the rows, so both the climb and the cross-fall show
-      : fit(new THREE.Vector3().setFromSphericalCoords(1, THREE.MathUtils.degToRad(phonePortrait ? 68 : 71), THREE.MathUtils.degToRad(phonePortrait ? -34 : -44)), mid, pts, 40, w, h, top, bottom, groundY);
+    return fit(V(0, Math.cos(0.16), Math.sin(0.16)), mid, pts, 40, w, h, top, bottom, groundY);
+  }
+  if (view === 'hillside') {
+    // True side slope profile: stand at low eye-level outside the lower (-x) flank looking straight across
+    // the 6 rows (z = 0 to -10 m) so the slope angle, stepped dry-stone terraces, and horizon/sky read in
+    // true cross-section profile (level on flat land, climbing uphill on steep sites like Mosel).
+    const zSpan = 11.4; // z = +0.5 to -10.9 m across all 6 rows
+    const fov = phonePortrait ? 46 : 40;
+    const ty = Math.tan(THREE.MathUtils.degToRad(fov / 2)), tx = ty * aspect;
+    const freeV = Math.max(0.32, (h - top - bottom) / h);
+    const climb = Math.abs(groundY(0, BLOCK.back) - groundY(0, 0));
+    const dH = (zSpan * 0.54) / (tx * 0.90);
+    const dV = ((climb + 2.6) * 0.56) / (ty * freeV * 0.90);
+    const d = clamp(Math.max(dH, dV), 19.5, 34);
+    const tgt = V(0, groundY(0, -5) + 1.05, -5);
+    const px = -d * Math.cos(0.08), pz = tgt.z + d * Math.sin(0.08);
+    // Low side-elevation eye height: ~2.1 m above local slope on steep sites (looking across/up the hillside),
+    // and ~2.8 m on flat sites so every row behind stays legible.
+    const eyeAbove = slopeDeg >= 8 ? 2.1 : 2.9;
+    const py = Math.max(floorAt(px, pz, groundY) + 1.1, groundY(px, pz) + eyeAbove);
+    // Clamp polar angle cleanly within LIMITS.maxPhi so keepInBounds leaves the preset untouched
+    const off = V(px - tgt.x, py - tgt.y, pz - tgt.z);
+    const sp = new THREE.Spherical().setFromVector3(off);
+    sp.phi = clamp(sp.phi, LIMITS.minPhi + 0.05, LIMITS.maxPhi - 0.04);
+    const toPos = new THREE.Vector3().setFromSpherical(sp).add(tgt);
+    return { fov, toPos, toTgt: tgt };
   }
   if (view === 'close') {
-    // the vine just right of the middle: no post stands in front of it
+    // Exact centre vine (x = 0, 1.8 m clear of both posts): straight-on, isolated and centred at every width.
     const vx = CLOSE_X, g = groundY(vx, 0);
-    return { fov: phonePortrait ? 46 : 38, toPos: V(vx - 0.3, g + 1.04, phonePortrait ? 1.8 : 1.45), toTgt: V(vx, g + 0.9, 0.03) };
+    const fov = phonePortrait ? 44 : 38;
+    const ty = Math.tan(THREE.MathUtils.degToRad(fov / 2)), tx = ty * aspect;
+    const freeV = Math.max(0.32, (h - top - bottom) / h);
+    // Fit the full bilateral cordon + bunches (±0.60 m) inside the horizontal width, and trunk/fruiting/canopy vertically
+    const dH = 0.60 / (tx * 0.90);
+    const dV = 0.36 / (ty * freeV * 0.90);
+    const d = clamp(Math.max(dH, dV), 1.55, 3.35);
+    return { fov, toPos: V(vx, g + 0.98, d), toTgt: V(vx, g + 0.88, 0.03) };
   }
   if (slopeDeg >= 8) {
     const pose = {

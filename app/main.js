@@ -84,8 +84,12 @@ function frameVisible() {
   if (state.study && state.studyKind === 'vineyard') {
     const vt = document.querySelector('#vine-ui .v-top')?.getBoundingClientRect();
     const vd = document.querySelector('#vine-ui .v-dock')?.getBoundingClientRect();
+    const vh = document.querySelector('#vine-ui .v-hint');
+    const vhr = vh && !vh.hidden && vh.offsetHeight ? vh.getBoundingClientRect() : null;
+    const vs = w <= 719 ? document.querySelector('#vine-ui .v-side')?.getBoundingClientRect() : null;
     top = vt ? Math.max(0, vt.bottom - c.top) : 0;
-    bottom = vd ? Math.max(0, c.bottom - vd.top) : 0;
+    const lowTop = Math.min(...[vd?.top, vhr?.top, vs?.height ? vs.top : null].filter(x => Number.isFinite(x)));
+    bottom = Number.isFinite(lowTop) ? Math.max(0, c.bottom - lowTop) : 0;
     dy = Cam.centreShift(h, top, bottom);
   } else {
     const bar = document.getElementById('topbar').getBoundingClientRect();
@@ -626,6 +630,7 @@ function ensureVineUI() {
     more: root.querySelector('.v-more'),
     top: root.querySelector('.v-top'),
     dock: root.querySelector('.v-dock'),
+    side: root.querySelector('.v-side'),
     terrain: root.querySelector('.v-terrain'),
     play: root.querySelector('.v-play'),
     date: root.querySelector('.v-date'),
@@ -646,6 +651,8 @@ function ensureVineUI() {
   });
   vRO.observe(vUI.top);
   vRO.observe(vUI.dock);
+  vRO.observe(vUI.hint);
+  vRO.observe(vUI.side);
 
   root.querySelector('.v-back').addEventListener('click', () => exitStudy());
   vUI.play.addEventListener('click', () => state.vinePlaying ? stopVinePlay() : startVinePlay());
@@ -727,7 +734,10 @@ const vinePhone = () => matchMedia('(pointer: coarse)').matches;
 function vineFrame() {
   const c = canvas.getBoundingClientRect(), w = canvas.clientWidth || innerWidth || 1024, h = canvas.clientHeight || innerHeight || 768;
   const t = vUI?.top.getBoundingClientRect(), d = vUI?.dock.getBoundingClientRect();
-  return { w, h, top: t?.height ? Math.max(0, t.bottom - c.top) : 0, bottom: d?.height ? Math.max(0, c.bottom - d.top) : 0,
+  const hr = vUI?.hint && !vUI.hint.hidden && vUI.hint.getBoundingClientRect?.();
+  const sr = w <= 719 && vUI?.side?.getBoundingClientRect?.();
+  const tops = [d?.height ? d.top : null, hr?.height ? hr.top : null, sr?.height ? sr.top : null].filter(x => Number.isFinite(x));
+  return { w, h, top: t?.height ? Math.max(0, t.bottom - c.top) : 0, bottom: tops.length ? Math.max(0, c.bottom - Math.min(...tops)) : 0,
     slopeDeg: state.vineCfg?.slopeDeg || 0, groundY: state.vine?.groundY || (() => 0) };
 }
 
@@ -817,11 +827,13 @@ function showVineHint() {
     ? (move ? 'One finger moves, two fingers turn and zoom. Move switches back to turning.' : 'One finger turns, two fingers move and zoom. Reset brings the view back.')
     : `Drag to ${move ? 'move, right-drag to turn' : 'turn, right-drag to move'}, scroll to zoom. Keys: arrows turn, Shift and arrows move, + and − zoom, 1 to 4 views, 0 reset.`;
   vUI.hint.hidden = false;
+  if (vineOpen()) { frameVisible(); refitVine(); }
 }
 function hideVineHint() {
   clearTimeout(vineHintTimer); vineHintTimer = 0;
   if (vUI) vUI.hint.hidden = true;
   try { localStorage.setItem('ta-vine-tip', '1'); } catch {}
+  if (vineOpen()) { frameVisible(); refitVine(); }
 }
 
 /** On a small screen the season panel opens folded (date, stage and slider), so the vines keep most of the picture. */
@@ -831,6 +843,7 @@ function foldVineDock() {
   vUI.root.classList.toggle('folded', folded);
   vUI.more.setAttribute('aria-expanded', String(!folded));
   vUI.more.textContent = folded ? 'Details' : 'Less';
+  if (vineOpen()) { frameVisible(); refitVine(); }
 }
 
 /** Keys work wherever the focus is, except on the season slider and in text fields. */

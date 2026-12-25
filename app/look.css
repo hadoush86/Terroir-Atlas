@@ -863,12 +863,19 @@ body.vine-study #gl { visibility: visible !important; pointer-events: auto !impo
   #vine-ui .v-meta { flex: 1 1 0; max-width: none; padding: 4px 10px; }
   #vine-ui .v-title { font-size: 15px; }
   #vine-ui .v-view { flex: 1 1 auto; min-width: 0; padding: 0 6px; font-size: 13px; }
-  #vine-ui .v-dock { padding: 6px 8px 5px; }
+  /* narrow screens: dock zoom/move/reset horizontally at the bottom of .v-mid so zero buttons float over the rows */
+  #vine-ui .v-mid { align-items: flex-end; justify-content: center; }
+  #vine-ui .v-side { grid-auto-flow: column; gap: 6px; }
+  #vine-ui .v-hint { left: 0; right: 0; bottom: 54px; max-width: 100%; }
+  #vine-ui:not(.folded) .v-hint { display: none; }
+  #vine-ui .v-dock { padding: 5px 8px 4px; }
+  #vine-ui .v-row { gap: 4px 6px; }
   #vine-ui .v-dock .chip, #vine-ui .v-bbch-btn { min-height: 44px; }
   #vine-ui .v-start-badge { display: none; }
-  #vine-ui .v-bbch-bar { display: flex; }
+  #vine-ui .v-bbch-bar { display: flex; margin-top: 4px; }
   #vine-ui .v-bbch-btn { flex: 0 0 auto; min-width: 60px; }
-  #vine-ui .v-range { height: 36px; }
+  #vine-ui .v-range { height: 32px; }
+  #vine-ui .v-ticks { height: 22px; }
 }
 @media (max-height: 500px) and (orientation: landscape) {
   #vine-ui { gap: 4px; padding: calc(4px + var(--safe-t)) calc(8px + var(--safe-r)) calc(4px + var(--safe-b)) calc(8px + var(--safe-l)); }
