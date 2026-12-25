@@ -46,8 +46,8 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "boundary",
-   "all content groups"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -93,5 +93,142 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "In 1688 some 150 French Huguenots, Protestants who had left France, came to the Cape. Many settled in this valley, and the place still has a French character. Seven of South Africa’s oldest Semillon vineyards grow here. The oldest was planted in 1902.",
+  "key_dates": [
+   {
+    "year": 1688,
+    "event": "French Huguenots come to the Cape"
+   },
+   {
+    "year": 1902,
+    "event": "The oldest Semillon vineyard is planted"
+   },
+   {
+    "year": 1932,
+    "event": "Bush vines of Cinsault are planted"
+   }
+  ],
+  "sources": [
+   {
+    "url": "http://wine.wosa.co.za/sa/history_timeline.php",
+    "title": "History timeline",
+    "publisher": "Wines of South Africa (WOSA)",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wosa.co.za/The-Industry/Winegrowing-Areas/Winelands-of-South-Africa/",
+    "title": "Winelands of South Africa",
+    "publisher": "Wines of South Africa (WOSA)",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wosa.co.za/WOSA-News/Blogs/Cape-Chatter/Franschhoek-semillon/",
+    "title": "Franschhoek Semillon",
+    "publisher": "Wines of South Africa (WOSA)",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wosa.co.za/WOSA-News/Blogs/Cape-Chatter/Terroir-Talk-Franschhoek/",
+    "title": "Terroir talk: Franschhoek",
+    "publisher": "Wines of South Africa (WOSA)",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "Summary, in our own words, of the descriptions by Wines of South Africa.\n\nHigh mountains close the valley on three sides. One winemaker here gives 700 to 1,000 mm of rain in an average year, and up to 15 °C between day and night. The soils are granite, shale and sandstone. About 1,200 ha are planted, with more than forty grapes. Vines more than 35 years old cover about 97 ha.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.wosa.co.za/The-Industry/Winegrowing-Areas/Winelands-of-South-Africa/",
+     "title": "Winelands of South Africa",
+     "publisher": "Wines of South Africa (WOSA)",
+     "accessed": "2026-12-25",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.wosa.co.za/WOSA-News/Blogs/Cape-Chatter/Terroir-Talk-Franschhoek/",
+     "title": "Terroir talk: Franschhoek",
+     "publisher": "Wines of South Africa (WOSA)",
+     "accessed": "2026-12-25",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.wosa.co.za/WOSA-News/Blogs/Cape-Chatter/Franschhoek-Valley-a-community-for-all/",
+     "title": "Franschhoek Valley, a community for all",
+     "publisher": "Wines of South Africa (WOSA)",
+     "accessed": "2026-12-25",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.wosa.co.za/WOSA-News/Blogs/Cape-Chatter/Franschhoek-semillon/",
+     "title": "Franschhoek Semillon",
+     "publisher": "Wines of South Africa (WOSA)",
+     "accessed": "2026-12-25",
+     "tier": "official"
+    }
+   ]
+  }
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“W.O. Franschhoek” on the label",
+     "rule": "All of the grapes (100%) must come from the district."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 85% of the wine must be that grape."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "At least 85% of the wine must be from that harvest, and the wine must be certified."
+    },
+    {
+     "term": "The seal on the bottle",
+     "rule": "It shows that the wine was certified: what the label says about origin, grape and vintage has been checked."
+    }
+   ],
+   "note": "The law sets no yield or ageing time for this area alone."
+  },
+  "sources": [
+   {
+    "url": "http://wine.wosa.co.za/sa/origin_scheme.php",
+    "title": "Wine of Origin scheme",
+    "publisher": "Wines of South Africa (WOSA)",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   },
+   {
+    "url": "http://wine.wosa.co.za/sa/origin_cultivar.php",
+    "title": "Wine of Origin: cultivar",
+    "publisher": "Wines of South Africa (WOSA)",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   },
+   {
+    "url": "http://wine.wosa.co.za/sa/origin_vintage.php",
+    "title": "Wine of Origin: vintage",
+    "publisher": "Wines of South Africa (WOSA)",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   },
+   {
+    "url": "http://wine.wosa.co.za/sa/origin_seal.php",
+    "title": "The certification seal",
+    "publisher": "Wines of South Africa (WOSA)",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   }
+  ]
  }
 }

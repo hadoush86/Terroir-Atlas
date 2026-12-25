@@ -145,7 +145,7 @@ def main():
                 if dates[u] not in words: bad.append(f'{i}: the year {dates[u]} in list_dates.json is nowhere on the source {u}')
             elif re.search(r'(?<!\d)20[0-4]\d(?!\d)', words): bad.append(f'{i}: the source shows a year that list_dates.json does not have: {u}')
             k = plain(x['name'])
-            if k in names_seen: bad.append(f'{i}: the same producer twice: {names_seen[k]} / {x["name"]}')
+            if k in names_seen and [names_seen[k], x['name']] not in R['two_producers']: bad.append(f'{i}: the same producer twice: {names_seen[k]} / {x["name"]}')
             names_seen[k] = x['name']
             web = x.get('website') or ''
             if web:

@@ -4635,6 +4635,148 @@ C['za-durbanville'] = {
     'producers': NO_TIERS8('Durbanville'),
 }
 
+# ---------------------------------------------------------------- Tier 5, second list, group 1: southern hemisphere (25 Dec 2026)
+import t5_south2 as t5s
+S25 = lambda url, title, pub, tier='official': dict(S5(url, title, pub, tier), accessed='2026-12-25')
+WCH = lambda path, title: S25(f'https://www.winesofchile.org/{path}/', title, 'Wines of Chile')
+CL_DIET = WCH('chilean-wine-and-mediterranean-diet-an-encounter-of-flavors-for-a-healthy-lifestyle', 'Chilean wine and Mediterranean diet')
+CL_BRAND = S25('https://www.marcachile.cl/en/tipos-de-vino-en-chile/', 'Types of wine in Chile', 'Marca Chile (national brand office)')
+WOFA25 = lambda path, title: S25(f'https://blog.winesofargentina.com/destacadas/{path}/', title, 'Wines of Argentina')
+CAF_T, CAF_G = WOFA25('a-week-to-show-you-why-torrontes-is-great-all-year-round', 'Why Torrontés is great all year round (4 October 2021)'), WOFA25('rules-for-wine-temperature-guide', 'The new rules for wine temperature: a guide')
+CAF_I = S25('https://www.argentina.gob.ar/sites/default/files/2022/04/i.g._y_d.o.c._de_la_republica_argentina.pdf', 'Indicaciones Geográficas y Denominaciones de Origen (in Spanish)', 'Instituto Nacional de Vitivinicultura (INV)')
+AU_SHZ = S25('https://wineaustralia.com/discover-australian-wine/shiraz', 'Shiraz', 'Wine Australia')
+AU_FOOD = S25('https://www.australianwine.com/experience/articles/5-steps-to-pairing-food-with-wine', '5 steps to pairing food with wine', 'Wine Australia')
+AU_FISH = S25('https://www.australianwine.com/experience/articles/great-australian-wines-for-your-festive-seafood', 'Great Australian wines for your festive seafood', 'Wine Australia')
+NZ_MC = S25('https://www.nzwine.com/en/winestyles/merlot-cabernet/', 'New Zealand Merlot and Cabernet Sauvignon blends', 'New Zealand Winegrowers')
+GEN25 = lambda text, *src: {'text': text, 'general': True, 'src': list(src)}
+ZA_TEMP = GEN25('General guide for South African wine: sparkling 6–10 °C, light whites 7–10 °C, fuller whites 10–13 °C, medium and full reds 15–18 °C.', t5s.WINE_WISE)
+AU_TEMP = GEN25('General guide from Wine Australia: whites 7–14 °C, light reds 12–17 °C, full reds 17–21 °C.', AU_SERVE)
+AU_DEC = GEN25('General guide from Wine Australia: 30 to 60 minutes; young, big reds gain the most, so taste first.', AU_SERVE)
+CAF_TYP = S5('https://datos.magyp.gob.ar/dataset/superficie-implantada-con-vinedos-republica-argentina', 'Superficie con viñedos 2025 (vineyard area by variety, department and locality)', 'Instituto Nacional de Vitivinicultura (INV), Argentina')
+WO_DIST = 'An official wine area of the size called a district{}. The name says where the grapes grew, not how good the wine is.'
+
+C['za-franschhoek-valley-franschhoek'] = {
+    'checked': '2026-12-25', 'wine': 'Franschhoek Semillon, Chardonnay and Cabernet Sauvignon', 'colour': 'White and red', 'grape': 'Semillon, Chardonnay, Cabernet Sauvignon',
+    'say': NW_NOSAY('Franschhoek', t5s.WINELANDS),
+    'taste': {'text': 'Semillon: beeswax and a little lemon, with honey as it grows older.', 'src': [t5s.FRA_V]},
+    'style': {'text': 'Semillon is dense and silky. Wines made without oak are lean when young; oak makes them waxier and softer. Grapes can be fully ripe here at 10.5 to 12% alcohol, so some wines are light.', 'src': [t5s.FRA_V, t5s.FRA_S, t5s.FRA_T]},
+    'grapes': {'text': 'Cabernet Sauvignon is the most planted grape, then Syrah, Merlot, Sauvignon Blanc and Chardonnay. Semillon, the old speciality, covers only about 74 of about 1,200 ha.', 'src': [t5s.FRA_V]},
+    'levels': {'text': WO_DIST.format(', inside the Coastal Region'), 'src': [t5s.WINELANDS]},
+    'area': {'text': 'A valley closed in by high mountains on three sides. It gets a good deal of rain, and the nights can be up to 15 °C cooler than the days.', 'src': [t5s.WINELANDS, t5s.FRA_T]},
+    'temp': ZA_TEMP, 'glass': MIX_GLASS9, 'decant': p4_gaps.ZA_AIR,
+    'age': {'text': 'Many Semillons are only getting into their stride at ten years, says Wines of South Africa. No figure for the reds was found.', 'src': [t5s.FRA_V]},
+    'food': {'text': 'Wines of South Africa suggests Franschhoek Semillon with salmon trout from the valley, stuffed and rolled, with a green olive dressing.', 'src': [t5s.FRA_R]}, 'foods': ['seafood'],
+    'try': [{'id': 'au-hunter-valley', 'why': 'Semillon that also changes a lot with age'}, {'id': 'za-stellenbosch', 'why': 'Cabernet Sauvignon from the big wine area next door'}, {'id': 'fr-pessac-leognan', 'why': 'Semillon and Cabernet Sauvignon at home in Bordeaux'}],
+    'producers': NO_TIERS8('Franschhoek'),
+}
+C['za-tulbagh'] = {
+    'checked': '2026-12-25', 'wine': 'Tulbagh Cap Classique, Shiraz and Chenin Blanc', 'colour': 'Sparkling, white and red', 'grape': 'Chenin Blanc, Shiraz',
+    'say': NW_NOSAY('Tulbagh', t5s.TUL_A),
+    'taste': GEN25('General guide for South African Shiraz: blackberry, black cherry, plum and black pepper. No description of Tulbagh alone was found.', t5s.WINE_WISE),
+    'style': {'text': 'Big, dry reds that stay fresh, because the grapes keep plenty of acidity. The same freshness suits Cap Classique, South Africa’s sparkling wine made in the bottle.', 'src': [t5s.TUL_A]},
+    'grapes': {'text': 'Chenin Blanc is the most planted grape and Shiraz comes second. Grapes from the Mediterranean ripen easily here.', 'src': [t5s.TUL_A]},
+    'levels': {'text': WO_DIST.format(', inside the Coastal Region'), 'src': [t5s.TUL_A, t5s.WINELANDS]},
+    'area': {'text': 'A valley with mountains around it like a horseshoe. They hold the cold night air in, so hot days are followed by cool nights. The ground is rocky.', 'src': [t5s.WINELANDS, t5s.TUL_A]},
+    'temp': ZA_TEMP, 'glass': MIX_GLASS9, 'decant': p4_gaps.ZA_AIR, 'age': NO_AGE9('Tulbagh'),
+    'food': GEN25('General guide for South African wine: Shiraz with smoky pork ribs and sausages from the braai (barbecue), grilled vegetables, aged Gouda or blue cheese. Sparkling wine goes with many kinds of meal.', t5s.WINE_WISE), 'foods': ['pork', 'veg', 'cheese'],
+    'try': [{'id': 'za-swartland', 'why': 'More Shiraz and Chenin Blanc, from old dry vineyards'}, {'id': 'za-robertson', 'why': 'Another inland valley known for sparkling wine'}, {'id': 'fr-vouvray', 'why': 'Chenin Blanc at home in the Loire, still and sparkling'}],
+    'producers': NO_TIERS8('Tulbagh'),
+}
+C['za-darling'] = {
+    'checked': '2026-12-25', 'wine': 'Darling Sauvignon Blanc', 'colour': 'White and red', 'grape': 'Sauvignon Blanc, Shiraz, Cinsault',
+    'say': NW_NOSAY('Darling', t5s.DAR_A),
+    'taste': {'text': 'Sauvignon Blanc: a natural salty taste and a stony, mineral side.', 'src': [t5s.DAR_A]},
+    'style': {'text': 'Fresh whites with a trace of sea salt. Reds are made too, and some growers think that grapes from the Rhône suit the land well.', 'src': [t5s.DAR_A]},
+    'grapes': {'text': 'Sauvignon Blanc made the name. Chardonnay, Merlot, Shiraz and Cinsault are grown too.', 'src': [t5s.DAR_A, t5s.WINELANDS]},
+    'levels': {'text': WO_DIST.format(', with one smaller ward inside it, Groenekloof'), 'src': [t5s.DAR_A, t5s.WINELANDS]},
+    'area': {'text': 'Farmland on the West Coast, about 75 km north of Cape Town. The Atlantic is only a few kilometres away, and summer evenings can be as cool as 10 °C.', 'src': [t5s.DAR_A]},
+    'temp': ZA_TEMP, 'glass': MIX_GLASS9, 'decant': p4_gaps.ZA_AIR, 'age': NO_AGE9('Darling'),
+    'food': GEN25('General guide for South African Sauvignon Blanc: made for seafood, and good with goat’s cheese, green salad, chicken and pork.', t5s.WINE_WISE), 'foods': ['seafood', 'cheese', 'veg', 'poultry', 'pork'],
+    'try': [{'id': 'za-durbanville', 'why': 'Sauvignon Blanc from hills nearer to Cape Town'}, {'id': 'za-constantia', 'why': 'Another cool place by the sea'}, {'id': 'cl-valle-de-leyda', 'why': 'Sauvignon Blanc from the coast of Chile'}],
+    'producers': NO_TIERS8('Darling'),
+}
+C['au-heathcote'] = {
+    'checked': '2026-12-25', 'wine': 'Heathcote Shiraz', 'colour': 'Mostly red', 'grape': 'Shiraz, Cabernet Sauvignon',
+    'say': NW_NOSAY('Heathcote', t5s.HEA_A),
+    'taste': {'text': 'Shiraz: rich dark fruit and spice, with a note like iron. Cabernet Sauvignon: blackberry, sometimes eucalyptus.', 'src': [AU_SHZ, t5s.HEA_W]},
+    'style': {'text': 'Shiraz as dark as ink, medium to full in body, deep and rich.', 'src': [t5s.HEA_W, AU_SHZ]},
+    'grapes': {'text': 'Shiraz leads by far: 49% of the 2025 harvest. Chardonnay follows with 19%, then Cabernet Sauvignon and Grenache with 6% each. Red grapes cover 84% of the vineyard.', 'src': [t5s.HEA_N]},
+    'levels': {'text': 'One registered wine region, inside the zone Central Victoria. The name says where the grapes grew, not how good the wine is.', 'src': [GIR10]},
+    'area': {'text': 'Less than two hours north of Melbourne. The deep red soil is very old and holds water well, and a cool wind blows from the south.', 'src': [t5s.HEA_R, t5s.HEA_A]},
+    'temp': AU_TEMP, 'glass': RED_GLASS, 'decant': AU_DEC,
+    'age': {'text': 'Many years, says Wine Australia, for both the Shiraz and the Cabernet Sauvignon. It gives no number.', 'src': [t5s.HEA_W]},
+    'food': GEN25('For Australian Shiraz in general: cold cuts, grilled or roast lamb, beef and game, stews, and firm, aged cheese.', AU_SHZ), 'foods': ['meat', 'pork', 'cheese'],
+    'try': [{'id': 'au-barossa-valley', 'why': 'Shiraz that is fuller and richer still'}, {'id': 'au-great-southern', 'why': 'A cooler, more peppery Shiraz'}, {'id': 'fr-cornas', 'why': 'Dark Syrah, the same grape, from the Rhône'}],
+    'producers': NO_TIERS8('Heathcote'),
+}
+C['au-great-southern'] = {
+    'checked': '2026-12-25', 'wine': 'Great Southern Riesling, Shiraz and Cabernet Sauvignon', 'colour': 'White and red', 'grape': 'Shiraz, Cabernet Sauvignon, Riesling',
+    'say': NW_NOSAY('Great Southern', t5s.GRS_W),
+    'taste': {'text': 'Riesling: lime, lemon, green apple and white flowers. Shiraz: black cherry, plum, pepper and liquorice. Cabernet Sauvignon: blackcurrant, mulberry and bay leaf.', 'src': [t5s.GRS_G]},
+    'style': {'text': 'Riesling is lean and crisp when young. Shiraz is silky and medium in body. Cabernet Sauvignon is firm and rewards patience.', 'src': [t5s.GRS_W, t5s.GRS_G]},
+    'grapes': {'text': 'In the 2025 harvest: Shiraz 31%, Cabernet Sauvignon 18%, Chardonnay 13%, Sauvignon Blanc 11% and Riesling 8%. Riesling is a small part, but one of the region’s best-known wines.', 'src': [t5s.GRS_N, t5s.GRS_W]},
+    'levels': {'text': 'One registered wine region with five smaller ones inside it: Albany, Denmark, Frankland River, Mount Barker and Porongurup. The name says where the grapes grew, not how good the wine is.', 'src': [t5s.GRS_G, GIR10]},
+    'area': {'text': 'The far south of Western Australia: the country’s largest wine region, and the coolest in the state. Some vineyards are near the sea, others inland and higher.', 'src': [t5s.GRS_A, t5s.GRS_G]},
+    'temp': AU_TEMP, 'glass': MIX_GLASS9, 'decant': AU_DEC,
+    'age': {'text': 'Riesling seldom reaches its peak in less than ten years. Cabernet Sauvignon is long-lived; no number of years is given for it.', 'src': [t5s.GRS_W, t5s.GRS_G]},
+    'food': GEN25('For Australian wine in general: Riesling with grilled prawns or a seafood platter; Shiraz and Cabernet Sauvignon with barbecued red meat or a casserole.', AU_FISH, AU_FOOD), 'foods': ['seafood', 'meat'],
+    'try': [{'id': 'au-clare-valley', 'why': 'Another famous dry Australian Riesling'}, {'id': 'au-margaret-river', 'why': 'Fuller Cabernet Sauvignon from the same state'}, {'id': 'de-rheingau', 'why': 'Riesling in one of its German homes'}],
+    'producers': NO_TIERS8('Great Southern'),
+}
+C['nz-waiheke-island'] = {
+    'checked': '2026-12-25', 'wine': 'Waiheke Island Syrah and Cabernet blends', 'colour': 'Mostly red', 'grape': 'Cabernet Sauvignon, Merlot, Syrah',
+    'say': NW_NOSAY('Waiheke Island', t5s.WAI_H),
+    'taste': {'text': 'Syrah: flowers and spice, with bramble fruit and pepper. Chardonnay: fresh citrus.', 'src': [t5s.WAI_G, t5s.NZ_SY]},
+    'style': {'text': 'Cabernet Sauvignon gives dark, firm reds, usually blended with Merlot, Cabernet Franc or Petit Verdot. Syrah is fine and elegant, in the manner of the northern Rhône. Chardonnay is lightly oaked.', 'src': [t5s.WAI_G]},
+    'grapes': {'text': 'Blends led by Cabernet Sauvignon made the name, and later some growers turned to Syrah. Merlot, Chardonnay, Montepulciano and Viognier are grown too. No figures for the island alone were found.', 'src': [t5s.WAI_H, t5s.WAI_G]},
+    'levels': {'text': 'A registered wine area inside a bigger one, Auckland. The name says where the grapes grew, not how good the wine is.', 'src': [s3.IPNZ]},
+    'area': {'text': 'An island close to Auckland, with the sea on every side. The soil is mostly stiff clay from very old rock.', 'src': [t5s.WAI_C, t5s.WAI_S]},
+    'temp': GEN25('General guide for New Zealand blends of Merlot and Cabernet Sauvignon: 17 °C. No figure for Waiheke alone was found.', NZ_MC), 'glass': RED_GLASS, 'decant': NO_DEC9('Waiheke Island wines'),
+    'age': {'text': 'Cabernet blends are best kept for more than 5 years. Many Syrahs are made to open within 2 to 3 years, but all improve for 5 years or more. Chardonnay is at its best at 2 to 6 years.', 'src': [t5s.WAI_G]},
+    'food': GEN25('For New Zealand wine in general: Syrah with Peking duck, barbecued meat, pizza or bolognese; Merlot and Cabernet blends with red meat, game, winter casseroles and strong cheese.', t5s.NZ_SY, NZ_MC), 'foods': ['meat', 'poultry', 'pasta', 'cheese'],
+    'try': [{'id': 'nz-gimblett-gravels', 'why': 'The same red grapes on hot, dry gravel'}, {'id': 'nz-hawke-s-bay', 'why': 'New Zealand’s bigger home of red blends and Syrah'}, {'id': 'fr-saint-joseph', 'why': 'Peppery Syrah from the northern Rhône'}],
+    'producers': NO_TIERS8('Waiheke Island'),
+}
+C['cl-valle-del-maule'] = {
+    'checked': '2026-12-25', 'wine': 'Maule Carignan, País and Cabernet Sauvignon', 'colour': 'Mostly red', 'grape': 'Cabernet Sauvignon, País, Carignan',
+    'say': NW_NOSAY('Valle del Maule', t5s.CL_REG),
+    'taste': {'text': 'Carménère: full of spice and black pepper. For Carignan and País no checked official source describes the taste.', 'src': [t5s.CL_REG]},
+    'style': {'text': 'Old bush vines of Carignan bring colour, body and above all freshness to the red blends. País comes from old vineyards too, often made by small producers.', 'src': [t5s.MAU_V, t5s.MAU_T]},
+    'grapes': {'text': 'Cabernet Sauvignon leads with 10,568 ha, then País with 5,991. Merlot, Sauvignon Blanc and Carménère follow. Carignan covers only 726 ha. The figures carry no year.', 'src': [t5s.CL_MAP]},
+    'levels': {'text': 'An official wine area inside the Central Valley, with three smaller ones inside it: Claro, Loncomilla and Tutuvén. The name says where the grapes grew, not how good the wine is.', 'src': [CLD10]},
+    'area': {'text': 'Chile’s largest wine region, and one of its most varied. Days are warm and Mediterranean; a cold wind from the Andes blows at night. Many old vineyards are never watered.', 'src': [t5s.CL_REG]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Maule wines'), 'age': NO_AGE9('Maule'),
+    'food': GEN25('For Chilean wine in general: Cabernet Sauvignon with lamb and rosemary, and Carménère with grilled salmon. Maule itself is known for marinated ribs, hams and sausages.', CL_DIET, t5s.MAU_F), 'foods': ['meat', 'seafood', 'pork'],
+    'try': [{'id': 'cl-valle-del-itata', 'why': 'More old vines without watering, further south'}, {'id': 'cl-valle-del-maipo', 'why': 'Chile’s best-known Cabernet Sauvignon'}, {'id': 'es-priorat', 'why': 'Old Carignan vines in Spain'}],
+    'producers': NO_TIERS8('Maule'),
+}
+C['cl-valle-del-aconcagua'] = {
+    'checked': '2026-12-25', 'wine': 'Aconcagua Cabernet Sauvignon, Carménère and Syrah', 'colour': 'Red and white', 'grape': 'Cabernet Sauvignon, Carménère, Syrah',
+    'say': NW_NOSAY('Valle del Aconcagua', t5s.CL_REG),
+    'taste': GEN25('General guide for Chilean reds: Cabernet Sauvignon smells of blackcurrant and often eucalyptus, Carménère of berries. From the coast of Aconcagua, Sauvignon Blanc is fresh and mineral.', CL_BRAND, t5s.ACO_T),
+    'style': {'text': 'Two faces: red wines from the warm land inland, and fresh whites and Pinot Noir from the coast.', 'src': [t5s.CL_REG, t5s.ACO_T]},
+    'grapes': {'text': 'Cabernet Sauvignon leads with 402 ha, then Carménère with 219, Sauvignon Blanc 202, Syrah 189, Chardonnay 171 and Pinot Noir 154. The figures carry no year.', 'src': [t5s.CL_MAP]},
+    'levels': {'text': 'An official wine area with nine smaller ones inside it, such as Panquehue, San Felipe and Quillota. The name says where the grapes grew, not how good the wine is.', 'src': [CLD10]},
+    'area': {'text': 'A valley that follows the Aconcagua River from the Andes to the Pacific. Mornings are cool, afternoons are hot, and a cold wind comes up along the river. Little rain falls.', 'src': [t5s.CL_REG, t5s.ACO_T]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Aconcagua wines'), 'age': NO_AGE9('Aconcagua'),
+    'food': GEN25('For Chilean wine in general: Cabernet Sauvignon with lamb and rosemary, Carménère with grilled salmon, and Sauvignon Blanc from the coast with ceviche.', CL_DIET), 'foods': ['meat', 'seafood'],
+    'try': [{'id': 'cl-valle-del-maipo', 'why': 'Cabernet Sauvignon from just south of here'}, {'id': 'cl-valle-de-colchagua', 'why': 'More ripe Chilean reds, Carménère among them'}, {'id': 'cl-valle-de-casablanca', 'why': 'For cool whites near the Pacific'}],
+    'producers': NO_TIERS8('Aconcagua'),
+}
+C['ar-cafayate'] = {
+    'checked': '2026-12-25', 'wine': 'Cafayate Torrontés and Malbec', 'colour': 'White and red', 'grape': 'Malbec, Torrontés Riojano, Cabernet Sauvignon',
+    'say': NW_NOSAY('Cafayate', t5s.CAF_V),
+    'taste': {'text': 'Torrontés: orange blossom, rose and citrus. Cabernet Sauvignon from these valleys often has a note of green pepper.', 'src': [CAF_T, t5s.CAF_V]},
+    'style': {'text': 'Torrontés is dry and very scented; Wines of Argentina counts Cafayate’s among the most expressive. The reds were strong and rustic; newer ones are fresher and more elegant.', 'src': [CAF_T, t5s.CAF_V]},
+    'grapes': {'text': 'Malbec covers about half of the vineyard, Torrontés Riojano 18% and Cabernet Sauvignon 16%. Tannat comes next.', 'src': [CAF_TYP]},
+    'levels': {'text': 'A registered area name (I.G.) inside the larger one of Salta. On labels only “Valle de Cafayate” may be used, because “Cafayate” alone is a trade mark. The name says where the grapes grew, not how good the wine is.', 'src': [CAF_I]},
+    'area': {'text': 'High, dry valleys in the north-west of Argentina, with vineyards at 1,500 to 2,020 m. Only about 186 mm of rain falls in a year.', 'src': [t5s.CAF_S]},
+    'temp': {'text': '8–10 °C for Torrontés from the north-west. For full reds from warm places, such as Cabernet Sauvignon: 16–18 °C.', 'src': [CAF_G]}, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Cafayate wines'), 'age': NO_AGE9('Cafayate'),
+    'food': {'text': 'Torrontés with the spicy empanadas of Salta; the more citrusy style with Asian dishes or seafood; the sweet one with strong cheese.', 'src': [CAF_T]}, 'foods': ['seafood', 'cheese'],
+    'try': [{'id': 'ar-salta', 'why': 'The whole province, with vineyards even higher'}, {'id': 'ar-valle-de-uco', 'why': 'Mountain Malbec further south'}, {'id': 'fr-madiran', 'why': 'Tannat in its French home'}],
+    'producers': NO_TIERS8('Cafayate'),
+}
+
 # Pages kept as a file: written straight into data/curated once, with no entry in this script (Prosecco, 10.153)
 for _f in sorted((ROOT / 'pipeline/config/curated_pages').glob('*.json')):
     assert _f.stem not in C, f'{_f.stem} is both a file and an entry here'
