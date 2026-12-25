@@ -4860,7 +4860,7 @@ C['us-howell-mountain'] = {
 C['us-santa-cruz-mountains'] = {
     'checked': '2026-12-25', 'wine': 'Santa Cruz Mountains Pinot Noir, Chardonnay and Cabernet Sauvignon', 'colour': 'Red and white', 'grape': 'Pinot Noir, Chardonnay, Cabernet Sauvignon',
     'say': NW_NOSAY('Santa Cruz Mountains', t5u.SCM_A),
-    'taste': {'text': 'Pinot Noir: cherry and a mineral note. Chardonnay: pear and apple, also mineral. Cabernet Sauvignon: red fruit, herbs and violets, with a note like pencil lead.', 'src': [CA_PN, CA_CH, CA_CS]},
+    'taste': {'text': 'Pinot Noir: cherry and a mineral note. Chardonnay: pear and apple, also mineral. Cabernet Sauvignon: red fruit, herbs and flowers, with a note like pencil lead.', 'src': [CA_PN, CA_CH, CA_CS]},
     'style': {'text': 'Fresh and elegant, more than bold.', 'src': [CA_PN, t5u.SCM_A]},
     'grapes': {'text': 'Pinot Noir 29%, Chardonnay 21% and Cabernet Sauvignon 18% of the vineyard at the end of 2025. Merlot has 6% and Zinfandel 4%.', 'src': [t5u.SCM_C]},
     'levels': {'text': 'One official wine area (AVA), with a smaller one inside it: Ben Lomond Mountain. An AVA says where the grapes grew, not how good the wine is.', 'src': [t5u.SCM_H, AVA9]},
