@@ -21,7 +21,7 @@ function setFlag(id, v) {
  *  the pages and fails when one reads a file that is not on this list. */
 export async function pageFiles(id) {
   const web = f => `data/web/${f}.json`;
-  const shared = ['regions', 'countries', 'grapes', 'wines', 'somm', 'typical', 'curated', 'vintages', 'badges', 'banks', 'tile_sites', 'list_dates', 'borders/cells'].map(web);
+  const shared = ['regions', 'countries', 'grapes', 'wines', 'somm', 'typical', 'curated', 'vintages', 'badges', 'banks', 'tile_sites', 'list_dates', 'climate', 'borders/cells'].map(web);
   if (id.startsWith('fr-')) shared.push(web('vitaceae'));
   const [regs, wines, somm, typical, curated, cells] = await Promise.all(['regions', 'wines', 'somm', 'typical', 'curated', 'borders/cells'].map(f => getJSON(web(f))));
   const r = regs.find(x => x.id === id);

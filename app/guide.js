@@ -164,8 +164,8 @@ export function guideHTML() {
     <dt>Huglin index</dt><dd>A heat sum that weights daytime temperatures and day length, so it separates sunny high-latitude sites better (Expert mode).</dd>
     <dt>Rain</dt><dd>Annual and growing-season rainfall: a guide to disease pressure and to whether vines need irrigation.</dd>
   </dl>
-  <p class="note">Climate values come from TerraClimate (about 4 km grid) and CHELSA (about 1 km), averaged over the region. They describe the region,
-  not a single slope. Expert mode says whether a figure was compared with a second dataset.</p>`)}
+  <p class="note">Climate values come from TerraClimate (about 4 km grid) and CHELSA (about 1 km), averaged over the region, or over its mapped vineyards where the region
+  takes in mountains. They describe the region, not a single slope. Expert mode says how each figure was checked.</p>`)}
 
   ${sec('Wine law, in plain words', `
   <p>Each region page starts with its legal standing. In the European Union a <b>PDO</b> (protected designation of origin) requires

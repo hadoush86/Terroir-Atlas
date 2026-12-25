@@ -24,6 +24,7 @@ from shapely.geometry import mapping, shape
 
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 import tile_codec  # noqa: E402
+import climate_vineyards  # noqa: E402
 
 Image.MAX_IMAGE_PIXELS = None
 ROOT = pathlib.Path(__file__).resolve().parents[2]
@@ -262,6 +263,7 @@ def facets(regs):
     for mf in (WEB / "tiles").glob("*/meta.json"):
         for rid, mv in json.loads(mf.read_text()).get("members", {}).items():
             members[rid] = mv
+    over_vines = climate_vineyards.load()
     out = {}
     for r in regs:
         rec = json.loads((DATA / "regions" / f"{r['id']}.json").read_text())
@@ -293,6 +295,7 @@ def facets(regs):
             sh = (m.get("soil_summary") or {}).get("wrb_shares") or []
             if sh and sh[0].get("share_pct"):
                 f["soil"] = sh[0]["class"]
+        climate_vineyards.facet(r["id"], f, over_vines)   # averages over the vineyards replace those over mountains
         out[r["id"]] = f
     (WEB / "facets.json").write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")))
     print("facets:", len(out), "with climate:", sum(1 for x in out.values() if "gdd" in x),

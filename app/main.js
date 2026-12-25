@@ -4,10 +4,11 @@ import { OrbitControls } from '../vendor/three/OrbitControls.js';
 import * as M from './map.js';
 import * as Off from './offline.js';
 import { TileLRU } from './terrain.js';
+import { tileMeta } from './climate.js';
 import * as Search from './search.js';
 import { countrySheet, regionSheet, grapeSheet, grapeMapBox, corePointsBox, legendHTML, aboutHTML, APP_VERSION, regionLinks, syncTerrainNotes } from './panel.js';
 import * as Somm from './somm.js';
-import { plainId, storedId, getJSON, esc, makeUTM, reducedMotion, tileBase, rname, localAlt, lvlName, norm, fmt, nearestArea, placed } from './util.js';
+import { plainId, storedId, getJSON, esc, makeUTM, reducedMotion, rname, localAlt, lvlName, norm, fmt, nearestArea, placed } from './util.js';
 import { themePref, setTheme, onTheme, sceneBg } from './theme.js';
 import { maybeTour, startTour, guideHTML } from './guide.js';
 import * as X from './explore.js';
@@ -517,7 +518,7 @@ async function showRegion(id) {
   const st = studyPill; st.hidden = !hasWebGL || !isExpert(); st.textContent = '3D study'; st.removeAttribute('aria-pressed');
   $('#btn-window').hidden = !r.tile || !hasWebGL || !isExpert();
   $('#legend').hidden = true; clearLabels();
-  const meta = r.tile ? getJSON((await tileBase(r.tile)) + 'meta.json').catch(() => null) : Promise.resolve(null);
+  const meta = r.tile ? tileMeta(r.tile).catch(() => null) : Promise.resolve(null);
   // an area without a confirmed position opens on the nearest area it belongs to; only without any, on the country's wine areas
   const at = nearestArea(r, new Map(regs.map(x => [x.id, x])), placed);
   const flight = at ? M.toRegion(at) : wineBox(r.c).then(b => b && M.toCountry(b));
@@ -905,10 +906,10 @@ function populateVineUI(cfg) {
   ui.method.innerHTML = `
     <p>${m.modelled
       ? `Climate-modelled milestones${cfg.koppen ? ` (Köppen ${esc(cfg.koppen)})` : ''}: flowering ${fmtDate(m.flo, m.floModelled)}, véraison ${fmtDate(m.ver, m.verModelled)}, 200 g/L sugar ripeness ${fmtDate(m.ripe, m.ripeModelled)}. Budbreak ${fmtDate(m.bud, false)}, harvest ${fmtDate(m.harvest, false)}, autumn colour, leaf fall and winter pruning are illustrative.`
-      : `Monthly climate data are unavailable for this area; all dates follow an illustrative ${esc(hemi)} temperate rhythm.`}${m.south ? ' Southern Hemisphere uses a six-month shift (1 September GFV / 1 October GSR start days, atlas assumption).' : ''}</p>
+      : `${esc(m.why || 'Monthly climate data are unavailable for this area.')} All dates follow an illustrative ${esc(hemi)} temperate rhythm.`}${m.south ? ' Southern Hemisphere uses a six-month shift (1 September GFV / 1 October GSR start days, atlas assumption).' : ''}</p>
     <p>Row variety: <b class="v-var-lbl">${esc(cfg.varieties.label)}</b> — ${esc(cfg.varieties.basis)}. ${esc(cfg.rowDisclaimer)}</p>
     ${cfg.notes.length ? `<p>${cfg.notes.map(esc).join(' · ')}</p>` : ''}
-    <p class="src">Model: GFV / GSR thresholds for ${esc(Season.REF.grape)} (${Season.REF.flo} / ${Season.REF.ver} / ${Season.REF.sug} °C·days), <a href="${esc(Season.SRC_PARKER.url)}" target="_blank" rel="noopener">Parker et al. (2020)</a> on <a href="${esc(Season.SRC_TERRACLIMATE.url)}" target="_blank" rel="noopener">TerraClimate 1991–2020</a>. Growth stages: <a href="${esc(Season.SRC_BBCH.url)}" target="_blank" rel="noopener">BBCH 00–97 (Lorenz et al. 1995 / Meier 2018)</a>. Tasks: <a href="${esc(Season.SRC_TASKS.url)}" target="_blank" rel="noopener">Comité Champagne</a>.</p>`;
+    <p class="src">Model: GFV / GSR thresholds for ${esc(Season.REF.grape)} (${Season.REF.flo} / ${Season.REF.ver} / ${Season.REF.sug} °C·days), <a href="${esc(Season.SRC_PARKER.url)}" target="_blank" rel="noopener">Parker et al. (2020)</a> on <a href="${esc(cfg.srcClimate.url)}" target="_blank" rel="noopener">TerraClimate 1991–2020</a>. Growth stages: <a href="${esc(Season.SRC_BBCH.url)}" target="_blank" rel="noopener">BBCH 00–97 (Lorenz et al. 1995 / Meier 2018)</a>. Tasks: <a href="${esc(Season.SRC_TASKS.url)}" target="_blank" rel="noopener">Comité Champagne</a>.</p>`;
   syncVineParcelBtn();
 }
 
@@ -1014,7 +1015,7 @@ async function enterStudy(kind = 'vineyard', opts = {}) {
         getJSON('data/web/grapes.json').catch(() => ({})),
         getJSON(`data/curated/${id}.json`).catch(() => null),
         getJSON(`data/typical/${id}.json`).catch(() => null),
-        r.tile ? tileBase(r.tile).then(b => getJSON(b + 'meta.json')).catch(() => null) : Promise.resolve(null),
+        r.tile ? tileMeta(r.tile).catch(() => null) : Promise.resolve(null),
       ]);
     } catch (e) {
       console.error('Vineyard metadata failed', id, e);

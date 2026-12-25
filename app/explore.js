@@ -137,7 +137,7 @@ export async function filterSheet() {
         <input type="range" id="f-alt1" min="0" max="1500" step="10" value="${a[1]}" aria-label="Maximum altitude in metres"></div></fieldset>
     <button type="button" class="rowbtn" id="f-reset">Clear all filters</button>
   </form>
-  <p class="note">Grape lists come from the EU product specifications (1,066 regions so far). Climate is TerraClimate 1991–2020,
+  <p class="note">Grape lists come from the EU product specifications (1,066 regions so far). Climate is TerraClimate 1991–2020 (version 1.1, over the vineyards only, where the old average took in mountains or land without vines),
    soil is SoilGrids 2.0, altitude is the Copernicus DEM over mapped vineyard parcels (or the whole area where none are mapped).
    These three filters cover the regions with terrain and climate data. GDD uses the monthly method: months with a mean below 10 °C count as zero, so cool regions whose spring and autumn means sit near 10 °C (for example Central Otago) read clearly lower than published daily-data GDD, and may fall below Winkler Ia.</p>
   <div id="f-results"><h2>Matching regions (${list.length > fview.shown ? `${fmt(fview.shown)} of ${fmt(list.length)}` : fmt(list.length)})</h2>
@@ -353,7 +353,7 @@ export async function compareSheet(ids) {
   ];
   const MODEL = new Set(['Growing degree-days', 'Huglin index', 'Growing-season mean', 'Annual rain', 'Köppen', 'Altitude (mean)', 'Slope (mean)', 'Dominant soil (WRB)']);
   const LAW = new Set(['Max yield', 'Min. density', 'Min. alcohol', 'Grape shares', 'Ageing and ripeness', 'Tasting (specification)', 'Categories', 'Permitted grapes']);
-  const why = t => MODEL.has(t) ? '<span class="na">Not available: no terrain and climate data for this area yet</span>'
+  const why = t => MODEL.has(t) ? '<span class="na">Not available: no checked figure for this area yet</span>'
     : LAW.has(t) ? '<span class="na">Not available: not in the rules the atlas holds for this name</span>'
     : t === 'Food' || t === 'Keeps' ? '<span class="na">No checked source gives this for this area yet</span>'
     : '<span class="na">No checked source yet</span>';

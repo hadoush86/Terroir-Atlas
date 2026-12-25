@@ -21,6 +21,8 @@ register('data:text/javascript,' + encodeURIComponent(
 
 const THREE = await import(THREE_URL);
 const Season = await import('../app/season.js');
+const Climate = await import('../app/climate.js');
+const OVER = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/web/climate.json'), 'utf8'));
 const Vines = await import('../app/vines.js');
 
 const fail = [];
@@ -124,8 +126,8 @@ const metaCache = new Map();
 // January and the harvest in winter (seen on Luján de Cuyo and Valle de Uco, ta-v10-180). Such dates must never be shown.
 {
   const LUJAN_TM = [11.0, 10.3, 8.6, 4.1, -0.8, -4.8, -5.7, -4.0, -2.1, 1.0, 4.6, 8.6]; // Terroir-Atlas-Tiles-2 ar-lujan-de-cuyo
-  const at = (id, xy, c, tm) => Season.buildRegionSeason({ id, r: { country: c }, me: { xy, c }, meta: { members: { [id]: { climate: { monthly_tmean_c: tm } } } }, gn: {}, cu: null, typ: null });
-  const cold = at('ar-lujan-de-cuyo', [-69.7, -33], 'AR', LUJAN_TM), warm = at('ar-mendoza', [-68.5, -33], 'AR', MENDOZA_TM);
+  const at = (id, xy, c, climate) => Season.buildRegionSeason({ id, r: { country: c }, me: { xy, c }, meta: { members: { [id]: { climate } } }, gn: {}, cu: null, typ: null });
+  const cold = at('ar-lujan-de-cuyo', [-69.7, -33], 'AR', { monthly_tmean_c: LUJAN_TM }), warm = at('ar-mendoza', [-68.5, -33], 'AR', { monthly_tmean_c: MENDOZA_TM });
   ok(cold.model.modelled === false && /only general months are shown/.test(Season.beginnerSummaryHTML(cold)) && /only general months are shown/.test(Season.expertSummaryHTML(cold)), 'a too cold average must fall back to general months and say why');
   ok(!/January, flower|harvested in (?:May|June)/.test(Season.beginnerSummaryHTML(cold)) && /March–April/.test(Season.beginnerSummaryHTML(cold)), 'a too cold average must show the general southern months');
   ok(warm.model.modelled === true && !/only general months/.test(Season.beginnerSummaryHTML(warm)), 'a believable average must keep its worked out dates');
@@ -133,14 +135,35 @@ const metaCache = new Map();
   for (const r of webRegions.values()) {
     const f = r.tile && path.join(ROOT, `data/web/tiles/${r.tile}/meta.json`);
     if (!f || !fs.existsSync(f)) continue;
-    const tm = (metaCache.get(f) || metaCache.set(f, JSON.parse(fs.readFileSync(f, 'utf8'))).get(f)).members?.[r.id]?.climate?.monthly_tmean_c;
-    if (!tm) continue;
-    const m = at(r.id, r.xy, r.c, tm).model;
+    const old = (metaCache.get(f) || metaCache.set(f, JSON.parse(fs.readFileSync(f, 'utf8'))).get(f)).members?.[r.id]?.climate;
+    if (!old) continue;
+    const cl = Climate.vineyardClimate(r.id, OVER) || old;
+    const m = at(r.id, r.xy, r.c, cl).model;
+    if (cl === old && !m.modelled && old.monthly_tmean_c) ok(false, `${r.id}: the average over the whole area is too cold for vines; add it to pipeline/content/climate_vineyards.json`);
     if (!m.modelled) continue;
     shown++;
     ok(m.ripeModelled && m.ripe < m.harvest && m.harvest <= 314, `${r.id}: worked out season is not believable (ripe ${Season.label(m.ripe, m)}, harvest ${Season.label(m.harvest, m)})`);
   }
   console.log(`  ${shown} areas show worked out season dates, all believable`);
+
+  // Climate over the vineyards only (ta-v10-182): the old averages of these areas must not come back anywhere
+  const src = JSON.parse(fs.readFileSync(path.join(ROOT, 'pipeline/content/climate_vineyards.json'), 'utf8')), facets = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/web/facets.json'), 'utf8'));
+  const named = [...Object.keys(OVER.areas), ...Object.keys(OVER.off)];
+  ok(named.length === 80 && new Set(named).size === 80 && named.every(i => webRegions.has(i)), `80 areas must be corrected or left off, found ${named.length}`);
+  ok(Climate.vineyardClimate('fr-bordeaux', OVER) === null, 'an area that is not on the list must keep its own climate');
+  for (const [id, a] of Object.entries(src.areas)) {
+    const c = Climate.vineyardClimate(id, OVER), f = facets[id];
+    ok(c && c.gst_c === a.gst_c && c.gdd_winkler === a.gdd_winkler && c.huglin === a.huglin && c.monthly_tmean_c.length === 12 && c.gst_c > 11 && c.gst_c < 24, `${id}: climate over the vineyards is wrong or missing`);
+    ok(a.altitude_m[0] <= a.altitude_m[1] && a.altitude_m[1] <= a.altitude_m[2] && (a.parcels >= 5 || a.ha >= 100), `${id}: too few vineyards or impossible altitudes`);
+    ok(c.rain_annual_mm === undefined && c.rain_na && f.rain === undefined, `${id}: rain is not confirmed and must stay off`);
+    ok((f.gdd === undefined || f.gdd === a.gdd_winkler) && (f.gst === undefined || f.gst === a.gst_c) && (f.hi === undefined || f.hi === a.huglin) && (f.kop === undefined || f.kop === a.koppen), `${id}: the Filter shows another figure than the page`);
+  }
+  for (const [id, a] of Object.entries(src.left_off)) {
+    const c = Climate.vineyardClimate(id, OVER), f = facets[id], s = at(id, webRegions.get(id).xy, webRegions.get(id).c, c);
+    ok(c.na && c.gdd_winkler === undefined && a.parcels < 5 && a.ha < 100 && ['gdd', 'hi', 'gst', 'rain', 'kop'].every(k => f[k] === undefined), `${id}: its climate must stay off`);
+    ok(!s.model.modelled && Season.expertSummaryHTML(s).includes('left off'), `${id}: the season must say why only general months are shown`);
+  }
+  console.log(`  climate over the vineyards: ${Object.keys(OVER.areas).length} areas, ${Object.keys(OVER.off).length} left off`);
 }
 
 for (const p of pilots) {

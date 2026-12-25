@@ -41,4 +41,5 @@ $PY pipeline/src/grape_families.py         # grape families grouped by shared VI
 $PY pipeline/src/vintage_notes.py          # vintage ratings published by official bodies (pipeline/content/vintages.json)
 $PY pipeline/src/plan_tiles.py
 $PY pipeline/src/build_web.py
+$PY pipeline/src/climate_vineyards.py      # climate over the vineyards only for 80 areas (pipeline/content/climate_vineyards.json)
 $PY pipeline/checks/run_checks.py

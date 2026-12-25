@@ -5,6 +5,8 @@
 // Budbreak, harvest, autumn leaf colour, leaf fall, and winter pruning dates are explicitly
 // labelled as illustrative regional timing, not weather-station measurements.
 
+import { TERRACLIMATE_11 } from './climate.js';
+
 export const REF = { grape: 'Sauvignon blanc', flo: 1282, ver: 2528, sug: 2820 };
 
 export const SRC_BBCH = {
@@ -595,7 +597,7 @@ export function believable(m) {
   return !!m && m.ripeRaw != null && m.ripeRaw + 8 <= LAST_HARVEST;
 }
 
-const TOO_COLD = 'The average temperatures of this area look too cold for the usual calculation to reach ripe grapes in time, often because they take in high ground without vines. So only general months are shown.';
+const TOO_COLD = 'The average temperatures of this area are too cool, or too close to the limit, for the usual calculation, which rests on one reference grape. So only general months are shown.';
 
 /** Build the complete per-region growing-season configuration for panel.js and the 3D engine. */
 export function buildRegionSeason({ id, r, me, meta, gn, cu, typ }) {
@@ -604,8 +606,11 @@ export function buildRegionSeason({ id, r, me, meta, gn, cu, typ }) {
   const cl = meta?.members?.[id]?.climate || null;
   const tm = cl?.monthly_tmean_c || null;
   const worked = model(tm, lat, iso);
-  const m = believable(worked) ? worked : illustrativeModel(lat, iso);
-  if (worked && m !== worked) m.why = TOO_COLD;
+  // averages over the vineyards were up to margin_c off at weather stations: the dates must hold with that much less warmth too
+  const holds = believable(worked) && (!cl?.margin_c || believable(model(tm.map(t => t - cl.margin_c), lat, iso)));
+  const m = holds ? worked : illustrativeModel(lat, iso);
+  if (cl?.na) m.why = cl.na; else if (worked && m !== worked) m.why = TOO_COLD;
+  const srcClimate = cl?.vineyards ? TERRACLIMATE_11 : SRC_TERRACLIMATE;
   const varieties = resolveGrapeColour({ reg: r, cu, typ, gn });
 
   // Strictly sourced landscape / training context notes (never invented)
@@ -627,8 +632,8 @@ export function buildRegionSeason({ id, r, me, meta, gn, cu, typ }) {
   const sources = [SRC_BBCH, SRC_TASKS];
   const begSources = [SRC_TASKS];
   if (m.modelled) {
-    sources.push(SRC_PARKER, SRC_TERRACLIMATE);
-    begSources.push(SRC_PARKER, SRC_TERRACLIMATE);
+    sources.push(SRC_PARKER, srcClimate);
+    begSources.push(SRC_PARKER, srcClimate);
   }
   if (r?.styles?.rules?.sources?.length) sources.push(...r.styles.rules.sources);
 
@@ -645,6 +650,7 @@ export function buildRegionSeason({ id, r, me, meta, gn, cu, typ }) {
     notes,
     sources,
     begSources,
+    srcClimate,
     rowDisclaimer: 'Illustrative vertical-shoot-positioned trellis row at human scale, not a scan of a specific parcel.',
   };
 }
