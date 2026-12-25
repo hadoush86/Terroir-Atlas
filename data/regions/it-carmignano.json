@@ -13,8 +13,18 @@
   "register_id": "PDO-IT-A1220",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1975,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.consorziovinicarmignano.it/en/carmignanos-history/",
+     "title": "Carmignano’s history",
+     "publisher": "Consorzio di Tutela dei Vini di Carmignano",
+     "accessed": "2026-12-25",
+     "tier": "official"
+    }
+   ],
+   "note": "DOC created in 1975 (retroactive to the 1969 harvest); DOCG since 1990 (retroactive to 1988). First delimited by Cosimo III de’ Medici in 1716."
   },
   "governing_body": null,
   "eu_protection_date": "1976-03-29",
@@ -43,12 +53,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -225,5 +232,42 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Wine has been made on the hills of Carmignano since Etruscan and Roman times, and a Florentine archive lease of 804 AD records vines and olive trees here. Cabernet — known locally as “uva francesca” — arrived in the 16th century, linked to Catherine de’ Medici. In 1716 Grand Duke Cosimo III de’ Medici fixed the borders of Carmignano as one of four protected wine zones in Tuscany. Folded into Chianti Montalbano in the 1930s, it regained its own DOC in 1975 (retroactive to 1969) and became a DOCG in 1990 (retroactive to 1988).",
+  "key_dates": [
+   {
+    "year": 804,
+    "event": "Florentine archive lease records vines at Carmignano"
+   },
+   {
+    "year": 1716,
+    "event": "Cosimo III de’ Medici fixes the wine zone’s borders"
+   },
+   {
+    "year": 1975,
+    "event": "Carmignano becomes a DOC (retroactive to 1969)"
+   },
+   {
+    "year": 1990,
+    "event": "It becomes a DOCG (retroactive to 1988)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.consorziovinicarmignano.it/en/carmignanos-history/",
+    "title": "Carmignano’s history",
+    "publisher": "Consorzio di Tutela dei Vini di Carmignano",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.visittuscany.com/en/flavors/carmignano-docg/",
+    "title": "Carmignano DOCG",
+    "publisher": "Visit Tuscany (Tuscany official tourism portal)",
+    "accessed": "2026-12-25",
+    "tier": "reliable"
+   }
+  ]
  }
 }

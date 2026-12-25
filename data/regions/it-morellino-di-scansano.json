@@ -13,8 +13,18 @@
   "register_id": "PDO-IT-A1260",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1978,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.consorziomorellino.it/the-docg/",
+     "title": "The DOCG",
+     "publisher": "Consorzio Tutela Morellino di Scansano",
+     "accessed": "2026-12-25",
+     "tier": "official"
+    }
+   ],
+   "note": "DOC created in 1978; DOCG approved in 2006, starting from the 2007 harvest."
   },
   "governing_body": null,
   "eu_protection_date": "1982-12-31",
@@ -43,12 +53,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -198,5 +205,52 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Etruscan grape seeds from the 5th century BC and Roman wine amphorae found around Scansano show wine has been made in southern Maremma for millennia. In the 19th century Scansano served as the summer seat of Grosseto officials, whose dark bay carriage horses — “morelli” — gave the local Sangiovese its name, according to tradition. Morellino di Scansano became a DOC in 1978, formed its consortium in 1992, and gained DOCG status in 2006, starting from the 2007 harvest.",
+  "key_dates": [
+   {
+    "year": 1978,
+    "event": "Morellino di Scansano becomes a DOC"
+   },
+   {
+    "year": 1992,
+    "event": "The growers’ consortium is founded"
+   },
+   {
+    "year": 2006,
+    "event": "DOCG status is approved (effective from the 2007 harvest)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.consorziomorellino.it/historical-informations/",
+    "title": "Historical information",
+    "publisher": "Consorzio Tutela Morellino di Scansano",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.consorziomorellino.it/history/",
+    "title": "History",
+    "publisher": "Consorzio Tutela Morellino di Scansano",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.consorziomorellino.it/the-docg/",
+    "title": "The DOCG",
+    "publisher": "Consorzio Tutela Morellino di Scansano",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.visittuscany.com/en/flavors/morellino-di-scansano-docg-wine/",
+    "title": "Morellino di Scansano DOCG Wine",
+    "publisher": "Visit Tuscany (Tuscany official tourism portal)",
+    "accessed": "2026-12-25",
+    "tier": "reliable"
+   }
+  ]
  }
 }

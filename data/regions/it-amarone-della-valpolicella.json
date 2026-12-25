@@ -13,8 +13,18 @@
   "register_id": "PDO-IT-A0435",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 2010,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+     "title": "Disciplinare di produzione: Amarone della Valpolicella (in Italian)",
+     "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+     "accessed": "2026-12-25",
+     "tier": "official"
+    }
+   ],
+   "note": "DOCG created by ministerial decree of 24 March 2010; previously recognised as a dry type of Recioto under the Valpolicella DOC of 21 August 1968."
   },
   "governing_body": null,
   "eu_protection_date": "2011-12-12",
@@ -43,12 +53,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -203,5 +210,46 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Roman writers from Cato and Virgil to Pliny the Elder praised the valley’s Rhaetian wine, and Cassiodorus described its dried-grape wine under King Theodoric. In 1276 the statutes of Alberto I della Scala regulated the harvest and grape storage. The name “Amarone” goes back to 1936, and after the Second World War bamboo drying racks (arele) once used for silkworms were turned to resting grapes. Valpolicella became a DOC in 1968 with Amarone as a dry variant of Recioto; it gained its own rules in 1990 and became a DOCG on 24 March 2010.",
+  "key_dates": [
+   {
+    "year": 1276,
+    "event": "Statutes of Alberto I della Scala regulate harvest and wine"
+   },
+   {
+    "year": 1936,
+    "event": "The name “Amarone” is first used"
+   },
+   {
+    "year": 1968,
+    "event": "Valpolicella becomes a DOC (21 August), naming dry Recioto"
+   },
+   {
+    "year": 1990,
+    "event": "Amarone receives its own production rules"
+   },
+   {
+    "year": 2010,
+    "event": "Amarone della Valpolicella becomes a DOCG (24 March)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://consorziovalpolicella.it/en/history-of-valpolicella-viticulture",
+    "title": "History of Valpolicella viticulture",
+    "publisher": "Consorzio per la Tutela dei Vini Valpolicella",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.masaf.gov.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/4625",
+    "title": "Disciplinare di produzione: Amarone della Valpolicella (in Italian)",
+    "publisher": "Ministero dell’agricoltura, della sovranità alimentare e delle foreste (MASAF)",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   }
+  ]
  }
 }

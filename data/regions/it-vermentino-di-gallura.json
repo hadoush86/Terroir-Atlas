@@ -13,8 +13,18 @@
   "register_id": "PDO-IT-A0903",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1976,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.vermentinogallura.wine/en/home-english/",
+     "title": "Vermentino di Gallura DOCG",
+     "publisher": "Consorzio di Tutela del Vermentino di Gallura DOCG",
+     "accessed": "2026-12-25",
+     "tier": "official"
+    }
+   ],
+   "note": "DOC since 1976; DOCG created by ministerial decree of 11 September 1996."
   },
   "governing_body": null,
   "eu_protection_date": "1976-03-29",
@@ -43,12 +53,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -201,5 +208,38 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Organic traces in askoid wine jugs from Gallura show flourishing winemaking in the Nuragic Bronze Age (1400–1200 BC). The Vermentino grape was first recorded in Gallura by historian Vittorio Angius and noted as a table grape by Count Giuseppe di Rovasenda in 1877. Recognised as a DOC in 1976, Vermentino di Gallura became Sardinia’s first DOCG by ministerial decree of 11 September 1996.",
+  "key_dates": [
+   {
+    "year": 1877,
+    "event": "Count of Rovasenda records Vermentino as a table grape"
+   },
+   {
+    "year": 1976,
+    "event": "Vermentino di Gallura becomes a DOC"
+   },
+   {
+    "year": 1996,
+    "event": "It becomes a DOCG (11 September)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.vermentinogallura.wine/en/home-english/",
+    "title": "Vermentino di Gallura DOCG",
+    "publisher": "Consorzio di Tutela del Vermentino di Gallura DOCG",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.vermentinogallura.wine/en/docg-full-regulation/",
+    "title": "Vermentino di Gallura DOCG: full regulation (in Italian)",
+    "publisher": "Consorzio di Tutela del Vermentino di Gallura DOCG",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   }
+  ]
  }
 }

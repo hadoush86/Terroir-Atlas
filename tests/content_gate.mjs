@@ -187,7 +187,7 @@ function stripClass(html, cls) {
 const stripTags = s => s.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
 const normH2 = raw => stripTags(raw.replace(/<span\b[^>]*class="typ"[^>]*>[\s\S]*?<\/span>/gi, '')).replace(/\s*\(\d+[^)]*\)\s*$/, '').trim();
 
-const GARBLE_RE = /TECHNICAL FUNCH|TECHNICAL EXPEDIENT|Rantium Wine|Cretas del Lloar|Minimum total diversity|Volsatile|dyed wines|important cape|contintionality|\bbeehives\b|wines of liquor|techtonic|Fairy and|Fairy ponies|tartanic|\bantocian(?!os\b|inas\b)\w*|Needle wines|growing of soils|Olorous and Fold|\bInta del País\b|Ink Mistella|Mem and Mem|“\s*”/i;
+const GARBLE_RE = /TECHNICAL FUNCH|TECHNICAL EXPEDIENT|Rantium Wine|Cretas del Lloar|Minimum total diversity|Volsatile|dyed wines|important cape|contintionality|\bbeehives\b|wines of liquor|techtonic|Fairy and|Fairy ponies|tartanic|\bantocian(?!os\b|inas\b|i\b)\w*|Needle wines|growing of soils|Olorous and Fold|\bInta del País\b|Ink Mistella|Mem and Mem|“\s*”/i;
 const GARBLE_CS_RE = /\bDoTejo\b|BlancosWhite|TintosRed|PalominoListan|Alvarinho En Potugal/;
 const checkGarble = txt => {
   const clean = txt.replace(/https?:\/\/\S+/g, '').replace(/#\/[rcg]\/[a-z0-9-]+/g, '');

@@ -13,8 +13,18 @@
   "register_id": "PDO-IT-A0222",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1971,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://consorzioaglianico.it/",
+     "title": "Consorzio di Tutela Aglianico del Vulture (in Italian)",
+     "publisher": "Consorzio di Tutela Aglianico del Vulture",
+     "accessed": "2026-12-25",
+     "tier": "official"
+    }
+   ],
+   "note": "DOC created by presidential decree of 18 February 1971."
   },
   "governing_body": null,
   "eu_protection_date": "1973-09-18",
@@ -43,12 +53,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -231,5 +238,38 @@
     }
    ]
   }
- ]
+ ],
+ "history": {
+  "text": "Brought to southern Italy by Greek settlers under the name Hellenica, the grape was called Ellenico by the Romans and took the name Aglianico in the 15th century under Aragonese rule. It found a natural home on the volcanic slopes of extinct Monte Vulture in northern Basilicata, around Venosa and the tuff-rock cellar caves of Barile. Aglianico del Vulture became a DOC by presidential decree of 18 February 1971; in 2010 the Superiore tier gained its own DOCG.",
+  "key_dates": [
+   {
+    "year": 1971,
+    "event": "Aglianico del Vulture becomes a DOC (18 February)"
+   },
+   {
+    "year": 1986,
+    "event": "The growers’ consortium is founded (12 April)"
+   },
+   {
+    "year": 2010,
+    "event": "Aglianico del Vulture Superiore becomes a separate DOCG"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://consorzioaglianico.it/",
+    "title": "Consorzio di Tutela Aglianico del Vulture (in Italian)",
+    "publisher": "Consorzio di Tutela Aglianico del Vulture",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.basilicataturistica.it/scopri-la-basilicata/vini-e-sapori-della-basilicata/vini-di-basilicata/laglianico-del-vulture-doc/",
+    "title": "L’Aglianico del Vulture DOC e DOCG (in Italian)",
+    "publisher": "APT Basilicata (Basilicata Turistica)",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   }
+  ]
+ }
 }

@@ -13,8 +13,18 @@
   "register_id": "PDO-IT-A0833",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1979,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.consorziomontefalco.it/en/sagrantino-un-simbolo-di-montefalco/",
+     "title": "Sagrantino, a symbol of Montefalco",
+     "publisher": "Consorzio Tutela Vini Montefalco",
+     "accessed": "2026-12-25",
+     "tier": "official"
+    }
+   ],
+   "note": "DOC created in 1979; DOCG since 1992."
   },
   "governing_body": null,
   "eu_protection_date": "1982-12-31",
@@ -43,12 +53,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -199,5 +206,35 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Sagrantino is native to the hills around Montefalco, where it was probably tended by early Franciscan friars. The first document naming Sagrantino must at Montefalco dates from 1549. For centuries it was made mainly as a sweet passito wine, winning notice at the Umbrian Exposition of 1899. The dry style launched its modern era: Montefalco Sagrantino became a DOC in 1979 and a DOCG in 1992.",
+  "key_dates": [
+   {
+    "year": 1549,
+    "event": "First written record of Sagrantino must at Montefalco"
+   },
+   {
+    "year": 1899,
+    "event": "Recognised at the Umbrian Exposition"
+   },
+   {
+    "year": 1979,
+    "event": "Montefalco Sagrantino becomes a DOC"
+   },
+   {
+    "year": 1992,
+    "event": "It becomes a DOCG"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.consorziomontefalco.it/en/sagrantino-un-simbolo-di-montefalco/",
+    "title": "Sagrantino, a symbol of Montefalco",
+    "publisher": "Consorzio Tutela Vini Montefalco",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   }
+  ]
  }
 }

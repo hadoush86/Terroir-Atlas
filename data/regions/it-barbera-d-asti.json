@@ -13,8 +13,18 @@
   "register_id": "PDO-IT-A1398",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1970,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.viniastimonferrato.it/en/denominazioni/barbera-asti-docg/",
+     "title": "Barbera d’Asti DOCG",
+     "publisher": "Consorzio Barbera d’Asti e Vini del Monferrato",
+     "accessed": "2026-12-25",
+     "tier": "official"
+    }
+   ],
+   "note": "DOC created in 1970; DOCG since 2008."
   },
   "governing_body": null,
   "eu_protection_date": "1973-09-18",
@@ -43,12 +53,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -230,5 +237,35 @@
     }
    ]
   }
- ]
+ ],
+ "history": {
+  "text": "Barbera is one of Piedmont’s most representative red grapes, rooted in the hills of Monferrato and Asti since at least the early 16th century. Barbera d’Asti became a DOC in 1970. In 2000 three subzones were added to the Superiore tier — Nizza, Tinella and Colli Astiani — and in 2008 Barbera d’Asti rose to DOCG. In 2014 Nizza became a DOCG of its own.",
+  "key_dates": [
+   {
+    "year": 1970,
+    "event": "Barbera d’Asti becomes a DOC"
+   },
+   {
+    "year": 2000,
+    "event": "Subzones Nizza, Tinella and Colli Astiani are created"
+   },
+   {
+    "year": 2008,
+    "event": "Barbera d’Asti becomes a DOCG"
+   },
+   {
+    "year": 2014,
+    "event": "Nizza becomes a separate DOCG"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.viniastimonferrato.it/en/denominazioni/barbera-asti-docg/",
+    "title": "Barbera d’Asti DOCG",
+    "publisher": "Consorzio Barbera d’Asti e Vini del Monferrato",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   }
+  ]
+ }
 }

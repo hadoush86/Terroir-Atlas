@@ -5051,6 +5051,135 @@ C['es-emporda'] = {
     'producers': NO_TIERS8('Empordà'),
 }
 
+# Tier 5, second list, group 4 (25 Dec 2026): Italy
+import t5_italy2 as t5it
+
+C['it-amarone-della-valpolicella'] = {
+    'checked': '2026-12-25', 'wine': 'Amarone della Valpolicella', 'colour': 'Red only', 'grape': 'Corvina, Corvinone, Rondinella',
+    'say': [{'text': 'Amarone', 'ipa': '/ˌaməˈɹəʊneɪ/ (UK)', 'easy': 'am-uh-ROH-nay', 'src': [WIKT5('Amarone')]},
+            {'text': 'Valpolicella', 'ipa': '/val.po.liˈt͡ʃɛl.la/ (Italian)', 'easy': 'val-poh-lee-CHEL-lah', 'src': [WIKT5('Valpolicella')]}],
+    'taste': {'text': 'Deep red turning garnet with age. Dried fruit, red fruit, spice, tobacco and balsamic notes; full-bodied, dry, warm and velvety, with firm tannin.', 'src': [t5it.CV_AM, EU8(21833, 'Amarone della Valpolicella')]},
+    'style': {'text': 'A powerful dry red made from hand-picked grapes rested on racks or in crates for at least 90 days before winter fermentation. Alcohol is at least 14%.', 'src': [t5it.CV_AM, t5it.MASAF_AM]},
+    'grapes': {'text': 'Corvina and Corvinone together make 45 to 95%, and Rondinella 5 to 30%. Up to 25% of other red grapes allowed in the province of Verona may join them.', 'src': [t5it.MASAF_AM, EU8(21833, 'Amarone della Valpolicella')]},
+    'levels': {'text': 'Top Italian tier (DOCG), with Classico for the five historic towns and Valpantena for that valley. By the rules, Amarone ages at least two years before sale, and Riserva four.', 'src': [t5it.MASAF_AM, t5it.CV_HIST]},
+    'area': {'text': 'Nineteen foothill municipalities north and east of Verona, between Lake Garda and the Lessini Mountains, on marly limestone (Biancone and Scaglia Rossa), volcanic basalt and alluvial soils. Annual rainfall averages 900 to 1,100 mm.', 'src': [t5it.CV_SOIL, t5it.CV_CLIM]},
+    'temp': {'text': '16–18 °C.', 'src': [t5it.CV_AM]}, 'glass': RED_GLASS, 'decant': RED_DECANT,
+    'age': {'text': 'Can keep and evolve in the bottle for decades, says the Valpolicella consortium. It gives no single number of years.', 'src': [t5it.CV_AM]},
+    'food': {'text': 'Rich meat mains, game, braised dishes and stews, and aged cheeses; also drunk on its own after a meal.', 'src': [t5it.CV_AM]}, 'foods': ['meat', 'cheese'],
+    'try': [{'id': 'it-valpolicella-ripasso', 'why': 'Re-fermented on Amarone or Recioto skins, lighter and softer'}, {'id': 'it-valpolicella', 'why': 'The fresh-grape red from the same hills and grapes'}, {'id': 'it-sforzato-di-valtellina', 'why': 'Another dry northern Italian red from dried grapes, using Nebbiolo'}],
+    'producers': NO_TIERS8('Amarone della Valpolicella'),
+}
+C['it-valpolicella-ripasso'] = {
+    'checked': '2026-12-25', 'wine': 'Valpolicella Ripasso', 'colour': 'Red only', 'grape': 'Corvina, Corvinone, Rondinella',
+    'say': [{'text': 'Valpolicella', 'ipa': '/val.po.liˈt͡ʃɛl.la/ (Italian)', 'easy': 'val-poh-lee-CHEL-lah', 'src': [WIKT5('Valpolicella')]}],
+    'taste': {'text': 'Dark ruby turning garnet with age. Red fruit with a hint of vanilla; dry, full-bodied, round and velvety.', 'src': [t5it.CV_RIP, t5it.CV_HIST, EU8(22427, 'Valpolicella Ripasso')]},
+    'style': {'text': 'A fuller, rounder Valpolicella made by re-fermenting fresh-grape Valpolicella on the pressed skins left from Amarone or Recioto. Alcohol is at least 12.5% (13% for Superiore).', 'src': [t5it.CV_RIP, EU8(22427, 'Valpolicella Ripasso')]},
+    'grapes': {'text': 'Corvina and Corvinone together make 45 to 95%, and Rondinella 5 to 30%. Up to 25% of other red grapes allowed in the province of Verona may join them.', 'src': [t5it.MASAF_RIP, EU8(22427, 'Valpolicella Ripasso')]},
+    'levels': {'text': 'A separate DOC covering the same zone as Valpolicella, with Classico (five historic towns), Valpantena and Superiore (at least 13% alcohol). Released from 1 January of the second year after harvest.', 'src': [t5it.MASAF_RIP, t5it.CV_HIST]},
+    'area': {'text': 'Nineteen foothill municipalities in the province of Verona, between Lake Garda and the Lessini Mountains, on loam, marly limestone and volcanic basalt soils.', 'src': [t5it.CV_SOIL, t5it.CV_CLIM, EU8(22427, 'Valpolicella Ripasso')]},
+    'temp': {'text': '14–16 °C.', 'src': [t5it.CV_RIP]}, 'glass': RED_GLASS, 'decant': RED_DECANT,
+    'age': {'text': 'Good longevity, says the Valpolicella consortium, longer than basic Valpolicella. It gives no number of years.', 'src': [t5it.CV_RIP, t5it.CV_HIST]},
+    'food': {'text': 'Winter pasta and risotto courses, meat mains, grilled dishes, cured meats and medium-aged cheeses.', 'src': [t5it.CV_RIP]}, 'foods': ['pasta', 'meat', 'pork', 'cheese'],
+    'try': [{'id': 'it-amarone-della-valpolicella', 'why': 'The full dried-grape red from the same hills'}, {'id': 'it-valpolicella', 'why': 'The lighter fresh-grape red before the second fermentation'}, {'id': 'it-bardolino-superiore', 'why': 'The same Verona grapes beside Lake Garda'}],
+    'producers': NO_TIERS8('Valpolicella Ripasso'),
+}
+C['it-montefalco-sagrantino'] = {
+    'checked': '2026-12-25', 'wine': 'Montefalco Sagrantino', 'colour': 'Red only (dry and sweet passito)', 'grape': 'Sagrantino',
+    'say': [{'text': 'Montefalco', 'na': 'The checked pages give no pronunciation, and Wiktionary shows none for this name.', 'src': [WIKT5('Montefalco')]}],
+    'taste': {'text': 'Deep ruby with violet glints, turning garnet with age. Blackberry, plum and leather, with vanilla where aged in wood. Powerful, dry and long; the sweet passito still feels partly dry on the finish.', 'src': [EU8(23454, 'Montefalco Sagrantino'), t5it.MF_DOCG]},
+    'style': {'text': 'A deeply structured, tannic red made entirely from Sagrantino. The traditional Passito comes from bunches dried on racks for at least two months and fermented on the skins.', 'src': [t5it.MF_DOCG, EU8(23454, 'Montefalco Sagrantino')]},
+    'grapes': {'text': '100% Sagrantino, a local Umbrian red grape.', 'src': [t5it.MF_DOCG, t5it.MASAF_SAG]},
+    'levels': {'text': 'Top Italian tier (DOCG), in two styles: Secco (dry) and Passito (sweet). Both age for at least 37 months before sale (33 months from 1 December, including 12 in oak for Secco, plus 4 months in bottle).', 'src': [t5it.MASAF_SAG, t5it.MF_DOCG]},
+    'area': {'text': 'A small area of gently sloping hills at 220 to 472 m around Montefalco and parts of Bevagna, Castel Ritaldi, Giano dell’Umbria and Gualdo Cattaneo, in Umbria, with a continental climate.', 'src': [t5it.MF_SYM, EU8(23454, 'Montefalco Sagrantino')]},
+    'temp': {'text': '18 °C for dry Secco; 12 °C for Passito.', 'src': [t5it.MF_DOCG]}, 'glass': RED_GLASS, 'decant': DEC('sagrantino'),
+    'age': {'text': 'Extraordinary potential for ageing, says the Montefalco consortium; it needs time in cellar and bottle to open up. No number of years is given.', 'src': [t5it.MF_DOCG, t5it.MF_SYM]},
+    'food': {'text': 'Dry Secco with aged cheese, steaks, stewed and braised meats, and game. Passito on its own or with aged cheeses, biscuits, pies and dark chocolate.', 'src': [t5it.MF_DOCG]}, 'foods': ['meat', 'cheese'],
+    'try': [{'id': 'it-montefalco', 'why': 'Softer Sangiovese-led reds and Grechetto whites from the same hills'}, {'id': 'it-brunello-di-montalcino', 'why': 'Another long-lived central Italian red, from Sangiovese'}, {'id': 'it-taurasi', 'why': 'Firmly tannic southern Italian red from Aglianico'}],
+    'producers': NO_TIERS8('Montefalco Sagrantino'),
+}
+C['it-nizza'] = {
+    'checked': '2026-12-25', 'wine': 'Nizza', 'colour': 'Red only', 'grape': 'Barbera',
+    'say': NW_NOSAY('Nizza', t5it.NZ_W),
+    'taste': {'text': 'Deep ruby turning garnet with age. Intense, with berries, cherry, plum, light spice and sometimes flowers; wood ageing adds balsamic notes, cocoa, liquorice and vanilla. Dry, full-bodied, rounded and savoury, with lively acidity.', 'src': [t5it.NZ_W, t5it.NZ_R, t5it.MASAF_NIZ]},
+    'style': {'text': 'Structured, hand-harvested 100% Barbera from hillside vineyards, with no alcohol enrichment allowed and at least 13% alcohol (13.5% for single-vineyard Vigna).', 'src': [t5it.NZ_R, t5it.NZ_W]},
+    'grapes': {'text': '100% Barbera, the only grape allowed.', 'src': [t5it.NZ_R, t5it.MASAF_NIZ]},
+    'levels': {'text': 'Top Italian tier (DOCG), with Nizza (aged at least 18 months from 1 January after harvest, 6 in wood) and Nizza Riserva (at least 30 months, 12 in wood). Single-vineyard Vigna bottles need lower yields and 13.5% alcohol.', 'src': [t5it.NZ_R, t5it.MASAF_NIZ]},
+    'area': {'text': 'Eighteen hillside municipalities around Nizza Monferrato in the province of Asti, Piedmont, at 150 to 350 m. Ancient marine soils of sand, silt, limestone and clay; the Alps shelter the hills and bring wide day–night temperature swings.', 'src': [t5it.NZ_T, t5it.NZ_R]},
+    'temp': {'text': '18–20 °C, says the regional tourism board.', 'src': [t5it.LMR_NIZ]}, 'glass': RED_GLASS, 'decant': p4_gaps.decant_grape('Barbera'),
+    'age': {'text': 'Made for long life in the bottle, say the rule book and the consortium; lighter sandy soils give earlier-drinking bottles while clay-rich hills give the longest ageing. No number of years is given.', 'src': [t5it.MASAF_NIZ, t5it.NZ_T]},
+    'food': {'text': 'Piedmontese dishes such as agnolotti stuffed with braised meat, bagna cauda, and braised game.', 'src': [t5it.LMR_NIZ]}, 'foods': ['pasta', 'meat'],
+    'try': [{'id': 'it-barbera-d-asti', 'why': 'The wider Barbera area around Nizza, from fresh steel-aged to Superiore'}, {'id': 'it-barbera-d-alba', 'why': 'Barbera from the Langhe hills to the west'}, {'id': 'it-barbera-del-monferrato-superiore', 'why': 'Oak-aged Barbera from the neighbouring Monferrato hills'}],
+    'producers': NO_TIERS8('Nizza'),
+}
+C['it-barbera-d-asti'] = {
+    'checked': '2026-12-25', 'wine': 'Barbera d’Asti', 'colour': 'Red only', 'grape': 'Barbera',
+    'say': IT_SAY('Asti', '/ˈasti/ (Italian)', 'AH-stee', 'Asti', 'Asti'),
+    'taste': {'text': 'Brilliant ruby turning garnet with age. Crisp then ripe red fruit — cherry, blackberry, raspberry and plum — with a floral hint and lively acidity. Oak-aged Superiore adds spice, vanilla, cocoa and coffee.', 'src': [t5it.BA_DOCG]},
+    'style': {'text': 'Fresh, fruit-driven reds fermented in steel alongside fuller, oak-aged Superiore bottles. Dry and vibrant, with Barbera’s bright acidity and rounded tannins.', 'src': [t5it.BA_DOCG]},
+    'grapes': {'text': 'At least 90% Barbera; up to 10% of other non-aromatic red grapes grown in Piedmont may join it.', 'src': [t5it.BA_DOCG]},
+    'levels': {'text': 'Top Italian tier (DOCG). Base wine ages at least 4 months from 1 November after harvest; Superiore at least 14 months (6 in wood). Subzones Tinella and Colli Astiani require 24 months (6 in wood) and 13% alcohol.', 'src': [t5it.BA_DOCG]},
+    'area': {'text': 'Low, sunny hills across 116 municipalities in the province of Asti and 51 in Alessandria, in the middle of the Piedmont Tertiary Basin, with a temperate-to-warm climate.', 'src': [t5it.BA_DOCG, EU8(29094, 'Barbera d’Asti')]},
+    'temp': {'text': '18–20 °C, says the regional tourism board.', 'src': [t5it.LMR_BA]}, 'glass': RED_GLASS, 'decant': p4_gaps.decant_grape('Barbera'),
+    'age': {'text': 'Base wine is fresh and ready young but can wait for years. Superiore has a long cellar life and can still be enjoyed after 10 years in bottle, says the consortium.', 'src': [t5it.BA_DOCG]},
+    'food': {'text': 'Base wine suits a full meal, including bagna cauda, boiled or roasted meats, cured meats and medium-aged cheeses. Superiore pairs with rich meat dishes, game, and aged or blue cheeses.', 'src': [t5it.BA_DOCG, t5it.LMR_BA]}, 'foods': ['meat', 'pork', 'cheese'],
+    'try': [{'id': 'it-nizza', 'why': '100% Barbera from the strictest 18-town core'}, {'id': 'it-barbera-d-alba', 'why': 'Barbera from the Langhe hills around Alba'}, {'id': 'it-barbera-del-monferrato-superiore', 'why': 'Oak-aged Barbera from neighbouring Monferrato'}],
+    'producers': NO_TIERS8('Barbera d’Asti'),
+}
+C['it-carmignano'] = {
+    'checked': '2026-12-25', 'wine': 'Carmignano', 'colour': 'Red only', 'grape': 'Sangiovese, Cabernet Sauvignon, Cabernet Franc',
+    'say': NW_NOSAY('Carmignano', t5it.CM_HIST),
+    'taste': {'text': 'Lively deep ruby turning garnet with age. Vinous and intense with notes of violet that grow finer with age; dry, savoury, full, soft and velvety.', 'src': [EU8(26686, 'Carmignano'), t5it.VT_CM_IT]},
+    'style': {'text': 'An historic Tuscan red that blends Sangiovese with 10 to 20% Cabernet, giving structure alongside elegance and velvet smoothness. Aged in oak or chestnut casks.', 'src': [t5it.CM_HIST, t5it.VT_CM, EU8(26686, 'Carmignano')]},
+    'grapes': {'text': 'At least 50% Sangiovese, 10 to 20% Cabernet Franc and/or Cabernet Sauvignon, up to 20% Canaiolo Nero, up to 10% white grapes (Trebbiano Toscano, Canaiolo Bianco, Malvasia del Chianti) and up to 10% other Tuscan reds.', 'src': [t5it.VT_CM, t5it.MASAF_CM]},
+    'levels': {'text': 'Top Italian tier (DOCG). Carmignano spends at least 8 months in wood and is released from 1 June of the second year after harvest. Riserva spends at least 12 months in wood and is released from 29 September (St Michael’s day) of the third year.', 'src': [t5it.VT_CM_IT, t5it.MASAF_CM]},
+    'area': {'text': 'Low and middle hills in just two municipalities west of Florence — Carmignano and Poggio a Caiano, in the province of Prato — on the slopes of Montalbano.', 'src': [t5it.VT_CM, t5it.CM_HIST]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': p4_gaps.decant_grape('Sangiovese', 'Cabernet Sauvignon', 'Cabernet Franc'),
+    'age': {'text': 'Ages very well, says Tuscany’s official wine portal; mature bottles are also enjoyed on their own. No number of years is given.', 'src': [t5it.VT_CM_IT]},
+    'food': {'text': 'Roast meats, poultry, game, aged cheeses, braised beef (stracotto alla pratese) and roast pork (porchetta).', 'src': [t5it.VT_CM_IT]}, 'foods': ['meat', 'poultry', 'pork', 'cheese'],
+    'try': [{'id': 'it-barco-reale-di-carmignano', 'why': 'The younger, fruitier red from the same hills and blend'}, {'id': 'it-chianti-classico', 'why': 'Sangiovese-led Tuscan classic south of Florence'}, {'id': 'it-bolgheri', 'why': 'Coastal Tuscan reds led by Cabernet and Merlot'}],
+    'producers': NO_TIERS8('Carmignano'),
+}
+C['it-morellino-di-scansano'] = {
+    'checked': '2026-12-25', 'wine': 'Morellino di Scansano', 'colour': 'Red only', 'grape': 'Sangiovese',
+    'say': NW_NOSAY('Morellino di Scansano', t5it.MS_DOCG),
+    'taste': {'text': 'Bright ruby turning garnet with age. Scented, ethereal, intense and fine; dry, warm and lightly tannic, sometimes with a touch of wood.', 'src': [EU8(26303, 'Morellino di Scansano'), t5it.MASAF_MS]},
+    'style': {'text': 'A coastal Tuscan Sangiovese red that is fruit-forward and ready young in its basic form, and fuller and wood-aged as Riserva.', 'src': [t5it.VT_MS, t5it.MS_DOCG]},
+    'grapes': {'text': 'At least 85% Sangiovese (locally called Morellino), rising to 90% for Riserva. Other non-aromatic red grapes allowed in Tuscany may make up the rest.', 'src': [t5it.MS_DOCG, t5it.MASAF_MS]},
+    'levels': {'text': 'Top Italian tier (DOCG). Basic wine is released from 1 March after harvest (min. 12.5% alcohol). Superiore needs 13% and releases from 1 January of the second year. Riserva ages at least two years (one in wood, min. 13%).', 'src': [t5it.MASAF_MS, t5it.VT_MS]},
+    'area': {'text': 'Hills in the Maremma, in the province of Grosseto between the Ombrone and Albegna rivers: all of Scansano and parts of Campagnatico, Grosseto, Magliano in Toscana, Manciano, Roccalbegna and Semproniano, cooled by sea winds.', 'src': [t5it.MS_DOCG, t5it.VT_MS]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': p4_gaps.decant_grape('Sangiovese'), 'age': p4_gaps.keep_grape('Sangiovese'),
+    'food': {'text': 'Young bottles work across a meal, including vegetable pizza and Maremma soups like acquacotta. Older and Riserva wines pair with roasts, game, wild boar stew and pork cooked in wine.', 'src': [t5it.VT_MS]}, 'foods': ['meat', 'pork', 'veg', 'pasta'],
+    'try': [{'id': 'it-maremma-toscana', 'why': 'The wider coastal Tuscan area with reds, whites and rosés'}, {'id': 'it-chianti-classico', 'why': 'Sangiovese from higher inland hills'}, {'id': 'it-brunello-di-montalcino', 'why': '100% Sangiovese aged for longer, inland to the north-east'}],
+    'producers': NO_TIERS8('Morellino di Scansano'),
+}
+C['it-aglianico-del-vulture'] = {
+    'checked': '2026-12-25', 'wine': 'Aglianico del Vulture', 'colour': 'Red only (still and sparkling)', 'grape': 'Aglianico',
+    'say': NW_NOSAY('Aglianico del Vulture', t5it.AV_HOME),
+    'taste': {'text': 'Ruby red. Fragrant, vinous and intense, with berries, stone fruit, spice and floral notes; dry to slightly off-dry, savoury, warm and firmly tannic.', 'src': [t5it.AV_HOME, EU8(25980, 'Aglianico del Vulture'), t5it.IT_VUL]},
+    'style': {'text': 'A structured, savoury, late-ripening volcanic red (min. 12.5% alcohol). The rules also cover a bottle-fermented red sparkling wine (Spumante), from Brut to Extra Dry.', 'src': [t5it.AV_HOME, EU8(25980, 'Aglianico del Vulture')]},
+    'grapes': {'text': '100% Aglianico (also called Aglianico del Vulture).', 'src': [t5it.MASAF_AV, EU8(25980, 'Aglianico del Vulture')]},
+    'levels': {'text': 'DOC for still wine (released from 1 September of the year after harvest) and bottle-fermented Spumante (at least 9 months in the making). Aglianico del Vulture Superiore is a separate DOCG since 2010.', 'src': [t5it.MASAF_AV, t5it.BAS_T]},
+    'area': {'text': 'High and middle hills on the east and south-east slopes of extinct volcano Monte Vulture (1,326 m) in northern Basilicata, province of Potenza, over volcanic tuff soils.', 'src': [EU8(25980, 'Aglianico del Vulture'), t5it.AV_HOME]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': p4_gaps.decant_grape('Aglianico'),
+    'age': {'text': 'Drink after at least a year, and even better five years after bottling, says Basilicata’s tourism agency; well-stored bottles keep for a very long time.', 'src': [t5it.BAS_T]},
+    'food': {'text': 'Roast meats and aged local cheeses such as Pecorino di Filiano and caciocavallo.', 'src': [t5it.IT_VUL]}, 'foods': ['meat', 'cheese'],
+    'try': [{'id': 'it-aglianico-del-vulture-superiore', 'why': 'The separate DOCG tier from the same volcanic slopes'}, {'id': 'it-taurasi', 'why': 'Aglianico in neighbouring Campania, aged for three years'}, {'id': 'it-aglianico-del-taburno', 'why': 'Aglianico from the limestone massif of Mount Taburno'}],
+    'producers': IT_OLD('Aglianico del Vulture', 'a Basilicata Region press release of 2019'),
+}
+C['it-vermentino-di-gallura'] = {
+    'checked': '2026-12-25', 'wine': 'Vermentino di Gallura', 'colour': 'White only (still, lightly fizzy, sparkling and passito)', 'grape': 'Vermentino',
+    'say': NW_NOSAY('Vermentino di Gallura', t5it.VG_HOME),
+    'taste': {'text': 'Straw yellow with greenish glints, turning golden in Superiore. Delicate flowers, ripe white fruit, Mediterranean herbs and a salty, mineral edge, often ending with a light almondy bitterness.', 'src': [t5it.VG_HOME, EU8(25254, 'Vermentino di Gallura'), t5it.IT_VG]},
+    'style': {'text': 'A crisp, mineral, dry-to-off-dry coastal white (min. 12% alcohol; 13% for Superiore). Superiore often rests on its yeast lees or in wood. Frizzante, Spumante, late-harvest and sweet Passito styles are also made.', 'src': [t5it.VG_HOME, t5it.VG_REG]},
+    'grapes': {'text': 'At least 95% Vermentino; up to 5% of other non-aromatic white grapes allowed in Sardinia may join it.', 'src': [t5it.VG_REG]},
+    'levels': {'text': 'Top Italian tier (DOCG), with base Vermentino di Gallura (min. 12% alcohol) and Superiore (lower yield, min. 13%), both released from 15 January after harvest, plus Frizzante, Spumante, Vendemmia Tardiva and Passito.', 'src': [t5it.VG_REG]},
+    'area': {'text': 'Gallura in north-east Sardinia, from sea level up to 500 m. Coarse sandy soils from weathered granite, warm Mediterranean weather with under 700 mm of rain a year, and constant sea winds.', 'src': [t5it.VG_HOME, t5it.VG_REG]},
+    'temp': WHITE_TEMP, 'glass': WHITE_GLASS, 'decant': NO_DEC9('Vermentino di Gallura'), 'age': NO_AGE9('Vermentino di Gallura'),
+    'food': {'text': 'Shellfish, molluscs, fish soups, roast fish and Gallura first courses; young bottles also work as an aperitif.', 'src': [t5it.IT_VG, t5it.VG_HOME]}, 'foods': ['seafood', 'pasta'],
+    'try': [{'id': 'it-vermentino-di-sardegna', 'why': 'Island-wide Vermentino DOC across Sardinia'}, {'id': 'it-cannonau-di-sardegna', 'why': 'Sardinia’s signature red wine'}, {'id': 'it-colli-di-luni', 'why': 'Vermentino on the mainland border of Liguria and Tuscany'}],
+    'producers': NO_TIERS8('Vermentino di Gallura'),
+}
+
 # Pages kept as a file: written straight into data/curated once, with no entry in this script (Prosecco, 10.153)
 for _f in sorted((ROOT / 'pipeline/config/curated_pages').glob('*.json')):
     assert _f.stem not in C, f'{_f.stem} is both a file and an entry here'
