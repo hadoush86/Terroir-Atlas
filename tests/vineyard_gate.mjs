@@ -164,6 +164,17 @@ const metaCache = new Map();
     ok(c.na && c.gdd_winkler === undefined && a.parcels < 5 && a.ha < 100 && ['gdd', 'hi', 'gst', 'rain', 'kop'].every(k => f[k] === undefined), `${id}: its climate must stay off`);
     ok(!s.model.modelled && Season.expertSummaryHTML(s).includes('left off'), `${id}: the season must say why only general months are shown`);
   }
+  // ta-v10-183: the season months of these areas rest on three open sources, and both modes must name all three
+  const NEED = ['https://doi.org/10.5281/zenodo.23961197', 'https://chelsa-climate.org/', 'https://www.openstreetmap.org/copyright'];
+  let credited = 0;
+  for (const id of Object.keys(OVER.areas)) {
+    const s = at(id, webRegions.get(id).xy, webRegions.get(id).c, Climate.vineyardClimate(id, OVER));
+    if (!s.model.modelled) continue;
+    credited++;
+    for (const [mode, list] of [['Beginner', s.begSources], ['Expert', s.sources]]) ok(NEED.every(u => list.some(x => x.url === u)), `${id}: ${mode} leaves out a source of the season months`);
+  }
+  ok(credited > 0, 'no area with worked-out season months was checked for its sources');
+  console.log(`  season sources named in both modes: ${credited} areas`);
   console.log(`  climate over the vineyards: ${Object.keys(OVER.areas).length} areas, ${Object.keys(OVER.off).length} left off`);
 }
 

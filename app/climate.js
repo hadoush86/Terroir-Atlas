@@ -5,8 +5,8 @@
 import { getJSON, tileBase } from './util.js';
 
 const READ = '2026-12-24';
-export const TERRACLIMATE_11 = { url: 'https://doi.org/10.5281/zenodo.23961197', title: 'TerraClimate v1.1 (Abatzoglou, Hegewisch, Yin and Kalashnikov 2026, Scientific Data; CC BY 4.0)', publisher: 'University of California Merced', accessed: READ };
-const SOURCES = [TERRACLIMATE_11,
+const TERRACLIMATE_11 = { url: 'https://doi.org/10.5281/zenodo.23961197', title: 'TerraClimate v1.1 (Abatzoglou, Hegewisch, Yin and Kalashnikov 2026, Scientific Data; CC BY 4.0)', publisher: 'University of California Merced', accessed: READ };
+export const VINEYARD_SOURCES = [TERRACLIMATE_11,
   { url: 'https://chelsa-climate.org/', title: 'CHELSA V2.1 monthly climatologies 1981–2010 (Karger et al. 2017, Sci Data 4:170122; CC BY 4.0)', publisher: 'WSL', accessed: READ },
   { url: 'https://www.openstreetmap.org/copyright', title: 'Vineyard parcels © OpenStreetMap contributors (ODbL 1.0), as released by Overture Maps on 16 December 2026', publisher: 'OpenStreetMap', accessed: READ }];
 const STATIONS = { url: 'https://www.meteoswiss.admin.ch/services-and-publications/applications/ext/climate-climsheet.html', title: 'Climate normals per station 1991–2020', publisher: 'MeteoSwiss', accessed: READ };
@@ -28,7 +28,7 @@ export function vineyardClimate(id, all) {
     koppen_na: 'Not available. A little more or less rain or winter warmth would change the type here, and neither could be confirmed',
     method: { gdd: 'Sum over the seven growing-season months of max(0, monthly mean − 10 °C) × days, worked out for each year', weighting: `averaged over the ${n(a.n)} vineyards mapped inside the official outline (${n(a.ha)} ha, ${n(a.m[0])} to ${n(a.m[2])} m, on average ${n(a.m[1])} m), larger vineyards counting more` },
     check: `the same method was compared with ${s.n} weather stations in and around the Swiss Alps: every season mean was within ${s.max} °C, and the heat sums within ${s.gdd} %.${/^ch-/.test(id) ? '' : ' No station in this area was checked.'} The two climate maps named under Dataset can’t confirm each other, because the first is built on the second`,
-    sources: [...SOURCES, STATIONS],
+    sources: [...VINEYARD_SOURCES, STATIONS],
   };
 }
 

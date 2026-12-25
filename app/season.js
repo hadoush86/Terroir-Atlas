@@ -5,7 +5,7 @@
 // Budbreak, harvest, autumn leaf colour, leaf fall, and winter pruning dates are explicitly
 // labelled as illustrative regional timing, not weather-station measurements.
 
-import { TERRACLIMATE_11 } from './climate.js';
+import { VINEYARD_SOURCES } from './climate.js';
 
 export const REF = { grape: 'Sauvignon blanc', flo: 1282, ver: 2528, sug: 2820 };
 
@@ -610,7 +610,7 @@ export function buildRegionSeason({ id, r, me, meta, gn, cu, typ }) {
   const holds = believable(worked) && (!cl?.margin_c || believable(model(tm.map(t => t - cl.margin_c), lat, iso)));
   const m = holds ? worked : illustrativeModel(lat, iso);
   if (cl?.na) m.why = cl.na; else if (worked && m !== worked) m.why = TOO_COLD;
-  const srcClimate = cl?.vineyards ? TERRACLIMATE_11 : SRC_TERRACLIMATE;
+  const srcClimate = cl?.vineyards ? VINEYARD_SOURCES : [SRC_TERRACLIMATE];
   const varieties = resolveGrapeColour({ reg: r, cu, typ, gn });
 
   // Strictly sourced landscape / training context notes (never invented)
@@ -632,8 +632,8 @@ export function buildRegionSeason({ id, r, me, meta, gn, cu, typ }) {
   const sources = [SRC_BBCH, SRC_TASKS];
   const begSources = [SRC_TASKS];
   if (m.modelled) {
-    sources.push(SRC_PARKER, srcClimate);
-    begSources.push(SRC_PARKER, srcClimate);
+    sources.push(SRC_PARKER, ...srcClimate);
+    begSources.push(SRC_PARKER, ...srcClimate);
   }
   if (r?.styles?.rules?.sources?.length) sources.push(...r.styles.rules.sources);
 
