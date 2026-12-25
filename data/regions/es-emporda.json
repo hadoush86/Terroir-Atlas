@@ -13,8 +13,18 @@
   "register_id": "PDO-ES-A1548",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the date of the national recognition (Spanish or regional order) is not in the sources loaded so far."
+   "value": 1975,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.doemporda.cat/ca/el-consell-regulador.html",
+     "title": "El Consell Regulador",
+     "publisher": "Consell Regulador DO Empordà",
+     "accessed": "2026-12-25",
+     "tier": "official"
+    }
+   ],
+   "note": "Created as Empordà-Costa Brava."
   },
   "governing_body": null,
   "eu_protection_date": "2009-08-01"
@@ -35,9 +45,8 @@
   "missing": [
    "boundary",
    "hierarchy",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "official_texts": {
@@ -251,5 +260,38 @@
    }
   ],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Greeks brought wine to this coast around the 6th century BC, through their colony of Empúries, which gave Empordà its name. In the Middle Ages vines grew around monasteries such as Sant Pere de Rodes. In 1879 phylloxera, an insect that kills vines, was found at Rabós. It ruined the trade, and the vineyard never grew back to its old size. Growers set up shared wineries around 1930. The official area dates from 1975, under the name Empordà-Costa Brava. New rules followed in 2006.",
+  "key_dates": [
+   {
+    "year": 1879,
+    "event": "Phylloxera is found at Rabós"
+   },
+   {
+    "year": 1975,
+    "event": "Empordà-Costa Brava becomes an official wine area"
+   },
+   {
+    "year": 2006,
+    "event": "New rules are approved"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.doemporda.cat/downloads_public.php?file=dossier-premsa-do-emporda_cat.pdf",
+    "title": "Press dossier of the DO Empordà",
+    "publisher": "Consell Regulador DO Empordà",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.doemporda.cat/ca/el-consell-regulador.html",
+    "title": "El Consell Regulador",
+    "publisher": "Consell Regulador DO Empordà",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   }
+  ]
  }
 }

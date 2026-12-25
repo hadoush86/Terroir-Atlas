@@ -13,8 +13,18 @@
   "register_id": "PDO-ES-A1128",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the date of the national recognition (Spanish or regional order) is not in the sources loaded so far."
+   "value": 1996,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ribeirasacra.org/datos-consejo-regulador/es",
+     "title": "Datos del Consejo Regulador",
+     "publisher": "Consejo Regulador D.O. Ribeira Sacra",
+     "accessed": "2026-12-25",
+     "tier": "official"
+    }
+   ],
+   "note": "Order of the Galician government of 3 September 1996."
   },
   "governing_body": null,
   "eu_protection_date": "2004-04-14"
@@ -35,9 +45,8 @@
   "missing": [
    "boundary",
    "hierarchy",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "official_texts": {
@@ -241,5 +250,34 @@
    }
   ],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "The vine probably came here with the Romans, says the council’s guide. In the Middle Ages Benedictine and above all Cistercian monks changed the way the land was farmed. The name goes back to a charter of 1124, which speaks of a place called “Rovoyra Sacrata”. The regional government of Galicia approved the official wine area on 3 September 1996.",
+  "key_dates": [
+   {
+    "year": 1124,
+    "event": "A charter names “Rovoyra Sacrata”"
+   },
+   {
+    "year": 1996,
+    "event": "Ribeira Sacra becomes an official wine area"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ribeirasacra.org/media/documentos/guia_Rs_2016_web.pdf",
+    "title": "Guide: the taste of a landscape (2016)",
+    "publisher": "Consejo Regulador D.O. Ribeira Sacra",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   },
+   {
+    "url": "https://ribeirasacra.org/datos-consejo-regulador/es",
+    "title": "Datos del Consejo Regulador",
+    "publisher": "Consejo Regulador D.O. Ribeira Sacra",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   }
+  ]
  }
 }

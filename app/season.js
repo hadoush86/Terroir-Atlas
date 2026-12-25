@@ -483,9 +483,7 @@ export function resolveGrapeColour({ reg, cu, typ, gn }) {
   let illustrative = false;
 
   if (listFromCurated.length) {
-    let matched = listFromCurated.map(n => findGrapeColourByName(n, names)).filter(x => x?.colour);
-    // Swartland names Shiraz first, but its vineyard has been drawn with Chenin blanc: changing the drawing waits for the owner's word (ta-v10-183).
-    if (cu.id === 'za-swartland') matched = matched.filter(x => x.name !== 'Syrah');
+    const matched = listFromCurated.map(n => findGrapeColourByName(n, names)).filter(x => x?.colour);
     if (matched.length) {
       primary = { colour: matched[0].colour, name: matched[0].name };
       basis = `Lead grape named by regional wine body (${listFromCurated.slice(0, 3).join(', ')})`;

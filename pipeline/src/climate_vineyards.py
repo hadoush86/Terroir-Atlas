@@ -22,6 +22,9 @@ def facet(rid, f, src):
                 else: del f[k]   # rain is never given here, a Köppen type only where the errors can't change it
 
 
+    elif rid in src['official_rain']: f.pop('rain', None)   # the wine body gives another rain figure, shown first on the page
+
+
 def main():
     src = load()
     st = src['stations']
@@ -32,6 +35,7 @@ def main():
            'areas': {i: {'v': [[a[k], a[k + '_sd']] for k in ('gst_c', 'gdd_winkler', 'huglin')], 'k': a['koppen'],
                          't': a['monthly_tmean_c'], 'n': a['parcels'], 'ha': round(a['ha']), 'm': a['altitude_m']}
                      for i, a in src['areas'].items()},
+           'rain_official': {i: [r['text'], r['publisher'], r['title'], r['url'], r['accessed']] for i, r in src['official_rain'].items()},
            'off': {i: [a['parcels'], a['ha']] for i, a in src['left_off'].items()}}
     (WEB / 'climate.json').write_text(json.dumps(out, ensure_ascii=False, separators=(',', ':')), 'utf8')
     raw = (WEB / 'facets.json').read_text('utf8')

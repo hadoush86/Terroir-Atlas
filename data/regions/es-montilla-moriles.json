@@ -35,9 +35,8 @@
   "missing": [
    "boundary",
    "hierarchy",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "official_texts": {
@@ -221,5 +220,39 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Wines from this area were sold as Montilla from the middle of the 19th century. The Madrid Agreement of 1891 began to give the name protection. In 1912 the town of Zapateros took the name Moriles, which wine lovers already knew. Spain’s Wine Statute of 1932 protected both names by law. The civil war delayed the council, which began to work in December 1944. Its rules were approved in October 1945.",
+  "key_dates": [
+   {
+    "year": 1891,
+    "event": "The Madrid Agreement begins to protect the name"
+   },
+   {
+    "year": 1912,
+    "event": "The town of Zapateros becomes Moriles"
+   },
+   {
+    "year": 1932,
+    "event": "The Wine Statute protects both names"
+   },
+   {
+    "year": 1944,
+    "event": "The council begins its work"
+   },
+   {
+    "year": 1945,
+    "event": "The first rules are approved"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.montillamoriles.es/en/regulating-council/history/",
+    "title": "History of the council",
+    "publisher": "Consejo Regulador de la D.O.P. Montilla-Moriles",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   }
+  ]
  }
 }

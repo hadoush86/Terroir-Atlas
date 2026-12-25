@@ -46,9 +46,8 @@
   "missing": [
    "boundary",
    "hierarchy",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "official_texts": {
@@ -237,5 +236,48 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Garnacha is first recorded in Navarra in 1746. It became important late in the 19th century, because it stood up well to powdery mildew, a disease of the vine. Until the 1980s the area was best known for its rosé. Then growers planted Chardonnay, Cabernet Sauvignon and Merlot, and pulled out many old Garnacha vines. Today some of the old Garnacha vineyards are being brought back, for example around San Martín de Unx.",
+  "key_dates": [
+   {
+    "year": 1746,
+    "event": "First written record of Garnacha in Navarra"
+   },
+   {
+    "year": 1986,
+    "event": "The name is protected in the European Union"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://navarrawine.com/en/d-o-navarra/",
+    "title": "D.O. Navarra",
+    "publisher": "Consejo Regulador D.O. Navarra",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.foodswinesfromspain.com/en/wine/articles/2025/april/best-spanish-garnacha-wines",
+    "title": "Spanish Garnacha",
+    "publisher": "Foods and Wines from Spain (ICEX)",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.foodswinesfromspain.com/content/icex-foodswines/en/wine/regions/green-spain/navarra-do.html",
+    "title": "Navarra DO",
+    "publisher": "Foods and Wines from Spain (ICEX)",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-ES-A0127",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   }
+  ]
  }
 }

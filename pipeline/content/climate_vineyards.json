@@ -1,5 +1,5 @@
 {
- "what": "Climate averages 1991 to 2020 over the mapped vineyards of 80 areas whose earlier averages took in mountains or cold land without vines.",
+ "what": "Climate averages 1991 to 2020 over the mapped vineyards of 81 areas whose earlier averages took in mountains or cold land without vines.",
  "method": "TerraClimate v1.1 (squares of about 4 km) for each year 1991 to 2020. In every square with vineyards the monthly temperatures were moved by the difference that CHELSA V2.1 (squares of about 1 km, the map TerraClimate v1.1 is built on) gives between the vineyards and the whole square. Squares are weighted by the vineyard area in them. Worked out by pipeline/checks/climate_vineyards_calc.py. Areas with fewer than 5 mapped parcels and under 100 ha are left off. A Köppen type is given only where it stays the same with 30 % less and 20 % more rain, with the whole year 0.7 °C cooler or warmer, and with the three coldest months 2 °C cooler or warmer, because winter months were not compared with the stations.",
  "read": "2026-12-24",
  "stations": [
@@ -158,6 +158,20 @@
    "parcels": 6,
    "ha": 70.8,
    "altitude_m": [2499, 2521, 2542]
+  },
+  "ar-cafayate": {
+   "gst_c": 19.4,
+   "gst_c_sd": 0.5,
+   "gdd_winkler": 1992,
+   "gdd_winkler_sd": 97,
+   "huglin": 2202,
+   "huglin_sd": 103,
+   "koppen": null,
+   "monthly_tmean_c": [20.4, 19.7, 19.2, 18.0, 15.7, 14.3, 13.3, 14.9, 16.2, 18.4, 19.5, 20.5],
+   "squares": 26,
+   "parcels": 183,
+   "ha": 2603.1,
+   "altitude_m": [1556, 1637, 1968]
   },
   "ar-calingasta": {
    "gst_c": 18.1,
@@ -1162,5 +1176,35 @@
     "worked_out_mm": 1348
    }
   ]
+ },
+ "official_rain": {
+  "ar-cafayate": {
+   "text": "About 186 mm a year",
+   "publisher": "Wines of Argentina",
+   "title": "Province of Salta: region sheet",
+   "url": "https://api.winesofargentina.org/uploads/web/regiones/norte/salta/pdf/PROVINCE-SALTA-ENG.pdf",
+   "accessed": "2026-12-25"
+  },
+  "us-los-carneros": {
+   "text": "About 25 inches (64 cm) a year",
+   "publisher": "Carneros Wine Alliance",
+   "title": "Technical information",
+   "url": "https://www.carneros.com/technical-info",
+   "accessed": "2026-12-25"
+  },
+  "us-red-mountain": {
+   "text": "About 5 to 6 inches (13 to 15 cm) a year",
+   "publisher": "Washington State Wine Commission",
+   "title": "Red Mountain AVA",
+   "url": "https://www.washingtonwine.org/resource/red-mountain/",
+   "accessed": "2026-12-25"
+  },
+  "us-santa-lucia-highlands": {
+   "text": "About 10 to 12 inches (25 to 30 cm) a year",
+   "publisher": "Santa Lucia Highlands Wine Artisans",
+   "title": "Climate, wind and geography",
+   "url": "https://www.santaluciahighlands.com/about/climate",
+   "accessed": "2026-12-25"
+  }
  }
 }

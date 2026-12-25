@@ -13,8 +13,18 @@
   "register_id": "PDO-PT-A1457",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1907,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://vinhosdesetubal.pt/en/region/setubal-peninsula/",
+     "title": "The Setúbal Peninsula",
+     "publisher": "Comissão Vitivinícola Regional da Península de Setúbal (CVRPS)",
+     "accessed": "2026-12-25",
+     "tier": "official"
+    }
+   ],
+   "note": "Marked out by law as a wine area."
   },
   "governing_body": null,
   "eu_protection_date": "1991-12-24",
@@ -43,12 +53,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -221,5 +228,30 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Nobody knows when the Moscatel grape first came here. The growers’ body thinks that Phoenicians and Greeks, who traded on the Sado river, helped wine to spread. It says that Richard II of England was a frequent buyer in the second half of the 14th century, and that Louis XIV served the wine at Versailles. In the 15th and 16th centuries it sailed to India. Some barrels came home again after months in the heat and tasted better for it. Such wines are called “Torna Viagem”, the return journey. The area was marked out by law in 1907.",
+  "key_dates": [
+   {
+    "year": 1907,
+    "event": "Setúbal becomes an official wine area, the second oldest in Portugal"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://vinhosdapeninsuladesetubal.org/en/moscatel-de-setubal/origin/",
+    "title": "Moscatel de Setúbal: origin",
+    "publisher": "Comissão Vitivinícola Regional da Península de Setúbal (CVRPS)",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   },
+   {
+    "url": "https://vinhosdesetubal.pt/en/region/setubal-peninsula/",
+    "title": "The Setúbal Peninsula",
+    "publisher": "Comissão Vitivinícola Regional da Península de Setúbal (CVRPS)",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   }
+  ]
  }
 }

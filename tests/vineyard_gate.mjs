@@ -149,7 +149,7 @@ const metaCache = new Map();
   // Climate over the vineyards only (ta-v10-182): the old averages of these areas must not come back anywhere
   const src = JSON.parse(fs.readFileSync(path.join(ROOT, 'pipeline/content/climate_vineyards.json'), 'utf8')), facets = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/web/facets.json'), 'utf8'));
   const named = [...Object.keys(OVER.areas), ...Object.keys(OVER.off)];
-  ok(named.length === 80 && new Set(named).size === 80 && named.every(i => webRegions.has(i)), `80 areas must be corrected or left off, found ${named.length}`);
+  ok(named.length === 81 && new Set(named).size === 81 && named.every(i => webRegions.has(i)), `81 areas must be corrected or left off, found ${named.length}`);
   ok(Climate.vineyardClimate('fr-bordeaux', OVER) === null, 'an area that is not on the list must keep its own climate');
   for (const [id, a] of Object.entries(src.areas)) {
     const c = Climate.vineyardClimate(id, OVER), f = facets[id];
@@ -164,6 +164,14 @@ const metaCache = new Map();
     ok(c.na && c.gdd_winkler === undefined && a.parcels < 5 && a.ha < 100 && ['gdd', 'hi', 'gst', 'rain', 'kop'].every(k => f[k] === undefined), `${id}: its climate must stay off`);
     ok(!s.model.modelled && Season.expertSummaryHTML(s).includes('left off'), `${id}: the season must say why only general months are shown`);
   }
+  // ta-v10-185: where a wine body gives another rain figure than the climate maps, the page shows the wine body's first and names it
+  for (const [id, r] of Object.entries(src.official_rain)) {
+    const o = Climate.officialRain(id, OVER);
+    ok(o && o.text.startsWith(r.text) && o.text.includes(r.publisher) && o.source.url === r.url && facets[id].rain === undefined, `${id}: the official rain figure is not shown, or the Filter still uses the other one`);
+    const guide = JSON.stringify(readJSON(`data/regions/${id}.json`));
+    for (const n of r.text.match(/\d+/g)) ok(guide.includes(n), `${id}: the rain figure ${n} is not in the text of the page`);
+  }
+  ok(!Climate.vineyardClimate('ar-cafayate', OVER).cross_check && Climate.vineyardClimate('ar-cafayate', OVER).rain_official, 'ar-cafayate: the rain averages over the mountains came back');
   // ta-v10-183: the season months of these areas rest on three open sources, and both modes must name all three
   const NEED = ['https://doi.org/10.5281/zenodo.23961197', 'https://chelsa-climate.org/', 'https://www.openstreetmap.org/copyright'];
   let credited = 0;
@@ -180,7 +188,7 @@ const metaCache = new Map();
 
 {
   // ta-v10-183: names written as the area writes them (Shiraz, Semillon, Cinsault) must find their grape, and the row takes the first one named
-  const LEAD = { 'au-heathcote': 'Syrah', 'au-great-southern': 'Syrah', 'au-barossa-valley': 'Syrah', 'za-swartland': 'Chenin blanc', 'au-hunter-valley': 'Sémillon', 'za-franschhoek-valley-franschhoek': 'Sémillon' };
+  const LEAD = { 'au-heathcote': 'Syrah', 'au-great-southern': 'Syrah', 'au-barossa-valley': 'Syrah', 'za-swartland': 'Syrah', 'au-hunter-valley': 'Sémillon', 'za-franschhoek-valley-franschhoek': 'Sémillon' };
   for (const [id, want] of Object.entries(LEAD)) {
     const row = Season.resolveGrapeColour({ reg: readJSON(`data/regions/${id}.json`), cu: readJSON(`data/curated/${id}.json`), typ: null, gn });
     ok(row.varietyName === want, `${id}: the vineyard row shows ${row.varietyName}, expected ${want}`);

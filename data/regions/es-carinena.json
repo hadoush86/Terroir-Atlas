@@ -13,8 +13,18 @@
   "register_id": "PDO-ES-A0043",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the date of the national recognition (Spanish or regional order) is not in the sources loaded so far."
+   "value": 1932,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://carinenawines.com/en/history/",
+     "title": "History",
+     "publisher": "Consejo Regulador D.O.P. Cariñena",
+     "accessed": "2026-12-25",
+     "tier": "official"
+    }
+   ],
+   "note": "One of the first official wine areas in Spain."
   },
   "governing_body": null,
   "eu_protection_date": "1989-10-07"
@@ -35,9 +45,8 @@
   "missing": [
    "boundary",
    "hierarchy",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "official_texts": {
@@ -228,5 +237,42 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "People grew vines here in the 3rd century BC, and later the Romans did so around the town of Carae. When King Philip II came in 1585, the town welcomed him with two fountains of wine, one red and one white. A local law of 1696, the Statute of the Vine, set rules for planting. The French traveller Alexandre de Laborde praised the wine, “known by the name of Garnacha”, in 1809. A railway to Zaragoza opened in 1887. In 1932 Cariñena became one of the first official wine areas in Spain, and it is the oldest in Aragon.",
+  "key_dates": [
+   {
+    "year": 1585,
+    "event": "Two fountains of wine for King Philip II"
+   },
+   {
+    "year": 1696,
+    "event": "The Statute of the Vine sets rules for planting"
+   },
+   {
+    "year": 1887,
+    "event": "The railway to Zaragoza opens"
+   },
+   {
+    "year": 1932,
+    "event": "Cariñena becomes an official wine area"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://carinenawines.com/en/history/",
+    "title": "History",
+    "publisher": "Consejo Regulador D.O.P. Cariñena",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.foodswinesfromspain.com/en/wine/articles/2023/may/aragon-wines-carinena-calatayud-campo-de-borja-somontano",
+    "title": "Aragón: Cariñena, Calatayud, Campo de Borja and Somontano",
+    "publisher": "Foods and Wines from Spain (ICEX)",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   }
+  ]
  }
 }

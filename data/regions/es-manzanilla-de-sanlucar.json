@@ -40,9 +40,8 @@
   "missing": [
    "boundary",
    "hierarchy",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "official_texts": {
@@ -187,5 +186,41 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "The council that watches over the wine gives no founding date for Manzanilla. In the past the grapes came mostly from the vineyards around Sanlúcar itself. Today they may come from the whole sherry area, but the wine must age in Sanlúcar. Late in the 20th century fashion asked for a very pale, light Manzanilla. The European Union has protected the name since 1986. In October 2022 the regional government set a minimum age of seven years for “Manzanilla Pasada”, the longer-aged kind.",
+  "key_dates": [
+   {
+    "year": 1986,
+    "event": "The name is protected in the European Union"
+   },
+   {
+    "year": 2022,
+    "event": "Manzanilla Pasada must be at least seven years old"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.sherry.wine/news/jerez-dedicates-its-grape-harvest-festival-sanlucar-home-manzanilla-sherry-part-2",
+    "title": "Sanlúcar, home of Manzanilla, part 2",
+    "publisher": "Consejo Regulador Jerez-Xérès-Sherry and Manzanilla",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.sherry.wine/recent-regulatory-changes",
+    "title": "Recent regulatory changes",
+    "publisher": "Consejo Regulador Jerez-Xérès-Sherry and Manzanilla",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-ES-A1482",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   }
+  ]
  }
 }

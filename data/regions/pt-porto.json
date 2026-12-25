@@ -53,12 +53,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -452,5 +449,43 @@
    ],
    "checked": "2026-12-23"
   }
- ]
+ ],
+ "history": {
+  "text": "A customs record of 1678 is the first to use the name “vinho do Porto”, though sales were already growing. The Methuen Treaty of 1703 lowered the duty on Portuguese wine in England, and trade with British merchants became steady. On 10 September 1756 a state company, the Companhia, was created to set the rules for the vineyards of the Alto Douro. Phylloxera, an insect that kills vines, arrived around 1863 and ruined many vineyards. A reform in 1907 and 1908 set new limits for the region and named the ports from which the wine could leave. The Port wine institute dates from 1933.",
+  "key_dates": [
+   {
+    "year": 1678,
+    "event": "First record of the name “vinho do Porto”"
+   },
+   {
+    "year": 1703,
+    "event": "The Methuen Treaty helps sales in England"
+   },
+   {
+    "year": 1756,
+    "event": "The Companhia is created to rule the vineyards"
+   },
+   {
+    "year": 1933,
+    "event": "The Port wine institute is founded"
+   },
+   {
+    "year": 2001,
+    "event": "UNESCO lists the Douro as World Heritage"
+   },
+   {
+    "year": 2003,
+    "event": "The present institute, IVDP, is created"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.ivdp.pt/pt/vinhos/vinhos-do-porto/historia/",
+    "title": "Vinhos do Porto: história",
+    "publisher": "Instituto dos Vinhos do Douro e do Porto (IVDP)",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   }
+  ]
+ }
 }

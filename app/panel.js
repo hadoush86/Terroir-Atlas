@@ -265,6 +265,16 @@ function koppenBorder(cl) {
   return `<p class="note">Borderline climate type: the coldest month averages ${t} °C. With the 0 °C boundary used here (Beck et al. 2018) that makes it ${esc(cl.koppen)}; with Köppen's original −3 °C boundary it would be ${esc('C' + cl.koppen.slice(1))}.</p>`;
 }
 
+/** Rain: the wine body's own figure comes first where the climate map says something else, and the map's figure says what it covers. */
+function rainRows(cl) {
+  const o = cl.rain_official;
+  if (cl.rain_na) return `<dt>Rain</dt><dd${o ? '' : ' class="na"'}>${o ? `${esc(o.text)}. ` : ''}${esc(cl.rain_na)}</dd>`;
+  if (o) return `<dt>Rain, annual</dt><dd>${esc(o.text)}</dd>
+      <dt>Rain, map average</dt><dd>${fmt(cl.rain_annual_mm)} mm a year, ${fmt(cl.rain_gs_mm)} mm in the growing season. This is an average of map squares of about 4 km over the whole area inside the outline, not a measurement in the vineyards, so it differs from the figure above</dd>`;
+  return `<dt>Rain, annual</dt><dd>${fmt(cl.rain_annual_mm)} mm</dd>
+      <dt>Rain, growing season</dt><dd>${fmt(cl.rain_gs_mm)} mm</dd>`;
+}
+
 function climateBlock(cl, heading = 'h3') {
   if (cl.na) return `<${heading}>Climate</${heading}>\n    <p class="note na">Not available. ${esc(cl.na)}</p>`;
   const x = cl.cross_check;
@@ -277,12 +287,11 @@ function climateBlock(cl, heading = 'h3') {
       <dt>Winkler GDD</dt><dd>${fmt(cl.gdd_winkler)} (σ ${fmt(cl.interannual_sd?.gdd_winkler)})${winkler(cl.gdd_winkler) ? `, ${winkler(cl.gdd_winkler)}` : ''}</dd>
       <dt>Huglin index</dt><dd>${fmt(cl.huglin)} (σ ${fmt(cl.interannual_sd?.huglin)})${huglinCls(cl.huglin) ? `, ${huglinCls(cl.huglin)} (Tonietto &amp; Carbonneau 2004)` : ''}</dd>
       <dt>Validation</dt><dd>${esc(cl.check || ({ unvalidated: 'one dataset, not compared with a second', cross_checked_agree: 'cross-checked, datasets agree', disagreement: 'datasets disagree' })[cl.review?.status] || cl.review?.status || '—')}</dd>
-      ${cl.rain_na ? `<dt>Rain</dt><dd class="na">${esc(cl.rain_na)}</dd>` : `<dt>Rain, annual</dt><dd>${fmt(cl.rain_annual_mm)} mm</dd>
-      <dt>Rain, growing season</dt><dd>${fmt(cl.rain_gs_mm)} mm</dd>`}
+      ${rainRows(cl)}
       <dt>Köppen</dt>${cl.koppen ? `<dd>${esc(cl.koppen)} (${esc(KOPPEN[cl.koppen] || '?')})</dd>` : `<dd class="na">${esc(cl.koppen_na || 'Not available')}</dd>`}
       <dt>Dataset</dt><dd>${esc(cl.dataset)}</dd>
       <dt>Weighting</dt><dd>${esc(cl.method?.weighting || '')}</dd>
-      ${x ? `<dt>Cross-check</dt><dd>${esc(x.dataset)}: GDD ${fmt(x.gdd_winkler)}, Huglin ${fmt(x.huglin)}, rain ${fmt(x.rain_annual_mm)} mm
+      ${x ? `<dt>Cross-check</dt><dd>${esc(x.dataset)}: GDD ${fmt(x.gdd_winkler)}, Huglin ${fmt(x.huglin)}, rain ${fmt(x.rain_annual_mm)} mm${cl.rain_official ? ' (map average)' : ''}
         (${x.flags.length ? 'disagrees' : 'agrees'})</dd>` : ''}
     </dl>
     ${flags.map(f => `<p class="flag">${escN(f)}</p>`).join('')}
@@ -1196,7 +1205,7 @@ function legendBase(layers, meta, id) {
 }
 
 /** Release shown in Settings; keep equal to VERSION in sw.js (tests/version.mjs checks it). */
-export const APP_VERSION = 'ta-v10-184';
+export const APP_VERSION = 'ta-v10-185';
 
 export function aboutHTML(themePref = 'system') {
   const seg = [['system', 'System'], ['light', 'Light'], ['dark', 'Dark']]
@@ -1221,9 +1230,9 @@ export function aboutHTML(themePref = 'system') {
   <li>Rivers, towns, roads and country borders on the map © OpenStreetMap contributors (ODbL 1.0), © OpenMapTiles, served by OpenFreeMap.</li>
   <li>Map engine: MapLibre GL JS (BSD 3-Clause).</li>
   <li>ISRIC SoilGrids 2.0 (CC BY 4.0).</li>
-  <li>Climate: TerraClimate (Abatzoglou et al. 2018, CC0); for 68 areas averaged over their vineyards, TerraClimate v1.1 (Abatzoglou et al. 2026, CC BY 4.0); CHELSA V2.1 (Karger et al. 2017, CC BY 4.0). Weather station averages used as a check: MeteoSwiss.</li>
+  <li>Climate: TerraClimate (Abatzoglou et al. 2018, CC0); for 69 areas averaged over their vineyards, TerraClimate v1.1 (Abatzoglou et al. 2026, CC BY 4.0); CHELSA V2.1 (Karger et al. 2017, CC BY 4.0). Weather station averages used as a check: MeteoSwiss.</li>
   <li class="expert-only">3D study growing season (Expert only): seven principal BBCH grapevine stages (codes 00–97) from Lorenz et al. (1995), Australian Journal of Grape and Wine Research 1(2):100–103 (doi 10.1111/j.1755-0238.1995.tb00085.x) and Meier (ed., 2018), BBCH Monograph (Julius Kühn-Institut); modelled flowering, véraison and 200 g/L sugar dates from the GFV and GSR models in Parker et al. (2020), OENO One 54(4) (doi 10.20870/oeno-one.2020.54.4.3861), run on TerraClimate 1991–2020 normals (Southern Hemisphere uses an explicit six-month offset); annual vineyard tasks summarised from Comité Interprofessionnel du Vin de Champagne, “The vine growth cycle and tasks in the vineyard”. Budbreak, harvest, autumn leaf colour, leaf fall, winter pruning and the 3D trellis row are illustrative, not a scan of a specific parcel.</li>
-  <li>Vineyard parcels © OpenStreetMap contributors, ODbL 1.0; for the climate of 68 areas as released by the Overture Maps Foundation.</li>
+  <li>Vineyard parcels © OpenStreetMap contributors, ODbL 1.0; for the climate of 69 areas as released by the Overture Maps Foundation.</li>
   <li>Appellations: European Commission eAmbrosia; EU PDO boundaries from Candiago et al. 2022 (Sci Data, CC0); IPONZ New Zealand GI register and boundary data.</li>
   <li>Commune maps (Champagne and Burgundy, Expert only): Maps © Vitaceae Observatory (vitaceae.fr), CC BY 4.0 — commune maps of lieux-dits, relief, hillside profiles, geology and natural areas (https://vitaceae.fr/en/observatory/, https://creativecommons.org/licenses/by/4.0/).</li>
   <li>Statistics: OIV (International Organisation of Vine and Wine).</li>

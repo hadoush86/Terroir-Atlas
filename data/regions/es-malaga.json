@@ -35,9 +35,8 @@
   "missing": [
    "boundary",
    "hierarchy",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "official_texts": {
@@ -220,5 +219,37 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Wine has been one of Málaga’s main products since the Phoenicians, says the rule book of the area. For centuries the name stood for sweet, fortified wine from Moscatel and Pedro Ximénez grapes. The European Union has protected it since 1986. A newer name, Sierras de Málaga, covers the lighter wines of the same land.",
+  "key_dates": [
+   {
+    "year": 1986,
+    "event": "The name is protected in the European Union"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/27145",
+    "title": "Technical file Málaga",
+    "publisher": "European Commission, DG AGRI (eAmbrosia)",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.foodswinesfromspain.com/en/wine/regions/andalusia/malaga---sierras-de-malaga-do",
+    "title": "Málaga and Sierras de Málaga DO",
+    "publisher": "Foods and Wines from Spain (ICEX)",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   },
+   {
+    "url": "https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/",
+    "title": "eAmbrosia single document PDO-ES-A1481",
+    "publisher": "European Commission, eAmbrosia (EU geographical indications register)",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   }
+  ]
  }
 }
