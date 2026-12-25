@@ -5028,7 +5028,7 @@ C['es-ribeira-sacra'] = {
     'taste': {'text': 'Reds: cherry-red, with ripe fruit, minerals and a leafy touch. Whites sold as Súmmum: fruit, tropical notes and fresh grass.', 'src': [EU8(29166, 'Ribeira Sacra')]},
     'style': {'text': 'Fruity reds with light acidity and light, soft tannin. They come from very steep terraces, a way of growing vines that is called “heroic”.', 'src': [EU8(29166, 'Ribeira Sacra')]},
     'grapes': {'text': 'Red Mencía is by far the most planted grape. Godello is one of the whites. Most of the grapes are native to the area.', 'src': [t5i.RS_G, EU8(29166, 'Ribeira Sacra')]},
-    'levels': {'text': '“Súmmum” means at least 85% of the main grapes. Other reds need at least 70% Mencía. “Barrica” means at least six months in oak for reds and three for whites.', 'src': [t5i.RS_P]},
+    'levels': {'text': '“Súmmum” means at least 85% of the main grapes. Other reds need at least 70% Mencía. “Barrica” means at least six months in oak for reds and three for whites. This is the rule book of 2020. The text on the EU register, shown further down, is older: there the 70% covers six red grapes together.', 'src': [t5i.RS_P]},
     'area': {'text': 'In Galicia, in north-west Spain, along the Miño and Sil rivers. Vines grow on terraces on slopes that can be almost vertical, over granite and slate that drain well. It rains about 900 mm a year in the Miño valley and 700 mm in the Sil valley.', 'src': [t5i.RS_D, t5i.RS_G]},
     'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': DEC('mencia', 'godello'), 'age': AGE('mencia', 'godello'),
     'food': {'text': 'A chilled Mencía with tomato salad. Spanish Godello in general goes with roast chicken.', 'src': [t5i.FW_CHEAT, t5i.FW_12]},
