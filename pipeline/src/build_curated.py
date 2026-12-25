@@ -5001,7 +5001,7 @@ C['es-navarra'] = {
     'style': {'text': 'Long known for rosé, most of it from Garnacha: the juice runs off the skins after a short time together. Today more than half of the wine is red. The wines are fresh, with medium to high acidity.', 'src': [t5i.NA_D, t5i.NA_F, EU8(27552, 'Navarra')]},
     'grapes': {'text': 'Red grapes make up 83% of the harvest. Tempranillo and Garnacha together are 68% of the red. Chardonnay is 45% of the white. Cabernet Sauvignon and Merlot came in the 1980s.', 'src': [t5i.NA_F, t5i.NA_D]},
     'levels': {'text': 'One official wine area (DO). It is split into smaller zones, and Garnacha grows well in all of them. The checked pages give no ranking.', 'src': [t5i.NA_D]},
-    'area': {'text': 'In northern Spain, at around 400 m. Atlantic, continental and Mediterranean weather meet here, and rain is about 400 to 550 mm a year. The soils are limy, with stones and clay. A cold, dry wind blows across the vines.', 'src': [t5i.FW_NA, EU8(27552, 'Navarra')]},
+    'area': {'text': 'In northern Spain, at around 400 m. Atlantic, continental and Mediterranean weather meet here, and rain averages 400 to 500 mm a year. The soils are limy, with stones and clay. A cold, dry wind blows across the vines.', 'src': [t5i.FW_NA, EU8(27552, 'Navarra')]},
     'temp': {'text': 'General guide by style: whites and rosés 10–12 °C, fuller whites 12–14 °C; reds 16–17 °C.', 'general': True, 'src': [BIVB_TEMP]}, 'glass': MIX_GLASS9, 'decant': DEC('grenache', 'tempranillo', 'chardonnay', names={'grenache': 'Garnacha'}), 'age': AGE('grenache', 'tempranillo', 'chardonnay', names={'grenache': 'Garnacha'}),
     'food': {'text': 'Garnacha rosé with a pasta salad.', 'src': [t5i.FW_CHEAT]},
     'foods': ['pasta'],
