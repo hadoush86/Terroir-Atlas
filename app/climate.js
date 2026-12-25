@@ -27,7 +27,7 @@ export function vineyardClimate(id, all) {
     rain_na: `Not available. Checked against official weather stations, the same method gave ${all.rain.map(([p, x]) => `${x}% too much rain in ${p}`).join(' and ')}, so no rain figure is shown here`,
     koppen_na: 'Not available. A little more or less rain or winter warmth would change the type here, and neither could be confirmed',
     method: { gdd: 'Sum over the seven growing-season months of max(0, monthly mean − 10 °C) × days, worked out for each year', weighting: `averaged over the ${n(a.n)} vineyards mapped inside the official outline (${n(a.ha)} ha, ${n(a.m[0])} to ${n(a.m[2])} m, on average ${n(a.m[1])} m), larger vineyards counting more` },
-    check: `the same method was compared with ${s.n} weather stations in and around the Swiss Alps: every season mean was within ${s.max} °C, and the heat sums within ${s.gdd} %.${/^ch-/.test(id) ? '' : ' No station in this area was checked.'} The two maps are not independent, because the first is built on the second`,
+    check: `the same method was compared with ${s.n} weather stations in and around the Swiss Alps: every season mean was within ${s.max} °C, and the heat sums within ${s.gdd} %.${/^ch-/.test(id) ? '' : ' No station in this area was checked.'} The two climate maps named under Dataset can’t confirm each other, because the first is built on the second`,
     sources: [...SOURCES, STATIONS],
   };
 }
