@@ -158,6 +158,7 @@ const metaCache = new Map();
     ok(c.rain_annual_mm === undefined && c.rain_na && f.rain === undefined, `${id}: rain is not confirmed and must stay off`);
     ok((f.gdd === undefined || f.gdd === a.gdd_winkler) && (f.gst === undefined || f.gst === a.gst_c) && (f.hi === undefined || f.hi === a.huglin) && (f.kop === undefined || f.kop === a.koppen), `${id}: the Filter shows another figure than the page`);
   }
+  ok(Object.values(src.areas).filter(a => a.koppen).every(a => { const c = Math.min(...a.monthly_tmean_c); return /^B/.test(a.koppen) || (/^C/.test(a.koppen) && c - 2 > 0); }), 'a climate type is given although its winter is too close to the limit');
   for (const [id, a] of Object.entries(src.left_off)) {
     const c = Climate.vineyardClimate(id, OVER), f = facets[id], s = at(id, webRegions.get(id).xy, webRegions.get(id).c, c);
     ok(c.na && c.gdd_winkler === undefined && a.parcels < 5 && a.ha < 100 && ['gdd', 'hi', 'gst', 'rain', 'kop'].every(k => f[k] === undefined), `${id}: its climate must stay off`);

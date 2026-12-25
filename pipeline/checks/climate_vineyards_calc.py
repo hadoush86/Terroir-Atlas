@@ -10,7 +10,7 @@ In every TerraClimate square with vineyards the monthly temperatures are moved b
 vineyards and the whole square; squares are weighted by the vineyard area in them. TerraClimate v1.1 is built on CHELSA, so the
 two are not independent: the only outside check is the comparison with weather stations. Rain is not published: moved the same
 way it came out far above two of the three stations read (rain_check), and a Köppen type is given only where it is the same
-with 30 % less and 20 % more rain.
+with 30 % less and 20 % more rain, 0.7 °C more or less all year and 2 °C more or less in the three coldest months.
 
 Usage: WORK=/some/empty/folder python climate_vineyards_calc.py parcels|grids|altitude|write
 """
@@ -226,7 +226,10 @@ def average(i):
             acc = [x * w + (z if acc else 0) for x, z in zip(row, acc or row)]; used += w; n += 1
     assert abs(used / w1.sum() - 1) < 1e-6, f'{i}: vineyards lost at the edge'
     gst, gdd, hug, t, rain = [x / used for x in acc]; t = [round(float(x), 1) for x in t]; full = lambda x: int(round(float(x)))
-    kinds = {C.koppen(t, rain * k, f['lat_ref']) for k in (.7, .8, .9, 1, 1.1, 1.2)}
+    # A type is given only where it stays the same with 30 % less to 20 % more rain, 0.7 °C cooler or warmer all year, and the
+    # three coldest months 2 °C cooler or warmer: winter months were not compared with the stations.
+    cold = np.isin(np.arange(12), np.argsort(t)[:3])
+    kinds = {C.koppen(np.array(t) + d + cold * c, rain * k, f['lat_ref']) for k in (.7, .8, .9, 1, 1.1, 1.2) for d, c in ((0, 0), (-.7, 0), (.7, 0), (0, -2), (0, 2))}
     return {'gst_c': round(float(gst.mean()), 1), 'gst_c_sd': round(float(gst.std()), 1), 'gdd_winkler': full(gdd.mean()), 'gdd_winkler_sd': full(gdd.std()),
             'huglin': full(hug.mean()), 'huglin_sd': full(hug.std()), 'koppen': kinds.pop() if len(kinds) == 1 else None, 'monthly_tmean_c': t, 'squares': n}
 

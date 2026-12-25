@@ -19,7 +19,7 @@ def facet(rid, f, src):
         for k, s in KEYS.items():
             if k in f:
                 if a and a.get(s) is not None: f[k] = a[s]
-                else: del f[k]   # rain is never given here, a Köppen type only where the rain error can't change it
+                else: del f[k]   # rain is never given here, a Köppen type only where the errors can't change it
 
 
 def main():

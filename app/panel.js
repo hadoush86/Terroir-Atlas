@@ -4,6 +4,7 @@ import { SLOPE_STOPS, ASPECT_COLS } from './terrain.js';
 import { sommData, sommBlock, familyLink, vintageBlock } from './somm.js';
 import { levelMeaning } from './pages.js';
 import * as Season from './season.js';
+import { tileSources } from './climate.js';
 
 const STATUS_TXT = {
   wine: 'Wine-producing country.',
@@ -831,7 +832,7 @@ export async function regionSheet(id, meta) {
   const vitSrc = vitEntry ? [{ url: vitEntry.url, title: `Atlas of wine communes: ${vitEntry.label} (Maps © Vitaceae Observatory, ${vit.licence})`, publisher: 'VITACEAE Observatory (vitaceae.fr)', accessed: vit.accessed, tier: 'reliable' }] : [];
   const allCuSrc = collectSources(cu);
   const expSources = `${allCuSrc.length ? `<details class="fold"><summary>All sources for typical guidance (${allCuSrc.length})</summary>${srcList(allCuSrc)}<p class="note">Checked ${esc(cu.checked)}. Summaries are in our own words; figures marked “our division” or “our weighting” are worked out from the published totals.</p></details>` : ''}
-    ${srcList(collectSources(r.identity_sources, seasonCfg.sources))}${vitSrc.length ? srcList(vitSrc) : ''}${meta ? srcList(meta.sources) : ''}${gapsBlock(r.gaps)}`;
+    ${srcList(collectSources(r.identity_sources, seasonCfg.sources))}${vitSrc.length ? srcList(vitSrc) : ''}${meta ? srcList(tileSources(meta, r.id)) : ''}${gapsBlock(r.gaps)}`;
   const begSources = collectSources(r.identity_sources, r.styles?.colours_source, cu, sd?.source, seasonCfg.begSources);
 
   const begBody = [
