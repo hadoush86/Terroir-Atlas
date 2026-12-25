@@ -4777,6 +4777,140 @@ C['ar-cafayate'] = {
     'producers': NO_TIERS8('Cafayate'),
 }
 
+# ---------------------------------------------------------------- Tier 5, second list, group 2: United States (25 Dec 2026)
+import t5_usa2 as t5u
+CAP25 = t5u.CAP
+CA_PN, CA_CH = CAP25('varieties/red/pinot_noir/wine_growing_areas', 'Pinot Noir: wine-growing areas'), CAP25('varieties/white/chardonnay/winegrowing', 'Chardonnay: wine-growing areas')
+CA_CS, CA_ZN = CAP25('varieties/red/cabernet_sauvignon/winegrowing', 'Cabernet Sauvignon: wine-growing areas'), CAP25('varieties/red/zinfandel/wine_growing_areas', 'Zinfandel: wine-growing areas')
+CA_CSF = CAP25('varieties/red/cabernet_sauvignon/food_and_wine_pairing', 'Cabernet Sauvignon: food and wine pairing')
+CA_ZNF = S25('https://discovercaliforniawines.com/blog/california-zinfandel-a-bold-and-beloved-original/', 'California Zinfandel: a bold and beloved original', 'California Wines (Wine Institute)')
+CA_SAB = S25('https://discovercaliforniawines.com/recipes/zucchini-and-cauliflower-sabzi/', 'Recipe: zucchini and cauliflower sabzi', 'California Wines (Wine Institute)')
+WA_CHEAT = S25('https://www.washingtonwine.org/your-wine-pairing-cheat-sheet/', 'Your wine pairing cheat sheet', 'Washington State Wine Commission')
+WV_FOOD = S25('https://www.willamettewines.com/articles/post/what-to-pair-with-pinot-noir/', 'What to pair with Pinot noir', 'Willamette Valley Wineries Association')
+CA_PN_FOOD = GEN25('For California Pinot Noir in general: roast chicken or turkey, duck, pork tenderloin, salmon, mushroom risotto, and soft cheese such as Brie or Camembert.', dict(NW_CPN, accessed='2026-12-25'))
+CA_CS_FOOD = GEN25('For California Cabernet Sauvignon in general: steak, also with pepper sauce, lamb chops, beef stew, duck and mushrooms.', CA_CSF)
+
+C['us-sonoma-coast'] = {
+    'checked': '2026-12-25', 'wine': 'Sonoma Coast Pinot Noir and Chardonnay', 'colour': 'White and red', 'grape': 'Pinot Noir, Chardonnay, Syrah',
+    'say': NW_NOSAY('Sonoma Coast', t5u.SCO_T),
+    'taste': {'text': 'It changes from north to south. Near Fort Ross, Pinot Noir has plum, dark cherry, herbs and a mineral edge, and Chardonnay citrus and green apple. In the Petaluma Gap, in the south, expect cherry and blood orange, or yellow apple and quince.', 'src': [CA_PN, CA_CH]},
+    'style': {'text': 'Fresh wines from a cool coast. Pinot Noir from close to the ocean has firm tannin. Pinot Noir from the Petaluma Gap has high acidity and more body.', 'src': [CA_PN, t5u.WSC_P]},
+    'grapes': {'text': 'Pinot Noir and Chardonnay lead. Syrah of the fresh, cool-climate kind does well too.', 'src': [t5u.SCO_T]},
+    'levels': {'text': 'One very large official wine area (AVA). Smaller ones lie inside it, such as West Sonoma Coast, Fort Ross-Seaview and Petaluma Gap. An AVA says where the grapes grew, not how good the wine is.', 'src': [t5u.WSC_P, AVA9]},
+    'area': {'text': 'The ocean side of Sonoma County, from San Pablo Bay up to the Mendocino border. It rains more than twice as much as inland. Most vineyards stand above the fog, so the grapes still get enough sun.', 'src': [t5u.SCO_T]},
+    'temp': CAL_TEMP, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Sonoma Coast wines'), 'age': NO_AGE9('the Sonoma Coast'),
+    'food': CA_PN_FOOD, 'foods': ['poultry', 'pork', 'seafood', 'cheese'],
+    'try': [{'id': 'us-russian-river-valley', 'why': 'The same two grapes a little further inland'}, {'id': 'us-santa-lucia-highlands', 'why': 'Pinot Noir shaped by the wind, south of San Francisco'}, {'id': 'nz-martinborough', 'why': 'Pinot Noir from a cool, windy corner of New Zealand'}],
+    'producers': NO_TIERS8('Sonoma Coast'),
+}
+C['us-dry-creek-valley'] = {
+    'checked': '2026-12-25', 'wine': 'Dry Creek Valley Zinfandel and Sauvignon Blanc', 'colour': 'Red and white', 'grape': 'Zinfandel, Sauvignon Blanc, Cabernet Sauvignon',
+    'say': NW_NOSAY('Dry Creek Valley', t5u.DCV_A),
+    'taste': {'text': 'Zinfandel from the warmer spots: blackberry, baking spice and peppercorn. From cooler spots: dark stone fruit, such as plum.', 'src': [CA_ZN]},
+    'style': {'text': 'Zinfandel is full and robust from the warmer spots. From cooler ones it is softer and ready to drink earlier.', 'src': [CA_ZN]},
+    'grapes': {'text': 'Zinfandel and Sauvignon Blanc are the two the valley is known for. Zinfandel covers nearly 2,400 acres (970 ha), some of it very old vines. Grapes from Bordeaux, such as Cabernet Sauvignon, and from the Rhône grow here too.', 'src': [t5u.DCV_Z, t5u.DCV_A, CA_ZN]},
+    'levels': {'text': 'One official wine area (AVA). An AVA says where the grapes grew, not how good the wine is.', 'src': [t5u.Y1983, AVA9]},
+    'area': {'text': 'A narrow valley in the north of Sonoma County, 16 miles (26 km) long and 2 miles (3 km) wide. Days are warm. At night cold air and fog come in from the coast. The hills are rocky and red.', 'src': [t5u.DCV_A, t5u.DCV_P]},
+    'temp': CAL_TEMP, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Dry Creek Valley wines'),
+    'age': {'text': 'The growers call their Zinfandel worth keeping. They give no number of years.', 'src': [t5u.DCV_Z]},
+    'food': GEN25('For California Zinfandel in general: barbecue ribs and grilled meat, burgers, smoked brisket, pizza with sausage, spicy pasta and aged cheese.', CA_ZNF), 'foods': ['meat', 'pork', 'pasta', 'cheese'],
+    'try': [{'id': 'us-paso-robles', 'why': 'Where Zinfandel is called the heritage grape'}, {'id': 'it-primitivo-di-manduria', 'why': 'The same grape under its Italian name'}, {'id': 'us-alexander-valley', 'why': 'The next valley, known for Cabernet Sauvignon'}],
+    'producers': NO_TIERS8('Dry Creek Valley'),
+}
+C['us-alexander-valley'] = {
+    'checked': '2026-12-25', 'wine': 'Alexander Valley Cabernet Sauvignon', 'colour': 'Mostly red', 'grape': 'Cabernet Sauvignon, Merlot, Chardonnay',
+    'say': NW_NOSAY('Alexander Valley', t5u.AXV_T),
+    'taste': {'text': 'Cabernet Sauvignon: blackberry and blackcurrant with fresh acidity. From the mountain slopes the blackberry taste is stronger.', 'src': [t5u.AXV_H, t5u.AXV_T]},
+    'style': {'text': 'Cabernet Sauvignon that feels fairly soft, with silky tannin. From the valley floor it is rich and elegant. From higher up in the north it is stricter.', 'src': [t5u.AXV_H, CA_CS]},
+    'grapes': {'text': 'Cabernet Sauvignon is the grape the valley is known for. Merlot, Malbec, Zinfandel, Chardonnay and Sauvignon Blanc grow here too.', 'src': [t5u.SCO_T]},
+    'levels': {'text': 'One official wine area (AVA). An AVA says where the grapes grew, not how good the wine is.', 'src': [t5u.SCO_T, AVA9]},
+    'area': {'text': 'A valley in the north-east of Sonoma County. Most vineyards lie on benches, the raised steps beside the valley floor. Air from the Pacific cools the south; the north is warmer. Summer evenings are cool.', 'src': [t5u.AXV_T, t5u.SCO_T]},
+    'temp': CAL_TEMP, 'glass': RED_GLASS, 'decant': NO_DEC9('Alexander Valley wines'), 'age': NO_AGE9('the Alexander Valley'),
+    'food': CA_CS_FOOD, 'foods': ['meat', 'poultry', 'veg'],
+    'try': [{'id': 'us-napa-valley', 'why': 'Cabernet Sauvignon from the famous neighbour'}, {'id': 'us-dry-creek-valley', 'why': 'The next valley, known for Zinfandel'}, {'id': 'au-coonawarra', 'why': 'Cabernet Sauvignon from red earth in Australia'}],
+    'producers': NO_TIERS8('Alexander Valley'),
+}
+C['us-los-carneros'] = {
+    'checked': '2026-12-25', 'wine': 'Carneros Pinot Noir, Chardonnay and sparkling wine', 'colour': 'White, red and sparkling', 'grape': 'Chardonnay, Pinot Noir, Merlot',
+    'say': NW_NOSAY('Los Carneros', t5u.CAR_T),
+    'taste': {'text': 'Pinot Noir: cherry and other red fruit, earth, spice and herbs. Chardonnay: fresh and precise, with citrus and a mineral note.', 'src': [t5u.CAR_N, CA_PN, CA_CH]},
+    'style': {'text': 'Fresh wines with natural acidity. Pinot Noir runs from light and delicate to round and rich. A good part of the grapes goes into sparkling wine.', 'src': [t5u.CAR_N, CA_PN, CA_CH]},
+    'grapes': {'text': 'Chardonnay and Pinot Noir lead by far. Merlot likes the clay in the warmer spots, and there is some Sauvignon Blanc.', 'src': [t5u.CAR_T, t5u.CAR_N]},
+    'levels': {'text': 'One official wine area (AVA). It lies partly in the Napa Valley and partly in Sonoma County, the only AVA that reaches across both counties. An AVA says where the grapes grew, not how good the wine is.', 'src': [t5u.Y1983, AVA9]},
+    'area': {'text': 'Low hills at the northern edge of San Pablo Bay. Wind from the water keeps it cool: summer days rarely pass 27 °C (80 °F). A hard layer of clay under the thin soil keeps the crop small.', 'src': [t5u.CAR_N]},
+    'temp': CAL_TEMP, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Carneros wines'), 'age': NO_AGE9('Los Carneros'),
+    'food': CA_PN_FOOD, 'foods': ['poultry', 'pork', 'seafood', 'cheese'],
+    'try': [{'id': 'us-sonoma-coast', 'why': 'The same grapes closer to the ocean'}, {'id': 'fr-champagne', 'why': 'The home of sparkling wine from these two grapes'}, {'id': 'au-yarra-valley', 'why': 'Pinot Noir, Chardonnay and sparkling wine from Australia'}],
+    'producers': NO_TIERS8('Los Carneros'),
+}
+C['us-howell-mountain'] = {
+    'checked': '2026-12-25', 'wine': 'Howell Mountain Cabernet Sauvignon', 'colour': 'Mostly red', 'grape': 'Cabernet Sauvignon, Merlot, Zinfandel',
+    'say': NW_NOSAY('Howell Mountain', t5u.HOW_F),
+    'taste': {'text': 'Cabernet Sauvignon: ripe mountain berries, dark currants and flowers.', 'src': [t5u.HOW_F]},
+    'style': {'text': 'Firm and intense. Some wines are dark and rich, others more scented and full of tannin, depending on the maker. Zinfandel from here is big and concentrated.', 'src': [t5u.HOW_F, t5u.HOW_N, CA_ZN]},
+    'grapes': {'text': 'Cabernet Sauvignon first, then Merlot and Zinfandel. There is a little white from Chardonnay and Viognier.', 'src': [t5u.HOW_N]},
+    'levels': {'text': 'One official wine area (AVA) inside the Napa Valley, and the first one drawn there for a mountain. An AVA says where the grapes grew, not how good the wine is.', 'src': [t5u.HOW_N, AVA9]},
+    'area': {'text': 'A mountain on the north-east side of the Napa Valley. The vineyards start at about 1,400 feet (427 m), above the fog. The volcanic soils are thin and poor.', 'src': [t5u.HOW_N, t5u.HOW_F]},
+    'temp': NVV_WIDE('16–20 °C (60–68 °F).'), 'glass': RED_GLASS, 'decant': NVV_WIDE('1–2 hours, above all for young, firm wines.'),
+    'age': {'text': 'Cabernet Sauvignon from here can keep for 20 years or more, says a winemaker quoted by the Napa Valley Vintners. The growers’ association also says that it ages very well, and gives no number.', 'src': [t5u.HOW_N, t5u.HOW_F]},
+    'food': NVV_WIDE('young wines with game or braised lamb; older ones with a simple roast, steak or aged cheese.'), 'foods': ['meat', 'cheese'],
+    'try': [{'id': 'us-oakville', 'why': 'Cabernet Sauvignon from the valley below'}, {'id': 'us-santa-cruz-mountains', 'why': 'Another mountain area above the fog'}, {'id': 'fr-pauillac', 'why': 'Firm Cabernet Sauvignon from Bordeaux'}],
+    'producers': NO_TIERS8('Howell Mountain'),
+}
+C['us-santa-cruz-mountains'] = {
+    'checked': '2026-12-25', 'wine': 'Santa Cruz Mountains Pinot Noir, Chardonnay and Cabernet Sauvignon', 'colour': 'Red and white', 'grape': 'Pinot Noir, Chardonnay, Cabernet Sauvignon',
+    'say': NW_NOSAY('Santa Cruz Mountains', t5u.SCM_A),
+    'taste': {'text': 'Pinot Noir: cherry and a mineral note. Chardonnay: pear and apple, also mineral. Cabernet Sauvignon: red fruit, herbs and violets, with a note like pencil lead.', 'src': [CA_PN, CA_CH, CA_CS]},
+    'style': {'text': 'Fresh and elegant, more than bold.', 'src': [CA_PN, t5u.SCM_A]},
+    'grapes': {'text': 'Pinot Noir 29%, Chardonnay 21% and Cabernet Sauvignon 18% of the vineyard at the end of 2025. Merlot has 6% and Zinfandel 4%.', 'src': [t5u.SCM_C]},
+    'levels': {'text': 'One official wine area (AVA), with a smaller one inside it: Ben Lomond Mountain. An AVA says where the grapes grew, not how good the wine is.', 'src': [t5u.SCM_H, AVA9]},
+    'area': {'text': 'Mountains south of San Francisco, above the Pacific. Fog comes in every day, but most vines stand above it in the sun. The difference between day and night is large. Less than 1% of the land is planted.', 'src': [t5u.SCM_C]},
+    'temp': CAL_TEMP, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Santa Cruz Mountains wines'), 'age': NO_AGE9('the Santa Cruz Mountains'),
+    'food': GEN25('For California wine in general. Pinot Noir with roast chicken, duck, salmon or mushroom risotto. Chardonnay with spiced courgette and cauliflower beside grilled chicken, salmon or pork chops. Cabernet Sauvignon with steak or lamb chops.', dict(NW_CPN, accessed='2026-12-25'), CA_SAB, CA_CSF), 'foods': ['meat', 'poultry', 'pork', 'seafood', 'veg'],
+    'try': [{'id': 'us-howell-mountain', 'why': 'Mountain Cabernet Sauvignon from the Napa Valley'}, {'id': 'us-sonoma-coast', 'why': 'Pinot Noir and Chardonnay from the coast further north'}, {'id': 'au-margaret-river', 'why': 'Cabernet Sauvignon and Chardonnay from one place in Australia'}],
+    'producers': NO_TIERS8('Santa Cruz Mountains'),
+}
+C['us-santa-lucia-highlands'] = {
+    'checked': '2026-12-25', 'wine': 'Santa Lucia Highlands Pinot Noir and Chardonnay', 'colour': 'Red and white', 'grape': 'Pinot Noir, Chardonnay, Syrah',
+    'say': NW_NOSAY('Santa Lucia Highlands', t5u.SLH_C),
+    'taste': {'text': 'Pinot Noir: dark cherry and raspberry with earth, spice and flowers. Chardonnay: citrus and stone fruit with a little oak. Syrah: peppery and savoury.', 'src': [t5u.SLH_G]},
+    'style': {'text': 'Lively wines with bright acidity. Pinot Noir from the north is brighter, with more red fruit. From the south it is darker, with a smoky note.', 'src': [t5u.SLH_G, CA_PN]},
+    'grapes': {'text': 'Pinot Noir is about 58% of the vineyard and Chardonnay about 36%. Syrah comes next.', 'src': [t5u.SLH_J, t5u.MON_A]},
+    'levels': {'text': 'One official wine area (AVA) in Monterey County. An AVA says where the grapes grew, not how good the wine is.', 'src': [t5u.MON_A, AVA9]},
+    'area': {'text': 'Terraces above the Salinas Valley. Mornings are foggy. In the afternoon a strong wind blows in from Monterey Bay and slows the ripening. Little rain falls, and the soils hold weathered granite.', 'src': [t5u.SLH_C, t5u.SLH_J]},
+    'temp': CAL_TEMP, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Santa Lucia Highlands wines'),
+    'age': {'text': 'The growers say that the wines are good at once and can also develop for years. They give no number.', 'src': [t5u.SLH_G]},
+    'food': CA_PN_FOOD, 'foods': ['poultry', 'pork', 'seafood', 'cheese'],
+    'try': [{'id': 'us-sta-rita-hills', 'why': 'Pinot Noir and Chardonnay in the sea wind further south'}, {'id': 'us-sonoma-coast', 'why': 'The same grapes north of San Francisco'}, {'id': 'fr-gevrey-chambertin', 'why': 'Dark, firm Pinot Noir from Burgundy'}],
+    'producers': NO_TIERS8('Santa Lucia Highlands'),
+}
+C['us-red-mountain'] = {
+    'checked': '2026-12-25', 'wine': 'Red Mountain Cabernet Sauvignon', 'colour': 'Mostly red', 'grape': 'Cabernet Sauvignon, Merlot, Syrah',
+    'say': NW_NOSAY('Red Mountain', t5u.RED_A),
+    'taste': NA('Not available: the growers and the state wine commission describe how the wines feel, but name no typical flavours.'),
+    'style': {'text': 'Deep in colour, strong and rich, with a lot of ripe tannin. The berries stay small, which gives more tannin and helps to keep the acidity.', 'src': [t5u.RED_A, t5u.RED_W]},
+    'grapes': {'text': 'Cabernet Sauvignon is about 60% of the vineyard. Merlot and Syrah follow, with some Cabernet Franc, Malbec and Petit Verdot.', 'src': [t5u.RED_W, t5u.RED_A]},
+    'levels': {'text': 'One small official wine area (AVA) inside the Yakima Valley, which is itself part of the Columbia Valley. An AVA says where the grapes grew, not how good the wine is.', 'src': [t5u.RED_W, AVA9]},
+    'area': {'text': 'A single slope in the south-east of Washington that faces south-west. It is very dry, sunny and windy. Summer days are hot, and nights are cold. The soils are sandy and gravelly, left by ice-age floods.', 'src': [t5u.RED_A, t5u.RED_W]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': NO_DEC9('Red Mountain wines'), 'age': NO_AGE9('Red Mountain'),
+    'food': GEN25('For Washington Cabernet Sauvignon in general: a well-marbled ribeye steak, because the fat softens the tannin.', WA_CHEAT), 'foods': ['meat'],
+    'try': [{'id': 'us-walla-walla-valley', 'why': 'Cabernet Sauvignon and Syrah from another valley in the same state'}, {'id': 'us-columbia-valley', 'why': 'The large area around it'}, {'id': 'us-howell-mountain', 'why': 'Firm Cabernet Sauvignon from a mountain in California'}],
+    'producers': NO_TIERS8('Red Mountain'),
+}
+C['us-dundee-hills'] = {
+    'checked': '2026-12-25', 'wine': 'Dundee Hills Pinot Noir', 'colour': 'Mostly red', 'grape': 'Pinot Noir, Chardonnay, Pinot Gris',
+    'say': NW_NOSAY('Dundee Hills', t5u.DUN_T),
+    'taste': {'text': 'Pinot Noir: bright, elegant red fruit, with earth and a note of truffle.', 'src': [t5u.DUN_T]},
+    'style': {'text': 'Silky and elegant, with pure fruit, bright acidity and good depth.', 'src': [t5u.DUN_T, t5u.DUN_O]},
+    'grapes': {'text': 'Pinot Noir is almost 70% of the vineyard. Chardonnay has about 6% and Pinot Gris about 2%.', 'src': [t5u.DUN_W]},
+    'levels': {'text': 'One official wine area (AVA) inside the Willamette Valley. An AVA says where the grapes grew, not how good the wine is.', 'src': [t5u.DUN_T, AVA9]},
+    'area': {'text': 'Red volcanic hills south-west of Portland. The deep soil, called Jory, lets water drain away. The mountains to the west shield the hills, and the seasons are a little warmer than in most of the Willamette Valley.', 'src': [t5u.DUN_T]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': NO_DEC9('Dundee Hills wines'), 'age': NO_AGE9('the Dundee Hills'),
+    'food': GEN25('For Willamette Valley Pinot Noir in general: salmon, mushrooms, roast chicken or duck, pork with cherries or figs, and cheese such as Gruyère or Comté.', WV_FOOD), 'foods': ['poultry', 'pork', 'seafood', 'veg', 'cheese'],
+    'try': [{'id': 'us-willamette-valley', 'why': 'The large area around it'}, {'id': 'us-santa-lucia-highlands', 'why': 'Darker Pinot Noir from California'}, {'id': 'fr-chambolle-musigny', 'why': 'Silky, elegant Pinot Noir from Burgundy'}],
+    'producers': NO_TIERS8('Dundee Hills'),
+}
+
 # Pages kept as a file: written straight into data/curated once, with no entry in this script (Prosecco, 10.153)
 for _f in sorted((ROOT / 'pipeline/config/curated_pages').glob('*.json')):
     assert _f.stem not in C, f'{_f.stem} is both a file and an entry here'

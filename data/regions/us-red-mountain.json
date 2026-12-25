@@ -66,8 +66,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -134,6 +134,27 @@
      "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
     }
    ]
+  },
+  "link": {
+   "text": "Summary, in our own words, of the pages of the Red Mountain growers and the Washington State Wine Commission.\n\nRed Mountain is a slope that faces south-west, and one of the smallest AVAs in the state: 4,040 acres (1,635 ha). The Commission puts it at about 500 to 1,500 feet (150 to 460 m). It is very dry, with around 5 to 6 inches (13 to 15 cm) of rain a year, and almost none while the grapes grow. Summer days average 90 °F (32 °C), and nights fall below 50 °F (10 °C). Strong winds blow often. Huge ice-age floods left sandy loam and gravel, rich in lime.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://redmountainava.com/theava",
+     "title": "The AVA",
+     "publisher": "Red Mountain AVA Alliance",
+     "accessed": "2026-12-25",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.washingtonwine.org/resource/red-mountain/",
+     "title": "Red Mountain AVA",
+     "publisher": "Washington State Wine Commission",
+     "accessed": "2026-12-25",
+     "tier": "official"
+    }
+   ]
   }
  },
  "gaps": {
@@ -145,5 +166,91 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "John Williams and Jim Holmes first walked this dry hillside in 1972. It had no roads, wells or power lines. In 1975 they planted the first ten acres (4 ha) of vines, and in 1980 the first winery opened. Red Mountain became an official wine area in 2001.",
+  "key_dates": [
+   {
+    "year": 1975,
+    "event": "First ten acres of vines"
+   },
+   {
+    "year": 1980,
+    "event": "First winery"
+   },
+   {
+    "year": 2001,
+    "event": "Red Mountain becomes an AVA"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://redmountainava.com/theava",
+    "title": "The AVA",
+    "publisher": "Red Mountain AVA Alliance",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.washingtonwine.org/resource/red-mountain/",
+    "title": "Red Mountain AVA",
+    "publisher": "Washington State Wine Commission",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   }
+  ]
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“Red Mountain” on the label",
+     "rule": "At least 85% of the wine must come from grapes grown inside the AVA, and it must be fully finished in Washington (27 CFR 4.25)."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 75% of the wine must be that grape, and all of that 75% must be grown in the AVA (27 CFR 4.23)."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "With an AVA name, at least 95% of the wine must be from that harvest (27 CFR 4.27)."
+    },
+    {
+     "term": "“Estate bottled”",
+     "rule": "The winery must be in the AVA, grow all the grapes there on land it owns or controls, and make and bottle the wine without it leaving the winery (27 CFR 4.26)."
+    }
+   ],
+   "note": "The AVA law sets no grape list, yield or ageing time."
+  },
+  "sources": [
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-23.xml",
+    "title": "27 CFR § 4.23 Varietal (grape type) labeling",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-25.xml",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-26.xml",
+    "title": "27 CFR § 4.26 Estate bottled",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-27.xml",
+    "title": "27 CFR § 4.27 Vintage wine",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }

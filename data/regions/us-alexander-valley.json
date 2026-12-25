@@ -69,8 +69,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -137,6 +137,34 @@
      "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
     }
    ]
+  },
+  "link": {
+   "text": "Summary, in our own words, of the pages of the Alexander Valley Winegrowers and the Sonoma County Winegrowers.\n\nThe area is about 20 miles (32 km) long and 8 miles (13 km) wide. It covers 76,915 acres (31,100 ha), of which about 15,000 (6,100 ha) are planted. Some vineyards on the slopes stand as high as 2,500 feet (760 m). Four in five vineyards lie on the benches, the raised steps beside the valley floor, where the soil is gravelly, sandy loam and drains well. The floor is more fertile. The south is cooled by air from the Pacific; the north is warmer.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://sonomawinegrape.org/the-beauty-and-history-of-alexander-valley-cabernet-sauvignon/",
+     "title": "The beauty and history of Alexander Valley Cabernet Sauvignon",
+     "publisher": "Sonoma County Winegrowers",
+     "accessed": "2026-12-25",
+     "tier": "official"
+    },
+    {
+     "url": "https://alexandervalley.org/terroir/",
+     "title": "Terroir",
+     "publisher": "Alexander Valley Winegrowers",
+     "accessed": "2026-12-25",
+     "tier": "official"
+    },
+    {
+     "url": "https://sonomawinegrape.org/visit/sonoma-county-terroir/",
+     "title": "Sonoma County terroir",
+     "publisher": "Sonoma County Winegrowers",
+     "accessed": "2026-12-25",
+     "tier": "official"
+    }
+   ]
   }
  },
  "gaps": {
@@ -148,5 +176,105 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "The valley is named after Cyrus Alexander, who grew the first vines here in the 1840s. Simi and Italian Swiss Colony started here in the wine boom of the 1880s. In 1974 Rodney Strong made Sonoma County’s first Cabernet Sauvignon that carried the name of a single vineyard, from grapes grown here. The wine area dates from 1984.",
+  "key_dates": [
+   {
+    "year": 1974,
+    "event": "First single-vineyard Cabernet Sauvignon of the county"
+   },
+   {
+    "year": 1984,
+    "event": "Alexander Valley becomes an AVA"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://sonomawinegrape.org/the-beauty-and-history-of-alexander-valley-cabernet-sauvignon/",
+    "title": "The beauty and history of Alexander Valley Cabernet Sauvignon",
+    "publisher": "Sonoma County Winegrowers",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   },
+   {
+    "url": "https://capstonecalifornia.com/study-guides/regions/north_coast/sonoma_county/history",
+    "title": "Sonoma County: history",
+    "publisher": "Capstone California (Wine Institute)",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   },
+   {
+    "url": "https://sonomawinegrape.org/visit/sonoma-county-terroir/",
+    "title": "Sonoma County terroir",
+    "publisher": "Sonoma County Winegrowers",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   }
+  ]
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“Alexander Valley” on the label",
+     "rule": "At least 85% of the wine must come from grapes grown inside the AVA, and it must be fully finished in California (27 CFR 4.25)."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 75% of the wine must be that grape, and all of that 75% must be grown in the AVA (27 CFR 4.23)."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "With an AVA name, at least 95% of the wine must be from that harvest (27 CFR 4.27)."
+    },
+    {
+     "term": "“Estate bottled”",
+     "rule": "The winery must be in the AVA, grow all the grapes there on land it owns or controls, and make and bottle the wine without it leaving the winery (27 CFR 4.26)."
+    },
+    {
+     "term": "“Sonoma County”",
+     "rule": "State law also asks for “Sonoma County” on the label of wine from any AVA inside the county, in type at least 2 mm high. It has applied since 1 January 2011, with three years to adapt (Sonoma County Vintners)."
+    }
+   ],
+   "note": "The AVA law sets no grape list, yield or ageing time."
+  },
+  "sources": [
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-23.xml",
+    "title": "27 CFR § 4.23 Varietal (grape type) labeling",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-25.xml",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-26.xml",
+    "title": "27 CFR § 4.26 Estate bottled",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-27.xml",
+    "title": "27 CFR § 4.27 Vintage wine",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://sonomawine.com/decoding-a-sonoma-county-wine-label/",
+    "title": "Decoding a Sonoma County wine label",
+    "publisher": "Sonoma County Vintners",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   }
+  ]
  }
 }

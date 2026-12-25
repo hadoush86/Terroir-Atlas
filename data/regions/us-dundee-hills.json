@@ -63,8 +63,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -131,6 +131,27 @@
      "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
     }
    ]
+  },
+  "link": {
+   "text": "Summary, in our own words, of the pages of the Oregon Wine Board and the Willamette Valley Wineries Association.\n\nThe hills lie inside the Willamette Valley, about 28 miles (45 km) south-west of Portland and 40 miles (64 km) from the Pacific. They begin at 200 feet (60 m) and rise to 1,067 feet (325 m). Of 12,500 acres (5,100 ha), 2,225 (900 ha) are planted. The red volcanic soil, called Jory, is 4 to 6 feet (1.2 to 1.8 m) deep and drains well. The Coast Range to the west shields the hills from big swings in the climate, and the seasons are a little warmer than in most of the Willamette Valley.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://trade.oregonwine.org/resources/dundee-hills/",
+     "title": "Dundee Hills (trade pages)",
+     "publisher": "Oregon Wine Board",
+     "accessed": "2026-12-25",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.willamettewines.com/about-the-valley/ava-overviews/dundee-hills/",
+     "title": "Dundee Hills AVA",
+     "publisher": "Willamette Valley Wineries Association",
+     "accessed": "2026-12-25",
+     "tier": "official"
+    }
+   ]
   }
  },
  "gaps": {
@@ -142,5 +163,98 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "David Lett planted the first Pinot noir of these hills in 1966, at the Eyrie Vineyards. Dick Erath, the Sokol Blossers and others followed. In 1979 Eyrie’s Pinot noir was placed among top Burgundies at a tasting in France. Oregon’s wine bodies give 30 November 2004 as the start of the wine area; the rule took effect on 31 January 2005.",
+  "key_dates": [
+   {
+    "year": 1966,
+    "event": "David Lett plants Pinot noir"
+   },
+   {
+    "year": 1979,
+    "event": "Eyrie does well at the Gault-Millau tasting in France"
+   },
+   {
+    "year": 2005,
+    "event": "Dundee Hills takes effect as an AVA"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://trade.oregonwine.org/resources/dundee-hills/",
+    "title": "Dundee Hills (trade pages)",
+    "publisher": "Oregon Wine Board",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.willamettewines.com/about-the-valley/ava-overviews/dundee-hills/",
+    "title": "Dundee Hills AVA",
+    "publisher": "Willamette Valley Wineries Association",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.oregonwine.org/regions/willamette-valley/dundee-hills-ava/",
+    "title": "Dundee Hills AVA",
+    "publisher": "Oregon Wine Board",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   }
+  ]
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“Dundee Hills” on the label",
+     "rule": "At least 85% of the wine must come from grapes grown inside the AVA, and it must be fully finished in Oregon (27 CFR 4.25)."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 75% of the wine must be that grape, and all of that 75% must be grown in the AVA (27 CFR 4.23)."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "With an AVA name, at least 95% of the wine must be from that harvest (27 CFR 4.27)."
+    },
+    {
+     "term": "“Estate bottled”",
+     "rule": "The winery must be in the AVA, grow all the grapes there on land it owns or controls, and make and bottle the wine without it leaving the winery (27 CFR 4.26)."
+    }
+   ],
+   "note": "The AVA law sets no grape list, yield or ageing time."
+  },
+  "sources": [
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-23.xml",
+    "title": "27 CFR § 4.23 Varietal (grape type) labeling",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-25.xml",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-26.xml",
+    "title": "27 CFR § 4.26 Estate bottled",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-27.xml",
+    "title": "27 CFR § 4.27 Vintage wine",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }

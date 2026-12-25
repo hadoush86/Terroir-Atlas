@@ -66,8 +66,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -134,6 +134,34 @@
      "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
     }
    ]
+  },
+  "link": {
+   "text": "Summary, in our own words, of the pages of the area’s growers and of the Monterey County vintners.\n\nThe vineyards stand on terraces above the Salinas Valley, in Monterey County, in a strip 18 miles (29 km) long. Fog cools the mornings. In the afternoon wind blows in from Monterey Bay at 10 to 15 miles an hour (16 to 24 km/h), with gusts of up to 25 (40 km/h). Only 10 to 12 inches (25 to 30 cm) of rain falls in a year. The soils are thin, sandy and gravelly loams with weathered granite.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.santaluciahighlands.com/about/climate",
+     "title": "Climate, wind and geography",
+     "publisher": "Santa Lucia Highlands Wine Artisans",
+     "accessed": "2026-12-25",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.santaluciahighlands.com/about/history",
+     "title": "History and heritage",
+     "publisher": "Santa Lucia Highlands Wine Artisans",
+     "accessed": "2026-12-25",
+     "tier": "official"
+    },
+    {
+     "url": "https://montereywines.org/vineyards/avas",
+     "title": "The AVAs of Monterey County",
+     "publisher": "Monterey County Vintners & Growers Association",
+     "accessed": "2026-12-25",
+     "tier": "official"
+    }
+   ]
   }
  },
  "gaps": {
@@ -145,5 +173,98 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Spanish missionaries planted the first wine grapes here in 1790. For most of the next two centuries the land was used mainly for vegetables. New vineyards came in the 1970s, and Gary Pisoni planted his first vines in 1982. The growers say that the area won its AVA in 1991; the rule took effect on 15 June 1992.",
+  "key_dates": [
+   {
+    "year": 1973,
+    "event": "New vineyards are planted"
+   },
+   {
+    "year": 1982,
+    "event": "Gary Pisoni plants his first vineyard"
+   },
+   {
+    "year": 1992,
+    "event": "Santa Lucia Highlands takes effect as an AVA"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.santaluciahighlands.com/press/santa-lucia-highlands-packs-a-punch/",
+    "title": "Santa Lucia Highlands packs a punch",
+    "publisher": "Santa Lucia Highlands Wine Artisans",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.santaluciahighlands.com/about/history",
+    "title": "History and heritage",
+    "publisher": "Santa Lucia Highlands Wine Artisans",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   },
+   {
+    "url": "https://montereywines.org/vineyards/avas",
+    "title": "The AVAs of Monterey County",
+    "publisher": "Monterey County Vintners & Growers Association",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   }
+  ]
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“Santa Lucia Highlands” on the label",
+     "rule": "At least 85% of the wine must come from grapes grown inside the AVA, and it must be fully finished in California (27 CFR 4.25)."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 75% of the wine must be that grape, and all of that 75% must be grown in the AVA (27 CFR 4.23)."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "With an AVA name, at least 95% of the wine must be from that harvest (27 CFR 4.27)."
+    },
+    {
+     "term": "“Estate bottled”",
+     "rule": "The winery must be in the AVA, grow all the grapes there on land it owns or controls, and make and bottle the wine without it leaving the winery (27 CFR 4.26)."
+    }
+   ],
+   "note": "The AVA law sets no grape list, yield or ageing time."
+  },
+  "sources": [
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-23.xml",
+    "title": "27 CFR § 4.23 Varietal (grape type) labeling",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-25.xml",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-26.xml",
+    "title": "27 CFR § 4.26 Estate bottled",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-27.xml",
+    "title": "27 CFR § 4.27 Vintage wine",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }

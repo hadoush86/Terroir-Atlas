@@ -65,8 +65,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -133,6 +133,27 @@
      "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
     }
    ]
+  },
+  "link": {
+   "text": "Summary, in our own words, of the pages of the area’s growers and of Capstone California, the study programme of the Wine Institute.\n\nThe mountains look out over the Pacific. On the ocean side the area begins at about 400 feet (122 m), on the inland side at 800 feet (244 m), and the highest vineyards reach 2,700 feet (823 m). Fog comes in every day, but most vines stand above it. The coast is cool and the inland side is warm and sunny. The soils are mixed and very old, and part of them was once sea floor. Less than 1% of the land is planted: 1,898 acres (768 ha) at the end of 2025.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://capstonecalifornia.com/study-guides/regions/central_coast/santa_cruz_mountains",
+     "title": "Santa Cruz Mountains",
+     "publisher": "Capstone California (Wine Institute)",
+     "accessed": "2026-12-25",
+     "tier": "official"
+    },
+    {
+     "url": "https://winesofthesantacruzmountains.com/about-the-santa-cruz-mountains-wine-region-history/",
+     "title": "About the Santa Cruz Mountains wine region",
+     "publisher": "Santa Cruz Mountains Winegrowers Association (Wines of the Santa Cruz Mountains)",
+     "accessed": "2026-12-25",
+     "tier": "official"
+    }
+   ]
   }
  },
  "gaps": {
@@ -144,5 +165,99 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Spanish missionaries planted the first vines in the late 1700s. In 1853 John Burns planted the first commercial vineyard, in mountains he named Ben Lomond after a range in his native Scotland. In 1896 Paul Masson from Burgundy planted 40 acres (16 ha) above Saratoga. Ridge Vineyards was founded in 1962. This was the first California AVA to be drawn by the shape of the land. The growers give the year as 1981; the rule took effect on 4 January 1982.",
+  "key_dates": [
+   {
+    "year": 1853,
+    "event": "John Burns plants the first commercial vines"
+   },
+   {
+    "year": 1896,
+    "event": "Paul Masson plants above Saratoga"
+   },
+   {
+    "year": 1962,
+    "event": "Ridge Vineyards is founded"
+   },
+   {
+    "year": 1982,
+    "event": "Santa Cruz Mountains takes effect as an AVA"
+   },
+   {
+    "year": 1988,
+    "event": "Ben Lomond Mountain, a smaller AVA inside it, takes effect"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://capstonecalifornia.com/study-guides/regions/central_coast/santa_cruz_mountains/history",
+    "title": "Santa Cruz Mountains: history",
+    "publisher": "Capstone California (Wine Institute)",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   },
+   {
+    "url": "https://winesofthesantacruzmountains.com/about-the-santa-cruz-mountains-wine-region-history/",
+    "title": "About the Santa Cruz Mountains wine region",
+    "publisher": "Santa Cruz Mountains Winegrowers Association (Wines of the Santa Cruz Mountains)",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   }
+  ]
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“Santa Cruz Mountains” on the label",
+     "rule": "At least 85% of the wine must come from grapes grown inside the AVA, and it must be fully finished in California (27 CFR 4.25)."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 75% of the wine must be that grape, and all of that 75% must be grown in the AVA (27 CFR 4.23)."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "With an AVA name, at least 95% of the wine must be from that harvest (27 CFR 4.27)."
+    },
+    {
+     "term": "“Estate bottled”",
+     "rule": "The winery must be in the AVA, grow all the grapes there on land it owns or controls, and make and bottle the wine without it leaving the winery (27 CFR 4.26)."
+    }
+   ],
+   "note": "The AVA law sets no grape list, yield or ageing time."
+  },
+  "sources": [
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-23.xml",
+    "title": "27 CFR § 4.23 Varietal (grape type) labeling",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-25.xml",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-26.xml",
+    "title": "27 CFR § 4.26 Estate bottled",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-27.xml",
+    "title": "27 CFR § 4.27 Vintage wine",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }

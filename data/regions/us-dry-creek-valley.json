@@ -68,8 +68,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -136,6 +136,34 @@
      "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
     }
    ]
+  },
+  "link": {
+   "text": "Summary, in our own words, of the pages of the Winegrowers of Dry Creek Valley and the Sonoma County Winegrowers.\n\nThe valley is about 16 miles (26 km) long and 2 miles (3 km) wide. The floor has gravelly and sandy loam. The benches and hills are rocky, with red, gravelly clay loam. The uplands are made of a gravel called Dry Creek Conglomerate, which is found nowhere else in Sonoma County. Days are warm. Cold air and fog from the coast come in at night and cool the vines.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.drycreekvalley.org/dry-creek-valley/",
+     "title": "Discover Dry Creek Valley",
+     "publisher": "Winegrowers of Dry Creek Valley",
+     "accessed": "2026-12-25",
+     "tier": "official"
+    },
+    {
+     "url": "https://sonomawinegrape.org/dry-creek-valleys-past-and-present/",
+     "title": "Dry Creek Valley’s past and present",
+     "publisher": "Sonoma County Winegrowers",
+     "accessed": "2026-12-25",
+     "tier": "official"
+    },
+    {
+     "url": "https://sonomawinegrape.org/1983-a-busy-year-for-appellations/",
+     "title": "1983: a busy year for appellations",
+     "publisher": "Sonoma County Winegrowers",
+     "accessed": "2026-12-25",
+     "tier": "official"
+    }
+   ]
   }
  },
  "gaps": {
@@ -147,5 +175,109 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Samuel Heaton, who settled here in 1855, planted the first sizeable vineyard. Georges Bloch from Alsace and Alexandre Colson from France later built the valley’s first commercial winery. By the late 1880s there were nine wineries and 883 acres (357 ha) of vines, about half of them Zinfandel. Prohibition stopped that first boom, and the valley came back in the 1970s. The Dry Creek Valley Association asked for the wine area, which began in September 1983.",
+  "key_dates": [
+   {
+    "year": 1855,
+    "event": "Samuel Heaton settles in the valley"
+   },
+   {
+    "year": 1933,
+    "event": "Prohibition ends; few wineries are left"
+   },
+   {
+    "year": 1983,
+    "event": "Dry Creek Valley becomes an AVA"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://sonomawinegrape.org/dry-creek-valleys-past-and-present/",
+    "title": "Dry Creek Valley’s past and present",
+    "publisher": "Sonoma County Winegrowers",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.drycreekvalley.org/dry-creek-valley/history/",
+    "title": "Dry Creek Valley history",
+    "publisher": "Winegrowers of Dry Creek Valley",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   },
+   {
+    "url": "https://sonomawinegrape.org/1983-a-busy-year-for-appellations/",
+    "title": "1983: a busy year for appellations",
+    "publisher": "Sonoma County Winegrowers",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   }
+  ]
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“Dry Creek Valley” on the label",
+     "rule": "At least 85% of the wine must come from grapes grown inside the AVA, and it must be fully finished in California (27 CFR 4.25)."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 75% of the wine must be that grape, and all of that 75% must be grown in the AVA (27 CFR 4.23)."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "With an AVA name, at least 95% of the wine must be from that harvest (27 CFR 4.27)."
+    },
+    {
+     "term": "“Estate bottled”",
+     "rule": "The winery must be in the AVA, grow all the grapes there on land it owns or controls, and make and bottle the wine without it leaving the winery (27 CFR 4.26)."
+    },
+    {
+     "term": "“Sonoma County”",
+     "rule": "State law also asks for “Sonoma County” on the label of wine from any AVA inside the county, in type at least 2 mm high. It has applied since 1 January 2011, with three years to adapt (Sonoma County Vintners)."
+    }
+   ],
+   "note": "The AVA law sets no grape list, yield or ageing time."
+  },
+  "sources": [
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-23.xml",
+    "title": "27 CFR § 4.23 Varietal (grape type) labeling",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-25.xml",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-26.xml",
+    "title": "27 CFR § 4.26 Estate bottled",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-27.xml",
+    "title": "27 CFR § 4.27 Vintage wine",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://sonomawine.com/decoding-a-sonoma-county-wine-label/",
+    "title": "Decoding a Sonoma County wine label",
+    "publisher": "Sonoma County Vintners",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   }
+  ]
  }
 }

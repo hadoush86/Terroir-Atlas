@@ -13,7 +13,7 @@ import json, os, pathlib, shutil, subprocess, sys, tempfile
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 ROUTINE = ['build_curated', 'p4_gaps', 'build_grape_guides', 'build_planted']
 SAFE = """batch5_italy batch6_france batch7_germany_austria batch8_portugal_greece batch11_spain_italy t3_france t3_italy t3_spain t3_marino
-t3_leftovers t3_land t3_rhone t3_rules t4_france muscadet_subareas english_search_names colour_labels ro_labels clean_english t5_bordeaux_rhone t5_burgundy t5_italy t5_grapes t5_new_world t5_south2 official_colours style_lists
+t3_leftovers t3_land t3_rhone t3_rules t4_france muscadet_subareas english_search_names colour_labels ro_labels clean_english t5_bordeaux_rhone t5_burgundy t5_italy t5_grapes t5_new_world t5_south2 t5_usa2 official_colours style_lists
 main_grapes_eu grape_codes_fix p3_pins p5_labels p6_pins_langhe p7_island_pins p8_minors p9_photo_pins vintage_notes rule_notes ge_styles at_dac fr_tiers
 it_tiers pt_tiers build_country_grapes climate_vineyards""".split()
 # at least these must refuse; every other step that carries the stop is checked too

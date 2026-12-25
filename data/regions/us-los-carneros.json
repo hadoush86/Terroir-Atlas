@@ -71,8 +71,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -139,6 +139,27 @@
      "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
     }
    ]
+  },
+  "link": {
+   "text": "Summary, in our own words, of the pages of the Carneros Wine Alliance and the Napa Valley Vintners.\n\nCarneros lies at the northern edge of San Pablo Bay and rises from sea level to 700 feet (213 m). It covers 37,213 acres (15,060 ha), of which 10,040 (4,063 ha) are planted. Wind from the bay keeps it cool: summer days rarely pass 80 °F (27 °C). Rain is about 25 inches (64 cm) a year. The soils are shallow. A hard layer of clay below keeps the roots from going deep, so the vines give small crops.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.carneros.com/technical-info",
+     "title": "Technical information",
+     "publisher": "Carneros Wine Alliance",
+     "accessed": "2026-12-25",
+     "tier": "official"
+    },
+    {
+     "url": "https://napavintners.com/napa_valley/los-carneros-ava/",
+     "title": "Los Carneros AVA",
+     "publisher": "Napa Valley Vintners",
+     "accessed": "2026-12-25",
+     "tier": "official"
+    }
+   ]
   }
  },
  "gaps": {
@@ -155,5 +176,106 @@
    }
   ],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "William Winter built the first winery in the early 1870s. The vine pest phylloxera and then Prohibition nearly ended winemaking here. John Garetto opened the first new winery after Prohibition in 1935. Beaulieu Vineyard and a few growers planted again in the 1960s, and Carneros Creek Winery followed in 1972. In 1983 Carneros became the first wine area in California to be drawn by climate and not by political borders. It is still the only one that reaches across Napa and Sonoma counties.",
+  "key_dates": [
+   {
+    "year": 1935,
+    "event": "First new winery after Prohibition"
+   },
+   {
+    "year": 1972,
+    "event": "Carneros Creek Winery"
+   },
+   {
+    "year": 1983,
+    "event": "Los Carneros becomes an AVA"
+   },
+   {
+    "year": 1985,
+    "event": "The Carneros Wine Alliance is formed"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.carneros.com/history",
+    "title": "History",
+    "publisher": "Carneros Wine Alliance",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   },
+   {
+    "url": "https://sonomawinegrape.org/1983-a-busy-year-for-appellations/",
+    "title": "1983: a busy year for appellations",
+    "publisher": "Sonoma County Winegrowers",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   }
+  ]
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“Los Carneros” on the label",
+     "rule": "At least 85% of the wine must come from grapes grown inside the AVA, and it must be fully finished in California (27 CFR 4.25)."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 75% of the wine must be that grape, and all of that 75% must be grown in the AVA (27 CFR 4.23)."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "With an AVA name, at least 95% of the wine must be from that harvest (27 CFR 4.27)."
+    },
+    {
+     "term": "“Estate bottled”",
+     "rule": "The winery must be in the AVA, grow all the grapes there on land it owns or controls, and make and bottle the wine without it leaving the winery (27 CFR 4.26)."
+    },
+    {
+     "term": "“Sonoma County”",
+     "rule": "For grapes from the Sonoma side, state law also asks for “Sonoma County” on the label, in type at least 2 mm high. It has applied since 1 January 2011, with three years to adapt (Sonoma County Vintners)."
+    }
+   ],
+   "note": "The AVA law sets no grape list, yield or ageing time."
+  },
+  "sources": [
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-23.xml",
+    "title": "27 CFR § 4.23 Varietal (grape type) labeling",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-25.xml",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-26.xml",
+    "title": "27 CFR § 4.26 Estate bottled",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-27.xml",
+    "title": "27 CFR § 4.27 Vintage wine",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://sonomawine.com/decoding-a-sonoma-county-wine-label/",
+    "title": "Decoding a Sonoma County wine label",
+    "publisher": "Sonoma County Vintners",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   }
+  ]
  }
 }
