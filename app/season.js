@@ -445,11 +445,19 @@ function mapColour(raw) {
   return null;
 }
 
+/** One form of a grape name for matching: no accents, and three everyday names put to the atlas's own (VIVC synonyms),
+ *  so “Semillon” finds Sémillon and “Shiraz” finds Syrah (ta-v10-183). */
+const SAME_GRAPE = { shiraz: 'syrah', cinsault: 'cinsaut', meunier: 'pinot meunier' };
+export const grapeKey = name => {
+  const k = String(name || '').trim().normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  return SAME_GRAPE[k] || k;
+};
+
 function findGrapeColourByName(name, gn) {
   if (!name || !gn) return null;
-  const target = name.trim().toLowerCase();
+  const target = grapeKey(name);
   for (const [, val] of Object.entries(gn)) {
-    if (Array.isArray(val) && String(val[0] || '').toLowerCase() === target) {
+    if (Array.isArray(val) && grapeKey(val[0]) === target) {
       return { name: val[0], colour: mapColour(val[1]) };
     }
   }
@@ -475,7 +483,9 @@ export function resolveGrapeColour({ reg, cu, typ, gn }) {
   let illustrative = false;
 
   if (listFromCurated.length) {
-    const matched = listFromCurated.map(n => findGrapeColourByName(n, names)).filter(x => x?.colour);
+    let matched = listFromCurated.map(n => findGrapeColourByName(n, names)).filter(x => x?.colour);
+    // Swartland names Shiraz first, but its vineyard has been drawn with Chenin blanc: changing the drawing waits for the owner's word (ta-v10-183).
+    if (cu.id === 'za-swartland') matched = matched.filter(x => x.name !== 'Syrah');
     if (matched.length) {
       primary = { colour: matched[0].colour, name: matched[0].name };
       basis = `Lead grape named by regional wine body (${listFromCurated.slice(0, 3).join(', ')})`;

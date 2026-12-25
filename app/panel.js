@@ -589,8 +589,8 @@ function cuRow(label, v, extraSrc) {
   if (v.na) return `<dt>${label}</dt><dd class="na">${esc(v.na)}${extraSrc ? `<span class="cu-src">Source: ${srcMini(extraSrc)}</span>` : ''}</dd>`;
   return `<dt>${label}</dt><dd>${esc(v.text)}${v.general ? '&nbsp;<wbr><span class="typ">general guide</span>' : ''}<span class="cu-src">Source: ${srcMini(v.src)}</span></dd>`;
 }
-const cuGrapeIds = (cu, gn = {}) => (cu?.grape || '').split(/[,;()]| and /).map(x => x.trim().toLowerCase()).filter(Boolean)
-  .map(n => n === 'meunier' ? 'pinot-meunier' : Object.keys(gn).find(id => (gn[id]?.[0] || '').toLowerCase() === n)).filter(Boolean);
+const cuGrapeIds = (cu, gn = {}) => (cu?.grape || '').split(/[,;()]| and /).map(Season.grapeKey).filter(Boolean)
+  .map(k => Object.keys(gn).find(id => Season.grapeKey(gn[id]?.[0]) === k)).filter(Boolean);
 const sayRowsHTML = cu => (cu?.say || []).filter(x => !x.na && (x.easy || x.ipa)).map(x => `<b>${esc(x.text)}</b>${x.easy ? ` “${esc(x.easy)}”` : ''}${x.ipa ? ` <span class="ipa">${esc(x.ipa)}</span>` : ''}<span class="cu-src">Source: ${srcMini(x.src)}</span>`).join('<br>');
 
 // ---- Wines and producers (13 Dec 2026, owner request): one small file per region, data/wines/<id>.json, fetched only

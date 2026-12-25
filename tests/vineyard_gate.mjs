@@ -178,6 +178,17 @@ const metaCache = new Map();
   console.log(`  climate over the vineyards: ${Object.keys(OVER.areas).length} areas, ${Object.keys(OVER.off).length} left off`);
 }
 
+{
+  // ta-v10-183: names written as the area writes them (Shiraz, Semillon, Cinsault) must find their grape, and the row takes the first one named
+  const LEAD = { 'au-heathcote': 'Syrah', 'au-great-southern': 'Syrah', 'au-barossa-valley': 'Syrah', 'za-swartland': 'Chenin blanc', 'au-hunter-valley': 'Sémillon', 'za-franschhoek-valley-franschhoek': 'Sémillon' };
+  for (const [id, want] of Object.entries(LEAD)) {
+    const row = Season.resolveGrapeColour({ reg: readJSON(`data/regions/${id}.json`), cu: readJSON(`data/curated/${id}.json`), typ: null, gn });
+    ok(row.varietyName === want, `${id}: the vineyard row shows ${row.varietyName}, expected ${want}`);
+  }
+  for (const [n, id] of [['Shiraz', 'syrah'], ['Semillon', 'semillon'], ['Cinsault', 'cinsaut'], ['Meunier', 'pinot-meunier']])
+    ok(Season.grapeKey(n) === Season.grapeKey(gn[id][0]), `${n} does not find its grape page`);
+}
+
 for (const p of pilots) {
   const me = webRegions.get(p.id);
   const reg = readJSON(`data/regions/${p.id}.json`);
