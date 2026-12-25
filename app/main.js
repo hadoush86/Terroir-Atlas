@@ -76,8 +76,8 @@ function resize() {
 }
 /** Shift the projection centre to the middle of the unobstructed viewport so the scene never sits under glass. */
 function frameVisible() {
-  if (!canvas || !camera) return;
-  const w = canvas.clientWidth, h = canvas.clientHeight; if (!w || !h) return;
+  if (!canvas || !camera) return null;
+  const w = canvas.clientWidth, h = canvas.clientHeight; if (!w || !h) return null;
   const c = canvas.getBoundingClientRect();
   let top = 0, bottom = 0, side = 0;
   let dy;
@@ -91,8 +91,13 @@ function frameVisible() {
     const bar = document.getElementById('topbar').getBoundingClientRect();
     const sh = document.getElementById('sheet'), sr = sh.getBoundingClientRect();
     const overlay = getComputedStyle(sh).position === 'fixed';
-    top = Math.max(0, bar.bottom - c.top);
-    bottom = overlay ? Math.max(0, c.bottom - sr.top) : 0;
+    const isTerrain = state.study && state.studyKind === 'terrain';
+    const tb = isTerrain ? document.getElementById('toolbar') : null;
+    const tbr = tb && !tb.hidden && tb.offsetHeight ? tb.getBoundingClientRect() : null;
+    const dk = isTerrain ? document.getElementById('dock') : null;
+    const dkr = dk && !dk.hidden && !dk.classList.contains('off') && dk.offsetHeight ? dk.getBoundingClientRect() : null;
+    top = Math.max(0, (tbr ? Math.max(bar.bottom, tbr.bottom) : bar.bottom) - c.top);
+    bottom = overlay ? Math.max(0, c.bottom - sr.top) : (dkr ? Math.max(0, c.bottom - dkr.top) : 0);
     side = !overlay && sr.width > 0 && sr.left > c.left + w * 0.4 ? Math.max(0, c.right - sr.left) : 0;
     dy = THREE.MathUtils.clamp((bottom - top) / 2, -h * 0.24, h * 0.26);
   }
@@ -100,6 +105,7 @@ function frameVisible() {
   if (Math.abs(dy) < 2 && !dx) camera.clearViewOffset(); else camera.setViewOffset(w, h, dx, Math.round(dy), w, h);
   camera.updateProjectionMatrix();
   state.dirty = true;
+  return { w, h, top, bottom, side };
 }
 const requestRender = () => { state.dirty = true; };
 
@@ -849,8 +855,12 @@ document.getElementById('stage').addEventListener('wheel', e => {
 
 const GL_LABEL = canvas?.getAttribute('aria-label') || '';
 function labelCanvas(vineyard) {
-  canvas?.setAttribute('aria-label', vineyard
+  if (!canvas) return;
+  canvas.setAttribute('aria-label', vineyard
     ? '3D vineyard. Arrow keys turn, Shift and arrow keys move, plus and minus zoom, 1 to 4 choose a view, 0 resets it.' : GL_LABEL);
+  const active = !!state.study;
+  canvas.tabIndex = active ? 0 : -1;
+  if (active) canvas.removeAttribute('aria-hidden'); else canvas.setAttribute('aria-hidden', 'true');
 }
 
 function populateVineUI(cfg) {
@@ -1062,7 +1072,7 @@ async function enterStudy(kind = 'vineyard', opts = {}) {
   if (!r.tile) return false;
   disposeVine();
   if (renderer) renderer.setPixelRatio(pr);
-  vineMotion.clear(); cancelAnim(); labelCanvas(false);
+  vineMotion.clear(); cancelAnim();
   document.body.classList.remove('vine-study');
   if (vUI) vUI.root.hidden = true;
   statusEl.textContent = 'Loading terrain layers…';
@@ -1071,18 +1081,10 @@ async function enterStudy(kind = 'vineyard', opts = {}) {
   statusEl.textContent = '';
   if (state.region !== id || !isExpert()) return false;
   state.tile = tile; state.study = true; state.studyKind = 'terrain';
+  labelCanvas(false);
   app.classList.add('study');
-  const fade = !reducedMotion();
-  if (fade) canvas.classList.add('fade');
-  try {
-    await buildTerrainScene(tile, r, regs);
-  } catch (e) {
-    console.error('Terrain scene failed', e);
-    showGLFallback('Could not build the 3D terrain block on this device.');
-    return false;
-  }
-  if (fade) requestAnimationFrame(() => canvas.classList.remove('fade'));
-  const tb = $('#toolbar'); tb.classList.remove('map'); tb.classList.toggle('flat', !!tile.flat);
+  const tb = $('#toolbar'); tb.hidden = false; tb.classList.remove('map'); tb.classList.toggle('flat', !!tile.flat);
+  if (tb.classList.contains('mini')) { tb.classList.remove('mini'); tb.querySelector('.pfold')?.setAttribute('aria-expanded', 'true'); }
   let vt = $('#btn-vine-tab');
   if (!vt) {
     vt = document.createElement('button');
@@ -1095,8 +1097,19 @@ async function enterStudy(kind = 'vineyard', opts = {}) {
   studyPill.removeAttribute('aria-pressed'); studyPill.textContent = '‹ Back to map';
   $('#exag').textContent = `Vertical ×${tile.meta.exaggeration}`;
   $('#exag').setAttribute('aria-label', `Vertical exaggeration ${tile.meta.exaggeration} times`);
+  const fade = !reducedMotion();
+  if (fade) canvas.classList.add('fade');
+  try {
+    await buildTerrainScene(tile, r, regs);
+  } catch (e) {
+    console.error('Terrain scene failed', e);
+    showGLFallback('Could not build the 3D terrain block on this device.');
+    return false;
+  }
+  if (fade) requestAnimationFrame(() => canvas.classList.remove('fade'));
   updateLegend();
   X.setProfileRes(tile.meta.grid.res_m, tile.meta.dem?.product);
+  requestAnimationFrame(() => frameVisible());
   requestRender();
   return true;
 }
@@ -1106,9 +1119,11 @@ async function exitStudy() {
   const wasStudy = state.study || document.body.classList.contains('vine-study');
   stopVinePlay();
   disposeVine();
-  vineMotion.clear(); state.vineFit = null; labelCanvas(false);
+  vineMotion.clear(); state.vineFit = null;
   if (vUI) vUI.root.hidden = true;
   if (!wasStudy) {
+    state.study = false;
+    labelCanvas(false);
     document.body.classList.remove('vine-study');
     return;
   }
@@ -1117,6 +1132,7 @@ async function exitStudy() {
   dropTerrain(); clearLabels();
   releaseGL();
   state.study = false; state.studyKind = null; state.vineCfg = null;
+  labelCanvas(false);
   const vt = $('#btn-vine-tab'); if (vt) vt.hidden = true;
   const tb = $('#toolbar'); tb.classList.add('map'); tb.classList.remove('flat');
   const st = studyPill;
@@ -1201,10 +1217,14 @@ async function buildTerrainScene(tile, r, regs, keepView = false) {
   controls.maxPolarAngle = Math.PI * 0.47; controls.screenSpacePanning = false;
   // calmer hand-feel on the terrain: slower orbit and pinch, zoom towards the finger or pointer
   controls.rotateSpeed = 0.42; controls.zoomSpeed = 0.6; controls.panSpeed = 0.7; controls.zoomToCursor = true;
-  // fit the whole tile in view for the current aspect ratio (portrait phones have a narrow horizontal FOV)
+  // fit the whole tile in view inside the unobstructed viewport area (clear of toolbar, dock and side panel)
+  const vis = frameVisible();
+  const visW = vis ? Math.max(240, vis.w - vis.side) : (canvas.clientWidth || 1024);
+  const visH = vis ? Math.max(220, vis.h - vis.top - vis.bottom) : (canvas.clientHeight || 768);
+  const wRatio = vis ? visW / vis.w : 1, hRatio = vis ? visH / vis.h : 1;
   const vfov = THREE.MathUtils.degToRad(camera.fov), hfov = 2 * Math.atan(Math.tan(vfov / 2) * camera.aspect);
   const wE = tile.W * tile.meta.grid.res_m, hN = tile.H * tile.meta.grid.res_m;
-  const dist = Math.max((hN * 0.75) / (2 * Math.tan(vfov / 2)), (wE * 1.02) / (2 * Math.tan(hfov / 2)));
+  const dist = Math.max((hN * 0.78) / (2 * Math.tan(vfov / 2) * hRatio), (wE * 1.04) / (2 * Math.tan(hfov / 2) * wRatio));
   const elev = THREE.MathUtils.degToRad(52), az = THREE.MathUtils.degToRad(-14);
   camera.position.set(dist * Math.cos(elev) * Math.sin(az), zc + dist * Math.sin(elev), (south ? 1 : -1) * dist * Math.cos(elev) * Math.cos(az));
   controls.target.set(0, zc, 0); controls.maxDistance = Math.max(controls.maxDistance, dist * 1.6); controls.update();
@@ -1614,7 +1634,18 @@ function placeProfile() {
   if (profEl.hidden) return;
   profEl.style.bottom = 'auto';
   const tb = $('#toolbar')?.getBoundingClientRect(), par = profEl.offsetParent?.getBoundingClientRect();
-  if (tb && par && tb.height) profEl.style.top = `${Math.round(tb.bottom - par.top + 8)}px`;
+  const topPx = tb && par && tb.height ? Math.round(tb.bottom - par.top + 8) : 112;
+  profEl.style.top = `${topPx}px`;
+  if (par) {
+    const sh = $('#sheet'), sr = sh?.getBoundingClientRect();
+    const overlay = sh && getComputedStyle(sh).position === 'fixed';
+    const dk = $('#dock'), dkr = dk && !dk.hidden && !dk.classList.contains('off') && dk.offsetHeight ? dk.getBoundingClientRect() : null;
+    const lg = $('#legend'), lgr = lg && !lg.hidden && lg.offsetHeight ? lg.getBoundingClientRect() : null;
+    let limit = overlay && sr ? sr.top - par.top - 8 : dkr ? dkr.top - par.top - 8 : par.height - 12;
+    if (lgr && lgr.top - par.top > topPx + 128) limit = Math.min(limit, lgr.top - par.top - 8);
+    profEl.style.maxHeight = `${Math.max(120, Math.round(limit - topPx))}px`;
+    profEl.style.overflow = 'auto';
+  }
 }
 addEventListener('resize', placeProfile);
 function startProfile() {
@@ -1652,6 +1683,7 @@ function profilePick(ndc) {
   for (let i = 0; i <= n; i++) { const t = i / n; line.push(toS([state.prof[0][0] + (state.prof[1][0] - state.prof[0][0]) * t, state.prof[0][1] + (state.prof[1][1] - state.prof[0][1]) * t], 6)); }
   profGroup.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(line), new THREE.LineBasicMaterial({ color: 0xf2c862 })));
   profBody.innerHTML = X.profileSVG(pts);
+  placeProfile();
   requestRender();
 }
 

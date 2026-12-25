@@ -601,6 +601,15 @@ ok(!/#(?:f6d58a|f2c862|e4c483)|228, 196, 131/i.test(vineCss), 'Vineyard panels m
 ok([...vineCss.matchAll(/font: \d+ ([\d.]+)px|font-size: ([\d.]+)px/g)].every(m => +(m[1] || m[2]) >= 11), 'Vineyard text must be at least 11 px');
 ok(fs.readFileSync(path.join(ROOT, 'sw.js'), 'utf8').includes("'app/vinecam.js'"), 'sw.js must store app/vinecam.js for offline use');
 ok(/className = 'expert-only'/.test(mainJs.slice(mainJs.indexOf('function ensureVineUI()'))) && /async function enterStudy\([^\n]*\n\s*if \(!isExpert\(\)/.test(mainJs), 'The 3D vineyard must stay Expert only');
+// P0 (ta-v10-187): keep #vine-ui flex over .expert-only block, unclipped Close vine pill, terrain framing, and Beginner no-3D fallback
+ok(/#app\.mode-expert\s+#vine-ui\.expert-only\s*\{\s*display:\s*flex/.test(vineCss), 'look.css must keep #vine-ui display:flex over #app.mode-expert .expert-only { display:block }');
+ok(/#vine-ui \.v-view \{[^}]*flex:\s*1 0 auto/.test(vineCss), 'look.css #vine-ui .v-view must not squeeze Close vine with flex: 1 1 0');
+const appCss = fs.readFileSync(path.join(ROOT, 'app/app.css'), 'utf8');
+const noGlLine = appCss.match(/#app\.no-gl #stage::after\s*\{[^}]*\}/)?.[0] || '';
+ok(noGlLine && !/\b3-?D\b/i.test(noGlLine), 'app.css no-gl fallback banner must not show 3D wording in Beginner');
+const indexHtml = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
+ok(/<canvas id="gl"[^>]*tabindex="-1"[^>]*aria-hidden="true"/.test(indexHtml), 'index.html #gl must start hidden from Beginner keyboard/a11y focus');
+ok(mainJs.slice(mainJs.indexOf('async function buildTerrainScene('), mainJs.indexOf('// ---- labels')).includes('frameVisible()'), 'buildTerrainScene() must call frameVisible() to clear vineyard offset and frame terrain');
 ok((mainJs.match(/createVineyardScene\(/g) || []).length === 2 && !/createVineyardScene/.test(immJs), 'One reusable vineyard scene, opened from main.js only (first opening and theme change)');
 // Mosel default view slope legibility & dry-stone slate terraces
 const moselSlope = cfgs['de-mosel'].slopeDeg;
