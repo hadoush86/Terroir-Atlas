@@ -13,8 +13,25 @@
   "register_id": "PDO-AT-A0206",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 2002,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.austrianwine.com/our-wine/winegrowing-regions/niederoesterreich-lower-austria/weinviertel",
+     "title": "Weinviertel (wine-growing region)",
+     "publisher": "Österreich Wein Marketing (Austrian Wine Marketing Board)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006693",
+     "title": "DAC-Verordnung „Weinviertel“, consolidated text (in German)",
+     "publisher": "Rechtsinformationssystem des Bundes (RIS), Republic of Austria",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ],
+   "note": "Weinviertel DAC became Austria’s first DAC from the 2002 vintage (released in 2003); the current consolidated decree is BGBl. II Nr. 58/2010 (amended 2020). The EU register dates Weinviertel’s protection from 15 November 1996."
   },
   "governing_body": null,
   "eu_protection_date": "1996-11-15",
@@ -42,12 +59,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -175,13 +189,52 @@
   }
  },
  "gaps": {
-  "items": [
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1996-11-15; that is the register's date, often later than the name's own history."
-   }
-  ],
+  "items": [],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Austria’s oldest preserved grape pips were unearthed in the Weinviertel, and extensive historic cellar lanes and underground town cellars (such as those beneath Retz) testify to centuries of wine trade. Phylloxera reached the Weinviertel in 1882 at Langenzersdorf and Stammersdorf before vineyards were replanted on grafted rootstocks. With the 2002 vintage (released in 2003), Weinviertel DAC for peppery Grüner Veltliner became Austria’s very first Districtus Austriae Controllatus (DAC), joined by Reserve from the 2009 vintage and Große Reserve from 2020.",
+  "key_dates": [
+   {
+    "year": 1882,
+    "event": "Phylloxera first recorded in the Weinviertel"
+   },
+   {
+    "year": 2002,
+    "event": "Weinviertel DAC becomes Austria’s first DAC (from the 2002 vintage, released 2003)"
+   },
+   {
+    "year": 2009,
+    "event": "Weinviertel DAC Reserve category introduced"
+   },
+   {
+    "year": 2020,
+    "event": "Weinviertel DAC Große Reserve category added"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.austrianwine.com/our-wine/winegrowing-regions/niederoesterreich-lower-austria/weinviertel",
+    "title": "Weinviertel (wine-growing region)",
+    "publisher": "Österreich Wein Marketing (Austrian Wine Marketing Board)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.weinvierteldac.at/wein-im-weinviertel/schauplatz-weinviertel/geschichte-des-weinbaus/",
+    "title": "Entwicklung des Weinbaus im Weinviertel (in German)",
+    "publisher": "Regionales Weinkomitee Weinviertel (Weinviertel DAC)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006693",
+    "title": "DAC-Verordnung „Weinviertel“, consolidated text (in German)",
+    "publisher": "Rechtsinformationssystem des Bundes (RIS), Republic of Austria",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }

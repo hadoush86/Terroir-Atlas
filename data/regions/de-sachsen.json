@@ -14,7 +14,23 @@
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "sources": [
+    {
+     "url": "https://www.winesofgermany.com/our-regions/growing-area/75/sachsen",
+     "title": "Sachsen / Saxony (growing area)",
+     "publisher": "Deutsches Weininstitut (Wines of Germany)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.gesetze-im-internet.de/weing_1994/BJNR146710994.html",
+     "title": "Weingesetz (WeinG 1994), § 3 Bestimmte Anbaugebiete (in German)",
+     "publisher": "Bundesministerium der Justiz (gesetze-im-internet.de)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ],
+   "note": "No single national founding year is given in the checked sources: viticulture is documented since 1161 and Sachsen is listed among Germany’s 13 quality wine regions in § 3 of the German Wine Act (Weingesetz 1994). The EU register dates its protection from 15 November 1996."
   },
   "governing_body": null,
   "eu_protection_date": "1996-11-15"
@@ -33,12 +49,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -308,10 +321,6 @@
      "Qualitätslikörwein"
     ],
     "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1996-11-15; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [
@@ -324,5 +333,49 @@
    }
   ],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Viticulture in Saxony’s upper Elbe valley around Meissen and Dresden has been documented for more than 800 years, with the earliest written record dating to 1161. Plantings peaked at around 5,000 hectares in the 17th century under court and church patronage, and the state-owned cellars at Schloss Wackerbarth in Radebeul date back to 1730. After German reunification, Sachsen entered the unified German Wine Act (§ 3 Weingesetz 1994) as one of Germany’s 13 quality wine-growing regions, and private estates rebuilt alongside the Meissen cooperative.",
+  "key_dates": [
+   {
+    "year": 1161,
+    "event": "First written record of viticulture in Saxony"
+   },
+   {
+    "year": 1730,
+    "event": "Schloss Wackerbarth founded in Radebeul"
+   },
+   {
+    "year": 1994,
+    "event": "Sachsen listed among Germany’s 13 quality wine regions in § 3 Weingesetz"
+   },
+   {
+    "year": 1996,
+    "event": "EU wine register dates Sachsen PDO protection from 15 November"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.winesofgermany.com/our-regions/growing-area/75/sachsen",
+    "title": "Sachsen / Saxony (growing area)",
+    "publisher": "Deutsches Weininstitut (Wines of Germany)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.vdp.de/en/die-weine/die-vdpregionen/sachsen-saale-unstrut",
+    "title": "VDP.Sachsen / Saale-Unstrut",
+    "publisher": "VDP.Die Prädikatsweingüter",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.gesetze-im-internet.de/weing_1994/BJNR146710994.html",
+    "title": "Weingesetz (WeinG 1994), § 3 Bestimmte Anbaugebiete (in German)",
+    "publisher": "Bundesministerium der Justiz (gesetze-im-internet.de)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }

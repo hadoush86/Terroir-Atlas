@@ -14,7 +14,23 @@
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "sources": [
+    {
+     "url": "https://www.winesofgermany.com/our-regions/growing-area/74/saale-unstrut",
+     "title": "Saale-Unstrut (growing area)",
+     "publisher": "Deutsches Weininstitut (Wines of Germany)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.gesetze-im-internet.de/weing_1994/BJNR146710994.html",
+     "title": "Weingesetz (WeinG 1994), § 3 Bestimmte Anbaugebiete (in German)",
+     "publisher": "Bundesministerium der Justiz (gesetze-im-internet.de)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ],
+   "note": "No single national founding year is given in the checked sources: viticulture is documented since 998 and Saale-Unstrut is listed among Germany’s 13 quality wine regions in § 3 of the German Wine Act (Weingesetz 1994). The EU register dates its protection from 15 November 1996."
   },
   "governing_body": null,
   "eu_protection_date": "1996-11-15"
@@ -33,12 +49,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -313,13 +326,49 @@
      "Qualitätsperlwein b. A."
     ],
     "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1996-11-15; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Viticulture along the Saale and Unstrut rivers was first documented in the year 998, giving Germany’s northernmost quality wine region more than a thousand years of terraced stone-wall vineyards and monastic heritage, including the 12th-century Kloster Pforta estate. After German reunification, Saale-Unstrut was included among Germany’s 13 quality wine-growing regions in § 3 of the German Wine Act (Weingesetz 1994), and its first estates joined the VDP in 1996.",
+  "key_dates": [
+   {
+    "year": 998,
+    "event": "First written record of viticulture along the Saale and Unstrut"
+   },
+   {
+    "year": 1994,
+    "event": "Saale-Unstrut listed among Germany’s 13 quality wine regions in § 3 Weingesetz"
+   },
+   {
+    "year": 1996,
+    "event": "EU wine register dates Saale-Unstrut PDO protection from 15 November"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.winesofgermany.com/our-regions/growing-area/74/saale-unstrut",
+    "title": "Saale-Unstrut (growing area)",
+    "publisher": "Deutsches Weininstitut (Wines of Germany)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.vdp.de/en/die-weine/die-vdpregionen/sachsen-saale-unstrut",
+    "title": "VDP.Sachsen / Saale-Unstrut",
+    "publisher": "VDP.Die Prädikatsweingüter",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.gesetze-im-internet.de/weing_1994/BJNR146710994.html",
+    "title": "Weingesetz (WeinG 1994), § 3 Bestimmte Anbaugebiete (in German)",
+    "publisher": "Bundesministerium der Justiz (gesetze-im-internet.de)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }

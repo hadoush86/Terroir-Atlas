@@ -5323,6 +5323,136 @@ for _f in sorted((ROOT / 'pipeline/config/curated_pages').glob('*.json')):
     assert _f.stem not in C, f'{_f.stem} is both a file and an entry here'
     C[_f.stem] = {k: v for k, v in json.loads(_f.read_text('utf8')).items() if k != 'id'}
 
+# ---- Tier 5, second list, group 6 (26 Dec 2026): 9 wine areas of Germany and Austria ----
+import t5_de_at as t5da
+
+C['de-rheinhessen'] = {
+    'checked': '2026-12-26', 'wine': 'Rheinhessen Riesling, Silvaner and Pinot', 'colour': 'Mostly white (75%) and red (25%)', 'grape': 'Riesling, Müller-Thurgau, Silvaner',
+    'say': [{'text': 'Rheinhessen', 'na': 'The checked German Wiktionary pages show no entry for this name.', 'src': [t5da.DWI_RH]}],
+    'taste': {'text': 'Riesling: peach, apple and racy acidity, often mineral from the red-slate Roter Hang above the Rhine. Silvaner: discreetly fragrant with herb and gooseberry notes. Pinot Blanc: pale yellow with a gentle nutty aroma and crisp acidity.', 'src': [D_RI, t5da.DWI_SILV, t5da.DWI_WB, t5da.DWI_RH]},
+    'style': {'text': 'Germany’s largest wine region spans fresh everyday whites and reds to top dry single-vineyard Riesling and Silvaner, plus Prädikat sweet wines and sparkling Sekt.', 'src': [t5da.DWI_RH, EU8(10866, 'Rheinhessen')]},
+    'grapes': {'text': 'White grapes cover 75% of 27,657 ha (2025): Riesling leads with 5,471 ha, followed by Müller-Thurgau (3,761 ha), Pinot Gris (2,462 ha, Germany’s largest), Silvaner (1,763 ha, about 43% of Germany’s total), Chardonnay (1,187 ha) and Pinot Blanc. Reds (25%) are led by Dornfelder, Pinot Noir and Portugieser.', 'src': [t5da.DWI_RH, t5da.DWI_DF]},
+    'levels': DE_LEVELS,
+    'area': {'text': 'Rolling hill country between Mainz, Worms, Alzey and Bingen, framed by the great curve of the Rhine to the north and east and the Nahe to the west. Mild, low-rainfall climate on loess, limestone and loam, with famous red slaty-sandy Rotliegendes soils on the steep riverfront slopes of Nierstein and Nackenheim.', 'src': [t5da.DWI_RH, t5da.DWI_GLOCK]},
+    'temp': DE_MIX_TEMP, 'glass': DE_MIX_GLASS, 'decant': DE_DECANT('Rheinhessen wines'),
+    'age': {'text': 'For Riesling, the main grape: best from a year after the harvest, and many need a few years; top wines keep almost without limit. Müller-Thurgau is generally best drunk in its first years after harvest.', 'src': [D_RI, t5da.DWI_MT_SEM]},
+    'food': {'text': 'For Riesling and Pinot Blanc, major white grapes: grilled fish, seafood, veal, pork, poultry or mushrooms in cream sauce; off-dry Riesling with Thai curry; sweet Riesling with blue cheese.', 'src': [D_SEA, D_MUSH, D_BBQ, D_CHEESE, t5da.DWI_WB]}, 'foods': ['seafood', 'poultry', 'pork', 'veg', 'cheese'],
+    'try': [{'id': 'de-pfalz', 'why': 'The southern neighbour, Germany’s second-largest region and biggest Riesling producer'}, {'id': 'de-nahe', 'why': 'Just across the Nahe river to the west, with Riesling on varied volcanic and slate soils'}, {'id': 'de-rheingau', 'why': 'Across the Rhine to the north, renowned for south-facing Riesling slopes'}],
+    'producers': DE_TIERS('Rheinhessen'),
+}
+C['de-wurttemberg'] = {
+    'checked': '2026-12-26', 'wine': 'Württemberg reds (Lemberger, Trollinger) and Riesling', 'colour': 'Mostly red (65%) and white (35%)', 'grape': 'Riesling, Lemberger, Trollinger',
+    'say': [{'text': 'Württemberg', 'ipa': '[ˈvʏʁtəmbɛʁk]', 'easy': 'VURT-tem-bairk', 'src': [WIKTDE('W%C3%BCrttemberg')]}],
+    'taste': {'text': 'Trollinger: light ruby red, fresh and juicy with wild-cherry and faint muscat notes. Lemberger (Blaufränkisch): deeper red, fruity and spicy, gaining warmth and tannin structure in oak. Riesling: fruity with lively acidity.', 'src': [t5da.DWI_TROL, t5da.DWI_LEMB, D_RI]},
+    'style': {'text': 'Germany’s foremost red-wine region in the south, spanning light everyday Trollinger and summery co-fermented Schillerwein (from red and white grapes) to structured dry Lemberger, Schwarzriesling and Spätburgunder, alongside fresh Riesling whites.', 'src': [t5da.DWI_WU, t5da.DWI_TROL, t5da.DWI_LEMB]},
+    'grapes': {'text': 'Red grapes cover 65% (6,721 ha) of 10,694 ha (2025): Lemberger (1,661 ha), Trollinger (1,614 ha), Spätburgunder (1,242 ha) and Schwarzriesling (1,030 ha) lead. Riesling (1,995 ha) accounts for about half of the white plantings, alongside Kerner and Müller-Thurgau.', 'src': [t5da.DWI_WU]},
+    'levels': DE_LEVELS,
+    'area': {'text': 'Germany’s fourth-largest wine region, centred on the Neckar valley around Stuttgart and Heilbronn and extending into the sheltered valleys of the Rems, Enz, Kocher, Jagst and Tauber, plus Lake Constance. High share of steep terraced slopes; more than 50 cooperatives market about 80% of the region’s wine.', 'src': [t5da.DWI_WU]},
+    'temp': DE_MIX_TEMP, 'glass': DE_MIX_GLASS, 'decant': DE_DECANT('Württemberg wines'),
+    'age': {'text': 'Light Trollinger needs no multi-year cellaring and is ready to drink in the year after harvest, says the German Wine Institute. Riesling is best from a year after harvest, with top wines keeping almost without limit; no exact year range is given for Lemberger.', 'src': [t5da.DWI_TROL, D_RI]},
+    'food': {'text': 'Trollinger with hearty cold snacks (Brotzeit), pale meats or fresh mild cheese; structured Lemberger with Swabian roast beef with onions (Zwiebelrostbraten), braised meats, game, lamb or aged mountain cheese.', 'src': [t5da.DWI_TROL, t5da.DWI_LEMB]}, 'foods': ['meat', 'pork', 'cheese'],
+    'try': [{'id': 'de-baden', 'why': 'The western neighbour across Baden-Württemberg, Germany’s Pinot Noir heartland'}, {'id': 'de-franken', 'why': 'Immediately to the north-east, known for dry Silvaner in Bocksbeutel bottles'}, {'id': 'at-burgenland', 'why': 'Austria’s home of Lemberger under its Austrian name, Blaufränkisch'}],
+    'producers': DE_TIERS('Württemberg'),
+}
+C['de-sachsen'] = {
+    'checked': '2026-12-26', 'wine': 'Sachsen (Saxony) cool-climate whites', 'colour': 'Mostly white (81%) and red (19%)', 'grape': 'Riesling, Müller-Thurgau, Pinot Blanc',
+    'say': [{'text': 'Sachsen', 'ipa': '[ˈzaksn̩]', 'easy': 'ZAHK-sen', 'src': [WIKTDE('Sachsen')]}],
+    'taste': {'text': 'Riesling: peach, apple and lively acidity. Pinot Blanc (Weißburgunder): delicate apple, pear and light nutty notes. Müller-Thurgau: light, floral and gently aromatic with mild to crisp acidity.', 'src': [D_RI, t5da.DWI_WB, t5da.DWI_MT_SEM]},
+    'style': {'text': 'Small-production, cool-climate continental wines — predominantly crisp, aromatic dry whites plus traditional-method sparkling wine and limited Pinot Noir reds — mostly enjoyed within Saxony itself.', 'src': [t5da.DWI_SA, t5da.VDP_SSU]},
+    'grapes': {'text': 'White grapes cover 81% of 531 ha (2025): Riesling leads (75 ha), alongside Müller-Thurgau, Pinot Blanc, Pinot Gris and Traminer. Goldriesling (28 ha) is a rare regional speciality grown almost exclusively in Saxony. Reds (19%) are led by Pinot Noir (45 ha).', 'src': [t5da.DWI_SA]},
+    'levels': DE_LEVELS,
+    'area': {'text': 'Germany’s easternmost wine region, stretching about 55 km along the upper Elbe valley at 51° N around Pirna, Dresden, Radebeul, Meissen and Diesbar-Seußlitz (plus small outlying parcels near Wittenberg). Steep dry-stone terraced slopes of weathered granite and gneiss, plus loess and sand; continental climate with warm days, cool nights and 1,600 hours of sunshine.', 'src': [t5da.DWI_SA, EU8(11680, 'Sachsen')]},
+    'temp': DE_MIX_TEMP, 'glass': DE_MIX_GLASS, 'decant': DE_DECANT('Saxon wines'),
+    'age': {'text': 'For Riesling, the leading grape: best from a year after harvest, with top wines keeping almost without limit. Müller-Thurgau is best drunk in its first years after harvest.', 'src': [D_RI, t5da.DWI_MT_SEM]},
+    'food': {'text': 'For Riesling and Pinot Blanc, the main white grapes: seafood, grilled fish, veal, pork, poultry or mushrooms in cream sauce; local wine taverns serve Saxon wines with hearty regional dishes.', 'src': [t5da.DWI_SA, t5da.DWI_WB, D_SEA, D_MUSH]}, 'foods': ['seafood', 'poultry', 'pork', 'veg'],
+    'try': [{'id': 'de-saale-unstrut', 'why': 'Germany’s northernmost region 160 km west, sharing a cool continental 51st-parallel climate'}, {'id': 'de-franken', 'why': 'Dry continental German whites further south-west along the Main'}, {'id': 'de-mittelrhein', 'why': 'Another tiny German river-valley region of steep terraced slopes'}],
+    'producers': DE_TIERS('Sachsen'),
+}
+C['de-saale-unstrut'] = {
+    'checked': '2026-12-26', 'wine': 'Saale-Unstrut dry whites and sparkling Sekt', 'colour': 'Mostly white, with some red', 'grape': 'Weißburgunder (Pinot Blanc), Müller-Thurgau, Riesling',
+    'say': [{'text': 'Saale-Unstrut', 'ipa': '[ˈzaːlə] · [ˈʊnstʁuːt]', 'easy': 'ZAH-luh OON-shtroot', 'src': [WIKTDE('Saale'), WIKTDE('Unstrut')]}],
+    'taste': {'text': 'Delicate, crisp and clearly defined cool-climate wines. Pinot Blanc: pale yellow, lightly nutty with crisp acidity. Müller-Thurgau: light, gently floral and fruity. Silvaner: discreetly herbal.', 'src': [t5da.DWI_SU, t5da.DWI_WB, t5da.DWI_MT_SEM, t5da.DWI_SILV]},
+    'style': {'text': 'Mainly dry, fine-boned, refreshing white wines shaped by long ripening and low average yields (about 50 hl/ha), alongside traditional sparkling Sekt and small amounts of red wine; almost all output is drunk regionally.', 'src': [t5da.DWI_SU, t5da.WBV_SU]},
+    'grapes': {'text': 'Across 868 ha (2025), Pinot Blanc (Weißburgunder, 116 ha) and Müller-Thurgau (110 ha) are the leading varieties, alongside Riesling, Silvaner, Bacchus and red Dornfelder.', 'src': [t5da.DWI_SU]},
+    'levels': DE_LEVELS,
+    'area': {'text': 'Germany’s northernmost quality wine region, along the 51st parallel in the sheltered river valleys of the Saale and Unstrut around Freyburg, Naumburg and Bad Kösen (plus small outlying vineyards near Eisleben). Steep dry-stone terraces on shell limestone (Muschelkalk), coloured sandstone and loess; very dry continental climate with around 500 mm annual rainfall and 1,600 sunshine hours.', 'src': [t5da.DWI_SU, EU8(30617, 'Saale-Unstrut')]},
+    'temp': DE_MIX_TEMP, 'glass': DE_MIX_GLASS, 'decant': DE_DECANT('Saale-Unstrut wines'),
+    'age': {'text': 'Müller-Thurgau is not built for long cellaring and tastes best in its first years after harvest, says the German Wine Institute. No region-specific keeping figures in years are given for Saale-Unstrut Pinot Blanc or other styles.', 'src': [t5da.DWI_MT_SEM]},
+    'food': {'text': 'For Pinot Blanc (Weißburgunder), the top grape: seafood, fish, veal, pork and poultry, or barrique-aged styles with lamb and light game.', 'src': [t5da.DWI_WB]}, 'foods': ['seafood', 'poultry', 'pork', 'meat'],
+    'try': [{'id': 'de-sachsen', 'why': 'The eastern sister region on the Elbe along the same 51st parallel'}, {'id': 'de-franken', 'why': 'Shell-limestone Silvaner and dry whites further south'}, {'id': 'de-hessische-bergstrasse', 'why': 'Another of Germany’s small, mostly locally enjoyed wine regions'}],
+    'producers': DE_TIERS('Saale-Unstrut'),
+}
+C['at-weinviertel'] = {
+    'checked': '2026-12-26', 'wine': 'Weinviertel DAC (Grüner Veltliner)', 'colour': 'White only for Weinviertel DAC (region 79% white, 21% red)', 'grape': 'Grüner Veltliner',
+    'say': [{'text': 'Weinviertel', 'ipa': '[ˈvaɪ̯nˌfɪʁtl̩]', 'easy': 'VINE-feer-tel', 'src': [WIKTDE('Weinviertel')]}],
+    'taste': {'text': 'Characteristic “Pfefferl” (green and white pepper, turning to black pepper with maturity) alongside fresh fruit and lively acidity. Reserve and Große Reserve are denser, fuller and spicy, with subtle oak or botrytis permitted.', 'src': [t5da.AW_WV, EU8(11376, 'Weinviertel')]},
+    'style': {'text': 'Dry Grüner Veltliner spanning crisp, unoaked classic Weinviertel DAC (min. 12% alcohol, max. 6 g/l sugar) to powerful, longer-matured Reserve and Große Reserve (min. 13% alcohol). Other grapes (such as Zweigelt, Welschriesling and Riesling) are bottled under Niederösterreich.', 'src': [t5da.AW_WV, t5da.RIS_WV]},
+    'grapes': {'text': 'Grüner Veltliner is the sole permitted grape for Weinviertel DAC and covers 50% (6,829 ha) of the region’s 13,730 ha — roughly half of Austria’s plantings. Zweigelt (13%), Welschriesling (6.5%) and Riesling (5.1%) follow for non-DAC regional wines.', 'src': [t5da.AW_WV]},
+    'levels': {'text': 'Three Weinviertel DAC tiers by law: classic Weinviertel DAC (inspectable from 1 January after harvest), Reserve (min. 13% alcohol, from 15 March after harvest) and Große Reserve (min. 13% alcohol, from 1 November after harvest).', 'src': [t5da.AW_WV, t5da.RIS_WV]},
+    'area': {'text': 'Austria’s largest specific wine-growing region (13,730 ha), stretching north of the Danube to the Czech and Slovak borders and from the Manhartsberg eastwards, around Retz, Röschitz, Poysdorf, Falkenstein and Wolkersdorf. More than half of the vines grow on glacial loess, alongside granite in the west, limestone cliffs around Staatz and Falkenstein, and Vienna Basin sediments.', 'src': [t5da.AW_WV, EU8(11376, 'Weinviertel')]},
+    'temp': {**AT_TEMP, 'text': '9–11 °C when young and light, 11–13 °C when ripe and full.'}, 'glass': {**AT_GLASS, 'text': 'A fairly small, tulip-shaped glass. Fill it no further than its widest point.'}, 'decant': DE_DECANT('Weinviertel wines'),
+    'age': NO_AGE9('Weinviertel'),
+    'food': {'text': 'Classic Weinviertel DAC with Wiener schnitzel, wine-tavern cold cuts, ham-and-cheese pasta or Mediterranean bistro dishes; Reserve wines with creative cuisine and spicy Asian dishes.', 'src': [t5da.AW_WV]}, 'foods': ['poultry', 'pork', 'pasta', 'cheese'],
+    'try': [{'id': 'at-kamptal', 'why': 'Just across the Manhartsberg ridge to the west, with Grüner Veltliner and Riesling'}, {'id': 'at-wagram', 'why': 'Deep loess terraces immediately south along the Danube'}, {'id': 'cz-morava', 'why': 'Just over the Czech border to the north, sharing many of the same varieties'}],
+    'producers': AT_TIERS('Weinviertel'),
+}
+C['at-wien'] = {
+    'checked': '2026-12-26', 'wine': 'Wien (Vienna) and Wiener Gemischter Satz DAC', 'colour': 'Mostly white (84%) and red (16%)', 'grape': 'Wiener Gemischter Satz (field blend), Grüner Veltliner, Riesling',
+    'say': [{'text': 'Wien', 'ipa': '[viːn]', 'easy': 'veen', 'src': [WIKTDE('Wien')]}],
+    'taste': {'text': 'Fresh, fragrant, lively white field blends and varietal Grüner Veltliner and Riesling, becoming denser and more complex from village and single-vineyard sites such as Nußberg; southern districts also yield fuller whites and opulent red blends.', 'src': [t5da.AW_WI, EU8(11499, 'Wien')]},
+    'style': {'text': 'Urban capital-city viticulture famous for Wiener Gemischter Satz — traditional field blends where at least three white varieties are co-planted, harvested and fermented together — alongside single-varietal whites and reds served in Vienna’s Heuriger taverns.', 'src': [t5da.AW_WI, t5da.RIS_WI]},
+    'grapes': {'text': 'White grapes cover 84% (493 ha) of 588 ha: Wiener Gemischter Satz field blends lead at 41% (239 ha), followed by Grüner Veltliner (16%), Riesling (7.8%), Zweigelt (5.5%), Pinot Blanc (4.5%), Chardonnay (4.0%) and Pinot Noir (3.3%).', 'src': [t5da.AW_WI]},
+    'levels': {'text': 'Qualitätswein Wien covers all permitted white and red styles. Wiener Gemischter Satz DAC (since 2013) has three tiers: Gebietswein (dry, max. 12.5% abv, no strong oak), Ortswein (7 named Viennese districts, min. 12.5% abv) and Riedenwein (single vineyard, min. 12.5% abv, dry or medium-dry).', 'src': [t5da.AW_WI, t5da.RIS_WI]},
+    'area': {'text': 'Unique among world capitals for substantial commercial viticulture inside city limits (588 ha), legally protected against development. Limestone-rich flysch and marine sediments on the Nußberg, Kahlenberg and Bisamberg north and west of the city; chernozem, gravel and clay soils around Mauer and Oberlaa in the south.', 'src': [t5da.AW_WI, EU8(11499, 'Wien')]},
+    'temp': AT_TEMP, 'glass': AT_GLASS, 'decant': DE_DECANT('Viennese wines'),
+    'age': {'text': 'Single-vineyard (Riedenwein) Wiener Gemischter Satz DAC brings years of enjoyment thanks to longer cellar maturation, says Austrian Wine. No exact number of years is given.', 'src': [t5da.AW_WI]},
+    'food': {'text': 'Classic Wiener Gemischter Satz with hearty Heuriger wine-tavern fare: cold platters, ham-and-cheese pasta, meat patties and crispy roast pork; top single-vineyard wines with Asian or Mediterranean dishes.', 'src': [t5da.AW_WI]}, 'foods': ['pork', 'meat', 'pasta', 'cheese'],
+    'try': [{'id': 'at-wiener-gemischter-satz', 'why': 'The dedicated DAC entry for Vienna’s traditional co-planted field blend'}, {'id': 'at-wagram', 'why': 'Immediately upriver around Klosterneuburg and the north Danube loess ridge'}, {'id': 'at-thermenregion', 'why': 'Just south of Vienna, home to Zierfandler, Rotgipfler and Pinot Noir'}],
+    'producers': AT_TIERS('Wien'),
+}
+C['at-wagram'] = {
+    'checked': '2026-12-26', 'wine': 'Wagram DAC (Grüner and Roter Veltliner)', 'colour': 'Mostly white (83%) and red (17%)', 'grape': 'Grüner Veltliner, Roter Veltliner, Riesling',
+    'say': [{'text': 'Wagram', 'na': 'The checked German Wiktionary pages show no entry for this name.', 'src': [t5da.AW_WG]}],
+    'taste': {'text': 'Bright fruit, subtle loess-driven spiciness and inviting, hearty texture. Grüner Veltliner combines substance with drinkability; Riesling shows clear fruit and lively acidity; native Roter Veltliner is elegant, extract-rich and finely spicy.', 'src': [t5da.AW_WG, t5da.AW_RV, EU8(10587, 'Wagram')]},
+    'style': {'text': 'Predominantly dry white wines shaped by deep glacial loess (with no dominant oak under Wagram DAC), plus some of Lower Austria’s richer dry reds (Zweigelt, Pinot Noir, St. Laurent) at regional and village levels.', 'src': [t5da.AW_WG, t5da.RIS_WG]},
+    'grapes': {'text': 'White grapes cover 83% (1,990 ha) of 2,411 ha: Grüner Veltliner dominates at 54% (1,302 ha), followed by red Zweigelt (12%, 290 ha), Riesling (5.5%) and the local speciality Roter Veltliner (4.8%, 115 ha — most of Austria’s plantings).', 'src': [t5da.AW_WG, t5da.AW_RV]},
+    'levels': {'text': 'Wagram DAC (since the 2021 vintage) uses a three-tier origin pyramid, all dry: Gebietswein (13 white and red varieties), Ortswein (27 named villages, 7 single-varietal wines) and Riedenwein (single vineyard, exclusively monovarietal Grüner Veltliner, Roter Veltliner or Riesling).', 'src': [t5da.AW_WG, t5da.RIS_WG]},
+    'area': {'text': 'Two zones on either side of the Danube east of the Kamptal: north of the river, a 30 km-long ridge of deep, wind-blown calcareous loess over ancient gravel and marine deposits (Fels, Feuersbrunn, Kirchberg, Großriedenthal); south of the river, the Tulln Basin and historic wine town of Klosterneuburg on flysch and loam.', 'src': [t5da.AW_WG, EU8(10587, 'Wagram')]},
+    'temp': AT_TEMP, 'glass': AT_GLASS, 'decant': DE_DECANT('Wagram wines'),
+    'age': {'text': 'Austrian Wine notes that yield-restricted Roter Veltliner has good to great ageing potential. Checked official sources give no exact number of years for Wagram wines.', 'src': [t5da.AW_WG, t5da.AW_RV]},
+    'food': {'text': 'Grüner and Roter Veltliner with rich vegetable dishes, Wiener schnitzel, meat patties, vitello tonnato, ravioli, spicy curries and even kimchi; full-bodied reds with robust meat dishes.', 'src': [t5da.AW_WG]}, 'foods': ['poultry', 'meat', 'veg', 'pasta'],
+    'try': [{'id': 'at-kamptal', 'why': 'Immediately west across the valley, with rockier soils and classic Grüner Veltliner and Riesling'}, {'id': 'at-kremstal', 'why': 'Upriver around Krems, combining primary rock and deep loess'}, {'id': 'at-wien', 'why': 'Just downriver from Klosterneuburg, inside the capital city'}],
+    'producers': AT_TIERS('Wagram'),
+}
+C['at-traisental'] = {
+    'checked': '2026-12-26', 'wine': 'Traisental DAC (Grüner Veltliner and Riesling)', 'colour': 'White only for Traisental DAC (region 87% white, 13% red)', 'grape': 'Grüner Veltliner, Riesling',
+    'say': [{'text': 'Traisental', 'na': 'The checked German Wiktionary pages show no entry for this name.', 'src': [t5da.AW_TR]}],
+    'taste': {'text': 'Grüner Veltliner: fresh, fruity and spicy with a firm mineral backbone and finesse. Riesling: elegant, dense and aromatic with pronounced mineral focus. Reserve wines are robust, concentrated and long in the finish.', 'src': [t5da.AW_TR, EU8(11383, 'Traisental')]},
+    'style': {'text': 'Crisp, dry, mineral-driven white wines shaped by calcareous gravel conglomerate and cool Alpine-Pannonian nights, spanning fresh regional and village bottlings to structured single-vineyard and Reserve wines.', 'src': [t5da.AW_TR, t5da.RIS_TR]},
+    'grapes': {'text': 'White grapes cover 87% (746 ha) of 861 ha: Grüner Veltliner dominates at 62% (536 ha), one of Austria’s highest shares, with Riesling at 6.4% (55 ha). Only these two grapes qualify for Traisental DAC; Zweigelt (8.3%) and other varieties are sold as Niederösterreich.', 'src': [t5da.AW_TR]},
+    'levels': {'text': 'Four dry Traisental DAC tiers by law: Gebietswein (min. 11.5% abv), Ortswein (min. 12.0% abv), Riedenwein (single vineyard, min. 12.5% abv) and Reserve (min. 13.0% abv, inspectable from 1 July after harvest, delicate oak or botrytis allowed).', 'src': [t5da.AW_TR, t5da.RIS_TR]},
+    'area': {'text': 'Small terraced rolling hills along the Traisen river south of the Danube, between St. Pölten, Herzogenburg and Traismauer (861 ha). Predominantly calcareous sedimentary soils — loess interspersed with coarse dolomitic gravel conglomerate and calcareous sand — where warm Pannonian air meets cool Alpine breezes.', 'src': [t5da.AW_TR, EU8(11383, 'Traisental')]},
+    'temp': {**AT_TEMP, 'text': '9–11 °C when young and light, 11–13 °C when ripe and full.'}, 'glass': {**AT_GLASS, 'text': 'A fairly small, tulip-shaped glass. Fill it no further than its widest point.'}, 'decant': DE_DECANT('Traisental wines'),
+    'age': {'text': 'Calcareous soils support acidity for good longevity, and Traisental DAC Reserve wines have extremely high longevity, says Austrian Wine. No exact number of years is given.', 'src': [t5da.AW_TR]},
+    'food': {'text': 'Modern regional fish and poultry dishes, Mediterranean or Asian-inspired cuisine, and especially raw fish (sushi, sashimi) or spiced crustaceans.', 'src': [t5da.AW_TR]}, 'foods': ['seafood', 'poultry'],
+    'try': [{'id': 'at-kremstal', 'why': 'Just across the Danube to the north-west, with the same two DAC grapes'}, {'id': 'at-wachau', 'why': 'Steep stone-terraced Grüner Veltliner and Riesling upriver to the west'}, {'id': 'at-wagram', 'why': 'Deep-loess Veltliner immediately downstream to the east'}],
+    'producers': AT_TIERS('Traisental'),
+}
+C['at-neusiedlersee'] = {
+    'checked': '2026-12-26', 'wine': 'Neusiedlersee DAC (Zweigelt reds and sweet whites)', 'colour': 'White (51%) and red (49%)', 'grape': 'Zweigelt, Welschriesling, Grüner Veltliner',
+    'say': [{'text': 'Neusiedlersee', 'na': 'The checked German Wiktionary pages show no entry for this name.', 'src': [t5da.AW_NS]}],
+    'taste': {'text': 'Dry Neusiedlersee DAC Zweigelt: fruity, spicy and harmonious with heart cherry, dark berries and subtle herbs; Reserve adds black cherry, blackberry, elderberry, spice and mineral depth. Sweet Welschriesling Prädikatsweine show exotic aromas, delicate honey and crisp acidity.', 'src': [t5da.AW_NS, t5da.AW_WR, EU8(10377, 'Neusiedlersee')]},
+    'style': {'text': 'Two signature pillars on the warm eastern shore of Lake Neusiedl: generous, cherry-fruited dry Zweigelt reds (classic and oak-aged Reserve) and world-renowned botrytised sweet white Prädikatsweine (Spätlese, Auslese, Beerenauslese and Trockenbeerenauslese) from the misty Seewinkel.', 'src': [t5da.AW_NS, t5da.RIS_NS]},
+    'grapes': {'text': 'Nearly even split across 5,959 ha (51% white, 49% red): Zweigelt leads at 23% (1,398 ha), followed by Grüner Veltliner (9.9%), Welschriesling (9.7%), Blaufränkisch (8.7%), Chardonnay (7.4%) and Pinot Blanc (4.4%). Dry DAC is Zweigelt; sweet DAC allows all white Qualitätswein grapes.', 'src': [t5da.AW_NS]},
+    'levels': {'text': 'Neusiedlersee DAC covers dry Zweigelt (min. 12% abv, max. 4 g/l sugar) and fruity-sweet white Spätlese/Auslese (min. 45 g/l sugar). Neusiedlersee DAC Reserve covers oak-aged dry Zweigelt (min. 13% abv) and nobly sweet Beerenauslese/Trockenbeerenauslese (may add “Seewinkel” if from Apetlon, Illmitz or Podersdorf).', 'src': [t5da.AW_NS, t5da.RIS_NS]},
+    'area': {'text': 'Burgenland’s largest DAC region (5,959 ha), stretching from the hills around Gols across the flat Heideboden to the shallow salt-water lakes (Zicklacken) of the Seewinkel on the eastern side of Lake Neusiedl. Hot, dry Pannonian summers moderated by the lake, with autumn fogs aiding noble rot, on loamy, sandy, gravelly and calcareous soils.', 'src': [t5da.AW_NS, EU8(10377, 'Neusiedlersee')]},
+    'temp': AT_TEMP, 'glass': AT_GLASS, 'decant': DE_DECANT('Neusiedlersee wines'),
+    'age': {'text': 'Austrian Wine notes that red Neusiedlersee DAC Reserve wines offer great storage potential, and sweet Prädikatsweine are among Austria’s great age-worthy dessert wines. No exact number of years is given.', 'src': [t5da.AW_NS, t5da.AW_WR]},
+    'food': {'text': 'Classic Neusiedlersee DAC Zweigelt with Pannonian roast beef or traditional St Martin’s Day goose; Reserve wines with braised game or assertive beef dishes.', 'src': [t5da.AW_NS]}, 'foods': ['meat', 'poultry'],
+    'try': [{'id': 'at-burgenland', 'why': 'The wider federal state covering all six Burgenland DACs'}, {'id': 'at-leithaberg', 'why': 'Directly across Lake Neusiedl on the western shore, on limestone and slate'}, {'id': 'at-ruster-ausbruch', 'why': 'Famous noble-rot sweet wine on the western bank of the same lake'}],
+    'producers': AT_TIERS('Neusiedlersee'),
+}
+
 # Polish pass P4: official or labelled general rows. Always last, so that a rebuild never brings an older row back.
 import p4_gaps
 p4_gaps.apply(C)

@@ -14,7 +14,23 @@
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "sources": [
+    {
+     "url": "https://www.winesofgermany.com/our-regions/growing-area/70/rheinhessen",
+     "title": "Rheinhessen (growing area)",
+     "publisher": "Deutsches Weininstitut (Wines of Germany)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.gesetze-im-internet.de/weing_1994/BJNR146710994.html",
+     "title": "Weingesetz (WeinG 1994), § 3 Bestimmte Anbaugebiete (in German)",
+     "publisher": "Bundesministerium der Justiz (gesetze-im-internet.de)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ],
+   "note": "No single national founding year is given in the checked sources: the region took the name Rheinhessen in 1816 and is listed among Germany’s 13 quality wine regions in § 3 of the German Wine Act (Weingesetz 1994). The EU register dates its protection from 18 September 1973."
   },
   "governing_body": null,
   "eu_protection_date": "1973-09-18"
@@ -33,12 +49,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -396,13 +409,49 @@
      "Classic"
     ],
     "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "The Romans planted vines along the left bank of the Rhine, and Germany’s oldest documented vineyard site — the Niersteiner Glöck — lies in Rheinhessen. After the Congress of Vienna the left-bank territory passed to the Grand Duchy of Hesse-Darmstadt in 1816, giving the province its name, before joining Rhineland-Palatinate in 1946. Today it is Germany’s largest wine-growing region, listed among the 13 quality regions under § 3 of the German Wine Act (Weingesetz 1994).",
+  "key_dates": [
+   {
+    "year": 1816,
+    "event": "Territory becomes the province of Rheinhessen under Hesse-Darmstadt"
+   },
+   {
+    "year": 1946,
+    "event": "Rheinhessen becomes part of Rhineland-Palatinate"
+   },
+   {
+    "year": 1973,
+    "event": "EU wine register dates Rheinhessen PDO protection from 18 September"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.winesofgermany.com/our-regions/growing-area/70/rheinhessen",
+    "title": "Rheinhessen (growing area)",
+    "publisher": "Deutsches Weininstitut (Wines of Germany)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.rheinhessen.de/staedte-entdecken",
+    "title": "Städte in Rheinhessen entdecken: Kultur, Wein und Geschichte (in German)",
+    "publisher": "Rheinhessen-Touristik GmbH",
+    "accessed": "2026-12-26",
+    "tier": "reliable"
+   },
+   {
+    "url": "https://www.gesetze-im-internet.de/weing_1994/BJNR146710994.html",
+    "title": "Weingesetz (WeinG 1994), § 3 Bestimmte Anbaugebiete (in German)",
+    "publisher": "Bundesministerium der Justiz (gesetze-im-internet.de)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }

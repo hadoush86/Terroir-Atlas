@@ -14,7 +14,23 @@
   "status": "registered",
   "year_created": {
    "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "sources": [
+    {
+     "url": "https://www.austrianwine.com/our-wine/winegrowing-regions/wien-vienna",
+     "title": "Wien / Vienna (wine-growing region)",
+     "publisher": "Österreich Wein Marketing (Austrian Wine Marketing Board)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008544",
+     "title": "DAC-Verordnung „Wiener Gemischter Satz“, consolidated text (in German)",
+     "publisher": "Rechtsinformationssystem des Bundes (RIS), Republic of Austria",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ],
+   "note": "No single founding year is given for the city-state wine region of Wien. Its regional DAC — Wiener Gemischter Satz DAC — was established from the 2013 vintage (consolidated RIS 20008544). The EU register dates Wien’s protection from 15 November 1996."
   },
   "governing_body": null,
   "eu_protection_date": "1996-11-15"
@@ -33,12 +49,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -253,13 +266,42 @@
      "Reserve"
     ],
     "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1996-11-15; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Vines grew inside Vienna’s city walls until the late Middle Ages and remain a living economic and green-belt fixture across the capital’s outer districts today, protected by a Viennese state law requiring existing vineyards to stay under vine. Traditional field-blend white wine — Wiener Gemischter Satz — was added to Slow Food’s Ark of Taste in 2008 and gained DAC status from the 2013 vintage. In 2019 Vienna’s Heuriger wine-tavern culture was inscribed on Austria’s list of UNESCO intangible cultural heritage.",
+  "key_dates": [
+   {
+    "year": 2008,
+    "event": "Wiener Gemischter Satz enters Slow Food’s Ark of Taste"
+   },
+   {
+    "year": 2013,
+    "event": "Wiener Gemischter Satz gains Austrian DAC status"
+   },
+   {
+    "year": 2019,
+    "event": "Viennese Heuriger wine-tavern culture inscribed on Austria’s UNESCO intangible cultural heritage list"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.austrianwine.com/our-wine/winegrowing-regions/wien-vienna",
+    "title": "Wien / Vienna (wine-growing region)",
+    "publisher": "Österreich Wein Marketing (Austrian Wine Marketing Board)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008544",
+    "title": "DAC-Verordnung „Wiener Gemischter Satz“, consolidated text (in German)",
+    "publisher": "Rechtsinformationssystem des Bundes (RIS), Republic of Austria",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }

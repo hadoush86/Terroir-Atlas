@@ -13,8 +13,25 @@
   "register_id": "PDO-AT-A0210",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 2006,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.austrianwine.com/our-wine/winegrowing-regions/niederoesterreich-lower-austria/traisental",
+     "title": "Traisental (wine-growing region)",
+     "publisher": "Österreich Wein Marketing (Austrian Wine Marketing Board)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010004",
+     "title": "DAC-Verordnung „Traisental“, consolidated text (in German)",
+     "publisher": "Rechtsinformationssystem des Bundes (RIS), Republic of Austria",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ],
+   "note": "Traisental DAC has applied since the 2006 vintage (current consolidated decree BGBl. II Nr. 273/2017); the wine-growing region itself was established in 1995. The EU register dates its protection from 15 November 1996."
   },
   "governing_body": null,
   "eu_protection_date": "1996-11-15",
@@ -42,12 +59,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -176,13 +190,41 @@
   }
  },
  "gaps": {
-  "items": [
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1996-11-15; that is the register's date, often later than the name's own history."
-   }
-  ],
+  "items": [],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Early Bronze Age grape seeds discovered in the Traisen valley show viticulture here long before Roman times, alongside historic wine towns such as Traismauer and Herzogenburg. As a distinct Austrian wine-growing region, however, Traisental is one of the youngest — established in its present form in 1995. From the 2006 vintage, Grüner Veltliner and Riesling were recognised under Traisental DAC, the first Austrian DAC built around two grape varieties.",
+  "key_dates": [
+   {
+    "year": 1995,
+    "event": "Traisental established as an independent Austrian wine-growing region"
+   },
+   {
+    "year": 2006,
+    "event": "Traisental DAC takes effect from the 2006 vintage (Grüner Veltliner and Riesling)"
+   },
+   {
+    "year": 2017,
+    "event": "Consolidated Traisental DAC decree enacted (BGBl. II Nr. 273/2017)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.austrianwine.com/our-wine/winegrowing-regions/niederoesterreich-lower-austria/traisental",
+    "title": "Traisental (wine-growing region)",
+    "publisher": "Österreich Wein Marketing (Austrian Wine Marketing Board)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010004",
+    "title": "DAC-Verordnung „Traisental“, consolidated text (in German)",
+    "publisher": "Rechtsinformationssystem des Bundes (RIS), Republic of Austria",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }

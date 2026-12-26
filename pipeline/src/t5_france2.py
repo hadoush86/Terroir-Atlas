@@ -201,6 +201,8 @@ def apply(rid, x):
     if x['year']:
         y, note, s = x['year']
         d['classification']['year_created'] = {'value': y, 'unit': 'year', 'sources': [s], 'note': note}
+        if isinstance(d.get('gaps'), dict) and isinstance(d['gaps'].get('items'), list):
+            d['gaps']['items'] = [g for g in d['gaps']['items'] if g.get('what') != 'Year the name was first recognised']
     d['completeness']['missing'] = [m for m in d['completeness']['missing'] if m in ('boundary', 'hierarchy')] + ['sommelier layer', 'soil units from an official soil map']
     (ROOT / p).write_text(json.dumps(d, ensure_ascii=False, indent=1), 'utf8')
 

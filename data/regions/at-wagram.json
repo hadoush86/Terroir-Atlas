@@ -13,8 +13,25 @@
   "register_id": "PDO-AT-A0233",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 2022,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011803",
+     "title": "DAC-Verordnung „Wagram“, consolidated text (in German)",
+     "publisher": "Rechtsinformationssystem des Bundes (RIS), Republic of Austria",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.austrianwine.com/our-wine/winegrowing-regions/niederoesterreich-lower-austria/wagram",
+     "title": "Wagram (wine-growing region)",
+     "publisher": "Österreich Wein Marketing (Austrian Wine Marketing Board)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ],
+   "note": "The year of the Wagram DAC decree (BGBl. II Nr. 30/2022, applying from the 2021 vintage). The region was renamed from Donauland to Wagram in 2007; the EU register dates its protection from 1 August 2009."
   },
   "governing_body": null,
   "eu_protection_date": "2009-08-01",
@@ -42,12 +59,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -263,13 +277,49 @@
      "Classic (Klassik)"
     ],
     "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 2009-08-01; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Viticulture spans both banks of the Danube here, including the historic Klosterneuburg Abbey and the Federal College for Viticulture, Oenology and Fruit Growing founded in Klosterneuburg in 1860 — the world’s first school of viticulture. Formerly called Donauland, the wine-growing region was renamed Wagram in 2007 after the sweeping glacial loess terrace north of the Danube. Wagram DAC was established by federal decree in 2022 (BGBl. II Nr. 30/2022), applying from the 2021 vintage across a three-tier origin pyramid.",
+  "key_dates": [
+   {
+    "year": 1860,
+    "event": "World’s first school of viticulture founded in Klosterneuburg"
+   },
+   {
+    "year": 2007,
+    "event": "Wine-growing region renamed from Donauland to Wagram"
+   },
+   {
+    "year": 2022,
+    "event": "Wagram DAC decree enacted (BGBl. II Nr. 30/2022, from the 2021 vintage)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.austrianwine.com/our-wine/winegrowing-regions/niederoesterreich-lower-austria/wagram",
+    "title": "Wagram (wine-growing region)",
+    "publisher": "Österreich Wein Marketing (Austrian Wine Marketing Board)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.oesterreichwein.at/fileadmin/user_upload/PDF/Broschueren/2021_06_SU_EN_web.pdf",
+    "title": "In Depth Austrian Wine (2021 brochure)",
+    "publisher": "Österreich Wein Marketing (Austrian Wine Marketing Board)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011803",
+    "title": "DAC-Verordnung „Wagram“, consolidated text (in German)",
+    "publisher": "Rechtsinformationssystem des Bundes (RIS), Republic of Austria",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }

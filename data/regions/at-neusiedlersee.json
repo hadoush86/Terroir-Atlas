@@ -13,8 +13,25 @@
   "register_id": "PDO-AT-A0219",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 2012,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://ris.bka.gv.at/eli/bgbl/II/2012/90",
+     "title": "DAC-Verordnung „Neusiedlersee“, BGBl. II Nr. 90/2012 (in German)",
+     "publisher": "Rechtsinformationssystem des Bundes (RIS), Republic of Austria",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011293",
+     "title": "DAC-Verordnung „Neusiedlersee“, consolidated text (in German)",
+     "publisher": "Rechtsinformationssystem des Bundes (RIS), Republic of Austria",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ],
+   "note": "The first Neusiedlersee DAC decree was promulgated on 28 March 2012 (BGBl. II Nr. 90/2012, applying from the 2011 vintage); BGBl. II Nr. 431/2020 added sweet white Prädikatsweine. The EU register dates Neusiedlersee’s protection from 15 November 1996."
   },
   "governing_body": null,
   "eu_protection_date": "1996-11-15",
@@ -42,12 +59,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -264,13 +278,45 @@
      "Classic (Klassik)"
     ],
     "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1996-11-15; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Vineyards on the eastern side of Lake Neusiedl — Central Europe’s largest steppe lake — have long produced both generous Pannonian reds around Gols and botrytised sweet Prädikatsweine among the shallow salt lakes (Zicklacken) of the Seewinkel. Neusiedlersee DAC was enacted by decree on 28 March 2012 (BGBl. II Nr. 90/2012, applying from the 2011 vintage) for dry Zweigelt reds and Reserve wines. Under the revised 2020 decree (BGBl. II Nr. 431/2020), the region’s fruity-sweet and nobly sweet white Prädikatsweine also gained Neusiedlersee DAC status.",
+  "key_dates": [
+   {
+    "year": 2012,
+    "event": "First Neusiedlersee DAC decree promulgated (28 March, BGBl. II Nr. 90/2012, from the 2011 vintage)"
+   },
+   {
+    "year": 2020,
+    "event": "Revised decree (BGBl. II Nr. 431/2020) adds fruity-sweet and nobly sweet whites to Neusiedlersee DAC"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.austrianwine.com/our-wine/winegrowing-regions/burgenland/neusiedlersee",
+    "title": "Neusiedlersee (wine-growing region)",
+    "publisher": "Österreich Wein Marketing (Austrian Wine Marketing Board)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://ris.bka.gv.at/eli/bgbl/II/2012/90",
+    "title": "DAC-Verordnung „Neusiedlersee“, BGBl. II Nr. 90/2012 (in German)",
+    "publisher": "Rechtsinformationssystem des Bundes (RIS), Republic of Austria",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011293",
+    "title": "DAC-Verordnung „Neusiedlersee“, consolidated text (in German)",
+    "publisher": "Rechtsinformationssystem des Bundes (RIS), Republic of Austria",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }
