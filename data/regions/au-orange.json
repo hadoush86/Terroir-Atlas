@@ -44,9 +44,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "boundary",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "grapes": {
@@ -98,5 +97,81 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Centred on the city of Orange three-and-a-half hours west of Sydney, this high-altitude Central Ranges region has grown to more than 60 wineries. Orange was entered in the Register of Protected Names on 31 October 1997.",
+  "key_dates": [
+   {
+    "year": 1997,
+    "event": "Orange is registered as a geographical indication"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.australianwine.com/our-places/new-south-wales/orange-wine-region",
+    "title": "Orange wine region",
+    "publisher": "Wine Australia",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wineaustralia.com/australias-wine-sector/geographical-indications",
+    "title": "Australian Geographical Indications",
+    "publisher": "Wine Australia",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "Summary, in our own words, of the Wine Australia region guide and regional snapshot.\n\nDominated by the extinct volcano Mount Canobolas, Orange is one of Australia’s highest wine regions, with vineyards mostly between 600 and 900 m (total GI range up to 1,390 m) and 1,075 ha planted. Its continental climate brings warm summer days, cool nights and dry autumn ripening.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.australianwine.com/our-places/new-south-wales/orange-wine-region",
+     "title": "Orange wine region",
+     "publisher": "Wine Australia",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.wineaustralia.com/getmedia/0b5b1de6-802c-4aa6-8df1-161cc1fa88b3/Orange-Snapshot-2021-22_2.pdf",
+     "title": "Regional snapshot 2021-22 — Orange",
+     "publisher": "Wine Australia",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ]
+  }
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“Orange” on the label",
+     "rule": "At least 85% of the wine must come from grapes grown inside the registered area."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 85% of the wine must be that grape. A blend names its grapes in order of their share, and those named must reach 85% together."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "At least 85% of the wine must be from that harvest."
+    }
+   ],
+   "note": "The geographical indication fixes the boundary and label rules, not a grape list, yield or ageing time."
+  },
+  "sources": [
+   {
+    "url": "https://www.wineaustralia.com/getmedia/fb571392-5d0c-4f9e-95fd-b7501076280a/REG_BlendingRules_v2.pdf",
+    "title": "The blending rules (sections 25 to 27 of the Regulations)",
+    "publisher": "Wine Australia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }

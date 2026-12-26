@@ -44,7 +44,8 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "all content groups"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -81,5 +82,74 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Spanning the Canterbury Plains around Christchurch and the sheltered hills of North Canterbury and Waipara Valley, Canterbury grew into one of New Zealand’s key cool-climate regions for Pinot Noir, Riesling and Chardonnay. Canterbury was registered as a New Zealand Geographical Indication in 2018.",
+  "key_dates": [
+   {
+    "year": 2018,
+    "event": "Canterbury is registered as a geographical indication"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.nzwine.com/en/regions/northcanterbury/",
+    "title": "North Canterbury wine region",
+    "publisher": "New Zealand Winegrowers",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.iponz.govt.nz/get-ip/geographical-indications/register/downloadExport",
+    "title": "Geographical Indications Register",
+    "publisher": "Intellectual Property Office of New Zealand (IPONZ)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "Summary, in our own words, of the New Zealand Winegrowers regional guide.\n\nWhere the Southern Alps meet the extensive lowlands around Christchurch, the Canterbury Plains have shallow, free-draining stony soils with alluvial deposits from braided rivers, while Waipara Valley to the north has gravels and clays sheltered by surrounding hills. The cool, dry, sunny climate gives a long growing season.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.nzwine.com/en/regions/northcanterbury/",
+     "title": "North Canterbury wine region",
+     "publisher": "New Zealand Winegrowers",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ]
+  }
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“Canterbury” on the label",
+     "rule": "At least 85% of the wine must come from the area."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 85% of the wine must be that grape."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "At least 85% of the wine must be from that harvest."
+    }
+   ],
+   "note": "The geographical indication fixes the boundary and label rules, not a grape list, yield or ageing time."
+  },
+  "sources": [
+   {
+    "url": "https://www.nzwine.com/media/gjcpxwb5/new-zealand-wine-textbook.pdf",
+    "title": "New Zealand Wine: a comprehensive guide to the regions and varieties",
+    "publisher": "New Zealand Winegrowers",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }

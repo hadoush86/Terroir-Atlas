@@ -42,7 +42,8 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "all content groups"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -79,5 +80,74 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "At the sunny northern tip of the South Island, Nelson’s early pioneers planted vineyards in the Moutere Hills and on the coastal Waimea Plains, building a boutique wine region alongside its long horticultural tradition. Nelson was registered as a New Zealand Geographical Indication in 2018.",
+  "key_dates": [
+   {
+    "year": 2018,
+    "event": "Nelson is registered as a geographical indication"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.nzwine.com/en/regions/nelson/",
+    "title": "Nelson wine region",
+    "publisher": "New Zealand Winegrowers",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.iponz.govt.nz/get-ip/geographical-indications/register/downloadExport",
+    "title": "Geographical Indications Register",
+    "publisher": "Intellectual Property Office of New Zealand (IPONZ)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "Summary, in our own words, of the New Zealand Winegrowers regional guide.\n\nOn the northern tip of the South Island, Nelson enjoys high sunshine hours and a sheltered, moderating coastal climate across two contrasting sub-areas: the Moutere Hills, giving structured Pinot Noir and complex Chardonnay, and the Waimea Plains, where stony alluvial soils and maritime breezes produce lighter, fresher, flinty wines.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.nzwine.com/en/regions/nelson/",
+     "title": "Nelson wine region",
+     "publisher": "New Zealand Winegrowers",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ]
+  }
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“Nelson” on the label",
+     "rule": "At least 85% of the wine must come from the area."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 85% of the wine must be that grape."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "At least 85% of the wine must be from that harvest."
+    }
+   ],
+   "note": "The geographical indication fixes the boundary and label rules, not a grape list, yield or ageing time."
+  },
+  "sources": [
+   {
+    "url": "https://www.nzwine.com/media/gjcpxwb5/new-zealand-wine-textbook.pdf",
+    "title": "New Zealand Wine: a comprehensive guide to the regions and varieties",
+    "publisher": "New Zealand Winegrowers",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }

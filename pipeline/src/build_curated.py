@@ -6131,6 +6131,134 @@ C['us-horse-heaven-hills'] = {
     'producers': NO_TIERS8('Horse Heaven Hills'),
 }
 
+
+# Tier 5, third list, group 12 (26 Dec 2026): Australia and New Zealand
+import t5_oceania3 as t5o3
+
+C['au-canberra-district'] = {
+    'checked': '2026-12-26', 'wine': 'Canberra District Riesling and Shiraz', 'colour': 'White and red', 'grape': 'Riesling, Shiraz',
+    'say': NW_NOSAY('Canberra District', t5o3.CAN_W),
+    'taste': {'text': 'Riesling: refreshing, citrusy and dry (with off-dry styles returning). Shiraz: elegant and full-flavoured with cool-climate spice.', 'src': [t5o3.CAN_W, t5o3.AU_DISC]},
+    'style': {'text': 'Cool-climate Riesling and spicy, elegant Shiraz shaped by high elevation and sharp day-to-night temperature swings.', 'src': [t5o3.CAN_W, t5o3.AU_DISC]},
+    'grapes': {'text': 'Riesling is the star white and Shiraz the flagship red, alongside emerging alternative varieties. A Geographical Indication sets no legal grape list.', 'src': [t5o3.CAN_W, GIR10]},
+    'levels': {'text': 'One registered wine region (GI) inside the Southern New South Wales zone, spanning the ACT and NSW. The name says where the grapes grew, not how good the wine is.', 'src': [t5o3.CAN_W, GIR10]},
+    'area': {'text': 'Hilly, elevated country around Australia’s capital (mainly 500 to 800 m, 329 ha planted) with a continental climate of cold winters, warm dry summer days and cool nights.', 'src': [t5o3.CAN_W, t5o3.AU_DISC]},
+    'temp': AU_TEMP, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Canberra District wines'),
+    'age': {'text': 'Many Canberra District Rieslings can age for 10 years or more, and Shiraz ages for many years (no upper year range given).', 'src': [t5o3.CAN_W]},
+    'food': GEN25('For Australian wine in general: Riesling with grilled prawns or a seafood platter; Shiraz with barbecued red meat or a casserole.', AU_FISH, AU_FOOD), 'foods': ['seafood', 'meat'],
+    'try': [{'id': 'au-clare-valley', 'why': 'Classic dry Australian Riesling from South Australia'}, {'id': 'au-heathcote', 'why': 'Richer Victorian Shiraz'}, {'id': 'au-orange', 'why': 'Another high-altitude cool-climate region in New South Wales'}],
+    'producers': NO_TIERS8('Canberra District'),
+}
+C['au-beechworth'] = {
+    'checked': '2026-12-26', 'wine': 'Beechworth Chardonnay, Shiraz and Pinot Noir', 'colour': 'Red and white', 'grape': 'Chardonnay, Shiraz, Pinot Noir',
+    'say': NW_NOSAY('Beechworth', t5o3.BEE_W),
+    'taste': {'text': 'Chardonnay: bold and complex. Pinot Noir: elegant and silky with classic cherry flavours. Shiraz: deep dark red with intense red-berry flavours.', 'src': [t5o3.BEE_W]},
+    'style': {'text': 'Concentrated, small-production cool-climate wines from hillside granite and sandstone vineyards in the Victorian Alps foothills.', 'src': [t5o3.BEE_W]},
+    'grapes': {'text': 'In the 2022 harvest: Chardonnay led with 24% of tonnes, followed by Shiraz (18%), Pinot Gris/Grigio (15%), Pinot Noir (12%) and Cabernet Sauvignon (8%).', 'src': [t5o3.BEE_S]},
+    'levels': {'text': 'One registered wine region (GI) inside the North East Victoria zone. The name says where the grapes grew, not how good the wine is.', 'src': [t5o3.BEE_W, GIR10]},
+    'area': {'text': 'A small hillside region (134 ha of vines, 204 to 1,045 m) around the historic gold-mining town of Beechworth, about three hours north-east of Melbourne, on old sandstone, gravel and granite over clay.', 'src': [t5o3.BEE_W, t5o3.BEE_S]},
+    'temp': AU_TEMP, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Beechworth wines'),
+    'age': {'text': 'Most Beechworth Shiraz is ready to enjoy immediately but can also age for many years (no exact year range given).', 'src': [t5o3.BEE_W]},
+    'food': GEN25('For Australian Shiraz in general: cold cuts, grilled or roast lamb, beef and game, stews, and firm, aged cheese.', AU_SHZ), 'foods': ['meat', 'pork', 'cheese'],
+    'try': [{'id': 'au-king-valley', 'why': 'Neighbouring Alpine-foothill region famed for Italian varieties'}, {'id': 'au-rutherglen', 'why': 'Historic fortified-wine neighbour in North East Victoria'}, {'id': 'au-yarra-valley', 'why': 'Cool-climate Victorian Chardonnay and Pinot Noir'}],
+    'producers': NO_TIERS8('Beechworth'),
+}
+C['au-king-valley'] = {
+    'checked': '2026-12-26', 'wine': 'King Valley Prosecco, Pinot Grigio and Sangiovese', 'colour': 'Sparkling, white and red', 'grape': 'Prosecco, Pinot Gris, Sangiovese',
+    'say': NW_NOSAY('King Valley', t5o3.KV_W),
+    'taste': {'text': 'Prosecco: fresh and lively sparkling wine. Pinot Grigio/Gris: vibrant and refreshing to fuller-flavoured. Sangiovese: elegant Italian-style red.', 'src': [t5o3.KV_W]},
+    'style': {'text': 'Australia’s pioneer region for Prosecco and Italian varieties, spanning crisp sparkling wines, vibrant whites and savoury Mediterranean reds.', 'src': [t5o3.KV_W]},
+    'grapes': {'text': 'In the 2020 harvest: Prosecco (Glera) led with 45% of tonnes, followed by Pinot Gris/Grigio (21%), Sauvignon Blanc (9%), Chardonnay (7%) and Pinot Noir (5%), alongside Sangiovese.', 'src': [t5o3.KV_S, t5o3.KV_W]},
+    'levels': {'text': 'One registered wine region (GI) inside the North East Victoria zone. The name says where the grapes grew, not how good the wine is.', 'src': [t5o3.AU_GI, GIR10]},
+    'area': {'text': 'Following the King River at the foothills of the Alpine National Park in North East Victoria (1,535 ha planted), with warm summer days and cool evening breezes descending from the high country.', 'src': [t5o3.KV_W, t5o3.KV_S]},
+    'temp': AU_TEMP, 'glass': MIX_GLASS9, 'decant': NO_DEC9('King Valley wines'), 'age': NO_AGE9('King Valley'),
+    'food': {'text': 'King Valley Prosecco with antipasto and seafood; Sangiovese with tomato-based pastas.', 'src': [t5o3.KV_W]}, 'foods': ['seafood', 'pasta'],
+    'try': [{'id': 'au-beechworth', 'why': 'Neighbouring high-country region for Chardonnay and Shiraz'}, {'id': 'au-alpine-valleys', 'why': 'Adjacent Victorian Alpine region'}, {'id': 'it-conegliano-valdobbiadene-prosecco', 'why': 'The Italian home of Prosecco'}],
+    'producers': NO_TIERS8('King Valley'),
+}
+C['au-geelong'] = {
+    'checked': '2026-12-26', 'wine': 'Geelong Pinot Noir, Chardonnay and Shiraz', 'colour': 'Red and white; also sparkling', 'grape': 'Pinot Noir, Shiraz, Chardonnay',
+    'say': NW_NOSAY('Geelong', t5o3.GEE_W),
+    'taste': {'text': 'Pinot Noir: elegant with strawberry and plum flavours. Chardonnay: from fresh and elegant to rich and complex. Shiraz: deeply coloured with dark cherry flavours.', 'src': [t5o3.GEE_W]},
+    'style': {'text': 'Cool-climate coastal and volcanic-plain wines led by Pinot Noir, Chardonnay (still and sparkling) and deeply coloured Shiraz.', 'src': [t5o3.GEE_W]},
+    'grapes': {'text': 'In the 2020 harvest: Pinot Noir led with 35% of tonnes, followed by Shiraz (26%), Chardonnay (18%), Pinot Gris/Grigio (11%) and Sauvignon Blanc (7%).', 'src': [t5o3.GEE_S]},
+    'levels': {'text': 'One registered wine region (GI) inside Victoria’s Port Phillip zone. The name says where the grapes grew, not how good the wine is.', 'src': [GIR10]},
+    'area': {'text': 'Just over an hour south-west of Melbourne near the Great Ocean Road (466 ha of vines, 0 to 396 m), with dry, cool maritime-to-Mediterranean weather, bay breezes, and sandy loam and basalt soils.', 'src': [t5o3.GEE_W, t5o3.GEE_S]},
+    'temp': AU_TEMP, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Geelong wines'),
+    'age': {'text': 'Geelong Shiraz has good ageing potential, says Wine Australia (no exact year range given).', 'src': [t5o3.GEE_W]},
+    'food': GEN25('For Australian wine in general: Chardonnay with seafood or poultry; Pinot Noir and Shiraz with roast or barbecued red meat.', AU_FISH, AU_FOOD), 'foods': ['seafood', 'poultry', 'meat'],
+    'try': [{'id': 'au-mornington-peninsula', 'why': 'Maritime Pinot Noir and Chardonnay across Port Phillip Bay'}, {'id': 'au-yarra-valley', 'why': 'Inland cool-climate Pinot Noir and Chardonnay east of Melbourne'}, {'id': 'au-tasmania', 'why': 'Cool island Pinot Noir, Chardonnay and sparkling wine'}],
+    'producers': NO_TIERS8('Geelong'),
+}
+C['au-orange'] = {
+    'checked': '2026-12-26', 'wine': 'Orange Shiraz, Chardonnay and Sauvignon Blanc', 'colour': 'Red and white', 'grape': 'Shiraz, Chardonnay, Sauvignon Blanc',
+    'say': NW_NOSAY('Orange', t5o3.ORA_W),
+    'taste': {'text': 'Shiraz: vibrant colour with cherry, plum and chocolate. Cabernet Sauvignon: intense cherry and blackberry. Sauvignon Blanc: aromatic with strong tropical fruit. Chardonnay: crisp and elegant to full-flavoured.', 'src': [t5o3.ORA_W]},
+    'style': {'text': 'High-altitude cool-climate wines grown on the slopes of extinct volcano Mount Canobolas, balancing ripe fruit with crisp continental freshness.', 'src': [t5o3.ORA_W]},
+    'grapes': {'text': 'In the 2022 harvest: Shiraz led with 21% of tonnes, followed by Chardonnay (18%), Sauvignon Blanc (13%), Cabernet Sauvignon (10%) and Merlot (9%).', 'src': [t5o3.ORA_S]},
+    'levels': {'text': 'One registered wine region (GI) inside New South Wales’s Central Ranges zone. The name says where the grapes grew, not how good the wine is.', 'src': [t5o3.AU_GI, GIR10]},
+    'area': {'text': 'Centred on the city of Orange three-and-a-half hours west of Sydney (1,075 ha planted, mostly 600 to 900 m elevation), with warm summer days, cool nights and dry autumn ripening.', 'src': [t5o3.ORA_W, t5o3.ORA_S]},
+    'temp': AU_TEMP, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Orange wines'),
+    'age': {'text': 'Orange Cabernet Sauvignon can age for many years, says Wine Australia (no exact year range given).', 'src': [t5o3.ORA_W]},
+    'food': GEN25('For Australian wine in general: crisp whites with seafood; Shiraz and Cabernet Sauvignon with barbecued red meat or a casserole.', AU_FISH, AU_FOOD), 'foods': ['seafood', 'meat'],
+    'try': [{'id': 'au-mudgee', 'why': 'Warmer neighbouring region in the Central Ranges zone'}, {'id': 'au-canberra-district', 'why': 'High-elevation cool-climate Shiraz and Riesling further south'}, {'id': 'au-adelaide-hills', 'why': 'Cool-climate Australian Sauvignon Blanc and Chardonnay'}],
+    'producers': NO_TIERS8('Orange'),
+}
+C['au-frankland-river'] = {
+    'checked': '2026-12-26', 'wine': 'Frankland River Riesling and Shiraz', 'colour': 'Red and white', 'grape': 'Shiraz, Riesling, Cabernet Sauvignon',
+    'say': NW_NOSAY('Frankland River', t5o3.FR_GSW),
+    'taste': NA('Not available: the Great Southern sub-region guide checked describes the cool-climate styles and soils, but gives no grape-by-grape flavour list for Frankland River alone.'),
+    'style': {'text': 'Cool-climate Riesling, Shiraz, Cabernet Sauvignon and Chardonnay from inland ironstone-gravel slopes, alongside emerging varieties such as Tempranillo.', 'src': [t5o3.FR_GSW]},
+    'grapes': {'text': 'Riesling, Shiraz, Cabernet Sauvignon and Chardonnay lead plantings, with growing interest in Tempranillo and Gewürztraminer. A Geographical Indication sets no legal grape list.', 'src': [t5o3.FR_GSW, GIR10]},
+    'levels': {'text': 'One of five registered sub-regions (GIs) inside Western Australia’s Great Southern region. The name says where the grapes grew, not how good the wine is.', 'src': [t5o3.FR_GSW, GIR10]},
+    'area': {'text': 'Inland and northerly within the Great Southern, with 1,600 ha under vine. Warm sunny days, cool nights and an inland sea breeze pair with ironstone gravels and sandy loams over clay derived from granite.', 'src': [t5o3.FR_GSW]},
+    'temp': AU_TEMP, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Frankland River wines'), 'age': NO_AGE9('Frankland River'),
+    'food': GEN25('For Australian wine in general: Riesling with grilled prawns or a seafood platter; Shiraz and Cabernet Sauvignon with barbecued red meat or a casserole.', AU_FISH, AU_FOOD), 'foods': ['seafood', 'meat'],
+    'try': [{'id': 'au-great-southern', 'why': 'The wider Western Australian region around Frankland River'}, {'id': 'au-margaret-river', 'why': 'Coastal Cabernet Sauvignon and Chardonnay to the north-west'}, {'id': 'au-clare-valley', 'why': 'Benchmark dry Australian Riesling'}],
+    'producers': NO_TIERS8('Frankland River'),
+}
+C['nz-canterbury'] = {
+    'checked': '2026-12-26', 'wine': 'Canterbury Pinot Noir, Riesling and Chardonnay', 'colour': 'Red and white', 'grape': 'Pinot Noir, Riesling, Chardonnay',
+    'say': NW_NOSAY('Canterbury', t5o3.NZ_NC),
+    'taste': {'text': 'Pinot Noir: perfumed and pretty to dark and brooding with supple structure. Chardonnay: rich citrus fruit and poised acidity. Riesling: abundant bright fruit (dry to dessert). Pinot Gris: pear, stonefruit and spice.', 'src': [t5o3.NZ_NC]},
+    'style': {'text': 'Cool, dry South Island wines with intense fruit and finesse across Pinot Noir, Riesling, Chardonnay, Sauvignon Blanc and Pinot Gris.', 'src': [t5o3.NZ_NC]},
+    'grapes': {'text': 'Pinot Noir, Riesling, Chardonnay, Sauvignon Blanc and Pinot Gris are the main varieties. A New Zealand Geographical Indication sets no legal grape list.', 'src': [t5o3.NZ_NC, s3.IPNZ]},
+    'levels': {'text': 'A registered New Zealand Geographical Indication encompassing the Canterbury Plains around Christchurch and North Canterbury (including Waipara Valley). The name says where the grapes grew, not how good the wine is.', 'src': [t5o3.NZ_NC, s3.IPNZ]},
+    'area': {'text': 'On the east coast of the South Island where the Southern Alps meet the lowlands: shallow, stony alluvial soils on the Canterbury Plains and gravel-and-clay slopes in sheltered Waipara Valley, with a cool, dry, sunny growing season.', 'src': [t5o3.NZ_NC]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Canterbury wines'), 'age': NO_AGE9('Canterbury'),
+    'food': GEN25('For New Zealand Chardonnay in general: young or unoaked styles with seafood; richer mature styles with chicken, veal or rabbit.', t5o3.NZ_WST), 'foods': ['seafood', 'poultry', 'meat'],
+    'try': [{'id': 'nz-waipara-valley', 'why': 'The sheltered gravel-and-clay sub-region north of Christchurch'}, {'id': 'nz-central-otago', 'why': 'South Island Pinot Noir further south in the mountains'}, {'id': 'nz-marlborough', 'why': 'New Zealand’s largest wine region to the north'}],
+    'producers': NO_TIERS8('Canterbury'),
+}
+C['nz-nelson'] = {
+    'checked': '2026-12-26', 'wine': 'Nelson Sauvignon Blanc, Pinot Noir and Chardonnay', 'colour': 'White and red', 'grape': 'Sauvignon Blanc, Pinot Noir, Chardonnay',
+    'say': NW_NOSAY('Nelson', t5o3.NZ_NEL),
+    'taste': {'text': 'Sauvignon Blanc: crisp tropical fruit, fresh herbal notes and minerality. Pinot Noir: expressive and perfumed with fine, ripe tannins. Chardonnay: pure, intense tropical and stone fruit.', 'src': [t5o3.NZ_NEL, t5o3.NZ_CHD]},
+    'style': {'text': 'Boutique, sun-drenched coastal wines split between structured, weighty Moutere Hills bottlings and lighter, flinty Waimea Plains styles.', 'src': [t5o3.NZ_NEL]},
+    'grapes': {'text': 'Sauvignon Blanc (about 600 ha), Pinot Noir, Chardonnay (109 ha) and Pinot Gris lead plantings. A New Zealand Geographical Indication sets no legal grape list.', 'src': [t5o3.NZ_NEL, t5o3.NZ_WST, t5o3.NZ_CHD, s3.IPNZ]},
+    'levels': {'text': 'One registered New Zealand Geographical Indication (IP 1006) on the northern tip of the South Island. The name says where the grapes grew, not how good the wine is.', 'src': [s3.IPNZ]},
+    'area': {'text': 'A sunny, sheltered coastal region at the top of the South Island combining the clay-gravel Moutere Hills and the stony alluvial Waimea Plains.', 'src': [t5o3.NZ_NEL]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Nelson wines'),
+    'age': {'text': 'Top Nelson Chardonnays have great longevity, says New Zealand Winegrowers (no exact year range given).', 'src': [t5o3.NZ_NEL]},
+    'food': GEN25('For New Zealand white wines in general: Sauvignon Blanc with Thai food, grilled chicken, salmon or pasta; Chardonnay with seafood or savoury poultry.', t5o3.NZ_WST), 'foods': ['seafood', 'poultry', 'pasta'],
+    'try': [{'id': 'nz-marlborough', 'why': 'The neighbouring Sauvignon Blanc powerhouse to the east'}, {'id': 'nz-canterbury', 'why': 'Cool, dry South Island Pinot Noir and Riesling'}, {'id': 'nz-wairarapa', 'why': 'Boutique Pinot Noir across Cook Strait on the North Island'}],
+    'producers': NO_TIERS8('Nelson'),
+}
+C['nz-gisborne'] = {
+    'checked': '2026-12-26', 'wine': 'Gisborne Chardonnay and Gewürztraminer', 'colour': 'Mostly white; also red', 'grape': 'Chardonnay, Pinot Gris, Gewürztraminer',
+    'say': NW_NOSAY('Gisborne', t5o3.NZ_GIS),
+    'taste': {'text': 'Chardonnay: freshly scented and rounded with ripe citrus and tropical fruit. Aromatics (including Gewürztraminer and Pinot Gris): rich and lush with melon and spice.', 'src': [t5o3.NZ_CHD, t5o3.NZ_GIS]},
+    'style': {'text': 'Sunny, fruit-driven North Island whites led by generous, ripe Chardonnay and aromatic Gewürztraminer, from early-drinking to age-worthy styles.', 'src': [t5o3.NZ_GIS, t5o3.NZ_CHD]},
+    'grapes': {'text': 'Chardonnay is the flagship variety (498 ha), alongside Gewürztraminer, Pinot Gris, Sauvignon Blanc and smaller plantings of reds such as Malbec in warm sites.', 'src': [t5o3.NZ_CHD, t5o3.NZ_GIS]},
+    'levels': {'text': 'One registered New Zealand Geographical Indication (IP 1008) on the East Coast of the North Island. The name says where the grapes grew, not how good the wine is.', 'src': [s3.IPNZ]},
+    'area': {'text': 'Recording some of New Zealand’s highest sunshine hours and earliest harvests, from the limestone-influenced “Golden Slope” escarpment for Chardonnay to warmer inland Patutahi’s sloping clay and silt soils.', 'src': [t5o3.NZ_GIS]},
+    'temp': GEN25('General guide for New Zealand Chardonnay: 12–14 °C.', t5o3.NZ_WST), 'glass': WHITE_GLASS, 'decant': NO_DEC9('Gisborne wines'),
+    'age': {'text': 'Early-drinking aromatic whites are a speciality, while the top, most intense wines have real longevity, says New Zealand Winegrowers (no exact year range given).', 'src': [t5o3.NZ_GIS]},
+    'food': GEN25('For New Zealand Chardonnay in general: young or unoaked styles with seafood; richer mature styles with chicken, veal or rabbit.', t5o3.NZ_WST), 'foods': ['seafood', 'poultry', 'meat'],
+    'try': [{'id': 'nz-hawke-s-bay', 'why': 'Sunny East Coast neighbour immediately to the south'}, {'id': 'nz-marlborough', 'why': 'Zestier, cooler South Island Chardonnay and Sauvignon Blanc'}, {'id': 'fr-pouilly-fuisse', 'why': 'Ripe, rounded Chardonnay from southern Burgundy'}],
+    'producers': NO_TIERS8('Gisborne'),
+}
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
