@@ -13,8 +13,18 @@
   "register_id": "PDO-FR-A0153",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1936,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000021144306/2009-10-12",
+     "title": "Cahier des charges AOC Monbazillac (décret du 15 mai 1936) (in French)",
+     "publisher": "Légifrance (French official legal database)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 15 May 1936, one of France’s first six wine AOCs."
   },
   "governing_body": null,
   "eu_protection_date": "1973-09-18",
@@ -34,12 +44,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -182,13 +189,37 @@
   }
  },
  "gaps": {
-  "items": [
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
-   }
-  ],
+  "items": [],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Following the 1685 revocation of the Edict of Nantes, Protestant emigrants to Northern Europe drove strong Dutch demand for sweet Monbazillac, with barrels from 32 leading crus branded with “marques hollandaises”. Monbazillac was among France’s first six wine AOCs, recognised by decree on 15 May 1936. Fourteen bottles from the 1747 vintage recovered in 1984 off Hastings from the Dutch galleon Amsterdamer attested to its remarkable longevity.",
+  "key_dates": [
+   {
+    "year": 1685,
+    "event": "Protestant emigration boosts Northern European and Dutch demand"
+   },
+   {
+    "year": 1936,
+    "event": "Monbazillac becomes one of France’s first wine AOCs (15 May)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.inao.gouv.fr/produit/monbazillac-8208",
+    "title": "Monbazillac (in French)",
+    "publisher": "Institut national de l’origine et de la qualité (INAO)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000021144306/2009-10-12",
+    "title": "Cahier des charges AOC Monbazillac (décret du 15 mai 1936) (in French)",
+    "publisher": "Légifrance (French official legal database)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }

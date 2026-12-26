@@ -44,12 +44,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -212,5 +209,31 @@
    "summary": true,
    "cut_short": true
   }
+ },
+ "history": {
+  "text": "Set at the foot of the Dentelles de Montmirail in Vaucluse, Beaumes-de-Venise wines were included in AOC Côtes du Rhône in 1957 and elevated to Côtes du Rhône Villages in 1978. Red wines from the four communes of Beaumes-de-Venise, Lafare, La Roque-Alric and Suzette gained independent Cru des Côtes du Rhône AOC status on 9 June 2005.",
+  "key_dates": [
+   {
+    "year": 1957,
+    "event": "Included in AOC Côtes du Rhône"
+   },
+   {
+    "year": 1978,
+    "event": "Elevated to Côtes du Rhône Villages"
+   },
+   {
+    "year": 2005,
+    "event": "Beaumes de Venise red recognised as a Cru des Côtes du Rhône AOC (9 June)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.vins-rhone.com/fr/aoc-cru-des-cotes-du-rhone-beaumes-de-venise",
+    "title": "AOC Cru des Côtes du Rhône Beaumes de Venise (in French)",
+    "publisher": "Inter Rhône (Interprofession des Vins AOC Côtes du Rhône et Vallée du Rhône)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }

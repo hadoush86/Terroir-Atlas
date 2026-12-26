@@ -1564,7 +1564,7 @@ function setMode(m) {
 setMode((() => { try { return localStorage.getItem('ta-mode') || 'beginner'; } catch { return 'beginner'; } })());
 
 function crumbs(list) {
-  $('#crumbs').innerHTML = [['World', '#/'], ...list].map(([t, h]) => `<a href="${h}">${esc(t)}</a>`).join(' › ');
+  $('#crumbs').innerHTML = [['World', '#/'], ...list].map(([t, h]) => `<a href="${esc(h)}">${esc(t)}</a>`).join(' › ');
   $('#btn-back').hidden = list.length === 0;
 }
 // each history entry is stamped with how deep into this visit it is, so Back only goes back inside the app
@@ -1664,7 +1664,9 @@ function choose(i) {
 results.addEventListener('click', e => { const li = e.target.closest('[data-i]'); if (li) choose(+li.dataset.i); });
 q.addEventListener('keydown', e => {
   if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
-    e.preventDefault(); sel = Math.max(0, Math.min(current.length - 1, sel + (e.key === 'ArrowDown' ? 1 : -1)));
+    e.preventDefault();
+    if (!current.length) return;
+    sel = Math.max(0, Math.min(current.length - 1, sel + (e.key === 'ArrowDown' ? 1 : -1)));
     results.querySelectorAll('li').forEach((li, i) => li.setAttribute('aria-selected', String(i === sel)));
     q.setAttribute('aria-activedescendant', `opt-${sel}`);
   } else if (e.key === 'Enter') {

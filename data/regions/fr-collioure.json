@@ -58,12 +58,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -364,5 +361,31 @@
     }
    ]
   }
+ },
+ "history": {
+  "text": "Viticulture on the steep schist terraces of the Côte Vermeille dates back to the 7th century BC, shaped by dry-stone retaining walls and stone drainage channels (peu de gall). Alongside the sweet Banyuls AOC, dry red Collioure gained AOC recognition by decree on 3 December 1971, followed by rosé in 1991 and white in 2003.",
+  "key_dates": [
+   {
+    "year": 1971,
+    "event": "Dry red Collioure recognised as an AOC (3 December)"
+   },
+   {
+    "year": 1991,
+    "event": "Collioure rosé added to the AOC"
+   },
+   {
+    "year": 2003,
+    "event": "Collioure white added to the AOC"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.inao.gouv.fr/produit/collioure-rouge-9424",
+    "title": "Collioure (in French)",
+    "publisher": "Institut national de l’origine et de la qualité (INAO)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }

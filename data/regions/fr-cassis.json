@@ -57,12 +57,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -293,5 +290,27 @@
    "summary": true,
    "cut_short": true
   }
+ },
+ "history": {
+  "text": "First documented in the 12th century and rebuilt on terraced restanques after phylloxera from 1892, Cassis was one of France’s very first wine appellations, recognised by decree on 15 May 1936. Production is confined exclusively to the coastal commune of Cassis, roughly 20 km from Marseille.",
+  "key_dates": [
+   {
+    "year": 1892,
+    "event": "Post-phylloxera vineyard replanting begins in Cassis"
+   },
+   {
+    "year": 1936,
+    "event": "Cassis becomes one of France’s first wine AOCs (15 May)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.inao.gouv.fr/produit/cassis-rouge-23344",
+    "title": "Cassis (in French)",
+    "publisher": "Institut national de l’origine et de la qualité (INAO)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }

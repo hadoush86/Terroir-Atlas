@@ -115,12 +115,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -304,5 +301,27 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Situated in southern Côte de Beaune, the village of Chassagne appended the name of its famed Montrachet hillside in 1878 to become Chassagne-Montrachet. Covering Chassagne-Montrachet and Remigny, the village appellation was recognised as an AOC in 1937 and encompasses 55 Premier Cru climats alongside three separate Grand Cru AOCs located in the commune (Montrachet, Bâtard-Montrachet and Criots-Bâtard-Montrachet).",
+  "key_dates": [
+   {
+    "year": 1878,
+    "event": "Chassagne adds “Montrachet” to its village name"
+   },
+   {
+    "year": 1937,
+    "event": "Chassagne-Montrachet recognised as an AOC"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.inao.gouv.fr/produit/chassagne-montrachet-rouge-ou-chassagne-montrachet-cote-de-beaune-9835",
+    "title": "Chassagne-Montrachet (in French)",
+    "publisher": "Institut national de l’origine et de la qualité (INAO)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }

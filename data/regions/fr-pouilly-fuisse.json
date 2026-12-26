@@ -83,12 +83,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -212,5 +209,31 @@
    "summary": true,
    "cut_short": true
   }
+ },
+ "history": {
+  "text": "Grown beneath the limestone escarpments of Solutré and Vergisson in southern Mâconnais, Pouilly-Fuissé had its production area delimited by the Mâcon civil court in December 1922 and gained AOC recognition in 1936. After a multi-year official review, Premier Cru classification was formally recognised for Pouilly-Fuissé by ministerial order of 5 November 2020 (published 21 November 2020).",
+  "key_dates": [
+   {
+    "year": 1922,
+    "event": "Mâcon court delimits the Pouilly-Fuissé production area (December)"
+   },
+   {
+    "year": 1936,
+    "event": "Pouilly-Fuissé recognised as an AOC"
+   },
+   {
+    "year": 2020,
+    "event": "Pouilly-Fuissé Premier Cru recognised (5 November)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.inao.gouv.fr/produit/pouilly-fuisse-17635",
+    "title": "Pouilly-Fuissé (in French)",
+    "publisher": "Institut national de l’origine et de la qualité (INAO)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }
