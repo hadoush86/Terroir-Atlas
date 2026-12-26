@@ -42,7 +42,8 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "all content groups"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -79,5 +80,74 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "On the East Coast of the North Island—the first place in New Zealand to see the sunrise—Gisborne became known as a leading source of ripe New Zealand Chardonnay and aromatic whites. It was registered as a New Zealand Geographical Indication in 2018.",
+  "key_dates": [
+   {
+    "year": 2018,
+    "event": "Gisborne is registered as a geographical indication"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.nzwine.com/en/regions/gisborne/",
+    "title": "Gisborne wine region",
+    "publisher": "New Zealand Winegrowers",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.iponz.govt.nz/get-ip/geographical-indications/register/downloadExport",
+    "title": "Geographical Indications Register",
+    "publisher": "Intellectual Property Office of New Zealand (IPONZ)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "Summary, in our own words, of the New Zealand Winegrowers regional guide.\n\nRegularly recording some of New Zealand’s highest sunshine hours and temperatures, Gisborne is often the first region harvested. Key sites include the free-draining, limestone-influenced “Golden Slope” escarpment for Chardonnay, and warmer inland Patutahi (about a third of the region’s vines) with low rainfall and sloping clay and silt soils suited to Gewürztraminer.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.nzwine.com/en/regions/gisborne/",
+     "title": "Gisborne wine region",
+     "publisher": "New Zealand Winegrowers",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ]
+  }
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“Gisborne” on the label",
+     "rule": "At least 85% of the wine must come from the area."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 85% of the wine must be that grape."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "At least 85% of the wine must be from that harvest."
+    }
+   ],
+   "note": "The geographical indication fixes the boundary and label rules, not a grape list, yield or ageing time."
+  },
+  "sources": [
+   {
+    "url": "https://www.nzwine.com/media/gjcpxwb5/new-zealand-wine-textbook.pdf",
+    "title": "New Zealand Wine: a comprehensive guide to the regions and varieties",
+    "publisher": "New Zealand Winegrowers",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }

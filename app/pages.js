@@ -109,6 +109,7 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['26 December 2026', '10.202', ['Group 12 curated Australia & New Zealand guides (356 total): Canberra District, Beechworth, King Valley, Geelong, Orange, Frankland River, Canterbury, Nelson and Gisborne — with official GI registration history, terroir summaries, label rules and clarified Nelson producer directory notes.']],
   ['26 December 2026', '10.201', ['Group 11 curated United States guides (347 total): Anderson Valley, Calistoga, Spring Mountain District, Santa Ynez Valley, Lodi, Eola-Amity Hills, Ribbon Ridge, Yakima Valley and Horse Heaven Hills — with official AVA history, terroir summaries, federal 27 CFR Part 4 label rules and clarified producer directory notes.']],
   ['26 December 2026', '10.200', ['Group 10 curated Spanish & Portuguese guides (338 total): Toro (with Expert-only note on Orden AGR/1351/2026 scheduled to enter into force 30 December 2026), Ribeiro, Lanzarote, Valle de La Orotava, Terra Alta, Tejo, Beira Interior, Colares and Pico — with official recognition years, history and source-dated producer notes.']],
   ['26 December 2026', '10.199', ['Group 9 curated Italian guides (329 total): Langhe, Barbera d’Alba, Trento, Friuli Colli Orientali, Montepulciano d’Abruzzo, Sicilia, Lambrusco di Sorbara, Verdicchio di Matelica and Rosso Conero — with official DOC creation years, history, 29 IMT Rosso Conero producers and source-dated producer notes.']],

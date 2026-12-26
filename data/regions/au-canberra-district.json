@@ -44,9 +44,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "boundary",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "grapes": {
@@ -99,5 +98,81 @@
   ],
   "boundary_note": "Point at the GeoNames feature the area is named after (Australian Capital Territory, ADM1); position approximate, no defined boundary in the data.",
   "photo_note": "This photo is also used for Australian Capital Territory, because both areas are placed at the same point."
+ },
+ "history": {
+  "text": "Centered around Australia’s national capital and spanning both the Australian Capital Territory and surrounding New South Wales, the Canberra District built a reputation for cool-climate Riesling and spicy Shiraz. It was entered in Australia’s Register of Protected Geographical Indications in 1998.",
+  "key_dates": [
+   {
+    "year": 1998,
+    "event": "Canberra District is registered as a geographical indication"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.australianwine.com/our-places/new-south-wales/canberra-district-wine-region",
+    "title": "Canberra District wine region",
+    "publisher": "Wine Australia",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wineaustralia.com/australias-wine-sector/geographical-indications",
+    "title": "Australian Geographical Indications",
+    "publisher": "Wine Australia",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "Summary, in our own words, of the Wine Australia region guide.\n\nAn elevated, hilly region surrounding Canberra across the ACT and New South Wales, with vineyards mainly at 500 to 800 m (overall GI elevation 264 to 1,419 m) and 329 ha under vine. Its continental climate brings cold, crisp winters and very warm, dry summer days followed by cool nights, with most rain falling in autumn and winter.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.australianwine.com/our-places/new-south-wales/canberra-district-wine-region",
+     "title": "Canberra District wine region",
+     "publisher": "Wine Australia",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.wineaustralia.com/getmedia/598f7973-7adc-4706-be7e-54e5e35dac13/DIGI_Web_Discover-booklet-E.pdf",
+     "title": "Discover Australian Wine Regions",
+     "publisher": "Wine Australia",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ]
+  }
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“Canberra District” on the label",
+     "rule": "At least 85% of the wine must come from grapes grown inside the registered area."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 85% of the wine must be that grape. A blend names its grapes in order of their share, and those named must reach 85% together."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "At least 85% of the wine must be from that harvest."
+    }
+   ],
+   "note": "The geographical indication fixes the boundary and label rules, not a grape list, yield or ageing time."
+  },
+  "sources": [
+   {
+    "url": "https://www.wineaustralia.com/getmedia/fb571392-5d0c-4f9e-95fd-b7501076280a/REG_BlendingRules_v2.pdf",
+    "title": "The blending rules (sections 25 to 27 of the Regulations)",
+    "publisher": "Wine Australia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }

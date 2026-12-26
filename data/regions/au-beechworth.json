@@ -44,9 +44,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "boundary",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "grapes": {
@@ -98,5 +97,81 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Grown around the heritage gold-mining town of Beechworth in North East Victoria, the region became known for small, independent producers crafting concentrated Chardonnay, Pinot Noir and Shiraz. Beechworth was entered in the Register of Protected Names on 8 December 2000.",
+  "key_dates": [
+   {
+    "year": 2000,
+    "event": "Beechworth is registered as a geographical indication"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.australianwine.com/our-places/victoria/beechworth-wine-region",
+    "title": "Beechworth wine region",
+    "publisher": "Wine Australia",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wineaustralia.com/australias-wine-sector/geographical-indications",
+    "title": "Australian Geographical Indications",
+    "publisher": "Wine Australia",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "Summary, in our own words, of the Wine Australia region guide and regional snapshot.\n\nA compact hillside region at the foothills of the Victorian Alps, about three hours north-east of Melbourne, with about 134 ha of vineyards across elevations of 204 to 1,045 m. Warm, sunny summer days and cool nights pair with old sandstone, gravel and granite soils over clay that naturally restrict vine vigour.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.australianwine.com/our-places/victoria/beechworth-wine-region",
+     "title": "Beechworth wine region",
+     "publisher": "Wine Australia",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.wineaustralia.com/getmedia/712fa12c-180a-406d-95bb-e611c60f15c2/Beechworth-Snapshot-2021-22_1.pdf",
+     "title": "Regional snapshot 2021-22 — Beechworth",
+     "publisher": "Wine Australia",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ]
+  }
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“Beechworth” on the label",
+     "rule": "At least 85% of the wine must come from grapes grown inside the registered area."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 85% of the wine must be that grape. A blend names its grapes in order of their share, and those named must reach 85% together."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "At least 85% of the wine must be from that harvest."
+    }
+   ],
+   "note": "The geographical indication fixes the boundary and label rules, not a grape list, yield or ageing time."
+  },
+  "sources": [
+   {
+    "url": "https://www.wineaustralia.com/getmedia/fb571392-5d0c-4f9e-95fd-b7501076280a/REG_BlendingRules_v2.pdf",
+    "title": "The blending rules (sections 25 to 27 of the Regulations)",
+    "publisher": "Wine Australia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }

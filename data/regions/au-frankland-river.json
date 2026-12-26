@@ -44,9 +44,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "boundary",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "grapes": {
@@ -98,5 +97,78 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Identified in Professor Harold Olmo’s 1956 state report as promising for table wine alongside Mount Barker, Frankland River developed into the largest-planted sub-region of Western Australia’s Great Southern. It was registered as a geographical indication in 2000.",
+  "key_dates": [
+   {
+    "year": 1956,
+    "event": "Olmo report highlights Frankland River for table wine"
+   },
+   {
+    "year": 2000,
+    "event": "Frankland River is registered as a geographical indication"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://greatsouthernwine.org.au/frankland-river/",
+    "title": "Frankland River",
+    "publisher": "Great Southern Wine Producers Association",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.wineaustralia.com/australias-wine-sector/geographical-indications",
+    "title": "Australian Geographical Indications",
+    "publisher": "Wine Australia",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "Summary, in our own words, of the Great Southern Wine Producers Association sub-region guide.\n\nAn inland, northerly sub-region of the Great Southern with about 1,600 ha under vine. Long, sunny warm days and cool nights give a Mediterranean climate moderated by inland-reaching sea breezes. Soils are ironstone gravels and duplex sandy loams over clay sub-soils derived from granitic outcrops.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://greatsouthernwine.org.au/frankland-river/",
+     "title": "Frankland River",
+     "publisher": "Great Southern Wine Producers Association",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ]
+  }
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“Frankland River” on the label",
+     "rule": "At least 85% of the wine must come from grapes grown inside the registered area."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 85% of the wine must be that grape. A blend names its grapes in order of their share, and those named must reach 85% together."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "At least 85% of the wine must be from that harvest."
+    }
+   ],
+   "note": "The geographical indication fixes the boundary and label rules, not a grape list, yield or ageing time."
+  },
+  "sources": [
+   {
+    "url": "https://www.wineaustralia.com/getmedia/fb571392-5d0c-4f9e-95fd-b7501076280a/REG_BlendingRules_v2.pdf",
+    "title": "The blending rules (sections 25 to 27 of the Regulations)",
+    "publisher": "Wine Australia",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }
