@@ -78,12 +78,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -641,5 +638,31 @@
    "summary": true,
    "cut_short": true
   }
+ },
+ "history": {
+  "text": "Planted in an arc across the Alpine foothills of Savoie and Haute-Savoie, the vineyard gained appellation recognition in 1957 and was confirmed as AOC Vin de Savoie (or Savoie) by decree of 4 September 1973. The appellation includes 16 named communal crus and added the Crémant de Savoie sparkling designation in 2015.",
+  "key_dates": [
+   {
+    "year": 1957,
+    "event": "Savoie appellation initially recognised"
+   },
+   {
+    "year": 1973,
+    "event": "AOC Vin de Savoie confirmed by decree (4 September)"
+   },
+   {
+    "year": 2015,
+    "event": "Crémant designation added for sparkling wines"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.inao.gouv.fr/produit/vin-de-savoie-crepy-17470",
+    "title": "Vin de Savoie (in French)",
+    "publisher": "Institut national de l’origine et de la qualité (INAO)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }

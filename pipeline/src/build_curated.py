@@ -6503,6 +6503,127 @@ C['be-cotes-de-sambre-et-meuse'] = {
     'producers': NO_TIERS8('Côtes de Sambre et Meuse'),
 }
 
+# ---- Fourth list, Group 15: France (ta-v10-206, 26 Dec 2026) ----
+import t5_france4 as t5fr4
+
+C['fr-touraine'] = {
+    'checked': '2026-12-26', 'wine': 'Touraine (white, red, rosé and sparkling)', 'colour': 'White, red, rosé and sparkling', 'grape': 'Sauvignon Blanc, Chenin Blanc, Gamay',
+    'say': [{'text': 'Touraine', 'ipa': '/tu.ʁɛn/ (French)', 'easy': 'too-REN', 'src': [FRW('Touraine')]}],
+    'taste': NA('Not available: the checked InterLoire and INAO overview pages detail soils, history and grape designations without a single unified tasting note across all Touraine colours.'),
+    'style': {'text': 'Broad central Loire appellation spanning crisp dry whites (led by Sauvignon Blanc), supple reds and rosés, Gamay primeurs and bottle-fermented sparkling mousseux.', 'src': [t5fr4.LOIRE_TOU, t5fr4.INAO_TOU]},
+    'grapes': {'text': '15 permitted varieties led by Sauvignon Blanc and Chenin Blanc for whites, and Cabernet Franc, Côt (Malbec), Gamay and Cabernet Sauvignon for reds and rosés; Touraine Gamay and primeur are 100% Gamay.', 'src': [t5fr4.LOIRE_TOU, t5fr4.INAO_TOU]},
+    'levels': {'text': 'Regional AOC Touraine (recognised 24 December 1939 as Coteaux de Touraine, renamed 1953) plus five geographic designations: Azay-le-Rideau (1953), Amboise and Mesland (1955), and Chenonceaux and Oisly (2011).', 'src': [t5fr4.LOIRE_TOU]},
+    'area': {'text': '143 communes across Indre-et-Loire and Loir-et-Cher between the Loire and Cher valleys, under an oceanic climate (550–650 mm rain) over aubuis limestone-clay, perruches flint-clay, bournais silt and Sologne sands.', 'src': [t5fr4.LOIRE_TOU]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Touraine'), 'age': NO_AGE9('Touraine'),
+    'food': NA('Not available: the checked InterLoire Touraine overview page names no specific dish pairings.'), 'foods': [],
+    'try': [{'id': 'fr-vouvray', 'why': 'Chalk-slope Chenin Blanc (still and sparkling) inside Touraine'}, {'id': 'fr-chinon', 'why': 'Benchmark Touraine Cabernet Franc along the Vienne'}, {'id': 'fr-saumur', 'why': 'Neighbouring chalk-hill Loire appellation downstream'}],
+    'producers': NO_TIERS8('Touraine'),
+}
+C['fr-vin-de-savoie'] = {
+    'checked': '2026-12-26', 'wine': 'Vin de Savoie (Savoie)', 'colour': 'White, red, rosé and sparkling', 'grape': 'Jacquère, Altesse, Mondeuse',
+    'say': [{'text': 'Vin de Savoie', 'na': 'The checked dictionary pages show no full pronunciation for this multi-word name.', 'src': [t5fr4.INAO_SAV]}],
+    'taste': {'text': 'Whites offer floral and fruity aromas; reds show red or black fruit with occasional spicy or peppery notes; rosés are bright and floral; sparkling wines combine floral, mineral and fruity notes.', 'src': [t5fr4.INAO_SAV]},
+    'style': {'text': 'Alpine foothill appellation known for crisp, mineral dry whites alongside fresh mountain reds, rosés and traditional-method sparkling wines.', 'src': [t5fr4.INAO_SAV]},
+    'grapes': {'text': '22 permitted varieties including indigenous Alpine Jacquère, Altesse, Gringet, Chasselas and Roussanne for whites, and Mondeuse, Persan, Gamay and Pinot Noir for reds.', 'src': [t5fr4.INAO_SAV]},
+    'levels': {'text': 'AOC Vin de Savoie or Savoie (recognised 1957, confirmed 4 September 1973), which can be followed by 16 named communal crus; Crémant designation added in 2015.', 'src': [t5fr4.INAO_SAV]},
+    'area': {'text': 'An arc of Alpine foothills from Thonon-les-Bains south to west of Albertville across 53 communes in Savoie and Haute-Savoie, 2 in Ain and 1 in Isère.', 'src': [t5fr4.INAO_SAV]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Vin de Savoie'), 'age': NO_AGE9('Vin de Savoie'),
+    'food': NA('Not available: INAO notes Vin de Savoie pairs well with local Savoyard specialities without naming specific dishes.'), 'foods': [],
+    'try': [{'id': 'fr-cotes-du-jura', 'why': 'Neighbouring eastern mountain appellation with distinctive native grapes'}, {'id': 'ch-vaud', 'why': 'Across Lake Geneva, sharing Chasselas and Alpine limestone slopes'}, {'id': 'fr-alsace', 'why': 'Cool-climate aromatic whites further north'}],
+    'producers': NO_TIERS8('Vin de Savoie'),
+}
+C['fr-cotes-du-jura'] = {
+    'checked': '2026-12-26', 'wine': 'Côtes du Jura (white, red, rosé, Vin Jaune and Vin de Paille)', 'colour': 'White, red, rosé and sweet', 'grape': 'Chardonnay, Savagnin, Poulsard',
+    'say': [{'text': 'Côtes du Jura', 'na': 'The checked dictionary pages show no full pronunciation for this multi-word name.', 'src': [t5fr4.INAO_JUR]}],
+    'taste': {'text': 'Whites show fruit and gunflint; pale ruby reds and rosés offer floral and red-fruit aromas; Vin Jaune is dry with walnut, apple and spice; Vin de Paille is sweet with candied-fruit notes.', 'src': [t5fr4.INAO_JUR]},
+    'style': {'text': 'The Jura’s broadest appellation, producing crisp and sous-voile dry whites, pale savoury reds, rosés, six-year yeast-veil Vin Jaune and dried-grape sweet Vin de Paille.', 'src': [t5fr4.INAO_JUR, t5fr4.JURA_PDF]},
+    'grapes': {'text': 'Five permitted Jura varieties: Chardonnay and Savagnin for whites (100% Savagnin for Vin Jaune), and Poulsard, Trousseau and Pinot Noir for reds and rosés.', 'src': [t5fr4.INAO_JUR, t5fr4.JURA_PDF]},
+    'levels': {'text': 'AOC Côtes du Jura (decree of 31 July 1937) covers still white, red, rosé, Vin Jaune (aged over 6 years under yeast veil without topping up) and Vin de Paille.', 'src': [t5fr4.INAO_JUR, t5fr4.JURA_CDJ]},
+    'area': {'text': '105 communes running north to south along the Revermont western edge of the Jura massif on marl slopes covered with limestone scree.', 'src': [t5fr4.INAO_JUR, t5fr4.JURA_PDF]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Côtes du Jura'), 'age': NO_AGE9('Côtes du Jura'),
+    'food': NA('Not available: the checked INAO Côtes du Jura product sheet names no specific dish pairings.'), 'foods': [],
+    'try': [{'id': 'fr-arbois', 'why': 'Historic Jura appellation sharing the same five grapes'}, {'id': 'fr-chateau-chalon', 'why': 'Benchmark Savagnin Vin Jaune enclave within the Jura'}, {'id': 'fr-vin-de-savoie', 'why': 'Alpine neighbour to the south with distinctive local varieties'}],
+    'producers': NO_TIERS8('Côtes du Jura'),
+}
+C['fr-cairanne'] = {
+    'checked': '2026-12-26', 'wine': 'Cairanne (red and white Cru)', 'colour': 'Mostly red; also white', 'grape': 'Grenache, Syrah, Mourvèdre',
+    'say': [{'text': 'Cairanne', 'na': 'The checked dictionary pages show no full pronunciation for this village name.', 'src': [t5fr4.INAO_CAI]}],
+    'taste': {'text': 'Reds show red fruit, spice and floral notes with smooth, velvety tannins and a balanced finish; whites are floral, fruity and mineral.', 'src': [t5fr4.INAO_CAI, t5fr4.VR_CAI]},
+    'style': {'text': 'Dry southern Rhône Cru red and white wines made from hand-harvested grapes.', 'src': [t5fr4.INAO_CAI, t5fr4.VR_CAI]},
+    'grapes': {'text': 'Reds are led by Grenache Noir (at least 30% of the blend) with Syrah and Mourvèdre (Cinsault and Carignan capped at 30%); whites require at least 50% from at least two of Grenache Blanc, Clairette and Roussanne.', 'src': [t5fr4.VR_CAI]},
+    'levels': {'text': 'Cru des Côtes du Rhône AOC recognised on 29 June 2016 (previously Côtes du Rhône Villages Cairanne since 1967); hand harvesting is mandatory.', 'src': [t5fr4.INAO_CAI, t5fr4.VR_CAI]},
+    'area': {'text': 'Single commune of Cairanne in northern Vaucluse (1,088 ha delimited, ~886 ha planted) across Aygues river terraces, northern Miocene limestone-marl slopes (Montagne du Ventabren, >300 m) and southern stony garrigue plateau, swept by the Mistral.', 'src': [t5fr4.INAO_CAI, t5fr4.VR_CAI]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Cairanne'), 'age': NO_AGE9('Cairanne'),
+    'food': NA('Not available: the checked INAO and Inter Rhône Cairanne pages name no specific dish pairings.'), 'foods': [],
+    'try': [{'id': 'fr-rasteau', 'why': 'Immediate southern Rhône Cru neighbour just east'}, {'id': 'fr-vacqueyras', 'why': 'Neighbouring Grenache-led southern Rhône Cru'}, {'id': 'fr-gigondas', 'why': 'Higher-elevation limestone Cru beneath the Dentelles de Montmirail'}],
+    'producers': NO_TIERS8('Cairanne'),
+}
+C['fr-ventoux'] = {
+    'checked': '2026-12-26', 'wine': 'Ventoux (red, rosé and white)', 'colour': 'Red, rosé and white', 'grape': 'Grenache, Syrah, Carignan',
+    'say': [{'text': 'Ventoux', 'ipa': '/vɑ̃.tu/ (French)', 'easy': 'vahn-TOO', 'src': [FRW('Ventoux')]}],
+    'taste': {'text': 'Reds are supple and spicy-fruity with notable freshness, evolving toward truffle notes; rosés are lively and round; whites show pear, apple, citrus and white flowers.', 'src': [t5fr4.VR_VEN]},
+    'style': {'text': 'Mountain-cooled southern Rhône dry reds, rosés and whites — the latest-ripening climate in the southern Rhône Valley.', 'src': [t5fr4.VR_VEN]},
+    'grapes': {'text': 'Reds and rosés are based on Grenache Noir, Syrah, Carignan, Cinsault and Mourvèdre; whites draw on Grenache Blanc, Clairette, Roussanne, Bourboulenc, Rolle (Vermentino) and Viognier.', 'src': [t5fr4.VR_VEN]},
+    'levels': {'text': 'AOC Ventoux (recognised as Côtes du Ventoux on 27 July 1973) covers still red, rosé and white wines plus primeur/nouveau.', 'src': [t5fr4.INAO_VEN, t5fr4.VR_VEN]},
+    'area': {'text': '53 Vaucluse communes (~4,987 ha) around the 1,912 m Mont Ventoux limestone massif and Monts du Vaucluse, on red limestone soils, ochre clay-sand and limestone scree.', 'src': [t5fr4.VR_VEN]},
+    'temp': {'text': 'General guide, not a local rule: 8–10 °C, as the Provence wine board advises for dry rosés; 10–12 °C for lively whites, 16–17 °C for reds.', 'general': True, 'src': [t5fr.CIVP_ROSE, BIVB_TEMP]}, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Ventoux'), 'age': NO_AGE9('Ventoux'),
+    'food': NA('Not available: the checked Inter Rhône Ventoux page names no specific dish pairings.'), 'foods': [],
+    'try': [{'id': 'fr-luberon', 'why': 'Neighbouring cooler-altitude Rhône foothills appellation to the south'}, {'id': 'fr-gigondas', 'why': 'Mountain-influenced southern Rhône Cru to the northwest'}, {'id': 'fr-cotes-du-rhone', 'why': 'Broader Rhône Valley benchmark for Grenache-Syrah blends'}],
+    'producers': NO_TIERS8('Ventoux'),
+}
+C['fr-rivesaltes'] = {
+    'checked': '2026-12-26', 'wine': 'Rivesaltes (Vin Doux Naturel)', 'colour': 'Fortified sweet (red, amber, rosé)', 'grape': 'Grenache, Grenache Blanc, Macabeu',
+    'say': [{'text': 'Rivesaltes', 'na': 'The checked dictionary pages show no full pronunciation for this town name.', 'src': [t5fr4.INAO_RIV]}],
+    'taste': {'text': 'Grenat reds show deep colour, red fruit and coated tannins; rare rosés are bright with small red berries; oxidatively aged Tuilé and Ambré develop deep, complex aged aromatics.', 'src': [t5fr4.INAO_RIV]},
+    'style': {'text': 'Classic Roussillon Vin Doux Naturel fortified during fermentation (mutage with up to 10% grape spirit) to preserve natural grape sweetness, released reductive (Grenat) or oxidatively aged (Ambré, Tuilé).', 'src': [t5fr4.INAO_RIV]},
+    'grapes': {'text': 'Seven permitted varieties led by Grenache Noir, Grenache Gris, Grenache Blanc and Macabeu (Viura), plus Tourbat (Malvoisie du Roussillon) and Muscats.', 'src': [t5fr4.INAO_RIV]},
+    'levels': {'text': 'AOC Rivesaltes (recognised 1936): Grenat (reductively aged red), Rosé, and oxidatively aged Ambré (white) and Tuilé (red), matured in contact with air for at least 3 years.', 'src': [t5fr4.INAO_RIV]},
+    'area': {'text': '85 communes in Pyrénées-Orientales and 9 in Aude forming a warm, dry Mediterranean amphitheatre swept by the Tramontane wind on poor, varied soils.', 'src': [t5fr4.INAO_RIV]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Rivesaltes'), 'age': NO_AGE9('Rivesaltes'),
+    'food': NA('Not available: the checked INAO Rivesaltes product sheet names no specific dish pairings.'), 'foods': [],
+    'try': [{'id': 'fr-banyuls', 'why': 'Coastal schist-terrace Roussillon Vin Doux Naturel'}, {'id': 'fr-maury', 'why': 'Inland black-schist Roussillon fortified Grenache appellation'}, {'id': 'fr-muscat-de-rivesaltes', 'why': 'Aromatic Muscat-only Vin Doux Naturel sharing the same area'}],
+    'producers': NO_TIERS8('Rivesaltes'),
+}
+C['fr-bergerac'] = {
+    'checked': '2026-12-26', 'wine': 'Bergerac (red, dry white and rosé)', 'colour': 'Red, dry white and rosé', 'grape': 'Merlot, Cabernet Sauvignon, Sauvignon Blanc',
+    'say': [{'text': 'Bergerac', 'ipa': '/bɛʁ.ʒə.ʁak/ (French)', 'easy': 'behr-zhuh-RAHK', 'src': [FRW('Bergerac')]}],
+    'taste': {'text': 'Reds combine red berry notes (strawberry, raspberry, cherry) with cassis and spice; dry whites show citrus, boxwood, ripe pear and acacia; rosés range from pale blush to deeper berry-fruited styles.', 'src': [t5fr4.INAO_BER]},
+    'style': {'text': 'Principal Dordogne South-West appellation producing supple Bordeaux-variety reds, lively dry whites and dry-to-off-dry rosés.', 'src': [t5fr4.INAO_BER]},
+    'grapes': {'text': 'Reds and rosés blend Merlot, Cabernet Sauvignon, Cabernet Franc and Côt (Malbec); dry whites blend Sauvignon Blanc, Sémillon and Muscadelle (at least two main varieties making ≥50%).', 'src': [t5fr4.INAO_BER]},
+    'levels': {'text': 'Regional AOC Bergerac (decree of 11 September 1936) for dry red, white and rosé; fuller aged reds and sweet whites sit under separate AOC Côtes de Bergerac and enclave sweet AOCs such as Monbazillac.', 'src': [t5fr4.INAO_BER]},
+    'area': {'text': 'Hillsides along the Dordogne valley in Périgord Pourpre under an ocean-tempered climate transitioning inland from Saint-Méard-de-Gurçon to Lalinde and Issigeac.', 'src': [t5fr4.INAO_BER]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Bergerac'), 'age': NO_AGE9('Bergerac'),
+    'food': {'text': 'INAO pairs Bergerac reds with duck, dry whites with river fish, and rosés with summer grills.', 'src': [t5fr4.INAO_BER]}, 'foods': ['poultry', 'seafood'],
+    'try': [{'id': 'fr-monbazillac', 'why': 'Botrytised sweet white enclave on Bergerac’s left bank'}, {'id': 'fr-bordeaux', 'why': 'Immediate western neighbour sharing the same grape family'}, {'id': 'fr-cahors', 'why': 'Inland South-West neighbour focused on Malbec'}],
+    'producers': NO_TIERS8('Bergerac'),
+}
+C['fr-entre-deux-mers'] = {
+    'checked': '2026-12-26', 'wine': 'Entre-deux-Mers (dry white)', 'colour': 'Dry white', 'grape': 'Sauvignon Blanc, Sémillon, Muscadelle',
+    'say': [{'text': 'Entre-deux-Mers', 'na': 'The checked dictionary pages show no full pronunciation for this hyphenated name.', 'src': [t5fr4.INAO_EDM]}],
+    'taste': NA('Not available: the checked INAO Entre-deux-Mers summary confirms dry white style without listing specific aroma descriptors.'),
+    'style': {'text': 'Historic Bordeaux dry white appellation defined since 1937 for crisp, aromatic still dry whites.', 'src': [t5fr4.INAO_EDM, t5fr4.INAO_EDMR]},
+    'grapes': {'text': 'Sauvignon Blanc, Sauvignon Gris, Sémillon and Muscadelle lead the blend, with Colombard, Ugni Blanc, Mauzac and Merlot Blanc also permitted.', 'src': [t5fr4.INAO_EDM]},
+    'levels': {'text': 'AOC Entre-deux-Mers (decree of 31 July 1937); the sub-designation Entre-deux-Mers-Haut-Benauge was recognised on the same date.', 'src': [t5fr4.INAO_EDM, t5fr4.INAO_EDMR]},
+    'area': {'text': 'The rolling hills between the tidal Garonne and Dordogne rivers in central Gironde, east and southeast of Bordeaux.', 'src': [t5fr4.INAO_EDM]},
+    'temp': WHITE_TEMP, 'glass': WHITE_GLASS, 'decant': NO_DEC9('Entre-deux-Mers'), 'age': NO_AGE9('Entre-deux-Mers'),
+    'food': NA('Not available: the checked INAO Entre-deux-Mers summary names no specific dish pairings.'), 'foods': [],
+    'try': [{'id': 'fr-graves', 'why': 'Left-bank Bordeaux white and red neighbour across the Garonne'}, {'id': 'fr-pessac-leognan', 'why': 'Age-worthy dry Sauvignon-Sémillon whites on gravel'}, {'id': 'fr-bergerac', 'why': 'Upstream Dordogne neighbour sharing the same white grapes'}],
+    'producers': NO_TIERS8('Entre-deux-Mers'),
+}
+C['fr-ajaccio'] = {
+    'checked': '2026-12-26', 'wine': 'Ajaccio (red, rosé and white)', 'colour': 'Red, rosé and white', 'grape': 'Sciaccarello, Vermentino, Grenache',
+    'say': [{'text': 'Ajaccio', 'ipa': '/a.ʒak.sjo/ (French)', 'easy': 'ah-zhahk-SYOH', 'src': [FRW('Ajaccio')]}],
+    'taste': {'text': 'Sciaccarello-led reds and rosés show pepper, spice, almond and cassis on a fine, lightly tannic palate; Vermentino whites are pale gold, floral and mineral.', 'src': [t5fr4.INAO_AJA]},
+    'style': {'text': 'Small-volume maritime Corsican appellation (~8,000 hl/year) famed for aromatic, peppery Sciaccarello reds and rosés alongside crisp Vermentino whites.', 'src': [t5fr4.INAO_AJA]},
+    'grapes': {'text': 'Reds and rosés are anchored by indigenous Sciaccarello (with Grenache, Niellucciu, Cinsault and Carignan); whites require at least 80% Vermentino.', 'src': [t5fr4.INAO_AJA]},
+    'levels': {'text': 'Standalone AOC Ajaccio recognised by decree of 3 April 1984 (initially recognised within Vin de Corse in 1971/1972) for red, rosé and white wines.', 'src': [t5fr4.INAO_AJA]},
+    'area': {'text': '36 communes on granitic hillsides along western Corsica from the Gulf of Porto to Sartène, under a sunny maritime Mediterranean climate with moderate rainfall.', 'src': [t5fr4.INAO_AJA]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Ajaccio'), 'age': NO_AGE9('Ajaccio'),
+    'food': NA('Not available: the checked INAO Ajaccio product sheet names no specific dish pairings.'), 'foods': [],
+    'try': [{'id': 'fr-patrimonio', 'why': 'Northern Corsican limestone benchmark led by Niellucciu and Vermentino'}, {'id': 'fr-corse', 'why': 'Island-wide Corsican appellation covering coastal and eastern plains'}, {'id': 'it-vermentino-di-gallura', 'why': 'Granite-soil Vermentino across the strait in northern Sardinia'}],
+    'producers': NO_TIERS8('Ajaccio'),
+}
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))

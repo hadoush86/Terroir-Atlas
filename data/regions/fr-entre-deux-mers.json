@@ -15,8 +15,18 @@
   "register_id": "PDO-FR-A0406",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1937,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.inao.gouv.fr/produit/entre-deux-mers-rouge-25527",
+     "title": "Entre-deux-Mers (recognition record) (in French)",
+     "publisher": "Institut national de l’origine et de la qualité (INAO)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC recognised by decree of 31 July 1937 (INAO)."
   },
   "governing_body": null,
   "eu_protection_date": "1973-09-18",
@@ -36,12 +46,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -193,13 +200,33 @@
   }
  },
  "gaps": {
-  "items": [
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
-   }
-  ],
+  "items": [],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Named for the land between the tidal Garonne and Dordogne rivers, Entre-deux-Mers was recognised as a dry white Bordeaux AOC by decree on 31 July 1937, built on Sauvignon Blanc, Sémillon and Muscadelle.",
+  "key_dates": [
+   {
+    "year": 1937,
+    "event": "Entre-deux-Mers recognised as an AOC (31 July)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.inao.gouv.fr/node/40468/printable/pdf",
+    "title": "Entre-deux-Mers (in French)",
+    "publisher": "Institut national de l’origine et de la qualité (INAO)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.inao.gouv.fr/produit/entre-deux-mers-rouge-25527",
+    "title": "Entre-deux-Mers (recognition record) (in French)",
+    "publisher": "Institut national de l’origine et de la qualité (INAO)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }

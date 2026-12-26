@@ -13,8 +13,18 @@
   "register_id": "PDO-FR-A0623",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1936,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.inao.gouv.fr/produit/rivesaltes-17223",
+     "title": "Rivesaltes (in French)",
+     "publisher": "Institut national de l’origine et de la qualité (INAO)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ],
+   "note": "Recognised as one of France’s earliest wine AOCs in 1936 (INAO product sheet)."
   },
   "governing_body": null,
   "eu_protection_date": "1973-09-18",
@@ -34,12 +44,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -126,13 +133,27 @@
    {
     "what": "Wine types",
     "why": "No single document for this appellation in the EU register, so its styles are not listed here yet."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Rooted in more than 2,500 years of Roussillon viticulture and the 13th-century mutage technique (halting fermentation with grape spirit to retain natural grape sugar), Rivesaltes was among France’s earliest AOCs when recognised in 1936 across 85 communes of Pyrénées-Orientales and 9 of Aude.",
+  "key_dates": [
+   {
+    "year": 1936,
+    "event": "Rivesaltes recognised among France’s first wine AOCs"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.inao.gouv.fr/produit/rivesaltes-17223",
+    "title": "Rivesaltes (in French)",
+    "publisher": "Institut national de l’origine et de la qualité (INAO)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }

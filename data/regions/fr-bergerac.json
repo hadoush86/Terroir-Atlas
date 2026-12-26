@@ -58,12 +58,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -300,5 +297,23 @@
    "summary": true,
    "cut_short": true
   }
+ },
+ "history": {
+  "text": "Shipped down the Dordogne to Northern Europe from the Middle Ages—a trade that encouraged blending and ageing skills—Bergerac was recognised as one of France’s earliest AOCs by decree on 11 September 1936, covering red, dry white and rosé wines across the Bergeracois hillsides.",
+  "key_dates": [
+   {
+    "year": 1936,
+    "event": "Bergerac recognised as an AOC (11 September)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.inao.gouv.fr/produit/bergerac-rouge-16505",
+    "title": "Bergerac (in French)",
+    "publisher": "Institut national de l’origine et de la qualité (INAO)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }

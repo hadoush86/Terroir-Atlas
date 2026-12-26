@@ -13,8 +13,18 @@
   "register_id": "PDO-FR-02175",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 2016,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.vins-rhone.com/en/cotes-du-rhone-cru-aoc-cairanne",
+     "title": "Côtes du Rhône Cru AOC Cairanne",
+     "publisher": "Inter Rhône (Interprofession des Vins AOC Côtes du Rhône et Vallée du Rhône)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ],
+   "note": "Recognised as an independent Cru des Côtes du Rhône AOC on 29 June 2016 (INAO and Inter Rhône)."
   },
   "governing_body": null,
   "eu_protection_date": "2018-06-11",
@@ -34,12 +44,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -149,13 +156,42 @@
    {
     "what": "Wine types",
     "why": "No single document for this appellation in the EU register, so its styles are not listed here yet."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 2018-06-11; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Cairanne growers founded their cooperative cellar in 1929 and joined the Côtes du Rhône AOC in 1937. Permitted to append the village name in 1953 and elevated to Côtes du Rhône Villages Cairanne in 1967, the single-commune appellation was officially recognised as a Cru des Côtes du Rhône AOC on 29 June 2016.",
+  "key_dates": [
+   {
+    "year": 1937,
+    "event": "Included in AOC Côtes du Rhône"
+   },
+   {
+    "year": 1967,
+    "event": "Elevated to Côtes du Rhône Villages Cairanne"
+   },
+   {
+    "year": 2016,
+    "event": "Recognised as a Cru des Côtes du Rhône AOC (29 June)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.inao.gouv.fr/produit/cairanne-rouge-25333",
+    "title": "Cairanne (in French)",
+    "publisher": "Institut national de l’origine et de la qualité (INAO)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.vins-rhone.com/en/cotes-du-rhone-cru-aoc-cairanne",
+    "title": "Côtes du Rhône Cru AOC Cairanne",
+    "publisher": "Inter Rhône (Interprofession des Vins AOC Côtes du Rhône et Vallée du Rhône)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }

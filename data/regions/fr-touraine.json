@@ -19,8 +19,18 @@
   "register_id": "PDO-FR-A0501",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1939,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.vinsdeloire.fr/fr/vins-loire/touraine/tout-sur-touraine",
+     "title": "Tout sur la Touraine (in French)",
+     "publisher": "InterLoire (Vins de Loire)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC initially recognised by decree of 24 December 1939 as Coteaux de Touraine (InterLoire and INAO)."
   },
   "governing_body": null,
   "eu_protection_date": "1973-09-18",
@@ -40,12 +50,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -546,13 +553,41 @@
   }
  },
  "gaps": {
-  "items": [
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
-   }
-  ],
+  "items": [],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Recognised by decree on 24 December 1939 as “Coteaux de Touraine” for still wines (and in October 1946 for sparkling wines), the appellation adopted the name Touraine by decree on 23 February 1953 alongside the Azay-le-Rideau designation. Geographic designations Amboise and Mesland followed in 1955, and Chenonceaux and Oisly in 2011.",
+  "key_dates": [
+   {
+    "year": 1939,
+    "event": "Recognised as AOC Coteaux de Touraine (24 December)"
+   },
+   {
+    "year": 1953,
+    "event": "Name Touraine definitively adopted (23 February)"
+   },
+   {
+    "year": 2011,
+    "event": "Chenonceaux and Oisly geographic designations created"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.vinsdeloire.fr/fr/vins-loire/touraine/tout-sur-touraine",
+    "title": "Tout sur la Touraine (in French)",
+    "publisher": "InterLoire (Vins de Loire)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.inao.gouv.fr/node/35533/printable/pdf",
+    "title": "Touraine (in French)",
+    "publisher": "Institut national de l’origine et de la qualité (INAO)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }

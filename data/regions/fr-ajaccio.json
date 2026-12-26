@@ -58,12 +58,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -310,5 +307,27 @@
     }
    ]
   }
+ },
+ "history": {
+  "text": "Set across 36 granite-hill communes in western Corsica from the Gulf of Porto to Sartène, Ajaccio’s vineyards were initially recognised within AOC Vin de Corse (1971/1972) before growers secured a standalone AOC Ajaccio by decree of 3 April 1984 to highlight indigenous Sciaccarello and Vermentino.",
+  "key_dates": [
+   {
+    "year": 1971,
+    "event": "Initially recognised within AOC Vin de Corse"
+   },
+   {
+    "year": 1984,
+    "event": "Standalone AOC Ajaccio recognised by decree (3 April)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.inao.gouv.fr/produit/ajaccio-rouge-7937",
+    "title": "Ajaccio (in French)",
+    "publisher": "Institut national de l’origine et de la qualité (INAO)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }

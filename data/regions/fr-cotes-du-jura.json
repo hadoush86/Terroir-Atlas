@@ -58,12 +58,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -261,5 +258,41 @@
    "summary": true,
    "cut_short": true
   }
+ },
+ "history": {
+  "text": "Documented in Roman Sequania and regulated as early as 1272 by Jean de Chalon to protect vine-growing standards, Jura viticulture earned four foundational AOCs in 1936–1937. Côtes du Jura was recognised by decree of 31 July 1937 and remains the Jura’s most widespread appellation, spanning 105 communes along the Revermont foothills.",
+  "key_dates": [
+   {
+    "year": 1272,
+    "event": "Jean de Chalon regulates Jura vine cultivation"
+   },
+   {
+    "year": 1937,
+    "event": "Côtes du Jura recognised as an AOC (31 July)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.inao.gouv.fr/node/6266/printable/pdf",
+    "title": "Côtes du Jura (in French)",
+    "publisher": "Institut national de l’origine et de la qualité (INAO)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.jura-vins.com/aoc-cotes-du-jura.htm",
+    "title": "AOC Côtes du Jura (in French)",
+    "publisher": "CIVJ (Comité Interprofessionnel des Vins du Jura)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.jura-vins.com/medias/documents-a-telecharger/docs-utiles/CIVJ_PLQ_Pro_2009_GB_web.pdf",
+    "title": "The Jura wine region",
+    "publisher": "CIVJ (Comité Interprofessionnel des Vins du Jura)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }

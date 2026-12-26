@@ -13,8 +13,18 @@
   "register_id": "PDO-FR-A0399",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1973,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.vins-rhone.com/en/aoc-ventoux",
+     "title": "AOC Ventoux",
+     "publisher": "Inter Rhône (Interprofession des Vins AOC Côtes du Rhône et Vallée du Rhône)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC recognised as Côtes du Ventoux by decree of 27 July 1973 (INAO and Inter Rhône)."
   },
   "governing_body": null,
   "eu_protection_date": "2011-12-09",
@@ -48,12 +58,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -322,13 +329,34 @@
      "Ventoux primeur / nouveau"
     ],
     "why": "The specification names these wine types (for example sparkling or liqueur wine) without tying them to one colour."
-   },
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 2011-12-09; that is the register's date, often later than the name's own history."
    }
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Planted on Tertiary marine sediments and limestone scree around the 1,912 m Mont Ventoux massif across 53 Vaucluse communes, the vineyard received AOC recognition as Côtes du Ventoux by decree on 27 July 1973 and now bears the shortened name AOC Ventoux.",
+  "key_dates": [
+   {
+    "year": 1973,
+    "event": "Recognised as AOC Côtes du Ventoux (27 July)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.inao.gouv.fr/produit/ventoux-primeur-ou-nouveau-blanc-25531",
+    "title": "Ventoux (in French)",
+    "publisher": "Institut national de l’origine et de la qualité (INAO)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.vins-rhone.com/en/aoc-ventoux",
+    "title": "AOC Ventoux",
+    "publisher": "Inter Rhône (Interprofession des Vins AOC Côtes du Rhône et Vallée du Rhône)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }
