@@ -46,8 +46,18 @@
   "register_id": "PDO-FR-A0822",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1937,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.inao.gouv.fr/produit/saint-aubin-rouge-ou-saint-aubin-cote-de-beaune-9988",
+     "title": "Saint-Aubin (in French)",
+     "publisher": "Institut national de l’origine et de la qualité (INAO)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ],
+   "note": "Appellation d’origine contrôlée recognised in 1937 (INAO product sheet)."
   },
   "governing_body": null,
   "eu_protection_date": "1973-09-18",
@@ -67,12 +77,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -197,13 +204,26 @@
   }
  },
  "gaps": {
-  "items": [
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
-   }
-  ],
+  "items": [],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "The steep, winding valley of Saint-Aubin served as an important passage before the year 1000, guarded in the Middle Ages by a fortified castle at Gamay where fine wine production is attested from that era. Set slightly back from the main Côte de Beaune slope, Saint-Aubin was recognised as an AOC in 1937 and includes 30 lieux-dits (climats) classified as Premier Cru.",
+  "key_dates": [
+   {
+    "year": 1937,
+    "event": "Saint-Aubin recognised as an AOC"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.inao.gouv.fr/produit/saint-aubin-rouge-ou-saint-aubin-cote-de-beaune-9988",
+    "title": "Saint-Aubin (in French)",
+    "publisher": "Institut national de l’origine et de la qualité (INAO)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }

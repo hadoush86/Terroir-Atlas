@@ -21,8 +21,18 @@
   "register_id": "PDO-FR-A0826",
   "status": "registered",
   "year_created": {
-   "value": null,
-   "note": "The EU register gives only the date of EU protection; the national creation date (e.g. the AOC or DOC decree) is not in the sources loaded so far."
+   "value": 1950,
+   "unit": "year",
+   "sources": [
+    {
+     "url": "https://www.vinsdeloire.fr/fr/vins-loire/coteaux-du-layon/tout-sur-coteaux-du-layon",
+     "title": "Tout sur l’AOC Coteaux du Layon (in French)",
+     "publisher": "InterLoire (Vins de Loire)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ],
+   "note": "AOC created in 1950 (InterLoire official appellation guide)."
   },
   "governing_body": null,
   "eu_protection_date": "1973-09-18",
@@ -42,12 +52,9 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "national level (AOC/DOCG/DOC/IGT...)",
    "hierarchy",
-   "grape principal/secondary split",
-   "ageing and must-weight rules",
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -175,13 +182,30 @@
   }
  },
  "gaps": {
-  "items": [
-   {
-    "what": "Year the name was first recognised",
-    "why": "Not in the sources loaded so far. The EU register dates its protection from 1973-09-18; that is the register's date, often later than the name's own history."
-   }
-  ],
+  "items": [],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Dutch merchants developed the wine trade along the Layon river from 1579, canalising transport and encouraging growers to favour sweet white Chenin Blanc. Harvesting overripe and botrytised berries by successive manual passes (tries) is documented from the 18th century. Coteaux du Layon was recognised as an AOC in 1950.",
+  "key_dates": [
+   {
+    "year": 1579,
+    "event": "Dutch merchants develop the Layon wine trade"
+   },
+   {
+    "year": 1950,
+    "event": "Coteaux du Layon recognised as an AOC"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.vinsdeloire.fr/fr/vins-loire/coteaux-du-layon/tout-sur-coteaux-du-layon",
+    "title": "Tout sur l’AOC Coteaux du Layon (in French)",
+    "publisher": "InterLoire (Vins de Loire)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }

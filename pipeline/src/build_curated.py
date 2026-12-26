@@ -5586,9 +5586,140 @@ C['hr-dingac'] = {
     'producers': PROD11('Dingač'),
 }
 
+# Tier 5, third list, group 8 (26 Dec 2026): nine classic French appellations
+import t5_france3 as t5fr3
+
+C['fr-chassagne-montrachet'] = {
+    'checked': '2026-12-26', 'wine': 'Chassagne-Montrachet', 'colour': 'White and red', 'grape': 'Chardonnay, Pinot Noir',
+    'say': [{'text': 'Chassagne-Montrachet', 'na': 'The checked dictionary pages show no full pronunciation for this hyphenated name.', 'src': [t5fr3.INAO_CM]}],
+    'taste': {'text': 'White: almond, honey and white flowers when young, evolving in older or top bottles toward butter, warm croissant, fern, dried fruit, spices and honey. Red: cherry and kirsch notes with firm Côte de Beaune structure.', 'src': [t5fr3.INAO_CM, t5fr3.BIVB_CM]},
+    'style': {'text': 'Classic southern Côte de Beaune village appellation best known for rich, mineral dry Chardonnay whites alongside structured Pinot Noir reds.', 'src': [t5fr3.INAO_CM, t5fr3.BIVB_CM]},
+    'grapes': {'text': 'Whites are made from Chardonnay (with minor Pinot Blanc allowed); reds are made from Pinot Noir (with up to 15% Chardonnay, Pinot Blanc and Pinot Gris permitted interplanted in the parcel).', 'src': [CDC6(6898, 'Chassagne-Montrachet'), t5fr3.INAO_CM]},
+    'levels': {'text': 'Village AOC and 55 lieux-dits (climats) classified as Premier Cru. Three separate Grand Cru AOCs also lie in the commune: Montrachet, Bâtard-Montrachet and Criots-Bâtard-Montrachet.', 'src': [t5fr3.INAO_CM]},
+    'area': {'text': 'Two communes in southern Côte de Beaune: Chassagne-Montrachet and Remigny. High-density vineyards (minimum 9,000 vines/ha, irrigation prohibited) on limestone and marl slopes.', 'src': [t5fr3.INAO_CM, CDC6(6898, 'Chassagne-Montrachet')]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Chassagne-Montrachet'), 'age': NO_AGE9('Chassagne-Montrachet'),
+    'food': NA('Not available: the checked INAO specification page gives no specific dish pairings for Chassagne-Montrachet.'), 'foods': [],
+    'try': [{'id': 'fr-puligny-montrachet', 'why': 'Immediate northern Côte de Beaune neighbour sharing the Montrachet slope'}, {'id': 'fr-meursault', 'why': 'Rich Côte de Beaune Chardonnay village just further north'}, {'id': 'fr-saint-aubin', 'why': 'Adjacent limestone valley making crisp whites and reds'}],
+    'producers': NO_TIERS8('Chassagne-Montrachet'),
+}
+C['fr-saint-aubin'] = {
+    'checked': '2026-12-26', 'wine': 'Saint-Aubin', 'colour': 'White and red', 'grape': 'Chardonnay, Pinot Noir',
+    'say': [{'text': 'Saint-Aubin', 'na': 'The checked dictionary pages show no full pronunciation for this village name.', 'src': [t5fr3.INAO_SA]}],
+    'taste': {'text': 'White: pale gold, round and ample with honey, almond paste and spicy nuances as it ages. Red: deep colour with solid tannins, bright fruit and lively elegance.', 'src': [t5fr3.INAO_SA]},
+    'style': {'text': 'Elegant, limestone-driven Côte de Beaune dry whites and brisk, structured reds from a tucked-away side valley.', 'src': [t5fr3.INAO_SA]},
+    'grapes': {'text': 'Chardonnay leads the whites (with Pinot Blanc allowed); Pinot Noir leads the reds (with Pinot Blanc, Pinot Gris and Chardonnay permitted as minor interplanted varieties).', 'src': [t5fr3.INAO_SA]},
+    'levels': {'text': 'Village AOC (recognised in 1937) and 30 lieux-dits (climats) classified as Premier Cru. There are no Grand Cru vineyards in Saint-Aubin.', 'src': [t5fr3.INAO_SA]},
+    'area': {'text': 'Restricted to the single commune of Saint-Aubin in a steep, winding valley set slightly back from the main Côte de Beaune slope, between the Hautes Côtes limestone plateaus and the Bresse plain.', 'src': [t5fr3.INAO_SA]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Saint-Aubin'), 'age': NO_AGE9('Saint-Aubin'),
+    'food': NA('Not available: the checked INAO page gives no specific dish pairings for Saint-Aubin.'), 'foods': [],
+    'try': [{'id': 'fr-chassagne-montrachet', 'why': 'Immediate neighbour on the main Côte de Beaune slope'}, {'id': 'fr-puligny-montrachet', 'why': 'Adjacent Côte de Beaune white-wine benchmark'}, {'id': 'fr-meursault', 'why': 'Larger white Burgundy neighbour just north'}],
+    'producers': NO_TIERS8('Saint-Aubin'),
+}
+C['fr-pouilly-fuisse'] = {
+    'checked': '2026-12-26', 'wine': 'Pouilly-Fuissé', 'colour': 'White only', 'grape': 'Chardonnay',
+    'say': [{'text': 'Pouilly-Fuissé', 'na': 'The checked dictionary pages show no full pronunciation for this hyphenated name.', 'src': [t5fr3.INAO_PF]}],
+    'taste': {'text': 'Green-gold dry white showing white flowers and citrus when young, evolving with time toward hazelnut, toasted almond, vanilla and gunflint.', 'src': [t5fr3.INAO_PF]},
+    'style': {'text': 'Dry, expressive southern Burgundy Chardonnay combining limestone minerality with ripe Mâconnais texture.', 'src': [t5fr3.INAO_PF]},
+    'grapes': {'text': '100% Chardonnay, the only grape permitted.', 'src': [t5fr3.INAO_PF, CDC6(5689, 'Pouilly-Fuissé')]},
+    'levels': {'text': 'Village AOC (since 1936) and Premier Cru climats, formally recognised by ministerial order of 5 November 2020.', 'src': [t5fr3.INAO_PF]},
+    'area': {'text': 'Four communes in southern Mâconnais — Fuissé, Solutré-Pouilly, Vergisson and Chaintré — set beneath the dramatic Jurassic limestone escarpments of Solutré and Vergisson (minimum 8,000 vines/ha, irrigation prohibited).', 'src': [t5fr3.INAO_PF, CDC6(5689, 'Pouilly-Fuissé')]},
+    'temp': WHITE_TEMP, 'glass': WHITE_GLASS, 'decant': NO_DEC9('Pouilly-Fuissé'), 'age': NO_AGE9('Pouilly-Fuissé'),
+    'food': {'text': 'INAO pairs Pouilly-Fuissé with white meats in sauce.', 'src': [t5fr3.INAO_PF]}, 'foods': ['poultry'],
+    'try': [{'id': 'fr-saint-veran', 'why': 'Surrounding Mâconnais dry Chardonnay appellation'}, {'id': 'fr-macon', 'why': 'The broader Mâconnais regional appellation'}, {'id': 'fr-chablis', 'why': 'Cooler northern Burgundy limestone Chardonnay for contrast'}],
+    'producers': NO_TIERS8('Pouilly-Fuissé'),
+}
+C['fr-coteaux-du-layon'] = {
+    'checked': '2026-12-26', 'wine': 'Coteaux du Layon', 'colour': 'Sweet white only', 'grape': 'Chenin Blanc',
+    'say': [{'text': 'Coteaux du Layon', 'na': 'The checked dictionary pages show no full pronunciation for this name.', 'src': [t5fr3.LOIRE_CL]}],
+    'taste': {'text': 'Acacia honey, lemongrass and candied pineapple, apricot and quince, balanced by crisp Chenin acidity.', 'src': [t5fr3.LOIRE_CL, t5fr3.LOIRE_CL_P]},
+    'style': {'text': 'Rich sweet and liquorous white wines made from overripe or botrytised Chenin Blanc grapes hand-harvested in successive passes (tries).', 'src': [t5fr3.LOIRE_CL]},
+    'grapes': {'text': '100% Chenin Blanc (Pineau de la Loire), the only grape permitted.', 'src': [t5fr3.LOIRE_CL]},
+    'levels': {'text': 'AOC Coteaux du Layon (created 1950), with named village designations and separate enclave crus (Quarts de Chaume and Bonnezeaux) within the valley.', 'src': [t5fr3.LOIRE_CL]},
+    'area': {'text': 'Twenty communes in Maine-et-Loire along the steep slopes of the Layon river (~35,000 hl from ~300 producers), over dark Anjou noir schist, sandstone and clay soils.', 'src': [t5fr3.LOIRE_CL]},
+    'temp': {'text': 'Serve chilled at 8 °C, says InterLoire.', 'src': [t5fr3.LOIRE_CL_P]},
+    'glass': WHITE_GLASS, 'decant': NO_DEC9('Coteaux du Layon'), 'age': NO_AGE9('Coteaux du Layon'),
+    'food': {'text': 'InterLoire suggests prawn and mango salad, Thai coconut-lemongrass fish, Roquefort with walnuts, or coconut panna cotta.', 'src': [t5fr3.LOIRE_CL_P]}, 'foods': ['seafood', 'cheese'],
+    'try': [{'id': 'fr-quarts-de-chaume', 'why': 'Grand Cru sweet Chenin enclave inside the Layon valley'}, {'id': 'fr-bonnezeaux', 'why': 'Famed sweet Chenin enclave on neighbouring schist slopes'}, {'id': 'fr-anjou', 'why': 'The surrounding dry white and red Loire appellation'}],
+    'producers': NO_TIERS8('Coteaux du Layon'),
+}
+C['fr-saumur'] = {
+    'checked': '2026-12-26', 'wine': 'Saumur (still white, red, rosé and Fines Bulles sparkling)', 'colour': 'White, red, rosé and sparkling', 'grape': 'Chenin Blanc, Cabernet Franc',
+    'say': [{'text': 'Saumur', 'ipa': '/so.myʁ/ (French)', 'easy': 'soh-MOOR', 'src': [FRW('Saumur')]}],
+    'taste': {'text': 'Still whites show fresh orchard fruit and chalky tension; reds show bright red berries and supple spice; Fines Bulles sparkling wines are fine-beaded and crisp.', 'src': [t5fr3.LOIRE_SM, t5fr3.LOIRE_SM_FB, t5fr3.INAO_SM]},
+    'style': {'text': 'Versatile chalk-hill Loire appellation covering dry Chenin whites, fresh Cabernet Franc reds, rosés and traditional-method Saumur Fines Bulles sparkling wines.', 'src': [t5fr3.LOIRE_SM, t5fr3.LOIRE_SM_FB]},
+    'grapes': {'text': 'Chenin Blanc leads still whites and white Fines Bulles (with Chardonnay and Sauvignon Blanc allowed); Cabernet Franc leads reds and rosé sparkling (alongside Cabernet Sauvignon, Pinot Noir, Gamay, Grolleau and Pineau d’Aunis).', 'src': [t5fr3.LOIRE_SM_FB, CDC6(21717, 'Saumur')]},
+    'levels': {'text': 'AOC Saumur covers still white, red and rosé (since 14 November 1936) alongside sparkling Saumur Fines Bulles (since 1957). Saumur-Champigny and Saumur Puy-Notre-Dame are distinct red-focused appellations.', 'src': [t5fr3.LEGI_SM, t5fr3.LOIRE_SM_FB]},
+    'area': {'text': 'About 2,330 ha for still wines (570 ha red, 380 ha white, 110 ha rosé) plus ~1,600 ha for Saumur Fines Bulles across 27 communes in Maine-et-Loire, 9 in Vienne and 2 in Deux-Sèvres, centred on tuffeau chalk hills and underground cellars.', 'src': [t5fr3.LOIRE_SM, t5fr3.LOIRE_SM_FB]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Saumur'), 'age': NO_AGE9('Saumur'),
+    'food': NA('Not available: the checked InterLoire overview pages name no specific dish pairings for Saumur.'), 'foods': [],
+    'try': [{'id': 'fr-saumur-champigny', 'why': 'Dedicated red Cabernet Franc appellation on Saumur’s chalk slopes'}, {'id': 'fr-anjou', 'why': 'Immediate western Loire neighbour on slate and chalk'}, {'id': 'fr-vouvray', 'why': 'Chalk-grown Chenin Blanc (still and sparkling) upstream'}],
+    'producers': NO_TIERS8('Saumur'),
+}
+C['fr-beaumes-de-venise'] = {
+    'checked': '2026-12-26', 'wine': 'Beaumes de Venise (red Cru)', 'colour': 'Red only', 'grape': 'Grenache, Syrah, Mourvèdre',
+    'say': [{'text': 'Beaumes de Venise', 'na': 'The checked dictionary pages show no full pronunciation for this name.', 'src': [t5fr3.VR_BV]}],
+    'taste': {'text': 'Ripe red and black fruit (cherry, blackberry and cassis) lifted by spice and garrigue herbs, with fine tannins.', 'src': [t5fr3.VR_BV]},
+    'style': {'text': 'Dry, aromatic southern Rhône Cru red (minimum 12.5% natural alcohol), separate from the sweet fortified Muscat de Beaumes-de-Venise AOC.', 'src': [t5fr3.VR_BV, CDC6(2873, 'Beaumes de Venise')]},
+    'grapes': {'text': 'Grenache Noir is mandatory, with Grenache Noir, Syrah and Mourvèdre together making at least 60% of the blend.', 'src': [t5fr3.VR_BV, CDC6(2873, 'Beaumes de Venise')]},
+    'levels': {'text': 'One Cru des Côtes du Rhône AOC for dry red wine, recognised on 9 June 2005 (maximum yield 42 hl/ha).', 'src': [t5fr3.VR_BV, CDC6(2873, 'Beaumes de Venise')]},
+    'area': {'text': 'About 738 ha (20,242 hl in 2025) across four Vaucluse communes — Beaumes-de-Venise, Lafare, La Roque-Alric and Suzette — at 50 to 500 m below the Dentelles de Montmirail, over Triassic ochre soils (Diapir de Suzette), Cretaceous Terres Blanches and Jurassic Terres Grises.', 'src': [t5fr3.VR_BV]},
+    'temp': RED_TEMP, 'glass': RED_GLASS,
+    'decant': {'text': 'Inter Rhône’s general Cru guide recommends aerating young bottles and decanting older wines gently.', 'general': True, 'src': [t5fr3.VR_BV]},
+    'age': {'text': 'Inter Rhône notes good ageing potential for Beaumes de Venise reds, without giving a fixed number of years.', 'src': [t5fr3.VR_BV]},
+    'food': NA('Not available: the checked Inter Rhône Cru page gives no specific dish pairings for Beaumes de Venise.'), 'foods': [],
+    'try': [{'id': 'fr-muscat-de-beaumes-de-venise', 'why': 'The famous sweet fortified Muscat AOC from the same slopes'}, {'id': 'fr-gigondas', 'why': 'Immediate Cru neighbour beneath the Dentelles de Montmirail'}, {'id': 'fr-vacqueyras', 'why': 'Neighbouring Grenache-led southern Rhône Cru'}],
+    'producers': NO_TIERS8('Beaumes de Venise'),
+}
+C['fr-cassis'] = {
+    'checked': '2026-12-26', 'wine': 'Cassis', 'colour': 'Mostly white; also rosé and red', 'grape': 'Marsanne, Clairette, Grenache',
+    'say': [{'text': 'Cassis', 'ipa': '/ka.sis/ (French)', 'easy': 'kah-SEES', 'src': [FRW('Cassis')]}],
+    'taste': {'text': 'White: floral, balsamic and distinctly saline or iodised. Rosé: red fruit and citrus. Red: tannic with Mediterranean underbrush notes.', 'src': [t5fr3.INAO_CS]},
+    'style': {'text': 'Maritime Provençal appellation led (~70%) by dry, savoury coastal whites alongside dry rosés (~28%) and rare reds (~2%).', 'src': [t5fr3.INAO_CS]},
+    'grapes': {'text': 'Whites are built on Marsanne and Clairette; reds and rosés draw on Grenache, Cinsault and Mourvèdre.', 'src': [t5fr3.INAO_CS, CDC6(3896, 'Cassis')]},
+    'levels': {'text': 'One village AOC (recognised 15 May 1936 as one of France’s first wine appellations) with no sub-tiers; maximum yield 45 hl/ha.', 'src': [t5fr3.INAO_CS, CDC6(3896, 'Cassis')]},
+    'area': {'text': 'Confined exclusively to the coastal commune of Cassis (~20 km from Marseille) on limestone terraces (restanques) overlooking the Mediterranean.', 'src': [t5fr3.INAO_CS]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Cassis'), 'age': NO_AGE9('Cassis'),
+    'food': {'text': 'INAO highlights Cassis white as a classic match for fish and Marseille bouillabaisse.', 'src': [t5fr3.INAO_CS]}, 'foods': ['seafood'],
+    'try': [{'id': 'fr-bandol', 'why': 'Coastal Provençal neighbour famed for Mourvèdre reds and rosés'}, {'id': 'fr-palette', 'why': 'Small historic Provençal limestone enclave near Aix-en-Provence'}, {'id': 'fr-cotes-de-provence', 'why': 'The broader Provençal appellation next door'}],
+    'producers': NO_TIERS8('Cassis'),
+}
+C['fr-collioure'] = {
+    'checked': '2026-12-26', 'wine': 'Collioure', 'colour': 'Red, rosé and white (all dry)', 'grape': 'Grenache, Grenache Gris, Syrah',
+    'say': [{'text': 'Collioure', 'ipa': '/kɔ.ljuʁ/ (French)', 'easy': 'koh-LYOOR', 'src': [FRW('Collioure')]}],
+    'taste': {'text': 'Red: dark colour, ripe fruit and spice with firm tannins. Rosé: fresh fruit. White: full-bodied with ripe fruit and a subtle tannic grip.', 'src': [t5fr3.INAO_CO]},
+    'style': {'text': 'Dry Mediterranean coastal wines (red, rosé and white) sharing the same steep schist slopes as sweet fortified Banyuls.', 'src': [t5fr3.INAO_CO]},
+    'grapes': {'text': 'Grenache Noir leads reds and rosés alongside Syrah and Mourvèdre; whites feature the rare Grenache Gris alongside Grenache Blanc.', 'src': [t5fr3.INAO_CO, CDC6(5647, 'Collioure')]},
+    'levels': {'text': 'One AOC covering dry red (since 1971), rosé (since 1991) and white (since 2003); base yield 40 hl/ha (ceiling 48 hl/ha), irrigation prohibited.', 'src': [t5fr3.INAO_CO, CDC6(5647, 'Collioure')]},
+    'area': {'text': 'Four coastal communes in Pyrénées-Orientales on the Côte Vermeille bordering Spain, on steep primary schist terraces held by dry-stone walls and peu de gall drainage channels, cooled by Tramontane winds and maritime nights.', 'src': [t5fr3.INAO_CO]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Collioure'),
+    'age': {'text': 'INAO notes good keeping capacity for Collioure reds, without stating a specific number of years.', 'src': [t5fr3.INAO_CO]},
+    'food': NA('Not available: the checked INAO page gives no specific dish pairings for Collioure.'), 'foods': [],
+    'try': [{'id': 'fr-banyuls', 'why': 'Sweet fortified Vin Doux Naturel from the exact same four coastal villages'}, {'id': 'fr-cotes-du-roussillon-villages', 'why': 'Inland Roussillon red appellation'}, {'id': 'fr-cotes-du-roussillon', 'why': 'The broader Roussillon regional appellation'}],
+    'producers': IT_OLD('Collioure', '2018, 2019 and 2021 articles on the Wines of Roussillon (CIVR) site'),
+}
+C['fr-monbazillac'] = {
+    'checked': '2026-12-26', 'wine': 'Monbazillac', 'colour': 'Sweet white only', 'grape': 'Sémillon, Sauvignon Blanc, Muscadelle',
+    'say': [{'text': 'Monbazillac', 'ipa': '/mɔ̃.ba.zi.jak/ (French)', 'easy': 'mohn-bah-zee-YAHK', 'src': [FRW('Monbazillac')]}],
+    'taste': {'text': 'Golden colour darkening with age; honey, acacia, peach, citrus, mirabelle plum and candied or dried fruit.', 'src': [t5fr3.INAO_MB]},
+    'style': {'text': 'Botrytised sweet white wine (>45 g/l residual sugar) hand-harvested in successive passes (tries) once autumn morning mists and sunny afternoons concentrate the berries.', 'src': [t5fr3.INAO_MB]},
+    'grapes': {'text': 'Sémillon, Sauvignon Blanc, Sauvignon Gris and Muscadelle (with minor Chenin Blanc, Ondenc and Ugni Blanc listed in the register).', 'src': [t5fr3.INAO_MB]},
+    'levels': {'text': 'One AOC (recognised 15 May 1936, one of France’s first six wine AOCs); maximum yield 40 hl/ha, minimum 4,000 vines/ha, irrigation prohibited.', 'src': [t5fr3.INAO_MB, t5fr3.LEGI_MB]},
+    'area': {'text': 'North-facing slopes and terraces between the left bank of the Dordogne and La Gardonnette south of Bergerac, where autumn valley mists favour noble rot.', 'src': [t5fr3.INAO_MB]},
+    'temp': WHITE_TEMP, 'glass': WHITE_GLASS, 'decant': NO_DEC9('Monbazillac'),
+    'age': {'text': 'INAO describes Monbazillac as a prodigious vin de garde (citing preserved 1747 bottles recovered in 1984), without giving a standard drinking window in years.', 'src': [t5fr3.INAO_MB]},
+    'food': NA('Not available: the checked INAO page gives no specific dish pairings for Monbazillac.'), 'foods': [],
+    'try': [{'id': 'fr-sauternes', 'why': 'Bordeaux’s benchmark botrytised Sémillon–Sauvignon sweet white'}, {'id': 'fr-bergerac', 'why': 'The surrounding Dordogne appellation for dry whites and reds'}, {'id': 'fr-jurancon', 'why': 'South-West French sweet white made from Petit and Gros Manseng'}],
+    'producers': NO_TIERS8('Monbazillac'),
+}
+
 # Polish pass P4: official or labelled general rows. Always last, so that a rebuild never brings an older row back.
 import p4_gaps
 p4_gaps.apply(C)
+
+# Audit minor (ta-v10-198): mark the 7 mixed official+general prose temp rows with general: True
+for _rid in ('cz-morava', 'es-conca-de-barbera', 'fr-anjou', 'fr-chinon', 'it-trentino', 'lu-moselle-luxembourgeoise', 'pt-lisboa'):
+    if _rid in C and isinstance(C[_rid].get('temp'), dict) and not C[_rid]['temp'].get('na'):
+        C[_rid]['temp']['general'] = True
 
 # Audit P1: backfill Goes-with filter tags where food.text already names dishes matching FOOD_TAGS,
 # and mark sponsored, editorial, or single-producer serving/food/style rows with general: True.

@@ -942,3 +942,5 @@ allowed; images keep loading from upload.wikimedia.org in the reader's browser w
 Terrain progress: 528 tiles at 11:15 UTC (ta-v8-3). Bakes running.
 
 Terrain progress: stopped at 559 tiles, 12:05 UTC (ta-v8-5). Session part 3 ended 12:40 UTC.
+
+- **ta-v10-198** (26 Dec 2026): Group 8 France (9 curated regions, 320 total: Chassagne-Montrachet, Saint-Aubin, Pouilly-Fuissé, Coteaux du Layon, Saumur, Beaumes de Venise, Cassis, Collioure, Monbazillac) + 3 piggybacked minor fixes (crumbs href escape, search empty-list ARIA guard, 7 mixed temp rows tagged general:true; MapLibre globe fog warning left untouched as upstream terrain-on-globe).
