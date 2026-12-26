@@ -6989,6 +6989,7 @@ C['ca-similkameen-valley'] = {
 
 # Tier 5, fourth list, group 19 (26 Dec 2026): nine regions of Oceania and South Africa
 import t5_oceania4 as t5oc4
+import t5_south4 as t5sa4
 
 C['au-macedon-ranges'] = {
     'checked': '2026-12-26', 'wine': 'Macedon Ranges GI (cool-climate Pinot Noir, Chardonnay, Riesling and Shiraz)', 'colour': 'Red, white and sparkling', 'grape': 'Pinot Noir, Chardonnay, Riesling',
@@ -7106,6 +7107,128 @@ C['za-calitzdorp'] = {
     'food': NA('Not available: the checked Wines of South Africa Calitzdorp regional pages name no specific dish pairings.'), 'foods': [],
     'try': [{'id': 'za-klein-karoo', 'why': 'Overarching Klein Karoo Wine of Origin region'}, {'id': 'za-robertson', 'why': 'Western neighbour along Route 62 known for limestone-soil wines'}, {'id': 'pt-porto', 'why': 'Original Douro home of Touriga Nacional and fortified Port'}],
     'producers': NO_TIERS8('Calitzdorp'),
+}
+
+# ── Fourth list, Group 20: South America (ta-v10-211, 26 Dec 2026) ──
+SPK_TEMP20 = {'text': 'General guide: 6–8 °C for traditional-method sparkling wine.', 'general': True, 'src': [BIVB_TEMP]}
+SPK_GLASS20 = {'text': 'General guidance: a tulip-shaped sparkling glass or narrow white-wine glass that narrows at the rim to hold bubbles and aroma.', 'general': True, 'src': [BIVB_GLASS]}
+
+C['ar-valle-del-pedernal'] = {
+    'checked': '2026-12-26', 'wine': 'Valle del Pedernal I.G. (high-altitude San Juan reds and whites)', 'colour': 'Red and white', 'grape': 'Malbec, Cabernet Franc, Syrah',
+    'say': [{'text': 'Valle del Pedernal', 'na': 'The checked Wines of Argentina and INV pages give no pronunciation guide for this Spanish valley name.', 'src': [t5sa4.WOA_SJ]}],
+    'taste': NA('Not available: the checked Wines of Argentina San Juan sheet describes climate, altitude and varieties without listing standardised tasting notes for Valle del Pedernal.'),
+    'style': {'text': 'High-altitude Andean precordillera wines—led by red varietals alongside crisp whites—from sheltered hillside vineyards in southwest San Juan.', 'src': [t5sa4.WOA_SJ, t5sa4.WOA_20]},
+    'grapes': {'text': 'Main varieties listed by Wines of Argentina are Malbec, Cabernet Franc, Syrah, Sauvignon Blanc, Chardonnay and Gewürztraminer.', 'src': [t5sa4.WOA_SJ]},
+    'levels': {'text': 'Valle del Pedernal Geographical Indication (I.G.), approved by INV Resolución C 21/07 in 2007 within San Juan province.', 'src': [t5sa4.WOA_SJ, t5sa4.INV_RES]},
+    'area': {'text': 'About 820 ha (2021 INV data) at 1,250–1,500 m elevation in southwest San Juan, 90 km from San Juan city, between two precordilleras; arid continental climate (~150 mm rain/year, Winkler III).', 'src': [t5sa4.WOA_SJ]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Valle del Pedernal wines'), 'age': NO_AGE9('Valle del Pedernal'),
+    'food': NA('Not available: the checked Wines of Argentina San Juan sheet names no specific dish pairings for Valle del Pedernal.'), 'foods': [],
+    'try': [{'id': 'ar-san-juan', 'why': 'Parent San Juan province overview'}, {'id': 'ar-calingasta', 'why': 'Neighbouring high-altitude San Juan mountain valley to the north'}, {'id': 'ar-valle-de-uco', 'why': 'High-elevation Mendoza Andean foothills to the south'}],
+    'producers': NO_TIERS8('Valle del Pedernal'),
+}
+C['ar-calingasta'] = {
+    'checked': '2026-12-26', 'wine': 'Calingasta / Valle de Calingasta I.G. (high-Andean reds and Criolla whites)', 'colour': 'Red and white', 'grape': 'Malbec, Cabernet Sauvignon, Torrontés Sanjuanino',
+    'say': [{'text': 'Calingasta', 'na': 'The checked Wines of Argentina and INV pages give no pronunciation guide for this valley name.', 'src': [t5sa4.WOA_SJ]}],
+    'taste': NA('Not available: the checked Wines of Argentina San Juan sheet records altitude, soils and varieties without listing standardised tasting notes for Calingasta.'),
+    'style': {'text': 'Extreme high-altitude Andean valley wines—historically Criolla grapes (Moscatel Blanco, Torrontés Sanjuanino, Listán Prieto) and now increasingly focused on mountain reds.', 'src': [t5sa4.WOA_SJ]},
+    'grapes': {'text': 'Main varieties listed by Wines of Argentina are Malbec, Cabernet Sauvignon, Syrah, Torrontés Sanjuanino and Cabernet Franc, alongside heritage Criolla plantings.', 'src': [t5sa4.WOA_SJ]},
+    'levels': {'text': 'Valle de Calingasta Geographical Indication (I.G.), registered by INV Resolución C 41/13 in 2013 within San Juan province.', 'src': [t5sa4.WOA_SJ, t5sa4.INV_RES]},
+    'area': {'text': '207.9 ha (2021 INV data) in a 100 km-long valley between the Andes and Precordillera at 1,350–1,750 m elevation; 50–100 mm annual rainfall, ~350 sunny days/year, 23 °C diurnal range and mainly alluvial soils.', 'src': [t5sa4.WOA_SJ]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Calingasta wines'), 'age': NO_AGE9('Calingasta'),
+    'food': NA('Not available: the checked Wines of Argentina San Juan sheet names no specific dish pairings for Calingasta.'), 'foods': [],
+    'try': [{'id': 'ar-valle-del-pedernal', 'why': 'Fellow high-elevation San Juan precordillera G.I. to the south'}, {'id': 'ar-san-juan', 'why': 'Parent San Juan province guide'}, {'id': 'ar-cafayate', 'why': 'High-altitude Andean benchmark further north in Salta'}],
+    'producers': NO_TIERS8('Calingasta'),
+}
+C['ar-san-rafael-doc'] = {
+    'checked': '2026-12-26', 'wine': 'San Rafael D.O.C. (southern Mendoza oasis)', 'colour': 'Red and white', 'grape': 'Malbec, Cabernet Sauvignon, Chenin Blanc',
+    'say': [{'text': 'San Rafael', 'na': 'The checked INV and Wines of Argentina sources give no pronunciation guide for this Spanish place name.', 'src': [t5sa4.INV_SR]}],
+    'taste': NA('Not available: the checked INV Resolución C 31/2007 and Wines of Argentina Mendoza sheets do not list standardised tasting notes for San Rafael D.O.C.'),
+    'style': {'text': 'One of Argentina’s two legally registered Controlled Designations of Origin (D.O.C.), covering southern Mendoza oasis wines; Wines of Argentina notes that only Luján de Cuyo D.O.C. is actively used today.', 'src': [t5sa4.INV_SR, t5sa4.WOA_AR21]},
+    'grapes': {'text': 'INV Resolución C 31/2007 registers the delimited D.O.C. area without a separate varietal table in the resolution text; Mendoza’s South Oasis grows standard Mendoza red and white varieties led by Malbec.', 'src': [t5sa4.INV_SR, t5sa4.WOA_MZ24]},
+    'levels': {'text': 'Denominación de Origen Controlada (D.O.C.) San Rafael, recognised by INV Resolución C 31/2007 (27 November 2007) within Mendoza’s South Oasis.', 'src': [t5sa4.INV_SR, t5sa4.WOA_MZ24]},
+    'area': {'text': 'Mendoza’s South Oasis around 692 m elevation (14.5–15.5 °C annual average temperature), spanning parts of twelve San Rafael districts including Rama Caída, Las Paredes, Cuadro Benegas and Villa Atuel.', 'src': [t5sa4.INV_SR, t5sa4.WOA_MZ24]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('San Rafael wines'), 'age': NO_AGE9('San Rafael'),
+    'food': NA('Not available: the checked INV and Wines of Argentina pages name no specific dish pairings for San Rafael D.O.C.'), 'foods': [],
+    'try': [{'id': 'ar-lujan-de-cuyo', 'why': 'Argentina’s other Controlled Designation of Origin (D.O.C.) in Mendoza'}, {'id': 'ar-mendoza', 'why': 'Parent Mendoza province overview'}, {'id': 'ar-valle-de-uco', 'why': 'Neighbouring high-altitude Mendoza subregion to the northwest'}],
+    'producers': NO_TIERS8('San Rafael'),
+}
+C['ar-neuquen'] = {
+    'checked': '2026-12-26', 'wine': 'Neuquén I.G. (northern Patagonia reds and whites)', 'colour': 'Red and white', 'grape': 'Malbec, Pinot Noir, Merlot',
+    'say': [{'text': 'Neuquén', 'na': 'The checked Wines of Argentina Patagonia pages give no pronunciation guide for this Patagonian province name.', 'src': [t5sa4.WOA_PAT]}],
+    'taste': NA('Not available: the checked Wines of Argentina Patagonia & Atlantic sheets describe climate and varieties without listing standardised tasting notes for Neuquén.'),
+    'style': {'text': 'Cool, windswept northern Patagonian wines centred on San Patricio del Chañar—predominantly dry reds alongside crisp white varietals.', 'src': [t5sa4.WOA_PAT, t5sa4.WOA_20]},
+    'grapes': {'text': 'Patagonia’s red-led mix (76% red across the Patagonia & Atlantic region) is headed by Malbec, Merlot, Pinot Noir and Cabernet Sauvignon, with Chardonnay and Sauvignon Blanc leading the whites.', 'src': [t5sa4.WOA_PAT]},
+    'levels': {'text': 'Neuquén Geographical Indication (I.G.), one of the two primary G.I.s inside Patagonia Argentina (established from 2002).', 'src': [t5sa4.WOA_PAT]},
+    'area': {'text': '1,762 ha of vineyards in northern Patagonia centred on San Patricio del Chañar (founded as a wine hub in 1999); cool dry continental climate with constant westerly winds and stony, sandy, calcareous soils.', 'src': [t5sa4.WOA_PAT, t5sa4.WOA_20]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Neuquén wines'), 'age': NO_AGE9('Neuquén'),
+    'food': NA('Not available: the checked Wines of Argentina Patagonia sheets name no specific dish pairings for Neuquén.'), 'foods': [],
+    'try': [{'id': 'ar-rio-negro', 'why': 'Adjacent historic northern Patagonian river-valley G.I. to the southeast'}, {'id': 'ar-patagonia', 'why': 'Overarching Patagonia Argentina wine region'}, {'id': 'ar-mendoza', 'why': 'Argentina’s primary Andean wine province to the north'}],
+    'producers': NO_TIERS8('Neuquén'),
+}
+C['ar-chapadmalal'] = {
+    'checked': '2026-12-26', 'wine': 'Chapadmalal I.G. (Atlantic coastal whites, sparkling and Pinot Noir)', 'colour': 'White, sparkling and red', 'grape': 'Pinot Noir, Chardonnay, Sauvignon Blanc',
+    'say': [{'text': 'Chapadmalal', 'na': 'The checked Wines of Argentina and INV pages give no pronunciation guide for this Buenos Aires coastal name.', 'src': [t5sa4.WOA_PAT]}],
+    'taste': NA('Not available: the checked Wines of Argentina Atlantic sheet and INV Resolución 20/2014 do not list standardised tasting notes for Chapadmalal.'),
+    'style': {'text': 'Argentina’s easternmost maritime wine region, shaped by direct Atlantic Ocean influence and focused on crisp white wines, sparkling wines and Pinot Noir.', 'src': [t5sa4.WOA_PAT]},
+    'grapes': {'text': 'Wines of Argentina highlights whites, sparkling wines and Pinot Noir as Chapadmalal’s focus.', 'src': [t5sa4.WOA_PAT]},
+    'levels': {'text': 'Chapadmalal Geographical Indication (I.G.), recognised by INV Resolución 20/2014 on 17 July 2014 in Buenos Aires province.', 'src': [t5sa4.INV_CH, t5sa4.WOA_PAT]},
+    'area': {'text': 'Coastal Buenos Aires province (98.1 ha across the province in 2020 INV data), developed from 2007 as Argentina’s pioneering Atlantic wine area.', 'src': [t5sa4.WOA_PAT]},
+    'temp': TEMP_ALL, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Chapadmalal wines'), 'age': NO_AGE9('Chapadmalal'),
+    'food': NA('Not available: the checked Wines of Argentina Atlantic sheet names no specific dish pairings for Chapadmalal.'), 'foods': [],
+    'try': [{'id': 'ar-rio-negro', 'why': 'Patagonian province whose Lower Valley also receives Atlantic influence'}, {'id': 'ar-patagonia', 'why': 'Southern Argentine cool-climate counterpart'}, {'id': 'cl-valle-de-casablanca', 'why': 'Cool maritime Pacific counterpart across the Andes in Chile'}],
+    'producers': NO_TIERS8('Chapadmalal'),
+}
+C['cl-valle-del-cachapoal'] = {
+    'checked': '2026-12-26', 'wine': 'Valle del Cachapoal D.O. (Carménère, Cabernet Sauvignon and Andean reds)', 'colour': 'Red (predominantly) and white', 'grape': 'Cabernet Sauvignon, Carménère, Merlot',
+    'say': [{'text': 'Cachapoal', 'na': 'The checked Wines of Chile and Enoturismo Chile pages give no pronunciation guide for this valley name.', 'src': [t5sa4.CL_CA]}],
+    'taste': NA('Not available: the checked Wines of Chile and Enoturismo Chile Cachapoal pages describe terroir and varieties without listing standardised tasting notes.'),
+    'style': {'text': 'Red-dominated Central Valley zone (~80% red output): warm clay sites such as Peumo excel with Carménère, while cool Andean foothills in Alto Cachapoal produce structured Cabernet Sauvignon and Syrah.', 'src': [t5sa4.CL_REG_ES, t5sa4.CL_CA]},
+    'grapes': {'text': 'Predominant varieties (SAG 2023 Catastro cited by Enoturismo Chile) are Cabernet Sauvignon, Carménère, Merlot and Chardonnay, alongside Syrah, Garnacha, Malbec and old-vine Semillón.', 'src': [t5sa4.CL_CA]},
+    'levels': {'text': 'Valle del Cachapoal Zone inside the Valle del Rapel Subregion (Valle Central), with six areas under Decreto 464: Rancagua, Requínoa, Rengo, Peumo, Machalí and Coltauco.', 'src': [t5sa4.CL_DEC464]},
+    'area': {'text': 'Northern half of the Rapel Valley (Cachapoal Province, O’Higgins Region), running from cool Andean slopes above 1,000 m in Coya to warm temperate sites around Lake Rapel and clay soils touched by Pacific breezes.', 'src': [t5sa4.CL_DEC464, t5sa4.CL_REG_ES, t5sa4.CL_CA]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Valle del Cachapoal wines'), 'age': NO_AGE9('Valle del Cachapoal'),
+    'food': {'text': 'Enoturismo Chile pairs local Cachapoal wines with traditional Chilean dishes: porotos granados with Carménère or Merlot, braised plateada with Malbec, and seafood mariscal with Sauvignon Blanc.', 'src': [t5sa4.CL_CA]}, 'foods': [],
+    'try': [{'id': 'cl-valle-de-colchagua', 'why': 'Southern half of the Rapel Valley subregion'}, {'id': 'cl-valle-del-maipo', 'why': 'Classic Andean-foothill Cabernet Sauvignon neighbour to the north'}, {'id': 'cl-valle-de-curico', 'why': 'Central Valley subregion immediately to the south'}],
+    'producers': NO_TIERS8('Valle del Cachapoal'),
+}
+C['cl-valle-del-malleco'] = {
+    'checked': '2026-12-26', 'wine': 'Valle del Malleco D.O. (southern cool-climate Chardonnay and Pinot Noir)', 'colour': 'White and red', 'grape': 'Chardonnay, Pinot Noir',
+    'say': [{'text': 'Malleco', 'na': 'The checked Wines of Chile and Enoturismo Chile pages give no pronunciation guide for this southern Chilean valley name.', 'src': [t5sa4.CL_MA]}],
+    'taste': NA('Not available: the checked Wines of Chile and Enoturismo Chile Malleco pages describe its cool southern climate without listing standardised tasting notes.'),
+    'style': {'text': 'Cool, humid far-southern Chilean wines—led by vibrant Chardonnay and Pinot Noir—often grown on dry-farmed slopes between the Andes and the Nahuelbuta range.', 'src': [t5sa4.CL_REG_ES, t5sa4.CL_MA]},
+    'grapes': {'text': 'Chardonnay and Pinot Noir are highlighted by both Wines of Chile and Enoturismo Chile as Malleco’s signature cool-climate varieties.', 'src': [t5sa4.CL_REG_ES, t5sa4.CL_MA]},
+    'levels': {'text': 'Valle del Malleco Subregion inside Chile’s Región Vitícola del Sur (La Araucanía), with Traiguén as its named area under Decreto 464.', 'src': [t5sa4.CL_DEC464]},
+    'area': {'text': 'Smallest and southernmost subregion of the Región Vitícola del Sur (extending toward 40° S), covering nine Malleco communes between the Andes and the Nahuelbuta range in a cool, moist forested climate.', 'src': [t5sa4.CL_DEC464, t5sa4.CL_REG_ES, t5sa4.CL_MA]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Valle del Malleco wines'), 'age': NO_AGE9('Valle del Malleco'),
+    'food': NA('Not available: the checked Wines of Chile and Enoturismo Chile Malleco pages name no specific wine-and-dish pairings.'), 'foods': [],
+    'try': [{'id': 'cl-valle-del-biobio', 'why': 'Neighbouring southern Chilean subregion immediately to the north'}, {'id': 'cl-valle-del-itata', 'why': 'Historic dry-farmed southern subregion further north'}, {'id': 'cl-valle-de-casablanca', 'why': 'Coastal cool-climate Chardonnay and Pinot Noir benchmark in central Chile'}],
+    'producers': NO_TIERS8('Valle del Malleco'),
+}
+C['cl-secano-interior'] = {
+    'checked': '2026-12-26', 'wine': 'Secano Interior D.O. Especial (dry-farmed País and Cinsault)', 'colour': 'Red', 'grape': 'País, Cinsault',
+    'say': [{'text': 'Secano Interior', 'na': 'The checked SAG and BCN Ley Chile decrees give no pronunciation guide for this Spanish denomination name.', 'src': [t5sa4.CL_DEC464]}],
+    'taste': NA('Not available: the checked SAG Decreto 464 and BCN Decreto 4 (2026) legal texts define eligibility and boundaries without listing standardised tasting notes.'),
+    'style': {'text': 'Unirrigated (dry-farmed) heritage Chilean red wines made exclusively from País or Cinsault across traditional family-farmed interior vineyards.', 'src': [t5sa4.CL_DEC464, t5sa4.CL_DEC4]},
+    'grapes': {'text': 'By law (Article 3 bis of Decreto 464, as amended by Decreto 4 of 14 July 2026), only País and Cinsault may carry the Secano Interior special denomination.', 'src': [t5sa4.CL_DEC464, t5sa4.CL_DEC4]},
+    'levels': {'text': 'Denominación de Origen Especial (D.O.E.) Secano Interior under Decreto 464 Article 3 bis; expanded by Decreto 4 (14 July 2026) to seven additional Biobío communes.', 'src': [t5sa4.CL_DEC464, t5sa4.CL_DEC4]},
+    'area': {'text': 'Defined rain-fed interior areas spanning Curicó, Maule, Itata/Ñuble and Biobío—including Cauquenes, Pencahue, San Javier, Portezuelo, Coelemu, Ránquil, Yumbel and, since July 2026, Hualqui, Nacimiento, Los Ángeles, Laja, San Rosendo, Santa Juana and Tomé.', 'src': [t5sa4.CL_DEC4]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': NO_DEC9('Secano Interior wines'), 'age': NO_AGE9('Secano Interior'),
+    'food': NA('Not available: the checked SAG and BCN legal texts name no specific dish pairings for Secano Interior.'), 'foods': [],
+    'try': [{'id': 'cl-valle-del-maule', 'why': 'Core Maule home of old-vine dry-farmed Chilean vineyards'}, {'id': 'cl-valle-del-itata', 'why': 'Historic southern valley famous for dry-farmed País and Cinsault'}, {'id': 'cl-valle-del-biobio', 'why': 'Southern valley whose communes joined Secano Interior under Decreto 4 (2026)'}],
+    'producers': NO_TIERS8('Secano Interior'),
+}
+C['br-altos-de-pinto-bandeira'] = {
+    'checked': '2026-12-26', 'wine': 'Altos de Pinto Bandeira D.O. (traditional-method natural sparkling wine)', 'colour': 'Sparkling', 'grape': 'Chardonnay, Pinot Noir, Riesling Itálico',
+    'say': [{'text': 'Altos de Pinto Bandeira', 'na': 'The checked INPI technical specification gives no pronunciation guide for this Portuguese place name.', 'src': [t5sa4.BR_INPI]}],
+    'taste': {'text': 'Per the INPI Technical Specification (Article 4): fine persistent perlage, pale yellow to greenish-yellow (deepening with age), delicate aromas of yeast, pineapple, apple, ripe pear, melon, citrus, orange blossom, toasted bread, almond and butter, with balanced acidity, creamy texture and a persistent citrus-yeast-honey finish.', 'src': [t5sa4.BR_INPI]},
+    'style': {'text': 'Exclusively bottle-fermented Traditional Method natural sparkling wine (espumante natural) made inside the D.O. from hand-harvested, whole-cluster pressed grapes.', 'src': [t5sa4.BR_INPI]},
+    'grapes': {'text': '100% grapes from the delimited area, restricted exclusively to Chardonnay, Pinot Noir and Riesling Itálico (Riesling Itálico capped at 25% of final volume).', 'src': [t5sa4.BR_INPI]},
+    'levels': {'text': 'Denominação de Origem (D.O.) Altos de Pinto Bandeira, granted by INPI on 29 November 2022 (registration BR 412021000003-4).', 'src': [t5sa4.BR_INPI]},
+    'area': {'text': '65 km² continuous basaltic highland plateau in Serra Gaúcha across Pinto Bandeira (76.6%), Farroupilha (19.0%) and Bento Gonçalves (4.4%) at 520–770 m altitude.', 'src': [t5sa4.BR_INPI]},
+    'temp': SPK_TEMP20, 'glass': SPK_GLASS20, 'decant': NO_DEC9('Altos de Pinto Bandeira sparkling wines'), 'age': NO_AGE9('Altos de Pinto Bandeira'),
+    'food': NA('Not available: the checked INPI Technical Specification describes sensory profile and production rules without listing dish pairings.'), 'foods': [],
+    'try': [{'id': 'br-pinto-bandeira', 'why': 'Broader Pinto Bandeira Indicação de Procedência (I.P.) covering still and sparkling wines'}, {'id': 'br-vale-dos-vinhedos', 'why': 'Neighbouring Serra Gaúcha Denominação de Origem'}, {'id': 'br-serra-gaucha', 'why': 'Overarching highland wine region of Rio Grande do Sul'}],
+    'producers': NO_TIERS8('Altos de Pinto Bandeira'),
 }
 
 if __name__ == '__main__':

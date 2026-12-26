@@ -35,7 +35,8 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "all content groups"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -74,5 +75,110 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Chile’s smallest and southernmost subregion in the Región Vitícola del Sur, Valle del Malleco lies in La Araucanía and has attracted cool-climate viticulture and dry-farmed plantings for Chardonnay and Pinot Noir. Its boundaries are defined by Decreto 464.",
+  "key_dates": [
+   {
+    "year": 1994,
+    "event": "Decreto 464 sets up Chile’s wine zones"
+   },
+   {
+    "year": 2018,
+    "event": "Decreto 56 updates the wine zoning text"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.sag.gob.cl/sites/default/files/decreto_ndeg_464.pdf",
+    "title": "Decreto N° 464: Zonificación Vitícola y Denominación de Origen (in Spanish)",
+    "publisher": "Servicio Agrícola y Ganadero (SAG)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.winesofchile.org/es/winegrowing-regions/",
+    "title": "Winegrowing Regions (in Spanish)",
+    "publisher": "Wines of Chile",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.enoturismochile.cl/valles/valle-del-malleco/",
+    "title": "Valle del Malleco (in Spanish)",
+    "publisher": "Enoturismo Chile (national wine tourism programme)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "Summary, in our own words, of Decreto 464, Wines of Chile and Enoturismo Chile.\n\nLocated in Malleco Province (La Araucanía) between the Andes and the Nahuelbuta coastal range, extending toward 40° S. The legal subregion covers Angol, Collipulli, Ercilla, Los Sauces, Lumaco, Purén, Renaico, Traiguén and Victoria, with Traiguén as its named area, in a cool, humid climate with dry-farmed vineyards.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://www.sag.gob.cl/sites/default/files/decreto_ndeg_464.pdf",
+     "title": "Decreto N° 464: Zonificación Vitícola y Denominación de Origen (in Spanish)",
+     "publisher": "Servicio Agrícola y Ganadero (SAG)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.winesofchile.org/es/winegrowing-regions/",
+     "title": "Winegrowing Regions (in Spanish)",
+     "publisher": "Wines of Chile",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.enoturismochile.cl/valles/valle-del-malleco/",
+     "title": "Valle del Malleco (in Spanish)",
+     "publisher": "Enoturismo Chile (national wine tourism programme)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ]
+  }
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“Valle del Malleco” on the label",
+     "rule": "At least 75% of the wine must come from grapes grown in the area (Decreto 464, Article 3)."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 75% of the wine must be that grape, and it must be on the decree’s list for wines with a denomination of origin."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "At least 75% of the wine must be from that harvest (Article 5)."
+    },
+    {
+     "term": "“Embotellado en Origen” (bottled at origin)",
+     "rule": "The winery must own or hold the vineyards and the bottling plant, both inside the area, and make, bottle and store the wine itself in one continuous process (Article 6)."
+    }
+   ],
+   "note": "The geographical indication fixes the boundary and label rules, not a grape list, yield or ageing time."
+  },
+  "sources": [
+   {
+    "url": "https://www.sag.gob.cl/sites/default/files/decreto_ndeg_464.pdf",
+    "title": "Decreto N° 464: zonificación vitícola y denominación de origen (in Spanish)",
+    "publisher": "Servicio Agrícola y Ganadero (SAG), Chile",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.sag.gob.cl/sites/default/files/decreto_ndeg_464.pdf",
+    "title": "Decreto N° 464: Zonificación Vitícola y Denominación de Origen (in Spanish)",
+    "publisher": "Servicio Agrícola y Ganadero (SAG)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }

@@ -47,9 +47,8 @@
   "phase": "index",
   "expert_reviewed": false,
   "missing": [
-   "boundary (INV resolutions describe limits in text)",
-   "permitted varieties per IG (INV list of varieties suitable for IG/DOC wines, RESOL-2026-3-APN-INV#MEC)",
-   "all content groups"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -87,5 +86,96 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Following Argentina’s 1990s vineyard deregulation, a modern Patagonian wine hub was launched in 1999 in San Patricio del Chañar to diversify Neuquén’s economy. Neuquén is one of the two main Geographical Indications within Patagonia (recognised from 2002 alongside Río Negro).",
+  "key_dates": [
+   {
+    "year": 1999,
+    "event": "Modern viticultural hub established in San Patricio del Chañar, Neuquén"
+   },
+   {
+    "year": 2002,
+    "event": "Patagonia G.I. framework approved, led by Neuquén and Río Negro"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://api.winesofargentina.org/uploads/web/regiones/patagonia-y-atlantica/pdf/bu/PATAGONIA-AND-ATLANTIC-REGION-ENG.pdf",
+    "title": "Patagonia & Atlantic Region: region sheet",
+    "publisher": "Wines of Argentina",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://api.winesofargentina.org/uploads/2020/05/DPjyqax9UM_RepCosecha2020_ENG.pdf",
+    "title": "Harvest report 2020 — Argentina",
+    "publisher": "Wines of Argentina",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
+ },
+ "official_texts": {
+  "link": {
+   "text": "Summary, in our own words, of the Wines of Argentina Patagonia & Atlantic sheet and 2020 harvest report.\n\nSituated in northern Patagonia northwest of Río Negro, with 1,762 ha of vineyards centred around San Patricio del Chañar. The cool, dry continental climate combines abundant southern-latitude sunlight with constant westerly winds that keep vines healthy and thicken grape skins on stony, sandy and calcareous river-valley soils.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://api.winesofargentina.org/uploads/web/regiones/patagonia-y-atlantica/pdf/bu/PATAGONIA-AND-ATLANTIC-REGION-ENG.pdf",
+     "title": "Patagonia & Atlantic Region: region sheet",
+     "publisher": "Wines of Argentina",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    },
+    {
+     "url": "https://api.winesofargentina.org/uploads/2020/05/DPjyqax9UM_RepCosecha2020_ENG.pdf",
+     "title": "Harvest report 2020 — Argentina",
+     "publisher": "Wines of Argentina",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ]
+  }
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“Neuquén” on the label",
+     "rule": "A place name may be used only if it is registered, for example as an I.G. (geographical indication), and the winery has been given the right to use it for that wine."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 85% of the wine must be that grape. Two or three grapes may be named in order of their share if together they reach 85%; any below 10% needs its percentage."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "At least 85% of the wine must be from that harvest."
+    },
+    {
+     "term": "“Gran Reserva”",
+     "rule": "For a red, at least 18 months of ageing once the wine is stable, and at least 140 kg of listed grapes for every 100 litres of wine."
+    }
+   ],
+   "note": "The geographical indication fixes the boundary and label rules, not a grape list, yield or ageing time."
+  },
+  "sources": [
+   {
+    "url": "https://www.argentina.gob.ar/inv/consultas-inv/etiquetado-de-productos-vitivinicolas",
+    "title": "Etiquetado de productos vitivinícolas: Resolución 37/2025, Anexo D (in Spanish)",
+    "publisher": "Instituto Nacional de Vitivinicultura (INV), Argentina",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.argentina.gob.ar/sites/default/files/2022/04/i.g._y_d.o.c._de_la_republica_argentina.pdf",
+    "title": "Indicaciones Geográficas y Denominaciones de Origen (in Spanish)",
+    "publisher": "Instituto Nacional de Vitivinicultura (INV)",
+    "accessed": "2026-12-25",
+    "tier": "official"
+   }
+  ]
  }
 }
