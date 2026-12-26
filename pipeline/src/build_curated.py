@@ -6009,6 +6009,128 @@ for _rid, _c in C.items():
         elif _fld in ('temp', 'glass', 'decant', 'age', 'food') and (_has_editorial or _all_producer):
             _v['general'] = True
 
+
+# Tier 5, third list, group 11 (26 Dec 2026): United States
+import t5_usa3 as t5u3
+
+C['us-anderson-valley'] = {
+    'checked': '2026-12-26', 'wine': 'Anderson Valley Pinot Noir and sparkling wine', 'colour': 'Red, white and sparkling', 'grape': 'Pinot Noir, Chardonnay, Gewürztraminer',
+    'say': NW_NOSAY('Anderson Valley', t5u3.AV_HOME),
+    'taste': NA('Not available: the Anderson Valley Winegrowers Association pages checked describe the cool coastal climate and wine styles, but give no grape-by-grape flavour notes.'),
+    'style': {'text': 'Cool-climate Pinot Noir, Chardonnay and sparkling wines, alongside aromatic Alsace-style whites including Gewürztraminer, Riesling, Pinot Gris and Pinot Blanc.', 'src': [t5u3.AV_HOME, t5u3.AV_ALS]},
+    'grapes': {'text': 'Pinot Noir and Chardonnay lead plantings, alongside aromatic white grapes such as Gewürztraminer, Riesling, Pinot Gris and Pinot Blanc. An AVA sets no legal grape list.', 'src': [t5u3.AV_HOME, t5u3.AV_ALS, AVA9]},
+    'levels': {'text': 'One official wine area (AVA) inside Mendocino County and the North Coast AVA. An AVA says where the grapes grew, not how good the wine is.', 'src': [t5u3.AV_HOME, AVA9]},
+    'area': {'text': 'A 15-mile (24 km) valley along Highway 128 in western Mendocino County, close to the Pacific. Dense marine fog and coastal winds keep the average annual temperature around 53 °F (12 °C), with 50 °F (28 °C) day-to-night swings.', 'src': [t5u3.AV_HOME, t5u3.AV_ALS]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Anderson Valley wines'), 'age': NO_AGE9('Anderson Valley'),
+    'food': NA('Not available: the Anderson Valley Winegrowers Association pages checked name no specific food pairings.'),
+    'try': [{'id': 'us-mendocino', 'why': 'The wider county AVA to the east'}, {'id': 'us-sonoma-coast', 'why': 'Cool-climate Pacific Pinot Noir and Chardonnay just south'}, {'id': 'us-russian-river-valley', 'why': 'Fog-cooled Pinot Noir, Chardonnay and sparkling wine in Sonoma'}],
+    'producers': NO_TIERS8('Anderson Valley'),
+}
+C['us-calistoga'] = {
+    'checked': '2026-12-26', 'wine': 'Calistoga Cabernet Sauvignon and Zinfandel', 'colour': 'Mostly red; also white', 'grape': 'Cabernet Sauvignon, Zinfandel, Sauvignon Blanc',
+    'say': NW_NOSAY('Calistoga', t5u3.CAL_N),
+    'taste': NA('Not available: the Napa Valley Vintners appellation page describes the volcanic soils and temperature swings, but names no typical flavours.'),
+    'style': {'text': 'Rich, warm-climate reds led by Cabernet Sauvignon and Zinfandel, kept in balance by cool Pacific night air coming through the Chalk Hill Gap.', 'src': [t5u3.CAL_N]},
+    'grapes': {'text': 'Principal grapes are Cabernet Sauvignon, Zinfandel, Sauvignon Blanc, Merlot, Petite Sirah and Cabernet Franc. An AVA sets no legal grape list.', 'src': [t5u3.CAL_N, AVA9]},
+    'levels': {'text': 'One official wine area (AVA) at the northern tip of the Napa Valley AVA. An AVA says where the grapes grew, not how good the wine is.', 'src': [t5u3.CAL_N, AVA9]},
+    'area': {'text': 'The northernmost and hottest valley-floor AVA in Napa Valley, at 300 to 1,200 feet (92 to 370 m), on almost entirely volcanic soils. Summer highs exceed 100 °F (38 °C) before dropping into the low 40s °F (about 6 °C) at night; annual rainfall reaches up to 60 inches (1,520 mm).', 'src': [t5u3.CAL_N]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': NO_DEC9('Calistoga wines'), 'age': NO_AGE9('Calistoga'),
+    'food': NA('Not available: the Napa Valley Vintners appellation page checked names no specific dishes for Calistoga.'),
+    'try': [{'id': 'us-st-helena', 'why': 'The neighbouring valley-floor AVA immediately south'}, {'id': 'us-diamond-mountain-district', 'why': 'Volcanic hillside Cabernet Sauvignon right beside Calistoga'}, {'id': 'us-napa-valley', 'why': 'The wider valley around it'}],
+    'producers': NO_TIERS8('Calistoga'),
+}
+C['us-spring-mountain-district'] = {
+    'checked': '2026-12-26', 'wine': 'Spring Mountain District Cabernet Sauvignon', 'colour': 'Mostly red', 'grape': 'Cabernet Sauvignon, Cabernet Franc',
+    'say': NW_NOSAY('Spring Mountain District', t5u3.SMD_N),
+    'taste': {'text': 'Rich mountain fruit supported by bold, structured tannins.', 'src': [t5u3.SMD_N]},
+    'style': {'text': 'Structured mountain reds from cool, wet hillside vineyards on the Mayacamas range.', 'src': [t5u3.SMD_N]},
+    'grapes': {'text': 'Cabernet Sauvignon and Cabernet Franc lead the district’s hillside plantings. An AVA sets no legal grape list.', 'src': [t5u3.SMD_N, AVA9]},
+    'levels': {'text': 'One official mountain wine area (AVA) inside the Napa Valley AVA. An AVA says where the grapes grew, not how good the wine is.', 'src': [t5u3.SMD_N, AVA9]},
+    'area': {'text': 'Eastern slopes of the Mayacamas Mountains west of St. Helena, named for its natural springs. Pacific exposure makes it Napa’s coolest and wettest AVA, with cooler days and warmer nights than the valley floor, on well-drained weathered sandstone and shale soils with volcanic pockets.', 'src': [t5u3.SMD_N]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': NO_DEC9('Spring Mountain District wines'), 'age': NO_AGE9('Spring Mountain District'),
+    'food': NA('Not available: the Napa Valley Vintners appellation page checked names no specific dishes for Spring Mountain District.'),
+    'try': [{'id': 'us-howell-mountain', 'why': 'Mountain Cabernet Sauvignon across the valley on the eastern ridge'}, {'id': 'us-diamond-mountain-district', 'why': 'The neighbouring Mayacamas hillside AVA to the north'}, {'id': 'us-st-helena', 'why': 'The valley-floor AVA directly below'}],
+    'producers': NO_TIERS8('Spring Mountain District'),
+}
+C['us-santa-ynez-valley'] = {
+    'checked': '2026-12-26', 'wine': 'Santa Ynez Valley Pinot Noir, Syrah and Sauvignon Blanc', 'colour': 'Red and white', 'grape': 'Pinot Noir, Chardonnay, Sauvignon Blanc',
+    'say': NW_NOSAY('Santa Ynez Valley', t5u3.SB_AVAS),
+    'taste': NA('Not available: the Santa Barbara County Vintners AVA pages checked describe the west-to-east climate shift and grape varieties, but give no typical flavour notes.'),
+    'style': {'text': 'Two distinct worlds in one valley: crisp cool-climate Pinot Noir and Chardonnay near the Pacific in the west, shifting inland to warmer-climate Sauvignon Blanc, Rhône and Bordeaux reds.', 'src': [t5u3.SB_AVAS, t5u3.SB_SRH, t5u3.SB_LOD]},
+    'grapes': {'text': 'Pinot Noir and Chardonnay dominate the cool western end (Sta. Rita Hills), while Sauvignon Blanc, Cabernet Franc, Cabernet Sauvignon and Rhône varieties lead further east. An AVA sets no legal grape list.', 'src': [t5u3.SB_SRH, t5u3.SB_LOD, AVA9]},
+    'levels': {'text': 'An overarching official wine area (AVA) containing four nested sub-AVAs from west to east: Sta. Rita Hills, Ballard Canyon, Los Olivos District and Happy Canyon of Santa Barbara. An AVA says where the grapes grew, not how good the wine is.', 'src': [t5u3.SB_AVAS, AVA9]},
+    'area': {'text': 'An east-west valley in Santa Barbara County inside the Central Coast AVA. Pacific fog cools the western end, while inland terraces and hills warm steadily toward the east.', 'src': [t5u3.SB_AVAS, t5u3.SB_SRH, t5u3.SB_LOD]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Santa Ynez Valley wines'), 'age': NO_AGE9('Santa Ynez Valley'),
+    'food': NA('Not available: the Santa Barbara County Vintners AVA pages checked name no specific food pairings.'),
+    'try': [{'id': 'us-sta-rita-hills', 'why': 'The cool, foggy western sub-AVA for Pinot Noir and Chardonnay'}, {'id': 'us-ballard-canyon', 'why': 'A nested sub-AVA known for warmer-climate Rhône reds'}, {'id': 'us-santa-maria-valley', 'why': 'The neighbouring cool-climate valley to the north'}],
+    'producers': NO_TIERS8('Santa Ynez Valley'),
+}
+C['us-lodi'] = {
+    'checked': '2026-12-26', 'wine': 'Lodi Zinfandel and Cabernet Sauvignon', 'colour': 'Mostly red; also white', 'grape': 'Zinfandel, Cabernet Sauvignon, Chardonnay',
+    'say': NW_NOSAY('Lodi', t5u3.LODI_T),
+    'taste': {'text': 'Gentle, flowery reds on the fine sandy loams around the Mokelumne River; deeper colour and firmer tannin on the gravelly red clay loams of the eastern hills.', 'src': [t5u3.LODI_T]},
+    'style': {'text': 'Warm Mediterranean wines moderated by cooling breezes from the Sacramento–San Joaquin River Delta, spanning old-vine Zinfandel, Cabernet Sauvignon and more than 130 other varieties.', 'src': [t5u3.LODI_T, t5u3.LODI_H]},
+    'grapes': {'text': 'Over 130 grape varieties grow commercially across Lodi, led by Zinfandel, Cabernet Sauvignon, Merlot and Chardonnay alongside Iberian, Italian and Rhône grapes. An AVA sets no legal grape list.', 'src': [t5u3.LODI_H, t5u3.LODI_T, AVA9]},
+    'levels': {'text': 'One large official wine area (AVA) containing seven nested sub-AVAs approved in 2006: Alta Mesa, Borden Ranch, Clements Hills, Cosumnes River, Jahant, Mokelumne River and Sloughhouse. An AVA says where the grapes grew, not how good the wine is.', 'src': [t5u3.LODI_H, AVA9]},
+    'area': {'text': 'California’s most widely planted AVA (105,000 acres / 42,492 ha in 2018), directly east of the River Delta. Soils range from deep, fine Tokay sandy loam on the flat valley floor to gravelly red volcanic Redding clay loam on the eastern hills.', 'src': [t5u3.LODI_H, t5u3.LODI_T]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': NO_DEC9('Lodi wines'), 'age': NO_AGE9('Lodi'),
+    'food': NA('Not available: the Capstone California study guides checked name no specific food pairings for Lodi.'),
+    'try': [{'id': 'us-sierra-foothills', 'why': 'Higher-elevation Zinfandel immediately to the east'}, {'id': 'us-clarksburg', 'why': 'Another Delta-cooled AVA just north-west of Lodi'}, {'id': 'us-dry-creek-valley', 'why': 'Sonoma’s classic old-vine Zinfandel valley'}],
+    'producers': NO_TIERS8('Lodi'),
+}
+C['us-eola-amity-hills'] = {
+    'checked': '2026-12-26', 'wine': 'Eola-Amity Hills Pinot Noir', 'colour': 'Mostly red; also white', 'grape': 'Pinot Noir, Chardonnay, Pinot Gris',
+    'say': NW_NOSAY('Eola-Amity Hills', t5u3.EAH_W),
+    'taste': NA('Not available: the Willamette Valley Wineries Association overview checked highlights firm natural acidity from afternoon winds, but gives no specific flavour list.'),
+    'style': {'text': 'Cool-climate Pinot Noir and Chardonnay shaped by brisk late-afternoon Pacific winds that preserve crisp natural acidity.', 'src': [t5u3.EAH_W]},
+    'grapes': {'text': 'Pinot Noir accounts for 79.8% of plantings, followed by Chardonnay (8.3%) and Pinot Gris (3.3%). An AVA sets no legal grape list.', 'src': [t5u3.EAH_W, AVA9]},
+    'levels': {'text': 'One official wine area (AVA) inside the Willamette Valley AVA. An AVA says where the grapes grew, not how good the wine is.', 'src': [t5u3.EAH_W, AVA9]},
+    'area': {'text': 'Spanning 39,045 total acres (15,801 ha) across Polk and Yamhill Counties, with 3,059 acres (1,238 ha) planted across 125 vineyards and 33 wineries. Cool Pacific air funnels through the Van Duzer Corridor directly onto these hills each afternoon.', 'src': [t5u3.EAH_W]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': NO_DEC9('Eola-Amity Hills wines'), 'age': NO_AGE9('Eola-Amity Hills'),
+    'food': GEN25('For Willamette Valley Pinot Noir in general: salmon, mushrooms, roast chicken or duck, pork with cherries or figs, and cheese such as Gruyère or Comté.', WV_FOOD), 'foods': ['poultry', 'pork', 'seafood', 'veg', 'cheese'],
+    'try': [{'id': 'us-willamette-valley', 'why': 'The wider valley around it'}, {'id': 'us-dundee-hills', 'why': 'More sheltered volcanic-soil Pinot Noir to the north'}, {'id': 'us-ribbon-ridge', 'why': 'A tiny marine-sedimentary ridge inside the valley'}],
+    'producers': NO_TIERS8('Eola-Amity Hills'),
+}
+C['us-ribbon-ridge'] = {
+    'checked': '2026-12-26', 'wine': 'Ribbon Ridge Pinot Noir', 'colour': 'Mostly red', 'grape': 'Pinot Noir, Chardonnay, Gamay Noir',
+    'say': NW_NOSAY('Ribbon Ridge', t5u3.RR_W),
+    'taste': NA('Not available: the Willamette Valley Wineries Association overview checked describes the soils, shelter and dry-farming, but gives no specific flavour notes.'),
+    'style': {'text': 'Dry-farmed Pinot Noir from a small, sheltered ridge of uniform marine-sedimentary soils inside the Chehalem Mountains.', 'src': [t5u3.RR_W]},
+    'grapes': {'text': 'Pinot Noir leads with 68.3% of plantings, ahead of Chardonnay (1.1%) and Gamay Noir (0.7%). An AVA sets no legal grape list.', 'src': [t5u3.RR_W, AVA9]},
+    'levels': {'text': 'A small official wine area (AVA) nested inside the Chehalem Mountains AVA, itself inside the Willamette Valley AVA. An AVA says where the grapes grew, not how good the wine is.', 'src': [t5u3.RR_W, AVA9]},
+    'area': {'text': 'One of the Willamette Valley’s smallest AVAs at 3,500 total acres (1,416 ha), with 650 planted acres (263 ha), 34 vineyards and 10 wineries. Uniform ocean-sedimentary soils and sparse aquifers mean most vineyards are dry-farmed.', 'src': [t5u3.RR_W]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': NO_DEC9('Ribbon Ridge wines'), 'age': NO_AGE9('Ribbon Ridge'),
+    'food': GEN25('For Willamette Valley Pinot Noir in general: salmon, mushrooms, roast chicken or duck, pork with cherries or figs, and cheese such as Gruyère or Comté.', WV_FOOD), 'foods': ['poultry', 'pork', 'seafood', 'veg', 'cheese'],
+    'try': [{'id': 'us-chehalem-mountains', 'why': 'The surrounding mountain AVA'}, {'id': 'us-dundee-hills', 'why': 'Nearby volcanic Jory-soil Pinot Noir'}, {'id': 'us-eola-amity-hills', 'why': 'Wind-cooled Pinot Noir further south in the valley'}],
+    'producers': NO_TIERS8('Ribbon Ridge'),
+}
+C['us-yakima-valley'] = {
+    'checked': '2026-12-26', 'wine': 'Yakima Valley Chardonnay, Riesling and Cabernet Sauvignon', 'colour': 'Red and white', 'grape': 'Chardonnay, Riesling, Cabernet Sauvignon',
+    'say': NW_NOSAY('Yakima Valley', t5u3.WA_360),
+    'taste': NA('Not available: the Washington State Wine Commission pages checked describe Yakima Valley’s breadth of varieties and soils, but give no flavour notes specific to this AVA.'),
+    'style': {'text': 'One of Washington’s most diverse wine regions, producing crisp Riesling and Chardonnay alongside Merlot, Cabernet Sauvignon and Syrah.', 'src': [t5u3.WA_101, t5u3.WA_360]},
+    'grapes': {'text': 'Top varieties are Chardonnay, Riesling, Merlot, Cabernet Sauvignon and Syrah. An AVA sets no legal grape list.', 'src': [t5u3.WA_101, t5u3.WA_360, AVA9]},
+    'levels': {'text': 'Washington’s first federally approved AVA (1983), inside the Columbia Valley AVA, and containing smaller sub-AVAs such as Red Mountain. An AVA says where the grapes grew, not how good the wine is.', 'src': [t5u3.WA_360, t5u3.WA_IMP, AVA9]},
+    'area': {'text': 'In south-central Washington, covering 708,710 total acres (286,804 ha) with 18,924 vineyard acres (7,658 ha)—roughly a third of the state’s planted vines. Rainfall averages 8 inches (200 mm) a year over deep silt-loam, gravel and basalt bedrock.', 'src': [t5u3.WA_360, t5u3.WA_101]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Yakima Valley wines'), 'age': NO_AGE9('Yakima Valley'),
+    'food': GEN25('For Washington Cabernet Sauvignon in general: a well-marbled ribeye steak, because the fat softens the tannin.', WA_CHEAT), 'foods': ['meat'],
+    'try': [{'id': 'us-red-mountain', 'why': 'A warm, small red-wine AVA nested inside Yakima Valley'}, {'id': 'us-columbia-valley', 'why': 'The vast surrounding AVA'}, {'id': 'us-horse-heaven-hills', 'why': 'A warm, windy neighbour along the Columbia River'}],
+    'producers': NO_TIERS8('Yakima Valley'),
+}
+C['us-horse-heaven-hills'] = {
+    'checked': '2026-12-26', 'wine': 'Horse Heaven Hills Cabernet Sauvignon and Merlot', 'colour': 'Mostly red; also white', 'grape': 'Cabernet Sauvignon, Merlot, Chardonnay',
+    'say': NW_NOSAY('Horse Heaven Hills', t5u3.WA_360),
+    'taste': NA('Not available: the Washington State Wine Commission pages checked describe the warm, windy slopes and top grapes, but give no flavour notes specific to this AVA.'),
+    'style': {'text': 'Warm-climate reds led by Cabernet Sauvignon and Merlot from sunny, wind-swept south-facing slopes, alongside Chardonnay and Syrah.', 'src': [t5u3.WA_360, t5u3.WA_101, t5u3.WA_IMP]},
+    'grapes': {'text': 'Cabernet Sauvignon, Merlot and Chardonnay lead plantings, with Syrah also important. An AVA sets no legal grape list.', 'src': [t5u3.WA_360, t5u3.WA_IMW, AVA9]},
+    'levels': {'text': 'One official wine area (AVA) inside the Columbia Valley AVA. An AVA says where the grapes grew, not how good the wine is.', 'src': [t5u3.WA_360, AVA9]},
+    'area': {'text': 'In south-central Washington along the north bank of the Columbia River, holding more than a quarter of Washington’s planted vines. Warm, dry (averaging 8 inches / 200 mm of rain) and consistently windy, with steep south-facing slopes of deep silt-loam over basalt and gravel.', 'src': [t5u3.WA_360, t5u3.WA_101, t5u3.WA_IMP]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': NO_DEC9('Horse Heaven Hills wines'), 'age': NO_AGE9('Horse Heaven Hills'),
+    'food': GEN25('For Washington Cabernet Sauvignon in general: a well-marbled ribeye steak, because the fat softens the tannin.', WA_CHEAT), 'foods': ['meat'],
+    'try': [{'id': 'us-yakima-valley', 'why': 'Washington’s oldest AVA immediately to the north'}, {'id': 'us-walla-walla-valley', 'why': 'Another major Washington red-wine AVA to the east'}, {'id': 'us-columbia-valley', 'why': 'The large surrounding appellation'}],
+    'producers': NO_TIERS8('Horse Heaven Hills'),
+}
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))
