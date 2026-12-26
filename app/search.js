@@ -96,8 +96,14 @@ export function query(q, limit = 12) {
   const ownName = x => x.k === 'region' && x.nt === nq ? 1 : 0;
   const order = (a, b) => b.score - a.score || ownName(b) - ownName(a) || (b.w || 0) - (a.w || 0) || a.nt.length - b.nt.length || a.t.localeCompare(b.t) || a.id.length - b.id.length;
   direct.sort(order); syn.sort(order);
+  // If an exact direct match already owns the query (e.g. region "Champagne", grape "Syrah" via "Shiraz",
+  // or "Pinot gris" via "Pinot Grigio"), demote historical VIVC grape synonyms strictly below all direct hits.
+  const exactDirect = direct[0] && direct[0].score >= 100;
+  const synFinal = exactDirect
+    ? (direct[0].k === 'grape' ? [] : syn.slice(0, SYN_CAP).map(x => ({ ...x, score: Math.min(x.score, 20) })))
+    : syn.slice(0, SYN_CAP);
   const vil = direct.filter(x => x.k === 'village').slice(0, 4), rest = direct.filter(x => x.k !== 'village');
-  return [...rest, ...vil, ...syn.slice(0, SYN_CAP)].sort(order).slice(0, limit);
+  return [...rest, ...vil, ...synFinal].sort(order).slice(0, limit);
 }
 
 /** When the query names a region exactly and its official permitted-variety list is short, two of those grapes follow

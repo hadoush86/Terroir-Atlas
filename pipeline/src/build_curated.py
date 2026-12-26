@@ -145,7 +145,7 @@ C['nz-marlborough'] = {
     'oak': {'text': 'Mostly cool-fermented in stainless steel; oak and lees are increasingly used for fuller styles.', 'src': [WM_VAR]},
     'temp': {'text': '10–12 °C, the general guide for lively, fruity whites.', 'general': True, 'src': [BIVB_TEMP]},
     'glass': WHITE_GLASS, 'decant': NA('Not available: no checked source gives decanting advice for this wine.'),
-    'age': NA('Not available for Sauvignon Blanc. Marlborough Pinot Noir: 2–5 years, served at 15 °C.'),
+    'age': NA('Not available: Wine Marlborough gives no keeping duration in years for Sauvignon Blanc (noting only that oak fermentation or maturation adds ageing potential).'),
     'age_src': [WM_VAR],
     'food': {'text': 'Seafood, crunchy summer salads and capsicum; oak- and lees-aged styles suit chicken, veal and pasta.', 'src': [NZ_SB, WM_VAR]},
     'foods': ['seafood', 'veg', 'poultry', 'pasta'],  # tags for the food filter, read from the 'food' line above

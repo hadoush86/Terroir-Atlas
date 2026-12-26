@@ -55,7 +55,7 @@ ROWS = {
     'fr-chateauneuf-du-pape': {'decant': wide(RHONE_DECANT, RHONE)},
     'fr-pauillac': {'decant': wide(BORDEAUX_DECANT, CIVB)},
     'fr-sancerre': {'decant': wide('General guide for Loire wine: decant one to two hours before serving; powerful whites gain from it too. Pour old wines gently off their deposit.', LOIRE)},
-    'nz-marlborough': {'age': local('Pinot Noir: 2–5 years. Vintage sparkling wine: 2–5 years or more; most other sparkling wine is ready when you buy it. No number of years is given for Sauvignon Blanc.', MARLB)},
+    'nz-marlborough': {'age': local('Most Marlborough Sauvignon Blanc is fermented cool in stainless steel for fresh drinking; oak fermentation or maturation adds ageing potential, says Wine Marlborough. No number of years is given.', MARLB)},
     'za-stellenbosch': {'age': wide('General guide for South African Cabernet Sauvignon: the best need at least five years in bottle. No figure is given for Stellenbosch or for its blends.', WOSA),
                         'decant': wide('General guide for South African wine: an aged wine can be decanted to leave its deposit behind. No time is given.', WOSA)},
 }
