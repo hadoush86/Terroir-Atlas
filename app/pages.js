@@ -109,6 +109,7 @@ export async function coverageSheet() {
 
 /** Dated, plain-English change log (newest first). */
 const CHANGES = [
+  ['26 December 2026', '10.209', ['Group 18 curated North American guides (410 total): Sierra Foothills, Santa Maria Valley, Edna Valley, Mendocino Ridge (with scheduled 6 January 2027 TTB rename to Mendocino Coast Ridge noted as not yet in force), Petaluma Gap, Yamhill-Carlton, Wahluke Slope, Columbia Gorge and Similkameen Valley — with official Wine Institute, Federal Register, Oregon Wine Board, Washington State Wine Commission and Wine Growers British Columbia sources.']],
   ['26 December 2026', '10.208', ['Group 17 curated Iberian guides (401 total): Vinos de Madrid, Costers del Segre, Bizkaiko Txakolina, Cigales, Arribes, Binissalem, DO Tejo, Trás-os-Montes and Bucelas — with official BOE, MAPA, Diário da República, CVR Tejo and CVR Lisboa sources, recognition years and search names.']],
   ['26 December 2026', '10.207', ['Group 16 curated Italian guides (392 total): Maremma Toscana, Carema, Erbaluce di Caluso, Lessini Durello, Carso, Cònero, Cesanese del Piglio, Falanghina del Sannio and Cirò — with official MASAF disciplinari, DOC/DOCG recognition years and search names.']],
   ['26 December 2026', '10.206', ['Group 15 curated French guides (383 total): Touraine, Vin de Savoie, Côtes du Jura, Cairanne, Ventoux, Rivesaltes, Bergerac, Entre-deux-Mers and Ajaccio — with official INAO, InterLoire, Inter Rhône, CIVJ and IVBD sources, AOC recognition years and clarified producer directory notes.']],

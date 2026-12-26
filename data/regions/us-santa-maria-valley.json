@@ -63,8 +63,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -131,6 +131,27 @@
      "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
     }
    ]
+  },
+  "link": {
+   "text": "Summary, in our own words, of the Capstone California (Wine Institute) study guides.\n\nOccupying the northern perimeter of Santa Barbara County on California’s Central Coast with 2,696 vineyard acres (1,091 ha), the valley opens directly to Pacific marine air, giving cool growing conditions and long hang times suited to Pinot Noir, Chardonnay and Syrah.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://capstonecalifornia.com/study-guides/regions/central_coast/san_luis_obispo_county/local_terroir",
+     "title": "San Luis Obispo County & Central Coast: local terroir",
+     "publisher": "Capstone California (Wine Institute)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    },
+    {
+     "url": "https://capstonecalifornia.com/study-guides/varieties/red/pinot_noir/wine_growing_areas",
+     "title": "Pinot Noir in California: wine growing areas",
+     "publisher": "Capstone California (Wine Institute)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ]
   }
  },
  "gaps": {
@@ -142,5 +163,83 @@
   ],
   "checks": [],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Established in 1981 on the northern edge of Santa Barbara County (extending into southern San Luis Obispo County), Santa Maria Valley was among California’s earliest federally recognised AVAs and is home to historic cool-climate coastal vineyards.",
+  "key_dates": [
+   {
+    "year": 1981,
+    "event": "Santa Maria Valley takes effect as an AVA"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://capstonecalifornia.com/study-guides/regions/central_coast/san_luis_obispo_county/local_terroir",
+    "title": "San Luis Obispo County & Central Coast: local terroir",
+    "publisher": "Capstone California (Wine Institute)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://capstonecalifornia.com/study-guides/varieties/red/pinot_noir/wine_growing_areas",
+    "title": "Pinot Noir in California: wine growing areas",
+    "publisher": "Capstone California (Wine Institute)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“Santa Maria Valley” on the label",
+     "rule": "At least 85% of the wine must come from grapes grown inside the AVA, and it must be fully finished in California (27 CFR 4.25)."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 75% of the wine must be that grape, and all of that 75% must be grown in the AVA (27 CFR 4.23)."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "With an AVA name, at least 95% of the wine must be from that harvest (27 CFR 4.27)."
+    },
+    {
+     "term": "“Estate bottled”",
+     "rule": "The winery must be in the AVA, grow all the grapes there on land it owns or controls, and make and bottle the wine without it leaving the winery (27 CFR 4.26)."
+    }
+   ],
+   "note": "The AVA law sets no grape list, yield or ageing time."
+  },
+  "sources": [
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-23.xml",
+    "title": "27 CFR § 4.23 Varietal (grape type) labeling",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-25.xml",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-26.xml",
+    "title": "27 CFR § 4.26 Estate bottled",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-27.xml",
+    "title": "27 CFR § 4.27 Vintage wine",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   }
+  ]
  }
 }

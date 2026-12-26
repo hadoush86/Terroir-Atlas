@@ -68,8 +68,8 @@
   "phase": "partial",
   "expert_reviewed": false,
   "missing": [
-   "soil, history, highlights, food",
-   "sommelier layer"
+   "sommelier layer",
+   "soil units from an official soil map"
   ]
  },
  "location": {
@@ -136,6 +136,27 @@
      "note": "Commit a00174df38; boundaries digitised from the descriptions in 27 CFR part 9."
     }
    ]
+  },
+  "link": {
+   "text": "Summary, in our own words, of the Capstone California (Wine Institute) study guide and TTB Federal Register notice.\n\nSituated in the rugged coastal mountains of western Mendocino County inside the North Coast AVA, pairing cool Pacific influence with ridgetop sun exposure on weathered sedimentary sandstone and gravelly loam soils.",
+   "lang": "en",
+   "machine_translated": false,
+   "sources": [
+    {
+     "url": "https://capstonecalifornia.com/study-guides/regions/north_coast/mendocino_county/terroir",
+     "title": "Mendocino County: terroir",
+     "publisher": "Capstone California (Wine Institute)",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    },
+    {
+     "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-07/xhtml/FR-2026-12-07.html",
+     "title": "T.D. TTB-207 (91 FR 79898, 7 December 2026): Renaming of the Mendocino Ridge Viticultural Area (effective 6 January 2027)",
+     "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), via GovInfo Federal Register",
+     "accessed": "2026-12-26",
+     "tier": "official"
+    }
+   ]
   }
  },
  "gaps": {
@@ -152,5 +173,94 @@
    }
   ],
   "checked": "2026-12-15"
+ },
+ "history": {
+  "text": "Established in 1997 as a non-contiguous coastal mountain AVA in Mendocino County inside the North Coast AVA, Mendocino Ridge groups high-elevation ridgetop sites rising above the coastal marine layer. On 7 December 2026 (T.D. TTB-207, 91 FR 79898), TTB published a final rule renaming the AVA to “Mendocino Coast Ridge”, scheduled to take effect on 6 January 2027 (not yet in force as of 26 December 2026), with no boundary change and a two-year label transition through 8 January 2029.",
+  "key_dates": [
+   {
+    "year": 1997,
+    "event": "Mendocino Ridge takes effect as an AVA"
+   },
+   {
+    "year": 2026,
+    "event": "TTB publishes final rule (7 December) to rename the AVA to Mendocino Coast Ridge, effective 6 January 2027"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://capstonecalifornia.com/study-guides/regions/north_coast/mendocino_county/terroir",
+    "title": "Mendocino County: terroir",
+    "publisher": "Capstone California (Wine Institute)",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-07/xhtml/FR-2026-12-07.html",
+    "title": "T.D. TTB-207 (91 FR 79898, 7 December 2026): Renaming of the Mendocino Ridge Viticultural Area (effective 6 January 2027)",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), via GovInfo Federal Register",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
+ },
+ "styles": {
+  "rules": {
+   "ageing": [
+    {
+     "term": "“Mendocino Ridge” on the label",
+     "rule": "At least 85% of the wine must come from grapes grown inside the AVA, and it must be fully finished in California (27 CFR 4.25)."
+    },
+    {
+     "term": "A grape name",
+     "rule": "At least 75% of the wine must be that grape, and all of that 75% must be grown in the AVA (27 CFR 4.23)."
+    },
+    {
+     "term": "A vintage year",
+     "rule": "With an AVA name, at least 95% of the wine must be from that harvest (27 CFR 4.27)."
+    },
+    {
+     "term": "“Estate bottled”",
+     "rule": "The winery must be in the AVA, grow all the grapes there on land it owns or controls, and make and bottle the wine without it leaving the winery (27 CFR 4.26)."
+    }
+   ],
+   "note": "The AVA law sets no grape list, yield or ageing time. Scheduled regulatory update (not yet in force as of 26 December 2026): T.D. TTB-207 (91 FR 79898, published 7 December 2026) renames the “Mendocino Ridge” AVA (27 CFR 9.158) to “Mendocino Coast Ridge”, effective 6 January 2027, without altering its size or boundaries, with a two-year label transition period until 8 January 2029."
+  },
+  "sources": [
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-23.xml",
+    "title": "27 CFR § 4.23 Varietal (grape type) labeling",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-25.xml",
+    "title": "27 CFR § 4.25 Appellations of origin",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-26.xml",
+    "title": "27 CFR § 4.26 Estate bottled",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title27-vol1/xml/CFR-2025-title27-vol1-sec4-27.xml",
+    "title": "27 CFR § 4.27 Vintage wine",
+    "publisher": "TTB, Code of Federal Regulations (govinfo.gov)",
+    "accessed": "2026-12-22",
+    "tier": "official"
+   },
+   {
+    "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-07/xhtml/FR-2026-12-07.html",
+    "title": "T.D. TTB-207 (91 FR 79898, 7 December 2026): Renaming of the Mendocino Ridge Viticultural Area (effective 6 January 2027)",
+    "publisher": "Alcohol and Tobacco Tax and Trade Bureau (TTB), via GovInfo Federal Register",
+    "accessed": "2026-12-26",
+    "tier": "official"
+   }
+  ]
  }
 }

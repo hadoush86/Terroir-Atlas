@@ -6866,6 +6866,127 @@ C['pt-bucelas'] = {
     'producers': NO_TIERS8('Bucelas'),
 }
 
+# Tier 5, fourth list, group 18 (26 Dec 2026): nine North American regions (US AVAs + BC GI)
+import t5_usa4 as t5us4
+
+C['us-sierra-foothills'] = {
+    'checked': '2026-12-26', 'wine': 'Sierra Foothills AVA (red and white)', 'colour': 'Mostly red; also white', 'grape': 'Zinfandel, Syrah, Cabernet Sauvignon',
+    'say': [{'text': 'Sierra Foothills', 'na': 'English place name; no separate dictionary pronunciation needed.', 'src': [t5us4.SF_NEV]}],
+    'taste': {'text': 'Concentrated, expressive mountain reds — Syrah with red cherry, cranberry, raspberry, dark mulberry, lavender, thyme, sage and green peppercorn alongside bold Zinfandel and Cabernet Sauvignon with bright natural acidity.', 'src': [t5us4.SF_SYR, t5us4.SF_DCW]},
+    'style': {'text': 'High-elevation Sierra Nevada foothill dry reds and whites shaped by sunny, fog-free days and cool mountain nights.', 'src': [t5us4.SF_NEV, t5us4.SF_DCW]},
+    'grapes': {'text': 'Zinfandel, Syrah and Cabernet Sauvignon lead plantings across the foothills, with Rhône, Italian and Bordeaux varieties also widely grown.', 'src': [t5us4.SF_DCW, t5us4.SF_SYR]},
+    'levels': {'text': 'Sierra Foothills AVA (established 1987), encompassing nested sub-AVAs including El Dorado, California Shenandoah Valley, Fiddletown, Fair Play and North Yuba. AVA law sets no grape list, yield or ageing rules.', 'src': [t5us4.SF_NEV]},
+    'area': {'text': 'Eight counties along the western slope of the Sierra Nevada from 1,000 to 4,000 feet (305–1,220 m) on granitic, volcanic and metamorphic residual soils; 15–40 inches (380–1,020 mm) winter rainfall.', 'src': [t5us4.SF_NEV]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': NO_DEC9('Sierra Foothills'), 'age': NO_AGE9('Sierra Foothills'),
+    'food': {'text': 'Wine Institute pairs bold Sierra Foothills Syrah and Zinfandel with grilled spiced lamb and herb-seasoned skewers.', 'src': [t5us4.SF_DCW]}, 'foods': ['meat'],
+    'try': [{'id': 'us-el-dorado', 'why': 'High-altitude sub-AVA inside the Sierra Foothills'}, {'id': 'us-lodi', 'why': 'Lower-elevation Central Valley neighbour famed for old-vine Zinfandel'}, {'id': 'us-paso-robles', 'why': 'Central Coast benchmark for warm-climate Syrah and Zinfandel'}],
+    'producers': NO_TIERS8('Sierra Foothills'),
+}
+C['us-santa-maria-valley'] = {
+    'checked': '2026-12-26', 'wine': 'Santa Maria Valley AVA (Pinot Noir, Chardonnay and Syrah)', 'colour': 'Red and white', 'grape': 'Pinot Noir, Chardonnay, Syrah',
+    'say': [{'text': 'Santa Maria Valley', 'na': 'English/Spanish place name; no separate dictionary pronunciation needed.', 'src': [t5us4.SLO_TER]}],
+    'taste': {'text': 'Pinot Noir shows red and black raspberry, strawberry, cherry, earth, truffle, forest floor, savoury herbs and signature “Santa Maria spice” with deeper colour from long hang time.', 'src': [t5us4.CA_PN]},
+    'style': {'text': 'Cool coastal Central Coast dry Pinot Noir, Chardonnay and Syrah shaped by Pacific marine air and extended growing seasons.', 'src': [t5us4.SLO_TER, t5us4.CA_PN]},
+    'grapes': {'text': 'Pinot Noir, Chardonnay and Syrah anchor the valley’s cool-climate vineyards.', 'src': [t5us4.SLO_TER, t5us4.CA_PN]},
+    'levels': {'text': 'Santa Maria Valley AVA (established 1981). AVA law sets no grape list, yield or ageing rules.', 'src': [t5us4.SLO_TER]},
+    'area': {'text': 'Northern perimeter of Santa Barbara County (extending into San Luis Obispo County) on California’s Central Coast, with 2,696 vineyard acres (1,091 ha) open to the Pacific.', 'src': [t5us4.SLO_TER]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Santa Maria Valley'), 'age': NO_AGE9('Santa Maria Valley'),
+    'food': NA('Not available: the checked Capstone California pages name no specific dish pairings for Santa Maria Valley.'), 'foods': [],
+    'try': [{'id': 'us-sta-rita-hills', 'why': 'Cooler east-west Santa Barbara Pinot Noir neighbour just south'}, {'id': 'us-santa-ynez-valley', 'why': 'Adjacent Santa Barbara valley spanning cool west to warm east'}, {'id': 'us-edna-valley', 'why': 'Immediate northern San Luis Obispo coastal neighbour'}],
+    'producers': NO_TIERS8('Santa Maria Valley'),
+}
+C['us-edna-valley'] = {
+    'checked': '2026-12-26', 'wine': 'Edna Valley AVA (Chardonnay, Pinot Noir and Syrah)', 'colour': 'White and red', 'grape': 'Chardonnay, Pinot Noir, Syrah',
+    'say': [{'text': 'Edna Valley', 'na': 'English place name; no separate dictionary pronunciation needed.', 'src': [t5us4.SLO_TER]}],
+    'taste': {'text': 'Pinot Noir shows raspberry and dried cherry layered with lavender, sage and bay leaf; Syrah brings boysenberry, white pepper, rosemary, lavender, spice, black plum and rosehips.', 'src': [t5us4.CA_PN, t5us4.SF_SYR]},
+    'style': {'text': 'Marine-cooled San Luis Obispo County AVA producing crisp, long-hang-time Chardonnay, Pinot Noir and cool-climate Syrah.', 'src': [t5us4.SLO_TER]},
+    'grapes': {'text': 'Main grape varieties are Chardonnay, Pinot Noir and Syrah.', 'src': [t5us4.SLO_TER]},
+    'levels': {'text': 'Edna Valley AVA (established 1982). AVA law sets no grape list, yield or ageing rules.', 'src': [t5us4.SLO_TER]},
+    'area': {'text': '22,400 acres (9,065 ha) southeast of San Luis Obispo between the Santa Lucia and San Luis Ranges, 5 miles (8 km) from the Pacific at 238–480 feet (72.5–146.3 m), cooled by Morro Bay fog and wind (~20 inches / 508 mm winter rain) on sandy clay loam and calcareous clay.', 'src': [t5us4.SLO_TER]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Edna Valley'), 'age': NO_AGE9('Edna Valley'),
+    'food': NA('Not available: the checked Capstone California pages name no specific dish pairings for Edna Valley.'), 'foods': [],
+    'try': [{'id': 'us-arroyo-grande-valley', 'why': 'Immediate southeastern San Luis Obispo coastal neighbour'}, {'id': 'us-santa-maria-valley', 'why': 'Cool coastal neighbour just south across the county line'}, {'id': 'us-paso-robles', 'why': 'Warmer inland San Luis Obispo neighbour to the north'}],
+    'producers': NO_TIERS8('Edna Valley'),
+}
+C['us-mendocino-ridge'] = {
+    'checked': '2026-12-26', 'wine': 'Mendocino Ridge AVA (coastal ridge Pinot Noir, Zinfandel and Chardonnay)', 'colour': 'Red and white', 'grape': 'Pinot Noir, Zinfandel, Chardonnay',
+    'say': [{'text': 'Mendocino Ridge', 'na': 'English place name; no separate dictionary pronunciation needed.', 'src': [t5us4.MEND_TER]}],
+    'taste': NA('Not available: the checked Capstone California and TTB Federal Register texts do not list specific aroma descriptors for Mendocino Ridge.'),
+    'style': {'text': 'High-elevation coastal ridgetop AVA inside Mendocino County producing cool-climate dry reds and whites above the Pacific marine layer.', 'src': [t5us4.MEND_TER, t5us4.MEND_FR]},
+    'grapes': {'text': 'Cool-to-moderate coastal varieties including Pinot Noir, Zinfandel and Chardonnay.', 'src': [t5us4.MEND_TER]},
+    'levels': {'text': 'Mendocino Ridge AVA (27 CFR 9.158, established 1997, inside the North Coast AVA). Scheduled rename (not yet in force as of 26 December 2026): T.D. TTB-207 (91 FR 79898, 7 December 2026) renames the AVA to “Mendocino Coast Ridge” effective 6 January 2027, with no boundary change and a two-year label transition through 8 January 2029.', 'src': [t5us4.MEND_FR]},
+    'area': {'text': 'Coastal mountain ridges of western Mendocino County within the North Coast AVA on weathered sedimentary sandstone and gravelly loam soils.', 'src': [t5us4.MEND_TER, t5us4.MEND_FR]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Mendocino Ridge'), 'age': NO_AGE9('Mendocino Ridge'),
+    'food': NA('Not available: the checked Capstone California and TTB Federal Register texts name no specific dish pairings.'), 'foods': [],
+    'try': [{'id': 'us-anderson-valley', 'why': 'Adjacent cool-climate Mendocino valley along Highway 128'}, {'id': 'us-mendocino', 'why': 'Broader Mendocino County appellation'}, {'id': 'us-west-sonoma-coast', 'why': 'Neighbouring high-elevation Pacific-ridge Pinot Noir AVA to the south'}],
+    'producers': NO_TIERS8('Mendocino Ridge'),
+}
+C['us-petaluma-gap'] = {
+    'checked': '2026-12-26', 'wine': 'Petaluma Gap AVA (Pinot Noir, Chardonnay and Syrah)', 'colour': 'Red and white', 'grape': 'Pinot Noir, Chardonnay, Syrah',
+    'say': [{'text': 'Petaluma Gap', 'na': 'English place name; no separate dictionary pronunciation needed.', 'src': [t5us4.SON_OV]}],
+    'taste': NA('Not available: the checked Capstone California overview confirms cool-climate coastal styles without listing specific aroma descriptors for Petaluma Gap.'),
+    'style': {'text': 'Wind-cooled southern Sonoma and Marin coastal AVA focused on crisp Pinot Noir, Chardonnay and savoury cool-climate Syrah.', 'src': [t5us4.SON_OV, t5us4.CA_PN]},
+    'grapes': {'text': 'Pinot Noir, Chardonnay and Syrah.', 'src': [t5us4.CA_PN, t5us4.WSC_OV]},
+    'levels': {'text': 'Petaluma Gap AVA (approved 2017, effective 2018; Sonoma County’s eighteenth AVA). AVA law sets no grape list, yield or ageing rules.', 'src': [t5us4.SON_OV]},
+    'area': {'text': 'Coastal wind corridor straddling southern Sonoma County and northern Marin County, south of West Sonoma Coast, funnelling cool Pacific marine air and fog inland.', 'src': [t5us4.SON_OV, t5us4.WSC_OV]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Petaluma Gap'), 'age': NO_AGE9('Petaluma Gap'),
+    'food': NA('Not available: the checked Capstone California pages name no specific dish pairings for Petaluma Gap.'), 'foods': [],
+    'try': [{'id': 'us-sonoma-coast', 'why': 'Overarching coastal Sonoma appellation'}, {'id': 'us-west-sonoma-coast', 'why': 'True-coast Sonoma neighbour immediately north'}, {'id': 'us-los-carneros', 'why': 'Bay-cooled Pinot Noir and Chardonnay neighbour to the east'}],
+    'producers': NO_TIERS8('Petaluma Gap'),
+}
+C['us-yamhill-carlton'] = {
+    'checked': '2026-12-26', 'wine': 'Yamhill-Carlton AVA (Pinot Noir, Pinot Gris and Chardonnay)', 'colour': 'Mostly red; also white', 'grape': 'Pinot Noir, Pinot Gris, Chardonnay',
+    'say': [{'text': 'Yamhill-Carlton', 'na': 'English place name; no separate dictionary pronunciation needed.', 'src': [t5us4.OR_YC]}],
+    'taste': NA('Not available: the checked Oregon Wine Board Yamhill-Carlton AVA profile does not list specific tasting descriptors.'),
+    'style': {'text': 'Northern Willamette Valley AVA centred on cool-climate dry Pinot Noir alongside crisp Pinot Gris and Chardonnay.', 'src': [t5us4.OR_YC]},
+    'grapes': {'text': 'Predominant varieties are Pinot Noir, Pinot Gris and Chardonnay.', 'src': [t5us4.OR_YC]},
+    'levels': {'text': 'Yamhill-Carlton AVA (established 2004, nested inside the Willamette Valley AVA). AVA law sets no grape list, yield or ageing rules.', 'src': [t5us4.OR_YC]},
+    'area': {'text': '58,100 total acres (23,500 ha; 2,405 acres / 970 ha planted) in a horseshoe of low ridges around Yamhill and Carlton on ancient marine sedimentary soils (Willakenzie series).', 'src': [t5us4.OR_YC]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Yamhill-Carlton'), 'age': NO_AGE9('Yamhill-Carlton'),
+    'food': NA('Not available: the checked Oregon Wine Board Yamhill-Carlton page names no specific dish pairings.'), 'foods': [],
+    'try': [{'id': 'us-ribbon-ridge', 'why': 'Small marine-sedimentary Willamette sub-AVA immediately east'}, {'id': 'us-dundee-hills', 'why': 'Volcanic Jory-soil Willamette neighbour to the southeast'}, {'id': 'us-willamette-valley', 'why': 'Overarching Oregon Pinot Noir valley'}],
+    'producers': NO_TIERS8('Yamhill-Carlton'),
+}
+C['us-wahluke-slope'] = {
+    'checked': '2026-12-26', 'wine': 'Wahluke Slope AVA (warm-climate red and white)', 'colour': 'Mostly red; also white', 'grape': 'Cabernet Sauvignon, Merlot, Syrah',
+    'say': [{'text': 'Wahluke Slope', 'na': 'English/Native American place name; no separate dictionary pronunciation needed.', 'src': [t5us4.WA_WS]}],
+    'taste': NA('Not available: the checked Washington State Wine Commission Wahluke Slope profile does not list specific aroma descriptors.'),
+    'style': {'text': 'Warm, arid south-central Washington AVA dominated by ripe, structured red wines alongside Chardonnay.', 'src': [t5us4.WA_WS, t5us4.WA_WS_PDF]},
+    'grapes': {'text': 'Top planted varieties are Cabernet Sauvignon, Merlot and Chardonnay, with Syrah also prominent.', 'src': [t5us4.WA_WS, t5us4.WA_WS_PDF]},
+    'levels': {'text': 'Wahluke Slope AVA (designated 2006, nested inside the Columbia Valley AVA). AVA law sets no grape list, yield or ageing rules.', 'src': [t5us4.WA_WS]},
+    'area': {'text': '81,000 acres (32,780 ha; 8,932 acres under vine, ~15% of Washington’s vineyards) on a uniform south-facing ancestral alluvial fan near Mattawa at 425–1,480 feet, with wind-blown sand soils and ~6 inches annual rain.', 'src': [t5us4.WA_WS, t5us4.WA_WS_PDF]},
+    'temp': RED_TEMP, 'glass': RED_GLASS, 'decant': NO_DEC9('Wahluke Slope'), 'age': NO_AGE9('Wahluke Slope'),
+    'food': NA('Not available: the checked Washington State Wine Commission Wahluke Slope profile names no specific dish pairings.'), 'foods': [],
+    'try': [{'id': 'us-columbia-valley', 'why': 'Overarching eastern Washington wine region'}, {'id': 'us-yakima-valley', 'why': 'Washington’s oldest AVA just to the southwest'}, {'id': 'us-walla-walla-valley', 'why': 'Southeastern Washington benchmark for Cabernet Sauvignon and Syrah'}],
+    'producers': NO_TIERS8('Wahluke Slope'),
+}
+C['us-columbia-gorge'] = {
+    'checked': '2026-12-26', 'wine': 'Columbia Gorge AVA (cross-border red and white)', 'colour': 'Red and white', 'grape': 'Pinot Noir, Syrah, Chardonnay',
+    'say': [{'text': 'Columbia Gorge', 'na': 'English place name; no separate dictionary pronunciation needed.', 'src': [t5us4.OR_CG]}],
+    'taste': {'text': 'Wines sit between western and eastern Pacific Northwest styles — riper than western Oregon yet with higher natural acidity and structure than warmer eastern Columbia Valley AVAs.', 'src': [t5us4.OR_CG]},
+    'style': {'text': 'Transitional river-gorge AVA spanning cool-climate western slopes and dry eastern hillsides, supporting a wide spectrum of classic red and white varieties.', 'src': [t5us4.OR_CG]},
+    'grapes': {'text': 'Broad mix varying by elevation and rainfall gradient from cool western sites (Pinot Noir, Chardonnay, Riesling) to drier eastern slopes (Syrah, Cabernet Sauvignon, Grenache).', 'src': [t5us4.OR_CG]},
+    'levels': {'text': 'Columbia Gorge AVA (established 2004, straddling Oregon and Washington). AVA law sets no grape list, yield or ageing rules.', 'src': [t5us4.OR_CG]},
+    'area': {'text': '186,610 total acres (75,520 ha; 120,010 acres in Oregon, 925 acres / 375 ha planted) 60 miles east of Portland on volcanic, lahar, loess, silt and sand soils.', 'src': [t5us4.OR_CG]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Columbia Gorge'), 'age': NO_AGE9('Columbia Gorge'),
+    'food': NA('Not available: the checked Oregon Wine Board Columbia Gorge page names no specific dish pairings.'), 'foods': [],
+    'try': [{'id': 'us-willamette-valley', 'why': 'Cooler western Oregon valley downstream'}, {'id': 'us-columbia-valley', 'why': 'Warmer arid eastern basin upstream'}, {'id': 'us-yakima-valley', 'why': 'Adjacent Washington valley northeast of the Gorge'}],
+    'producers': NO_TIERS8('Columbia Gorge'),
+}
+C['ca-similkameen-valley'] = {
+    'checked': '2026-12-26', 'wine': 'Similkameen Valley GI (bold red and crisp aromatic white)', 'colour': 'Red and white', 'grape': 'Cabernet Sauvignon, Syrah, Pinot Gris',
+    'say': [{'text': 'Similkameen Valley', 'na': 'The checked Wine Growers British Columbia page gives no pronunciation for this valley name.', 'src': [t5us4.BC_SIM]}],
+    'taste': {'text': 'Varied glacial-river soils and sharp diurnal temperature extremes yield bold reds alongside crisp, aromatic whites.', 'src': [t5us4.BC_SIM]},
+    'style': {'text': 'Dry interior British Columbia Geographical Indication producing structured reds and vibrant aromatic whites.', 'src': [t5us4.BC_SIM]},
+    'grapes': {'text': 'More than 20 varieties grown across the valley, led by Cabernet Sauvignon, Syrah, Gamay and Pinot Gris.', 'src': [t5us4.BC_SIM]},
+    'levels': {'text': 'Similkameen Valley Geographical Indication under British Columbia’s Wines of Marked Quality (BC VQA) framework.', 'src': [t5us4.BC_SIM]},
+    'area': {'text': '768 planted acres in southern interior British Columbia immediately west of the southern Okanagan, on stony, gravelly and silty loam glacial-river soils.', 'src': [t5us4.BC_SIM]},
+    'temp': MIX_TEMP9, 'glass': MIX_GLASS9, 'decant': NO_DEC9('Similkameen Valley'), 'age': NO_AGE9('Similkameen Valley'),
+    'food': NA('Not available: the checked Wine Growers British Columbia Similkameen Valley page names no specific dish pairings.'), 'foods': [],
+    'try': [{'id': 'ca-okanagan-valley', 'why': 'Immediate eastern British Columbia neighbour and Canada’s largest BC wine region'}, {'id': 'us-columbia-valley', 'why': 'Rain-shadow continental neighbour south across the Washington border'}, {'id': 'ca-niagara-peninsula', 'why': 'Ontario’s flagship lake-moderated cool-climate wine region'}],
+    'producers': NO_TIERS8('Similkameen Valley'),
+}
+
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     lost = sorted({f.stem for f in OUT.glob('*.json')} - set(C))

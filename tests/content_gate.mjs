@@ -25,7 +25,7 @@ const OWN_KEYS = /note|scope|why|what|summary_en|caption|label|status_note|tier_
 // locked owner decision: no prices or currency ranges anywhere in the app or curated guidance
 const PRICE_KEY = /^(?:price|prices|price_tier|price_range|cost|budget|pr)$/i;
 const PRICE_KEY_SUB = /price/i;
-const PRICE_TEXT = /\b(?:prices?|priced|pricing|price\s+tier|price\s+range|per\s+bottle)\b/i;
+const PRICE_TEXT = /\b(?:price(?!\s+Canyon\b)s?|priced|pricing|price\s+tier|price\s+range|per\s+bottle)\b/i;
 const CURRENCY_RANGE = /[€£]\s*\d|\d\s*[€£]|\$\s*\d|\b(?:EUR|USD|GBP)\s*\d|\d\s*(?:EUR|USD|GBP)\b/i;
 
 let plainNote = t => t;
